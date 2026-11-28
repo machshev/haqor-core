@@ -1,0 +1,136 @@
+{
+  "id": "tnh",
+  "created": "2026-11-28",
+  "root": "תנה",
+  "status": "draft",
+  "updated": "2026-11-28",
+  "tags": [
+    "speech",
+    "song"
+  ],
+  "gloss": "recount, rehearse",
+  "summary": "A verb found twice, in Judges, in the piel: to tell over again, in song or lament, what was done (Jdg 5:11; 11:40). Its ת is the Aramaic spelling of the older ṯ, and Aramaic tənē and Akkadian šanû join “repeat” with “recount”, so it is most likely the Aramaising form of שָׁנָה “do again”; that tie rests on the cognates alone.",
+  "words": [
+    {
+      "lemma": "תָּנָה",
+      "pos": "verb",
+      "gloss": "recount, rehearse",
+      "bdb": [
+        "w.bc.aa"
+      ],
+      "cognate_ids": [
+        "arc-tene",
+        "akk-shanu-repeat",
+        "ar-thana"
+      ],
+      "summary": "Twice, in Judges, in the piel: to tell over again, rehearse. Spelled with ת, as Aramaic writes the older ṯ that Hebrew writes ש, it is the Aramaic form of שָׁנָה “repeat”; Aramaic tənē and Akkadian šanû both mean “repeat” and “recount”. Its tie to שׁנה “repeat” rests on those cognates; the Septuagint reads Jdg 11:40 as “lament”.",
+      "stems": [
+        {
+          "stem": "piel",
+          "gloss": "recount, rehearse",
+          "senses": [
+            {
+              "id": "recount-rehearse-in-song",
+              "gloss": "recount, rehearse (in song or lament)",
+              "definition": "To tell over again, in song or lament, what was done.",
+              "evidence": [
+                {
+                  "ref": "Jdg.5.11",
+                  "role": "defining",
+                  "note": "“At the places of drawing water, there they rehearse (יְתַנּוּ) the righteous acts of Yahweh.”"
+                },
+                {
+                  "ref": "Jdg.11.40",
+                  "role": "defining",
+                  "note": "“The daughters of Israel went yearly to rehearse (לְתַנּוֹת) the daughter of Jephthah four days in the year.”"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "greek": [
+        {
+          "lemma": "θρηνέω",
+          "gloss": "lament",
+          "evidence": [
+            {
+              "source": "macula-lxx",
+              "locator": "Jdg.11.40, תַנּוֹת → θρηνεῖν; Jdg.5.11, יְתַנּוּ → δώσουσιν"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cognates": [
+    {
+      "id": "arc-tene",
+      "lang": "arc",
+      "form": "תְּנֵי",
+      "translit": "tənē",
+      "gloss": "repeat, do a second time; tell, relate; teach",
+      "relation": "cognate",
+      "note": "The Targums render the Hebrew “do again” by it (1Sa 26:8; 2Sa 20:10; 1Ki 18:34; Pro 26:11), and its “tell, relate” is Hebrew תָּנָה (Jdg 5:11).",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. תְּנֵי (V00743)",
+          "note": "“to repeat, do a second time. Targ. II Sam. XX, 10. Targ. I Sam. XXVI, 8 … Targ. I Kings XVIII, 34 … Targ. Prov. XXVI, 11 … to tell, relate; to teach. Targ. Ps. L, 6.”"
+        }
+      ]
+    },
+    {
+      "id": "akk-shanu-repeat",
+      "lang": "akk",
+      "form": "šanû",
+      "translit": "šanû (do twice)",
+      "gloss": "do again, do twice, repeat; double; recount, report",
+      "relation": "cognate",
+      "note": "The same range as Hebrew שָׁנָה “do again” and תָּנָה “recount”, and as מִשְׁנֶה “double”.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000019230, šanû [do twice] V",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000019230.html",
+          "note": "“do again; do for a second time; do twice; double; duplicate; recount; relate; repeat; report.”"
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000489 ṯny [repeat] V, AKK011679 šanû [do twice]"
+        }
+      ]
+    },
+    {
+      "id": "ar-thana",
+      "lang": "ar",
+      "form": "ثَنَى",
+      "translit": "ṯanā; II ṯannā; ṯinan",
+      "gloss": "fold, double; (II) make two; (ṯinan) repetition, a thing done twice",
+      "relation": "cognate",
+      "note": "The Arabic ṯ shows the older sound behind the ש of “two”, “second” and “repeat”. Doubling, making two, and doing a thing “one time after another” are the Hebrew verb’s “do again”, מִשְׁנֶה “double” and שִׁנְאָן.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 356, root ثنى, ثَنَاهُ (n4751)",
+          "note": "“He doubled it, or folded it; he turned one part of it upon another.”"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 357, root ثنى, form 2 ثنّاهُ (n4752)",
+          "note": "“He made it two; or called it two.”"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 358, root ثنى, ثِنًى (n4761)",
+          "note": "“The repetition of a thing; doing it one time after another: or a thing, or an affair, done twice: this is the primary signification.”"
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000489 ṯny [repeat] V"
+        }
+      ]
+    }
+  ],
+  "note": "Moved out of שנה (xnh) on review, 2026-11-28: Hebrew spells the word with ת, so it is filed under its own root תנה; its tie to שׁנה “repeat” (the ṯ root) is by cognates only. The sense's kin link to xnh's “repeat-matter” was dropped, as kin names a sense of the same entry. BDB w.bc.aa also counts Mal 1:3 לְתַנּוֹת, “jackals”, by spelling; that is of תַּן. Open question: the LXX's θρηνέω reads Jdg 11:40 as “lament”, not “rehearse”."
+}
