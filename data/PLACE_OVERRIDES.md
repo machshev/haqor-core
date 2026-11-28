@@ -128,11 +128,13 @@ ark, about 155 m long. He withholds its exact position, so the record is
 placed at Tirinkatar's (Wikidata). The kingdom of Ararat of the later books is
 kept as a second location, with OpenBible.info's outline of Urartu.
 
-Eden is placed in the middle of the caldera. The garden, "eastward in Eden"
+Eden is placed at the highest peak of Aragats. The garden, "eastward in Eden"
 (Genesis 2:8), McFarland puts "towards the top of the mountain", on ground
 that is not "a steep, jagged peak", but at no site; it is added as an estimate
-on the floor of the caldera, which opens to the east, at its lowest, where the
-river that watered the garden parted (2:10).
+in the middle of the caldera, which opens to the east. "A river went out of
+Eden to water the garden; and from thence it was parted, and became into four
+heads" (2:10): the one river is drawn as Eden's course, 2.4 km down from the
+peak into the caldera, all downhill, and the four heads part at the garden.
 
 Of the rivers, the Pishon is the Rioni, the Phasis of Colchis, whose gold is
 Havilah's; and the Gihon the Araxes, about the land of the Kassites, which he

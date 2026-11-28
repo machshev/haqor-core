@@ -838,27 +838,28 @@
     {
       "key": "Eden@Gen.2.8",
       "name": "Eden",
-      "note": "Eden is Mount Aragats, the mountain of God (Ezekiel 28:13-14), its extinct caldera ringed by four peaks, after Kevin McFarland (intofarlands.com, 'Eden and the Ark', 2026), who holds that the ark came to rest on the mountain where Adam was made. He gives no point; placed at the middle of the caldera, read from the Terrain Tiles relief, where his map of the four rivers of Aragats has them part.",
+      "note": "Eden is Mount Aragats, the mountain of God (Ezekiel 28:13-14), its extinct caldera ringed by four peaks, after Kevin McFarland (intofarlands.com, 'Eden and the Ark', 2026), who holds that the ark came to rest on the mountain where Adam was made. He gives no point; placed at its highest peak, read from the Terrain Tiles relief, whence the river went out of Eden to water the garden (Genesis 2:10): 2.4 km, all downhill, into the middle of the caldera, where his map of the four rivers of Aragats has them part, by the way of least climbing (the haqor app's tool/build_eden_courses.dart).",
       "summary": "The land, a mountain, in which God planted the garden (Genesis 2:8), the mountain of God (Ezekiel 28:13-14). Haqor places it at Mount Aragats.",
       "locations": [
         {
-          "latitude": 40.505,
-          "longitude": 44.2,
+          "latitude": 40.5142,
+          "longitude": 44.1769,
           "kind": "mountain",
-          "label": "Mount Aragats, its caldera ringed by four peaks"
+          "label": "Mount Aragats, at its highest peak, and the river that went out of it to the garden",
+          "shape": "line:44.17695,40.51422;44.18947,40.51422;44.2,40.505"
         }
       ]
     },
     {
       "key": "Garden_of_Eden@Gen.2.8",
       "name": "Garden of Eden",
-      "note": "McFarland places the garden 'towards the top of the mountain', where it cannot be 'a steep, jagged peak', but gives no site. Estimated on the floor of the caldera, at about 3,250 m, among the four peaks, where McFarland's map of the four rivers of Aragats has them part (Genesis 2:10, the river watered the garden 'and from thence it was parted'); the caldera opens to the east (2:8, 'eastward in Eden'). Read from the Terrain Tiles relief.",
+      "note": "McFarland places the garden 'towards the top of the mountain', where it cannot be 'a steep, jagged peak', but gives no site. Estimated in the middle of the caldera, among the four peaks, where the river out of Eden reaches it and parts into four heads, as on McFarland's map of the four rivers of Aragats (Genesis 2:10, the river watered the garden 'and from thence it was parted'); the caldera opens to the east (2:8, 'eastward in Eden'). Read from the Terrain Tiles relief.",
       "locations": [
         {
           "latitude": 40.505,
-          "longitude": 44.212,
+          "longitude": 44.2,
           "kind": "region",
-          "label": "the floor of the caldera of Aragats (estimated)",
+          "label": "the middle of the caldera of Aragats, where the river parted (estimated)",
           "estimated": true
         }
       ]
@@ -1154,7 +1155,7 @@
       "id": 11030,
       "key": "Garden_of_Eden@Gen.2.8",
       "name": "Garden of Eden",
-      "summary": "The garden God planted eastward in Eden (Genesis 2:8), from which a river went out to water it and parted into four heads (2:10). Estimated on the upper east slope of Aragats, taken for Eden; the text gives no site within it."
+      "summary": "The garden God planted eastward in Eden (Genesis 2:8), which a river went out of Eden to water, and from there parted into four heads (2:10). Estimated in the caldera of Aragats, taken for Eden; the text gives no site within it."
     }
   ]
 }
