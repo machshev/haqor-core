@@ -14,9 +14,28 @@
   ],
   "gloss": "year; change, be different; two, second, do again",
   "summary": "One spelling over two older roots, as the cognates show. With š behind the ש (Arabic sana, Ugaritic šnt, Aramaic šattā) stand שָׁנָה “year”, the round of seasons the lights were made to mark (Gen 1:14), by which scripture counts lives, reigns and its appointed years, and the verb שָׁנָה “change, be different”: “I, Yahweh, do not change” (Mal 3:6). With ṯ (Arabic ṯanā and iṯnān, Ugaritic ṯn, Aramaic tənē and tərēn) stand שְׁנַיִם “two”, שֵׁנִי “second”, מִשְׁנֶה “double, copy, second in rank” and the verb שָׁנָה “do again, repeat” (1Ki 18:34).",
+  "origins": [
+    {
+      "id": "year",
+      "gloss": "year; change",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "Arabic sana and tasannaha, Ugaritic šnt, Aramaic šattā and šənē."
+    },
+    {
+      "id": "two",
+      "gloss": "two, second; repeat",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "note": "Arabic ṯny and iṯnān, Ugaritic ṯn and ṯny, Sabaic ṯny, Aramaic tənē and tərēn."
+    }
+  ],
   "words": [
     {
       "lemma": "שָׁנָה",
+      "origin": "year",
       "pos": "noun",
       "gender": "f",
       "gloss": "year",
@@ -384,6 +403,7 @@
     },
     {
       "lemma": "שְׁנַיִם",
+      "origin": "two",
       "pos": "numeral",
       "gloss": "two; both; in pairs",
       "bdb": [
@@ -589,6 +609,7 @@
     },
     {
       "lemma": "שָׁנָה",
+      "origin": "year",
       "pos": "verb",
       "gloss": "change, alter; be different",
       "bdb": [
@@ -761,6 +782,7 @@
     },
     {
       "lemma": "שָׁנָה",
+      "origin": "two",
       "pos": "verb",
       "gloss": "do again, repeat",
       "bdb": [
@@ -864,6 +886,7 @@
     },
     {
       "lemma": "שֵׁנִי",
+      "origin": "two",
       "pos": "adjective",
       "gloss": "second; (שֵׁנִית) a second time, again",
       "bdb": [
@@ -953,6 +976,7 @@
     },
     {
       "lemma": "מִשְׁנֶה",
+      "origin": "two",
       "pos": "noun",
       "gender": "m",
       "gloss": "double; copy; second (in rank or order)",
@@ -1154,6 +1178,7 @@
     },
     {
       "lemma": "שִׁנְאָן",
+      "origin": "two",
       "pos": "noun",
       "gender": "m",
       "gloss": "repetition: thousands repeated",
@@ -1184,6 +1209,7 @@
     },
     {
       "lemma": "שְׁנָה",
+      "origin": "year",
       "lang": "arc",
       "pos": "noun",
       "gender": "f",
@@ -1239,6 +1265,7 @@
     },
     {
       "lemma": "שְׁנָא",
+      "origin": "year",
       "lang": "arc",
       "root": "שנא",
       "pos": "verb",
@@ -1391,6 +1418,7 @@
     },
     {
       "lemma": "תִּנְיָן",
+      "origin": "two",
       "lang": "arc",
       "root": "תנא",
       "pos": "adjective",
@@ -1424,6 +1452,7 @@
     },
     {
       "lemma": "תִּנְיָנוּת",
+      "origin": "two",
       "lang": "arc",
       "root": "תנא",
       "pos": "adverb",
@@ -1456,6 +1485,7 @@
     },
     {
       "lemma": "תְּרֵין",
+      "origin": "two",
       "lang": "arc",
       "root": "תרינ",
       "pos": "numeral",
@@ -1502,6 +1532,7 @@
     },
     {
       "lemma": "שַׁנְתָּא",
+      "origin": "year",
       "lang": "syc",
       "pos": "noun",
       "gender": "f",
@@ -1552,6 +1583,7 @@
     },
     {
       "lemma": "שְׁנָא",
+      "origin": "year",
       "lang": "syc",
       "root": "שנא",
       "pos": "verb",
@@ -1663,6 +1695,7 @@
     },
     {
       "lemma": "תִּנְיָנָא",
+      "origin": "two",
       "lang": "syc",
       "root": "תנא",
       "pos": "adjective",
@@ -1702,6 +1735,7 @@
     },
     {
       "lemma": "תִּנְיָנוּת",
+      "origin": "two",
       "lang": "syc",
       "root": "תנא",
       "pos": "adverb",
@@ -1731,6 +1765,7 @@
     },
     {
       "lemma": "תְּרֵין",
+      "origin": "two",
       "lang": "syc",
       "root": "תרינ",
       "pos": "numeral",

@@ -154,6 +154,10 @@ pub struct Entry {
     pub tags: Vec<String>,
     pub gloss: String,
     pub summary: String,
+    /// Where the root's spelling stands for more than one older root, each of
+    /// them, for every word to name in `origin`; empty otherwise.
+    #[serde(default)]
+    pub origins: Vec<Origin>,
     pub words: Vec<Word>,
     #[serde(default)]
     pub cognates: Vec<Cognate>,
@@ -301,6 +305,24 @@ pub enum Gender {
     Common,
 }
 
+/// One of the older roots an entry's spelling stands for (ערב "evening" and
+/// "pledge"): the app lists each one's words under it.
+#[derive(Debug, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct Origin {
+    /// Kebab case, unique in the entry, for a word's `origin` to name.
+    pub id: String,
+    /// A few words: this older root's meaning, heading its words.
+    pub gloss: String,
+    /// The older sound behind a merged letter of the root
+    /// (`MERGED_LETTERS`), where that is what tells the roots apart.
+    #[serde(default)]
+    pub sounds: BTreeMap<String, String>,
+    /// What ties these words together and apart from the others.
+    #[serde(default)]
+    pub note: String,
+}
+
 #[derive(Debug, Deserialize)]
 #[serde(deny_unknown_fields)]
 pub struct Word {
@@ -312,6 +334,10 @@ pub struct Word {
     /// (Aramaic דהב under Hebrew זהב).
     #[serde(default)]
     pub root: Option<String>,
+    /// The `id` of the entry's origin (older root) this word is formed from,
+    /// where the entry lists `origins`.
+    #[serde(default)]
+    pub origin: Option<String>,
     /// The BDB keys (`a.ea.ab`) whose tokens in the text are this word, as
     /// the brief lists them: how its uses in scripture are counted.
     #[serde(default)]
@@ -1177,6 +1203,8 @@ struct Checker<'a> {
     sources: HashSet<&'a str>,
     /// The `id`s of the cognates of the entry being checked.
     cognates: HashSet<String>,
+    /// The `id`s of the origins of the entry being checked.
+    origins: HashSet<String>,
     /// The `id`s of the entry's senses, with the index of the word each is in.
     sense_ids: HashMap<String, usize>,
     /// The index of the word being checked.
@@ -1341,6 +1369,15 @@ impl Checker<'_> {
         {
             self.fault(at, format_args!("root `{root}` must be a root key"));
         }
+        match &word.origin {
+            Some(origin) if !self.origins.contains(origin) => {
+                self.fault(at, format_args!("names no origin `{origin}` of the entry"));
+            }
+            None if !self.origins.is_empty() => {
+                self.fault(at, "the entry lists `origins`: name the word's in `origin`");
+            }
+            _ => {}
+        }
         self.cognate_ids(at, &word.cognate_ids);
         self.text(at, "gloss", &word.gloss);
         if word.pos == Pos::Verb {
@@ -1480,6 +1517,21 @@ impl Checker<'_> {
             // Its own language's dictionary. Scripture's own Aramaic is a word of
             // the entry, not a cognate.
             self.evidence(&at, &cognate.evidence, Accepts::Source);
+        }
+        self.origins.clear();
+        if entry.origins.len() == 1 {
+            self.fault(&at, "list two or more `origins`, or none");
+        }
+        for (i, origin) in entry.origins.iter().enumerate() {
+            let at = format!("{at}.origins[{i}]");
+            if !is_kebab(&origin.id) {
+                self.fault(&at, "`id` must be kebab case");
+            }
+            if !self.origins.insert(origin.id.clone()) {
+                self.fault(&at, format_args!("origin `{}` listed twice", origin.id));
+            }
+            self.text(&at, "gloss", &origin.gloss);
+            self.sounds(&at, &entry.root, &origin.sounds);
         }
         self.sense_ids.clear();
         for (i, word) in entry.words.iter().enumerate() {
@@ -1679,6 +1731,7 @@ pub fn check_lexicon(
         verses,
         sources: HashSet::new(),
         cognates: HashSet::new(),
+        origins: HashSet::new(),
         sense_ids: HashMap::new(),
         word: 0,
         faults: Vec::new(),
@@ -3071,6 +3124,62 @@ mod tests {
             .unwrap_err()
             .to_string();
         assert!(error.contains("`ר` stands for only one sound"), "{error}");
+    }
+
+    #[test]
+    fn every_word_names_one_of_the_entrys_origins() {
+        let with_origins = |evening: &str, pledge: &str, mix: &str| {
+            EREV.replace(
+                r#""summary": "Two older roots spelled alike.","#,
+                r#""summary": "Two older roots spelled alike.",
+                "origins": [
+                    { "id": "evening", "gloss": "evening; mix", "sounds": { "ע": "ġ" } },
+                    { "id": "pledge", "gloss": "pledge", "sounds": { "ע": "ʿ" } }
+                ],"#,
+            )
+            .replace(
+                r#""lemma": "עֶרֶב","#,
+                &format!(r#""lemma": "עֶרֶב", {evening}"#),
+            )
+            .replace(
+                r#""lemma": "עָרַב","#,
+                &format!(r#""lemma": "עָרַב", {pledge}"#),
+            )
+            .replace(r#""lemma": "עֲרַב","#, &format!(r#""lemma": "עֲרַב", {mix}"#))
+        };
+        let evening = r#""origin": "evening","#;
+        let pledge = r#""origin": "pledge","#;
+        check(&with_origins(evening, pledge, evening)).unwrap();
+
+        let error = check(&with_origins(evening, pledge, ""))
+            .unwrap_err()
+            .to_string();
+        assert!(
+            error.contains("words[2]: the entry lists `origins`"),
+            "{error}"
+        );
+        let error = check(&with_origins(evening, r#""origin": "surety","#, evening))
+            .unwrap_err()
+            .to_string();
+        assert!(error.contains("names no origin `surety`"), "{error}");
+        let error = check(&EREV.replace(
+            r#""lemma": "עֶרֶב","#,
+            r#""lemma": "עֶרֶב", "origin": "evening","#,
+        ))
+        .unwrap_err()
+        .to_string();
+        assert!(error.contains("names no origin `evening`"), "{error}");
+        let error = check(
+            &with_origins(evening, evening, evening)
+                .replace(
+                    r#"{ "id": "pledge", "gloss": "pledge", "sounds": { "ע": "ʿ" } }"#,
+                    "",
+                )
+                .replace(r#"{ "ע": "ġ" } },"#, r#"{ "ע": "ġ" } }"#),
+        )
+        .unwrap_err()
+        .to_string();
+        assert!(error.contains("list two or more `origins`"), "{error}");
     }
 
     #[test]

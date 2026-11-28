@@ -127,6 +127,7 @@ Cantillation and meteg are not part of the word and are left out.
 | `tags` | Kebab case topics to filter by (`life`, `death`, `body`, `speech`). |
 | `gloss` | A few words: the root's core meaning, as the word sheet shows it. |
 | `summary` | Two to four sentences: the core meaning and how scripture uses it. |
+| `origins` | Optional: where the spelling stands for two or more older roots (ערב "evening" and "pledge"), each of them: `id` (kebab case, unique in the entry), `gloss` (a few words, heading its words in the app), optional `sounds` (the older sound behind a merged letter, as on a cognate, where that is what tells them apart) and `note`. Every word then names one in `origin`. It is the editor's judgment, from whatever evidence shows it: cognates, sounds, meaning, BDB's numbered roots. |
 | `words` | The words formed from the root (below), commonest first. |
 | `cognates` | The root in the other Semitic languages (below). |
 | `doctrine` | What the word's use teaches (below). May be empty. |
@@ -139,6 +140,7 @@ Cantillation and meteg are not part of the word and are left out.
 | `lemma` | The pointed dictionary form (`נֶפֶשׁ`, `אָמַר`), in Hebrew script for the Aramaic too (`אֲמַר`). |
 | `lang` | `arc` for Biblical Aramaic, `syc` for the Peshitta's Syriac; left out for Hebrew. |
 | `root` | The word's own root key, where its spelling differs from the entry's (`דהב`, `אתר`); left out otherwise. |
+| `origin` | The `id` of the entry's origin (older root) the word is formed from, where the entry lists `origins`; left out otherwise. |
 | `bdb` | Optional: the BDB keys (`a.gj.ab`, as the brief lists them) whose tokens in the text are this word, so its uses are counted. Where BDB lists the same occurrences under two keys, name one. |
 | `cognate_ids` | Optional: the `id`s of the entry's cognates that go with this word. Its stems and senses inherit them. |
 | `pos` | `verb`, `noun`, `adjective`, `adverb`, `preposition`, `conjunction`, `particle`, `pronoun`, `numeral`, `interjection` or `name`. |
@@ -257,7 +259,9 @@ sound is what the cognates show, not a reconstructed root, and says nothing of
 which language came first. Two senses showing different sounds behind a letter
 are two older roots in one spelling; two senses showing the same sound are
 evidence that their meanings belong together. `cargo run -- db
-lexicon-splits` lists each entry's sounds by letter, splits first.
+lexicon-splits` lists each entry's sounds by letter, splits first. Once an
+entry's split is settled, record it in `origins`, so the app lists each older
+root's words apart.
 
 ### Greek
 
