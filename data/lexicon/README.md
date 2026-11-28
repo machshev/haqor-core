@@ -172,6 +172,7 @@ A verb has `stems` and no `senses`; any other word has `senses` and no `stems`.
 | Field | |
 |---|---|
 | `id` | Optional, kebab case, unique in the entry (`ar-gharb`), for `cognate_ids` to name. |
+| `origin` | Optional, where the entry lists `origins`: the `id` of the older root the cognate is kin to, so the app lists it with that root's words. Left out for one that goes with more than one, or is unsettled. A word may not name a cognate of another origin, and the cognate's `sounds` must agree with its origin's. |
 | `lang` | `akk` Akkadian, `uga` Ugaritic, `phn` Phoenician, `arc` Aramaic, `syc` Syriac, `ar` Arabic, `gez` Ge'ez, `sem` other Semitic; and two languages that are not Semitic, whose words can only be a `loan`: `grc` Greek (a Hebrew or Aramaic word borrowed into Greek) and `egy` Egyptian (an Egyptian word borrowed into Hebrew, such as פַּרְעֹה from *pr-ꜥꜣ*; give a Coptic form, if any, in the `note`). |
 | `form` | The word in its own script. |
 | `translit` | A transliteration. |

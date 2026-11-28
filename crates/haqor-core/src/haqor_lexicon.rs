@@ -409,6 +409,11 @@ pub struct Cognate {
     /// cognates that go with it in `cognate_ids`.
     #[serde(default)]
     pub id: Option<String>,
+    /// The `id` of the entry's origin (older root) this cognate is kin to,
+    /// where the entry lists `origins`; left out for one that goes with
+    /// more than one, or is unsettled.
+    #[serde(default)]
+    pub origin: Option<String>,
     pub lang: String,
     /// For a letter of the root that stands for more than one older sound
     /// (`MERGED_LETTERS`), the sound this cognate shows behind it: `{"ע": "ġ"}`.
@@ -1201,10 +1206,13 @@ fn root_letters(root: &str) -> Vec<String> {
 struct Checker<'a> {
     verses: &'a HashSet<i64>,
     sources: HashSet<&'a str>,
-    /// The `id`s of the cognates of the entry being checked.
-    cognates: HashSet<String>,
+    /// The `id`s of the cognates of the entry being checked, with the origin
+    /// each goes with, if it names one.
+    cognates: HashMap<String, Option<String>>,
     /// The `id`s of the origins of the entry being checked.
     origins: HashSet<String>,
+    /// The origin of the word being checked, if it names one.
+    word_origin: Option<String>,
     /// The `id`s of the entry's senses, with the index of the word each is in.
     sense_ids: HashMap<String, usize>,
     /// The index of the word being checked.
@@ -1320,8 +1328,16 @@ impl Checker<'_> {
 
     fn cognate_ids(&mut self, at: &str, ids: &[String]) {
         for id in ids {
-            if !self.cognates.contains(id) {
-                self.fault(at, format_args!("names no cognate `{id}` of the entry"));
+            match (self.cognates.get(id), &self.word_origin) {
+                (None, _) => {
+                    self.fault(at, format_args!("names no cognate `{id}` of the entry"));
+                }
+                (Some(Some(theirs)), Some(ours)) if theirs != ours => {
+                    let what =
+                        format!("names cognate `{id}` of origin `{theirs}`, not its own `{ours}`");
+                    self.fault(at, what);
+                }
+                _ => {}
             }
         }
     }
@@ -1486,6 +1502,21 @@ impl Checker<'_> {
         if entry.words.is_empty() {
             self.fault(&at, "an entry needs at least one word");
         }
+        self.origins.clear();
+        if entry.origins.len() == 1 {
+            self.fault(&at, "list two or more `origins`, or none");
+        }
+        for (i, origin) in entry.origins.iter().enumerate() {
+            let at = format!("{at}.origins[{i}]");
+            if !is_kebab(&origin.id) {
+                self.fault(&at, "`id` must be kebab case");
+            }
+            if !self.origins.insert(origin.id.clone()) {
+                self.fault(&at, format_args!("origin `{}` listed twice", origin.id));
+            }
+            self.text(&at, "gloss", &origin.gloss);
+            self.sounds(&at, &entry.root, &origin.sounds);
+        }
         self.cognates.clear();
         for (i, cognate) in entry.cognates.iter().enumerate() {
             let at = format!("{at}.cognates[{i}]");
@@ -1493,8 +1524,31 @@ impl Checker<'_> {
                 if !is_kebab(id) {
                     self.fault(&at, "`id` must be kebab case");
                 }
-                if !self.cognates.insert(id.clone()) {
+                if self
+                    .cognates
+                    .insert(id.clone(), cognate.origin.clone())
+                    .is_some()
+                {
                     self.fault(&at, format_args!("cognate `{id}` listed twice"));
+                }
+            }
+            if let Some(name) = &cognate.origin {
+                match entry.origins.iter().find(|o| &o.id == name) {
+                    None => {
+                        self.fault(&at, format_args!("names no origin `{name}` of the entry"));
+                    }
+                    Some(origin) => {
+                        for (letter, sound) in &cognate.sounds {
+                            if let Some(theirs) = origin.sounds.get(letter)
+                                && theirs != sound
+                            {
+                                let what = format!(
+                                    "shows {letter} = {sound}, but its origin `{name}` has {letter} = {theirs}"
+                                );
+                                self.fault(&at, what);
+                            }
+                        }
+                    }
                 }
             }
             if !COGNATE_LANGS.contains(&cognate.lang.as_str()) {
@@ -1518,21 +1572,6 @@ impl Checker<'_> {
             // the entry, not a cognate.
             self.evidence(&at, &cognate.evidence, Accepts::Source);
         }
-        self.origins.clear();
-        if entry.origins.len() == 1 {
-            self.fault(&at, "list two or more `origins`, or none");
-        }
-        for (i, origin) in entry.origins.iter().enumerate() {
-            let at = format!("{at}.origins[{i}]");
-            if !is_kebab(&origin.id) {
-                self.fault(&at, "`id` must be kebab case");
-            }
-            if !self.origins.insert(origin.id.clone()) {
-                self.fault(&at, format_args!("origin `{}` listed twice", origin.id));
-            }
-            self.text(&at, "gloss", &origin.gloss);
-            self.sounds(&at, &entry.root, &origin.sounds);
-        }
         self.sense_ids.clear();
         for (i, word) in entry.words.iter().enumerate() {
             let mut ids = Vec::new();
@@ -1554,8 +1593,10 @@ impl Checker<'_> {
         }
         for (i, word) in entry.words.iter().enumerate() {
             self.word = i;
+            self.word_origin = word.origin.clone();
             self.word(&format!("{at}.words[{i}]"), word);
         }
+        self.word_origin = None;
         for (i, doctrine) in entry.doctrine.iter().enumerate() {
             let at = format!("{at}.doctrine[{i}]");
             if !is_kebab(&doctrine.topic) {
@@ -1730,7 +1771,8 @@ pub fn check_lexicon(
     let mut checker = Checker {
         verses,
         sources: HashSet::new(),
-        cognates: HashSet::new(),
+        cognates: HashMap::new(),
+        word_origin: None,
         origins: HashSet::new(),
         sense_ids: HashMap::new(),
         word: 0,
@@ -3180,6 +3222,59 @@ mod tests {
         .unwrap_err()
         .to_string();
         assert!(error.contains("list two or more `origins`"), "{error}");
+    }
+
+    #[test]
+    fn a_cognate_goes_with_the_origin_of_the_words_naming_it() {
+        let entry = |gharb: &str, arabun: &str| {
+            EREV.replace(
+                r#""summary": "Two older roots spelled alike.","#,
+                r#""summary": "Two older roots spelled alike.",
+                "origins": [
+                    { "id": "evening", "gloss": "evening; mix", "sounds": { "ע": "ġ" } },
+                    { "id": "pledge", "gloss": "pledge", "sounds": { "ע": "ʿ" } }
+                ],"#,
+            )
+            .replace(
+                r#""lemma": "עֶרֶב","#,
+                r#""lemma": "עֶרֶב", "origin": "evening","#,
+            )
+            .replace(
+                r#""lemma": "עָרַב","#,
+                r#""lemma": "עָרַב", "origin": "pledge","#,
+            )
+            .replace(
+                r#""lemma": "עֲרַב","#,
+                r#""lemma": "עֲרַב", "origin": "evening","#,
+            )
+            .replace(
+                r#""id": "ar-gharb","#,
+                &format!(r#""id": "ar-gharb", {gharb}"#),
+            )
+            .replace(
+                r#""id": "ar-arabun","#,
+                &format!(r#""id": "ar-arabun", {arabun}"#),
+            )
+        };
+        check(&entry(r#""origin": "evening","#, r#""origin": "pledge","#)).unwrap();
+        // A cognate may go with no one origin.
+        check(&entry(r#""origin": "evening","#, "")).unwrap();
+
+        let error = check(&entry(r#""origin": "evening","#, r#""origin": "evening","#))
+            .unwrap_err()
+            .to_string();
+        assert!(
+            error.contains("names cognate `ar-arabun` of origin `evening`, not its own `pledge`"),
+            "{error}"
+        );
+        assert!(
+            error.contains("shows ע = ʿ, but its origin `evening` has ע = ġ"),
+            "{error}"
+        );
+        let error = check(&entry(r#""origin": "dusk","#, ""))
+            .unwrap_err()
+            .to_string();
+        assert!(error.contains("names no origin `dusk`"), "{error}");
     }
 
     #[test]
