@@ -222,9 +222,20 @@ fn text(value: &Value, key: &str) -> String {
 /// (see `data/PLACE_OVERRIDES.md`).
 pub const PLACE_OVERRIDES: &str = "place_overrides.json";
 
-/// A position Haqor gives a place: latitude, longitude, kind, label, and
-/// whether it is only an estimate.
-type OverrideLocation = (f64, f64, String, String, bool);
+/// A position Haqor gives a place.
+struct OverrideLocation {
+    latitude: f64,
+    longitude: f64,
+    kind: String,
+    label: String,
+    /// Only Haqor's estimate of a site no one has found.
+    estimated: bool,
+    /// The course or ground it covers, encoded as [`PlaceShape::encode`];
+    /// empty for a point.
+    shape: String,
+    /// The OpenBible.info site (its modern id) whose photographs it keeps.
+    photos: String,
+}
 
 /// Haqor's own identifications of places, which replace OpenBible.info's:
 /// each TIPNR key's locations, likeliest first, with the record name the
@@ -251,13 +262,22 @@ impl PlaceOverrides {
                         path.display()
                     );
                 };
-                locations.push((
+                let shape = text(l, "shape");
+                if !shape.is_empty() && PlaceShape::decode(&shape).is_none() {
+                    bail!(
+                        "a location of {key} in {} with an unreadable shape",
+                        path.display()
+                    );
+                }
+                locations.push(OverrideLocation {
                     latitude,
                     longitude,
-                    text(l, "kind"),
-                    text(l, "label"),
-                    l["estimated"].as_bool().unwrap_or_default(),
-                ));
+                    kind: text(l, "kind"),
+                    label: text(l, "label"),
+                    estimated: l["estimated"].as_bool().unwrap_or_default(),
+                    shape,
+                    photos: text(l, "photos"),
+                });
             }
             if key.is_empty() || locations.is_empty() {
                 bail!(
@@ -710,23 +730,47 @@ pub fn build_names(
                         text(record, "name")
                     );
                 }
-                for (ord, (latitude, longitude, kind, label, estimated)) in
-                    locations.iter().enumerate()
-                {
+                let mut images_of = 0;
+                for (ord, l) in locations.iter().enumerate() {
+                    if !l.photos.is_empty() && !images.contains_key(&l.photos) {
+                        bail!(
+                            "{} keeps the photographs of {}, which OpenBible.info has none of",
+                            text(record, "key"),
+                            l.photos
+                        );
+                    }
+                    for i in images.get(&l.photos).into_iter().flatten() {
+                        image.execute(params![
+                            id,
+                            images_of,
+                            ord as i64,
+                            i.role,
+                            i.description,
+                            i.page_url,
+                            i.thumbnail_url,
+                            i.width,
+                            i.height,
+                            i.credit,
+                            i.license,
+                            i.placeholder
+                        ])?;
+                        images_of += 1;
+                    }
                     location.execute(params![
                         id,
                         ord as i64,
-                        latitude,
-                        longitude,
+                        l.latitude,
+                        l.longitude,
                         None::<i64>,
-                        kind,
-                        label,
-                        "",
-                        estimated
+                        l.kind,
+                        l.label,
+                        l.shape,
+                        l.estimated
                     ])?;
                 }
                 summary.located += 1;
                 summary.overridden += 1;
+                summary.pictured += usize::from(images_of > 0);
                 continue;
             }
             match place_of(record, &places, &keys) {

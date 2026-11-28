@@ -16,6 +16,14 @@ in place of OpenBible.info's identifications, then run `db gen-names` (or
   has found, placed between the places either side of it on its journey. The
   app draws it faintly and marks it as of low certainty. Say in `note` how
   it was placed.
+- `shape`, if given, is the course a river runs or the ground a region
+  covers, as the database keeps it: `line:` or `area:`, then the parts
+  split by `|`, each its points split by `;` and written
+  `longitude,latitude`. A shape that cannot be read fails the build.
+- `photos`, if given, is an OpenBible.info site's modern id (as in
+  `src_texts/OpenBible-Geocoding/images.tsv`) whose photographs the location
+  keeps, where Haqor redraws a place OpenBible.info pictures. An id with no
+  photographs fails the build.
 - `summary`, if given, replaces TIPNR's summary of the record, where it
   is wrong for the place as Haqor places it.
 
@@ -100,3 +108,70 @@ Zelzah" (1 Samuel 10:2), near Ramah where she weeps for her children
 (Jeremiah 31:15). Haqor places it, and Zelzah with it, at Qubur Bani Isra'il
 between Hizma and Geva Binyamin, after Clermont-Ganneau and Macalister, not at
 the traditional tomb by Bethlehem where OpenBible.info places Zelzah.
+
+## Eden and the ark
+
+Eden and the ark's resting place follow Kevin McFarland (intofarlands.com,
+"Eden and the Ark", 2026), who holds that the ark came to rest on Mount
+Aragats, not on Mount Ararat (Ağrı Dağı), and that Aragats is Eden, the
+mountain of God (Ezekiel 28:13-14): "Where Noah stepped off the Ark is where
+Adam was formed from the dust." OpenBible.info places Ararat at the peak of
+Ağrı Dağı and gives Eden, the garden, the Pishon and the Gihon of Eden no site.
+
+The "mountains of Ararat" (Genesis 8:4) are the region, and the ark rested on
+the highest of them, whose tops were the first seen (8:5); Aragats, a massif
+of four peaks about a collapsed caldera, he takes to have stood higher than
+Ararat, a younger volcano. The resting place is Tirinkatar (Kizil Ziyaret, "the
+place of pilgrimage"), a hill and meadow at about 2,850 m on the south slope
+by the sources of the Amberd, where he reports a soil mark the shape of an
+ark, about 155 m long. He withholds its exact position, so the record is
+placed at Tirinkatar's (Wikidata). The kingdom of Ararat of the later books is
+kept as a second location, with OpenBible.info's outline of Urartu.
+
+Eden is placed in the middle of the caldera. The garden, "eastward in Eden"
+(Genesis 2:8), McFarland puts "towards the top of the mountain", on ground
+that is not "a steep, jagged peak", but at no site; it is added as an estimate
+on the floor of the caldera, which opens to the east, at its lowest, where the
+river that watered the garden parted (2:10).
+
+Of the rivers, the Pishon is the Rioni, the Phasis of Colchis, whose gold is
+Havilah's; and the Gihon the Araxes, about the land of the Kassites, which he
+takes for Cush; the Hiddekel is the Tigris. TIPNR gives the Gihon of Eden and
+the spring of Jerusalem where Solomon was anointed one record, so the spring
+is split from it and keeps OpenBible.info's site.
+
+McFarland does not claim that the four rise at Aragats today; the text says
+that a river went out of Eden to water the garden and from there parted into
+four heads (2:10). Each river is drawn with its course before the flood, from
+the mountain itself, as its first location, so that it is the one shown. As on
+McFarland's map of the four rivers of Aragats, the four heads part in the
+middle of the caldera, among the four peaks, and run down the four ravines
+that carry most of the water falling on the summit: north, north-west, east
+and south. From the foot of the mountain each goes on to where it first meets
+the river it became, then on down that river; which head became which river
+is the matching that climbs least without any two heads crossing. The courses
+are estimated by the haqor app's `tool/build_eden_courses.dart` over its
+Terrain Tiles relief: off the mountain, as the water runs, and beyond it as
+the way of least climbing (a metre climbed costs fifty metres of length).
+
+The Gihon takes the east ravine, the caldera's outlet, which carries most of
+the summit's water, and alone runs downhill all the way, 87 km to the Araxes
+in the Ararat plain. Over today's land the Pishon, by the north ravine, must
+climb about 1,200 m to reach the Rioni below Kutaisi; the Euphrates, by the
+north-west ravine and round the west of the mountain, about 1,500 m to reach
+its head by Diyadin; and the Hiddekel, by the south ravine, west of Mount
+Ararat and past Lake Van, about 1,950 m to reach the Tigris between Hasankeyf
+and Cizre: the land, on this reading, was reshaped by the flood, as a canyon
+shows land can be; the courses are a theoretical approximation, not a survey.
+The Pishon's and the Gihon's pins are where they meet the Rioni and the
+Araxes, and those rivers are drawn only from there down: above, their courses
+are the land's since the flood, and the Araxes's, from the Bingöl mountains,
+would cross the heads of the Euphrates and the Hiddekel. The Tigris too is
+drawn only from where the Hiddekel meets it, below Hasankeyf, not from its
+head at Lake Hazar; its pin stays OpenBible.info's, so it keeps its place in
+the later books. The Euphrates, met at its head, is drawn whole. The Euphrates and the Tigris keep
+OpenBible.info's pins and courses below the junction, and the Tigris its
+photograph, so they keep their places in the later books.
+
+The places page's "Before the flood" chip shows these places alone: Eden, the
+garden, the four rivers and Ararat, on the Armenian highlands.
