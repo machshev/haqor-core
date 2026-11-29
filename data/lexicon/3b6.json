@@ -1,0 +1,99 @@
+{
+  "id": "3b6",
+  "root": "עבט",
+  "status": "draft",
+  "created": "2026-11-29",
+  "updated": "2026-11-29",
+  "gloss": "pledge, borrow, lend",
+  "summary": "A borrower gives a pledge as security. The verb describes borrowing on security and extending a loan.",
+  "words": [
+    {
+      "lemma": "עֲבוֹט",
+      "pos": "noun",
+      "gloss": "pledge",
+      "bdb": [
+        "p.ae.ab"
+      ],
+      "gender": "m",
+      "senses": [
+        {
+          "id": "pledge",
+          "gloss": "pledge",
+          "definition": "An article given as security for a loan. A poor man’s pledged garment must be returned by sunset so he can sleep in it.",
+          "evidence": [
+            {
+              "ref": "Deu.24.10",
+              "role": "defining"
+            },
+            {
+              "ref": "Deu.24.11",
+              "role": "example"
+            },
+            {
+              "ref": "Deu.24.12",
+              "role": "example"
+            },
+            {
+              "ref": "Deu.24.13",
+              "role": "example"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "עָבַט",
+      "pos": "verb",
+      "gloss": "borrow or lend on pledge",
+      "bdb": [
+        "p.ae.ad"
+      ],
+      "stems": [
+        {
+          "stem": "hiphil",
+          "gloss": "lend",
+          "senses": [
+            {
+              "id": "lend",
+              "gloss": "lend",
+              "definition": "To advance a loan to someone in need. Israel is urged to lend enough to meet the borrower’s lack.",
+              "evidence": [
+                {
+                  "ref": "Deu.15.6",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Deu.15.8",
+                  "role": "example"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "qal",
+          "gloss": "borrow on pledge",
+          "senses": [
+            {
+              "id": "borrow-on-pledge",
+              "gloss": "borrow on pledge",
+              "definition": "To borrow on security or take a pledge in a lending transaction. The creditor must wait outside the borrower’s house.",
+              "evidence": [
+                {
+                  "ref": "Deu.15.6",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Deu.24.10",
+                  "role": "example"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cognates": [],
+  "doctrine": []
+}
