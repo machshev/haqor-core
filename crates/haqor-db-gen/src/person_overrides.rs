@@ -18,7 +18,8 @@ const RELATIONS: [&str; 5] = ["father", "mother", "sibling", "partner", "child"]
 const FLAGS: [&str; 7] = ["", "a", "d", "f", "?", "m", "s"];
 
 /// Amend TIPNR's records as `person_overrides.json` says: an entry's
-/// `description` and `summary` replace its record's, and its `links` all of
+/// `description`, `summary` and other `names` replace its record's, and its
+/// `links` all of
 /// the record's links, each naming the other record by key; or else `unlink`
 /// drops the links it names (by relation and key) and `link` adds links after
 /// those left. Returns how many records were amended.
@@ -70,6 +71,26 @@ fn amend_from(json: &Value, at: &str, records: &mut [Value]) -> Result<usize> {
                 bail!("{key} in {at} needs a summary of whole lines");
             }
             record["summary"] = lines.join("\n").into();
+            amended = true;
+        }
+        if let Some(names) = entry["names"].as_array() {
+            let mut out: Vec<Value> = Vec::new();
+            for other in names {
+                let (name, kind) = (
+                    other["name"].as_str().unwrap_or_default().trim(),
+                    other["kind"].as_str().unwrap_or_default(),
+                );
+                if name.is_empty()
+                    || record["name"] == name
+                    || !crate::other_names::KINDS.contains(&kind)
+                    || out.iter().any(|o| o["name"] == name)
+                {
+                    bail!("{key} in {at} has an unreadable other name: {other}");
+                }
+                let note = other["note"].as_str().unwrap_or_default();
+                out.push(json!({"name": name, "kind": kind, "note": note}));
+            }
+            record["other_names"] = out.into();
             amended = true;
         }
         // A link as the records keep it: the other record by its id.
@@ -174,6 +195,35 @@ mod tests {
         .unwrap();
         assert_eq!(records[1]["summary"], "A woman");
         assert_eq!(records[0]["links"].as_array().unwrap().len(), 2);
+    }
+
+    #[test]
+    fn other_names_replace_those_the_record_had() {
+        let amend = |names: Value| {
+            amend_with(json!([{"key": "Adam@Gen.2.19", "name": "Adam", "names": names}]))
+        };
+        let records = amend(json!([
+            {"name": "Man", "kind": "also", "note": "Genesis 5:2"},
+            {"name": "Adham", "kind": "spelling"},
+        ]))
+        .unwrap();
+        assert_eq!(
+            records[0]["other_names"],
+            json!([
+                {"name": "Man", "kind": "also", "note": "Genesis 5:2"},
+                {"name": "Adham", "kind": "spelling", "note": ""},
+            ])
+        );
+        // None at all is something to say; a wrong one is not.
+        assert_eq!(amend(json!([])).unwrap()[0]["other_names"], json!([]));
+        for names in [
+            json!([{"name": "Adam", "kind": "also"}]),
+            json!([{"name": "Man", "kind": "nickname"}]),
+            json!([{"name": " ", "kind": "also"}]),
+            json!([{"name": "Man", "kind": "also"}, {"name": "Man", "kind": "earlier"}]),
+        ] {
+            assert!(amend(names.clone()).is_err(), "{names}");
+        }
     }
 
     #[test]

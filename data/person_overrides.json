@@ -87,6 +87,7 @@
     {
       "key": "Kenan@Gen.5.9",
       "name": "Kenan",
+      "names": [{"name": "Cainan", "kind": "spelling", "note": "Luke 3:37"}],
       "description": "Son of Enosh, the fourth from Adam, before the flood",
       "summary": [
         "Son of Enosh; father of Mahalalel at 70; he lived 910 years (Genesis 5:9-14).",
@@ -331,6 +332,7 @@
     {
       "key": "Abraham@Gen.11.26",
       "name": "Abraham",
+      "names": [{"name": "Abram", "kind": "earlier", "note": "until God named him Abraham (Genesis 17:5)"}],
       "description": "Son of Terah, called by Yahweh out of Ur; father of Isaac, and of many nations",
       "summary": [
         "Son of Terah, of the line of Shem and Eber, at first named Abram; his family was from Ur of the Chaldeans (Genesis 11:26-31).",
@@ -431,7 +433,7 @@
     { "key": "Gomer@Gen.10.2", "name": "Gomer", "description": "Son of Japheth; father of Ashkenaz, Riphath and Togarmah" },
     { "key": "Magog@Gen.10.2", "name": "Magog", "description": "Son of Japheth, grandson of Noah" },
     { "key": "Madai@Gen.10.2", "name": "Madai", "description": "Son of Japheth, grandson of Noah" },
-    { "key": "Javan@Gen.10.2", "name": "Javan", "description": "Son of Japheth; father of Elishah and Tarshish, the Kittim and the Dodanim" },
+    { "key": "Javan@Gen.10.2", "name": "Javan", "names": [], "description": "Son of Japheth; father of Elishah and Tarshish, the Kittim and the Dodanim" },
     { "key": "Tubal@Gen.10.2", "name": "Tubal", "description": "Son of Japheth, grandson of Noah" },
     { "key": "Meshech@Gen.10.2", "name": "Meshech", "description": "Son of Japheth, grandson of Noah" },
     { "key": "Tiras@Gen.10.2", "name": "Tiras", "description": "Son of Japheth, grandson of Noah" },
@@ -500,6 +502,7 @@
     {
       "key": "Jesus@Isa.7.14",
       "name": "Jesus",
+      "names": [{"name": "Christ", "kind": "also", "note": "the anointed, the Messiah (Matthew 16:16; John 1:41)"}, {"name": "Immanuel", "kind": "also", "note": "\"God with us\" (Isaiah 7:14; Matthew 1:23)"}],
       "note": "TIPNR made Joseph his father. His Father is God (Luke 1:35); Joseph was his father 'as was supposed' (Luke 3:23), which Joseph's link to him says with the flag s.",
       "description": "The Son of God, born of Mary; the Christ, son of David and of Abraham",
       "summary": [
@@ -547,6 +550,7 @@
     {
       "key": "LORD@Gen.1.1",
       "name": "LORD",
+      "names": [{"name": "Yah", "kind": "spelling", "note": "the short form (Exodus 15:2; Psalm 68:4)"}, {"name": "God", "kind": "also", "note": "Elohim (Genesis 1:1)"}, {"name": "God Almighty", "kind": "also", "note": "El Shaddai (Genesis 17:1; Exodus 6:3)"}, {"name": "Most High", "kind": "also", "note": "Elyon (Genesis 14:18-22)"}, {"name": "Lord", "kind": "also", "note": "Adonai (Genesis 15:2)"}],
       "note": "The two the text calls 'of God' by name in a line of descent: Adam, whom he formed (Luke 3:38; flag m), and Jesus, his Son (Luke 1:35). Only links are given; TIPNR's description and summary stand.",
       "links": [
         ["child", "Adam@Gen.2.19", "m"],
@@ -557,6 +561,7 @@
     {
       "key": "Sarah@Gen.11.29",
       "name": "Sarah",
+      "names": [{"name": "Sarai", "kind": "earlier", "note": "until God named her Sarah (Genesis 17:15)"}],
       "description": "Daughter of Terah and wife of Abraham; mother of Isaac",
       "summary": [
         "Wife of Abraham, and his father's daughter though not his mother's (Genesis 11:29; 20:12). At first named Sarai; God named her Sarah, and said kings of peoples would come from her (Genesis 17:15-16).",
@@ -628,6 +633,7 @@
     {
       "key": "Esau@Gen.25.25",
       "name": "Esau",
+      "names": [{"name": "Edom", "kind": "also", "note": "\"red\", from the red stew (Genesis 25:30; 36:1)"}],
       "description": "Firstborn of Isaac and Rebekah, twin of Jacob; also called Edom",
       "summary": [
         "Firstborn of Isaac and Rebekah, the elder twin of Jacob; he came out red and hairy, and became a skilful hunter (Genesis 25:25-27).",
@@ -640,6 +646,7 @@
     {
       "key": "Israel@Gen.25.26",
       "name": "Israel",
+      "names": [{"name": "Jacob", "kind": "earlier", "note": "his name from birth, used beside Israel to the end (Genesis 25:26; 32:28)"}, {"name": "Jeshurun", "kind": "also", "note": "of the nation (Deuteronomy 32:15; Isaiah 44:2)"}],
       "note": "TIPNR names the record Israel; he is Jacob, and the nation that bears his name is tagged to the same record.",
       "description": "Jacob, son of Isaac and Rebekah, whom God named Israel; father of the twelve tribes",
       "summary": [
@@ -747,6 +754,7 @@
     {
       "key": "Ram@Rut.4.19",
       "name": "Ram",
+      "names": [{"name": "Aram", "kind": "spelling", "note": "Matthew 1:3-4"}],
       "note": "TIPNR dated him to the united monarchy and gave him Ephrathah for a mother. He is of the generations in Egypt, and his mother is not named.",
       "description": "Son of Hezron, of Judah, in Egypt; father of Amminadab",
       "summary": [
@@ -778,6 +786,7 @@
     {
       "key": "Salmon@Rut.4.20",
       "name": "Salmon",
+      "names": [{"name": "Salmah", "kind": "spelling", "note": "Ruth 4:20"}, {"name": "Salma", "kind": "spelling", "note": "1 Chronicles 2:11"}],
       "description": "Son of Nahshon, of Judah; husband of Rahab and father of Boaz",
       "summary": [
         "Son of Nahshon and father of Boaz; his name is also written Salmah and Salma (Ruth 4:20-21; 1 Chronicles 2:11).",
@@ -905,7 +914,7 @@
     },
     { "key": "Eliab@1Sa.16.6", "name": "Eliab", "description": "Firstborn of Jesse, eldest brother of David", "unlink": [["mother", "Nahash@2Sa.17.25"], ["sibling", "Abigail@2Sa.17.25"]], "link": [["sibling", "Abigail@2Sa.17.25", ""]] },
     { "key": "Abinadab@1Sa.16.8", "name": "Abinadab", "description": "Second son of Jesse, brother of David", "unlink": [["mother", "Nahash@2Sa.17.25"], ["sibling", "Abigail@2Sa.17.25"]], "link": [["sibling", "Abigail@2Sa.17.25", ""]] },
-    { "key": "Shimeah@1Sa.16.9", "name": "Shimeah", "description": "Third son of Jesse, brother of David; also called Shammah and Shimea", "unlink": [["mother", "Nahash@2Sa.17.25"], ["sibling", "Abigail@2Sa.17.25"]], "link": [["sibling", "Abigail@2Sa.17.25", ""]] },
+    { "key": "Shimeah@1Sa.16.9", "name": "Shimeah", "names": [{"name": "Shammah", "kind": "also", "note": "1 Samuel 16:9; 17:13"}, {"name": "Shimea", "kind": "spelling", "note": "1 Chronicles 2:13"}, {"name": "Shimei", "kind": "spelling", "note": "2 Samuel 21:21"}], "description": "Third son of Jesse, brother of David; also called Shammah and Shimea", "unlink": [["mother", "Nahash@2Sa.17.25"], ["sibling", "Abigail@2Sa.17.25"]], "link": [["sibling", "Abigail@2Sa.17.25", ""]] },
     { "key": "Nethanel@1Ch.2.14", "name": "Nethanel", "description": "Fourth son of Jesse, brother of David", "unlink": [["mother", "Nahash@2Sa.17.25"], ["sibling", "Abigail@2Sa.17.25"]], "link": [["sibling", "Abigail@2Sa.17.25", ""]] },
     { "key": "Raddai@1Ch.2.14", "name": "Raddai", "description": "Fifth son of Jesse, brother of David", "unlink": [["mother", "Nahash@2Sa.17.25"], ["sibling", "Abigail@2Sa.17.25"]], "link": [["sibling", "Abigail@2Sa.17.25", ""]] },
     { "key": "Ozem@1Ch.2.15", "name": "Ozem", "description": "Sixth son of Jesse, brother of David", "unlink": [["mother", "Nahash@2Sa.17.25"], ["sibling", "Abigail@2Sa.17.25"]], "link": [["sibling", "Abigail@2Sa.17.25", ""]] },
@@ -979,7 +988,7 @@
     { "key": "Zebulun@Gen.30.20", "name": "Zebulun", "description": "Tenth son of Jacob, by Leah; father of the tribe of Zebulun" },
     { "key": "Dinah@Gen.30.21", "name": "Dinah", "description": "Daughter of Jacob and Leah" },
     { "key": "Joseph@Gen.30.24", "name": "Joseph", "description": "Eleventh son of Jacob, Rachel's firstborn; sold into Egypt, where he ruled under Pharaoh" },
-    { "key": "Benjamin@Gen.35.18", "name": "Benjamin", "description": "Twelfth son of Jacob, by Rachel, who died bearing him; father of the tribe of Benjamin" },
+    { "key": "Benjamin@Gen.35.18", "name": "Benjamin", "names": [{"name": "Ben-oni", "kind": "earlier", "note": "the name Rachel gave him as she died; his father called him Benjamin (Genesis 35:18)"}], "description": "Twelfth son of Jacob, by Rachel, who died bearing him; father of the tribe of Benjamin" },
 
     { "key": "Bath-shua@Gen.38.2", "name": "Bath-shua", "description": "Daughter of Shua the Canaanite; wife of Judah, mother of Er, Onan and Shelah" },
     { "key": "Er@Gen.38.3", "name": "Er", "description": "Firstborn of Judah, husband of Tamar; he died in Canaan" },
@@ -991,7 +1000,7 @@
     { "key": "Caleb@1Ch.2.9", "name": "Caleb", "description": "Son of Hezron, brother of Ram; also called Chelubai" },
     { "key": "Segub@1Ch.2.21", "name": "Segub", "description": "Son of Hezron by the daughter of Machir; father of Jair" },
     { "key": "Ashhur@1Ch.2.24", "name": "Ashhur", "description": "Son of Hezron by Abijah, born after his father's death; father of Tekoa" },
-    { "key": "Abiah@1Ch.2.24", "name": "Abiah", "description": "Abijah, wife of Hezron; mother of Ashhur" },
+    { "key": "Abiah@1Ch.2.24", "name": "Abiah", "names": [{"name": "Abijah", "kind": "spelling", "note": "1 Chronicles 2:24"}], "description": "Abijah, wife of Hezron; mother of Ashhur" },
     { "key": "Ram@1Ch.2.25", "name": "Ram", "description": "Firstborn of Jerahmeel, grandson of Hezron" },
     { "key": "Elisheba@Exo.6.23", "name": "Elisheba", "description": "Daughter of Amminadab, sister of Nahshon; wife of Aaron" },
     { "key": "Salma@1Ch.2.51", "name": "Salma", "description": "Of Caleb's line through Hur; called the father of Bethlehem" },
@@ -1004,6 +1013,23 @@
     { "key": "Abital@2Sa.3.4", "name": "Abital", "description": "Wife of David; mother of Shephatiah" },
     { "key": "Eglah@2Sa.3.5", "name": "Eglah", "description": "Wife of David; mother of Ithream" },
     { "key": "Bathsheba@2Sa.11.3", "name": "Bathsheba", "description": "Daughter of Eliam, wife of Uriah the Hittite and then of David; mother of Solomon" },
-    { "key": "Tamar@2Sa.13.1", "name": "Tamar", "description": "Daughter of David and Maacah, sister of Absalom" }
+    { "key": "Tamar@2Sa.13.1", "name": "Tamar", "description": "Daughter of David and Maacah, sister of Absalom" },
+    { "key": "Solomon@2Sa.5.14", "name": "Solomon", "names": [{"name": "Jedidiah", "kind": "also", "note": "\"beloved of Yah\", the name Yahweh sent by Nathan (2 Samuel 12:25)"}] },
+    { "key": "Joshua@Exo.17.9", "name": "Joshua", "names": [{"name": "Hoshea", "kind": "earlier", "note": "until Moses named him Joshua (Numbers 13:8, 16)"}, {"name": "Jeshua", "kind": "spelling", "note": "Nehemiah 8:17"}] },
+    { "key": "Gideon@Jdg.6.11", "name": "Gideon", "names": [{"name": "Jerubbaal", "kind": "also", "note": "\"let Baal contend\", from the day he broke down Baal's altar (Judges 6:32)"}, {"name": "Jerubbesheth", "kind": "spelling", "note": "of Jerubbaal (2 Samuel 11:21)"}] },
+    { "key": "Naomi@Rut.1.2", "name": "Naomi", "names": [{"name": "Mara", "kind": "also", "note": "\"bitter\", the name she asked to be called (Ruth 1:20)"}] },
+    { "key": "Esther@Est.2.7", "name": "Esther", "names": [{"name": "Hadassah", "kind": "also", "note": "Esther 2:7"}] },
+    { "key": "Daniel@Ezk.14.14", "name": "Daniel", "names": [{"name": "Belteshazzar", "kind": "also", "note": "the name given him in Babylon (Daniel 1:7)"}] },
+    { "key": "Hananiah@Dan.1.6", "name": "Hananiah", "names": [{"name": "Shadrach", "kind": "also", "note": "the name given him in Babylon (Daniel 1:7)"}] },
+    { "key": "Mishael@Dan.1.6", "name": "Mishael", "names": [{"name": "Meshach", "kind": "also", "note": "the name given him in Babylon (Daniel 1:7)"}] },
+    { "key": "Azariah@Dan.1.6", "name": "Azariah", "names": [{"name": "Abednego", "kind": "also", "note": "the name given him in Babylon (Daniel 1:7)"}] },
+    { "key": "Jehoiakim@2Ki.23.34", "name": "Jehoiakim", "names": [{"name": "Eliakim", "kind": "earlier", "note": "until Pharaoh Neco made him king and changed his name (2 Kings 23:34)"}] },
+    { "key": "Zedekiah@2Ki.24.17", "name": "Zedekiah", "names": [{"name": "Mattaniah", "kind": "earlier", "note": "until the king of Babylon made him king and changed his name (2 Kings 24:17)"}] },
+    { "key": "Jehoiachin@2Ki.24.6", "name": "Jehoiachin", "names": [{"name": "Jeconiah", "kind": "also", "note": "1 Chronicles 3:16; Jeremiah 24:1"}, {"name": "Coniah", "kind": "also", "note": "Jeremiah 22:24"}, {"name": "Jechoniah", "kind": "spelling", "note": "Matthew 1:11-12"}] },
+    { "key": "Uzziah@2Ki.14.21", "name": "Uzziah", "names": [{"name": "Azariah", "kind": "also", "note": "2 Kings 14:21; 15:1"}] },
+    { "key": "Jethro@Exo.2.18", "name": "Jethro", "names": [{"name": "Reuel", "kind": "also", "note": "Exodus 2:18"}, {"name": "Jether", "kind": "spelling", "note": "Exodus 4:18"}] },
+    { "key": "Merab@1Sa.14.49", "name": "Merab", "names": [] },
+    { "key": "Peter@Mat.4.18", "name": "Peter", "names": [{"name": "Simon", "kind": "earlier", "note": "his name before Jesus named him Peter, used beside it afterwards (Mark 3:16; John 1:42)"}, {"name": "Simeon", "kind": "spelling", "note": "of Simon (Acts 15:14)"}, {"name": "Cephas", "kind": "also", "note": "the Aramaic of Peter, \"rock\" (John 1:42)"}] },
+    { "key": "Paul@Act.7.58", "name": "Paul", "names": [{"name": "Saul", "kind": "also", "note": "\"Saul, who is also Paul\" (Acts 13:9)"}] }
   ]
 }

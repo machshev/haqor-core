@@ -20,6 +20,9 @@ Each entry of `people` amends one TIPNR record, a person or other named thing
   this one from the others: whose son, of which line.
 - `summary`, if given, replaces TIPNR's: a list of lines, each a sentence or
   two of what the text says, with the verses that say it.
+- `names`, if given, replace the other names the record goes by (see below):
+  each a `name`, a `kind` and, if wanted, a `note` saying where the text
+  gives the name, or how. An empty list says it has none.
 - `links`, if given, replace all of the record's links. Each is
   `[relation, key, flag]`: `relation` one of `father`, `mother`, `sibling`,
   `partner`, `child`; `key` the other record's; `flag` TIPNR's `a` (an
@@ -34,11 +37,45 @@ Each entry of `people` amends one TIPNR record, a person or other named thing
   to add already is.
 
 A build fails if an entry's key matches no record, its name differs, it amends
-nothing, or a link names an unknown relation, flag or record.
+nothing, a link names an unknown relation, flag or record, or another name has
+an unknown kind or is the record's own.
 
 Say what the text says and cite it. A tradition the text does not carry may be
 named as one, with its source, where a reader is likely to meet it; it is not
 recorded as a link.
+
+## Other names
+
+A record has one name, and many people have two: a name changed (Abram to
+Abraham), another name borne beside the first (Solomon, Jedidiah), or one name
+spelled two ways (Kenan, Cainan). The build keeps them in `name_other`, each
+with its `kind`:
+
+- `earlier`, a name borne before the record's own: Abram, Sarai, Hoshea;
+- `later`, a name taken after it;
+- `also`, another name borne beside it: Edom, Jedidiah, Belteshazzar;
+- `spelling`, the same name written otherwise: Cainan, Salma.
+
+The app shows them under the person's description, and lists under "others
+of the same name" every record sharing any of them, so the Jacob of Matthew
+1:15 finds the patriarch, whose record is named Israel.
+
+Without an entry here a record's other names are read from TIPNR: the first
+English name of each Hebrew form it marks as a name (`also`) or as a spelling,
+Aramaic or Septuagint form (`spelling`), then the names its summary gives
+Greek for ("Peter, or Simon, or Cephas"). Gentilics, titles and paraphrases
+("Israelite", "Caesar", "the man") are left out. That finds some 280 names,
+most of them the variants of parallel passages (Araunah and Ornan, Eshbaal
+and Ish-bosheth). It cannot tell an earlier name from another name, and it
+repeats what TIPNR conflates, so the well-known ones are given by hand, each
+with the verse: `names` in an entry replaces TIPNR's list whole.
+
+- Jehoiachin's Shallum is left out: the Shallum of Jeremiah 22:11 is
+  Jehoahaz, Josiah's son.
+- Merab's "Michal" (2 Samuel 21:8) and Javan's "Greek" are left out.
+- Luke 3's variant spellings of Ram and Salmon (Admin, Arni, Sala) are left
+  out; Matthew's Aram and the Hebrew Salmah and Salma are given.
+- Yahweh's titles are given by the Hebrew behind each.
 
 ## Adam to Abraham
 

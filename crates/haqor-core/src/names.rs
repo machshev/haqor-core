@@ -192,6 +192,18 @@ fn round(degrees: f64) -> f64 {
     (degrees * 1e5).round() / 1e5
 }
 
+/// Another name a person or thing goes by.
+#[derive(Clone, Debug, PartialEq)]
+pub struct OtherName {
+    pub name: String,
+    /// `earlier` (a name borne before the record's own: Abram), `later` (one
+    /// taken after it), `also` (another name borne beside it: Jedidiah) or
+    /// `spelling` (the same name written otherwise: Cainan).
+    pub kind: String,
+    /// Where the text gives the name, or how; may be empty.
+    pub note: String,
+}
+
 /// A person, place or other named thing, with all the build knows of it.
 #[derive(Clone, Debug, PartialEq)]
 pub struct NameEntity {
@@ -200,6 +212,9 @@ pub struct NameEntity {
     pub category: String,
     /// What the text says of it, a sentence a line.
     pub text: String,
+    /// The other names it goes by: an earlier or later name, another name,
+    /// another spelling.
+    pub other_names: Vec<OtherName>,
     pub forms: Vec<NameForm>,
     pub links: Vec<NameLink>,
     /// The likeliest first; empty for all but places.

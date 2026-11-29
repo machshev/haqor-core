@@ -25,6 +25,7 @@ mod murdock;
 mod names;
 mod occurrences;
 mod oshb;
+mod other_names;
 mod outlines;
 mod person_overrides;
 mod peshitta_greek;

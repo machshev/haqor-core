@@ -34,6 +34,7 @@ pub const SCHEMA: &str = "
 DROP TABLE IF EXISTS name_entity;
 DROP TABLE IF EXISTS name_form;
 DROP TABLE IF EXISTS name_link;
+DROP TABLE IF EXISTS name_other;
 DROP TABLE IF EXISTS name_location;
 DROP TABLE IF EXISTS name_image;
 DROP TABLE IF EXISTS word_name;
@@ -82,6 +83,20 @@ CREATE TABLE name_link(
     relation  TEXT    NOT NULL,
     other_id  INTEGER NOT NULL,
     flag      TEXT    NOT NULL,
+    PRIMARY KEY(entity_id, ord)
+) WITHOUT ROWID;
+
+-- The other names a person or thing goes by. `kind` is earlier (a name
+-- borne before the record's own: Abram), later (one taken after it), also
+-- (another name borne beside it: Jedidiah) or spelling (the same name
+-- written otherwise: Cainan); `note` says where the text gives it, or is
+-- empty.
+CREATE TABLE name_other(
+    entity_id INTEGER NOT NULL,
+    ord       INTEGER NOT NULL,
+    name      TEXT    NOT NULL,
+    kind      TEXT    NOT NULL,
+    note      TEXT    NOT NULL,
     PRIMARY KEY(entity_id, ord)
 ) WITHOUT ROWID;
 
@@ -179,6 +194,8 @@ CREATE TABLE word_sense(
 const INDEXES: &str = "
 CREATE INDEX idx_word_name_entity ON word_name(entity_id, ref);
 CREATE INDEX idx_name_link_other ON name_link(other_id);
+CREATE INDEX idx_name_other_name ON name_other(name COLLATE NOCASE);
+CREATE INDEX idx_name_entity_name ON name_entity(name COLLATE NOCASE);
 CREATE INDEX idx_sense_lexeme ON sense(lexeme_id);
 CREATE INDEX idx_surface_sense_sense ON surface_sense(sense_id);
 CREATE INDEX idx_word_sense_sense ON word_sense(sense_id);
@@ -597,6 +614,12 @@ pub fn build_names(
         .map(serde_json::from_str)
         .collect::<serde_json::Result<_>>()
         .context("reading the prepared TIPNR records")?;
+    // The other names TIPNR's own records give, before Haqor amends them.
+    for record in &mut records {
+        if record["kind"] != "place" {
+            record["other_names"] = crate::other_names::derive(record).into();
+        }
+    }
     let (splits, added_words) = amend_records(place_overrides, &mut records)?;
     let amended = crate::person_overrides::amend(person_overrides, &mut records)?;
     info!(
@@ -743,6 +766,9 @@ pub fn build_names(
             "INSERT INTO name_link(entity_id, ord, relation, other_id, flag) \
              VALUES (?1, ?2, ?3, ?4, ?5)",
         )?;
+        let mut other_name = tx.prepare(
+            "INSERT INTO name_other(entity_id, ord, name, kind, note) VALUES (?1, ?2, ?3, ?4, ?5)",
+        )?;
         let mut location = tx.prepare(
             "INSERT INTO name_location(entity_id, ord, latitude, longitude, confidence, kind, \
              label, shape, estimated) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9)",
@@ -797,6 +823,20 @@ pub fn build_names(
                     bail!("an unreadable link of TIPNR record {id}: {l}");
                 };
                 link.execute(params![id, ord as i64, relation, other as i64, flag])?;
+            }
+            for (ord, o) in record["other_names"]
+                .as_array()
+                .into_iter()
+                .flatten()
+                .enumerate()
+            {
+                other_name.execute(params![
+                    id,
+                    ord as i64,
+                    text(o, "name"),
+                    text(o, "kind"),
+                    text(o, "note"),
+                ])?;
             }
             if text(record, "kind") != "place" {
                 continue;
@@ -1391,6 +1431,21 @@ mod tests {
         let noah = links("Noah", "%built the ark%");
         assert_eq!(noah.len(), 4, "{noah:?}");
         assert!(noah.iter().all(|l| l.0 != "partner"), "{noah:?}");
+        // Other names: Haqor's for Abraham, TIPNR's own for Ornan.
+        let others = |name: &str| -> Vec<(String, String)> {
+            db.prepare(
+                "SELECT o.name, o.kind FROM name_other o JOIN name_entity e USING(entity_id) \
+                 WHERE e.name = ?1 ORDER BY e.entity_id, o.ord",
+            )
+            .unwrap()
+            .query_map([name], |row| Ok((row.get(0)?, row.get(1)?)))
+            .unwrap()
+            .collect::<rusqlite::Result<_>>()
+            .unwrap()
+        };
+        assert_eq!(others("Abraham"), [("Abram".into(), "earlier".into())]);
+        assert_eq!(others("Ornan"), [("Araunah".into(), "also".into())]);
+        assert!(others("Augustus").is_empty());
         // David's mother is not named, nor Jesse's wife; Rahab bore Boaz.
         let david = links("David", "Youngest son of Jesse%");
         assert!(david.iter().all(|l| l.0 != "mother"), "{david:?}");

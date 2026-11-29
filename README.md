@@ -321,7 +321,11 @@ their family links: Adam the first man, with Yahweh as his maker (Luke 3:38);
 Noah with no named wife, where TIPNR had Naamah of Genesis 4:22; Jesus the
 Son of God, and of Joseph "as was supposed" (Luke 3:23); the two
 Enochs and the two Lamechs told apart. See `data/PERSON_OVERRIDES.md`.
-`Bible::namesakes` lists the other records of a record's name.
+A record also keeps the other names it goes by (`name_other`): an earlier or
+later name (Abram, Hoshea), another name (Jedidiah, Cephas) or another
+spelling (Cainan), read from TIPNR's forms and corrected in the same file.
+`Bible::namesakes` lists the other records sharing a record's name or any of
+those.
 
 38,720 words name one of 4,247 records, 4,759 New Testament verses name
 one, and 1,005 places have a position. 259,392 words have one of 6,714 senses: `surface_sense` gives each surface

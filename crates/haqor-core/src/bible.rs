@@ -7048,10 +7048,28 @@ impl Bible {
                 });
             }
         }
+        let other_names = if self.has_table("name_other")? {
+            self.db
+                .prepare_cached(
+                    "SELECT name, kind, note FROM data.name_other \
+                     WHERE entity_id = ?1 ORDER BY ord",
+                )?
+                .query_map([id], |row| {
+                    Ok(crate::names::OtherName {
+                        name: row.get(0)?,
+                        kind: row.get(1)?,
+                        note: row.get(2)?,
+                    })
+                })?
+                .collect::<rusqlite::Result<Vec<_>>>()?
+        } else {
+            Vec::new()
+        };
         Ok(Some(crate::names::NameEntity {
             summary,
             category,
             text,
+            other_names,
             forms,
             links,
             locations: self.name_locations(id)?,
@@ -7059,21 +7077,39 @@ impl Bible {
         }))
     }
 
-    /// The other records bearing the name of the record `id`, so a reader can
-    /// tell one Enoch from the other: those of its own kind first (the other
-    /// people of a person's name, then the places), each in the order of
-    /// their ids, which is TIPNR's.
+    /// The other records bearing the name of the record `id`, or any of the
+    /// other names it goes by, as their own name or one of their others, so a
+    /// reader can tell one Enoch from the other, and finds Jacob under Israel:
+    /// those of the record's own name first, then those of its own kind (the
+    /// other people of a person's name, then the places), each in the order
+    /// of their ids, which is TIPNR's.
     pub fn namesakes(&self, id: u32) -> rusqlite::Result<Vec<crate::names::NameSummary>> {
         if !self.has_table("name_entity")? {
             return Ok(Vec::new());
         }
+        // A database built before records had other names has only their own.
+        let (mine, theirs) = if self.has_table("name_other")? {
+            (
+                "UNION SELECT name FROM data.name_other WHERE entity_id = ?1",
+                "UNION SELECT entity_id FROM data.name_other \
+                 WHERE name COLLATE NOCASE IN (SELECT name FROM mine)",
+            )
+        } else {
+            ("", "")
+        };
         self.db
-            .prepare_cached(
-                "SELECT o.entity_id, o.name, o.kind, o.description, o.origin, o.occurrences \
+            .prepare_cached(&format!(
+                "WITH mine(name) AS ( \
+                   SELECT name FROM data.name_entity WHERE entity_id = ?1 {mine}), \
+                 theirs(id) AS ( \
+                   SELECT entity_id FROM data.name_entity \
+                   WHERE name COLLATE NOCASE IN (SELECT name FROM mine) {theirs}) \
+                 SELECT o.entity_id, o.name, o.kind, o.description, o.origin, o.occurrences \
                  FROM data.name_entity e JOIN data.name_entity o \
-                   ON o.name = e.name COLLATE NOCASE AND o.entity_id <> e.entity_id \
-                 WHERE e.entity_id = ?1 ORDER BY o.kind <> e.kind, o.kind, o.entity_id",
-            )?
+                   ON o.entity_id IN (SELECT id FROM theirs) AND o.entity_id <> e.entity_id \
+                 WHERE e.entity_id = ?1 \
+                 ORDER BY o.name <> e.name COLLATE NOCASE, o.kind <> e.kind, o.kind, o.entity_id"
+            ))?
             .query_map([id], |row| {
                 Ok(crate::names::NameSummary {
                     id: row.get(0)?,
@@ -8890,17 +8926,38 @@ mod tests {
         // Zechariah is one of many of his name, the people before any place.
         let namesakes = bible.namesakes(zechariah.summary.id).unwrap();
         assert!(namesakes.len() > 20, "{}", namesakes.len());
-        assert!(
-            namesakes
-                .iter()
-                .all(|n| { n.name == "Zechariah" && n.id != zechariah.summary.id })
-        );
+        assert!(namesakes.iter().all(|n| n.id != zechariah.summary.id));
+        // Those of his own name first, then any who also go by it.
+        assert_eq!(namesakes[0].name, "Zechariah");
+        assert!(namesakes.iter().filter(|n| n.name != "Zechariah").count() < 3);
         // The two Enochs tell each other apart, as Haqor describes them.
         let enoch = bible.word_name(1, 5, 22, 1).unwrap().unwrap();
         let others = bible.namesakes(enoch.summary.id).unwrap();
         assert_eq!(others.len(), 1, "{others:?}");
         assert!(others[0].description.contains("Cain"), "{others:?}");
         assert!(enoch.summary.description.contains("Jared"), "{enoch:?}");
+        // Abraham was Abram first, and Jacob is found under Israel: by the
+        // other Jacob, and by those the record's own name is shared with.
+        let abraham = bible.word_name(1, 17, 5, 8).unwrap().unwrap();
+        assert_eq!(abraham.summary.name, "Abraham");
+        assert_eq!(abraham.other_names.len(), 1, "{abraham:?}");
+        assert_eq!(abraham.other_names[0].name, "Abram");
+        assert_eq!(abraham.other_names[0].kind, "earlier");
+        let israel = abraham
+            .links
+            .iter()
+            .find(|l| l.other.name == "Isaac")
+            .and_then(|isaac| bible.name_entity(isaac.other.id).unwrap())
+            .and_then(|isaac| {
+                let jacob = isaac.links.iter().find(|l| l.other.name == "Israel")?;
+                bible.name_entity(jacob.other.id).unwrap()
+            })
+            .unwrap();
+        assert_eq!(israel.other_names[0].name, "Jacob");
+        let jacobs = bible.namesakes(israel.summary.id).unwrap();
+        let jacob = jacobs.iter().find(|n| n.name == "Jacob").unwrap();
+        let back = bible.namesakes(jacob.id).unwrap();
+        assert!(back.iter().any(|n| n.id == israel.summary.id), "{back:?}");
 
         // Ruth 1 names Bethlehem of Judah, south of Jerusalem.
         let places = bible.chapter_places(31, 1..=1).unwrap();
