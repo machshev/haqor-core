@@ -82,6 +82,7 @@ pub const STEMS: &[&str] = &[
     "hithpoel",
     "pilpel",
     "pilpal",
+    "palel",
     "hithpalpel",
     "pealal",
     "piel-passive",
