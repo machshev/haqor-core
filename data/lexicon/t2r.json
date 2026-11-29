@@ -4,8 +4,8 @@
   "status": "draft",
   "created": "2026-11-29",
   "updated": "2026-11-29",
-  "gloss": "form, appearance",
-  "summary": "The visible shape or build of a person or animal. Rachel and Joseph are described as handsome in form, and Pharaoh describes the appearance of the cows.",
+  "gloss": "form, appearance, trace a course",
+  "summary": "The visible shape or build of a person or animal. Rachel and Joseph are described as handsome in form, and Pharaoh describes the appearance of the cows. Of a boundary, to follow a line from one landmark to the next. Judah’s boundary curves from the hilltop to the spring of Nephtoah and on to Baalah.",
   "words": [
     {
       "lemma": "תֹּאַר",
@@ -39,6 +39,59 @@
       ],
       "bdb": [
         "w.ae.ab"
+      ]
+    },
+    {
+      "lemma": "תָּאַר",
+      "pos": "verb",
+      "gloss": "trace a course",
+      "stems": [
+        {
+          "stem": "qal",
+          "gloss": "trace a course",
+          "senses": [
+            {
+              "id": "trace-a-course",
+              "gloss": "trace a course",
+              "definition": "Of a boundary, to follow a line from one landmark to the next. Judah’s boundary curves from the hilltop to the spring of Nephtoah and on to Baalah.",
+              "evidence": [
+                {
+                  "ref": "Jos.15.9",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Jos.15.11",
+                  "role": "example"
+                },
+                {
+                  "ref": "Jos.18.14",
+                  "role": "example"
+                },
+                {
+                  "ref": "Jos.18.17",
+                  "role": "example"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "pual",
+          "gloss": "be marked out",
+          "senses": [
+            {
+              "id": "be-marked-out",
+              "gloss": "be marked out",
+              "definition": "The marked boundary runs round the hill opposite Beth-horon.",
+              "evidence": [
+                {
+                  "ref": "Jos.19.13",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
       ]
     }
   ],
