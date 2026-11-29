@@ -18,6 +18,7 @@ and hyphens), in the app's own commentary shape:
 ```json
 {
   "id": "gen-2-15-set-down",
+  "title": "Yahweh Elohim \"Noah'ed\" the Adam",
   "anchors": [
     {"book": 0, "chapter": 2, "verse": 15},
     {"book": 3, "chapter": 3, "verse": 7, "endVerse": 8}
@@ -35,6 +36,11 @@ and hyphens), in the app's own commentary shape:
 }
 ```
 
+- `title`: the note's heading, shown above its text and wherever the
+  note is listed, as in a study's outline. One line, no links (the text
+  links what the note is on), no closing stop; italics may mark a word
+  (`Serve and keep *her*: the ground, not the garden`). The text goes on
+  from it and does not repeat it.
 - `anchors`: passages, by the app's 0-based book index in Tanakh order
   (Genesis 0, Psalms 26, Matthew 39), with `endChapter`/`endVerse` for a
   range, `wholeChapter` for a chapter, and `startWord`/`endWord` (lexical
@@ -45,7 +51,7 @@ and hyphens), in the app's own commentary shape:
   with `data.surface` (and `data.root` for a root); a name is its record id
   (`name_entity.entity_id`) with `data.record`, and its label must be the
   record's name, which catches an id a rebuild has moved.
-- A note is on at least one passage or element, and has text.
+- A note has a title, is on at least one passage or element, and has text.
 
 ## Links in the text
 

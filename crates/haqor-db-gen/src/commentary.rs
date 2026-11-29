@@ -9,6 +9,7 @@
 //! ```json
 //! {
 //!   "id": "gen-2-15-set-down",
+//!   "title": "Yahweh Elohim set the man down",
 //!   "anchors": [{"book": 0, "chapter": 2, "verse": 15}],
 //!   "refs": [{"kind": "word", "id": "hebrew:root:נוח", "label": "נוח",
 //!             "data": {"root": "נוח", "surface": "וַיַּנִּחֵהוּ"}}],
@@ -18,7 +19,8 @@
 //! }
 //! ```
 //!
-//! `anchors` are passages, by the app's 0-based book index in Tanakh order;
+//! `title` is the note's heading, shown above its text and wherever the
+//! note is listed (a study's outline); `anchors` are passages, by the app's 0-based book index in Tanakh order;
 //! `refs` are the app's element references (`kind`, `id`, `label`, and the
 //! `detail` and `data` the kind needs). The result is one table,
 //! `commentary(id, note_json)`, the note as the app stores one of its own,
@@ -45,7 +47,9 @@ CREATE TABLE commentary(
 ";
 
 /// The keys a note's file may have.
-const KEYS: &[&str] = &["id", "anchors", "refs", "text", "created", "updated"];
+const KEYS: &[&str] = &[
+    "id", "title", "anchors", "refs", "text", "created", "updated",
+];
 
 /// The keys a passage may have.
 const PASSAGE_KEYS: &[&str] = &[
@@ -438,6 +442,25 @@ fn check_links(text: &str, anchors: &[Value], refs: &[Value]) -> Result<()> {
     Ok(())
 }
 
+/// A heading: one line of words, with no links (the text links what it is
+/// on) and no closing stop, as it would show in a list.
+fn check_title(title: &str) -> Result<()> {
+    ensure!(!title.trim().is_empty(), "a note has no title");
+    ensure!(
+        title == title.trim() && !title.contains('\n'),
+        "the title {title:?} is not one line"
+    );
+    ensure!(
+        !title.contains("]("),
+        "the title {title:?} has a link: link in the text"
+    );
+    ensure!(
+        !title.ends_with(['.', ':', ';', ',']),
+        "the title {title:?} ends in a stop"
+    );
+    Ok(())
+}
+
 fn read_note(path: &Path, checks: &Checks) -> Result<Note> {
     let text = std::fs::read_to_string(path)?;
     let value: Value = serde_json::from_str(&text)?;
@@ -482,6 +505,8 @@ fn read_note(path: &Path, checks: &Checks) -> Result<Note> {
         let key = format!("{}:{}", r["kind"], r["id"]);
         ensure!(keys.insert(key.clone()), "refs[{i}] repeats {key}");
     }
+    let title = map.get("title").and_then(Value::as_str).unwrap_or("");
+    check_title(title)?;
     let body = map.get("text").and_then(Value::as_str).unwrap_or("");
     ensure!(!body.trim().is_empty(), "a note has no text");
     check_links(body, &anchors, &refs)?;
@@ -495,6 +520,7 @@ fn read_note(path: &Path, checks: &Checks) -> Result<Note> {
     let (created, updated) = (date("created")?, date("updated")?);
     ensure!(updated >= created, "updated before created");
     let json = json!({
+        "title": title,
         "anchors": anchors,
         "refs": refs,
         "text": body,
@@ -608,6 +634,7 @@ mod tests {
             "set-down",
             json!({
                 "id": "set-down",
+                "title": "Set down *her*",
                 "anchors": [
                     {"book": 0, "chapter": 2, "verse": 15},
                     {"book": 0, "chapter": 5, "verse": 29, "startWord": 0, "endWord": 2}
@@ -640,6 +667,7 @@ mod tests {
             .unwrap();
         assert_eq!(id, "set-down");
         let note: Value = serde_json::from_str(&json).unwrap();
+        assert_eq!(note["title"], "Set down *her*");
         assert_eq!(note["text"], TEXT);
         assert_eq!(note["created"], 1795910400000_i64);
         assert!(note.get("id").is_none());
@@ -650,7 +678,7 @@ mod tests {
     fn every_problem_is_reported() {
         let dir = temp_dir("bad");
         let base = |id: &str| {
-            json!({"id": id, "anchors": [{"book": 0, "chapter": 2, "verse": 15}],
+            json!({"id": id, "title": "A heading", "anchors": [{"book": 0, "chapter": 2, "verse": 15}],
                    "text": "x", "created": "2026-11-29", "updated": "2026-11-29"})
         };
         let mut no_verse = base("no-verse");
@@ -665,6 +693,15 @@ mod tests {
         write(&dir, "kind", kind);
         write(&dir, "wrong-name", base("other"));
         write(&dir, "unlinked", base("unlinked"));
+        let mut untitled = base("untitled");
+        untitled.as_object_mut().unwrap().remove("title");
+        write(&dir, "untitled", untitled);
+        let mut stop = base("stop");
+        stop["title"] = json!("A heading.");
+        write(&dir, "stop", stop);
+        let mut linked = base("linked");
+        linked["title"] = json!("On [2:15](haqor:/Gen.2.15)");
+        write(&dir, "linked", linked);
         let mut empty = base("empty");
         empty["text"] = json!("  ");
         write(&dir, "empty", empty);
@@ -675,6 +712,9 @@ mod tests {
             "unknown ref kind \"hymn\"",
             "is not the file's name",
             "a note has no text",
+            "a note has no title",
+            "ends in a stop",
+            "has a link",
             "the text does not link anchors[0] Gen 2:15",
         ] {
             assert!(error.contains(expected), "{expected:?} not in {error}");
