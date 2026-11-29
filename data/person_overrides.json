@@ -31,7 +31,8 @@
     { "key": "2iytaamaar@1Ki.2.27c", "name": "Unnamed#3", "note": "See 2iytaamaar@1Ki.2.27a." },
     { "key": "2iytaamaar@1Ki.2.27d", "name": "Unnamed#4", "note": "See 2iytaamaar@1Ki.2.27a." },
     { "key": "wife-of-heli@Luk.1.5", "name": "wife of Heli", "note": "A wife TIPNR inferred for Heli, as mother of Mary and sister of Elizabeth, from Mary being Elizabeth's relative (Luke 1:36). No verse names Mary's mother." },
-    { "key": "a-wife-of-josiah@1Ch.3.15", "name": "a wife of Josiah", "note": "A wife TIPNR inferred for Josiah as mother of Shallum, whom it kept apart from Jehoahaz. Shallum is Jehoahaz, the son of Hamutal (Jeremiah 22:11; 2 Kings 23:31)." }
+    { "key": "a-wife-of-josiah@1Ch.3.15", "name": "a wife of Josiah", "note": "A wife TIPNR inferred for Josiah as mother of Shallum, whom it kept apart from Jehoahaz. Shallum is Jehoahaz, the son of Hamutal (Jeremiah 22:11; 2 Kings 23:31)." },
+    { "key": "husband-of-shimeath@2Ki.12.21", "name": "husband of Shimeath", "note": "A husband TIPNR inferred for Shimeath, as father of Jozacar. The text names Jozacar's mother alone (2 Kings 12:21; 2 Chronicles 24:26)." }
   ],
   "people": [
     {
@@ -1216,10 +1217,29 @@
       ]
     },
     { "key": "3akebbwor@2Ki.22.12", "name": "Achbor", "names": [{"name": "Abdon", "kind": "also", "note": "2 Chronicles 34:20, \"Abdon the son of Micah\", where 2 Kings 22:12 has \"Achbor the son of Micaiah\" among the men Josiah sent to Huldah"}] },
-    { "key": "2aakiyx@1Sa.21.10", "name": "Achish", "names": [{"name": "Abimelech", "kind": "also", "note": "the heading of Psalm 34, \"when he changed his behaviour before Abimelech, who drove him away\"; 1 Samuel 21:10-15 tells it of Achish king of Gath. Abimelech is the name of the Philistine kings of Genesis 20 and 26"}] },
+    {
+      "key": "2aakiyx@1Sa.21.10",
+      "name": "Achish",
+      "names": [{"name": "Abimelech", "kind": "also", "note": "the heading of Psalm 34, \"when he changed his behaviour before Abimelech, who drove him away\"; 1 Samuel 21:10-15 tells it of Achish king of Gath. Abimelech is the name of the Philistine kings of Genesis 20 and 26"}],
+      "description": "Son of Maoch, king of Gath, with whom David took refuge from Saul",
+      "summary": [
+        "King of Gath. David fled to him from Saul; when his servants said this was David of the songs, David feigned madness and Achish sent him away (1 Samuel 21:10-15). The heading of Psalm 34 tells this of Abimelech.",
+        "Later David went over to him with six hundred men, and Achish, son of Maoch, gave him Ziklag. David raided the Geshurites, Girzites and Amalekites and told Achish he had raided the Negeb of Judah, and Achish trusted him (1 Samuel 27:1-12). He would have taken David to battle against Israel, but the Philistine lords would not have it, and he sent him back (28:1-2; 29:1-11).",
+        "Two of Shimei's slaves fled to \"Achish son of Maacah, king of Gath\" three years into Solomon's reign (1 Kings 2:39-40). TIPNR keeps one record for both; the text does not say whether he is the same man."
+      ]
+    },
     { "key": "3eadiy2eel@1Ch.9.12", "name": "Adiel", "names": [{"name": "Azarel", "kind": "also", "note": "Nehemiah 11:13, \"Amashsai the son of Azarel\", where the same list of priests in 1 Chronicles 9:12 has \"Maasai the son of Adiel\""}] },
     { "key": "2eadoraam@2Sa.20.24", "name": "Adoram", "names": [{"name": "Adoniram", "kind": "spelling", "note": "the full form: 1 Kings 4:6; 5:14, over the forced labour under Solomon, as Adoram is under David (2 Samuel 20:24) and Rehoboam (1 Kings 12:18)"}, {"name": "Hadoram", "kind": "spelling", "note": "2 Chronicles 10:18, where 1 Kings 12:18 has Adoram"}] },
-    { "key": "2eagaag@1Sa.15.8", "name": "Agag", "names": [] },
+    {
+      "key": "2eagaag@1Sa.15.8",
+      "name": "Agag",
+      "names": [],
+      "description": "King of Amalek, spared by Saul and hewn in pieces by Samuel",
+      "summary": [
+        "King of the Amalekites. Saul took him alive and spared him with the best of the flocks, against Yahweh's word, and for this Yahweh rejected Saul as king (1 Samuel 15:8-23). Samuel had him brought, and said, \"As your sword has made women childless, so shall your mother be childless among women\", and hewed him in pieces before Yahweh at Gilgal (15:32-33).",
+        "Haman is called \"the Agagite\" (Esther 3:1, 10; 8:3, 5; 9:24), which TIPNR tags as this record; the text does not say what joins him to Agag."
+      ]
+    },
     {
       "key": "2ea7azeyaahww@2Ki.8.24",
       "name": "Ahaziah",
@@ -1383,8 +1403,27 @@
     },
     { "key": "7izeqiyyaahww@Ezr.2.16", "name": "Hezekiah", "names": [{"name": "Jehezekiah", "kind": "spelling", "note": "Ezra 2:16 in the Hebrew; the same list in Nehemiah 7:21 has Hezekiah"}] },
     { "key": "hidday@2Sa.23.30", "name": "Hiddai", "names": [{"name": "Hurai", "kind": "spelling", "note": "1 Chronicles 11:32, \"Hurai of the brooks of Gaash\", where 2 Samuel 23:30 has Hiddai; the Hebrew letters d and r are alike"}] },
-    { "key": "7iyraam@1Ki.7.13", "name": "Hiram", "names": [{"name": "Huram", "kind": "spelling", "note": "2 Chronicles 4:11, where 1 Kings 7:40 has Hiram"}, {"name": "Huram-abi", "kind": "also", "note": "2 Chronicles 2:13; 4:16, \"Huram my father\" and \"Huram his father\"; \"father\" may be a title of the master craftsman"}] },
-    { "key": "7iyraam@2Sa.5.11", "name": "Hiram", "names": [{"name": "Huram", "kind": "spelling", "note": "in Chronicles (1 Chronicles 14:1; 2 Chronicles 2:3), where Samuel and Kings have Hiram"}] },
+    {
+      "key": "7iyraam@1Ki.7.13",
+      "name": "Hiram",
+      "names": [{"name": "Huram", "kind": "spelling", "note": "2 Chronicles 4:11, where 1 Kings 7:40 has Hiram"}, {"name": "Huram-abi", "kind": "also", "note": "2 Chronicles 2:13; 4:16, \"Huram my father\" and \"Huram his father\"; \"father\" may be a title of the master craftsman"}],
+      "description": "The bronze-worker from Tyre, son of a widow of Naphtali, who made the bronze work of the temple",
+      "summary": [
+        "Solomon brought him from Tyre. He was the son of a widow of the tribe of Naphtali, and his father was a man of Tyre, a worker in bronze; he was filled with wisdom, understanding and skill for every work in bronze (1 Kings 7:13-14). 2 Chronicles 2:13-14 has the king of Tyre send him, \"Huram my father\", the son of a woman of the daughters of Dan, his father a man of Tyre, skilled in gold, silver, bronze, iron, stone, wood, purple and fine linen.",
+        "He cast the two pillars Jachin and Boaz, the sea and its twelve oxen, the stands and lavers, and the pots, shovels and basins (1 Kings 7:15-47; 2 Chronicles 4:11-16)."
+      ]
+    },
+    {
+      "key": "7iyraam@2Sa.5.11",
+      "name": "Hiram",
+      "names": [{"name": "Huram", "kind": "spelling", "note": "in Chronicles (1 Chronicles 14:1; 2 Chronicles 2:3), where Samuel and Kings have Hiram"}],
+      "description": "King of Tyre, friend of David, who supplied cedar for Solomon's temple",
+      "summary": [
+        "King of Tyre. He sent messengers to David, with cedar, carpenters and masons, and they built David a house (2 Samuel 5:11; 1 Chronicles 14:1). He was always a friend to David (1 Kings 5:1).",
+        "When Solomon was anointed he sent his servants to him, and the two made a covenant: Hiram gave cedar and cypress for the house of Yahweh, his builders worked beside Solomon's and the Gebalites, and Solomon paid him wheat and oil year by year (1 Kings 5:1-18; 2 Chronicles 2:3-16). \"Blessed be Yahweh today, who has given to David a wise son\" (1 Kings 5:7).",
+        "Solomon gave him twenty cities in Galilee, which did not please him; he called them the land of Cabul (1 Kings 9:10-13). His fleet and sailors went with Solomon's to Ophir and Tarshish for gold (9:26-28; 10:11, 22; 2 Chronicles 8:18; 9:10, 21)."
+      ]
+    },
     { "key": "hwodaweyaah@Ezr.2.40", "name": "Hodaviah", "names": [{"name": "Hodevah", "kind": "spelling", "note": "Nehemiah 7:43, where the same list in Ezra 2:40 has Hodaviah"}, {"name": "Judah", "kind": "perhaps", "note": "Ezra 3:9, \"Kadmiel and his sons, the sons of Judah\"; 2:40 has \"Jeshua and Kadmiel, of the sons of Hodaviah\". The two names are close in Hebrew"}] },
     { "key": "hwodiyyaah@Neh.8.7", "name": "Hodiah", "names": [] },
     { "key": "7wotaam@1Ch.7.32", "name": "Hotham", "names": [{"name": "Helem", "kind": "also", "note": "1 Chronicles 7:35, \"the sons of Helem his brother\", after Shemer's in 7:34; 7:32 names the brothers Japhlet, Shomer and Hotham"}] },
@@ -1498,7 +1537,15 @@
     { "key": "yemww2eel@Gen.46.10", "name": "Jemuel", "names": [{"name": "Nemuel", "kind": "spelling", "note": "Numbers 26:12 and 1 Chronicles 4:24, where Genesis 46:10 and Exodus 6:15 have Jemuel, Simeon's first son"}] },
     { "key": "yeriymwot@1Ch.23.23", "name": "Jerimoth", "names": [{"name": "Jeremoth", "kind": "spelling", "note": "1 Chronicles 23:23, where 24:30 has Jerimoth, the son of Mushi"}] },
     { "key": "yerwwxaa2@2Ki.15.33", "name": "Jerusha", "names": [{"name": "Jerushah", "kind": "spelling", "note": "2 Chronicles 27:1, where 2 Kings 15:33 has Jerusha"}], "description": "Daughter of Zadok; wife of Uzziah, mother of King Jotham" },
-    { "key": "yaetaer@2Sa.17.25", "name": "Jether", "names": [{"name": "Ithra", "kind": "spelling", "note": "2 Samuel 17:25, the father of Amasa by Abigail; Jether in 1 Kings 2:5 and 1 Chronicles 2:17"}] },
+    {
+      "key": "yaetaer@2Sa.17.25",
+      "name": "Jether",
+      "names": [{"name": "Ithra", "kind": "spelling", "note": "2 Samuel 17:25, the father of Amasa by Abigail; Jether in 1 Kings 2:5 and 1 Chronicles 2:17"}],
+      "description": "Husband of Abigail, David's sister, and father of Amasa",
+      "summary": [
+        "Father of Amasa by Abigail, David's sister (1 Kings 2:5, 32; 1 Chronicles 2:17). 2 Samuel 17:25 names him Ithra \"the Israelite\", who went in to Abigail; 1 Chronicles 2:17 calls him Jether the Ishmaelite."
+      ]
+    },
     { "key": "yezaneyaah@2Ki.25.23", "name": "Jezaniah", "names": [{"name": "Jaazaniah", "kind": "spelling", "note": "the full form: 2 Kings 25:23, \"the son of the Maacathite\", as Jezaniah is in Jeremiah 40:8"}, {"name": "Azariah", "kind": "also", "note": "Jeremiah 43:2, \"Azariah the son of Hoshaiah\", where 42:1 has \"Jezaniah the son of Hoshaiah\". TIPNR takes the son of Hoshaiah and the son of the Maacathite as one man"}] },
     { "key": "ywo2aa7@1Ch.6.21", "name": "Joah", "names": [{"name": "Ethan", "kind": "also", "note": "1 Chronicles 6:42, in Asaph's line: \"Adaiah, the son of Ethan, the son of Zimmah\"; the line of Gershom in 6:20-21 has \"Zimmah his son, Joah his son, Iddo his son\""}] },
     {
@@ -1563,7 +1610,15 @@
       "unlink": [["sibling", "ywo2aax@1Ki.22.26"]],
       "link": [["sibling", "ywo2aax@1Ki.22.26", "?"]]
     },
-    { "key": "yworaam@2Sa.8.10", "name": "Joram", "names": [{"name": "Hadoram", "kind": "also", "note": "1 Chronicles 18:10, where 2 Samuel 8:10 has Joram, the son of Toi king of Hamath"}] },
+    {
+      "key": "yworaam@2Sa.8.10",
+      "name": "Joram",
+      "names": [{"name": "Hadoram", "kind": "also", "note": "1 Chronicles 18:10, where 2 Samuel 8:10 has Joram, the son of Toi king of Hamath"}],
+      "description": "Son of Toi king of Hamath, sent to bless David",
+      "summary": [
+        "Son of Toi king of Hamath, sent by his father to greet King David and bless him for defeating Hadadezer, bringing vessels of silver, gold and bronze (2 Samuel 8:10). 1 Chronicles 18:10 calls him Hadoram."
+      ]
+    },
     { "key": "iwshf@Act.1.23", "name": "Joseph", "names": [{"name": "Barsabbas", "kind": "also", "note": "Acts 1:23: \"Joseph called Barsabbas, who was surnamed Justus\""}, {"name": "Justus", "kind": "also", "note": "his surname (Acts 1:23)"}], "description": "Joseph Barsabbas, called Justus, put forward with Matthias to take Judas's place" },
     { "key": "iwshs@Mat.13.55", "name": "Joses", "names": [{"name": "Joseph", "kind": "spelling", "note": "as other manuscripts read at Matthew 13:55"}], "description": "Brother of Jesus, son of Mary" },
     {
@@ -1580,7 +1635,19 @@
     { "key": "yehwoxww3a@Ezr.2.2", "name": "Joshua", "names": [{"name": "Jeshua", "kind": "spelling", "note": "in Ezra and Nehemiah (Ezra 3:2; Nehemiah 12:1); Joshua in Haggai and Zechariah"}] },
     { "key": "ihsous@Luk.3.29", "name": "Joshua", "names": [{"name": "Jose", "kind": "spelling", "note": "Luke 3:29 as the text here reads; other manuscripts have Jesus, the Greek of Joshua"}], "description": "Son of Eliezer and father of Er, in Luke's line from David's son Nathan to Heli" },
     { "key": "yo2xiyyaahww@Zec.6.10", "name": "Josiah", "names": [{"name": "Hen", "kind": "perhaps", "note": "Zechariah 6:14, \"Hen the son of Zephaniah\", where 6:10 has \"Josiah the son of Zephaniah\". Hen is the word \"favour\", and may not be a name here"}] },
-    { "key": "ywozaakaar@2Ki.12.21", "name": "Jozacar", "names": [{"name": "Jozabad", "kind": "spelling", "note": "2 Kings 12:21 as the Hebrew here reads; other manuscripts have Jozacar, from which the record is named"}, {"name": "Zabad", "kind": "also", "note": "2 Chronicles 24:26, \"Zabad the son of Shimeath the Ammonitess\", where 2 Kings 12:21 has the son of Shimeath as one of the two who killed Joash"}] },
+    {
+      "key": "ywozaakaar@2Ki.12.21",
+      "name": "Jozacar",
+      "names": [{"name": "Jozabad", "kind": "spelling", "note": "2 Kings 12:21 as the Hebrew here reads; other manuscripts have Jozacar, from which the record is named"}, {"name": "Zabad", "kind": "also", "note": "2 Chronicles 24:26, \"Zabad the son of Shimeath the Ammonitess\", where 2 Kings 12:21 has the son of Shimeath as one of the two who killed Joash"}],
+      "note": "TIPNR gave him an inferred father, the husband of Shimeath, who is dropped.",
+      "description": "Son of Shimeath, a servant of King Joash who conspired and killed him",
+      "summary": [
+        "Son of Shimeath. He and Jehozabad son of Shomer, servants of Joash king of Judah, conspired and struck him down in the house of Millo, and he died (2 Kings 12:20-21). Chronicles names him Zabad, son of Shimeath the Ammonitess, and says they conspired against Joash for the blood of the sons of Jehoiada the priest (2 Chronicles 24:25-26). Amaziah put them to death when the kingdom was firm in his hand, but not their children (2 Kings 14:5-6; 2 Chronicles 25:3-4)."
+      ],
+      "links": [
+        ["mother", "xime3aat@2Ki.12.21", ""]
+      ]
+    },
     { "key": "ioudas@Act.15.22", "name": "Judas", "names": [{"name": "Barsabbas", "kind": "also", "note": "Acts 15:22: \"Judas called Barsabbas\""}], "description": "Judas Barsabbas, a prophet and leader, sent from Jerusalem with Silas to Antioch" },
     {
       "key": "ioudas@Mat.10.3",
@@ -1633,7 +1700,15 @@
     { "key": "ma3azeyaahww@Neh.10.8", "name": "Maaziah", "names": [{"name": "Maadiah", "kind": "spelling", "note": "Nehemiah 12:5, among the priestly houses, \"Maadiah, Bilgah, Shemaiah\"; those who sealed the covenant in 10:8 run \"Maaziah, Bilgai, Shemaiah\""}, {"name": "Moadiah", "kind": "spelling", "note": "Nehemiah 12:17, the same house as 12:5"}] },
     { "key": "malekkiyyaahww@Ezr.10.25b", "name": "Malchijah", "names": [] },
     { "key": "mallwwke@Neh.10.4", "name": "Malluch", "names": [{"name": "Malluchi", "kind": "spelling", "note": "Nehemiah 12:14 as the Hebrew is written (it is read Melicu), of the priestly house of Malluch in 12:2"}] },
-    { "key": "maa3woke@1Sa.27.2", "name": "Maoch", "names": [{"name": "Maacah", "kind": "spelling", "note": "1 Kings 2:39, \"Achish the son of Maacah, king of Gath\", some forty years after \"Achish the son of Maoch, king of Gath\" (1 Samuel 27:2)"}] },
+    {
+      "key": "maa3woke@1Sa.27.2",
+      "name": "Maoch",
+      "names": [{"name": "Maacah", "kind": "spelling", "note": "1 Kings 2:39, \"Achish the son of Maacah, king of Gath\", some forty years after \"Achish the son of Maoch, king of Gath\" (1 Samuel 27:2)"}],
+      "description": "Father of Achish king of Gath",
+      "summary": [
+        "Father of Achish king of Gath, to whom David went over with his men (1 Samuel 27:2). 1 Kings 2:39 has \"Achish the son of Maacah, king of Gath\"."
+      ]
+    },
     {
       "key": "markos@Act.12.12",
       "name": "Mark",
@@ -1737,9 +1812,25 @@
     { "key": "xema3eyaahww@1Ch.9.16", "name": "Shemaiah", "names": [{"name": "Shammua", "kind": "spelling", "note": "the short form: Nehemiah 11:17, \"Abda the son of Shammua, the son of Galal\", where 1 Chronicles 9:16 has \"Obadiah the son of Shemaiah, the son of Galal\""}] },
     { "key": "xilleem@Gen.46.24", "name": "Shillem", "names": [{"name": "Shallum", "kind": "spelling", "note": "1 Chronicles 7:13, where Genesis 46:24 and Numbers 26:49 have Shillem, Naphtali's fourth son"}] },
     { "key": "xime2aah@1Ch.8.32", "name": "Shimeah", "names": [{"name": "Shimeam", "kind": "spelling", "note": "1 Chronicles 9:38, where the same line in 8:32 has Shimeah, the son of Mikloth"}] },
-    { "key": "xwobake@2Sa.10.16", "name": "Shobach", "names": [{"name": "Shophach", "kind": "spelling", "note": "1 Chronicles 19:16, 18, where 2 Samuel 10:16, 18 has Shobach, commander of Hadadezer's army"}] },
+    {
+      "key": "xwobake@2Sa.10.16",
+      "name": "Shobach",
+      "names": [{"name": "Shophach", "kind": "spelling", "note": "1 Chronicles 19:16, 18, where 2 Samuel 10:16, 18 has Shobach, commander of Hadadezer's army"}],
+      "description": "Commander of Hadadezer's army, killed by David at Helam",
+      "summary": [
+        "Commander of the army of Hadadezer, at the head of the Arameans from beyond the River who came to Helam. David struck him there, and he died (2 Samuel 10:16-18; 1 Chronicles 19:16-18, where he is Shophach)."
+      ]
+    },
     { "key": "xomeer@1Ch.7.32", "name": "Shomer", "names": [{"name": "Shemer", "kind": "spelling", "note": "1 Chronicles 7:34, \"the sons of Shemer\", of the Shomer named among Heber's sons in 7:32"}] },
-    { "key": "xomeer@2Ki.12.21", "name": "Shomer", "names": [{"name": "Shimrith", "kind": "also", "note": "2 Chronicles 24:26, \"Jehozabad the son of Shimrith the Moabitess\", where 2 Kings 12:21 has \"Jehozabad the son of Shomer\". Shimrith is the feminine of Shomer; Kings does not say whether Shomer is the father or the mother"}] },
+    {
+      "key": "xomeer@2Ki.12.21",
+      "name": "Shomer",
+      "names": [{"name": "Shimrith", "kind": "also", "note": "2 Chronicles 24:26, \"Jehozabad the son of Shimrith the Moabitess\", where 2 Kings 12:21 has \"Jehozabad the son of Shomer\". Shimrith is the feminine of Shomer; Kings does not say whether Shomer is the father or the mother"}],
+      "description": "Parent of Jehozabad, one of Joash's killers; Shimrith the Moabitess in Chronicles",
+      "summary": [
+        "Jehozabad, one of the two who killed Joash king of Judah, is \"the son of Shomer\" in 2 Kings 12:21 and \"the son of Shimrith the Moabitess\" in 2 Chronicles 24:26. Shimrith is a woman's form of the name; Kings does not say whether Shomer is the father or the mother."
+      ]
+    },
     { "key": "xww3aal@1Ch.7.36", "name": "Shual", "names": [{"name": "Ulla", "kind": "perhaps", "note": "1 Chronicles 7:39, \"the sons of Ulla\", a name the genealogy of Asher has not given before. TIPNR takes it for Shual (7:36); the text gives no link"}] },
     { "key": "sibbekay@2Sa.21.18", "name": "Sibbecai", "names": [{"name": "Mebunnai", "kind": "also", "note": "2 Samuel 23:27, \"Mebunnai the Hushathite\", where 1 Chronicles 11:29 has \"Sibbecai the Hushathite\", as he is named in 2 Samuel 21:18"}] },
     {
@@ -4012,6 +4103,460 @@
       "description": "The head at Casiphia, to whom Ezra sent for ministers for the house of God",
       "summary": [
         "The head at the place Casiphia. Ezra sent to him and his brothers, the temple servants there, to bring ministers for the house of God, and they brought Levites and temple servants (Ezra 8:17-20)."
+      ]
+    },
+    {
+      "key": "bbaen--headad@1Ki.15.18",
+      "name": "Ben-hadad",
+      "description": "Son of Tabrimmon, king of Aram in Damascus, whom Asa hired against Baasha",
+      "summary": [
+        "Son of Tabrimmon, son of Hezion, king of Aram, who lived in Damascus. Asa king of Judah sent him the silver and gold of the house of Yahweh to break his covenant with Baasha king of Israel; he struck Ijon, Dan, Abel-beth-maacah and all the land of Naphtali (1 Kings 15:18-20; 2 Chronicles 16:2-4). Hanani the seer rebuked Asa for relying on the king of Aram (2 Chronicles 16:7).",
+        "TIPNR gives this record the Ben-hadad king of Aram of 1 Kings 20 as well, who besieged Samaria in Ahab's days with thirty-two kings, was routed there and at Aphek, and was let go by Ahab on a covenant (1 Kings 20:1-34). He promised Ahab \"the cities that my father took from your father\" (20:34), which would make his father the one who fought Omri. The text does not say whether he is the son of Tabrimmon, or the Ben-hadad whom Hazael succeeded (2 Kings 8:7-15).",
+        "Jeremiah's word against Damascus ends \"it will devour the palaces of Ben-hadad\" (Jeremiah 49:27), where the name stands for the house of the kings of Damascus."
+      ]
+    },
+    {
+      "key": "bbaen--headad@2Ki.6.24",
+      "name": "Ben-hadad",
+      "description": "King of Aram who besieged Samaria in Elisha's day; Hazael reigned in his place",
+      "summary": [
+        "King of Aram who gathered all his army and besieged Samaria, so that there was a great famine in it (2 Kings 6:24-25). Yahweh made the Aramean camp hear the sound of a great army, and they fled by night (7:6-7).",
+        "When Elisha came to Damascus he was sick, and sent Hazael with a gift of forty camels to ask whether he would recover. Elisha said he would surely die. The next day the cloth was dipped in water and spread over his face, and he died, and Hazael reigned in his place (2 Kings 8:7-15).",
+        "The text does not say whether he is the Ben-hadad of Ahab's day (1 Kings 20)."
+      ]
+    },
+    {
+      "key": "bbaen--headad@2Ki.13.3",
+      "name": "Ben-hadad",
+      "description": "Son of Hazael, king of Aram, from whom Jehoash took back Israel's cities",
+      "summary": [
+        "Son of Hazael. Yahweh gave Israel into the hand of Hazael and of Ben-hadad his son all the days of Jehoahaz (2 Kings 13:3). When Hazael died, Ben-hadad reigned in his place (13:24).",
+        "Jehoash the son of Jehoahaz struck him three times and took back the cities his father had taken from Israel, as Elisha said when he was dying (2 Kings 13:14-19, 25).",
+        "Amos's word against Damascus: \"I will send a fire into the house of Hazael, and it will devour the citadels of Ben-hadad\" (Amos 1:4)."
+      ]
+    },
+    {
+      "key": "6aberimmwon@1Ki.15.18",
+      "name": "Tabrimmon",
+      "description": "Son of Hezion, father of Ben-hadad king of Aram",
+      "summary": [
+        "Son of Hezion, and father of the Ben-hadad king of Aram to whom Asa sent the treasures of the house of Yahweh (1 Kings 15:18). Asa's message speaks of a covenant \"between my father and your father\" (15:19)."
+      ]
+    },
+    {
+      "key": "7aezeywon@1Ki.15.18",
+      "name": "Hezion",
+      "description": "Father of Tabrimmon, grandfather of Ben-hadad king of Aram",
+      "summary": [
+        "Father of Tabrimmon and grandfather of the Ben-hadad king of Aram in Damascus in Asa's day (1 Kings 15:18)."
+      ]
+    },
+    {
+      "key": "7eazaah2eel@1Ki.19.15",
+      "name": "Hazael",
+      "description": "King of Aram after Ben-hadad, who cut Israel down, as Elisha wept to foresee",
+      "summary": [
+        "At Horeb Yahweh told Elijah to anoint Hazael king over Aram; whoever escaped his sword Jehu would kill (1 Kings 19:15-17).",
+        "A servant of Ben-hadad king of Aram, sent with a gift to Elisha to ask whether his master would recover. Elisha fixed his gaze on him and wept, for he knew the evil Hazael would do to Israel; Yahweh had shown him Hazael king over Aram. The next day the king died with a wet cloth over his face, and Hazael reigned in his place (2 Kings 8:7-15).",
+        "Joram of Israel and Ahaziah of Judah fought him at Ramoth-gilead, where Joram was wounded (2 Kings 8:28-29; 9:14-15; 2 Chronicles 22:5-6). In Jehu's days Yahweh began to cut Israel short, and Hazael struck them in all the land east of the Jordan (2 Kings 10:32-33).",
+        "He took Gath and set his face against Jerusalem, and Joash king of Judah sent him the holy things and the gold of the house of Yahweh, and he went away (2 Kings 12:17-18). He oppressed Israel all the days of Jehoahaz (13:3, 22). He died, and Ben-hadad his son reigned in his place (13:24). Amos: \"I will send a fire into the house of Hazael\" (Amos 1:4)."
+      ]
+    },
+    {
+      "key": "headare3aezaer@2Sa.8.3",
+      "name": "Hadadezer",
+      "description": "Son of Rehob, king of Zobah, whom David defeated",
+      "summary": [
+        "Son of Rehob, king of Zobah. David struck him as he went to set up his power at the river Euphrates; Aram of Damascus came to help him and was struck too. David took his servants' shields of gold, and much bronze from his cities (2 Samuel 8:3-8, 12; 1 Chronicles 18:3-8). He had been at war with Toi king of Hamath (2 Samuel 8:10).",
+        "He brought out the Arameans beyond the River to help Ammon, under Shobach the commander of his army; David defeated them at Helam, and the kings who served him made peace with Israel (2 Samuel 10:16-19; 1 Chronicles 19:16-19).",
+        "Rezon son of Eliada had fled from him, his master, and became Solomon's adversary in Damascus (1 Kings 11:23-24). Samuel and Kings write the name Hadadezer, Chronicles Hadarezer, with r for d."
+      ]
+    },
+    {
+      "key": "re7wob@2Sa.8.3",
+      "name": "Rehob",
+      "description": "Father of Hadadezer king of Zobah",
+      "summary": [
+        "Father of Hadadezer king of Zobah, whom David defeated (2 Samuel 8:3, 12)."
+      ]
+    },
+    {
+      "key": "tto3iy@2Sa.8.9",
+      "name": "Toi",
+      "description": "King of Hamath, who sent his son to bless David for defeating Hadadezer",
+      "summary": [
+        "King of Hamath. When he heard that David had struck the army of Hadadezer, who had been at war with him, he sent his son Joram (Hadoram in Chronicles) to greet David and bless him, with vessels of silver, gold and bronze, which David dedicated to Yahweh (2 Samuel 8:9-11; 1 Chronicles 18:9-11). Chronicles writes the name Tou."
+      ]
+    },
+    {
+      "key": "rezwon@1Ki.11.23",
+      "name": "Rezon",
+      "description": "Son of Eliada, who fled Hadadezer and ruled in Damascus as Solomon's adversary",
+      "summary": [
+        "Son of Eliada. He fled from his master Hadadezer king of Zobah, and when David killed the men of Zobah he gathered men and became captain of a band. They went to Damascus and reigned there. God raised him up as an adversary to Solomon, and he was Israel's adversary all Solomon's days; he hated Israel and reigned over Aram (1 Kings 11:23-25)."
+      ]
+    },
+    {
+      "key": "2aeleyaadaa3@1Ki.11.23",
+      "name": "Eliada",
+      "description": "Father of Rezon, Solomon's adversary in Damascus",
+      "summary": [
+        "Father of Rezon, who fled from Hadadezer king of Zobah and reigned in Damascus (1 Kings 11:23)."
+      ]
+    },
+    {
+      "key": "re9iyn@2Ki.15.37",
+      "name": "Rezin",
+      "description": "King of Aram who joined Pekah against Ahaz; killed by the king of Assyria",
+      "summary": [
+        "King of Aram. In Jotham's days Yahweh began to send him and Pekah son of Remaliah against Judah (2 Kings 15:37). The two came up to Jerusalem to fight Ahaz but could not overcome him (2 Kings 16:5; Isaiah 7:1). He recovered Elath for Aram and drove out the Judeans (2 Kings 16:6).",
+        "Ahaz sent to the king of Assyria, who took Damascus, carried its people to Kir and killed Rezin (2 Kings 16:7-9).",
+        "Isaiah told Ahaz not to fear \"these two smoking stubs of firebrands\", for \"the head of Damascus is Rezin\" and their plan would not stand (Isaiah 7:4-8); the people had rejoiced in Rezin and the son of Remaliah (8:6), and Yahweh would raise up Rezin's adversaries against Israel (9:11)."
+      ]
+    },
+    {
+      "key": "na3eamaan@2Ki.5.1",
+      "name": "Naaman",
+      "description": "Commander of the army of the king of Aram, healed of leprosy by washing in the Jordan",
+      "summary": [
+        "Commander of the army of the king of Aram, a great man through whom Yahweh had given victory to Aram, but a leper. A young girl taken captive from Israel, who served his wife, told of the prophet in Samaria (2 Kings 5:1-3).",
+        "He came with a letter to the king of Israel, and then to Elisha's door. Told to wash seven times in the Jordan, he turned away in anger, but his servants persuaded him; he washed and his flesh was restored like a little child's (2 Kings 5:5-14).",
+        "He said, \"Now I know that there is no God in all the earth but in Israel\", took two mules' load of earth, and would sacrifice to no god but Yahweh; he asked pardon for bowing in the house of Rimmon with his master (2 Kings 5:15-19). Gehazi ran after him for silver and clothes, and Naaman's leprosy clung to Gehazi (5:20-27).",
+        "Jesus: \"there were many lepers in Israel in the time of Elisha the prophet, and none of them was cleansed, but only Naaman the Syrian\" (Luke 4:27)."
+      ]
+    },
+    {
+      "key": "3wog@Num.21.33",
+      "name": "Og",
+      "description": "King of Bashan, the last of the Rephaim, defeated by Israel at Edrei",
+      "summary": [
+        "King of Bashan, who lived at Ashtaroth and Edrei, one of the two kings of the Amorites beyond the Jordan (Deuteronomy 1:4; 4:47; Joshua 9:10). He came out against Israel at Edrei, and Yahweh gave him into their hand; they struck him until none was left and took his sixty cities, all the region of Argob (Numbers 21:33-35; Deuteronomy 3:1-11).",
+        "He alone was left of the remnant of the Rephaim; his bed of iron, nine cubits long and four wide, was in Rabbah of the Ammonites (Deuteronomy 3:11; Joshua 12:4; 13:12).",
+        "Moses gave his kingdom to the half-tribe of Manasseh (Numbers 32:33; Deuteronomy 3:13; Joshua 13:30-31). Rahab and the Gibeonites had heard what was done to him and to Sihon (Joshua 2:10; 9:10), and Israel sang of it (Psalm 135:11; 136:20; Nehemiah 9:22)."
+      ]
+    },
+    {
+      "key": "siy7won@Num.21.21",
+      "name": "Sihon",
+      "description": "King of the Amorites at Heshbon, who would not let Israel pass and was defeated at Jahaz",
+      "summary": [
+        "King of the Amorites, who reigned in Heshbon. He had fought the former king of Moab and taken his land as far as the Arnon, and a song of Heshbon told of it (Numbers 21:26-30).",
+        "Israel asked to pass through his land on the king's highway; he would not let them, for Yahweh hardened his spirit, and came out against them at Jahaz. Israel struck him and took his land from the Arnon to the Jabbok (Numbers 21:21-25; Deuteronomy 2:24-36; Judges 11:19-22).",
+        "Moses gave his kingdom to Reuben and Gad (Numbers 32:33; Joshua 13:10, 21, 27). The five kings of Midian are called his princes (Joshua 13:21). His defeat was told again and again (Deuteronomy 29:7; 31:4; Joshua 2:10; 9:10; Jeremiah 48:45; Psalm 135:11; 136:19; Nehemiah 9:22)."
+      ]
+    },
+    {
+      "key": "7aanwwn@2Sa.10.1",
+      "name": "Hanun",
+      "description": "Son of Nahash, king of Ammon, who shamed David's messengers",
+      "summary": [
+        "Son of Nahash king of the Ammonites, who reigned after his father died. David sent servants to comfort him, to show him the kindness Nahash had shown David; Hanun's princes said they had come to spy out the city, and he shaved off half of each one's beard, cut their garments off at the hips and sent them away (2 Samuel 10:1-5; 1 Chronicles 19:1-5).",
+        "He and the Ammonites hired Arameans with a thousand talents of silver, and Joab and Abishai defeated them (2 Samuel 10:6-14; 1 Chronicles 19:6-15)."
+      ]
+    },
+    {
+      "key": "naa7aax@1Sa.11.1",
+      "name": "Nahash",
+      "description": "King of Ammon who besieged Jabesh-gilead and was routed by Saul",
+      "summary": [
+        "Nahash the Ammonite besieged Jabesh-gilead, and offered a covenant only if he could gouge out every man's right eye. Saul gathered Israel and struck the Ammonites (1 Samuel 11:1-11). Samuel recalled that when Israel saw Nahash king of the Ammonites coming against them they asked for a king (12:12).",
+        "TIPNR keeps him apart from the Nahash whose son Hanun reigned after him (2 Samuel 10:1-2); the text does not say whether they are one man."
+      ]
+    },
+    {
+      "key": "naa7aax@2Sa.10.2",
+      "name": "Nahash",
+      "description": "King of Ammon, father of Hanun, who showed David kindness",
+      "summary": [
+        "King of the Ammonites. When he died his son Hanun reigned in his place, and David sent to comfort Hanun, \"as his father showed kindness to me\" (2 Samuel 10:1-2; 1 Chronicles 19:1-2). The text does not say what the kindness was, nor whether he is the Nahash whom Saul fought (1 Samuel 11), or the father of Shobi of Rabbah (2 Samuel 17:27)."
+      ]
+    },
+    {
+      "key": "naa7aax@2Sa.17.27",
+      "name": "Nahash",
+      "description": "Father of Shobi of Rabbah of the Ammonites",
+      "summary": [
+        "Father of Shobi of Rabbah of the Ammonites, who brought food to David at Mahanaim (2 Samuel 17:27). The text does not say whether he is Nahash the king of the Ammonites, Hanun's father (2 Samuel 10:2)."
+      ]
+    },
+    {
+      "key": "xobiy@2Sa.17.27",
+      "name": "Shobi",
+      "description": "Son of Nahash of Rabbah, who fed David at Mahanaim",
+      "summary": [
+        "Son of Nahash, of Rabbah of the Ammonites. When David fled from Absalom to Mahanaim, he, Machir of Lo-debar and Barzillai the Gileadite brought beds, basins, pottery, wheat, barley, flour and other food, for they said the people were hungry, weary and thirsty in the wilderness (2 Samuel 17:27-29)."
+      ]
+    },
+    {
+      "key": "bba3ealiys@Jer.40.14",
+      "name": "Baalis",
+      "description": "King of the Ammonites, who sent Ishmael to kill Gedaliah",
+      "summary": [
+        "King of the Ammonites. Johanan son of Kareah warned Gedaliah that Baalis had sent Ishmael son of Nethaniah to kill him; Gedaliah did not believe it (Jeremiah 40:13-16). After the killing Ishmael set out to cross over to the Ammonites (41:10, 15)."
+      ]
+    },
+    {
+      "key": "ttalemay@2Sa.3.3",
+      "name": "Talmai",
+      "description": "Son of Ammihud, king of Geshur; father of Maacah, David's wife, and grandfather of Absalom",
+      "summary": [
+        "Son of Ammihud, king of Geshur. His daughter Maacah bore David Absalom at Hebron (2 Samuel 3:3; 1 Chronicles 3:2). Absalom fled to him after killing Amnon and stayed in Geshur three years (2 Samuel 13:37-38)."
+      ]
+    },
+    {
+      "key": "9aelaeq@2Sa.23.37",
+      "name": "Zelek",
+      "description": "Zelek the Ammonite, one of David's mighty men",
+      "summary": [
+        "Zelek the Ammonite, one of David's thirty mighty men (2 Samuel 23:37; 1 Chronicles 11:39)."
+      ]
+    },
+    {
+      "key": "xime3aat@2Ki.12.21",
+      "name": "Shimeath",
+      "note": "TIPNR gave her a husband it inferred, as father of Jozacar; the text names her alone, and the husband is dropped.",
+      "description": "An Ammonite woman, mother of Jozacar who killed King Joash",
+      "summary": [
+        "Mother of Jozacar (Zabad), who with Jehozabad struck down Joash king of Judah (2 Kings 12:21). Chronicles calls her Shimeath the Ammonitess (2 Chronicles 24:26)."
+      ],
+      "links": [
+        ["child", "ywozaakaar@2Ki.12.21", ""]
+      ]
+    },
+    {
+      "key": "yehwozaabaad@2Ki.12.21",
+      "name": "Jehozabad",
+      "description": "Son of Shomer (Shimrith the Moabitess), who killed King Joash",
+      "summary": [
+        "Son of Shomer, a servant of Joash king of Judah, who with Jozacar struck him down (2 Kings 12:21). Chronicles calls him the son of Shimrith the Moabitess (2 Chronicles 24:26). Amaziah put the killers of his father to death (2 Kings 14:5)."
+      ]
+    },
+    {
+      "key": "bbaalaaq@Num.22.2",
+      "name": "Balak",
+      "description": "Son of Zippor, king of Moab, who hired Balaam to curse Israel",
+      "summary": [
+        "Son of Zippor, king of Moab when Israel camped in the plains of Moab. Seeing what Israel had done to the Amorites, he and the elders of Midian sent for Balaam son of Beor to curse them (Numbers 22:2-7).",
+        "He took Balaam to Bamoth-baal, the top of Pisgah and the top of Peor, and built seven altars at each, but Balaam blessed Israel three times; Balak struck his hands together in anger and sent him away (Numbers 22:36-24:11, 25).",
+        "Joshua and Jephthah recalled that he fought against Israel (Joshua 24:9; Judges 11:25), and Micah that Yahweh turned his counsel (Micah 6:5). Balaam taught Balak to put a stumbling block before Israel, to eat things sacrificed to idols and commit sexual immorality (Revelation 2:14; Numbers 31:16)."
+      ]
+    },
+    {
+      "key": "9ippwor@Num.22.2",
+      "name": "Zippor",
+      "description": "Father of Balak king of Moab",
+      "summary": [
+        "Father of Balak king of Moab (Numbers 22:2, 4, 10, 16; 23:18; Joshua 24:9; Judges 11:25)."
+      ]
+    },
+    {
+      "key": "meeyxa3@2Ki.3.4",
+      "name": "Mesha",
+      "description": "King of Moab, a sheep breeder, who rebelled against Israel after Ahab died",
+      "summary": [
+        "King of Moab, a sheep breeder, who paid the king of Israel a hundred thousand lambs and the wool of a hundred thousand rams. When Ahab died he rebelled (2 Kings 3:4-5; 1:1).",
+        "Joram of Israel, Jehoshaphat of Judah and the king of Edom marched against him. Beaten back to Kir-hareseth, he tried to break through to the king of Edom, and then offered his eldest son, who was to reign after him, as a burnt offering on the wall; there was great wrath against Israel, and they went home (2 Kings 3:6-27)."
+      ]
+    },
+    {
+      "key": "2eariy2eel@2Sa.23.20",
+      "name": "Ariel",
+      "note": "TIPNR dated them to the exile and return; they are of David's day.",
+      "description": "The two \"ariels\" of Moab, whom Benaiah struck down",
+      "summary": [
+        "Benaiah son of Jehoiada struck down \"the two ariels of Moab\" (2 Samuel 23:20; 1 Chronicles 11:22). The word is taken as \"champions\" (\"lions of God\") or as a name; the text says nothing more of them."
+      ]
+    },
+    {
+      "key": "yitemaah@1Ch.11.46",
+      "name": "Ithmah",
+      "description": "Ithmah the Moabite, one of David's mighty men",
+      "summary": [
+        "Ithmah the Moabite, one of David's mighty men in the Chronicler's longer list (1 Chronicles 11:46)."
+      ]
+    },
+    {
+      "key": "2eaewiy@Num.31.8",
+      "name": "Evi",
+      "description": "One of the five kings of Midian killed with Balaam",
+      "summary": [
+        "One of the five kings of Midian whom Israel killed in the war against Midian, with Balaam son of Beor (Numbers 31:8). Joshua 13:21 calls the five princes of Midian and princes of Sihon, living in the land."
+      ]
+    },
+    {
+      "key": "7wwr@Num.31.8",
+      "name": "Hur",
+      "description": "One of the five kings of Midian killed with Balaam",
+      "summary": [
+        "One of the five kings of Midian whom Israel killed in the war against Midian, with Balaam son of Beor (Numbers 31:8; Joshua 13:21)."
+      ]
+    },
+    {
+      "key": "9wwr@Num.31.8",
+      "name": "Zur",
+      "description": "One of the five kings of Midian killed with Balaam",
+      "summary": [
+        "One of the five kings of Midian whom Israel killed in the war against Midian, with Balaam son of Beor (Numbers 31:8; Joshua 13:21). Cozbi's father Zur was \"head of the people of a father's house in Midian\" (Numbers 25:15); the text does not say whether he is the same man."
+      ]
+    },
+    {
+      "key": "raeqaem@Num.31.8",
+      "name": "Rekem",
+      "description": "One of the five kings of Midian killed with Balaam",
+      "summary": [
+        "One of the five kings of Midian whom Israel killed in the war against Midian, with Balaam son of Beor (Numbers 31:8; Joshua 13:21)."
+      ]
+    },
+    {
+      "key": "raeba3@Num.31.8",
+      "name": "Reba",
+      "description": "One of the five kings of Midian killed with Balaam",
+      "summary": [
+        "One of the five kings of Midian whom Israel killed in the war against Midian, with Balaam son of Beor (Numbers 31:8; Joshua 13:21)."
+      ]
+    },
+    {
+      "key": "9wwr@Num.25.15",
+      "name": "Zur",
+      "description": "Head of a father's house in Midian, father of Cozbi",
+      "summary": [
+        "Father of Cozbi, the Midianite woman Phinehas killed; he was \"head of the people of a father's house in Midian\" (Numbers 25:15). The text does not say whether he is the Zur who was one of the five kings of Midian (31:8)."
+      ]
+    },
+    {
+      "key": "kkaazebiy@Num.25.15",
+      "name": "Cozbi",
+      "description": "Daughter of Zur of Midian, killed by Phinehas with Zimri at Peor",
+      "summary": [
+        "Daughter of Zur, a chief of Midian. Zimri son of Salu brought her into the camp in the sight of Moses and the people weeping at the tent of meeting; Phinehas son of Eleazar went after them into the chamber and pierced them both, and the plague was stopped (Numbers 25:6-15). Yahweh told Moses to harass the Midianites for the matter of Peor and of Cozbi their sister (25:16-18)."
+      ]
+    },
+    {
+      "key": "2eagaag@Num.24.7",
+      "name": "Agag",
+      "description": "The king Balaam named in his oracle: Israel's king will be higher than Agag",
+      "summary": [
+        "In his third oracle Balaam said of Israel, \"his king shall be higher than Agag, and his kingdom shall be exalted\" (Numbers 24:7). Amalek, \"the first of the nations\", follows in his last oracle (24:20). The text does not say whether Agag was the name of a king of Balaam's day or of the Amalekite kings."
+      ]
+    },
+    {
+      "key": "7obaab@Num.10.29",
+      "name": "Hobab",
+      "description": "Son of Reuel the Midianite, whom Moses asked to guide Israel in the wilderness",
+      "summary": [
+        "Son of Reuel the Midianite, Moses' father-in-law. Moses asked him to come with Israel, to be their eyes in the wilderness; he said he would go back to his own land (Numbers 10:29-32). The Kenites went up with Judah from the city of palms (Judges 1:16).",
+        "Judges 4:11 calls Heber the Kenite one \"of the sons of Hobab, the father-in-law of Moses\". In Numbers 10:29 \"father-in-law of Moses\" may belong to Reuel or to Hobab; the text does not settle which."
+      ]
+    },
+    {
+      "key": "3eamaacaa2@2Sa.17.25",
+      "name": "Amasa",
+      "description": "Son of Jether and Abigail, David's nephew; Absalom's commander, killed by Joab",
+      "summary": [
+        "Son of Jether (Ithra) and of Abigail, the sister of Zeruiah and of David's brothers (2 Samuel 17:25; 1 Chronicles 2:16-17). Absalom set him over the army in place of Joab (2 Samuel 17:25).",
+        "After Absalom died David promised to make him commander in place of Joab, \"are you not my bone and my flesh?\" (2 Samuel 19:13). Sent to call up Judah against Sheba, he was late; Joab met him at the great stone in Gibeon, took his beard as if to kiss him, and struck him with the sword (20:4-12).",
+        "David charged Solomon with this blood, and Solomon had Joab killed for Abner and Amasa, \"two men more righteous and better than he\" (1 Kings 2:5, 32)."
+      ]
+    },
+    {
+      "key": "kkedaorelaa3omaer@Gen.14.1",
+      "name": "Chedorlaomer",
+      "description": "King of Elam, who led the four kings against Sodom and was defeated by Abram",
+      "summary": [
+        "King of Elam. The kings of the plain had served him twelve years and rebelled in the thirteenth; in the fourteenth he and the kings with him struck the Rephaim, Zuzim, Emim and Horites, and came round to the Amalekites and Amorites (Genesis 14:1-7).",
+        "With Tidal, Amraphel and Arioch he defeated the five kings in the valley of Siddim and carried off the goods of Sodom and Gomorrah, and Lot. Abram pursued them with his 318 men to Dan, struck them by night and brought back Lot and all the goods; the king of Sodom met him on his return from defeating Chedorlaomer (Genesis 14:8-17)."
+      ]
+    },
+    {
+      "key": "2ameraapael@Gen.14.1",
+      "name": "Amraphel",
+      "description": "King of Shinar, one of the four kings defeated by Abram",
+      "summary": [
+        "King of Shinar, one of the four kings with Chedorlaomer who carried off Lot from Sodom and were struck by Abram (Genesis 14:1, 9, 15-17)."
+      ]
+    },
+    {
+      "key": "2areywoke@Gen.14.1",
+      "name": "Arioch",
+      "description": "King of Ellasar, one of the four kings defeated by Abram",
+      "summary": [
+        "King of Ellasar, one of the four kings with Chedorlaomer who carried off Lot from Sodom and were struck by Abram (Genesis 14:1, 9, 15-17)."
+      ]
+    },
+    {
+      "key": "ttide3aal@Gen.14.1",
+      "name": "Tidal",
+      "description": "King of Goiim, one of the four kings defeated by Abram",
+      "summary": [
+        "King of Goiim (\"nations\"), one of the four kings with Chedorlaomer who carried off Lot from Sodom and were struck by Abram (Genesis 14:1, 9, 15-17)."
+      ]
+    },
+    {
+      "key": "bbaera3@Gen.14.2",
+      "name": "Bera",
+      "description": "King of Sodom in Abram's day",
+      "summary": [
+        "King of Sodom, one of the five kings of the plain who served Chedorlaomer, rebelled and were defeated in the valley of Siddim (Genesis 14:2, 8-10). The king of Sodom who met Abram on his return, and to whom Abram would not owe even a thread or a sandal strap, is not named again (14:17, 21-24)."
+      ]
+    },
+    {
+      "key": "bbirexa3@Gen.14.2",
+      "name": "Birsha",
+      "description": "King of Gomorrah in Abram's day",
+      "summary": [
+        "King of Gomorrah, one of the five kings of the plain who rebelled against Chedorlaomer and were defeated in the valley of Siddim (Genesis 14:2, 8-10)."
+      ]
+    },
+    {
+      "key": "xine2aab@Gen.14.2",
+      "name": "Shinab",
+      "description": "King of Admah in Abram's day",
+      "summary": [
+        "King of Admah, one of the five kings of the plain who rebelled against Chedorlaomer and were defeated in the valley of Siddim (Genesis 14:2, 8-10)."
+      ]
+    },
+    {
+      "key": "xaeme2eebaer@Gen.14.2",
+      "name": "Shemeber",
+      "description": "King of Zeboiim in Abram's day",
+      "summary": [
+        "King of Zeboiim, one of the five kings of the plain who rebelled against Chedorlaomer and were defeated in the valley of Siddim (Genesis 14:2, 8-10)."
+      ]
+    },
+    {
+      "key": "malekkiy--9aedaeq@Gen.14.18",
+      "name": "Melchizedek",
+      "description": "King of Salem and priest of God Most High, who blessed Abram",
+      "summary": [
+        "King of Salem and priest of God Most High. He brought out bread and wine to Abram returning from the defeat of the kings, and blessed him by God Most High, possessor of heaven and earth; Abram gave him a tenth of everything (Genesis 14:18-20).",
+        "Yahweh swore to David's lord, \"You are a priest forever after the order of Melchizedek\" (Psalm 110:4).",
+        "Hebrews applies the oath to Jesus (Hebrews 5:6, 10; 6:20) and reads Genesis of him: his name is king of righteousness, Salem is peace, and he is \"without father, without mother, without genealogy, having neither beginning of days nor end of life\", in that the text records none; Levi paid him tithes in Abraham, and a priest after his order arises not by a law of fleshly descent but by the power of an endless life (Hebrews 7:1-17)."
+      ]
+    },
+    {
+      "key": "2eabiymaelaeke@Gen.20.2",
+      "name": "Abimelech",
+      "description": "King of Gerar, who took Sarah and made a covenant with Abraham at Beersheba",
+      "summary": [
+        "King of Gerar. Abraham said Sarah was his sister, and Abimelech took her; God warned him in a dream, and he gave her back with sheep, oxen and servants. Abraham prayed, and God healed Abimelech's house (Genesis 20:1-18).",
+        "With Phicol the commander of his army he made a covenant with Abraham at Beersheba over a well his servants had seized (Genesis 21:22-32).",
+        "TIPNR gives this record the Abimelech king of the Philistines at Gerar in Isaac's day, who saw Isaac with Rebekah, whom Isaac had called his sister, sent Isaac away, and later came with Ahuzzath and Phicol to make a covenant with him (Genesis 26:1-31). The text does not say whether he is the same king."
+      ]
+    },
+    {
+      "key": "ppiykol@Gen.21.22",
+      "name": "Phicol",
+      "description": "Commander of the army of Abimelech of Gerar",
+      "summary": [
+        "Commander of Abimelech's army, with him at the covenants with Abraham at Beersheba (Genesis 21:22, 32) and with Isaac (26:26)."
+      ]
+    },
+    {
+      "key": "2ea7uzzat@Gen.26.26",
+      "name": "Ahuzzath",
+      "description": "Friend of Abimelech of Gerar, at his covenant with Isaac",
+      "summary": [
+        "Abimelech's friend, who came with him and Phicol from Gerar to make a covenant with Isaac (Genesis 26:26-31)."
       ]
     }
   ]
