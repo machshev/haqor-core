@@ -147,13 +147,22 @@ His tomb (9:29, where he died) is McFarland's candidate, the Nerkin and Verin
 Naver ("ships") burial mounds between Oshakan and Ashtarak, placed between the
 two. The garden names its word (גַּן) in each of its verses of Genesis 2 and 3.
 
-Eden is placed at the highest peak of Aragats. The garden, "eastward in Eden"
-(Genesis 2:8), McFarland puts "towards the top of the mountain", on ground
-that is not "a steep, jagged peak", but at no site; it is added as an estimate
-in the middle of the caldera, which opens to the east. "A river went out of
-Eden to water the garden; and from thence it was parted, and became into four
-heads" (2:10): the one river is drawn as Eden's course, 2.4 km down from the
-peak into the caldera, all downhill, and the four heads part at the garden.
+Eden is placed at the highest peak of Aragats. The garden is "eastward in
+Eden" (Genesis 2:8), and "a river went out of Eden to water the garden; and
+from thence it was parted, and became into four heads" (2:10): one river comes
+into the garden and four go out of it. So the one river is drawn as Eden's
+course, from the peak into the caldera and out by its east ravine, the
+caldera's outlet, 22.8 km down the mountain as the water runs today; the
+garden lies along it on the eastern slope; and the four heads part at the
+garden's lower edge. The waters of the house Ezekiel saw go out the same way,
+eastward and as one river (Ezekiel 47:1-12), and the way into the garden is
+from the east (Genesis 3:24). McFarland puts the garden "towards the top of
+the mountain", on ground that is not "a steep, jagged peak", at no site; the
+estimate here is lower than his, on the gentle ground of that slope: from
+where the river first falls less than fifty metres in a kilometre (about
+2,100 m up, 11.6 km below the caldera) to where it first reaches level ground
+at the east foot (about 1,830 m, 20.4 km), since a river parts only on level
+ground. The garden's pin is the middle of that stretch.
 
 Of the rivers, the Pishon is the Rioni, the Phasis of Colchis, whose gold is
 Havilah's; and the Gihon the Araxes, about the land of the Kassites, which he
@@ -226,25 +235,26 @@ rival site.
 McFarland does not claim that the four rise at Aragats today; the text says
 that a river went out of Eden to water the garden and from there parted into
 four heads (2:10). Each river is drawn with its course before the flood, from
-the mountain itself, as its first location, so that it is the one shown. As on
-McFarland's map of the four rivers of Aragats, the four heads part in the
-middle of the caldera, among the four peaks, and run down the four ravines
-that carry most of the water falling on the summit: north, north-west, east
-and south. From the foot of the mountain each goes on to where it first meets
-the river it became, then on down that river; which head became which river
-is the matching that climbs least without any two heads crossing. The courses
-are estimated by the haqor app's `tool/build_eden_courses.dart` over its
-Terrain Tiles relief: off the mountain, as the water runs, and beyond it as
-the way of least climbing (a metre climbed costs fifty metres of length).
+the parting, as its first location, so that it is the one shown. McFarland's
+map of the four rivers of Aragats has the four heads part in the middle of
+the caldera and run down four sides of the mountain; the text has them part
+only after the one river has watered the garden, so here they part at the
+garden's lower edge, at the east foot. From the parting each goes on to where
+it first meets the river it became, then on down that river. The courses are
+estimated by the haqor app's `tool/build_eden_courses.dart` over its Terrain
+Tiles relief: the one river and the Gihon as the water runs, and the other
+three by the way of least climbing (a metre climbed costs fifty metres of
+length), each kept apart from the heads already drawn.
 
-The Gihon takes the east ravine, the caldera's outlet, which carries most of
-the summit's water, and alone runs downhill all the way, 87 km to the Araxes
-in the Ararat plain. Over today's land the Pishon, by the north ravine, must
-climb about 1,200 m to reach the Rioni below Kutaisi; the Euphrates, by the
-north-west ravine and round the west of the mountain, about 1,500 m to reach
-its head by Diyadin; and the Hiddekel, by the south ravine, west of Mount
-Ararat and past Lake Van, about 1,950 m to reach the Tigris between Hasankeyf
-and Cizre: the land, on this reading, was reshaped by the flood, as a canyon
+The Gihon is the one river's own water going on: it alone runs downhill all
+the way, 67 km south by the valley of the Kasakh to the Araxes in the Ararat
+plain. Over today's land the Pishon, north-west from the parting and round
+the north-east of the mountain, must climb about 1,200 m to reach the Rioni
+below Kutaisi; the Euphrates, south-west over the southern skirts of the
+mountain, about 1,570 m to reach its head by Diyadin; and the Hiddekel,
+south-west beside it, west of Mount Ararat and past Lake Van, about 1,950 m
+to reach the Tigris between Hasankeyf and Cizre: the land, on this reading,
+was reshaped by the flood, as a canyon
 shows land can be; the courses are a theoretical approximation, not a survey.
 The Pishon's and the Gihon's pins are where they meet the Rioni and the
 Araxes, and those rivers are drawn only from there down: above, their courses
