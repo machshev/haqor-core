@@ -1,6 +1,99 @@
 {
   "book": 5,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "watch",
+        "position": 0
+      },
+      {
+        "gloss": "yourself",
+        "position": 1
+      },
+      {
+        "gloss": "lest",
+        "position": 2
+      },
+      {
+        "gloss": "you be ensnared",
+        "position": 3
+      },
+      {
+        "gloss": "in following them",
+        "position": 4
+      },
+      {
+        "gloss": "after",
+        "position": 5
+      },
+      {
+        "gloss": "they are destroyed",
+        "position": 6
+      },
+      {
+        "gloss": "from before you",
+        "position": 7
+      },
+      {
+        "gloss": "and lest",
+        "position": 8
+      },
+      {
+        "gloss": "you inquire",
+        "position": 9
+      },
+      {
+        "gloss": "about their gods",
+        "position": 10
+      },
+      {
+        "gloss": "saying",
+        "position": 11
+      },
+      {
+        "gloss": "How",
+        "position": 12
+      },
+      {
+        "gloss": "do serve",
+        "position": 13
+      },
+      {
+        "gloss": "nations",
+        "position": 14
+      },
+      {
+        "gloss": "these",
+        "position": 15
+      },
+      {
+        "gloss": "object",
+        "position": 16
+      },
+      {
+        "gloss": "their gods",
+        "position": 17
+      },
+      {
+        "gloss": "And will do",
+        "position": 18
+      },
+      {
+        "gloss": "thus",
+        "position": 19
+      },
+      {
+        "gloss": "also",
+        "position": 20
+      },
+      {
+        "gloss": "I",
+        "position": 21
+      }
+    ],
+    "translation": "[watch|0] [yourself|1], [lest|2] [you be ensnared|3] [in following them|4], [after|5] [they are destroyed|6] [from before you|7], [and lest|8] [you inquire|9] [about their gods|10], [saying|11], ‘[How|12] [do|13] [these|15] [nations|14] [serve|13] {([object|16])} [their gods|17]? [And|18] [thus|19] [I|21] [also|20] [will do|18].’"
+  },
   "source": "ot",
   "verse": 30,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "take heed",
+        "gloss": "watch",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HVNv2ms",
@@ -26,7 +119,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to yourself",
+        "gloss": "yourself",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2ms",
@@ -58,7 +151,7 @@
           "existing": "nqx",
           "word": 0
         },
-        "gloss": "you should be ensnared",
+        "gloss": "you be ensnared",
         "language": "he",
         "lemma": "נָקַשׁ",
         "morph": "HVNi2ms",
@@ -74,7 +167,7 @@
           "existing": "27r",
           "word": 0
         },
-        "gloss": "after them",
+        "gloss": "in following them",
         "language": "he",
         "lemma": "אַחַר",
         "morph": "HR/Sp3mp",
@@ -106,7 +199,7 @@
           "existing": "xmd",
           "word": 0
         },
-        "gloss": "have been destroyed they",
+        "gloss": "they are destroyed",
         "language": "he",
         "lemma": "שָׁמַד",
         "morph": "HVNc/Sp3mp",
@@ -154,7 +247,7 @@
           "existing": "drx",
           "word": 0
         },
-        "gloss": "you should enquire",
+        "gloss": "you inquire",
         "language": "he",
         "lemma": "דָּרַשׁ",
         "morph": "HVqi2ms",
@@ -170,7 +263,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "of gods their",
+        "gloss": "about their gods",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HR/Ncmpc/Sp3mp",
@@ -202,7 +295,7 @@
           "existing": "2yk",
           "word": 1
         },
-        "gloss": "how?",
+        "gloss": "How",
         "language": "he",
         "lemma": "אֵיכָה",
         "morph": "HTi",
@@ -218,7 +311,7 @@
           "existing": "3bd",
           "word": 1
         },
-        "gloss": "do they serve",
+        "gloss": "do serve",
         "language": "he",
         "lemma": "עָבַד",
         "morph": "HVqi3mp",
@@ -234,7 +327,7 @@
           "existing": "gwh",
           "word": 0
         },
-        "gloss": "the nations",
+        "gloss": "nations",
         "language": "he",
         "lemma": "גּוֹי",
         "morph": "HTd/Ncmpa",
@@ -266,7 +359,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -282,7 +375,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "gods their",
+        "gloss": "their gods",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp3mp",
@@ -298,7 +391,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "so I may do",
+        "gloss": "And will do",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqi1cs",

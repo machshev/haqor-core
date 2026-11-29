@@ -1,6 +1,83 @@
 {
   "book": 5,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "you must surely",
+        "position": 0
+      },
+      {
+        "gloss": "strike",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the dwellers of",
+        "position": 3
+      },
+      {
+        "gloss": "city",
+        "position": 4
+      },
+      {
+        "gloss": "that",
+        "position": 5
+      },
+      {
+        "gloss": "with the edge of",
+        "position": 6
+      },
+      {
+        "gloss": "the sword",
+        "position": 7
+      },
+      {
+        "gloss": "devoting to destruction",
+        "position": 8
+      },
+      {
+        "gloss": "it",
+        "position": 9
+      },
+      {
+        "gloss": "and",
+        "position": 10
+      },
+      {
+        "gloss": "all",
+        "position": 11
+      },
+      {
+        "gloss": "who",
+        "position": 12
+      },
+      {
+        "gloss": "are in it",
+        "position": 13
+      },
+      {
+        "gloss": "and",
+        "position": 14
+      },
+      {
+        "gloss": "its livestock",
+        "position": 15
+      },
+      {
+        "gloss": "with the edge of",
+        "position": 16
+      },
+      {
+        "gloss": "the sword",
+        "position": 17
+      }
+    ],
+    "translation": "[you must surely|0] [strike|1] {([object|2])} [the dwellers of|3] [that|5] [city|4] [with the edge of|6] [the sword|7], [devoting|8] [it|9] [and|10] [all|11] [who|12] {[are|13]} [in it|13] [and|14] [its livestock|15] [to destruction|8] [with the edge of|16] [the sword|17]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "certainly",
+        "gloss": "you must surely",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HVha",
@@ -26,7 +103,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "you will strike",
+        "gloss": "strike",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HVhi2ms",
@@ -42,7 +119,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +135,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "the inhabitants of",
+        "gloss": "the dwellers of",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HVqrmpc",
@@ -74,7 +151,7 @@
           "existing": "3yr",
           "word": 0
         },
-        "gloss": "the city",
+        "gloss": "city",
         "language": "he",
         "lemma": "עִיר",
         "morph": "HTd/Ncfsa",
@@ -106,7 +183,7 @@
           "existing": "ph",
           "word": 0
         },
-        "gloss": "to the mouth of",
+        "gloss": "with the edge of",
         "language": "he",
         "lemma": "פֶּה",
         "morph": "HR/Ncmsc",
@@ -138,7 +215,7 @@
           "existing": "7rm",
           "word": 1
         },
-        "gloss": "totally destroy",
+        "gloss": "devoting to destruction",
         "language": "he",
         "lemma": "חָרַם",
         "morph": "HVha",
@@ -154,7 +231,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← it",
+        "gloss": "it",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3fs",
@@ -170,7 +247,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -234,7 +311,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -250,7 +327,7 @@
           "existing": "bhm",
           "word": 0
         },
-        "gloss": "livestock its",
+        "gloss": "its livestock",
         "language": "he",
         "lemma": "בְּהֵמָה",
         "morph": "HNcfsc/Sp3fs",
@@ -266,7 +343,7 @@
           "existing": "ph",
           "word": 0
         },
-        "gloss": "to the mouth of",
+        "gloss": "with the edge of",
         "language": "he",
         "lemma": "פֶּה",
         "morph": "HR/Ncmsc",

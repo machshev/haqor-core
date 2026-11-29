@@ -1,6 +1,95 @@
 {
   "book": 5,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But",
+        "position": 0
+      },
+      {
+        "gloss": "the women",
+        "position": 1
+      },
+      {
+        "gloss": "and the children",
+        "position": 2
+      },
+      {
+        "gloss": "and the cattle",
+        "position": 3
+      },
+      {
+        "gloss": "and everything",
+        "position": 4
+      },
+      {
+        "gloss": "that",
+        "position": 5
+      },
+      {
+        "gloss": "is",
+        "position": 6
+      },
+      {
+        "gloss": "in the city",
+        "position": 7
+      },
+      {
+        "gloss": "all",
+        "position": 8
+      },
+      {
+        "gloss": "its spoil",
+        "position": 9
+      },
+      {
+        "gloss": "you shall plunder",
+        "position": 10
+      },
+      {
+        "gloss": "for yourself",
+        "position": 11
+      },
+      {
+        "gloss": "and you shall consume",
+        "position": 12
+      },
+      {
+        "gloss": "object",
+        "position": 13
+      },
+      {
+        "gloss": "the spoil of",
+        "position": 14
+      },
+      {
+        "gloss": "your enemies",
+        "position": 15
+      },
+      {
+        "gloss": "which",
+        "position": 16
+      },
+      {
+        "gloss": "has given",
+        "position": 17
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 18
+      },
+      {
+        "gloss": "your God",
+        "position": 19
+      },
+      {
+        "gloss": "to you",
+        "position": 20
+      }
+    ],
+    "translation": "[But|0] [the women|1] [and the children|2] [and the cattle|3] [and everything|4] [that|5] [is|6] [in the city|7], [all|8] [its spoil|9], [you shall plunder|10] [for yourself|11], [and you shall consume|12] {([object|13])} [the spoil of|14] [your enemies|15], [which|16] [Yahweh|18] [your God|19] [has given|17] [to you|20]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "rqq",
           "word": 0
         },
-        "gloss": "only",
+        "gloss": "But",
         "language": "he",
         "lemma": "רַק",
         "morph": "HTa",
@@ -42,7 +131,7 @@
           "existing": "6pp",
           "word": 0
         },
-        "gloss": "and the little ones",
+        "gloss": "and the children",
         "language": "he",
         "lemma": "טַף",
         "morph": "HC/Td/Ncmsa",
@@ -58,7 +147,7 @@
           "existing": "bhm",
           "word": 0
         },
-        "gloss": "and the livestock",
+        "gloss": "and the cattle",
         "language": "he",
         "lemma": "בְּהֵמָה",
         "morph": "HC/Td/Ncfsa",
@@ -74,7 +163,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "and all",
+        "gloss": "and everything",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/Ncmsa",
@@ -106,7 +195,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will be",
+        "gloss": "is",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -154,7 +243,7 @@
           "existing": "xll",
           "word": 0
         },
-        "gloss": "booty its",
+        "gloss": "its spoil",
         "language": "he",
         "lemma": "שָׁלָל",
         "morph": "HNcmsc/Sp3fs",
@@ -170,7 +259,7 @@
           "existing": "bzz",
           "word": 0
         },
-        "gloss": "you will plunder",
+        "gloss": "you shall plunder",
         "language": "he",
         "lemma": "בָּזַז",
         "morph": "HVqi2ms",
@@ -202,7 +291,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "and you will consume",
+        "gloss": "and you shall consume",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HC/Vqq2ms",
@@ -218,7 +307,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -234,7 +323,7 @@
           "existing": "xll",
           "word": 0
         },
-        "gloss": "the booty of",
+        "gloss": "the spoil of",
         "language": "he",
         "lemma": "שָׁלָל",
         "morph": "HNcmsc",
@@ -250,7 +339,7 @@
           "existing": "2yb",
           "word": 0
         },
-        "gloss": "enemies your",
+        "gloss": "your enemies",
         "language": "he",
         "lemma": "אָיַב",
         "morph": "HVqrmpc/Sp2ms",
@@ -282,7 +371,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "he has given",
+        "gloss": "has given",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqp3ms",
@@ -314,7 +403,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",

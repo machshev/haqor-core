@@ -1,6 +1,55 @@
 {
   "book": 5,
   "chapter": 18,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And if",
+        "position": 0
+      },
+      {
+        "gloss": "you say",
+        "position": 1
+      },
+      {
+        "gloss": "in your heart",
+        "position": 2
+      },
+      {
+        "gloss": "How",
+        "position": 3
+      },
+      {
+        "gloss": "will we recognize",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "a word",
+        "position": 6
+      },
+      {
+        "gloss": "that",
+        "position": 7
+      },
+      {
+        "gloss": "not",
+        "position": 8
+      },
+      {
+        "gloss": "has spoken",
+        "position": 9
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 10
+      }
+    ],
+    "translation": "[And if|0] [you say|1] [in your heart|2], ‘[How|3] [will we recognize|4] {([object|5])} [a word|6] [that|7] [Yahweh|10] [has|9] [not|8] [spoken|9]?’"
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "and if",
+        "gloss": "And if",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC/C",
@@ -26,7 +75,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "you will say",
+        "gloss": "you say",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqi2ms",
@@ -42,7 +91,7 @@
           "existing": "lbb",
           "word": 1
         },
-        "gloss": "in heart your",
+        "gloss": "in your heart",
         "language": "he",
         "lemma": "לֵבָב",
         "morph": "HR/Ncmsc/Sp2ms",
@@ -58,7 +107,7 @@
           "existing": "2yk",
           "word": 1
         },
-        "gloss": "how?",
+        "gloss": "How",
         "language": "he",
         "lemma": "אֵיכָה",
         "morph": "HTi",
@@ -74,7 +123,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "will we know",
+        "gloss": "will we recognize",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVqi1cp",
@@ -90,7 +139,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +155,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "the word",
+        "gloss": "a word",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HTd/Ncmsa",
@@ -122,7 +171,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -154,7 +203,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "he has spoken it",
+        "gloss": "has spoken",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpp3ms/Sp3ms",

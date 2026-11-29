@@ -1,6 +1,87 @@
 {
   "book": 5,
   "chapter": 19,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And this",
+        "position": 0
+      },
+      {
+        "gloss": "is the rule for",
+        "position": 1
+      },
+      {
+        "gloss": "the manslayer",
+        "position": 2
+      },
+      {
+        "gloss": "who",
+        "position": 3
+      },
+      {
+        "gloss": "flees",
+        "position": 4
+      },
+      {
+        "gloss": "there",
+        "position": 5
+      },
+      {
+        "gloss": "and lives",
+        "position": 6
+      },
+      {
+        "gloss": "who",
+        "position": 7
+      },
+      {
+        "gloss": "strikes",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "his neighbor",
+        "position": 10
+      },
+      {
+        "gloss": "without",
+        "position": 11
+      },
+      {
+        "gloss": "intent",
+        "position": 12
+      },
+      {
+        "gloss": "and he",
+        "position": 13
+      },
+      {
+        "gloss": "not",
+        "position": 14
+      },
+      {
+        "gloss": "did hate",
+        "position": 15
+      },
+      {
+        "gloss": "him",
+        "position": 16
+      },
+      {
+        "gloss": "from previous",
+        "position": 17
+      },
+      {
+        "gloss": "times",
+        "position": 18
+      }
+    ],
+    "translation": "[And this|0] {[is|1]} [the rule for|1] [the manslayer|2] [who|3] [flees|4] [there|5] [and lives|6] ([who|7] [strikes|8] {([object|9])} [his neighbor|10] [without|11] [intent|12], [and he|13] [did|15] [not|14] [hate|15] [him|16] [from previous|17] [times|18],"
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "and this",
+        "gloss": "And this",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HC/Pdxms",
@@ -26,7 +107,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "will be the case of",
+        "gloss": "is the rule for",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmsc",
@@ -42,7 +123,7 @@
           "existing": "r97",
           "word": 0
         },
-        "gloss": "the killer",
+        "gloss": "the manslayer",
         "language": "he",
         "lemma": "רָצַח",
         "morph": "HTd/Vqrmsa",
@@ -74,7 +155,7 @@
           "existing": "nws",
           "word": 0
         },
-        "gloss": "he will flee",
+        "gloss": "flees",
         "language": "he",
         "lemma": "נוּס",
         "morph": "HVqi3ms",
@@ -90,7 +171,7 @@
           "existing": "xm",
           "word": 1
         },
-        "gloss": "there towards",
+        "gloss": "there",
         "language": "he",
         "lemma": "שָׁם",
         "morph": "HD/Sd",
@@ -106,7 +187,7 @@
           "existing": "7yh",
           "word": 1
         },
-        "gloss": "and he will live",
+        "gloss": "and lives",
         "language": "he",
         "lemma": "חָיָה",
         "morph": "HC/Vqq3ms",
@@ -138,7 +219,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "he will strike",
+        "gloss": "strikes",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HVhi3ms",
@@ -154,7 +235,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -170,7 +251,7 @@
           "existing": "r3h",
           "word": 1
         },
-        "gloss": "companion his",
+        "gloss": "his neighbor",
         "language": "he",
         "lemma": "רֵעַ",
         "morph": "HNcmsc/Sp3ms",
@@ -186,7 +267,7 @@
           "existing": "blh",
           "word": 1
         },
-        "gloss": "with not",
+        "gloss": "without",
         "language": "he",
         "lemma": "בְּלִי",
         "morph": "HR/Ncmsc",
@@ -202,7 +283,7 @@
           "existing": "yd3",
           "word": 1
         },
-        "gloss": "knowledge",
+        "gloss": "intent",
         "language": "he",
         "lemma": "דַּעַת",
         "morph": "HNcfsa",
@@ -250,7 +331,7 @@
           "existing": "cn2",
           "word": 0
         },
-        "gloss": "was hating",
+        "gloss": "did hate",
         "language": "he",
         "lemma": "שָׂנֵא",
         "morph": "HVqrmsa",
@@ -282,7 +363,7 @@
           "existing": "tmwl",
           "word": 0
         },
-        "gloss": "from yesterday",
+        "gloss": "from previous",
         "language": "he",
         "lemma": "תְּמוֹל",
         "morph": "HR/D",
@@ -298,7 +379,7 @@
           "existing": "xlx",
           "word": 3
         },
-        "gloss": "the third day",
+        "gloss": "times",
         "language": "he",
         "lemma": "שִׁלְשֹׁם",
         "morph": "HNcmsa",

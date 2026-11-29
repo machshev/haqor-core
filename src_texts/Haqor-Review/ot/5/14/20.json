@@ -1,6 +1,27 @@
 {
   "book": 5,
   "chapter": 14,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "all",
+        "position": 0
+      },
+      {
+        "gloss": "flying things",
+        "position": 1
+      },
+      {
+        "gloss": "clean",
+        "position": 2
+      },
+      {
+        "gloss": "You may eat",
+        "position": 3
+      }
+    ],
+    "translation": "[You may eat|3] [all|0] [clean|2] [flying things|1]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +31,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "every",
+        "gloss": "all",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -26,7 +47,7 @@
           "existing": "3wp",
           "word": 1
         },
-        "gloss": "insect",
+        "gloss": "flying things",
         "language": "he",
         "lemma": "עוֹף",
         "morph": "HNcmsa",
@@ -58,7 +79,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "you will eat",
+        "gloss": "You may eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi2mp",

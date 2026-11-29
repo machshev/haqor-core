@@ -1,6 +1,91 @@
 {
   "book": 5,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Only",
+        "position": 0
+      },
+      {
+        "gloss": "as much as",
+        "position": 1
+      },
+      {
+        "gloss": "desire",
+        "position": 2
+      },
+      {
+        "gloss": "you",
+        "position": 3
+      },
+      {
+        "gloss": "you may slaughter",
+        "position": 4
+      },
+      {
+        "gloss": "and eat",
+        "position": 5
+      },
+      {
+        "gloss": "meat",
+        "position": 6
+      },
+      {
+        "gloss": "according to the blessing of",
+        "position": 7
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 8
+      },
+      {
+        "gloss": "your God",
+        "position": 9
+      },
+      {
+        "gloss": "that",
+        "position": 10
+      },
+      {
+        "gloss": "he has given",
+        "position": 11
+      },
+      {
+        "gloss": "to you",
+        "position": 12
+      },
+      {
+        "gloss": "within all",
+        "position": 13
+      },
+      {
+        "gloss": "your gates",
+        "position": 14
+      },
+      {
+        "gloss": "the unclean",
+        "position": 15
+      },
+      {
+        "gloss": "and the clean",
+        "position": 16
+      },
+      {
+        "gloss": "may eat it",
+        "position": 17
+      },
+      {
+        "gloss": "as they would a gazelle",
+        "position": 18
+      },
+      {
+        "gloss": "or a deer",
+        "position": 19
+      }
+    ],
+    "translation": "[Only|0], [you may slaughter|4] [and eat|5] [meat|6] [within all|13] [your gates|14], [as much as|1] [you|3] [desire|2], [according to the blessing of|7] [Yahweh|8] [your God|9] [that|10] [he has given|11] [to you|12]; [the unclean|15] [and the clean|16] [may eat it|17], [as they would a gazelle|18] [or a deer|19]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "rqq",
           "word": 0
         },
-        "gloss": "only",
+        "gloss": "Only",
         "language": "he",
         "lemma": "רַק",
         "morph": "HTa",
@@ -26,7 +111,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "in all",
+        "gloss": "as much as",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -42,7 +127,7 @@
           "existing": "2wh",
           "word": 3
         },
-        "gloss": "the desire of",
+        "gloss": "desire",
         "language": "he",
         "lemma": "אַוָּה",
         "morph": "HNcfsc",
@@ -58,7 +143,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "self your",
+        "gloss": "you",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsc/Sp2ms",
@@ -74,7 +159,7 @@
           "existing": "zb7",
           "word": 2
         },
-        "gloss": "you will slaughter",
+        "gloss": "you may slaughter",
         "language": "he",
         "lemma": "זָבַח",
         "morph": "HVqi2ms",
@@ -90,7 +175,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "and you will eat",
+        "gloss": "and eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HC/Vqq2ms",
@@ -154,7 +239,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -170,7 +255,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -218,7 +303,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "in all",
+        "gloss": "within all",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -234,7 +319,7 @@
           "existing": "x3r",
           "word": 0
         },
-        "gloss": "gates your",
+        "gloss": "your gates",
         "language": "he",
         "lemma": "שַׁעַר",
         "morph": "HNcmpc/Sp2ms",
@@ -282,7 +367,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "he will eat it",
+        "gloss": "may eat it",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi3ms/Sp3ms",
@@ -300,7 +385,7 @@
           },
           "word": 2
         },
-        "gloss": "like gazelle",
+        "gloss": "as they would a gazelle",
         "language": "he",
         "lemma": "צְבִי",
         "morph": "HRd/Ncbsa",
@@ -316,7 +401,7 @@
           "existing": "2wl",
           "word": 5
         },
-        "gloss": "and like deer",
+        "gloss": "or a deer",
         "language": "he",
         "lemma": "אַיָּל",
         "morph": "HC/Rd/Ncbsa",

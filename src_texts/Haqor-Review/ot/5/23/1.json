@@ -1,6 +1,51 @@
 {
   "book": 5,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "not",
+        "position": 0
+      },
+      {
+        "gloss": "shall take",
+        "position": 1
+      },
+      {
+        "gloss": "A man",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "the wife of",
+        "position": 4
+      },
+      {
+        "gloss": "his father",
+        "position": 5
+      },
+      {
+        "gloss": "and not",
+        "position": 6
+      },
+      {
+        "gloss": "he shall uncover",
+        "position": 7
+      },
+      {
+        "gloss": "the hem of",
+        "position": 8
+      },
+      {
+        "gloss": "his father",
+        "position": 9
+      }
+    ],
+    "translation": "[A man|2] [shall|1] [not|0] [take|1] {([object|3])} [the wife of|4] [his father|5]; [and|6] [he shall|7] [not|6] [uncover|7] [the hem of|8] [his father|9]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -26,7 +71,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "he will take",
+        "gloss": "shall take",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVqi3ms",
@@ -42,7 +87,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "a man",
+        "gloss": "A man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -58,7 +103,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +135,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father his",
+        "gloss": "his father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp3ms",
@@ -122,7 +167,7 @@
           "existing": "glh",
           "word": 0
         },
-        "gloss": "he will uncover",
+        "gloss": "he shall uncover",
         "language": "he",
         "lemma": "גָּלָה",
         "morph": "HVpi3ms",
@@ -138,7 +183,7 @@
           "existing": "knp",
           "word": 0
         },
-        "gloss": "the skirt of",
+        "gloss": "the hem of",
         "language": "he",
         "lemma": "כָּנָף",
         "morph": "HNcfsc",
@@ -154,7 +199,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father his",
+        "gloss": "his father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp3ms",

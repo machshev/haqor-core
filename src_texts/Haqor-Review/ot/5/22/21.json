@@ -1,6 +1,99 @@
 {
   "book": 5,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "then they shall bring out",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the girl",
+        "position": 2
+      },
+      {
+        "gloss": "to",
+        "position": 3
+      },
+      {
+        "gloss": "the door of",
+        "position": 4
+      },
+      {
+        "gloss": "the house of",
+        "position": 5
+      },
+      {
+        "gloss": "her father",
+        "position": 6
+      },
+      {
+        "gloss": "and shall stone her",
+        "position": 7
+      },
+      {
+        "gloss": "the men of",
+        "position": 8
+      },
+      {
+        "gloss": "her city",
+        "position": 9
+      },
+      {
+        "gloss": "with stones",
+        "position": 10
+      },
+      {
+        "gloss": "and she shall die",
+        "position": 11
+      },
+      {
+        "gloss": "because",
+        "position": 12
+      },
+      {
+        "gloss": "she has done",
+        "position": 13
+      },
+      {
+        "gloss": "a disgraceful thing",
+        "position": 14
+      },
+      {
+        "gloss": "in Israel",
+        "position": 15
+      },
+      {
+        "gloss": "to commit fornication",
+        "position": 16
+      },
+      {
+        "gloss": "in the house of",
+        "position": 17
+      },
+      {
+        "gloss": "her father",
+        "position": 18
+      },
+      {
+        "gloss": "and you shall remove",
+        "position": 19
+      },
+      {
+        "gloss": "the evil",
+        "position": 20
+      },
+      {
+        "gloss": "from among you",
+        "position": 21
+      }
+    ],
+    "translation": "[then they shall bring out|0] {([object|1])} [the girl|2] [to|3] [the door of|4] [the house of|5] [her father|6], [and|7] [the men of|8] [her city|9] [shall stone her|7] [with stones|10], [and she shall die|11], [because|12] [she has done|13] [a disgraceful thing|14] [in Israel|15], [to commit fornication|16] {[in|17]} [the house of|17] [her father|18]; [and you shall remove|19] [the evil|20] [from among you|21]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "and they will bring out",
+        "gloss": "then they shall bring out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HC/Vhq3cp",
@@ -26,7 +119,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +135,7 @@
           "existing": "n3r",
           "word": 1
         },
-        "gloss": "the young woman",
+        "gloss": "the girl",
         "language": "he",
         "lemma": "נַעֲרָה",
         "morph": "HTd/Ncfsa",
@@ -74,7 +167,7 @@
           "existing": "pt7",
           "word": 1
         },
-        "gloss": "the entrance of",
+        "gloss": "the door of",
         "language": "he",
         "lemma": "פֶּתַח",
         "morph": "HNcmsc",
@@ -106,7 +199,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father her",
+        "gloss": "her father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp3fs",
@@ -122,7 +215,7 @@
           "existing": "sql",
           "word": 0
         },
-        "gloss": "and they will stone her",
+        "gloss": "and shall stone her",
         "language": "he",
         "lemma": "סָקַל",
         "morph": "HC/Vqq3cp/Sp3fs",
@@ -154,7 +247,7 @@
           "existing": "3yr",
           "word": 0
         },
-        "gloss": "city her",
+        "gloss": "her city",
         "language": "he",
         "lemma": "עִיר",
         "morph": "HNcfsc/Sp3fs",
@@ -186,7 +279,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "and she will die",
+        "gloss": "and she shall die",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HC/Vqq3fs",
@@ -202,7 +295,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "because",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -234,7 +327,7 @@
           "existing": "nbl",
           "word": 4
         },
-        "gloss": "folly",
+        "gloss": "a disgraceful thing",
         "language": "he",
         "lemma": "נְבָלָה",
         "morph": "HNcfsa",
@@ -266,7 +359,7 @@
           "existing": "znh",
           "word": 0
         },
-        "gloss": "by acting as a prostitute",
+        "gloss": "to commit fornication",
         "language": "he",
         "lemma": "זָנָה",
         "morph": "HR/Vqc",
@@ -282,7 +375,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "the house of",
+        "gloss": "in the house of",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc",
@@ -298,7 +391,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father her",
+        "gloss": "her father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp3fs",
@@ -314,7 +407,7 @@
           "existing": "b3r",
           "word": 0
         },
-        "gloss": "and you will remove",
+        "gloss": "and you shall remove",
         "language": "he",
         "lemma": "בָּעַר",
         "morph": "HC/Vpq2ms",
@@ -346,7 +439,7 @@
           "existing": "qrb",
           "word": 1
         },
-        "gloss": "from midst your",
+        "gloss": "from among you",
         "language": "he",
         "lemma": "קֶרֶב",
         "morph": "HR/Ncmsc/Sp2ms",

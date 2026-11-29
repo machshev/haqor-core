@@ -1,6 +1,91 @@
 {
   "book": 5,
   "chapter": 18,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But",
+        "position": 0
+      },
+      {
+        "gloss": "the prophet",
+        "position": 1
+      },
+      {
+        "gloss": "who",
+        "position": 2
+      },
+      {
+        "gloss": "presumes",
+        "position": 3
+      },
+      {
+        "gloss": "to speak",
+        "position": 4
+      },
+      {
+        "gloss": "a word",
+        "position": 5
+      },
+      {
+        "gloss": "in my name",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "which",
+        "position": 8
+      },
+      {
+        "gloss": "not",
+        "position": 9
+      },
+      {
+        "gloss": "I have commanded him",
+        "position": 10
+      },
+      {
+        "gloss": "to speak",
+        "position": 11
+      },
+      {
+        "gloss": "or who",
+        "position": 12
+      },
+      {
+        "gloss": "speaks",
+        "position": 13
+      },
+      {
+        "gloss": "in the name of",
+        "position": 14
+      },
+      {
+        "gloss": "gods",
+        "position": 15
+      },
+      {
+        "gloss": "other",
+        "position": 16
+      },
+      {
+        "gloss": "then shall die",
+        "position": 17
+      },
+      {
+        "gloss": "prophet",
+        "position": 18
+      },
+      {
+        "gloss": "that",
+        "position": 19
+      }
+    ],
+    "translation": "[But|0] [the prophet|1] [who|2] [presumes|3] [to speak|4] [a word|5] [in my name|6], {([object|7])} [which|8] [I have|10] [not|9] [commanded him|10] [to speak|11] [or who|12] [speaks|13] [in the name of|14] [other|16] [gods|15], [then|17] [that|19] [prophet|18] [shall die|17].’"
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "2k",
           "word": 0
         },
-        "gloss": "nevertheless",
+        "gloss": "But",
         "language": "he",
         "lemma": "אַךְ",
         "morph": "HTa",
@@ -58,7 +143,7 @@
           "existing": "zyd",
           "word": 1
         },
-        "gloss": "he will act presumptuously",
+        "gloss": "presumes",
         "language": "he",
         "lemma": "זִיד",
         "morph": "HVhi3ms",
@@ -74,7 +159,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "by speaking",
+        "gloss": "to speak",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HR/Vpc",
@@ -106,7 +191,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "in name my",
+        "gloss": "in my name",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HR/Ncmsc/Sp1cs",
@@ -122,7 +207,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +223,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that which",
+        "gloss": "which",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -170,7 +255,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "I commanded him",
+        "gloss": "I have commanded him",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVpp1cs/Sp3ms",
@@ -202,7 +287,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "and who",
+        "gloss": "or who",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HC/Tr",
@@ -218,7 +303,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "he will speak",
+        "gloss": "speaks",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpi3ms",
@@ -282,7 +367,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "and he will die",
+        "gloss": "then shall die",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HC/Vqq3ms",
@@ -298,7 +383,7 @@
           "existing": "nb2",
           "word": 0
         },
-        "gloss": "the prophet",
+        "gloss": "prophet",
         "language": "he",
         "lemma": "נָבִיא",
         "morph": "HTd/Ncmsa",
@@ -314,7 +399,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "him",
+        "gloss": "that",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HTd/Pp3ms",

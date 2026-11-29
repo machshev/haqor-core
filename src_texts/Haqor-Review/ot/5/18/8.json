@@ -1,6 +1,39 @@
 {
   "book": 5,
   "chapter": 18,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "portions",
+        "position": 0
+      },
+      {
+        "gloss": "equal",
+        "position": 1
+      },
+      {
+        "gloss": "They shall eat",
+        "position": 2
+      },
+      {
+        "gloss": "apart from",
+        "position": 3
+      },
+      {
+        "gloss": "what he receives from selling",
+        "position": 4
+      },
+      {
+        "gloss": "the property of",
+        "position": 5
+      },
+      {
+        "gloss": "his fathers",
+        "position": 6
+      }
+    ],
+    "translation": "[They shall eat|2] [equal|1] [portions|0], [apart from|3] [what he receives from selling|4] [the property of|5] [his fathers|6]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "7lq",
           "word": 1
         },
-        "gloss": "a portion",
+        "gloss": "portions",
         "language": "he",
         "lemma": "חֵלֶק",
         "morph": "HNcmsa",
@@ -26,7 +59,7 @@
           "existing": "7lq",
           "word": 1
         },
-        "gloss": "like a portion",
+        "gloss": "equal",
         "language": "he",
         "lemma": "חֵלֶק",
         "morph": "HR/Ncmsa",
@@ -42,7 +75,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "they will eat",
+        "gloss": "They shall eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi3mp",
@@ -58,7 +91,7 @@
           "existing": "bdd",
           "word": 0
         },
-        "gloss": "besides",
+        "gloss": "apart from",
         "language": "he",
         "lemma": "בַּד",
         "morph": "HR/Ncmsa",
@@ -74,7 +107,7 @@
           "existing": "mkr",
           "word": 1
         },
-        "gloss": "sales his",
+        "gloss": "what he receives from selling",
         "language": "he",
         "lemma": "מִמְכָּר",
         "morph": "HNcmpc/Sp3ms",
@@ -90,7 +123,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "the property of",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -106,7 +139,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "the fathers",
+        "gloss": "his fathers",
         "language": "he",
         "lemma": "אָב",
         "morph": "HTd/Ncmpa",

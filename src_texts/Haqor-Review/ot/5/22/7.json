@@ -1,6 +1,63 @@
 {
   "book": 5,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Be sure",
+        "position": 0
+      },
+      {
+        "gloss": "to let go",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the mother",
+        "position": 3
+      },
+      {
+        "gloss": "but",
+        "position": 4
+      },
+      {
+        "gloss": "the young",
+        "position": 5
+      },
+      {
+        "gloss": "you may take",
+        "position": 6
+      },
+      {
+        "gloss": "for yourself",
+        "position": 7
+      },
+      {
+        "gloss": "so that",
+        "position": 8
+      },
+      {
+        "gloss": "it may go well",
+        "position": 9
+      },
+      {
+        "gloss": "with you",
+        "position": 10
+      },
+      {
+        "gloss": "and you may prolong",
+        "position": 11
+      },
+      {
+        "gloss": "your days",
+        "position": 12
+      }
+    ],
+    "translation": "[Be sure|0] [to let|1] {([object|2])} [the mother|3] [go|1], [but|4] [the young|5] [you may take|6] [for yourself|7], [so that|8] [it may go well|9] [with you|10], [and you may prolong|11] {[your|12]} [days|12]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "certainly",
+        "gloss": "Be sure",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HVpa",
@@ -26,7 +83,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "you will let go",
+        "gloss": "to let go",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HVpi2ms",
@@ -42,7 +99,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +131,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "but",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -90,7 +147,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the young ones",
+        "gloss": "the young",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HTd/Ncmpa",
@@ -106,7 +163,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "you will take",
+        "gloss": "you may take",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVqi2ms",
@@ -170,7 +227,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "for you",
+        "gloss": "with you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2fs",
@@ -186,7 +243,7 @@
           "existing": "2rk",
           "word": 1
         },
-        "gloss": "and you will prolong",
+        "gloss": "and you may prolong",
         "language": "he",
         "lemma": "אָרַךְ",
         "morph": "HC/Vhq2ms",
@@ -202,7 +259,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "days",
+        "gloss": "your days",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HNcmpa",

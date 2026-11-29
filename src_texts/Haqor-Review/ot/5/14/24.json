@@ -1,6 +1,103 @@
 {
   "book": 5,
   "chapter": 14,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And if",
+        "position": 0
+      },
+      {
+        "gloss": "is too long",
+        "position": 1
+      },
+      {
+        "gloss": "for you",
+        "position": 2
+      },
+      {
+        "gloss": "the journey",
+        "position": 3
+      },
+      {
+        "gloss": "that",
+        "position": 4
+      },
+      {
+        "gloss": "not",
+        "position": 5
+      },
+      {
+        "gloss": "you are able",
+        "position": 6
+      },
+      {
+        "gloss": "to carry it",
+        "position": 7
+      },
+      {
+        "gloss": "because",
+        "position": 8
+      },
+      {
+        "gloss": "is too far",
+        "position": 9
+      },
+      {
+        "gloss": "from you",
+        "position": 10
+      },
+      {
+        "gloss": "the place",
+        "position": 11
+      },
+      {
+        "gloss": "that",
+        "position": 12
+      },
+      {
+        "gloss": "will choose",
+        "position": 13
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 14
+      },
+      {
+        "gloss": "your God",
+        "position": 15
+      },
+      {
+        "gloss": "to put",
+        "position": 16
+      },
+      {
+        "gloss": "his name",
+        "position": 17
+      },
+      {
+        "gloss": "there",
+        "position": 18
+      },
+      {
+        "gloss": "when",
+        "position": 19
+      },
+      {
+        "gloss": "blesses you",
+        "position": 20
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 21
+      },
+      {
+        "gloss": "your God",
+        "position": 22
+      }
+    ],
+    "translation": "[And if|0] [the journey|3] [is too long|1] [for you|2], [that|4] [you are|6] [not|5] [able|6] [to carry it|7] ([because|8] [the place|11] [that|12] [Yahweh|14] [your God|15] [will choose|13] [to put|16] [his name|17] [there|18] [is too far|9] [from you|10]), [when|19] [Yahweh|21] [your God|22] [blesses you|20],"
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "and if",
+        "gloss": "And if",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC/C",
@@ -26,7 +123,7 @@
           "existing": "rbh",
           "word": 0
         },
-        "gloss": "it will be too great",
+        "gloss": "is too long",
         "language": "he",
         "lemma": "רָבָה",
         "morph": "HVqi3ms",
@@ -74,7 +171,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "that",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -106,7 +203,7 @@
           "existing": "ykl",
           "word": 0
         },
-        "gloss": "you will be able",
+        "gloss": "you are able",
         "language": "he",
         "lemma": "יָכֹל",
         "morph": "HVqi2ms",
@@ -138,7 +235,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "because",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -154,7 +251,7 @@
           "existing": "r7q",
           "word": 1
         },
-        "gloss": "it will be too far",
+        "gloss": "is too far",
         "language": "he",
         "lemma": "רָחַק",
         "morph": "HVqi3ms",
@@ -170,7 +267,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "for you",
+        "gloss": "from you",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR/Sp2ms",
@@ -202,7 +299,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "where",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -218,7 +315,7 @@
           "existing": "b7r",
           "word": 0
         },
-        "gloss": "he will choose",
+        "gloss": "will choose",
         "language": "he",
         "lemma": "בָּחַר",
         "morph": "HVqi3ms",
@@ -250,7 +347,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -282,7 +379,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "name his",
+        "gloss": "his name",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HNcmsc/Sp3ms",
@@ -314,7 +411,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "when",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -330,7 +427,7 @@
           "existing": "brk",
           "word": 0
         },
-        "gloss": "he will bless you",
+        "gloss": "blesses you",
         "language": "he",
         "lemma": "בָּרַךְ",
         "morph": "HVpi3ms/Sp2ms",
@@ -362,7 +459,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",

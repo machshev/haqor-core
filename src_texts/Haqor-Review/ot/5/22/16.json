@@ -1,6 +1,59 @@
 {
   "book": 5,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And shall say",
+        "position": 0
+      },
+      {
+        "gloss": "the father of",
+        "position": 1
+      },
+      {
+        "gloss": "the girl",
+        "position": 2
+      },
+      {
+        "gloss": "to",
+        "position": 3
+      },
+      {
+        "gloss": "the elders",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "my daughter",
+        "position": 6
+      },
+      {
+        "gloss": "I gave",
+        "position": 7
+      },
+      {
+        "gloss": "to man",
+        "position": 8
+      },
+      {
+        "gloss": "this",
+        "position": 9
+      },
+      {
+        "gloss": "as a wife",
+        "position": 10
+      },
+      {
+        "gloss": "and he hates her",
+        "position": 11
+      }
+    ],
+    "translation": "[And|0] [the father of|1] [the girl|2] [shall say|0] [to|3] [the elders|4], ‘[I gave|7] {([object|5])} [my daughter|6] [to|8] [this|9] [man|8] [as a wife|10], [and he hates her|11]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he will say",
+        "gloss": "And shall say",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqq3ms",
@@ -42,7 +95,7 @@
           "existing": "n3r",
           "word": 1
         },
-        "gloss": "the young woman",
+        "gloss": "the girl",
         "language": "he",
         "lemma": "נַעֲרָה",
         "morph": "HTd/Ncfsa",
@@ -90,7 +143,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +159,7 @@
           "existing": "bnh",
           "word": 1
         },
-        "gloss": "daughter my",
+        "gloss": "my daughter",
         "language": "he",
         "lemma": "בַּת",
         "morph": "HNcfsc/Sp1cs",
@@ -138,7 +191,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "to the man",
+        "gloss": "to man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HRd/Ncmsa",
@@ -170,7 +223,7 @@
           "existing": "2nx",
           "word": 0
         },
-        "gloss": "to a wife",
+        "gloss": "as a wife",
         "language": "he",
         "lemma": "אִשָּׁה",
         "morph": "HR/Ncfsa",
@@ -186,7 +239,7 @@
           "existing": "cn2",
           "word": 0
         },
-        "gloss": "and he hated her",
+        "gloss": "and he hates her",
         "language": "he",
         "lemma": "שָׂנֵא",
         "morph": "HC/Vqw3ms/Sp3fs",

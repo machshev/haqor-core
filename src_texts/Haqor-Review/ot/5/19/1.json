@@ -1,6 +1,79 @@
 {
   "book": 5,
   "chapter": 19,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "When",
+        "position": 0
+      },
+      {
+        "gloss": "cuts off",
+        "position": 1
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "your God",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "the nations",
+        "position": 5
+      },
+      {
+        "gloss": "whose",
+        "position": 6
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 7
+      },
+      {
+        "gloss": "your God",
+        "position": 8
+      },
+      {
+        "gloss": "is giving",
+        "position": 9
+      },
+      {
+        "gloss": "to you",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "land",
+        "position": 12
+      },
+      {
+        "gloss": "and you dispossess them",
+        "position": 13
+      },
+      {
+        "gloss": "and live in",
+        "position": 14
+      },
+      {
+        "gloss": "their cities",
+        "position": 15
+      },
+      {
+        "gloss": "and their houses",
+        "position": 16
+      }
+    ],
+    "translation": "[When|0] [Yahweh|2] [your God|3] [cuts off|1] {([object|4])} [the nations|5] [whose|6] {([object|11])} [land|12] [Yahweh|7] [your God|8] [is giving|9] [to you|10], [and you dispossess them|13] [and live in|14] [their cities|15] [and their houses|16],"
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "When",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +99,7 @@
           "existing": "krt",
           "word": 0
         },
-        "gloss": "he will cut off",
+        "gloss": "cuts off",
         "language": "he",
         "lemma": "כָּרַת",
         "morph": "HVhi3ms",
@@ -58,7 +131,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -74,7 +147,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +179,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "whose",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -138,7 +211,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -154,7 +227,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "is about to give",
+        "gloss": "is giving",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqrmsa",
@@ -186,7 +259,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -202,7 +275,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land their",
+        "gloss": "land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HNcbsc/Sp3mp",
@@ -218,7 +291,7 @@
           "existing": "yrx",
           "word": 0
         },
-        "gloss": "and you will dispossess them",
+        "gloss": "and you dispossess them",
         "language": "he",
         "lemma": "יָרַשׁ",
         "morph": "HC/Vqq2ms/Sp3mp",
@@ -234,7 +307,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "and you will dwell",
+        "gloss": "and live in",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HC/Vqq2ms",
@@ -250,7 +323,7 @@
           "existing": "3yr",
           "word": 0
         },
-        "gloss": "in cities their",
+        "gloss": "their cities",
         "language": "he",
         "lemma": "עִיר",
         "morph": "HR/Ncfpc/Sp3mp",
@@ -266,7 +339,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "and in houses their",
+        "gloss": "and their houses",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HC/R/Ncmpc/Sp3mp",

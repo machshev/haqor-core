@@ -1,6 +1,51 @@
 {
   "book": 5,
   "chapter": 16,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you shall remember",
+        "position": 0
+      },
+      {
+        "gloss": "that",
+        "position": 1
+      },
+      {
+        "gloss": "a slave",
+        "position": 2
+      },
+      {
+        "gloss": "you were",
+        "position": 3
+      },
+      {
+        "gloss": "in Egypt",
+        "position": 4
+      },
+      {
+        "gloss": "and you shall keep",
+        "position": 5
+      },
+      {
+        "gloss": "and do",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "statutes",
+        "position": 8
+      },
+      {
+        "gloss": "these",
+        "position": 9
+      }
+    ],
+    "translation": "[And you shall remember|0] [that|1] [you were|3] [a slave|2] [in Egypt|4], [and you shall keep|5] [and do|6] [these|9] {([object|7])} [statutes|8]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "zkr",
           "word": 0
         },
-        "gloss": "and you will remember",
+        "gloss": "And you shall remember",
         "language": "he",
         "lemma": "זָכַר",
         "morph": "HC/Vqq2ms",
@@ -90,7 +135,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "and you will take care",
+        "gloss": "and you shall keep",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HC/Vqq2ms",
@@ -106,7 +151,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and you will observe",
+        "gloss": "and do",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqq2ms",
@@ -122,7 +167,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +183,7 @@
           "existing": "7qq",
           "word": 0
         },
-        "gloss": "the statutes",
+        "gloss": "statutes",
         "language": "he",
         "lemma": "חֹק",
         "morph": "HTd/Ncmpa",

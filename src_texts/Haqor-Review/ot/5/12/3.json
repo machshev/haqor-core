@@ -1,6 +1,83 @@
 {
   "book": 5,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you shall break down",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "their altars",
+        "position": 2
+      },
+      {
+        "gloss": "and shatter",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "their stone pillars",
+        "position": 5
+      },
+      {
+        "gloss": "and their Asherah poles",
+        "position": 6
+      },
+      {
+        "gloss": "burn",
+        "position": 7
+      },
+      {
+        "gloss": "in the fire",
+        "position": 8
+      },
+      {
+        "gloss": "And the carved figures of",
+        "position": 9
+      },
+      {
+        "gloss": "their gods",
+        "position": 10
+      },
+      {
+        "gloss": "you shall cut down",
+        "position": 11
+      },
+      {
+        "gloss": "and destroy",
+        "position": 12
+      },
+      {
+        "gloss": "object",
+        "position": 13
+      },
+      {
+        "gloss": "their name",
+        "position": 14
+      },
+      {
+        "gloss": "out of",
+        "position": 15
+      },
+      {
+        "gloss": "place",
+        "position": 16
+      },
+      {
+        "gloss": "that",
+        "position": 17
+      }
+    ],
+    "translation": "[And you shall break down|0] {([object|1])} [their altars|2] [and shatter|3] {([object|4])} [their stone pillars|5] [and|6] [burn|7] [their Asherah poles|6] [in the fire|8]. [And|9] [you shall cut down|11] [the carved figures of|9] [their gods|10] [and destroy|12] {([object|13])} [their name|14] [out of|15] [that|17] [place|16]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "nt9",
           "word": 0
         },
-        "gloss": "and you will break down",
+        "gloss": "And you shall break down",
         "language": "he",
         "lemma": "נָתַץ",
         "morph": "HC/Vpq2mp",
@@ -26,7 +103,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +119,7 @@
           "existing": "zb7",
           "word": 0
         },
-        "gloss": "altars their",
+        "gloss": "their altars",
         "language": "he",
         "lemma": "מִזְבֵּחַ",
         "morph": "HNcmpc/Sp3mp",
@@ -58,7 +135,7 @@
           "existing": "xbr",
           "word": 0
         },
-        "gloss": "and you will shatter",
+        "gloss": "and shatter",
         "language": "he",
         "lemma": "שָׁבַר",
         "morph": "HC/Vpq2mp",
@@ -74,7 +151,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +167,7 @@
           "existing": "n9b",
           "word": 1
         },
-        "gloss": "sacred pillars their",
+        "gloss": "their stone pillars",
         "language": "he",
         "lemma": "מַצֵּבָה",
         "morph": "HNcfpc/Sp3mp",
@@ -106,7 +183,7 @@
           "existing": "2xr",
           "word": 8
         },
-        "gloss": "and Asherah poles their",
+        "gloss": "and their Asherah poles",
         "language": "he",
         "lemma": "אֲשֵׁרָה",
         "morph": "HC/Np/Sp3mp",
@@ -122,7 +199,7 @@
           "existing": "crp",
           "word": 0
         },
-        "gloss": "you will burn !",
+        "gloss": "burn",
         "language": "he",
         "lemma": "שָׂרַף",
         "morph": "HVqi2mp/Sn",
@@ -138,7 +215,7 @@
           "existing": "2xh",
           "word": 0
         },
-        "gloss": "with fire",
+        "gloss": "in the fire",
         "language": "he",
         "lemma": "אֵשׁ",
         "morph": "HRd/Ncbsa",
@@ -154,7 +231,7 @@
           "existing": "psl",
           "word": 0
         },
-        "gloss": "and the images of",
+        "gloss": "And the carved figures of",
         "language": "he",
         "lemma": "פָּסִיל",
         "morph": "HC/Ncmpc",
@@ -170,7 +247,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "gods their",
+        "gloss": "their gods",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp3mp",
@@ -186,7 +263,7 @@
           "existing": "gd3",
           "word": 0
         },
-        "gloss": "you will cut down !",
+        "gloss": "you shall cut down",
         "language": "he",
         "lemma": "גָּדַע",
         "morph": "HVpi2mp/Sn",
@@ -202,7 +279,7 @@
           "existing": "2bd",
           "word": 0
         },
-        "gloss": "and you will destroy",
+        "gloss": "and destroy",
         "language": "he",
         "lemma": "אָבַד",
         "morph": "HC/Vpq2mp",
@@ -218,7 +295,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -234,7 +311,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "name their",
+        "gloss": "their name",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HNcmsc/Sp3mp",
@@ -250,7 +327,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "from",
+        "gloss": "out of",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR",
@@ -266,7 +343,7 @@
           "existing": "qwm",
           "word": 1
         },
-        "gloss": "the place",
+        "gloss": "place",
         "language": "he",
         "lemma": "מָקוֹם",
         "morph": "HTd/Ncmsa",

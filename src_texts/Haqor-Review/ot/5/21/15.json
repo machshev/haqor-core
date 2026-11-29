@@ -1,6 +1,83 @@
 {
   "book": 5,
   "chapter": 21,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "If",
+        "position": 0
+      },
+      {
+        "gloss": "has",
+        "position": 1
+      },
+      {
+        "gloss": "a man",
+        "position": 2
+      },
+      {
+        "gloss": "two",
+        "position": 3
+      },
+      {
+        "gloss": "wives",
+        "position": 4
+      },
+      {
+        "gloss": "one",
+        "position": 5
+      },
+      {
+        "gloss": "loved",
+        "position": 6
+      },
+      {
+        "gloss": "and one",
+        "position": 7
+      },
+      {
+        "gloss": "hated",
+        "position": 8
+      },
+      {
+        "gloss": "and they have borne",
+        "position": 9
+      },
+      {
+        "gloss": "him",
+        "position": 10
+      },
+      {
+        "gloss": "sons",
+        "position": 11
+      },
+      {
+        "gloss": "the loved",
+        "position": 12
+      },
+      {
+        "gloss": "and the hated",
+        "position": 13
+      },
+      {
+        "gloss": "and it happens that",
+        "position": 14
+      },
+      {
+        "gloss": "the son",
+        "position": 15
+      },
+      {
+        "gloss": "firstborn",
+        "position": 16
+      },
+      {
+        "gloss": "is the unloved wife's son",
+        "position": 17
+      }
+    ],
+    "translation": "[If|0] [a man|2] [has|1] [two|3] [wives|4], [one|5] [loved|6] [and one|7] [hated|8], [and they have borne|9] [him|10] [sons|11], [the loved|12] [and the hated|13], [and it happens that|14] [the|15] [firstborn|16] [son|15] [is the unloved wife's son|17],"
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "If",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +103,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "they will belong",
+        "gloss": "has",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3fp",
@@ -42,7 +119,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "to a man",
+        "gloss": "a man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HR/Ncmsa",
@@ -90,7 +167,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "the one",
+        "gloss": "one",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HTd/Acfsa",
@@ -106,7 +183,7 @@
           "existing": "2hb",
           "word": 0
         },
-        "gloss": "is loved",
+        "gloss": "loved",
         "language": "he",
         "lemma": "אָהֵב",
         "morph": "HVqsfsa",
@@ -122,7 +199,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "and the one",
+        "gloss": "and one",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HC/Td/Acfsa",
@@ -138,7 +215,7 @@
           "existing": "cn2",
           "word": 0
         },
-        "gloss": "is hated",
+        "gloss": "hated",
         "language": "he",
         "lemma": "שָׂנֵא",
         "morph": "HVqsfsa",
@@ -154,7 +231,7 @@
           "existing": "yld",
           "word": 0
         },
-        "gloss": "and they will bear",
+        "gloss": "and they have borne",
         "language": "he",
         "lemma": "יָלַד",
         "morph": "HC/Vqq3cp",
@@ -170,7 +247,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to him",
+        "gloss": "him",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -202,7 +279,7 @@
           "existing": "2hb",
           "word": 0
         },
-        "gloss": "the loved one",
+        "gloss": "the loved",
         "language": "he",
         "lemma": "אָהֵב",
         "morph": "HTd/Vqsfsa",
@@ -218,7 +295,7 @@
           "existing": "cn2",
           "word": 0
         },
-        "gloss": "and the hated one",
+        "gloss": "and the hated",
         "language": "he",
         "lemma": "שָׂנֵא",
         "morph": "HC/Td/Vqsfsa",
@@ -234,7 +311,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and he will belong",
+        "gloss": "and it happens that",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqq3ms",
@@ -266,7 +343,7 @@
           "existing": "bkr",
           "word": 0
         },
-        "gloss": "the firstborn",
+        "gloss": "firstborn",
         "language": "he",
         "lemma": "בְּכוֹר",
         "morph": "HTd/Ncmsa",
@@ -282,7 +359,7 @@
           "existing": "cn2",
           "word": 2
         },
-        "gloss": "to the hated wife",
+        "gloss": "is the unloved wife's son",
         "language": "he",
         "lemma": "שָׂנִיא",
         "morph": "HRd/Aafsa",

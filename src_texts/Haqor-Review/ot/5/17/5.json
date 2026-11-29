@@ -1,6 +1,107 @@
 {
   "book": 5,
   "chapter": 17,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "then you shall bring",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "man",
+        "position": 2
+      },
+      {
+        "gloss": "that",
+        "position": 3
+      },
+      {
+        "gloss": "or",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "woman",
+        "position": 6
+      },
+      {
+        "gloss": "that",
+        "position": 7
+      },
+      {
+        "gloss": "who",
+        "position": 8
+      },
+      {
+        "gloss": "has done",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "thing",
+        "position": 11
+      },
+      {
+        "gloss": "evil",
+        "position": 12
+      },
+      {
+        "gloss": "this",
+        "position": 13
+      },
+      {
+        "gloss": "to",
+        "position": 14
+      },
+      {
+        "gloss": "your gates",
+        "position": 15
+      },
+      {
+        "gloss": "object",
+        "position": 16
+      },
+      {
+        "gloss": "the man",
+        "position": 17
+      },
+      {
+        "gloss": "or",
+        "position": 18
+      },
+      {
+        "gloss": "object",
+        "position": 19
+      },
+      {
+        "gloss": "the woman",
+        "position": 20
+      },
+      {
+        "gloss": "and you shall stone them",
+        "position": 21
+      },
+      {
+        "gloss": "with stones",
+        "position": 22
+      },
+      {
+        "gloss": "and they shall die",
+        "position": 23
+      }
+    ],
+    "translation": "[then you shall bring|0] [that|3] {([object|1])} [man|2] [or|4] [that|7] {([object|5])} [woman|6] [who|8] [has done|9] [this|13] [evil|12] {([object|10])} [thing|11] [to|14] [your gates|15], {([object|16])} [the man|17] [or|18] {([object|19])} [the woman|20], [and you shall stone them|21] [with stones|22], [and they shall die|23]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +111,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "and you will bring out",
+        "gloss": "then you shall bring",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HC/Vhq2ms",
@@ -26,7 +127,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +143,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "the man",
+        "gloss": "man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HTd/Ncmsa",
@@ -90,7 +191,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +207,7 @@
           "existing": "2nx",
           "word": 0
         },
-        "gloss": "the woman",
+        "gloss": "woman",
         "language": "he",
         "lemma": "אִשָּׁה",
         "morph": "HTd/Ncfsa",
@@ -154,7 +255,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "they have done",
+        "gloss": "has done",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp3cp",
@@ -170,7 +271,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -186,7 +287,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "the thing",
+        "gloss": "thing",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HTd/Ncmsa",
@@ -250,7 +351,7 @@
           "existing": "x3r",
           "word": 0
         },
-        "gloss": "gates your",
+        "gloss": "your gates",
         "language": "he",
         "lemma": "שַׁעַר",
         "morph": "HNcmpc/Sp2ms",
@@ -266,7 +367,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -314,7 +415,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -346,7 +447,7 @@
           "existing": "sql",
           "word": 0
         },
-        "gloss": "and you will stone them",
+        "gloss": "and you shall stone them",
         "language": "he",
         "lemma": "סָקַל",
         "morph": "HC/Vqq2ms/Sp3mp",
@@ -378,7 +479,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "and they will die",
+        "gloss": "and they shall die",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HC/Vqq3cp",

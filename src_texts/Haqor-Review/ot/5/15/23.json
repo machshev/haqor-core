@@ -1,6 +1,47 @@
 {
   "book": 5,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Only",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "its blood",
+        "position": 2
+      },
+      {
+        "gloss": "not",
+        "position": 3
+      },
+      {
+        "gloss": "you shall eat",
+        "position": 4
+      },
+      {
+        "gloss": "on",
+        "position": 5
+      },
+      {
+        "gloss": "the ground",
+        "position": 6
+      },
+      {
+        "gloss": "you shall pour it",
+        "position": 7
+      },
+      {
+        "gloss": "like water",
+        "position": 8
+      }
+    ],
+    "translation": "[Only|0] [you shall|4] [not|3] [eat|4] {([object|1])} [its blood|2]; [you shall pour it|7] [on|5] [the ground|6] [like water|8]."
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "rqq",
           "word": 0
         },
-        "gloss": "only",
+        "gloss": "Only",
         "language": "he",
         "lemma": "רַק",
         "morph": "HTa",
@@ -26,7 +67,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +83,7 @@
           "existing": "dm",
           "word": 0
         },
-        "gloss": "blood its",
+        "gloss": "its blood",
         "language": "he",
         "lemma": "דָּם",
         "morph": "HNcmsc/Sp3ms",
@@ -74,7 +115,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "you must eat",
+        "gloss": "you shall eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi2ms",
@@ -122,7 +163,7 @@
           "existing": "xpk",
           "word": 0
         },
-        "gloss": "you will pour out it",
+        "gloss": "you shall pour it",
         "language": "he",
         "lemma": "שָׁפַךְ",
         "morph": "HVqi2ms/Sp3ms",

@@ -1,6 +1,135 @@
 {
   "book": 5,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "then you shall take",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "both of them",
+        "position": 2
+      },
+      {
+        "gloss": "to",
+        "position": 3
+      },
+      {
+        "gloss": "the gate of",
+        "position": 4
+      },
+      {
+        "gloss": "city",
+        "position": 5
+      },
+      {
+        "gloss": "that",
+        "position": 6
+      },
+      {
+        "gloss": "and stone",
+        "position": 7
+      },
+      {
+        "gloss": "them",
+        "position": 8
+      },
+      {
+        "gloss": "with stones",
+        "position": 9
+      },
+      {
+        "gloss": "and they shall die",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "the girl",
+        "position": 12
+      },
+      {
+        "gloss": "on account of",
+        "position": 13
+      },
+      {
+        "gloss": "the matter",
+        "position": 14
+      },
+      {
+        "gloss": "that",
+        "position": 15
+      },
+      {
+        "gloss": "not",
+        "position": 16
+      },
+      {
+        "gloss": "she did cry out",
+        "position": 17
+      },
+      {
+        "gloss": "in the city",
+        "position": 18
+      },
+      {
+        "gloss": "and",
+        "position": 19
+      },
+      {
+        "gloss": "the man",
+        "position": 20
+      },
+      {
+        "gloss": "on account of",
+        "position": 21
+      },
+      {
+        "gloss": "the matter",
+        "position": 22
+      },
+      {
+        "gloss": "that",
+        "position": 23
+      },
+      {
+        "gloss": "he violated",
+        "position": 24
+      },
+      {
+        "gloss": "object",
+        "position": 25
+      },
+      {
+        "gloss": "the wife of",
+        "position": 26
+      },
+      {
+        "gloss": "his neighbor",
+        "position": 27
+      },
+      {
+        "gloss": "and you shall remove",
+        "position": 28
+      },
+      {
+        "gloss": "the evil",
+        "position": 29
+      },
+      {
+        "gloss": "from among you",
+        "position": 30
+      }
+    ],
+    "translation": "[then you shall take|0] {([object|1])} [both of them|2] [to|3] [the gate of|4] [that|6] [city|5], [and stone|7] [them|8] [with stones|9], [and they shall die|10]—{([object|11])} [the girl|12], [on account of|13] [the matter|14] [that|15] [she did|17] [not|16] [cry out|17] [in the city|18], [and|19] [the man|20], [on account of|21] [the matter|22] [that|23] [he violated|24] {([object|25])} [the wife of|26] [his neighbor|27]—[and you shall remove|28] [the evil|29] [from among you|30]."
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +139,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "and you will bring out",
+        "gloss": "then you shall take",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HC/Vhq2mp",
@@ -26,7 +155,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +219,7 @@
           "existing": "3yr",
           "word": 0
         },
-        "gloss": "the city",
+        "gloss": "city",
         "language": "he",
         "lemma": "עִיר",
         "morph": "HTd/Ncfsa",
@@ -122,7 +251,7 @@
           "existing": "sql",
           "word": 0
         },
-        "gloss": "and you will stone",
+        "gloss": "and stone",
         "language": "he",
         "lemma": "סָקַל",
         "morph": "HC/Vqq2mp",
@@ -138,7 +267,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← them",
+        "gloss": "them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",
@@ -170,7 +299,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "and they will die",
+        "gloss": "and they shall die",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HC/Vqq3cp",
@@ -186,7 +315,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -202,7 +331,7 @@
           "existing": "n3r",
           "word": 1
         },
-        "gloss": "the young woman",
+        "gloss": "the girl",
         "language": "he",
         "lemma": "נַעֲרָה",
         "morph": "HTd/Ncfsa",
@@ -218,7 +347,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "on account of",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -234,7 +363,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "the thing",
+        "gloss": "the matter",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmsc",
@@ -282,7 +411,7 @@
           "existing": "93q",
           "word": 0
         },
-        "gloss": "she cried for help",
+        "gloss": "she did cry out",
         "language": "he",
         "lemma": "צָעַק",
         "morph": "HVqp3fs",
@@ -314,7 +443,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -346,7 +475,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "on account of",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -362,7 +491,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "the thing",
+        "gloss": "the matter",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmsc",
@@ -394,7 +523,7 @@
           "existing": "3nh",
           "word": 5
         },
-        "gloss": "he has humiliated",
+        "gloss": "he violated",
         "language": "he",
         "lemma": "עָנָה",
         "morph": "HVpp3ms",
@@ -410,7 +539,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -442,7 +571,7 @@
           "existing": "r3h",
           "word": 1
         },
-        "gloss": "neighbor his",
+        "gloss": "his neighbor",
         "language": "he",
         "lemma": "רֵעַ",
         "morph": "HNcmsc/Sp3ms",
@@ -458,7 +587,7 @@
           "existing": "b3r",
           "word": 0
         },
-        "gloss": "and you will remove",
+        "gloss": "and you shall remove",
         "language": "he",
         "lemma": "בָּעַר",
         "morph": "HC/Vpq2ms",
@@ -490,7 +619,7 @@
           "existing": "qrb",
           "word": 1
         },
-        "gloss": "from midst your",
+        "gloss": "from among you",
         "language": "he",
         "lemma": "קֶרֶב",
         "morph": "HR/Ncmsc/Sp2ms",

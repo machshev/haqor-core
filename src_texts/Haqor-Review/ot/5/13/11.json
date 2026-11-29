@@ -1,6 +1,67 @@
 {
   "book": 5,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you shall stone him",
+        "position": 0
+      },
+      {
+        "gloss": "with stones",
+        "position": 1
+      },
+      {
+        "gloss": "to death",
+        "position": 2
+      },
+      {
+        "gloss": "because",
+        "position": 3
+      },
+      {
+        "gloss": "he seeks",
+        "position": 4
+      },
+      {
+        "gloss": "to drive you",
+        "position": 5
+      },
+      {
+        "gloss": "away from",
+        "position": 6
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 7
+      },
+      {
+        "gloss": "your God",
+        "position": 8
+      },
+      {
+        "gloss": "who brought you out",
+        "position": 9
+      },
+      {
+        "gloss": "from the land of",
+        "position": 10
+      },
+      {
+        "gloss": "Egypt",
+        "position": 11
+      },
+      {
+        "gloss": "from the house of",
+        "position": 12
+      },
+      {
+        "gloss": "slaves",
+        "position": 13
+      }
+    ],
+    "translation": "[And you shall stone him|0] [to death|2] [with stones|1] [because|3] [he seeks|4] [to drive you|5] [away from|6] [Yahweh|7] [your God|8], [who brought you out|9] [from the land of|10] [Egypt|11], [from the house of|12] [slaves|13]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "sql",
           "word": 0
         },
-        "gloss": "and you will stone him",
+        "gloss": "And you shall stone him",
         "language": "he",
         "lemma": "סָקַל",
         "morph": "HC/Vqq2ms/Sp3ms",
@@ -42,7 +103,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "and he will die",
+        "gloss": "to death",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HC/Vqq3ms",
@@ -58,7 +119,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "because",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -74,7 +135,7 @@
           "existing": "bqx",
           "word": 0
         },
-        "gloss": "he sought",
+        "gloss": "he seeks",
         "language": "he",
         "lemma": "בָּקַשׁ",
         "morph": "HVpp3ms",
@@ -90,7 +151,7 @@
           "existing": "nd7",
           "word": 0
         },
-        "gloss": "to thrust aside you",
+        "gloss": "to drive you",
         "language": "he",
         "lemma": "נָדַח",
         "morph": "HR/Vhc/Sp2ms",
@@ -106,7 +167,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "from with",
+        "gloss": "away from",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/R",
@@ -138,7 +199,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -154,7 +215,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "who brought out you",
+        "gloss": "who brought you out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HTd/Vhrmsc/Sp2ms",
@@ -202,7 +263,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "from a house of",
+        "gloss": "from the house of",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HR/Ncmsc",

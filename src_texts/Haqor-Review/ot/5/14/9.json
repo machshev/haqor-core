@@ -1,6 +1,59 @@
 {
   "book": 5,
   "chapter": 14,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "object",
+        "position": 0
+      },
+      {
+        "gloss": "this",
+        "position": 1
+      },
+      {
+        "gloss": "You may eat",
+        "position": 2
+      },
+      {
+        "gloss": "from all",
+        "position": 3
+      },
+      {
+        "gloss": "that",
+        "position": 4
+      },
+      {
+        "gloss": "is in the water",
+        "position": 5
+      },
+      {
+        "gloss": "all",
+        "position": 6
+      },
+      {
+        "gloss": "that",
+        "position": 7
+      },
+      {
+        "gloss": "has",
+        "position": 8
+      },
+      {
+        "gloss": "fins",
+        "position": 9
+      },
+      {
+        "gloss": "and scales",
+        "position": 10
+      },
+      {
+        "gloss": "you may eat",
+        "position": 11
+      }
+    ],
+    "translation": "[You may eat|2] {([object|0])} [this|1] [from all|3] [that|4] [is in the water|5], [all|6] [that|7] [has|8] [fins|9] [and scales|10] [you may eat|11]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +95,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "you will eat",
+        "gloss": "You may eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi2mp",
@@ -138,7 +191,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "belongs to it",
+        "gloss": "has",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -154,7 +207,7 @@
           "existing": "snpyr",
           "word": 0
         },
-        "gloss": "fin",
+        "gloss": "fins",
         "language": "he",
         "lemma": "סְנַפִּיר",
         "morph": "HNcmsa",
@@ -170,7 +223,7 @@
           "existing": "qcc",
           "word": 0
         },
-        "gloss": "and scale",
+        "gloss": "and scales",
         "language": "he",
         "lemma": "קַשְׂקֶשֶׂת",
         "morph": "HC/Ncfsa",
@@ -186,7 +239,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "you will eat",
+        "gloss": "you may eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi2mp",

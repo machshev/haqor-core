@@ -1,6 +1,67 @@
 {
   "book": 5,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and a spade",
+        "position": 0
+      },
+      {
+        "gloss": "shall have",
+        "position": 1
+      },
+      {
+        "gloss": "you",
+        "position": 2
+      },
+      {
+        "gloss": "among",
+        "position": 3
+      },
+      {
+        "gloss": "your tools",
+        "position": 4
+      },
+      {
+        "gloss": "and it happens",
+        "position": 5
+      },
+      {
+        "gloss": "when you squat down",
+        "position": 6
+      },
+      {
+        "gloss": "outside",
+        "position": 7
+      },
+      {
+        "gloss": "then you shall dig",
+        "position": 8
+      },
+      {
+        "gloss": "with it",
+        "position": 9
+      },
+      {
+        "gloss": "and turn back",
+        "position": 10
+      },
+      {
+        "gloss": "and cover up",
+        "position": 11
+      },
+      {
+        "gloss": "object",
+        "position": 12
+      },
+      {
+        "gloss": "your excrement",
+        "position": 13
+      }
+    ],
+    "translation": "[and|0] [you|2] [shall have|1] [a spade|0] [among|3] [your tools|4], [and it happens|5] [when you squat down|6] [outside|7], [then you shall dig|8] [with it|9] [and turn back|10] [and cover up|11] {([object|12])} [your excrement|13]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -26,7 +87,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will belong",
+        "gloss": "shall have",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3fs",
@@ -42,7 +103,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to you",
+        "gloss": "you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2ms",
@@ -58,7 +119,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "with",
+        "gloss": "among",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -74,7 +135,7 @@
           "existing": "2zn",
           "word": 5
         },
-        "gloss": "equipment your",
+        "gloss": "your tools",
         "language": "he",
         "lemma": "אָזֵן",
         "morph": "HNcmsc/Sp2ms",
@@ -90,7 +151,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it will be",
+        "gloss": "and it happens",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqq3ms",
@@ -106,7 +167,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "when sitting down you",
+        "gloss": "when you squat down",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HR/Vqc/Sp2ms",
@@ -138,7 +199,7 @@
           "existing": "7pr",
           "word": 0
         },
-        "gloss": "and you will dig",
+        "gloss": "then you shall dig",
         "language": "he",
         "lemma": "חָפַר",
         "morph": "HC/Vqq2ms",
@@ -170,7 +231,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "and you will turn",
+        "gloss": "and turn back",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HC/Vqq2ms",
@@ -186,7 +247,7 @@
           "existing": "ksh",
           "word": 0
         },
-        "gloss": "and you will cover",
+        "gloss": "and cover up",
         "language": "he",
         "lemma": "כָּסָה",
         "morph": "HC/Vpq2ms",
@@ -202,7 +263,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -220,7 +281,7 @@
           },
           "word": 0
         },
-        "gloss": "excrement your",
+        "gloss": "your excrement",
         "language": "he",
         "lemma": "צֵאָה",
         "morph": "HNcfsc/Sp2ms",

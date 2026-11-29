@@ -1,6 +1,127 @@
 {
   "book": 5,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "When",
+        "position": 0
+      },
+      {
+        "gloss": "you lay siege",
+        "position": 1
+      },
+      {
+        "gloss": "to",
+        "position": 2
+      },
+      {
+        "gloss": "a city",
+        "position": 3
+      },
+      {
+        "gloss": "days",
+        "position": 4
+      },
+      {
+        "gloss": "many",
+        "position": 5
+      },
+      {
+        "gloss": "battling",
+        "position": 6
+      },
+      {
+        "gloss": "against it",
+        "position": 7
+      },
+      {
+        "gloss": "to capture it",
+        "position": 8
+      },
+      {
+        "gloss": "not",
+        "position": 9
+      },
+      {
+        "gloss": "you shall destroy",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "its trees",
+        "position": 12
+      },
+      {
+        "gloss": "by wielding",
+        "position": 13
+      },
+      {
+        "gloss": "against them",
+        "position": 14
+      },
+      {
+        "gloss": "an ax",
+        "position": 15
+      },
+      {
+        "gloss": "since",
+        "position": 16
+      },
+      {
+        "gloss": "from them",
+        "position": 17
+      },
+      {
+        "gloss": "you shall eat",
+        "position": 18
+      },
+      {
+        "gloss": "and them",
+        "position": 19
+      },
+      {
+        "gloss": "not",
+        "position": 20
+      },
+      {
+        "gloss": "you shall cut down",
+        "position": 21
+      },
+      {
+        "gloss": "For",
+        "position": 22
+      },
+      {
+        "gloss": "a man",
+        "position": 23
+      },
+      {
+        "gloss": "is a tree of",
+        "position": 24
+      },
+      {
+        "gloss": "the field",
+        "position": 25
+      },
+      {
+        "gloss": "that it should come",
+        "position": 26
+      },
+      {
+        "gloss": "before you",
+        "position": 27
+      },
+      {
+        "gloss": "under siege",
+        "position": 28
+      }
+    ],
+    "translation": "[When|0] [you lay siege|1] [to|2] [a city|3] [many|5] [days|4], [battling|6] [against it|7] [to capture it|8], [you shall|10] [not|9] [destroy|10] {([object|11])} [its trees|12] [by wielding|13] [an ax|15] [against them|14], [since|16] [you shall eat|18] [from them|17], [and|19] [you shall|21] [not|20] [cut|21] [them|19] [down|21]. [For|22] [is a tree of|24] [the field|25] [a man|23], [that it should come|26] [before you|27] [under siege|28]?"
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,7 +131,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "When",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +147,7 @@
           "existing": "9wr",
           "word": 1
         },
-        "gloss": "you will lay siege",
+        "gloss": "you lay siege",
         "language": "he",
         "lemma": "צוּר",
         "morph": "HVqi2ms",
@@ -106,7 +227,7 @@
           "existing": "l7m",
           "word": 2
         },
-        "gloss": "to fight",
+        "gloss": "battling",
         "language": "he",
         "lemma": "לָחַם",
         "morph": "HR/VNc",
@@ -122,7 +243,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on it",
+        "gloss": "against it",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp3fs",
@@ -170,7 +291,7 @@
           "existing": "x7t",
           "word": 0
         },
-        "gloss": "you will destroy",
+        "gloss": "you shall destroy",
         "language": "he",
         "lemma": "שָׁחַת",
         "morph": "HVhi2ms",
@@ -186,7 +307,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -202,7 +323,7 @@
           "existing": "39h",
           "word": 0
         },
-        "gloss": "trees its",
+        "gloss": "its trees",
         "language": "he",
         "lemma": "עֵץ",
         "morph": "HNcmsc/Sp3fs",
@@ -234,7 +355,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on it",
+        "gloss": "against them",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp3ms",
@@ -250,7 +371,7 @@
           "existing": "grz",
           "word": 1
         },
-        "gloss": "an axe",
+        "gloss": "an ax",
         "language": "he",
         "lemma": "גַּרְזֶן",
         "morph": "HNcmsa",
@@ -266,7 +387,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "since",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -282,7 +403,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "from it",
+        "gloss": "from them",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR/Sp1cp",
@@ -298,7 +419,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "you will eat",
+        "gloss": "you shall eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi2ms",
@@ -314,7 +435,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ← it",
+        "gloss": "and them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To/Sp3ms",
@@ -346,7 +467,7 @@
           "existing": "krt",
           "word": 0
         },
-        "gloss": "you will cut down",
+        "gloss": "you shall cut down",
         "language": "he",
         "lemma": "כָּרַת",
         "morph": "HVqi2ms",
@@ -362,7 +483,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -378,7 +499,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "¿ human",
+        "gloss": "a man",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HTi/Ncmsa",
@@ -394,7 +515,7 @@
           "existing": "39h",
           "word": 0
         },
-        "gloss": "is the tree of",
+        "gloss": "is a tree of",
         "language": "he",
         "lemma": "עֵץ",
         "morph": "HNcmsc",
@@ -426,7 +547,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "to go",
+        "gloss": "that it should come",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HR/Vqc",
@@ -442,7 +563,7 @@
           "existing": "pnh",
           "word": 2
         },
-        "gloss": "from before you",
+        "gloss": "before you",
         "language": "he",
         "lemma": "מִפְּנֵי",
         "morph": "HR/Ncbpc/Sp2ms",
@@ -458,7 +579,7 @@
           "existing": "9wr",
           "word": 3
         },
-        "gloss": "in state of siege",
+        "gloss": "under siege",
         "language": "he",
         "lemma": "מָצוֹר",
         "morph": "HRd/Ncmsa",

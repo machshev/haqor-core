@@ -1,6 +1,83 @@
 {
   "book": 5,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "not",
+        "position": 0
+      },
+      {
+        "gloss": "shall be",
+        "position": 1
+      },
+      {
+        "gloss": "An article belonging to",
+        "position": 2
+      },
+      {
+        "gloss": "a man",
+        "position": 3
+      },
+      {
+        "gloss": "on",
+        "position": 4
+      },
+      {
+        "gloss": "a woman",
+        "position": 5
+      },
+      {
+        "gloss": "and neither",
+        "position": 6
+      },
+      {
+        "gloss": "shall wear",
+        "position": 7
+      },
+      {
+        "gloss": "a man",
+        "position": 8
+      },
+      {
+        "gloss": "the clothing of",
+        "position": 9
+      },
+      {
+        "gloss": "a woman",
+        "position": 10
+      },
+      {
+        "gloss": "for",
+        "position": 11
+      },
+      {
+        "gloss": "are an abomination",
+        "position": 12
+      },
+      {
+        "gloss": "to Yahweh",
+        "position": 13
+      },
+      {
+        "gloss": "your God",
+        "position": 14
+      },
+      {
+        "gloss": "all",
+        "position": 15
+      },
+      {
+        "gloss": "who do",
+        "position": 16
+      },
+      {
+        "gloss": "these",
+        "position": 17
+      }
+    ],
+    "translation": "[An article belonging to|2] [a man|3] [shall|1] [not|0] [be|1] [on|4] [a woman|5], [and neither|6] [shall|7] [a man|8] [wear|7] [the clothing of|9] [a woman|10]; [for|11] [all|15] [who do|16] [these|17] {[are|12]} [an abomination|12] [to Yahweh|13] [your God|14]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -26,7 +103,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will be",
+        "gloss": "shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -42,7 +119,7 @@
           "existing": "klh",
           "word": 0
         },
-        "gloss": "the garments of",
+        "gloss": "An article belonging to",
         "language": "he",
         "lemma": "כְּלִי",
         "morph": "HNcmsc",
@@ -106,7 +183,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "and neither",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -122,7 +199,7 @@
           "existing": "lbx",
           "word": 0
         },
-        "gloss": "he will wear",
+        "gloss": "shall wear",
         "language": "he",
         "lemma": "לָבֵשׁ",
         "morph": "HVqi3ms",
@@ -202,7 +279,7 @@
           "existing": "t3b",
           "word": 0
         },
-        "gloss": "is the abomination of",
+        "gloss": "are an abomination",
         "language": "he",
         "lemma": "תּוֹעֵבָה",
         "morph": "HNcfsc",
@@ -218,7 +295,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Yahweh",
+        "gloss": "to Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -234,7 +311,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -250,7 +327,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "every",
+        "gloss": "all",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -266,7 +343,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "one who does",
+        "gloss": "who do",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqrmsc",
@@ -282,7 +359,7 @@
           "existing": "2lh",
           "word": 2
         },
-        "gloss": "these things",
+        "gloss": "these",
         "language": "he",
         "lemma": "אֵלֶּה",
         "morph": "HPdxcp",

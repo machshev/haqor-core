@@ -1,6 +1,63 @@
 {
   "book": 5,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "but",
+        "position": 0
+      },
+      {
+        "gloss": "you must freely",
+        "position": 1
+      },
+      {
+        "gloss": "open",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "your hand",
+        "position": 4
+      },
+      {
+        "gloss": "to him",
+        "position": 5
+      },
+      {
+        "gloss": "and generously",
+        "position": 6
+      },
+      {
+        "gloss": "lend him",
+        "position": 7
+      },
+      {
+        "gloss": "enough",
+        "position": 8
+      },
+      {
+        "gloss": "to meet his need",
+        "position": 9
+      },
+      {
+        "gloss": "whatever",
+        "position": 10
+      },
+      {
+        "gloss": "is lacking",
+        "position": 11
+      },
+      {
+        "gloss": "to him",
+        "position": 12
+      }
+    ],
+    "translation": "[but|0] [you must freely|1] [open|2] {([object|3])} [your hand|4] [to him|5] [and generously|6] [lend him|7] [enough|8] [to meet his need|9], [whatever|10] [is lacking|11] [to him|12]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "but",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +83,7 @@
           "existing": "pt7",
           "word": 0
         },
-        "gloss": "certainly",
+        "gloss": "you must freely",
         "language": "he",
         "lemma": "פָּתַח",
         "morph": "HVqa",
@@ -42,7 +99,7 @@
           "existing": "pt7",
           "word": 0
         },
-        "gloss": "you will open",
+        "gloss": "open",
         "language": "he",
         "lemma": "פָּתַח",
         "morph": "HVqi2ms",
@@ -58,7 +115,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +131,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand your",
+        "gloss": "your hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp2ms",
@@ -108,7 +165,7 @@
           },
           "word": 1
         },
-        "gloss": "and certainly",
+        "gloss": "and generously",
         "language": "he",
         "lemma": "עָבַט",
         "morph": "HC/Vha",
@@ -126,7 +183,7 @@
           },
           "word": 1
         },
-        "gloss": "you will lend to him",
+        "gloss": "lend him",
         "language": "he",
         "lemma": "עָבַט",
         "morph": "HVhi2ms/Sp3ms",
@@ -142,7 +199,7 @@
           "existing": "dy",
           "word": 0
         },
-        "gloss": "sufficiency of",
+        "gloss": "enough",
         "language": "he",
         "lemma": "דַּי",
         "morph": "HNcmsc",
@@ -158,7 +215,7 @@
           "existing": "7sr",
           "word": 2
         },
-        "gloss": "lack his",
+        "gloss": "to meet his need",
         "language": "he",
         "lemma": "מַחְסוֹר",
         "morph": "HNcmsc/Sp3ms",
@@ -174,7 +231,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "whatever",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -190,7 +247,7 @@
           "existing": "7sr",
           "word": 0
         },
-        "gloss": "it will be lacking",
+        "gloss": "is lacking",
         "language": "he",
         "lemma": "חָסֵר",
         "morph": "HVqi3ms",

@@ -1,6 +1,75 @@
 {
   "book": 5,
   "chapter": 17,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it will be",
+        "position": 0
+      },
+      {
+        "gloss": "when he sits",
+        "position": 1
+      },
+      {
+        "gloss": "on",
+        "position": 2
+      },
+      {
+        "gloss": "the throne of",
+        "position": 3
+      },
+      {
+        "gloss": "his kingdom",
+        "position": 4
+      },
+      {
+        "gloss": "then he shall write",
+        "position": 5
+      },
+      {
+        "gloss": "for himself",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "a copy of",
+        "position": 8
+      },
+      {
+        "gloss": "law",
+        "position": 9
+      },
+      {
+        "gloss": "this",
+        "position": 10
+      },
+      {
+        "gloss": "on",
+        "position": 11
+      },
+      {
+        "gloss": "a scroll",
+        "position": 12
+      },
+      {
+        "gloss": "from the copy kept by",
+        "position": 13
+      },
+      {
+        "gloss": "the priests",
+        "position": 14
+      },
+      {
+        "gloss": "the Levites",
+        "position": 15
+      }
+    ],
+    "translation": "[And it will be|0], [when he sits|1] [on|2] [the throne of|3] [his kingdom|4], [then he shall write|5] [for himself|6] [on|11] [a scroll|12] {([object|7])} [a copy of|8] [this|10] [law|9] [from the copy kept by|13] [the priests|14], [the Levites|15],"
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it will be",
+        "gloss": "And it will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqq3ms",
@@ -26,7 +95,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "when sits he",
+        "gloss": "when he sits",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HR/Vqc/Sp3ms",
@@ -74,7 +143,7 @@
           "existing": "mlk",
           "word": 2
         },
-        "gloss": "kingdom his",
+        "gloss": "his kingdom",
         "language": "he",
         "lemma": "מַמְלָכָה",
         "morph": "HNcfsc/Sp3ms",
@@ -90,7 +159,7 @@
           "existing": "ktb",
           "word": 0
         },
-        "gloss": "and he will write",
+        "gloss": "then he shall write",
         "language": "he",
         "lemma": "כָּתַב",
         "morph": "HC/Vqq3ms",
@@ -122,7 +191,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +207,7 @@
           "existing": "xnh",
           "word": 5
         },
-        "gloss": "copy of",
+        "gloss": "a copy of",
         "language": "he",
         "lemma": "מִשְׁנֶה",
         "morph": "HNcmsc",
@@ -154,7 +223,7 @@
           "existing": "yrh",
           "word": 1
         },
-        "gloss": "the law",
+        "gloss": "law",
         "language": "he",
         "lemma": "תּוֹרָה",
         "morph": "HTd/Ncfsa",
@@ -218,7 +287,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "from to before",
+        "gloss": "from the copy kept by",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/R/Ncbpc",

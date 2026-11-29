@@ -1,6 +1,47 @@
 {
   "book": 5,
   "chapter": 14,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "These",
+        "position": 0
+      },
+      {
+        "gloss": "are the animals",
+        "position": 1
+      },
+      {
+        "gloss": "that",
+        "position": 2
+      },
+      {
+        "gloss": "you may eat",
+        "position": 3
+      },
+      {
+        "gloss": "the ox",
+        "position": 4
+      },
+      {
+        "gloss": "an animal from",
+        "position": 5
+      },
+      {
+        "gloss": "the sheep",
+        "position": 6
+      },
+      {
+        "gloss": "or one from",
+        "position": 7
+      },
+      {
+        "gloss": "the goats",
+        "position": 8
+      }
+    ],
+    "translation": "[These|0] {[are|1]} [the animals|1] [that|2] [you may eat|3]: [the ox|4], [an animal from|5] [the sheep|6] [or one from|7] [the goats|8],"
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "These",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HPdxfs",
@@ -26,7 +67,7 @@
           "existing": "bhm",
           "word": 0
         },
-        "gloss": "is the animal",
+        "gloss": "are the animals",
         "language": "he",
         "lemma": "בְּהֵמָה",
         "morph": "HTd/Ncfsa",
@@ -42,7 +83,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -58,7 +99,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "you will eat",
+        "gloss": "you may eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi2mp",
@@ -74,7 +115,7 @@
           "existing": "xwr",
           "word": 3
         },
-        "gloss": "an ox",
+        "gloss": "the ox",
         "language": "he",
         "lemma": "שׁוֹר",
         "morph": "HNcmsa",
@@ -90,7 +131,7 @@
           "existing": "ch",
           "word": 0
         },
-        "gloss": "an animal of",
+        "gloss": "an animal from",
         "language": "he",
         "lemma": "שֶׂה",
         "morph": "HNcbsc",
@@ -106,7 +147,7 @@
           "existing": "kbc",
           "word": 1
         },
-        "gloss": "sheep",
+        "gloss": "the sheep",
         "language": "he",
         "lemma": "כֶּשֶׂב",
         "morph": "HNcmpa",
@@ -122,7 +163,7 @@
           "existing": "ch",
           "word": 0
         },
-        "gloss": "and an animal of",
+        "gloss": "or one from",
         "language": "he",
         "lemma": "שֶׂה",
         "morph": "HC/Ncbsc",
@@ -138,7 +179,7 @@
           "existing": "3nz",
           "word": 0
         },
-        "gloss": "goats",
+        "gloss": "the goats",
         "language": "he",
         "lemma": "עֵז",
         "morph": "HNcfpa",

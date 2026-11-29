@@ -1,6 +1,91 @@
 {
   "book": 5,
   "chapter": 21,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And shall bring down",
+        "position": 0
+      },
+      {
+        "gloss": "elders of",
+        "position": 1
+      },
+      {
+        "gloss": "the city",
+        "position": 2
+      },
+      {
+        "gloss": "that",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "the heifer",
+        "position": 5
+      },
+      {
+        "gloss": "to",
+        "position": 6
+      },
+      {
+        "gloss": "a valley",
+        "position": 7
+      },
+      {
+        "gloss": "with running water",
+        "position": 8
+      },
+      {
+        "gloss": "that",
+        "position": 9
+      },
+      {
+        "gloss": "not",
+        "position": 10
+      },
+      {
+        "gloss": "has been worked",
+        "position": 11
+      },
+      {
+        "gloss": "in",
+        "position": 12
+      },
+      {
+        "gloss": "nor",
+        "position": 13
+      },
+      {
+        "gloss": "sown",
+        "position": 14
+      },
+      {
+        "gloss": "and they shall break the neck",
+        "position": 15
+      },
+      {
+        "gloss": "there",
+        "position": 16
+      },
+      {
+        "gloss": "object",
+        "position": 17
+      },
+      {
+        "gloss": "of the heifer",
+        "position": 18
+      },
+      {
+        "gloss": "in the valley",
+        "position": 19
+      }
+    ],
+    "translation": "[And|0] [the|2] [elders of|1] [that|3] [city|2] [shall bring|0] {([object|4])} [the heifer|5] [down|0] [to|6] [a valley|7] [with running water|8], [that|9] [has|11] [not|10] [been worked|11] [in|12], [nor|13] [sown|14], [and|15] [there|16] [they shall break the neck|15] {([object|17])} [of the heifer|18] [in the valley|19]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "yrd",
           "word": 0
         },
-        "gloss": "and they will bring down",
+        "gloss": "And shall bring down",
         "language": "he",
         "lemma": "יָרַד",
         "morph": "HC/Vhq3cp",
@@ -26,7 +111,7 @@
           "existing": "zqn",
           "word": 0
         },
-        "gloss": "the elders of",
+        "gloss": "elders of",
         "language": "he",
         "lemma": "זָקֵן",
         "morph": "HAampc",
@@ -74,7 +159,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +207,7 @@
           "existing": "n7l",
           "word": 1
         },
-        "gloss": "a wadi",
+        "gloss": "a valley",
         "language": "he",
         "lemma": "נַחַל",
         "morph": "HNcmsa",
@@ -138,7 +223,7 @@
           "existing": "ytn",
           "word": 0
         },
-        "gloss": "ever-flowing",
+        "gloss": "with running water",
         "language": "he",
         "lemma": "אֵיתָן",
         "morph": "HAamsa",
@@ -154,7 +239,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -186,7 +271,7 @@
           "existing": "3bd",
           "word": 1
         },
-        "gloss": "it is tilled",
+        "gloss": "has been worked",
         "language": "he",
         "lemma": "עָבַד",
         "morph": "HVNi3ms",
@@ -202,7 +287,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "in it",
+        "gloss": "in",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3ms",
@@ -218,7 +303,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "nor",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -234,7 +319,7 @@
           "existing": "zr3",
           "word": 1
         },
-        "gloss": "it is sown",
+        "gloss": "sown",
         "language": "he",
         "lemma": "זָרַע",
         "morph": "HVNi3ms",
@@ -250,7 +335,7 @@
           "existing": "3rp",
           "word": 2
         },
-        "gloss": "and they will break the neck of",
+        "gloss": "and they shall break the neck",
         "language": "he",
         "lemma": "עָרַף",
         "morph": "HC/Vqq3cp",
@@ -282,7 +367,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -298,7 +383,7 @@
           "existing": "3gl",
           "word": 5
         },
-        "gloss": "the heifer",
+        "gloss": "of the heifer",
         "language": "he",
         "lemma": "עֶגְלָה",
         "morph": "HTd/Ncfsa",
@@ -314,7 +399,7 @@
           "existing": "n7l",
           "word": 1
         },
-        "gloss": "in the wadi",
+        "gloss": "in the valley",
         "language": "he",
         "lemma": "נַחַל",
         "morph": "HRd/Ncmsa",

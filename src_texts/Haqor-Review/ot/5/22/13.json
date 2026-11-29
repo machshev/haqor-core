@@ -1,6 +1,39 @@
 {
   "book": 5,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "If",
+        "position": 0
+      },
+      {
+        "gloss": "takes",
+        "position": 1
+      },
+      {
+        "gloss": "a man",
+        "position": 2
+      },
+      {
+        "gloss": "a wife",
+        "position": 3
+      },
+      {
+        "gloss": "and he goes in",
+        "position": 4
+      },
+      {
+        "gloss": "to her",
+        "position": 5
+      },
+      {
+        "gloss": "and hates her",
+        "position": 6
+      }
+    ],
+    "translation": "[If|0] [a man|2] [takes|1] [a wife|3], [and he goes in|4] [to her|5] [and hates her|6]"
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "If",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +59,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "he will take",
+        "gloss": "takes",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVqi3ms",
@@ -74,7 +107,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he will go",
+        "gloss": "and he goes in",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqq3ms",
@@ -90,7 +123,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "into her",
+        "gloss": "to her",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR/Sp3fs",
@@ -106,7 +139,7 @@
           "existing": "cn2",
           "word": 0
         },
-        "gloss": "and he will hate her",
+        "gloss": "and hates her",
         "language": "he",
         "lemma": "שָׂנֵא",
         "morph": "HC/Vqq3ms/Sp3fs",

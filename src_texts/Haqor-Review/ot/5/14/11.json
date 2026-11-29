@@ -1,6 +1,27 @@
 {
   "book": 5,
   "chapter": 14,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "All",
+        "position": 0
+      },
+      {
+        "gloss": "birds",
+        "position": 1
+      },
+      {
+        "gloss": "clean",
+        "position": 2
+      },
+      {
+        "gloss": "you may eat",
+        "position": 3
+      }
+    ],
+    "translation": "[All|0] [clean|2] [birds|1] [you may eat|3]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +31,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "every",
+        "gloss": "All",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -26,7 +47,7 @@
           "existing": "9pr",
           "word": 0
         },
-        "gloss": "bird",
+        "gloss": "birds",
         "language": "he",
         "lemma": "צִפּוֹר",
         "morph": "HNcbsa",
@@ -58,7 +79,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "you will eat",
+        "gloss": "you may eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi2mp",

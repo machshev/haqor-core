@@ -1,6 +1,67 @@
 {
   "book": 5,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "not",
+        "position": 0
+      },
+      {
+        "gloss": "You shall see",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the ox of",
+        "position": 3
+      },
+      {
+        "gloss": "your brother",
+        "position": 4
+      },
+      {
+        "gloss": "or",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "his sheep",
+        "position": 7
+      },
+      {
+        "gloss": "straying",
+        "position": 8
+      },
+      {
+        "gloss": "and turn a blind eye",
+        "position": 9
+      },
+      {
+        "gloss": "to them",
+        "position": 10
+      },
+      {
+        "gloss": "Be sure",
+        "position": 11
+      },
+      {
+        "gloss": "to return them",
+        "position": 12
+      },
+      {
+        "gloss": "to your brother",
+        "position": 13
+      }
+    ],
+    "translation": "[You shall|1] [not|0] [see|1] {([object|2])} [the ox of|3] [your brother|4] [or|5] {([object|6])} [his sheep|7] [straying|8] [and turn a blind eye|9] [to them|10]. [Be sure|11] [to return them|12] [to your brother|13]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -26,7 +87,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "you will see",
+        "gloss": "You shall see",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HVqi2ms",
@@ -42,7 +103,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +135,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "countryman your",
+        "gloss": "your brother",
         "language": "he",
         "lemma": "אָח",
         "morph": "HNcmsc/Sp2ms",
@@ -106,7 +167,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +183,7 @@
           "existing": "ch",
           "word": 0
         },
-        "gloss": "sheep his",
+        "gloss": "his sheep",
         "language": "he",
         "lemma": "שֶׂה",
         "morph": "HNcbsc/Sp3ms",
@@ -138,7 +199,7 @@
           "existing": "nd7",
           "word": 0
         },
-        "gloss": "going astray",
+        "gloss": "straying",
         "language": "he",
         "lemma": "נָדַח",
         "morph": "HVNrmpa",
@@ -154,7 +215,7 @@
           "existing": "3lm",
           "word": 1
         },
-        "gloss": "and you will hide yourself",
+        "gloss": "and turn a blind eye",
         "language": "he",
         "lemma": "עָלַם",
         "morph": "HC/Vtq2ms",
@@ -170,7 +231,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "from them",
+        "gloss": "to them",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR/Sp3mp",
@@ -186,7 +247,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "certainly",
+        "gloss": "Be sure",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HVha",
@@ -202,7 +263,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "you will return them",
+        "gloss": "to return them",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HVhi2ms/Sp3mp",
@@ -218,7 +279,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "to countryman your",
+        "gloss": "to your brother",
         "language": "he",
         "lemma": "אָח",
         "morph": "HR/Ncmsc/Sp2ms",

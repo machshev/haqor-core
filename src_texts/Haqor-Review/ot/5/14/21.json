@@ -1,6 +1,103 @@
 {
   "book": 5,
   "chapter": 14,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "not",
+        "position": 0
+      },
+      {
+        "gloss": "You must eat",
+        "position": 1
+      },
+      {
+        "gloss": "any",
+        "position": 2
+      },
+      {
+        "gloss": "animal found dead",
+        "position": 3
+      },
+      {
+        "gloss": "to the sojourner",
+        "position": 4
+      },
+      {
+        "gloss": "who",
+        "position": 5
+      },
+      {
+        "gloss": "is within your gates",
+        "position": 6
+      },
+      {
+        "gloss": "you may give it",
+        "position": 7
+      },
+      {
+        "gloss": "and he may eat it",
+        "position": 8
+      },
+      {
+        "gloss": "or",
+        "position": 9
+      },
+      {
+        "gloss": "you may sell it",
+        "position": 10
+      },
+      {
+        "gloss": "to a foreigner",
+        "position": 11
+      },
+      {
+        "gloss": "For",
+        "position": 12
+      },
+      {
+        "gloss": "are a nation",
+        "position": 13
+      },
+      {
+        "gloss": "sanctified",
+        "position": 14
+      },
+      {
+        "gloss": "you",
+        "position": 15
+      },
+      {
+        "gloss": "to Yahweh",
+        "position": 16
+      },
+      {
+        "gloss": "your God",
+        "position": 17
+      },
+      {
+        "gloss": "not",
+        "position": 18
+      },
+      {
+        "gloss": "You must boil",
+        "position": 19
+      },
+      {
+        "gloss": "a young goat",
+        "position": 20
+      },
+      {
+        "gloss": "in the milk of",
+        "position": 21
+      },
+      {
+        "gloss": "its mother",
+        "position": 22
+      }
+    ],
+    "translation": "[You must|1] [not|0] [eat|1] [any|2] [animal found dead|3]; [you may give it|7] [to the sojourner|4] [who|5] {[is|6]} [within your gates|6], [and he may eat it|8] [or|9] [you may sell it|10] [to a foreigner|11]. [For|12] [you|15] {[are|13]} [a nation|13] [sanctified|14] [to Yahweh|16] [your God|17]. [You must|19] [not|18] [boil|19] [a young goat|20] [in the milk of|21] [its mother|22]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -26,7 +123,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "you will eat",
+        "gloss": "You must eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi2mp",
@@ -58,7 +155,7 @@
           "existing": "nbl",
           "word": 1
         },
-        "gloss": "carcass",
+        "gloss": "animal found dead",
         "language": "he",
         "lemma": "נְבֵלָה",
         "morph": "HNcfsa",
@@ -106,7 +203,7 @@
           "existing": "x3r",
           "word": 0
         },
-        "gloss": "is in gates your",
+        "gloss": "is within your gates",
         "language": "he",
         "lemma": "שַׁעַר",
         "morph": "HR/Ncmpc/Sp2ms",
@@ -122,7 +219,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "you will give it",
+        "gloss": "you may give it",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqi2ms/Sp3fs",
@@ -138,7 +235,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "and he will eat it",
+        "gloss": "and he may eat it",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HC/Vqp3ms/Sp3fs",
@@ -170,7 +267,7 @@
           "existing": "mkr",
           "word": 0
         },
-        "gloss": "you will sell it",
+        "gloss": "you may sell it",
         "language": "he",
         "lemma": "מָכַר",
         "morph": "HVqa",
@@ -202,7 +299,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -218,7 +315,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "are a people",
+        "gloss": "are a nation",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsa",
@@ -234,7 +331,7 @@
           "existing": "qdx",
           "word": 2
         },
-        "gloss": "holy",
+        "gloss": "sanctified",
         "language": "he",
         "lemma": "קָדוֹשׁ",
         "morph": "HAamsa",
@@ -282,7 +379,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -314,7 +411,7 @@
           "existing": "bxl",
           "word": 0
         },
-        "gloss": "you will boil",
+        "gloss": "You must boil",
         "language": "he",
         "lemma": "בָּשַׁל",
         "morph": "HVpi2ms",
@@ -330,7 +427,7 @@
           "existing": "gdh",
           "word": 0
         },
-        "gloss": "a kid",
+        "gloss": "a young goat",
         "language": "he",
         "lemma": "גְּדִי",
         "morph": "HNcmsa",
@@ -362,7 +459,7 @@
           "existing": "2mm",
           "word": 1
         },
-        "gloss": "mother its",
+        "gloss": "its mother",
         "language": "he",
         "lemma": "אֵם",
         "morph": "HNcfsc/Sp3ms",

@@ -1,6 +1,51 @@
 {
   "book": 5,
   "chapter": 14,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Be sure",
+        "position": 0
+      },
+      {
+        "gloss": "to tithe",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "all",
+        "position": 3
+      },
+      {
+        "gloss": "the produce of",
+        "position": 4
+      },
+      {
+        "gloss": "your seed",
+        "position": 5
+      },
+      {
+        "gloss": "that comes out of",
+        "position": 6
+      },
+      {
+        "gloss": "the field",
+        "position": 7
+      },
+      {
+        "gloss": "year after",
+        "position": 8
+      },
+      {
+        "gloss": "year",
+        "position": 9
+      }
+    ],
+    "translation": "[Be sure|0] [to tithe|1] {([object|2])} [all|3] [the produce of|4] [your seed|5] [that comes out of|6] [the field|7] [year|8] {[after|8]} [year|9]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "3cr",
           "word": 7
         },
-        "gloss": "fully",
+        "gloss": "Be sure",
         "language": "he",
         "lemma": "עָשַׂר",
         "morph": "HVpa",
@@ -26,7 +71,7 @@
           "existing": "3cr",
           "word": 7
         },
-        "gloss": "you will tithe",
+        "gloss": "to tithe",
         "language": "he",
         "lemma": "עָשַׂר",
         "morph": "HVpi2ms",
@@ -42,7 +87,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +135,7 @@
           "existing": "zr3",
           "word": 0
         },
-        "gloss": "seed your",
+        "gloss": "your seed",
         "language": "he",
         "lemma": "זֶרַע",
         "morph": "HNcmsc/Sp2ms",
@@ -106,7 +151,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "which comes out",
+        "gloss": "that comes out of",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HTd/Vqrmsa",
@@ -138,7 +183,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "a year",
+        "gloss": "year after",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HNcfsa",
@@ -154,7 +199,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "a year",
+        "gloss": "year",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HNcfsa",

@@ -1,6 +1,67 @@
 {
   "book": 5,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "then you shall take",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "an awl",
+        "position": 2
+      },
+      {
+        "gloss": "and put it",
+        "position": 3
+      },
+      {
+        "gloss": "through his ear",
+        "position": 4
+      },
+      {
+        "gloss": "and into the door",
+        "position": 5
+      },
+      {
+        "gloss": "and he shall be",
+        "position": 6
+      },
+      {
+        "gloss": "your",
+        "position": 7
+      },
+      {
+        "gloss": "slave",
+        "position": 8
+      },
+      {
+        "gloss": "forever",
+        "position": 9
+      },
+      {
+        "gloss": "And also",
+        "position": 10
+      },
+      {
+        "gloss": "to your female slave",
+        "position": 11
+      },
+      {
+        "gloss": "you shall do",
+        "position": 12
+      },
+      {
+        "gloss": "thus",
+        "position": 13
+      }
+    ],
+    "translation": "[then you shall take|0] {([object|1])} [an awl|2] [and put|3] {[it|3]} [through his ear|4] [and into the door|5], [and he shall be|6] [your|7] [slave|8] [forever|9]. [And also|10] [you shall do|12] [thus|13] [to your female slave|11]."
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and you will take",
+        "gloss": "then you shall take",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqq2ms",
@@ -26,7 +87,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +103,7 @@
           "existing": "r93",
           "word": 0
         },
-        "gloss": "the awl",
+        "gloss": "an awl",
         "language": "he",
         "lemma": "מַרְצֵעַ",
         "morph": "HTd/Ncmsa",
@@ -58,7 +119,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and you will put it",
+        "gloss": "and put it",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqq2ms",
@@ -74,7 +135,7 @@
           "existing": "2zn",
           "word": 0
         },
-        "gloss": "in ear his",
+        "gloss": "through his ear",
         "language": "he",
         "lemma": "אֹזֶן",
         "morph": "HR/Ncfsc/Sp3ms",
@@ -90,7 +151,7 @@
           "existing": "dlh",
           "word": 3
         },
-        "gloss": "and in the door",
+        "gloss": "and into the door",
         "language": "he",
         "lemma": "דֶּלֶת",
         "morph": "HC/Rd/Ncfsa",
@@ -106,7 +167,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and he will be",
+        "gloss": "and he shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqq3ms",
@@ -122,7 +183,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "of you",
+        "gloss": "your",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2ms",
@@ -138,7 +199,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "a slave of",
+        "gloss": "slave",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmsc",
@@ -154,7 +215,7 @@
           "existing": "3lm",
           "word": 0
         },
-        "gloss": "perpetuity",
+        "gloss": "forever",
         "language": "he",
         "lemma": "עוֹלָם",
         "morph": "HNcmsa",
@@ -170,7 +231,7 @@
           "existing": "2p",
           "word": 0
         },
-        "gloss": "and also",
+        "gloss": "And also",
         "language": "he",
         "lemma": "אַף",
         "morph": "HC/D",
@@ -186,7 +247,7 @@
           "existing": "2mh",
           "word": 0
         },
-        "gloss": "to maidservant your",
+        "gloss": "to your female slave",
         "language": "he",
         "lemma": "אָמָה",
         "morph": "HR/Ncfsc/Sp2ms",
@@ -202,7 +263,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "you will do",
+        "gloss": "you shall do",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqi2ms",

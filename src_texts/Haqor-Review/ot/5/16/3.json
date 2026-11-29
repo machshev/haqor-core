@@ -1,6 +1,115 @@
 {
   "book": 5,
   "chapter": 16,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "not",
+        "position": 0
+      },
+      {
+        "gloss": "You shall eat",
+        "position": 1
+      },
+      {
+        "gloss": "with it",
+        "position": 2
+      },
+      {
+        "gloss": "leavened bread",
+        "position": 3
+      },
+      {
+        "gloss": "For seven",
+        "position": 4
+      },
+      {
+        "gloss": "days",
+        "position": 5
+      },
+      {
+        "gloss": "you shall eat",
+        "position": 6
+      },
+      {
+        "gloss": "with it",
+        "position": 7
+      },
+      {
+        "gloss": "unleavened bread",
+        "position": 8
+      },
+      {
+        "gloss": "the bread of",
+        "position": 9
+      },
+      {
+        "gloss": "affliction",
+        "position": 10
+      },
+      {
+        "gloss": "for",
+        "position": 11
+      },
+      {
+        "gloss": "in haste",
+        "position": 12
+      },
+      {
+        "gloss": "you came out",
+        "position": 13
+      },
+      {
+        "gloss": "from the land of",
+        "position": 14
+      },
+      {
+        "gloss": "Egypt",
+        "position": 15
+      },
+      {
+        "gloss": "Thus",
+        "position": 16
+      },
+      {
+        "gloss": "you will remember",
+        "position": 17
+      },
+      {
+        "gloss": "object",
+        "position": 18
+      },
+      {
+        "gloss": "the day of",
+        "position": 19
+      },
+      {
+        "gloss": "your departure",
+        "position": 20
+      },
+      {
+        "gloss": "from the land of",
+        "position": 21
+      },
+      {
+        "gloss": "Egypt",
+        "position": 22
+      },
+      {
+        "gloss": "all",
+        "position": 23
+      },
+      {
+        "gloss": "the days of",
+        "position": 24
+      },
+      {
+        "gloss": "your life",
+        "position": 25
+      }
+    ],
+    "translation": "[You shall|1] [not|0] [eat|1] [leavened bread|3] [with it|2]. [For seven|4] [days|5] [you shall eat|6] [unleavened bread|8] [with it|7], [the bread of|9] [affliction|10], [for|11] [you came out|13] [from the land of|14] [Egypt|15] [in haste|12]. [Thus|16], [you will remember|17] {([object|18])} [the day of|19] [your departure|20] [from the land of|21] [Egypt|22] [all|23] [the days of|24] [your life|25]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -26,7 +135,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "you will eat",
+        "gloss": "You shall eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi2ms",
@@ -58,7 +167,7 @@
           "existing": "7m9",
           "word": 0
         },
-        "gloss": "leaven",
+        "gloss": "leavened bread",
         "language": "he",
         "lemma": "חָמֵץ",
         "morph": "HNcmsa",
@@ -74,7 +183,7 @@
           "existing": "xb3",
           "word": 0
         },
-        "gloss": "seven",
+        "gloss": "For seven",
         "language": "he",
         "lemma": "שֶׁבַע",
         "morph": "HAcmsc",
@@ -106,7 +215,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "you will eat",
+        "gloss": "you shall eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi2ms",
@@ -154,7 +263,7 @@
           "existing": "l7m",
           "word": 0
         },
-        "gloss": "bread of",
+        "gloss": "the bread of",
         "language": "he",
         "lemma": "לֶחֶם",
         "morph": "HNcbsc",
@@ -266,7 +375,7 @@
           "existing": "3nh",
           "word": 2
         },
-        "gloss": "so that",
+        "gloss": "Thus",
         "language": "he",
         "lemma": "מַעַן",
         "morph": "HR",
@@ -282,7 +391,7 @@
           "existing": "zkr",
           "word": 0
         },
-        "gloss": "you may remember",
+        "gloss": "you will remember",
         "language": "he",
         "lemma": "זָכַר",
         "morph": "HVqi2ms",
@@ -298,7 +407,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -330,7 +439,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "coming out you",
+        "gloss": "your departure",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HVqc/Sp2ms",
@@ -410,7 +519,7 @@
           "existing": "7yh",
           "word": 2
         },
-        "gloss": "life your",
+        "gloss": "your life",
         "language": "he",
         "lemma": "חַיִּים",
         "morph": "HNcmpc/Sp2ms",

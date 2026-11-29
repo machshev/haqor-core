@@ -1,6 +1,83 @@
 {
   "book": 5,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you will rejoice",
+        "position": 0
+      },
+      {
+        "gloss": "before",
+        "position": 1
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "your God",
+        "position": 3
+      },
+      {
+        "gloss": "you",
+        "position": 4
+      },
+      {
+        "gloss": "and your sons",
+        "position": 5
+      },
+      {
+        "gloss": "and your daughters",
+        "position": 6
+      },
+      {
+        "gloss": "and your male servants",
+        "position": 7
+      },
+      {
+        "gloss": "and your female servants",
+        "position": 8
+      },
+      {
+        "gloss": "and the Levite",
+        "position": 9
+      },
+      {
+        "gloss": "who",
+        "position": 10
+      },
+      {
+        "gloss": "is within your gates",
+        "position": 11
+      },
+      {
+        "gloss": "because",
+        "position": 12
+      },
+      {
+        "gloss": "no",
+        "position": 13
+      },
+      {
+        "gloss": "he has",
+        "position": 14
+      },
+      {
+        "gloss": "portion",
+        "position": 15
+      },
+      {
+        "gloss": "nor inheritance",
+        "position": 16
+      },
+      {
+        "gloss": "among you",
+        "position": 17
+      }
+    ],
+    "translation": "[And you will rejoice|0] [before|1] [Yahweh|2] [your God|3]—[you|4] [and your sons|5] [and your daughters|6] [and your male servants|7] [and your female servants|8] [and the Levite|9] [who|10] {[is|11]} [within your gates|11], [because|12] [he has|14] [no|13] [portion|15] [nor inheritance|16] [among you|17]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "cm7",
           "word": 0
         },
-        "gloss": "and you will rejoice",
+        "gloss": "And you will rejoice",
         "language": "he",
         "lemma": "שָׂמַח",
         "morph": "HC/Vqq2mp",
@@ -58,7 +135,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2mp",
@@ -90,7 +167,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "and sons your",
+        "gloss": "and your sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HC/Ncmpc/Sp2mp",
@@ -106,7 +183,7 @@
           "existing": "bnh",
           "word": 1
         },
-        "gloss": "and daughters your",
+        "gloss": "and your daughters",
         "language": "he",
         "lemma": "בַּת",
         "morph": "HC/Ncfpc/Sp2mp",
@@ -122,7 +199,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "and male servants your",
+        "gloss": "and your male servants",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HC/Ncmpc/Sp2mp",
@@ -138,7 +215,7 @@
           "existing": "2mh",
           "word": 0
         },
-        "gloss": "and female servants your",
+        "gloss": "and your female servants",
         "language": "he",
         "lemma": "אָמָה",
         "morph": "HC/Ncfpc/Sp2mp",
@@ -186,7 +263,7 @@
           "existing": "x3r",
           "word": 0
         },
-        "gloss": "is in gates your",
+        "gloss": "is within your gates",
         "language": "he",
         "lemma": "שַׁעַר",
         "morph": "HR/Ncmpc/Sp2mp",
@@ -202,7 +279,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "because",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -218,7 +295,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "no",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HTn",
@@ -234,7 +311,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "belongs to him",
+        "gloss": "he has",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -250,7 +327,7 @@
           "existing": "7lq",
           "word": 1
         },
-        "gloss": "a portion",
+        "gloss": "portion",
         "language": "he",
         "lemma": "חֵלֶק",
         "morph": "HNcmsa",
@@ -266,7 +343,7 @@
           "existing": "n7l",
           "word": 0
         },
-        "gloss": "and an inheritance",
+        "gloss": "nor inheritance",
         "language": "he",
         "lemma": "נַחֲלָה",
         "morph": "HC/Ncfsa",
@@ -282,7 +359,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "with you",
+        "gloss": "among you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR/Sp2mp",

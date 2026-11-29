@@ -1,6 +1,67 @@
 {
   "book": 5,
   "chapter": 21,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And all",
+        "position": 0
+      },
+      {
+        "gloss": "the elders of",
+        "position": 1
+      },
+      {
+        "gloss": "city",
+        "position": 2
+      },
+      {
+        "gloss": "that",
+        "position": 3
+      },
+      {
+        "gloss": "the nearest one",
+        "position": 4
+      },
+      {
+        "gloss": "to",
+        "position": 5
+      },
+      {
+        "gloss": "the slain",
+        "position": 6
+      },
+      {
+        "gloss": "shall wash",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "their hands",
+        "position": 9
+      },
+      {
+        "gloss": "over",
+        "position": 10
+      },
+      {
+        "gloss": "the heifer",
+        "position": 11
+      },
+      {
+        "gloss": "whose neck was broken",
+        "position": 12
+      },
+      {
+        "gloss": "in the valley",
+        "position": 13
+      }
+    ],
+    "translation": "[And all|0] [the elders of|1] [that|3] [city|2], [the nearest one|4] [to|5] [the slain|6], [shall wash|7] {([object|8])} [their hands|9] [over|10] [the heifer|11] [whose neck was broken|12] [in the valley|13],"
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "and all",
+        "gloss": "And all",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/Ncmsc",
@@ -42,7 +103,7 @@
           "existing": "3yr",
           "word": 0
         },
-        "gloss": "the city",
+        "gloss": "city",
         "language": "he",
         "lemma": "עִיר",
         "morph": "HTd/Ncfsa",
@@ -74,7 +135,7 @@
           "existing": "qrb",
           "word": 3
         },
-        "gloss": "near",
+        "gloss": "the nearest one",
         "language": "he",
         "lemma": "קָרוֹב",
         "morph": "HTd/Aampa",
@@ -106,7 +167,7 @@
           "existing": "7ll",
           "word": 1
         },
-        "gloss": "the one slain",
+        "gloss": "the slain",
         "language": "he",
         "lemma": "חָלָל",
         "morph": "HTd/Aamsa",
@@ -122,7 +183,7 @@
           "existing": "r79",
           "word": 0
         },
-        "gloss": "they will wash",
+        "gloss": "shall wash",
         "language": "he",
         "lemma": "רָחַץ",
         "morph": "HVqi3mp",
@@ -138,7 +199,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +215,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hands their",
+        "gloss": "their hands",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbdc/Sp3mp",
@@ -202,7 +263,7 @@
           "existing": "3rp",
           "word": 2
         },
-        "gloss": "broken necked",
+        "gloss": "whose neck was broken",
         "language": "he",
         "lemma": "עָרַף",
         "morph": "HTd/Vqsfsa",
@@ -218,7 +279,7 @@
           "existing": "n7l",
           "word": 1
         },
-        "gloss": "in the wadi",
+        "gloss": "in the valley",
         "language": "he",
         "lemma": "נַחַל",
         "morph": "HRd/Ncmsa",

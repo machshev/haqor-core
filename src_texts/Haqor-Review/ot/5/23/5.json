@@ -1,6 +1,99 @@
 {
   "book": 5,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "on account of",
+        "position": 0
+      },
+      {
+        "gloss": "the matter",
+        "position": 1
+      },
+      {
+        "gloss": "that",
+        "position": 2
+      },
+      {
+        "gloss": "not",
+        "position": 3
+      },
+      {
+        "gloss": "they did meet",
+        "position": 4
+      },
+      {
+        "gloss": "you",
+        "position": 5
+      },
+      {
+        "gloss": "with bread",
+        "position": 6
+      },
+      {
+        "gloss": "and with water",
+        "position": 7
+      },
+      {
+        "gloss": "on the road",
+        "position": 8
+      },
+      {
+        "gloss": "when you had come out",
+        "position": 9
+      },
+      {
+        "gloss": "from Egypt",
+        "position": 10
+      },
+      {
+        "gloss": "and that",
+        "position": 11
+      },
+      {
+        "gloss": "he hired",
+        "position": 12
+      },
+      {
+        "gloss": "against you",
+        "position": 13
+      },
+      {
+        "gloss": "object",
+        "position": 14
+      },
+      {
+        "gloss": "Balaam",
+        "position": 15
+      },
+      {
+        "gloss": "the son of",
+        "position": 16
+      },
+      {
+        "gloss": "Beor",
+        "position": 17
+      },
+      {
+        "gloss": "from Pethor",
+        "position": 18
+      },
+      {
+        "gloss": "in Aram",
+        "position": 19
+      },
+      {
+        "gloss": "Naharaim",
+        "position": 20
+      },
+      {
+        "gloss": "to curse you",
+        "position": 21
+      }
+    ],
+    "translation": "[on account of|0] [the matter|1] [that|2] [they did|4] [not|3] [meet|4] [you|5] [with bread|6] [and with water|7] [on the road|8] [when you had come out|9] [from Egypt|10], [and that|11] [he hired|12] [against you|13] {([object|14])} [Balaam|15], [the son of|16] [Beor|17], [from Pethor|18] {[in|19]} [Aram|19] [Naharaim|20], [to curse you|21]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "on account of",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -26,7 +119,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "the thing",
+        "gloss": "the matter",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmsc",
@@ -74,7 +167,7 @@
           "existing": "qdm",
           "word": 3
         },
-        "gloss": "they met",
+        "gloss": "they did meet",
         "language": "he",
         "lemma": "קָדַם",
         "morph": "HVpp3cp",
@@ -90,7 +183,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2mp",
@@ -106,7 +199,7 @@
           "existing": "l7m",
           "word": 0
         },
-        "gloss": "with food",
+        "gloss": "with bread",
         "language": "he",
         "lemma": "לֶחֶם",
         "morph": "HRd/Ncbsa",
@@ -138,7 +231,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "on the way",
+        "gloss": "on the road",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HRd/Ncbsa",
@@ -154,7 +247,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "when came out you",
+        "gloss": "when you had come out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HR/Vqc/Sp2mp",
@@ -218,7 +311,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on you",
+        "gloss": "against you",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp2ms",
@@ -234,7 +327,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -319,7 +412,7 @@
           },
           "word": 0
         },
-        "gloss": "Aram",
+        "gloss": "in Aram",
         "language": "he",
         "lemma": "אֲרַם נַהֲרַיִם",
         "morph": "HNp",

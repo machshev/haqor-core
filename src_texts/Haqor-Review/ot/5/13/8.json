@@ -1,6 +1,67 @@
 {
   "book": 5,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "from the gods of",
+        "position": 0
+      },
+      {
+        "gloss": "the peoples",
+        "position": 1
+      },
+      {
+        "gloss": "that",
+        "position": 2
+      },
+      {
+        "gloss": "surround you",
+        "position": 3
+      },
+      {
+        "gloss": "near",
+        "position": 4
+      },
+      {
+        "gloss": "to you",
+        "position": 5
+      },
+      {
+        "gloss": "or",
+        "position": 6
+      },
+      {
+        "gloss": "far",
+        "position": 7
+      },
+      {
+        "gloss": "from you",
+        "position": 8
+      },
+      {
+        "gloss": "from one end of",
+        "position": 9
+      },
+      {
+        "gloss": "the earth",
+        "position": 10
+      },
+      {
+        "gloss": "and to",
+        "position": 11
+      },
+      {
+        "gloss": "the other end",
+        "position": 12
+      },
+      {
+        "gloss": "of the earth",
+        "position": 13
+      }
+    ],
+    "translation": "[from the gods of|0] [the peoples|1] [that|2] [surround you|3], [near|4] [to you|5] [or|6] [far|7] [from you|8], [from|9] {[one|9]} [end of|9] [the earth|10] [and to|11] [the|12] {[other|12]} [end|12] [of the earth|13])"
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "any of the gods of",
+        "gloss": "from the gods of",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HR/Ncmpc",
@@ -42,7 +103,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -58,7 +119,7 @@
           "existing": "sbb",
           "word": 0
         },
-        "gloss": "are around you",
+        "gloss": "surround you",
         "language": "he",
         "lemma": "סָבִיב",
         "morph": "HNcbpc/Sp2mp",
@@ -122,7 +183,7 @@
           "existing": "r7q",
           "word": 0
         },
-        "gloss": "distant",
+        "gloss": "far",
         "language": "he",
         "lemma": "רָחֹק",
         "morph": "HTd/Aampa",
@@ -154,7 +215,7 @@
           "existing": "q9h",
           "word": 0
         },
-        "gloss": "from the end of",
+        "gloss": "from one end of",
         "language": "he",
         "lemma": "קָצֶה",
         "morph": "HR/Ncbsc",
@@ -202,7 +263,7 @@
           "existing": "q9h",
           "word": 0
         },
-        "gloss": "the end of",
+        "gloss": "the other end",
         "language": "he",
         "lemma": "קָצֶה",
         "morph": "HNcbsc",
@@ -218,7 +279,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "the earth",
+        "gloss": "of the earth",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HTd/Ncbsa",

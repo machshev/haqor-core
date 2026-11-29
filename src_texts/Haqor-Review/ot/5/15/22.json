@@ -1,6 +1,39 @@
 {
   "book": 5,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "within your gates",
+        "position": 0
+      },
+      {
+        "gloss": "You shall eat it",
+        "position": 1
+      },
+      {
+        "gloss": "the unclean",
+        "position": 2
+      },
+      {
+        "gloss": "and the clean",
+        "position": 3
+      },
+      {
+        "gloss": "alike",
+        "position": 4
+      },
+      {
+        "gloss": "as a gazelle",
+        "position": 5
+      },
+      {
+        "gloss": "or a deer",
+        "position": 6
+      }
+    ],
+    "translation": "[You shall eat it|1] [within your gates|0], [the unclean|2] [and the clean|3] [alike|4], [as a gazelle|5] [or a deer|6]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "x3r",
           "word": 0
         },
-        "gloss": "in gates your",
+        "gloss": "within your gates",
         "language": "he",
         "lemma": "שַׁעַר",
         "morph": "HR/Ncmpc/Sp2ms",
@@ -26,7 +59,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "you will eat it",
+        "gloss": "You shall eat it",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi2ms/Sp3ms",
@@ -92,7 +125,7 @@
           },
           "word": 2
         },
-        "gloss": "like gazelle",
+        "gloss": "as a gazelle",
         "language": "he",
         "lemma": "צְבִי",
         "morph": "HRd/Ncbsa",
@@ -108,7 +141,7 @@
           "existing": "2wl",
           "word": 5
         },
-        "gloss": "and like deer",
+        "gloss": "or a deer",
         "language": "he",
         "lemma": "אַיָּל",
         "morph": "HC/Rd/Ncbsa",

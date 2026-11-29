@@ -1,6 +1,51 @@
 {
   "book": 5,
   "chapter": 21,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "then you shall bring her",
+        "position": 0
+      },
+      {
+        "gloss": "to",
+        "position": 1
+      },
+      {
+        "gloss": "the midst of",
+        "position": 2
+      },
+      {
+        "gloss": "your house",
+        "position": 3
+      },
+      {
+        "gloss": "And she shall shave",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "her head",
+        "position": 6
+      },
+      {
+        "gloss": "and trim",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "her nails",
+        "position": 9
+      }
+    ],
+    "translation": "[then you shall bring her|0] [to|1] [the midst of|2] [your house|3]. [And she shall shave|4] {([object|5])} [her head|6] [and trim|7] {([object|8])} [her nails|9],"
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and you will bring her",
+        "gloss": "then you shall bring her",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vhq2ms/Sp3fs",
@@ -26,7 +71,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "into",
+        "gloss": "to",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -42,7 +87,7 @@
           "existing": "twk",
           "word": 0
         },
-        "gloss": "the middle of",
+        "gloss": "the midst of",
         "language": "he",
         "lemma": "תָּוֶךְ",
         "morph": "HNcmsc",
@@ -58,7 +103,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "house your",
+        "gloss": "your house",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc/Sp2ms",
@@ -74,7 +119,7 @@
           "existing": "gl7",
           "word": 0
         },
-        "gloss": "and she will shave",
+        "gloss": "And she shall shave",
         "language": "he",
         "lemma": "גָּלַח",
         "morph": "HC/Vpq3fs",
@@ -90,7 +135,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +151,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "head her",
+        "gloss": "her head",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HNcmsc/Sp3fs",
@@ -122,7 +167,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and she will attend to",
+        "gloss": "and trim",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqq3fs",
@@ -138,7 +183,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +199,7 @@
           "existing": "9pr",
           "word": 4
         },
-        "gloss": "finger-nails her",
+        "gloss": "her nails",
         "language": "he",
         "lemma": "צִפֹּרֶן",
         "morph": "HNcmpc/Sp3fs",

@@ -1,6 +1,35 @@
 {
   "book": 5,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "not",
+        "position": 0
+      },
+      {
+        "gloss": "Do eat it",
+        "position": 1
+      },
+      {
+        "gloss": "on",
+        "position": 2
+      },
+      {
+        "gloss": "the earth",
+        "position": 3
+      },
+      {
+        "gloss": "you shall pour it out",
+        "position": 4
+      },
+      {
+        "gloss": "like water",
+        "position": 5
+      }
+    ],
+    "translation": "[Do|1] [not|0] [eat it|1]; [you shall pour it out|4] [on|2] [the earth|3] [like water|5]."
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -26,7 +55,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "you must eat it",
+        "gloss": "Do eat it",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi2ms/Sp3ms",
@@ -58,7 +87,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "the ground",
+        "gloss": "the earth",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HTd/Ncbsa",
@@ -74,7 +103,7 @@
           "existing": "xpk",
           "word": 0
         },
-        "gloss": "you will pour out it",
+        "gloss": "you shall pour it out",
         "language": "he",
         "lemma": "שָׁפַךְ",
         "morph": "HVqi2ms/Sp3ms",

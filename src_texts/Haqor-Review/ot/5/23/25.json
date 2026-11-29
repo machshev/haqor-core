@@ -1,6 +1,59 @@
 {
   "book": 5,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "When",
+        "position": 0
+      },
+      {
+        "gloss": "you go into",
+        "position": 1
+      },
+      {
+        "gloss": "the vineyard of",
+        "position": 2
+      },
+      {
+        "gloss": "your neighbor",
+        "position": 3
+      },
+      {
+        "gloss": "then you may eat",
+        "position": 4
+      },
+      {
+        "gloss": "grapes",
+        "position": 5
+      },
+      {
+        "gloss": "as you wish",
+        "position": 6
+      },
+      {
+        "gloss": "until you are satisfied",
+        "position": 7
+      },
+      {
+        "gloss": "but in",
+        "position": 8
+      },
+      {
+        "gloss": "your vessel",
+        "position": 9
+      },
+      {
+        "gloss": "not",
+        "position": 10
+      },
+      {
+        "gloss": "you shall put any",
+        "position": 11
+      }
+    ],
+    "translation": "[When|0] [you go into|1] [the vineyard of|2] [your neighbor|3], [then you may eat|4] [grapes|5] [as you wish|6], [until you are satisfied|7], [but|8] [you shall|11] [not|10] [put|11] {[any|11]} [in|8] [your vessel|9]."
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "When",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +79,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "you will go",
+        "gloss": "you go into",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqi2ms",
@@ -42,7 +95,7 @@
           "existing": "krm",
           "word": 0
         },
-        "gloss": "in the vineyard of",
+        "gloss": "the vineyard of",
         "language": "he",
         "lemma": "כֶּרֶם",
         "morph": "HR/Ncbsc",
@@ -58,7 +111,7 @@
           "existing": "r3h",
           "word": 1
         },
-        "gloss": "neighbor your",
+        "gloss": "your neighbor",
         "language": "he",
         "lemma": "רֵעַ",
         "morph": "HNcmsc/Sp2ms",
@@ -74,7 +127,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "and you will eat",
+        "gloss": "then you may eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HC/Vqq2ms",
@@ -106,7 +159,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "according to appetite your",
+        "gloss": "as you wish",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HR/Ncbsc/Sp2ms",
@@ -122,7 +175,7 @@
           "existing": "cb3",
           "word": 2
         },
-        "gloss": "satiety your",
+        "gloss": "until you are satisfied",
         "language": "he",
         "lemma": "שֹׂבַע",
         "morph": "HNcmsc/Sp2ms",
@@ -138,7 +191,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "and into",
+        "gloss": "but in",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HC/R",
@@ -154,7 +207,7 @@
           "existing": "klh",
           "word": 0
         },
-        "gloss": "vessel your",
+        "gloss": "your vessel",
         "language": "he",
         "lemma": "כְּלִי",
         "morph": "HNcmsc/Sp2ms",
@@ -186,7 +239,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "you will put them",
+        "gloss": "you shall put any",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqi2ms",

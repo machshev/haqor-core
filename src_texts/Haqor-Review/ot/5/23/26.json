@@ -1,6 +1,63 @@
 {
   "book": 5,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "When",
+        "position": 0
+      },
+      {
+        "gloss": "you go",
+        "position": 1
+      },
+      {
+        "gloss": "into the standing grain of",
+        "position": 2
+      },
+      {
+        "gloss": "your neighbor",
+        "position": 3
+      },
+      {
+        "gloss": "then you may pluck",
+        "position": 4
+      },
+      {
+        "gloss": "ears of grain",
+        "position": 5
+      },
+      {
+        "gloss": "with your hand",
+        "position": 6
+      },
+      {
+        "gloss": "but a sickle",
+        "position": 7
+      },
+      {
+        "gloss": "not",
+        "position": 8
+      },
+      {
+        "gloss": "you shall wave",
+        "position": 9
+      },
+      {
+        "gloss": "on",
+        "position": 10
+      },
+      {
+        "gloss": "the standing grain of",
+        "position": 11
+      },
+      {
+        "gloss": "your neighbor",
+        "position": 12
+      }
+    ],
+    "translation": "[When|0] [you go|1] [into the standing grain of|2] [your neighbor|3], [then you may pluck|4] [ears of grain|5] [with your hand|6], [but|7] [you shall|9] [not|8] [wave|9] [a sickle|7] [on|10] [the standing grain of|11] [your neighbor|12]."
+  },
   "source": "ot",
   "verse": 26,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "When",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +83,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "you will go",
+        "gloss": "you go",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqi2ms",
@@ -42,7 +99,7 @@
           "existing": "qwm",
           "word": 3
         },
-        "gloss": "in the standing grain of",
+        "gloss": "into the standing grain of",
         "language": "he",
         "lemma": "קָמָה",
         "morph": "HR/Ncfsc",
@@ -58,7 +115,7 @@
           "existing": "r3h",
           "word": 1
         },
-        "gloss": "neighbor your",
+        "gloss": "your neighbor",
         "language": "he",
         "lemma": "רֵעַ",
         "morph": "HNcmsc/Sp2ms",
@@ -76,7 +133,7 @@
           },
           "word": 0
         },
-        "gloss": "and you will pluck off",
+        "gloss": "then you may pluck",
         "language": "he",
         "lemma": "קָטַף",
         "morph": "HC/Vqq2ms",
@@ -94,7 +151,7 @@
           },
           "word": 5
         },
-        "gloss": "ears of corn",
+        "gloss": "ears of grain",
         "language": "he",
         "lemma": "מְלִילָה",
         "morph": "HNcfpa",
@@ -110,7 +167,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "with hand your",
+        "gloss": "with your hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc/Sp2ms",
@@ -126,7 +183,7 @@
           "existing": "7rm",
           "word": 3
         },
-        "gloss": "and a sickle",
+        "gloss": "but a sickle",
         "language": "he",
         "lemma": "חֶרְמֵשׁ",
         "morph": "HC/Ncmsa",
@@ -158,7 +215,7 @@
           "existing": "nwp",
           "word": 0
         },
-        "gloss": "you will wield",
+        "gloss": "you shall wave",
         "language": "he",
         "lemma": "נוּף",
         "morph": "HVhi2ms",
@@ -206,7 +263,7 @@
           "existing": "r3h",
           "word": 1
         },
-        "gloss": "neighbor your",
+        "gloss": "your neighbor",
         "language": "he",
         "lemma": "רֵעַ",
         "morph": "HNcmsc/Sp2ms",

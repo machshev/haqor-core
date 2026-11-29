@@ -1,6 +1,95 @@
 {
   "book": 5,
   "chapter": 21,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Instead",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the firstborn",
+        "position": 2
+      },
+      {
+        "gloss": "the son of",
+        "position": 3
+      },
+      {
+        "gloss": "the unloved wife",
+        "position": 4
+      },
+      {
+        "gloss": "he shall recognize",
+        "position": 5
+      },
+      {
+        "gloss": "giving",
+        "position": 6
+      },
+      {
+        "gloss": "to him",
+        "position": 7
+      },
+      {
+        "gloss": "portion",
+        "position": 8
+      },
+      {
+        "gloss": "a double",
+        "position": 9
+      },
+      {
+        "gloss": "of all",
+        "position": 10
+      },
+      {
+        "gloss": "that",
+        "position": 11
+      },
+      {
+        "gloss": "belongs",
+        "position": 12
+      },
+      {
+        "gloss": "to him",
+        "position": 13
+      },
+      {
+        "gloss": "for",
+        "position": 14
+      },
+      {
+        "gloss": "he",
+        "position": 15
+      },
+      {
+        "gloss": "is the beginning of",
+        "position": 16
+      },
+      {
+        "gloss": "his strength",
+        "position": 17
+      },
+      {
+        "gloss": "is his",
+        "position": 18
+      },
+      {
+        "gloss": "the right of",
+        "position": 19
+      },
+      {
+        "gloss": "the firstborn",
+        "position": 20
+      }
+    ],
+    "translation": "[Instead|0], [he shall recognize|5] {([object|1])} [the firstborn|2], [the son of|3] [the unloved wife|4], [giving|6] [to him|7] [a double|9] [portion|8] [of all|10] [that|11] [belongs|12] [to him|13]; [for|14] [he|15] {[is|16]} [the beginning of|16] [his strength|17]; [the right of|19] [the firstborn|20] {[is|18]} [his|18]."
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "Instead",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +115,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +163,7 @@
           "existing": "cn2",
           "word": 0
         },
-        "gloss": "the hated one",
+        "gloss": "the unloved wife",
         "language": "he",
         "lemma": "שָׂנֵא",
         "morph": "HTd/Vqsfsa",
@@ -90,7 +179,7 @@
           "existing": "nkr",
           "word": 0
         },
-        "gloss": "he will acknowledge",
+        "gloss": "he shall recognize",
         "language": "he",
         "lemma": "נָכַר",
         "morph": "HVhi3ms",
@@ -106,7 +195,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "by giving",
+        "gloss": "giving",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HR/Vqc",
@@ -138,7 +227,7 @@
           "existing": "ph",
           "word": 0
         },
-        "gloss": "a mouth of",
+        "gloss": "portion",
         "language": "he",
         "lemma": "פֶּה",
         "morph": "HNcmsc",
@@ -154,7 +243,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "two",
+        "gloss": "a double",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HAcmda",
@@ -170,7 +259,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "in all",
+        "gloss": "of all",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsa",
@@ -202,7 +291,7 @@
           "existing": "m92",
           "word": 0
         },
-        "gloss": "it will be found",
+        "gloss": "belongs",
         "language": "he",
         "lemma": "מָצָא",
         "morph": "HVNi3ms",
@@ -282,7 +371,7 @@
           "existing": "2wn",
           "word": 1
         },
-        "gloss": "manly vigor his",
+        "gloss": "his strength",
         "language": "he",
         "lemma": "אוֹן",
         "morph": "HNcmsc/Sp3ms",
@@ -298,7 +387,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "belongs to him",
+        "gloss": "is his",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -314,7 +403,7 @@
           "existing": "xp6",
           "word": 0
         },
-        "gloss": "the claim of",
+        "gloss": "the right of",
         "language": "he",
         "lemma": "מִשְׁפָּט",
         "morph": "HNcmsc",
@@ -330,7 +419,7 @@
           "existing": "bkr",
           "word": 2
         },
-        "gloss": "the birthright",
+        "gloss": "the firstborn",
         "language": "he",
         "lemma": "בְּכֹרָה",
         "morph": "HTd/Ncbsa",

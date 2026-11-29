@@ -1,6 +1,99 @@
 {
   "book": 5,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "When",
+        "position": 0
+      },
+      {
+        "gloss": "broadens",
+        "position": 1
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "your God",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "your borders",
+        "position": 5
+      },
+      {
+        "gloss": "as",
+        "position": 6
+      },
+      {
+        "gloss": "he has spoken",
+        "position": 7
+      },
+      {
+        "gloss": "to you",
+        "position": 8
+      },
+      {
+        "gloss": "and you say",
+        "position": 9
+      },
+      {
+        "gloss": "I will eat",
+        "position": 10
+      },
+      {
+        "gloss": "meat",
+        "position": 11
+      },
+      {
+        "gloss": "because",
+        "position": 12
+      },
+      {
+        "gloss": "long",
+        "position": 13
+      },
+      {
+        "gloss": "you",
+        "position": 14
+      },
+      {
+        "gloss": "to eat",
+        "position": 15
+      },
+      {
+        "gloss": "meat",
+        "position": 16
+      },
+      {
+        "gloss": "as much as",
+        "position": 17
+      },
+      {
+        "gloss": "desire",
+        "position": 18
+      },
+      {
+        "gloss": "you",
+        "position": 19
+      },
+      {
+        "gloss": "you may eat",
+        "position": 20
+      },
+      {
+        "gloss": "meat",
+        "position": 21
+      }
+    ],
+    "translation": "[When|0] [Yahweh|2] [your God|3] [broadens|1] {([object|4])} [your borders|5], [as|6] [he has spoken|7] [to you|8], [and you say|9], ‘[I will eat|10] [meat|11],’ [because|12] [you|14] [long|13] [to eat|15] [meat|16], [you may eat|20] [meat|21] [as much as|17] [you|19] [desire|18]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "When",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +119,7 @@
           "existing": "r7b",
           "word": 3
         },
-        "gloss": "he will enlarge",
+        "gloss": "broadens",
         "language": "he",
         "lemma": "רָחַב",
         "morph": "HVhi3ms",
@@ -58,7 +151,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -74,7 +167,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +183,7 @@
           "existing": "gbl",
           "word": 0
         },
-        "gloss": "territory your",
+        "gloss": "your borders",
         "language": "he",
         "lemma": "גְּבוּל",
         "morph": "HNcmsc/Sp2ms",
@@ -106,7 +199,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "just as",
+        "gloss": "as",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HR/Tr",
@@ -122,7 +215,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "he spoke",
+        "gloss": "he has spoken",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpp3ms",
@@ -154,7 +247,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and you will say",
+        "gloss": "and you say",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqq2ms",
@@ -170,7 +263,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "I want to eat",
+        "gloss": "I will eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqh1cs",
@@ -202,7 +295,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "because",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -218,7 +311,7 @@
           "existing": "2wh",
           "word": 1
         },
-        "gloss": "it will desire",
+        "gloss": "long",
         "language": "he",
         "lemma": "אָוָה",
         "morph": "HVpi3fs",
@@ -234,7 +327,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "appetite your",
+        "gloss": "you",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsc/Sp2ms",
@@ -282,7 +375,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "in all",
+        "gloss": "as much as",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -298,7 +391,7 @@
           "existing": "2wh",
           "word": 3
         },
-        "gloss": "the desire",
+        "gloss": "desire",
         "language": "he",
         "lemma": "אַוָּה",
         "morph": "HNcfsc",
@@ -314,7 +407,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "appetite your",
+        "gloss": "you",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsc/Sp2ms",
@@ -330,7 +423,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "you will eat",
+        "gloss": "you may eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi2ms",

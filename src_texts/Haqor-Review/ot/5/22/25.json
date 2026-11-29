@@ -1,6 +1,83 @@
 {
   "book": 5,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And if",
+        "position": 0
+      },
+      {
+        "gloss": "in the field",
+        "position": 1
+      },
+      {
+        "gloss": "finds",
+        "position": 2
+      },
+      {
+        "gloss": "the man",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "the girl",
+        "position": 5
+      },
+      {
+        "gloss": "engaged",
+        "position": 6
+      },
+      {
+        "gloss": "and seizes",
+        "position": 7
+      },
+      {
+        "gloss": "her",
+        "position": 8
+      },
+      {
+        "gloss": "the man",
+        "position": 9
+      },
+      {
+        "gloss": "and lies",
+        "position": 10
+      },
+      {
+        "gloss": "with her",
+        "position": 11
+      },
+      {
+        "gloss": "then shall die",
+        "position": 12
+      },
+      {
+        "gloss": "the man",
+        "position": 13
+      },
+      {
+        "gloss": "who",
+        "position": 14
+      },
+      {
+        "gloss": "lies",
+        "position": 15
+      },
+      {
+        "gloss": "with her",
+        "position": 16
+      },
+      {
+        "gloss": "only",
+        "position": 17
+      }
+    ],
+    "translation": "[And if|0] [the man|3] [finds|2] {([object|4])} [the|5] [engaged|6] [girl|5] [in the field|1], [and|7] [the man|9] [seizes|7] [her|8] [and lies|10] [with her|11], [then|12] [only|17] [the man|13] [who|14] [lies|15] [with her|16] [shall die|12]."
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "and if",
+        "gloss": "And if",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC/C",
@@ -26,7 +103,7 @@
           "existing": "cdh",
           "word": 0
         },
-        "gloss": "in the open country",
+        "gloss": "in the field",
         "language": "he",
         "lemma": "שָׂדֶה",
         "morph": "HRd/Ncmsa",
@@ -42,7 +119,7 @@
           "existing": "m92",
           "word": 0
         },
-        "gloss": "he will find",
+        "gloss": "finds",
         "language": "he",
         "lemma": "מָצָא",
         "morph": "HVqi3ms",
@@ -74,7 +151,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +167,7 @@
           "existing": "n3r",
           "word": 1
         },
-        "gloss": "the young woman",
+        "gloss": "the girl",
         "language": "he",
         "lemma": "נַעֲרָה",
         "morph": "HTd/Ncfsa",
@@ -106,7 +183,7 @@
           "existing": "2rc",
           "word": 0
         },
-        "gloss": "betrothed",
+        "gloss": "engaged",
         "language": "he",
         "lemma": "אָרַשׂ",
         "morph": "HTd/VPsfsa",
@@ -122,7 +199,7 @@
           "existing": "7zq",
           "word": 0
         },
-        "gloss": "and he will take hold",
+        "gloss": "and seizes",
         "language": "he",
         "lemma": "חָזַק",
         "morph": "HC/Vhq3ms",
@@ -138,7 +215,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "on her",
+        "gloss": "her",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3fs",
@@ -170,7 +247,7 @@
           "existing": "xkb",
           "word": 0
         },
-        "gloss": "and he will lie",
+        "gloss": "and lies",
         "language": "he",
         "lemma": "שָׁכַב",
         "morph": "HC/Vqq3ms",
@@ -202,7 +279,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "and he will die",
+        "gloss": "then shall die",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HC/Vqq3ms",
@@ -250,7 +327,7 @@
           "existing": "xkb",
           "word": 0
         },
-        "gloss": "lay",
+        "gloss": "lies",
         "language": "he",
         "lemma": "שָׁכַב",
         "morph": "HVqp3ms",
@@ -282,7 +359,7 @@
           "existing": "bdd",
           "word": 0
         },
-        "gloss": "to only him",
+        "gloss": "only",
         "language": "he",
         "lemma": "בַּד",
         "morph": "HR/Ncmsc/Sp3ms",

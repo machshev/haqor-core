@@ -1,6 +1,79 @@
 {
   "book": 5,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you will cross",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the Jordan",
+        "position": 2
+      },
+      {
+        "gloss": "and live",
+        "position": 3
+      },
+      {
+        "gloss": "in the land",
+        "position": 4
+      },
+      {
+        "gloss": "that",
+        "position": 5
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 6
+      },
+      {
+        "gloss": "your God",
+        "position": 7
+      },
+      {
+        "gloss": "is causing to inherit",
+        "position": 8
+      },
+      {
+        "gloss": "you",
+        "position": 9
+      },
+      {
+        "gloss": "and he will cause to rest",
+        "position": 10
+      },
+      {
+        "gloss": "you",
+        "position": 11
+      },
+      {
+        "gloss": "from all",
+        "position": 12
+      },
+      {
+        "gloss": "your enemies",
+        "position": 13
+      },
+      {
+        "gloss": "surrounding",
+        "position": 14
+      },
+      {
+        "gloss": "and you will live",
+        "position": 15
+      },
+      {
+        "gloss": "safely",
+        "position": 16
+      }
+    ],
+    "translation": "[And you will cross|0] {([object|1])} [the Jordan|2] [and live|3] [in the land|4] [that|5] [Yahweh|6] [your God|7] [is causing|8] [you|9] [to inherit|8], [and he will cause|10] [you|11] [to rest|10] [from all|12] [your|13] [surrounding|14] [enemies|13], [and you will live|15] [safely|16]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "and you will pass over",
+        "gloss": "And you will cross",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HC/Vqq2mp",
@@ -26,7 +99,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +131,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "and you will dwell",
+        "gloss": "and live",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HC/Vqq2mp",
@@ -90,7 +163,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -122,7 +195,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2mp",
@@ -138,7 +211,7 @@
           "existing": "n7l",
           "word": 2
         },
-        "gloss": "is giving as an inheritance",
+        "gloss": "is causing to inherit",
         "language": "he",
         "lemma": "נָחַל",
         "morph": "HVhrmsa",
@@ -154,7 +227,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2mp",
@@ -170,7 +243,7 @@
           "existing": "nw7",
           "word": 0
         },
-        "gloss": "and he will give rest",
+        "gloss": "and he will cause to rest",
         "language": "he",
         "lemma": "נוּחַ",
         "morph": "HC/Vhq3ms",
@@ -186,7 +259,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to you",
+        "gloss": "you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2mp",
@@ -218,7 +291,7 @@
           "existing": "2yb",
           "word": 0
         },
-        "gloss": "enemies your",
+        "gloss": "your enemies",
         "language": "he",
         "lemma": "אָיַב",
         "morph": "HVqrmpc/Sp2mp",
@@ -234,7 +307,7 @@
           "existing": "sbb",
           "word": 0
         },
-        "gloss": "from round about",
+        "gloss": "surrounding",
         "language": "he",
         "lemma": "סָבִיב",
         "morph": "HR/Ncbsa",
@@ -250,7 +323,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "and you will dwell",
+        "gloss": "and you will live",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HC/Vqq2mp",
@@ -266,7 +339,7 @@
           "existing": "b67",
           "word": 1
         },
-        "gloss": "security",
+        "gloss": "safely",
         "language": "he",
         "lemma": "בֶּטַח",
         "morph": "HNcmsa",

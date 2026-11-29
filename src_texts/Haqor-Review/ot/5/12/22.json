@@ -1,6 +1,63 @@
 {
   "book": 5,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Surely",
+        "position": 0
+      },
+      {
+        "gloss": "as",
+        "position": 1
+      },
+      {
+        "gloss": "are eaten",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "the gazelle",
+        "position": 4
+      },
+      {
+        "gloss": "and",
+        "position": 5
+      },
+      {
+        "gloss": "the deer",
+        "position": 6
+      },
+      {
+        "gloss": "so",
+        "position": 7
+      },
+      {
+        "gloss": "you will eat it",
+        "position": 8
+      },
+      {
+        "gloss": "the unclean",
+        "position": 9
+      },
+      {
+        "gloss": "and the clean",
+        "position": 10
+      },
+      {
+        "gloss": "alike",
+        "position": 11
+      },
+      {
+        "gloss": "may eat it",
+        "position": 12
+      }
+    ],
+    "translation": "[Surely|0] [as|1] {([object|3])} [the gazelle|4] [and|5] [the deer|6] [are eaten|2], [so|7] [you will eat it|8]; [the unclean|9] [and the clean|10] [alike|11] [may eat it|12]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "2k",
           "word": 0
         },
-        "gloss": "surely",
+        "gloss": "Surely",
         "language": "he",
         "lemma": "אַךְ",
         "morph": "HTa",
@@ -26,7 +83,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "just as",
+        "gloss": "as",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HR/Tr",
@@ -42,7 +99,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "it is eaten",
+        "gloss": "are eaten",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVNi3ms",
@@ -58,7 +115,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -92,7 +149,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -204,7 +261,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "he will eat it",
+        "gloss": "may eat it",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi3ms/Sp3ms",

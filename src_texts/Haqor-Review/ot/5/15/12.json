@@ -1,6 +1,71 @@
 {
   "book": 5,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "If",
+        "position": 0
+      },
+      {
+        "gloss": "is sold",
+        "position": 1
+      },
+      {
+        "gloss": "to you",
+        "position": 2
+      },
+      {
+        "gloss": "your brother",
+        "position": 3
+      },
+      {
+        "gloss": "a Hebrew man",
+        "position": 4
+      },
+      {
+        "gloss": "or",
+        "position": 5
+      },
+      {
+        "gloss": "a Hebrew woman",
+        "position": 6
+      },
+      {
+        "gloss": "and serves you",
+        "position": 7
+      },
+      {
+        "gloss": "six",
+        "position": 8
+      },
+      {
+        "gloss": "years",
+        "position": 9
+      },
+      {
+        "gloss": "then in year",
+        "position": 10
+      },
+      {
+        "gloss": "the seventh",
+        "position": 11
+      },
+      {
+        "gloss": "you must send him out",
+        "position": 12
+      },
+      {
+        "gloss": "free",
+        "position": 13
+      },
+      {
+        "gloss": "from you",
+        "position": 14
+      }
+    ],
+    "translation": "[If|0] [your brother|3], [a Hebrew man|4] [or|5] [a Hebrew woman|6], [is sold|1] [to you|2] [and serves you|7] [six|8] [years|9], [then in|10] [the seventh|11] [year|10] [you must send him out|12] [free|13] [from you|14]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "If",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +91,7 @@
           "existing": "mkr",
           "word": 0
         },
-        "gloss": "he will sell himself",
+        "gloss": "is sold",
         "language": "he",
         "lemma": "מָכַר",
         "morph": "HVNi3ms",
@@ -58,7 +123,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "countryman your",
+        "gloss": "your brother",
         "language": "he",
         "lemma": "אָח",
         "morph": "HNcmsc/Sp2ms",
@@ -74,7 +139,7 @@
           "existing": "3br",
           "word": 4
         },
-        "gloss": "Hebrew masc",
+        "gloss": "a Hebrew man",
         "language": "he",
         "lemma": "עִבְרִי",
         "morph": "HTd/Ngmsa",
@@ -106,7 +171,7 @@
           "existing": "3br",
           "word": 4
         },
-        "gloss": "Hebrew fem",
+        "gloss": "a Hebrew woman",
         "language": "he",
         "lemma": "עִבְרִי",
         "morph": "HTd/Ngfsa",
@@ -122,7 +187,7 @@
           "existing": "3bd",
           "word": 1
         },
-        "gloss": "and he will serve you",
+        "gloss": "and serves you",
         "language": "he",
         "lemma": "עָבַד",
         "morph": "HC/Vqq3ms/Sp2ms",
@@ -170,7 +235,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "and in the year",
+        "gloss": "then in year",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HC/Rd/Ncfsa",
@@ -186,7 +251,7 @@
           "existing": "xb3",
           "word": 2
         },
-        "gloss": "seventh",
+        "gloss": "the seventh",
         "language": "he",
         "lemma": "שְׁבִיעִי",
         "morph": "HTd/Aofsa",
@@ -202,7 +267,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "you will let go him",
+        "gloss": "you must send him out",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HVpi2ms/Sp3ms",
@@ -218,7 +283,7 @@
           "existing": "7px",
           "word": 0
         },
-        "gloss": "a free person",
+        "gloss": "free",
         "language": "he",
         "lemma": "חׇפְשִׁי",
         "morph": "HAamsa",
@@ -234,7 +299,7 @@
           "existing": "3mm",
           "word": 2
         },
-        "gloss": "from with you",
+        "gloss": "from you",
         "language": "he",
         "lemma": "מֵעִם",
         "morph": "HR/R/Sp2fs",

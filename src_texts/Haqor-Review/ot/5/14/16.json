@@ -1,6 +1,31 @@
 {
   "book": 5,
   "chapter": 14,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "object",
+        "position": 0
+      },
+      {
+        "gloss": "the little owl",
+        "position": 1
+      },
+      {
+        "gloss": "and",
+        "position": 2
+      },
+      {
+        "gloss": "the great owl",
+        "position": 3
+      },
+      {
+        "gloss": "and the white owl",
+        "position": 4
+      }
+    ],
+    "translation": "{([object|0])} [the little owl|1], [and|2] [the great owl|3], [and the white owl|4],"
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +35,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +67,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -74,7 +99,7 @@
           "existing": "nxm",
           "word": 2
         },
-        "gloss": "and the barn owl",
+        "gloss": "and the white owl",
         "language": "he",
         "lemma": "תִּנְשֶׁמֶת",
         "morph": "HC/Td/Ncfsa",

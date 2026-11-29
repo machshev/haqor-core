@@ -1,6 +1,43 @@
 {
   "book": 5,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Only",
+        "position": 0
+      },
+      {
+        "gloss": "the blood",
+        "position": 1
+      },
+      {
+        "gloss": "not",
+        "position": 2
+      },
+      {
+        "gloss": "you shall eat",
+        "position": 3
+      },
+      {
+        "gloss": "on",
+        "position": 4
+      },
+      {
+        "gloss": "the earth",
+        "position": 5
+      },
+      {
+        "gloss": "you shall pour it",
+        "position": 6
+      },
+      {
+        "gloss": "like water",
+        "position": 7
+      }
+    ],
+    "translation": "[Only|0] [you shall|3] [not|2] [eat|3] [the blood|1]; [you shall pour it|6] [on|4] [the earth|5] [like water|7]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "rqq",
           "word": 0
         },
-        "gloss": "only",
+        "gloss": "Only",
         "language": "he",
         "lemma": "רַק",
         "morph": "HTa",
@@ -58,7 +95,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "you must eat",
+        "gloss": "you shall eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi2mp",
@@ -90,7 +127,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "the ground",
+        "gloss": "the earth",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HTd/Ncbsa",
@@ -106,7 +143,7 @@
           "existing": "xpk",
           "word": 0
         },
-        "gloss": "you will pour out it",
+        "gloss": "you shall pour it",
         "language": "he",
         "lemma": "שָׁפַךְ",
         "morph": "HVqi2ms/Sp3ms",

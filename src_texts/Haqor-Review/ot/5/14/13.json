@@ -1,22 +1,45 @@
 {
   "book": 5,
   "chapter": 14,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "the red kite",
+        "position": 0
+      },
+      {
+        "gloss": "and",
+        "position": 1
+      },
+      {
+        "gloss": "the falcon",
+        "position": 2
+      },
+      {
+        "gloss": "and the kite",
+        "position": 3
+      },
+      {
+        "gloss": "according to its kind",
+        "position": 4
+      }
+    ],
+    "translation": "[the red kite|0], [and|1] [the falcon|2], [and the kite|3] [according to its kind|4],"
+  },
   "source": "ot",
   "verse": 13,
   "words": [
     {
       "analysis": {
         "entry": {
-          "draft": {
-            "article_id": "r2h"
-          },
-          "word": 11
+          "existing": "d2h",
+          "word": 1
         },
-        "gloss": "and the red kite",
+        "gloss": "the red kite",
         "language": "he",
-        "lemma": "רָאָה",
+        "lemma": "דָּאָה",
         "morph": "HC/Td/Ncfsa",
-        "root": "ראה",
+        "root": "דאה",
         "segments": "וְ/הָ/רָאָה"
       },
       "position": 0,
@@ -28,7 +51,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -44,7 +67,7 @@
           "existing": "2wh",
           "word": 6
         },
-        "gloss": "the hawk",
+        "gloss": "the falcon",
         "language": "he",
         "lemma": "אַיָּה",
         "morph": "HTd/Ncfsa",
@@ -60,7 +83,7 @@
           "existing": "d2h",
           "word": 2
         },
-        "gloss": "and the black kite",
+        "gloss": "and the kite",
         "language": "he",
         "lemma": "דַּיָּה",
         "morph": "HC/Td/Ncfsa",
@@ -76,7 +99,7 @@
           "existing": "myn",
           "word": 0
         },
-        "gloss": "to kind its",
+        "gloss": "according to its kind",
         "language": "he",
         "lemma": "מִין",
         "morph": "HR/Ncmsc/Sp3fs",
