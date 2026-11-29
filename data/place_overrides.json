@@ -1373,6 +1373,21 @@
           "estimated": true
         }
       ]
+    },
+    {
+      "key": "dwelling-of-joktans-sons@Gen.10.30",
+      "name": "Dwelling of Joktan's sons",
+      "note": "Southern Arabia, pinned between Marib and Shabwa (15.2, 45.8) with an outline drawn by hand round the lands of the sons who are placed: Sheleph (al-Salaf) and Hadoram (Dawram) in the Yemen highlands, Uzal (Sanaa, the first of OpenBible.info's candidates), Sheba (Marib) and Hazarmaveth (Shabwa). The text bounds the dwelling of all thirteen 'from Mesha, as thou goest unto Sephar a mount of the east' (Genesis 10:30); Mesha and Sephar themselves keep OpenBible.info's unweighed candidates, so the outline follows the sons and not those two names. Almodad, Jerah, Diklah, Obal, Abimael and Jobab have no land of their own (see PLACE_OVERRIDES.md) and are placed here by their family alone: an estimate of the region, not of any site. The order of the names is no guide within it, since the placed sons do not stand in the order of their lands.",
+      "locations": [
+        {
+          "latitude": 15.2,
+          "longitude": 45.8,
+          "kind": "region",
+          "label": "Southern Arabia, about the lands of Joktan's placed sons (estimated)",
+          "estimated": true,
+          "shape": "area:43.0,13.0;43.0,16.5;45.0,17.0;48.5,16.8;49.5,15.0;48.5,14.0;45.0,12.8;43.5,12.7;43.0,13.0"
+        }
+      ]
     }
   ],
   "splits": [
@@ -1898,6 +1913,13 @@
       "name": "Hadoram",
       "description": "Land of a people of Genesis 10",
       "summary": "The land of Hadoram, Joktan's son, named between Jerah and Uzal (Genesis 10:27). Estimated at Dawram in Wadi Dhahr by Sanaa, a town reported in the Sabaean inscriptions as Dwrm; it has four of the name's five consonants, without the first, and Hadoram is elsewhere a man's name (1 Chronicles 18:10). A possible place, not an attested one."
+    },
+    {
+      "id": 11058,
+      "key": "dwelling-of-joktans-sons@Gen.10.30",
+      "name": "Dwelling of Joktan's sons",
+      "description": "Land of a people of Genesis 10",
+      "summary": "The dwelling of the thirteen sons of Joktan, \"from Mesha, as thou goest unto Sephar a mount of the east\" (Genesis 10:26-30). Estimated in southern Arabia, about the lands of the sons who can be placed: Sheba, Hazarmaveth, Uzal, Sheleph and Hadoram. Almodad, Jerah, Diklah, Obal, Abimael and Jobab are named nowhere else and have no land of their own; they are set here with their brothers, on the text's word that the family dwelt together."
     }
   ],
   "lands": [
@@ -2060,7 +2082,10 @@
       "founders": [
         "ggomaer@Gen.10.2"
       ],
-      "note": "The land is Gomer's by its name (Ezekiel 38:6)."
+      "note": "The land is Gomer's by its name (Ezekiel 38:6). Riphath, Gomer's son (Genesis 10:3; Diphath in 1 Chronicles 1:6), is named between Ashkenaz, by Ararat and Minni (Jeremiah 51:27), and Togarmah of the north quarters (Ezekiel 38:6), and has no land of his own known: he is set in Gomer's land by family alone. Josephus's Paphlagonians lie in the same country.",
+      "inhabitants": [
+        "riypat@Gen.10.3"
+      ]
     },
     {
       "key": "land-of-the-arkites@Gen.10.17",
@@ -2189,6 +2214,43 @@
         "headworaam@Gen.10.27"
       ],
       "note": "הֲדוֹרָם, taken for Dwrm, Dawram by Sanaa; an estimate."
+    },
+    {
+      "key": "dwelling-of-joktans-sons@Gen.10.30",
+      "name": "Dwelling of Joktan's sons",
+      "inhabitants": [
+        "2alemwodaad@Gen.10.26",
+        "xaelaep@Gen.10.26",
+        "7ea9aremaawaet@Gen.10.26",
+        "yaera7@Gen.10.26",
+        "headworaam@Gen.10.27",
+        "2wwzaal@Gen.10.27",
+        "ddiqelaah@Gen.10.27",
+        "3wobaal@Gen.10.28",
+        "2eabiymaa2eel@Gen.10.28",
+        "xebaa2@Gen.10.28",
+        "2wopiyr@Gen.10.29",
+        "7eawiylaah@Gen.10.29",
+        "ywobaab@Gen.10.29"
+      ],
+      "note": "All thirteen sons, whose dwelling Genesis 10:30 bounds as one. Almodad, Jerah, Diklah, Obal, Abimael and Jobab are placed by this alone."
+    },
+    {
+      "key": "2earaam@Jdg.10.6",
+      "name": "Syria",
+      "inhabitants": [
+        "ggaetaer@Gen.10.23"
+      ],
+      "note": "Gether, Aram's son (Genesis 10:23), is named nowhere else, and nothing outside the text has his name: Josephus says the Bactrians, Jerome the Carians, Saadia Gaon Beth Garmai, the Arab genealogists Thamud. He is set in Aram with his father and his brothers Uz, Hul and Mash, by family alone."
+    },
+    {
+      "key": "mi9erayim@Gen.12.10",
+      "name": "Egypt",
+      "inhabitants": [
+        "lwwdiy@Gen.10.13",
+        "3eanaamiym@Gen.10.13"
+      ],
+      "note": "The Ludim and the Anamim, sons of Mizraim (Genesis 10:13), have no land of their own known. The Ludim 'handle and bend the bow' in Egypt's army with Cush and Put (Jeremiah 46:9); the Anamim are named nowhere else. They are set in Egypt with their brothers the Naphtuhim and Pathrusim, by family alone; the Caphtorim show that a son of Mizraim may dwell elsewhere."
     }
   ]
 }

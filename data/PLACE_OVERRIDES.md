@@ -404,6 +404,20 @@ vowels; Jobab is reported as a Sabaean tribe yhybb (Glaser) whose seat is not
 known. Their dwelling the text bounds as "from Mesha, as thou goest unto
 Sephar" (Genesis 10:30).
 
+Ten of those eleven are set with their families, since the table says of each
+line that it is "after their families ... in their lands" (Genesis 10:5, 20,
+31) and the families that can be placed do lie together: Joktan's sons in
+southern Arabia, Gomer's in Asia Minor and Armenia. They are not given pins
+of their own, which would claim a site, but are made the people of a family
+land (`inhabitants` in `lands`): Almodad, Jerah, Diklah, Obal, Abimael and
+Jobab of the "Dwelling of Joktan's sons", an added region whose outline is
+drawn by hand round their placed brothers, as Genesis 10:30 bounds all
+thirteen; Riphath of Gomer; Gether of Syria, Aram; the Ludim and the Anamim
+of Egypt. The rule is used only within one father's sons: Noah's grandsons
+lie far apart (Madai and Tarshish; Elam and Lud), and even among brothers the
+Caphtorim dwell apart from Egypt. Sabteca is still left out, because Cush's
+sons lie on both sides of the Red Sea and the family does not say which.
+
 Magog, Meshech, Tubal, Tarshish, Ophir, Uzal, Raamah, and Nimrod's Accad,
 Calneh and Resen keep OpenBible.info's lists of candidates, unweighed.
 
