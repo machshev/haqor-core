@@ -1,6 +1,63 @@
 {
   "book": 6,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he wrote",
+        "position": 0
+      },
+      {
+        "gloss": "there",
+        "position": 1
+      },
+      {
+        "gloss": "on",
+        "position": 2
+      },
+      {
+        "gloss": "the stones",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "a copy of",
+        "position": 5
+      },
+      {
+        "gloss": "the law of",
+        "position": 6
+      },
+      {
+        "gloss": "Moses",
+        "position": 7
+      },
+      {
+        "gloss": "which",
+        "position": 8
+      },
+      {
+        "gloss": "he wrote",
+        "position": 9
+      },
+      {
+        "gloss": "in front of",
+        "position": 10
+      },
+      {
+        "gloss": "the sons of",
+        "position": 11
+      },
+      {
+        "gloss": "Israel",
+        "position": 12
+      }
+    ],
+    "translation": "[And|0] [there|1] [on|2] [the stones|3] [he wrote|0] {([object|4])} [a copy of|5] [the law of|6] [Moses|7], [which|8] [he wrote|9] [in front of|10] [the sons of|11] [Israel|12]."
+  },
   "source": "ot",
   "verse": 32,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "ktb",
           "word": 0
         },
-        "gloss": "and he wrote",
+        "gloss": "And he wrote",
         "language": "he",
         "lemma": "כָּתַב",
         "morph": "HC/Vqw3ms",
@@ -74,7 +131,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +147,7 @@
           "existing": "xnh",
           "word": 5
         },
-        "gloss": "copy of",
+        "gloss": "a copy of",
         "language": "he",
         "lemma": "מִשְׁנֶה",
         "morph": "HNcmsc",
@@ -154,7 +211,7 @@
           "existing": "ktb",
           "word": 0
         },
-        "gloss": "he had written",
+        "gloss": "he wrote",
         "language": "he",
         "lemma": "כָּתַב",
         "morph": "HVqp3ms",
@@ -170,7 +227,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "before",
+        "gloss": "in front of",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc",
@@ -186,7 +243,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",

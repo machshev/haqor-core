@@ -1,6 +1,111 @@
 {
   "book": 6,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "but",
+        "position": 0
+      },
+      {
+        "gloss": "a distance",
+        "position": 1
+      },
+      {
+        "gloss": "shall be",
+        "position": 2
+      },
+      {
+        "gloss": "between you",
+        "position": 3
+      },
+      {
+        "gloss": "and it",
+        "position": 4
+      },
+      {
+        "gloss": "about two thousand",
+        "position": 5
+      },
+      {
+        "gloss": "cubits",
+        "position": 6
+      },
+      {
+        "gloss": "in measurement",
+        "position": 7
+      },
+      {
+        "gloss": "not",
+        "position": 8
+      },
+      {
+        "gloss": "do come near",
+        "position": 9
+      },
+      {
+        "gloss": "to it",
+        "position": 10
+      },
+      {
+        "gloss": "in order",
+        "position": 11
+      },
+      {
+        "gloss": "that",
+        "position": 12
+      },
+      {
+        "gloss": "you will know",
+        "position": 13
+      },
+      {
+        "gloss": "object",
+        "position": 14
+      },
+      {
+        "gloss": "the way",
+        "position": 15
+      },
+      {
+        "gloss": "which",
+        "position": 16
+      },
+      {
+        "gloss": "you should go",
+        "position": 17
+      },
+      {
+        "gloss": "in",
+        "position": 18
+      },
+      {
+        "gloss": "since",
+        "position": 19
+      },
+      {
+        "gloss": "not",
+        "position": 20
+      },
+      {
+        "gloss": "you have passed over",
+        "position": 21
+      },
+      {
+        "gloss": "this way",
+        "position": 22
+      },
+      {
+        "gloss": "either yesterday",
+        "position": 23
+      },
+      {
+        "gloss": "or the day before",
+        "position": 24
+      }
+    ],
+    "translation": "[but|0] [a distance|1] [shall be|2] [between you|3] [and it|4], [about two thousand|5] [cubits|6] [in measurement|7]; [do|9] [not|8] [come near|9] [to it|10]—[in order|11] [that|12] [you will know|13] {([object|14])} [the way|15] [in|18] [which|16] [you should go|17], [since|19] [you have|21] [not|20] [passed over|21] [this way|22] [either yesterday|23] [or the day before|24].”"
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +115,7 @@
           "existing": "2k",
           "word": 0
         },
-        "gloss": "nevertheless",
+        "gloss": "but",
         "language": "he",
         "lemma": "אַךְ",
         "morph": "HTa",
@@ -42,7 +147,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will be",
+        "gloss": "shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -74,7 +179,7 @@
           "existing": "byn",
           "word": 0
         },
-        "gloss": "and between it",
+        "gloss": "and it",
         "language": "he",
         "lemma": "בַּיִן",
         "morph": "HC/R/Sp3ms",
@@ -122,7 +227,7 @@
           "existing": "mdd",
           "word": 0
         },
-        "gloss": "by measurement",
+        "gloss": "in measurement",
         "language": "he",
         "lemma": "מִדָּה",
         "morph": "HRd/Ncfsa",
@@ -138,7 +243,7 @@
           "existing": "2ll",
           "word": 0
         },
-        "gloss": "may not",
+        "gloss": "not",
         "language": "he",
         "lemma": "אַל",
         "morph": "HTn",
@@ -154,7 +259,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "you draw near",
+        "gloss": "do come near",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HVqj2mp",
@@ -186,7 +291,7 @@
           "existing": "3nh",
           "word": 2
         },
-        "gloss": "so that",
+        "gloss": "in order",
         "language": "he",
         "lemma": "מַעַן",
         "morph": "HR",
@@ -218,7 +323,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "you may know",
+        "gloss": "you will know",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVqi2mp",
@@ -234,7 +339,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -282,7 +387,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "you will go",
+        "gloss": "you should go",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqi2mp",
@@ -298,7 +403,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "in it",
+        "gloss": "in",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3fs",
@@ -314,7 +419,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "since",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -346,7 +451,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "you have passed",
+        "gloss": "you have passed over",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVqp2mp",
@@ -362,7 +467,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "in the way",
+        "gloss": "this way",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HRd/Ncbsa",
@@ -378,7 +483,7 @@
           "existing": "tmwl",
           "word": 0
         },
-        "gloss": "from yesterday",
+        "gloss": "either yesterday",
         "language": "he",
         "lemma": "תְּמוֹל",
         "morph": "HR/D",
@@ -394,7 +499,7 @@
           "existing": "xlx",
           "word": 3
         },
-        "gloss": "three days ago",
+        "gloss": "or the day before",
         "language": "he",
         "lemma": "שִׁלְשֹׁם",
         "morph": "HNcmsa",

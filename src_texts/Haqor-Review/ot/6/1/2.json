@@ -1,6 +1,95 @@
 {
   "book": 6,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Moses",
+        "position": 0
+      },
+      {
+        "gloss": "my servant",
+        "position": 1
+      },
+      {
+        "gloss": "is dead",
+        "position": 2
+      },
+      {
+        "gloss": "And now",
+        "position": 3
+      },
+      {
+        "gloss": "arise",
+        "position": 4
+      },
+      {
+        "gloss": "cross over",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "Jordan",
+        "position": 7
+      },
+      {
+        "gloss": "this",
+        "position": 8
+      },
+      {
+        "gloss": "you",
+        "position": 9
+      },
+      {
+        "gloss": "and all of",
+        "position": 10
+      },
+      {
+        "gloss": "people",
+        "position": 11
+      },
+      {
+        "gloss": "this",
+        "position": 12
+      },
+      {
+        "gloss": "to",
+        "position": 13
+      },
+      {
+        "gloss": "the land",
+        "position": 14
+      },
+      {
+        "gloss": "that",
+        "position": 15
+      },
+      {
+        "gloss": "I",
+        "position": 16
+      },
+      {
+        "gloss": "am giving",
+        "position": 17
+      },
+      {
+        "gloss": "to them",
+        "position": 18
+      },
+      {
+        "gloss": "to the sons of",
+        "position": 19
+      },
+      {
+        "gloss": "Israel",
+        "position": 20
+      }
+    ],
+    "translation": "“[Moses|0], [my servant|1], [is dead|2]. [And now|3], [arise|4], [cross over|5] [this|8] {([object|6])} [Jordan|7], [you|9] [and all of|10] [this|12] [people|11], [to|13] [the land|14] [that|15] [I|16] {[am|17]} [giving|17] [to them|18], [to the sons of|19] [Israel|20]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -26,7 +115,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "servant my",
+        "gloss": "my servant",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmsc/Sp1cs",
@@ -42,7 +131,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "he has died",
+        "gloss": "is dead",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HVqp3ms",
@@ -58,7 +147,7 @@
           "existing": "3nh",
           "word": 0
         },
-        "gloss": "and therefore",
+        "gloss": "And now",
         "language": "he",
         "lemma": "עַתָּה",
         "morph": "HC/D",
@@ -90,7 +179,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "pass over",
+        "gloss": "cross over",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVqv2ms",
@@ -106,7 +195,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +211,7 @@
           "existing": "yrd",
           "word": 2
         },
-        "gloss": "the Jordan",
+        "gloss": "Jordan",
         "language": "he",
         "lemma": "יַרְדֵּן",
         "morph": "HTd/Np",
@@ -170,7 +259,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "and all",
+        "gloss": "and all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/Ncmsc",
@@ -186,7 +275,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "the people",
+        "gloss": "people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HTd/Ncmsa",
@@ -218,7 +307,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "into",
+        "gloss": "to",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -250,7 +339,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -282,7 +371,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "am about to give",
+        "gloss": "am giving",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqrmsa",
@@ -314,7 +403,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "to the people of",
+        "gloss": "to the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HR/Ncmpc",

@@ -1,6 +1,95 @@
 {
   "book": 6,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "dried up",
+        "position": 1
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "your God",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "the waters of",
+        "position": 5
+      },
+      {
+        "gloss": "the Jordan",
+        "position": 6
+      },
+      {
+        "gloss": "before you",
+        "position": 7
+      },
+      {
+        "gloss": "until",
+        "position": 8
+      },
+      {
+        "gloss": "you crossed over",
+        "position": 9
+      },
+      {
+        "gloss": "just as",
+        "position": 10
+      },
+      {
+        "gloss": "did",
+        "position": 11
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 12
+      },
+      {
+        "gloss": "your God",
+        "position": 13
+      },
+      {
+        "gloss": "to the Sea of",
+        "position": 14
+      },
+      {
+        "gloss": "Reeds",
+        "position": 15
+      },
+      {
+        "gloss": "which",
+        "position": 16
+      },
+      {
+        "gloss": "he dried up",
+        "position": 17
+      },
+      {
+        "gloss": "before us",
+        "position": 18
+      },
+      {
+        "gloss": "until",
+        "position": 19
+      },
+      {
+        "gloss": "we had crossed over",
+        "position": 20
+      }
+    ],
+    "translation": "[For|0] [Yahweh|2] [your God|3] [dried up|1] {([object|4])} [the waters of|5] [the Jordan|6] [before you|7] [until|8] [you crossed over|9], [just as|10] [Yahweh|12] [your God|13] [did|11] [to the Sea of|14] [Reeds|15], [which|16] [he dried up|17] [before us|18] [until|19] [we had crossed over|20],"
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "For",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -26,7 +115,7 @@
           "existing": "ybx",
           "word": 0
         },
-        "gloss": "he dried up",
+        "gloss": "dried up",
         "language": "he",
         "lemma": "יָבֵשׁ",
         "morph": "HVhp3ms",
@@ -58,7 +147,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2mp",
@@ -74,7 +163,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +211,7 @@
           "existing": "pnh",
           "word": 2
         },
-        "gloss": "from before you",
+        "gloss": "before you",
         "language": "he",
         "lemma": "מִפְּנֵי",
         "morph": "HR/Ncbpc/Sp2mp",
@@ -154,7 +243,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "had passed over you",
+        "gloss": "you crossed over",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVqc/Sp2mp",
@@ -186,7 +275,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "he did",
+        "gloss": "did",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp3ms",
@@ -218,7 +307,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2mp",
@@ -234,7 +323,7 @@
           "existing": "ymm",
           "word": 0
         },
-        "gloss": "to the sea of",
+        "gloss": "to the Sea of",
         "language": "he",
         "lemma": "יָם",
         "morph": "HR/Ncmsc",
@@ -250,7 +339,7 @@
           "existing": "swp",
           "word": 2
         },
-        "gloss": "reeds",
+        "gloss": "Reeds",
         "language": "he",
         "lemma": "סוּף",
         "morph": "HNcmsa",
@@ -298,7 +387,7 @@
           "existing": "pnh",
           "word": 2
         },
-        "gloss": "from before us",
+        "gloss": "before us",
         "language": "he",
         "lemma": "מִפְּנֵי",
         "morph": "HR/Ncbpc/Sp1cp",
@@ -330,7 +419,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "had passed over we",
+        "gloss": "we had crossed over",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVqc/Sp1cp",

@@ -1,6 +1,55 @@
 {
   "book": 6,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And burned",
+        "position": 0
+      },
+      {
+        "gloss": "Joshua",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "Ai",
+        "position": 3
+      },
+      {
+        "gloss": "and he made it",
+        "position": 4
+      },
+      {
+        "gloss": "a mound",
+        "position": 5
+      },
+      {
+        "gloss": "forever",
+        "position": 6
+      },
+      {
+        "gloss": "a desolation",
+        "position": 7
+      },
+      {
+        "gloss": "to",
+        "position": 8
+      },
+      {
+        "gloss": "day",
+        "position": 9
+      },
+      {
+        "gloss": "this",
+        "position": 10
+      }
+    ],
+    "translation": "[And|0] [Joshua|1] [burned|0] {([object|2])} [Ai|3], [and he made it|4] [a mound|5] [forever|6], [a desolation|7] [to|8] [this|10] [day|9]."
+  },
   "source": "ot",
   "verse": 28,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "crp",
           "word": 0
         },
-        "gloss": "and he burned",
+        "gloss": "And burned",
         "language": "he",
         "lemma": "שָׂרַף",
         "morph": "HC/Vqw3ms",
@@ -42,7 +91,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -91,7 +140,7 @@
           "existing": "tll",
           "word": 1
         },
-        "gloss": "a mound of",
+        "gloss": "a mound",
         "language": "he",
         "lemma": "תֵּל",
         "morph": "HNcmsc",
@@ -107,7 +156,7 @@
           "existing": "3lm",
           "word": 0
         },
-        "gloss": "perpetuity",
+        "gloss": "forever",
         "language": "he",
         "lemma": "עוֹלָם",
         "morph": "HNcmsa",
@@ -139,7 +188,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "until",
+        "gloss": "to",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -155,7 +204,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "the day",
+        "gloss": "day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmsa",

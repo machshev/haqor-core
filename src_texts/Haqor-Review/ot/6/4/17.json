@@ -1,6 +1,43 @@
 {
   "book": 6,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And commanded",
+        "position": 0
+      },
+      {
+        "gloss": "Joshua",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the priests",
+        "position": 3
+      },
+      {
+        "gloss": "saying",
+        "position": 4
+      },
+      {
+        "gloss": "Come up",
+        "position": 5
+      },
+      {
+        "gloss": "from",
+        "position": 6
+      },
+      {
+        "gloss": "the Jordan",
+        "position": 7
+      }
+    ],
+    "translation": "[And|0] [Joshua|1] [commanded|0] {([object|2])} [the priests|3], [saying|4], “[Come up|5] [from|6] [the Jordan|7].”"
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "and he commanded",
+        "gloss": "And commanded",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HC/Vpw3ms",
@@ -42,7 +79,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +127,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "come up",
+        "gloss": "Come up",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HVqv2mp",

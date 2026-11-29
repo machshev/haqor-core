@@ -1,6 +1,47 @@
 {
   "book": 6,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Command",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the priests",
+        "position": 2
+      },
+      {
+        "gloss": "the carriers of",
+        "position": 3
+      },
+      {
+        "gloss": "the ark of",
+        "position": 4
+      },
+      {
+        "gloss": "the Testimony",
+        "position": 5
+      },
+      {
+        "gloss": "and they shall come up",
+        "position": 6
+      },
+      {
+        "gloss": "from",
+        "position": 7
+      },
+      {
+        "gloss": "the Jordan",
+        "position": 8
+      }
+    ],
+    "translation": "“[Command|0] {([object|1])} [the priests|2], [the carriers of|3] [the ark of|4] [the Testimony|5], [and they shall come up|6] [from|7] [the Jordan|8].”"
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "command",
+        "gloss": "Command",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVpv2ms",
@@ -26,7 +67,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +99,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "the bearers of",
+        "gloss": "the carriers of",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqrmpc",
@@ -90,7 +131,7 @@
           "existing": "3wd",
           "word": 2
         },
-        "gloss": "the testimony",
+        "gloss": "the Testimony",
         "language": "he",
         "lemma": "עֵדוּת",
         "morph": "HTd/Ncfsa",
@@ -106,7 +147,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "so they may come up",
+        "gloss": "and they shall come up",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HC/Vqi3mp",

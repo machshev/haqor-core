@@ -1,6 +1,99 @@
 {
   "book": 6,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Only",
+        "position": 0
+      },
+      {
+        "gloss": "be strong",
+        "position": 1
+      },
+      {
+        "gloss": "and be courageous",
+        "position": 2
+      },
+      {
+        "gloss": "very",
+        "position": 3
+      },
+      {
+        "gloss": "to be careful",
+        "position": 4
+      },
+      {
+        "gloss": "to do",
+        "position": 5
+      },
+      {
+        "gloss": "according to all of",
+        "position": 6
+      },
+      {
+        "gloss": "the law",
+        "position": 7
+      },
+      {
+        "gloss": "that",
+        "position": 8
+      },
+      {
+        "gloss": "commanded you",
+        "position": 9
+      },
+      {
+        "gloss": "Moses",
+        "position": 10
+      },
+      {
+        "gloss": "my servant",
+        "position": 11
+      },
+      {
+        "gloss": "not",
+        "position": 12
+      },
+      {
+        "gloss": "Do turn aside",
+        "position": 13
+      },
+      {
+        "gloss": "from it",
+        "position": 14
+      },
+      {
+        "gloss": "to the right",
+        "position": 15
+      },
+      {
+        "gloss": "or to the left",
+        "position": 16
+      },
+      {
+        "gloss": "so that",
+        "position": 17
+      },
+      {
+        "gloss": "you may succeed",
+        "position": 18
+      },
+      {
+        "gloss": "in every place",
+        "position": 19
+      },
+      {
+        "gloss": "where",
+        "position": 20
+      },
+      {
+        "gloss": "you go",
+        "position": 21
+      }
+    ],
+    "translation": "[Only|0] [be strong|1] [and be|2] [very|3] [courageous|2], [to be careful|4] [to do|5] [according to all of|6] [the law|7] [that|8] [Moses|10], [my servant|11], [commanded you|9]. [Do|13] [not|12] [turn aside|13] [from it|14] {[to|15]} [the right|15] [or|16] {[to|16]} [the left|16], [so that|17] [you may succeed|18] [in every|19] {[place|19]} [where|20] [you go|21]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "rqq",
           "word": 0
         },
-        "gloss": "only",
+        "gloss": "Only",
         "language": "he",
         "lemma": "רַק",
         "morph": "HTa",
@@ -42,7 +135,7 @@
           "existing": "2m9",
           "word": 0
         },
-        "gloss": "and be bold",
+        "gloss": "and be courageous",
         "language": "he",
         "lemma": "אָמֵץ",
         "morph": "HC/Vqv2ms",
@@ -58,7 +151,7 @@
           "existing": "m2d",
           "word": 0
         },
-        "gloss": "exceedingly",
+        "gloss": "very",
         "language": "he",
         "lemma": "מְאֹד",
         "morph": "HD",
@@ -74,7 +167,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "to take care",
+        "gloss": "to be careful",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HR/Vqc",
@@ -106,7 +199,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "according to all",
+        "gloss": "according to all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -138,7 +231,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -154,7 +247,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "he commanded you",
+        "gloss": "commanded you",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVpp3ms/Sp2ms",
@@ -186,7 +279,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "servant my",
+        "gloss": "my servant",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmsc/Sp1cs",
@@ -202,7 +295,7 @@
           "existing": "2ll",
           "word": 0
         },
-        "gloss": "may not",
+        "gloss": "not",
         "language": "he",
         "lemma": "אַל",
         "morph": "HTn",
@@ -218,7 +311,7 @@
           "existing": "swr",
           "word": 0
         },
-        "gloss": "you turn aside",
+        "gloss": "Do turn aside",
         "language": "he",
         "lemma": "סוּר",
         "morph": "HVqj2ms",
@@ -250,7 +343,7 @@
           "existing": "ymn",
           "word": 0
         },
-        "gloss": "right",
+        "gloss": "to the right",
         "language": "he",
         "lemma": "יָמִין",
         "morph": "HNcfsa",
@@ -266,7 +359,7 @@
           "existing": "cm2l",
           "word": 0
         },
-        "gloss": "and left",
+        "gloss": "or to the left",
         "language": "he",
         "lemma": "שְׂמֹאל",
         "morph": "HC/Ncmsa",
@@ -298,7 +391,7 @@
           "existing": "ckl",
           "word": 0
         },
-        "gloss": "you may prosper",
+        "gloss": "you may succeed",
         "language": "he",
         "lemma": "שָׂכַל",
         "morph": "HVhi2ms",
@@ -314,7 +407,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "in every",
+        "gloss": "in every place",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsa",
@@ -346,7 +439,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "you will go",
+        "gloss": "you go",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqi2ms",

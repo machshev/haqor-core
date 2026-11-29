@@ -1,6 +1,99 @@
 {
   "book": 6,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "So stood",
+        "position": 0
+      },
+      {
+        "gloss": "the priests",
+        "position": 1
+      },
+      {
+        "gloss": "the carriers of",
+        "position": 2
+      },
+      {
+        "gloss": "the ark of",
+        "position": 3
+      },
+      {
+        "gloss": "the Covenant of",
+        "position": 4
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 5
+      },
+      {
+        "gloss": "on dry ground",
+        "position": 6
+      },
+      {
+        "gloss": "in the midst of",
+        "position": 7
+      },
+      {
+        "gloss": "the Jordan",
+        "position": 8
+      },
+      {
+        "gloss": "firmly",
+        "position": 9
+      },
+      {
+        "gloss": "And all of",
+        "position": 10
+      },
+      {
+        "gloss": "Israel",
+        "position": 11
+      },
+      {
+        "gloss": "was crossing over",
+        "position": 12
+      },
+      {
+        "gloss": "on dry ground",
+        "position": 13
+      },
+      {
+        "gloss": "until",
+        "position": 14
+      },
+      {
+        "gloss": "when",
+        "position": 15
+      },
+      {
+        "gloss": "had finished",
+        "position": 16
+      },
+      {
+        "gloss": "all of the",
+        "position": 17
+      },
+      {
+        "gloss": "nation",
+        "position": 18
+      },
+      {
+        "gloss": "crossing over",
+        "position": 19
+      },
+      {
+        "gloss": "object",
+        "position": 20
+      },
+      {
+        "gloss": "the Jordan",
+        "position": 21
+      }
+    ],
+    "translation": "[So|0] [the priests|1], [the carriers of|2] [the ark of|3] [the Covenant of|4] [Yahweh|5], [stood|0] [firmly|9] [on dry ground|6] [in the midst of|7] [the Jordan|8]. [And all of|10] [Israel|11] {[was|12]} [crossing over|12] [on dry ground|13] [until|14] [when|15] [all of the|17] [nation|18] [had finished|16] [crossing over|19] {([object|20])} [the Jordan|21]."
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "3md",
           "word": 0
         },
-        "gloss": "and they stood",
+        "gloss": "So stood",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HC/Vqw3mp",
@@ -42,7 +135,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "the bearers of",
+        "gloss": "the carriers of",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqrmpc",
@@ -58,7 +151,7 @@
           "existing": "2rn",
           "word": 0
         },
-        "gloss": "the ark",
+        "gloss": "the ark of",
         "language": "he",
         "lemma": "אֲרוֹן",
         "morph": "HTd/Ncbsa",
@@ -74,7 +167,7 @@
           "existing": "brh",
           "word": 0
         },
-        "gloss": "the covenant of",
+        "gloss": "the Covenant of",
         "language": "he",
         "lemma": "בְּרִית",
         "morph": "HNcfsc",
@@ -106,7 +199,7 @@
           "existing": "7rb",
           "word": 5
         },
-        "gloss": "on the dry ground",
+        "gloss": "on dry ground",
         "language": "he",
         "lemma": "חָרָבָה",
         "morph": "HRd/Ncfsa",
@@ -122,7 +215,7 @@
           "existing": "twk",
           "word": 0
         },
-        "gloss": "in the middle of",
+        "gloss": "in the midst of",
         "language": "he",
         "lemma": "תָּוֶךְ",
         "morph": "HR/Ncmsc",
@@ -170,7 +263,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "and all",
+        "gloss": "And all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/Ncmsc",
@@ -202,7 +295,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "were passing over",
+        "gloss": "was crossing over",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVqrmpa",
@@ -218,7 +311,7 @@
           "existing": "7rb",
           "word": 5
         },
-        "gloss": "on the dry ground",
+        "gloss": "on dry ground",
         "language": "he",
         "lemma": "חָרָבָה",
         "morph": "HRd/Ncfsa",
@@ -250,7 +343,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "when",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -266,7 +359,7 @@
           "existing": "tmm",
           "word": 1
         },
-        "gloss": "they had finished",
+        "gloss": "had finished",
         "language": "he",
         "lemma": "תָּמַם",
         "morph": "HVqp3cp",
@@ -282,7 +375,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of the",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -298,7 +391,7 @@
           "existing": "gwh",
           "word": 0
         },
-        "gloss": "the nation",
+        "gloss": "nation",
         "language": "he",
         "lemma": "גּוֹי",
         "morph": "HTd/Ncmsa",
@@ -314,7 +407,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "to pass over",
+        "gloss": "crossing over",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HR/Vqc",
@@ -330,7 +423,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",

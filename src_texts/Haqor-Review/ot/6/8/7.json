@@ -1,6 +1,51 @@
 {
   "book": 6,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you",
+        "position": 0
+      },
+      {
+        "gloss": "shall rise",
+        "position": 1
+      },
+      {
+        "gloss": "from the ambush",
+        "position": 2
+      },
+      {
+        "gloss": "and possess",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "the city",
+        "position": 5
+      },
+      {
+        "gloss": "And will give it",
+        "position": 6
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 7
+      },
+      {
+        "gloss": "your God",
+        "position": 8
+      },
+      {
+        "gloss": "into your hand",
+        "position": 9
+      }
+    ],
+    "translation": "[And you|0] [shall rise|1] [from the ambush|2] [and possess|3] {([object|4])} [the city|5]. [And|6] [Yahweh|7] [your God|8] [will give it|6] [into your hand|9]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "2nt",
           "word": 1
         },
-        "gloss": "and you",
+        "gloss": "And you",
         "language": "he",
         "lemma": "אַתֶּם",
         "morph": "HC/Pp2mp",
@@ -26,7 +71,7 @@
           "existing": "qwm",
           "word": 0
         },
-        "gloss": "you will arise",
+        "gloss": "shall rise",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HVqi2mp",
@@ -58,7 +103,7 @@
           "existing": "yrx",
           "word": 0
         },
-        "gloss": "and you will take possession of",
+        "gloss": "and possess",
         "language": "he",
         "lemma": "יָרַשׁ",
         "morph": "HC/Vhq2mp",
@@ -74,7 +119,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +151,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and he will give it",
+        "gloss": "And will give it",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqq3ms/Sp3fs",
@@ -138,7 +183,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2mp",
@@ -154,7 +199,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "in hand your",
+        "gloss": "into your hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc/Sp2mp",

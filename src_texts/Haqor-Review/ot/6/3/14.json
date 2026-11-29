@@ -1,6 +1,63 @@
 {
   "book": 6,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it happened",
+        "position": 0
+      },
+      {
+        "gloss": "when set out",
+        "position": 1
+      },
+      {
+        "gloss": "the people",
+        "position": 2
+      },
+      {
+        "gloss": "from their tents",
+        "position": 3
+      },
+      {
+        "gloss": "to cross over",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "the Jordan",
+        "position": 6
+      },
+      {
+        "gloss": "that the priests",
+        "position": 7
+      },
+      {
+        "gloss": "the carriers of",
+        "position": 8
+      },
+      {
+        "gloss": "the ark of",
+        "position": 9
+      },
+      {
+        "gloss": "the Covenant",
+        "position": 10
+      },
+      {
+        "gloss": "went ahead of",
+        "position": 11
+      },
+      {
+        "gloss": "the people",
+        "position": 12
+      }
+    ],
+    "translation": "[And it happened|0], [when|1] [the people|2] [set out|1] [from their tents|3] [to cross over|4] {([object|5])} [the Jordan|6], [that the priests|7], [the carriers of|8] [the ark of|9] [the Covenant|10], [went ahead of|11] [the people|12]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it was",
+        "gloss": "And it happened",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -58,7 +115,7 @@
           "existing": "2hl",
           "word": 0
         },
-        "gloss": "from tents their",
+        "gloss": "from their tents",
         "language": "he",
         "lemma": "אֹהֶל",
         "morph": "HR/Ncmpc/Sp3mp",
@@ -74,7 +131,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "to pass over",
+        "gloss": "to cross over",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HR/Vqc",
@@ -90,7 +147,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +179,7 @@
           "existing": "khn",
           "word": 0
         },
-        "gloss": "and the priests",
+        "gloss": "that the priests",
         "language": "he",
         "lemma": "כֹּהֵן",
         "morph": "HC/Td/Ncmpa",
@@ -138,7 +195,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "the bearers of",
+        "gloss": "the carriers of",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqrmpc",
@@ -154,7 +211,7 @@
           "existing": "2rn",
           "word": 0
         },
-        "gloss": "the ark",
+        "gloss": "the ark of",
         "language": "he",
         "lemma": "אֲרוֹן",
         "morph": "HTd/Ncbsa",
@@ -170,7 +227,7 @@
           "existing": "brh",
           "word": 0
         },
-        "gloss": "the covenant",
+        "gloss": "the Covenant",
         "language": "he",
         "lemma": "בְּרִית",
         "morph": "HTd/Ncfsa",
@@ -186,7 +243,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "before",
+        "gloss": "went ahead of",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc",

@@ -1,6 +1,87 @@
 {
   "book": 6,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And struck down",
+        "position": 0
+      },
+      {
+        "gloss": "from them",
+        "position": 1
+      },
+      {
+        "gloss": "the men of",
+        "position": 2
+      },
+      {
+        "gloss": "Ai",
+        "position": 3
+      },
+      {
+        "gloss": "about thirty",
+        "position": 4
+      },
+      {
+        "gloss": "six",
+        "position": 5
+      },
+      {
+        "gloss": "men",
+        "position": 6
+      },
+      {
+        "gloss": "And they pursued them",
+        "position": 7
+      },
+      {
+        "gloss": "from",
+        "position": 8
+      },
+      {
+        "gloss": "the gate",
+        "position": 9
+      },
+      {
+        "gloss": "unto",
+        "position": 10
+      },
+      {
+        "gloss": "Shebarim",
+        "position": 11
+      },
+      {
+        "gloss": "and they struck them",
+        "position": 12
+      },
+      {
+        "gloss": "on the slope",
+        "position": 13
+      },
+      {
+        "gloss": "And melted",
+        "position": 14
+      },
+      {
+        "gloss": "the heart of",
+        "position": 15
+      },
+      {
+        "gloss": "the people",
+        "position": 16
+      },
+      {
+        "gloss": "and became",
+        "position": 17
+      },
+      {
+        "gloss": "water",
+        "position": 18
+      }
+    ],
+    "translation": "[And|0] [the men of|2] [Ai|3] [struck down|0] [from them|1] [about thirty|4]-[six|5] [men|6]. [And they pursued them|7] [from|8] [the gate|9] [unto|10] [Shebarim|11], [and they struck them|12] [on the slope|13]. [And|14] [the heart of|15] [the people|16] [melted|14] [and became|17] [water|18]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "and they struck down",
+        "gloss": "And struck down",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HC/Vhw3mp",
@@ -26,7 +107,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "of them",
+        "gloss": "from them",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR/Sp3mp",
@@ -91,7 +172,7 @@
           "existing": "xx",
           "word": 0
         },
-        "gloss": "and six",
+        "gloss": "six",
         "language": "he",
         "lemma": "שֵׁשׁ",
         "morph": "HC/Acmsa",
@@ -107,7 +188,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "man",
+        "gloss": "men",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -123,7 +204,7 @@
           "existing": "rdp",
           "word": 0
         },
-        "gloss": "and they pursued them",
+        "gloss": "And they pursued them",
         "language": "he",
         "lemma": "רָדַף",
         "morph": "HC/Vqw3mp/Sp3mp",
@@ -139,7 +220,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "before",
+        "gloss": "from",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc",
@@ -171,7 +252,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "unto",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -184,17 +265,14 @@
     {
       "analysis": {
         "entry": {
-          "draft": {
-            "article_id": "xebaariym"
-          },
-          "word": 0
+          "existing": "xbr",
+          "word": 1
         },
         "gloss": "Shebarim",
         "language": "he",
-        "lemma": "שְׁבָרִים",
+        "lemma": "שֶׁבֶר",
         "morph": "HTd/Np",
-        "root": "שברימ",
-        "root_status": "filing key; derivation unestablished",
+        "root": "שבר",
         "segments": "הַ/שְּׁבָרִים"
       },
       "position": 11,
@@ -206,7 +284,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "and they struck down them",
+        "gloss": "and they struck them",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HC/Vhw3mp/Sp3mp",
@@ -222,7 +300,7 @@
           "existing": "yrd",
           "word": 1
         },
-        "gloss": "at the descent",
+        "gloss": "on the slope",
         "language": "he",
         "lemma": "מוֹרָד",
         "morph": "HRd/Ncmsa",
@@ -238,7 +316,7 @@
           "existing": "mss",
           "word": 0
         },
-        "gloss": "and it melted",
+        "gloss": "And melted",
         "language": "he",
         "lemma": "מָסַס",
         "morph": "HC/VNw3ms",
@@ -286,7 +364,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it became",
+        "gloss": "and became",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",

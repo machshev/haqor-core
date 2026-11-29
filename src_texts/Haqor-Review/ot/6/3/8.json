@@ -1,6 +1,71 @@
 {
   "book": 6,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you",
+        "position": 0
+      },
+      {
+        "gloss": "you shall command",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the priests",
+        "position": 3
+      },
+      {
+        "gloss": "the carriers of",
+        "position": 4
+      },
+      {
+        "gloss": "the ark of",
+        "position": 5
+      },
+      {
+        "gloss": "the Covenant",
+        "position": 6
+      },
+      {
+        "gloss": "saying",
+        "position": 7
+      },
+      {
+        "gloss": "As you come",
+        "position": 8
+      },
+      {
+        "gloss": "unto",
+        "position": 9
+      },
+      {
+        "gloss": "the edge of",
+        "position": 10
+      },
+      {
+        "gloss": "the waters of",
+        "position": 11
+      },
+      {
+        "gloss": "the Jordan",
+        "position": 12
+      },
+      {
+        "gloss": "in the Jordan",
+        "position": 13
+      },
+      {
+        "gloss": "you shall stand",
+        "position": 14
+      }
+    ],
+    "translation": "[And you|0], [you shall command|1] {([object|2])} [the priests|3], [the carriers of|4] [the ark of|5] [the Covenant|6], [saying|7], ‘[As you come|8] [unto|9] [the edge of|10] [the waters of|11] [the Jordan|12], [in the Jordan|13] [you shall stand|14].’”"
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "2nt",
           "word": 0
         },
-        "gloss": "and you",
+        "gloss": "And you",
         "language": "he",
         "lemma": "אַתָּה",
         "morph": "HC/Pp2ms",
@@ -26,7 +91,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "you will command",
+        "gloss": "you shall command",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVpi2ms",
@@ -42,7 +107,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +139,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "the bearers of",
+        "gloss": "the carriers of",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqrmpc",
@@ -106,7 +171,7 @@
           "existing": "brh",
           "word": 0
         },
-        "gloss": "the covenant",
+        "gloss": "the Covenant",
         "language": "he",
         "lemma": "בְּרִית",
         "morph": "HTd/Ncfsa",
@@ -138,7 +203,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "when come you",
+        "gloss": "As you come",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HR/Vqc/Sp2mp",
@@ -154,7 +219,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "unto",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -234,7 +299,7 @@
           "existing": "3md",
           "word": 0
         },
-        "gloss": "you will stand still",
+        "gloss": "you shall stand",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HVqi2mp",

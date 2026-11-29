@@ -1,6 +1,35 @@
 {
   "book": 6,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then commanded",
+        "position": 0
+      },
+      {
+        "gloss": "Joshua",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the officers of",
+        "position": 3
+      },
+      {
+        "gloss": "the people",
+        "position": 4
+      },
+      {
+        "gloss": "saying",
+        "position": 5
+      }
+    ],
+    "translation": "[Then|0] [Joshua|1] [commanded|0] {([object|2])} [the officers of|3] [the people|4], [saying|5],"
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "and he commanded",
+        "gloss": "Then commanded",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HC/Vpw3ms",
@@ -42,7 +71,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",

@@ -1,6 +1,103 @@
 {
   "book": 6,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And said",
+        "position": 0
+      },
+      {
+        "gloss": "Joshua",
+        "position": 1
+      },
+      {
+        "gloss": "Alas",
+        "position": 2
+      },
+      {
+        "gloss": "my Lord",
+        "position": 3
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 4
+      },
+      {
+        "gloss": "Why",
+        "position": 5
+      },
+      {
+        "gloss": "did you bring across",
+        "position": 6
+      },
+      {
+        "gloss": "ever",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "people",
+        "position": 9
+      },
+      {
+        "gloss": "this",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "the Jordan",
+        "position": 12
+      },
+      {
+        "gloss": "to give",
+        "position": 13
+      },
+      {
+        "gloss": "us",
+        "position": 14
+      },
+      {
+        "gloss": "into the hand of",
+        "position": 15
+      },
+      {
+        "gloss": "the Amorite",
+        "position": 16
+      },
+      {
+        "gloss": "to make us perish",
+        "position": 17
+      },
+      {
+        "gloss": "And if only",
+        "position": 18
+      },
+      {
+        "gloss": "we had been content",
+        "position": 19
+      },
+      {
+        "gloss": "and had stayed",
+        "position": 20
+      },
+      {
+        "gloss": "on the other side of",
+        "position": 21
+      },
+      {
+        "gloss": "the Jordan",
+        "position": 22
+      }
+    ],
+    "translation": "[And|0] [Joshua|1] [said|0], “[Alas|2], [my Lord|3] [Yahweh|4]! [Why|5] [ever|7] [did you bring|6] [this|10] {([object|8])} [people|9] [across|6] {([object|11])} [the Jordan|12] [to give|13] [us|14] [into the hand of|15] [the Amorite|16], [to make us perish|17]? [And if only|18] [we had been content|19] [and had stayed|20] [on the other side of|21] [the Jordan|22]!"
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -44,7 +141,7 @@
           },
           "word": 0
         },
-        "gloss": "alas!",
+        "gloss": "Alas",
         "language": "he",
         "lemma": "אֲהָהּ",
         "morph": "HTj",
@@ -61,7 +158,7 @@
           "existing": "2dn",
           "word": 0
         },
-        "gloss": "O Lord",
+        "gloss": "my Lord",
         "language": "he",
         "lemma": "אָדוֹן",
         "morph": "HNcmpc/Sp1cs",
@@ -93,7 +190,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "why?",
+        "gloss": "Why",
         "language": "he",
         "lemma": "מָה",
         "morph": "HR/Ti",
@@ -109,7 +206,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "have you brought over",
+        "gloss": "did you bring across",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVhp2ms",
@@ -125,7 +222,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "at all",
+        "gloss": "ever",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVha",
@@ -141,7 +238,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -157,7 +254,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "the people",
+        "gloss": "people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HTd/Ncmsa",
@@ -189,7 +286,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -237,7 +334,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← us",
+        "gloss": "us",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp1cp",
@@ -253,7 +350,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "in the hand of",
+        "gloss": "into the hand of",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc",
@@ -269,7 +366,7 @@
           "existing": "2eaemoriy",
           "word": 0
         },
-        "gloss": "the Amorites",
+        "gloss": "the Amorite",
         "language": "he",
         "lemma": "אֱמֹרִי",
         "morph": "HTd/Ngmsa",
@@ -286,7 +383,7 @@
           "existing": "2bd",
           "word": 0
         },
-        "gloss": "to destroy us",
+        "gloss": "to make us perish",
         "language": "he",
         "lemma": "אָבַד",
         "morph": "HR/Vhc/Sp1cp",
@@ -302,7 +399,7 @@
           "existing": "l2",
           "word": 1
         },
-        "gloss": "and if",
+        "gloss": "And if only",
         "language": "he",
         "lemma": "לוּ",
         "morph": "HC/C",
@@ -318,7 +415,7 @@
           "existing": "y2l",
           "word": 0
         },
-        "gloss": "we had been willing",
+        "gloss": "we had been content",
         "language": "he",
         "lemma": "יָאַל",
         "morph": "HVhp1cp",
@@ -334,7 +431,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "and we had remained",
+        "gloss": "and had stayed",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HC/Vqw1cp",

@@ -1,6 +1,111 @@
 {
   "book": 6,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Arise",
+        "position": 0
+      },
+      {
+        "gloss": "Consecrate",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the people",
+        "position": 3
+      },
+      {
+        "gloss": "and say",
+        "position": 4
+      },
+      {
+        "gloss": "Consecrate yourselves",
+        "position": 5
+      },
+      {
+        "gloss": "for tomorrow",
+        "position": 6
+      },
+      {
+        "gloss": "because",
+        "position": 7
+      },
+      {
+        "gloss": "thus",
+        "position": 8
+      },
+      {
+        "gloss": "says",
+        "position": 9
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 10
+      },
+      {
+        "gloss": "the God of",
+        "position": 11
+      },
+      {
+        "gloss": "Israel",
+        "position": 12
+      },
+      {
+        "gloss": "A devoted thing",
+        "position": 13
+      },
+      {
+        "gloss": "is in your midst",
+        "position": 14
+      },
+      {
+        "gloss": "Israel",
+        "position": 15
+      },
+      {
+        "gloss": "not",
+        "position": 16
+      },
+      {
+        "gloss": "You will be able",
+        "position": 17
+      },
+      {
+        "gloss": "to stand",
+        "position": 18
+      },
+      {
+        "gloss": "against",
+        "position": 19
+      },
+      {
+        "gloss": "your enemies",
+        "position": 20
+      },
+      {
+        "gloss": "until",
+        "position": 21
+      },
+      {
+        "gloss": "you remove",
+        "position": 22
+      },
+      {
+        "gloss": "the devoted thing",
+        "position": 23
+      },
+      {
+        "gloss": "from your midst",
+        "position": 24
+      }
+    ],
+    "translation": "[Arise|0]! [Consecrate|1] {([object|2])} [the people|3] [and say|4], ‘[Consecrate yourselves|5] [for tomorrow|6], [because|7] [thus|8] [says|9] [Yahweh|10], [the God of|11] [Israel|12], “[A devoted thing|13] [is in your midst|14], [Israel|15]. [You will|17] [not|16] [be able|17] [to stand|18] [against|19] [your enemies|20] [until|21] [you remove|22] [the devoted thing|23] [from your midst|24].”"
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +115,7 @@
           "existing": "qwm",
           "word": 0
         },
-        "gloss": "arise",
+        "gloss": "Arise",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HVqv2ms",
@@ -26,7 +131,7 @@
           "existing": "qdx",
           "word": 1
         },
-        "gloss": "consecrate",
+        "gloss": "Consecrate",
         "language": "he",
         "lemma": "קָדַשׁ",
         "morph": "HVpv2ms",
@@ -42,7 +147,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +179,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and you will say",
+        "gloss": "and say",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqq2ms",
@@ -90,7 +195,7 @@
           "existing": "qdx",
           "word": 1
         },
-        "gloss": "consecrate yourselves",
+        "gloss": "Consecrate yourselves",
         "language": "he",
         "lemma": "קָדַשׁ",
         "morph": "HVtv2mp",
@@ -122,7 +227,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "because",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -154,7 +259,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "he says",
+        "gloss": "says",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -218,7 +323,7 @@
           "existing": "7rm",
           "word": 2
         },
-        "gloss": "devoted things",
+        "gloss": "A devoted thing",
         "language": "he",
         "lemma": "חֵרֶם",
         "morph": "HNcmsa",
@@ -234,7 +339,7 @@
           "existing": "qrb",
           "word": 1
         },
-        "gloss": "are in midst your",
+        "gloss": "is in your midst",
         "language": "he",
         "lemma": "קֶרֶב",
         "morph": "HR/Ncmsc/Sp2ms",
@@ -250,7 +355,7 @@
           "existing": "yiceraa2eel",
           "word": 0
         },
-        "gloss": "O Israel",
+        "gloss": "Israel",
         "language": "he",
         "lemma": "יִשְׂרָאֵל",
         "morph": "HNp",
@@ -282,7 +387,7 @@
           "existing": "ykl",
           "word": 0
         },
-        "gloss": "you will be able",
+        "gloss": "You will be able",
         "language": "he",
         "lemma": "יָכֹל",
         "morph": "HVqi2ms",
@@ -314,7 +419,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "before",
+        "gloss": "against",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc",
@@ -330,7 +435,7 @@
           "existing": "2yb",
           "word": 0
         },
-        "gloss": "enemies your",
+        "gloss": "your enemies",
         "language": "he",
         "lemma": "אָיַב",
         "morph": "HVqrmpc/Sp2ms",
@@ -362,7 +467,7 @@
           "existing": "swr",
           "word": 0
         },
-        "gloss": "remove you",
+        "gloss": "you remove",
         "language": "he",
         "lemma": "סוּר",
         "morph": "HVhc/Sp2mp",
@@ -378,7 +483,7 @@
           "existing": "7rm",
           "word": 2
         },
-        "gloss": "the devoted things",
+        "gloss": "the devoted thing",
         "language": "he",
         "lemma": "חֵרֶם",
         "morph": "HTd/Ncmsa",
@@ -394,7 +499,7 @@
           "existing": "qrb",
           "word": 1
         },
-        "gloss": "from midst your",
+        "gloss": "from your midst",
         "language": "he",
         "lemma": "קֶרֶב",
         "morph": "HR/Ncmsc/Sp2mp",

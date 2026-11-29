@@ -1,6 +1,91 @@
 {
   "book": 6,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "has sinned",
+        "position": 0
+      },
+      {
+        "gloss": "Israel",
+        "position": 1
+      },
+      {
+        "gloss": "and indeed",
+        "position": 2
+      },
+      {
+        "gloss": "transgressed",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "my covenant",
+        "position": 5
+      },
+      {
+        "gloss": "which",
+        "position": 6
+      },
+      {
+        "gloss": "I commanded",
+        "position": 7
+      },
+      {
+        "gloss": "them",
+        "position": 8
+      },
+      {
+        "gloss": "and indeed",
+        "position": 9
+      },
+      {
+        "gloss": "has taken",
+        "position": 10
+      },
+      {
+        "gloss": "from",
+        "position": 11
+      },
+      {
+        "gloss": "the devoted thing",
+        "position": 12
+      },
+      {
+        "gloss": "and indeed",
+        "position": 13
+      },
+      {
+        "gloss": "has stolen",
+        "position": 14
+      },
+      {
+        "gloss": "and also",
+        "position": 15
+      },
+      {
+        "gloss": "deceived",
+        "position": 16
+      },
+      {
+        "gloss": "and also",
+        "position": 17
+      },
+      {
+        "gloss": "placed it",
+        "position": 18
+      },
+      {
+        "gloss": "among their things",
+        "position": 19
+      }
+    ],
+    "translation": "[Israel|1] [has sinned|0] [and indeed|2] [transgressed|3] {([object|4])} [my covenant|5], [which|6] [I commanded|7] [them|8], [and|9] [has|10] [indeed|9] [taken|10] [from|11] [the devoted thing|12] [and|13] [has|14] [indeed|13] [stolen|14] [and also|15] [deceived|16] [and also|17] [placed|18] {[it|18]} [among their things|19]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "762",
           "word": 1
         },
-        "gloss": "it has sinned",
+        "gloss": "has sinned",
         "language": "he",
         "lemma": "חָטָא",
         "morph": "HVqp3ms",
@@ -42,7 +127,7 @@
           "existing": "gmm",
           "word": 0
         },
-        "gloss": "and also",
+        "gloss": "and indeed",
         "language": "he",
         "lemma": "גַּם",
         "morph": "HC/Ta",
@@ -58,7 +143,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "they have transgressed",
+        "gloss": "transgressed",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVqp3cp",
@@ -74,7 +159,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +175,7 @@
           "existing": "brh",
           "word": 0
         },
-        "gloss": "covenant my",
+        "gloss": "my covenant",
         "language": "he",
         "lemma": "בְּרִית",
         "morph": "HNcfsc/Sp1cs",
@@ -138,7 +223,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← them",
+        "gloss": "them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",
@@ -154,7 +239,7 @@
           "existing": "gmm",
           "word": 0
         },
-        "gloss": "and also",
+        "gloss": "and indeed",
         "language": "he",
         "lemma": "גַּם",
         "morph": "HC/Ta",
@@ -170,7 +255,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "they have taken",
+        "gloss": "has taken",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVqp3cp",
@@ -186,7 +271,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "some of",
+        "gloss": "from",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR",
@@ -202,7 +287,7 @@
           "existing": "7rm",
           "word": 2
         },
-        "gloss": "the devoted things",
+        "gloss": "the devoted thing",
         "language": "he",
         "lemma": "חֵרֶם",
         "morph": "HTd/Ncmsa",
@@ -218,7 +303,7 @@
           "existing": "gmm",
           "word": 0
         },
-        "gloss": "and also",
+        "gloss": "and indeed",
         "language": "he",
         "lemma": "גַּם",
         "morph": "HC/Ta",
@@ -234,7 +319,7 @@
           "existing": "gnb",
           "word": 0
         },
-        "gloss": "they have stolen",
+        "gloss": "has stolen",
         "language": "he",
         "lemma": "גָּנַב",
         "morph": "HVqp3cp",
@@ -266,7 +351,7 @@
           "existing": "k7x",
           "word": 0
         },
-        "gloss": "they have deceived",
+        "gloss": "deceived",
         "language": "he",
         "lemma": "כָּחַשׁ",
         "morph": "HVpp3cp",
@@ -298,7 +383,7 @@
           "existing": "cwm",
           "word": 0
         },
-        "gloss": "they have put them",
+        "gloss": "placed it",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HVqp3cp",
@@ -314,7 +399,7 @@
           "existing": "klh",
           "word": 0
         },
-        "gloss": "among things their",
+        "gloss": "among their things",
         "language": "he",
         "lemma": "כְּלִי",
         "morph": "HR/Ncmpc/Sp3mp",

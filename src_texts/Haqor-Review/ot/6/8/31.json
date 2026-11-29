@@ -1,6 +1,115 @@
 {
   "book": 6,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "just as",
+        "position": 0
+      },
+      {
+        "gloss": "had commanded",
+        "position": 1
+      },
+      {
+        "gloss": "Moses",
+        "position": 2
+      },
+      {
+        "gloss": "the servant of",
+        "position": 3
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "the sons of",
+        "position": 6
+      },
+      {
+        "gloss": "Israel",
+        "position": 7
+      },
+      {
+        "gloss": "as written",
+        "position": 8
+      },
+      {
+        "gloss": "in the Book of",
+        "position": 9
+      },
+      {
+        "gloss": "the Law of",
+        "position": 10
+      },
+      {
+        "gloss": "Moses",
+        "position": 11
+      },
+      {
+        "gloss": "An altar of",
+        "position": 12
+      },
+      {
+        "gloss": "stones",
+        "position": 13
+      },
+      {
+        "gloss": "whole",
+        "position": 14
+      },
+      {
+        "gloss": "which",
+        "position": 15
+      },
+      {
+        "gloss": "not",
+        "position": 16
+      },
+      {
+        "gloss": "one has wielded",
+        "position": 17
+      },
+      {
+        "gloss": "over",
+        "position": 18
+      },
+      {
+        "gloss": "an iron tool",
+        "position": 19
+      },
+      {
+        "gloss": "And they offered",
+        "position": 20
+      },
+      {
+        "gloss": "on it",
+        "position": 21
+      },
+      {
+        "gloss": "burnt offerings",
+        "position": 22
+      },
+      {
+        "gloss": "to Yahweh",
+        "position": 23
+      },
+      {
+        "gloss": "and they sacrificed",
+        "position": 24
+      },
+      {
+        "gloss": "peace offerings",
+        "position": 25
+      }
+    ],
+    "translation": "[just as|0] [Moses|2], [the servant of|3] [Yahweh|4], [had commanded|1] {([object|5])} [the sons of|6] [Israel|7], [as written|8] [in the Book of|9] [the Law of|10] [Moses|11], “[An altar of|12] [whole|14] [stones|13], [over|18] [which|15] [one has|17] [not|16] [wielded|17] [an iron tool|19].” [And they offered|20] [on it|21] [burnt offerings|22] [to Yahweh|23], [and they sacrificed|24] [peace offerings|25]."
+  },
   "source": "ot",
   "verse": 31,
   "words": [
@@ -26,7 +135,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "he had commanded",
+        "gloss": "had commanded",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVpp3ms",
@@ -90,7 +199,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +215,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -138,7 +247,7 @@
           "existing": "ktb",
           "word": 0
         },
-        "gloss": "according to what is written",
+        "gloss": "as written",
         "language": "he",
         "lemma": "כָּתַב",
         "morph": "HRd/Vqsmsa",
@@ -154,7 +263,7 @@
           "existing": "spr",
           "word": 0
         },
-        "gloss": "in the book of",
+        "gloss": "in the Book of",
         "language": "he",
         "lemma": "סֵפֶר",
         "morph": "HR/Ncmsc",
@@ -170,7 +279,7 @@
           "existing": "yrh",
           "word": 1
         },
-        "gloss": "the law of",
+        "gloss": "the Law of",
         "language": "he",
         "lemma": "תּוֹרָה",
         "morph": "HNcfsc",
@@ -202,7 +311,7 @@
           "existing": "zb7",
           "word": 0
         },
-        "gloss": "an altar of",
+        "gloss": "An altar of",
         "language": "he",
         "lemma": "מִזְבֵּחַ",
         "morph": "HNcmsc",
@@ -234,7 +343,7 @@
           "existing": "xlm",
           "word": 3
         },
-        "gloss": "complete",
+        "gloss": "whole",
         "language": "he",
         "lemma": "שָׁלֵם",
         "morph": "HAafpa",
@@ -282,7 +391,7 @@
           "existing": "nwp",
           "word": 0
         },
-        "gloss": "anyone has wielded",
+        "gloss": "one has wielded",
         "language": "he",
         "lemma": "נוּף",
         "morph": "HVhp3ms",
@@ -298,7 +407,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on them",
+        "gloss": "over",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp3fp",
@@ -314,7 +423,7 @@
           "existing": "brzl",
           "word": 0
         },
-        "gloss": "iron",
+        "gloss": "an iron tool",
         "language": "he",
         "lemma": "בַּרְזֶל",
         "morph": "HNcmsa",
@@ -330,7 +439,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "and they offered up",
+        "gloss": "And they offered",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HC/Vhw3mp",

@@ -1,6 +1,63 @@
 {
   "book": 6,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And they circled",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the city",
+        "position": 2
+      },
+      {
+        "gloss": "on day",
+        "position": 3
+      },
+      {
+        "gloss": "the second",
+        "position": 4
+      },
+      {
+        "gloss": "time",
+        "position": 5
+      },
+      {
+        "gloss": "one",
+        "position": 6
+      },
+      {
+        "gloss": "and they returned to",
+        "position": 7
+      },
+      {
+        "gloss": "the camp",
+        "position": 8
+      },
+      {
+        "gloss": "Thus",
+        "position": 9
+      },
+      {
+        "gloss": "they did",
+        "position": 10
+      },
+      {
+        "gloss": "six",
+        "position": 11
+      },
+      {
+        "gloss": "days",
+        "position": 12
+      }
+    ],
+    "translation": "[And they circled|0] {([object|1])} [the city|2] [one|6] [time|5] [on|3] [the second|4] [day|3], [and they returned|7] {[to|7]} [the camp|8]. [Thus|9] [they did|10] [six|11] [days|12]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "sbb",
           "word": 1
         },
-        "gloss": "and they went around",
+        "gloss": "And they circled",
         "language": "he",
         "lemma": "סָבַב",
         "morph": "HC/Vqw3mp",
@@ -26,7 +83,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +115,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "on the day",
+        "gloss": "on day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HRd/Ncmsa",
@@ -74,7 +131,7 @@
           "existing": "xnh",
           "word": 4
         },
-        "gloss": "second",
+        "gloss": "the second",
         "language": "he",
         "lemma": "שֵׁנִי",
         "morph": "HTd/Aomsa",
@@ -90,7 +147,7 @@
           "existing": "p3m",
           "word": 0
         },
-        "gloss": "a time",
+        "gloss": "time",
         "language": "he",
         "lemma": "פַּעַם",
         "morph": "HNcfsc",
@@ -122,7 +179,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "and they returned",
+        "gloss": "and they returned to",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HC/Vqw3mp",
@@ -154,7 +211,7 @@
           "existing": "kh",
           "word": 0
         },
-        "gloss": "thus",
+        "gloss": "Thus",
         "language": "he",
         "lemma": "כֹּה",
         "morph": "HD",
