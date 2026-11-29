@@ -9323,16 +9323,16 @@ mod tests {
                 .map(|(id, _)| id)
         };
         // By the entry's root, and by an Aramaic word's own root.
-        assert_eq!(id("אמר", "", "").as_deref(), Some("amar"));
-        assert_eq!(id("אתר", "", "").as_deref(), Some("ashar"));
+        assert_eq!(id("אמר", "", "").as_deref(), Some("2mr"));
+        assert_eq!(id("אתר", "", "").as_deref(), Some("2xr"));
         // The rootless particle, through its BDB key, prefix and all.
-        assert_eq!(id("", "אֲשֶׁר", "").as_deref(), Some("ashar"));
-        assert_eq!(id("", "כַּאֲשֶׁר", "כַּ").as_deref(), Some("ashar"));
+        assert_eq!(id("", "אֲשֶׁר", "").as_deref(), Some("2xr"));
+        assert_eq!(id("", "כַּאֲשֶׁר", "כַּ").as_deref(), Some("2xr"));
         // The noun and the preposition share consonants and an entry; the
         // negative, spelled alike unpointed, has its own.
-        assert_eq!(id("", "אֵל", "").as_deref(), Some("elah"));
-        assert_eq!(id("", "אֶל", "").as_deref(), Some("elah"));
-        assert_eq!(id("", "אַל", "").as_deref(), Some("el-al"));
+        assert_eq!(id("", "אֵל", "").as_deref(), Some("2lh"));
+        assert_eq!(id("", "אֶל", "").as_deref(), Some("2lh"));
+        assert_eq!(id("", "אַל", "").as_deref(), Some("2ll"));
         // A root no entry is filed under finds none. (Entries keep arriving,
         // so this is a root no Hebrew word has.)
         assert_eq!(id("צצצ", "", ""), None);
@@ -9340,15 +9340,15 @@ mod tests {
         // Asher and "yesterday" (filed by BDB under אמר) are not.
         assert!(
             bible
-                .haqor_lexicon_keys("ashar")
+                .haqor_lexicon_keys("2xr")
                 .unwrap()
                 .contains("a.gk.aa")
         );
         let covers =
             |id: &str, surface: &str| bible.haqor_lexicon_covers_surface(id, surface).unwrap();
-        assert_eq!(covers("ashar", "אֲשֶׁר"), Some(true));
-        assert_eq!(covers("ashar", "אָשֵׁר"), Some(false));
-        assert_eq!(covers("amar", "אֶמֶשׁ"), Some(false));
+        assert_eq!(covers("2xr", "אֲשֶׁר"), Some(true));
+        assert_eq!(covers("2xr", "אָשֵׁר"), Some(false));
+        assert_eq!(covers("2mr", "אֶמֶשׁ"), Some(false));
         // BDB's entries carry their keys, to tell the covered ones apart.
         let tree = bible.hebrew_bdb_by_root("אמר").unwrap();
         assert!(tree.iter().any(|e| e.key == "a.ea.aa"));
@@ -9365,7 +9365,7 @@ mod tests {
             return;
         }
         let Some(deity) = bible
-            .haqor_lexicon_name_people("yahweh")
+            .haqor_lexicon_name_people("yahewaeh")
             .unwrap()
             .first()
             .copied()
@@ -9379,9 +9379,9 @@ mod tests {
                 .unwrap()
                 .map(|(id, _)| id)
         };
-        assert_eq!(name("יַהְוֶה").as_deref(), Some("yahweh"));
-        assert_eq!(name("לַיַהְוֶה").as_deref(), Some("yahweh"));
-        assert_eq!(name("יָהּ").as_deref(), Some("yahweh"));
+        assert_eq!(name("יַהְוֶה").as_deref(), Some("yahewaeh"));
+        assert_eq!(name("לַיַהְוֶה").as_deref(), Some("yahewaeh"));
+        assert_eq!(name("יָהּ").as_deref(), Some("yahewaeh"));
         assert_eq!(name("אֱלֹהִים"), None);
         assert_eq!(name("אֲדֹנָי"), None);
         // The person page still finds it.
@@ -9391,7 +9391,7 @@ mod tests {
                 .unwrap()
                 .map(|(id, _)| id)
                 .as_deref(),
-            Some("yahweh")
+            Some("yahewaeh")
         );
     }
 
