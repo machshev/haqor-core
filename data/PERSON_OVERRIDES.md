@@ -450,3 +450,33 @@ join them. In Genesis 36 TIPNR keeps one record for Timna the concubine of
 Eliphaz and Timna the sister of Lotan (36:12, 22), and one for Anah son of
 Zibeon and Anah son of Seir (36:20, 24).
 
+
+## The kingdom of David and Solomon
+
+David's mighty men in both lists (2 Samuel 23; 1 Chronicles 11), with the
+sons of Zeruiah and Benaiah; the men who came over to David at Ziklag and in
+the wilderness (1 Chronicles 12); and the captains of the months, the
+leaders of the tribes and the stewards of his property (1 Chronicles 27).
+TIPNR dated most of the Chronicler's names to the divided monarchy.
+
+- **Zeruiah's husband** is not named. TIPNR made one, as father of Joab,
+  Abishai and Asahel; the text names their mother alone, and says only that
+  Asahel was buried in his father's tomb at Bethlehem (2 Samuel 2:32). He
+  is dropped. So is the father it made for **Joel and Nathan**, whom 1
+  Chronicles 11:38 calls brothers, and a son it made from "the sons of
+  Jashen" (2 Samuel 23:32), who are not named.
+- **Adino** (2 Samuel 23:8) was a man apart from Jashobeam. The verse says
+  of Josheb-basshebeth, "he was Adino the Eznite"; the word is retagged to
+  Jashobeam, and the name is one he bore.
+- **Hagri** was classed a warrior, the father of Mibhar. The record's words
+  are the Hagrites, a people (1 Chronicles 5:10, 19-20; Psalm 83:6), and
+  Mibhar is "the son of the Hagrite" (11:38); the category is amended and
+  the link removed.
+- **Jashobeam** son of Zabdiel, captain of the first month (1 Chronicles
+  27:2), is linked to the chief of the mighty men uncertainly. Most of the
+  captains of the months are men of the thirty, but the text does not say
+  it of him.
+
+Where the two lists of mighty men have different men in one place (Paarai
+and Naarai, Eliphelet and Eliphal, Bani and Mibhar, Igal and Joel), TIPNR's
+two records are kept, and each summary names the other.

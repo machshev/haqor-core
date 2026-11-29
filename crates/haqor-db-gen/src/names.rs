@@ -1881,6 +1881,38 @@ mod tests {
             ),
             3
         );
+        // David's mighty men (2 Samuel 23; 1 Chronicles 11), the men who came
+        // to him at Ziklag (1 Chronicles 12) and the officers of his kingdom
+        // (1 Chronicles 27) are described by hand.
+        assert_eq!(
+            count(
+                "SELECT count(*) FROM name_entity e WHERE kind <> 'place' \
+                 AND (description LIKE '%living at the time of United Monarchy%' \
+                   OR description LIKE '%living at the time of Divided Monarchy%') \
+                 AND name NOT IN ('Ahithophel', 'Hushai', 'Jonadab', 'Zadok', 'Abiathar') \
+                 AND EXISTS (SELECT 1 FROM word_name w WHERE w.entity_id = e.entity_id \
+                   AND (w.ref >> 8 IN ((38 << 8) + 12, (38 << 8) + 27) \
+                     OR w.ref BETWEEN (9 << 16) + (23 << 8) + 8 AND (9 << 16) + (23 << 8) + 39 \
+                     OR w.ref BETWEEN (38 << 16) + (11 << 8) + 10 AND (38 << 16) + (11 << 8) + 47))"
+            ),
+            0
+        );
+        // The father of Zeruiah's sons, and of Joel and Nathan, are not named.
+        assert_eq!(
+            count(
+                "SELECT count(*) FROM name_entity WHERE name IN ('husband of Zeruiah', \
+                 'father of Nathan', 'son of Jashen')"
+            ),
+            0
+        );
+        let joab = links("Joab", "Son of Zeruiah, David's nephew%");
+        assert_eq!(joab.len(), 3, "{joab:?}");
+        assert!(joab.contains(&("mother".into(), "Zeruiah".into(), String::new())));
+        // The Hagrites are a people; Mibhar is "the son of the Hagrite".
+        assert_eq!(
+            count("SELECT count(*) FROM name_entity WHERE name = 'Hagri' AND category = 'Group'"),
+            1
+        );
 
         // Bethlehem of Judah is on the map, south of Jerusalem.
         let (latitude, longitude): (f64, f64) = db

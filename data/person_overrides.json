@@ -10,7 +10,8 @@
     { "from": "3obeed-2eaedwom@2Sa.6.10", "name": "Obed-edom", "refs": ["1Ch.25.17"], "note": "Shimei, on whom the tenth lot fell. 1 Chronicles 25:3 counts six sons of Jeduthun and names five; TIPNR supplies Obed-edom, a son of Jeduthun in 16:38, as the sixth and calls him Shimei. The text does not." },
     { "from": "mexullaam@1Ch.9.12", "name": "Meshullam", "to": "ya7ezeeraah@1Ch.9.12", "refs": ["Neh.11.13"], "note": "Ahzai stands next after Azarel (Adiel), where 1 Chronicles 9:12 has Jahzerah; Nehemiah's list has no Meshullam here." },
     { "from": "2ea7axeweerwox@Ezr.4.6", "name": "Ahasuerus", "refs": ["Dan.9.1"], "note": "Ahasuerus the father of Darius the Mede, \"of the seed of the Medes\". Nothing joins him to the Persian king of Esther, and no record is kept of him." },
-    { "from": "9o7ar@Gen.23.8", "name": "Zohar", "to": "yi9e7ar@1Ch.4.7", "refs": ["1Ch.4.7"], "note": "One of the sons of Helah of Judah, written Izhar and read Zohar; not the Hittite father of Ephron." }
+    { "from": "9o7ar@Gen.23.8", "name": "Zohar", "to": "yi9e7ar@1Ch.4.7", "refs": ["1Ch.4.7"], "note": "One of the sons of Helah of Judah, written Izhar and read Zohar; not the Hittite father of Ephron." },
+    { "from": "3eadiynwo@2Sa.23.8", "name": "Adino", "to": "yaaxaobe3aam@2Sa.23.8", "refs": ["2Sa.23.8"], "note": "\"Josheb-basshebeth a Tahchemonite, chief of the captains: he was Adino the Eznite\" (2 Samuel 23:8). The verse says Adino is the man it has just named, Jashobeam of 1 Chronicles 11:11." }
   ],
   "drops": [
     { "key": "father-of-hilkiah@Jer.32.7", "name": "father of Hilkiah", "note": "A father TIPNR inferred for Hilkiah and Shallum, to make them brothers. Shallum is Jeremiah's uncle (Jeremiah 32:7); his father and Hilkiah's is not named." },
@@ -38,7 +39,10 @@
     { "key": "father-of-tahpenes@1Ki.11.19", "name": "father of Tahpenes", "note": "A father TIPNR inferred for Tahpenes and her sister. The text calls them sisters (1 Kings 11:19) and names no father." },
     { "key": "a-wife-of-eliphaz@Gen.36.11", "name": "a wife of Eliphaz", "note": "A wife TIPNR inferred for Eliphaz, as mother of Teman, Omar, Zepho, Gatam, Kenaz and Korah. Genesis 36:11-12 names Timna alone, Amalek's mother." },
     { "key": "husband-of-matred@Gen.36.39", "name": "husband of Matred", "note": "A husband TIPNR inferred for Matred, as father of Mehetabel. Genesis 36:39 calls Mehetabel \"the daughter of Matred, the daughter of Mezahab\"." },
-    { "key": "father-of-mamre@Gen.14.13", "name": "father of Mamre", "note": "A father TIPNR inferred for Mamre, Eshcol and Aner. Genesis 14:13 calls them brothers and names no father." }
+    { "key": "father-of-mamre@Gen.14.13", "name": "father of Mamre", "note": "A father TIPNR inferred for Mamre, Eshcol and Aner. Genesis 14:13 calls them brothers and names no father." },
+    { "key": "husband-of-zeruiah@1Sa.26.6", "name": "husband of Zeruiah", "note": "A husband TIPNR inferred for Zeruiah, as father of Joab, Abishai and Asahel. The text names their mother alone; of their father it says only that Asahel was buried in his tomb at Bethlehem (2 Samuel 2:32)." },
+    { "key": "son-of-jashen@2Sa.23.32", "name": "son of Jashen", "note": "A son TIPNR made from \"the sons of Jashen\" (2 Samuel 23:32; \"the sons of Hashem the Gizonite\", 1 Chronicles 11:34). The text names none of them, unless it is Jonathan, who follows." },
+    { "key": "father-of-nathan@1Ch.11.38", "name": "father of Nathan", "note": "A father TIPNR inferred to make Joel and Nathan brothers. 1 Chronicles 11:38 calls Joel \"the brother of Nathan\", and that link is kept; no father is named." }
   ],
   "people": [
     {
@@ -956,7 +960,7 @@
     { "key": "radday@1Ch.2.14", "name": "Raddai", "description": "Fifth son of Jesse, brother of David", "unlink": [["mother", "naa7aax@2Sa.17.25"], ["sibling", "2eabiygayil@2Sa.17.25"]], "link": [["sibling", "2eabiygayil@2Sa.17.25", ""]] },
     { "key": "2o9aem@1Ch.2.15", "name": "Ozem", "description": "Sixth son of Jesse, brother of David", "unlink": [["mother", "naa7aax@2Sa.17.25"], ["sibling", "2eabiygayil@2Sa.17.25"]], "link": [["sibling", "2eabiygayil@2Sa.17.25", ""]] },
     { "key": "2eaeliyhww@1Ch.27.18", "name": "Elihu", "description": "One of David's brothers, chief officer over the tribe of Judah", "unlink": [["mother", "naa7aax@2Sa.17.25"], ["sibling", "2eabiygayil@2Sa.17.25"]], "link": [["sibling", "2eabiygayil@2Sa.17.25", ""]] },
-    { "key": "9erwwyaah@1Sa.26.6", "name": "Zeruiah", "description": "Sister of David; mother of Abishai, Joab and Asahel", "unlink": [["mother", "naa7aax@2Sa.17.25"], ["sibling", "2eabiygayil@2Sa.17.25"]], "link": [["sibling", "2eabiygayil@2Sa.17.25", ""]] },
+    { "key": "9erwwyaah@1Sa.26.6", "name": "Zeruiah", "description": "Sister of David; mother of Abishai, Joab and Asahel", "unlink": [["mother", "naa7aax@2Sa.17.25"], ["sibling", "2eabiygayil@2Sa.17.25"], ["partner", "husband-of-zeruiah@1Sa.26.6"]], "link": [["sibling", "2eabiygayil@2Sa.17.25", ""]] },
 
     { "key": "zimeraan@Gen.25.2", "name": "Zimran", "description": "Son of Abraham by Keturah" },
     { "key": "yaoqexaan@Gen.25.2", "name": "Jokshan", "description": "Son of Abraham by Keturah; father of Sheba and Dedan" },
@@ -1254,7 +1258,6 @@
       ]
     },
     { "key": "2eabiy@2Ki.18.2", "name": "Abi", "names": [{"name": "Abijah", "kind": "spelling", "note": "the full form: 2 Chronicles 29:1, where 2 Kings 18:2 has Abi, both of Hezekiah's mother, the daughter of Zechariah"}], "description": "Daughter of Zechariah; wife of Ahaz, mother of King Hezekiah" },
-    { "key": "2eabiy--3alebwon@2Sa.23.31", "name": "Abi-albon", "names": [{"name": "Abiel", "kind": "also", "note": "1 Chronicles 11:32, \"Abiel the Arbathite\", where the same list of David's mighty men in 2 Samuel 23:31 has \"Abi-albon the Arbathite\""}] },
     { "key": "2eabiy2eel@1Sa.9.1", "name": "Abiel", "names": [{"name": "Jeiel", "kind": "perhaps", "note": "1 Chronicles 9:35-36 makes Jeiel of Gibeon the father of Kish and Ner, as 1 Samuel 14:51 makes Abiel; the text does not say they are one man"}, {"name": "Ner", "kind": "perhaps", "note": "1 Chronicles 8:33 and 9:39 say \"Ner fathered Kish\", where 1 Samuel 9:1 calls Kish the son of Abiel. TIPNR reads this Ner as Abiel; he may be the Ner of 1 Chronicles 9:36, or a generation the line of 1 Samuel passes over"}] },
     { "key": "2eabiy3aezaer@Num.26.30", "name": "Abiezer", "names": [{"name": "Iezer", "kind": "spelling", "note": "the short form: Numbers 26:30, of the clan of Gilead that Joshua 17:2 calls Abiezer"}] },
     { "key": "2eabiynaadaab@1Sa.14.49", "name": "Abinadab", "names": [{"name": "Ishvi", "kind": "perhaps", "note": "1 Samuel 14:49 names Saul's sons Jonathan, Ishvi and Malchi-shua; 31:2 names Jonathan, Abinadab and Malchi-shua. Ishvi stands where Abinadab does, but 1 Chronicles 8:33 gives Saul a fourth son, Eshbaal, and Ishvi may be he"}], "description": "Son of Saul, killed with his father on Mount Gilboa" },
@@ -1415,7 +1418,6 @@
         "Son of Seir the Horite and a chief of the Horites (Genesis 36:21, 30; 1 Chronicles 1:38). TIPNR makes Hemdan, Eshban, Ithran and Cheran his sons: Genesis 36:26 writes their father Dishan, after Anah's son Dishon (36:25), and 1 Chronicles 1:41 Dishon, straight after \"the sons of Anah: Dishon\"."
       ]
     },
-    { "key": "ddwodwo@2Sa.23.9", "name": "Dodo", "names": [{"name": "Dodai", "kind": "perhaps", "note": "1 Chronicles 27:4, \"Dodai the Ahohite\", over the division of the second month. Eleazar's father Dodo is also an Ahohite (2 Samuel 23:9; 1 Chronicles 11:12); the text does not say they are one man"}] },
     { "key": "2aebeyaasaap@Exo.6.24", "name": "Ebiasaph", "names": [{"name": "Abiasaph", "kind": "spelling", "note": "Exodus 6:24, a son of Korah"}, {"name": "Asaph", "kind": "spelling", "note": "the short form: 1 Chronicles 26:1, \"Kore, of the sons of Asaph\", a Korahite gatekeeper, where 9:19 has \"Kore, the son of Ebiasaph, the son of Korah\""}] },
     { "key": "2aele3aacaah@1Ch.8.37", "name": "Eleasah", "names": [] },
     { "key": "2aeleyaadaa3@2Sa.5.16", "name": "Eliada", "names": [{"name": "Beeliada", "kind": "also", "note": "1 Chronicles 14:7, among David's sons born in Jerusalem, where 2 Samuel 5:16 and 1 Chronicles 3:8 have Eliada; \"Baal knows\" for \"God knows\""}], "description": "Son of David, born in Jerusalem" },
@@ -1469,7 +1471,6 @@
     { "key": "ro2aeh@1Ch.2.52", "name": "Haroeh", "names": [{"name": "Reaiah", "kind": "also", "note": "1 Chronicles 4:2, \"Reaiah the son of Shobal\"; 2:52 gives Shobal the son Haroeh, \"the seer\""}] },
     { "key": "senww2aah@1Ch.9.7", "name": "Hassenuah", "names": [] },
     { "key": "7aeledday@Zec.6.10", "name": "Heldai", "names": [{"name": "Helem", "kind": "also", "note": "Zechariah 6:14 names Helem, Tobijah and Jedaiah, where 6:10 names the same men Heldai, Tobijah and Jedaiah"}] },
-    { "key": "7eelaeb@2Sa.23.29", "name": "Heleb", "names": [{"name": "Heled", "kind": "spelling", "note": "1 Chronicles 11:30, \"Heled the son of Baanah the Netophathite\", where 2 Samuel 23:29 has Heleb"}, {"name": "Heldai", "kind": "perhaps", "note": "1 Chronicles 27:15, \"Heldai the Netophathite\", captain for the twelfth month. Several of the captains are David's mighty men, and this one is of the same town; the text does not say he is Heleb"}] },
     {
       "key": "heeymaam@Gen.36.22",
       "name": "Hemam",
@@ -1506,7 +1507,6 @@
       ]
     },
     { "key": "7izeqiyyaahww@Ezr.2.16", "name": "Hezekiah", "names": [{"name": "Jehezekiah", "kind": "spelling", "note": "Ezra 2:16 in the Hebrew; the same list in Nehemiah 7:21 has Hezekiah"}] },
-    { "key": "hidday@2Sa.23.30", "name": "Hiddai", "names": [{"name": "Hurai", "kind": "spelling", "note": "1 Chronicles 11:32, \"Hurai of the brooks of Gaash\", where 2 Samuel 23:30 has Hiddai; the Hebrew letters d and r are alike"}] },
     {
       "key": "7iyraam@1Ki.7.13",
       "name": "Hiram",
@@ -1557,12 +1557,9 @@
     },
     { "key": "yixxiyyaahww@1Ch.24.21", "name": "Isshiah", "names": [{"name": "Jeshaiah", "kind": "spelling", "note": "1 Chronicles 26:25, the son of Rehabiah; 24:21 names Rehabiah's chief son Isshiah"}] },
     { "key": "yiteraan@1Ch.7.37", "name": "Ithran", "names": [{"name": "Jether", "kind": "perhaps", "note": "1 Chronicles 7:38, \"the sons of Jether\", following a list of Zophah's sons that has Ithran but no Jether (7:37)"}] },
-    { "key": "ya3eareey-2oregiym@2Sa.21.19", "name": "Jaare-oregim", "names": [{"name": "Jair", "kind": "also", "note": "1 Chronicles 20:5, \"Elhanan the son of Jair\", where 2 Samuel 21:19 has \"Elhanan the son of Jaare-oregim\"; oregim, \"weavers\", stands again at the end of that verse"}] },
     { "key": "ya3eaziy2eel@1Ch.15.18", "name": "Jaaziel", "names": [{"name": "Aziel", "kind": "spelling", "note": "the short form: 1 Chronicles 15:20, in the same list of singers as 15:18"}, {"name": "Jeiel", "kind": "perhaps", "note": "1 Chronicles 16:5, where the first of two Jeiels stands after Zechariah, as Jaaziel does in 15:18"}] },
     { "key": "yaakiyn@Gen.46.10", "name": "Jachin", "names": [{"name": "Jarib", "kind": "also", "note": "1 Chronicles 4:24, among Simeon's sons, where Genesis 46:10 and Numbers 26:12 have Jachin"}] },
     { "key": "ya7e9e2eel@Gen.46.24", "name": "Jahzeel", "names": [{"name": "Jahziel", "kind": "spelling", "note": "1 Chronicles 7:13"}] },
-    { "key": "yaaxeen@2Sa.23.32", "name": "Jashen", "names": [{"name": "Hashem", "kind": "spelling", "note": "1 Chronicles 11:34, \"the sons of Hashem the Gizonite\", where 2 Samuel 23:32 has \"the sons of Jashen\""}] },
-    { "key": "yaaxaobe3aam@2Sa.23.8", "name": "Jashobeam", "names": [{"name": "Josheb-basshebeth", "kind": "also", "note": "2 Samuel 23:8, \"Josheb-basshebeth a Tahchemonite\", the first named of David's mighty men, where the same list in 1 Chronicles 11:11 has \"Jashobeam, a Hachmonite\""}] },
     { "key": "yaaxwwb@Gen.46.13", "name": "Jashub", "names": [{"name": "Yob", "kind": "spelling", "note": "Genesis 46:13, Issachar's third son (Iob, or Job, in some translations); Jashub in Numbers 26:24 and 1 Chronicles 7:1"}] },
     { "key": "ye2aateray@1Ch.6.21", "name": "Jeatherai", "names": [{"name": "Ethni", "kind": "also", "note": "1 Chronicles 6:41, in Asaph's line: \"Ethni, the son of Zerah\"; the line of Gershom in 6:21 has \"Zerah his son, Jeatherai his son\""}] },
     { "key": "yedwwtwwn@1Ch.6.44", "name": "Jeduthun", "names": [{"name": "Ethan", "kind": "perhaps", "note": "1 Chronicles 6:44 and 15:17, 19 name the three chief singers Heman, Asaph and Ethan the Merarite; from 16:41 they are Heman, Asaph and Jeduthun (25:1; 2 Chronicles 5:12). The text does not say that Ethan was renamed"}] },
@@ -1706,7 +1703,6 @@
     { "key": "ywoyaariyb@1Ch.9.10", "name": "Joiarib", "names": [{"name": "Jehoiarib", "kind": "spelling", "note": "the full form (1 Chronicles 9:10)"}] },
     { "key": "ywonaadaab@2Sa.13.3", "name": "Jonadab", "names": [{"name": "Jonathan", "kind": "perhaps", "note": "2 Samuel 21:21 and 1 Chronicles 20:7: Jonathan the son of Shimei, David's brother, killed a giant of Gath. Jonadab too is a son of Shimeah, David's brother (2 Samuel 13:3); the text does not say they are one man. The Jonathan of 1 Chronicles 27:32 is called David's uncle"}] },
     { "key": "ywonaataan@2Sa.15.27", "name": "Jonathan", "names": [{"name": "Jehonathan", "kind": "spelling", "note": "the full form (2 Samuel 15:27)"}] },
-    { "key": "ywonaataan@2Sa.23.32", "name": "Jonathan", "names": [{"name": "Jehonathan", "kind": "spelling", "note": "the full form (2 Samuel 23:32)"}] },
     { "key": "yworaah@Ezr.2.18", "name": "Jorah", "names": [{"name": "Hariph", "kind": "also", "note": "Nehemiah 7:24, where the same list in Ezra 2:18 has Jorah, each with 112 sons"}] },
     {
       "key": "yworaam@2Ki.1.17",
@@ -1967,10 +1963,7 @@
         "In Hezekiah's fourth year Shalmaneser came up against Samaria and besieged it, and at the end of three years they took it (2 Kings 18:9-10). Hosea's \"Shalman\", who destroyed Beth-arbel (Hosea 10:14), is given as a name he perhaps bore."
       ]
     },
-    { "key": "xammaah@2Sa.23.25", "name": "Shammah", "names": [{"name": "Shammoth", "kind": "spelling", "note": "1 Chronicles 11:27, \"Shammoth the Harorite\", where 2 Samuel 23:25 has \"Shammah the Harodite\""}] },
-    { "key": "xammaah@2Sa.23.33", "name": "Shammah", "names": [{"name": "Shagee", "kind": "also", "note": "1 Chronicles 11:34, \"Jonathan the son of Shagee the Hararite\", where 2 Samuel 23:32-33 has \"Jonathan, Shammah the Hararite\""}] },
     { "key": "xammww3a@2Sa.5.14", "name": "Shammua", "names": [{"name": "Shimea", "kind": "spelling", "note": "1 Chronicles 3:5, where 2 Samuel 5:14 and 1 Chronicles 14:4 have Shammua, David's son"}], "description": "Son of David and Bathsheba, born in Jerusalem; brother of Solomon and Nathan" },
-    { "key": "xaaraar@2Sa.23.33", "name": "Sharar", "names": [{"name": "Sachar", "kind": "spelling", "note": "1 Chronicles 11:35, the father of Ahiam the Hararite, where 2 Samuel 23:33 has Sharar"}] },
     { "key": "xaa2wwl@1Ch.6.24", "name": "Shaul", "names": [{"name": "Joel", "kind": "also", "note": "1 Chronicles 6:36, in Heman's line: \"Elkanah, the son of Joel, the son of Azariah\"; the line of Kohath in 6:24 has \"Uzziah his son, and Shaul his son\""}] },
     { "key": "xebaneyaahww@Neh.10.4", "name": "Shebaniah", "names": [{"name": "Shecaniah", "kind": "spelling", "note": "Nehemiah 12:3, among the priestly houses, where 12:14 has Shebaniah in the same place (also 10:4); the Hebrew letters b and k are alike"}] },
     { "key": "xelomiyt@1Ch.23.18", "name": "Shelomith", "names": [{"name": "Shelomoth", "kind": "spelling", "note": "1 Chronicles 24:22, where 23:18 has Shelomith, chief of the sons of Izhar"}] },
@@ -1997,7 +1990,6 @@
       ]
     },
     { "key": "xww3aal@1Ch.7.36", "name": "Shual", "names": [{"name": "Ulla", "kind": "perhaps", "note": "1 Chronicles 7:39, \"the sons of Ulla\", a name the genealogy of Asher has not given before. TIPNR takes it for Shual (7:36); the text gives no link"}] },
-    { "key": "sibbekay@2Sa.21.18", "name": "Sibbecai", "names": [{"name": "Mebunnai", "kind": "also", "note": "2 Samuel 23:27, \"Mebunnai the Hushathite\", where 1 Chronicles 11:29 has \"Sibbecai the Hushathite\", as he is named in 2 Samuel 21:18"}] },
     {
       "key": "silas@Act.15.22",
       "name": "Silas",
@@ -2051,7 +2043,6 @@
     { "key": "3uzziyyaahww@1Ch.6.24", "name": "Uzziah", "names": [{"name": "Azariah", "kind": "also", "note": "1 Chronicles 6:36, in Heman's line, where the line of Kohath in 6:24 has Uzziah; King Uzziah bears the same two names"}] },
     { "key": "3uzziy2eel@1Ch.25.4", "name": "Uzziel", "names": [{"name": "Azarel", "kind": "also", "note": "1 Chronicles 25:18, in the lots of the singers, which name each son of 25:2-4 once: Azarel answers to Heman's son Uzziel (25:4)"}] },
     { "key": "zabeddiy@Jos.7.1", "name": "Zabdi", "names": [{"name": "Zimri", "kind": "also", "note": "1 Chronicles 2:6, the first of Zerah's sons, where Joshua 7:1 has Zabdi the son of Zerah, grandfather of Achan"}] },
-    { "key": "9alemwon@2Sa.23.28", "name": "Zalmon", "names": [{"name": "Ilai", "kind": "also", "note": "1 Chronicles 11:29, \"Ilai the Ahohite\", where 2 Samuel 23:28 has \"Zalmon the Ahohite\""}] },
     { "key": "zaekaer@1Ch.8.31", "name": "Zecher", "names": [{"name": "Zechariah", "kind": "spelling", "note": "the full form: 1 Chronicles 9:37, where the same list in 8:31 has Zecher"}] },
     { "key": "zaera7@Gen.46.10", "name": "Zerah", "names": [{"name": "Zohar", "kind": "also", "note": "Genesis 46:10 and Exodus 6:15, of Simeon's son; Zerah in Numbers 26:13 and 1 Chronicles 4:24. Both names speak of shining"}] },
     { "key": "zera7eyaah@1Ch.6.6", "name": "Zerahiah", "names": [{"name": "Ahitub", "kind": "perhaps", "note": "1 Chronicles 9:11 and Nehemiah 11:11 have \"Zadok, the son of Meraioth, the son of Ahitub\". In 1 Chronicles 6:6-8 Meraioth is Zerahiah's son, and Ahitub is Zadok's father, two generations after Meraioth. TIPNR takes this Ahitub for Zerahiah; he may be Zadok's father, the order differing"}] },
@@ -6496,6 +6487,1420 @@
       "summary": [
         "\"The sons of Manasseh: Asriel, whom she bore; his Aramean concubine bore Machir the father of Gilead\" (1 Chronicles 7:14). The verse does not say plainly who bore Asriel; TIPNR makes her his mother as well. Numbers 26:30-31 counts Asriel among the sons of Gilead."
       ]
-    }
+    },
+    {
+      "key": "ywo2aab@1Sa.26.6",
+      "name": "Joab",
+      "note": "TIPNR gave him a father it inferred, who is dropped; the text names his mother, Zeruiah, David's sister.",
+      "description": "Son of Zeruiah, David's nephew and the commander of his army, killed by Benaiah at the altar",
+      "summary": [
+        "Son of Zeruiah, David's sister, and brother of Abishai and Asahel (2 Samuel 2:18; 1 Chronicles 2:16). His father is not named.",
+        "He led David's servants against Abner's men at the pool of Gibeon (2 Samuel 2:12-32). When Abner came over to David, Joab took him aside in the gate of Hebron and struck him dead, for the blood of Asahel his brother; David cursed his house for it (3:22-30).",
+        "He went up first against the Jebusites in Jerusalem and so became chief and commander (1 Chronicles 11:6). He was over David's army (2 Samuel 8:16; 20:23), and led it against Ammon and the Arameans and at the siege of Rabbah (10:7-14; 11:1; 12:26-28).",
+        "At David's word he set Uriah in the forefront of the battle at Rabbah, so that he was killed (2 Samuel 11:14-25).",
+        "He brought the woman of Tekoa to David to win Absalom's return (2 Samuel 14). When Absalom rebelled he stayed with David, and against the king's charge he thrust three spears into Absalom's heart as he hung in the oak (18:10-15), then rebuked the king for his mourning (19:5-7).",
+        "He killed Amasa, whom David had set over the army in his place, and besieged Sheba son of Bichri in Abel of Beth-maacah until the city threw Sheba's head over the wall (2 Samuel 20:4-22). He counted the people at David's command, against his own counsel, and did not finish (24:1-9; 1 Chronicles 21:2-6; 27:24).",
+        "He went over to Adonijah (1 Kings 1:7). David charged Solomon not to let his grey head go down to the grave in peace, for the blood of Abner and Amasa shed in peace (2:5-6). He fled to the tent of Yahweh and held the horns of the altar, and Benaiah son of Jehoiada killed him there at Solomon's word; he was buried in his house in the wilderness (2:28-34)."
+      ],
+      "links": [
+        ["mother", "9erwwyaah@1Sa.26.6", ""],
+        ["sibling", "2eabiyxay@1Sa.26.6", ""],
+        ["sibling", "3eacaah2eel@2Sa.2.18", ""]
+      ]
+    },
+    {
+      "key": "2eabiyxay@1Sa.26.6",
+      "name": "Abishai",
+      "note": "TIPNR gave him a father it inferred, who is dropped.",
+      "description": "Son of Zeruiah, brother of Joab, chief of the three of David's mighty men",
+      "summary": [
+        "Son of Zeruiah, David's sister, and brother of Joab and Asahel (1 Samuel 26:6; 1 Chronicles 2:16).",
+        "He went down with David by night into Saul's camp and would have pinned Saul to the ground with his spear; David would not let him stretch out his hand against Yahweh's anointed (1 Samuel 26:6-11).",
+        "With Joab he pursued Abner, and with him killed Abner for the blood of Asahel (2 Samuel 2:24; 3:30). He led half the army against the Ammonites (10:10-14), and struck down 18,000 Edomites in the Valley of Salt (1 Chronicles 18:12).",
+        "When Shimei cursed David, he asked leave to go over and take off his head, and again when Shimei came to meet the king; David said, \"What have I to do with you, sons of Zeruiah?\" (2 Samuel 16:9-11; 19:21-22).",
+        "He commanded a third of the army against Absalom, and pursued Sheba son of Bichri (2 Samuel 18:2; 20:6-10). When David grew weary in battle, he struck down Ishbi-benob of the sons of Rapha, and David's men swore that the king would go out with them no more (21:15-17).",
+        "Chief of the three: he lifted his spear against 300 slain, and was the most honoured of them, but did not attain to the Three (2 Samuel 23:18-19; 1 Chronicles 11:20-21)."
+      ],
+      "links": [
+        ["mother", "9erwwyaah@1Sa.26.6", ""],
+        ["sibling", "ywo2aab@1Sa.26.6", ""],
+        ["sibling", "3eacaah2eel@2Sa.2.18", ""]
+      ]
+    },
+    {
+      "key": "3eacaah2eel@2Sa.2.18",
+      "name": "Asahel",
+      "note": "TIPNR gave him a father it inferred, who is dropped.",
+      "description": "Son of Zeruiah, brother of Joab, swift of foot, killed by Abner",
+      "summary": [
+        "Son of Zeruiah, David's sister, and brother of Joab and Abishai, \"as swift of foot as a wild gazelle\" (2 Samuel 2:18; 1 Chronicles 2:16).",
+        "After the battle at the pool of Gibeon he pursued Abner and would not turn aside, though Abner twice warned him; Abner struck him with the butt of his spear and he died. He was buried in his father's tomb at Bethlehem (2 Samuel 2:19-23, 32). Joab and Abishai killed Abner for his blood (3:27, 30).",
+        "One of David's thirty mighty men (2 Samuel 23:24; 1 Chronicles 11:26). He is named over the division of the fourth month, and Zebadiah his son after him (1 Chronicles 27:7)."
+      ],
+      "links": [
+        ["mother", "9erwwyaah@1Sa.26.6", ""],
+        ["sibling", "2eabiyxay@1Sa.26.6", ""],
+        ["sibling", "ywo2aab@1Sa.26.6", ""],
+        ["child", "zebadeyaahww@1Ch.27.7", ""]
+      ]
+    },
+    {
+      "key": "zebadeyaahww@1Ch.27.7",
+      "name": "Zebadiah",
+      "description": "Son of Asahel, over the division of the fourth month after him",
+      "summary": [
+        "Son of Asahel, Joab's brother, who followed his father over the division of the fourth month (1 Chronicles 27:7)."
+      ]
+    },
+    {
+      "key": "bbenaayaahww@2Sa.8.18",
+      "name": "Benaiah",
+      "description": "Son of Jehoiada of Kabzeel, captain of David's guard and commander of Solomon's army",
+      "summary": [
+        "Son of Jehoiada, a valiant man of Kabzeel. He struck down the two ariels of Moab, went down and killed a lion in a pit on a day of snow, and killed an Egyptian of great stature with his own spear. He was honoured above the thirty but did not attain to the three, and David set him over his guard (2 Samuel 23:20-23; 1 Chronicles 11:22-25).",
+        "Over the Cherethites and the Pelethites (2 Samuel 8:18; 20:23). He is named over the division of the third month, with Ammizabad his son in it (1 Chronicles 27:5-6).",
+        "He was not with Adonijah. At David's command he went down with Zadok and Nathan and the Cherethites and Pelethites to bring Solomon to Gihon to be anointed, and said, \"Amen! May Yahweh, the God of my lord the king, say so\" (1 Kings 1:8-10, 32-40).",
+        "At Solomon's word he struck down Adonijah, Joab at the altar, and Shimei (1 Kings 2:25, 29-34, 46), and was set over the army in Joab's place (2:35; 4:4)."
+      ]
+    },
+    {
+      "key": "yehwoyaadaa3@2Sa.8.18",
+      "name": "Jehoiada",
+      "description": "Father of Benaiah, the captain of David's guard; a man of Kabzeel",
+      "summary": [
+        "Father of Benaiah, \"the son of a valiant man of Kabzeel\" (2 Samuel 23:20; 1 Chronicles 11:22), and named with him throughout (2 Samuel 8:18; 1 Kings 1-2; 4:4).",
+        "1 Chronicles 27:5 has \"Benaiah the son of Jehoiada the priest, chief\"; the text leaves open whether \"the priest\" is said of the father or the son. TIPNR takes him to be the Jehoiada, \"leader of the house of Aaron\", who came to David at Hebron with 3,700 (12:27)."
+      ]
+    },
+    {
+      "key": "3ammiyzaabaad@1Ch.27.6",
+      "name": "Ammizabad",
+      "description": "Son of Benaiah, in his father's division",
+      "summary": [
+        "Son of Benaiah son of Jehoiada, in the division of the third month over which his father was set (1 Chronicles 27:6)."
+      ]
+    },
+    {
+      "key": "yaaxaobe3aam@2Sa.23.8",
+      "name": "Jashobeam",
+      "names": [{"name": "Josheb-basshebeth", "kind": "also", "note": "2 Samuel 23:8, \"Josheb-basshebeth a Tahchemonite\", the first named of David's mighty men, where the same list in 1 Chronicles 11:11 has \"Jashobeam, a Hachmonite\""}, {"name": "Adino", "kind": "also", "note": "2 Samuel 23:8: \"he was Adino the Eznite\", said of Josheb-basshebeth, chief of the captains"}],
+      "description": "The Hachmonite, chief of David's mighty men",
+      "summary": [
+        "First of David's mighty men, chief of the captains. 2 Samuel 23:8 calls him Josheb-basshebeth a Tahchemonite, \"he was Adino the Eznite\", who struck down 800 at one time; 1 Chronicles 11:11 calls him Jashobeam a Hachmonite, who lifted his spear against 300.",
+        "Jashobeam son of Zabdiel, \"of the sons of Perez\", is over the division of the first month (1 Chronicles 27:2-3). Several of these captains are David's mighty men, and TIPNR takes this one to be him. He is not Jashobeam the Korahite who came to David at Ziklag (12:6)."
+      ],
+      "links": [
+        ["father", "zabeddiy2eel@1Ch.27.2", "?"]
+      ]
+    },
+    {
+      "key": "zabeddiy2eel@1Ch.27.2",
+      "name": "Zabdiel",
+      "description": "Father of Jashobeam, the captain of the first month",
+      "summary": [
+        "Father of Jashobeam, of the sons of Perez, who was over the division of the first month (1 Chronicles 27:2-3)."
+      ],
+      "links": [
+        ["child", "yaaxaobe3aam@2Sa.23.8", "?"]
+      ]
+    },
+    {
+      "key": "2aele3aazaar@2Sa.23.9",
+      "name": "Eleazar",
+      "description": "Son of Dodo the Ahohite, one of the three mighty men of David",
+      "summary": [
+        "Son of Dodo the Ahohite, one of the three mighty men with David. When the men of Israel withdrew, he stood and struck down the Philistines until his hand was weary and clung to the sword, and Yahweh worked a great victory (2 Samuel 23:9-10).",
+        "1 Chronicles 11:12-14 sets him with David at Pas-dammim, where they stood in a plot of barley and struck down the Philistines."
+      ]
+    },
+    {
+      "key": "ddwodwo@2Sa.23.9",
+      "name": "Dodo",
+      "names": [{"name": "Dodai", "kind": "perhaps", "note": "1 Chronicles 27:4, \"Dodai the Ahohite\", over the division of the second month. Eleazar's father Dodo is also an Ahohite (2 Samuel 23:9; 1 Chronicles 11:12); the text does not say they are one man"}],
+      "description": "The Ahohite, father of Eleazar of David's three mighty men",
+      "summary": [
+        "Father of Eleazar, one of David's three mighty men, \"the son of an Ahohite\" (2 Samuel 23:9, written Dodi; 1 Chronicles 11:12)."
+      ]
+    },
+    {
+      "key": "xammaa2@2Sa.23.11",
+      "name": "Shammah",
+      "description": "Son of Agee the Hararite, one of the three mighty men, who held the plot of lentils",
+      "summary": [
+        "Son of Agee the Hararite, third of David's three mighty men. When the Philistines gathered at Lehi and the people fled, he took his stand in a plot full of lentils and defended it, and Yahweh worked a great victory (2 Samuel 23:11-12).",
+        "1 Chronicles 11 does not name him; its plot of barley at Pas-dammim follows Eleazar's name (11:12-14)."
+      ]
+    },
+    {
+      "key": "2aagee2@2Sa.23.11",
+      "name": "Agee",
+      "description": "The Hararite, father of Shammah of David's three mighty men",
+      "summary": [
+        "Father of Shammah the Hararite, one of David's three mighty men (2 Samuel 23:11)."
+      ]
+    },
+    {
+      "key": "2aele7aanaan@2Sa.23.24",
+      "name": "Elhanan",
+      "description": "Son of Dodo of Bethlehem, one of David's thirty",
+      "summary": [
+        "Son of Dodo of Bethlehem, one of David's thirty mighty men (2 Samuel 23:24; 1 Chronicles 11:26). Elhanan son of Jaare-oregim, who struck down a giant of Gath, is also of Bethlehem (2 Samuel 21:19); the text does not say they are one man."
+      ]
+    },
+    {
+      "key": "ddwodwo@2Sa.23.24",
+      "name": "Dodo",
+      "description": "Of Bethlehem, father of Elhanan of David's thirty",
+      "summary": [
+        "Father of Elhanan of Bethlehem, one of David's thirty mighty men (2 Samuel 23:24; 1 Chronicles 11:26)."
+      ]
+    },
+    {
+      "key": "xammaah@2Sa.23.25",
+      "name": "Shammah",
+      "names": [{"name": "Shammoth", "kind": "spelling", "note": "1 Chronicles 11:27, \"Shammoth the Harorite\", where 2 Samuel 23:25 has \"Shammah the Harodite\""}],
+      "description": "The Harodite, one of David's thirty",
+      "summary": [
+        "Shammah the Harodite, one of David's thirty mighty men (2 Samuel 23:25); Shammoth the Harorite in 1 Chronicles 11:27."
+      ]
+    },
+    {
+      "key": "2eaeliyqaa2@2Sa.23.25",
+      "name": "Elika",
+      "description": "The Harodite, one of David's thirty",
+      "summary": [
+        "Elika the Harodite, one of David's thirty mighty men (2 Samuel 23:25). 1 Chronicles 11 does not name him."
+      ]
+    },
+    {
+      "key": "7aelae9@2Sa.23.26",
+      "name": "Helez",
+      "description": "The Paltite, one of David's thirty; captain of the seventh month",
+      "summary": [
+        "Helez the Paltite, one of David's thirty mighty men (2 Samuel 23:26); the Pelonite in 1 Chronicles 11:27.",
+        "Helez the Pelonite, of the sons of Ephraim, is over the division of the seventh month (1 Chronicles 27:10)."
+      ]
+    },
+    {
+      "key": "3iyraa2@2Sa.23.26",
+      "name": "Ira",
+      "description": "Son of Ikkesh of Tekoa, one of David's thirty; captain of the sixth month",
+      "summary": [
+        "Son of Ikkesh the Tekoite, one of David's thirty mighty men (2 Samuel 23:26; 1 Chronicles 11:28), and over the division of the sixth month (27:9)."
+      ]
+    },
+    {
+      "key": "3iqqeex@2Sa.23.26",
+      "name": "Ikkesh",
+      "description": "Of Tekoa, father of Ira of David's thirty",
+      "summary": [
+        "Father of Ira the Tekoite, one of David's thirty mighty men (2 Samuel 23:26; 1 Chronicles 11:28; 27:9)."
+      ]
+    },
+    {
+      "key": "2eabiy3aezaer@2Sa.23.27",
+      "name": "Abiezer",
+      "description": "The Anathothite, one of David's thirty; captain of the ninth month",
+      "summary": [
+        "Abiezer the Anathothite, one of David's thirty mighty men (2 Samuel 23:27; 1 Chronicles 11:28). Abiezer the Anathothite, \"of the Benjaminites\", is over the division of the ninth month (27:12)."
+      ]
+    },
+    {
+      "key": "sibbekay@2Sa.21.18",
+      "name": "Sibbecai",
+      "names": [{"name": "Mebunnai", "kind": "also", "note": "2 Samuel 23:27, \"Mebunnai the Hushathite\", where 1 Chronicles 11:29 has \"Sibbecai the Hushathite\", as he is named in 2 Samuel 21:18"}],
+      "description": "The Hushathite, one of David's thirty, who struck down Saph of the sons of Rapha",
+      "summary": [
+        "Sibbecai the Hushathite struck down Saph, of the sons of Rapha, at Gob (2 Samuel 21:18); Sippai, at Gezer, in 1 Chronicles 20:4.",
+        "One of David's thirty mighty men (1 Chronicles 11:29; Mebunnai in 2 Samuel 23:27), and over the division of the eighth month, \"of the Zerahites\" (1 Chronicles 27:11)."
+      ]
+    },
+    {
+      "key": "9alemwon@2Sa.23.28",
+      "name": "Zalmon",
+      "names": [{"name": "Ilai", "kind": "also", "note": "1 Chronicles 11:29, \"Ilai the Ahohite\", where 2 Samuel 23:28 has \"Zalmon the Ahohite\""}],
+      "description": "The Ahohite, one of David's thirty",
+      "summary": [
+        "Zalmon the Ahohite, one of David's thirty mighty men (2 Samuel 23:28); Ilai the Ahohite in 1 Chronicles 11:29."
+      ]
+    },
+    {
+      "key": "mahearay@2Sa.23.28",
+      "name": "Maharai",
+      "description": "The Netophathite, one of David's thirty; captain of the tenth month",
+      "summary": [
+        "Maharai the Netophathite, one of David's thirty mighty men (2 Samuel 23:28; 1 Chronicles 11:30), and over the division of the tenth month, \"of the Zerahites\" (27:13)."
+      ]
+    },
+    {
+      "key": "7eelaeb@2Sa.23.29",
+      "name": "Heleb",
+      "names": [{"name": "Heled", "kind": "spelling", "note": "1 Chronicles 11:30, \"Heled the son of Baanah the Netophathite\", where 2 Samuel 23:29 has Heleb"}, {"name": "Heldai", "kind": "perhaps", "note": "1 Chronicles 27:15, \"Heldai the Netophathite\", captain for the twelfth month. Several of the captains are David's mighty men, and this one is of the same town; the text does not say he is Heleb"}],
+      "description": "Son of Baanah the Netophathite, one of David's thirty",
+      "summary": [
+        "Son of Baanah the Netophathite, one of David's thirty mighty men (2 Samuel 23:29); Heled in 1 Chronicles 11:30. Heldai the Netophathite, \"of Othniel\", is over the division of the twelfth month (27:15)."
+      ]
+    },
+    {
+      "key": "bba3eanaah@2Sa.23.29",
+      "name": "Baanah",
+      "description": "The Netophathite, father of Heleb of David's thirty",
+      "summary": [
+        "Father of Heleb (Heled) the Netophathite, one of David's thirty mighty men (2 Samuel 23:29; 1 Chronicles 11:30). He is not Baanah son of Rimmon, who killed Ish-bosheth (2 Samuel 4:2)."
+      ]
+    },
+    {
+      "key": "2ittay@2Sa.23.29",
+      "name": "Ittai",
+      "description": "Son of Ribai of Gibeah of Benjamin, one of David's thirty",
+      "summary": [
+        "Son of Ribai, of Gibeah of the sons of Benjamin, one of David's thirty mighty men (2 Samuel 23:29; Ithai in 1 Chronicles 11:31). He is not Ittai the Gittite (2 Samuel 15:19)."
+      ]
+    },
+    {
+      "key": "riybay@2Sa.23.29",
+      "name": "Ribai",
+      "description": "Of Gibeah of Benjamin, father of Ittai of David's thirty",
+      "summary": [
+        "Father of Ittai (Ithai), of Gibeah of Benjamin, one of David's thirty mighty men (2 Samuel 23:29; 1 Chronicles 11:31)."
+      ]
+    },
+    {
+      "key": "bbenaayaahww@2Sa.23.30",
+      "name": "Benaiah",
+      "description": "The Pirathonite, one of David's thirty; captain of the eleventh month",
+      "summary": [
+        "Benaiah the Pirathonite, one of David's thirty mighty men (2 Samuel 23:30; 1 Chronicles 11:31). Benaiah the Pirathonite, \"of the sons of Ephraim\", is over the division of the eleventh month (27:14)."
+      ]
+    },
+    {
+      "key": "hidday@2Sa.23.30",
+      "name": "Hiddai",
+      "names": [{"name": "Hurai", "kind": "spelling", "note": "1 Chronicles 11:32, \"Hurai of the brooks of Gaash\", where 2 Samuel 23:30 has Hiddai; the Hebrew letters d and r are alike"}],
+      "description": "Of the brooks of Gaash, one of David's thirty",
+      "summary": [
+        "Hiddai of the brooks of Gaash, one of David's thirty mighty men (2 Samuel 23:30); Hurai in 1 Chronicles 11:32."
+      ]
+    },
+    {
+      "key": "2eabiy--3alebwon@2Sa.23.31",
+      "name": "Abi-albon",
+      "names": [{"name": "Abiel", "kind": "also", "note": "1 Chronicles 11:32, \"Abiel the Arbathite\", where the same list of David's mighty men in 2 Samuel 23:31 has \"Abi-albon the Arbathite\""}],
+      "description": "The Arbathite, one of David's thirty",
+      "summary": [
+        "Abi-albon the Arbathite, one of David's thirty mighty men (2 Samuel 23:31); Abiel the Arbathite in 1 Chronicles 11:32."
+      ]
+    },
+    {
+      "key": "3azemaawaet@2Sa.23.31",
+      "name": "Azmaveth",
+      "description": "The Barhumite, one of David's thirty",
+      "summary": [
+        "Azmaveth the Barhumite, one of David's thirty mighty men (2 Samuel 23:31; the Baharumite in 1 Chronicles 11:33). The text does not say whether he is the Azmaveth whose sons came to David at Ziklag (12:3)."
+      ]
+    },
+    {
+      "key": "2aeleya7ebbaa2@2Sa.23.32",
+      "name": "Eliahba",
+      "description": "The Shaalbonite, one of David's thirty",
+      "summary": [
+        "Eliahba the Shaalbonite, one of David's thirty mighty men (2 Samuel 23:32; 1 Chronicles 11:33)."
+      ]
+    },
+    {
+      "key": "yaaxeen@2Sa.23.32",
+      "name": "Jashen",
+      "note": "TIPNR gave him a son it made from \"the sons of Jashen\", who is dropped.",
+      "names": [{"name": "Hashem", "kind": "spelling", "note": "1 Chronicles 11:34, \"the sons of Hashem the Gizonite\", where 2 Samuel 23:32 has \"the sons of Jashen\""}],
+      "description": "Whose sons are among David's thirty",
+      "summary": [
+        "\"The sons of Jashen\" stand in the list of David's thirty mighty men (2 Samuel 23:32); \"the sons of Hashem the Gizonite\" in 1 Chronicles 11:34. Neither list names them, unless the Jonathan who follows is one."
+      ],
+      "links": []
+    },
+    {
+      "key": "ywonaataan@2Sa.23.32",
+      "name": "Jonathan",
+      "names": [{"name": "Jehonathan", "kind": "spelling", "note": "the full form (2 Samuel 23:32)"}],
+      "description": "Son of Shammah (Shagee) the Hararite, one of David's thirty",
+      "summary": [
+        "One of David's thirty mighty men. 2 Samuel 23:32-33 has \"Jonathan, Shammah the Hararite\"; 1 Chronicles 11:34 \"Jonathan the son of Shagee the Hararite\"."
+      ]
+    },
+    {
+      "key": "xammaah@2Sa.23.33",
+      "name": "Shammah",
+      "names": [{"name": "Shagee", "kind": "also", "note": "1 Chronicles 11:34, \"Jonathan the son of Shagee the Hararite\", where 2 Samuel 23:32-33 has \"Jonathan, Shammah the Hararite\""}],
+      "description": "The Hararite, father of Jonathan of David's thirty",
+      "summary": [
+        "Shammah the Hararite (2 Samuel 23:33), where 1 Chronicles 11:34 has Jonathan's father, \"Shagee the Hararite\". Shammah son of Agee, of the three, is also a Hararite (2 Samuel 23:11); the text does not say whether they are one man."
+      ]
+    },
+    {
+      "key": "2ea7iy2aam@2Sa.23.33",
+      "name": "Ahiam",
+      "description": "Son of Sharar the Hararite, one of David's thirty",
+      "summary": [
+        "Son of Sharar the Hararite, one of David's thirty mighty men (2 Samuel 23:33); son of Sachar in 1 Chronicles 11:35."
+      ]
+    },
+    {
+      "key": "xaaraar@2Sa.23.33",
+      "name": "Sharar",
+      "names": [{"name": "Sachar", "kind": "spelling", "note": "1 Chronicles 11:35, the father of Ahiam the Hararite, where 2 Samuel 23:33 has Sharar"}],
+      "description": "The Hararite, father of Ahiam of David's thirty",
+      "summary": [
+        "Father of Ahiam the Hararite, one of David's thirty mighty men (2 Samuel 23:33; Sachar in 1 Chronicles 11:35)."
+      ]
+    },
+    {
+      "key": "2ealiypaelae6@2Sa.23.34",
+      "name": "Eliphelet",
+      "description": "Son of Ahasbai the Maacathite, one of David's thirty",
+      "summary": [
+        "Son of Ahasbai, the son of the Maacathite, one of David's thirty mighty men (2 Samuel 23:34). 1 Chronicles 11:35-36 has \"Eliphal the son of Ur, Hepher the Mecherathite\" in his place."
+      ]
+    },
+    {
+      "key": "2ea7asebbay@2Sa.23.34",
+      "name": "Ahasbai",
+      "description": "The son of the Maacathite, father of Eliphelet of David's thirty",
+      "summary": [
+        "Father of Eliphelet, one of David's thirty mighty men: \"Eliphelet the son of Ahasbai, the son of the Maacathite\" (2 Samuel 23:34)."
+      ]
+    },
+    {
+      "key": "7ae9erwo@2Sa.23.35",
+      "name": "Hezro",
+      "description": "The Carmelite, one of David's thirty",
+      "summary": [
+        "Hezro the Carmelite, one of David's thirty mighty men (2 Samuel 23:35; 1 Chronicles 11:37)."
+      ]
+    },
+    {
+      "key": "ppa3earay@2Sa.23.35",
+      "name": "Paarai",
+      "description": "The Arbite, one of David's thirty",
+      "summary": [
+        "Paarai the Arbite, one of David's thirty mighty men (2 Samuel 23:35). 1 Chronicles 11:37 has \"Naarai the son of Ezbai\" in his place; TIPNR keeps them as two men."
+      ]
+    },
+    {
+      "key": "yige2aal@2Sa.23.36",
+      "name": "Igal",
+      "description": "Son of Nathan of Zobah, one of David's thirty",
+      "summary": [
+        "Son of Nathan of Zobah, one of David's thirty mighty men (2 Samuel 23:36). 1 Chronicles 11:38 has \"Joel the brother of Nathan\" in his place."
+      ]
+    },
+    {
+      "key": "naataan@2Sa.23.36",
+      "name": "Nathan",
+      "note": "TIPNR gave him and Joel a father it inferred, who is dropped; they are brothers (1 Chronicles 11:38).",
+      "description": "Of Zobah, father of Igal and brother of Joel, of David's thirty",
+      "summary": [
+        "\"Igal the son of Nathan of Zobah\" (2 Samuel 23:36) and \"Joel the brother of Nathan\" (1 Chronicles 11:38) stand in the same place in the two lists of David's mighty men."
+      ],
+      "links": [
+        ["sibling", "ywo2eel@1Ch.11.38", ""],
+        ["child", "yige2aal@2Sa.23.36", ""]
+      ]
+    },
+    {
+      "key": "ywo2eel@1Ch.11.38",
+      "name": "Joel",
+      "note": "TIPNR gave him and Nathan a father it inferred, who is dropped.",
+      "description": "Brother of Nathan, one of David's mighty men",
+      "summary": [
+        "\"Joel the brother of Nathan\", one of David's mighty men (1 Chronicles 11:38), where 2 Samuel 23:36 has \"Igal the son of Nathan of Zobah\"."
+      ],
+      "links": [
+        ["sibling", "naataan@2Sa.23.36", ""]
+      ]
+    },
+    {
+      "key": "bbaaniy@2Sa.23.36",
+      "name": "Bani",
+      "description": "The Gadite, one of David's thirty",
+      "summary": [
+        "Bani the Gadite, one of David's thirty mighty men (2 Samuel 23:36). 1 Chronicles 11:38 has \"Mibhar the son of Hagri\" in his place."
+      ]
+    },
+    {
+      "key": "na7earay@2Sa.23.37",
+      "name": "Naharai",
+      "description": "The Beerothite, Joab's armour-bearer, one of David's thirty",
+      "summary": [
+        "Naharai the Beerothite, armour-bearer of Joab son of Zeruiah, one of David's thirty mighty men (2 Samuel 23:37; 1 Chronicles 11:39)."
+      ]
+    },
+    {
+      "key": "3iyraa2@2Sa.23.38",
+      "name": "Ira",
+      "description": "The Ithrite, one of David's thirty",
+      "summary": [
+        "Ira the Ithrite, one of David's thirty mighty men (2 Samuel 23:38; 1 Chronicles 11:40). He is not Ira son of Ikkesh (23:26), nor Ira the Jairite, David's priest (20:26)."
+      ]
+    },
+    {
+      "key": "ggaareeb@2Sa.23.38",
+      "name": "Gareb",
+      "description": "The Ithrite, one of David's thirty",
+      "summary": [
+        "Gareb the Ithrite, one of David's thirty mighty men (2 Samuel 23:38; 1 Chronicles 11:40)."
+      ]
+    },
+    {
+      "key": "2eaeliypaal@1Ch.11.35",
+      "name": "Eliphal",
+      "description": "Son of Ur, one of David's mighty men",
+      "summary": [
+        "Son of Ur, one of David's mighty men (1 Chronicles 11:35), where 2 Samuel 23:34 has \"Eliphelet the son of Ahasbai\"."
+      ]
+    },
+    {
+      "key": "2wwr@1Ch.11.35",
+      "name": "Ur",
+      "description": "Father of Eliphal of David's mighty men",
+      "summary": [
+        "Father of Eliphal, one of David's mighty men (1 Chronicles 11:35)."
+      ]
+    },
+    {
+      "key": "7eepaer@1Ch.11.36",
+      "name": "Hepher",
+      "description": "The Mecherathite, one of David's mighty men",
+      "summary": [
+        "Hepher the Mecherathite, one of David's mighty men in the Chronicler's list (1 Chronicles 11:36)."
+      ]
+    },
+    {
+      "key": "2ea7iyyaahww@1Ch.11.36",
+      "name": "Ahijah",
+      "description": "The Pelonite, one of David's mighty men",
+      "summary": [
+        "Ahijah the Pelonite, one of David's mighty men in the Chronicler's list (1 Chronicles 11:36), where 2 Samuel 23:34 has \"Eliam the son of Ahithophel the Gilonite\"."
+      ]
+    },
+    {
+      "key": "na3earay@1Ch.11.37",
+      "name": "Naarai",
+      "description": "Son of Ezbai, one of David's mighty men",
+      "summary": [
+        "Son of Ezbai, one of David's mighty men (1 Chronicles 11:37), where 2 Samuel 23:35 has \"Paarai the Arbite\"."
+      ]
+    },
+    {
+      "key": "2aezebbaay@1Ch.11.37",
+      "name": "Ezbai",
+      "description": "Father of Naarai of David's mighty men",
+      "summary": [
+        "Father of Naarai, one of David's mighty men (1 Chronicles 11:37)."
+      ]
+    },
+    {
+      "key": "mibe7aar@1Ch.11.38",
+      "name": "Mibhar",
+      "note": "TIPNR made him the son of a man Hagri; the record so named is the people of the Hagrites, and the words are \"the son of the Hagrite\".",
+      "description": "\"The son of the Hagrite\", one of David's mighty men",
+      "summary": [
+        "\"Mibhar the son of the Hagrite\", one of David's mighty men (1 Chronicles 11:38), where 2 Samuel 23:36 has \"Bani the Gadite\"."
+      ],
+      "links": []
+    },
+    {
+      "key": "hageriy@1Ch.5.10",
+      "name": "Hagri",
+      "note": "TIPNR classed the record a warrior, the father of Mibhar. Its words are the Hagrites, a people (1 Chronicles 5:10, 19-20; Psalm 83:6), and Mibhar is \"the son of the Hagrite\" (1 Chronicles 11:38), as Jaziz is \"the Hagrite\" (27:31).",
+      "category": "Group",
+      "description": "The Hagrites, a people east of Gilead, whom the Reubenites defeated in Saul's day",
+      "summary": [
+        "In the days of Saul the Reubenites made war on the Hagrites and lived in their tents throughout the land east of Gilead (1 Chronicles 5:10). Reuben, Gad and half Manasseh fought them with Jetur, Naphish and Nodab; they cried to God in the battle and he answered them, and they took their cattle and lived in their place until the exile (5:18-22).",
+        "Psalm 83:6 names them among the peoples who conspire against Israel. Of David's men, Mibhar is \"the son of the Hagrite\" (1 Chronicles 11:38), and Jaziz the Hagrite was over his flocks (27:31)."
+      ],
+      "links": []
+    },
+    {
+      "key": "zaabaad@1Ch.11.41",
+      "name": "Zabad",
+      "description": "Son of Ahlai, one of David's mighty men",
+      "summary": [
+        "Son of Ahlai, one of David's mighty men in the Chronicler's longer list (1 Chronicles 11:41)."
+      ]
+    },
+    {
+      "key": "2a7elaay@1Ch.11.41",
+      "name": "Ahlai",
+      "description": "Father of Zabad of David's mighty men",
+      "summary": [
+        "Father of Zabad, one of David's mighty men (1 Chronicles 11:41). The text does not join him to Ahlai the daughter of Sheshan (2:31)."
+      ]
+    },
+    {
+      "key": "3eadiynaa2@1Ch.11.42",
+      "name": "Adina",
+      "description": "Son of Shiza, a chief of the Reubenites among David's mighty men",
+      "summary": [
+        "Son of Shiza the Reubenite, a chief of the Reubenites, and thirty with him, among David's mighty men (1 Chronicles 11:42)."
+      ]
+    },
+    {
+      "key": "xiyzaa2@1Ch.11.42",
+      "name": "Shiza",
+      "description": "The Reubenite, father of Adina of David's mighty men",
+      "summary": [
+        "Father of Adina, a chief of the Reubenites among David's mighty men (1 Chronicles 11:42)."
+      ]
+    },
+    {
+      "key": "7aanaan@1Ch.11.43",
+      "name": "Hanan",
+      "description": "Son of Maacah, one of David's mighty men",
+      "summary": [
+        "Son of Maacah, one of David's mighty men (1 Chronicles 11:43)."
+      ]
+    },
+    {
+      "key": "ma3eakaah@1Ch.11.43",
+      "name": "Maacah",
+      "description": "Father of Hanan of David's mighty men",
+      "summary": [
+        "Father of Hanan, one of David's mighty men (1 Chronicles 11:43)."
+      ]
+    },
+    {
+      "key": "ywoxaapaa6@1Ch.11.43",
+      "name": "Joshaphat",
+      "description": "The Mithnite, one of David's mighty men",
+      "summary": [
+        "Joshaphat the Mithnite, one of David's mighty men (1 Chronicles 11:43)."
+      ]
+    },
+    {
+      "key": "3uzziyyaa2@1Ch.11.44",
+      "name": "Uzzia",
+      "description": "The Ashterathite, one of David's mighty men",
+      "summary": [
+        "Uzzia the Ashterathite, one of David's mighty men (1 Chronicles 11:44)."
+      ]
+    },
+    {
+      "key": "xaamaa3@1Ch.11.44",
+      "name": "Shama",
+      "description": "Son of Hotham the Aroerite, one of David's mighty men",
+      "summary": [
+        "Son of Hotham the Aroerite, one of David's mighty men with his brother Jeiel (1 Chronicles 11:44)."
+      ]
+    },
+    {
+      "key": "ye3iy2eel@1Ch.11.44",
+      "name": "Jeiel",
+      "description": "Son of Hotham the Aroerite, one of David's mighty men",
+      "summary": [
+        "Son of Hotham the Aroerite, one of David's mighty men with his brother Shama (1 Chronicles 11:44)."
+      ]
+    },
+    {
+      "key": "7wotaam@1Ch.11.44",
+      "name": "Hotham",
+      "description": "The Aroerite, father of Shama and Jeiel of David's mighty men",
+      "summary": [
+        "Father of Shama and Jeiel, of Aroer, two of David's mighty men (1 Chronicles 11:44)."
+      ]
+    },
+    {
+      "key": "yediy3ea2eel@1Ch.11.45",
+      "name": "Jediael",
+      "description": "Son of Shimri, one of David's mighty men",
+      "summary": [
+        "Son of Shimri, one of David's mighty men, with Joha his brother the Tizite (1 Chronicles 11:45)."
+      ]
+    },
+    {
+      "key": "ximeriy@1Ch.11.45",
+      "name": "Shimri",
+      "description": "Father of Jediael and Joha of David's mighty men",
+      "summary": [
+        "Father of Jediael and Joha, two of David's mighty men (1 Chronicles 11:45)."
+      ]
+    },
+    {
+      "key": "ywo7aa2@1Ch.11.45",
+      "name": "Joha",
+      "description": "The Tizite, son of Shimri, one of David's mighty men",
+      "summary": [
+        "\"Joha his brother, the Tizite\", son of Shimri, one of David's mighty men (1 Chronicles 11:45)."
+      ]
+    },
+    {
+      "key": "2eaeliy2eel@1Ch.11.46",
+      "name": "Eliel",
+      "description": "The Mahavite, one of David's mighty men",
+      "summary": [
+        "Eliel the Mahavite, one of David's mighty men (1 Chronicles 11:46)."
+      ]
+    },
+    {
+      "key": "yeriybay@1Ch.11.46",
+      "name": "Jeribai",
+      "description": "Son of Elnaam, one of David's mighty men",
+      "summary": [
+        "Son of Elnaam, one of David's mighty men with his brother Joshaviah (1 Chronicles 11:46)."
+      ]
+    },
+    {
+      "key": "ywoxaweyaah@1Ch.11.46",
+      "name": "Joshaviah",
+      "description": "Son of Elnaam, one of David's mighty men",
+      "summary": [
+        "Son of Elnaam, one of David's mighty men with his brother Jeribai (1 Chronicles 11:46)."
+      ]
+    },
+    {
+      "key": "2aelenaa3am@1Ch.11.46",
+      "name": "Elnaam",
+      "description": "Father of Jeribai and Joshaviah of David's mighty men",
+      "summary": [
+        "Father of Jeribai and Joshaviah, two of David's mighty men (1 Chronicles 11:46)."
+      ]
+    },
+    {
+      "key": "2eaeliy2eel@1Ch.11.47",
+      "name": "Eliel",
+      "description": "One of David's mighty men, the last named with Obed and Jaasiel",
+      "summary": [
+        "Eliel, named with Obed and Jaasiel the Mezobaite at the end of the Chronicler's list of David's mighty men (1 Chronicles 11:47). He is not Eliel the Mahavite (11:46)."
+      ]
+    },
+    {
+      "key": "3wobeed@1Ch.11.47",
+      "name": "Obed",
+      "description": "One of David's mighty men",
+      "summary": [
+        "Obed, named with Eliel and Jaasiel the Mezobaite at the end of the Chronicler's list of David's mighty men (1 Chronicles 11:47)."
+      ]
+    },
+    {
+      "key": "ya3eaciy2eel@1Ch.11.47",
+      "name": "Jaasiel",
+      "description": "The Mezobaite, one of David's mighty men",
+      "summary": [
+        "Jaasiel the Mezobaite, the last named of David's mighty men (1 Chronicles 11:47)."
+      ]
+    },
+    {
+      "key": "2aele7aanaan@2Sa.21.19",
+      "name": "Elhanan",
+      "description": "Son of Jaare-oregim of Bethlehem, who struck down the brother of Goliath",
+      "summary": [
+        "In a battle with the Philistines at Gob, \"Elhanan the son of Jaare-oregim the Bethlehemite struck Goliath the Gittite, the shaft of whose spear was like a weaver's beam\" (2 Samuel 21:19). 1 Chronicles 20:5 reads \"Elhanan the son of Jair struck Lahmi the brother of Goliath the Gittite\"; David had killed Goliath himself (1 Samuel 17:50)."
+      ]
+    },
+    {
+      "key": "ya3eareey-2oregiym@2Sa.21.19",
+      "name": "Jaare-oregim",
+      "names": [{"name": "Jair", "kind": "also", "note": "1 Chronicles 20:5, \"Elhanan the son of Jair\", where 2 Samuel 21:19 has \"Elhanan the son of Jaare-oregim\"; oregim, \"weavers\", stands again at the end of that verse"}],
+      "description": "Of Bethlehem, father of Elhanan who struck down a giant of Gath",
+      "summary": [
+        "Father of Elhanan the Bethlehemite (2 Samuel 21:19); Jair in 1 Chronicles 20:5."
+      ]
+    },
+    {
+      "key": "2ea7iy3aezaer@1Ch.12.3",
+      "name": "Ahiezer",
+      "description": "Son of Shemaah of Gibeah, chief of the Benjaminites who came to David at Ziklag",
+      "summary": [
+        "Chief of the Benjaminites, \"of Saul's kinsmen\", who came to David at Ziklag while he was kept away from Saul: archers who could sling stones and shoot arrows with right hand or left. He and Joash were sons of Shemaah the Gibeathite (1 Chronicles 12:1-3)."
+      ]
+    },
+    {
+      "key": "ywo2aax@1Ch.12.3",
+      "name": "Joash",
+      "description": "Son of Shemaah of Gibeah, a Benjaminite who came to David at Ziklag",
+      "summary": [
+        "Son of Shemaah the Gibeathite, brother of Ahiezer, one of the Benjaminite archers who came to David at Ziklag (1 Chronicles 12:1-3)."
+      ]
+    },
+    {
+      "key": "xemaa3aah@1Ch.12.3",
+      "name": "Shemaah",
+      "description": "The Gibeathite, father of Ahiezer and Joash who came to David at Ziklag",
+      "summary": [
+        "Father of Ahiezer and Joash, Benjaminites of Gibeah who came to David at Ziklag (1 Chronicles 12:3)."
+      ]
+    },
+    {
+      "key": "yeziy2eel@1Ch.12.3",
+      "name": "Jeziel",
+      "description": "Son of Azmaveth, a Benjaminite who came to David at Ziklag",
+      "summary": [
+        "Son of Azmaveth, with his brother Pelet one of the Benjaminite archers who came to David at Ziklag (1 Chronicles 12:1-3)."
+      ]
+    },
+    {
+      "key": "ppaelae6@1Ch.12.3",
+      "name": "Pelet",
+      "description": "Son of Azmaveth, a Benjaminite who came to David at Ziklag",
+      "summary": [
+        "Son of Azmaveth, with his brother Jeziel one of the Benjaminite archers who came to David at Ziklag (1 Chronicles 12:1-3)."
+      ]
+    },
+    {
+      "key": "3azemaawaet@1Ch.12.3",
+      "name": "Azmaveth",
+      "description": "Father of Jeziel and Pelet, who came to David at Ziklag",
+      "summary": [
+        "Father of Jeziel and Pelet, Benjaminites who came to David at Ziklag (1 Chronicles 12:3). The text does not say whether he is Azmaveth the Barhumite of David's thirty (11:33)."
+      ]
+    },
+    {
+      "key": "bberaakaah@1Ch.12.3",
+      "name": "Beracah",
+      "description": "A Benjaminite who came to David at Ziklag",
+      "summary": [
+        "One of the Benjaminite archers who came to David at Ziklag (1 Chronicles 12:1-3)."
+      ]
+    },
+    {
+      "key": "yeehww2@1Ch.12.3",
+      "name": "Jehu",
+      "description": "The Anathothite, a Benjaminite who came to David at Ziklag",
+      "summary": [
+        "Jehu the Anathothite, one of the Benjaminite archers who came to David at Ziklag (1 Chronicles 12:1-3)."
+      ]
+    },
+    {
+      "key": "yixema3eyaahww@1Ch.12.4",
+      "name": "Ishmaiah",
+      "description": "The Gibeonite, a mighty man over the thirty, who came to David at Ziklag",
+      "summary": [
+        "Ishmaiah the Gibeonite, \"a mighty man among the thirty and over the thirty\", one of those who came to David at Ziklag (1 Chronicles 12:1, 4)."
+      ]
+    },
+    {
+      "key": "yiremeyaahww@1Ch.12.4",
+      "name": "Jeremiah",
+      "description": "One of the Benjaminites who came to David at Ziklag",
+      "summary": [
+        "One of the Benjaminite archers who came to David at Ziklag (1 Chronicles 12:1-4)."
+      ]
+    },
+    {
+      "key": "ya7eaziy2eel@1Ch.12.4",
+      "name": "Jahaziel",
+      "description": "One of the Benjaminites who came to David at Ziklag",
+      "summary": [
+        "One of the Benjaminite archers who came to David at Ziklag (1 Chronicles 12:1-4)."
+      ]
+    },
+    {
+      "key": "yehwo7aanaan@1Ch.12.4",
+      "name": "Johanan",
+      "description": "One of the Benjaminites who came to David at Ziklag",
+      "summary": [
+        "One of the Benjaminite archers who came to David at Ziklag (1 Chronicles 12:1-4)."
+      ]
+    },
+    {
+      "key": "ywozaabaad@1Ch.12.4",
+      "name": "Jozabad",
+      "description": "The Gederathite, who came to David at Ziklag",
+      "summary": [
+        "Jozabad the Gederathite, one of the Benjaminite archers who came to David at Ziklag (1 Chronicles 12:1-4)."
+      ]
+    },
+    {
+      "key": "2aele3wwzay@1Ch.12.5",
+      "name": "Eluzai",
+      "description": "One of the Benjaminites who came to David at Ziklag",
+      "summary": [
+        "One of the Benjaminite archers who came to David at Ziklag (1 Chronicles 12:1-2, 5)."
+      ]
+    },
+    {
+      "key": "yereemwot@1Ch.12.5",
+      "name": "Jerimoth",
+      "description": "One of the Benjaminites who came to David at Ziklag",
+      "summary": [
+        "One of the Benjaminite archers who came to David at Ziklag (1 Chronicles 12:1-2, 5)."
+      ]
+    },
+    {
+      "key": "bba3aleyaah@1Ch.12.5",
+      "name": "Bealiah",
+      "description": "One of the Benjaminites who came to David at Ziklag",
+      "summary": [
+        "One of the Benjaminite archers who came to David at Ziklag (1 Chronicles 12:1-2, 5)."
+      ]
+    },
+    {
+      "key": "xemareyaahww@1Ch.12.5",
+      "name": "Shemariah",
+      "description": "One of the Benjaminites who came to David at Ziklag",
+      "summary": [
+        "One of the Benjaminite archers who came to David at Ziklag (1 Chronicles 12:1-2, 5)."
+      ]
+    },
+    {
+      "key": "xepa6eyaahww@1Ch.12.5",
+      "name": "Shephatiah",
+      "description": "The Haruphite, who came to David at Ziklag",
+      "summary": [
+        "Shephatiah the Haruphite, one of the Benjaminite archers who came to David at Ziklag (1 Chronicles 12:1-2, 5)."
+      ]
+    },
+    {
+      "key": "2aeleqaanaah@1Ch.12.6",
+      "name": "Elkanah",
+      "description": "One of the Korahites who came to David at Ziklag",
+      "summary": [
+        "One of \"the Korahites\", Elkanah, Isshiah, Azarel, Joezer and Jashobeam, named among those who came to David at Ziklag (1 Chronicles 12:1, 6)."
+      ]
+    },
+    {
+      "key": "yixxiyyaahww@1Ch.12.6",
+      "name": "Isshiah",
+      "description": "One of the Korahites who came to David at Ziklag",
+      "summary": [
+        "One of the Korahites named among those who came to David at Ziklag (1 Chronicles 12:1, 6)."
+      ]
+    },
+    {
+      "key": "3eazare2eel@1Ch.12.6",
+      "name": "Azarel",
+      "description": "One of the Korahites who came to David at Ziklag",
+      "summary": [
+        "One of the Korahites named among those who came to David at Ziklag (1 Chronicles 12:1, 6)."
+      ]
+    },
+    {
+      "key": "ywo3aezaer@1Ch.12.6",
+      "name": "Joezer",
+      "description": "One of the Korahites who came to David at Ziklag",
+      "summary": [
+        "One of the Korahites named among those who came to David at Ziklag (1 Chronicles 12:1, 6)."
+      ]
+    },
+    {
+      "key": "yaaxaobe3aam@1Ch.12.6",
+      "name": "Jashobeam",
+      "description": "One of the Korahites who came to David at Ziklag",
+      "summary": [
+        "One of the Korahites named among those who came to David at Ziklag (1 Chronicles 12:1, 6). He is not Jashobeam the Hachmonite, chief of the mighty men (11:11)."
+      ]
+    },
+    {
+      "key": "ywo3ee2laah@1Ch.12.7",
+      "name": "Joelah",
+      "description": "Son of Jeroham of Gedor, who came to David at Ziklag",
+      "summary": [
+        "Son of Jeroham of Gedor, with his brother Zebadiah one of those who came to David at Ziklag (1 Chronicles 12:1, 7)."
+      ]
+    },
+    {
+      "key": "zebadeyaahww@1Ch.12.7",
+      "name": "Zebadiah",
+      "description": "Son of Jeroham of Gedor, who came to David at Ziklag",
+      "summary": [
+        "Son of Jeroham of Gedor, with his brother Joelah one of those who came to David at Ziklag (1 Chronicles 12:1, 7)."
+      ]
+    },
+    {
+      "key": "yero7aam@1Ch.12.7",
+      "name": "Jeroham",
+      "description": "Of Gedor, father of Joelah and Zebadiah who came to David at Ziklag",
+      "summary": [
+        "Father of Joelah and Zebadiah, of Gedor, who came to David at Ziklag (1 Chronicles 12:7)."
+      ]
+    },
+    {
+      "key": "3eezaer@1Ch.12.9",
+      "name": "Ezer",
+      "description": "Chief of the Gadites who came over to David in the wilderness",
+      "summary": [
+        "First of the eleven Gadites who went over to David at the stronghold in the wilderness: mighty men, \"whose faces were the faces of lions\", swift as gazelles on the mountains, of whom the least was a match for a hundred and the greatest for a thousand. They crossed the Jordan in the first month when it was overflowing all its banks (1 Chronicles 12:8-15)."
+      ]
+    },
+    {
+      "key": "3obadeyaahww@1Ch.12.9",
+      "name": "Obadiah",
+      "description": "Second of the Gadites who came over to David in the wilderness",
+      "summary": [
+        "Second of the eleven Gadite captains who went over to David at the stronghold in the wilderness (1 Chronicles 12:8-9, 14)."
+      ]
+    },
+    {
+      "key": "2eaeliy2aab@1Ch.12.9",
+      "name": "Eliab",
+      "description": "Third of the Gadites who came over to David in the wilderness",
+      "summary": [
+        "Third of the eleven Gadite captains who went over to David at the stronghold in the wilderness (1 Chronicles 12:8-9, 14)."
+      ]
+    },
+    {
+      "key": "mixemannaah@1Ch.12.10",
+      "name": "Mishmannah",
+      "description": "Fourth of the Gadites who came over to David in the wilderness",
+      "summary": [
+        "Fourth of the eleven Gadite captains who went over to David at the stronghold in the wilderness (1 Chronicles 12:8, 10, 14)."
+      ]
+    },
+    {
+      "key": "yiremeyaahww@1Ch.12.10",
+      "name": "Jeremiah",
+      "description": "Fifth of the Gadites who came over to David in the wilderness",
+      "summary": [
+        "Fifth of the eleven Gadite captains who went over to David at the stronghold in the wilderness (1 Chronicles 12:8, 10, 14)."
+      ]
+    },
+    {
+      "key": "3attay@1Ch.12.11",
+      "name": "Attai",
+      "description": "Sixth of the Gadites who came over to David in the wilderness",
+      "summary": [
+        "Sixth of the eleven Gadite captains who went over to David at the stronghold in the wilderness (1 Chronicles 12:8, 11, 14)."
+      ]
+    },
+    {
+      "key": "2eaeliy2eel@1Ch.12.11",
+      "name": "Eliel",
+      "description": "Seventh of the Gadites who came over to David in the wilderness",
+      "summary": [
+        "Seventh of the eleven Gadite captains who went over to David at the stronghold in the wilderness (1 Chronicles 12:8, 11, 14)."
+      ]
+    },
+    {
+      "key": "yehwo7aanaan@1Ch.12.12",
+      "name": "Johanan",
+      "description": "Eighth of the Gadites who came over to David in the wilderness",
+      "summary": [
+        "Eighth of the eleven Gadite captains who went over to David at the stronghold in the wilderness (1 Chronicles 12:8, 12, 14)."
+      ]
+    },
+    {
+      "key": "2aelezaabaad@1Ch.12.12",
+      "name": "Elzabad",
+      "description": "Ninth of the Gadites who came over to David in the wilderness",
+      "summary": [
+        "Ninth of the eleven Gadite captains who went over to David at the stronghold in the wilderness (1 Chronicles 12:8, 12, 14)."
+      ]
+    },
+    {
+      "key": "yiremeyaahww@1Ch.12.13",
+      "name": "Jeremiah",
+      "description": "Tenth of the Gadites who came over to David in the wilderness",
+      "summary": [
+        "Tenth of the eleven Gadite captains who went over to David at the stronghold in the wilderness (1 Chronicles 12:8, 13-14)."
+      ]
+    },
+    {
+      "key": "makebbannay@1Ch.12.13",
+      "name": "Machbannai",
+      "description": "Eleventh of the Gadites who came over to David in the wilderness",
+      "summary": [
+        "Eleventh of the eleven Gadite captains who went over to David at the stronghold in the wilderness (1 Chronicles 12:8, 13-14)."
+      ]
+    },
+    {
+      "key": "3eamaacay@1Ch.12.18",
+      "name": "Amasai",
+      "description": "Chief of the thirty, on whom the Spirit came when Benjamin and Judah came to David",
+      "summary": [
+        "When men of Benjamin and Judah came to David at the stronghold and he asked whether they came in peace, the Spirit clothed Amasai, chief of the thirty: \"Yours are we, David, and with you, son of Jesse! Peace, peace to you, and peace to your helpers, for your God helps you.\" David received them and made them captains of the band (1 Chronicles 12:16-18)."
+      ]
+    },
+    {
+      "key": "3adenaah@1Ch.12.20",
+      "name": "Adnah",
+      "description": "A chief of thousands of Manasseh who went over to David at Ziklag",
+      "summary": [
+        "First of the seven chiefs of thousands of Manasseh who went over to David as he went to Ziklag, after the Philistine lords sent him back from the battle against Saul. They helped him against the band of raiders, and were commanders in the army (1 Chronicles 12:19-21)."
+      ]
+    },
+    {
+      "key": "ywozaabaad@1Ch.12.20a",
+      "name": "Jozabad",
+      "description": "A chief of thousands of Manasseh who went over to David at Ziklag",
+      "summary": [
+        "One of the seven chiefs of thousands of Manasseh who went over to David as he went to Ziklag (1 Chronicles 12:19-21). The list names two men Jozabad."
+      ]
+    },
+    {
+      "key": "ywozaabaad@1Ch.12.20b",
+      "name": "Jozabad",
+      "description": "A second chief of thousands of Manasseh named Jozabad, who went over to David at Ziklag",
+      "summary": [
+        "One of the seven chiefs of thousands of Manasseh who went over to David as he went to Ziklag (1 Chronicles 12:19-21). The list names two men Jozabad."
+      ]
+    },
+    {
+      "key": "yediy3ea2eel@1Ch.12.20",
+      "name": "Jediael",
+      "description": "A chief of thousands of Manasseh who went over to David at Ziklag",
+      "summary": [
+        "One of the seven chiefs of thousands of Manasseh who went over to David as he went to Ziklag (1 Chronicles 12:19-21)."
+      ]
+    },
+    {
+      "key": "miykaa2eel@1Ch.12.20",
+      "name": "Michael",
+      "description": "A chief of thousands of Manasseh who went over to David at Ziklag",
+      "summary": [
+        "One of the seven chiefs of thousands of Manasseh who went over to David as he went to Ziklag (1 Chronicles 12:19-21)."
+      ]
+    },
+    {
+      "key": "2eaeliyhww@1Ch.12.20",
+      "name": "Elihu",
+      "description": "A chief of thousands of Manasseh who went over to David at Ziklag",
+      "summary": [
+        "One of the seven chiefs of thousands of Manasseh who went over to David as he went to Ziklag (1 Chronicles 12:19-21)."
+      ]
+    },
+    {
+      "key": "9illetay@1Ch.12.20",
+      "name": "Zillethai",
+      "description": "A chief of thousands of Manasseh who went over to David at Ziklag",
+      "summary": [
+        "Last of the seven chiefs of thousands of Manasseh who went over to David as he went to Ziklag (1 Chronicles 12:19-21)."
+      ]
+    },
+    {
+      "key": "miqelwot@1Ch.27.4",
+      "name": "Mikloth",
+      "description": "Leader in Dodai's division of the second month",
+      "summary": [
+        "\"Of his division Mikloth also was a leader\": in the division of the second month, under Dodai the Ahohite (1 Chronicles 27:4)."
+      ]
+    },
+    {
+      "key": "xamehwwt@1Ch.27.8",
+      "name": "Shamhuth",
+      "description": "The Izrahite, captain of the fifth month",
+      "summary": [
+        "Shamhuth the Izrahite, over the division of the fifth month (1 Chronicles 27:8). Most of the captains of the months are men of David's thirty; the text does not say whether he is Shammah the Harodite (Shammoth, 11:27)."
+      ]
+    },
+    {
+      "key": "2eaeliy3aezaer@1Ch.27.16",
+      "name": "Eliezer",
+      "description": "Son of Zichri, chief officer over Reuben under David",
+      "summary": [
+        "Son of Zichri, chief officer of the Reubenites, first of the leaders of the tribes of Israel under David (1 Chronicles 27:16)."
+      ]
+    },
+    {
+      "key": "zikeriy@1Ch.27.16",
+      "name": "Zichri",
+      "description": "Father of Eliezer, David's chief officer over Reuben",
+      "summary": [
+        "Father of Eliezer, chief officer of the Reubenites under David (1 Chronicles 27:16)."
+      ]
+    },
+    {
+      "key": "xepa6eyaahww@1Ch.27.16",
+      "name": "Shephatiah",
+      "description": "Son of Maacah, chief officer over Simeon under David",
+      "summary": [
+        "Son of Maacah, chief officer of the Simeonites under David (1 Chronicles 27:16)."
+      ]
+    },
+    {
+      "key": "ma3eakaah@1Ch.27.16",
+      "name": "Maacah",
+      "description": "Father of Shephatiah, David's chief officer over Simeon",
+      "summary": [
+        "Father of Shephatiah, chief officer of the Simeonites under David (1 Chronicles 27:16)."
+      ]
+    },
+    {
+      "key": "7eaxabeyaahww@1Ch.27.17",
+      "name": "Hashabiah",
+      "description": "Son of Kemuel, chief officer over Levi under David",
+      "summary": [
+        "Son of Kemuel, chief officer of the Levites under David, as Zadok was over Aaron (1 Chronicles 27:17)."
+      ]
+    },
+    {
+      "key": "qemww2eel@1Ch.27.17",
+      "name": "Kemuel",
+      "description": "Father of Hashabiah, David's chief officer over Levi",
+      "summary": [
+        "Father of Hashabiah, chief officer of the Levites under David (1 Chronicles 27:17)."
+      ]
+    },
+    {
+      "key": "3aomeriy@1Ch.27.18",
+      "name": "Omri",
+      "description": "Son of Michael, chief officer over Issachar under David",
+      "summary": [
+        "Son of Michael, chief officer of Issachar under David (1 Chronicles 27:18). He is not Omri king of Israel."
+      ]
+    },
+    {
+      "key": "miykaa2eel@1Ch.27.18",
+      "name": "Michael",
+      "description": "Father of Omri, David's chief officer over Issachar",
+      "summary": [
+        "Father of Omri, chief officer of Issachar under David (1 Chronicles 27:18)."
+      ]
+    },
+    {
+      "key": "yixema3eyaahww@1Ch.27.19",
+      "name": "Ishmaiah",
+      "description": "Son of Obadiah, chief officer over Zebulun under David",
+      "summary": [
+        "Son of Obadiah, chief officer of Zebulun under David (1 Chronicles 27:19)."
+      ]
+    },
+    {
+      "key": "3obadeyaahww@1Ch.27.19",
+      "name": "Obadiah",
+      "description": "Father of Ishmaiah, David's chief officer over Zebulun",
+      "summary": [
+        "Father of Ishmaiah, chief officer of Zebulun under David (1 Chronicles 27:19)."
+      ]
+    },
+    {
+      "key": "yereemwot@1Ch.27.19",
+      "name": "Jerimoth",
+      "description": "Son of Azriel, chief officer over Naphtali under David",
+      "summary": [
+        "Son of Azriel, chief officer of Naphtali under David (1 Chronicles 27:19)."
+      ]
+    },
+    {
+      "key": "3azeriy2eel@1Ch.27.19",
+      "name": "Azriel",
+      "description": "Father of Jerimoth, David's chief officer over Naphtali",
+      "summary": [
+        "Father of Jerimoth, chief officer of Naphtali under David (1 Chronicles 27:19)."
+      ]
+    },
+    {
+      "key": "hwoxee3a@1Ch.27.20",
+      "name": "Hoshea",
+      "description": "Son of Azaziah, chief officer over Ephraim under David",
+      "summary": [
+        "Son of Azaziah, chief officer of the sons of Ephraim under David (1 Chronicles 27:20)."
+      ]
+    },
+    {
+      "key": "3eazazeyaahww@1Ch.27.20",
+      "name": "Azaziah",
+      "description": "Father of Hoshea, David's chief officer over Ephraim",
+      "summary": [
+        "Father of Hoshea, chief officer of Ephraim under David (1 Chronicles 27:20)."
+      ]
+    },
+    {
+      "key": "ywo2eel@1Ch.27.20",
+      "name": "Joel",
+      "description": "Son of Pedaiah, chief officer over half Manasseh under David",
+      "summary": [
+        "Son of Pedaiah, chief officer of the half-tribe of Manasseh under David (1 Chronicles 27:20)."
+      ]
+    },
+    {
+      "key": "ppedaayaahww@1Ch.27.20",
+      "name": "Pedaiah",
+      "description": "Father of Joel, David's chief officer over half Manasseh",
+      "summary": [
+        "Father of Joel, chief officer of the half-tribe of Manasseh under David (1 Chronicles 27:20)."
+      ]
+    },
+    {
+      "key": "yiddwo@1Ch.27.21",
+      "name": "Iddo",
+      "description": "Son of Zechariah, chief officer over half Manasseh in Gilead under David",
+      "summary": [
+        "Son of Zechariah, chief officer of the half-tribe of Manasseh in Gilead under David (1 Chronicles 27:21)."
+      ]
+    },
+    {
+      "key": "zekareyaahww@1Ch.27.21",
+      "name": "Zechariah",
+      "description": "Father of Iddo, David's chief officer over Manasseh in Gilead",
+      "summary": [
+        "Father of Iddo, chief officer of the half-tribe of Manasseh in Gilead under David (1 Chronicles 27:21)."
+      ]
+    },
+    {
+      "key": "3eazare2eel@1Ch.27.22",
+      "name": "Azarel",
+      "description": "Son of Jeroham, chief officer over Dan under David",
+      "summary": [
+        "Son of Jeroham, chief officer of Dan, last of the leaders of the tribes of Israel under David (1 Chronicles 27:22)."
+      ]
+    },
+    {
+      "key": "yero7aam@1Ch.27.22",
+      "name": "Jeroham",
+      "description": "Father of Azarel, David's chief officer over Dan",
+      "summary": [
+        "Father of Azarel, chief officer of Dan under David (1 Chronicles 27:22)."
+      ]
+    },
+    {
+      "key": "3azemaawaet@1Ch.27.25",
+      "name": "Azmaveth",
+      "description": "Son of Adiel, over King David's treasuries",
+      "summary": [
+        "Son of Adiel, over the king's treasuries, first of the stewards of King David's property (1 Chronicles 27:25, 31)."
+      ]
+    },
+    {
+      "key": "3eadiy2eel@1Ch.27.25",
+      "name": "Adiel",
+      "description": "Father of Azmaveth, over David's treasuries",
+      "summary": [
+        "Father of Azmaveth, who was over King David's treasuries (1 Chronicles 27:25)."
+      ]
+    },
+    {
+      "key": "yehwonaataan@1Ch.27.25",
+      "name": "Jonathan",
+      "description": "Son of Uzziah, over David's storehouses in the country",
+      "summary": [
+        "Son of Uzziah, over King David's storehouses in the fields, the cities, the villages and the towers (1 Chronicles 27:25)."
+      ]
+    },
+    {
+      "key": "3uzziyyaahww@1Ch.27.25",
+      "name": "Uzziah",
+      "description": "Father of Jonathan, over David's storehouses in the country",
+      "summary": [
+        "Father of Jonathan, who was over King David's storehouses in the country (1 Chronicles 27:25). He is not Uzziah king of Judah."
+      ]
+    },
+    {
+      "key": "3aezeriy@1Ch.27.26",
+      "name": "Ezri",
+      "description": "Son of Chelub, over the tillers of David's fields",
+      "summary": [
+        "Son of Chelub, over those who did the work of the field, tilling the ground, for King David (1 Chronicles 27:26)."
+      ]
+    },
+    {
+      "key": "kkelwwb@1Ch.27.26",
+      "name": "Chelub",
+      "description": "Father of Ezri, over the tillers of David's fields",
+      "summary": [
+        "Father of Ezri, who was over the tillers of King David's fields (1 Chronicles 27:26). He is not Chelub the brother of Shuhah, of Judah (4:11)."
+      ]
+    },
+    {
+      "key": "xime3iy@1Ch.27.27",
+      "name": "Shimei",
+      "description": "The Ramathite, over David's vineyards",
+      "summary": [
+        "Shimei the Ramathite, over King David's vineyards (1 Chronicles 27:27)."
+      ]
+    },
+    {
+      "key": "zabeddiy@1Ch.27.27",
+      "name": "Zabdi",
+      "description": "The Shiphmite, over David's stores of wine",
+      "summary": [
+        "Zabdi the Shiphmite, over the produce of the vineyards for the stores of wine of King David (1 Chronicles 27:27)."
+      ]
+    },
+    {
+      "key": "bba3al-7aanaan@1Ch.27.28",
+      "name": "Baal-hanan",
+      "description": "The Gederite, over David's olive and sycamore trees in the Shephelah",
+      "summary": [
+        "Baal-hanan the Gederite, over King David's olive and sycamore trees in the Shephelah (1 Chronicles 27:28). He is not Baal-hanan king of Edom (Genesis 36:38)."
+      ]
+    },
+    {
+      "key": "ywo3aax@1Ch.27.28",
+      "name": "Joash",
+      "description": "Over David's stores of oil",
+      "summary": [
+        "Over King David's stores of oil (1 Chronicles 27:28)."
+      ]
+    },
+    {
+      "key": "xi6eray@1Ch.27.29",
+      "name": "Shitrai",
+      "description": "The Sharonite, over David's herds in Sharon",
+      "summary": [
+        "Shitrai the Sharonite, over King David's herds pasturing in Sharon (1 Chronicles 27:29)."
+      ]
+    },
+    {
+      "key": "xaapaa6@1Ch.27.29",
+      "name": "Shaphat",
+      "description": "Son of Adlai, over David's herds in the valleys",
+      "summary": [
+        "Son of Adlai, over King David's herds in the valleys (1 Chronicles 27:29)."
+      ]
+    },
+    {
+      "key": "3adelaay@1Ch.27.29",
+      "name": "Adlai",
+      "description": "Father of Shaphat, over David's herds in the valleys",
+      "summary": [
+        "Father of Shaphat, who was over King David's herds in the valleys (1 Chronicles 27:29)."
+      ]
+    },
+    {
+      "key": "2wobiyl@1Ch.27.30",
+      "name": "Obil",
+      "description": "The Ishmaelite, over David's camels",
+      "summary": [
+        "Obil the Ishmaelite, over King David's camels (1 Chronicles 27:30)."
+      ]
+    },
+    {
+      "key": "yae7eddeyaahww@1Ch.27.30",
+      "name": "Jehdeiah",
+      "description": "The Meronothite, over David's donkeys",
+      "summary": [
+        "Jehdeiah the Meronothite, over King David's female donkeys (1 Chronicles 27:30)."
+      ]
+    },
+    {
+      "key": "yaaziyz@1Ch.27.31",
+      "name": "Jaziz",
+      "description": "The Hagrite, over David's flocks",
+      "summary": [
+        "Jaziz the Hagrite, over King David's flocks (1 Chronicles 27:31)."
+      ]
+    },
+    {
+      "key": "ye7iy2eel@1Ch.27.32",
+      "name": "Jehiel",
+      "description": "Son of Hachmoni, who attended David's sons",
+      "summary": [
+        "Son of Hachmoni, who \"was with the king's sons\" (1 Chronicles 27:32)."
+      ]
+    },
+    {
+      "key": "7akemwoniy@1Ch.27.32",
+      "name": "Hachmoni",
+      "description": "Father of Jehiel, who attended David's sons",
+      "summary": [
+        "Father of Jehiel, who attended King David's sons (1 Chronicles 27:32). Jashobeam, chief of the mighty men, is \"the son of a Hachmonite\" (11:11)."
+      ]
+    },
+    {
+      "key": "yehwoyaadaa3@1Ch.27.34",
+      "name": "Jehoiada",
+      "description": "Son of Benaiah, David's counsellor after Ahithophel",
+      "summary": [
+        "Son of Benaiah. \"After Ahithophel were Jehoiada the son of Benaiah, and Abiathar\" as counsellors of King David (1 Chronicles 27:33-34)."
+      ]
+    },
+    {
+      "key": "bbenaayaahww@1Ch.27.34",
+      "name": "Benaiah",
+      "description": "Father of Jehoiada, David's counsellor after Ahithophel",
+      "summary": [
+        "Father of Jehoiada, a counsellor of King David after Ahithophel (1 Chronicles 27:34). The text does not say whether he is Benaiah son of Jehoiada, the captain of the guard."
+      ]
+    },
+    { "key": "3eadiynwo@2Sa.23.8", "name": "Adino", "note": "2 Samuel 23:8 says Josheb-basshebeth \"was Adino the Eznite\"; the verse is tagged to Jashobeam's record, and this one is left without words.", "description": "\"Adino the Eznite\", a name of Jashobeam, chief of David's mighty men: see Jashobeam", "summary": ["\"Josheb-basshebeth a Tahchemonite, chief of the captains: he was Adino the Eznite\" (2 Samuel 23:8). He is Jashobeam the Hachmonite of 1 Chronicles 11:11."] }
   ]
 }
