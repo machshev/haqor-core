@@ -34,7 +34,9 @@
     { "key": "wife-of-heli@Luk.1.5", "name": "wife of Heli", "note": "A wife TIPNR inferred for Heli, as mother of Mary and sister of Elizabeth, from Mary being Elizabeth's relative (Luke 1:36). No verse names Mary's mother." },
     { "key": "a-wife-of-josiah@1Ch.3.15", "name": "a wife of Josiah", "note": "A wife TIPNR inferred for Josiah as mother of Shallum, whom it kept apart from Jehoahaz. Shallum is Jehoahaz, the son of Hamutal (Jeremiah 22:11; 2 Kings 23:31)." },
     { "key": "husband-of-shimeath@2Ki.12.21", "name": "husband of Shimeath", "note": "A husband TIPNR inferred for Shimeath, as father of Jozacar. The text names Jozacar's mother alone (2 Kings 12:21; 2 Chronicles 24:26)." },
-    { "key": "father-of-tahpenes@1Ki.11.19", "name": "father of Tahpenes", "note": "A father TIPNR inferred for Tahpenes and her sister. The text calls them sisters (1 Kings 11:19) and names no father." }
+    { "key": "father-of-tahpenes@1Ki.11.19", "name": "father of Tahpenes", "note": "A father TIPNR inferred for Tahpenes and her sister. The text calls them sisters (1 Kings 11:19) and names no father." },
+    { "key": "a-wife-of-eliphaz@Gen.36.11", "name": "a wife of Eliphaz", "note": "A wife TIPNR inferred for Eliphaz, as mother of Teman, Omar, Zepho, Gatam, Kenaz and Korah. Genesis 36:11-12 names Timna alone, Amalek's mother." },
+    { "key": "husband-of-matred@Gen.36.39", "name": "husband of Matred", "note": "A husband TIPNR inferred for Matred, as father of Mehetabel. Genesis 36:39 calls Mehetabel \"the daughter of Matred, the daughter of Mezahab\"." }
   ],
   "people": [
     {
@@ -1002,7 +1004,13 @@
     { "key": "3aadaah@Gen.26.34", "name": "Adah", "names": [{"name": "Basemath", "kind": "also", "note": "Genesis 26:34, \"Basemath the daughter of Elon the Hittite\"; Genesis 36:2 names Elon's daughter Adah, and gives the name Basemath to Ishmael's daughter. The text does not explain the difference"}], "description": "Daughter of Elon the Hittite; wife of Esau, mother of Eliphaz" },
     { "key": "yehwwdiyt@Gen.26.34", "name": "Judith", "description": "Daughter of Beeri the Hittite; wife of Esau" },
     { "key": "2aoheaoliybaamaah@Gen.36.2", "name": "Oholibamah", "description": "Daughter of Anah; wife of Esau, mother of Jeush, Jalam and Korah" },
-    { "key": "2eaeliypaz@Gen.36.4", "name": "Eliphaz", "description": "Firstborn of Esau, by Adah; father of Teman and Amalek" },
+    {
+      "key": "2eaeliypaz@Gen.36.4",
+      "name": "Eliphaz",
+      "note": "TIPNR gave him a wife it inferred, as mother of his sons other than Amalek; the text does not name their mother, and she is dropped.",
+      "description": "Firstborn of Esau, by Adah; father of Teman and Amalek",
+      "unlink": [["partner", "a-wife-of-eliphaz@Gen.36.11"]]
+    },
     { "key": "re3ww2eel@Gen.36.4", "name": "Reuel", "description": "Son of Esau by Ishmael's daughter" },
     { "key": "ye3wwx@Gen.36.5", "name": "Jeush", "description": "Son of Esau by Oholibamah" },
     { "key": "ya3elaam@Gen.36.5", "name": "Jalam", "description": "Son of Esau by Oholibamah" },
@@ -1387,8 +1395,24 @@
     { "key": "bbileggaah@Neh.10.8", "name": "Bilgah", "names": [{"name": "Bilgai", "kind": "spelling", "note": "Nehemiah 10:8, among the priests who sealed the covenant, \"Maaziah, Bilgai, Shemaiah\"; the priestly houses of 12:5-6 run \"Maadiah, Bilgah, Shemaiah\""}] },
     { "key": "kkile2aab@2Sa.3.3", "name": "Chileab", "names": [{"name": "Daniel", "kind": "also", "note": "1 Chronicles 3:1, David's second son, by Abigail the Carmelite, whom 2 Samuel 3:3 names Chileab"}], "description": "David's second son, by Abigail the widow of Nabal; born in Hebron" },
     { "key": "dde3ww2eel@Num.1.14", "name": "Deuel", "names": [{"name": "Reuel", "kind": "spelling", "note": "Numbers 2:14, where 1:14, 7:42 and 10:20 have Deuel, the father of Eliasaph of Gad; the Hebrew letters d and r are alike"}] },
-    { "key": "ddiyxaan@Gen.36.21", "name": "Dishan", "names": [{"name": "Dishon", "kind": "spelling", "note": "1 Chronicles 1:42 in the Hebrew, of the father of Uz and Aran, whom Genesis 36:28 names Dishan"}] },
-    { "key": "ddiyxon@Gen.36.21", "name": "Dishon", "names": [{"name": "Dishan", "kind": "spelling", "note": "Genesis 36:26 in the Hebrew, of the father of Hemdan, whom 1 Chronicles 1:41 names Dishon"}] },
+    {
+      "key": "ddiyxaan@Gen.36.21",
+      "name": "Dishan",
+      "names": [{"name": "Dishon", "kind": "spelling", "note": "1 Chronicles 1:42 in the Hebrew, of the father of Uz and Aran, whom Genesis 36:28 names Dishan"}],
+      "description": "Son of Seir; a chief of the Horites, father of Uz and Aran",
+      "summary": [
+        "Son of Seir the Horite and a chief of the Horites, father of Uz and Aran (Genesis 36:21, 28, 30; 1 Chronicles 1:38, 42)."
+      ]
+    },
+    {
+      "key": "ddiyxon@Gen.36.21",
+      "name": "Dishon",
+      "names": [{"name": "Dishan", "kind": "spelling", "note": "Genesis 36:26 in the Hebrew, of the father of Hemdan, whom 1 Chronicles 1:41 names Dishon"}],
+      "description": "Son of Seir; a chief of the Horites",
+      "summary": [
+        "Son of Seir the Horite and a chief of the Horites (Genesis 36:21, 30; 1 Chronicles 1:38). TIPNR makes Hemdan, Eshban, Ithran and Cheran his sons: Genesis 36:26 writes their father Dishan, after Anah's son Dishon (36:25), and 1 Chronicles 1:41 Dishon, straight after \"the sons of Anah: Dishon\"."
+      ]
+    },
     { "key": "ddwodwo@2Sa.23.9", "name": "Dodo", "names": [{"name": "Dodai", "kind": "perhaps", "note": "1 Chronicles 27:4, \"Dodai the Ahohite\", over the division of the second month. Eleazar's father Dodo is also an Ahohite (2 Samuel 23:9; 1 Chronicles 11:12); the text does not say they are one man"}] },
     { "key": "2aebeyaasaap@Exo.6.24", "name": "Ebiasaph", "names": [{"name": "Abiasaph", "kind": "spelling", "note": "Exodus 6:24, a son of Korah"}, {"name": "Asaph", "kind": "spelling", "note": "the short form: 1 Chronicles 26:1, \"Kore, of the sons of Asaph\", a Korahite gatekeeper, where 9:19 has \"Kore, the son of Ebiasaph, the son of Korah\""}] },
     { "key": "2aele3aacaah@1Ch.8.37", "name": "Eleasah", "names": [] },
@@ -1413,7 +1437,15 @@
     },
     { "key": "ggeeraa2@1Ch.8.7", "name": "Gera", "names": [], "description": "Benjamite, of the sons of Ehud who were heads of houses at Geba", "unlink": [["father", "2eehwwd@Jdg.3.15"]], "link": [["father", "2eehwwd@Jdg.3.15", "?"]] },
     { "key": "ggeerexwon@Gen.46.11", "name": "Gershon", "names": [{"name": "Gershom", "kind": "spelling", "note": "in Chronicles (1 Chronicles 6:16-17; 15:7); Gershon in Genesis 46:11 and Numbers 3:17. Moses' son Gershom is another (Exodus 2:22)"}], "description": "Eldest son of Levi; his clan carried the curtains and coverings of the tabernacle" },
-    { "key": "headad@Gen.36.39", "name": "Hadad", "names": [{"name": "Hadar", "kind": "spelling", "note": "Genesis 36:39, where 1 Chronicles 1:50 has Hadad; the Hebrew letters d and r are alike"}] },
+    {
+      "key": "headad@Gen.36.39",
+      "name": "Hadad",
+      "names": [{"name": "Hadar", "kind": "spelling", "note": "Genesis 36:39, where 1 Chronicles 1:50 has Hadad; the Hebrew letters d and r are alike"}],
+      "description": "The last king of Edom in the list, of Pau, husband of Mehetabel",
+      "summary": [
+        "King of Edom after Baal-hanan; his city was Pau, and his wife was Mehetabel, the daughter of Matred, the daughter of Mezahab (Genesis 36:39; 1 Chronicles 1:50). Genesis writes his name Hadar and Chronicles Hadad, and the city Pau and Pai. Chronicles adds that he died, and turns to the chiefs of Edom (1 Chronicles 1:51)."
+      ]
+    },
     { "key": "7eagaabaah@Ezr.2.45", "name": "Hagabah", "names": [{"name": "Hagaba", "kind": "spelling", "note": "as some manuscripts and translations have it at Nehemiah 7:48"}] },
     {
       "key": "7are7as@2Ki.22.14",
@@ -1428,8 +1460,24 @@
     { "key": "senww2aah@1Ch.9.7", "name": "Hassenuah", "names": [] },
     { "key": "7aeledday@Zec.6.10", "name": "Heldai", "names": [{"name": "Helem", "kind": "also", "note": "Zechariah 6:14 names Helem, Tobijah and Jedaiah, where 6:10 names the same men Heldai, Tobijah and Jedaiah"}] },
     { "key": "7eelaeb@2Sa.23.29", "name": "Heleb", "names": [{"name": "Heled", "kind": "spelling", "note": "1 Chronicles 11:30, \"Heled the son of Baanah the Netophathite\", where 2 Samuel 23:29 has Heleb"}, {"name": "Heldai", "kind": "perhaps", "note": "1 Chronicles 27:15, \"Heldai the Netophathite\", captain for the twelfth month. Several of the captains are David's mighty men, and this one is of the same town; the text does not say he is Heleb"}] },
-    { "key": "heeymaam@Gen.36.22", "name": "Hemam", "names": [{"name": "Homam", "kind": "spelling", "note": "1 Chronicles 1:39, where Genesis 36:22 has Hemam"}] },
-    { "key": "7aemeddaan@Gen.36.26", "name": "Hemdan", "names": [{"name": "Hamran", "kind": "spelling", "note": "1 Chronicles 1:41, where Genesis 36:26 has Hemdan; the Hebrew letters d and r are alike"}] },
+    {
+      "key": "heeymaam@Gen.36.22",
+      "name": "Hemam",
+      "names": [{"name": "Homam", "kind": "spelling", "note": "1 Chronicles 1:39, where Genesis 36:22 has Hemam"}],
+      "description": "Son of Lotan the Horite",
+      "summary": [
+        "Son of Lotan, son of Seir, brother of Hori (Genesis 36:22). 1 Chronicles 1:39 writes the name Homam."
+      ]
+    },
+    {
+      "key": "7aemeddaan@Gen.36.26",
+      "name": "Hemdan",
+      "names": [{"name": "Hamran", "kind": "spelling", "note": "1 Chronicles 1:41, where Genesis 36:26 has Hemdan; the Hebrew letters d and r are alike"}],
+      "description": "Son of Dishon (Dishan) the Horite",
+      "summary": [
+        "First of the sons of Dishan (Genesis 36:26), Dishon in 1 Chronicles 1:41, where the name is written Hamran."
+      ]
+    },
     { "key": "ermhs@Rom.16.14", "name": "Hermes", "names": [], "description": "Greeted by Paul at Rome, named beside Hermas" },
     { "key": "ermas@Rom.16.14", "name": "Hermas", "names": [], "description": "Greeted by Paul at Rome, named beside Hermes" },
     {
@@ -5630,6 +5678,489 @@
       "description": "Daughter of Sanballat the Horonite, married to a grandson of Eliashib the high priest",
       "summary": [
         "One of the sons of Joiada, son of Eliashib the high priest, was son-in-law to Sanballat the Horonite; Nehemiah chased him away for defiling the priesthood (Nehemiah 13:28-29)."
+      ]
+    },
+    {
+      "key": "tteeymaan@Gen.36.11",
+      "name": "Teman",
+      "note": "His mother was TIPNR's inferred wife of Eliphaz, who is dropped.",
+      "description": "Firstborn of Eliphaz son of Esau; a chief of Edom",
+      "summary": [
+        "Firstborn of Eliphaz, Esau's son by Adah, and a chief of Edom (Genesis 36:11, 15; 1 Chronicles 1:36). A chief Teman is named again among the chiefs of Edom \"according to their places\" (Genesis 36:42; 1 Chronicles 1:53).",
+        "Husham the king came \"from the land of the Temanites\" (Genesis 36:34), and Job's friend Eliphaz was \"the Temanite\" (Job 2:11; 4:1; 15:1; 22:1; 42:7, 9); TIPNR tags those words as this record."
+      ],
+      "unlink": [["mother", "a-wife-of-eliphaz@Gen.36.11"]]
+    },
+    {
+      "key": "2womaar@Gen.36.11",
+      "name": "Omar",
+      "note": "His mother was TIPNR's inferred wife of Eliphaz, who is dropped.",
+      "description": "Son of Eliphaz son of Esau; a chief of Edom",
+      "summary": [
+        "Son of Eliphaz, Esau's son by Adah, and a chief of Edom (Genesis 36:11, 15; 1 Chronicles 1:36)."
+      ],
+      "unlink": [["mother", "a-wife-of-eliphaz@Gen.36.11"]]
+    },
+    {
+      "key": "9epwo@Gen.36.11",
+      "name": "Zepho",
+      "note": "His mother was TIPNR's inferred wife of Eliphaz, who is dropped.",
+      "description": "Son of Eliphaz son of Esau; a chief of Edom",
+      "summary": [
+        "Son of Eliphaz, Esau's son by Adah, and a chief of Edom (Genesis 36:11, 15). 1 Chronicles 1:36 writes the name Zephi."
+      ],
+      "unlink": [["mother", "a-wife-of-eliphaz@Gen.36.11"]]
+    },
+    {
+      "key": "gga3ettaam@Gen.36.11",
+      "name": "Gatam",
+      "note": "His mother was TIPNR's inferred wife of Eliphaz, who is dropped.",
+      "description": "Son of Eliphaz son of Esau; a chief of Edom",
+      "summary": [
+        "Son of Eliphaz, Esau's son by Adah, and a chief of Edom (Genesis 36:11, 16; 1 Chronicles 1:36)."
+      ],
+      "unlink": [["mother", "a-wife-of-eliphaz@Gen.36.11"]]
+    },
+    {
+      "key": "qenaz@Gen.36.11",
+      "name": "Kenaz",
+      "note": "His mother was TIPNR's inferred wife of Eliphaz, who is dropped.",
+      "description": "Son of Eliphaz son of Esau; a chief of Edom",
+      "summary": [
+        "Son of Eliphaz, Esau's son by Adah, and a chief of Edom (Genesis 36:11, 15; 1 Chronicles 1:36). A chief Kenaz is named again among the chiefs of Edom \"according to their places\" (Genesis 36:42; 1 Chronicles 1:53)."
+      ],
+      "unlink": [["mother", "a-wife-of-eliphaz@Gen.36.11"]]
+    },
+    {
+      "key": "qora7@Gen.36.16",
+      "name": "Korah",
+      "note": "His mother was TIPNR's inferred wife of Eliphaz, who is dropped.",
+      "description": "A chief of Edom named among the chiefs of Eliphaz",
+      "summary": [
+        "Chief Korah is named among \"the chiefs of Eliphaz in the land of Edom\" (Genesis 36:16), though he is not in the list of Eliphaz's sons (36:11-12). Esau's son by Oholibamah was also named Korah (36:5, 14, 18)."
+      ],
+      "unlink": [["mother", "a-wife-of-eliphaz@Gen.36.11"]]
+    },
+    {
+      "key": "3eamaaleeq@Gen.36.12",
+      "name": "Amalek",
+      "description": "Son of Eliphaz by Timna his concubine; a chief of Edom",
+      "summary": [
+        "Son of Eliphaz, Esau's son, by Timna his concubine, and a chief of Edom (Genesis 36:12, 16; 1 Chronicles 1:36). The text does not say whether the people Amalek, whom Israel fought in the wilderness (Exodus 17:8-16), were his descendants; the Amalekites were in the land already in Abram's day (Genesis 14:7)."
+      ]
+    },
+    {
+      "key": "ttimenaa3@Gen.36.12",
+      "name": "Timna",
+      "description": "Concubine of Eliphaz, mother of Amalek; sister of Lotan the Horite",
+      "summary": [
+        "Concubine of Eliphaz, Esau's son, to whom she bore Amalek (Genesis 36:12). Among the Horites, \"Lotan's sister was Timna\" (36:22; 1 Chronicles 1:39); TIPNR takes the two for one woman, and the text does not say so.",
+        "A chief Timna is named first among the chiefs of Edom \"according to their places\" (Genesis 36:40; 1 Chronicles 1:51), and 1 Chronicles 1:36 lists Timna among the sons of Eliphaz; TIPNR keeps those words with this record."
+      ]
+    },
+    {
+      "key": "na7at@Gen.36.13",
+      "name": "Nahath",
+      "description": "Son of Reuel son of Esau; a chief of Edom",
+      "summary": [
+        "Son of Reuel, Esau's son by Basemath, and a chief of Edom (Genesis 36:13, 17; 1 Chronicles 1:37)."
+      ]
+    },
+    {
+      "key": "zaera7@Gen.36.13",
+      "name": "Zerah",
+      "description": "Son of Reuel son of Esau; a chief of Edom",
+      "summary": [
+        "Son of Reuel, Esau's son by Basemath, and a chief of Edom (Genesis 36:13, 17; 1 Chronicles 1:37). The text does not say whether he is the Zerah of Bozrah whose son Jobab was king in Edom (36:33)."
+      ]
+    },
+    {
+      "key": "xammaah@Gen.36.13",
+      "name": "Shammah",
+      "description": "Son of Reuel son of Esau; a chief of Edom",
+      "summary": [
+        "Son of Reuel, Esau's son by Basemath, and a chief of Edom (Genesis 36:13, 17; 1 Chronicles 1:37)."
+      ]
+    },
+    {
+      "key": "mizzaah@Gen.36.13",
+      "name": "Mizzah",
+      "description": "Son of Reuel son of Esau; a chief of Edom",
+      "summary": [
+        "Son of Reuel, Esau's son by Basemath, and a chief of Edom (Genesis 36:13, 17; 1 Chronicles 1:37)."
+      ]
+    },
+    {
+      "key": "2eelwon@Gen.26.34",
+      "name": "Elon",
+      "description": "Elon the Hittite, father of Esau's wife",
+      "summary": [
+        "Elon the Hittite, whose daughter Esau married at forty: Basemath in Genesis 26:34, Adah in 36:2. TIPNR keeps one record for Esau's wife of those two names."
+      ]
+    },
+    {
+      "key": "bbe2eeriy@Gen.26.34",
+      "name": "Beeri",
+      "description": "Beeri the Hittite, father of Judith, Esau's wife",
+      "summary": [
+        "Beeri the Hittite, whose daughter Judith Esau married at forty; she and Basemath were a grief of spirit to Isaac and Rebekah (Genesis 26:34-35)."
+      ]
+    },
+    {
+      "key": "cee3iyr@Gen.36.20",
+      "name": "Seir",
+      "description": "Seir the Horite, father of the chiefs of the Horites in the land of Edom",
+      "summary": [
+        "Seir the Horite, the inhabitants of the land: his sons were Lotan, Shobal, Zibeon, Anah, Dishon, Ezer and Dishan, the chiefs of the Horites, the sons of Seir in the land of Edom (Genesis 36:20-21, 29-30; 1 Chronicles 1:38). Lotan's sister was Timna (36:22).",
+        "The Horites lived in Seir before; the sons of Esau dispossessed them and dwelt in their place (Deuteronomy 2:12, 22)."
+      ]
+    },
+    {
+      "key": "lwo6aan@Gen.36.20",
+      "name": "Lotan",
+      "description": "Son of Seir; a chief of the Horites",
+      "summary": [
+        "Son of Seir the Horite and a chief of the Horites, father of Hori and Hemam; his sister was Timna (Genesis 36:20, 22, 29; 1 Chronicles 1:38-39)."
+      ]
+    },
+    {
+      "key": "xwobaal@Gen.36.20",
+      "name": "Shobal",
+      "description": "Son of Seir; a chief of the Horites",
+      "summary": [
+        "Son of Seir the Horite and a chief of the Horites, father of Alvan, Manahath, Ebal, Shepho and Onam (Genesis 36:20, 23, 29; 1 Chronicles 1:38, 40)."
+      ]
+    },
+    {
+      "key": "9ibe3won@Gen.36.2",
+      "name": "Zibeon",
+      "description": "Son of Seir; a chief of the Horites, father of Aiah and Anah",
+      "summary": [
+        "Son of Seir the Horite and a chief of the Horites, father of Aiah and Anah (Genesis 36:20, 24, 29; 1 Chronicles 1:38, 40). His son Anah found the hot springs in the wilderness as he fed Zibeon's donkeys (Genesis 36:24).",
+        "Esau's wife Oholibamah is \"the daughter of Anah, the daughter of Zibeon the Hivite\" (Genesis 36:2, 14), where the second \"daughter\" may be said of Oholibamah."
+      ]
+    },
+    {
+      "key": "3eanaah@Gen.36.2",
+      "name": "Anah",
+      "description": "Son of Zibeon the Horite, who found the hot springs; father of Oholibamah",
+      "summary": [
+        "Son of Zibeon. He found the hot springs in the wilderness as he fed the donkeys of Zibeon his father (Genesis 36:24). His children were Dishon and Oholibamah, Esau's wife (36:2, 14, 18, 25; 1 Chronicles 1:41).",
+        "An Anah is also named among the sons of Seir and the chiefs of the Horites, beside Zibeon (Genesis 36:20, 29; 1 Chronicles 1:38). TIPNR keeps one record for both; the text does not say whether they are one man."
+      ]
+    },
+    {
+      "key": "2ayyaah@Gen.36.24",
+      "name": "Aiah",
+      "description": "Son of Zibeon the Horite",
+      "summary": [
+        "Son of Zibeon the Horite, brother of Anah (Genesis 36:24; 1 Chronicles 1:40, Ajah)."
+      ]
+    },
+    {
+      "key": "ddiyxon@Gen.36.25",
+      "name": "Dishon",
+      "description": "Son of Anah the Horite, brother of Oholibamah",
+      "summary": [
+        "Son of Anah the Horite and brother of Oholibamah, Esau's wife (Genesis 36:25; 1 Chronicles 1:41)."
+      ]
+    },
+    {
+      "key": "2ee9aer@Gen.36.21",
+      "name": "Ezer",
+      "description": "Son of Seir; a chief of the Horites",
+      "summary": [
+        "Son of Seir the Horite and a chief of the Horites, father of Bilhan, Zaavan and Akan (Genesis 36:21, 27, 30; 1 Chronicles 1:38, 42)."
+      ]
+    },
+    {
+      "key": "7oriy@Gen.14.6",
+      "name": "Hori",
+      "description": "Son of Lotan the Horite",
+      "summary": [
+        "Son of Lotan, son of Seir, brother of Hemam (Genesis 36:22; 1 Chronicles 1:39). TIPNR tags as this record the people the Horites too, whom Chedorlaomer struck in Mount Seir and the sons of Esau dispossessed (Genesis 14:6; 36:20-21, 29-30; Deuteronomy 2:12, 22)."
+      ]
+    },
+    {
+      "key": "3aleyaan@Gen.36.23",
+      "name": "Alvan",
+      "description": "Son of Shobal the Horite",
+      "summary": [
+        "Son of Shobal, son of Seir (Genesis 36:23). 1 Chronicles 1:40 writes the name Alian."
+      ]
+    },
+    {
+      "key": "maana7at@Gen.36.23",
+      "name": "Manahath",
+      "description": "Son of Shobal the Horite",
+      "summary": [
+        "Son of Shobal, son of Seir (Genesis 36:23; 1 Chronicles 1:40). TIPNR also tags as him the Manahathites of Judah (1 Chronicles 2:54)."
+      ]
+    },
+    {
+      "key": "3eeybaal@Gen.36.23",
+      "name": "Ebal",
+      "description": "Son of Shobal the Horite",
+      "summary": [
+        "Son of Shobal, son of Seir (Genesis 36:23; 1 Chronicles 1:40)."
+      ]
+    },
+    {
+      "key": "xepwo@Gen.36.23",
+      "name": "Shepho",
+      "description": "Son of Shobal the Horite",
+      "summary": [
+        "Son of Shobal, son of Seir (Genesis 36:23). 1 Chronicles 1:40 writes the name Shephi."
+      ]
+    },
+    {
+      "key": "2wonaam@Gen.36.23",
+      "name": "Onam",
+      "description": "Son of Shobal the Horite",
+      "summary": [
+        "Son of Shobal, son of Seir (Genesis 36:23; 1 Chronicles 1:40)."
+      ]
+    },
+    {
+      "key": "2aexebbaan@Gen.36.26",
+      "name": "Eshban",
+      "description": "Son of Dishon (Dishan) the Horite",
+      "summary": [
+        "Son of Dishan (Genesis 36:26), Dishon in 1 Chronicles 1:41."
+      ]
+    },
+    {
+      "key": "yiteraan@Gen.36.26",
+      "name": "Ithran",
+      "description": "Son of Dishon (Dishan) the Horite",
+      "summary": [
+        "Son of Dishan (Genesis 36:26), Dishon in 1 Chronicles 1:41."
+      ]
+    },
+    {
+      "key": "kkeraan@Gen.36.26",
+      "name": "Cheran",
+      "description": "Son of Dishon (Dishan) the Horite",
+      "summary": [
+        "Son of Dishan (Genesis 36:26), Dishon in 1 Chronicles 1:41."
+      ]
+    },
+    {
+      "key": "bbilehaan@Gen.36.27",
+      "name": "Bilhan",
+      "description": "Son of Ezer the Horite",
+      "summary": [
+        "Son of Ezer, son of Seir (Genesis 36:27; 1 Chronicles 1:42)."
+      ]
+    },
+    {
+      "key": "za3eawaan@Gen.36.27",
+      "name": "Zaavan",
+      "description": "Son of Ezer the Horite",
+      "summary": [
+        "Son of Ezer, son of Seir (Genesis 36:27; 1 Chronicles 1:42)."
+      ]
+    },
+    {
+      "key": "ya3eaqaan@Gen.36.27",
+      "name": "Akan",
+      "description": "Son of Ezer the Horite",
+      "summary": [
+        "Son of Ezer, son of Seir (Genesis 36:27). 1 Chronicles 1:42 has Jaakan (\"Zaavan, Jaakan\")."
+      ]
+    },
+    {
+      "key": "3ww9@Gen.36.28",
+      "name": "Uz",
+      "description": "Son of Dishan the Horite",
+      "summary": [
+        "Son of Dishan, son of Seir (Genesis 36:28; 1 Chronicles 1:42)."
+      ]
+    },
+    {
+      "key": "2earaan@Gen.36.28",
+      "name": "Aran",
+      "description": "Son of Dishan the Horite",
+      "summary": [
+        "Son of Dishan, son of Seir (Genesis 36:28; 1 Chronicles 1:42)."
+      ]
+    },
+    {
+      "key": "bbaela3@Gen.36.32",
+      "name": "Bela",
+      "description": "Son of Beor, the first king of Edom, of Dinhabah",
+      "summary": [
+        "Son of Beor, the first of the kings who reigned in Edom before any king reigned over Israel; his city was Dinhabah. Jobab son of Zerah reigned after him (Genesis 36:31-33; 1 Chronicles 1:43-44)."
+      ]
+    },
+    {
+      "key": "bbe3wor@Gen.36.32",
+      "name": "Beor",
+      "description": "Father of Bela, the first king of Edom",
+      "summary": [
+        "Father of Bela, the first king of Edom (Genesis 36:32; 1 Chronicles 1:43). The text does not join him to Beor the father of Balaam (Numbers 22:5)."
+      ]
+    },
+    {
+      "key": "ywobaab@Gen.36.33",
+      "name": "Jobab",
+      "description": "Son of Zerah of Bozrah, king of Edom after Bela",
+      "summary": [
+        "Son of Zerah of Bozrah, who reigned in Edom after Bela; Husham reigned after him (Genesis 36:33-34; 1 Chronicles 1:44-45)."
+      ]
+    },
+    {
+      "key": "zaera7@Gen.36.33",
+      "name": "Zerah",
+      "description": "Zerah of Bozrah, father of Jobab king of Edom",
+      "summary": [
+        "Of Bozrah, father of Jobab king of Edom (Genesis 36:33; 1 Chronicles 1:44). The text does not say whether he is Zerah son of Reuel, a chief of Edom (36:13, 17)."
+      ]
+    },
+    {
+      "key": "7uxaam@Gen.36.34",
+      "name": "Husham",
+      "description": "King of Edom after Jobab, of the land of the Temanites",
+      "summary": [
+        "Of the land of the Temanites, who reigned in Edom after Jobab; Hadad son of Bedad reigned after him (Genesis 36:34-35; 1 Chronicles 1:45-46)."
+      ]
+    },
+    {
+      "key": "headad@Gen.36.35",
+      "name": "Hadad",
+      "description": "Son of Bedad, king of Edom, who struck Midian in the field of Moab",
+      "summary": [
+        "Son of Bedad, who reigned in Edom after Husham. He struck Midian in the field of Moab; his city was Avith. Samlah reigned after him (Genesis 36:35-36; 1 Chronicles 1:46-47)."
+      ]
+    },
+    {
+      "key": "bbedad@Gen.36.35",
+      "name": "Bedad",
+      "description": "Father of Hadad king of Edom",
+      "summary": [
+        "Father of Hadad, king of Edom after Husham (Genesis 36:35; 1 Chronicles 1:46)."
+      ]
+    },
+    {
+      "key": "camelaah@Gen.36.36",
+      "name": "Samlah",
+      "description": "King of Edom after Hadad, of Masrekah",
+      "summary": [
+        "Of Masrekah, who reigned in Edom after Hadad son of Bedad; Shaul reigned after him (Genesis 36:36-37; 1 Chronicles 1:47-48)."
+      ]
+    },
+    {
+      "key": "xaa2wwl@Gen.36.37",
+      "name": "Shaul",
+      "description": "King of Edom after Samlah, of Rehoboth by the River",
+      "summary": [
+        "Of Rehoboth by the River, who reigned in Edom after Samlah; Baal-hanan son of Achbor reigned after him (Genesis 36:37-38; 1 Chronicles 1:48-49)."
+      ]
+    },
+    {
+      "key": "bba3al-7aanaan@Gen.36.38",
+      "name": "Baal-hanan",
+      "description": "Son of Achbor, king of Edom after Shaul",
+      "summary": [
+        "Son of Achbor, who reigned in Edom after Shaul. When he died, Hadad reigned in his place (Genesis 36:38-39; 1 Chronicles 1:49-50)."
+      ]
+    },
+    {
+      "key": "3akebbwor@Gen.36.38",
+      "name": "Achbor",
+      "description": "Father of Baal-hanan king of Edom",
+      "summary": [
+        "Father of Baal-hanan, king of Edom after Shaul (Genesis 36:38-39; 1 Chronicles 1:49)."
+      ]
+    },
+    {
+      "key": "meheey6abe2eel@Gen.36.39",
+      "name": "Mehetabel",
+      "note": "TIPNR gave her a father it inferred, as husband of Matred; the text calls her \"the daughter of Matred\", and the father is dropped.",
+      "description": "Wife of Hadad (Hadar) the last king of Edom",
+      "summary": [
+        "Wife of Hadar, king of Edom, \"the daughter of Matred, the daughter of Mezahab\" (Genesis 36:39; 1 Chronicles 1:50)."
+      ],
+      "links": [
+        ["mother", "ma6ereed@Gen.36.39", ""],
+        ["partner", "headad@Gen.36.39", ""]
+      ]
+    },
+    {
+      "key": "ma6ereed@Gen.36.39",
+      "name": "Matred",
+      "note": "TIPNR gave her a husband it inferred, as Mehetabel's father, who is dropped.",
+      "description": "Mother of Mehetabel, wife of the last king of Edom",
+      "summary": [
+        "Mehetabel, wife of Hadar king of Edom, is \"the daughter of Matred, the daughter of Mezahab\" (Genesis 36:39; 1 Chronicles 1:50)."
+      ],
+      "links": [
+        ["father", "meey-zaahaab@Gen.36.39", ""],
+        ["child", "meheey6abe2eel@Gen.36.39", ""]
+      ]
+    },
+    {
+      "key": "meey-zaahaab@Gen.36.39",
+      "name": "Mezahab",
+      "description": "Father of Matred, grandfather of Mehetabel",
+      "summary": [
+        "\"Mehetabel, the daughter of Matred, the daughter of Mezahab\" (Genesis 36:39; 1 Chronicles 1:50). The name means \"waters of gold\"."
+      ]
+    },
+    {
+      "key": "3alewaah@Gen.36.40",
+      "name": "Alvah",
+      "description": "A chief of Edom, of the chiefs named by their places",
+      "summary": [
+        "One of the chiefs of Esau \"according to their families, by their places, by their names\" (Genesis 36:40). 1 Chronicles 1:51 writes the name Aliah."
+      ]
+    },
+    {
+      "key": "yeteet@Gen.36.40",
+      "name": "Jetheth",
+      "description": "A chief of Edom, of the chiefs named by their places",
+      "summary": [
+        "One of the chiefs of Esau \"according to their families, by their places, by their names\" (Genesis 36:40; 1 Chronicles 1:51)."
+      ]
+    },
+    {
+      "key": "2eelaah@Gen.36.41",
+      "name": "Elah",
+      "description": "A chief of Edom, of the chiefs named by their places",
+      "summary": [
+        "One of the chiefs of Esau \"according to their families, by their places, by their names\" (Genesis 36:41; 1 Chronicles 1:52)."
+      ]
+    },
+    {
+      "key": "ppiynon@Gen.36.41",
+      "name": "Pinon",
+      "description": "A chief of Edom, of the chiefs named by their places",
+      "summary": [
+        "One of the chiefs of Esau \"according to their families, by their places, by their names\" (Genesis 36:41; 1 Chronicles 1:52)."
+      ]
+    },
+    {
+      "key": "mibe9aar@Gen.36.42",
+      "name": "Mibzar",
+      "description": "A chief of Edom, of the chiefs named by their places",
+      "summary": [
+        "One of the chiefs of Esau \"according to their families, by their places, by their names\" (Genesis 36:42; 1 Chronicles 1:53)."
+      ]
+    },
+    {
+      "key": "mageddiy2eel@Gen.36.43",
+      "name": "Magdiel",
+      "description": "A chief of Edom, of the chiefs named by their places",
+      "summary": [
+        "One of the chiefs of Esau \"according to their families, by their places, by their names\" (Genesis 36:43; 1 Chronicles 1:54)."
+      ]
+    },
+    {
+      "key": "3iyraam@Gen.36.43",
+      "name": "Iram",
+      "description": "A chief of Edom, of the chiefs named by their places",
+      "summary": [
+        "The last of the chiefs of Edom \"according to their dwelling places in the land of their possession\" (Genesis 36:43; 1 Chronicles 1:54)."
       ]
     }
   ]

@@ -389,13 +389,18 @@ children, Baruch and Seraiah, Huldah's husband, Zephaniah's line.
 The kings, princes and officials of the nations the text names are described
 by hand, with their families: Aram of Damascus and Zobah, Hamath, Tyre,
 Ammon, Moab, Midian, Amalek, the Amorites beyond the Jordan, Gath and Gerar,
-the kings of Genesis 14, Egypt and Cush, Assyria, Babylon with the court of
+the kings of Genesis 14, Edom with the Horites of Genesis 36, Egypt and Cush, Assyria, Babylon with the court of
 Daniel, and Persia with the court of Esther and the officials of Ezra and
 Nehemiah.
 
 - **Shimeath's husband** is not named. TIPNR made one, as father of Jozacar,
   who killed King Joash; the text names his mother alone, "Shimeath the
   Ammonitess" (2 Kings 12:21; 2 Chronicles 24:26). The husband is dropped.
+- **Eliphaz's wife and Matred's husband** are not named. TIPNR made a
+  wife of Eliphaz as mother of all his sons but Amalek, whose mother Timna is
+  the one named (Genesis 36:11-12), and a husband of Matred as father of
+  Mehetabel, "the daughter of Matred, the daughter of Mezahab" (36:39). Both
+  are dropped.
 - **Ariel** (2 Samuel 23:20) was dated to the exile and return; the two
   "ariels of Moab" Benaiah struck down are of David's day.
 - **Tahpenes** and her sister had a father TIPNR inferred to join them; the
@@ -433,4 +438,7 @@ David's host, and Achish son of Maacah of Solomon's third year (1 Kings
 sheltered Hadad (1 Kings 11:18-22); and Hophra keeps the Pharaoh of Ezekiel
 29-32, whom the text does not name. The three records of Nahash of Ammon
 (Saul's enemy, Hanun's father, Shobi's father) stay three; the text does not
-join them.
+join them. In Genesis 36 TIPNR keeps one record for Timna the concubine of
+Eliphaz and Timna the sister of Lotan (36:12, 22), and one for Anah son of
+Zibeon and Anah son of Seir (36:20, 24).
+
