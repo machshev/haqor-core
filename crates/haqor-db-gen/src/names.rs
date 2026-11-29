@@ -573,9 +573,16 @@ fn link_lands(path: &Path, records: &mut [Value]) -> Result<usize> {
                 let (place_id, person_id) =
                     (records[place]["id"].clone(), records[other]["id"].clone());
                 let mut links = vec![(place, serde_json::json!([relation, person_id, ""]))];
-                if relation == "founder" {
-                    links.push((other, serde_json::json!(["child", place_id, "f"])));
-                }
+                // The person points back: a founder as TIPNR has it (the land a
+                // child, flagged `f`), an inhabitant by a link of Haqor's own.
+                links.push((
+                    other,
+                    if relation == "founder" {
+                        serde_json::json!(["child", place_id, "f"])
+                    } else {
+                        serde_json::json!(["land", place_id, ""])
+                    },
+                ));
                 for (from, link) in links {
                     let of = records[from]["links"]
                         .as_array_mut()
@@ -1429,14 +1436,17 @@ mod tests {
         let mut records = people.clone();
         amend_records(&path, &mut records).unwrap();
         assert_eq!(records[2]["description"], "Land of a people of Genesis 10");
-        assert_eq!(link_lands(&path, &mut records).unwrap(), 3);
-        // A founder's page reaches the land; a people living there is the
-        // place's alone.
+        assert_eq!(link_lands(&path, &mut records).unwrap(), 4);
+        // Both reach the land from their own pages: a founder as its
+        // father, a people living there by their own link.
         assert_eq!(
             records[0]["links"],
             serde_json::json!([["father", 1395, ""], ["child", 11001, "f"]])
         );
-        assert_eq!(records[1]["links"], serde_json::json!([]));
+        assert_eq!(
+            records[1]["links"],
+            serde_json::json!([["land", 11001, ""]])
+        );
         assert_eq!(
             records[2]["links"],
             serde_json::json!([["founder", 977, ""], ["inhabitant", 1416, ""]])

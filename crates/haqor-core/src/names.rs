@@ -78,8 +78,8 @@ pub struct NameForm {
 /// A link from one record to another.
 #[derive(Clone, Debug, PartialEq)]
 pub struct NameLink {
-    /// `father`, `mother`, `sibling`, `partner`, `child`, `founder` or
-    /// `inhabitant`.
+    /// `father`, `mother`, `sibling`, `partner`, `child`, `founder`,
+    /// `inhabitant` or, from a people to the place they lived in, `land`.
     pub relation: String,
     /// `a` (an ancestor rather than a parent), `d` (a people descended from
     /// them), `f` (a founder), `?` (uncertain), `m` (a maker rather than a

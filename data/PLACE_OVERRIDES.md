@@ -118,8 +118,9 @@ not: `key` and `name` are the place record's, checked as an entry's are;
 `founders` the keys of the person records the land is named for (Media and
 Madai), and `inhabitants` those of a people who lived in a place not named
 for them (Jerusalem and the Jebusites). The place's page then shows the
-people ("Founded by", "People of the place"), and a founder's page the land
-among those descended from him, as TIPNR has Cyprus under the Kittim. `note`
+people ("Founded by", "People of the place"), a founder's page the land
+among those descended from him, as TIPNR has Cyprus under the Kittim, and an
+inhabitant's page the land they "Dwelt in" (a `land` link, Haqor's own). `note`
 gives the evidence. A build fails if the key is no place's, the name
 differs, a person's key is no person's, or an entry names no people.
 
