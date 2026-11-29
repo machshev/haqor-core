@@ -87,6 +87,10 @@ The Genesis review covers each word in the reader’s Hebrew verse numbering. Ea
 
 The [Genesis missing-entry report](genesis-missing-entries.tsv) groups occurrences by the article and lexeme they need. Word indices and verse positions start at zero. A missing lexeme has a reserved index after the article’s current words. When adding it, check that the final index matches the verse packets. The report also lists published names whose root remains unassigned. A root marked `filing key` identifies the form under which the occurrence is filed while its derivation is uncertain.
 
+## Exodus word links
+
+The [Exodus missing-entry report](exodus-missing-entries.tsv) lists each pending article or lexeme with its reserved zero-based word index and every affected Hebrew position. To locate an occurrence, open `src_texts/Haqor-Review/ot/2/<chapter>/<verse>.json` and look for the listed `position`. Rows marked `Unassigned name root` already open a name article. Their occurrences use a provisional filing key until the derivation is established.
+
 ## People and places
 
 The verse reviewer identifies each explicit person or place at its source position. The packet includes existing occurrence tags, candidate records for matching names, and descriptions that distinguish namesakes. The reviewer selects a bearer by its stable record key and gives evidence from the verse. If the dataset lacks the bearer, the reviewer proposes a new person or place with a distinguishing description. An unresolved identity keeps the verse open. When resuming a queue created before identity review, the harness reopens completed verses and retains their word analyses.

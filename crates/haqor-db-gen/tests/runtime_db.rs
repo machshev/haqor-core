@@ -661,50 +661,55 @@ fn reviewed_translation_packets_round_trip_through_reader() {
     std::fs::copy(data_dir().join("haqor.db"), &output).expect("copying runtime fixture");
     gen_translation(&output, &src_texts(), &data_dir()).expect("refreshing runtime translations");
     let bible = Bible::open(&temp).expect("opening generated runtime");
-    // Genesis has a reviewed English rendering and a root/lexeme link for
+    // Both reviewed books have an English rendering and a root/lexeme link for
     // every source position, including readings with no generated analysis.
     let db = rusqlite::Connection::open(&output).unwrap();
     let mut counts = db.prepare(
         "SELECT count(*), count(i.lexeme), count(nullif(i.root,'')), count(nullif(i.entry_id,''))
          FROM word w LEFT JOIN word_info i USING(info_id) WHERE w.ref = ?1",
     ).unwrap();
-    let mut verse_total = 0;
-    let mut word_total = 0;
-    for chapter in 1..=50 {
-        for (verse, spans) in bible.chapter_translation(1, chapter).unwrap() {
-            let reference = pack_ref(1, chapter.into(), verse.into());
-            let (words, lexemes, roots, articles): (i64, i64, i64, i64) = counts
-                .query_row([reference], |r| {
-                    Ok((r.get(0)?, r.get(1)?, r.get(2)?, r.get(3)?))
-                })
-                .unwrap();
-            assert_eq!(
-                (lexemes, roots, articles),
-                (words, words, words),
-                "Gen {chapter}:{verse}"
-            );
-            let mut linked = vec![false; usize::try_from(words).unwrap()];
-            for span in spans {
-                let lexical = span.text.chars().any(char::is_alphanumeric);
-                if lexical || !span.words.is_empty() {
-                    assert!(
-                        lexical && span.words.len() == 1,
-                        "Gen {chapter}:{verse} {span:?}"
-                    );
-                    let owner = &span.words[0];
-                    assert_eq!((owner.chapter, owner.verse), (chapter, verse));
-                    linked[usize::from(owner.position)] = true;
+    for (book, name, chapters, expected) in [
+        (1, "Genesis", 50, (1533, 20614)),
+        (2, "Exodus", 40, (1213, 16714)),
+    ] {
+        let mut verse_total = 0;
+        let mut word_total = 0;
+        for chapter in 1..=chapters {
+            for (verse, spans) in bible.chapter_translation(book, chapter).unwrap() {
+                let reference = pack_ref(book.into(), chapter.into(), verse.into());
+                let (words, lexemes, roots, articles): (i64, i64, i64, i64) = counts
+                    .query_row([reference], |r| {
+                        Ok((r.get(0)?, r.get(1)?, r.get(2)?, r.get(3)?))
+                    })
+                    .unwrap();
+                assert_eq!(
+                    (lexemes, roots, articles),
+                    (words, words, words),
+                    "{name} {chapter}:{verse}"
+                );
+                let mut linked = vec![false; usize::try_from(words).unwrap()];
+                for span in spans {
+                    let lexical = span.text.chars().any(char::is_alphanumeric);
+                    if lexical || !span.words.is_empty() {
+                        assert!(
+                            lexical && span.words.len() == 1,
+                            "{name} {chapter}:{verse} {span:?}"
+                        );
+                        let owner = &span.words[0];
+                        assert_eq!((owner.chapter, owner.verse), (chapter, verse));
+                        linked[usize::from(owner.position)] = true;
+                    }
                 }
+                assert!(
+                    linked.iter().all(|covered| *covered),
+                    "{name} {chapter}:{verse}"
+                );
+                verse_total += 1;
+                word_total += words;
             }
-            assert!(
-                linked.iter().all(|covered| *covered),
-                "Gen {chapter}:{verse}"
-            );
-            verse_total += 1;
-            word_total += words;
         }
+        assert_eq!((verse_total, word_total), expected);
     }
-    assert_eq!((verse_total, word_total), (1533, 20614));
     let mut files = Vec::new();
     fn visit(dir: &Path, files: &mut Vec<PathBuf>) {
         for entry in std::fs::read_dir(dir).unwrap() {
