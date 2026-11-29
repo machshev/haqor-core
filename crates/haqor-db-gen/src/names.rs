@@ -1531,6 +1531,43 @@ mod tests {
             naamah.iter().all(|l| l.0 != "partner" && l.0 != "child"),
             "{naamah:?}"
         );
+        // Matthan fathered Jacob (Matthew 1:15), with no one between; Jeconiah
+        // fathered Shealtiel, and Shealtiel Zerubbabel (Matthew 1:12), whom
+        // 1 Chronicles 3:19 gives to Pedaiah. Mary's father is not named.
+        let jacob = links("Jacob", "Son of Matthan%");
+        assert_eq!(
+            jacob,
+            [
+                ("father".into(), "Matthan".into(), String::new()),
+                ("child".into(), "Joseph".into(), String::new()),
+            ]
+        );
+        let zerubbabel = links("Zerubbabel", "%governor of Judah%");
+        let fathers: Vec<&str> = zerubbabel
+            .iter()
+            .filter(|l| l.0 == "father")
+            .map(|l| l.1.as_str())
+            .collect();
+        assert_eq!(fathers, ["Shealtiel", "Pedaiah"]);
+        let jeconiah = links("Jehoiachin", "%carried to Babylon%");
+        assert_eq!(jeconiah.iter().filter(|l| l.0 == "child").count(), 8);
+        assert!(jeconiah.contains(&("child".into(), "Shealtiel".into(), String::new())));
+        let mary = links("Mary", "Mother of Jesus%");
+        assert!(mary.contains(&("father".into(), "Heli".into(), "?".into())));
+        assert!(mary.iter().all(|l| l.0 != "mother"), "{mary:?}");
+        // Every descendant of David that TIPNR records is described by hand.
+        assert_eq!(
+            count(
+                "WITH RECURSIVE down(id) AS ( \
+                   SELECT entity_id FROM name_entity \
+                   WHERE description LIKE 'Youngest son of Jesse%' \
+                   UNION SELECT l.other_id FROM down \
+                   JOIN name_link l ON l.entity_id = down.id AND l.relation = 'child') \
+                 SELECT count(*) FROM name_entity WHERE entity_id IN down \
+                 AND description LIKE '% living at the time %'"
+            ),
+            0
+        );
 
         // Bethlehem of Judah is on the map, south of Jerusalem.
         let (latitude, longitude): (f64, f64) = db

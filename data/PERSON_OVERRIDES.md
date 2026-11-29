@@ -216,3 +216,62 @@ Jesus: the text calls him a type of him, and Jesus "the last Adam" (Romans
 5:14; 1 Corinthians 15:45), and Jesus is Adam's descendant (Luke
 3:23-38). Both summaries say so.
 
+
+## David to Jesus
+
+Every descendant of David that TIPNR records is described by hand: David's
+sons, the kings of Judah from Solomon to Zedekiah with their wives, mothers
+and brothers, the house of Jeconiah to the end of 1 Chronicles 3, and the two
+lines down to Joseph and Mary, Matthew's from Solomon and Luke's from Nathan.
+
+- **Matthan and Jacob** had nine unnamed generations put between them,
+  "inferred from the number of generations in Luke 3". Matthew 1:15 says
+  "Matthan fathered Jacob", and 1:17 counts the generations. Jacob is linked
+  as Matthan's son, and the nine records are left without links.
+- **Jeconiah's sons** are the seven of 1 Chronicles 3:17-18. TIPNR made
+  Shealtiel his son uncertainly and the other six sons of Shealtiel; Matthew
+  1:12 says Jeconiah fathered Shealtiel, and the list is headed "the sons of
+  Jeconiah".
+- **Zerubbabel** had Pedaiah alone for a father, from 1 Chronicles 3:19.
+  Everywhere else he is the son of Shealtiel (Ezra 3:2; Haggai 1:1; Matthew
+  1:12). Both are linked, Shealtiel first, and the summaries say what each
+  text has.
+- **Luke's Shealtiel and Zerubbabel** (Luke 3:27, "of Neri") are records
+  apart from Jeconiah's son and grandson, as TIPNR has them. The text does
+  not say whether they are the same two men; each summary gives both sides.
+- **Mary's parents** are not named. TIPNR made Heli her father, by an
+  unnamed wife it makes Elizabeth's sister, with Salome a second daughter.
+  Luke 3:23 writes "Joseph, of Heli". Heli is kept as Mary's father, marked
+  uncertain, since Jesus is of David's seed according to the flesh (Romans
+  1:3) and Luke's line is the one that could be hers; the wife and Salome
+  are removed. Salome stays Mary's sister, uncertainly (John 19:25 beside
+  Mark 15:40).
+- **Alphaeus** was an uncertain son of Jacob and brother of Joseph. That is
+  Hegesippus on Clopas (Eusebius, Church History 3.11), with Clopas taken for
+  Alphaeus; the links are removed.
+- **Maacah, the mother of Abijah,** is "the daughter of Absalom" (2
+  Chronicles 11:20-21; Abishalom in 1 Kings 15:2, 10) and "Micaiah the
+  daughter of Uriel of Gibeah" (2 Chronicles 13:2). TIPNR joined the two by
+  making Absalom's daughter Tamar the wife of Uriel, as Josephus does
+  (Antiquities 8.10.1). Uriel stays her father; Tamar as his wife and her
+  mother is marked uncertain.
+- **Abihail** was made a wife of Rehoboam. 2 Chronicles 11:18-19 names one
+  wife there, Mahalath, the daughter of Jerimoth and of Abihail, and goes on
+  "she bore him sons".
+- **Jehosheba** had Athaliah for a mother and Zechariah for a son. She is the
+  daughter of King Jehoram and wife of Jehoiada (2 Kings 11:2; 2 Chronicles
+  22:11); the text names neither her mother nor Zechariah's, and both links
+  are marked uncertain.
+- **The sons of Hananiah** are Pelatiah and Jeshaiah. 1 Chronicles 3:21 goes
+  on "the sons of Rephaiah, the sons of Arnan, the sons of Obadiah, the sons
+  of Shecaniah" without saying whose sons those four were; TIPNR made them
+  Hananiah's, and the links are marked uncertain.
+- **Solomon's wife, Pharaoh's daughter,** had Tahpenes for a mother, who is
+  the queen of the Pharaoh that sheltered Hadad (1 Kings 11:19). **Jerimoth**,
+  David's son, had David's Jerusalem wives for a mother; he is in none of the
+  lists of David's sons. Both links are removed.
+- Matthew leaves out Ahaziah, Joash and Amaziah after Joram, and Jehoiakim
+  after Josiah (Matthew 1:8, 11); TIPNR's links follow Kings and are kept,
+  and the summaries of Jehoram, Josiah and Jehoiakim say so.
+- The names of Luke's line are TIPNR's (Josech, Joda, Joanan, Menna), where
+  the received text has Joseph, Judah, Joanna and Menan (Luke 3:26-27, 31).
