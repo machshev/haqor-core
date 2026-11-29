@@ -1,6 +1,67 @@
 {
   "book": 4,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and there",
+        "position": 0
+      },
+      {
+        "gloss": "we saw",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the Nephilim",
+        "position": 3
+      },
+      {
+        "gloss": "the sons",
+        "position": 4
+      },
+      {
+        "gloss": "of Anak",
+        "position": 5
+      },
+      {
+        "gloss": "are from",
+        "position": 6
+      },
+      {
+        "gloss": "the Nephilim",
+        "position": 7
+      },
+      {
+        "gloss": "and we were",
+        "position": 8
+      },
+      {
+        "gloss": "in our eyes",
+        "position": 9
+      },
+      {
+        "gloss": "like grasshoppers",
+        "position": 10
+      },
+      {
+        "gloss": "and thus",
+        "position": 11
+      },
+      {
+        "gloss": "we were",
+        "position": 12
+      },
+      {
+        "gloss": "in their eyes",
+        "position": 13
+      }
+    ],
+    "translation": "[and there|0] [we saw|1] {([object|2])} [the Nephilim|3] ([the sons|4] [of Anak|5] {[are|6]} [from|6] [the Nephilim|7]), [and we were|8] [in our eyes|9] [like grasshoppers|10], [and thus|11] [we were|12] [in their eyes|13].”"
+  },
   "source": "ot",
   "verse": 33,
   "words": [
@@ -42,7 +103,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +135,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the descendants of",
+        "gloss": "the sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -90,7 +151,7 @@
           "existing": "3eanaaq",
           "word": 0
         },
-        "gloss": "Anak",
+        "gloss": "of Anak",
         "language": "he",
         "lemma": "עֲנָק",
         "morph": "HNp",
@@ -106,7 +167,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "were from",
+        "gloss": "are from",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR",
@@ -154,7 +215,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "in own eyes our",
+        "gloss": "in our eyes",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HR/Ncbdc/Sp1cp",
@@ -218,7 +279,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "in view their",
+        "gloss": "in their eyes",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HR/Ncbdc/Sp3mp",

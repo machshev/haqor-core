@@ -1,6 +1,71 @@
 {
   "book": 4,
   "chapter": 21,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And vowed",
+        "position": 0
+      },
+      {
+        "gloss": "Israel",
+        "position": 1
+      },
+      {
+        "gloss": "a vow",
+        "position": 2
+      },
+      {
+        "gloss": "to Yahweh",
+        "position": 3
+      },
+      {
+        "gloss": "and they said",
+        "position": 4
+      },
+      {
+        "gloss": "If",
+        "position": 5
+      },
+      {
+        "gloss": "indeed",
+        "position": 6
+      },
+      {
+        "gloss": "you give",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "people",
+        "position": 9
+      },
+      {
+        "gloss": "this",
+        "position": 10
+      },
+      {
+        "gloss": "into my hand",
+        "position": 11
+      },
+      {
+        "gloss": "then I will devote to destruction",
+        "position": 12
+      },
+      {
+        "gloss": "object",
+        "position": 13
+      },
+      {
+        "gloss": "their cities",
+        "position": 14
+      }
+    ],
+    "translation": "[And|0] [Israel|1] [vowed|0] [a vow|2] [to Yahweh|3], [and they said|4], “[If|5] [you|7] [indeed|6] [give|7] [this|10] {([object|8])} [people|9] [into my hand|11], [then I will devote|12] {([object|13])} [their cities|14] [to destruction|12].”"
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "ndr",
           "word": 1
         },
-        "gloss": "and it vowed",
+        "gloss": "And vowed",
         "language": "he",
         "lemma": "נָדַר",
         "morph": "HC/Vqw3ms",
@@ -74,7 +139,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and it said",
+        "gloss": "and they said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -90,7 +155,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "If",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -106,7 +171,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "certainly if",
+        "gloss": "indeed",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqa",
@@ -122,7 +187,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "you will give",
+        "gloss": "you give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqi2ms",
@@ -138,7 +203,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +219,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "the people",
+        "gloss": "people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HTd/Ncmsa",
@@ -186,7 +251,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "in hand my",
+        "gloss": "into my hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc/Sp1cs",
@@ -202,7 +267,7 @@
           "existing": "7rm",
           "word": 1
         },
-        "gloss": "and I will totally destroy",
+        "gloss": "then I will devote to destruction",
         "language": "he",
         "lemma": "חָרַם",
         "morph": "HC/Vhq1cs",
@@ -218,7 +283,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -234,7 +299,7 @@
           "existing": "3yr",
           "word": 0
         },
-        "gloss": "cities their",
+        "gloss": "their cities",
         "language": "he",
         "lemma": "עִיר",
         "morph": "HNcfpc/Sp3mp",

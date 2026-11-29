@@ -1,6 +1,99 @@
 {
   "book": 4,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "let us pass",
+        "position": 0
+      },
+      {
+        "gloss": "Please",
+        "position": 1
+      },
+      {
+        "gloss": "through your land",
+        "position": 2
+      },
+      {
+        "gloss": "not",
+        "position": 3
+      },
+      {
+        "gloss": "We will pass over",
+        "position": 4
+      },
+      {
+        "gloss": "in a field",
+        "position": 5
+      },
+      {
+        "gloss": "or in a vineyard",
+        "position": 6
+      },
+      {
+        "gloss": "and not",
+        "position": 7
+      },
+      {
+        "gloss": "we will drink",
+        "position": 8
+      },
+      {
+        "gloss": "water of",
+        "position": 9
+      },
+      {
+        "gloss": "a well",
+        "position": 10
+      },
+      {
+        "gloss": "on the Highway",
+        "position": 11
+      },
+      {
+        "gloss": "King’s",
+        "position": 12
+      },
+      {
+        "gloss": "We will go",
+        "position": 13
+      },
+      {
+        "gloss": "not",
+        "position": 14
+      },
+      {
+        "gloss": "We will turn aside",
+        "position": 15
+      },
+      {
+        "gloss": "right",
+        "position": 16
+      },
+      {
+        "gloss": "or left",
+        "position": 17
+      },
+      {
+        "gloss": "until",
+        "position": 18
+      },
+      {
+        "gloss": "when",
+        "position": 19
+      },
+      {
+        "gloss": "we have passed over",
+        "position": 20
+      },
+      {
+        "gloss": "your border",
+        "position": 21
+      }
+    ],
+    "translation": "[Please|1] [let us pass|0] [through your land|2]. [We will|4] [not|3] [pass over|4] [in a field|5] [or in a vineyard|6], [and|7] [we will|8] [not|7] [drink|8] [water of|9] [a well|10]. [We will go|13] [on the|11] [King’s|12] [Highway|11]. [We will|15] [not|14] [turn aside|15] [right|16] [or left|17] [until|18] [when|19] [we have passed over|20] [your border|21].’”"
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -26,7 +119,7 @@
           "existing": "n2",
           "word": 0
         },
-        "gloss": "please",
+        "gloss": "Please",
         "language": "he",
         "lemma": "נָא",
         "morph": "HTj",
@@ -42,7 +135,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "in land your",
+        "gloss": "through your land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HR/Ncbsc/Sp2ms",
@@ -74,7 +167,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "we will pass",
+        "gloss": "We will pass over",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVqi1cp",
@@ -106,7 +199,7 @@
           "existing": "krm",
           "word": 0
         },
-        "gloss": "and in a vineyard",
+        "gloss": "or in a vineyard",
         "language": "he",
         "lemma": "כֶּרֶם",
         "morph": "HC/R/Ncbsa",
@@ -186,7 +279,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "the way of",
+        "gloss": "on the Highway",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HNcbsc",
@@ -202,7 +295,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king",
+        "gloss": "King’s",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -218,7 +311,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "we will go",
+        "gloss": "We will go",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqi1cp",
@@ -250,7 +343,7 @@
           "existing": "n6h",
           "word": 1
         },
-        "gloss": "we will turn aside",
+        "gloss": "We will turn aside",
         "language": "he",
         "lemma": "נָטָה",
         "morph": "HVqi1cp",
@@ -282,7 +375,7 @@
           "existing": "cm2l",
           "word": 0
         },
-        "gloss": "and left",
+        "gloss": "or left",
         "language": "he",
         "lemma": "שְׂמֹאל",
         "morph": "HC/Ncmsa",
@@ -314,7 +407,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "when",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -330,7 +423,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "we will pass through",
+        "gloss": "we have passed over",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVqi1cp",
@@ -346,7 +439,7 @@
           "existing": "gbl",
           "word": 0
         },
-        "gloss": "territory your",
+        "gloss": "your border",
         "language": "he",
         "lemma": "גְּבוּל",
         "morph": "HNcmsc/Sp2ms",

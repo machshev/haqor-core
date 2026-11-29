@@ -1,6 +1,63 @@
 {
   "book": 4,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And strip",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "Aaron",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "of his clothes",
+        "position": 4
+      },
+      {
+        "gloss": "and clothe with them",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "Eleazar",
+        "position": 7
+      },
+      {
+        "gloss": "his son",
+        "position": 8
+      },
+      {
+        "gloss": "And Aaron",
+        "position": 9
+      },
+      {
+        "gloss": "will be gathered",
+        "position": 10
+      },
+      {
+        "gloss": "and will die",
+        "position": 11
+      },
+      {
+        "gloss": "there",
+        "position": 12
+      }
+    ],
+    "translation": "[And strip|0] {([object|1])} [Aaron|2] {([object|3])} [of his clothes|4] [and clothe|5] {([object|6])} [Eleazar|7] [his son|8] [with them|5]. [And Aaron|9] [will be gathered|10] [and will die|11] [there|12].”"
+  },
   "source": "ot",
   "verse": 26,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "px6",
           "word": 0
         },
-        "gloss": "and strip off",
+        "gloss": "And strip",
         "language": "he",
         "lemma": "פָּשַׁט",
         "morph": "HC/Vhv2ms",
@@ -26,7 +83,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +115,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +131,7 @@
           "existing": "bgd",
           "word": 0
         },
-        "gloss": "garments his",
+        "gloss": "of his clothes",
         "language": "he",
         "lemma": "בֶּגֶד",
         "morph": "HNcmpc/Sp3ms",
@@ -90,7 +147,7 @@
           "existing": "lbx",
           "word": 0
         },
-        "gloss": "and you will clothe with them",
+        "gloss": "and clothe with them",
         "language": "he",
         "lemma": "לָבֵשׁ",
         "morph": "HC/Vhq2ms/Sp3mp",
@@ -106,7 +163,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +195,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son his",
+        "gloss": "his son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc/Sp3ms",
@@ -154,7 +211,7 @@
           "existing": "2ahearon",
           "word": 0
         },
-        "gloss": "and Aaron",
+        "gloss": "And Aaron",
         "language": "he",
         "lemma": "אַהֲרֹן",
         "morph": "HC/Np",
@@ -170,7 +227,7 @@
           "existing": "2sp",
           "word": 0
         },
-        "gloss": "he will be gathered",
+        "gloss": "will be gathered",
         "language": "he",
         "lemma": "אָסַף",
         "morph": "HVNi3ms",
@@ -186,7 +243,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "and he will die",
+        "gloss": "and will die",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HC/Vqq3ms",

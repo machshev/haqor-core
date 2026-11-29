@@ -1,6 +1,55 @@
 {
   "book": 4,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he saw",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the Kenite",
+        "position": 2
+      },
+      {
+        "gloss": "and he lifted up",
+        "position": 3
+      },
+      {
+        "gloss": "his oracle",
+        "position": 4
+      },
+      {
+        "gloss": "and said",
+        "position": 5
+      },
+      {
+        "gloss": "Secure",
+        "position": 6
+      },
+      {
+        "gloss": "is your dwelling",
+        "position": 7
+      },
+      {
+        "gloss": "and set",
+        "position": 8
+      },
+      {
+        "gloss": "in the rock",
+        "position": 9
+      },
+      {
+        "gloss": "is your nest",
+        "position": 10
+      }
+    ],
+    "translation": "[And he saw|0] {([object|1])} [the Kenite|2], [and he lifted up|3] [his oracle|4] [and said|5], “[Secure|6] {[is|7]} [your dwelling|7], [and set|8] [in the rock|9] {[is|10]} [your nest|10]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "and he saw",
+        "gloss": "And he saw",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/Vqw3ms",
@@ -26,7 +75,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +91,7 @@
           "existing": "qyny",
           "word": 0
         },
-        "gloss": "the Kenites",
+        "gloss": "the Kenite",
         "language": "he",
         "lemma": "קֵינִי",
         "morph": "HTd/Ngmsa",
@@ -74,7 +123,7 @@
           "existing": "mxl",
           "word": 1
         },
-        "gloss": "oracle his",
+        "gloss": "his oracle",
         "language": "he",
         "lemma": "מָשָׁל",
         "morph": "HNcmsc/Sp3ms",
@@ -90,7 +139,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "and said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -106,7 +155,7 @@
           "existing": "ytn",
           "word": 0
         },
-        "gloss": "is enduring",
+        "gloss": "Secure",
         "language": "he",
         "lemma": "אֵיתָן",
         "morph": "HAamsa",
@@ -122,7 +171,7 @@
           "existing": "yxb",
           "word": 1
         },
-        "gloss": "dwelling your",
+        "gloss": "is your dwelling",
         "language": "he",
         "lemma": "מוֹשָׁב",
         "morph": "HNcmsc/Sp2ms",
@@ -138,7 +187,7 @@
           "existing": "cwm",
           "word": 0
         },
-        "gloss": "and is set",
+        "gloss": "and set",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HC/Vqsmsa",
@@ -170,7 +219,7 @@
           "existing": "qnn",
           "word": 0
         },
-        "gloss": "nest your",
+        "gloss": "is your nest",
         "language": "he",
         "lemma": "קֵן",
         "morph": "HNcmsc/Sp2ms",

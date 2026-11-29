@@ -1,6 +1,63 @@
 {
   "book": 4,
   "chapter": 19,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he shall burn",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the heifer",
+        "position": 2
+      },
+      {
+        "gloss": "in his sight",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "its skin",
+        "position": 5
+      },
+      {
+        "gloss": "and",
+        "position": 6
+      },
+      {
+        "gloss": "its flesh",
+        "position": 7
+      },
+      {
+        "gloss": "and",
+        "position": 8
+      },
+      {
+        "gloss": "its blood",
+        "position": 9
+      },
+      {
+        "gloss": "with",
+        "position": 10
+      },
+      {
+        "gloss": "its dung",
+        "position": 11
+      },
+      {
+        "gloss": "he shall burn",
+        "position": 12
+      }
+    ],
+    "translation": "[And he shall burn|0] {([object|1])} [the heifer|2] [in his sight|3]; {([object|4])} [its skin|5] [and|6] [its flesh|7] [and|8] [its blood|9], [with|10] [its dung|11], [he shall burn|12]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "crp",
           "word": 0
         },
-        "gloss": "and he will burn",
+        "gloss": "And he shall burn",
         "language": "he",
         "lemma": "שָׂרַף",
         "morph": "HC/Vqq3ms",
@@ -26,7 +83,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +115,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "to eyes his",
+        "gloss": "in his sight",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HR/Ncbdc/Sp3ms",
@@ -74,7 +131,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +147,7 @@
           "existing": "3wr",
           "word": 1
         },
-        "gloss": "skin its",
+        "gloss": "its skin",
         "language": "he",
         "lemma": "עוֹר",
         "morph": "HNcmsc/Sp3fs",
@@ -106,7 +163,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -122,7 +179,7 @@
           "existing": "bcr",
           "word": 0
         },
-        "gloss": "flesh its",
+        "gloss": "its flesh",
         "language": "he",
         "lemma": "בָּשָׂר",
         "morph": "HNcmsc/Sp3fs",
@@ -138,7 +195,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -154,7 +211,7 @@
           "existing": "dm",
           "word": 0
         },
-        "gloss": "blood its",
+        "gloss": "its blood",
         "language": "he",
         "lemma": "דָּם",
         "morph": "HNcmsc/Sp3fs",
@@ -186,7 +243,7 @@
           "existing": "prx",
           "word": 1
         },
-        "gloss": "offal its",
+        "gloss": "its dung",
         "language": "he",
         "lemma": "פֶּרֶשׁ",
         "morph": "HNcmsc/Sp3fs",
@@ -202,7 +259,7 @@
           "existing": "crp",
           "word": 0
         },
-        "gloss": "he will burn",
+        "gloss": "he shall burn",
         "language": "he",
         "lemma": "שָׂרַף",
         "morph": "HVqi3ms",

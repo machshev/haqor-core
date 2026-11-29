@@ -1,6 +1,103 @@
 {
   "book": 4,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And came",
+        "position": 0
+      },
+      {
+        "gloss": "God",
+        "position": 1
+      },
+      {
+        "gloss": "to",
+        "position": 2
+      },
+      {
+        "gloss": "Balaam",
+        "position": 3
+      },
+      {
+        "gloss": "at night",
+        "position": 4
+      },
+      {
+        "gloss": "and said",
+        "position": 5
+      },
+      {
+        "gloss": "to him",
+        "position": 6
+      },
+      {
+        "gloss": "If",
+        "position": 7
+      },
+      {
+        "gloss": "to call",
+        "position": 8
+      },
+      {
+        "gloss": "for you",
+        "position": 9
+      },
+      {
+        "gloss": "have come",
+        "position": 10
+      },
+      {
+        "gloss": "the men",
+        "position": 11
+      },
+      {
+        "gloss": "rise",
+        "position": 12
+      },
+      {
+        "gloss": "go",
+        "position": 13
+      },
+      {
+        "gloss": "with them",
+        "position": 14
+      },
+      {
+        "gloss": "But only",
+        "position": 15
+      },
+      {
+        "gloss": "object",
+        "position": 16
+      },
+      {
+        "gloss": "the word",
+        "position": 17
+      },
+      {
+        "gloss": "that",
+        "position": 18
+      },
+      {
+        "gloss": "I speak",
+        "position": 19
+      },
+      {
+        "gloss": "to you",
+        "position": 20
+      },
+      {
+        "gloss": "it",
+        "position": 21
+      },
+      {
+        "gloss": "you shall do",
+        "position": 22
+      }
+    ],
+    "translation": "[And|0] [God|1] [came|0] [to|2] [Balaam|3] [at night|4] [and said|5] [to him|6], “[If|7] [the men|11] [have come|10] [to call|8] [for you|9], [rise|12], [go|13] [with them|14]. [But only|15] {([object|16])} [the word|17] [that|18] [I speak|19] [to you|20], [it|21] [you shall do|22].”"
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he came",
+        "gloss": "And came",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqw3ms",
@@ -74,7 +171,7 @@
           "existing": "lyl",
           "word": 0
         },
-        "gloss": "night",
+        "gloss": "at night",
         "language": "he",
         "lemma": "לַיְלָה",
         "morph": "HNcmsa",
@@ -90,7 +187,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "and said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -122,7 +219,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "If",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -138,7 +235,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "to summon",
+        "gloss": "to call",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HR/Vqc",
@@ -154,7 +251,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "you",
+        "gloss": "for you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2ms",
@@ -170,7 +267,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "they have come",
+        "gloss": "have come",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqp3cp",
@@ -202,7 +299,7 @@
           "existing": "qwm",
           "word": 0
         },
-        "gloss": "arise",
+        "gloss": "rise",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HVqv2ms",
@@ -250,7 +347,7 @@
           "existing": "2k",
           "word": 0
         },
-        "gloss": "and only",
+        "gloss": "But only",
         "language": "he",
         "lemma": "אַךְ",
         "morph": "HC/D",
@@ -266,7 +363,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -298,7 +395,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -314,7 +411,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "I will speak",
+        "gloss": "I speak",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpi1cs",
@@ -346,7 +443,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← it",
+        "gloss": "it",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3ms",
@@ -362,7 +459,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "you will do",
+        "gloss": "you shall do",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqi2ms",

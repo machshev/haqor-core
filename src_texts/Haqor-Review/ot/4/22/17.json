@@ -1,6 +1,75 @@
 {
   "book": 4,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "for",
+        "position": 0
+      },
+      {
+        "gloss": "indeed",
+        "position": 1
+      },
+      {
+        "gloss": "I will honor you",
+        "position": 2
+      },
+      {
+        "gloss": "greatly",
+        "position": 3
+      },
+      {
+        "gloss": "and all",
+        "position": 4
+      },
+      {
+        "gloss": "that",
+        "position": 5
+      },
+      {
+        "gloss": "you say",
+        "position": 6
+      },
+      {
+        "gloss": "to me",
+        "position": 7
+      },
+      {
+        "gloss": "I will do",
+        "position": 8
+      },
+      {
+        "gloss": "And come",
+        "position": 9
+      },
+      {
+        "gloss": "please",
+        "position": 10
+      },
+      {
+        "gloss": "curse",
+        "position": 11
+      },
+      {
+        "gloss": "for me",
+        "position": 12
+      },
+      {
+        "gloss": "object",
+        "position": 13
+      },
+      {
+        "gloss": "people",
+        "position": 14
+      },
+      {
+        "gloss": "this",
+        "position": 15
+      }
+    ],
+    "translation": "[for|0] [I will honor you|2] [indeed|1] [greatly|3], [and all|4] [that|5] [you say|6] [to me|7] [I will do|8]. [And|9] [please|10] [come|9], [curse|11] [this|15] {([object|13])} [people|14] [for me|12].’”"
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -26,7 +95,7 @@
           "existing": "kbd",
           "word": 1
         },
-        "gloss": "surely",
+        "gloss": "indeed",
         "language": "he",
         "lemma": "כָּבֵד",
         "morph": "HVpa",
@@ -58,7 +127,7 @@
           "existing": "m2d",
           "word": 0
         },
-        "gloss": "exceedingly",
+        "gloss": "greatly",
         "language": "he",
         "lemma": "מְאֹד",
         "morph": "HD",
@@ -106,7 +175,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "you will say",
+        "gloss": "you say",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqi2ms",
@@ -154,7 +223,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "and come !",
+        "gloss": "And come",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HC/Vqv2ms/Sh",
@@ -186,7 +255,7 @@
           "existing": "qbb",
           "word": 0
         },
-        "gloss": "curse !",
+        "gloss": "curse",
         "language": "he",
         "lemma": "קָבַב",
         "morph": "HVqv2ms/Sh",
@@ -218,7 +287,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -234,7 +303,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "the people",
+        "gloss": "people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HTd/Ncmsa",

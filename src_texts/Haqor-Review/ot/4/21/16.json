@@ -1,6 +1,67 @@
 {
   "book": 4,
   "chapter": 21,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And from there",
+        "position": 0
+      },
+      {
+        "gloss": "to Beer",
+        "position": 1
+      },
+      {
+        "gloss": "It",
+        "position": 2
+      },
+      {
+        "gloss": "is the well",
+        "position": 3
+      },
+      {
+        "gloss": "where",
+        "position": 4
+      },
+      {
+        "gloss": "said",
+        "position": 5
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 6
+      },
+      {
+        "gloss": "to Moses",
+        "position": 7
+      },
+      {
+        "gloss": "Gather",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "the people",
+        "position": 10
+      },
+      {
+        "gloss": "and I will give",
+        "position": 11
+      },
+      {
+        "gloss": "to them",
+        "position": 12
+      },
+      {
+        "gloss": "water",
+        "position": 13
+      }
+    ],
+    "translation": "[And from there|0] [to Beer|1]. [It|2] {[is|3]} [the well|3] [where|4] [Yahweh|6] [said|5] [to Moses|7], “[Gather|8] {([object|9])} [the people|10], [and I will give|11] [water|13] [to them|12].”"
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "xm",
           "word": 1
         },
-        "gloss": "and from there",
+        "gloss": "And from there",
         "language": "he",
         "lemma": "שָׁם",
         "morph": "HC/R/D",
@@ -28,7 +89,7 @@
           },
           "word": 0
         },
-        "gloss": "Beer towards",
+        "gloss": "to Beer",
         "language": "he",
         "lemma": "בְּאֵר",
         "morph": "HNp/Sd",
@@ -45,7 +106,7 @@
           "existing": "hw2",
           "word": 1
         },
-        "gloss": "that",
+        "gloss": "It",
         "language": "he",
         "lemma": "הִיא",
         "morph": "HPp3fs",
@@ -77,7 +138,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "where",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -93,7 +154,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "he said",
+        "gloss": "said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -141,7 +202,7 @@
           "existing": "2sp",
           "word": 0
         },
-        "gloss": "gather",
+        "gloss": "Gather",
         "language": "he",
         "lemma": "אָסַף",
         "morph": "HVqv2ms",
@@ -157,7 +218,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -189,7 +250,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "so let me give",
+        "gloss": "and I will give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqh1cs",

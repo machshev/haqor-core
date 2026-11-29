@@ -1,6 +1,87 @@
 {
   "book": 4,
   "chapter": 18,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And shall serve",
+        "position": 0
+      },
+      {
+        "gloss": "the Levite",
+        "position": 1
+      },
+      {
+        "gloss": "he",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "the service",
+        "position": 4
+      },
+      {
+        "gloss": "of the tent",
+        "position": 5
+      },
+      {
+        "gloss": "of meeting",
+        "position": 6
+      },
+      {
+        "gloss": "and they",
+        "position": 7
+      },
+      {
+        "gloss": "shall bear",
+        "position": 8
+      },
+      {
+        "gloss": "their iniquity",
+        "position": 9
+      },
+      {
+        "gloss": "It is a statute",
+        "position": 10
+      },
+      {
+        "gloss": "permanent",
+        "position": 11
+      },
+      {
+        "gloss": "for your generations",
+        "position": 12
+      },
+      {
+        "gloss": "and in the midst",
+        "position": 13
+      },
+      {
+        "gloss": "of the sons",
+        "position": 14
+      },
+      {
+        "gloss": "of Israel",
+        "position": 15
+      },
+      {
+        "gloss": "not",
+        "position": 16
+      },
+      {
+        "gloss": "they shall inherit",
+        "position": 17
+      },
+      {
+        "gloss": "an inheritance",
+        "position": 18
+      }
+    ],
+    "translation": "[And|0] [the Levite|1], [he|2] [shall serve|0] {([object|3])} [the service|4] [of the tent|5] [of meeting|6], [and they|7] [shall bear|8] [their iniquity|9]. {[It|10]} [is a|10] [permanent|11] [statute|10] [for your generations|12], [and in the midst|13] [of the sons|14] [of Israel|15] [they shall|17] [not|16] [inherit|17] [an inheritance|18]."
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "3bd",
           "word": 1
         },
-        "gloss": "and he will serve",
+        "gloss": "And shall serve",
         "language": "he",
         "lemma": "עָבַד",
         "morph": "HC/Vqq3ms",
@@ -26,7 +107,7 @@
           "existing": "lwh",
           "word": 5
         },
-        "gloss": "the Levites",
+        "gloss": "the Levite",
         "language": "he",
         "lemma": "לֵוִי",
         "morph": "HTd/Ngmsa",
@@ -58,7 +139,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +155,7 @@
           "existing": "3bd",
           "word": 2
         },
-        "gloss": "the service of",
+        "gloss": "the service",
         "language": "he",
         "lemma": "עֲבֹדָה",
         "morph": "HNcfsc",
@@ -90,7 +171,7 @@
           "existing": "2hl",
           "word": 0
         },
-        "gloss": "the tent of",
+        "gloss": "of the tent",
         "language": "he",
         "lemma": "אֹהֶל",
         "morph": "HNcmsc",
@@ -106,7 +187,7 @@
           "existing": "y3d",
           "word": 0
         },
-        "gloss": "meeting",
+        "gloss": "of meeting",
         "language": "he",
         "lemma": "מוֹעֵד",
         "morph": "HNcmsa",
@@ -138,7 +219,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "they will bear",
+        "gloss": "shall bear",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqi3mp",
@@ -154,7 +235,7 @@
           "existing": "3wh",
           "word": 0
         },
-        "gloss": "iniquity their",
+        "gloss": "their iniquity",
         "language": "he",
         "lemma": "עָוֺן",
         "morph": "HNcbsc/Sp3mp",
@@ -170,7 +251,7 @@
           "existing": "7qq",
           "word": 1
         },
-        "gloss": "a statute of",
+        "gloss": "It is a statute",
         "language": "he",
         "lemma": "חֻקָּה",
         "morph": "HNcbsc",
@@ -186,7 +267,7 @@
           "existing": "3lm",
           "word": 0
         },
-        "gloss": "perpetuity",
+        "gloss": "permanent",
         "language": "he",
         "lemma": "עוֹלָם",
         "morph": "HNcmsa",
@@ -202,7 +283,7 @@
           "existing": "dwr",
           "word": 0
         },
-        "gloss": "to generations your",
+        "gloss": "for your generations",
         "language": "he",
         "lemma": "דּוֹר",
         "morph": "HR/Ncmpc/Sp2mp",
@@ -218,7 +299,7 @@
           "existing": "twk",
           "word": 0
         },
-        "gloss": "and in among",
+        "gloss": "and in the midst",
         "language": "he",
         "lemma": "תָּוֶךְ",
         "morph": "HC/R/Ncmsc",
@@ -234,7 +315,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "of the sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -250,7 +331,7 @@
           "existing": "yiceraa2eel",
           "word": 0
         },
-        "gloss": "Israel",
+        "gloss": "of Israel",
         "language": "he",
         "lemma": "יִשְׂרָאֵל",
         "morph": "HNp",
@@ -282,7 +363,7 @@
           "existing": "n7l",
           "word": 2
         },
-        "gloss": "they will inherit",
+        "gloss": "they shall inherit",
         "language": "he",
         "lemma": "נָחַל",
         "morph": "HVqi3mp",

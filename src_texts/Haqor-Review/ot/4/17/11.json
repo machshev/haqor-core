@@ -1,6 +1,119 @@
 {
   "book": 4,
   "chapter": 17,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And said",
+        "position": 0
+      },
+      {
+        "gloss": "Moses",
+        "position": 1
+      },
+      {
+        "gloss": "to",
+        "position": 2
+      },
+      {
+        "gloss": "Aaron",
+        "position": 3
+      },
+      {
+        "gloss": "Take",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "the censer",
+        "position": 6
+      },
+      {
+        "gloss": "and put",
+        "position": 7
+      },
+      {
+        "gloss": "on it",
+        "position": 8
+      },
+      {
+        "gloss": "fire",
+        "position": 9
+      },
+      {
+        "gloss": "from upon",
+        "position": 10
+      },
+      {
+        "gloss": "the altar",
+        "position": 11
+      },
+      {
+        "gloss": "and set",
+        "position": 12
+      },
+      {
+        "gloss": "incense",
+        "position": 13
+      },
+      {
+        "gloss": "and bring it",
+        "position": 14
+      },
+      {
+        "gloss": "quickly",
+        "position": 15
+      },
+      {
+        "gloss": "to",
+        "position": 16
+      },
+      {
+        "gloss": "the congregation",
+        "position": 17
+      },
+      {
+        "gloss": "and make atonement",
+        "position": 18
+      },
+      {
+        "gloss": "for them",
+        "position": 19
+      },
+      {
+        "gloss": "for",
+        "position": 20
+      },
+      {
+        "gloss": "has gone out",
+        "position": 21
+      },
+      {
+        "gloss": "the wrath",
+        "position": 22
+      },
+      {
+        "gloss": "from before",
+        "position": 23
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 24
+      },
+      {
+        "gloss": "has begun",
+        "position": 25
+      },
+      {
+        "gloss": "The plague",
+        "position": 26
+      }
+    ],
+    "translation": "[And|0] [Moses|1] [said|0] [to|2] [Aaron|3], “[Take|4] {([object|5])} [the censer|6], [and put|7] [fire|9] [on it|8] [from upon|10] [the altar|11], [and set|12] [incense|13], [and bring|14] {[it|14]} [quickly|15] [to|16] [the congregation|17], [and make atonement|18] [for them|19], [for|20] [the wrath|22] [has gone out|21] [from before|23] [Yahweh|24]. [The plague|26] [has begun|25].”"
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +123,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -74,7 +187,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "take",
+        "gloss": "Take",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVqv2ms",
@@ -90,7 +203,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -170,7 +283,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "from on",
+        "gloss": "from upon",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/R",
@@ -234,7 +347,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "and take it",
+        "gloss": "and bring it",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HC/Vhv2ms",
@@ -314,7 +427,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on them",
+        "gloss": "for them",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp3mp",
@@ -346,7 +459,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "it has gone forth",
+        "gloss": "has gone out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HVqp3ms",
@@ -362,7 +475,7 @@
           "existing": "q9p",
           "word": 1
         },
-        "gloss": "wrath",
+        "gloss": "the wrath",
         "language": "he",
         "lemma": "קֶ֫צֶף",
         "morph": "HTd/Ncmsa",
@@ -378,7 +491,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "from to before",
+        "gloss": "from before",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/R/Ncbpc",
@@ -410,7 +523,7 @@
           "existing": "7ll",
           "word": 0
         },
-        "gloss": "it has begun",
+        "gloss": "has begun",
         "language": "he",
         "lemma": "חָלַל",
         "morph": "HVhp3ms",
@@ -426,7 +539,7 @@
           "existing": "ngp",
           "word": 1
         },
-        "gloss": "the plague",
+        "gloss": "The plague",
         "language": "he",
         "lemma": "נֶגֶף",
         "morph": "HTd/Ncmsa",

@@ -1,6 +1,59 @@
 {
   "book": 4,
   "chapter": 18,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you shall say",
+        "position": 0
+      },
+      {
+        "gloss": "to them",
+        "position": 1
+      },
+      {
+        "gloss": "When you lift up",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "its best part",
+        "position": 4
+      },
+      {
+        "gloss": "from it",
+        "position": 5
+      },
+      {
+        "gloss": "then it shall be reckoned",
+        "position": 6
+      },
+      {
+        "gloss": "to the Levites",
+        "position": 7
+      },
+      {
+        "gloss": "like produce of",
+        "position": 8
+      },
+      {
+        "gloss": "a threshing floor",
+        "position": 9
+      },
+      {
+        "gloss": "and like produce of",
+        "position": 10
+      },
+      {
+        "gloss": "a winepress",
+        "position": 11
+      }
+    ],
+    "translation": "[And you shall say|0] [to them|1], ‘[When you lift up|2] {([object|3])} [its best part|4] [from it|5], [then it shall be reckoned|6] [to the Levites|7] [like produce of|8] [a threshing floor|9] [and like produce of|10] [a winepress|11]."
+  },
   "source": "ot",
   "verse": 30,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and you will say",
+        "gloss": "And you shall say",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqq2ms",
@@ -42,7 +95,7 @@
           "existing": "rwm",
           "word": 0
         },
-        "gloss": "when offer up you",
+        "gloss": "When you lift up",
         "language": "he",
         "lemma": "רוּם",
         "morph": "HR/Vhc/Sp2mp",
@@ -58,7 +111,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +127,7 @@
           "existing": "7lb",
           "word": 0
         },
-        "gloss": "best of its",
+        "gloss": "its best part",
         "language": "he",
         "lemma": "חֵלֶב",
         "morph": "HNcmsc/Sp3ms",
@@ -106,7 +159,7 @@
           "existing": "7xb",
           "word": 0
         },
-        "gloss": "and it will be reckoned",
+        "gloss": "then it shall be reckoned",
         "language": "he",
         "lemma": "חָשַׁב",
         "morph": "HC/VNq3ms",
@@ -138,7 +191,7 @@
           "existing": "bw2",
           "word": 1
         },
-        "gloss": "like the produce of",
+        "gloss": "like produce of",
         "language": "he",
         "lemma": "תְּבוּאָה",
         "morph": "HR/Ncfsc",
@@ -170,7 +223,7 @@
           "existing": "bw2",
           "word": 1
         },
-        "gloss": "and like the produce of",
+        "gloss": "and like produce of",
         "language": "he",
         "lemma": "תְּבוּאָה",
         "morph": "HC/R/Ncfsc",
@@ -188,7 +241,7 @@
           },
           "word": 0
         },
-        "gloss": "a wine-press",
+        "gloss": "a winepress",
         "language": "he",
         "lemma": "יֶקֶב",
         "morph": "HNcmsa",

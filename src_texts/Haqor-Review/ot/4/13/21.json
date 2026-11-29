@@ -1,6 +1,51 @@
 {
   "book": 4,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And they went up",
+        "position": 0
+      },
+      {
+        "gloss": "and they explored",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the land",
+        "position": 3
+      },
+      {
+        "gloss": "from the wilderness",
+        "position": 4
+      },
+      {
+        "gloss": "of Zin",
+        "position": 5
+      },
+      {
+        "gloss": "up to",
+        "position": 6
+      },
+      {
+        "gloss": "Rehob",
+        "position": 7
+      },
+      {
+        "gloss": "toward Lebo",
+        "position": 8
+      },
+      {
+        "gloss": "Hamath",
+        "position": 9
+      }
+    ],
+    "translation": "[And they went up|0], [and they explored|1] {([object|2])} [the land|3] [from the wilderness|4] [of Zin|5] [up to|6] [Rehob|7], [toward Lebo|8] [Hamath|9]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "and they went up",
+        "gloss": "And they went up",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HC/Vqw3mp",
@@ -26,7 +71,7 @@
           "existing": "twr",
           "word": 0
         },
-        "gloss": "and they spied out",
+        "gloss": "and they explored",
         "language": "he",
         "lemma": "תּוּר",
         "morph": "HC/Vqw3mp",
@@ -42,7 +87,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +119,7 @@
           "existing": "dbr",
           "word": 2
         },
-        "gloss": "from the wilderness of",
+        "gloss": "from the wilderness",
         "language": "he",
         "lemma": "מִדְבָּר",
         "morph": "HR/Ncmsc",
@@ -92,7 +137,7 @@
           },
           "word": 0
         },
-        "gloss": "Zin",
+        "gloss": "of Zin",
         "language": "he",
         "lemma": "צִן",
         "morph": "HNp",
@@ -109,7 +154,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "up to",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -141,7 +186,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "Lebo",
+        "gloss": "toward Lebo",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HNp",

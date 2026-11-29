@@ -1,6 +1,51 @@
 {
   "book": 4,
   "chapter": 21,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "sang",
+        "position": 1
+      },
+      {
+        "gloss": "Israel",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "song",
+        "position": 4
+      },
+      {
+        "gloss": "this",
+        "position": 5
+      },
+      {
+        "gloss": "Spring up",
+        "position": 6
+      },
+      {
+        "gloss": "well",
+        "position": 7
+      },
+      {
+        "gloss": "Sing",
+        "position": 8
+      },
+      {
+        "gloss": "to it",
+        "position": 9
+      }
+    ],
+    "translation": "[Then|0] [Israel|2] [sang|1] [this|5] {([object|3])} [song|4]: “[Spring up|6], [well|7]! [Sing|8] [to it|9]!"
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "2z",
           "word": 0
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "he",
         "lemma": "אָז",
         "morph": "HD",
@@ -26,7 +71,7 @@
           "existing": "xyr",
           "word": 0
         },
-        "gloss": "it sang",
+        "gloss": "sang",
         "language": "he",
         "lemma": "שִׁיר",
         "morph": "HVqi3ms",
@@ -58,7 +103,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +119,7 @@
           "existing": "xyr",
           "word": 2
         },
-        "gloss": "the song",
+        "gloss": "song",
         "language": "he",
         "lemma": "שִׁירָה",
         "morph": "HTd/Ncbsa",
@@ -106,7 +151,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "spring up",
+        "gloss": "Spring up",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HVqv2fs",
@@ -122,7 +167,7 @@
           "existing": "b2r",
           "word": 1
         },
-        "gloss": "O well",
+        "gloss": "well",
         "language": "he",
         "lemma": "בְּאֵר",
         "morph": "HNcfsa",
@@ -138,7 +183,7 @@
           "existing": "3nh",
           "word": 4
         },
-        "gloss": "sing",
+        "gloss": "Sing",
         "language": "he",
         "lemma": "עָנָה",
         "morph": "HVqv2mp",
@@ -154,7 +199,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "of it",
+        "gloss": "to it",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3fs",

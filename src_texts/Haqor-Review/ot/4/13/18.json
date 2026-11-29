@@ -1,6 +1,75 @@
 {
   "book": 4,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you shall see",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the land",
+        "position": 2
+      },
+      {
+        "gloss": "what",
+        "position": 3
+      },
+      {
+        "gloss": "it is like",
+        "position": 4
+      },
+      {
+        "gloss": "and",
+        "position": 5
+      },
+      {
+        "gloss": "the people",
+        "position": 6
+      },
+      {
+        "gloss": "dwelling",
+        "position": 7
+      },
+      {
+        "gloss": "upon it",
+        "position": 8
+      },
+      {
+        "gloss": "whether strong",
+        "position": 9
+      },
+      {
+        "gloss": "they are",
+        "position": 10
+      },
+      {
+        "gloss": "or weak",
+        "position": 11
+      },
+      {
+        "gloss": "whether few",
+        "position": 12
+      },
+      {
+        "gloss": "they are",
+        "position": 13
+      },
+      {
+        "gloss": "or",
+        "position": 14
+      },
+      {
+        "gloss": "many",
+        "position": 15
+      }
+    ],
+    "translation": "[And you shall see|0] {([object|1])} [the land|2], [what|3] [it is like|4]; [and|5] [the people|6] [dwelling|7] [upon it|8], [whether|9] [they are|10] [strong|9] [or weak|11], [whether|12] [they are|13] [few|12] [or|14] [many|15];"
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "and you will see",
+        "gloss": "And you shall see",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/Vqq2mp",
@@ -26,7 +95,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +127,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "what?",
+        "gloss": "what",
         "language": "he",
         "lemma": "מָה",
         "morph": "HTi",
@@ -74,7 +143,7 @@
           "existing": "hw2",
           "word": 1
         },
-        "gloss": "is it",
+        "gloss": "it is like",
         "language": "he",
         "lemma": "הִיא",
         "morph": "HPp3fs",
@@ -90,7 +159,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -122,7 +191,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "which dwells",
+        "gloss": "dwelling",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HTd/Vqrmsa",
@@ -138,7 +207,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on it",
+        "gloss": "upon it",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp3fs",
@@ -154,7 +223,7 @@
           "existing": "7zq",
           "word": 1
         },
-        "gloss": "¿ strong",
+        "gloss": "whether strong",
         "language": "he",
         "lemma": "חָזָק",
         "morph": "HTi/Aamsa",
@@ -170,7 +239,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "is it",
+        "gloss": "they are",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -186,7 +255,7 @@
           "existing": "rph",
           "word": 1
         },
-        "gloss": "¿ feeble",
+        "gloss": "or weak",
         "language": "he",
         "lemma": "רָפֶה",
         "morph": "HTi/Aamsa",
@@ -202,7 +271,7 @@
           "existing": "m36",
           "word": 0
         },
-        "gloss": "¿ few",
+        "gloss": "whether few",
         "language": "he",
         "lemma": "מְעַט",
         "morph": "HTi/Aamsa",
@@ -218,7 +287,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "is it",
+        "gloss": "they are",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -234,7 +303,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "or?",
+        "gloss": "or",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",

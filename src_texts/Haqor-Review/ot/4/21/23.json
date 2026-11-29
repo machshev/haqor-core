@@ -1,6 +1,91 @@
 {
   "book": 4,
   "chapter": 21,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And not",
+        "position": 0
+      },
+      {
+        "gloss": "did allow",
+        "position": 1
+      },
+      {
+        "gloss": "Sihon",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "Israel",
+        "position": 4
+      },
+      {
+        "gloss": "to pass over",
+        "position": 5
+      },
+      {
+        "gloss": "in his border",
+        "position": 6
+      },
+      {
+        "gloss": "and gathered",
+        "position": 7
+      },
+      {
+        "gloss": "Sihon",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "all",
+        "position": 10
+      },
+      {
+        "gloss": "his people",
+        "position": 11
+      },
+      {
+        "gloss": "and went out",
+        "position": 12
+      },
+      {
+        "gloss": "to meet",
+        "position": 13
+      },
+      {
+        "gloss": "Israel",
+        "position": 14
+      },
+      {
+        "gloss": "toward the wilderness",
+        "position": 15
+      },
+      {
+        "gloss": "And he came",
+        "position": 16
+      },
+      {
+        "gloss": "to Jahaz",
+        "position": 17
+      },
+      {
+        "gloss": "and he fought",
+        "position": 18
+      },
+      {
+        "gloss": "against Israel",
+        "position": 19
+      }
+    ],
+    "translation": "[And|0] [Sihon|2] [did|1] [not|0] [allow|1] {([object|3])} [Israel|4] [to pass over|5] [in his border|6], [and|7] [Sihon|8] [gathered|7] {([object|9])} [all|10] [his people|11] [and went out|12] [to meet|13] [Israel|14] [toward the wilderness|15]. [And he came|16] [to Jahaz|17], [and he fought|18] [against Israel|19]."
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "And not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -26,7 +111,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "he permitted",
+        "gloss": "did allow",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqp3ms",
@@ -61,7 +146,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -93,7 +178,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "to pass",
+        "gloss": "to pass over",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVqc",
@@ -109,7 +194,7 @@
           "existing": "gbl",
           "word": 0
         },
-        "gloss": "in territory his",
+        "gloss": "in his border",
         "language": "he",
         "lemma": "גְּבוּל",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -125,7 +210,7 @@
           "existing": "2sp",
           "word": 0
         },
-        "gloss": "and he gathered",
+        "gloss": "and gathered",
         "language": "he",
         "lemma": "אָסַף",
         "morph": "HC/Vqw3ms",
@@ -160,7 +245,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -192,7 +277,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people his",
+        "gloss": "his people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsc/Sp3ms",
@@ -208,7 +293,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "and he went out",
+        "gloss": "and went out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HC/Vqw3ms",
@@ -256,7 +341,7 @@
           "existing": "dbr",
           "word": 2
         },
-        "gloss": "the wilderness towards",
+        "gloss": "toward the wilderness",
         "language": "he",
         "lemma": "מִדְבָּר",
         "morph": "HTd/Ncmsa/Sd",
@@ -272,7 +357,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he came",
+        "gloss": "And he came",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqw3ms",
@@ -290,7 +375,7 @@
           },
           "word": 0
         },
-        "gloss": "Jahaz towards",
+        "gloss": "to Jahaz",
         "language": "he",
         "lemma": "יַהַץ",
         "morph": "HNp/Sd",
@@ -307,7 +392,7 @@
           "existing": "l7m",
           "word": 2
         },
-        "gloss": "and he engaged in battle",
+        "gloss": "and he fought",
         "language": "he",
         "lemma": "לָחַם",
         "morph": "HC/VNw3ms",

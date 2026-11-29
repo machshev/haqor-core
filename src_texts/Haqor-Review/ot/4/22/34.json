@@ -1,6 +1,91 @@
 {
   "book": 4,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And said",
+        "position": 0
+      },
+      {
+        "gloss": "Balaam",
+        "position": 1
+      },
+      {
+        "gloss": "to",
+        "position": 2
+      },
+      {
+        "gloss": "the angel of",
+        "position": 3
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 4
+      },
+      {
+        "gloss": "I have sinned",
+        "position": 5
+      },
+      {
+        "gloss": "for",
+        "position": 6
+      },
+      {
+        "gloss": "not",
+        "position": 7
+      },
+      {
+        "gloss": "I did know",
+        "position": 8
+      },
+      {
+        "gloss": "that",
+        "position": 9
+      },
+      {
+        "gloss": "you",
+        "position": 10
+      },
+      {
+        "gloss": "were standing",
+        "position": 11
+      },
+      {
+        "gloss": "to meet me",
+        "position": 12
+      },
+      {
+        "gloss": "in the way",
+        "position": 13
+      },
+      {
+        "gloss": "And now",
+        "position": 14
+      },
+      {
+        "gloss": "if",
+        "position": 15
+      },
+      {
+        "gloss": "it is evil",
+        "position": 16
+      },
+      {
+        "gloss": "in your eyes",
+        "position": 17
+      },
+      {
+        "gloss": "let turn back",
+        "position": 18
+      },
+      {
+        "gloss": "me",
+        "position": 19
+      }
+    ],
+    "translation": "[And|0] [Balaam|1] [said|0] [to|2] [the angel of|3] [Yahweh|4], “[I have sinned|5], [for|6] [I did|8] [not|7] [know|8] [that|9] [you|10] {[were|11]} [standing|11] [to meet me|12] [in the way|13]. [And now|14], [if|15] {[it is|16]} [evil|16] [in your eyes|17], [let|18] [me|19] [turn back|18].”"
+  },
   "source": "ot",
   "verse": 34,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -138,7 +223,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "I knew",
+        "gloss": "I did know",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVqp1cs",
@@ -218,7 +303,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "in the road",
+        "gloss": "in the way",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HRd/Ncbsa",
@@ -234,7 +319,7 @@
           "existing": "3nh",
           "word": 0
         },
-        "gloss": "and therefore",
+        "gloss": "And now",
         "language": "he",
         "lemma": "עַתָּה",
         "morph": "HC/D",
@@ -264,12 +349,12 @@
       "analysis": {
         "entry": {
           "existing": "r33",
-          "word": 3
+          "word": 0
         },
-        "gloss": "it is displeasing",
+        "gloss": "it is evil",
         "language": "he",
-        "lemma": "רָעַע",
-        "morph": "HVqp3ms",
+        "lemma": "רַע",
+        "morph": "HAamsa",
         "root": "רעע",
         "segments": "רַע"
       },
@@ -282,7 +367,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "in view your",
+        "gloss": "in your eyes",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HR/Ncbdc/Sp2ms",
@@ -298,7 +383,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "I will turn back",
+        "gloss": "let turn back",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HVqh1cs",
@@ -314,7 +399,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "for myself",
+        "gloss": "me",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp1cs",

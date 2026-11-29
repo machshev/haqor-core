@@ -1,6 +1,63 @@
 {
   "book": 4,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it happened",
+        "position": 0
+      },
+      {
+        "gloss": "in the morning",
+        "position": 1
+      },
+      {
+        "gloss": "that took",
+        "position": 2
+      },
+      {
+        "gloss": "Balak",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "Balaam",
+        "position": 5
+      },
+      {
+        "gloss": "and brought him up",
+        "position": 6
+      },
+      {
+        "gloss": "to Bamoth",
+        "position": 7
+      },
+      {
+        "gloss": "Baal",
+        "position": 8
+      },
+      {
+        "gloss": "and he saw",
+        "position": 9
+      },
+      {
+        "gloss": "from there",
+        "position": 10
+      },
+      {
+        "gloss": "the outskirts of",
+        "position": 11
+      },
+      {
+        "gloss": "the people",
+        "position": 12
+      }
+    ],
+    "translation": "[And it happened|0] [in the morning|1] [that|2] [Balak|3] [took|2] {([object|4])} [Balaam|5] [and brought him up|6] {[to|7]} [Bamoth|7] [Baal|8], [and he saw|9] [from there|10] [the outskirts of|11] [the people|12]."
+  },
   "source": "ot",
   "verse": 41,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it was",
+        "gloss": "And it happened",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -42,7 +99,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and he took",
+        "gloss": "that took",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqw3ms",
@@ -77,7 +134,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -109,7 +166,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "and he brought up him",
+        "gloss": "and brought him up",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HC/Vhw3ms/Sp3ms",
@@ -125,7 +182,7 @@
           "existing": "bmh",
           "word": 1
         },
-        "gloss": "Bamoth",
+        "gloss": "to Bamoth",
         "language": "he",
         "lemma": "בָּמוֹת",
         "morph": "HNp",
@@ -138,14 +195,14 @@
     {
       "analysis": {
         "entry": {
-          "existing": "bmh",
-          "word": 1
+          "existing": "bba3al",
+          "word": 0
         },
         "gloss": "Baal",
         "language": "he",
-        "lemma": "בָּמוֹת",
+        "lemma": "בַּעַל",
         "morph": "HNp",
-        "root": "במה",
+        "root": "בעל",
         "segments": "בָּעַל"
       },
       "position": 8,

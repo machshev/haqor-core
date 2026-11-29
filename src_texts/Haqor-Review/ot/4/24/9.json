@@ -1,6 +1,51 @@
 {
   "book": 4,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He bowed down",
+        "position": 0
+      },
+      {
+        "gloss": "he lay down",
+        "position": 1
+      },
+      {
+        "gloss": "like a lion",
+        "position": 2
+      },
+      {
+        "gloss": "and like a lioness",
+        "position": 3
+      },
+      {
+        "gloss": "who",
+        "position": 4
+      },
+      {
+        "gloss": "will raise him up",
+        "position": 5
+      },
+      {
+        "gloss": "Ones blessing you",
+        "position": 6
+      },
+      {
+        "gloss": "are blessed",
+        "position": 7
+      },
+      {
+        "gloss": "and ones cursing you",
+        "position": 8
+      },
+      {
+        "gloss": "are cursed",
+        "position": 9
+      }
+    ],
+    "translation": "[He bowed down|0], [he lay down|1] [like a lion|2], [and like a lioness|3], [who|4] [will raise him up|5]? [Ones blessing you|6] {[are|7]} [blessed|7], [and ones cursing you|8] {[are|9]} [cursed|9].”"
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "kr3",
           "word": 0
         },
-        "gloss": "it crouched",
+        "gloss": "He bowed down",
         "language": "he",
         "lemma": "כָּרַע",
         "morph": "HVqp3ms",
@@ -26,7 +71,7 @@
           "existing": "xkb",
           "word": 0
         },
-        "gloss": "it lay down",
+        "gloss": "he lay down",
         "language": "he",
         "lemma": "שָׁכַב",
         "morph": "HVqp3ms",
@@ -58,7 +103,7 @@
           "existing": "lb2",
           "word": 2
         },
-        "gloss": "and like a lion",
+        "gloss": "and like a lioness",
         "language": "he",
         "lemma": "לָבִיא",
         "morph": "HC/R/Ncbsa",
@@ -74,7 +119,7 @@
           "existing": "my",
           "word": 0
         },
-        "gloss": "who?",
+        "gloss": "who",
         "language": "he",
         "lemma": "מִי",
         "morph": "HTi",
@@ -90,7 +135,7 @@
           "existing": "qwm",
           "word": 0
         },
-        "gloss": "will he rouse it",
+        "gloss": "will raise him up",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HVhi3ms/Sp3ms",
@@ -106,7 +151,7 @@
           "existing": "brk",
           "word": 0
         },
-        "gloss": "those who bless you",
+        "gloss": "Ones blessing you",
         "language": "he",
         "lemma": "בָּרַךְ",
         "morph": "HVprmpc/Sp2ms",
@@ -122,7 +167,7 @@
           "existing": "brk",
           "word": 0
         },
-        "gloss": "be blessed",
+        "gloss": "are blessed",
         "language": "he",
         "lemma": "בָּרַךְ",
         "morph": "HVqsmsa",
@@ -138,7 +183,7 @@
           "existing": "2rr",
           "word": 0
         },
-        "gloss": "and those who curse you",
+        "gloss": "and ones cursing you",
         "language": "he",
         "lemma": "אָרַר",
         "morph": "HC/Vqrmpc/Sp2ms",
@@ -154,7 +199,7 @@
           "existing": "2rr",
           "word": 0
         },
-        "gloss": "be cursed",
+        "gloss": "are cursed",
         "language": "he",
         "lemma": "אָרַר",
         "morph": "HVqsmsa",

@@ -1,6 +1,99 @@
 {
   "book": 4,
   "chapter": 18,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the tithe of",
+        "position": 2
+      },
+      {
+        "gloss": "the sons of",
+        "position": 3
+      },
+      {
+        "gloss": "Israel",
+        "position": 4
+      },
+      {
+        "gloss": "which",
+        "position": 5
+      },
+      {
+        "gloss": "they raise",
+        "position": 6
+      },
+      {
+        "gloss": "to Yahweh",
+        "position": 7
+      },
+      {
+        "gloss": "as a contribution",
+        "position": 8
+      },
+      {
+        "gloss": "I have given",
+        "position": 9
+      },
+      {
+        "gloss": "to the Levites",
+        "position": 10
+      },
+      {
+        "gloss": "for an inheritance",
+        "position": 11
+      },
+      {
+        "gloss": "For",
+        "position": 12
+      },
+      {
+        "gloss": "this reason",
+        "position": 13
+      },
+      {
+        "gloss": "I have said",
+        "position": 14
+      },
+      {
+        "gloss": "to them",
+        "position": 15
+      },
+      {
+        "gloss": "that in the midst of",
+        "position": 16
+      },
+      {
+        "gloss": "the sons of",
+        "position": 17
+      },
+      {
+        "gloss": "Israel",
+        "position": 18
+      },
+      {
+        "gloss": "not",
+        "position": 19
+      },
+      {
+        "gloss": "they shall inherit",
+        "position": 20
+      },
+      {
+        "gloss": "an inheritance",
+        "position": 21
+      }
+    ],
+    "translation": "[For|0] {([object|1])} [the tithe of|2] [the sons of|3] [Israel|4], [which|5] [they raise|6] [to Yahweh|7] {[as|8]} [a contribution|8], [I have given|9] [to the Levites|10] [for an inheritance|11]. [For|12] [this reason|13] [I have said|14] [to them|15] {[that|16]} [in the midst of|16] [the sons of|17] [Israel|18] [they shall|20] [not|19] [inherit|20] [an inheritance|21].”"
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +119,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +151,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -106,7 +199,7 @@
           "existing": "rwm",
           "word": 0
         },
-        "gloss": "they will offer up",
+        "gloss": "they raise",
         "language": "he",
         "lemma": "רוּם",
         "morph": "HVhi3mp",
@@ -138,7 +231,7 @@
           "existing": "rwm",
           "word": 1
         },
-        "gloss": "a contribution",
+        "gloss": "as a contribution",
         "language": "he",
         "lemma": "תְּרוּמָה",
         "morph": "HNcfsa",
@@ -154,7 +247,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "I give",
+        "gloss": "I have given",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqp1cs",
@@ -202,7 +295,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "there-",
+        "gloss": "For",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -218,7 +311,7 @@
           "existing": "kwn",
           "word": 0
         },
-        "gloss": "-fore",
+        "gloss": "this reason",
         "language": "he",
         "lemma": "כֵּן",
         "morph": "HTm",
@@ -250,7 +343,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "of them",
+        "gloss": "to them",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3mp",
@@ -266,7 +359,7 @@
           "existing": "twk",
           "word": 0
         },
-        "gloss": "in among",
+        "gloss": "that in the midst of",
         "language": "he",
         "lemma": "תָּוֶךְ",
         "morph": "HR/Ncmsc",
@@ -282,7 +375,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -330,7 +423,7 @@
           "existing": "n7l",
           "word": 2
         },
-        "gloss": "they will inherit",
+        "gloss": "they shall inherit",
         "language": "he",
         "lemma": "נָחַל",
         "morph": "HVqi3mp",

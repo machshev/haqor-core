@@ -1,6 +1,83 @@
 {
   "book": 4,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And said",
+        "position": 0
+      },
+      {
+        "gloss": "to him",
+        "position": 1
+      },
+      {
+        "gloss": "the sons of",
+        "position": 2
+      },
+      {
+        "gloss": "Israel",
+        "position": 3
+      },
+      {
+        "gloss": "On the highway",
+        "position": 4
+      },
+      {
+        "gloss": "we will go up",
+        "position": 5
+      },
+      {
+        "gloss": "And if",
+        "position": 6
+      },
+      {
+        "gloss": "your water",
+        "position": 7
+      },
+      {
+        "gloss": "we drink",
+        "position": 8
+      },
+      {
+        "gloss": "I",
+        "position": 9
+      },
+      {
+        "gloss": "and my livestock",
+        "position": 10
+      },
+      {
+        "gloss": "then I will pay",
+        "position": 11
+      },
+      {
+        "gloss": "for it",
+        "position": 12
+      },
+      {
+        "gloss": "Only",
+        "position": 13
+      },
+      {
+        "gloss": "there is no",
+        "position": 14
+      },
+      {
+        "gloss": "matter",
+        "position": 15
+      },
+      {
+        "gloss": "on my feet",
+        "position": 16
+      },
+      {
+        "gloss": "let me pass over",
+        "position": 17
+      }
+    ],
+    "translation": "[And|0] [the sons of|2] [Israel|3] [said|0] [to him|1], “[On the highway|4] [we will go up|5]. [And if|6] [we drink|8] [your water|7], [I|9] [and my livestock|10], [then I will pay|11] [for it|12]. [Only|13], {[there|14]} [is no|14] [matter|15], [let me pass over|17] [on my feet|16].”"
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and they said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3mp",
@@ -42,7 +119,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -74,7 +151,7 @@
           "existing": "sll",
           "word": 1
         },
-        "gloss": "on the highway",
+        "gloss": "On the highway",
         "language": "he",
         "lemma": "מְסִלָּה",
         "morph": "HRd/Ncfsa",
@@ -106,7 +183,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "and if",
+        "gloss": "And if",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC/C",
@@ -122,7 +199,7 @@
           "existing": "mym",
           "word": 0
         },
-        "gloss": "waters your",
+        "gloss": "your water",
         "language": "he",
         "lemma": "מַיִם",
         "morph": "HNcmpc/Sp2ms",
@@ -138,7 +215,7 @@
           "existing": "xth",
           "word": 0
         },
-        "gloss": "we will drink",
+        "gloss": "we drink",
         "language": "he",
         "lemma": "שָׁתָה",
         "morph": "HVqi1cp",
@@ -170,7 +247,7 @@
           "existing": "qnh",
           "word": 1
         },
-        "gloss": "and livestock my",
+        "gloss": "and my livestock",
         "language": "he",
         "lemma": "מִקְנֶה",
         "morph": "HC/Ncmpc/Sp1cs",
@@ -186,7 +263,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and I will give",
+        "gloss": "then I will pay",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqq1cs",
@@ -202,7 +279,7 @@
           "existing": "mkr",
           "word": 2
         },
-        "gloss": "price their",
+        "gloss": "for it",
         "language": "he",
         "lemma": "מֶכֶר",
         "morph": "HNcmsc/Sp3mp",
@@ -218,7 +295,7 @@
           "existing": "rqq",
           "word": 0
         },
-        "gloss": "only",
+        "gloss": "Only",
         "language": "he",
         "lemma": "רַק",
         "morph": "HTa",
@@ -234,7 +311,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "there not",
+        "gloss": "there is no",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HTn",
@@ -250,7 +327,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "is a thing",
+        "gloss": "matter",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmsa",
@@ -266,7 +343,7 @@
           "existing": "rgl",
           "word": 0
         },
-        "gloss": "on feet my",
+        "gloss": "on my feet",
         "language": "he",
         "lemma": "רֶגֶל",
         "morph": "HR/Ncfdc/Sp1cs",
@@ -282,7 +359,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "let me pass through",
+        "gloss": "let me pass over",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVqh1cs",

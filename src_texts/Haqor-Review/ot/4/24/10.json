@@ -1,6 +1,95 @@
 {
   "book": 4,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And burned",
+        "position": 0
+      },
+      {
+        "gloss": "anger",
+        "position": 1
+      },
+      {
+        "gloss": "Balak’s",
+        "position": 2
+      },
+      {
+        "gloss": "against",
+        "position": 3
+      },
+      {
+        "gloss": "Balaam",
+        "position": 4
+      },
+      {
+        "gloss": "and he clapped",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "his palms",
+        "position": 7
+      },
+      {
+        "gloss": "And said",
+        "position": 8
+      },
+      {
+        "gloss": "Balak",
+        "position": 9
+      },
+      {
+        "gloss": "to",
+        "position": 10
+      },
+      {
+        "gloss": "Balaam",
+        "position": 11
+      },
+      {
+        "gloss": "To curse",
+        "position": 12
+      },
+      {
+        "gloss": "my enemies",
+        "position": 13
+      },
+      {
+        "gloss": "I called you",
+        "position": 14
+      },
+      {
+        "gloss": "and behold",
+        "position": 15
+      },
+      {
+        "gloss": "you have blessed them",
+        "position": 16
+      },
+      {
+        "gloss": "indeed",
+        "position": 17
+      },
+      {
+        "gloss": "these",
+        "position": 18
+      },
+      {
+        "gloss": "three",
+        "position": 19
+      },
+      {
+        "gloss": "times",
+        "position": 20
+      }
+    ],
+    "translation": "[And|0] [Balak’s|2] [anger|1] [burned|0] [against|3] [Balaam|4], [and he clapped|5] {([object|6])} [his palms|7]. [And|8] [Balak|9] [said|8] [to|10] [Balaam|11], “[To curse|12] [my enemies|13] [I called you|14], [and behold|15], [you have blessed them|16] [indeed|17] [these|18] [three|19] [times|20]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "7rh",
           "word": 0
         },
-        "gloss": "and it burned",
+        "gloss": "And burned",
         "language": "he",
         "lemma": "חָרָה",
         "morph": "HC/Vqw3ms",
@@ -26,7 +115,7 @@
           "existing": "2np",
           "word": 0
         },
-        "gloss": "the anger of",
+        "gloss": "anger",
         "language": "he",
         "lemma": "אַף",
         "morph": "HNcmsc",
@@ -44,7 +133,7 @@
           },
           "word": 0
         },
-        "gloss": "Balak",
+        "gloss": "Balak’s",
         "language": "he",
         "lemma": "בָּלָק",
         "morph": "HNp",
@@ -61,7 +150,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "against",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -111,7 +200,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -127,7 +216,7 @@
           "existing": "kpp",
           "word": 0
         },
-        "gloss": "hands his",
+        "gloss": "his palms",
         "language": "he",
         "lemma": "כַּף",
         "morph": "HNcfdc/Sp3ms",
@@ -143,7 +232,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -210,7 +299,7 @@
           "existing": "qbb",
           "word": 0
         },
-        "gloss": "to curse",
+        "gloss": "To curse",
         "language": "he",
         "lemma": "קָבַב",
         "morph": "HR/Vqc",
@@ -226,7 +315,7 @@
           "existing": "2yb",
           "word": 0
         },
-        "gloss": "enemies my",
+        "gloss": "my enemies",
         "language": "he",
         "lemma": "אָיַב",
         "morph": "HVqrmpc/Sp1cs",
@@ -242,7 +331,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "I summoned you",
+        "gloss": "I called you",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HVqp1cs/Sp2ms",
@@ -258,7 +347,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "and here!",
+        "gloss": "and behold",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HC/Tm",
@@ -274,7 +363,7 @@
           "existing": "brk",
           "word": 0
         },
-        "gloss": "you have blessed",
+        "gloss": "you have blessed them",
         "language": "he",
         "lemma": "בָּרַךְ",
         "morph": "HVpp2ms",
@@ -290,7 +379,7 @@
           "existing": "brk",
           "word": 0
         },
-        "gloss": "actually",
+        "gloss": "indeed",
         "language": "he",
         "lemma": "בָּרַךְ",
         "morph": "HVpa",
@@ -306,7 +395,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "these",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HPdxms",

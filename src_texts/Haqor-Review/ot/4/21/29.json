@@ -1,6 +1,67 @@
 {
   "book": 4,
   "chapter": 21,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Woe",
+        "position": 0
+      },
+      {
+        "gloss": "to you",
+        "position": 1
+      },
+      {
+        "gloss": "Moab",
+        "position": 2
+      },
+      {
+        "gloss": "You have perished",
+        "position": 3
+      },
+      {
+        "gloss": "people of",
+        "position": 4
+      },
+      {
+        "gloss": "Chemosh",
+        "position": 5
+      },
+      {
+        "gloss": "He has given",
+        "position": 6
+      },
+      {
+        "gloss": "his sons",
+        "position": 7
+      },
+      {
+        "gloss": "as fugitives",
+        "position": 8
+      },
+      {
+        "gloss": "and his daughters",
+        "position": 9
+      },
+      {
+        "gloss": "into captivity",
+        "position": 10
+      },
+      {
+        "gloss": "to the king of",
+        "position": 11
+      },
+      {
+        "gloss": "the Amorites",
+        "position": 12
+      },
+      {
+        "gloss": "Sihon",
+        "position": 13
+      }
+    ],
+    "translation": "[Woe|0] [to you|1], [Moab|2]! [You have perished|3], [people of|4] [Chemosh|5]! [He has given|6] [his sons|7] {[as|8]} [fugitives|8] [and his daughters|9] [into captivity|10], [to the king of|11] [the Amorites|12], [Sihon|13]."
+  },
   "source": "ot",
   "verse": 29,
   "words": [
@@ -12,7 +73,7 @@
           },
           "word": 0
         },
-        "gloss": "woe!",
+        "gloss": "Woe",
         "language": "he",
         "lemma": "אוֹי",
         "morph": "HTj",
@@ -45,7 +106,7 @@
           "existing": "mw2b",
           "word": 0
         },
-        "gloss": "O Moab",
+        "gloss": "Moab",
         "language": "he",
         "lemma": "מוֹאָב",
         "morph": "HNp",
@@ -61,7 +122,7 @@
           "existing": "2bd",
           "word": 0
         },
-        "gloss": "you have perished",
+        "gloss": "You have perished",
         "language": "he",
         "lemma": "אָבַד",
         "morph": "HVqp2ms",
@@ -77,7 +138,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "O people of",
+        "gloss": "people of",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsc",
@@ -112,7 +173,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "he has made",
+        "gloss": "He has given",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqp3ms",
@@ -128,7 +189,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "sons his",
+        "gloss": "his sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc/Sp3ms",
@@ -144,7 +205,7 @@
           "existing": "pl6",
           "word": 2
         },
-        "gloss": "fugitives",
+        "gloss": "as fugitives",
         "language": "he",
         "lemma": "פָּלִיט",
         "morph": "HNcmpa",
@@ -160,7 +221,7 @@
           "existing": "bnh",
           "word": 1
         },
-        "gloss": "and daughters his",
+        "gloss": "and his daughters",
         "language": "he",
         "lemma": "בַּת",
         "morph": "HC/Ncfpc/Sp3ms",
@@ -176,7 +237,7 @@
           "existing": "xbh",
           "word": 2
         },
-        "gloss": "in captivity",
+        "gloss": "into captivity",
         "language": "he",
         "lemma": "שְׁבִית",
         "morph": "HRd/Ncbsa",
@@ -192,7 +253,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "of the king of",
+        "gloss": "to the king of",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HR/Ncmsc",

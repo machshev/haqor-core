@@ -1,6 +1,59 @@
 {
   "book": 4,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he saw",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "Amalek",
+        "position": 2
+      },
+      {
+        "gloss": "and he lifted up",
+        "position": 3
+      },
+      {
+        "gloss": "his oracle",
+        "position": 4
+      },
+      {
+        "gloss": "and said",
+        "position": 5
+      },
+      {
+        "gloss": "First of",
+        "position": 6
+      },
+      {
+        "gloss": "nations",
+        "position": 7
+      },
+      {
+        "gloss": "is Amalek",
+        "position": 8
+      },
+      {
+        "gloss": "and its end",
+        "position": 9
+      },
+      {
+        "gloss": "is unto",
+        "position": 10
+      },
+      {
+        "gloss": "destruction",
+        "position": 11
+      }
+    ],
+    "translation": "[And he saw|0] {([object|1])} [Amalek|2], [and he lifted up|3] [his oracle|4] [and said|5], “[First of|6] [nations|7] {[is|8]} [Amalek|8], [and its end|9] {[is|10]} [unto|10] [destruction|11].”"
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "and he saw",
+        "gloss": "And he saw",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/Vqw3ms",
@@ -26,7 +79,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -75,7 +128,7 @@
           "existing": "mxl",
           "word": 1
         },
-        "gloss": "oracle his",
+        "gloss": "his oracle",
         "language": "he",
         "lemma": "מָשָׁל",
         "morph": "HNcmsc/Sp3ms",
@@ -91,7 +144,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "and said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -107,7 +160,7 @@
           "existing": "r2x",
           "word": 2
         },
-        "gloss": "was the first of",
+        "gloss": "First of",
         "language": "he",
         "lemma": "רֵאשִׁית",
         "morph": "HNcfsc",
@@ -123,7 +176,7 @@
           "existing": "gwh",
           "word": 0
         },
-        "gloss": "the nations",
+        "gloss": "nations",
         "language": "he",
         "lemma": "גּוֹי",
         "morph": "HNcmpa",
@@ -139,7 +192,7 @@
           "existing": "3eamaaleeq",
           "word": 0
         },
-        "gloss": "Amalek",
+        "gloss": "is Amalek",
         "language": "he",
         "lemma": "עֲמָלֵק",
         "morph": "HNp",
@@ -156,7 +209,7 @@
           "existing": "27r",
           "word": 2
         },
-        "gloss": "and end its",
+        "gloss": "and its end",
         "language": "he",
         "lemma": "אַחֲרִית",
         "morph": "HC/Ncfsc/Sp3ms",
@@ -172,7 +225,7 @@
           "existing": "3dh",
           "word": 1
         },
-        "gloss": "will be to",
+        "gloss": "is unto",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",

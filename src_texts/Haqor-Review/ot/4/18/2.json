@@ -1,6 +1,83 @@
 {
   "book": 4,
   "chapter": 18,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And also",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "your brothers",
+        "position": 2
+      },
+      {
+        "gloss": "the tribe of",
+        "position": 3
+      },
+      {
+        "gloss": "Levi",
+        "position": 4
+      },
+      {
+        "gloss": "the tribe of",
+        "position": 5
+      },
+      {
+        "gloss": "your father",
+        "position": 6
+      },
+      {
+        "gloss": "bring near",
+        "position": 7
+      },
+      {
+        "gloss": "with you",
+        "position": 8
+      },
+      {
+        "gloss": "and they shall be joined",
+        "position": 9
+      },
+      {
+        "gloss": "to you",
+        "position": 10
+      },
+      {
+        "gloss": "and shall minister to you",
+        "position": 11
+      },
+      {
+        "gloss": "And you",
+        "position": 12
+      },
+      {
+        "gloss": "and your sons",
+        "position": 13
+      },
+      {
+        "gloss": "with you",
+        "position": 14
+      },
+      {
+        "gloss": "shall be before",
+        "position": 15
+      },
+      {
+        "gloss": "the tent of",
+        "position": 16
+      },
+      {
+        "gloss": "the Testimony",
+        "position": 17
+      }
+    ],
+    "translation": "[And also|0] [bring near|7] [with you|8] {([object|1])} [your brothers|2], [the tribe of|3] [Levi|4], [the tribe of|5] [your father|6], [and they shall be joined|9] [to you|10] [and shall minister to you|11]. [And you|12] [and your sons|13] [with you|14] {[shall be|15]} [before|15] [the tent of|16] [the Testimony|17]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "gmm",
           "word": 0
         },
-        "gloss": "and also",
+        "gloss": "And also",
         "language": "he",
         "lemma": "גַּם",
         "morph": "HC/Ta",
@@ -26,7 +103,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +119,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "brothers your",
+        "gloss": "your brothers",
         "language": "he",
         "lemma": "אָח",
         "morph": "HNcmpc/Sp2ms",
@@ -106,7 +183,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "ancestor your",
+        "gloss": "your father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp2ms",
@@ -154,7 +231,7 @@
           "existing": "lwh",
           "word": 1
         },
-        "gloss": "so they may join themselves",
+        "gloss": "and they shall be joined",
         "language": "he",
         "lemma": "לָוָה",
         "morph": "HC/VNi3mp",
@@ -186,7 +263,7 @@
           "existing": "xrt",
           "word": 0
         },
-        "gloss": "so they may serve you",
+        "gloss": "and shall minister to you",
         "language": "he",
         "lemma": "שָׁרַת",
         "morph": "HC/Vpi3mp/Sp2ms",
@@ -202,7 +279,7 @@
           "existing": "2nt",
           "word": 0
         },
-        "gloss": "and you",
+        "gloss": "And you",
         "language": "he",
         "lemma": "אַתָּה",
         "morph": "HC/Pp2ms",
@@ -218,7 +295,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "and sons your",
+        "gloss": "and your sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HC/Ncmpc/Sp2ms",
@@ -250,7 +327,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "will be before",
+        "gloss": "shall be before",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc",
@@ -282,7 +359,7 @@
           "existing": "3wd",
           "word": 2
         },
-        "gloss": "the testimony",
+        "gloss": "the Testimony",
         "language": "he",
         "lemma": "עֵדוּת",
         "morph": "HTd/Ncfsa",

@@ -1,6 +1,51 @@
 {
   "book": 4,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And rose",
+        "position": 0
+      },
+      {
+        "gloss": "Balaam",
+        "position": 1
+      },
+      {
+        "gloss": "in the morning",
+        "position": 2
+      },
+      {
+        "gloss": "and saddled",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "his female donkey",
+        "position": 5
+      },
+      {
+        "gloss": "and he went",
+        "position": 6
+      },
+      {
+        "gloss": "with",
+        "position": 7
+      },
+      {
+        "gloss": "the princes of",
+        "position": 8
+      },
+      {
+        "gloss": "Moab",
+        "position": 9
+      }
+    ],
+    "translation": "[And|0] [Balaam|1] [rose|0] [in the morning|2] [and saddled|3] {([object|4])} [his female donkey|5], [and he went|6] [with|7] [the princes of|8] [Moab|9]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "qwm",
           "word": 0
         },
-        "gloss": "and he arose",
+        "gloss": "And rose",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HC/Vqw3ms",
@@ -58,7 +103,7 @@
           "existing": "7bx",
           "word": 0
         },
-        "gloss": "and he saddled",
+        "gloss": "and saddled",
         "language": "he",
         "lemma": "חָבַשׁ",
         "morph": "HC/Vqw3ms",
@@ -74,7 +119,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +135,7 @@
           "existing": "2tn",
           "word": 0
         },
-        "gloss": "donkey his",
+        "gloss": "his female donkey",
         "language": "he",
         "lemma": "אָתוֹן",
         "morph": "HNcfsc/Sp3ms",
@@ -138,7 +183,7 @@
           "existing": "crh",
           "word": 0
         },
-        "gloss": "the leaders of",
+        "gloss": "the princes of",
         "language": "he",
         "lemma": "שַׂר",
         "morph": "HNcmpc",

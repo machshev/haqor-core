@@ -1,6 +1,103 @@
 {
   "book": 4,
   "chapter": 18,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Every",
+        "position": 0
+      },
+      {
+        "gloss": "opener of",
+        "position": 1
+      },
+      {
+        "gloss": "the womb",
+        "position": 2
+      },
+      {
+        "gloss": "for all",
+        "position": 3
+      },
+      {
+        "gloss": "flesh",
+        "position": 4
+      },
+      {
+        "gloss": "which",
+        "position": 5
+      },
+      {
+        "gloss": "they present",
+        "position": 6
+      },
+      {
+        "gloss": "to Yahweh",
+        "position": 7
+      },
+      {
+        "gloss": "whether human",
+        "position": 8
+      },
+      {
+        "gloss": "or animal",
+        "position": 9
+      },
+      {
+        "gloss": "shall be",
+        "position": 10
+      },
+      {
+        "gloss": "for you",
+        "position": 11
+      },
+      {
+        "gloss": "Only",
+        "position": 12
+      },
+      {
+        "gloss": "surely",
+        "position": 13
+      },
+      {
+        "gloss": "you must redeem",
+        "position": 14
+      },
+      {
+        "gloss": "object",
+        "position": 15
+      },
+      {
+        "gloss": "the firstborn of",
+        "position": 16
+      },
+      {
+        "gloss": "the man",
+        "position": 17
+      },
+      {
+        "gloss": "and",
+        "position": 18
+      },
+      {
+        "gloss": "the firstborn of",
+        "position": 19
+      },
+      {
+        "gloss": "the animal",
+        "position": 20
+      },
+      {
+        "gloss": "unclean",
+        "position": 21
+      },
+      {
+        "gloss": "you shall redeem",
+        "position": 22
+      }
+    ],
+    "translation": "[Every|0] [opener of|1] [the womb|2] [for all|3] [flesh|4] [which|5] [they present|6] [to Yahweh|7], [whether human|8] [or animal|9], [shall be|10] [for you|11]. [Only|12] [you must|14] [surely|13] [redeem|14] {([object|15])} [the firstborn of|16] [the man|17], [and|18] [the firstborn of|19] [the|20] [unclean|21] [animal|20] [you shall redeem|22]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "every",
+        "gloss": "Every",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -26,7 +123,7 @@
           "existing": "p6r",
           "word": 1
         },
-        "gloss": "firstborn of",
+        "gloss": "opener of",
         "language": "he",
         "lemma": "פֶּטֶר",
         "morph": "HNcmsc",
@@ -42,7 +139,7 @@
           "existing": "r7m",
           "word": 0
         },
-        "gloss": "a womb",
+        "gloss": "the womb",
         "language": "he",
         "lemma": "רֶחֶם",
         "morph": "HNcmsa",
@@ -58,7 +155,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "of all",
+        "gloss": "for all",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -106,7 +203,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "they will bring near",
+        "gloss": "they present",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HVhi3mp",
@@ -138,7 +235,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "among humankind",
+        "gloss": "whether human",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HRd/Ncmsa",
@@ -154,7 +251,7 @@
           "existing": "bhm",
           "word": 0
         },
-        "gloss": "and among animals",
+        "gloss": "or animal",
         "language": "he",
         "lemma": "בְּהֵמָה",
         "morph": "HC/Rd/Ncfsa",
@@ -170,7 +267,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will belong",
+        "gloss": "shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -186,7 +283,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to you",
+        "gloss": "for you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2fs",
@@ -202,7 +299,7 @@
           "existing": "2k",
           "word": 0
         },
-        "gloss": "only",
+        "gloss": "Only",
         "language": "he",
         "lemma": "אַךְ",
         "morph": "HTa",
@@ -218,7 +315,7 @@
           "existing": "pdh",
           "word": 0
         },
-        "gloss": "certainly",
+        "gloss": "surely",
         "language": "he",
         "lemma": "פָּדָה",
         "morph": "HVqa",
@@ -234,7 +331,7 @@
           "existing": "pdh",
           "word": 0
         },
-        "gloss": "you will redeem",
+        "gloss": "you must redeem",
         "language": "he",
         "lemma": "פָּדָה",
         "morph": "HVqi2ms",
@@ -250,7 +347,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -282,7 +379,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "humankind",
+        "gloss": "the man",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HTd/Ncmsa",
@@ -298,7 +395,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -330,7 +427,7 @@
           "existing": "bhm",
           "word": 0
         },
-        "gloss": "animals",
+        "gloss": "the animal",
         "language": "he",
         "lemma": "בְּהֵמָה",
         "morph": "HTd/Ncfsa",
@@ -362,7 +459,7 @@
           "existing": "pdh",
           "word": 0
         },
-        "gloss": "you will redeem",
+        "gloss": "you shall redeem",
         "language": "he",
         "lemma": "פָּדָה",
         "morph": "HVqi2ms",

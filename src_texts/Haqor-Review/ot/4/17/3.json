@@ -1,6 +1,91 @@
 {
   "book": 4,
   "chapter": 17,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "object",
+        "position": 0
+      },
+      {
+        "gloss": "The censers of",
+        "position": 1
+      },
+      {
+        "gloss": "sinners",
+        "position": 2
+      },
+      {
+        "gloss": "these",
+        "position": 3
+      },
+      {
+        "gloss": "who forfeited their lives",
+        "position": 4
+      },
+      {
+        "gloss": "and they shall make",
+        "position": 5
+      },
+      {
+        "gloss": "them",
+        "position": 6
+      },
+      {
+        "gloss": "hammered sheets of",
+        "position": 7
+      },
+      {
+        "gloss": "thin plates",
+        "position": 8
+      },
+      {
+        "gloss": "plating",
+        "position": 9
+      },
+      {
+        "gloss": "for the altar",
+        "position": 10
+      },
+      {
+        "gloss": "for",
+        "position": 11
+      },
+      {
+        "gloss": "they presented them",
+        "position": 12
+      },
+      {
+        "gloss": "before",
+        "position": 13
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 14
+      },
+      {
+        "gloss": "and they are holy",
+        "position": 15
+      },
+      {
+        "gloss": "and they shall be",
+        "position": 16
+      },
+      {
+        "gloss": "for a sign",
+        "position": 17
+      },
+      {
+        "gloss": "for the sons of",
+        "position": 18
+      },
+      {
+        "gloss": "Israel",
+        "position": 19
+      }
+    ],
+    "translation": "{([object|0])} [The censers of|1] [these|3] [sinners|2] [who forfeited their lives|4], [and they shall make|5] [them|6] [hammered sheets of|7] [thin plates|8], [plating|9] [for the altar|10], [for|11] [they presented them|12] [before|13] [Yahweh|14], [and they are holy|15], [and they shall be|16] [for a sign|17] [for the sons of|18] [Israel|19].”"
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -26,7 +111,7 @@
           "existing": "7th",
           "word": 1
         },
-        "gloss": "the censers of",
+        "gloss": "The censers of",
         "language": "he",
         "lemma": "מַחְתָּה",
         "morph": "HNcfpc",
@@ -42,7 +127,7 @@
           "existing": "762",
           "word": 3
         },
-        "gloss": "the sinners",
+        "gloss": "sinners",
         "language": "he",
         "lemma": "חַטָּא",
         "morph": "HTd/Aampa",
@@ -74,7 +159,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "by lives their",
+        "gloss": "who forfeited their lives",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HR/Ncbpc/Sp3mp",
@@ -90,7 +175,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and people will make",
+        "gloss": "and they shall make",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqv2mp",
@@ -106,7 +191,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← them",
+        "gloss": "them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",
@@ -122,7 +207,7 @@
           "existing": "rq3",
           "word": 2
         },
-        "gloss": "beaten out of",
+        "gloss": "hammered sheets of",
         "language": "he",
         "lemma": "רִקּוּעַ",
         "morph": "HNcmpc",
@@ -154,7 +239,7 @@
           "existing": "9ph",
           "word": 2
         },
-        "gloss": "overlay",
+        "gloss": "plating",
         "language": "he",
         "lemma": "צִפּוּי",
         "morph": "HNcmsa",
@@ -202,7 +287,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "they brought near them",
+        "gloss": "they presented them",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HVhp3cp/Sp3mp",
@@ -250,7 +335,7 @@
           "existing": "qdx",
           "word": 1
         },
-        "gloss": "and they became holy",
+        "gloss": "and they are holy",
         "language": "he",
         "lemma": "קָדַשׁ",
         "morph": "HC/Vqw3mp",
@@ -266,7 +351,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and they may become",
+        "gloss": "and they shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqi3mp",
@@ -282,7 +367,7 @@
           "existing": "2wh",
           "word": 0
         },
-        "gloss": "a sign",
+        "gloss": "for a sign",
         "language": "he",
         "lemma": "אוֹת",
         "morph": "HR/Ncbsa",
@@ -298,7 +383,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "for the people of",
+        "gloss": "for the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HR/Ncmpc",

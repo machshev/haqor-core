@@ -1,6 +1,51 @@
 {
   "book": 4,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The first of",
+        "position": 0
+      },
+      {
+        "gloss": "your dough",
+        "position": 1
+      },
+      {
+        "gloss": "a loaf",
+        "position": 2
+      },
+      {
+        "gloss": "you shall raise",
+        "position": 3
+      },
+      {
+        "gloss": "as a contribution",
+        "position": 4
+      },
+      {
+        "gloss": "As a contribution of",
+        "position": 5
+      },
+      {
+        "gloss": "the threshing floor",
+        "position": 6
+      },
+      {
+        "gloss": "so",
+        "position": 7
+      },
+      {
+        "gloss": "you shall raise",
+        "position": 8
+      },
+      {
+        "gloss": "it",
+        "position": 9
+      }
+    ],
+    "translation": "[The first of|0] [your dough|1], [a loaf|2], [you shall raise|3] {[as|4]} [a contribution|4]. [As a contribution of|5] [the threshing floor|6], [so|7] [you shall raise|8] [it|9]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "r2x",
           "word": 2
         },
-        "gloss": "the first of",
+        "gloss": "The first of",
         "language": "he",
         "lemma": "רֵאשִׁית",
         "morph": "HNcfsc",
@@ -28,7 +73,7 @@
           },
           "word": 0
         },
-        "gloss": "dough your",
+        "gloss": "your dough",
         "language": "he",
         "lemma": "עֲרִיסָה",
         "morph": "HNcfpc/Sp2mp",
@@ -44,7 +89,7 @@
           "existing": "7ll",
           "word": 5
         },
-        "gloss": "a cake",
+        "gloss": "a loaf",
         "language": "he",
         "lemma": "חַלָּה",
         "morph": "HNcfsa",
@@ -60,7 +105,7 @@
           "existing": "rwm",
           "word": 0
         },
-        "gloss": "you will offer up",
+        "gloss": "you shall raise",
         "language": "he",
         "lemma": "רוּם",
         "morph": "HVhi2mp",
@@ -76,7 +121,7 @@
           "existing": "rwm",
           "word": 1
         },
-        "gloss": "a contribution",
+        "gloss": "as a contribution",
         "language": "he",
         "lemma": "תְּרוּמָה",
         "morph": "HNcfsa",
@@ -92,7 +137,7 @@
           "existing": "rwm",
           "word": 1
         },
-        "gloss": "like a contribution of",
+        "gloss": "As a contribution of",
         "language": "he",
         "lemma": "תְּרוּמָה",
         "morph": "HR/Ncfsc",
@@ -140,7 +185,7 @@
           "existing": "rwm",
           "word": 0
         },
-        "gloss": "you will offer up",
+        "gloss": "you shall raise",
         "language": "he",
         "lemma": "רוּם",
         "morph": "HVhi2mp",
@@ -156,7 +201,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← it",
+        "gloss": "it",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3fs",

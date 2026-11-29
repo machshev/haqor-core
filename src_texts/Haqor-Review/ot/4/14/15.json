@@ -1,6 +1,63 @@
 {
   "book": 4,
   "chapter": 14,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "If you kill",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "people",
+        "position": 2
+      },
+      {
+        "gloss": "this",
+        "position": 3
+      },
+      {
+        "gloss": "as man",
+        "position": 4
+      },
+      {
+        "gloss": "one",
+        "position": 5
+      },
+      {
+        "gloss": "then will say",
+        "position": 6
+      },
+      {
+        "gloss": "the nations",
+        "position": 7
+      },
+      {
+        "gloss": "who",
+        "position": 8
+      },
+      {
+        "gloss": "heard",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "the report of you",
+        "position": 11
+      },
+      {
+        "gloss": "saying",
+        "position": 12
+      }
+    ],
+    "translation": "[If you kill|0] [this|3] {([object|1])} [people|2] [as|4] [one|5] [man|4], [then|6] [the nations|7] [who|8] [heard|9] {([object|10])} [the report of you|11] [will say|6], [saying|12],"
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "and you will put to death",
+        "gloss": "If you kill",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HC/Vhp2ms",
@@ -26,7 +83,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +99,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "the people",
+        "gloss": "people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HTd/Ncmsa",
@@ -74,7 +131,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "like a person",
+        "gloss": "as man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HR/Ncmsa",
@@ -106,7 +163,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and they will say",
+        "gloss": "then will say",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqq3cp",
@@ -138,7 +195,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "who",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -154,7 +211,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "they have heard",
+        "gloss": "heard",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HVqp3cp",
@@ -170,7 +227,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -186,7 +243,7 @@
           "existing": "xm3",
           "word": 1
         },
-        "gloss": "report your",
+        "gloss": "the report of you",
         "language": "he",
         "lemma": "שֵׁמַע",
         "morph": "HNcmsc/Sp2ms",

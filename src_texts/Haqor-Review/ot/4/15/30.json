@@ -1,6 +1,83 @@
 {
   "book": 4,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But the person",
+        "position": 0
+      },
+      {
+        "gloss": "who",
+        "position": 1
+      },
+      {
+        "gloss": "acts",
+        "position": 2
+      },
+      {
+        "gloss": "with a hand",
+        "position": 3
+      },
+      {
+        "gloss": "high",
+        "position": 4
+      },
+      {
+        "gloss": "from",
+        "position": 5
+      },
+      {
+        "gloss": "the native",
+        "position": 6
+      },
+      {
+        "gloss": "and from",
+        "position": 7
+      },
+      {
+        "gloss": "the sojourner",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 10
+      },
+      {
+        "gloss": "he is",
+        "position": 11
+      },
+      {
+        "gloss": "blaspheming",
+        "position": 12
+      },
+      {
+        "gloss": "and shall be cut off",
+        "position": 13
+      },
+      {
+        "gloss": "person",
+        "position": 14
+      },
+      {
+        "gloss": "that",
+        "position": 15
+      },
+      {
+        "gloss": "from the midst of",
+        "position": 16
+      },
+      {
+        "gloss": "his people",
+        "position": 17
+      }
+    ],
+    "translation": "[But the person|0] [who|1] [acts|2] [with a|3] [high|4] [hand|3], [from|5] [the native|6] [and from|7] [the sojourner|8], [he is|11] [blaspheming|12] {([object|9])} [Yahweh|10], [and|13] [that|15] [person|14] [shall be cut off|13] [from the midst of|16] [his people|17],"
+  },
   "source": "ot",
   "verse": 30,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "and the person",
+        "gloss": "But the person",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HC/Td/Ncbsa",
@@ -42,7 +119,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "it will act",
+        "gloss": "acts",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqi3fs",
@@ -74,7 +151,7 @@
           "existing": "rwm",
           "word": 0
         },
-        "gloss": "raised",
+        "gloss": "high",
         "language": "he",
         "lemma": "רוּם",
         "morph": "HVqrfsa",
@@ -90,7 +167,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "one of",
+        "gloss": "from",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR",
@@ -106,7 +183,7 @@
           "existing": "zr7",
           "word": 2
         },
-        "gloss": "the native-born",
+        "gloss": "the native",
         "language": "he",
         "lemma": "אֶזְרָח",
         "morph": "HTd/Ncmsa",
@@ -122,7 +199,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "and one of",
+        "gloss": "and from",
         "language": "he",
         "lemma": "מִן",
         "morph": "HC/R",
@@ -138,7 +215,7 @@
           "existing": "gwr",
           "word": 1
         },
-        "gloss": "the sojourners",
+        "gloss": "the sojourner",
         "language": "he",
         "lemma": "גֵּר",
         "morph": "HTd/Ncmsa",
@@ -154,7 +231,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -186,7 +263,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he",
+        "gloss": "he is",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -202,7 +279,7 @@
           "existing": "gdp",
           "word": 0
         },
-        "gloss": "is blaspheming",
+        "gloss": "blaspheming",
         "language": "he",
         "lemma": "גָּדַף",
         "morph": "HVprmsa",
@@ -218,7 +295,7 @@
           "existing": "krt",
           "word": 0
         },
-        "gloss": "and it will be cut off",
+        "gloss": "and shall be cut off",
         "language": "he",
         "lemma": "כָּרַת",
         "morph": "HC/VNq3fs",
@@ -234,7 +311,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "the person",
+        "gloss": "person",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HTd/Ncbsa",
@@ -266,7 +343,7 @@
           "existing": "qrb",
           "word": 1
         },
-        "gloss": "from the midst",
+        "gloss": "from the midst of",
         "language": "he",
         "lemma": "קֶרֶב",
         "morph": "HR/Ncmsc",
@@ -282,7 +359,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people its",
+        "gloss": "his people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsc/Sp3fs",

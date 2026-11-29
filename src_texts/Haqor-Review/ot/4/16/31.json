@@ -1,6 +1,55 @@
 {
   "book": 4,
   "chapter": 16,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it happened",
+        "position": 0
+      },
+      {
+        "gloss": "when he finished",
+        "position": 1
+      },
+      {
+        "gloss": "to speak",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "all",
+        "position": 4
+      },
+      {
+        "gloss": "words",
+        "position": 5
+      },
+      {
+        "gloss": "these",
+        "position": 6
+      },
+      {
+        "gloss": "that was split open",
+        "position": 7
+      },
+      {
+        "gloss": "the ground",
+        "position": 8
+      },
+      {
+        "gloss": "that",
+        "position": 9
+      },
+      {
+        "gloss": "was under them",
+        "position": 10
+      }
+    ],
+    "translation": "[And it happened|0], [when he finished|1] [to speak|2] {([object|3])} [all|4] [these|6] [words|5], [that|7] [the ground|8] [that|9] {[was|10]} [under them|10] [was split open|7],"
+  },
   "source": "ot",
   "verse": 31,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it was",
+        "gloss": "And it happened",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -26,7 +75,7 @@
           "existing": "klh",
           "word": 1
         },
-        "gloss": "when finished he",
+        "gloss": "when he finished",
         "language": "he",
         "lemma": "כָּלָה",
         "morph": "HR/Vpc/Sp3ms",
@@ -58,7 +107,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +139,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "the words",
+        "gloss": "words",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HTd/Ncmpa",
@@ -122,7 +171,7 @@
           "existing": "bq3",
           "word": 0
         },
-        "gloss": "and it was split open",
+        "gloss": "that was split open",
         "language": "he",
         "lemma": "בָּקַע",
         "morph": "HC/VNw3fs",
@@ -154,7 +203,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",

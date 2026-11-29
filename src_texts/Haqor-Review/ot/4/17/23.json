@@ -1,6 +1,87 @@
 {
   "book": 4,
   "chapter": 17,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it happened",
+        "position": 0
+      },
+      {
+        "gloss": "on the next day",
+        "position": 1
+      },
+      {
+        "gloss": "that came",
+        "position": 2
+      },
+      {
+        "gloss": "Moses",
+        "position": 3
+      },
+      {
+        "gloss": "to",
+        "position": 4
+      },
+      {
+        "gloss": "the tent of",
+        "position": 5
+      },
+      {
+        "gloss": "the Testimony",
+        "position": 6
+      },
+      {
+        "gloss": "and behold",
+        "position": 7
+      },
+      {
+        "gloss": "had sprouted",
+        "position": 8
+      },
+      {
+        "gloss": "the staff of",
+        "position": 9
+      },
+      {
+        "gloss": "Aaron",
+        "position": 10
+      },
+      {
+        "gloss": "for the house of",
+        "position": 11
+      },
+      {
+        "gloss": "Levi",
+        "position": 12
+      },
+      {
+        "gloss": "And it brought out",
+        "position": 13
+      },
+      {
+        "gloss": "a blossom",
+        "position": 14
+      },
+      {
+        "gloss": "and it blossomed",
+        "position": 15
+      },
+      {
+        "gloss": "a flower",
+        "position": 16
+      },
+      {
+        "gloss": "and it ripened",
+        "position": 17
+      },
+      {
+        "gloss": "almonds",
+        "position": 18
+      }
+    ],
+    "translation": "[And it happened|0] [on the next day|1] [that|2] [Moses|3] [came|2] [to|4] [the tent of|5] [the Testimony|6], [and behold|7], [the staff of|9] [Aaron|10] [for the house of|11] [Levi|12] [had sprouted|8]. [And it brought out|13] [a blossom|14] [and it blossomed|15] [a flower|16], [and it ripened|17] [almonds|18]."
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it was",
+        "gloss": "And it happened",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -26,7 +107,7 @@
           "existing": "m7r",
           "word": 1
         },
-        "gloss": "from the next day",
+        "gloss": "on the next day",
         "language": "he",
         "lemma": "מָחֳרָת",
         "morph": "HR/Ncfsa",
@@ -42,7 +123,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he went",
+        "gloss": "that came",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqw3ms",
@@ -74,7 +155,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "into",
+        "gloss": "to",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -106,7 +187,7 @@
           "existing": "3wd",
           "word": 2
         },
-        "gloss": "the testimony",
+        "gloss": "the Testimony",
         "language": "he",
         "lemma": "עֵדוּת",
         "morph": "HTd/Ncfsa",
@@ -122,7 +203,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "and there!",
+        "gloss": "and behold",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HC/Tm",
@@ -138,7 +219,7 @@
           "existing": "pr7",
           "word": 0
         },
-        "gloss": "it had budded",
+        "gloss": "had sprouted",
         "language": "he",
         "lemma": "פָּרַח",
         "morph": "HVqp3ms",
@@ -154,7 +235,7 @@
           "existing": "n6h",
           "word": 0
         },
-        "gloss": "the rod of",
+        "gloss": "the staff of",
         "language": "he",
         "lemma": "מַטֶּה",
         "morph": "HNcmsc",
@@ -186,7 +267,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "of the house of",
+        "gloss": "for the house of",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HR/Ncmsc",
@@ -218,7 +299,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "and it had put forth",
+        "gloss": "And it brought out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HC/Vhw3ms",
@@ -234,7 +315,7 @@
           "existing": "pr7",
           "word": 1
         },
-        "gloss": "buds",
+        "gloss": "a blossom",
         "language": "he",
         "lemma": "פֶּרַח",
         "morph": "HNcmsa",
@@ -250,7 +331,7 @@
           "existing": "9w9",
           "word": 0
         },
-        "gloss": "and it had blossomed",
+        "gloss": "and it blossomed",
         "language": "he",
         "lemma": "צוּץ",
         "morph": "HC/Vhw3ms",
@@ -266,7 +347,7 @@
           "existing": "9w9",
           "word": 1
         },
-        "gloss": "blossom",
+        "gloss": "a flower",
         "language": "he",
         "lemma": "צִיץ",
         "morph": "HNcmsa",
@@ -282,7 +363,7 @@
           "existing": "gml",
           "word": 2
         },
-        "gloss": "and it had ripened",
+        "gloss": "and it ripened",
         "language": "he",
         "lemma": "גָּמַל",
         "morph": "HC/Vqw3ms",

@@ -1,6 +1,111 @@
 {
   "book": 4,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and they went",
+        "position": 0
+      },
+      {
+        "gloss": "and they came",
+        "position": 1
+      },
+      {
+        "gloss": "to",
+        "position": 2
+      },
+      {
+        "gloss": "Moses",
+        "position": 3
+      },
+      {
+        "gloss": "and to",
+        "position": 4
+      },
+      {
+        "gloss": "Aaron",
+        "position": 5
+      },
+      {
+        "gloss": "and to",
+        "position": 6
+      },
+      {
+        "gloss": "all",
+        "position": 7
+      },
+      {
+        "gloss": "the congregation",
+        "position": 8
+      },
+      {
+        "gloss": "of the sons",
+        "position": 9
+      },
+      {
+        "gloss": "of Israel",
+        "position": 10
+      },
+      {
+        "gloss": "to",
+        "position": 11
+      },
+      {
+        "gloss": "the wilderness",
+        "position": 12
+      },
+      {
+        "gloss": "of Paran",
+        "position": 13
+      },
+      {
+        "gloss": "at Kadesh",
+        "position": 14
+      },
+      {
+        "gloss": "And they brought back",
+        "position": 15
+      },
+      {
+        "gloss": "to them",
+        "position": 16
+      },
+      {
+        "gloss": "word",
+        "position": 17
+      },
+      {
+        "gloss": "and to",
+        "position": 18
+      },
+      {
+        "gloss": "all",
+        "position": 19
+      },
+      {
+        "gloss": "the congregation",
+        "position": 20
+      },
+      {
+        "gloss": "and they showed them",
+        "position": 21
+      },
+      {
+        "gloss": "object",
+        "position": 22
+      },
+      {
+        "gloss": "the fruit",
+        "position": 23
+      },
+      {
+        "gloss": "of the land",
+        "position": 24
+      }
+    ],
+    "translation": "[and they went|0] [and they came|1] [to|2] [Moses|3] [and to|4] [Aaron|5] [and to|6] [all|7] [the congregation|8] [of the sons|9] [of Israel|10], [to|11] [the wilderness|12] [of Paran|13] [at Kadesh|14]. [And they brought back|15] [word|17] [to them|16] [and to|18] [all|19] [the congregation|20], [and they showed them|21] {([object|22])} [the fruit|23] [of the land|24],"
+  },
   "source": "ot",
   "verse": 26,
   "words": [
@@ -138,7 +243,7 @@
           "existing": "y3d",
           "word": 1
         },
-        "gloss": "the congregation of",
+        "gloss": "the congregation",
         "language": "he",
         "lemma": "עֵדָה",
         "morph": "HNcfsc",
@@ -154,7 +259,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "of the sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -170,7 +275,7 @@
           "existing": "yiceraa2eel",
           "word": 0
         },
-        "gloss": "Israel",
+        "gloss": "of Israel",
         "language": "he",
         "lemma": "יִשְׂרָאֵל",
         "morph": "HNp",
@@ -202,7 +307,7 @@
           "existing": "dbr",
           "word": 2
         },
-        "gloss": "the wilderness of",
+        "gloss": "the wilderness",
         "language": "he",
         "lemma": "מִדְבָּר",
         "morph": "HNcmsc",
@@ -218,7 +323,7 @@
           "existing": "ppaa2raan",
           "word": 0
         },
-        "gloss": "Paran",
+        "gloss": "of Paran",
         "language": "he",
         "lemma": "פָּארָן",
         "morph": "HNp",
@@ -235,7 +340,7 @@
           "existing": "qdx",
           "word": 11
         },
-        "gloss": "Kadesh towards",
+        "gloss": "at Kadesh",
         "language": "he",
         "lemma": "קָדֵשׁ",
         "morph": "HNp/Sd",
@@ -251,7 +356,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "and they brought back",
+        "gloss": "And they brought back",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HC/Vhw3mp",
@@ -267,7 +372,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← them",
+        "gloss": "to them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",
@@ -299,7 +404,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and to",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -363,7 +468,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -379,7 +484,7 @@
           "existing": "prh",
           "word": 0
         },
-        "gloss": "the fruit of",
+        "gloss": "the fruit",
         "language": "he",
         "lemma": "פְּרִי",
         "morph": "HNcmsc",
@@ -395,7 +500,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "the land",
+        "gloss": "of the land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HTd/Ncbsa",

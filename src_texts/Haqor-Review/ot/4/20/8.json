@@ -1,6 +1,111 @@
 {
   "book": 4,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Take",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the staff",
+        "position": 2
+      },
+      {
+        "gloss": "and assemble",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "the congregation",
+        "position": 5
+      },
+      {
+        "gloss": "you",
+        "position": 6
+      },
+      {
+        "gloss": "and Aaron",
+        "position": 7
+      },
+      {
+        "gloss": "your brother",
+        "position": 8
+      },
+      {
+        "gloss": "and you shall speak",
+        "position": 9
+      },
+      {
+        "gloss": "to",
+        "position": 10
+      },
+      {
+        "gloss": "the rock",
+        "position": 11
+      },
+      {
+        "gloss": "in their sight",
+        "position": 12
+      },
+      {
+        "gloss": "and it will give",
+        "position": 13
+      },
+      {
+        "gloss": "its water",
+        "position": 14
+      },
+      {
+        "gloss": "And you shall bring out",
+        "position": 15
+      },
+      {
+        "gloss": "for them",
+        "position": 16
+      },
+      {
+        "gloss": "water",
+        "position": 17
+      },
+      {
+        "gloss": "from",
+        "position": 18
+      },
+      {
+        "gloss": "the rock",
+        "position": 19
+      },
+      {
+        "gloss": "and you shall make drink",
+        "position": 20
+      },
+      {
+        "gloss": "object",
+        "position": 21
+      },
+      {
+        "gloss": "the congregation",
+        "position": 22
+      },
+      {
+        "gloss": "and",
+        "position": 23
+      },
+      {
+        "gloss": "their livestock",
+        "position": 24
+      }
+    ],
+    "translation": "“[Take|0] {([object|1])} [the staff|2] [and assemble|3] {([object|4])} [the congregation|5], [you|6] [and Aaron|7] [your brother|8], [and you shall speak|9] [to|10] [the rock|11] [in their sight|12], [and it will give|13] [its water|14]. [And you shall bring out|15] [for them|16] [water|17] [from|18] [the rock|19], [and you shall make|20] {([object|21])} [the congregation|22] [and|23] [their livestock|24] [drink|20].”"
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +115,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "take",
+        "gloss": "Take",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVqv2ms",
@@ -26,7 +131,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +147,7 @@
           "existing": "n6h",
           "word": 0
         },
-        "gloss": "the rod",
+        "gloss": "the staff",
         "language": "he",
         "lemma": "מַטֶּה",
         "morph": "HTd/Ncmsa",
@@ -74,7 +179,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +243,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "brother your",
+        "gloss": "your brother",
         "language": "he",
         "lemma": "אָח",
         "morph": "HNcmsc/Sp2ms",
@@ -154,7 +259,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "and you will speak",
+        "gloss": "and you shall speak",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HC/Vpq2mp",
@@ -202,7 +307,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "to eyes their",
+        "gloss": "in their sight",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HR/Ncbdc/Sp3mp",
@@ -234,7 +339,7 @@
           "existing": "mym",
           "word": 0
         },
-        "gloss": "water its",
+        "gloss": "its water",
         "language": "he",
         "lemma": "מַיִם",
         "morph": "HNcmpc/Sp3ms",
@@ -250,7 +355,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "and you will bring out",
+        "gloss": "And you shall bring out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HC/Vhq2ms",
@@ -330,7 +435,7 @@
           "existing": "xqh",
           "word": 0
         },
-        "gloss": "and you will give drink to",
+        "gloss": "and you shall make drink",
         "language": "he",
         "lemma": "שָׁקָה",
         "morph": "HC/Vhq2ms",
@@ -346,7 +451,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -378,7 +483,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -394,7 +499,7 @@
           "existing": "b3r",
           "word": 2
         },
-        "gloss": "livestock their",
+        "gloss": "their livestock",
         "language": "he",
         "lemma": "בְּעִיר",
         "morph": "HNcmsc/Sp3mp",

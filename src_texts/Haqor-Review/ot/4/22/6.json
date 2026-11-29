@@ -1,6 +1,123 @@
 {
   "book": 4,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And now",
+        "position": 0
+      },
+      {
+        "gloss": "come",
+        "position": 1
+      },
+      {
+        "gloss": "please",
+        "position": 2
+      },
+      {
+        "gloss": "curse",
+        "position": 3
+      },
+      {
+        "gloss": "for me",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "people",
+        "position": 6
+      },
+      {
+        "gloss": "this",
+        "position": 7
+      },
+      {
+        "gloss": "for",
+        "position": 8
+      },
+      {
+        "gloss": "is mightier",
+        "position": 9
+      },
+      {
+        "gloss": "it",
+        "position": 10
+      },
+      {
+        "gloss": "than I",
+        "position": 11
+      },
+      {
+        "gloss": "Perhaps",
+        "position": 12
+      },
+      {
+        "gloss": "I will be able",
+        "position": 13
+      },
+      {
+        "gloss": "to strike",
+        "position": 14
+      },
+      {
+        "gloss": "against it",
+        "position": 15
+      },
+      {
+        "gloss": "and I will drive it out",
+        "position": 16
+      },
+      {
+        "gloss": "from",
+        "position": 17
+      },
+      {
+        "gloss": "the land",
+        "position": 18
+      },
+      {
+        "gloss": "For",
+        "position": 19
+      },
+      {
+        "gloss": "I know that",
+        "position": 20
+      },
+      {
+        "gloss": "object",
+        "position": 21
+      },
+      {
+        "gloss": "whom",
+        "position": 22
+      },
+      {
+        "gloss": "you bless",
+        "position": 23
+      },
+      {
+        "gloss": "is blessed",
+        "position": 24
+      },
+      {
+        "gloss": "and whom",
+        "position": 25
+      },
+      {
+        "gloss": "you curse",
+        "position": 26
+      },
+      {
+        "gloss": "is cursed",
+        "position": 27
+      }
+    ],
+    "translation": "[And now|0], [please|2] [come|1], [curse|3] [this|7] {([object|5])} [people|6] [for me|4], [for|8] [it|10] {[is|9]} [mightier|9] [than I|11]. [Perhaps|12] [I will be able|13] [to strike|14] [against it|15], [and I will drive it out|16] [from|17] [the land|18]. [For|19] [I know|20] {[that|20]} {([object|21])} [whom|22] [you bless|23] {[is|24]} [blessed|24], [and whom|25] [you curse|26] [is cursed|27].”"
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +127,7 @@
           "existing": "3nh",
           "word": 0
         },
-        "gloss": "and therefore",
+        "gloss": "And now",
         "language": "he",
         "lemma": "עַתָּה",
         "morph": "HC/D",
@@ -26,7 +143,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "come !",
+        "gloss": "come",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqv2ms/Sh",
@@ -58,7 +175,7 @@
           "existing": "2rr",
           "word": 0
         },
-        "gloss": "curse !",
+        "gloss": "curse",
         "language": "he",
         "lemma": "אָרַר",
         "morph": "HVqv2ms/Sh",
@@ -90,7 +207,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +223,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "the people",
+        "gloss": "people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HTd/Ncmsa",
@@ -154,7 +271,7 @@
           "existing": "39m",
           "word": 1
         },
-        "gloss": "is too mighty",
+        "gloss": "is mightier",
         "language": "he",
         "lemma": "עָצוּם",
         "morph": "HAamsa",
@@ -186,7 +303,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "for me",
+        "gloss": "than I",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR/Sp1cs",
@@ -202,7 +319,7 @@
           "existing": "2wly",
           "word": 0
         },
-        "gloss": "perhaps",
+        "gloss": "Perhaps",
         "language": "he",
         "lemma": "אוּלַי",
         "morph": "HD",
@@ -250,7 +367,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "it",
+        "gloss": "against it",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3ms",
@@ -266,7 +383,7 @@
           "existing": "grx",
           "word": 1
         },
-        "gloss": "and I will drive out it",
+        "gloss": "and I will drive it out",
         "language": "he",
         "lemma": "גָּרַשׁ",
         "morph": "HC/Vpi1cs/Sp3ms",
@@ -314,7 +431,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -330,7 +447,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "I know",
+        "gloss": "I know that",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVqp1cs",
@@ -346,7 +463,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -362,7 +479,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "the one whom",
+        "gloss": "whom",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -410,7 +527,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "and the one whom",
+        "gloss": "and whom",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HC/Tr",
@@ -442,7 +559,7 @@
           "existing": "2rr",
           "word": 0
         },
-        "gloss": "he is cursed",
+        "gloss": "is cursed",
         "language": "he",
         "lemma": "אָרַר",
         "morph": "HVHi3ms",

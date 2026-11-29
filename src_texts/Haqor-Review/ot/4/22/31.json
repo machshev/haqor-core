@@ -1,6 +1,79 @@
 {
   "book": 4,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And uncovered",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the eyes of",
+        "position": 3
+      },
+      {
+        "gloss": "Balaam",
+        "position": 4
+      },
+      {
+        "gloss": "and he saw",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "the angel of",
+        "position": 7
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 8
+      },
+      {
+        "gloss": "standing",
+        "position": 9
+      },
+      {
+        "gloss": "in the way",
+        "position": 10
+      },
+      {
+        "gloss": "and his sword",
+        "position": 11
+      },
+      {
+        "gloss": "drawn",
+        "position": 12
+      },
+      {
+        "gloss": "in his hand",
+        "position": 13
+      },
+      {
+        "gloss": "And he bowed",
+        "position": 14
+      },
+      {
+        "gloss": "and prostrated himself",
+        "position": 15
+      },
+      {
+        "gloss": "facedown",
+        "position": 16
+      }
+    ],
+    "translation": "[And|0] [Yahweh|1] [uncovered|0] {([object|2])} [the eyes of|3] [Balaam|4], [and he saw|5] {([object|6])} [the angel of|7] [Yahweh|8] [standing|9] [in the way|10] [and his sword|11] [drawn|12] [in his hand|13]. [And he bowed|14] [and prostrated himself|15] [facedown|16]."
+  },
   "source": "ot",
   "verse": 31,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "glh",
           "word": 0
         },
-        "gloss": "and he uncovered",
+        "gloss": "And uncovered",
         "language": "he",
         "lemma": "גָּלָה",
         "morph": "HC/Vpw3ms",
@@ -42,7 +115,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +179,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -170,7 +243,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "in the road",
+        "gloss": "in the way",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HRd/Ncbsa",
@@ -186,7 +259,7 @@
           "existing": "7rb",
           "word": 0
         },
-        "gloss": "and sword his",
+        "gloss": "and his sword",
         "language": "he",
         "lemma": "חֶרֶב",
         "morph": "HC/Ncfsc/Sp3ms",
@@ -204,7 +277,7 @@
           },
           "word": 0
         },
-        "gloss": "was drawn",
+        "gloss": "drawn",
         "language": "he",
         "lemma": "שָׁלַף",
         "morph": "HVqsfsa",
@@ -220,7 +293,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "in hand his",
+        "gloss": "in his hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc/Sp3ms",
@@ -236,7 +309,7 @@
           "existing": "qdd",
           "word": 0
         },
-        "gloss": "and he bowed low",
+        "gloss": "And he bowed",
         "language": "he",
         "lemma": "קָדַד",
         "morph": "HC/Vqw3ms",
@@ -252,7 +325,7 @@
           "existing": "x7h",
           "word": 0
         },
-        "gloss": "and he bowed down",
+        "gloss": "and prostrated himself",
         "language": "he",
         "lemma": "שָׁחָה",
         "morph": "HC/Vtw3ms",
@@ -268,7 +341,7 @@
           "existing": "2np",
           "word": 0
         },
-        "gloss": "to face his",
+        "gloss": "facedown",
         "language": "he",
         "lemma": "אַף",
         "morph": "HR/Ncmdc/Sp3ms",

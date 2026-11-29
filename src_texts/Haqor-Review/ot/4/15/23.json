@@ -1,6 +1,71 @@
 {
   "book": 4,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "object",
+        "position": 0
+      },
+      {
+        "gloss": "all",
+        "position": 1
+      },
+      {
+        "gloss": "that",
+        "position": 2
+      },
+      {
+        "gloss": "has commanded",
+        "position": 3
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 4
+      },
+      {
+        "gloss": "to you",
+        "position": 5
+      },
+      {
+        "gloss": "through",
+        "position": 6
+      },
+      {
+        "gloss": "Moses",
+        "position": 7
+      },
+      {
+        "gloss": "from",
+        "position": 8
+      },
+      {
+        "gloss": "the day",
+        "position": 9
+      },
+      {
+        "gloss": "that",
+        "position": 10
+      },
+      {
+        "gloss": "commanded",
+        "position": 11
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 12
+      },
+      {
+        "gloss": "and beyond",
+        "position": 13
+      },
+      {
+        "gloss": "for your generations",
+        "position": 14
+      }
+    ],
+    "translation": "{([object|0])} [all|1] [that|2] [Yahweh|4] [has commanded|3] [to you|5] [through|6] [Moses|7], [from|8] [the day|9] [that|10] [Yahweh|12] [commanded|11] [and beyond|13] [for your generations|14],"
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +123,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "he has commanded",
+        "gloss": "has commanded",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVpp3ms",
@@ -106,7 +171,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "by the hand of",
+        "gloss": "through",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc",
@@ -170,7 +235,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "when",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -186,7 +251,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "he commanded",
+        "gloss": "commanded",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVpp3ms",
@@ -218,7 +283,7 @@
           "existing": "hl2",
           "word": 0
         },
-        "gloss": "and onwards",
+        "gloss": "and beyond",
         "language": "he",
         "lemma": "הָלְאָה",
         "morph": "HC/D",
@@ -234,7 +299,7 @@
           "existing": "dwr",
           "word": 0
         },
-        "gloss": "to generations your",
+        "gloss": "for your generations",
         "language": "he",
         "lemma": "דּוֹר",
         "morph": "HR/Ncmpc/Sp2mp",

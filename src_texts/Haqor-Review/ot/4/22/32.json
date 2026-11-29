@@ -1,6 +1,91 @@
 {
   "book": 4,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And said",
+        "position": 0
+      },
+      {
+        "gloss": "to him",
+        "position": 1
+      },
+      {
+        "gloss": "the angel of",
+        "position": 2
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 3
+      },
+      {
+        "gloss": "For",
+        "position": 4
+      },
+      {
+        "gloss": "what reason",
+        "position": 5
+      },
+      {
+        "gloss": "have you struck",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "your female donkey",
+        "position": 8
+      },
+      {
+        "gloss": "these",
+        "position": 9
+      },
+      {
+        "gloss": "three",
+        "position": 10
+      },
+      {
+        "gloss": "times",
+        "position": 11
+      },
+      {
+        "gloss": "Behold",
+        "position": 12
+      },
+      {
+        "gloss": "I",
+        "position": 13
+      },
+      {
+        "gloss": "I have come out",
+        "position": 14
+      },
+      {
+        "gloss": "to oppose you",
+        "position": 15
+      },
+      {
+        "gloss": "for",
+        "position": 16
+      },
+      {
+        "gloss": "is reckless",
+        "position": 17
+      },
+      {
+        "gloss": "your way",
+        "position": 18
+      },
+      {
+        "gloss": "before me",
+        "position": 19
+      }
+    ],
+    "translation": "[And|0] [the angel of|2] [Yahweh|3] [said|0] [to him|1], “[For|4] [what reason|5] [have you struck|6] {([object|7])} [your female donkey|8] [these|9] [three|10] [times|11]? [Behold|12], [I|13], [I have come out|14] [to oppose you|15], [for|16] [your way|18] [is reckless|17] [before me|19]."
+  },
   "source": "ot",
   "verse": 32,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -74,7 +159,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "concerning",
+        "gloss": "For",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -90,7 +175,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "what?",
+        "gloss": "what reason",
         "language": "he",
         "lemma": "מָה",
         "morph": "HTi",
@@ -106,7 +191,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "did you strike",
+        "gloss": "have you struck",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HVhp2ms",
@@ -122,7 +207,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +223,7 @@
           "existing": "2tn",
           "word": 0
         },
-        "gloss": "female donkey your",
+        "gloss": "your female donkey",
         "language": "he",
         "lemma": "אָתוֹן",
         "morph": "HNcfsc/Sp2ms",
@@ -154,7 +239,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "these",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HPdxms",
@@ -186,7 +271,7 @@
           "existing": "rgl",
           "word": 0
         },
-        "gloss": "feet",
+        "gloss": "times",
         "language": "he",
         "lemma": "רֶגֶל",
         "morph": "HNcfpa",
@@ -202,7 +287,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "here!",
+        "gloss": "Behold",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HTm",
@@ -234,7 +319,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "I came out",
+        "gloss": "I have come out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HVqp1cs",
@@ -250,7 +335,7 @@
           "existing": "c6n",
           "word": 0
         },
-        "gloss": "to an adversary",
+        "gloss": "to oppose you",
         "language": "he",
         "lemma": "שָׂטָן",
         "morph": "HR/Ncmsa",
@@ -284,7 +369,7 @@
           },
           "word": 0
         },
-        "gloss": "it is precipitate",
+        "gloss": "is reckless",
         "language": "he",
         "lemma": "יָרַט",
         "morph": "HVqp3ms",
@@ -300,7 +385,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "the way",
+        "gloss": "your way",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HTd/Ncbsa",
@@ -316,7 +401,7 @@
           "existing": "ngd",
           "word": 1
         },
-        "gloss": "to before me",
+        "gloss": "before me",
         "language": "he",
         "lemma": "נֶגֶד",
         "morph": "HR/R/Sp1cs",
