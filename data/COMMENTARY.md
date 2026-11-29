@@ -47,5 +47,25 @@ and hyphens), in the app's own commentary shape:
   record's name, which catches an id a rebuild has moved.
 - A note is on at least one passage or element, and has text.
 
+## Links in the text
+
+The app links nothing it is not told to: a reference or a name in plain
+text stays plain. Link one with a Markdown link whose address is `haqor:`
+and the fragment of the element's share link:
+
+- a passage: `[Exo 16:33](haqor:/Exod.16.33)`, `[Num 3:7–8](haqor:/Num.3.7-8)`,
+  `[2:15](haqor:/Gen.2.15)` (a chapter and verse alone, for the note's own
+  book), `haqor:/Ps.23` for a whole chapter;
+- anything else: `haqor:/<kind>/<id>?l=<label>`, percent-encoded, e.g.
+  `[Noah](haqor:/name/2199?l=Noah)`,
+  `[וַיַּנִּחֵהוּ](haqor:/word/hebrew%3Aroot%3A%D7%A0%D7%95%D7%97?l=%D7%A0%D7%95%D7%97)`.
+
+Write the reference alone, or after the words it supports in brackets:
+`the river ([2:10](haqor:/Gen.2.10))`. Link a word or name once, at its first
+mention outside the bold headings. Tapping a link previews the element over
+the note, with a button to go to it. The card's line of references above the
+note leaves out what the text links, all but the note's first passage, so
+link what the text names and leave in `refs` what it is on.
+
 `cargo run -p haqor-cli -- db gen-commentary` rebuilds the table in
 `data/haqor.db` after checking every note; `db gen-runtime` builds it too.
