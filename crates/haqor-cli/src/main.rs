@@ -488,6 +488,9 @@ enum DbCommands {
         /// Haqor's own place identifications, which replace OpenBible.info's.
         #[arg(long, default_value = "data/place_overrides.json")]
         place_overrides: PathBuf,
+        /// Haqor's own account of people, where TIPNR's says too little.
+        #[arg(long, default_value = "data/person_overrides.json")]
+        person_overrides: PathBuf,
         /// Haqor's journeys, drawn through the places.
         #[arg(long, default_value = "data/journeys.json")]
         journeys: PathBuf,
@@ -967,6 +970,7 @@ fn main() -> Result<()> {
                 db,
                 src_texts,
                 place_overrides,
+                person_overrides,
                 journeys,
                 event_overrides,
                 event_sequences,
@@ -975,6 +979,7 @@ fn main() -> Result<()> {
                     &db,
                     &src_texts,
                     &place_overrides,
+                    &person_overrides,
                     &journeys,
                     &event_overrides,
                     &event_sequences,

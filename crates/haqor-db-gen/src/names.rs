@@ -73,7 +73,8 @@ CREATE TABLE name_form(
 
 -- Links to other records: father, mother, sibling, partner, child, founder,
 -- inhabitant. `flag` is TIPNR's: a (an ancestor rather than a parent), d (a
--- people descended from them), f (a founder), ? (uncertain), or empty.
+-- people descended from them), f (a founder), ? (uncertain), or empty; or
+-- Haqor's m (a maker rather than a parent: Adam, \"of God\").
 CREATE TABLE name_link(
     entity_id INTEGER NOT NULL,
     ord       INTEGER NOT NULL,
@@ -567,13 +568,15 @@ fn distinct(locations: &[Location]) -> Vec<&Location> {
 
 /// Rebuild the name and sense tables of a runtime database in place from the
 /// prepared files in `src_texts`, placing the places `place_overrides` names
-/// where it says, the journeys of `journeys` through them, and the events of
+/// where it says, the people `person_overrides` describes as it says, the
+/// journeys of `journeys` through them, and the events of
 /// the Bible, corrected by `event_overrides`, with the people and places
 /// taking part, and the sequences of `event_sequences` ordering them.
 pub fn build_names(
     db: &Connection,
     src_texts: &Path,
     place_overrides: &Path,
+    person_overrides: &Path,
     journeys: &Path,
     event_overrides: &Path,
     event_sequences: &Path,
@@ -594,6 +597,11 @@ pub fn build_names(
         .collect::<serde_json::Result<_>>()
         .context("reading the prepared TIPNR records")?;
     let (splits, added_words) = amend_records(place_overrides, &mut records)?;
+    let amended = crate::person_overrides::amend(person_overrides, &mut records)?;
+    info!(
+        "Amended {amended} people as {} says",
+        person_overrides.display()
+    );
     let reviewed = haqor_core::reviewed_names::ReviewedNames::read(src_texts)?;
     crate::reviewed_names::extend(&mut records, &reviewed)?;
     let places = crate::geocoding::read_prepared(src_texts)?;
@@ -1083,6 +1091,7 @@ pub fn gen_names(
     path: &Path,
     src_texts: &Path,
     place_overrides: &Path,
+    person_overrides: &Path,
     journeys: &Path,
     event_overrides: &Path,
     event_sequences: &Path,
@@ -1092,6 +1101,7 @@ pub fn gen_names(
         &db,
         src_texts,
         place_overrides,
+        person_overrides,
         journeys,
         event_overrides,
         event_sequences,
@@ -1238,6 +1248,9 @@ mod tests {
             &db,
             &src_texts,
             &root.join("data").join(PLACE_OVERRIDES),
+            &root
+                .join("data")
+                .join(crate::person_overrides::PERSON_OVERRIDES),
             &root.join("data").join(crate::journeys::JOURNEYS),
             &root.join("data").join(crate::events::EVENT_OVERRIDES),
             &root.join("data").join(crate::sequences::EVENT_SEQUENCES),
@@ -1351,6 +1364,37 @@ mod tests {
             (name.as_str(), father.as_str()),
             ("Zechariah", "Jeroboam"),
             "{description}"
+        );
+
+        // As person_overrides.json has them: Adam the first man, of God his
+        // maker and no brother of Eve; Noah's wife unnamed, and Naamah of
+        // Cain's line no one's mother.
+        let links = |name: &str, description: &str| -> Vec<(String, String, String)> {
+            db.prepare(
+                "SELECT l.relation, o.name, l.flag FROM name_entity e \
+                 JOIN name_link l USING(entity_id) \
+                 JOIN name_entity o ON o.entity_id = l.other_id \
+                 WHERE e.name = ?1 AND e.description LIKE ?2 ORDER BY l.ord",
+            )
+            .unwrap()
+            .query_map([name, description], |row| {
+                Ok((row.get(0)?, row.get(1)?, row.get(2)?))
+            })
+            .unwrap()
+            .collect::<rusqlite::Result<_>>()
+            .unwrap()
+        };
+        let adam = links("Adam", "The first man%");
+        assert_eq!(adam[0], ("father".into(), "Yahweh".into(), "m".into()));
+        assert!(adam.iter().all(|l| l.0 != "sibling"), "{adam:?}");
+        let noah = links("Noah", "%built the ark%");
+        assert_eq!(noah.len(), 4, "{noah:?}");
+        assert!(noah.iter().all(|l| l.0 != "partner"), "{noah:?}");
+        let naamah = links("Naamah", "%Cain's line%");
+        assert!(!naamah.is_empty(), "{naamah:?}");
+        assert!(
+            naamah.iter().all(|l| l.0 != "partner" && l.0 != "child"),
+            "{naamah:?}"
         );
 
         // Bethlehem of Judah is on the map, south of Jerusalem.

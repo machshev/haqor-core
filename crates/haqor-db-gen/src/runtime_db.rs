@@ -334,7 +334,8 @@ pub(crate) fn attach_lexicon_views(db: &Connection) -> Result<()> {
 /// Build `haqor.db` from the four generation databases in `data_dir`, plus the
 /// thematic cross references, syntax trees, English translation, and people,
 /// places and word senses read from `src_texts`, the places Haqor identifies
-/// itself from `data_dir`'s `place_overrides.json`, its journeys from
+/// itself from `data_dir`'s `place_overrides.json`, its account of people from
+/// `person_overrides.json`, its journeys from
 /// `journeys.json`, its corrections to the events from
 /// `event_overrides.json`, its prophecies from `prophecies.json`, its
 /// apologetics from `apologetics.json` and its book outlines from
@@ -403,6 +404,7 @@ pub fn generate_runtime(
         &Connection::open(output)?,
         src_texts,
         &data_dir.join(crate::names::PLACE_OVERRIDES),
+        &data_dir.join(crate::person_overrides::PERSON_OVERRIDES),
         &data_dir.join(crate::journeys::JOURNEYS),
         &data_dir.join(crate::events::EVENT_OVERRIDES),
         &data_dir.join(crate::sequences::EVENT_SEQUENCES),

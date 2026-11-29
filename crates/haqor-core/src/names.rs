@@ -77,7 +77,8 @@ pub struct NameLink {
     /// `inhabitant`.
     pub relation: String,
     /// `a` (an ancestor rather than a parent), `d` (a people descended from
-    /// them), `f` (a founder), `?` (uncertain), or empty.
+    /// them), `f` (a founder), `?` (uncertain), `m` (a maker rather than a
+    /// parent: Adam, "of God"), or empty.
     pub flag: String,
     pub other: NameSummary,
 }

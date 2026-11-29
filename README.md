@@ -314,6 +314,14 @@ lists under their Greek forms. The sources are prepared in
 cargo run --release -- db gen-names   # rebuild the tables alone
 ```
 
+TIPNR describes most people in a formula ("Man living at the time before the
+Flood") and here and there records what the text does not say, so
+`data/person_overrides.json` describes people as the text does, and corrects
+their family links: Adam the first man, with Yahweh as his maker (Luke 3:38);
+Noah with no named wife, where TIPNR had Naamah of Genesis 4:22; the two
+Enochs and the two Lamechs told apart. See `data/PERSON_OVERRIDES.md`.
+`Bible::namesakes` lists the other records of a record's name.
+
 38,720 words name one of 4,247 records, 4,759 New Testament verses name
 one, and 1,005 places have a position. 259,392 words have one of 6,714 senses: `surface_sense` gives each surface
 the sense most of its occurrences have, and `word_sense` only the

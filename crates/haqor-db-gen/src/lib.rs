@@ -26,6 +26,7 @@ mod names;
 mod occurrences;
 mod oshb;
 mod outlines;
+mod person_overrides;
 mod peshitta_greek;
 mod prefilter;
 mod proper_names;
@@ -71,6 +72,7 @@ pub use lxx::{LxxSummary, import_lxx};
 pub use names::{NamesSummary, build_names, gen_names};
 pub use occurrences::parse_ot_coverage;
 pub use outlines::{OUTLINES, OutlinesSummary, build_outlines, gen_outlines};
+pub use person_overrides::PERSON_OVERRIDES;
 pub use prophecy::{PROPHECIES, ProphecySummary, build_prophecies, gen_prophecy};
 pub use quotations::{
     GenQuotesOptions, KNOWN_FALSE, KNOWN_PARALLELS, KNOWN_QUOTATIONS, LinkKind, Matcher,
