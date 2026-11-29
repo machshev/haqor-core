@@ -4,8 +4,8 @@
   "status": "draft",
   "created": "2026-11-29",
   "updated": "2026-11-29",
-  "gloss": "robe",
-  "summary": "A garment worn beneath the ephod, woven with an opening for the head.",
+  "gloss": "robe, breach of faith",
+  "summary": "A garment worn beneath the ephod, woven with an opening for the head. The verb and its accompanying noun describe a betrayal of trust involving sacred property or a neighbor's goods. Their connection with the robe is uncertain.",
   "words": [
     {
       "lemma": "מְעִיל",
@@ -36,6 +36,71 @@
             {
               "ref": "Exo.39.26",
               "role": "example"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "מַעַל",
+      "pos": "noun",
+      "gloss": "breach of faith",
+      "bdb": [
+        "m.cz.ab"
+      ],
+      "gender": "m",
+      "senses": [
+        {
+          "id": "breach-of-faith",
+          "gloss": "breach of faith",
+          "definition": "A violation of trust. Mishandling sacred property and deceiving a neighbor about entrusted goods both incur this guilt before Yahweh.",
+          "evidence": [
+            {
+              "ref": "Lev.5.15",
+              "role": "defining"
+            },
+            {
+              "ref": "Lev.5.21",
+              "role": "example"
+            },
+            {
+              "ref": "Lev.26.40",
+              "role": "example"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "מָעַל",
+      "pos": "verb",
+      "gloss": "act unfaithfully",
+      "bdb": [
+        "m.cz.aa"
+      ],
+      "stems": [
+        {
+          "stem": "qal",
+          "gloss": "act unfaithfully",
+          "senses": [
+            {
+              "id": "act-unfaithfully",
+              "gloss": "act unfaithfully",
+              "definition": "To betray a trust, whether by misusing what belongs to Yahweh or by dealing falsely with a neighbor.",
+              "evidence": [
+                {
+                  "ref": "Lev.5.15",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Lev.5.21",
+                  "role": "example"
+                },
+                {
+                  "ref": "Lev.26.40",
+                  "role": "example"
+                }
+              ]
             }
           ]
         }

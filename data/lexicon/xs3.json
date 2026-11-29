@@ -1,0 +1,95 @@
+{
+  "id": "xs3",
+  "root": "שסע",
+  "status": "draft",
+  "created": "2026-11-29",
+  "updated": "2026-11-29",
+  "gloss": "split, cleft",
+  "summary": "A hoof parts into two, leaving a cleft. The verb also describes opening a bird at the wings for an offering.",
+  "words": [
+    {
+      "lemma": "שֶׁסַע",
+      "pos": "noun",
+      "gloss": "cleft, split",
+      "bdb": [
+        "v.er.ab"
+      ],
+      "gender": "m",
+      "senses": [
+        {
+          "id": "cleft-split",
+          "gloss": "cleft, split",
+          "definition": "The division in a hoof. The dietary law speaks of a hoof divided by a cleft as one of the marks of a permitted land animal.",
+          "evidence": [
+            {
+              "ref": "Lev.11.3",
+              "role": "defining"
+            },
+            {
+              "ref": "Lev.11.7",
+              "role": "example"
+            },
+            {
+              "ref": "Lev.11.26",
+              "role": "example"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "שָׁסַע",
+      "pos": "verb",
+      "gloss": "split, tear open",
+      "bdb": [
+        "v.er.aa"
+      ],
+      "stems": [
+        {
+          "stem": "piel",
+          "gloss": "tear open",
+          "senses": [
+            {
+              "id": "tear-open",
+              "gloss": "tear open",
+              "definition": "The priest tears the bird open by its wings, leaving it in one piece.",
+              "evidence": [
+                {
+                  "ref": "Lev.1.17",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "qal",
+          "gloss": "be split, part",
+          "senses": [
+            {
+              "id": "be-split-part",
+              "gloss": "be split, part",
+              "definition": "Of a hoof, to divide into two distinct parts.",
+              "evidence": [
+                {
+                  "ref": "Lev.11.3",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Lev.11.7",
+                  "role": "example"
+                },
+                {
+                  "ref": "Lev.11.26",
+                  "role": "example"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cognates": [],
+  "doctrine": []
+}

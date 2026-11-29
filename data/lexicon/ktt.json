@@ -4,8 +4,8 @@
   "status": "draft",
   "created": "2026-11-29",
   "updated": "2026-11-29",
-  "gloss": "beaten",
-  "summary": "Describes the olive oil obtained by pounding, specified for the lamp and the offering.",
+  "gloss": "beaten, crush",
+  "summary": "Describes the olive oil obtained by pounding, specified for the lamp and the offering. The verb describes crushing, including an injury to an animal.",
   "words": [
     {
       "lemma": "כָּתִית",
@@ -27,6 +27,33 @@
             {
               "ref": "Exo.29.40",
               "role": "example"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "כָּתַת",
+      "pos": "verb",
+      "gloss": "crush",
+      "bdb": [
+        "k.dv.aa"
+      ],
+      "stems": [
+        {
+          "stem": "qal",
+          "gloss": "crush",
+          "senses": [
+            {
+              "id": "crush",
+              "gloss": "crush",
+              "definition": "To break down by pressure or repeated blows. The passive participle describes an injury that disqualifies an animal from being offered.",
+              "evidence": [
+                {
+                  "ref": "Lev.22.24",
+                  "role": "defining"
+                }
+              ]
             }
           ]
         }

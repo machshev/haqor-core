@@ -5,7 +5,7 @@
   "created": "2026-11-29",
   "updated": "2026-11-29",
   "gloss": "morsel, piece",
-  "summary": "A portion of bread. Abraham offers his visitors a morsel to sustain them before they continue their journey.",
+  "summary": "A portion of bread. Abraham offers his visitors a morsel to sustain them before they continue their journey. The verb describes breaking the griddle offering into such pieces.",
   "words": [
     {
       "lemma": "פַּת",
@@ -27,6 +27,33 @@
       ],
       "bdb": [
         "q.eg.ab"
+      ]
+    },
+    {
+      "lemma": "פָּתַת",
+      "pos": "verb",
+      "gloss": "break into pieces",
+      "bdb": [
+        "q.eg.aa"
+      ],
+      "stems": [
+        {
+          "stem": "qal",
+          "gloss": "break into pieces",
+          "senses": [
+            {
+              "id": "break-into-pieces",
+              "gloss": "break into pieces",
+              "definition": "To divide a whole into small pieces. The grain offering cooked on the griddle is broken up before oil is poured over it.",
+              "evidence": [
+                {
+                  "ref": "Lev.2.6",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
       ]
     }
   ],

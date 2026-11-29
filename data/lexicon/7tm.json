@@ -5,7 +5,7 @@
   "created": "2026-11-29",
   "updated": "2026-11-29",
   "gloss": "signet, seal",
-  "summary": "Both nouns designate Judah’s personal seal. Tamar requests it as a pledge and later presents it to establish its owner’s identity.",
+  "summary": "Both nouns designate Judah’s personal seal. Tamar requests it as a pledge and later presents it to establish its owner’s identity. The verb describes an opening sealed by a discharge.",
   "words": [
     {
       "lemma": "חֹתֶמֶת",
@@ -49,6 +49,33 @@
       ],
       "bdb": [
         "h.hb.ab"
+      ]
+    },
+    {
+      "lemma": "חָתַם",
+      "pos": "verb",
+      "gloss": "seal up, obstruct",
+      "bdb": [
+        "h.hb.aa"
+      ],
+      "stems": [
+        {
+          "stem": "hiphil",
+          "gloss": "seal up, obstruct",
+          "senses": [
+            {
+              "id": "seal-up-obstruct",
+              "gloss": "seal up, obstruct",
+              "definition": "To close an opening. In the law of discharges, the discharge can either flow from the body or block its outlet.",
+              "evidence": [
+                {
+                  "ref": "Lev.15.3",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
       ]
     }
   ],

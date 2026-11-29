@@ -4,8 +4,8 @@
   "status": "draft",
   "created": "2026-11-29",
   "updated": "2026-11-29",
-  "gloss": "blossom",
-  "summary": "A flower appearing on a plant. In the cupbearer’s dream the vine puts forth blossoms before its grapes ripen.",
+  "gloss": "blossom, hawk",
+  "summary": "A flower appearing on a plant. In the cupbearer’s dream the vine puts forth blossoms before its grapes ripen. The same spelling also names a bird of prey. Its connection with the blossom is uncertain.",
   "words": [
     {
       "lemma": "נֵץ",
@@ -27,6 +27,32 @@
       ],
       "bdb": [
         "n.ew.ac"
+      ]
+    },
+    {
+      "lemma": "נֵץ",
+      "pos": "noun",
+      "gloss": "hawk",
+      "bdb": [
+        "n.ex.ab"
+      ],
+      "gender": "m",
+      "senses": [
+        {
+          "id": "hawk",
+          "gloss": "hawk",
+          "definition": "A bird of prey whose kinds are excluded from food. Job describes it spreading its wings toward the south.",
+          "evidence": [
+            {
+              "ref": "Lev.11.16",
+              "role": "defining"
+            },
+            {
+              "ref": "Job.39.26",
+              "role": "example"
+            }
+          ]
+        }
       ]
     }
   ],

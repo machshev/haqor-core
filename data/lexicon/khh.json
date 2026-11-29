@@ -4,8 +4,8 @@
   "status": "draft",
   "created": "2026-11-29",
   "updated": "2026-11-29",
-  "gloss": "grow dim",
-  "summary": "To lose the ability to see clearly. Isaac’s eyes have grown dim in his old age.",
+  "gloss": "grow dim, faded",
+  "summary": "To lose the ability to see clearly. Isaac’s eyes have grown dim in his old age. The adjective describes a mark on the skin whose color is faint.",
   "words": [
     {
       "lemma": "כָּהָה",
@@ -32,6 +32,39 @@
       ],
       "bdb": [
         "k.aq.aa"
+      ]
+    },
+    {
+      "lemma": "כֵּהֶה",
+      "pos": "adjective",
+      "gloss": "faint, faded",
+      "bdb": [
+        "k.aq.ab"
+      ],
+      "senses": [
+        {
+          "id": "faint-faded",
+          "gloss": "faint, faded",
+          "definition": "Dull in color or diminished in brightness. The priest distinguishes a faded mark on the skin from one that is spreading.",
+          "evidence": [
+            {
+              "ref": "Lev.13.21",
+              "role": "defining"
+            },
+            {
+              "ref": "Lev.13.26",
+              "role": "example"
+            },
+            {
+              "ref": "Lev.13.28",
+              "role": "example"
+            },
+            {
+              "ref": "Lev.13.39",
+              "role": "example"
+            }
+          ]
+        }
       ]
     }
   ],

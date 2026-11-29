@@ -4,8 +4,8 @@
   "status": "draft",
   "created": "2026-11-29",
   "updated": "2026-11-29",
-  "gloss": "camel saddle, weapon, basin",
-  "summary": "Rachel hides the teraphim in the furnishings of a camel saddle. The term in Jacob’s words about Simeon and Levi designates an instrument of violence whose precise sense and relationship to the saddle are uncertain. In the sanctuary instructions the bronze basin holds water for washing.",
+  "gloss": "camel saddle, weapon, basin, stove",
+  "summary": "Rachel hides the teraphim in the furnishings of a camel saddle. The term in Jacob’s words about Simeon and Levi designates an instrument of violence whose precise sense and relationship to the saddle are uncertain. In the sanctuary instructions the bronze basin holds water for washing. כִּיר is paired with an oven as a cooking installation.",
   "words": [
     {
       "lemma": "כָּר",
@@ -80,6 +80,28 @@
             {
               "ref": "Exo.40.30",
               "role": "example"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "כִּיר",
+      "pos": "noun",
+      "gloss": "cooking stove",
+      "bdb": [
+        "k.ax.ae"
+      ],
+      "gender": "m",
+      "senses": [
+        {
+          "id": "cooking-stove",
+          "gloss": "cooking stove",
+          "definition": "A cooking installation paired with an oven. If the carcass of one of the listed creatures falls on it, it must be broken up.",
+          "evidence": [
+            {
+              "ref": "Lev.11.35",
+              "role": "defining"
             }
           ]
         }
