@@ -22,6 +22,40 @@ own strength rather than the find carrying one.
   text.
 - `wikipedia`: the find's Wikipedia article, for facts Mykytiuk does not cover
   (most passages, and finds that name no one).
+- The rest cite a work for the finds it covers: `gordon-1940` for the Nuzi
+  tablets, and for Eden and the ark on Aragats (`PLACE_OVERRIDES.md`, "Eden
+  and the ark") McFarland's series (`mcfarland-2026`), where a link is his
+  argument, Calmet, Strabo and Pliny in translation, and the excavators'
+  reports or the museums' and coin catalogues' records. A link to McFarland
+  is his claim, which the find's `note` says where others confirm or
+  contradict. Unlike Mykytiuk's, these links quote their sources.
+
+## Dates before Abraham
+
+Haqor dates the Bible by Floyd Nolen Jones's chronology (`EVENTS.md`):
+creation in 4004 BC, the flood in 2348 BC, Babel in 2246 BC, Abraham born in
+1997 BC. Radiocarbon dates and the conventional dates of the third millennium
+put much of the archaeological record before the flood, and some before
+creation; Haqor holds that radiocarbon dating is not accurate about the
+flood, and that most of that record is after it. A find's `year` is
+therefore its place on the Bible's chronology, and its `date` gives that
+first and the measured or conventional date in brackets. The rule, on the
+conventional or radiocarbon year `c` (BC negative):
+
+- from 1750 BC on (Hammurabi, Mari), `c` itself: the conventional and the
+  Bible's chronology roughly agree;
+- from Sargon of Akkad (2320 BC) to 1750 BC, scaled so that Sargon begins in
+  2200 BC, after Babel, as Douglas Petrovich's Nimrod = Sargon requires
+  (Nimrod reigned "in a later historical era" than the tower):
+  `-1750 + (c + 1750) × 450 / 570`. Ur III (conventionally 2111–2004 BC)
+  falls in 2035–1950 BC, the Ur of Abram's youth;
+- before Sargon, scaled so that the end of the Ice Age (10,000 BC) is the
+  ark's landing (2347 BC): `-2200 + (c + 2320) × 147 / 7680`. Babel then
+  falls in the Ubaid period, where Petrovich puts the tower at Eridu; the
+  Kura–Araxes culture, Sakdrisi and the vishaps of Aragats just after it.
+
+The rule keeps the archaeological order and is an estimate, not a
+measurement; `event_overrides.json` dates Nimrod's kingdom by it.
 
 ## A find
 

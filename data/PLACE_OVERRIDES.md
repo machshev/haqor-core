@@ -161,6 +161,68 @@ takes for Cush; the Hiddekel is the Tigris. TIPNR gives the Gihon of Eden and
 the spring of Jerusalem where Solomon was anointed one record, so the spring
 is split from it and keeps OpenBible.info's site.
 
+McFarland's rivers are Augustin Calmet's (*Commentaire littéral*, *La
+Genèse*, Paris 1707, pp. 50-66): "le Paradis terrestre étoit situé dans
+l'Armenie, entre les sources du Tigre, de l'Euphrate, du Phase & de
+l'Araxe"; "le Phison; c'est-à-dire, le Phasis, Fleuve celebre de la
+Colchide"; the Gihon fits nothing better "qu'à l'Araxe, … qui va se décharger
+dans la mer Caspie". Chamich's *History of Armenia* (tr. Avdall, 1827, I,
+pp. 12-13) has the river of Armavir, in the plain of Aragats, once named
+Gihon: Aramais built his city "near the banks of the river before mentioned,
+which had received the name of Gihon … and the name of the river he changed
+to Arax, after his son Arast". Movses Khorenatsi, his source (I.12), names the
+river after Erast but not the Gihon; Issaverdens (1874) repeats that "Araxe,
+is the Gihon of the Scriptures". Nansen (*Armenia and the Near East*, 1928),
+of the plain between Ararat and Aragats: "Here, or at any rate somewhere near,
+was the site of the Garden of Eden with the four river-heads." Strabo has the Euphrates and the Araxes
+rise in one mountain of Armenia, "Mt. Abus, whence flow both the Euphrates and
+the Araxes" (*Geography* 11.14.2), and the Phasis "having its sources in
+Armenia" (11.2.17). Each record's `note` gives the full quotations and
+references; Josephus's Ganges and Nile (*Antiquities* 1.1.3) and the
+Septuagint's Ethiopia for Cush are the reading set aside.
+
+Havilah, the land of gold the Pishon goes around (2:11-12), is therefore
+Colchis, the land of the Rioni, which McFarland finds "just north of Armenia",
+the "gold capital of the ancient world", and Calmet before him ("il suffit de
+montrer un Hevilah sur le Phasis"). Its gold is the golden fleece's: Strabo's
+Soanes take the gold the torrents carry down "by means of perforated troughs
+and fleecy skins, and … this is the origin of the myth of the golden fleece"
+(11.2.19), and Pliny's Saulaces of Colchis "extracted from it a large amount
+of gold and silver" (*Natural History* 33.15). TIPNR places Havilah in Arabia;
+Haqor draws the Colchian lowland and the Rioni's basin, with the pin at Vani.
+
+Cush, the land the Gihon goes around (2:13), shares TIPNR's record with the
+Cush of the later books, south of Egypt, so it is split off for that verse
+(`Cush_of_Eden@Gen.2.13`), the review of names (`src_texts/Haqor-Names/
+review.json` and `src_texts/Haqor-Review/ot/1/2/13.json`) naming the split.
+McFarland takes it for the Kassites (Akkadian Kaššû, Greek Κοσσαῖοι), and
+Delitzsch (*Wo lag das Paradies?*, 1881) and Sayce (1894) also equated the
+Cush of 2:13 with the Kassites, though in Babylonia; Delitzsch rejects the
+Armenian "Gichon-Araxes, Pischon-Phasis, Kusch-Kossäer". But the Kassites of
+the classical writers lived east of Media, "as far as the Caspian Gates"
+(Strabo 16.1.17), not on the Araxes. Calmet puts Cush on the Araxes itself:
+"il s'agit ici de trouver le pays de Cusch sur l'Araxe … leur pays est celui
+qui est arrosé par l'Araxe". Haqor draws it, as an estimate, along the
+Araxes from Nakhchivan to the Caspian, which the river goes around, as
+Strabo has it bend "towards the west and towards the north" and "passing
+through the Araxene Plain, empt[y] into the Caspian Sea" (11.14.3); its lower
+course was Caspianê, "named after the Caspian tribe, as was also the sea"
+(11.4.5).
+
+Assyria (2:14), east of which the Hiddekel goes, is the Mesopotamian land on
+any reading and keeps OpenBible.info's.
+
+`artifacts.json` has the finds bearing on these places: the Sakdrisi gold
+mine, the oldest known, and the gold of Vani's graves, for Havilah; Strabo and
+Pliny; the obsidian of Pokr Arteni on Aragats, which McFarland reads as the
+shoham stone (2:12); the vishap stelae of Tirinkatar, raised about 4200-4000 BC
+by the high springs of Aragats, monuments of a cult of water (2:10), carved as
+fish and hides, not serpents; the Areni-1 winery, the oldest known (9:20); the
+Naver burial mounds, his candidate for the tombs of
+Noah's family (9:29), with what of his account is unconfirmed; and the Noah
+coins of Apamea in Phrygia, which witness the story but claim the ark for a
+rival site.
+
 McFarland does not claim that the four rise at Aragats today; the text says
 that a river went out of Eden to water the garden and from there parted into
 four heads (2:10). Each river is drawn with its course before the flood, from
@@ -195,5 +257,5 @@ OpenBible.info's pins and courses below the junction, and the Tigris its
 photograph, so they keep their places in the later books.
 
 The places page's "Eden and the ark" chip shows these places alone: Eden, the
-garden, the four rivers, Ararat, the resting place of the ark, and Noah's
+garden, the four rivers, Havilah and Cush, Ararat, the resting place of the ark, and Noah's
 altar, vineyard and tomb, on the Armenian highlands.
