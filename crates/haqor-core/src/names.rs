@@ -197,10 +197,12 @@ fn round(degrees: f64) -> f64 {
 pub struct OtherName {
     pub name: String,
     /// `earlier` (a name borne before the record's own: Abram), `later` (one
-    /// taken after it), `also` (another name borne beside it: Jedidiah) or
-    /// `spelling` (the same name written otherwise: Cainan).
+    /// taken after it), `also` (another name borne beside it: Jedidiah),
+    /// `spelling` (the same name written otherwise: Cainan) or `perhaps` (the
+    /// name of one who may be the same person, where the text does not say:
+    /// Sheshbazzar for Zerubbabel).
     pub kind: String,
-    /// Where the text gives the name, or how; may be empty.
+    /// Where the text gives the name, and on what the identification rests.
     pub note: String,
 }
 

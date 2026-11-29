@@ -322,8 +322,11 @@ Noah with no named wife, where TIPNR had Naamah of Genesis 4:22; Jesus the
 Son of God, and of Joseph "as was supposed" (Luke 3:23); the two
 Enochs and the two Lamechs told apart. See `data/PERSON_OVERRIDES.md`.
 A record also keeps the other names it goes by (`name_other`): an earlier or
-later name (Abram, Hoshea), another name (Jedidiah, Cephas) or another
-spelling (Cainan), read from TIPNR's forms and corrected in the same file.
+later name (Abram, Hoshea), another name (Jedidiah, Cephas), another
+spelling (Cainan), or the name of one who may be the same person where the
+text does not say (Sheshbazzar). TIPNR's forms suggest them; each is given in
+the same file with the verses it rests on, and the build fails on one that
+is not. The file's `retags` move the words TIPNR tags to the wrong record.
 `Bible::namesakes` lists the other records sharing a record's name or any of
 those.
 

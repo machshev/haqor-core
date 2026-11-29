@@ -4,15 +4,18 @@
 //! TIPNR gives a record one name and lists the rest among its forms: the
 //! Hebrew forms with the English names translations give each, and the Greek
 //! in the line of its summary that says what it is "referred to as". The
-//! names found there are kept as `also` (another name) or `spelling`;
-//! `data/person_overrides.json` says which of them a person was given
-//! earlier or later, and corrects the list where it is wrong.
+//! names found there are only candidates: TIPNR gives no verse for them, and
+//! some rest on its own identification of two people. The build takes none
+//! of them unread: `data/person_overrides.json` gives each record's other
+//! names, each with the verses that give it, and the build fails on a record
+//! TIPNR gives other names that no entry there has gone through.
 
 use serde_json::{Value, json};
 
 /// How another name stands to the record's own: borne before it, taken
-/// after it, borne beside it, or the same name spelled otherwise.
-pub const KINDS: [&str; 4] = ["earlier", "later", "also", "spelling"];
+/// after it, borne beside it, the same name spelled otherwise, or (`perhaps`)
+/// the name of one who may be the same person, where the text does not say.
+pub const KINDS: [&str; 5] = ["earlier", "later", "also", "spelling", "perhaps"];
 
 /// TIPNR's words for a form that is a name of its own, and for one that is
 /// the record's name written another way. Its other forms are gentilics

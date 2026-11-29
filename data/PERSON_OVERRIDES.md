@@ -21,8 +21,8 @@ Each entry of `people` amends one TIPNR record, a person or other named thing
 - `summary`, if given, replaces TIPNR's: a list of lines, each a sentence or
   two of what the text says, with the verses that say it.
 - `names`, if given, replace the other names the record goes by (see below):
-  each a `name`, a `kind` and, if wanted, a `note` saying where the text
-  gives the name, or how. An empty list says it has none.
+  each a `name`, a `kind` and a `note` saying where the text gives the name
+  and on what the identification rests. An empty list says it has none.
 - `links`, if given, replace all of the record's links. Each is
   `[relation, key, flag]`: `relation` one of `father`, `mother`, `sibling`,
   `partner`, `child`; `key` the other record's; `flag` TIPNR's `a` (an
@@ -36,9 +36,16 @@ Each entry of `people` amends one TIPNR record, a person or other named thing
   and linking it again. A build fails if a link to drop is not there, or one
   to add already is.
 
+`retags`, beside `people`, move words TIPNR tags to the wrong record. Each
+names the record tagged (`from`, with its `name`), the verses (`refs`), and
+the record the words name instead (`to`); without `to` the words are left
+naming no one, where Haqor has no record of the one they name. `note` says
+why.
+
 A build fails if an entry's key matches no record, its name differs, it amends
-nothing, a link names an unknown relation, flag or record, or another name has
-an unknown kind or is the record's own.
+nothing, a link names an unknown relation, flag or record, another name has
+an unknown kind or is the record's own, any record's other name is without a
+note, or a retag names a verse with no word of its record.
 
 Say what the text says and cite it. A tradition the text does not carry may be
 named as one, with its source, where a reader is likely to meet it; it is not
@@ -54,28 +61,78 @@ with its `kind`:
 - `earlier`, a name borne before the record's own: Abram, Sarai, Hoshea;
 - `later`, a name taken after it;
 - `also`, another name borne beside it: Edom, Jedidiah, Belteshazzar;
-- `spelling`, the same name written otherwise: Cainan, Salma.
+- `spelling`, the same name written otherwise: Cainan, Salma;
+- `perhaps`, the name of one who may be the same person, where the text does
+  not say so: Sheshbazzar for Zerubbabel, Bedan for Barak. The app shows it
+  as "Perhaps the same as", and the note gives both sides.
 
 The app shows them under the person's description, and lists under "others
 of the same name" every record sharing any of them, so the Jacob of Matthew
 1:15 finds the patriarch, whose record is named Israel.
 
-Without an entry here a record's other names are read from TIPNR: the first
-English name of each Hebrew form it marks as a name (`also`) or as a spelling,
-Aramaic or Septuagint form (`spelling`), then the names its summary gives
-Greek for ("Peter, or Simon, or Cephas"). Gentilics, titles and paraphrases
-("Israelite", "Caesar", "the man") are left out. That finds some 280 names,
-most of them the variants of parallel passages (Araunah and Ornan, Eshbaal
-and Ish-bosheth). It cannot tell an earlier name from another name, and it
-repeats what TIPNR conflates, so the well-known ones are given by hand, each
-with the verse: `names` in an entry replaces TIPNR's list whole.
+TIPNR gives no verse for a record's other names. It lists Hebrew forms, each
+marked a name or a spelling, and the Greek names in its summary, and the
+build reads those as candidates only: some 260 names on 220 records. None is
+taken unread. Every other name is given in `names` here with its note, and
+the build fails on a record TIPNR gives other names that no entry has gone
+through, so a new edition of TIPNR cannot add one silently.
 
-- Jehoiachin's Shallum is left out: the Shallum of Jeremiah 22:11 is
-  Jehoahaz, Josiah's son.
-- Merab's "Michal" (2 Samuel 21:8) and Javan's "Greek" are left out.
-- Luke 3's variant spellings of Ram and Salmon (Admin, Arni, Sala) are left
-  out; Matthew's Aram and the Hebrew Salmah and Salma are given.
-- Yahweh's titles are given by the Hebrew behind each.
+What a note says depends on what the name rests on:
+
+- **The text says so**: "Tabitha, which translated is Dorcas" (Acts 9:36),
+  "Kelaiah (that is, Kelita)" (Ezra 10:23), "Saul, who is also Paul". The
+  note quotes it.
+- **Two accounts of one thing**: the same list or story told twice with
+  another name in the same place, as David's mighty men in 2 Samuel 23 and
+  1 Chronicles 11, the returning families in Ezra 2 and Nehemiah 7, Jacob's
+  grandsons in Genesis 46 and Numbers 26, or Kings beside Chronicles. The
+  note gives both verses and what else the two share (the father, the town,
+  the office). These are `also`, or `spelling` where the two are forms of one
+  name (a short and a full form, or letters alike in Hebrew such as d and r).
+- **A reading of the manuscripts**: the Hebrew as written against as read
+  (Jehoaddin, Shamlai), or a name other Greek manuscripts have (Joseph for
+  Joses). The New Testament text here is the received text, so Asa and Amon
+  in Matthew 1 are not "Asaph" and "Amos", and Peter's father is Jonah.
+- **TIPNR's own identification**: two names joined because the people might
+  be one, with nothing in the text saying it. These are `perhaps`, and the
+  note says what joins them and what does not: Sheshbazzar and Zerubbabel,
+  Pul and Tiglath-pileser, Clopas and Alphaeus, Ethan and Jeduthun, Ahijah
+  and Ahimelech the sons of Ahitub, Jonadab and Jonathan the sons of
+  Shimeah, Barachiah and Jehoiada (Matthew 23:35).
+
+Where TIPNR's identification is against the text, or has nothing for it, the
+name is left out and the verse retagged:
+
+- **Sargon** (Isaiah 20:1) was tagged as Sennacherib. The text names him once
+  and joins him to no one.
+- **Shallum the son of Josiah** was kept as a man apart, his one other verse
+  (Jeremiah 22:11) given to Jehoiachin, and Josiah's firstborn Johanan
+  (1 Chronicles 3:15) tagged as Jehoahaz. Jeremiah 22:11 says Shallum
+  "reigned in place of Josiah his father" and was taken away not to return,
+  which is Jehoahaz (2 Kings 23:30-34); and Jehoahaz was younger than
+  Jehoiakim, the second son (2 Kings 23:31, 36). Both Shallum verses now name
+  Jehoahaz; Shallum's own record is left, without links, pointing to him.
+- **Eshek** (1 Chronicles 8:39) was tagged as Eleasah; he is the brother of
+  Azel, Eleasah's son.
+- **Ephron** (2 Chronicles 13:19, written Ephrain), a town, was tagged as
+  Joseph's son Ephraim.
+- **Shimei** (1 Chronicles 25:17) was tagged as Obed-edom, to make a sixth
+  son of Jeduthun (25:3 names five and counts six).
+- **Ahzai** (Nehemiah 11:13) was tagged as Meshullam; he stands where
+  1 Chronicles 9:12 has Jahzerah, and names him now.
+- Names that are no one's name are dropped: Uzzah's "Perez-uzzah" (a place)
+  and Gera's "Heglam" ("he carried them away"). Hermes and Hermas (Romans
+  16:14) are two men, not one with two names. The Septuagint's additions
+  (Bougeon, Edem, Hodoua) are not in the text.
+- **Lucifer** was described as an angel. Isaiah 14 is a taunt against the
+  king of Babylon (14:4), who is called a man (14:16); the record says so.
+
+Still as TIPNR has them, and worth knowing: it keeps one record for the
+Alphaeus who is father of James and the one who is father of Levi; for
+Jezaniah the son of Hoshaiah and the son of the Maacathite; and for the
+Rehum of Ezra 2:2 and the priestly house of Nehemiah 12:3. Each note says so.
+
+Set by hand before this review:
 
 ## Adam to Abraham
 

@@ -17,18 +17,87 @@ const RELATIONS: [&str; 5] = ["father", "mother", "sibling", "partner", "child"]
 /// Luke 3:23).
 const FLAGS: [&str; 7] = ["", "a", "d", "f", "?", "m", "s"];
 
+/// Words TIPNR tags as naming one record which name another, or none Haqor
+/// has a record of: the words naming `from` in the verses `refs` (packed)
+/// name `to` instead, or are left untagged.
+pub struct Retag {
+    pub from: u32,
+    pub to: Option<u32>,
+    pub key: String,
+    pub refs: HashSet<i64>,
+}
+
 /// Amend TIPNR's records as `person_overrides.json` says: an entry's
 /// `description`, `summary` and other `names` replace its record's, and its
 /// `links` all of
 /// the record's links, each naming the other record by key; or else `unlink`
 /// drops the links it names (by relation and key) and `link` adds links after
-/// those left. Returns how many records were amended.
-pub fn amend(path: &Path, records: &mut [Value]) -> Result<usize> {
+/// those left. Returns how many records were amended, and the words its
+/// `retags` move from one record to another.
+pub fn amend(path: &Path, records: &mut [Value]) -> Result<(usize, Vec<Retag>)> {
     let json: Value = serde_json::from_str(
         &std::fs::read_to_string(path).with_context(|| format!("reading {}", path.display()))?,
     )
     .with_context(|| format!("parsing {}", path.display()))?;
-    amend_from(&json, &path.display().to_string(), records)
+    let at = path.display().to_string();
+    Ok((
+        amend_from(&json, &at, records)?,
+        retags_of(&json, &at, records)?,
+    ))
+}
+
+/// The `retags` of the file: each names the record TIPNR tags (`from`, with
+/// its `name`), the verses, and the record the words name instead (`to`), if
+/// Haqor has one.
+fn retags_of(json: &Value, at: &str, records: &[Value]) -> Result<Vec<Retag>> {
+    let id = |key: &str| {
+        records
+            .iter()
+            .find(|r| r["key"] == key)
+            .and_then(|r| Some((r["id"].as_u64()? as u32, r["name"].as_str()?)))
+    };
+    let mut out = Vec::new();
+    for entry in json["retags"].as_array().into_iter().flatten() {
+        let key = entry["from"].as_str().unwrap_or_default();
+        let Some((from, name)) = id(key) else {
+            bail!("{at} retags {key}, which no TIPNR record has");
+        };
+        if entry["name"] != name {
+            bail!(
+                "{at} retags {key} as {}, but TIPNR's record is {name}",
+                entry["name"]
+            );
+        }
+        let to = match entry["to"].as_str() {
+            None => None,
+            Some(to) => match id(to).filter(|&(to, _)| to != from) {
+                Some((to, _)) => Some(to),
+                None => bail!("{at} retags {key} to {to}, which is no other record"),
+            },
+        };
+        let mut refs = HashSet::new();
+        for reference in entry["refs"].as_array().into_iter().flatten() {
+            let reference = reference.as_str().unwrap_or_default();
+            let Some((book, chapter, verse)) = crate::journeys::parse_ref(reference) else {
+                bail!("the retag of {key} in {at} has an unreadable verse {reference:?}");
+            };
+            refs.insert(crate::runtime_db::pack_ref(
+                book.into(),
+                chapter.into(),
+                verse.into(),
+            ));
+        }
+        if refs.is_empty() {
+            bail!("the retag of {key} in {at} names no verse");
+        }
+        out.push(Retag {
+            from,
+            to,
+            key: key.to_owned(),
+            refs,
+        });
+    }
+    Ok(out)
 }
 
 fn amend_from(json: &Value, at: &str, records: &mut [Value]) -> Result<usize> {
@@ -276,6 +345,35 @@ mod tests {
                    {"key": "Eve@Gen.3.20", "name": "Eve", "description": "y"}]),
         ] {
             assert!(amend_with(people.clone()).is_err(), "{people}");
+        }
+    }
+
+    #[test]
+    fn retags_name_the_record_the_verses_and_where_the_words_go() {
+        let read = |retags: Value| retags_of(&json!({ "retags": retags }), "the test", &records());
+        let found = read(json!([
+            {"from": "Adam@Gen.2.19", "name": "Adam", "refs": ["Gen.5.2"]},
+            {"from": "Eve@Gen.3.20", "name": "Eve", "to": "Adam@Gen.2.19",
+             "refs": ["Gen.3.20", "Gen.4.1"]},
+        ]))
+        .unwrap();
+        assert_eq!(
+            (found[0].from, found[0].to, found[0].refs.len()),
+            (1, None, 1)
+        );
+        assert_eq!(
+            (found[1].from, found[1].to, found[1].refs.len()),
+            (2, Some(1), 2)
+        );
+        for retags in [
+            json!([{"from": "Abel@Gen.4.2", "name": "Abel", "refs": ["Gen.4.2"]}]),
+            json!([{"from": "Adam@Gen.2.19", "name": "Man", "refs": ["Gen.5.2"]}]),
+            json!([{"from": "Adam@Gen.2.19", "name": "Adam", "refs": []}]),
+            json!([{"from": "Adam@Gen.2.19", "name": "Adam", "refs": ["Genesis 5"]}]),
+            json!([{"from": "Adam@Gen.2.19", "name": "Adam", "to": "Adam@Gen.2.19",
+                    "refs": ["Gen.5.2"]}]),
+        ] {
+            assert!(read(retags.clone()).is_err(), "{retags}");
         }
     }
 }

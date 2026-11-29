@@ -88,8 +88,9 @@ CREATE TABLE name_link(
 
 -- The other names a person or thing goes by. `kind` is earlier (a name
 -- borne before the record's own: Abram), later (one taken after it), also
--- (another name borne beside it: Jedidiah) or spelling (the same name
--- written otherwise: Cainan); `note` says where the text gives it, or is
+-- (another name borne beside it: Jedidiah), spelling (the same name
+-- written otherwise: Cainan) or perhaps (the name of one who may be the same
+-- person: Sheshbazzar); `note` says where the text gives it, and is never
 -- empty.
 CREATE TABLE name_other(
     entity_id INTEGER NOT NULL,
@@ -621,7 +622,23 @@ pub fn build_names(
         }
     }
     let (splits, added_words) = amend_records(place_overrides, &mut records)?;
-    let amended = crate::person_overrides::amend(person_overrides, &mut records)?;
+    let (amended, retags) = crate::person_overrides::amend(person_overrides, &mut records)?;
+    // No other name is taken from TIPNR unread: each says where the text
+    // gives it.
+    for record in &records {
+        for other in record["other_names"].as_array().into_iter().flatten() {
+            if other["note"].as_str().unwrap_or_default().trim().is_empty() {
+                bail!(
+                    "{} ({}) has the other name {} with no note of where the text gives it: \
+                     give its names in {}",
+                    text(record, "key"),
+                    text(record, "name"),
+                    other["name"],
+                    person_overrides.display()
+                );
+            }
+        }
+    }
     info!(
         "Amended {amended} people as {} says",
         person_overrides.display()
@@ -644,8 +661,19 @@ pub fn build_names(
         let mut insert =
             tx.prepare("INSERT INTO word_name(ref, position, entity_id) VALUES (?1, ?2, ?3)")?;
         let mut split_verses: HashMap<u32, HashSet<i64>> = HashMap::new();
+        let mut retagged: HashSet<(u32, i64)> = HashSet::new();
         for (reference, position, tag) in &tags {
             if let Some(mut entity) = tag.name {
+                if let Some(retag) = retags
+                    .iter()
+                    .find(|r| r.from == entity && r.refs.contains(reference))
+                {
+                    retagged.insert((retag.from, *reference));
+                    match retag.to {
+                        Some(to) => entity = to,
+                        None => continue,
+                    }
+                }
                 if let Some(split) = splits
                     .iter()
                     .find(|s| s.from == entity && s.refs.contains(reference))
@@ -722,6 +750,16 @@ pub fn build_names(
                     continue;
                 }
                 let mut entity = from as u32;
+                if let Some(retag) = retags
+                    .iter()
+                    .find(|r| r.from == entity && r.refs.contains(&reference))
+                {
+                    retagged.insert((retag.from, reference));
+                    match retag.to {
+                        Some(to) => entity = to,
+                        None => continue,
+                    }
+                }
                 if let Some(split) = splits
                     .iter()
                     .find(|s| s.from == entity && s.refs.contains(&reference))
@@ -738,6 +776,18 @@ pub fn build_names(
             insert.execute(params![entity, reference, words])?;
         }
         summary.name_verses = new_testament.len();
+        for retag in &retags {
+            if let Some(reference) = retag
+                .refs
+                .iter()
+                .find(|&&reference| !retagged.contains(&(retag.from, reference)))
+            {
+                bail!(
+                    "the retag of {} names a verse ({reference}) with no word of that record",
+                    retag.key
+                );
+            }
+        }
         // Each verse a split names must have a word it takes: a misnumbered
         // verse would otherwise split nothing, silently.
         for split in &splits {
@@ -1431,7 +1481,8 @@ mod tests {
         let noah = links("Noah", "%built the ark%");
         assert_eq!(noah.len(), 4, "{noah:?}");
         assert!(noah.iter().all(|l| l.0 != "partner"), "{noah:?}");
-        // Other names: Haqor's for Abraham, TIPNR's own for Ornan.
+        // Other names, each with where the text gives it; a name TIPNR
+        // joins on its own reading is marked, or its verse untagged.
         let others = |name: &str| -> Vec<(String, String)> {
             db.prepare(
                 "SELECT o.name, o.kind FROM name_other o JOIN name_entity e USING(entity_id) \
@@ -1446,6 +1497,29 @@ mod tests {
         assert_eq!(others("Abraham"), [("Abram".into(), "earlier".into())]);
         assert_eq!(others("Ornan"), [("Araunah".into(), "also".into())]);
         assert!(others("Augustus").is_empty());
+        assert_eq!(
+            others("Zerubbabel"),
+            [("Sheshbazzar".into(), "perhaps".into())]
+        );
+        let count = |sql: &str| db.query_row(sql, [], |r| r.get::<_, i64>(0)).unwrap();
+        assert_eq!(
+            count("SELECT count(*) FROM name_other WHERE trim(note) = ''"),
+            0
+        );
+        // Sargon (Isaiah 20:1) is not Sennacherib; Josiah's son Shallum
+        // is Jehoahaz (Jeremiah 22:11), not a man apart.
+        assert!(others("Sennacherib").is_empty());
+        assert_eq!(
+            count("SELECT occurrences FROM name_entity WHERE name = 'Sennacherib'"),
+            13
+        );
+        assert_eq!(
+            count(
+                "SELECT occurrences FROM name_entity WHERE name = 'Shallum' \
+                 AND description LIKE 'Josiah%'"
+            ),
+            0
+        );
         // David's mother is not named, nor Jesse's wife; Rahab bore Boaz.
         let david = links("David", "Youngest son of Jesse%");
         assert!(david.iter().all(|l| l.0 != "mother"), "{david:?}");
