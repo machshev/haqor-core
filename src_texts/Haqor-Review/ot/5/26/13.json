@@ -1,6 +1,103 @@
 {
   "book": 5,
   "chapter": 26,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you shall say",
+        "position": 0
+      },
+      {
+        "gloss": "before",
+        "position": 1
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "your God",
+        "position": 3
+      },
+      {
+        "gloss": "I have removed",
+        "position": 4
+      },
+      {
+        "gloss": "the sacred portion",
+        "position": 5
+      },
+      {
+        "gloss": "from",
+        "position": 6
+      },
+      {
+        "gloss": "my house",
+        "position": 7
+      },
+      {
+        "gloss": "and also",
+        "position": 8
+      },
+      {
+        "gloss": "have given it",
+        "position": 9
+      },
+      {
+        "gloss": "to the Levite",
+        "position": 10
+      },
+      {
+        "gloss": "and to the foreigner",
+        "position": 11
+      },
+      {
+        "gloss": "to the fatherless",
+        "position": 12
+      },
+      {
+        "gloss": "and to the widow",
+        "position": 13
+      },
+      {
+        "gloss": "according to all",
+        "position": 14
+      },
+      {
+        "gloss": "your commandments",
+        "position": 15
+      },
+      {
+        "gloss": "that",
+        "position": 16
+      },
+      {
+        "gloss": "you have commanded me",
+        "position": 17
+      },
+      {
+        "gloss": "not",
+        "position": 18
+      },
+      {
+        "gloss": "I have transgressed",
+        "position": 19
+      },
+      {
+        "gloss": "any of your commandments",
+        "position": 20
+      },
+      {
+        "gloss": "neither",
+        "position": 21
+      },
+      {
+        "gloss": "have I forgotten",
+        "position": 22
+      }
+    ],
+    "translation": "[And you shall say|0] [before|1] [Yahweh|2] [your God|3], ‘[I have removed|4] [from|6] [my house|7] [the sacred portion|5], [and also|8] [have given it|9] [to the Levite|10], [and to the foreigner|11], [to the fatherless|12], [and to the widow|13], [according to all|14] [your commandments|15] [that|16] [you have commanded me|17]. [I have|19] [not|18] [transgressed|19] [any of your commandments|20], [neither|21] [have I forgotten|22]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and you will say",
+        "gloss": "And you shall say",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqq2ms",
@@ -58,7 +155,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -90,7 +187,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "the holy thing",
+        "gloss": "the sacred portion",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HTd/Ncmsa",
@@ -122,7 +219,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "the house",
+        "gloss": "my house",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HTd/Ncmsa",
@@ -154,7 +251,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "I have given it",
+        "gloss": "have given it",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqp1cs/Sp3ms",
@@ -186,7 +283,7 @@
           "existing": "gwr",
           "word": 1
         },
-        "gloss": "and to the sojourner",
+        "gloss": "and to the foreigner",
         "language": "he",
         "lemma": "גֵּר",
         "morph": "HC/Rd/Ncmsa",
@@ -202,7 +299,7 @@
           "existing": "ytm",
           "word": 0
         },
-        "gloss": "to the fatherless one",
+        "gloss": "to the fatherless",
         "language": "he",
         "lemma": "יָתוֹם",
         "morph": "HRd/Ncmsa",
@@ -250,7 +347,7 @@
           "existing": "9wh",
           "word": 1
         },
-        "gloss": "commandment your",
+        "gloss": "your commandments",
         "language": "he",
         "lemma": "מִצְוָה",
         "morph": "HNcfsc/Sp2ms",
@@ -266,7 +363,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -330,7 +427,7 @@
           "existing": "9wh",
           "word": 1
         },
-        "gloss": "any of commandments your",
+        "gloss": "any of your commandments",
         "language": "he",
         "lemma": "מִצְוָה",
         "morph": "HR/Ncfpc/Sp2ms",
@@ -346,7 +443,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "neither",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -362,7 +459,7 @@
           "existing": "xk7",
           "word": 0
         },
-        "gloss": "I have forgotten them",
+        "gloss": "have I forgotten",
         "language": "he",
         "lemma": "שָׁכַח",
         "morph": "HVqp1cs",

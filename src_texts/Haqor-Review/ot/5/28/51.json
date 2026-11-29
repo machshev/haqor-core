@@ -1,6 +1,95 @@
 {
   "book": 5,
   "chapter": 28,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it will eat",
+        "position": 0
+      },
+      {
+        "gloss": "the fruit of",
+        "position": 1
+      },
+      {
+        "gloss": "your cattle",
+        "position": 2
+      },
+      {
+        "gloss": "and the fruit of",
+        "position": 3
+      },
+      {
+        "gloss": "your land",
+        "position": 4
+      },
+      {
+        "gloss": "until",
+        "position": 5
+      },
+      {
+        "gloss": "you are destroyed",
+        "position": 6
+      },
+      {
+        "gloss": "which",
+        "position": 7
+      },
+      {
+        "gloss": "no",
+        "position": 8
+      },
+      {
+        "gloss": "will leave",
+        "position": 9
+      },
+      {
+        "gloss": "for you",
+        "position": 10
+      },
+      {
+        "gloss": "grain",
+        "position": 11
+      },
+      {
+        "gloss": "new wine",
+        "position": 12
+      },
+      {
+        "gloss": "or oil",
+        "position": 13
+      },
+      {
+        "gloss": "young of",
+        "position": 14
+      },
+      {
+        "gloss": "your cattle",
+        "position": 15
+      },
+      {
+        "gloss": "or young of",
+        "position": 16
+      },
+      {
+        "gloss": "your flock",
+        "position": 17
+      },
+      {
+        "gloss": "until",
+        "position": 18
+      },
+      {
+        "gloss": "it causes to perish",
+        "position": 19
+      },
+      {
+        "gloss": "you",
+        "position": 20
+      }
+    ],
+    "translation": "[And it will eat|0] [the fruit of|1] [your cattle|2] [and the fruit of|3] [your land|4] [until|5] [you are destroyed|6], [which|7] [will leave|9] [for you|10] [no|8] [grain|11], [new wine|12], [or oil|13], [young of|14] [your cattle|15] [or young of|16] [your flock|17], [until|18] [it causes|19] [you|20] [to perish|19]."
+  },
   "source": "ot",
   "verse": 51,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "and it will devour",
+        "gloss": "And it will eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HC/Vqq3ms",
@@ -42,7 +131,7 @@
           "existing": "bhm",
           "word": 0
         },
-        "gloss": "livestock your",
+        "gloss": "your cattle",
         "language": "he",
         "lemma": "בְּהֵמָה",
         "morph": "HNcfsc/Sp2ms",
@@ -74,7 +163,7 @@
           "existing": "2dm",
           "word": 1
         },
-        "gloss": "ground your",
+        "gloss": "your land",
         "language": "he",
         "lemma": "אֲדָמָה",
         "morph": "HNcfsc/Sp2ms",
@@ -106,7 +195,7 @@
           "existing": "xmd",
           "word": 0
         },
-        "gloss": "being destroyed you",
+        "gloss": "you are destroyed",
         "language": "he",
         "lemma": "שָׁמַד",
         "morph": "HVNc/Sp2fs",
@@ -138,7 +227,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "no",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -154,7 +243,7 @@
           "existing": "x2r",
           "word": 0
         },
-        "gloss": "it will leave",
+        "gloss": "will leave",
         "language": "he",
         "lemma": "שָׁאַר",
         "morph": "HVhi3ms",
@@ -170,7 +259,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to you",
+        "gloss": "for you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2ms",
@@ -218,7 +307,7 @@
           "existing": "9hr",
           "word": 2
         },
-        "gloss": "and fresh oil",
+        "gloss": "or oil",
         "language": "he",
         "lemma": "יִצְהָר",
         "morph": "HC/Ncmsa",
@@ -234,7 +323,7 @@
           "existing": "xgr",
           "word": 0
         },
-        "gloss": "the young of",
+        "gloss": "young of",
         "language": "he",
         "lemma": "שֶׁגֶר",
         "morph": "HNcmsc",
@@ -250,7 +339,7 @@
           "existing": "2lp",
           "word": 2
         },
-        "gloss": "cattle your",
+        "gloss": "your cattle",
         "language": "he",
         "lemma": "אֶלֶף",
         "morph": "HNcmpc/Sp2ms",
@@ -268,7 +357,7 @@
           },
           "word": 0
         },
-        "gloss": "and the young ones of",
+        "gloss": "or young of",
         "language": "he",
         "lemma": "עַשְׁתָּרוֹת",
         "morph": "HC/Ncfpc",
@@ -285,7 +374,7 @@
           "existing": "92n",
           "word": 0
         },
-        "gloss": "sheep your",
+        "gloss": "your flock",
         "language": "he",
         "lemma": "צֹאן",
         "morph": "HNcbsc/Sp2ms",
@@ -317,7 +406,7 @@
           "existing": "2bd",
           "word": 0
         },
-        "gloss": "destroys it",
+        "gloss": "it causes to perish",
         "language": "he",
         "lemma": "אָבַד",
         "morph": "HVhc/Sp3ms",
@@ -333,7 +422,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2fs",

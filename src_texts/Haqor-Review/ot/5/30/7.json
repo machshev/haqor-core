@@ -1,6 +1,63 @@
 {
   "book": 5,
   "chapter": 30,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And will put",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "your God",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "all",
+        "position": 4
+      },
+      {
+        "gloss": "curses",
+        "position": 5
+      },
+      {
+        "gloss": "these",
+        "position": 6
+      },
+      {
+        "gloss": "on",
+        "position": 7
+      },
+      {
+        "gloss": "your enemies",
+        "position": 8
+      },
+      {
+        "gloss": "and on",
+        "position": 9
+      },
+      {
+        "gloss": "those who hate you",
+        "position": 10
+      },
+      {
+        "gloss": "who",
+        "position": 11
+      },
+      {
+        "gloss": "pursued you",
+        "position": 12
+      }
+    ],
+    "translation": "[And|0] [Yahweh|1] [your God|2] [will put|0] {([object|3])} [all|4] [these|6] [curses|5] [on|7] [your enemies|8] [and on|9] [those who hate you|10], [who|11] [pursued you|12]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and he will put",
+        "gloss": "And will put",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqq3ms",
@@ -42,7 +99,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -58,7 +115,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +147,7 @@
           "existing": "2lh",
           "word": 5
         },
-        "gloss": "the oaths",
+        "gloss": "curses",
         "language": "he",
         "lemma": "אָלָה",
         "morph": "HTd/Ncfpa",
@@ -138,7 +195,7 @@
           "existing": "2yb",
           "word": 0
         },
-        "gloss": "enemies your",
+        "gloss": "your enemies",
         "language": "he",
         "lemma": "אָיַב",
         "morph": "HVqrmpc/Sp2ms",
@@ -202,7 +259,7 @@
           "existing": "rdp",
           "word": 0
         },
-        "gloss": "they have persecuted you",
+        "gloss": "pursued you",
         "language": "he",
         "lemma": "רָדַף",
         "morph": "HVqp3cp/Sp2ms",

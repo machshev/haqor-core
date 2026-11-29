@@ -1,6 +1,95 @@
 {
   "book": 5,
   "chapter": 28,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "If",
+        "position": 0
+      },
+      {
+        "gloss": "not",
+        "position": 1
+      },
+      {
+        "gloss": "you do take care",
+        "position": 2
+      },
+      {
+        "gloss": "to carry out",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "all",
+        "position": 5
+      },
+      {
+        "gloss": "the words of",
+        "position": 6
+      },
+      {
+        "gloss": "law",
+        "position": 7
+      },
+      {
+        "gloss": "this",
+        "position": 8
+      },
+      {
+        "gloss": "that are written",
+        "position": 9
+      },
+      {
+        "gloss": "in book",
+        "position": 10
+      },
+      {
+        "gloss": "this",
+        "position": 11
+      },
+      {
+        "gloss": "to fear",
+        "position": 12
+      },
+      {
+        "gloss": "object",
+        "position": 13
+      },
+      {
+        "gloss": "name",
+        "position": 14
+      },
+      {
+        "gloss": "glorious",
+        "position": 15
+      },
+      {
+        "gloss": "and awe-inspiring",
+        "position": 16
+      },
+      {
+        "gloss": "this",
+        "position": 17
+      },
+      {
+        "gloss": "object",
+        "position": 18
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 19
+      },
+      {
+        "gloss": "your God",
+        "position": 20
+      }
+    ],
+    "translation": "[If|0] [you do|2] [not|1] [take care|2] [to carry out|3] {([object|4])} [all|5] [the words of|6] [this|8] [law|7] [that are written|9] [in|10] [this|11] [book|10], [to fear|12] [this|17] [glorious|15] [and awe-inspiring|16] {([object|13])} [name|14], {([object|18])} [Yahweh|19] [your God|20],"
+  },
   "source": "ot",
   "verse": 58,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "If",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -42,7 +131,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "you will take care",
+        "gloss": "you do take care",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HVqi2ms",
@@ -58,7 +147,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to observe",
+        "gloss": "to carry out",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HR/Vqc",
@@ -74,7 +163,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +211,7 @@
           "existing": "yrh",
           "word": 1
         },
-        "gloss": "the law",
+        "gloss": "law",
         "language": "he",
         "lemma": "תּוֹרָה",
         "morph": "HTd/Ncfsa",
@@ -154,7 +243,7 @@
           "existing": "ktb",
           "word": 0
         },
-        "gloss": "which are written",
+        "gloss": "that are written",
         "language": "he",
         "lemma": "כָּתַב",
         "morph": "HTd/Vqsmpa",
@@ -170,7 +259,7 @@
           "existing": "spr",
           "word": 0
         },
-        "gloss": "in the book",
+        "gloss": "in book",
         "language": "he",
         "lemma": "סֵפֶר",
         "morph": "HRd/Ncmsa",
@@ -218,7 +307,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -234,7 +323,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "the name",
+        "gloss": "name",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HTd/Ncmsa",
@@ -266,7 +355,7 @@
           "existing": "yr2",
           "word": 0
         },
-        "gloss": "and awesome",
+        "gloss": "and awe-inspiring",
         "language": "he",
         "lemma": "יָרֵא",
         "morph": "HC/Td/VNrmsa",
@@ -298,7 +387,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -330,7 +419,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",

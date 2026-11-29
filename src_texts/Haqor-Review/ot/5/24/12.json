@@ -1,6 +1,39 @@
 {
   "book": 5,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And if",
+        "position": 0
+      },
+      {
+        "gloss": "a man",
+        "position": 1
+      },
+      {
+        "gloss": "poor",
+        "position": 2
+      },
+      {
+        "gloss": "he is",
+        "position": 3
+      },
+      {
+        "gloss": "not",
+        "position": 4
+      },
+      {
+        "gloss": "you shall lie asleep",
+        "position": 5
+      },
+      {
+        "gloss": "with his pledge",
+        "position": 6
+      }
+    ],
+    "translation": "[And if|0] [he is|3] [a|1] [poor|2] [man|1], [you shall|5] [not|4] [lie asleep|5] [with his pledge|6]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "and if",
+        "gloss": "And if",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC/C",
@@ -26,7 +59,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "is a person",
+        "gloss": "a man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -58,7 +91,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he",
+        "gloss": "he is",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -90,7 +123,7 @@
           "existing": "xkb",
           "word": 0
         },
-        "gloss": "you will lie down",
+        "gloss": "you shall lie asleep",
         "language": "he",
         "lemma": "שָׁכַב",
         "morph": "HVqi2ms",
@@ -108,7 +141,7 @@
           },
           "word": 0
         },
-        "gloss": "in pledge his",
+        "gloss": "with his pledge",
         "language": "he",
         "lemma": "עֲבוֹט",
         "morph": "HR/Ncmsc/Sp3ms",

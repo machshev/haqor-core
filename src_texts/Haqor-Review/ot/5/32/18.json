@@ -1,6 +1,35 @@
 {
   "book": 5,
   "chapter": 32,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "the Rock",
+        "position": 0
+      },
+      {
+        "gloss": "who fathered you",
+        "position": 1
+      },
+      {
+        "gloss": "You neglected",
+        "position": 2
+      },
+      {
+        "gloss": "and you forgot",
+        "position": 3
+      },
+      {
+        "gloss": "the God",
+        "position": 4
+      },
+      {
+        "gloss": "who gave you birth",
+        "position": 5
+      }
+    ],
+    "translation": "[You neglected|2] [the Rock|0] [who fathered you|1] [and you forgot|3] [the God|4] [who gave you birth|5]."
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "9wr",
           "word": 0
         },
-        "gloss": "the rock",
+        "gloss": "the Rock",
         "language": "he",
         "lemma": "צוּר",
         "morph": "HNcmsa",
@@ -26,7 +55,7 @@
           "existing": "yld",
           "word": 0
         },
-        "gloss": "which he fathered you",
+        "gloss": "who fathered you",
         "language": "he",
         "lemma": "יָלַד",
         "morph": "HVqp3ms/Sp2ms",
@@ -42,9 +71,9 @@
           "draft": {
             "article_id": "nxh"
           },
-          "word": 7
+          "word": 6
         },
-        "gloss": "you forgot",
+        "gloss": "You neglected",
         "language": "he",
         "lemma": "שָׁיָה",
         "morph": "HVqi2ms",
@@ -76,7 +105,7 @@
           "existing": "2lh",
           "word": 3
         },
-        "gloss": "God",
+        "gloss": "the God",
         "language": "he",
         "lemma": "אֵל",
         "morph": "HNcmsa",
@@ -92,7 +121,7 @@
           "existing": "7wl",
           "word": 3
         },
-        "gloss": "who gave birth to you",
+        "gloss": "who gave you birth",
         "language": "he",
         "lemma": "חוּל",
         "morph": "HVormsc/Sp2ms",

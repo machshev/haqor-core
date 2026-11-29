@@ -1,6 +1,39 @@
 {
   "book": 5,
   "chapter": 27,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And commanded",
+        "position": 0
+      },
+      {
+        "gloss": "Moses",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the people",
+        "position": 3
+      },
+      {
+        "gloss": "on day",
+        "position": 4
+      },
+      {
+        "gloss": "that",
+        "position": 5
+      },
+      {
+        "gloss": "saying",
+        "position": 6
+      }
+    ],
+    "translation": "[And|0] [Moses|1] [commanded|0] {([object|2])} [the people|3] [on|4] [that|5] [day|4], [saying|6],"
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "and he commanded",
+        "gloss": "And commanded",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HC/Vpw3ms",
@@ -42,7 +75,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +107,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "on the day",
+        "gloss": "on day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HRd/Ncmsa",

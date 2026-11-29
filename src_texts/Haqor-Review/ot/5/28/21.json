@@ -1,6 +1,71 @@
 {
   "book": 5,
   "chapter": 28,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "will make cling",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "to you",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "the plague",
+        "position": 4
+      },
+      {
+        "gloss": "until",
+        "position": 5
+      },
+      {
+        "gloss": "he has wiped out",
+        "position": 6
+      },
+      {
+        "gloss": "you",
+        "position": 7
+      },
+      {
+        "gloss": "from",
+        "position": 8
+      },
+      {
+        "gloss": "the land",
+        "position": 9
+      },
+      {
+        "gloss": "which",
+        "position": 10
+      },
+      {
+        "gloss": "you",
+        "position": 11
+      },
+      {
+        "gloss": "are going",
+        "position": 12
+      },
+      {
+        "gloss": "into",
+        "position": 13
+      },
+      {
+        "gloss": "to possess it",
+        "position": 14
+      }
+    ],
+    "translation": "[Yahweh|1] [will make|0] {([object|3])} [the plague|4] [cling|0] [to you|2] [until|5] [he has wiped|6] [you|7] [out|6] [from|8] [the land|9] [which|10] [you|11] [are going|12] [into|13] [to possess it|14]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "dbq",
           "word": 0
         },
-        "gloss": "he will make cling",
+        "gloss": "will make cling",
         "language": "he",
         "lemma": "דָּבַק",
         "morph": "HVhi3ms",
@@ -58,7 +123,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +139,7 @@
           "existing": "dbr",
           "word": 3
         },
-        "gloss": "pestilence",
+        "gloss": "the plague",
         "language": "he",
         "lemma": "דֶּבֶר",
         "morph": "HTd/Ncmsa",
@@ -106,7 +171,7 @@
           "existing": "klh",
           "word": 1
         },
-        "gloss": "has destroyed he",
+        "gloss": "he has wiped out",
         "language": "he",
         "lemma": "כָּלָה",
         "morph": "HVpc/Sp3ms",
@@ -122,7 +187,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2ms",
@@ -138,7 +203,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "from on",
+        "gloss": "from",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/R",
@@ -170,7 +235,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "where",
+        "gloss": "which",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -202,7 +267,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "are about to go",
+        "gloss": "are going",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqrmsa",
@@ -218,7 +283,7 @@
           "existing": "xm",
           "word": 1
         },
-        "gloss": "there towards",
+        "gloss": "into",
         "language": "he",
         "lemma": "שָׁם",
         "morph": "HD/Sd",
@@ -234,7 +299,7 @@
           "existing": "yrx",
           "word": 0
         },
-        "gloss": "to take possession of it",
+        "gloss": "to possess it",
         "language": "he",
         "lemma": "יָרַשׁ",
         "morph": "HR/Vqc/Sp3fs",

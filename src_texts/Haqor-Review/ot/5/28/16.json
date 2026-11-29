@@ -1,6 +1,35 @@
 {
   "book": 5,
   "chapter": 28,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "will be cursed",
+        "position": 0
+      },
+      {
+        "gloss": "You",
+        "position": 1
+      },
+      {
+        "gloss": "in the city",
+        "position": 2
+      },
+      {
+        "gloss": "will be cursed",
+        "position": 3
+      },
+      {
+        "gloss": "and you",
+        "position": 4
+      },
+      {
+        "gloss": "in the field",
+        "position": 5
+      }
+    ],
+    "translation": "[You|1] [will be cursed|0] [in the city|2] [and you|4] [will be cursed|3] [in the field|5]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -26,7 +55,7 @@
           "existing": "2nt",
           "word": 0
         },
-        "gloss": "you",
+        "gloss": "You",
         "language": "he",
         "lemma": "אַתָּה",
         "morph": "HPp2ms",
@@ -58,7 +87,7 @@
           "existing": "2rr",
           "word": 0
         },
-        "gloss": "and will be cursed",
+        "gloss": "will be cursed",
         "language": "he",
         "lemma": "אָרַר",
         "morph": "HC/Vqsmsa",
@@ -74,7 +103,7 @@
           "existing": "2nt",
           "word": 0
         },
-        "gloss": "you",
+        "gloss": "and you",
         "language": "he",
         "lemma": "אַתָּה",
         "morph": "HPp2ms",
@@ -90,7 +119,7 @@
           "existing": "cdh",
           "word": 0
         },
-        "gloss": "in the open country",
+        "gloss": "in the field",
         "language": "he",
         "lemma": "שָׂדֶה",
         "morph": "HRd/Ncmsa",

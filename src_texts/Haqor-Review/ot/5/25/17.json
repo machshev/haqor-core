@@ -1,6 +1,47 @@
 {
   "book": 5,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Remember",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "what",
+        "position": 2
+      },
+      {
+        "gloss": "did",
+        "position": 3
+      },
+      {
+        "gloss": "to you",
+        "position": 4
+      },
+      {
+        "gloss": "Amalek",
+        "position": 5
+      },
+      {
+        "gloss": "on the road",
+        "position": 6
+      },
+      {
+        "gloss": "as you came out",
+        "position": 7
+      },
+      {
+        "gloss": "from Egypt",
+        "position": 8
+      }
+    ],
+    "translation": "[Remember|0] {([object|1])} [what|2] [Amalek|5] [did|3] [to you|4] [on the road|6] [as you came out|7] [from Egypt|8],"
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "zkr",
           "word": 0
         },
-        "gloss": "remember",
+        "gloss": "Remember",
         "language": "he",
         "lemma": "זָכַר",
         "morph": "HVqa",
@@ -26,7 +67,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +83,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that which",
+        "gloss": "what",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -58,7 +99,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "it did",
+        "gloss": "did",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp3ms",
@@ -107,7 +148,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "on the way",
+        "gloss": "on the road",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HRd/Ncbsa",
@@ -123,7 +164,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "when came out you",
+        "gloss": "as you came out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HR/Vqc/Sp2mp",

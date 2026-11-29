@@ -1,6 +1,51 @@
 {
   "book": 5,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Remember",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "what",
+        "position": 2
+      },
+      {
+        "gloss": "did",
+        "position": 3
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 4
+      },
+      {
+        "gloss": "your God",
+        "position": 5
+      },
+      {
+        "gloss": "to Miriam",
+        "position": 6
+      },
+      {
+        "gloss": "on the way",
+        "position": 7
+      },
+      {
+        "gloss": "when you were coming out",
+        "position": 8
+      },
+      {
+        "gloss": "from Egypt",
+        "position": 9
+      }
+    ],
+    "translation": "[Remember|0] {([object|1])} [what|2] [Yahweh|4] [your God|5] [did|3] [to Miriam|6] [on the way|7] [when you were coming out|8] [from Egypt|9]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "zkr",
           "word": 0
         },
-        "gloss": "remember",
+        "gloss": "Remember",
         "language": "he",
         "lemma": "זָכַר",
         "morph": "HVqa",
@@ -26,7 +71,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +87,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that which",
+        "gloss": "what",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -58,7 +103,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "he did",
+        "gloss": "did",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp3ms",
@@ -90,7 +135,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -139,7 +184,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "when came out you",
+        "gloss": "when you were coming out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HR/Vqc/Sp2mp",

@@ -1,6 +1,55 @@
 {
   "book": 5,
   "chapter": 28,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he will bring back",
+        "position": 0
+      },
+      {
+        "gloss": "to you",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "all",
+        "position": 3
+      },
+      {
+        "gloss": "the diseases of",
+        "position": 4
+      },
+      {
+        "gloss": "Egypt",
+        "position": 5
+      },
+      {
+        "gloss": "which",
+        "position": 6
+      },
+      {
+        "gloss": "you dreaded",
+        "position": 7
+      },
+      {
+        "gloss": "facing",
+        "position": 8
+      },
+      {
+        "gloss": "and they will cling",
+        "position": 9
+      },
+      {
+        "gloss": "to you",
+        "position": 10
+      }
+    ],
+    "translation": "[And he will bring back|0] [to you|1] {([object|2])} [all|3] [the diseases of|4] [Egypt|5], [which|6] [you dreaded|7] [facing|8], [and they will cling|9] [to you|10]."
+  },
   "source": "ot",
   "verse": 60,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "and he will bring back",
+        "gloss": "And he will bring back",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HC/Vhq3ms",
@@ -26,7 +75,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "on you",
+        "gloss": "to you",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp2ms",
@@ -42,7 +91,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +107,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "every",
+        "gloss": "all",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -74,7 +123,7 @@
           "existing": "dwh",
           "word": 2
         },
-        "gloss": "disease of",
+        "gloss": "the diseases of",
         "language": "he",
         "lemma": "מַדְוֶה",
         "morph": "HNcmsc",
@@ -124,7 +173,7 @@
           },
           "word": 1
         },
-        "gloss": "you were afraid",
+        "gloss": "you dreaded",
         "language": "he",
         "lemma": "יָגֹר",
         "morph": "HVqp2ms",
@@ -140,7 +189,7 @@
           "existing": "pnh",
           "word": 2
         },
-        "gloss": "of them",
+        "gloss": "facing",
         "language": "he",
         "lemma": "מִפְּנֵי",
         "morph": "HR/Ncbpc/Sp3mp",

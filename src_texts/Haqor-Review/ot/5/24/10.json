@@ -1,6 +1,55 @@
 {
   "book": 5,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "When",
+        "position": 0
+      },
+      {
+        "gloss": "you make",
+        "position": 1
+      },
+      {
+        "gloss": "to your neighbor",
+        "position": 2
+      },
+      {
+        "gloss": "loan",
+        "position": 3
+      },
+      {
+        "gloss": "any kind of",
+        "position": 4
+      },
+      {
+        "gloss": "not",
+        "position": 5
+      },
+      {
+        "gloss": "you shall go",
+        "position": 6
+      },
+      {
+        "gloss": "into",
+        "position": 7
+      },
+      {
+        "gloss": "his house",
+        "position": 8
+      },
+      {
+        "gloss": "to collect",
+        "position": 9
+      },
+      {
+        "gloss": "his pledge",
+        "position": 10
+      }
+    ],
+    "translation": "[When|0] [you make|1] [any kind of|4] [loan|3] [to your neighbor|2], [you shall|6] [not|5] [go|6] [into|7] [his house|8] [to collect|9] [his pledge|10]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "When",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +75,7 @@
           "existing": "nxh",
           "word": 0
         },
-        "gloss": "you will lend",
+        "gloss": "you make",
         "language": "he",
         "lemma": "נָשָׁה",
         "morph": "HVhi2ms",
@@ -42,7 +91,7 @@
           "existing": "r3h",
           "word": 1
         },
-        "gloss": "to neighbor your",
+        "gloss": "to your neighbor",
         "language": "he",
         "lemma": "רֵעַ",
         "morph": "HR/Ncmsc/Sp2ms",
@@ -60,7 +109,7 @@
           },
           "word": 2
         },
-        "gloss": "a loan of",
+        "gloss": "loan",
         "language": "he",
         "lemma": "מַשָּׁאָה",
         "morph": "HNcfsc",
@@ -76,7 +125,7 @@
           "existing": "m2wmh",
           "word": 0
         },
-        "gloss": "anything",
+        "gloss": "any kind of",
         "language": "he",
         "lemma": "מְאוּמָה",
         "morph": "HNcfsa",
@@ -108,7 +157,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "you will go",
+        "gloss": "you shall go",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqi2ms",
@@ -140,7 +189,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "house his",
+        "gloss": "his house",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc/Sp3ms",
@@ -158,7 +207,7 @@
           },
           "word": 1
         },
-        "gloss": "to take as pledge",
+        "gloss": "to collect",
         "language": "he",
         "lemma": "עָבַט",
         "morph": "HR/Vqc",
@@ -176,7 +225,7 @@
           },
           "word": 0
         },
-        "gloss": "pledge his",
+        "gloss": "his pledge",
         "language": "he",
         "lemma": "עֲבוֹט",
         "morph": "HNcmsc/Sp3ms",

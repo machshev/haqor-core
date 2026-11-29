@@ -1,6 +1,27 @@
 {
   "book": 5,
   "chapter": 32,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "They made him jealous",
+        "position": 0
+      },
+      {
+        "gloss": "with foreign gods",
+        "position": 1
+      },
+      {
+        "gloss": "With their abominations",
+        "position": 2
+      },
+      {
+        "gloss": "they angered him",
+        "position": 3
+      }
+    ],
+    "translation": "[They made him jealous|0] [with foreign gods|1]. [With their abominations|2] [they angered him|3]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +31,7 @@
           "existing": "qn2",
           "word": 1
         },
-        "gloss": "they made jealous him",
+        "gloss": "They made him jealous",
         "language": "he",
         "lemma": "קָנָא",
         "morph": "HVhi3mp/Sp3ms",
@@ -26,7 +47,7 @@
           "existing": "zwr",
           "word": 0
         },
-        "gloss": "by strange gods",
+        "gloss": "with foreign gods",
         "language": "he",
         "lemma": "זוּר",
         "morph": "HR/Aampa",
@@ -42,7 +63,7 @@
           "existing": "t3b",
           "word": 0
         },
-        "gloss": "by abominations",
+        "gloss": "With their abominations",
         "language": "he",
         "lemma": "תּוֹעֵבָה",
         "morph": "HR/Ncfpa",
@@ -58,7 +79,7 @@
           "existing": "k3s",
           "word": 0
         },
-        "gloss": "they provoked to anger him",
+        "gloss": "they angered him",
         "language": "he",
         "lemma": "כָּעַס",
         "morph": "HVhi3mp/Sp3ms",

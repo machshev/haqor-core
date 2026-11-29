@@ -1,6 +1,87 @@
 {
   "book": 5,
   "chapter": 31,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Yahweh",
+        "position": 0
+      },
+      {
+        "gloss": "your God",
+        "position": 1
+      },
+      {
+        "gloss": "he",
+        "position": 2
+      },
+      {
+        "gloss": "will go over",
+        "position": 3
+      },
+      {
+        "gloss": "ahead of you",
+        "position": 4
+      },
+      {
+        "gloss": "he",
+        "position": 5
+      },
+      {
+        "gloss": "will destroy",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "nations",
+        "position": 8
+      },
+      {
+        "gloss": "these",
+        "position": 9
+      },
+      {
+        "gloss": "from your presence",
+        "position": 10
+      },
+      {
+        "gloss": "and you will dispossess them",
+        "position": 11
+      },
+      {
+        "gloss": "Joshua",
+        "position": 12
+      },
+      {
+        "gloss": "he",
+        "position": 13
+      },
+      {
+        "gloss": "will go over",
+        "position": 14
+      },
+      {
+        "gloss": "ahead of you",
+        "position": 15
+      },
+      {
+        "gloss": "as",
+        "position": 16
+      },
+      {
+        "gloss": "has spoken",
+        "position": 17
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 18
+      }
+    ],
+    "translation": "[Yahweh|0] [your God|1], [he|2] [will go over|3] [ahead of you|4]; [he|5] [will destroy|6] [these|9] {([object|7])} [nations|8] [from your presence|10], [and you will dispossess them|11]. [Joshua|12], [he|13] [will go over|14] [ahead of you|15], [as|16] [Yahweh|18] [has spoken|17]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -26,7 +107,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -58,7 +139,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "is about to pass over",
+        "gloss": "will go over",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVqrmsa",
@@ -74,7 +155,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "before you",
+        "gloss": "ahead of you",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc/Sp2ms",
@@ -106,7 +187,7 @@
           "existing": "xmd",
           "word": 0
         },
-        "gloss": "he will destroy",
+        "gloss": "will destroy",
         "language": "he",
         "lemma": "שָׁמַד",
         "morph": "HVhi3ms",
@@ -122,7 +203,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +219,7 @@
           "existing": "gwh",
           "word": 0
         },
-        "gloss": "the nations",
+        "gloss": "nations",
         "language": "he",
         "lemma": "גּוֹי",
         "morph": "HTd/Ncmpa",
@@ -170,7 +251,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "from to before you",
+        "gloss": "from your presence",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/R/Ncbpc/Sp2ms",
@@ -235,7 +316,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "is about to pass over",
+        "gloss": "will go over",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVqrmsa",
@@ -251,7 +332,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "before you",
+        "gloss": "ahead of you",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc/Sp2ms",
@@ -267,7 +348,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "just as",
+        "gloss": "as",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HR/Tr",
@@ -283,7 +364,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "he spoke",
+        "gloss": "has spoken",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpp3ms",

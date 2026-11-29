@@ -1,6 +1,55 @@
 {
   "book": 5,
   "chapter": 29,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and you have seen",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "their abominations",
+        "position": 2
+      },
+      {
+        "gloss": "and",
+        "position": 3
+      },
+      {
+        "gloss": "their idols of",
+        "position": 4
+      },
+      {
+        "gloss": "wood",
+        "position": 5
+      },
+      {
+        "gloss": "and stone",
+        "position": 6
+      },
+      {
+        "gloss": "silver",
+        "position": 7
+      },
+      {
+        "gloss": "and gold",
+        "position": 8
+      },
+      {
+        "gloss": "that were",
+        "position": 9
+      },
+      {
+        "gloss": "among them",
+        "position": 10
+      }
+    ],
+    "translation": "[and you have seen|0] {([object|1])} [their abominations|2] [and|3] [their idols of|4] [wood|5] [and stone|6], [silver|7] [and gold|8], [that were|9] [among them|10],"
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "and you saw",
+        "gloss": "and you have seen",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/Vqw2mp",
@@ -26,7 +75,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +91,7 @@
           "existing": "xq9",
           "word": 2
         },
-        "gloss": "detestable things their",
+        "gloss": "their abominations",
         "language": "he",
         "lemma": "שִׁקּוּץ",
         "morph": "HNcmpc/Sp3mp",
@@ -58,7 +107,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -74,7 +123,7 @@
           "existing": "gll",
           "word": 0
         },
-        "gloss": "idols their",
+        "gloss": "their idols of",
         "language": "he",
         "lemma": "גִּלּוּל",
         "morph": "HNcmpc/Sp3mp",
@@ -154,7 +203,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that were",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -170,7 +219,7 @@
           "existing": "3mm",
           "word": 1
         },
-        "gloss": "were with them",
+        "gloss": "among them",
         "language": "he",
         "lemma": "עִם",
         "morph": "HR/Sp3mp",

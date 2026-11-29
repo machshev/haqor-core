@@ -1,6 +1,35 @@
 {
   "book": 5,
   "chapter": 28,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "all",
+        "position": 0
+      },
+      {
+        "gloss": "your trees",
+        "position": 1
+      },
+      {
+        "gloss": "and the fruit of",
+        "position": 2
+      },
+      {
+        "gloss": "your ground",
+        "position": 3
+      },
+      {
+        "gloss": "will take possession of",
+        "position": 4
+      },
+      {
+        "gloss": "Swarming insects",
+        "position": 5
+      }
+    ],
+    "translation": "[Swarming insects|5] [will take possession of|4] [all|0] [your trees|1] [and the fruit of|2] [your ground|3]."
+  },
   "source": "ot",
   "verse": 42,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "every",
+        "gloss": "all",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -26,7 +55,7 @@
           "existing": "39h",
           "word": 0
         },
-        "gloss": "tree your",
+        "gloss": "your trees",
         "language": "he",
         "lemma": "עֵץ",
         "morph": "HNcmsc/Sp2ms",
@@ -58,7 +87,7 @@
           "existing": "2dm",
           "word": 1
         },
-        "gloss": "ground your",
+        "gloss": "your ground",
         "language": "he",
         "lemma": "אֲדָמָה",
         "morph": "HNcfsc/Sp2ms",
@@ -74,7 +103,7 @@
           "existing": "yrx",
           "word": 0
         },
-        "gloss": "it will take possession of",
+        "gloss": "will take possession of",
         "language": "he",
         "lemma": "יָרַשׁ",
         "morph": "HVpi3ms",
@@ -92,7 +121,7 @@
           },
           "word": 4
         },
-        "gloss": "the locusts",
+        "gloss": "Swarming insects",
         "language": "he",
         "lemma": "צְלָצַל",
         "morph": "HTd/Ncmsa",

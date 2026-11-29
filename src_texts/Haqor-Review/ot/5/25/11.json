@@ -1,6 +1,83 @@
 {
   "book": 5,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "If",
+        "position": 0
+      },
+      {
+        "gloss": "fight",
+        "position": 1
+      },
+      {
+        "gloss": "men",
+        "position": 2
+      },
+      {
+        "gloss": "with each other",
+        "position": 3
+      },
+      {
+        "gloss": "a man",
+        "position": 4
+      },
+      {
+        "gloss": "and his brother",
+        "position": 5
+      },
+      {
+        "gloss": "and comes",
+        "position": 6
+      },
+      {
+        "gloss": "the wife of",
+        "position": 7
+      },
+      {
+        "gloss": "one",
+        "position": 8
+      },
+      {
+        "gloss": "to rescue",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "her husband",
+        "position": 11
+      },
+      {
+        "gloss": "from the hand of",
+        "position": 12
+      },
+      {
+        "gloss": "his attacker",
+        "position": 13
+      },
+      {
+        "gloss": "and she stretches out",
+        "position": 14
+      },
+      {
+        "gloss": "her hand",
+        "position": 15
+      },
+      {
+        "gloss": "and seizes him",
+        "position": 16
+      },
+      {
+        "gloss": "by his genitals",
+        "position": 17
+      }
+    ],
+    "translation": "[If|0] [men|2] [fight|1] [with each other|3], [a man|4] [and his brother|5], [and|6] [the wife of|7] [one|8] [comes|6] [to rescue|9] {([object|10])} [her husband|11] [from the hand of|12] [his attacker|13], [and she stretches out|14] [her hand|15] [and seizes him|16] [by his genitals|17],"
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "If",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +103,7 @@
           "existing": "n9h",
           "word": 0
         },
-        "gloss": "they will be struggling together",
+        "gloss": "fight",
         "language": "he",
         "lemma": "נָצָה",
         "morph": "HVNi3mp",
@@ -58,7 +135,7 @@
           "existing": "y7d",
           "word": 0
         },
-        "gloss": "together",
+        "gloss": "with each other",
         "language": "he",
         "lemma": "יַחְדָּו",
         "morph": "HD",
@@ -74,7 +151,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "anyone",
+        "gloss": "a man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -90,7 +167,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "and countryman his",
+        "gloss": "and his brother",
         "language": "he",
         "lemma": "אָח",
         "morph": "HC/Ncmsc/Sp3ms",
@@ -106,7 +183,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "and she will draw near",
+        "gloss": "and comes",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HC/Vqq3fs",
@@ -138,7 +215,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "the one man",
+        "gloss": "one",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HTd/Acmsa",
@@ -170,7 +247,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -186,7 +263,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "husband her",
+        "gloss": "her husband",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsc/Sp3fs",
@@ -218,7 +295,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "the one who is striking him",
+        "gloss": "his attacker",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HVhrmsc/Sp3ms",
@@ -234,7 +311,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "and she will stretch out",
+        "gloss": "and she stretches out",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HC/Vqq3fs",
@@ -250,7 +327,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand her",
+        "gloss": "her hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp3fs",
@@ -266,7 +343,7 @@
           "existing": "7zq",
           "word": 0
         },
-        "gloss": "and she will take hold",
+        "gloss": "and seizes him",
         "language": "he",
         "lemma": "חָזַק",
         "morph": "HC/Vhq3fs",
@@ -282,7 +359,7 @@
           "existing": "bwx",
           "word": 4
         },
-        "gloss": "on genitals his",
+        "gloss": "by his genitals",
         "language": "he",
         "lemma": "מְבֻשִׁים",
         "morph": "HR/Ncmpc/Sp3ms",

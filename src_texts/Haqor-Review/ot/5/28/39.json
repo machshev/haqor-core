@@ -1,6 +1,55 @@
 {
   "book": 5,
   "chapter": 28,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "vineyards",
+        "position": 0
+      },
+      {
+        "gloss": "You will plant",
+        "position": 1
+      },
+      {
+        "gloss": "and cultivate them",
+        "position": 2
+      },
+      {
+        "gloss": "but the wine",
+        "position": 3
+      },
+      {
+        "gloss": "not",
+        "position": 4
+      },
+      {
+        "gloss": "you will drink",
+        "position": 5
+      },
+      {
+        "gloss": "nor",
+        "position": 6
+      },
+      {
+        "gloss": "harvest",
+        "position": 7
+      },
+      {
+        "gloss": "for",
+        "position": 8
+      },
+      {
+        "gloss": "will eat it",
+        "position": 9
+      },
+      {
+        "gloss": "the worms",
+        "position": 10
+      }
+    ],
+    "translation": "[You will plant|1] [vineyards|0] [and cultivate them|2], [but|3] [you will|5] [not|4] [drink|5] [the wine|3] [nor|6] [harvest|7], [for|8] [the worms|10] [will eat it|9]."
+  },
   "source": "ot",
   "verse": 39,
   "words": [
@@ -26,7 +75,7 @@
           "existing": "n63",
           "word": 0
         },
-        "gloss": "you will plant",
+        "gloss": "You will plant",
         "language": "he",
         "lemma": "נָטַע",
         "morph": "HVqi2ms",
@@ -42,7 +91,7 @@
           "existing": "3bd",
           "word": 1
         },
-        "gloss": "and you will labor",
+        "gloss": "and cultivate them",
         "language": "he",
         "lemma": "עָבַד",
         "morph": "HC/Vqq2ms",
@@ -58,7 +107,7 @@
           "existing": "yyn",
           "word": 0
         },
-        "gloss": "and wine",
+        "gloss": "but the wine",
         "language": "he",
         "lemma": "יַיִן",
         "morph": "HC/Ncmsa",
@@ -106,7 +155,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "nor",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -124,7 +173,7 @@
           },
           "word": 0
         },
-        "gloss": "you will gather",
+        "gloss": "harvest",
         "language": "he",
         "lemma": "אָגַר",
         "morph": "HVqi2ms",
@@ -156,7 +205,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "it will eat it",
+        "gloss": "will eat it",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi3fs/Sp3ms",

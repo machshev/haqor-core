@@ -1,6 +1,59 @@
 {
   "book": 5,
   "chapter": 34,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And Moses",
+        "position": 0
+      },
+      {
+        "gloss": "was old",
+        "position": 1
+      },
+      {
+        "gloss": "one hundred",
+        "position": 2
+      },
+      {
+        "gloss": "and twenty",
+        "position": 3
+      },
+      {
+        "gloss": "years",
+        "position": 4
+      },
+      {
+        "gloss": "when he died",
+        "position": 5
+      },
+      {
+        "gloss": "not",
+        "position": 6
+      },
+      {
+        "gloss": "was dim",
+        "position": 7
+      },
+      {
+        "gloss": "his eye",
+        "position": 8
+      },
+      {
+        "gloss": "nor",
+        "position": 9
+      },
+      {
+        "gloss": "had fled",
+        "position": 10
+      },
+      {
+        "gloss": "his vigor",
+        "position": 11
+      }
+    ],
+    "translation": "[And Moses|0] [was|1] [one hundred|2] [and twenty|3] [years|4] [old|1] [when he died|5]; [his eye|8] [was|7] [not|6] [dim|7], [nor|9] [had|10] [his vigor|11] [fled|10]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "moxaeh",
           "word": 0
         },
-        "gloss": "and Moses",
+        "gloss": "And Moses",
         "language": "he",
         "lemma": "מֹשֶׁה",
         "morph": "HC/Np",
@@ -26,7 +79,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "was a son of",
+        "gloss": "was old",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -90,7 +143,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "when dying he",
+        "gloss": "when he died",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HR/Vqc/Sp3ms",
@@ -122,7 +175,7 @@
           "existing": "khh",
           "word": 0
         },
-        "gloss": "it had grown dim",
+        "gloss": "was dim",
         "language": "he",
         "lemma": "כָּהָה",
         "morph": "HVqp3fs",
@@ -138,7 +191,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "eye his",
+        "gloss": "his eye",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HNcbsc/Sp3ms",
@@ -154,7 +207,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "nor",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -170,7 +223,7 @@
           "existing": "nws",
           "word": 0
         },
-        "gloss": "it had fled",
+        "gloss": "had fled",
         "language": "he",
         "lemma": "נוּס",
         "morph": "HVqp3ms",
@@ -188,7 +241,7 @@
           },
           "word": 1
         },
-        "gloss": "vigor his",
+        "gloss": "his vigor",
         "language": "he",
         "lemma": "לֵחַ",
         "morph": "HNcmsc/Sp3ms",

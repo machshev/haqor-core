@@ -1,6 +1,103 @@
 {
   "book": 5,
   "chapter": 28,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "will open",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "to you",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "his storehouse",
+        "position": 4
+      },
+      {
+        "gloss": "good",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "the heavens",
+        "position": 7
+      },
+      {
+        "gloss": "to give",
+        "position": 8
+      },
+      {
+        "gloss": "rain",
+        "position": 9
+      },
+      {
+        "gloss": "for your land",
+        "position": 10
+      },
+      {
+        "gloss": "in its season",
+        "position": 11
+      },
+      {
+        "gloss": "and to bless",
+        "position": 12
+      },
+      {
+        "gloss": "object",
+        "position": 13
+      },
+      {
+        "gloss": "all",
+        "position": 14
+      },
+      {
+        "gloss": "the work of",
+        "position": 15
+      },
+      {
+        "gloss": "your hand",
+        "position": 16
+      },
+      {
+        "gloss": "and you will lend to",
+        "position": 17
+      },
+      {
+        "gloss": "nations",
+        "position": 18
+      },
+      {
+        "gloss": "many",
+        "position": 19
+      },
+      {
+        "gloss": "but you",
+        "position": 20
+      },
+      {
+        "gloss": "not",
+        "position": 21
+      },
+      {
+        "gloss": "will borrow",
+        "position": 22
+      }
+    ],
+    "translation": "[Yahweh|1] [will open|0] [to you|2] {([object|3])} [his|4] [good|5] [storehouse|4], {([object|6])} [the heavens|7], [to give|8] [rain|9] [for your land|10] [in its season|11], [and to bless|12] {([object|13])} [all|14] [the work of|15] [your hand|16], [and you will lend to|17] [many|19] [nations|18], [but you|20] [will|22] [not|21] [borrow|22]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "pt7",
           "word": 0
         },
-        "gloss": "he will open",
+        "gloss": "will open",
         "language": "he",
         "lemma": "פָּתַח",
         "morph": "HVqi3ms",
@@ -42,7 +139,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "for you",
+        "gloss": "to you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2ms",
@@ -58,7 +155,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +171,7 @@
           "existing": "29r",
           "word": 0
         },
-        "gloss": "storehouse his",
+        "gloss": "his storehouse",
         "language": "he",
         "lemma": "אוֹצָר",
         "morph": "HNcmsc/Sp3ms",
@@ -106,7 +203,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +251,7 @@
           "existing": "m6r",
           "word": 0
         },
-        "gloss": "the rain of",
+        "gloss": "rain",
         "language": "he",
         "lemma": "מָטָר",
         "morph": "HNcmsc",
@@ -170,7 +267,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land your",
+        "gloss": "for your land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HNcbsc/Sp2ms",
@@ -186,7 +283,7 @@
           "existing": "3nh",
           "word": 1
         },
-        "gloss": "at appropriate time its",
+        "gloss": "in its season",
         "language": "he",
         "lemma": "עֵת",
         "morph": "HR/Ncbsc/Sp3ms",
@@ -218,7 +315,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -266,7 +363,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand your",
+        "gloss": "your hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp2ms",
@@ -330,7 +427,7 @@
           "existing": "2nt",
           "word": 0
         },
-        "gloss": "and you",
+        "gloss": "but you",
         "language": "he",
         "lemma": "אַתָּה",
         "morph": "HC/Pp2ms",
@@ -362,7 +459,7 @@
           "existing": "lwh",
           "word": 0
         },
-        "gloss": "you will borrow",
+        "gloss": "will borrow",
         "language": "he",
         "lemma": "לָוָה",
         "morph": "HVqi2ms",

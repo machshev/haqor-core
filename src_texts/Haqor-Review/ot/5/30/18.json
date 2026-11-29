@@ -1,6 +1,87 @@
 {
   "book": 5,
   "chapter": 30,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "I announce",
+        "position": 0
+      },
+      {
+        "gloss": "to you",
+        "position": 1
+      },
+      {
+        "gloss": "today",
+        "position": 2
+      },
+      {
+        "gloss": "that",
+        "position": 3
+      },
+      {
+        "gloss": "surely",
+        "position": 4
+      },
+      {
+        "gloss": "you will perish",
+        "position": 5
+      },
+      {
+        "gloss": "not",
+        "position": 6
+      },
+      {
+        "gloss": "you will prolong",
+        "position": 7
+      },
+      {
+        "gloss": "your days",
+        "position": 8
+      },
+      {
+        "gloss": "in",
+        "position": 9
+      },
+      {
+        "gloss": "the land",
+        "position": 10
+      },
+      {
+        "gloss": "which",
+        "position": 11
+      },
+      {
+        "gloss": "you",
+        "position": 12
+      },
+      {
+        "gloss": "are crossing over",
+        "position": 13
+      },
+      {
+        "gloss": "object",
+        "position": 14
+      },
+      {
+        "gloss": "the Jordan",
+        "position": 15
+      },
+      {
+        "gloss": "to go",
+        "position": 16
+      },
+      {
+        "gloss": "into",
+        "position": 17
+      },
+      {
+        "gloss": "to possess it",
+        "position": 18
+      }
+    ],
+    "translation": "[I announce|0] [to you|1] [today|2] [that|3] [you will|5] [surely|4] [perish|5]; [you will|7] [not|6] [prolong|7] [your days|8] [in|9] [the land|10] [which|11] [you|12] [are crossing over|13] {([object|14])} [the Jordan|15] [to go|16] [into|17] [to possess it|18]."
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "ngd",
           "word": 0
         },
-        "gloss": "I tell",
+        "gloss": "I announce",
         "language": "he",
         "lemma": "נָגַד",
         "morph": "HVhp1cs",
@@ -42,7 +123,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "this day",
+        "gloss": "today",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmsa",
@@ -74,7 +155,7 @@
           "existing": "2bd",
           "word": 0
         },
-        "gloss": "certainly",
+        "gloss": "surely",
         "language": "he",
         "lemma": "אָבַד",
         "morph": "HVqa",
@@ -90,7 +171,7 @@
           "existing": "2bd",
           "word": 0
         },
-        "gloss": "you will perish !",
+        "gloss": "you will perish",
         "language": "he",
         "lemma": "אָבַד",
         "morph": "HVqi2mp/Sn",
@@ -122,7 +203,7 @@
           "existing": "2rk",
           "word": 1
         },
-        "gloss": "you will prolong !",
+        "gloss": "you will prolong",
         "language": "he",
         "lemma": "אָרַךְ",
         "morph": "HVhi2mp/Sn",
@@ -138,7 +219,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "days",
+        "gloss": "your days",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HNcmpa",
@@ -154,7 +235,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "in",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -186,7 +267,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "where",
+        "gloss": "which",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -218,7 +299,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "are about to pass over",
+        "gloss": "are crossing over",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVqrmsa",
@@ -234,7 +315,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -282,7 +363,7 @@
           "existing": "xm",
           "word": 1
         },
-        "gloss": "there towards",
+        "gloss": "into",
         "language": "he",
         "lemma": "שָׁם",
         "morph": "HD/Sd",
@@ -298,7 +379,7 @@
           "existing": "yrx",
           "word": 0
         },
-        "gloss": "to take possession of it",
+        "gloss": "to possess it",
         "language": "he",
         "lemma": "יָרַשׁ",
         "morph": "HR/Vqc/Sp3fs",

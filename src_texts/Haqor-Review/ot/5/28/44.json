@@ -1,6 +1,55 @@
 {
   "book": 5,
   "chapter": 28,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He",
+        "position": 0
+      },
+      {
+        "gloss": "will lend to you",
+        "position": 1
+      },
+      {
+        "gloss": "but you",
+        "position": 2
+      },
+      {
+        "gloss": "not",
+        "position": 3
+      },
+      {
+        "gloss": "will lend to him",
+        "position": 4
+      },
+      {
+        "gloss": "he",
+        "position": 5
+      },
+      {
+        "gloss": "will be",
+        "position": 6
+      },
+      {
+        "gloss": "the head",
+        "position": 7
+      },
+      {
+        "gloss": "and you",
+        "position": 8
+      },
+      {
+        "gloss": "will be",
+        "position": 9
+      },
+      {
+        "gloss": "the tail",
+        "position": 10
+      }
+    ],
+    "translation": "[He|0] [will lend to you|1], [but you|2] [will|4] [not|3] [lend to him|4]; [he|5] [will be|6] [the head|7], [and you|8] [will be|9] [the tail|10]."
+  },
   "source": "ot",
   "verse": 44,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he",
+        "gloss": "He",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -26,7 +75,7 @@
           "existing": "lwh",
           "word": 0
         },
-        "gloss": "he will lend to you",
+        "gloss": "will lend to you",
         "language": "he",
         "lemma": "לָוָה",
         "morph": "HVhi3ms/Sp2ms",
@@ -42,7 +91,7 @@
           "existing": "2nt",
           "word": 0
         },
-        "gloss": "and you",
+        "gloss": "but you",
         "language": "he",
         "lemma": "אַתָּה",
         "morph": "HC/Pp2ms",
@@ -74,7 +123,7 @@
           "existing": "lwh",
           "word": 0
         },
-        "gloss": "you will lend to him",
+        "gloss": "will lend to him",
         "language": "he",
         "lemma": "לָוָה",
         "morph": "HVhi2ms/Sp3ms",
@@ -106,7 +155,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "he will become",
+        "gloss": "will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -154,7 +203,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "you will become",
+        "gloss": "will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi2ms",
@@ -170,7 +219,7 @@
           "existing": "znb",
           "word": 0
         },
-        "gloss": "into the tail",
+        "gloss": "the tail",
         "language": "he",
         "lemma": "זָנָב",
         "morph": "HR/Ncmsa",

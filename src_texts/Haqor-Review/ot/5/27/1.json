@@ -1,6 +1,75 @@
 {
   "book": 5,
   "chapter": 27,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And commanded",
+        "position": 0
+      },
+      {
+        "gloss": "Moses",
+        "position": 1
+      },
+      {
+        "gloss": "and the elders of",
+        "position": 2
+      },
+      {
+        "gloss": "Israel",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "the people",
+        "position": 5
+      },
+      {
+        "gloss": "saying",
+        "position": 6
+      },
+      {
+        "gloss": "Keep",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "all",
+        "position": 9
+      },
+      {
+        "gloss": "the commandments",
+        "position": 10
+      },
+      {
+        "gloss": "that",
+        "position": 11
+      },
+      {
+        "gloss": "I",
+        "position": 12
+      },
+      {
+        "gloss": "command",
+        "position": 13
+      },
+      {
+        "gloss": "you",
+        "position": 14
+      },
+      {
+        "gloss": "today",
+        "position": 15
+      }
+    ],
+    "translation": "[And|0] [Moses|1] [and the elders of|2] [Israel|3] [commanded|0] {([object|4])} [the people|5], [saying|6], “[Keep|7] {([object|8])} [all|9] [the commandments|10] [that|11] [I|12] [command|13] [you|14] [today|15]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "and he commanded",
+        "gloss": "And commanded",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HC/Vpw3ms",
@@ -74,7 +143,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +191,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "keep",
+        "gloss": "Keep",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HVqa",
@@ -138,7 +207,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -170,7 +239,7 @@
           "existing": "9wh",
           "word": 1
         },
-        "gloss": "the commandment",
+        "gloss": "the commandments",
         "language": "he",
         "lemma": "מִצְוָה",
         "morph": "HTd/Ncfsa",
@@ -186,7 +255,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -218,7 +287,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "am commanding",
+        "gloss": "command",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVprmsa",
@@ -234,7 +303,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2mp",
@@ -250,7 +319,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "this day",
+        "gloss": "today",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmsa",

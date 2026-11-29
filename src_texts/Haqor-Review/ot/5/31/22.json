@@ -1,6 +1,55 @@
 {
   "book": 5,
   "chapter": 31,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And wrote",
+        "position": 0
+      },
+      {
+        "gloss": "Moses",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "song",
+        "position": 3
+      },
+      {
+        "gloss": "this",
+        "position": 4
+      },
+      {
+        "gloss": "on day",
+        "position": 5
+      },
+      {
+        "gloss": "that",
+        "position": 6
+      },
+      {
+        "gloss": "and taught it",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "to the sons of",
+        "position": 9
+      },
+      {
+        "gloss": "Israel",
+        "position": 10
+      }
+    ],
+    "translation": "[And|0] [Moses|1] [wrote|0] [this|4] {([object|2])} [song|3] [on|5] [that|6] [day|5] [and taught it|7] {([object|8])} [to the sons of|9] [Israel|10]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "ktb",
           "word": 0
         },
-        "gloss": "and he wrote down",
+        "gloss": "And wrote",
         "language": "he",
         "lemma": "כָּתַב",
         "morph": "HC/Vqw3ms",
@@ -42,7 +91,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +107,7 @@
           "existing": "xyr",
           "word": 2
         },
-        "gloss": "the song",
+        "gloss": "song",
         "language": "he",
         "lemma": "שִׁירָה",
         "morph": "HTd/Ncbsa",
@@ -90,7 +139,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "on the day",
+        "gloss": "on day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HRd/Ncmsa",
@@ -122,7 +171,7 @@
           "existing": "lmd",
           "word": 0
         },
-        "gloss": "and he taught it",
+        "gloss": "and taught it",
         "language": "he",
         "lemma": "לָמַד",
         "morph": "HC/Vpw3ms/Sp3fs",
@@ -138,7 +187,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +203,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "to the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",

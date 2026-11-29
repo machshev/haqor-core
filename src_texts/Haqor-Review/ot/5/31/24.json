@@ -1,6 +1,59 @@
 {
   "book": 5,
   "chapter": 31,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it happened",
+        "position": 0
+      },
+      {
+        "gloss": "as finished",
+        "position": 1
+      },
+      {
+        "gloss": "Moses",
+        "position": 2
+      },
+      {
+        "gloss": "writing",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "the words of",
+        "position": 5
+      },
+      {
+        "gloss": "law",
+        "position": 6
+      },
+      {
+        "gloss": "this",
+        "position": 7
+      },
+      {
+        "gloss": "in",
+        "position": 8
+      },
+      {
+        "gloss": "a scroll",
+        "position": 9
+      },
+      {
+        "gloss": "until",
+        "position": 10
+      },
+      {
+        "gloss": "it was complete",
+        "position": 11
+      }
+    ],
+    "translation": "[And it happened|0] [as|1] [Moses|2] [finished|1] [writing|3] {([object|4])} [the words of|5] [this|7] [law|6] [in|8] [a scroll|9] [until|10] [it was complete|11],"
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it was",
+        "gloss": "And it happened",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -26,7 +79,7 @@
           "existing": "klh",
           "word": 1
         },
-        "gloss": "when finished",
+        "gloss": "as finished",
         "language": "he",
         "lemma": "כָּלָה",
         "morph": "HR/Vpc",
@@ -58,7 +111,7 @@
           "existing": "ktb",
           "word": 0
         },
-        "gloss": "to write down",
+        "gloss": "writing",
         "language": "he",
         "lemma": "כָּתַב",
         "morph": "HR/Vqc",
@@ -74,7 +127,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +159,7 @@
           "existing": "yrh",
           "word": 1
         },
-        "gloss": "the law",
+        "gloss": "law",
         "language": "he",
         "lemma": "תּוֹרָה",
         "morph": "HTd/Ncfsa",
@@ -138,7 +191,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "in",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -154,7 +207,7 @@
           "existing": "spr",
           "word": 0
         },
-        "gloss": "a book",
+        "gloss": "a scroll",
         "language": "he",
         "lemma": "סֵפֶר",
         "morph": "HNcmsa",
@@ -186,7 +239,7 @@
           "existing": "tmm",
           "word": 1
         },
-        "gloss": "were complete they",
+        "gloss": "it was complete",
         "language": "he",
         "lemma": "תָּמַם",
         "morph": "HVqc/Sp3mp",

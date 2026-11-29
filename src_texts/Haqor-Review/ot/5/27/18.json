@@ -1,6 +1,43 @@
 {
   "book": 5,
   "chapter": 27,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Cursed",
+        "position": 0
+      },
+      {
+        "gloss": "is the one who misleads",
+        "position": 1
+      },
+      {
+        "gloss": "a blind man",
+        "position": 2
+      },
+      {
+        "gloss": "on the road",
+        "position": 3
+      },
+      {
+        "gloss": "And shall say",
+        "position": 4
+      },
+      {
+        "gloss": "all the",
+        "position": 5
+      },
+      {
+        "gloss": "people",
+        "position": 6
+      },
+      {
+        "gloss": "Amen",
+        "position": 7
+      }
+    ],
+    "translation": "‘[Cursed|0] [is the one who misleads|1] [a blind man|2] [on the road|3].’ [And|4] [all the|5] [people|6] [shall say|4], ‘[Amen|7].’"
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "2rr",
           "word": 0
         },
-        "gloss": "is cursed",
+        "gloss": "Cursed",
         "language": "he",
         "lemma": "אָרַר",
         "morph": "HVqsmsa",
@@ -26,7 +63,7 @@
           "existing": "xgh",
           "word": 0
         },
-        "gloss": "one who leads astray",
+        "gloss": "is the one who misleads",
         "language": "he",
         "lemma": "שָׁגָה",
         "morph": "HVhrmsa",
@@ -42,7 +79,7 @@
           "existing": "3wr",
           "word": 2
         },
-        "gloss": "a blind person",
+        "gloss": "a blind man",
         "language": "he",
         "lemma": "עִוֵּר",
         "morph": "HAamsa",
@@ -58,7 +95,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "on the way",
+        "gloss": "on the road",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HRd/Ncbsa",
@@ -74,7 +111,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and it will say",
+        "gloss": "And shall say",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqq3ms",
@@ -90,7 +127,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all the",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -106,7 +143,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "the people",
+        "gloss": "people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HTd/Ncmsa",
@@ -122,7 +159,7 @@
           "existing": "2mn",
           "word": 3
         },
-        "gloss": "amen",
+        "gloss": "Amen",
         "language": "he",
         "lemma": "אָמֵן",
         "morph": "HD",

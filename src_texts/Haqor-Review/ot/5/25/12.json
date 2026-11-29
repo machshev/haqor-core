@@ -1,6 +1,35 @@
 {
   "book": 5,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "then you shall cut off",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "her hand",
+        "position": 2
+      },
+      {
+        "gloss": "no",
+        "position": 3
+      },
+      {
+        "gloss": "shall have pity",
+        "position": 4
+      },
+      {
+        "gloss": "your eye",
+        "position": 5
+      }
+    ],
+    "translation": "[then you shall cut off|0] {([object|1])} [her hand|2]; [your eye|5] [shall have|4] [no|3] [pity|4]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "q99",
           "word": 1
         },
-        "gloss": "and you will cut off",
+        "gloss": "then you shall cut off",
         "language": "he",
         "lemma": "קָצַץ",
         "morph": "HC/Vqq2ms",
@@ -26,7 +55,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +71,7 @@
           "existing": "kpp",
           "word": 0
         },
-        "gloss": "hand her",
+        "gloss": "her hand",
         "language": "he",
         "lemma": "כַּף",
         "morph": "HNcfsc/Sp3fs",
@@ -58,7 +87,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "no",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -74,7 +103,7 @@
           "existing": "7ws",
           "word": 0
         },
-        "gloss": "it will look with pity",
+        "gloss": "shall have pity",
         "language": "he",
         "lemma": "חוּס",
         "morph": "HVqi3fs",
@@ -90,7 +119,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "eye your",
+        "gloss": "your eye",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HNcbsc/Sp2ms",

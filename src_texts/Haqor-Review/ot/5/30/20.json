@@ -1,6 +1,111 @@
 {
   "book": 5,
   "chapter": 30,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "to love",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "your God",
+        "position": 3
+      },
+      {
+        "gloss": "to listen",
+        "position": 4
+      },
+      {
+        "gloss": "to his voice",
+        "position": 5
+      },
+      {
+        "gloss": "and to cling",
+        "position": 6
+      },
+      {
+        "gloss": "to him",
+        "position": 7
+      },
+      {
+        "gloss": "for",
+        "position": 8
+      },
+      {
+        "gloss": "he",
+        "position": 9
+      },
+      {
+        "gloss": "is your life",
+        "position": 10
+      },
+      {
+        "gloss": "and the length of",
+        "position": 11
+      },
+      {
+        "gloss": "your days",
+        "position": 12
+      },
+      {
+        "gloss": "so you may live",
+        "position": 13
+      },
+      {
+        "gloss": "in",
+        "position": 14
+      },
+      {
+        "gloss": "the land",
+        "position": 15
+      },
+      {
+        "gloss": "that",
+        "position": 16
+      },
+      {
+        "gloss": "swore",
+        "position": 17
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 18
+      },
+      {
+        "gloss": "to your fathers",
+        "position": 19
+      },
+      {
+        "gloss": "to Abraham",
+        "position": 20
+      },
+      {
+        "gloss": "to Isaac",
+        "position": 21
+      },
+      {
+        "gloss": "and to Jacob",
+        "position": 22
+      },
+      {
+        "gloss": "to give",
+        "position": 23
+      },
+      {
+        "gloss": "to them",
+        "position": 24
+      }
+    ],
+    "translation": "[to love|0] {([object|1])} [Yahweh|2] [your God|3], [to listen|4] [to his voice|5], [and to cling|6] [to him|7]—[for|8] [he|9] [is your life|10] [and the length of|11] [your days|12]—[so you may live|13] [in|14] [the land|15] [that|16] [Yahweh|18] [swore|17] [to your fathers|19], [to Abraham|20], [to Isaac|21], [and to Jacob|22], [to give|23] [to them|24].”"
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +115,7 @@
           "existing": "2hb",
           "word": 0
         },
-        "gloss": "by loving",
+        "gloss": "to love",
         "language": "he",
         "lemma": "אָהֵב",
         "morph": "HR/Vqc",
@@ -26,7 +131,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +163,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -74,7 +179,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "by listening",
+        "gloss": "to listen",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HR/Vqc",
@@ -90,7 +195,7 @@
           "existing": "qwl",
           "word": 0
         },
-        "gloss": "to voice his",
+        "gloss": "to his voice",
         "language": "he",
         "lemma": "קוֹל",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -106,7 +211,7 @@
           "existing": "dbq",
           "word": 0
         },
-        "gloss": "and by cleaving",
+        "gloss": "and to cling",
         "language": "he",
         "lemma": "דָּבַק",
         "morph": "HC/R/Vqc",
@@ -170,7 +275,7 @@
           "existing": "7yh",
           "word": 2
         },
-        "gloss": "is life your",
+        "gloss": "is your life",
         "language": "he",
         "lemma": "חַיִּים",
         "morph": "HNcmpc/Sp2ms",
@@ -202,7 +307,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "days your",
+        "gloss": "your days",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HNcmpc/Sp2ms",
@@ -218,7 +323,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "to dwell",
+        "gloss": "so you may live",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HR/Vqc",
@@ -234,7 +339,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "in",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -266,7 +371,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -282,7 +387,7 @@
           "existing": "xb3",
           "word": 1
         },
-        "gloss": "he swore",
+        "gloss": "swore",
         "language": "he",
         "lemma": "שָׁבַע",
         "morph": "HVNp3ms",
@@ -314,7 +419,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "to ancestors your",
+        "gloss": "to your fathers",
         "language": "he",
         "lemma": "אָב",
         "morph": "HR/Ncmpc/Sp2ms",

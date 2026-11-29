@@ -1,6 +1,55 @@
 {
   "book": 5,
   "chapter": 28,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "will smite you",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "with the boils of",
+        "position": 2
+      },
+      {
+        "gloss": "Egypt",
+        "position": 3
+      },
+      {
+        "gloss": "and with ulcers",
+        "position": 4
+      },
+      {
+        "gloss": "and with rash",
+        "position": 5
+      },
+      {
+        "gloss": "and with itch",
+        "position": 6
+      },
+      {
+        "gloss": "from which",
+        "position": 7
+      },
+      {
+        "gloss": "not",
+        "position": 8
+      },
+      {
+        "gloss": "you are able",
+        "position": 9
+      },
+      {
+        "gloss": "to be healed",
+        "position": 10
+      }
+    ],
+    "translation": "[Yahweh|1] [will smite you|0] [with the boils of|2] [Egypt|3] [and with ulcers|4] [and with rash|5] [and with itch|6], [from which|7] [you are|9] [not|8] [able|9] [to be healed|10]."
+  },
   "source": "ot",
   "verse": 27,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "he will strike you",
+        "gloss": "will smite you",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HVhi3ms/Sp2ms",
@@ -76,7 +125,7 @@
           },
           "word": 0
         },
-        "gloss": "and with tumors",
+        "gloss": "and with ulcers",
         "language": "he",
         "lemma": "טְחֹר",
         "morph": "HC/Rd/Ncmpa",
@@ -92,7 +141,7 @@
           "existing": "grb",
           "word": 0
         },
-        "gloss": "and with eczema",
+        "gloss": "and with rash",
         "language": "he",
         "lemma": "גָּרָב",
         "morph": "HC/Rd/Ncmsa",
@@ -110,7 +159,7 @@
           },
           "word": 1
         },
-        "gloss": "and with scabies",
+        "gloss": "and with itch",
         "language": "he",
         "lemma": "חֶרֶס",
         "morph": "HC/Rd/Ncmsa",
@@ -126,7 +175,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "from which",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -158,7 +207,7 @@
           "existing": "ykl",
           "word": 0
         },
-        "gloss": "you will be able",
+        "gloss": "you are able",
         "language": "he",
         "lemma": "יָכֹל",
         "morph": "HVqi2ms",

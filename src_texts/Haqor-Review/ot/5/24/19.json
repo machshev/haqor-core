@@ -1,6 +1,95 @@
 {
   "book": 5,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "When",
+        "position": 0
+      },
+      {
+        "gloss": "you reap",
+        "position": 1
+      },
+      {
+        "gloss": "your harvest",
+        "position": 2
+      },
+      {
+        "gloss": "in your field",
+        "position": 3
+      },
+      {
+        "gloss": "and you forget",
+        "position": 4
+      },
+      {
+        "gloss": "a sheaf",
+        "position": 5
+      },
+      {
+        "gloss": "in the field",
+        "position": 6
+      },
+      {
+        "gloss": "not",
+        "position": 7
+      },
+      {
+        "gloss": "you shall go back",
+        "position": 8
+      },
+      {
+        "gloss": "to take it",
+        "position": 9
+      },
+      {
+        "gloss": "for the foreigner",
+        "position": 10
+      },
+      {
+        "gloss": "for the fatherless",
+        "position": 11
+      },
+      {
+        "gloss": "and for the widow",
+        "position": 12
+      },
+      {
+        "gloss": "it shall be",
+        "position": 13
+      },
+      {
+        "gloss": "so that",
+        "position": 14
+      },
+      {
+        "gloss": "may bless you",
+        "position": 15
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 16
+      },
+      {
+        "gloss": "your God",
+        "position": 17
+      },
+      {
+        "gloss": "in all",
+        "position": 18
+      },
+      {
+        "gloss": "the work of",
+        "position": 19
+      },
+      {
+        "gloss": "your hands",
+        "position": 20
+      }
+    ],
+    "translation": "[When|0] [you reap|1] [your harvest|2] [in your field|3], [and you forget|4] [a sheaf|5] [in the field|6], [you shall|8] [not|7] [go back|8] [to take it|9]; [it shall be|13] [for the foreigner|10], [for the fatherless|11], [and for the widow|12], [so that|14] [Yahweh|16] [your God|17] [may bless you|15] [in all|18] [the work of|19] [your hands|20]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "When",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +115,7 @@
           "existing": "q9r",
           "word": 1
         },
-        "gloss": "you will harvest",
+        "gloss": "you reap",
         "language": "he",
         "lemma": "קָצַר",
         "morph": "HVqi2ms",
@@ -42,7 +131,7 @@
           "existing": "q9r",
           "word": 0
         },
-        "gloss": "harvest your",
+        "gloss": "your harvest",
         "language": "he",
         "lemma": "קָצִיר",
         "morph": "HNcmsc/Sp2ms",
@@ -58,7 +147,7 @@
           "existing": "cdh",
           "word": 0
         },
-        "gloss": "in field your",
+        "gloss": "in your field",
         "language": "he",
         "lemma": "שָׂדֶה",
         "morph": "HR/Ncmsc/Sp2ms",
@@ -74,7 +163,7 @@
           "existing": "xk7",
           "word": 0
         },
-        "gloss": "and you will forget",
+        "gloss": "and you forget",
         "language": "he",
         "lemma": "שָׁכַח",
         "morph": "HC/Vqq2ms",
@@ -138,7 +227,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "you will return",
+        "gloss": "you shall go back",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HVqi2ms",
@@ -154,7 +243,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "to fetch it",
+        "gloss": "to take it",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HR/Vqc/Sp3ms",
@@ -170,7 +259,7 @@
           "existing": "gwr",
           "word": 1
         },
-        "gloss": "to the sojourner",
+        "gloss": "for the foreigner",
         "language": "he",
         "lemma": "גֵּר",
         "morph": "HRd/Ncmsa",
@@ -186,7 +275,7 @@
           "existing": "ytm",
           "word": 0
         },
-        "gloss": "to the fatherless one",
+        "gloss": "for the fatherless",
         "language": "he",
         "lemma": "יָתוֹם",
         "morph": "HRd/Ncmsa",
@@ -202,7 +291,7 @@
           "existing": "2lmn",
           "word": 0
         },
-        "gloss": "and to the widow",
+        "gloss": "and for the widow",
         "language": "he",
         "lemma": "אַלְמָנָה",
         "morph": "HC/Rd/Ncfsa",
@@ -218,7 +307,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will belong",
+        "gloss": "it shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -250,7 +339,7 @@
           "existing": "brk",
           "word": 0
         },
-        "gloss": "he may bless you",
+        "gloss": "may bless you",
         "language": "he",
         "lemma": "בָּרַךְ",
         "morph": "HVpi3ms/Sp2ms",
@@ -282,7 +371,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -330,7 +419,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hands your",
+        "gloss": "your hands",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbdc/Sp2ms",

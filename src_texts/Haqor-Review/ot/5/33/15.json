@@ -1,6 +1,35 @@
 {
   "book": 5,
   "chapter": 33,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and from the summits of",
+        "position": 0
+      },
+      {
+        "gloss": "mountains",
+        "position": 1
+      },
+      {
+        "gloss": "ancient",
+        "position": 2
+      },
+      {
+        "gloss": "and from the bounty of",
+        "position": 3
+      },
+      {
+        "gloss": "hills",
+        "position": 4
+      },
+      {
+        "gloss": "eternal",
+        "position": 5
+      }
+    ],
+    "translation": "[and from the summits of|0] [ancient|2] [mountains|1], [and from the bounty of|3] [eternal|5] [hills|4],"
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "and from the top of",
+        "gloss": "and from the summits of",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HC/R/Ncmsc",
@@ -26,7 +55,7 @@
           "existing": "hrr",
           "word": 0
         },
-        "gloss": "the mountains of",
+        "gloss": "mountains",
         "language": "he",
         "lemma": "הַר",
         "morph": "HNcmpc",
@@ -42,7 +71,7 @@
           "existing": "qdm",
           "word": 0
         },
-        "gloss": "ancient time",
+        "gloss": "ancient",
         "language": "he",
         "lemma": "קֶדֶם",
         "morph": "HNcmsa",
@@ -60,7 +89,7 @@
           },
           "word": 1
         },
-        "gloss": "and from the excellent gift of",
+        "gloss": "and from the bounty of",
         "language": "he",
         "lemma": "מֶגֶד",
         "morph": "HC/R/Ncmsc",
@@ -76,7 +105,7 @@
           "existing": "gb3",
           "word": 0
         },
-        "gloss": "the hills of",
+        "gloss": "hills",
         "language": "he",
         "lemma": "גִּבְעָה",
         "morph": "HNcfpc",
@@ -92,7 +121,7 @@
           "existing": "3lm",
           "word": 0
         },
-        "gloss": "antiquity",
+        "gloss": "eternal",
         "language": "he",
         "lemma": "עוֹלָם",
         "morph": "HNcmsa",

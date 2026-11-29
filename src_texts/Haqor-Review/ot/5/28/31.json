@@ -1,6 +1,83 @@
 {
   "book": 5,
   "chapter": 28,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Your ox",
+        "position": 0
+      },
+      {
+        "gloss": "will be slain",
+        "position": 1
+      },
+      {
+        "gloss": "before your eyes",
+        "position": 2
+      },
+      {
+        "gloss": "but not",
+        "position": 3
+      },
+      {
+        "gloss": "you will eat",
+        "position": 4
+      },
+      {
+        "gloss": "from it",
+        "position": 5
+      },
+      {
+        "gloss": "Your donkey",
+        "position": 6
+      },
+      {
+        "gloss": "will be stolen",
+        "position": 7
+      },
+      {
+        "gloss": "before your eyes",
+        "position": 8
+      },
+      {
+        "gloss": "and not",
+        "position": 9
+      },
+      {
+        "gloss": "will be returned",
+        "position": 10
+      },
+      {
+        "gloss": "to you",
+        "position": 11
+      },
+      {
+        "gloss": "Your sheep",
+        "position": 12
+      },
+      {
+        "gloss": "will be given",
+        "position": 13
+      },
+      {
+        "gloss": "to your enemies",
+        "position": 14
+      },
+      {
+        "gloss": "and there will be no",
+        "position": 15
+      },
+      {
+        "gloss": "for you",
+        "position": 16
+      },
+      {
+        "gloss": "deliverer",
+        "position": 17
+      }
+    ],
+    "translation": "[Your ox|0] [will be slain|1] [before your eyes|2], [but|3] [you will|4] [not|3] [eat|4] [from it|5]. [Your donkey|6] [will be stolen|7] [before your eyes|8] [and|9] [will|10] [not|9] [be returned|10] [to you|11]. [Your sheep|12] [will be given|13] [to your enemies|14], [and there will be no|15] [deliverer|17] [for you|16]."
+  },
   "source": "ot",
   "verse": 31,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "xwr",
           "word": 3
         },
-        "gloss": "ox your",
+        "gloss": "Your ox",
         "language": "he",
         "lemma": "שׁוֹר",
         "morph": "HNcmsc/Sp2ms",
@@ -26,7 +103,7 @@
           "existing": "6b7",
           "word": 1
         },
-        "gloss": "will be slaughtered",
+        "gloss": "will be slain",
         "language": "he",
         "lemma": "טָבַח",
         "morph": "HVqsmsa",
@@ -42,7 +119,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "to eyes your",
+        "gloss": "before your eyes",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HR/Ncbdc/Sp2ms",
@@ -58,7 +135,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "but not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -90,7 +167,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "any of it",
+        "gloss": "from it",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR/Sp1cp",
@@ -106,7 +183,7 @@
           "existing": "7mr",
           "word": 0
         },
-        "gloss": "donkey your",
+        "gloss": "Your donkey",
         "language": "he",
         "lemma": "חֲמוֹר",
         "morph": "HNcbsc/Sp2ms",
@@ -122,7 +199,7 @@
           "existing": "gzl",
           "word": 0
         },
-        "gloss": "will be seized",
+        "gloss": "will be stolen",
         "language": "he",
         "lemma": "גָּזַל",
         "morph": "HVqsmsa",
@@ -138,7 +215,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "from to before you",
+        "gloss": "before your eyes",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/R/Ncbpc/Sp2ms",
@@ -170,7 +247,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "anyone will return it",
+        "gloss": "will be returned",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HVqi3ms",
@@ -202,7 +279,7 @@
           "existing": "92n",
           "word": 0
         },
-        "gloss": "flock your",
+        "gloss": "Your sheep",
         "language": "he",
         "lemma": "צֹאן",
         "morph": "HNcbsc/Sp2ms",
@@ -234,7 +311,7 @@
           "existing": "2yb",
           "word": 0
         },
-        "gloss": "to enemies your",
+        "gloss": "to your enemies",
         "language": "he",
         "lemma": "אָיַב",
         "morph": "HR/Vqrmpc/Sp2ms",
@@ -250,7 +327,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "and there will be no",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HC/Tn",
@@ -266,7 +343,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "will belong to you",
+        "gloss": "for you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2ms",
@@ -282,7 +359,7 @@
           "existing": "yx3",
           "word": 0
         },
-        "gloss": "a deliverer",
+        "gloss": "deliverer",
         "language": "he",
         "lemma": "יָשַׁע",
         "morph": "HVhrmsa",

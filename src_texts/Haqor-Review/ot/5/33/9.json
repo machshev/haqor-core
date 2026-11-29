@@ -1,6 +1,83 @@
 {
   "book": 5,
   "chapter": 33,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "who said",
+        "position": 0
+      },
+      {
+        "gloss": "of his father",
+        "position": 1
+      },
+      {
+        "gloss": "and of his mother",
+        "position": 2
+      },
+      {
+        "gloss": "not",
+        "position": 3
+      },
+      {
+        "gloss": "I have seen him",
+        "position": 4
+      },
+      {
+        "gloss": "and",
+        "position": 5
+      },
+      {
+        "gloss": "his brothers",
+        "position": 6
+      },
+      {
+        "gloss": "not",
+        "position": 7
+      },
+      {
+        "gloss": "he did acknowledge",
+        "position": 8
+      },
+      {
+        "gloss": "and",
+        "position": 9
+      },
+      {
+        "gloss": "his sons",
+        "position": 10
+      },
+      {
+        "gloss": "not",
+        "position": 11
+      },
+      {
+        "gloss": "he did know",
+        "position": 12
+      },
+      {
+        "gloss": "for",
+        "position": 13
+      },
+      {
+        "gloss": "they guarded",
+        "position": 14
+      },
+      {
+        "gloss": "your word",
+        "position": 15
+      },
+      {
+        "gloss": "and your covenant",
+        "position": 16
+      },
+      {
+        "gloss": "they kept",
+        "position": 17
+      }
+    ],
+    "translation": "[who said|0] [of his father|1] [and of his mother|2], ‘[I have|4] [not|3] [seen him|4],’ [and|5] [his brothers|6] [he did|8] [not|7] [acknowledge|8], [and|9] [his sons|10] [he did|12] [not|11] [know|12], [for|13] [they guarded|14] [your word|15] [and your covenant|16] [they kept|17]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -26,7 +103,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "of father his",
+        "gloss": "of his father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -42,7 +119,7 @@
           "existing": "2mm",
           "word": 1
         },
-        "gloss": "and of mother his",
+        "gloss": "and of his mother",
         "language": "he",
         "lemma": "אֵם",
         "morph": "HC/R/Ncfsc/Sp3ms",
@@ -74,7 +151,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "I saw him",
+        "gloss": "I have seen him",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HVqp1cs/Sp3ms",
@@ -90,7 +167,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -106,7 +183,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "brothers his",
+        "gloss": "his brothers",
         "language": "he",
         "lemma": "אָח",
         "morph": "HNcmpc/Sp3ms",
@@ -138,7 +215,7 @@
           "existing": "nkr",
           "word": 0
         },
-        "gloss": "he recognized",
+        "gloss": "he did acknowledge",
         "language": "he",
         "lemma": "נָכַר",
         "morph": "HVhp3ms",
@@ -154,7 +231,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -170,7 +247,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "children his",
+        "gloss": "his sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc/Sp3ms",
@@ -202,7 +279,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "he acknowledged",
+        "gloss": "he did know",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVqp3ms",
@@ -218,7 +295,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "for",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -234,7 +311,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "they kept",
+        "gloss": "they guarded",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HVqp3cp",
@@ -250,7 +327,7 @@
           "existing": "2mr",
           "word": 1
         },
-        "gloss": "word your",
+        "gloss": "your word",
         "language": "he",
         "lemma": "אִמְרָה",
         "morph": "HNcfsc/Sp2ms",
@@ -266,7 +343,7 @@
           "existing": "brh",
           "word": 0
         },
-        "gloss": "and covenant your",
+        "gloss": "and your covenant",
         "language": "he",
         "lemma": "בְּרִית",
         "morph": "HC/Ncfsc/Sp2ms",
@@ -282,7 +359,7 @@
           "existing": "n9r",
           "word": 0
         },
-        "gloss": "they observed",
+        "gloss": "they kept",
         "language": "he",
         "lemma": "נָצַר",
         "morph": "HVqi3mp",

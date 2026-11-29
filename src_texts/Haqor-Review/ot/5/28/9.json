@@ -1,6 +1,75 @@
 {
   "book": 5,
   "chapter": 28,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "will establish you",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "his",
+        "position": 2
+      },
+      {
+        "gloss": "as people",
+        "position": 3
+      },
+      {
+        "gloss": "holy",
+        "position": 4
+      },
+      {
+        "gloss": "as",
+        "position": 5
+      },
+      {
+        "gloss": "he has sworn",
+        "position": 6
+      },
+      {
+        "gloss": "to you",
+        "position": 7
+      },
+      {
+        "gloss": "if",
+        "position": 8
+      },
+      {
+        "gloss": "you keep",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "the commandments of",
+        "position": 11
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 12
+      },
+      {
+        "gloss": "your God",
+        "position": 13
+      },
+      {
+        "gloss": "and walk",
+        "position": 14
+      },
+      {
+        "gloss": "in his ways",
+        "position": 15
+      }
+    ],
+    "translation": "[Yahweh|1] [will establish you|0] [as|3] [his|2] [holy|4] [people|3], [as|5] [he has sworn|6] [to you|7], [if|8] [you keep|9] {([object|10])} [the commandments of|11] [Yahweh|12] [your God|13] [and walk|14] [in his ways|15]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "qwm",
           "word": 0
         },
-        "gloss": "he will establish you",
+        "gloss": "will establish you",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HVhi3ms/Sp2ms",
@@ -42,7 +111,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "for himself",
+        "gloss": "his",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -58,7 +127,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "to a people",
+        "gloss": "as people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HR/Ncmsa",
@@ -90,7 +159,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "just as",
+        "gloss": "as",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HR/Tr",
@@ -106,7 +175,7 @@
           "existing": "xb3",
           "word": 1
         },
-        "gloss": "he swore",
+        "gloss": "he has sworn",
         "language": "he",
         "lemma": "שָׁבַע",
         "morph": "HVNp3ms",
@@ -138,7 +207,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "that if",
+        "gloss": "if",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -154,7 +223,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "you will keep",
+        "gloss": "you keep",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HVqi2ms",
@@ -170,7 +239,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -218,7 +287,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -234,7 +303,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "and you will walk",
+        "gloss": "and walk",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HC/Vqq2ms",
@@ -250,7 +319,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "in ways his",
+        "gloss": "in his ways",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HR/Ncbpc/Sp3ms",

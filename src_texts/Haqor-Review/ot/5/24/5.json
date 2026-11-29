@@ -1,6 +1,103 @@
 {
   "book": 5,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "When",
+        "position": 0
+      },
+      {
+        "gloss": "takes",
+        "position": 1
+      },
+      {
+        "gloss": "a man",
+        "position": 2
+      },
+      {
+        "gloss": "a wife",
+        "position": 3
+      },
+      {
+        "gloss": "new",
+        "position": 4
+      },
+      {
+        "gloss": "not",
+        "position": 5
+      },
+      {
+        "gloss": "he shall go out",
+        "position": 6
+      },
+      {
+        "gloss": "with the army",
+        "position": 7
+      },
+      {
+        "gloss": "nor",
+        "position": 8
+      },
+      {
+        "gloss": "shall be imposed",
+        "position": 9
+      },
+      {
+        "gloss": "on him",
+        "position": 10
+      },
+      {
+        "gloss": "any",
+        "position": 11
+      },
+      {
+        "gloss": "duty",
+        "position": 12
+      },
+      {
+        "gloss": "exempt",
+        "position": 13
+      },
+      {
+        "gloss": "he shall be",
+        "position": 14
+      },
+      {
+        "gloss": "at home for",
+        "position": 15
+      },
+      {
+        "gloss": "year",
+        "position": 16
+      },
+      {
+        "gloss": "one",
+        "position": 17
+      },
+      {
+        "gloss": "and will cheer",
+        "position": 18
+      },
+      {
+        "gloss": "object",
+        "position": 19
+      },
+      {
+        "gloss": "his wife",
+        "position": 20
+      },
+      {
+        "gloss": "whom",
+        "position": 21
+      },
+      {
+        "gloss": "he has taken",
+        "position": 22
+      }
+    ],
+    "translation": "[When|0] [a man|2] [takes|1] [a|3] [new|4] [wife|3], [he shall|6] [not|5] [go out|6] [with the army|7], [nor|8] [shall be imposed|9] [on him|10] [any|11] [duty|12]; [he shall be|14] [exempt|13] [at home for|15] [one|17] [year|16] [and will cheer|18] {([object|19])} [his wife|20] [whom|21] [he has taken|22]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "When",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +123,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "he will take",
+        "gloss": "takes",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVqi3ms",
@@ -42,7 +139,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "man",
+        "gloss": "a man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -106,7 +203,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "he will go out",
+        "gloss": "he shall go out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HVqi3ms",
@@ -138,7 +235,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "nor",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -154,7 +251,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "it will pass",
+        "gloss": "shall be imposed",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVqi3ms",
@@ -186,7 +283,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "to any",
+        "gloss": "any",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -202,7 +299,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "thing",
+        "gloss": "duty",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmsa",
@@ -218,7 +315,7 @@
           "existing": "nqh",
           "word": 1
         },
-        "gloss": "free",
+        "gloss": "exempt",
         "language": "he",
         "lemma": "נָקִי",
         "morph": "HAamsa",
@@ -234,7 +331,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "he will be",
+        "gloss": "he shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -250,7 +347,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "to house his",
+        "gloss": "at home for",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -266,7 +363,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "a year",
+        "gloss": "year",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HNcfsa",
@@ -298,7 +395,7 @@
           "existing": "cm7",
           "word": 0
         },
-        "gloss": "and he will cause to rejoice",
+        "gloss": "and will cheer",
         "language": "he",
         "lemma": "שָׂמַח",
         "morph": "HC/Vpq3ms",
@@ -314,7 +411,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -330,7 +427,7 @@
           "existing": "2nx",
           "word": 0
         },
-        "gloss": "wife his",
+        "gloss": "his wife",
         "language": "he",
         "lemma": "אִשָּׁה",
         "morph": "HNcfsc/Sp3ms",

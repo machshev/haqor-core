@@ -1,6 +1,107 @@
 {
   "book": 5,
   "chapter": 28,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "will send",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "against you",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "curses",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "confusion",
+        "position": 6
+      },
+      {
+        "gloss": "and",
+        "position": 7
+      },
+      {
+        "gloss": "rebukes",
+        "position": 8
+      },
+      {
+        "gloss": "in every",
+        "position": 9
+      },
+      {
+        "gloss": "undertaking of",
+        "position": 10
+      },
+      {
+        "gloss": "your hand",
+        "position": 11
+      },
+      {
+        "gloss": "that",
+        "position": 12
+      },
+      {
+        "gloss": "you carry out",
+        "position": 13
+      },
+      {
+        "gloss": "until",
+        "position": 14
+      },
+      {
+        "gloss": "you are destroyed",
+        "position": 15
+      },
+      {
+        "gloss": "and until",
+        "position": 16
+      },
+      {
+        "gloss": "you perish",
+        "position": 17
+      },
+      {
+        "gloss": "quickly",
+        "position": 18
+      },
+      {
+        "gloss": "because of",
+        "position": 19
+      },
+      {
+        "gloss": "wicked",
+        "position": 20
+      },
+      {
+        "gloss": "your deeds",
+        "position": 21
+      },
+      {
+        "gloss": "by which",
+        "position": 22
+      },
+      {
+        "gloss": "you will have forsaken me",
+        "position": 23
+      }
+    ],
+    "translation": "[Yahweh|1] [will send|0] [against you|2] {([object|3])} [curses|4], {([object|5])} [confusion|6], [and|7] [rebukes|8] [in every|9] [undertaking of|10] [your hand|11] [that|12] [you carry out|13] [until|14] [you are destroyed|15] [and until|16] [you perish|17] [quickly|18] [because of|19] [your|21] [wicked|20] [deeds|21] [by which|22] [you will have forsaken me|23]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +111,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "he will send",
+        "gloss": "will send",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HVpi3ms",
@@ -42,7 +143,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "on you",
+        "gloss": "against you",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp2ms",
@@ -58,7 +159,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -76,7 +177,7 @@
           },
           "word": 1
         },
-        "gloss": "the curse",
+        "gloss": "curses",
         "language": "he",
         "lemma": "מְאֵרָה",
         "morph": "HTd/Ncfsa",
@@ -92,7 +193,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -124,7 +225,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -140,7 +241,7 @@
           "existing": "g3r",
           "word": 2
         },
-        "gloss": "rebuke",
+        "gloss": "rebukes",
         "language": "he",
         "lemma": "מִגְעֶרֶת",
         "morph": "HTd/Ncfsa",
@@ -188,7 +289,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand your",
+        "gloss": "your hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp2ms",
@@ -204,7 +305,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -220,7 +321,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "you will do",
+        "gloss": "you carry out",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqi2ms",
@@ -252,7 +353,7 @@
           "existing": "xmd",
           "word": 0
         },
-        "gloss": "being destroyed you",
+        "gloss": "you are destroyed",
         "language": "he",
         "lemma": "שָׁמַד",
         "morph": "HVNc/Sp2ms",
@@ -284,7 +385,7 @@
           "existing": "2bd",
           "word": 0
         },
-        "gloss": "perishing you",
+        "gloss": "you perish",
         "language": "he",
         "lemma": "אָבַד",
         "morph": "HVqc/Sp2ms",
@@ -332,7 +433,7 @@
           "existing": "r33",
           "word": 4
         },
-        "gloss": "the wickedness of",
+        "gloss": "wicked",
         "language": "he",
         "lemma": "רֹעַ",
         "morph": "HNcmsc",
@@ -348,7 +449,7 @@
           "existing": "3ll",
           "word": 0
         },
-        "gloss": "deeds your",
+        "gloss": "your deeds",
         "language": "he",
         "lemma": "מַעֲלָל",
         "morph": "HNcmpc/Sp2ms",
@@ -364,7 +465,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "by which",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -380,7 +481,7 @@
           "existing": "3zb",
           "word": 0
         },
-        "gloss": "you have forsaken me",
+        "gloss": "you will have forsaken me",
         "language": "he",
         "lemma": "עָזַב",
         "morph": "HVqp2ms/Sp1cs",

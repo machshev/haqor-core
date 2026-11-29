@@ -1,6 +1,51 @@
 {
   "book": 5,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "When",
+        "position": 0
+      },
+      {
+        "gloss": "you harvest",
+        "position": 1
+      },
+      {
+        "gloss": "your vineyard",
+        "position": 2
+      },
+      {
+        "gloss": "not",
+        "position": 3
+      },
+      {
+        "gloss": "you shall glean",
+        "position": 4
+      },
+      {
+        "gloss": "afterward",
+        "position": 5
+      },
+      {
+        "gloss": "for the foreigner",
+        "position": 6
+      },
+      {
+        "gloss": "for the fatherless",
+        "position": 7
+      },
+      {
+        "gloss": "and for the widow",
+        "position": 8
+      },
+      {
+        "gloss": "It shall be",
+        "position": 9
+      }
+    ],
+    "translation": "[When|0] [you harvest|1] [your vineyard|2], [you shall|4] [not|3] [glean|4] [afterward|5]. [It shall be|9] [for the foreigner|6], [for the fatherless|7], [and for the widow|8]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "When",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +71,7 @@
           "existing": "b9r",
           "word": 0
         },
-        "gloss": "you will gather grapes",
+        "gloss": "you harvest",
         "language": "he",
         "lemma": "בָּצַר",
         "morph": "HVqi2ms",
@@ -42,7 +87,7 @@
           "existing": "krm",
           "word": 0
         },
-        "gloss": "vineyard your",
+        "gloss": "your vineyard",
         "language": "he",
         "lemma": "כֶּרֶם",
         "morph": "HNcbsc/Sp2ms",
@@ -74,7 +119,7 @@
           "existing": "3ll",
           "word": 3
         },
-        "gloss": "you will glean",
+        "gloss": "you shall glean",
         "language": "he",
         "lemma": "עָלַל",
         "morph": "HVmi2ms",
@@ -90,7 +135,7 @@
           "existing": "27r",
           "word": 0
         },
-        "gloss": "behind you",
+        "gloss": "afterward",
         "language": "he",
         "lemma": "אַחַר",
         "morph": "HR/Sp2ms",
@@ -106,7 +151,7 @@
           "existing": "gwr",
           "word": 1
         },
-        "gloss": "to the sojourner",
+        "gloss": "for the foreigner",
         "language": "he",
         "lemma": "גֵּר",
         "morph": "HRd/Ncmsa",
@@ -122,7 +167,7 @@
           "existing": "ytm",
           "word": 0
         },
-        "gloss": "to the fatherless one",
+        "gloss": "for the fatherless",
         "language": "he",
         "lemma": "יָתוֹם",
         "morph": "HRd/Ncmsa",
@@ -138,7 +183,7 @@
           "existing": "2lmn",
           "word": 0
         },
-        "gloss": "and to the widow",
+        "gloss": "and for the widow",
         "language": "he",
         "lemma": "אַלְמָנָה",
         "morph": "HC/Rd/Ncfsa",
@@ -154,7 +199,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will belong",
+        "gloss": "It shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",

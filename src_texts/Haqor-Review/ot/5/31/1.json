@@ -1,6 +1,47 @@
 {
   "book": 5,
   "chapter": 31,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then went",
+        "position": 0
+      },
+      {
+        "gloss": "Moses",
+        "position": 1
+      },
+      {
+        "gloss": "and spoke",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "words",
+        "position": 4
+      },
+      {
+        "gloss": "these",
+        "position": 5
+      },
+      {
+        "gloss": "to",
+        "position": 6
+      },
+      {
+        "gloss": "all",
+        "position": 7
+      },
+      {
+        "gloss": "Israel",
+        "position": 8
+      }
+    ],
+    "translation": "[Then|0] [Moses|1] [went|0] [and spoke|2] [these|5] {([object|3])} [words|4] [to|6] [all|7] [Israel|8]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "and he went",
+        "gloss": "Then went",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HC/Vqw3ms",
@@ -42,7 +83,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "and he spoke",
+        "gloss": "and spoke",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HC/Vpw3ms",
@@ -58,7 +99,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +115,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "the words",
+        "gloss": "words",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HTd/Ncmpa",

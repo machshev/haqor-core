@@ -1,6 +1,87 @@
 {
   "book": 5,
   "chapter": 26,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "When",
+        "position": 0
+      },
+      {
+        "gloss": "you have finished",
+        "position": 1
+      },
+      {
+        "gloss": "tithing",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "all",
+        "position": 4
+      },
+      {
+        "gloss": "the tithe of",
+        "position": 5
+      },
+      {
+        "gloss": "your harvest",
+        "position": 6
+      },
+      {
+        "gloss": "in the year",
+        "position": 7
+      },
+      {
+        "gloss": "third",
+        "position": 8
+      },
+      {
+        "gloss": "the year of",
+        "position": 9
+      },
+      {
+        "gloss": "tithing",
+        "position": 10
+      },
+      {
+        "gloss": "then you shall give it",
+        "position": 11
+      },
+      {
+        "gloss": "to the Levite",
+        "position": 12
+      },
+      {
+        "gloss": "to the foreigner",
+        "position": 13
+      },
+      {
+        "gloss": "to the fatherless",
+        "position": 14
+      },
+      {
+        "gloss": "and to the widow",
+        "position": 15
+      },
+      {
+        "gloss": "and they may eat",
+        "position": 16
+      },
+      {
+        "gloss": "within your gates",
+        "position": 17
+      },
+      {
+        "gloss": "and be satisfied",
+        "position": 18
+      }
+    ],
+    "translation": "[When|0] [you have finished|1] [tithing|2] {([object|3])} [all|4] [the tithe of|5] [your harvest|6] [in the|7] [third|8] [year|7] ([the year of|9] [tithing|10]), [then you shall give it|11] [to the Levite|12], [to the foreigner|13], [to the fatherless|14], [and to the widow|15], [and they may eat|16] [within your gates|17] [and be satisfied|18]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "When",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +107,7 @@
           "existing": "klh",
           "word": 1
         },
-        "gloss": "you will finish",
+        "gloss": "you have finished",
         "language": "he",
         "lemma": "כָּלָה",
         "morph": "HVpi2ms",
@@ -42,7 +123,7 @@
           "existing": "3cr",
           "word": 7
         },
-        "gloss": "to tithe",
+        "gloss": "tithing",
         "language": "he",
         "lemma": "עָשַׂר",
         "morph": "HR/Vpc",
@@ -58,7 +139,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +187,7 @@
           "existing": "bw2",
           "word": 1
         },
-        "gloss": "produce your",
+        "gloss": "your harvest",
         "language": "he",
         "lemma": "תְּבוּאָה",
         "morph": "HNcfsc/Sp2ms",
@@ -170,7 +251,7 @@
           "existing": "3cr",
           "word": 4
         },
-        "gloss": "the tithe",
+        "gloss": "tithing",
         "language": "he",
         "lemma": "מַעֲשֵׂר",
         "morph": "HTd/Ncmsa",
@@ -186,7 +267,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and you will give it",
+        "gloss": "then you shall give it",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqq2ms",
@@ -218,7 +299,7 @@
           "existing": "gwr",
           "word": 1
         },
-        "gloss": "to the sojourner",
+        "gloss": "to the foreigner",
         "language": "he",
         "lemma": "גֵּר",
         "morph": "HRd/Ncmsa",
@@ -234,7 +315,7 @@
           "existing": "ytm",
           "word": 0
         },
-        "gloss": "to the fatherless one",
+        "gloss": "to the fatherless",
         "language": "he",
         "lemma": "יָתוֹם",
         "morph": "HRd/Ncmsa",
@@ -266,7 +347,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "and they will eat",
+        "gloss": "and they may eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HC/Vqq3cp",
@@ -282,7 +363,7 @@
           "existing": "x3r",
           "word": 0
         },
-        "gloss": "in gates your",
+        "gloss": "within your gates",
         "language": "he",
         "lemma": "שַׁעַר",
         "morph": "HR/Ncmpc/Sp2ms",
@@ -298,7 +379,7 @@
           "existing": "cb3",
           "word": 0
         },
-        "gloss": "and they will be satisfied",
+        "gloss": "and be satisfied",
         "language": "he",
         "lemma": "שָׂבַע",
         "morph": "HC/Vqq3cp",

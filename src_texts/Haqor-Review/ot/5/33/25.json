@@ -1,6 +1,31 @@
 {
   "book": 5,
   "chapter": 33,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "iron",
+        "position": 0
+      },
+      {
+        "gloss": "and bronze",
+        "position": 1
+      },
+      {
+        "gloss": "Your bolts are",
+        "position": 2
+      },
+      {
+        "gloss": "and as your days",
+        "position": 3
+      },
+      {
+        "gloss": "so shall your strength be",
+        "position": 4
+      }
+    ],
+    "translation": "[Your bolts are|2] [iron|0] [and bronze|1], [and as your days|3], [so shall your strength be|4]."
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -10,7 +35,7 @@
           "existing": "brzl",
           "word": 0
         },
-        "gloss": "will be iron",
+        "gloss": "iron",
         "language": "he",
         "lemma": "בַּרְזֶל",
         "morph": "HNcmsa",
@@ -42,7 +67,7 @@
           "existing": "n3l",
           "word": 4
         },
-        "gloss": "bolts your",
+        "gloss": "Your bolts are",
         "language": "he",
         "lemma": "מִנְעָל",
         "morph": "HNcmpc/Sp2ms",
@@ -58,7 +83,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "and will be like days your",
+        "gloss": "and as your days",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HC/R/Ncmpc/Sp2ms",
@@ -76,7 +101,7 @@
           },
           "word": 0
         },
-        "gloss": "strength your",
+        "gloss": "so shall your strength be",
         "language": "he",
         "lemma": "דֹּבֶא",
         "morph": "HNcmsc/Sp2ms",

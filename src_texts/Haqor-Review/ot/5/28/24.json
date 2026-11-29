@@ -1,6 +1,63 @@
 {
   "book": 5,
   "chapter": 28,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "will turn into",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the rain of",
+        "position": 3
+      },
+      {
+        "gloss": "your land",
+        "position": 4
+      },
+      {
+        "gloss": "powder",
+        "position": 5
+      },
+      {
+        "gloss": "and dust",
+        "position": 6
+      },
+      {
+        "gloss": "from",
+        "position": 7
+      },
+      {
+        "gloss": "the heavens",
+        "position": 8
+      },
+      {
+        "gloss": "it will come down",
+        "position": 9
+      },
+      {
+        "gloss": "on you",
+        "position": 10
+      },
+      {
+        "gloss": "until",
+        "position": 11
+      },
+      {
+        "gloss": "you are destroyed",
+        "position": 12
+      }
+    ],
+    "translation": "[Yahweh|1] [will turn|0] {([object|2])} [the rain of|3] [your land|4] [into|0] [powder|5] [and dust|6]; [from|7] [the heavens|8] [it will come down|9] [on you|10] [until|11] [you are destroyed|12]."
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "he will make",
+        "gloss": "will turn into",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqi3ms",
@@ -42,7 +99,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +131,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land your",
+        "gloss": "your land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HNcbsc/Sp2ms",
@@ -90,7 +147,7 @@
           "existing": "2bq",
           "word": 1
         },
-        "gloss": "dust",
+        "gloss": "powder",
         "language": "he",
         "lemma": "אָבָק",
         "morph": "HNcmsa",
@@ -202,7 +259,7 @@
           "existing": "xmd",
           "word": 0
         },
-        "gloss": "being destroyed you",
+        "gloss": "you are destroyed",
         "language": "he",
         "lemma": "שָׁמַד",
         "morph": "HVNc/Sp2fs",

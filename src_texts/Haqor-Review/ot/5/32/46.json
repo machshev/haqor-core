@@ -1,6 +1,99 @@
 {
   "book": 5,
   "chapter": 32,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he said",
+        "position": 0
+      },
+      {
+        "gloss": "to them",
+        "position": 1
+      },
+      {
+        "gloss": "Set",
+        "position": 2
+      },
+      {
+        "gloss": "your hearts",
+        "position": 3
+      },
+      {
+        "gloss": "on all",
+        "position": 4
+      },
+      {
+        "gloss": "the words",
+        "position": 5
+      },
+      {
+        "gloss": "which",
+        "position": 6
+      },
+      {
+        "gloss": "I",
+        "position": 7
+      },
+      {
+        "gloss": "bore witness",
+        "position": 8
+      },
+      {
+        "gloss": "to you",
+        "position": 9
+      },
+      {
+        "gloss": "today",
+        "position": 10
+      },
+      {
+        "gloss": "that",
+        "position": 11
+      },
+      {
+        "gloss": "you may command",
+        "position": 12
+      },
+      {
+        "gloss": "object",
+        "position": 13
+      },
+      {
+        "gloss": "your children",
+        "position": 14
+      },
+      {
+        "gloss": "to take care",
+        "position": 15
+      },
+      {
+        "gloss": "to do",
+        "position": 16
+      },
+      {
+        "gloss": "object",
+        "position": 17
+      },
+      {
+        "gloss": "all",
+        "position": 18
+      },
+      {
+        "gloss": "the words of",
+        "position": 19
+      },
+      {
+        "gloss": "law",
+        "position": 20
+      },
+      {
+        "gloss": "this",
+        "position": 21
+      }
+    ],
+    "translation": "[And he said|0] [to them|1], “[Set|2] [your hearts|3] [on all|4] [the words|5] [which|6] [I|7] [bore witness|8] [to you|9] [today|10], [that|11] [you may command|12] {([object|13])} [your children|14] [to take care|15] [to do|16] {([object|17])} [all|18] [the words of|19] [this|21] [law|20]."
+  },
   "source": "ot",
   "verse": 46,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -42,7 +135,7 @@
           "existing": "cwm",
           "word": 0
         },
-        "gloss": "set",
+        "gloss": "Set",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HVqv2mp",
@@ -58,7 +151,7 @@
           "existing": "lbb",
           "word": 1
         },
-        "gloss": "heart your",
+        "gloss": "your hearts",
         "language": "he",
         "lemma": "לֵבָב",
         "morph": "HNcmsc/Sp2mp",
@@ -74,7 +167,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "to all",
+        "gloss": "on all",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -138,7 +231,7 @@
           "existing": "3wd",
           "word": 3
         },
-        "gloss": "am warning",
+        "gloss": "bore witness",
         "language": "he",
         "lemma": "עוּד",
         "morph": "HVhrmsa",
@@ -154,7 +247,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "you",
+        "gloss": "to you",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp2mp",
@@ -170,7 +263,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "this day",
+        "gloss": "today",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmsa",
@@ -202,7 +295,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "you will command them",
+        "gloss": "you may command",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVpi2mp/Sp3mp",
@@ -218,7 +311,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -234,7 +327,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "children your",
+        "gloss": "your children",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc/Sp2mp",
@@ -282,7 +375,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -330,7 +423,7 @@
           "existing": "yrh",
           "word": 1
         },
-        "gloss": "the law",
+        "gloss": "law",
         "language": "he",
         "lemma": "תּוֹרָה",
         "morph": "HTd/Ncfsa",

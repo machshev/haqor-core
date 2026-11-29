@@ -1,6 +1,35 @@
 {
   "book": 5,
   "chapter": 32,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And saw",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "and rejected them",
+        "position": 2
+      },
+      {
+        "gloss": "provoked by",
+        "position": 3
+      },
+      {
+        "gloss": "his sons",
+        "position": 4
+      },
+      {
+        "gloss": "and his daughters",
+        "position": 5
+      }
+    ],
+    "translation": "[And|0] [Yahweh|1] [saw|0], [and rejected them|2], [provoked by|3] [his sons|4] [and his daughters|5]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "and he saw",
+        "gloss": "And saw",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/Vqw3ms",
@@ -42,7 +71,7 @@
           "existing": "n29",
           "word": 0
         },
-        "gloss": "and he spurned",
+        "gloss": "and rejected them",
         "language": "he",
         "lemma": "נָאַץ",
         "morph": "HC/Vqw3ms",
@@ -58,7 +87,7 @@
           "existing": "k3s",
           "word": 1
         },
-        "gloss": "from the provocation of",
+        "gloss": "provoked by",
         "language": "he",
         "lemma": "כַּעַס",
         "morph": "HR/Ncmsc",
@@ -74,7 +103,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "sons his",
+        "gloss": "his sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc/Sp3ms",
@@ -90,7 +119,7 @@
           "existing": "bnh",
           "word": 1
         },
-        "gloss": "and daughters his",
+        "gloss": "and his daughters",
         "language": "he",
         "lemma": "בַּת",
         "morph": "HC/Ncfpc/Sp3ms",

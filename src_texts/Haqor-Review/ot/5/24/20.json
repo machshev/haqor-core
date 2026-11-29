@@ -1,6 +1,51 @@
 {
   "book": 5,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "When",
+        "position": 0
+      },
+      {
+        "gloss": "you beat",
+        "position": 1
+      },
+      {
+        "gloss": "your olive tree",
+        "position": 2
+      },
+      {
+        "gloss": "not",
+        "position": 3
+      },
+      {
+        "gloss": "you shall strip the branches",
+        "position": 4
+      },
+      {
+        "gloss": "afterward",
+        "position": 5
+      },
+      {
+        "gloss": "for the foreigner",
+        "position": 6
+      },
+      {
+        "gloss": "for the fatherless",
+        "position": 7
+      },
+      {
+        "gloss": "and for the widow",
+        "position": 8
+      },
+      {
+        "gloss": "it shall be",
+        "position": 9
+      }
+    ],
+    "translation": "[When|0] [you beat|1] [your olive tree|2], [you shall|4] [not|3] [strip the branches|4] [afterward|5]; [it shall be|9] [for the foreigner|6], [for the fatherless|7], [and for the widow|8]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "When",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -28,7 +73,7 @@
           },
           "word": 0
         },
-        "gloss": "you will beat",
+        "gloss": "you beat",
         "language": "he",
         "lemma": "חָבַט",
         "morph": "HVqi2ms",
@@ -44,7 +89,7 @@
           "existing": "zyt",
           "word": 0
         },
-        "gloss": "olive tree your",
+        "gloss": "your olive tree",
         "language": "he",
         "lemma": "זַיִת",
         "morph": "HNcmsc/Sp2ms",
@@ -76,7 +121,7 @@
           "existing": "p2r",
           "word": 5
         },
-        "gloss": "you will go over the boughs",
+        "gloss": "you shall strip the branches",
         "language": "he",
         "lemma": "פִּאֵר",
         "morph": "HVpi2ms",
@@ -92,7 +137,7 @@
           "existing": "27r",
           "word": 0
         },
-        "gloss": "behind you",
+        "gloss": "afterward",
         "language": "he",
         "lemma": "אַחַר",
         "morph": "HR/Sp2ms",
@@ -108,7 +153,7 @@
           "existing": "gwr",
           "word": 1
         },
-        "gloss": "to the sojourner",
+        "gloss": "for the foreigner",
         "language": "he",
         "lemma": "גֵּר",
         "morph": "HRd/Ncmsa",
@@ -124,7 +169,7 @@
           "existing": "ytm",
           "word": 0
         },
-        "gloss": "to the fatherless one",
+        "gloss": "for the fatherless",
         "language": "he",
         "lemma": "יָתוֹם",
         "morph": "HRd/Ncmsa",
@@ -140,7 +185,7 @@
           "existing": "2lmn",
           "word": 0
         },
-        "gloss": "and to the widow",
+        "gloss": "and for the widow",
         "language": "he",
         "lemma": "אַלְמָנָה",
         "morph": "HC/Rd/Ncfsa",
@@ -156,7 +201,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will belong",
+        "gloss": "it shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
