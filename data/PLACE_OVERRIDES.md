@@ -350,14 +350,60 @@ Seba, which the text sets with Egypt and Cush and apart from Sheba (Isaiah
 43:3; 45:14; Psalm 72:10), is an estimate at Meroe, on Josephus's word that
 it was once called Saba (*Antiquities* 2.10.2).
 
-Left without a land, because the text names them only in the table or gives
-them no place, and nothing else was found but a likeness of sound: of
-Japheth, Tiras and Riphath; of Ham, Sabtah, Sabteca, the Ludim, Anamim,
-Lehabim, Naphtuhim and Casluhim, and the Girgashites; of Shem, Arpachshad,
-Hul, Gether and Mash, and Joktan's sons Almodad, Sheleph, Jerah, Hadoram,
-Diklah, Obal, Abimael and Jobab, whose dwelling the text bounds only as "from
-Mesha, as thou goest unto Sephar" (Genesis 10:30). Josephus's guesses for
-several (Thracians for Tiras, Paphlagonians for Riphath) are not taken up.
+Twenty-two more are named only in the table, or are given no place by the
+text. Their oldest witnesses were read through: the Septuagint's spellings,
+Jubilees 8-9 and the Genesis Apocryphon, Josephus (*Antiquities* 1.6), the
+Targums, Genesis Rabbah 37, Jerome, Saadia Gaon's Arabic, the Egyptian,
+Assyrian, Ugaritic and Sabaean records, the Greek and Roman geographers and
+the Arab ones. Eleven are placed on the most likely candidate, every one an
+estimate, with the case and what tells against it in the record's `note`:
+
+- Tiras: Lemnos, for the Tyrsenoi of the north Aegean (Herodotus 1.57;
+  Thucydides 4.109) and Egypt's sea people Teresh, whose names have its
+  consonants, and for the islands Jubilees 9:13 gives it. Josephus's Thracians
+  share two consonants of three.
+- Sabtah: Shabwa, the Sabata of Strabo (16.4.2) and Sabota of Pliny (6.32),
+  all but the Septuagint's Sabatha. The city's own name, šbwt, is less like,
+  and the land is already Hazarmaveth's.
+- The Girgashites: Kursi, the Gergesa of Origen and Eusebius by the Sea of
+  Galilee. The name is old (grgš at Ugarit), but the town is first heard of
+  in the third century AD and may be named from the Septuagint.
+- The Lehabim: the coast west of the Delta, as the Lubim (2 Chronicles 12:3;
+  Nahum 3:9), Egypt's Libu. The spellings differ by a ה.
+- The Naphtuhim: the Delta, because they stand next to the Pathrusim of
+  Upper Egypt. No inscription has the name.
+- The Casluhim: the road from Egypt to Gaza, at Mount Casius, because the
+  Philistines came out "from there". The weakest of the eleven.
+- Arpachshad: the lower Euphrates, for Ur of the Chaldees (Genesis 11:28),
+  the כשד in the name, Jubilees 9:4 and Josephus. Arrapha (Kirkuk) has only
+  the name's first half.
+- Mash: the Syrian desert, for the Meshech of 1 Chronicles 1:17 beside Kedar
+  (Psalm 120:5) and the desert Ashurbanipal crossed against the Kedarites,
+  read by some as Mash. That reading was not confirmed in a current edition.
+- Hul: the Hula valley, the same consonants in Aram's country, as Saadia
+  renders it. The valley's name is first found in Josephus.
+- Sheleph: al-Salaf in the Yemen highlands, a tribe and district of the Arab
+  geographers (al-Hamdānī, Yāqūt), letter for letter. The witnesses are
+  medieval.
+- Hadoram: Dawram by Sanaa, the Dwrm of a Sabaean inscription as Glaser
+  reports it. It lacks the name's first letter.
+
+Eleven are left without a land. Riphath: Josephus's Paphlagonians have no
+likeness of name and no ground given, and the rabbis say Adiabene. Sabteca:
+the name has the shape of the Kushite king's, Shebitku (Sargon II's
+Shapataku), which sets it in Cush but at no place; Jerome says its later name
+is unknown. The Ludim: bowmen in Egypt's army (Jeremiah 46:9), with no
+homeland known; the only attested Lud is Lydia, where Lud is pinned. The
+Anamim: the "A-na-mi" once read in an Assyrian text is now read otherwise,
+and the rest is late. Gether: Josephus says Bactria, Jerome Caria, Saadia
+Beth Garmai, the Arabs Thamud; none has the name. Of Joktan's sons, Almodad
+and Abimael have the form of Sabaean names but no place; Jerah ("moon") and
+Diklah ("palm") are common words, matched only by a medieval fort Yarākh and
+a palm grove Diqla; Obal is matched by a modern village ʿAbāl, with other
+vowels; Jobab is reported as a Sabaean tribe yhybb (Glaser) whose seat is not
+known. Their dwelling the text bounds as "from Mesha, as thou goest unto
+Sephar" (Genesis 10:30).
+
 Magog, Meshech, Tubal, Tarshish, Ophir, Uzal, Raamah, and Nimrod's Accad,
 Calneh and Resen keep OpenBible.info's lists of candidates, unweighed.
 
