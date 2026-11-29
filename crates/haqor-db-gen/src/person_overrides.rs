@@ -19,8 +19,9 @@ const FLAGS: [&str; 7] = ["", "a", "d", "f", "?", "m", "s"];
 
 /// Amend TIPNR's records as `person_overrides.json` says: an entry's
 /// `description` and `summary` replace its record's, and its `links` all of
-/// the record's links, each naming the other record by key. Returns how many
-/// records were amended.
+/// the record's links, each naming the other record by key; or else `unlink`
+/// drops the links it names (by relation and key) and `link` adds links after
+/// those left. Returns how many records were amended.
 pub fn amend(path: &Path, records: &mut [Value]) -> Result<usize> {
     let json: Value = serde_json::from_str(
         &std::fs::read_to_string(path).with_context(|| format!("reading {}", path.display()))?,
@@ -71,22 +72,49 @@ fn amend_from(json: &Value, at: &str, records: &mut [Value]) -> Result<usize> {
             record["summary"] = lines.join("\n").into();
             amended = true;
         }
-        if let Some(links) = entry["links"].as_array() {
-            let mut out = Vec::new();
-            for link in links {
-                let (Some(relation), Some(other)) = (link[0].as_str(), link[1].as_str()) else {
-                    bail!("{key} in {at} has an unreadable link {link}");
-                };
-                let flag = link[2].as_str().unwrap_or_default();
-                if !RELATIONS.contains(&relation) || !FLAGS.contains(&flag) {
-                    bail!("{key} in {at} has a link of an unknown relation or flag: {link}");
-                }
-                let Some(id) = ids.get(other).filter(|_| other != key) else {
-                    bail!("{key} in {at} links to {other}, which is no other record");
-                };
-                out.push(json!([relation, id, flag]));
+        // A link as the records keep it: the other record by its id.
+        let resolve = |link: &Value| -> Result<Value> {
+            let (Some(relation), Some(other)) = (link[0].as_str(), link[1].as_str()) else {
+                bail!("{key} in {at} has an unreadable link {link}");
+            };
+            let flag = link[2].as_str().unwrap_or_default();
+            if !RELATIONS.contains(&relation) || !FLAGS.contains(&flag) {
+                bail!("{key} in {at} has a link of an unknown relation or flag: {link}");
             }
-            record["links"] = out.into();
+            let Some(id) = ids.get(other).filter(|_| other != key) else {
+                bail!("{key} in {at} links to {other}, which is no other record");
+            };
+            Ok(json!([relation, id, flag]))
+        };
+        if let Some(links) = entry["links"].as_array() {
+            record["links"] = links
+                .iter()
+                .map(resolve)
+                .collect::<Result<Vec<_>>>()?
+                .into();
+            amended = true;
+        }
+        for link in entry["unlink"].as_array().into_iter().flatten() {
+            let gone = resolve(link)?;
+            let links = record["links"]
+                .as_array_mut()
+                .context("a record without links")?;
+            let before = links.len();
+            links.retain(|l| l[0] != gone[0] || l[1] != gone[1]);
+            if links.len() == before {
+                bail!("{key} in {at} unlinks {link}, a link it lacks");
+            }
+            amended = true;
+        }
+        for link in entry["link"].as_array().into_iter().flatten() {
+            let new = resolve(link)?;
+            let links = record["links"]
+                .as_array_mut()
+                .context("a record without links")?;
+            if links.iter().any(|l| l[0] == new[0] && l[1] == new[1]) {
+                bail!("{key} in {at} links {link}, a link it has: unlink it first");
+            }
+            links.push(new);
             amended = true;
         }
         if !amended {
@@ -149,6 +177,31 @@ mod tests {
     }
 
     #[test]
+    fn links_are_dropped_and_added_one_at_a_time() {
+        let records = amend_with(json!([{
+            "key": "Adam@Gen.2.19", "name": "Adam",
+            "unlink": [["sibling", "Eve@Gen.3.20"]],
+            "link": [["father", "LORD@Gen.1.1", "m"]],
+        }]))
+        .unwrap();
+        assert_eq!(
+            records[0]["links"],
+            json!([["partner", 2, ""], ["father", 3, "m"]])
+        );
+        // A flag changes by dropping the link and adding it again.
+        let records = amend_with(json!([{
+            "key": "Adam@Gen.2.19", "name": "Adam",
+            "unlink": [["partner", "Eve@Gen.3.20"]],
+            "link": [["partner", "Eve@Gen.3.20", "?"]],
+        }]))
+        .unwrap();
+        assert_eq!(
+            records[0]["links"],
+            json!([["sibling", 2, ""], ["partner", 2, "?"]])
+        );
+    }
+
+    #[test]
     fn a_wrong_entry_fails_the_build() {
         for people in [
             json!([{"key": "Abel@Gen.4.2", "name": "Abel", "description": "x"}]),
@@ -165,6 +218,10 @@ mod tests {
                     "links": [["wife", "Eve@Gen.3.20", ""]]}]),
             json!([{"key": "Adam@Gen.2.19", "name": "Adam",
                     "links": [["partner", "Eve@Gen.3.20", "x"]]}]),
+            json!([{"key": "Adam@Gen.2.19", "name": "Adam",
+                    "unlink": [["child", "Eve@Gen.3.20"]]}]),
+            json!([{"key": "Adam@Gen.2.19", "name": "Adam",
+                    "link": [["partner", "Eve@Gen.3.20", ""]]}]),
             json!([{"key": "Eve@Gen.3.20", "name": "Eve", "description": "x"},
                    {"key": "Eve@Gen.3.20", "name": "Eve", "description": "y"}]),
         ] {

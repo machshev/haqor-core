@@ -27,6 +27,11 @@ Each entry of `people` amends one TIPNR record, a person or other named thing
   founder), `?` (uncertain), Haqor's `m` (a maker rather than a parent) or
   `s` (a father "as was supposed"), or empty. A link is one-sided: amend the
   other record too where it should change with it.
+- `unlink` and `link`, in place of `links`, change a record with many links
+  a link at a time: `unlink` drops the links it names, each `[relation, key]`,
+  and `link` adds links after those left. A flag changes by unlinking a link
+  and linking it again. A build fails if a link to drop is not there, or one
+  to add already is.
 
 A build fails if an entry's key matches no record, its name differs, it amends
 nothing, or a link names an unknown relation, flag or record.
@@ -68,6 +73,40 @@ from Shem to Terah's household.
   (Abraham's grandfather and brother), the two Havilahs and the two Shebas of
   Genesis 10 (Cush's line and Joktan's), Kenan and Luke's Cainan, and the
   Naamah of Genesis 4 and Rehoboam's mother.
+
+## Abraham to David
+
+The line from Abraham through Isaac, Jacob, Judah and Perez to Boaz, Jesse and
+David is described by hand, with the households around it: Abraham's sons by
+Hagar and Keturah, Nahor's and Ishmael's children, Esau's wives and sons, the
+twelve sons of Jacob and their mothers, the sons of Judah and of Hezron, and
+David's brothers, sisters and wives.
+
+- **David's mother** is not named. TIPNR made the Nahash of 2 Samuel 17:25 a
+  woman, the wife of Jesse and the mother of David and of all his brothers
+  and sisters. The verse says only that Abigail was "the daughter of Nahash,
+  sister of Zeruiah". Nahash keeps Abigail alone as a child, marked
+  uncertain; Jesse has no wife recorded, and his sons no mother.
+- **Abigail, the mother of Amasa,** was marked an uncertain sister of David.
+  1 Chronicles 2:16 counts her and Zeruiah as sisters of Jesse's sons, so the
+  sibling links are certain; her link to Jesse as father stays uncertain,
+  with Nahash.
+- **Rahab** was marked an uncertain mother of Boaz. Matthew 1:5 says "Salmon
+  fathered Boaz by Rahab".
+- **Tamar** was made the wife of Judah. She was the wife of Er and then of
+  Onan, and Judah's daughter-in-law, whom "he did not know again" (Genesis
+  38:26). Perez and Zerah still name Judah and Tamar as father and mother.
+- **Ram's mother** is not named. TIPNR made Ephrathah the wife of Hezron and
+  mother of Ram, from one reading of 1 Chronicles 2:24, where the Hebrew has a
+  place, Caleb-ephrathah, and names Abijah as Hezron's wife. Ephrath is the
+  wife of Caleb and mother of Hur (1 Chronicles 2:19). Ram was also dated to
+  the united monarchy; he is of the generations in Egypt.
+- **Adah, Esau's wife,** was dated before the flood, as the Adah of Genesis 4.
+- **Jacob** is the record TIPNR names Israel, which the nation's name is
+  tagged to as well. The name is kept, and the description begins "Jacob".
+- **Esau's wives** are named differently in Genesis 26:34 and 28:9 and in
+  36:2-3; TIPNR's merging of the two lists is kept, and Esau's summary says
+  the lists differ.
 
 ## Jesus
 

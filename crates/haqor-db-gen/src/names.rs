@@ -1391,6 +1391,11 @@ mod tests {
         let noah = links("Noah", "%built the ark%");
         assert_eq!(noah.len(), 4, "{noah:?}");
         assert!(noah.iter().all(|l| l.0 != "partner"), "{noah:?}");
+        // David's mother is not named, nor Jesse's wife; Rahab bore Boaz.
+        let david = links("David", "Youngest son of Jesse%");
+        assert!(david.iter().all(|l| l.0 != "mother"), "{david:?}");
+        let boaz = links("Boaz", "Son of Salmon and Rahab%");
+        assert!(boaz.contains(&("mother".into(), "Rahab".into(), String::new())));
         let naamah = links("Naamah", "%Cain's line%");
         assert!(!naamah.is_empty(), "{naamah:?}");
         assert!(
