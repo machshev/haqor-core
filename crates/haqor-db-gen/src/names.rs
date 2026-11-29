@@ -24,7 +24,7 @@ use std::path::Path;
 use anyhow::{Context, Result, bail};
 use haqor_core::names::PlaceShape;
 use log::info;
-use rusqlite::{Connection, params};
+use rusqlite::{Connection, OptionalExtension, params};
 use serde_json::Value;
 
 use crate::geocoding::{Location, Place};
@@ -305,11 +305,21 @@ struct Split {
     refs: HashSet<i64>,
 }
 
+/// A word an added place names: in the verse `reference` (packed), every word
+/// whose consonants are `cons`.
+struct AddedWord {
+    to: u32,
+    key: String,
+    reference: i64,
+    cons: String,
+}
+
 /// Amend TIPNR's records as `place_overrides.json` says: a place entry's
 /// `summary` replaces its record's, and each of `splits` adds a new record to
 /// `records`, taking the forms it names from the record it is split from, both
-/// with the summaries the entry gives.
-fn amend_records(path: &Path, records: &mut Vec<Value>) -> Result<Vec<Split>> {
+/// with the summaries the entry gives; each of `added` adds a record of its own,
+/// with the words it names.
+fn amend_records(path: &Path, records: &mut Vec<Value>) -> Result<(Vec<Split>, Vec<AddedWord>)> {
     let json: Value = serde_json::from_str(
         &std::fs::read_to_string(path).with_context(|| format!("reading {}", path.display()))?,
     )
@@ -404,7 +414,10 @@ fn amend_records(path: &Path, records: &mut Vec<Value>) -> Result<Vec<Split>> {
         }));
     }
     // Unnamed narrative sites have no TIPNR record to split. Keep these
-    // editorial map anchors separate from names actually tagged in the text.
+    // editorial map anchors separate from names actually tagged in the text,
+    // but for the words an entry names itself. An entry `identified` is a site
+    // Haqor identifies, at a known point; any other is an estimate.
+    let mut added_words = Vec::new();
     for entry in json["added"].as_array().into_iter().flatten() {
         let (key, name, summary) = (
             text(entry, "key"),
@@ -440,8 +453,9 @@ fn amend_records(path: &Path, records: &mut Vec<Value>) -> Result<Vec<Split>> {
             .as_array()
             .filter(|locations| !locations.is_empty())
             .context(format!("added place {key} needs an estimated location"))?;
+        let identified = entry["identified"].as_bool().unwrap_or_default();
         if locations.iter().any(|l| {
-            l["estimated"].as_bool() != Some(true)
+            (!identified && l["estimated"].as_bool() != Some(true))
                 || !l["latitude"]
                     .as_f64()
                     .is_some_and(|v| (-90.0..=90.0).contains(&v))
@@ -451,15 +465,35 @@ fn amend_records(path: &Path, records: &mut Vec<Value>) -> Result<Vec<Split>> {
         }) {
             bail!("added place {key} needs valid coordinates marked estimated");
         }
+        for word in entry["words"].as_array().into_iter().flatten() {
+            let (verse, cons) = (text(word, "ref"), text(word, "cons"));
+            let Some((book, chapter, verse)) = crate::journeys::parse_ref(&verse) else {
+                bail!("added place {key} names a word in an unreadable verse {verse:?}");
+            };
+            if cons.is_empty() {
+                bail!("added place {key} names a word without its consonants");
+            }
+            added_words.push(AddedWord {
+                to: id as u32,
+                key: key.clone(),
+                reference: crate::runtime_db::pack_ref(book.into(), chapter.into(), verse.into()),
+                cons,
+            });
+        }
+        let (description, origin) = if identified {
+            ("Identified narrative site", "Haqor identification")
+        } else {
+            ("Estimated narrative site", "Haqor estimate")
+        };
         records.push(serde_json::json!({
             "category": "Place", "coordinates": null,
-            "description": "Estimated narrative site", "forms": [],
+            "description": description, "forms": [],
             "id": id, "key": key, "kind": "place", "links": [],
-            "name": name, "openbible": "", "origin": "Haqor estimate",
+            "name": name, "openbible": "", "origin": origin,
             "summary": summary,
         }));
     }
-    Ok(splits)
+    Ok((splits, added_words))
 }
 
 /// The OpenBible place a TIPNR place record is: the one of the OpenBible name
@@ -559,7 +593,7 @@ pub fn build_names(
         .map(serde_json::from_str)
         .collect::<serde_json::Result<_>>()
         .context("reading the prepared TIPNR records")?;
-    let splits = amend_records(place_overrides, &mut records)?;
+    let (splits, added_words) = amend_records(place_overrides, &mut records)?;
     let reviewed = haqor_core::reviewed_names::ReviewedNames::read(src_texts)?;
     crate::reviewed_names::extend(&mut records, &reviewed)?;
     let places = crate::geocoding::read_prepared(src_texts)?;
@@ -589,6 +623,43 @@ pub fn build_names(
                 }
                 insert.execute(params![reference, position, entity])?;
                 *occurrences.entry(entity).or_default() += 1;
+                summary.name_words += 1;
+            }
+        }
+        // The words the added places name: each must be found, and name no
+        // other.
+        let mut words_of = tx.prepare(
+            "SELECT w.position FROM word w JOIN surface s USING(surface_id) \
+             WHERE w.ref = ?1 AND s.cons = ?2",
+        )?;
+        let mut named =
+            tx.prepare("SELECT entity_id FROM word_name WHERE ref = ?1 AND position = ?2")?;
+        for word in &added_words {
+            let positions: Vec<i64> = words_of
+                .query_map(params![word.reference, word.cons], |row| row.get(0))?
+                .collect::<rusqlite::Result<_>>()?;
+            if positions.is_empty() {
+                bail!(
+                    "{} names {} in a verse with no such word",
+                    word.key,
+                    word.cons
+                );
+            }
+            for position in positions {
+                if let Some(other) = named
+                    .query_row(params![word.reference, position], |row| {
+                        row.get::<_, i64>(0)
+                    })
+                    .optional()?
+                {
+                    bail!(
+                        "{} names {}, a word already naming {other}",
+                        word.key,
+                        word.cons
+                    );
+                }
+                insert.execute(params![word.reference, position, word.to])?;
+                *occurrences.entry(word.to).or_default() += 1;
                 summary.name_words += 1;
             }
         }
@@ -848,10 +919,14 @@ pub fn build_names(
             ))
         })
         .collect::<Result<_>>()?;
+    // The words an added place names are Haqor's own, not TIPNR's, so the
+    // review of the names does not clear them from its verses.
+    let added: HashSet<u32> = added_words.iter().map(|w| w.to).collect();
     let scoped: HashSet<u32> = records
         .iter()
         .filter(|r| matches!(r["kind"].as_str(), Some("person" | "place")))
         .map(|r| ids[&text(r, "key")])
+        .filter(|id| !added.contains(id))
         .collect();
     tx.execute_batch("DROP TABLE IF EXISTS reviewed_name_verse; CREATE TABLE reviewed_name_verse(ref INTEGER PRIMARY KEY);")?;
     for edition in ["ot", "peshitta"] {
@@ -1042,7 +1117,7 @@ mod tests {
         let write = |data: &Value| std::fs::write(&path, data.to_string()).unwrap();
         write(&data);
         let mut records = Vec::new();
-        assert!(amend_records(&path, &mut records).unwrap().is_empty());
+        assert!(amend_records(&path, &mut records).unwrap().0.is_empty());
         assert_eq!(records[0]["origin"], "Haqor estimate");
         assert_eq!(records[0]["forms"], serde_json::json!([]));
         assert!(
@@ -1061,6 +1136,20 @@ mod tests {
                 .to_string()
                 .contains("marked estimated")
         );
+        // A site Haqor identifies, at a known point, needs no estimate; and an
+        // added place may name words of its verses.
+        data["added"][0]["identified"] = true.into();
+        data["added"][0]["words"] = serde_json::json!([{"ref": "Mrk.14.15", "cons": "x"}]);
+        write(&data);
+        let mut records = Vec::new();
+        let (_, words) = amend_records(&path, &mut records).unwrap();
+        assert_eq!(records[0]["origin"], "Haqor identification");
+        assert_eq!((words[0].to, words[0].cons.as_str()), (11001, "x"));
+        data["added"][0]["words"] = serde_json::json!([{"ref": "Mrk.14.15", "cons": ""}]);
+        write(&data);
+        assert!(amend_records(&path, &mut Vec::new()).is_err());
+        data["added"][0]["words"] = serde_json::json!([]);
+        data["added"][0]["identified"] = false.into();
         data["places"][0]["locations"][0]["estimated"] = true.into();
         data["places"][0]["locations"][0]["latitude"] = 91.into();
         write(&data);
@@ -1134,8 +1223,8 @@ mod tests {
                                PRIMARY KEY(ref, position)) WITHOUT ROWID;
              INSERT INTO word SELECT ref, position, surface_id FROM src.word
                WHERE ref < (40 << 16);
-             CREATE TABLE surface(surface_id INTEGER PRIMARY KEY, text TEXT);
-             INSERT INTO surface SELECT surface_id, text FROM src.surface;
+             CREATE TABLE surface(surface_id INTEGER PRIMARY KEY, text TEXT, cons TEXT);
+             INSERT INTO surface SELECT surface_id, text, cons FROM src.surface;
              CREATE TABLE verse(ref INTEGER PRIMARY KEY);
              INSERT INTO verse SELECT ref FROM src.verse;
              CREATE TABLE nt_word AS SELECT ref,ord,word_id FROM src.nt_word;

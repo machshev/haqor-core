@@ -817,21 +817,70 @@
     {
       "key": "Ararat@Gen.8.4",
       "name": "Ararat",
-      "note": "The ark rested on Aragats, the highest of the mountains of Ararat, at Tirinkatar (Kizil Ziyaret, 'the place of pilgrimage'), a hill and meadow at about 2,850 m on its south slope by the sources of the Amberd, after Kevin McFarland (intofarlands.com, 'Eden and the Ark', 2026), who reports an ark-shaped soil mark there, about 12.5 km from the northern peak, but withholds its exact position. Position: Wikidata Q21404287. The second location is the kingdom of Ararat (Urartu) of 2 Kings 19:37, Isaiah 37:38 and Jeremiah 51:27, with OpenBible.info's position and outline. OpenBible.info placed the record at the peak of Mount Ararat (Ağrı Dağı).",
-      "summary": "The mountains on which the ark rested (Genesis 8:4), and the kingdom of that land (2 Kings 19:37). Haqor places the resting place at Tirinkatar on Mount Aragats.",
+      "note": "The mountains of Ararat (Genesis 8:4) are the region, and the kingdom of that land of 2 Kings 19:37, Isaiah 37:38 and Jeremiah 51:27 (Urartu), with OpenBible.info's position and outline; the ark's resting place on Aragats, the highest of them, is its own record, Ark_Resting_Place@Gen.8.4. OpenBible.info placed the record at the peak of Mount Ararat (Ağrı Dağı).",
+      "summary": "The mountains on which the ark rested (Genesis 8:4), and the kingdom of that land (2 Kings 19:37). Haqor places the resting place on Mount Aragats, the highest of them.",
       "locations": [
-        {
-          "latitude": 40.41386,
-          "longitude": 44.15333,
-          "kind": "mountain",
-          "label": "Tirinkatar, on the south slope of Aragats (the ark's resting place)"
-        },
         {
           "latitude": 39.702761,
           "longitude": 44.300381,
           "kind": "region",
-          "label": "Urartu, the kingdom of Ararat",
+          "label": "the mountains of Ararat, the land of Urartu",
           "shape": "area:44.41834,41.16077;39.41057,40.16715;38.44206,38.2576;45.53745,37.04907;46.79503,39.66633;44.41834,41.16077"
+        }
+      ]
+    },
+    {
+      "key": "Ark_Resting_Place@Gen.8.4",
+      "name": "Resting place of the ark",
+      "note": "Where the ark rested (Genesis 8:4): the ark-shaped soil mark at Tirinkatar (Kizil Ziyaret, 'the place of pilgrimage'), a hill and meadow at about 2,850 m on the south slope of Aragats, after Kevin McFarland (intofarlands.com, 'Eden and the Ark', 2026), who withholds its position. Position: 40°24'52.45\"N 44°09'08.24\"E, as Haqor identifies the mark; the Terrain Tiles relief reads 2,851 m there.",
+      "locations": [
+        {
+          "latitude": 40.414569,
+          "longitude": 44.152289,
+          "kind": "hill",
+          "label": "Tirinkatar (Kizil Ziyaret), on the south slope of Aragats"
+        }
+      ]
+    },
+    {
+      "key": "Noah_Altar@Gen.8.20",
+      "name": "Noah's altar",
+      "note": "Where Noah built an altar on leaving the ark (Genesis 8:20). Not known; the hill of Kizil Ziyaret (Gora Kizyl-Ziarat on Soviet maps), 'the place of pilgrimage', beside the resting place, is taken as a reasonable candidate for its long tradition of worship. McFarland, too, would have Noah sacrifice where the ark rested. Position: the hill as Wikidata gives it (Tirinkatar, Q21404287).",
+      "locations": [
+        {
+          "latitude": 40.41386,
+          "longitude": 44.15333,
+          "kind": "hill",
+          "label": "Kizil Ziyaret, the place of pilgrimage (candidate)",
+          "estimated": true
+        }
+      ]
+    },
+    {
+      "key": "Noah_Vineyard@Gen.9.20",
+      "name": "Noah's vineyard",
+      "note": "Noah planted a vineyard (Genesis 9:20). McFarland proposes Agarak ('landed property'), 'the very first flat plateau you reach when descending from the place the ark came to rest', an ancient site from the early third millennium BC stretching from Agarak to Voskehat. Position: the Agarak archaeological site as the AUA's Armenia Hidden Gems gives it (its longitude misprinted 24.27787 for 44.27787).",
+      "locations": [
+        {
+          "latitude": 40.29568,
+          "longitude": 44.27787,
+          "kind": "settlement",
+          "label": "Agarak, the first plateau below the resting place (candidate)",
+          "estimated": true
+        }
+      ]
+    },
+    {
+      "key": "Noah_Tomb@Gen.9.29",
+      "name": "Noah's tomb",
+      "note": "Noah died (Genesis 9:29); the text gives no burial place. McFarland has not found the tomb, but names as a candidate the Nerkin and Verin Naver ('ships') burial mounds between Oshakan and Ashtarak. No gazetteer gives them; placed between the two, Verin Naver being about 5 km west of Ashtarak and Nerkin Naver just outside it (Armenia Discovery).",
+      "locations": [
+        {
+          "latitude": 40.282,
+          "longitude": 44.337,
+          "kind": "tomb",
+          "label": "the Naver mounds, between Oshakan and Ashtarak (candidate)",
+          "estimated": true
         }
       ]
     },
@@ -1155,7 +1204,114 @@
       "id": 11030,
       "key": "Garden_of_Eden@Gen.2.8",
       "name": "Garden of Eden",
-      "summary": "The garden God planted eastward in Eden (Genesis 2:8), which a river went out of Eden to water, and from there parted into four heads (2:10). Estimated in the caldera of Aragats, taken for Eden; the text gives no site within it."
+      "summary": "The garden God planted eastward in Eden (Genesis 2:8), which a river went out of Eden to water, and from there parted into four heads (2:10). Estimated in the caldera of Aragats, taken for Eden; the text gives no site within it.",
+      "words": [
+        {
+          "ref": "Gen.2.8",
+          "cons": "גנ"
+        },
+        {
+          "ref": "Gen.2.9",
+          "cons": "הגנ"
+        },
+        {
+          "ref": "Gen.2.10",
+          "cons": "הגנ"
+        },
+        {
+          "ref": "Gen.2.15",
+          "cons": "בגנ"
+        },
+        {
+          "ref": "Gen.2.16",
+          "cons": "הגנ"
+        },
+        {
+          "ref": "Gen.3.1",
+          "cons": "הגנ"
+        },
+        {
+          "ref": "Gen.3.2",
+          "cons": "הגנ"
+        },
+        {
+          "ref": "Gen.3.3",
+          "cons": "הגנ"
+        },
+        {
+          "ref": "Gen.3.8",
+          "cons": "בגנ"
+        },
+        {
+          "ref": "Gen.3.8",
+          "cons": "הגנ"
+        },
+        {
+          "ref": "Gen.3.10",
+          "cons": "בגנ"
+        },
+        {
+          "ref": "Gen.3.23",
+          "cons": "מגנ"
+        },
+        {
+          "ref": "Gen.3.24",
+          "cons": "לגנ"
+        }
+      ]
+    },
+    {
+      "id": 11031,
+      "key": "Ark_Resting_Place@Gen.8.4",
+      "name": "Resting place of the ark",
+      "identified": true,
+      "summary": "Where the ark rested in the seventh month, upon the mountains of Ararat (Genesis 8:4). Haqor places it at Tirinkatar on Mount Aragats, the highest of them.",
+      "words": [
+        {
+          "ref": "Gen.8.4",
+          "cons": "ותנח"
+        }
+      ]
+    },
+    {
+      "id": 11032,
+      "key": "Noah_Altar@Gen.8.20",
+      "name": "Noah's altar",
+      "summary": "The altar Noah built to Yahweh on leaving the ark, offering burnt offerings of every clean beast and fowl (Genesis 8:20). Estimated at the hill of Kizil Ziyaret, the place of pilgrimage, beside the ark's resting place.",
+      "words": [
+        {
+          "ref": "Gen.8.20",
+          "cons": "מזבח"
+        },
+        {
+          "ref": "Gen.8.20",
+          "cons": "במזבח"
+        }
+      ]
+    },
+    {
+      "id": 11033,
+      "key": "Noah_Vineyard@Gen.9.20",
+      "name": "Noah's vineyard",
+      "summary": "The vineyard Noah planted, a husbandman, whose wine he drank (Genesis 9:20-21). Estimated at Agarak, the first plateau below the ark's resting place.",
+      "words": [
+        {
+          "ref": "Gen.9.20",
+          "cons": "כרמ"
+        }
+      ]
+    },
+    {
+      "id": 11034,
+      "key": "Noah_Tomb@Gen.9.29",
+      "name": "Noah's tomb",
+      "summary": "Where Noah, who died at nine hundred and fifty years (Genesis 9:29), was buried; the text gives no place. Estimated at the Naver burial mounds between Oshakan and Ashtarak, a candidate.",
+      "words": [
+        {
+          "ref": "Gen.9.29",
+          "cons": "וימת"
+        }
+      ]
     }
   ]
 }

@@ -95,8 +95,15 @@ second location labelled as the cave.
 splitting or assigning a word tag in TIPNR. Each has a unique `id` from 10001,
 a unique reference-shaped `key`, a nonempty `name` and `summary`. A matching
 entry in `places` must give valid coordinates and mark **every** location
-`estimated: true`. The generator rejects collisions and unmarked estimates.
-These records have origin `Haqor estimate`, no forms and no invented occurrences.
+`estimated: true`, unless the entry is `identified: true`: a site Haqor
+identifies at a known point, drawn as surely as its other identifications. The
+generator rejects collisions and unmarked estimates. These records have origin
+`Haqor estimate` (or `Haqor identification`) and no forms. They name no words
+but those an entry's `words` give: each a verse `ref` (`Gen.2.8`) and the
+consonants `cons` of a word in it as the database keeps them, final letters
+written plain (`גנ` for גַּן), every word of which in the verse names the
+place, so that the verse shows it. A build fails if a verse has no such word,
+or the word already names another; the review of TIPNR's names leaves them be.
 The Gospel settings and the reasoning for their points are documented in
 `GOSPEL_JOURNEYS.md` and each record's summary.
 
@@ -124,9 +131,21 @@ of four peaks about a collapsed caldera, he takes to have stood higher than
 Ararat, a younger volcano. The resting place is Tirinkatar (Kizil Ziyaret, "the
 place of pilgrimage"), a hill and meadow at about 2,850 m on the south slope
 by the sources of the Amberd, where he reports a soil mark the shape of an
-ark, about 155 m long. He withholds its exact position, so the record is
-placed at Tirinkatar's (Wikidata). The kingdom of Ararat of the later books is
-kept as a second location, with OpenBible.info's outline of Urartu.
+ark, about 155 m long. He withholds its exact position; the resting place is
+added as a record of its own, identified at the mark as Haqor places it
+(40°24'52.45"N 44°09'08.24"E), and names the ark's resting (וַתָּנַח) in
+Genesis 8:4. Ararat itself is the region alone, the mountains and the land of
+Urartu of the later books, with OpenBible.info's outline.
+
+Of what followed, the text places nothing, and the three are added as
+estimates, each naming its word. Noah's altar (8:20) is the hill of Kizil
+Ziyaret (Gora Kizyl-Ziarat on Soviet maps) beside the resting place: not
+known to be the place, but, for its long tradition of worship, a reasonable
+candidate. His vineyard (9:20) is Agarak, which McFarland takes for the first
+plateau below the resting place, an ancient site of the third millennium BC.
+His tomb (9:29, where he died) is McFarland's candidate, the Nerkin and Verin
+Naver ("ships") burial mounds between Oshakan and Ashtarak, placed between the
+two. The garden names its word (גַּן) in each of its verses of Genesis 2 and 3.
 
 Eden is placed at the highest peak of Aragats. The garden, "eastward in Eden"
 (Genesis 2:8), McFarland puts "towards the top of the mountain", on ground
@@ -175,5 +194,6 @@ the later books. The Euphrates, met at its head, is drawn whole. The Euphrates a
 OpenBible.info's pins and courses below the junction, and the Tigris its
 photograph, so they keep their places in the later books.
 
-The places page's "Before the flood" chip shows these places alone: Eden, the
-garden, the four rivers and Ararat, on the Armenian highlands.
+The places page's "Eden and the ark" chip shows these places alone: Eden, the
+garden, the four rivers, Ararat, the resting place of the ark, and Noah's
+altar, vineyard and tomb, on the Armenian highlands.
