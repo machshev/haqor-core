@@ -1,6 +1,79 @@
 {
   "book": 6,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I gave",
+        "position": 0
+      },
+      {
+        "gloss": "to Isaac",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "Jacob",
+        "position": 3
+      },
+      {
+        "gloss": "and",
+        "position": 4
+      },
+      {
+        "gloss": "Esau",
+        "position": 5
+      },
+      {
+        "gloss": "and I gave",
+        "position": 6
+      },
+      {
+        "gloss": "to Esau",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "the hill country of",
+        "position": 9
+      },
+      {
+        "gloss": "Seir",
+        "position": 10
+      },
+      {
+        "gloss": "to possess",
+        "position": 11
+      },
+      {
+        "gloss": "it",
+        "position": 12
+      },
+      {
+        "gloss": "but Jacob",
+        "position": 13
+      },
+      {
+        "gloss": "and his sons",
+        "position": 14
+      },
+      {
+        "gloss": "went down",
+        "position": 15
+      },
+      {
+        "gloss": "to Egypt",
+        "position": 16
+      }
+    ],
+    "translation": "[And I gave|0] {([object|2])} [Jacob|3] [and|4] [Esau|5] [to Isaac|1], [and I gave|6] [to Esau|7] {([object|8])} [the hill country of|9] [Seir|10] [to possess|11] [it|12], [but Jacob|13] [and his sons|14] [went down|15] [to Egypt|16]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and I gave",
+        "gloss": "And I gave",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqw1cs",
@@ -42,7 +115,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +147,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -140,7 +213,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -156,7 +229,7 @@
           "existing": "hrr",
           "word": 0
         },
-        "gloss": "the mountain of",
+        "gloss": "the hill country of",
         "language": "he",
         "lemma": "הַר",
         "morph": "HNcmsc",
@@ -189,7 +262,7 @@
           "existing": "yrx",
           "word": 0
         },
-        "gloss": "to take possession of",
+        "gloss": "to possess",
         "language": "he",
         "lemma": "יָרַשׁ",
         "morph": "HR/Vqc",
@@ -205,7 +278,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← it",
+        "gloss": "it",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3ms",
@@ -221,7 +294,7 @@
           "existing": "ya3eaqob",
           "word": 0
         },
-        "gloss": "and Jacob",
+        "gloss": "but Jacob",
         "language": "he",
         "lemma": "יַעֲקֹב",
         "morph": "HC/Np",
@@ -237,7 +310,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "and sons his",
+        "gloss": "and his sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HC/Ncmpc/Sp3ms",
@@ -253,7 +326,7 @@
           "existing": "yrd",
           "word": 0
         },
-        "gloss": "they went down",
+        "gloss": "went down",
         "language": "he",
         "lemma": "יָרַד",
         "morph": "HVqp3cp",
@@ -269,7 +342,7 @@
           "existing": "m9r",
           "word": 0
         },
-        "gloss": "Egypt",
+        "gloss": "to Egypt",
         "language": "he",
         "lemma": "מִצְרַיִם",
         "morph": "HNp",

@@ -1,6 +1,51 @@
 {
   "book": 6,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And said",
+        "position": 0
+      },
+      {
+        "gloss": "the people",
+        "position": 1
+      },
+      {
+        "gloss": "to",
+        "position": 2
+      },
+      {
+        "gloss": "Joshua",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 5
+      },
+      {
+        "gloss": "our God",
+        "position": 6
+      },
+      {
+        "gloss": "We will serve",
+        "position": 7
+      },
+      {
+        "gloss": "and to his voice",
+        "position": 8
+      },
+      {
+        "gloss": "we will listen",
+        "position": 9
+      }
+    ],
+    "translation": "[And|0] [the people|1] [said|0] [to|2] [Joshua|3], “[We will serve|7] {([object|4])} [Yahweh|5] [our God|6], [and|8] [we will listen|9] [to his voice|8].”"
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and they said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3mp",
@@ -74,7 +119,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +151,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God our",
+        "gloss": "our God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp1cp",
@@ -122,7 +167,7 @@
           "existing": "3bd",
           "word": 1
         },
-        "gloss": "we will serve",
+        "gloss": "We will serve",
         "language": "he",
         "lemma": "עָבַד",
         "morph": "HVqi1cp",
@@ -138,7 +183,7 @@
           "existing": "qwl",
           "word": 0
         },
-        "gloss": "and to voice his",
+        "gloss": "and to his voice",
         "language": "he",
         "lemma": "קוֹל",
         "morph": "HC/R/Ncmsc/Sp3ms",

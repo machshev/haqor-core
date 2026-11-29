@@ -1,6 +1,63 @@
 {
   "book": 6,
   "chapter": 19,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And was",
+        "position": 0
+      },
+      {
+        "gloss": "their border",
+        "position": 1
+      },
+      {
+        "gloss": "from Heleph",
+        "position": 2
+      },
+      {
+        "gloss": "from the oak",
+        "position": 3
+      },
+      {
+        "gloss": "in Zaanannim",
+        "position": 4
+      },
+      {
+        "gloss": "and Adami",
+        "position": 5
+      },
+      {
+        "gloss": "Nekeb",
+        "position": 6
+      },
+      {
+        "gloss": "and Jabneel",
+        "position": 7
+      },
+      {
+        "gloss": "unto",
+        "position": 8
+      },
+      {
+        "gloss": "Lakkum",
+        "position": 9
+      },
+      {
+        "gloss": "And was",
+        "position": 10
+      },
+      {
+        "gloss": "its endpoint",
+        "position": 11
+      },
+      {
+        "gloss": "at the Jordan",
+        "position": 12
+      }
+    ],
+    "translation": "[And|0] [their border|1] [was|0] [from Heleph|2], [from the oak|3] [in Zaanannim|4], [and Adami|5]-[Nekeb|6] [and Jabneel|7], [unto|8] [Lakkum|9]. [And|10] [its endpoint|11] [was|10] {[at|12]} [the Jordan|12]."
+  },
   "source": "ot",
   "verse": 33,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it was",
+        "gloss": "And was",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -26,7 +83,7 @@
           "existing": "gbl",
           "word": 0
         },
-        "gloss": "border their",
+        "gloss": "their border",
         "language": "he",
         "lemma": "גְּבוּל",
         "morph": "HNcmsc/Sp3mp",
@@ -61,7 +118,7 @@
           "existing": "2wl",
           "word": 9
         },
-        "gloss": "from the great tree",
+        "gloss": "from the oak",
         "language": "he",
         "lemma": "אַלּוֹן",
         "morph": "HR/Ncmsa",
@@ -113,15 +170,15 @@
       "analysis": {
         "entry": {
           "draft": {
-            "article_id": "naeqaeb"
+            "article_id": "2eadaamiy-hannaeqaeb"
           },
           "word": 0
         },
         "gloss": "Nekeb",
         "language": "he",
-        "lemma": "נֶקֶב",
+        "lemma": "אֲדָמִי הַנֶּקֶב",
         "morph": "HNp",
-        "root": "נקב",
+        "root": "אדמיהנקב",
         "root_status": "filing key; derivation unestablished",
         "segments": "הַנֶּקֶב"
       },
@@ -153,7 +210,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "unto",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -188,7 +245,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it was",
+        "gloss": "And was",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -204,7 +261,7 @@
           "existing": "y92",
           "word": 2
         },
-        "gloss": "extremities its",
+        "gloss": "its endpoint",
         "language": "he",
         "lemma": "תּוֹצָאָה",
         "morph": "HNcfpc/Sp3ms",
@@ -220,7 +277,7 @@
           "existing": "yrd",
           "word": 2
         },
-        "gloss": "the Jordan",
+        "gloss": "at the Jordan",
         "language": "he",
         "lemma": "יַרְדֵּן",
         "morph": "HTd/Np",

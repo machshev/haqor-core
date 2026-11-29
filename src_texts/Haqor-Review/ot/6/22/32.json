@@ -1,6 +1,103 @@
 {
   "book": 6,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And returned",
+        "position": 0
+      },
+      {
+        "gloss": "Phinehas",
+        "position": 1
+      },
+      {
+        "gloss": "the son of",
+        "position": 2
+      },
+      {
+        "gloss": "Eleazar",
+        "position": 3
+      },
+      {
+        "gloss": "the priest",
+        "position": 4
+      },
+      {
+        "gloss": "and the leaders",
+        "position": 5
+      },
+      {
+        "gloss": "from",
+        "position": 6
+      },
+      {
+        "gloss": "the sons of",
+        "position": 7
+      },
+      {
+        "gloss": "Reuben",
+        "position": 8
+      },
+      {
+        "gloss": "and from",
+        "position": 9
+      },
+      {
+        "gloss": "the sons of",
+        "position": 10
+      },
+      {
+        "gloss": "Gad",
+        "position": 11
+      },
+      {
+        "gloss": "from the land of",
+        "position": 12
+      },
+      {
+        "gloss": "Gilead",
+        "position": 13
+      },
+      {
+        "gloss": "to",
+        "position": 14
+      },
+      {
+        "gloss": "the land of",
+        "position": 15
+      },
+      {
+        "gloss": "Canaan",
+        "position": 16
+      },
+      {
+        "gloss": "to",
+        "position": 17
+      },
+      {
+        "gloss": "the sons of",
+        "position": 18
+      },
+      {
+        "gloss": "Israel",
+        "position": 19
+      },
+      {
+        "gloss": "And they brought",
+        "position": 20
+      },
+      {
+        "gloss": "them",
+        "position": 21
+      },
+      {
+        "gloss": "a report",
+        "position": 22
+      }
+    ],
+    "translation": "[And|0] [Phinehas|1], [the son of|2] [Eleazar|3] [the priest|4], [and the leaders|5] [returned|0] [from|6] [the sons of|7] [Reuben|8] [and from|9] [the sons of|10] [Gad|11], [from the land of|12] [Gilead|13] [to|14] [the land of|15] [Canaan|16], [to|17] [the sons of|18] [Israel|19]. [And they brought|20] [them|21] [a report|22]."
+  },
   "source": "ot",
   "verse": 32,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "and he returned",
+        "gloss": "And returned",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HC/Vqw3ms",
@@ -107,7 +204,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "from with",
+        "gloss": "from",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR/R",
@@ -123,7 +220,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the descendants of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -153,12 +250,12 @@
       "analysis": {
         "entry": {
           "existing": "2t",
-          "word": 0
+          "word": 1
         },
-        "gloss": "and from with",
+        "gloss": "and from",
         "language": "he",
         "lemma": "אֵת",
-        "morph": "HC/R/To",
+        "morph": "HC/R/R",
         "root": "את",
         "segments": "וּ/מֵ/אֵת"
       },
@@ -171,7 +268,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the descendants of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -299,7 +396,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -331,7 +428,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "and they brought back",
+        "gloss": "And they brought",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HC/Vhw3mp",
@@ -347,7 +444,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "with them",
+        "gloss": "them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",
@@ -363,7 +460,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "word",
+        "gloss": "a report",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmsa",

@@ -1,6 +1,79 @@
 {
   "book": 6,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And they set apart",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "Kedesh",
+        "position": 2
+      },
+      {
+        "gloss": "in Galilee",
+        "position": 3
+      },
+      {
+        "gloss": "in the hill country of",
+        "position": 4
+      },
+      {
+        "gloss": "Naphtali",
+        "position": 5
+      },
+      {
+        "gloss": "and",
+        "position": 6
+      },
+      {
+        "gloss": "Shechem",
+        "position": 7
+      },
+      {
+        "gloss": "in the hill country of",
+        "position": 8
+      },
+      {
+        "gloss": "Ephraim",
+        "position": 9
+      },
+      {
+        "gloss": "and",
+        "position": 10
+      },
+      {
+        "gloss": "Kiriath",
+        "position": 11
+      },
+      {
+        "gloss": "Arba",
+        "position": 12
+      },
+      {
+        "gloss": "it is",
+        "position": 13
+      },
+      {
+        "gloss": "Hebron",
+        "position": 14
+      },
+      {
+        "gloss": "in the hill country of",
+        "position": 15
+      },
+      {
+        "gloss": "Judah",
+        "position": 16
+      }
+    ],
+    "translation": "[And they set apart|0] {([object|1])} [Kedesh|2] [in Galilee|3] [in the hill country of|4] [Naphtali|5], [and|6] [Shechem|7] [in the hill country of|8] [Ephraim|9], [and|10] [Kiriath|11]-[Arba|12] ([it is|13] [Hebron|14]) [in the hill country of|15] [Judah|16]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "qdx",
           "word": 1
         },
-        "gloss": "and they set apart",
+        "gloss": "And they set apart",
         "language": "he",
         "lemma": "קָדַשׁ",
         "morph": "HC/Vhw3mp",
@@ -26,7 +99,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +179,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -170,7 +243,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -218,7 +291,7 @@
           "existing": "hw2",
           "word": 1
         },
-        "gloss": "that",
+        "gloss": "it is",
         "language": "he",
         "lemma": "הִיא",
         "morph": "HPp3fs",
@@ -234,7 +307,7 @@
           "existing": "7br",
           "word": 16
         },
-        "gloss": "is Hebron",
+        "gloss": "Hebron",
         "language": "he",
         "lemma": "חֶבְרוֹן",
         "morph": "HNp",

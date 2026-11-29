@@ -1,6 +1,75 @@
 {
   "book": 6,
   "chapter": 18,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and Zelah",
+        "position": 0
+      },
+      {
+        "gloss": "Haeleph",
+        "position": 1
+      },
+      {
+        "gloss": "and the Jebusite",
+        "position": 2
+      },
+      {
+        "gloss": "it",
+        "position": 3
+      },
+      {
+        "gloss": "is Jerusalem",
+        "position": 4
+      },
+      {
+        "gloss": "Gibeah",
+        "position": 5
+      },
+      {
+        "gloss": "Kiriath",
+        "position": 6
+      },
+      {
+        "gloss": "cities",
+        "position": 7
+      },
+      {
+        "gloss": "plus four",
+        "position": 8
+      },
+      {
+        "gloss": "ten",
+        "position": 9
+      },
+      {
+        "gloss": "and their villages",
+        "position": 10
+      },
+      {
+        "gloss": "This was",
+        "position": 11
+      },
+      {
+        "gloss": "the inheritance of",
+        "position": 12
+      },
+      {
+        "gloss": "the sons of",
+        "position": 13
+      },
+      {
+        "gloss": "Benjamin",
+        "position": 14
+      },
+      {
+        "gloss": "according to their clans",
+        "position": 15
+      }
+    ],
+    "translation": "[and Zelah|0], [Haeleph|1], [and the Jebusite|2] ([it|3] {[is|4]} [Jerusalem|4]), [Gibeah|5], [Kiriath|6]: [ten|9] [plus four|8] [cities|7] [and their villages|10]. [This|11] {[was|11]} [the inheritance of|12] [the sons of|13] [Benjamin|14] [according to their clans|15]."
+  },
   "source": "ot",
   "verse": 28,
   "words": [
@@ -62,7 +131,7 @@
           "existing": "hw2",
           "word": 1
         },
-        "gloss": "that",
+        "gloss": "it",
         "language": "he",
         "lemma": "הִיא",
         "morph": "HPp3fs",
@@ -92,16 +161,15 @@
       "analysis": {
         "entry": {
           "draft": {
-            "article_id": "ggibe3at"
+            "article_id": "ggibe3aah"
           },
           "word": 0
         },
         "gloss": "Gibeah",
         "language": "he",
-        "lemma": "גִּבְעַת",
+        "lemma": "גִּבְעָה",
         "morph": "HNp",
-        "root": "גבעת",
-        "root_status": "filing key; derivation unestablished",
+        "root": "גבע",
         "segments": "גִּבְעַת"
       },
       "position": 5,
@@ -148,7 +216,7 @@
           "existing": "rb3",
           "word": 0
         },
-        "gloss": "four-",
+        "gloss": "plus four",
         "language": "he",
         "lemma": "אַרְבַּע",
         "morph": "HAcfsa",
@@ -164,7 +232,7 @@
           "existing": "3cr",
           "word": 0
         },
-        "gloss": "teen",
+        "gloss": "ten",
         "language": "he",
         "lemma": "עָשָׂר",
         "morph": "HAcfsa",
@@ -180,7 +248,7 @@
           "existing": "79r",
           "word": 0
         },
-        "gloss": "and villages their",
+        "gloss": "and their villages",
         "language": "he",
         "lemma": "חָצֵר",
         "morph": "HC/Ncbpc/Sp3fp",
@@ -196,7 +264,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "This was",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HPdxfs",
@@ -212,7 +280,7 @@
           "existing": "n7l",
           "word": 0
         },
-        "gloss": "was the inheritance of",
+        "gloss": "the inheritance of",
         "language": "he",
         "lemma": "נַחֲלָה",
         "morph": "HNcfsc",
@@ -228,7 +296,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the descendants of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -260,7 +328,7 @@
           "existing": "xp7",
           "word": 0
         },
-        "gloss": "to clans their",
+        "gloss": "according to their clans",
         "language": "he",
         "lemma": "מִשְׁפָּחָה",
         "morph": "HR/Ncfpc/Sp3mp",

@@ -1,23 +1,53 @@
 {
   "book": 6,
   "chapter": 19,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and Beth",
+        "position": 0
+      },
+      {
+        "gloss": "Lebaoth",
+        "position": 1
+      },
+      {
+        "gloss": "and Sharuhen",
+        "position": 2
+      },
+      {
+        "gloss": "cities",
+        "position": 3
+      },
+      {
+        "gloss": "plus three",
+        "position": 4
+      },
+      {
+        "gloss": "ten",
+        "position": 5
+      },
+      {
+        "gloss": "and their villages",
+        "position": 6
+      }
+    ],
+    "translation": "[and Beth|0]-[Lebaoth|1] [and Sharuhen|2]: [ten|5] [plus three|4] [cities|3] [and their villages|6];"
+  },
   "source": "ot",
   "verse": 6,
   "words": [
     {
       "analysis": {
         "entry": {
-          "draft": {
-            "article_id": "bbeeyt-lebaa2wot"
-          },
-          "word": 0
+          "existing": "lb2",
+          "word": 3
         },
         "gloss": "and Beth",
         "language": "he",
-        "lemma": "בֵּית לְבָאוֹת",
+        "lemma": "לְבָאוֹת",
         "morph": "HC/Np",
-        "root": "ביתלבאות",
-        "root_status": "filing key; derivation unestablished",
+        "root": "לבא",
         "segments": "וּ/בֵית"
       },
       "position": 0,
@@ -26,17 +56,14 @@
     {
       "analysis": {
         "entry": {
-          "draft": {
-            "article_id": "bbeeyt-lebaa2wot"
-          },
-          "word": 0
+          "existing": "lb2",
+          "word": 3
         },
         "gloss": "Lebaoth",
         "language": "he",
-        "lemma": "בֵּית לְבָאוֹת",
+        "lemma": "לְבָאוֹת",
         "morph": "HNp",
-        "root": "ביתלבאות",
-        "root_status": "filing key; derivation unestablished",
+        "root": "לבא",
         "segments": "לְבָאוֹת"
       },
       "position": 1,
@@ -83,7 +110,7 @@
           "existing": "xlx",
           "word": 0
         },
-        "gloss": "thir-",
+        "gloss": "plus three",
         "language": "he",
         "lemma": "שָׁלֹשׁ",
         "morph": "HAcfsa",
@@ -99,7 +126,7 @@
           "existing": "3cr",
           "word": 0
         },
-        "gloss": "teen",
+        "gloss": "ten",
         "language": "he",
         "lemma": "עָשָׂר",
         "morph": "HAcfsa",
@@ -115,7 +142,7 @@
           "existing": "79r",
           "word": 0
         },
-        "gloss": "and villages their",
+        "gloss": "and their villages",
         "language": "he",
         "lemma": "חָצֵר",
         "morph": "HC/Ncbpc/Sp3fp",

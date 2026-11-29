@@ -1,6 +1,67 @@
 {
   "book": 6,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I sent",
+        "position": 0
+      },
+      {
+        "gloss": "ahead of you",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the hornet",
+        "position": 3
+      },
+      {
+        "gloss": "and it drove out",
+        "position": 4
+      },
+      {
+        "gloss": "them",
+        "position": 5
+      },
+      {
+        "gloss": "before you",
+        "position": 6
+      },
+      {
+        "gloss": "two",
+        "position": 7
+      },
+      {
+        "gloss": "the kings of",
+        "position": 8
+      },
+      {
+        "gloss": "the Amorite",
+        "position": 9
+      },
+      {
+        "gloss": "not",
+        "position": 10
+      },
+      {
+        "gloss": "by your sword",
+        "position": 11
+      },
+      {
+        "gloss": "and not",
+        "position": 12
+      },
+      {
+        "gloss": "by your bow",
+        "position": 13
+      }
+    ],
+    "translation": "[And I sent|0] {([object|2])} [the hornet|3] [ahead of you|1], [and it drove|4] [them|5] [out|4] [before you|6], [the|8] [two|7] [kings of|8] [the Amorite|9], [not|10] [by your sword|11] [and not|12] [by your bow|13]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "and I sent",
+        "gloss": "And I sent",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HC/Vqw1cs",
@@ -26,7 +87,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "before you",
+        "gloss": "ahead of you",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc/Sp2mp",
@@ -42,7 +103,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +151,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← them",
+        "gloss": "them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",
@@ -106,7 +167,7 @@
           "existing": "pnh",
           "word": 2
         },
-        "gloss": "from before you",
+        "gloss": "before you",
         "language": "he",
         "lemma": "מִפְּנֵי",
         "morph": "HR/Ncbpc/Sp2mp",
@@ -122,7 +183,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "the two",
+        "gloss": "two",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HAcmdc",
@@ -154,7 +215,7 @@
           "existing": "2eaemoriy",
           "word": 0
         },
-        "gloss": "the Amorites",
+        "gloss": "the Amorite",
         "language": "he",
         "lemma": "אֱמֹרִי",
         "morph": "HTd/Ngmsa",
@@ -187,7 +248,7 @@
           "existing": "7rb",
           "word": 0
         },
-        "gloss": "by sword your",
+        "gloss": "by your sword",
         "language": "he",
         "lemma": "חֶרֶב",
         "morph": "HR/Ncfsc/Sp2ms",
@@ -219,7 +280,7 @@
           "existing": "qxt",
           "word": 0
         },
-        "gloss": "by bow your",
+        "gloss": "by your bow",
         "language": "he",
         "lemma": "קֶשֶׁת",
         "morph": "HR/Ncfsc/Sp2ms",

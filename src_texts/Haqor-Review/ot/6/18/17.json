@@ -1,6 +1,79 @@
 {
   "book": 6,
   "chapter": 18,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then it turned",
+        "position": 0
+      },
+      {
+        "gloss": "northward",
+        "position": 1
+      },
+      {
+        "gloss": "and went out",
+        "position": 2
+      },
+      {
+        "gloss": "to En",
+        "position": 3
+      },
+      {
+        "gloss": "Shemesh",
+        "position": 4
+      },
+      {
+        "gloss": "Then it went out",
+        "position": 5
+      },
+      {
+        "gloss": "to",
+        "position": 6
+      },
+      {
+        "gloss": "Geliloth",
+        "position": 7
+      },
+      {
+        "gloss": "which",
+        "position": 8
+      },
+      {
+        "gloss": "is opposite",
+        "position": 9
+      },
+      {
+        "gloss": "the ascent of",
+        "position": 10
+      },
+      {
+        "gloss": "Adummim",
+        "position": 11
+      },
+      {
+        "gloss": "Then it went down",
+        "position": 12
+      },
+      {
+        "gloss": "to the stone of",
+        "position": 13
+      },
+      {
+        "gloss": "Bohan",
+        "position": 14
+      },
+      {
+        "gloss": "the son of",
+        "position": 15
+      },
+      {
+        "gloss": "Reuben",
+        "position": 16
+      }
+    ],
+    "translation": "[Then it turned|0] [northward|1] [and went out|2] {[to|3]} [En|3]-[Shemesh|4]. [Then it went out|5] [to|6] [Geliloth|7], [which|8] {[is|9]} [opposite|9] [the ascent of|10] [Adummim|11]. [Then it went down|12] [to the stone of|13] [Bohan|14], [the son of|15] [Reuben|16]."
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -12,7 +85,7 @@
           },
           "word": 1
         },
-        "gloss": "and it turns",
+        "gloss": "Then it turned",
         "language": "he",
         "lemma": "תָּאַר",
         "morph": "HC/Vqq3ms",
@@ -28,7 +101,7 @@
           "existing": "9pn",
           "word": 0
         },
-        "gloss": "from the north",
+        "gloss": "northward",
         "language": "he",
         "lemma": "צָפוֹן",
         "morph": "HR/Ncfsa",
@@ -44,7 +117,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "and it goes out",
+        "gloss": "and went out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HC/Vqq3ms",
@@ -62,7 +135,7 @@
           },
           "word": 0
         },
-        "gloss": "En",
+        "gloss": "to En",
         "language": "he",
         "lemma": "עֵין שֶׁמֶשׁ",
         "morph": "HNp",
@@ -98,7 +171,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "and it goes out",
+        "gloss": "Then it went out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HC/Vqq3ms",
@@ -127,14 +200,12 @@
     {
       "analysis": {
         "entry": {
-          "draft": {
-            "article_id": "ggeliylwot"
-          },
-          "word": 0
+          "existing": "gll",
+          "word": 10
         },
         "gloss": "Geliloth",
         "language": "he",
-        "lemma": "גְּלִילוֹת",
+        "lemma": "גְּלִילָה",
         "morph": "HNp",
         "root": "גלל",
         "segments": "גְּלִילוֹת"
@@ -215,7 +286,7 @@
           "existing": "yrd",
           "word": 0
         },
-        "gloss": "and it goes down",
+        "gloss": "Then it went down",
         "language": "he",
         "lemma": "יָרַד",
         "morph": "HC/Vqq3ms",
@@ -231,7 +302,7 @@
           "existing": "2bn",
           "word": 0
         },
-        "gloss": "the stone of",
+        "gloss": "to the stone of",
         "language": "he",
         "lemma": "אֶבֶן",
         "morph": "HNcfsc",

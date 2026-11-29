@@ -1,6 +1,87 @@
 {
   "book": 6,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "See",
+        "position": 0
+      },
+      {
+        "gloss": "I have allotted",
+        "position": 1
+      },
+      {
+        "gloss": "for you",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "nations",
+        "position": 4
+      },
+      {
+        "gloss": "remaining",
+        "position": 5
+      },
+      {
+        "gloss": "these",
+        "position": 6
+      },
+      {
+        "gloss": "as an inheritance",
+        "position": 7
+      },
+      {
+        "gloss": "for your tribes",
+        "position": 8
+      },
+      {
+        "gloss": "from",
+        "position": 9
+      },
+      {
+        "gloss": "the Jordan",
+        "position": 10
+      },
+      {
+        "gloss": "and all of",
+        "position": 11
+      },
+      {
+        "gloss": "the nations",
+        "position": 12
+      },
+      {
+        "gloss": "that",
+        "position": 13
+      },
+      {
+        "gloss": "I cut off",
+        "position": 14
+      },
+      {
+        "gloss": "and the Sea",
+        "position": 15
+      },
+      {
+        "gloss": "Great",
+        "position": 16
+      },
+      {
+        "gloss": "where sets",
+        "position": 17
+      },
+      {
+        "gloss": "the sun",
+        "position": 18
+      }
+    ],
+    "translation": "[See|0], [I have allotted|1] [for you|2] [these|6] [remaining|5] {([object|3])} [nations|4] [as an inheritance|7] [for your tribes|8], [from|9] [the Jordan|10], [and all of|11] [the nations|12] [that|13] [I cut off|14], [and the|15] [Great|16] [Sea|15] [where|17] [the sun|18] [sets|17]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "see",
+        "gloss": "See",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HVqv2mp",
@@ -26,7 +107,7 @@
           "existing": "npl",
           "word": 0
         },
-        "gloss": "I have made fall",
+        "gloss": "I have allotted",
         "language": "he",
         "lemma": "נָפַל",
         "morph": "HVhp1cs",
@@ -42,7 +123,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to you",
+        "gloss": "for you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2mp",
@@ -58,7 +139,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +155,7 @@
           "existing": "gwh",
           "word": 0
         },
-        "gloss": "the nations",
+        "gloss": "nations",
         "language": "he",
         "lemma": "גּוֹי",
         "morph": "HTd/Ncmpa",
@@ -90,7 +171,7 @@
           "existing": "x2r",
           "word": 0
         },
-        "gloss": "which remain",
+        "gloss": "remaining",
         "language": "he",
         "lemma": "שָׁאַר",
         "morph": "HTd/VNrmpa",
@@ -122,7 +203,7 @@
           "existing": "n7l",
           "word": 0
         },
-        "gloss": "an inheritance",
+        "gloss": "as an inheritance",
         "language": "he",
         "lemma": "נַחֲלָה",
         "morph": "HR/Ncfsa",
@@ -138,7 +219,7 @@
           "existing": "xb6",
           "word": 0
         },
-        "gloss": "for tribes your",
+        "gloss": "for your tribes",
         "language": "he",
         "lemma": "שֵׁבֶט",
         "morph": "HR/Ncmpc/Sp2mp",
@@ -186,7 +267,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "and all",
+        "gloss": "and all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/Ncmsc",
@@ -218,7 +299,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -234,7 +315,7 @@
           "existing": "krt",
           "word": 0
         },
-        "gloss": "I have cut off",
+        "gloss": "I cut off",
         "language": "he",
         "lemma": "כָּרַת",
         "morph": "HVhp1cs",
@@ -250,7 +331,7 @@
           "existing": "ymm",
           "word": 0
         },
-        "gloss": "and the sea",
+        "gloss": "and the Sea",
         "language": "he",
         "lemma": "יָם",
         "morph": "HC/Td/Ncmsa",
@@ -266,7 +347,7 @@
           "existing": "gdl",
           "word": 0
         },
-        "gloss": "great",
+        "gloss": "Great",
         "language": "he",
         "lemma": "גָּדוֹל",
         "morph": "HTd/Aamsa",
@@ -282,7 +363,7 @@
           "existing": "bw2",
           "word": 2
         },
-        "gloss": "the setting of",
+        "gloss": "where sets",
         "language": "he",
         "lemma": "מָבוֹא",
         "morph": "HNcmsc",

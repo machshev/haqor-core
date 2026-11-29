@@ -1,6 +1,43 @@
 {
   "book": 6,
   "chapter": 21,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "All of",
+        "position": 0
+      },
+      {
+        "gloss": "the cities of",
+        "position": 1
+      },
+      {
+        "gloss": "the Gershonite",
+        "position": 2
+      },
+      {
+        "gloss": "according to their clans",
+        "position": 3
+      },
+      {
+        "gloss": "were plus three",
+        "position": 4
+      },
+      {
+        "gloss": "ten",
+        "position": 5
+      },
+      {
+        "gloss": "cities",
+        "position": 6
+      },
+      {
+        "gloss": "and their pasturelands",
+        "position": 7
+      }
+    ],
+    "translation": "[All of|0] [the cities of|1] [the Gershonite|2] [according to their clans|3] {[were|4]} [ten|5] [plus three|4] [cities|6] [and their pasturelands|7]."
+  },
   "source": "ot",
   "verse": 33,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "All of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -44,7 +81,7 @@
           },
           "word": 5
         },
-        "gloss": "the Gershonites",
+        "gloss": "the Gershonite",
         "language": "he",
         "lemma": "גֵּרְשֻׁנִּי",
         "morph": "HTd/Ngmsa",
@@ -60,7 +97,7 @@
           "existing": "xp7",
           "word": 0
         },
-        "gloss": "to clans their",
+        "gloss": "according to their clans",
         "language": "he",
         "lemma": "מִשְׁפָּחָה",
         "morph": "HR/Ncfpc/Sp3mp",
@@ -76,7 +113,7 @@
           "existing": "xlx",
           "word": 0
         },
-        "gloss": "were thir-",
+        "gloss": "were plus three",
         "language": "he",
         "lemma": "שָׁלֹשׁ",
         "morph": "HAcfsa",
@@ -92,7 +129,7 @@
           "existing": "3cr",
           "word": 0
         },
-        "gloss": "teen",
+        "gloss": "ten",
         "language": "he",
         "lemma": "עָשָׂר",
         "morph": "HAcfsa",
@@ -124,7 +161,7 @@
           "existing": "grx",
           "word": 0
         },
-        "gloss": "and pasture lands their",
+        "gloss": "and their pasturelands",
         "language": "he",
         "lemma": "מִגְרָשׁ",
         "morph": "HC/Ncmpc/Sp3fp",

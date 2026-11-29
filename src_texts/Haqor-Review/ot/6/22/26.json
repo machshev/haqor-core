@@ -1,6 +1,55 @@
 {
   "book": 6,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "So we said",
+        "position": 0
+      },
+      {
+        "gloss": "Let us act",
+        "position": 1
+      },
+      {
+        "gloss": "now",
+        "position": 2
+      },
+      {
+        "gloss": "for ourselves",
+        "position": 3
+      },
+      {
+        "gloss": "by building",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "an altar",
+        "position": 6
+      },
+      {
+        "gloss": "not",
+        "position": 7
+      },
+      {
+        "gloss": "for a burnt offering",
+        "position": 8
+      },
+      {
+        "gloss": "and not",
+        "position": 9
+      },
+      {
+        "gloss": "for a sacrifice",
+        "position": 10
+      }
+    ],
+    "translation": "[So we said|0], ‘[Let us act|1] [now|2] [by building|4] [for ourselves|3] {([object|5])} [an altar|6], [not|7] [for a burnt offering|8] [and not|9] [for a sacrifice|10],"
+  },
   "source": "ot",
   "verse": 26,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and we said",
+        "gloss": "So we said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw1cp",
@@ -26,7 +75,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "let us act",
+        "gloss": "Let us act",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqh1cp",
@@ -42,7 +91,7 @@
           "existing": "n2",
           "word": 0
         },
-        "gloss": "please",
+        "gloss": "now",
         "language": "he",
         "lemma": "נָא",
         "morph": "HTj",
@@ -90,7 +139,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +155,7 @@
           "existing": "zb7",
           "word": 0
         },
-        "gloss": "the altar",
+        "gloss": "an altar",
         "language": "he",
         "lemma": "מִזְבֵּחַ",
         "morph": "HTd/Ncmsa",
@@ -138,7 +187,7 @@
           "existing": "3lh",
           "word": 2
         },
-        "gloss": "for burnt offering",
+        "gloss": "for a burnt offering",
         "language": "he",
         "lemma": "עֹלָה",
         "morph": "HR/Ncfsa",
@@ -170,7 +219,7 @@
           "existing": "zb7",
           "word": 1
         },
-        "gloss": "for sacrifice",
+        "gloss": "for a sacrifice",
         "language": "he",
         "lemma": "זֶבַח",
         "morph": "HR/Ncmsa",

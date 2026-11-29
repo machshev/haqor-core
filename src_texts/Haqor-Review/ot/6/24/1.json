@@ -1,6 +1,75 @@
 {
   "book": 6,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And gathered",
+        "position": 0
+      },
+      {
+        "gloss": "Joshua",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "all of",
+        "position": 3
+      },
+      {
+        "gloss": "the tribes of",
+        "position": 4
+      },
+      {
+        "gloss": "Israel",
+        "position": 5
+      },
+      {
+        "gloss": "to Shechem",
+        "position": 6
+      },
+      {
+        "gloss": "And he called",
+        "position": 7
+      },
+      {
+        "gloss": "to the elders of",
+        "position": 8
+      },
+      {
+        "gloss": "Israel",
+        "position": 9
+      },
+      {
+        "gloss": "and to its heads",
+        "position": 10
+      },
+      {
+        "gloss": "and to its judges",
+        "position": 11
+      },
+      {
+        "gloss": "and to its officers",
+        "position": 12
+      },
+      {
+        "gloss": "And they presented themselves",
+        "position": 13
+      },
+      {
+        "gloss": "before",
+        "position": 14
+      },
+      {
+        "gloss": "God",
+        "position": 15
+      }
+    ],
+    "translation": "[And|0] [Joshua|1] [gathered|0] {([object|2])} [all of|3] [the tribes of|4] [Israel|5] [to Shechem|6]. [And he called|7] [to the elders of|8] [Israel|9] [and to its heads|10] [and to its judges|11] [and to its officers|12]. [And they presented themselves|13] [before|14] [God|15]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "2sp",
           "word": 0
         },
-        "gloss": "and he gathered",
+        "gloss": "And gathered",
         "language": "he",
         "lemma": "אָסַף",
         "morph": "HC/Vqw3ms",
@@ -42,7 +111,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +127,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -106,7 +175,7 @@
           "existing": "xekaem",
           "word": 0
         },
-        "gloss": "Shechem towards",
+        "gloss": "to Shechem",
         "language": "he",
         "lemma": "שְׁכֶם",
         "morph": "HNp/Sd",
@@ -122,7 +191,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "and he summoned",
+        "gloss": "And he called",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HC/Vqw3ms",
@@ -138,7 +207,7 @@
           "existing": "zqn",
           "word": 0
         },
-        "gloss": "the elders of",
+        "gloss": "to the elders of",
         "language": "he",
         "lemma": "זָקֵן",
         "morph": "HR/Aampc",
@@ -170,7 +239,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "and leaders its",
+        "gloss": "and to its heads",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HC/R/Ncmpc/Sp3ms",
@@ -186,7 +255,7 @@
           "existing": "xp6",
           "word": 1
         },
-        "gloss": "and judges its",
+        "gloss": "and to its judges",
         "language": "he",
         "lemma": "שָׁפַט",
         "morph": "HC/R/Vqrmpc/Sp3ms",
@@ -202,7 +271,7 @@
           "existing": "x6r",
           "word": 0
         },
-        "gloss": "and officials its",
+        "gloss": "and to its officers",
         "language": "he",
         "lemma": "שֹׁטֵר",
         "morph": "HC/R/Ncmpc/Sp3ms",
@@ -218,7 +287,7 @@
           "existing": "y9b",
           "word": 0
         },
-        "gloss": "and they presented themselves",
+        "gloss": "And they presented themselves",
         "language": "he",
         "lemma": "יָצַב",
         "morph": "HC/Vtw3mp",

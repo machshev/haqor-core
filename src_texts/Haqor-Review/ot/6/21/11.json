@@ -1,6 +1,67 @@
 {
   "book": 6,
   "chapter": 21,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And they gave",
+        "position": 0
+      },
+      {
+        "gloss": "to them",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "Kiriath",
+        "position": 3
+      },
+      {
+        "gloss": "Arba",
+        "position": 4
+      },
+      {
+        "gloss": "the father of",
+        "position": 5
+      },
+      {
+        "gloss": "Anak",
+        "position": 6
+      },
+      {
+        "gloss": "it is",
+        "position": 7
+      },
+      {
+        "gloss": "Hebron",
+        "position": 8
+      },
+      {
+        "gloss": "in the hill country of",
+        "position": 9
+      },
+      {
+        "gloss": "Judah",
+        "position": 10
+      },
+      {
+        "gloss": "and",
+        "position": 11
+      },
+      {
+        "gloss": "its pasturelands",
+        "position": 12
+      },
+      {
+        "gloss": "around it",
+        "position": 13
+      }
+    ],
+    "translation": "[And they gave|0] [to them|1] {([object|2])} [Kiriath|3] [Arba|4] ([the father of|5] [Anak|6], [it is|7] [Hebron|8]) [in the hill country of|9] [Judah|10] [and|11] [its pasturelands|12] [around it|13]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and they gave",
+        "gloss": "And they gave",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqw3mp",
@@ -42,7 +103,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +183,7 @@
           "existing": "hw2",
           "word": 1
         },
-        "gloss": "that",
+        "gloss": "it is",
         "language": "he",
         "lemma": "הִיא",
         "morph": "HPp3fs",
@@ -138,7 +199,7 @@
           "existing": "7br",
           "word": 16
         },
-        "gloss": "is Hebron",
+        "gloss": "Hebron",
         "language": "he",
         "lemma": "חֶבְרוֹן",
         "morph": "HNp",
@@ -186,7 +247,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -202,7 +263,7 @@
           "existing": "grx",
           "word": 0
         },
-        "gloss": "pasture lands its",
+        "gloss": "its pasturelands",
         "language": "he",
         "lemma": "מִגְרָשׁ",
         "morph": "HNcmpc/Sp3fs",

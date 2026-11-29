@@ -1,6 +1,43 @@
 {
   "book": 6,
   "chapter": 19,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and Allammelek",
+        "position": 0
+      },
+      {
+        "gloss": "and Amad",
+        "position": 1
+      },
+      {
+        "gloss": "and Mishall",
+        "position": 2
+      },
+      {
+        "gloss": "And it met",
+        "position": 3
+      },
+      {
+        "gloss": "with Carmel",
+        "position": 4
+      },
+      {
+        "gloss": "seaward",
+        "position": 5
+      },
+      {
+        "gloss": "and with Shihor",
+        "position": 6
+      },
+      {
+        "gloss": "Libnath",
+        "position": 7
+      }
+    ],
+    "translation": "[and Allammelek|0] [and Amad|1] [and Mishall|2]. [And it met|3] [with Carmel|4] [seaward|5] [and with Shihor|6]-[Libnath|7]."
+  },
   "source": "ot",
   "verse": 26,
   "words": [
@@ -12,7 +49,7 @@
           },
           "word": 0
         },
-        "gloss": "and Alammelech",
+        "gloss": "and Allammelek",
         "language": "he",
         "lemma": "אַלַּמֶּלֶךְ",
         "morph": "HC/Np",
@@ -50,7 +87,7 @@
           },
           "word": 0
         },
-        "gloss": "and Mishal",
+        "gloss": "and Mishall",
         "language": "he",
         "lemma": "מִשְׁאָל",
         "morph": "HC/Np",
@@ -67,7 +104,7 @@
           "existing": "pg3",
           "word": 0
         },
-        "gloss": "and it touches",
+        "gloss": "And it met",
         "language": "he",
         "lemma": "פָּגַע",
         "morph": "HC/Vqp3ms",
@@ -80,10 +117,12 @@
     {
       "analysis": {
         "entry": {
-          "existing": "krm",
-          "word": 2
+          "draft": {
+            "article_id": "kkaremael"
+          },
+          "word": 0
         },
-        "gloss": "Carmel",
+        "gloss": "with Carmel",
         "language": "he",
         "lemma": "כַּרְמֶל",
         "morph": "HR/Np",
@@ -99,7 +138,7 @@
           "existing": "ymm",
           "word": 0
         },
-        "gloss": "west -ward",
+        "gloss": "seaward",
         "language": "he",
         "lemma": "יָם",
         "morph": "HTd/Ncmsa/Sd",
@@ -117,7 +156,7 @@
           },
           "word": 0
         },
-        "gloss": "and Shihor",
+        "gloss": "and with Shihor",
         "language": "he",
         "lemma": "שִׁיחוֹר לִבְנָת",
         "morph": "HC/R/Np",

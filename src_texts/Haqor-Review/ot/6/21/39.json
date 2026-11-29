@@ -1,6 +1,55 @@
 {
   "book": 6,
   "chapter": 21,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "object",
+        "position": 0
+      },
+      {
+        "gloss": "Heshbon",
+        "position": 1
+      },
+      {
+        "gloss": "and",
+        "position": 2
+      },
+      {
+        "gloss": "its pasturelands",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "Jazer",
+        "position": 5
+      },
+      {
+        "gloss": "and",
+        "position": 6
+      },
+      {
+        "gloss": "its pasturelands",
+        "position": 7
+      },
+      {
+        "gloss": "all of",
+        "position": 8
+      },
+      {
+        "gloss": "the cities",
+        "position": 9
+      },
+      {
+        "gloss": "were four",
+        "position": 10
+      }
+    ],
+    "translation": "{([object|0])} [Heshbon|1] [and|2] [its pasturelands|3], {([object|4])} [Jazer|5] [and|6] [its pasturelands|7]: [all of|8] [the cities|9] {[were|10]} [four|10]."
+  },
   "source": "ot",
   "verse": 39,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -43,7 +92,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -59,7 +108,7 @@
           "existing": "grx",
           "word": 0
         },
-        "gloss": "pasture lands its",
+        "gloss": "its pasturelands",
         "language": "he",
         "lemma": "מִגְרָשׁ",
         "morph": "HNcmpc/Sp3fs",
@@ -75,7 +124,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -108,7 +157,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -124,7 +173,7 @@
           "existing": "grx",
           "word": 0
         },
-        "gloss": "pasture lands its",
+        "gloss": "its pasturelands",
         "language": "he",
         "lemma": "מִגְרָשׁ",
         "morph": "HNcmpc/Sp3fs",
@@ -140,7 +189,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",

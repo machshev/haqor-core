@@ -1,6 +1,35 @@
 {
   "book": 6,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And sent away",
+        "position": 0
+      },
+      {
+        "gloss": "Joshua",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the people",
+        "position": 3
+      },
+      {
+        "gloss": "each man",
+        "position": 4
+      },
+      {
+        "gloss": "to his inheritance",
+        "position": 5
+      }
+    ],
+    "translation": "[And|0] [Joshua|1] [sent|0] {([object|2])} [the people|3] [away|0], [each man|4] [to his inheritance|5]."
+  },
   "source": "ot",
   "verse": 28,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "and he sent away",
+        "gloss": "And sent away",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HC/Vpw3ms",
@@ -42,7 +71,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +103,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "everyone",
+        "gloss": "each man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -90,7 +119,7 @@
           "existing": "n7l",
           "word": 0
         },
-        "gloss": "to own inheritance his",
+        "gloss": "to his inheritance",
         "language": "he",
         "lemma": "נַחֲלָה",
         "morph": "HR/Ncfsc/Sp3ms",

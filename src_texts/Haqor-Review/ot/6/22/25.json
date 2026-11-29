@@ -1,6 +1,103 @@
 {
   "book": 6,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For a border",
+        "position": 0
+      },
+      {
+        "gloss": "has given",
+        "position": 1
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "between us",
+        "position": 3
+      },
+      {
+        "gloss": "and between you",
+        "position": 4
+      },
+      {
+        "gloss": "sons of",
+        "position": 5
+      },
+      {
+        "gloss": "Reuben",
+        "position": 6
+      },
+      {
+        "gloss": "and sons of",
+        "position": 7
+      },
+      {
+        "gloss": "Gad",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "the Jordan",
+        "position": 10
+      },
+      {
+        "gloss": "No",
+        "position": 11
+      },
+      {
+        "gloss": "for you",
+        "position": 12
+      },
+      {
+        "gloss": "portion is",
+        "position": 13
+      },
+      {
+        "gloss": "in Yahweh",
+        "position": 14
+      },
+      {
+        "gloss": "And might make stop",
+        "position": 15
+      },
+      {
+        "gloss": "your sons",
+        "position": 16
+      },
+      {
+        "gloss": "object",
+        "position": 17
+      },
+      {
+        "gloss": "our sons",
+        "position": 18
+      },
+      {
+        "gloss": "so they would no longer",
+        "position": 19
+      },
+      {
+        "gloss": "fear",
+        "position": 20
+      },
+      {
+        "gloss": "object",
+        "position": 21
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 22
+      }
+    ],
+    "translation": "[For|0] [Yahweh|2] [has given|1] [a border|0] [between us|3] [and between you|4] [sons of|5] [Reuben|6] [and sons of|7] [Gad|8], {([object|9])} [the Jordan|10]. [No|11] [portion|13] {[is|13]} [for you|12] [in Yahweh|14].”’ [And|15] [your sons|16] [might make|15] {([object|17])} [our sons|18] [stop|15], [so they would no longer|19] [fear|20] {([object|21])} [Yahweh|22]."
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "gbl",
           "word": 0
         },
-        "gloss": "and a border",
+        "gloss": "For a border",
         "language": "he",
         "lemma": "גְּבוּל",
         "morph": "HC/Ncmsa",
@@ -26,7 +123,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "he has put",
+        "gloss": "has given",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqp3ms",
@@ -90,7 +187,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the descendants of",
+        "gloss": "sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -122,7 +219,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "and the descendants of",
+        "gloss": "and sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HC/Ncmpc",
@@ -154,7 +251,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -186,7 +283,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "No",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HTn",
@@ -202,7 +299,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "belongs to you",
+        "gloss": "for you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2mp",
@@ -218,7 +315,7 @@
           "existing": "7lq",
           "word": 1
         },
-        "gloss": "a portion",
+        "gloss": "portion is",
         "language": "he",
         "lemma": "חֵלֶק",
         "morph": "HNcmsa",
@@ -250,7 +347,7 @@
           "existing": "xbt",
           "word": 1
         },
-        "gloss": "and they will cause to cease",
+        "gloss": "And might make stop",
         "language": "he",
         "lemma": "שָׁבַת",
         "morph": "HC/Vhp3cp",
@@ -266,7 +363,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "descendants your",
+        "gloss": "your sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc/Sp2mp",
@@ -282,7 +379,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -298,7 +395,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "descendants our",
+        "gloss": "our sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc/Sp1cp",
@@ -314,7 +411,7 @@
           "existing": "blh",
           "word": 3
         },
-        "gloss": "to not",
+        "gloss": "so they would no longer",
         "language": "he",
         "lemma": "בִּלְתִּי",
         "morph": "HR/C",
@@ -330,7 +427,7 @@
           "existing": "yr2",
           "word": 0
         },
-        "gloss": "to fear",
+        "gloss": "fear",
         "language": "he",
         "lemma": "יָרֵא",
         "morph": "HVqc",
@@ -346,7 +443,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",

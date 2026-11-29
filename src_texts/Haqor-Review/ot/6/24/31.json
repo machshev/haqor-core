@@ -1,6 +1,107 @@
 {
   "book": 6,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And served",
+        "position": 0
+      },
+      {
+        "gloss": "Israel",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 3
+      },
+      {
+        "gloss": "all of",
+        "position": 4
+      },
+      {
+        "gloss": "the days of",
+        "position": 5
+      },
+      {
+        "gloss": "Joshua",
+        "position": 6
+      },
+      {
+        "gloss": "and all of",
+        "position": 7
+      },
+      {
+        "gloss": "the days of",
+        "position": 8
+      },
+      {
+        "gloss": "the elders",
+        "position": 9
+      },
+      {
+        "gloss": "who",
+        "position": 10
+      },
+      {
+        "gloss": "lived",
+        "position": 11
+      },
+      {
+        "gloss": "many days",
+        "position": 12
+      },
+      {
+        "gloss": "after",
+        "position": 13
+      },
+      {
+        "gloss": "Joshua",
+        "position": 14
+      },
+      {
+        "gloss": "and who",
+        "position": 15
+      },
+      {
+        "gloss": "knew",
+        "position": 16
+      },
+      {
+        "gloss": "object",
+        "position": 17
+      },
+      {
+        "gloss": "every",
+        "position": 18
+      },
+      {
+        "gloss": "deed of",
+        "position": 19
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 20
+      },
+      {
+        "gloss": "that",
+        "position": 21
+      },
+      {
+        "gloss": "he had done",
+        "position": 22
+      },
+      {
+        "gloss": "for Israel",
+        "position": 23
+      }
+    ],
+    "translation": "[And|0] [Israel|1] [served|0] {([object|2])} [Yahweh|3] [all of|4] [the days of|5] [Joshua|6] [and all of|7] [the days of|8] [the elders|9] [who|10] [lived|11] [many days|12] [after|13] [Joshua|14] [and who|15] [knew|16] {([object|17])} [every|18] [deed of|19] [Yahweh|20] [that|21] [he had done|22] [for Israel|23]."
+  },
   "source": "ot",
   "verse": 31,
   "words": [
@@ -10,7 +111,7 @@
           "existing": "3bd",
           "word": 1
         },
-        "gloss": "and it served",
+        "gloss": "And served",
         "language": "he",
         "lemma": "עָבַד",
         "morph": "HC/Vqw3ms",
@@ -42,7 +143,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +175,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -122,7 +223,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "and all",
+        "gloss": "and all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/Ncmsc",
@@ -154,7 +255,7 @@
           "existing": "zqn",
           "word": 0
         },
-        "gloss": "the old men",
+        "gloss": "the elders",
         "language": "he",
         "lemma": "זָקֵן",
         "morph": "HTd/Aampa",
@@ -186,7 +287,7 @@
           "existing": "2rk",
           "word": 1
         },
-        "gloss": "they made long",
+        "gloss": "lived",
         "language": "he",
         "lemma": "אָרַךְ",
         "morph": "HVhp3cp",
@@ -202,7 +303,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "days",
+        "gloss": "many days",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HNcmpa",
@@ -266,7 +367,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "they knew",
+        "gloss": "knew",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVqp3cp",
@@ -282,7 +383,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -298,7 +399,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "every",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -314,7 +415,7 @@
           "existing": "3ch",
           "word": 1
         },
-        "gloss": "the work of",
+        "gloss": "deed of",
         "language": "he",
         "lemma": "מַעֲשֶׂה",
         "morph": "HNcmsc",
@@ -346,7 +447,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
