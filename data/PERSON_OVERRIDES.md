@@ -389,7 +389,9 @@ children, Baruch and Seraiah, Huldah's husband, Zephaniah's line.
 The kings, princes and officials of the nations the text names are described
 by hand, with their families: Aram of Damascus and Zobah, Hamath, Tyre,
 Ammon, Moab, Midian, Amalek, the Amorites beyond the Jordan, Gath and Gerar,
-the kings of Genesis 14, and Egypt and Cush.
+the kings of Genesis 14, Egypt and Cush, Assyria, Babylon with the court of
+Daniel, and Persia with the court of Esther and the officials of Ezra and
+Nehemiah.
 
 - **Shimeath's husband** is not named. TIPNR made one, as father of Jozacar,
   who killed King Joash; the text names his mother alone, "Shimeath the
@@ -403,6 +405,24 @@ the kings of Genesis 14, and Egypt and Cush.
 - **Jarha** the Egyptian married Sheshan's daughter, who is not named
   (1 Chronicles 2:34-35). TIPNR took her for Ahlai, Sheshan's one child named
   (2:31); the links are marked uncertain.
+- **The kings of Persia** had a family TIPNR took from outside the text, and
+  wrongly: Darius the Mede a son of Xerxes and Vashti and brother of
+  Artaxerxes, Ahasuerus a son of Darius (Ezra 4:5), Artaxerxes his son by
+  Vashti. Ezra 4:5-7 names the kings in turn, and says nothing of fathers
+  and sons; Daniel 9:1 calls Darius the Mede "the son of Ahasuerus, of the
+  seed of the Medes", and nothing joins that Ahasuerus to Esther's Persian
+  king. The links are removed, Daniel 9:1 is retagged, and Esther is linked
+  as Ahasuerus's wife, which TIPNR had not done.
+- **Belshazzar** is linked to Nebuchadnezzar as his son, uncertainly: the
+  text calls Nebuchadnezzar his father (Daniel 5:2, 11, 13, 18, 22), where
+  "father" may name a forefather or a predecessor.
+- **Zeresh** is Haman's wife (Esther 5:10); the text does not say she is the
+  mother of his ten sons, and the links are uncertain. Nor is Tobiah's son
+  Jehohanan said to be the son of Shecaniah's daughter (Nehemiah 6:18).
+- **Adrammelech and Anammelech**, the gods of Sepharvaim (2 Kings 17:31),
+  and **Michael**, "one of the chief princes" (Daniel 10:13), were classed as
+  men. **Rab-saris** and **Rab-mag** of Jeremiah 39 are titles, borne by
+  Sarsechim, Nebushazban and Nergal-sharezer.
 
 Still as TIPNR has them, with the reason in each summary: one record for the
 Ben-hadad son of Tabrimmon of Asa's day and the Ben-hadad of Ahab's (1 Kings

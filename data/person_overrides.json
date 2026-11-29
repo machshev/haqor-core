@@ -8,7 +8,8 @@
     { "from": "2aele3aacaah@1Ch.8.37", "name": "Eleasah", "refs": ["1Ch.8.39"], "note": "Eshek is the brother of Azel, and so a son of Eleasah, not Eleasah." },
     { "from": "2aeperayim@Gen.41.52", "name": "Ephraim", "refs": ["2Ch.13.19"], "note": "Ephron (written Ephrain), a town Abijah took from Jeroboam with Bethel and Jeshanah, not Joseph's son." },
     { "from": "3obeed-2eaedwom@2Sa.6.10", "name": "Obed-edom", "refs": ["1Ch.25.17"], "note": "Shimei, on whom the tenth lot fell. 1 Chronicles 25:3 counts six sons of Jeduthun and names five; TIPNR supplies Obed-edom, a son of Jeduthun in 16:38, as the sixth and calls him Shimei. The text does not." },
-    { "from": "mexullaam@1Ch.9.12", "name": "Meshullam", "to": "ya7ezeeraah@1Ch.9.12", "refs": ["Neh.11.13"], "note": "Ahzai stands next after Azarel (Adiel), where 1 Chronicles 9:12 has Jahzerah; Nehemiah's list has no Meshullam here." }
+    { "from": "mexullaam@1Ch.9.12", "name": "Meshullam", "to": "ya7ezeeraah@1Ch.9.12", "refs": ["Neh.11.13"], "note": "Ahzai stands next after Azarel (Adiel), where 1 Chronicles 9:12 has Jahzerah; Nehemiah's list has no Meshullam here." },
+    { "from": "2ea7axeweerwox@Ezr.4.6", "name": "Ahasuerus", "refs": ["Dan.9.1"], "note": "Ahasuerus the father of Darius the Mede, \"of the seed of the Medes\". Nothing joins him to the Persian king of Esther, and no record is kept of him." }
   ],
   "drops": [
     { "key": "father-of-hilkiah@Jer.32.7", "name": "father of Hilkiah", "note": "A father TIPNR inferred for Hilkiah and Shallum, to make them brothers. Shallum is Jeremiah's uncle (Jeremiah 32:7); his father and Hilkiah's is not named." },
@@ -1092,7 +1093,23 @@
       ]
     },
     { "key": "nao3eaomiy@Rut.1.2", "name": "Naomi", "names": [{"name": "Mara", "kind": "also", "note": "\"bitter\", the name she asked to be called (Ruth 1:20)"}], "description": "Wife of Elimelech of Bethlehem; mother-in-law of Ruth, with whom she came back from Moab" },
-    { "key": "2aesetteer@Est.2.7", "name": "Esther", "names": [{"name": "Hadassah", "kind": "also", "note": "Esther 2:7"}] },
+    {
+      "key": "2aesetteer@Est.2.7",
+      "name": "Esther",
+      "names": [{"name": "Hadassah", "kind": "also", "note": "Esther 2:7"}],
+      "note": "TIPNR does not link her to Ahasuerus, who made her queen (Esther 2:17); the link is added.",
+      "description": "Hadassah, daughter of Abihail, cousin of Mordecai; queen of Ahasuerus who saved her people",
+      "summary": [
+        "Hadassah, that is Esther, daughter of Abihail, Mordecai's uncle. Her father and mother were dead, and Mordecai took her as his own daughter (Esther 2:7, 15).",
+        "Taken among the young women to Susa, she found favour with Hegai and with all who saw her, and did not tell her people, as Mordecai charged her. Ahasuerus loved her above all the women and made her queen in Vashti's place (Esther 2:8-18).",
+        "When Haman's decree went out, Mordecai sent to her: \"who knows whether you have come to the kingdom for such a time as this?\" She had the Jews of Susa fast three days, and went in to the king unsummoned: \"if I perish, I perish\" (Esther 4:1-17).",
+        "At her second banquet she asked for her life and her people's, and named Haman the adversary; he was hanged (Esther 7:1-10). She was given Haman's house, set Mordecai over it, and pleaded until letters were sent letting the Jews defend themselves (8:1-14). With Mordecai she wrote confirming the days of Purim (9:29-32)."
+      ],
+      "links": [
+        ["father", "2eabiy7ayil@Est.2.15", ""],
+        ["partner", "2ea7axeweerwox@Ezr.4.6", ""]
+      ]
+    },
     {
       "key": "ddaaniyyee2l@Ezk.14.14",
       "name": "Daniel",
@@ -1106,9 +1123,37 @@
         "Ezekiel names Daniel with Noah and Job as righteous (Ezekiel 14:14, 20), and says to the prince of Tyre, \"you are wiser than Daniel\" (28:3). Jesus spoke of \"the abomination of desolation spoken of by the prophet Daniel\" (Matthew 24:15)."
       ]
     },
-    { "key": "7eananeyaahww@Dan.1.6", "name": "Hananiah", "names": [{"name": "Shadrach", "kind": "also", "note": "the name given him in Babylon (Daniel 1:7)"}] },
-    { "key": "miyxaa2eel@Dan.1.6", "name": "Mishael", "names": [{"name": "Meshach", "kind": "also", "note": "the name given him in Babylon (Daniel 1:7)"}] },
-    { "key": "3eazareyaah@Dan.1.6", "name": "Azariah", "names": [{"name": "Abednego", "kind": "also", "note": "the name given him in Babylon (Daniel 1:7)"}] },
+    {
+      "key": "7eananeyaahww@Dan.1.6",
+      "name": "Hananiah",
+      "names": [{"name": "Shadrach", "kind": "also", "note": "the name given him in Babylon (Daniel 1:7)"}],
+      "description": "Hananiah (Shadrach), of Judah, Daniel's companion, delivered from the furnace",
+      "summary": [
+        "One of the young men of Judah taken to Babylon with Daniel, whom the chief of the eunuchs named Shadrach. With Daniel, Mishael and Azariah he would not defile himself with the king's food, and God gave them knowledge and skill; Nebuchadnezzar found them ten times better than all his magicians (Daniel 1:6-20).",
+        "Daniel told his companions to seek mercy from the God of heaven about the king's dream (Daniel 2:17-18). At Daniel's request the king set Shadrach, Meshach and Abednego over the affairs of the province of Babylon (2:49).",
+        "They would not serve Nebuchadnezzar's gods or worship the golden image: \"our God whom we serve is able to deliver us ... but if not, be it known to you, O king, that we will not serve your gods\". They were bound and thrown into the burning furnace; the king saw four men walking loose in the fire, the fourth like a son of the gods, and they came out with not a hair singed. He blessed their God and promoted them (Daniel 3:1-30). By faith they quenched the power of fire (Hebrews 11:34)."
+      ]
+    },
+    {
+      "key": "miyxaa2eel@Dan.1.6",
+      "name": "Mishael",
+      "names": [{"name": "Meshach", "kind": "also", "note": "the name given him in Babylon (Daniel 1:7)"}],
+      "description": "Mishael (Meshach), of Judah, Daniel's companion, delivered from the furnace",
+      "summary": [
+        "One of the young men of Judah taken to Babylon with Daniel, whom the chief of the eunuchs named Meshach. With Daniel, Hananiah and Azariah he refused the king's food and was found ten times wiser than the magicians (Daniel 1:6-20). He was set over the affairs of the province of Babylon (2:17, 49).",
+        "With Shadrach and Abednego he would not worship the golden image and was thrown into the burning furnace, and came out unharmed (Daniel 3:1-30)."
+      ]
+    },
+    {
+      "key": "3eazareyaah@Dan.1.6",
+      "name": "Azariah",
+      "names": [{"name": "Abednego", "kind": "also", "note": "the name given him in Babylon (Daniel 1:7)"}],
+      "description": "Azariah (Abednego), of Judah, Daniel's companion, delivered from the furnace",
+      "summary": [
+        "One of the young men of Judah taken to Babylon with Daniel, whom the chief of the eunuchs named Abednego. With Daniel, Hananiah and Mishael he refused the king's food and was found ten times wiser than the magicians (Daniel 1:6-20). He was set over the affairs of the province of Babylon (2:17, 49).",
+        "With Shadrach and Meshach he would not worship the golden image and was thrown into the burning furnace, and came out unharmed (Daniel 3:1-30)."
+      ]
+    },
     {
       "key": "yehwoyaaqiym@2Ki.23.34",
       "name": "Jehoiakim",
@@ -1749,7 +1794,15 @@
       ]
     },
     { "key": "mereemwot@Ezr.8.33", "name": "Meremoth", "names": [{"name": "Meraioth", "kind": "spelling", "note": "Nehemiah 12:15, the priestly house next after Harim, where 12:3 has Meremoth next after Rehum"}] },
-    { "key": "merodake-bbale2eadaan@2Ki.20.12", "name": "Merodach-baladan", "names": [{"name": "Berodach-baladan", "kind": "spelling", "note": "2 Kings 20:12, where Isaiah 39:1 has Merodach-baladan"}] },
+    {
+      "key": "merodake-bbale2eadaan@2Ki.20.12",
+      "name": "Merodach-baladan",
+      "names": [{"name": "Berodach-baladan", "kind": "spelling", "note": "2 Kings 20:12, where Isaiah 39:1 has Merodach-baladan"}],
+      "description": "Son of Baladan, king of Babylon, who sent envoys to Hezekiah",
+      "summary": [
+        "Son of Baladan, king of Babylon. Hearing that Hezekiah had been sick and recovered, he sent him letters and a gift; Hezekiah showed his envoys all his treasure, and Isaiah said all of it would be carried to Babylon (2 Kings 20:12-18; Isaiah 39:1-7). 2 Kings writes the name Berodach-baladan. Chronicles speaks of the envoys of the princes of Babylon, who came to ask about the sign done in the land (2 Chronicles 32:31)."
+      ]
+    },
     { "key": "mexaelaemeyaahww@1Ch.9.21", "name": "Meshelemiah", "names": [{"name": "Shelemiah", "kind": "spelling", "note": "the short form: 1 Chronicles 26:14, the gatekeeper to whom the east gate fell, the father of Zechariah, as Meshelemiah is in 26:2"}] },
     { "key": "mexilleemiyt@1Ch.9.12", "name": "Meshillemith", "names": [{"name": "Meshillemoth", "kind": "spelling", "note": "Nehemiah 11:13, where the same list of priests in 1 Chronicles 9:12 has Meshillemith, the son of Immer"}] },
     { "key": "mexullaam@1Ch.9.12", "name": "Meshullam", "names": [] },
@@ -1796,13 +1849,40 @@
     { "key": "re7wwm@Ezr.2.2", "name": "Rehum", "names": [{"name": "Nehum", "kind": "spelling", "note": "Nehemiah 7:7, where the same list in Ezra 2:2 has Rehum"}, {"name": "Harim", "kind": "also", "note": "Nehemiah 12:15, among the priestly houses, where 12:3 has Rehum in the same place; the same letters in another order. TIPNR takes the Rehum of Ezra 2:2 and the priestly house as one"}] },
     { "key": "ro2x@Gen.46.21", "name": "Rosh", "names": [{"name": "Rapha", "kind": "perhaps", "note": "1 Chronicles 8:2 names Benjamin's fifth son Rapha, and Genesis 46:21 has a Rosh among his sons; nothing but the list joins the two names"}] },
     { "key": "sallww@Neh.12.7", "name": "Sallu", "names": [{"name": "Sallai", "kind": "spelling", "note": "Nehemiah 12:20, the priestly house named Sallu in 12:7"}] },
-    { "key": "sameggar-nebwo@Jer.39.3", "name": "Samgar", "names": [] },
+    {
+      "key": "sameggar-nebwo@Jer.39.3",
+      "name": "Samgar",
+      "names": [],
+      "description": "Samgar-nebo, a prince of Babylon who sat in the middle gate when Jerusalem fell",
+      "summary": [
+        "Samgar-nebo, one of the princes of the king of Babylon who sat in the middle gate when Jerusalem was taken (Jeremiah 39:3). The words can also be divided as a place, \"Nergal-sharezer of Samgar\", and Nebo joined to the next name."
+      ]
+    },
     { "key": "sap@2Sa.21.18", "name": "Saph", "names": [{"name": "Sippai", "kind": "spelling", "note": "1 Chronicles 20:4, where 2 Samuel 21:18 has Saph, the giant Sibbecai the Hushathite killed"}] },
-    { "key": "sane7eeriyb@2Ki.18.13", "name": "Sennacherib", "names": [] },
+    {
+      "key": "sane7eeriyb@2Ki.18.13",
+      "name": "Sennacherib",
+      "names": [],
+      "description": "King of Assyria who besieged Jerusalem in Hezekiah's day; killed by his sons",
+      "summary": [
+        "King of Assyria. In Hezekiah's fourteenth year he came up against the fortified cities of Judah and took them; Hezekiah paid him three hundred talents of silver and thirty of gold (2 Kings 18:13-16; Isaiah 36:1; 2 Chronicles 32:1-8).",
+        "From Lachish he sent the Tartan, the Rab-saris and the Rabshakeh to Jerusalem with a great army to taunt Hezekiah and the living God, and then letters. Hezekiah spread the letter before Yahweh, and Isaiah answered that he would not come into the city (2 Kings 18:17-19:34; Isaiah 36:2-37:35; 2 Chronicles 32:9-20).",
+        "The angel of Yahweh struck 185,000 in the Assyrian camp, and Sennacherib went back and lived at Nineveh. As he worshipped in the house of Nisroch his god, his sons Adrammelech and Sharezer struck him with the sword and escaped to the land of Ararat, and Esarhaddon his son reigned in his place (2 Kings 19:35-37; Isaiah 37:36-38; 2 Chronicles 32:21-22)."
+      ]
+    },
     { "key": "ceraayaahww@2Sa.8.17", "name": "Seraiah", "names": [{"name": "Shavsha", "kind": "also", "note": "1 Chronicles 18:16, David's secretary, where the same list in 2 Samuel 8:17 has Seraiah"}, {"name": "Sheva", "kind": "also", "note": "2 Samuel 20:25, David's secretary in the later list of his officers"}, {"name": "Shisha", "kind": "perhaps", "note": "1 Kings 4:3, the father of Solomon's secretaries Elihoreph and Ahijah; the text does not say that he is David's secretary"}] },
     { "key": "xallwwm@1Ch.6.12", "name": "Shallum", "names": [{"name": "Meshullam", "kind": "spelling", "note": "the full form: 1 Chronicles 9:11 and Nehemiah 11:11, \"Hilkiah, the son of Meshullam, the son of Zadok\", where 1 Chronicles 6:12-13 and Ezra 7:2 have Zadok, Shallum, Hilkiah"}] },
     { "key": "calemay@Ezr.2.46", "name": "Shalmai", "names": [{"name": "Shamlai", "kind": "spelling", "note": "Ezra 2:46 as the Hebrew is written; it is read Shalmai, as in Nehemiah 7:48"}] },
-    { "key": "xalemane2aesaer@2Ki.17.3", "name": "Shalmaneser", "names": [{"name": "Shalman", "kind": "perhaps", "note": "Hosea 10:14, \"as Shalman destroyed Beth-arbel in the day of battle\". The text says no more of him, and does not say that he is Shalmaneser"}] },
+    {
+      "key": "xalemane2aesaer@2Ki.17.3",
+      "name": "Shalmaneser",
+      "names": [{"name": "Shalman", "kind": "perhaps", "note": "Hosea 10:14, \"as Shalman destroyed Beth-arbel in the day of battle\". The text says no more of him, and does not say that he is Shalmaneser"}],
+      "description": "King of Assyria who made Hoshea his servant and besieged Samaria",
+      "summary": [
+        "King of Assyria. He came up against Hoshea king of Israel, who became his servant and paid him tribute (2 Kings 17:3). When the king of Assyria found Hoshea conspiring with So king of Egypt he imprisoned him, besieged Samaria three years, and in Hoshea's ninth year took it and carried Israel away to Assyria (17:4-6).",
+        "In Hezekiah's fourth year Shalmaneser came up against Samaria and besieged it, and at the end of three years they took it (2 Kings 18:9-10). Hosea's \"Shalman\", who destroyed Beth-arbel (Hosea 10:14), is given as a name he perhaps bore."
+      ]
+    },
     { "key": "xammaah@2Sa.23.25", "name": "Shammah", "names": [{"name": "Shammoth", "kind": "spelling", "note": "1 Chronicles 11:27, \"Shammoth the Harorite\", where 2 Samuel 23:25 has \"Shammah the Harodite\""}] },
     { "key": "xammaah@2Sa.23.33", "name": "Shammah", "names": [{"name": "Shagee", "kind": "also", "note": "1 Chronicles 11:34, \"Jonathan the son of Shagee the Hararite\", where 2 Samuel 23:32-33 has \"Jonathan, Shammah the Hararite\""}] },
     { "key": "xammww3a@2Sa.5.14", "name": "Shammua", "names": [{"name": "Shimea", "kind": "spelling", "note": "1 Chronicles 3:5, where 2 Samuel 5:14 and 1 Chronicles 14:4 have Shammua, David's son"}], "description": "Son of David and Bathsheba, born in Jerusalem; brother of Solomon and Nathan" },
@@ -1861,7 +1941,17 @@
         "He was not there when Jesus came; \"unless I see the mark of the nails, I will not believe\". A week later he said, \"My Lord and my God\" (John 20:24-29)."
       ]
     },
-    { "key": "ttigelat-ppile2aesaer@2Ki.15.19", "name": "Tiglath-pileser", "names": [{"name": "Tilgath-pilneser", "kind": "spelling", "note": "in Chronicles (1 Chronicles 5:6, 26; 2 Chronicles 28:20)"}, {"name": "Pul", "kind": "perhaps", "note": "2 Kings 15:19 names Pul king of Assyria in Menahem's days, and 15:29 Tiglath-pileser in Pekah's. 1 Chronicles 5:26 has \"the spirit of Pul king of Assyria and the spirit of Tilgath-pilneser king of Assyria, and he carried them away\": one king acting, which reads the two names as one man's"}] },
+    {
+      "key": "ttigelat-ppile2aesaer@2Ki.15.19",
+      "name": "Tiglath-pileser",
+      "names": [{"name": "Tilgath-pilneser", "kind": "spelling", "note": "in Chronicles (1 Chronicles 5:6, 26; 2 Chronicles 28:20)"}, {"name": "Pul", "kind": "perhaps", "note": "2 Kings 15:19 names Pul king of Assyria in Menahem's days, and 15:29 Tiglath-pileser in Pekah's. 1 Chronicles 5:26 has \"the spirit of Pul king of Assyria and the spirit of Tilgath-pilneser king of Assyria, and he carried them away\": one king acting, which reads the two names as one man's"}],
+      "description": "King of Assyria who took Galilee and Gilead, and Damascus at Ahaz's bidding",
+      "summary": [
+        "King of Assyria. In the days of Pekah he took Ijon, Abel-beth-maacah, Janoah, Kedesh, Hazor, Gilead, Galilee and all the land of Naphtali, and carried the people captive to Assyria (2 Kings 15:29). He carried away the Reubenites, the Gadites and the half-tribe of Manasseh to Halah, Habor, Hara and the river Gozan (1 Chronicles 5:6, 26).",
+        "Ahaz sent him the silver and gold of the house of Yahweh, saying \"I am your servant and your son\"; he went up against Damascus, took it, carried its people to Kir and killed Rezin. Ahaz went to meet him at Damascus and copied the altar he saw there (2 Kings 16:7-10). Chronicles says he came to Ahaz and distressed him, and did not strengthen him (2 Chronicles 28:20-21). Chronicles writes the name Tilgath-pilneser.",
+        "Pul king of Assyria, to whom Menahem paid a thousand talents of silver (2 Kings 15:19-20), is given as a name he perhaps bore. TIPNR also tags as him Hosea's \"King Jareb\", \"the great king\", to whom Ephraim sent and who could not heal them (Hosea 5:13; 10:6)."
+      ]
+    },
     {
       "key": "ttiqewaah@2Ki.22.14",
       "name": "Tikvah",
@@ -4785,6 +4875,762 @@
       "note": "His mother is Sheshan's unnamed daughter (1 Chronicles 2:35); TIPNR's Ahlai is marked uncertain.",
       "unlink": [["mother", "2a7elaay@1Ch.2.31"]],
       "link": [["mother", "2a7elaay@1Ch.2.31", "?"]]
+    },
+    {
+      "key": "2eesar--7addwon@2Ki.19.37",
+      "name": "Esarhaddon",
+      "description": "Son of Sennacherib, king of Assyria after him",
+      "summary": [
+        "Son of Sennacherib, who reigned in his place after his brothers killed him (2 Kings 19:37; Isaiah 37:38). The peoples of Samaria who offered to help build the temple said they had sacrificed to Israel's God since the days of Esarhaddon king of Assyria, who brought them there (Ezra 4:2)."
+      ]
+    },
+    {
+      "key": "2aderammaelaeke@2Ki.19.37",
+      "name": "Adrammelech",
+      "description": "Son of Sennacherib, who with Sharezer killed his father",
+      "summary": [
+        "Son of Sennacherib. He and Sharezer struck their father with the sword as he worshipped in the house of Nisroch his god, and escaped to the land of Ararat (2 Kings 19:37; Isaiah 37:38). Isaiah says \"his sons\"; in 2 Kings the words are read in the Hebrew but not written."
+      ]
+    },
+    {
+      "key": "xare2ae9aer@2Ki.19.37",
+      "name": "Sharezer",
+      "description": "Son of Sennacherib, who with Adrammelech killed his father",
+      "summary": [
+        "Son of Sennacherib. He and Adrammelech struck their father with the sword in the house of Nisroch his god, and escaped to the land of Ararat (2 Kings 19:37; Isaiah 37:38)."
+      ]
+    },
+    {
+      "key": "rabexaaqeeh@2Ki.18.17",
+      "name": "Rabshakeh",
+      "description": "The Rabshakeh, Sennacherib's officer who called on Jerusalem to surrender",
+      "summary": [
+        "An officer of Sennacherib known by his office, the Rabshakeh (\"chief cupbearer\" or \"chief officer\"). Sent from Lachish with the Tartan and the Rab-saris, he stood by the conduit of the upper pool and asked what Hezekiah trusted in: Egypt, a broken reed, or Yahweh, whose altars Hezekiah had removed (2 Kings 18:17-25; Isaiah 36:2-10).",
+        "When Hezekiah's men asked him to speak in Aramaic, he called out in the language of Judah to the people on the wall not to let Hezekiah deceive them, for no god of the nations had delivered his land (2 Kings 18:26-35; Isaiah 36:11-20). Hezekiah prayed that Yahweh would hear the words with which the king of Assyria had sent him to reproach the living God (19:4). He went back and found the king fighting against Libnah (19:8)."
+      ]
+    },
+    {
+      "key": "rab--saariys@2Ki.18.17",
+      "name": "Rab-saris",
+      "description": "The Rab-saris, one of Sennacherib's three officers sent against Jerusalem",
+      "summary": [
+        "An officer of the king of Assyria known by his office, the Rab-saris (\"chief of the eunuchs\" or \"chief officer\"), sent from Lachish with the Tartan and the Rabshakeh to Hezekiah at Jerusalem (2 Kings 18:17). The same office is borne by Sarsechim and Nebushazban in the Babylonian army (Jeremiah 39:3, 13)."
+      ]
+    },
+    {
+      "key": "2aasenappar@Ezr.4.10",
+      "name": "Osnappar",
+      "description": "\"The great and noble Osnappar\", who settled deported nations in Samaria",
+      "summary": [
+        "Rehum and Shimshai's letter to Artaxerxes speaks for \"the rest of the nations whom the great and noble Osnappar deported and settled in the cities of Samaria and the rest of the province Beyond the River\" (Ezra 4:10). The text does not call him king."
+      ]
+    },
+    {
+      "key": "2aderammaelaeke@2Ki.17.31",
+      "name": "Adrammelech",
+      "note": "TIPNR made him a man. 2 Kings 17:31 names Adrammelech and Anammelech the gods of Sepharvaim.",
+      "category": "Supernatural",
+      "description": "A god of Sepharvaim, to whom its people burned their children in Samaria",
+      "summary": [
+        "One of the gods of Sepharvaim. The Sepharvites whom the king of Assyria settled in Samaria burned their children in the fire to Adrammelech and Anammelech (2 Kings 17:31). Rabshakeh asked where the gods of Sepharvaim were (18:34)."
+      ]
+    },
+    {
+      "key": "3eanammaelaeke@2Ki.17.31",
+      "name": "Anammelech",
+      "note": "TIPNR made him a man. 2 Kings 17:31 names Adrammelech and Anammelech the gods of Sepharvaim.",
+      "category": "Supernatural",
+      "description": "A god of Sepharvaim, to whom its people burned their children in Samaria",
+      "summary": [
+        "One of the gods of Sepharvaim. The Sepharvites whom the king of Assyria settled in Samaria burned their children in the fire to Adrammelech and Anammelech (2 Kings 17:31)."
+      ]
+    },
+    {
+      "key": "bbale2eadaan@2Ki.20.12",
+      "name": "Baladan",
+      "description": "Father of Merodach-baladan king of Babylon",
+      "summary": [
+        "Father of Merodach-baladan king of Babylon (2 Kings 20:12; Isaiah 39:1)."
+      ]
+    },
+    {
+      "key": "nebwwkaderae299ar@2Ki.24.1",
+      "name": "Nebuchadnezzar",
+      "note": "The text calls Belshazzar his son (Daniel 5:2, 11, 13, 18, 22), which TIPNR links as certain; the link is marked uncertain, as \"father\" may name a forefather or a predecessor on the throne.",
+      "description": "King of Babylon who took Jerusalem and burned the temple; humbled by the Most High",
+      "summary": [
+        "King of Babylon. Nebuchadnezzar defeated Pharaoh Neco at Carchemish in the fourth year of Jehoiakim (Jeremiah 46:2; 25:1). Jehoiakim served him three years, then rebelled (2 Kings 24:1). He carried Jehoiachin, the treasures of the temple, the princes and the craftsmen to Babylon, and made Zedekiah king (24:10-17; 2 Chronicles 36:10).",
+        "When Zedekiah rebelled he besieged Jerusalem, took it in his nineteenth year, killed Zedekiah's sons at Riblah, blinded him, and through Nebuzaradan burned the house of Yahweh and carried the people away (2 Kings 25:1-21; Jeremiah 39:1-10; 52:4-30). He set Gedaliah over those left (2 Kings 25:22).",
+        "Yahweh called him \"my servant\", to whom he gave all these lands (Jeremiah 25:9; 27:6; 43:10). Ezekiel said he would besiege Tyre and be given Egypt as wages for his labour (Ezekiel 26:7; 29:18-20; 30:10).",
+        "He took Daniel and his companions into his service (Daniel 1:1-20). Daniel told him his dream and its meaning, the image of four kingdoms struck by a stone cut without hands (2:1-49). He set up a golden image, and cast Shadrach, Meshach and Abednego into the furnace for not worshipping it, and blessed their God when they came out unharmed (3:1-30).",
+        "Warned in a dream, he boasted over Babylon, was driven from men to eat grass like an ox for seven times, and when his understanding returned praised the Most High, whose dominion is everlasting and who is able to humble those who walk in pride (Daniel 4:1-37).",
+        "The queen and Daniel called him Belshazzar's father (Daniel 5:2, 11, 18)."
+      ],
+      "unlink": [["child", "bbeele2xa99ar@Dan.5.1"]],
+      "link": [["child", "bbeele2xa99ar@Dan.5.1", "?"]]
+    },
+    {
+      "key": "2eaewiyl-merodake@2Ki.25.27",
+      "name": "Evil-merodach",
+      "description": "King of Babylon who freed Jehoiachin from prison",
+      "summary": [
+        "King of Babylon. In the year he began to reign, the thirty-seventh of Jehoiachin's exile, he brought Jehoiachin out of prison, spoke kindly to him, set his throne above the other kings with him in Babylon, and gave him a daily allowance at the king's table all his life (2 Kings 25:27-30; Jeremiah 52:31-34)."
+      ]
+    },
+    {
+      "key": "bbeele2xa99ar@Dan.5.1",
+      "name": "Belshazzar",
+      "note": "The text calls Nebuchadnezzar his father (Daniel 5:2, 11, 13, 18) and him Nebuchadnezzar's son (5:22), which TIPNR links as certain; the link is marked uncertain, as \"father\" may name a forefather or a predecessor.",
+      "description": "King of Babylon who saw the writing on the wall and was killed that night",
+      "summary": [
+        "King of Babylon. He made a great feast for a thousand of his lords and drank from the vessels of gold and silver that \"Nebuchadnezzar his father\" had taken from the temple in Jerusalem, praising gods of gold and silver (Daniel 5:1-4).",
+        "The fingers of a man's hand wrote on the wall, and none of his wise men could read it. The queen told him of Daniel, whom \"the king your father\" had made chief of the magicians. Daniel reminded him how Nebuchadnezzar had been humbled, \"and you his son, Belshazzar, have not humbled your heart\", and read the writing: MENE, MENE, TEKEL, UPHARSIN, his kingdom numbered, weighed and divided to the Medes and Persians (5:5-28).",
+        "He clothed Daniel in purple and made him third ruler in the kingdom. That night he was killed, and Darius the Mede received the kingdom (Daniel 5:29-31). Daniel's visions of the four beasts and of the ram and the goat are dated to his first and third years (7:1; 8:1)."
+      ],
+      "links": [
+        ["father", "nebwwkaderae299ar@2Ki.24.1", "?"]
+      ]
+    },
+    {
+      "key": "nebwwzare2eadaan@2Ki.25.8",
+      "name": "Nebuzaradan",
+      "description": "Captain of Nebuchadnezzar's guard, who burned Jerusalem and freed Jeremiah",
+      "summary": [
+        "Captain of the guard, a servant of the king of Babylon. In the fifth month of Nebuchadnezzar's nineteenth year he came to Jerusalem and burned the house of Yahweh, the king's house and every great house; his army broke down the walls, and he carried the people into exile, leaving the poorest to tend the vineyards (2 Kings 25:8-12; Jeremiah 39:8-10; 52:12-16).",
+        "He took the chief priest Seraiah, the second priest Zephaniah and other leaders to the king at Riblah, where they were put to death (2 Kings 25:18-21; Jeremiah 52:24-27). In Nebuchadnezzar's twenty-third year he carried away 745 more of Judah (52:30).",
+        "At Nebuchadnezzar's command he took Jeremiah out of the court of the guard, and released him from his chains at Ramah, giving him the choice of Babylon or the land, with food and a gift; he committed Jeremiah and the people left to Gedaliah (Jeremiah 39:11-14; 40:1-6; 41:10; 43:6)."
+      ]
+    },
+    {
+      "key": "neereggal-xare2ae9aer@Jer.39.3b",
+      "name": "Nergal-sar-ezer",
+      "description": "First of the princes of Babylon who sat in the middle gate when Jerusalem fell",
+      "summary": [
+        "When Jerusalem was taken, all the princes of the king of Babylon came and sat in the middle gate: Nergal-sharezer, Samgar-nebo, Sarsechim the Rab-saris, Nergal-sharezer the Rab-mag, and the rest (Jeremiah 39:3). The text does not say whether the first Nergal-sharezer is the Rab-mag named after him."
+      ]
+    },
+    {
+      "key": "neereggal-xare2ae9aer@Jer.39.3a",
+      "name": "Nergal-sar-ezer",
+      "description": "Nergal-sharezer the Rab-mag, a prince of Babylon who had Jeremiah released",
+      "summary": [
+        "Nergal-sharezer the Rab-mag, one of the princes of the king of Babylon who sat in the middle gate when Jerusalem fell (Jeremiah 39:3). With Nebuzaradan and Nebushazban the Rab-saris he sent and took Jeremiah out of the court of the guard and committed him to Gedaliah (39:13-14)."
+      ]
+    },
+    {
+      "key": "care--sekiym@Jer.39.3",
+      "name": "Nebu-sar-sekim",
+      "description": "Sarsechim the Rab-saris, a prince of Babylon at the fall of Jerusalem",
+      "summary": [
+        "Sarsechim the Rab-saris, one of the princes of the king of Babylon who sat in the middle gate when Jerusalem was taken (Jeremiah 39:3). Where \"Nebo\" is joined to his name rather than Samgar's, he is Nebo-sarsechim."
+      ]
+    },
+    {
+      "key": "rab--saariys@Jer.39.3",
+      "name": "Rab-saris",
+      "note": "A title, \"chief of the eunuchs\" or \"chief officer\", which TIPNR keeps as a man; it is borne by Sarsechim (Jeremiah 39:3) and Nebushazban (39:13).",
+      "category": "Title",
+      "description": "The office of Rab-saris in the army of Babylon, held by Sarsechim and Nebushazban",
+      "summary": [
+        "Rab-saris, \"chief of the eunuchs\" or \"chief officer\", is the office of Sarsechim among the princes in the middle gate (Jeremiah 39:3) and of Nebushazban, who with Nebuzaradan had Jeremiah released (39:13). An officer of Sennacherib bore the same title (2 Kings 18:17)."
+      ]
+    },
+    {
+      "key": "rab--maag@Jer.39.3",
+      "name": "Rab-mag",
+      "note": "A title, \"chief magus\" or \"chief officer\", which TIPNR keeps as a man; it is borne by Nergal-sharezer (Jeremiah 39:3, 13).",
+      "category": "Title",
+      "description": "The office of Rab-mag in the army of Babylon, held by Nergal-sharezer",
+      "summary": [
+        "Rab-mag, \"chief of the magi\" or \"chief officer\", is the office of Nergal-sharezer among the princes of Babylon at the fall of Jerusalem (Jeremiah 39:3, 13)."
+      ]
+    },
+    {
+      "key": "nebwwxazebbaan@Jer.39.13",
+      "name": "Nebushazban",
+      "description": "The Rab-saris of Babylon, who with Nebuzaradan had Jeremiah released",
+      "summary": [
+        "The Rab-saris, one of the officers of the king of Babylon whom Nebuzaradan sent with Nergal-sharezer the Rab-mag to take Jeremiah out of the court of the guard and commit him to Gedaliah (Jeremiah 39:13-14)."
+      ]
+    },
+    {
+      "key": "2axeppenaz@Dan.1.3",
+      "name": "Ashpenaz",
+      "description": "Chief of Nebuchadnezzar's eunuchs, who named Daniel and his companions",
+      "summary": [
+        "Master of Nebuchadnezzar's eunuchs, told to bring young men of Israel of the royal family and the nobility to be taught the language and literature of the Chaldeans (Daniel 1:3-5). He gave them new names: Belteshazzar, Shadrach, Meshach and Abednego (1:7).",
+        "God gave Daniel favour and compassion with him; he feared to let Daniel refuse the king's food, lest the king see them worse-looking than the others (Daniel 1:9-10). He brought them before Nebuchadnezzar at the end of their training (1:18)."
+      ]
+    },
+    {
+      "key": "maele9aar@Dan.1.11",
+      "name": "Melzar",
+      "description": "The steward set over Daniel and his companions, who let them eat vegetables",
+      "summary": [
+        "The steward (the meltsar) whom the chief of the eunuchs set over Daniel, Hananiah, Mishael and Azariah. He agreed to test them ten days on vegetables and water, and when they looked healthier than those who ate the king's food he took away their food and wine and gave them vegetables (Daniel 1:11-16). The word may be an office rather than a name."
+      ]
+    },
+    {
+      "key": "2eareywoke@Dan.2.14",
+      "name": "Arioch",
+      "description": "Captain of Nebuchadnezzar's guard, sent to kill the wise men of Babylon",
+      "summary": [
+        "Captain of the king's guard, who went out to kill the wise men of Babylon when none could tell Nebuchadnezzar his dream. Daniel asked him with discretion why the decree was so urgent, and he made the matter known to him; when Daniel said he would give the interpretation, Arioch brought him in haste to the king (Daniel 2:12-25)."
+      ]
+    },
+    {
+      "key": "miykaa2eel@Dan.10.13",
+      "name": "Michael",
+      "note": "TIPNR made him a man. Daniel calls him \"one of the chief princes\" and \"your prince\" (Daniel 10:13, 21), and Jude \"the archangel\" (Jude 9).",
+      "category": "Supernatural",
+      "description": "Michael the archangel, \"the great prince who stands for your people\"",
+      "summary": [
+        "\"One of the chief princes\", who came to help the one who spoke to Daniel when the prince of the kingdom of Persia withstood him twenty-one days; none held with him against them but \"Michael your prince\" (Daniel 10:13, 21). At the time of the end \"Michael shall stand up, the great prince who stands for the children of your people\", and there will be a time of trouble such as never was (12:1).",
+        "Michael the archangel, contending with the devil about the body of Moses, did not bring a railing accusation, but said, \"The Lord rebuke you\" (Jude 9). Michael and his angels fought against the dragon in heaven (Revelation 12:7)."
+      ]
+    },
+    {
+      "key": "kkworaex@2Ch.36.22",
+      "name": "Cyrus",
+      "description": "King of Persia, Yahweh's anointed, who decreed the return and the building of the temple",
+      "summary": [
+        "Yahweh says of Cyrus, \"He is my shepherd, and shall fulfil all my pleasure\", saying of Jerusalem \"You shall be built\"; he calls him \"his anointed, whose right hand I have held\", named and girded though he did not know Yahweh, for the sake of Jacob his servant (Isaiah 44:28-45:13).",
+        "In his first year Yahweh stirred up his spirit, to fulfil the word by Jeremiah, and he proclaimed that Yahweh the God of heaven had charged him to build him a house at Jerusalem, and that any of his people might go up (2 Chronicles 36:22-23; Ezra 1:1-4). He brought out the vessels Nebuchadnezzar had taken, by the hand of Mithredath the treasurer, and counted them to Sheshbazzar (Ezra 1:7-11). He granted cedar from Lebanon (3:7).",
+        "The adversaries of Judah frustrated the building all his days (Ezra 4:3-5); the record of his decree, with the measures of the house, was found at Ecbatana in Darius's day (5:13-17; 6:3-5, 14).",
+        "Daniel continued to his first year, and prospered in his reign; Daniel's last vision is dated to his third year (Daniel 1:21; 6:28; 10:1)."
+      ]
+    },
+    {
+      "key": "ddaareyaawaex@Dan.5.31",
+      "name": "Darius",
+      "note": "TIPNR made him a son of Xerxes and Vashti and brother of Artaxerxes. Daniel 9:1 calls him \"Darius the son of Ahasuerus, of the seed of the Medes\"; nothing joins that Ahasuerus to the Persian king of Esther, nor Vashti or Artaxerxes to him. The links are removed, and Daniel 9:1 retagged.",
+      "description": "Darius the Mede, who received Babylon's kingdom and had Daniel thrown to the lions",
+      "summary": [
+        "Darius the Mede received the kingdom when Belshazzar was killed, being about sixty-two years old (Daniel 5:31). He set 120 satraps over the kingdom, with three presidents, of whom Daniel was one (6:1-3).",
+        "His officials had him sign a decree that no one should petition any god or man but the king for thirty days. Daniel prayed as before and was thrown into the den of lions; the king spent the night fasting, found him alive at dawn, threw his accusers in, and wrote to all peoples to fear the God of Daniel (Daniel 6:4-27). Daniel prospered in his reign and in the reign of Cyrus the Persian (6:28).",
+        "He is \"the son of Ahasuerus, of the seed of the Medes, who was made king over the realm of the Chaldeans\"; Daniel's prayer and the vision of the seventy weeks are dated to his first year (Daniel 9:1-2), and in that year the one speaking to Daniel stood up to strengthen him (11:1)."
+      ],
+      "links": [
+
+      ]
+    },
+    {
+      "key": "ddaareyaawaex@Ezr.4.5",
+      "name": "Darius",
+      "note": "TIPNR made him the father of Ahasuerus (Xerxes). Ezra 4:5-7 names Cyrus, Darius, Ahasuerus and Artaxerxes in turn, and says nothing of father and son; the link is removed.",
+      "description": "Darius king of Persia, in whose reign the temple was finished",
+      "summary": [
+        "King of Persia. The building of the house of God stopped until his second year (Ezra 4:5, 24). In that year Haggai and Zechariah prophesied, and Zerubbabel and Joshua began to build again (Haggai 1:1, 15; 2:10; Zechariah 1:1, 7; Ezra 5:1-2).",
+        "Tattenai the governor wrote to him asking whether Cyrus had decreed the building. He had the archives searched, found the decree at Ecbatana, and commanded that the work go on at the royal expense, with sacrifices to the God of heaven and prayer for the life of the king and his sons (Ezra 5:3-6:12).",
+        "The house was finished on the third of Adar in his sixth year (Ezra 6:13-15). Zechariah's word on fasting is dated to his fourth year (Zechariah 7:1)."
+      ],
+      "links": [
+
+      ]
+    },
+    {
+      "key": "ddaareyaawaex@Neh.12.22",
+      "name": "Darius",
+      "description": "\"Darius the Persian\", to whose reign the lists of priests and Levites were kept",
+      "summary": [
+        "The heads of the fathers' houses of the Levites in the days of Eliashib, Joiada, Johanan and Jaddua were recorded, and the priests, up to the reign of Darius the Persian (Nehemiah 12:22). The text does not say whether he is the Darius of Ezra 4-6."
+      ]
+    },
+    {
+      "key": "2ea7axeweerwox@Ezr.4.6",
+      "name": "Ahasuerus",
+      "note": "TIPNR made him the son of Darius (Ezra 4:5) and the father of Artaxerxes and of Darius the Mede, by Vashti. The text says none of it; the links are removed, and Esther, whom he made queen (Esther 2:17), is linked. Daniel 9:1's Ahasuerus, father of Darius the Mede, is retagged.",
+      "description": "King of Persia from India to Cush, who put away Vashti and made Esther queen",
+      "summary": [
+        "King of Persia, who reigned from India to Cush over 127 provinces from Susa the citadel (Esther 1:1-2). In his third year he made a feast for all his princes; when Queen Vashti refused to come at his command he put her away, on Memucan's advice (1:3-22).",
+        "He chose Esther from the young women gathered to Susa and made her queen in his seventh year (Esther 2:1-18). Mordecai told of a plot of Bigthan and Teresh against him, and it was written in the chronicles (2:21-23).",
+        "He made Haman great, gave him his ring, and let him decree the destruction of the Jews (Esther 3:1-15). Sleepless, he heard Mordecai's deed read and had Haman honour him (6:1-11). At Esther's banquet he learned of Haman's plot and had him hanged, gave Esther Haman's house, made Mordecai second to himself, and let the Jews defend themselves (7:1-8:17; 10:1-3).",
+        "An accusation against Judah and Jerusalem was written \"in the reign of Ahasuerus, in the beginning of his reign\" (Ezra 4:6), between Darius and Artaxerxes; the text does not say whether he is the king of Esther."
+      ],
+      "links": [
+        ["partner", "waxettiy@Est.1.9", ""],
+        ["partner", "2aesetteer@Est.2.7", ""]
+      ]
+    },
+    {
+      "key": "2aretta7exacettaa2@Ezr.4.7",
+      "name": "Artaxerxes",
+      "note": "TIPNR made him a son of Xerxes and Vashti and a brother of Darius the Mede. The text names neither his father nor his mother; the links are removed.",
+      "description": "King of Persia, who sent Ezra with the law and Nehemiah to build Jerusalem's walls",
+      "summary": [
+        "King of Persia. Bishlam, Mithredath and Tabeel, and then Rehum and Shimshai, wrote to him against Jerusalem; he searched the records, found the city had rebelled of old, and ordered the building stopped (Ezra 4:7-23).",
+        "In his seventh year he sent Ezra the scribe with a letter to teach the law of the God of heaven, with silver and gold, and authority to appoint judges (Ezra 7:1-26; 8:1). Ezra blessed Yahweh, who put it into the king's heart to beautify his house (7:27).",
+        "In his twentieth year Nehemiah his cupbearer asked to be sent to build the city of his fathers' tombs, and the king, the queen sitting beside him, sent him with letters to the governors (Nehemiah 2:1-9). Nehemiah was governor from his twentieth to his thirty-second year, and came back to him in that year (5:14; 13:6).",
+        "Ezra 6:14 names him after Cyrus and Darius among those by whose decree the house was built. The text does not say whether the Artaxerxes of Ezra 4 is the king of Ezra 7 and Nehemiah."
+      ],
+      "links": [
+
+      ]
+    },
+    {
+      "key": "waxettiy@Est.1.9",
+      "name": "Vashti",
+      "note": "TIPNR made her the mother of Darius the Mede and of Artaxerxes; the text says nothing of children of hers, and the links are removed.",
+      "description": "Queen of Ahasuerus, put away for refusing to come at his command",
+      "summary": [
+        "Queen of Ahasuerus. She made a feast for the women in the royal house; on the seventh day of the king's feast she refused to come at his command to show her beauty, and on Memucan's advice a decree went out that she should come no more before the king, and her royal estate be given to another (Esther 1:9-22). Esther was made queen in her place (2:1-4, 17)."
+      ],
+      "links": [
+        ["partner", "2ea7axeweerwox@Ezr.4.6", ""]
+      ]
+    },
+    {
+      "key": "2eabiy7ayil@Est.2.15",
+      "name": "Abihail",
+      "description": "Father of Queen Esther, uncle of Mordecai",
+      "summary": [
+        "Father of Esther, and the uncle of Mordecai (Esther 2:15; 9:29). Esther's father and mother were dead when Mordecai took her as his daughter (2:7)."
+      ]
+    },
+    {
+      "key": "maoreddeaokay@Est.2.5",
+      "name": "Mordecai",
+      "description": "Son of Jair, a Benjamite of Susa; Esther's cousin, made second to Ahasuerus",
+      "summary": [
+        "A Jew in Susa the citadel, son of Jair, son of Shimei, son of Kish, a Benjamite, \"who had been carried away from Jerusalem with Jeconiah\" (Esther 2:5-6). He brought up Esther, his uncle's daughter, as his own (2:7, 15).",
+        "Sitting in the king's gate, he learned of the plot of Bigthan and Teresh and told it through Esther (Esther 2:19-23). He would not bow to Haman, who for that sought to destroy all the Jews (3:1-6). He put on sackcloth and urged Esther to go to the king (4:1-17).",
+        "Haman built a gallows fifty cubits high for him, but the king, reading of his deed, had Haman lead him through the city in royal robes; Haman was hanged on the gallows he had made (Esther 5:9-7:10).",
+        "Ahasuerus gave him his ring and he wrote the letters by which the Jews defended themselves; he went out in royal apparel, and the Jews had light and gladness (Esther 8:1-17). He wrote to keep the fourteenth and fifteenth of Adar as days of feasting (9:20-32). He was second to the king, great among the Jews, seeking the good of his people (10:2-3)."
+      ]
+    },
+    {
+      "key": "yaa2iyr@Est.2.5",
+      "name": "Jair",
+      "description": "Son of Shimei, father of Mordecai",
+      "summary": [
+        "Father of Mordecai, son of Shimei, son of Kish, a Benjamite (Esther 2:5)."
+      ]
+    },
+    {
+      "key": "xime3iy@Est.2.5",
+      "name": "Shimei",
+      "description": "Son of Kish, grandfather of Mordecai",
+      "summary": [
+        "Son of Kish and father of Jair, in the line of Mordecai the Benjamite (Esther 2:5)."
+      ]
+    },
+    {
+      "key": "qiyx@Est.2.5",
+      "name": "Kish",
+      "description": "A Benjamite, forefather of Mordecai",
+      "summary": [
+        "Father of Shimei, in the line of Mordecai: \"son of Jair, son of Shimei, son of Kish, a Benjamite\" (Esther 2:5). The next verse, \"who had been carried away from Jerusalem with Jeconiah\", may be said of Kish or of Mordecai."
+      ]
+    },
+    {
+      "key": "haamaan@Est.3.1",
+      "name": "Haman",
+      "description": "Son of Hammedatha the Agagite, who plotted to destroy the Jews and was hanged",
+      "summary": [
+        "Son of Hammedatha the Agagite. Ahasuerus set his seat above all the princes, and all bowed to him but Mordecai; learning Mordecai was a Jew, he sought to destroy all the Jews, cast lots (pur) for the day, and paid ten thousand talents for the decree (Esther 3:1-15).",
+        "Glad after Esther's first banquet but enraged by Mordecai, he built a gallows fifty cubits high on Zeresh's advice; but the king had him lead Mordecai in honour through the city (Esther 5:9-6:13).",
+        "At Esther's second banquet she named him the enemy; he was hanged on the gallows he had prepared for Mordecai (Esther 7:1-10). His house was given to Esther, and his ten sons were killed and hanged (8:1-2; 9:7-14, 24-25)."
+      ]
+    },
+    {
+      "key": "hammedaataa2@Est.3.1",
+      "name": "Hammedatha",
+      "description": "The Agagite, father of Haman",
+      "summary": [
+        "Father of Haman, called \"Hammedatha the Agagite\" (Esther 3:1, 10; 8:5; 9:10, 24)."
+      ]
+    },
+    {
+      "key": "zaeraex@Est.5.10",
+      "name": "Zeresh",
+      "note": "TIPNR makes her the mother of Haman's ten sons. The text calls her Haman's wife (Esther 5:10, 14; 6:13), and does not say whose sons they were; the links are marked uncertain, as on the sons' side.",
+      "description": "Wife of Haman, who advised the gallows for Mordecai",
+      "summary": [
+        "Wife of Haman. When he told her and his friends of his honours and of Mordecai, she advised a gallows fifty cubits high for Mordecai (Esther 5:10-14). When Haman came home mourning from honouring Mordecai, she and his wise men said, \"If Mordecai is of the seed of the Jews, you will not prevail against him\" (6:12-13)."
+      ],
+      "links": [
+        ["partner", "haamaan@Est.3.1", ""],
+        ["child", "wayezaataa2@Est.9.9", "?"],
+        ["child", "pparexaneddaataa2@Est.9.7", "?"],
+        ["child", "ddalepwon@Est.9.7", "?"],
+        ["child", "2aseppaataa2@Est.9.7", "?"],
+        ["child", "ppworaataa2@Est.9.8", "?"],
+        ["child", "2eadaleyaa2@Est.9.8", "?"],
+        ["child", "2eariydaataa2@Est.9.8", "?"],
+        ["child", "pparemaxettaa2@Est.9.9", "?"],
+        ["child", "2eariysay@Est.9.9", "?"],
+        ["child", "2eariyday@Est.9.9", "?"]
+      ]
+    },
+    {
+      "key": "pparexaneddaataa2@Est.9.7",
+      "name": "Parshandatha",
+      "description": "One of the ten sons of Haman, killed in Susa",
+      "summary": [
+        "One of the ten sons of Haman whom the Jews killed in Susa; at Esther's request they were hanged (Esther 9:7-14)."
+      ]
+    },
+    {
+      "key": "ddalepwon@Est.9.7",
+      "name": "Dalphon",
+      "description": "One of the ten sons of Haman, killed in Susa",
+      "summary": [
+        "One of the ten sons of Haman whom the Jews killed in Susa; at Esther's request they were hanged (Esther 9:7-14)."
+      ]
+    },
+    {
+      "key": "2aseppaataa2@Est.9.7",
+      "name": "Aspatha",
+      "description": "One of the ten sons of Haman, killed in Susa",
+      "summary": [
+        "One of the ten sons of Haman whom the Jews killed in Susa; at Esther's request they were hanged (Esther 9:7-14)."
+      ]
+    },
+    {
+      "key": "ppworaataa2@Est.9.8",
+      "name": "Poratha",
+      "description": "One of the ten sons of Haman, killed in Susa",
+      "summary": [
+        "One of the ten sons of Haman whom the Jews killed in Susa; at Esther's request they were hanged (Esther 9:8-14)."
+      ]
+    },
+    {
+      "key": "2eadaleyaa2@Est.9.8",
+      "name": "Adalia",
+      "description": "One of the ten sons of Haman, killed in Susa",
+      "summary": [
+        "One of the ten sons of Haman whom the Jews killed in Susa; at Esther's request they were hanged (Esther 9:8-14)."
+      ]
+    },
+    {
+      "key": "2eariydaataa2@Est.9.8",
+      "name": "Aridatha",
+      "description": "One of the ten sons of Haman, killed in Susa",
+      "summary": [
+        "One of the ten sons of Haman whom the Jews killed in Susa; at Esther's request they were hanged (Esther 9:8-14)."
+      ]
+    },
+    {
+      "key": "pparemaxettaa2@Est.9.9",
+      "name": "Parmashta",
+      "description": "One of the ten sons of Haman, killed in Susa",
+      "summary": [
+        "One of the ten sons of Haman whom the Jews killed in Susa; at Esther's request they were hanged (Esther 9:9-14)."
+      ]
+    },
+    {
+      "key": "2eariysay@Est.9.9",
+      "name": "Arisai",
+      "description": "One of the ten sons of Haman, killed in Susa",
+      "summary": [
+        "One of the ten sons of Haman whom the Jews killed in Susa; at Esther's request they were hanged (Esther 9:9-14)."
+      ]
+    },
+    {
+      "key": "2eariyday@Est.9.9",
+      "name": "Aridai",
+      "description": "One of the ten sons of Haman, killed in Susa",
+      "summary": [
+        "One of the ten sons of Haman whom the Jews killed in Susa; at Esther's request they were hanged (Esther 9:9-14)."
+      ]
+    },
+    {
+      "key": "wayezaataa2@Est.9.9",
+      "name": "Vaizatha",
+      "description": "One of the ten sons of Haman, killed in Susa",
+      "summary": [
+        "One of the ten sons of Haman whom the Jews killed in Susa; at Esther's request they were hanged (Esther 9:9-14)."
+      ]
+    },
+    {
+      "key": "mehwwmaan@Est.1.10",
+      "name": "Mehuman",
+      "description": "One of the seven eunuchs sent to bring Queen Vashti",
+      "summary": [
+        "One of the seven eunuchs who served before Ahasuerus, whom he sent on the seventh day of his feast to bring Queen Vashti (Esther 1:10-11)."
+      ]
+    },
+    {
+      "key": "bbizzetaa2@Est.1.10",
+      "name": "Biztha",
+      "description": "One of the seven eunuchs sent to bring Queen Vashti",
+      "summary": [
+        "One of the seven eunuchs who served before Ahasuerus, whom he sent on the seventh day of his feast to bring Queen Vashti (Esther 1:10-11)."
+      ]
+    },
+    {
+      "key": "7arebwonaa2@Est.1.10",
+      "name": "Harbona",
+      "description": "One of the seven eunuchs sent to bring Queen Vashti",
+      "summary": [
+        "One of the seven eunuchs who served before Ahasuerus, whom he sent on the seventh day of his feast to bring Queen Vashti (Esther 1:10-11). Harbonah, \"one of the eunuchs before the king\", told the king of Haman's gallows (7:9); TIPNR keeps him as a record apart, and the text does not say whether they are one man."
+      ]
+    },
+    {
+      "key": "7arebwonaa2@Est.7.9",
+      "name": "Harbona",
+      "description": "The eunuch who told the king of the gallows Haman had made for Mordecai",
+      "summary": [
+        "Harbonah, one of the eunuchs before the king, who said, \"Behold, the gallows fifty cubits high which Haman made for Mordecai\"; the king said, \"Hang him on it\" (Esther 7:9). The Harbona of 1:10, one of the seven eunuchs, may be the same man; the text does not say."
+      ]
+    },
+    {
+      "key": "bbigetaa2@Est.1.10",
+      "name": "Bigtha",
+      "description": "One of the seven eunuchs sent to bring Queen Vashti",
+      "summary": [
+        "One of the seven eunuchs who served before Ahasuerus, whom he sent on the seventh day of his feast to bring Queen Vashti (Esther 1:10-11). The text does not say whether he is Bigthan, who plotted against the king (2:21)."
+      ]
+    },
+    {
+      "key": "2eabagetaa2@Est.1.10",
+      "name": "Abagtha",
+      "description": "One of the seven eunuchs sent to bring Queen Vashti",
+      "summary": [
+        "One of the seven eunuchs who served before Ahasuerus, whom he sent on the seventh day of his feast to bring Queen Vashti (Esther 1:10-11)."
+      ]
+    },
+    {
+      "key": "zeetar@Est.1.10",
+      "name": "Zethar",
+      "description": "One of the seven eunuchs sent to bring Queen Vashti",
+      "summary": [
+        "One of the seven eunuchs who served before Ahasuerus, whom he sent on the seventh day of his feast to bring Queen Vashti (Esther 1:10-11)."
+      ]
+    },
+    {
+      "key": "kkarekkas@Est.1.10",
+      "name": "Carkas",
+      "description": "One of the seven eunuchs sent to bring Queen Vashti",
+      "summary": [
+        "One of the seven eunuchs who served before Ahasuerus, whom he sent on the seventh day of his feast to bring Queen Vashti (Esther 1:10-11)."
+      ]
+    },
+    {
+      "key": "kkarexenaa2@Est.1.14",
+      "name": "Carshena",
+      "description": "One of the seven princes of Persia and Media who saw the king's face",
+      "summary": [
+        "One of the seven princes of Persia and Media nearest the king, who saw the king's face and sat first in the kingdom, whom he asked what to do with Vashti (Esther 1:13-15)."
+      ]
+    },
+    {
+      "key": "xeetaar@Est.1.14",
+      "name": "Shethar",
+      "description": "One of the seven princes of Persia and Media who saw the king's face",
+      "summary": [
+        "One of the seven princes of Persia and Media nearest the king, who saw the king's face and sat first in the kingdom, whom he asked what to do with Vashti (Esther 1:13-15)."
+      ]
+    },
+    {
+      "key": "2ademaataa2@Est.1.14",
+      "name": "Admatha",
+      "description": "One of the seven princes of Persia and Media who saw the king's face",
+      "summary": [
+        "One of the seven princes of Persia and Media nearest the king, who saw the king's face and sat first in the kingdom, whom he asked what to do with Vashti (Esther 1:13-15)."
+      ]
+    },
+    {
+      "key": "tarexiyx@Est.1.14",
+      "name": "Tarshish",
+      "description": "One of the seven princes of Persia and Media who saw the king's face",
+      "summary": [
+        "One of the seven princes of Persia and Media nearest the king, who saw the king's face and sat first in the kingdom, whom he asked what to do with Vashti (Esther 1:13-15)."
+      ]
+    },
+    {
+      "key": "maeraes@Est.1.14",
+      "name": "Meres",
+      "description": "One of the seven princes of Persia and Media who saw the king's face",
+      "summary": [
+        "One of the seven princes of Persia and Media nearest the king, who saw the king's face and sat first in the kingdom, whom he asked what to do with Vashti (Esther 1:13-15)."
+      ]
+    },
+    {
+      "key": "maresenaa2@Est.1.14",
+      "name": "Marsena",
+      "description": "One of the seven princes of Persia and Media who saw the king's face",
+      "summary": [
+        "One of the seven princes of Persia and Media nearest the king, who saw the king's face and sat first in the kingdom, whom he asked what to do with Vashti (Esther 1:13-15)."
+      ]
+    },
+    {
+      "key": "memwwkaan@Est.1.14",
+      "name": "Memucan",
+      "description": "One of the seven princes of Persia and Media, who counselled the putting away of Vashti",
+      "summary": [
+        "One of the seven princes of Persia and Media nearest the king (Esther 1:14). He answered that Vashti had wronged not the king only but all the peoples, since every wife would despise her husband, and counselled a decree that she come no more before the king and her place be given to a better (1:16-21)."
+      ]
+    },
+    {
+      "key": "heegee2@Est.2.3",
+      "name": "Hegai",
+      "description": "The king's eunuch, keeper of the women, who favoured Esther",
+      "summary": [
+        "The king's eunuch, keeper of the women in Susa, into whose care the young women were gathered (Esther 2:3, 8). Esther pleased him and obtained his favour; he gave her her ointments and portions and seven maids, and moved her to the best place in the house of the women. She asked for nothing but what he advised when her turn came to go in to the king (2:8-9, 15)."
+      ]
+    },
+    {
+      "key": "xa3axeggaz@Est.2.14",
+      "name": "Shaashgaz",
+      "description": "The king's eunuch, keeper of the concubines",
+      "summary": [
+        "The king's eunuch who kept the concubines, to whose second house each young woman returned after going in to the king (Esther 2:14)."
+      ]
+    },
+    {
+      "key": "bbigetaan@Est.2.21",
+      "name": "Bigthan",
+      "description": "A eunuch of the king who plotted against Ahasuerus and was hanged",
+      "summary": [
+        "One of the king's two eunuchs who kept the door. He and Teresh were angry and sought to lay hands on King Ahasuerus; Mordecai learned of it and told Esther, who told the king in Mordecai's name, and both were hanged (Esther 2:21-23). The record was read to the king the night he could not sleep, where he is called Bigthana (6:2)."
+      ]
+    },
+    {
+      "key": "ttaeraex@Est.2.21",
+      "name": "Teresh",
+      "description": "A eunuch of the king who plotted against Ahasuerus and was hanged",
+      "summary": [
+        "One of the king's two eunuchs who kept the door. He and Bigthan sought to lay hands on King Ahasuerus; Mordecai made it known, and both were hanged (Esther 2:21-23; 6:2)."
+      ]
+    },
+    {
+      "key": "heataake@Est.4.5",
+      "name": "Hathach",
+      "description": "The king's eunuch who carried word between Esther and Mordecai",
+      "summary": [
+        "One of the king's eunuchs, whom the king had appointed to attend Esther. She sent him to Mordecai to learn why he mourned, and he carried back the copy of the decree and Mordecai's charge to go to the king, and her answer (Esther 4:5-10)."
+      ]
+    },
+    {
+      "key": "miteredaat@Ezr.1.8",
+      "name": "Mithredath",
+      "description": "Treasurer of Cyrus, who counted out the temple vessels to Sheshbazzar",
+      "summary": [
+        "Treasurer of Cyrus king of Persia, by whose hand Cyrus brought out the vessels of the house of Yahweh and counted them to Sheshbazzar the prince of Judah (Ezra 1:8)."
+      ]
+    },
+    {
+      "key": "miteredaat@Ezr.4.7",
+      "name": "Mithredath",
+      "description": "One who wrote to Artaxerxes against Jerusalem",
+      "summary": [
+        "In the days of Artaxerxes, Bishlam, Mithredath, Tabeel and the rest of their companions wrote to Artaxerxes king of Persia, in Aramaic (Ezra 4:7)."
+      ]
+    },
+    {
+      "key": "bbixelaam@Ezr.4.7",
+      "name": "Bishlam",
+      "description": "One who wrote to Artaxerxes against Jerusalem",
+      "summary": [
+        "In the days of Artaxerxes, Bishlam, Mithredath, Tabeel and the rest of their companions wrote to Artaxerxes king of Persia, in Aramaic (Ezra 4:7)."
+      ]
+    },
+    {
+      "key": "6aabe2eel@Ezr.4.7",
+      "name": "Tabeel",
+      "description": "One who wrote to Artaxerxes against Jerusalem",
+      "summary": [
+        "In the days of Artaxerxes, Bishlam, Mithredath, Tabeel and the rest of their companions wrote to Artaxerxes king of Persia, in Aramaic (Ezra 4:7)."
+      ]
+    },
+    {
+      "key": "re7wwm@Ezr.4.8",
+      "name": "Rehum",
+      "description": "Rehum the commander, who wrote to Artaxerxes against Jerusalem",
+      "summary": [
+        "Rehum the commander (\"lord of decree\"). He and Shimshai the scribe, with their companions in Samaria and Beyond the River, wrote to Artaxerxes that Jerusalem was a rebellious city, and that if it were built the king would lose his tribute (Ezra 4:8-16). When the king's answer was read before them they went in haste to Jerusalem and stopped the work by force (4:17-23)."
+      ]
+    },
+    {
+      "key": "ximexay@Ezr.4.8",
+      "name": "Shimshai",
+      "description": "Shimshai the scribe, who wrote to Artaxerxes against Jerusalem",
+      "summary": [
+        "The scribe who with Rehum the commander wrote to Artaxerxes against Jerusalem, and when the king's answer came went with him to Jerusalem and stopped the work by force (Ezra 4:8-23)."
+      ]
+    },
+    {
+      "key": "ttattenay@Ezr.5.3",
+      "name": "Tattenai",
+      "description": "Governor Beyond the River, who wrote to Darius about the building of the temple",
+      "summary": [
+        "Governor of the province Beyond the River. He and Shethar-bozenai came to ask who had decreed the building of the house; the eye of God was on the elders, and they did not stop them while he wrote to Darius (Ezra 5:3-17). Darius told him to keep away and to pay the cost from the royal revenue, and he did so diligently (6:6-13)."
+      ]
+    },
+    {
+      "key": "xetar-bbwozenay@Ezr.5.3",
+      "name": "Shethar-bozenai",
+      "description": "An official Beyond the River, with Tattenai at the building of the temple",
+      "summary": [
+        "With Tattenai the governor Beyond the River he questioned the builders of the house of God and wrote to Darius; when the king answered, they carried out his decree diligently (Ezra 5:3-6; 6:6, 13)."
+      ]
+    },
+    {
+      "key": "saneballa6@Neh.2.10",
+      "name": "Sanballat",
+      "description": "Sanballat the Horonite, who opposed Nehemiah's building of the wall",
+      "summary": [
+        "Sanballat the Horonite was grieved that a man had come to seek the welfare of Israel, and with Tobiah and Geshem mocked Nehemiah: \"Will you rebel against the king?\" (Nehemiah 2:10, 19). He raged and mocked the feeble Jews before his brothers and the army of Samaria, and plotted with the others to fight against Jerusalem (4:1-8).",
+        "He and Geshem four times asked Nehemiah to meet them in the plain of Ono, meaning him harm, and sent an open letter saying the Jews meant to rebel and make him king; Tobiah and Sanballat hired Shemaiah to make him afraid (Nehemiah 6:1-14).",
+        "A son of Joiada son of Eliashib the high priest was his son-in-law, and Nehemiah chased him away (Nehemiah 13:28)."
+      ]
+    },
+    {
+      "key": "6wobiyyaahww@Neh.2.10",
+      "name": "Tobiah",
+      "description": "Tobiah the Ammonite servant, who opposed Nehemiah and had a chamber in the temple",
+      "summary": [
+        "Tobiah the servant, the Ammonite, who with Sanballat and Geshem was grieved at Nehemiah's coming and mocked the work: \"if a fox goes up on it, he will break down their stone wall\" (Nehemiah 2:10, 19; 4:3, 7-8).",
+        "He was son-in-law of Shecaniah son of Arah, and his son Jehohanan had married the daughter of Meshullam son of Berechiah; many in Judah were sworn to him, and the nobles exchanged letters with him and spoke of his good deeds to Nehemiah (Nehemiah 6:17-19). With Sanballat he hired Shemaiah to make Nehemiah afraid (6:12-14).",
+        "Eliashib the priest, who was related to him, prepared him a great chamber in the courts of the house of God; Nehemiah threw out all his household goods and had the chambers cleansed (Nehemiah 13:4-9)."
+      ]
+    },
+    {
+      "key": "ggaexaem@Neh.2.19",
+      "name": "Geshem",
+      "description": "Geshem the Arab, who opposed Nehemiah's building of the wall",
+      "summary": [
+        "Geshem the Arab, who with Sanballat and Tobiah mocked Nehemiah's building (Nehemiah 2:19). He and Sanballat asked Nehemiah to meet them at Ono, meaning him harm (6:1-2), and the open letter said that \"Gashmu says it\", that the Jews meant to rebel (6:6)."
+      ]
+    },
+    {
+      "key": "yehwo7aanaan@Neh.6.18",
+      "name": "Jehohanan",
+      "note": "TIPNR made Shecaniah's daughter, Tobiah's wife, his mother. Nehemiah 6:18 calls him Tobiah's son and Tobiah Shecaniah's son-in-law, without saying he is her son; the link is marked uncertain.",
+      "description": "Son of Tobiah the Ammonite, married to the daughter of Meshullam",
+      "summary": [
+        "Son of Tobiah the Ammonite. He had married the daughter of Meshullam son of Berechiah, one of the builders of the wall, and so many in Judah were bound to Tobiah (Nehemiah 6:17-18)."
+      ],
+      "unlink": [["mother", "daughter-of-shecaniah@Neh.6.18"]],
+      "link": [["mother", "daughter-of-shecaniah@Neh.6.18", "?"]]
+    },
+    {
+      "key": "daughter-of-shecaniah@Neh.6.18",
+      "name": "daughter of Shecaniah",
+      "note": "TIPNR made her the mother of Tobiah's son Jehohanan; the text does not say whose son he was, and the link is marked uncertain.",
+      "description": "Daughter of Shecaniah son of Arah, wife of Tobiah the Ammonite",
+      "summary": [
+        "Tobiah the Ammonite was the son-in-law of Shecaniah son of Arah, so that many in Judah were sworn to him (Nehemiah 6:18)."
+      ],
+      "unlink": [["child", "yehwo7aanaan@Neh.6.18"]],
+      "link": [["child", "yehwo7aanaan@Neh.6.18", "?"]]
+    },
+    {
+      "key": "daughter-of-meshullam@Neh.6.18",
+      "name": "daughter of Meshullam",
+      "description": "Daughter of Meshullam son of Berechiah, wife of Tobiah's son Jehohanan",
+      "summary": [
+        "Daughter of Meshullam son of Berechiah, taken as wife by Jehohanan the son of Tobiah the Ammonite (Nehemiah 6:18)."
+      ]
+    },
+    {
+      "key": "daughter-of-sanballat@Neh.13.28",
+      "name": "daughter of Sanballat",
+      "description": "Daughter of Sanballat the Horonite, married to a grandson of Eliashib the high priest",
+      "summary": [
+        "One of the sons of Joiada, son of Eliashib the high priest, was son-in-law to Sanballat the Horonite; Nehemiah chased him away for defiling the priesthood (Nehemiah 13:28-29)."
+      ]
     }
   ]
 }
