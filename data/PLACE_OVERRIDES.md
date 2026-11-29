@@ -264,8 +264,15 @@ drawn only from where the Hiddekel meets it, below Hasankeyf, not from its
 head at Lake Hazar; its pin stays OpenBible.info's, so it keeps its place in
 the later books. The Euphrates, met at its head, is drawn whole. The Euphrates and the Tigris keep
 OpenBible.info's pins and courses below the junction, and the Tigris its
-photograph, so they keep their places in the later books.
+photograph, so they keep their places in the later books. Every head goes on
+to the sea: the Pishon by the Rioni to the Black Sea, the Gihon by the Araxes
+and then the Kura to the Caspian, and the Euphrates and the Hiddekel, once
+they meet at Qurna, by the Shatt al-Arab to the Gulf, on Natural Earth's
+courses (ne_10m_rivers_lake_centerlines, v5.1.2). These lower channels are
+today's: Strabo has the Araxes reach the Caspian by its own mouth, and the
+Euphrates and the Tigris reached the sea apart.
 
 The places page's "Eden and the ark" chip shows these places alone: Eden, the
-garden, the four rivers, Havilah and Cush, Ararat, the resting place of the ark, and Noah's
-altar, vineyard and tomb, on the Armenian highlands.
+garden, the four rivers, Havilah and Cush, Assyria, which the Hiddekel goes
+east of (2:14), Ararat, the resting place of the ark, and Noah's altar,
+vineyard and tomb, on the Armenian highlands and the land below them.
