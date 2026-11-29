@@ -20,6 +20,10 @@ Each entry of `people` amends one TIPNR record, a person or other named thing
   this one from the others: whose son, of which line.
 - `summary`, if given, replaces TIPNR's: a list of lines, each a sentence or
   two of what the text says, with the verses that say it.
+- `category`, if given, replaces TIPNR's class of the record: `Male`,
+  `Female` or `Group` for a person, or one of its classes of other things
+  (`Musical`, `Other`, `Star`, `Supernatural`, `Time`, `Title`). The app
+  shows it on the name's page.
 - `names`, if given, replace the other names the record goes by (see below):
   each a `name`, a `kind` and a `note` saying where the text gives the name
   and on what the identification rests. An empty list says it has none.
@@ -36,6 +40,13 @@ Each entry of `people` amends one TIPNR record, a person or other named thing
   and linking it again. A build fails if a link to drop is not there, or one
   to add already is.
 
+`drops`, beside `people`, remove records the text has no person for: the
+generations and wives TIPNR infers to make its tree join up. Each names the
+record by `key` and `name`, with a `note` of why. Nothing may still link to a
+dropped record, be amended in `people`, or have a word tagged as it: unlink it
+on the other side, and retag its words, first. Haqor's records need not be
+TIPNR's, one for one.
+
 `retags`, beside `people`, move words TIPNR tags to the wrong record. Each
 names the record tagged (`from`, with its `name`), the verses (`refs`), and
 the record the words name instead (`to`); without `to` the words are left
@@ -43,7 +54,8 @@ naming no one, where Haqor has no record of the one they name. `note` says
 why.
 
 A build fails if an entry's key matches no record, its name differs, it amends
-nothing, a link names an unknown relation, flag or record, another name has
+nothing, a link names an unknown relation, flag or record, a category is
+unknown or the one the record has, a drop is still linked to, another name has
 an unknown kind or is the record's own, any record's other name is without a
 note, or a retag names a verse with no word of its record.
 
@@ -112,6 +124,7 @@ name is left out and the verse retagged:
   which is Jehoahaz (2 Kings 23:30-34); and Jehoahaz was younger than
   Jehoiakim, the second son (2 Kings 23:31, 36). Both Shallum verses now name
   Jehoahaz; Shallum's own record is left, without links, pointing to him.
+  The wife TIPNR inferred for Josiah as Shallum's mother is dropped.
 - **Eshek** (1 Chronicles 8:39) was tagged as Eleasah; he is the brother of
   Azel, Eleasah's son.
 - **Ephron** (2 Chronicles 13:19, written Ephrain), a town, was tagged as
@@ -227,7 +240,7 @@ lines down to Joseph and Mary, Matthew's from Solomon and Luke's from Nathan.
 - **Matthan and Jacob** had nine unnamed generations put between them,
   "inferred from the number of generations in Luke 3". Matthew 1:15 says
   "Matthan fathered Jacob", and 1:17 counts the generations. Jacob is linked
-  as Matthan's son, and the nine records are left without links.
+  as Matthan's son, and the nine records are dropped.
 - **Jeconiah's sons** are the seven of 1 Chronicles 3:17-18. TIPNR made
   Shealtiel his son uncertainly and the other six sons of Shealtiel; Matthew
   1:12 says Jeconiah fathered Shealtiel, and the list is headed "the sons of
@@ -243,8 +256,8 @@ lines down to Joseph and Mary, Matthew's from Solomon and Luke's from Nathan.
   unnamed wife it makes Elizabeth's sister, with Salome a second daughter.
   Luke 3:23 writes "Joseph, of Heli". Heli is kept as Mary's father, marked
   uncertain, since Jesus is of David's seed according to the flesh (Romans
-  1:3) and Luke's line is the one that could be hers; the wife and Salome
-  are removed. Salome stays Mary's sister, uncertainly (John 19:25 beside
+  1:3) and Luke's line is the one that could be hers; the wife is dropped,
+  and Salome is no daughter of his. Salome stays Mary's sister, uncertainly (John 19:25 beside
   Mark 15:40).
 - **Alphaeus** was an uncertain son of Jacob and brother of Joseph. That is
   Hegesippus on Clopas (Eusebius, Church History 3.11), with Clopas taken for
@@ -288,8 +301,7 @@ parents, and the house of Saul with Abner.
   Ithamar the text gives: Abiathar, of Eli's line (1 Samuel 14:3; 22:20), was
   put out to fulfil the word against Eli's house (1 Kings 2:27), and his son
   Ahimelech is "of the sons of Ithamar" (1 Chronicles 24:3, 6). Eli is linked
-  to Ithamar as an ancestor (flag `a`), and the four records are left without
-  links.
+  to Ithamar as an ancestor (flag `a`), and the four records are dropped.
 - **Ehud** was made a son of Benjamin's son Gera. He is "the son of Gera, the
   Benjamite" (Judges 3:15), of that clan; Gera is linked as an ancestor. The
   five "sons of Ehud" of 1 Chronicles 8:6-7, where the name is written with
@@ -304,6 +316,5 @@ parents, and the house of Saul with Abner.
   and for Abiel. The links are marked uncertain; the record itself is still
   one, with Jeiel given as a name Abiel perhaps bears.
 - **Abimelech** is called a judge by TIPNR; the lords of Shechem made him
-  king (Judges 9:6). **Lappidoth** is classed a woman; Deborah is his wife
-  (Judges 4:4). The descriptions say so, though the record's category
-  cannot be amended here.
+  king (Judges 9:6), and his description says so. **Lappidoth** was classed a
+  woman; Deborah is his wife (Judges 4:4), and his category is amended.

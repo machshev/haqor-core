@@ -9,6 +9,23 @@
     { "from": "Obed-edom@2Sa.6.10", "name": "Obed-edom", "refs": ["1Ch.25.17"], "note": "Shimei, on whom the tenth lot fell. 1 Chronicles 25:3 counts six sons of Jeduthun and names five; TIPNR supplies Obed-edom, a son of Jeduthun in 16:38, as the sixth and calls him Shimei. The text does not." },
     { "from": "Meshullam@1Ch.9.12", "name": "Meshullam", "to": "Jahzerah@1Ch.9.12", "refs": ["Neh.11.13"], "note": "Ahzai stands next after Azarel (Adiel), where 1 Chronicles 9:12 has Jahzerah; Nehemiah's list has no Meshullam here." }
   ],
+  "drops": [
+    { "key": "Unnamed#1@Mat.1.15", "name": "Unnamed#1", "note": "One of nine generations TIPNR inferred between Matthan and Jacob 'from the number of generations in Luke 3'. Matthew 1:15 says Matthan fathered Jacob, and 1:17 counts the generations." },
+    { "key": "Unnamed#2@Mat.1.15", "name": "Unnamed#2", "note": "See Unnamed#1@Mat.1.15." },
+    { "key": "Unnamed#3@Mat.1.15", "name": "Unnamed#3", "note": "See Unnamed#1@Mat.1.15." },
+    { "key": "Unnamed#4@Mat.1.15", "name": "Unnamed#4", "note": "See Unnamed#1@Mat.1.15." },
+    { "key": "Unnamed#5@Mat.1.15", "name": "Unnamed#5", "note": "See Unnamed#1@Mat.1.15." },
+    { "key": "Unnamed#6@Mat.1.15", "name": "Unnamed#6", "note": "See Unnamed#1@Mat.1.15." },
+    { "key": "Unnamed#7@Mat.1.15", "name": "Unnamed#7", "note": "See Unnamed#1@Mat.1.15." },
+    { "key": "Unnamed#8@Mat.1.15", "name": "Unnamed#8", "note": "See Unnamed#1@Mat.1.15." },
+    { "key": "Unnamed#9@Mat.1.15", "name": "Unnamed#9", "note": "See Unnamed#1@Mat.1.15." },
+    { "key": "Unnamed#1@1Ki.2.27", "name": "Unnamed#1", "note": "One of four generations TIPNR inferred between Ithamar and Eli. Eli's father is not named; Eli is linked to Ithamar as an ancestor." },
+    { "key": "Unnamed#2@1Ki.2.27", "name": "Unnamed#2", "note": "See Unnamed#1@1Ki.2.27." },
+    { "key": "Unnamed#3@1Ki.2.27", "name": "Unnamed#3", "note": "See Unnamed#1@1Ki.2.27." },
+    { "key": "Unnamed#4@1Ki.2.27", "name": "Unnamed#4", "note": "See Unnamed#1@1Ki.2.27." },
+    { "key": "wife_of_Heli@Luk.1.5", "name": "wife of Heli", "note": "A wife TIPNR inferred for Heli, as mother of Mary and sister of Elizabeth, from Mary being Elizabeth's relative (Luke 1:36). No verse names Mary's mother." },
+    { "key": "a_wife_of_Josiah@1Ch.3.15", "name": "a wife of Josiah", "note": "A wife TIPNR inferred for Josiah as mother of Shallum, whom it kept apart from Jehoahaz. Shallum is Jehoahaz, the son of Hamutal (Jeremiah 22:11; 2 Kings 23:31)." }
+  ],
   "people": [
     {
       "key": "Adam@Gen.2.19",
@@ -1548,9 +1565,8 @@
         "He went out against Pharaoh Neco at Megiddo and was killed; Jeremiah lamented him (2 Kings 23:29-30; 2 Chronicles 35:20-25).",
         "His sons were Johanan the firstborn, Jehoiakim, Zedekiah, and Shallum, who is Jehoahaz (1 Chronicles 3:15). Three of them reigned, and his grandson Jehoiachin; Matthew passes from Josiah to \"Jeconiah and his brothers\" (Matthew 1:11)."
       ],
-      "unlink": [["child", "Shallum@1Ch.3.15"]]
+      "unlink": [["child", "Shallum@1Ch.3.15"], ["partner", "a_wife_of_Josiah@1Ch.3.15"]]
     },
-    { "key": "a_wife_of_Josiah@1Ch.3.15", "name": "a wife of Josiah", "unlink": [["child", "Shallum@1Ch.3.15"]] },
     { "key": "Shallum@1Ch.3.15", "name": "Shallum", "note": "He is Jehoahaz (Jeremiah 22:11); the verse is tagged to Jehoahaz's record, and this one is left without links.", "description": "Josiah's fourth son, who reigned as Jehoahaz: see Jehoahaz", "summary": ["Josiah's fourth son (1 Chronicles 3:15). He is King Jehoahaz: \"Shallum the son of Josiah, king of Judah, who reigned in place of Josiah his father\" (Jeremiah 22:11; 2 Kings 23:30-34). What the text says of him is under Jehoahaz."], "names": [{"name": "Jehoahaz", "kind": "also", "note": "the name he reigned under (2 Kings 23:30; Jeremiah 22:11)"}], "links": [] },
     { "key": "Jahzerah@1Ch.9.12", "name": "Jahzerah", "names": [{"name": "Ahzai", "kind": "also", "note": "Nehemiah 11:13, \"Azarel, the son of Ahzai, the son of Meshillemoth, the son of Immer\", where the same list of priests in 1 Chronicles 9:12 has \"Adiel, the son of Jahzerah, the son of Meshullam, the son of Meshillemith, the son of Immer\""}] },
     { "key": "Amnon@2Sa.3.2", "name": "Amnon", "description": "David's firstborn, by Ahinoam of Jezreel; killed by Absalom's men for forcing Tamar" },
@@ -1585,7 +1601,7 @@
     { "key": "Eliphelet@2Sa.5.16", "name": "Eliphelet", "description": "Son of David, born in Jerusalem; the last named" },
     { "key": "Nogah@1Ch.3.7", "name": "Nogah", "description": "Son of David, born in Jerusalem; named in Chronicles only" },
     { "key": "Jerimoth@2Ch.11.18", "name": "Jerimoth", "note": "TIPNR gave him David's Jerusalem wives for a mother, uncertainly. He is in none of the lists of David's sons, and the text names no mother; the link is removed.", "description": "Son of David, named only as father of Rehoboam's wife Mahalath", "unlink": [["mother", "Jerusalem_wives@2Sa.5.13"]] },
-    { "key": "Jerusalem_wives@2Sa.5.13", "name": "Jerusalem wives", "unlink": [["child", "Jerimoth@2Ch.11.18"]] },
+    { "key": "Jerusalem_wives@2Sa.5.13", "name": "Jerusalem wives", "note": "The wives David took in Jerusalem (2 Samuel 5:13), whom TIPNR classes as one woman.", "category": "Group", "description": "The wives and concubines David took in Jerusalem, mothers of his sons born there", "unlink": [["child", "Jerimoth@2Ch.11.18"]] },
     { "key": "Tamar@2Sa.14.27", "name": "Tamar", "note": "TIPNR made her the wife of Uriel of Gibeah and mother of Rehoboam's wife Maacah, to join 'Maacah the daughter of Absalom' (2 Chronicles 11:20) with 'Micaiah the daughter of Uriel' (13:2). No verse says so; both links are marked uncertain.", "description": "Absalom's only daughter, a woman fair to look on", "unlink": [["partner", "Uriel@2Ch.13.2"], ["child", "Maacah@1Ki.15.2"]], "link": [["partner", "Uriel@2Ch.13.2", "?"], ["child", "Maacah@1Ki.15.2", "?"]] },
     { "key": "Uriel@2Ch.13.2", "name": "Uriel", "description": "Man of Gibeah; father of Micaiah (Maacah), the mother of King Abijah", "unlink": [["partner", "Tamar@2Sa.14.27"]], "link": [["partner", "Tamar@2Sa.14.27", "?"]] },
     { "key": "Taphath@1Ki.4.11", "name": "Taphath", "description": "Daughter of Solomon; wife of Ben-abinadab, his officer over Naphoth-dor" },
@@ -1780,15 +1796,6 @@
     { "key": "Abiud@Mat.1.13", "name": "Abiud", "description": "Son of Zerubbabel and father of Eliakim, in Matthew's line from Zerubbabel to Joseph" },
     { "key": "Matthan@Mat.1.15", "name": "Matthan", "note": "TIPNR put nine unnamed generations between him and Jacob, 'inferred from the number of generations in Luke 3'. Matthew 1:15 says 'Matthan fathered Jacob', and 1:17 counts the generations. Jacob is linked as his son.", "description": "Son of Eleazar and father of Jacob, the grandfather of Joseph, in Matthew's line", "links": [["father", "Eleazar@Mat.1.15", ""], ["child", "Jacob@Mat.1.15", ""]] },
     { "key": "Jacob@Mat.1.15", "name": "Jacob", "note": "TIPNR made him the son of the last of nine unnamed generations after Matthan (see Matthan), and gave him a second son, Alphaeus, uncertainly. That rests on Hegesippus, who says Clopas was the brother of Joseph (Eusebius, Church History 3.11), and on Clopas being Alphaeus; no verse says either.", "description": "Son of Matthan; father of Joseph the husband of Mary", "links": [["father", "Matthan@Mat.1.15", ""], ["child", "Joseph@Mat.1.16", ""]] },
-    { "key": "Unnamed#1@Mat.1.15", "name": "Unnamed#1", "note": "A generation TIPNR inferred between Matthan and Jacob, which Matthew 1:15 does not have (see Matthan). Left without links.", "links": [] },
-    { "key": "Unnamed#2@Mat.1.15", "name": "Unnamed#2", "note": "See Unnamed#1.", "links": [] },
-    { "key": "Unnamed#3@Mat.1.15", "name": "Unnamed#3", "note": "See Unnamed#1.", "links": [] },
-    { "key": "Unnamed#4@Mat.1.15", "name": "Unnamed#4", "note": "See Unnamed#1.", "links": [] },
-    { "key": "Unnamed#5@Mat.1.15", "name": "Unnamed#5", "note": "See Unnamed#1.", "links": [] },
-    { "key": "Unnamed#6@Mat.1.15", "name": "Unnamed#6", "note": "See Unnamed#1.", "links": [] },
-    { "key": "Unnamed#7@Mat.1.15", "name": "Unnamed#7", "note": "See Unnamed#1.", "links": [] },
-    { "key": "Unnamed#8@Mat.1.15", "name": "Unnamed#8", "note": "See Unnamed#1.", "links": [] },
-    { "key": "Unnamed#9@Mat.1.15", "name": "Unnamed#9", "note": "See Unnamed#1.", "links": [] },
     {
       "key": "Shealtiel@Luk.3.27",
       "name": "Shealtiel",
@@ -1820,7 +1827,6 @@
       ],
       "links": [["father", "Matthat@Luk.3.24", ""], ["child", "Mary@Mat.1.16", "?"]]
     },
-    { "key": "wife_of_Heli@Luk.1.5", "name": "wife of Heli", "note": "A wife TIPNR inferred for Heli, as mother of Mary and sister of Elizabeth, from Mary being Elizabeth's relative (Luke 1:36). No verse names Mary's mother. Left without links.", "links": [] },
     { "key": "father_of_Elizabeth@Luk.1.5", "name": "father of Elizabeth", "unlink": [["child", "wife_of_Heli@Luk.1.5"]] },
     { "key": "Salome@Mat.20.20", "name": "Salome", "note": "TIPNR made her a daughter of Heli and his unnamed wife (see Heli). She is left as Mary's sister, uncertainly, which rests on reading John 19:25 beside Mark 15:40.", "unlink": [["father", "Heli@Luk.3.23"], ["mother", "wife_of_Heli@Luk.1.5"]] },
     {
@@ -1951,10 +1957,6 @@
       ]
     },
     { "key": "Ithamar@Exo.6.23", "name": "Ithamar", "note": "TIPNR hung four unnamed generations from him down to Eli, 'inferred from 1 Kings 2:27'. Eli's father is not named; Eli is linked to him as an ancestor instead (see Eli).", "description": "Youngest son of Aaron; priest over the Levites' work on the tabernacle, and ancestor of Eli's house", "unlink": [["child", "Unnamed#1@1Ki.2.27"]] },
-    { "key": "Unnamed#1@1Ki.2.27", "name": "Unnamed#1", "note": "A generation TIPNR inferred between Ithamar and Eli. Eli is linked to Ithamar as an ancestor (see Eli); left without links.", "links": [] },
-    { "key": "Unnamed#2@1Ki.2.27", "name": "Unnamed#2", "note": "See Unnamed#1.", "links": [] },
-    { "key": "Unnamed#3@1Ki.2.27", "name": "Unnamed#3", "note": "See Unnamed#1.", "links": [] },
-    { "key": "Unnamed#4@1Ki.2.27", "name": "Unnamed#4", "note": "See Unnamed#1.", "links": [] },
     { "key": "daughter_of_Putiel@Exo.6.25", "name": "daughter of Putiel", "description": "One of the daughters of Putiel; wife of Eleazar, mother of Phinehas" },
     {
       "key": "Phinehas@Exo.6.25",
@@ -2021,7 +2023,7 @@
     { "key": "Ahihud@1Ch.8.7", "name": "Ahihud", "description": "Benjamite of the house of Ehud at Geba, brother of Uzza", "unlink": [["father", "Ehud@Jdg.3.15"]], "link": [["father", "Ehud@Jdg.3.15", "?"]] },
     { "key": "Anath@Jdg.3.31", "name": "Anath", "description": "Named as the parent of Shamgar the judge" },
     { "key": "Shamgar@Jdg.3.31", "name": "Shamgar", "description": "Son of Anath; he struck six hundred Philistines with an ox goad, and saved Israel" },
-    { "key": "Lappidoth@Jdg.4.4", "name": "Lappidoth", "note": "TIPNR classes Lappidoth as a woman; Deborah is 'the wife of Lappidoth' (Judges 4:4).", "description": "Husband of Deborah the prophetess" },
+    { "key": "Lappidoth@Jdg.4.4", "name": "Lappidoth", "note": "TIPNR classes Lappidoth as a woman, which the category amends; Deborah is 'the wife of Lappidoth' (Judges 4:4).", "category": "Male", "description": "Husband of Deborah the prophetess" },
     {
       "key": "Deborah@Jdg.4.4",
       "name": "Deborah",

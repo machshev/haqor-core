@@ -698,7 +698,8 @@ pub fn build_names(
         }
     }
     let (splits, added_words) = amend_records(place_overrides, &mut records)?;
-    let (amended, retags) = crate::person_overrides::amend(person_overrides, &mut records)?;
+    let (amended, retags, dropped) =
+        crate::person_overrides::amend(person_overrides, &mut records)?;
     let founders = link_lands(place_overrides, &mut records)?;
     // No other name is taken from TIPNR unread: each says where the text
     // gives it.
@@ -751,6 +752,16 @@ pub fn build_names(
                         Some(to) => entity = to,
                         None => continue,
                     }
+                }
+                // A dropped record is no one: a word naming it would name
+                // nothing.
+                if let Some(gone) = dropped.iter().find(|d| d.id == entity) {
+                    bail!(
+                        "{} drops {}, which a word of verse {reference} is tagged as: \
+                         retag it first",
+                        person_overrides.display(),
+                        gone.key
+                    );
                 }
                 if let Some(split) = splits
                     .iter()
@@ -1703,6 +1714,19 @@ mod tests {
         let ehud = links("Ehud", "%left-handed Benjamite%");
         assert_eq!(ehud[0], ("father".into(), "Gera".into(), "a".into()));
         assert!(ehud[1..].iter().all(|l| l.2 == "?"), "{ehud:?}");
+        // The generations TIPNR inferred are no one's record, and Deborah's
+        // husband is a man.
+        assert_eq!(
+            count("SELECT count(*) FROM name_entity WHERE name LIKE 'Unnamed#%'"),
+            0
+        );
+        assert_eq!(
+            count(
+                "SELECT count(*) FROM name_entity WHERE name = 'Lappidoth' \
+                 AND category = 'Male'"
+            ),
+            1
+        );
         // Every descendant of David that TIPNR records is described by hand.
         assert_eq!(
             count(
