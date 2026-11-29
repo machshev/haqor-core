@@ -61,7 +61,11 @@ note, or a retag names a verse with no word of its record.
 
 Say what the text says and cite it. A tradition the text does not carry may be
 named as one, with its source, where a reader is likely to meet it; it is not
-recorded as a link.
+recorded as a link. Josephus is the exception for people and events in or near
+his own lifetime (the Herods, the governors, the high priests of the first
+century): what he records of them is kept as a link, with the passage cited,
+unless he plainly passes on hearsay. Of far earlier history (Maacah, the
+mother of Abijah) he is a tradition like any other.
 
 ## Other names
 
@@ -336,11 +340,12 @@ and Ephesus.
   said; her link to Eunice is uncertain.
 - **The Herods**: the text gives Herod the king a son Archelaus (Matthew
   2:22), and Herod the tetrarch his brothers Philip, the husband of Herodias
-  (Mark 6:17) and the tetrarch of Ituraea (Luke 3:1). TIPNR's other links,
-  Herod the Great as father of the tetrarchs, Herodias as sister of the Herod
-  of Acts 12, Agrippa as his son, and Philip as father of Herodias's
-  daughter, are Josephus's, and marked uncertain. Her daughter's name,
-  Salome, is Josephus's too: the text calls her "the daughter of Herodias".
+  (Mark 6:17) and the tetrarch of Ituraea (Luke 3:1). The rest of the family
+  is Josephus's, and kept: Herod the Great as father of the tetrarchs
+  (Antiquities 17.1.3), Herodias as sister of the Herod of Acts 12 and mother
+  of Salome, who married Philip the tetrarch (18.5.4), and Agrippa, Bernice
+  and Drusilla as that Herod's children (19.9.1). The text calls Salome only
+  "the daughter of Herodias".
 - **Salome** at the cross (Mark 15:40) and **the mother of Zebedee's sons**
   (Matthew 27:56) are one record in TIPNR; her links to James and John are
   uncertain. So are Matthew's to James and Joses, which rest on Levi's father

@@ -2401,15 +2401,15 @@
     {
       "key": "agrippas@Act.25.13",
       "name": "Agrippa",
-      "note": "TIPNR made him the son of Herod Agrippa I (Acts 12), from Josephus; the text does not say whose son he was. The link is marked uncertain.",
+      "note": "The text does not say whose son he was. Josephus, who knew him, makes him the son of the Herod of Acts 12 and the brother of Bernice and Drusilla (Antiquities 19.9.1; 20.7.1-3), and those links are kept.",
       "description": "King Agrippa, who heard Paul at Caesarea with Bernice",
       "summary": [
         "King Agrippa came to Caesarea with Bernice to greet Festus, who laid Paul's case before him (Acts 25:13-22).",
         "Paul made his defence before him, and he said, \"In a short time you would persuade me to be a Christian\" (Acts 26:1-29, 28).",
         "\"This man could have been set free if he had not appealed to Caesar\" (Acts 26:32).",
-        "The text does not say whose son he was. Josephus makes him the son of the Herod of Acts 12 and the brother of Bernice and Drusilla."
+        "Josephus, who knew him, calls him Agrippa the son of Agrippa, the Herod of Acts 12, and the brother of Bernice and Drusilla (Antiquities 19.9.1; 20.7.1-3)."
       ],
-      "links": [["father", "hrwdhs@Act.12.1", "?"]]
+      "links": [["father", "hrwdhs@Act.12.1", ""], ["sibling", "bernikh@Act.25.13", ""], ["sibling", "drousilla@Act.24.24", ""]]
     },
     { "key": "alecandros@1Ti.1.20", "name": "Alexander", "description": "Who with Hymenaeus made shipwreck of the faith, and Paul delivered to Satan" },
     { "key": "alecandros@Act.19.33", "name": "Alexander", "description": "Jew of Ephesus put forward to speak to the crowd in the theatre" },
@@ -2493,12 +2493,12 @@
     {
       "key": "arxelaos@Mat.2.22",
       "name": "Archelaus",
-      "note": "TIPNR made the other sons it gives Herod his brothers outright; only his father Herod is in the text (Matthew 2:22). The brothers are marked uncertain.",
+      "note": "His father Herod is in the text (Matthew 2:22); his brothers Herod the tetrarch and Philip are Josephus's (Antiquities 17.1.3; 17.8.1), and kept.",
       "description": "Son of Herod, who reigned over Judea after him",
       "summary": [
         "\"Archelaus reigned over Judea in place of his father Herod\". Joseph was afraid to go there, and went to Galilee (Matthew 2:22)."
       ],
-      "links": [["father", "hrwdhs@Mat.2.1", ""], ["sibling", "hrwdhs@Mat.14.1", "?"], ["sibling", "filippos@Mat.14.3", "?"], ["sibling", "filippos@Luk.3.1", "?"]]
+      "links": [["father", "hrwdhs@Mat.2.1", ""], ["sibling", "hrwdhs@Mat.14.1", ""], ["sibling", "filippos@Mat.14.3", ""], ["sibling", "filippos@Luk.3.1", ""]]
     },
     { "key": "arxippos@Col.4.17", "name": "Archippus", "description": "\"Our fellow soldier\", told to fulfil the ministry he received in the Lord" },
     { "key": "aretas@2Co.11.32", "name": "Aretas", "description": "King, whose governor at Damascus guarded the city to seize Paul" },
@@ -2544,7 +2544,7 @@
     },
     { "key": "barqolomaios@Mat.10.3", "name": "Bartholomew", "description": "One of the twelve apostles, named with Philip" },
     { "key": "bartimaios@Mrk.10.46", "name": "Bartimaeus", "description": "Blind beggar of Jericho, son of Timaeus, healed by Jesus" },
-    { "key": "bernikh@Act.25.13", "name": "Bernice", "description": "Who came with King Agrippa to Caesarea and heard Paul" },
+    { "key": "bernikh@Act.25.13", "name": "Bernice", "note": "Josephus makes her the daughter of the Herod of Acts 12 and the sister of Agrippa and Drusilla (Antiquities 19.9.1; 20.7.3).", "description": "Sister of King Agrippa, with whom she came to Caesarea and heard Paul", "link": [["father", "hrwdhs@Act.12.1", ""], ["sibling", "agrippas@Act.25.13", ""], ["sibling", "drousilla@Act.24.24", ""]] },
     { "key": "blastos@Act.12.20", "name": "Blastus", "description": "King Herod's chamberlain, won over by the men of Tyre and Sidon" },
     {
       "key": "kaiafas@Mat.26.3",
@@ -2580,7 +2580,7 @@
     { "key": "dhmhtrios@Act.19.24", "name": "Demetrius", "description": "Silversmith of Ephesus who stirred up the riot against Paul" },
     { "key": "dionusios@Act.17.34", "name": "Dionysius", "description": "The Areopagite, who believed after Paul spoke at Athens" },
     { "key": "diotrefhs@3Jn.1.9", "name": "Diotrephes", "description": "Who loved to be first in the church, and would not receive John's brothers" },
-    { "key": "drousilla@Act.24.24", "name": "Drusilla", "description": "A Jewess, wife of Felix, who heard Paul with him" },
+    { "key": "drousilla@Act.24.24", "name": "Drusilla", "note": "Josephus makes her the daughter of the Herod of Acts 12 and the sister of Agrippa and Bernice, married to Felix (Antiquities 19.9.1; 20.7.2).", "description": "A Jewess, daughter of King Herod Agrippa; wife of Felix, who heard Paul with him", "link": [["father", "hrwdhs@Act.12.1", ""], ["sibling", "agrippas@Act.25.13", ""], ["sibling", "bernikh@Act.25.13", ""]] },
     {
       "key": "elisabet@Luk.1.5a",
       "name": "Elizabeth",
@@ -2644,52 +2644,52 @@
     {
       "key": "hrwdhs@Act.12.1",
       "name": "Herod",
-      "note": "TIPNR made Herodias his sister and Agrippa his son, from Josephus. The text gives him neither; both are marked uncertain.",
+      "note": "The text gives him no family. Josephus, a boy when he died, makes him Agrippa, the brother of Herodias and the father of Agrippa, Bernice and Drusilla (Antiquities 18.5.4; 19.9.1); the links are kept.",
       "description": "King Herod who killed James and imprisoned Peter, and was struck down at Caesarea",
       "summary": [
         "Herod the king laid hands on some of the church; he killed James the brother of John with the sword, and imprisoned Peter, whom an angel set free (Acts 12:1-11).",
         "At Caesarea, in royal robes, he spoke to the people, who shouted, \"The voice of a god and not of a man\". An angel of the Lord struck him because he did not give God the glory, and he was eaten by worms and died (Acts 12:20-23).",
-        "The text does not give his family. Josephus calls him Agrippa, grandson of Herod the Great and brother of Herodias, and father of the Agrippa of Acts 25."
+        "Josephus names him Agrippa, grandson of Herod the Great, brother of Herodias, and father of Agrippa, Bernice and Drusilla; his account of the death at Caesarea agrees with Luke's (Antiquities 18.5.4; 19.8.2; 19.9.1)."
       ],
-      "links": [["sibling", "hrwdias@Mat.14.3", "?"], ["child", "agrippas@Act.25.13", "?"]]
+      "links": [["sibling", "hrwdias@Mat.14.3", ""], ["child", "agrippas@Act.25.13", ""], ["child", "bernikh@Act.25.13", ""], ["child", "drousilla@Act.24.24", ""]]
     },
     {
       "key": "hrwdhs@Mat.14.1",
       "name": "Herod",
-      "note": "TIPNR made him a son of Herod the Great and brother of Archelaus, from Josephus; the text does not say so. Marked uncertain. His brothers Philip are in the text (Mark 6:17; Luke 3:1).",
+      "note": "His brothers Philip are in the text (Mark 6:17; Luke 3:1); his father Herod the Great and his brother Archelaus are Josephus's (Antiquities 17.1.3; 17.8.1), and kept.",
       "description": "Herod the tetrarch of Galilee, who beheaded John the Baptist and mocked Jesus",
       "summary": [
-        "Herod the tetrarch of Galilee, when John began to preach; his brother Philip was tetrarch of Ituraea (Luke 3:1).",
+        "Herod the tetrarch of Galilee, when John began to preach; his brother Philip was tetrarch of Ituraea (Luke 3:1). Josephus calls him Antipas, a son of Herod the Great (Antiquities 17.1.3).",
         "He took Herodias, his brother Philip's wife. John told him, \"It is not lawful for you to have her\", and he imprisoned John and at Herodias's daughter's asking beheaded him (Mark 6:17-28).",
         "Hearing of Jesus he said, \"John, whom I beheaded, has been raised\" (Mark 6:14-16). Jesus called him \"that fox\" (Luke 13:31-32).",
         "Pilate sent Jesus to him. He questioned him, and with his soldiers mocked him and sent him back in a gorgeous robe; that day he and Pilate became friends (Luke 23:6-12; Acts 4:27).",
         "Manaen, of the prophets at Antioch, was brought up with him (Acts 13:1)."
       ],
-      "links": [["father", "hrwdhs@Mat.2.1", "?"], ["sibling", "arxelaos@Mat.2.22", "?"], ["sibling", "filippos@Mat.14.3", ""], ["sibling", "filippos@Luk.3.1", ""], ["partner", "hrwdias@Mat.14.3", ""]]
+      "links": [["father", "hrwdhs@Mat.2.1", ""], ["sibling", "arxelaos@Mat.2.22", ""], ["sibling", "filippos@Mat.14.3", ""], ["sibling", "filippos@Luk.3.1", ""], ["partner", "hrwdias@Mat.14.3", ""]]
     },
     {
       "key": "hrwdhs@Mat.2.1",
       "name": "Herod",
-      "note": "TIPNR gave him four sons. The text gives him Archelaus (Matthew 2:22); the others are Josephus's, and are marked uncertain.",
+      "note": "The text gives him Archelaus (Matthew 2:22); his sons Herod the tetrarch and the two Philips are Josephus's (Antiquities 17.1.3), and kept.",
       "description": "King Herod of Judea, who killed the children of Bethlehem",
       "summary": [
         "Jesus was born in Bethlehem of Judea in the days of Herod the king (Matthew 2:1; Luke 1:5).",
         "The wise men asked him where the king of the Jews was born. He sought the child to destroy him, and killed all the boys of Bethlehem two years old and under (Matthew 2:1-18).",
         "After his death Joseph brought the child back from Egypt; Archelaus reigned in his place (Matthew 2:19-22)."
       ],
-      "links": [["child", "arxelaos@Mat.2.22", ""], ["child", "hrwdhs@Mat.14.1", "?"], ["child", "filippos@Mat.14.3", "?"], ["child", "filippos@Luk.3.1", "?"]]
+      "links": [["child", "arxelaos@Mat.2.22", ""], ["child", "hrwdhs@Mat.14.1", ""], ["child", "filippos@Mat.14.3", ""], ["child", "filippos@Luk.3.1", ""]]
     },
     { "key": "hrwdianoi@Mat.22.16", "name": "Herodian", "description": "Party of Herod's supporters, who took counsel with the Pharisees against Jesus" },
     {
       "key": "hrwdias@Mat.14.3",
       "name": "Herodias",
-      "note": "TIPNR made the Herod of Acts 12 her brother, from Josephus; the text does not say so. Marked uncertain.",
+      "note": "Her brother, the Herod of Acts 12, is Josephus's (Antiquities 18.5.4), and kept.",
       "description": "Wife of Herod the tetrarch, before of his brother Philip; she had John the Baptist beheaded",
       "summary": [
         "The wife of Philip, Herod's brother, whom Herod the tetrarch took (Matthew 14:3; Mark 6:17).",
         "She held a grudge against John for saying it was not lawful, and when her daughter danced before Herod she had her ask for John's head on a platter (Mark 6:19-28)."
       ],
-      "links": [["sibling", "hrwdhs@Act.12.1", "?"], ["partner", "hrwdhs@Mat.14.1", ""], ["partner", "filippos@Mat.14.3", ""], ["child", "salome@Mat.14.6", ""]]
+      "links": [["sibling", "hrwdhs@Act.12.1", ""], ["partner", "hrwdhs@Mat.14.1", ""], ["partner", "filippos@Mat.14.3", ""], ["child", "salome@Mat.14.6", ""]]
     },
     { "key": "hrwdiwn@Rom.16.11", "name": "Herodion", "description": "Paul's kinsman, greeted at Rome" },
     { "key": "umenaios@1Ti.1.20", "name": "Hymenaeus", "description": "Who said the resurrection was past already, and made shipwreck of the faith" },
@@ -2902,7 +2902,7 @@
         "\"Philip the evangelist\" lived at Caesarea; he had four unmarried daughters who prophesied, and Paul stayed with him (Acts 21:8-9)."
       ]
     },
-    { "key": "filippos@Luk.3.1", "name": "Philip", "note": "TIPNR made him a son of Herod the Great, from Josephus; the text names only his brother Herod (Luke 3:1). The father and brothers other than Herod are marked uncertain.", "description": "Philip the tetrarch of Ituraea and Trachonitis, brother of Herod", "links": [["father", "hrwdhs@Mat.2.1", "?"], ["sibling", "arxelaos@Mat.2.22", "?"], ["sibling", "hrwdhs@Mat.14.1", ""], ["sibling", "filippos@Mat.14.3", "?"]] },
+    { "key": "filippos@Luk.3.1", "name": "Philip", "note": "His brother Herod is in the text (Luke 3:1); his father Herod the Great, his other brothers, and his marriage to Salome the daughter of Herodias are Josephus's (Antiquities 17.1.3; 18.5.4), and kept.", "description": "Philip the tetrarch of Ituraea and Trachonitis, brother of Herod; husband of Salome", "links": [["father", "hrwdhs@Mat.2.1", ""], ["sibling", "arxelaos@Mat.2.22", ""], ["sibling", "hrwdhs@Mat.14.1", ""], ["sibling", "filippos@Mat.14.3", ""], ["partner", "salome@Mat.14.6", ""]] },
     {
       "key": "filippos@Mat.10.3",
       "name": "Philip",
@@ -2913,7 +2913,17 @@
         "\"Lord, show us the Father\": \"He who has seen me has seen the Father\" (John 14:8-9)."
       ]
     },
-    { "key": "filippos@Mat.14.3", "name": "Philip", "note": "TIPNR made him a son of Herod the Great and gave him Salome for a daughter, from Josephus. The text has him Herod's brother and Herodias's husband (Mark 6:17), and does not name her daughter's father. The father, Salome and the other brothers are marked uncertain.", "description": "Brother of Herod the tetrarch, first husband of Herodias", "links": [["father", "hrwdhs@Mat.2.1", "?"], ["sibling", "arxelaos@Mat.2.22", "?"], ["sibling", "hrwdhs@Mat.14.1", ""], ["sibling", "filippos@Luk.3.1", "?"], ["partner", "hrwdias@Mat.14.3", ""], ["child", "salome@Mat.14.6", "?"]] },
+    {
+      "key": "filippos@Mat.14.3",
+      "name": "Philip",
+      "note": "The text has him Herod's brother and Herodias's husband (Mark 6:17). Josephus, who calls him Herod, makes him a son of Herod the Great and the father of Herodias's daughter Salome (Antiquities 18.5.4); the links are kept.",
+      "description": "Brother of Herod the tetrarch, first husband of Herodias",
+      "summary": [
+        "\"Herodias, his brother Philip's wife\", whom Herod the tetrarch took from him (Matthew 14:3; Mark 6:17).",
+        "Josephus calls him Herod, a son of Herod the Great by Mariamne the high priest's daughter, and the father of Salome (Antiquities 18.5.4)."
+      ],
+      "links": [["father", "hrwdhs@Mat.2.1", ""], ["sibling", "arxelaos@Mat.2.22", ""], ["sibling", "hrwdhs@Mat.14.1", ""], ["sibling", "filippos@Luk.3.1", ""], ["partner", "hrwdias@Mat.14.3", ""], ["child", "salome@Mat.14.6", ""]]
+    },
     { "key": "filologos@Rom.16.15", "name": "Philologus", "description": "Greeted by Paul at Rome, with Julia" },
     { "key": "flegwn@Rom.16.14", "name": "Phlegon", "description": "Greeted by Paul at Rome" },
     { "key": "foibh@Rom.16.1", "name": "Phoebe", "description": "Servant of the church at Cenchreae, a helper of many and of Paul" },
@@ -2939,13 +2949,13 @@
     {
       "key": "salome@Mat.14.6",
       "name": "Salome",
-      "note": "TIPNR made Philip her father, and names her Salome, both from Josephus. The text calls her \"the daughter of Herodias\" (Matthew 14:6; Mark 6:22). Philip is marked uncertain.",
+      "note": "The text calls her \"the daughter of Herodias\". Her name, her father, and her marriage to Philip the tetrarch are Josephus's (Antiquities 18.5.4), and kept.",
       "description": "The daughter of Herodias, who danced before Herod and asked for John's head",
       "summary": [
         "\"The daughter of Herodias\" danced before Herod on his birthday and pleased him. Prompted by her mother she asked for the head of John the Baptist on a platter (Matthew 14:6-11; Mark 6:22-28).",
-        "The text does not name her. Josephus calls Herodias's daughter Salome."
+        "Josephus names her Salome, the daughter of Herodias by Herod's brother, and says she married Philip the tetrarch (Antiquities 18.5.4)."
       ],
-      "links": [["father", "filippos@Mat.14.3", "?"], ["mother", "hrwdias@Mat.14.3", ""]]
+      "links": [["father", "filippos@Mat.14.3", ""], ["mother", "hrwdias@Mat.14.3", ""], ["partner", "filippos@Luk.3.1", ""]]
     },
     { "key": "sapfeirh@Act.5.1", "name": "Sapphira", "description": "Wife of Ananias, who lied with him about the price of their land and died" },
     { "key": "skeuas@Act.19.14", "name": "Sceva", "description": "Jewish chief priest at Ephesus, whose seven sons tried to cast out a spirit in Jesus' name" },
