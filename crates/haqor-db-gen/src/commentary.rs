@@ -296,6 +296,148 @@ fn check_ref(value: &Value, checks: &Checks) -> Result<()> {
     Ok(())
 }
 
+/// The app's book abbreviations in its own order (Tanakh order, Psalms 26),
+/// as its share links write a passage: `Gen.2.15`, `2Kgs.19.12`.
+const LINK_BOOKS: [&str; 66] = [
+    "Gen", "Exod", "Lev", "Num", "Deut", "Josh", "Judg", "1Sam", "2Sam", "1Kgs", "2Kgs", "Isa",
+    "Jer", "Ezek", "Hos", "Joel", "Amos", "Obad", "Jonah", "Mic", "Nah", "Hab", "Zeph", "Hag",
+    "Zech", "Mal", "Ps", "Prov", "Job", "Song", "Ruth", "Lam", "Eccl", "Esth", "Dan", "Ezra",
+    "Neh", "1Chr", "2Chr", "Matt", "Mark", "Luke", "John", "Acts", "Rom", "1Cor", "2Cor", "Gal",
+    "Eph", "Phil", "Col", "1Thess", "2Thess", "1Tim", "2Tim", "Titus", "Phlm", "Heb", "Jas",
+    "1Pet", "2Pet", "1John", "2John", "3John", "Jude", "Rev",
+];
+
+/// A linked passage: its book and its first and last (chapter, verse).
+type LinkedPassage = (i64, (i64, i64), (i64, i64));
+
+/// What a note's text links to by its `haqor:` links (`[2:15](haqor:/Gen.2.15)`,
+/// `[Noah](haqor:/name/2199?l=Noah)`): elements by kind and id, and
+/// passages as a book and their first and last (chapter, verse).
+#[derive(Debug, Default)]
+struct TextLinks {
+    elements: HashSet<(String, String)>,
+    passages: Vec<LinkedPassage>,
+}
+
+impl TextLinks {
+    fn of(text: &str) -> Self {
+        let mut links = Self::default();
+        let mut rest = text;
+        while let Some(at) = rest.find("](haqor:/") {
+            let after = &rest[at + "](haqor:/".len()..];
+            let end = after
+                .find(|c: char| c == ')' || c.is_whitespace())
+                .unwrap_or(after.len());
+            let path = after[..end].split('?').next().unwrap_or("");
+            match path.split('/').collect::<Vec<_>>()[..] {
+                [passage] => {
+                    if let Some(p) = link_passage(&percent_decode(passage)) {
+                        links.passages.push(p);
+                    }
+                }
+                [kind, id] => {
+                    links
+                        .elements
+                        .insert((percent_decode(kind), percent_decode(id)));
+                }
+                _ => {}
+            }
+            rest = &after[end..];
+        }
+        links
+    }
+
+    /// Whether a linked passage covers the verse where [anchor] starts.
+    fn covers(&self, book: i64, chapter: i64, verse: i64) -> bool {
+        self.passages.iter().any(|&(b, start, end)| {
+            b == book && start <= (chapter, verse) && (chapter, verse) <= end
+        })
+    }
+}
+
+/// A passage as a share link writes it: `Gen.2.15`, `Gen.2.11-14`,
+/// `Gen.1.31-2.3`, `Ps.23` (the whole chapter), with any `@` words dropped.
+fn link_passage(path: &str) -> Option<LinkedPassage> {
+    let path = path.split('@').next()?;
+    let parts: Vec<&str> = path.split('.').collect();
+    let name = parts.first()?;
+    let book = LINK_BOOKS
+        .iter()
+        .position(|b| b.eq_ignore_ascii_case(name))? as i64;
+    let chapter: i64 = parts.get(1)?.parse().ok()?;
+    let Some(verses) = parts.get(2) else {
+        return Some((book, (chapter, 1), (chapter, i64::MAX)));
+    };
+    let (verse, to) = match verses.split_once('-') {
+        Some((v, to)) => (v.parse().ok()?, Some(to.parse::<i64>().ok()?)),
+        None => (verses.parse().ok()?, None),
+    };
+    let end = match (to, parts.get(3)) {
+        (Some(end_chapter), Some(end_verse)) => (end_chapter, end_verse.parse().ok()?),
+        (Some(end_verse), None) => (chapter, end_verse),
+        _ => (chapter, verse),
+    };
+    Some((book, (chapter, verse), end))
+}
+
+/// `%XX` escapes decoded as UTF-8.
+fn percent_decode(text: &str) -> String {
+    let bytes = text.as_bytes();
+    let mut out = Vec::with_capacity(bytes.len());
+    let mut i = 0;
+    while i < bytes.len() {
+        if bytes[i] == b'%'
+            && let Some(byte) = text
+                .get(i + 1..i + 3)
+                .and_then(|h| u8::from_str_radix(h, 16).ok())
+        {
+            out.push(byte);
+            i += 3;
+            continue;
+        }
+        out.push(bytes[i]);
+        i += 1;
+    }
+    String::from_utf8_lossy(&out).into_owned()
+}
+
+/// Check that [text] links every anchor and ref of its note, so the app
+/// can show them all inline and leave nothing in a line of its own.
+fn check_links(text: &str, anchors: &[Value], refs: &[Value]) -> Result<()> {
+    let links = TextLinks::of(text);
+    let mut missing = Vec::new();
+    for (i, a) in anchors.iter().enumerate() {
+        let (book, chapter, verse) = (
+            a["book"].as_i64().unwrap_or(-1),
+            a["chapter"].as_i64().unwrap_or(-1),
+            a["verse"].as_i64().unwrap_or(-1),
+        );
+        if !links.covers(book, chapter, verse) {
+            let name = LINK_BOOKS.get(book as usize).unwrap_or(&"?");
+            missing.push(format!("anchors[{i}] {name} {chapter}:{verse}"));
+        }
+    }
+    for (i, r) in refs.iter().enumerate() {
+        let key = (
+            r["kind"].as_str().unwrap_or("").to_string(),
+            r["id"].as_str().unwrap_or("").to_string(),
+        );
+        if !links.elements.contains(&key) {
+            missing.push(format!(
+                "refs[{i}] {} {:?}",
+                key.0,
+                r["label"].as_str().unwrap_or("")
+            ));
+        }
+    }
+    ensure!(
+        missing.is_empty(),
+        "the text does not link {}: write each in as a haqor: link",
+        missing.join(", ")
+    );
+    Ok(())
+}
+
 fn read_note(path: &Path, checks: &Checks) -> Result<Note> {
     let text = std::fs::read_to_string(path)?;
     let value: Value = serde_json::from_str(&text)?;
@@ -342,6 +484,7 @@ fn read_note(path: &Path, checks: &Checks) -> Result<Note> {
     }
     let body = map.get("text").and_then(Value::as_str).unwrap_or("");
     ensure!(!body.trim().is_empty(), "a note has no text");
+    check_links(body, &anchors, &refs)?;
     let date = |key: &str| -> Result<i64> {
         epoch_ms(
             map.get(key)
@@ -453,6 +596,10 @@ mod tests {
         dir
     }
 
+    /// A text linking the test note's passages and elements.
+    const TEXT: &str = "[וַיַּנִּחֵהוּ](haqor:/word/hebrew%3Aroot%3A%D7%A0%D7%95%D7%97) in \
+        [2:15](haqor:/Gen.2.15), [Noah](haqor:/name/2199?l=Noah) in [5:29](haqor:/Gen.5.29).";
+
     #[test]
     fn notes_build_in_the_apps_shape() {
         let dir = temp_dir("ok");
@@ -471,7 +618,7 @@ mod tests {
                     {"kind": "word", "id": "hebrew:root:נוח", "label": "נוח",
                      "data": {"root": "נוח", "surface": "וַיַּנִּחֵהוּ"}}
                 ],
-                "text": "Rest.",
+                "text": TEXT,
                 "created": "2026-11-29",
                 "updated": "2026-11-29"
             }),
@@ -493,7 +640,7 @@ mod tests {
             .unwrap();
         assert_eq!(id, "set-down");
         let note: Value = serde_json::from_str(&json).unwrap();
-        assert_eq!(note["text"], "Rest.");
+        assert_eq!(note["text"], TEXT);
         assert_eq!(note["created"], 1795910400000_i64);
         assert!(note.get("id").is_none());
         std::fs::remove_dir_all(dir).unwrap();
@@ -517,6 +664,7 @@ mod tests {
         kind["refs"] = json!([{"kind": "hymn", "id": "x", "label": "x"}]);
         write(&dir, "kind", kind);
         write(&dir, "wrong-name", base("other"));
+        write(&dir, "unlinked", base("unlinked"));
         let mut empty = base("empty");
         empty["text"] = json!("  ");
         write(&dir, "empty", empty);
@@ -527,10 +675,32 @@ mod tests {
             "unknown ref kind \"hymn\"",
             "is not the file's name",
             "a note has no text",
+            "the text does not link anchors[0] Gen 2:15",
         ] {
             assert!(error.contains(expected), "{expected:?} not in {error}");
         }
         std::fs::remove_dir_all(dir).unwrap();
+    }
+
+    #[test]
+    fn links_are_read_as_the_app_writes_them() {
+        assert_eq!(link_passage("Gen.2.15"), Some((0, (2, 15), (2, 15))));
+        assert_eq!(link_passage("Num.3.7-8"), Some((3, (3, 7), (3, 8))));
+        assert_eq!(link_passage("Gen.1.31-2.3"), Some((0, (1, 31), (2, 3))));
+        assert_eq!(link_passage("2Kgs.19.12"), Some((10, (19, 12), (19, 12))));
+        assert_eq!(link_passage("Ps.23"), Some((26, (23, 1), (23, i64::MAX))));
+        assert_eq!(link_passage("Gen.1.3@2-4"), Some((0, (1, 3), (1, 3))));
+        assert_eq!(link_passage("Nope.1.1"), None);
+        let links = TextLinks::of(
+            "[x](haqor:/name/77?l=Adam) [y](haqor:/word/hebrew%3Aroot%3A%D7%90) [z](https://a.b)",
+        );
+        assert!(links.elements.contains(&("name".into(), "77".into())));
+        assert!(
+            links
+                .elements
+                .contains(&("word".into(), "hebrew:root:א".into()))
+        );
+        assert_eq!(links.elements.len(), 2);
     }
 
     #[test]

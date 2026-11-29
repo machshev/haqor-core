@@ -63,9 +63,23 @@ and the fragment of the element's share link:
 Write the reference alone, or after the words it supports in brackets:
 `the river ([2:10](haqor:/Gen.2.10))`. Link a word or name once, at its first
 mention outside the bold headings. Tapping a link previews the element over
-the note, with a button to go to it. The card's line of references above the
-note leaves out what the text links, all but the note's first passage, so
-link what the text names and leave in `refs` what it is on.
+the note, with a button to go to it.
+
+Every anchor and every ref must be linked in the text: the build refuses a
+note that leaves one out, naming it. A passage counts as linked when a
+linked passage covers the verse it starts at. Where the argument does not
+name a ref, write it in where it bears on the point (a find beside the claim
+it illustrates, an event beside its verse) rather than drop it from `refs`.
+
+## Hebrew
+
+Follow each Hebrew word with its transliteration in italics, and its sense
+where the text has not given it: `גַּן (*gan*, "garden")`, or inside brackets
+already there, `(לִשְׁמֹר, *lishmor*)`. Transliterate as the app's romanizer
+does (`'` for aleph and ayin, `ch` for chet, `kh` for khaf), correcting its
+vowels by hand where it cannot know them (qamats qatan: לְעָבְדָהּ
+*le'ovdah*). A bare root takes its usual verb form: נוח *nuach*, שמר
+*shamar*.
 
 `cargo run -p haqor-cli -- db gen-commentary` rebuilds the table in
 `data/haqor.db` after checking every note; `db gen-runtime` builds it too.
