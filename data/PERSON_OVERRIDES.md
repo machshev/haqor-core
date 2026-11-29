@@ -318,3 +318,38 @@ parents, and the house of Saul with Abner.
 - **Abimelech** is called a judge by TIPNR; the lords of Shechem made him
   king (Judges 9:6), and his description says so. **Lappidoth** was classed a
   woman; Deborah is his wife (Judges 4:4), and his category is amended.
+
+## The New Testament
+
+Every person and group the New Testament names is described by hand: the
+apostles and their families, the households of Bethany and of Zechariah, the
+Herods, the governors and high priests, Paul's companions and the people he
+greets, the parties (Pharisees, Sadducees, Herodians) and the gods of Lystra
+and Ephesus.
+
+- **Inferred people** are dropped: a father of Elizabeth, of Barnabas, of
+  Lazarus, of Eunice, and a husband of Mary the mother of Mark. TIPNR made
+  them to join records the text does not join. Mary the mother of Mark is not
+  Barnabas's sister; Mark is his cousin (Colossians 4:10), through whom is
+  not said. Timothy's father, "a Greek" (Acts 16:1), is kept.
+- **Lois** is Timothy's grandmother (2 Timothy 1:5), on whose side is not
+  said; her link to Eunice is uncertain.
+- **The Herods**: the text gives Herod the king a son Archelaus (Matthew
+  2:22), and Herod the tetrarch his brothers Philip, the husband of Herodias
+  (Mark 6:17) and the tetrarch of Ituraea (Luke 3:1). TIPNR's other links,
+  Herod the Great as father of the tetrarchs, Herodias as sister of the Herod
+  of Acts 12, Agrippa as his son, and Philip as father of Herodias's
+  daughter, are Josephus's, and marked uncertain. Her daughter's name,
+  Salome, is Josephus's too: the text calls her "the daughter of Herodias".
+- **Salome** at the cross (Mark 15:40) and **the mother of Zebedee's sons**
+  (Matthew 27:56) are one record in TIPNR; her links to James and John are
+  uncertain. So are Matthew's to James and Joses, which rest on Levi's father
+  Alphaeus being James's, and on him being the husband of the Mary at the
+  cross.
+- **Judas of James** (Luke 6:16) may be son or brother; the link is uncertain.
+- **Simon the tanner** was keyed by Acts 8:13, a verse of Simon the sorcerer;
+  the verse is retagged.
+
+Still as TIPNR has them: Simon the leper of Bethany keeps Luke 7's Simon the
+Pharisee, and Alphaeus keeps Cleopas of Luke 24:18 and Clopas of John 19:25;
+each summary says the text does not join them.

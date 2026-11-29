@@ -1785,6 +1785,24 @@ mod tests {
             ),
             1
         );
+        // Barnabas is Mark's cousin (Colossians 4:10), not Mary's brother;
+        // the fathers TIPNR inferred for him and for Lazarus are gone.
+        let barnabas = links("Barnabas", "Joses, a Levite of Cyprus%");
+        assert!(barnabas.is_empty(), "{barnabas:?}");
+        assert_eq!(
+            count(
+                "SELECT count(*) FROM name_entity WHERE name IN ('father of Barnabas', 'father of Lazarus', 'husband of Mary', 'father of Eunice', 'father of Elizabeth')"
+            ),
+            0
+        );
+        // Every person of the New Testament is described by hand.
+        assert_eq!(
+            count(
+                "SELECT count(*) FROM name_entity WHERE kind <> 'place' \
+                 AND description LIKE '%New Testament%'"
+            ),
+            0
+        );
         // Every descendant of David that TIPNR records is described by hand.
         assert_eq!(
             count(

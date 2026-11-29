@@ -1,5 +1,6 @@
 {
   "retags": [
+    { "from": "simwn@Act.8.13", "name": "Simon", "refs": ["Act.8.13"], "note": "Acts 8:13 is Simon the sorcerer (8:9), who has the verse already; TIPNR's record keyed by it is Simon the tanner of Joppa (9:43; 10:6, 17, 32)." },
     { "from": "sane7eeriyb@2Ki.18.13", "name": "Sennacherib", "refs": ["Isa.20.1"], "note": "Sargon king of Assyria, who sent the Tartan against Ashdod. The text names him once and does not join him to Sennacherib; no record is kept of him." },
     { "from": "yehwo2aa7aaz@2Ki.23.30", "name": "Jehoahaz", "refs": ["1Ch.3.15"], "note": "Johanan, Josiah's firstborn. Jehoahaz was younger than Jehoiakim, the second son (2 Kings 23:31, 36); he is the fourth, Shallum." },
     { "from": "xallwwm@1Ch.3.15", "name": "Shallum", "to": "yehwo2aa7aaz@2Ki.23.30", "refs": ["1Ch.3.15"], "note": "Josiah's fourth son Shallum reigned in his father's place (Jeremiah 22:11): Jehoahaz." },
@@ -10,6 +11,11 @@
     { "from": "mexullaam@1Ch.9.12", "name": "Meshullam", "to": "ya7ezeeraah@1Ch.9.12", "refs": ["Neh.11.13"], "note": "Ahzai stands next after Azarel (Adiel), where 1 Chronicles 9:12 has Jahzerah; Nehemiah's list has no Meshullam here." }
   ],
   "drops": [
+    { "key": "elisabet@Luk.1.5b", "name": "father of Elizabeth", "note": "A father TIPNR inferred for Elizabeth, and for the wife it inferred for Heli, from Mary being Elizabeth's relative (Luke 1:36). Elizabeth is \"of the daughters of Aaron\" (Luke 1:5); her father is not named." },
+    { "key": "father-of-barnabas@Col.4.10", "name": "father of Barnabas", "note": "A father TIPNR inferred for Barnabas and Mary the mother of Mark, to make them siblings. Colossians 4:10 calls Mark the cousin of Barnabas, and says no more." },
+    { "key": "father-of-eunice@2Ti.1.5", "name": "father of Eunice", "note": "A husband TIPNR inferred for Lois. Lois is Timothy's grandmother (2 Timothy 1:5); the text does not say on whose side, nor name a husband." },
+    { "key": "father-of-lazarus@Luk.10.39", "name": "father of Lazarus", "note": "A father TIPNR inferred for Martha, Mary and Lazarus. The text names none." },
+    { "key": "husband-of-mary@Act.12.12", "name": "husband of Mary", "note": "A husband TIPNR inferred for Mary the mother of Mark, as Mark's father. The text names neither." },
     { "key": "unnamed-1@Mat.1.15", "name": "Unnamed#1", "note": "One of nine generations TIPNR inferred between Matthan and Jacob 'from the number of generations in Luke 3'. Matthew 1:15 says Matthan fathered Jacob, and 1:17 counts the generations." },
     { "key": "unnamed-2@Mat.1.15", "name": "Unnamed#2", "note": "See unnamed-1@Mat.1.15." },
     { "key": "unnamed-3@Mat.1.15", "name": "Unnamed#3", "note": "See unnamed-1@Mat.1.15." },
@@ -1148,8 +1154,35 @@
     },
     { "key": "yiterwo@Exo.2.18", "name": "Jethro", "names": [{"name": "Reuel", "kind": "also", "note": "Exodus 2:18 names the father of the priest of Midian's seven daughters Reuel; Exodus 3:1 names Moses' father-in-law, the priest of Midian, Jethro. Numbers 10:29 has \"Hobab the son of Reuel the Midianite, Moses' father-in-law\""}, {"name": "Jether", "kind": "spelling", "note": "Exodus 4:18"}], "description": "Priest of Midian, father-in-law of Moses, who counselled him to appoint judges" },
     { "key": "meeraab@1Sa.14.49", "name": "Merab", "names": [], "description": "Elder daughter of Saul, promised to David and given to Adriel the Meholathite" },
-    { "key": "petros@Mat.4.18", "name": "Peter", "names": [{"name": "Simon", "kind": "earlier", "note": "his name before Jesus named him Peter, used beside it afterwards (Mark 3:16; John 1:42)"}, {"name": "Simeon", "kind": "spelling", "note": "of Simon (Acts 15:14)"}, {"name": "Cephas", "kind": "also", "note": "the Aramaic of Peter, \"rock\" (John 1:42)"}] },
-    { "key": "paulos@Act.7.58", "name": "Paul", "names": [{"name": "Saul", "kind": "also", "note": "\"Saul, who is also Paul\" (Acts 13:9)"}] },
+    {
+      "key": "petros@Mat.4.18",
+      "name": "Peter",
+      "names": [{"name": "Simon", "kind": "earlier", "note": "his name before Jesus named him Peter, used beside it afterwards (Mark 3:16; John 1:42)"}, {"name": "Simeon", "kind": "spelling", "note": "of Simon (Acts 15:14)"}, {"name": "Cephas", "kind": "also", "note": "the Aramaic of Peter, \"rock\" (John 1:42)"}],
+      "description": "Simon Peter, son of Jonah, brother of Andrew; a fisherman called to be first of the apostles",
+      "summary": [
+        "Simon, son of Jonah, of Bethsaida, a fisherman with his brother Andrew, whom Jesus called to be fishers of men (Matthew 4:18-20; John 1:42, 44). He had a wife, whose mother Jesus healed (Matthew 8:14-15; 1 Corinthians 9:5).",
+        "Jesus named him Cephas, Peter, \"rock\" (John 1:42). He confessed, \"You are the Christ, the Son of the living God\" (Matthew 16:16-18).",
+        "With James and John he saw the transfiguration and was near in Gethsemane (Matthew 17:1-8; 26:37).",
+        "He denied Jesus three times, and wept bitterly (Matthew 26:69-75). The risen Jesus asked him three times, \"Do you love me? Feed my sheep\" (John 21:15-17).",
+        "At Pentecost he preached the crucified and risen Christ, and three thousand were baptized (Acts 2:14-41). He opened the gospel to the Gentiles at the house of Cornelius (Acts 10).",
+        "Freed from Herod's prison by an angel (Acts 12:3-17). Paul withstood him at Antioch (Galatians 2:11-14).",
+        "Two letters bear his name (1 Peter 1:1; 2 Peter 1:1); Jesus told him by what death he would glorify God (John 21:18-19)."
+      ]
+    },
+    {
+      "key": "paulos@Act.7.58",
+      "name": "Paul",
+      "names": [{"name": "Saul", "kind": "also", "note": "\"Saul, who is also Paul\" (Acts 13:9)"}],
+      "description": "Saul of Tarsus, a Pharisee who persecuted the church; the apostle to the Gentiles",
+      "summary": [
+        "A Jew of Tarsus in Cilicia, of the tribe of Benjamin, a Hebrew of Hebrews, a Pharisee, brought up at the feet of Gamaliel; a Roman citizen by birth (Acts 21:39; 22:3, 28; Philippians 3:5).",
+        "As the young man Saul he kept the garments of those who stoned Stephen, and laid waste the church (Acts 7:58-8:3).",
+        "On the road to Damascus Jesus appeared to him: \"Saul, Saul, why are you persecuting me?\" He was baptized by Ananias, and preached that Jesus is the Son of God (Acts 9:1-22; 1 Corinthians 15:8-9).",
+        "Sent out with Barnabas from Antioch, he preached to Jews and Gentiles through Cyprus, Galatia, Macedonia, Achaia and Asia (Acts 13-20). \"Saul, who is also Paul\" (Acts 13:9).",
+        "Seized in the temple at Jerusalem, he was held two years at Caesarea, appealed to Caesar, and after shipwreck was brought to Rome, where he preached the kingdom of God two years in his own hired house (Acts 21-28).",
+        "He wrote letters to the churches. \"I have fought the good fight, I have finished the course, I have kept the faith\" (2 Timothy 4:7)."
+      ]
+    },
     { "key": "2eabiy@2Ki.18.2", "name": "Abi", "names": [{"name": "Abijah", "kind": "spelling", "note": "the full form: 2 Chronicles 29:1, where 2 Kings 18:2 has Abi, both of Hezekiah's mother, the daughter of Zechariah"}], "description": "Daughter of Zechariah; wife of Ahaz, mother of King Hezekiah" },
     { "key": "2eabiy--3alebwon@2Sa.23.31", "name": "Abi-albon", "names": [{"name": "Abiel", "kind": "also", "note": "1 Chronicles 11:32, \"Abiel the Arbathite\", where the same list of David's mighty men in 2 Samuel 23:31 has \"Abi-albon the Arbathite\""}] },
     { "key": "2eabiy2eel@1Sa.9.1", "name": "Abiel", "names": [{"name": "Jeiel", "kind": "perhaps", "note": "1 Chronicles 9:35-36 makes Jeiel of Gibeon the father of Kish and Ner, as 1 Samuel 14:51 makes Abiel; the text does not say they are one man"}, {"name": "Ner", "kind": "perhaps", "note": "1 Chronicles 8:33 and 9:39 say \"Ner fathered Kish\", where 1 Samuel 9:1 calls Kish the son of Abiel. TIPNR reads this Ner as Abiel; he may be the Ner of 1 Chronicles 9:36, or a generation the line of 1 Samuel passes over"}] },
@@ -1190,7 +1223,19 @@
     { "key": "2ea7iymaelaeke@1Sa.14.3", "name": "Ahimelech", "names": [{"name": "Ahijah", "kind": "perhaps", "note": "1 Samuel 14:3, 18: Ahijah the son of Ahitub, priest with Saul. Ahimelech is also a son of Ahitub (1 Samuel 22:9); the text does not say whether they are one man or brothers"}] },
     { "key": "2ea7iymwot@1Ch.6.25", "name": "Ahimoth", "names": [{"name": "Mahath", "kind": "perhaps", "note": "1 Chronicles 6:35 has \"Elkanah, the son of Mahath, the son of Amasai\" in Heman's line, where the line of 6:25 has Amasai and Ahimoth together as sons of Elkanah"}] },
     { "key": "2ea7iyraam@Gen.46.21", "name": "Ahiram", "names": [{"name": "Aharah", "kind": "spelling", "note": "1 Chronicles 8:1, Benjamin's third son after Bela and Ashbel, as Ahiram is in Numbers 26:38"}, {"name": "Ehi", "kind": "spelling", "note": "the short form: Genesis 46:21, among Benjamin's sons"}] },
-    { "key": "alfaios@Mat.10.3", "name": "Alphaeus", "names": [{"name": "Clopas", "kind": "perhaps", "note": "John 19:25, Mary \"of Clopas\" at the cross. If she is the Mary who was mother of James the less (Mark 15:40), and that James is the son of Alphaeus (Mark 3:18), Clopas would be Alphaeus; the text does not say so"}, {"name": "Cleopas", "kind": "perhaps", "note": "Luke 24:18, one of the two on the road to Emmaus. A different Greek name from Clopas; nothing in the text joins him to Alphaeus"}], "note": "TIPNR made him a son of Jacob and brother of Joseph, uncertainly (see Jacob). The links are removed.", "unlink": [["father", "iakwb@Mat.1.15"], ["sibling", "iwshf@Mat.1.16"]] },
+    {
+      "key": "alfaios@Mat.10.3",
+      "name": "Alphaeus",
+      "names": [{"name": "Clopas", "kind": "perhaps", "note": "John 19:25, Mary \"of Clopas\" at the cross. If she is the Mary who was mother of James the less (Mark 15:40), and that James is the son of Alphaeus (Mark 3:18), Clopas would be Alphaeus; the text does not say so"}, {"name": "Cleopas", "kind": "perhaps", "note": "Luke 24:18, one of the two on the road to Emmaus. A different Greek name from Clopas; nothing in the text joins him to Alphaeus"}],
+      "note": "TIPNR made him a son of Jacob and brother of Joseph, uncertainly (see Jacob). The links are removed. TIPNR also linked Joses as his son without doubt; Mark 15:40 calls Joses the son of a Mary, and only the joining of that Mary to Alphaeus makes him Alphaeus's. Marked uncertain.",
+      "description": "Father of James the apostle; Levi (Matthew) is also called a son of Alphaeus",
+      "summary": [
+        "James the apostle is \"the son of Alphaeus\" (Matthew 10:3; Mark 3:18; Luke 6:15; Acts 1:13).",
+        "Levi the tax collector, called Matthew, is also \"the son of Alphaeus\" (Mark 2:14; Matthew 9:9). The text does not say whether it is the same Alphaeus; TIPNR keeps one record.",
+        "TIPNR also takes him to be Clopas, husband of the Mary at the cross (John 19:25), whose sons were James the less and Joses (Mark 15:40). The text does not join the two names."
+      ],
+      "links": [["partner", "maria@Mat.27.56a", "?"], ["child", "iakwbos@Mat.10.3", ""], ["child", "iwshs@Mat.27.56", "?"], ["child", "matqaios@Mat.9.9", "?"]]
+    },
     { "key": "2aamiy@Ezr.2.57", "name": "Ami", "names": [{"name": "Amon", "kind": "spelling", "note": "Nehemiah 7:59, where the same list in Ezra 2:57 has Ami"}] },
     {
       "key": "2aamwon@2Ki.21.18",
@@ -1234,8 +1279,31 @@
         "He sang with Deborah (Judges 5:1), and is named among those who through faith conquered kingdoms (Hebrews 11:32-33)."
       ]
     },
-    { "key": "barihsous@Act.13.6", "name": "Bar-jesus", "names": [{"name": "Elymas", "kind": "also", "note": "Acts 13:8: \"Elymas the sorcerer, for so his name is translated\""}] },
-    { "key": "barnabas@Act.4.36", "name": "Barnabas", "names": [{"name": "Joses", "kind": "earlier", "note": "his name before the apostles named him Barnabas, \"son of encouragement\" (Acts 4:36)"}, {"name": "Joseph", "kind": "spelling", "note": "of Joses, as other manuscripts read at Acts 4:36"}] },
+    {
+      "key": "barihsous@Act.13.6",
+      "name": "Bar-jesus",
+      "names": [{"name": "Elymas", "kind": "also", "note": "Acts 13:8: \"Elymas the sorcerer, for so his name is translated\""}],
+      "description": "Jewish false prophet and sorcerer, Elymas, struck blind at Paul's word",
+      "summary": [
+        "A Jewish sorcerer and false prophet at Paphos, with the proconsul Sergius Paulus. Elymas, \"for so his name is translated\", withstood Paul and Barnabas (Acts 13:6-8).",
+        "Paul, filled with holy spirit, said he would be blind for a season, and mist and darkness fell on him. The proconsul believed (Acts 13:9-12)."
+      ]
+    },
+    {
+      "key": "barnabas@Act.4.36",
+      "name": "Barnabas",
+      "names": [{"name": "Joses", "kind": "earlier", "note": "his name before the apostles named him Barnabas, \"son of encouragement\" (Acts 4:36)"}, {"name": "Joseph", "kind": "spelling", "note": "of Joses, as other manuscripts read at Acts 4:36"}],
+      "note": "TIPNR made Mary the mother of Mark his sister, under a father it inferred from Colossians 4:10. That verse calls Mark his cousin; it does not say through whom. The links are removed, and the father dropped.",
+      "description": "Joses, a Levite of Cyprus, \"son of encouragement\"; Paul's companion",
+      "summary": [
+        "Joses, a Levite born in Cyprus, whom the apostles called Barnabas, \"son of encouragement\". He sold a field and laid the money at the apostles' feet (Acts 4:36-37).",
+        "He brought Saul to the apostles in Jerusalem (Acts 9:27). Sent to Antioch, \"a good man, full of holy spirit and of faith\", he fetched Saul from Tarsus (Acts 11:22-26).",
+        "The holy spirit set him and Saul apart for the work: they went through Cyprus and Galatia (Acts 13:2-14:28). At Lystra they called him Zeus (Acts 14:12).",
+        "He and Paul parted over Mark, whom he took with him to Cyprus (Acts 15:36-39). Mark is his cousin (Colossians 4:10).",
+        "Even he was carried away with the dissimulation at Antioch (Galatians 2:13)."
+      ],
+      "links": []
+    },
     { "key": "bba9elwwt@Ezr.2.52", "name": "Bazluth", "names": [{"name": "Bazlith", "kind": "spelling", "note": "Nehemiah 7:54, where the same list in Ezra 2:52 has Bazluth"}] },
     { "key": "bbileggaah@Neh.10.8", "name": "Bilgah", "names": [{"name": "Bilgai", "kind": "spelling", "note": "Nehemiah 10:8, among the priests who sealed the covenant, \"Maaziah, Bilgai, Shemaiah\"; the priestly houses of 12:5-6 run \"Maadiah, Bilgah, Shemaiah\""}] },
     { "key": "kkile2aab@2Sa.3.3", "name": "Chileab", "names": [{"name": "Daniel", "kind": "also", "note": "1 Chronicles 3:1, David's second son, by Abigail the Carmelite, whom 2 Samuel 3:3 names Chileab"}], "description": "David's second son, by Abigail the widow of Nabal; born in Hebron" },
@@ -1253,7 +1321,17 @@
     { "key": "2aeperayim@Gen.41.52", "name": "Ephraim", "names": [] },
     { "key": "3eeraan@Num.26.36", "name": "Eran", "names": [] },
     { "key": "2ae9ebbwon@Gen.46.16", "name": "Ezbon", "names": [{"name": "Ozni", "kind": "also", "note": "Numbers 26:16, in the clans of Gad, where Genesis 46:16 has Ezbon"}] },
-    { "key": "fhstos@Act.24.27", "name": "Festus", "names": [{"name": "Porcius", "kind": "also", "note": "his family name: \"Porcius Festus\" (Acts 24:27)"}] },
+    {
+      "key": "fhstos@Act.24.27",
+      "name": "Festus",
+      "names": [{"name": "Porcius", "kind": "also", "note": "his family name: \"Porcius Festus\" (Acts 24:27)"}],
+      "description": "Porcius Festus, governor after Felix, to whom Paul appealed to Caesar",
+      "summary": [
+        "Porcius Festus succeeded Felix (Acts 24:27).",
+        "When he asked Paul to be judged at Jerusalem, Paul said, \"I appeal to Caesar\" (Acts 25:9-12).",
+        "He laid Paul's case before King Agrippa. As Paul made his defence he said, \"Paul, you are mad\" (Acts 25:13-26:24)."
+      ]
+    },
     { "key": "ggeeraa2@1Ch.8.7", "name": "Gera", "names": [], "description": "Benjamite, of the sons of Ehud who were heads of houses at Geba", "unlink": [["father", "2eehwwd@Jdg.3.15"]], "link": [["father", "2eehwwd@Jdg.3.15", "?"]] },
     { "key": "ggeerexwon@Gen.46.11", "name": "Gershon", "names": [{"name": "Gershom", "kind": "spelling", "note": "in Chronicles (1 Chronicles 6:16-17; 15:7); Gershon in Genesis 46:11 and Numbers 3:17. Moses' son Gershom is another (Exodus 2:22)"}], "description": "Eldest son of Levi; his clan carried the curtains and coverings of the tabernacle" },
     { "key": "headad@Gen.36.39", "name": "Hadad", "names": [{"name": "Hadar", "kind": "spelling", "note": "Genesis 36:39, where 1 Chronicles 1:50 has Hadad; the Hebrew letters d and r are alike"}] },
@@ -1265,8 +1343,8 @@
     { "key": "7eelaeb@2Sa.23.29", "name": "Heleb", "names": [{"name": "Heled", "kind": "spelling", "note": "1 Chronicles 11:30, \"Heled the son of Baanah the Netophathite\", where 2 Samuel 23:29 has Heleb"}, {"name": "Heldai", "kind": "perhaps", "note": "1 Chronicles 27:15, \"Heldai the Netophathite\", captain for the twelfth month. Several of the captains are David's mighty men, and this one is of the same town; the text does not say he is Heleb"}] },
     { "key": "heeymaam@Gen.36.22", "name": "Hemam", "names": [{"name": "Homam", "kind": "spelling", "note": "1 Chronicles 1:39, where Genesis 36:22 has Hemam"}] },
     { "key": "7aemeddaan@Gen.36.26", "name": "Hemdan", "names": [{"name": "Hamran", "kind": "spelling", "note": "1 Chronicles 1:41, where Genesis 36:26 has Hemdan; the Hebrew letters d and r are alike"}] },
-    { "key": "ermhs@Rom.16.14", "name": "Hermes", "names": [] },
-    { "key": "ermas@Rom.16.14", "name": "Hermas", "names": [] },
+    { "key": "ermhs@Rom.16.14", "name": "Hermes", "names": [], "description": "Greeted by Paul at Rome, named beside Hermas" },
+    { "key": "ermas@Rom.16.14", "name": "Hermas", "names": [], "description": "Greeted by Paul at Rome, named beside Hermes" },
     {
       "key": "7izeqiyyaahww@2Ki.16.20",
       "name": "Hezekiah",
@@ -1401,8 +1479,22 @@
     },
     { "key": "ywo2aax@2Ki.13.9", "name": "Joash", "names": [{"name": "Jehoash", "kind": "spelling", "note": "the full form (2 Kings 13:10; 14:8)"}] },
     { "key": "ywo7aanaan@Neh.12.11", "name": "Johanan", "names": [{"name": "Jonathan", "kind": "also", "note": "Nehemiah 12:11, in the line of high priests: \"Joiada fathered Jonathan, and Jonathan fathered Jaddua\"; 12:22 names them Eliashib, Joiada, Johanan and Jaddua"}] },
-    { "key": "iwannhs@Mat.16.17", "name": "John", "names": [{"name": "Jonah", "kind": "also", "note": "the text here reads Jonah throughout: \"Simon, son of Jonah\" (John 1:42; 21:15-17) and \"Bar-Jonah\" (Matthew 16:17). Other manuscripts have John in the Gospel of John, from which TIPNR names the record"}] },
-    { "key": "iwannhs@Mat.4.21", "name": "John", "names": [{"name": "Boanerges", "kind": "also", "note": "\"sons of thunder\", the name Jesus gave James and John together (Mark 3:17)"}] },
+    { "key": "iwannhs@Mat.16.17", "name": "John", "names": [{"name": "Jonah", "kind": "also", "note": "the text here reads Jonah throughout: \"Simon, son of Jonah\" (John 1:42; 21:15-17) and \"Bar-Jonah\" (Matthew 16:17). Other manuscripts have John in the Gospel of John, from which TIPNR names the record"}], "description": "Jonah, father of Simon Peter and Andrew" },
+    {
+      "key": "iwannhs@Mat.4.21",
+      "name": "John",
+      "names": [{"name": "Boanerges", "kind": "also", "note": "\"sons of thunder\", the name Jesus gave James and John together (Mark 3:17)"}],
+      "note": "TIPNR made Salome his mother without doubt; see his brother James. Marked uncertain.",
+      "description": "Son of Zebedee, brother of James; an apostle",
+      "summary": [
+        "Son of Zebedee, brother of James, a fisherman called from his nets (Matthew 4:21-22).",
+        "One of the twelve, Boanerges with James (Mark 3:17). With Peter and James he saw Jairus's daughter raised, the transfiguration, and Gethsemane (Mark 5:37; 9:2; 14:33).",
+        "With Peter he prepared the passover (Luke 22:8). After Pentecost they healed the lame man at the temple gate and stood before the council (Acts 3:1-4:21). He and Peter went to Samaria (Acts 8:14).",
+        "One of the pillars of the church at Jerusalem (Galatians 2:9).",
+        "TIPNR takes him to be the disciple whom Jesus loved, who wrote the Gospel, the letters and the Revelation; the text names John as the writer of the Revelation (Revelation 1:1, 9)."
+      ],
+      "links": [["father", "zebedaios@Mat.4.21", ""], ["mother", "salwmh@Mat.20.20", "?"], ["sibling", "iakwbos@Mat.4.21", ""]]
+    },
     { "key": "ywoyaariyb@1Ch.9.10", "name": "Joiarib", "names": [{"name": "Jehoiarib", "kind": "spelling", "note": "the full form (1 Chronicles 9:10)"}] },
     { "key": "ywonaadaab@2Sa.13.3", "name": "Jonadab", "names": [{"name": "Jonathan", "kind": "perhaps", "note": "2 Samuel 21:21 and 1 Chronicles 20:7: Jonathan the son of Shimei, David's brother, killed a giant of Gath. Jonadab too is a son of Shimeah, David's brother (2 Samuel 13:3); the text does not say they are one man. The Jonathan of 1 Chronicles 27:32 is called David's uncle"}] },
     { "key": "ywonaataan@2Sa.15.27", "name": "Jonathan", "names": [{"name": "Jehonathan", "kind": "spelling", "note": "the full form (2 Samuel 15:27)"}] },
@@ -1410,23 +1502,56 @@
     { "key": "yworaah@Ezr.2.18", "name": "Jorah", "names": [{"name": "Hariph", "kind": "also", "note": "Nehemiah 7:24, where the same list in Ezra 2:18 has Jorah, each with 112 sons"}] },
     { "key": "yworaam@2Ki.1.17", "name": "Joram", "names": [{"name": "Jehoram", "kind": "spelling", "note": "the full form (2 Kings 1:17; 3:1)"}] },
     { "key": "yworaam@2Sa.8.10", "name": "Joram", "names": [{"name": "Hadoram", "kind": "also", "note": "1 Chronicles 18:10, where 2 Samuel 8:10 has Joram, the son of Toi king of Hamath"}] },
-    { "key": "iwshf@Act.1.23", "name": "Joseph", "names": [{"name": "Barsabbas", "kind": "also", "note": "Acts 1:23: \"Joseph called Barsabbas, who was surnamed Justus\""}, {"name": "Justus", "kind": "also", "note": "his surname (Acts 1:23)"}] },
+    { "key": "iwshf@Act.1.23", "name": "Joseph", "names": [{"name": "Barsabbas", "kind": "also", "note": "Acts 1:23: \"Joseph called Barsabbas, who was surnamed Justus\""}, {"name": "Justus", "kind": "also", "note": "his surname (Acts 1:23)"}], "description": "Joseph Barsabbas, called Justus, put forward with Matthias to take Judas's place" },
     { "key": "iwshs@Mat.13.55", "name": "Joses", "names": [{"name": "Joseph", "kind": "spelling", "note": "as other manuscripts read at Matthew 13:55"}], "description": "Brother of Jesus, son of Mary" },
-    { "key": "iwshs@Mat.27.56", "name": "Joses", "names": [{"name": "Joseph", "kind": "spelling", "note": "as other manuscripts read at Matthew 27:56"}] },
+    {
+      "key": "iwshs@Mat.27.56",
+      "name": "Joses",
+      "names": [{"name": "Joseph", "kind": "spelling", "note": "as other manuscripts read at Matthew 27:56"}],
+      "note": "TIPNR made Alphaeus his father without doubt and Matthew his brother. Mark 15:40 gives his mother Mary and his brother James; his father is not named. Alphaeus and Matthew are marked uncertain.",
+      "description": "Son of Mary, brother of James the less",
+      "summary": [
+        "His mother Mary was at the cross and at the burial: \"Mary the mother of James the less and of Joses\" (Mark 15:40, 47; Matthew 27:56)."
+      ],
+      "links": [["father", "alfaios@Mat.10.3", "?"], ["mother", "maria@Mat.27.56a", ""], ["sibling", "iakwbos@Mat.10.3", ""], ["sibling", "matqaios@Mat.9.9", "?"]]
+    },
     { "key": "yehwoxww3a@Ezr.2.2", "name": "Joshua", "names": [{"name": "Jeshua", "kind": "spelling", "note": "in Ezra and Nehemiah (Ezra 3:2; Nehemiah 12:1); Joshua in Haggai and Zechariah"}] },
     { "key": "ihsous@Luk.3.29", "name": "Joshua", "names": [{"name": "Jose", "kind": "spelling", "note": "Luke 3:29 as the text here reads; other manuscripts have Jesus, the Greek of Joshua"}], "description": "Son of Eliezer and father of Er, in Luke's line from David's son Nathan to Heli" },
     { "key": "yo2xiyyaahww@Zec.6.10", "name": "Josiah", "names": [{"name": "Hen", "kind": "perhaps", "note": "Zechariah 6:14, \"Hen the son of Zephaniah\", where 6:10 has \"Josiah the son of Zephaniah\". Hen is the word \"favour\", and may not be a name here"}] },
     { "key": "ywozaakaar@2Ki.12.21", "name": "Jozacar", "names": [{"name": "Jozabad", "kind": "spelling", "note": "2 Kings 12:21 as the Hebrew here reads; other manuscripts have Jozacar, from which the record is named"}, {"name": "Zabad", "kind": "also", "note": "2 Chronicles 24:26, \"Zabad the son of Shimeath the Ammonitess\", where 2 Kings 12:21 has the son of Shimeath as one of the two who killed Joash"}] },
-    { "key": "ioudas@Act.15.22", "name": "Judas", "names": [{"name": "Barsabbas", "kind": "also", "note": "Acts 15:22: \"Judas called Barsabbas\""}] },
-    { "key": "ioudas@Mat.10.3", "name": "Judas", "names": [{"name": "Thaddaeus", "kind": "also", "note": "Matthew 10:3 and Mark 3:18 list Thaddaeus among the twelve where Luke 6:16 and Acts 1:13 list \"Judas of James\"; the other eleven are the same in each"}, {"name": "Lebbaeus", "kind": "also", "note": "Matthew 10:3 as the text here reads: \"Lebbaeus, whose surname was Thaddaeus\""}] },
-    { "key": "ioudas@Mat.10.4", "name": "Judas", "names": [{"name": "Iscariot", "kind": "also", "note": "his surname (Matthew 10:4), which John 6:71 gives to his father too: \"Judas of Simon Iscariot\""}] },
+    { "key": "ioudas@Act.15.22", "name": "Judas", "names": [{"name": "Barsabbas", "kind": "also", "note": "Acts 15:22: \"Judas called Barsabbas\""}], "description": "Judas Barsabbas, a prophet and leader, sent from Jerusalem with Silas to Antioch" },
+    {
+      "key": "ioudas@Mat.10.3",
+      "name": "Judas",
+      "names": [{"name": "Thaddaeus", "kind": "also", "note": "Matthew 10:3 and Mark 3:18 list Thaddaeus among the twelve where Luke 6:16 and Acts 1:13 list \"Judas of James\"; the other eleven are the same in each"}, {"name": "Lebbaeus", "kind": "also", "note": "Matthew 10:3 as the text here reads: \"Lebbaeus, whose surname was Thaddaeus\""}],
+      "note": "TIPNR made James his father. \"Judas of James\" (Luke 6:16; Acts 1:13) may be son or brother. Marked uncertain.",
+      "description": "Judas, not Iscariot, an apostle, also called Thaddaeus",
+      "summary": [
+        "One of the twelve, named Lebbaeus Thaddaeus by Matthew and Thaddaeus by Mark, and \"Judas of James\" by Luke (Matthew 10:3; Mark 3:18; Luke 6:16; Acts 1:13).",
+        "\"Judas, not Iscariot\" asked how Jesus would show himself to them and not to the world (John 14:22)."
+      ],
+      "links": [["father", "iakwbos@Luk.6.16", "?"]]
+    },
+    {
+      "key": "ioudas@Mat.10.4",
+      "name": "Judas",
+      "names": [{"name": "Iscariot", "kind": "also", "note": "his surname (Matthew 10:4), which John 6:71 gives to his father too: \"Judas of Simon Iscariot\""}],
+      "description": "Judas Iscariot, son of Simon; the apostle who betrayed Jesus",
+      "summary": [
+        "Son of Simon Iscariot, one of the twelve (John 6:71; Matthew 10:4). He kept the money bag and was a thief (John 12:6).",
+        "He went to the chief priests and agreed to betray Jesus for thirty pieces of silver (Matthew 26:14-16; Zechariah 11:12-13). Satan entered into him (Luke 22:3; John 13:27).",
+        "He betrayed Jesus with a kiss in Gethsemane (Matthew 26:47-50).",
+        "Seeing Jesus condemned he brought back the silver, and went and hanged himself; with it the potter's field was bought (Matthew 27:3-10; Acts 1:16-19).",
+        "\"The son of perdition\" (John 17:12). Matthias took his place (Acts 1:20-26)."
+      ]
+    },
     { "key": "ioudas@Mat.13.55", "name": "Jude", "names": [{"name": "Judas", "kind": "spelling", "note": "the same name in Greek. TIPNR takes the Jude who writes as \"brother of James\" (Jude 1) to be the Judas among Jesus' brothers, with James (Matthew 13:55; Mark 6:3); the letter does not say so"}], "description": "Brother of Jesus, son of Mary; named Judas, last of the four" },
-    { "key": "ioustos@Act.18.7", "name": "Justus", "names": [{"name": "Titius", "kind": "also", "note": "as other manuscripts read at Acts 18:7, \"Titius Justus\"; the text here has \"Justus\" alone"}] },
-    { "key": "ioustos@Col.4.11", "name": "Justus", "names": [{"name": "Jesus", "kind": "also", "note": "Colossians 4:11: \"Jesus who is called Justus\""}] },
+    { "key": "ioustos@Act.18.7", "name": "Justus", "names": [{"name": "Titius", "kind": "also", "note": "as other manuscripts read at Acts 18:7, \"Titius Justus\"; the text here has \"Justus\" alone"}], "description": "Titius Justus, a worshipper of God at Corinth, whose house was next to the synagogue" },
+    { "key": "ioustos@Col.4.11", "name": "Justus", "names": [{"name": "Jesus", "kind": "also", "note": "Colossians 4:11: \"Jesus who is called Justus\""}], "description": "Jesus called Justus, of the circumcision, Paul's fellow worker" },
     { "key": "qeelaayaah@Ezr.10.23", "name": "Kelaiah", "names": [{"name": "Kelita", "kind": "also", "note": "Ezra 10:23: \"Kelaiah (that is, Kelita)\""}] },
     { "key": "qiyxiy@1Ch.6.44", "name": "Kishi", "names": [{"name": "Kushaiah", "kind": "spelling", "note": "1 Chronicles 15:17, the father of Ethan the Merarite, as Kishi is in 6:44"}] },
     { "key": "libeniy@Exo.6.17", "name": "Libni", "names": [{"name": "Ladan", "kind": "also", "note": "1 Chronicles 23:7 and 26:21 name Gershon's sons \"Ladan and Shimei\", where Exodus 6:17 and Numbers 3:18 have \"Libni and Shimei\""}] },
-    { "key": "lusias@Act.23.26", "name": "Lysias", "names": [{"name": "Claudius", "kind": "also", "note": "Acts 23:26: \"Claudius Lysias, to the most excellent governor Felix\""}] },
+    { "key": "lusias@Act.23.26", "name": "Lysias", "names": [{"name": "Claudius", "kind": "also", "note": "Acts 23:26: \"Claudius Lysias, to the most excellent governor Felix\""}], "description": "Claudius Lysias, the commander at Jerusalem who rescued Paul and sent him to Felix" },
     {
       "key": "ma3eakaah@1Ki.15.2",
       "name": "Maacah",
@@ -1447,8 +1572,32 @@
     { "key": "malekkiyyaahww@Ezr.10.25b", "name": "Malchijah", "names": [] },
     { "key": "mallwwke@Neh.10.4", "name": "Malluch", "names": [{"name": "Malluchi", "kind": "spelling", "note": "Nehemiah 12:14 as the Hebrew is written (it is read Melicu), of the priestly house of Malluch in 12:2"}] },
     { "key": "maa3woke@1Sa.27.2", "name": "Maoch", "names": [{"name": "Maacah", "kind": "spelling", "note": "1 Kings 2:39, \"Achish the son of Maacah, king of Gath\", some forty years after \"Achish the son of Maoch, king of Gath\" (1 Samuel 27:2)"}] },
-    { "key": "markos@Act.12.12", "name": "Mark", "names": [{"name": "John", "kind": "also", "note": "Acts 12:12: \"John whose surname was Mark\" (also 12:25; 15:37)"}] },
-    { "key": "matqaios@Mat.9.9", "name": "Matthew", "names": [{"name": "Levi", "kind": "also", "note": "Mark 2:14 and Luke 5:27 tell the call of Levi the tax collector from his booth as Matthew 9:9 tells the call of Matthew"}] },
+    {
+      "key": "markos@Act.12.12",
+      "name": "Mark",
+      "names": [{"name": "John", "kind": "also", "note": "Acts 12:12: \"John whose surname was Mark\" (also 12:25; 15:37)"}],
+      "note": "TIPNR gave him a father it inferred as the husband of his mother Mary. His father is not named; the record is dropped.",
+      "description": "John Mark, son of Mary of Jerusalem, cousin of Barnabas",
+      "summary": [
+        "\"John whose other name was Mark\"; the church prayed for Peter at his mother Mary's house (Acts 12:12).",
+        "He went with Barnabas and Saul, and left them at Perga (Acts 12:25; 13:5, 13). Paul would not take him again, and Barnabas took him to Cyprus (Acts 15:37-39).",
+        "The cousin of Barnabas, with Paul in Rome (Colossians 4:10; Philemon 24). \"Bring Mark, for he is useful to me for ministry\" (2 Timothy 4:11). \"Mark my son\" (1 Peter 5:13)."
+      ],
+      "links": [["mother", "maria@Act.12.12", ""]]
+    },
+    {
+      "key": "matqaios@Mat.9.9",
+      "name": "Matthew",
+      "names": [{"name": "Levi", "kind": "also", "note": "Mark 2:14 and Luke 5:27 tell the call of Levi the tax collector from his booth as Matthew 9:9 tells the call of Matthew"}],
+      "note": "TIPNR made James and Joses his brothers outright, through Alphaeus; see Alphaeus. Marked uncertain.",
+      "description": "Matthew, also Levi son of Alphaeus; the tax collector who became an apostle",
+      "summary": [
+        "A tax collector at his booth, called by Jesus: \"Follow me\", and he rose and followed him (Matthew 9:9).",
+        "Mark and Luke name him Levi the son of Alphaeus. He made a great feast for Jesus in his house with many tax collectors and sinners (Mark 2:14-17; Luke 5:27-32).",
+        "One of the twelve, \"Matthew the tax collector\" (Matthew 10:3; Acts 1:13)."
+      ],
+      "links": [["father", "alfaios@Mat.10.3", "?"], ["mother", "maria@Mat.27.56a", "?"], ["sibling", "iwshs@Mat.27.56", "?"], ["sibling", "iakwbos@Mat.10.3", "?"]]
+    },
     {
       "key": "mepiyboxaet@2Sa.4.4",
       "name": "Mephibosheth",
@@ -1480,8 +1629,30 @@
     { "key": "2aorenaan@2Sa.24.16", "name": "Ornan", "names": [{"name": "Araunah", "kind": "also", "note": "in Samuel (2 Samuel 24:16-24), where the same account in 1 Chronicles 21:15-28 has Ornan the Jebusite"}] },
     { "key": "ppale6iy@1Sa.25.44", "name": "Palti", "names": [{"name": "Paltiel", "kind": "spelling", "note": "the full form: 2 Samuel 3:15, \"Paltiel the son of Laish\", from whom Michal was taken back; Saul gave her to \"Palti the son of Laish\" (1 Samuel 25:44)"}] },
     { "key": "ppaxe7wwr@Jer.20.1", "name": "Pashhur", "names": [{"name": "Magor-missabib", "kind": "later", "note": "\"terror on every side\", the name Yahweh gave him by Jeremiah (Jeremiah 20:3)"}] },
-    { "key": "pilatos@Mat.27.2", "name": "Pilate", "names": [{"name": "Pontius", "kind": "also", "note": "his family name: \"Pontius Pilate\" (Luke 3:1; Acts 4:27; 1 Timothy 6:13)"}] },
-    { "key": "priskilla@Act.18.2", "name": "Priscilla", "names": [{"name": "Prisca", "kind": "spelling", "note": "2 Timothy 4:19; Priscilla is the familiar form of the name"}] },
+    {
+      "key": "pilatos@Mat.27.2",
+      "name": "Pilate",
+      "names": [{"name": "Pontius", "kind": "also", "note": "his family name: \"Pontius Pilate\" (Luke 3:1; Acts 4:27; 1 Timothy 6:13)"}],
+      "description": "Pontius Pilate, governor of Judea, who gave Jesus up to be crucified",
+      "summary": [
+        "Pontius Pilate, governor of Judea when John began to preach (Luke 3:1). He had mingled the blood of Galileans with their sacrifices (Luke 13:1).",
+        "The council delivered Jesus to him. He asked, \"Are you the king of the Jews?\", found no fault in him, and sent him to Herod (Luke 23:1-12). \"What is truth?\" (John 18:38).",
+        "His wife sent to him, \"Have nothing to do with that righteous man\" (Matthew 27:19).",
+        "He released Barabbas, washed his hands before the crowd, and delivered Jesus to be crucified, writing over the cross \"Jesus of Nazareth, the King of the Jews\" (Matthew 27:15-26; John 19:19-22).",
+        "He gave the body to Joseph of Arimathea, and set a guard on the tomb (Matthew 27:57-66). Jesus made the good confession before him (1 Timothy 6:13)."
+      ]
+    },
+    {
+      "key": "priskilla@Act.18.2",
+      "name": "Priscilla",
+      "names": [{"name": "Prisca", "kind": "spelling", "note": "2 Timothy 4:19; Priscilla is the familiar form of the name"}],
+      "description": "Priscilla or Prisca, wife of Aquila; with him Paul's fellow worker",
+      "summary": [
+        "Wife of Aquila, come from Italy when Claudius ordered the Jews from Rome; tentmakers with whom Paul lived and worked at Corinth (Acts 18:2-3).",
+        "With Aquila she took Apollos aside and taught him the way of God more exactly (Acts 18:26).",
+        "\"My fellow workers in Christ Jesus\"; the church met in their house (Romans 16:3-5; 1 Corinthians 16:19; 2 Timothy 4:19)."
+      ]
+    },
     { "key": "raapaa2@1Ch.8.37", "name": "Raphah", "names": [{"name": "Rephaiah", "kind": "spelling", "note": "the full form: 1 Chronicles 9:43, where the same line in 8:37 has Raphah, the son of Binea"}] },
     { "key": "re3eelaayaah@Ezr.2.2", "name": "Reelaiah", "names": [{"name": "Raamiah", "kind": "also", "note": "Nehemiah 7:7, where the same list in Ezra 2:2 has Reelaiah"}] },
     { "key": "re7wwm@Ezr.2.2", "name": "Rehum", "names": [{"name": "Nehum", "kind": "spelling", "note": "Nehemiah 7:7, where the same list in Ezra 2:2 has Rehum"}, {"name": "Harim", "kind": "also", "note": "Nehemiah 12:15, among the priestly houses, where 12:3 has Rehum in the same place; the same letters in another order. TIPNR takes the Rehum of Ezra 2:2 and the priestly house as one"}] },
@@ -1509,13 +1680,33 @@
     { "key": "xomeer@2Ki.12.21", "name": "Shomer", "names": [{"name": "Shimrith", "kind": "also", "note": "2 Chronicles 24:26, \"Jehozabad the son of Shimrith the Moabitess\", where 2 Kings 12:21 has \"Jehozabad the son of Shomer\". Shimrith is the feminine of Shomer; Kings does not say whether Shomer is the father or the mother"}] },
     { "key": "xww3aal@1Ch.7.36", "name": "Shual", "names": [{"name": "Ulla", "kind": "perhaps", "note": "1 Chronicles 7:39, \"the sons of Ulla\", a name the genealogy of Asher has not given before. TIPNR takes it for Shual (7:36); the text gives no link"}] },
     { "key": "sibbekay@2Sa.21.18", "name": "Sibbecai", "names": [{"name": "Mebunnai", "kind": "also", "note": "2 Samuel 23:27, \"Mebunnai the Hushathite\", where 1 Chronicles 11:29 has \"Sibbecai the Hushathite\", as he is named in 2 Samuel 21:18"}] },
-    { "key": "silas@Act.15.22", "name": "Silas", "names": [{"name": "Silvanus", "kind": "also", "note": "the full name, in the letters: Paul, Silvanus and Timothy preached at Corinth (2 Corinthians 1:19), as Paul, Silas and Timothy do in Acts 18:5 (also 1 Thessalonians 1:1; 1 Peter 5:12)"}] },
-    { "key": "sumewn@Act.13.1", "name": "Simeon", "names": [{"name": "Niger", "kind": "also", "note": "Acts 13:1: \"Simeon who was called Niger\""}] },
-    { "key": "simwn@Mat.10.4", "name": "Simon", "names": [{"name": "Zealot", "kind": "also", "note": "\"Simon called the Zealot\" (Luke 6:15; Acts 1:13); \"the Cananaean\" in Matthew 10:4 and Mark 3:18 is the Aramaic word for the same"}] },
-    { "key": "swpatros@Act.20.4", "name": "Sopater", "names": [{"name": "Sosipater", "kind": "perhaps", "note": "Romans 16:21, one of Paul's kinsmen who send greetings with him; Sopater of Berea left Greece with Paul soon after (Acts 20:2-4). Sopater is a short form of the name; the text does not say they are one man"}] },
-    { "key": "tabiqa@Act.9.36", "name": "Tabitha", "names": [{"name": "Dorcas", "kind": "also", "note": "Acts 9:36: \"Tabitha, which translated is Dorcas\", gazelle, the one Aramaic and the other Greek"}] },
+    {
+      "key": "silas@Act.15.22",
+      "name": "Silas",
+      "names": [{"name": "Silvanus", "kind": "also", "note": "the full name, in the letters: Paul, Silvanus and Timothy preached at Corinth (2 Corinthians 1:19), as Paul, Silas and Timothy do in Acts 18:5 (also 1 Thessalonians 1:1; 1 Peter 5:12)"}],
+      "description": "Silas or Silvanus, a leader and prophet of Jerusalem; Paul's companion",
+      "summary": [
+        "A leading man among the brothers, a prophet, sent from Jerusalem with Judas Barsabbas to Antioch with the apostles' letter (Acts 15:22-32).",
+        "Paul chose him in place of Barnabas. At Philippi they were beaten and imprisoned, and sang praises at midnight (Acts 15:40; 16:19-34).",
+        "With Paul at Thessalonica, Berea and Corinth (Acts 17:1-15; 18:5). Named with Paul and Timothy in the letters to the Thessalonians (1 Thessalonians 1:1; 2 Thessalonians 1:1); \"Silvanus, a faithful brother\" (1 Peter 5:12)."
+      ]
+    },
+    { "key": "sumewn@Act.13.1", "name": "Simeon", "names": [{"name": "Niger", "kind": "also", "note": "Acts 13:1: \"Simeon who was called Niger\""}], "description": "Simeon called Niger, a prophet and teacher at Antioch" },
+    { "key": "simwn@Mat.10.4", "name": "Simon", "names": [{"name": "Zealot", "kind": "also", "note": "\"Simon called the Zealot\" (Luke 6:15; Acts 1:13); \"the Cananaean\" in Matthew 10:4 and Mark 3:18 is the Aramaic word for the same"}], "description": "Simon the Zealot, one of the twelve apostles" },
+    { "key": "swpatros@Act.20.4", "name": "Sopater", "names": [{"name": "Sosipater", "kind": "perhaps", "note": "Romans 16:21, one of Paul's kinsmen who send greetings with him; Sopater of Berea left Greece with Paul soon after (Acts 20:2-4). Sopater is a short form of the name; the text does not say they are one man"}], "description": "Of Berea, who went with Paul into Asia; perhaps Paul's kinsman Sosipater" },
+    { "key": "tabiqa@Act.9.36", "name": "Tabitha", "names": [{"name": "Dorcas", "kind": "also", "note": "Acts 9:36: \"Tabitha, which translated is Dorcas\", gazelle, the one Aramaic and the other Greek"}], "description": "Disciple of Joppa, full of good works, whom Peter raised from the dead" },
     { "key": "tta2earee3a@1Ch.8.35", "name": "Tarea", "names": [{"name": "Tahrea", "kind": "spelling", "note": "1 Chronicles 9:41, where the same line in 8:35 has Tarea, the son of Micah"}] },
-    { "key": "qwmas@Mat.10.3", "name": "Thomas", "names": [{"name": "Didymus", "kind": "also", "note": "\"the twin\", the Greek for what Thomas means in Aramaic: \"Thomas, called Didymus\" (John 11:16; 20:24; 21:2)"}] },
+    {
+      "key": "qwmas@Mat.10.3",
+      "name": "Thomas",
+      "names": [{"name": "Didymus", "kind": "also", "note": "\"the twin\", the Greek for what Thomas means in Aramaic: \"Thomas, called Didymus\" (John 11:16; 20:24; 21:2)"}],
+      "description": "Thomas called Didymus, \"twin\", one of the twelve, who would not believe until he saw",
+      "summary": [
+        "One of the twelve, called Didymus (Matthew 10:3; John 11:16). \"Let us also go, that we may die with him\" (John 11:16).",
+        "\"Lord, we do not know where you are going\": \"I am the way, and the truth, and the life\" (John 14:5-6).",
+        "He was not there when Jesus came; \"unless I see the mark of the nails, I will not believe\". A week later he said, \"My Lord and my God\" (John 20:24-29)."
+      ]
+    },
     { "key": "ttigelat-ppile2aesaer@2Ki.15.19", "name": "Tiglath-pileser", "names": [{"name": "Tilgath-pilneser", "kind": "spelling", "note": "in Chronicles (1 Chronicles 5:6, 26; 2 Chronicles 28:20)"}, {"name": "Pul", "kind": "perhaps", "note": "2 Kings 15:19 names Pul king of Assyria in Menahem's days, and 15:29 Tiglath-pileser in Pekah's. 1 Chronicles 5:26 has \"the spirit of Pul king of Assyria and the spirit of Tilgath-pilneser king of Assyria, and he carried them away\": one king acting, which reads the two names as one man's"}] },
     { "key": "ttiqewaah@2Ki.22.14", "name": "Tikvah", "names": [{"name": "Tokhath", "kind": "also", "note": "2 Chronicles 34:22, where 2 Kings 22:14 has Tikvah, the father of Shallum the husband of Huldah"}] },
     { "key": "tto7ww@1Sa.1.1", "name": "Tohu", "names": [{"name": "Toah", "kind": "spelling", "note": "1 Chronicles 6:34, in Heman's line: \"Eliel, the son of Toah, the son of Zuph\", where 1 Samuel 1:1 has \"Elihu, the son of Tohu, the son of Zuph\""}, {"name": "Nahath", "kind": "also", "note": "1 Chronicles 6:26, in the line of Samuel: \"Zophai his son, and Nahath his son, Eliab his son\""}] },
@@ -1827,8 +2018,17 @@
       ],
       "links": [["father", "matqatmaqqat@Luk.3.24", ""], ["child", "maria@Mat.1.16", "?"]]
     },
-    { "key": "elisabet@Luk.1.5b", "name": "father of Elizabeth", "unlink": [["child", "wife-of-heli@Luk.1.5"]] },
-    { "key": "salwmh@Mat.20.20", "name": "Salome", "note": "TIPNR made her a daughter of Heli and his unnamed wife (see Heli). She is left as Mary's sister, uncertainly, which rests on reading John 19:25 beside Mark 15:40.", "unlink": [["father", "hli@Luk.3.23"], ["mother", "wife-of-heli@Luk.1.5"]] },
+    {
+      "key": "salwmh@Mat.20.20",
+      "name": "Salome",
+      "note": "TIPNR made her a daughter of Heli and his unnamed wife (see Heli). She is left as Mary's sister, uncertainly, which rests on reading John 19:25 beside Mark 15:40.",
+      "description": "Who followed Jesus from Galilee, at the cross and the tomb; perhaps the mother of Zebedee's sons",
+      "summary": [
+        "With Mary Magdalene and Mary the mother of James she watched the crucifixion, having followed Jesus in Galilee, and brought spices to the tomb (Mark 15:40-41; 16:1).",
+        "Where Mark names Salome, Matthew names \"the mother of the sons of Zebedee\" (Matthew 27:56), who had asked that her sons sit at Jesus' right and left (Matthew 20:20-21). The text does not say they are one woman."
+      ],
+      "unlink": [["father", "hli@Luk.3.23"], ["mother", "wife-of-heli@Luk.1.5"]]
+    },
     {
       "key": "maria@Mat.1.16",
       "name": "Mary",
@@ -2177,6 +2377,696 @@
         "Joab killed him in the gate of Hebron for the blood of Asahel his brother. David wept at his grave: \"a prince and a great man has fallen this day in Israel\" (2 Samuel 3:27-38)."
       ]
     },
-    { "key": "ya3eaciy2eel@1Ch.27.21", "name": "Jaasiel", "description": "Son of Abner; chief of Benjamin under David" }
+    { "key": "ya3eaciy2eel@1Ch.27.21", "name": "Jaasiel", "description": "Son of Abner; chief of Benjamin under David" },
+    {
+      "key": "2eabaddwon@Job.26.6",
+      "name": "Abaddon",
+      "description": "\"Destruction\": the place of the dead, and the name of the angel of the abyss, in Greek Apollyon",
+      "summary": [
+        "אֲבַדּוֹן, \"destruction\", stands beside Sheol as the place of the dead: \"Sheol is naked before him, and Abaddon has no covering\" (Job 26:6; Proverbs 15:11; Psalm 88:11).",
+        "In Revelation it is the name of the angel of the abyss, king over the locusts: \"in Hebrew Abaddon, and in Greek he has the name Apollyon\", destroyer (Revelation 9:11)."
+      ]
+    },
+    { "key": "axaikos@1Co.16.17", "name": "Achaicus", "description": "Of Corinth; came to Paul with Stephanas and Fortunatus" },
+    { "key": "aineas@Act.9.33", "name": "Aeneas", "description": "Man of Lydda, bedridden eight years with palsy, whom Peter healed" },
+    {
+      "key": "agabos@Act.11.28",
+      "name": "Agabus",
+      "description": "Prophet from Judea who foretold a famine, and Paul's binding in Jerusalem",
+      "summary": [
+        "A prophet who came down from Jerusalem to Antioch and foretold by the spirit a great famine over all the world, which came in the days of Claudius (Acts 11:27-28).",
+        "At Caesarea he bound his own hands and feet with Paul's belt: so the Jews at Jerusalem would bind the man who owned it (Acts 21:10-11)."
+      ]
+    },
+    {
+      "key": "agrippas@Act.25.13",
+      "name": "Agrippa",
+      "note": "TIPNR made him the son of Herod Agrippa I (Acts 12), from Josephus; the text does not say whose son he was. The link is marked uncertain.",
+      "description": "King Agrippa, who heard Paul at Caesarea with Bernice",
+      "summary": [
+        "King Agrippa came to Caesarea with Bernice to greet Festus, who laid Paul's case before him (Acts 25:13-22).",
+        "Paul made his defence before him, and he said, \"In a short time you would persuade me to be a Christian\" (Acts 26:1-29, 28).",
+        "\"This man could have been set free if he had not appealed to Caesar\" (Acts 26:32).",
+        "The text does not say whose son he was. Josephus makes him the son of the Herod of Acts 12 and the brother of Bernice and Drusilla."
+      ],
+      "links": [["father", "hrwdhs@Act.12.1", "?"]]
+    },
+    { "key": "alecandros@1Ti.1.20", "name": "Alexander", "description": "Who with Hymenaeus made shipwreck of the faith, and Paul delivered to Satan" },
+    { "key": "alecandros@Act.19.33", "name": "Alexander", "description": "Jew of Ephesus put forward to speak to the crowd in the theatre" },
+    { "key": "alecandros@Act.4.6", "name": "Alexander", "description": "Of the high priest's family, at the council that questioned Peter and John" },
+    { "key": "alecandros@Mrk.15.21", "name": "Alexander", "description": "Son of Simon of Cyrene, brother of Rufus" },
+    { "key": "amplias@Rom.16.8", "name": "Ampliatus", "description": "\"My beloved in the Lord\", greeted by Paul at Rome" },
+    { "key": "ananias@Act.23.2", "name": "Ananias", "description": "High priest who had Paul struck on the mouth, and accused him before Felix" },
+    {
+      "key": "ananias@Act.5.1",
+      "name": "Ananias",
+      "description": "Husband of Sapphira; they lied about the price of their land and died",
+      "summary": [
+        "With Sapphira his wife he sold a field and kept back part of the price, laying the rest at the apostles' feet as if it were all (Acts 5:1-2).",
+        "\"You have not lied to men but to God\": he fell down and died, and his wife after him (Acts 5:3-10)."
+      ]
+    },
+    {
+      "key": "ananias@Act.9.10",
+      "name": "Ananias",
+      "description": "Disciple of Damascus who laid hands on Saul and baptized him",
+      "summary": [
+        "A disciple at Damascus, sent by the Lord in a vision to Saul at the house of Judas in Straight Street (Acts 9:10-12).",
+        "\"He is a chosen vessel to me, to bear my name before the Gentiles\". He laid his hands on Saul, who received his sight and was baptized (Acts 9:15-18).",
+        "\"A devout man according to the law, well spoken of by all the Jews who lived there\" (Acts 22:12)."
+      ]
+    },
+    {
+      "key": "andreas@Mat.4.18",
+      "name": "Andrew",
+      "description": "Brother of Simon Peter, of Bethsaida; an apostle, first a disciple of John",
+      "summary": [
+        "Brother of Simon Peter, son of Jonah, of Bethsaida; a fisherman (Matthew 4:18; John 1:40-44).",
+        "A disciple of John the Baptist, he followed Jesus and found his brother first: \"We have found the Messiah\" (John 1:35-42).",
+        "One of the twelve apostles (Matthew 10:2). He brought the boy with five loaves and two fish, and with Philip brought the Greeks who would see Jesus (John 6:8-9; 12:20-22)."
+      ]
+    },
+    { "key": "andronikos@Rom.16.7", "name": "Andronicus", "description": "Paul's kinsman and fellow prisoner, of note among the apostles, in Christ before him" },
+    {
+      "key": "anna@Luk.2.36",
+      "name": "Anna",
+      "description": "Prophetess, daughter of Phanuel of Asher, who spoke of the child Jesus in the temple",
+      "summary": [
+        "A prophetess, the daughter of Phanuel, of the tribe of Asher. She had lived seven years with a husband, and was a widow of about eighty-four (Luke 2:36-37).",
+        "She did not leave the temple, serving with fasting and prayer night and day. She gave thanks, and spoke of the child to all who looked for redemption in Jerusalem (Luke 2:37-38)."
+      ]
+    },
+    {
+      "key": "annas@Luk.3.2",
+      "name": "Annas",
+      "description": "High priest, father-in-law of Caiaphas, before whom Jesus was first brought",
+      "summary": [
+        "\"Annas and Caiaphas being high priests\" when the word of God came to John (Luke 3:2).",
+        "Father-in-law of Caiaphas. Jesus was led to him first, and he sent him bound to Caiaphas (John 18:13, 24).",
+        "He sat with the council that questioned Peter and John (Acts 4:6)."
+      ]
+    },
+    { "key": "antipas@Rev.2.13", "name": "Antipas", "description": "\"My faithful witness\", killed at Pergamum" },
+    { "key": "apellhs@Rom.16.10", "name": "Apelles", "description": "\"Approved in Christ\", greeted by Paul at Rome" },
+    {
+      "key": "apollws@Act.18.24",
+      "name": "Apollos",
+      "description": "Jew of Alexandria, eloquent and mighty in the scriptures, who watered where Paul planted",
+      "summary": [
+        "A Jew born at Alexandria, eloquent and mighty in the scriptures, who knew only the baptism of John. Priscilla and Aquila taught him the way of God more exactly (Acts 18:24-26).",
+        "At Corinth he powerfully refuted the Jews, showing from the scriptures that Jesus was the Christ (Acts 18:27-28).",
+        "Some at Corinth said, \"I am of Apollos\". \"I planted, Apollos watered, but God gave the growth\" (1 Corinthians 1:12; 3:4-6).",
+        "Paul asked Titus to send him on his way (Titus 3:13)."
+      ]
+    },
+    { "key": "apfia@Phm.1.2", "name": "Apphia", "description": "\"Our beloved\", greeted with Philemon and Archippus" },
+    {
+      "key": "akulas@Act.18.2",
+      "name": "Aquila",
+      "description": "Jew of Pontus, a tentmaker, husband of Priscilla; Paul's fellow worker",
+      "summary": [
+        "A Jew born in Pontus, lately come from Italy with his wife Priscilla, because Claudius had ordered all Jews to leave Rome. Paul stayed and worked with them, for they were tentmakers (Acts 18:2-3).",
+        "They went with Paul to Ephesus, and taught Apollos the way of God more exactly (Acts 18:18-26).",
+        "\"My fellow workers in Christ Jesus, who risked their own necks for my life\"; a church met in their house (Romans 16:3-5; 1 Corinthians 16:19)."
+      ]
+    },
+    {
+      "key": "arxelaos@Mat.2.22",
+      "name": "Archelaus",
+      "note": "TIPNR made the other sons it gives Herod his brothers outright; only his father Herod is in the text (Matthew 2:22). The brothers are marked uncertain.",
+      "description": "Son of Herod, who reigned over Judea after him",
+      "summary": [
+        "\"Archelaus reigned over Judea in place of his father Herod\". Joseph was afraid to go there, and went to Galilee (Matthew 2:22)."
+      ],
+      "links": [["father", "hrwdhs@Mat.2.1", ""], ["sibling", "hrwdhs@Mat.14.1", "?"], ["sibling", "filippos@Mat.14.3", "?"], ["sibling", "filippos@Luk.3.1", "?"]]
+    },
+    { "key": "arxippos@Col.4.17", "name": "Archippus", "description": "\"Our fellow soldier\", told to fulfil the ministry he received in the Lord" },
+    { "key": "aretas@2Co.11.32", "name": "Aretas", "description": "King, whose governor at Damascus guarded the city to seize Paul" },
+    {
+      "key": "aristarxos@Act.19.29",
+      "name": "Aristarchus",
+      "description": "Macedonian of Thessalonica, Paul's travelling companion and fellow prisoner",
+      "summary": [
+        "A Macedonian of Thessalonica, seized with Gaius in the riot at Ephesus (Acts 19:29; 20:4).",
+        "He sailed with Paul to Rome (Acts 27:2), and is \"my fellow prisoner\" (Colossians 4:10; Philemon 24)."
+      ]
+    },
+    { "key": "aristoboulos@Rom.16.10", "name": "Aristobulus", "description": "Whose household Paul greets at Rome" },
+    { "key": "artemas@Tit.3.12", "name": "Artemas", "description": "Whom Paul thought to send to Titus in Crete" },
+    {
+      "key": "artemis@Act.19.24",
+      "name": "Artemis",
+      "description": "Goddess of the Ephesians, whose silver shrines Demetrius made",
+      "summary": [
+        "Demetrius the silversmith made silver shrines of Artemis, and stirred up the craftsmen against Paul, whose teaching endangered her temple (Acts 19:24-27).",
+        "The crowd shouted for two hours, \"Great is Artemis of the Ephesians\" (Acts 19:28, 34-35)."
+      ]
+    },
+    { "key": "asugkritos@Rom.16.14", "name": "Asyncritus", "description": "Greeted by Paul at Rome" },
+    {
+      "key": "augoustos@Luk.2.1",
+      "name": "Augustus",
+      "description": "Caesar Augustus, whose decree for a registration brought Joseph and Mary to Bethlehem",
+      "summary": [
+        "\"A decree went out from Caesar Augustus that all the world should be registered\", the first registration, when Quirinius was governor of Syria (Luke 2:1-2).",
+        "Joseph went up with Mary to Bethlehem to be registered, and Jesus was born there (Luke 2:3-7)."
+      ]
+    },
+    {
+      "key": "barabbas@Mat.27.16",
+      "name": "Barabbas",
+      "description": "Prisoner, a robber and murderer, released by Pilate in place of Jesus",
+      "summary": [
+        "\"A notable prisoner\", a robber, cast into prison for insurrection and murder in the city (Matthew 27:16; Luke 23:19; John 18:40).",
+        "Pilate offered to release Jesus or Barabbas at the feast; the people, persuaded by the chief priests, asked for Barabbas (Matthew 27:17-26).",
+        "\"You denied the Holy and Righteous One, and asked for a murderer to be granted to you\" (Acts 3:14)."
+      ]
+    },
+    { "key": "barqolomaios@Mat.10.3", "name": "Bartholomew", "description": "One of the twelve apostles, named with Philip" },
+    { "key": "bartimaios@Mrk.10.46", "name": "Bartimaeus", "description": "Blind beggar of Jericho, son of Timaeus, healed by Jesus" },
+    { "key": "bernikh@Act.25.13", "name": "Bernice", "description": "Who came with King Agrippa to Caesarea and heard Paul" },
+    { "key": "blastos@Act.12.20", "name": "Blastus", "description": "King Herod's chamberlain, won over by the men of Tyre and Sidon" },
+    {
+      "key": "kaiafas@Mat.26.3",
+      "name": "Caiaphas",
+      "description": "High priest that year, son-in-law of Annas, who said one man should die for the people",
+      "summary": [
+        "High priest that year, son-in-law of Annas (John 18:13). The chief priests and elders gathered in his court and plotted to take Jesus (Matthew 26:3-4).",
+        "He said it was better that one man should die for the people than the whole nation perish; \"this he did not say of himself, but being high priest that year he prophesied that Jesus would die for the nation\" (John 11:49-52; 18:14).",
+        "Jesus was taken to him and tried before the council; he tore his clothes and said, \"He has spoken blasphemy\" (Matthew 26:57-66).",
+        "He sat with the council that questioned Peter and John (Acts 4:6)."
+      ]
+    },
+    { "key": "karpos@2Ti.4.13", "name": "Carpus", "description": "Of Troas, with whom Paul left his cloak and the books" },
+    { "key": "xloh@1Co.1.11", "name": "Chloe", "description": "Whose household told Paul of the divisions at Corinth" },
+    { "key": "xouzas@Luk.8.3", "name": "Chuza", "description": "Herod's steward, husband of Joanna" },
+    { "key": "klaudia@2Ti.4.21", "name": "Claudia", "description": "Greets Timothy with Paul at Rome" },
+    { "key": "klaudios@Act.11.28", "name": "Claudius", "description": "Caesar in whose days the famine came, who ordered the Jews from Rome" },
+    { "key": "klhmhs@Php.4.3", "name": "Clement", "description": "Paul's fellow worker at Philippi, whose name is in the book of life" },
+    {
+      "key": "kornhlios@Act.10.1",
+      "name": "Cornelius",
+      "description": "Centurion of the Italian band at Caesarea, the first Gentile to receive the gospel by Peter",
+      "summary": [
+        "A centurion of the Italian band at Caesarea, devout and fearing God with all his house, giving alms and praying (Acts 10:1-2).",
+        "An angel told him to send for Peter at Joppa; Peter, taught by a vision not to call any man common or unclean, came (Acts 10:3-33).",
+        "As Peter spoke, holy spirit fell on all who heard, and they were baptized in the name of the Lord: \"God shows no partiality\" (Acts 10:34-48; 11:1-18; 15:7-9)."
+      ]
+    },
+    { "key": "krhskhs@2Ti.4.10", "name": "Crescens", "description": "Who left Paul for Galatia" },
+    { "key": "krispos@Act.18.8", "name": "Crispus", "description": "Ruler of the synagogue at Corinth, who believed with his household; baptized by Paul" },
+    { "key": "damaris@Act.17.34", "name": "Damaris", "description": "Woman of Athens who believed after Paul spoke on the Areopagus" },
+    { "key": "dhmas@Col.4.14", "name": "Demas", "description": "Paul's fellow worker, who forsook him, loving this present age" },
+    { "key": "dhmhtrios@Act.19.24", "name": "Demetrius", "description": "Silversmith of Ephesus who stirred up the riot against Paul" },
+    { "key": "dionusios@Act.17.34", "name": "Dionysius", "description": "The Areopagite, who believed after Paul spoke at Athens" },
+    { "key": "diotrefhs@3Jn.1.9", "name": "Diotrephes", "description": "Who loved to be first in the church, and would not receive John's brothers" },
+    { "key": "drousilla@Act.24.24", "name": "Drusilla", "description": "A Jewess, wife of Felix, who heard Paul with him" },
+    {
+      "key": "elisabet@Luk.1.5a",
+      "name": "Elizabeth",
+      "note": "TIPNR gave her a father it inferred, as the father also of a wife of Heli. Her father is not named; the record is dropped.",
+      "description": "Of the daughters of Aaron, wife of Zechariah, mother of John the Baptist",
+      "summary": [
+        "Of the daughters of Aaron, wife of Zechariah the priest. Both were righteous before God; they had no child, for she was barren, and both were old (Luke 1:5-7).",
+        "She conceived John, and said, \"Thus the Lord has done to me, to take away my reproach among men\" (Luke 1:24-25).",
+        "A relative of Mary. When Mary greeted her the babe leaped in her womb, and she was filled with holy spirit: \"Blessed are you among women\" (Luke 1:36, 39-45).",
+        "She named her son John (Luke 1:57-60)."
+      ],
+      "links": [["partner", "zaxarias@Luk.1.5", ""], ["child", "iwannhs@Mat.3.1", ""]]
+    },
+    { "key": "epainetos@Rom.16.5", "name": "Epaenetus", "description": "\"The firstfruits of Asia to Christ\", greeted by Paul" },
+    { "key": "epafras@Col.1.7", "name": "Epaphras", "description": "Of Colossae, Paul's fellow servant and fellow prisoner, who taught the Colossians" },
+    { "key": "epafroditos@Php.2.25", "name": "Epaphroditus", "description": "Sent by the Philippians to Paul; he was sick almost to death" },
+    { "key": "epikoureios@Act.17.18", "name": "Epicurean", "description": "Philosophers of Athens who disputed with Paul" },
+    { "key": "erastos@Act.19.22", "name": "Erastus", "description": "Paul's helper sent to Macedonia; the city treasurer of Corinth is of this name" },
+    { "key": "euboulos@2Ti.4.21", "name": "Eubulus", "description": "Greets Timothy with Paul at Rome" },
+    {
+      "key": "eunikh@2Ti.1.5",
+      "name": "Eunice",
+      "note": "TIPNR gave her a father it inferred, and made Lois her mother. Lois is Timothy's grandmother; the text does not say on whose side. The father is dropped and Lois marked uncertain.",
+      "description": "A believing Jewess, mother of Timothy, whose faith was in her first",
+      "summary": [
+        "Timothy's mother was \"a Jewess who believed\"; his father was a Greek (Acts 16:1).",
+        "\"The sincere faith that is in you, which lived first in your grandmother Lois and your mother Eunice\" (2 Timothy 1:5). From a child Timothy knew the holy scriptures (2 Timothy 3:15)."
+      ],
+      "links": [["mother", "lwis@2Ti.1.5", "?"], ["partner", "father-of-timothy@Act.16.1", ""], ["child", "timoqeos@Act.16.1", ""]]
+    },
+    { "key": "euodia@Php.4.2", "name": "Euodia", "description": "Woman of Philippi whom Paul begs to be of one mind with Syntyche" },
+    { "key": "eutuxos@Act.20.9", "name": "Eutychus", "description": "Young man of Troas who fell from the third storey as Paul talked, and was taken up alive" },
+    {
+      "key": "fhlic@Act.23.24",
+      "name": "Felix",
+      "description": "Governor of Judea, before whom Paul was tried, and who kept him two years",
+      "summary": [
+        "Governor at Caesarea, to whom Lysias sent Paul (Acts 23:24-26).",
+        "He heard Paul's accusers and Paul, and put them off (Acts 24:1-23).",
+        "With Drusilla his wife he heard Paul on faith in Christ; as Paul spoke of righteousness, self-control and the judgement to come, he trembled. He hoped for money, and left Paul bound when Festus succeeded him after two years (Acts 24:24-27)."
+      ]
+    },
+    { "key": "fortounatos@1Co.16.17", "name": "Fortunatus", "description": "Of Corinth; came to Paul with Stephanas and Achaicus" },
+    { "key": "libertinos@Act.6.9", "name": "Freedmen", "description": "The synagogue of the Freedmen, some of whom disputed with Stephen" },
+    { "key": "gaios@3Jn.1.1", "name": "Gaius", "description": "\"The beloved\", to whom John's third letter is written" },
+    { "key": "gaios@Act.19.29", "name": "Gaius", "description": "Macedonian, Paul's companion, seized in the riot at Ephesus" },
+    { "key": "gaios@Act.20.4", "name": "Gaius", "description": "Of Derbe, who went with Paul into Asia" },
+    { "key": "gaios@Rom.16.23", "name": "Gaius", "description": "Of Corinth, Paul's host and the whole church's; baptized by Paul" },
+    { "key": "galliwn@Act.18.12", "name": "Gallio", "description": "Proconsul of Achaia, who would not judge the Jews' case against Paul" },
+    {
+      "key": "gamalihl@Act.5.34",
+      "name": "Gamaliel",
+      "description": "Pharisee and teacher of the law, at whose feet Paul was brought up",
+      "summary": [
+        "A Pharisee in the council, a teacher of the law honoured by all the people. He counselled them to leave the apostles alone: \"if it is of God, you will not be able to overthrow it\" (Acts 5:34-39).",
+        "Paul was \"brought up in this city at the feet of Gamaliel\" (Acts 22:3)."
+      ]
+    },
+    { "key": "ermhs@Act.14.12", "name": "Hermes", "description": "Greek god, for whom the people of Lystra took Paul, the chief speaker" },
+    { "key": "ermogenhs@2Ti.1.15", "name": "Hermogenes", "description": "Of Asia, who turned away from Paul" },
+    {
+      "key": "hrwdhs@Act.12.1",
+      "name": "Herod",
+      "note": "TIPNR made Herodias his sister and Agrippa his son, from Josephus. The text gives him neither; both are marked uncertain.",
+      "description": "King Herod who killed James and imprisoned Peter, and was struck down at Caesarea",
+      "summary": [
+        "Herod the king laid hands on some of the church; he killed James the brother of John with the sword, and imprisoned Peter, whom an angel set free (Acts 12:1-11).",
+        "At Caesarea, in royal robes, he spoke to the people, who shouted, \"The voice of a god and not of a man\". An angel of the Lord struck him because he did not give God the glory, and he was eaten by worms and died (Acts 12:20-23).",
+        "The text does not give his family. Josephus calls him Agrippa, grandson of Herod the Great and brother of Herodias, and father of the Agrippa of Acts 25."
+      ],
+      "links": [["sibling", "hrwdias@Mat.14.3", "?"], ["child", "agrippas@Act.25.13", "?"]]
+    },
+    {
+      "key": "hrwdhs@Mat.14.1",
+      "name": "Herod",
+      "note": "TIPNR made him a son of Herod the Great and brother of Archelaus, from Josephus; the text does not say so. Marked uncertain. His brothers Philip are in the text (Mark 6:17; Luke 3:1).",
+      "description": "Herod the tetrarch of Galilee, who beheaded John the Baptist and mocked Jesus",
+      "summary": [
+        "Herod the tetrarch of Galilee, when John began to preach; his brother Philip was tetrarch of Ituraea (Luke 3:1).",
+        "He took Herodias, his brother Philip's wife. John told him, \"It is not lawful for you to have her\", and he imprisoned John and at Herodias's daughter's asking beheaded him (Mark 6:17-28).",
+        "Hearing of Jesus he said, \"John, whom I beheaded, has been raised\" (Mark 6:14-16). Jesus called him \"that fox\" (Luke 13:31-32).",
+        "Pilate sent Jesus to him. He questioned him, and with his soldiers mocked him and sent him back in a gorgeous robe; that day he and Pilate became friends (Luke 23:6-12; Acts 4:27).",
+        "Manaen, of the prophets at Antioch, was brought up with him (Acts 13:1)."
+      ],
+      "links": [["father", "hrwdhs@Mat.2.1", "?"], ["sibling", "arxelaos@Mat.2.22", "?"], ["sibling", "filippos@Mat.14.3", ""], ["sibling", "filippos@Luk.3.1", ""], ["partner", "hrwdias@Mat.14.3", ""]]
+    },
+    {
+      "key": "hrwdhs@Mat.2.1",
+      "name": "Herod",
+      "note": "TIPNR gave him four sons. The text gives him Archelaus (Matthew 2:22); the others are Josephus's, and are marked uncertain.",
+      "description": "King Herod of Judea, who killed the children of Bethlehem",
+      "summary": [
+        "Jesus was born in Bethlehem of Judea in the days of Herod the king (Matthew 2:1; Luke 1:5).",
+        "The wise men asked him where the king of the Jews was born. He sought the child to destroy him, and killed all the boys of Bethlehem two years old and under (Matthew 2:1-18).",
+        "After his death Joseph brought the child back from Egypt; Archelaus reigned in his place (Matthew 2:19-22)."
+      ],
+      "links": [["child", "arxelaos@Mat.2.22", ""], ["child", "hrwdhs@Mat.14.1", "?"], ["child", "filippos@Mat.14.3", "?"], ["child", "filippos@Luk.3.1", "?"]]
+    },
+    { "key": "hrwdianoi@Mat.22.16", "name": "Herodian", "description": "Party of Herod's supporters, who took counsel with the Pharisees against Jesus" },
+    {
+      "key": "hrwdias@Mat.14.3",
+      "name": "Herodias",
+      "note": "TIPNR made the Herod of Acts 12 her brother, from Josephus; the text does not say so. Marked uncertain.",
+      "description": "Wife of Herod the tetrarch, before of his brother Philip; she had John the Baptist beheaded",
+      "summary": [
+        "The wife of Philip, Herod's brother, whom Herod the tetrarch took (Matthew 14:3; Mark 6:17).",
+        "She held a grudge against John for saying it was not lawful, and when her daughter danced before Herod she had her ask for John's head on a platter (Mark 6:19-28)."
+      ],
+      "links": [["sibling", "hrwdhs@Act.12.1", "?"], ["partner", "hrwdhs@Mat.14.1", ""], ["partner", "filippos@Mat.14.3", ""], ["child", "salome@Mat.14.6", ""]]
+    },
+    { "key": "hrwdiwn@Rom.16.11", "name": "Herodion", "description": "Paul's kinsman, greeted at Rome" },
+    { "key": "umenaios@1Ti.1.20", "name": "Hymenaeus", "description": "Who said the resurrection was past already, and made shipwreck of the faith" },
+    { "key": "iaeiros@Mrk.5.22", "name": "Jairus", "description": "Ruler of a synagogue, whose daughter Jesus raised from the dead" },
+    { "key": "iambrhs@2Ti.3.8", "name": "Jambres", "description": "One of the two who withstood Moses, with Jannes" },
+    { "key": "iannhs@2Ti.3.8", "name": "Jannes", "description": "One of the two who withstood Moses, with Jambres" },
+    { "key": "iakwbos@Luk.6.16", "name": "James", "note": "TIPNR made him the father of Judas the apostle. Luke 6:16 and Acts 1:13 write \"Judas of James\", which may be son or brother. Marked uncertain.", "description": "Named as the kin of the apostle Judas (\"Judas of James\")", "links": [["child", "ioudas@Mat.10.3", "?"]] },
+    {
+      "key": "iakwbos@Mat.10.3",
+      "name": "James",
+      "description": "Son of Alphaeus, one of the twelve apostles; TIPNR takes him to be James the less",
+      "summary": [
+        "\"James the son of Alphaeus\", one of the twelve (Matthew 10:3; Mark 3:18; Luke 6:15; Acts 1:13).",
+        "TIPNR also takes him to be \"James the less\", whose mother Mary was at the cross with his brother Joses (Mark 15:40; Matthew 27:56). The text does not say they are one man."
+      ]
+    },
+    {
+      "key": "iakwbos@Mat.4.21",
+      "name": "James",
+      "note": "TIPNR made Salome his mother without doubt. Matthew 27:56 names \"the mother of the sons of Zebedee\" where Mark 15:40 names Salome; the text does not say they are one woman. Marked uncertain.",
+      "description": "Son of Zebedee, brother of John; an apostle, killed by Herod",
+      "summary": [
+        "Son of Zebedee, brother of John, a fisherman of Galilee called with his brother from their nets (Matthew 4:21-22).",
+        "One of the twelve, whom Jesus named with John Boanerges, \"sons of thunder\" (Mark 3:17). With Peter and John he saw Jairus's daughter raised, the transfiguration, and Gethsemane (Mark 5:37; 9:2; 14:33).",
+        "Asked to sit at Jesus' right and left: \"you will drink my cup\" (Mark 10:35-40).",
+        "Herod killed him with the sword (Acts 12:2)."
+      ],
+      "links": [["father", "zebedaios@Mat.4.21", ""], ["mother", "salwmh@Mat.20.20", "?"], ["sibling", "iwannhs@Mat.4.21", ""]]
+    },
+    { "key": "iaswn@Act.17.5", "name": "Jason", "description": "Of Thessalonica, Paul's host, dragged before the rulers by the mob" },
+    { "key": "iwannaiwanan@Luk.8.3", "name": "Joanna", "description": "Wife of Chuza, Herod's steward; she ministered to Jesus, and came to the tomb" },
+    { "key": "iwannhs@Act.4.6", "name": "John", "description": "Of the high priest's family, at the council that questioned Peter and John" },
+    {
+      "key": "iwannhs@Mat.3.1",
+      "name": "John",
+      "description": "John the Baptist, son of Zechariah and Elizabeth, who prepared the way of the Lord",
+      "summary": [
+        "Son of Zechariah the priest and Elizabeth, born in their old age. He would go before the Lord in the spirit and power of Elijah, to make ready a people prepared (Luke 1:5-17, 57-63).",
+        "He preached in the wilderness of Judea a baptism of repentance for the forgiveness of sins, the voice of one crying in the wilderness (Matthew 3:1-6; Isaiah 40:3).",
+        "He baptized Jesus in the Jordan, and saw the spirit come down on him: \"Behold, the Lamb of God, who takes away the sin of the world\" (Matthew 3:13-17; John 1:29-34).",
+        "\"He must increase, but I must decrease\" (John 3:30).",
+        "Herod the tetrarch imprisoned him for reproving him over Herodias, and beheaded him (Matthew 14:3-12).",
+        "\"Among those born of women there has not risen one greater\"; he is the Elijah who was to come (Matthew 11:11-14; 17:12-13)."
+      ]
+    },
+    {
+      "key": "iwshf@Mat.27.57",
+      "name": "Joseph",
+      "description": "Joseph of Arimathea, a rich councillor and disciple, who buried Jesus in his own tomb",
+      "summary": [
+        "A rich man of Arimathea, a member of the council, good and righteous, who had not consented to their decision, and who looked for the kingdom of God; a disciple of Jesus, secretly for fear of the Jews (Matthew 27:57; Luke 23:50-51; John 19:38).",
+        "He asked Pilate for the body of Jesus, wrapped it in linen with Nicodemus, and laid it in his own new tomb cut in the rock (Matthew 27:58-60; John 19:38-42)."
+      ]
+    },
+    { "key": "ioudas@Act.5.37", "name": "Judas", "description": "Judas of Galilee, who drew people after him in the days of the census and perished" },
+    { "key": "ioudas@Act.9.11", "name": "Judas", "description": "Of Straight Street in Damascus, in whose house Saul was" },
+    { "key": "ioulia@Rom.16.15", "name": "Julia", "description": "Greeted by Paul at Rome" },
+    { "key": "ioulios@Act.27.1", "name": "Julius", "description": "Centurion of the Augustan band, who brought Paul to Rome and treated him kindly" },
+    { "key": "iounias@Rom.16.7", "name": "Junia", "description": "Paul's kinsman and fellow prisoner, of note among the apostles" },
+    {
+      "key": "lazaros@Jhn.11.1",
+      "name": "Lazarus",
+      "note": "TIPNR gave him, Martha and Mary a father it inferred. Their father is not named; the record is dropped.",
+      "description": "Of Bethany, brother of Martha and Mary, whom Jesus raised from the dead",
+      "summary": [
+        "Of Bethany, the village of Mary and her sister Martha; \"he whom you love is sick\" (John 11:1-3).",
+        "Jesus came when he had been four days in the tomb, and said, \"I am the resurrection and the life\". He wept, and called with a loud voice, \"Lazarus, come out\", and he came out (John 11:17-44).",
+        "He sat at table with Jesus at Bethany, and the chief priests planned to kill him too (John 12:1-2, 9-11)."
+      ],
+      "links": [["sibling", "marqa@Luk.10.38", ""], ["sibling", "maria@Luk.10.39", ""]]
+    },
+    { "key": "lazaros@Luk.16.20", "name": "Lazarus", "description": "The beggar at the rich man's gate in Jesus' parable, carried to Abraham's bosom" },
+    { "key": "linos@2Ti.4.21", "name": "Linus", "description": "Greets Timothy with Paul at Rome" },
+    { "key": "lwis@2Ti.1.5", "name": "Lois", "note": "TIPNR made her the mother of Eunice, with a husband it inferred. She is Timothy's grandmother (2 Timothy 1:5), on whose side is not said. The husband is dropped and the link to Eunice marked uncertain.", "description": "Grandmother of Timothy, in whom his faith lived first", "links": [["child", "eunikh@2Ti.1.5", "?"]] },
+    { "key": "loukios@Act.13.1", "name": "Lucius", "description": "Lucius of Cyrene, a prophet and teacher at Antioch" },
+    {
+      "key": "loukas@2Co.13.13",
+      "name": "Luke",
+      "description": "\"The beloved physician\", Paul's fellow worker, with him at the last",
+      "summary": [
+        "\"Luke the beloved physician\" (Colossians 4:14), Paul's fellow worker (Philemon 24).",
+        "\"Only Luke is with me\" (2 Timothy 4:11).",
+        "The Gospel and the Acts are written to Theophilus by one who had followed all things closely from the first (Luke 1:1-4; Acts 1:1); the text does not name him. The \"we\" of Acts travels with Paul (Acts 16:10-17; 20:5-21:18; 27:1-28:16)."
+      ]
+    },
+    { "key": "ludia@Act.16.14", "name": "Lydia", "description": "Seller of purple of Thyatira, at Philippi, whose heart the Lord opened" },
+    { "key": "lusanias@Luk.3.1", "name": "Lysanias", "description": "Tetrarch of Abilene when John began to preach" },
+    { "key": "malxos@Jhn.18.10", "name": "Malchus", "description": "The high priest's servant whose ear Peter cut off" },
+    { "key": "manahn@Act.13.1", "name": "Manaen", "description": "Prophet and teacher at Antioch, brought up with Herod the tetrarch" },
+    {
+      "key": "marqa@Luk.10.38",
+      "name": "Martha",
+      "description": "Of Bethany, sister of Mary and Lazarus, who received Jesus into her house",
+      "summary": [
+        "She received Jesus into her house, and was distracted with much serving while Mary sat at his feet: \"Mary has chosen the good part\" (Luke 10:38-42).",
+        "\"Jesus loved Martha and her sister and Lazarus\" (John 11:5). When Lazarus died she met Jesus and said, \"I believe that you are the Christ, the Son of God\" (John 11:20-27).",
+        "She served at the supper in Bethany (John 12:2)."
+      ],
+      "links": [["sibling", "maria@Luk.10.39", ""], ["sibling", "lazaros@Jhn.11.1", ""]]
+    },
+    {
+      "key": "maria@Act.12.12",
+      "name": "Mary",
+      "note": "TIPNR described her as a man, made her the sister of Barnabas, and gave her a father and a husband it inferred. Her son Mark is Barnabas's cousin (Colossians 4:10), through whom is not said. The inferred records are dropped.",
+      "description": "Mary of Jerusalem, mother of John Mark, in whose house the church prayed",
+      "summary": [
+        "\"The house of Mary the mother of John whose other name was Mark, where many were gathered together and praying\". Peter came there when the angel freed him, and the servant girl Rhoda answered the door (Acts 12:12-13)."
+      ],
+      "links": [["child", "markos@Act.12.12", ""]]
+    },
+    {
+      "key": "maria@Luk.10.39",
+      "name": "Mary",
+      "description": "Of Bethany, sister of Martha and Lazarus, who sat at Jesus' feet and anointed him",
+      "summary": [
+        "She sat at the Lord's feet and heard his word, and chose the good part (Luke 10:39-42).",
+        "When Lazarus died she fell at Jesus' feet: \"Lord, if you had been here, my brother would not have died\" (John 11:28-33).",
+        "Six days before the passover she anointed Jesus' feet with costly ointment of nard and wiped them with her hair, for the day of his burial (John 11:2; 12:1-8)."
+      ],
+      "links": [["sibling", "marqa@Luk.10.38", ""], ["sibling", "lazaros@Jhn.11.1", ""]]
+    },
+    {
+      "key": "maria@Mat.27.56a",
+      "name": "Mary",
+      "note": "TIPNR made Matthew her son outright, through Alphaeus. It rests on Alphaeus being both Levi's father and her husband; marked uncertain.",
+      "description": "Mother of James the less and Joses, at the cross and the tomb",
+      "summary": [
+        "\"Mary the mother of James the less and of Joses\" watched the crucifixion from afar with Mary Magdalene and Salome, and came to the tomb (Mark 15:40, 47; 16:1; Matthew 27:56, 61; 28:1; Luke 24:10).",
+        "TIPNR takes her to be \"Mary of Clopas\" by the cross (John 19:25), and Clopas to be Alphaeus. The text does not join them."
+      ],
+      "links": [["partner", "alfaios@Mat.10.3", "?"], ["child", "iakwbos@Mat.10.3", ""], ["child", "iwshs@Mat.27.56", ""], ["child", "matqaios@Mat.9.9", "?"]]
+    },
+    { "key": "maria@Rom.16.6", "name": "Mary", "description": "\"Who laboured much for us\", greeted by Paul at Rome" },
+    {
+      "key": "maria@Mat.27.56b",
+      "name": "Mary Magdalene",
+      "description": "Mary Magdalene, out of whom seven demons went; the first to see Jesus risen",
+      "summary": [
+        "Mary called Magdalene, from whom seven demons had gone out; with other women she ministered to Jesus from her means (Luke 8:2-3).",
+        "She stood by the cross, and saw where he was laid (Matthew 27:56, 61; John 19:25).",
+        "Early on the first day of the week she came to the tomb and found it empty (John 20:1-2).",
+        "Jesus appeared first to her, and called her by name: \"Go to my brothers and say to them, I am ascending to my Father and your Father\" (Mark 16:9; John 20:11-18)."
+      ]
+    },
+    { "key": "matqiasmaqqias@Act.1.23", "name": "Matthias", "description": "Chosen by lot to take Judas's place among the twelve" },
+    { "key": "mnaswn@Act.21.16", "name": "Mnason", "description": "Of Cyprus, an early disciple, with whom Paul lodged on the way to Jerusalem" },
+    { "key": "narkissos@Rom.16.11", "name": "Narcissus", "description": "Whose household in the Lord Paul greets at Rome" },
+    {
+      "key": "naqanahl@Jhn.1.45",
+      "name": "Nathanael",
+      "description": "Of Cana in Galilee, an Israelite in whom there is no deceit",
+      "summary": [
+        "Philip found him and said, \"We have found him of whom Moses wrote\". \"Can anything good come out of Nazareth?\" (John 1:45-46).",
+        "\"Behold, an Israelite indeed, in whom there is no deceit\". He answered, \"Rabbi, you are the Son of God; you are the King of Israel\" (John 1:47-49).",
+        "Of Cana in Galilee; he was by the Sea of Tiberias when Jesus appeared to the disciples (John 21:2)."
+      ]
+    },
+    { "key": "naaziyr@Num.6.2", "name": "Nazirites", "description": "Those separated to Yahweh by a vow, who drank no wine and let no razor touch their head" },
+    { "key": "nhreus@Rom.16.15", "name": "Nereus", "description": "Greeted by Paul at Rome, with his sister" },
+    { "key": "nerwn@Php.4.22", "name": "Nero", "description": "Caesar, of whose household saints greeted the Philippians" },
+    { "key": "nikanwr@Act.6.5", "name": "Nicanor", "description": "One of the seven chosen to serve the tables" },
+    {
+      "key": "nikodhmos@Jhn.3.1",
+      "name": "Nicodemus",
+      "description": "Pharisee and ruler of the Jews, who came to Jesus by night and brought spices for his burial",
+      "summary": [
+        "A Pharisee, a ruler of the Jews, who came to Jesus by night; \"unless one is born from above he cannot see the kingdom of God\" (John 3:1-21).",
+        "In the council he asked, \"Does our law judge a man without first hearing him?\" (John 7:50-51).",
+        "He brought a mixture of myrrh and aloes, about a hundred pounds, and with Joseph of Arimathea bound the body of Jesus in linen (John 19:39-40)."
+      ]
+    },
+    { "key": "nikolaiths@Rev.2.6", "name": "Nicolaitans", "description": "Those whose works and teaching Jesus hates, at Ephesus and Pergamum" },
+    { "key": "nikolaos@Act.6.5", "name": "Nicolaus", "description": "A proselyte of Antioch, one of the seven chosen to serve the tables" },
+    { "key": "numfas@Col.4.15", "name": "Nympha", "description": "Of Laodicea, in whose house the church met" },
+    { "key": "olumpas@Rom.16.15", "name": "Olympas", "description": "Greeted by Paul at Rome" },
+    {
+      "key": "onhsimos@Col.4.9",
+      "name": "Onesimus",
+      "description": "Philemon's slave, who became Paul's son in the faith and was sent back as a brother",
+      "summary": [
+        "\"My child Onesimus, whom I begot in my bonds\", once useless to Philemon, now useful; Paul sent him back \"no longer as a slave but more than a slave, a beloved brother\" (Philemon 10-16).",
+        "\"The faithful and beloved brother, who is one of you\", sent with Tychicus to Colossae (Colossians 4:9)."
+      ]
+    },
+    { "key": "onhsiforos@2Ti.1.16", "name": "Onesiphorus", "description": "Who often refreshed Paul, and sought him out in Rome; not ashamed of his chain" },
+    { "key": "parmenas@Act.6.5", "name": "Parmenas", "description": "One of the seven chosen to serve the tables" },
+    { "key": "patrobas@Rom.16.14", "name": "Patrobas", "description": "Greeted by Paul at Rome" },
+    { "key": "persis@Rom.16.12", "name": "Persis", "description": "\"The beloved Persis, who laboured much in the Lord\"" },
+    { "key": "fanouhl@Luk.2.36", "name": "Phanuel", "description": "Of the tribe of Asher, father of Anna the prophetess" },
+    {
+      "key": "farisaios@Mat.3.7",
+      "name": "Pharisee",
+      "description": "The party of the Jews strictest in keeping the law and the traditions of the elders",
+      "summary": [
+        "\"The strictest party of our religion\" (Acts 26:5); they kept the traditions of the elders (Mark 7:3-5).",
+        "Jesus called them hypocrites, who tithed mint and left the weightier matters of the law (Matthew 23).",
+        "They say there is a resurrection, angels and spirit, which the Sadducees deny (Acts 23:8). Nicodemus, Gamaliel and Paul were Pharisees (John 3:1; Acts 5:34; Philippians 3:5)."
+      ]
+    },
+    { "key": "filhmwn@Phm.1.1", "name": "Philemon", "description": "Paul's beloved fellow worker, in whose house the church met; master of Onesimus" },
+    { "key": "filhtos@2Ti.2.17", "name": "Philetus", "description": "Who with Hymenaeus said the resurrection was past already" },
+    {
+      "key": "filippos@Act.6.5",
+      "name": "Philip",
+      "description": "Philip the evangelist, one of the seven, who preached in Samaria and baptized the Ethiopian",
+      "summary": [
+        "One of the seven chosen to serve the tables (Acts 6:5).",
+        "He preached Christ in Samaria, with signs; many believed and were baptized, Simon the sorcerer among them (Acts 8:5-13).",
+        "On the road to Gaza he preached Jesus to the Ethiopian eunuch from Isaiah 53, and baptized him (Acts 8:26-39).",
+        "\"Philip the evangelist\" lived at Caesarea; he had four unmarried daughters who prophesied, and Paul stayed with him (Acts 21:8-9)."
+      ]
+    },
+    { "key": "filippos@Luk.3.1", "name": "Philip", "note": "TIPNR made him a son of Herod the Great, from Josephus; the text names only his brother Herod (Luke 3:1). The father and brothers other than Herod are marked uncertain.", "description": "Philip the tetrarch of Ituraea and Trachonitis, brother of Herod", "links": [["father", "hrwdhs@Mat.2.1", "?"], ["sibling", "arxelaos@Mat.2.22", "?"], ["sibling", "hrwdhs@Mat.14.1", ""], ["sibling", "filippos@Mat.14.3", "?"]] },
+    {
+      "key": "filippos@Mat.10.3",
+      "name": "Philip",
+      "description": "Philip of Bethsaida, one of the twelve apostles, who brought Nathanael",
+      "summary": [
+        "Of Bethsaida, the city of Andrew and Peter. Jesus found him and said, \"Follow me\"; he found Nathanael (John 1:43-46).",
+        "One of the twelve (Matthew 10:3). Jesus tested him before feeding the five thousand (John 6:5-7). The Greeks came to him wanting to see Jesus (John 12:21-22).",
+        "\"Lord, show us the Father\": \"He who has seen me has seen the Father\" (John 14:8-9)."
+      ]
+    },
+    { "key": "filippos@Mat.14.3", "name": "Philip", "note": "TIPNR made him a son of Herod the Great and gave him Salome for a daughter, from Josephus. The text has him Herod's brother and Herodias's husband (Mark 6:17), and does not name her daughter's father. The father, Salome and the other brothers are marked uncertain.", "description": "Brother of Herod the tetrarch, first husband of Herodias", "links": [["father", "hrwdhs@Mat.2.1", "?"], ["sibling", "arxelaos@Mat.2.22", "?"], ["sibling", "hrwdhs@Mat.14.1", ""], ["sibling", "filippos@Luk.3.1", "?"], ["partner", "hrwdias@Mat.14.3", ""], ["child", "salome@Mat.14.6", "?"]] },
+    { "key": "filologos@Rom.16.15", "name": "Philologus", "description": "Greeted by Paul at Rome, with Julia" },
+    { "key": "flegwn@Rom.16.14", "name": "Phlegon", "description": "Greeted by Paul at Rome" },
+    { "key": "foibh@Rom.16.1", "name": "Phoebe", "description": "Servant of the church at Cenchreae, a helper of many and of Paul" },
+    { "key": "fugellos@2Ti.1.15", "name": "Phygelus", "description": "Of Asia, who turned away from Paul" },
+    { "key": "proxoros@Act.6.5", "name": "Prochorus", "description": "One of the seven chosen to serve the tables" },
+    { "key": "poplios@Act.28.7", "name": "Publius", "description": "Chief man of Malta, who received Paul; Paul healed his father" },
+    { "key": "poudhs@2Ti.4.21", "name": "Pudens", "description": "Greets Timothy with Paul at Rome" },
+    { "key": "purros@Act.20.4", "name": "Pyrrhus", "description": "Father of Sopater of Berea, as other manuscripts read Acts 20:4" },
+    { "key": "kouartos@Rom.16.23", "name": "Quartus", "description": "\"The brother\", who greets the Romans with Paul" },
+    { "key": "kurhnios@Luk.2.2", "name": "Quirinius", "description": "Governor of Syria at the first registration, when Jesus was born" },
+    { "key": "rodh@Act.12.13", "name": "Rhoda", "description": "Servant girl in Mary's house who knew Peter's voice at the gate" },
+    { "key": "roufos@Mrk.15.21", "name": "Rufus", "description": "Son of Simon of Cyrene, brother of Alexander" },
+    { "key": "roufos@Rom.16.13", "name": "Rufus", "description": "\"Chosen in the Lord\", greeted by Paul with his mother, \"and mine\"" },
+    {
+      "key": "saddoukaios@Mat.3.7",
+      "name": "Sadducee",
+      "description": "The party of the chief priests, who say there is no resurrection, angel or spirit",
+      "summary": [
+        "\"The Sadducees say that there is no resurrection, neither angel nor spirit\" (Acts 23:8). Jesus answered their question about the wife of seven brothers: \"you are wrong, knowing neither the scriptures nor the power of God\" (Matthew 22:23-33).",
+        "The high priest and those with him were of their party, and laid hands on the apostles (Acts 5:17-18)."
+      ]
+    },
+    {
+      "key": "salome@Mat.14.6",
+      "name": "Salome",
+      "note": "TIPNR made Philip her father, and names her Salome, both from Josephus. The text calls her \"the daughter of Herodias\" (Matthew 14:6; Mark 6:22). Philip is marked uncertain.",
+      "description": "The daughter of Herodias, who danced before Herod and asked for John's head",
+      "summary": [
+        "\"The daughter of Herodias\" danced before Herod on his birthday and pleased him. Prompted by her mother she asked for the head of John the Baptist on a platter (Matthew 14:6-11; Mark 6:22-28).",
+        "The text does not name her. Josephus calls Herodias's daughter Salome."
+      ],
+      "links": [["father", "filippos@Mat.14.3", "?"], ["mother", "hrwdias@Mat.14.3", ""]]
+    },
+    { "key": "sapfeirh@Act.5.1", "name": "Sapphira", "description": "Wife of Ananias, who lied with him about the price of their land and died" },
+    { "key": "skeuas@Act.19.14", "name": "Sceva", "description": "Jewish chief priest at Ephesus, whose seven sons tried to cast out a spirit in Jesus' name" },
+    { "key": "sekoundos@Act.20.4", "name": "Secundus", "description": "Of Thessalonica, who went with Paul into Asia" },
+    { "key": "sergiospaulos@Act.13.7", "name": "Sergius Paulus", "description": "Proconsul of Cyprus, a man of understanding, who believed" },
+    {
+      "key": "sumewn@Luk.2.25",
+      "name": "Simeon",
+      "description": "Righteous and devout man of Jerusalem, who took the child Jesus in his arms",
+      "summary": [
+        "Righteous and devout, looking for the consolation of Israel; it was revealed to him that he would not see death before he had seen the Lord's Christ (Luke 2:25-26).",
+        "He took the child in his arms in the temple: \"Now let your servant depart in peace, for my eyes have seen your salvation\". He told Mary a sword would pierce her own soul (Luke 2:27-35)."
+      ]
+    },
+    { "key": "simwn@Act.8.13", "name": "Simon", "description": "Simon the tanner of Joppa, by the sea, with whom Peter lodged" },
+    {
+      "key": "simwn@Act.8.9",
+      "name": "Simon",
+      "description": "Simon the sorcerer of Samaria, who believed, and offered money for the gift of the spirit",
+      "summary": [
+        "He practised sorcery in Samaria and amazed the people, who called him \"the great power of God\" (Acts 8:9-11).",
+        "He believed and was baptized, and followed Philip (Acts 8:13).",
+        "He offered the apostles money for the power to give holy spirit. Peter said, \"Your money perish with you\"; he asked them to pray for him (Acts 8:18-24)."
+      ]
+    },
+    { "key": "simwn@Jhn.6.71", "name": "Simon", "description": "Simon Iscariot, father of Judas who betrayed Jesus" },
+    {
+      "key": "simwn@Mat.26.6",
+      "name": "Simon",
+      "description": "Simon the leper of Bethany, in whose house Jesus was anointed",
+      "summary": [
+        "Jesus was at Bethany in the house of Simon the leper, where a woman poured costly ointment on his head (Matthew 26:6-13; Mark 14:3-9).",
+        "TIPNR also gives him Simon the Pharisee, in whose house a sinful woman anointed Jesus' feet (Luke 7:36-50). The text does not say they are one man."
+      ]
+    },
+    { "key": "simwn@Mat.27.32", "name": "Simon", "description": "Simon of Cyrene, father of Alexander and Rufus, made to carry the cross" },
+    { "key": "swsqenhs@Act.18.17", "name": "Sosthenes", "description": "Ruler of the synagogue at Corinth, beaten before Gallio's seat" },
+    { "key": "staxus@Rom.16.9", "name": "Stachys", "description": "\"My beloved\", greeted by Paul at Rome" },
+    { "key": "stefanas@1Co.1.16", "name": "Stephanas", "description": "Of Corinth, whose household were the firstfruits of Achaia, baptized by Paul" },
+    {
+      "key": "stefanos@Act.6.5",
+      "name": "Stephen",
+      "description": "One of the seven, full of faith and holy spirit; the first stoned for Christ",
+      "summary": [
+        "\"A man full of faith and of holy spirit\", chosen with six others to serve the tables (Acts 6:5).",
+        "He did great wonders and signs, and those of the synagogue of the Freedmen could not withstand his wisdom; they brought him before the council (Acts 6:8-15).",
+        "He set out Israel's history from Abraham to Solomon's house, and said they had always resisted the holy spirit (Acts 7:1-53).",
+        "He saw the heavens opened and the Son of man standing at the right hand of God. They stoned him, and he said, \"Lord, do not hold this sin against them\". Saul consented to his death (Acts 7:54-8:1; 22:20)."
+      ]
+    },
+    { "key": "stwikos@Act.17.18", "name": "Stoic", "description": "Philosophers of Athens who disputed with Paul" },
+    { "key": "sousanna@Luk.8.3", "name": "Susanna", "description": "One of the women who ministered to Jesus from their means" },
+    { "key": "suntuxh@Php.4.2", "name": "Syntyche", "description": "Woman of Philippi whom Paul begs to be of one mind with Euodia" },
+    { "key": "tertios@Rom.16.22", "name": "Tertius", "description": "Who wrote the letter to the Romans for Paul" },
+    { "key": "tertullos@Act.24.1", "name": "Tertullus", "description": "Orator who accused Paul before Felix" },
+    { "key": "qeofilos@Luk.1.3", "name": "Theophilus", "description": "\"Most excellent Theophilus\", to whom Luke and Acts are written" },
+    { "key": "qeudas@Act.5.36", "name": "Theudas", "description": "Who claimed to be somebody, and was slain with his four hundred" },
+    { "key": "tiberios@Mat.22.17", "name": "Tiberius", "description": "Tiberius Caesar, in whose fifteenth year John began to preach; the Caesar of the tribute money" },
+    { "key": "timaios@Mrk.10.46", "name": "Timaeus", "description": "Father of blind Bartimaeus of Jericho" },
+    { "key": "timwn@Act.6.5", "name": "Timon", "description": "One of the seven chosen to serve the tables" },
+    {
+      "key": "timoqeos@Act.16.1",
+      "name": "Timothy",
+      "description": "Son of a believing Jewess and a Greek, of Lystra; Paul's son in the faith",
+      "summary": [
+        "A disciple at Lystra, son of a believing Jewess and a Greek father, well spoken of by the brothers. Paul circumcised him and took him with him (Acts 16:1-3).",
+        "From a child he knew the holy scriptures; his faith lived first in his grandmother Lois and his mother Eunice (2 Timothy 1:5; 3:15).",
+        "Paul sent him to Thessalonica, Corinth and Philippi, and named him with himself in six letters: \"my beloved and faithful child in the Lord\" (1 Corinthians 4:17; Philippians 2:19-22; 1 Thessalonians 3:2).",
+        "Two letters are written to him (1 Timothy 1:2; 2 Timothy 1:2). He was set free from prison (Hebrews 13:23)."
+      ]
+    },
+    { "key": "father-of-timothy@Act.16.1", "name": "father of Timothy", "description": "A Greek, the father of Timothy" },
+    {
+      "key": "titos@2Co.2.13",
+      "name": "Titus",
+      "description": "A Greek, Paul's son in the faith and fellow worker, left in Crete",
+      "summary": [
+        "A Greek, not compelled to be circumcised, who went up with Paul and Barnabas to Jerusalem (Galatians 2:1-3).",
+        "Paul's brother and partner, sent to Corinth; his coming comforted Paul in Macedonia (2 Corinthians 2:13; 7:6-7; 8:16-23).",
+        "\"My true child in a common faith\", left in Crete to appoint elders in every city (Titus 1:4-5). He went to Dalmatia (2 Timothy 4:10)."
+      ]
+    },
+    { "key": "trofimos@Act.20.4", "name": "Trophimus", "description": "An Ephesian who went with Paul; left sick at Miletus" },
+    { "key": "trufaina@Rom.16.12", "name": "Tryphaena", "description": "\"Who labour in the Lord\", greeted with Tryphosa" },
+    { "key": "trufwsa@Rom.16.12", "name": "Tryphosa", "description": "\"Who labour in the Lord\", greeted with Tryphaena" },
+    { "key": "tuxikos@Act.20.4", "name": "Tychicus", "description": "Of Asia, \"the beloved brother and faithful minister\", Paul's messenger" },
+    { "key": "turannos@Act.19.9", "name": "Tyrannus", "description": "In whose school at Ephesus Paul reasoned daily for two years" },
+    { "key": "ourbanos@Rom.16.9", "name": "Urbanus", "description": "\"Our fellow worker in Christ\", greeted by Paul at Rome" },
+    {
+      "key": "zakxaios@Luk.19.2",
+      "name": "Zacchaeus",
+      "description": "Chief tax collector of Jericho, who climbed a sycamore to see Jesus",
+      "summary": [
+        "A chief tax collector of Jericho, and rich. Small of stature, he ran ahead and climbed a sycamore to see Jesus (Luke 19:1-4).",
+        "\"Zacchaeus, hurry and come down, for today I must stay at your house\". He gave half his goods to the poor, and restored fourfold what he had taken by fraud: \"Today salvation has come to this house\" (Luke 19:5-10)."
+      ]
+    },
+    { "key": "kananithskananaios@Mat.10.4", "name": "Zealot", "description": "\"Zealot\" (\"Cananaean\"), what Simon the apostle was called" },
+    {
+      "key": "zebedaios@Mat.4.21",
+      "name": "Zebedee",
+      "description": "Fisherman of Galilee, father of James and John",
+      "summary": [
+        "Father of James and John, mending nets with them in the boat when Jesus called them; they left him with the hired servants (Matthew 4:21-22; Mark 1:19-20).",
+        "\"The mother of the sons of Zebedee\" asked that they sit at Jesus' right and left (Matthew 20:20); the text does not name her."
+      ]
+    },
+    {
+      "key": "zaxarias@Luk.1.5",
+      "name": "Zechariah",
+      "description": "Priest of the division of Abijah, husband of Elizabeth, father of John the Baptist",
+      "summary": [
+        "A priest of the division of Abijah, husband of Elizabeth; both righteous before God, without a child, and old (Luke 1:5-7).",
+        "As he burned incense in the temple Gabriel told him he would have a son, John. He did not believe, and was dumb until the day it came about (Luke 1:8-22).",
+        "At the naming he wrote, \"His name is John\", and his tongue was loosed; filled with holy spirit he prophesied, \"Blessed be the Lord God of Israel\" (Luke 1:59-79)."
+      ]
+    },
+    { "key": "zhnas@Tit.3.13", "name": "Zenas", "description": "The lawyer, to be sent on his way with Apollos" },
+    { "key": "zeusdis@Act.14.12", "name": "Zeus", "description": "Greek god, for whom the people of Lystra took Barnabas; his priest brought oxen to sacrifice" },
+    { "key": "a-wife-of-peter@Mat.8.14", "name": "a wife of Peter", "description": "Peter's wife, who went with him (1 Corinthians 9:5); her mother Jesus healed" },
+    { "key": "motherinlaw-of-peter@Mat.8.14", "name": "motherInLaw of Peter", "description": "Peter's wife's mother, sick of a fever, whom Jesus healed" },
+    { "key": "daughter-of-annas@Jhn.18.13", "name": "daughter of Annas", "description": "Wife of Caiaphas, as he was Annas's son-in-law" }
   ]
 }
