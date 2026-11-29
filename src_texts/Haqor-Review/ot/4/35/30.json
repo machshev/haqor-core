@@ -1,6 +1,67 @@
 {
   "book": 4,
   "chapter": 35,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "If anyone",
+        "position": 0
+      },
+      {
+        "gloss": "kills",
+        "position": 1
+      },
+      {
+        "gloss": "a person",
+        "position": 2
+      },
+      {
+        "gloss": "on the testimony of",
+        "position": 3
+      },
+      {
+        "gloss": "witnesses",
+        "position": 4
+      },
+      {
+        "gloss": "shall be put to death",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "the killer",
+        "position": 7
+      },
+      {
+        "gloss": "And witness",
+        "position": 8
+      },
+      {
+        "gloss": "one",
+        "position": 9
+      },
+      {
+        "gloss": "not",
+        "position": 10
+      },
+      {
+        "gloss": "shall testify",
+        "position": 11
+      },
+      {
+        "gloss": "against a person",
+        "position": 12
+      },
+      {
+        "gloss": "for a capital sentence",
+        "position": 13
+      }
+    ],
+    "translation": "[If anyone|0] [kills|1] [a person|2], [the killer|7] {([object|6])} [shall be put to death|5] [on the testimony of|3] [witnesses|4]. [And|8] [one|9] [witness|8] [shall|11] [not|10] [testify|11] [against a person|12] [for a capital sentence|13]."
+  },
   "source": "ot",
   "verse": 30,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "any",
+        "gloss": "If anyone",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -26,7 +87,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "one who strikes down",
+        "gloss": "kills",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HVhrmsc",
@@ -58,7 +119,7 @@
           "existing": "ph",
           "word": 0
         },
-        "gloss": "to the mouth of",
+        "gloss": "on the testimony of",
         "language": "he",
         "lemma": "פֶּה",
         "morph": "HR/Ncmsc",
@@ -90,7 +151,7 @@
           "existing": "r97",
           "word": 0
         },
-        "gloss": "someone will kill",
+        "gloss": "shall be put to death",
         "language": "he",
         "lemma": "רָצַח",
         "morph": "HVqi3ms",
@@ -106,7 +167,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +199,7 @@
           "existing": "3wd",
           "word": 1
         },
-        "gloss": "and a witness",
+        "gloss": "And witness",
         "language": "he",
         "lemma": "עֵד",
         "morph": "HC/Ncmsa",
@@ -186,7 +247,7 @@
           "existing": "3nh",
           "word": 4
         },
-        "gloss": "he will testify",
+        "gloss": "shall testify",
         "language": "he",
         "lemma": "עָנָה",
         "morph": "HVqi3ms",
@@ -202,7 +263,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "against anyone",
+        "gloss": "against a person",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HR/Ncbsa",
@@ -218,7 +279,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "to die",
+        "gloss": "for a capital sentence",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HR/Vqc",

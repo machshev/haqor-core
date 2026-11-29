@@ -1,6 +1,59 @@
 {
   "book": 4,
   "chapter": 26,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The sons of",
+        "position": 0
+      },
+      {
+        "gloss": "Manasseh",
+        "position": 1
+      },
+      {
+        "gloss": "of Makir",
+        "position": 2
+      },
+      {
+        "gloss": "clan",
+        "position": 3
+      },
+      {
+        "gloss": "the Makirite",
+        "position": 4
+      },
+      {
+        "gloss": "and Makir",
+        "position": 5
+      },
+      {
+        "gloss": "fathered",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "Gilead",
+        "position": 8
+      },
+      {
+        "gloss": "of Gilead",
+        "position": 9
+      },
+      {
+        "gloss": "clan",
+        "position": 10
+      },
+      {
+        "gloss": "the Gileadite",
+        "position": 11
+      }
+    ],
+    "translation": "[The sons of|0] [Manasseh|1]: [of Makir|2], [the Makirite|4] [clan|3]; [and Makir|5] [fathered|6] {([object|7])} [Gilead|8]; [of Gilead|9], [the Gileadite|11] [clan|10]."
+  },
   "source": "ot",
   "verse": 29,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the descendants of",
+        "gloss": "The sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -58,7 +111,7 @@
           "existing": "xp7",
           "word": 0
         },
-        "gloss": "the clan of",
+        "gloss": "clan",
         "language": "he",
         "lemma": "מִשְׁפָּחָה",
         "morph": "HNcfsc",
@@ -76,7 +129,7 @@
           },
           "word": 5
         },
-        "gloss": "the Makirites",
+        "gloss": "the Makirite",
         "language": "he",
         "lemma": "מָכִירִי",
         "morph": "HTd/Ngmsa",
@@ -108,7 +161,7 @@
           "existing": "yld",
           "word": 0
         },
-        "gloss": "he fathered",
+        "gloss": "fathered",
         "language": "he",
         "lemma": "יָלַד",
         "morph": "HVhp3ms",
@@ -124,7 +177,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -137,7 +190,7 @@
     {
       "analysis": {
         "entry": {
-          "existing": "gl3d",
+          "existing": "ggile3aad",
           "word": 0
         },
         "gloss": "Gilead",
@@ -153,7 +206,7 @@
     {
       "analysis": {
         "entry": {
-          "existing": "gl3d",
+          "existing": "ggile3aad",
           "word": 0
         },
         "gloss": "of Gilead",
@@ -172,7 +225,7 @@
           "existing": "xp7",
           "word": 0
         },
-        "gloss": "the clan of",
+        "gloss": "clan",
         "language": "he",
         "lemma": "מִשְׁפָּחָה",
         "morph": "HNcfsc",
@@ -188,7 +241,7 @@
           "existing": "gl3d",
           "word": 1
         },
-        "gloss": "the Gileadites",
+        "gloss": "the Gileadite",
         "language": "he",
         "lemma": "גִּלְעָדִי",
         "morph": "HTd/Ngmsa",

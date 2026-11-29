@@ -1,6 +1,63 @@
 {
   "book": 4,
   "chapter": 32,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and passes over",
+        "position": 0
+      },
+      {
+        "gloss": "from among you",
+        "position": 1
+      },
+      {
+        "gloss": "every",
+        "position": 2
+      },
+      {
+        "gloss": "armed man",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "the Jordan",
+        "position": 5
+      },
+      {
+        "gloss": "before",
+        "position": 6
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 7
+      },
+      {
+        "gloss": "until",
+        "position": 8
+      },
+      {
+        "gloss": "he has dispossessed",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "his enemies",
+        "position": 11
+      },
+      {
+        "gloss": "before him",
+        "position": 12
+      }
+    ],
+    "translation": "[and|0] [every|2] [armed man|3] [passes over|0] {([object|4])} [the Jordan|5] [from among you|1] [before|6] [Yahweh|7] [until|8] [he has dispossessed|9] {([object|10])} [his enemies|11] [before him|12],"
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "and he will pass over",
+        "gloss": "and passes over",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HC/Vqq3ms",
@@ -26,7 +83,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "of you",
+        "gloss": "from among you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2mp",
@@ -58,7 +115,7 @@
           "existing": "7l9",
           "word": 0
         },
-        "gloss": "equipped man",
+        "gloss": "armed man",
         "language": "he",
         "lemma": "חָלַץ",
         "morph": "HVqsmsa",
@@ -74,7 +131,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +211,7 @@
           "existing": "yrx",
           "word": 0
         },
-        "gloss": "has dispossessed he",
+        "gloss": "he has dispossessed",
         "language": "he",
         "lemma": "יָרַשׁ",
         "morph": "HVhc/Sp3ms",
@@ -170,7 +227,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -186,7 +243,7 @@
           "existing": "2yb",
           "word": 0
         },
-        "gloss": "enemies his",
+        "gloss": "his enemies",
         "language": "he",
         "lemma": "אָיַב",
         "morph": "HVqrmpc/Sp3ms",
@@ -202,7 +259,7 @@
           "existing": "pnh",
           "word": 2
         },
-        "gloss": "from before him",
+        "gloss": "before him",
         "language": "he",
         "lemma": "מִפְּנֵי",
         "morph": "HR/Ncbpc/Sp3ms",

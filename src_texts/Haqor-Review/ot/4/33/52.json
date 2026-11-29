@@ -1,6 +1,87 @@
 {
   "book": 4,
   "chapter": 33,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "then you shall dispossess",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "all",
+        "position": 2
+      },
+      {
+        "gloss": "the inhabitants of",
+        "position": 3
+      },
+      {
+        "gloss": "the land",
+        "position": 4
+      },
+      {
+        "gloss": "from before you",
+        "position": 5
+      },
+      {
+        "gloss": "and you shall destroy",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "all",
+        "position": 8
+      },
+      {
+        "gloss": "their carved figures",
+        "position": 9
+      },
+      {
+        "gloss": "and",
+        "position": 10
+      },
+      {
+        "gloss": "all",
+        "position": 11
+      },
+      {
+        "gloss": "the images of",
+        "position": 12
+      },
+      {
+        "gloss": "their molten metal",
+        "position": 13
+      },
+      {
+        "gloss": "you shall destroy",
+        "position": 14
+      },
+      {
+        "gloss": "and",
+        "position": 15
+      },
+      {
+        "gloss": "all",
+        "position": 16
+      },
+      {
+        "gloss": "their high places",
+        "position": 17
+      },
+      {
+        "gloss": "you shall destroy",
+        "position": 18
+      }
+    ],
+    "translation": "[then you shall dispossess|0] {([object|1])} [all|2] [the inhabitants of|3] [the land|4] [from before you|5], [and you shall destroy|6] {([object|7])} [all|8] [their carved figures|9], [and|10] [all|11] [the images of|12] [their molten metal|13] [you shall destroy|14], [and|15] [all|16] [their high places|17] [you shall destroy|18]."
+  },
   "source": "ot",
   "verse": 52,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "yrx",
           "word": 0
         },
-        "gloss": "and you will dispossess",
+        "gloss": "then you shall dispossess",
         "language": "he",
         "lemma": "יָרַשׁ",
         "morph": "HC/Vhq2mp",
@@ -26,7 +107,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +187,7 @@
           "existing": "2bd",
           "word": 0
         },
-        "gloss": "and you will destroy",
+        "gloss": "and you shall destroy",
         "language": "he",
         "lemma": "אָבַד",
         "morph": "HC/Vpq2mp",
@@ -122,7 +203,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +235,7 @@
           "existing": "ckh",
           "word": 0
         },
-        "gloss": "carved images their",
+        "gloss": "their carved figures",
         "language": "he",
         "lemma": "מַשְׂכִּית",
         "morph": "HNcfpc/Sp3mp",
@@ -170,7 +251,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -218,7 +299,7 @@
           "existing": "nsk",
           "word": 1
         },
-        "gloss": "molten metal their",
+        "gloss": "their molten metal",
         "language": "he",
         "lemma": "מַסֵּכָה",
         "morph": "HNcfpc/Sp3mp",
@@ -234,7 +315,7 @@
           "existing": "2bd",
           "word": 0
         },
-        "gloss": "you will destroy",
+        "gloss": "you shall destroy",
         "language": "he",
         "lemma": "אָבַד",
         "morph": "HVpi2mp",
@@ -250,7 +331,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -282,7 +363,7 @@
           "existing": "bmh",
           "word": 0
         },
-        "gloss": "high places their",
+        "gloss": "their high places",
         "language": "he",
         "lemma": "בָּמָה",
         "morph": "HNcfpc/Sp3mp",
@@ -298,7 +379,7 @@
           "existing": "xmd",
           "word": 0
         },
-        "gloss": "you will demolish",
+        "gloss": "you shall destroy",
         "language": "he",
         "lemma": "שָׁמַד",
         "morph": "HVhi2mp",

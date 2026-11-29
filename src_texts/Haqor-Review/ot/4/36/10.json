@@ -1,6 +1,47 @@
 {
   "book": 4,
   "chapter": 36,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Just as",
+        "position": 0
+      },
+      {
+        "gloss": "commanded",
+        "position": 1
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "Moses",
+        "position": 4
+      },
+      {
+        "gloss": "so",
+        "position": 5
+      },
+      {
+        "gloss": "did",
+        "position": 6
+      },
+      {
+        "gloss": "the daughters of",
+        "position": 7
+      },
+      {
+        "gloss": "Zelophehad",
+        "position": 8
+      }
+    ],
+    "translation": "[Just as|0] [Yahweh|2] [commanded|1] {([object|3])} [Moses|4], [so|5] [the daughters of|7] [Zelophehad|8] [did|6]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "just as",
+        "gloss": "Just as",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HR/Tr",
@@ -26,7 +67,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "he had commanded",
+        "gloss": "commanded",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVpp3ms",
@@ -58,7 +99,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +147,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "they did",
+        "gloss": "did",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp3cp",

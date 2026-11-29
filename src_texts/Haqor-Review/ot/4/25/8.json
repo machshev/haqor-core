@@ -1,6 +1,95 @@
 {
   "book": 4,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he went",
+        "position": 0
+      },
+      {
+        "gloss": "after",
+        "position": 1
+      },
+      {
+        "gloss": "the man of",
+        "position": 2
+      },
+      {
+        "gloss": "Israel",
+        "position": 3
+      },
+      {
+        "gloss": "to",
+        "position": 4
+      },
+      {
+        "gloss": "the tent",
+        "position": 5
+      },
+      {
+        "gloss": "and he pierced",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "the two of them",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "the man of",
+        "position": 10
+      },
+      {
+        "gloss": "Israel",
+        "position": 11
+      },
+      {
+        "gloss": "and",
+        "position": 12
+      },
+      {
+        "gloss": "the woman",
+        "position": 13
+      },
+      {
+        "gloss": "through",
+        "position": 14
+      },
+      {
+        "gloss": "her belly",
+        "position": 15
+      },
+      {
+        "gloss": "And was halted",
+        "position": 16
+      },
+      {
+        "gloss": "the plague",
+        "position": 17
+      },
+      {
+        "gloss": "among",
+        "position": 18
+      },
+      {
+        "gloss": "the sons of",
+        "position": 19
+      },
+      {
+        "gloss": "Israel",
+        "position": 20
+      }
+    ],
+    "translation": "[And he went|0] [after|1] [the man of|2] [Israel|3] [to|4] [the tent|5], [and he pierced|6] {([object|7])} [the two of them|8], {([object|9])} [the man of|10] [Israel|11] [and|12] [the woman|13], [through|14] [her belly|15]. [And|16] [the plague|17] [was halted|16] [among|18] [the sons of|19] [Israel|20]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he went",
+        "gloss": "And he went",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqw3ms",
@@ -74,7 +163,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "into",
+        "gloss": "to",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -108,7 +197,7 @@
           },
           "word": 0
         },
-        "gloss": "and he pierced through",
+        "gloss": "and he pierced",
         "language": "he",
         "lemma": "דָּקַר",
         "morph": "HC/Vqw3ms",
@@ -124,7 +213,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -140,7 +229,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "both of them",
+        "gloss": "the two of them",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HAcmdc/Sp3mp",
@@ -156,7 +245,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -204,7 +293,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -236,7 +325,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "into",
+        "gloss": "through",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -252,7 +341,7 @@
           "existing": "qbb",
           "word": 3
         },
-        "gloss": "belly her",
+        "gloss": "her belly",
         "language": "he",
         "lemma": "קֵבָה",
         "morph": "HNcfsc/Sp3fs",
@@ -268,7 +357,7 @@
           "existing": "39r",
           "word": 0
         },
-        "gloss": "and it was restrained",
+        "gloss": "And was halted",
         "language": "he",
         "lemma": "עָצַר",
         "morph": "HC/VNw3fs",
@@ -300,7 +389,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "from on",
+        "gloss": "among",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/R",
@@ -316,7 +405,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",

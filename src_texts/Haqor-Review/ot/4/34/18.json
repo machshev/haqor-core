@@ -1,6 +1,47 @@
 {
   "book": 4,
   "chapter": 34,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And leader",
+        "position": 0
+      },
+      {
+        "gloss": "one",
+        "position": 1
+      },
+      {
+        "gloss": "leader",
+        "position": 2
+      },
+      {
+        "gloss": "one",
+        "position": 3
+      },
+      {
+        "gloss": "from each tribe",
+        "position": 4
+      },
+      {
+        "gloss": "you shall take",
+        "position": 5
+      },
+      {
+        "gloss": "to apportion",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "the land",
+        "position": 8
+      }
+    ],
+    "translation": "[And|0] [one|1] [leader|0], [one|3] [leader|2] [from each tribe|4] [you shall take|5] [to apportion|6] {([object|7])} [the land|8]."
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "nc2",
           "word": 1
         },
-        "gloss": "and a leader",
+        "gloss": "And leader",
         "language": "he",
         "lemma": "נָשִׂיא",
         "morph": "HC/Ncmsa",
@@ -42,7 +83,7 @@
           "existing": "nc2",
           "word": 1
         },
-        "gloss": "a leader",
+        "gloss": "leader",
         "language": "he",
         "lemma": "נָשִׂיא",
         "morph": "HNcmsa",
@@ -74,7 +115,7 @@
           "existing": "n6h",
           "word": 0
         },
-        "gloss": "from a tribe",
+        "gloss": "from each tribe",
         "language": "he",
         "lemma": "מַטֶּה",
         "morph": "HR/Ncmsa",
@@ -90,7 +131,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "you will take",
+        "gloss": "you shall take",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVqi2mp",
@@ -106,7 +147,7 @@
           "existing": "n7l",
           "word": 2
         },
-        "gloss": "to give as inheritance",
+        "gloss": "to apportion",
         "language": "he",
         "lemma": "נָחַל",
         "morph": "HR/Vqc",
@@ -122,7 +163,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",

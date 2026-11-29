@@ -1,6 +1,63 @@
 {
   "book": 4,
   "chapter": 31,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Take",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "a count of",
+        "position": 2
+      },
+      {
+        "gloss": "the spoils",
+        "position": 3
+      },
+      {
+        "gloss": "captured",
+        "position": 4
+      },
+      {
+        "gloss": "both people",
+        "position": 5
+      },
+      {
+        "gloss": "and animals",
+        "position": 6
+      },
+      {
+        "gloss": "you",
+        "position": 7
+      },
+      {
+        "gloss": "and Eleazar",
+        "position": 8
+      },
+      {
+        "gloss": "the priest",
+        "position": 9
+      },
+      {
+        "gloss": "and the heads of",
+        "position": 10
+      },
+      {
+        "gloss": "the fathers of",
+        "position": 11
+      },
+      {
+        "gloss": "the congregation",
+        "position": 12
+      }
+    ],
+    "translation": "“[Take|0] {([object|1])} [a count of|2] [the spoils|3] [captured|4], [both people|5] [and animals|6], [you|7] [and Eleazar|8] [the priest|9] [and the heads of|10] [the fathers of|11] [the congregation|12]."
+  },
   "source": "ot",
   "verse": 26,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "lift up",
+        "gloss": "Take",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqv2ms",
@@ -26,7 +83,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +99,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "the head of",
+        "gloss": "a count of",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HNcmsc",
@@ -58,7 +115,7 @@
           "existing": "lq7",
           "word": 2
         },
-        "gloss": "the booty of",
+        "gloss": "the spoils",
         "language": "he",
         "lemma": "מַלְקוֹחַ",
         "morph": "HNcmsc",
@@ -72,11 +129,11 @@
       "analysis": {
         "entry": {
           "existing": "xbh",
-          "word": 2
+          "word": 1
         },
-        "gloss": "captivity",
+        "gloss": "captured",
         "language": "he",
-        "lemma": "שְׁבִית",
+        "lemma": "שְׁבִי",
         "morph": "HTd/Ncbsa",
         "root": "שבה",
         "segments": "הַ/שְּׁבִי"
@@ -90,7 +147,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "among humankind",
+        "gloss": "both people",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HRd/Ncmsa",
@@ -106,7 +163,7 @@
           "existing": "bhm",
           "word": 0
         },
-        "gloss": "and among the livestock",
+        "gloss": "and animals",
         "language": "he",
         "lemma": "בְּהֵמָה",
         "morph": "HC/Rd/Ncfsa",
@@ -170,7 +227,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "and the leaders of",
+        "gloss": "and the heads of",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HC/Ncmpc",

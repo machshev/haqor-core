@@ -1,6 +1,99 @@
 {
   "book": 4,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Phinehas",
+        "position": 0
+      },
+      {
+        "gloss": "the son of",
+        "position": 1
+      },
+      {
+        "gloss": "Eleazar",
+        "position": 2
+      },
+      {
+        "gloss": "the son of",
+        "position": 3
+      },
+      {
+        "gloss": "Aaron",
+        "position": 4
+      },
+      {
+        "gloss": "the priest",
+        "position": 5
+      },
+      {
+        "gloss": "has turned away",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "my wrath",
+        "position": 8
+      },
+      {
+        "gloss": "from",
+        "position": 9
+      },
+      {
+        "gloss": "the sons of",
+        "position": 10
+      },
+      {
+        "gloss": "Israel",
+        "position": 11
+      },
+      {
+        "gloss": "by acting",
+        "position": 12
+      },
+      {
+        "gloss": "object",
+        "position": 13
+      },
+      {
+        "gloss": "with my own zeal",
+        "position": 14
+      },
+      {
+        "gloss": "in their midst",
+        "position": 15
+      },
+      {
+        "gloss": "and not",
+        "position": 16
+      },
+      {
+        "gloss": "I did consume",
+        "position": 17
+      },
+      {
+        "gloss": "object",
+        "position": 18
+      },
+      {
+        "gloss": "the sons of",
+        "position": 19
+      },
+      {
+        "gloss": "Israel",
+        "position": 20
+      },
+      {
+        "gloss": "in my zeal",
+        "position": 21
+      }
+    ],
+    "translation": "“[Phinehas|0] [the son of|1] [Eleazar|2], [the son of|3] [Aaron|4], [the priest|5], [has turned away|6] {([object|7])} [my wrath|8] [from|9] [the sons of|10] [Israel|11] [by acting|12] {([object|13])} {[with|14]} [my own zeal|14] [in their midst|15], [and|16] [I did|17] [not|16] [consume|17] {([object|18])} [the sons of|19] [Israel|20] [in my zeal|21]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -107,7 +200,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "he has turned back",
+        "gloss": "has turned away",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HVhp3ms",
@@ -123,7 +216,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -139,7 +232,7 @@
           "existing": "y7m",
           "word": 0
         },
-        "gloss": "rage my",
+        "gloss": "my wrath",
         "language": "he",
         "lemma": "חֵמָה",
         "morph": "HNcfsc/Sp1cs",
@@ -155,7 +248,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "from against",
+        "gloss": "from",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/R",
@@ -171,7 +264,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -203,7 +296,7 @@
           "existing": "qn2",
           "word": 1
         },
-        "gloss": "because was zealous he",
+        "gloss": "by acting",
         "language": "he",
         "lemma": "קָנָא",
         "morph": "HR/Vpc/Sp3ms",
@@ -219,7 +312,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -235,7 +328,7 @@
           "existing": "qn2",
           "word": 0
         },
-        "gloss": "zeal my",
+        "gloss": "with my own zeal",
         "language": "he",
         "lemma": "קִנְאָה",
         "morph": "HNcfsc/Sp1cs",
@@ -251,7 +344,7 @@
           "existing": "twk",
           "word": 0
         },
-        "gloss": "in midst of them",
+        "gloss": "in their midst",
         "language": "he",
         "lemma": "תָּוֶךְ",
         "morph": "HR/Ncmsc/Sp3mp",
@@ -283,7 +376,7 @@
           "existing": "klh",
           "word": 1
         },
-        "gloss": "I made an end of",
+        "gloss": "I did consume",
         "language": "he",
         "lemma": "כָּלָה",
         "morph": "HVpp1cs",
@@ -299,7 +392,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -315,7 +408,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -347,7 +440,7 @@
           "existing": "qn2",
           "word": 0
         },
-        "gloss": "in zeal my",
+        "gloss": "in my zeal",
         "language": "he",
         "lemma": "קִנְאָה",
         "morph": "HR/Ncfsc/Sp1cs",

@@ -1,6 +1,115 @@
 {
   "book": 4,
   "chapter": 31,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and took",
+        "position": 0
+      },
+      {
+        "gloss": "Moses",
+        "position": 1
+      },
+      {
+        "gloss": "from the half of",
+        "position": 2
+      },
+      {
+        "gloss": "the sons of",
+        "position": 3
+      },
+      {
+        "gloss": "Israel",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "the portion selected",
+        "position": 6
+      },
+      {
+        "gloss": "one",
+        "position": 7
+      },
+      {
+        "gloss": "out of",
+        "position": 8
+      },
+      {
+        "gloss": "every fifty",
+        "position": 9
+      },
+      {
+        "gloss": "from",
+        "position": 10
+      },
+      {
+        "gloss": "the people",
+        "position": 11
+      },
+      {
+        "gloss": "and from",
+        "position": 12
+      },
+      {
+        "gloss": "the animals",
+        "position": 13
+      },
+      {
+        "gloss": "and he gave",
+        "position": 14
+      },
+      {
+        "gloss": "them",
+        "position": 15
+      },
+      {
+        "gloss": "to the Levites",
+        "position": 16
+      },
+      {
+        "gloss": "who perform",
+        "position": 17
+      },
+      {
+        "gloss": "the duties of",
+        "position": 18
+      },
+      {
+        "gloss": "the Dwelling of",
+        "position": 19
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 20
+      },
+      {
+        "gloss": "just as",
+        "position": 21
+      },
+      {
+        "gloss": "commanded",
+        "position": 22
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 23
+      },
+      {
+        "gloss": "object",
+        "position": 24
+      },
+      {
+        "gloss": "Moses",
+        "position": 25
+      }
+    ],
+    "translation": "[and|0] [Moses|1] [took|0] [from the half of|2] [the sons of|3] [Israel|4] {([object|5])} [the portion selected|6], [one|7] [out of|8] [every fifty|9], [from|10] [the people|11] [and from|12] [the animals|13], [and he gave|14] [them|15] [to the Levites|16], [who perform|17] [the duties of|18] [the Dwelling of|19] [Yahweh|20], [just as|21] [Yahweh|23] [commanded|22] {([object|24])} [Moses|25]."
+  },
   "source": "ot",
   "verse": 47,
   "words": [
@@ -10,7 +119,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and he took",
+        "gloss": "and took",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqw3ms",
@@ -58,7 +167,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -90,7 +199,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +215,7 @@
           "existing": "27z",
           "word": 0
         },
-        "gloss": "those drawn",
+        "gloss": "the portion selected",
         "language": "he",
         "lemma": "אָחַז",
         "morph": "HTd/Vqsmsa",
@@ -138,7 +247,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "from",
+        "gloss": "out of",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR",
@@ -154,7 +263,7 @@
           "existing": "7mx",
           "word": 1
         },
-        "gloss": "the fifty",
+        "gloss": "every fifty",
         "language": "he",
         "lemma": "חֲמִשִּׁים",
         "morph": "HTd/Acbpa",
@@ -186,7 +295,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "humankind",
+        "gloss": "the people",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HTd/Ncmsa",
@@ -218,7 +327,7 @@
           "existing": "bhm",
           "word": 0
         },
-        "gloss": "the livestock",
+        "gloss": "the animals",
         "language": "he",
         "lemma": "בְּהֵמָה",
         "morph": "HTd/Ncfsa",
@@ -250,7 +359,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← them",
+        "gloss": "them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",
@@ -282,7 +391,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "who keep",
+        "gloss": "who perform",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HVqrmpc",
@@ -298,7 +407,7 @@
           "existing": "xmr",
           "word": 1
         },
-        "gloss": "the service of",
+        "gloss": "the duties of",
         "language": "he",
         "lemma": "מִשְׁמֶרֶת",
         "morph": "HNcfsc",
@@ -314,7 +423,7 @@
           "existing": "xkn",
           "word": 1
         },
-        "gloss": "the tabernacle of",
+        "gloss": "the Dwelling of",
         "language": "he",
         "lemma": "מִשְׁכָּן",
         "morph": "HNcmsc",
@@ -362,7 +471,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "he had commanded",
+        "gloss": "commanded",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVpp3ms",
@@ -394,7 +503,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",

@@ -1,6 +1,87 @@
 {
   "book": 4,
   "chapter": 35,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And",
+        "position": 0
+      },
+      {
+        "gloss": "the cities",
+        "position": 1
+      },
+      {
+        "gloss": "that",
+        "position": 2
+      },
+      {
+        "gloss": "you shall give",
+        "position": 3
+      },
+      {
+        "gloss": "to the Levites",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "shall be the six",
+        "position": 6
+      },
+      {
+        "gloss": "cities of",
+        "position": 7
+      },
+      {
+        "gloss": "refuge",
+        "position": 8
+      },
+      {
+        "gloss": "which",
+        "position": 9
+      },
+      {
+        "gloss": "you shall give",
+        "position": 10
+      },
+      {
+        "gloss": "may flee",
+        "position": 11
+      },
+      {
+        "gloss": "there",
+        "position": 12
+      },
+      {
+        "gloss": "so that the one who killed",
+        "position": 13
+      },
+      {
+        "gloss": "and besides them",
+        "position": 14
+      },
+      {
+        "gloss": "you shall give",
+        "position": 15
+      },
+      {
+        "gloss": "forty",
+        "position": 16
+      },
+      {
+        "gloss": "two",
+        "position": 17
+      },
+      {
+        "gloss": "cities",
+        "position": 18
+      }
+    ],
+    "translation": "[And|0] [the cities|1] [that|2] [you shall give|3] [to the Levites|4] {([object|5])} {[shall be|6]} [the six|6] [cities of|7] [refuge|8], [which|9] [you shall give|10] [so that the one who killed|13] [may flee|11] [there|12]; [and besides them|14] [you shall give|15] [forty|16] [two|17] [cities|18]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "And",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -42,7 +123,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -58,7 +139,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "you will give",
+        "gloss": "you shall give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqi2mp",
@@ -90,7 +171,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +187,7 @@
           "existing": "xx",
           "word": 0
         },
-        "gloss": "the six",
+        "gloss": "shall be the six",
         "language": "he",
         "lemma": "שֵׁשׁ",
         "morph": "HAcfsa",
@@ -122,7 +203,7 @@
           "existing": "3yr",
           "word": 0
         },
-        "gloss": "the cities of",
+        "gloss": "cities of",
         "language": "he",
         "lemma": "עִיר",
         "morph": "HNcfpc",
@@ -172,7 +253,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "you will give",
+        "gloss": "you shall give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqi2mp",
@@ -188,7 +269,7 @@
           "existing": "nws",
           "word": 0
         },
-        "gloss": "to flee",
+        "gloss": "may flee",
         "language": "he",
         "lemma": "נוּס",
         "morph": "HR/Vqc",
@@ -204,7 +285,7 @@
           "existing": "xm",
           "word": 1
         },
-        "gloss": "there towards",
+        "gloss": "there",
         "language": "he",
         "lemma": "שָׁם",
         "morph": "HD/Sd",
@@ -220,7 +301,7 @@
           "existing": "r97",
           "word": 0
         },
-        "gloss": "the killer",
+        "gloss": "so that the one who killed",
         "language": "he",
         "lemma": "רָצַח",
         "morph": "HTd/Vqrmsa",
@@ -236,7 +317,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "and to them",
+        "gloss": "and besides them",
         "language": "he",
         "lemma": "עַל",
         "morph": "HC/R/Sp3mp",
@@ -252,7 +333,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "you will give",
+        "gloss": "you shall give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqi2mp",
@@ -284,7 +365,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "and two",
+        "gloss": "two",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HC/Acfda",

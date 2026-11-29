@@ -1,6 +1,55 @@
 {
   "book": 4,
   "chapter": 26,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For a larger group",
+        "position": 0
+      },
+      {
+        "gloss": "you shall increase",
+        "position": 1
+      },
+      {
+        "gloss": "its inheritance",
+        "position": 2
+      },
+      {
+        "gloss": "and for a smaller group",
+        "position": 3
+      },
+      {
+        "gloss": "you shall decrease",
+        "position": 4
+      },
+      {
+        "gloss": "its inheritance",
+        "position": 5
+      },
+      {
+        "gloss": "Each group",
+        "position": 6
+      },
+      {
+        "gloss": "in proportion to",
+        "position": 7
+      },
+      {
+        "gloss": "its census count",
+        "position": 8
+      },
+      {
+        "gloss": "shall be given",
+        "position": 9
+      },
+      {
+        "gloss": "its inheritance",
+        "position": 10
+      }
+    ],
+    "translation": "[For a larger group|0] [you shall increase|1] [its inheritance|2], [and for a smaller group|3] [you shall decrease|4] [its inheritance|5]. [Each group|6] [shall be given|9] [its inheritance|10] [in proportion to|7] [its census count|8]."
+  },
   "source": "ot",
   "verse": 54,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "rbb",
           "word": 0
         },
-        "gloss": "for the many",
+        "gloss": "For a larger group",
         "language": "he",
         "lemma": "רַב",
         "morph": "HRd/Aamsa",
@@ -26,7 +75,7 @@
           "existing": "rbh",
           "word": 0
         },
-        "gloss": "you will make great",
+        "gloss": "you shall increase",
         "language": "he",
         "lemma": "רָבָה",
         "morph": "HVhi2ms",
@@ -42,7 +91,7 @@
           "existing": "n7l",
           "word": 0
         },
-        "gloss": "inheritance its",
+        "gloss": "its inheritance",
         "language": "he",
         "lemma": "נַחֲלָה",
         "morph": "HNcfsc/Sp3ms",
@@ -58,7 +107,7 @@
           "existing": "m36",
           "word": 0
         },
-        "gloss": "and for the few",
+        "gloss": "and for a smaller group",
         "language": "he",
         "lemma": "מְעַט",
         "morph": "HC/Rd/Aamsa",
@@ -74,7 +123,7 @@
           "existing": "m36",
           "word": 1
         },
-        "gloss": "you will make small",
+        "gloss": "you shall decrease",
         "language": "he",
         "lemma": "מָעַט",
         "morph": "HVhi2ms",
@@ -90,7 +139,7 @@
           "existing": "n7l",
           "word": 0
         },
-        "gloss": "inheritance its",
+        "gloss": "its inheritance",
         "language": "he",
         "lemma": "נַחֲלָה",
         "morph": "HNcfsc/Sp3ms",
@@ -106,7 +155,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "each",
+        "gloss": "Each group",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -122,7 +171,7 @@
           "existing": "ph",
           "word": 0
         },
-        "gloss": "to the mouth of",
+        "gloss": "in proportion to",
         "language": "he",
         "lemma": "פֶּה",
         "morph": "HR/Ncmsc",
@@ -138,7 +187,7 @@
           "existing": "pqd",
           "word": 0
         },
-        "gloss": "enrolled men his",
+        "gloss": "its census count",
         "language": "he",
         "lemma": "פָּקַד",
         "morph": "HVqsmpc/Sp3ms",
@@ -154,7 +203,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "it will be given",
+        "gloss": "shall be given",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVHi3ms",
@@ -170,7 +219,7 @@
           "existing": "n7l",
           "word": 0
         },
-        "gloss": "inheritance its",
+        "gloss": "its inheritance",
         "language": "he",
         "lemma": "נַחֲלָה",
         "morph": "HNcfsc/Sp3ms",

@@ -1,6 +1,43 @@
 {
   "book": 4,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And was yoked",
+        "position": 0
+      },
+      {
+        "gloss": "Israel",
+        "position": 1
+      },
+      {
+        "gloss": "to Baal of",
+        "position": 2
+      },
+      {
+        "gloss": "Peor",
+        "position": 3
+      },
+      {
+        "gloss": "and burned",
+        "position": 4
+      },
+      {
+        "gloss": "the anger of",
+        "position": 5
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 6
+      },
+      {
+        "gloss": "against Israel",
+        "position": 7
+      }
+    ],
+    "translation": "[And|0] [Israel|1] [was yoked|0] [to Baal of|2] [Peor|3], [and|4] [the anger of|5] [Yahweh|6] [burned|4] [against Israel|7]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "9md",
           "word": 2
         },
-        "gloss": "and it joined itself",
+        "gloss": "And was yoked",
         "language": "he",
         "lemma": "צָמַד",
         "morph": "HC/VNw3ms",
@@ -39,17 +76,14 @@
     {
       "analysis": {
         "entry": {
-          "draft": {
-            "article_id": "bba3al-ppe3wor"
-          },
+          "existing": "bba3al",
           "word": 0
         },
-        "gloss": "to Baal",
+        "gloss": "to Baal of",
         "language": "he",
-        "lemma": "בַּעַל פְּעוֹר",
+        "lemma": "בַּעַל",
         "morph": "HR/Np",
-        "root": "בעלפעור",
-        "root_status": "filing key; derivation unestablished",
+        "root": "בעל",
         "segments": "לְ/בַעַל"
       },
       "position": 2,
@@ -59,15 +93,15 @@
       "analysis": {
         "entry": {
           "draft": {
-            "article_id": "bba3al-ppe3wor"
+            "article_id": "ppe3wor"
           },
           "word": 0
         },
         "gloss": "Peor",
         "language": "he",
-        "lemma": "בַּעַל פְּעוֹר",
+        "lemma": "פְּעוֹר",
         "morph": "HNp",
-        "root": "בעלפעור",
+        "root": "פעור",
         "root_status": "filing key; derivation unestablished",
         "segments": "פְּעוֹר"
       },
@@ -80,7 +114,7 @@
           "existing": "7rh",
           "word": 0
         },
-        "gloss": "and it burned",
+        "gloss": "and burned",
         "language": "he",
         "lemma": "חָרָה",
         "morph": "HC/Vqw3ms",
@@ -128,7 +162,7 @@
           "existing": "yiceraa2eel",
           "word": 0
         },
-        "gloss": "on Israel",
+        "gloss": "against Israel",
         "language": "he",
         "lemma": "יִשְׂרָאֵל",
         "morph": "HR/Np",

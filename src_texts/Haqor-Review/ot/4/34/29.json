@@ -1,6 +1,51 @@
 {
   "book": 4,
   "chapter": 34,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "These are",
+        "position": 0
+      },
+      {
+        "gloss": "whom",
+        "position": 1
+      },
+      {
+        "gloss": "commanded",
+        "position": 2
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 3
+      },
+      {
+        "gloss": "to make inherit",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "the sons of",
+        "position": 6
+      },
+      {
+        "gloss": "Israel",
+        "position": 7
+      },
+      {
+        "gloss": "in the land of",
+        "position": 8
+      },
+      {
+        "gloss": "Canaan",
+        "position": 9
+      }
+    ],
+    "translation": "[These|0] {[are|0]} [whom|1] [Yahweh|3] [commanded|2] [to make|4] {([object|5])} [the sons of|6] [Israel|7] [inherit|4] [in the land of|8] [Canaan|9]."
+  },
   "source": "ot",
   "verse": 29,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "2lh",
           "word": 2
         },
-        "gloss": "these",
+        "gloss": "These are",
         "language": "he",
         "lemma": "אֵלֶּה",
         "morph": "HPdxcp",
@@ -26,7 +71,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "are those whom",
+        "gloss": "whom",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -42,7 +87,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "he commanded",
+        "gloss": "commanded",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVpp3ms",
@@ -74,7 +119,7 @@
           "existing": "n7l",
           "word": 2
         },
-        "gloss": "to apportion as an inheritance to",
+        "gloss": "to make inherit",
         "language": "he",
         "lemma": "נָחַל",
         "morph": "HR/Vpc",
@@ -90,7 +135,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +151,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",

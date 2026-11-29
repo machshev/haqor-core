@@ -1,6 +1,55 @@
 {
   "book": 4,
   "chapter": 35,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But if",
+        "position": 0
+      },
+      {
+        "gloss": "ever",
+        "position": 1
+      },
+      {
+        "gloss": "goes out",
+        "position": 2
+      },
+      {
+        "gloss": "the one who killed",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "beyond the border of",
+        "position": 5
+      },
+      {
+        "gloss": "the city of",
+        "position": 6
+      },
+      {
+        "gloss": "his refuge",
+        "position": 7
+      },
+      {
+        "gloss": "which",
+        "position": 8
+      },
+      {
+        "gloss": "he flees",
+        "position": 9
+      },
+      {
+        "gloss": "to",
+        "position": 10
+      }
+    ],
+    "translation": "[But if|0] [the one who killed|3] [ever|1] [goes out|2] {([object|4])} {[beyond|5]} [the border of|5] [the city of|6] [his refuge|7] [to|10] [which|8] [he flees|9],"
+  },
   "source": "ot",
   "verse": 26,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "and if",
+        "gloss": "But if",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC/C",
@@ -42,7 +91,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "he will go out",
+        "gloss": "goes out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HVqi3ms",
@@ -58,7 +107,7 @@
           "existing": "r97",
           "word": 0
         },
-        "gloss": "the killer",
+        "gloss": "the one who killed",
         "language": "he",
         "lemma": "רָצַח",
         "morph": "HTd/Vqrmsa",
@@ -74,7 +123,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +139,7 @@
           "existing": "gbl",
           "word": 0
         },
-        "gloss": "the border of",
+        "gloss": "beyond the border of",
         "language": "he",
         "lemma": "גְּבוּל",
         "morph": "HNcmsc",
@@ -124,7 +173,7 @@
           },
           "word": 1
         },
-        "gloss": "refuge his",
+        "gloss": "his refuge",
         "language": "he",
         "lemma": "מִקְלָט",
         "morph": "HNcmsc/Sp3ms",
@@ -140,7 +189,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "where",
+        "gloss": "which",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -156,7 +205,7 @@
           "existing": "nws",
           "word": 0
         },
-        "gloss": "he will flee",
+        "gloss": "he flees",
         "language": "he",
         "lemma": "נוּס",
         "morph": "HVqi3ms",
@@ -172,7 +221,7 @@
           "existing": "xm",
           "word": 1
         },
-        "gloss": "there towards",
+        "gloss": "to",
         "language": "he",
         "lemma": "שָׁם",
         "morph": "HD/Sd",

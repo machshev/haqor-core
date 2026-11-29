@@ -1,6 +1,91 @@
 {
   "book": 4,
   "chapter": 32,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And they went up",
+        "position": 0
+      },
+      {
+        "gloss": "as far as",
+        "position": 1
+      },
+      {
+        "gloss": "Wadi",
+        "position": 2
+      },
+      {
+        "gloss": "Eshkol",
+        "position": 3
+      },
+      {
+        "gloss": "and they saw",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "the land",
+        "position": 6
+      },
+      {
+        "gloss": "and they weakened",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "the resolve of",
+        "position": 9
+      },
+      {
+        "gloss": "the sons of",
+        "position": 10
+      },
+      {
+        "gloss": "Israel",
+        "position": 11
+      },
+      {
+        "gloss": "so they did not",
+        "position": 12
+      },
+      {
+        "gloss": "go",
+        "position": 13
+      },
+      {
+        "gloss": "to",
+        "position": 14
+      },
+      {
+        "gloss": "the land",
+        "position": 15
+      },
+      {
+        "gloss": "that",
+        "position": 16
+      },
+      {
+        "gloss": "had given",
+        "position": 17
+      },
+      {
+        "gloss": "to them",
+        "position": 18
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 19
+      }
+    ],
+    "translation": "[And they went up|0] [as far as|1] [Wadi|2] [Eshkol|3], [and they saw|4] {([object|5])} [the land|6], [and they weakened|7] {([object|8])} [the resolve of|9] [the sons of|10] [Israel|11], [so they did not|12] [go|13] [to|14] [the land|15] [that|16] [Yahweh|19] [had given|17] [to them|18]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "and they went up",
+        "gloss": "And they went up",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HC/Vqw3mp",
@@ -26,7 +111,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "as far as",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -42,7 +127,7 @@
           "existing": "n7l",
           "word": 1
         },
-        "gloss": "the wadi of",
+        "gloss": "Wadi",
         "language": "he",
         "lemma": "נַחַל",
         "morph": "HNcmsc",
@@ -58,7 +143,7 @@
           "existing": "2aexekkol",
           "word": 0
         },
-        "gloss": "Eshcol",
+        "gloss": "Eshkol",
         "language": "he",
         "lemma": "אֶשְׁכֹּל",
         "morph": "HNp",
@@ -91,7 +176,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -123,7 +208,7 @@
           "existing": "nw2",
           "word": 0
         },
-        "gloss": "and they discouraged",
+        "gloss": "and they weakened",
         "language": "he",
         "lemma": "נוּא",
         "morph": "HC/Vhw3mp",
@@ -139,7 +224,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -155,7 +240,7 @@
           "existing": "lbb",
           "word": 0
         },
-        "gloss": "the heart of",
+        "gloss": "the resolve of",
         "language": "he",
         "lemma": "לֵב",
         "morph": "HNcmsc",
@@ -171,7 +256,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -203,7 +288,7 @@
           "existing": "blh",
           "word": 3
         },
-        "gloss": "to not",
+        "gloss": "so they did not",
         "language": "he",
         "lemma": "בִּלְתִּי",
         "morph": "HR/C",
@@ -219,7 +304,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "to go",
+        "gloss": "go",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqc",
@@ -235,7 +320,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "into",
+        "gloss": "to",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -267,7 +352,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -283,7 +368,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "he had given",
+        "gloss": "had given",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqp3ms",

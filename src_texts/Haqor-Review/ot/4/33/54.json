@@ -1,6 +1,107 @@
 {
   "book": 4,
   "chapter": 33,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you shall inherit",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the land",
+        "position": 2
+      },
+      {
+        "gloss": "by lot",
+        "position": 3
+      },
+      {
+        "gloss": "according to your clans",
+        "position": 4
+      },
+      {
+        "gloss": "For a larger group",
+        "position": 5
+      },
+      {
+        "gloss": "you shall increase",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "its inheritance",
+        "position": 8
+      },
+      {
+        "gloss": "and for a smaller group",
+        "position": 9
+      },
+      {
+        "gloss": "you shall decrease",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "its inheritance",
+        "position": 12
+      },
+      {
+        "gloss": "The place",
+        "position": 13
+      },
+      {
+        "gloss": "where",
+        "position": 14
+      },
+      {
+        "gloss": "falls",
+        "position": 15
+      },
+      {
+        "gloss": "for each clan",
+        "position": 16
+      },
+      {
+        "gloss": "there",
+        "position": 17
+      },
+      {
+        "gloss": "the lot",
+        "position": 18
+      },
+      {
+        "gloss": "its territory",
+        "position": 19
+      },
+      {
+        "gloss": "shall be",
+        "position": 20
+      },
+      {
+        "gloss": "According to the tribes of",
+        "position": 21
+      },
+      {
+        "gloss": "your fathers",
+        "position": 22
+      },
+      {
+        "gloss": "you shall inherit",
+        "position": 23
+      }
+    ],
+    "translation": "[And you shall inherit|0] {([object|1])} [the land|2] [by lot|3], [according to your clans|4]. [For a larger group|5] [you shall increase|6] {([object|7])} [its inheritance|8], [and for a smaller group|9] [you shall decrease|10] {([object|11])} [its inheritance|12]. [The place|13] [where|14] [the lot|18] [falls|15] [for each clan|16], [there|17] [its territory|19] [shall be|20]. [According to the tribes of|21] [your fathers|22] [you shall inherit|23]."
+  },
   "source": "ot",
   "verse": 54,
   "words": [
@@ -10,7 +111,7 @@
           "existing": "n7l",
           "word": 2
         },
-        "gloss": "and you will inherit",
+        "gloss": "And you shall inherit",
         "language": "he",
         "lemma": "נָחַל",
         "morph": "HC/Vtq2mp",
@@ -26,7 +127,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +175,7 @@
           "existing": "xp7",
           "word": 0
         },
-        "gloss": "to clans your",
+        "gloss": "according to your clans",
         "language": "he",
         "lemma": "מִשְׁפָּחָה",
         "morph": "HR/Ncfpc/Sp2mp",
@@ -90,7 +191,7 @@
           "existing": "rbb",
           "word": 0
         },
-        "gloss": "for the many",
+        "gloss": "For a larger group",
         "language": "he",
         "lemma": "רַב",
         "morph": "HRd/Aamsa",
@@ -106,7 +207,7 @@
           "existing": "rbh",
           "word": 0
         },
-        "gloss": "you will make great",
+        "gloss": "you shall increase",
         "language": "he",
         "lemma": "רָבָה",
         "morph": "HVhi2mp",
@@ -122,7 +223,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +239,7 @@
           "existing": "n7l",
           "word": 0
         },
-        "gloss": "inheritance its",
+        "gloss": "its inheritance",
         "language": "he",
         "lemma": "נַחֲלָה",
         "morph": "HNcfsc/Sp3ms",
@@ -154,7 +255,7 @@
           "existing": "m36",
           "word": 0
         },
-        "gloss": "and for the few",
+        "gloss": "and for a smaller group",
         "language": "he",
         "lemma": "מְעַט",
         "morph": "HC/Rd/Aamsa",
@@ -170,7 +271,7 @@
           "existing": "m36",
           "word": 1
         },
-        "gloss": "you will make small",
+        "gloss": "you shall decrease",
         "language": "he",
         "lemma": "מָעַט",
         "morph": "HVhi2ms",
@@ -186,7 +287,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -202,7 +303,7 @@
           "existing": "n7l",
           "word": 0
         },
-        "gloss": "inheritance its",
+        "gloss": "its inheritance",
         "language": "he",
         "lemma": "נַחֲלָה",
         "morph": "HNcfsc/Sp3ms",
@@ -218,7 +319,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to(wards)",
+        "gloss": "The place",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -250,7 +351,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "it will come out",
+        "gloss": "falls",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HVqi3ms",
@@ -266,7 +367,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "for him",
+        "gloss": "for each clan",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -314,7 +415,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to him",
+        "gloss": "its territory",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -330,7 +431,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will belong",
+        "gloss": "shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -346,7 +447,7 @@
           "existing": "n6h",
           "word": 0
         },
-        "gloss": "to the tribes of",
+        "gloss": "According to the tribes of",
         "language": "he",
         "lemma": "מַטֶּה",
         "morph": "HR/Ncmpc",
@@ -362,7 +463,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "fathers your",
+        "gloss": "your fathers",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmpc/Sp2mp",
@@ -378,7 +479,7 @@
           "existing": "n7l",
           "word": 2
         },
-        "gloss": "you will inherit",
+        "gloss": "you shall inherit",
         "language": "he",
         "lemma": "נָחַל",
         "morph": "HVti2mp",

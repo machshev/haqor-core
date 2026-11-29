@@ -1,6 +1,95 @@
 {
   "book": 4,
   "chapter": 36,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And they said",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "my lord",
+        "position": 2
+      },
+      {
+        "gloss": "commanded",
+        "position": 3
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 4
+      },
+      {
+        "gloss": "to give",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "the land",
+        "position": 7
+      },
+      {
+        "gloss": "as an inheritance",
+        "position": 8
+      },
+      {
+        "gloss": "by lot",
+        "position": 9
+      },
+      {
+        "gloss": "to the sons of",
+        "position": 10
+      },
+      {
+        "gloss": "Israel",
+        "position": 11
+      },
+      {
+        "gloss": "and my lord",
+        "position": 12
+      },
+      {
+        "gloss": "was commanded",
+        "position": 13
+      },
+      {
+        "gloss": "by Yahweh",
+        "position": 14
+      },
+      {
+        "gloss": "to give",
+        "position": 15
+      },
+      {
+        "gloss": "object",
+        "position": 16
+      },
+      {
+        "gloss": "the inheritance of",
+        "position": 17
+      },
+      {
+        "gloss": "Zelophehad",
+        "position": 18
+      },
+      {
+        "gloss": "our brother",
+        "position": 19
+      },
+      {
+        "gloss": "to his daughters",
+        "position": 20
+      }
+    ],
+    "translation": "[And they said|0], “[Yahweh|4] [commanded|3] {([object|1])} [my lord|2] [to give|5] {([object|6])} [the land|7] [as an inheritance|8] [by lot|9] [to the sons of|10] [Israel|11], [and my lord|12] [was commanded|13] [by Yahweh|14] [to give|15] {([object|16])} [the inheritance of|17] [Zelophehad|18] [our brother|19] [to his daughters|20]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and they said",
+        "gloss": "And they said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3mp",
@@ -26,7 +115,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +131,7 @@
           "existing": "2dn",
           "word": 0
         },
-        "gloss": "lord my",
+        "gloss": "my lord",
         "language": "he",
         "lemma": "אָדוֹן",
         "morph": "HNcmsc/Sp1cs",
@@ -58,7 +147,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "he commanded",
+        "gloss": "commanded",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVpp3ms",
@@ -106,7 +195,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +227,7 @@
           "existing": "n7l",
           "word": 0
         },
-        "gloss": "an inheritance",
+        "gloss": "as an inheritance",
         "language": "he",
         "lemma": "נַחֲלָה",
         "morph": "HR/Ncfsa",
@@ -170,7 +259,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "to the people of",
+        "gloss": "to the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HR/Ncmpc",
@@ -202,7 +291,7 @@
           "existing": "2dn",
           "word": 0
         },
-        "gloss": "and lord my",
+        "gloss": "and my lord",
         "language": "he",
         "lemma": "אָדוֹן",
         "morph": "HC/Ncmsc/Sp1cs",
@@ -218,7 +307,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "he was commanded",
+        "gloss": "was commanded",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVPp3ms",
@@ -266,7 +355,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -317,7 +406,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "brother our",
+        "gloss": "our brother",
         "language": "he",
         "lemma": "אָח",
         "morph": "HNcmsc/Sp1cp",
@@ -333,7 +422,7 @@
           "existing": "bnh",
           "word": 1
         },
-        "gloss": "to daughters his",
+        "gloss": "to his daughters",
         "language": "he",
         "lemma": "בַּת",
         "morph": "HR/Ncfpc/Sp3ms",

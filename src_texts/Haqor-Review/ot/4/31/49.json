@@ -1,6 +1,71 @@
 {
   "book": 4,
   "chapter": 31,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And they said",
+        "position": 0
+      },
+      {
+        "gloss": "to",
+        "position": 1
+      },
+      {
+        "gloss": "Moses",
+        "position": 2
+      },
+      {
+        "gloss": "Your servants",
+        "position": 3
+      },
+      {
+        "gloss": "have taken",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "a count of",
+        "position": 6
+      },
+      {
+        "gloss": "the men of",
+        "position": 7
+      },
+      {
+        "gloss": "the battle",
+        "position": 8
+      },
+      {
+        "gloss": "who",
+        "position": 9
+      },
+      {
+        "gloss": "were under our command",
+        "position": 10
+      },
+      {
+        "gloss": "and not",
+        "position": 11
+      },
+      {
+        "gloss": "is missing",
+        "position": 12
+      },
+      {
+        "gloss": "among us",
+        "position": 13
+      },
+      {
+        "gloss": "one man",
+        "position": 14
+      }
+    ],
+    "translation": "[And they said|0] [to|1] [Moses|2], “[Your servants|3] [have taken|4] {([object|5])} [a count of|6] [the men of|7] [the battle|8] [who|9] {[were|10]} [under our command|10], [and not|11] [one man|14] [among us|13] [is missing|12]."
+  },
   "source": "ot",
   "verse": 49,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and they said",
+        "gloss": "And they said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3mp",
@@ -58,7 +123,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "servants your",
+        "gloss": "Your servants",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmpc/Sp2ms",
@@ -74,7 +139,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "they have lifted up",
+        "gloss": "have taken",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqp3cp",
@@ -90,7 +155,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +171,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "the head of",
+        "gloss": "a count of",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HNcmsc",
@@ -138,7 +203,7 @@
           "existing": "l7m",
           "word": 1
         },
-        "gloss": "war",
+        "gloss": "the battle",
         "language": "he",
         "lemma": "מִלְחָמָה",
         "morph": "HTd/Ncfsa",
@@ -170,7 +235,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "were in hand our",
+        "gloss": "were under our command",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc/Sp1cp",
@@ -202,7 +267,7 @@
           "existing": "pqd",
           "word": 0
         },
-        "gloss": "he is missing",
+        "gloss": "is missing",
         "language": "he",
         "lemma": "פָּקַד",
         "morph": "HVNp3ms",
@@ -218,7 +283,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "from us",
+        "gloss": "among us",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR/Sp1cp",
@@ -234,7 +299,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "anyone",
+        "gloss": "one man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",

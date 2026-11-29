@@ -1,6 +1,79 @@
 {
   "book": 4,
   "chapter": 26,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "These",
+        "position": 0
+      },
+      {
+        "gloss": "were the clans of",
+        "position": 1
+      },
+      {
+        "gloss": "Levi",
+        "position": 2
+      },
+      {
+        "gloss": "clan",
+        "position": 3
+      },
+      {
+        "gloss": "the Libnite",
+        "position": 4
+      },
+      {
+        "gloss": "clan",
+        "position": 5
+      },
+      {
+        "gloss": "the Hebronite",
+        "position": 6
+      },
+      {
+        "gloss": "clan",
+        "position": 7
+      },
+      {
+        "gloss": "the Mahlite",
+        "position": 8
+      },
+      {
+        "gloss": "clan",
+        "position": 9
+      },
+      {
+        "gloss": "the Mushite",
+        "position": 10
+      },
+      {
+        "gloss": "clan",
+        "position": 11
+      },
+      {
+        "gloss": "the Korahite",
+        "position": 12
+      },
+      {
+        "gloss": "And Kohath",
+        "position": 13
+      },
+      {
+        "gloss": "fathered",
+        "position": 14
+      },
+      {
+        "gloss": "object",
+        "position": 15
+      },
+      {
+        "gloss": "Amram",
+        "position": 16
+      }
+    ],
+    "translation": "[These|0] {[were|1]} [the clans of|1] [Levi|2]: [the Libnite|4] [clan|3], [the Hebronite|6] [clan|5], [the Mahlite|8] [clan|7], [the Mushite|10] [clan|9], [the Korahite|12] [clan|11]. [And Kohath|13] [fathered|14] {([object|15])} [Amram|16]."
+  },
   "source": "ot",
   "verse": 58,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "2lh",
           "word": 2
         },
-        "gloss": "these",
+        "gloss": "These",
         "language": "he",
         "lemma": "אֵלֶּה",
         "morph": "HPdxcp",
@@ -58,7 +131,7 @@
           "existing": "xp7",
           "word": 0
         },
-        "gloss": "the clan of",
+        "gloss": "clan",
         "language": "he",
         "lemma": "מִשְׁפָּחָה",
         "morph": "HNcfsc",
@@ -74,7 +147,7 @@
           "existing": "lbn",
           "word": 12
         },
-        "gloss": "the Libnites",
+        "gloss": "the Libnite",
         "language": "he",
         "lemma": "לִבְנִי",
         "morph": "HTd/Ngmsa",
@@ -90,7 +163,7 @@
           "existing": "xp7",
           "word": 0
         },
-        "gloss": "the clan of",
+        "gloss": "clan",
         "language": "he",
         "lemma": "מִשְׁפָּחָה",
         "morph": "HNcfsc",
@@ -106,7 +179,7 @@
           "existing": "7br",
           "word": 15
         },
-        "gloss": "the Hebronites",
+        "gloss": "the Hebronite",
         "language": "he",
         "lemma": "חֶבְרוֹנִי",
         "morph": "HTd/Ngmsa",
@@ -122,7 +195,7 @@
           "existing": "xp7",
           "word": 0
         },
-        "gloss": "the clan of",
+        "gloss": "clan",
         "language": "he",
         "lemma": "מִשְׁפָּחָה",
         "morph": "HNcfsc",
@@ -140,7 +213,7 @@
           },
           "word": 0
         },
-        "gloss": "the Mahlites",
+        "gloss": "the Mahlite",
         "language": "he",
         "lemma": "מַחְלִי",
         "morph": "HTd/Ngmsa",
@@ -156,7 +229,7 @@
           "existing": "xp7",
           "word": 0
         },
-        "gloss": "the clan of",
+        "gloss": "clan",
         "language": "he",
         "lemma": "מִשְׁפָּחָה",
         "morph": "HNcfsc",
@@ -174,7 +247,7 @@
           },
           "word": 0
         },
-        "gloss": "the Mushites",
+        "gloss": "the Mushite",
         "language": "he",
         "lemma": "מוּשִׁי",
         "morph": "HTd/Ngmsa",
@@ -190,7 +263,7 @@
           "existing": "xp7",
           "word": 0
         },
-        "gloss": "the clan of",
+        "gloss": "clan",
         "language": "he",
         "lemma": "מִשְׁפָּחָה",
         "morph": "HNcfsc",
@@ -206,7 +279,7 @@
           "existing": "qr7",
           "word": 1
         },
-        "gloss": "the Korahites",
+        "gloss": "the Korahite",
         "language": "he",
         "lemma": "קָרְחִי",
         "morph": "HTd/Ngmsa",
@@ -222,7 +295,7 @@
           "existing": "qehaat",
           "word": 0
         },
-        "gloss": "and Kohath",
+        "gloss": "And Kohath",
         "language": "he",
         "lemma": "קְהָת",
         "morph": "HC/Np",
@@ -239,7 +312,7 @@
           "existing": "yld",
           "word": 0
         },
-        "gloss": "he fathered",
+        "gloss": "fathered",
         "language": "he",
         "lemma": "יָלַד",
         "morph": "HVhp3ms",
@@ -255,7 +328,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",

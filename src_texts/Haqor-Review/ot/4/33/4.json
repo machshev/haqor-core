@@ -1,6 +1,63 @@
 {
   "book": 4,
   "chapter": 33,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and the Egyptians",
+        "position": 0
+      },
+      {
+        "gloss": "were burying",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "those whom",
+        "position": 3
+      },
+      {
+        "gloss": "had struck down",
+        "position": 4
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 5
+      },
+      {
+        "gloss": "among them",
+        "position": 6
+      },
+      {
+        "gloss": "every",
+        "position": 7
+      },
+      {
+        "gloss": "firstborn",
+        "position": 8
+      },
+      {
+        "gloss": "and against their gods",
+        "position": 9
+      },
+      {
+        "gloss": "executed",
+        "position": 10
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 11
+      },
+      {
+        "gloss": "judgments",
+        "position": 12
+      }
+    ],
+    "translation": "[and the Egyptians|0] [were burying|1] {([object|2])} [those whom|3] [Yahweh|5] [had struck down|4] [among them|6], [every|7] [firstborn|8], [and against their gods|9] [Yahweh|11] [executed|10] [judgments|12]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "m9r",
           "word": 0
         },
-        "gloss": "and Egypt",
+        "gloss": "and the Egyptians",
         "language": "he",
         "lemma": "מִצְרַיִם",
         "morph": "HC/Np",
@@ -42,7 +99,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +131,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "he had struck down",
+        "gloss": "had struck down",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HVhp3ms",
@@ -154,7 +211,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "and on gods their",
+        "gloss": "and against their gods",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HC/R/Ncmpc/Sp3mp",
@@ -170,7 +227,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "he had done",
+        "gloss": "executed",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp3ms",
@@ -202,7 +259,7 @@
           "existing": "xp6",
           "word": 2
         },
-        "gloss": "acts of judgment",
+        "gloss": "judgments",
         "language": "he",
         "lemma": "שֶׁפֶט",
         "morph": "HNcmpa",

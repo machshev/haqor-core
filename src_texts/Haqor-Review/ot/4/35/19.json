@@ -1,6 +1,51 @@
 {
   "book": 4,
   "chapter": 35,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The avenger of",
+        "position": 0
+      },
+      {
+        "gloss": "blood",
+        "position": 1
+      },
+      {
+        "gloss": "himself",
+        "position": 2
+      },
+      {
+        "gloss": "shall put to death",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "the murderer",
+        "position": 5
+      },
+      {
+        "gloss": "When he meets",
+        "position": 6
+      },
+      {
+        "gloss": "him",
+        "position": 7
+      },
+      {
+        "gloss": "he himself",
+        "position": 8
+      },
+      {
+        "gloss": "shall put him to death",
+        "position": 9
+      }
+    ],
+    "translation": "[The avenger of|0] [blood|1] [himself|2] [shall put to death|3] {([object|4])} [the murderer|5]. [When he meets|6] [him|7], [he himself|8] [shall put him to death|9]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "g2l",
           "word": 0
         },
-        "gloss": "the avenger of",
+        "gloss": "The avenger of",
         "language": "he",
         "lemma": "גָּאַל",
         "morph": "HVqrmsc",
@@ -42,7 +87,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he",
+        "gloss": "himself",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -58,7 +103,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "he will put to death",
+        "gloss": "shall put to death",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HVhi3ms",
@@ -74,7 +119,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +135,7 @@
           "existing": "r97",
           "word": 0
         },
-        "gloss": "the killer",
+        "gloss": "the murderer",
         "language": "he",
         "lemma": "רָצַח",
         "morph": "HTd/Vqrmsa",
@@ -106,7 +151,7 @@
           "existing": "pg3",
           "word": 0
         },
-        "gloss": "when meets he",
+        "gloss": "When he meets",
         "language": "he",
         "lemma": "פָּגַע",
         "morph": "HR/Vqc/Sp3ms",
@@ -138,7 +183,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he",
+        "gloss": "he himself",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -154,7 +199,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "he will put to death him",
+        "gloss": "shall put him to death",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HVhi3ms/Sp3ms",

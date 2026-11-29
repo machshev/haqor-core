@@ -1,6 +1,51 @@
 {
   "book": 4,
   "chapter": 27,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and he laid",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "his hands",
+        "position": 2
+      },
+      {
+        "gloss": "on him",
+        "position": 3
+      },
+      {
+        "gloss": "and he commissioned him",
+        "position": 4
+      },
+      {
+        "gloss": "just as",
+        "position": 5
+      },
+      {
+        "gloss": "spoke",
+        "position": 6
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 7
+      },
+      {
+        "gloss": "through",
+        "position": 8
+      },
+      {
+        "gloss": "Moses",
+        "position": 9
+      }
+    ],
+    "translation": "[and he laid|0] {([object|1])} [his hands|2] [on him|3], [and he commissioned him|4], [just as|5] [Yahweh|7] [spoke|6] [through|8] [Moses|9]."
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -26,7 +71,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +87,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hands his",
+        "gloss": "his hands",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbdc/Sp3ms",
@@ -106,7 +151,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "he had spoken",
+        "gloss": "spoke",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpp3ms",
@@ -138,7 +183,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "by the hand of",
+        "gloss": "through",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc",

@@ -1,6 +1,35 @@
 {
   "book": 4,
   "chapter": 27,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And brought",
+        "position": 0
+      },
+      {
+        "gloss": "Moses",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "their case",
+        "position": 3
+      },
+      {
+        "gloss": "before",
+        "position": 4
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 5
+      }
+    ],
+    "translation": "[And|0] [Moses|1] [brought|0] {([object|2])} [their case|3] [before|4] [Yahweh|5]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "and he brought near",
+        "gloss": "And brought",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HC/Vhw3ms",
@@ -42,7 +71,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +87,7 @@
           "existing": "xp6",
           "word": 0
         },
-        "gloss": "case their",
+        "gloss": "their case",
         "language": "he",
         "lemma": "מִשְׁפָּט",
         "morph": "HNcmsc/Sp3fp",

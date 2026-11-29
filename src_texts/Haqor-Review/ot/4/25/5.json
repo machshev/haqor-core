@@ -1,6 +1,55 @@
 {
   "book": 4,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And said",
+        "position": 0
+      },
+      {
+        "gloss": "Moses",
+        "position": 1
+      },
+      {
+        "gloss": "to",
+        "position": 2
+      },
+      {
+        "gloss": "the judges of",
+        "position": 3
+      },
+      {
+        "gloss": "Israel",
+        "position": 4
+      },
+      {
+        "gloss": "must kill",
+        "position": 5
+      },
+      {
+        "gloss": "Each of you",
+        "position": 6
+      },
+      {
+        "gloss": "those of his men",
+        "position": 7
+      },
+      {
+        "gloss": "who bound themselves",
+        "position": 8
+      },
+      {
+        "gloss": "to Baal of",
+        "position": 9
+      },
+      {
+        "gloss": "Peor",
+        "position": 10
+      }
+    ],
+    "translation": "[And|0] [Moses|1] [said|0] [to|2] [the judges of|3] [Israel|4], “[Each of you|6] [must kill|5] [those of his men|7] [who bound themselves|8] [to Baal of|9] [Peor|10].”"
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -90,7 +139,7 @@
           "existing": "hrg",
           "word": 0
         },
-        "gloss": "kill",
+        "gloss": "must kill",
         "language": "he",
         "lemma": "הָרַג",
         "morph": "HVqv2mp",
@@ -106,7 +155,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "everyone",
+        "gloss": "Each of you",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -122,7 +171,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "men his",
+        "gloss": "those of his men",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmpc/Sp3ms",
@@ -138,7 +187,7 @@
           "existing": "9md",
           "word": 2
         },
-        "gloss": "who have joined themselves",
+        "gloss": "who bound themselves",
         "language": "he",
         "lemma": "צָמַד",
         "morph": "HTd/VNsmpa",
@@ -151,17 +200,14 @@
     {
       "analysis": {
         "entry": {
-          "draft": {
-            "article_id": "bba3al-ppe3wor"
-          },
+          "existing": "bba3al",
           "word": 0
         },
-        "gloss": "to Baal",
+        "gloss": "to Baal of",
         "language": "he",
-        "lemma": "בַּעַל פְּעוֹר",
+        "lemma": "בַּעַל",
         "morph": "HR/Np",
-        "root": "בעלפעור",
-        "root_status": "filing key; derivation unestablished",
+        "root": "בעל",
         "segments": "לְ/בַעַל"
       },
       "position": 9,
@@ -171,15 +217,15 @@
       "analysis": {
         "entry": {
           "draft": {
-            "article_id": "bba3al-ppe3wor"
+            "article_id": "ppe3wor"
           },
           "word": 0
         },
         "gloss": "Peor",
         "language": "he",
-        "lemma": "בַּעַל פְּעוֹר",
+        "lemma": "פְּעוֹר",
         "morph": "HNp",
-        "root": "בעלפעור",
+        "root": "פעור",
         "root_status": "filing key; derivation unestablished",
         "segments": "פְּעוֹר"
       },

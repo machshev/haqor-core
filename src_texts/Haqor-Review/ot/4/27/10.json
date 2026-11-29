@@ -1,6 +1,47 @@
 {
   "book": 4,
   "chapter": 27,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And if",
+        "position": 0
+      },
+      {
+        "gloss": "no",
+        "position": 1
+      },
+      {
+        "gloss": "he has",
+        "position": 2
+      },
+      {
+        "gloss": "brothers",
+        "position": 3
+      },
+      {
+        "gloss": "then you shall give",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "his inheritance",
+        "position": 6
+      },
+      {
+        "gloss": "to the brothers of",
+        "position": 7
+      },
+      {
+        "gloss": "his father",
+        "position": 8
+      }
+    ],
+    "translation": "[And if|0] [he has|2] [no|1] [brothers|3], [then you shall give|4] {([object|5])} [his inheritance|6] [to the brothers of|7] [his father|8]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "and if",
+        "gloss": "And if",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC/C",
@@ -26,7 +67,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "no",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HTn",
@@ -42,7 +83,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "belong to him",
+        "gloss": "he has",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -74,7 +115,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and you will give",
+        "gloss": "then you shall give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqq2mp",
@@ -90,7 +131,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +147,7 @@
           "existing": "n7l",
           "word": 0
         },
-        "gloss": "inheritance his",
+        "gloss": "his inheritance",
         "language": "he",
         "lemma": "נַחֲלָה",
         "morph": "HNcfsc/Sp3ms",
@@ -138,7 +179,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father his",
+        "gloss": "his father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp3ms",

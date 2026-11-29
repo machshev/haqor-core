@@ -1,6 +1,79 @@
 {
   "book": 4,
   "chapter": 35,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "or",
+        "position": 0
+      },
+      {
+        "gloss": "in hostility",
+        "position": 1
+      },
+      {
+        "gloss": "he struck him",
+        "position": 2
+      },
+      {
+        "gloss": "with his hand",
+        "position": 3
+      },
+      {
+        "gloss": "and he died",
+        "position": 4
+      },
+      {
+        "gloss": "certainly",
+        "position": 5
+      },
+      {
+        "gloss": "shall be put to death",
+        "position": 6
+      },
+      {
+        "gloss": "the one who struck him",
+        "position": 7
+      },
+      {
+        "gloss": "is a murderer",
+        "position": 8
+      },
+      {
+        "gloss": "he",
+        "position": 9
+      },
+      {
+        "gloss": "The avenger of",
+        "position": 10
+      },
+      {
+        "gloss": "blood",
+        "position": 11
+      },
+      {
+        "gloss": "shall kill",
+        "position": 12
+      },
+      {
+        "gloss": "object",
+        "position": 13
+      },
+      {
+        "gloss": "the murderer",
+        "position": 14
+      },
+      {
+        "gloss": "in his meeting",
+        "position": 15
+      },
+      {
+        "gloss": "with him",
+        "position": 16
+      }
+    ],
+    "translation": "[or|0] [in hostility|1] [he struck him|2] [with his hand|3], [and he died|4], [the one who struck him|7] [shall|6] [certainly|5] [be put to death|6]; [he|9] {[is|8]} [a murderer|8]. [The avenger of|10] [blood|11] [shall kill|12] {([object|13])} [the murderer|14] [in his meeting|15] [with him|16]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -26,7 +99,7 @@
           "existing": "2yb",
           "word": 1
         },
-        "gloss": "in enmity",
+        "gloss": "in hostility",
         "language": "he",
         "lemma": "אֵיבָה",
         "morph": "HR/Ncfsa",
@@ -42,7 +115,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "he struck down him",
+        "gloss": "he struck him",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HVhp3ms/Sp3ms",
@@ -58,7 +131,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "with hand his",
+        "gloss": "with his hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc/Sp3ms",
@@ -106,7 +179,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "he will be put to death",
+        "gloss": "shall be put to death",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HVHi3ms",
@@ -122,7 +195,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "the one who struck",
+        "gloss": "the one who struck him",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HTd/Vhrmsa",
@@ -138,7 +211,7 @@
           "existing": "r97",
           "word": 0
         },
-        "gloss": "is a killer",
+        "gloss": "is a murderer",
         "language": "he",
         "lemma": "רָצַח",
         "morph": "HVqrmsa",
@@ -170,7 +243,7 @@
           "existing": "g2l",
           "word": 0
         },
-        "gloss": "the avenger of",
+        "gloss": "The avenger of",
         "language": "he",
         "lemma": "גָּאַל",
         "morph": "HVqrmsc",
@@ -202,7 +275,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "he will put to death",
+        "gloss": "shall kill",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HVhi3ms",
@@ -218,7 +291,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -234,7 +307,7 @@
           "existing": "r97",
           "word": 0
         },
-        "gloss": "the killer",
+        "gloss": "the murderer",
         "language": "he",
         "lemma": "רָצַח",
         "morph": "HTd/Vqrmsa",
@@ -250,7 +323,7 @@
           "existing": "pg3",
           "word": 0
         },
-        "gloss": "when meets he",
+        "gloss": "in his meeting",
         "language": "he",
         "lemma": "פָּגַע",
         "morph": "HR/Vqc/Sp3ms",
@@ -266,7 +339,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "him",
+        "gloss": "with him",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3ms",

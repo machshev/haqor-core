@@ -1,6 +1,47 @@
 {
   "book": 4,
   "chapter": 26,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Only",
+        "position": 0
+      },
+      {
+        "gloss": "by lots",
+        "position": 1
+      },
+      {
+        "gloss": "shall be divided",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "the land",
+        "position": 4
+      },
+      {
+        "gloss": "According to the names of",
+        "position": 5
+      },
+      {
+        "gloss": "the tribes of",
+        "position": 6
+      },
+      {
+        "gloss": "their fathers",
+        "position": 7
+      },
+      {
+        "gloss": "they shall inherit",
+        "position": 8
+      }
+    ],
+    "translation": "[Only|0] [by lots|1] [shall|2] {([object|3])} [the land|4] [be divided|2]. [According to the names of|5] [the tribes of|6] [their fathers|7] [they shall inherit|8]."
+  },
   "source": "ot",
   "verse": 55,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "2k",
           "word": 0
         },
-        "gloss": "only",
+        "gloss": "Only",
         "language": "he",
         "lemma": "אַךְ",
         "morph": "HTa",
@@ -26,7 +67,7 @@
           "existing": "grl",
           "word": 0
         },
-        "gloss": "by lot",
+        "gloss": "by lots",
         "language": "he",
         "lemma": "גּוֹרָל",
         "morph": "HR/Ncmsa",
@@ -42,7 +83,7 @@
           "existing": "7lq",
           "word": 0
         },
-        "gloss": "it will be divided",
+        "gloss": "shall be divided",
         "language": "he",
         "lemma": "חָלַק",
         "morph": "HVNi3ms",
@@ -58,7 +99,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +131,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "to the names of",
+        "gloss": "According to the names of",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HR/Ncmpc",
@@ -122,7 +163,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "ancestors their",
+        "gloss": "their fathers",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmpc/Sp3mp",
@@ -138,7 +179,7 @@
           "existing": "n7l",
           "word": 2
         },
-        "gloss": "they will inherit",
+        "gloss": "they shall inherit",
         "language": "he",
         "lemma": "נָחַל",
         "morph": "HVqi3mp",

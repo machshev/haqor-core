@@ -1,6 +1,111 @@
 {
   "book": 4,
   "chapter": 31,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and they brought",
+        "position": 0
+      },
+      {
+        "gloss": "to",
+        "position": 1
+      },
+      {
+        "gloss": "Moses",
+        "position": 2
+      },
+      {
+        "gloss": "and to",
+        "position": 3
+      },
+      {
+        "gloss": "Eleazar",
+        "position": 4
+      },
+      {
+        "gloss": "the priest",
+        "position": 5
+      },
+      {
+        "gloss": "and to",
+        "position": 6
+      },
+      {
+        "gloss": "the congregation of",
+        "position": 7
+      },
+      {
+        "gloss": "the sons of",
+        "position": 8
+      },
+      {
+        "gloss": "Israel",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "the captives",
+        "position": 11
+      },
+      {
+        "gloss": "and",
+        "position": 12
+      },
+      {
+        "gloss": "the spoil",
+        "position": 13
+      },
+      {
+        "gloss": "and",
+        "position": 14
+      },
+      {
+        "gloss": "the plunder",
+        "position": 15
+      },
+      {
+        "gloss": "to",
+        "position": 16
+      },
+      {
+        "gloss": "the camp",
+        "position": 17
+      },
+      {
+        "gloss": "to",
+        "position": 18
+      },
+      {
+        "gloss": "the plains of",
+        "position": 19
+      },
+      {
+        "gloss": "Moab",
+        "position": 20
+      },
+      {
+        "gloss": "which",
+        "position": 21
+      },
+      {
+        "gloss": "are beside",
+        "position": 22
+      },
+      {
+        "gloss": "the Jordan",
+        "position": 23
+      },
+      {
+        "gloss": "at Jericho",
+        "position": 24
+      }
+    ],
+    "translation": "[and they brought|0] [to|1] [Moses|2] [and to|3] [Eleazar|4] [the priest|5] [and to|6] [the congregation of|7] [the sons of|8] [Israel|9] {([object|10])} [the captives|11] [and|12] [the spoil|13] [and|14] [the plunder|15] [to|16] [the camp|17], [to|18] [the plains of|19] [Moab|20], [which|21] {[are|22]} [beside|22] [the Jordan|23] {[at|24]} [Jericho|24]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -138,7 +243,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -170,7 +275,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -184,11 +289,11 @@
       "analysis": {
         "entry": {
           "existing": "xbh",
-          "word": 2
+          "word": 1
         },
         "gloss": "the captives",
         "language": "he",
-        "lemma": "שְׁבִית",
+        "lemma": "שְׁבִי",
         "morph": "HTd/Ncbsa",
         "root": "שבה",
         "segments": "הַ/שְּׁבִי"
@@ -202,7 +307,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -218,7 +323,7 @@
           "existing": "lq7",
           "word": 2
         },
-        "gloss": "the booty",
+        "gloss": "the spoil",
         "language": "he",
         "lemma": "מַלְקוֹחַ",
         "morph": "HTd/Ncmsa",
@@ -234,7 +339,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -362,7 +467,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "were at",
+        "gloss": "are beside",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -396,7 +501,7 @@
           },
           "word": 0
         },
-        "gloss": "of Jericho",
+        "gloss": "at Jericho",
         "language": "he",
         "lemma": "יְרִיחוֹ",
         "morph": "HNp",

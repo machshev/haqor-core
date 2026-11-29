@@ -1,6 +1,59 @@
 {
   "book": 4,
   "chapter": 32,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And went",
+        "position": 0
+      },
+      {
+        "gloss": "the sons of",
+        "position": 1
+      },
+      {
+        "gloss": "Machir",
+        "position": 2
+      },
+      {
+        "gloss": "the son of",
+        "position": 3
+      },
+      {
+        "gloss": "Manasseh",
+        "position": 4
+      },
+      {
+        "gloss": "to Gilead",
+        "position": 5
+      },
+      {
+        "gloss": "and captured it",
+        "position": 6
+      },
+      {
+        "gloss": "and they drove out",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "the Amorites",
+        "position": 9
+      },
+      {
+        "gloss": "who",
+        "position": 10
+      },
+      {
+        "gloss": "were there",
+        "position": 11
+      }
+    ],
+    "translation": "[And|0] [the sons of|1] [Machir|2] [the son of|3] [Manasseh|4] [went|0] [to Gilead|5] [and captured it|6], [and they drove out|7] {([object|8])} [the Amorites|9] [who|10] {[were|11]} [there|11]."
+  },
   "source": "ot",
   "verse": 39,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "and they went",
+        "gloss": "And went",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HC/Vqw3mp",
@@ -26,7 +79,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the descendants of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -42,7 +95,7 @@
           "existing": "maakiyr",
           "word": 0
         },
-        "gloss": "Makir",
+        "gloss": "Machir",
         "language": "he",
         "lemma": "מָכִיר",
         "morph": "HNp",
@@ -90,7 +143,7 @@
           "existing": "gl3d",
           "word": 0
         },
-        "gloss": "Gilead towards",
+        "gloss": "to Gilead",
         "language": "he",
         "lemma": "גִּלְעָד",
         "morph": "HNp/Sd",
@@ -106,7 +159,7 @@
           "existing": "lkd",
           "word": 0
         },
-        "gloss": "and they captured it",
+        "gloss": "and captured it",
         "language": "he",
         "lemma": "לָכַד",
         "morph": "HC/Vqw3mp/Sp3fs",
@@ -122,7 +175,7 @@
           "existing": "yrx",
           "word": 0
         },
-        "gloss": "and he dispossessed",
+        "gloss": "and they drove out",
         "language": "he",
         "lemma": "יָרַשׁ",
         "morph": "HC/Vhw3ms",
@@ -138,7 +191,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -187,7 +240,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "was in it",
+        "gloss": "were there",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3fs",

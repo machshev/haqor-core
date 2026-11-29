@@ -1,6 +1,47 @@
 {
   "book": 4,
   "chapter": 28,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In addition to",
+        "position": 0
+      },
+      {
+        "gloss": "the burnt offering of",
+        "position": 1
+      },
+      {
+        "gloss": "the morning",
+        "position": 2
+      },
+      {
+        "gloss": "which",
+        "position": 3
+      },
+      {
+        "gloss": "is for the burnt offering",
+        "position": 4
+      },
+      {
+        "gloss": "regular",
+        "position": 5
+      },
+      {
+        "gloss": "you shall offer",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "these",
+        "position": 8
+      }
+    ],
+    "translation": "[In addition to|0] [the burnt offering of|1] [the morning|2], [which|3] {[is|4]} [for the|4] [regular|5] [burnt offering|4], [you shall offer|6] {([object|7])} [these|8]."
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "bdd",
           "word": 0
         },
-        "gloss": "besides",
+        "gloss": "In addition to",
         "language": "he",
         "lemma": "בַּד",
         "morph": "HR/R/Ncmsc",
@@ -74,7 +115,7 @@
           "existing": "3lh",
           "word": 2
         },
-        "gloss": "is for the burnt offering of",
+        "gloss": "is for the burnt offering",
         "language": "he",
         "lemma": "עֹלָה",
         "morph": "HR/Ncfsc",
@@ -90,7 +131,7 @@
           "existing": "mwd",
           "word": 0
         },
-        "gloss": "continuity",
+        "gloss": "regular",
         "language": "he",
         "lemma": "תָּמִיד",
         "morph": "HTd/Ncmsa",
@@ -106,7 +147,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "you will offer",
+        "gloss": "you shall offer",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqi2mp",
@@ -122,7 +163,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +179,7 @@
           "existing": "2lh",
           "word": 2
         },
-        "gloss": "these things",
+        "gloss": "these",
         "language": "he",
         "lemma": "אֵלֶּה",
         "morph": "HPdxcp",
