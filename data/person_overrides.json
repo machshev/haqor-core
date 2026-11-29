@@ -9,7 +9,8 @@
     { "from": "2aeperayim@Gen.41.52", "name": "Ephraim", "refs": ["2Ch.13.19"], "note": "Ephron (written Ephrain), a town Abijah took from Jeroboam with Bethel and Jeshanah, not Joseph's son." },
     { "from": "3obeed-2eaedwom@2Sa.6.10", "name": "Obed-edom", "refs": ["1Ch.25.17"], "note": "Shimei, on whom the tenth lot fell. 1 Chronicles 25:3 counts six sons of Jeduthun and names five; TIPNR supplies Obed-edom, a son of Jeduthun in 16:38, as the sixth and calls him Shimei. The text does not." },
     { "from": "mexullaam@1Ch.9.12", "name": "Meshullam", "to": "ya7ezeeraah@1Ch.9.12", "refs": ["Neh.11.13"], "note": "Ahzai stands next after Azarel (Adiel), where 1 Chronicles 9:12 has Jahzerah; Nehemiah's list has no Meshullam here." },
-    { "from": "2ea7axeweerwox@Ezr.4.6", "name": "Ahasuerus", "refs": ["Dan.9.1"], "note": "Ahasuerus the father of Darius the Mede, \"of the seed of the Medes\". Nothing joins him to the Persian king of Esther, and no record is kept of him." }
+    { "from": "2ea7axeweerwox@Ezr.4.6", "name": "Ahasuerus", "refs": ["Dan.9.1"], "note": "Ahasuerus the father of Darius the Mede, \"of the seed of the Medes\". Nothing joins him to the Persian king of Esther, and no record is kept of him." },
+    { "from": "9o7ar@Gen.23.8", "name": "Zohar", "to": "yi9e7ar@1Ch.4.7", "refs": ["1Ch.4.7"], "note": "One of the sons of Helah of Judah, written Izhar and read Zohar; not the Hittite father of Ephron." }
   ],
   "drops": [
     { "key": "father-of-hilkiah@Jer.32.7", "name": "father of Hilkiah", "note": "A father TIPNR inferred for Hilkiah and Shallum, to make them brothers. Shallum is Jeremiah's uncle (Jeremiah 32:7); his father and Hilkiah's is not named." },
@@ -36,7 +37,8 @@
     { "key": "husband-of-shimeath@2Ki.12.21", "name": "husband of Shimeath", "note": "A husband TIPNR inferred for Shimeath, as father of Jozacar. The text names Jozacar's mother alone (2 Kings 12:21; 2 Chronicles 24:26)." },
     { "key": "father-of-tahpenes@1Ki.11.19", "name": "father of Tahpenes", "note": "A father TIPNR inferred for Tahpenes and her sister. The text calls them sisters (1 Kings 11:19) and names no father." },
     { "key": "a-wife-of-eliphaz@Gen.36.11", "name": "a wife of Eliphaz", "note": "A wife TIPNR inferred for Eliphaz, as mother of Teman, Omar, Zepho, Gatam, Kenaz and Korah. Genesis 36:11-12 names Timna alone, Amalek's mother." },
-    { "key": "husband-of-matred@Gen.36.39", "name": "husband of Matred", "note": "A husband TIPNR inferred for Matred, as father of Mehetabel. Genesis 36:39 calls Mehetabel \"the daughter of Matred, the daughter of Mezahab\"." }
+    { "key": "husband-of-matred@Gen.36.39", "name": "husband of Matred", "note": "A husband TIPNR inferred for Matred, as father of Mehetabel. Genesis 36:39 calls Mehetabel \"the daughter of Matred, the daughter of Mezahab\"." },
+    { "key": "father-of-mamre@Gen.14.13", "name": "father of Mamre", "note": "A father TIPNR inferred for Mamre, Eshcol and Aner. Genesis 14:13 calls them brothers and names no father." }
   ],
   "people": [
     {
@@ -1417,7 +1419,15 @@
     { "key": "2aebeyaasaap@Exo.6.24", "name": "Ebiasaph", "names": [{"name": "Abiasaph", "kind": "spelling", "note": "Exodus 6:24, a son of Korah"}, {"name": "Asaph", "kind": "spelling", "note": "the short form: 1 Chronicles 26:1, \"Kore, of the sons of Asaph\", a Korahite gatekeeper, where 9:19 has \"Kore, the son of Ebiasaph, the son of Korah\""}] },
     { "key": "2aele3aacaah@1Ch.8.37", "name": "Eleasah", "names": [] },
     { "key": "2aeleyaadaa3@2Sa.5.16", "name": "Eliada", "names": [{"name": "Beeliada", "kind": "also", "note": "1 Chronicles 14:7, among David's sons born in Jerusalem, where 2 Samuel 5:16 and 1 Chronicles 3:8 have Eliada; \"Baal knows\" for \"God knows\""}], "description": "Son of David, born in Jerusalem" },
-    { "key": "2eaeliy3aam@2Sa.11.3", "name": "Eliam", "names": [{"name": "Ammiel", "kind": "also", "note": "1 Chronicles 3:5, the father of Bath-shua, where 2 Samuel 11:3 has Bathsheba the daughter of Eliam; the same two parts in the other order"}] },
+    {
+      "key": "2eaeliy3aam@2Sa.11.3",
+      "name": "Eliam",
+      "names": [{"name": "Ammiel", "kind": "also", "note": "1 Chronicles 3:5, the father of Bath-shua, where 2 Samuel 11:3 has Bathsheba the daughter of Eliam; the same two parts in the other order"}],
+      "description": "Father of Bathsheba",
+      "summary": [
+        "Father of Bathsheba, the wife of Uriah the Hittite (2 Samuel 11:3). 1 Chronicles 3:5 calls Solomon's mother Bath-shua the daughter of Ammiel. Eliam the son of Ahithophel the Gilonite was one of David's mighty men (2 Samuel 23:34); the text does not say whether he is the same man."
+      ]
+    },
     { "key": "2eaeliyhww@1Sa.1.1", "name": "Elihu", "names": [{"name": "Eliab", "kind": "also", "note": "1 Chronicles 6:27, in the line of Samuel, where 1 Samuel 1:1 has Elihu as the father of Jeroham"}, {"name": "Eliel", "kind": "also", "note": "1 Chronicles 6:34, in Heman's line: \"Jeroham, the son of Eliel, the son of Toah\""}] },
     { "key": "2eaeliyxww3a@2Sa.5.15", "name": "Elishua", "names": [{"name": "Elishama", "kind": "also", "note": "1 Chronicles 3:6, among David's sons, where 2 Samuel 5:15 and 1 Chronicles 14:5 have Elishua; the list names another Elishama in 3:8"}], "description": "Son of David, born in Jerusalem" },
     { "key": "2aeleppaalae6@1Ch.3.6", "name": "Elpelet", "names": [{"name": "Eliphelet", "kind": "spelling", "note": "1 Chronicles 3:6, where the same list in 14:5 has Elpelet; both lists name another Eliphelet last"}], "description": "Son of David, born in Jerusalem; named in Chronicles only" },
@@ -1640,7 +1650,16 @@
         "Father of Amasa by Abigail, David's sister (1 Kings 2:5, 32; 1 Chronicles 2:17). 2 Samuel 17:25 names him Ithra \"the Israelite\", who went in to Abigail; 1 Chronicles 2:17 calls him Jether the Ishmaelite."
       ]
     },
-    { "key": "yezaneyaah@2Ki.25.23", "name": "Jezaniah", "names": [{"name": "Jaazaniah", "kind": "spelling", "note": "the full form: 2 Kings 25:23, \"the son of the Maacathite\", as Jezaniah is in Jeremiah 40:8"}, {"name": "Azariah", "kind": "also", "note": "Jeremiah 43:2, \"Azariah the son of Hoshaiah\", where 42:1 has \"Jezaniah the son of Hoshaiah\". TIPNR takes the son of Hoshaiah and the son of the Maacathite as one man"}] },
+    {
+      "key": "yezaneyaah@2Ki.25.23",
+      "name": "Jezaniah",
+      "names": [{"name": "Jaazaniah", "kind": "spelling", "note": "the full form: 2 Kings 25:23, \"the son of the Maacathite\", as Jezaniah is in Jeremiah 40:8"}, {"name": "Azariah", "kind": "also", "note": "Jeremiah 43:2, \"Azariah the son of Hoshaiah\", where 42:1 has \"Jezaniah the son of Hoshaiah\". TIPNR takes the son of Hoshaiah and the son of the Maacathite as one man"}],
+      "description": "A captain who came to Gedaliah; son of the Maacathite, or of Hoshaiah",
+      "summary": [
+        "Jezaniah (Jaazaniah) the son of the Maacathite, one of the captains who came to Gedaliah at Mizpah (2 Kings 25:23; Jeremiah 40:8).",
+        "Jezaniah the son of Hoshaiah came with Johanan and all the people to ask Jeremiah for a word from Yahweh (Jeremiah 42:1), and \"Azariah the son of Hoshaiah\" with Johanan called Jeremiah a liar (43:2). TIPNR keeps one record for the son of the Maacathite and the son of Hoshaiah; the text does not say whether they are one man."
+      ]
+    },
     { "key": "ywo2aa7@1Ch.6.21", "name": "Joah", "names": [{"name": "Ethan", "kind": "also", "note": "1 Chronicles 6:42, in Asaph's line: \"Adaiah, the son of Ethan, the son of Zimmah\"; the line of Gershom in 6:20-21 has \"Zimmah his son, Joah his son, Iddo his son\""}] },
     {
       "key": "ywo2aax@2Ki.11.2",
@@ -1865,7 +1884,16 @@
     { "key": "naakwon@2Sa.6.6", "name": "Nacon", "names": [{"name": "Chidon", "kind": "also", "note": "1 Chronicles 13:9, \"the threshing floor of Chidon\", where 2 Samuel 6:6 has \"the threshing floor of Nacon\"; neither need be a man's name"}] },
     { "key": "3obadeyaahww@1Ch.9.16", "name": "Obadiah", "names": [{"name": "Abda", "kind": "spelling", "note": "the short form: Nehemiah 11:17, \"Abda the son of Shammua, the son of Galal, the son of Jeduthun\", where 1 Chronicles 9:16 has \"Obadiah the son of Shemaiah, the son of Galal, the son of Jeduthun\""}] },
     { "key": "3obeed-2eaedwom@2Sa.6.10", "name": "Obed-edom", "names": [] },
-    { "key": "2aorenaan@2Sa.24.16", "name": "Ornan", "names": [{"name": "Araunah", "kind": "also", "note": "in Samuel (2 Samuel 24:16-24), where the same account in 1 Chronicles 21:15-28 has Ornan the Jebusite"}] },
+    {
+      "key": "2aorenaan@2Sa.24.16",
+      "name": "Ornan",
+      "names": [{"name": "Araunah", "kind": "also", "note": "in Samuel (2 Samuel 24:16-24), where the same account in 1 Chronicles 21:15-28 has Ornan the Jebusite"}],
+      "description": "Ornan (Araunah) the Jebusite, whose threshing floor became the site of the temple",
+      "summary": [
+        "Ornan the Jebusite (Araunah in Samuel), at whose threshing floor the angel of Yahweh stood when Yahweh relented of the plague. He saw the angel and was threshing wheat when David came. He offered David the floor, the oxen and the wood freely, but David said, \"I will not offer burnt offerings to Yahweh my God that cost me nothing\", bought it, and built an altar there; Yahweh answered by fire, and the plague was stopped (2 Samuel 24:16-25; 1 Chronicles 21:15-28).",
+        "Solomon built the house of Yahweh at Jerusalem on Mount Moriah, on the threshing floor of Ornan the Jebusite (2 Chronicles 3:1)."
+      ]
+    },
     { "key": "ppale6iy@1Sa.25.44", "name": "Palti", "names": [{"name": "Paltiel", "kind": "spelling", "note": "the full form: 2 Samuel 3:15, \"Paltiel the son of Laish\", from whom Michal was taken back; Saul gave her to \"Palti the son of Laish\" (1 Samuel 25:44)"}] },
     { "key": "ppaxe7wwr@Jer.20.1", "name": "Pashhur", "names": [{"name": "Magor-missabib", "kind": "later", "note": "\"terror on every side\", the name Yahweh gave him by Jeremiah (Jeremiah 20:3)"}] },
     {
@@ -1906,7 +1934,15 @@
         "Samgar-nebo, one of the princes of the king of Babylon who sat in the middle gate when Jerusalem was taken (Jeremiah 39:3). The words can also be divided as a place, \"Nergal-sharezer of Samgar\", and Nebo joined to the next name."
       ]
     },
-    { "key": "sap@2Sa.21.18", "name": "Saph", "names": [{"name": "Sippai", "kind": "spelling", "note": "1 Chronicles 20:4, where 2 Samuel 21:18 has Saph, the giant Sibbecai the Hushathite killed"}] },
+    {
+      "key": "sap@2Sa.21.18",
+      "name": "Saph",
+      "names": [{"name": "Sippai", "kind": "spelling", "note": "1 Chronicles 20:4, where 2 Samuel 21:18 has Saph, the giant Sibbecai the Hushathite killed"}],
+      "description": "A giant of the Rapha, killed by Sibbecai at Gob",
+      "summary": [
+        "One of the sons of the Rapha, killed by Sibbecai the Hushathite in battle with the Philistines at Gob (2 Samuel 21:18). 1 Chronicles 20:4 names him Sippai and places the battle at Gezer."
+      ]
+    },
     {
       "key": "sane7eeriyb@2Ki.18.13",
       "name": "Sennacherib",
@@ -6161,6 +6197,304 @@
       "description": "A chief of Edom, of the chiefs named by their places",
       "summary": [
         "The last of the chiefs of Edom \"according to their dwelling places in the land of their possession\" (Genesis 36:43; 1 Chronicles 1:54)."
+      ]
+    },
+    {
+      "key": "ggaoleyat@1Sa.17.4",
+      "name": "Goliath",
+      "description": "Goliath of Gath, the Philistine champion whom David killed",
+      "summary": [
+        "The champion of the Philistines, from Gath, six cubits and a span tall, in a bronze helmet and coat of mail, with a spear like a weaver's beam. For forty days he defied the armies of Israel to send a man to fight him (1 Samuel 17:4-16, 23).",
+        "David came against him \"in the name of Yahweh of armies, the God of the armies of Israel, whom you have defied\", struck him in the forehead with a stone from his sling, and cut off his head with his own sword (1 Samuel 17:45-51). The sword was kept behind the ephod at Nob, and Ahimelech gave it to David (21:9; 22:10).",
+        "2 Samuel 21:19 says Elhanan the son of Jaare-oregim of Bethlehem struck \"Goliath the Gittite\", whose spear was like a weaver's beam; 1 Chronicles 20:5 has \"Elhanan the son of Jair struck Lahmi the brother of Goliath the Gittite\". TIPNR keeps both verses with this record, and makes him a son of the Rapha with the four of 2 Samuel 21:15-22."
+      ]
+    },
+    {
+      "key": "raapaah@2Sa.21.16",
+      "name": "Rapha",
+      "description": "\"The Rapha\" of Gath, of whom the four Philistine giants were born",
+      "summary": [
+        "Ishbi-benob and Saph were \"of the sons of the Rapha\", and the huge man with six fingers and six toes \"also was born to the Rapha\"; \"these four were born to the Rapha in Gath, and fell by the hand of David and his servants\" (2 Samuel 21:16-22; 1 Chronicles 20:4-8). The word may be a man's name, or name the race of the Rephaim, the giants of old (Deuteronomy 2:11, 20; 3:11)."
+      ]
+    },
+    {
+      "key": "yixebbwo-bbenob@2Sa.21.16",
+      "name": "Ishbi-benob",
+      "description": "A giant of the Rapha who nearly killed David; struck down by Abishai",
+      "summary": [
+        "One of the sons of the Rapha, whose spear weighed three hundred shekels of bronze; girded with a new sword, he meant to kill David when David grew weary in battle with the Philistines. Abishai son of Zeruiah helped David and killed him, and David's men swore he would go out with them to battle no more, \"that you do not quench the lamp of Israel\" (2 Samuel 21:15-17)."
+      ]
+    },
+    {
+      "key": "la7emiy@2Sa.21.16",
+      "name": "Lahmi",
+      "description": "The brother of Goliath the Gittite, killed by Elhanan",
+      "summary": [
+        "\"Elhanan the son of Jair struck Lahmi the brother of Goliath the Gittite, the shaft of whose spear was like a weaver's beam\" (1 Chronicles 20:5). The same account in 2 Samuel 21:19 has Elhanan of Bethlehem strike Goliath the Gittite."
+      ]
+    },
+    {
+      "key": "middaah@2Sa.21.20",
+      "name": "huge man",
+      "description": "The giant of Gath with six fingers and six toes, killed by Jonathan son of Shimei",
+      "summary": [
+        "A man of great stature at Gath, with six fingers on each hand and six toes on each foot, twenty-four in all, who was born to the Rapha. He defied Israel, and Jonathan the son of Shimei, David's brother, killed him (2 Samuel 21:20-21; 1 Chronicles 20:6-7)."
+      ]
+    },
+    {
+      "key": "3eanaaq@Num.13.22",
+      "name": "Anak",
+      "description": "Son of Arba, father of the Anakim of Hebron",
+      "summary": [
+        "Son of Arba, whose city Kiriath-arba is Hebron (Joshua 15:13; 21:11). His sons Ahiman, Sheshai and Talmai were at Hebron when the spies went up; the spies said they saw \"the sons of Anak, who come of the Nephilim\", and seemed to themselves like grasshoppers (Numbers 13:22, 28, 33).",
+        "The Anakim were a people great and tall, counted among the Rephaim (Deuteronomy 1:28; 2:10-11, 21; 9:2). Joshua cut them off from the hill country, leaving some only in Gaza, Gath and Ashdod (Joshua 11:21-22). Caleb drove out the three sons of Anak from Hebron (Joshua 14:12; 15:13-14; Judges 1:20)."
+      ]
+    },
+    {
+      "key": "2arebba3@Jos.14.15",
+      "name": "Arba",
+      "description": "The greatest man among the Anakim, father of Anak, after whom Hebron was named",
+      "summary": [
+        "Hebron was formerly called Kiriath-arba, \"the city of Arba\"; Arba was the greatest man among the Anakim, and the father of Anak (Joshua 14:15; 15:13; 21:11)."
+      ]
+    },
+    {
+      "key": "2ea7iyman@Num.13.22",
+      "name": "Ahiman",
+      "description": "One of the three sons of Anak at Hebron",
+      "summary": [
+        "One of the three descendants of Anak at Hebron when the spies went up (Numbers 13:22). Caleb drove out the three sons of Anak, and Judah struck them (Joshua 15:14; Judges 1:10)."
+      ]
+    },
+    {
+      "key": "xeexay@Num.13.22",
+      "name": "Sheshai",
+      "description": "One of the three sons of Anak at Hebron",
+      "summary": [
+        "One of the three descendants of Anak at Hebron when the spies went up (Numbers 13:22). Caleb drove out the three sons of Anak, and Judah struck them (Joshua 15:14; Judges 1:10)."
+      ]
+    },
+    {
+      "key": "ttalemay@Num.13.22",
+      "name": "Talmai",
+      "description": "One of the three sons of Anak at Hebron",
+      "summary": [
+        "One of the three descendants of Anak at Hebron when the spies went up (Numbers 13:22). Caleb drove out the three sons of Anak, and Judah struck them (Joshua 15:14; Judges 1:10). TIPNR called him a king; the text does not."
+      ]
+    },
+    {
+      "key": "lemww2eel@Pro.31.1",
+      "name": "Lemuel",
+      "description": "King Lemuel, whose mother taught him the words of Proverbs 31",
+      "summary": [
+        "\"The words of King Lemuel, the oracle which his mother taught him\": not to give his strength to women, nor wine to kings, but to open his mouth for the mute and judge the poor and needy (Proverbs 31:1-9). The text does not say what kingdom was his."
+      ]
+    },
+    {
+      "key": "malekkaah@1Ki.10.1",
+      "name": "Queen of Sheba",
+      "description": "The queen of Sheba who came to test Solomon with hard questions",
+      "summary": [
+        "Hearing of Solomon's fame concerning the name of Yahweh, she came to Jerusalem with a great train, with camels bearing spices, gold and precious stones, to test him with hard questions. Seeing his wisdom and his house she said, \"the half was not told me\", blessed Yahweh who had set him on the throne, and gave him 120 talents of gold; he gave her all she desired, and she returned to her land (1 Kings 10:1-13; 2 Chronicles 9:1-12).",
+        "Jesus: \"The queen of the south will rise up in the judgment with this generation and condemn it, for she came from the ends of the earth to hear the wisdom of Solomon, and behold, something greater than Solomon is here\" (Matthew 12:42; Luke 11:31)."
+      ]
+    },
+    {
+      "key": "ggedaleyaahww@2Ki.25.22",
+      "name": "Gedaliah",
+      "description": "Son of Ahikam, governor of Judah after the fall of Jerusalem, killed by Ishmael",
+      "summary": [
+        "Son of Ahikam, son of Shaphan. Nebuchadnezzar set him over the people left in Judah, and Jeremiah was committed to him and lived with him at Mizpah (2 Kings 25:22; Jeremiah 39:14; 40:5-6).",
+        "The captains of the forces came to him, and he swore to them: \"Do not be afraid to serve the Chaldeans; dwell in the land and serve the king of Babylon, and it shall be well with you\" (2 Kings 25:23-24; Jeremiah 40:7-12). Johanan son of Kareah warned him that Baalis king of the Ammonites had sent Ishmael son of Nethaniah to kill him, but he would not believe it (40:13-16).",
+        "In the seventh month Ishmael and ten men ate bread with him at Mizpah, and rose and struck him down with the sword, and the Jews and Chaldeans with him (2 Kings 25:25; Jeremiah 41:1-3). Fearing the Chaldeans, the people fled to Egypt (2 Kings 25:26; Jeremiah 43:5-7)."
+      ]
+    },
+    {
+      "key": "2ea7iyqaam@2Ki.22.12",
+      "name": "Ahikam",
+      "description": "Son of Shaphan, Josiah's servant, who protected Jeremiah; father of Gedaliah",
+      "summary": [
+        "Son of Shaphan the scribe. Josiah sent him with Hilkiah and others to inquire of Yahweh about the book of the law, and they went to Huldah the prophetess (2 Kings 22:12-14; 2 Chronicles 34:20-22).",
+        "When the priests and prophets sought Jeremiah's death, \"the hand of Ahikam the son of Shaphan was with Jeremiah, so that he was not given into the hand of the people to put him to death\" (Jeremiah 26:24). His son Gedaliah was governor after the fall of Jerusalem (2 Kings 25:22; Jeremiah 40:5)."
+      ]
+    },
+    {
+      "key": "yixemaa3ee2l@2Ki.25.23",
+      "name": "Ishmael",
+      "description": "Son of Nethaniah, of the royal seed, who killed Gedaliah at Mizpah",
+      "summary": [
+        "Son of Nethaniah, son of Elishama, of the royal seed and one of the chief officers of the king. He came with the captains to Gedaliah at Mizpah (2 Kings 25:23, 25; Jeremiah 40:8). Baalis king of the Ammonites had sent him to kill Gedaliah (40:14).",
+        "In the seventh month he and ten men struck down Gedaliah, the Jews with him and the Chaldean soldiers. The next day he killed seventy of eighty men coming from Shechem, Shiloh and Samaria with offerings for the house of Yahweh, and threw them into Asa's cistern, and carried off the people of Mizpah toward the Ammonites (Jeremiah 41:1-10).",
+        "Johanan son of Kareah overtook him at the great pool in Gibeon and the captives went over to Johanan; Ishmael escaped with eight men to the Ammonites (Jeremiah 41:11-15)."
+      ]
+    },
+    {
+      "key": "netaneyaahww@2Ki.25.23",
+      "name": "Nethaniah",
+      "description": "Son of Elishama, father of Ishmael who killed Gedaliah",
+      "summary": [
+        "Son of Elishama, of the royal seed, and father of Ishmael who killed Gedaliah (2 Kings 25:23, 25; Jeremiah 40:8; 41:1)."
+      ]
+    },
+    {
+      "key": "2eaeliyxaamaa3@2Ki.25.25",
+      "name": "Elishama",
+      "description": "Of the royal seed, grandfather of Ishmael who killed Gedaliah",
+      "summary": [
+        "Of the royal seed, the father of Nethaniah and grandfather of Ishmael who killed Gedaliah (2 Kings 25:25; Jeremiah 41:1)."
+      ]
+    },
+    {
+      "key": "ywo7aanaan@2Ki.25.23",
+      "name": "Johanan",
+      "description": "Son of Kareah, a captain who warned Gedaliah and led the people to Egypt",
+      "summary": [
+        "Son of Kareah, one of the captains of the forces in the field who came to Gedaliah at Mizpah (2 Kings 25:23; Jeremiah 40:8). He warned Gedaliah of Ishmael's plot and offered to kill Ishmael secretly, but Gedaliah forbade him (40:13-16).",
+        "After the killing he went after Ishmael and recovered the captives at Gibeon (Jeremiah 41:11-16). He and all the people asked Jeremiah to pray for guidance and swore to obey; when Jeremiah told them to stay in the land and not go down to Egypt, he and the proud men said, \"You are speaking falsely\", and led the remnant, Jeremiah and Baruch with them, to Egypt (42:1-43:7)."
+      ]
+    },
+    {
+      "key": "qaaree7a@2Ki.25.23",
+      "name": "Kareah",
+      "description": "Father of Johanan and Jonathan, captains in the days of Gedaliah",
+      "summary": [
+        "Father of Johanan and Jonathan, captains of the forces who came to Gedaliah at Mizpah (2 Kings 25:23; Jeremiah 40:8)."
+      ]
+    },
+    {
+      "key": "ywonaataan@Jer.40.8",
+      "name": "Jonathan",
+      "description": "Son of Kareah, a captain who came to Gedaliah at Mizpah",
+      "summary": [
+        "Son of Kareah, brother of Johanan, one of the captains of the forces who came to Gedaliah at Mizpah (Jeremiah 40:8). 2 Kings 25:23 names Johanan alone."
+      ]
+    },
+    {
+      "key": "2wwriyyaah@2Sa.11.3",
+      "name": "Uriah",
+      "description": "Uriah the Hittite, one of David's mighty men, husband of Bathsheba, whom David had killed",
+      "summary": [
+        "Uriah the Hittite, husband of Bathsheba, one of David's mighty men (2 Samuel 11:3; 23:39; 1 Chronicles 11:41).",
+        "When Bathsheba was with child by David, David called him home from the siege of Rabbah, but he would not go down to his house: \"The ark and Israel and Judah dwell in booths, and my lord Joab is camped in the open field; shall I then go to my house?\" David sent him back with a letter to Joab to set him in the forefront of the hardest fighting and withdraw, and he was killed (2 Samuel 11:6-17, 24).",
+        "Nathan said to David, \"You have struck down Uriah the Hittite with the sword and have taken his wife to be your wife\", and the sword would not depart from David's house (2 Samuel 12:9-10). David did right all his days \"except in the matter of Uriah the Hittite\" (1 Kings 15:5). Matthew names Solomon's mother \"her of Uriah\" (Matthew 1:6)."
+      ]
+    },
+    {
+      "key": "2eaeliy3aam@2Sa.23.34",
+      "name": "Eliam",
+      "description": "Son of Ahithophel the Gilonite, one of David's mighty men",
+      "summary": [
+        "Eliam the son of Ahithophel the Gilonite, one of David's thirty mighty men (2 Samuel 23:34). The text does not say whether he is Eliam the father of Bathsheba (11:3)."
+      ]
+    },
+    {
+      "key": "ddo2eeg@1Sa.21.7",
+      "name": "Doeg",
+      "description": "Doeg the Edomite, Saul's chief herdsman, who killed the priests of Nob",
+      "summary": [
+        "Doeg the Edomite, chief of Saul's herdsmen, who was detained before Yahweh at Nob the day David came to Ahimelech the priest (1 Samuel 21:7). He told Saul that Ahimelech had inquired of Yahweh for David and given him bread and Goliath's sword (22:9-10).",
+        "When Saul's guards would not lay hands on the priests of Yahweh, Doeg struck down eighty-five priests who wore the linen ephod, and put Nob, the city of the priests, to the sword. David said to Abiathar, \"I knew on that day, when Doeg the Edomite was there, that he would surely tell Saul\" (1 Samuel 22:17-22). Psalm 52 is headed for when Doeg came and told Saul."
+      ]
+    },
+    {
+      "key": "2ittay@2Sa.15.19",
+      "name": "Ittai",
+      "description": "Ittai the Gittite, who would not leave David when he fled from Absalom",
+      "summary": [
+        "Ittai the Gittite, a foreigner and an exile who had come to David only the day before. When David fled from Absalom he told him to go back, but Ittai answered, \"As Yahweh lives, and as my lord the king lives, wherever my lord the king shall be, whether for death or for life, there also will your servant be\"; and he went over with all his men and their little ones (2 Samuel 15:18-22).",
+        "David set him over a third of the people with Joab and Abishai, and charged the three to deal gently with Absalom (2 Samuel 18:2, 5, 12)."
+      ]
+    },
+    {
+      "key": "3aebaed-maelaeke@Jer.38.7",
+      "name": "Ebed-melech",
+      "description": "Ebed-melech the Cushite, who drew Jeremiah out of the cistern",
+      "summary": [
+        "Ebed-melech the Cushite, a eunuch in the king's house. Hearing that Jeremiah had been put in the cistern, he went to Zedekiah at the Benjamin Gate and said the men had done evil; with thirty men he drew Jeremiah up with ropes and old rags (Jeremiah 38:7-13).",
+        "Yahweh's word to him by Jeremiah: on the day the city fell he would not be given into the hand of the men he feared, \"because you have put your trust in me\" (Jeremiah 39:15-18)."
+      ]
+    },
+    {
+      "key": "7eamwor@Gen.33.19",
+      "name": "Hamor",
+      "description": "Hamor the Hivite, prince of the land and father of Shechem",
+      "summary": [
+        "Father of Shechem. Jacob bought the piece of ground where he pitched his tent from the sons of Hamor for a hundred pieces of money, and Joseph's bones were buried there (Genesis 33:19; Joshua 24:32; Acts 7:16).",
+        "Hamor the Hivite, prince of the land, asked Jacob for Dinah for his son, offering intermarriage and the land; when Jacob's sons demanded circumcision, he and Shechem persuaded the men of their city, and on the third day Simeon and Levi killed them both and every male (Genesis 34:1-26). Gaal spoke of serving \"the men of Hamor the father of Shechem\" (Judges 9:28)."
+      ]
+    },
+    {
+      "key": "xekaem@Gen.33.19",
+      "name": "Shechem",
+      "description": "Son of Hamor the Hivite, who took Dinah and was killed by Simeon and Levi",
+      "summary": [
+        "Son of Hamor the Hivite, prince of the land. He saw Dinah daughter of Jacob, took her and lay with her and humbled her; his soul clung to her, and he asked his father to get her for him as wife (Genesis 34:1-4).",
+        "He offered any bride price, and agreed to be circumcised with all the males of the city, \"for he delighted in Jacob's daughter\". On the third day Simeon and Levi came on the city, killed him and Hamor and every male, and took Dinah from his house (Genesis 34:11-26)."
+      ]
+    },
+    {
+      "key": "3aeperwon@Gen.23.8",
+      "name": "Ephron",
+      "description": "Son of Zohar the Hittite, who sold Abraham the cave of Machpelah",
+      "summary": [
+        "Son of Zohar, a Hittite who sat among the sons of Heth at the gate of their city. He offered Abraham the field and the cave of Machpelah as a gift to bury Sarah; Abraham weighed him four hundred shekels of silver for it, and the field became Abraham's burying place (Genesis 23:8-20).",
+        "Abraham, Isaac and Rebekah, Leah and Jacob were buried in the cave in his field (Genesis 25:9; 49:29-32; 50:13)."
+      ]
+    },
+    {
+      "key": "9o7ar@Gen.23.8",
+      "name": "Zohar",
+      "note": "TIPNR also tagged as him the Zohar (as the Hebrew is read; Izhar as written) among the sons of Helah of Judah (1 Chronicles 4:7), who has a record of his own; the verse is retagged.",
+      "description": "Zohar the Hittite, father of Ephron",
+      "summary": [
+        "Father of Ephron the Hittite, from whom Abraham bought the cave of Machpelah (Genesis 23:8; 25:9)."
+      ]
+    },
+    {
+      "key": "mameree2@Gen.14.13",
+      "name": "Mamre",
+      "note": "TIPNR gave him and his brothers a father it inferred, who is dropped; Genesis 14:13 calls them brothers.",
+      "description": "Mamre the Amorite, Abram's ally, by whose oaks he lived",
+      "summary": [
+        "Mamre the Amorite, brother of Eshcol and Aner, who were allies of Abram; Abram lived by the oaks of Mamre (Genesis 14:13). They went with Abram after the kings, and Abram asked that they take their share of the spoil (14:24)."
+      ],
+      "links": [
+        ["sibling", "2aexekkol@Gen.14.13", ""],
+        ["sibling", "3aaneer@Gen.14.13", ""]
+      ]
+    },
+    {
+      "key": "3aaneer@Gen.14.13",
+      "name": "Aner",
+      "note": "TIPNR gave him and his brothers a father it inferred, who is dropped.",
+      "description": "Brother of Mamre the Amorite, Abram's ally",
+      "summary": [
+        "Brother of Mamre the Amorite and of Eshcol, allies of Abram, who went with him after the kings and took their share of the spoil (Genesis 14:13, 24)."
+      ],
+      "links": [
+        ["sibling", "mameree2@Gen.14.13", ""],
+        ["sibling", "2aexekkol@Gen.14.13", ""]
+      ]
+    },
+    {
+      "key": "2aexekkol@Gen.14.13",
+      "name": "Eshcol",
+      "note": "TIPNR gave him and his brothers a father it inferred, who is dropped.",
+      "description": "Brother of Mamre the Amorite, Abram's ally",
+      "summary": [
+        "Brother of Mamre the Amorite and of Aner, allies of Abram, who went with him after the kings and took their share of the spoil (Genesis 14:13, 24)."
+      ],
+      "links": [
+        ["sibling", "mameree2@Gen.14.13", ""],
+        ["sibling", "3aaneer@Gen.14.13", ""]
+      ]
+    },
+    {
+      "key": "2earammiy@1Ch.7.14",
+      "name": "Aramitess",
+      "description": "Manasseh's Aramean concubine, mother of Machir",
+      "summary": [
+        "\"The sons of Manasseh: Asriel, whom she bore; his Aramean concubine bore Machir the father of Gilead\" (1 Chronicles 7:14). The verse does not say plainly who bore Asriel; TIPNR makes her his mother as well. Numbers 26:30-31 counts Asriel among the sons of Gilead."
       ]
     }
   ]

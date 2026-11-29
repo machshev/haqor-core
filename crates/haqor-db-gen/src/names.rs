@@ -1837,6 +1837,50 @@ mod tests {
         assert!(joash.iter().all(|l| l.2 == "?"), "{joash:?}");
         let hilkiah = links("Hilkiah", "Father of Jeremiah%");
         assert!(hilkiah.iter().all(|l| l.0 != "father"), "{hilkiah:?}");
+        // The kings and officials of the nations are described by hand, and
+        // the generations and spouses TIPNR inferred among them are gone.
+        assert_eq!(
+            count(
+                "SELECT count(*) FROM name_entity WHERE kind <> 'place' \
+                 AND (description LIKE 'King living at the time %' \
+                   OR description LIKE 'Pharaoh living at the time %' \
+                   OR description LIKE '%Emperor%living at the time %' \
+                   OR description LIKE '%official living at the time %' \
+                   OR description LIKE 'Giant living at the time %' \
+                   OR (description LIKE '%living at the time %' AND origin IN \
+                       ('Edom', 'Egypt', 'Ammon', 'Syria', 'Persia', 'Persian', \
+                        'Mesopotamia', 'Moab', 'Assyria', 'Arabia', 'Philistia', \
+                        'Midian', 'Cush', 'Canaan', 'Sinai')))"
+            ),
+            0
+        );
+        assert_eq!(
+            count(
+                "SELECT count(*) FROM name_entity WHERE name IN ('husband of Shimeath', \
+                 'father of Tahpenes', 'a wife of Eliphaz', 'husband of Matred', \
+                 'father of Mamre')"
+            ),
+            0
+        );
+        // Darius the Mede is not Xerxes's son (Daniel 9:1 calls his father
+        // a Mede); Ahasuerus's wives are Vashti and Esther.
+        let darius = links("Darius", "Darius the Mede%");
+        assert!(darius.is_empty(), "{darius:?}");
+        let ahasuerus = links("Ahasuerus", "King of Persia from India%");
+        assert_eq!(
+            ahasuerus,
+            [
+                ("partner".into(), "Vashti".into(), String::new()),
+                ("partner".into(), "Esther".into(), String::new())
+            ]
+        );
+        assert_eq!(
+            count(
+                "SELECT count(*) FROM name_entity WHERE name IN ('Michael', \
+                 'Adrammelech', 'Anammelech') AND category = 'Supernatural'"
+            ),
+            3
+        );
 
         // Bethlehem of Judah is on the map, south of Jerusalem.
         let (latitude, longitude): (f64, f64) = db

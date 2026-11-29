@@ -391,7 +391,9 @@ by hand, with their families: Aram of Damascus and Zobah, Hamath, Tyre,
 Ammon, Moab, Midian, Amalek, the Amorites beyond the Jordan, Gath and Gerar,
 the kings of Genesis 14, Edom with the Horites of Genesis 36, Egypt and Cush, Assyria, Babylon with the court of
 Daniel, and Persia with the court of Esther and the officials of Ezra and
-Nehemiah.
+Nehemiah; and the foreigners of Israel's own story, from Ephron the Hittite
+and Hamor the Hivite to Goliath and the giants of Gath, Uriah the Hittite,
+Doeg, Ittai, Ornan and Ebed-melech, with Gedaliah and the captains of his day.
 
 - **Shimeath's husband** is not named. TIPNR made one, as father of Jozacar,
   who killed King Joash; the text names his mother alone, "Shimeath the
@@ -401,6 +403,11 @@ Nehemiah.
   the one named (Genesis 36:11-12), and a husband of Matred as father of
   Mehetabel, "the daughter of Matred, the daughter of Mezahab" (36:39). Both
   are dropped.
+- **Mamre, Eshcol and Aner** had a father TIPNR inferred to join them; the
+  text calls them brothers (Genesis 14:13), and the father is dropped.
+- **Zohar** of 1 Chronicles 4:7, one of the sons of Helah of Judah (written
+  Izhar, read Zohar), was tagged as the Hittite father of Ephron; the verse
+  is retagged to his own record.
 - **Ariel** (2 Samuel 23:20) was dated to the exile and return; the two
   "ariels of Moab" Benaiah struck down are of David's day.
 - **Tahpenes** and her sister had a father TIPNR inferred to join them; the
