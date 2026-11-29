@@ -1,6 +1,39 @@
 {
   "book": 5,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I said",
+        "position": 0
+      },
+      {
+        "gloss": "to you",
+        "position": 1
+      },
+      {
+        "gloss": "not",
+        "position": 2
+      },
+      {
+        "gloss": "Do tremble",
+        "position": 3
+      },
+      {
+        "gloss": "and not",
+        "position": 4
+      },
+      {
+        "gloss": "do be afraid",
+        "position": 5
+      },
+      {
+        "gloss": "of them",
+        "position": 6
+      }
+    ],
+    "translation": "[And I said|0] [to you|1], ‘[Do|3] [not|2] [tremble|3], [and|4] [do|5] [not|4] [be afraid|5] [of them|6]."
+  },
   "source": "ot",
   "verse": 29,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and I said",
+        "gloss": "And I said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw1cs",
@@ -58,7 +91,7 @@
           "existing": "3r9",
           "word": 0
         },
-        "gloss": "you must be terrified !",
+        "gloss": "Do tremble",
         "language": "he",
         "lemma": "עָרַץ",
         "morph": "HVqi2mp/Sn",
@@ -90,7 +123,7 @@
           "existing": "yr2",
           "word": 0
         },
-        "gloss": "you must be afraid !",
+        "gloss": "do be afraid",
         "language": "he",
         "lemma": "יָרֵא",
         "morph": "HVqi2mp/Sn",
@@ -106,7 +139,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "from them",
+        "gloss": "of them",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR/Sp3mp",

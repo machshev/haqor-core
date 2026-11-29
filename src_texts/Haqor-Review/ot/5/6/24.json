@@ -1,6 +1,83 @@
 {
   "book": 5,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And commanded us",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "to do",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "all",
+        "position": 4
+      },
+      {
+        "gloss": "statutes",
+        "position": 5
+      },
+      {
+        "gloss": "these",
+        "position": 6
+      },
+      {
+        "gloss": "to fear",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 9
+      },
+      {
+        "gloss": "our God",
+        "position": 10
+      },
+      {
+        "gloss": "for good",
+        "position": 11
+      },
+      {
+        "gloss": "our",
+        "position": 12
+      },
+      {
+        "gloss": "all",
+        "position": 13
+      },
+      {
+        "gloss": "our days",
+        "position": 14
+      },
+      {
+        "gloss": "to keep us alive",
+        "position": 15
+      },
+      {
+        "gloss": "as day",
+        "position": 16
+      },
+      {
+        "gloss": "this",
+        "position": 17
+      }
+    ],
+    "translation": "[And|0] [Yahweh|1] [commanded us|0] [to do|2] {([object|3])} [all|4] [these|6] [statutes|5], [to fear|7] {([object|8])} [Yahweh|9] [our God|10] [for|11] [our|12] [good|11] [all|13] [our days|14], [to keep us alive|15] [as|16] [this|17] [day|16]."
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "and he commanded us",
+        "gloss": "And commanded us",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HC/Vpw3ms/Sp1cp",
@@ -42,7 +119,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to observe",
+        "gloss": "to do",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HR/Vqc",
@@ -58,7 +135,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +167,7 @@
           "existing": "7qq",
           "word": 0
         },
-        "gloss": "the statutes",
+        "gloss": "statutes",
         "language": "he",
         "lemma": "חֹק",
         "morph": "HTd/Ncmpa",
@@ -138,7 +215,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -170,7 +247,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God our",
+        "gloss": "our God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp1cp",
@@ -202,7 +279,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "of us",
+        "gloss": "our",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp1cp",
@@ -234,7 +311,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "the days",
+        "gloss": "our days",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmpa",
@@ -250,7 +327,7 @@
           "existing": "7yh",
           "word": 1
         },
-        "gloss": "to preserve alive us",
+        "gloss": "to keep us alive",
         "language": "he",
         "lemma": "חָיָה",
         "morph": "HR/Vpc/Sp1cp",
@@ -266,7 +343,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "as the day",
+        "gloss": "as day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HR/Td/Ncmsa",

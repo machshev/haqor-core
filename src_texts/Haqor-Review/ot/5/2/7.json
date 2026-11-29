@@ -1,6 +1,99 @@
 {
   "book": 5,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "your God",
+        "position": 2
+      },
+      {
+        "gloss": "has blessed you",
+        "position": 3
+      },
+      {
+        "gloss": "in all",
+        "position": 4
+      },
+      {
+        "gloss": "the work of",
+        "position": 5
+      },
+      {
+        "gloss": "your hand",
+        "position": 6
+      },
+      {
+        "gloss": "He has watched over",
+        "position": 7
+      },
+      {
+        "gloss": "your journey through",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "wilderness",
+        "position": 10
+      },
+      {
+        "gloss": "great",
+        "position": 11
+      },
+      {
+        "gloss": "this",
+        "position": 12
+      },
+      {
+        "gloss": "These",
+        "position": 13
+      },
+      {
+        "gloss": "forty",
+        "position": 14
+      },
+      {
+        "gloss": "years",
+        "position": 15
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 16
+      },
+      {
+        "gloss": "your God",
+        "position": 17
+      },
+      {
+        "gloss": "has been with you",
+        "position": 18
+      },
+      {
+        "gloss": "not",
+        "position": 19
+      },
+      {
+        "gloss": "You have lacked",
+        "position": 20
+      },
+      {
+        "gloss": "a thing",
+        "position": 21
+      }
+    ],
+    "translation": "[For|0] [Yahweh|1] [your God|2] [has blessed you|3] [in all|4] [the work of|5] [your hand|6]. [He has watched over|7] [your journey through|8] [this|12] [great|11] {([object|9])} [wilderness|10]. [These|13] [forty|14] [years|15] [Yahweh|16] [your God|17] {[has been|18]} [with you|18]. [You have|20] [not|19] [lacked|20] [a thing|21]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -42,7 +135,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -58,7 +151,7 @@
           "existing": "brk",
           "word": 0
         },
-        "gloss": "he has blessed you",
+        "gloss": "has blessed you",
         "language": "he",
         "lemma": "בָּרַךְ",
         "morph": "HVpp3ms/Sp2ms",
@@ -106,7 +199,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand your",
+        "gloss": "your hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp2ms",
@@ -122,7 +215,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "he has known",
+        "gloss": "He has watched over",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVqp3ms",
@@ -138,7 +231,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "walking you",
+        "gloss": "your journey through",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqc/Sp2ms",
@@ -154,7 +247,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -170,7 +263,7 @@
           "existing": "dbr",
           "word": 2
         },
-        "gloss": "the wilderness",
+        "gloss": "wilderness",
         "language": "he",
         "lemma": "מִדְבָּר",
         "morph": "HTd/Ncmsa",
@@ -218,7 +311,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "These",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HPdxms",
@@ -282,7 +375,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -330,7 +423,7 @@
           "existing": "7sr",
           "word": 0
         },
-        "gloss": "you have lacked",
+        "gloss": "You have lacked",
         "language": "he",
         "lemma": "חָסֵר",
         "morph": "HVqp2ms",
@@ -346,7 +439,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "anything",
+        "gloss": "a thing",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmsa",

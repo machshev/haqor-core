@@ -1,6 +1,79 @@
 {
   "book": 5,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "not",
+        "position": 0
+      },
+      {
+        "gloss": "Do lift up",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the name of",
+        "position": 3
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 4
+      },
+      {
+        "gloss": "your God",
+        "position": 5
+      },
+      {
+        "gloss": "in vain",
+        "position": 6
+      },
+      {
+        "gloss": "for",
+        "position": 7
+      },
+      {
+        "gloss": "not",
+        "position": 8
+      },
+      {
+        "gloss": "will leave unpunished",
+        "position": 9
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "who",
+        "position": 12
+      },
+      {
+        "gloss": "anyone takes",
+        "position": 13
+      },
+      {
+        "gloss": "object",
+        "position": 14
+      },
+      {
+        "gloss": "his name",
+        "position": 15
+      },
+      {
+        "gloss": "in vain",
+        "position": 16
+      }
+    ],
+    "translation": "[Do|1] [not|0] [lift up|1] {([object|2])} [the name of|3] [Yahweh|4] [your God|5] [in vain|6], [for|7] [Yahweh|10] [will|9] [not|8] [leave unpunished|9] [anyone|13] {([object|11])} [who|12] [takes|13] {([object|14])} [his name|15] [in vain|16]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -26,7 +99,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "you must take",
+        "gloss": "Do lift up",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqi2ms",
@@ -42,7 +115,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +163,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -106,7 +179,7 @@
           "existing": "xw2",
           "word": 0
         },
-        "gloss": "for emptiness",
+        "gloss": "in vain",
         "language": "he",
         "lemma": "שָׁוְא",
         "morph": "HRd/Ncmsa",
@@ -154,7 +227,7 @@
           "existing": "nqh",
           "word": 0
         },
-        "gloss": "he will leave unpunished",
+        "gloss": "will leave unpunished",
         "language": "he",
         "lemma": "נָקָה",
         "morph": "HVpi3ms",
@@ -186,7 +259,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -202,7 +275,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "one who",
+        "gloss": "who",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -218,7 +291,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "he will take",
+        "gloss": "anyone takes",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqi3ms",
@@ -234,7 +307,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -250,7 +323,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "name his",
+        "gloss": "his name",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HNcmsc/Sp3ms",
@@ -266,7 +339,7 @@
           "existing": "xw2",
           "word": 0
         },
-        "gloss": "for emptiness",
+        "gloss": "in vain",
         "language": "he",
         "lemma": "שָׁוְא",
         "morph": "HRd/Ncmsa",

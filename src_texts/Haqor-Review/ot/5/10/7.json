@@ -1,6 +1,47 @@
 {
   "book": 5,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "From there",
+        "position": 0
+      },
+      {
+        "gloss": "they journeyed",
+        "position": 1
+      },
+      {
+        "gloss": "to Gudgodah",
+        "position": 2
+      },
+      {
+        "gloss": "and from",
+        "position": 3
+      },
+      {
+        "gloss": "Gudgodah",
+        "position": 4
+      },
+      {
+        "gloss": "to Jotbathah",
+        "position": 5
+      },
+      {
+        "gloss": "a land of",
+        "position": 6
+      },
+      {
+        "gloss": "streams of",
+        "position": 7
+      },
+      {
+        "gloss": "water",
+        "position": 8
+      }
+    ],
+    "translation": "[From there|0] [they journeyed|1] [to Gudgodah|2], [and from|3] [Gudgodah|4] [to Jotbathah|5], [a land of|6] [streams of|7] [water|8]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "xm",
           "word": 1
         },
-        "gloss": "from there",
+        "gloss": "From there",
         "language": "he",
         "lemma": "שָׁם",
         "morph": "HR/D",
@@ -26,7 +67,7 @@
           "existing": "ns3",
           "word": 0
         },
-        "gloss": "they set out",
+        "gloss": "they journeyed",
         "language": "he",
         "lemma": "נָסַע",
         "morph": "HVqp3cp",
@@ -44,7 +85,7 @@
           },
           "word": 0
         },
-        "gloss": "Gudgodah towards",
+        "gloss": "to Gudgodah",
         "language": "he",
         "lemma": "גֻּדְגֹּדָה",
         "morph": "HTd/Np/Sd",
@@ -79,7 +120,7 @@
           },
           "word": 0
         },
-        "gloss": "Gudgodah towards",
+        "gloss": "Gudgodah",
         "language": "he",
         "lemma": "גֻּדְגֹּדָה",
         "morph": "HTd/Np/Sd",
@@ -98,7 +139,7 @@
           },
           "word": 0
         },
-        "gloss": "Jotbathah",
+        "gloss": "to Jotbathah",
         "language": "he",
         "lemma": "יׇטְבָתָה",
         "morph": "HNp",
@@ -131,7 +172,7 @@
           "existing": "n7l",
           "word": 1
         },
-        "gloss": "torrents of",
+        "gloss": "streams of",
         "language": "he",
         "lemma": "נַחַל",
         "morph": "HNcmpc",

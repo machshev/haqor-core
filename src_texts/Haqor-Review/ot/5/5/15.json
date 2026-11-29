@@ -1,6 +1,103 @@
 {
   "book": 5,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you shall remember",
+        "position": 0
+      },
+      {
+        "gloss": "that",
+        "position": 1
+      },
+      {
+        "gloss": "a slave",
+        "position": 2
+      },
+      {
+        "gloss": "you were",
+        "position": 3
+      },
+      {
+        "gloss": "in the land of",
+        "position": 4
+      },
+      {
+        "gloss": "Egypt",
+        "position": 5
+      },
+      {
+        "gloss": "and brought you out",
+        "position": 6
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 7
+      },
+      {
+        "gloss": "your God",
+        "position": 8
+      },
+      {
+        "gloss": "from there",
+        "position": 9
+      },
+      {
+        "gloss": "by a hand",
+        "position": 10
+      },
+      {
+        "gloss": "mighty",
+        "position": 11
+      },
+      {
+        "gloss": "and by an arm",
+        "position": 12
+      },
+      {
+        "gloss": "outstretched",
+        "position": 13
+      },
+      {
+        "gloss": "For",
+        "position": 14
+      },
+      {
+        "gloss": "this reason",
+        "position": 15
+      },
+      {
+        "gloss": "has commanded you",
+        "position": 16
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 17
+      },
+      {
+        "gloss": "your God",
+        "position": 18
+      },
+      {
+        "gloss": "to observe",
+        "position": 19
+      },
+      {
+        "gloss": "object",
+        "position": 20
+      },
+      {
+        "gloss": "day",
+        "position": 21
+      },
+      {
+        "gloss": "the Sabbath",
+        "position": 22
+      }
+    ],
+    "translation": "[And you shall remember|0] [that|1] [you were|3] [a slave|2] [in the land of|4] [Egypt|5], [and|6] [Yahweh|7] [your God|8] [brought you out|6] [from there|9] [by a|10] [mighty|11] [hand|10] [and by an|12] [outstretched|13] [arm|12]. [For|14] [this reason|15], [Yahweh|17] [your God|18] [has commanded you|16] [to observe|19] [the Sabbath|22] {([object|20])} [day|21]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "zkr",
           "word": 0
         },
-        "gloss": "and you will remember",
+        "gloss": "And you shall remember",
         "language": "he",
         "lemma": "זָכַר",
         "morph": "HC/Vqq2ms",
@@ -106,7 +203,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "and he brought out you",
+        "gloss": "and brought you out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HC/Vhw3ms/Sp2ms",
@@ -138,7 +235,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -186,7 +283,7 @@
           "existing": "7zq",
           "word": 1
         },
-        "gloss": "strong",
+        "gloss": "mighty",
         "language": "he",
         "lemma": "חָזָק",
         "morph": "HAafsa",
@@ -234,7 +331,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "there-",
+        "gloss": "For",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -250,7 +347,7 @@
           "existing": "kwn",
           "word": 0
         },
-        "gloss": "-fore",
+        "gloss": "this reason",
         "language": "he",
         "lemma": "כֵּן",
         "morph": "HTm",
@@ -266,7 +363,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "he has commanded you",
+        "gloss": "has commanded you",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVpp3ms/Sp2ms",
@@ -298,7 +395,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -330,7 +427,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -346,7 +443,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "the day of",
+        "gloss": "day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HNcmsc",
@@ -362,7 +459,7 @@
           "existing": "xbt",
           "word": 0
         },
-        "gloss": "the sabbath",
+        "gloss": "the Sabbath",
         "language": "he",
         "lemma": "שַׁבָּת",
         "morph": "HTd/Ncbsa",

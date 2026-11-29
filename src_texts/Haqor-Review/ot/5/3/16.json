@@ -1,20 +1,91 @@
 {
   "book": 5,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And to the Reubenites",
+        "position": 0
+      },
+      {
+        "gloss": "and to the Gadites",
+        "position": 1
+      },
+      {
+        "gloss": "I gave",
+        "position": 2
+      },
+      {
+        "gloss": "from",
+        "position": 3
+      },
+      {
+        "gloss": "Gilead",
+        "position": 4
+      },
+      {
+        "gloss": "and as far as",
+        "position": 5
+      },
+      {
+        "gloss": "the wadi of",
+        "position": 6
+      },
+      {
+        "gloss": "Arnon",
+        "position": 7
+      },
+      {
+        "gloss": "the middle of",
+        "position": 8
+      },
+      {
+        "gloss": "the wadi",
+        "position": 9
+      },
+      {
+        "gloss": "as a border",
+        "position": 10
+      },
+      {
+        "gloss": "and as far as",
+        "position": 11
+      },
+      {
+        "gloss": "Jabbok",
+        "position": 12
+      },
+      {
+        "gloss": "the wadi of",
+        "position": 13
+      },
+      {
+        "gloss": "the border of",
+        "position": 14
+      },
+      {
+        "gloss": "the sons of",
+        "position": 15
+      },
+      {
+        "gloss": "Ammon",
+        "position": 16
+      }
+    ],
+    "translation": "[And to the Reubenites|0] [and to the Gadites|1] [I gave|2] [from|3] [Gilead|4] [and as far as|5] [the wadi of|6] [Arnon|7], [the middle of|8] [the wadi|9] {[as|10]} [a border|10], [and as far as|11] [the wadi of|13] [Jabbok|12], [the border of|14] [the sons of|15] [Ammon|16],"
+  },
   "source": "ot",
   "verse": 16,
   "words": [
     {
       "analysis": {
         "entry": {
-          "draft": {
-            "article_id": "r2h"
-          },
-          "word": 10
+          "existing": "re2wwbeen",
+          "word": 0
         },
-        "gloss": "and to the Reubenites",
+        "gloss": "And to the Reubenites",
         "language": "he",
-        "lemma": "רְאוּבֵנִי",
+        "lemma": "רְאוּבֵן",
         "morph": "HC/Rd/Ngmsa",
         "root": "ראה",
         "segments": "וְ/לָ/רֻאוּבֵנִי"
@@ -25,14 +96,12 @@
     {
       "analysis": {
         "entry": {
-          "draft": {
-            "article_id": "gdd"
-          },
-          "word": 7
+          "existing": "ggaad",
+          "word": 0
         },
         "gloss": "and to the Gadites",
         "language": "he",
-        "lemma": "גָּדִי",
+        "lemma": "גָּד",
         "morph": "HC/Rd/Ngmsa",
         "root": "גדד",
         "segments": "וְ/לַ/גָּדִי"
@@ -94,7 +163,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "and to",
+        "gloss": "and as far as",
         "language": "he",
         "lemma": "עַד",
         "morph": "HC/R",
@@ -177,7 +246,7 @@
           "existing": "gbl",
           "word": 0
         },
-        "gloss": "and a border",
+        "gloss": "as a border",
         "language": "he",
         "lemma": "גְּבוּל",
         "morph": "HC/Ncmsa",
@@ -193,7 +262,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "and to",
+        "gloss": "and as far as",
         "language": "he",
         "lemma": "עַד",
         "morph": "HC/R",
@@ -226,7 +295,7 @@
           "existing": "n7l",
           "word": 1
         },
-        "gloss": "the wadi",
+        "gloss": "the wadi of",
         "language": "he",
         "lemma": "נַחַל",
         "morph": "HTd/Ncmsa",
@@ -242,7 +311,7 @@
           "existing": "gbl",
           "word": 0
         },
-        "gloss": "is the border of",
+        "gloss": "the border of",
         "language": "he",
         "lemma": "גְּבוּל",
         "morph": "HNcmsc",
@@ -258,7 +327,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",

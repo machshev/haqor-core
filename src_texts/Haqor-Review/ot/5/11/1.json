@@ -1,6 +1,55 @@
 {
   "book": 5,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you shall love",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "your God",
+        "position": 3
+      },
+      {
+        "gloss": "and keep",
+        "position": 4
+      },
+      {
+        "gloss": "his charge",
+        "position": 5
+      },
+      {
+        "gloss": "and his statutes",
+        "position": 6
+      },
+      {
+        "gloss": "and his ordinances",
+        "position": 7
+      },
+      {
+        "gloss": "and his commandments",
+        "position": 8
+      },
+      {
+        "gloss": "all of",
+        "position": 9
+      },
+      {
+        "gloss": "the days",
+        "position": 10
+      }
+    ],
+    "translation": "[And you shall love|0] {([object|1])} [Yahweh|2] [your God|3] [and keep|4] [his charge|5] [and his statutes|6] [and his ordinances|7] [and his commandments|8] [all of|9] [the days|10]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "2hb",
           "word": 0
         },
-        "gloss": "and you will love",
+        "gloss": "And you shall love",
         "language": "he",
         "lemma": "אָהֵב",
         "morph": "HC/Vqq2ms",
@@ -26,7 +75,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +107,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -74,7 +123,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "and you will keep",
+        "gloss": "and keep",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HC/Vqq2ms",
@@ -90,7 +139,7 @@
           "existing": "xmr",
           "word": 1
         },
-        "gloss": "command his",
+        "gloss": "his charge",
         "language": "he",
         "lemma": "מִשְׁמֶרֶת",
         "morph": "HNcfsc/Sp3ms",
@@ -106,7 +155,7 @@
           "existing": "7qq",
           "word": 1
         },
-        "gloss": "and statutes his",
+        "gloss": "and his statutes",
         "language": "he",
         "lemma": "חֻקָּה",
         "morph": "HC/Ncbpc/Sp3ms",
@@ -122,7 +171,7 @@
           "existing": "xp6",
           "word": 0
         },
-        "gloss": "and judgments his",
+        "gloss": "and his ordinances",
         "language": "he",
         "lemma": "מִשְׁפָּט",
         "morph": "HC/Ncmpc/Sp3ms",
@@ -138,7 +187,7 @@
           "existing": "9wh",
           "word": 1
         },
-        "gloss": "and commandments his",
+        "gloss": "and his commandments",
         "language": "he",
         "lemma": "מִצְוָה",
         "morph": "HC/Ncfpc/Sp3ms",
@@ -154,7 +203,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",

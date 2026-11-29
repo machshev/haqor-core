@@ -1,6 +1,75 @@
 {
   "book": 5,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And the sons of",
+        "position": 0
+      },
+      {
+        "gloss": "Israel",
+        "position": 1
+      },
+      {
+        "gloss": "journeyed",
+        "position": 2
+      },
+      {
+        "gloss": "from Beeroth",
+        "position": 3
+      },
+      {
+        "gloss": "Bene",
+        "position": 4
+      },
+      {
+        "gloss": "Jaakan",
+        "position": 5
+      },
+      {
+        "gloss": "to Moserah",
+        "position": 6
+      },
+      {
+        "gloss": "There",
+        "position": 7
+      },
+      {
+        "gloss": "died",
+        "position": 8
+      },
+      {
+        "gloss": "Aaron",
+        "position": 9
+      },
+      {
+        "gloss": "and he was buried",
+        "position": 10
+      },
+      {
+        "gloss": "there",
+        "position": 11
+      },
+      {
+        "gloss": "And served as priest",
+        "position": 12
+      },
+      {
+        "gloss": "Eleazar",
+        "position": 13
+      },
+      {
+        "gloss": "his son",
+        "position": 14
+      },
+      {
+        "gloss": "in his place",
+        "position": 15
+      }
+    ],
+    "translation": "([And the sons of|0] [Israel|1] [journeyed|2] [from Beeroth|3] [Bene|4] [Jaakan|5] [to Moserah|6]. [There|7] [Aaron|9] [died|8], [and|10] [there|11] [he was buried|10]. [And|12] [Eleazar|13], [his son|14], [served as priest|12] [in his place|15]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "and the people of",
+        "gloss": "And the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HC/Ncmpc",
@@ -42,7 +111,7 @@
           "existing": "ns3",
           "word": 0
         },
-        "gloss": "they set out",
+        "gloss": "journeyed",
         "language": "he",
         "lemma": "נָסַע",
         "morph": "HVqp3cp",
@@ -74,7 +143,7 @@
           "existing": "b2r",
           "word": 8
         },
-        "gloss": "Bene-",
+        "gloss": "Bene",
         "language": "he",
         "lemma": "בְּאֵרֹת בְּנֵי־יַעֲקָן",
         "morph": "HNp",
@@ -90,7 +159,7 @@
           "existing": "b2r",
           "word": 8
         },
-        "gloss": "Yaaqan",
+        "gloss": "Jaakan",
         "language": "he",
         "lemma": "בְּאֵרֹת בְּנֵי־יַעֲקָן",
         "morph": "HNp",
@@ -108,7 +177,7 @@
           },
           "word": 0
         },
-        "gloss": "Moserah",
+        "gloss": "to Moserah",
         "language": "he",
         "lemma": "מוֹסֵרָה",
         "morph": "HNp",
@@ -125,7 +194,7 @@
           "existing": "xm",
           "word": 1
         },
-        "gloss": "there",
+        "gloss": "There",
         "language": "he",
         "lemma": "שָׁם",
         "morph": "HD",
@@ -141,7 +210,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "he died",
+        "gloss": "died",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HVqp3ms",
@@ -205,7 +274,7 @@
           "existing": "khn",
           "word": 1
         },
-        "gloss": "and he served as priest",
+        "gloss": "And served as priest",
         "language": "he",
         "lemma": "כָּהַן",
         "morph": "HC/Vpw3ms",
@@ -237,7 +306,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son his",
+        "gloss": "his son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc/Sp3ms",
@@ -253,7 +322,7 @@
           "existing": "t7t",
           "word": 0
         },
-        "gloss": "in place of him",
+        "gloss": "in his place",
         "language": "he",
         "lemma": "תַּחַת",
         "morph": "HR/Sp3ms",

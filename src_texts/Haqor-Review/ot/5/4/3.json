@@ -1,6 +1,91 @@
 {
   "book": 5,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Your eyes",
+        "position": 0
+      },
+      {
+        "gloss": "have seen",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "what",
+        "position": 3
+      },
+      {
+        "gloss": "did",
+        "position": 4
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 5
+      },
+      {
+        "gloss": "at Baal",
+        "position": 6
+      },
+      {
+        "gloss": "Peor",
+        "position": 7
+      },
+      {
+        "gloss": "for",
+        "position": 8
+      },
+      {
+        "gloss": "all",
+        "position": 9
+      },
+      {
+        "gloss": "the men",
+        "position": 10
+      },
+      {
+        "gloss": "who",
+        "position": 11
+      },
+      {
+        "gloss": "walked",
+        "position": 12
+      },
+      {
+        "gloss": "after",
+        "position": 13
+      },
+      {
+        "gloss": "the Baal of",
+        "position": 14
+      },
+      {
+        "gloss": "Peor",
+        "position": 15
+      },
+      {
+        "gloss": "has destroyed them",
+        "position": 16
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 17
+      },
+      {
+        "gloss": "your God",
+        "position": 18
+      },
+      {
+        "gloss": "from your midst",
+        "position": 19
+      }
+    ],
+    "translation": "[Your eyes|0] [have seen|1] {([object|2])} [what|3] [Yahweh|5] [did|4] [at Baal|6] [Peor|7]; [for|8] [all|9] [the men|10] [who|11] [walked|12] [after|13] [the Baal of|14] [Peor|15], [Yahweh|17] [your God|18] [has destroyed them|16] [from your midst|19]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "own eyes your",
+        "gloss": "Your eyes",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HNcbdc/Sp2mp",
@@ -26,7 +111,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "are the ones which saw",
+        "gloss": "have seen",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HTd/Vqrfpa",
@@ -42,7 +127,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +143,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that which",
+        "gloss": "what",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -74,7 +159,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "he did",
+        "gloss": "did",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp3ms",
@@ -157,7 +242,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "every",
+        "gloss": "all",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -173,7 +258,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "person",
+        "gloss": "the men",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HTd/Ncmsa",
@@ -205,7 +290,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "he walked",
+        "gloss": "walked",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqp3ms",
@@ -239,7 +324,7 @@
           },
           "word": 0
         },
-        "gloss": "Baal",
+        "gloss": "the Baal of",
         "language": "he",
         "lemma": "פְּעוֹר",
         "morph": "HNp",
@@ -275,7 +360,7 @@
           "existing": "xmd",
           "word": 0
         },
-        "gloss": "he destroyed him",
+        "gloss": "has destroyed them",
         "language": "he",
         "lemma": "שָׁמַד",
         "morph": "HVhp3ms/Sp3ms",
@@ -307,7 +392,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -323,7 +408,7 @@
           "existing": "qrb",
           "word": 1
         },
-        "gloss": "from midst your",
+        "gloss": "from your midst",
         "language": "he",
         "lemma": "קֶרֶב",
         "morph": "HR/Ncmsc/Sp2ms",

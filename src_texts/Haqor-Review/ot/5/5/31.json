@@ -1,6 +1,91 @@
 {
   "book": 5,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But you",
+        "position": 0
+      },
+      {
+        "gloss": "here",
+        "position": 1
+      },
+      {
+        "gloss": "stand",
+        "position": 2
+      },
+      {
+        "gloss": "by me",
+        "position": 3
+      },
+      {
+        "gloss": "and I will tell",
+        "position": 4
+      },
+      {
+        "gloss": "you",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "all",
+        "position": 7
+      },
+      {
+        "gloss": "the commandment",
+        "position": 8
+      },
+      {
+        "gloss": "and the statutes",
+        "position": 9
+      },
+      {
+        "gloss": "and the ordinances",
+        "position": 10
+      },
+      {
+        "gloss": "that",
+        "position": 11
+      },
+      {
+        "gloss": "you will teach them",
+        "position": 12
+      },
+      {
+        "gloss": "and they will do",
+        "position": 13
+      },
+      {
+        "gloss": "in the land",
+        "position": 14
+      },
+      {
+        "gloss": "that",
+        "position": 15
+      },
+      {
+        "gloss": "I",
+        "position": 16
+      },
+      {
+        "gloss": "am giving",
+        "position": 17
+      },
+      {
+        "gloss": "to them",
+        "position": 18
+      },
+      {
+        "gloss": "to possess it",
+        "position": 19
+      }
+    ],
+    "translation": "[But you|0], [stand|2] [here|1] [by me|3], [and I will tell|4] [you|5] {([object|6])} [all|7] [the commandment|8] [and the statutes|9] [and the ordinances|10] [that|11] [you will teach them|12], [and they will do|13] [in the land|14] [that|15] [I|16] [am giving|17] [to them|18] [to possess it|19].’"
+  },
   "source": "ot",
   "verse": 31,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "2nt",
           "word": 0
         },
-        "gloss": "and you",
+        "gloss": "But you",
         "language": "he",
         "lemma": "אַתָּה",
         "morph": "HC/Pp2ms",
@@ -58,7 +143,7 @@
           "existing": "3mm",
           "word": 1
         },
-        "gloss": "with me",
+        "gloss": "by me",
         "language": "he",
         "lemma": "עִם",
         "morph": "HR/Sp1cs",
@@ -74,7 +159,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "so let me speak",
+        "gloss": "and I will tell",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HC/Vph1cs",
@@ -90,7 +175,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR/Sp2ms",
@@ -106,7 +191,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -170,7 +255,7 @@
           "existing": "xp6",
           "word": 0
         },
-        "gloss": "and the judgments",
+        "gloss": "and the ordinances",
         "language": "he",
         "lemma": "מִשְׁפָּט",
         "morph": "HC/Td/Ncmpa",
@@ -186,7 +271,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -218,7 +303,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and they will observe them",
+        "gloss": "and they will do",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqq3cp",
@@ -250,7 +335,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -282,7 +367,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "am about to give",
+        "gloss": "am giving",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqrmsa",
@@ -314,7 +399,7 @@
           "existing": "yrx",
           "word": 0
         },
-        "gloss": "to take possession of it",
+        "gloss": "to possess it",
         "language": "he",
         "lemma": "יָרַשׁ",
         "morph": "HR/Vqc/Sp3fs",

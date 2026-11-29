@@ -1,6 +1,91 @@
 {
   "book": 5,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Guard",
+        "position": 0
+      },
+      {
+        "gloss": "yourselves",
+        "position": 1
+      },
+      {
+        "gloss": "lest",
+        "position": 2
+      },
+      {
+        "gloss": "you forget",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "the covenant of",
+        "position": 5
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 6
+      },
+      {
+        "gloss": "your God",
+        "position": 7
+      },
+      {
+        "gloss": "which",
+        "position": 8
+      },
+      {
+        "gloss": "he made",
+        "position": 9
+      },
+      {
+        "gloss": "with you",
+        "position": 10
+      },
+      {
+        "gloss": "and make",
+        "position": 11
+      },
+      {
+        "gloss": "for yourselves",
+        "position": 12
+      },
+      {
+        "gloss": "an idol",
+        "position": 13
+      },
+      {
+        "gloss": "in a form of",
+        "position": 14
+      },
+      {
+        "gloss": "anything",
+        "position": 15
+      },
+      {
+        "gloss": "that",
+        "position": 16
+      },
+      {
+        "gloss": "has forbidden you to make",
+        "position": 17
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 18
+      },
+      {
+        "gloss": "your God",
+        "position": 19
+      }
+    ],
+    "translation": "[Guard|0] [yourselves|1], [lest|2] [you forget|3] {([object|4])} [the covenant of|5] [Yahweh|6] [your God|7], [which|8] [he made|9] [with you|10], [and make|11] [for yourselves|12] [an idol|13] {[in|14]} [a form of|14] [anything|15] [that|16] [Yahweh|18] [your God|19] [has forbidden you to make|17]."
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "take heed",
+        "gloss": "Guard",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HVNv2mp",
@@ -26,7 +111,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to yourselves",
+        "gloss": "yourselves",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2mp",
@@ -58,7 +143,7 @@
           "existing": "xk7",
           "word": 0
         },
-        "gloss": "you should forget",
+        "gloss": "you forget",
         "language": "he",
         "lemma": "שָׁכַח",
         "morph": "HVqi2mp",
@@ -74,7 +159,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +207,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2mp",
@@ -154,7 +239,7 @@
           "existing": "krt",
           "word": 0
         },
-        "gloss": "he has made",
+        "gloss": "he made",
         "language": "he",
         "lemma": "כָּרַת",
         "morph": "HVqp3ms",
@@ -186,7 +271,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and you will make",
+        "gloss": "and make",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqq2mp",
@@ -218,7 +303,7 @@
           "existing": "psl",
           "word": 2
         },
-        "gloss": "an image",
+        "gloss": "an idol",
         "language": "he",
         "lemma": "פֶּסֶל",
         "morph": "HNcmsa",
@@ -234,7 +319,7 @@
           "existing": "myn",
           "word": 1
         },
-        "gloss": "a form of",
+        "gloss": "in a form of",
         "language": "he",
         "lemma": "תְּמוּנָה",
         "morph": "HNcfsc",
@@ -266,7 +351,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -282,7 +367,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "he commanded you",
+        "gloss": "has forbidden you to make",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVpp3ms/Sp2ms",
@@ -314,7 +399,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",

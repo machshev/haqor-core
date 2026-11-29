@@ -1,6 +1,55 @@
 {
   "book": 5,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I spoke",
+        "position": 0
+      },
+      {
+        "gloss": "to you",
+        "position": 1
+      },
+      {
+        "gloss": "but not",
+        "position": 2
+      },
+      {
+        "gloss": "you did listen",
+        "position": 3
+      },
+      {
+        "gloss": "And you rebelled against",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "the command of",
+        "position": 6
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 7
+      },
+      {
+        "gloss": "and you were arrogant",
+        "position": 8
+      },
+      {
+        "gloss": "and went up",
+        "position": 9
+      },
+      {
+        "gloss": "to the hill country",
+        "position": 10
+      }
+    ],
+    "translation": "[And I spoke|0] [to you|1], [but|2] [you did|3] [not|2] [listen|3]. [And you rebelled against|4] {([object|5])} [the command of|6] [Yahweh|7], [and you were arrogant|8] [and went up|9] [to the hill|10] {[country|10]}."
+  },
   "source": "ot",
   "verse": 43,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "and I spoke",
+        "gloss": "And I spoke",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HC/Vpw1cs",
@@ -42,7 +91,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "but not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -58,7 +107,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "you listened",
+        "gloss": "you did listen",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HVqp2mp",
@@ -74,7 +123,7 @@
           "existing": "mrh",
           "word": 0
         },
-        "gloss": "and you rebelled against",
+        "gloss": "And you rebelled against",
         "language": "he",
         "lemma": "מָרָה",
         "morph": "HC/Vhw2mp",
@@ -90,7 +139,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +155,7 @@
           "existing": "ph",
           "word": 0
         },
-        "gloss": "the mouth of",
+        "gloss": "the command of",
         "language": "he",
         "lemma": "פֶּה",
         "morph": "HNcmsc",
@@ -138,7 +187,7 @@
           "existing": "zyd",
           "word": 1
         },
-        "gloss": "and you acted presumptuously",
+        "gloss": "and you were arrogant",
         "language": "he",
         "lemma": "זִיד",
         "morph": "HC/Vhw2mp",
@@ -154,7 +203,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "and you went up",
+        "gloss": "and went up",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HC/Vqw2mp",
@@ -170,7 +219,7 @@
           "existing": "hrr",
           "word": 0
         },
-        "gloss": "the hill country towards",
+        "gloss": "to the hill country",
         "language": "he",
         "lemma": "הַר",
         "morph": "HTd/Ncmsa/Sd",

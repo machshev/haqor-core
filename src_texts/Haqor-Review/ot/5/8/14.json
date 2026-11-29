@@ -1,6 +1,55 @@
 {
   "book": 5,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and is lifted up",
+        "position": 0
+      },
+      {
+        "gloss": "your heart",
+        "position": 1
+      },
+      {
+        "gloss": "and you forget",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 4
+      },
+      {
+        "gloss": "your God",
+        "position": 5
+      },
+      {
+        "gloss": "who brought you out",
+        "position": 6
+      },
+      {
+        "gloss": "from the land of",
+        "position": 7
+      },
+      {
+        "gloss": "Egypt",
+        "position": 8
+      },
+      {
+        "gloss": "from the house of",
+        "position": 9
+      },
+      {
+        "gloss": "slavery",
+        "position": 10
+      }
+    ],
+    "translation": "[and|0] [your heart|1] [is lifted up|0] [and you forget|2] {([object|3])} [Yahweh|4] [your God|5], [who brought you out|6] [from the land of|7] [Egypt|8], [from the house of|9] [slavery|10]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "rwm",
           "word": 0
         },
-        "gloss": "and it will be lifted up",
+        "gloss": "and is lifted up",
         "language": "he",
         "lemma": "רוּם",
         "morph": "HC/Vqq3ms",
@@ -26,7 +75,7 @@
           "existing": "lbb",
           "word": 1
         },
-        "gloss": "heart your",
+        "gloss": "your heart",
         "language": "he",
         "lemma": "לֵבָב",
         "morph": "HNcmsc/Sp2ms",
@@ -42,7 +91,7 @@
           "existing": "xk7",
           "word": 0
         },
-        "gloss": "and you will forget",
+        "gloss": "and you forget",
         "language": "he",
         "lemma": "שָׁכַח",
         "morph": "HC/Vqq2ms",
@@ -58,7 +107,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +139,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -106,7 +155,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "who brought out you",
+        "gloss": "who brought you out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HTd/Vhrmsc/Sp2ms",
@@ -154,7 +203,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "from a house of",
+        "gloss": "from the house of",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HR/Ncmsc",
@@ -170,7 +219,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "slaves",
+        "gloss": "slavery",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmpa",

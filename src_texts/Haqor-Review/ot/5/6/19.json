@@ -1,6 +1,43 @@
 {
   "book": 5,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "to thrust away",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "all",
+        "position": 2
+      },
+      {
+        "gloss": "your enemies",
+        "position": 3
+      },
+      {
+        "gloss": "from before you",
+        "position": 4
+      },
+      {
+        "gloss": "as",
+        "position": 5
+      },
+      {
+        "gloss": "has spoken",
+        "position": 6
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 7
+      }
+    ],
+    "translation": "[to thrust away|0] {([object|1])} [all|2] [your enemies|3] [from before you|4], [as|5] [Yahweh|7] [has spoken|6]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -12,7 +49,7 @@
           },
           "word": 0
         },
-        "gloss": "to drive out",
+        "gloss": "to thrust away",
         "language": "he",
         "lemma": "הָדַף",
         "morph": "HR/Vqc",
@@ -28,7 +65,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -60,7 +97,7 @@
           "existing": "2yb",
           "word": 0
         },
-        "gloss": "enemies your",
+        "gloss": "your enemies",
         "language": "he",
         "lemma": "אָיַב",
         "morph": "HVqrmpc/Sp2ms",
@@ -92,7 +129,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "just as",
+        "gloss": "as",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HR/Tr",
@@ -108,7 +145,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "he has spoken",
+        "gloss": "has spoken",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpp3ms",

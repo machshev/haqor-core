@@ -1,6 +1,83 @@
 {
   "book": 5,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And",
+        "position": 0
+      },
+      {
+        "gloss": "land",
+        "position": 1
+      },
+      {
+        "gloss": "this",
+        "position": 2
+      },
+      {
+        "gloss": "we took possession of",
+        "position": 3
+      },
+      {
+        "gloss": "at time",
+        "position": 4
+      },
+      {
+        "gloss": "that",
+        "position": 5
+      },
+      {
+        "gloss": "From Aroer",
+        "position": 6
+      },
+      {
+        "gloss": "that",
+        "position": 7
+      },
+      {
+        "gloss": "is by",
+        "position": 8
+      },
+      {
+        "gloss": "the wadi of",
+        "position": 9
+      },
+      {
+        "gloss": "Arnon",
+        "position": 10
+      },
+      {
+        "gloss": "and half",
+        "position": 11
+      },
+      {
+        "gloss": "the hill country of",
+        "position": 12
+      },
+      {
+        "gloss": "Gilead",
+        "position": 13
+      },
+      {
+        "gloss": "and its cities",
+        "position": 14
+      },
+      {
+        "gloss": "I gave",
+        "position": 15
+      },
+      {
+        "gloss": "to the Reubenites",
+        "position": 16
+      },
+      {
+        "gloss": "and to the Gadites",
+        "position": 17
+      }
+    ],
+    "translation": "“[And|0] [we took possession of|3] [this|2] [land|1] [at|4] [that|5] [time|4]. [From Aroer|6], [that|7] {[is|8]} [by|8] [the wadi of|9] [Arnon|10], [and half|11] [the hill|12] {[country|12]} [of|12] [Gilead|13], [and its cities|14], [I gave|15] [to the Reubenites|16] [and to the Gadites|17]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "And",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -26,7 +103,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "the land",
+        "gloss": "land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HTd/Ncbsa",
@@ -74,7 +151,7 @@
           "existing": "3nh",
           "word": 1
         },
-        "gloss": "at the time",
+        "gloss": "at time",
         "language": "he",
         "lemma": "עֵת",
         "morph": "HRd/Ncbsa",
@@ -108,7 +185,7 @@
           },
           "word": 0
         },
-        "gloss": "from Aroer",
+        "gloss": "From Aroer",
         "language": "he",
         "lemma": "עֲרֹעֵר",
         "morph": "HR/Np",
@@ -125,7 +202,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -141,7 +218,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "was at",
+        "gloss": "is by",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -192,7 +269,7 @@
           "existing": "79h",
           "word": 0
         },
-        "gloss": "and the half of",
+        "gloss": "and half",
         "language": "he",
         "lemma": "חֲצִי",
         "morph": "HC/Ncmsc",
@@ -240,7 +317,7 @@
           "existing": "3yr",
           "word": 0
         },
-        "gloss": "and cities its",
+        "gloss": "and its cities",
         "language": "he",
         "lemma": "עִיר",
         "morph": "HC/Ncfpc/Sp3ms",
@@ -269,14 +346,12 @@
     {
       "analysis": {
         "entry": {
-          "draft": {
-            "article_id": "r2h"
-          },
-          "word": 10
+          "existing": "re2wwbeen",
+          "word": 0
         },
         "gloss": "to the Reubenites",
         "language": "he",
-        "lemma": "רְאוּבֵנִי",
+        "lemma": "רְאוּבֵן",
         "morph": "HRd/Ngmsa",
         "root": "ראה",
         "segments": "לָ/רֻאוּבֵנִי"
@@ -287,14 +362,12 @@
     {
       "analysis": {
         "entry": {
-          "draft": {
-            "article_id": "gdd"
-          },
-          "word": 7
+          "existing": "ggaad",
+          "word": 0
         },
         "gloss": "and to the Gadites",
         "language": "he",
-        "lemma": "גָּדִי",
+        "lemma": "גָּד",
         "morph": "HC/Rd/Ngmsa",
         "root": "גדד",
         "segments": "וְ/לַ/גָּדִי"

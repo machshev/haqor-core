@@ -1,6 +1,103 @@
 {
   "book": 5,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And we journeyed",
+        "position": 0
+      },
+      {
+        "gloss": "from Horeb",
+        "position": 1
+      },
+      {
+        "gloss": "and went through",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "all",
+        "position": 4
+      },
+      {
+        "gloss": "wilderness",
+        "position": 5
+      },
+      {
+        "gloss": "great",
+        "position": 6
+      },
+      {
+        "gloss": "and terrible",
+        "position": 7
+      },
+      {
+        "gloss": "that",
+        "position": 8
+      },
+      {
+        "gloss": "that",
+        "position": 9
+      },
+      {
+        "gloss": "you saw",
+        "position": 10
+      },
+      {
+        "gloss": "on the way to",
+        "position": 11
+      },
+      {
+        "gloss": "the hill country of",
+        "position": 12
+      },
+      {
+        "gloss": "the Amorites",
+        "position": 13
+      },
+      {
+        "gloss": "as",
+        "position": 14
+      },
+      {
+        "gloss": "had commanded",
+        "position": 15
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 16
+      },
+      {
+        "gloss": "our God",
+        "position": 17
+      },
+      {
+        "gloss": "us",
+        "position": 18
+      },
+      {
+        "gloss": "and we came",
+        "position": 19
+      },
+      {
+        "gloss": "to",
+        "position": 20
+      },
+      {
+        "gloss": "Kadesh",
+        "position": 21
+      },
+      {
+        "gloss": "Barnea",
+        "position": 22
+      }
+    ],
+    "translation": "[And we journeyed|0] [from Horeb|1] [and went through|2] {([object|3])} [all|4] [that|8] [great|6] [and terrible|7] [wilderness|5] [that|9] [you saw|10] [on the way to|11] [the hill|12] {[country|12]} [of|12] [the Amorites|13], [as|14] [Yahweh|16] [our God|17] [had commanded|15] [us|18]; [and we came|19] [to|20] [Kadesh|21] [Barnea|22]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "ns3",
           "word": 0
         },
-        "gloss": "and we set out",
+        "gloss": "And we journeyed",
         "language": "he",
         "lemma": "נָסַע",
         "morph": "HC/Vqw1cp",
@@ -42,7 +139,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "and we walked",
+        "gloss": "and went through",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HC/Vqw1cp",
@@ -58,7 +155,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +187,7 @@
           "existing": "dbr",
           "word": 2
         },
-        "gloss": "the wilderness",
+        "gloss": "wilderness",
         "language": "he",
         "lemma": "מִדְבָּר",
         "morph": "HTd/Ncmsa",
@@ -122,7 +219,7 @@
           "existing": "yr2",
           "word": 0
         },
-        "gloss": "and awesome",
+        "gloss": "and terrible",
         "language": "he",
         "lemma": "יָרֵא",
         "morph": "HC/Td/VNrmsa",
@@ -154,7 +251,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -186,7 +283,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "the way of",
+        "gloss": "on the way to",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HNcbsc",
@@ -235,7 +332,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "just as",
+        "gloss": "as",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HR/Tr",
@@ -251,7 +348,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "he had commanded",
+        "gloss": "had commanded",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVpp3ms",
@@ -283,7 +380,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God our",
+        "gloss": "our God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp1cp",
@@ -299,7 +396,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← us",
+        "gloss": "us",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp1cp",

@@ -1,6 +1,83 @@
 {
   "book": 5,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "a land",
+        "position": 0
+      },
+      {
+        "gloss": "with",
+        "position": 1
+      },
+      {
+        "gloss": "no",
+        "position": 2
+      },
+      {
+        "gloss": "shortage of",
+        "position": 3
+      },
+      {
+        "gloss": "for you to eat",
+        "position": 4
+      },
+      {
+        "gloss": "there",
+        "position": 5
+      },
+      {
+        "gloss": "bread",
+        "position": 6
+      },
+      {
+        "gloss": "not",
+        "position": 7
+      },
+      {
+        "gloss": "you will lack",
+        "position": 8
+      },
+      {
+        "gloss": "anything",
+        "position": 9
+      },
+      {
+        "gloss": "in it",
+        "position": 10
+      },
+      {
+        "gloss": "a land",
+        "position": 11
+      },
+      {
+        "gloss": "whose",
+        "position": 12
+      },
+      {
+        "gloss": "stones",
+        "position": 13
+      },
+      {
+        "gloss": "are iron",
+        "position": 14
+      },
+      {
+        "gloss": "and from the hills",
+        "position": 15
+      },
+      {
+        "gloss": "you may dig",
+        "position": 16
+      },
+      {
+        "gloss": "copper",
+        "position": 17
+      }
+    ],
+    "translation": "[a land|0] [with|1] [no|2] [shortage of|3] [bread|6] [for you to eat|4] [there|5], [you will|8] [not|7] [lack|8] [anything|9] [in it|10]; [a land|11] [whose|12] [stones|13] [are iron|14], [and from the hills|15] [you may dig|16] [copper|17]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -26,7 +103,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "with",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -42,7 +119,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "no",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -58,7 +135,7 @@
           "existing": "mskn",
           "word": 1
         },
-        "gloss": "in scarcity",
+        "gloss": "shortage of",
         "language": "he",
         "lemma": "מִסְכֵּנֻת",
         "morph": "HR/Ncfsa",
@@ -74,7 +151,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "you will eat",
+        "gloss": "for you to eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi2ms",
@@ -90,7 +167,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "in it",
+        "gloss": "there",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3fs",
@@ -106,7 +183,7 @@
           "existing": "l7m",
           "word": 0
         },
-        "gloss": "food",
+        "gloss": "bread",
         "language": "he",
         "lemma": "לֶחֶם",
         "morph": "HNcbsa",
@@ -202,7 +279,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "whose",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -218,7 +295,7 @@
           "existing": "2bn",
           "word": 0
         },
-        "gloss": "stones its",
+        "gloss": "stones",
         "language": "he",
         "lemma": "אֶבֶן",
         "morph": "HNcfpc/Sp3fs",
@@ -250,7 +327,7 @@
           "existing": "hrr",
           "word": 0
         },
-        "gloss": "and from hills its",
+        "gloss": "and from the hills",
         "language": "he",
         "lemma": "הַר",
         "morph": "HC/R/Ncmpc/Sp3fs",
@@ -266,7 +343,7 @@
           "existing": "79b",
           "word": 0
         },
-        "gloss": "you will dig",
+        "gloss": "you may dig",
         "language": "he",
         "lemma": "חָצַב",
         "morph": "HVqi2ms",

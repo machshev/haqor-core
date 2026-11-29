@@ -1,6 +1,95 @@
 {
   "book": 5,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And we captured",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "all",
+        "position": 2
+      },
+      {
+        "gloss": "his cities",
+        "position": 3
+      },
+      {
+        "gloss": "at time",
+        "position": 4
+      },
+      {
+        "gloss": "that",
+        "position": 5
+      },
+      {
+        "gloss": "not",
+        "position": 6
+      },
+      {
+        "gloss": "There was",
+        "position": 7
+      },
+      {
+        "gloss": "a city",
+        "position": 8
+      },
+      {
+        "gloss": "that",
+        "position": 9
+      },
+      {
+        "gloss": "not",
+        "position": 10
+      },
+      {
+        "gloss": "we did take",
+        "position": 11
+      },
+      {
+        "gloss": "from them",
+        "position": 12
+      },
+      {
+        "gloss": "sixty",
+        "position": 13
+      },
+      {
+        "gloss": "cities",
+        "position": 14
+      },
+      {
+        "gloss": "all",
+        "position": 15
+      },
+      {
+        "gloss": "the region of",
+        "position": 16
+      },
+      {
+        "gloss": "Argob",
+        "position": 17
+      },
+      {
+        "gloss": "the kingdom of",
+        "position": 18
+      },
+      {
+        "gloss": "Og",
+        "position": 19
+      },
+      {
+        "gloss": "in Bashan",
+        "position": 20
+      }
+    ],
+    "translation": "[And we captured|0] {([object|1])} [all|2] [his cities|3] [at|4] [that|5] [time|4]. [There was|7] [not|6] [a city|8] [that|9] [we did|11] [not|10] [take|11] [from them|12]: [sixty|13] [cities|14], [all|15] [the region of|16] [Argob|17], [the kingdom of|18] [Og|19] [in Bashan|20]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "lkd",
           "word": 0
         },
-        "gloss": "and we captured",
+        "gloss": "And we captured",
         "language": "he",
         "lemma": "לָכַד",
         "morph": "HC/Vqw1cp",
@@ -26,7 +115,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +147,7 @@
           "existing": "3yr",
           "word": 0
         },
-        "gloss": "cities his",
+        "gloss": "his cities",
         "language": "he",
         "lemma": "עִיר",
         "morph": "HNcfpc/Sp3ms",
@@ -74,7 +163,7 @@
           "existing": "3nh",
           "word": 1
         },
-        "gloss": "at the time",
+        "gloss": "at time",
         "language": "he",
         "lemma": "עֵת",
         "morph": "HRd/Ncbsa",
@@ -122,7 +211,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it was",
+        "gloss": "There was",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3fs",
@@ -138,7 +227,7 @@
           "existing": "qrh",
           "word": 0
         },
-        "gloss": "a town",
+        "gloss": "a city",
         "language": "he",
         "lemma": "קִרְיָה",
         "morph": "HNcfsa",
@@ -154,7 +243,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -186,7 +275,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "we took",
+        "gloss": "we did take",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVqp1cp",
@@ -202,7 +291,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "from with them",
+        "gloss": "from them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR/R/Sp3mp",

@@ -1,6 +1,79 @@
 {
   "book": 5,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In all",
+        "position": 0
+      },
+      {
+        "gloss": "the ways",
+        "position": 1
+      },
+      {
+        "gloss": "that",
+        "position": 2
+      },
+      {
+        "gloss": "has commanded",
+        "position": 3
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 4
+      },
+      {
+        "gloss": "your God",
+        "position": 5
+      },
+      {
+        "gloss": "you",
+        "position": 6
+      },
+      {
+        "gloss": "you shall walk",
+        "position": 7
+      },
+      {
+        "gloss": "so that",
+        "position": 8
+      },
+      {
+        "gloss": "you might live",
+        "position": 9
+      },
+      {
+        "gloss": "and goodness",
+        "position": 10
+      },
+      {
+        "gloss": "might be for you",
+        "position": 11
+      },
+      {
+        "gloss": "and you might prolong",
+        "position": 12
+      },
+      {
+        "gloss": "your days",
+        "position": 13
+      },
+      {
+        "gloss": "in the land",
+        "position": 14
+      },
+      {
+        "gloss": "that",
+        "position": 15
+      },
+      {
+        "gloss": "you will possess",
+        "position": 16
+      }
+    ],
+    "translation": "[In all|0] [the ways|1] [that|2] [Yahweh|4] [your God|5] [has commanded|3] [you|6], [you shall walk|7] [so that|8] [you might live|9], [and goodness|10] {[might be|11]} [for you|11], [and you might prolong|12] {[your|13]} [days|13] [in the land|14] [that|15] [you will possess|16]."
+  },
   "source": "ot",
   "verse": 33,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "in all",
+        "gloss": "In all",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -26,7 +99,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "the way",
+        "gloss": "the ways",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HTd/Ncbsa",
@@ -42,7 +115,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -58,7 +131,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "he has commanded",
+        "gloss": "has commanded",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVpp3ms",
@@ -90,7 +163,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2mp",
@@ -106,7 +179,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2mp",
@@ -122,7 +195,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "you will walk",
+        "gloss": "you shall walk",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqi2mp",
@@ -154,7 +227,7 @@
           "existing": "7yh",
           "word": 1
         },
-        "gloss": "you may live !",
+        "gloss": "you might live",
         "language": "he",
         "lemma": "חָיָה",
         "morph": "HVqi2mp/Sn",
@@ -170,7 +243,7 @@
           "existing": "6wb",
           "word": 3
         },
-        "gloss": "and it will be good",
+        "gloss": "and goodness",
         "language": "he",
         "lemma": "טוֹב",
         "morph": "HC/Vqq3ms",
@@ -186,7 +259,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "for you",
+        "gloss": "might be for you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2mp",
@@ -202,7 +275,7 @@
           "existing": "2rk",
           "word": 1
         },
-        "gloss": "and you will prolong",
+        "gloss": "and you might prolong",
         "language": "he",
         "lemma": "אָרַךְ",
         "morph": "HC/Vhq2mp",
@@ -218,7 +291,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "days",
+        "gloss": "your days",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HNcmpa",
@@ -250,7 +323,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -266,7 +339,7 @@
           "existing": "yrx",
           "word": 0
         },
-        "gloss": "you will take possession of !",
+        "gloss": "you will possess",
         "language": "he",
         "lemma": "יָרַשׁ",
         "morph": "HVqi2mp/Sn",

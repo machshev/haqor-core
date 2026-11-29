@@ -1,6 +1,67 @@
 {
   "book": 5,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "object",
+        "position": 0
+      },
+      {
+        "gloss": "Bezer",
+        "position": 1
+      },
+      {
+        "gloss": "in the wilderness",
+        "position": 2
+      },
+      {
+        "gloss": "in the land of",
+        "position": 3
+      },
+      {
+        "gloss": "the plain",
+        "position": 4
+      },
+      {
+        "gloss": "for the Reubenites",
+        "position": 5
+      },
+      {
+        "gloss": "and",
+        "position": 6
+      },
+      {
+        "gloss": "Ramoth",
+        "position": 7
+      },
+      {
+        "gloss": "in Gilead",
+        "position": 8
+      },
+      {
+        "gloss": "for the Gadites",
+        "position": 9
+      },
+      {
+        "gloss": "and",
+        "position": 10
+      },
+      {
+        "gloss": "Golan",
+        "position": 11
+      },
+      {
+        "gloss": "in Bashan",
+        "position": 12
+      },
+      {
+        "gloss": "for the Manassites",
+        "position": 13
+      }
+    ],
+    "translation": "{([object|0])} [Bezer|1] [in the wilderness|2] [in the land of|3] [the plain|4] [for the Reubenites|5], [and|6] [Ramoth|7] [in Gilead|8] [for the Gadites|9], [and|10] [Golan|11] [in Bashan|12] [for the Manassites|13]."
+  },
   "source": "ot",
   "verse": 43,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -87,14 +148,12 @@
     {
       "analysis": {
         "entry": {
-          "draft": {
-            "article_id": "r2h"
-          },
-          "word": 10
+          "existing": "re2wwbeen",
+          "word": 0
         },
         "gloss": "for the Reubenites",
         "language": "he",
-        "lemma": "רְאוּבֵנִי",
+        "lemma": "רְאוּבֵן",
         "morph": "HRd/Ngmsa",
         "root": "ראה",
         "segments": "לָ/רֻאוּבֵנִי"
@@ -108,7 +167,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -156,14 +215,12 @@
     {
       "analysis": {
         "entry": {
-          "draft": {
-            "article_id": "gdd"
-          },
-          "word": 7
+          "existing": "ggaad",
+          "word": 0
         },
         "gloss": "for the Gadites",
         "language": "he",
-        "lemma": "גָּדִי",
+        "lemma": "גָּד",
         "morph": "HRd/Ngmsa",
         "root": "גדד",
         "segments": "לַ/גָּדִי"
@@ -177,7 +234,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -225,14 +282,12 @@
     {
       "analysis": {
         "entry": {
-          "draft": {
-            "article_id": "nxh"
-          },
-          "word": 6
+          "existing": "menaxxaeh",
+          "word": 0
         },
         "gloss": "for the Manassites",
         "language": "he",
-        "lemma": "מְנַשִּׁי",
+        "lemma": "מְנַשֶּׁה",
         "morph": "HRd/Ngmsa",
         "root": "נשה",
         "segments": "לַ/מְנַשִּׁי"

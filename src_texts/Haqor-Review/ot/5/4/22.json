@@ -1,6 +1,75 @@
 {
   "book": 5,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But",
+        "position": 0
+      },
+      {
+        "gloss": "I",
+        "position": 1
+      },
+      {
+        "gloss": "will die",
+        "position": 2
+      },
+      {
+        "gloss": "in land",
+        "position": 3
+      },
+      {
+        "gloss": "this",
+        "position": 4
+      },
+      {
+        "gloss": "I not",
+        "position": 5
+      },
+      {
+        "gloss": "will cross",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "the Jordan",
+        "position": 8
+      },
+      {
+        "gloss": "but you",
+        "position": 9
+      },
+      {
+        "gloss": "will cross over",
+        "position": 10
+      },
+      {
+        "gloss": "and possess",
+        "position": 11
+      },
+      {
+        "gloss": "object",
+        "position": 12
+      },
+      {
+        "gloss": "land",
+        "position": 13
+      },
+      {
+        "gloss": "good",
+        "position": 14
+      },
+      {
+        "gloss": "that",
+        "position": 15
+      }
+    ],
+    "translation": "[But|0] [I|1] [will die|2] [in|3] [this|4] [land|3]. [I|5] [will|6] [not|5] [cross|6] {([object|7])} [the Jordan|8], [but you|9] [will cross over|10] [and possess|11] [that|15] [good|14] {([object|12])} [land|13]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "But",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -42,7 +111,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "am about to die",
+        "gloss": "will die",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HVqrmsa",
@@ -58,7 +127,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "in the land",
+        "gloss": "in land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HRd/Ncbsa",
@@ -90,7 +159,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "not I",
+        "gloss": "I not",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HTn/Sp1cs",
@@ -106,7 +175,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "am about to pass over",
+        "gloss": "will cross",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVqrmsa",
@@ -122,7 +191,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +223,7 @@
           "existing": "2nt",
           "word": 1
         },
-        "gloss": "and you",
+        "gloss": "but you",
         "language": "he",
         "lemma": "אַתֶּם",
         "morph": "HC/Pp2mp",
@@ -170,7 +239,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "are about to pass over",
+        "gloss": "will cross over",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVqrmpa",
@@ -186,7 +255,7 @@
           "existing": "yrx",
           "word": 0
         },
-        "gloss": "and you will take possession of",
+        "gloss": "and possess",
         "language": "he",
         "lemma": "יָרַשׁ",
         "morph": "HC/Vqq2mp",
@@ -202,7 +271,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -218,7 +287,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "the land",
+        "gloss": "land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HTd/Ncbsa",
@@ -250,7 +319,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "that",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HTd/Pdxfs",

@@ -1,6 +1,75 @@
 {
   "book": 5,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And we captured",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "all",
+        "position": 2
+      },
+      {
+        "gloss": "his cities",
+        "position": 3
+      },
+      {
+        "gloss": "at time",
+        "position": 4
+      },
+      {
+        "gloss": "that",
+        "position": 5
+      },
+      {
+        "gloss": "and devoted to destruction",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "every",
+        "position": 8
+      },
+      {
+        "gloss": "city",
+        "position": 9
+      },
+      {
+        "gloss": "men",
+        "position": 10
+      },
+      {
+        "gloss": "and women",
+        "position": 11
+      },
+      {
+        "gloss": "and children",
+        "position": 12
+      },
+      {
+        "gloss": "no",
+        "position": 13
+      },
+      {
+        "gloss": "we left",
+        "position": 14
+      },
+      {
+        "gloss": "survivor",
+        "position": 15
+      }
+    ],
+    "translation": "[And we captured|0] {([object|1])} [all|2] [his cities|3] [at|4] [that|5] [time|4] [and devoted to destruction|6] {([object|7])} [every|8] [city|9], [men|10] [and women|11] [and children|12]; [we left|14] [no|13] [survivor|15]."
+  },
   "source": "ot",
   "verse": 34,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "lkd",
           "word": 0
         },
-        "gloss": "and we captured",
+        "gloss": "And we captured",
         "language": "he",
         "lemma": "לָכַד",
         "morph": "HC/Vqw1cp",
@@ -26,7 +95,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +127,7 @@
           "existing": "3yr",
           "word": 0
         },
-        "gloss": "cities his",
+        "gloss": "his cities",
         "language": "he",
         "lemma": "עִיר",
         "morph": "HNcfpc/Sp3ms",
@@ -74,7 +143,7 @@
           "existing": "3nh",
           "word": 1
         },
-        "gloss": "at the time",
+        "gloss": "at time",
         "language": "he",
         "lemma": "עֵת",
         "morph": "HRd/Ncbsa",
@@ -106,7 +175,7 @@
           "existing": "7rm",
           "word": 1
         },
-        "gloss": "and we totally destroyed",
+        "gloss": "and devoted to destruction",
         "language": "he",
         "lemma": "חָרַם",
         "morph": "HC/Vhw1cp",
@@ -122,7 +191,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +223,7 @@
           "existing": "3yr",
           "word": 0
         },
-        "gloss": "city of",
+        "gloss": "city",
         "language": "he",
         "lemma": "עִיר",
         "morph": "HNcfsa",
@@ -186,7 +255,7 @@
           "existing": "2nx",
           "word": 1
         },
-        "gloss": "and the women",
+        "gloss": "and women",
         "language": "he",
         "lemma": "נָשִׁים",
         "morph": "HC/Td/Ncfpa",
@@ -202,7 +271,7 @@
           "existing": "6pp",
           "word": 0
         },
-        "gloss": "and the little ones",
+        "gloss": "and children",
         "language": "he",
         "lemma": "טַף",
         "morph": "HC/Td/Ncmsa",
@@ -218,7 +287,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "no",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -234,7 +303,7 @@
           "existing": "x2r",
           "word": 0
         },
-        "gloss": "we spared",
+        "gloss": "we left",
         "language": "he",
         "lemma": "שָׁאַר",
         "morph": "HVhp1cp",
@@ -252,7 +321,7 @@
           },
           "word": 1
         },
-        "gloss": "a survivor",
+        "gloss": "survivor",
         "language": "he",
         "lemma": "שָׂרִיד",
         "morph": "HNcmsa",

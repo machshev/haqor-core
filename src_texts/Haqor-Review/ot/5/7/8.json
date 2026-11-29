@@ -1,6 +1,99 @@
 {
   "book": 5,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "but",
+        "position": 0
+      },
+      {
+        "gloss": "loves",
+        "position": 1
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "you",
+        "position": 3
+      },
+      {
+        "gloss": "and he kept",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "the oath",
+        "position": 6
+      },
+      {
+        "gloss": "that",
+        "position": 7
+      },
+      {
+        "gloss": "he had sworn",
+        "position": 8
+      },
+      {
+        "gloss": "to your fathers",
+        "position": 9
+      },
+      {
+        "gloss": "has brought out",
+        "position": 10
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 11
+      },
+      {
+        "gloss": "you",
+        "position": 12
+      },
+      {
+        "gloss": "with a hand",
+        "position": 13
+      },
+      {
+        "gloss": "mighty",
+        "position": 14
+      },
+      {
+        "gloss": "and redeemed you",
+        "position": 15
+      },
+      {
+        "gloss": "from the house of",
+        "position": 16
+      },
+      {
+        "gloss": "slavery",
+        "position": 17
+      },
+      {
+        "gloss": "from the hand of",
+        "position": 18
+      },
+      {
+        "gloss": "Pharaoh",
+        "position": 19
+      },
+      {
+        "gloss": "king of",
+        "position": 20
+      },
+      {
+        "gloss": "Egypt",
+        "position": 21
+      }
+    ],
+    "translation": "[but|0] [Yahweh|2] [loves|1] [you|3], [and he kept|4] {([object|5])} [the oath|6] [that|7] [he had sworn|8] [to your fathers|9]. [Yahweh|11] [has brought|10] [you|12] [out|10] [with a|13] [mighty|14] [hand|13] [and redeemed you|15] [from the house of|16] [slavery|17], [from the hand of|18] [Pharaoh|19], [king of|20] [Egypt|21]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "but",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +119,7 @@
           "existing": "2hb",
           "word": 1
         },
-        "gloss": "from the love of",
+        "gloss": "loves",
         "language": "he",
         "lemma": "אַהֲבָה",
         "morph": "HR/Ncfsc",
@@ -58,7 +151,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2mp",
@@ -74,7 +167,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "and because kept he",
+        "gloss": "and he kept",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HC/R/Vqc/Sp3ms",
@@ -90,7 +183,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +215,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -138,7 +231,7 @@
           "existing": "xb3",
           "word": 1
         },
-        "gloss": "he swore",
+        "gloss": "he had sworn",
         "language": "he",
         "lemma": "שָׁבַע",
         "morph": "HVNp3ms",
@@ -154,7 +247,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "to ancestors your",
+        "gloss": "to your fathers",
         "language": "he",
         "lemma": "אָב",
         "morph": "HR/Ncmpc/Sp2mp",
@@ -170,7 +263,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "he brought out",
+        "gloss": "has brought out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HVhp3ms",
@@ -202,7 +295,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2mp",
@@ -218,7 +311,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "by a hand",
+        "gloss": "with a hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsa",
@@ -234,7 +327,7 @@
           "existing": "7zq",
           "word": 1
         },
-        "gloss": "strong",
+        "gloss": "mighty",
         "language": "he",
         "lemma": "חָזָק",
         "morph": "HAafsa",
@@ -250,7 +343,7 @@
           "existing": "pdh",
           "word": 0
         },
-        "gloss": "and he redeemed you",
+        "gloss": "and redeemed you",
         "language": "he",
         "lemma": "פָּדָה",
         "morph": "HC/Vqw3ms/Sp2ms",
@@ -266,7 +359,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "from a house of",
+        "gloss": "from the house of",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HR/Ncmsc",
@@ -282,7 +375,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "slaves",
+        "gloss": "slavery",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmpa",
@@ -331,7 +424,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king of",
+        "gloss": "king of",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HNcmsc",

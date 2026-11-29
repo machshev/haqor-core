@@ -1,6 +1,103 @@
 {
   "book": 5,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Jair",
+        "position": 0
+      },
+      {
+        "gloss": "son of",
+        "position": 1
+      },
+      {
+        "gloss": "Manasseh",
+        "position": 2
+      },
+      {
+        "gloss": "took",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "all",
+        "position": 5
+      },
+      {
+        "gloss": "the region of",
+        "position": 6
+      },
+      {
+        "gloss": "Argob",
+        "position": 7
+      },
+      {
+        "gloss": "as far as",
+        "position": 8
+      },
+      {
+        "gloss": "the border of",
+        "position": 9
+      },
+      {
+        "gloss": "the Geshurites",
+        "position": 10
+      },
+      {
+        "gloss": "and the Maacathites",
+        "position": 11
+      },
+      {
+        "gloss": "And he called",
+        "position": 12
+      },
+      {
+        "gloss": "it",
+        "position": 13
+      },
+      {
+        "gloss": "by",
+        "position": 14
+      },
+      {
+        "gloss": "his name",
+        "position": 15
+      },
+      {
+        "gloss": "object",
+        "position": 16
+      },
+      {
+        "gloss": "Bashan",
+        "position": 17
+      },
+      {
+        "gloss": "Havvoth",
+        "position": 18
+      },
+      {
+        "gloss": "Jair",
+        "position": 19
+      },
+      {
+        "gloss": "to",
+        "position": 20
+      },
+      {
+        "gloss": "day",
+        "position": 21
+      },
+      {
+        "gloss": "this",
+        "position": 22
+      }
+    ],
+    "translation": "[Jair|0], [son of|1] [Manasseh|2], [took|3] {([object|4])} [all|5] [the region of|6] [Argob|7] [as far as|8] [the border of|9] [the Geshurites|10] [and the Maacathites|11]. [And he called|12] [it|13], {([object|16])} [Bashan|17], [by|14] [his name|15], [Havvoth|18] [Jair|19], [to|20] [this|22] [day|21].)"
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -29,7 +126,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the son of",
+        "gloss": "son of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -61,7 +158,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "he took",
+        "gloss": "took",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVqp3ms",
@@ -77,7 +174,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -144,7 +241,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "as far as",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -212,7 +309,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "and he called",
+        "gloss": "And he called",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HC/Vqw3ms",
@@ -228,7 +325,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← them",
+        "gloss": "it",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",
@@ -244,7 +341,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "by",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -260,7 +357,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "own name his",
+        "gloss": "his name",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HNcmsc/Sp3ms",
@@ -276,7 +373,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -310,7 +407,7 @@
           },
           "word": 0
         },
-        "gloss": "the villages of",
+        "gloss": "Havvoth",
         "language": "he",
         "lemma": "חַוּוֹת יָעִיר",
         "morph": "HNcfpc",
@@ -346,7 +443,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "until",
+        "gloss": "to",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -362,7 +459,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "the day",
+        "gloss": "day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmsa",

@@ -1,6 +1,111 @@
 {
   "book": 5,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Remember",
+        "position": 0
+      },
+      {
+        "gloss": "not",
+        "position": 1
+      },
+      {
+        "gloss": "you shall forget",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "how",
+        "position": 4
+      },
+      {
+        "gloss": "you provoked to anger",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 7
+      },
+      {
+        "gloss": "your God",
+        "position": 8
+      },
+      {
+        "gloss": "in the wilderness",
+        "position": 9
+      },
+      {
+        "gloss": "from",
+        "position": 10
+      },
+      {
+        "gloss": "the day",
+        "position": 11
+      },
+      {
+        "gloss": "that",
+        "position": 12
+      },
+      {
+        "gloss": "you went out",
+        "position": 13
+      },
+      {
+        "gloss": "from the land of",
+        "position": 14
+      },
+      {
+        "gloss": "Egypt",
+        "position": 15
+      },
+      {
+        "gloss": "until",
+        "position": 16
+      },
+      {
+        "gloss": "you came",
+        "position": 17
+      },
+      {
+        "gloss": "to",
+        "position": 18
+      },
+      {
+        "gloss": "place",
+        "position": 19
+      },
+      {
+        "gloss": "this",
+        "position": 20
+      },
+      {
+        "gloss": "rebellious",
+        "position": 21
+      },
+      {
+        "gloss": "you have been",
+        "position": 22
+      },
+      {
+        "gloss": "against",
+        "position": 23
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 24
+      }
+    ],
+    "translation": "[Remember|0], [you shall|2] [not|1] [forget|2] {([object|3])} [how|4] [you provoked|5] {([object|6])} [Yahweh|7] [your God|8] [to anger|5] [in the wilderness|9]; [from|10] [the day|11] [that|12] [you went out|13] [from the land of|14] [Egypt|15] [until|16] [you came|17] [to|18] [this|20] [place|19], [you have been|22] [rebellious|21] [against|23] [Yahweh|24]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +115,7 @@
           "existing": "zkr",
           "word": 0
         },
-        "gloss": "remember",
+        "gloss": "Remember",
         "language": "he",
         "lemma": "זָכַר",
         "morph": "HVqv2ms",
@@ -26,7 +131,7 @@
           "existing": "2ll",
           "word": 0
         },
-        "gloss": "may not",
+        "gloss": "not",
         "language": "he",
         "lemma": "אַל",
         "morph": "HTn",
@@ -42,7 +147,7 @@
           "existing": "xk7",
           "word": 0
         },
-        "gloss": "you forget",
+        "gloss": "you shall forget",
         "language": "he",
         "lemma": "שָׁכַח",
         "morph": "HVqj2ms",
@@ -58,7 +163,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +179,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "this:",
+        "gloss": "how",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -106,7 +211,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +243,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -202,7 +307,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "when",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -218,7 +323,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "you came out",
+        "gloss": "you went out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HVqp2ms",
@@ -282,7 +387,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "came you",
+        "gloss": "you came",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqc/Sp2mp",
@@ -314,7 +419,7 @@
           "existing": "qwm",
           "word": 1
         },
-        "gloss": "the place",
+        "gloss": "place",
         "language": "he",
         "lemma": "מָקוֹם",
         "morph": "HTd/Ncmsa",
@@ -346,7 +451,7 @@
           "existing": "mrh",
           "word": 0
         },
-        "gloss": "rebelling",
+        "gloss": "rebellious",
         "language": "he",
         "lemma": "מָרָה",
         "morph": "HVhrmpa",
@@ -378,7 +483,7 @@
           "existing": "3mm",
           "word": 1
         },
-        "gloss": "with",
+        "gloss": "against",
         "language": "he",
         "lemma": "עִם",
         "morph": "HR",

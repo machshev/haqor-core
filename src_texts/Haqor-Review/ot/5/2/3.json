@@ -1,6 +1,47 @@
 {
   "book": 5,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "long enough",
+        "position": 0
+      },
+      {
+        "gloss": "You",
+        "position": 1
+      },
+      {
+        "gloss": "have been circling",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "mountain",
+        "position": 4
+      },
+      {
+        "gloss": "this",
+        "position": 5
+      },
+      {
+        "gloss": "Turn",
+        "position": 6
+      },
+      {
+        "gloss": "yourselves",
+        "position": 7
+      },
+      {
+        "gloss": "northward",
+        "position": 8
+      }
+    ],
+    "translation": "‘[You|1] [have been circling|2] [this|5] {([object|3])} [mountain|4] [long enough|0]. [Turn|6] [yourselves|7] [northward|8]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "rbb",
           "word": 0
         },
-        "gloss": "is enough",
+        "gloss": "long enough",
         "language": "he",
         "lemma": "רַב",
         "morph": "HAamsc",
@@ -26,7 +67,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "for you",
+        "gloss": "You",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2mp",
@@ -42,7 +83,7 @@
           "existing": "sbb",
           "word": 1
         },
-        "gloss": "going round",
+        "gloss": "have been circling",
         "language": "he",
         "lemma": "סָבַב",
         "morph": "HVqc",
@@ -58,7 +99,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +115,7 @@
           "existing": "hrr",
           "word": 0
         },
-        "gloss": "the hill country",
+        "gloss": "mountain",
         "language": "he",
         "lemma": "הַר",
         "morph": "HTd/Ncmsa",
@@ -106,7 +147,7 @@
           "existing": "pnh",
           "word": 3
         },
-        "gloss": "turn",
+        "gloss": "Turn",
         "language": "he",
         "lemma": "פָּנָה",
         "morph": "HVqv2mp",
@@ -138,7 +179,7 @@
           "existing": "9pn",
           "word": 0
         },
-        "gloss": "north -ward",
+        "gloss": "northward",
         "language": "he",
         "lemma": "צָפוֹן",
         "morph": "HNcfsa/Sd",

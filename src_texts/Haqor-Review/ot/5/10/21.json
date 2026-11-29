@@ -1,6 +1,71 @@
 {
   "book": 5,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He",
+        "position": 0
+      },
+      {
+        "gloss": "is your praise",
+        "position": 1
+      },
+      {
+        "gloss": "and he",
+        "position": 2
+      },
+      {
+        "gloss": "is your God",
+        "position": 3
+      },
+      {
+        "gloss": "who",
+        "position": 4
+      },
+      {
+        "gloss": "has done",
+        "position": 5
+      },
+      {
+        "gloss": "for you",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "great things",
+        "position": 8
+      },
+      {
+        "gloss": "and",
+        "position": 9
+      },
+      {
+        "gloss": "fearsome",
+        "position": 10
+      },
+      {
+        "gloss": "these",
+        "position": 11
+      },
+      {
+        "gloss": "which",
+        "position": 12
+      },
+      {
+        "gloss": "have seen",
+        "position": 13
+      },
+      {
+        "gloss": "your eyes",
+        "position": 14
+      }
+    ],
+    "translation": "[He|0] {[is|1]} [your praise|1], [and he|2] {[is|3]} [your God|3], [who|4] [has done|5] [for you|6] [these|11] {([object|7])} [great|8] [and|9] [fearsome|10] [things|8], [which|12] [your eyes|14] [have seen|13]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he",
+        "gloss": "He",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -26,7 +91,7 @@
           "existing": "hll",
           "word": 1
         },
-        "gloss": "is praise your",
+        "gloss": "is your praise",
         "language": "he",
         "lemma": "תְּהִלָּה",
         "morph": "HNcfsc/Sp2ms",
@@ -58,7 +123,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "is God your",
+        "gloss": "is your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -90,7 +155,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "he has done",
+        "gloss": "has done",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp3ms",
@@ -106,7 +171,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "with you",
+        "gloss": "for you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR/Sp2ms",
@@ -122,7 +187,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +203,7 @@
           "existing": "gdl",
           "word": 0
         },
-        "gloss": "the great things",
+        "gloss": "great things",
         "language": "he",
         "lemma": "גָּדוֹל",
         "morph": "HTd/Aafpa",
@@ -154,7 +219,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -170,7 +235,7 @@
           "existing": "yr2",
           "word": 0
         },
-        "gloss": "the awesome deeds",
+        "gloss": "fearsome",
         "language": "he",
         "lemma": "יָרֵא",
         "morph": "HTd/VNrfpa",
@@ -218,7 +283,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "they have seen",
+        "gloss": "have seen",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HVqp3cp",
@@ -234,7 +299,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "eyes your",
+        "gloss": "your eyes",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HNcbdc/Sp2ms",

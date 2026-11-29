@@ -1,6 +1,95 @@
 {
   "book": 5,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But not",
+        "position": 0
+      },
+      {
+        "gloss": "was willing",
+        "position": 1
+      },
+      {
+        "gloss": "Sihon",
+        "position": 2
+      },
+      {
+        "gloss": "king of",
+        "position": 3
+      },
+      {
+        "gloss": "Heshbon",
+        "position": 4
+      },
+      {
+        "gloss": "to let us pass by",
+        "position": 5
+      },
+      {
+        "gloss": "him",
+        "position": 6
+      },
+      {
+        "gloss": "for",
+        "position": 7
+      },
+      {
+        "gloss": "had hardened",
+        "position": 8
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 9
+      },
+      {
+        "gloss": "your God",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "his spirit",
+        "position": 12
+      },
+      {
+        "gloss": "and made obstinate",
+        "position": 13
+      },
+      {
+        "gloss": "object",
+        "position": 14
+      },
+      {
+        "gloss": "his heart",
+        "position": 15
+      },
+      {
+        "gloss": "in order to",
+        "position": 16
+      },
+      {
+        "gloss": "give him",
+        "position": 17
+      },
+      {
+        "gloss": "into your hand",
+        "position": 18
+      },
+      {
+        "gloss": "as day",
+        "position": 19
+      },
+      {
+        "gloss": "this",
+        "position": 20
+      }
+    ],
+    "translation": "[But|0] [Sihon|2], [king of|3] [Heshbon|4], [was|1] [not|0] [willing|1] [to let us pass by|5] [him|6], [for|7] [Yahweh|9] [your God|10] [had hardened|8] {([object|11])} [his spirit|12] [and made|13] {([object|14])} [his heart|15] [obstinate|13] [in order to|16] [give him|17] [into your hand|18], [as|19] [this|20] [day|19]."
+  },
   "source": "ot",
   "verse": 30,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "But not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -26,7 +115,7 @@
           "existing": "2bh",
           "word": 2
         },
-        "gloss": "he was willing",
+        "gloss": "was willing",
         "language": "he",
         "lemma": "אָבָה",
         "morph": "HVqp3ms",
@@ -61,7 +150,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king of",
+        "gloss": "king of",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HNcmsc",
@@ -96,7 +185,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "to let pass us",
+        "gloss": "to let us pass by",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVhc/Sp1cp",
@@ -112,7 +201,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "in him",
+        "gloss": "him",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3ms",
@@ -144,7 +233,7 @@
           "existing": "qxh",
           "word": 1
         },
-        "gloss": "he had made stubborn",
+        "gloss": "had hardened",
         "language": "he",
         "lemma": "קָשָׁה",
         "morph": "HVhp3ms",
@@ -176,7 +265,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -192,7 +281,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -208,7 +297,7 @@
           "existing": "rw7",
           "word": 0
         },
-        "gloss": "spirit his",
+        "gloss": "his spirit",
         "language": "he",
         "lemma": "רוּחַ",
         "morph": "HNcbsc/Sp3ms",
@@ -224,7 +313,7 @@
           "existing": "2m9",
           "word": 0
         },
-        "gloss": "and he had made obstinate",
+        "gloss": "and made obstinate",
         "language": "he",
         "lemma": "אָמֵץ",
         "morph": "HC/Vpp3ms",
@@ -240,7 +329,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -256,7 +345,7 @@
           "existing": "lbb",
           "word": 1
         },
-        "gloss": "heart his",
+        "gloss": "his heart",
         "language": "he",
         "lemma": "לֵבָב",
         "morph": "HNcmsc/Sp3ms",
@@ -272,7 +361,7 @@
           "existing": "3nh",
           "word": 2
         },
-        "gloss": "so as",
+        "gloss": "in order to",
         "language": "he",
         "lemma": "מַעַן",
         "morph": "HR",
@@ -288,7 +377,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "to give him",
+        "gloss": "give him",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqc/Sp3ms",
@@ -304,7 +393,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "in hand your",
+        "gloss": "into your hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc/Sp2ms",
@@ -320,7 +409,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "as the day",
+        "gloss": "as day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HRd/Ncmsa",

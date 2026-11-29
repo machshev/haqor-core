@@ -1,6 +1,51 @@
 {
   "book": 5,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I spoke",
+        "position": 0
+      },
+      {
+        "gloss": "to you",
+        "position": 1
+      },
+      {
+        "gloss": "at time",
+        "position": 2
+      },
+      {
+        "gloss": "that",
+        "position": 3
+      },
+      {
+        "gloss": "and said",
+        "position": 4
+      },
+      {
+        "gloss": "not",
+        "position": 5
+      },
+      {
+        "gloss": "I am able",
+        "position": 6
+      },
+      {
+        "gloss": "by myself",
+        "position": 7
+      },
+      {
+        "gloss": "to carry",
+        "position": 8
+      },
+      {
+        "gloss": "you",
+        "position": 9
+      }
+    ],
+    "translation": "[And I spoke|0] [to you|1] [at|2] [that|3] [time|2] [and said|4], ‘[I am|6] [not|5] [able|6] [to carry|8] [you|9] [by myself|7]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and I said",
+        "gloss": "And I spoke",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw1cs",
@@ -42,7 +87,7 @@
           "existing": "3nh",
           "word": 1
         },
-        "gloss": "at the time",
+        "gloss": "at time",
         "language": "he",
         "lemma": "עֵת",
         "morph": "HRd/Ncbsa",
@@ -74,7 +119,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "saying",
+        "gloss": "and said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HR/Vqc",
@@ -122,7 +167,7 @@
           "existing": "bdd",
           "word": 0
         },
-        "gloss": "to alone me",
+        "gloss": "by myself",
         "language": "he",
         "lemma": "בַּד",
         "morph": "HR/Ncmsc/Sp1cs",
@@ -138,7 +183,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "to bear",
+        "gloss": "to carry",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqc",
@@ -154,7 +199,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2mp",

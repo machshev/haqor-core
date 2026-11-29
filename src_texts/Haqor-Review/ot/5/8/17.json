@@ -1,6 +1,51 @@
 {
   "book": 5,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you will say",
+        "position": 0
+      },
+      {
+        "gloss": "in your heart",
+        "position": 1
+      },
+      {
+        "gloss": "My power",
+        "position": 2
+      },
+      {
+        "gloss": "and the might of",
+        "position": 3
+      },
+      {
+        "gloss": "my hand",
+        "position": 4
+      },
+      {
+        "gloss": "made",
+        "position": 5
+      },
+      {
+        "gloss": "for me",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "wealth",
+        "position": 8
+      },
+      {
+        "gloss": "this",
+        "position": 9
+      }
+    ],
+    "translation": "[And you will say|0] [in your heart|1], ‘[My power|2] [and the might of|3] [my hand|4] [made|5] [for me|6] [this|9] {([object|7])} [wealth|8].’"
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and you will say",
+        "gloss": "And you will say",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqq2ms",
@@ -26,7 +71,7 @@
           "existing": "lbb",
           "word": 1
         },
-        "gloss": "in heart your",
+        "gloss": "in your heart",
         "language": "he",
         "lemma": "לֵבָב",
         "morph": "HR/Ncmsc/Sp2ms",
@@ -42,7 +87,7 @@
           "existing": "kw7",
           "word": 0
         },
-        "gloss": "strength my",
+        "gloss": "My power",
         "language": "he",
         "lemma": "כֹּחַ",
         "morph": "HNcmsc/Sp1cs",
@@ -74,7 +119,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand my",
+        "gloss": "my hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp1cs",
@@ -90,7 +135,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "it has acquired",
+        "gloss": "made",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp3ms",
@@ -122,7 +167,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +183,7 @@
           "existing": "7wl",
           "word": 0
         },
-        "gloss": "the wealth",
+        "gloss": "wealth",
         "language": "he",
         "lemma": "חַיִל",
         "morph": "HTd/Ncmsa",

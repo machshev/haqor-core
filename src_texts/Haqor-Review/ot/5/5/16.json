@@ -1,6 +1,99 @@
 {
   "book": 5,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Honor",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "your father",
+        "position": 2
+      },
+      {
+        "gloss": "and",
+        "position": 3
+      },
+      {
+        "gloss": "your mother",
+        "position": 4
+      },
+      {
+        "gloss": "as",
+        "position": 5
+      },
+      {
+        "gloss": "has commanded you",
+        "position": 6
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 7
+      },
+      {
+        "gloss": "your God",
+        "position": 8
+      },
+      {
+        "gloss": "so that",
+        "position": 9
+      },
+      {
+        "gloss": "may lengthen",
+        "position": 10
+      },
+      {
+        "gloss": "your days",
+        "position": 11
+      },
+      {
+        "gloss": "and so that",
+        "position": 12
+      },
+      {
+        "gloss": "it may go well",
+        "position": 13
+      },
+      {
+        "gloss": "with you",
+        "position": 14
+      },
+      {
+        "gloss": "on",
+        "position": 15
+      },
+      {
+        "gloss": "the land",
+        "position": 16
+      },
+      {
+        "gloss": "that",
+        "position": 17
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 18
+      },
+      {
+        "gloss": "your God",
+        "position": 19
+      },
+      {
+        "gloss": "is giving",
+        "position": 20
+      },
+      {
+        "gloss": "to you",
+        "position": 21
+      }
+    ],
+    "translation": "[Honor|0] {([object|1])} [your father|2] [and|3] [your mother|4], [as|5] [Yahweh|7] [your God|8] [has commanded you|6], [so that|9] [your days|11] [may lengthen|10] [and so that|12] [it may go well|13] [with you|14] [on|15] [the land|16] [that|17] [Yahweh|18] [your God|19] [is giving|20] [to you|21]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "kbd",
           "word": 1
         },
-        "gloss": "honor",
+        "gloss": "Honor",
         "language": "he",
         "lemma": "כָּבֵד",
         "morph": "HVpa",
@@ -26,7 +119,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +135,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father your",
+        "gloss": "your father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp2ms",
@@ -58,7 +151,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -74,7 +167,7 @@
           "existing": "2mm",
           "word": 1
         },
-        "gloss": "mother your",
+        "gloss": "your mother",
         "language": "he",
         "lemma": "אֵם",
         "morph": "HNcfsc/Sp2ms",
@@ -90,7 +183,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "just as",
+        "gloss": "as",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HR/Tr",
@@ -106,7 +199,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "he has commanded you",
+        "gloss": "has commanded you",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVpp3ms/Sp2ms",
@@ -138,7 +231,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -170,7 +263,7 @@
           "existing": "2rk",
           "word": 1
         },
-        "gloss": "they may be long !",
+        "gloss": "may lengthen",
         "language": "he",
         "lemma": "אָרַךְ",
         "morph": "HVhi3mp/Sn",
@@ -186,7 +279,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "days your",
+        "gloss": "your days",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HNcmpc/Sp2ms",
@@ -234,7 +327,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "for you",
+        "gloss": "with you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2fs",
@@ -282,7 +375,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -314,7 +407,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -330,7 +423,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "is about to give",
+        "gloss": "is giving",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqrmsa",

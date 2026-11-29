@@ -1,6 +1,115 @@
 {
   "book": 5,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And",
+        "position": 0
+      },
+      {
+        "gloss": "Joshua",
+        "position": 1
+      },
+      {
+        "gloss": "I commanded",
+        "position": 2
+      },
+      {
+        "gloss": "at time",
+        "position": 3
+      },
+      {
+        "gloss": "that",
+        "position": 4
+      },
+      {
+        "gloss": "saying",
+        "position": 5
+      },
+      {
+        "gloss": "Your eyes",
+        "position": 6
+      },
+      {
+        "gloss": "have seen",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "all",
+        "position": 9
+      },
+      {
+        "gloss": "that",
+        "position": 10
+      },
+      {
+        "gloss": "has done",
+        "position": 11
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 12
+      },
+      {
+        "gloss": "your God",
+        "position": 13
+      },
+      {
+        "gloss": "to two",
+        "position": 14
+      },
+      {
+        "gloss": "kings",
+        "position": 15
+      },
+      {
+        "gloss": "these",
+        "position": 16
+      },
+      {
+        "gloss": "Thus",
+        "position": 17
+      },
+      {
+        "gloss": "will do",
+        "position": 18
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 19
+      },
+      {
+        "gloss": "to all",
+        "position": 20
+      },
+      {
+        "gloss": "the kingdoms",
+        "position": 21
+      },
+      {
+        "gloss": "that",
+        "position": 22
+      },
+      {
+        "gloss": "you",
+        "position": 23
+      },
+      {
+        "gloss": "will be passing through",
+        "position": 24
+      },
+      {
+        "gloss": "there",
+        "position": 25
+      }
+    ],
+    "translation": "[And|0] [I commanded|2] [Joshua|1] [at|3] [that|4] [time|3], [saying|5], ‘[Your eyes|6] [have seen|7] {([object|8])} [all|9] [that|10] [Yahweh|12] [your God|13] [has done|11] [to|14] [these|16] [two|14] [kings|15]. [Thus|17] [Yahweh|19] [will do|18] [to all|20] [the kingdoms|21] [that|22] [you|23] [will be passing through|24] [there|25]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +119,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "And",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -59,7 +168,7 @@
           "existing": "3nh",
           "word": 1
         },
-        "gloss": "at the time",
+        "gloss": "at time",
         "language": "he",
         "lemma": "עֵת",
         "morph": "HRd/Ncbsa",
@@ -107,7 +216,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "eyes your",
+        "gloss": "Your eyes",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HNcbdc/Sp2ms",
@@ -123,7 +232,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "are the ones which have seen",
+        "gloss": "have seen",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HTd/Vqrfpa",
@@ -139,7 +248,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -187,7 +296,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "he did",
+        "gloss": "has done",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp3ms",
@@ -219,7 +328,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2mp",
@@ -235,7 +344,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "to the two",
+        "gloss": "to two",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HR/Acmdc",
@@ -251,7 +360,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the kings",
+        "gloss": "kings",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmpa",
@@ -283,7 +392,7 @@
           "existing": "kwn",
           "word": 0
         },
-        "gloss": "thus",
+        "gloss": "Thus",
         "language": "he",
         "lemma": "כֵּן",
         "morph": "HTm",
@@ -299,7 +408,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "he will do",
+        "gloss": "will do",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqi3ms",
@@ -363,7 +472,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "where",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -395,7 +504,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "are about to pass over",
+        "gloss": "will be passing through",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVqrmsa",

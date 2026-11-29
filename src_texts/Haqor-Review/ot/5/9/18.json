@@ -1,6 +1,107 @@
 {
   "book": 5,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I prostrated myself",
+        "position": 0
+      },
+      {
+        "gloss": "before",
+        "position": 1
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "as before",
+        "position": 3
+      },
+      {
+        "gloss": "forty",
+        "position": 4
+      },
+      {
+        "gloss": "days",
+        "position": 5
+      },
+      {
+        "gloss": "and forty",
+        "position": 6
+      },
+      {
+        "gloss": "nights",
+        "position": 7
+      },
+      {
+        "gloss": "Bread",
+        "position": 8
+      },
+      {
+        "gloss": "not",
+        "position": 9
+      },
+      {
+        "gloss": "I did eat",
+        "position": 10
+      },
+      {
+        "gloss": "and water",
+        "position": 11
+      },
+      {
+        "gloss": "not",
+        "position": 12
+      },
+      {
+        "gloss": "I did drink",
+        "position": 13
+      },
+      {
+        "gloss": "because of",
+        "position": 14
+      },
+      {
+        "gloss": "all",
+        "position": 15
+      },
+      {
+        "gloss": "your sin",
+        "position": 16
+      },
+      {
+        "gloss": "that",
+        "position": 17
+      },
+      {
+        "gloss": "you had committed",
+        "position": 18
+      },
+      {
+        "gloss": "in doing",
+        "position": 19
+      },
+      {
+        "gloss": "evil",
+        "position": 20
+      },
+      {
+        "gloss": "in the eyes of",
+        "position": 21
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 22
+      },
+      {
+        "gloss": "to provoke him to anger",
+        "position": 23
+      }
+    ],
+    "translation": "[And I prostrated myself|0] [before|1] [Yahweh|2] [as before|3], [forty|4] [days|5] [and forty|6] [nights|7]. [Bread|8] [I did|10] [not|9] [eat|10] [and water|11] [I did|13] [not|12] [drink|13], [because of|14] [all|15] [your sin|16] [that|17] [you had committed|18], [in doing|19] [evil|20] [in the eyes of|21] [Yahweh|22], [to provoke him to anger|23]."
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,7 +111,7 @@
           "existing": "npl",
           "word": 0
         },
-        "gloss": "and I prostrated myself",
+        "gloss": "And I prostrated myself",
         "language": "he",
         "lemma": "נָפַל",
         "morph": "HC/Vtw1cs",
@@ -58,7 +159,7 @@
           "existing": "r2x",
           "word": 1
         },
-        "gloss": "like the former time",
+        "gloss": "as before",
         "language": "he",
         "lemma": "רִאשׁוֹן",
         "morph": "HRd/Aafsa",
@@ -138,7 +239,7 @@
           "existing": "l7m",
           "word": 0
         },
-        "gloss": "food",
+        "gloss": "Bread",
         "language": "he",
         "lemma": "לֶחֶם",
         "morph": "HNcbsa",
@@ -170,7 +271,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "I ate",
+        "gloss": "I did eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqp1cs",
@@ -218,7 +319,7 @@
           "existing": "xth",
           "word": 0
         },
-        "gloss": "I drank",
+        "gloss": "I did drink",
         "language": "he",
         "lemma": "שָׁתָה",
         "morph": "HVqp1cs",
@@ -234,7 +335,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "because of",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -266,7 +367,7 @@
           "existing": "762",
           "word": 0
         },
-        "gloss": "sin your",
+        "gloss": "your sin",
         "language": "he",
         "lemma": "חַטָּאת",
         "morph": "HNcfsc/Sp2mp",
@@ -282,7 +383,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -298,7 +399,7 @@
           "existing": "762",
           "word": 1
         },
-        "gloss": "you had sinned",
+        "gloss": "you had committed",
         "language": "he",
         "lemma": "חָטָא",
         "morph": "HVqp2mp",
@@ -314,7 +415,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "by doing",
+        "gloss": "in doing",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HR/Vqc",
@@ -330,7 +431,7 @@
           "existing": "r33",
           "word": 0
         },
-        "gloss": "the evil",
+        "gloss": "evil",
         "language": "he",
         "lemma": "רַע",
         "morph": "HTd/Aamsa",
@@ -378,7 +479,7 @@
           "existing": "k3s",
           "word": 0
         },
-        "gloss": "to provoke to anger him",
+        "gloss": "to provoke him to anger",
         "language": "he",
         "lemma": "כָּעַס",
         "morph": "HR/Vhc/Sp3ms",

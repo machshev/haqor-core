@@ -1,6 +1,35 @@
 {
   "book": 5,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I will give",
+        "position": 0
+      },
+      {
+        "gloss": "grass",
+        "position": 1
+      },
+      {
+        "gloss": "in your fields",
+        "position": 2
+      },
+      {
+        "gloss": "for your cattle",
+        "position": 3
+      },
+      {
+        "gloss": "and you will eat",
+        "position": 4
+      },
+      {
+        "gloss": "and be satisfied",
+        "position": 5
+      }
+    ],
+    "translation": "[And I will give|0] [grass|1] [in your fields|2] [for your cattle|3], [and you will eat|4] [and be satisfied|5].’"
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and I will give",
+        "gloss": "And I will give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqq1cs",
@@ -42,7 +71,7 @@
           "existing": "cdh",
           "word": 0
         },
-        "gloss": "in fields your",
+        "gloss": "in your fields",
         "language": "he",
         "lemma": "שָׂדֶה",
         "morph": "HR/Ncmsc/Sp2ms",
@@ -58,7 +87,7 @@
           "existing": "bhm",
           "word": 0
         },
-        "gloss": "for cattle your",
+        "gloss": "for your cattle",
         "language": "he",
         "lemma": "בְּהֵמָה",
         "morph": "HR/Ncfsc/Sp2ms",
@@ -90,7 +119,7 @@
           "existing": "cb3",
           "word": 0
         },
-        "gloss": "and you will be satisfied",
+        "gloss": "and be satisfied",
         "language": "he",
         "lemma": "שָׂבַע",
         "morph": "HC/Vqq2ms",

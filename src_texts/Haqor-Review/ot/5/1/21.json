@@ -1,6 +1,87 @@
 {
   "book": 5,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Look",
+        "position": 0
+      },
+      {
+        "gloss": "has set",
+        "position": 1
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "your God",
+        "position": 3
+      },
+      {
+        "gloss": "before you",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "the land",
+        "position": 6
+      },
+      {
+        "gloss": "go up",
+        "position": 7
+      },
+      {
+        "gloss": "take possession",
+        "position": 8
+      },
+      {
+        "gloss": "as",
+        "position": 9
+      },
+      {
+        "gloss": "has spoken",
+        "position": 10
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 11
+      },
+      {
+        "gloss": "the God of",
+        "position": 12
+      },
+      {
+        "gloss": "your fathers",
+        "position": 13
+      },
+      {
+        "gloss": "to you",
+        "position": 14
+      },
+      {
+        "gloss": "not",
+        "position": 15
+      },
+      {
+        "gloss": "You shall be afraid",
+        "position": 16
+      },
+      {
+        "gloss": "and not",
+        "position": 17
+      },
+      {
+        "gloss": "you shall be discouraged",
+        "position": 18
+      }
+    ],
+    "translation": "[Look|0], [Yahweh|2] [your God|3] [has set|1] {([object|5])} [the land|6] [before you|4]; [go up|7], [take possession|8], [as|9] [Yahweh|11], [the God of|12] [your fathers|13], [has spoken|10] [to you|14]. [You shall|16] [not|15] [be afraid|16], [and|17] [you shall|18] [not|17] [be discouraged|18].’"
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "see",
+        "gloss": "Look",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HVqv2ms",
@@ -26,7 +107,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "he sets",
+        "gloss": "has set",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqp3ms",
@@ -58,7 +139,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -90,7 +171,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +219,7 @@
           "existing": "yrx",
           "word": 0
         },
-        "gloss": "take possession of it",
+        "gloss": "take possession",
         "language": "he",
         "lemma": "יָרַשׁ",
         "morph": "HVqv2ms",
@@ -154,7 +235,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "just as",
+        "gloss": "as",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HR/Tr",
@@ -170,7 +251,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "he spoke",
+        "gloss": "has spoken",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpp3ms",
@@ -218,7 +299,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "ancestors your",
+        "gloss": "your fathers",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmpc/Sp2ms",
@@ -250,7 +331,7 @@
           "existing": "2ll",
           "word": 0
         },
-        "gloss": "may not",
+        "gloss": "not",
         "language": "he",
         "lemma": "אַל",
         "morph": "HTn",
@@ -266,7 +347,7 @@
           "existing": "yr2",
           "word": 0
         },
-        "gloss": "you be afraid",
+        "gloss": "You shall be afraid",
         "language": "he",
         "lemma": "יָרֵא",
         "morph": "HVqj2ms",
@@ -282,7 +363,7 @@
           "existing": "2ll",
           "word": 0
         },
-        "gloss": "and may not",
+        "gloss": "and not",
         "language": "he",
         "lemma": "אַל",
         "morph": "HC/Tn",
@@ -300,7 +381,7 @@
           },
           "word": 2
         },
-        "gloss": "you be dismayed",
+        "gloss": "you shall be discouraged",
         "language": "he",
         "lemma": "חָתַת",
         "morph": "HVNj2ms",

@@ -1,6 +1,79 @@
 {
   "book": 5,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Climb to",
+        "position": 0
+      },
+      {
+        "gloss": "the summit of",
+        "position": 1
+      },
+      {
+        "gloss": "Pisgah",
+        "position": 2
+      },
+      {
+        "gloss": "and lift up",
+        "position": 3
+      },
+      {
+        "gloss": "your eyes",
+        "position": 4
+      },
+      {
+        "gloss": "westward",
+        "position": 5
+      },
+      {
+        "gloss": "and northward",
+        "position": 6
+      },
+      {
+        "gloss": "and southward",
+        "position": 7
+      },
+      {
+        "gloss": "and eastward",
+        "position": 8
+      },
+      {
+        "gloss": "And look",
+        "position": 9
+      },
+      {
+        "gloss": "with your eyes",
+        "position": 10
+      },
+      {
+        "gloss": "for",
+        "position": 11
+      },
+      {
+        "gloss": "not",
+        "position": 12
+      },
+      {
+        "gloss": "you will cross",
+        "position": 13
+      },
+      {
+        "gloss": "object",
+        "position": 14
+      },
+      {
+        "gloss": "Jordan",
+        "position": 15
+      },
+      {
+        "gloss": "this",
+        "position": 16
+      }
+    ],
+    "translation": "[Climb to|0] [the summit of|1] [Pisgah|2] [and lift up|3] [your eyes|4] [westward|5] [and northward|6] [and southward|7] [and eastward|8]. [And look|9] [with your eyes|10], [for|11] [you will|13] [not|12] [cross|13] [this|16] {([object|14])} [Jordan|15]."
+  },
   "source": "ot",
   "verse": 27,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "go up",
+        "gloss": "Climb to",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HVqv2ms",
@@ -26,7 +99,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "the top of",
+        "gloss": "the summit of",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HNcmsc",
@@ -74,7 +147,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "eyes your",
+        "gloss": "your eyes",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HNcbdc/Sp2ms",
@@ -90,7 +163,7 @@
           "existing": "ymm",
           "word": 0
         },
-        "gloss": "west -ward",
+        "gloss": "westward",
         "language": "he",
         "lemma": "יָם",
         "morph": "HNcmsa/Sd",
@@ -106,7 +179,7 @@
           "existing": "9pn",
           "word": 0
         },
-        "gloss": "and north -ward",
+        "gloss": "and northward",
         "language": "he",
         "lemma": "צָפוֹן",
         "morph": "HC/Ncfsa/Sd",
@@ -122,7 +195,7 @@
           "existing": "ymn",
           "word": 2
         },
-        "gloss": "and south -ward",
+        "gloss": "and southward",
         "language": "he",
         "lemma": "תֵּימָן",
         "morph": "HC/Ncfsa/Sd",
@@ -138,7 +211,7 @@
           "existing": "zr7",
           "word": 0
         },
-        "gloss": "and east -ward",
+        "gloss": "and eastward",
         "language": "he",
         "lemma": "מִזְרָח",
         "morph": "HC/Ncmsa/Sd",
@@ -154,7 +227,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "and see",
+        "gloss": "And look",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/Vqv2ms",
@@ -170,7 +243,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "with own eyes your",
+        "gloss": "with your eyes",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HR/Ncbdc/Sp2ms",
@@ -186,7 +259,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "for",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -218,7 +291,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "you will pass over",
+        "gloss": "you will cross",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVqi2ms",
@@ -234,7 +307,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -250,7 +323,7 @@
           "existing": "yrd",
           "word": 2
         },
-        "gloss": "the Jordan",
+        "gloss": "Jordan",
         "language": "he",
         "lemma": "יַרְדֵּן",
         "morph": "HTd/Np",

@@ -1,6 +1,43 @@
 {
   "book": 5,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you shall love",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the foreigner",
+        "position": 2
+      },
+      {
+        "gloss": "for",
+        "position": 3
+      },
+      {
+        "gloss": "foreigners",
+        "position": 4
+      },
+      {
+        "gloss": "you were",
+        "position": 5
+      },
+      {
+        "gloss": "in the land of",
+        "position": 6
+      },
+      {
+        "gloss": "Egypt",
+        "position": 7
+      }
+    ],
+    "translation": "[And you shall love|0] {([object|1])} [the foreigner|2], [for|3] [you were|5] [foreigners|4] [in the land of|6] [Egypt|7]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "2hb",
           "word": 0
         },
-        "gloss": "and you will love",
+        "gloss": "And you shall love",
         "language": "he",
         "lemma": "אָהֵב",
         "morph": "HC/Vqq2mp",
@@ -26,7 +63,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +79,7 @@
           "existing": "gwr",
           "word": 1
         },
-        "gloss": "the sojourner",
+        "gloss": "the foreigner",
         "language": "he",
         "lemma": "גֵּר",
         "morph": "HTd/Ncmsa",
@@ -74,7 +111,7 @@
           "existing": "gwr",
           "word": 1
         },
-        "gloss": "sojourners",
+        "gloss": "foreigners",
         "language": "he",
         "lemma": "גֵּר",
         "morph": "HNcmpa",

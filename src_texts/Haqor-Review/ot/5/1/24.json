@@ -1,6 +1,47 @@
 {
   "book": 5,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And they turned",
+        "position": 0
+      },
+      {
+        "gloss": "and went up",
+        "position": 1
+      },
+      {
+        "gloss": "into the hill country",
+        "position": 2
+      },
+      {
+        "gloss": "and they came",
+        "position": 3
+      },
+      {
+        "gloss": "to",
+        "position": 4
+      },
+      {
+        "gloss": "the Valley of",
+        "position": 5
+      },
+      {
+        "gloss": "Eshkol",
+        "position": 6
+      },
+      {
+        "gloss": "and scouted",
+        "position": 7
+      },
+      {
+        "gloss": "it",
+        "position": 8
+      }
+    ],
+    "translation": "[And they turned|0] [and went up|1] [into the hill|2] {[country|2]}, [and they came|3] [to|4] [the Valley of|5] [Eshkol|6], [and scouted|7] [it|8]."
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "pnh",
           "word": 3
         },
-        "gloss": "and they turned",
+        "gloss": "And they turned",
         "language": "he",
         "lemma": "פָּנָה",
         "morph": "HC/Vqw3mp",
@@ -26,7 +67,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "and they went up",
+        "gloss": "and went up",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HC/Vqw3mp",
@@ -42,7 +83,7 @@
           "existing": "hrr",
           "word": 0
         },
-        "gloss": "the hill country towards",
+        "gloss": "into the hill country",
         "language": "he",
         "lemma": "הַר",
         "morph": "HTd/Ncmsa/Sd",
@@ -90,7 +131,7 @@
           "existing": "n7l",
           "word": 1
         },
-        "gloss": "the wadi of",
+        "gloss": "the Valley of",
         "language": "he",
         "lemma": "נַחַל",
         "morph": "HNcmsc",
@@ -106,7 +147,7 @@
           "existing": "2aexekkol",
           "word": 0
         },
-        "gloss": "Eshcol",
+        "gloss": "Eshkol",
         "language": "he",
         "lemma": "אֶשְׁכֹּל",
         "morph": "HNp",
@@ -123,7 +164,7 @@
           "existing": "rgl",
           "word": 1
         },
-        "gloss": "and they spied out",
+        "gloss": "and scouted",
         "language": "he",
         "lemma": "רָגַל",
         "morph": "HC/Vpw3mp",
@@ -139,7 +180,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← it",
+        "gloss": "it",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3fs",

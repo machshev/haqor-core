@@ -1,6 +1,59 @@
 {
   "book": 5,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "food",
+        "position": 0
+      },
+      {
+        "gloss": "for silver",
+        "position": 1
+      },
+      {
+        "gloss": "You will sell me",
+        "position": 2
+      },
+      {
+        "gloss": "and I will eat",
+        "position": 3
+      },
+      {
+        "gloss": "And water",
+        "position": 4
+      },
+      {
+        "gloss": "for silver",
+        "position": 5
+      },
+      {
+        "gloss": "give",
+        "position": 6
+      },
+      {
+        "gloss": "to me",
+        "position": 7
+      },
+      {
+        "gloss": "and I will drink",
+        "position": 8
+      },
+      {
+        "gloss": "Only",
+        "position": 9
+      },
+      {
+        "gloss": "let me pass through",
+        "position": 10
+      },
+      {
+        "gloss": "on my feet",
+        "position": 11
+      }
+    ],
+    "translation": "[You will sell me|2] [food|0] [for silver|1], [and I will eat|3]. [And|4] [give|6] [to me|7] [water|4] [for silver|5], [and I will drink|8]. [Only|9] [let me pass through|10] [on my feet|11]"
+  },
   "source": "ot",
   "verse": 28,
   "words": [
@@ -42,7 +95,7 @@
           "existing": "xbr",
           "word": 3
         },
-        "gloss": "you will sell me",
+        "gloss": "You will sell me",
         "language": "he",
         "lemma": "שָׁבַר",
         "morph": "HVhi2ms/Sp1cs",
@@ -74,7 +127,7 @@
           "existing": "mym",
           "word": 0
         },
-        "gloss": "and water",
+        "gloss": "And water",
         "language": "he",
         "lemma": "מַיִם",
         "morph": "HC/Ncmpa",
@@ -106,7 +159,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "you will give",
+        "gloss": "give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqi2ms",
@@ -154,7 +207,7 @@
           "existing": "rqq",
           "word": 0
         },
-        "gloss": "only",
+        "gloss": "Only",
         "language": "he",
         "lemma": "רַק",
         "morph": "HTa",
@@ -186,7 +239,7 @@
           "existing": "rgl",
           "word": 0
         },
-        "gloss": "on feet my",
+        "gloss": "on my feet",
         "language": "he",
         "lemma": "רֶגֶל",
         "morph": "HR/Ncfdc/Sp1cs",

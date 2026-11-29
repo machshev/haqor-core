@@ -1,6 +1,63 @@
 {
   "book": 5,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "object",
+        "position": 0
+      },
+      {
+        "gloss": "the blessing",
+        "position": 1
+      },
+      {
+        "gloss": "if",
+        "position": 2
+      },
+      {
+        "gloss": "you listen",
+        "position": 3
+      },
+      {
+        "gloss": "to",
+        "position": 4
+      },
+      {
+        "gloss": "the commandments of",
+        "position": 5
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 6
+      },
+      {
+        "gloss": "your God",
+        "position": 7
+      },
+      {
+        "gloss": "that",
+        "position": 8
+      },
+      {
+        "gloss": "I",
+        "position": 9
+      },
+      {
+        "gloss": "command",
+        "position": 10
+      },
+      {
+        "gloss": "you",
+        "position": 11
+      },
+      {
+        "gloss": "today",
+        "position": 12
+      }
+    ],
+    "translation": "{([object|0])} [the blessing|1], [if|2] [you listen|3] [to|4] [the commandments of|5] [Yahweh|6] [your God|7] [that|8] [I|9] [command|10] [you|11] [today|12],"
+  },
   "source": "ot",
   "verse": 27,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +99,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "if",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -58,7 +115,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "you will obey",
+        "gloss": "you listen",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HVqi2mp",
@@ -74,7 +131,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to(wards)",
+        "gloss": "to",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -122,7 +179,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2mp",
@@ -138,7 +195,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -170,7 +227,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "am commanding",
+        "gloss": "command",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVprmsa",
@@ -186,7 +243,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2mp",
@@ -202,7 +259,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "this day",
+        "gloss": "today",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmsa",

@@ -1,6 +1,63 @@
 {
   "book": 5,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "All",
+        "position": 0
+      },
+      {
+        "gloss": "these",
+        "position": 1
+      },
+      {
+        "gloss": "were cities",
+        "position": 2
+      },
+      {
+        "gloss": "inaccessible",
+        "position": 3
+      },
+      {
+        "gloss": "with walls",
+        "position": 4
+      },
+      {
+        "gloss": "high",
+        "position": 5
+      },
+      {
+        "gloss": "and gates",
+        "position": 6
+      },
+      {
+        "gloss": "and bars",
+        "position": 7
+      },
+      {
+        "gloss": "besides",
+        "position": 8
+      },
+      {
+        "gloss": "unwalled",
+        "position": 9
+      },
+      {
+        "gloss": "villages",
+        "position": 10
+      },
+      {
+        "gloss": "many",
+        "position": 11
+      },
+      {
+        "gloss": "very",
+        "position": 12
+      }
+    ],
+    "translation": "[All|0] [these|1] {[were|2]} [inaccessible|3] [cities|2] {[with|4]} [high|5] [walls|4] {[and|6]} [gates|6] [and bars|7], [besides|8] [very|12] [many|11] [unwalled|9] [villages|10]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "All",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -58,7 +115,7 @@
           "existing": "b9r",
           "word": 0
         },
-        "gloss": "fortified",
+        "gloss": "inaccessible",
         "language": "he",
         "lemma": "בָּצַר",
         "morph": "HAafpa",
@@ -74,7 +131,7 @@
           "existing": "7mh",
           "word": 0
         },
-        "gloss": "wall",
+        "gloss": "with walls",
         "language": "he",
         "lemma": "חוֹמָה",
         "morph": "HNcfsa",
@@ -106,7 +163,7 @@
           "existing": "dlh",
           "word": 3
         },
-        "gloss": "gates",
+        "gloss": "and gates",
         "language": "he",
         "lemma": "דֶּלֶת",
         "morph": "HNcfda",
@@ -138,7 +195,7 @@
           "existing": "bdd",
           "word": 0
         },
-        "gloss": "apart",
+        "gloss": "besides",
         "language": "he",
         "lemma": "בַּד",
         "morph": "HR/Ncmsa",
@@ -154,7 +211,7 @@
           "existing": "3yr",
           "word": 0
         },
-        "gloss": "from the cities of",
+        "gloss": "unwalled",
         "language": "he",
         "lemma": "עִיר",
         "morph": "HR/Ncfpc",
@@ -172,7 +229,7 @@
           },
           "word": 0
         },
-        "gloss": "the hamlet-dwellers",
+        "gloss": "villages",
         "language": "he",
         "lemma": "פְּרָזִי",
         "morph": "HTd/Ncmsa",

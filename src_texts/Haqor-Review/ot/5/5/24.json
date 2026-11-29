@@ -1,6 +1,103 @@
 {
   "book": 5,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you said",
+        "position": 0
+      },
+      {
+        "gloss": "Behold",
+        "position": 1
+      },
+      {
+        "gloss": "has shown us",
+        "position": 2
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 3
+      },
+      {
+        "gloss": "our God",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "his glory",
+        "position": 6
+      },
+      {
+        "gloss": "and",
+        "position": 7
+      },
+      {
+        "gloss": "his greatness",
+        "position": 8
+      },
+      {
+        "gloss": "and",
+        "position": 9
+      },
+      {
+        "gloss": "his voice",
+        "position": 10
+      },
+      {
+        "gloss": "we have heard",
+        "position": 11
+      },
+      {
+        "gloss": "from the midst of",
+        "position": 12
+      },
+      {
+        "gloss": "the fire",
+        "position": 13
+      },
+      {
+        "gloss": "day",
+        "position": 14
+      },
+      {
+        "gloss": "This",
+        "position": 15
+      },
+      {
+        "gloss": "we have seen",
+        "position": 16
+      },
+      {
+        "gloss": "that",
+        "position": 17
+      },
+      {
+        "gloss": "speaks",
+        "position": 18
+      },
+      {
+        "gloss": "God",
+        "position": 19
+      },
+      {
+        "gloss": "with",
+        "position": 20
+      },
+      {
+        "gloss": "a human being",
+        "position": 21
+      },
+      {
+        "gloss": "yet he lives",
+        "position": 22
+      }
+    ],
+    "translation": "[And you said|0], ‘[Behold|1], [Yahweh|3] [our God|4] [has shown us|2] {([object|5])} [his glory|6] [and|7] [his greatness|8], [and|9] [we have heard|11] [his voice|10] [from the midst of|12] [the fire|13]. [This|15] [day|14] [we have seen|16] [that|17] [God|19] [speaks|18] [with|20] [a human being|21], [yet he lives|22]."
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and you said",
+        "gloss": "And you said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw2mp",
@@ -26,7 +123,7 @@
           "existing": "hnh",
           "word": 1
         },
-        "gloss": "here!",
+        "gloss": "Behold",
         "language": "he",
         "lemma": "הֵן",
         "morph": "HTm",
@@ -42,7 +139,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "he has shown us",
+        "gloss": "has shown us",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HVhp3ms/Sp1cp",
@@ -74,7 +171,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God our",
+        "gloss": "our God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp1cp",
@@ -90,7 +187,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +203,7 @@
           "existing": "kbd",
           "word": 0
         },
-        "gloss": "glory his",
+        "gloss": "his glory",
         "language": "he",
         "lemma": "כָּבוֹד",
         "morph": "HNcbsc/Sp3ms",
@@ -122,7 +219,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -138,7 +235,7 @@
           "existing": "gdl",
           "word": 3
         },
-        "gloss": "greatness his",
+        "gloss": "his greatness",
         "language": "he",
         "lemma": "גֹּדֶל",
         "morph": "HNcmsc/Sp3ms",
@@ -154,7 +251,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -170,7 +267,7 @@
           "existing": "qwl",
           "word": 0
         },
-        "gloss": "voice his",
+        "gloss": "his voice",
         "language": "he",
         "lemma": "קוֹל",
         "morph": "HNcmsc/Sp3ms",
@@ -202,7 +299,7 @@
           "existing": "twk",
           "word": 0
         },
-        "gloss": "from the middle of",
+        "gloss": "from the midst of",
         "language": "he",
         "lemma": "תָּוֶךְ",
         "morph": "HR/Ncmsc",
@@ -234,7 +331,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "the day",
+        "gloss": "day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmsa",
@@ -250,7 +347,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "This",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HTd/Pdxms",
@@ -298,7 +395,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "he speaks",
+        "gloss": "speaks",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpi3ms",
@@ -346,7 +443,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "humankind",
+        "gloss": "a human being",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HTd/Ncmsa",
@@ -362,7 +459,7 @@
           "existing": "7yh",
           "word": 1
         },
-        "gloss": "and he will live",
+        "gloss": "yet he lives",
         "language": "he",
         "lemma": "חָיָה",
         "morph": "HC/Vqq3ms",

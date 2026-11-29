@@ -1,6 +1,95 @@
 {
   "book": 5,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and in the wilderness",
+        "position": 0
+      },
+      {
+        "gloss": "where",
+        "position": 1
+      },
+      {
+        "gloss": "you have seen",
+        "position": 2
+      },
+      {
+        "gloss": "how",
+        "position": 3
+      },
+      {
+        "gloss": "carried you",
+        "position": 4
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 5
+      },
+      {
+        "gloss": "your God",
+        "position": 6
+      },
+      {
+        "gloss": "as",
+        "position": 7
+      },
+      {
+        "gloss": "carries",
+        "position": 8
+      },
+      {
+        "gloss": "a man",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "his son",
+        "position": 11
+      },
+      {
+        "gloss": "in all",
+        "position": 12
+      },
+      {
+        "gloss": "the way",
+        "position": 13
+      },
+      {
+        "gloss": "that",
+        "position": 14
+      },
+      {
+        "gloss": "you went",
+        "position": 15
+      },
+      {
+        "gloss": "until",
+        "position": 16
+      },
+      {
+        "gloss": "you came",
+        "position": 17
+      },
+      {
+        "gloss": "to",
+        "position": 18
+      },
+      {
+        "gloss": "place",
+        "position": 19
+      },
+      {
+        "gloss": "this",
+        "position": 20
+      }
+    ],
+    "translation": "[and in the wilderness|0], [where|1] [you have seen|2] [how|3] [Yahweh|5] [your God|6] [carried you|4], [as|7] [a man|9] [carries|8] {([object|10])} [his son|11], [in all|12] [the way|13] [that|14] [you went|15] [until|16] [you came|17] [to|18] [this|20] [place|19].’"
+  },
   "source": "ot",
   "verse": 31,
   "words": [
@@ -42,7 +131,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "you saw",
+        "gloss": "you have seen",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HVqp2ms",
@@ -58,7 +147,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "how",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -74,7 +163,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "he carried you",
+        "gloss": "carried you",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqp3ms/Sp2ms",
@@ -106,7 +195,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -122,7 +211,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "just as",
+        "gloss": "as",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HR/Tr",
@@ -138,7 +227,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "he carries",
+        "gloss": "carries",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqi3ms",
@@ -154,7 +243,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "anyone",
+        "gloss": "a man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -170,7 +259,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -186,7 +275,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "child his",
+        "gloss": "his son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc/Sp3ms",
@@ -202,7 +291,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "on all",
+        "gloss": "in all",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -218,7 +307,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "the journey",
+        "gloss": "the way",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HTd/Ncbsa",
@@ -234,7 +323,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -250,7 +339,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "you walked",
+        "gloss": "you went",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqp2mp",
@@ -282,7 +371,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "came you",
+        "gloss": "you came",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqc/Sp2mp",
@@ -314,7 +403,7 @@
           "existing": "qwm",
           "word": 1
         },
-        "gloss": "the place",
+        "gloss": "place",
         "language": "he",
         "lemma": "מָקוֹם",
         "morph": "HTd/Ncmsa",

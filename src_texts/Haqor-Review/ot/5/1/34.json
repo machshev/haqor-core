@@ -1,6 +1,43 @@
 {
   "book": 5,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And heard",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the sound of",
+        "position": 3
+      },
+      {
+        "gloss": "your words",
+        "position": 4
+      },
+      {
+        "gloss": "and was angry",
+        "position": 5
+      },
+      {
+        "gloss": "And he swore",
+        "position": 6
+      },
+      {
+        "gloss": "saying",
+        "position": 7
+      }
+    ],
+    "translation": "[And|0] [Yahweh|1] [heard|0] {([object|2])} [the sound of|3] [your words|4] [and was angry|5]. [And he swore|6], [saying|7],"
+  },
   "source": "ot",
   "verse": 34,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "and he heard",
+        "gloss": "And heard",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HC/Vqw3ms",
@@ -42,7 +79,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +111,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "words your",
+        "gloss": "your words",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmpc/Sp2mp",
@@ -90,7 +127,7 @@
           "existing": "q9p",
           "word": 0
         },
-        "gloss": "and he was angry",
+        "gloss": "and was angry",
         "language": "he",
         "lemma": "קָצַף",
         "morph": "HC/Vqw3ms",
@@ -106,7 +143,7 @@
           "existing": "xb3",
           "word": 1
         },
-        "gloss": "and he swore an oath",
+        "gloss": "And he swore",
         "language": "he",
         "lemma": "שָׁבַע",
         "morph": "HC/VNw3ms",

@@ -1,6 +1,99 @@
 {
   "book": 5,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "as",
+        "position": 0
+      },
+      {
+        "gloss": "did",
+        "position": 1
+      },
+      {
+        "gloss": "for me",
+        "position": 2
+      },
+      {
+        "gloss": "the sons of",
+        "position": 3
+      },
+      {
+        "gloss": "Esau",
+        "position": 4
+      },
+      {
+        "gloss": "who live",
+        "position": 5
+      },
+      {
+        "gloss": "in Seir",
+        "position": 6
+      },
+      {
+        "gloss": "and the Moabites",
+        "position": 7
+      },
+      {
+        "gloss": "who live",
+        "position": 8
+      },
+      {
+        "gloss": "in Ar",
+        "position": 9
+      },
+      {
+        "gloss": "until",
+        "position": 10
+      },
+      {
+        "gloss": "the time when",
+        "position": 11
+      },
+      {
+        "gloss": "I cross",
+        "position": 12
+      },
+      {
+        "gloss": "object",
+        "position": 13
+      },
+      {
+        "gloss": "the Jordan",
+        "position": 14
+      },
+      {
+        "gloss": "into",
+        "position": 15
+      },
+      {
+        "gloss": "the land",
+        "position": 16
+      },
+      {
+        "gloss": "that",
+        "position": 17
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 18
+      },
+      {
+        "gloss": "our God",
+        "position": 19
+      },
+      {
+        "gloss": "is giving",
+        "position": 20
+      },
+      {
+        "gloss": "to us",
+        "position": 21
+      }
+    ],
+    "translation": "[as|0] [the sons of|3] [Esau|4] [who live|5] [in Seir|6], [and the Moabites|7] [who live|8] [in Ar|9], [did|1] [for me|2], [until|10] [the time when|11] [I cross|12] {([object|13])} [the Jordan|14] [into|15] [the land|16] [that|17] [Yahweh|18] [our God|19] [is giving|20] [to us|21].’"
+  },
   "source": "ot",
   "verse": 29,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "just as",
+        "gloss": "as",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HR/Tr",
@@ -26,7 +119,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "they did",
+        "gloss": "did",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp3cp",
@@ -58,7 +151,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the descendants of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -91,7 +184,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "who dwell",
+        "gloss": "who live",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HTd/Vqrmpa",
@@ -140,7 +233,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "who dwell",
+        "gloss": "who live",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HTd/Vqrmpa",
@@ -191,7 +284,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "the time when",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -207,7 +300,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "I will pass over",
+        "gloss": "I cross",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVqi1cs",
@@ -223,7 +316,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -287,7 +380,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -319,7 +412,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God our",
+        "gloss": "our God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp1cp",
@@ -335,7 +428,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "is about to give",
+        "gloss": "is giving",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqrmsa",

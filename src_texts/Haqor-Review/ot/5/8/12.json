@@ -1,6 +1,39 @@
 {
   "book": 5,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "lest",
+        "position": 0
+      },
+      {
+        "gloss": "you eat",
+        "position": 1
+      },
+      {
+        "gloss": "and are satisfied",
+        "position": 2
+      },
+      {
+        "gloss": "and houses",
+        "position": 3
+      },
+      {
+        "gloss": "good",
+        "position": 4
+      },
+      {
+        "gloss": "you build",
+        "position": 5
+      },
+      {
+        "gloss": "and live in them",
+        "position": 6
+      }
+    ],
+    "translation": "[lest|0] [you eat|1] [and are satisfied|2], [and|3] [you build|5] [good|4] [houses|3] [and live|6] {[in them|6]},"
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -26,7 +59,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "you should eat",
+        "gloss": "you eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi2ms",
@@ -42,7 +75,7 @@
           "existing": "cb3",
           "word": 0
         },
-        "gloss": "and you will be satisfied",
+        "gloss": "and are satisfied",
         "language": "he",
         "lemma": "שָׂבַע",
         "morph": "HC/Vqq2ms",
@@ -90,7 +123,7 @@
           "existing": "bnh",
           "word": 2
         },
-        "gloss": "you will build",
+        "gloss": "you build",
         "language": "he",
         "lemma": "בָּנָה",
         "morph": "HVqi2ms",
@@ -106,7 +139,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "and you will dwell",
+        "gloss": "and live in them",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HC/Vqq2ms",

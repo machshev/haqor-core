@@ -1,6 +1,91 @@
 {
   "book": 5,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you shall remember",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "your God",
+        "position": 3
+      },
+      {
+        "gloss": "for",
+        "position": 4
+      },
+      {
+        "gloss": "he",
+        "position": 5
+      },
+      {
+        "gloss": "is the one who gives",
+        "position": 6
+      },
+      {
+        "gloss": "to you",
+        "position": 7
+      },
+      {
+        "gloss": "power",
+        "position": 8
+      },
+      {
+        "gloss": "to make",
+        "position": 9
+      },
+      {
+        "gloss": "wealth",
+        "position": 10
+      },
+      {
+        "gloss": "so that",
+        "position": 11
+      },
+      {
+        "gloss": "he may establish",
+        "position": 12
+      },
+      {
+        "gloss": "object",
+        "position": 13
+      },
+      {
+        "gloss": "his covenant",
+        "position": 14
+      },
+      {
+        "gloss": "that",
+        "position": 15
+      },
+      {
+        "gloss": "he swore",
+        "position": 16
+      },
+      {
+        "gloss": "to your fathers",
+        "position": 17
+      },
+      {
+        "gloss": "as day",
+        "position": 18
+      },
+      {
+        "gloss": "this",
+        "position": 19
+      }
+    ],
+    "translation": "[And you shall remember|0] {([object|1])} [Yahweh|2] [your God|3], [for|4] [he|5] [is the one who gives|6] [to you|7] [power|8] [to make|9] [wealth|10] [so that|11] [he may establish|12] {([object|13])} [his covenant|14] [that|15] [he swore|16] [to your fathers|17], [as|18] [this|19] [day|18]."
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "zkr",
           "word": 0
         },
-        "gloss": "and you will remember",
+        "gloss": "And you shall remember",
         "language": "he",
         "lemma": "זָכַר",
         "morph": "HC/Vqq2ms",
@@ -26,7 +111,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +143,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -74,7 +159,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "for",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -138,7 +223,7 @@
           "existing": "kw7",
           "word": 0
         },
-        "gloss": "strength",
+        "gloss": "power",
         "language": "he",
         "lemma": "כֹּחַ",
         "morph": "HNcmsa",
@@ -154,7 +239,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to acquire",
+        "gloss": "to make",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HR/Vqc",
@@ -186,7 +271,7 @@
           "existing": "3nh",
           "word": 2
         },
-        "gloss": "so as",
+        "gloss": "so that",
         "language": "he",
         "lemma": "מַעַן",
         "morph": "HR",
@@ -202,7 +287,7 @@
           "existing": "qwm",
           "word": 0
         },
-        "gloss": "to carry out",
+        "gloss": "he may establish",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HVhc",
@@ -218,7 +303,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -234,7 +319,7 @@
           "existing": "brh",
           "word": 0
         },
-        "gloss": "covenant his",
+        "gloss": "his covenant",
         "language": "he",
         "lemma": "בְּרִית",
         "morph": "HNcfsc/Sp3ms",
@@ -250,7 +335,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -282,7 +367,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "to ancestors your",
+        "gloss": "to your fathers",
         "language": "he",
         "lemma": "אָב",
         "morph": "HR/Ncmpc/Sp2ms",
@@ -298,7 +383,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "as the day",
+        "gloss": "as day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HRd/Ncmsa",

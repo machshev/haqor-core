@@ -1,6 +1,75 @@
 {
   "book": 5,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And",
+        "position": 0
+      },
+      {
+        "gloss": "the people",
+        "position": 1
+      },
+      {
+        "gloss": "command",
+        "position": 2
+      },
+      {
+        "gloss": "saying",
+        "position": 3
+      },
+      {
+        "gloss": "You",
+        "position": 4
+      },
+      {
+        "gloss": "will be crossing",
+        "position": 5
+      },
+      {
+        "gloss": "the border of",
+        "position": 6
+      },
+      {
+        "gloss": "your brothers",
+        "position": 7
+      },
+      {
+        "gloss": "the sons of",
+        "position": 8
+      },
+      {
+        "gloss": "Esau",
+        "position": 9
+      },
+      {
+        "gloss": "who live",
+        "position": 10
+      },
+      {
+        "gloss": "in Seir",
+        "position": 11
+      },
+      {
+        "gloss": "And they will be afraid",
+        "position": 12
+      },
+      {
+        "gloss": "of you",
+        "position": 13
+      },
+      {
+        "gloss": "And you shall be careful",
+        "position": 14
+      },
+      {
+        "gloss": "very",
+        "position": 15
+      }
+    ],
+    "translation": "[And|0] [command|2] [the people|1], [saying|3], “[You|4] [will be crossing|5] [the border of|6] [your brothers|7], [the sons of|8] [Esau|9], [who live|10] [in Seir|11]. [And they will be afraid|12] [of you|13]. [And you shall be|14] [very|15] [careful|14]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "And",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -74,7 +143,7 @@
           "existing": "2nt",
           "word": 1
         },
-        "gloss": "you",
+        "gloss": "You",
         "language": "he",
         "lemma": "אַתֶּם",
         "morph": "HPp2mp",
@@ -90,7 +159,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "are about to pass",
+        "gloss": "will be crossing",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVqrmpa",
@@ -106,7 +175,7 @@
           "existing": "gbl",
           "word": 0
         },
-        "gloss": "in the territory of",
+        "gloss": "the border of",
         "language": "he",
         "lemma": "גְּבוּל",
         "morph": "HR/Ncmsc",
@@ -122,7 +191,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "relatives your",
+        "gloss": "your brothers",
         "language": "he",
         "lemma": "אָח",
         "morph": "HNcmpc/Sp2mp",
@@ -138,7 +207,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the descendants of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -171,7 +240,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "who dwell",
+        "gloss": "who live",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HTd/Vqrmpa",
@@ -204,7 +273,7 @@
           "existing": "yr2",
           "word": 0
         },
-        "gloss": "so they may be afraid",
+        "gloss": "And they will be afraid",
         "language": "he",
         "lemma": "יָרֵא",
         "morph": "HC/Vqi3mp",
@@ -220,7 +289,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "from you",
+        "gloss": "of you",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR/Sp2mp",
@@ -236,7 +305,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "and you will take heed",
+        "gloss": "And you shall be careful",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HC/VNq2mp",
@@ -252,7 +321,7 @@
           "existing": "m2d",
           "word": 0
         },
-        "gloss": "exceedingly",
+        "gloss": "very",
         "language": "he",
         "lemma": "מְאֹד",
         "morph": "HD",

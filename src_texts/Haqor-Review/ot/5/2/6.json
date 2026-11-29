@@ -1,6 +1,55 @@
 {
   "book": 5,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "food",
+        "position": 0
+      },
+      {
+        "gloss": "You will buy",
+        "position": 1
+      },
+      {
+        "gloss": "from them",
+        "position": 2
+      },
+      {
+        "gloss": "with silver",
+        "position": 3
+      },
+      {
+        "gloss": "and you will eat",
+        "position": 4
+      },
+      {
+        "gloss": "And also",
+        "position": 5
+      },
+      {
+        "gloss": "water",
+        "position": 6
+      },
+      {
+        "gloss": "you will purchase",
+        "position": 7
+      },
+      {
+        "gloss": "from them",
+        "position": 8
+      },
+      {
+        "gloss": "with silver",
+        "position": 9
+      },
+      {
+        "gloss": "and you will drink",
+        "position": 10
+      }
+    ],
+    "translation": "[You will buy|1] [food|0] [from them|2] [with silver|3], [and you will eat|4]. [And also|5], [you will purchase|7] [water|6] [from them|8] [with silver|9], [and you will drink|10].”’"
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -26,7 +75,7 @@
           "existing": "xbr",
           "word": 3
         },
-        "gloss": "you will buy",
+        "gloss": "You will buy",
         "language": "he",
         "lemma": "שָׁבַר",
         "morph": "HVqi2mp",
@@ -42,7 +91,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "from with them",
+        "gloss": "from them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR/R/Sp3mp",
@@ -58,7 +107,7 @@
           "existing": "ksp",
           "word": 0
         },
-        "gloss": "for silver",
+        "gloss": "with silver",
         "language": "he",
         "lemma": "כֶּסֶף",
         "morph": "HRd/Ncmsa",
@@ -90,7 +139,7 @@
           "existing": "gmm",
           "word": 0
         },
-        "gloss": "and also",
+        "gloss": "And also",
         "language": "he",
         "lemma": "גַּם",
         "morph": "HC/Ta",
@@ -122,7 +171,7 @@
           "existing": "krh",
           "word": 1
         },
-        "gloss": "you will buy",
+        "gloss": "you will purchase",
         "language": "he",
         "lemma": "כָּרָה",
         "morph": "HVqi2mp",
@@ -138,7 +187,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "from with them",
+        "gloss": "from them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR/R/Sp3mp",
@@ -154,7 +203,7 @@
           "existing": "ksp",
           "word": 0
         },
-        "gloss": "for silver",
+        "gloss": "with silver",
         "language": "he",
         "lemma": "כֶּסֶף",
         "morph": "HRd/Ncmsa",

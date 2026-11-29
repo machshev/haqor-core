@@ -1,6 +1,31 @@
 {
   "book": 5,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And not",
+        "position": 0
+      },
+      {
+        "gloss": "do bear",
+        "position": 1
+      },
+      {
+        "gloss": "against your neighbor",
+        "position": 2
+      },
+      {
+        "gloss": "witness",
+        "position": 3
+      },
+      {
+        "gloss": "false",
+        "position": 4
+      }
+    ],
+    "translation": "[And|0] [do|1] [not|0] [bear|1] [false|4] [witness|3] [against your neighbor|2]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +35,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "And not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -26,7 +51,7 @@
           "existing": "3nh",
           "word": 4
         },
-        "gloss": "you must testify",
+        "gloss": "do bear",
         "language": "he",
         "lemma": "עָנָה",
         "morph": "HVqi2ms",
@@ -42,7 +67,7 @@
           "existing": "r3h",
           "word": 1
         },
-        "gloss": "against neighbor your",
+        "gloss": "against your neighbor",
         "language": "he",
         "lemma": "רֵעַ",
         "morph": "HR/Ncmsc/Sp2ms",
@@ -58,7 +83,7 @@
           "existing": "3wd",
           "word": 1
         },
-        "gloss": "testimony of",
+        "gloss": "witness",
         "language": "he",
         "lemma": "עֵד",
         "morph": "HNcmsc",
@@ -74,7 +99,7 @@
           "existing": "xw2",
           "word": 0
         },
-        "gloss": "falsehood",
+        "gloss": "false",
         "language": "he",
         "lemma": "שָׁוְא",
         "morph": "HNcmsa",

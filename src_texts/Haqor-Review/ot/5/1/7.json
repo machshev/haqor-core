@@ -1,6 +1,103 @@
 {
   "book": 5,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Turn",
+        "position": 0
+      },
+      {
+        "gloss": "and set out",
+        "position": 1
+      },
+      {
+        "gloss": "yourselves",
+        "position": 2
+      },
+      {
+        "gloss": "and go",
+        "position": 3
+      },
+      {
+        "gloss": "to the hill country of",
+        "position": 4
+      },
+      {
+        "gloss": "the Amorites",
+        "position": 5
+      },
+      {
+        "gloss": "and to",
+        "position": 6
+      },
+      {
+        "gloss": "all",
+        "position": 7
+      },
+      {
+        "gloss": "their neighbors",
+        "position": 8
+      },
+      {
+        "gloss": "in the Arabah",
+        "position": 9
+      },
+      {
+        "gloss": "and in the hill country",
+        "position": 10
+      },
+      {
+        "gloss": "and in the lowland",
+        "position": 11
+      },
+      {
+        "gloss": "and in the Negev",
+        "position": 12
+      },
+      {
+        "gloss": "and by the shore of",
+        "position": 13
+      },
+      {
+        "gloss": "the sea",
+        "position": 14
+      },
+      {
+        "gloss": "to the land of",
+        "position": 15
+      },
+      {
+        "gloss": "the Canaanites",
+        "position": 16
+      },
+      {
+        "gloss": "and the Lebanon",
+        "position": 17
+      },
+      {
+        "gloss": "as far as",
+        "position": 18
+      },
+      {
+        "gloss": "the river",
+        "position": 19
+      },
+      {
+        "gloss": "great",
+        "position": 20
+      },
+      {
+        "gloss": "the river",
+        "position": 21
+      },
+      {
+        "gloss": "Euphrates",
+        "position": 22
+      }
+    ],
+    "translation": "[Turn|0] [yourselves|2] [and set out|1], [and go|3] {[to|4]} [the hill|4] {[country|4]} [of|4] [the Amorites|5] [and to|6] [all|7] [their neighbors|8] [in the Arabah|9] {[and|10]} [in the hill|10] {[country|10]} [and in the lowland|11] [and in the Negev|12] [and by the shore of|13] [the sea|14], {[to|15]} [the land of|15] [the Canaanites|16] [and the Lebanon|17] [as far as|18] [the|19] [great|20] [river|19], [the river|21] [Euphrates|22]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "pnh",
           "word": 3
         },
-        "gloss": "turn",
+        "gloss": "Turn",
         "language": "he",
         "lemma": "פָּנָה",
         "morph": "HVqv2mp",
@@ -42,7 +139,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "for yourselves",
+        "gloss": "yourselves",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2mp",
@@ -74,7 +171,7 @@
           "existing": "hrr",
           "word": 0
         },
-        "gloss": "the hill country of",
+        "gloss": "to the hill country of",
         "language": "he",
         "lemma": "הַר",
         "morph": "HNcmsc",
@@ -139,7 +236,7 @@
           "existing": "xkn",
           "word": 2
         },
-        "gloss": "neighbors its",
+        "gloss": "their neighbors",
         "language": "he",
         "lemma": "שָׁכֵן",
         "morph": "HAampc/Sp3ms",
@@ -155,7 +252,7 @@
           "existing": "3rb",
           "word": 1
         },
-        "gloss": "in the desert plain",
+        "gloss": "in the Arabah",
         "language": "he",
         "lemma": "עֲרָבָה",
         "morph": "HRd/Ncfsa",
@@ -171,7 +268,7 @@
           "existing": "hrr",
           "word": 0
         },
-        "gloss": "in the hill country",
+        "gloss": "and in the hill country",
         "language": "he",
         "lemma": "הַר",
         "morph": "HRd/Ncmsa",
@@ -187,7 +284,7 @@
           "existing": "xpl",
           "word": 2
         },
-        "gloss": "and in the Shephelah",
+        "gloss": "and in the lowland",
         "language": "he",
         "lemma": "שְׁפֵלָה",
         "morph": "HC/Rd/Ncfsa",
@@ -219,7 +316,7 @@
           "existing": "7pp",
           "word": 2
         },
-        "gloss": "and on the coast of",
+        "gloss": "and by the shore of",
         "language": "he",
         "lemma": "חוֹף",
         "morph": "HC/R/Ncmsc",
@@ -251,7 +348,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "the land of",
+        "gloss": "to the land of",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HNcbsc",
@@ -283,7 +380,7 @@
           "existing": "lbn",
           "word": 8
         },
-        "gloss": "and Lebanon",
+        "gloss": "and the Lebanon",
         "language": "he",
         "lemma": "לְבָנוֹן",
         "morph": "HC/Td/Np",
@@ -299,7 +396,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "as far as",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -347,7 +444,7 @@
           "existing": "nhr",
           "word": 0
         },
-        "gloss": "the river of",
+        "gloss": "the river",
         "language": "he",
         "lemma": "נָהָר",
         "morph": "HNcmsc",

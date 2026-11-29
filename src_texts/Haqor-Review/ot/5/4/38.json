@@ -1,6 +1,67 @@
 {
   "book": 5,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "to drive out",
+        "position": 0
+      },
+      {
+        "gloss": "nations",
+        "position": 1
+      },
+      {
+        "gloss": "greater",
+        "position": 2
+      },
+      {
+        "gloss": "and mightier",
+        "position": 3
+      },
+      {
+        "gloss": "than you",
+        "position": 4
+      },
+      {
+        "gloss": "from before you",
+        "position": 5
+      },
+      {
+        "gloss": "to bring you in",
+        "position": 6
+      },
+      {
+        "gloss": "to give",
+        "position": 7
+      },
+      {
+        "gloss": "to you",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "their land",
+        "position": 10
+      },
+      {
+        "gloss": "as an inheritance",
+        "position": 11
+      },
+      {
+        "gloss": "as day",
+        "position": 12
+      },
+      {
+        "gloss": "this",
+        "position": 13
+      }
+    ],
+    "translation": "[to drive out|0] [nations|1] [greater|2] [and mightier|3] [than you|4] [from before you|5], [to bring you in|6], [to give|7] [to you|8] {([object|9])} [their land|10] {[as|11]} [an inheritance|11], [as|12] [this|13] [day|12]."
+  },
   "source": "ot",
   "verse": 38,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "yrx",
           "word": 0
         },
-        "gloss": "to dispossess",
+        "gloss": "to drive out",
         "language": "he",
         "lemma": "יָרַשׁ",
         "morph": "HR/Vhc",
@@ -42,7 +103,7 @@
           "existing": "gdl",
           "word": 0
         },
-        "gloss": "great",
+        "gloss": "greater",
         "language": "he",
         "lemma": "גָּדוֹל",
         "morph": "HAampa",
@@ -58,7 +119,7 @@
           "existing": "39m",
           "word": 1
         },
-        "gloss": "and mighty",
+        "gloss": "and mightier",
         "language": "he",
         "lemma": "עָצוּם",
         "morph": "HC/Aampa",
@@ -74,7 +135,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "more than you",
+        "gloss": "than you",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR/Sp2ms",
@@ -106,7 +167,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "to bring in you",
+        "gloss": "to bring you in",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HR/Vhc/Sp2ms",
@@ -154,7 +215,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -170,7 +231,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land their",
+        "gloss": "their land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HNcbsc/Sp3mp",
@@ -186,7 +247,7 @@
           "existing": "n7l",
           "word": 0
         },
-        "gloss": "an inheritance",
+        "gloss": "as an inheritance",
         "language": "he",
         "lemma": "נַחֲלָה",
         "morph": "HNcfsa",
@@ -202,7 +263,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "as the day",
+        "gloss": "as day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HRd/Ncmsa",

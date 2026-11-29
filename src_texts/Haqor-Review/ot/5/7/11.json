@@ -1,6 +1,59 @@
 {
   "book": 5,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you shall keep",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the commandments",
+        "position": 2
+      },
+      {
+        "gloss": "and",
+        "position": 3
+      },
+      {
+        "gloss": "the statutes",
+        "position": 4
+      },
+      {
+        "gloss": "and",
+        "position": 5
+      },
+      {
+        "gloss": "the ordinances",
+        "position": 6
+      },
+      {
+        "gloss": "that",
+        "position": 7
+      },
+      {
+        "gloss": "I",
+        "position": 8
+      },
+      {
+        "gloss": "command you",
+        "position": 9
+      },
+      {
+        "gloss": "today",
+        "position": 10
+      },
+      {
+        "gloss": "to do them",
+        "position": 11
+      }
+    ],
+    "translation": "[And you shall keep|0] {([object|1])} [the commandments|2] [and|3] [the statutes|4] [and|5] [the ordinances|6] [that|7] [I|8] [command you|9] [today|10], [to do them|11]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "and you will keep",
+        "gloss": "And you shall keep",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HC/Vqq2ms",
@@ -26,7 +79,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +95,7 @@
           "existing": "9wh",
           "word": 1
         },
-        "gloss": "the commandment",
+        "gloss": "the commandments",
         "language": "he",
         "lemma": "מִצְוָה",
         "morph": "HTd/Ncfsa",
@@ -58,7 +111,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -90,7 +143,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -106,7 +159,7 @@
           "existing": "xp6",
           "word": 0
         },
-        "gloss": "the judgments",
+        "gloss": "the ordinances",
         "language": "he",
         "lemma": "מִשְׁפָּט",
         "morph": "HTd/Ncmpa",
@@ -122,7 +175,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -154,7 +207,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "am commanding you",
+        "gloss": "command you",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVprmsc/Sp2ms",
@@ -170,7 +223,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "this day",
+        "gloss": "today",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmsa",
@@ -186,7 +239,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to observe them",
+        "gloss": "to do them",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HR/Vqc/Sp3mp",

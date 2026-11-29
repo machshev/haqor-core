@@ -1,6 +1,123 @@
 {
   "book": 5,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he humbled you",
+        "position": 0
+      },
+      {
+        "gloss": "and caused you to hunger",
+        "position": 1
+      },
+      {
+        "gloss": "and fed you",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "manna",
+        "position": 4
+      },
+      {
+        "gloss": "which",
+        "position": 5
+      },
+      {
+        "gloss": "not",
+        "position": 6
+      },
+      {
+        "gloss": "you had known",
+        "position": 7
+      },
+      {
+        "gloss": "and not",
+        "position": 8
+      },
+      {
+        "gloss": "had known",
+        "position": 9
+      },
+      {
+        "gloss": "your fathers",
+        "position": 10
+      },
+      {
+        "gloss": "so that",
+        "position": 11
+      },
+      {
+        "gloss": "he might make you know",
+        "position": 12
+      },
+      {
+        "gloss": "that",
+        "position": 13
+      },
+      {
+        "gloss": "not",
+        "position": 14
+      },
+      {
+        "gloss": "on",
+        "position": 15
+      },
+      {
+        "gloss": "bread",
+        "position": 16
+      },
+      {
+        "gloss": "alone",
+        "position": 17
+      },
+      {
+        "gloss": "does live",
+        "position": 18
+      },
+      {
+        "gloss": "man",
+        "position": 19
+      },
+      {
+        "gloss": "but",
+        "position": 20
+      },
+      {
+        "gloss": "on",
+        "position": 21
+      },
+      {
+        "gloss": "everything",
+        "position": 22
+      },
+      {
+        "gloss": "that comes from",
+        "position": 23
+      },
+      {
+        "gloss": "the mouth of",
+        "position": 24
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 25
+      },
+      {
+        "gloss": "lives",
+        "position": 26
+      },
+      {
+        "gloss": "a human being",
+        "position": 27
+      }
+    ],
+    "translation": "[And he humbled you|0] [and caused you to hunger|1] [and fed you|2] {([object|3])} [manna|4], [which|5] [you had|7] [not|6] [known|7] [and|8] [your fathers|10] [had|9] [not|8] [known|9], [so that|11] [he might make you know|12] [that|13] [man|19] [does|18] [not|14] [live|18] [on|15] [bread|16] [alone|17], [but|20] [a human being|27] [lives|26] [on|21] [everything|22] [that comes from|23] [the mouth of|24] [Yahweh|25]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +127,7 @@
           "existing": "3nh",
           "word": 5
         },
-        "gloss": "and he humbled you",
+        "gloss": "And he humbled you",
         "language": "he",
         "lemma": "עָנָה",
         "morph": "HC/Vpw3ms/Sp2ms",
@@ -26,7 +143,7 @@
           "existing": "r3b",
           "word": 2
         },
-        "gloss": "and he caused to hunger you",
+        "gloss": "and caused you to hunger",
         "language": "he",
         "lemma": "רָעֵב",
         "morph": "HC/Vhw3ms/Sp2ms",
@@ -42,7 +159,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "and he caused to eat you",
+        "gloss": "and fed you",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HC/Vhw3ms/Sp2ms",
@@ -58,7 +175,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +191,7 @@
           "existing": "mn",
           "word": 2
         },
-        "gloss": "the manna",
+        "gloss": "manna",
         "language": "he",
         "lemma": "מָן",
         "morph": "HTd/Ncmsa",
@@ -154,7 +271,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "they had known !",
+        "gloss": "had known",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVqp3cp/Sn",
@@ -170,7 +287,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "ancestors your",
+        "gloss": "your fathers",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmpc/Sp2ms",
@@ -186,7 +303,7 @@
           "existing": "3nh",
           "word": 2
         },
-        "gloss": "so as",
+        "gloss": "so that",
         "language": "he",
         "lemma": "מַעַן",
         "morph": "HR",
@@ -202,7 +319,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "to make know you",
+        "gloss": "he might make you know",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVhc/Sp2ms",
@@ -266,7 +383,7 @@
           "existing": "l7m",
           "word": 0
         },
-        "gloss": "the bread",
+        "gloss": "bread",
         "language": "he",
         "lemma": "לֶחֶם",
         "morph": "HTd/Ncbsa",
@@ -282,7 +399,7 @@
           "existing": "bdd",
           "word": 0
         },
-        "gloss": "by only it",
+        "gloss": "alone",
         "language": "he",
         "lemma": "בַּד",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -298,7 +415,7 @@
           "existing": "7yh",
           "word": 1
         },
-        "gloss": "he lives",
+        "gloss": "does live",
         "language": "he",
         "lemma": "חָיָה",
         "morph": "HVqi3ms",
@@ -314,7 +431,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "humankind",
+        "gloss": "man",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HTd/Ncmsa",
@@ -330,7 +447,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "but",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -362,7 +479,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "every",
+        "gloss": "everything",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -378,7 +495,7 @@
           "existing": "y92",
           "word": 1
         },
-        "gloss": "utterance of",
+        "gloss": "that comes from",
         "language": "he",
         "lemma": "מוֹצָא",
         "morph": "HNcmsc",
@@ -426,7 +543,7 @@
           "existing": "7yh",
           "word": 1
         },
-        "gloss": "he lives",
+        "gloss": "lives",
         "language": "he",
         "lemma": "חָיָה",
         "morph": "HVqi3ms",
@@ -442,7 +559,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "humankind",
+        "gloss": "a human being",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HTd/Ncmsa",

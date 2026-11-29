@@ -1,6 +1,95 @@
 {
   "book": 5,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Rise up",
+        "position": 0
+      },
+      {
+        "gloss": "journey",
+        "position": 1
+      },
+      {
+        "gloss": "and pass through",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "the wadi of",
+        "position": 4
+      },
+      {
+        "gloss": "Arnon",
+        "position": 5
+      },
+      {
+        "gloss": "Look",
+        "position": 6
+      },
+      {
+        "gloss": "I have given",
+        "position": 7
+      },
+      {
+        "gloss": "into your hand",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "Sihon",
+        "position": 10
+      },
+      {
+        "gloss": "king of",
+        "position": 11
+      },
+      {
+        "gloss": "Heshbon",
+        "position": 12
+      },
+      {
+        "gloss": "the Amorite",
+        "position": 13
+      },
+      {
+        "gloss": "and",
+        "position": 14
+      },
+      {
+        "gloss": "his land",
+        "position": 15
+      },
+      {
+        "gloss": "Begin",
+        "position": 16
+      },
+      {
+        "gloss": "to possess it",
+        "position": 17
+      },
+      {
+        "gloss": "and fight",
+        "position": 18
+      },
+      {
+        "gloss": "against him",
+        "position": 19
+      },
+      {
+        "gloss": "in battle",
+        "position": 20
+      }
+    ],
+    "translation": "“‘[Rise up|0], [journey|1], [and pass through|2] {([object|3])} [the wadi of|4] [Arnon|5]. [Look|6], [I have given|7] [into your hand|8] {([object|9])} [Sihon|10] [the Amorite|13], [king of|11] [Heshbon|12], [and|14] [his land|15]. [Begin|16] [to possess|17] {[it|17]}, [and fight|18] [against him|19] [in battle|20]."
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "qwm",
           "word": 0
         },
-        "gloss": "arise",
+        "gloss": "Rise up",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HVqv2mp",
@@ -26,7 +115,7 @@
           "existing": "ns3",
           "word": 0
         },
-        "gloss": "set out",
+        "gloss": "journey",
         "language": "he",
         "lemma": "נָסַע",
         "morph": "HVqv2mp",
@@ -42,7 +131,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "and pass over",
+        "gloss": "and pass through",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HC/Vqv2mp",
@@ -58,7 +147,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -109,7 +198,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "see",
+        "gloss": "Look",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HVqv2ms",
@@ -125,7 +214,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "I give",
+        "gloss": "I have given",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqp1cs",
@@ -141,7 +230,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "in hand your",
+        "gloss": "into your hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc/Sp2ms",
@@ -157,7 +246,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -192,7 +281,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king of",
+        "gloss": "king of",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HNcmsc",
@@ -244,7 +333,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -260,7 +349,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land his",
+        "gloss": "his land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HNcbsc/Sp3ms",
@@ -276,7 +365,7 @@
           "existing": "7ll",
           "word": 0
         },
-        "gloss": "begin",
+        "gloss": "Begin",
         "language": "he",
         "lemma": "חָלַל",
         "morph": "HVhv2ms",
@@ -292,7 +381,7 @@
           "existing": "yrx",
           "word": 0
         },
-        "gloss": "take possession of it",
+        "gloss": "to possess it",
         "language": "he",
         "lemma": "יָרַשׁ",
         "morph": "HVqv2ms",
@@ -308,7 +397,7 @@
           "existing": "grh",
           "word": 2
         },
-        "gloss": "and engage in strife",
+        "gloss": "and fight",
         "language": "he",
         "lemma": "גָּרָה",
         "morph": "HC/Vtv2ms",
@@ -324,7 +413,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "with him",
+        "gloss": "against him",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3ms",
@@ -340,7 +429,7 @@
           "existing": "l7m",
           "word": 1
         },
-        "gloss": "battle",
+        "gloss": "in battle",
         "language": "he",
         "lemma": "מִלְחָמָה",
         "morph": "HNcfsa",

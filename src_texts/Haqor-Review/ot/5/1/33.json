@@ -1,6 +1,75 @@
 {
   "book": 5,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "the one who went",
+        "position": 0
+      },
+      {
+        "gloss": "ahead of you",
+        "position": 1
+      },
+      {
+        "gloss": "on the way",
+        "position": 2
+      },
+      {
+        "gloss": "to seek out",
+        "position": 3
+      },
+      {
+        "gloss": "for you",
+        "position": 4
+      },
+      {
+        "gloss": "a place",
+        "position": 5
+      },
+      {
+        "gloss": "to make your camp",
+        "position": 6
+      },
+      {
+        "gloss": "in fire",
+        "position": 7
+      },
+      {
+        "gloss": "by night",
+        "position": 8
+      },
+      {
+        "gloss": "to show you",
+        "position": 9
+      },
+      {
+        "gloss": "the way",
+        "position": 10
+      },
+      {
+        "gloss": "that",
+        "position": 11
+      },
+      {
+        "gloss": "you should go",
+        "position": 12
+      },
+      {
+        "gloss": "in it",
+        "position": 13
+      },
+      {
+        "gloss": "and in a cloud",
+        "position": 14
+      },
+      {
+        "gloss": "by day",
+        "position": 15
+      }
+    ],
+    "translation": "[the one who went|0] [ahead of you|1] [on the way|2] [to seek out|3] [a place|5] [for you|4] [to make your camp|6], [in fire|7] {[by|8]} [night|8] [to show you|9] [the way|10] [that|11] [you should go|12] [in it|13], [and in a cloud|14] {[by|15]} [day|15]."
+  },
   "source": "ot",
   "verse": 33,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "who went",
+        "gloss": "the one who went",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HTd/Vqrmsa",
@@ -26,7 +95,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "before you",
+        "gloss": "ahead of you",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc/Sp2mp",
@@ -42,7 +111,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "on the journey",
+        "gloss": "on the way",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HRd/Ncbsa",
@@ -106,7 +175,7 @@
           "existing": "7nh",
           "word": 1
         },
-        "gloss": "to camp you",
+        "gloss": "to make your camp",
         "language": "he",
         "lemma": "חָנָה",
         "morph": "HR/Vqc/Sp2mp",
@@ -122,7 +191,7 @@
           "existing": "2xh",
           "word": 0
         },
-        "gloss": "in the fire",
+        "gloss": "in fire",
         "language": "he",
         "lemma": "אֵשׁ",
         "morph": "HRd/Ncbsa",
@@ -138,7 +207,7 @@
           "existing": "lyl",
           "word": 0
         },
-        "gloss": "night",
+        "gloss": "by night",
         "language": "he",
         "lemma": "לַיְלָה",
         "morph": "HNcmsa",
@@ -186,7 +255,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -202,7 +271,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "you will go",
+        "gloss": "you should go",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqi2mp",
@@ -218,7 +287,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "on it",
+        "gloss": "in it",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3fs",
@@ -234,7 +303,7 @@
           "existing": "3nn",
           "word": 0
         },
-        "gloss": "and in the cloud",
+        "gloss": "and in a cloud",
         "language": "he",
         "lemma": "עָנָן",
         "morph": "HC/Rd/Ncmsa",

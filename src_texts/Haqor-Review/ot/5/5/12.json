@@ -1,6 +1,47 @@
 {
   "book": 5,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Keep",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "day",
+        "position": 2
+      },
+      {
+        "gloss": "the Sabbath",
+        "position": 3
+      },
+      {
+        "gloss": "to sanctify it",
+        "position": 4
+      },
+      {
+        "gloss": "as",
+        "position": 5
+      },
+      {
+        "gloss": "commanded you",
+        "position": 6
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 7
+      },
+      {
+        "gloss": "your God",
+        "position": 8
+      }
+    ],
+    "translation": "[Keep|0] [the Sabbath|3] {([object|1])} [day|2] [to sanctify it|4], [as|5] [Yahweh|7] [your God|8] [commanded you|6]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "keep",
+        "gloss": "Keep",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HVqa",
@@ -26,7 +67,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +83,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "the day of",
+        "gloss": "day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HNcmsc",
@@ -58,7 +99,7 @@
           "existing": "xbt",
           "word": 0
         },
-        "gloss": "the sabbath",
+        "gloss": "the Sabbath",
         "language": "he",
         "lemma": "שַׁבָּת",
         "morph": "HTd/Ncbsa",
@@ -74,7 +115,7 @@
           "existing": "qdx",
           "word": 1
         },
-        "gloss": "to set apart as holy it",
+        "gloss": "to sanctify it",
         "language": "he",
         "lemma": "קָדַשׁ",
         "morph": "HR/Vpc/Sp3ms",
@@ -90,7 +131,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "just as",
+        "gloss": "as",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HR/Tr",
@@ -106,7 +147,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "he commanded you",
+        "gloss": "commanded you",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVpp3ms/Sp2ms",
@@ -138,7 +179,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",

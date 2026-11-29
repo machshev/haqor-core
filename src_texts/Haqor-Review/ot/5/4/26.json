@@ -1,6 +1,119 @@
 {
   "book": 5,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "I will make witness",
+        "position": 0
+      },
+      {
+        "gloss": "against you",
+        "position": 1
+      },
+      {
+        "gloss": "today",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "the heavens",
+        "position": 4
+      },
+      {
+        "gloss": "and",
+        "position": 5
+      },
+      {
+        "gloss": "the earth",
+        "position": 6
+      },
+      {
+        "gloss": "that",
+        "position": 7
+      },
+      {
+        "gloss": "surely",
+        "position": 8
+      },
+      {
+        "gloss": "you will perish",
+        "position": 9
+      },
+      {
+        "gloss": "quickly",
+        "position": 10
+      },
+      {
+        "gloss": "from",
+        "position": 11
+      },
+      {
+        "gloss": "the land",
+        "position": 12
+      },
+      {
+        "gloss": "that",
+        "position": 13
+      },
+      {
+        "gloss": "you",
+        "position": 14
+      },
+      {
+        "gloss": "are crossing",
+        "position": 15
+      },
+      {
+        "gloss": "object",
+        "position": 16
+      },
+      {
+        "gloss": "the Jordan",
+        "position": 17
+      },
+      {
+        "gloss": "to enter",
+        "position": 18
+      },
+      {
+        "gloss": "and possess",
+        "position": 19
+      },
+      {
+        "gloss": "not",
+        "position": 20
+      },
+      {
+        "gloss": "You will prolong",
+        "position": 21
+      },
+      {
+        "gloss": "your days",
+        "position": 22
+      },
+      {
+        "gloss": "on it",
+        "position": 23
+      },
+      {
+        "gloss": "but",
+        "position": 24
+      },
+      {
+        "gloss": "utterly",
+        "position": 25
+      },
+      {
+        "gloss": "you will be destroyed",
+        "position": 26
+      }
+    ],
+    "translation": "[I will make|0] {([object|3])} [the heavens|4] [and|5] [the earth|6] [witness|0] [against you|1] [today|2], [that|7] [you will|9] [surely|8] [perish|9] [quickly|10] [from|11] [the land|12] [that|13] [you|14] [are crossing|15] {([object|16])} [the Jordan|17] [to enter|18] [and possess|19]. [You will|21] [not|20] [prolong|21] {[your|22]} [days|22] [on it|23], [but|24] [you will be|26] [utterly|25] [destroyed|26]."
+  },
   "source": "ot",
   "verse": 26,
   "words": [
@@ -10,7 +123,7 @@
           "existing": "3wd",
           "word": 3
         },
-        "gloss": "I call as witnesses",
+        "gloss": "I will make witness",
         "language": "he",
         "lemma": "עוּד",
         "morph": "HVhp1cs",
@@ -42,7 +155,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "this day",
+        "gloss": "today",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmsa",
@@ -58,7 +171,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +203,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -138,7 +251,7 @@
           "existing": "2bd",
           "word": 0
         },
-        "gloss": "certainly",
+        "gloss": "surely",
         "language": "he",
         "lemma": "אָבַד",
         "morph": "HVqa",
@@ -154,7 +267,7 @@
           "existing": "2bd",
           "word": 0
         },
-        "gloss": "you will perish !",
+        "gloss": "you will perish",
         "language": "he",
         "lemma": "אָבַד",
         "morph": "HVqi2mp/Sn",
@@ -186,7 +299,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "from on",
+        "gloss": "from",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/R",
@@ -218,7 +331,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "where",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -250,7 +363,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "are about to pass over",
+        "gloss": "are crossing",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVqrmpa",
@@ -266,7 +379,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -298,7 +411,7 @@
           "existing": "xm",
           "word": 1
         },
-        "gloss": "there towards",
+        "gloss": "to enter",
         "language": "he",
         "lemma": "שָׁם",
         "morph": "HD/Sd",
@@ -314,7 +427,7 @@
           "existing": "yrx",
           "word": 0
         },
-        "gloss": "to take possession of it",
+        "gloss": "and possess",
         "language": "he",
         "lemma": "יָרַשׁ",
         "morph": "HR/Vqc/Sp3fs",
@@ -346,7 +459,7 @@
           "existing": "2rk",
           "word": 1
         },
-        "gloss": "you will prolong !",
+        "gloss": "You will prolong",
         "language": "he",
         "lemma": "אָרַךְ",
         "morph": "HVhi2mp/Sn",
@@ -362,7 +475,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "days",
+        "gloss": "your days",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HNcmpa",
@@ -394,7 +507,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "but",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -426,7 +539,7 @@
           "existing": "xmd",
           "word": 0
         },
-        "gloss": "you will be destroyed !",
+        "gloss": "you will be destroyed",
         "language": "he",
         "lemma": "שָׁמַד",
         "morph": "HVNi2mp/Sn",

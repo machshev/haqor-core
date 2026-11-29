@@ -1,6 +1,35 @@
 {
   "book": 5,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Hear",
+        "position": 0
+      },
+      {
+        "gloss": "Israel",
+        "position": 1
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "is our God",
+        "position": 3
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 4
+      },
+      {
+        "gloss": "is one",
+        "position": 5
+      }
+    ],
+    "translation": "[Hear|0], [Israel|1]: [Yahweh|2] {[is|3]} [our God|3]; [Yahweh|4] {[is|5]} [one|5]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "hear",
+        "gloss": "Hear",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HVqv2ms",
@@ -26,7 +55,7 @@
           "existing": "yiceraa2eel",
           "word": 0
         },
-        "gloss": "O Israel",
+        "gloss": "Israel",
         "language": "he",
         "lemma": "יִשְׂרָאֵל",
         "morph": "HNp",
@@ -58,7 +87,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God our",
+        "gloss": "is our God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp1cp",

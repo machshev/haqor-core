@@ -1,6 +1,47 @@
 {
   "book": 5,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you shall keep",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the commandments of",
+        "position": 2
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 3
+      },
+      {
+        "gloss": "your God",
+        "position": 4
+      },
+      {
+        "gloss": "to walk",
+        "position": 5
+      },
+      {
+        "gloss": "in his ways",
+        "position": 6
+      },
+      {
+        "gloss": "and to fear",
+        "position": 7
+      },
+      {
+        "gloss": "him",
+        "position": 8
+      }
+    ],
+    "translation": "[And you shall keep|0] {([object|1])} [the commandments of|2] [Yahweh|3] [your God|4], [to walk|5] [in his ways|6] [and to fear|7] [him|8]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "and you will keep",
+        "gloss": "And you shall keep",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HC/Vqq2ms",
@@ -26,7 +67,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +115,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -90,7 +131,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "by walking",
+        "gloss": "to walk",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HR/Vqc",
@@ -106,7 +147,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "in ways his",
+        "gloss": "in his ways",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HR/Ncbpc/Sp3ms",
@@ -122,7 +163,7 @@
           "existing": "yr2",
           "word": 0
         },
-        "gloss": "and by fearing",
+        "gloss": "and to fear",
         "language": "he",
         "lemma": "יָרֵא",
         "morph": "HC/R/Vqc",
@@ -138,7 +179,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← him",
+        "gloss": "him",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3ms",

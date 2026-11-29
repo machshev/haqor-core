@@ -1,6 +1,83 @@
 {
   "book": 5,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And gave",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "our God",
+        "position": 2
+      },
+      {
+        "gloss": "into our hands",
+        "position": 3
+      },
+      {
+        "gloss": "also",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "Og",
+        "position": 6
+      },
+      {
+        "gloss": "the king of",
+        "position": 7
+      },
+      {
+        "gloss": "Bashan",
+        "position": 8
+      },
+      {
+        "gloss": "and",
+        "position": 9
+      },
+      {
+        "gloss": "all",
+        "position": 10
+      },
+      {
+        "gloss": "his people",
+        "position": 11
+      },
+      {
+        "gloss": "And we struck him down",
+        "position": 12
+      },
+      {
+        "gloss": "until",
+        "position": 13
+      },
+      {
+        "gloss": "not",
+        "position": 14
+      },
+      {
+        "gloss": "remained",
+        "position": 15
+      },
+      {
+        "gloss": "of his",
+        "position": 16
+      },
+      {
+        "gloss": "a survivor",
+        "position": 17
+      }
+    ],
+    "translation": "[And|0] [Yahweh|1] [our God|2] [also|4] [gave|0] {([object|5])} [Og|6], [the king of|7] [Bashan|8], [and|9] [all|10] [his people|11] [into our hands|3]. [And we struck him down|12] [until|13] [not|14] [a survivor|17] [of his|16] [remained|15]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and he gave",
+        "gloss": "And gave",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqw3ms",
@@ -42,7 +119,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God our",
+        "gloss": "our God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp1cp",
@@ -58,7 +135,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "in hand our",
+        "gloss": "into our hands",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc/Sp1cp",
@@ -90,7 +167,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -157,7 +234,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -189,7 +266,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people his",
+        "gloss": "his people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsc/Sp3ms",
@@ -205,7 +282,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "and we struck down him",
+        "gloss": "And we struck him down",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HC/Vhw1cp/Sp3ms",
@@ -253,7 +330,7 @@
           "existing": "x2r",
           "word": 0
         },
-        "gloss": "he had left",
+        "gloss": "remained",
         "language": "he",
         "lemma": "שָׁאַר",
         "morph": "HVhp3ms",
@@ -269,7 +346,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to him",
+        "gloss": "of his",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",

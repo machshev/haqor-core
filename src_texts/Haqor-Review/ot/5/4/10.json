@@ -1,6 +1,135 @@
 {
   "book": 5,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The day",
+        "position": 0
+      },
+      {
+        "gloss": "that",
+        "position": 1
+      },
+      {
+        "gloss": "you stood",
+        "position": 2
+      },
+      {
+        "gloss": "before",
+        "position": 3
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 4
+      },
+      {
+        "gloss": "your God",
+        "position": 5
+      },
+      {
+        "gloss": "at Horeb",
+        "position": 6
+      },
+      {
+        "gloss": "when said",
+        "position": 7
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 8
+      },
+      {
+        "gloss": "to me",
+        "position": 9
+      },
+      {
+        "gloss": "Assemble",
+        "position": 10
+      },
+      {
+        "gloss": "for me",
+        "position": 11
+      },
+      {
+        "gloss": "object",
+        "position": 12
+      },
+      {
+        "gloss": "the people",
+        "position": 13
+      },
+      {
+        "gloss": "and I will make them hear",
+        "position": 14
+      },
+      {
+        "gloss": "object",
+        "position": 15
+      },
+      {
+        "gloss": "my words",
+        "position": 16
+      },
+      {
+        "gloss": "that",
+        "position": 17
+      },
+      {
+        "gloss": "they will learn",
+        "position": 18
+      },
+      {
+        "gloss": "to fear",
+        "position": 19
+      },
+      {
+        "gloss": "me",
+        "position": 20
+      },
+      {
+        "gloss": "all",
+        "position": 21
+      },
+      {
+        "gloss": "the days",
+        "position": 22
+      },
+      {
+        "gloss": "that",
+        "position": 23
+      },
+      {
+        "gloss": "they",
+        "position": 24
+      },
+      {
+        "gloss": "live",
+        "position": 25
+      },
+      {
+        "gloss": "on",
+        "position": 26
+      },
+      {
+        "gloss": "the earth",
+        "position": 27
+      },
+      {
+        "gloss": "and",
+        "position": 28
+      },
+      {
+        "gloss": "their sons",
+        "position": 29
+      },
+      {
+        "gloss": "may teach",
+        "position": 30
+      }
+    ],
+    "translation": "{[The|0]} [day|0] [that|1] [you stood|2] [before|3] [Yahweh|4] [your God|5] [at Horeb|6], [when|7] [Yahweh|8] [said|7] [to me|9], ‘[Assemble|10] [for me|11] {([object|12])} [the people|13], [and I will make them hear|14] {([object|15])} [my words|16], [that|17] [they will learn|18] [to fear|19] [me|20] [all|21] [the days|22] [that|23] [they|24] [live|25] [on|26] [the earth|27] [and|28] [may teach|30] [their sons|29].’"
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +139,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "the day",
+        "gloss": "The day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HNcmsa",
@@ -26,7 +155,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "when",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -90,7 +219,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -170,7 +299,7 @@
           "existing": "qhl",
           "word": 1
         },
-        "gloss": "assemble",
+        "gloss": "Assemble",
         "language": "he",
         "lemma": "קָהַל",
         "morph": "HVhv2ms",
@@ -186,7 +315,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to me",
+        "gloss": "for me",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp1cs",
@@ -202,7 +331,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -234,7 +363,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "so I may make hear them",
+        "gloss": "and I will make them hear",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HC/Vhi1cs/Sp3mp",
@@ -250,7 +379,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -266,7 +395,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "words my",
+        "gloss": "my words",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmpc/Sp1cs",
@@ -298,7 +427,7 @@
           "existing": "lmd",
           "word": 0
         },
-        "gloss": "they will learn !",
+        "gloss": "they will learn",
         "language": "he",
         "lemma": "לָמַד",
         "morph": "HVqi3mp/Sn",
@@ -330,7 +459,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← me",
+        "gloss": "me",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp1cs",
@@ -378,7 +507,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -410,7 +539,7 @@
           "existing": "7yh",
           "word": 0
         },
-        "gloss": "will be alive",
+        "gloss": "live",
         "language": "he",
         "lemma": "חַי",
         "morph": "HAampa",
@@ -442,7 +571,7 @@
           "existing": "2dm",
           "word": 1
         },
-        "gloss": "the land",
+        "gloss": "the earth",
         "language": "he",
         "lemma": "אֲדָמָה",
         "morph": "HTd/Ncfsa",
@@ -458,7 +587,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -474,7 +603,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "children their",
+        "gloss": "their sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc/Sp3mp",
@@ -490,7 +619,7 @@
           "existing": "lmd",
           "word": 0
         },
-        "gloss": "they will teach !",
+        "gloss": "may teach",
         "language": "he",
         "lemma": "לָמַד",
         "morph": "HVpi3mp/Sn",

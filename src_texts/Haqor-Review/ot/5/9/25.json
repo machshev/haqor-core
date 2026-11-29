@@ -1,6 +1,75 @@
 {
   "book": 5,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I prostrated myself",
+        "position": 0
+      },
+      {
+        "gloss": "before",
+        "position": 1
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "forty",
+        "position": 4
+      },
+      {
+        "gloss": "days",
+        "position": 5
+      },
+      {
+        "gloss": "and",
+        "position": 6
+      },
+      {
+        "gloss": "forty",
+        "position": 7
+      },
+      {
+        "gloss": "nights",
+        "position": 8
+      },
+      {
+        "gloss": "during which",
+        "position": 9
+      },
+      {
+        "gloss": "I lay prostrate",
+        "position": 10
+      },
+      {
+        "gloss": "because",
+        "position": 11
+      },
+      {
+        "gloss": "had said",
+        "position": 12
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 13
+      },
+      {
+        "gloss": "to destroy",
+        "position": 14
+      },
+      {
+        "gloss": "you",
+        "position": 15
+      }
+    ],
+    "translation": "[And I prostrated myself|0] [before|1] [Yahweh|2] {([object|3])} [forty|4] [days|5] [and|6] [forty|7] [nights|8], [during which|9] [I lay prostrate|10], [because|11] [Yahweh|13] [had said|12] [to destroy|14] [you|15]."
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "npl",
           "word": 0
         },
-        "gloss": "and I prostrated myself",
+        "gloss": "And I prostrated myself",
         "language": "he",
         "lemma": "נָפַל",
         "morph": "HC/Vtw1cs",
@@ -58,7 +127,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +143,7 @@
           "existing": "rb3",
           "word": 1
         },
-        "gloss": "the forty",
+        "gloss": "forty",
         "language": "he",
         "lemma": "אַרְבָּעִים",
         "morph": "HAcbpa",
@@ -90,7 +159,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "the days",
+        "gloss": "days",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmsa",
@@ -106,7 +175,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -122,7 +191,7 @@
           "existing": "rb3",
           "word": 1
         },
-        "gloss": "the forty",
+        "gloss": "forty",
         "language": "he",
         "lemma": "אַרְבָּעִים",
         "morph": "HAcbpa",
@@ -138,7 +207,7 @@
           "existing": "lyl",
           "word": 0
         },
-        "gloss": "the nights",
+        "gloss": "nights",
         "language": "he",
         "lemma": "לַיְלָה",
         "morph": "HTd/Ncmsa",
@@ -154,7 +223,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "during which",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -170,7 +239,7 @@
           "existing": "npl",
           "word": 0
         },
-        "gloss": "I prostrated myself",
+        "gloss": "I lay prostrate",
         "language": "he",
         "lemma": "נָפַל",
         "morph": "HVtp1cs",
@@ -186,7 +255,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "because",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -202,7 +271,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "he had said",
+        "gloss": "had said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -250,7 +319,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2mp",

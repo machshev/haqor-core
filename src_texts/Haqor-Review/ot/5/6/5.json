@@ -1,6 +1,51 @@
 {
   "book": 5,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you shall love",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "your God",
+        "position": 3
+      },
+      {
+        "gloss": "with all",
+        "position": 4
+      },
+      {
+        "gloss": "your heart",
+        "position": 5
+      },
+      {
+        "gloss": "and with all",
+        "position": 6
+      },
+      {
+        "gloss": "your soul",
+        "position": 7
+      },
+      {
+        "gloss": "and with all",
+        "position": 8
+      },
+      {
+        "gloss": "your strength",
+        "position": 9
+      }
+    ],
+    "translation": "[And you shall love|0] {([object|1])} [Yahweh|2] [your God|3] [with all|4] [your heart|5] [and with all|6] [your soul|7] [and with all|8] [your strength|9]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "2hb",
           "word": 0
         },
-        "gloss": "and you will love",
+        "gloss": "And you shall love",
         "language": "he",
         "lemma": "אָהֵב",
         "morph": "HC/Vqq2ms",
@@ -26,7 +71,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +103,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -90,7 +135,7 @@
           "existing": "lbb",
           "word": 1
         },
-        "gloss": "heart your",
+        "gloss": "your heart",
         "language": "he",
         "lemma": "לֵבָב",
         "morph": "HNcmsc/Sp2ms",
@@ -122,7 +167,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "being your",
+        "gloss": "your soul",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsc/Sp2ms",
@@ -154,7 +199,7 @@
           "existing": "m2d",
           "word": 0
         },
-        "gloss": "strength your",
+        "gloss": "your strength",
         "language": "he",
         "lemma": "מְאֹד",
         "morph": "HNcmsc/Sp2ms",

@@ -1,6 +1,51 @@
 {
   "book": 5,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "object",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "your God",
+        "position": 2
+      },
+      {
+        "gloss": "you shall fear",
+        "position": 3
+      },
+      {
+        "gloss": "him",
+        "position": 4
+      },
+      {
+        "gloss": "you shall serve",
+        "position": 5
+      },
+      {
+        "gloss": "and to him",
+        "position": 6
+      },
+      {
+        "gloss": "you shall cling",
+        "position": 7
+      },
+      {
+        "gloss": "and by his name",
+        "position": 8
+      },
+      {
+        "gloss": "you shall swear",
+        "position": 9
+      }
+    ],
+    "translation": "{([object|0])} [Yahweh|1] [your God|2] [you shall fear|3], [him|4] [you shall serve|5], [and to him|6] [you shall cling|7], [and by his name|8] [you shall swear|9]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +87,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -58,7 +103,7 @@
           "existing": "yr2",
           "word": 0
         },
-        "gloss": "you will fear",
+        "gloss": "you shall fear",
         "language": "he",
         "lemma": "יָרֵא",
         "morph": "HVqi2ms",
@@ -74,7 +119,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← him",
+        "gloss": "him",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3ms",
@@ -90,7 +135,7 @@
           "existing": "3bd",
           "word": 1
         },
-        "gloss": "you will serve",
+        "gloss": "you shall serve",
         "language": "he",
         "lemma": "עָבַד",
         "morph": "HVqi2ms",
@@ -122,7 +167,7 @@
           "existing": "dbq",
           "word": 0
         },
-        "gloss": "you will cleave",
+        "gloss": "you shall cling",
         "language": "he",
         "lemma": "דָּבַק",
         "morph": "HVqi2ms",
@@ -138,7 +183,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "and in name his",
+        "gloss": "and by his name",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HC/R/Ncmsc/Sp3ms",
@@ -154,7 +199,7 @@
           "existing": "xb3",
           "word": 1
         },
-        "gloss": "you will swear oaths",
+        "gloss": "you shall swear",
         "language": "he",
         "lemma": "שָׁבַע",
         "morph": "HVNi2ms",

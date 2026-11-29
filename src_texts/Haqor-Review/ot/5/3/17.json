@@ -1,6 +1,63 @@
 {
   "book": 5,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and the Arabah",
+        "position": 0
+      },
+      {
+        "gloss": "and the Jordan",
+        "position": 1
+      },
+      {
+        "gloss": "as a border",
+        "position": 2
+      },
+      {
+        "gloss": "from Chinnereth",
+        "position": 3
+      },
+      {
+        "gloss": "and to",
+        "position": 4
+      },
+      {
+        "gloss": "the Sea of",
+        "position": 5
+      },
+      {
+        "gloss": "the Arabah",
+        "position": 6
+      },
+      {
+        "gloss": "Sea",
+        "position": 7
+      },
+      {
+        "gloss": "the Salt",
+        "position": 8
+      },
+      {
+        "gloss": "under",
+        "position": 9
+      },
+      {
+        "gloss": "the slopes of",
+        "position": 10
+      },
+      {
+        "gloss": "the Pisgah",
+        "position": 11
+      },
+      {
+        "gloss": "eastward",
+        "position": 12
+      }
+    ],
+    "translation": "[and the Arabah|0], [and the Jordan|1] {[as|2]} [a border|2], [from Chinnereth|3] [and to|4] [the Sea of|5] [the Arabah|6]” ([the Salt|8] [Sea|7]) “[under|9] [the slopes of|10] [the Pisgah|11] [eastward|12]."
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -42,7 +99,7 @@
           "existing": "gbl",
           "word": 0
         },
-        "gloss": "and a border",
+        "gloss": "as a border",
         "language": "he",
         "lemma": "גְּבוּל",
         "morph": "HC/Ncmsa",
@@ -58,7 +115,7 @@
           "existing": "knr",
           "word": 1
         },
-        "gloss": "from Kinnereth",
+        "gloss": "from Chinnereth",
         "language": "he",
         "lemma": "כִּנֶּרֶת",
         "morph": "HR/Np",
@@ -90,7 +147,7 @@
           "existing": "ymm",
           "word": 0
         },
-        "gloss": "the sea of",
+        "gloss": "the Sea of",
         "language": "he",
         "lemma": "יָם",
         "morph": "HNcmsc",
@@ -122,7 +179,7 @@
           "existing": "ymm",
           "word": 0
         },
-        "gloss": "the Sea of",
+        "gloss": "Sea",
         "language": "he",
         "lemma": "יָם",
         "morph": "HNcmsc",
@@ -138,7 +195,7 @@
           "existing": "ml7",
           "word": 0
         },
-        "gloss": "Salt",
+        "gloss": "the Salt",
         "language": "he",
         "lemma": "מֶלַח",
         "morph": "HTd/Ncmsa",
@@ -188,7 +245,7 @@
           "existing": "psg",
           "word": 1
         },
-        "gloss": "Pisgah",
+        "gloss": "the Pisgah",
         "language": "he",
         "lemma": "פִּסְגָּה",
         "morph": "HTd/Np",
@@ -204,7 +261,7 @@
           "existing": "zr7",
           "word": 0
         },
-        "gloss": "east -ward",
+        "gloss": "eastward",
         "language": "he",
         "lemma": "מִזְרָח",
         "morph": "HNcmsa/Sd",

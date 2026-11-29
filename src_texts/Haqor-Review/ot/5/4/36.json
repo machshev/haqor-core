@@ -1,6 +1,75 @@
 {
   "book": 5,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "From",
+        "position": 0
+      },
+      {
+        "gloss": "the heavens",
+        "position": 1
+      },
+      {
+        "gloss": "he caused you to hear",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "his voice",
+        "position": 4
+      },
+      {
+        "gloss": "to instruct you",
+        "position": 5
+      },
+      {
+        "gloss": "And on",
+        "position": 6
+      },
+      {
+        "gloss": "the earth",
+        "position": 7
+      },
+      {
+        "gloss": "he caused you to see",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "his fire",
+        "position": 10
+      },
+      {
+        "gloss": "great",
+        "position": 11
+      },
+      {
+        "gloss": "and his words",
+        "position": 12
+      },
+      {
+        "gloss": "you heard",
+        "position": 13
+      },
+      {
+        "gloss": "from the midst of",
+        "position": 14
+      },
+      {
+        "gloss": "the fire",
+        "position": 15
+      }
+    ],
+    "translation": "[From|0] [the heavens|1] [he caused you to hear|2] {([object|3])} [his voice|4], [to instruct you|5]. [And on|6] [the earth|7] [he caused you to see|8] {([object|9])} [his|10] [great|11] [fire|10], [and|12] [you heard|13] [his words|12] [from the midst of|14] [the fire|15]."
+  },
   "source": "ot",
   "verse": 36,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "from",
+        "gloss": "From",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR",
@@ -42,7 +111,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "he caused to hear you",
+        "gloss": "he caused you to hear",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HVhp3ms/Sp2ms",
@@ -58,7 +127,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +143,7 @@
           "existing": "qwl",
           "word": 0
         },
-        "gloss": "voice his",
+        "gloss": "his voice",
         "language": "he",
         "lemma": "קוֹל",
         "morph": "HNcmsc/Sp3ms",
@@ -90,7 +159,7 @@
           "existing": "ysr",
           "word": 1
         },
-        "gloss": "to discipline you",
+        "gloss": "to instruct you",
         "language": "he",
         "lemma": "יָסַר",
         "morph": "HR/Vpc/Sp2ms",
@@ -106,7 +175,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "and on",
+        "gloss": "And on",
         "language": "he",
         "lemma": "עַל",
         "morph": "HC/R",
@@ -138,7 +207,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "he showed you",
+        "gloss": "he caused you to see",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HVhp3ms/Sp2ms",
@@ -154,7 +223,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -170,7 +239,7 @@
           "existing": "2xh",
           "word": 0
         },
-        "gloss": "fire his",
+        "gloss": "his fire",
         "language": "he",
         "lemma": "אֵשׁ",
         "morph": "HNcbsc/Sp3ms",
@@ -202,7 +271,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "and words his",
+        "gloss": "and his words",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HC/Ncmpc/Sp3ms",
@@ -234,7 +303,7 @@
           "existing": "twk",
           "word": 0
         },
-        "gloss": "from the middle of",
+        "gloss": "from the midst of",
         "language": "he",
         "lemma": "תָּוֶךְ",
         "morph": "HR/Ncmsc",

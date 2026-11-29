@@ -1,6 +1,35 @@
 {
   "book": 5,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "How",
+        "position": 0
+      },
+      {
+        "gloss": "will I carry",
+        "position": 1
+      },
+      {
+        "gloss": "by myself",
+        "position": 2
+      },
+      {
+        "gloss": "your loads",
+        "position": 3
+      },
+      {
+        "gloss": "and your burdens",
+        "position": 4
+      },
+      {
+        "gloss": "and your disputes",
+        "position": 5
+      }
+    ],
+    "translation": "[How|0] [will I carry|1] [by myself|2] [your loads|3] [and your burdens|4] [and your disputes|5]?"
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "2yk",
           "word": 1
         },
-        "gloss": "how?",
+        "gloss": "How",
         "language": "he",
         "lemma": "אֵיכָה",
         "morph": "HTi",
@@ -26,7 +55,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "will I bear",
+        "gloss": "will I carry",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqi1cs",
@@ -42,7 +71,7 @@
           "existing": "bdd",
           "word": 0
         },
-        "gloss": "to alone me",
+        "gloss": "by myself",
         "language": "he",
         "lemma": "בַּד",
         "morph": "HR/Ncmsc/Sp1cs",
@@ -60,7 +89,7 @@
           },
           "word": 0
         },
-        "gloss": "burden your",
+        "gloss": "your loads",
         "language": "he",
         "lemma": "טֹרַח",
         "morph": "HNcmsc/Sp2mp",
@@ -76,7 +105,7 @@
           "existing": "nc2",
           "word": 2
         },
-        "gloss": "and burden your",
+        "gloss": "and your burdens",
         "language": "he",
         "lemma": "מַשָּׂא",
         "morph": "HC/Ncmsc/Sp2mp",
@@ -92,7 +121,7 @@
           "existing": "ryb",
           "word": 1
         },
-        "gloss": "and disputes your",
+        "gloss": "and your disputes",
         "language": "he",
         "lemma": "רִיב",
         "morph": "HC/Ncbsc/Sp2mp",

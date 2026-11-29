@@ -1,6 +1,79 @@
 {
   "book": 5,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And said",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "to me",
+        "position": 2
+      },
+      {
+        "gloss": "Get up",
+        "position": 3
+      },
+      {
+        "gloss": "go",
+        "position": 4
+      },
+      {
+        "gloss": "on your journey",
+        "position": 5
+      },
+      {
+        "gloss": "ahead of",
+        "position": 6
+      },
+      {
+        "gloss": "the people",
+        "position": 7
+      },
+      {
+        "gloss": "And they will go in",
+        "position": 8
+      },
+      {
+        "gloss": "and possess",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "the land",
+        "position": 11
+      },
+      {
+        "gloss": "that",
+        "position": 12
+      },
+      {
+        "gloss": "I swore to",
+        "position": 13
+      },
+      {
+        "gloss": "their fathers",
+        "position": 14
+      },
+      {
+        "gloss": "to give",
+        "position": 15
+      },
+      {
+        "gloss": "to them",
+        "position": 16
+      }
+    ],
+    "translation": "[And|0] [Yahweh|1] [said|0] [to me|2], ‘[Get up|3], [go|4] [on|5] {[your|5]} [journey|5] [ahead of|6] [the people|7]. [And they will go in|8] [and possess|9] {([object|10])} [the land|11] [that|12] [I swore to|13] [their fathers|14] [to give|15] [to them|16].’"
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -58,7 +131,7 @@
           "existing": "qwm",
           "word": 0
         },
-        "gloss": "arise",
+        "gloss": "Get up",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HVqv2ms",
@@ -90,7 +163,7 @@
           "existing": "ns3",
           "word": 1
         },
-        "gloss": "to journeying",
+        "gloss": "on your journey",
         "language": "he",
         "lemma": "מַסַּע",
         "morph": "HR/Ncmsa",
@@ -106,7 +179,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "before",
+        "gloss": "ahead of",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc",
@@ -138,7 +211,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "so they may go",
+        "gloss": "And they will go in",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqj3mp",
@@ -154,7 +227,7 @@
           "existing": "yrx",
           "word": 0
         },
-        "gloss": "and they may take possession of",
+        "gloss": "and possess",
         "language": "he",
         "lemma": "יָרַשׁ",
         "morph": "HC/Vqj3mp",
@@ -170,7 +243,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -202,7 +275,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -218,7 +291,7 @@
           "existing": "xb3",
           "word": 1
         },
-        "gloss": "I swore",
+        "gloss": "I swore to",
         "language": "he",
         "lemma": "שָׁבַע",
         "morph": "HVNp1cs",
@@ -234,7 +307,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "to ancestors their",
+        "gloss": "their fathers",
         "language": "he",
         "lemma": "אָב",
         "morph": "HR/Ncmpc/Sp3mp",

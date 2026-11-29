@@ -1,6 +1,59 @@
 {
   "book": 5,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you will search for",
+        "position": 0
+      },
+      {
+        "gloss": "from there",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 3
+      },
+      {
+        "gloss": "your God",
+        "position": 4
+      },
+      {
+        "gloss": "and you will find him",
+        "position": 5
+      },
+      {
+        "gloss": "when",
+        "position": 6
+      },
+      {
+        "gloss": "you seek him",
+        "position": 7
+      },
+      {
+        "gloss": "with all",
+        "position": 8
+      },
+      {
+        "gloss": "your heart",
+        "position": 9
+      },
+      {
+        "gloss": "and with all",
+        "position": 10
+      },
+      {
+        "gloss": "your soul",
+        "position": 11
+      }
+    ],
+    "translation": "[And|0] [from there|1] [you will search for|0] {([object|2])} [Yahweh|3] [your God|4], [and you will find|5] {[him|5]} [when|6] [you seek him|7] [with all|8] [your heart|9] [and with all|10] [your soul|11]."
+  },
   "source": "ot",
   "verse": 29,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "bqx",
           "word": 0
         },
-        "gloss": "and you will seek",
+        "gloss": "And you will search for",
         "language": "he",
         "lemma": "בָּקַשׁ",
         "morph": "HC/Vpq2mp",
@@ -42,7 +95,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +127,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -106,7 +159,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "when",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -122,7 +175,7 @@
           "existing": "drx",
           "word": 0
         },
-        "gloss": "you will seek him",
+        "gloss": "you seek him",
         "language": "he",
         "lemma": "דָּרַשׁ",
         "morph": "HVqi2ms/Sp3ms",
@@ -154,7 +207,7 @@
           "existing": "lbb",
           "word": 1
         },
-        "gloss": "heart your",
+        "gloss": "your heart",
         "language": "he",
         "lemma": "לֵבָב",
         "morph": "HNcmsc/Sp2ms",
@@ -186,7 +239,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "being your",
+        "gloss": "your soul",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsc/Sp2ms",

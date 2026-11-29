@@ -1,6 +1,95 @@
 {
   "book": 5,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you shall consume",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "all",
+        "position": 2
+      },
+      {
+        "gloss": "the peoples",
+        "position": 3
+      },
+      {
+        "gloss": "whom",
+        "position": 4
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 5
+      },
+      {
+        "gloss": "your God",
+        "position": 6
+      },
+      {
+        "gloss": "will give",
+        "position": 7
+      },
+      {
+        "gloss": "to you",
+        "position": 8
+      },
+      {
+        "gloss": "not",
+        "position": 9
+      },
+      {
+        "gloss": "shall pity",
+        "position": 10
+      },
+      {
+        "gloss": "your eye",
+        "position": 11
+      },
+      {
+        "gloss": "them",
+        "position": 12
+      },
+      {
+        "gloss": "And not",
+        "position": 13
+      },
+      {
+        "gloss": "do serve",
+        "position": 14
+      },
+      {
+        "gloss": "object",
+        "position": 15
+      },
+      {
+        "gloss": "their gods",
+        "position": 16
+      },
+      {
+        "gloss": "for",
+        "position": 17
+      },
+      {
+        "gloss": "a snare",
+        "position": 18
+      },
+      {
+        "gloss": "it will be",
+        "position": 19
+      },
+      {
+        "gloss": "for you",
+        "position": 20
+      }
+    ],
+    "translation": "[And you shall consume|0] {([object|1])} [all|2] [the peoples|3] [whom|4] [Yahweh|5] [your God|6] [will give|7] [to you|8]; [your eye|11] [shall|10] [not|9] [pity|10] [them|12]. [And|13] [do|14] [not|13] [serve|14] {([object|15])} [their gods|16], [for|17] [it will be|19] [a snare|18] [for you|20]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "and you will consume",
+        "gloss": "And you shall consume",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HC/Vqq2ms",
@@ -26,7 +115,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +163,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "whom",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -106,7 +195,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -122,7 +211,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "is about to deliver up",
+        "gloss": "will give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqrmsa",
@@ -170,7 +259,7 @@
           "existing": "7ws",
           "word": 0
         },
-        "gloss": "it will look with pity",
+        "gloss": "shall pity",
         "language": "he",
         "lemma": "חוּס",
         "morph": "HVqi3fs",
@@ -186,7 +275,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "eye your",
+        "gloss": "your eye",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HNcbsc/Sp2ms",
@@ -202,7 +291,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on them",
+        "gloss": "them",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp3mp",
@@ -218,7 +307,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "And not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -234,7 +323,7 @@
           "existing": "3bd",
           "word": 1
         },
-        "gloss": "you will serve",
+        "gloss": "do serve",
         "language": "he",
         "lemma": "עָבַד",
         "morph": "HVqi2ms",
@@ -250,7 +339,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -266,7 +355,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "gods their",
+        "gloss": "their gods",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp3mp",
@@ -298,7 +387,7 @@
           "existing": "yqx",
           "word": 1
         },
-        "gloss": "will be a snare",
+        "gloss": "a snare",
         "language": "he",
         "lemma": "מוֹקֵשׁ",
         "morph": "HNcmsa",
@@ -314,7 +403,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "it",
+        "gloss": "it will be",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -330,7 +419,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to you",
+        "gloss": "for you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2fs",

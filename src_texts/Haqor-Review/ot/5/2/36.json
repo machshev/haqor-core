@@ -1,6 +1,103 @@
 {
   "book": 5,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "From Aroer",
+        "position": 0
+      },
+      {
+        "gloss": "which",
+        "position": 1
+      },
+      {
+        "gloss": "is on",
+        "position": 2
+      },
+      {
+        "gloss": "the bank of",
+        "position": 3
+      },
+      {
+        "gloss": "the wadi of",
+        "position": 4
+      },
+      {
+        "gloss": "Arnon",
+        "position": 5
+      },
+      {
+        "gloss": "and from the city",
+        "position": 6
+      },
+      {
+        "gloss": "that",
+        "position": 7
+      },
+      {
+        "gloss": "is in the valley",
+        "position": 8
+      },
+      {
+        "gloss": "and as far as",
+        "position": 9
+      },
+      {
+        "gloss": "Gilead",
+        "position": 10
+      },
+      {
+        "gloss": "not",
+        "position": 11
+      },
+      {
+        "gloss": "there was",
+        "position": 12
+      },
+      {
+        "gloss": "a city",
+        "position": 13
+      },
+      {
+        "gloss": "that",
+        "position": 14
+      },
+      {
+        "gloss": "was too high",
+        "position": 15
+      },
+      {
+        "gloss": "for us",
+        "position": 16
+      },
+      {
+        "gloss": "object",
+        "position": 17
+      },
+      {
+        "gloss": "them all",
+        "position": 18
+      },
+      {
+        "gloss": "delivered",
+        "position": 19
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 20
+      },
+      {
+        "gloss": "our God",
+        "position": 21
+      },
+      {
+        "gloss": "into our power",
+        "position": 22
+      }
+    ],
+    "translation": "[From Aroer|0], [which|1] {[is|2]} [on|2] [the bank of|3] [the wadi of|4] [Arnon|5], [and|6] {[from|6]} [the city|6] [that|7] {[is|8]} [in the valley|8], [and as far as|9] [Gilead|10], [there was|12] [not|11] [a city|13] [that|14] {[was|15]} [too high|15] [for us|16]. [Yahweh|20] [our God|21] [delivered|19] {([object|17])} [them all|18] [into our power|22]."
+  },
   "source": "ot",
   "verse": 36,
   "words": [
@@ -12,7 +109,7 @@
           },
           "word": 0
         },
-        "gloss": "from Aroer",
+        "gloss": "From Aroer",
         "language": "he",
         "lemma": "עֲרֹעֵר",
         "morph": "HR/Np",
@@ -61,7 +158,7 @@
           "existing": "cph",
           "word": 0
         },
-        "gloss": "the edge of",
+        "gloss": "the bank of",
         "language": "he",
         "lemma": "שָׂפָה",
         "morph": "HNcfsc",
@@ -112,7 +209,7 @@
           "existing": "3yr",
           "word": 0
         },
-        "gloss": "and the city",
+        "gloss": "and from the city",
         "language": "he",
         "lemma": "עִיר",
         "morph": "HC/Td/Ncfsa",
@@ -128,7 +225,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -144,7 +241,7 @@
           "existing": "n7l",
           "word": 1
         },
-        "gloss": "is in the wadi",
+        "gloss": "is in the valley",
         "language": "he",
         "lemma": "נַחַל",
         "morph": "HRd/Ncmsa",
@@ -160,7 +257,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "and to",
+        "gloss": "and as far as",
         "language": "he",
         "lemma": "עַד",
         "morph": "HC/R",
@@ -208,7 +305,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it was",
+        "gloss": "there was",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3fs",
@@ -224,7 +321,7 @@
           "existing": "qrh",
           "word": 0
         },
-        "gloss": "a town",
+        "gloss": "a city",
         "language": "he",
         "lemma": "קִרְיָה",
         "morph": "HNcfsa",
@@ -240,7 +337,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -256,7 +353,7 @@
           "existing": "cgb",
           "word": 0
         },
-        "gloss": "it was too high",
+        "gloss": "was too high",
         "language": "he",
         "lemma": "שָׂגַב",
         "morph": "HVqp3fs",
@@ -288,7 +385,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -304,7 +401,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "every one",
+        "gloss": "them all",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HTd/Ncmsa",
@@ -320,7 +417,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "he delivered up",
+        "gloss": "delivered",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqp3ms",
@@ -352,7 +449,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God our",
+        "gloss": "our God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp1cp",
@@ -368,7 +465,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "before us",
+        "gloss": "into our power",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc/Sp1cp",

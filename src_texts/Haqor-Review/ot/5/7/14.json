@@ -1,6 +1,51 @@
 {
   "book": 5,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "blessed",
+        "position": 0
+      },
+      {
+        "gloss": "You will be",
+        "position": 1
+      },
+      {
+        "gloss": "more than all",
+        "position": 2
+      },
+      {
+        "gloss": "the peoples",
+        "position": 3
+      },
+      {
+        "gloss": "not",
+        "position": 4
+      },
+      {
+        "gloss": "There will be",
+        "position": 5
+      },
+      {
+        "gloss": "among you",
+        "position": 6
+      },
+      {
+        "gloss": "a barren male",
+        "position": 7
+      },
+      {
+        "gloss": "or a barren female",
+        "position": 8
+      },
+      {
+        "gloss": "or among your cattle",
+        "position": 9
+      }
+    ],
+    "translation": "[You will be|1] [blessed|0] [more than all|2] [the peoples|3]. [There will|5] [not|4] [be|5] [a barren male|7] [or a barren female|8] [among you|6] [or among your cattle|9]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -26,7 +71,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "you will be",
+        "gloss": "You will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi2ms",
@@ -90,7 +135,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "he will be",
+        "gloss": "There will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -122,7 +167,7 @@
           "existing": "3qr",
           "word": 0
         },
-        "gloss": "a sterile male",
+        "gloss": "a barren male",
         "language": "he",
         "lemma": "עָקָר",
         "morph": "HAamsa",
@@ -138,7 +183,7 @@
           "existing": "3qr",
           "word": 0
         },
-        "gloss": "and a barren female",
+        "gloss": "or a barren female",
         "language": "he",
         "lemma": "עָקָר",
         "morph": "HC/Aafsa",
@@ -154,7 +199,7 @@
           "existing": "bhm",
           "word": 0
         },
-        "gloss": "and among livestock your",
+        "gloss": "or among your cattle",
         "language": "he",
         "lemma": "בְּהֵמָה",
         "morph": "HC/R/Ncfsc/Sp2ms",

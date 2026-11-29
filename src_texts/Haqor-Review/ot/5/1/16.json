@@ -1,6 +1,79 @@
 {
   "book": 5,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I commanded",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "your judges",
+        "position": 2
+      },
+      {
+        "gloss": "at time",
+        "position": 3
+      },
+      {
+        "gloss": "that",
+        "position": 4
+      },
+      {
+        "gloss": "saying",
+        "position": 5
+      },
+      {
+        "gloss": "Hear the cases",
+        "position": 6
+      },
+      {
+        "gloss": "between",
+        "position": 7
+      },
+      {
+        "gloss": "your brothers",
+        "position": 8
+      },
+      {
+        "gloss": "and judge",
+        "position": 9
+      },
+      {
+        "gloss": "fairly",
+        "position": 10
+      },
+      {
+        "gloss": "between",
+        "position": 11
+      },
+      {
+        "gloss": "a man",
+        "position": 12
+      },
+      {
+        "gloss": "and",
+        "position": 13
+      },
+      {
+        "gloss": "his fellow Israelite",
+        "position": 14
+      },
+      {
+        "gloss": "or",
+        "position": 15
+      },
+      {
+        "gloss": "the foreigner living with him",
+        "position": 16
+      }
+    ],
+    "translation": "[And I commanded|0] {([object|1])} [your judges|2] [at|3] [that|4] [time|3], [saying|5], ‘[Hear the cases|6] [between|7] [your brothers|8], [and judge|9] [fairly|10] [between|11] [a man|12] [and|13] [his fellow Israelite|14] [or|15] [the foreigner living with him|16]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "and I commanded",
+        "gloss": "And I commanded",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HC/Vpw1cs",
@@ -26,7 +99,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +115,7 @@
           "existing": "xp6",
           "word": 1
         },
-        "gloss": "judges your",
+        "gloss": "your judges",
         "language": "he",
         "lemma": "שָׁפַט",
         "morph": "HVqrmpc/Sp2mp",
@@ -58,7 +131,7 @@
           "existing": "3nh",
           "word": 1
         },
-        "gloss": "at the time",
+        "gloss": "at time",
         "language": "he",
         "lemma": "עֵת",
         "morph": "HRd/Ncbsa",
@@ -106,7 +179,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "hear",
+        "gloss": "Hear the cases",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HVqa",
@@ -138,7 +211,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "countrymen your",
+        "gloss": "your brothers",
         "language": "he",
         "lemma": "אָח",
         "morph": "HNcmpc/Sp2mp",
@@ -154,7 +227,7 @@
           "existing": "xp6",
           "word": 1
         },
-        "gloss": "and you will judge",
+        "gloss": "and judge",
         "language": "he",
         "lemma": "שָׁפַט",
         "morph": "HC/Vqq2mp",
@@ -170,7 +243,7 @@
           "existing": "9dq",
           "word": 2
         },
-        "gloss": "righteousness",
+        "gloss": "fairly",
         "language": "he",
         "lemma": "צֶדֶק",
         "morph": "HNcmsa",
@@ -202,7 +275,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "anyone",
+        "gloss": "a man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -218,7 +291,7 @@
           "existing": "byn",
           "word": 0
         },
-        "gloss": "and between",
+        "gloss": "and",
         "language": "he",
         "lemma": "בַּיִן",
         "morph": "HC/R",
@@ -234,7 +307,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "countryman his",
+        "gloss": "his fellow Israelite",
         "language": "he",
         "lemma": "אָח",
         "morph": "HNcmsc/Sp3ms",
@@ -250,7 +323,7 @@
           "existing": "byn",
           "word": 0
         },
-        "gloss": "and between",
+        "gloss": "or",
         "language": "he",
         "lemma": "בַּיִן",
         "morph": "HC/R",
@@ -266,7 +339,7 @@
           "existing": "gwr",
           "word": 1
         },
-        "gloss": "sojourner his",
+        "gloss": "the foreigner living with him",
         "language": "he",
         "lemma": "גֵּר",
         "morph": "HNcmsc/Sp3ms",

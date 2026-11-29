@@ -1,6 +1,103 @@
 {
   "book": 5,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it will happen",
+        "position": 0
+      },
+      {
+        "gloss": "when",
+        "position": 1
+      },
+      {
+        "gloss": "brings you",
+        "position": 2
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 3
+      },
+      {
+        "gloss": "your God",
+        "position": 4
+      },
+      {
+        "gloss": "into",
+        "position": 5
+      },
+      {
+        "gloss": "the land",
+        "position": 6
+      },
+      {
+        "gloss": "that",
+        "position": 7
+      },
+      {
+        "gloss": "you",
+        "position": 8
+      },
+      {
+        "gloss": "are going",
+        "position": 9
+      },
+      {
+        "gloss": "in",
+        "position": 10
+      },
+      {
+        "gloss": "to possess",
+        "position": 11
+      },
+      {
+        "gloss": "that you will set",
+        "position": 12
+      },
+      {
+        "gloss": "object",
+        "position": 13
+      },
+      {
+        "gloss": "the blessing",
+        "position": 14
+      },
+      {
+        "gloss": "on",
+        "position": 15
+      },
+      {
+        "gloss": "Mount",
+        "position": 16
+      },
+      {
+        "gloss": "Gerizim",
+        "position": 17
+      },
+      {
+        "gloss": "and",
+        "position": 18
+      },
+      {
+        "gloss": "the curse",
+        "position": 19
+      },
+      {
+        "gloss": "on",
+        "position": 20
+      },
+      {
+        "gloss": "Mount",
+        "position": 21
+      },
+      {
+        "gloss": "Ebal",
+        "position": 22
+      }
+    ],
+    "translation": "[And it will happen|0], [when|1] [Yahweh|3] [your God|4] [brings you|2] [into|5] [the land|6] [that|7] [you|8] [are going|9] [in|10] [to possess|11], [that you will set|12] {([object|13])} [the blessing|14] [on|15] [Mount|16] [Gerizim|17] [and|18] [the curse|19] [on|20] [Mount|21] [Ebal|22]."
+  },
   "source": "ot",
   "verse": 29,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it will be",
+        "gloss": "And it will happen",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqq3ms",
@@ -26,7 +123,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "when",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -42,7 +139,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "he will bring you",
+        "gloss": "brings you",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVhi3ms/Sp2ms",
@@ -74,7 +171,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -122,7 +219,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "where",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -154,7 +251,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "are about to go",
+        "gloss": "are going",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqrmsa",
@@ -170,7 +267,7 @@
           "existing": "xm",
           "word": 1
         },
-        "gloss": "there towards",
+        "gloss": "in",
         "language": "he",
         "lemma": "שָׁם",
         "morph": "HD/Sd",
@@ -186,7 +283,7 @@
           "existing": "yrx",
           "word": 0
         },
-        "gloss": "to take possession of it",
+        "gloss": "to possess",
         "language": "he",
         "lemma": "יָרַשׁ",
         "morph": "HR/Vqc/Sp3fs",
@@ -202,7 +299,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and you will set",
+        "gloss": "that you will set",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqq2ms",
@@ -218,7 +315,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -266,7 +363,7 @@
           "existing": "hrr",
           "word": 0
         },
-        "gloss": "the mountain of",
+        "gloss": "Mount",
         "language": "he",
         "lemma": "הַר",
         "morph": "HNcmsc",
@@ -301,7 +398,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -349,7 +446,7 @@
           "existing": "hrr",
           "word": 0
         },
-        "gloss": "the mountain of",
+        "gloss": "Mount",
         "language": "he",
         "lemma": "הַר",
         "morph": "HNcmsc",
@@ -362,9 +459,7 @@
     {
       "analysis": {
         "entry": {
-          "draft": {
-            "article_id": "3ybl"
-          },
+          "existing": "3eeybaal",
           "word": 0
         },
         "gloss": "Ebal",

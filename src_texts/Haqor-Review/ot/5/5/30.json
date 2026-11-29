@@ -1,6 +1,35 @@
 {
   "book": 5,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Go",
+        "position": 0
+      },
+      {
+        "gloss": "say",
+        "position": 1
+      },
+      {
+        "gloss": "to them",
+        "position": 2
+      },
+      {
+        "gloss": "Return",
+        "position": 3
+      },
+      {
+        "gloss": "yourselves",
+        "position": 4
+      },
+      {
+        "gloss": "to your tents",
+        "position": 5
+      }
+    ],
+    "translation": "[Go|0] [say|1] [to them|2], “[Return|3] [yourselves|4] [to your tents|5].”"
+  },
   "source": "ot",
   "verse": 30,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "go",
+        "gloss": "Go",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqv2ms",
@@ -58,7 +87,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "return",
+        "gloss": "Return",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HVqv2mp",
@@ -90,7 +119,7 @@
           "existing": "2hl",
           "word": 0
         },
-        "gloss": "to tents your",
+        "gloss": "to your tents",
         "language": "he",
         "lemma": "אֹהֶל",
         "morph": "HR/Ncmpc/Sp2mp",
