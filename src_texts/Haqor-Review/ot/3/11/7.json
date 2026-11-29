@@ -1,6 +1,75 @@
 {
   "book": 3,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And",
+        "position": 0
+      },
+      {
+        "gloss": "the pig",
+        "position": 1
+      },
+      {
+        "gloss": "because",
+        "position": 2
+      },
+      {
+        "gloss": "has a divided",
+        "position": 3
+      },
+      {
+        "gloss": "hoof",
+        "position": 4
+      },
+      {
+        "gloss": "it",
+        "position": 5
+      },
+      {
+        "gloss": "that is split",
+        "position": 6
+      },
+      {
+        "gloss": "into two",
+        "position": 7
+      },
+      {
+        "gloss": "parts",
+        "position": 8
+      },
+      {
+        "gloss": "but it",
+        "position": 9
+      },
+      {
+        "gloss": "the cud",
+        "position": 10
+      },
+      {
+        "gloss": "not",
+        "position": 11
+      },
+      {
+        "gloss": "does chew",
+        "position": 12
+      },
+      {
+        "gloss": "is unclean",
+        "position": 13
+      },
+      {
+        "gloss": "it",
+        "position": 14
+      },
+      {
+        "gloss": "for you",
+        "position": 15
+      }
+    ],
+    "translation": "[And|0] [the pig|1], [because|2] [it|5] [has a divided|3] [hoof|4] [that is split|6] [into two|7] [parts|8] [but it|9] [does|12] [not|11] [chew|12] [the cud|10], [it|14] [is unclean|13] [for you|15]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "And",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -42,7 +111,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "because",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -58,7 +127,7 @@
           "existing": "prs",
           "word": 1
         },
-        "gloss": "is dividing in two",
+        "gloss": "has a divided",
         "language": "he",
         "lemma": "פָּרַס",
         "morph": "HVhrmsa",
@@ -74,7 +143,7 @@
           "existing": "prs",
           "word": 0
         },
-        "gloss": "a hoof",
+        "gloss": "hoof",
         "language": "he",
         "lemma": "פַּרְסָה",
         "morph": "HNcfsa",
@@ -108,7 +177,7 @@
           },
           "word": 1
         },
-        "gloss": "and is cleaving",
+        "gloss": "that is split",
         "language": "he",
         "lemma": "שָׁסַע",
         "morph": "HC/Vqrmsa",
@@ -126,7 +195,7 @@
           },
           "word": 0
         },
-        "gloss": "a cleft of",
+        "gloss": "into two",
         "language": "he",
         "lemma": "שֶׁסַע",
         "morph": "HNcmsc",
@@ -142,7 +211,7 @@
           "existing": "prs",
           "word": 0
         },
-        "gloss": "a hoof",
+        "gloss": "parts",
         "language": "he",
         "lemma": "פַּרְסָה",
         "morph": "HNcfsa",
@@ -158,7 +227,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "and it",
+        "gloss": "but it",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HC/Pp3ms",
@@ -174,7 +243,7 @@
           "existing": "grr",
           "word": 1
         },
-        "gloss": "cud",
+        "gloss": "the cud",
         "language": "he",
         "lemma": "גֵּרָה",
         "morph": "HNcfsa",
@@ -206,7 +275,7 @@
           "existing": "grr",
           "word": 0
         },
-        "gloss": "it ruminates",
+        "gloss": "does chew",
         "language": "he",
         "lemma": "גָּרַר",
         "morph": "HVNi3ms",
@@ -254,7 +323,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to you",
+        "gloss": "for you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2mp",

@@ -1,6 +1,51 @@
 {
   "book": 3,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "a man",
+        "position": 0
+      },
+      {
+        "gloss": "or",
+        "position": 1
+      },
+      {
+        "gloss": "a woman",
+        "position": 2
+      },
+      {
+        "gloss": "When",
+        "position": 3
+      },
+      {
+        "gloss": "has",
+        "position": 4
+      },
+      {
+        "gloss": "on the skin of",
+        "position": 5
+      },
+      {
+        "gloss": "the body",
+        "position": 6
+      },
+      {
+        "gloss": "bright spots",
+        "position": 7
+      },
+      {
+        "gloss": "spots",
+        "position": 8
+      },
+      {
+        "gloss": "white",
+        "position": 9
+      }
+    ],
+    "translation": "[When|3] [a man|0] [or|1] [a woman|2] [has|4] [bright spots|7] [on the skin of|5] [the body|6], [white|9] [spots|8],"
+  },
   "source": "ot",
   "verse": 38,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "and a man",
+        "gloss": "a man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HC/Ncmsa",
@@ -58,7 +103,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "When",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -74,7 +119,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will be",
+        "gloss": "has",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -106,7 +151,7 @@
           "existing": "bcr",
           "word": 0
         },
-        "gloss": "flesh their",
+        "gloss": "the body",
         "language": "he",
         "lemma": "בָּשָׂר",
         "morph": "HNcmsc/Sp3mp",
@@ -142,7 +187,7 @@
           },
           "word": 0
         },
-        "gloss": "bright spots",
+        "gloss": "spots",
         "language": "he",
         "lemma": "בַּהֶרֶת",
         "morph": "HNcfpa",

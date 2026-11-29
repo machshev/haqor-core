@@ -1,6 +1,47 @@
 {
   "book": 3,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "If",
+        "position": 0
+      },
+      {
+        "gloss": "at the edge",
+        "position": 1
+      },
+      {
+        "gloss": "of his forehead",
+        "position": 2
+      },
+      {
+        "gloss": "loses hair",
+        "position": 3
+      },
+      {
+        "gloss": "his head",
+        "position": 4
+      },
+      {
+        "gloss": "is bald in front",
+        "position": 5
+      },
+      {
+        "gloss": "he",
+        "position": 6
+      },
+      {
+        "gloss": "is clean",
+        "position": 7
+      },
+      {
+        "gloss": "He",
+        "position": 8
+      }
+    ],
+    "translation": "[If|0] [his head|4] [loses hair|3] [at the edge|1] [of his forehead|2], [he|6] [is bald in front|5]. [He|8] [is clean|7]."
+  },
   "source": "ot",
   "verse": 41,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "and if",
+        "gloss": "If",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC/C",
@@ -26,7 +67,7 @@
           "existing": "p2h",
           "word": 0
         },
-        "gloss": "from the side of",
+        "gloss": "at the edge",
         "language": "he",
         "lemma": "פֵּאָה",
         "morph": "HR/Ncfsc",
@@ -42,7 +83,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "face his",
+        "gloss": "of his forehead",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HNcbpc/Sp3ms",
@@ -60,7 +101,7 @@
           },
           "word": 0
         },
-        "gloss": "it will become bare",
+        "gloss": "loses hair",
         "language": "he",
         "lemma": "מָרַט",
         "morph": "HVNi3ms",
@@ -76,7 +117,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "head his",
+        "gloss": "his head",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HNcmsc/Sp3ms",
@@ -92,7 +133,7 @@
           "existing": "gb7",
           "word": 0
         },
-        "gloss": "is bald",
+        "gloss": "is bald in front",
         "language": "he",
         "lemma": "גִּבֵּחַ",
         "morph": "HNcmsa",
@@ -124,7 +165,7 @@
           "existing": "6hr",
           "word": 1
         },
-        "gloss": "is pure",
+        "gloss": "is clean",
         "language": "he",
         "lemma": "טָהוֹר",
         "morph": "HAamsa",
@@ -140,7 +181,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he",
+        "gloss": "He",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",

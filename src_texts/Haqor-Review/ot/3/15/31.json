@@ -1,6 +1,63 @@
 {
   "book": 3,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Thus you shall keep separate",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the sons of",
+        "position": 2
+      },
+      {
+        "gloss": "Israel",
+        "position": 3
+      },
+      {
+        "gloss": "from their uncleanness",
+        "position": 4
+      },
+      {
+        "gloss": "and not",
+        "position": 5
+      },
+      {
+        "gloss": "they will die",
+        "position": 6
+      },
+      {
+        "gloss": "by their uncleanness",
+        "position": 7
+      },
+      {
+        "gloss": "by their defiling",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "my Dwelling",
+        "position": 10
+      },
+      {
+        "gloss": "which",
+        "position": 11
+      },
+      {
+        "gloss": "is in their midst",
+        "position": 12
+      }
+    ],
+    "translation": "[Thus you shall keep separate|0] {([object|1])} [the sons of|2] [Israel|3] [from their uncleanness|4], [and|5] [they will|6] [not|5] [die|6] [by their uncleanness|7], [by their defiling|8] {([object|9])} [my Dwelling|10], [which|11] {[is|12]} [in their midst|12]."
+  },
   "source": "ot",
   "verse": 31,
   "words": [
@@ -12,7 +69,7 @@
           },
           "word": 2
         },
-        "gloss": "and you will keep separate",
+        "gloss": "Thus you shall keep separate",
         "language": "he",
         "lemma": "נָזַר",
         "morph": "HC/Vhq2mp",
@@ -28,7 +85,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -44,7 +101,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -76,7 +133,7 @@
           "existing": "6m2",
           "word": 2
         },
-        "gloss": "from uncleanness their",
+        "gloss": "from their uncleanness",
         "language": "he",
         "lemma": "טֻמְאָה",
         "morph": "HR/Ncfsc/Sp3mp",
@@ -124,7 +181,7 @@
           "existing": "6m2",
           "word": 2
         },
-        "gloss": "in uncleanness their",
+        "gloss": "by their uncleanness",
         "language": "he",
         "lemma": "טֻמְאָה",
         "morph": "HR/Ncfsc/Sp3mp",
@@ -140,7 +197,7 @@
           "existing": "6m2",
           "word": 0
         },
-        "gloss": "because make unclean they",
+        "gloss": "by their defiling",
         "language": "he",
         "lemma": "טָמֵא",
         "morph": "HR/Vpc/Sp3mp",
@@ -156,7 +213,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -172,7 +229,7 @@
           "existing": "xkn",
           "word": 1
         },
-        "gloss": "dwelling place my",
+        "gloss": "my Dwelling",
         "language": "he",
         "lemma": "מִשְׁכָּן",
         "morph": "HNcmsc/Sp1cs",
@@ -204,7 +261,7 @@
           "existing": "twk",
           "word": 0
         },
-        "gloss": "is among midst of them",
+        "gloss": "is in their midst",
         "language": "he",
         "lemma": "תָּוֶךְ",
         "morph": "HR/Ncmsc/Sp3mp",

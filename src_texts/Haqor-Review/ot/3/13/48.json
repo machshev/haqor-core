@@ -1,6 +1,59 @@
 {
   "book": 3,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "or",
+        "position": 0
+      },
+      {
+        "gloss": "in the warp",
+        "position": 1
+      },
+      {
+        "gloss": "or",
+        "position": 2
+      },
+      {
+        "gloss": "in the weft",
+        "position": 3
+      },
+      {
+        "gloss": "of the linen",
+        "position": 4
+      },
+      {
+        "gloss": "or of the wool",
+        "position": 5
+      },
+      {
+        "gloss": "or",
+        "position": 6
+      },
+      {
+        "gloss": "on leather",
+        "position": 7
+      },
+      {
+        "gloss": "or",
+        "position": 8
+      },
+      {
+        "gloss": "on any",
+        "position": 9
+      },
+      {
+        "gloss": "work of",
+        "position": 10
+      },
+      {
+        "gloss": "leather",
+        "position": 11
+      }
+    ],
+    "translation": "[or|0] [in the warp|1] [or|2] [in the weft|3] [of the linen|4] [or of the wool|5], [or|6] [on leather|7], [or|8] [on any|9] [work of|10] [leather|11],"
+  },
   "source": "ot",
   "verse": 48,
   "words": [
@@ -26,7 +79,7 @@
           "existing": "xth",
           "word": 6
         },
-        "gloss": "in warp",
+        "gloss": "in the warp",
         "language": "he",
         "lemma": "שְׁתִי",
         "morph": "HR/Ncmsa",
@@ -58,7 +111,7 @@
           "existing": "3rb",
           "word": 4
         },
-        "gloss": "in woof",
+        "gloss": "in the weft",
         "language": "he",
         "lemma": "עֵרֶב",
         "morph": "HR/Ncmsa",
@@ -95,7 +148,7 @@
           },
           "word": 0
         },
-        "gloss": "and of the wool",
+        "gloss": "or of the wool",
         "language": "he",
         "lemma": "צֶמֶר",
         "morph": "HC/Rd/Ncmsa",
@@ -127,7 +180,7 @@
           "existing": "3wr",
           "word": 1
         },
-        "gloss": "in a hide",
+        "gloss": "on leather",
         "language": "he",
         "lemma": "עוֹר",
         "morph": "HR/Ncmsa",
@@ -159,7 +212,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "in every",
+        "gloss": "on any",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -191,7 +244,7 @@
           "existing": "3wr",
           "word": 1
         },
-        "gloss": "hide",
+        "gloss": "leather",
         "language": "he",
         "lemma": "עוֹר",
         "morph": "HNcmsa",

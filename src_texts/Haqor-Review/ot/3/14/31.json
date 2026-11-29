@@ -1,6 +1,83 @@
 {
   "book": 3,
   "chapter": 14,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "object",
+        "position": 0
+      },
+      {
+        "gloss": "as",
+        "position": 1
+      },
+      {
+        "gloss": "allow",
+        "position": 2
+      },
+      {
+        "gloss": "his means",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "one",
+        "position": 5
+      },
+      {
+        "gloss": "as a sin offering",
+        "position": 6
+      },
+      {
+        "gloss": "and",
+        "position": 7
+      },
+      {
+        "gloss": "one",
+        "position": 8
+      },
+      {
+        "gloss": "as a burnt offering",
+        "position": 9
+      },
+      {
+        "gloss": "with",
+        "position": 10
+      },
+      {
+        "gloss": "the grain offering",
+        "position": 11
+      },
+      {
+        "gloss": "And shall make atonement",
+        "position": 12
+      },
+      {
+        "gloss": "the priest",
+        "position": 13
+      },
+      {
+        "gloss": "for",
+        "position": 14
+      },
+      {
+        "gloss": "the person being cleansed",
+        "position": 15
+      },
+      {
+        "gloss": "before",
+        "position": 16
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 17
+      }
+    ],
+    "translation": "{([object|0])} [as|1] [his means|3] [allow|2], {([object|4])} [one|5] {[as|6]} [a sin offering|6] [and|7] [one|8] {[as|9]} [a burnt offering|9], [with|10] [the grain offering|11]. [And|12] [the priest|13] [shall make atonement|12] [for|14] [the person being cleansed|15] [before|16] [Yahweh|17]."
+  },
   "source": "ot",
   "verse": 31,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -26,7 +103,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that which",
+        "gloss": "as",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -42,7 +119,7 @@
           "existing": "ncg",
           "word": 0
         },
-        "gloss": "it will reach",
+        "gloss": "allow",
         "language": "he",
         "lemma": "נָשַׂג",
         "morph": "HVhi3fs",
@@ -58,7 +135,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand his",
+        "gloss": "his means",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp3ms",
@@ -74,7 +151,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +167,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "the one bird",
+        "gloss": "one",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HTd/Acmsa",
@@ -106,7 +183,7 @@
           "existing": "762",
           "word": 0
         },
-        "gloss": "a sin offering",
+        "gloss": "as a sin offering",
         "language": "he",
         "lemma": "חַטָּאת",
         "morph": "HNcfsa",
@@ -122,7 +199,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -138,7 +215,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "the one",
+        "gloss": "one",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HTd/Acmsa",
@@ -154,7 +231,7 @@
           "existing": "3lh",
           "word": 2
         },
-        "gloss": "a burnt offering",
+        "gloss": "as a burnt offering",
         "language": "he",
         "lemma": "עֹלָה",
         "morph": "HNcfsa",
@@ -202,7 +279,7 @@
           "existing": "kpr",
           "word": 0
         },
-        "gloss": "and he will make atonement",
+        "gloss": "And shall make atonement",
         "language": "he",
         "lemma": "כִּפֶּר",
         "morph": "HC/Vpq3ms",
@@ -234,7 +311,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "for",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -250,7 +327,7 @@
           "existing": "6hr",
           "word": 0
         },
-        "gloss": "the one purifying himself",
+        "gloss": "the person being cleansed",
         "language": "he",
         "lemma": "טָהֵר",
         "morph": "HTd/Vtrmsa",

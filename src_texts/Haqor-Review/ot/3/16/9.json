@@ -1,6 +1,55 @@
 {
   "book": 3,
   "chapter": 16,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And shall present",
+        "position": 0
+      },
+      {
+        "gloss": "Aaron",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the goat",
+        "position": 3
+      },
+      {
+        "gloss": "which",
+        "position": 4
+      },
+      {
+        "gloss": "fell",
+        "position": 5
+      },
+      {
+        "gloss": "on",
+        "position": 6
+      },
+      {
+        "gloss": "the lot",
+        "position": 7
+      },
+      {
+        "gloss": "for Yahweh",
+        "position": 8
+      },
+      {
+        "gloss": "and he shall make it",
+        "position": 9
+      },
+      {
+        "gloss": "a sin offering",
+        "position": 10
+      }
+    ],
+    "translation": "[And|0] [Aaron|1] [shall present|0] {([object|2])} [the goat|3] [on|6] [which|4] [the lot|7] [for Yahweh|8] [fell|5], [and he shall make it|9] [a sin offering|10]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "and he will present",
+        "gloss": "And shall present",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HC/Vhq3ms",
@@ -42,7 +91,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +107,7 @@
           "existing": "c3r",
           "word": 0
         },
-        "gloss": "the male goat",
+        "gloss": "the goat",
         "language": "he",
         "lemma": "שָׂעִיר",
         "morph": "HTd/Ncmsa",
@@ -90,7 +139,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "it came up",
+        "gloss": "fell",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HVqp3ms",
@@ -106,7 +155,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on it",
+        "gloss": "on",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp3ms",
@@ -154,7 +203,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and he will offer it",
+        "gloss": "and he shall make it",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqq3ms/Sp3ms",

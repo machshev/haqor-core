@@ -1,6 +1,59 @@
 {
   "book": 3,
   "chapter": 14,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He shall offer",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "one",
+        "position": 2
+      },
+      {
+        "gloss": "of",
+        "position": 3
+      },
+      {
+        "gloss": "the turtledoves",
+        "position": 4
+      },
+      {
+        "gloss": "or",
+        "position": 5
+      },
+      {
+        "gloss": "of",
+        "position": 6
+      },
+      {
+        "gloss": "the young",
+        "position": 7
+      },
+      {
+        "gloss": "pigeons",
+        "position": 8
+      },
+      {
+        "gloss": "whichever",
+        "position": 9
+      },
+      {
+        "gloss": "allow",
+        "position": 10
+      },
+      {
+        "gloss": "his means",
+        "position": 11
+      }
+    ],
+    "translation": "[He shall offer|0] {([object|1])} [one|2] [of|3] [the turtledoves|4] [or|5] [of|6] [the young|7] [pigeons|8], [whichever|9] [his means|11] [allow|10]—"
+  },
   "source": "ot",
   "verse": 30,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and he will offer",
+        "gloss": "He shall offer",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqq3ms",
@@ -26,7 +79,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +95,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "the one",
+        "gloss": "one",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HTd/Acmsa",
@@ -74,7 +127,7 @@
           "existing": "twr",
           "word": 3
         },
-        "gloss": "the turtle-doves",
+        "gloss": "the turtledoves",
         "language": "he",
         "lemma": "תּוֹר",
         "morph": "HTd/Ncbpa",
@@ -122,7 +175,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the young ones of",
+        "gloss": "the young",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -138,7 +191,7 @@
           "existing": "ywn",
           "word": 0
         },
-        "gloss": "the dove",
+        "gloss": "pigeons",
         "language": "he",
         "lemma": "יוֹנָה",
         "morph": "HTd/Ncfsa",
@@ -154,7 +207,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "from that which",
+        "gloss": "whichever",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HR/Tr",
@@ -170,7 +223,7 @@
           "existing": "ncg",
           "word": 0
         },
-        "gloss": "it will reach",
+        "gloss": "allow",
         "language": "he",
         "lemma": "נָשַׂג",
         "morph": "HVhi3fs",
@@ -186,7 +239,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand his",
+        "gloss": "his means",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp3ms",

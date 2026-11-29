@@ -1,6 +1,55 @@
 {
   "book": 3,
   "chapter": 18,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "the nakedness of",
+        "position": 0
+      },
+      {
+        "gloss": "the brother of",
+        "position": 1
+      },
+      {
+        "gloss": "your father",
+        "position": 2
+      },
+      {
+        "gloss": "not",
+        "position": 3
+      },
+      {
+        "gloss": "You shall uncover",
+        "position": 4
+      },
+      {
+        "gloss": "to",
+        "position": 5
+      },
+      {
+        "gloss": "his wife",
+        "position": 6
+      },
+      {
+        "gloss": "not",
+        "position": 7
+      },
+      {
+        "gloss": "You shall draw near",
+        "position": 8
+      },
+      {
+        "gloss": "is your aunt",
+        "position": 9
+      },
+      {
+        "gloss": "She",
+        "position": 10
+      }
+    ],
+    "translation": "[You shall|4] [not|3] [uncover|4] [the nakedness of|0] [the brother of|1] [your father|2]. [You shall|8] [not|7] [draw near|8] [to|5] [his wife|6]. [She|10] [is your aunt|9]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -42,7 +91,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father your",
+        "gloss": "your father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp2ms",
@@ -74,7 +123,7 @@
           "existing": "glh",
           "word": 0
         },
-        "gloss": "you will uncover",
+        "gloss": "You shall uncover",
         "language": "he",
         "lemma": "גָּלָה",
         "morph": "HVpi2ms",
@@ -106,7 +155,7 @@
           "existing": "2nx",
           "word": 0
         },
-        "gloss": "wife his",
+        "gloss": "his wife",
         "language": "he",
         "lemma": "אִשָּׁה",
         "morph": "HNcfsc/Sp3ms",
@@ -138,7 +187,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "you will draw near",
+        "gloss": "You shall draw near",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HVqi2ms",
@@ -154,7 +203,7 @@
           "existing": "dwd",
           "word": 3
         },
-        "gloss": "is aunt your",
+        "gloss": "is your aunt",
         "language": "he",
         "lemma": "דֹּדָה",
         "morph": "HNcfsc/Sp2ms",
@@ -170,7 +219,7 @@
           "existing": "hw2",
           "word": 1
         },
-        "gloss": "she",
+        "gloss": "She",
         "language": "he",
         "lemma": "הִיא",
         "morph": "HPp3fs",

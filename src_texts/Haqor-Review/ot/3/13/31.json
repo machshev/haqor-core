@@ -1,6 +1,103 @@
 {
   "book": 3,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But when",
+        "position": 0
+      },
+      {
+        "gloss": "sees",
+        "position": 1
+      },
+      {
+        "gloss": "the priest",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "the affected area of",
+        "position": 4
+      },
+      {
+        "gloss": "the scaly eruption",
+        "position": 5
+      },
+      {
+        "gloss": "and finds that",
+        "position": 6
+      },
+      {
+        "gloss": "no",
+        "position": 7
+      },
+      {
+        "gloss": "it appears",
+        "position": 8
+      },
+      {
+        "gloss": "deeper",
+        "position": 9
+      },
+      {
+        "gloss": "than",
+        "position": 10
+      },
+      {
+        "gloss": "the skin",
+        "position": 11
+      },
+      {
+        "gloss": "with hair",
+        "position": 12
+      },
+      {
+        "gloss": "black",
+        "position": 13
+      },
+      {
+        "gloss": "no",
+        "position": 14
+      },
+      {
+        "gloss": "on it",
+        "position": 15
+      },
+      {
+        "gloss": "then shall isolate",
+        "position": 16
+      },
+      {
+        "gloss": "the priest",
+        "position": 17
+      },
+      {
+        "gloss": "object",
+        "position": 18
+      },
+      {
+        "gloss": "the person affected by",
+        "position": 19
+      },
+      {
+        "gloss": "the scaly lesion",
+        "position": 20
+      },
+      {
+        "gloss": "for seven",
+        "position": 21
+      },
+      {
+        "gloss": "days",
+        "position": 22
+      }
+    ],
+    "translation": "[But when|0] [the priest|2] [sees|1] {([object|3])} [the affected area of|4] [the scaly eruption|5], [and finds that|6] [it appears|8] [no|7] [deeper|9] [than|10] [the skin|11], [with|12] [no|14] [black|13] [hair|12] [on it|15], [then|16] [the priest|17] [shall isolate|16] {([object|18])} [the person affected by|19] [the scaly lesion|20] {[for|21]} [seven|21] [days|22]."
+  },
   "source": "ot",
   "verse": 31,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "and if",
+        "gloss": "But when",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC/C",
@@ -26,7 +123,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "he will see",
+        "gloss": "sees",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HVqi3ms",
@@ -58,7 +155,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +171,7 @@
           "existing": "ng3",
           "word": 1
         },
-        "gloss": "the plague of",
+        "gloss": "the affected area of",
         "language": "he",
         "lemma": "נֶגַע",
         "morph": "HNcmsc",
@@ -90,7 +187,7 @@
           "existing": "ntq",
           "word": 1
         },
-        "gloss": "the scall",
+        "gloss": "the scaly eruption",
         "language": "he",
         "lemma": "נֶתֶק",
         "morph": "HTd/Ncmsa",
@@ -106,7 +203,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "and there!",
+        "gloss": "and finds that",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HC/Tm",
@@ -122,7 +219,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "no",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HTn",
@@ -138,7 +235,7 @@
           "existing": "r2h",
           "word": 1
         },
-        "gloss": "appearance its",
+        "gloss": "it appears",
         "language": "he",
         "lemma": "מַרְאֶה",
         "morph": "HNcmsc/Sp3ms",
@@ -154,7 +251,7 @@
           "existing": "3mq",
           "word": 1
         },
-        "gloss": "is deep",
+        "gloss": "deeper",
         "language": "he",
         "lemma": "עָמֹק",
         "morph": "HAamsa",
@@ -170,7 +267,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "more than",
+        "gloss": "than",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR",
@@ -202,7 +299,7 @@
           "existing": "c3r",
           "word": 2
         },
-        "gloss": "and is hair",
+        "gloss": "with hair",
         "language": "he",
         "lemma": "שֵׂעָר",
         "morph": "HC/Ncmsa",
@@ -234,7 +331,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "there not",
+        "gloss": "no",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HTn",
@@ -250,7 +347,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "in it",
+        "gloss": "on it",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3ms",
@@ -266,7 +363,7 @@
           "existing": "sgr",
           "word": 0
         },
-        "gloss": "and he will shut up",
+        "gloss": "then shall isolate",
         "language": "he",
         "lemma": "סָגַר",
         "morph": "HC/Vhq3ms",
@@ -298,7 +395,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -314,7 +411,7 @@
           "existing": "ng3",
           "word": 1
         },
-        "gloss": "the plagued person of",
+        "gloss": "the person affected by",
         "language": "he",
         "lemma": "נֶגַע",
         "morph": "HNcmsc",
@@ -330,7 +427,7 @@
           "existing": "ntq",
           "word": 1
         },
-        "gloss": "the scall",
+        "gloss": "the scaly lesion",
         "language": "he",
         "lemma": "נֶתֶק",
         "morph": "HTd/Ncmsa",
@@ -346,7 +443,7 @@
           "existing": "xb3",
           "word": 0
         },
-        "gloss": "seven",
+        "gloss": "for seven",
         "language": "he",
         "lemma": "שֶׁבַע",
         "morph": "HAcmsc",

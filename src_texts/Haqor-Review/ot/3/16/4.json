@@ -1,6 +1,103 @@
 {
   "book": 3,
   "chapter": 16,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "a tunic",
+        "position": 0
+      },
+      {
+        "gloss": "linen",
+        "position": 1
+      },
+      {
+        "gloss": "holy",
+        "position": 2
+      },
+      {
+        "gloss": "He shall wear",
+        "position": 3
+      },
+      {
+        "gloss": "and the undergarments of",
+        "position": 4
+      },
+      {
+        "gloss": "linen",
+        "position": 5
+      },
+      {
+        "gloss": "shall be",
+        "position": 6
+      },
+      {
+        "gloss": "on",
+        "position": 7
+      },
+      {
+        "gloss": "his body",
+        "position": 8
+      },
+      {
+        "gloss": "and the sash",
+        "position": 9
+      },
+      {
+        "gloss": "linen",
+        "position": 10
+      },
+      {
+        "gloss": "he shall tie",
+        "position": 11
+      },
+      {
+        "gloss": "and the turban",
+        "position": 12
+      },
+      {
+        "gloss": "linen",
+        "position": 13
+      },
+      {
+        "gloss": "he shall wrap",
+        "position": 14
+      },
+      {
+        "gloss": "garments",
+        "position": 15
+      },
+      {
+        "gloss": "are holy",
+        "position": 16
+      },
+      {
+        "gloss": "They",
+        "position": 17
+      },
+      {
+        "gloss": "And he shall bathe",
+        "position": 18
+      },
+      {
+        "gloss": "in the water",
+        "position": 19
+      },
+      {
+        "gloss": "object",
+        "position": 20
+      },
+      {
+        "gloss": "his body",
+        "position": 21
+      },
+      {
+        "gloss": "and he shall wear them",
+        "position": 22
+      }
+    ],
+    "translation": "[He shall wear|3] [a|0] [holy|2] [linen|1] [tunic|0], [and the undergarments of|4] [linen|5] [shall be|6] [on|7] [his body|8], [and|9] [he shall tie|11] [the|9] [linen|10] [sash|9], [and|12] [he shall wrap|14] [the|12] [linen|13] [turban|12]. [They|17] [are holy|16] [garments|15]. [And he shall bathe|18] {([object|20])} [his body|21] [in the water|19], [and he shall wear them|22]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "ktn",
           "word": 0
         },
-        "gloss": "a tunic of",
+        "gloss": "a tunic",
         "language": "he",
         "lemma": "כֻּתֹּנֶת",
         "morph": "HNcfsc",
@@ -26,7 +123,7 @@
           "existing": "bdd",
           "word": 3
         },
-        "gloss": "linen of",
+        "gloss": "linen",
         "language": "he",
         "lemma": "בַּד",
         "morph": "HNcmsc",
@@ -42,7 +139,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "holiness",
+        "gloss": "holy",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HNcmsa",
@@ -58,7 +155,7 @@
           "existing": "lbx",
           "word": 0
         },
-        "gloss": "he will wear",
+        "gloss": "He shall wear",
         "language": "he",
         "lemma": "לָבֵשׁ",
         "morph": "HVqi3ms",
@@ -74,7 +171,7 @@
           "existing": "kns",
           "word": 1
         },
-        "gloss": "and undergarments of",
+        "gloss": "and the undergarments of",
         "language": "he",
         "lemma": "מִכְנָס",
         "morph": "HC/Ncmpc",
@@ -106,7 +203,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "they will be",
+        "gloss": "shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3mp",
@@ -138,7 +235,7 @@
           "existing": "bcr",
           "word": 0
         },
-        "gloss": "flesh his",
+        "gloss": "his body",
         "language": "he",
         "lemma": "בָּשָׂר",
         "morph": "HNcmsc/Sp3ms",
@@ -154,7 +251,7 @@
           "existing": "bn6",
           "word": 0
         },
-        "gloss": "and with a sash of",
+        "gloss": "and the sash",
         "language": "he",
         "lemma": "אַבְנֵט",
         "morph": "HC/R/Ncmsc",
@@ -186,7 +283,7 @@
           "existing": "7gr",
           "word": 0
         },
-        "gloss": "he will gird himself",
+        "gloss": "he shall tie",
         "language": "he",
         "lemma": "חָגַר",
         "morph": "HVqi3ms",
@@ -202,7 +299,7 @@
           "existing": "9np",
           "word": 0
         },
-        "gloss": "and with a turban of",
+        "gloss": "and the turban",
         "language": "he",
         "lemma": "מִצְנֶפֶת",
         "morph": "HC/R/Ncfsc",
@@ -236,7 +333,7 @@
           },
           "word": 1
         },
-        "gloss": "he will wind",
+        "gloss": "he shall wrap",
         "language": "he",
         "lemma": "צָנַף",
         "morph": "HVqi3ms",
@@ -252,7 +349,7 @@
           "existing": "bgd",
           "word": 0
         },
-        "gloss": "are garments of",
+        "gloss": "garments",
         "language": "he",
         "lemma": "בֶּגֶד",
         "morph": "HNcmpc",
@@ -268,7 +365,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "holiness",
+        "gloss": "are holy",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HNcmsa",
@@ -284,7 +381,7 @@
           "existing": "hw2",
           "word": 2
         },
-        "gloss": "they",
+        "gloss": "They",
         "language": "he",
         "lemma": "הֵם",
         "morph": "HPp3mp",
@@ -300,7 +397,7 @@
           "existing": "r79",
           "word": 0
         },
-        "gloss": "and he will wash",
+        "gloss": "And he shall bathe",
         "language": "he",
         "lemma": "רָחַץ",
         "morph": "HC/Vqq3ms",
@@ -316,7 +413,7 @@
           "existing": "mym",
           "word": 0
         },
-        "gloss": "with water",
+        "gloss": "in the water",
         "language": "he",
         "lemma": "מַיִם",
         "morph": "HRd/Ncmpa",
@@ -332,7 +429,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -348,7 +445,7 @@
           "existing": "bcr",
           "word": 0
         },
-        "gloss": "body his",
+        "gloss": "his body",
         "language": "he",
         "lemma": "בָּשָׂר",
         "morph": "HNcmsc/Sp3ms",
@@ -364,7 +461,7 @@
           "existing": "lbx",
           "word": 0
         },
-        "gloss": "and he will put on them",
+        "gloss": "and he shall wear them",
         "language": "he",
         "lemma": "לָבֵשׁ",
         "morph": "HC/Vqq3ms/Sp3mp",

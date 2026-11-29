@@ -1,6 +1,99 @@
 {
   "book": 3,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and is",
+        "position": 0
+      },
+      {
+        "gloss": "the affected patch",
+        "position": 1
+      },
+      {
+        "gloss": "yellowish green",
+        "position": 2
+      },
+      {
+        "gloss": "or",
+        "position": 3
+      },
+      {
+        "gloss": "reddish",
+        "position": 4
+      },
+      {
+        "gloss": "on the clothing",
+        "position": 5
+      },
+      {
+        "gloss": "or",
+        "position": 6
+      },
+      {
+        "gloss": "on the leather",
+        "position": 7
+      },
+      {
+        "gloss": "or",
+        "position": 8
+      },
+      {
+        "gloss": "in the warp",
+        "position": 9
+      },
+      {
+        "gloss": "or",
+        "position": 10
+      },
+      {
+        "gloss": "in the weft",
+        "position": 11
+      },
+      {
+        "gloss": "or",
+        "position": 12
+      },
+      {
+        "gloss": "on any",
+        "position": 13
+      },
+      {
+        "gloss": "article of",
+        "position": 14
+      },
+      {
+        "gloss": "leather",
+        "position": 15
+      },
+      {
+        "gloss": "is an affected patch of",
+        "position": 16
+      },
+      {
+        "gloss": "growth",
+        "position": 17
+      },
+      {
+        "gloss": "it",
+        "position": 18
+      },
+      {
+        "gloss": "It shall be shown to",
+        "position": 19
+      },
+      {
+        "gloss": "object",
+        "position": 20
+      },
+      {
+        "gloss": "the priest",
+        "position": 21
+      }
+    ],
+    "translation": "[and|0] [the affected patch|1] [is|0] [yellowish|2]-[green|2] [or|3] [reddish|4] [on the clothing|5] [or|6] [on the leather|7] [or|8] [in the warp|9] [or|10] [in the weft|11] [or|12] [on any|13] [article of|14] [leather|15], [it|18] {[is|16]} [an affected patch of|16] [growth|17]. [It shall be shown to|19] {([object|20])} [the priest|21]."
+  },
   "source": "ot",
   "verse": 49,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it will be",
+        "gloss": "and is",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqq3ms",
@@ -26,7 +119,7 @@
           "existing": "ng3",
           "word": 1
         },
-        "gloss": "the plague",
+        "gloss": "the affected patch",
         "language": "he",
         "lemma": "נֶגַע",
         "morph": "HTd/Ncmsa",
@@ -42,7 +135,7 @@
           "existing": "yrq",
           "word": 1
         },
-        "gloss": "greenish",
+        "gloss": "yellowish green",
         "language": "he",
         "lemma": "יְרַקְרַק",
         "morph": "HAamsa",
@@ -90,7 +183,7 @@
           "existing": "bgd",
           "word": 0
         },
-        "gloss": "in the clothing",
+        "gloss": "on the clothing",
         "language": "he",
         "lemma": "בֶּגֶד",
         "morph": "HRd/Ncmsa",
@@ -122,7 +215,7 @@
           "existing": "3wr",
           "word": 1
         },
-        "gloss": "in the hide",
+        "gloss": "on the leather",
         "language": "he",
         "lemma": "עוֹר",
         "morph": "HRd/Ncmsa",
@@ -186,7 +279,7 @@
           "existing": "3rb",
           "word": 4
         },
-        "gloss": "in the woof",
+        "gloss": "in the weft",
         "language": "he",
         "lemma": "עֵרֶב",
         "morph": "HRd/Ncmsa",
@@ -218,7 +311,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "in every",
+        "gloss": "on any",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -250,7 +343,7 @@
           "existing": "3wr",
           "word": 1
         },
-        "gloss": "hide",
+        "gloss": "leather",
         "language": "he",
         "lemma": "עוֹר",
         "morph": "HNcmsa",
@@ -266,7 +359,7 @@
           "existing": "ng3",
           "word": 1
         },
-        "gloss": "is a plague of",
+        "gloss": "is an affected patch of",
         "language": "he",
         "lemma": "נֶגַע",
         "morph": "HNcmsc",
@@ -284,7 +377,7 @@
           },
           "word": 2
         },
-        "gloss": "a serious disease",
+        "gloss": "growth",
         "language": "he",
         "lemma": "צָרַעַת",
         "morph": "HNcfsa",
@@ -316,7 +409,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "and it will be shown to",
+        "gloss": "It shall be shown to",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/VHq3ms",
@@ -332,7 +425,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",

@@ -1,6 +1,83 @@
 {
   "book": 3,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But if",
+        "position": 0
+      },
+      {
+        "gloss": "does",
+        "position": 1
+      },
+      {
+        "gloss": "break out",
+        "position": 2
+      },
+      {
+        "gloss": "the skin disease",
+        "position": 3
+      },
+      {
+        "gloss": "on the skin",
+        "position": 4
+      },
+      {
+        "gloss": "and covers",
+        "position": 5
+      },
+      {
+        "gloss": "the skin disease",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "all",
+        "position": 8
+      },
+      {
+        "gloss": "the skin of",
+        "position": 9
+      },
+      {
+        "gloss": "the affected person",
+        "position": 10
+      },
+      {
+        "gloss": "from his head",
+        "position": 11
+      },
+      {
+        "gloss": "to",
+        "position": 12
+      },
+      {
+        "gloss": "his feet",
+        "position": 13
+      },
+      {
+        "gloss": "as far as",
+        "position": 14
+      },
+      {
+        "gloss": "can see",
+        "position": 15
+      },
+      {
+        "gloss": "the eyes of",
+        "position": 16
+      },
+      {
+        "gloss": "the priest",
+        "position": 17
+      }
+    ],
+    "translation": "[But if|0] [the skin disease|3] [does|1] [break out|2] [on the skin|4], [and|5] [the skin disease|6] [covers|5] {([object|7])} [all|8] [the skin of|9] [the affected person|10], [from his head|11] [to|12] [his feet|13], [as far as|14] [the eyes of|16] [the priest|17] [can see|15],"
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "and if",
+        "gloss": "But if",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC/C",
@@ -26,7 +103,7 @@
           "existing": "pr7",
           "word": 0
         },
-        "gloss": "certainly",
+        "gloss": "does",
         "language": "he",
         "lemma": "פָּרַח",
         "morph": "HVqa",
@@ -42,7 +119,7 @@
           "existing": "pr7",
           "word": 0
         },
-        "gloss": "it will break out",
+        "gloss": "break out",
         "language": "he",
         "lemma": "פָּרַח",
         "morph": "HVqi3fs",
@@ -60,7 +137,7 @@
           },
           "word": 2
         },
-        "gloss": "the serious skin disease",
+        "gloss": "the skin disease",
         "language": "he",
         "lemma": "צָרַעַת",
         "morph": "HTd/Ncfsa",
@@ -92,7 +169,7 @@
           "existing": "ksh",
           "word": 0
         },
-        "gloss": "and it will cover",
+        "gloss": "and covers",
         "language": "he",
         "lemma": "כָּסָה",
         "morph": "HC/Vpp3fs",
@@ -110,7 +187,7 @@
           },
           "word": 2
         },
-        "gloss": "the serious skin disease",
+        "gloss": "the skin disease",
         "language": "he",
         "lemma": "צָרַעַת",
         "morph": "HTd/Ncfsa",
@@ -126,7 +203,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -174,7 +251,7 @@
           "existing": "ng3",
           "word": 1
         },
-        "gloss": "the plagued person",
+        "gloss": "the affected person",
         "language": "he",
         "lemma": "נֶגַע",
         "morph": "HTd/Ncmsa",
@@ -190,7 +267,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "from head his",
+        "gloss": "from his head",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -206,7 +283,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "and to",
+        "gloss": "to",
         "language": "he",
         "lemma": "עַד",
         "morph": "HC/R",
@@ -222,7 +299,7 @@
           "existing": "rgl",
           "word": 0
         },
-        "gloss": "feet his",
+        "gloss": "his feet",
         "language": "he",
         "lemma": "רֶגֶל",
         "morph": "HNcfdc/Sp3ms",
@@ -238,7 +315,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "to all",
+        "gloss": "as far as",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -254,7 +331,7 @@
           "existing": "r2h",
           "word": 1
         },
-        "gloss": "the appearance of",
+        "gloss": "can see",
         "language": "he",
         "lemma": "מַרְאֶה",
         "morph": "HNcmsc",

@@ -1,6 +1,87 @@
 {
   "book": 3,
   "chapter": 18,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "the nakedness of",
+        "position": 0
+      },
+      {
+        "gloss": "a woman",
+        "position": 1
+      },
+      {
+        "gloss": "and her daughter",
+        "position": 2
+      },
+      {
+        "gloss": "not",
+        "position": 3
+      },
+      {
+        "gloss": "You shall uncover",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "the daughter of",
+        "position": 6
+      },
+      {
+        "gloss": "her son",
+        "position": 7
+      },
+      {
+        "gloss": "or",
+        "position": 8
+      },
+      {
+        "gloss": "the daughter of",
+        "position": 9
+      },
+      {
+        "gloss": "her daughter",
+        "position": 10
+      },
+      {
+        "gloss": "not",
+        "position": 11
+      },
+      {
+        "gloss": "You shall take",
+        "position": 12
+      },
+      {
+        "gloss": "to uncover",
+        "position": 13
+      },
+      {
+        "gloss": "her nakedness",
+        "position": 14
+      },
+      {
+        "gloss": "are blood relatives",
+        "position": 15
+      },
+      {
+        "gloss": "They",
+        "position": 16
+      },
+      {
+        "gloss": "is depravity",
+        "position": 17
+      },
+      {
+        "gloss": "It",
+        "position": 18
+      }
+    ],
+    "translation": "[You shall|4] [not|3] [uncover|4] [the nakedness of|0] [a woman|1] [and her daughter|2]. [You shall|12] [not|11] [take|12] {([object|5])} [the daughter of|6] [her son|7] [or|8] [the daughter of|9] [her daughter|10] [to uncover|13] [her nakedness|14]. [They|16] [are blood relatives|15]. [It|18] [is depravity|17]."
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -42,7 +123,7 @@
           "existing": "bnh",
           "word": 1
         },
-        "gloss": "and daughter her",
+        "gloss": "and her daughter",
         "language": "he",
         "lemma": "בַּת",
         "morph": "HC/Ncfsc/Sp3fs",
@@ -74,7 +155,7 @@
           "existing": "glh",
           "word": 0
         },
-        "gloss": "you will uncover",
+        "gloss": "You shall uncover",
         "language": "he",
         "lemma": "גָּלָה",
         "morph": "HVpi2ms",
@@ -90,7 +171,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +203,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son her",
+        "gloss": "her son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc/Sp3fs",
@@ -138,7 +219,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "or",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -170,7 +251,7 @@
           "existing": "bnh",
           "word": 1
         },
-        "gloss": "daughter her",
+        "gloss": "her daughter",
         "language": "he",
         "lemma": "בַּת",
         "morph": "HNcfsc/Sp3fs",
@@ -202,7 +283,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "you will take",
+        "gloss": "You shall take",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVqi2ms",
@@ -234,7 +315,7 @@
           "existing": "3rh",
           "word": 3
         },
-        "gloss": "nakedness her",
+        "gloss": "her nakedness",
         "language": "he",
         "lemma": "עֶרְוָה",
         "morph": "HNcfsc/Sp3fs",
@@ -250,7 +331,7 @@
           "existing": "x2r",
           "word": 5
         },
-        "gloss": "are relatives",
+        "gloss": "are blood relatives",
         "language": "he",
         "lemma": "שַׁאֲרָה",
         "morph": "HNcfsa",
@@ -266,7 +347,7 @@
           "existing": "hw2",
           "word": 3
         },
-        "gloss": "they",
+        "gloss": "They",
         "language": "he",
         "lemma": "הֵן",
         "morph": "HPp3fp",
@@ -282,7 +363,7 @@
           "existing": "zmm",
           "word": 2
         },
-        "gloss": "is wickedness",
+        "gloss": "is depravity",
         "language": "he",
         "lemma": "זִמָּה",
         "morph": "HNcfsa",
@@ -298,7 +379,7 @@
           "existing": "hw2",
           "word": 1
         },
-        "gloss": "it",
+        "gloss": "It",
         "language": "he",
         "lemma": "הִיא",
         "morph": "HPp3fs",

@@ -1,6 +1,59 @@
 {
   "book": 3,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and concerning the woman",
+        "position": 0
+      },
+      {
+        "gloss": "during her menstrual period",
+        "position": 1
+      },
+      {
+        "gloss": "the person who has",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "a discharge",
+        "position": 4
+      },
+      {
+        "gloss": "whether male",
+        "position": 5
+      },
+      {
+        "gloss": "or female",
+        "position": 6
+      },
+      {
+        "gloss": "and the man",
+        "position": 7
+      },
+      {
+        "gloss": "who",
+        "position": 8
+      },
+      {
+        "gloss": "lies",
+        "position": 9
+      },
+      {
+        "gloss": "with",
+        "position": 10
+      },
+      {
+        "gloss": "an unclean woman",
+        "position": 11
+      }
+    ],
+    "translation": "[and concerning the woman|0] [during her menstrual period|1], [the person who has|2] {([object|3])} [a discharge|4], [whether male|5] [or female|6], [and the man|7] [who|8] [lies|9] [with|10] [an unclean woman|11].’”"
+  },
   "source": "ot",
   "verse": 33,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "dwh",
           "word": 1
         },
-        "gloss": "and the menstruating woman",
+        "gloss": "and concerning the woman",
         "language": "he",
         "lemma": "דָּוֶה",
         "morph": "HC/Td/Aafsa",
@@ -26,7 +79,7 @@
           "existing": "ndd",
           "word": 3
         },
-        "gloss": "in menstruous impurity her",
+        "gloss": "during her menstrual period",
         "language": "he",
         "lemma": "נִדָּה",
         "morph": "HR/Ncfsc/Sp3fs",
@@ -42,7 +95,7 @@
           "existing": "zwb",
           "word": 0
         },
-        "gloss": "and the one discharging",
+        "gloss": "the person who has",
         "language": "he",
         "lemma": "זוּב",
         "morph": "HC/Td/Vqrmsa",
@@ -58,7 +111,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +127,7 @@
           "existing": "zwb",
           "word": 1
         },
-        "gloss": "discharge his",
+        "gloss": "a discharge",
         "language": "he",
         "lemma": "זוֹב",
         "morph": "HNcmsc/Sp3ms",
@@ -90,7 +143,7 @@
           "existing": "zkr",
           "word": 1
         },
-        "gloss": "for the male",
+        "gloss": "whether male",
         "language": "he",
         "lemma": "זָכָר",
         "morph": "HRd/Ncmsa",
@@ -106,7 +159,7 @@
           "existing": "nqb",
           "word": 0
         },
-        "gloss": "and for the female",
+        "gloss": "or female",
         "language": "he",
         "lemma": "נְקֵבָה",
         "morph": "HC/Rd/Ncfsa",
@@ -122,7 +175,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "and for a man",
+        "gloss": "and the man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HC/R/Ncmsa",
@@ -154,7 +207,7 @@
           "existing": "xkb",
           "word": 0
         },
-        "gloss": "he will lie",
+        "gloss": "lies",
         "language": "he",
         "lemma": "שָׁכַב",
         "morph": "HVqi3ms",

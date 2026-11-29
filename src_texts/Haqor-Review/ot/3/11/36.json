@@ -1,6 +1,51 @@
 {
   "book": 3,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Nevertheless",
+        "position": 0
+      },
+      {
+        "gloss": "a spring",
+        "position": 1
+      },
+      {
+        "gloss": "or a cistern",
+        "position": 2
+      },
+      {
+        "gloss": "a collection",
+        "position": 3
+      },
+      {
+        "gloss": "of water",
+        "position": 4
+      },
+      {
+        "gloss": "shall be",
+        "position": 5
+      },
+      {
+        "gloss": "clean",
+        "position": 6
+      },
+      {
+        "gloss": "but the one touching",
+        "position": 7
+      },
+      {
+        "gloss": "their carcass",
+        "position": 8
+      },
+      {
+        "gloss": "will become unclean",
+        "position": 9
+      }
+    ],
+    "translation": "[Nevertheless|0], [a spring|1] [or a cistern|2], [a collection|3] [of water|4], [shall be|5] [clean|6], [but the one touching|7] [their carcass|8] [will become unclean|9]."
+  },
   "source": "ot",
   "verse": 36,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "2k",
           "word": 0
         },
-        "gloss": "nevertheless",
+        "gloss": "Nevertheless",
         "language": "he",
         "lemma": "אַךְ",
         "morph": "HTa",
@@ -42,7 +87,7 @@
           "existing": "b2r",
           "word": 0
         },
-        "gloss": "and a cistern",
+        "gloss": "or a cistern",
         "language": "he",
         "lemma": "בּוֹר",
         "morph": "HC/Ncmsa",
@@ -58,7 +103,7 @@
           "existing": "qwh",
           "word": 7
         },
-        "gloss": "a reservoir of",
+        "gloss": "a collection",
         "language": "he",
         "lemma": "מִקְוֶה",
         "morph": "HNcmsc",
@@ -74,7 +119,7 @@
           "existing": "mym",
           "word": 0
         },
-        "gloss": "water",
+        "gloss": "of water",
         "language": "he",
         "lemma": "מַיִם",
         "morph": "HNcmpa",
@@ -90,7 +135,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will be",
+        "gloss": "shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -106,7 +151,7 @@
           "existing": "6hr",
           "word": 1
         },
-        "gloss": "pure",
+        "gloss": "clean",
         "language": "he",
         "lemma": "טָהוֹר",
         "morph": "HAamsa",
@@ -122,7 +167,7 @@
           "existing": "ng3",
           "word": 0
         },
-        "gloss": "and one who touches",
+        "gloss": "but the one touching",
         "language": "he",
         "lemma": "נָגַע",
         "morph": "HC/Vqrmsa",
@@ -138,7 +183,7 @@
           "existing": "nbl",
           "word": 1
         },
-        "gloss": "carcass their",
+        "gloss": "their carcass",
         "language": "he",
         "lemma": "נְבֵלָה",
         "morph": "HR/Ncfsc/Sp3mp",
@@ -154,7 +199,7 @@
           "existing": "6m2",
           "word": 0
         },
-        "gloss": "he will be unclean",
+        "gloss": "will become unclean",
         "language": "he",
         "lemma": "טָמֵא",
         "morph": "HVqi3ms",

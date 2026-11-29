@@ -1,6 +1,71 @@
 {
   "book": 3,
   "chapter": 16,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And the person sending away",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the goat",
+        "position": 2
+      },
+      {
+        "gloss": "to Azazel",
+        "position": 3
+      },
+      {
+        "gloss": "shall wash",
+        "position": 4
+      },
+      {
+        "gloss": "his clothes",
+        "position": 5
+      },
+      {
+        "gloss": "and he shall bathe",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "his body",
+        "position": 8
+      },
+      {
+        "gloss": "in the water",
+        "position": 9
+      },
+      {
+        "gloss": "After",
+        "position": 10
+      },
+      {
+        "gloss": "that",
+        "position": 11
+      },
+      {
+        "gloss": "he shall enter",
+        "position": 12
+      },
+      {
+        "gloss": "into",
+        "position": 13
+      },
+      {
+        "gloss": "the camp",
+        "position": 14
+      }
+    ],
+    "translation": "[And the person sending away|0] {([object|1])} [the goat|2] [to Azazel|3] [shall wash|4] [his clothes|5], [and he shall bathe|6] {([object|7])} [his body|8] [in the water|9]. [After|10] [that|11], [he shall enter|12] [into|13] [the camp|14]."
+  },
   "source": "ot",
   "verse": 26,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "and the one who let go",
+        "gloss": "And the person sending away",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HC/Td/Vprmsa",
@@ -26,7 +91,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +107,7 @@
           "existing": "c3r",
           "word": 0
         },
-        "gloss": "the male goat",
+        "gloss": "the goat",
         "language": "he",
         "lemma": "שָׂעִיר",
         "morph": "HTd/Ncmsa",
@@ -60,7 +125,7 @@
           },
           "word": 0
         },
-        "gloss": "to the escape goat",
+        "gloss": "to Azazel",
         "language": "he",
         "lemma": "עֲזָאזֵל",
         "morph": "HR/Np",
@@ -77,7 +142,7 @@
           "existing": "kbs",
           "word": 0
         },
-        "gloss": "he will wash",
+        "gloss": "shall wash",
         "language": "he",
         "lemma": "כָּבַס",
         "morph": "HVpi3ms",
@@ -93,7 +158,7 @@
           "existing": "bgd",
           "word": 0
         },
-        "gloss": "garments his",
+        "gloss": "his clothes",
         "language": "he",
         "lemma": "בֶּגֶד",
         "morph": "HNcmpc/Sp3ms",
@@ -109,7 +174,7 @@
           "existing": "r79",
           "word": 0
         },
-        "gloss": "and he will wash",
+        "gloss": "and he shall bathe",
         "language": "he",
         "lemma": "רָחַץ",
         "morph": "HC/Vqq3ms",
@@ -125,7 +190,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -141,7 +206,7 @@
           "existing": "bcr",
           "word": 0
         },
-        "gloss": "body his",
+        "gloss": "his body",
         "language": "he",
         "lemma": "בָּשָׂר",
         "morph": "HNcmsc/Sp3ms",
@@ -157,7 +222,7 @@
           "existing": "mym",
           "word": 0
         },
-        "gloss": "with water",
+        "gloss": "in the water",
         "language": "he",
         "lemma": "מַיִם",
         "morph": "HRd/Ncmpa",
@@ -173,7 +238,7 @@
           "existing": "27r",
           "word": 0
         },
-        "gloss": "and after",
+        "gloss": "After",
         "language": "he",
         "lemma": "אַחַר",
         "morph": "HC/R",
@@ -189,7 +254,7 @@
           "existing": "kwn",
           "word": 0
         },
-        "gloss": "thus",
+        "gloss": "that",
         "language": "he",
         "lemma": "כֵּן",
         "morph": "HD",
@@ -205,7 +270,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "he will come",
+        "gloss": "he shall enter",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqi3ms",

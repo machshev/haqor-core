@@ -1,6 +1,115 @@
 {
   "book": 3,
   "chapter": 14,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it will be",
+        "position": 0
+      },
+      {
+        "gloss": "on the day",
+        "position": 1
+      },
+      {
+        "gloss": "seventh",
+        "position": 2
+      },
+      {
+        "gloss": "he shall shave",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "all",
+        "position": 5
+      },
+      {
+        "gloss": "his hair",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "His head",
+        "position": 8
+      },
+      {
+        "gloss": "and",
+        "position": 9
+      },
+      {
+        "gloss": "his beard",
+        "position": 10
+      },
+      {
+        "gloss": "and",
+        "position": 11
+      },
+      {
+        "gloss": "the brows of",
+        "position": 12
+      },
+      {
+        "gloss": "his eyes",
+        "position": 13
+      },
+      {
+        "gloss": "and",
+        "position": 14
+      },
+      {
+        "gloss": "all",
+        "position": 15
+      },
+      {
+        "gloss": "his hair",
+        "position": 16
+      },
+      {
+        "gloss": "he shall shave",
+        "position": 17
+      },
+      {
+        "gloss": "And he shall wash",
+        "position": 18
+      },
+      {
+        "gloss": "object",
+        "position": 19
+      },
+      {
+        "gloss": "his clothes",
+        "position": 20
+      },
+      {
+        "gloss": "and he shall bathe",
+        "position": 21
+      },
+      {
+        "gloss": "object",
+        "position": 22
+      },
+      {
+        "gloss": "his body",
+        "position": 23
+      },
+      {
+        "gloss": "in the water",
+        "position": 24
+      },
+      {
+        "gloss": "And he will be clean",
+        "position": 25
+      }
+    ],
+    "translation": "[And it will be|0], [on the|1] [seventh|2] [day|1], [he shall shave|3] {([object|4])} [all|5] [his hair|6]. {([object|7])} [His head|8] [and|9] [his beard|10] [and|11] [the brows of|12] [his eyes|13], [and|14] [all|15] [his hair|16] [he shall shave|17]. [And he shall wash|18] {([object|19])} [his clothes|20], [and he shall bathe|21] {([object|22])} [his body|23] [in the water|24]. [And he will be clean|25]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +119,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it will be",
+        "gloss": "And it will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqq3ms",
@@ -58,7 +167,7 @@
           "existing": "gl7",
           "word": 0
         },
-        "gloss": "he will shave",
+        "gloss": "he shall shave",
         "language": "he",
         "lemma": "גָּלַח",
         "morph": "HVpi3ms",
@@ -74,7 +183,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +215,7 @@
           "existing": "c3r",
           "word": 2
         },
-        "gloss": "hair his",
+        "gloss": "his hair",
         "language": "he",
         "lemma": "שֵׂעָר",
         "morph": "HNcmsc/Sp3ms",
@@ -122,7 +231,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +247,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "head his",
+        "gloss": "His head",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HNcmsc/Sp3ms",
@@ -154,7 +263,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -170,7 +279,7 @@
           "existing": "zqn",
           "word": 2
         },
-        "gloss": "beard his",
+        "gloss": "his beard",
         "language": "he",
         "lemma": "זָקָן",
         "morph": "HNcbsc/Sp3ms",
@@ -186,7 +295,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -202,7 +311,7 @@
           "existing": "gbb",
           "word": 0
         },
-        "gloss": "the eyebrows of",
+        "gloss": "the brows of",
         "language": "he",
         "lemma": "גַּב",
         "morph": "HNcbpc",
@@ -218,7 +327,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "eyes his",
+        "gloss": "his eyes",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HNcbdc/Sp3ms",
@@ -234,7 +343,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -266,7 +375,7 @@
           "existing": "c3r",
           "word": 2
         },
-        "gloss": "hair his",
+        "gloss": "his hair",
         "language": "he",
         "lemma": "שֵׂעָר",
         "morph": "HNcmsc/Sp3ms",
@@ -282,7 +391,7 @@
           "existing": "gl7",
           "word": 0
         },
-        "gloss": "he will shave",
+        "gloss": "he shall shave",
         "language": "he",
         "lemma": "גָּלַח",
         "morph": "HVpi3ms",
@@ -298,7 +407,7 @@
           "existing": "kbs",
           "word": 0
         },
-        "gloss": "and he will wash",
+        "gloss": "And he shall wash",
         "language": "he",
         "lemma": "כָּבַס",
         "morph": "HC/Vpq3ms",
@@ -314,7 +423,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -330,7 +439,7 @@
           "existing": "bgd",
           "word": 0
         },
-        "gloss": "garments his",
+        "gloss": "his clothes",
         "language": "he",
         "lemma": "בֶּגֶד",
         "morph": "HNcmpc/Sp3ms",
@@ -346,7 +455,7 @@
           "existing": "r79",
           "word": 0
         },
-        "gloss": "and he will wash",
+        "gloss": "and he shall bathe",
         "language": "he",
         "lemma": "רָחַץ",
         "morph": "HC/Vqq3ms",
@@ -362,7 +471,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -378,7 +487,7 @@
           "existing": "bcr",
           "word": 0
         },
-        "gloss": "body his",
+        "gloss": "his body",
         "language": "he",
         "lemma": "בָּשָׂר",
         "morph": "HNcmsc/Sp3ms",
@@ -394,7 +503,7 @@
           "existing": "mym",
           "word": 0
         },
-        "gloss": "with water",
+        "gloss": "in the water",
         "language": "he",
         "lemma": "מַיִם",
         "morph": "HRd/Ncmpa",
@@ -410,7 +519,7 @@
           "existing": "6hr",
           "word": 0
         },
-        "gloss": "and he will be pure",
+        "gloss": "And he will be clean",
         "language": "he",
         "lemma": "טָהֵר",
         "morph": "HC/Vqq3ms",

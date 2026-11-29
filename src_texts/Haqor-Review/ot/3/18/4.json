@@ -1,6 +1,55 @@
 {
   "book": 3,
   "chapter": 18,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "object",
+        "position": 0
+      },
+      {
+        "gloss": "my judgments",
+        "position": 1
+      },
+      {
+        "gloss": "You shall carry out",
+        "position": 2
+      },
+      {
+        "gloss": "and",
+        "position": 3
+      },
+      {
+        "gloss": "my statutes",
+        "position": 4
+      },
+      {
+        "gloss": "keep",
+        "position": 5
+      },
+      {
+        "gloss": "walking",
+        "position": 6
+      },
+      {
+        "gloss": "in them",
+        "position": 7
+      },
+      {
+        "gloss": "I",
+        "position": 8
+      },
+      {
+        "gloss": "am Yahweh",
+        "position": 9
+      },
+      {
+        "gloss": "your God",
+        "position": 10
+      }
+    ],
+    "translation": "[You shall carry out|2] {([object|0])} [my judgments|1] [and|3] [keep|5] [my statutes|4], [walking|6] [in them|7]. [I|8] [am Yahweh|9] [your God|10]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -26,7 +75,7 @@
           "existing": "xp6",
           "word": 0
         },
-        "gloss": "judgments my",
+        "gloss": "my judgments",
         "language": "he",
         "lemma": "מִשְׁפָּט",
         "morph": "HNcmpc/Sp1cs",
@@ -42,7 +91,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "you will do",
+        "gloss": "You shall carry out",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqi2mp",
@@ -58,7 +107,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -74,7 +123,7 @@
           "existing": "7qq",
           "word": 1
         },
-        "gloss": "statutes my",
+        "gloss": "my statutes",
         "language": "he",
         "lemma": "חֻקָּה",
         "morph": "HNcbpc/Sp1cs",
@@ -90,7 +139,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "you will keep",
+        "gloss": "keep",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HVqi2mp",
@@ -106,7 +155,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "by walking",
+        "gloss": "walking",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HR/Vqc",
@@ -170,7 +219,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2mp",

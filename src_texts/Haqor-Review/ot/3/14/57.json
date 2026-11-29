@@ -1,6 +1,43 @@
 {
   "book": 3,
   "chapter": 14,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "to teach",
+        "position": 0
+      },
+      {
+        "gloss": "when something is",
+        "position": 1
+      },
+      {
+        "gloss": "unclean",
+        "position": 2
+      },
+      {
+        "gloss": "and when it is",
+        "position": 3
+      },
+      {
+        "gloss": "clean",
+        "position": 4
+      },
+      {
+        "gloss": "This",
+        "position": 5
+      },
+      {
+        "gloss": "is the law of",
+        "position": 6
+      },
+      {
+        "gloss": "the skin disease",
+        "position": 7
+      }
+    ],
+    "translation": "[to teach|0] [when something is|1] [unclean|2] [and when it is|3] [clean|4]. [This|5] {[is|6]} [the law of|6] [the skin disease|7].”"
+  },
   "source": "ot",
   "verse": 57,
   "words": [
@@ -26,7 +63,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "on the day of",
+        "gloss": "when something is",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HR/Ncmsc",
@@ -42,7 +79,7 @@
           "existing": "6m2",
           "word": 1
         },
-        "gloss": "the unclean thing",
+        "gloss": "unclean",
         "language": "he",
         "lemma": "טָמֵא",
         "morph": "HTd/Aamsa",
@@ -58,7 +95,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "and on the day of",
+        "gloss": "and when it is",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HC/R/Ncmsc",
@@ -74,7 +111,7 @@
           "existing": "6hr",
           "word": 1
         },
-        "gloss": "the pure thing",
+        "gloss": "clean",
         "language": "he",
         "lemma": "טָהוֹר",
         "morph": "HTd/Aamsa",
@@ -90,7 +127,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "This",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HPdxfs",
@@ -106,7 +143,7 @@
           "existing": "yrh",
           "word": 1
         },
-        "gloss": "is the legal procedure of",
+        "gloss": "is the law of",
         "language": "he",
         "lemma": "תּוֹרָה",
         "morph": "HNcfsc",
@@ -124,7 +161,7 @@
           },
           "word": 2
         },
-        "gloss": "serious skin disease",
+        "gloss": "the skin disease",
         "language": "he",
         "lemma": "צָרַעַת",
         "morph": "HTd/Ncfsa",

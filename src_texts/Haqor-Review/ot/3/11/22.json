@@ -1,6 +1,75 @@
 {
   "book": 3,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "object",
+        "position": 0
+      },
+      {
+        "gloss": "these",
+        "position": 1
+      },
+      {
+        "gloss": "among them",
+        "position": 2
+      },
+      {
+        "gloss": "You may eat",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "the locust",
+        "position": 5
+      },
+      {
+        "gloss": "of its kind",
+        "position": 6
+      },
+      {
+        "gloss": "and",
+        "position": 7
+      },
+      {
+        "gloss": "the bald locust",
+        "position": 8
+      },
+      {
+        "gloss": "of its kind",
+        "position": 9
+      },
+      {
+        "gloss": "and",
+        "position": 10
+      },
+      {
+        "gloss": "the cricket",
+        "position": 11
+      },
+      {
+        "gloss": "of its kind",
+        "position": 12
+      },
+      {
+        "gloss": "and",
+        "position": 13
+      },
+      {
+        "gloss": "the grasshopper",
+        "position": 14
+      },
+      {
+        "gloss": "of its kind",
+        "position": 15
+      }
+    ],
+    "translation": "[You may eat|3] {([object|0])} [these|1] [among them|2]: {([object|4])} [the locust|5] [of its kind|6] [and|7] [the bald locust|8] [of its kind|9] [and|10] [the cricket|11] [of its kind|12] [and|13] [the grasshopper|14] [of its kind|15]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +111,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "any of them",
+        "gloss": "among them",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR/Sp3mp",
@@ -58,7 +127,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "you will eat",
+        "gloss": "You may eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi2mp",
@@ -74,7 +143,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +175,7 @@
           "existing": "myn",
           "word": 0
         },
-        "gloss": "to kind its",
+        "gloss": "of its kind",
         "language": "he",
         "lemma": "מִין",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -122,7 +191,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -138,7 +207,7 @@
           "existing": "sl3m",
           "word": 0
         },
-        "gloss": "the locust",
+        "gloss": "the bald locust",
         "language": "he",
         "lemma": "סָלְעָם",
         "morph": "HTd/Ncmsa",
@@ -154,7 +223,7 @@
           "existing": "myn",
           "word": 0
         },
-        "gloss": "to kind its",
+        "gloss": "of its kind",
         "language": "he",
         "lemma": "מִין",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -170,7 +239,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -186,7 +255,7 @@
           "existing": "7rgl",
           "word": 0
         },
-        "gloss": "the locust",
+        "gloss": "the cricket",
         "language": "he",
         "lemma": "חָרְגֹּל",
         "morph": "HTd/Ncmsa",
@@ -202,7 +271,7 @@
           "existing": "myn",
           "word": 0
         },
-        "gloss": "to kind its",
+        "gloss": "of its kind",
         "language": "he",
         "lemma": "מִין",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -218,7 +287,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -250,7 +319,7 @@
           "existing": "myn",
           "word": 0
         },
-        "gloss": "to kind its",
+        "gloss": "of its kind",
         "language": "he",
         "lemma": "מִין",
         "morph": "HR/Ncmsc/Sp3ms",

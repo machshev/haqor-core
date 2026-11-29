@@ -1,6 +1,119 @@
 {
   "book": 3,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he shall burn",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the clothing",
+        "position": 2
+      },
+      {
+        "gloss": "or",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "the warp",
+        "position": 5
+      },
+      {
+        "gloss": "or",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "the weft",
+        "position": 8
+      },
+      {
+        "gloss": "on wool",
+        "position": 9
+      },
+      {
+        "gloss": "or",
+        "position": 10
+      },
+      {
+        "gloss": "on linen",
+        "position": 11
+      },
+      {
+        "gloss": "or",
+        "position": 12
+      },
+      {
+        "gloss": "object",
+        "position": 13
+      },
+      {
+        "gloss": "any",
+        "position": 14
+      },
+      {
+        "gloss": "equipment of",
+        "position": 15
+      },
+      {
+        "gloss": "leather",
+        "position": 16
+      },
+      {
+        "gloss": "whatever",
+        "position": 17
+      },
+      {
+        "gloss": "has",
+        "position": 18
+      },
+      {
+        "gloss": "on it",
+        "position": 19
+      },
+      {
+        "gloss": "the affected patch",
+        "position": 20
+      },
+      {
+        "gloss": "because",
+        "position": 21
+      },
+      {
+        "gloss": "is a growth",
+        "position": 22
+      },
+      {
+        "gloss": "malignant",
+        "position": 23
+      },
+      {
+        "gloss": "it",
+        "position": 24
+      },
+      {
+        "gloss": "with fire",
+        "position": 25
+      },
+      {
+        "gloss": "It shall be burned",
+        "position": 26
+      }
+    ],
+    "translation": "[And he shall burn|0] {([object|1])} [the clothing|2] [or|3] {([object|4])} [the warp|5] [or|6] {([object|7])} [the weft|8], [on wool|9] [or|10] [on linen|11] [or|12] {([object|13])} [any|14] [equipment of|15] [leather|16], [whatever|17] [has|18] [on it|19] [the affected patch|20], [because|21] [it|24] {[is|22]} [a|22] [malignant|23] [growth|22]. [It shall be burned|26] [with fire|25]."
+  },
   "source": "ot",
   "verse": 52,
   "words": [
@@ -10,7 +123,7 @@
           "existing": "crp",
           "word": 0
         },
-        "gloss": "and he will burn",
+        "gloss": "And he shall burn",
         "language": "he",
         "lemma": "שָׂרַף",
         "morph": "HC/Vqq3ms",
@@ -26,7 +139,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +155,7 @@
           "existing": "bgd",
           "word": 0
         },
-        "gloss": "the garment",
+        "gloss": "the clothing",
         "language": "he",
         "lemma": "בֶּגֶד",
         "morph": "HTd/Ncmsa",
@@ -74,7 +187,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +235,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +251,7 @@
           "existing": "3rb",
           "word": 4
         },
-        "gloss": "the woof",
+        "gloss": "the weft",
         "language": "he",
         "lemma": "עֵרֶב",
         "morph": "HTd/Ncmsa",
@@ -156,7 +269,7 @@
           },
           "word": 0
         },
-        "gloss": "in the wool",
+        "gloss": "on wool",
         "language": "he",
         "lemma": "צֶמֶר",
         "morph": "HRd/Ncmsa",
@@ -190,7 +303,7 @@
           },
           "word": 0
         },
-        "gloss": "in the linen",
+        "gloss": "on linen",
         "language": "he",
         "lemma": "פֵּשֶׁת",
         "morph": "HRd/Ncmpa",
@@ -223,7 +336,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -239,7 +352,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "every",
+        "gloss": "any",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -255,7 +368,7 @@
           "existing": "klh",
           "word": 0
         },
-        "gloss": "article of",
+        "gloss": "equipment of",
         "language": "he",
         "lemma": "כְּלִי",
         "morph": "HNcmsc",
@@ -271,7 +384,7 @@
           "existing": "3wr",
           "word": 1
         },
-        "gloss": "hide",
+        "gloss": "leather",
         "language": "he",
         "lemma": "עוֹר",
         "morph": "HTd/Ncmsa",
@@ -287,7 +400,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "whatever",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -303,7 +416,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will be",
+        "gloss": "has",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -319,7 +432,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "in it",
+        "gloss": "on it",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3ms",
@@ -335,7 +448,7 @@
           "existing": "ng3",
           "word": 1
         },
-        "gloss": "the plague",
+        "gloss": "the affected patch",
         "language": "he",
         "lemma": "נֶגַע",
         "morph": "HTd/Ncmsa",
@@ -351,7 +464,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "because",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -369,7 +482,7 @@
           },
           "word": 2
         },
-        "gloss": "is a serious disease",
+        "gloss": "is a growth",
         "language": "he",
         "lemma": "צָרַעַת",
         "morph": "HNcfsa",
@@ -435,7 +548,7 @@
           "existing": "crp",
           "word": 0
         },
-        "gloss": "it will be burned",
+        "gloss": "It shall be burned",
         "language": "he",
         "lemma": "שָׂרַף",
         "morph": "HVNi3fs",

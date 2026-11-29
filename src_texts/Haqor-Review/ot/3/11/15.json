@@ -1,6 +1,27 @@
 {
   "book": 3,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "object",
+        "position": 0
+      },
+      {
+        "gloss": "any",
+        "position": 1
+      },
+      {
+        "gloss": "raven",
+        "position": 2
+      },
+      {
+        "gloss": "of its kind",
+        "position": 3
+      }
+    ],
+    "translation": "{([object|0])} [any|1] [raven|2] [of its kind|3]"
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +31,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -26,7 +47,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "every",
+        "gloss": "any",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -58,7 +79,7 @@
           "existing": "myn",
           "word": 0
         },
-        "gloss": "to kind its",
+        "gloss": "of its kind",
         "language": "he",
         "lemma": "מִין",
         "morph": "HR/Ncmsc/Sp3ms",

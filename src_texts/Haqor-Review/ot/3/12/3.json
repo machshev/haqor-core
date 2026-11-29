@@ -1,6 +1,31 @@
 {
   "book": 3,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And on day",
+        "position": 0
+      },
+      {
+        "gloss": "the eighth",
+        "position": 1
+      },
+      {
+        "gloss": "shall be circumcised",
+        "position": 2
+      },
+      {
+        "gloss": "the flesh of",
+        "position": 3
+      },
+      {
+        "gloss": "his foreskin",
+        "position": 4
+      }
+    ],
+    "translation": "[And on|0] [the eighth|1] [day|0], [the flesh of|3] [his foreskin|4] [shall be circumcised|2]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +35,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "and on the day",
+        "gloss": "And on day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HC/Rd/Ncmsa",
@@ -26,7 +51,7 @@
           "existing": "xmn",
           "word": 9
         },
-        "gloss": "eighth",
+        "gloss": "the eighth",
         "language": "he",
         "lemma": "שְׁמִינִי",
         "morph": "HTd/Aomsa",
@@ -42,7 +67,7 @@
           "existing": "mwl",
           "word": 0
         },
-        "gloss": "it will be circumcised",
+        "gloss": "shall be circumcised",
         "language": "he",
         "lemma": "מוּל",
         "morph": "HVNi3ms",
@@ -74,7 +99,7 @@
           "existing": "3rl",
           "word": 1
         },
-        "gloss": "foreskin his",
+        "gloss": "his foreskin",
         "language": "he",
         "lemma": "עׇרְלָה",
         "morph": "HNcfsc/Sp3ms",

@@ -1,6 +1,43 @@
 {
   "book": 3,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "a lesion of",
+        "position": 0
+      },
+      {
+        "gloss": "skin disease",
+        "position": 1
+      },
+      {
+        "gloss": "When",
+        "position": 2
+      },
+      {
+        "gloss": "appears",
+        "position": 3
+      },
+      {
+        "gloss": "on someone",
+        "position": 4
+      },
+      {
+        "gloss": "he shall be brought",
+        "position": 5
+      },
+      {
+        "gloss": "to",
+        "position": 6
+      },
+      {
+        "gloss": "the priest",
+        "position": 7
+      }
+    ],
+    "translation": "[When|2] [a lesion of|0] [skin disease|1] [appears|3] [on someone|4], [he shall be brought|5] [to|6] [the priest|7]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "ng3",
           "word": 1
         },
-        "gloss": "a plague of",
+        "gloss": "a lesion of",
         "language": "he",
         "lemma": "נֶגַע",
         "morph": "HNcmsc",
@@ -28,7 +65,7 @@
           },
           "word": 2
         },
-        "gloss": "a serious skin disease",
+        "gloss": "skin disease",
         "language": "he",
         "lemma": "צָרַעַת",
         "morph": "HNcfsa",
@@ -44,7 +81,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "When",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -60,7 +97,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will be",
+        "gloss": "appears",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3fs",
@@ -76,7 +113,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "on anyone",
+        "gloss": "on someone",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HR/Ncmsa",
@@ -92,7 +129,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he will be brought",
+        "gloss": "he shall be brought",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/VHq3ms",

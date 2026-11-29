@@ -1,6 +1,75 @@
 {
   "book": 3,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "then shall examine him",
+        "position": 0
+      },
+      {
+        "gloss": "the priest",
+        "position": 1
+      },
+      {
+        "gloss": "If he finds that",
+        "position": 2
+      },
+      {
+        "gloss": "has covered",
+        "position": 3
+      },
+      {
+        "gloss": "the skin disease",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "all",
+        "position": 6
+      },
+      {
+        "gloss": "his body",
+        "position": 7
+      },
+      {
+        "gloss": "he shall pronounce clean",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "the affected person",
+        "position": 10
+      },
+      {
+        "gloss": "All of it",
+        "position": 11
+      },
+      {
+        "gloss": "has turned",
+        "position": 12
+      },
+      {
+        "gloss": "white",
+        "position": 13
+      },
+      {
+        "gloss": "is clean",
+        "position": 14
+      },
+      {
+        "gloss": "He",
+        "position": 15
+      }
+    ],
+    "translation": "[then|0] [the priest|1] [shall examine him|0]. [If he finds that|2] [the skin disease|4] [has covered|3] {([object|5])} [all|6] [his body|7], [he shall pronounce|8] {([object|9])} [the affected person|10] [clean|8]. [All of it|11] [has turned|12] [white|13]. [He|15] [is clean|14]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "and he will see",
+        "gloss": "then shall examine him",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/Vqq3ms",
@@ -42,7 +111,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "and there!",
+        "gloss": "If he finds that",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HC/Tm",
@@ -58,7 +127,7 @@
           "existing": "ksh",
           "word": 0
         },
-        "gloss": "it has covered",
+        "gloss": "has covered",
         "language": "he",
         "lemma": "כָּסָה",
         "morph": "HVpp3fs",
@@ -76,7 +145,7 @@
           },
           "word": 2
         },
-        "gloss": "the serious skin disease",
+        "gloss": "the skin disease",
         "language": "he",
         "lemma": "צָרַעַת",
         "morph": "HTd/Ncfsa",
@@ -92,7 +161,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -124,7 +193,7 @@
           "existing": "bcr",
           "word": 0
         },
-        "gloss": "flesh his",
+        "gloss": "his body",
         "language": "he",
         "lemma": "בָּשָׂר",
         "morph": "HNcmsc/Sp3ms",
@@ -140,7 +209,7 @@
           "existing": "6hr",
           "word": 0
         },
-        "gloss": "and he will declare pure",
+        "gloss": "he shall pronounce clean",
         "language": "he",
         "lemma": "טָהֵר",
         "morph": "HC/Vpq3ms",
@@ -156,7 +225,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -172,7 +241,7 @@
           "existing": "ng3",
           "word": 1
         },
-        "gloss": "the plagued person",
+        "gloss": "the affected person",
         "language": "he",
         "lemma": "נֶגַע",
         "morph": "HTd/Ncmsa",
@@ -188,7 +257,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all of him",
+        "gloss": "All of it",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc/Sp3ms",
@@ -204,7 +273,7 @@
           "existing": "hpk",
           "word": 0
         },
-        "gloss": "it has turned",
+        "gloss": "has turned",
         "language": "he",
         "lemma": "הָפַךְ",
         "morph": "HVqp3ms",
@@ -236,7 +305,7 @@
           "existing": "6hr",
           "word": 1
         },
-        "gloss": "is pure",
+        "gloss": "is clean",
         "language": "he",
         "lemma": "טָהוֹר",
         "morph": "HAamsa",
@@ -252,7 +321,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he",
+        "gloss": "He",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",

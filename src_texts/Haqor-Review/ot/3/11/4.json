@@ -1,6 +1,95 @@
 {
   "book": 3,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "However",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "these",
+        "position": 2
+      },
+      {
+        "gloss": "not",
+        "position": 3
+      },
+      {
+        "gloss": "you shall eat",
+        "position": 4
+      },
+      {
+        "gloss": "among those that chew",
+        "position": 5
+      },
+      {
+        "gloss": "the cud",
+        "position": 6
+      },
+      {
+        "gloss": "or divide",
+        "position": 7
+      },
+      {
+        "gloss": "the hoof",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "The camel",
+        "position": 10
+      },
+      {
+        "gloss": "although",
+        "position": 11
+      },
+      {
+        "gloss": "chews",
+        "position": 12
+      },
+      {
+        "gloss": "the cud",
+        "position": 13
+      },
+      {
+        "gloss": "it",
+        "position": 14
+      },
+      {
+        "gloss": "the hoof",
+        "position": 15
+      },
+      {
+        "gloss": "not",
+        "position": 16
+      },
+      {
+        "gloss": "does divide",
+        "position": 17
+      },
+      {
+        "gloss": "is unclean",
+        "position": 18
+      },
+      {
+        "gloss": "It",
+        "position": 19
+      },
+      {
+        "gloss": "for you",
+        "position": 20
+      }
+    ],
+    "translation": "[However|0], [among those that chew|5] [the cud|6] [or divide|7] [the hoof|8], {([object|1])} [these|2] [you shall|4] [not|3] [eat|4]. {([object|9])} [The camel|10], [although|11] [it|14] [chews|12] [the cud|13], [does|17] [not|16] [divide|17] [the hoof|15]. [It|19] [is unclean|18] [for you|20]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "2k",
           "word": 0
         },
-        "gloss": "nevertheless",
+        "gloss": "However",
         "language": "he",
         "lemma": "אַךְ",
         "morph": "HTa",
@@ -26,7 +115,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +131,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "these",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HPdxms",
@@ -74,7 +163,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "you must eat",
+        "gloss": "you shall eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi2mp",
@@ -90,7 +179,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "from those which bring up",
+        "gloss": "among those that chew",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HR/Vhrmpc",
@@ -122,7 +211,7 @@
           "existing": "prs",
           "word": 1
         },
-        "gloss": "and from those which divide in two",
+        "gloss": "or divide",
         "language": "he",
         "lemma": "פָּרַס",
         "morph": "HC/R/Vhrmpc",
@@ -154,7 +243,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -170,7 +259,7 @@
           "existing": "gml",
           "word": 0
         },
-        "gloss": "the camel",
+        "gloss": "The camel",
         "language": "he",
         "lemma": "גָּמָל",
         "morph": "HTd/Ncmsa",
@@ -186,7 +275,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "although",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -202,7 +291,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "is bringing up",
+        "gloss": "chews",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HVhrmsc",
@@ -218,7 +307,7 @@
           "existing": "grr",
           "word": 1
         },
-        "gloss": "cud",
+        "gloss": "the cud",
         "language": "he",
         "lemma": "גֵּרָה",
         "morph": "HNcfsa",
@@ -250,7 +339,7 @@
           "existing": "prs",
           "word": 0
         },
-        "gloss": "and a hoof",
+        "gloss": "the hoof",
         "language": "he",
         "lemma": "פַּרְסָה",
         "morph": "HC/Ncfsa",
@@ -266,7 +355,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "not it",
+        "gloss": "not",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HTn/Sp3ms",
@@ -282,7 +371,7 @@
           "existing": "prs",
           "word": 1
         },
-        "gloss": "is dividing in two",
+        "gloss": "does divide",
         "language": "he",
         "lemma": "פָּרַס",
         "morph": "HVhrmsa",
@@ -314,7 +403,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "it",
+        "gloss": "It",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -330,7 +419,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to you",
+        "gloss": "for you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2mp",

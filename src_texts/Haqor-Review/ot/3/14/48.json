@@ -1,6 +1,95 @@
 {
   "book": 3,
   "chapter": 14,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But if",
+        "position": 0
+      },
+      {
+        "gloss": "does",
+        "position": 1
+      },
+      {
+        "gloss": "come",
+        "position": 2
+      },
+      {
+        "gloss": "the priest",
+        "position": 3
+      },
+      {
+        "gloss": "and on inspection",
+        "position": 4
+      },
+      {
+        "gloss": "finds that",
+        "position": 5
+      },
+      {
+        "gloss": "not",
+        "position": 6
+      },
+      {
+        "gloss": "has spread",
+        "position": 7
+      },
+      {
+        "gloss": "the affected patch",
+        "position": 8
+      },
+      {
+        "gloss": "in the house",
+        "position": 9
+      },
+      {
+        "gloss": "after",
+        "position": 10
+      },
+      {
+        "gloss": "the plastering of",
+        "position": 11
+      },
+      {
+        "gloss": "object",
+        "position": 12
+      },
+      {
+        "gloss": "the house",
+        "position": 13
+      },
+      {
+        "gloss": "then shall pronounce clean",
+        "position": 14
+      },
+      {
+        "gloss": "the priest",
+        "position": 15
+      },
+      {
+        "gloss": "object",
+        "position": 16
+      },
+      {
+        "gloss": "the house",
+        "position": 17
+      },
+      {
+        "gloss": "because",
+        "position": 18
+      },
+      {
+        "gloss": "was healed",
+        "position": 19
+      },
+      {
+        "gloss": "the affected patch",
+        "position": 20
+      }
+    ],
+    "translation": "[But if|0] [the priest|3] [does|1] [come|2], [and on inspection|4] [finds that|5] [the affected patch|8] [has|7] [not|6] [spread|7] [in the house|9] [after|10] [the plastering of|11] {([object|12])} [the house|13], [then|14] [the priest|15] [shall pronounce|14] {([object|16])} [the house|17] [clean|14], [because|18] [the affected patch|20] [was healed|19]."
+  },
   "source": "ot",
   "verse": 48,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "and if",
+        "gloss": "But if",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC/C",
@@ -26,7 +115,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "indeed",
+        "gloss": "does",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqa",
@@ -42,7 +131,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "he will come",
+        "gloss": "come",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqi3ms",
@@ -74,7 +163,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "and he will see",
+        "gloss": "and on inspection",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/Vqq3ms",
@@ -90,7 +179,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "and there!",
+        "gloss": "finds that",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HC/Tm",
@@ -124,7 +213,7 @@
           },
           "word": 0
         },
-        "gloss": "it has spread",
+        "gloss": "has spread",
         "language": "he",
         "lemma": "פָּשָׂה",
         "morph": "HVqp3ms",
@@ -140,7 +229,7 @@
           "existing": "ng3",
           "word": 1
         },
-        "gloss": "the plague",
+        "gloss": "the affected patch",
         "language": "he",
         "lemma": "נֶגַע",
         "morph": "HTd/Ncmsa",
@@ -188,7 +277,7 @@
           "existing": "6w7",
           "word": 1
         },
-        "gloss": "was plastered",
+        "gloss": "the plastering of",
         "language": "he",
         "lemma": "טוּחַ",
         "morph": "HVNc",
@@ -204,7 +293,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -236,7 +325,7 @@
           "existing": "6hr",
           "word": 0
         },
-        "gloss": "and he will declare pure",
+        "gloss": "then shall pronounce clean",
         "language": "he",
         "lemma": "טָהֵר",
         "morph": "HC/Vpq3ms",
@@ -268,7 +357,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -300,7 +389,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "because",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -316,7 +405,7 @@
           "existing": "rp2",
           "word": 0
         },
-        "gloss": "it has been healed",
+        "gloss": "was healed",
         "language": "he",
         "lemma": "רָפָא",
         "morph": "HVNp3ms",
@@ -332,7 +421,7 @@
           "existing": "ng3",
           "word": 1
         },
-        "gloss": "the plague",
+        "gloss": "the affected patch",
         "language": "he",
         "lemma": "נֶגַע",
         "morph": "HTd/Ncmsa",

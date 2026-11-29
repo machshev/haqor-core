@@ -1,6 +1,47 @@
 {
   "book": 3,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "from their meat",
+        "position": 0
+      },
+      {
+        "gloss": "not",
+        "position": 1
+      },
+      {
+        "gloss": "You shall eat",
+        "position": 2
+      },
+      {
+        "gloss": "and their carcasses",
+        "position": 3
+      },
+      {
+        "gloss": "not",
+        "position": 4
+      },
+      {
+        "gloss": "you shall touch",
+        "position": 5
+      },
+      {
+        "gloss": "are unclean",
+        "position": 6
+      },
+      {
+        "gloss": "They",
+        "position": 7
+      },
+      {
+        "gloss": "to you",
+        "position": 8
+      }
+    ],
+    "translation": "[You shall|2] [not|1] [eat|2] [from their meat|0] [and|3] [you shall|5] [not|4] [touch|5] [their carcasses|3]. [They|7] {[are|6]} [unclean|6] [to you|8]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "bcr",
           "word": 0
         },
-        "gloss": "any of meat their",
+        "gloss": "from their meat",
         "language": "he",
         "lemma": "בָּשָׂר",
         "morph": "HR/Ncmsc/Sp3mp",
@@ -42,7 +83,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "you must eat",
+        "gloss": "You shall eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi2mp",
@@ -58,7 +99,7 @@
           "existing": "nbl",
           "word": 1
         },
-        "gloss": "and carcass their",
+        "gloss": "and their carcasses",
         "language": "he",
         "lemma": "נְבֵלָה",
         "morph": "HC/R/Ncfsc/Sp3mp",
@@ -90,7 +131,7 @@
           "existing": "ng3",
           "word": 0
         },
-        "gloss": "you will touch",
+        "gloss": "you shall touch",
         "language": "he",
         "lemma": "נָגַע",
         "morph": "HVqi2mp",
@@ -122,7 +163,7 @@
           "existing": "hw2",
           "word": 2
         },
-        "gloss": "they",
+        "gloss": "They",
         "language": "he",
         "lemma": "הֵם",
         "morph": "HPp3mp",

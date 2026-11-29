@@ -1,6 +1,35 @@
 {
   "book": 3,
   "chapter": 14,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "This is",
+        "position": 0
+      },
+      {
+        "gloss": "the law of",
+        "position": 1
+      },
+      {
+        "gloss": "every",
+        "position": 2
+      },
+      {
+        "gloss": "affected patch of",
+        "position": 3
+      },
+      {
+        "gloss": "the skin disease",
+        "position": 4
+      },
+      {
+        "gloss": "and of the scaly lesion",
+        "position": 5
+      }
+    ],
+    "translation": "[This|0] {[is|0]} [the law of|1] [every|2] [affected patch of|3] [the skin disease|4] [and of the scaly lesion|5]"
+  },
   "source": "ot",
   "verse": 54,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "This is",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HPdxfs",
@@ -26,7 +55,7 @@
           "existing": "yrh",
           "word": 1
         },
-        "gloss": "is the legal procedure",
+        "gloss": "the law of",
         "language": "he",
         "lemma": "תּוֹרָה",
         "morph": "HTd/Ncfsa",
@@ -42,7 +71,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "to every",
+        "gloss": "every",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -58,7 +87,7 @@
           "existing": "ng3",
           "word": 1
         },
-        "gloss": "plague of",
+        "gloss": "affected patch of",
         "language": "he",
         "lemma": "נֶגַע",
         "morph": "HNcmsc",
@@ -76,7 +105,7 @@
           },
           "word": 2
         },
-        "gloss": "serious skin disease",
+        "gloss": "the skin disease",
         "language": "he",
         "lemma": "צָרַעַת",
         "morph": "HTd/Ncfsa",
@@ -92,7 +121,7 @@
           "existing": "ntq",
           "word": 1
         },
-        "gloss": "and to scall",
+        "gloss": "and of the scaly lesion",
         "language": "he",
         "lemma": "נֶתֶק",
         "morph": "HC/Rd/Ncmsa",

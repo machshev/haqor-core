@@ -1,6 +1,47 @@
 {
   "book": 3,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And shall see",
+        "position": 0
+      },
+      {
+        "gloss": "the priest",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the affected patch",
+        "position": 3
+      },
+      {
+        "gloss": "and he shall set aside",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "the affected article",
+        "position": 6
+      },
+      {
+        "gloss": "for seven",
+        "position": 7
+      },
+      {
+        "gloss": "days",
+        "position": 8
+      }
+    ],
+    "translation": "[And|0] [the priest|1] [shall see|0] {([object|2])} [the affected patch|3], [and he shall set aside|4] {([object|5])} [the affected article|6] {[for|7]} [seven|7] [days|8]."
+  },
   "source": "ot",
   "verse": 50,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "and he will see",
+        "gloss": "And shall see",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/Vqq3ms",
@@ -42,7 +83,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +99,7 @@
           "existing": "ng3",
           "word": 1
         },
-        "gloss": "the plague",
+        "gloss": "the affected patch",
         "language": "he",
         "lemma": "נֶגַע",
         "morph": "HTd/Ncmsa",
@@ -74,7 +115,7 @@
           "existing": "sgr",
           "word": 0
         },
-        "gloss": "and he will shut up",
+        "gloss": "and he shall set aside",
         "language": "he",
         "lemma": "סָגַר",
         "morph": "HC/Vhq3ms",
@@ -90,7 +131,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +147,7 @@
           "existing": "ng3",
           "word": 1
         },
-        "gloss": "the plague",
+        "gloss": "the affected article",
         "language": "he",
         "lemma": "נֶגַע",
         "morph": "HTd/Ncmsa",
@@ -122,7 +163,7 @@
           "existing": "xb3",
           "word": 0
         },
-        "gloss": "seven",
+        "gloss": "for seven",
         "language": "he",
         "lemma": "שֶׁבַע",
         "morph": "HAcmsc",

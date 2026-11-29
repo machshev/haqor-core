@@ -1,6 +1,87 @@
 {
   "book": 3,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "I am",
+        "position": 1
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "your God",
+        "position": 3
+      },
+      {
+        "gloss": "And you shall make yourselves holy",
+        "position": 4
+      },
+      {
+        "gloss": "and you shall be",
+        "position": 5
+      },
+      {
+        "gloss": "holy people",
+        "position": 6
+      },
+      {
+        "gloss": "because",
+        "position": 7
+      },
+      {
+        "gloss": "am holy",
+        "position": 8
+      },
+      {
+        "gloss": "I",
+        "position": 9
+      },
+      {
+        "gloss": "And not",
+        "position": 10
+      },
+      {
+        "gloss": "you shall make unclean",
+        "position": 11
+      },
+      {
+        "gloss": "object",
+        "position": 12
+      },
+      {
+        "gloss": "yourselves",
+        "position": 13
+      },
+      {
+        "gloss": "with any",
+        "position": 14
+      },
+      {
+        "gloss": "creature",
+        "position": 15
+      },
+      {
+        "gloss": "that crawls",
+        "position": 16
+      },
+      {
+        "gloss": "on",
+        "position": 17
+      },
+      {
+        "gloss": "the earth",
+        "position": 18
+      }
+    ],
+    "translation": "[For|0] [I|1] {[am|1]} [Yahweh|2] [your God|3]. [And you shall make yourselves holy|4], [and you shall be|5] [holy|6] {[people|6]}, [because|7] [I|9] {[am|8]} [holy|8]. [And|10] [you shall|11] [not|10] [make|11] {([object|12])} [yourselves|13] [unclean|11] [with any|14] [creature|15] [that crawls|16] [on|17] [the earth|18]."
+  },
   "source": "ot",
   "verse": 44,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +107,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "I",
+        "gloss": "I am",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HPp1cs",
@@ -42,7 +123,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "am Yahweh",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -58,7 +139,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2mp",
@@ -74,7 +155,7 @@
           "existing": "qdx",
           "word": 1
         },
-        "gloss": "and you will keep yourselves holy",
+        "gloss": "And you shall make yourselves holy",
         "language": "he",
         "lemma": "קָדַשׁ",
         "morph": "HC/Vtq2mp",
@@ -90,7 +171,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and you will be",
+        "gloss": "and you shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqq2mp",
@@ -106,7 +187,7 @@
           "existing": "qdx",
           "word": 2
         },
-        "gloss": "holy",
+        "gloss": "holy people",
         "language": "he",
         "lemma": "קָדוֹשׁ",
         "morph": "HAampa",
@@ -122,7 +203,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "because",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -170,7 +251,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "And not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -186,7 +267,7 @@
           "existing": "6m2",
           "word": 0
         },
-        "gloss": "you must make unclean",
+        "gloss": "you shall make unclean",
         "language": "he",
         "lemma": "טָמֵא",
         "morph": "HVpj2mp",
@@ -202,7 +283,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -218,7 +299,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "selves your",
+        "gloss": "yourselves",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbpc/Sp2cp",
@@ -234,7 +315,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "by any",
+        "gloss": "with any",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -250,7 +331,7 @@
           "existing": "xr9",
           "word": 0
         },
-        "gloss": "swarming thing",
+        "gloss": "creature",
         "language": "he",
         "lemma": "שֶׁרֶץ",
         "morph": "HTd/Ncmsa",
@@ -266,7 +347,7 @@
           "existing": "rmc",
           "word": 0
         },
-        "gloss": "which creeps",
+        "gloss": "that crawls",
         "language": "he",
         "lemma": "רָמַשׂ",
         "morph": "HTd/Vqrmsa",

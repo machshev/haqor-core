@@ -1,6 +1,55 @@
 {
   "book": 3,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "then shall command",
+        "position": 0
+      },
+      {
+        "gloss": "the priest",
+        "position": 1
+      },
+      {
+        "gloss": "and they shall wash",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "the article that",
+        "position": 4
+      },
+      {
+        "gloss": "bears",
+        "position": 5
+      },
+      {
+        "gloss": "the affected patch",
+        "position": 6
+      },
+      {
+        "gloss": "And he shall isolate it",
+        "position": 7
+      },
+      {
+        "gloss": "for seven",
+        "position": 8
+      },
+      {
+        "gloss": "a days",
+        "position": 9
+      },
+      {
+        "gloss": "second",
+        "position": 10
+      }
+    ],
+    "translation": "[then|0] [the priest|1] [shall command|0], [and they shall wash|2] {([object|3])} [the article that|4] [bears|5] [the affected patch|6]. [And he shall isolate it|7] {[for|8]} [a|9] [second|10] [seven|8] [days|9]."
+  },
   "source": "ot",
   "verse": 54,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "and he will command",
+        "gloss": "then shall command",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HC/Vpq3ms",
@@ -42,7 +91,7 @@
           "existing": "kbs",
           "word": 0
         },
-        "gloss": "and they will wash",
+        "gloss": "and they shall wash",
         "language": "he",
         "lemma": "כָּבַס",
         "morph": "HC/Vpq3cp",
@@ -58,7 +107,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +123,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that which",
+        "gloss": "the article that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -90,7 +139,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "is in it",
+        "gloss": "bears",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3ms",
@@ -106,7 +155,7 @@
           "existing": "ng3",
           "word": 1
         },
-        "gloss": "the plague",
+        "gloss": "the affected patch",
         "language": "he",
         "lemma": "נֶגַע",
         "morph": "HTd/Ncmsa",
@@ -122,7 +171,7 @@
           "existing": "sgr",
           "word": 0
         },
-        "gloss": "and he will shut up it",
+        "gloss": "And he shall isolate it",
         "language": "he",
         "lemma": "סָגַר",
         "morph": "HC/Vhq3ms/Sp3ms",
@@ -138,7 +187,7 @@
           "existing": "xb3",
           "word": 0
         },
-        "gloss": "seven",
+        "gloss": "for seven",
         "language": "he",
         "lemma": "שֶׁבַע",
         "morph": "HAcmsc",
@@ -154,7 +203,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "days",
+        "gloss": "a days",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HNcmpa",
@@ -170,7 +219,7 @@
           "existing": "xnh",
           "word": 4
         },
-        "gloss": "a second",
+        "gloss": "second",
         "language": "he",
         "lemma": "שֵׁנִי",
         "morph": "HAofsa",

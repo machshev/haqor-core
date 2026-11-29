@@ -1,6 +1,87 @@
 {
   "book": 3,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "However",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "these",
+        "position": 2
+      },
+      {
+        "gloss": "you may eat",
+        "position": 3
+      },
+      {
+        "gloss": "among all",
+        "position": 4
+      },
+      {
+        "gloss": "swarming creatures",
+        "position": 5
+      },
+      {
+        "gloss": "winged",
+        "position": 6
+      },
+      {
+        "gloss": "that walk",
+        "position": 7
+      },
+      {
+        "gloss": "on",
+        "position": 8
+      },
+      {
+        "gloss": "all fours",
+        "position": 9
+      },
+      {
+        "gloss": "those that",
+        "position": 10
+      },
+      {
+        "gloss": "have",
+        "position": 11
+      },
+      {
+        "gloss": "jointed legs",
+        "position": 12
+      },
+      {
+        "gloss": "above",
+        "position": 13
+      },
+      {
+        "gloss": "their feet",
+        "position": 14
+      },
+      {
+        "gloss": "to leap",
+        "position": 15
+      },
+      {
+        "gloss": "with them",
+        "position": 16
+      },
+      {
+        "gloss": "on",
+        "position": 17
+      },
+      {
+        "gloss": "the ground",
+        "position": 18
+      }
+    ],
+    "translation": "[However|0], {([object|1])} [these|2] [you may eat|3] [among all|4] [winged|6] [swarming creatures|5] [that walk|7] [on|8] [all fours|9], [those that|10] [have|11] [jointed legs|12] [above|13] [their feet|14] [to leap|15] [with them|16] [on|17] [the ground|18]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "2k",
           "word": 0
         },
-        "gloss": "nevertheless",
+        "gloss": "However",
         "language": "he",
         "lemma": "אַךְ",
         "morph": "HTa",
@@ -26,7 +107,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +123,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "these",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HPdxms",
@@ -58,7 +139,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "you will eat",
+        "gloss": "you may eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi2mp",
@@ -74,7 +155,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "from every",
+        "gloss": "among all",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -90,7 +171,7 @@
           "existing": "xr9",
           "word": 0
         },
-        "gloss": "swarming thing of",
+        "gloss": "swarming creatures",
         "language": "he",
         "lemma": "שֶׁרֶץ",
         "morph": "HNcmsc",
@@ -106,7 +187,7 @@
           "existing": "3wp",
           "word": 1
         },
-        "gloss": "wing",
+        "gloss": "winged",
         "language": "he",
         "lemma": "עוֹף",
         "morph": "HTd/Ncmsa",
@@ -122,7 +203,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "which walks",
+        "gloss": "that walk",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HTd/Vqrmsa",
@@ -154,7 +235,7 @@
           "existing": "rb3",
           "word": 0
         },
-        "gloss": "four legs",
+        "gloss": "all fours",
         "language": "he",
         "lemma": "אַרְבַּע",
         "morph": "HAcfsa",
@@ -170,7 +251,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "those that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -186,7 +267,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "belong to it",
+        "gloss": "have",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -202,7 +283,7 @@
           "existing": "kr3",
           "word": 1
         },
-        "gloss": "legs",
+        "gloss": "jointed legs",
         "language": "he",
         "lemma": "כֶּרַע",
         "morph": "HNcbda",
@@ -218,7 +299,7 @@
           "existing": "3lh",
           "word": 3
         },
-        "gloss": "from above",
+        "gloss": "above",
         "language": "he",
         "lemma": "מַעַל",
         "morph": "HR/D",
@@ -234,7 +315,7 @@
           "existing": "rgl",
           "word": 0
         },
-        "gloss": "feet its",
+        "gloss": "their feet",
         "language": "he",
         "lemma": "רֶגֶל",
         "morph": "HR/Ncfdc/Sp3ms",
@@ -252,7 +333,7 @@
           },
           "word": 0
         },
-        "gloss": "to hop",
+        "gloss": "to leap",
         "language": "he",
         "lemma": "נָתַר",
         "morph": "HR/Vpc",

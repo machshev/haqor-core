@@ -1,6 +1,55 @@
 {
   "book": 3,
   "chapter": 18,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "the nakedness of",
+        "position": 0
+      },
+      {
+        "gloss": "your father",
+        "position": 1
+      },
+      {
+        "gloss": "or the nakedness of",
+        "position": 2
+      },
+      {
+        "gloss": "your mother",
+        "position": 3
+      },
+      {
+        "gloss": "not",
+        "position": 4
+      },
+      {
+        "gloss": "You shall uncover",
+        "position": 5
+      },
+      {
+        "gloss": "is your mother",
+        "position": 6
+      },
+      {
+        "gloss": "She",
+        "position": 7
+      },
+      {
+        "gloss": "not",
+        "position": 8
+      },
+      {
+        "gloss": "You shall uncover",
+        "position": 9
+      },
+      {
+        "gloss": "her nakedness",
+        "position": 10
+      }
+    ],
+    "translation": "[You shall|5] [not|4] [uncover|5] [the nakedness of|0] [your father|1] [or the nakedness of|2] [your mother|3]. [She|7] [is your mother|6]. [You shall|9] [not|8] [uncover|9] [her nakedness|10]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -26,7 +75,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father your",
+        "gloss": "your father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp2ms",
@@ -42,7 +91,7 @@
           "existing": "3rh",
           "word": 3
         },
-        "gloss": "and the nakedness of",
+        "gloss": "or the nakedness of",
         "language": "he",
         "lemma": "עֶרְוָה",
         "morph": "HC/Ncfsc",
@@ -58,7 +107,7 @@
           "existing": "2mm",
           "word": 1
         },
-        "gloss": "mother your",
+        "gloss": "your mother",
         "language": "he",
         "lemma": "אֵם",
         "morph": "HNcfsc/Sp2ms",
@@ -90,7 +139,7 @@
           "existing": "glh",
           "word": 0
         },
-        "gloss": "you will uncover",
+        "gloss": "You shall uncover",
         "language": "he",
         "lemma": "גָּלָה",
         "morph": "HVpi2ms",
@@ -106,7 +155,7 @@
           "existing": "2mm",
           "word": 1
         },
-        "gloss": "is mother your",
+        "gloss": "is your mother",
         "language": "he",
         "lemma": "אֵם",
         "morph": "HNcfsc/Sp2ms",
@@ -122,7 +171,7 @@
           "existing": "hw2",
           "word": 1
         },
-        "gloss": "she",
+        "gloss": "She",
         "language": "he",
         "lemma": "הִיא",
         "morph": "HPp3fs",
@@ -154,7 +203,7 @@
           "existing": "glh",
           "word": 0
         },
-        "gloss": "you will uncover",
+        "gloss": "You shall uncover",
         "language": "he",
         "lemma": "גָּלָה",
         "morph": "HVpi2ms",
@@ -170,7 +219,7 @@
           "existing": "3rh",
           "word": 3
         },
-        "gloss": "nakedness her",
+        "gloss": "her nakedness",
         "language": "he",
         "lemma": "עֶרְוָה",
         "morph": "HNcfsc/Sp3fs",

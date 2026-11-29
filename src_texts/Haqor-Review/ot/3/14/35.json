@@ -1,6 +1,55 @@
 {
   "book": 3,
   "chapter": 14,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "the person shall come",
+        "position": 0
+      },
+      {
+        "gloss": "who",
+        "position": 1
+      },
+      {
+        "gloss": "owns",
+        "position": 2
+      },
+      {
+        "gloss": "the house",
+        "position": 3
+      },
+      {
+        "gloss": "and he shall inform",
+        "position": 4
+      },
+      {
+        "gloss": "the priest",
+        "position": 5
+      },
+      {
+        "gloss": "saying",
+        "position": 6
+      },
+      {
+        "gloss": "Something like an affected patch",
+        "position": 7
+      },
+      {
+        "gloss": "has appeared",
+        "position": 8
+      },
+      {
+        "gloss": "to me",
+        "position": 9
+      },
+      {
+        "gloss": "in the house",
+        "position": 10
+      }
+    ],
+    "translation": "[the person|0] [who|1] [owns|2] [the house|3] [shall come|0], [and he shall inform|4] [the priest|5], [saying|6], ‘{[Something|7]} [like an affected patch|7] [has appeared|8] [to me|9] [in the house|10].’"
+  },
   "source": "ot",
   "verse": 35,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he will come",
+        "gloss": "the person shall come",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqq3ms",
@@ -26,7 +75,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "the one whom",
+        "gloss": "who",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -42,7 +91,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "belongs to him",
+        "gloss": "owns",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -74,7 +123,7 @@
           "existing": "ngd",
           "word": 0
         },
-        "gloss": "and he will tell",
+        "gloss": "and he shall inform",
         "language": "he",
         "lemma": "נָגַד",
         "morph": "HC/Vhq3ms",
@@ -90,7 +139,7 @@
           "existing": "khn",
           "word": 0
         },
-        "gloss": "to the priest",
+        "gloss": "the priest",
         "language": "he",
         "lemma": "כֹּהֵן",
         "morph": "HRd/Ncmsa",
@@ -122,7 +171,7 @@
           "existing": "ng3",
           "word": 1
         },
-        "gloss": "like a plague",
+        "gloss": "Something like an affected patch",
         "language": "he",
         "lemma": "נֶגַע",
         "morph": "HR/Ncmsa",
@@ -138,7 +187,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "it has appeared",
+        "gloss": "has appeared",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HVNp3ms",

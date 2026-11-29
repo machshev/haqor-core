@@ -1,6 +1,47 @@
 {
   "book": 3,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And every",
+        "position": 0
+      },
+      {
+        "gloss": "creature",
+        "position": 1
+      },
+      {
+        "gloss": "that swarms",
+        "position": 2
+      },
+      {
+        "gloss": "on",
+        "position": 3
+      },
+      {
+        "gloss": "the ground",
+        "position": 4
+      },
+      {
+        "gloss": "is a detestable thing",
+        "position": 5
+      },
+      {
+        "gloss": "it",
+        "position": 6
+      },
+      {
+        "gloss": "not",
+        "position": 7
+      },
+      {
+        "gloss": "It shall be eaten",
+        "position": 8
+      }
+    ],
+    "translation": "[And every|0] [creature|1] [that swarms|2] [on|3] [the ground|4]—[it|6] {[is|5]} [a detestable thing|5]. [It shall|8] [not|7] [be eaten|8]."
+  },
   "source": "ot",
   "verse": 41,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "and every",
+        "gloss": "And every",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/Ncmsc",
@@ -26,7 +67,7 @@
           "existing": "xr9",
           "word": 0
         },
-        "gloss": "swarming thing",
+        "gloss": "creature",
         "language": "he",
         "lemma": "שֶׁרֶץ",
         "morph": "HTd/Ncmsa",
@@ -42,7 +83,7 @@
           "existing": "xr9",
           "word": 1
         },
-        "gloss": "which swarms",
+        "gloss": "that swarms",
         "language": "he",
         "lemma": "שָׁרַץ",
         "morph": "HTd/Vqrmsa",
@@ -74,7 +115,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "the earth",
+        "gloss": "the ground",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HTd/Ncbsa",
@@ -138,7 +179,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "it will be eaten",
+        "gloss": "It shall be eaten",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVNi3ms",

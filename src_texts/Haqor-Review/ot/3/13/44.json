@@ -1,6 +1,51 @@
 {
   "book": 3,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "is a man with",
+        "position": 0
+      },
+      {
+        "gloss": "skin disease",
+        "position": 1
+      },
+      {
+        "gloss": "he",
+        "position": 2
+      },
+      {
+        "gloss": "is unclean",
+        "position": 3
+      },
+      {
+        "gloss": "He",
+        "position": 4
+      },
+      {
+        "gloss": "certainly",
+        "position": 5
+      },
+      {
+        "gloss": "must pronounce him unclean",
+        "position": 6
+      },
+      {
+        "gloss": "The priest",
+        "position": 7
+      },
+      {
+        "gloss": "is on his head",
+        "position": 8
+      },
+      {
+        "gloss": "His lesion",
+        "position": 9
+      }
+    ],
+    "translation": "[he|2] [is a man with|0] [skin disease|1]. [He|4] [is unclean|3]. [The priest|7] [must|6] [certainly|5] [pronounce him unclean|6]. [His lesion|9] [is on his head|8]."
+  },
   "source": "ot",
   "verse": 44,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "is a person",
+        "gloss": "is a man with",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsc",
@@ -26,7 +71,7 @@
           "existing": "9r3",
           "word": 1
         },
-        "gloss": "who has a serious skin disease",
+        "gloss": "skin disease",
         "language": "he",
         "lemma": "צָרַע",
         "morph": "HVqsmsa",
@@ -74,7 +119,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he",
+        "gloss": "He",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -90,7 +135,7 @@
           "existing": "6m2",
           "word": 0
         },
-        "gloss": "surely",
+        "gloss": "certainly",
         "language": "he",
         "lemma": "טָמֵא",
         "morph": "HVpa",
@@ -106,7 +151,7 @@
           "existing": "6m2",
           "word": 0
         },
-        "gloss": "he will declare unclean him",
+        "gloss": "must pronounce him unclean",
         "language": "he",
         "lemma": "טָמֵא",
         "morph": "HVpi3ms/Sp3ms",
@@ -122,7 +167,7 @@
           "existing": "khn",
           "word": 0
         },
-        "gloss": "the priest",
+        "gloss": "The priest",
         "language": "he",
         "lemma": "כֹּהֵן",
         "morph": "HTd/Ncmsa",
@@ -138,7 +183,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "is on head his",
+        "gloss": "is on his head",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -154,7 +199,7 @@
           "existing": "ng3",
           "word": 1
         },
-        "gloss": "plague his",
+        "gloss": "His lesion",
         "language": "he",
         "lemma": "נֶגַע",
         "morph": "HNcmsc/Sp3ms",

@@ -1,6 +1,111 @@
 {
   "book": 3,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he shall see",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the affected patch",
+        "position": 2
+      },
+      {
+        "gloss": "on the day",
+        "position": 3
+      },
+      {
+        "gloss": "seventh",
+        "position": 4
+      },
+      {
+        "gloss": "If",
+        "position": 5
+      },
+      {
+        "gloss": "has spread",
+        "position": 6
+      },
+      {
+        "gloss": "the affected patch",
+        "position": 7
+      },
+      {
+        "gloss": "on the clothing",
+        "position": 8
+      },
+      {
+        "gloss": "or",
+        "position": 9
+      },
+      {
+        "gloss": "in the warp",
+        "position": 10
+      },
+      {
+        "gloss": "or",
+        "position": 11
+      },
+      {
+        "gloss": "in the weft",
+        "position": 12
+      },
+      {
+        "gloss": "or",
+        "position": 13
+      },
+      {
+        "gloss": "on the leather",
+        "position": 14
+      },
+      {
+        "gloss": "of any",
+        "position": 15
+      },
+      {
+        "gloss": "which",
+        "position": 16
+      },
+      {
+        "gloss": "was made",
+        "position": 17
+      },
+      {
+        "gloss": "the leather",
+        "position": 18
+      },
+      {
+        "gloss": "equipment into",
+        "position": 19
+      },
+      {
+        "gloss": "is a growth",
+        "position": 20
+      },
+      {
+        "gloss": "malignant",
+        "position": 21
+      },
+      {
+        "gloss": "the affected patch",
+        "position": 22
+      },
+      {
+        "gloss": "is unclean",
+        "position": 23
+      },
+      {
+        "gloss": "It",
+        "position": 24
+      }
+    ],
+    "translation": "[And he shall see|0] {([object|1])} [the affected patch|2] [on the|3] [seventh|4] [day|3]. [If|5] [the affected patch|7] [has spread|6] [on the clothing|8] [or|9] [in the warp|10] [or|11] [in the weft|12] [or|13] [on the leather|14]—[of any|15] [equipment into|19] [which|16] [the leather|18] [was made|17]—[the affected patch|22] {[is|20]} [a|20] [malignant|21] [growth|20]. [It|24] {[is|23]} [unclean|23]."
+  },
   "source": "ot",
   "verse": 51,
   "words": [
@@ -10,7 +115,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "and he will see",
+        "gloss": "And he shall see",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/Vqq3ms",
@@ -26,7 +131,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +147,7 @@
           "existing": "ng3",
           "word": 1
         },
-        "gloss": "the plague",
+        "gloss": "the affected patch",
         "language": "he",
         "lemma": "נֶגַע",
         "morph": "HTd/Ncmsa",
@@ -90,7 +195,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "If",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -108,7 +213,7 @@
           },
           "word": 0
         },
-        "gloss": "it has spread",
+        "gloss": "has spread",
         "language": "he",
         "lemma": "פָּשָׂה",
         "morph": "HVqp3ms",
@@ -124,7 +229,7 @@
           "existing": "ng3",
           "word": 1
         },
-        "gloss": "the plague",
+        "gloss": "the affected patch",
         "language": "he",
         "lemma": "נֶגַע",
         "morph": "HTd/Ncmsa",
@@ -140,7 +245,7 @@
           "existing": "bgd",
           "word": 0
         },
-        "gloss": "in the clothing",
+        "gloss": "on the clothing",
         "language": "he",
         "lemma": "בֶּגֶד",
         "morph": "HRd/Ncmsa",
@@ -204,7 +309,7 @@
           "existing": "3rb",
           "word": 4
         },
-        "gloss": "in the woof",
+        "gloss": "in the weft",
         "language": "he",
         "lemma": "עֵרֶב",
         "morph": "HRd/Ncmsa",
@@ -236,7 +341,7 @@
           "existing": "3wr",
           "word": 1
         },
-        "gloss": "in the hide",
+        "gloss": "on the leather",
         "language": "he",
         "lemma": "עוֹר",
         "morph": "HRd/Ncmsa",
@@ -252,7 +357,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "to all",
+        "gloss": "of any",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsa",
@@ -268,7 +373,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "which",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -284,7 +389,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "it will be made",
+        "gloss": "was made",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVNi3ms",
@@ -300,7 +405,7 @@
           "existing": "3wr",
           "word": 1
         },
-        "gloss": "the hide",
+        "gloss": "the leather",
         "language": "he",
         "lemma": "עוֹר",
         "morph": "HTd/Ncmsa",
@@ -316,7 +421,7 @@
           "existing": "l2k",
           "word": 1
         },
-        "gloss": "into a product",
+        "gloss": "equipment into",
         "language": "he",
         "lemma": "מְלָאכָה",
         "morph": "HR/Ncfsa",
@@ -334,7 +439,7 @@
           },
           "word": 2
         },
-        "gloss": "is a serious disease",
+        "gloss": "is a growth",
         "language": "he",
         "lemma": "צָרַעַת",
         "morph": "HNcfsa",
@@ -368,7 +473,7 @@
           "existing": "ng3",
           "word": 1
         },
-        "gloss": "the plague",
+        "gloss": "the affected patch",
         "language": "he",
         "lemma": "נֶגַע",
         "morph": "HTd/Ncmsa",
@@ -400,7 +505,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "it",
+        "gloss": "It",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",

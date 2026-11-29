@@ -1,6 +1,59 @@
 {
   "book": 3,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "the person shall shave",
+        "position": 0
+      },
+      {
+        "gloss": "but",
+        "position": 1
+      },
+      {
+        "gloss": "the scaly lesion",
+        "position": 2
+      },
+      {
+        "gloss": "not",
+        "position": 3
+      },
+      {
+        "gloss": "shall be shaved",
+        "position": 4
+      },
+      {
+        "gloss": "And shall isolate",
+        "position": 5
+      },
+      {
+        "gloss": "the priest",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "the person with the scaly lesion",
+        "position": 8
+      },
+      {
+        "gloss": "for seven",
+        "position": 9
+      },
+      {
+        "gloss": "days",
+        "position": 10
+      },
+      {
+        "gloss": "a second",
+        "position": 11
+      }
+    ],
+    "translation": "[the person shall shave|0], [but|1] [the scaly lesion|2] [shall|4] [not|3] [be shaved|4]. [And|5] [the priest|6] [shall isolate|5] {([object|7])} [the person with the scaly lesion|8] {[for|9]} [a second|11] [seven|9] [days|10]."
+  },
   "source": "ot",
   "verse": 33,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "gl7",
           "word": 0
         },
-        "gloss": "and he will shave himself",
+        "gloss": "the person shall shave",
         "language": "he",
         "lemma": "גָּלַח",
         "morph": "HC/Vtq3ms",
@@ -26,7 +79,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "but",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -42,7 +95,7 @@
           "existing": "ntq",
           "word": 1
         },
-        "gloss": "the scall",
+        "gloss": "the scaly lesion",
         "language": "he",
         "lemma": "נֶתֶק",
         "morph": "HTd/Ncmsa",
@@ -74,7 +127,7 @@
           "existing": "gl7",
           "word": 0
         },
-        "gloss": "he will shave",
+        "gloss": "shall be shaved",
         "language": "he",
         "lemma": "גָּלַח",
         "morph": "HVpi3ms",
@@ -90,7 +143,7 @@
           "existing": "sgr",
           "word": 0
         },
-        "gloss": "and he will shut up",
+        "gloss": "And shall isolate",
         "language": "he",
         "lemma": "סָגַר",
         "morph": "HC/Vhq3ms",
@@ -122,7 +175,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +191,7 @@
           "existing": "ntq",
           "word": 1
         },
-        "gloss": "the scall",
+        "gloss": "the person with the scaly lesion",
         "language": "he",
         "lemma": "נֶתֶק",
         "morph": "HTd/Ncmsa",
@@ -154,7 +207,7 @@
           "existing": "xb3",
           "word": 0
         },
-        "gloss": "seven",
+        "gloss": "for seven",
         "language": "he",
         "lemma": "שֶׁבַע",
         "morph": "HAcmsc",

@@ -1,6 +1,51 @@
 {
   "book": 3,
   "chapter": 14,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Anyone who lies down",
+        "position": 0
+      },
+      {
+        "gloss": "in the house",
+        "position": 1
+      },
+      {
+        "gloss": "shall wash",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "his clothes",
+        "position": 4
+      },
+      {
+        "gloss": "And the person eating",
+        "position": 5
+      },
+      {
+        "gloss": "in the house",
+        "position": 6
+      },
+      {
+        "gloss": "shall wash",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "his clothes",
+        "position": 9
+      }
+    ],
+    "translation": "[Anyone who lies down|0] [in the house|1] [shall wash|2] {([object|3])} [his clothes|4]. [And the person eating|5] [in the house|6] [shall wash|7] {([object|8])} [his clothes|9]."
+  },
   "source": "ot",
   "verse": 47,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "xkb",
           "word": 0
         },
-        "gloss": "and the one who lies down",
+        "gloss": "Anyone who lies down",
         "language": "he",
         "lemma": "שָׁכַב",
         "morph": "HC/Td/Vqrmsa",
@@ -42,7 +87,7 @@
           "existing": "kbs",
           "word": 0
         },
-        "gloss": "he will wash",
+        "gloss": "shall wash",
         "language": "he",
         "lemma": "כָּבַס",
         "morph": "HVpi3ms",
@@ -58,7 +103,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +119,7 @@
           "existing": "bgd",
           "word": 0
         },
-        "gloss": "garments his",
+        "gloss": "his clothes",
         "language": "he",
         "lemma": "בֶּגֶד",
         "morph": "HNcmpc/Sp3ms",
@@ -90,7 +135,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "and the one who eats",
+        "gloss": "And the person eating",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HC/Td/Vqrmsa",
@@ -122,7 +167,7 @@
           "existing": "kbs",
           "word": 0
         },
-        "gloss": "he will wash",
+        "gloss": "shall wash",
         "language": "he",
         "lemma": "כָּבַס",
         "morph": "HVpi3ms",
@@ -138,7 +183,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +199,7 @@
           "existing": "bgd",
           "word": 0
         },
-        "gloss": "garments his",
+        "gloss": "his clothes",
         "language": "he",
         "lemma": "בֶּגֶד",
         "morph": "HNcmpc/Sp3ms",

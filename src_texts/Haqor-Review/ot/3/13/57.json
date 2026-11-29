@@ -1,6 +1,91 @@
 {
   "book": 3,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And if",
+        "position": 0
+      },
+      {
+        "gloss": "it appears",
+        "position": 1
+      },
+      {
+        "gloss": "still",
+        "position": 2
+      },
+      {
+        "gloss": "on the clothing",
+        "position": 3
+      },
+      {
+        "gloss": "or",
+        "position": 4
+      },
+      {
+        "gloss": "in the warp",
+        "position": 5
+      },
+      {
+        "gloss": "or",
+        "position": 6
+      },
+      {
+        "gloss": "in the weft",
+        "position": 7
+      },
+      {
+        "gloss": "or",
+        "position": 8
+      },
+      {
+        "gloss": "on any",
+        "position": 9
+      },
+      {
+        "gloss": "article of",
+        "position": 10
+      },
+      {
+        "gloss": "leather",
+        "position": 11
+      },
+      {
+        "gloss": "is breaking out",
+        "position": 12
+      },
+      {
+        "gloss": "it",
+        "position": 13
+      },
+      {
+        "gloss": "with fire",
+        "position": 14
+      },
+      {
+        "gloss": "You shall burn it",
+        "position": 15
+      },
+      {
+        "gloss": "object",
+        "position": 16
+      },
+      {
+        "gloss": "whatever",
+        "position": 17
+      },
+      {
+        "gloss": "bears",
+        "position": 18
+      },
+      {
+        "gloss": "the affected patch",
+        "position": 19
+      }
+    ],
+    "translation": "[And if|0] [it|1] [still|2] [appears|1] [on the clothing|3] [or|4] [in the warp|5] [or|6] [in the weft|7] [or|8] [on any|9] [article of|10] [leather|11], [it|13] [is breaking out|12]. [You shall burn it|15] [with fire|14]—{([object|16])} [whatever|17] [bears|18] [the affected patch|19]."
+  },
   "source": "ot",
   "verse": 57,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "and if",
+        "gloss": "And if",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC/C",
@@ -26,7 +111,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "it will appear",
+        "gloss": "it appears",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HVNi3fs",
@@ -42,7 +127,7 @@
           "existing": "3wd",
           "word": 0
         },
-        "gloss": "again",
+        "gloss": "still",
         "language": "he",
         "lemma": "עוֹד",
         "morph": "HD",
@@ -58,7 +143,7 @@
           "existing": "bgd",
           "word": 0
         },
-        "gloss": "in the garment",
+        "gloss": "on the clothing",
         "language": "he",
         "lemma": "בֶּגֶד",
         "morph": "HRd/Ncmsa",
@@ -122,7 +207,7 @@
           "existing": "3rb",
           "word": 4
         },
-        "gloss": "in the woof",
+        "gloss": "in the weft",
         "language": "he",
         "lemma": "עֵרֶב",
         "morph": "HRd/Ncmsa",
@@ -154,7 +239,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "in every",
+        "gloss": "on any",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -186,7 +271,7 @@
           "existing": "3wr",
           "word": 1
         },
-        "gloss": "hide",
+        "gloss": "leather",
         "language": "he",
         "lemma": "עוֹר",
         "morph": "HNcmsa",
@@ -250,7 +335,7 @@
           "existing": "crp",
           "word": 0
         },
-        "gloss": "you will burn it",
+        "gloss": "You shall burn it",
         "language": "he",
         "lemma": "שָׂרַף",
         "morph": "HVqi2ms/Sp3ms",
@@ -266,7 +351,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -282,7 +367,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that which",
+        "gloss": "whatever",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -298,7 +383,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "is in it",
+        "gloss": "bears",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3ms",
@@ -314,7 +399,7 @@
           "existing": "ng3",
           "word": 1
         },
-        "gloss": "the plague",
+        "gloss": "the affected patch",
         "language": "he",
         "lemma": "נֶגַע",
         "morph": "HTd/Ncmsa",

@@ -1,6 +1,55 @@
 {
   "book": 3,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And these",
+        "position": 0
+      },
+      {
+        "gloss": "to you",
+        "position": 1
+      },
+      {
+        "gloss": "are unclean",
+        "position": 2
+      },
+      {
+        "gloss": "among the creatures",
+        "position": 3
+      },
+      {
+        "gloss": "that swarm",
+        "position": 4
+      },
+      {
+        "gloss": "on",
+        "position": 5
+      },
+      {
+        "gloss": "the earth",
+        "position": 6
+      },
+      {
+        "gloss": "the rat",
+        "position": 7
+      },
+      {
+        "gloss": "and the mouse",
+        "position": 8
+      },
+      {
+        "gloss": "and the large lizard",
+        "position": 9
+      },
+      {
+        "gloss": "of its kind",
+        "position": 10
+      }
+    ],
+    "translation": "[And these|0] {[are|2]} [unclean|2] [to you|1] [among the creatures|3] [that swarm|4] [on|5] [the earth|6]: [the rat|7] [and the mouse|8] [and the large lizard|9] [of its kind|10]"
+  },
   "source": "ot",
   "verse": 29,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "and this",
+        "gloss": "And these",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HC/Pdxms",
@@ -42,7 +91,7 @@
           "existing": "6m2",
           "word": 1
         },
-        "gloss": "is the unclean",
+        "gloss": "are unclean",
         "language": "he",
         "lemma": "טָמֵא",
         "morph": "HTd/Aamsa",
@@ -58,7 +107,7 @@
           "existing": "xr9",
           "word": 0
         },
-        "gloss": "among the swarming things",
+        "gloss": "among the creatures",
         "language": "he",
         "lemma": "שֶׁרֶץ",
         "morph": "HRd/Ncmsa",
@@ -74,7 +123,7 @@
           "existing": "xr9",
           "word": 1
         },
-        "gloss": "which swarms",
+        "gloss": "that swarm",
         "language": "he",
         "lemma": "שָׁרַץ",
         "morph": "HTd/Vqrmsa",
@@ -122,7 +171,7 @@
           "existing": "7ld",
           "word": 1
         },
-        "gloss": "the weasel",
+        "gloss": "the rat",
         "language": "he",
         "lemma": "חֹלֶד",
         "morph": "HTd/Ncmsa",
@@ -159,7 +208,7 @@
           },
           "word": 0
         },
-        "gloss": "and the great lizard",
+        "gloss": "and the large lizard",
         "language": "he",
         "lemma": "צָב",
         "morph": "HC/Td/Ncmsa",
@@ -175,7 +224,7 @@
           "existing": "myn",
           "word": 0
         },
-        "gloss": "to kind its",
+        "gloss": "of its kind",
         "language": "he",
         "lemma": "מִין",
         "morph": "HR/Ncmsc/Sp3ms",

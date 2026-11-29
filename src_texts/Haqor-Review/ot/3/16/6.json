@@ -1,6 +1,55 @@
 {
   "book": 3,
   "chapter": 16,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And shall present",
+        "position": 0
+      },
+      {
+        "gloss": "Aaron",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the bull of",
+        "position": 3
+      },
+      {
+        "gloss": "the sin offering",
+        "position": 4
+      },
+      {
+        "gloss": "which",
+        "position": 5
+      },
+      {
+        "gloss": "is for himself",
+        "position": 6
+      },
+      {
+        "gloss": "And he shall make atonement",
+        "position": 7
+      },
+      {
+        "gloss": "on his behalf",
+        "position": 8
+      },
+      {
+        "gloss": "and on behalf of",
+        "position": 9
+      },
+      {
+        "gloss": "his house",
+        "position": 10
+      }
+    ],
+    "translation": "[And|0] [Aaron|1] [shall present|0] {([object|2])} [the bull of|3] [the sin offering|4], [which|5] {[is|6]} [for himself|6]. [And he shall make atonement|7] [on his behalf|8] [and on behalf of|9] [his house|10]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "and he will present",
+        "gloss": "And shall present",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HC/Vhq3ms",
@@ -42,7 +91,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +171,7 @@
           "existing": "kpr",
           "word": 0
         },
-        "gloss": "and he will make atonement",
+        "gloss": "And he shall make atonement",
         "language": "he",
         "lemma": "כִּפֶּר",
         "morph": "HC/Vpq3ms",
@@ -138,7 +187,7 @@
           "existing": "b3d",
           "word": 0
         },
-        "gloss": "for himself",
+        "gloss": "on his behalf",
         "language": "he",
         "lemma": "בַּעַד",
         "morph": "HR/Sp3ms",
@@ -154,7 +203,7 @@
           "existing": "b3d",
           "word": 0
         },
-        "gloss": "and for",
+        "gloss": "and on behalf of",
         "language": "he",
         "lemma": "בַּעַד",
         "morph": "HC/R",
@@ -170,7 +219,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "household his",
+        "gloss": "his house",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc/Sp3ms",

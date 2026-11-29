@@ -1,6 +1,91 @@
 {
   "book": 3,
   "chapter": 16,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he shall bathe",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "his body",
+        "position": 2
+      },
+      {
+        "gloss": "in the water",
+        "position": 3
+      },
+      {
+        "gloss": "in a place",
+        "position": 4
+      },
+      {
+        "gloss": "holy",
+        "position": 5
+      },
+      {
+        "gloss": "and he shall wear",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "his clothes",
+        "position": 8
+      },
+      {
+        "gloss": "And he shall go out",
+        "position": 9
+      },
+      {
+        "gloss": "and he shall offer",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "his burnt offering",
+        "position": 12
+      },
+      {
+        "gloss": "and",
+        "position": 13
+      },
+      {
+        "gloss": "the burnt offering of",
+        "position": 14
+      },
+      {
+        "gloss": "the people",
+        "position": 15
+      },
+      {
+        "gloss": "And he shall make atonement",
+        "position": 16
+      },
+      {
+        "gloss": "on behalf of himself",
+        "position": 17
+      },
+      {
+        "gloss": "and on behalf of",
+        "position": 18
+      },
+      {
+        "gloss": "the people",
+        "position": 19
+      }
+    ],
+    "translation": "[And he shall bathe|0] {([object|1])} [his body|2] [in the water|3] [in a|4] [holy|5] [place|4], [and he shall wear|6] {([object|7])} [his clothes|8]. [And he shall go out|9], [and he shall offer|10] {([object|11])} [his burnt offering|12] [and|13] [the burnt offering of|14] [the people|15]. [And he shall make atonement|16] [on behalf of himself|17] [and on behalf of|18] [the people|19]."
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "r79",
           "word": 0
         },
-        "gloss": "and he will wash",
+        "gloss": "And he shall bathe",
         "language": "he",
         "lemma": "רָחַץ",
         "morph": "HC/Vqq3ms",
@@ -26,7 +111,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +127,7 @@
           "existing": "bcr",
           "word": 0
         },
-        "gloss": "body his",
+        "gloss": "his body",
         "language": "he",
         "lemma": "בָּשָׂר",
         "morph": "HNcmsc/Sp3ms",
@@ -58,7 +143,7 @@
           "existing": "mym",
           "word": 0
         },
-        "gloss": "with water",
+        "gloss": "in the water",
         "language": "he",
         "lemma": "מַיִם",
         "morph": "HRd/Ncmpa",
@@ -106,7 +191,7 @@
           "existing": "lbx",
           "word": 0
         },
-        "gloss": "and he will put on",
+        "gloss": "and he shall wear",
         "language": "he",
         "lemma": "לָבֵשׁ",
         "morph": "HC/Vqq3ms",
@@ -122,7 +207,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +223,7 @@
           "existing": "bgd",
           "word": 0
         },
-        "gloss": "garments his",
+        "gloss": "his clothes",
         "language": "he",
         "lemma": "בֶּגֶד",
         "morph": "HNcmpc/Sp3ms",
@@ -154,7 +239,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "and he will come out",
+        "gloss": "And he shall go out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HC/Vqq3ms",
@@ -170,7 +255,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and he will offer",
+        "gloss": "and he shall offer",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqq3ms",
@@ -186,7 +271,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -202,7 +287,7 @@
           "existing": "3lh",
           "word": 2
         },
-        "gloss": "burnt offering his",
+        "gloss": "his burnt offering",
         "language": "he",
         "lemma": "עֹלָה",
         "morph": "HNcfsc/Sp3ms",
@@ -218,7 +303,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -266,7 +351,7 @@
           "existing": "kpr",
           "word": 0
         },
-        "gloss": "and he will make atonement",
+        "gloss": "And he shall make atonement",
         "language": "he",
         "lemma": "כִּפֶּר",
         "morph": "HC/Vpq3ms",
@@ -282,7 +367,7 @@
           "existing": "b3d",
           "word": 0
         },
-        "gloss": "for himself",
+        "gloss": "on behalf of himself",
         "language": "he",
         "lemma": "בַּעַד",
         "morph": "HR/Sp3ms",
@@ -298,7 +383,7 @@
           "existing": "b3d",
           "word": 0
         },
-        "gloss": "and for",
+        "gloss": "and on behalf of",
         "language": "he",
         "lemma": "בַּעַד",
         "morph": "HC/R",

@@ -1,6 +1,63 @@
 {
   "book": 3,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "All",
+        "position": 0
+      },
+      {
+        "gloss": "the days",
+        "position": 1
+      },
+      {
+        "gloss": "that",
+        "position": 2
+      },
+      {
+        "gloss": "the lesion",
+        "position": 3
+      },
+      {
+        "gloss": "is on him",
+        "position": 4
+      },
+      {
+        "gloss": "he will be unclean",
+        "position": 5
+      },
+      {
+        "gloss": "is unclean",
+        "position": 6
+      },
+      {
+        "gloss": "He",
+        "position": 7
+      },
+      {
+        "gloss": "alone",
+        "position": 8
+      },
+      {
+        "gloss": "He shall dwell",
+        "position": 9
+      },
+      {
+        "gloss": "shall be outside",
+        "position": 10
+      },
+      {
+        "gloss": "the camp",
+        "position": 11
+      },
+      {
+        "gloss": "his dwelling",
+        "position": 12
+      }
+    ],
+    "translation": "[All|0] [the days|1] [that|2] [the lesion|3] {[is|4]} [on him|4] [he will be unclean|5]. [He|7] {[is|6]} [unclean|6]. [He shall dwell|9] [alone|8]; [his dwelling|12] {[shall be|10]} [outside|10] [the camp|11]."
+  },
   "source": "ot",
   "verse": 46,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "All",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -42,7 +99,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -58,7 +115,7 @@
           "existing": "ng3",
           "word": 1
         },
-        "gloss": "the plague",
+        "gloss": "the lesion",
         "language": "he",
         "lemma": "נֶגַע",
         "morph": "HTd/Ncmsa",
@@ -122,7 +179,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he",
+        "gloss": "He",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -154,7 +211,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "he will dwell",
+        "gloss": "He shall dwell",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HVqi3ms",
@@ -170,7 +227,7 @@
           "existing": "7w9",
           "word": 0
         },
-        "gloss": "will be from the outside",
+        "gloss": "shall be outside",
         "language": "he",
         "lemma": "חוּץ",
         "morph": "HR/Ncmsa",
@@ -186,7 +243,7 @@
           "existing": "7nh",
           "word": 0
         },
-        "gloss": "of the camp",
+        "gloss": "the camp",
         "language": "he",
         "lemma": "מַחֲנֶה",
         "morph": "HRd/Ncbsa",
@@ -202,7 +259,7 @@
           "existing": "yxb",
           "word": 1
         },
-        "gloss": "dwelling his",
+        "gloss": "his dwelling",
         "language": "he",
         "lemma": "מוֹשָׁב",
         "morph": "HNcmsc/Sp3ms",

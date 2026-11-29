@@ -1,6 +1,71 @@
 {
   "book": 3,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And shall offer",
+        "position": 0
+      },
+      {
+        "gloss": "the priest",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "one",
+        "position": 3
+      },
+      {
+        "gloss": "as a sin offering",
+        "position": 4
+      },
+      {
+        "gloss": "and",
+        "position": 5
+      },
+      {
+        "gloss": "one",
+        "position": 6
+      },
+      {
+        "gloss": "as a burnt offering",
+        "position": 7
+      },
+      {
+        "gloss": "And shall make atonement",
+        "position": 8
+      },
+      {
+        "gloss": "for her",
+        "position": 9
+      },
+      {
+        "gloss": "the priest",
+        "position": 10
+      },
+      {
+        "gloss": "before",
+        "position": 11
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 12
+      },
+      {
+        "gloss": "from the flow of",
+        "position": 13
+      },
+      {
+        "gloss": "her uncleanness",
+        "position": 14
+      }
+    ],
+    "translation": "[And|0] [the priest|1] [shall offer|0] {([object|2])} [one|3] {[as|4]} [a sin offering|4] [and|5] [one|6] {[as|7]} [a burnt offering|7]. [And|8] [the priest|10] [shall make atonement|8] [for her|9] [before|11] [Yahweh|12] [from the flow of|13] [her uncleanness|14]."
+  },
   "source": "ot",
   "verse": 30,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and he will offer",
+        "gloss": "And shall offer",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqq3ms",
@@ -42,7 +107,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +123,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "the one bird",
+        "gloss": "one",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HTd/Acmsa",
@@ -74,7 +139,7 @@
           "existing": "762",
           "word": 0
         },
-        "gloss": "a sin offering",
+        "gloss": "as a sin offering",
         "language": "he",
         "lemma": "חַטָּאת",
         "morph": "HNcfsa",
@@ -90,7 +155,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -106,7 +171,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "the one",
+        "gloss": "one",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HTd/Acmsa",
@@ -122,7 +187,7 @@
           "existing": "3lh",
           "word": 2
         },
-        "gloss": "a burnt offering",
+        "gloss": "as a burnt offering",
         "language": "he",
         "lemma": "עֹלָה",
         "morph": "HNcfsa",
@@ -138,7 +203,7 @@
           "existing": "kpr",
           "word": 0
         },
-        "gloss": "and he will make atonement",
+        "gloss": "And shall make atonement",
         "language": "he",
         "lemma": "כִּפֶּר",
         "morph": "HC/Vpq3ms",
@@ -154,7 +219,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on her",
+        "gloss": "for her",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp3fs",
@@ -218,7 +283,7 @@
           "existing": "zwb",
           "word": 1
         },
-        "gloss": "from the discharge of",
+        "gloss": "from the flow of",
         "language": "he",
         "lemma": "זוֹב",
         "morph": "HR/Ncmsc",
@@ -234,7 +299,7 @@
           "existing": "6m2",
           "word": 2
         },
-        "gloss": "uncleanness her",
+        "gloss": "her uncleanness",
         "language": "he",
         "lemma": "טֻמְאָה",
         "morph": "HNcfsc/Sp3fs",

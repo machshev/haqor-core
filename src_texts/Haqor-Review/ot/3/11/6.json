@@ -1,6 +1,59 @@
 {
   "book": 3,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And",
+        "position": 0
+      },
+      {
+        "gloss": "the hare",
+        "position": 1
+      },
+      {
+        "gloss": "although",
+        "position": 2
+      },
+      {
+        "gloss": "chews",
+        "position": 3
+      },
+      {
+        "gloss": "the cud",
+        "position": 4
+      },
+      {
+        "gloss": "it",
+        "position": 5
+      },
+      {
+        "gloss": "the hoof",
+        "position": 6
+      },
+      {
+        "gloss": "not",
+        "position": 7
+      },
+      {
+        "gloss": "does divide",
+        "position": 8
+      },
+      {
+        "gloss": "is unclean",
+        "position": 9
+      },
+      {
+        "gloss": "It",
+        "position": 10
+      },
+      {
+        "gloss": "for you",
+        "position": 11
+      }
+    ],
+    "translation": "[And|0] [the hare|1], [although|2] [it|5] [chews|3] [the cud|4], [does|8] [not|7] [divide|8] [the hoof|6]. [It|10] [is unclean|9] [for you|11]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "And",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -42,7 +95,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "although",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -58,7 +111,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "is bringing up",
+        "gloss": "chews",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HVhrfsc",
@@ -74,7 +127,7 @@
           "existing": "grr",
           "word": 1
         },
-        "gloss": "cud",
+        "gloss": "the cud",
         "language": "he",
         "lemma": "גֵּרָה",
         "morph": "HNcfsa",
@@ -106,7 +159,7 @@
           "existing": "prs",
           "word": 0
         },
-        "gloss": "and a hoof",
+        "gloss": "the hoof",
         "language": "he",
         "lemma": "פַּרְסָה",
         "morph": "HC/Ncfsa",
@@ -138,7 +191,7 @@
           "existing": "prs",
           "word": 1
         },
-        "gloss": "it divides in two",
+        "gloss": "does divide",
         "language": "he",
         "lemma": "פָּרַס",
         "morph": "HVhp3fs",
@@ -170,7 +223,7 @@
           "existing": "hw2",
           "word": 1
         },
-        "gloss": "it",
+        "gloss": "It",
         "language": "he",
         "lemma": "הִיא",
         "morph": "HPp3fs",
@@ -186,7 +239,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to you",
+        "gloss": "for you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2mp",

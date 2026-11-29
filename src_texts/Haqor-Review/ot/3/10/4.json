@@ -1,6 +1,99 @@
 {
   "book": 3,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And called",
+        "position": 0
+      },
+      {
+        "gloss": "Moses",
+        "position": 1
+      },
+      {
+        "gloss": "to",
+        "position": 2
+      },
+      {
+        "gloss": "Mishael",
+        "position": 3
+      },
+      {
+        "gloss": "and to",
+        "position": 4
+      },
+      {
+        "gloss": "Elzaphan",
+        "position": 5
+      },
+      {
+        "gloss": "the sons of",
+        "position": 6
+      },
+      {
+        "gloss": "Uzziel",
+        "position": 7
+      },
+      {
+        "gloss": "the uncle of",
+        "position": 8
+      },
+      {
+        "gloss": "Aaron",
+        "position": 9
+      },
+      {
+        "gloss": "And he said",
+        "position": 10
+      },
+      {
+        "gloss": "to them",
+        "position": 11
+      },
+      {
+        "gloss": "Come near",
+        "position": 12
+      },
+      {
+        "gloss": "and carry",
+        "position": 13
+      },
+      {
+        "gloss": "object",
+        "position": 14
+      },
+      {
+        "gloss": "your brothers",
+        "position": 15
+      },
+      {
+        "gloss": "away from",
+        "position": 16
+      },
+      {
+        "gloss": "the front of",
+        "position": 17
+      },
+      {
+        "gloss": "the Holy Place",
+        "position": 18
+      },
+      {
+        "gloss": "to",
+        "position": 19
+      },
+      {
+        "gloss": "a place outside",
+        "position": 20
+      },
+      {
+        "gloss": "the camp",
+        "position": 21
+      }
+    ],
+    "translation": "[And|0] [Moses|1] [called|0] [to|2] [Mishael|3] [and to|4] [Elzaphan|5], [the sons of|6] [Uzziel|7] [the uncle of|8] [Aaron|9]. [And he said|10] [to them|11], “[Come near|12] [and carry|13] {([object|14])} [your brothers|15] [away from|16] [the front of|17] [the Holy Place|18] [to|19] [a place outside|20] [the camp|21].”"
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "and he summoned",
+        "gloss": "And called",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HC/Vqw3ms",
@@ -42,7 +135,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to(wards)",
+        "gloss": "to",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -74,7 +167,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "and",
+        "gloss": "and to",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HC/R",
@@ -170,7 +263,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -202,7 +295,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "draw near",
+        "gloss": "Come near",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HVqv2mp",
@@ -218,7 +311,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "carry",
+        "gloss": "and carry",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqv2mp",
@@ -234,7 +327,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -250,7 +343,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "relatives your",
+        "gloss": "your brothers",
         "language": "he",
         "lemma": "אָח",
         "morph": "HNcmpc/Sp2mp",
@@ -266,7 +359,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "from with",
+        "gloss": "away from",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR/R",
@@ -282,7 +375,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "the face of",
+        "gloss": "the front of",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HNcbpc",
@@ -298,7 +391,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "the holy place",
+        "gloss": "the Holy Place",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HTd/Ncmsa",
@@ -330,7 +423,7 @@
           "existing": "7w9",
           "word": 0
         },
-        "gloss": "from the outside",
+        "gloss": "a place outside",
         "language": "he",
         "lemma": "חוּץ",
         "morph": "HR/Ncmsa",
@@ -346,7 +439,7 @@
           "existing": "7nh",
           "word": 0
         },
-        "gloss": "of the camp",
+        "gloss": "the camp",
         "language": "he",
         "lemma": "מַחֲנֶה",
         "morph": "HRd/Ncbsa",

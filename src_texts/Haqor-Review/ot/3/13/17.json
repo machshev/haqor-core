@@ -1,6 +1,59 @@
 {
   "book": 3,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "When examines him",
+        "position": 0
+      },
+      {
+        "gloss": "the priest",
+        "position": 1
+      },
+      {
+        "gloss": "if he finds that",
+        "position": 2
+      },
+      {
+        "gloss": "has turned",
+        "position": 3
+      },
+      {
+        "gloss": "the lesion",
+        "position": 4
+      },
+      {
+        "gloss": "white",
+        "position": 5
+      },
+      {
+        "gloss": "shall pronounce clean",
+        "position": 6
+      },
+      {
+        "gloss": "the priest",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "the person with the lesion",
+        "position": 9
+      },
+      {
+        "gloss": "is clean",
+        "position": 10
+      },
+      {
+        "gloss": "He",
+        "position": 11
+      }
+    ],
+    "translation": "[When|0] [the priest|1] [examines him|0], [if he finds that|2] [the lesion|4] [has turned|3] [white|5], [the priest|7] [shall pronounce|6] {([object|8])} [the person with the lesion|9] [clean|6]. [He|11] [is clean|10]."
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "and he will see it",
+        "gloss": "When examines him",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/Vqq3ms/Sp3ms",
@@ -42,7 +95,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "and there!",
+        "gloss": "if he finds that",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HC/Tm",
@@ -58,7 +111,7 @@
           "existing": "hpk",
           "word": 0
         },
-        "gloss": "it has been turned",
+        "gloss": "has turned",
         "language": "he",
         "lemma": "הָפַךְ",
         "morph": "HVNp3ms",
@@ -74,7 +127,7 @@
           "existing": "ng3",
           "word": 1
         },
-        "gloss": "the plague",
+        "gloss": "the lesion",
         "language": "he",
         "lemma": "נֶגַע",
         "morph": "HTd/Ncmsa",
@@ -90,7 +143,7 @@
           "existing": "lbn",
           "word": 1
         },
-        "gloss": "to white",
+        "gloss": "white",
         "language": "he",
         "lemma": "לָבָן",
         "morph": "HR/Aamsa",
@@ -106,7 +159,7 @@
           "existing": "6hr",
           "word": 0
         },
-        "gloss": "and he will declare pure",
+        "gloss": "shall pronounce clean",
         "language": "he",
         "lemma": "טָהֵר",
         "morph": "HC/Vpq3ms",
@@ -138,7 +191,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +207,7 @@
           "existing": "ng3",
           "word": 1
         },
-        "gloss": "the plagued person",
+        "gloss": "the person with the lesion",
         "language": "he",
         "lemma": "נֶגַע",
         "morph": "HTd/Ncmsa",
@@ -170,7 +223,7 @@
           "existing": "6hr",
           "word": 1
         },
-        "gloss": "is pure",
+        "gloss": "is clean",
         "language": "he",
         "lemma": "טָהוֹר",
         "morph": "HAamsa",
@@ -186,7 +239,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he",
+        "gloss": "He",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",

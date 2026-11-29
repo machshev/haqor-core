@@ -1,6 +1,103 @@
 {
   "book": 3,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "shall examine",
+        "position": 0
+      },
+      {
+        "gloss": "the priest",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the lesion",
+        "position": 3
+      },
+      {
+        "gloss": "If he finds that",
+        "position": 4
+      },
+      {
+        "gloss": "it appears",
+        "position": 5
+      },
+      {
+        "gloss": "deeper",
+        "position": 6
+      },
+      {
+        "gloss": "than",
+        "position": 7
+      },
+      {
+        "gloss": "the skin",
+        "position": 8
+      },
+      {
+        "gloss": "with",
+        "position": 9
+      },
+      {
+        "gloss": "hair on it",
+        "position": 10
+      },
+      {
+        "gloss": "yellow",
+        "position": 11
+      },
+      {
+        "gloss": "thin",
+        "position": 12
+      },
+      {
+        "gloss": "shall pronounce unclean",
+        "position": 13
+      },
+      {
+        "gloss": "him",
+        "position": 14
+      },
+      {
+        "gloss": "the priest",
+        "position": 15
+      },
+      {
+        "gloss": "is a scaly lesion",
+        "position": 16
+      },
+      {
+        "gloss": "It",
+        "position": 17
+      },
+      {
+        "gloss": "is skin disease",
+        "position": 18
+      },
+      {
+        "gloss": "of the head",
+        "position": 19
+      },
+      {
+        "gloss": "or",
+        "position": 20
+      },
+      {
+        "gloss": "the beard",
+        "position": 21
+      },
+      {
+        "gloss": "It",
+        "position": 22
+      }
+    ],
+    "translation": "[the priest|1] [shall examine|0] {([object|2])} [the lesion|3]. [If he finds that|4] [it appears|5] [deeper|6] [than|7] [the skin|8], [with|9] [thin|12] [yellow|11] [hair on it|10], [the priest|15] [shall pronounce|13] [him|14] [unclean|13]. [It|17] [is a scaly lesion|16]. [It|22] [is skin disease|18] [of the head|19] [or|20] [the beard|21]."
+  },
   "source": "ot",
   "verse": 30,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "and he will see",
+        "gloss": "shall examine",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/Vqq3ms",
@@ -42,7 +139,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +155,7 @@
           "existing": "ng3",
           "word": 1
         },
-        "gloss": "the plague",
+        "gloss": "the lesion",
         "language": "he",
         "lemma": "נֶגַע",
         "morph": "HTd/Ncmsa",
@@ -74,7 +171,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "and there!",
+        "gloss": "If he finds that",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HC/Tm",
@@ -90,7 +187,7 @@
           "existing": "r2h",
           "word": 1
         },
-        "gloss": "appearance its",
+        "gloss": "it appears",
         "language": "he",
         "lemma": "מַרְאֶה",
         "morph": "HNcmsc/Sp3ms",
@@ -106,7 +203,7 @@
           "existing": "3mq",
           "word": 1
         },
-        "gloss": "is deep",
+        "gloss": "deeper",
         "language": "he",
         "lemma": "עָמֹק",
         "morph": "HAamsa",
@@ -122,7 +219,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "more than",
+        "gloss": "than",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR",
@@ -154,7 +251,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "and is in it",
+        "gloss": "with",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HC/R/Sp3ms",
@@ -170,7 +267,7 @@
           "existing": "c3r",
           "word": 2
         },
-        "gloss": "hair",
+        "gloss": "hair on it",
         "language": "he",
         "lemma": "שֵׂעָר",
         "morph": "HNcmsa",
@@ -220,7 +317,7 @@
           "existing": "6m2",
           "word": 0
         },
-        "gloss": "and he will declare unclean",
+        "gloss": "shall pronounce unclean",
         "language": "he",
         "lemma": "טָמֵא",
         "morph": "HC/Vpq3ms",
@@ -236,7 +333,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← him",
+        "gloss": "him",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3ms",
@@ -268,7 +365,7 @@
           "existing": "ntq",
           "word": 1
         },
-        "gloss": "is a scall",
+        "gloss": "is a scaly lesion",
         "language": "he",
         "lemma": "נֶתֶק",
         "morph": "HNcmsa",
@@ -284,7 +381,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "it",
+        "gloss": "It",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -302,7 +399,7 @@
           },
           "word": 2
         },
-        "gloss": "is a serious skin disease of",
+        "gloss": "is skin disease",
         "language": "he",
         "lemma": "צָרַעַת",
         "morph": "HNcfsc",
@@ -318,7 +415,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "the head",
+        "gloss": "of the head",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HTd/Ncmsa",
@@ -366,7 +463,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "it",
+        "gloss": "It",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
