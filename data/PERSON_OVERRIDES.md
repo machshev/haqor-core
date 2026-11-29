@@ -275,3 +275,35 @@ lines down to Joseph and Mary, Matthew's from Solomon and Luke's from Nathan.
   and the summaries of Jehoram, Josiah and Jehoiakim say so.
 - The names of Luke's line are TIPNR's (Josech, Joda, Joanan, Menna), where
   the received text has Joseph, Judah, Joanna and Menan (Luke 3:26-27, 31).
+
+## Moses to Saul
+
+Levi's sons and the house of Amram, Moses and Aaron with their wives and
+sons, Joshua and Caleb, the judges from Othniel to Samson with their fathers
+and sons, the household of Elimelech, Eli and his sons, Samuel and his
+parents, and the house of Saul with Abner.
+
+- **Eli's father** is not named. TIPNR hung four unnamed generations from
+  Ithamar down to him, "inferred from 1 Kings 2:27". That his house is of
+  Ithamar the text gives: Abiathar, of Eli's line (1 Samuel 14:3; 22:20), was
+  put out to fulfil the word against Eli's house (1 Kings 2:27), and his son
+  Ahimelech is "of the sons of Ithamar" (1 Chronicles 24:3, 6). Eli is linked
+  to Ithamar as an ancestor (flag `a`), and the four records are left without
+  links.
+- **Ehud** was made a son of Benjamin's son Gera. He is "the son of Gera, the
+  Benjamite" (Judges 3:15), of that clan; Gera is linked as an ancestor. The
+  five "sons of Ehud" of 1 Chronicles 8:6-7, where the name is written with
+  heth for he, are marked uncertain.
+- **Kenaz** was a son of Jephunneh and brother of Caleb. "Othniel the son of
+  Kenaz, Caleb's younger brother" (Judges 1:13) may say it of either; the
+  link is marked uncertain.
+- **Elimelech** was an uncertain son of Salma. The text names no father of
+  his; the link is removed.
+- **Kish and Ner** had Maacah for a mother, the wife of the father of Gibeon
+  (1 Chronicles 8:29-30), since TIPNR keeps one record for that man, Jeiel,
+  and for Abiel. The links are marked uncertain; the record itself is still
+  one, with Jeiel given as a name Abiel perhaps bears.
+- **Abimelech** is called a judge by TIPNR; the lords of Shechem made him
+  king (Judges 9:6). **Lappidoth** is classed a woman; Deborah is his wife
+  (Judges 4:4). The descriptions say so, though the record's category
+  cannot be amended here.

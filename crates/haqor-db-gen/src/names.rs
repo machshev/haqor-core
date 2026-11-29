@@ -1696,6 +1696,13 @@ mod tests {
         let mary = links("Mary", "Mother of Jesus%");
         assert!(mary.contains(&("father".into(), "Heli".into(), "?".into())));
         assert!(mary.iter().all(|l| l.0 != "mother"), "{mary:?}");
+        // Eli's father is not named; his house is of Ithamar (1 Kings 2:27;
+        // 1 Chronicles 24:3). Ehud's Gera is his clan, not his father.
+        let eli = links("Eli", "Priest at Shiloh%");
+        assert_eq!(eli[0], ("father".into(), "Ithamar".into(), "a".into()));
+        let ehud = links("Ehud", "%left-handed Benjamite%");
+        assert_eq!(ehud[0], ("father".into(), "Gera".into(), "a".into()));
+        assert!(ehud[1..].iter().all(|l| l.2 == "?"), "{ehud:?}");
         // Every descendant of David that TIPNR records is described by hand.
         assert_eq!(
             count(
