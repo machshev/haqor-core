@@ -1,6 +1,35 @@
 {
   "book": 6,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and Hazor",
+        "position": 0
+      },
+      {
+        "gloss": "Hadattah",
+        "position": 1
+      },
+      {
+        "gloss": "and Kerioth",
+        "position": 2
+      },
+      {
+        "gloss": "Hezron",
+        "position": 3
+      },
+      {
+        "gloss": "it",
+        "position": 4
+      },
+      {
+        "gloss": "is Hazor",
+        "position": 5
+      }
+    ],
+    "translation": "[and Hazor|0]-[Hadattah|1] [and Kerioth|2]-[Hezron|3] ([it|4] [is Hazor|5]),"
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -46,15 +75,15 @@
       "analysis": {
         "entry": {
           "draft": {
-            "article_id": "qeriyywot"
+            "article_id": "qeriyywot-7ae9erwon"
           },
           "word": 0
         },
         "gloss": "and Kerioth",
         "language": "he",
-        "lemma": "קְרִיּוֹת",
+        "lemma": "קְרִיּוֹת חֶצְרוֹן",
         "morph": "HC/Np",
-        "root": "קריות",
+        "root": "קריותחצרונ",
         "root_status": "filing key; derivation unestablished",
         "segments": "וּ/קְרִיּוֹת"
       },
@@ -64,14 +93,17 @@
     {
       "analysis": {
         "entry": {
-          "existing": "7ae9erwon",
+          "draft": {
+            "article_id": "qeriyywot-7ae9erwon"
+          },
           "word": 0
         },
         "gloss": "Hezron",
         "language": "he",
-        "lemma": "חֶצְרוֹן",
+        "lemma": "קְרִיּוֹת חֶצְרוֹן",
         "morph": "HNp",
-        "root": "חצר",
+        "root": "קריותחצרונ",
+        "root_status": "filing key; derivation unestablished",
         "segments": "חֶצְרוֹן"
       },
       "position": 3,
@@ -83,7 +115,7 @@
           "existing": "hw2",
           "word": 1
         },
-        "gloss": "that",
+        "gloss": "it",
         "language": "he",
         "lemma": "הִיא",
         "morph": "HPp3fs",

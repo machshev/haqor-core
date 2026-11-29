@@ -1,6 +1,27 @@
 {
   "book": 6,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Maon",
+        "position": 0
+      },
+      {
+        "gloss": "Carmel",
+        "position": 1
+      },
+      {
+        "gloss": "and Ziph",
+        "position": 2
+      },
+      {
+        "gloss": "and Juttah",
+        "position": 3
+      }
+    ],
+    "translation": "[Maon|0], [Carmel|1] [and Ziph|2] [and Juttah|3]"
+  },
   "source": "ot",
   "verse": 55,
   "words": [
@@ -23,8 +44,10 @@
     {
       "analysis": {
         "entry": {
-          "existing": "krm",
-          "word": 2
+          "draft": {
+            "article_id": "kkaremael"
+          },
+          "word": 0
         },
         "gloss": "Carmel",
         "language": "he",

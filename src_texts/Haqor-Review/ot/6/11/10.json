@@ -1,6 +1,87 @@
 {
   "book": 6,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And returned",
+        "position": 0
+      },
+      {
+        "gloss": "Joshua",
+        "position": 1
+      },
+      {
+        "gloss": "at time",
+        "position": 2
+      },
+      {
+        "gloss": "that",
+        "position": 3
+      },
+      {
+        "gloss": "and captured",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "Hazor",
+        "position": 6
+      },
+      {
+        "gloss": "and",
+        "position": 7
+      },
+      {
+        "gloss": "its king",
+        "position": 8
+      },
+      {
+        "gloss": "struck",
+        "position": 9
+      },
+      {
+        "gloss": "with the sword",
+        "position": 10
+      },
+      {
+        "gloss": "because",
+        "position": 11
+      },
+      {
+        "gloss": "Hazor",
+        "position": 12
+      },
+      {
+        "gloss": "formerly",
+        "position": 13
+      },
+      {
+        "gloss": "it was",
+        "position": 14
+      },
+      {
+        "gloss": "the head of",
+        "position": 15
+      },
+      {
+        "gloss": "all of",
+        "position": 16
+      },
+      {
+        "gloss": "kingdoms",
+        "position": 17
+      },
+      {
+        "gloss": "these",
+        "position": 18
+      }
+    ],
+    "translation": "[And|0] [Joshua|1] [returned|0] [at|2] [that|3] [time|2] [and captured|4] {([object|5])} [Hazor|6] [and|7] [struck|9] [its king|8] [with the sword|10], [because|11] [Hazor|12], [it|14] {[was|14]} [formerly|13] [the head of|15] [all of|16] [these|18] [kingdoms|17]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "and he turned back",
+        "gloss": "And returned",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HC/Vqw3ms",
@@ -42,7 +123,7 @@
           "existing": "3nh",
           "word": 1
         },
-        "gloss": "at the time",
+        "gloss": "at time",
         "language": "he",
         "lemma": "עֵת",
         "morph": "HRd/Ncbsa",
@@ -74,7 +155,7 @@
           "existing": "lkd",
           "word": 0
         },
-        "gloss": "and he captured",
+        "gloss": "and captured",
         "language": "he",
         "lemma": "לָכַד",
         "morph": "HC/Vqw3ms",
@@ -90,7 +171,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -125,7 +206,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -141,7 +222,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king its",
+        "gloss": "its king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HNcmsc/Sp3fs",
@@ -157,7 +238,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "he struck",
+        "gloss": "struck",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HVhp3ms",
@@ -189,7 +270,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "because",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -222,11 +303,11 @@
       "analysis": {
         "entry": {
           "existing": "pnh",
-          "word": 1
+          "word": 0
         },
-        "gloss": "before",
+        "gloss": "formerly",
         "language": "he",
-        "lemma": "לִפְנֵי",
+        "lemma": "פָּנִים",
         "morph": "HR/Ncbpa",
         "root": "פנה",
         "segments": "לְ/פָנִים"
@@ -240,7 +321,7 @@
           "existing": "hw2",
           "word": 1
         },
-        "gloss": "it",
+        "gloss": "it was",
         "language": "he",
         "lemma": "הִיא",
         "morph": "HPp3fs",
@@ -256,7 +337,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "was the head of",
+        "gloss": "the head of",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HNcmsc",
@@ -272,7 +353,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -288,7 +369,7 @@
           "existing": "mlk",
           "word": 2
         },
-        "gloss": "the kingdoms",
+        "gloss": "kingdoms",
         "language": "he",
         "lemma": "מַמְלָכָה",
         "morph": "HTd/Ncfpa",

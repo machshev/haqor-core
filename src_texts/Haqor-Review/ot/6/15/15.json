@@ -1,6 +1,51 @@
 {
   "book": 6,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he went up",
+        "position": 0
+      },
+      {
+        "gloss": "from there",
+        "position": 1
+      },
+      {
+        "gloss": "against",
+        "position": 2
+      },
+      {
+        "gloss": "the dwellers of",
+        "position": 3
+      },
+      {
+        "gloss": "Debir",
+        "position": 4
+      },
+      {
+        "gloss": "Now the name of",
+        "position": 5
+      },
+      {
+        "gloss": "Debir",
+        "position": 6
+      },
+      {
+        "gloss": "was formerly",
+        "position": 7
+      },
+      {
+        "gloss": "Kiriath",
+        "position": 8
+      },
+      {
+        "gloss": "Sepher",
+        "position": 9
+      }
+    ],
+    "translation": "[And he went up|0] [from there|1] [against|2] [the dwellers of|3] [Debir|4]. ([Now the name of|5] [Debir|6] {[was|7]} [formerly|7] [Kiriath|8] [Sepher|9].)"
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "and he went up",
+        "gloss": "And he went up",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HC/Vqw3ms",
@@ -58,7 +103,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "the inhabitants of",
+        "gloss": "the dwellers of",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HVqrmpc",
@@ -92,7 +137,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "and the name of",
+        "gloss": "Now the name of",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HC/Ncmsc",
@@ -124,11 +169,11 @@
       "analysis": {
         "entry": {
           "existing": "pnh",
-          "word": 1
+          "word": 0
         },
-        "gloss": "before",
+        "gloss": "was formerly",
         "language": "he",
-        "lemma": "לִפְנֵי",
+        "lemma": "פָּנִים",
         "morph": "HR/Ncbpa",
         "root": "פנה",
         "segments": "לְ/פָנִים"
@@ -144,7 +189,7 @@
           },
           "word": 0
         },
-        "gloss": "was Kiriath",
+        "gloss": "Kiriath",
         "language": "he",
         "lemma": "קִרְיַת־סֵפֶר",
         "morph": "HNp",

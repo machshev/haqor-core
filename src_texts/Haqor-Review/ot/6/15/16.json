@@ -1,6 +1,67 @@
 {
   "book": 6,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And said",
+        "position": 0
+      },
+      {
+        "gloss": "Caleb",
+        "position": 1
+      },
+      {
+        "gloss": "Whoever",
+        "position": 2
+      },
+      {
+        "gloss": "strikes",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "Kiriath",
+        "position": 5
+      },
+      {
+        "gloss": "Sepher",
+        "position": 6
+      },
+      {
+        "gloss": "and captures it",
+        "position": 7
+      },
+      {
+        "gloss": "I will give",
+        "position": 8
+      },
+      {
+        "gloss": "to him",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "Achsah",
+        "position": 11
+      },
+      {
+        "gloss": "my daughter",
+        "position": 12
+      },
+      {
+        "gloss": "for a wife",
+        "position": 13
+      }
+    ],
+    "translation": "[And|0] [Caleb|1] [said|0], “[Whoever|2] [strikes|3] {([object|4])} [Kiriath|5]-[Sepher|6] [and captures it|7], [I will give|8] [my daughter|12] {([object|10])} [Achsah|11] [to him|9] [for a wife|13].”"
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -42,7 +103,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "the one who",
+        "gloss": "Whoever",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -58,7 +119,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "he will strike",
+        "gloss": "strikes",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HVhi3ms",
@@ -74,7 +135,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -128,7 +189,7 @@
           "existing": "lkd",
           "word": 0
         },
-        "gloss": "and he will capture it",
+        "gloss": "and captures it",
         "language": "he",
         "lemma": "לָכַד",
         "morph": "HC/Vqq3ms/Sp3fs",
@@ -144,7 +205,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and I will give",
+        "gloss": "I will give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqq1cs",
@@ -176,7 +237,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -208,7 +269,7 @@
           "existing": "bnh",
           "word": 1
         },
-        "gloss": "daughter my",
+        "gloss": "my daughter",
         "language": "he",
         "lemma": "בַּת",
         "morph": "HNcfsc/Sp1cs",
@@ -224,7 +285,7 @@
           "existing": "2nx",
           "word": 0
         },
-        "gloss": "to a wife",
+        "gloss": "for a wife",
         "language": "he",
         "lemma": "אִשָּׁה",
         "morph": "HR/Ncfsa",

@@ -1,6 +1,55 @@
 {
   "book": 6,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Heshbon",
+        "position": 0
+      },
+      {
+        "gloss": "and all of",
+        "position": 1
+      },
+      {
+        "gloss": "its cities",
+        "position": 2
+      },
+      {
+        "gloss": "that",
+        "position": 3
+      },
+      {
+        "gloss": "are in the plateau",
+        "position": 4
+      },
+      {
+        "gloss": "Dibon",
+        "position": 5
+      },
+      {
+        "gloss": "and Bamoth",
+        "position": 6
+      },
+      {
+        "gloss": "Baal",
+        "position": 7
+      },
+      {
+        "gloss": "and Beth",
+        "position": 8
+      },
+      {
+        "gloss": "Baal",
+        "position": 9
+      },
+      {
+        "gloss": "Meon",
+        "position": 10
+      }
+    ],
+    "translation": "[Heshbon|0] [and all of|1] [its cities|2] [that|3] {[are|4]} [in the plateau|4], [Dibon|5] [and Bamoth|6]-[Baal|7] [and Beth|8]-[Baal|9]-[Meon|10]"
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -27,7 +76,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "and all",
+        "gloss": "and all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/Ncmsc",
@@ -43,7 +92,7 @@
           "existing": "3yr",
           "word": 0
         },
-        "gloss": "cities its",
+        "gloss": "its cities",
         "language": "he",
         "lemma": "עִיר",
         "morph": "HNcfpc/Sp3fs",
@@ -59,7 +108,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -75,7 +124,7 @@
           "existing": "yxr",
           "word": 2
         },
-        "gloss": "are in the plain",
+        "gloss": "are in the plateau",
         "language": "he",
         "lemma": "מִישׁוֹר",
         "morph": "HRd/Ncmsa",
@@ -137,16 +186,14 @@
     {
       "analysis": {
         "entry": {
-          "draft": {
-            "article_id": "bbeeyt-bba3al-me3won"
-          },
+          "existing": "bbe3on",
           "word": 0
         },
         "gloss": "and Beth",
         "language": "he",
-        "lemma": "בֵּית בַּעַל מְעוֹן",
+        "lemma": "בְּעֹן",
         "morph": "HC/Np",
-        "root": "ביתבעלמעונ",
+        "root": "בענ",
         "root_status": "filing key; derivation unestablished",
         "segments": "וּ/בֵית"
       },
@@ -156,16 +203,14 @@
     {
       "analysis": {
         "entry": {
-          "draft": {
-            "article_id": "bbeeyt-bba3al-me3won"
-          },
+          "existing": "bbe3on",
           "word": 0
         },
         "gloss": "Baal",
         "language": "he",
-        "lemma": "בֵּית בַּעַל מְעוֹן",
+        "lemma": "בְּעֹן",
         "morph": "HNp",
-        "root": "ביתבעלמעונ",
+        "root": "בענ",
         "root_status": "filing key; derivation unestablished",
         "segments": "בַּעַל"
       },
@@ -175,16 +220,14 @@
     {
       "analysis": {
         "entry": {
-          "draft": {
-            "article_id": "bbeeyt-bba3al-me3won"
-          },
+          "existing": "bbe3on",
           "word": 0
         },
         "gloss": "Meon",
         "language": "he",
-        "lemma": "בֵּית בַּעַל מְעוֹן",
+        "lemma": "בְּעֹן",
         "morph": "HNp",
-        "root": "ביתבעלמעונ",
+        "root": "בענ",
         "root_status": "filing key; derivation unestablished",
         "segments": "מְעוֹן"
       },

@@ -1,6 +1,103 @@
 {
   "book": 6,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Just as",
+        "position": 0
+      },
+      {
+        "gloss": "had commanded",
+        "position": 1
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "Moses",
+        "position": 4
+      },
+      {
+        "gloss": "his servant",
+        "position": 5
+      },
+      {
+        "gloss": "thus",
+        "position": 6
+      },
+      {
+        "gloss": "had commanded",
+        "position": 7
+      },
+      {
+        "gloss": "Moses",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "Joshua",
+        "position": 10
+      },
+      {
+        "gloss": "and thus",
+        "position": 11
+      },
+      {
+        "gloss": "did",
+        "position": 12
+      },
+      {
+        "gloss": "Joshua",
+        "position": 13
+      },
+      {
+        "gloss": "not",
+        "position": 14
+      },
+      {
+        "gloss": "He did omit",
+        "position": 15
+      },
+      {
+        "gloss": "a thing",
+        "position": 16
+      },
+      {
+        "gloss": "from all",
+        "position": 17
+      },
+      {
+        "gloss": "that",
+        "position": 18
+      },
+      {
+        "gloss": "had commanded",
+        "position": 19
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 20
+      },
+      {
+        "gloss": "object",
+        "position": 21
+      },
+      {
+        "gloss": "Moses",
+        "position": 22
+      }
+    ],
+    "translation": "[Just as|0] [Yahweh|2] [had commanded|1] {([object|3])} [Moses|4] [his servant|5], [thus|6] [Moses|8] [had commanded|7] {([object|9])} [Joshua|10], [and thus|11] [Joshua|13] [did|12]. [He did|15] [not|14] [omit|15] [a thing|16] [from all|17] [that|18] [Yahweh|20] [had commanded|19] {([object|21])} [Moses|22]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "just as",
+        "gloss": "Just as",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HR/Tr",
@@ -26,7 +123,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "he had commanded",
+        "gloss": "had commanded",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVpp3ms",
@@ -58,7 +155,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +187,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "servant his",
+        "gloss": "his servant",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmsc/Sp3ms",
@@ -106,7 +203,7 @@
           "existing": "kwn",
           "word": 0
         },
-        "gloss": "so",
+        "gloss": "thus",
         "language": "he",
         "lemma": "כֵּן",
         "morph": "HTm",
@@ -122,7 +219,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "he commanded",
+        "gloss": "had commanded",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVpp3ms",
@@ -154,7 +251,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -186,7 +283,7 @@
           "existing": "kwn",
           "word": 0
         },
-        "gloss": "and so",
+        "gloss": "and thus",
         "language": "he",
         "lemma": "כֵּן",
         "morph": "HC/Tm",
@@ -202,7 +299,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "he did",
+        "gloss": "did",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp3ms",
@@ -250,7 +347,7 @@
           "existing": "swr",
           "word": 0
         },
-        "gloss": "he left undone",
+        "gloss": "He did omit",
         "language": "he",
         "lemma": "סוּר",
         "morph": "HVhp3ms",
@@ -266,7 +363,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "anything",
+        "gloss": "a thing",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmsa",
@@ -314,7 +411,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "he had commanded",
+        "gloss": "had commanded",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVpp3ms",
@@ -346,7 +443,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",

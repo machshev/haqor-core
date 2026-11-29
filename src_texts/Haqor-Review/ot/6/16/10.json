@@ -1,6 +1,75 @@
 {
   "book": 6,
   "chapter": 16,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But not",
+        "position": 0
+      },
+      {
+        "gloss": "they did dispossess",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the Canaanite",
+        "position": 3
+      },
+      {
+        "gloss": "the dweller of",
+        "position": 4
+      },
+      {
+        "gloss": "Gezer",
+        "position": 5
+      },
+      {
+        "gloss": "so has dwelled",
+        "position": 6
+      },
+      {
+        "gloss": "the Canaanite",
+        "position": 7
+      },
+      {
+        "gloss": "within",
+        "position": 8
+      },
+      {
+        "gloss": "Ephraim",
+        "position": 9
+      },
+      {
+        "gloss": "to",
+        "position": 10
+      },
+      {
+        "gloss": "day",
+        "position": 11
+      },
+      {
+        "gloss": "this",
+        "position": 12
+      },
+      {
+        "gloss": "but became",
+        "position": 13
+      },
+      {
+        "gloss": "subject to forced labor",
+        "position": 14
+      },
+      {
+        "gloss": "in their service",
+        "position": 15
+      }
+    ],
+    "translation": "[But|0] [they did|1] [not|0] [dispossess|1] {([object|2])} [the Canaanite|3], [the dweller of|4] [Gezer|5], [so|6] [the Canaanite|7] [has dwelled|6] [within|8] [Ephraim|9] [to|10] [this|12] [day|11], [but became|13] [subject to forced labor|14] [in their service|15]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "But not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -26,7 +95,7 @@
           "existing": "yrx",
           "word": 0
         },
-        "gloss": "they dispossessed",
+        "gloss": "they did dispossess",
         "language": "he",
         "lemma": "יָרַשׁ",
         "morph": "HVhp3cp",
@@ -42,7 +111,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +127,7 @@
           "existing": "kn3",
           "word": 2
         },
-        "gloss": "the Canaanites",
+        "gloss": "the Canaanite",
         "language": "he",
         "lemma": "כְּנַעֲנִי",
         "morph": "HTd/Ngmsa",
@@ -74,7 +143,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "who dwelt",
+        "gloss": "the dweller of",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HTd/Vqrmsa",
@@ -92,7 +161,7 @@
           },
           "word": 0
         },
-        "gloss": "in Gezer",
+        "gloss": "Gezer",
         "language": "he",
         "lemma": "גֶּזֶר",
         "morph": "HR/Np",
@@ -109,7 +178,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "and he has dwelt",
+        "gloss": "so has dwelled",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HC/Vqw3ms",
@@ -125,7 +194,7 @@
           "existing": "kn3",
           "word": 2
         },
-        "gloss": "the Canaanites",
+        "gloss": "the Canaanite",
         "language": "he",
         "lemma": "כְּנַעֲנִי",
         "morph": "HTd/Ngmsa",
@@ -141,7 +210,7 @@
           "existing": "qrb",
           "word": 1
         },
-        "gloss": "in the midst of",
+        "gloss": "within",
         "language": "he",
         "lemma": "קֶרֶב",
         "morph": "HR/Ncmsc",
@@ -173,7 +242,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "until",
+        "gloss": "to",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -189,7 +258,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "the day",
+        "gloss": "day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmsa",
@@ -221,7 +290,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and he became",
+        "gloss": "but became",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -237,7 +306,7 @@
           "existing": "ms",
           "word": 0
         },
-        "gloss": "a slave gang of",
+        "gloss": "subject to forced labor",
         "language": "he",
         "lemma": "מַס",
         "morph": "HR/Ncmsc",
@@ -253,7 +322,7 @@
           "existing": "3bd",
           "word": 1
         },
-        "gloss": "laboring",
+        "gloss": "in their service",
         "language": "he",
         "lemma": "עָבַד",
         "morph": "HVqrmsa",

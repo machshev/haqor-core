@@ -1,6 +1,111 @@
 {
   "book": 6,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And said",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "to",
+        "position": 2
+      },
+      {
+        "gloss": "Joshua",
+        "position": 3
+      },
+      {
+        "gloss": "not",
+        "position": 4
+      },
+      {
+        "gloss": "Do be afraid",
+        "position": 5
+      },
+      {
+        "gloss": "of them",
+        "position": 6
+      },
+      {
+        "gloss": "because",
+        "position": 7
+      },
+      {
+        "gloss": "tomorrow",
+        "position": 8
+      },
+      {
+        "gloss": "about time",
+        "position": 9
+      },
+      {
+        "gloss": "this",
+        "position": 10
+      },
+      {
+        "gloss": "I",
+        "position": 11
+      },
+      {
+        "gloss": "will give",
+        "position": 12
+      },
+      {
+        "gloss": "object",
+        "position": 13
+      },
+      {
+        "gloss": "all of them",
+        "position": 14
+      },
+      {
+        "gloss": "slain",
+        "position": 15
+      },
+      {
+        "gloss": "before",
+        "position": 16
+      },
+      {
+        "gloss": "Israel",
+        "position": 17
+      },
+      {
+        "gloss": "object",
+        "position": 18
+      },
+      {
+        "gloss": "their horses",
+        "position": 19
+      },
+      {
+        "gloss": "You will hamstring",
+        "position": 20
+      },
+      {
+        "gloss": "and",
+        "position": 21
+      },
+      {
+        "gloss": "their chariots",
+        "position": 22
+      },
+      {
+        "gloss": "burn",
+        "position": 23
+      },
+      {
+        "gloss": "with fire",
+        "position": 24
+      }
+    ],
+    "translation": "[And|0] [Yahweh|1] [said|0] [to|2] [Joshua|3], “[Do|5] [not|4] [be afraid|5] [of them|6], [because|7] [tomorrow|8] [about|9] [this|10] [time|9] [I|11] [will give|12] {([object|13])} [all of them|14] [slain|15] [before|16] [Israel|17]. [You will hamstring|20] {([object|18])} [their horses|19] [and|21] [burn|23] [their chariots|22] [with fire|24].”"
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +115,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -74,7 +179,7 @@
           "existing": "2ll",
           "word": 0
         },
-        "gloss": "may not",
+        "gloss": "not",
         "language": "he",
         "lemma": "אַל",
         "morph": "HTn",
@@ -90,7 +195,7 @@
           "existing": "yr2",
           "word": 0
         },
-        "gloss": "you be afraid",
+        "gloss": "Do be afraid",
         "language": "he",
         "lemma": "יָרֵא",
         "morph": "HVqj2ms",
@@ -106,7 +211,7 @@
           "existing": "pnh",
           "word": 2
         },
-        "gloss": "because of them",
+        "gloss": "of them",
         "language": "he",
         "lemma": "מִפְּנֵי",
         "morph": "HR/Ncbpc/Sp3mp",
@@ -122,7 +227,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "because",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -154,7 +259,7 @@
           "existing": "3nh",
           "word": 1
         },
-        "gloss": "about the time",
+        "gloss": "about time",
         "language": "he",
         "lemma": "עֵת",
         "morph": "HRd/Ncbsa",
@@ -202,7 +307,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "am delivering up",
+        "gloss": "will give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqrmsa",
@@ -218,7 +323,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -298,7 +403,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -314,7 +419,7 @@
           "existing": "sws",
           "word": 0
         },
-        "gloss": "horses their",
+        "gloss": "their horses",
         "language": "he",
         "lemma": "סוּס",
         "morph": "HNcmpc/Sp3mp",
@@ -330,7 +435,7 @@
           "existing": "3qr",
           "word": 1
         },
-        "gloss": "you will hamstring",
+        "gloss": "You will hamstring",
         "language": "he",
         "lemma": "עִקֵּר",
         "morph": "HVpi2ms",
@@ -346,7 +451,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -362,7 +467,7 @@
           "existing": "rkb",
           "word": 2
         },
-        "gloss": "chariots their",
+        "gloss": "their chariots",
         "language": "he",
         "lemma": "מֶרְכָּבָה",
         "morph": "HNcfpc/Sp3mp",
@@ -378,7 +483,7 @@
           "existing": "crp",
           "word": 0
         },
-        "gloss": "you will burn",
+        "gloss": "burn",
         "language": "he",
         "lemma": "שָׂרַף",
         "morph": "HVqi2ms",

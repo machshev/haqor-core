@@ -1,6 +1,79 @@
 {
   "book": 6,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it went out",
+        "position": 0
+      },
+      {
+        "gloss": "to",
+        "position": 1
+      },
+      {
+        "gloss": "the south",
+        "position": 2
+      },
+      {
+        "gloss": "to the Ascent of",
+        "position": 3
+      },
+      {
+        "gloss": "Akrabbim",
+        "position": 4
+      },
+      {
+        "gloss": "then it passed over",
+        "position": 5
+      },
+      {
+        "gloss": "to Zin",
+        "position": 6
+      },
+      {
+        "gloss": "then it went up",
+        "position": 7
+      },
+      {
+        "gloss": "from the south",
+        "position": 8
+      },
+      {
+        "gloss": "to Kadesh",
+        "position": 9
+      },
+      {
+        "gloss": "Barnea",
+        "position": 10
+      },
+      {
+        "gloss": "then it passed over",
+        "position": 11
+      },
+      {
+        "gloss": "to Hezron",
+        "position": 12
+      },
+      {
+        "gloss": "then it went up",
+        "position": 13
+      },
+      {
+        "gloss": "to Addar",
+        "position": 14
+      },
+      {
+        "gloss": "then it curved around",
+        "position": 15
+      },
+      {
+        "gloss": "to Karka",
+        "position": 16
+      }
+    ],
+    "translation": "[And it went out|0] [to|1] [the south|2] [to the Ascent of|3] [Akrabbim|4], [then it passed over|5] [to Zin|6], [then it went up|7] [from the south|8] [to Kadesh|9]-[Barnea|10], [then it passed over|11] [to Hezron|12], [then it went up|13] [to Addar|14], [then it curved around|15] [to Karka|16]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "and it goes out",
+        "gloss": "And it went out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HC/Vqp3ms",
@@ -42,7 +115,7 @@
           "existing": "ngb",
           "word": 0
         },
-        "gloss": "from the south",
+        "gloss": "the south",
         "language": "he",
         "lemma": "נֶגֶב",
         "morph": "HR/Ncmsa",
@@ -58,7 +131,7 @@
           "existing": "3lh",
           "word": 7
         },
-        "gloss": "of the ascent of",
+        "gloss": "to the Ascent of",
         "language": "he",
         "lemma": "מַעֲלֶה",
         "morph": "HR/Ncmsc",
@@ -74,7 +147,7 @@
           "existing": "3qrb",
           "word": 0
         },
-        "gloss": "scorpions",
+        "gloss": "Akrabbim",
         "language": "he",
         "lemma": "עַקְרָב",
         "morph": "HNp",
@@ -90,7 +163,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "and it passes on",
+        "gloss": "then it passed over",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HC/Vqp3ms",
@@ -106,7 +179,7 @@
           "existing": "9in",
           "word": 0
         },
-        "gloss": "Zin towards",
+        "gloss": "to Zin",
         "language": "he",
         "lemma": "צִן",
         "morph": "HNp/Sd",
@@ -123,7 +196,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "and it goes up",
+        "gloss": "then it went up",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HC/Vqp3ms",
@@ -155,7 +228,7 @@
           "existing": "qaadeex-bbarenee3a",
           "word": 0
         },
-        "gloss": "of Kadesh",
+        "gloss": "to Kadesh",
         "language": "he",
         "lemma": "קָדֵשׁ בַּרְנֵעַ",
         "morph": "HR/Np",
@@ -189,7 +262,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "and it passes on",
+        "gloss": "then it passed over",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HC/Vqp3ms",
@@ -205,7 +278,7 @@
           "existing": "7ae9erwon",
           "word": 0
         },
-        "gloss": "Hezron",
+        "gloss": "to Hezron",
         "language": "he",
         "lemma": "חֶצְרוֹן",
         "morph": "HNp",
@@ -221,7 +294,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "and it goes up",
+        "gloss": "then it went up",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HC/Vqp3ms",
@@ -237,7 +310,7 @@
           "existing": "2addaar",
           "word": 0
         },
-        "gloss": "Addar towards",
+        "gloss": "to Addar",
         "language": "he",
         "lemma": "אַדָּר",
         "morph": "HNp/Sd",
@@ -253,7 +326,7 @@
           "existing": "sbb",
           "word": 1
         },
-        "gloss": "and it turns",
+        "gloss": "then it curved around",
         "language": "he",
         "lemma": "סָבַב",
         "morph": "HC/VNp3ms",
@@ -271,7 +344,7 @@
           },
           "word": 0
         },
-        "gloss": "Karka towards",
+        "gloss": "to Karka",
         "language": "he",
         "lemma": "קַרְקַע",
         "morph": "HTd/Np/Sd",

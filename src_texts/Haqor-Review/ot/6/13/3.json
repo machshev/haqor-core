@@ -1,6 +1,95 @@
 {
   "book": 6,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "from",
+        "position": 0
+      },
+      {
+        "gloss": "Shihor",
+        "position": 1
+      },
+      {
+        "gloss": "which",
+        "position": 2
+      },
+      {
+        "gloss": "is at",
+        "position": 3
+      },
+      {
+        "gloss": "the face of",
+        "position": 4
+      },
+      {
+        "gloss": "Egypt",
+        "position": 5
+      },
+      {
+        "gloss": "and unto",
+        "position": 6
+      },
+      {
+        "gloss": "the border of",
+        "position": 7
+      },
+      {
+        "gloss": "Ekron",
+        "position": 8
+      },
+      {
+        "gloss": "northward",
+        "position": 9
+      },
+      {
+        "gloss": "to the Canaanite",
+        "position": 10
+      },
+      {
+        "gloss": "it shall be reckoned",
+        "position": 11
+      },
+      {
+        "gloss": "five",
+        "position": 12
+      },
+      {
+        "gloss": "the lords of",
+        "position": 13
+      },
+      {
+        "gloss": "the Philistines",
+        "position": 14
+      },
+      {
+        "gloss": "the Gazite",
+        "position": 15
+      },
+      {
+        "gloss": "and the Ashdodite",
+        "position": 16
+      },
+      {
+        "gloss": "the Ashkelonite",
+        "position": 17
+      },
+      {
+        "gloss": "the Gathite",
+        "position": 18
+      },
+      {
+        "gloss": "and the Ekronite",
+        "position": 19
+      },
+      {
+        "gloss": "and the Avvites",
+        "position": 20
+      }
+    ],
+    "translation": "[from|0] [Shihor|1], [which|2] {[is|3]} [at|3] [the face of|4] [Egypt|5], [and unto|6] [the border of|7] [Ekron|8] [northward|9] ([it shall be reckoned|11] [to the Canaanite|10]); [the|13] [five|12] [lords of|13] [the Philistines|14]: [the Gazite|15] [and the Ashdodite|16], [the Ashkelonite|17], [the Gathite|18], [and the Ekronite|19]; [and the Avvites|20]"
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -28,7 +117,7 @@
           },
           "word": 0
         },
-        "gloss": "the Shihor",
+        "gloss": "Shihor",
         "language": "he",
         "lemma": "שִׁיחוֹר",
         "morph": "HTd/Np",
@@ -61,7 +150,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "is on",
+        "gloss": "is at",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -109,7 +198,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "and to",
+        "gloss": "and unto",
         "language": "he",
         "lemma": "עַד",
         "morph": "HC/R",
@@ -160,7 +249,7 @@
           "existing": "9pn",
           "word": 0
         },
-        "gloss": "north -ward",
+        "gloss": "northward",
         "language": "he",
         "lemma": "צָפוֹן",
         "morph": "HNcfsa/Sd",
@@ -176,7 +265,7 @@
           "existing": "kn3",
           "word": 2
         },
-        "gloss": "to the Canaanites",
+        "gloss": "to the Canaanite",
         "language": "he",
         "lemma": "כְּנַעֲנִי",
         "morph": "HRd/Ngmsa",
@@ -192,7 +281,7 @@
           "existing": "7xb",
           "word": 0
         },
-        "gloss": "it is reckoned",
+        "gloss": "it shall be reckoned",
         "language": "he",
         "lemma": "חָשַׁב",
         "morph": "HVNi3fs",
@@ -208,7 +297,7 @@
           "existing": "7mx",
           "word": 0
         },
-        "gloss": "the five",
+        "gloss": "five",
         "language": "he",
         "lemma": "חָמֵשׁ",
         "morph": "HAcmsc",
@@ -226,7 +315,7 @@
           },
           "word": 0
         },
-        "gloss": "the rulers of",
+        "gloss": "the lords of",
         "language": "he",
         "lemma": "סֶרֶן",
         "morph": "HNcmpc",
@@ -261,7 +350,7 @@
           },
           "word": 0
         },
-        "gloss": "the Gazites",
+        "gloss": "the Gazite",
         "language": "he",
         "lemma": "עַזָּתִי",
         "morph": "HTd/Ngmsa",
@@ -279,7 +368,7 @@
           },
           "word": 0
         },
-        "gloss": "and the Ashdodites",
+        "gloss": "and the Ashdodite",
         "language": "he",
         "lemma": "אַשְׁדּוֹדִי",
         "morph": "HC/Td/Ngmsa",
@@ -297,7 +386,7 @@
           },
           "word": 0
         },
-        "gloss": "the Ashkelonites",
+        "gloss": "the Ashkelonite",
         "language": "he",
         "lemma": "אֶשְׁקְלוֹנִי",
         "morph": "HTd/Ngmsa",
@@ -313,7 +402,7 @@
           "existing": "ygn",
           "word": 2
         },
-        "gloss": "the Gittites",
+        "gloss": "the Gathite",
         "language": "he",
         "lemma": "גִּתִּי",
         "morph": "HTd/Ngmsa",
@@ -331,7 +420,7 @@
           },
           "word": 0
         },
-        "gloss": "and the Ekronites",
+        "gloss": "and the Ekronite",
         "language": "he",
         "lemma": "עֶקְרוֹנִי",
         "morph": "HC/Td/Ngmsa",
@@ -344,16 +433,14 @@
     {
       "analysis": {
         "entry": {
-          "draft": {
-            "article_id": "3awwiy"
-          },
+          "existing": "3awwiym",
           "word": 0
         },
         "gloss": "and the Avvites",
         "language": "he",
-        "lemma": "עַוִּי",
+        "lemma": "עַוִּים",
         "morph": "HC/Td/Np",
-        "root": "עוי",
+        "root": "עוימ",
         "root_status": "filing key; derivation unestablished",
         "segments": "וְ/הָ/עַוִּים"
       },

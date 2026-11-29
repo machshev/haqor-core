@@ -1,6 +1,95 @@
 {
   "book": 6,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "spoke",
+        "position": 1
+      },
+      {
+        "gloss": "Joshua",
+        "position": 2
+      },
+      {
+        "gloss": "to Yahweh",
+        "position": 3
+      },
+      {
+        "gloss": "in the day of",
+        "position": 4
+      },
+      {
+        "gloss": "giving",
+        "position": 5
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "the Amorite",
+        "position": 8
+      },
+      {
+        "gloss": "over to",
+        "position": 9
+      },
+      {
+        "gloss": "the sons of",
+        "position": 10
+      },
+      {
+        "gloss": "Israel",
+        "position": 11
+      },
+      {
+        "gloss": "and he said",
+        "position": 12
+      },
+      {
+        "gloss": "in the sight of",
+        "position": 13
+      },
+      {
+        "gloss": "Israel",
+        "position": 14
+      },
+      {
+        "gloss": "Sun",
+        "position": 15
+      },
+      {
+        "gloss": "over Gibeon",
+        "position": 16
+      },
+      {
+        "gloss": "be still",
+        "position": 17
+      },
+      {
+        "gloss": "and moon",
+        "position": 18
+      },
+      {
+        "gloss": "over the Valley of",
+        "position": 19
+      },
+      {
+        "gloss": "Aijalon",
+        "position": 20
+      }
+    ],
+    "translation": "[Then|0] [Joshua|2] [spoke|1] [to Yahweh|3] [in the day of|4] [Yahweh|6] [giving|5] {([object|7])} [the Amorite|8] [over to|9] [the sons of|10] [Israel|11], [and he said|12] [in the sight of|13] [Israel|14], “[Sun|15], [be still|17] [over Gibeon|16], [and moon|18], [over the Valley of|19] [Aijalon|20].”"
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "2z",
           "word": 0
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "he",
         "lemma": "אָז",
         "morph": "HD",
@@ -26,7 +115,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "he spoke",
+        "gloss": "spoke",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpi3ms",
@@ -74,7 +163,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "on the day",
+        "gloss": "in the day of",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HR/Ncmsc",
@@ -90,7 +179,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "delivered up",
+        "gloss": "giving",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqc",
@@ -122,7 +211,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +227,7 @@
           "existing": "2eaemoriy",
           "word": 0
         },
-        "gloss": "the Amorites",
+        "gloss": "the Amorite",
         "language": "he",
         "lemma": "אֱמֹרִי",
         "morph": "HTd/Ngmsa",
@@ -155,7 +244,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "before",
+        "gloss": "over to",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc",
@@ -171,7 +260,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -219,7 +308,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "to the eyes of",
+        "gloss": "in the sight of",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HR/Ncbdc",
@@ -251,7 +340,7 @@
           "existing": "xmx",
           "word": 0
         },
-        "gloss": "O sun",
+        "gloss": "Sun",
         "language": "he",
         "lemma": "שֶׁמֶשׁ",
         "morph": "HNcbsa",
@@ -269,7 +358,7 @@
           },
           "word": 0
         },
-        "gloss": "at Gibeon",
+        "gloss": "over Gibeon",
         "language": "he",
         "lemma": "גִּבְעוֹן",
         "morph": "HR/Np",
@@ -302,7 +391,7 @@
           "existing": "yr7",
           "word": 0
         },
-        "gloss": "and O moon",
+        "gloss": "and moon",
         "language": "he",
         "lemma": "יָרֵחַ",
         "morph": "HC/Ncmsa",
@@ -318,7 +407,7 @@
           "existing": "3mq",
           "word": 0
         },
-        "gloss": "in the valley",
+        "gloss": "over the Valley of",
         "language": "he",
         "lemma": "עֵמֶק",
         "morph": "HR/Ncmsc",

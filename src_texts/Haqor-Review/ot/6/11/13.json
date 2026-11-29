@@ -1,6 +1,71 @@
 {
   "book": 6,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Only",
+        "position": 0
+      },
+      {
+        "gloss": "all of",
+        "position": 1
+      },
+      {
+        "gloss": "the cities",
+        "position": 2
+      },
+      {
+        "gloss": "standing",
+        "position": 3
+      },
+      {
+        "gloss": "on",
+        "position": 4
+      },
+      {
+        "gloss": "their mound",
+        "position": 5
+      },
+      {
+        "gloss": "did not",
+        "position": 6
+      },
+      {
+        "gloss": "burn",
+        "position": 7
+      },
+      {
+        "gloss": "Israel",
+        "position": 8
+      },
+      {
+        "gloss": "except",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "Hazor",
+        "position": 11
+      },
+      {
+        "gloss": "alone",
+        "position": 12
+      },
+      {
+        "gloss": "burned",
+        "position": 13
+      },
+      {
+        "gloss": "Joshua",
+        "position": 14
+      }
+    ],
+    "translation": "[Only|0] [all of|1] [the cities|2] [standing|3] [on|4] [their mound|5], [Israel|8] [did not|6] [burn|7], [except|9] {([object|10])} [Hazor|11] [alone|12] [Joshua|14] [burned|13]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "rqq",
           "word": 0
         },
-        "gloss": "only",
+        "gloss": "Only",
         "language": "he",
         "lemma": "רַק",
         "morph": "HTa",
@@ -26,7 +91,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -58,7 +123,7 @@
           "existing": "3md",
           "word": 0
         },
-        "gloss": "which were standing",
+        "gloss": "standing",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HTd/Vqrfpa",
@@ -90,7 +155,7 @@
           "existing": "tll",
           "word": 1
         },
-        "gloss": "mounds their",
+        "gloss": "their mound",
         "language": "he",
         "lemma": "תֵּל",
         "morph": "HNcmsc/Sp3mp",
@@ -106,7 +171,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "did not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -122,7 +187,7 @@
           "existing": "crp",
           "word": 0
         },
-        "gloss": "it burned them",
+        "gloss": "burn",
         "language": "he",
         "lemma": "שָׂרַף",
         "morph": "HVqp3ms/Sp3mp",
@@ -170,7 +235,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -205,7 +270,7 @@
           "existing": "bdd",
           "word": 0
         },
-        "gloss": "to alone it",
+        "gloss": "alone",
         "language": "he",
         "lemma": "בַּד",
         "morph": "HR/Ncmsc/Sp3fs",
@@ -221,7 +286,7 @@
           "existing": "crp",
           "word": 0
         },
-        "gloss": "he burned",
+        "gloss": "burned",
         "language": "he",
         "lemma": "שָׂרַף",
         "morph": "HVqp3ms",

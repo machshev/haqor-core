@@ -1,6 +1,39 @@
 {
   "book": 6,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "the king of",
+        "position": 0
+      },
+      {
+        "gloss": "Kedesh",
+        "position": 1
+      },
+      {
+        "gloss": "one",
+        "position": 2
+      },
+      {
+        "gloss": "the king of",
+        "position": 3
+      },
+      {
+        "gloss": "Jokneam",
+        "position": 4
+      },
+      {
+        "gloss": "in Carmel",
+        "position": 5
+      },
+      {
+        "gloss": "one",
+        "position": 6
+      }
+    ],
+    "translation": "[the king of|0] [Kedesh|1], [one|2]; [the king of|3] [Jokneam|4] [in Carmel|5], [one|6];"
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -90,10 +123,12 @@
     {
       "analysis": {
         "entry": {
-          "existing": "krm",
-          "word": 2
+          "draft": {
+            "article_id": "kkaremael"
+          },
+          "word": 0
         },
-        "gloss": "of Carmel",
+        "gloss": "in Carmel",
         "language": "he",
         "lemma": "כַּרְמֶל",
         "morph": "HRd/Np",

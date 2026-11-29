@@ -1,6 +1,95 @@
 {
   "book": 6,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and in the valley",
+        "position": 0
+      },
+      {
+        "gloss": "Beth",
+        "position": 1
+      },
+      {
+        "gloss": "Haram",
+        "position": 2
+      },
+      {
+        "gloss": "and Beth",
+        "position": 3
+      },
+      {
+        "gloss": "Nimrah",
+        "position": 4
+      },
+      {
+        "gloss": "and Succoth",
+        "position": 5
+      },
+      {
+        "gloss": "and Zaphon",
+        "position": 6
+      },
+      {
+        "gloss": "the rest of",
+        "position": 7
+      },
+      {
+        "gloss": "the kingdom of",
+        "position": 8
+      },
+      {
+        "gloss": "Sihon",
+        "position": 9
+      },
+      {
+        "gloss": "the king of",
+        "position": 10
+      },
+      {
+        "gloss": "Heshbon",
+        "position": 11
+      },
+      {
+        "gloss": "the Jordan",
+        "position": 12
+      },
+      {
+        "gloss": "and the border",
+        "position": 13
+      },
+      {
+        "gloss": "unto",
+        "position": 14
+      },
+      {
+        "gloss": "the end of",
+        "position": 15
+      },
+      {
+        "gloss": "the Sea of",
+        "position": 16
+      },
+      {
+        "gloss": "Chinnereth",
+        "position": 17
+      },
+      {
+        "gloss": "beyond",
+        "position": 18
+      },
+      {
+        "gloss": "the Jordan",
+        "position": 19
+      },
+      {
+        "gloss": "on the east",
+        "position": 20
+      }
+    ],
+    "translation": "[and in the valley|0], [Beth|1]-[Haram|2] [and Beth|3]-[Nimrah|4] [and Succoth|5] [and Zaphon|6], [the rest of|7] [the kingdom of|8] [Sihon|9], [the king of|10] [Heshbon|11], [the Jordan|12] [and the border|13], [unto|14] [the end of|15] [the Sea of|16] [Chinnereth|17], [beyond|18] [the Jordan|19] [on the east|20]."
+  },
   "source": "ot",
   "verse": 27,
   "words": [
@@ -23,17 +112,14 @@
     {
       "analysis": {
         "entry": {
-          "draft": {
-            "article_id": "bbeeyt-haaraam"
-          },
+          "existing": "bbeeyt-haaraan",
           "word": 0
         },
         "gloss": "Beth",
         "language": "he",
-        "lemma": "בֵּית הָרָם",
+        "lemma": "בֵּית הָרָן",
         "morph": "HNp",
-        "root": "ביתהרמ",
-        "root_status": "filing key; derivation unestablished",
+        "root": "בית",
         "segments": "בֵּית"
       },
       "position": 1,
@@ -42,17 +128,14 @@
     {
       "analysis": {
         "entry": {
-          "draft": {
-            "article_id": "bbeeyt-haaraam"
-          },
+          "existing": "bbeeyt-haaraan",
           "word": 0
         },
         "gloss": "Haram",
         "language": "he",
-        "lemma": "בֵּית הָרָם",
+        "lemma": "בֵּית הָרָן",
         "morph": "HNp",
-        "root": "ביתהרמ",
-        "root_status": "filing key; derivation unestablished",
+        "root": "בית",
         "segments": "הָרָם"
       },
       "position": 2,
@@ -128,7 +211,7 @@
           "existing": "ytr",
           "word": 1
         },
-        "gloss": "the remainder of",
+        "gloss": "the rest of",
         "language": "he",
         "lemma": "יֶתֶר",
         "morph": "HNcmsc",
@@ -226,7 +309,7 @@
           "existing": "gbl",
           "word": 0
         },
-        "gloss": "and a border",
+        "gloss": "and the border",
         "language": "he",
         "lemma": "גְּבוּל",
         "morph": "HC/Ncmsa",
@@ -242,7 +325,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "unto",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -274,7 +357,7 @@
           "existing": "ymm",
           "word": 0
         },
-        "gloss": "the sea of",
+        "gloss": "the Sea of",
         "language": "he",
         "lemma": "יָם",
         "morph": "HNcmsc",
@@ -290,7 +373,7 @@
           "existing": "knr",
           "word": 1
         },
-        "gloss": "Kinnereth",
+        "gloss": "Chinnereth",
         "language": "he",
         "lemma": "כִּנֶּרֶת",
         "morph": "HNp",
@@ -306,7 +389,7 @@
           "existing": "3br",
           "word": 1
         },
-        "gloss": "the other side of",
+        "gloss": "beyond",
         "language": "he",
         "lemma": "עֵבֶר",
         "morph": "HNcmsc",
@@ -338,7 +421,7 @@
           "existing": "zr7",
           "word": 0
         },
-        "gloss": "east -ward",
+        "gloss": "on the east",
         "language": "he",
         "lemma": "מִזְרָח",
         "morph": "HNcmsa/Sd",

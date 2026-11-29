@@ -1,6 +1,99 @@
 {
   "book": 6,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it happened",
+        "position": 0
+      },
+      {
+        "gloss": "when heard",
+        "position": 1
+      },
+      {
+        "gloss": "all of",
+        "position": 2
+      },
+      {
+        "gloss": "the kings",
+        "position": 3
+      },
+      {
+        "gloss": "who",
+        "position": 4
+      },
+      {
+        "gloss": "were on the other side of",
+        "position": 5
+      },
+      {
+        "gloss": "the Jordan",
+        "position": 6
+      },
+      {
+        "gloss": "in the hill country",
+        "position": 7
+      },
+      {
+        "gloss": "and in the lowlands",
+        "position": 8
+      },
+      {
+        "gloss": "and in all of",
+        "position": 9
+      },
+      {
+        "gloss": "the coast of",
+        "position": 10
+      },
+      {
+        "gloss": "the Sea",
+        "position": 11
+      },
+      {
+        "gloss": "Great",
+        "position": 12
+      },
+      {
+        "gloss": "as far as",
+        "position": 13
+      },
+      {
+        "gloss": "the area opposite",
+        "position": 14
+      },
+      {
+        "gloss": "Lebanon",
+        "position": 15
+      },
+      {
+        "gloss": "the Hittite",
+        "position": 16
+      },
+      {
+        "gloss": "and the Amorite",
+        "position": 17
+      },
+      {
+        "gloss": "the Canaanite",
+        "position": 18
+      },
+      {
+        "gloss": "the Perizzite",
+        "position": 19
+      },
+      {
+        "gloss": "the Hivite",
+        "position": 20
+      },
+      {
+        "gloss": "and the Jebusite",
+        "position": 21
+      }
+    ],
+    "translation": "[And it happened|0], [when|1] [all of|2] [the kings|3] [who|4] {[were|5]} [on the other side of|5] [the Jordan|6], [in the hill country|7] [and in the lowlands|8] [and in all of|9] [the coast of|10] [the|11] [Great|12] [Sea|11] [as far as|13] [the area opposite|14] [Lebanon|15], [the Hittite|16] [and the Amorite|17], [the Canaanite|18], [the Perizzite|19], [the Hivite|20], [and the Jebusite|21], [heard|1],"
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it was",
+        "gloss": "And it happened",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -42,7 +135,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -138,7 +231,7 @@
           "existing": "xpl",
           "word": 2
         },
-        "gloss": "and in the Shephelah",
+        "gloss": "and in the lowlands",
         "language": "he",
         "lemma": "שְׁפֵלָה",
         "morph": "HC/Rd/Ncfsa",
@@ -154,7 +247,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "and in all",
+        "gloss": "and in all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/R/Ncmsc",
@@ -186,7 +279,7 @@
           "existing": "ymm",
           "word": 0
         },
-        "gloss": "the sea",
+        "gloss": "the Sea",
         "language": "he",
         "lemma": "יָם",
         "morph": "HTd/Ncmsa",
@@ -202,7 +295,7 @@
           "existing": "gdl",
           "word": 0
         },
-        "gloss": "great",
+        "gloss": "Great",
         "language": "he",
         "lemma": "גָּדוֹל",
         "morph": "HTd/Aamsa",
@@ -218,7 +311,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "as far as",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -234,7 +327,7 @@
           "existing": "mwl",
           "word": 1
         },
-        "gloss": "the front of",
+        "gloss": "the area opposite",
         "language": "he",
         "lemma": "מוּל",
         "morph": "HR",
@@ -266,7 +359,7 @@
           "existing": "7ittiy",
           "word": 0
         },
-        "gloss": "the Hittites",
+        "gloss": "the Hittite",
         "language": "he",
         "lemma": "חִתִּי",
         "morph": "HTd/Ngmsa",
@@ -283,7 +376,7 @@
           "existing": "2eaemoriy",
           "word": 0
         },
-        "gloss": "and the Amorites",
+        "gloss": "and the Amorite",
         "language": "he",
         "lemma": "אֱמֹרִי",
         "morph": "HC/Td/Ngmsa",
@@ -300,7 +393,7 @@
           "existing": "kn3",
           "word": 2
         },
-        "gloss": "the Canaanites",
+        "gloss": "the Canaanite",
         "language": "he",
         "lemma": "כְּנַעֲנִי",
         "morph": "HTd/Ngmsa",
@@ -316,7 +409,7 @@
           "existing": "pperizziy",
           "word": 0
         },
-        "gloss": "the Perizzites",
+        "gloss": "the Perizzite",
         "language": "he",
         "lemma": "פְּרִזִּי",
         "morph": "HTd/Ngmsa",
@@ -333,7 +426,7 @@
           "existing": "7iwwiy",
           "word": 0
         },
-        "gloss": "the Hivites",
+        "gloss": "the Hivite",
         "language": "he",
         "lemma": "חִוִּי",
         "morph": "HTd/Ngmsa",
@@ -350,7 +443,7 @@
           "existing": "yebwwsiy",
           "word": 0
         },
-        "gloss": "and the Jebusites",
+        "gloss": "and the Jebusite",
         "language": "he",
         "lemma": "יְבוּסִי",
         "morph": "HC/Td/Ngmsa",

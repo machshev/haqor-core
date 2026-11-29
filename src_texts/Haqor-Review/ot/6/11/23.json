@@ -1,6 +1,91 @@
 {
   "book": 6,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And captured",
+        "position": 0
+      },
+      {
+        "gloss": "Joshua",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "all of",
+        "position": 3
+      },
+      {
+        "gloss": "the land",
+        "position": 4
+      },
+      {
+        "gloss": "according to all",
+        "position": 5
+      },
+      {
+        "gloss": "that",
+        "position": 6
+      },
+      {
+        "gloss": "had spoken",
+        "position": 7
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 8
+      },
+      {
+        "gloss": "to",
+        "position": 9
+      },
+      {
+        "gloss": "Moses",
+        "position": 10
+      },
+      {
+        "gloss": "And gave it",
+        "position": 11
+      },
+      {
+        "gloss": "Joshua",
+        "position": 12
+      },
+      {
+        "gloss": "for an inheritance",
+        "position": 13
+      },
+      {
+        "gloss": "to Israel",
+        "position": 14
+      },
+      {
+        "gloss": "according to their divisions",
+        "position": 15
+      },
+      {
+        "gloss": "by their tribes",
+        "position": 16
+      },
+      {
+        "gloss": "And the land",
+        "position": 17
+      },
+      {
+        "gloss": "rested",
+        "position": 18
+      },
+      {
+        "gloss": "from war",
+        "position": 19
+      }
+    ],
+    "translation": "[And|0] [Joshua|1] [captured|0] {([object|2])} [all of|3] [the land|4] [according to all|5] [that|6] [Yahweh|8] [had spoken|7] [to|9] [Moses|10]. [And|11] [Joshua|12] [gave it|11] [for an inheritance|13] [to Israel|14] [according to their divisions|15], [by their tribes|16]. [And the land|17] [rested|18] [from war|19]."
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and he took",
+        "gloss": "And captured",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqw3ms",
@@ -42,7 +127,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +143,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -122,7 +207,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "he had spoken",
+        "gloss": "had spoken",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpp3ms",
@@ -186,7 +271,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and he gave it",
+        "gloss": "And gave it",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqw3ms/Sp3fs",
@@ -218,7 +303,7 @@
           "existing": "n7l",
           "word": 0
         },
-        "gloss": "to an inheritance",
+        "gloss": "for an inheritance",
         "language": "he",
         "lemma": "נַחֲלָה",
         "morph": "HR/Ncfsa",
@@ -250,7 +335,7 @@
           "existing": "7lq",
           "word": 2
         },
-        "gloss": "according to divisions their",
+        "gloss": "according to their divisions",
         "language": "he",
         "lemma": "מַחֲלֹקֶת",
         "morph": "HR/Ncfpc/Sp3mp",
@@ -266,7 +351,7 @@
           "existing": "xb6",
           "word": 0
         },
-        "gloss": "to tribes their",
+        "gloss": "by their tribes",
         "language": "he",
         "lemma": "שֵׁבֶט",
         "morph": "HR/Ncmpc/Sp3mp",
@@ -282,7 +367,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "and the land",
+        "gloss": "And the land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HC/Td/Ncbsa",
@@ -298,7 +383,7 @@
           "existing": "xq6",
           "word": 0
         },
-        "gloss": "it was at peace",
+        "gloss": "rested",
         "language": "he",
         "lemma": "שָׁקַט",
         "morph": "HVqp3fs",
