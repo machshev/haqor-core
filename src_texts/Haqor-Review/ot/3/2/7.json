@@ -1,6 +1,39 @@
 {
   "book": 3,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "If",
+        "position": 0
+      },
+      {
+        "gloss": "is a grain offering",
+        "position": 1
+      },
+      {
+        "gloss": "from a pan",
+        "position": 2
+      },
+      {
+        "gloss": "your offering",
+        "position": 3
+      },
+      {
+        "gloss": "of fine flour",
+        "position": 4
+      },
+      {
+        "gloss": "with oil",
+        "position": 5
+      },
+      {
+        "gloss": "it shall be made",
+        "position": 6
+      }
+    ],
+    "translation": "[If|0] [your offering|3] [is a grain offering|1] [from a pan|2], [it shall be made|6] [of fine flour|4] [with oil|5]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "and if",
+        "gloss": "If",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC/C",
@@ -26,7 +59,7 @@
           "existing": "mn7",
           "word": 0
         },
-        "gloss": "is a grain offering of",
+        "gloss": "is a grain offering",
         "language": "he",
         "lemma": "מִנְחָה",
         "morph": "HNcfsc",
@@ -44,7 +77,7 @@
           },
           "word": 1
         },
-        "gloss": "a baking pan",
+        "gloss": "from a pan",
         "language": "he",
         "lemma": "מַרְחֶשֶׁת",
         "morph": "HNcfsa",
@@ -60,7 +93,7 @@
           "existing": "qrb",
           "word": 2
         },
-        "gloss": "present your",
+        "gloss": "your offering",
         "language": "he",
         "lemma": "קָרְבָּן",
         "morph": "HNcmsc/Sp2ms",
@@ -76,7 +109,7 @@
           "existing": "slt",
           "word": 0
         },
-        "gloss": "fine flour",
+        "gloss": "of fine flour",
         "language": "he",
         "lemma": "סֹלֶת",
         "morph": "HNcfsa",
@@ -108,7 +141,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "it will be made",
+        "gloss": "it shall be made",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVNi3fs",

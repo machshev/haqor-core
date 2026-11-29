@@ -1,6 +1,51 @@
 {
   "book": 3,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And drew near",
+        "position": 0
+      },
+      {
+        "gloss": "Aaron",
+        "position": 1
+      },
+      {
+        "gloss": "to",
+        "position": 2
+      },
+      {
+        "gloss": "the altar",
+        "position": 3
+      },
+      {
+        "gloss": "and he slaughtered",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "the calf of",
+        "position": 6
+      },
+      {
+        "gloss": "the sin offering",
+        "position": 7
+      },
+      {
+        "gloss": "which",
+        "position": 8
+      },
+      {
+        "gloss": "was for himself",
+        "position": 9
+      }
+    ],
+    "translation": "[And|0] [Aaron|1] [drew near|0] [to|2] [the altar|3], [and he slaughtered|4] {([object|5])} [the calf of|6] [the sin offering|7], [which|8] {[was|9]} [for himself|9]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "and he drew near",
+        "gloss": "And drew near",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HC/Vqw3ms",
@@ -74,7 +119,7 @@
           "existing": "x76",
           "word": 0
         },
-        "gloss": "and he cut the throat of",
+        "gloss": "and he slaughtered",
         "language": "he",
         "lemma": "שָׁחַט",
         "morph": "HC/Vqw3ms",
@@ -90,7 +135,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +151,7 @@
           "existing": "3gl",
           "word": 4
         },
-        "gloss": "the male calf of",
+        "gloss": "the calf of",
         "language": "he",
         "lemma": "עֵגֶל",
         "morph": "HNcmsc",

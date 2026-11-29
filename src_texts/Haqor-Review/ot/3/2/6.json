@@ -1,6 +1,43 @@
 {
   "book": 3,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Break",
+        "position": 0
+      },
+      {
+        "gloss": "it",
+        "position": 1
+      },
+      {
+        "gloss": "into pieces",
+        "position": 2
+      },
+      {
+        "gloss": "and you shall pour",
+        "position": 3
+      },
+      {
+        "gloss": "on it",
+        "position": 4
+      },
+      {
+        "gloss": "oil",
+        "position": 5
+      },
+      {
+        "gloss": "a grain offering",
+        "position": 6
+      },
+      {
+        "gloss": "It is",
+        "position": 7
+      }
+    ],
+    "translation": "[Break|0] [it|1] {[into|2]} [pieces|2], [and you shall pour|3] [oil|5] [on it|4]. [It|7] {[is|7]} [a grain offering|6]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -12,7 +49,7 @@
           },
           "word": 1
         },
-        "gloss": "you will crumble",
+        "gloss": "Break",
         "language": "he",
         "lemma": "פָּתַת",
         "morph": "HVqa",
@@ -28,7 +65,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← it",
+        "gloss": "it",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3fs",
@@ -44,7 +81,7 @@
           "existing": "ptt",
           "word": 0
         },
-        "gloss": "crumbs",
+        "gloss": "into pieces",
         "language": "he",
         "lemma": "פַּת",
         "morph": "HNcfpa",
@@ -60,7 +97,7 @@
           "existing": "y9q",
           "word": 0
         },
-        "gloss": "and you will pour",
+        "gloss": "and you shall pour",
         "language": "he",
         "lemma": "יָצַק",
         "morph": "HC/Vqq2ms",
@@ -108,7 +145,7 @@
           "existing": "mn7",
           "word": 0
         },
-        "gloss": "is a grain offering",
+        "gloss": "a grain offering",
         "language": "he",
         "lemma": "מִנְחָה",
         "morph": "HNcfsa",
@@ -124,7 +161,7 @@
           "existing": "hw2",
           "word": 1
         },
-        "gloss": "it",
+        "gloss": "It is",
         "language": "he",
         "lemma": "הִיא",
         "morph": "HPp3fs",

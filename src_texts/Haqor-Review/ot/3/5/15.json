@@ -1,6 +1,99 @@
 {
   "book": 3,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "a person",
+        "position": 0
+      },
+      {
+        "gloss": "If",
+        "position": 1
+      },
+      {
+        "gloss": "commits",
+        "position": 2
+      },
+      {
+        "gloss": "a breach of faith",
+        "position": 3
+      },
+      {
+        "gloss": "and sins",
+        "position": 4
+      },
+      {
+        "gloss": "unintentionally",
+        "position": 5
+      },
+      {
+        "gloss": "regarding the holy things of",
+        "position": 6
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 7
+      },
+      {
+        "gloss": "he shall bring",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "his guilt offering",
+        "position": 10
+      },
+      {
+        "gloss": "to Yahweh",
+        "position": 11
+      },
+      {
+        "gloss": "a ram",
+        "position": 12
+      },
+      {
+        "gloss": "without blemish",
+        "position": 13
+      },
+      {
+        "gloss": "from",
+        "position": 14
+      },
+      {
+        "gloss": "the flock",
+        "position": 15
+      },
+      {
+        "gloss": "valued by you in",
+        "position": 16
+      },
+      {
+        "gloss": "of silver",
+        "position": 17
+      },
+      {
+        "gloss": "shekels",
+        "position": 18
+      },
+      {
+        "gloss": "according to the shekel of",
+        "position": 19
+      },
+      {
+        "gloss": "the sanctuary",
+        "position": 20
+      },
+      {
+        "gloss": "as a guilt offering",
+        "position": 21
+      }
+    ],
+    "translation": "“[If|1] [a person|0] [commits|2] [a breach of faith|3] [and sins|4] [unintentionally|5] [regarding the holy things of|6] [Yahweh|7], [he shall bring|8] {([object|9])} [his guilt offering|10] [to Yahweh|11], [a ram|12] [without blemish|13] [from|14] [the flock|15], [valued by you in|16] [shekels|18] [of silver|17] [according to the shekel of|19] [the sanctuary|20], [as a guilt offering|21]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "anyone",
+        "gloss": "a person",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsa",
@@ -26,7 +119,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "If",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -44,7 +137,7 @@
           },
           "word": 2
         },
-        "gloss": "it will act unfaithfully",
+        "gloss": "commits",
         "language": "he",
         "lemma": "מָעַל",
         "morph": "HVqi3fs",
@@ -62,7 +155,7 @@
           },
           "word": 1
         },
-        "gloss": "unfaithfulness",
+        "gloss": "a breach of faith",
         "language": "he",
         "lemma": "מַעַל",
         "morph": "HNcmsa",
@@ -78,7 +171,7 @@
           "existing": "762",
           "word": 1
         },
-        "gloss": "and it will sin",
+        "gloss": "and sins",
         "language": "he",
         "lemma": "חָטָא",
         "morph": "HC/Vqq3fs",
@@ -96,7 +189,7 @@
           },
           "word": 0
         },
-        "gloss": "by inadvertence",
+        "gloss": "unintentionally",
         "language": "he",
         "lemma": "שְׁגָגָה",
         "morph": "HR/Ncfsa",
@@ -112,7 +205,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "from the holy things of",
+        "gloss": "regarding the holy things of",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HR/Ncmpc",
@@ -144,7 +237,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he will bring",
+        "gloss": "he shall bring",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vhq3ms",
@@ -160,7 +253,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -176,7 +269,7 @@
           "existing": "2xm",
           "word": 1
         },
-        "gloss": "guilt offering his",
+        "gloss": "his guilt offering",
         "language": "he",
         "lemma": "אָשָׁם",
         "morph": "HNcmsc/Sp3ms",
@@ -224,7 +317,7 @@
           "existing": "tmm",
           "word": 0
         },
-        "gloss": "unblemished",
+        "gloss": "without blemish",
         "language": "he",
         "lemma": "תָּמִים",
         "morph": "HAamsa",
@@ -272,7 +365,7 @@
           "existing": "3rk",
           "word": 1
         },
-        "gloss": "by valuation your",
+        "gloss": "valued by you in",
         "language": "he",
         "lemma": "עֵרֶךְ",
         "morph": "HR/Ncmsc/Sp2ms",
@@ -288,7 +381,7 @@
           "existing": "ksp",
           "word": 0
         },
-        "gloss": "silver of",
+        "gloss": "of silver",
         "language": "he",
         "lemma": "כֶּסֶף",
         "morph": "HNcmsc",
@@ -320,7 +413,7 @@
           "existing": "xql",
           "word": 0
         },
-        "gloss": "by the shekel of",
+        "gloss": "according to the shekel of",
         "language": "he",
         "lemma": "שֶׁקֶל",
         "morph": "HR/Ncmsc",
@@ -336,7 +429,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "the holy place",
+        "gloss": "the sanctuary",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HTd/Ncmsa",
@@ -352,7 +445,7 @@
           "existing": "2xm",
           "word": 1
         },
-        "gloss": "to a guilt offering",
+        "gloss": "as a guilt offering",
         "language": "he",
         "lemma": "אָשָׁם",
         "morph": "HR/Ncmsa",

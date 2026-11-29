@@ -1,6 +1,63 @@
 {
   "book": 3,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he brought near",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the bull of",
+        "position": 2
+      },
+      {
+        "gloss": "the sin offering",
+        "position": 3
+      },
+      {
+        "gloss": "And laid",
+        "position": 4
+      },
+      {
+        "gloss": "Aaron",
+        "position": 5
+      },
+      {
+        "gloss": "and his sons",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "their hands",
+        "position": 8
+      },
+      {
+        "gloss": "on",
+        "position": 9
+      },
+      {
+        "gloss": "the head of",
+        "position": 10
+      },
+      {
+        "gloss": "the bull of",
+        "position": 11
+      },
+      {
+        "gloss": "the sin offering",
+        "position": 12
+      }
+    ],
+    "translation": "[And he brought|0] {([object|1])} [the bull of|2] [the sin offering|3] [near|0]. [And|4] [Aaron|5] [and his sons|6] [laid|4] {([object|7])} [their hands|8] [on|9] [the head of|10] [the bull of|11] [the sin offering|12]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "ngx",
           "word": 0
         },
-        "gloss": "and he brought near",
+        "gloss": "And he brought near",
         "language": "he",
         "lemma": "נָגַשׁ",
         "morph": "HC/Vhw3ms",
@@ -26,7 +83,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +131,7 @@
           "existing": "smk",
           "word": 0
         },
-        "gloss": "and he leaned",
+        "gloss": "And laid",
         "language": "he",
         "lemma": "סָמַךְ",
         "morph": "HC/Vqw3ms",
@@ -106,7 +163,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "and sons his",
+        "gloss": "and his sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HC/Ncmpc/Sp3ms",
@@ -122,7 +179,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +195,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hands their",
+        "gloss": "their hands",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbdc/Sp3mp",

@@ -1,6 +1,119 @@
 {
   "book": 3,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he presented",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the sons of",
+        "position": 2
+      },
+      {
+        "gloss": "Aaron",
+        "position": 3
+      },
+      {
+        "gloss": "and put",
+        "position": 4
+      },
+      {
+        "gloss": "Moses",
+        "position": 5
+      },
+      {
+        "gloss": "some of",
+        "position": 6
+      },
+      {
+        "gloss": "the blood",
+        "position": 7
+      },
+      {
+        "gloss": "on",
+        "position": 8
+      },
+      {
+        "gloss": "the lobes of",
+        "position": 9
+      },
+      {
+        "gloss": "their ears",
+        "position": 10
+      },
+      {
+        "gloss": "right",
+        "position": 11
+      },
+      {
+        "gloss": "and on",
+        "position": 12
+      },
+      {
+        "gloss": "the thumbs of",
+        "position": 13
+      },
+      {
+        "gloss": "their hands",
+        "position": 14
+      },
+      {
+        "gloss": "right",
+        "position": 15
+      },
+      {
+        "gloss": "and on",
+        "position": 16
+      },
+      {
+        "gloss": "the big toes of",
+        "position": 17
+      },
+      {
+        "gloss": "their feet",
+        "position": 18
+      },
+      {
+        "gloss": "right",
+        "position": 19
+      },
+      {
+        "gloss": "And splashed",
+        "position": 20
+      },
+      {
+        "gloss": "Moses",
+        "position": 21
+      },
+      {
+        "gloss": "object",
+        "position": 22
+      },
+      {
+        "gloss": "the blood",
+        "position": 23
+      },
+      {
+        "gloss": "on",
+        "position": 24
+      },
+      {
+        "gloss": "the altar",
+        "position": 25
+      },
+      {
+        "gloss": "all around",
+        "position": 26
+      }
+    ],
+    "translation": "[And he presented|0] {([object|1])} [the sons of|2] [Aaron|3], [and|4] [Moses|5] [put|4] [some of|6] [the blood|7] [on|8] [the lobes of|9] [their|10] [right|11] [ears|10] [and on|12] [the thumbs of|13] [their|14] [right|15] [hands|14] [and on|16] [the big toes of|17] [their|18] [right|19] [feet|18]. [And|20] [Moses|21] [splashed|20] {([object|22])} [the blood|23] [on|24] [the altar|25] [all around|26]."
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +123,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "and he presented",
+        "gloss": "And he presented",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HC/Vhw3ms",
@@ -26,7 +139,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +187,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and he put",
+        "gloss": "and put",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqw3ms",
@@ -154,7 +267,7 @@
           "existing": "tnk",
           "word": 0
         },
-        "gloss": "the lobe of",
+        "gloss": "the lobes of",
         "language": "he",
         "lemma": "תְּנוּךְ",
         "morph": "HNcmsc",
@@ -170,7 +283,7 @@
           "existing": "2zn",
           "word": 0
         },
-        "gloss": "ear their",
+        "gloss": "their ears",
         "language": "he",
         "lemma": "אֹזֶן",
         "morph": "HNcfsc/Sp3mp",
@@ -218,7 +331,7 @@
           "existing": "bhn",
           "word": 0
         },
-        "gloss": "the thumb of",
+        "gloss": "the thumbs of",
         "language": "he",
         "lemma": "בֹּהֶן",
         "morph": "HNcfsc",
@@ -234,7 +347,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand their",
+        "gloss": "their hands",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp3mp",
@@ -282,7 +395,7 @@
           "existing": "bhn",
           "word": 0
         },
-        "gloss": "the big toe of",
+        "gloss": "the big toes of",
         "language": "he",
         "lemma": "בֹּהֶן",
         "morph": "HNcfsc",
@@ -298,7 +411,7 @@
           "existing": "rgl",
           "word": 0
         },
-        "gloss": "foot their",
+        "gloss": "their feet",
         "language": "he",
         "lemma": "רֶגֶל",
         "morph": "HNcfsc/Sp3mp",
@@ -330,7 +443,7 @@
           "existing": "zrq",
           "word": 0
         },
-        "gloss": "and he sprinkled",
+        "gloss": "And splashed",
         "language": "he",
         "lemma": "זָרַק",
         "morph": "HC/Vqw3ms",
@@ -362,7 +475,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",

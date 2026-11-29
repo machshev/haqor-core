@@ -1,6 +1,51 @@
 {
   "book": 3,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The priest",
+        "position": 0
+      },
+      {
+        "gloss": "who presents as a sin offering",
+        "position": 1
+      },
+      {
+        "gloss": "it",
+        "position": 2
+      },
+      {
+        "gloss": "shall eat it",
+        "position": 3
+      },
+      {
+        "gloss": "In a place",
+        "position": 4
+      },
+      {
+        "gloss": "holy",
+        "position": 5
+      },
+      {
+        "gloss": "it shall be eaten",
+        "position": 6
+      },
+      {
+        "gloss": "in the courtyard of",
+        "position": 7
+      },
+      {
+        "gloss": "the tent of",
+        "position": 8
+      },
+      {
+        "gloss": "meeting",
+        "position": 9
+      }
+    ],
+    "translation": "[The priest|0] [who presents|1] [it|2] [as a sin offering|1] [shall eat it|3]. [In a|4] [holy|5] [place|4], [it shall be eaten|6], [in the courtyard of|7] [the tent of|8] [meeting|9]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "khn",
           "word": 0
         },
-        "gloss": "the priest",
+        "gloss": "The priest",
         "language": "he",
         "lemma": "כֹּהֵן",
         "morph": "HTd/Ncmsa",
@@ -26,7 +71,7 @@
           "existing": "762",
           "word": 1
         },
-        "gloss": "who makes a sin offering",
+        "gloss": "who presents as a sin offering",
         "language": "he",
         "lemma": "חָטָא",
         "morph": "HTd/Vprmsa",
@@ -42,7 +87,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← it",
+        "gloss": "it",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3fs",
@@ -58,7 +103,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "he will eat it",
+        "gloss": "shall eat it",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi3ms/Sp3fs",
@@ -74,7 +119,7 @@
           "existing": "qwm",
           "word": 1
         },
-        "gloss": "in a place",
+        "gloss": "In a place",
         "language": "he",
         "lemma": "מָקוֹם",
         "morph": "HR/Ncmsa",
@@ -106,7 +151,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "it will be eaten",
+        "gloss": "it shall be eaten",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVNi3fs",

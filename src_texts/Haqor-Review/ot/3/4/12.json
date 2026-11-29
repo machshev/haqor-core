@@ -1,6 +1,99 @@
 {
   "book": 3,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "he shall carry",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the entire",
+        "position": 2
+      },
+      {
+        "gloss": "bull",
+        "position": 3
+      },
+      {
+        "gloss": "to",
+        "position": 4
+      },
+      {
+        "gloss": "the outside of",
+        "position": 5
+      },
+      {
+        "gloss": "the camp",
+        "position": 6
+      },
+      {
+        "gloss": "to",
+        "position": 7
+      },
+      {
+        "gloss": "a place",
+        "position": 8
+      },
+      {
+        "gloss": "clean",
+        "position": 9
+      },
+      {
+        "gloss": "to",
+        "position": 10
+      },
+      {
+        "gloss": "the place where are poured out",
+        "position": 11
+      },
+      {
+        "gloss": "the ashes",
+        "position": 12
+      },
+      {
+        "gloss": "And he shall burn",
+        "position": 13
+      },
+      {
+        "gloss": "it",
+        "position": 14
+      },
+      {
+        "gloss": "on",
+        "position": 15
+      },
+      {
+        "gloss": "wood",
+        "position": 16
+      },
+      {
+        "gloss": "on the fire",
+        "position": 17
+      },
+      {
+        "gloss": "at",
+        "position": 18
+      },
+      {
+        "gloss": "the place where are poured out",
+        "position": 19
+      },
+      {
+        "gloss": "the ashes",
+        "position": 20
+      },
+      {
+        "gloss": "it shall be burned",
+        "position": 21
+      }
+    ],
+    "translation": "—[he shall carry|0] {([object|1])} [the entire|2] [bull|3] [to|4] [the outside of|5] [the camp|6], [to|7] [a|8] [clean|9] [place|8], [to|10] [the place where|11] [the ashes|12] [are poured out|11]. [And he shall burn|13] [it|14] [on|15] [wood|16] [on the fire|17]; [at|18] [the place where|19] [the ashes|20] [are poured out|19], [it shall be burned|21]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "and he will bring out",
+        "gloss": "he shall carry",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HC/Vhp3ms",
@@ -26,7 +119,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +135,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "the entire",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -58,7 +151,7 @@
           "existing": "prr",
           "word": 0
         },
-        "gloss": "the bull",
+        "gloss": "bull",
         "language": "he",
         "lemma": "פַּר",
         "morph": "HTd/Ncmsa",
@@ -90,7 +183,7 @@
           "existing": "7w9",
           "word": 0
         },
-        "gloss": "from the outside",
+        "gloss": "the outside of",
         "language": "he",
         "lemma": "חוּץ",
         "morph": "HR/Ncmsa",
@@ -106,7 +199,7 @@
           "existing": "7nh",
           "word": 0
         },
-        "gloss": "of the camp",
+        "gloss": "the camp",
         "language": "he",
         "lemma": "מַחֲנֶה",
         "morph": "HRd/Ncbsa",
@@ -154,7 +247,7 @@
           "existing": "6hr",
           "word": 1
         },
-        "gloss": "pure",
+        "gloss": "clean",
         "language": "he",
         "lemma": "טָהוֹר",
         "morph": "HAamsa",
@@ -186,7 +279,7 @@
           "existing": "xpk",
           "word": 1
         },
-        "gloss": "the pouring out of",
+        "gloss": "the place where are poured out",
         "language": "he",
         "lemma": "שֶׁפֶךְ",
         "morph": "HNcmsc",
@@ -202,7 +295,7 @@
           "existing": "dxn",
           "word": 1
         },
-        "gloss": "the fatty ash",
+        "gloss": "the ashes",
         "language": "he",
         "lemma": "דֶּשֶׁן",
         "morph": "HTd/Ncmsa",
@@ -218,7 +311,7 @@
           "existing": "crp",
           "word": 0
         },
-        "gloss": "and he will burn",
+        "gloss": "And he shall burn",
         "language": "he",
         "lemma": "שָׂרַף",
         "morph": "HC/Vqp3ms",
@@ -234,7 +327,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← it",
+        "gloss": "it",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3ms",
@@ -282,7 +375,7 @@
           "existing": "2xh",
           "word": 0
         },
-        "gloss": "with fire",
+        "gloss": "on the fire",
         "language": "he",
         "lemma": "אֵשׁ",
         "morph": "HRd/Ncbsa",
@@ -314,7 +407,7 @@
           "existing": "xpk",
           "word": 1
         },
-        "gloss": "the pouring out of",
+        "gloss": "the place where are poured out",
         "language": "he",
         "lemma": "שֶׁפֶךְ",
         "morph": "HNcmsc",
@@ -330,7 +423,7 @@
           "existing": "dxn",
           "word": 1
         },
-        "gloss": "the fatty ash",
+        "gloss": "the ashes",
         "language": "he",
         "lemma": "דֶּשֶׁן",
         "morph": "HTd/Ncmsa",
@@ -346,7 +439,7 @@
           "existing": "crp",
           "word": 0
         },
-        "gloss": "it will be burned",
+        "gloss": "it shall be burned",
         "language": "he",
         "lemma": "שָׂרַף",
         "morph": "HVNi3ms",

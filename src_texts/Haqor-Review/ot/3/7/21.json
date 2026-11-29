@@ -1,6 +1,107 @@
 {
   "book": 3,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "a person",
+        "position": 0
+      },
+      {
+        "gloss": "If",
+        "position": 1
+      },
+      {
+        "gloss": "touches",
+        "position": 2
+      },
+      {
+        "gloss": "any",
+        "position": 3
+      },
+      {
+        "gloss": "unclean thing",
+        "position": 4
+      },
+      {
+        "gloss": "the uncleanness of",
+        "position": 5
+      },
+      {
+        "gloss": "a person",
+        "position": 6
+      },
+      {
+        "gloss": "or",
+        "position": 7
+      },
+      {
+        "gloss": "an animal",
+        "position": 8
+      },
+      {
+        "gloss": "unclean",
+        "position": 9
+      },
+      {
+        "gloss": "or",
+        "position": 10
+      },
+      {
+        "gloss": "any",
+        "position": 11
+      },
+      {
+        "gloss": "detestable creature",
+        "position": 12
+      },
+      {
+        "gloss": "unclean",
+        "position": 13
+      },
+      {
+        "gloss": "and eats",
+        "position": 14
+      },
+      {
+        "gloss": "some of the meat of",
+        "position": 15
+      },
+      {
+        "gloss": "a sacrifice of",
+        "position": 16
+      },
+      {
+        "gloss": "well-being",
+        "position": 17
+      },
+      {
+        "gloss": "that",
+        "position": 18
+      },
+      {
+        "gloss": "belongs to Yahweh",
+        "position": 19
+      },
+      {
+        "gloss": "shall be cut off",
+        "position": 20
+      },
+      {
+        "gloss": "person",
+        "position": 21
+      },
+      {
+        "gloss": "that",
+        "position": 22
+      },
+      {
+        "gloss": "from his people",
+        "position": 23
+      }
+    ],
+    "translation": "[If|1] [a person|0] [touches|2] [any|3] [unclean thing|4], [the uncleanness of|5] [a person|6] [or|7] [an|8] [unclean|9] [animal|8] [or|10] [any|11] [unclean|13] [detestable creature|12], [and eats|14] [some of the meat of|15] [a sacrifice of|16] [well-being|17] [that|18] [belongs to Yahweh|19], [that|22] [person|21] [shall be cut off|20] [from his people|23].’”"
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +111,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "and anyone",
+        "gloss": "a person",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HC/Ncbsa",
@@ -26,7 +127,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "If",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -42,7 +143,7 @@
           "existing": "ng3",
           "word": 0
         },
-        "gloss": "it will touch",
+        "gloss": "touches",
         "language": "he",
         "lemma": "נָגַע",
         "morph": "HVqi3fs",
@@ -106,7 +207,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "humankind",
+        "gloss": "a person",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HNcmsa",
@@ -138,7 +239,7 @@
           "existing": "bhm",
           "word": 0
         },
-        "gloss": "livestock",
+        "gloss": "an animal",
         "language": "he",
         "lemma": "בְּהֵמָה",
         "morph": "HR/Ncfsa",
@@ -202,7 +303,7 @@
           "existing": "xq9",
           "word": 1
         },
-        "gloss": "detestable thing",
+        "gloss": "detestable creature",
         "language": "he",
         "lemma": "שֶׁקֶץ",
         "morph": "HNcmsa",
@@ -234,7 +335,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "and he will eat",
+        "gloss": "and eats",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HC/Vqq3ms",
@@ -250,7 +351,7 @@
           "existing": "bcr",
           "word": 0
         },
-        "gloss": "any of the meat of",
+        "gloss": "some of the meat of",
         "language": "he",
         "lemma": "בָּשָׂר",
         "morph": "HR/Ncmsc",
@@ -266,7 +367,7 @@
           "existing": "zb7",
           "word": 1
         },
-        "gloss": "the sacrifice of",
+        "gloss": "a sacrifice of",
         "language": "he",
         "lemma": "זֶבַח",
         "morph": "HNcmsc",
@@ -282,7 +383,7 @@
           "existing": "xlm",
           "word": 2
         },
-        "gloss": "the peace offering",
+        "gloss": "well-being",
         "language": "he",
         "lemma": "שֶׁלֶם",
         "morph": "HTd/Ncmpa",
@@ -298,7 +399,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -330,7 +431,7 @@
           "existing": "krt",
           "word": 0
         },
-        "gloss": "and it will be cut off",
+        "gloss": "shall be cut off",
         "language": "he",
         "lemma": "כָּרַת",
         "morph": "HC/VNq3fs",
@@ -346,7 +447,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "the person",
+        "gloss": "person",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HTd/Ncbsa",
@@ -378,7 +479,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "from kinspeople its",
+        "gloss": "from his people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HR/Ncmpc/Sp3fs",

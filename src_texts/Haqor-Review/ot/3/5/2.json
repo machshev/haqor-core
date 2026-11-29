@@ -1,6 +1,107 @@
 {
   "book": 3,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Or",
+        "position": 0
+      },
+      {
+        "gloss": "a person",
+        "position": 1
+      },
+      {
+        "gloss": "when",
+        "position": 2
+      },
+      {
+        "gloss": "he touches",
+        "position": 3
+      },
+      {
+        "gloss": "any",
+        "position": 4
+      },
+      {
+        "gloss": "thing",
+        "position": 5
+      },
+      {
+        "gloss": "unclean",
+        "position": 6
+      },
+      {
+        "gloss": "whether",
+        "position": 7
+      },
+      {
+        "gloss": "the carcass of",
+        "position": 8
+      },
+      {
+        "gloss": "a wild animal",
+        "position": 9
+      },
+      {
+        "gloss": "unclean",
+        "position": 10
+      },
+      {
+        "gloss": "or",
+        "position": 11
+      },
+      {
+        "gloss": "the carcass of",
+        "position": 12
+      },
+      {
+        "gloss": "livestock",
+        "position": 13
+      },
+      {
+        "gloss": "unclean",
+        "position": 14
+      },
+      {
+        "gloss": "or",
+        "position": 15
+      },
+      {
+        "gloss": "the carcass of",
+        "position": 16
+      },
+      {
+        "gloss": "an creeping animal",
+        "position": 17
+      },
+      {
+        "gloss": "unclean",
+        "position": 18
+      },
+      {
+        "gloss": "and it is hidden",
+        "position": 19
+      },
+      {
+        "gloss": "from him",
+        "position": 20
+      },
+      {
+        "gloss": "then he",
+        "position": 21
+      },
+      {
+        "gloss": "is unclean",
+        "position": 22
+      },
+      {
+        "gloss": "and he will be guilty",
+        "position": 23
+      }
+    ],
+    "translation": "[Or|0] [a person|1], [when|2] [he touches|3] [any|4] [unclean|6] [thing|5], [whether|7] [the|8] [unclean|10] [carcass of|8] [a wild animal|9] [or|11] [the|12] [unclean|14] [carcass of|12] [livestock|13] [or|15] [the carcass of|16] [an|17] [unclean|18] [creeping animal|17], [and it is hidden|19] [from him|20], [then he|21] {[is|22]} [unclean|22] [and he will be guilty|23]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +111,7 @@
           "existing": "2w",
           "word": 0
         },
-        "gloss": "or",
+        "gloss": "Or",
         "language": "he",
         "lemma": "אוֹ",
         "morph": "HC",
@@ -26,7 +127,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "anyone",
+        "gloss": "a person",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsa",
@@ -42,7 +143,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "who",
+        "gloss": "when",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -58,7 +159,7 @@
           "existing": "ng3",
           "word": 0
         },
-        "gloss": "it will touch",
+        "gloss": "he touches",
         "language": "he",
         "lemma": "נָגַע",
         "morph": "HVqi3fs",
@@ -74,7 +175,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "every",
+        "gloss": "any",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -122,7 +223,7 @@
           "existing": "2w",
           "word": 0
         },
-        "gloss": "or",
+        "gloss": "whether",
         "language": "he",
         "lemma": "אוֹ",
         "morph": "HC",
@@ -138,7 +239,7 @@
           "existing": "nbl",
           "word": 1
         },
-        "gloss": "a carcass of",
+        "gloss": "the carcass of",
         "language": "he",
         "lemma": "נְבֵלָה",
         "morph": "HR/Ncfsc",
@@ -154,7 +255,7 @@
           "existing": "7yh",
           "word": 3
         },
-        "gloss": "an animal",
+        "gloss": "a wild animal",
         "language": "he",
         "lemma": "חַיָּה",
         "morph": "HNcfsa",
@@ -202,7 +303,7 @@
           "existing": "nbl",
           "word": 1
         },
-        "gloss": "a carcass of",
+        "gloss": "the carcass of",
         "language": "he",
         "lemma": "נְבֵלָה",
         "morph": "HR/Ncfsc",
@@ -266,7 +367,7 @@
           "existing": "nbl",
           "word": 1
         },
-        "gloss": "a carcass of",
+        "gloss": "the carcass of",
         "language": "he",
         "lemma": "נְבֵלָה",
         "morph": "HR/Ncfsc",
@@ -282,7 +383,7 @@
           "existing": "xr9",
           "word": 0
         },
-        "gloss": "a swarming thing",
+        "gloss": "an creeping animal",
         "language": "he",
         "lemma": "שֶׁרֶץ",
         "morph": "HNcmsa",
@@ -314,7 +415,7 @@
           "existing": "3lm",
           "word": 1
         },
-        "gloss": "and it will be hidden",
+        "gloss": "and it is hidden",
         "language": "he",
         "lemma": "עָלַם",
         "morph": "HC/VNq3ms",
@@ -346,7 +447,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "and he",
+        "gloss": "then he",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HC/Pp3ms",

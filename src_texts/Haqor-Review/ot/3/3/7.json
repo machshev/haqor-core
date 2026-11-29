@@ -1,6 +1,51 @@
 {
   "book": 3,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "If",
+        "position": 0
+      },
+      {
+        "gloss": "a lamb",
+        "position": 1
+      },
+      {
+        "gloss": "he",
+        "position": 2
+      },
+      {
+        "gloss": "presents",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "as his offering",
+        "position": 5
+      },
+      {
+        "gloss": "he shall present",
+        "position": 6
+      },
+      {
+        "gloss": "it",
+        "position": 7
+      },
+      {
+        "gloss": "before",
+        "position": 8
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 9
+      }
+    ],
+    "translation": "[If|0] [he|2] [presents|3] [a lamb|1] {([object|4])} [as his offering|5], [he shall present|6] [it|7] [before|8] [Yahweh|9]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "If",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -26,7 +71,7 @@
           "existing": "kbc",
           "word": 1
         },
-        "gloss": "a young ram",
+        "gloss": "a lamb",
         "language": "he",
         "lemma": "כֶּשֶׂב",
         "morph": "HNcmsa",
@@ -58,7 +103,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "is presenting",
+        "gloss": "presents",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HVhrmsa",
@@ -74,7 +119,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +135,7 @@
           "existing": "qrb",
           "word": 2
         },
-        "gloss": "present his",
+        "gloss": "as his offering",
         "language": "he",
         "lemma": "קָרְבָּן",
         "morph": "HNcmsc/Sp3ms",
@@ -106,7 +151,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "and he will present",
+        "gloss": "he shall present",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HC/Vhq3ms",
@@ -122,7 +167,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← it",
+        "gloss": "it",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3ms",

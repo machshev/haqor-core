@@ -1,6 +1,43 @@
 {
   "book": 3,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "they put",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the fat",
+        "position": 2
+      },
+      {
+        "gloss": "on",
+        "position": 3
+      },
+      {
+        "gloss": "the breasts",
+        "position": 4
+      },
+      {
+        "gloss": "and he burned",
+        "position": 5
+      },
+      {
+        "gloss": "the fat portions",
+        "position": 6
+      },
+      {
+        "gloss": "on the altar",
+        "position": 7
+      }
+    ],
+    "translation": "[they put|0] {([object|1])} [the fat|2] [on|3] [the breasts|4], [and he burned|5] [the fat portions|6] [on the altar|7]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "cwm",
           "word": 0
         },
-        "gloss": "and they placed",
+        "gloss": "they put",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HC/Vqw3mp",
@@ -26,7 +63,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +127,7 @@
           "existing": "q6r",
           "word": 0
         },
-        "gloss": "and he made smoke",
+        "gloss": "and he burned",
         "language": "he",
         "lemma": "קָטַר",
         "morph": "HC/Vhw3ms",
@@ -106,7 +143,7 @@
           "existing": "7lb",
           "word": 0
         },
-        "gloss": "the fat",
+        "gloss": "the fat portions",
         "language": "he",
         "lemma": "חֵלֶב",
         "morph": "HTd/Ncmpa",
@@ -122,7 +159,7 @@
           "existing": "zb7",
           "word": 0
         },
-        "gloss": "the altar towards",
+        "gloss": "on the altar",
         "language": "he",
         "lemma": "מִזְבֵּחַ",
         "morph": "HTd/Ncmsa/Sd",

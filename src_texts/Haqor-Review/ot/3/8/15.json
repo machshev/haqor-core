@@ -1,6 +1,103 @@
 {
   "book": 3,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he slaughtered it",
+        "position": 0
+      },
+      {
+        "gloss": "and took",
+        "position": 1
+      },
+      {
+        "gloss": "Moses",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "the blood",
+        "position": 4
+      },
+      {
+        "gloss": "and he put it",
+        "position": 5
+      },
+      {
+        "gloss": "on",
+        "position": 6
+      },
+      {
+        "gloss": "the horns of",
+        "position": 7
+      },
+      {
+        "gloss": "the altar",
+        "position": 8
+      },
+      {
+        "gloss": "all around",
+        "position": 9
+      },
+      {
+        "gloss": "with his finger",
+        "position": 10
+      },
+      {
+        "gloss": "And he purified",
+        "position": 11
+      },
+      {
+        "gloss": "object",
+        "position": 12
+      },
+      {
+        "gloss": "the altar",
+        "position": 13
+      },
+      {
+        "gloss": "and",
+        "position": 14
+      },
+      {
+        "gloss": "the blood",
+        "position": 15
+      },
+      {
+        "gloss": "he poured out",
+        "position": 16
+      },
+      {
+        "gloss": "at",
+        "position": 17
+      },
+      {
+        "gloss": "the base of",
+        "position": 18
+      },
+      {
+        "gloss": "the altar",
+        "position": 19
+      },
+      {
+        "gloss": "He consecrated it",
+        "position": 20
+      },
+      {
+        "gloss": "to make atonement",
+        "position": 21
+      },
+      {
+        "gloss": "for it",
+        "position": 22
+      }
+    ],
+    "translation": "[And he slaughtered|0] {[it|0]}, [and|1] [Moses|2] [took|1] {([object|3])} [the blood|4], [and he put|5] {[it|5]} [on|6] [the horns of|7] [the altar|8] [all around|9] [with his finger|10]. [And he purified|11] {([object|12])} [the altar|13], [and|14] [he poured out|16] [the blood|15] [at|17] [the base of|18] [the altar|19]. [He consecrated it|20] [to make atonement|21] [for it|22]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "x76",
           "word": 0
         },
-        "gloss": "and he cut the throat of it",
+        "gloss": "And he slaughtered it",
         "language": "he",
         "lemma": "שָׁחַט",
         "morph": "HC/Vqw3ms",
@@ -26,7 +123,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and he took",
+        "gloss": "and took",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqw3ms",
@@ -58,7 +155,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -170,7 +267,7 @@
           "existing": "9b3",
           "word": 0
         },
-        "gloss": "with finger his",
+        "gloss": "with his finger",
         "language": "he",
         "lemma": "אֶצְבַּע",
         "morph": "HR/Ncfsc/Sp3ms",
@@ -186,7 +283,7 @@
           "existing": "762",
           "word": 1
         },
-        "gloss": "and he cleansed from sin",
+        "gloss": "And he purified",
         "language": "he",
         "lemma": "חָטָא",
         "morph": "HC/Vpw3ms",
@@ -202,7 +299,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -234,7 +331,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -266,7 +363,7 @@
           "existing": "y9q",
           "word": 0
         },
-        "gloss": "he poured",
+        "gloss": "he poured out",
         "language": "he",
         "lemma": "יָצַק",
         "morph": "HVqp3ms",
@@ -282,7 +379,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "at",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -330,7 +427,7 @@
           "existing": "qdx",
           "word": 1
         },
-        "gloss": "and he set apart as holy it",
+        "gloss": "He consecrated it",
         "language": "he",
         "lemma": "קָדַשׁ",
         "morph": "HC/Vpw3ms/Sp3ms",
@@ -362,7 +459,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on it",
+        "gloss": "for it",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp3ms",

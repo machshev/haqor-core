@@ -1,6 +1,39 @@
 {
   "book": 3,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And every",
+        "position": 0
+      },
+      {
+        "gloss": "grain offering of",
+        "position": 1
+      },
+      {
+        "gloss": "the priest",
+        "position": 2
+      },
+      {
+        "gloss": "a whole offering",
+        "position": 3
+      },
+      {
+        "gloss": "shall be",
+        "position": 4
+      },
+      {
+        "gloss": "not",
+        "position": 5
+      },
+      {
+        "gloss": "It shall be eaten",
+        "position": 6
+      }
+    ],
+    "translation": "[And every|0] [grain offering of|1] [the priest|2] [shall be|4] [a whole|3] {[offering|3]}. [It shall|6] [not|5] [be eaten|6].”"
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "and every",
+        "gloss": "And every",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/Ncmsc",
@@ -42,7 +75,7 @@
           "existing": "khn",
           "word": 0
         },
-        "gloss": "a priest",
+        "gloss": "the priest",
         "language": "he",
         "lemma": "כֹּהֵן",
         "morph": "HNcmsa",
@@ -74,7 +107,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will be",
+        "gloss": "shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3fs",
@@ -106,7 +139,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "it will be eaten",
+        "gloss": "It shall be eaten",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVNi3fs",

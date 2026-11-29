@@ -1,6 +1,35 @@
 {
   "book": 3,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he shall skin",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the burnt offering",
+        "position": 2
+      },
+      {
+        "gloss": "and he shall cut",
+        "position": 3
+      },
+      {
+        "gloss": "it",
+        "position": 4
+      },
+      {
+        "gloss": "into its pieces",
+        "position": 5
+      }
+    ],
+    "translation": "[And he shall skin|0] {([object|1])} [the burnt offering|2] [and he shall cut|3] [it|4] [into its pieces|5]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "px6",
           "word": 0
         },
-        "gloss": "and he will skin",
+        "gloss": "And he shall skin",
         "language": "he",
         "lemma": "פָּשַׁט",
         "morph": "HC/Vhq3ms",
@@ -26,7 +55,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +87,7 @@
           "existing": "nt7",
           "word": 1
         },
-        "gloss": "and he will cut in pieces",
+        "gloss": "and he shall cut",
         "language": "he",
         "lemma": "נָתַח",
         "morph": "HC/Vpq3ms",
@@ -74,7 +103,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← it",
+        "gloss": "it",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3fs",
@@ -90,7 +119,7 @@
           "existing": "nt7",
           "word": 0
         },
-        "gloss": "into pieces its",
+        "gloss": "into its pieces",
         "language": "he",
         "lemma": "נֵתַח",
         "morph": "HR/Ncmpc/Sp3fs",

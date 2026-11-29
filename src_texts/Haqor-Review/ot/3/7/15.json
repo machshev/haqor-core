@@ -1,6 +1,59 @@
 {
   "book": 3,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The meat of",
+        "position": 0
+      },
+      {
+        "gloss": "sacrificed",
+        "position": 1
+      },
+      {
+        "gloss": "for thanksgiving",
+        "position": 2
+      },
+      {
+        "gloss": "his offering of well-being",
+        "position": 3
+      },
+      {
+        "gloss": "on the day",
+        "position": 4
+      },
+      {
+        "gloss": "he offers it",
+        "position": 5
+      },
+      {
+        "gloss": "shall be eaten",
+        "position": 6
+      },
+      {
+        "gloss": "not",
+        "position": 7
+      },
+      {
+        "gloss": "He shall leave",
+        "position": 8
+      },
+      {
+        "gloss": "any of it",
+        "position": 9
+      },
+      {
+        "gloss": "until",
+        "position": 10
+      },
+      {
+        "gloss": "morning",
+        "position": 11
+      }
+    ],
+    "translation": "[The meat of|0] [his offering of well-being|3] [sacrificed|1] [for thanksgiving|2] [shall be eaten|6] [on the day|4] [he offers it|5]. [He shall|8] [not|7] [leave|8] [any of it|9] [until|10] [morning|11]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "bcr",
           "word": 0
         },
-        "gloss": "and the meat of",
+        "gloss": "The meat of",
         "language": "he",
         "lemma": "בָּשָׂר",
         "morph": "HC/Ncmsc",
@@ -26,7 +79,7 @@
           "existing": "zb7",
           "word": 1
         },
-        "gloss": "the sacrifice of",
+        "gloss": "sacrificed",
         "language": "he",
         "lemma": "זֶבַח",
         "morph": "HNcmsc",
@@ -42,7 +95,7 @@
           "existing": "ydh",
           "word": 1
         },
-        "gloss": "the thanksgiving of",
+        "gloss": "for thanksgiving",
         "language": "he",
         "lemma": "תּוֹדָה",
         "morph": "HNcfsc",
@@ -58,7 +111,7 @@
           "existing": "xlm",
           "word": 2
         },
-        "gloss": "peace offering his",
+        "gloss": "his offering of well-being",
         "language": "he",
         "lemma": "שֶׁלֶם",
         "morph": "HNcmpc/Sp3ms",
@@ -74,7 +127,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "on the day of",
+        "gloss": "on the day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HR/Ncmsc",
@@ -90,7 +143,7 @@
           "existing": "qrb",
           "word": 2
         },
-        "gloss": "present his",
+        "gloss": "he offers it",
         "language": "he",
         "lemma": "קָרְבָּן",
         "morph": "HNcmsc/Sp3ms",
@@ -106,7 +159,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "it will be eaten",
+        "gloss": "shall be eaten",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVNi3ms",
@@ -138,7 +191,7 @@
           "existing": "nw7",
           "word": 0
         },
-        "gloss": "he will leave",
+        "gloss": "He shall leave",
         "language": "he",
         "lemma": "נוּחַ",
         "morph": "HVhi3ms",

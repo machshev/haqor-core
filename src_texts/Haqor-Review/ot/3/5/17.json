@@ -1,6 +1,79 @@
 {
   "book": 3,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "If",
+        "position": 0
+      },
+      {
+        "gloss": "a person",
+        "position": 1
+      },
+      {
+        "gloss": "when",
+        "position": 2
+      },
+      {
+        "gloss": "he sins",
+        "position": 3
+      },
+      {
+        "gloss": "does",
+        "position": 4
+      },
+      {
+        "gloss": "one thing",
+        "position": 5
+      },
+      {
+        "gloss": "among all",
+        "position": 6
+      },
+      {
+        "gloss": "the commands of",
+        "position": 7
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 8
+      },
+      {
+        "gloss": "that",
+        "position": 9
+      },
+      {
+        "gloss": "not",
+        "position": 10
+      },
+      {
+        "gloss": "must be done",
+        "position": 11
+      },
+      {
+        "gloss": "even if not",
+        "position": 12
+      },
+      {
+        "gloss": "he does know it",
+        "position": 13
+      },
+      {
+        "gloss": "he is guilty",
+        "position": 14
+      },
+      {
+        "gloss": "and shall bear",
+        "position": 15
+      },
+      {
+        "gloss": "his guilt",
+        "position": 16
+      }
+    ],
+    "translation": "[If|0] [a person|1], [when|2] [he sins|3], [does|4] [one thing|5] [among all|6] [the commands of|7] [Yahweh|8] [that|9] [must|11] [not|10] [be done|11], [even if|12] [he does|13] [not|12] [know it|13], [he is guilty|14] [and shall bear|15] [his guilt|16]."
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "and if",
+        "gloss": "If",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC/C",
@@ -26,7 +99,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "anyone",
+        "gloss": "a person",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsa",
@@ -42,7 +115,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "when",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -58,7 +131,7 @@
           "existing": "762",
           "word": 1
         },
-        "gloss": "it will sin",
+        "gloss": "he sins",
         "language": "he",
         "lemma": "חָטָא",
         "morph": "HVqi3fs",
@@ -74,7 +147,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and it will do",
+        "gloss": "does",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqq3fs",
@@ -90,7 +163,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "one",
+        "gloss": "one thing",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HAcfsa",
@@ -106,7 +179,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "of all",
+        "gloss": "among all",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -122,7 +195,7 @@
           "existing": "9wh",
           "word": 1
         },
-        "gloss": "the commandments of",
+        "gloss": "the commands of",
         "language": "he",
         "lemma": "מִצְוָה",
         "morph": "HNcfpc",
@@ -154,7 +227,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -186,7 +259,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "they will be done",
+        "gloss": "must be done",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVNi3fp",
@@ -202,7 +275,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "even if not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -218,7 +291,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "he knew",
+        "gloss": "he does know it",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVqp3ms",
@@ -234,7 +307,7 @@
           "existing": "2xm",
           "word": 0
         },
-        "gloss": "and he will be guilty",
+        "gloss": "he is guilty",
         "language": "he",
         "lemma": "אָשַׁם",
         "morph": "HC/Vqq3ms",
@@ -250,7 +323,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "and he will bear",
+        "gloss": "and shall bear",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HC/Vqq3ms",
@@ -266,7 +339,7 @@
           "existing": "3wh",
           "word": 0
         },
-        "gloss": "iniquity his",
+        "gloss": "his guilt",
         "language": "he",
         "lemma": "עָוֺן",
         "morph": "HNcbsc/Sp3ms",

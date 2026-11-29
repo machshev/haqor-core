@@ -1,6 +1,115 @@
 {
   "book": 3,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And said",
+        "position": 0
+      },
+      {
+        "gloss": "Moses",
+        "position": 1
+      },
+      {
+        "gloss": "to",
+        "position": 2
+      },
+      {
+        "gloss": "Aaron",
+        "position": 3
+      },
+      {
+        "gloss": "and to",
+        "position": 4
+      },
+      {
+        "gloss": "his sons",
+        "position": 5
+      },
+      {
+        "gloss": "Boil",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "the meat",
+        "position": 8
+      },
+      {
+        "gloss": "at the entrance of",
+        "position": 9
+      },
+      {
+        "gloss": "the tent of",
+        "position": 10
+      },
+      {
+        "gloss": "meeting",
+        "position": 11
+      },
+      {
+        "gloss": "and there",
+        "position": 12
+      },
+      {
+        "gloss": "you shall eat",
+        "position": 13
+      },
+      {
+        "gloss": "it",
+        "position": 14
+      },
+      {
+        "gloss": "and",
+        "position": 15
+      },
+      {
+        "gloss": "the bread",
+        "position": 16
+      },
+      {
+        "gloss": "that",
+        "position": 17
+      },
+      {
+        "gloss": "is in the basket of",
+        "position": 18
+      },
+      {
+        "gloss": "the ordination offering",
+        "position": 19
+      },
+      {
+        "gloss": "just as",
+        "position": 20
+      },
+      {
+        "gloss": "I commanded",
+        "position": 21
+      },
+      {
+        "gloss": "saying",
+        "position": 22
+      },
+      {
+        "gloss": "Aaron",
+        "position": 23
+      },
+      {
+        "gloss": "and his sons",
+        "position": 24
+      },
+      {
+        "gloss": "shall eat it",
+        "position": 25
+      }
+    ],
+    "translation": "[And|0] [Moses|1] [said|0] [to|2] [Aaron|3] [and to|4] [his sons|5], “[Boil|6] {([object|7])} [the meat|8] [at the entrance of|9] [the tent of|10] [meeting|11], [and there|12] [you shall eat|13] [it|14] [and|15] [the bread|16] [that|17] {[is|18]} [in the basket of|18] [the ordination offering|19], [just as|20] [I commanded|21], [saying|22], ‘[Aaron|23] [and his sons|24] [shall eat it|25].’"
+  },
   "source": "ot",
   "verse": 31,
   "words": [
@@ -10,7 +119,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -90,7 +199,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "sons his",
+        "gloss": "his sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc/Sp3ms",
@@ -106,7 +215,7 @@
           "existing": "bxl",
           "word": 0
         },
-        "gloss": "boil",
+        "gloss": "Boil",
         "language": "he",
         "lemma": "בָּשַׁל",
         "morph": "HVpv2mp",
@@ -122,7 +231,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +263,7 @@
           "existing": "pt7",
           "word": 1
         },
-        "gloss": "the entrance of",
+        "gloss": "at the entrance of",
         "language": "he",
         "lemma": "פֶּתַח",
         "morph": "HNcmsc",
@@ -218,7 +327,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "you will eat",
+        "gloss": "you shall eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi2mp",
@@ -234,7 +343,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← it",
+        "gloss": "it",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3ms",
@@ -250,7 +359,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -282,7 +391,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -314,7 +423,7 @@
           "existing": "ml2",
           "word": 4
         },
-        "gloss": "the installation offering",
+        "gloss": "the ordination offering",
         "language": "he",
         "lemma": "מִלֻּאִים",
         "morph": "HTd/Ncmpa",
@@ -394,7 +503,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "and sons his",
+        "gloss": "and his sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HC/Ncmpc/Sp3ms",
@@ -410,7 +519,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "they will eat it",
+        "gloss": "shall eat it",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi3mp/Sp3ms",

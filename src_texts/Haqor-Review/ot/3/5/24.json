@@ -1,6 +1,83 @@
 {
   "book": 3,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "or",
+        "position": 0
+      },
+      {
+        "gloss": "anything",
+        "position": 1
+      },
+      {
+        "gloss": "that",
+        "position": 2
+      },
+      {
+        "gloss": "he swore",
+        "position": 3
+      },
+      {
+        "gloss": "about",
+        "position": 4
+      },
+      {
+        "gloss": "falsely",
+        "position": 5
+      },
+      {
+        "gloss": "he shall restore",
+        "position": 6
+      },
+      {
+        "gloss": "it",
+        "position": 7
+      },
+      {
+        "gloss": "in full",
+        "position": 8
+      },
+      {
+        "gloss": "and a fifth",
+        "position": 9
+      },
+      {
+        "gloss": "add",
+        "position": 10
+      },
+      {
+        "gloss": "to it",
+        "position": 11
+      },
+      {
+        "gloss": "to the one to whom",
+        "position": 12
+      },
+      {
+        "gloss": "it",
+        "position": 13
+      },
+      {
+        "gloss": "belongs",
+        "position": 14
+      },
+      {
+        "gloss": "He shall give it",
+        "position": 15
+      },
+      {
+        "gloss": "on the day of",
+        "position": 16
+      },
+      {
+        "gloss": "his reparation",
+        "position": 17
+      }
+    ],
+    "translation": "[or|0] [anything|1] [that|2] [he swore|3] [falsely|5] [about|4], [he shall restore|6] [it|7] [in full|8] [and|9] [add|10] [a fifth|9] [to it|11]. [He shall give it|15] [to the one to whom|12] [it|13] [belongs|14] [on the day of|16] [his reparation|17]."
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -26,7 +103,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "any of all",
+        "gloss": "anything",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsa",
@@ -58,7 +135,7 @@
           "existing": "xb3",
           "word": 1
         },
-        "gloss": "he will swear an oath",
+        "gloss": "he swore",
         "language": "he",
         "lemma": "שָׁבַע",
         "morph": "HVNi3ms",
@@ -74,7 +151,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on it",
+        "gloss": "about",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp3ms",
@@ -90,7 +167,7 @@
           "existing": "xqr",
           "word": 0
         },
-        "gloss": "to falsehood",
+        "gloss": "falsely",
         "language": "he",
         "lemma": "שֶׁקֶר",
         "morph": "HRd/Ncmsa",
@@ -106,7 +183,7 @@
           "existing": "xlm",
           "word": 1
         },
-        "gloss": "and he will repay",
+        "gloss": "he shall restore",
         "language": "he",
         "lemma": "שָׁלֵם",
         "morph": "HC/Vpq3ms",
@@ -122,7 +199,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← it",
+        "gloss": "it",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3ms",
@@ -138,7 +215,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "in sum its",
+        "gloss": "in full",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -154,7 +231,7 @@
           "existing": "7mx",
           "word": 2
         },
-        "gloss": "and fifth its",
+        "gloss": "and a fifth",
         "language": "he",
         "lemma": "חֲמִישִׁי",
         "morph": "HC/Aobpc/Sp3ms",
@@ -170,7 +247,7 @@
           "existing": "ysp",
           "word": 0
         },
-        "gloss": "let him add",
+        "gloss": "add",
         "language": "he",
         "lemma": "יָסַף",
         "morph": "HVhj3ms",
@@ -202,7 +279,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "to the one whom",
+        "gloss": "to the one to whom",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HR/Tr",
@@ -234,7 +311,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "belonged to him",
+        "gloss": "belongs",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -250,7 +327,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "he will give it",
+        "gloss": "He shall give it",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqi3ms/Sp3ms",
@@ -282,7 +359,7 @@
           "existing": "2xm",
           "word": 2
         },
-        "gloss": "guilt his",
+        "gloss": "his reparation",
         "language": "he",
         "lemma": "אַשְׁמָה",
         "morph": "HNcfsc/Sp3ms",

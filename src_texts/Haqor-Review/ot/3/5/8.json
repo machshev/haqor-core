@@ -1,6 +1,75 @@
 {
   "book": 3,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he shall bring",
+        "position": 0
+      },
+      {
+        "gloss": "them",
+        "position": 1
+      },
+      {
+        "gloss": "to",
+        "position": 2
+      },
+      {
+        "gloss": "the priest",
+        "position": 3
+      },
+      {
+        "gloss": "and he shall present",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "that which",
+        "position": 6
+      },
+      {
+        "gloss": "is for the sin offering",
+        "position": 7
+      },
+      {
+        "gloss": "first",
+        "position": 8
+      },
+      {
+        "gloss": "And he shall twist off",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "its head",
+        "position": 11
+      },
+      {
+        "gloss": "from the back of",
+        "position": 12
+      },
+      {
+        "gloss": "its neck",
+        "position": 13
+      },
+      {
+        "gloss": "but not",
+        "position": 14
+      },
+      {
+        "gloss": "he shall divide it",
+        "position": 15
+      }
+    ],
+    "translation": "[And he shall bring|0] [them|1] [to|2] [the priest|3] [and he shall present|4] {([object|5])} [that which|6] {[is|7]} [for the sin offering|7] [first|8]. [And he shall twist off|9] {([object|10])} [its head|11] [from the back of|12] [its neck|13], [but|14] [he shall|15] [not|14] [divide|15] {[it|15]}."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he will bring",
+        "gloss": "And he shall bring",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vhq3ms",
@@ -26,7 +95,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← them",
+        "gloss": "them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",
@@ -74,7 +143,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "and he will present",
+        "gloss": "and he shall present",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HC/Vhq3ms",
@@ -90,7 +159,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +175,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "the one which",
+        "gloss": "that which",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -156,7 +225,7 @@
           },
           "word": 0
         },
-        "gloss": "and he will nip off",
+        "gloss": "And he shall twist off",
         "language": "he",
         "lemma": "מָלַק",
         "morph": "HC/Vqq3ms",
@@ -172,7 +241,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -188,7 +257,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "head its",
+        "gloss": "its head",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HNcmsc/Sp3ms",
@@ -204,7 +273,7 @@
           "existing": "mwl",
           "word": 1
         },
-        "gloss": "from in front of",
+        "gloss": "from the back of",
         "language": "he",
         "lemma": "מוּל",
         "morph": "HR/R",
@@ -220,7 +289,7 @@
           "existing": "3rp",
           "word": 3
         },
-        "gloss": "neck its",
+        "gloss": "its neck",
         "language": "he",
         "lemma": "עֹרֶף",
         "morph": "HNcmsc/Sp3ms",
@@ -236,7 +305,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "but not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -252,7 +321,7 @@
           "existing": "bdl",
           "word": 0
         },
-        "gloss": "he will separate it",
+        "gloss": "he shall divide it",
         "language": "he",
         "lemma": "בָּדַל",
         "morph": "HVhi3ms",

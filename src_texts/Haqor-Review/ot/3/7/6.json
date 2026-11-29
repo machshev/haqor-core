@@ -1,6 +1,51 @@
 {
   "book": 3,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Every",
+        "position": 0
+      },
+      {
+        "gloss": "male",
+        "position": 1
+      },
+      {
+        "gloss": "among the priests",
+        "position": 2
+      },
+      {
+        "gloss": "shall eat it",
+        "position": 3
+      },
+      {
+        "gloss": "In a place",
+        "position": 4
+      },
+      {
+        "gloss": "holy",
+        "position": 5
+      },
+      {
+        "gloss": "it shall be eaten",
+        "position": 6
+      },
+      {
+        "gloss": "is a most",
+        "position": 7
+      },
+      {
+        "gloss": "holy offering",
+        "position": 8
+      },
+      {
+        "gloss": "It",
+        "position": 9
+      }
+    ],
+    "translation": "[Every|0] [male|1] [among the priests|2] [shall eat it|3]. [In a|4] [holy|5] [place|4], [it shall be eaten|6]. [It|9] {[is|7]} [a most|7] [holy offering|8]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "every",
+        "gloss": "Every",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -58,7 +103,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "he will eat it",
+        "gloss": "shall eat it",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi3ms/Sp3ms",
@@ -74,7 +119,7 @@
           "existing": "qwm",
           "word": 1
         },
-        "gloss": "in a place",
+        "gloss": "In a place",
         "language": "he",
         "lemma": "מָקוֹם",
         "morph": "HR/Ncmsa",
@@ -106,7 +151,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "it will be eaten",
+        "gloss": "it shall be eaten",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVNi3ms",
@@ -122,7 +167,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "is a holy thing of",
+        "gloss": "is a most",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HNcmsc",
@@ -138,7 +183,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "holy things",
+        "gloss": "holy offering",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HNcmpa",
@@ -154,7 +199,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "it",
+        "gloss": "It",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",

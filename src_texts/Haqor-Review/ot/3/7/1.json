@@ -1,6 +1,35 @@
 {
   "book": 3,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And this is",
+        "position": 0
+      },
+      {
+        "gloss": "the law of",
+        "position": 1
+      },
+      {
+        "gloss": "the guilt offering",
+        "position": 2
+      },
+      {
+        "gloss": "is a most",
+        "position": 3
+      },
+      {
+        "gloss": "holy offering",
+        "position": 4
+      },
+      {
+        "gloss": "It",
+        "position": 5
+      }
+    ],
+    "translation": "[And this|0] {[is|0]} [the law of|1] [the guilt offering|2]. [It|5] {[is|3]} [a most|3] [holy offering|4]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "and this",
+        "gloss": "And this is",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HC/Pdxfs",
@@ -26,7 +55,7 @@
           "existing": "yrh",
           "word": 1
         },
-        "gloss": "is the legal procedure of",
+        "gloss": "the law of",
         "language": "he",
         "lemma": "תּוֹרָה",
         "morph": "HNcfsc",
@@ -58,7 +87,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "is a holy thing of",
+        "gloss": "is a most",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HNcmsc",
@@ -74,7 +103,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "holy things",
+        "gloss": "holy offering",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HNcmpa",
@@ -90,7 +119,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "it",
+        "gloss": "It",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",

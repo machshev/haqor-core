@@ -1,6 +1,63 @@
 {
   "book": 3,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "A vessel",
+        "position": 0
+      },
+      {
+        "gloss": "of earthenware",
+        "position": 1
+      },
+      {
+        "gloss": "that",
+        "position": 2
+      },
+      {
+        "gloss": "the meat is boiled",
+        "position": 3
+      },
+      {
+        "gloss": "in",
+        "position": 4
+      },
+      {
+        "gloss": "shall be broken",
+        "position": 5
+      },
+      {
+        "gloss": "But if",
+        "position": 6
+      },
+      {
+        "gloss": "in a vessel of",
+        "position": 7
+      },
+      {
+        "gloss": "bronze",
+        "position": 8
+      },
+      {
+        "gloss": "it is boiled",
+        "position": 9
+      },
+      {
+        "gloss": "the vessel shall be scoured",
+        "position": 10
+      },
+      {
+        "gloss": "and rinsed",
+        "position": 11
+      },
+      {
+        "gloss": "with water",
+        "position": 12
+      }
+    ],
+    "translation": "[A vessel|0] [of earthenware|1] [that|2] [the meat is boiled|3] [in|4] [shall be broken|5]. [But if|6] [it is boiled|9] [in a vessel of|7] [bronze|8], [the vessel shall be scoured|10] [and rinsed|11] [with water|12]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "klh",
           "word": 0
         },
-        "gloss": "and a vessel of",
+        "gloss": "A vessel",
         "language": "he",
         "lemma": "כְּלִי",
         "morph": "HC/Ncmsc",
@@ -26,7 +83,7 @@
           "existing": "7rc",
           "word": 0
         },
-        "gloss": "earthenware",
+        "gloss": "of earthenware",
         "language": "he",
         "lemma": "חֶרֶשׂ",
         "morph": "HNcmsa",
@@ -42,7 +99,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -58,7 +115,7 @@
           "existing": "bxl",
           "word": 0
         },
-        "gloss": "it will be boiled",
+        "gloss": "the meat is boiled",
         "language": "he",
         "lemma": "בָּשַׁל",
         "morph": "HVPi3fs",
@@ -74,7 +131,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "in it",
+        "gloss": "in",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3ms",
@@ -90,7 +147,7 @@
           "existing": "xbr",
           "word": 0
         },
-        "gloss": "it will be broken",
+        "gloss": "shall be broken",
         "language": "he",
         "lemma": "שָׁבַר",
         "morph": "HVNi3ms",
@@ -106,7 +163,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "and if",
+        "gloss": "But if",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC/C",
@@ -154,7 +211,7 @@
           "existing": "bxl",
           "word": 0
         },
-        "gloss": "it was boiled",
+        "gloss": "it is boiled",
         "language": "he",
         "lemma": "בָּשַׁל",
         "morph": "HVPp3fs",
@@ -172,7 +229,7 @@
           },
           "word": 0
         },
-        "gloss": "and it will be scoured",
+        "gloss": "the vessel shall be scoured",
         "language": "he",
         "lemma": "מָרַק",
         "morph": "HC/VPq3ms",
@@ -188,7 +245,7 @@
           "existing": "x6p",
           "word": 0
         },
-        "gloss": "and it will be rinsed",
+        "gloss": "and rinsed",
         "language": "he",
         "lemma": "שָׁטַף",
         "morph": "HC/VPq3ms",

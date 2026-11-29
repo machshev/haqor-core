@@ -1,6 +1,47 @@
 {
   "book": 3,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "presented",
+        "position": 0
+      },
+      {
+        "gloss": "Moses",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "Aaron",
+        "position": 3
+      },
+      {
+        "gloss": "and",
+        "position": 4
+      },
+      {
+        "gloss": "his sons",
+        "position": 5
+      },
+      {
+        "gloss": "and he washed",
+        "position": 6
+      },
+      {
+        "gloss": "them",
+        "position": 7
+      },
+      {
+        "gloss": "with water",
+        "position": 8
+      }
+    ],
+    "translation": "[Moses|1] [presented|0] {([object|2])} [Aaron|3] [and|4] [his sons|5], [and he washed|6] [them|7] [with water|8]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "and he presented",
+        "gloss": "presented",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HC/Vhw3ms",
@@ -42,7 +83,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +115,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -90,7 +131,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "sons his",
+        "gloss": "his sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc/Sp3ms",
@@ -122,7 +163,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← them",
+        "gloss": "them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",

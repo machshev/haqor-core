@@ -1,6 +1,35 @@
 {
   "book": 3,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And if",
+        "position": 0
+      },
+      {
+        "gloss": "is a goat",
+        "position": 1
+      },
+      {
+        "gloss": "his offering",
+        "position": 2
+      },
+      {
+        "gloss": "then he shall present it",
+        "position": 3
+      },
+      {
+        "gloss": "before",
+        "position": 4
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 5
+      }
+    ],
+    "translation": "[And if|0] [his offering|2] {[is|1]} [a goat|1], [then he shall present it|3] [before|4] [Yahweh|5]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "and if",
+        "gloss": "And if",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC/C",
@@ -42,7 +71,7 @@
           "existing": "qrb",
           "word": 2
         },
-        "gloss": "present his",
+        "gloss": "his offering",
         "language": "he",
         "lemma": "קָרְבָּן",
         "morph": "HNcmsc/Sp3ms",
@@ -58,7 +87,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "and he will present it",
+        "gloss": "then he shall present it",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HC/Vhq3ms/Sp3ms",

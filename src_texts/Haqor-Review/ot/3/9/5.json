@@ -1,6 +1,71 @@
 {
   "book": 3,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "They brought",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "what",
+        "position": 2
+      },
+      {
+        "gloss": "had commanded",
+        "position": 3
+      },
+      {
+        "gloss": "Moses",
+        "position": 4
+      },
+      {
+        "gloss": "to",
+        "position": 5
+      },
+      {
+        "gloss": "the front of",
+        "position": 6
+      },
+      {
+        "gloss": "the tent of",
+        "position": 7
+      },
+      {
+        "gloss": "meeting",
+        "position": 8
+      },
+      {
+        "gloss": "drew near",
+        "position": 9
+      },
+      {
+        "gloss": "whole",
+        "position": 10
+      },
+      {
+        "gloss": "The congregation",
+        "position": 11
+      },
+      {
+        "gloss": "and stood",
+        "position": 12
+      },
+      {
+        "gloss": "before",
+        "position": 13
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 14
+      }
+    ],
+    "translation": "[They brought|0] {([object|1])} [what|2] [Moses|4] [had commanded|3] [to|5] [the front of|6] [the tent of|7] [meeting|8]. [The|11] [whole|10] [congregation|11] [drew near|9] [and stood|12] [before|13] [Yahweh|14]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and they took",
+        "gloss": "They brought",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqw3mp",
@@ -26,7 +91,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +107,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that which",
+        "gloss": "what",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -58,7 +123,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "he had commanded",
+        "gloss": "had commanded",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVpp3ms",
@@ -106,7 +171,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "the face of",
+        "gloss": "the front of",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HNcbpc",
@@ -154,7 +219,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "and they drew near",
+        "gloss": "drew near",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HC/Vqw3mp",
@@ -170,7 +235,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "whole",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -186,7 +251,7 @@
           "existing": "y3d",
           "word": 1
         },
-        "gloss": "the congregation",
+        "gloss": "The congregation",
         "language": "he",
         "lemma": "עֵדָה",
         "morph": "HTd/Ncfsa",
@@ -202,7 +267,7 @@
           "existing": "3md",
           "word": 0
         },
-        "gloss": "and they stood",
+        "gloss": "and stood",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HC/Vqw3mp",

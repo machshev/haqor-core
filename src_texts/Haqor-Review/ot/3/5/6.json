@@ -1,6 +1,91 @@
 {
   "book": 3,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he shall bring",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the penalty he owes",
+        "position": 2
+      },
+      {
+        "gloss": "to Yahweh",
+        "position": 3
+      },
+      {
+        "gloss": "for",
+        "position": 4
+      },
+      {
+        "gloss": "the sin",
+        "position": 5
+      },
+      {
+        "gloss": "that",
+        "position": 6
+      },
+      {
+        "gloss": "he committed",
+        "position": 7
+      },
+      {
+        "gloss": "a female",
+        "position": 8
+      },
+      {
+        "gloss": "from",
+        "position": 9
+      },
+      {
+        "gloss": "the flock",
+        "position": 10
+      },
+      {
+        "gloss": "a lamb",
+        "position": 11
+      },
+      {
+        "gloss": "or",
+        "position": 12
+      },
+      {
+        "gloss": "a young",
+        "position": 13
+      },
+      {
+        "gloss": "goat",
+        "position": 14
+      },
+      {
+        "gloss": "for a sin offering",
+        "position": 15
+      },
+      {
+        "gloss": "And shall make atonement",
+        "position": 16
+      },
+      {
+        "gloss": "for him",
+        "position": 17
+      },
+      {
+        "gloss": "the priest",
+        "position": 18
+      },
+      {
+        "gloss": "for his sin",
+        "position": 19
+      }
+    ],
+    "translation": "[And he shall bring|0] {([object|1])} [the penalty he owes|2] [to Yahweh|3] [for|4] [the sin|5] [that|6] [he committed|7], [a female|8] [from|9] [the flock|10], [a lamb|11] [or|12] [a young|13] [goat|14], [for a sin offering|15]. [And|16] [the priest|18] [shall make atonement|16] [for him|17] [for his sin|19]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he will bring",
+        "gloss": "And he shall bring",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vhq3ms",
@@ -26,7 +111,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +127,7 @@
           "existing": "2xm",
           "word": 1
         },
-        "gloss": "guilt offering his",
+        "gloss": "the penalty he owes",
         "language": "he",
         "lemma": "אָשָׁם",
         "morph": "HNcmsc/Sp3ms",
@@ -74,7 +159,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "for",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -90,7 +175,7 @@
           "existing": "762",
           "word": 0
         },
-        "gloss": "sin his",
+        "gloss": "the sin",
         "language": "he",
         "lemma": "חַטָּאת",
         "morph": "HNcfsc/Sp3ms",
@@ -106,7 +191,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -122,7 +207,7 @@
           "existing": "762",
           "word": 1
         },
-        "gloss": "he has sinned",
+        "gloss": "he committed",
         "language": "he",
         "lemma": "חָטָא",
         "morph": "HVqp3ms",
@@ -186,7 +271,7 @@
           "existing": "kbc",
           "word": 3
         },
-        "gloss": "a ewe lamb",
+        "gloss": "a lamb",
         "language": "he",
         "lemma": "כִּשְׂבָּה",
         "morph": "HNcfsa",
@@ -218,7 +303,7 @@
           "existing": "c3r",
           "word": 7
         },
-        "gloss": "a female goat of",
+        "gloss": "a young",
         "language": "he",
         "lemma": "שְׂעִירָה",
         "morph": "HNcfsc",
@@ -234,7 +319,7 @@
           "existing": "3nz",
           "word": 0
         },
-        "gloss": "goats",
+        "gloss": "goat",
         "language": "he",
         "lemma": "עֵז",
         "morph": "HNcfpa",
@@ -250,7 +335,7 @@
           "existing": "762",
           "word": 0
         },
-        "gloss": "to a sin offering",
+        "gloss": "for a sin offering",
         "language": "he",
         "lemma": "חַטָּאת",
         "morph": "HR/Ncfsa",
@@ -266,7 +351,7 @@
           "existing": "kpr",
           "word": 0
         },
-        "gloss": "and he will make atonement",
+        "gloss": "And shall make atonement",
         "language": "he",
         "lemma": "כִּפֶּר",
         "morph": "HC/Vpq3ms",
@@ -282,7 +367,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on him",
+        "gloss": "for him",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp3ms",
@@ -314,7 +399,7 @@
           "existing": "762",
           "word": 0
         },
-        "gloss": "from sin his",
+        "gloss": "for his sin",
         "language": "he",
         "lemma": "חַטָּאת",
         "morph": "HR/Ncfsc/Sp3ms",

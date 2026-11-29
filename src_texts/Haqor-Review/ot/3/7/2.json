@@ -1,6 +1,67 @@
 {
   "book": 3,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In the place",
+        "position": 0
+      },
+      {
+        "gloss": "where",
+        "position": 1
+      },
+      {
+        "gloss": "they slaughter",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "the burnt offering",
+        "position": 4
+      },
+      {
+        "gloss": "they shall slaughter",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "the guilt offering",
+        "position": 7
+      },
+      {
+        "gloss": "And",
+        "position": 8
+      },
+      {
+        "gloss": "its blood",
+        "position": 9
+      },
+      {
+        "gloss": "he shall splash",
+        "position": 10
+      },
+      {
+        "gloss": "on",
+        "position": 11
+      },
+      {
+        "gloss": "the altar",
+        "position": 12
+      },
+      {
+        "gloss": "all around",
+        "position": 13
+      }
+    ],
+    "translation": "[In the place|0] [where|1] [they slaughter|2] {([object|3])} [the burnt offering|4], [they shall slaughter|5] {([object|6])} [the guilt offering|7]. [And|8] [its blood|9] [he shall splash|10] [on|11] [the altar|12] [all around|13]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "qwm",
           "word": 1
         },
-        "gloss": "in the place",
+        "gloss": "In the place",
         "language": "he",
         "lemma": "מָקוֹם",
         "morph": "HR/Ncmsc",
@@ -42,7 +103,7 @@
           "existing": "x76",
           "word": 0
         },
-        "gloss": "people cut the throat of",
+        "gloss": "they slaughter",
         "language": "he",
         "lemma": "שָׁחַט",
         "morph": "HVqi3mp",
@@ -58,7 +119,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +151,7 @@
           "existing": "x76",
           "word": 0
         },
-        "gloss": "people will cut the throat of",
+        "gloss": "they shall slaughter",
         "language": "he",
         "lemma": "שָׁחַט",
         "morph": "HVqi3mp",
@@ -106,7 +167,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +199,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "And",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -154,7 +215,7 @@
           "existing": "dm",
           "word": 0
         },
-        "gloss": "blood its",
+        "gloss": "its blood",
         "language": "he",
         "lemma": "דָּם",
         "morph": "HNcmsc/Sp3ms",
@@ -170,7 +231,7 @@
           "existing": "zrq",
           "word": 0
         },
-        "gloss": "he will sprinkle",
+        "gloss": "he shall splash",
         "language": "he",
         "lemma": "זָרַק",
         "morph": "HVqi3ms",

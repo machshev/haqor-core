@@ -1,6 +1,83 @@
 {
   "book": 3,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "which",
+        "position": 0
+      },
+      {
+        "gloss": "commanded",
+        "position": 1
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "Moses",
+        "position": 4
+      },
+      {
+        "gloss": "on Mount",
+        "position": 5
+      },
+      {
+        "gloss": "Sinai",
+        "position": 6
+      },
+      {
+        "gloss": "on the day",
+        "position": 7
+      },
+      {
+        "gloss": "he commanded",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "the sons of",
+        "position": 10
+      },
+      {
+        "gloss": "Israel",
+        "position": 11
+      },
+      {
+        "gloss": "to present",
+        "position": 12
+      },
+      {
+        "gloss": "object",
+        "position": 13
+      },
+      {
+        "gloss": "their offerings",
+        "position": 14
+      },
+      {
+        "gloss": "to Yahweh",
+        "position": 15
+      },
+      {
+        "gloss": "in the wilderness of",
+        "position": 16
+      },
+      {
+        "gloss": "Sinai",
+        "position": 17
+      }
+    ],
+    "translation": "[which|0] [Yahweh|2] [commanded|1] {([object|3])} [Moses|4] [on Mount|5] [Sinai|6] [on the day|7] [he commanded|8] {([object|9])} [the sons of|10] [Israel|11] [to present|12] {([object|13])} [their offerings|14] [to Yahweh|15] [in the wilderness of|16] [Sinai|17]."
+  },
   "source": "ot",
   "verse": 38,
   "words": [
@@ -26,7 +103,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "he commanded",
+        "gloss": "commanded",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVpp3ms",
@@ -58,7 +135,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +167,7 @@
           "existing": "hrr",
           "word": 0
         },
-        "gloss": "on the mountain of",
+        "gloss": "on Mount",
         "language": "he",
         "lemma": "הַר",
         "morph": "HR/Ncmsc",
@@ -139,7 +216,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "commanded he",
+        "gloss": "he commanded",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVpc/Sp3ms",
@@ -155,7 +232,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -171,7 +248,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -219,7 +296,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -235,7 +312,7 @@
           "existing": "qrb",
           "word": 2
         },
-        "gloss": "presents their",
+        "gloss": "their offerings",
         "language": "he",
         "lemma": "קָרְבָּן",
         "morph": "HNcmpc/Sp3mp",

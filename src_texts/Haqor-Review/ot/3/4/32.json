@@ -1,6 +1,43 @@
 {
   "book": 3,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And if",
+        "position": 0
+      },
+      {
+        "gloss": "a lamb",
+        "position": 1
+      },
+      {
+        "gloss": "he brings",
+        "position": 2
+      },
+      {
+        "gloss": "as his offering",
+        "position": 3
+      },
+      {
+        "gloss": "for a sin offering",
+        "position": 4
+      },
+      {
+        "gloss": "a female",
+        "position": 5
+      },
+      {
+        "gloss": "without blemish",
+        "position": 6
+      },
+      {
+        "gloss": "he shall bring",
+        "position": 7
+      }
+    ],
+    "translation": "[And if|0] [he brings|2] [a lamb|1] {[as|3]} [his offering|3] [for a sin offering|4], [he shall bring|7] [a female|5] [without blemish|6]."
+  },
   "source": "ot",
   "verse": 32,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "and if",
+        "gloss": "And if",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC/C",
@@ -26,7 +63,7 @@
           "existing": "kbc",
           "word": 0
         },
-        "gloss": "a male lamb",
+        "gloss": "a lamb",
         "language": "he",
         "lemma": "כֶּבֶשׂ",
         "morph": "HNcmsa",
@@ -42,7 +79,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "he will bring",
+        "gloss": "he brings",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVhi3ms",
@@ -58,7 +95,7 @@
           "existing": "qrb",
           "word": 2
         },
-        "gloss": "present his",
+        "gloss": "as his offering",
         "language": "he",
         "lemma": "קָרְבָּן",
         "morph": "HNcmsc/Sp3ms",
@@ -74,7 +111,7 @@
           "existing": "762",
           "word": 0
         },
-        "gloss": "to a sin offering",
+        "gloss": "for a sin offering",
         "language": "he",
         "lemma": "חַטָּאת",
         "morph": "HR/Ncfsa",
@@ -106,7 +143,7 @@
           "existing": "tmm",
           "word": 0
         },
-        "gloss": "unblemished",
+        "gloss": "without blemish",
         "language": "he",
         "lemma": "תָּמִים",
         "morph": "HAafsa",
@@ -122,7 +159,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "he will bring it",
+        "gloss": "he shall bring",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVhi3ms/Sp3fs",

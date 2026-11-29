@@ -1,6 +1,75 @@
 {
   "book": 3,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And the entrails",
+        "position": 0
+      },
+      {
+        "gloss": "and the legs",
+        "position": 1
+      },
+      {
+        "gloss": "he shall wash",
+        "position": 2
+      },
+      {
+        "gloss": "with water",
+        "position": 3
+      },
+      {
+        "gloss": "And shall present",
+        "position": 4
+      },
+      {
+        "gloss": "the priest",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "everything",
+        "position": 7
+      },
+      {
+        "gloss": "and he shall burn it",
+        "position": 8
+      },
+      {
+        "gloss": "on the altar",
+        "position": 9
+      },
+      {
+        "gloss": "is a burnt offering",
+        "position": 10
+      },
+      {
+        "gloss": "It",
+        "position": 11
+      },
+      {
+        "gloss": "an offering by fire",
+        "position": 12
+      },
+      {
+        "gloss": "a aroma",
+        "position": 13
+      },
+      {
+        "gloss": "pleasing",
+        "position": 14
+      },
+      {
+        "gloss": "to Yahweh",
+        "position": 15
+      }
+    ],
+    "translation": "[And|0] [he shall wash|2] [the entrails|0] [and the legs|1] [with water|3]. [And|4] [the priest|5] [shall present|4] {([object|6])} [everything|7], [and he shall burn|8] {[it|8]} [on the altar|9]. [It|11] {[is|10]} [a burnt offering|10], [an offering by fire|12], [a|13] [pleasing|14] [aroma|13] [to Yahweh|15]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "qrb",
           "word": 1
         },
-        "gloss": "and the entrails",
+        "gloss": "And the entrails",
         "language": "he",
         "lemma": "קֶרֶב",
         "morph": "HC/Td/Ncmsa",
@@ -42,7 +111,7 @@
           "existing": "r79",
           "word": 0
         },
-        "gloss": "he will wash",
+        "gloss": "he shall wash",
         "language": "he",
         "lemma": "רָחַץ",
         "morph": "HVqi3ms",
@@ -74,7 +143,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "and he will present",
+        "gloss": "And shall present",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HC/Vhq3ms",
@@ -106,7 +175,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +207,7 @@
           "existing": "q6r",
           "word": 0
         },
-        "gloss": "and he will make it smoke",
+        "gloss": "and he shall burn it",
         "language": "he",
         "lemma": "קָטַר",
         "morph": "HC/Vhq3ms",
@@ -154,7 +223,7 @@
           "existing": "zb7",
           "word": 0
         },
-        "gloss": "the altar towards",
+        "gloss": "on the altar",
         "language": "he",
         "lemma": "מִזְבֵּחַ",
         "morph": "HTd/Ncmsa/Sd",
@@ -186,7 +255,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "it",
+        "gloss": "It",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -202,7 +271,7 @@
           "existing": "2xh",
           "word": 1
         },
-        "gloss": "a fire offering of",
+        "gloss": "an offering by fire",
         "language": "he",
         "lemma": "אִשֶּׁה",
         "morph": "HNcmsc",
@@ -218,7 +287,7 @@
           "existing": "rw7",
           "word": 1
         },
-        "gloss": "an odor of",
+        "gloss": "a aroma",
         "language": "he",
         "lemma": "רֵיחַ",
         "morph": "HNcmsc",
@@ -234,7 +303,7 @@
           "existing": "nw7",
           "word": 2
         },
-        "gloss": "soothing",
+        "gloss": "pleasing",
         "language": "he",
         "lemma": "נִיחֹחַ",
         "morph": "HNcmsa",

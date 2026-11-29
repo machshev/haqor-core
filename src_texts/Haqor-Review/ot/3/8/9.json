@@ -1,6 +1,95 @@
 {
   "book": 3,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He placed",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the turban",
+        "position": 2
+      },
+      {
+        "gloss": "on",
+        "position": 3
+      },
+      {
+        "gloss": "his head",
+        "position": 4
+      },
+      {
+        "gloss": "He set",
+        "position": 5
+      },
+      {
+        "gloss": "on",
+        "position": 6
+      },
+      {
+        "gloss": "the turban",
+        "position": 7
+      },
+      {
+        "gloss": "at",
+        "position": 8
+      },
+      {
+        "gloss": "the front",
+        "position": 9
+      },
+      {
+        "gloss": "over his forehead",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "the plate of",
+        "position": 12
+      },
+      {
+        "gloss": "gold",
+        "position": 13
+      },
+      {
+        "gloss": "diadem",
+        "position": 14
+      },
+      {
+        "gloss": "the holy",
+        "position": 15
+      },
+      {
+        "gloss": "just as",
+        "position": 16
+      },
+      {
+        "gloss": "had commanded",
+        "position": 17
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 18
+      },
+      {
+        "gloss": "object",
+        "position": 19
+      },
+      {
+        "gloss": "Moses",
+        "position": 20
+      }
+    ],
+    "translation": "[He placed|0] {([object|1])} [the turban|2] [on|3] [his head|4]. [He set|5] {([object|11])} [the plate of|12] [gold|13], [the holy|15] [diadem|14], [on|6] [the turban|7] [at|8] [the front|9] [over his forehead|10], [just as|16] [Yahweh|18] [had commanded|17] {([object|19])} [Moses|20]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "cwm",
           "word": 0
         },
-        "gloss": "and he placed",
+        "gloss": "He placed",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HC/Vqw3ms",
@@ -26,7 +115,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +163,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "head his",
+        "gloss": "his head",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HNcmsc/Sp3ms",
@@ -90,7 +179,7 @@
           "existing": "cwm",
           "word": 0
         },
-        "gloss": "and he placed",
+        "gloss": "He set",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HC/Vqw3ms",
@@ -138,7 +227,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "at",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -154,7 +243,7 @@
           "existing": "mwl",
           "word": 1
         },
-        "gloss": "the front of",
+        "gloss": "the front",
         "language": "he",
         "lemma": "מוּל",
         "morph": "HR",
@@ -170,7 +259,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "face his",
+        "gloss": "over his forehead",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HNcbpc/Sp3ms",
@@ -186,7 +275,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -234,7 +323,7 @@
           "existing": "nzr",
           "word": 1
         },
-        "gloss": "the crown of",
+        "gloss": "diadem",
         "language": "he",
         "lemma": "נֵזֶר",
         "morph": "HNcmsc",
@@ -250,7 +339,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "holiness",
+        "gloss": "the holy",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HTd/Ncmsa",
@@ -282,7 +371,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "he had commanded",
+        "gloss": "had commanded",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVpp3ms",
@@ -314,7 +403,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",

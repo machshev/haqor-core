@@ -1,6 +1,83 @@
 {
   "book": 3,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "a person",
+        "position": 0
+      },
+      {
+        "gloss": "If",
+        "position": 1
+      },
+      {
+        "gloss": "sins",
+        "position": 2
+      },
+      {
+        "gloss": "by committing",
+        "position": 3
+      },
+      {
+        "gloss": "a breach of faith",
+        "position": 4
+      },
+      {
+        "gloss": "against Yahweh",
+        "position": 5
+      },
+      {
+        "gloss": "by deceiving",
+        "position": 6
+      },
+      {
+        "gloss": "his neighbor",
+        "position": 7
+      },
+      {
+        "gloss": "about a deposit",
+        "position": 8
+      },
+      {
+        "gloss": "or",
+        "position": 9
+      },
+      {
+        "gloss": "something placed",
+        "position": 10
+      },
+      {
+        "gloss": "in his hand",
+        "position": 11
+      },
+      {
+        "gloss": "or",
+        "position": 12
+      },
+      {
+        "gloss": "about something stolen",
+        "position": 13
+      },
+      {
+        "gloss": "or",
+        "position": 14
+      },
+      {
+        "gloss": "by extorting",
+        "position": 15
+      },
+      {
+        "gloss": "object",
+        "position": 16
+      },
+      {
+        "gloss": "his neighbor",
+        "position": 17
+      }
+    ],
+    "translation": "“[If|1] [a person|0] [sins|2] [by committing|3] [a breach of faith|4] [against Yahweh|5] [by deceiving|6] [his neighbor|7] [about a deposit|8] [or|9] [something placed|10] [in his hand|11], [or|12] [about something stolen|13], [or|14] [by extorting|15] {([object|16])} [his neighbor|17],"
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "anyone",
+        "gloss": "a person",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsa",
@@ -26,7 +103,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "If",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -42,7 +119,7 @@
           "existing": "762",
           "word": 1
         },
-        "gloss": "it will sin",
+        "gloss": "sins",
         "language": "he",
         "lemma": "חָטָא",
         "morph": "HVqi3fs",
@@ -60,7 +137,7 @@
           },
           "word": 2
         },
-        "gloss": "and it will act unfaithfully",
+        "gloss": "by committing",
         "language": "he",
         "lemma": "מָעַל",
         "morph": "HC/Vqq3fs",
@@ -78,7 +155,7 @@
           },
           "word": 1
         },
-        "gloss": "unfaithfulness",
+        "gloss": "a breach of faith",
         "language": "he",
         "lemma": "מַעַל",
         "morph": "HNcmsa",
@@ -110,7 +187,7 @@
           "existing": "k7x",
           "word": 0
         },
-        "gloss": "and he will deny",
+        "gloss": "by deceiving",
         "language": "he",
         "lemma": "כָּחַשׁ",
         "morph": "HC/Vpq3ms",
@@ -128,7 +205,7 @@
           },
           "word": 1
         },
-        "gloss": "fellow citizen his",
+        "gloss": "his neighbor",
         "language": "he",
         "lemma": "עָמִית",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -144,7 +221,7 @@
           "existing": "pqd",
           "word": 5
         },
-        "gloss": "an item entrusted",
+        "gloss": "about a deposit",
         "language": "he",
         "lemma": "פִּקָּדוֹן",
         "morph": "HR/Ncmsa",
@@ -176,7 +253,7 @@
           "existing": "cwm",
           "word": 5
         },
-        "gloss": "deposited property of",
+        "gloss": "something placed",
         "language": "he",
         "lemma": "תְּשׂוּמֶת",
         "morph": "HR/Ncfsc",
@@ -192,7 +269,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "a hand",
+        "gloss": "in his hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsa",
@@ -224,7 +301,7 @@
           "existing": "gzl",
           "word": 1
         },
-        "gloss": "a robbery",
+        "gloss": "about something stolen",
         "language": "he",
         "lemma": "גָּזֵל",
         "morph": "HR/Ncmsa",
@@ -256,7 +333,7 @@
           "existing": "3xq",
           "word": 3
         },
-        "gloss": "he has oppressed",
+        "gloss": "by extorting",
         "language": "he",
         "lemma": "עָשַׁק",
         "morph": "HVqp3ms",
@@ -272,7 +349,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -290,7 +367,7 @@
           },
           "word": 1
         },
-        "gloss": "fellow citizen his",
+        "gloss": "his neighbor",
         "language": "he",
         "lemma": "עָמִית",
         "morph": "HNcmsc/Sp3ms",

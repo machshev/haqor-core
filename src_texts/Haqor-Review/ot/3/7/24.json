@@ -1,6 +1,51 @@
 {
   "book": 3,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And the fat of",
+        "position": 0
+      },
+      {
+        "gloss": "a carcass",
+        "position": 1
+      },
+      {
+        "gloss": "or the fat of",
+        "position": 2
+      },
+      {
+        "gloss": "a torn animal",
+        "position": 3
+      },
+      {
+        "gloss": "may be used",
+        "position": 4
+      },
+      {
+        "gloss": "for any",
+        "position": 5
+      },
+      {
+        "gloss": "purpose",
+        "position": 6
+      },
+      {
+        "gloss": "but certainly",
+        "position": 7
+      },
+      {
+        "gloss": "not",
+        "position": 8
+      },
+      {
+        "gloss": "you shall eat it",
+        "position": 9
+      }
+    ],
+    "translation": "[And the fat of|0] [a carcass|1] [or the fat of|2] [a torn animal|3] [may be used|4] [for any|5] [purpose|6], [but|7] [you shall|9] [certainly|7] [not|8] [eat it|9]."
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "7lb",
           "word": 0
         },
-        "gloss": "and the fat of",
+        "gloss": "And the fat of",
         "language": "he",
         "lemma": "חֵלֶב",
         "morph": "HC/Ncmsc",
@@ -42,7 +87,7 @@
           "existing": "7lb",
           "word": 0
         },
-        "gloss": "and the fat",
+        "gloss": "or the fat of",
         "language": "he",
         "lemma": "חֵלֶב",
         "morph": "HC/Ncmsc",
@@ -74,7 +119,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "it will be used",
+        "gloss": "may be used",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVNi3ms",
@@ -106,7 +151,7 @@
           "existing": "l2k",
           "word": 1
         },
-        "gloss": "work",
+        "gloss": "purpose",
         "language": "he",
         "lemma": "מְלָאכָה",
         "morph": "HNcfsa",
@@ -122,7 +167,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "and certainly",
+        "gloss": "but certainly",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HC/Vqa",
@@ -154,7 +199,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "you must eat it",
+        "gloss": "you shall eat it",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi2mp/Sp3ms",

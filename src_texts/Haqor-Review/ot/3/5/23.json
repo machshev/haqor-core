@@ -1,6 +1,111 @@
 {
   "book": 3,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "then",
+        "position": 0
+      },
+      {
+        "gloss": "when",
+        "position": 1
+      },
+      {
+        "gloss": "he has sinned",
+        "position": 2
+      },
+      {
+        "gloss": "and incurred guilt",
+        "position": 3
+      },
+      {
+        "gloss": "he shall return",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "the property",
+        "position": 6
+      },
+      {
+        "gloss": "that",
+        "position": 7
+      },
+      {
+        "gloss": "he stole",
+        "position": 8
+      },
+      {
+        "gloss": "or",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "the property",
+        "position": 11
+      },
+      {
+        "gloss": "that",
+        "position": 12
+      },
+      {
+        "gloss": "he extorted",
+        "position": 13
+      },
+      {
+        "gloss": "or",
+        "position": 14
+      },
+      {
+        "gloss": "object",
+        "position": 15
+      },
+      {
+        "gloss": "the deposit",
+        "position": 16
+      },
+      {
+        "gloss": "that",
+        "position": 17
+      },
+      {
+        "gloss": "was deposited",
+        "position": 18
+      },
+      {
+        "gloss": "with him",
+        "position": 19
+      },
+      {
+        "gloss": "or",
+        "position": 20
+      },
+      {
+        "gloss": "object",
+        "position": 21
+      },
+      {
+        "gloss": "the lost property",
+        "position": 22
+      },
+      {
+        "gloss": "that",
+        "position": 23
+      },
+      {
+        "gloss": "he found",
+        "position": 24
+      }
+    ],
+    "translation": "[then|0], [when|1] [he has sinned|2] [and incurred guilt|3], [he shall return|4] {([object|5])} [the property|6] [that|7] [he stole|8] [or|9] {([object|10])} [the property|11] [that|12] [he extorted|13] [or|14] {([object|15])} [the deposit|16] [that|17] [was deposited|18] [with him|19] [or|20] {([object|21])} [the lost property|22] [that|23] [he found|24]"
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,7 +115,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it will be",
+        "gloss": "then",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqq3ms",
@@ -26,7 +131,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "when",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -42,7 +147,7 @@
           "existing": "762",
           "word": 1
         },
-        "gloss": "he will sin",
+        "gloss": "he has sinned",
         "language": "he",
         "lemma": "חָטָא",
         "morph": "HVqi3ms",
@@ -58,7 +163,7 @@
           "existing": "2xm",
           "word": 0
         },
-        "gloss": "and he will be guilty",
+        "gloss": "and incurred guilt",
         "language": "he",
         "lemma": "אָשַׁם",
         "morph": "HC/Vqq3ms",
@@ -74,7 +179,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "and he will restore",
+        "gloss": "he shall return",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HC/Vhq3ms",
@@ -90,7 +195,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +211,7 @@
           "existing": "gzl",
           "word": 2
         },
-        "gloss": "the thing robbed",
+        "gloss": "the property",
         "language": "he",
         "lemma": "גְּזֵלָה",
         "morph": "HTd/Ncfsa",
@@ -122,7 +227,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -138,7 +243,7 @@
           "existing": "gzl",
           "word": 0
         },
-        "gloss": "he robbed",
+        "gloss": "he stole",
         "language": "he",
         "lemma": "גָּזַל",
         "morph": "HVqp3ms",
@@ -170,7 +275,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -186,7 +291,7 @@
           "existing": "3xq",
           "word": 0
         },
-        "gloss": "the oppression",
+        "gloss": "the property",
         "language": "he",
         "lemma": "עֹשֶׁק",
         "morph": "HTd/Ncmsa",
@@ -202,7 +307,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -218,7 +323,7 @@
           "existing": "3xq",
           "word": 3
         },
-        "gloss": "he oppressed",
+        "gloss": "he extorted",
         "language": "he",
         "lemma": "עָשַׁק",
         "morph": "HVqp3ms",
@@ -250,7 +355,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -266,7 +371,7 @@
           "existing": "pqd",
           "word": 5
         },
-        "gloss": "the item entrusted",
+        "gloss": "the deposit",
         "language": "he",
         "lemma": "פִּקָּדוֹן",
         "morph": "HTd/Ncmsa",
@@ -282,7 +387,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -298,7 +403,7 @@
           "existing": "pqd",
           "word": 0
         },
-        "gloss": "it was entrusted",
+        "gloss": "was deposited",
         "language": "he",
         "lemma": "פָּקַד",
         "morph": "HVHp3ms",
@@ -346,7 +451,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -362,7 +467,7 @@
           "existing": "2bd",
           "word": 3
         },
-        "gloss": "the thing lost",
+        "gloss": "the lost property",
         "language": "he",
         "lemma": "אֲבֵדָה",
         "morph": "HTd/Ncfsa",
@@ -378,7 +483,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",

@@ -1,6 +1,71 @@
 {
   "book": 3,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he shall take off",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "his clothes",
+        "position": 2
+      },
+      {
+        "gloss": "and shall wear",
+        "position": 3
+      },
+      {
+        "gloss": "clothes",
+        "position": 4
+      },
+      {
+        "gloss": "other",
+        "position": 5
+      },
+      {
+        "gloss": "And he shall take out",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "the ash",
+        "position": 8
+      },
+      {
+        "gloss": "to",
+        "position": 9
+      },
+      {
+        "gloss": "a place outside",
+        "position": 10
+      },
+      {
+        "gloss": "the camp",
+        "position": 11
+      },
+      {
+        "gloss": "to",
+        "position": 12
+      },
+      {
+        "gloss": "a place",
+        "position": 13
+      },
+      {
+        "gloss": "clean",
+        "position": 14
+      }
+    ],
+    "translation": "[And he shall take off|0] {([object|1])} [his clothes|2] [and shall wear|3] [other|5] [clothes|4]. [And he shall take|6] {([object|7])} [the ash|8] [out|6] [to|9] {[a place|10]} [outside|10] [the camp|11], [to|12] [a|13] [clean|14] [place|13]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "px6",
           "word": 0
         },
-        "gloss": "and he will strip off",
+        "gloss": "And he shall take off",
         "language": "he",
         "lemma": "פָּשַׁט",
         "morph": "HC/Vqq3ms",
@@ -26,7 +91,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +107,7 @@
           "existing": "bgd",
           "word": 0
         },
-        "gloss": "garments his",
+        "gloss": "his clothes",
         "language": "he",
         "lemma": "בֶּגֶד",
         "morph": "HNcmpc/Sp3ms",
@@ -58,7 +123,7 @@
           "existing": "lbx",
           "word": 0
         },
-        "gloss": "and he will put on",
+        "gloss": "and shall wear",
         "language": "he",
         "lemma": "לָבֵשׁ",
         "morph": "HC/Vqq3ms",
@@ -74,7 +139,7 @@
           "existing": "bgd",
           "word": 0
         },
-        "gloss": "garments",
+        "gloss": "clothes",
         "language": "he",
         "lemma": "בֶּגֶד",
         "morph": "HNcmpa",
@@ -106,7 +171,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "and he will take out",
+        "gloss": "And he shall take out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HC/Vhq3ms",
@@ -122,7 +187,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +203,7 @@
           "existing": "dxn",
           "word": 1
         },
-        "gloss": "the fatty ash",
+        "gloss": "the ash",
         "language": "he",
         "lemma": "דֶּשֶׁן",
         "morph": "HTd/Ncmsa",
@@ -170,7 +235,7 @@
           "existing": "7w9",
           "word": 0
         },
-        "gloss": "from the outside",
+        "gloss": "a place outside",
         "language": "he",
         "lemma": "חוּץ",
         "morph": "HR/Ncmsa",
@@ -186,7 +251,7 @@
           "existing": "7nh",
           "word": 0
         },
-        "gloss": "of the camp",
+        "gloss": "the camp",
         "language": "he",
         "lemma": "מַחֲנֶה",
         "morph": "HRd/Ncbsa",
@@ -234,7 +299,7 @@
           "existing": "6hr",
           "word": 1
         },
-        "gloss": "pure",
+        "gloss": "clean",
         "language": "he",
         "lemma": "טָהוֹר",
         "morph": "HAamsa",

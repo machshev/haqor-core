@@ -1,6 +1,95 @@
 {
   "book": 3,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he shall bring",
+        "position": 0
+      },
+      {
+        "gloss": "an ram",
+        "position": 1
+      },
+      {
+        "gloss": "unblemished",
+        "position": 2
+      },
+      {
+        "gloss": "from",
+        "position": 3
+      },
+      {
+        "gloss": "the flock",
+        "position": 4
+      },
+      {
+        "gloss": "at your valuation",
+        "position": 5
+      },
+      {
+        "gloss": "for a guilt offering",
+        "position": 6
+      },
+      {
+        "gloss": "to",
+        "position": 7
+      },
+      {
+        "gloss": "the priest",
+        "position": 8
+      },
+      {
+        "gloss": "And shall make atonement",
+        "position": 9
+      },
+      {
+        "gloss": "for him",
+        "position": 10
+      },
+      {
+        "gloss": "the priest",
+        "position": 11
+      },
+      {
+        "gloss": "for",
+        "position": 12
+      },
+      {
+        "gloss": "the error",
+        "position": 13
+      },
+      {
+        "gloss": "that",
+        "position": 14
+      },
+      {
+        "gloss": "he committed",
+        "position": 15
+      },
+      {
+        "gloss": "though he",
+        "position": 16
+      },
+      {
+        "gloss": "not",
+        "position": 17
+      },
+      {
+        "gloss": "did know it",
+        "position": 18
+      },
+      {
+        "gloss": "and forgiveness shall be granted",
+        "position": 19
+      },
+      {
+        "gloss": "to him",
+        "position": 20
+      }
+    ],
+    "translation": "[And he shall bring|0] [an|1] [unblemished|2] [ram|1] [from|3] [the flock|4], [at your valuation|5], [to|7] [the priest|8] [for a guilt offering|6]. [And|9] [the priest|11] [shall make atonement|9] [for him|10] [for|12] [the error|13] [that|14] [he committed|15] [though he|16] [did|18] [not|17] [know it|18], [and forgiveness shall be granted|19] [to him|20]."
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he will bring",
+        "gloss": "And he shall bring",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vhq3ms",
@@ -26,7 +115,7 @@
           "existing": "2wl",
           "word": 0
         },
-        "gloss": "a ram",
+        "gloss": "an ram",
         "language": "he",
         "lemma": "אַיִל",
         "morph": "HNcmsa",
@@ -90,7 +179,7 @@
           "existing": "3rk",
           "word": 1
         },
-        "gloss": "by valuation your",
+        "gloss": "at your valuation",
         "language": "he",
         "lemma": "עֵרֶךְ",
         "morph": "HR/Ncmsc/Sp2ms",
@@ -106,7 +195,7 @@
           "existing": "2xm",
           "word": 1
         },
-        "gloss": "to a guilt offering",
+        "gloss": "for a guilt offering",
         "language": "he",
         "lemma": "אָשָׁם",
         "morph": "HR/Ncmsa",
@@ -154,7 +243,7 @@
           "existing": "kpr",
           "word": 0
         },
-        "gloss": "and he will make atonement",
+        "gloss": "And shall make atonement",
         "language": "he",
         "lemma": "כִּפֶּר",
         "morph": "HC/Vpq3ms",
@@ -170,7 +259,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on him",
+        "gloss": "for him",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp3ms",
@@ -202,7 +291,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "for",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -220,7 +309,7 @@
           },
           "word": 0
         },
-        "gloss": "inadvertence his",
+        "gloss": "the error",
         "language": "he",
         "lemma": "שְׁגָגָה",
         "morph": "HNcfsc/Sp3ms",
@@ -236,7 +325,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -254,7 +343,7 @@
           },
           "word": 1
         },
-        "gloss": "he has gone astray",
+        "gloss": "he committed",
         "language": "he",
         "lemma": "שָׁגַג",
         "morph": "HVqp3ms",
@@ -270,7 +359,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "and he",
+        "gloss": "though he",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HC/Pp3ms",
@@ -302,7 +391,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "he knew",
+        "gloss": "did know it",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVqp3ms",
@@ -318,7 +407,7 @@
           "existing": "sl7",
           "word": 0
         },
-        "gloss": "and it will be forgiven",
+        "gloss": "and forgiveness shall be granted",
         "language": "he",
         "lemma": "סָלַח",
         "morph": "HC/VNq3ms",

@@ -1,6 +1,59 @@
 {
   "book": 3,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he presented",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the grain offering",
+        "position": 2
+      },
+      {
+        "gloss": "and he took",
+        "position": 3
+      },
+      {
+        "gloss": "a handful",
+        "position": 4
+      },
+      {
+        "gloss": "from it",
+        "position": 5
+      },
+      {
+        "gloss": "and he burned it",
+        "position": 6
+      },
+      {
+        "gloss": "on",
+        "position": 7
+      },
+      {
+        "gloss": "the altar",
+        "position": 8
+      },
+      {
+        "gloss": "in addition to",
+        "position": 9
+      },
+      {
+        "gloss": "the burnt offering of",
+        "position": 10
+      },
+      {
+        "gloss": "the morning",
+        "position": 11
+      }
+    ],
+    "translation": "[And he presented|0] {([object|1])} [the grain offering|2], [and he took|3] [a handful|4] [from it|5], [and he burned|6] {[it|6]} [on|7] [the altar|8] [in addition to|9] [the burnt offering of|10] [the morning|11]."
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "and he presented",
+        "gloss": "And he presented",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HC/Vhw3ms",
@@ -26,7 +79,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +111,7 @@
           "existing": "ml2",
           "word": 0
         },
-        "gloss": "and he filled",
+        "gloss": "and he took",
         "language": "he",
         "lemma": "מָלֵא",
         "morph": "HC/Vpw3ms",
@@ -74,7 +127,7 @@
           "existing": "kpp",
           "word": 0
         },
-        "gloss": "palm his",
+        "gloss": "a handful",
         "language": "he",
         "lemma": "כַּף",
         "morph": "HNcfsc/Sp3ms",
@@ -90,7 +143,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "some of it",
+        "gloss": "from it",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR/Sp3fs",
@@ -106,7 +159,7 @@
           "existing": "q6r",
           "word": 0
         },
-        "gloss": "and he made it smoke",
+        "gloss": "and he burned it",
         "language": "he",
         "lemma": "קָטַר",
         "morph": "HC/Vhw3ms",
@@ -154,7 +207,7 @@
           "existing": "bdd",
           "word": 0
         },
-        "gloss": "besides",
+        "gloss": "in addition to",
         "language": "he",
         "lemma": "בַּד",
         "morph": "HR/R/Ncmsc",

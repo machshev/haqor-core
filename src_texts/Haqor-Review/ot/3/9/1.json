@@ -1,6 +1,47 @@
 {
   "book": 3,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it happened",
+        "position": 0
+      },
+      {
+        "gloss": "on the day that",
+        "position": 1
+      },
+      {
+        "gloss": "eighth",
+        "position": 2
+      },
+      {
+        "gloss": "called",
+        "position": 3
+      },
+      {
+        "gloss": "Moses",
+        "position": 4
+      },
+      {
+        "gloss": "to Aaron",
+        "position": 5
+      },
+      {
+        "gloss": "and to his sons",
+        "position": 6
+      },
+      {
+        "gloss": "and to the elders of",
+        "position": 7
+      },
+      {
+        "gloss": "Israel",
+        "position": 8
+      }
+    ],
+    "translation": "[And it happened|0] [on the|1] [eighth|2] [day that|1] [Moses|4] [called|3] [to Aaron|5] [and to his sons|6] [and to the elders of|7] [Israel|8]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it was",
+        "gloss": "And it happened",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -26,7 +67,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "on the day",
+        "gloss": "on the day that",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HRd/Ncmsa",
@@ -58,7 +99,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "he summoned",
+        "gloss": "called",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HVqp3ms",
@@ -90,7 +131,7 @@
           "existing": "2ahearon",
           "word": 0
         },
-        "gloss": "Aaron",
+        "gloss": "to Aaron",
         "language": "he",
         "lemma": "אַהֲרֹן",
         "morph": "HR/Np",
@@ -106,7 +147,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "and sons his",
+        "gloss": "and to his sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HC/R/Ncmpc/Sp3ms",
@@ -122,7 +163,7 @@
           "existing": "zqn",
           "word": 0
         },
-        "gloss": "and the elders of",
+        "gloss": "and to the elders of",
         "language": "he",
         "lemma": "זָקֵן",
         "morph": "HC/R/Aampc",

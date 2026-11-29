@@ -1,6 +1,43 @@
 {
   "book": 3,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he slaughtered it",
+        "position": 0
+      },
+      {
+        "gloss": "and splashed",
+        "position": 1
+      },
+      {
+        "gloss": "Moses",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "the blood",
+        "position": 4
+      },
+      {
+        "gloss": "on",
+        "position": 5
+      },
+      {
+        "gloss": "the altar",
+        "position": 6
+      },
+      {
+        "gloss": "all around",
+        "position": 7
+      }
+    ],
+    "translation": "[And he slaughtered|0] {[it|0]}, [and|1] [Moses|2] [splashed|1] {([object|3])} [the blood|4] [on|5] [the altar|6] [all around|7]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "x76",
           "word": 0
         },
-        "gloss": "and he cut the throat of it",
+        "gloss": "And he slaughtered it",
         "language": "he",
         "lemma": "שָׁחַט",
         "morph": "HC/Vqw3ms",
@@ -26,7 +63,7 @@
           "existing": "zrq",
           "word": 0
         },
-        "gloss": "and he sprinkled",
+        "gloss": "and splashed",
         "language": "he",
         "lemma": "זָרַק",
         "morph": "HC/Vqw3ms",
@@ -58,7 +95,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",

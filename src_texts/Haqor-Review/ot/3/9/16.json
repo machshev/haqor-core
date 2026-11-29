@@ -1,6 +1,31 @@
 {
   "book": 3,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he presented",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the burnt offering",
+        "position": 2
+      },
+      {
+        "gloss": "and offered it",
+        "position": 3
+      },
+      {
+        "gloss": "as prescribed",
+        "position": 4
+      }
+    ],
+    "translation": "[And he presented|0] {([object|1])} [the burnt offering|2] [and offered it|3] [as prescribed|4]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +35,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "and he presented",
+        "gloss": "And he presented",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HC/Vhw3ms",
@@ -26,7 +51,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +83,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and he offered it",
+        "gloss": "and offered it",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqw3ms/Sp3fs",
@@ -74,7 +99,7 @@
           "existing": "xp6",
           "word": 0
         },
-        "gloss": "according to the ordinance",
+        "gloss": "as prescribed",
         "language": "he",
         "lemma": "מִשְׁפָּט",
         "morph": "HRd/Ncmsa",

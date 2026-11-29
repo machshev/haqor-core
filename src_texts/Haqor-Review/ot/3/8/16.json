@@ -1,6 +1,83 @@
 {
   "book": 3,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he took",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "all",
+        "position": 2
+      },
+      {
+        "gloss": "the fat",
+        "position": 3
+      },
+      {
+        "gloss": "that",
+        "position": 4
+      },
+      {
+        "gloss": "was on",
+        "position": 5
+      },
+      {
+        "gloss": "the entrails",
+        "position": 6
+      },
+      {
+        "gloss": "and",
+        "position": 7
+      },
+      {
+        "gloss": "the lobe of",
+        "position": 8
+      },
+      {
+        "gloss": "the liver",
+        "position": 9
+      },
+      {
+        "gloss": "and",
+        "position": 10
+      },
+      {
+        "gloss": "the two",
+        "position": 11
+      },
+      {
+        "gloss": "kidneys",
+        "position": 12
+      },
+      {
+        "gloss": "and",
+        "position": 13
+      },
+      {
+        "gloss": "their fat",
+        "position": 14
+      },
+      {
+        "gloss": "and burned them",
+        "position": 15
+      },
+      {
+        "gloss": "Moses",
+        "position": 16
+      },
+      {
+        "gloss": "on the altar",
+        "position": 17
+      }
+    ],
+    "translation": "[And he took|0] {([object|1])} [all|2] [the fat|3] [that|4] {[was|5]} [on|5] [the entrails|6] [and|7] [the lobe of|8] [the liver|9] [and|10] [the two|11] [kidneys|12] [and|13] [their fat|14], [and|15] [Moses|16] [burned|15] {[them|15]} [on the altar|17]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and he took",
+        "gloss": "And he took",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqw3ms",
@@ -26,7 +103,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +151,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -122,7 +199,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -170,7 +247,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -202,7 +279,7 @@
           "existing": "klh",
           "word": 3
         },
-        "gloss": "the kidneys",
+        "gloss": "kidneys",
         "language": "he",
         "lemma": "כִּלְיָה",
         "morph": "HTd/Ncfpa",
@@ -218,7 +295,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -234,7 +311,7 @@
           "existing": "7lb",
           "word": 0
         },
-        "gloss": "fat their",
+        "gloss": "their fat",
         "language": "he",
         "lemma": "חֵלֶב",
         "morph": "HNcmsc/Sp3fp",
@@ -250,7 +327,7 @@
           "existing": "q6r",
           "word": 0
         },
-        "gloss": "and he made them smoke",
+        "gloss": "and burned them",
         "language": "he",
         "lemma": "קָטַר",
         "morph": "HC/Vhw3ms",
@@ -282,7 +359,7 @@
           "existing": "zb7",
           "word": 0
         },
-        "gloss": "the altar towards",
+        "gloss": "on the altar",
         "language": "he",
         "lemma": "מִזְבֵּחַ",
         "morph": "HTd/Ncmsa/Sd",

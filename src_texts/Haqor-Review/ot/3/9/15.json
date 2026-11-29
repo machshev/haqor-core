@@ -1,6 +1,63 @@
 {
   "book": 3,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he presented",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the offering of",
+        "position": 2
+      },
+      {
+        "gloss": "the people",
+        "position": 3
+      },
+      {
+        "gloss": "And he took",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "the goat of",
+        "position": 6
+      },
+      {
+        "gloss": "the sin offering",
+        "position": 7
+      },
+      {
+        "gloss": "that",
+        "position": 8
+      },
+      {
+        "gloss": "was for the people",
+        "position": 9
+      },
+      {
+        "gloss": "and he slaughtered it",
+        "position": 10
+      },
+      {
+        "gloss": "and he offered it as a sin offering",
+        "position": 11
+      },
+      {
+        "gloss": "like the first",
+        "position": 12
+      }
+    ],
+    "translation": "[And he presented|0] {([object|1])} [the offering of|2] [the people|3]. [And he took|4] {([object|5])} [the goat of|6] [the sin offering|7] [that|8] {[was|9]} [for the people|9] [and he slaughtered it|10] [and he offered it as a sin offering|11], [like the first|12]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "and he presented",
+        "gloss": "And he presented",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HC/Vhw3ms",
@@ -26,7 +83,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +99,7 @@
           "existing": "qrb",
           "word": 2
         },
-        "gloss": "the present of",
+        "gloss": "the offering of",
         "language": "he",
         "lemma": "קָרְבָּן",
         "morph": "HNcmsc",
@@ -74,7 +131,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and he took",
+        "gloss": "And he took",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqw3ms",
@@ -90,7 +147,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +163,7 @@
           "existing": "c3r",
           "word": 0
         },
-        "gloss": "the male goat of",
+        "gloss": "the goat of",
         "language": "he",
         "lemma": "שָׂעִיר",
         "morph": "HNcmsc",
@@ -138,7 +195,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -170,7 +227,7 @@
           "existing": "x76",
           "word": 0
         },
-        "gloss": "and he cut throat its",
+        "gloss": "and he slaughtered it",
         "language": "he",
         "lemma": "שָׁחַט",
         "morph": "HC/Vqw3ms/Sp3ms",
@@ -186,7 +243,7 @@
           "existing": "762",
           "word": 1
         },
-        "gloss": "and he made a sin offering it",
+        "gloss": "and he offered it as a sin offering",
         "language": "he",
         "lemma": "חָטָא",
         "morph": "HC/Vpw3ms/Sp3ms",
@@ -202,7 +259,7 @@
           "existing": "r2x",
           "word": 1
         },
-        "gloss": "like the first offering",
+        "gloss": "like the first",
         "language": "he",
         "lemma": "רִאשׁוֹן",
         "morph": "HRd/Aamsa",
