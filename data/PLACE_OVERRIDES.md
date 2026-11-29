@@ -107,6 +107,23 @@ or the word already names another; the review of TIPNR's names leaves them be.
 The Gospel settings and the reasoning for their points are documented in
 `GOSPEL_JOURNEYS.md` and each record's summary.
 
+An added place that is no narrative setting says what it is in `description`
+("Land of a people of Genesis 10", "Ancient gold mine"), which is shown under
+its name in place of "Identified narrative site".
+
+## Lands and their peoples
+
+`lands` tie a place record to the people whose land it is, where TIPNR does
+not: `key` and `name` are the place record's, checked as an entry's are;
+`founders` the keys of the person records the land is named for (Media and
+Madai), and `inhabitants` those of a people who lived in a place not named
+for them (Jerusalem and the Jebusites). The place's page then shows the
+people ("Founded by", "People of the place"), and a founder's page the land
+among those descended from him, as TIPNR has Cyprus under the Kittim. `note`
+gives the evidence. A build fails if the key is no place's, the name
+differs, a person's key is no person's, or an entry names no people.
+
+
 ## Rachel's tomb
 
 Rachel died on the way from Bethel "but a little way to come to Ephrath"
@@ -276,3 +293,95 @@ The places page's "Eden and the ark" chip shows these places alone: Eden, the
 garden, the four rivers, Havilah and Cush, Assyria, which the Hiddekel goes
 east of (2:14), Ararat, the resting place of the ark, and Noah's altar,
 vineyard and tomb, on the Armenian highlands and the land below them.
+
+## The table of the nations
+
+Genesis 10 names peoples, not places, and TIPNR records them as people: some
+seventy sons of Japheth, Ham and Shem, of whom it ties eighteen to a land.
+`lands` ties the others to theirs where the text's own later use of the name
+places it, and `added` gives a land to those with none of TIPNR's. The first
+evidence is always the text: where the prophets, the histories or the border
+lists use the name again. A name kept by an inscription or a classical writer
+at a known place is added to it, quoted in the record's `note`, and where the
+land rests on such a name alone its position is an estimate.
+
+By the text's own use: Madai is Media (מָדַי); Asshur, Assyria; Togarmah,
+Beth-togarmah; Ashkenaz, the kingdom by Ararat and Minni (Jeremiah 51:27);
+Elishah, the isles TIPNR records with Kittim as Cyprus; Put, Libya; Raamah,
+Ezekiel's Raamah; the Pathrusim, Pathros; the Caphtorim, Caphtor; the
+Arvadites, Arvad; the Hamathites, Hamath; the Jebusites, the inhabitants of
+Jerusalem, and the Hivites of Gibeon. The Dodanim are tied to Rhodes on the
+reading Rodanim of 1 Chronicles 1:7 (and the Septuagint's Rhodians). The
+Arabian Havilah (Genesis 25:18) is linked to both Havilahs of the table, and
+Sheba to both Shebas: the text does not say which each land is named for.
+
+The Hittites, the Hivites and the Amorites have no land of TIPNR's and are
+added from the verses that bound them: "all the land of the Hittites" between
+Lebanon and the Euphrates (Joshua 1:4), with Hebron (Genesis 23); the Hivite
+"under Hermon in the land of Mizpeh" (Joshua 11:3), with Gibeon and Shechem;
+"the mount of the Amorites" (Deuteronomy 1:7), with Heshbon. The pin within
+each region is an estimate; the cities are their records' own.
+
+Six are added on a name kept outside the text, with Luckenbill's *Ancient
+Records of Assyria and Babylonia* for the Assyrian kings:
+
+- Gomer, with Togarmah "of the north quarters" (Ezekiel 38:6): Asia Minor,
+  where Esarhaddon "cut down with the sword in the land of Hubushna"
+  "Teushpa, the Cimmerian" (II §530). An estimate, with OpenBible.info's
+  outline.
+- The Arkites: Tell Arqa, the Irqata of Amarna letter EA 100 and the Arka of
+  Tiglath-pileser III (I §772).
+- The Zemarites and the Sinites: Tell Kazel and Tell Sianu, for the Simirra
+  and Siannu the same king lists with Arka, "which lie on the seacoast", as
+  Genesis 10:17-18 lists the three with the Arvadite. Both estimates: Tell
+  Kazel is a proposal for Simirra, and Sinite and Siannu share only their
+  consonants and their company.
+- Hazarmaveth: Hadramawt, which bears the name still, at Shabwa, the Sabata
+  of Strabo's Chatramotitae (16.4.2).
+- Lud: Lydia, the Luddi of Ashurbanipal's Gyges (II §784). An estimate, since
+  the prophets also set Lud with Cush and Put beside Egypt (Ezekiel 30:5;
+  Jeremiah 46:9), where Egypt's Ludim (Genesis 10:13) may be meant.
+
+TIPNR gave Sheba and Seba one point in Ethiopia with no site. Sheba is now the
+Sabaean kingdom of southern Arabia, at Marib, with OpenBible.info's outline:
+the land of spices, gold and incense, which the kings of Assyria name from
+Tiglath-pileser III to Sennacherib's "Karibi-ilu, king of Saba'" (II §440).
+Seba, which the text sets with Egypt and Cush and apart from Sheba (Isaiah
+43:3; 45:14; Psalm 72:10), is an estimate at Meroe, on Josephus's word that
+it was once called Saba (*Antiquities* 2.10.2).
+
+Left without a land, because the text names them only in the table or gives
+them no place, and nothing else was found but a likeness of sound: of
+Japheth, Tiras and Riphath; of Ham, Sabtah, Sabteca, the Ludim, Anamim,
+Lehabim, Naphtuhim and Casluhim, and the Girgashites; of Shem, Arpachshad,
+Hul, Gether and Mash, and Joktan's sons Almodad, Sheleph, Jerah, Hadoram,
+Diklah, Obal, Abimael and Jobab, whose dwelling the text bounds only as "from
+Mesha, as thou goest unto Sephar" (Genesis 10:30). Josephus's guesses for
+several (Thracians for Tiras, Paphlagonians for Riphath) are not taken up.
+Magog, Meshech, Tubal, Tarshish, Ophir, Uzal, Raamah, and Nimrod's Accad,
+Calneh and Resen keep OpenBible.info's lists of candidates, unweighed.
+
+The places page's "Table of the nations" chip shows these lands with the
+places the chapter names: `tableOfNationsPlaces` in the haqor app's
+`places_page.dart`, the places of Genesis 10 and every place a person of the
+chapter founds or inhabits.
+
+## Gold mines
+
+Three ancient gold workings are added as places, each also a find in
+`artifacts.json`, which has its sources and is sited at the record. None is
+named in the text; each bears on a land whose gold the text speaks of:
+
+- Sakdrisi in Georgia, the oldest gold mine known, for the gold of Havilah
+  (Genesis 2:11-12); it is among the places of "Eden and the ark".
+- Mahd adh-Dhahab in the Hijaz, worked about 3,000 years ago by the date of
+  its slag, which the geologists who dated it proposed for Ophir (1 Kings
+  9:28). Ophir's own record is left as OpenBible.info has it.
+- Jabal Mokhyat in southern Najd, placer workings of about 645 BC whose gold,
+  on their surveyors' reckoning, went south to Sheba (Ezekiel 27:22).
+
+Looked at and left out: the gold of Svaneti, which Strabo describes but no
+dated working attests; Umm Garayat in the Wadi Allaqi, for the gold of Cush,
+whose position was not confirmed; Bir Umm Fawakhir, the gold-working
+settlement of the Turin papyrus map, which bears on no land the text names
+for gold; and Al Maraziq in Yemen, with no confirmed position or date.

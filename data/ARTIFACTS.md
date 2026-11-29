@@ -69,7 +69,8 @@ measurement; `event_overrides.json` dates Nimrod's kingdom by it.
 - `script`: the language or script, and what it is written on where that is
   notable.
 - `found`: `site`, `year` of discovery, and `key`, the TIPNR place record of
-  the site where there is one.
+  the site where there is one, or a record Haqor adds for the site
+  (`place_overrides.json`), as for a mine that no verse names.
 - `museum`: where it is now, or "In place". Left out where not confirmed.
 - `wikipedia` (the article title) and `wikidata`, where the find has them.
 - `summary`: what it is and what it says, a sentence or two, for the app.

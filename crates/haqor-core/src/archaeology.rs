@@ -490,8 +490,7 @@ mod tests {
         let id: u32 = bible
             .conn()
             .query_row(
-                "SELECT entity_id FROM data.name_entity WHERE name = 'Hezekiah' \
-                 AND description LIKE 'King%'",
+                "SELECT entity_id FROM data.name_record_key WHERE key = 'Hezekiah@2Ki.16.20'",
                 [],
                 |row| row.get(0),
             )

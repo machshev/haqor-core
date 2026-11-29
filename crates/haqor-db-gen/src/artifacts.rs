@@ -149,7 +149,25 @@ pub fn build_artifacts(
         .collect::<rusqlite::Result<_>>()?;
     // TIPNR records by key, as the prepared names give them; the names build
     // keys name_entity by the same ids.
-    let records = tipnr_records(src_texts)?;
+    let mut records = tipnr_records(src_texts)?;
+    // And the records Haqor adds or splits off, which the names build keys
+    // in the database: a find may be found at one, as a mine is.
+    {
+        let mut own = db.prepare(
+            "SELECT k.key, k.entity_id, e.name FROM name_record_key k \
+             JOIN name_entity e USING(entity_id)",
+        )?;
+        let rows = own.query_map([], |row| {
+            Ok((
+                row.get::<_, String>(0)?,
+                (row.get::<_, u32>(1)?, row.get::<_, String>(2)?),
+            ))
+        })?;
+        for row in rows {
+            let (key, record) = row?;
+            records.entry(key).or_insert(record);
+        }
+    }
     let mut entity_exists = db.prepare("SELECT name FROM name_entity WHERE entity_id = ?1")?;
     let mut entity = |key: &str, name: Option<&str>| -> Result<u32> {
         let Some((id, record_name)) = records.get(key) else {
@@ -342,7 +360,7 @@ mod tests {
         let db = Connection::open_in_memory().unwrap();
         db.execute("ATTACH DATABASE ?1 AS src", [database.to_string_lossy()])
             .unwrap();
-        for table in ["verse", "name_entity"] {
+        for table in ["verse", "name_entity", "name_record_key"] {
             db.execute_batch(&format!(
                 "CREATE TABLE {table} AS SELECT * FROM src.{table}"
             ))
@@ -390,7 +408,8 @@ mod tests {
         let db = Connection::open_in_memory().unwrap();
         db.execute_batch(
             "CREATE TABLE verse(ref INTEGER PRIMARY KEY);
-             CREATE TABLE name_entity(entity_id INTEGER PRIMARY KEY, name TEXT);",
+             CREATE TABLE name_entity(entity_id INTEGER PRIMARY KEY, name TEXT);
+             CREATE TABLE name_record_key(key TEXT PRIMARY KEY, entity_id INTEGER);",
         )
         .unwrap();
         db.execute("INSERT INTO verse VALUES (?1)", [pack_ref(11, 3, 4)])

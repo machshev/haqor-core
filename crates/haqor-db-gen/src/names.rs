@@ -505,6 +505,15 @@ fn amend_records(path: &Path, records: &mut Vec<Value>) -> Result<(Vec<Split>, V
         } else {
             ("Estimated narrative site", "Haqor estimate")
         };
+        // A place that is no narrative site says what it is: a people's land,
+        // a mine.
+        let description = match entry["description"].as_str() {
+            Some(own) if own.trim().is_empty() => {
+                bail!("added place {key} has an empty description")
+            }
+            Some(own) => own,
+            None => description,
+        };
         records.push(serde_json::json!({
             "category": "Place", "coordinates": null,
             "description": description, "forms": [],
@@ -514,6 +523,73 @@ fn amend_records(path: &Path, records: &mut Vec<Value>) -> Result<(Vec<Split>, V
         }));
     }
     Ok((splits, added_words))
+}
+
+/// Tie lands to the peoples whose they are, as `place_overrides.json`'s
+/// `lands` say. Each names a place record (`key`, with its `name`) and the
+/// person records, by key, it is named for (`founders`) or whose people
+/// lived there (`inhabitants`): the place gains a `founder` or `inhabitant`
+/// link to each, and a founder a `child` link flagged `f` to the place, as
+/// TIPNR links Cyprus and the Kittim. Run after the people are amended, so
+/// that an entry replacing a person's links does not drop the land. Returns
+/// how many links it adds.
+fn link_lands(path: &Path, records: &mut [Value]) -> Result<usize> {
+    let json: Value = serde_json::from_str(
+        &std::fs::read_to_string(path).with_context(|| format!("reading {}", path.display()))?,
+    )
+    .with_context(|| format!("parsing {}", path.display()))?;
+    let at = |key: &str, records: &[Value]| records.iter().position(|r| text(r, "key") == key);
+    let mut added = 0;
+    let mut seen = HashSet::new();
+    for entry in json["lands"].as_array().into_iter().flatten() {
+        let key = text(entry, "key");
+        if !seen.insert(key.clone()) {
+            bail!("the land {key} twice in {}", path.display());
+        }
+        let place = at(&key, records)
+            .filter(|&i| records[i]["kind"] == "place" && records[i]["name"] == entry["name"])
+            .with_context(|| {
+                format!(
+                    "{} has the land {key} ({}), which no place record is",
+                    path.display(),
+                    entry["name"]
+                )
+            })?;
+        let mut linked = false;
+        for (field, relation) in [("founders", "founder"), ("inhabitants", "inhabitant")] {
+            for person in entry[field].as_array().into_iter().flatten() {
+                let person = person.as_str().unwrap_or_default();
+                let other = at(person, records)
+                    .filter(|&i| records[i]["kind"] != "place")
+                    .with_context(|| {
+                        format!(
+                            "the land {key} in {} names {person:?}, no person's record",
+                            path.display()
+                        )
+                    })?;
+                let (place_id, person_id) =
+                    (records[place]["id"].clone(), records[other]["id"].clone());
+                let mut links = vec![(place, serde_json::json!([relation, person_id, ""]))];
+                if relation == "founder" {
+                    links.push((other, serde_json::json!(["child", place_id, "f"])));
+                }
+                for (from, link) in links {
+                    let of = records[from]["links"]
+                        .as_array_mut()
+                        .context("a record without links")?;
+                    if !of.iter().any(|l| l[0] == link[0] && l[1] == link[1]) {
+                        of.push(link);
+                        added += 1;
+                    }
+                }
+                linked = true;
+            }
+        }
+        if !linked {
+            bail!("the land {key} in {} names no people", path.display());
+        }
+    }
+    Ok(added)
 }
 
 /// The OpenBible place a TIPNR place record is: the one of the OpenBible name
@@ -623,6 +699,7 @@ pub fn build_names(
     }
     let (splits, added_words) = amend_records(place_overrides, &mut records)?;
     let (amended, retags) = crate::person_overrides::amend(person_overrides, &mut records)?;
+    let founders = link_lands(place_overrides, &mut records)?;
     // No other name is taken from TIPNR unread: each says where the text
     // gives it.
     for record in &records {
@@ -643,6 +720,7 @@ pub fn build_names(
         "Amended {amended} people as {} says",
         person_overrides.display()
     );
+    info!("Linked lands and their peoples by {founders} links");
     let reviewed = haqor_core::reviewed_names::ReviewedNames::read(src_texts)?;
     crate::reviewed_names::extend(&mut records, &reviewed)?;
     let places = crate::geocoding::read_prepared(src_texts)?;
@@ -1265,6 +1343,69 @@ mod tests {
                 .to_string()
                 .contains("reference key")
         );
+        std::fs::remove_dir_all(dir).unwrap();
+    }
+
+    #[test]
+    fn a_land_is_tied_to_the_people_it_is_named_for() {
+        let dir = std::env::temp_dir().join(format!("haqor-lands-{}", std::process::id()));
+        std::fs::create_dir_all(&dir).unwrap();
+        let path = dir.join("places.json");
+        let mut data = serde_json::json!({
+            "added": [{"id":11001,"key":"Gomer@Gen.10.2","name":"Gomer",
+                "description":"Land of a people of Genesis 10",
+                "summary":"The land of Gomer's sons.","identified":true}],
+            "places": [{"key":"Gomer@Gen.10.2","name":"Gomer",
+                "locations":[{"latitude":39.0,"longitude":35.0}]}],
+            "lands": [{"key":"Gomer@Gen.10.2","name":"Gomer",
+                "founders":["Gomer@Gen.10.2a"],"inhabitants":["Jebusites@Gen.10.16"]}]
+        });
+        let write = |data: &Value| std::fs::write(&path, data.to_string()).unwrap();
+        write(&data);
+        let people = vec![
+            serde_json::json!({"id": 977, "key": "Gomer@Gen.10.2a", "name": "Gomer",
+                "kind": "person", "links": [["father", 1395, ""]]}),
+            serde_json::json!({"id": 1416, "key": "Jebusites@Gen.10.16", "name": "Jebusites",
+                "kind": "person", "links": []}),
+        ];
+        let mut records = people.clone();
+        amend_records(&path, &mut records).unwrap();
+        assert_eq!(records[2]["description"], "Land of a people of Genesis 10");
+        assert_eq!(link_lands(&path, &mut records).unwrap(), 3);
+        // A founder's page reaches the land; a people living there is the
+        // place's alone.
+        assert_eq!(
+            records[0]["links"],
+            serde_json::json!([["father", 1395, ""], ["child", 11001, "f"]])
+        );
+        assert_eq!(records[1]["links"], serde_json::json!([]));
+        assert_eq!(
+            records[2]["links"],
+            serde_json::json!([["founder", 977, ""], ["inhabitant", 1416, ""]])
+        );
+        // A link already there is not added twice.
+        assert_eq!(link_lands(&path, &mut records).unwrap(), 0);
+        // A land names a place by its key and name, people's records, and
+        // at least one.
+        let fails = |data: &Value| {
+            write(data);
+            let mut records = people.clone();
+            amend_records(&path, &mut records).unwrap();
+            link_lands(&path, &mut records).is_err()
+        };
+        let mut wrong = data.clone();
+        wrong["lands"][0]["founders"] = serde_json::json!(["Gomer@Gen.10.2"]);
+        assert!(fails(&wrong));
+        wrong = data.clone();
+        wrong["lands"][0]["name"] = "Magog".into();
+        assert!(fails(&wrong));
+        wrong = data.clone();
+        wrong["lands"][0]["founders"] = serde_json::json!([]);
+        wrong["lands"][0]["inhabitants"] = serde_json::json!([]);
+        assert!(fails(&wrong));
+        data["added"][0]["description"] = " ".into();
+        write(&data);
+        assert!(amend_records(&path, &mut people.clone()).is_err());
         std::fs::remove_dir_all(dir).unwrap();
     }
 

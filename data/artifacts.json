@@ -46,6 +46,16 @@
       "url": "https://journals.openedition.org/archeosciences/2037?lang=en"
     },
     {
+      "id": "luce-1976",
+      "citation": "R. W. Luce, A. Bagdady and R. J. Roberts, Geology and ore deposits of the Mahd adh Dhahab district, Kingdom of Saudi Arabia, U.S. Geological Survey Open-File Report 76-865 (1976)",
+      "url": "https://pubs.usgs.gov/of/1976/0865/report.pdf"
+    },
+    {
+      "id": "schmidt-1981",
+      "citation": "D. L. Schmidt, W. P. Puffett, W. L. Campbell and Z. H. Al-Koulak, Gold placer and Quaternary stratigraphy of the Jabal Mokhyat area, southern Najd Province, Kingdom of Saudi Arabia, U.S. Geological Survey Open-File Report 82-414 (1981)",
+      "url": "https://pubs.usgs.gov/of/1982/0414/report.pdf"
+    },
+    {
       "id": "getty-vani",
       "citation": "J. Paul Getty Museum, \"Wine, Worship, and Sacrifice: The Golden Graves of Ancient Vani\" (exhibition, 2008)",
       "url": "https://www.getty.edu/art/exhibitions/vani"
@@ -4203,7 +4213,8 @@
       "year": -2210,
       "found": {
         "site": "Sakdrisi, Kvemo Kartli, Georgia",
-        "year": 2004
+        "year": 2004,
+        "key": "Sakdrisi_Gold_Mine@Gen.2.11"
       },
       "museum": "Bolnisi Museum",
       "wikipedia": "Sakdrisi",
@@ -5716,6 +5727,72 @@
         }
       ],
       "note": "The excavators and years (the street cleared in the 1990s, after Benjamin Mazar's digs from 1968) were not checked, so no year of discovery is given."
+    },
+    {
+      "id": "mahd-adh-dhahab",
+      "name": "Mahd adh-Dhahab gold mine",
+      "other_names": ["Cradle of Gold", "Mahd al-Dhahab"],
+      "kind": "site",
+      "date": "c. 950 BC, and AD 750–1258",
+      "year": -950,
+      "found": {"site": "Mahd adh-Dhahab, Medina Province, Saudi Arabia", "key": "Mahd_adh_Dhahab@1Ki.9.28"},
+      "museum": "In place",
+      "wikipedia": "Mahd Al-Dhahab",
+      "wikidata": "Q97316502",
+      "summary": "The richest ancient gold mine of Arabia, between Mecca and Medina, worked in two ancient periods: carbon from its older slag gave a date of about 3,000 years ago, the time of Solomon, and from other slag about 1,000 years ago. Its old workings go 85 m down, and nearly a million tons of ancient tailings lay about them in 1939.",
+      "attests": [
+        {
+          "key": "Ophir@1Ki.9.28",
+          "name": "Ophir",
+          "strength": "possible",
+          "how": "The geologists who dated it proposed it for the source of Solomon's gold: \"It was worked extensively during the reign of Solomon (961-922 B.C.)\". The date is theirs alone, and no inscription names the mine; where Ophir lay is not settled.",
+          "source": "luce-1976"
+        }
+      ],
+      "passages": [
+        {
+          "from": "1Ki.9.28",
+          "strength": "possible",
+          "how": "\"They came to Ophir, and fetched from thence gold\": at the mine \"carbon from the older slag gave a date of about 3000 years ago\", which \"coincides with the reign of King Solomon\".",
+          "source": "luce-1976"
+        },
+        {
+          "from": "1Ki.10.11",
+          "strength": "possible",
+          "how": "\"The navy also of Hiram, that brought gold from Ophir\": a gold mine of western Arabia, inland of the Red Sea, worked in Solomon's time.",
+          "source": "luce-1976"
+        }
+      ],
+      "note": "Coordinates 23.49981, 40.86061 (the summit, from the report). The radiocarbon date is reported only as 'W. C. Overstreet, written commun., 1973', with no laboratory number or margin of error; the correlation with Solomon is the authors'. The 85 m and the tailings (Dolph 1942) are from the same report. The earlier proposal of the mine for Solomon's (K. S. Twitchell; O. P. Dolph, 'King Solomon's Mine - Arabia', The Mines Magazine 32.1, 1942) and the 1976 press reports were not read. Wikipedia's 'first mined c. 30th century BC' is unsourced and not used."
+    },
+    {
+      "id": "jabal-mokhyat-placer",
+      "name": "Jabal Mokhyat gold workings",
+      "other_names": [],
+      "kind": "site",
+      "date": "c. 645 BC (radiocarbon, ± 250 years)",
+      "year": -645,
+      "found": {"site": "Jabal Mokhyat, southern Najd, Saudi Arabia", "year": 1973, "key": "Jabal_Mokhyat@1Ki.10.10"},
+      "museum": "In place",
+      "summary": "Ancient placer diggings in the wadis about Jabal Mokhyat in southern Najd, with shafts, tailings and grindstones, dated by charcoal from a fire at the foot of a shaft to about 645 BC, give or take 250 years. The geologists who surveyed it held that its gold went south to the kingdoms of Sheba and Qataban.",
+      "attests": [
+        {
+          "key": "Sheba@1Ki.10.1",
+          "name": "Sheba",
+          "strength": "possible",
+          "how": "\"Gold mined at this time probably was moved to south Arabian centers where the Sabaean and Qataban Kingdoms thrived during the first millenium B.C.\"; the workings are \"about 500 km north of the ancient cultural centers at Marib and Ma'in\". An inference from date and place: no inscription names who worked them.",
+          "source": "schmidt-1981"
+        }
+      ],
+      "passages": [
+        {
+          "from": "Ezk.27.22",
+          "strength": "possible",
+          "how": "\"The merchants of Sheba and Raamah ... occupied in thy fairs with chief of all spices, and with all precious stones, and gold\": \"the ancient placer mining was done about ... 645 ± 250 years B.C., according to a charcoal date\", about Ezekiel's time.",
+          "source": "schmidt-1981"
+        }
+      ],
+      "note": "Coordinates 20.2033, 43.4667 (lat 20°12.2'N., long 43°28'E., the report's abstract). One radiocarbon date (USGS sample W-2947), a single period of working, and an estimated yield of only about 50 kg of gold: a small working, kept as the best dated gold working of the first millennium BC on Sheba's side of Arabia. The quotation of the date drops the report's years B.P. No Wikipedia article was found."
     }
   ]
 }
