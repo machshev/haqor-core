@@ -9850,6 +9850,22 @@ mod tests {
             bible.commentary_notes().unwrap(),
             [("a".to_string(), r#"{"text":"edited"}"#.to_string())]
         );
+        // A row written as a blob is still read, and does not hide the rest.
+        bible
+            .conn()
+            .execute(
+                "INSERT INTO progress.commentary_notes(id, note_json, updated_epoch)
+                 VALUES ('c', CAST('{\"text\":\"blob\"}' AS BLOB), 5)",
+                [],
+            )
+            .unwrap();
+        assert_eq!(
+            bible.commentary_notes().unwrap(),
+            [
+                ("a".to_string(), r#"{"text":"edited"}"#.to_string()),
+                ("c".to_string(), r#"{"text":"blob"}"#.to_string()),
+            ]
+        );
     }
 
     #[test]

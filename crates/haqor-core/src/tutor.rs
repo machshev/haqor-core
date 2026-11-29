@@ -1706,7 +1706,9 @@ impl Bible {
     /// note is its own row so that `progress_sync` merges them one by one.
     pub fn commentary_notes(&self) -> rusqlite::Result<Vec<(String, String)>> {
         let mut stmt = self.conn().prepare(
-            "SELECT id, note_json FROM progress.commentary_notes
+            // Read as text even where a row was written as a blob (by a hand
+            // edit or a sync tool), so one such row does not hide every note.
+            "SELECT id, CAST(note_json AS TEXT) FROM progress.commentary_notes
              WHERE deleted = 0 ORDER BY id",
         )?;
         stmt.query_map([], |row| Ok((row.get(0)?, row.get(1)?)))?
