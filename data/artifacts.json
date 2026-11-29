@@ -420,9 +420,35 @@
           "strength": "strong",
           "how": "\"Ahab the Israelite\" among the kings at Qarqar.",
           "source": "mykytiuk-2014"
+        },
+        {
+          "key": "Beth-eden@Amo.1.5",
+          "name": "Beth-eden",
+          "strength": "strong",
+          "how": "Shalmaneser's campaigns against Ahuni \"son of Adini\", whose land, Bit-Adini, on the bend of the Euphrates about Til Barsip, he took: the house of Eden of Amos, and the Eden that traded with Tyre.",
+          "source": "wikipedia"
         }
       ],
-      "passages": [],
+      "passages": [
+        {
+          "from": "Amo.1.5",
+          "strength": "strong",
+          "how": "\"Him that holdeth the sceptre from the house of Eden\": Bit-Adini, taken by Shalmaneser.",
+          "source": "wikipedia"
+        },
+        {
+          "from": "2Ki.19.12",
+          "strength": "reasonable",
+          "how": "\"The children of Eden which were in Telassar\", among the lands the kings of Assyria had destroyed.",
+          "source": "wikipedia"
+        },
+        {
+          "from": "Ezk.27.23",
+          "strength": "reasonable",
+          "how": "\"Haran, and Canneh, and Eden\", the merchants of Tyre: a land called Eden on the upper Euphrates.",
+          "source": "wikipedia"
+        }
+      ],
       "note": "Also names Hadadezer (Adad-idri) of Damascus, whom Mykytiuk counts; TIPNR's only Hadadezer is David's foe (2Sa.8.3), and the Bible calls Ahab's Damascene rival Ben-hadad, so he is not linked."
     },
     {
@@ -5568,6 +5594,128 @@
         }
       ],
       "note": "CDLI P213189. Petrovich does not cite the obelisk itself."
+    },
+    {
+      "id": "josephus-war-temple",
+      "name": "Josephus on the burning of the temple",
+      "other_names": [
+        "Jewish War 6.249-270; 7.1-4"
+      ],
+      "kind": "text",
+      "date": "c. AD 75",
+      "year": 75,
+      "script": "Greek",
+      "wikipedia": "The Jewish War",
+      "summary": "Josephus, who was with the Roman army, tells how in AD 70 a soldier threw a brand into the temple and it burned, on the tenth of the month Loos, the day the king of Babylon had burned the first; and how Titus then had the whole city and temple razed, leaving three towers and part of the western wall.",
+      "attests": [
+        {
+          "key": "Jerusalem@Gen.14.18",
+          "name": "Jerusalem",
+          "strength": "strong",
+          "how": "An eyewitness account of the siege and burning of Jerusalem by Titus.",
+          "source": "wikipedia"
+        }
+      ],
+      "passages": [
+        {
+          "from": "Luk.21.20",
+          "to": "Luk.21.24",
+          "strength": "strong",
+          "how": "Jerusalem compassed with armies and trodden down, its people led away captive.",
+          "source": "wikipedia"
+        },
+        {
+          "from": "Mat.24.2",
+          "strength": "strong",
+          "how": "The temple and city razed to the ground.",
+          "source": "wikipedia"
+        },
+        {
+          "from": "Mat.22.7",
+          "strength": "reasonable",
+          "how": "The king \"sent forth his armies ... and burned up their city\".",
+          "source": "wikipedia"
+        },
+        {
+          "from": "Dan.9.26",
+          "strength": "reasonable",
+          "how": "\"The people of the prince that shall come shall destroy the city and the sanctuary.\"",
+          "source": "wikipedia"
+        }
+      ],
+      "note": "Written from memory of the text; check the section numbers (War 6.4.5 for the tenth of Loos, 7.1.1 for the razing) against Whiston or the Loeb before quoting further."
+    },
+    {
+      "id": "arch-of-titus",
+      "name": "Arch of Titus",
+      "kind": "relief",
+      "date": "c. AD 81",
+      "year": 81,
+      "script": "Latin",
+      "found": {
+        "site": "Rome, Italy"
+      },
+      "museum": "In place",
+      "wikipedia": "Arch of Titus",
+      "summary": "The arch set up on the Sacred Way in Rome after Titus's death, in honour of his victory over Judaea. One of its reliefs shows the triumph: soldiers carrying the spoils of the temple, the seven-branched lampstand, the table and the trumpets.",
+      "attests": [
+        {
+          "key": "Jerusalem@Gen.14.18",
+          "name": "Jerusalem",
+          "strength": "strong",
+          "how": "The vessels of the temple of Jerusalem carried in the triumph of Titus.",
+          "source": "wikipedia"
+        }
+      ],
+      "passages": [
+        {
+          "from": "Luk.21.24",
+          "strength": "reasonable",
+          "how": "\"They shall fall by the edge of the sword, and shall be led away captive into all nations.\"",
+          "source": "wikipedia"
+        },
+        {
+          "from": "Mat.24.2",
+          "strength": "reasonable",
+          "how": "The house emptied of its vessels and thrown down.",
+          "source": "wikipedia"
+        }
+      ],
+      "note": "Never lost, so it has no year of discovery. The Titus it honours is the emperor, not Paul's companion (TIPNR's only Titus), so he is not linked. Wikidata id not looked up."
+    },
+    {
+      "id": "temple-mount-fallen-stones",
+      "name": "Stones thrown down from the Temple Mount",
+      "other_names": [
+        "Herodian street below Robinson's Arch"
+      ],
+      "kind": "site",
+      "date": "AD 70",
+      "year": 70,
+      "found": {
+        "site": "Jerusalem, by the south-west corner of the Temple Mount",
+        "key": "Jerusalem@Gen.14.18"
+      },
+      "museum": "In place",
+      "wikipedia": "Robinson's Arch",
+      "summary": "A paved street of Herod's time along the western wall of the Temple Mount, found buried under a heap of great hewn stones pushed down from the walls above when the Romans destroyed the temple. Part of the heap has been left where it fell.",
+      "attests": [],
+      "passages": [
+        {
+          "from": "Mat.24.1",
+          "to": "Mat.24.2",
+          "strength": "reasonable",
+          "how": "\"There shall not be left here one stone upon another, that shall not be thrown down\": the stones of the buildings lie where they were thrown.",
+          "source": "wikipedia"
+        },
+        {
+          "from": "Luk.19.44",
+          "strength": "reasonable",
+          "how": "\"They shall not leave in thee one stone upon another.\"",
+          "source": "wikipedia"
+        }
+      ],
+      "note": "The excavators and years (the street cleared in the 1990s, after Benjamin Mazar's digs from 1968) were not checked, so no year of discovery is given."
     }
   ]
 }
