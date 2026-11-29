@@ -1,6 +1,39 @@
 {
   "book": 4,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And they shall remove the ashes from",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the altar",
+        "position": 2
+      },
+      {
+        "gloss": "and they shall spread",
+        "position": 3
+      },
+      {
+        "gloss": "over it",
+        "position": 4
+      },
+      {
+        "gloss": "a cloth of",
+        "position": 5
+      },
+      {
+        "gloss": "purple",
+        "position": 6
+      }
+    ],
+    "translation": "[And they shall remove the ashes from|0] {([object|1])} [the altar|2], [and they shall spread|3] [over it|4] [a cloth of|5] [purple|6]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "dxn",
           "word": 0
         },
-        "gloss": "and they will take away the ashes from",
+        "gloss": "And they shall remove the ashes from",
         "language": "he",
         "lemma": "דָּשֵׁן",
         "morph": "HC/Vpq3cp",
@@ -26,7 +59,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +91,7 @@
           "existing": "prc",
           "word": 0
         },
-        "gloss": "and they will spread out",
+        "gloss": "and they shall spread",
         "language": "he",
         "lemma": "פָּרַשׂ",
         "morph": "HC/Vqq3cp",
@@ -90,7 +123,7 @@
           "existing": "bgd",
           "word": 0
         },
-        "gloss": "a covering of",
+        "gloss": "a cloth of",
         "language": "he",
         "lemma": "בֶּגֶד",
         "morph": "HNcmsc",
@@ -106,7 +139,7 @@
           "existing": "2rgmn",
           "word": 0
         },
-        "gloss": "purple cloth",
+        "gloss": "purple",
         "language": "he",
         "lemma": "אַרְגָּמָן",
         "morph": "HNcmsa",

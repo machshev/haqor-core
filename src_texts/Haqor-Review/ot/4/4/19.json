@@ -1,6 +1,95 @@
 {
   "book": 4,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But this",
+        "position": 0
+      },
+      {
+        "gloss": "do",
+        "position": 1
+      },
+      {
+        "gloss": "for them",
+        "position": 2
+      },
+      {
+        "gloss": "and they will live",
+        "position": 3
+      },
+      {
+        "gloss": "and not",
+        "position": 4
+      },
+      {
+        "gloss": "die",
+        "position": 5
+      },
+      {
+        "gloss": "when they come near",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "the holy",
+        "position": 8
+      },
+      {
+        "gloss": "of the holies",
+        "position": 9
+      },
+      {
+        "gloss": "Aaron",
+        "position": 10
+      },
+      {
+        "gloss": "and his sons",
+        "position": 11
+      },
+      {
+        "gloss": "shall go",
+        "position": 12
+      },
+      {
+        "gloss": "and set",
+        "position": 13
+      },
+      {
+        "gloss": "them",
+        "position": 14
+      },
+      {
+        "gloss": "man",
+        "position": 15
+      },
+      {
+        "gloss": "by man",
+        "position": 16
+      },
+      {
+        "gloss": "in accordance with",
+        "position": 17
+      },
+      {
+        "gloss": "his service",
+        "position": 18
+      },
+      {
+        "gloss": "and to",
+        "position": 19
+      },
+      {
+        "gloss": "his burden",
+        "position": 20
+      }
+    ],
+    "translation": "[But this|0] [do|1] [for them|2], [and they will live|3] [and not|4] [die|5] [when they come near|6] {([object|7])} [the holy|8] [of the holies|9]: [Aaron|10] [and his sons|11] [shall go|12] [and set|13] [them|14] [man|15] [by man|16] [in accordance with|17] [his service|18] [and to|19] [his burden|20]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "and this",
+        "gloss": "But this",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HC/Pdxfs",
@@ -90,7 +179,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "they will die",
+        "gloss": "die",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HVqi3mp",
@@ -106,7 +195,7 @@
           "existing": "ngx",
           "word": 0
         },
-        "gloss": "when draw near they",
+        "gloss": "when they come near",
         "language": "he",
         "lemma": "נָגַשׁ",
         "morph": "HR/Vqc/Sp3mp",
@@ -122,7 +211,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +227,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "the holy thing of",
+        "gloss": "the holy",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HNcmsc",
@@ -154,7 +243,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "the holy things",
+        "gloss": "of the holies",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HTd/Ncmpa",
@@ -186,7 +275,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "and sons his",
+        "gloss": "and his sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HC/Ncmpc/Sp3ms",
@@ -202,7 +291,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "they will go",
+        "gloss": "shall go",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqi3mp",
@@ -218,7 +307,7 @@
           "existing": "cwm",
           "word": 0
         },
-        "gloss": "and they will appoint",
+        "gloss": "and set",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HC/Vqq3cp",
@@ -234,7 +323,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← them",
+        "gloss": "them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",
@@ -250,7 +339,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "a man",
+        "gloss": "man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -266,7 +355,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "a man",
+        "gloss": "by man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -282,7 +371,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "in accordance with",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -298,7 +387,7 @@
           "existing": "3bd",
           "word": 2
         },
-        "gloss": "service his",
+        "gloss": "his service",
         "language": "he",
         "lemma": "עֲבֹדָה",
         "morph": "HNcfsc/Sp3ms",
@@ -330,7 +419,7 @@
           "existing": "nc2",
           "word": 2
         },
-        "gloss": "burden his",
+        "gloss": "his burden",
         "language": "he",
         "lemma": "מַשָּׂא",
         "morph": "HNcmsc/Sp3ms",

@@ -1,6 +1,63 @@
 {
   "book": 4,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "All",
+        "position": 0
+      },
+      {
+        "gloss": "the counted ones",
+        "position": 1
+      },
+      {
+        "gloss": "whom",
+        "position": 2
+      },
+      {
+        "gloss": "counted",
+        "position": 3
+      },
+      {
+        "gloss": "Moses",
+        "position": 4
+      },
+      {
+        "gloss": "and Aaron",
+        "position": 5
+      },
+      {
+        "gloss": "and the leaders",
+        "position": 6
+      },
+      {
+        "gloss": "of Israel",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "the Levites",
+        "position": 9
+      },
+      {
+        "gloss": "according to their clans",
+        "position": 10
+      },
+      {
+        "gloss": "and according to the house",
+        "position": 11
+      },
+      {
+        "gloss": "of their fathers",
+        "position": 12
+      }
+    ],
+    "translation": "[All|0] [the counted ones|1] [whom|2] [Moses|4] [and Aaron|5] [and the leaders|6] [of Israel|7] [counted|3], {([object|8])} [the Levites|9] [according to their clans|10] [and according to the house|11] [of their fathers|12],"
+  },
   "source": "ot",
   "verse": 46,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "All",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -26,7 +83,7 @@
           "existing": "pqd",
           "word": 0
         },
-        "gloss": "those enrolled",
+        "gloss": "the counted ones",
         "language": "he",
         "lemma": "פָּקַד",
         "morph": "HTd/Vqsmpa",
@@ -58,7 +115,7 @@
           "existing": "pqd",
           "word": 0
         },
-        "gloss": "he enrolled",
+        "gloss": "counted",
         "language": "he",
         "lemma": "פָּקַד",
         "morph": "HVqp3ms",
@@ -106,7 +163,7 @@
           "existing": "nc2",
           "word": 1
         },
-        "gloss": "and the leaders of",
+        "gloss": "and the leaders",
         "language": "he",
         "lemma": "נָשִׂיא",
         "morph": "HC/Ncmpc",
@@ -122,7 +179,7 @@
           "existing": "yiceraa2eel",
           "word": 0
         },
-        "gloss": "Israel",
+        "gloss": "of Israel",
         "language": "he",
         "lemma": "יִשְׂרָאֵל",
         "morph": "HNp",
@@ -138,7 +195,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -170,7 +227,7 @@
           "existing": "xp7",
           "word": 0
         },
-        "gloss": "to clans their",
+        "gloss": "according to their clans",
         "language": "he",
         "lemma": "מִשְׁפָּחָה",
         "morph": "HR/Ncfpc/Sp3mp",
@@ -186,7 +243,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "and to the house of",
+        "gloss": "and according to the house",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HC/R/Ncmsc",
@@ -202,7 +259,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "ancestors their",
+        "gloss": "of their fathers",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmpc/Sp3mp",

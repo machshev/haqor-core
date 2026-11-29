@@ -1,6 +1,75 @@
 {
   "book": 4,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And heard",
+        "position": 0
+      },
+      {
+        "gloss": "Moses",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the people",
+        "position": 3
+      },
+      {
+        "gloss": "weeping",
+        "position": 4
+      },
+      {
+        "gloss": "according to its clans",
+        "position": 5
+      },
+      {
+        "gloss": "a man",
+        "position": 6
+      },
+      {
+        "gloss": "to the opening",
+        "position": 7
+      },
+      {
+        "gloss": "of his tent",
+        "position": 8
+      },
+      {
+        "gloss": "and burned",
+        "position": 9
+      },
+      {
+        "gloss": "the anger",
+        "position": 10
+      },
+      {
+        "gloss": "of Yahweh",
+        "position": 11
+      },
+      {
+        "gloss": "exceedingly",
+        "position": 12
+      },
+      {
+        "gloss": "and in the eyes",
+        "position": 13
+      },
+      {
+        "gloss": "of Moses",
+        "position": 14
+      },
+      {
+        "gloss": "it was evil",
+        "position": 15
+      }
+    ],
+    "translation": "[And|0] [Moses|1] [heard|0] {([object|2])} [the people|3] [weeping|4] [according to its clans|5], [a man|6] [to the opening|7] [of his tent|8]; [and|9] [the anger|10] [of Yahweh|11] [burned|9] [exceedingly|12], [and in the eyes|13] [of Moses|14] {[it was|15]} [evil|15]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "and he heard",
+        "gloss": "And heard",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HC/Vqw3ms",
@@ -42,7 +111,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +159,7 @@
           "existing": "xp7",
           "word": 0
         },
-        "gloss": "to clans its",
+        "gloss": "according to its clans",
         "language": "he",
         "lemma": "מִשְׁפָּחָה",
         "morph": "HR/Ncfpc/Sp3ms",
@@ -106,7 +175,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "everyone",
+        "gloss": "a man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -122,7 +191,7 @@
           "existing": "pt7",
           "word": 1
         },
-        "gloss": "to the entrance of",
+        "gloss": "to the opening",
         "language": "he",
         "lemma": "פֶּתַח",
         "morph": "HR/Ncmsc",
@@ -138,7 +207,7 @@
           "existing": "2hl",
           "word": 0
         },
-        "gloss": "tent his",
+        "gloss": "of his tent",
         "language": "he",
         "lemma": "אֹהֶל",
         "morph": "HNcmsc/Sp3ms",
@@ -154,7 +223,7 @@
           "existing": "7rh",
           "word": 0
         },
-        "gloss": "and it burned",
+        "gloss": "and burned",
         "language": "he",
         "lemma": "חָרָה",
         "morph": "HC/Vqw3ms",
@@ -170,7 +239,7 @@
           "existing": "2np",
           "word": 0
         },
-        "gloss": "the anger of",
+        "gloss": "the anger",
         "language": "he",
         "lemma": "אַף",
         "morph": "HNcmsc",
@@ -186,7 +255,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Yahweh",
+        "gloss": "of Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -218,7 +287,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "and in the eyes of",
+        "gloss": "and in the eyes",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HC/R/Ncbdc",
@@ -234,7 +303,7 @@
           "existing": "moxaeh",
           "word": 0
         },
-        "gloss": "Moses",
+        "gloss": "of Moses",
         "language": "he",
         "lemma": "מֹשֶׁה",
         "morph": "HNp",
@@ -250,7 +319,7 @@
           "existing": "r33",
           "word": 0
         },
-        "gloss": "it was displeasing",
+        "gloss": "it was evil",
         "language": "he",
         "lemma": "רַע",
         "morph": "HAamsa",

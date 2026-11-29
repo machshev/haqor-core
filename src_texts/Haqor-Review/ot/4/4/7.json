@@ -1,6 +1,95 @@
 {
   "book": 4,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And over",
+        "position": 0
+      },
+      {
+        "gloss": "the table of",
+        "position": 1
+      },
+      {
+        "gloss": "the Presence",
+        "position": 2
+      },
+      {
+        "gloss": "they shall spread",
+        "position": 3
+      },
+      {
+        "gloss": "a cloth of",
+        "position": 4
+      },
+      {
+        "gloss": "blue",
+        "position": 5
+      },
+      {
+        "gloss": "and they shall put",
+        "position": 6
+      },
+      {
+        "gloss": "on it",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "the dishes",
+        "position": 9
+      },
+      {
+        "gloss": "and",
+        "position": 10
+      },
+      {
+        "gloss": "the bowls",
+        "position": 11
+      },
+      {
+        "gloss": "and",
+        "position": 12
+      },
+      {
+        "gloss": "the bowls",
+        "position": 13
+      },
+      {
+        "gloss": "and",
+        "position": 14
+      },
+      {
+        "gloss": "the pitchers of",
+        "position": 15
+      },
+      {
+        "gloss": "the drink offering",
+        "position": 16
+      },
+      {
+        "gloss": "and the bread",
+        "position": 17
+      },
+      {
+        "gloss": "kept there continually",
+        "position": 18
+      },
+      {
+        "gloss": "on it",
+        "position": 19
+      },
+      {
+        "gloss": "shall be",
+        "position": 20
+      }
+    ],
+    "translation": "[And over|0] [the table of|1] [the Presence|2] [they shall spread|3] [a cloth of|4] [blue|5], [and they shall put|6] [on it|7] {([object|8])} [the dishes|9] [and|10] [the bowls|11] [and|12] [the bowls|13] [and|14] [the pitchers of|15] [the drink offering|16], [and the bread|17] [kept there continually|18] [shall be|20] [on it|19]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "and over",
+        "gloss": "And over",
         "language": "he",
         "lemma": "עַל",
         "morph": "HC/R",
@@ -42,7 +131,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "the presence",
+        "gloss": "the Presence",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HTd/Ncbpa",
@@ -58,7 +147,7 @@
           "existing": "prc",
           "word": 0
         },
-        "gloss": "they will spread out",
+        "gloss": "they shall spread",
         "language": "he",
         "lemma": "פָּרַשׂ",
         "morph": "HVqi3mp",
@@ -74,7 +163,7 @@
           "existing": "bgd",
           "word": 0
         },
-        "gloss": "a covering of",
+        "gloss": "a cloth of",
         "language": "he",
         "lemma": "בֶּגֶד",
         "morph": "HNcmsc",
@@ -90,7 +179,7 @@
           "existing": "tklt",
           "word": 0
         },
-        "gloss": "violet stuff",
+        "gloss": "blue",
         "language": "he",
         "lemma": "תְּכֵלֶת",
         "morph": "HNcfsa",
@@ -106,7 +195,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and they will put",
+        "gloss": "and they shall put",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqq3cp",
@@ -138,7 +227,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -170,7 +259,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -186,7 +275,7 @@
           "existing": "kpp",
           "word": 0
         },
-        "gloss": "the pans",
+        "gloss": "the bowls",
         "language": "he",
         "lemma": "כַּף",
         "morph": "HTd/Ncfpa",
@@ -202,7 +291,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -234,7 +323,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -250,7 +339,7 @@
           "existing": "qch",
           "word": 0
         },
-        "gloss": "the jugs of",
+        "gloss": "the pitchers of",
         "language": "he",
         "lemma": "קַשְׂוָה",
         "morph": "HNcfpc",
@@ -282,7 +371,7 @@
           "existing": "l7m",
           "word": 0
         },
-        "gloss": "and the bread of",
+        "gloss": "and the bread",
         "language": "he",
         "lemma": "לֶחֶם",
         "morph": "HC/Ncbsc",
@@ -298,7 +387,7 @@
           "existing": "mwd",
           "word": 0
         },
-        "gloss": "continuity",
+        "gloss": "kept there continually",
         "language": "he",
         "lemma": "תָּמִיד",
         "morph": "HTd/Ncmsa",
@@ -330,7 +419,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will be",
+        "gloss": "shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",

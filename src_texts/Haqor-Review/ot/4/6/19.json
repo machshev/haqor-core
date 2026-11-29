@@ -1,6 +1,103 @@
 {
   "book": 4,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And shall take",
+        "position": 0
+      },
+      {
+        "gloss": "the priest",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the shoulder",
+        "position": 3
+      },
+      {
+        "gloss": "boiled",
+        "position": 4
+      },
+      {
+        "gloss": "from",
+        "position": 5
+      },
+      {
+        "gloss": "the ram",
+        "position": 6
+      },
+      {
+        "gloss": "and loaf",
+        "position": 7
+      },
+      {
+        "gloss": "of unleavened bread",
+        "position": 8
+      },
+      {
+        "gloss": "one",
+        "position": 9
+      },
+      {
+        "gloss": "from",
+        "position": 10
+      },
+      {
+        "gloss": "the basket",
+        "position": 11
+      },
+      {
+        "gloss": "and wafer",
+        "position": 12
+      },
+      {
+        "gloss": "of unleavened bread",
+        "position": 13
+      },
+      {
+        "gloss": "one",
+        "position": 14
+      },
+      {
+        "gloss": "and he shall put them",
+        "position": 15
+      },
+      {
+        "gloss": "on",
+        "position": 16
+      },
+      {
+        "gloss": "the palms",
+        "position": 17
+      },
+      {
+        "gloss": "of the Nazirite",
+        "position": 18
+      },
+      {
+        "gloss": "after",
+        "position": 19
+      },
+      {
+        "gloss": "his shaving",
+        "position": 20
+      },
+      {
+        "gloss": "object",
+        "position": 21
+      },
+      {
+        "gloss": "his separation",
+        "position": 22
+      }
+    ],
+    "translation": "[And|0] [the priest|1] [shall take|0] {([object|2])} [the|3] [boiled|4] [shoulder|3] [from|5] [the ram|6] [and|7] [one|9] [loaf|7] [of unleavened bread|8] [from|10] [the basket|11] [and|12] [one|14] [wafer|12] [of unleavened bread|13], [and he shall put|15] {[them|15]} [on|16] [the palms|17] [of the Nazirite|18] [after|19] [his shaving|20] {([object|21])} [his separation|22]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and he will take",
+        "gloss": "And shall take",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqq3ms",
@@ -42,7 +139,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +155,7 @@
           "existing": "zr3",
           "word": 2
         },
-        "gloss": "the arm",
+        "gloss": "the shoulder",
         "language": "he",
         "lemma": "זְרוֹעַ",
         "morph": "HTd/Ncbsa",
@@ -122,7 +219,7 @@
           "existing": "7ll",
           "word": 5
         },
-        "gloss": "and a cake of",
+        "gloss": "and loaf",
         "language": "he",
         "lemma": "חַלָּה",
         "morph": "HC/Ncfsc",
@@ -138,7 +235,7 @@
           "existing": "m99",
           "word": 0
         },
-        "gloss": "unleavened bread",
+        "gloss": "of unleavened bread",
         "language": "he",
         "lemma": "מַצָּה",
         "morph": "HNcfsa",
@@ -202,7 +299,7 @@
           "existing": "rqq",
           "word": 1
         },
-        "gloss": "and a wafer of",
+        "gloss": "and wafer",
         "language": "he",
         "lemma": "רָקִיק",
         "morph": "HC/Ncmsc",
@@ -218,7 +315,7 @@
           "existing": "m99",
           "word": 0
         },
-        "gloss": "unleavened bread",
+        "gloss": "of unleavened bread",
         "language": "he",
         "lemma": "מַצָּה",
         "morph": "HNcfsa",
@@ -250,7 +347,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and he will put them",
+        "gloss": "and he shall put them",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqq3ms",
@@ -282,7 +379,7 @@
           "existing": "kpp",
           "word": 0
         },
-        "gloss": "the hands of",
+        "gloss": "the palms",
         "language": "he",
         "lemma": "כַּף",
         "morph": "HNcfdc",
@@ -298,7 +395,7 @@
           "existing": "nzr",
           "word": 0
         },
-        "gloss": "the Nazirite",
+        "gloss": "of the Nazirite",
         "language": "he",
         "lemma": "נָזִיר",
         "morph": "HTd/Ncmsa",
@@ -330,7 +427,7 @@
           "existing": "gl7",
           "word": 0
         },
-        "gloss": "he has shaved himself",
+        "gloss": "his shaving",
         "language": "he",
         "lemma": "גָּלַח",
         "morph": "HVtc/Sp3ms",
@@ -346,7 +443,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -362,7 +459,7 @@
           "existing": "nzr",
           "word": 1
         },
-        "gloss": "Nazirite vow his",
+        "gloss": "his separation",
         "language": "he",
         "lemma": "נֵזֶר",
         "morph": "HNcmsc/Sp3ms",

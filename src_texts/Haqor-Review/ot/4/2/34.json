@@ -1,6 +1,87 @@
 {
   "book": 4,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And did",
+        "position": 0
+      },
+      {
+        "gloss": "the sons of",
+        "position": 1
+      },
+      {
+        "gloss": "Israel",
+        "position": 2
+      },
+      {
+        "gloss": "according to all",
+        "position": 3
+      },
+      {
+        "gloss": "that",
+        "position": 4
+      },
+      {
+        "gloss": "commanded",
+        "position": 5
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "Moses",
+        "position": 8
+      },
+      {
+        "gloss": "Thus",
+        "position": 9
+      },
+      {
+        "gloss": "they camped",
+        "position": 10
+      },
+      {
+        "gloss": "according to their banners",
+        "position": 11
+      },
+      {
+        "gloss": "and thus",
+        "position": 12
+      },
+      {
+        "gloss": "they set out",
+        "position": 13
+      },
+      {
+        "gloss": "a man",
+        "position": 14
+      },
+      {
+        "gloss": "according to his clans",
+        "position": 15
+      },
+      {
+        "gloss": "in accordance with",
+        "position": 16
+      },
+      {
+        "gloss": "the house of",
+        "position": 17
+      },
+      {
+        "gloss": "his fathers",
+        "position": 18
+      }
+    ],
+    "translation": "[And|0] [the sons of|1] [Israel|2] [did|0] [according to all|3] [that|4] [Yahweh|6] [commanded|5] {([object|7])} [Moses|8]. [Thus|9] [they camped|10] [according to their banners|11], [and thus|12] [they set out|13], [a man|14] [according to his clans|15], [in accordance with|16] [the house of|17] [his fathers|18]."
+  },
   "source": "ot",
   "verse": 34,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and they did",
+        "gloss": "And did",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqw3mp",
@@ -26,7 +107,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -90,7 +171,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "he had commanded",
+        "gloss": "commanded",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVpp3ms",
@@ -122,7 +203,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +235,7 @@
           "existing": "kwn",
           "word": 0
         },
-        "gloss": "so",
+        "gloss": "Thus",
         "language": "he",
         "lemma": "כֵּן",
         "morph": "HTm",
@@ -186,7 +267,7 @@
           "existing": "dgl",
           "word": 0
         },
-        "gloss": "to standards their",
+        "gloss": "according to their banners",
         "language": "he",
         "lemma": "דֶּגֶל",
         "morph": "HR/Ncmpc/Sp3mp",
@@ -202,7 +283,7 @@
           "existing": "kwn",
           "word": 0
         },
-        "gloss": "and so",
+        "gloss": "and thus",
         "language": "he",
         "lemma": "כֵּן",
         "morph": "HC/Tm",
@@ -234,7 +315,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "everyone",
+        "gloss": "a man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -250,7 +331,7 @@
           "existing": "xp7",
           "word": 0
         },
-        "gloss": "to clans his",
+        "gloss": "according to his clans",
         "language": "he",
         "lemma": "מִשְׁפָּחָה",
         "morph": "HR/Ncfpc/Sp3ms",
@@ -266,7 +347,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "in accordance with",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -298,7 +379,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "ancestors his",
+        "gloss": "his fathers",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmpc/Sp3ms",

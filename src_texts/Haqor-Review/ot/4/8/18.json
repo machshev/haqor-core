@@ -1,6 +1,43 @@
 {
   "book": 4,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I took",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the Levites",
+        "position": 2
+      },
+      {
+        "gloss": "instead of",
+        "position": 3
+      },
+      {
+        "gloss": "every",
+        "position": 4
+      },
+      {
+        "gloss": "firstborn",
+        "position": 5
+      },
+      {
+        "gloss": "among the sons of",
+        "position": 6
+      },
+      {
+        "gloss": "Israel",
+        "position": 7
+      }
+    ],
+    "translation": "[And I took|0] {([object|1])} [the Levites|2] [instead of|3] [every|4] [firstborn|5] [among the sons of|6] [Israel|7]."
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and I have taken",
+        "gloss": "And I took",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqw1cs",
@@ -26,7 +63,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +95,7 @@
           "existing": "t7t",
           "word": 0
         },
-        "gloss": "in place of",
+        "gloss": "instead of",
         "language": "he",
         "lemma": "תַּחַת",
         "morph": "HR",
@@ -106,7 +143,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "among the people of",
+        "gloss": "among the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HR/Ncmpc",

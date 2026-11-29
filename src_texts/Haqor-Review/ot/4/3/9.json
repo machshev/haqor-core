@@ -1,6 +1,59 @@
 {
   "book": 4,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you shall give",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the Levites",
+        "position": 2
+      },
+      {
+        "gloss": "to Aaron",
+        "position": 3
+      },
+      {
+        "gloss": "and to his sons",
+        "position": 4
+      },
+      {
+        "gloss": "are wholly",
+        "position": 5
+      },
+      {
+        "gloss": "given",
+        "position": 6
+      },
+      {
+        "gloss": "They",
+        "position": 7
+      },
+      {
+        "gloss": "to him",
+        "position": 8
+      },
+      {
+        "gloss": "from among",
+        "position": 9
+      },
+      {
+        "gloss": "the sons",
+        "position": 10
+      },
+      {
+        "gloss": "of Israel",
+        "position": 11
+      }
+    ],
+    "translation": "[And you shall give|0] {([object|1])} [the Levites|2] [to Aaron|3] [and to his sons|4]. [They|7] {[are|5]} [wholly|5] [given|6] [to him|8] [from among|9] [the sons|10] [of Israel|11]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and you will give",
+        "gloss": "And you shall give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqq2ms",
@@ -26,7 +79,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +127,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "and to sons his",
+        "gloss": "and to his sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HC/R/Ncmpc/Sp3ms",
@@ -90,7 +143,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "are assigned",
+        "gloss": "are wholly",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqsmpa",
@@ -106,7 +159,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "assigned",
+        "gloss": "given",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqsmpa",
@@ -122,7 +175,7 @@
           "existing": "hw2",
           "word": 2
         },
-        "gloss": "they",
+        "gloss": "They",
         "language": "he",
         "lemma": "הֵם",
         "morph": "HPp3mp",
@@ -154,7 +207,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "from with",
+        "gloss": "from among",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR/R",
@@ -170,7 +223,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "the sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -186,7 +239,7 @@
           "existing": "yiceraa2eel",
           "word": 0
         },
-        "gloss": "Israel",
+        "gloss": "of Israel",
         "language": "he",
         "lemma": "יִשְׂרָאֵל",
         "morph": "HNp",

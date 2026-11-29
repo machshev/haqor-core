@@ -1,6 +1,63 @@
 {
   "book": 4,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and he called",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the name",
+        "position": 2
+      },
+      {
+        "gloss": "of place",
+        "position": 3
+      },
+      {
+        "gloss": "that",
+        "position": 4
+      },
+      {
+        "gloss": "Kibroth",
+        "position": 5
+      },
+      {
+        "gloss": "Hattaavah",
+        "position": 6
+      },
+      {
+        "gloss": "because",
+        "position": 7
+      },
+      {
+        "gloss": "there",
+        "position": 8
+      },
+      {
+        "gloss": "they buried",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "the people",
+        "position": 11
+      },
+      {
+        "gloss": "who had desired",
+        "position": 12
+      }
+    ],
+    "translation": "[and he called|0] {([object|1])} [the name|2] [of|3] [that|4] [place|3] [Kibroth|5] [Hattaavah|6], [because|7] [there|8] [they buried|9] {([object|10])} [the people|11] [who had desired|12]."
+  },
   "source": "ot",
   "verse": 34,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "and someone called",
+        "gloss": "and he called",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HC/Vqw3ms",
@@ -26,7 +83,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +99,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "the name of",
+        "gloss": "the name",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HNcmsc",
@@ -58,7 +115,7 @@
           "existing": "qwm",
           "word": 1
         },
-        "gloss": "the place",
+        "gloss": "of place",
         "language": "he",
         "lemma": "מָקוֹם",
         "morph": "HTd/Ncmsa",
@@ -122,7 +179,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "because",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -170,7 +227,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -202,7 +259,7 @@
           "existing": "2wh",
           "word": 1
         },
-        "gloss": "who craved",
+        "gloss": "who had desired",
         "language": "he",
         "lemma": "אָוָה",
         "morph": "HTd/Vtrmpa",

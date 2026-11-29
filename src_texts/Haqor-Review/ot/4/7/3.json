@@ -1,6 +1,95 @@
 {
   "book": 4,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And they brought",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "their offering",
+        "position": 2
+      },
+      {
+        "gloss": "before",
+        "position": 3
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 4
+      },
+      {
+        "gloss": "six",
+        "position": 5
+      },
+      {
+        "gloss": "wagons",
+        "position": 6
+      },
+      {
+        "gloss": "covered",
+        "position": 7
+      },
+      {
+        "gloss": "and plus two",
+        "position": 8
+      },
+      {
+        "gloss": "ten",
+        "position": 9
+      },
+      {
+        "gloss": "cattle",
+        "position": 10
+      },
+      {
+        "gloss": "a wagon",
+        "position": 11
+      },
+      {
+        "gloss": "according to",
+        "position": 12
+      },
+      {
+        "gloss": "two",
+        "position": 13
+      },
+      {
+        "gloss": "of the leaders",
+        "position": 14
+      },
+      {
+        "gloss": "and an ox",
+        "position": 15
+      },
+      {
+        "gloss": "for one",
+        "position": 16
+      },
+      {
+        "gloss": "And they presented",
+        "position": 17
+      },
+      {
+        "gloss": "them",
+        "position": 18
+      },
+      {
+        "gloss": "before",
+        "position": 19
+      },
+      {
+        "gloss": "the Dwelling",
+        "position": 20
+      }
+    ],
+    "translation": "[And they brought|0] {([object|1])} [their offering|2] [before|3] [Yahweh|4], [six|5] [covered|7] [wagons|6] [and|8] [ten|9] [plus two|8] [cattle|10], [a wagon|11] [according to|12] [two|13] [of the leaders|14] [and an ox|15] [for one|16]. [And they presented|17] [them|18] [before|19] [the Dwelling|20]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and they brought",
+        "gloss": "And they brought",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vhw3mp",
@@ -26,7 +115,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +131,7 @@
           "existing": "qrb",
           "word": 2
         },
-        "gloss": "offering their",
+        "gloss": "their offering",
         "language": "he",
         "lemma": "קָרְבָּן",
         "morph": "HNcmsc/Sp3mp",
@@ -106,7 +195,7 @@
           "existing": "3gl",
           "word": 2
         },
-        "gloss": "carts of",
+        "gloss": "wagons",
         "language": "he",
         "lemma": "עֲגָלָה",
         "morph": "HNcfpc",
@@ -122,7 +211,7 @@
           "existing": "9bb",
           "word": 0
         },
-        "gloss": "covering",
+        "gloss": "covered",
         "language": "he",
         "lemma": "צָב",
         "morph": "HNcmsa",
@@ -138,7 +227,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "and two plus",
+        "gloss": "and plus two",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HC/Acmdc",
@@ -170,7 +259,7 @@
           "existing": "bqr",
           "word": 1
         },
-        "gloss": "oxen",
+        "gloss": "cattle",
         "language": "he",
         "lemma": "בָּקָר",
         "morph": "HNcbsa",
@@ -186,7 +275,7 @@
           "existing": "3gl",
           "word": 2
         },
-        "gloss": "a cart",
+        "gloss": "a wagon",
         "language": "he",
         "lemma": "עֲגָלָה",
         "morph": "HNcfsa",
@@ -202,7 +291,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "according to",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -218,7 +307,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "two of",
+        "gloss": "two",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HAcmdc",
@@ -234,7 +323,7 @@
           "existing": "nc2",
           "word": 1
         },
-        "gloss": "the leaders",
+        "gloss": "of the leaders",
         "language": "he",
         "lemma": "נָשִׂיא",
         "morph": "HTd/Ncmpa",
@@ -282,7 +371,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "and they brought near",
+        "gloss": "And they presented",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HC/Vhw3mp",
@@ -298,7 +387,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← them",
+        "gloss": "them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",
@@ -330,7 +419,7 @@
           "existing": "xkn",
           "word": 1
         },
-        "gloss": "the tabernacle",
+        "gloss": "the Dwelling",
         "language": "he",
         "lemma": "מִשְׁכָּן",
         "morph": "HTd/Ncmsa",

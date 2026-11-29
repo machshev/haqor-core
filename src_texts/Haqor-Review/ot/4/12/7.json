@@ -1,6 +1,43 @@
 {
   "book": 4,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Not",
+        "position": 0
+      },
+      {
+        "gloss": "so",
+        "position": 1
+      },
+      {
+        "gloss": "my servant",
+        "position": 2
+      },
+      {
+        "gloss": "Moses",
+        "position": 3
+      },
+      {
+        "gloss": "in all",
+        "position": 4
+      },
+      {
+        "gloss": "my house",
+        "position": 5
+      },
+      {
+        "gloss": "he is faithful",
+        "position": 6
+      },
+      {
+        "gloss": "he",
+        "position": 7
+      }
+    ],
+    "translation": "[Not|0] [so|1] [my servant|2] [Moses|3]; [in all|4] [my house|5] [he|7], [he is faithful|6]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "Not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -26,7 +63,7 @@
           "existing": "kwn",
           "word": 0
         },
-        "gloss": "thus",
+        "gloss": "so",
         "language": "he",
         "lemma": "כֵּן",
         "morph": "HD",
@@ -42,7 +79,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "servant my",
+        "gloss": "my servant",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmsc/Sp1cs",
@@ -90,7 +127,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "house my",
+        "gloss": "my house",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc/Sp1cs",
@@ -106,7 +143,7 @@
           "existing": "2mn",
           "word": 0
         },
-        "gloss": "is faithful",
+        "gloss": "he is faithful",
         "language": "he",
         "lemma": "אָמַן",
         "morph": "HVNrmsa",

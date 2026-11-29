@@ -1,6 +1,71 @@
 {
   "book": 4,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and said",
+        "position": 0
+      },
+      {
+        "gloss": "Aaron",
+        "position": 1
+      },
+      {
+        "gloss": "to",
+        "position": 2
+      },
+      {
+        "gloss": "Moses",
+        "position": 3
+      },
+      {
+        "gloss": "Please",
+        "position": 4
+      },
+      {
+        "gloss": "my lord",
+        "position": 5
+      },
+      {
+        "gloss": "not",
+        "position": 6
+      },
+      {
+        "gloss": "please",
+        "position": 7
+      },
+      {
+        "gloss": "do put",
+        "position": 8
+      },
+      {
+        "gloss": "upon us",
+        "position": 9
+      },
+      {
+        "gloss": "sin",
+        "position": 10
+      },
+      {
+        "gloss": "which",
+        "position": 11
+      },
+      {
+        "gloss": "we did foolishly",
+        "position": 12
+      },
+      {
+        "gloss": "and which",
+        "position": 13
+      },
+      {
+        "gloss": "we sinned",
+        "position": 14
+      }
+    ],
+    "translation": "[and|0] [Aaron|1] [said|0] [to|2] [Moses|3], “[Please|4], [my lord|5], [please|7] [do|8] [not|6] [put|8] [upon us|9] [sin|10] [which|11] [we did foolishly|12] [and which|13] [we sinned|14]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "and said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -74,7 +139,7 @@
           "existing": "byy",
           "word": 0
         },
-        "gloss": "pardon me",
+        "gloss": "Please",
         "language": "he",
         "lemma": "בִּי",
         "morph": "HTe",
@@ -90,7 +155,7 @@
           "existing": "2dn",
           "word": 0
         },
-        "gloss": "O lord my",
+        "gloss": "my lord",
         "language": "he",
         "lemma": "אָדוֹן",
         "morph": "HNcmsc/Sp1cs",
@@ -106,7 +171,7 @@
           "existing": "2ll",
           "word": 0
         },
-        "gloss": "do not",
+        "gloss": "not",
         "language": "he",
         "lemma": "אַל",
         "morph": "HTn",
@@ -138,7 +203,7 @@
           "existing": "xyt",
           "word": 0
         },
-        "gloss": "may put",
+        "gloss": "do put",
         "language": "he",
         "lemma": "שִׁית",
         "morph": "HVqj2ms",
@@ -154,7 +219,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on us",
+        "gloss": "upon us",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp1cp",
@@ -170,7 +235,7 @@
           "existing": "762",
           "word": 0
         },
-        "gloss": "the sin",
+        "gloss": "sin",
         "language": "he",
         "lemma": "חַטָּאת",
         "morph": "HNcfsa",
@@ -204,7 +269,7 @@
           },
           "word": 1
         },
-        "gloss": "we have acted foolishly",
+        "gloss": "we did foolishly",
         "language": "he",
         "lemma": "יָאַל",
         "morph": "HVNp1cp",
@@ -236,7 +301,7 @@
           "existing": "762",
           "word": 1
         },
-        "gloss": "we have sinned",
+        "gloss": "we sinned",
         "language": "he",
         "lemma": "חָטָא",
         "morph": "HVqp1cp",

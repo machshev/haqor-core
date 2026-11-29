@@ -1,6 +1,43 @@
 {
   "book": 4,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "This is",
+        "position": 0
+      },
+      {
+        "gloss": "the service",
+        "position": 1
+      },
+      {
+        "gloss": "of the sons",
+        "position": 2
+      },
+      {
+        "gloss": "of Kohath",
+        "position": 3
+      },
+      {
+        "gloss": "in the tent",
+        "position": 4
+      },
+      {
+        "gloss": "of meeting",
+        "position": 5
+      },
+      {
+        "gloss": "the holy",
+        "position": 6
+      },
+      {
+        "gloss": "of the holies",
+        "position": 7
+      }
+    ],
+    "translation": "[This|0] {[is|0]} [the service|1] [of the sons|2] [of Kohath|3] [in the tent|4] [of meeting|5], [the holy|6] [of the holies|7]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "This is",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HPdxfs",
@@ -26,7 +63,7 @@
           "existing": "3bd",
           "word": 2
         },
-        "gloss": "is the service of",
+        "gloss": "the service",
         "language": "he",
         "lemma": "עֲבֹדָה",
         "morph": "HNcfsc",
@@ -42,7 +79,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the descendants of",
+        "gloss": "of the sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -58,7 +95,7 @@
           "existing": "qehaat",
           "word": 0
         },
-        "gloss": "Kohath",
+        "gloss": "of Kohath",
         "language": "he",
         "lemma": "קְהָת",
         "morph": "HNp",
@@ -75,7 +112,7 @@
           "existing": "2hl",
           "word": 0
         },
-        "gloss": "in the tent of",
+        "gloss": "in the tent",
         "language": "he",
         "lemma": "אֹהֶל",
         "morph": "HR/Ncmsc",
@@ -91,7 +128,7 @@
           "existing": "y3d",
           "word": 0
         },
-        "gloss": "meeting",
+        "gloss": "of meeting",
         "language": "he",
         "lemma": "מוֹעֵד",
         "morph": "HNcmsa",
@@ -107,7 +144,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "the holy thing of",
+        "gloss": "the holy",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HNcmsc",
@@ -123,7 +160,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "the holy things",
+        "gloss": "of the holies",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HTd/Ncmpa",

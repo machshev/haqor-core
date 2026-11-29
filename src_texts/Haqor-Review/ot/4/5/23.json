@@ -1,6 +1,51 @@
 {
   "book": 4,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And shall write",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "curses",
+        "position": 2
+      },
+      {
+        "gloss": "these",
+        "position": 3
+      },
+      {
+        "gloss": "the priest",
+        "position": 4
+      },
+      {
+        "gloss": "in the book",
+        "position": 5
+      },
+      {
+        "gloss": "and he shall wipe them out",
+        "position": 6
+      },
+      {
+        "gloss": "into",
+        "position": 7
+      },
+      {
+        "gloss": "the water",
+        "position": 8
+      },
+      {
+        "gloss": "of bitterness",
+        "position": 9
+      }
+    ],
+    "translation": "[And|0] [the priest|4] [shall write|0] [these|3] {([object|1])} [curses|2] [in the book|5], [and he shall wipe|6] {[them|6]} [out|6] [into|7] [the water|8] [of bitterness|9]."
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "ktb",
           "word": 0
         },
-        "gloss": "and he will write",
+        "gloss": "And shall write",
         "language": "he",
         "lemma": "כָּתַב",
         "morph": "HC/Vqq3ms",
@@ -26,7 +71,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +87,7 @@
           "existing": "2lh",
           "word": 5
         },
-        "gloss": "the curses",
+        "gloss": "curses",
         "language": "he",
         "lemma": "אָלָה",
         "morph": "HTd/Ncfpa",
@@ -90,7 +135,7 @@
           "existing": "spr",
           "word": 0
         },
-        "gloss": "on the scroll",
+        "gloss": "in the book",
         "language": "he",
         "lemma": "סֵפֶר",
         "morph": "HRd/Ncmsa",
@@ -106,7 +151,7 @@
           "existing": "m7h",
           "word": 0
         },
-        "gloss": "and he will wipe them off",
+        "gloss": "and he shall wipe them out",
         "language": "he",
         "lemma": "מָחָה",
         "morph": "HC/Vqq3ms",
@@ -138,7 +183,7 @@
           "existing": "mym",
           "word": 0
         },
-        "gloss": "the waters of",
+        "gloss": "the water",
         "language": "he",
         "lemma": "מַיִם",
         "morph": "HNcmpc",
@@ -154,7 +199,7 @@
           "existing": "mrr",
           "word": 0
         },
-        "gloss": "bitter things",
+        "gloss": "of bitterness",
         "language": "he",
         "lemma": "מַר",
         "morph": "HTd/Aampa",

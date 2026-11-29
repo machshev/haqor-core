@@ -1,6 +1,67 @@
 {
   "book": 4,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he shall minister to",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "his brothers",
+        "position": 2
+      },
+      {
+        "gloss": "in the tent of",
+        "position": 3
+      },
+      {
+        "gloss": "meeting",
+        "position": 4
+      },
+      {
+        "gloss": "to help carry out",
+        "position": 5
+      },
+      {
+        "gloss": "their duties",
+        "position": 6
+      },
+      {
+        "gloss": "the work",
+        "position": 7
+      },
+      {
+        "gloss": "not",
+        "position": 8
+      },
+      {
+        "gloss": "but he shall perform",
+        "position": 9
+      },
+      {
+        "gloss": "Thus",
+        "position": 10
+      },
+      {
+        "gloss": "you shall do",
+        "position": 11
+      },
+      {
+        "gloss": "for the Levites",
+        "position": 12
+      },
+      {
+        "gloss": "concerning their duties",
+        "position": 13
+      }
+    ],
+    "translation": "[And he shall minister to|0] {([object|1])} [his brothers|2] [in the tent of|3] [meeting|4] [to help carry out|5] [their duties|6], [but he shall|9] [not|8] [perform|9] [the work|7]. [Thus|10] [you shall do|11] [for the Levites|12] [concerning their duties|13].”"
+  },
   "source": "ot",
   "verse": 26,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "xrt",
           "word": 0
         },
-        "gloss": "and he will serve",
+        "gloss": "And he shall minister to",
         "language": "he",
         "lemma": "שָׁרַת",
         "morph": "HC/Vpq3ms",
@@ -26,7 +87,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +103,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "brothers his",
+        "gloss": "his brothers",
         "language": "he",
         "lemma": "אָח",
         "morph": "HNcmpc/Sp3ms",
@@ -90,7 +151,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "by keeping",
+        "gloss": "to help carry out",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HR/Vqc",
@@ -106,7 +167,7 @@
           "existing": "xmr",
           "word": 1
         },
-        "gloss": "a duty",
+        "gloss": "their duties",
         "language": "he",
         "lemma": "מִשְׁמֶרֶת",
         "morph": "HNcfsa",
@@ -122,7 +183,7 @@
           "existing": "3bd",
           "word": 2
         },
-        "gloss": "and service",
+        "gloss": "the work",
         "language": "he",
         "lemma": "עֲבֹדָה",
         "morph": "HC/Ncfsa",
@@ -154,7 +215,7 @@
           "existing": "3bd",
           "word": 1
         },
-        "gloss": "he will serve",
+        "gloss": "but he shall perform",
         "language": "he",
         "lemma": "עָבַד",
         "morph": "HVqi3ms",
@@ -170,7 +231,7 @@
           "existing": "kkh",
           "word": 0
         },
-        "gloss": "thus",
+        "gloss": "Thus",
         "language": "he",
         "lemma": "כָּכָה",
         "morph": "HD",
@@ -186,7 +247,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "you will do",
+        "gloss": "you shall do",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqi2ms",
@@ -202,7 +263,7 @@
           "existing": "lwh",
           "word": 5
         },
-        "gloss": "to the Levites",
+        "gloss": "for the Levites",
         "language": "he",
         "lemma": "לֵוִי",
         "morph": "HRd/Ngmpa",
@@ -218,7 +279,7 @@
           "existing": "xmr",
           "word": 1
         },
-        "gloss": "in duties their",
+        "gloss": "concerning their duties",
         "language": "he",
         "lemma": "מִשְׁמֶרֶת",
         "morph": "HR/Ncfpc/Sp3mp",

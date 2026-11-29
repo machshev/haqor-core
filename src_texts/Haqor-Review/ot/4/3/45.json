@@ -1,6 +1,83 @@
 {
   "book": 4,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Take",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the Levites",
+        "position": 2
+      },
+      {
+        "gloss": "instead of",
+        "position": 3
+      },
+      {
+        "gloss": "every",
+        "position": 4
+      },
+      {
+        "gloss": "firstborn",
+        "position": 5
+      },
+      {
+        "gloss": "among the sons of",
+        "position": 6
+      },
+      {
+        "gloss": "Israel",
+        "position": 7
+      },
+      {
+        "gloss": "and",
+        "position": 8
+      },
+      {
+        "gloss": "the animal of",
+        "position": 9
+      },
+      {
+        "gloss": "the Levites",
+        "position": 10
+      },
+      {
+        "gloss": "instead of",
+        "position": 11
+      },
+      {
+        "gloss": "their livestock",
+        "position": 12
+      },
+      {
+        "gloss": "And shall be",
+        "position": 13
+      },
+      {
+        "gloss": "for me",
+        "position": 14
+      },
+      {
+        "gloss": "the Levites",
+        "position": 15
+      },
+      {
+        "gloss": "I am",
+        "position": 16
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 17
+      }
+    ],
+    "translation": "“[Take|0] {([object|1])} [the Levites|2] [instead of|3] [every|4] [firstborn|5] [among the sons of|6] [Israel|7], [and|8] [the animal of|9] [the Levites|10] [instead of|11] [their livestock|12]. [And|13] [the Levites|15] [shall be|13] [for me|14]—[I|16] {[am|16]} [Yahweh|17]."
+  },
   "source": "ot",
   "verse": 45,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "take",
+        "gloss": "Take",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVqv2ms",
@@ -26,7 +103,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +135,7 @@
           "existing": "t7t",
           "word": 0
         },
-        "gloss": "in place of",
+        "gloss": "instead of",
         "language": "he",
         "lemma": "תַּחַת",
         "morph": "HR",
@@ -106,7 +183,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "among the people of",
+        "gloss": "among the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HR/Ncmpc",
@@ -138,7 +215,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -154,7 +231,7 @@
           "existing": "bhm",
           "word": 0
         },
-        "gloss": "the livestock of",
+        "gloss": "the animal of",
         "language": "he",
         "lemma": "בְּהֵמָה",
         "morph": "HNcfsc",
@@ -186,7 +263,7 @@
           "existing": "t7t",
           "word": 0
         },
-        "gloss": "in place of",
+        "gloss": "instead of",
         "language": "he",
         "lemma": "תַּחַת",
         "morph": "HR",
@@ -202,7 +279,7 @@
           "existing": "bhm",
           "word": 0
         },
-        "gloss": "livestock their",
+        "gloss": "their livestock",
         "language": "he",
         "lemma": "בְּהֵמָה",
         "morph": "HNcfsc/Sp3mp",
@@ -218,7 +295,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and they will belong",
+        "gloss": "And shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqq3cp",
@@ -234,7 +311,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to me",
+        "gloss": "for me",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp1cs",
@@ -266,7 +343,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "I",
+        "gloss": "I am",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HPp1cs",
@@ -282,7 +359,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "am Yahweh",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",

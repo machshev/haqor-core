@@ -1,6 +1,63 @@
 {
   "book": 4,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For his father",
+        "position": 0
+      },
+      {
+        "gloss": "and for his mother",
+        "position": 1
+      },
+      {
+        "gloss": "for his brother",
+        "position": 2
+      },
+      {
+        "gloss": "and for his sister",
+        "position": 3
+      },
+      {
+        "gloss": "not",
+        "position": 4
+      },
+      {
+        "gloss": "he shall make himself unclean",
+        "position": 5
+      },
+      {
+        "gloss": "for them",
+        "position": 6
+      },
+      {
+        "gloss": "in their death",
+        "position": 7
+      },
+      {
+        "gloss": "because",
+        "position": 8
+      },
+      {
+        "gloss": "the separation",
+        "position": 9
+      },
+      {
+        "gloss": "of his God",
+        "position": 10
+      },
+      {
+        "gloss": "is upon",
+        "position": 11
+      },
+      {
+        "gloss": "his head",
+        "position": 12
+      }
+    ],
+    "translation": "[For his father|0] [and for his mother|1], [for his brother|2] [and for his sister|3], [he shall|5] [not|4] [make himself unclean|5] [for them|6] [in their death|7], [because|8] [the separation|9] [of his God|10] {[is|11]} [upon|11] [his head|12]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "for father his",
+        "gloss": "For his father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -26,7 +83,7 @@
           "existing": "2mm",
           "word": 1
         },
-        "gloss": "and for mother his",
+        "gloss": "and for his mother",
         "language": "he",
         "lemma": "אֵם",
         "morph": "HC/R/Ncfsc/Sp3ms",
@@ -42,7 +99,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "for brother his",
+        "gloss": "for his brother",
         "language": "he",
         "lemma": "אָח",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -58,7 +115,7 @@
           "existing": "27h",
           "word": 1
         },
-        "gloss": "and for sister his",
+        "gloss": "and for his sister",
         "language": "he",
         "lemma": "אָחוֹת",
         "morph": "HC/R/Ncfsc/Sp3ms",
@@ -90,7 +147,7 @@
           "existing": "6m2",
           "word": 0
         },
-        "gloss": "he will make himself unclean",
+        "gloss": "he shall make himself unclean",
         "language": "he",
         "lemma": "טָמֵא",
         "morph": "HVti3ms",
@@ -122,7 +179,7 @@
           "existing": "mwt",
           "word": 1
         },
-        "gloss": "by death their",
+        "gloss": "in their death",
         "language": "he",
         "lemma": "מָוֶת",
         "morph": "HR/Ncmsc/Sp3mp",
@@ -138,7 +195,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "because",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -154,7 +211,7 @@
           "existing": "nzr",
           "word": 1
         },
-        "gloss": "the Nazirite vow of",
+        "gloss": "the separation",
         "language": "he",
         "lemma": "נֵזֶר",
         "morph": "HNcmsc",
@@ -170,7 +227,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God his",
+        "gloss": "of his God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp3ms",
@@ -186,7 +243,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "is on",
+        "gloss": "is upon",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -202,7 +259,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "head his",
+        "gloss": "his head",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HNcmsc/Sp3ms",

@@ -1,6 +1,103 @@
 {
   "book": 4,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he shall make her drink",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the water",
+        "position": 2
+      },
+      {
+        "gloss": "And it will happen",
+        "position": 3
+      },
+      {
+        "gloss": "if",
+        "position": 4
+      },
+      {
+        "gloss": "she was made unclean",
+        "position": 5
+      },
+      {
+        "gloss": "and was unfaithful",
+        "position": 6
+      },
+      {
+        "gloss": "in unfaithfulness",
+        "position": 7
+      },
+      {
+        "gloss": "against her husband",
+        "position": 8
+      },
+      {
+        "gloss": "then will go",
+        "position": 9
+      },
+      {
+        "gloss": "in her",
+        "position": 10
+      },
+      {
+        "gloss": "the water",
+        "position": 11
+      },
+      {
+        "gloss": "that brings a curse",
+        "position": 12
+      },
+      {
+        "gloss": "to bitterness",
+        "position": 13
+      },
+      {
+        "gloss": "and will swell",
+        "position": 14
+      },
+      {
+        "gloss": "her belly",
+        "position": 15
+      },
+      {
+        "gloss": "and will fall",
+        "position": 16
+      },
+      {
+        "gloss": "her thigh",
+        "position": 17
+      },
+      {
+        "gloss": "and will become",
+        "position": 18
+      },
+      {
+        "gloss": "the woman",
+        "position": 19
+      },
+      {
+        "gloss": "a curse",
+        "position": 20
+      },
+      {
+        "gloss": "in the midst",
+        "position": 21
+      },
+      {
+        "gloss": "of her people",
+        "position": 22
+      }
+    ],
+    "translation": "[And he shall make her drink|0] {([object|1])} [the water|2]. [And it will happen|3], [if|4] [she was made unclean|5] [and was unfaithful|6] {[in|7]} [unfaithfulness|7] [against her husband|8], [then|9] [the water|11] [that brings a curse|12] [to bitterness|13] [will go|9] [in her|10], [and|14] [her belly|15] [will swell|14] [and|16] [her thigh|17] [will fall|16], [and|18] [the woman|19] [will become|18] [a curse|20] [in the midst|21] [of her people|22]."
+  },
   "source": "ot",
   "verse": 27,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "xqh",
           "word": 0
         },
-        "gloss": "and he will make drink her",
+        "gloss": "And he shall make her drink",
         "language": "he",
         "lemma": "שָׁקָה",
         "morph": "HC/Vhq3ms/Sp3fs",
@@ -26,7 +123,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +139,7 @@
           "existing": "mym",
           "word": 0
         },
-        "gloss": "the waters",
+        "gloss": "the water",
         "language": "he",
         "lemma": "מַיִם",
         "morph": "HTd/Ncmpa",
@@ -58,7 +155,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and she will be",
+        "gloss": "And it will happen",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqq3fs",
@@ -90,7 +187,7 @@
           "existing": "6m2",
           "word": 0
         },
-        "gloss": "she has made herself unclean",
+        "gloss": "she was made unclean",
         "language": "he",
         "lemma": "טָמֵא",
         "morph": "HVNp3fs",
@@ -106,7 +203,7 @@
           "existing": "m3l",
           "word": 2
         },
-        "gloss": "and she has acted unfaithfully",
+        "gloss": "and was unfaithful",
         "language": "he",
         "lemma": "מָעַל",
         "morph": "HC/Vqw3fs",
@@ -122,7 +219,7 @@
           "existing": "m3l",
           "word": 1
         },
-        "gloss": "unfaithfulness",
+        "gloss": "in unfaithfulness",
         "language": "he",
         "lemma": "מַעַל",
         "morph": "HNcmsa",
@@ -138,7 +235,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "against husband her",
+        "gloss": "against her husband",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HR/Ncmsc/Sp3fs",
@@ -154,7 +251,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and they will go",
+        "gloss": "then will go",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqq3cp",
@@ -186,7 +283,7 @@
           "existing": "mym",
           "word": 0
         },
-        "gloss": "the waters",
+        "gloss": "the water",
         "language": "he",
         "lemma": "מַיִם",
         "morph": "HTd/Ncmpa",
@@ -202,7 +299,7 @@
           "existing": "2rr",
           "word": 0
         },
-        "gloss": "which bring a curse",
+        "gloss": "that brings a curse",
         "language": "he",
         "lemma": "אָרַר",
         "morph": "HTd/Vprmpa",
@@ -218,7 +315,7 @@
           "existing": "mrr",
           "word": 0
         },
-        "gloss": "to bitter things",
+        "gloss": "to bitterness",
         "language": "he",
         "lemma": "מַר",
         "morph": "HR/Aampa",
@@ -236,7 +333,7 @@
           },
           "word": 1
         },
-        "gloss": "and it will swell",
+        "gloss": "and will swell",
         "language": "he",
         "lemma": "צָבָה",
         "morph": "HC/Vqq3fs",
@@ -252,7 +349,7 @@
           "existing": "b6n",
           "word": 0
         },
-        "gloss": "belly her",
+        "gloss": "her belly",
         "language": "he",
         "lemma": "בֶּטֶן",
         "morph": "HNcfsc/Sp3fs",
@@ -268,7 +365,7 @@
           "existing": "npl",
           "word": 0
         },
-        "gloss": "and it will fall",
+        "gloss": "and will fall",
         "language": "he",
         "lemma": "נָפַל",
         "morph": "HC/Vqq3fs",
@@ -284,7 +381,7 @@
           "existing": "yrk",
           "word": 0
         },
-        "gloss": "thigh her",
+        "gloss": "her thigh",
         "language": "he",
         "lemma": "יָרֵךְ",
         "morph": "HNcfsc/Sp3fs",
@@ -300,7 +397,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and she will become",
+        "gloss": "and will become",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqq3fs",
@@ -348,7 +445,7 @@
           "existing": "qrb",
           "word": 1
         },
-        "gloss": "in the midst of",
+        "gloss": "in the midst",
         "language": "he",
         "lemma": "קֶרֶב",
         "morph": "HR/Ncmsc",
@@ -364,7 +461,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people her",
+        "gloss": "of her people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsc/Sp3fs",

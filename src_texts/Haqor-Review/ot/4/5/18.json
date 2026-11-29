@@ -1,6 +1,111 @@
 {
   "book": 4,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And shall stand",
+        "position": 0
+      },
+      {
+        "gloss": "the priest",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the woman",
+        "position": 3
+      },
+      {
+        "gloss": "before",
+        "position": 4
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 5
+      },
+      {
+        "gloss": "and he shall loose",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "the head",
+        "position": 8
+      },
+      {
+        "gloss": "of the woman",
+        "position": 9
+      },
+      {
+        "gloss": "and he shall put",
+        "position": 10
+      },
+      {
+        "gloss": "on",
+        "position": 11
+      },
+      {
+        "gloss": "her palm",
+        "position": 12
+      },
+      {
+        "gloss": "object",
+        "position": 13
+      },
+      {
+        "gloss": "the grain offering",
+        "position": 14
+      },
+      {
+        "gloss": "of memorial",
+        "position": 15
+      },
+      {
+        "gloss": "a grain offering",
+        "position": 16
+      },
+      {
+        "gloss": "of jealousy",
+        "position": 17
+      },
+      {
+        "gloss": "It is",
+        "position": 18
+      },
+      {
+        "gloss": "And in the hand",
+        "position": 19
+      },
+      {
+        "gloss": "of the priest",
+        "position": 20
+      },
+      {
+        "gloss": "shall be",
+        "position": 21
+      },
+      {
+        "gloss": "the water",
+        "position": 22
+      },
+      {
+        "gloss": "of bitterness",
+        "position": 23
+      },
+      {
+        "gloss": "that brings a curse",
+        "position": 24
+      }
+    ],
+    "translation": "[And|0] [the priest|1] [shall stand|0] {([object|2])} [the woman|3] [before|4] [Yahweh|5], [and he shall loose|6] {([object|7])} [the head|8] [of the woman|9], [and he shall put|10] [on|11] [her palm|12] {([object|13])} [the grain offering|14] [of memorial|15]. [It|18] {[is|18]} [a grain offering|16] [of jealousy|17]. [And in the hand|19] [of the priest|20] [shall be|21] [the water|22] [of bitterness|23] [that brings a curse|24]."
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,7 +115,7 @@
           "existing": "3md",
           "word": 0
         },
-        "gloss": "and he will make stand",
+        "gloss": "And shall stand",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HC/Vhq3ms",
@@ -42,7 +147,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +211,7 @@
           "existing": "pr3",
           "word": 0
         },
-        "gloss": "and he will let loose",
+        "gloss": "and he shall loose",
         "language": "he",
         "lemma": "פָּרַע",
         "morph": "HC/Vqq3ms",
@@ -122,7 +227,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +243,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "the head of",
+        "gloss": "the head",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HNcmsc",
@@ -154,7 +259,7 @@
           "existing": "2nx",
           "word": 0
         },
-        "gloss": "the woman",
+        "gloss": "of the woman",
         "language": "he",
         "lemma": "אִשָּׁה",
         "morph": "HTd/Ncfsa",
@@ -170,7 +275,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and he will put",
+        "gloss": "and he shall put",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqq3ms",
@@ -202,7 +307,7 @@
           "existing": "kpp",
           "word": 0
         },
-        "gloss": "hands her",
+        "gloss": "her palm",
         "language": "he",
         "lemma": "כַּף",
         "morph": "HNcfdc/Sp3fs",
@@ -218,7 +323,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -234,7 +339,7 @@
           "existing": "mn7",
           "word": 0
         },
-        "gloss": "the grain offering of",
+        "gloss": "the grain offering",
         "language": "he",
         "lemma": "מִנְחָה",
         "morph": "HNcfsc",
@@ -250,7 +355,7 @@
           "existing": "zkr",
           "word": 3
         },
-        "gloss": "remembrance",
+        "gloss": "of memorial",
         "language": "he",
         "lemma": "זִכָּרוֹן",
         "morph": "HTd/Ncmsa",
@@ -266,7 +371,7 @@
           "existing": "mn7",
           "word": 0
         },
-        "gloss": "is a grain offering of",
+        "gloss": "a grain offering",
         "language": "he",
         "lemma": "מִנְחָה",
         "morph": "HNcfsc",
@@ -282,7 +387,7 @@
           "existing": "qn2",
           "word": 0
         },
-        "gloss": "jealousi",
+        "gloss": "of jealousy",
         "language": "he",
         "lemma": "קִנְאָה",
         "morph": "HNcfpa",
@@ -298,7 +403,7 @@
           "existing": "hw2",
           "word": 1
         },
-        "gloss": "it",
+        "gloss": "It is",
         "language": "he",
         "lemma": "הִיא",
         "morph": "HPp3fs",
@@ -314,7 +419,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "and in the hand of",
+        "gloss": "And in the hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HC/R/Ncbsc",
@@ -330,7 +435,7 @@
           "existing": "khn",
           "word": 0
         },
-        "gloss": "the priest",
+        "gloss": "of the priest",
         "language": "he",
         "lemma": "כֹּהֵן",
         "morph": "HTd/Ncmsa",
@@ -346,7 +451,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "they will be",
+        "gloss": "shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3mp",
@@ -362,7 +467,7 @@
           "existing": "mym",
           "word": 0
         },
-        "gloss": "the waters of",
+        "gloss": "the water",
         "language": "he",
         "lemma": "מַיִם",
         "morph": "HNcmpc",
@@ -378,7 +483,7 @@
           "existing": "mrr",
           "word": 0
         },
-        "gloss": "bitter things",
+        "gloss": "of bitterness",
         "language": "he",
         "lemma": "מַר",
         "morph": "HTd/Aampa",
@@ -394,7 +499,7 @@
           "existing": "2rr",
           "word": 0
         },
-        "gloss": "which bring a curse",
+        "gloss": "that brings a curse",
         "language": "he",
         "lemma": "אָרַר",
         "morph": "HTd/Vprmpa",

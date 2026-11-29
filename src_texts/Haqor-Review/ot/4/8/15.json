@@ -1,6 +1,63 @@
 {
   "book": 4,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And after",
+        "position": 0
+      },
+      {
+        "gloss": "that",
+        "position": 1
+      },
+      {
+        "gloss": "shall go",
+        "position": 2
+      },
+      {
+        "gloss": "the Levites",
+        "position": 3
+      },
+      {
+        "gloss": "to serve",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "the tent of",
+        "position": 6
+      },
+      {
+        "gloss": "meeting",
+        "position": 7
+      },
+      {
+        "gloss": "and you shall cleanse",
+        "position": 8
+      },
+      {
+        "gloss": "them",
+        "position": 9
+      },
+      {
+        "gloss": "and you shall raise",
+        "position": 10
+      },
+      {
+        "gloss": "them",
+        "position": 11
+      },
+      {
+        "gloss": "as a raised offering",
+        "position": 12
+      }
+    ],
+    "translation": "[And after|0] [that|1] [the Levites|3] [shall go|2] [to serve|4] {([object|5])} [the tent of|6] [meeting|7], [and you shall cleanse|8] [them|9] [and you shall raise|10] [them|11] {[as|12]} [a raised offering|12]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "27r",
           "word": 0
         },
-        "gloss": "and after",
+        "gloss": "And after",
         "language": "he",
         "lemma": "אַחַר",
         "morph": "HC/R",
@@ -26,7 +83,7 @@
           "existing": "kwn",
           "word": 0
         },
-        "gloss": "thus",
+        "gloss": "that",
         "language": "he",
         "lemma": "כֵּן",
         "morph": "HD",
@@ -42,7 +99,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "they will go",
+        "gloss": "shall go",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqi3mp",
@@ -90,7 +147,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +195,7 @@
           "existing": "6hr",
           "word": 0
         },
-        "gloss": "and you will purify",
+        "gloss": "and you shall cleanse",
         "language": "he",
         "lemma": "טָהֵר",
         "morph": "HC/Vpq2ms",
@@ -154,7 +211,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← them",
+        "gloss": "them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",
@@ -170,7 +227,7 @@
           "existing": "nwp",
           "word": 0
         },
-        "gloss": "and you will wave",
+        "gloss": "and you shall raise",
         "language": "he",
         "lemma": "נוּף",
         "morph": "HC/Vhq2ms",
@@ -186,7 +243,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← them",
+        "gloss": "them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",
@@ -202,7 +259,7 @@
           "existing": "nwp",
           "word": 1
         },
-        "gloss": "a wave-offering",
+        "gloss": "as a raised offering",
         "language": "he",
         "lemma": "תְּנוּפָה",
         "morph": "HNcfsa",

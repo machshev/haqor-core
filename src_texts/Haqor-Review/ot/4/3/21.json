@@ -1,6 +1,47 @@
 {
   "book": 4,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Of Gershon",
+        "position": 0
+      },
+      {
+        "gloss": "were the clan of",
+        "position": 1
+      },
+      {
+        "gloss": "the Libnite",
+        "position": 2
+      },
+      {
+        "gloss": "and the clan of",
+        "position": 3
+      },
+      {
+        "gloss": "the Shimeite",
+        "position": 4
+      },
+      {
+        "gloss": "These are",
+        "position": 5
+      },
+      {
+        "gloss": "they",
+        "position": 6
+      },
+      {
+        "gloss": "the clans of",
+        "position": 7
+      },
+      {
+        "gloss": "the Gershonite",
+        "position": 8
+      }
+    ],
+    "translation": "[Of Gershon|0] {[were|1]} [the clan of|1] [the Libnite|2] [and the clan of|3] [the Shimeite|4]. [These|5] {[are|5]} [they|6], [the clans of|7] [the Gershonite|8]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "ggeerexwon",
           "word": 0
         },
-        "gloss": "belonged to Gershon",
+        "gloss": "Of Gershon",
         "language": "he",
         "lemma": "גֵּרְשׁוֹן",
         "morph": "HR/Np",
@@ -26,7 +67,7 @@
           "existing": "xp7",
           "word": 0
         },
-        "gloss": "the clan of",
+        "gloss": "were the clan of",
         "language": "he",
         "lemma": "מִשְׁפָּחָה",
         "morph": "HNcfsc",
@@ -42,7 +83,7 @@
           "existing": "lbn",
           "word": 12
         },
-        "gloss": "the Libnites",
+        "gloss": "the Libnite",
         "language": "he",
         "lemma": "לִבְנִי",
         "morph": "HTd/Ngmsa",
@@ -76,7 +117,7 @@
           },
           "word": 0
         },
-        "gloss": "the Shimeites",
+        "gloss": "the Shimeite",
         "language": "he",
         "lemma": "שִׁמְעִי",
         "morph": "HTd/Ngmsa",
@@ -92,7 +133,7 @@
           "existing": "2lh",
           "word": 2
         },
-        "gloss": "these",
+        "gloss": "These are",
         "language": "he",
         "lemma": "אֵלֶּה",
         "morph": "HPdxcp",
@@ -124,7 +165,7 @@
           "existing": "xp7",
           "word": 0
         },
-        "gloss": "were the clans of",
+        "gloss": "the clans of",
         "language": "he",
         "lemma": "מִשְׁפָּחָה",
         "morph": "HNcfpc",
@@ -140,7 +181,7 @@
           "existing": "ggeerexwon",
           "word": 0
         },
-        "gloss": "the Gershonites",
+        "gloss": "the Gershonite",
         "language": "he",
         "lemma": "גֵּרְשׁוֹן",
         "morph": "HTd/Ngmsa",

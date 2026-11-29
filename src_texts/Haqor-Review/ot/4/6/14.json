@@ -1,6 +1,91 @@
 {
   "book": 4,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and he shall present",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "his offering",
+        "position": 2
+      },
+      {
+        "gloss": "to Yahweh",
+        "position": 3
+      },
+      {
+        "gloss": "male lamb",
+        "position": 4
+      },
+      {
+        "gloss": "old",
+        "position": 5
+      },
+      {
+        "gloss": "a year",
+        "position": 6
+      },
+      {
+        "gloss": "unblemished",
+        "position": 7
+      },
+      {
+        "gloss": "one",
+        "position": 8
+      },
+      {
+        "gloss": "for a burnt offering",
+        "position": 9
+      },
+      {
+        "gloss": "and female lamb",
+        "position": 10
+      },
+      {
+        "gloss": "one",
+        "position": 11
+      },
+      {
+        "gloss": "old",
+        "position": 12
+      },
+      {
+        "gloss": "a year",
+        "position": 13
+      },
+      {
+        "gloss": "unblemished",
+        "position": 14
+      },
+      {
+        "gloss": "for a sin offering",
+        "position": 15
+      },
+      {
+        "gloss": "and ram",
+        "position": 16
+      },
+      {
+        "gloss": "one",
+        "position": 17
+      },
+      {
+        "gloss": "unblemished",
+        "position": 18
+      },
+      {
+        "gloss": "for a peace offering",
+        "position": 19
+      }
+    ],
+    "translation": "[and he shall present|0] {([object|1])} [his offering|2] [to Yahweh|3]: [one|8] [unblemished|7] [male lamb|4], [a year|6] [old|5], [for a burnt offering|9]; [and|10] [one|11] [unblemished|14] [female lamb|10], [a year|13] [old|12], [for a sin offering|15]; [and|16] [one|17] [unblemished|18] [ram|16] [for a peace offering|19];"
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "and he will bring near",
+        "gloss": "and he shall present",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HC/Vhq3ms",
@@ -26,7 +111,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +127,7 @@
           "existing": "qrb",
           "word": 2
         },
-        "gloss": "offering his",
+        "gloss": "his offering",
         "language": "he",
         "lemma": "קָרְבָּן",
         "morph": "HNcmsc/Sp3ms",
@@ -74,7 +159,7 @@
           "existing": "kbc",
           "word": 0
         },
-        "gloss": "a lamb",
+        "gloss": "male lamb",
         "language": "he",
         "lemma": "כֶּבֶשׂ",
         "morph": "HNcmsa",
@@ -90,7 +175,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the son of",
+        "gloss": "old",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -106,7 +191,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "year its",
+        "gloss": "a year",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HNcfsc/Sp3ms",
@@ -154,7 +239,7 @@
           "existing": "3lh",
           "word": 2
         },
-        "gloss": "to a burnt offering",
+        "gloss": "for a burnt offering",
         "language": "he",
         "lemma": "עֹלָה",
         "morph": "HR/Ncfsa",
@@ -170,7 +255,7 @@
           "existing": "kbc",
           "word": 2
         },
-        "gloss": "and a ewe-lamb",
+        "gloss": "and female lamb",
         "language": "he",
         "lemma": "כִּבְשָׂה",
         "morph": "HC/Ncfsa",
@@ -202,7 +287,7 @@
           "existing": "bnh",
           "word": 1
         },
-        "gloss": "the daughter of",
+        "gloss": "old",
         "language": "he",
         "lemma": "בַּת",
         "morph": "HNcfsc",
@@ -218,7 +303,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "year its",
+        "gloss": "a year",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HNcfsc/Sp3fs",
@@ -250,7 +335,7 @@
           "existing": "762",
           "word": 0
         },
-        "gloss": "to a sin offering",
+        "gloss": "for a sin offering",
         "language": "he",
         "lemma": "חַטָּאת",
         "morph": "HR/Ncfsa",
@@ -266,7 +351,7 @@
           "existing": "2wl",
           "word": 0
         },
-        "gloss": "and a ram",
+        "gloss": "and ram",
         "language": "he",
         "lemma": "אַיִל",
         "morph": "HC/Ncmsa",
@@ -314,7 +399,7 @@
           "existing": "xlm",
           "word": 2
         },
-        "gloss": "to a peace offering",
+        "gloss": "for a peace offering",
         "language": "he",
         "lemma": "שֶׁלֶם",
         "morph": "HR/Ncmpa",

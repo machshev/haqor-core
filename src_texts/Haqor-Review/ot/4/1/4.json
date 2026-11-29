@@ -1,6 +1,51 @@
 {
   "book": 4,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And with you",
+        "position": 0
+      },
+      {
+        "gloss": "will be",
+        "position": 1
+      },
+      {
+        "gloss": "one",
+        "position": 2
+      },
+      {
+        "gloss": "man",
+        "position": 3
+      },
+      {
+        "gloss": "from each tribe",
+        "position": 4
+      },
+      {
+        "gloss": "Each man",
+        "position": 5
+      },
+      {
+        "gloss": "the head",
+        "position": 6
+      },
+      {
+        "gloss": "household",
+        "position": 7
+      },
+      {
+        "gloss": "of his ancestral",
+        "position": 8
+      },
+      {
+        "gloss": "is himself",
+        "position": 9
+      }
+    ],
+    "translation": "[And with you|0] [will be|1] [one|2] [man|3] [from each tribe|4]. [Each man|5] {[is|9]} [himself|9] [the head|6] [of his ancestral|8] [household|7]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "and with you",
+        "gloss": "And with you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/R/Sp2mp",
@@ -26,7 +71,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "they will be",
+        "gloss": "will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3mp",
@@ -42,7 +87,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "a man",
+        "gloss": "one",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -58,7 +103,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "a man",
+        "gloss": "man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -74,7 +119,7 @@
           "existing": "n6h",
           "word": 0
         },
-        "gloss": "to the tribe",
+        "gloss": "from each tribe",
         "language": "he",
         "lemma": "מַטֶּה",
         "morph": "HRd/Ncmsa",
@@ -90,7 +135,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "a man",
+        "gloss": "Each man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -106,7 +151,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "is the head",
+        "gloss": "the head",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HNcmsa",
@@ -122,7 +167,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "of the house of",
+        "gloss": "household",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HR/Ncmsc",
@@ -138,7 +183,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "ancestors his",
+        "gloss": "of his ancestral",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmpc/Sp3ms",
@@ -154,7 +199,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he",
+        "gloss": "is himself",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",

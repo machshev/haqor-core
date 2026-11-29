@@ -1,6 +1,43 @@
 {
   "book": 4,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "just as",
+        "position": 0
+      },
+      {
+        "gloss": "had commanded",
+        "position": 1
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "Moses",
+        "position": 4
+      },
+      {
+        "gloss": "And he counted them",
+        "position": 5
+      },
+      {
+        "gloss": "in the wilderness",
+        "position": 6
+      },
+      {
+        "gloss": "of Sinai",
+        "position": 7
+      }
+    ],
+    "translation": "[just as|0] [Yahweh|2] [had commanded|1] {([object|3])} [Moses|4]. [And he counted them|5] [in the wilderness|6] [of Sinai|7]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -26,7 +63,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "he had commanded",
+        "gloss": "had commanded",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVpp3ms",
@@ -58,7 +95,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +127,7 @@
           "existing": "pqd",
           "word": 0
         },
-        "gloss": "and he enrolled them",
+        "gloss": "And he counted them",
         "language": "he",
         "lemma": "פָּקַד",
         "morph": "HC/Vqw3ms/Sp3mp",
@@ -106,7 +143,7 @@
           "existing": "dbr",
           "word": 2
         },
-        "gloss": "in the wilderness of",
+        "gloss": "in the wilderness",
         "language": "he",
         "lemma": "מִדְבָּר",
         "morph": "HR/Ncmsc",
@@ -122,7 +159,7 @@
           "existing": "siynay",
           "word": 0
         },
-        "gloss": "Sinai",
+        "gloss": "of Sinai",
         "language": "he",
         "lemma": "סִינַי",
         "morph": "HNp",

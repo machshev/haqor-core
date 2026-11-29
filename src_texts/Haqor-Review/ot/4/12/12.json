@@ -1,6 +1,55 @@
 {
   "book": 4,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "not",
+        "position": 0
+      },
+      {
+        "gloss": "May",
+        "position": 1
+      },
+      {
+        "gloss": "she be",
+        "position": 2
+      },
+      {
+        "gloss": "like the one having died",
+        "position": 3
+      },
+      {
+        "gloss": "who",
+        "position": 4
+      },
+      {
+        "gloss": "when he comes out",
+        "position": 5
+      },
+      {
+        "gloss": "from the womb",
+        "position": 6
+      },
+      {
+        "gloss": "of his mother",
+        "position": 7
+      },
+      {
+        "gloss": "then was eaten",
+        "position": 8
+      },
+      {
+        "gloss": "half",
+        "position": 9
+      },
+      {
+        "gloss": "of his flesh",
+        "position": 10
+      }
+    ],
+    "translation": "[May|1] [she|2] [not|0] [be|2] [like the one having died|3], [who|4], [when he comes out|5] [from the womb|6] [of his mother|7], [then|8] [half|9] [of his flesh|10] [was eaten|8].”"
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "2ll",
           "word": 0
         },
-        "gloss": "may not",
+        "gloss": "not",
         "language": "he",
         "lemma": "אַל",
         "morph": "HTn",
@@ -26,7 +75,7 @@
           "existing": "n2",
           "word": 0
         },
-        "gloss": "please",
+        "gloss": "May",
         "language": "he",
         "lemma": "נָא",
         "morph": "HTe",
@@ -58,7 +107,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "like dead person",
+        "gloss": "like the one having died",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HRd/Vqrmsa",
@@ -74,7 +123,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "whom",
+        "gloss": "who",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -90,7 +139,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "when came forth he",
+        "gloss": "when he comes out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HR/Vqc/Sp3ms",
@@ -106,7 +155,7 @@
           "existing": "r7m",
           "word": 0
         },
-        "gloss": "from the womb of",
+        "gloss": "from the womb",
         "language": "he",
         "lemma": "רֶחֶם",
         "morph": "HR/Ncmsc",
@@ -122,7 +171,7 @@
           "existing": "2mm",
           "word": 1
         },
-        "gloss": "mother his",
+        "gloss": "of his mother",
         "language": "he",
         "lemma": "אֵם",
         "morph": "HNcfsc/Sp3ms",
@@ -138,7 +187,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "and it was eaten",
+        "gloss": "then was eaten",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HC/VNw3ms",
@@ -154,7 +203,7 @@
           "existing": "79h",
           "word": 0
         },
-        "gloss": "half of",
+        "gloss": "half",
         "language": "he",
         "lemma": "חֲצִי",
         "morph": "HNcmsc",
@@ -170,7 +219,7 @@
           "existing": "bcr",
           "word": 0
         },
-        "gloss": "flesh his",
+        "gloss": "of his flesh",
         "language": "he",
         "lemma": "בָּשָׂר",
         "morph": "HNcmsc/Sp3ms",

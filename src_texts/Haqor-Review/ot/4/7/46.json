@@ -1,6 +1,27 @@
 {
   "book": 4,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "male",
+        "position": 0
+      },
+      {
+        "gloss": "goat",
+        "position": 1
+      },
+      {
+        "gloss": "one",
+        "position": 2
+      },
+      {
+        "gloss": "for a sin offering",
+        "position": 3
+      }
+    ],
+    "translation": "[one|2] [male|0] [goat|1] [for a sin offering|3],"
+  },
   "source": "ot",
   "verse": 46,
   "words": [
@@ -10,7 +31,7 @@
           "existing": "c3r",
           "word": 0
         },
-        "gloss": "a male goat of",
+        "gloss": "male",
         "language": "he",
         "lemma": "שָׂעִיר",
         "morph": "HNcmsc",
@@ -26,7 +47,7 @@
           "existing": "3nz",
           "word": 0
         },
-        "gloss": "goats",
+        "gloss": "goat",
         "language": "he",
         "lemma": "עֵז",
         "morph": "HNcfpa",
@@ -58,7 +79,7 @@
           "existing": "762",
           "word": 0
         },
-        "gloss": "to a sin offering",
+        "gloss": "for a sin offering",
         "language": "he",
         "lemma": "חַטָּאת",
         "morph": "HR/Ncfsa",

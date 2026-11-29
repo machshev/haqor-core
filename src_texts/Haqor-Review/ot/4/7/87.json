@@ -1,6 +1,91 @@
 {
   "book": 4,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "All",
+        "position": 0
+      },
+      {
+        "gloss": "the cattle",
+        "position": 1
+      },
+      {
+        "gloss": "for the burnt offering",
+        "position": 2
+      },
+      {
+        "gloss": "were plus two",
+        "position": 3
+      },
+      {
+        "gloss": "ten",
+        "position": 4
+      },
+      {
+        "gloss": "bulls",
+        "position": 5
+      },
+      {
+        "gloss": "rams",
+        "position": 6
+      },
+      {
+        "gloss": "plus two",
+        "position": 7
+      },
+      {
+        "gloss": "ten",
+        "position": 8
+      },
+      {
+        "gloss": "male lambs",
+        "position": 9
+      },
+      {
+        "gloss": "old",
+        "position": 10
+      },
+      {
+        "gloss": "a year",
+        "position": 11
+      },
+      {
+        "gloss": "plus two",
+        "position": 12
+      },
+      {
+        "gloss": "ten",
+        "position": 13
+      },
+      {
+        "gloss": "and their grain offering",
+        "position": 14
+      },
+      {
+        "gloss": "And male",
+        "position": 15
+      },
+      {
+        "gloss": "goats",
+        "position": 16
+      },
+      {
+        "gloss": "plus two",
+        "position": 17
+      },
+      {
+        "gloss": "ten",
+        "position": 18
+      },
+      {
+        "gloss": "were for a sin offering",
+        "position": 19
+      }
+    ],
+    "translation": "[All|0] [the cattle|1] [for the burnt offering|2] {[were|3]} [ten|4] [plus two|3] [bulls|5], [ten|8] [plus two|7] [rams|6], [ten|13] [plus two|12] [male lambs|9] ([a year|11] [old|10]), [and their grain offering|14]. [And|15] [ten|18] [plus two|17] [male|15] [goats|16] {[were|19]} [for a sin offering|19]."
+  },
   "source": "ot",
   "verse": 87,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "All",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -58,7 +143,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "was two plus",
+        "gloss": "were plus two",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HAcmda",
@@ -90,7 +175,7 @@
           "existing": "prr",
           "word": 0
         },
-        "gloss": "young bulls",
+        "gloss": "bulls",
         "language": "he",
         "lemma": "פַּר",
         "morph": "HNcmpa",
@@ -122,7 +207,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "two plus",
+        "gloss": "plus two",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HAcmda",
@@ -154,7 +239,7 @@
           "existing": "kbc",
           "word": 0
         },
-        "gloss": "lambs",
+        "gloss": "male lambs",
         "language": "he",
         "lemma": "כֶּבֶשׂ",
         "morph": "HNcmpa",
@@ -170,7 +255,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "sons of",
+        "gloss": "old",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -202,7 +287,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "two plus",
+        "gloss": "plus two",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HAcmda",
@@ -234,7 +319,7 @@
           "existing": "mn7",
           "word": 0
         },
-        "gloss": "and grain offering their",
+        "gloss": "and their grain offering",
         "language": "he",
         "lemma": "מִנְחָה",
         "morph": "HC/Ncfsc/Sp3mp",
@@ -250,7 +335,7 @@
           "existing": "c3r",
           "word": 0
         },
-        "gloss": "and male goats of",
+        "gloss": "And male",
         "language": "he",
         "lemma": "שָׂעִיר",
         "morph": "HC/Ncmpc",
@@ -282,7 +367,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "two plus",
+        "gloss": "plus two",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HAcmda",
@@ -314,7 +399,7 @@
           "existing": "762",
           "word": 0
         },
-        "gloss": "for a sin offering",
+        "gloss": "were for a sin offering",
         "language": "he",
         "lemma": "חַטָּאת",
         "morph": "HR/Ncfsa",

@@ -1,6 +1,35 @@
 {
   "book": 4,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and his army",
+        "position": 0
+      },
+      {
+        "gloss": "and their counted ones",
+        "position": 1
+      },
+      {
+        "gloss": "are two",
+        "position": 2
+      },
+      {
+        "gloss": "thirty",
+        "position": 3
+      },
+      {
+        "gloss": "thousand",
+        "position": 4
+      },
+      {
+        "gloss": "two hundred",
+        "position": 5
+      }
+    ],
+    "translation": "[and his army|0] [and their counted ones|1] {[are|2]} [thirty|3] [two|2] [thousand|4] [two hundred|5]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "9b2",
           "word": 0
         },
-        "gloss": "and military group his",
+        "gloss": "and his army",
         "language": "he",
         "lemma": "צָבָא",
         "morph": "HC/Ncbsc/Sp3ms",
@@ -26,7 +55,7 @@
           "existing": "pqd",
           "word": 0
         },
-        "gloss": "and enrolled men their",
+        "gloss": "and their counted ones",
         "language": "he",
         "lemma": "פָּקַד",
         "morph": "HC/Vqsmpc/Sp3mp",
@@ -42,7 +71,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "were two",
+        "gloss": "are two",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HAcmda",
@@ -58,7 +87,7 @@
           "existing": "xlx",
           "word": 1
         },
-        "gloss": "and thirty",
+        "gloss": "thirty",
         "language": "he",
         "lemma": "שְׁלֹשִׁים",
         "morph": "HC/Acbpa",
@@ -90,7 +119,7 @@
           "existing": "m2h",
           "word": 0
         },
-        "gloss": "and two hundred",
+        "gloss": "two hundred",
         "language": "he",
         "lemma": "מֵאָה",
         "morph": "HC/Acbda",

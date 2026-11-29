@@ -1,6 +1,55 @@
 {
   "book": 4,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Lift up",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the head of",
+        "position": 2
+      },
+      {
+        "gloss": "the sons of",
+        "position": 3
+      },
+      {
+        "gloss": "Kohath",
+        "position": 4
+      },
+      {
+        "gloss": "from the midst of",
+        "position": 5
+      },
+      {
+        "gloss": "the sons of",
+        "position": 6
+      },
+      {
+        "gloss": "Levi",
+        "position": 7
+      },
+      {
+        "gloss": "according to their clans",
+        "position": 8
+      },
+      {
+        "gloss": "according to the house of",
+        "position": 9
+      },
+      {
+        "gloss": "their fathers",
+        "position": 10
+      }
+    ],
+    "translation": "“[Lift up|0] {([object|1])} [the head of|2] [the sons of|3] [Kohath|4] [from the midst of|5] [the sons of|6] [Levi|7], [according to their clans|8], [according to the house of|9] [their fathers|10],"
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "lift up",
+        "gloss": "Lift up",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqa",
@@ -26,7 +75,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +107,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the descendants of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -91,7 +140,7 @@
           "existing": "twk",
           "word": 0
         },
-        "gloss": "from among",
+        "gloss": "from the midst of",
         "language": "he",
         "lemma": "תָּוֶךְ",
         "morph": "HR/Ncmsc",
@@ -107,7 +156,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the descendants of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -139,7 +188,7 @@
           "existing": "xp7",
           "word": 0
         },
-        "gloss": "to clans their",
+        "gloss": "according to their clans",
         "language": "he",
         "lemma": "מִשְׁפָּחָה",
         "morph": "HR/Ncfpc/Sp3mp",
@@ -155,7 +204,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "to the house of",
+        "gloss": "according to the house of",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HR/Ncmsc",
@@ -171,7 +220,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "ancestors their",
+        "gloss": "their fathers",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmpc/Sp3mp",

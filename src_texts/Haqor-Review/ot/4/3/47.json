@@ -1,6 +1,55 @@
 {
   "book": 4,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and you shall take",
+        "position": 0
+      },
+      {
+        "gloss": "five",
+        "position": 1
+      },
+      {
+        "gloss": "five",
+        "position": 2
+      },
+      {
+        "gloss": "shekels",
+        "position": 3
+      },
+      {
+        "gloss": "for the skull",
+        "position": 4
+      },
+      {
+        "gloss": "by the shekel",
+        "position": 5
+      },
+      {
+        "gloss": "of the holy place",
+        "position": 6
+      },
+      {
+        "gloss": "You shall take",
+        "position": 7
+      },
+      {
+        "gloss": "20",
+        "position": 8
+      },
+      {
+        "gloss": "gerahs",
+        "position": 9
+      },
+      {
+        "gloss": "is the shekel",
+        "position": 10
+      }
+    ],
+    "translation": "[and you shall take|0] [five|1], [five|2] [shekels|3] [for the skull|4]. [You shall take|7] [by the shekel|5] [of the holy place|6] ([20|8] [gerahs|9] {[is|10]} [the shekel|10])."
+  },
   "source": "ot",
   "verse": 47,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and you will take",
+        "gloss": "and you shall take",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqq2ms",
@@ -74,7 +123,7 @@
           "existing": "gll",
           "word": 6
         },
-        "gloss": "for the head",
+        "gloss": "for the skull",
         "language": "he",
         "lemma": "גֻּלְגֹּלֶת",
         "morph": "HRd/Ncfsa",
@@ -90,7 +139,7 @@
           "existing": "xql",
           "word": 0
         },
-        "gloss": "by the shekel of",
+        "gloss": "by the shekel",
         "language": "he",
         "lemma": "שֶׁקֶל",
         "morph": "HR/Ncmsc",
@@ -106,7 +155,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "the holy place",
+        "gloss": "of the holy place",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HTd/Ncmsa",
@@ -122,7 +171,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "you will take",
+        "gloss": "You shall take",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVqi2ms",
@@ -138,7 +187,7 @@
           "existing": "3cr",
           "word": 1
         },
-        "gloss": "is twenty",
+        "gloss": "20",
         "language": "he",
         "lemma": "עֶשְׂרִים",
         "morph": "HAcbpa",
@@ -170,7 +219,7 @@
           "existing": "xql",
           "word": 0
         },
-        "gloss": "the shekel",
+        "gloss": "is the shekel",
         "language": "he",
         "lemma": "שֶׁקֶל",
         "morph": "HTd/Ncmsa",

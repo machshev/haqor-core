@@ -1,6 +1,67 @@
 {
   "book": 4,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Command",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the sons of",
+        "position": 2
+      },
+      {
+        "gloss": "Israel",
+        "position": 3
+      },
+      {
+        "gloss": "and they shall send",
+        "position": 4
+      },
+      {
+        "gloss": "from",
+        "position": 5
+      },
+      {
+        "gloss": "the camp",
+        "position": 6
+      },
+      {
+        "gloss": "everyone",
+        "position": 7
+      },
+      {
+        "gloss": "with a skin disease",
+        "position": 8
+      },
+      {
+        "gloss": "and everyone",
+        "position": 9
+      },
+      {
+        "gloss": "with a discharge",
+        "position": 10
+      },
+      {
+        "gloss": "and everyone",
+        "position": 11
+      },
+      {
+        "gloss": "unclean",
+        "position": 12
+      },
+      {
+        "gloss": "through contact with a dead body",
+        "position": 13
+      }
+    ],
+    "translation": "“[Command|0] {([object|1])} [the sons of|2] [Israel|3], [and they shall send|4] [from|5] [the camp|6] [everyone|7] [with a skin disease|8] [and everyone|9] [with a discharge|10] [and everyone|11] [unclean|12] [through contact with a dead body|13]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "command",
+        "gloss": "Command",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVpv2ms",
@@ -26,7 +87,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +103,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -74,7 +135,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "so they may send away",
+        "gloss": "and they shall send",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HC/Vpi3mp",
@@ -122,7 +183,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "any",
+        "gloss": "everyone",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -138,7 +199,7 @@
           "existing": "9r3",
           "word": 1
         },
-        "gloss": "one who has a skin disease",
+        "gloss": "with a skin disease",
         "language": "he",
         "lemma": "צָרַע",
         "morph": "HVqsmsa",
@@ -154,7 +215,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "and any",
+        "gloss": "and everyone",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/Ncmsc",
@@ -170,7 +231,7 @@
           "existing": "zwb",
           "word": 0
         },
-        "gloss": "one who has a discharge",
+        "gloss": "with a discharge",
         "language": "he",
         "lemma": "זוּב",
         "morph": "HVqrmsa",
@@ -186,7 +247,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "and any",
+        "gloss": "and everyone",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/Ncmsa",
@@ -202,7 +263,7 @@
           "existing": "6m2",
           "word": 1
         },
-        "gloss": "person unclean",
+        "gloss": "unclean",
         "language": "he",
         "lemma": "טָמֵא",
         "morph": "HAamsa",
@@ -218,7 +279,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "to a corpse",
+        "gloss": "through contact with a dead body",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HR/Ncbsa",

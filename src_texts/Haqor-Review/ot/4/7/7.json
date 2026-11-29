@@ -1,6 +1,55 @@
 {
   "book": 4,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "object",
+        "position": 0
+      },
+      {
+        "gloss": "Two of",
+        "position": 1
+      },
+      {
+        "gloss": "the wagons",
+        "position": 2
+      },
+      {
+        "gloss": "and",
+        "position": 3
+      },
+      {
+        "gloss": "four of",
+        "position": 4
+      },
+      {
+        "gloss": "the cattle",
+        "position": 5
+      },
+      {
+        "gloss": "he gave",
+        "position": 6
+      },
+      {
+        "gloss": "to the sons of",
+        "position": 7
+      },
+      {
+        "gloss": "Gershon",
+        "position": 8
+      },
+      {
+        "gloss": "according to the requirements of",
+        "position": 9
+      },
+      {
+        "gloss": "their service",
+        "position": 10
+      }
+    ],
+    "translation": "{([object|0])} [Two of|1] [the wagons|2] [and|3] [four of|4] [the cattle|5] [he gave|6] [to the sons of|7] [Gershon|8], [according to the requirements of|9] [their service|10],"
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -26,7 +75,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "two of",
+        "gloss": "Two of",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HAcfdc",
@@ -42,7 +91,7 @@
           "existing": "3gl",
           "word": 2
         },
-        "gloss": "the carts",
+        "gloss": "the wagons",
         "language": "he",
         "lemma": "עֲגָלָה",
         "morph": "HTd/Ncfpa",
@@ -58,7 +107,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -90,7 +139,7 @@
           "existing": "bqr",
           "word": 1
         },
-        "gloss": "the oxen",
+        "gloss": "the cattle",
         "language": "he",
         "lemma": "בָּקָר",
         "morph": "HTd/Ncbsa",
@@ -122,7 +171,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "to the descendants of",
+        "gloss": "to the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HR/Ncmpc",
@@ -154,7 +203,7 @@
           "existing": "ph",
           "word": 0
         },
-        "gloss": "according to the mouth of",
+        "gloss": "according to the requirements of",
         "language": "he",
         "lemma": "פֶּה",
         "morph": "HR/Ncmsc",
@@ -170,7 +219,7 @@
           "existing": "3bd",
           "word": 2
         },
-        "gloss": "service their",
+        "gloss": "their service",
         "language": "he",
         "lemma": "עֲבֹדָה",
         "morph": "HNcfsc/Sp3mp",

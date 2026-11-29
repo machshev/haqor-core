@@ -1,6 +1,99 @@
 {
   "book": 4,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "or",
+        "position": 0
+      },
+      {
+        "gloss": "a man",
+        "position": 1
+      },
+      {
+        "gloss": "when",
+        "position": 2
+      },
+      {
+        "gloss": "passes over",
+        "position": 3
+      },
+      {
+        "gloss": "on him",
+        "position": 4
+      },
+      {
+        "gloss": "a spirit",
+        "position": 5
+      },
+      {
+        "gloss": "of jealousy",
+        "position": 6
+      },
+      {
+        "gloss": "and he is jealous",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "of his wife",
+        "position": 9
+      },
+      {
+        "gloss": "then he shall stand",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "the woman",
+        "position": 12
+      },
+      {
+        "gloss": "before",
+        "position": 13
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 14
+      },
+      {
+        "gloss": "and shall do",
+        "position": 15
+      },
+      {
+        "gloss": "to her",
+        "position": 16
+      },
+      {
+        "gloss": "the priest",
+        "position": 17
+      },
+      {
+        "gloss": "object",
+        "position": 18
+      },
+      {
+        "gloss": "all",
+        "position": 19
+      },
+      {
+        "gloss": "law",
+        "position": 20
+      },
+      {
+        "gloss": "this",
+        "position": 21
+      }
+    ],
+    "translation": "[or|0] [a man|1], [when|2] [a spirit|5] [of jealousy|6] [passes over|3] [on him|4] [and he is jealous|7] {([object|8])} [of his wife|9], [then he shall stand|10] {([object|11])} [the woman|12] [before|13] [Yahweh|14], [and|15] [the priest|17] [shall do|15] {([object|18])} [all|19] [this|21] [law|20] [to her|16]."
+  },
   "source": "ot",
   "verse": 30,
   "words": [
@@ -42,7 +135,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "whom",
+        "gloss": "when",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -58,7 +151,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "it will pass",
+        "gloss": "passes over",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVqi3fs",
@@ -74,7 +167,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "over him",
+        "gloss": "on him",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp3ms",
@@ -90,7 +183,7 @@
           "existing": "rw7",
           "word": 0
         },
-        "gloss": "a spirit of",
+        "gloss": "a spirit",
         "language": "he",
         "lemma": "רוּחַ",
         "morph": "HNcbsc",
@@ -106,7 +199,7 @@
           "existing": "qn2",
           "word": 0
         },
-        "gloss": "jealousy",
+        "gloss": "of jealousy",
         "language": "he",
         "lemma": "קִנְאָה",
         "morph": "HNcfsa",
@@ -122,7 +215,7 @@
           "existing": "qn2",
           "word": 1
         },
-        "gloss": "and he will be jealous of",
+        "gloss": "and he is jealous",
         "language": "he",
         "lemma": "קָנָא",
         "morph": "HC/Vpq3ms",
@@ -138,7 +231,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +247,7 @@
           "existing": "2nx",
           "word": 0
         },
-        "gloss": "wife his",
+        "gloss": "of his wife",
         "language": "he",
         "lemma": "אִשָּׁה",
         "morph": "HNcfsc/Sp3ms",
@@ -170,7 +263,7 @@
           "existing": "3md",
           "word": 0
         },
-        "gloss": "and he will make stand",
+        "gloss": "then he shall stand",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HC/Vhq3ms",
@@ -186,7 +279,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -250,7 +343,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and he will do",
+        "gloss": "and shall do",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqq3ms",
@@ -298,7 +391,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -330,7 +423,7 @@
           "existing": "yrh",
           "word": 1
         },
-        "gloss": "the law",
+        "gloss": "law",
         "language": "he",
         "lemma": "תּוֹרָה",
         "morph": "HTd/Ncfsa",

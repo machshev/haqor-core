@@ -1,6 +1,39 @@
 {
   "book": 4,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "From Kibroth",
+        "position": 0
+      },
+      {
+        "gloss": "Hattaavah",
+        "position": 1
+      },
+      {
+        "gloss": "set out",
+        "position": 2
+      },
+      {
+        "gloss": "the people",
+        "position": 3
+      },
+      {
+        "gloss": "to Hazeroth",
+        "position": 4
+      },
+      {
+        "gloss": "And they were",
+        "position": 5
+      },
+      {
+        "gloss": "in Hazeroth",
+        "position": 6
+      }
+    ],
+    "translation": "[From Kibroth|0] [Hattaavah|1] [the people|3] [set out|2] {[to|4]} [Hazeroth|4]. [And they were|5] [in Hazeroth|6]."
+  },
   "source": "ot",
   "verse": 35,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "qbr",
           "word": 3
         },
-        "gloss": "from Kibroth",
+        "gloss": "From Kibroth",
         "language": "he",
         "lemma": "קִבְרוֹת הַתַּאֲוָה",
         "morph": "HR/Np",
@@ -42,7 +75,7 @@
           "existing": "ns3",
           "word": 0
         },
-        "gloss": "they set out",
+        "gloss": "set out",
         "language": "he",
         "lemma": "נָסַע",
         "morph": "HVqp3cp",
@@ -76,7 +109,7 @@
           },
           "word": 0
         },
-        "gloss": "Hazeroth",
+        "gloss": "to Hazeroth",
         "language": "he",
         "lemma": "חֲצֵרוֹת",
         "morph": "HNp",
@@ -93,7 +126,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and they were",
+        "gloss": "And they were",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3mp",
@@ -111,7 +144,7 @@
           },
           "word": 0
         },
-        "gloss": "at Hazeroth",
+        "gloss": "in Hazeroth",
         "language": "he",
         "lemma": "חֲצֵרוֹת",
         "morph": "HR/Np",

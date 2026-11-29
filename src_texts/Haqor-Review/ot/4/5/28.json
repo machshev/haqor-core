@@ -1,6 +1,47 @@
 {
   "book": 4,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And if",
+        "position": 0
+      },
+      {
+        "gloss": "not",
+        "position": 1
+      },
+      {
+        "gloss": "was made unclean",
+        "position": 2
+      },
+      {
+        "gloss": "the woman",
+        "position": 3
+      },
+      {
+        "gloss": "and clean",
+        "position": 4
+      },
+      {
+        "gloss": "she is",
+        "position": 5
+      },
+      {
+        "gloss": "then she will be free",
+        "position": 6
+      },
+      {
+        "gloss": "and she will be able to conceive",
+        "position": 7
+      },
+      {
+        "gloss": "offspring",
+        "position": 8
+      }
+    ],
+    "translation": "[And if|0] [the woman|3] [was|2] [not|1] [made unclean|2], [and|4] [she|5] {[is|5]} [clean|4], [then she will be free|6], [and she will be able to conceive|7] [offspring|8]."
+  },
   "source": "ot",
   "verse": 28,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "and if",
+        "gloss": "And if",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC/C",
@@ -42,7 +83,7 @@
           "existing": "6m2",
           "word": 0
         },
-        "gloss": "she has made herself unclean",
+        "gloss": "was made unclean",
         "language": "he",
         "lemma": "טָמֵא",
         "morph": "HVNp3fs",
@@ -74,7 +115,7 @@
           "existing": "6hr",
           "word": 1
         },
-        "gloss": "and is pure",
+        "gloss": "and clean",
         "language": "he",
         "lemma": "טָהוֹר",
         "morph": "HC/Aafsa",
@@ -90,7 +131,7 @@
           "existing": "hw2",
           "word": 1
         },
-        "gloss": "she",
+        "gloss": "she is",
         "language": "he",
         "lemma": "הִיא",
         "morph": "HPp3fs",
@@ -106,7 +147,7 @@
           "existing": "nqh",
           "word": 0
         },
-        "gloss": "and she will be free",
+        "gloss": "then she will be free",
         "language": "he",
         "lemma": "נָקָה",
         "morph": "HC/VNq3fs",
@@ -122,7 +163,7 @@
           "existing": "zr3",
           "word": 1
         },
-        "gloss": "and she will be impregnated",
+        "gloss": "and she will be able to conceive",
         "language": "he",
         "lemma": "זָרַע",
         "morph": "HC/VNq3fs",
@@ -138,7 +179,7 @@
           "existing": "zr3",
           "word": 0
         },
-        "gloss": "seed",
+        "gloss": "offspring",
         "language": "he",
         "lemma": "זֶרַע",
         "morph": "HNcmsa",

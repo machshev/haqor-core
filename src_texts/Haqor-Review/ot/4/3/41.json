@@ -1,6 +1,91 @@
 {
   "book": 4,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you shall take",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the Levites",
+        "position": 2
+      },
+      {
+        "gloss": "for me",
+        "position": 3
+      },
+      {
+        "gloss": "I am",
+        "position": 4
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 5
+      },
+      {
+        "gloss": "instead of",
+        "position": 6
+      },
+      {
+        "gloss": "every",
+        "position": 7
+      },
+      {
+        "gloss": "firstborn",
+        "position": 8
+      },
+      {
+        "gloss": "among the sons",
+        "position": 9
+      },
+      {
+        "gloss": "of Israel",
+        "position": 10
+      },
+      {
+        "gloss": "and",
+        "position": 11
+      },
+      {
+        "gloss": "the livestock",
+        "position": 12
+      },
+      {
+        "gloss": "of the Levites",
+        "position": 13
+      },
+      {
+        "gloss": "instead of",
+        "position": 14
+      },
+      {
+        "gloss": "every",
+        "position": 15
+      },
+      {
+        "gloss": "firstborn",
+        "position": 16
+      },
+      {
+        "gloss": "among the livestock",
+        "position": 17
+      },
+      {
+        "gloss": "of the sons",
+        "position": 18
+      },
+      {
+        "gloss": "of Israel",
+        "position": 19
+      }
+    ],
+    "translation": "[And you shall take|0] {([object|1])} [the Levites|2] [for me|3]—[I|4] {[am|4]} [Yahweh|5]—[instead of|6] [every|7] [firstborn|8] [among the sons|9] [of Israel|10], [and|11] [the livestock|12] [of the Levites|13] [instead of|14] [every|15] [firstborn|16] [among the livestock|17] [of the sons|18] [of Israel|19].”"
+  },
   "source": "ot",
   "verse": 41,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and you will take",
+        "gloss": "And you shall take",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqq2ms",
@@ -26,7 +111,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +159,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "I",
+        "gloss": "I am",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HPp1cs",
@@ -90,7 +175,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "am Yahweh",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -106,7 +191,7 @@
           "existing": "t7t",
           "word": 0
         },
-        "gloss": "in place of",
+        "gloss": "instead of",
         "language": "he",
         "lemma": "תַּחַת",
         "morph": "HR",
@@ -154,7 +239,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "among the people of",
+        "gloss": "among the sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HR/Ncmpc",
@@ -170,7 +255,7 @@
           "existing": "yiceraa2eel",
           "word": 0
         },
-        "gloss": "Israel",
+        "gloss": "of Israel",
         "language": "he",
         "lemma": "יִשְׂרָאֵל",
         "morph": "HNp",
@@ -186,7 +271,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -202,7 +287,7 @@
           "existing": "bhm",
           "word": 0
         },
-        "gloss": "the livestock of",
+        "gloss": "the livestock",
         "language": "he",
         "lemma": "בְּהֵמָה",
         "morph": "HNcfsc",
@@ -218,7 +303,7 @@
           "existing": "lwh",
           "word": 5
         },
-        "gloss": "the Levites",
+        "gloss": "of the Levites",
         "language": "he",
         "lemma": "לֵוִי",
         "morph": "HTd/Ngmpa",
@@ -234,7 +319,7 @@
           "existing": "t7t",
           "word": 0
         },
-        "gloss": "in place of",
+        "gloss": "instead of",
         "language": "he",
         "lemma": "תַּחַת",
         "morph": "HR",
@@ -282,7 +367,7 @@
           "existing": "bhm",
           "word": 0
         },
-        "gloss": "among the livestock of",
+        "gloss": "among the livestock",
         "language": "he",
         "lemma": "בְּהֵמָה",
         "morph": "HR/Ncfsc",
@@ -298,7 +383,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "of the sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -314,7 +399,7 @@
           "existing": "yiceraa2eel",
           "word": 0
         },
-        "gloss": "Israel",
+        "gloss": "of Israel",
         "language": "he",
         "lemma": "יִשְׂרָאֵל",
         "morph": "HNp",

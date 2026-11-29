@@ -1,6 +1,59 @@
 {
   "book": 4,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "not",
+        "position": 0
+      },
+      {
+        "gloss": "I am able",
+        "position": 1
+      },
+      {
+        "gloss": "I",
+        "position": 2
+      },
+      {
+        "gloss": "by myself",
+        "position": 3
+      },
+      {
+        "gloss": "to carry",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "all",
+        "position": 6
+      },
+      {
+        "gloss": "people",
+        "position": 7
+      },
+      {
+        "gloss": "this",
+        "position": 8
+      },
+      {
+        "gloss": "for",
+        "position": 9
+      },
+      {
+        "gloss": "it is too heavy",
+        "position": 10
+      },
+      {
+        "gloss": "for me",
+        "position": 11
+      }
+    ],
+    "translation": "[I|2], [I am|1] [not|0] [able|1] [by myself|3] [to carry|4] {([object|5])} [all|6] [this|8] [people|7], [for|9] {[it is|10]} [too heavy|10] [for me|11]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -58,7 +111,7 @@
           "existing": "bdd",
           "word": 0
         },
-        "gloss": "to alone me",
+        "gloss": "by myself",
         "language": "he",
         "lemma": "בַּד",
         "morph": "HR/Ncmsc/Sp1cs",
@@ -90,7 +143,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +175,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "the people",
+        "gloss": "people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HTd/Ncmsa",

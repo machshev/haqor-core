@@ -1,6 +1,35 @@
 {
   "book": 4,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And shall do",
+        "position": 0
+      },
+      {
+        "gloss": "the sons of",
+        "position": 1
+      },
+      {
+        "gloss": "Israel",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "the Passover",
+        "position": 4
+      },
+      {
+        "gloss": "in its appointed time",
+        "position": 5
+      }
+    ],
+    "translation": "“[And|0] [the sons of|1] [Israel|2] [shall do|0] {([object|3])} [the Passover|4] [in its appointed time|5]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "let them observe",
+        "gloss": "And shall do",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqi3mp",
@@ -26,7 +55,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -58,7 +87,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +103,7 @@
           "existing": "ps7",
           "word": 0
         },
-        "gloss": "the passover",
+        "gloss": "the Passover",
         "language": "he",
         "lemma": "פֶּסַח",
         "morph": "HTd/Ncmsa",
@@ -90,7 +119,7 @@
           "existing": "y3d",
           "word": 0
         },
-        "gloss": "at appointed time its",
+        "gloss": "in its appointed time",
         "language": "he",
         "lemma": "מוֹעֵד",
         "morph": "HR/Ncmsc/Sp3ms",

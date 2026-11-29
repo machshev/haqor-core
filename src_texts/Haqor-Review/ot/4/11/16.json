@@ -1,6 +1,111 @@
 {
   "book": 4,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And said",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "to",
+        "position": 2
+      },
+      {
+        "gloss": "Moses",
+        "position": 3
+      },
+      {
+        "gloss": "Gather",
+        "position": 4
+      },
+      {
+        "gloss": "for me",
+        "position": 5
+      },
+      {
+        "gloss": "70",
+        "position": 6
+      },
+      {
+        "gloss": "men",
+        "position": 7
+      },
+      {
+        "gloss": "from the elders",
+        "position": 8
+      },
+      {
+        "gloss": "of Israel",
+        "position": 9
+      },
+      {
+        "gloss": "whom",
+        "position": 10
+      },
+      {
+        "gloss": "you know",
+        "position": 11
+      },
+      {
+        "gloss": "that",
+        "position": 12
+      },
+      {
+        "gloss": "they are",
+        "position": 13
+      },
+      {
+        "gloss": "elders",
+        "position": 14
+      },
+      {
+        "gloss": "of the people",
+        "position": 15
+      },
+      {
+        "gloss": "and its officers",
+        "position": 16
+      },
+      {
+        "gloss": "and you shall take",
+        "position": 17
+      },
+      {
+        "gloss": "them",
+        "position": 18
+      },
+      {
+        "gloss": "to",
+        "position": 19
+      },
+      {
+        "gloss": "the tent",
+        "position": 20
+      },
+      {
+        "gloss": "of meeting",
+        "position": 21
+      },
+      {
+        "gloss": "and they shall station themselves",
+        "position": 22
+      },
+      {
+        "gloss": "there",
+        "position": 23
+      },
+      {
+        "gloss": "with you",
+        "position": 24
+      }
+    ],
+    "translation": "[And|0] [Yahweh|1] [said|0] [to|2] [Moses|3], “[Gather|4] [for me|5] [70|6] [men|7] [from the elders|8] [of Israel|9] [whom|10] [you know|11] [that|12] [they|13] {[are|13]} [elders|14] [of the people|15] [and its officers|16], [and you shall take|17] [them|18] [to|19] [the tent|20] [of meeting|21], [and they shall station themselves|22] [there|23] [with you|24]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +115,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -74,7 +179,7 @@
           "existing": "2sp",
           "word": 0
         },
-        "gloss": "gather !",
+        "gloss": "Gather",
         "language": "he",
         "lemma": "אָסַף",
         "morph": "HVqv2ms/Sh",
@@ -90,7 +195,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to me",
+        "gloss": "for me",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp1cs",
@@ -106,7 +211,7 @@
           "existing": "xb3",
           "word": 3
         },
-        "gloss": "seventy",
+        "gloss": "70",
         "language": "he",
         "lemma": "שִׁבְעִים",
         "morph": "HAcbpa",
@@ -122,7 +227,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "man",
+        "gloss": "men",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -138,7 +243,7 @@
           "existing": "zqn",
           "word": 0
         },
-        "gloss": "from the elders of",
+        "gloss": "from the elders",
         "language": "he",
         "lemma": "זָקֵן",
         "morph": "HR/Aampc",
@@ -154,7 +259,7 @@
           "existing": "yiceraa2eel",
           "word": 0
         },
-        "gloss": "Israel",
+        "gloss": "of Israel",
         "language": "he",
         "lemma": "יִשְׂרָאֵל",
         "morph": "HNp",
@@ -218,7 +323,7 @@
           "existing": "hw2",
           "word": 2
         },
-        "gloss": "they",
+        "gloss": "they are",
         "language": "he",
         "lemma": "הֵם",
         "morph": "HPp3mp",
@@ -234,7 +339,7 @@
           "existing": "zqn",
           "word": 0
         },
-        "gloss": "are the elders of",
+        "gloss": "elders",
         "language": "he",
         "lemma": "זָקֵן",
         "morph": "HAampc",
@@ -250,7 +355,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "the people",
+        "gloss": "of the people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HTd/Ncmsa",
@@ -266,7 +371,7 @@
           "existing": "x6r",
           "word": 0
         },
-        "gloss": "and officials its",
+        "gloss": "and its officers",
         "language": "he",
         "lemma": "שֹׁטֵר",
         "morph": "HC/Ncmpc/Sp3ms",
@@ -282,7 +387,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and you will take",
+        "gloss": "and you shall take",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqq2ms",
@@ -298,7 +403,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← them",
+        "gloss": "them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",
@@ -330,7 +435,7 @@
           "existing": "2hl",
           "word": 0
         },
-        "gloss": "the tent of",
+        "gloss": "the tent",
         "language": "he",
         "lemma": "אֹהֶל",
         "morph": "HNcmsc",
@@ -346,7 +451,7 @@
           "existing": "y3d",
           "word": 0
         },
-        "gloss": "meeting",
+        "gloss": "of meeting",
         "language": "he",
         "lemma": "מוֹעֵד",
         "morph": "HNcmsa",
@@ -362,7 +467,7 @@
           "existing": "y9b",
           "word": 0
         },
-        "gloss": "and they will present themselves",
+        "gloss": "and they shall station themselves",
         "language": "he",
         "lemma": "יָצַב",
         "morph": "HC/Vtq3cp",

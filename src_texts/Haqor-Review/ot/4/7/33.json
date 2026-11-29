@@ -1,6 +1,55 @@
 {
   "book": 4,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "bull",
+        "position": 0
+      },
+      {
+        "gloss": "one",
+        "position": 1
+      },
+      {
+        "gloss": "a young one",
+        "position": 2
+      },
+      {
+        "gloss": "from the herd",
+        "position": 3
+      },
+      {
+        "gloss": "ram",
+        "position": 4
+      },
+      {
+        "gloss": "one",
+        "position": 5
+      },
+      {
+        "gloss": "male lamb",
+        "position": 6
+      },
+      {
+        "gloss": "one",
+        "position": 7
+      },
+      {
+        "gloss": "old",
+        "position": 8
+      },
+      {
+        "gloss": "a year",
+        "position": 9
+      },
+      {
+        "gloss": "for a burnt offering",
+        "position": 10
+      }
+    ],
+    "translation": "[one|1] [bull|0] ([a young one|2] [from the herd|3]), [one|5] [ram|4], [one|7] [male lamb|6] ([a year|9] [old|8]) [for a burnt offering|10],"
+  },
   "source": "ot",
   "verse": 33,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "prr",
           "word": 0
         },
-        "gloss": "a young bull",
+        "gloss": "bull",
         "language": "he",
         "lemma": "פַּר",
         "morph": "HNcmsa",
@@ -42,7 +91,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "a young one of",
+        "gloss": "a young one",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -58,7 +107,7 @@
           "existing": "bqr",
           "word": 1
         },
-        "gloss": "cattle",
+        "gloss": "from the herd",
         "language": "he",
         "lemma": "בָּקָר",
         "morph": "HNcbsa",
@@ -74,7 +123,7 @@
           "existing": "2wl",
           "word": 0
         },
-        "gloss": "a ram",
+        "gloss": "ram",
         "language": "he",
         "lemma": "אַיִל",
         "morph": "HNcmsa",
@@ -106,7 +155,7 @@
           "existing": "kbc",
           "word": 0
         },
-        "gloss": "a lamb",
+        "gloss": "male lamb",
         "language": "he",
         "lemma": "כֶּבֶשׂ",
         "morph": "HNcmsa",
@@ -138,7 +187,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the son of",
+        "gloss": "old",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -154,7 +203,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "year its",
+        "gloss": "a year",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HNcfsc/Sp3ms",
@@ -170,7 +219,7 @@
           "existing": "3lh",
           "word": 2
         },
-        "gloss": "to a burnt offering",
+        "gloss": "for a burnt offering",
         "language": "he",
         "lemma": "עֹלָה",
         "morph": "HR/Ncfsa",

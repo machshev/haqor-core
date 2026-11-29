@@ -1,6 +1,39 @@
 {
   "book": 4,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "not",
+        "position": 0
+      },
+      {
+        "gloss": "But they shall go",
+        "position": 1
+      },
+      {
+        "gloss": "to look at",
+        "position": 2
+      },
+      {
+        "gloss": "even for a moment",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "the holy place",
+        "position": 5
+      },
+      {
+        "gloss": "and die",
+        "position": 6
+      }
+    ],
+    "translation": "[But they shall|1] [not|0] [go|1] [to look at|2], [even for a moment|3], {([object|4])} [the holy place|5] [and die|6].”"
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -26,7 +59,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "they will go",
+        "gloss": "But they shall go",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqi3mp",
@@ -42,7 +75,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "to see",
+        "gloss": "to look at",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HR/Vqc",
@@ -58,7 +91,7 @@
           "existing": "bl3",
           "word": 0
         },
-        "gloss": "as a swallowing",
+        "gloss": "even for a moment",
         "language": "he",
         "lemma": "בָּלַע",
         "morph": "HR/Vpc",
@@ -74,7 +107,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +123,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "the holy thing",
+        "gloss": "the holy place",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HTd/Ncmsa",
@@ -106,7 +139,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "and they will die",
+        "gloss": "and die",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HC/Vqq3cp",

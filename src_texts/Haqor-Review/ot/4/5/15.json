@@ -1,6 +1,131 @@
 {
   "book": 4,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "then shall bring",
+        "position": 0
+      },
+      {
+        "gloss": "the man",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "his wife",
+        "position": 3
+      },
+      {
+        "gloss": "to",
+        "position": 4
+      },
+      {
+        "gloss": "the priest",
+        "position": 5
+      },
+      {
+        "gloss": "And he shall bring",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "her offering",
+        "position": 8
+      },
+      {
+        "gloss": "upon her",
+        "position": 9
+      },
+      {
+        "gloss": "the tenth",
+        "position": 10
+      },
+      {
+        "gloss": "of the ephah",
+        "position": 11
+      },
+      {
+        "gloss": "of flour",
+        "position": 12
+      },
+      {
+        "gloss": "of barley",
+        "position": 13
+      },
+      {
+        "gloss": "not",
+        "position": 14
+      },
+      {
+        "gloss": "He shall pour",
+        "position": 15
+      },
+      {
+        "gloss": "on it",
+        "position": 16
+      },
+      {
+        "gloss": "oil",
+        "position": 17
+      },
+      {
+        "gloss": "and not",
+        "position": 18
+      },
+      {
+        "gloss": "he shall put",
+        "position": 19
+      },
+      {
+        "gloss": "on it",
+        "position": 20
+      },
+      {
+        "gloss": "frankincense",
+        "position": 21
+      },
+      {
+        "gloss": "for",
+        "position": 22
+      },
+      {
+        "gloss": "a grain offering",
+        "position": 23
+      },
+      {
+        "gloss": "of jealousy",
+        "position": 24
+      },
+      {
+        "gloss": "it is",
+        "position": 25
+      },
+      {
+        "gloss": "a grain offering",
+        "position": 26
+      },
+      {
+        "gloss": "of memorial",
+        "position": 27
+      },
+      {
+        "gloss": "causing to be remembered",
+        "position": 28
+      },
+      {
+        "gloss": "iniquity",
+        "position": 29
+      }
+    ],
+    "translation": "[then|0] [the man|1] [shall bring|0] {([object|2])} [his wife|3] [to|4] [the priest|5]. [And he shall bring|6] {([object|7])} [her offering|8] [upon her|9], [the tenth|10] [of the ephah|11] [of flour|12] [of barley|13]. [He shall|15] [not|14] [pour|15] [oil|17] [on it|16], [and|18] [he shall|19] [not|18] [put|19] [frankincense|21] [on it|20], [for|22] [it|25] {[is|25]} [a grain offering|23] [of jealousy|24], [a grain offering|26] [of memorial|27] [causing|28] [iniquity|29] [to be remembered|28]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +135,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he will bring",
+        "gloss": "then shall bring",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vhq3ms",
@@ -42,7 +167,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +183,7 @@
           "existing": "2nx",
           "word": 0
         },
-        "gloss": "wife his",
+        "gloss": "his wife",
         "language": "he",
         "lemma": "אִשָּׁה",
         "morph": "HNcfsc/Sp3ms",
@@ -106,7 +231,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he will bring",
+        "gloss": "And he shall bring",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vhq3ms",
@@ -122,7 +247,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +263,7 @@
           "existing": "qrb",
           "word": 2
         },
-        "gloss": "offering her",
+        "gloss": "her offering",
         "language": "he",
         "lemma": "קָרְבָּן",
         "morph": "HNcmsc/Sp3fs",
@@ -154,7 +279,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on her",
+        "gloss": "upon her",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp3fs",
@@ -170,7 +295,7 @@
           "existing": "3cr",
           "word": 5
         },
-        "gloss": "tenth of",
+        "gloss": "the tenth",
         "language": "he",
         "lemma": "עֲשִׂירִי",
         "morph": "HAofsc",
@@ -186,7 +311,7 @@
           "existing": "2yph",
           "word": 1
         },
-        "gloss": "ephah",
+        "gloss": "of the ephah",
         "language": "he",
         "lemma": "אֵיפָה",
         "morph": "HTd/Ncfsa",
@@ -202,7 +327,7 @@
           "existing": "qm7",
           "word": 0
         },
-        "gloss": "flour of",
+        "gloss": "of flour",
         "language": "he",
         "lemma": "קֶמַח",
         "morph": "HNcmsc",
@@ -218,7 +343,7 @@
           "existing": "c3r",
           "word": 1
         },
-        "gloss": "barley",
+        "gloss": "of barley",
         "language": "he",
         "lemma": "שְׂעֹרָה",
         "morph": "HNcfpa",
@@ -250,7 +375,7 @@
           "existing": "y9q",
           "word": 0
         },
-        "gloss": "he will pour out",
+        "gloss": "He shall pour",
         "language": "he",
         "lemma": "יָצַק",
         "morph": "HVqi3ms",
@@ -314,7 +439,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "he will put",
+        "gloss": "he shall put",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqi3ms",
@@ -378,7 +503,7 @@
           "existing": "mn7",
           "word": 0
         },
-        "gloss": "is a grain offering of",
+        "gloss": "a grain offering",
         "language": "he",
         "lemma": "מִנְחָה",
         "morph": "HNcfsc",
@@ -394,7 +519,7 @@
           "existing": "qn2",
           "word": 0
         },
-        "gloss": "jealousi",
+        "gloss": "of jealousy",
         "language": "he",
         "lemma": "קִנְאָה",
         "morph": "HNcfpa",
@@ -410,7 +535,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "it",
+        "gloss": "it is",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -426,7 +551,7 @@
           "existing": "mn7",
           "word": 0
         },
-        "gloss": "a grain offering of",
+        "gloss": "a grain offering",
         "language": "he",
         "lemma": "מִנְחָה",
         "morph": "HNcfsc",
@@ -442,7 +567,7 @@
           "existing": "zkr",
           "word": 3
         },
-        "gloss": "remembrance",
+        "gloss": "of memorial",
         "language": "he",
         "lemma": "זִכָּרוֹן",
         "morph": "HNcmsa",
@@ -458,7 +583,7 @@
           "existing": "zkr",
           "word": 0
         },
-        "gloss": "which brings to remembrance",
+        "gloss": "causing to be remembered",
         "language": "he",
         "lemma": "זָכַר",
         "morph": "HVhrfsa",

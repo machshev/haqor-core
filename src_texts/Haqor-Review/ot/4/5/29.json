@@ -1,6 +1,47 @@
 {
   "book": 4,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "This is",
+        "position": 0
+      },
+      {
+        "gloss": "the law",
+        "position": 1
+      },
+      {
+        "gloss": "of jealousy",
+        "position": 2
+      },
+      {
+        "gloss": "when",
+        "position": 3
+      },
+      {
+        "gloss": "turns aside",
+        "position": 4
+      },
+      {
+        "gloss": "a woman",
+        "position": 5
+      },
+      {
+        "gloss": "under",
+        "position": 6
+      },
+      {
+        "gloss": "her husband",
+        "position": 7
+      },
+      {
+        "gloss": "and is made unclean",
+        "position": 8
+      }
+    ],
+    "translation": "[This|0] {[is|0]} [the law|1] [of jealousy|2] [when|3] [a woman|5] [turns aside|4] [under|6] [her husband|7] [and is made unclean|8],"
+  },
   "source": "ot",
   "verse": 29,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "This is",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HPdxfs",
@@ -26,7 +67,7 @@
           "existing": "yrh",
           "word": 1
         },
-        "gloss": "is the law of",
+        "gloss": "the law",
         "language": "he",
         "lemma": "תּוֹרָה",
         "morph": "HNcfsc",
@@ -42,7 +83,7 @@
           "existing": "qn2",
           "word": 0
         },
-        "gloss": "jealousi",
+        "gloss": "of jealousy",
         "language": "he",
         "lemma": "קִנְאָה",
         "morph": "HTd/Ncfpa",
@@ -58,7 +99,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "when",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -76,7 +117,7 @@
           },
           "word": 0
         },
-        "gloss": "she will turn aside",
+        "gloss": "turns aside",
         "language": "he",
         "lemma": "שָׂטָה",
         "morph": "HVqi3fs",
@@ -92,7 +133,7 @@
           "existing": "2nx",
           "word": 0
         },
-        "gloss": "a wife",
+        "gloss": "a woman",
         "language": "he",
         "lemma": "אִשָּׁה",
         "morph": "HNcfsa",
@@ -124,7 +165,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "husband her",
+        "gloss": "her husband",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsc/Sp3fs",
@@ -140,7 +181,7 @@
           "existing": "6m2",
           "word": 0
         },
-        "gloss": "and she will make herself unclean",
+        "gloss": "and is made unclean",
         "language": "he",
         "lemma": "טָמֵא",
         "morph": "HC/VNq3fs",

@@ -1,6 +1,75 @@
 {
   "book": 4,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "From male",
+        "position": 0
+      },
+      {
+        "gloss": "up to",
+        "position": 1
+      },
+      {
+        "gloss": "female",
+        "position": 2
+      },
+      {
+        "gloss": "you shall send",
+        "position": 3
+      },
+      {
+        "gloss": "to",
+        "position": 4
+      },
+      {
+        "gloss": "the outside",
+        "position": 5
+      },
+      {
+        "gloss": "of the camp",
+        "position": 6
+      },
+      {
+        "gloss": "you shall send them",
+        "position": 7
+      },
+      {
+        "gloss": "And not",
+        "position": 8
+      },
+      {
+        "gloss": "they shall make unclean",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "their camp",
+        "position": 11
+      },
+      {
+        "gloss": "where",
+        "position": 12
+      },
+      {
+        "gloss": "I am",
+        "position": 13
+      },
+      {
+        "gloss": "dwelling",
+        "position": 14
+      },
+      {
+        "gloss": "in the midst of them",
+        "position": 15
+      }
+    ],
+    "translation": "[From male|0] [up to|1] [female|2] [you shall send|3], [to|4] [the outside|5] [of the camp|6] [you shall send them|7]. [And|8] [they shall|9] [not|8] [make unclean|9] {([object|10])} [their camp|11], [where|12] [I am|13] [dwelling|14] [in the midst of them|15].”"
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "zkr",
           "word": 1
         },
-        "gloss": "from male",
+        "gloss": "From male",
         "language": "he",
         "lemma": "זָכָר",
         "morph": "HR/Ncmsa",
@@ -26,7 +95,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "unto",
+        "gloss": "up to",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -58,7 +127,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "you will send away",
+        "gloss": "you shall send",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HVpi2mp",
@@ -90,7 +159,7 @@
           "existing": "7w9",
           "word": 0
         },
-        "gloss": "from the outside",
+        "gloss": "the outside",
         "language": "he",
         "lemma": "חוּץ",
         "morph": "HR/Ncmsa",
@@ -122,7 +191,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "you will send away them",
+        "gloss": "you shall send them",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HVpi2mp/Sp3mp",
@@ -138,7 +207,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "And not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -154,7 +223,7 @@
           "existing": "6m2",
           "word": 0
         },
-        "gloss": "they will make unclean",
+        "gloss": "they shall make unclean",
         "language": "he",
         "lemma": "טָמֵא",
         "morph": "HVpi3mp",
@@ -170,7 +239,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -186,7 +255,7 @@
           "existing": "7nh",
           "word": 0
         },
-        "gloss": "camps their",
+        "gloss": "their camp",
         "language": "he",
         "lemma": "מַחֲנֶה",
         "morph": "HNcbpc/Sp3mp",
@@ -202,7 +271,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "where",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -218,7 +287,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "I",
+        "gloss": "I am",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HPp1cs",
@@ -234,7 +303,7 @@
           "existing": "xkn",
           "word": 0
         },
-        "gloss": "am dwelling",
+        "gloss": "dwelling",
         "language": "he",
         "lemma": "שָׁכַן",
         "morph": "HVqrmsa",
@@ -250,7 +319,7 @@
           "existing": "twk",
           "word": 0
         },
-        "gloss": "in midst of them",
+        "gloss": "in the midst of them",
         "language": "he",
         "lemma": "תָּוֶךְ",
         "morph": "HR/Ncmsc/Sp3mp",

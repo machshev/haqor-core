@@ -1,6 +1,35 @@
 {
   "book": 4,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And when assembling",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the assembly",
+        "position": 2
+      },
+      {
+        "gloss": "you shall blow",
+        "position": 3
+      },
+      {
+        "gloss": "but not",
+        "position": 4
+      },
+      {
+        "gloss": "you shall blow an alarm",
+        "position": 5
+      }
+    ],
+    "translation": "[And when assembling|0] {([object|1])} [the assembly|2], [you shall blow|3] [but|4] [you shall|5] [not|4] [blow an alarm|5]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "qhl",
           "word": 1
         },
-        "gloss": "and when summon",
+        "gloss": "And when assembling",
         "language": "he",
         "lemma": "קָהַל",
         "morph": "HC/R/Vhc",
@@ -26,7 +55,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +87,7 @@
           "existing": "tq3",
           "word": 0
         },
-        "gloss": "you will give a blast",
+        "gloss": "you shall blow",
         "language": "he",
         "lemma": "תָּקַע",
         "morph": "HVqi2mp",
@@ -74,7 +103,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "but not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -90,7 +119,7 @@
           "existing": "rw3",
           "word": 0
         },
-        "gloss": "you will give an alarm",
+        "gloss": "you shall blow an alarm",
         "language": "he",
         "lemma": "רוּעַ",
         "morph": "HVhi2mp",
