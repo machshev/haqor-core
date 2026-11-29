@@ -627,11 +627,11 @@ pub(crate) fn apply_reviews(
         has("greek_word")? && has("greek_lemma")? && has("greek_english")?,
     );
     if ot {
-        db.execute_batch(
+        db.execute_batch(&format!(
             "UPDATE word SET info_id = (SELECT base_id FROM word_info r WHERE r.info_id = word.info_id)
-               WHERE info_id IN (SELECT info_id FROM word_info WHERE base_id IS NOT NULL);
-             DELETE FROM word_info WHERE base_id IS NOT NULL;",
-        )?;
+               WHERE info_id IN (SELECT info_id FROM word_info WHERE flags & {FLAG_REVIEWED} != 0);
+             DELETE FROM word_info WHERE flags & {FLAG_REVIEWED} != 0;",
+        ))?;
     }
     if peshitta {
         db.execute_batch(
@@ -777,10 +777,11 @@ pub(crate) fn apply_reviews(
             };
             match source {
                 "ot" if ot => {
-                    let base: Option<(i64, i64, String, Option<i64>, i64, i64)> = db
+                    let (base_id, surface_id, base_root, base_gloss, base_cell, flags):
+                        (Option<i64>, i64, String, Option<i64>, Option<i64>, i64) = db
                         .query_row(
-                            "SELECT i.info_id, w.surface_id, i.root, i.gloss_id, i.cell_id, i.flags
-                             FROM word w JOIN word_info i ON i.info_id = w.info_id
+                            "SELECT i.info_id, w.surface_id, coalesce(i.root, ''), i.gloss_id, i.cell_id, coalesce(i.flags, 0)
+                             FROM word w LEFT JOIN word_info i ON i.info_id = w.info_id
                              WHERE w.ref = ?1 AND w.position = ?2",
                             params![reference, position],
                             |r| {
@@ -794,13 +795,7 @@ pub(crate) fn apply_reviews(
                                 ))
                             },
                         )
-                        .optional()?;
-                    // Every corpus word has a rendering; one without has
-                    // nothing for the review to refine.
-                    let Some((base_id, surface_id, base_root, base_gloss, cell_id, flags)) = base
-                    else {
-                        continue;
-                    };
+                        ?;
                     let gloss_id = match gloss {
                         Some(g) => Some(glosses.as_mut().unwrap().id(g)?),
                         None => base_gloss,
@@ -811,7 +806,10 @@ pub(crate) fn apply_reviews(
                             if word.vav_con { FLAG_VAV_CON } else { 0 }
                                 | if word.is_name { FLAG_IS_NAME } else { 0 },
                         ),
-                        _ => (cell_id, flags),
+                        _ => match base_cell {
+                            Some(id) => (id, flags),
+                            None => continue,
+                        },
                     };
                     db.execute(
                         "INSERT INTO word_info(surface_id, root, gloss_id, cell_id, flags, entry_id, lexeme, sense_id, base_id)
