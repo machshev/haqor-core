@@ -389,11 +389,12 @@ children, Baruch and Seraiah, Huldah's husband, Zephaniah's line.
 The kings, princes and officials of the nations the text names are described
 by hand, with their families: Aram of Damascus and Zobah, Hamath, Tyre,
 Ammon, Moab, Midian, Amalek, the Amorites beyond the Jordan, Gath and Gerar,
-the kings of Genesis 14, Edom with the Horites of Genesis 36, Egypt and Cush, Assyria, Babylon with the court of
-Daniel, and Persia with the court of Esther and the officials of Ezra and
-Nehemiah; and the foreigners of Israel's own story, from Ephron the Hittite
-and Hamor the Hivite to Goliath and the giants of Gath, Uriah the Hittite,
-Doeg, Ittai, Ornan and Ebed-melech, with Gedaliah and the captains of his day.
+the kings of Genesis 14, Edom with the Horites of Genesis 36, Egypt and
+Cush, Assyria, Babylon with the court of Daniel, and Persia with the court
+of Esther and the officials of Ezra and Nehemiah; and the foreigners of
+Israel's own story, from Ephron the Hittite and Hamor the Hivite to Goliath
+and the giants of Gath, Uriah the Hittite, Doeg, Ittai, Ornan and
+Ebed-melech, with Gedaliah and the captains of his day.
 
 - **Shimeath's husband** is not named. TIPNR made one, as father of Jozacar,
   who killed King Joash; the text names his mother alone, "Shimeath the
