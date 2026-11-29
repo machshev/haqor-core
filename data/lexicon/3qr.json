@@ -2,15 +2,15 @@
   "cognates": [],
   "created": "2026-11-21",
   "doctrine": [],
-  "gloss": "barren",
+  "gloss": "barren, hamstring",
   "id": "3qr",
   "root": "עקר",
   "status": "draft",
-  "summary": "The adjective עָקָר describes an inability to have children. Genesis 11:30 uses its feminine form of Sarai and explains that she had no child.",
+  "summary": "The adjective עָקָר describes an inability to have children. Genesis 11:30 uses its feminine form of Sarai and explains that she had no child. The verb describes hamstringing an ox. Its relationship to barrenness is unclear.",
   "tags": [
     "childbearing"
   ],
-  "updated": "2026-11-21",
+  "updated": "2026-11-29",
   "words": [
     {
       "gloss": "barren",
@@ -29,6 +29,33 @@
           "gloss": "barren",
           "id": "barren"
         }
+      ]
+    },
+    {
+      "lemma": "עִקֵּר",
+      "pos": "verb",
+      "gloss": "hamstring",
+      "stems": [
+        {
+          "stem": "piel",
+          "gloss": "hamstring",
+          "senses": [
+            {
+              "id": "hamstring",
+              "gloss": "hamstring",
+              "definition": "To disable an animal by cutting the sinews of its legs. Jacob recalls the ox his sons maimed in their anger.",
+              "evidence": [
+                {
+                  "ref": "Gen.49.6",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "bdb": [
+        "p.ez.ad"
       ]
     }
   ],

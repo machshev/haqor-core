@@ -3,9 +3,9 @@
   "created": "2026-11-19",
   "root": "קרה",
   "status": "draft",
-  "updated": "2026-11-21",
-  "gloss": "city",
-  "summary": "קִרְיָה is a city or settled town. Zion is called the city of the great King. The noun is kept under its own consonants, distinct from the verb קרה.",
+  "updated": "2026-11-29",
+  "gloss": "city, happen, roof beam",
+  "summary": "קִרְיָה names a settled city. The verb קָרָה describes what happens to someone, while קוֹרָה names a roof timber. Their relationship is uncertain.",
   "words": [
     {
       "lemma": "קִרְיָה",
@@ -27,6 +27,80 @@
             }
           ]
         }
+      ]
+    },
+    {
+      "lemma": "קָרָה",
+      "pos": "verb",
+      "gloss": "happen",
+      "stems": [
+        {
+          "stem": "hiphil",
+          "gloss": "bring about",
+          "senses": [
+            {
+              "id": "bring-about",
+              "gloss": "bring about",
+              "definition": "To cause an encounter or event. Abraham’s servant asks God to bring about the meeting he needs that day.",
+              "evidence": [
+                {
+                  "ref": "Gen.24.12",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Gen.27.20",
+                  "role": "example"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "qal",
+          "gloss": "happen",
+          "senses": [
+            {
+              "id": "happen",
+              "gloss": "happen",
+              "definition": "To befall someone. Jacob’s sons recount what happened to them in Egypt.",
+              "evidence": [
+                {
+                  "ref": "Gen.42.29",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Gen.44.29",
+                  "role": "example"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "bdb": [
+        "s.dc.aa"
+      ]
+    },
+    {
+      "lemma": "קוֹרָה",
+      "pos": "noun",
+      "gloss": "roof beam",
+      "gender": "f",
+      "senses": [
+        {
+          "id": "roof-beam",
+          "gloss": "roof beam",
+          "definition": "A timber supporting a roof. Lot speaks of guests who have come under the shelter of his roof.",
+          "evidence": [
+            {
+              "ref": "Gen.19.8",
+              "role": "defining"
+            }
+          ]
+        }
+      ],
+      "bdb": [
+        "s.dc.ae"
       ]
     }
   ],

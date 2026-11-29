@@ -2,16 +2,16 @@
   "cognates": [],
   "created": "2026-11-20",
   "doctrine": [],
-  "gloss": "female",
+  "gloss": "female, specify",
   "id": "nqb",
   "note": "Root (2026-11-21): Filed under נקב 'pierce, bore': the verb is scripture's own (2Ki 12:10 וַיִּקֹּב חֹר, Hag 1:6), Arabic نَقَبَ 'perforated, bored' (Lane p. 2833), and נְקֵבָה is its feminine qᵉṭēlā form; how 'female' comes from piercing is not shown by the verses. Other words of the root (נֶקֶב, מַקֶּבֶת if so filed) would join this entry.",
   "root": "נקב",
   "status": "draft",
-  "summary": "נְקֵבָה designates a female. Genesis pairs it with זָכָר, ‘male,’ both for humankind at creation and for the animals entering the ark.",
+  "summary": "נְקֵבָה designates a female. Genesis pairs it with זָכָר, ‘male,’ both for humankind at creation and for the animals entering the ark. The verb also means to specify something, as when Laban asks Jacob to name his wages.",
   "tags": [
     "body"
   ],
-  "updated": "2026-11-21",
+  "updated": "2026-11-29",
   "words": [
     {
       "gender": "f",
@@ -56,6 +56,33 @@
         "parallels": [],
         "phrases": []
       }
+    },
+    {
+      "lemma": "נָקַב",
+      "pos": "verb",
+      "gloss": "specify",
+      "stems": [
+        {
+          "stem": "qal",
+          "gloss": "specify",
+          "senses": [
+            {
+              "id": "specify",
+              "gloss": "specify",
+              "definition": "To state something explicitly. Laban asks Jacob to name the wages he should pay him.",
+              "evidence": [
+                {
+                  "ref": "Gen.30.28",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "bdb": [
+        "n.fa.aa"
+      ]
     }
   ]
 }

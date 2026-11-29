@@ -317,12 +317,12 @@
       "topic": "confession"
     }
   ],
-  "gloss": "mouth; speech, word; command; opening; edge (of a sword); share; according to",
+  "gloss": "mouth; speech, word; command; opening; edge (of a sword); share; according to, here",
   "id": "ph",
   "note": "Drafted 2026-11-13 for Numbers 10 (עַל־פִּי יַהְוֶה, Num 10:13); the word does not occur in Leviticus 23. Root key: the corpus files פֶּה (q.al.aa) and its Aramaic פֻּם (xq.ac.ac, under פמ) with no shared root; q.al.aa has an empty root, so the entry takes the noun’s own consonants פה as the README directs, and lexicon-brief פה finds no words. The q.al.aa tokens (505) include the place Pi-hahiroth (Exo 14:2, 9; Num 33:7), not a person and so no name entry; פִּיפִיּוֹת (Isa 41:15; Psa 149:6), whose own key q.bi.ae (a cross-reference filed under פימ) has no tokens; and פִּים of 1Sa 13:21, which has no key of its own (q.bi.aa is BDB’s root heading פים/פאם). Left out: פֹּה “here” (q.am.aa, 82 tokens; also פֹּא q.aa.ab, פּוֹ), the same consonants but an adverb with its own cognates (Ugaritic p “here”, Segert p. 197; Phoenician) and no tie to the mouth: a homograph entry of its own. Left out also פִּימָה “fat” (Job 15:27, q.bi.ab) and פֵּאָה “corner, side” (q.ab.ab), which BDB puts under other roots; whether either goes back to פה is not shown. Leads not followed: Akkadian šinipu “two-thirds” (Oracc armep x000018890) beside פִּי שְׁנַיִם “two parts” (Zec 13:8); and the Judean weights inscribed pym, which would give פִּים a value of about two-thirds of a shekel (archaeological, not in sources.json). Not consulted: Leslau and Dillmann for Ge'ez (Wiktionary only), DULAT for Ugaritic, Payne Smith for the Syriac (SEDRA used). Peshitta: SEDRA lexeme 2465 ܦܘܡܐ, 86 tokens in 80 verses, found through the Peshitta text. Open questions: (1) whether פִּים belongs here; (2) the ‘share’ sense rests on the three פִּי שְׁנַיִם verses; (3) the doctrine notes.",
   "root": "פה",
   "status": "draft",
-  "summary": "פֶּה is the mouth. The dove holds an olive leaf in her beak (Gen 8:11), and a person kisses with the mouth (1Ki 19:18). Above all the mouth speaks: what comes out of a man’s mouth is his word, and what comes out of Yahweh’s mouth is his word, by which man lives (Deu 8:3) and which the prophets speak because he puts it in their mouths (Deu 18:18; Jer 1:9). So עַל־פִּי יַהְוֶה is “at Yahweh’s command”: Israel set out and camped by it (Num 9:18; 10:13), and to rebel against his mouth is to disobey him (Num 20:24). By likeness the mouth is any opening (of a well, a sack, a cave, the earth, the grave), the edge of a sword that “eats” (לְפִי־חֶרֶב), a share (פִּי שְׁנַיִם, “two shares”, Deu 21:17), and, with prepositions, “according to” (לְפִי, כְּפִי). The Aramaic פֻּם and the Peshitta’s pūmā are the same word, and it is mouth in every Semitic language.",
+  "summary": "פֶּה is the mouth. The dove holds an olive leaf in her beak (Gen 8:11), and a person kisses with the mouth (1Ki 19:18). Above all the mouth speaks: what comes out of a man’s mouth is his word, and what comes out of Yahweh’s mouth is his word, by which man lives (Deu 8:3) and which the prophets speak because he puts it in their mouths (Deu 18:18; Jer 1:9). So עַל־פִּי יַהְוֶה is “at Yahweh’s command”: Israel set out and camped by it (Num 9:18; 10:13), and to rebel against his mouth is to disobey him (Num 20:24). By likeness the mouth is any opening (of a well, a sack, a cave, the earth, the grave), the edge of a sword that “eats” (לְפִי־חֶרֶב), a share (פִּי שְׁנַיִם, “two shares”, Deu 21:17), and, with prepositions, “according to” (לְפִי, כְּפִי). The Aramaic פֻּם and the Peshitta’s pūmā are the same word, and it is mouth in every Semitic language. The adverb פֹּה points to the speaker’s location. Its relationship to the noun for mouth is uncertain.",
   "tags": [
     "body",
     "mouth",
@@ -334,7 +334,7 @@
     "witness",
     "sword"
   ],
-  "updated": "2026-11-20",
+  "updated": "2026-11-29",
   "words": [
     {
       "bdb": [
@@ -1552,6 +1552,35 @@
         }
       ],
       "summary": "The Peshitta’s ܦܘܡܐ (pūmā), 86 times in the New Testament, for στόμα, including where the New Testament quotes the Hebrew פֶּה, and with the Hebrew’s own idioms: the mouth of the sword, a sword of two mouths, the mouth of the prophets."
+    },
+    {
+      "lemma": "פֹּה",
+      "pos": "adverb",
+      "gloss": "here",
+      "senses": [
+        {
+          "id": "here",
+          "gloss": "here",
+          "definition": "At the place where the speaker is. Abraham tells the servants to stay here with the donkey while he and the boy go farther.",
+          "evidence": [
+            {
+              "ref": "Gen.19.12",
+              "role": "defining"
+            },
+            {
+              "ref": "Gen.22.5",
+              "role": "example"
+            },
+            {
+              "ref": "Gen.40.15",
+              "role": "example"
+            }
+          ]
+        }
+      ],
+      "bdb": [
+        "q.am.aa"
+      ]
     }
   ]
 }

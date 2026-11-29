@@ -2,16 +2,16 @@
   "cognates": [],
   "created": "2026-11-20",
   "doctrine": [],
-  "gloss": "thorn, thorny plant",
+  "gloss": "thorn, thorny plant, loathe",
   "id": "qw9",
   "note": "Root (2026-11-21): Filed under the hollow root קוץ, the noun's own consonants with the mater ו taken as the middle radical. One spelling, one entry: the verb קוּץ 'loathe, dread' (Gen 27:46, Exo 1:12) and קְוֻצּוֹת 'locks' (Song 5:2) share the key, the latter possibly from the same 'spiky' image; neither link is shown by the verses.",
   "root": "קוצ",
   "status": "draft",
-  "summary": "קוֹץ names a thorn or thorny plant. In Genesis 3:18 the singular describes the thorns that spring from the ground alongside thistles.",
+  "summary": "קוֹץ names a thorn or thorny plant. In Genesis 3:18 the singular describes the thorns that spring from the ground alongside thistles. The verb of the same spelling expresses loathing, as when Rebekah speaks of her life among the daughters of Heth.",
   "tags": [
     "plants"
   ],
-  "updated": "2026-11-21",
+  "updated": "2026-11-29",
   "words": [
     {
       "gender": "m",
@@ -38,6 +38,33 @@
         "parallels": [],
         "phrases": []
       }
+    },
+    {
+      "lemma": "קוּץ",
+      "pos": "verb",
+      "gloss": "loathe",
+      "stems": [
+        {
+          "stem": "qal",
+          "gloss": "loathe",
+          "senses": [
+            {
+              "id": "loathe",
+              "gloss": "loathe",
+              "definition": "To feel revulsion or weariness. Rebekah says the daughters of Heth have made her weary of her life.",
+              "evidence": [
+                {
+                  "ref": "Gen.27.46",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "bdb": [
+        "s.ax.aa"
+      ]
     }
   ]
 }
