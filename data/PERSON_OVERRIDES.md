@@ -389,18 +389,28 @@ children, Baruch and Seraiah, Huldah's husband, Zephaniah's line.
 The kings, princes and officials of the nations the text names are described
 by hand, with their families: Aram of Damascus and Zobah, Hamath, Tyre,
 Ammon, Moab, Midian, Amalek, the Amorites beyond the Jordan, Gath and Gerar,
-and the kings of Genesis 14.
+the kings of Genesis 14, and Egypt and Cush.
 
 - **Shimeath's husband** is not named. TIPNR made one, as father of Jozacar,
   who killed King Joash; the text names his mother alone, "Shimeath the
   Ammonitess" (2 Kings 12:21; 2 Chronicles 24:26). The husband is dropped.
 - **Ariel** (2 Samuel 23:20) was dated to the exile and return; the two
   "ariels of Moab" Benaiah struck down are of David's day.
+- **Tahpenes** and her sister had a father TIPNR inferred to join them; the
+  text calls them sisters (1 Kings 11:19), and the father is dropped.
+- **Bithiah** (1 Chronicles 4:18) was an uncertain wife of Mered; the verse
+  says she is "the daughter of Pharaoh, whom Mered took".
+- **Jarha** the Egyptian married Sheshan's daughter, who is not named
+  (1 Chronicles 2:34-35). TIPNR took her for Ahlai, Sheshan's one child named
+  (2:31); the links are marked uncertain.
 
 Still as TIPNR has them, with the reason in each summary: one record for the
 Ben-hadad son of Tabrimmon of Asa's day and the Ben-hadad of Ahab's (1 Kings
 20, whose father fought Omri, 20:34); one for the Abimelech of Gerar of
-Abraham's day and of Isaac's (Genesis 20; 26); and one for Achish son of
-Maoch, David's host, and Achish son of Maacah of Solomon's third year
-(1 Kings 2:39). The three kings Nahash of Ammon (Saul's enemy, Hanun's
-father, Shobi's father) stay three records; the text does not join them.
+Abraham's day and of Isaac's (Genesis 20; 26); one for Achish son of Maoch,
+David's host, and Achish son of Maacah of Solomon's third year (1 Kings
+2:39); one for the Pharaoh whose daughter Solomon married and the Pharaoh who
+sheltered Hadad (1 Kings 11:18-22); and Hophra keeps the Pharaoh of Ezekiel
+29-32, whom the text does not name. The three records of Nahash of Ammon
+(Saul's enemy, Hanun's father, Shobi's father) stay three; the text does not
+join them.

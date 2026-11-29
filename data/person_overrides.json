@@ -32,7 +32,8 @@
     { "key": "2iytaamaar@1Ki.2.27d", "name": "Unnamed#4", "note": "See 2iytaamaar@1Ki.2.27a." },
     { "key": "wife-of-heli@Luk.1.5", "name": "wife of Heli", "note": "A wife TIPNR inferred for Heli, as mother of Mary and sister of Elizabeth, from Mary being Elizabeth's relative (Luke 1:36). No verse names Mary's mother." },
     { "key": "a-wife-of-josiah@1Ch.3.15", "name": "a wife of Josiah", "note": "A wife TIPNR inferred for Josiah as mother of Shallum, whom it kept apart from Jehoahaz. Shallum is Jehoahaz, the son of Hamutal (Jeremiah 22:11; 2 Kings 23:31)." },
-    { "key": "husband-of-shimeath@2Ki.12.21", "name": "husband of Shimeath", "note": "A husband TIPNR inferred for Shimeath, as father of Jozacar. The text names Jozacar's mother alone (2 Kings 12:21; 2 Chronicles 24:26)." }
+    { "key": "husband-of-shimeath@2Ki.12.21", "name": "husband of Shimeath", "note": "A husband TIPNR inferred for Shimeath, as father of Jozacar. The text names Jozacar's mother alone (2 Kings 12:21; 2 Chronicles 24:26)." },
+    { "key": "father-of-tahpenes@1Ki.11.19", "name": "father of Tahpenes", "note": "A father TIPNR inferred for Tahpenes and her sister. The text calls them sisters (1 Kings 11:19) and names no father." }
   ],
   "people": [
     {
@@ -1959,7 +1960,19 @@
     { "key": "6aapat@1Ki.4.11", "name": "Taphath", "description": "Daughter of Solomon; wife of Ben-abinadab, his officer over Naphoth-dor" },
     { "key": "bbaacemat@1Ki.4.15", "name": "Basemath", "description": "Daughter of Solomon; wife of Ahimaaz, his officer in Naphtali" },
     { "key": "daughter-of-pharaoh@1Ki.3.1", "name": "daughter of Pharaoh", "note": "TIPNR gave her Tahpenes for a mother. Tahpenes is the queen of the Pharaoh who sheltered Hadad the Edomite (1 Kings 11:19-20); nothing says she was the mother of Solomon's wife.", "description": "Daughter of Pharaoh king of Egypt; wife of Solomon, who built her a house", "unlink": [["mother", "tta7eppeneeys@1Ki.11.19"]] },
-    { "key": "tta7eppeneeys@1Ki.11.19", "name": "Tahpenes", "unlink": [["child", "daughter-of-pharaoh@1Ki.3.1"]] },
+    {
+      "key": "tta7eppeneeys@1Ki.11.19",
+      "name": "Tahpenes",
+      "note": "TIPNR gave her and her sister a father it inferred, to join them; the text calls them sisters, and the father is dropped.",
+      "description": "Queen of Egypt, wife of Pharaoh, whose sister married Hadad the Edomite",
+      "summary": [
+        "The queen, wife of the Pharaoh who took in Hadad the Edomite. Pharaoh gave her sister to Hadad as wife, and she weaned their son Genubath in Pharaoh's house, among Pharaoh's sons (1 Kings 11:19-20)."
+      ],
+      "links": [
+        ["sibling", "sister-of-tahpenes@1Ki.11.19", ""],
+        ["partner", "ppare3oh@1Ki.3.1", ""]
+      ]
+    },
     {
       "key": "re7abe3aam@1Ki.11.43",
       "name": "Rehoboam",
@@ -4558,6 +4571,220 @@
       "summary": [
         "Abimelech's friend, who came with him and Phicol from Gerar to make a covenant with Isaac (Genesis 26:26-31)."
       ]
+    },
+    {
+      "key": "ppare3oh@Gen.12.15",
+      "name": "Pharaoh",
+      "description": "The Pharaoh who took Sarai into his house in Abram's day",
+      "summary": [
+        "When Abram went down to Egypt in the famine and said Sarai was his sister, Pharaoh's princes praised her to him and she was taken into his house; he treated Abram well for her sake. Yahweh struck Pharaoh and his house with great plagues, and he sent Abram away with his wife and all he had (Genesis 12:10-20)."
+      ]
+    },
+    {
+      "key": "ppare3oh@Gen.37.36",
+      "name": "Pharaoh",
+      "description": "The Pharaoh whose dreams Joseph interpreted, who set him over all Egypt",
+      "summary": [
+        "Potiphar, who bought Joseph, was his officer (Genesis 37:36; 39:1). He was angry with his chief cupbearer and chief baker, and Joseph interpreted their dreams in prison (40:1-23).",
+        "Two years later he dreamed of seven fat and seven thin cows and of seven good and seven thin ears of grain. Joseph interpreted the dreams as seven years of plenty and seven of famine, and Pharaoh set him over all the land of Egypt, gave him his signet ring, named him Zaphenath-paneah and gave him Asenath as wife (Genesis 41:1-45).",
+        "He welcomed Joseph's brothers and told him to bring his father and households to the best of the land; Jacob blessed him and settled in Goshen (Genesis 45:16-20; 47:1-12). Through Joseph he bought all the land of Egypt for grain, except the priests' land, and took a fifth of the harvest (47:13-26). He let Joseph go up to bury his father (50:4-7).",
+        "Stephen: God gave Joseph favour and wisdom before Pharaoh king of Egypt (Acts 7:10, 13)."
+      ]
+    },
+    {
+      "key": "ppare3oh@Exo.1.11",
+      "name": "Pharaoh",
+      "description": "The Pharaoh who oppressed Israel and ordered their sons thrown into the Nile",
+      "summary": [
+        "A new king arose over Egypt who did not know Joseph. He set taskmasters over Israel, who built the store cities Pithom and Raamses for him; he told the Hebrew midwives to kill the sons at birth, and then commanded all his people to throw every son born into the Nile (Exodus 1:8-22).",
+        "His daughter drew Moses from the river and he became her son (Exodus 2:5-10; Acts 7:21). When Pharaoh heard Moses had killed an Egyptian he sought to kill him, and Moses fled to Midian (Exodus 2:15). In the course of those many days the king of Egypt died (2:23). By faith Moses refused to be called the son of Pharaoh's daughter (Hebrews 11:24)."
+      ]
+    },
+    {
+      "key": "ppare3oh@Exo.3.10",
+      "name": "Pharaoh",
+      "description": "The Pharaoh of the exodus, to whom Moses said, \"Let my people go\"",
+      "summary": [
+        "Yahweh sent Moses to him to bring Israel out of Egypt (Exodus 3:10). He answered Moses and Aaron, \"Who is Yahweh, that I should obey his voice?\", and made the Israelites gather their own straw (5:1-21).",
+        "Yahweh hardened his heart, and he hardened his own, through the plagues; he would not let Israel go until the firstborn of Egypt died, from his own firstborn on the throne, and then he called Moses and Aaron by night and told them to go (Exodus 7:1-12:32).",
+        "He pursued Israel with his chariots to the sea, and Yahweh got glory over him; his chariots and his army were thrown into the sea (Exodus 14:1-28; 15:4, 19; Psalm 136:15). Paul cites the word to him, \"For this very purpose I raised you up, that I might show my power in you\" (Romans 9:17; Exodus 9:16)."
+      ]
+    },
+    {
+      "key": "ppare3oh@1Ki.3.1",
+      "name": "Pharaoh",
+      "description": "The Pharaoh whose daughter Solomon married, who gave her Gezer as a dowry",
+      "summary": [
+        "Solomon made a marriage alliance with Pharaoh king of Egypt and took his daughter, and brought her into the city of David until he had built his house (1 Kings 3:1; 7:8; 9:24; 2 Chronicles 8:11). Pharaoh had taken Gezer, burned it and killed its Canaanites, and gave it as a dowry to his daughter (1 Kings 9:16).",
+        "TIPNR gives this record the Pharaoh who took in Hadad the Edomite as a boy in David's day, gave him the sister of his wife Tahpenes the queen, and let him go home when David and Joab were dead (1 Kings 11:18-22). The text does not say whether he is the same king."
+      ]
+    },
+    {
+      "key": "ppare3oh@1Ch.4.18",
+      "name": "Pharaoh",
+      "description": "Father of Bithiah, whom Mered of Judah took as wife",
+      "summary": [
+        "Bithiah, whom Mered of Judah took as wife, is called \"the daughter of Pharaoh\" (1 Chronicles 4:18). The text does not say which Pharaoh, nor when."
+      ]
+    },
+    {
+      "key": "ppare3oh@2Ki.18.21",
+      "name": "Pharaoh",
+      "description": "The king of Egypt of Hezekiah's day, \"a broken reed\" to trust in",
+      "summary": [
+        "The Rabshakeh mocked Hezekiah for trusting in Egypt, \"this broken reed\", which pierces the hand of anyone who leans on it: \"so is Pharaoh king of Egypt to all who trust in him\" (2 Kings 18:21; Isaiah 36:6). Isaiah warned those who went down to Egypt to shelter in Pharaoh's strength (Isaiah 30:2-3), and mocked the wise counsellors of Pharaoh (19:11). Tirhakah king of Cush came out against Sennacherib in those days (2 Kings 19:9)."
+      ]
+    },
+    {
+      "key": "ppare3oh@Jer.25.19",
+      "name": "Pharaoh",
+      "description": "The king of Egypt among the nations made to drink the cup of wrath",
+      "summary": [
+        "First among the nations to whom Jeremiah gave the cup of the wine of Yahweh's wrath, after Jerusalem and Judah, was Pharaoh king of Egypt, with his servants, princes and people (Jeremiah 25:15-19)."
+      ]
+    },
+    {
+      "key": "ppare3oh@Jer.37.5",
+      "name": "Hophra",
+      "description": "Pharaoh Hophra, whose army came out in Zedekiah's day; given into his enemies' hand",
+      "summary": [
+        "Pharaoh's army came out of Egypt while the Chaldeans besieged Jerusalem, and they withdrew; Jeremiah said the army would go back to Egypt and the Chaldeans return (Jeremiah 37:5-11). Yahweh said he would give Pharaoh Hophra king of Egypt into the hand of his enemies, as he gave Zedekiah to Nebuchadnezzar (44:30).",
+        "TIPNR gives this record the Pharaoh of Ezekiel's oracles of the tenth to the twelfth years of the exile, the great dragon in the Nile whose arm Yahweh would break (Ezekiel 17:17; 29:2-3; 30:21-25; 31:2, 18; 32:2, 31-32), and Pharaoh's house in Tahpanhes (Jeremiah 43:9) and his striking of Gaza (47:1). The text names Hophra only in Jeremiah 44:30."
+      ]
+    },
+    {
+      "key": "nekwo@2Ki.23.29",
+      "name": "Neco",
+      "description": "Pharaoh Neco, who killed Josiah at Megiddo and made Jehoiakim king",
+      "summary": [
+        "King of Egypt, who went up to the king of Assyria at the Euphrates. Josiah went out against him, though Neco sent to say God had told him to hurry and Josiah should not oppose God, and Neco killed him at Megiddo (2 Kings 23:29; 2 Chronicles 35:20-24).",
+        "He put Jehoahaz in bonds at Riblah, laid a tribute on the land, made Eliakim king and renamed him Jehoiakim, and took Jehoahaz to Egypt (2 Kings 23:33-35; 2 Chronicles 36:3-4).",
+        "Nebuchadnezzar struck his army at Carchemish on the Euphrates in the fourth year of Jehoiakim (Jeremiah 46:2)."
+      ]
+    },
+    {
+      "key": "swo2@2Ki.17.4",
+      "name": "So",
+      "description": "King of Egypt to whom Hoshea of Israel sent, withholding his tribute to Assyria",
+      "summary": [
+        "King of Egypt. Hoshea king of Israel sent messengers to him and stopped paying tribute to the king of Assyria, who found him in conspiracy and shut him up in prison (2 Kings 17:4)."
+      ]
+    },
+    {
+      "key": "xiyxaq@1Ki.11.40",
+      "name": "Shishak",
+      "description": "King of Egypt who sheltered Jeroboam and plundered Jerusalem in Rehoboam's fifth year",
+      "summary": [
+        "King of Egypt, to whom Jeroboam fled from Solomon, staying until Solomon's death (1 Kings 11:40).",
+        "In the fifth year of Rehoboam he came up against Jerusalem, because they had forsaken Yahweh, with 1,200 chariots and 60,000 horsemen and people without number, and took the fortified cities of Judah. When the princes humbled themselves Yahweh did not destroy them, but they became his servants; he took the treasures of the house of Yahweh and of the king's house, and the shields of gold Solomon had made (1 Kings 14:25-26; 2 Chronicles 12:2-9)."
+      ]
+    },
+    {
+      "key": "ttirehaaqaah@2Ki.19.9",
+      "name": "Tirhakah",
+      "description": "King of Cush, who came out to fight Sennacherib in Hezekiah's day",
+      "summary": [
+        "King of Cush. When Sennacherib heard he had come out to fight him, he sent messengers again to Hezekiah to tell him not to trust in his God (2 Kings 19:9; Isaiah 37:9)."
+      ]
+    },
+    {
+      "key": "ppwo6iypar@Gen.37.36",
+      "name": "Potiphar",
+      "description": "Pharaoh's officer, captain of the guard, who bought Joseph",
+      "summary": [
+        "An Egyptian, an officer of Pharaoh, captain of the guard, who bought Joseph from the Ishmaelites (Genesis 37:36; 39:1). Yahweh blessed his house for Joseph's sake, and he put everything he had in Joseph's hand. When his wife accused Joseph, he was angry and put him in the prison where the king's prisoners were kept (39:2-20)."
+      ]
+    },
+    {
+      "key": "ppwo6iy-paera3@Gen.41.45",
+      "name": "Potiphera",
+      "description": "Priest of On, father of Asenath, Joseph's wife",
+      "summary": [
+        "Priest of On, whose daughter Asenath Pharaoh gave to Joseph as wife; she bore Manasseh and Ephraim (Genesis 41:45, 50; 46:20)."
+      ]
+    },
+    {
+      "key": "2aasenat@Gen.41.45",
+      "name": "Asenath",
+      "description": "Daughter of Potiphera priest of On; wife of Joseph, mother of Manasseh and Ephraim",
+      "summary": [
+        "Daughter of Potiphera priest of On. Pharaoh gave her to Joseph as wife, and before the years of famine she bore him Manasseh and Ephraim (Genesis 41:45, 50-52; 46:20)."
+      ]
+    },
+    {
+      "key": "sister-of-tahpenes@1Ki.11.19",
+      "name": "sister of Tahpenes",
+      "note": "Her inferred father, TIPNR's father of Tahpenes, is dropped.",
+      "description": "Sister of Queen Tahpenes; wife of Hadad the Edomite, mother of Genubath",
+      "summary": [
+        "Sister of Tahpenes the queen of Egypt. Pharaoh gave her as wife to Hadad the Edomite, and she bore him Genubath (1 Kings 11:19-20)."
+      ],
+      "links": [
+        ["sibling", "tta7eppeneeys@1Ki.11.19", ""],
+        ["partner", "headad@1Ki.11.14", ""],
+        ["child", "ggenubat@1Ki.11.20", ""]
+      ]
+    },
+    {
+      "key": "headad@1Ki.11.14",
+      "name": "Hadad",
+      "description": "Hadad the Edomite, of the royal house of Edom, raised up as Solomon's adversary",
+      "summary": [
+        "Hadad the Edomite, of the royal seed in Edom. When Joab stayed six months in Edom cutting off every male, Hadad, still a little boy, fled with some of his father's servants through Midian and Paran to Egypt. Pharaoh gave him a house and land, and gave him the sister of Queen Tahpenes as wife; she bore him Genubath (1 Kings 11:14-20).",
+        "When he heard that David and Joab were dead he asked Pharaoh to let him go to his own land, and God raised him up as an adversary to Solomon (1 Kings 11:14, 21-22, 25)."
+      ]
+    },
+    {
+      "key": "ggenubat@1Ki.11.20",
+      "name": "Genubath",
+      "description": "Son of Hadad the Edomite, brought up among Pharaoh's sons",
+      "summary": [
+        "Son of Hadad the Edomite by the sister of Queen Tahpenes. Tahpenes weaned him in Pharaoh's house, and he lived there among the sons of Pharaoh (1 Kings 11:20)."
+      ]
+    },
+    {
+      "key": "bbiteyaah@1Ch.4.18",
+      "name": "Bithiah",
+      "note": "TIPNR marked her link to Mered uncertain. 1 Chronicles 4:18 says \"Bithiah the daughter of Pharaoh, whom Mered took\".",
+      "description": "\"Daughter of Pharaoh\", whom Mered of Judah took as wife",
+      "summary": [
+        "\"These are the sons of Bithiah the daughter of Pharaoh, whom Mered took\" (1 Chronicles 4:18), in the line of Ezrah in Judah. The verse before names Miriam, Shammai and Ishbah the father of Eshtemoa as born to \"her\", and the verses are often read with the end of 4:18 before them; TIPNR makes them Bithiah's (4:17)."
+      ],
+      "unlink": [["partner", "maeraed@1Ch.4.17"]],
+      "link": [["partner", "maeraed@1Ch.4.17", ""]]
+    },
+    {
+      "key": "daughter-of-pharaoh@Exo.2.5",
+      "name": "daughter of Pharaoh",
+      "description": "Pharaoh's daughter who drew Moses out of the Nile and brought him up as her son",
+      "summary": [
+        "She came down to bathe at the Nile, saw the basket among the reeds, and took pity on the crying Hebrew child. At his sister's word she gave him to his own mother to nurse, and when he grew he became her son; she named him Moses, \"because I drew him out of the water\" (Exodus 2:5-10). Stephen says she brought him up as her own son (Acts 7:21). Moses by faith refused to be called her son (Hebrews 11:24)."
+      ]
+    },
+    {
+      "key": "yare7aa3@1Ch.2.34",
+      "name": "Jarha",
+      "note": "TIPNR took the daughter Sheshan gave him for Ahlai, named among Sheshan's sons in 2:31; 2:34-35 does not name her, and the links are marked uncertain.",
+      "description": "Egyptian servant of Sheshan of Judah, who married his master's daughter",
+      "summary": [
+        "An Egyptian, servant of Sheshan of the line of Jerahmeel. Sheshan had no sons, only daughters, and gave him his daughter as wife, and she bore him Attai (1 Chronicles 2:34-35). Sheshan's one child named is Ahlai (2:31), whom TIPNR takes for her."
+      ],
+      "unlink": [["partner", "2a7elaay@1Ch.2.31"]],
+      "link": [["partner", "2a7elaay@1Ch.2.31", "?"]]
+    },
+    {
+      "key": "2a7elaay@1Ch.2.31",
+      "name": "Ahlai",
+      "note": "TIPNR takes her for the unnamed daughter Sheshan gave Jarha (1 Chronicles 2:34-35); the links to Jarha and Attai are marked uncertain.",
+      "unlink": [["partner", "yare7aa3@1Ch.2.34"], ["child", "3attay@1Ch.2.35"]],
+      "link": [["partner", "yare7aa3@1Ch.2.34", "?"], ["child", "3attay@1Ch.2.35", "?"]]
+    },
+    {
+      "key": "3attay@1Ch.2.35",
+      "name": "Attai",
+      "note": "His mother is Sheshan's unnamed daughter (1 Chronicles 2:35); TIPNR's Ahlai is marked uncertain.",
+      "unlink": [["mother", "2a7elaay@1Ch.2.31"]],
+      "link": [["mother", "2a7elaay@1Ch.2.31", "?"]]
     }
   ]
 }
