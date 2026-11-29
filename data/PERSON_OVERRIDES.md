@@ -24,9 +24,9 @@ Each entry of `people` amends one TIPNR record, a person or other named thing
   `[relation, key, flag]`: `relation` one of `father`, `mother`, `sibling`,
   `partner`, `child`; `key` the other record's; `flag` TIPNR's `a` (an
   ancestor rather than a parent), `d` (a people descended from them), `f` (a
-  founder), `?` (uncertain), or Haqor's `m` (a maker rather than a parent), or
-  empty. A link is one-sided: amend the other record too where it should
-  change with it.
+  founder), `?` (uncertain), Haqor's `m` (a maker rather than a parent) or
+  `s` (a father "as was supposed"), or empty. A link is one-sided: amend the
+  other record too where it should change with it.
 
 A build fails if an entry's key matches no record, its name differs, it amends
 nothing, or a link names an unknown relation, flag or record.
@@ -43,7 +43,7 @@ from Shem to Terah's household.
 
 - **Adam** has no parents. Luke's genealogy, which goes back from son to
   father, ends "Adam, of God" (Luke 3:38), so Yahweh is linked as his father
-  with the flag `m`, which the app shows as his maker. TIPNR made Eve his
+  with the flag `m`, which the app shows as "by creation". TIPNR made Eve his
   sister as well as his wife; she was built from his side (Genesis 2:21-23),
   and the sibling links are removed.
 - **Noah's wife** is not named in the text (Genesis 6:18; 7:7, 13; 8:16, 18).
@@ -68,3 +68,18 @@ from Shem to Terah's household.
   (Abraham's grandfather and brother), the two Havilahs and the two Shebas of
   Genesis 10 (Cush's line and Joktan's), Kenan and Luke's Cainan, and the
   Naamah of Genesis 4 and Rehoboam's mother.
+
+## Jesus
+
+TIPNR made Joseph the father of Jesus. His Father is God: "the holy one to be
+born will be called the Son of God" (Luke 1:35), so Yahweh is linked as his
+father, with Mary his mother. Joseph was his father "as was supposed" (Luke
+3:23): Joseph's record keeps him as a child with the flag `s`, so the line of
+Matthew 1 still reaches him, and the app says how.
+
+Yahweh's record lists the two the text calls "of God" in a line of descent:
+Adam, whom he formed, and Jesus, his Son. Adam is not linked as a brother of
+Jesus: the text calls him a type of him, and Jesus "the last Adam" (Romans
+5:14; 1 Corinthians 15:45), and Jesus is Adam's descendant (Luke
+3:23-38). Both summaries say so.
+

@@ -318,7 +318,8 @@ TIPNR describes most people in a formula ("Man living at the time before the
 Flood") and here and there records what the text does not say, so
 `data/person_overrides.json` describes people as the text does, and corrects
 their family links: Adam the first man, with Yahweh as his maker (Luke 3:38);
-Noah with no named wife, where TIPNR had Naamah of Genesis 4:22; the two
+Noah with no named wife, where TIPNR had Naamah of Genesis 4:22; Jesus the
+Son of God, and of Joseph "as was supposed" (Luke 3:23); the two
 Enochs and the two Lamechs told apart. See `data/PERSON_OVERRIDES.md`.
 `Bible::namesakes` lists the other records of a record's name.
 

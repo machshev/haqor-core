@@ -12,9 +12,10 @@ pub const PERSON_OVERRIDES: &str = "person_overrides.json";
 /// The relations a link may have, as TIPNR's.
 const RELATIONS: [&str; 5] = ["father", "mother", "sibling", "partner", "child"];
 
-/// The flags a link may carry: TIPNR's, and `m` for a maker rather than a
-/// parent (Adam, "of God": Luke 3:38).
-const FLAGS: [&str; 6] = ["", "a", "d", "f", "?", "m"];
+/// The flags a link may carry: TIPNR's, `m` for a maker rather than a parent
+/// (Adam, "of God": Luke 3:38) and `s` for a father "as was supposed" (Joseph:
+/// Luke 3:23).
+const FLAGS: [&str; 7] = ["", "a", "d", "f", "?", "m", "s"];
 
 /// Amend TIPNR's records as `person_overrides.json` says: an entry's
 /// `description` and `summary` replace its record's, and its `links` all of

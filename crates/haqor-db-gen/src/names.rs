@@ -74,7 +74,8 @@ CREATE TABLE name_form(
 -- Links to other records: father, mother, sibling, partner, child, founder,
 -- inhabitant. `flag` is TIPNR's: a (an ancestor rather than a parent), d (a
 -- people descended from them), f (a founder), ? (uncertain), or empty; or
--- Haqor's m (a maker rather than a parent: Adam, \"of God\").
+-- Haqor's m (a maker rather than a parent: Adam, \"of God\") and s (a father
+-- \"as was supposed\": Joseph).
 CREATE TABLE name_link(
     entity_id INTEGER NOT NULL,
     ord       INTEGER NOT NULL,

@@ -496,6 +496,63 @@
     { "key": "Sheba@Gen.10.28", "name": "Sheba", "description": "Son of Joktan, in Shem's line through Eber" },
     { "key": "Ophir@Gen.10.29", "name": "Ophir", "description": "Son of Joktan, in Shem's line through Eber" },
     { "key": "Havilah@Gen.10.29", "name": "Havilah", "description": "Son of Joktan, in Shem's line through Eber" },
-    { "key": "Jobab@Gen.10.29", "name": "Jobab", "description": "Son of Joktan, in Shem's line through Eber" }
+    { "key": "Jobab@Gen.10.29", "name": "Jobab", "description": "Son of Joktan, in Shem's line through Eber" },
+
+    {
+      "key": "Jesus@Isa.7.14",
+      "name": "Jesus",
+      "note": "TIPNR made Joseph his father. His Father is God (Luke 1:35); Joseph was his father 'as was supposed' (Luke 3:23), which Joseph's link to him says with the flag s.",
+      "description": "The Son of God, born of Mary; the Christ, son of David and of Abraham",
+      "summary": [
+        "The Son of God. The angel told Mary, \"Holy spirit will come upon you, and the power of the Most High will overshadow you; therefore the holy one to be born will be called the Son of God\" (Luke 1:35; Matthew 1:18-20).",
+        "At his baptism, and again on the mountain, a voice from heaven said, \"This is my beloved Son\" (Matthew 3:17; 17:5).",
+        "Born of Mary in Bethlehem of Judea (Matthew 2:1; Luke 2:4-7): the seed of the woman, of Abraham and of David (Genesis 3:15; Galatians 3:16; 4:4; Romans 1:3).",
+        "Joseph, Mary's husband, was his father only \"as was supposed\" (Luke 3:23). Matthew traces the line of Abraham and David down to Joseph (Matthew 1:1-16); Luke's genealogy goes back to \"Adam, of God\" (Luke 3:23-38).",
+        "He was named Jesus, \"for he will save his people from their sins\" (Matthew 1:21), and Immanuel, \"God with us\" (Isaiah 7:14; Matthew 1:23).",
+        "His brothers were James, Joses, Simon and Judas, and he had sisters (Matthew 13:55-56; Mark 6:3).",
+        "He died for our sins, was buried, and was raised on the third day (1 Corinthians 15:3-4). God has made him both Lord and Christ (Acts 2:36).",
+        "Paul calls him the last Adam, and Adam a type of him (1 Corinthians 15:45; Romans 5:14)."
+      ],
+      "links": [
+        ["father", "LORD@Gen.1.1", ""],
+        ["mother", "Mary@Mat.1.16", ""],
+        ["sibling", "James@Mat.13.55", ""],
+        ["sibling", "Joses@Mat.13.55", ""],
+        ["sibling", "Simon@Mat.13.55", ""],
+        ["sibling", "Jude@Mat.13.55", ""]
+      ]
+    },
+    {
+      "key": "Joseph@Mat.1.16",
+      "name": "Joseph",
+      "note": "TIPNR made him the father of Jesus without qualification, and dated him to the exile and return. His link to Jesus carries the flag s: 'as was supposed' (Luke 3:23).",
+      "description": "Husband of Mary the mother of Jesus; a carpenter of David's line",
+      "summary": [
+        "A son of David (Matthew 1:20). Matthew names his father Jacob (Matthew 1:16); Luke writes \"Joseph, of Heli\" (Luke 3:23).",
+        "Husband of Mary. Before they came together she was found to be with child of holy spirit, and an angel told him to take her as his wife and to name the child Jesus (Matthew 1:18-25).",
+        "Jesus was his son \"as was supposed\" (Luke 3:23); the child's Father is God (Luke 1:35).",
+        "He took the child and his mother to Egypt, and back to Nazareth in Galilee (Matthew 2:13-23).",
+        "A carpenter. James, Joses, Simon and Judas, the brothers of Jesus, and his sisters are named with him (Matthew 13:55-56)."
+      ],
+      "links": [
+        ["father", "Jacob@Mat.1.15", ""],
+        ["sibling", "Alphaeus@Mat.10.3", "?"],
+        ["partner", "Mary@Mat.1.16", ""],
+        ["child", "Jesus@Isa.7.14", "s"],
+        ["child", "James@Mat.13.55", ""],
+        ["child", "Joses@Mat.13.55", ""],
+        ["child", "Simon@Mat.13.55", ""],
+        ["child", "Jude@Mat.13.55", ""]
+      ]
+    },
+    {
+      "key": "LORD@Gen.1.1",
+      "name": "LORD",
+      "note": "The two the text calls 'of God' by name in a line of descent: Adam, whom he formed (Luke 3:38; flag m), and Jesus, his Son (Luke 1:35). Only links are given; TIPNR's description and summary stand.",
+      "links": [
+        ["child", "Adam@Gen.2.19", "m"],
+        ["child", "Jesus@Isa.7.14", ""]
+      ]
+    }
   ]
 }
