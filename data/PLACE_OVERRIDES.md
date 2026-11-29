@@ -4,8 +4,8 @@ Edit `place_overrides.json` to place a TIPNR place where Haqor holds it was,
 in place of OpenBible.info's identifications, then run `db gen-names` (or
 `db gen-runtime`). Each entry replaces all of the place's locations:
 
-- `key` is the TIPNR record's key, as in `src_texts/STEPBible-Data/names.jsonl`
-  (`Sinai@Exo.3.1`), and `name` its name, checked against the record so a
+- `key` is the record's Haqor key (`siynay@Exo.3.1`; see `NAME_KEYS.md`),
+  and `name` its name, checked against the record so a
   changed key cannot move another place.
 - `note` says whose identification it is and where the position comes from.
   It is for whoever edits the file, not shown in the app.
@@ -36,8 +36,8 @@ one of them, taking from the record it splits:
 
 - `from` and `from_name`, the record split, checked as an entry's `key` and
   `name` are;
-- `id`, `key` and `name`, the new record's, which no TIPNR record may have:
-  ids from 10001 up, keys in TIPNR's form;
+- `id`, `key` and `name`, the new record's, which no other record may have:
+  ids from 10001 up, keys in Haqor's form (`NAME_KEYS.md`);
 - `forms`, the English names (each form's first) of the forms it takes;
 - `refs`, the verses whose words of the old record name the new one instead,
   in STEP Bible's references and Haqor's numbering (as `journeys.json`);

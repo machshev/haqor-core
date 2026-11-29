@@ -6909,12 +6909,13 @@ impl Bible {
     fn name_summary(&self, id: u32) -> rusqlite::Result<Option<crate::names::NameSummary>> {
         self.db
             .prepare_cached(
-                "SELECT name, kind, description, origin, occurrences FROM data.name_entity \
+                "SELECT name, kind, description, origin, occurrences, key FROM data.name_entity \
                  WHERE entity_id = ?1",
             )?
             .query_row([id], |row| {
                 Ok(crate::names::NameSummary {
                     id,
+                    key: row.get(5)?,
                     name: row.get(0)?,
                     kind: crate::names::NameKind::parse(&row.get::<_, String>(1)?),
                     description: row.get(2)?,
@@ -6922,6 +6923,18 @@ impl Bible {
                     occurrences: row.get(4)?,
                 })
             })
+            .optional()
+    }
+
+    /// This build's id of the record Haqor keys `key` (see
+    /// [`crate::name_keys`]), if there is one.
+    pub fn name_id(&self, key: &str) -> rusqlite::Result<Option<u32>> {
+        if !self.has_table("name_entity")? {
+            return Ok(None);
+        }
+        self.db
+            .prepare_cached("SELECT entity_id FROM data.name_entity WHERE key = ?1")?
+            .query_row([key], |row| row.get(0))
             .optional()
     }
 
@@ -7124,7 +7137,8 @@ impl Bible {
                  theirs(id) AS ( \
                    SELECT entity_id FROM data.name_entity \
                    WHERE name COLLATE NOCASE IN (SELECT name FROM mine) {theirs}) \
-                 SELECT o.entity_id, o.name, o.kind, o.description, o.origin, o.occurrences \
+                 SELECT o.entity_id, o.name, o.kind, o.description, o.origin, o.occurrences, \
+                   o.key \
                  FROM data.name_entity e JOIN data.name_entity o \
                    ON o.entity_id IN (SELECT id FROM theirs) AND o.entity_id <> e.entity_id \
                  WHERE e.entity_id = ?1 \
@@ -7133,6 +7147,7 @@ impl Bible {
             .query_map([id], |row| {
                 Ok(crate::names::NameSummary {
                     id: row.get(0)?,
+                    key: row.get(6)?,
                     name: row.get(1)?,
                     kind: crate::names::NameKind::parse(&row.get::<_, String>(2)?),
                     description: row.get(3)?,
@@ -7271,7 +7286,7 @@ impl Bible {
         }
         let mut stmt = self.db.prepare(&format!(
             "SELECT e.entity_id, e.name, e.description, e.origin, e.occurrences, \
-               l.latitude, l.longitude, l.confidence, l.kind, l.label, {} \
+               l.latitude, l.longitude, l.confidence, l.kind, l.label, {}, e.key \
              FROM data.name_entity e JOIN data.name_location l \
                ON l.entity_id = e.entity_id AND l.ord = 0 \
              WHERE e.kind = 'place' ORDER BY e.name, e.entity_id",
@@ -7282,6 +7297,7 @@ impl Bible {
                 Ok(PlaceEntry {
                     place: NameSummary {
                         id: row.get(0)?,
+                        key: row.get(12)?,
                         name: row.get(1)?,
                         kind: NameKind::Place,
                         description: row.get(2)?,

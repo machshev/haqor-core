@@ -44,6 +44,7 @@ pub mod resolve;
 
 /// People, places and word senses (STEP Bible's TIPNR and TBESH, with
 /// OpenBible.info's geocoding), as `haqor.db` stores them.
+pub mod name_keys;
 pub mod names;
 pub mod reviewed_names;
 

@@ -403,6 +403,7 @@ pub fn generate_runtime(
     crate::names::build_names(
         &Connection::open(output)?,
         src_texts,
+        &data_dir.join(haqor_core::name_keys::NAME_KEYS),
         &data_dir.join(crate::names::PLACE_OVERRIDES),
         &data_dir.join(crate::person_overrides::PERSON_OVERRIDES),
         &data_dir.join(crate::journeys::JOURNEYS),
@@ -413,7 +414,6 @@ pub fn generate_runtime(
     crate::artifacts::build_artifacts(
         &Connection::open(output)?,
         &data_dir.join(crate::artifacts::ARTIFACTS),
-        src_texts,
     )?;
     crate::tagnt::build_greek(&Connection::open(output)?, src_texts)?;
     // After the TR, which the New Testament's English is aligned to.

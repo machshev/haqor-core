@@ -59,7 +59,9 @@ CREATE TABLE haqor_lexicon_person (
 /// `db`'s tables, replacing what was there. Returns the number of entries.
 pub fn build_haqor_lexicon(db: &Connection, dir: &Path, src_texts: &Path) -> Result<usize> {
     let lexicon = read_lexicon(dir)?;
-    check_lexicon(&lexicon, &verses_of(db)?, Some(src_texts))?;
+    // After the names build, whose records the name entries name.
+    let people = people_records(db)?;
+    check_lexicon(&lexicon, &verses_of(db)?, Some(src_texts), Some(&people))?;
     let unknown = unknown_bdb_keys(db, "", &lexicon)?;
     if !unknown.is_empty() {
         bail!(
@@ -96,11 +98,6 @@ pub fn build_haqor_lexicon(db: &Connection, dir: &Path, src_texts: &Path) -> Res
             }
         }
         let names = read_name_texts(dir)?;
-        let people = if lexicon.names.is_empty() {
-            Default::default()
-        } else {
-            people_records(src_texts)?
-        };
         let mut name_row =
             tx.prepare("INSERT INTO haqor_lexicon_name (id, entry, json) VALUES (?1, ?2, ?3)")?;
         let mut person_row =

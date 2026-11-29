@@ -43,14 +43,17 @@ DROP TABLE IF EXISTS sense;
 DROP TABLE IF EXISTS surface_sense;
 DROP TABLE IF EXISTS word_sense;
 
--- A person, place or other named thing (TIPNR). `kind` is person, place or
--- other; `category` TIPNR's finer type (Male, Female, Group, Place,
+-- A person, place or other named thing (TIPNR). `key` is Haqor's key of it,
+-- which anything kept outside the database names it by (see
+-- haqor_core::name_keys); `entity_id` is this build's own, and may change
+-- with the next. `kind` is person, place or other; `category` TIPNR's finer type (Male, Female, Group, Place,
 -- Supernatural, …); `description` a few words saying who or what it is;
 -- `summary` what the text says of it, a line a sentence; `origin` a
 -- person's tribe or nation, a place's region. `occurrences` counts the Old
 -- Testament words naming it (the New Testament's are in `name_verse`).
 CREATE TABLE name_entity(
     entity_id   INTEGER PRIMARY KEY,
+    key         TEXT    NOT NULL UNIQUE,
     name        TEXT    NOT NULL,
     kind        TEXT    NOT NULL,
     category    TEXT    NOT NULL,
@@ -605,7 +608,10 @@ fn place_of<'a>(record: &Value, places: &'a [Place], keys: &HashSet<String>) -> 
     {
         return Some(place);
     }
-    let key = text(record, "key");
+    // OpenBible links its places to TIPNR's keys.
+    let key = record["tipnr"]
+        .as_str()
+        .map_or_else(|| text(record, "key"), str::to_owned);
     let name = text(record, "name");
     let linked: Vec<&Place> = places.iter().filter(|p| p.keys.contains(&key)).collect();
     linked
@@ -670,6 +676,7 @@ fn distinct(locations: &[Location]) -> Vec<&Location> {
 pub fn build_names(
     db: &Connection,
     src_texts: &Path,
+    name_keys: &Path,
     place_overrides: &Path,
     person_overrides: &Path,
     journeys: &Path,
@@ -691,6 +698,11 @@ pub fn build_names(
         .map(serde_json::from_str)
         .collect::<serde_json::Result<_>>()
         .context("reading the prepared TIPNR records")?;
+    // Haqor's keys for TIPNR's records, which everything Haqor writes names
+    // them by; TIPNR's stay as `tipnr`, for the sources keyed by them.
+    haqor_core::name_keys::NameKeys::read(name_keys)?
+        .rekey(&mut records)
+        .with_context(|| format!("keying TIPNR's records by {}", name_keys.display()))?;
     // The other names TIPNR's own records give, before Haqor amends them.
     for record in &mut records {
         if record["kind"] != "place" {
@@ -726,7 +738,15 @@ pub fn build_names(
     crate::reviewed_names::extend(&mut records, &reviewed)?;
     let places = crate::geocoding::read_prepared(src_texts)?;
     let images = crate::geocoding::read_images(src_texts)?;
-    let keys: HashSet<String> = records.iter().map(|r| text(r, "key")).collect();
+    // TIPNR's keys, which OpenBible links its places to.
+    let keys: HashSet<String> = records
+        .iter()
+        .map(|r| {
+            r["tipnr"]
+                .as_str()
+                .map_or_else(|| text(r, "key"), str::to_owned)
+        })
+        .collect();
     let mut overrides = PlaceOverrides::read(place_overrides)?.0;
     let tags = crate::stepbible::align_tags(&dir, db)?;
 
@@ -894,8 +914,8 @@ pub fn build_names(
 
     {
         let mut entity = tx.prepare(
-            "INSERT INTO name_entity(entity_id, name, kind, category, description, summary, \
-             origin, occurrences) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8)",
+            "INSERT INTO name_entity(entity_id, key, name, kind, category, description, \
+             summary, origin, occurrences) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9)",
         )?;
         let mut form = tx.prepare(
             "INSERT INTO name_form(entity_id, ord, hebrew, english, significance) \
@@ -925,6 +945,7 @@ pub fn build_names(
             let english = |key: &str| crate::tsk::name_the_lord(&text(record, key));
             entity.execute(params![
                 id,
+                text(record, "key"),
                 english("name"),
                 text(record, "kind"),
                 text(record, "category"),
@@ -1140,13 +1161,8 @@ pub fn build_names(
             r.get::<_, u32>(0)
         })? as usize;
     }
-    tx.execute_batch("DROP TABLE IF EXISTS name_record_key; CREATE TABLE name_record_key(key TEXT PRIMARY KEY,entity_id INTEGER UNIQUE NOT NULL) WITHOUT ROWID;")?;
-    {
-        let mut insert = tx.prepare("INSERT INTO name_record_key VALUES(?,?)")?;
-        for (key, id) in &ids {
-            insert.execute(params![key, id])?;
-        }
-    }
+    // Each record's key is in name_entity now.
+    tx.execute_batch("DROP TABLE IF EXISTS name_record_key")?;
     let place_keys: HashMap<String, (u32, String)> = records
         .iter()
         .filter(|r| text(r, "kind") == "place")
@@ -1265,11 +1281,41 @@ pub fn build_names(
     Ok(summary)
 }
 
+/// `db name-keys`: give a Haqor key to every TIPNR record that has none in
+/// `name_keys` (see [`haqor_core::name_keys`]), keeping those it has. Returns
+/// how many records there are and how many were given a key.
+pub fn update_name_keys(src_texts: &Path, name_keys: &Path) -> Result<(usize, usize)> {
+    let records = prepared_records(src_texts)?;
+    let mut keys = haqor_core::name_keys::NameKeys::read(name_keys)?;
+    let added = keys.assign(&records)?;
+    // Only TIPNR's current records keep keys: one it renamed or dropped is
+    // left for the build to name, not silently forgotten.
+    keys.write(name_keys)?;
+    Ok((records.len(), added))
+}
+
+/// TIPNR's records as prepared (`names.jsonl`), keyed by TIPNR.
+fn prepared_records(src_texts: &Path) -> Result<Vec<Value>> {
+    let path = crate::stepbible::source_dir(src_texts).join(PREPARED_NAMES);
+    std::fs::read_to_string(&path)
+        .with_context(|| {
+            format!(
+                "reading {} (run scripts/fetch-stepbible-data.sh)",
+                path.display()
+            )
+        })?
+        .lines()
+        .map(serde_json::from_str)
+        .collect::<serde_json::Result<_>>()
+        .context("reading the prepared TIPNR records")
+}
+
 /// `db gen-names`: rebuild the name and sense tables of the runtime database
 /// at `path` in place and re-stamp it, so syncing it to the app reinstalls it.
 pub fn gen_names(
     path: &Path,
     src_texts: &Path,
+    name_keys: &Path,
     place_overrides: &Path,
     person_overrides: &Path,
     journeys: &Path,
@@ -1280,6 +1326,7 @@ pub fn gen_names(
     let summary = build_names(
         &db,
         src_texts,
+        name_keys,
         place_overrides,
         person_overrides,
         journeys,
@@ -1490,6 +1537,7 @@ mod tests {
         let summary = build_names(
             &db,
             &src_texts,
+            &root.join("data").join(haqor_core::name_keys::NAME_KEYS),
             &root.join("data").join(PLACE_OVERRIDES),
             &root
                 .join("data")

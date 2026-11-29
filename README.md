@@ -330,6 +330,12 @@ is not. The file's `retags` move the words TIPNR tags to the wrong record.
 `Bible::namesakes` lists the other records sharing a record's name or any of
 those.
 
+Each record is known by a key of Haqor's own, its name as the text writes it
+and the verse that first names it (`no7a@Gen.5.29`, Noah), kept in
+`data/name_keys.json` so that a new edition of TIPNR changes no reference to
+anyone. Everything outside the database names records by it; see
+`data/NAME_KEYS.md`. `db name-keys` gives new TIPNR records theirs.
+
 38,720 words name one of 4,247 records, 4,759 New Testament verses name
 one, and 1,005 places have a position. 259,392 words have one of 6,714 senses: `surface_sense` gives each surface
 the sense most of its occurrences have, and `word_sense` only the

@@ -696,7 +696,7 @@ pub(crate) fn build(
             let mut at_places = Vec::new();
             for (key, label) in &about.places {
                 let Some((entity, _)) = places.get(key) else {
-                    faults.push(format!("{at}: {key} is no TIPNR place record"));
+                    faults.push(format!("{at}: {key} is the key of no place"));
                     continue;
                 };
                 if !located.query_row([entity], |row| row.get::<_, bool>(0))? {
@@ -1231,7 +1231,7 @@ mod tests {
             "an unknown kind \"wonder\"",
             "an unknown region \"rome\"",
             "Ephraim@2Sa.13.23 has no position",
-            "Atlantis@Gen.1.1 is no TIPNR place record",
+            "Atlantis@Gen.1.1 is the key of no place",
         ] {
             assert!(fault.contains(expected), "{expected:?} not in {fault}");
         }

@@ -101,10 +101,10 @@ struct Note {
 }
 
 /// What the notes are checked against: the verses there are, and the people
-/// and places by their record id.
+/// and places by their Haqor key.
 struct Checks {
     verses: HashSet<i64>,
-    names: BTreeMap<i64, String>,
+    names: BTreeMap<String, String>,
 }
 
 impl Checks {
@@ -122,7 +122,7 @@ impl Checks {
             );
         }
         let names = if has_table(db, "name_entity")? {
-            db.prepare("SELECT entity_id, name FROM name_entity")?
+            db.prepare("SELECT key, name FROM name_entity")?
                 .query_map([], |row| Ok((row.get(0)?, row.get(1)?)))?
                 .collect::<rusqlite::Result<_>>()?
         } else {
@@ -254,24 +254,18 @@ fn check_ref(value: &Value, checks: &Checks) -> Result<()> {
     let data = map.get("data").and_then(Value::as_object);
     match kind {
         "name" => {
-            let record: i64 = id
-                .parse()
-                .with_context(|| format!("name ref id {id:?} is not a record id"))?;
+            // A name is known by its Haqor key (see haqor_core::name_keys).
             if !checks.names.is_empty() {
                 let name = checks
                     .names
-                    .get(&record)
-                    .with_context(|| format!("no person or place has record id {record}"))?;
-                // Record ids follow the source's order, so a rebuild can move
-                // them; the label catches a ref left pointing at another.
-                ensure!(
-                    name == label,
-                    "record {record} is {name:?}, not {label:?}: has its id moved?"
-                );
+                    .get(id)
+                    .with_context(|| format!("no person or place has the key {id:?}"))?;
+                // The label catches a ref to the wrong one of a name.
+                ensure!(name == label, "{id} is {name:?}, not {label:?}");
             }
             ensure!(
-                data.and_then(|d| d.get("record")).and_then(Value::as_i64) == Some(record),
-                "the name ref {id:?} needs data.record {record}"
+                data.and_then(|d| d.get("record")).and_then(Value::as_str) == Some(id),
+                "the name ref {id:?} needs data.record {id:?}"
             );
         }
         "word" => {
@@ -315,7 +309,7 @@ const LINK_BOOKS: [&str; 66] = [
 type LinkedPassage = (i64, (i64, i64), (i64, i64));
 
 /// What a note's text links to by its `haqor:` links (`[2:15](haqor:/Gen.2.15)`,
-/// `[Noah](haqor:/name/2199?l=Noah)`): elements by kind and id, and
+/// `[Noah](haqor:/name/no7a@Gen.5.29?l=Noah)`): elements by kind and id, and
 /// passages as a book and their first and last (chapter, verse).
 #[derive(Debug, Default)]
 struct TextLinks {
@@ -599,8 +593,8 @@ mod tests {
         let db = Connection::open_in_memory().unwrap();
         db.execute_batch(
             "CREATE TABLE verse(ref INTEGER PRIMARY KEY);
-             CREATE TABLE name_entity(entity_id INTEGER PRIMARY KEY, name TEXT);
-             INSERT INTO name_entity VALUES (2199, 'Noah');",
+             CREATE TABLE name_entity(entity_id INTEGER PRIMARY KEY, key TEXT, name TEXT);
+             INSERT INTO name_entity VALUES (2199, 'no7a@Gen.5.29', 'Noah');",
         )
         .unwrap();
         for (c, v) in [(2, 15), (5, 29), (8, 4)] {
@@ -624,7 +618,7 @@ mod tests {
 
     /// A text linking the test note's passages and elements.
     const TEXT: &str = "[וַיַּנִּחֵהוּ](haqor:/word/hebrew%3Aroot%3A%D7%A0%D7%95%D7%97) in \
-        [2:15](haqor:/Gen.2.15), [Noah](haqor:/name/2199?l=Noah) in [5:29](haqor:/Gen.5.29).";
+        [2:15](haqor:/Gen.2.15), [Noah](haqor:/name/no7a@Gen.5.29?l=Noah) in [5:29](haqor:/Gen.5.29).";
 
     #[test]
     fn notes_build_in_the_apps_shape() {
@@ -640,8 +634,8 @@ mod tests {
                     {"book": 0, "chapter": 5, "verse": 29, "startWord": 0, "endWord": 2}
                 ],
                 "refs": [
-                    {"kind": "name", "id": "2199", "label": "Noah",
-                     "data": {"record": 2199, "nameKind": "person"}},
+                    {"kind": "name", "id": "no7a@Gen.5.29", "label": "Noah",
+                     "data": {"record": "no7a@Gen.5.29", "nameKind": "person"}},
                     {"kind": "word", "id": "hebrew:root:נוח", "label": "נוח",
                      "data": {"root": "נוח", "surface": "וַיַּנִּחֵהוּ"}}
                 ],
@@ -685,8 +679,8 @@ mod tests {
         no_verse["anchors"] = json!([{"book": 0, "chapter": 2, "verse": 99}]);
         write(&dir, "no-verse", no_verse);
         let mut moved = base("moved");
-        moved["refs"] = json!([{"kind": "name", "id": "2199", "label": "Adam",
-                                "data": {"record": 2199}}]);
+        moved["refs"] = json!([{"kind": "name", "id": "no7a@Gen.5.29", "label": "Adam",
+                                "data": {"record": "no7a@Gen.5.29"}}]);
         write(&dir, "moved", moved);
         let mut kind = base("kind");
         kind["refs"] = json!([{"kind": "hymn", "id": "x", "label": "x"}]);
@@ -708,7 +702,7 @@ mod tests {
         let error = format!("{:#}", build_commentary(&db(), &dir).unwrap_err());
         for expected in [
             "2:99 is not a verse",
-            "record 2199 is \"Noah\", not \"Adam\"",
+            "no7a@Gen.5.29 is \"Noah\", not \"Adam\"",
             "unknown ref kind \"hymn\"",
             "is not the file's name",
             "a note has no text",
@@ -732,9 +726,13 @@ mod tests {
         assert_eq!(link_passage("Gen.1.3@2-4"), Some((0, (1, 3), (1, 3))));
         assert_eq!(link_passage("Nope.1.1"), None);
         let links = TextLinks::of(
-            "[x](haqor:/name/77?l=Adam) [y](haqor:/word/hebrew%3Aroot%3A%D7%90) [z](https://a.b)",
+            "[x](haqor:/name/2aadaam@Gen.2.19?l=Adam) [y](haqor:/word/hebrew%3Aroot%3A%D7%90) [z](https://a.b)",
         );
-        assert!(links.elements.contains(&("name".into(), "77".into())));
+        assert!(
+            links
+                .elements
+                .contains(&("name".into(), "2aadaam@Gen.2.19".into()))
+        );
         assert!(
             links
                 .elements
@@ -769,7 +767,7 @@ mod tests {
         db.execute_batch(
             "CREATE TABLE verse AS SELECT ref FROM src.verse;
              CREATE TABLE greek_word AS SELECT DISTINCT ref FROM src.greek_word;
-             CREATE TABLE name_entity AS SELECT entity_id, name FROM src.name_entity;",
+             CREATE TABLE name_entity AS SELECT entity_id, key, name FROM src.name_entity;",
         )
         .unwrap();
         build_commentary(&db, &root.join("data").join(COMMENTARY_DIR)).unwrap();

@@ -132,14 +132,11 @@ pub(crate) fn build(
             let text = |key: &str| stop[key].as_str().unwrap_or_default();
             let at = format!("{name}, stop {} ({})", ord + 1, text("name"));
             let Some((entity, record_name)) = places.get(text("key")) else {
-                faults.push(format!("{at}: {} is no TIPNR place record", text("key")));
+                faults.push(format!("{at}: {} is the key of no place", text("key")));
                 continue;
             };
             if record_name != text("name") {
-                faults.push(format!(
-                    "{at}: TIPNR's record {} is {record_name}",
-                    text("key")
-                ));
+                faults.push(format!("{at}: the record {} is {record_name}", text("key")));
             }
             if !located.query_row([entity], |row| row.get::<_, bool>(0))? {
                 faults.push(format!("{at}: the place has no position"));
@@ -249,17 +246,14 @@ mod tests {
         );
         let error = build(&db, &path, &places).unwrap_err().to_string();
         std::fs::remove_dir_all(&dir).unwrap();
-        assert!(
-            error.contains("TIPNR's record Ur@Gen.11.28 is Ur"),
-            "{error}"
-        );
+        assert!(error.contains("the record Ur@Gen.11.28 is Ur"), "{error}");
         assert!(
             error.contains("Gen.11.31 does not name the place"),
             "{error}"
         );
         assert!(error.contains("by \"air\""), "{error}");
         assert!(
-            error.contains("Nowhere@Gen.1.1 is no TIPNR place record"),
+            error.contains("Nowhere@Gen.1.1 is the key of no place"),
             "{error}"
         );
     }

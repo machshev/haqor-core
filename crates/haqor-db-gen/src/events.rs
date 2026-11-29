@@ -30,7 +30,7 @@ const PREPARED_NAMES: &str = "names.jsonl";
 
 /// TIPNR's record of Jesus, and the event of his birth, before which he takes
 /// part in none.
-const JESUS: &str = "Jesus@Isa.7.14";
+const JESUS: &str = "ihsous@Mat.1.1";
 const BIRTH_OF_JESUS: &str = "Birth of Jesus";
 
 pub const SCHEMA: &str = "
@@ -263,7 +263,11 @@ impl Record {
                 names.extend(english.as_str().map(name_key));
             }
         }
-        let first = key
+        // TIPNR's key's verse, which Haqor's may not keep (Jesus's is
+        // Isaiah 7:14 in TIPNR, Matthew 1:1 in Haqor).
+        let first = record["tipnr"]
+            .as_str()
+            .unwrap_or(&key)
             .split_once('@')
             .and_then(|(_, at)| parse_english(at, &crate::journeys::BOOKS));
         Some(Record {
@@ -572,7 +576,7 @@ pub(crate) fn build(
             Some(Some(key)) => match by_key.get(key.as_str()) {
                 Some(&entity) => Some(entity),
                 None => {
-                    faults.push(format!("{id} is pinned to {key}, no TIPNR record"));
+                    faults.push(format!("{id} is pinned to {key}, the key of no record"));
                     None
                 }
             },
@@ -730,7 +734,7 @@ pub(crate) fn build(
         .iter()
         .position(|row| row.event["title"].as_str() == Some(BIRTH_OF_JESUS));
     let (Some(jesus), Some(birth)) = (jesus, birth) else {
-        bail!("no TIPNR record {JESUS} or event {BIRTH_OF_JESUS:?} to date his birth by");
+        bail!("no record {JESUS} or event {BIRTH_OF_JESUS:?} to date his birth by");
     };
 
     tx.execute_batch(SCHEMA)?;
@@ -920,13 +924,19 @@ mod tests {
             eprintln!("skipping: data/haqor.db unavailable");
             return;
         }
-        let records: Vec<Value> = std::fs::read_to_string(
+        let mut records: Vec<Value> = std::fs::read_to_string(
             crate::stepbible::source_dir(&src_texts).join(crate::stepbible::PREPARED_NAMES),
         )
         .unwrap()
         .lines()
         .map(|line| serde_json::from_str(line).unwrap())
         .collect();
+        haqor_core::name_keys::NameKeys::read(
+            &root.join("data").join(haqor_core::name_keys::NAME_KEYS),
+        )
+        .unwrap()
+        .rekey(&mut records)
+        .unwrap();
         let versification =
             Versification::from_tahot(&crate::stepbible::source_dir(&src_texts)).unwrap();
         // Haqor's tags of the names, into a copy.

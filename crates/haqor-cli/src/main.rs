@@ -339,9 +339,6 @@ enum DbCommands {
         /// Haqor's archaeological finds and what they attest.
         #[arg(long, default_value = "data/artifacts.json")]
         artifacts: PathBuf,
-        /// Source texts directory holding STEPBible-Data, for TIPNR's keys.
-        #[arg(short, long, default_value = "src_texts")]
-        src_texts: PathBuf,
     },
     /// Check Haqor's own lexicon (`data/lexicon/`) against its schema, the
     /// text's verses and the source registry, listing every fault.
@@ -485,6 +482,9 @@ enum DbCommands {
         /// Theographic.
         #[arg(short, long, default_value = "src_texts")]
         src_texts: PathBuf,
+        /// Haqor's keys of TIPNR's records.
+        #[arg(long, default_value = "data/name_keys.json")]
+        name_keys: PathBuf,
         /// Haqor's own place identifications, which replace OpenBible.info's.
         #[arg(long, default_value = "data/place_overrides.json")]
         place_overrides: PathBuf,
@@ -500,6 +500,17 @@ enum DbCommands {
         /// Haqor's sequences, ordering the events where their dates are unsure.
         #[arg(long, default_value = "data/event_sequences.json")]
         event_sequences: PathBuf,
+    },
+    /// Give a Haqor key to every TIPNR record that has none, keeping the
+    /// keys already given (data/name_keys.json). Run after TIPNR is updated
+    /// and the build names records without a key.
+    NameKeys {
+        /// Source texts directory holding STEPBible-Data.
+        #[arg(short, long, default_value = "src_texts")]
+        src_texts: PathBuf,
+        /// The keys of the records.
+        #[arg(long, default_value = "data/name_keys.json")]
+        name_keys: PathBuf,
     },
     /// Reduce a downloaded dataset to the prepared files vendored in
     /// src_texts, which the build reads. The scripts/fetch-*.sh scripts run
@@ -844,12 +855,8 @@ fn main() -> Result<()> {
                     summary.missing
                 );
             }
-            DbCommands::GenArtifacts {
-                db,
-                artifacts,
-                src_texts,
-            } => {
-                let summary = haqor_db_gen::gen_artifacts(&db, &artifacts, &src_texts)?;
+            DbCommands::GenArtifacts { db, artifacts } => {
+                let summary = haqor_db_gen::gen_artifacts(&db, &artifacts)?;
                 println!(
                     "Wrote {} finds naming people and places {} times and bearing on {} passages to {}",
                     summary.artifacts,
@@ -966,9 +973,20 @@ fn main() -> Result<()> {
                     summary.added
                 );
             }
+            DbCommands::NameKeys {
+                src_texts,
+                name_keys,
+            } => {
+                let (records, added) = haqor_db_gen::update_name_keys(&src_texts, &name_keys)?;
+                println!(
+                    "Gave {added} of {records} TIPNR records a key in {}",
+                    name_keys.display()
+                );
+            }
             DbCommands::GenNames {
                 db,
                 src_texts,
+                name_keys,
                 place_overrides,
                 person_overrides,
                 journeys,
@@ -978,6 +996,7 @@ fn main() -> Result<()> {
                 let s = haqor_db_gen::gen_names(
                     &db,
                     &src_texts,
+                    &name_keys,
                     &place_overrides,
                     &person_overrides,
                     &journeys,

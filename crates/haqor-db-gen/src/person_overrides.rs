@@ -82,11 +82,11 @@ fn drop_from(json: &Value, at: &str, records: &mut Vec<Value>) -> Result<Vec<Dro
     for entry in json["drops"].as_array().into_iter().flatten() {
         let key = entry["key"].as_str().unwrap_or_default();
         let Some(record) = records.iter().find(|r| r["key"] == entry["key"]) else {
-            bail!("{at} drops {key}, which no TIPNR record has");
+            bail!("{at} drops {key}, which is the key of no record");
         };
         if record["name"] != entry["name"] || record["kind"] == "place" {
             bail!(
-                "{at} drops {key} as the person {}, but TIPNR's record is the {} {}",
+                "{at} drops {key} as the person {}, but the record is the {} {}",
                 entry["name"],
                 record["kind"].as_str().unwrap_or_default(),
                 record["name"]
@@ -149,11 +149,11 @@ fn retags_of(json: &Value, at: &str, records: &[Value]) -> Result<Vec<Retag>> {
     for entry in json["retags"].as_array().into_iter().flatten() {
         let key = entry["from"].as_str().unwrap_or_default();
         let Some((from, name)) = id(key) else {
-            bail!("{at} retags {key}, which no TIPNR record has");
+            bail!("{at} retags {key}, which is the key of no record");
         };
         if entry["name"] != name {
             bail!(
-                "{at} retags {key} as {}, but TIPNR's record is {name}",
+                "{at} retags {key} as {}, but the record is {name}",
                 entry["name"]
             );
         }
@@ -201,11 +201,11 @@ fn amend_from(json: &Value, at: &str, records: &mut [Value]) -> Result<usize> {
             bail!("{key} twice in {at}");
         }
         let Some(record) = records.iter_mut().find(|r| r["key"] == entry["key"]) else {
-            bail!("{at} amends {key}, which no TIPNR record has");
+            bail!("{at} amends {key}, which is the key of no record");
         };
         if record["name"] != entry["name"] || record["kind"] == "place" {
             bail!(
-                "{at} amends {key} as the person {}, but TIPNR's record is the {} {}",
+                "{at} amends {key} as the person {}, but the record is the {} {}",
                 entry["name"],
                 record["kind"].as_str().unwrap_or_default(),
                 record["name"]

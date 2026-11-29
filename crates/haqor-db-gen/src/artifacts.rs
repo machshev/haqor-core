@@ -98,29 +98,6 @@ fn text<'a>(value: &'a Value, key: &str) -> &'a str {
     value[key].as_str().unwrap_or_default()
 }
 
-/// The prepared TIPNR records (`names.jsonl`) by key: id and name.
-fn tipnr_records(src_texts: &Path) -> Result<HashMap<String, (u32, String)>> {
-    let path = crate::stepbible::source_dir(src_texts).join(crate::stepbible::PREPARED_NAMES);
-    let contents = std::fs::read_to_string(&path).with_context(|| {
-        format!(
-            "reading {} (run scripts/fetch-stepbible-data.sh)",
-            path.display()
-        )
-    })?;
-    let mut records = HashMap::new();
-    for line in contents.lines() {
-        let record: Value = serde_json::from_str(line)?;
-        let id = record["id"]
-            .as_u64()
-            .context("a TIPNR record without an id")? as u32;
-        records.insert(
-            text(&record, "key").to_string(),
-            (id, text(&record, "name").to_string()),
-        );
-    }
-    Ok(records)
-}
-
 /// A reference as the file writes it (`2Ki.18.13`), packed; the verse must
 /// be in the text.
 fn verse(reference: &str, verses: &HashSet<i64>) -> Option<i64> {
@@ -130,14 +107,10 @@ fn verse(reference: &str, verses: &HashSet<i64>) -> Option<i64> {
 }
 
 /// Rebuild the artifact tables of a runtime database in place from the
-/// curation at `curation`. Fails on a link to a TIPNR record the database
-/// lacks or names otherwise, a reference to no verse of the text, or an
+/// curation at `curation`. Fails on a link to a key no record of the
+/// database has, or a record named otherwise, a reference to no verse of the text, or an
 /// unknown strength or source, so a mistake cannot ship silently.
-pub fn build_artifacts(
-    db: &Connection,
-    curation: &Path,
-    src_texts: &Path,
-) -> Result<ArtifactsSummary> {
+pub fn build_artifacts(db: &Connection, curation: &Path) -> Result<ArtifactsSummary> {
     let file: Value = serde_json::from_str(
         &std::fs::read_to_string(curation)
             .with_context(|| format!("reading {}", curation.display()))?,
@@ -147,17 +120,11 @@ pub fn build_artifacts(
         .prepare("SELECT ref FROM verse")?
         .query_map([], |row| row.get(0))?
         .collect::<rusqlite::Result<_>>()?;
-    // TIPNR records by key, as the prepared names give them; the names build
-    // keys name_entity by the same ids.
-    let mut records = tipnr_records(src_texts)?;
-    // And the records Haqor adds or splits off, which the names build keys
-    // in the database: a find may be found at one, as a mine is.
+    // Every record by its Haqor key, as the names build wrote them.
+    let mut records: HashMap<String, (u32, String)> = HashMap::new();
     {
-        let mut own = db.prepare(
-            "SELECT k.key, k.entity_id, e.name FROM name_record_key k \
-             JOIN name_entity e USING(entity_id)",
-        )?;
-        let rows = own.query_map([], |row| {
+        let mut all = db.prepare("SELECT key, entity_id, name FROM name_entity")?;
+        let rows = all.query_map([], |row| {
             Ok((
                 row.get::<_, String>(0)?,
                 (row.get::<_, u32>(1)?, row.get::<_, String>(2)?),
@@ -165,14 +132,14 @@ pub fn build_artifacts(
         })?;
         for row in rows {
             let (key, record) = row?;
-            records.entry(key).or_insert(record);
+            records.insert(key, record);
         }
     }
     let mut entity_exists = db.prepare("SELECT name FROM name_entity WHERE entity_id = ?1")?;
     let mut entity = |key: &str, name: Option<&str>| -> Result<u32> {
         let Some((id, record_name)) = records.get(key) else {
             bail!(
-                "{} links to {key}, which no TIPNR record has",
+                "{} links to {key}, which is the key of no record",
                 curation.display()
             );
         };
@@ -180,7 +147,7 @@ pub fn build_artifacts(
             && name != record_name
         {
             bail!(
-                "{} names {key} {name}, but TIPNR's record is {record_name}",
+                "{} names {key} {name}, but the record is {record_name}",
                 curation.display()
             );
         }
@@ -335,9 +302,9 @@ pub fn build_artifacts(
 
 /// `db gen-artifacts`: rebuild the artifact tables of the runtime database
 /// at `path` in place and re-stamp it, so syncing it to the app reinstalls it.
-pub fn gen_artifacts(path: &Path, curation: &Path, src_texts: &Path) -> Result<ArtifactsSummary> {
+pub fn gen_artifacts(path: &Path, curation: &Path) -> Result<ArtifactsSummary> {
     let db = Connection::open(path).with_context(|| format!("opening {}", path.display()))?;
-    let summary = build_artifacts(&db, curation, src_texts)?;
+    let summary = build_artifacts(&db, curation)?;
     crate::runtime_db::restamp_built(&db)?;
     Ok(summary)
 }
@@ -360,7 +327,7 @@ mod tests {
         let db = Connection::open_in_memory().unwrap();
         db.execute("ATTACH DATABASE ?1 AS src", [database.to_string_lossy()])
             .unwrap();
-        for table in ["verse", "name_entity", "name_record_key"] {
+        for table in ["verse", "name_entity"] {
             db.execute_batch(&format!(
                 "CREATE TABLE {table} AS SELECT * FROM src.{table}"
             ))
@@ -369,12 +336,7 @@ mod tests {
         // Detached, so the build's DROP TABLEs cannot reach the real file:
         // an unqualified name falls through to an attached database.
         db.execute_batch("DETACH DATABASE src").unwrap();
-        let summary = build_artifacts(
-            &db,
-            &root.join("data").join(ARTIFACTS),
-            &root.join("src_texts"),
-        )
-        .unwrap();
+        let summary = build_artifacts(&db, &root.join("data").join(ARTIFACTS)).unwrap();
         eprintln!("{summary:?}");
         assert!(summary.artifacts >= 50, "{summary:?}");
         assert!(summary.attestations >= 60, "{summary:?}");
@@ -408,30 +370,20 @@ mod tests {
         let db = Connection::open_in_memory().unwrap();
         db.execute_batch(
             "CREATE TABLE verse(ref INTEGER PRIMARY KEY);
-             CREATE TABLE name_entity(entity_id INTEGER PRIMARY KEY, name TEXT);
-             CREATE TABLE name_record_key(key TEXT PRIMARY KEY, entity_id INTEGER);",
+             CREATE TABLE name_entity(entity_id INTEGER PRIMARY KEY, key TEXT, name TEXT);",
         )
         .unwrap();
         db.execute("INSERT INTO verse VALUES (?1)", [pack_ref(11, 3, 4)])
             .unwrap();
         let dir = std::env::temp_dir().join(format!("haqor-artifacts-{}", std::process::id()));
         std::fs::create_dir_all(dir.join("data")).unwrap();
-        std::fs::create_dir_all(dir.join("src_texts/STEPBible-Data")).unwrap();
-        std::fs::write(
-            dir.join("src_texts/STEPBible-Data")
-                .join(crate::stepbible::PREPARED_NAMES),
-            "",
-        )
-        .unwrap();
         let curation = dir.join("data").join(ARTIFACTS);
         std::fs::write(
             &curation,
             r#"{"sources":[{"id":"s","citation":"","url":""}],"artifacts":[{"id":"x","name":"X","kind":"stele","date":"c. 840 BC","year":-840,"summary":"S","attests":[],"passages":[{"from":"2Ki.3.4","to":"2Ki.3.99","strength":"strong","how":"","source":"s"}]}]}"#,
         )
         .unwrap();
-        let error = build_artifacts(&db, &curation, &dir.join("src_texts"))
-            .unwrap_err()
-            .to_string();
+        let error = build_artifacts(&db, &curation).unwrap_err().to_string();
         std::fs::remove_dir_all(&dir).unwrap();
         assert!(error.contains("2Ki.3.4–2Ki.3.99"), "{error}");
     }

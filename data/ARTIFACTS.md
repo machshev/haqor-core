@@ -68,8 +68,8 @@ measurement; `event_overrides.json` dates Nimrod's kingdom by it.
 - `date` as a reader would write it, and `year` (negative for BC) to sort by.
 - `script`: the language or script, and what it is written on where that is
   notable.
-- `found`: `site`, `year` of discovery, and `key`, the TIPNR place record of
-  the site where there is one, or a record Haqor adds for the site
+- `found`: `site`, `year` of discovery, and `key`, the Haqor key of the place
+  record of the site where there is one, or a record Haqor adds for the site
   (`place_overrides.json`), as for a mine that no verse names.
 - `museum`: where it is now, or "In place". Left out where not confirmed.
 - `wikipedia` (the article title) and `wikidata`, where the find has them.
@@ -93,8 +93,8 @@ Each of `attests` and `passages` has:
 - `how`: in a sentence, what the find says and how it matches.
 - `source`: the `sources` id it comes from.
 
-An attestation has `key` and `name`, the TIPNR person or place record as in
-`src_texts/STEPBible-Data/names.jsonl`, checked against each other so a changed
+An attestation has `key` and `name`, the person or place record's Haqor key
+(`NAME_KEYS.md`) and name, checked against each other so a changed
 key cannot move a link. A passage has `from` and, for more than one verse,
 `to`, in STEP Bible's references and Haqor's (Hebrew) numbering, as
 `journeys.json`: Daniel 4:30 in English Bibles is `Dan.4.27`.

@@ -49,9 +49,9 @@ Each sequence has:
   and Hermon), `galilee`, `east` (of the lake: the Decapolis and Bethsaida
   Julias), `samaria`, `perea` and `judea`, or `egypt`, `syria`, `cyprus`,
   `asia-minor`, `macedonia`, `achaia`, `malta` or `italy`. `places` lists the places it
-  happens at, the chief first, for the map: TIPNR keys as in
+  happens at, the chief first, for the map: Haqor keys as in
   `journeys.json`, or `{"key", "label"}` where the place is called otherwise
-  than its record (Cana for TIPNR's `Kanah@Jos.19.28`). A place must have a
+  than its record (Cana for `qaanaah@Jos.19.28`, Kanah). A place must have a
   position; uncertain Gospel sites can use explicitly estimated locations.
 
 The chains join into one order. Two events no run of chains joins are of

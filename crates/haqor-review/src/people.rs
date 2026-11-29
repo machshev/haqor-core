@@ -48,15 +48,19 @@ impl People {
             corpus,
             reviewed: ReviewedNames::read(src)?,
         };
-        for line in fs::read_to_string(src.join(haqor_lexicon::PEOPLE_RECORDS))?
+        let mut tipnr: Vec<Value> = fs::read_to_string(src.join(haqor_lexicon::PEOPLE_RECORDS))?
             .lines()
             .filter(|s| !s.is_empty())
-        {
-            let r: Value = serde_json::from_str(line)?;
+            .map(serde_json::from_str)
+            .collect::<serde_json::Result<_>>()?;
+        // By Haqor's keys, as everything the review writes names them.
+        haqor_core::name_keys::NameKeys::read(&data.join(haqor_core::name_keys::NAME_KEYS))?
+            .rekey(&mut tipnr)?;
+        for r in &tipnr {
             let b: Bearer = serde_json::from_value(
                 json!({"name":r["name"],"description":r["summary"].as_str().unwrap_or_default().lines().filter(|s|!s.contains("referred to as")).collect::<Vec<_>>().join(". "),"kind":r["kind"]}),
             )?;
-            let key = r["key"].as_str().context("missing TIPNR key")?;
+            let key = r["key"].as_str().context("missing key")?;
             this.add(
                 r["id"].as_u64().context("missing TIPNR id")?.try_into()?,
                 key,

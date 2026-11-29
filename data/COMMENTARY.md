@@ -48,9 +48,10 @@ and hyphens), in the app's own commentary shape:
 - `refs`: other elements, as the app's `ElementRef` (`lib/src/element_ref.dart`
   in the app): `kind`, `id`, `label`, and the `detail` and `data` the kind
   needs. A word is `<language>:root:<root>` or `<language>:form:<letters>`
-  with `data.surface` (and `data.root` for a root); a name is its record id
-  (`name_entity.entity_id`) with `data.record`, and its label must be the
-  record's name, which catches an id a rebuild has moved.
+  with `data.surface` (and `data.root` for a root); a name is its record's Haqor key
+  (`no7a@Gen.5.29`; see `NAME_KEYS.md`) with the same `data.record`, and its
+  label must be the record's name, which catches a ref to the wrong one of
+  a name. A text links one as `haqor:/name/<key>`.
 - A note has a title, is on at least one passage or element, and has text.
 
 ## Links in the text

@@ -9,8 +9,8 @@ name apart. Here and there it also records what the text does not say. Edit
 Each entry of `people` amends one TIPNR record, a person or other named thing
 (places are amended in `place_overrides.json`):
 
-- `key` is the TIPNR record's key, as in `src_texts/STEPBible-Data/names.jsonl`
-  (`Enoch@Gen.5.18`), and `name` its name, checked against the record so a
+- `key` is the record's Haqor key (`7eanwoke@Gen.5.18`; see `NAME_KEYS.md`),
+  and `name` its name, checked against the record so a
   changed key cannot amend another person.
 - `note` says what was wrong with TIPNR's record and on what evidence it is
   changed. It is for whoever edits the file, not shown in the app.

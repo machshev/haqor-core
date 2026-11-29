@@ -143,6 +143,7 @@ fn span(first: i64, last: i64) -> VerseSpan {
 fn summary_of(row: &Row, at: usize) -> rusqlite::Result<NameSummary> {
     Ok(NameSummary {
         id: row.get(at)?,
+        key: row.get(at + 6)?,
         name: row.get(at + 1)?,
         kind: NameKind::parse(&row.get::<_, String>(at + 2)?),
         description: row.get(at + 3)?,
@@ -151,7 +152,8 @@ fn summary_of(row: &Row, at: usize) -> rusqlite::Result<NameSummary> {
     })
 }
 
-const SUMMARY_COLUMNS: &str = "e.entity_id, e.name, e.kind, e.description, e.origin, e.occurrences";
+const SUMMARY_COLUMNS: &str =
+    "e.entity_id, e.name, e.kind, e.description, e.origin, e.occurrences, e.key";
 
 impl Bible {
     fn has_artifacts(&self) -> rusqlite::Result<bool> {
@@ -490,7 +492,7 @@ mod tests {
         let id: u32 = bible
             .conn()
             .query_row(
-                "SELECT entity_id FROM data.name_record_key WHERE key = 'Hezekiah@2Ki.16.20'",
+                "SELECT entity_id FROM data.name_entity WHERE key = '7izeqiyyaahww@2Ki.16.20'",
                 [],
                 |row| row.get(0),
             )

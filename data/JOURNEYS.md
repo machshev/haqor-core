@@ -7,8 +7,8 @@ They are Haqor's own, written from the text; `db gen-names` (or
 
 Each journey has a `name`, a `summary` of a sentence or two, and its `stops`:
 
-- `key` is the TIPNR record's key, as in `src_texts/STEPBible-Data/names.jsonl`
-  (`Haran@Gen.11.31`), and `name` its name, checked against the record as in
+- `key` is the record's Haqor key (`7aaraan@Gen.11.31`; see `NAME_KEYS.md`),
+  and `name` its name, checked against the record as in
   `place_overrides.json`. The stop is drawn where the place is: OpenBible.info's
   likeliest identification, or Haqor's own (see `PLACE_OVERRIDES.md`).
 - `ref` is the verse that takes the journey there, in STEP Bible's book

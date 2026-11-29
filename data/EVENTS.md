@@ -40,7 +40,7 @@ Edit `event_overrides.json` to correct Theographic, then run `db gen-names`:
   Theographic's, retitled to the wilderness, then the pinnacle of the temple
   and the high mountain.
 - `names` gives a person or place, by Theographic's id (`mary_1943`), the
-  TIPNR record it is (`key`, as in `src_texts/STEPBible-Data/names.jsonl`), or
+  record it is (`key`, its Haqor key: see `NAME_KEYS.md`), or
   `null` to leave it off every event.
 
 A build fails if an override names no event, its `was` differs, a key matches

@@ -47,7 +47,12 @@ impl NameKind {
 /// Enough of a record to name it in a list: a relative, a place on a map.
 #[derive(Clone, Debug, PartialEq)]
 pub struct NameSummary {
+    /// This build's id of the record, for asking the database about it. It
+    /// may change with the next build: keep [`Self::key`] instead.
     pub id: u32,
+    /// Haqor's key of the record (`no7a@Gen.5.29`), which does not change:
+    /// see [`crate::name_keys`].
+    pub key: String,
     pub name: String,
     pub kind: NameKind,
     /// A few words saying who or what it is ("King living at the time of

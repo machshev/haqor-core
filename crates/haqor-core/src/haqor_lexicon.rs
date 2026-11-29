@@ -239,36 +239,24 @@ pub fn name_entry_root(text: &str) -> Option<String> {
         .map(str::to_string)
 }
 
-/// The people records under `src_texts` ([`PEOPLE_RECORDS`]): each TIPNR key
-/// with the record's id (the database's `name_entity.entity_id`), kind and
-/// category.
-pub fn people_records(src_texts: &Path) -> Result<HashMap<String, (i64, String, String)>> {
-    let path = src_texts.join(PEOPLE_RECORDS);
-    let raw =
-        std::fs::read_to_string(&path).with_context(|| format!("reading {}", path.display()))?;
+/// The people, places and other named records of the runtime database
+/// `db`: each by its Haqor key (see [`crate::name_keys`]), with its
+/// `name_entity.entity_id`, kind and category.
+pub fn people_records(db: &rusqlite::Connection) -> Result<HashMap<String, (i64, String, String)>> {
     let mut out = HashMap::new();
-    for line in raw.lines().filter(|l| !l.trim().is_empty()) {
-        let record: serde_json::Value =
-            serde_json::from_str(line).with_context(|| format!("parsing {}", path.display()))?;
-        if let (Some(key), Some(id)) = (record["key"].as_str(), record["id"].as_i64()) {
-            let kind = record["kind"].as_str().unwrap_or_default().to_string();
-            let category = record["category"].as_str().unwrap_or_default().to_string();
-            out.insert(key.to_string(), (id, kind, category));
-        }
-    }
-    for (key, record) in crate::reviewed_names::ReviewedNames::read(src_texts)?.records {
-        anyhow::ensure!(
-            out.insert(
-                key.clone(),
-                (
-                    record.id.into(),
-                    record.bearer.kind.clone(),
-                    record.bearer.kind
-                )
-            )
-            .is_none(),
-            "duplicate reviewed name key {key}"
-        );
+    let mut rows = db.prepare("SELECT key, entity_id, kind, category FROM name_entity")?;
+    for row in rows.query_map([], |r| {
+        Ok((
+            r.get::<_, String>(0)?,
+            (
+                r.get::<_, i64>(1)?,
+                r.get::<_, String>(2)?,
+                r.get::<_, String>(3)?,
+            ),
+        ))
+    })? {
+        let (key, record) = row?;
+        out.insert(key, record);
     }
     Ok(out)
 }
@@ -734,7 +722,7 @@ pub fn save_entry(dir: &Path, text: &str, verses: &HashSet<i64>) -> Result<Lexic
         lexicon.entries.push(entry);
         (id, dir)
     };
-    let summary = check_lexicon(&lexicon, verses, None)?;
+    let summary = check_lexicon(&lexicon, verses, None, None)?;
     std::fs::create_dir_all(&dir).with_context(|| format!("creating {}", dir.display()))?;
     let path = dir.join(format!("{id}.json"));
     let temporary = dir.join(format!(".{id}.json.{}.tmp", std::process::id()));
@@ -1740,7 +1728,7 @@ impl Checker<'_> {
                 match people.get(key) {
                     None => self.fault(
                         &at,
-                        format_args!("`{key}` is in no record of {PEOPLE_RECORDS}"),
+                        format_args!("`{key}` is the key of no person or place"),
                     ),
                     // A name is borne by a person or a people (TIPNR's
                     // groups are persons), a place, or God or another named
@@ -1768,6 +1756,7 @@ pub fn check_lexicon(
     lexicon: &Lexicon,
     verses: &HashSet<i64>,
     src_texts: Option<&Path>,
+    people: Option<&HashMap<String, (i64, String, String)>>,
 ) -> Result<LexiconSummary> {
     let mut checker = Checker {
         verses,
@@ -1821,10 +1810,6 @@ pub fn check_lexicon(
             }
         }
     }
-    let people = match src_texts {
-        Some(src_texts) => Some(people_records(src_texts)?),
-        None => None,
-    };
     // One article per person per name: two workers drafting the same bearer's
     // name split its occurrences between them. A person may bear two names
     // (Abram, Abraham), or two names of one spelling (Shomer שֹׁמֵר and Shemer
@@ -1844,7 +1829,7 @@ pub fn check_lexicon(
                 );
             }
         }
-        checker.name(name, &lexicon.entries, people.as_ref());
+        checker.name(name, &lexicon.entries, people);
         for key in &name.bdb {
             if let Some(other) = bdb_keys.insert(key, &name.id) {
                 checker.fault(
@@ -1869,7 +1854,8 @@ pub fn check_lexicon(
 pub fn check_lexicon_dir(dir: &Path, db: &Path, src_texts: &Path) -> Result<LexiconSummary> {
     let lexicon = read_lexicon(dir)?;
     let db = Connection::open(db).with_context(|| format!("opening {}", db.display()))?;
-    let summary = check_lexicon(&lexicon, &verses_of(&db)?, Some(src_texts))?;
+    let people = people_records(&db)?;
+    let summary = check_lexicon(&lexicon, &verses_of(&db)?, Some(src_texts), Some(&people))?;
     let unknown = unknown_bdb_keys(&db, "", &lexicon)?;
     if !unknown.is_empty() {
         bail!(
@@ -2704,7 +2690,7 @@ mod tests {
             entries: vec![entry],
             names: Vec::new(),
         };
-        check_lexicon(&lexicon, &verses(), None)
+        check_lexicon(&lexicon, &verses(), None, None)
     }
 
     const NAME: &str = r#"{
@@ -2728,7 +2714,7 @@ mod tests {
             entries: vec![serde_json::from_str(ENTRY)?],
             names: vec![serde_json::from_str(name)?],
         };
-        check_lexicon(&lexicon, &verses(), None)
+        check_lexicon(&lexicon, &verses(), None, None)
     }
 
     #[test]
@@ -2746,7 +2732,7 @@ mod tests {
                 entries: vec![serde_json::from_str(ENTRY)?],
                 names: vec![serde_json::from_str(NAME)?, serde_json::from_str(second)?],
             };
-            check_lexicon(&lexicon, &verses(), None)
+            check_lexicon(&lexicon, &verses(), None, None)
         };
         // The same bearer's same name drafted twice is one article split in two.
         let twin = NAME.replace(r#""id": "naapiyx""#, r#""id": "naapiyx-2""#);
