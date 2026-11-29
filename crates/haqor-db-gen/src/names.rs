@@ -1816,6 +1816,27 @@ mod tests {
             ),
             0
         );
+        // Every king of the ten tribes, and every prophet TIPNR names, is
+        // described by hand.
+        assert_eq!(
+            count(
+                "SELECT count(*) FROM name_entity WHERE kind <> 'place' \
+                 AND (description LIKE 'King of the Kingdom of Israel%' \
+                   OR description LIKE 'Prophet% living at the time %' \
+                   OR (description LIKE 'King living at the time %' AND origin = 'Israel'))"
+            ),
+            0
+        );
+        // Gomer bore Hosea a son (Hosea 1:3); of the two after, only that she
+        // bore. Joash "the king's son" is not said to be Ahab's, and
+        // Hilkiah's father is not named.
+        let hosea = links("Hosea", "Son of Beeri%");
+        assert!(hosea.contains(&("child".into(), "Jezreel".into(), String::new())));
+        assert!(hosea.contains(&("child".into(), "Lo-ammi".into(), "?".into())));
+        let joash = links("Joash", "\"The king's son\"%");
+        assert!(joash.iter().all(|l| l.2 == "?"), "{joash:?}");
+        let hilkiah = links("Hilkiah", "Father of Jeremiah%");
+        assert!(hilkiah.iter().all(|l| l.0 != "father"), "{hilkiah:?}");
 
         // Bethlehem of Judah is on the map, south of Jerusalem.
         let (latitude, longitude): (f64, f64) = db

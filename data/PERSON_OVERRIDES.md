@@ -358,3 +358,28 @@ and Ephesus.
 Still as TIPNR has them: Simon the leper of Bethany keeps Luke 7's Simon the
 Pharisee, and Alphaeus keeps Cleopas of Luke 24:18 and Clopas of John 19:25;
 each summary says the text does not join them.
+
+## The kings of Israel and the prophets
+
+Every king of the ten tribes from Jeroboam to Hoshea, with Jezebel, and every
+prophet TIPNR names, from Balaam to Malachi, is described by hand, with the
+fathers, wives and children the text gives them: Isaiah's and Hosea's
+children, Baruch and Seraiah, Huldah's husband, Zephaniah's line.
+
+- **Hilkiah's father** is not named. TIPNR made one to join Hilkiah and
+  Shallum as brothers, Shallum being Jeremiah's uncle (Jeremiah 32:7); the
+  father is dropped and the two are left brothers.
+- **Joash, "the king's son"** (1 Kings 22:26), to whom Ahab handed Micaiah,
+  was made a son of Ahab and Jezebel. The phrase is used of others whose
+  fathers are not kings in the text (Jeremiah 36:26; 38:6); his links are
+  marked uncertain.
+- **Hosea's children**: Gomer "bore him a son", Jezreel (Hosea 1:3); of
+  Lo-ruhamah and Lo-ammi the text says only that she bore them (1:6, 8).
+  Hosea's links to those two are marked uncertain.
+- **Nathan's sons** Azariah and Zabud (1 Kings 4:5) are not said to be the
+  prophet's; the links are marked uncertain.
+- **Deborah, Rebekah's nurse** (Genesis 35:8), and **Iddo, the head at
+  Casiphia** (Ezra 8:17), were called a prophetess and a prophet.
+- **Hanani** keeps one record for Jehu's father and the seer who rebuked Asa:
+  "Jehu the son of Hanani the seer" (2 Chronicles 19:2) may give the title to
+  either. **Daniel** keeps Ezekiel's Danel (Ezekiel 14:14, 20; 28:3).

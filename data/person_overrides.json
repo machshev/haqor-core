@@ -11,6 +11,7 @@
     { "from": "mexullaam@1Ch.9.12", "name": "Meshullam", "to": "ya7ezeeraah@1Ch.9.12", "refs": ["Neh.11.13"], "note": "Ahzai stands next after Azarel (Adiel), where 1 Chronicles 9:12 has Jahzerah; Nehemiah's list has no Meshullam here." }
   ],
   "drops": [
+    { "key": "father-of-hilkiah@Jer.32.7", "name": "father of Hilkiah", "note": "A father TIPNR inferred for Hilkiah and Shallum, to make them brothers. Shallum is Jeremiah's uncle (Jeremiah 32:7); his father and Hilkiah's is not named." },
     { "key": "elisabet@Luk.1.5b", "name": "father of Elizabeth", "note": "A father TIPNR inferred for Elizabeth, and for the wife it inferred for Heli, from Mary being Elizabeth's relative (Luke 1:36). Elizabeth is \"of the daughters of Aaron\" (Luke 1:5); her father is not named." },
     { "key": "father-of-barnabas@Col.4.10", "name": "father of Barnabas", "note": "A father TIPNR inferred for Barnabas and Mary the mother of Mark, to make them siblings. Colossians 4:10 calls Mark the cousin of Barnabas, and says no more." },
     { "key": "father-of-eunice@2Ti.1.5", "name": "father of Eunice", "note": "A husband TIPNR inferred for Lois. Lois is Timothy's grandmother (2 Timothy 1:5); the text does not say on whose side, nor name a husband." },
@@ -1090,7 +1091,19 @@
     },
     { "key": "nao3eaomiy@Rut.1.2", "name": "Naomi", "names": [{"name": "Mara", "kind": "also", "note": "\"bitter\", the name she asked to be called (Ruth 1:20)"}], "description": "Wife of Elimelech of Bethlehem; mother-in-law of Ruth, with whom she came back from Moab" },
     { "key": "2aesetteer@Est.2.7", "name": "Esther", "names": [{"name": "Hadassah", "kind": "also", "note": "Esther 2:7"}] },
-    { "key": "ddaaniyyee2l@Ezk.14.14", "name": "Daniel", "names": [{"name": "Belteshazzar", "kind": "also", "note": "the name given him in Babylon (Daniel 1:7)"}] },
+    {
+      "key": "ddaaniyyee2l@Ezk.14.14",
+      "name": "Daniel",
+      "names": [{"name": "Belteshazzar", "kind": "also", "note": "the name given him in Babylon (Daniel 1:7)"}],
+      "note": "Ezekiel 14:14, 20 and 28:3 write the name Danel (דָּנִאֵל, without yod), of a man named with Noah and Job for righteousness and as a byword for wisdom. TIPNR takes him as the Daniel of the book, Ezekiel's contemporary in exile, and the text does not set another apart.",
+      "description": "Of Judah's nobles taken to Babylon; called Belteshazzar, the prophet of the kingdoms",
+      "summary": [
+        "Of the royal family and nobles of Judah, taken to Babylon in the third year of Jehoiakim and named Belteshazzar. He resolved not to defile himself with the king's food, and God gave him understanding of visions and dreams (Daniel 1).",
+        "He told Nebuchadnezzar his dream of the image and its meaning, and was made ruler over the province of Babylon (Daniel 2). He read the writing on the wall for Belshazzar (Daniel 5).",
+        "Under Darius he went on praying three times a day toward Jerusalem, and was thrown into the lions' den; God shut the lions' mouths (Daniel 6). He saw the four beasts and the son of man (Daniel 7), and, reading Jeremiah's seventy years, was given the seventy weeks (Daniel 9).",
+        "Ezekiel names Daniel with Noah and Job as righteous (Ezekiel 14:14, 20), and says to the prince of Tyre, \"you are wiser than Daniel\" (28:3). Jesus spoke of \"the abomination of desolation spoken of by the prophet Daniel\" (Matthew 24:15)."
+      ]
+    },
     { "key": "7eananeyaahww@Dan.1.6", "name": "Hananiah", "names": [{"name": "Shadrach", "kind": "also", "note": "the name given him in Babylon (Daniel 1:7)"}] },
     { "key": "miyxaa2eel@Dan.1.6", "name": "Mishael", "names": [{"name": "Meshach", "kind": "also", "note": "the name given him in Babylon (Daniel 1:7)"}] },
     { "key": "3eazareyaah@Dan.1.6", "name": "Azariah", "names": [{"name": "Abednego", "kind": "also", "note": "the name given him in Babylon (Daniel 1:7)"}] },
@@ -1336,7 +1349,15 @@
     { "key": "ggeerexwon@Gen.46.11", "name": "Gershon", "names": [{"name": "Gershom", "kind": "spelling", "note": "in Chronicles (1 Chronicles 6:16-17; 15:7); Gershon in Genesis 46:11 and Numbers 3:17. Moses' son Gershom is another (Exodus 2:22)"}], "description": "Eldest son of Levi; his clan carried the curtains and coverings of the tabernacle" },
     { "key": "headad@Gen.36.39", "name": "Hadad", "names": [{"name": "Hadar", "kind": "spelling", "note": "Genesis 36:39, where 1 Chronicles 1:50 has Hadad; the Hebrew letters d and r are alike"}] },
     { "key": "7eagaabaah@Ezr.2.45", "name": "Hagabah", "names": [{"name": "Hagaba", "kind": "spelling", "note": "as some manuscripts and translations have it at Nehemiah 7:48"}] },
-    { "key": "7are7as@2Ki.22.14", "name": "Harhas", "names": [{"name": "Hasrah", "kind": "also", "note": "2 Chronicles 34:22, where 2 Kings 22:14 has Harhas, grandfather of Shallum the husband of Huldah"}] },
+    {
+      "key": "7are7as@2Ki.22.14",
+      "name": "Harhas",
+      "names": [{"name": "Hasrah", "kind": "also", "note": "2 Chronicles 34:22, where 2 Kings 22:14 has Harhas, grandfather of Shallum the husband of Huldah"}],
+      "description": "Grandfather of Shallum, Huldah's husband",
+      "summary": [
+        "Father of Tikvah, the father of Shallum, Huldah's husband (2 Kings 22:14)."
+      ]
+    },
     { "key": "ro2aeh@1Ch.2.52", "name": "Haroeh", "names": [{"name": "Reaiah", "kind": "also", "note": "1 Chronicles 4:2, \"Reaiah the son of Shobal\"; 2:52 gives Shobal the son Haroeh, \"the seer\""}] },
     { "key": "senww2aah@1Ch.9.7", "name": "Hassenuah", "names": [] },
     { "key": "7aeledday@Zec.6.10", "name": "Heldai", "names": [{"name": "Helem", "kind": "also", "note": "Zechariah 6:14 names Helem, Tobijah and Jedaiah, where 6:10 names the same men Heldai, Tobijah and Jedaiah"}] },
@@ -1370,7 +1391,15 @@
     { "key": "7uppiym@Gen.46.21", "name": "Huppim", "names": [{"name": "Hupham", "kind": "spelling", "note": "Numbers 26:39, where Genesis 46:21 has \"Muppim and Huppim\" for its \"Shephupham and Hupham\""}, {"name": "Huram", "kind": "perhaps", "note": "1 Chronicles 8:5 names Shephuphan and Huram together, as sons of Bela, where the other lists make the pair sons of Benjamin"}] },
     { "key": "7uxiym@Gen.46.23", "name": "Hushim", "names": [{"name": "Shuham", "kind": "also", "note": "Numbers 26:42, the one clan of Dan, where Genesis 46:23 has Dan's one son Hushim; the same letters in another order"}] },
     { "key": "3iddwo@1Ch.6.21", "name": "Iddo", "names": [{"name": "Adaiah", "kind": "also", "note": "1 Chronicles 6:41, in Asaph's line: \"Zerah, the son of Adaiah\"; the line of Gershom in 6:21 has \"Iddo his son, Zerah his son\""}] },
-    { "key": "3iddwo@2Ch.9.29", "name": "Iddo", "names": [{"name": "Jedo", "kind": "spelling", "note": "2 Chronicles 9:29 as the Hebrew is written (Jedo or Jedai), of the seer whose visions concerned Jeroboam; \"Iddo the seer\" in 12:15"}] },
+    {
+      "key": "3iddwo@2Ch.9.29",
+      "name": "Iddo",
+      "names": [{"name": "Jedo", "kind": "spelling", "note": "2 Chronicles 9:29 as the Hebrew is written (Jedo or Jedai), of the seer whose visions concerned Jeroboam; \"Iddo the seer\" in 12:15"}],
+      "description": "The seer whose records told of Solomon, Rehoboam and Abijah",
+      "summary": [
+        "A seer. His visions concerning Jeroboam are named among the records of Solomon's acts (2 Chronicles 9:29); Rehoboam's acts are written in his records (12:15), and Abijah's in \"the commentary of the prophet Iddo\" (13:22)."
+      ]
+    },
     {
       "key": "2iyx--boxaet@2Sa.2.8",
       "name": "Ish-bosheth",
@@ -1397,7 +1426,16 @@
     { "key": "ye7iy2eel@1Ch.6.20", "name": "Jehiel", "names": [{"name": "Jehieli", "kind": "spelling", "note": "1 Chronicles 26:21-22, of Ladan the Gershonite, whose chief is Jehiel in 23:8 and 29:8"}, {"name": "Jahath", "kind": "perhaps", "note": "1 Chronicles 6:20, 43, the son of Libni the son of Gershom. Jehiel is chief of the sons of Ladan (23:8), and Ladan stands for Libni; nothing more in the text joins the two names"}] },
     { "key": "yehwo3addaah@1Ch.8.36", "name": "Jehoaddah", "names": [{"name": "Jarah", "kind": "spelling", "note": "1 Chronicles 9:42, where the same line in 8:36 has Jehoaddah, the son of Ahaz"}] },
     { "key": "yehwo3addaan@2Ki.14.2", "name": "Jehoaddan", "names": [{"name": "Jehoaddin", "kind": "spelling", "note": "2 Kings 14:2 as the Hebrew is written; it is read Jehoaddan, as in 2 Chronicles 25:1"}], "description": "Woman of Jerusalem; wife of Joash, mother of King Amaziah" },
-    { "key": "yehwo2aa7aaz@2Ki.10.35", "name": "Jehoahaz", "names": [{"name": "Joahaz", "kind": "spelling", "note": "the short form (2 Kings 14:1)"}] },
+    {
+      "key": "yehwo2aa7aaz@2Ki.10.35",
+      "name": "Jehoahaz",
+      "names": [{"name": "Joahaz", "kind": "spelling", "note": "the short form (2 Kings 14:1)"}],
+      "description": "Son of Jehu; king of Israel seventeen years, under Hazael's hand",
+      "summary": [
+        "Son of Jehu. He reigned over Israel in Samaria seventeen years and held to the sins of Jeroboam (2 Kings 13:1-2).",
+        "Yahweh gave Israel into the hand of Hazael and Ben-hadad all his days. He entreated Yahweh, and Yahweh gave Israel a saviour; but he was left only fifty horsemen, ten chariots and ten thousand on foot (2 Kings 13:3-7). Joash his son reigned after him (13:9)."
+      ]
+    },
     {
       "key": "yehwo2aa7aaz@2Ki.23.30",
       "name": "Jehoahaz",
@@ -1477,7 +1515,17 @@
         "Father of Amaziah by Jehoaddan of Jerusalem (2 Kings 14:1-2)."
       ]
     },
-    { "key": "ywo2aax@2Ki.13.9", "name": "Joash", "names": [{"name": "Jehoash", "kind": "spelling", "note": "the full form (2 Kings 13:10; 14:8)"}] },
+    {
+      "key": "ywo2aax@2Ki.13.9",
+      "name": "Joash",
+      "names": [{"name": "Jehoash", "kind": "spelling", "note": "the full form (2 Kings 13:10; 14:8)"}],
+      "description": "Son of Jehoahaz; king of Israel sixteen years, who wept over Elisha and defeated Amaziah",
+      "summary": [
+        "Son of Jehoahaz. He reigned over Israel in Samaria sixteen years and held to the sins of Jeroboam (2 Kings 13:10-11).",
+        "He came down to Elisha in his last sickness and wept over him: \"My father, my father, the chariot of Israel and its horsemen.\" Elisha had him shoot the arrow of victory over Aram, and strike the ground; he struck three times and stopped, and so would strike Aram three times only (2 Kings 13:14-19). He took back from Ben-hadad the cities his father had lost (13:25).",
+        "Amaziah of Judah challenged him. He answered with the parable of the thistle and the cedar, defeated Judah at Beth-shemesh, broke down the wall of Jerusalem, and took the gold and silver of the house of Yahweh (2 Kings 14:8-14; 2 Chronicles 25:17-24). Jeroboam his son reigned after him (14:16)."
+      ]
+    },
     { "key": "ywo7aanaan@Neh.12.11", "name": "Johanan", "names": [{"name": "Jonathan", "kind": "also", "note": "Nehemiah 12:11, in the line of high priests: \"Joiada fathered Jonathan, and Jonathan fathered Jaddua\"; 12:22 names them Eliashib, Joiada, Johanan and Jaddua"}] },
     { "key": "iwannhs@Mat.16.17", "name": "John", "names": [{"name": "Jonah", "kind": "also", "note": "the text here reads Jonah throughout: \"Simon, son of Jonah\" (John 1:42; 21:15-17) and \"Bar-Jonah\" (Matthew 16:17). Other manuscripts have John in the Gospel of John, from which TIPNR names the record"}], "description": "Jonah, father of Simon Peter and Andrew" },
     {
@@ -1500,7 +1548,21 @@
     { "key": "ywonaataan@2Sa.15.27", "name": "Jonathan", "names": [{"name": "Jehonathan", "kind": "spelling", "note": "the full form (2 Samuel 15:27)"}] },
     { "key": "ywonaataan@2Sa.23.32", "name": "Jonathan", "names": [{"name": "Jehonathan", "kind": "spelling", "note": "the full form (2 Samuel 23:32)"}] },
     { "key": "yworaah@Ezr.2.18", "name": "Jorah", "names": [{"name": "Hariph", "kind": "also", "note": "Nehemiah 7:24, where the same list in Ezra 2:18 has Jorah, each with 112 sons"}] },
-    { "key": "yworaam@2Ki.1.17", "name": "Joram", "names": [{"name": "Jehoram", "kind": "spelling", "note": "the full form (2 Kings 1:17; 3:1)"}] },
+    {
+      "key": "yworaam@2Ki.1.17",
+      "name": "Joram",
+      "names": [{"name": "Jehoram", "kind": "spelling", "note": "the full form (2 Kings 1:17; 3:1)"}],
+      "note": "His sibling link to Joash 'the king's son' (1 Kings 22:26) is marked uncertain.",
+      "description": "Son of Ahab and Jezebel; king of Israel twelve years, killed by Jehu",
+      "summary": [
+        "Son of Ahab, called the son of Jezebel (2 Kings 9:22). He reigned twelve years in Samaria after his brother Ahaziah; he put away the pillar of Baal his father had made, but held to the sins of Jeroboam (2 Kings 1:17; 3:1-3).",
+        "With Jehoshaphat of Judah and the king of Edom he went against Moab, and for Jehoshaphat's sake Elisha gave them water and victory (2 Kings 3:4-27).",
+        "The king of Israel to whom Naaman was sent, and who swore to take Elisha's head in the siege of Samaria, is not named (2 Kings 5:5-8; 6:24-7:20).",
+        "Wounded by the Arameans at Ramoth-gilead, he went back to Jezreel to be healed. Jehu came against him there; he went out to meet him in the field of Naboth, and Jehu shot him through the heart, and threw him into that field (2 Kings 8:28-9:26)."
+      ],
+      "unlink": [["sibling", "ywo2aax@1Ki.22.26"]],
+      "link": [["sibling", "ywo2aax@1Ki.22.26", "?"]]
+    },
     { "key": "yworaam@2Sa.8.10", "name": "Joram", "names": [{"name": "Hadoram", "kind": "also", "note": "1 Chronicles 18:10, where 2 Samuel 8:10 has Joram, the son of Toi king of Hamath"}] },
     { "key": "iwshf@Act.1.23", "name": "Joseph", "names": [{"name": "Barsabbas", "kind": "also", "note": "Acts 1:23: \"Joseph called Barsabbas, who was surnamed Justus\""}, {"name": "Justus", "kind": "also", "note": "his surname (Acts 1:23)"}], "description": "Joseph Barsabbas, called Justus, put forward with Matthias to take Judas's place" },
     { "key": "iwshs@Mat.13.55", "name": "Joses", "names": [{"name": "Joseph", "kind": "spelling", "note": "as other manuscripts read at Matthew 13:55"}], "description": "Brother of Jesus, son of Mary" },
@@ -1708,7 +1770,15 @@
       ]
     },
     { "key": "ttigelat-ppile2aesaer@2Ki.15.19", "name": "Tiglath-pileser", "names": [{"name": "Tilgath-pilneser", "kind": "spelling", "note": "in Chronicles (1 Chronicles 5:6, 26; 2 Chronicles 28:20)"}, {"name": "Pul", "kind": "perhaps", "note": "2 Kings 15:19 names Pul king of Assyria in Menahem's days, and 15:29 Tiglath-pileser in Pekah's. 1 Chronicles 5:26 has \"the spirit of Pul king of Assyria and the spirit of Tilgath-pilneser king of Assyria, and he carried them away\": one king acting, which reads the two names as one man's"}] },
-    { "key": "ttiqewaah@2Ki.22.14", "name": "Tikvah", "names": [{"name": "Tokhath", "kind": "also", "note": "2 Chronicles 34:22, where 2 Kings 22:14 has Tikvah, the father of Shallum the husband of Huldah"}] },
+    {
+      "key": "ttiqewaah@2Ki.22.14",
+      "name": "Tikvah",
+      "names": [{"name": "Tokhath", "kind": "also", "note": "2 Chronicles 34:22, where 2 Kings 22:14 has Tikvah, the father of Shallum the husband of Huldah"}],
+      "description": "Father of Shallum, Huldah's husband",
+      "summary": [
+        "Son of Harhas and father of Shallum, the husband of Huldah (2 Kings 22:14)."
+      ]
+    },
     { "key": "tto7ww@1Sa.1.1", "name": "Tohu", "names": [{"name": "Toah", "kind": "spelling", "note": "1 Chronicles 6:34, in Heman's line: \"Eliel, the son of Toah, the son of Zuph\", where 1 Samuel 1:1 has \"Elihu, the son of Tohu, the son of Zuph\""}, {"name": "Nahath", "kind": "also", "note": "1 Chronicles 6:26, in the line of Samuel: \"Zophai his son, and Nahath his son, Eliab his son\""}] },
     { "key": "2wwriy2eel@1Ch.6.24", "name": "Uriel", "names": [{"name": "Zephaniah", "kind": "also", "note": "1 Chronicles 6:36, in Heman's line: \"Azariah, the son of Zephaniah, the son of Tahath\"; the line of Kohath in 6:24 has \"Tahath his son, Uriel his son, Uzziah his son\""}] },
     { "key": "3uzzaa2@2Sa.6.3", "name": "Uzzah", "names": [] },
@@ -1854,7 +1924,7 @@
     {
       "key": "3eataleyaahww@2Ki.8.26",
       "name": "Athaliah",
-      "note": "TIPNR made her the mother of Jehosheba. Jehosheba is the daughter of King Jehoram and sister of Ahaziah (2 Kings 11:2); her mother is not named, and Jehoram had other wives (2 Chronicles 21:17). The link is marked uncertain.",
+      "note": "TIPNR made her the mother of Jehosheba. Jehosheba is the daughter of King Jehoram and sister of Ahaziah (2 Kings 11:2); her mother is not named, and Jehoram had other wives (2 Chronicles 21:17). The link is marked uncertain. Her sibling link to Joash 'the king's son' (1 Kings 22:26) is marked uncertain.",
       "description": "Daughter of Ahab; wife of Jehoram of Judah and mother of Ahaziah, who seized the throne for six years",
       "summary": [
         "Daughter of Ahab king of Israel, and wife of Jehoram king of Judah (2 Kings 8:18). She is also called the daughter of Omri, Ahab's father (2 Kings 8:26). Her mother is not named.",
@@ -1862,8 +1932,8 @@
         "When Ahaziah was dead she destroyed all the royal seed of the house of Judah and reigned six years. Only the infant Joash escaped, hidden by Jehosheba (2 Kings 11:1-3).",
         "In the seventh year Jehoiada the priest crowned Joash in the house of Yahweh. She cried \"Treason!\", and was put to death at the horses' entry to the king's house (2 Kings 11:4-16)."
       ],
-      "unlink": [["child", "yehwoxaeba3@2Ki.11.2"]],
-      "link": [["child", "yehwoxaeba3@2Ki.11.2", "?"]]
+      "unlink": [["child", "yehwoxaeba3@2Ki.11.2"], ["sibling", "ywo2aax@1Ki.22.26"]],
+      "link": [["child", "yehwoxaeba3@2Ki.11.2", "?"], ["sibling", "ywo2aax@1Ki.22.26", "?"]]
     },
     { "key": "9ibeyaah@2Ki.12.1", "name": "Zibiah", "description": "Woman of Beersheba; mother of King Joash of Judah" },
     {
@@ -3077,6 +3147,872 @@
     { "key": "zeusdis@Act.14.12", "name": "Zeus", "description": "Greek god, for whom the people of Lystra took Barnabas; his priest brought oxen to sacrifice" },
     { "key": "a-wife-of-peter@Mat.8.14", "name": "a wife of Peter", "description": "Peter's wife, who went with him (1 Corinthians 9:5); her mother Jesus healed" },
     { "key": "motherinlaw-of-peter@Mat.8.14", "name": "motherInLaw of Peter", "description": "Peter's wife's mother, sick of a fever, whom Jesus healed" },
-    { "key": "daughter-of-annas@Jhn.18.13", "name": "daughter of Annas", "description": "Wife of Caiaphas, as he was Annas's son-in-law" }
+    { "key": "daughter-of-annas@Jhn.18.13", "name": "daughter of Annas", "description": "Wife of Caiaphas, as he was Annas's son-in-law" },
+    {
+      "key": "yaaraabe3aam@1Ki.11.26",
+      "name": "Jeroboam",
+      "description": "Son of Nebat, an Ephraimite; first king of the ten tribes, who made Israel sin with the calves",
+      "summary": [
+        "Son of Nebat, an Ephrathite of Zeredah, and of Zeruah, a widow. Solomon saw he was a capable young man and set him over the forced labour of the house of Joseph (1 Kings 11:26-28).",
+        "Ahijah the Shilonite met him on the road, tore his new cloak into twelve pieces and gave him ten: Yahweh would tear the kingdom from Solomon and give him ten tribes (1 Kings 11:29-39). Solomon sought to kill him, and he fled to Shishak king of Egypt (11:40).",
+        "When Rehoboam answered the people roughly, Israel made Jeroboam king, and only Judah stayed with the house of David (1 Kings 12:20).",
+        "Afraid the people would turn back to Rehoboam if they went up to Jerusalem, he made two calves of gold, set one in Bethel and one in Dan, made priests who were not of Levi, and a feast in the eighth month he devised himself (1 Kings 12:26-33).",
+        "A man of God from Judah cried against his altar at Bethel; the hand he stretched out against him dried up (1 Kings 13:1-6).",
+        "When his son Abijah fell sick he sent his wife in disguise to Ahijah, who foretold the end of his house (1 Kings 14:1-16). He fought Abijah king of Judah and was defeated (2 Chronicles 13). He reigned twenty-two years, and Nadab his son after him (1 Kings 14:20).",
+        "\"Jeroboam the son of Nebat, who made Israel to sin\" is the measure of the kings of Israel after him (1 Kings 15:34; 2 Kings 17:21-22)."
+      ]
+    },
+    {
+      "key": "nebaa6@1Ki.11.26",
+      "name": "Nebat",
+      "description": "Father of Jeroboam, the first king of Israel",
+      "summary": [
+        "An Ephrathite of Zeredah, the husband of Zeruah, who was a widow when Jeroboam rose against Solomon (1 Kings 11:26). He is named only as Jeroboam's father, in \"Jeroboam the son of Nebat\"."
+      ]
+    },
+    {
+      "key": "9erww3aah@1Ki.11.26",
+      "name": "Zeruah",
+      "description": "Mother of Jeroboam, a widow",
+      "summary": [
+        "The mother of Jeroboam, \"a widow\" when he served Solomon (1 Kings 11:26)."
+      ]
+    },
+    {
+      "key": "2eabiyyaah@1Ki.14.1",
+      "name": "Abijah",
+      "description": "Son of Jeroboam, who died as a boy",
+      "summary": [
+        "Son of Jeroboam. When he fell sick his mother went in disguise to Ahijah at Shiloh, who told her the child would die as she came into the city: he alone of Jeroboam's house would come to the grave, \"because in him there is found something good toward Yahweh\" (1 Kings 14:1-13). He died as she crossed the threshold, and all Israel mourned him (14:17-18)."
+      ]
+    },
+    {
+      "key": "naadaab@1Ki.14.20",
+      "name": "Nadab",
+      "description": "Son of Jeroboam; king of Israel two years, killed by Baasha",
+      "summary": [
+        "Son of Jeroboam. He reigned over Israel two years from the second year of Asa, and walked in his father's sin (1 Kings 15:25-26).",
+        "Baasha conspired against him and killed him while Israel besieged Gibbethon, and struck all the house of Jeroboam, as Ahijah had said (1 Kings 15:27-30)."
+      ]
+    },
+    {
+      "key": "bba3exaa2@1Ki.15.16",
+      "name": "Baasha",
+      "description": "Son of Ahijah, of Issachar; king of Israel twenty-four years, who destroyed Jeroboam's house",
+      "summary": [
+        "Son of Ahijah of the house of Issachar. He killed Nadab at Gibbethon, reigned in his place, and struck all the house of Jeroboam (1 Kings 15:27-29). He reigned twenty-four years in Tirzah and walked in the way of Jeroboam (15:33-34).",
+        "He was at war with Asa all their days, and built Ramah to shut Judah in, until Asa bought Ben-hadad of Aram to break his treaty with him (1 Kings 15:16-22).",
+        "Jehu the son of Hanani spoke against him: his house would be as Jeroboam's (1 Kings 16:1-4). Elah his son reigned after him (16:6), and Zimri destroyed his house (16:11-12)."
+      ]
+    },
+    {
+      "key": "2ea7iyyaahww@1Ki.15.27",
+      "name": "Ahijah",
+      "description": "Father of Baasha king of Israel, of Issachar",
+      "summary": [
+        "Of the house of Issachar, the father of Baasha (1 Kings 15:27, 33; 21:22; 2 Kings 9:9)."
+      ]
+    },
+    {
+      "key": "2eelaah@1Ki.16.6",
+      "name": "Elah",
+      "description": "Son of Baasha; king of Israel two years, killed by Zimri",
+      "summary": [
+        "Son of Baasha. He reigned two years in Tirzah (1 Kings 16:8). His servant Zimri, the commander of half his chariots, killed him while he was drunk in the house of Arza at Tirzah, and destroyed the house of Baasha (16:9-13)."
+      ]
+    },
+    {
+      "key": "zimeriy@1Ki.16.9",
+      "name": "Zimri",
+      "description": "Commander of half the chariots, who killed Elah and reigned seven days",
+      "summary": [
+        "The commander of half the chariots of Elah. He killed Elah in Tirzah, reigned in his place, and struck all the house of Baasha (1 Kings 16:9-12).",
+        "He reigned seven days. When the army made Omri king and besieged Tirzah, Zimri burned the king's house over himself and died (1 Kings 16:15-19). Jezebel greeted Jehu as \"Zimri, murderer of his master\" (2 Kings 9:31)."
+      ]
+    },
+    {
+      "key": "3aomeriy@1Ki.16.16",
+      "name": "Omri",
+      "description": "Commander of Israel's army; king twelve years, who built Samaria",
+      "summary": [
+        "The commander of the army, whom Israel made king in the camp at Gibbethon when Zimri killed Elah. He besieged Tirzah, and after Tibni the son of Ginath died, reigned over all Israel (1 Kings 16:16-22).",
+        "He reigned twelve years, six in Tirzah. He bought the hill of Samaria from Shemer and built the city there (1 Kings 16:23-24).",
+        "He did evil more than all before him (1 Kings 16:25-26); Micah speaks of \"the statutes of Omri\" (Micah 6:16). Ahab was his son (16:28), and Athaliah is called his daughter (2 Kings 8:26)."
+      ]
+    },
+    {
+      "key": "2a7e2aab@1Ki.16.28",
+      "name": "Ahab",
+      "note": "TIPNR made Joash, 'the king's son' of 1 Kings 22:26, Ahab's son. The text calls him that only, in Ahab's court; the link is marked uncertain.",
+      "description": "Son of Omri; king of Israel twenty-two years, husband of Jezebel, who served Baal",
+      "summary": [
+        "Son of Omri. He reigned over Israel in Samaria twenty-two years, and did evil more than all before him (1 Kings 16:29-30).",
+        "He took Jezebel the daughter of Ethbaal king of the Sidonians as wife, served Baal, built him a house in Samaria, and made an Asherah (1 Kings 16:31-33).",
+        "In his days Elijah shut up the rain, and on Carmel the fire of Yahweh answered (1 Kings 17-18). Twice Yahweh gave Ben-hadad of Aram into his hand, and he let him go (1 Kings 20).",
+        "Jezebel had Naboth killed for the vineyard Ahab wanted. Elijah met him there: dogs would lick his blood where they licked Naboth's. He humbled himself, and the evil was put off to his son's days (1 Kings 21).",
+        "Against Micaiah's word he went up to Ramoth-gilead, was struck by an arrow shot at random, and died; dogs licked his blood at the pool of Samaria (1 Kings 22). He had seventy sons in Samaria (2 Kings 10:1); Ahaziah and Joram reigned after him."
+      ],
+      "unlink": [["child", "ywo2aax@1Ki.22.26"]],
+      "link": [["child", "ywo2aax@1Ki.22.26", "?"]]
+    },
+    {
+      "key": "2iyzaebael@1Ki.16.31",
+      "name": "Jezebel",
+      "note": "Her link to Joash, 'the king's son' of 1 Kings 22:26, is marked uncertain, as his to Ahab.",
+      "description": "Daughter of Ethbaal king of the Sidonians; wife of Ahab, who killed the prophets of Yahweh",
+      "summary": [
+        "Daughter of Ethbaal king of the Sidonians, and wife of Ahab (1 Kings 16:31).",
+        "She cut off the prophets of Yahweh, and the prophets of Baal and Asherah ate at her table (1 Kings 18:4, 19). After Carmel she swore to kill Elijah, and he fled (19:1-3).",
+        "She wrote letters in Ahab's name to have Naboth stoned, and gave Ahab his vineyard. Elijah said dogs would eat her by the wall of Jezreel (1 Kings 21:7-23); \"there was none like Ahab, whom Jezebel his wife stirred up\" (21:25).",
+        "Joram is called her son (2 Kings 9:22). When Jehu came to Jezreel she painted her eyes and looked out of the window; her eunuchs threw her down, and the dogs left only her skull, feet and hands (2 Kings 9:30-37).",
+        "The church in Thyatira tolerated \"that woman Jezebel, who calls herself a prophetess\" (Revelation 2:20)."
+      ],
+      "unlink": [["child", "ywo2aax@1Ki.22.26"]],
+      "link": [["child", "ywo2aax@1Ki.22.26", "?"]]
+    },
+    {
+      "key": "2aetebba3al@1Ki.16.31",
+      "name": "Ethbaal",
+      "description": "King of the Sidonians, father of Jezebel",
+      "summary": [
+        "King of the Sidonians, whose daughter Jezebel Ahab took as wife (1 Kings 16:31)."
+      ]
+    },
+    {
+      "key": "ywo2aax@1Ki.22.26",
+      "name": "Joash",
+      "note": "TIPNR made him a son of Ahab and Jezebel. The text calls him 'Joash the king's son' (1 Kings 22:26; 2 Chronicles 18:25), to whom Ahab handed Micaiah with Amon the governor of the city; 'the king's son' is said also of Jerahmeel (Jeremiah 36:26) and Malchiah (38:6), and whether it is said here of Ahab's son is not given. The links are marked uncertain.",
+      "description": "\"The king's son\" in Ahab's Samaria, to whom Micaiah was handed",
+      "summary": [
+        "Ahab sent Micaiah back \"to Amon the governor of the city and to Joash the king's son\", to be kept in prison on bread and water until he returned (1 Kings 22:26-27; 2 Chronicles 18:25-26). Whether he was Ahab's son is not said."
+      ],
+      "links": [["father", "2a7e2aab@1Ki.16.28", "?"], ["mother", "2iyzaebael@1Ki.16.31", "?"], ["sibling", "2ea7azeyaahww@1Ki.22.40", "?"], ["sibling", "yworaam@2Ki.1.17", "?"], ["sibling", "3eataleyaahww@2Ki.8.26", "?"]]
+    },
+    {
+      "key": "2ea7azeyaahww@1Ki.22.40",
+      "name": "Ahaziah",
+      "note": "His sibling link to Joash 'the king's son' (1 Kings 22:26) is marked uncertain.",
+      "description": "Son of Ahab and Jezebel; king of Israel two years, who sought Baal-zebub",
+      "summary": [
+        "Son of Ahab. He reigned two years over Israel in Samaria, walking in the way of his father and his mother, and served Baal (1 Kings 22:51-53).",
+        "He joined with Jehoshaphat of Judah to make ships at Ezion-geber, and the ships were broken (2 Chronicles 20:35-37).",
+        "He fell through the lattice of his upper room and sent to ask Baal-zebub the god of Ekron whether he would recover. Elijah met his messengers: \"Is it because there is no God in Israel?\" Fire came down on two of the captains sent to take Elijah, and he died as Elijah said. Having no son, Joram his brother reigned after him (2 Kings 1)."
+      ],
+      "unlink": [["sibling", "ywo2aax@1Ki.22.26"]],
+      "link": [["sibling", "ywo2aax@1Ki.22.26", "?"]]
+    },
+    {
+      "key": "yeehww2@1Ki.19.16",
+      "name": "Jehu",
+      "description": "Son of Jehoshaphat, son of Nimshi; anointed king of Israel to destroy the house of Ahab",
+      "summary": [
+        "Son of Jehoshaphat the son of Nimshi (2 Kings 9:2, 14), called \"son of Nimshi\" (1 Kings 19:16; 2 Kings 9:20). Yahweh told Elijah at Horeb to anoint him king over Israel (1 Kings 19:16-17).",
+        "A commander of the army at Ramoth-gilead, he was anointed by one of the sons of the prophets whom Elisha sent, to strike the house of Ahab (2 Kings 9:1-10). He drove furiously (9:20).",
+        "He shot Joram in the field of Naboth, had Ahaziah king of Judah struck down, and had Jezebel thrown from the window at Jezreel (2 Kings 9:14-37).",
+        "He had the heads of Ahab's seventy sons brought from Samaria, killed all that remained of Ahab's house, and gathered the worshippers of Baal into his house and killed them; he destroyed Baal out of Israel (2 Kings 10:1-28).",
+        "He did not turn from the calves of Bethel and Dan. Because he did what was right in Yahweh's eyes to the house of Ahab, his sons would sit on the throne of Israel to the fourth generation (2 Kings 10:29-31; 15:12). Hazael began to cut off Israel in his days (10:32). He reigned twenty-eight years in Samaria (10:36); Hosea speaks of \"the blood of Jezreel\" on his house (Hosea 1:4)."
+      ]
+    },
+    {
+      "key": "yehwoxaapaa6@2Ki.9.2",
+      "name": "Jehoshaphat",
+      "description": "Son of Nimshi and father of Jehu king of Israel",
+      "summary": [
+        "The father of Jehu, \"Jehu the son of Jehoshaphat the son of Nimshi\" (2 Kings 9:2, 14)."
+      ]
+    },
+    {
+      "key": "nimexiy@1Ki.19.16",
+      "name": "Nimshi",
+      "description": "Grandfather of Jehu king of Israel",
+      "summary": [
+        "Father of Jehoshaphat, the father of Jehu (2 Kings 9:2, 14). Jehu is called \"the son of Nimshi\" (1 Kings 19:16; 2 Kings 9:20; 2 Chronicles 22:7)."
+      ]
+    },
+    {
+      "key": "yaaraabe3aam@2Ki.13.13",
+      "name": "Jeroboam",
+      "description": "Son of Joash; king of Israel forty-one years, who restored its borders",
+      "summary": [
+        "Son of Joash. He reigned forty-one years in Samaria, and did not turn from the sins of Jeroboam the son of Nebat (2 Kings 14:23-24).",
+        "He restored the border of Israel from Lebo-hamath to the Sea of the Arabah, by the word of Yahweh through Jonah the son of Amittai: Yahweh saw the affliction of Israel and saved them by his hand (2 Kings 14:25-27).",
+        "Hosea and Amos prophesied in his days (Hosea 1:1; Amos 1:1). Amaziah the priest of Bethel reported Amos to him: \"Jeroboam shall die by the sword\" (Amos 7:9-11). Zechariah his son reigned after him (2 Kings 14:29)."
+      ]
+    },
+    {
+      "key": "zekareyaahww@2Ki.14.29",
+      "name": "Zechariah",
+      "description": "Son of Jeroboam; king of Israel six months, the last of Jehu's line",
+      "summary": [
+        "Son of Jeroboam. He reigned six months in Samaria. Shallum the son of Jabesh struck him down before the people and reigned in his place. So the word to Jehu was fulfilled: his sons would sit on the throne to the fourth generation (2 Kings 15:8-12)."
+      ]
+    },
+    {
+      "key": "xallwwm@2Ki.15.10",
+      "name": "Shallum",
+      "description": "Son of Jabesh; killed Zechariah and reigned a month in Samaria",
+      "summary": [
+        "Son of Jabesh. He conspired against Zechariah, struck him down and reigned in his place (2 Kings 15:10). He reigned a full month in Samaria; Menahem the son of Gadi came up from Tirzah and killed him (15:13-14)."
+      ]
+    },
+    {
+      "key": "yaabeex@2Ki.15.10",
+      "name": "Jabesh",
+      "description": "Father of Shallum, who reigned a month over Israel",
+      "summary": [
+        "Father of Shallum, who killed Zechariah king of Israel (2 Kings 15:10, 13-14)."
+      ]
+    },
+    {
+      "key": "mena7eem@2Ki.15.14",
+      "name": "Menahem",
+      "description": "Son of Gadi; killed Shallum, king of Israel ten years, who paid tribute to Pul",
+      "summary": [
+        "Son of Gadi. He came up from Tirzah, killed Shallum in Samaria and reigned in his place; he struck Tiphsah and ripped open its women with child (2 Kings 15:14-16).",
+        "He reigned ten years in Samaria and held to the sins of Jeroboam. When Pul king of Assyria came against the land, he gave him a thousand talents of silver, taken from every wealthy man at fifty shekels each (2 Kings 15:17-20). Pekahiah his son reigned after him (15:22)."
+      ]
+    },
+    {
+      "key": "ggaadiy@2Ki.15.14",
+      "name": "Gadi",
+      "description": "Father of Menahem king of Israel",
+      "summary": [
+        "Father of Menahem, who came up from Tirzah and killed Shallum (2 Kings 15:14, 17)."
+      ]
+    },
+    {
+      "key": "ppeqa7eyaah@2Ki.15.22",
+      "name": "Pekahiah",
+      "description": "Son of Menahem; king of Israel two years, killed by Pekah",
+      "summary": [
+        "Son of Menahem. He reigned two years in Samaria and held to the sins of Jeroboam. Pekah the son of Remaliah, his officer, with fifty men of Gilead, struck him down in the citadel of the king's house and reigned in his place (2 Kings 15:23-26)."
+      ]
+    },
+    {
+      "key": "ppaeqa7@2Ki.15.25",
+      "name": "Pekah",
+      "description": "Son of Remaliah; killed Pekahiah, king of Israel twenty years, who with Rezin came against Ahaz",
+      "summary": [
+        "Son of Remaliah, an officer of Pekahiah, whom he killed in Samaria (2 Kings 15:25). He reigned twenty years and held to the sins of Jeroboam (15:27-28).",
+        "With Rezin king of Aram he came up against Ahaz and Jerusalem, and could not take it (2 Kings 16:5; Isaiah 7:1). Isaiah called the two \"these two smouldering stumps of firebrands\", and Pekah only \"the son of Remaliah\" (Isaiah 7:4-9). In one day he killed a hundred and twenty thousand in Judah (2 Chronicles 28:6).",
+        "In his days Tiglath-pileser king of Assyria took Gilead, Galilee and all the land of Naphtali, and carried the people to Assyria. Hoshea the son of Elah conspired against him and killed him (2 Kings 15:29-30)."
+      ]
+    },
+    {
+      "key": "remaleyaahww@2Ki.15.25",
+      "name": "Remaliah",
+      "description": "Father of Pekah king of Israel",
+      "summary": [
+        "Father of Pekah (2 Kings 15:25). Isaiah names Pekah only as \"the son of Remaliah\" (Isaiah 7:4-9; 8:6)."
+      ]
+    },
+    {
+      "key": "hwoxee3a@2Ki.15.30",
+      "name": "Hoshea",
+      "description": "Son of Elah; the last king of Israel, in whose ninth year Samaria fell",
+      "summary": [
+        "Son of Elah. He conspired against Pekah, killed him, and reigned in his place (2 Kings 15:30). He reigned nine years in Samaria and did evil, though not as the kings of Israel before him (17:1-2).",
+        "He became the servant of Shalmaneser king of Assyria and paid him tribute; then he sent to So king of Egypt and withheld it, and the king of Assyria shut him up in prison (2 Kings 17:3-4).",
+        "In his ninth year, after a siege of three years, Samaria was taken and Israel carried away to Assyria (2 Kings 17:5-6; 18:9-11)."
+      ]
+    },
+    {
+      "key": "2eelaah@2Ki.15.30",
+      "name": "Elah",
+      "description": "Father of Hoshea, the last king of Israel",
+      "summary": [
+        "Father of Hoshea (2 Kings 15:30; 17:1; 18:1, 9)."
+      ]
+    },
+    {
+      "key": "2ea7iyyaahww@1Ki.11.29",
+      "name": "Ahijah",
+      "description": "The prophet of Shiloh, who tore his cloak to give Jeroboam ten tribes",
+      "summary": [
+        "A prophet of Shiloh. He met Jeroboam on the road, tore the new cloak he wore into twelve pieces, and gave him ten, for the ten tribes Yahweh would tear from Solomon (1 Kings 11:29-39).",
+        "Old and blind, he knew Jeroboam's wife when she came in disguise, and told her that her son would die and the house of Jeroboam be swept away (1 Kings 14:1-18); Baasha fulfilled his word (15:29).",
+        "\"The prophecy of Ahijah the Shilonite\" is named among the records of Solomon's acts (2 Chronicles 9:29)."
+      ]
+    },
+    {
+      "key": "xema3eyaahww@1Ki.12.22",
+      "name": "Shemaiah",
+      "description": "Man of God who forbade Rehoboam to fight Israel",
+      "summary": [
+        "\"The man of God.\" When Rehoboam gathered Judah and Benjamin to fight the house of Israel, Shemaiah told him, \"You shall not go up nor fight against your brothers\", and they returned (1 Kings 12:22-24; 2 Chronicles 11:2-4).",
+        "When Shishak came against Jerusalem he told Rehoboam and the princes, \"You abandoned me, so I have abandoned you\"; they humbled themselves, and Yahweh did not destroy them (2 Chronicles 12:5-8). The acts of Rehoboam are written in his records (12:15)."
+      ]
+    },
+    {
+      "key": "7eanaaniy@1Ki.16.1",
+      "name": "Hanani",
+      "description": "The seer who rebuked Asa; father of Jehu the prophet",
+      "summary": [
+        "Father of Jehu the prophet (1 Kings 16:1, 7; 2 Chronicles 19:2; 20:34).",
+        "Hanani the seer came to Asa king of Judah when he relied on the king of Aram: \"the eyes of Yahweh run to and fro throughout the whole earth, to show himself strong for those whose heart is whole toward him.\" Asa put him in the stocks (2 Chronicles 16:7-10). \"Jehu the son of Hanani the seer\" (19:2) may give the title to either; the two are of one time."
+      ]
+    },
+    {
+      "key": "yeehww2@1Ki.16.1",
+      "name": "Jehu",
+      "description": "Son of Hanani; the prophet against Baasha, who rebuked Jehoshaphat",
+      "summary": [
+        "Son of Hanani. The word of Yahweh came to him against Baasha: his house would be as the house of Jeroboam (1 Kings 16:1-4, 7, 12).",
+        "He met Jehoshaphat returning from Ramoth-gilead: \"Should you help the wicked and love those who hate Yahweh?\" (2 Chronicles 19:2). The acts of Jehoshaphat are written in his words, in the book of the kings of Israel (20:34)."
+      ]
+    },
+    {
+      "key": "2eeliyyaah@1Ki.17.1",
+      "name": "Elijah",
+      "description": "The Tishbite of Gilead, prophet against Ahab and Baal, taken up in a whirlwind",
+      "summary": [
+        "Elijah the Tishbite, of the settlers of Gilead. He told Ahab there would be neither dew nor rain but at his word, and was fed by ravens at the brook Cherith and by a widow at Zarephath, whose son he raised (1 Kings 17).",
+        "On Mount Carmel he called the people to choose between Yahweh and Baal; fire fell on his sacrifice, the prophets of Baal were killed, and the rain came (1 Kings 18).",
+        "Fleeing Jezebel, he went to Horeb, where Yahweh spoke in a low whisper and sent him to anoint Hazael, Jehu, and Elisha in his place (1 Kings 19). He met Ahab in Naboth's vineyard (1 Kings 21:17-24), and foretold Ahaziah's death; fire fell on the captains sent to take him (2 Kings 1).",
+        "He was taken up by a whirlwind into heaven, with a chariot of fire and horses of fire, and Elisha took up his cloak (2 Kings 2:1-14). A letter from him came to Jehoram king of Judah (2 Chronicles 21:12-15).",
+        "Malachi says Yahweh will send Elijah the prophet before the great day (Malachi 4:5). John came \"in the spirit and power of Elijah\", and Jesus said, \"he is Elijah who is to come\" (Luke 1:17; Matthew 11:14; 17:10-13). He appeared with Moses at the transfiguration (Matthew 17:3).",
+        "\"Elijah was a man with a nature like ours, and he prayed fervently that it might not rain\" (James 5:17); Jesus spoke of the widow of Zarephath to whom he was sent (Luke 4:25-26)."
+      ]
+    },
+    {
+      "key": "2eaeliyxaa3@1Ki.19.16",
+      "name": "Elisha",
+      "description": "Son of Shaphat of Abel-meholah; Elijah's servant and successor",
+      "summary": [
+        "Son of Shaphat of Abel-meholah, whom Elijah was told to anoint as prophet in his place (1 Kings 19:16). Elijah found him ploughing with twelve yoke of oxen and cast his cloak on him; he followed him and served him (19:19-21).",
+        "He asked a double portion of Elijah's spirit, saw him taken up, and parted the Jordan with his cloak (2 Kings 2:1-15). He healed the water of Jericho; boys of Bethel who mocked him were torn by bears (2:19-24).",
+        "He gave water to the kings in the wilderness of Moab (2 Kings 3), multiplied a widow's oil, gave the Shunammite a son and raised him from the dead (2 Kings 4), and cleansed Naaman the Syrian of his leprosy (2 Kings 5; Luke 4:27).",
+        "He told the king of Israel where the Arameans lay, and blinded the army sent to take him at Dothan (2 Kings 6:8-23). In the siege of Samaria he foretold plenty the next day (7:1). At Damascus he wept before Hazael, telling him he would be king (8:7-15), and he sent a son of the prophets to anoint Jehu (9:1-3).",
+        "Dying, he gave Joash the arrow of victory over Aram. A dead man thrown into his tomb came to life when he touched his bones (2 Kings 13:14-21)."
+      ]
+    },
+    {
+      "key": "xaapaa6@1Ki.19.16",
+      "name": "Shaphat",
+      "description": "Father of Elisha, of Abel-meholah",
+      "summary": [
+        "Father of Elisha, of Abel-meholah (1 Kings 19:16, 19; 2 Kings 3:11; 6:31)."
+      ]
+    },
+    {
+      "key": "miykaayehww@1Ki.22.8",
+      "name": "Micaiah",
+      "description": "Son of Imlah; the prophet who foretold Ahab's death at Ramoth-gilead",
+      "summary": [
+        "Son of Imlah. Ahab hated him, \"for he never prophesies good concerning me, but evil\" (1 Kings 22:8).",
+        "When four hundred prophets told Ahab and Jehoshaphat to go up to Ramoth-gilead, he said he saw Israel scattered on the mountains as sheep with no shepherd, and a lying spirit in the mouth of the prophets. Zedekiah the son of Chenaanah struck him on the cheek, and Ahab had him put in prison until he returned in peace: \"If you return in peace, Yahweh has not spoken by me\" (1 Kings 22:9-28; 2 Chronicles 18)."
+      ]
+    },
+    {
+      "key": "yimelaah@1Ki.22.8",
+      "name": "Imlah",
+      "description": "Father of Micaiah the prophet",
+      "summary": [
+        "Father of Micaiah (1 Kings 22:8-9; 2 Chronicles 18:7-8)."
+      ]
+    },
+    {
+      "key": "3eazareyaahww@2Ch.15.1",
+      "name": "Azariah",
+      "description": "Son of Oded; the prophet who stirred Asa to put away the idols",
+      "summary": [
+        "Son of Oded. The Spirit of God came on him, and he went out to meet Asa: \"Yahweh is with you while you are with him. If you seek him, he will be found by you.\" Asa took courage and put away the idols from the land (2 Chronicles 15:1-8)."
+      ]
+    },
+    {
+      "key": "3odeed@2Ch.15.1",
+      "name": "Oded",
+      "description": "Father of Azariah the prophet in Asa's days",
+      "summary": [
+        "Father of Azariah, the prophet who met Asa (2 Chronicles 15:1). Verse 8 speaks of \"the prophecy of Oded the prophet\"."
+      ]
+    },
+    {
+      "key": "3odeed@2Ch.28.9",
+      "name": "Oded",
+      "description": "Prophet in Samaria who sent back the captives of Judah",
+      "summary": [
+        "A prophet of Yahweh in Samaria in Pekah's days. When the army of Israel brought back two hundred thousand captives from Judah, he went out to meet it and warned them to send them back. The captives were clothed, fed and brought to Jericho (2 Chronicles 28:9-15)."
+      ]
+    },
+    {
+      "key": "ywonaah@2Ki.14.25",
+      "name": "Jonah",
+      "description": "Son of Amittai of Gath-hepher; the prophet sent to Nineveh",
+      "summary": [
+        "Son of Amittai, the prophet of Gath-hepher, by whom Yahweh promised Jeroboam son of Joash the restoring of Israel's border (2 Kings 14:25).",
+        "Sent to cry against Nineveh, he fled toward Tarshish. Thrown into the sea, he was swallowed by a great fish, and prayed from its belly (Jonah 1-2).",
+        "He preached in Nineveh, \"Yet forty days, and Nineveh shall be overthrown\"; the city repented and Yahweh relented. Jonah was angry, and Yahweh taught him by the plant over his head (Jonah 3-4).",
+        "Jesus gave his generation \"the sign of Jonah\": as Jonah was three days and three nights in the belly of the fish, so the Son of Man in the heart of the earth; the men of Nineveh repented at his preaching, \"and behold, something greater than Jonah is here\" (Matthew 12:39-41; 16:4; Luke 11:29-32)."
+      ]
+    },
+    {
+      "key": "2eamittay@2Ki.14.25",
+      "name": "Amittai",
+      "description": "Father of Jonah the prophet",
+      "summary": [
+        "Father of Jonah (2 Kings 14:25; Jonah 1:1)."
+      ]
+    },
+    {
+      "key": "yexa3eyaahww@2Ki.19.2",
+      "name": "Isaiah",
+      "description": "Son of Amoz; prophet in Jerusalem from Uzziah to Hezekiah",
+      "summary": [
+        "Son of Amoz. He saw his vision concerning Judah and Jerusalem in the days of Uzziah, Jotham, Ahaz and Hezekiah (Isaiah 1:1). In the year Uzziah died he saw Yahweh high and lifted up, and answered, \"Here I am! Send me\" (Isaiah 6).",
+        "With his son Shear-jashub he met Ahaz, afraid of Rezin and Pekah, and gave him the sign of the young woman who would bear a son, Immanuel (Isaiah 7). \"I and the children Yahweh has given me are for signs\" (8:18). He walked naked and barefoot three years as a sign against Egypt and Cush (20:2-4).",
+        "He answered Hezekiah when Sennacherib's army came against Jerusalem (2 Kings 19; Isaiah 37), told him in his sickness that he would die and then that he would have fifteen years more, with the sign of the shadow (2 Kings 20:1-11), and after the envoys of Babylon, that all would be carried there (20:12-19). He wrote the acts of Uzziah and of Hezekiah (2 Chronicles 26:22; 32:32).",
+        "The New Testament quotes him more than any prophet, by name: of John's voice in the wilderness (Matthew 3:3), of the people's hardened hearts (Matthew 13:14; Acts 28:25), of the servant who bore our sicknesses (Matthew 8:17). \"Isaiah said these things because he saw his glory and spoke of him\" (John 12:41)."
+      ]
+    },
+    {
+      "key": "2aamwo9@2Ki.19.2",
+      "name": "Amoz",
+      "description": "Father of Isaiah the prophet",
+      "summary": [
+        "Father of Isaiah (Isaiah 1:1; 2:1; 2 Kings 19:2; 20:1)."
+      ]
+    },
+    {
+      "key": "xe2aar-yaaxwwb@Isa.7.3",
+      "name": "Shear-jashub",
+      "description": "Son of Isaiah, whose name means \"a remnant shall return\"",
+      "summary": [
+        "Son of Isaiah. Yahweh sent Isaiah with him to meet Ahaz at the end of the conduit of the upper pool (Isaiah 7:3). His name, \"a remnant shall return\", is taken up in Isaiah 10:21-22."
+      ]
+    },
+    {
+      "key": "maheer-xaalaal-7aax-bbaz@Isa.8.1",
+      "name": "Maher-shalal-hash-baz",
+      "description": "Son of Isaiah, whose name was a sign against Damascus and Samaria",
+      "summary": [
+        "Son of Isaiah by \"the prophetess\". Isaiah wrote the name on a large tablet before witnesses, and was told: before the child could say \"my father\" or \"my mother\", the wealth of Damascus and the spoil of Samaria would be carried away to Assyria (Isaiah 8:1-4)."
+      ]
+    },
+    {
+      "key": "hwoxee3a@Hos.1.1",
+      "name": "Hosea",
+      "note": "TIPNR made Hosea the father of Lo-ruhamah and Lo-ammi. Gomer 'conceived and bore him a son', Jezreel (Hosea 1:3); of the two after, the text says only that she 'conceived and bore' (1:6, 8). The links are marked uncertain.",
+      "description": "Son of Beeri; the prophet told to take a wife of whoredom, as a sign of Israel",
+      "summary": [
+        "Son of Beeri. The word of Yahweh came to him in the days of Uzziah, Jotham, Ahaz and Hezekiah kings of Judah, and of Jeroboam son of Joash king of Israel (Hosea 1:1).",
+        "Yahweh told him to take \"a wife of whoredom and children of whoredom, for the land commits great whoredom by forsaking Yahweh\". He took Gomer the daughter of Diblaim; she bore him a son, Jezreel, and then a daughter, Lo-ruhamah, and a son, Lo-ammi, whose names were signs against Israel (Hosea 1:2-9).",
+        "He was told again to love a woman loved by another, an adulteress, as Yahweh loves Israel, and bought her for fifteen shekels of silver and a homer and a half of barley (Hosea 3:1-3).",
+        "Paul quotes him: \"Those who were not my people I will call 'my people'\" (Romans 9:25-26)."
+      ],
+      "unlink": [["child", "lo2-ru7aamaah@Hos.1.6"], ["child", "lo2-3ammiy@Hos.1.9"]],
+      "link": [["child", "lo2-ru7aamaah@Hos.1.6", "?"], ["child", "lo2-3ammiy@Hos.1.9", "?"]]
+    },
+    {
+      "key": "bbe2eeriy@Hos.1.1",
+      "name": "Beeri",
+      "description": "Father of Hosea the prophet",
+      "summary": [
+        "Father of Hosea (Hosea 1:1)."
+      ]
+    },
+    {
+      "key": "ggomaer@Hos.1.3",
+      "name": "Gomer",
+      "description": "Daughter of Diblaim; Hosea's wife, a sign of Israel's unfaithfulness",
+      "summary": [
+        "Daughter of Diblaim, whom Hosea took as \"a wife of whoredom\" at Yahweh's word. She bore him a son, Jezreel; then she bore a daughter, Lo-ruhamah, and a son, Lo-ammi (Hosea 1:2-9)."
+      ]
+    },
+    {
+      "key": "ddibelayim@Hos.1.3",
+      "name": "Diblaim",
+      "description": "Father of Gomer, Hosea's wife",
+      "summary": [
+        "Father of Gomer (Hosea 1:3)."
+      ]
+    },
+    {
+      "key": "yizere3ae2l@Hos.1.4",
+      "name": "Jezreel",
+      "description": "Son of Hosea and Gomer, named for the blood of Jezreel",
+      "summary": [
+        "The son Gomer bore Hosea. Yahweh named him Jezreel: \"for in just a little while I will punish the house of Jehu for the blood of Jezreel, and I will put an end to the kingdom of the house of Israel\" (Hosea 1:3-5). The name turns to blessing in 1:11 and 2:22."
+      ]
+    },
+    {
+      "key": "lo2-ru7aamaah@Hos.1.6",
+      "name": "Lo-ruhamah",
+      "note": "Her link to Hosea as father is marked uncertain: the text says Gomer 'conceived again and bore a daughter' (Hosea 1:6), not 'bore him'.",
+      "description": "Daughter of Gomer, named \"no mercy\" as a sign to Israel",
+      "summary": [
+        "Gomer \"conceived again and bore a daughter\", and Yahweh told Hosea to name her Lo-ruhamah, \"no mercy\", \"for I will no more have mercy on the house of Israel\" (Hosea 1:6). The name is reversed in Hosea 2:1, 23."
+      ],
+      "unlink": [["father", "hwoxee3a@Hos.1.1"]],
+      "link": [["father", "hwoxee3a@Hos.1.1", "?"]]
+    },
+    {
+      "key": "lo2-3ammiy@Hos.1.9",
+      "name": "Lo-ammi",
+      "note": "His link to Hosea as father is marked uncertain: the text says Gomer 'conceived and bore a son' (Hosea 1:8), not 'bore him'.",
+      "description": "Son of Gomer, named \"not my people\" as a sign to Israel",
+      "summary": [
+        "When Gomer had weaned Lo-ruhamah she bore a son, and Yahweh named him Lo-ammi, \"not my people\", \"for you are not my people, and I am not yours\" (Hosea 1:8-9). The name is reversed in Hosea 1:10 and 2:23, and Paul and Peter apply it to those called from the nations (Romans 9:25-26; 1 Peter 2:10)."
+      ],
+      "unlink": [["father", "hwoxee3a@Hos.1.1"]],
+      "link": [["father", "hwoxee3a@Hos.1.1", "?"]]
+    },
+    {
+      "key": "ywo2eel@Jol.1.1",
+      "name": "Joel",
+      "description": "Son of Pethuel; the prophet of the day of Yahweh and the outpoured Spirit",
+      "summary": [
+        "Son of Pethuel (Joel 1:1). He called the people to fast and return to Yahweh after the locust plague, and spoke of the day of Yahweh (Joel 1-2).",
+        "\"I will pour out my Spirit on all flesh\" (Joel 2:28-32): Peter said at Pentecost, \"this is what was spoken by the prophet Joel\" (Acts 2:16-21)."
+      ]
+    },
+    {
+      "key": "ppetww2eel@Jol.1.1",
+      "name": "Pethuel",
+      "description": "Father of Joel the prophet",
+      "summary": [
+        "Father of Joel (Joel 1:1)."
+      ]
+    },
+    {
+      "key": "3aamwos@Amo.1.1",
+      "name": "Amos",
+      "description": "Shepherd of Tekoa sent to prophesy against Israel in Jeroboam's days",
+      "summary": [
+        "One of the shepherds of Tekoa. He saw his words concerning Israel in the days of Uzziah king of Judah and of Jeroboam son of Joash king of Israel, two years before the earthquake (Amos 1:1).",
+        "Amaziah the priest of Bethel sent to Jeroboam that Amos had conspired against him, and told Amos to flee to Judah and prophesy there. Amos answered, \"I was no prophet, nor a prophet's son, but a herdsman and a dresser of sycamore figs, and Yahweh took me from following the flock\" (Amos 7:10-15)."
+      ]
+    },
+    {
+      "key": "miykaah@Jer.26.18",
+      "name": "Micah",
+      "description": "The Morashtite, prophet in Hezekiah's days of Zion ploughed as a field",
+      "summary": [
+        "Micah of Moresheth. The word of Yahweh came to him in the days of Jotham, Ahaz and Hezekiah kings of Judah, concerning Samaria and Jerusalem (Micah 1:1).",
+        "When the princes would have killed Jeremiah, elders recalled that Micah had prophesied in Hezekiah's days, \"Zion shall be ploughed as a field\" (Micah 3:12), and Hezekiah did not put him to death but feared Yahweh (Jeremiah 26:17-19)."
+      ]
+    },
+    {
+      "key": "na7wwm@Nam.1.1",
+      "name": "Nahum",
+      "description": "The Elkoshite, prophet of the fall of Nineveh",
+      "summary": [
+        "Nahum the Elkoshite: \"the oracle concerning Nineveh, the book of the vision\" (Nahum 1:1)."
+      ]
+    },
+    {
+      "key": "7eabaqqwwq@Hab.1.1",
+      "name": "Habakkuk",
+      "description": "The prophet who asked why the wicked prosper, and was answered \"the righteous shall live by his faith\"",
+      "summary": [
+        "The prophet. He asked how long Yahweh would look on violence; he was answered that the Chaldeans were being raised up, and \"the righteous shall live by his faith\" (Habakkuk 1:1-2:4; quoted in Romans 1:17; Galatians 3:11; Hebrews 10:38). His prayer ends, \"yet I will rejoice in Yahweh\" (3:1, 17-19)."
+      ]
+    },
+    {
+      "key": "9epaneyaahww@Zep.1.1",
+      "name": "Zephaniah",
+      "description": "Son of Cushi, of the line of Hezekiah; prophet in Josiah's days",
+      "summary": [
+        "Son of Cushi, son of Gedaliah, son of Amariah, son of Hezekiah. The word of Yahweh came to him in the days of Josiah son of Amon king of Judah (Zephaniah 1:1). He spoke of the great day of Yahweh (1:14-18)."
+      ]
+    },
+    {
+      "key": "kkwwxiy@Zep.1.1",
+      "name": "Cushi",
+      "description": "Father of Zephaniah the prophet",
+      "summary": [
+        "Son of Gedaliah and father of Zephaniah (Zephaniah 1:1)."
+      ]
+    },
+    {
+      "key": "ggedaleyaah@Zep.1.1",
+      "name": "Gedaliah",
+      "description": "Grandfather of Zephaniah the prophet",
+      "summary": [
+        "Son of Amariah and father of Cushi, in the line of Zephaniah (Zephaniah 1:1)."
+      ]
+    },
+    {
+      "key": "2eamareyaahww@Zep.1.1",
+      "name": "Amariah",
+      "description": "Son of Hezekiah, in the line of Zephaniah the prophet",
+      "summary": [
+        "Son of Hezekiah and father of Gedaliah, in the line of Zephaniah (Zephaniah 1:1)."
+      ]
+    },
+    {
+      "key": "7izeqiyyaahww@Zep.1.1",
+      "name": "Hezekiah",
+      "description": "Forefather of Zephaniah the prophet, four generations back",
+      "summary": [
+        "Father of Amariah, four generations above Zephaniah (Zephaniah 1:1). The text does not call him king; whether he is Hezekiah king of Judah is not said."
+      ]
+    },
+    {
+      "key": "yiremeyaahww@2Ch.35.25",
+      "name": "Jeremiah",
+      "description": "Son of Hilkiah, of the priests of Anathoth; prophet from Josiah to the fall of Jerusalem",
+      "summary": [
+        "Son of Hilkiah, of the priests in Anathoth in Benjamin. The word of Yahweh came to him from the thirteenth year of Josiah until the carrying away of Jerusalem in the eleventh year of Zedekiah (Jeremiah 1:1-3). Called as a youth, he said, \"I do not know how to speak\" (1:6). He lamented for Josiah (2 Chronicles 35:25).",
+        "He was told not to take a wife (Jeremiah 16:2). Pashhur the priest beat him and put him in the stocks (20:1-2). His words were written on a scroll by Baruch, and Jehoiakim cut it up and burned it (Jeremiah 36).",
+        "He told Zedekiah to submit to Babylon, and was imprisoned and let down into a cistern; Ebed-melech drew him out (Jeremiah 37-38). He bought the field of Hanamel at Anathoth as a sign that fields would again be bought in the land (Jeremiah 32).",
+        "After the city fell he stayed with Gedaliah; Johanan and the remnant took him to Egypt against his word (Jeremiah 40:1-6; 43:1-7). He foretold seventy years for Babylon, which Daniel read (Jeremiah 25:11; 29:10; Daniel 9:2; 2 Chronicles 36:21-22).",
+        "Matthew cites him for Rachel weeping for her children and for the thirty pieces of silver (Matthew 2:17-18; 27:9); some said Jesus was Jeremiah (16:14)."
+      ]
+    },
+    {
+      "key": "7ileqiyyaahww@Jer.1.1",
+      "name": "Hilkiah",
+      "note": "TIPNR made an unnamed father for him and Shallum, to join the two as brothers: Hanamel the son of Shallum is Jeremiah's cousin (Jeremiah 32:7-8). The father is not named; he is dropped, and Hilkiah and Shallum are left brothers.",
+      "description": "Father of Jeremiah, of the priests in Anathoth",
+      "summary": [
+        "Father of Jeremiah, of the priests in Anathoth (Jeremiah 1:1). Shallum, whose son Hanamel sold Jeremiah his field, is called Jeremiah's uncle (Jeremiah 32:7)."
+      ],
+      "unlink": [["father", "father-of-hilkiah@Jer.32.7"]]
+    },
+    {
+      "key": "xallwwm@Jer.32.7",
+      "name": "Shallum",
+      "note": "The father TIPNR inferred for him and Hilkiah is dropped; they are left brothers, Shallum being Jeremiah's uncle (Jeremiah 32:7).",
+      "description": "Jeremiah's uncle, the father of Hanamel",
+      "summary": [
+        "Jeremiah's uncle, the father of Hanamel, who sold Jeremiah his field at Anathoth (Jeremiah 32:7-9)."
+      ],
+      "unlink": [["father", "father-of-hilkiah@Jer.32.7"]]
+    },
+    {
+      "key": "7eaname2eel@Jer.32.7",
+      "name": "Hanamel",
+      "description": "Son of Shallum, Jeremiah's cousin, who sold him the field at Anathoth",
+      "summary": [
+        "Son of Shallum, Jeremiah's uncle. As Yahweh told Jeremiah, he came to him in the court of the guard and asked him to buy his field at Anathoth, for the right of redemption was his. Jeremiah weighed out seventeen shekels of silver (Jeremiah 32:6-12)."
+      ]
+    },
+    {
+      "key": "bbaarwwke@Jer.32.12",
+      "name": "Baruch",
+      "description": "Son of Neriah; Jeremiah's scribe, who wrote and read his words",
+      "summary": [
+        "Son of Neriah, son of Mahseiah. Jeremiah gave him the deeds of the field at Anathoth, to be kept in an earthen jar (Jeremiah 32:12-16).",
+        "He wrote Jeremiah's words on a scroll from his mouth, and read them in the house of Yahweh and to the princes. When Jehoiakim burned the scroll and ordered him and Jeremiah seized, Yahweh hid them, and he wrote the words again (Jeremiah 36).",
+        "The remnant said he had set Jeremiah against them, and took both to Egypt (Jeremiah 43:3-7). Yahweh's word to him: \"Do you seek great things for yourself? Seek them not … I will give you your life as a prize of war\" (Jeremiah 45)."
+      ]
+    },
+    {
+      "key": "ceraayaahww@Jer.51.59",
+      "name": "Seraiah",
+      "description": "Son of Neriah, Baruch's brother; quartermaster who took Jeremiah's word to Babylon",
+      "summary": [
+        "Son of Neriah, son of Mahseiah, the quartermaster. He went with Zedekiah to Babylon in his fourth year, carrying the book Jeremiah wrote against Babylon, to read it there and sink it in the Euphrates: \"Thus shall Babylon sink, to rise no more\" (Jeremiah 51:59-64)."
+      ]
+    },
+    {
+      "key": "neeriyaahww@Jer.32.12",
+      "name": "Neriah",
+      "description": "Son of Mahseiah; father of Baruch and Seraiah",
+      "summary": [
+        "Son of Mahseiah, and father of Baruch (Jeremiah 32:12; 36:4) and of Seraiah (51:59)."
+      ]
+    },
+    {
+      "key": "ma7eseeyaah@Jer.32.12",
+      "name": "Mahseiah",
+      "description": "Grandfather of Baruch and Seraiah",
+      "summary": [
+        "Father of Neriah, the father of Baruch and Seraiah (Jeremiah 32:12; 51:59)."
+      ]
+    },
+    {
+      "key": "7uleddaah@2Ki.22.14",
+      "name": "Huldah",
+      "description": "Prophetess in Jerusalem whom Josiah consulted over the book of the law",
+      "summary": [
+        "The prophetess, wife of Shallum the son of Tikvah, son of Harhas, keeper of the wardrobe. She lived in Jerusalem in the Second Quarter (2 Kings 22:14; 2 Chronicles 34:22).",
+        "When the book of the law was found, Josiah sent Hilkiah the priest and others to her. She told them Yahweh would bring on the place all the words of the book, but because Josiah's heart was tender he would be gathered to his grave in peace and not see it (2 Kings 22:15-20)."
+      ]
+    },
+    {
+      "key": "xallwwm@2Ki.22.14",
+      "name": "Shallum",
+      "description": "Son of Tikvah, keeper of the wardrobe; husband of Huldah the prophetess",
+      "summary": [
+        "Son of Tikvah, son of Harhas, the keeper of the wardrobe, and husband of Huldah (2 Kings 22:14; 2 Chronicles 34:22, where Tikvah is Tokhath and Harhas Hasrah)."
+      ]
+    },
+    {
+      "key": "2wwriyyaahww@Jer.26.20",
+      "name": "Uriah",
+      "description": "Son of Shemaiah of Kiriath-jearim; prophet killed by Jehoiakim",
+      "summary": [
+        "Son of Shemaiah of Kiriath-jearim. He prophesied against Jerusalem and the land in words like Jeremiah's. Jehoiakim sought to kill him; he fled to Egypt, but was brought back, struck down with the sword, and his body thrown into the common graves (Jeremiah 26:20-23)."
+      ]
+    },
+    {
+      "key": "xema3eyaahww@Jer.26.20",
+      "name": "Shemaiah",
+      "description": "Father of Uriah the prophet, of Kiriath-jearim",
+      "summary": [
+        "Father of Uriah, of Kiriath-jearim (Jeremiah 26:20)."
+      ]
+    },
+    {
+      "key": "ye7aezeqee2l@Ezk.1.3",
+      "name": "Ezekiel",
+      "description": "Son of Buzi, a priest among the exiles by the Chebar",
+      "summary": [
+        "The priest, son of Buzi. In the fifth year of Jehoiachin's exile, among the exiles by the river Chebar in the land of the Chaldeans, the heavens were opened and he saw visions of God (Ezekiel 1:1-3).",
+        "He was set as a watchman for the house of Israel (Ezekiel 3:17; 33:7). He lay on his side for Israel and for Judah, and acted out the siege of Jerusalem (Ezekiel 4-5). He saw the glory of Yahweh leave the temple (Ezekiel 10-11).",
+        "Yahweh took away the desire of his eyes, his wife, and told him not to mourn: \"Ezekiel shall be to you a sign\" (Ezekiel 24:15-24). He saw the valley of dry bones (37) and the temple to come (40-48)."
+      ]
+    },
+    {
+      "key": "bbwwziy@Ezk.1.3",
+      "name": "Buzi",
+      "description": "Father of Ezekiel the priest and prophet",
+      "summary": [
+        "Father of Ezekiel (Ezekiel 1:3)."
+      ]
+    },
+    {
+      "key": "a-wife-of-ezekiel@Ezk.24.18",
+      "name": "a wife of Ezekiel",
+      "description": "Wife of Ezekiel, \"the desire of his eyes\", whose death was a sign",
+      "summary": [
+        "\"The desire of your eyes.\" She died in the evening, and as he was told Ezekiel did not mourn her, as a sign that Israel would not mourn the sanctuary (Ezekiel 24:15-24)."
+      ]
+    },
+    {
+      "key": "3obadeyaahww@Oba.1.1",
+      "name": "Obadiah",
+      "description": "The prophet of the vision concerning Edom",
+      "summary": [
+        "\"The vision of Obadiah\": what Yahweh said concerning Edom, which stood aloof and rejoiced in the day of Jerusalem's ruin (Obadiah 1, 10-14)."
+      ]
+    },
+    {
+      "key": "7aggay@Ezr.5.1",
+      "name": "Haggai",
+      "description": "Prophet to the returned exiles, who urged the rebuilding of the house",
+      "summary": [
+        "The prophet. In the second year of Darius the word of Yahweh came by him to Zerubbabel and Joshua: \"Is it a time for you to dwell in your panelled houses, while this house lies in ruins?\" They began to build (Haggai 1:1-15).",
+        "With Zechariah he prophesied to the Jews in Judah and Jerusalem, and the elders built and prospered through their prophesying (Ezra 5:1-2; 6:14)."
+      ]
+    },
+    {
+      "key": "zekareyaahww@Ezr.5.1",
+      "name": "Zechariah",
+      "description": "Son of Berechiah, grandson of Iddo; prophet to the returned exiles",
+      "summary": [
+        "Son of Berechiah, son of Iddo (Zechariah 1:1, 7); Ezra calls him \"Zechariah the son of Iddo\" (Ezra 5:1; 6:14).",
+        "The word of Yahweh came to him in the eighth month of the second year of Darius (Zechariah 1:1). With Haggai he stirred the elders to build the house of God (Ezra 5:1-2; 6:14). He saw the night visions of Zechariah 1-6, and the king coming humble and riding on a donkey (9:9)."
+      ]
+    },
+    {
+      "key": "bbaeraekeyaah@Zec.1.1",
+      "name": "Berechiah",
+      "description": "Son of Iddo and father of Zechariah the prophet",
+      "summary": [
+        "Son of Iddo and father of Zechariah (Zechariah 1:1, 7)."
+      ]
+    },
+    {
+      "key": "3iddwo@Ezr.5.1",
+      "name": "Iddo",
+      "description": "Grandfather of Zechariah the prophet",
+      "summary": [
+        "Father of Berechiah, the father of Zechariah (Zechariah 1:1, 7). Ezra calls Zechariah \"the son of Iddo\" (Ezra 5:1; 6:14)."
+      ]
+    },
+    {
+      "key": "male2aakiy@Mal.1.1",
+      "name": "Malachi",
+      "description": "The prophet of the last book of the prophets, whose name means \"my messenger\"",
+      "summary": [
+        "\"The oracle of the word of Yahweh to Israel by Malachi\" (Malachi 1:1). He rebuked the priests for despised offerings and the people for robbing God, and foretold the messenger who would prepare the way, and Elijah before the great day (Malachi 1:6-14; 3:1, 8-10; 4:5)."
+      ]
+    },
+    {
+      "key": "naataan@2Sa.7.2",
+      "name": "Nathan",
+      "note": "TIPNR made him the father of Azariah, over the officers, and Zabud, the king's friend (1 Kings 4:5). The verse says 'the son of Nathan' and does not say which Nathan; David also had a son Nathan (2 Samuel 5:14). The links are marked uncertain.",
+      "description": "The prophet in David's court, who gave him the promise of the house and rebuked him for Bathsheba",
+      "summary": [
+        "When David wished to build a house for Yahweh, Nathan brought the word that Yahweh would build David a house, and his offspring's throne would stand forever (2 Samuel 7:1-17; 1 Chronicles 17).",
+        "Sent to David after Bathsheba, he told the parable of the poor man's ewe lamb: \"You are the man\" (2 Samuel 12:1-15; Psalm 51, title). He named Solomon Jedidiah (12:25).",
+        "When Adonijah made himself king, he and Bathsheba went in to David, and he anointed Solomon with Zadok (1 Kings 1:11-45).",
+        "The acts of David and of Solomon are written in his records (1 Chronicles 29:29; 2 Chronicles 9:29), and the order of the Levites' music was by command of David, Gad and Nathan (2 Chronicles 29:25)."
+      ],
+      "unlink": [["child", "3eazareyaahww@1Ki.4.5"], ["child", "zaabwwd@1Ki.4.5"]],
+      "link": [["child", "3eazareyaahww@1Ki.4.5", "?"], ["child", "zaabwwd@1Ki.4.5", "?"]]
+    },
+    {
+      "key": "3eazareyaahww@1Ki.4.5",
+      "name": "Azariah",
+      "note": "His father 'Nathan' (1 Kings 4:5) is not said to be the prophet; the link is marked uncertain.",
+      "description": "Son of Nathan; over Solomon's officers",
+      "summary": [
+        "Son of Nathan, over the officers of Solomon's districts (1 Kings 4:5), who each provided for the king's household a month in the year (4:7)."
+      ],
+      "unlink": [["father", "naataan@2Sa.7.2"]],
+      "link": [["father", "naataan@2Sa.7.2", "?"]]
+    },
+    {
+      "key": "zaabwwd@1Ki.4.5",
+      "name": "Zabud",
+      "note": "His father 'Nathan' (1 Kings 4:5) is not said to be the prophet; the link is marked uncertain.",
+      "description": "Son of Nathan; priest and Solomon's friend",
+      "summary": [
+        "Son of Nathan, a priest and the king's friend (1 Kings 4:5)."
+      ],
+      "unlink": [["father", "naataan@2Sa.7.2"]],
+      "link": [["father", "naataan@2Sa.7.2", "?"]]
+    },
+    {
+      "key": "ggaad@1Sa.22.5",
+      "name": "Gad",
+      "description": "The prophet with David from the stronghold, David's seer",
+      "summary": [
+        "The prophet who told David to leave the stronghold and go into the land of Judah (1 Samuel 22:5).",
+        "\"David's seer\": after David numbered the people he brought him the choice of three punishments, and then the word to build an altar on the threshing floor of Araunah (2 Samuel 24:11-19; 1 Chronicles 21:9-19).",
+        "The acts of David are written in his records (1 Chronicles 29:29), and the order of the Levites' music was by command of David, Gad and Nathan (2 Chronicles 29:25)."
+      ]
+    },
+    {
+      "key": "bbile3aam@Num.22.5",
+      "name": "Balaam",
+      "description": "Son of Beor of Pethor, hired by Balak to curse Israel, who blessed it",
+      "summary": [
+        "Son of Beor, of Pethor by the River. Balak king of Moab sent for him to curse Israel (Numbers 22:5-7). God told him not to go; when he went, the angel of Yahweh stood in his way, and his donkey spoke (22:12-35).",
+        "Three times from the heights he blessed Israel instead, and foretold \"a star shall come out of Jacob, and a sceptre shall rise out of Israel\" (Numbers 23-24; 24:17).",
+        "By his counsel Israel was drawn into the sin of Peor, and he was killed with the kings of Midian (Numbers 31:8, 16). Yahweh \"turned the curse into a blessing\" (Deuteronomy 23:5; Joshua 24:9-10; Nehemiah 13:2).",
+        "Peter writes of \"the way of Balaam, the son of Beor, who loved the wages of wrongdoing\" (2 Peter 2:15; Jude 11), and Jesus of the teaching of Balaam, who taught Balak to put a stumbling block before Israel (Revelation 2:14)."
+      ]
+    },
+    {
+      "key": "bbe3wor@Num.22.5",
+      "name": "Beor",
+      "description": "Father of Balaam",
+      "summary": [
+        "Father of Balaam (Numbers 22:5; 24:3, 15; 31:8; Deuteronomy 23:4; Joshua 13:22; 24:9; Micah 6:5). 2 Peter 2:15 writes the name Bosor."
+      ]
+    },
+    {
+      "key": "ddebworaah@Gen.35.8",
+      "name": "Deborah",
+      "note": "TIPNR made her a prophetess, as the Deborah of Judges 4:4. Genesis 35:8 calls her Rebekah's nurse.",
+      "description": "Rebekah's nurse, buried below Bethel under the oak of weeping",
+      "summary": [
+        "The nurse of Rebekah. She died and was buried below Bethel under the oak, which was named Allon-bacuth, \"oak of weeping\" (Genesis 35:8). Rebekah's nurse went with her when she left Laban's house for Isaac (Genesis 24:59), where she is not named."
+      ]
+    },
+    {
+      "key": "2iddwo@Ezr.8.17",
+      "name": "Iddo",
+      "note": "TIPNR made him a prophet. Ezra 8:17 calls him the head at Casiphia, with his brothers the temple servants.",
+      "description": "The head at Casiphia, to whom Ezra sent for ministers for the house of God",
+      "summary": [
+        "The head at the place Casiphia. Ezra sent to him and his brothers, the temple servants there, to bring ministers for the house of God, and they brought Levites and temple servants (Ezra 8:17-20)."
+      ]
+    }
   ]
 }
