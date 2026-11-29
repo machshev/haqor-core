@@ -4541,20 +4541,13 @@ impl Bible {
         Ok(None)
     }
 
-    /// Resolve the reviewed article attached to one concrete occurrence, as
-    /// its id, its JSON and the reviewed lexeme: that word's index in the
-    /// article's `words`, where the review recorded one. This preserves
-    /// homograph distinctions that root-first lookup cannot retain.
-    pub fn haqor_lexicon_entry_at(
+    fn reviewed_lexicon_link_at(
         &self,
         book: u8,
         chapter: u8,
         verse: u8,
         position: u32,
-    ) -> rusqlite::Result<Option<(String, String, Option<u32>)>> {
-        if !self.has_table("haqor_lexicon")? {
-            return Ok(None);
-        }
+    ) -> rusqlite::Result<Option<(String, Option<u32>)>> {
         // The OT word's reviewed analysis, or the Peshitta word's own row.
         // Databases built before reviews were merged lack the columns.
         let sql = if book < 40 {
@@ -4571,23 +4564,50 @@ impl Bible {
             "SELECT entry_id, lexeme FROM data.nt_word \
              WHERE ref = ?1 AND ord = ?2 AND entry_id IS NOT NULL"
         };
-        let found: Option<(String, Option<u32>)> = self
-            .db
+        self.db
             .query_row(
                 sql,
                 rusqlite::params![pack_ref(book, chapter, verse), position],
                 |row| Ok((row.get(0)?, row.get(1)?)),
             )
-            .optional()?;
-        found.map_or(Ok(None), |(id, lexeme)| {
-            self.db
-                .query_row(
-                    "SELECT id,json FROM data.haqor_lexicon WHERE id=?1",
-                    [&id],
-                    |row| Ok((row.get(0)?, row.get(1)?, lexeme)),
-                )
-                .optional()
-        })
+            .optional()
+    }
+
+    /// Resolve the reviewed article attached to one concrete occurrence, as
+    /// its id, its JSON and the reviewed lexeme: that word's index in the
+    /// article's `words`, where the review recorded one. This preserves
+    /// homograph distinctions that root-first lookup cannot retain.
+    pub fn haqor_lexicon_entry_at(
+        &self,
+        book: u8,
+        chapter: u8,
+        verse: u8,
+        position: u32,
+    ) -> rusqlite::Result<Option<(String, String, Option<u32>)>> {
+        let Some((id, lexeme)) = self.reviewed_lexicon_link_at(book, chapter, verse, position)?
+        else {
+            return Ok(None);
+        };
+        Ok(self
+            .haqor_lexicon_review_entry(&id, false)?
+            .map(|json| (id, json, lexeme)))
+    }
+
+    /// The name article assigned to this word, including names for which
+    /// the occurrence has no separate person or place record.
+    pub fn haqor_lexicon_name_at(
+        &self,
+        book: u8,
+        chapter: u8,
+        verse: u8,
+        position: u32,
+    ) -> rusqlite::Result<Option<(String, String)>> {
+        let Some((id, _)) = self.reviewed_lexicon_link_at(book, chapter, verse, position)? else {
+            return Ok(None);
+        };
+        Ok(self
+            .haqor_lexicon_review_entry(&id, true)?
+            .map(|json| (id, json)))
     }
 
     /// The Haqor name entry (`data/lexicon/names`) of the person
@@ -9211,6 +9231,25 @@ mod tests {
         assert_eq!(
             bible.haqor_lexicon_entry_at(1, 9, 1, 0).unwrap(),
             Some(("barak".into(), "{}".into(), Some(4)))
+        );
+        bible
+            .db
+            .execute_batch(
+                "CREATE TABLE data.haqor_lexicon_name(id TEXT, json TEXT);
+             INSERT INTO data.haqor_lexicon_name VALUES ('ya3eaqob', '{}');
+             INSERT INTO data.word_info VALUES (3, 4, 'ya3eaqob', 0);",
+            )
+            .unwrap();
+        bible
+            .db
+            .execute(
+                "INSERT INTO data.word VALUES (?1, 2, 3)",
+                [pack_ref(1, 9, 1)],
+            )
+            .unwrap();
+        assert_eq!(
+            bible.haqor_lexicon_name_at(1, 9, 1, 2).unwrap(),
+            Some(("ya3eaqob".into(), "{}".into()))
         );
         // An unreviewed word shares the generated analysis.
         assert_eq!(bible.haqor_lexicon_entry_at(1, 9, 1, 1).unwrap(), None);

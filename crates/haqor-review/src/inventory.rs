@@ -16,7 +16,7 @@ const OT: &str = "SELECT w.ref,w.position,s.text,json_object(
  'prefix',m.prefix,'suffix',m.obj_suffix,'oshb_lemma',o.lemma,'oshb_morph',o.morph)
  FROM word w JOIN surface s USING(surface_id)
  LEFT JOIN word_info r ON r.info_id=coalesce(w.info_id,s.info_id)
- LEFT JOIN word_info i ON i.info_id=coalesce(r.base_id,r.info_id)
+ LEFT JOIN word_info i ON i.info_id=CASE WHEN r.flags & 4 != 0 THEN coalesce(r.base_id,s.info_id) ELSE r.info_id END
  LEFT JOIN morph_cell m USING(cell_id) LEFT JOIN gloss g ON g.gloss_id=coalesce(w.gloss_id,i.gloss_id)
  LEFT JOIN heb.oshb_primary o ON o.book=w.ref>>16 AND o.chapter=((w.ref>>8)&255)
  AND o.verse=(w.ref&255) AND o.position=w.position
