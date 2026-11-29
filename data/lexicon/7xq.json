@@ -4,8 +4,8 @@
   "status": "draft",
   "created": "2026-11-29",
   "updated": "2026-11-29",
-  "gloss": "be attached to, desire",
-  "summary": "To set one’s affection on someone. Hamor tells Jacob’s family that his son longs for Dinah.",
+  "gloss": "be attached to, desire, fasten with bands",
+  "summary": "To set one’s affection on someone. Hamor tells Jacob’s family that his son longs for Dinah. In the description of the courtyard, the verb and a related noun refer to fitting the pillars with metal bands.",
   "words": [
     {
       "lemma": "חָשַׁק",
@@ -32,6 +32,88 @@
       ],
       "bdb": [
         "h.gw.aa"
+      ]
+    },
+    {
+      "lemma": "חָשַׁק",
+      "pos": "verb",
+      "gloss": "band with metal",
+      "bdb": [
+        "h.gw.ad"
+      ],
+      "stems": [
+        {
+          "stem": "pual",
+          "gloss": "be banded",
+          "senses": [
+            {
+              "id": "be-banded-pual",
+              "gloss": "be banded",
+              "definition": "The courtyard pillars are fitted with silver bands.",
+              "evidence": [
+                {
+                  "ref": "Exo.27.17",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Exo.38.17",
+                  "role": "example"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "piel",
+          "gloss": "band with metal",
+          "senses": [
+            {
+              "id": "band-with-metal-piel",
+              "gloss": "band with metal",
+              "definition": "To fit the courtyard pillars with silver bands.",
+              "evidence": [
+                {
+                  "ref": "Exo.38.28",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "חָשׁוּק",
+      "pos": "noun",
+      "gloss": "band",
+      "bdb": [
+        "h.gw.ac"
+      ],
+      "gender": "m",
+      "senses": [
+        {
+          "id": "band",
+          "gloss": "band",
+          "definition": "A metal fitting around a pillar, listed alongside its hooks and base.",
+          "evidence": [
+            {
+              "ref": "Exo.27.10",
+              "role": "defining"
+            },
+            {
+              "ref": "Exo.27.11",
+              "role": "example"
+            },
+            {
+              "ref": "Exo.38.11",
+              "role": "example"
+            },
+            {
+              "ref": "Exo.38.19",
+              "role": "example"
+            }
+          ]
+        }
       ]
     }
   ],

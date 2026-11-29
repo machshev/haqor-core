@@ -4,8 +4,8 @@
   "status": "draft",
   "created": "2026-11-29",
   "updated": "2026-11-29",
-  "gloss": "circumcise, be circumcised",
-  "summary": "To remove the foreskin. Abraham circumcises the males of his household as commanded.",
+  "gloss": "circumcise, be circumcised, opposite",
+  "summary": "To remove the foreskin. Abraham circumcises the males of his household as commanded. As a preposition מוּל describes a facing position.",
   "words": [
     {
       "lemma": "מוּל",
@@ -97,6 +97,62 @@
       ],
       "bdb": [
         "m.az.aa"
+      ]
+    },
+    {
+      "lemma": "מוּל",
+      "pos": "preposition",
+      "gloss": "opposite",
+      "bdb": [
+        "m.ay.aa"
+      ],
+      "summary": "Marks what something faces or stands in front of. Moses is to represent the people before God. The connection to the other words filed under this root is uncertain.",
+      "senses": [
+        {
+          "id": "opposite",
+          "gloss": "opposite",
+          "definition": "Marks what something faces or stands in front of. Moses is to represent the people before God.",
+          "evidence": [
+            {
+              "ref": "Exo.18.19",
+              "role": "defining"
+            },
+            {
+              "ref": "Exo.26.9",
+              "role": "example"
+            },
+            {
+              "ref": "Exo.28.37",
+              "role": "example"
+            },
+            {
+              "ref": "Exo.39.20",
+              "role": "example"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "מוּלָה",
+      "pos": "noun",
+      "gloss": "circumcision",
+      "bdb": [
+        "m.az.ab"
+      ],
+      "gender": "f",
+      "senses": [
+        {
+          "id": "circumcision",
+          "gloss": "circumcision",
+          "definition": "The cutting of the foreskin to which Zipporah refers after circumcising her son.",
+          "evidence": [
+            {
+              "ref": "Exo.4.26",
+              "role": "defining"
+            }
+          ]
+        }
       ]
     }
   ],

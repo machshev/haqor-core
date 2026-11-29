@@ -4,8 +4,8 @@
   "status": "draft",
   "created": "2026-11-29",
   "updated": "2026-11-29",
-  "gloss": "thin, lean",
-  "summary": "Lacking thickness or flesh. Pharaoh sees thin cows and thin ears of grain beside their well-fed or full counterparts.",
+  "gloss": "thin, lean, grind fine",
+  "summary": "Lacking thickness or flesh. Pharaoh sees thin cows and thin ears of grain beside their well-fed or full counterparts. The verb describes reducing incense or metal to fine particles.",
   "words": [
     {
       "lemma": "דַּק",
@@ -46,6 +46,50 @@
       ],
       "bdb": [
         "d.cd.ab"
+      ]
+    },
+    {
+      "lemma": "דָּקַק",
+      "pos": "verb",
+      "gloss": "grind fine",
+      "bdb": [
+        "d.cd.aa"
+      ],
+      "stems": [
+        {
+          "stem": "hiphil",
+          "gloss": "make fine",
+          "senses": [
+            {
+              "id": "make-fine-hiphil",
+              "gloss": "make fine",
+              "definition": "The incense is beaten into fine particles for use before the testimony.",
+              "evidence": [
+                {
+                  "ref": "Exo.30.36",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "qal",
+          "gloss": "grind fine",
+          "senses": [
+            {
+              "id": "grind-fine-qal",
+              "gloss": "grind fine",
+              "definition": "To reduce a solid material to fine particles. Moses grinds the burned calf to powder.",
+              "evidence": [
+                {
+                  "ref": "Exo.32.20",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
       ]
     }
   ],

@@ -3,14 +3,14 @@
   "root": "צלל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-11-29",
   "tags": [
     "light",
     "shelter",
     "time"
   ],
-  "gloss": "shade, shadow, grow dark",
-  "summary": "Shade comes between the sun and the one sheltered. Psalm 17 draws on this everyday experience to describe the safety sought under Yahweh’s wings.",
+  "gloss": "shade, shadow, grow dark, sink",
+  "summary": "Shade comes between the sun and the one sheltered. Psalm 17 draws on this everyday experience to describe the safety sought under Yahweh’s wings. A verb of the same spelling describes the Egyptians sinking like lead.",
   "words": [
     {
       "lemma": "צֵל",
@@ -147,6 +147,33 @@
         }
       ],
       "gender": "m"
+    },
+    {
+      "lemma": "צָלַל",
+      "pos": "verb",
+      "gloss": "sink",
+      "bdb": [
+        "r.cb.aa"
+      ],
+      "stems": [
+        {
+          "stem": "qal",
+          "gloss": "sink",
+          "senses": [
+            {
+              "id": "sink",
+              "gloss": "sink",
+              "definition": "To go down into the water. The pursuers sink like lead in the sea.",
+              "evidence": [
+                {
+                  "ref": "Exo.15.10",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "cognates": [

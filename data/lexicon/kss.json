@@ -1,0 +1,62 @@
+{
+  "id": "kss",
+  "root": "כסס",
+  "status": "draft",
+  "created": "2026-11-29",
+  "updated": "2026-11-29",
+  "gloss": "reckon shares",
+  "summary": "Households count the people who will share each Passover lamb. The allotted number depends on what each person eats.",
+  "words": [
+    {
+      "lemma": "כָּסַס",
+      "pos": "verb",
+      "gloss": "reckon shares",
+      "bdb": [
+        "k.cl.aa"
+      ],
+      "stems": [
+        {
+          "stem": "qal",
+          "gloss": "reckon shares",
+          "senses": [
+            {
+              "id": "reckon-shares",
+              "gloss": "reckon shares",
+              "definition": "To count people according to what each will eat when apportioning a lamb.",
+              "evidence": [
+                {
+                  "ref": "Exo.12.4",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "מִכְסָה",
+      "pos": "noun",
+      "gloss": "allotted number",
+      "bdb": [
+        "k.cl.ac"
+      ],
+      "gender": "f",
+      "senses": [
+        {
+          "id": "allotted-number",
+          "gloss": "allotted number",
+          "definition": "The count of people sharing the Passover animal.",
+          "evidence": [
+            {
+              "ref": "Exo.12.4",
+              "role": "defining"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cognates": [],
+  "doctrine": []
+}

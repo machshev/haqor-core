@@ -365,12 +365,12 @@
       "topic": "provision-before-the-rest"
     }
   ],
-  "gloss": "six; sixty; sixth, a sixth part; give a sixth",
+  "gloss": "six; sixty; sixth, a sixth part; give a sixth, fine linen",
   "id": "xx",
   "note": "The Haqor Hebrew root key שש follows the consonants of שֵׁשׁ. The source database groups the numeral family under שדש (BDB v.bk), reflecting the medial d attested in cognates. The database also files under this key שֹׁהַם (v.bk.af), a precious stone, the name שֹׁהַם (v.bk.ag), and the name שְׁוָא (v.bk.ai); they sit next to the root in BDB’s order, not under it. They are left out: their consonants (שהם; שוא) are not this root’s, the stone’s root is unknown, and names have their own entries. The homographs שֵׁשׁ “fine linen” (v.gg.af, a loan from Egyptian šs) and שֵׁשׁ “marble” (v.cw.ab, beside שַׁיִשׁ) are other words; but the database maps their tokens to v.bk.ab too (marked “also” in the brief), so the use count of שֵׁשׁ includes about 35 linen and marble tokens (Exodus’ tabernacle and garments, Gen 41:42, Ezk 16:10–13, 27:7, Pro 31:22, Est 1:6, Sng 5:15). Aramaic שֵׁת (xv.ah.ab) and שִׁתִּין (xv.ah.ac) keep the database’s own root keys (שת, שתינ); BDB’s Aramaic root head is שׁדת (xv.ah.aa). xv.ah.ab also catches the name Seth and שֵׁת “buttocks” by spelling. Sounds: the root has ש twice, which stand for different older sounds: š first (Sabaic s¹, Arabic s, Aramaic ש) and ṯ last (Sabaic ṯ, Aramaic ת, Ugaritic ṯ); Arabic sādis with s in the last place is irregular. `sounds` is keyed by letter and cannot tell the two ש apart, so none is recorded. Peshitta words were found in SEDRA (root שת, lexemes 3331–3335) through BFBS word addresses; the compounds 3334 (six hundred) and 3335 (sixteen) are folded into שְׁתָּא as chamesh does. Segert pp. 53 and 205, Biella p. 328 and Krahmalkov p. 482 were read from the OCR text only; check the page images. Ge’ez forms are from Wiktionary only; check Dillmann and Leslau. The Peshitta of Rev 13:18 is cited only as the number; no doctrine is drawn from six or 666 as numbers in themselves, nor from Dan 9:25–26, which belongs to שבע.",
   "root": "שש",
   "status": "draft",
-  "summary": "Hebrew שֵׁשׁ means “six,” its plural שִׁשִּׁים means “sixty,” and its ordinal שִׁשִּׁי means “sixth” (Gen 1:31). The feminine ordinal also denotes a sixth part, and a piel verb means “give a sixth” (Ezk 45:13). Scripture counts six days of work before the seventh day of rest (Exo 20:9–11), six years of sowing before the land’s sabbath (Lev 25:3–4), and six years of service before a Hebrew servant’s release (Exo 21:2). Ugaritic ṯdṯ “sixth,” Sabaic s¹dṯ, and Arabic sādis preserve evidence for an older medial d in the numeral family.",
+  "summary": "Hebrew שֵׁשׁ means “six,” its plural שִׁשִּׁים means “sixty,” and its ordinal שִׁשִּׁי means “sixth” (Gen 1:31). The feminine ordinal also denotes a sixth part, and a piel verb means “give a sixth” (Ezk 45:13). Scripture counts six days of work before the seventh day of rest (Exo 20:9–11), six years of sowing before the land’s sabbath (Lev 25:3–4), and six years of service before a Hebrew servant’s release (Exo 21:2). Ugaritic ṯdṯ “sixth,” Sabaic s¹dṯ, and Arabic sādis preserve evidence for an older medial d in the numeral family. In the instructions for the sanctuary, שֵׁשׁ also names fine linen.",
   "tags": [
     "number",
     "time",
@@ -378,7 +378,7 @@
     "creation",
     "law"
   ],
-  "updated": "2026-11-20",
+  "updated": "2026-11-29",
   "words": [
     {
       "bdb": [
@@ -1271,6 +1271,40 @@
         }
       ],
       "summary": "An ordinal adjective, once in the Peshitta; elsewhere it says “sixth” with דְּ and the cardinal."
+    },
+    {
+      "lemma": "שֵׁשׁ",
+      "pos": "noun",
+      "gloss": "fine linen",
+      "bdb": [
+        "v.gg.af"
+      ],
+      "summary": "A fine textile used in the dwelling's curtains, courtyard hangings and priestly garments. The connection to the other words filed under this root is uncertain.",
+      "senses": [
+        {
+          "id": "fine-linen",
+          "gloss": "fine linen",
+          "definition": "A fine textile used in the dwelling's curtains, courtyard hangings and priestly garments.",
+          "evidence": [
+            {
+              "ref": "Exo.25.4",
+              "role": "defining"
+            },
+            {
+              "ref": "Exo.26.1",
+              "role": "example"
+            },
+            {
+              "ref": "Exo.35.35",
+              "role": "example"
+            },
+            {
+              "ref": "Exo.39.29",
+              "role": "example"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

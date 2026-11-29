@@ -2,9 +2,9 @@
   "id": "lwh",
   "root": "לוה",
   "status": "draft",
-  "updated": "2026-11-21",
-  "gloss": "lend, borrow",
-  "summary": "To borrow or lend money. Job is asked whether he can draw Leviathan out with a hook. Isaiah calls it the fleeing, twisting serpent, while the psalm describes God crushing its heads.",
+  "updated": "2026-11-29",
+  "gloss": "lend, borrow, Levite",
+  "summary": "To borrow or lend money. Job is asked whether he can draw Leviathan out with a hook. Isaiah calls it the fleeing, twisting serpent, while the psalm describes God crushing its heads. The gentilic designates members of the tribe of Levi.",
   "words": [
     {
       "lemma": "לָוָה",
@@ -188,6 +188,39 @@
       ],
       "cognate_ids": [
         "uga-ltn"
+      ]
+    },
+    {
+      "lemma": "לֵוִי",
+      "pos": "adjective",
+      "gloss": "Levite",
+      "bdb": [
+        "l.ax.ag"
+      ],
+      "senses": [
+        {
+          "id": "levite",
+          "gloss": "Levite",
+          "definition": "A member of the tribe of Levi. Aaron is identified by this designation when he is appointed to speak for Moses.",
+          "evidence": [
+            {
+              "ref": "Exo.4.14",
+              "role": "defining"
+            },
+            {
+              "ref": "Exo.6.19",
+              "role": "example"
+            },
+            {
+              "ref": "Exo.6.25",
+              "role": "example"
+            },
+            {
+              "ref": "Exo.38.21",
+              "role": "example"
+            }
+          ]
+        }
       ]
     }
   ],

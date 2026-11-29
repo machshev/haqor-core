@@ -4,8 +4,8 @@
   "status": "draft",
   "created": "2026-11-29",
   "updated": "2026-11-29",
-  "gloss": "horseman",
-  "summary": "A mounted rider. Horsemen accompany the chariots in the procession to bury Jacob.",
+  "gloss": "horseman, dung",
+  "summary": "A mounted rider. Horsemen accompany the chariots in the procession to bury Jacob. The law for the consecration offering uses the noun for the bull’s dung.",
   "words": [
     {
       "lemma": "פָּרָשׁ",
@@ -27,6 +27,28 @@
       ],
       "bdb": [
         "q.ds.ac"
+      ]
+    },
+    {
+      "lemma": "פֶּרֶשׁ",
+      "pos": "noun",
+      "gloss": "dung",
+      "bdb": [
+        "q.dr.ab"
+      ],
+      "gender": "m",
+      "senses": [
+        {
+          "id": "dung",
+          "gloss": "dung",
+          "definition": "The contents of the bull's gut, taken outside the camp with its hide and flesh to be burned.",
+          "evidence": [
+            {
+              "ref": "Exo.29.14",
+              "role": "defining"
+            }
+          ]
+        }
       ]
     }
   ],

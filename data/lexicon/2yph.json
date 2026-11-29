@@ -4,8 +4,8 @@
   "status": "draft",
   "created": "2026-11-29",
   "updated": "2026-11-29",
-  "gloss": "where?",
-  "summary": "Asks for a location. Joseph asks where his brothers are tending the flock.",
+  "gloss": "where?, ephah measure",
+  "summary": "Asks for a location. Joseph asks where his brothers are tending the flock. The similarly spelled ephah is a measure of dry goods.",
   "words": [
     {
       "lemma": "אֵיפֹה",
@@ -26,6 +26,28 @@
       ],
       "bdb": [
         "a.cu.ai"
+      ]
+    },
+    {
+      "lemma": "אֵיפָה",
+      "pos": "noun",
+      "gloss": "ephah",
+      "bdb": [
+        "a.cz.ac"
+      ],
+      "gender": "f",
+      "senses": [
+        {
+          "id": "ephah",
+          "gloss": "ephah",
+          "definition": "A dry measure. The omer used for the daily ration of manna is one tenth of an ephah.",
+          "evidence": [
+            {
+              "ref": "Exo.16.36",
+              "role": "defining"
+            }
+          ]
+        }
       ]
     }
   ],

@@ -4,8 +4,8 @@
   "status": "draft",
   "created": "2026-11-29",
   "updated": "2026-11-29",
-  "gloss": "ripen",
-  "summary": "To reach maturity, of fruit. In the cupbearer’s dream the vine blossoms and its clusters ripen into grapes.",
+  "gloss": "ripen, boiled",
+  "summary": "To reach maturity, of fruit. In the cupbearer’s dream the vine blossoms and its clusters ripen into grapes. The Passover instructions use the adjective of meat cooked in water.",
   "words": [
     {
       "lemma": "בָּשַׁל",
@@ -32,6 +32,27 @@
       ],
       "bdb": [
         "b.dk.aa"
+      ]
+    },
+    {
+      "lemma": "בָּשֵׁל",
+      "pos": "adjective",
+      "gloss": "boiled",
+      "bdb": [
+        "b.dk.ab"
+      ],
+      "senses": [
+        {
+          "id": "boiled",
+          "gloss": "boiled",
+          "definition": "Cooked in water. The Passover instructions distinguish this preparation from roasting over fire.",
+          "evidence": [
+            {
+              "ref": "Exo.12.9",
+              "role": "defining"
+            }
+          ]
+        }
       ]
     }
   ],

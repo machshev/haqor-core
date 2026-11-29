@@ -4,8 +4,8 @@
   "status": "draft",
   "created": "2026-11-29",
   "updated": "2026-11-29",
-  "gloss": "give a drink",
-  "summary": "To let someone swallow some liquid. Abraham’s servant asks Rebekah for a little water from her jar.",
+  "gloss": "give a drink, papyrus",
+  "summary": "To let someone swallow some liquid. Abraham’s servant asks Rebekah for a little water from her jar. The noun names the papyrus used to make a basket for Moses.",
   "words": [
     {
       "lemma": "גָּמָא",
@@ -32,6 +32,28 @@
       ],
       "bdb": [
         "c.ch.aa"
+      ]
+    },
+    {
+      "lemma": "גֹּמֶא",
+      "pos": "noun",
+      "gloss": "papyrus",
+      "bdb": [
+        "c.ch.ab"
+      ],
+      "gender": "m",
+      "senses": [
+        {
+          "id": "papyrus",
+          "gloss": "papyrus",
+          "definition": "The plant material from which Moses' mother makes the waterproofed basket.",
+          "evidence": [
+            {
+              "ref": "Exo.2.3",
+              "role": "defining"
+            }
+          ]
+        }
       ]
     }
   ],

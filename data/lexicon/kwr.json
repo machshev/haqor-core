@@ -4,8 +4,8 @@
   "status": "draft",
   "created": "2026-11-29",
   "updated": "2026-11-29",
-  "gloss": "camel saddle, weapon",
-  "summary": "Rachel hides the teraphim in the furnishings of a camel saddle. The term in Jacob’s words about Simeon and Levi designates an instrument of violence whose precise sense and relationship to the saddle are uncertain.",
+  "gloss": "camel saddle, weapon, basin",
+  "summary": "Rachel hides the teraphim in the furnishings of a camel saddle. The term in Jacob’s words about Simeon and Levi designates an instrument of violence whose precise sense and relationship to the saddle are uncertain. In the sanctuary instructions the bronze basin holds water for washing.",
   "words": [
     {
       "lemma": "כָּר",
@@ -49,6 +49,40 @@
       ],
       "bdb": [
         "k.ay.ac"
+      ]
+    },
+    {
+      "lemma": "כִּיֹּר",
+      "pos": "noun",
+      "gloss": "basin",
+      "bdb": [
+        "k.ax.af"
+      ],
+      "gender": "m",
+      "senses": [
+        {
+          "id": "basin",
+          "gloss": "basin",
+          "definition": "A bronze vessel on a stand from which Aaron and his sons wash their hands and feet.",
+          "evidence": [
+            {
+              "ref": "Exo.30.18",
+              "role": "defining"
+            },
+            {
+              "ref": "Exo.30.28",
+              "role": "example"
+            },
+            {
+              "ref": "Exo.38.8",
+              "role": "example"
+            },
+            {
+              "ref": "Exo.40.30",
+              "role": "example"
+            }
+          ]
+        }
       ]
     }
   ],
