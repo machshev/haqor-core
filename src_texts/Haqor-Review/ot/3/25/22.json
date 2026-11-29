@@ -1,6 +1,75 @@
 {
   "book": 3,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you shall sow",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "in the year",
+        "position": 2
+      },
+      {
+        "gloss": "eighth",
+        "position": 3
+      },
+      {
+        "gloss": "and you shall eat",
+        "position": 4
+      },
+      {
+        "gloss": "from",
+        "position": 5
+      },
+      {
+        "gloss": "the produce",
+        "position": 6
+      },
+      {
+        "gloss": "old",
+        "position": 7
+      },
+      {
+        "gloss": "until",
+        "position": 8
+      },
+      {
+        "gloss": "the year",
+        "position": 9
+      },
+      {
+        "gloss": "ninth",
+        "position": 10
+      },
+      {
+        "gloss": "Until",
+        "position": 11
+      },
+      {
+        "gloss": "comes in",
+        "position": 12
+      },
+      {
+        "gloss": "its produce",
+        "position": 13
+      },
+      {
+        "gloss": "you shall eat",
+        "position": 14
+      },
+      {
+        "gloss": "the old",
+        "position": 15
+      }
+    ],
+    "translation": "[And you shall sow|0] {([object|1])} [in the|2] [eighth|3] [year|2], [and you shall eat|4] [from|5] [the|6] [old|7] [produce|6] [until|8] [the|9] [ninth|10] [year|9]. [Until|11] [its produce|13] [comes in|12], [you shall eat|14] [the old|15]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "zr3",
           "word": 1
         },
-        "gloss": "and you will sow",
+        "gloss": "And you shall sow",
         "language": "he",
         "lemma": "זָרַע",
         "morph": "HC/Vqq2mp",
@@ -26,7 +95,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +111,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "the year",
+        "gloss": "in the year",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HTd/Ncfsa",
@@ -74,7 +143,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "and you will eat",
+        "gloss": "and you shall eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HC/Vqq2mp",
@@ -122,7 +191,7 @@
           "existing": "yxn",
           "word": 3
         },
-        "gloss": "old harvest",
+        "gloss": "old",
         "language": "he",
         "lemma": "יָשָׁן",
         "morph": "HAamsa",
@@ -186,7 +255,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "until",
+        "gloss": "Until",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -202,7 +271,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "comes",
+        "gloss": "comes in",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqc",
@@ -218,7 +287,7 @@
           "existing": "bw2",
           "word": 1
         },
-        "gloss": "produce its",
+        "gloss": "its produce",
         "language": "he",
         "lemma": "תְּבוּאָה",
         "morph": "HNcfsc/Sp3fs",
@@ -234,7 +303,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "you will eat",
+        "gloss": "you shall eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi2mp",
@@ -250,7 +319,7 @@
           "existing": "yxn",
           "word": 3
         },
-        "gloss": "old harvest",
+        "gloss": "the old",
         "language": "he",
         "lemma": "יָשָׁן",
         "morph": "HAamsa",

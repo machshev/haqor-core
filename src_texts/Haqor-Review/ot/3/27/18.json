@@ -1,6 +1,87 @@
 {
   "book": 3,
   "chapter": 27,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "If",
+        "position": 0
+      },
+      {
+        "gloss": "after",
+        "position": 1
+      },
+      {
+        "gloss": "the Jubilee",
+        "position": 2
+      },
+      {
+        "gloss": "he dedicates",
+        "position": 3
+      },
+      {
+        "gloss": "his field",
+        "position": 4
+      },
+      {
+        "gloss": "shall calculate",
+        "position": 5
+      },
+      {
+        "gloss": "for him",
+        "position": 6
+      },
+      {
+        "gloss": "the priest",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "the sum",
+        "position": 9
+      },
+      {
+        "gloss": "in",
+        "position": 10
+      },
+      {
+        "gloss": "proportion to",
+        "position": 11
+      },
+      {
+        "gloss": "the years",
+        "position": 12
+      },
+      {
+        "gloss": "remaining",
+        "position": 13
+      },
+      {
+        "gloss": "until",
+        "position": 14
+      },
+      {
+        "gloss": "the year of",
+        "position": 15
+      },
+      {
+        "gloss": "Jubilee",
+        "position": 16
+      },
+      {
+        "gloss": "A deduction shall be made",
+        "position": 17
+      },
+      {
+        "gloss": "from your assessment",
+        "position": 18
+      }
+    ],
+    "translation": "[If|0] [he dedicates|3] [his field|4] [after|1] [the Jubilee|2], [the priest|7] [shall calculate|5] [for him|6] {([object|8])} [the sum|9] [in|10] [proportion to|11] [the years|12] [remaining|13] [until|14] [the year of|15] [Jubilee|16]. [A deduction shall be made|17] [from your assessment|18]."
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "and if",
+        "gloss": "If",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC/C",
@@ -42,7 +123,7 @@
           "existing": "ybl",
           "word": 7
         },
-        "gloss": "the jubilee",
+        "gloss": "the Jubilee",
         "language": "he",
         "lemma": "יוֹבֵל",
         "morph": "HTd/Ncmsa",
@@ -58,7 +139,7 @@
           "existing": "qdx",
           "word": 1
         },
-        "gloss": "he will set apart as holy",
+        "gloss": "he dedicates",
         "language": "he",
         "lemma": "קָדַשׁ",
         "morph": "HVhi3ms",
@@ -74,7 +155,7 @@
           "existing": "cdh",
           "word": 0
         },
-        "gloss": "field his",
+        "gloss": "his field",
         "language": "he",
         "lemma": "שָׂדֶה",
         "morph": "HNcmsc/Sp3ms",
@@ -90,7 +171,7 @@
           "existing": "7xb",
           "word": 0
         },
-        "gloss": "and he will calculate",
+        "gloss": "shall calculate",
         "language": "he",
         "lemma": "חָשַׁב",
         "morph": "HC/Vpq3ms",
@@ -106,7 +187,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "for himself",
+        "gloss": "for him",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -138,7 +219,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +235,7 @@
           "existing": "ksp",
           "word": 0
         },
-        "gloss": "the money",
+        "gloss": "the sum",
         "language": "he",
         "lemma": "כֶּסֶף",
         "morph": "HTd/Ncmsa",
@@ -170,7 +251,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "in",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -186,7 +267,7 @@
           "existing": "ph",
           "word": 0
         },
-        "gloss": "the mouth of",
+        "gloss": "proportion to",
         "language": "he",
         "lemma": "פֶּה",
         "morph": "HNcmsc",
@@ -218,7 +299,7 @@
           "existing": "ytr",
           "word": 0
         },
-        "gloss": "which remain",
+        "gloss": "remaining",
         "language": "he",
         "lemma": "יָתַר",
         "morph": "HTd/VNrfpa",
@@ -266,7 +347,7 @@
           "existing": "ybl",
           "word": 7
         },
-        "gloss": "the jubilee",
+        "gloss": "Jubilee",
         "language": "he",
         "lemma": "יוֹבֵל",
         "morph": "HTd/Ncmsa",
@@ -282,7 +363,7 @@
           "existing": "gr3",
           "word": 0
         },
-        "gloss": "and it will be deducted",
+        "gloss": "A deduction shall be made",
         "language": "he",
         "lemma": "גָּרַע",
         "morph": "HC/VNq3ms",
@@ -298,7 +379,7 @@
           "existing": "3rk",
           "word": 1
         },
-        "gloss": "from valuation your",
+        "gloss": "from your assessment",
         "language": "he",
         "lemma": "עֵרֶךְ",
         "morph": "HR/Ncmsc/Sp2ms",

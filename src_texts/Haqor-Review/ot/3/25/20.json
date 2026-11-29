@@ -1,6 +1,63 @@
 {
   "book": 3,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And if",
+        "position": 0
+      },
+      {
+        "gloss": "you say",
+        "position": 1
+      },
+      {
+        "gloss": "What",
+        "position": 2
+      },
+      {
+        "gloss": "shall we eat",
+        "position": 3
+      },
+      {
+        "gloss": "in the year",
+        "position": 4
+      },
+      {
+        "gloss": "seventh",
+        "position": 5
+      },
+      {
+        "gloss": "Look",
+        "position": 6
+      },
+      {
+        "gloss": "not",
+        "position": 7
+      },
+      {
+        "gloss": "we shall sow",
+        "position": 8
+      },
+      {
+        "gloss": "and not",
+        "position": 9
+      },
+      {
+        "gloss": "we shall gather",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "our produce",
+        "position": 12
+      }
+    ],
+    "translation": "[And if|0] [you say|1], “[What|2] [shall we eat|3] [in the|4] [seventh|5] [year|4]? [Look|6], [we shall|8] [not|7] [sow|8] [and|9] [we shall|10] [not|9] [gather|10] {([object|11])} [our produce|12].”"
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "and if",
+        "gloss": "And if",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC/C",
@@ -26,7 +83,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "you will say",
+        "gloss": "you say",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqi2mp",
@@ -42,7 +99,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "what?",
+        "gloss": "What",
         "language": "he",
         "lemma": "מָה",
         "morph": "HTi",
@@ -58,7 +115,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "will we eat",
+        "gloss": "shall we eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi1cp",
@@ -106,7 +163,7 @@
           "existing": "hnh",
           "word": 1
         },
-        "gloss": "here!",
+        "gloss": "Look",
         "language": "he",
         "lemma": "הֵן",
         "morph": "HTm",
@@ -138,7 +195,7 @@
           "existing": "zr3",
           "word": 1
         },
-        "gloss": "we will sow",
+        "gloss": "we shall sow",
         "language": "he",
         "lemma": "זָרַע",
         "morph": "HVqi1cp",
@@ -170,7 +227,7 @@
           "existing": "2sp",
           "word": 0
         },
-        "gloss": "we will gather",
+        "gloss": "we shall gather",
         "language": "he",
         "lemma": "אָסַף",
         "morph": "HVqi1cp",
@@ -186,7 +243,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -202,7 +259,7 @@
           "existing": "bw2",
           "word": 1
         },
-        "gloss": "produce our",
+        "gloss": "our produce",
         "language": "he",
         "lemma": "תְּבוּאָה",
         "morph": "HNcfsc/Sp1cp",

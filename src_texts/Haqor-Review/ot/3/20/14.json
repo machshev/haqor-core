@@ -1,6 +1,79 @@
 {
   "book": 3,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And a man",
+        "position": 0
+      },
+      {
+        "gloss": "who",
+        "position": 1
+      },
+      {
+        "gloss": "takes",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "a wife",
+        "position": 4
+      },
+      {
+        "gloss": "and",
+        "position": 5
+      },
+      {
+        "gloss": "her mother",
+        "position": 6
+      },
+      {
+        "gloss": "is depravity",
+        "position": 7
+      },
+      {
+        "gloss": "this",
+        "position": 8
+      },
+      {
+        "gloss": "with fire",
+        "position": 9
+      },
+      {
+        "gloss": "They shall burn",
+        "position": 10
+      },
+      {
+        "gloss": "him",
+        "position": 11
+      },
+      {
+        "gloss": "and them",
+        "position": 12
+      },
+      {
+        "gloss": "and not",
+        "position": 13
+      },
+      {
+        "gloss": "will be",
+        "position": 14
+      },
+      {
+        "gloss": "depravity",
+        "position": 15
+      },
+      {
+        "gloss": "in your midst",
+        "position": 16
+      }
+    ],
+    "translation": "[And a man|0] [who|1] [takes|2] {([object|3])} [a wife|4] [and|5] [her mother|6]—[this|8] [is depravity|7]. [They shall burn|10] [him|11] [and them|12] [with fire|9], [and|13] [depravity|15] [will|14] [not|13] [be|14] [in your midst|16]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "and a man",
+        "gloss": "And a man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HC/Ncmsa",
@@ -42,7 +115,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "he will take",
+        "gloss": "takes",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVqi3ms",
@@ -58,7 +131,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +147,7 @@
           "existing": "2nx",
           "word": 0
         },
-        "gloss": "a woman",
+        "gloss": "a wife",
         "language": "he",
         "lemma": "אִשָּׁה",
         "morph": "HNcfsa",
@@ -90,7 +163,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -106,7 +179,7 @@
           "existing": "2mm",
           "word": 1
         },
-        "gloss": "mother her",
+        "gloss": "her mother",
         "language": "he",
         "lemma": "אֵם",
         "morph": "HNcfsc/Sp3fs",
@@ -122,7 +195,7 @@
           "existing": "zmm",
           "word": 2
         },
-        "gloss": "is wickedness",
+        "gloss": "is depravity",
         "language": "he",
         "lemma": "זִמָּה",
         "morph": "HNcfsa",
@@ -138,7 +211,7 @@
           "existing": "hw2",
           "word": 1
         },
-        "gloss": "it",
+        "gloss": "this",
         "language": "he",
         "lemma": "הִיא",
         "morph": "HPp3fs",
@@ -170,7 +243,7 @@
           "existing": "crp",
           "word": 0
         },
-        "gloss": "people will burn",
+        "gloss": "They shall burn",
         "language": "he",
         "lemma": "שָׂרַף",
         "morph": "HVqi3mp",
@@ -186,7 +259,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← him",
+        "gloss": "him",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3ms",
@@ -202,7 +275,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ← them",
+        "gloss": "and them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To/Sp3fp",
@@ -234,7 +307,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will be",
+        "gloss": "will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3fs",
@@ -250,7 +323,7 @@
           "existing": "zmm",
           "word": 2
         },
-        "gloss": "wickedness",
+        "gloss": "depravity",
         "language": "he",
         "lemma": "זִמָּה",
         "morph": "HNcfsa",
@@ -266,7 +339,7 @@
           "existing": "twk",
           "word": 0
         },
-        "gloss": "in midst of you",
+        "gloss": "in your midst",
         "language": "he",
         "lemma": "תָּוֶךְ",
         "morph": "HR/Ncmsc/Sp2mp",

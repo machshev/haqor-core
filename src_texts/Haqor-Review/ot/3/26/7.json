@@ -1,6 +1,35 @@
 {
   "book": 3,
   "chapter": 26,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you will pursue",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "your enemies",
+        "position": 2
+      },
+      {
+        "gloss": "and they will fall",
+        "position": 3
+      },
+      {
+        "gloss": "before you",
+        "position": 4
+      },
+      {
+        "gloss": "by the sword",
+        "position": 5
+      }
+    ],
+    "translation": "[And you will pursue|0] {([object|1])} [your enemies|2], [and they will fall|3] [before you|4] [by the sword|5]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "rdp",
           "word": 0
         },
-        "gloss": "and you will pursue",
+        "gloss": "And you will pursue",
         "language": "he",
         "lemma": "רָדַף",
         "morph": "HC/Vqq2mp",
@@ -26,7 +55,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +71,7 @@
           "existing": "2yb",
           "word": 0
         },
-        "gloss": "enemies your",
+        "gloss": "your enemies",
         "language": "he",
         "lemma": "אָיַב",
         "morph": "HVqrmpc/Sp2mp",
@@ -90,7 +119,7 @@
           "existing": "7rb",
           "word": 0
         },
-        "gloss": "to the sword",
+        "gloss": "by the sword",
         "language": "he",
         "lemma": "חֶרֶב",
         "morph": "HRd/Ncfsa",

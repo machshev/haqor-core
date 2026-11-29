@@ -1,6 +1,103 @@
 {
   "book": 3,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I said",
+        "position": 0
+      },
+      {
+        "gloss": "to you",
+        "position": 1
+      },
+      {
+        "gloss": "yourselves",
+        "position": 2
+      },
+      {
+        "gloss": "You will inherit",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "their land",
+        "position": 5
+      },
+      {
+        "gloss": "and I",
+        "position": 6
+      },
+      {
+        "gloss": "will give it",
+        "position": 7
+      },
+      {
+        "gloss": "to you",
+        "position": 8
+      },
+      {
+        "gloss": "to inherit",
+        "position": 9
+      },
+      {
+        "gloss": "it",
+        "position": 10
+      },
+      {
+        "gloss": "a land",
+        "position": 11
+      },
+      {
+        "gloss": "flowing with",
+        "position": 12
+      },
+      {
+        "gloss": "milk",
+        "position": 13
+      },
+      {
+        "gloss": "and honey",
+        "position": 14
+      },
+      {
+        "gloss": "I",
+        "position": 15
+      },
+      {
+        "gloss": "am Yahweh",
+        "position": 16
+      },
+      {
+        "gloss": "your God",
+        "position": 17
+      },
+      {
+        "gloss": "who",
+        "position": 18
+      },
+      {
+        "gloss": "separates",
+        "position": 19
+      },
+      {
+        "gloss": "you",
+        "position": 20
+      },
+      {
+        "gloss": "from",
+        "position": 21
+      },
+      {
+        "gloss": "the peoples",
+        "position": 22
+      }
+    ],
+    "translation": "[And I said|0] [to you|1], ‘[You|3] [yourselves|2] [will inherit|3] {([object|4])} [their land|5], [and I|6] [will give it|7] [to you|8] [to inherit|9] [it|10]: [a land|11] [flowing with|12] [milk|13] [and honey|14]. [I|15] [am Yahweh|16] [your God|17], [who|18] [separates|19] [you|20] [from|21] [the peoples|22]."
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and I have said",
+        "gloss": "And I said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw1cs",
@@ -42,7 +139,7 @@
           "existing": "2nt",
           "word": 1
         },
-        "gloss": "you",
+        "gloss": "yourselves",
         "language": "he",
         "lemma": "אַתֶּם",
         "morph": "HPp2mp",
@@ -58,7 +155,7 @@
           "existing": "yrx",
           "word": 0
         },
-        "gloss": "you will take possession of",
+        "gloss": "You will inherit",
         "language": "he",
         "lemma": "יָרַשׁ",
         "morph": "HVqi2mp",
@@ -74,7 +171,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +187,7 @@
           "existing": "2dm",
           "word": 1
         },
-        "gloss": "ground their",
+        "gloss": "their land",
         "language": "he",
         "lemma": "אֲדָמָה",
         "morph": "HNcfsc/Sp3mp",
@@ -122,7 +219,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "I will give it",
+        "gloss": "will give it",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqi1cs/Sp3fs",
@@ -154,7 +251,7 @@
           "existing": "yrx",
           "word": 0
         },
-        "gloss": "to take possession of",
+        "gloss": "to inherit",
         "language": "he",
         "lemma": "יָרַשׁ",
         "morph": "HR/Vqc",
@@ -170,7 +267,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← it",
+        "gloss": "it",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3fs",
@@ -202,7 +299,7 @@
           "existing": "zwb",
           "word": 0
         },
-        "gloss": "flowing of",
+        "gloss": "flowing with",
         "language": "he",
         "lemma": "זוּב",
         "morph": "HVqrfsc",
@@ -282,7 +379,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2mp",
@@ -314,7 +411,7 @@
           "existing": "bdl",
           "word": 0
         },
-        "gloss": "I have separated",
+        "gloss": "separates",
         "language": "he",
         "lemma": "בָּדַל",
         "morph": "HVhp1cs",
@@ -330,7 +427,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2mp",

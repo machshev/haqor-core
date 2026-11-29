@@ -1,6 +1,55 @@
 {
   "book": 3,
   "chapter": 26,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Throughout",
+        "position": 0
+      },
+      {
+        "gloss": "the days of",
+        "position": 1
+      },
+      {
+        "gloss": "its desolation",
+        "position": 2
+      },
+      {
+        "gloss": "it will rest",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "as",
+        "position": 5
+      },
+      {
+        "gloss": "not",
+        "position": 6
+      },
+      {
+        "gloss": "it did rest",
+        "position": 7
+      },
+      {
+        "gloss": "on your sabbaths",
+        "position": 8
+      },
+      {
+        "gloss": "when you lived",
+        "position": 9
+      },
+      {
+        "gloss": "on it",
+        "position": 10
+      }
+    ],
+    "translation": "[Throughout|0] [the days of|1] [its desolation|2] [it will rest|3] {([object|4])} [as|5] [it did|7] [not|6] [rest|7] [on your sabbaths|8] [when you lived|9] [on it|10]."
+  },
   "source": "ot",
   "verse": 35,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "Throughout",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -42,7 +91,7 @@
           "existing": "xmm",
           "word": 0
         },
-        "gloss": "being made desolate it",
+        "gloss": "its desolation",
         "language": "he",
         "lemma": "שָׁמֵם",
         "morph": "HVHc/Sp3fs",
@@ -58,7 +107,7 @@
           "existing": "xbt",
           "word": 1
         },
-        "gloss": "it will cease",
+        "gloss": "it will rest",
         "language": "he",
         "lemma": "שָׁבַת",
         "morph": "HVqi3fs",
@@ -74,7 +123,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +139,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "as",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -122,7 +171,7 @@
           "existing": "xbt",
           "word": 1
         },
-        "gloss": "it ceased",
+        "gloss": "it did rest",
         "language": "he",
         "lemma": "שָׁבַת",
         "morph": "HVqp3fs",
@@ -138,7 +187,7 @@
           "existing": "xbt",
           "word": 0
         },
-        "gloss": "in sabbaths your",
+        "gloss": "on your sabbaths",
         "language": "he",
         "lemma": "שַׁבָּת",
         "morph": "HR/Ncbpc/Sp2mp",
@@ -154,7 +203,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "when dwelt you",
+        "gloss": "when you lived",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HR/Vqc/Sp2mp",

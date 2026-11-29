@@ -1,6 +1,107 @@
 {
   "book": 3,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Speak",
+        "position": 0
+      },
+      {
+        "gloss": "to",
+        "position": 1
+      },
+      {
+        "gloss": "the sons of",
+        "position": 2
+      },
+      {
+        "gloss": "Israel",
+        "position": 3
+      },
+      {
+        "gloss": "and you shall say",
+        "position": 4
+      },
+      {
+        "gloss": "to them",
+        "position": 5
+      },
+      {
+        "gloss": "When",
+        "position": 6
+      },
+      {
+        "gloss": "you enter",
+        "position": 7
+      },
+      {
+        "gloss": "into",
+        "position": 8
+      },
+      {
+        "gloss": "the land",
+        "position": 9
+      },
+      {
+        "gloss": "that",
+        "position": 10
+      },
+      {
+        "gloss": "I am",
+        "position": 11
+      },
+      {
+        "gloss": "giving",
+        "position": 12
+      },
+      {
+        "gloss": "to you",
+        "position": 13
+      },
+      {
+        "gloss": "and you harvest",
+        "position": 14
+      },
+      {
+        "gloss": "object",
+        "position": 15
+      },
+      {
+        "gloss": "its harvest",
+        "position": 16
+      },
+      {
+        "gloss": "then you shall bring",
+        "position": 17
+      },
+      {
+        "gloss": "object",
+        "position": 18
+      },
+      {
+        "gloss": "a sheaf of",
+        "position": 19
+      },
+      {
+        "gloss": "the first of",
+        "position": 20
+      },
+      {
+        "gloss": "your harvest",
+        "position": 21
+      },
+      {
+        "gloss": "to",
+        "position": 22
+      },
+      {
+        "gloss": "the priest",
+        "position": 23
+      }
+    ],
+    "translation": "“[Speak|0] [to|1] [the sons of|2] [Israel|3], [and you shall say|4] [to them|5], ‘[When|6] [you enter|7] [into|8] [the land|9] [that|10] [I am|11] [giving|12] [to you|13] [and you harvest|14] {([object|15])} [its harvest|16], [then you shall bring|17] {([object|18])} [a sheaf of|19] [the first of|20] [your harvest|21] [to|22] [the priest|23]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +111,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "speak",
+        "gloss": "Speak",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpv2ms",
@@ -42,7 +143,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -74,7 +175,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and you will say",
+        "gloss": "and you shall say",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqq2ms",
@@ -106,7 +207,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "When",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -122,7 +223,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "you will go",
+        "gloss": "you enter",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqi2mp",
@@ -170,7 +271,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -186,7 +287,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "I",
+        "gloss": "I am",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HPp1cs",
@@ -202,7 +303,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "am about to give",
+        "gloss": "giving",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqrmsa",
@@ -234,7 +335,7 @@
           "existing": "q9r",
           "word": 1
         },
-        "gloss": "and you will harvest",
+        "gloss": "and you harvest",
         "language": "he",
         "lemma": "קָצַר",
         "morph": "HC/Vqq2mp",
@@ -250,7 +351,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -266,7 +367,7 @@
           "existing": "q9r",
           "word": 0
         },
-        "gloss": "harvest its",
+        "gloss": "its harvest",
         "language": "he",
         "lemma": "קָצִיר",
         "morph": "HNcmsc/Sp3fs",
@@ -282,7 +383,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and you will bring",
+        "gloss": "then you shall bring",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vhq2mp",
@@ -298,7 +399,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -314,7 +415,7 @@
           "existing": "3mr",
           "word": 0
         },
-        "gloss": "sheaf of",
+        "gloss": "a sheaf of",
         "language": "he",
         "lemma": "עֹמֶר",
         "morph": "HNcmsc",
@@ -330,7 +431,7 @@
           "existing": "r2x",
           "word": 2
         },
-        "gloss": "first fruit of",
+        "gloss": "the first of",
         "language": "he",
         "lemma": "רֵאשִׁית",
         "morph": "HNcfsc",
@@ -346,7 +447,7 @@
           "existing": "q9r",
           "word": 0
         },
-        "gloss": "harvest your",
+        "gloss": "your harvest",
         "language": "he",
         "lemma": "קָצִיר",
         "morph": "HNcmsc/Sp2mp",

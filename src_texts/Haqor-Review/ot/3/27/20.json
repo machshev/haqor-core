@@ -1,6 +1,67 @@
 {
   "book": 3,
   "chapter": 27,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And if",
+        "position": 0
+      },
+      {
+        "gloss": "not",
+        "position": 1
+      },
+      {
+        "gloss": "he does redeem",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "the field",
+        "position": 4
+      },
+      {
+        "gloss": "and if",
+        "position": 5
+      },
+      {
+        "gloss": "he sells",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "the field",
+        "position": 8
+      },
+      {
+        "gloss": "to man",
+        "position": 9
+      },
+      {
+        "gloss": "another",
+        "position": 10
+      },
+      {
+        "gloss": "not",
+        "position": 11
+      },
+      {
+        "gloss": "it shall be redeemed",
+        "position": 12
+      },
+      {
+        "gloss": "again",
+        "position": 13
+      }
+    ],
+    "translation": "[And if|0] [he does|2] [not|1] [redeem|2] {([object|3])} [the field|4], [and if|5] [he sells|6] {([object|7])} [the field|8] [to|9] [another|10] [man|9], [it shall|12] [not|11] [be redeemed|12] [again|13]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "and if",
+        "gloss": "And if",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC/C",
@@ -42,7 +103,7 @@
           "existing": "g2l",
           "word": 0
         },
-        "gloss": "he will redeem",
+        "gloss": "he does redeem",
         "language": "he",
         "lemma": "גָּאַל",
         "morph": "HVqi3ms",
@@ -58,7 +119,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +167,7 @@
           "existing": "mkr",
           "word": 0
         },
-        "gloss": "he has sold",
+        "gloss": "he sells",
         "language": "he",
         "lemma": "מָכַר",
         "morph": "HVqp3ms",
@@ -122,7 +183,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +215,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "to a man",
+        "gloss": "to man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HR/Ncmsa",
@@ -202,7 +263,7 @@
           "existing": "g2l",
           "word": 0
         },
-        "gloss": "it will be redeemed",
+        "gloss": "it shall be redeemed",
         "language": "he",
         "lemma": "גָּאַל",
         "morph": "HVNi3ms",

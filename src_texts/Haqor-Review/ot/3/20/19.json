@@ -1,6 +1,63 @@
 {
   "book": 3,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "the nakedness of",
+        "position": 0
+      },
+      {
+        "gloss": "the sister of",
+        "position": 1
+      },
+      {
+        "gloss": "your mother",
+        "position": 2
+      },
+      {
+        "gloss": "or the sister of",
+        "position": 3
+      },
+      {
+        "gloss": "your father",
+        "position": 4
+      },
+      {
+        "gloss": "not",
+        "position": 5
+      },
+      {
+        "gloss": "You shall uncover",
+        "position": 6
+      },
+      {
+        "gloss": "For",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "his own close relative",
+        "position": 9
+      },
+      {
+        "gloss": "such a man exposes",
+        "position": 10
+      },
+      {
+        "gloss": "their guilt",
+        "position": 11
+      },
+      {
+        "gloss": "They shall bear",
+        "position": 12
+      }
+    ],
+    "translation": "[You shall|6] [not|5] [uncover|6] [the nakedness of|0] [the sister of|1] [your mother|2] [or the sister of|3] [your father|4]. [For|7] [such a man exposes|10] {([object|8])} [his own close relative|9]. [They shall bear|12] [their guilt|11]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "3rh",
           "word": 3
         },
-        "gloss": "and the nakedness of",
+        "gloss": "the nakedness of",
         "language": "he",
         "lemma": "עֶרְוָה",
         "morph": "HC/Ncfsc",
@@ -42,7 +99,7 @@
           "existing": "2mm",
           "word": 1
         },
-        "gloss": "mother your",
+        "gloss": "your mother",
         "language": "he",
         "lemma": "אֵם",
         "morph": "HNcfsc/Sp2ms",
@@ -58,7 +115,7 @@
           "existing": "27h",
           "word": 1
         },
-        "gloss": "and the sister of",
+        "gloss": "or the sister of",
         "language": "he",
         "lemma": "אָחוֹת",
         "morph": "HC/Ncfsc",
@@ -74,7 +131,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father your",
+        "gloss": "your father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp2ms",
@@ -106,7 +163,7 @@
           "existing": "glh",
           "word": 0
         },
-        "gloss": "you will uncover",
+        "gloss": "You shall uncover",
         "language": "he",
         "lemma": "גָּלָה",
         "morph": "HVpi2ms",
@@ -122,7 +179,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -138,7 +195,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +211,7 @@
           "existing": "x2r",
           "word": 4
         },
-        "gloss": "relative his",
+        "gloss": "his own close relative",
         "language": "he",
         "lemma": "שְׁאֵר",
         "morph": "HNcmsc/Sp3ms",
@@ -170,7 +227,7 @@
           "existing": "3rh",
           "word": 1
         },
-        "gloss": "he has made naked",
+        "gloss": "such a man exposes",
         "language": "he",
         "lemma": "עָרָה",
         "morph": "HVhp3ms",
@@ -186,7 +243,7 @@
           "existing": "3wh",
           "word": 0
         },
-        "gloss": "iniquity their",
+        "gloss": "their guilt",
         "language": "he",
         "lemma": "עָוֺן",
         "morph": "HNcbsc/Sp3mp",
@@ -202,7 +259,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "they will bear",
+        "gloss": "They shall bear",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqi3mp",

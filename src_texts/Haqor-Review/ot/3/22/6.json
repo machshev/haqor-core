@@ -1,6 +1,75 @@
 {
   "book": 3,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "the person",
+        "position": 0
+      },
+      {
+        "gloss": "who",
+        "position": 1
+      },
+      {
+        "gloss": "touches",
+        "position": 2
+      },
+      {
+        "gloss": "such a thing",
+        "position": 3
+      },
+      {
+        "gloss": "shall be unclean",
+        "position": 4
+      },
+      {
+        "gloss": "until",
+        "position": 5
+      },
+      {
+        "gloss": "evening",
+        "position": 6
+      },
+      {
+        "gloss": "Nor",
+        "position": 7
+      },
+      {
+        "gloss": "may he eat",
+        "position": 8
+      },
+      {
+        "gloss": "any of",
+        "position": 9
+      },
+      {
+        "gloss": "the sacred food",
+        "position": 10
+      },
+      {
+        "gloss": "except",
+        "position": 11
+      },
+      {
+        "gloss": "if",
+        "position": 12
+      },
+      {
+        "gloss": "he has bathed",
+        "position": 13
+      },
+      {
+        "gloss": "his body",
+        "position": 14
+      },
+      {
+        "gloss": "in water",
+        "position": 15
+      }
+    ],
+    "translation": "[the person|0] [who|1] [touches|2] [such a thing|3] [shall be unclean|4] [until|5] [evening|6]. [Nor|7] [may he eat|8] [any of|9] [the sacred food|10] [except|11] [if|12] [he has bathed|13] [his body|14] [in water|15]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "anyone",
+        "gloss": "the person",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsa",
@@ -42,7 +111,7 @@
           "existing": "ng3",
           "word": 0
         },
-        "gloss": "it will touch",
+        "gloss": "touches",
         "language": "he",
         "lemma": "נָגַע",
         "morph": "HVqi3fs",
@@ -58,7 +127,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "it",
+        "gloss": "such a thing",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3ms",
@@ -74,7 +143,7 @@
           "existing": "6m2",
           "word": 0
         },
-        "gloss": "and it will be unclean",
+        "gloss": "shall be unclean",
         "language": "he",
         "lemma": "טָמֵא",
         "morph": "HC/Vqq3fs",
@@ -106,7 +175,7 @@
           "existing": "3rb",
           "word": 0
         },
-        "gloss": "the evening",
+        "gloss": "evening",
         "language": "he",
         "lemma": "עֶרֶב",
         "morph": "HTd/Ncmsa",
@@ -122,7 +191,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "Nor",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -138,7 +207,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "he will eat",
+        "gloss": "may he eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi3ms",
@@ -170,7 +239,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "the holy things",
+        "gloss": "the sacred food",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HTd/Ncmpa",
@@ -186,7 +255,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "except",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -202,7 +271,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "except",
+        "gloss": "if",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -218,7 +287,7 @@
           "existing": "r79",
           "word": 0
         },
-        "gloss": "he has washed",
+        "gloss": "he has bathed",
         "language": "he",
         "lemma": "רָחַץ",
         "morph": "HVqp3ms",
@@ -234,7 +303,7 @@
           "existing": "bcr",
           "word": 0
         },
-        "gloss": "body his",
+        "gloss": "his body",
         "language": "he",
         "lemma": "בָּשָׂר",
         "morph": "HNcmsc/Sp3ms",
@@ -250,7 +319,7 @@
           "existing": "mym",
           "word": 0
         },
-        "gloss": "with water",
+        "gloss": "in water",
         "language": "he",
         "lemma": "מַיִם",
         "morph": "HRd/Ncmpa",

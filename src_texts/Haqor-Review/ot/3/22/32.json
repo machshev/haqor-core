@@ -1,6 +1,59 @@
 {
   "book": 3,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And not",
+        "position": 0
+      },
+      {
+        "gloss": "you shall profane",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "name",
+        "position": 3
+      },
+      {
+        "gloss": "my holy",
+        "position": 4
+      },
+      {
+        "gloss": "but I will show myself to be holy",
+        "position": 5
+      },
+      {
+        "gloss": "among",
+        "position": 6
+      },
+      {
+        "gloss": "the sons of",
+        "position": 7
+      },
+      {
+        "gloss": "Israel",
+        "position": 8
+      },
+      {
+        "gloss": "I",
+        "position": 9
+      },
+      {
+        "gloss": "am Yahweh",
+        "position": 10
+      },
+      {
+        "gloss": "who makes you holy",
+        "position": 11
+      }
+    ],
+    "translation": "[And|0] [you shall|1] [not|0] [profane|1] [my holy|4] {([object|2])} [name|3], [but I will show myself to be holy|5] [among|6] [the sons of|7] [Israel|8]. [I|9] [am Yahweh|10], [who makes you holy|11],"
+  },
   "source": "ot",
   "verse": 32,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "And not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -26,7 +79,7 @@
           "existing": "7ll",
           "word": 0
         },
-        "gloss": "you will profane",
+        "gloss": "you shall profane",
         "language": "he",
         "lemma": "חָלַל",
         "morph": "HVpi2mp",
@@ -42,7 +95,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +111,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "the name of",
+        "gloss": "name",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HNcmsc",
@@ -74,7 +127,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "holiness my",
+        "gloss": "my holy",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HNcmsc/Sp1cs",
@@ -90,7 +143,7 @@
           "existing": "qdx",
           "word": 1
         },
-        "gloss": "and I will show myself holy",
+        "gloss": "but I will show myself to be holy",
         "language": "he",
         "lemma": "קָדַשׁ",
         "morph": "HC/VNq1cs",
@@ -106,7 +159,7 @@
           "existing": "twk",
           "word": 0
         },
-        "gloss": "in among",
+        "gloss": "among",
         "language": "he",
         "lemma": "תָּוֶךְ",
         "morph": "HR/Ncmsc",
@@ -122,7 +175,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -186,7 +239,7 @@
           "existing": "qdx",
           "word": 1
         },
-        "gloss": "who sets apart as holy you",
+        "gloss": "who makes you holy",
         "language": "he",
         "lemma": "קָדַשׁ",
         "morph": "HVprmsc/Sp2mp",

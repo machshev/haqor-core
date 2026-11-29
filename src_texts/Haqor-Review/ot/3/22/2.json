@@ -1,6 +1,91 @@
 {
   "book": 3,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Speak",
+        "position": 0
+      },
+      {
+        "gloss": "to",
+        "position": 1
+      },
+      {
+        "gloss": "Aaron",
+        "position": 2
+      },
+      {
+        "gloss": "and to",
+        "position": 3
+      },
+      {
+        "gloss": "his sons",
+        "position": 4
+      },
+      {
+        "gloss": "They shall keep apart",
+        "position": 5
+      },
+      {
+        "gloss": "from the sacred offerings of",
+        "position": 6
+      },
+      {
+        "gloss": "the people of",
+        "position": 7
+      },
+      {
+        "gloss": "Israel",
+        "position": 8
+      },
+      {
+        "gloss": "so as not",
+        "position": 9
+      },
+      {
+        "gloss": "to profane",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "name",
+        "position": 12
+      },
+      {
+        "gloss": "my holy",
+        "position": 13
+      },
+      {
+        "gloss": "that",
+        "position": 14
+      },
+      {
+        "gloss": "they",
+        "position": 15
+      },
+      {
+        "gloss": "consecrate",
+        "position": 16
+      },
+      {
+        "gloss": "to me",
+        "position": 17
+      },
+      {
+        "gloss": "I",
+        "position": 18
+      },
+      {
+        "gloss": "am Yahweh",
+        "position": 19
+      }
+    ],
+    "translation": "“[Speak|0] [to|1] [Aaron|2] [and to|3] [his sons|4]. [They shall keep apart|5] [from the sacred offerings of|6] [the people of|7] [Israel|8] [that|14] [they|15] [consecrate|16] [to me|17], [so as not|9] [to profane|10] [my holy|13] {([object|11])} [name|12]. [I|18] [am Yahweh|19]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "speak",
+        "gloss": "Speak",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpv2ms",
@@ -74,7 +159,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "sons his",
+        "gloss": "his sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc/Sp3ms",
@@ -92,7 +177,7 @@
           },
           "word": 2
         },
-        "gloss": "so they may separate themselves",
+        "gloss": "They shall keep apart",
         "language": "he",
         "lemma": "נָזַר",
         "morph": "HC/VNi3mp",
@@ -108,7 +193,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "from the holy things of",
+        "gloss": "from the sacred offerings of",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HR/Ncmpc",
@@ -156,7 +241,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "so as not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -172,7 +257,7 @@
           "existing": "7ll",
           "word": 0
         },
-        "gloss": "they will profane",
+        "gloss": "to profane",
         "language": "he",
         "lemma": "חָלַל",
         "morph": "HVpi3mp",
@@ -188,7 +273,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -204,7 +289,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "the name of",
+        "gloss": "name",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HNcmsc",
@@ -220,7 +305,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "holiness my",
+        "gloss": "my holy",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HNcmsc/Sp1cs",
@@ -236,7 +321,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -268,7 +353,7 @@
           "existing": "qdx",
           "word": 1
         },
-        "gloss": "are setting apart as holy",
+        "gloss": "consecrate",
         "language": "he",
         "lemma": "קָדַשׁ",
         "morph": "HVhrmpa",

@@ -1,6 +1,87 @@
 {
   "book": 3,
   "chapter": 19,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "When",
+        "position": 0
+      },
+      {
+        "gloss": "you come",
+        "position": 1
+      },
+      {
+        "gloss": "into",
+        "position": 2
+      },
+      {
+        "gloss": "the land",
+        "position": 3
+      },
+      {
+        "gloss": "and plant",
+        "position": 4
+      },
+      {
+        "gloss": "any",
+        "position": 5
+      },
+      {
+        "gloss": "tree",
+        "position": 6
+      },
+      {
+        "gloss": "for food",
+        "position": 7
+      },
+      {
+        "gloss": "you shall regard as uncircumcised",
+        "position": 8
+      },
+      {
+        "gloss": "as its foreskin",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "its fruit",
+        "position": 11
+      },
+      {
+        "gloss": "For three",
+        "position": 12
+      },
+      {
+        "gloss": "years",
+        "position": 13
+      },
+      {
+        "gloss": "it shall be",
+        "position": 14
+      },
+      {
+        "gloss": "to you",
+        "position": 15
+      },
+      {
+        "gloss": "uncircumcised",
+        "position": 16
+      },
+      {
+        "gloss": "not",
+        "position": 17
+      },
+      {
+        "gloss": "It shall be eaten",
+        "position": 18
+      }
+    ],
+    "translation": "[When|0] [you come|1] [into|2] [the land|3] [and plant|4] [any|5] [tree|6] [for food|7], [you shall regard|8] {([object|10])} [its fruit|11] [as uncircumcised|8], [as its foreskin|9]. [For three|12] [years|13] [it shall be|14] [uncircumcised|16] [to you|15]. [It shall|18] [not|17] [be eaten|18]."
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "and if",
+        "gloss": "When",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC/C",
@@ -26,7 +107,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "you will go",
+        "gloss": "you come",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqi2mp",
@@ -74,7 +155,7 @@
           "existing": "n63",
           "word": 0
         },
-        "gloss": "and you will plant",
+        "gloss": "and plant",
         "language": "he",
         "lemma": "נָטַע",
         "morph": "HC/Vqq2mp",
@@ -90,7 +171,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "every",
+        "gloss": "any",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -106,7 +187,7 @@
           "existing": "39h",
           "word": 0
         },
-        "gloss": "tree of",
+        "gloss": "tree",
         "language": "he",
         "lemma": "עֵץ",
         "morph": "HNcmsc",
@@ -122,7 +203,7 @@
           "existing": "2kl",
           "word": 2
         },
-        "gloss": "food",
+        "gloss": "for food",
         "language": "he",
         "lemma": "מַאֲכָל",
         "morph": "HNcmsa",
@@ -140,7 +221,7 @@
           },
           "word": 2
         },
-        "gloss": "and you will regard as uncircumcised",
+        "gloss": "you shall regard as uncircumcised",
         "language": "he",
         "lemma": "עָרַל",
         "morph": "HC/Vqq2mp",
@@ -156,7 +237,7 @@
           "existing": "3rl",
           "word": 1
         },
-        "gloss": "foreskin its",
+        "gloss": "as its foreskin",
         "language": "he",
         "lemma": "עׇרְלָה",
         "morph": "HNcfsc/Sp3ms",
@@ -172,7 +253,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -188,7 +269,7 @@
           "existing": "prh",
           "word": 0
         },
-        "gloss": "fruit its",
+        "gloss": "its fruit",
         "language": "he",
         "lemma": "פְּרִי",
         "morph": "HNcmsc/Sp3ms",
@@ -204,7 +285,7 @@
           "existing": "xlx",
           "word": 0
         },
-        "gloss": "three",
+        "gloss": "For three",
         "language": "he",
         "lemma": "שָׁלֹשׁ",
         "morph": "HAcfsa",
@@ -236,7 +317,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will be",
+        "gloss": "it shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -300,7 +381,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "it will be eaten",
+        "gloss": "It shall be eaten",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVNi3ms",

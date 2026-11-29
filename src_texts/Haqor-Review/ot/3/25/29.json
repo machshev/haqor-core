@@ -1,6 +1,75 @@
 {
   "book": 3,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "a man",
+        "position": 0
+      },
+      {
+        "gloss": "If",
+        "position": 1
+      },
+      {
+        "gloss": "sells",
+        "position": 2
+      },
+      {
+        "gloss": "a house",
+        "position": 3
+      },
+      {
+        "gloss": "used as a dwelling",
+        "position": 4
+      },
+      {
+        "gloss": "in a city",
+        "position": 5
+      },
+      {
+        "gloss": "walled",
+        "position": 6
+      },
+      {
+        "gloss": "shall last",
+        "position": 7
+      },
+      {
+        "gloss": "its right of redemption",
+        "position": 8
+      },
+      {
+        "gloss": "until",
+        "position": 9
+      },
+      {
+        "gloss": "has elapsed",
+        "position": 10
+      },
+      {
+        "gloss": "a year",
+        "position": 11
+      },
+      {
+        "gloss": "from the sale",
+        "position": 12
+      },
+      {
+        "gloss": "For that period",
+        "position": 13
+      },
+      {
+        "gloss": "shall be possible",
+        "position": 14
+      },
+      {
+        "gloss": "its redemption",
+        "position": 15
+      }
+    ],
+    "translation": "[If|1] [a man|0] [sells|2] [a house|3] [used as a dwelling|4] [in a|5] [walled|6] [city|5], [its right of redemption|8] [shall last|7] [until|9] [a year|11] [from the sale|12] [has elapsed|10]. [For that period|13] [its redemption|15] [shall be possible|14]."
+  },
   "source": "ot",
   "verse": 29,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "and anyone",
+        "gloss": "a man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HC/Ncmsa",
@@ -26,7 +95,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "If",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -42,7 +111,7 @@
           "existing": "mkr",
           "word": 0
         },
-        "gloss": "he will sell",
+        "gloss": "sells",
         "language": "he",
         "lemma": "מָכַר",
         "morph": "HVqi3ms",
@@ -58,7 +127,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "a house of",
+        "gloss": "a house",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc",
@@ -74,7 +143,7 @@
           "existing": "yxb",
           "word": 1
         },
-        "gloss": "dwelling of",
+        "gloss": "used as a dwelling",
         "language": "he",
         "lemma": "מוֹשָׁב",
         "morph": "HNcmsc",
@@ -90,7 +159,7 @@
           "existing": "3yr",
           "word": 0
         },
-        "gloss": "a city of",
+        "gloss": "in a city",
         "language": "he",
         "lemma": "עִיר",
         "morph": "HNcfsa",
@@ -106,7 +175,7 @@
           "existing": "7mh",
           "word": 0
         },
-        "gloss": "a wall",
+        "gloss": "walled",
         "language": "he",
         "lemma": "חוֹמָה",
         "morph": "HNcfsa",
@@ -122,7 +191,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it will be",
+        "gloss": "shall last",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqp3fs",
@@ -138,7 +207,7 @@
           "existing": "g2l",
           "word": 1
         },
-        "gloss": "right of redemption its",
+        "gloss": "its right of redemption",
         "language": "he",
         "lemma": "גְּאֻלָּה",
         "morph": "HNcfsc/Sp3ms",
@@ -170,7 +239,7 @@
           "existing": "tmm",
           "word": 1
         },
-        "gloss": "is finished",
+        "gloss": "has elapsed",
         "language": "he",
         "lemma": "תָּמַם",
         "morph": "HVqc",
@@ -186,7 +255,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "the year of",
+        "gloss": "a year",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HNcfsc",
@@ -202,7 +271,7 @@
           "existing": "mkr",
           "word": 1
         },
-        "gloss": "sale its",
+        "gloss": "from the sale",
         "language": "he",
         "lemma": "מִמְכָּר",
         "morph": "HNcmsc/Sp3ms",
@@ -218,7 +287,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "days",
+        "gloss": "For that period",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HNcmpa",
@@ -234,7 +303,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will be",
+        "gloss": "shall be possible",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3fs",
@@ -250,7 +319,7 @@
           "existing": "g2l",
           "word": 1
         },
-        "gloss": "right of redemption its",
+        "gloss": "its redemption",
         "language": "he",
         "lemma": "גְּאֻלָּה",
         "morph": "HNcfsc/Sp3ms",

@@ -1,6 +1,87 @@
 {
   "book": 3,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And bread",
+        "position": 0
+      },
+      {
+        "gloss": "and roasted grain",
+        "position": 1
+      },
+      {
+        "gloss": "and fresh grain",
+        "position": 2
+      },
+      {
+        "gloss": "not",
+        "position": 3
+      },
+      {
+        "gloss": "you shall eat",
+        "position": 4
+      },
+      {
+        "gloss": "until",
+        "position": 5
+      },
+      {
+        "gloss": "same",
+        "position": 6
+      },
+      {
+        "gloss": "day",
+        "position": 7
+      },
+      {
+        "gloss": "this",
+        "position": 8
+      },
+      {
+        "gloss": "until",
+        "position": 9
+      },
+      {
+        "gloss": "you bring",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "the offering of",
+        "position": 12
+      },
+      {
+        "gloss": "your God",
+        "position": 13
+      },
+      {
+        "gloss": "It is statute",
+        "position": 14
+      },
+      {
+        "gloss": "a perpetual",
+        "position": 15
+      },
+      {
+        "gloss": "for your generations",
+        "position": 16
+      },
+      {
+        "gloss": "in all",
+        "position": 17
+      },
+      {
+        "gloss": "your dwellings",
+        "position": 18
+      }
+    ],
+    "translation": "[And bread|0] [and roasted grain|1] [and fresh grain|2] [you shall|4] [not|3] [eat|4] [until|5] [this|8] [same|6] [day|7], [until|9] [you bring|10] {([object|11])} [the offering of|12] [your God|13]. [It is|14] [a perpetual|15] [statute|14] [for your generations|16] [in all|17] [your dwellings|18]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "l7m",
           "word": 0
         },
-        "gloss": "and bread",
+        "gloss": "And bread",
         "language": "he",
         "lemma": "לֶחֶם",
         "morph": "HC/Ncbsa",
@@ -42,7 +123,7 @@
           "existing": "krm",
           "word": 2
         },
-        "gloss": "and new corn",
+        "gloss": "and fresh grain",
         "language": "he",
         "lemma": "כַּרְמֶל",
         "morph": "HC/Ncmsa",
@@ -74,7 +155,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "you will eat",
+        "gloss": "you shall eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi2mp",
@@ -106,7 +187,7 @@
           "existing": "39m",
           "word": 0
         },
-        "gloss": "the substance of",
+        "gloss": "same",
         "language": "he",
         "lemma": "עֶצֶם",
         "morph": "HNcfsc",
@@ -122,7 +203,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "the day",
+        "gloss": "day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmsa",
@@ -170,7 +251,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "bring you",
+        "gloss": "you bring",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVhc/Sp2mp",
@@ -186,7 +267,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -202,7 +283,7 @@
           "existing": "qrb",
           "word": 2
         },
-        "gloss": "the present of",
+        "gloss": "the offering of",
         "language": "he",
         "lemma": "קָרְבָּן",
         "morph": "HNcmsc",
@@ -218,7 +299,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2mp",
@@ -234,7 +315,7 @@
           "existing": "7qq",
           "word": 1
         },
-        "gloss": "a statute of",
+        "gloss": "It is statute",
         "language": "he",
         "lemma": "חֻקָּה",
         "morph": "HNcbsc",
@@ -250,7 +331,7 @@
           "existing": "3lm",
           "word": 0
         },
-        "gloss": "perpetuity",
+        "gloss": "a perpetual",
         "language": "he",
         "lemma": "עוֹלָם",
         "morph": "HNcmsa",
@@ -266,7 +347,7 @@
           "existing": "dwr",
           "word": 0
         },
-        "gloss": "to generations your",
+        "gloss": "for your generations",
         "language": "he",
         "lemma": "דּוֹר",
         "morph": "HR/Ncmpc/Sp2mp",
@@ -298,7 +379,7 @@
           "existing": "yxb",
           "word": 1
         },
-        "gloss": "dwelling places your",
+        "gloss": "your dwellings",
         "language": "he",
         "lemma": "מוֹשָׁב",
         "morph": "HNcmpc/Sp2mp",

@@ -1,6 +1,43 @@
 {
   "book": 3,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "any",
+        "position": 0
+      },
+      {
+        "gloss": "work",
+        "position": 1
+      },
+      {
+        "gloss": "ordinary",
+        "position": 2
+      },
+      {
+        "gloss": "not",
+        "position": 3
+      },
+      {
+        "gloss": "You shall do",
+        "position": 4
+      },
+      {
+        "gloss": "and you shall present",
+        "position": 5
+      },
+      {
+        "gloss": "an offering by fire",
+        "position": 6
+      },
+      {
+        "gloss": "to Yahweh",
+        "position": 7
+      }
+    ],
+    "translation": "[You shall|4] [not|3] [do|4] [any|0] [ordinary|2] [work|1], [and you shall present|5] [an offering by fire|6] [to Yahweh|7].’”"
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -26,7 +63,7 @@
           "existing": "l2k",
           "word": 1
         },
-        "gloss": "work of",
+        "gloss": "work",
         "language": "he",
         "lemma": "מְלָאכָה",
         "morph": "HNcfsc",
@@ -42,7 +79,7 @@
           "existing": "3bd",
           "word": 2
         },
-        "gloss": "servitude",
+        "gloss": "ordinary",
         "language": "he",
         "lemma": "עֲבֹדָה",
         "morph": "HNcfsa",
@@ -74,7 +111,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "you will do",
+        "gloss": "You shall do",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqi2mp",
@@ -90,7 +127,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "and you will present",
+        "gloss": "and you shall present",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HC/Vhq2mp",
@@ -106,7 +143,7 @@
           "existing": "2xh",
           "word": 1
         },
-        "gloss": "a fire offering",
+        "gloss": "an offering by fire",
         "language": "he",
         "lemma": "אִשֶּׁה",
         "morph": "HNcmsa",

@@ -1,6 +1,103 @@
 {
   "book": 3,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you shall separate",
+        "position": 0
+      },
+      {
+        "gloss": "between",
+        "position": 1
+      },
+      {
+        "gloss": "the animal",
+        "position": 2
+      },
+      {
+        "gloss": "clean",
+        "position": 3
+      },
+      {
+        "gloss": "and the unclean",
+        "position": 4
+      },
+      {
+        "gloss": "and between",
+        "position": 5
+      },
+      {
+        "gloss": "the bird",
+        "position": 6
+      },
+      {
+        "gloss": "unclean",
+        "position": 7
+      },
+      {
+        "gloss": "and the clean",
+        "position": 8
+      },
+      {
+        "gloss": "And not",
+        "position": 9
+      },
+      {
+        "gloss": "you shall make detestable",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "yourselves",
+        "position": 12
+      },
+      {
+        "gloss": "with an animal",
+        "position": 13
+      },
+      {
+        "gloss": "or with a bird",
+        "position": 14
+      },
+      {
+        "gloss": "or with anything",
+        "position": 15
+      },
+      {
+        "gloss": "that",
+        "position": 16
+      },
+      {
+        "gloss": "crawls",
+        "position": 17
+      },
+      {
+        "gloss": "on the ground",
+        "position": 18
+      },
+      {
+        "gloss": "which",
+        "position": 19
+      },
+      {
+        "gloss": "I separated",
+        "position": 20
+      },
+      {
+        "gloss": "from you",
+        "position": 21
+      },
+      {
+        "gloss": "to be unclean",
+        "position": 22
+      }
+    ],
+    "translation": "[And you shall separate|0] [between|1] [the|2] [clean|3] [animal|2] [and the unclean|4], [and between|5] [the|6] [unclean|7] [bird|6] [and the clean|8]. [And|9] [you shall|10] [not|9] [make|10] {([object|11])} [yourselves|12] [detestable|10] [with an animal|13] [or with a bird|14] [or with anything|15] [that|16] [crawls|17] [on the ground|18], [which|19] [I separated|20] [from you|21] [to be unclean|22]."
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "bdl",
           "word": 0
         },
-        "gloss": "and you will separate",
+        "gloss": "And you shall separate",
         "language": "he",
         "lemma": "בָּדַל",
         "morph": "HC/Vhq2mp",
@@ -42,7 +139,7 @@
           "existing": "bhm",
           "word": 0
         },
-        "gloss": "the animals",
+        "gloss": "the animal",
         "language": "he",
         "lemma": "בְּהֵמָה",
         "morph": "HTd/Ncfsa",
@@ -58,7 +155,7 @@
           "existing": "6hr",
           "word": 1
         },
-        "gloss": "pure",
+        "gloss": "clean",
         "language": "he",
         "lemma": "טָהוֹר",
         "morph": "HTd/Aafsa",
@@ -74,7 +171,7 @@
           "existing": "6m2",
           "word": 1
         },
-        "gloss": "and unclean",
+        "gloss": "and the unclean",
         "language": "he",
         "lemma": "טָמֵא",
         "morph": "HRd/Aafsa",
@@ -106,7 +203,7 @@
           "existing": "3wp",
           "word": 1
         },
-        "gloss": "the birds",
+        "gloss": "the bird",
         "language": "he",
         "lemma": "עוֹף",
         "morph": "HTd/Ncmsa",
@@ -138,7 +235,7 @@
           "existing": "6hr",
           "word": 1
         },
-        "gloss": "and pure",
+        "gloss": "and the clean",
         "language": "he",
         "lemma": "טָהוֹר",
         "morph": "HRd/Aamsa",
@@ -154,7 +251,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "And not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -170,7 +267,7 @@
           "existing": "xq9",
           "word": 0
         },
-        "gloss": "you will make detestable",
+        "gloss": "you shall make detestable",
         "language": "he",
         "lemma": "שִׁקֵּץ",
         "morph": "HVpi2mp",
@@ -186,7 +283,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -202,7 +299,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "selves your",
+        "gloss": "yourselves",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbpc/Sp2mp",
@@ -218,7 +315,7 @@
           "existing": "bhm",
           "word": 0
         },
-        "gloss": "by animals",
+        "gloss": "with an animal",
         "language": "he",
         "lemma": "בְּהֵמָה",
         "morph": "HRd/Ncfsa",
@@ -234,7 +331,7 @@
           "existing": "3wp",
           "word": 1
         },
-        "gloss": "and by birds",
+        "gloss": "or with a bird",
         "language": "he",
         "lemma": "עוֹף",
         "morph": "HC/Rd/Ncmsa",
@@ -250,7 +347,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "and by all",
+        "gloss": "or with anything",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/R/Ncmsa",
@@ -282,7 +379,7 @@
           "existing": "rmc",
           "word": 0
         },
-        "gloss": "it creeps",
+        "gloss": "crawls",
         "language": "he",
         "lemma": "רָמַשׂ",
         "morph": "HVqi3fs",
@@ -298,7 +395,7 @@
           "existing": "2dm",
           "word": 1
         },
-        "gloss": "the ground",
+        "gloss": "on the ground",
         "language": "he",
         "lemma": "אֲדָמָה",
         "morph": "HTd/Ncfsa",
@@ -330,7 +427,7 @@
           "existing": "bdl",
           "word": 0
         },
-        "gloss": "I have separated",
+        "gloss": "I separated",
         "language": "he",
         "lemma": "בָּדַל",
         "morph": "HVhp1cs",
@@ -346,7 +443,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "for you",
+        "gloss": "from you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2mp",
@@ -362,7 +459,7 @@
           "existing": "6m2",
           "word": 0
         },
-        "gloss": "to declare unclean",
+        "gloss": "to be unclean",
         "language": "he",
         "lemma": "טָמֵא",
         "morph": "HR/Vpc",

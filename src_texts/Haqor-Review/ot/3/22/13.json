@@ -1,6 +1,99 @@
 {
   "book": 3,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "the daughter of",
+        "position": 0
+      },
+      {
+        "gloss": "a priest",
+        "position": 1
+      },
+      {
+        "gloss": "If",
+        "position": 2
+      },
+      {
+        "gloss": "becomes",
+        "position": 3
+      },
+      {
+        "gloss": "a widow",
+        "position": 4
+      },
+      {
+        "gloss": "or a divorced woman",
+        "position": 5
+      },
+      {
+        "gloss": "and children",
+        "position": 6
+      },
+      {
+        "gloss": "has no",
+        "position": 7
+      },
+      {
+        "gloss": "of her own",
+        "position": 8
+      },
+      {
+        "gloss": "and returns",
+        "position": 9
+      },
+      {
+        "gloss": "to",
+        "position": 10
+      },
+      {
+        "gloss": "the house of",
+        "position": 11
+      },
+      {
+        "gloss": "her father",
+        "position": 12
+      },
+      {
+        "gloss": "as in her youth",
+        "position": 13
+      },
+      {
+        "gloss": "the food of",
+        "position": 14
+      },
+      {
+        "gloss": "her father",
+        "position": 15
+      },
+      {
+        "gloss": "she may eat",
+        "position": 16
+      },
+      {
+        "gloss": "Any",
+        "position": 17
+      },
+      {
+        "gloss": "layperson",
+        "position": 18
+      },
+      {
+        "gloss": "not",
+        "position": 19
+      },
+      {
+        "gloss": "may eat",
+        "position": 20
+      },
+      {
+        "gloss": "of it",
+        "position": 21
+      }
+    ],
+    "translation": "[If|2] [the daughter of|0] [a priest|1] [becomes|3] [a widow|4] [or a divorced woman|5] [and|6] [has no|7] [children|6] [of her own|8], [and returns|9] [to|10] [the house of|11] [her father|12] [as in her youth|13], [she may eat|16] [the food of|14] [her father|15]. [Any|17] [layperson|18] [may|20] [not|19] [eat|20] [of it|21]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "bnh",
           "word": 1
         },
-        "gloss": "and a daughter of",
+        "gloss": "the daughter of",
         "language": "he",
         "lemma": "בַּת",
         "morph": "HC/Ncfsc",
@@ -42,7 +135,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "If",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -58,7 +151,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "she will be",
+        "gloss": "becomes",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3fs",
@@ -90,7 +183,7 @@
           "existing": "grx",
           "word": 1
         },
-        "gloss": "and a divorced woman",
+        "gloss": "or a divorced woman",
         "language": "he",
         "lemma": "גָּרַשׁ",
         "morph": "HC/Vqsfsa",
@@ -106,7 +199,7 @@
           "existing": "zr3",
           "word": 0
         },
-        "gloss": "and offspring",
+        "gloss": "and children",
         "language": "he",
         "lemma": "זֶרַע",
         "morph": "HC/Ncmsa",
@@ -122,7 +215,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "has no",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HTn",
@@ -138,7 +231,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "belongs to her",
+        "gloss": "of her own",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3fs",
@@ -154,7 +247,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "and she will return",
+        "gloss": "and returns",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HC/Vqq3fs",
@@ -202,7 +295,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father her",
+        "gloss": "her father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp3fs",
@@ -218,7 +311,7 @@
           "existing": "n3r",
           "word": 2
         },
-        "gloss": "like youth her",
+        "gloss": "as in her youth",
         "language": "he",
         "lemma": "נְעוּרִים",
         "morph": "HR/Ncbpc/Sp3fs",
@@ -234,7 +327,7 @@
           "existing": "l7m",
           "word": 0
         },
-        "gloss": "any of the food of",
+        "gloss": "the food of",
         "language": "he",
         "lemma": "לֶחֶם",
         "morph": "HR/Ncbsc",
@@ -250,7 +343,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father her",
+        "gloss": "her father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp3fs",
@@ -266,7 +359,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "she will eat",
+        "gloss": "she may eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi3fs",
@@ -282,7 +375,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "and any",
+        "gloss": "Any",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/Ncmsc",
@@ -298,7 +391,7 @@
           "existing": "zwr",
           "word": 0
         },
-        "gloss": "stranger",
+        "gloss": "layperson",
         "language": "he",
         "lemma": "זוּר",
         "morph": "HAamsa",
@@ -330,7 +423,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "he will eat",
+        "gloss": "may eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi3ms",
@@ -346,7 +439,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "in it",
+        "gloss": "of it",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3ms",

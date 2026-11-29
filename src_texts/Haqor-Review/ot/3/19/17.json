@@ -1,6 +1,63 @@
 {
   "book": 3,
   "chapter": 19,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "not",
+        "position": 0
+      },
+      {
+        "gloss": "You shall hate",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "your brother",
+        "position": 3
+      },
+      {
+        "gloss": "in your heart",
+        "position": 4
+      },
+      {
+        "gloss": "surely",
+        "position": 5
+      },
+      {
+        "gloss": "You shall rebuke",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "your neighbor",
+        "position": 8
+      },
+      {
+        "gloss": "and not",
+        "position": 9
+      },
+      {
+        "gloss": "incur",
+        "position": 10
+      },
+      {
+        "gloss": "on his account",
+        "position": 11
+      },
+      {
+        "gloss": "guilt",
+        "position": 12
+      }
+    ],
+    "translation": "[You shall|1] [not|0] [hate|1] {([object|2])} [your brother|3] [in your heart|4]. [You shall|6] [surely|5] [rebuke|6] {([object|7])} [your neighbor|8] [and not|9] [incur|10] [guilt|12] [on his account|11]."
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -26,7 +83,7 @@
           "existing": "cn2",
           "word": 0
         },
-        "gloss": "you will hate",
+        "gloss": "You shall hate",
         "language": "he",
         "lemma": "שָׂנֵא",
         "morph": "HVqi2ms",
@@ -42,7 +99,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +115,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "brother your",
+        "gloss": "your brother",
         "language": "he",
         "lemma": "אָח",
         "morph": "HNcmsc/Sp2ms",
@@ -74,7 +131,7 @@
           "existing": "lbb",
           "word": 1
         },
-        "gloss": "in heart your",
+        "gloss": "in your heart",
         "language": "he",
         "lemma": "לֵבָב",
         "morph": "HR/Ncmsc/Sp2ms",
@@ -90,7 +147,7 @@
           "existing": "yk7",
           "word": 1
         },
-        "gloss": "certainly",
+        "gloss": "surely",
         "language": "he",
         "lemma": "יָכַח",
         "morph": "HVha",
@@ -106,7 +163,7 @@
           "existing": "yk7",
           "word": 1
         },
-        "gloss": "you will rebuke",
+        "gloss": "You shall rebuke",
         "language": "he",
         "lemma": "יָכַח",
         "morph": "HVhi2ms",
@@ -122,7 +179,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -140,7 +197,7 @@
           },
           "word": 1
         },
-        "gloss": "fellow citizen your",
+        "gloss": "your neighbor",
         "language": "he",
         "lemma": "עָמִית",
         "morph": "HNcmsc/Sp2ms",
@@ -172,7 +229,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "you will bear",
+        "gloss": "incur",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqi2ms",
@@ -188,7 +245,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on him",
+        "gloss": "on his account",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp3ms",
@@ -204,7 +261,7 @@
           "existing": "762",
           "word": 2
         },
-        "gloss": "sin",
+        "gloss": "guilt",
         "language": "he",
         "lemma": "חֵטְא",
         "morph": "HNcmsa",

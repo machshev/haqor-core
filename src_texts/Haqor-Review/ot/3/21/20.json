@@ -1,6 +1,67 @@
 {
   "book": 3,
   "chapter": 21,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "or",
+        "position": 0
+      },
+      {
+        "gloss": "a hunchback",
+        "position": 1
+      },
+      {
+        "gloss": "or",
+        "position": 2
+      },
+      {
+        "gloss": "a dwarf",
+        "position": 3
+      },
+      {
+        "gloss": "or",
+        "position": 4
+      },
+      {
+        "gloss": "one with a defect",
+        "position": 5
+      },
+      {
+        "gloss": "in his eye",
+        "position": 6
+      },
+      {
+        "gloss": "or",
+        "position": 7
+      },
+      {
+        "gloss": "a scab",
+        "position": 8
+      },
+      {
+        "gloss": "or",
+        "position": 9
+      },
+      {
+        "gloss": "a rash",
+        "position": 10
+      },
+      {
+        "gloss": "or",
+        "position": 11
+      },
+      {
+        "gloss": "a crushed",
+        "position": 12
+      },
+      {
+        "gloss": "testicle",
+        "position": 13
+      }
+    ],
+    "translation": "[or|0] [a hunchback|1] [or|2] [a dwarf|3] [or|4] [one with a defect|5] [in his eye|6] [or|7] [a scab|8] [or|9] [a rash|10] [or|11] [a crushed|12] [testicle|13]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -26,7 +87,7 @@
           "existing": "gbn",
           "word": 1
         },
-        "gloss": "a man hunchbacked",
+        "gloss": "a hunchback",
         "language": "he",
         "lemma": "גִּבֵּן",
         "morph": "HAamsa",
@@ -58,7 +119,7 @@
           "existing": "dqq",
           "word": 0
         },
-        "gloss": "a man thin",
+        "gloss": "a dwarf",
         "language": "he",
         "lemma": "דַּק",
         "morph": "HAamsa",
@@ -90,7 +151,7 @@
           "existing": "bll",
           "word": 3
         },
-        "gloss": "a defect",
+        "gloss": "one with a defect",
         "language": "he",
         "lemma": "תְּבַלֻּל",
         "morph": "HNcmsa",
@@ -106,7 +167,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "in eye his",
+        "gloss": "in his eye",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HR/Ncbsc/Sp3ms",
@@ -140,7 +201,7 @@
           },
           "word": 0
         },
-        "gloss": "eczema",
+        "gloss": "a scab",
         "language": "he",
         "lemma": "גָּרָב",
         "morph": "HNcmsa",
@@ -174,7 +235,7 @@
           },
           "word": 0
         },
-        "gloss": "scabs",
+        "gloss": "a rash",
         "language": "he",
         "lemma": "יַלֶּפֶת",
         "morph": "HNcfsa",
@@ -208,7 +269,7 @@
           },
           "word": 0
         },
-        "gloss": "a man crushed of",
+        "gloss": "a crushed",
         "language": "he",
         "lemma": "מְרוֹחַ",
         "morph": "HAamsc",

@@ -1,6 +1,43 @@
 {
   "book": 3,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and for your cattle",
+        "position": 0
+      },
+      {
+        "gloss": "and for the animals",
+        "position": 1
+      },
+      {
+        "gloss": "that",
+        "position": 2
+      },
+      {
+        "gloss": "are in your land",
+        "position": 3
+      },
+      {
+        "gloss": "shall be",
+        "position": 4
+      },
+      {
+        "gloss": "All",
+        "position": 5
+      },
+      {
+        "gloss": "its produce",
+        "position": 6
+      },
+      {
+        "gloss": "to eat",
+        "position": 7
+      }
+    ],
+    "translation": "[and for your cattle|0], [and for the animals|1] [that|2] [are in your land|3]. [All|5] [its produce|6] [shall be|4] [to eat|7]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "bhm",
           "word": 0
         },
-        "gloss": "and to livestock your",
+        "gloss": "and for your cattle",
         "language": "he",
         "lemma": "בְּהֵמָה",
         "morph": "HC/R/Ncfsc/Sp2ms",
@@ -26,7 +63,7 @@
           "existing": "7yh",
           "word": 3
         },
-        "gloss": "and to the animals",
+        "gloss": "and for the animals",
         "language": "he",
         "lemma": "חַיָּה",
         "morph": "HC/Rd/Ncfsa",
@@ -42,7 +79,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -58,7 +95,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "is in land your",
+        "gloss": "are in your land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HR/Ncbsc/Sp2ms",
@@ -74,7 +111,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will be",
+        "gloss": "shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3fs",
@@ -90,7 +127,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "All",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -106,7 +143,7 @@
           "existing": "bw2",
           "word": 1
         },
-        "gloss": "produce its",
+        "gloss": "its produce",
         "language": "he",
         "lemma": "תְּבוּאָה",
         "morph": "HNcfsc/Sp3fs",

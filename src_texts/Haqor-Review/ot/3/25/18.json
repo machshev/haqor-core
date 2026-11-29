@@ -1,6 +1,59 @@
 {
   "book": 3,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you shall do",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "my statutes",
+        "position": 2
+      },
+      {
+        "gloss": "and",
+        "position": 3
+      },
+      {
+        "gloss": "my judgments",
+        "position": 4
+      },
+      {
+        "gloss": "you shall keep",
+        "position": 5
+      },
+      {
+        "gloss": "and do",
+        "position": 6
+      },
+      {
+        "gloss": "them",
+        "position": 7
+      },
+      {
+        "gloss": "and you shall dwell",
+        "position": 8
+      },
+      {
+        "gloss": "on",
+        "position": 9
+      },
+      {
+        "gloss": "the land",
+        "position": 10
+      },
+      {
+        "gloss": "in security",
+        "position": 11
+      }
+    ],
+    "translation": "[And you shall do|0] {([object|1])} [my statutes|2], [and|3] [my judgments|4] [you shall keep|5] [and do|6] [them|7], [and you shall dwell|8] [on|9] [the land|10] [in security|11]."
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and you will do",
+        "gloss": "And you shall do",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqq2mp",
@@ -26,7 +79,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +95,7 @@
           "existing": "7qq",
           "word": 1
         },
-        "gloss": "statutes my",
+        "gloss": "my statutes",
         "language": "he",
         "lemma": "חֻקָּה",
         "morph": "HNcbpc/Sp1cs",
@@ -58,7 +111,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -74,7 +127,7 @@
           "existing": "xp6",
           "word": 0
         },
-        "gloss": "judgments my",
+        "gloss": "my judgments",
         "language": "he",
         "lemma": "מִשְׁפָּט",
         "morph": "HNcmpc/Sp1cs",
@@ -90,7 +143,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "you will keep",
+        "gloss": "you shall keep",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HVqi2mp",
@@ -106,7 +159,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and you will do",
+        "gloss": "and do",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqq2mp",
@@ -122,7 +175,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← them",
+        "gloss": "them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",
@@ -138,7 +191,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "and you will dwell",
+        "gloss": "and you shall dwell",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HC/Vqq2mp",
@@ -186,7 +239,7 @@
           "existing": "b67",
           "word": 1
         },
-        "gloss": "to security",
+        "gloss": "in security",
         "language": "he",
         "lemma": "בֶּטַח",
         "morph": "HR/Ncmsa",

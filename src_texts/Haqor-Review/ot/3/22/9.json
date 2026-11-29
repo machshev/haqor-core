@@ -1,6 +1,67 @@
 {
   "book": 3,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And they shall keep",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "my charge",
+        "position": 2
+      },
+      {
+        "gloss": "and not",
+        "position": 3
+      },
+      {
+        "gloss": "they shall bear",
+        "position": 4
+      },
+      {
+        "gloss": "with regard to it",
+        "position": 5
+      },
+      {
+        "gloss": "sin",
+        "position": 6
+      },
+      {
+        "gloss": "and die",
+        "position": 7
+      },
+      {
+        "gloss": "by it",
+        "position": 8
+      },
+      {
+        "gloss": "because",
+        "position": 9
+      },
+      {
+        "gloss": "they profaned it",
+        "position": 10
+      },
+      {
+        "gloss": "I",
+        "position": 11
+      },
+      {
+        "gloss": "am Yahweh",
+        "position": 12
+      },
+      {
+        "gloss": "who makes them holy",
+        "position": 13
+      }
+    ],
+    "translation": "[And they shall keep|0] {([object|1])} [my charge|2], [and|3] [they shall|4] [not|3] [bear|4] [sin|6] [with regard to it|5] [and die|7] [by it|8], [because|9] [they profaned it|10]. [I|11] [am Yahweh|12], [who makes them holy|13]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "and they will keep",
+        "gloss": "And they shall keep",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HC/Vqq3cp",
@@ -26,7 +87,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +103,7 @@
           "existing": "xmr",
           "word": 1
         },
-        "gloss": "duty my",
+        "gloss": "my charge",
         "language": "he",
         "lemma": "מִשְׁמֶרֶת",
         "morph": "HNcfsc/Sp1cs",
@@ -74,7 +135,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "they will bear",
+        "gloss": "they shall bear",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqi3mp",
@@ -90,7 +151,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on it",
+        "gloss": "with regard to it",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp3ms",
@@ -122,7 +183,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "and they will die",
+        "gloss": "and die",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HC/Vqq3cp",
@@ -154,7 +215,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "because",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -170,7 +231,7 @@
           "existing": "7ll",
           "word": 0
         },
-        "gloss": "they will profane it",
+        "gloss": "they profaned it",
         "language": "he",
         "lemma": "חָלַל",
         "morph": "HVpi3mp/Sp3ms",
@@ -218,7 +279,7 @@
           "existing": "qdx",
           "word": 1
         },
-        "gloss": "who sets apart as holy them",
+        "gloss": "who makes them holy",
         "language": "he",
         "lemma": "קָדַשׁ",
         "morph": "HVprmsc/Sp3mp",

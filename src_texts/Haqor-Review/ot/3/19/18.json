@@ -1,6 +1,59 @@
 {
   "book": 3,
   "chapter": 19,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "not",
+        "position": 0
+      },
+      {
+        "gloss": "You shall take vengeance",
+        "position": 1
+      },
+      {
+        "gloss": "or",
+        "position": 2
+      },
+      {
+        "gloss": "bear a grudge against",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "the members of",
+        "position": 5
+      },
+      {
+        "gloss": "your people",
+        "position": 6
+      },
+      {
+        "gloss": "You shall love",
+        "position": 7
+      },
+      {
+        "gloss": "your neighbor",
+        "position": 8
+      },
+      {
+        "gloss": "as yourself",
+        "position": 9
+      },
+      {
+        "gloss": "I",
+        "position": 10
+      },
+      {
+        "gloss": "am Yahweh",
+        "position": 11
+      }
+    ],
+    "translation": "[You shall|1] [not|0] [take vengeance|1] [or|2] [bear a grudge against|3] {([object|4])} [the members of|5] [your people|6]. [You shall love|7] [your neighbor|8] [as yourself|9]. [I|10] [am Yahweh|11]."
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -26,7 +79,7 @@
           "existing": "nqm",
           "word": 0
         },
-        "gloss": "you will avenge yourself",
+        "gloss": "You shall take vengeance",
         "language": "he",
         "lemma": "נָקַם",
         "morph": "HVqi2ms",
@@ -42,7 +95,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "or",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -60,7 +113,7 @@
           },
           "word": 0
         },
-        "gloss": "you will keep",
+        "gloss": "bear a grudge against",
         "language": "he",
         "lemma": "נָטַר",
         "morph": "HVqi2ms",
@@ -76,7 +129,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -92,7 +145,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the sons of",
+        "gloss": "the members of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -108,7 +161,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people your",
+        "gloss": "your people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsc/Sp2ms",
@@ -124,7 +177,7 @@
           "existing": "2hb",
           "word": 0
         },
-        "gloss": "and you will love",
+        "gloss": "You shall love",
         "language": "he",
         "lemma": "אָהֵב",
         "morph": "HC/Vqq2ms",
@@ -140,7 +193,7 @@
           "existing": "r3h",
           "word": 1
         },
-        "gloss": "neighbor your",
+        "gloss": "your neighbor",
         "language": "he",
         "lemma": "רֵעַ",
         "morph": "HR/Ncmsc/Sp2ms",
@@ -156,7 +209,7 @@
           "existing": "k",
           "word": 1
         },
-        "gloss": "like yourself",
+        "gloss": "as yourself",
         "language": "he",
         "lemma": "כְּמוֹ",
         "morph": "HR/Sp2ms",

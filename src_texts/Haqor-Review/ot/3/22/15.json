@@ -1,6 +1,51 @@
 {
   "book": 3,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And not",
+        "position": 0
+      },
+      {
+        "gloss": "they shall profane",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the holy things of",
+        "position": 3
+      },
+      {
+        "gloss": "the sons of",
+        "position": 4
+      },
+      {
+        "gloss": "Israel",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "that which",
+        "position": 7
+      },
+      {
+        "gloss": "they raise",
+        "position": 8
+      },
+      {
+        "gloss": "to Yahweh",
+        "position": 9
+      }
+    ],
+    "translation": "[And|0] [they shall|1] [not|0] [profane|1] {([object|2])} [the holy things of|3] [the sons of|4] [Israel|5], {([object|6])} [that which|7] [they raise|8] [to Yahweh|9],"
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "And not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -26,7 +71,7 @@
           "existing": "7ll",
           "word": 0
         },
-        "gloss": "they will profane",
+        "gloss": "they shall profane",
         "language": "he",
         "lemma": "חָלַל",
         "morph": "HVpi3mp",
@@ -42,7 +87,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +119,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -106,7 +151,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +167,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that which",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -138,7 +183,7 @@
           "existing": "rwm",
           "word": 0
         },
-        "gloss": "they will lift up",
+        "gloss": "they raise",
         "language": "he",
         "lemma": "רוּם",
         "morph": "HVhi3mp",

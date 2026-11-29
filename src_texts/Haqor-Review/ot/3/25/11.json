@@ -1,6 +1,79 @@
 {
   "book": 3,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "A Jubilee",
+        "position": 0
+      },
+      {
+        "gloss": "it",
+        "position": 1
+      },
+      {
+        "gloss": "the year",
+        "position": 2
+      },
+      {
+        "gloss": "the fiftieth",
+        "position": 3
+      },
+      {
+        "gloss": "year",
+        "position": 4
+      },
+      {
+        "gloss": "shall be",
+        "position": 5
+      },
+      {
+        "gloss": "for you",
+        "position": 6
+      },
+      {
+        "gloss": "not",
+        "position": 7
+      },
+      {
+        "gloss": "You shall sow",
+        "position": 8
+      },
+      {
+        "gloss": "and not",
+        "position": 9
+      },
+      {
+        "gloss": "you shall reap",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "its self grown produce",
+        "position": 12
+      },
+      {
+        "gloss": "and not",
+        "position": 13
+      },
+      {
+        "gloss": "you shall gather",
+        "position": 14
+      },
+      {
+        "gloss": "object",
+        "position": 15
+      },
+      {
+        "gloss": "from its untrimmed vines",
+        "position": 16
+      }
+    ],
+    "translation": "[A Jubilee|0] [it|1] [shall be|5], [the year|2], [the fiftieth|3] [year|4], [for you|6]. [You shall|8] [not|7] [sow|8], [and|9] [you shall|10] [not|9] [reap|10] {([object|11])} [its self|12]-[grown produce|12], [and|13] [you shall|14] [not|13] [gather|14] {([object|15])} [from its untrimmed vines|16]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "ybl",
           "word": 7
         },
-        "gloss": "a jubilee",
+        "gloss": "A Jubilee",
         "language": "he",
         "lemma": "יוֹבֵל",
         "morph": "HNcmsa",
@@ -42,7 +115,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "the year of",
+        "gloss": "the year",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HNcfsc",
@@ -58,7 +131,7 @@
           "existing": "7mx",
           "word": 1
         },
-        "gloss": "the fifty",
+        "gloss": "the fiftieth",
         "language": "he",
         "lemma": "חֲמִשִּׁים",
         "morph": "HTd/Acbpa",
@@ -90,7 +163,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will be",
+        "gloss": "shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3fs",
@@ -106,7 +179,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to you",
+        "gloss": "for you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2mp",
@@ -138,7 +211,7 @@
           "existing": "zr3",
           "word": 1
         },
-        "gloss": "you will sow",
+        "gloss": "You shall sow",
         "language": "he",
         "lemma": "זָרַע",
         "morph": "HVqi2mp",
@@ -170,7 +243,7 @@
           "existing": "q9r",
           "word": 1
         },
-        "gloss": "you will harvest",
+        "gloss": "you shall reap",
         "language": "he",
         "lemma": "קָצַר",
         "morph": "HVqi2mp",
@@ -186,7 +259,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -204,7 +277,7 @@
           },
           "word": 2
         },
-        "gloss": "self-sown grain its",
+        "gloss": "its self grown produce",
         "language": "he",
         "lemma": "סָפִיחַ",
         "morph": "HNcmpc/Sp3fs",
@@ -236,7 +309,7 @@
           "existing": "b9r",
           "word": 0
         },
-        "gloss": "you will gather grapes",
+        "gloss": "you shall gather",
         "language": "he",
         "lemma": "בָּצַר",
         "morph": "HVqi2mp",
@@ -252,7 +325,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -268,7 +341,7 @@
           "existing": "nzr",
           "word": 0
         },
-        "gloss": "untrimmed vines its",
+        "gloss": "from its untrimmed vines",
         "language": "he",
         "lemma": "נָזִיר",
         "morph": "HNcmpc/Sp3fs",

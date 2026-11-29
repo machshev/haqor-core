@@ -1,6 +1,75 @@
 {
   "book": 3,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "fracture",
+        "position": 0
+      },
+      {
+        "gloss": "for",
+        "position": 1
+      },
+      {
+        "gloss": "fracture",
+        "position": 2
+      },
+      {
+        "gloss": "eye",
+        "position": 3
+      },
+      {
+        "gloss": "for",
+        "position": 4
+      },
+      {
+        "gloss": "eye",
+        "position": 5
+      },
+      {
+        "gloss": "tooth",
+        "position": 6
+      },
+      {
+        "gloss": "for",
+        "position": 7
+      },
+      {
+        "gloss": "tooth",
+        "position": 8
+      },
+      {
+        "gloss": "As",
+        "position": 9
+      },
+      {
+        "gloss": "he has inflicted",
+        "position": 10
+      },
+      {
+        "gloss": "an injury",
+        "position": 11
+      },
+      {
+        "gloss": "on another person",
+        "position": 12
+      },
+      {
+        "gloss": "so",
+        "position": 13
+      },
+      {
+        "gloss": "it shall be inflicted",
+        "position": 14
+      },
+      {
+        "gloss": "on him",
+        "position": 15
+      }
+    ],
+    "translation": "[fracture|0] [for|1] [fracture|2], [eye|3] [for|4] [eye|5], [tooth|6] [for|7] [tooth|8]. [As|9] [he has inflicted|10] [an injury|11] [on another person|12], [so|13] [it shall be inflicted|14] [on him|15]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "xbr",
           "word": 1
         },
-        "gloss": "a fracture",
+        "gloss": "fracture",
         "language": "he",
         "lemma": "שֶׁבֶר",
         "morph": "HNcmsa",
@@ -42,7 +111,7 @@
           "existing": "xbr",
           "word": 1
         },
-        "gloss": "a fracture",
+        "gloss": "fracture",
         "language": "he",
         "lemma": "שֶׁבֶר",
         "morph": "HNcmsa",
@@ -58,7 +127,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "an eye",
+        "gloss": "eye",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HNcbsa",
@@ -90,7 +159,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "an eye",
+        "gloss": "eye",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HNcbsa",
@@ -106,7 +175,7 @@
           "existing": "xnn",
           "word": 0
         },
-        "gloss": "a tooth",
+        "gloss": "tooth",
         "language": "he",
         "lemma": "שֵׁן",
         "morph": "HNcbsa",
@@ -138,7 +207,7 @@
           "existing": "xnn",
           "word": 0
         },
-        "gloss": "a tooth",
+        "gloss": "tooth",
         "language": "he",
         "lemma": "שֵׁן",
         "morph": "HNcbsa",
@@ -154,7 +223,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "just as",
+        "gloss": "As",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HR/Tr",
@@ -170,7 +239,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "he will make",
+        "gloss": "he has inflicted",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqi3ms",
@@ -188,7 +257,7 @@
           },
           "word": 0
         },
-        "gloss": "a blemish",
+        "gloss": "an injury",
         "language": "he",
         "lemma": "מוּם",
         "morph": "HNcmsa",
@@ -205,7 +274,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "on person",
+        "gloss": "on another person",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HRd/Ncmsa",
@@ -237,7 +306,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "it will be made",
+        "gloss": "it shall be inflicted",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVNi3ms",

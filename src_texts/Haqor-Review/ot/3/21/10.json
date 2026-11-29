@@ -1,6 +1,99 @@
 {
   "book": 3,
   "chapter": 21,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The priest",
+        "position": 0
+      },
+      {
+        "gloss": "high",
+        "position": 1
+      },
+      {
+        "gloss": "among his brothers",
+        "position": 2
+      },
+      {
+        "gloss": "the one",
+        "position": 3
+      },
+      {
+        "gloss": "was poured",
+        "position": 4
+      },
+      {
+        "gloss": "on",
+        "position": 5
+      },
+      {
+        "gloss": "whose head",
+        "position": 6
+      },
+      {
+        "gloss": "oil",
+        "position": 7
+      },
+      {
+        "gloss": "the anointing",
+        "position": 8
+      },
+      {
+        "gloss": "and whose was filled",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "hand",
+        "position": 11
+      },
+      {
+        "gloss": "to wear",
+        "position": 12
+      },
+      {
+        "gloss": "object",
+        "position": 13
+      },
+      {
+        "gloss": "the priestly garments",
+        "position": 14
+      },
+      {
+        "gloss": "object",
+        "position": 15
+      },
+      {
+        "gloss": "the hair of his head",
+        "position": 16
+      },
+      {
+        "gloss": "not",
+        "position": 17
+      },
+      {
+        "gloss": "shall let hang loose",
+        "position": 18
+      },
+      {
+        "gloss": "his garments",
+        "position": 19
+      },
+      {
+        "gloss": "not",
+        "position": 20
+      },
+      {
+        "gloss": "He shall tear",
+        "position": 21
+      }
+    ],
+    "translation": "[The|0] [high|1] [priest|0] [among his brothers|2], [the one|3] [on|5] [whose head|6] [the anointing|8] [oil|7] [was poured|4], [and whose|9] {([object|10])} [hand|11] [was filled|9] [to wear|12] {([object|13])} [the priestly garments|14], [shall|18] [not|17] [let|18] {([object|15])} [the hair of his head|16] [hang loose|18]. [He shall|21] [not|20] [tear|21] [his garments|19]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "khn",
           "word": 0
         },
-        "gloss": "and the priest",
+        "gloss": "The priest",
         "language": "he",
         "lemma": "כֹּהֵן",
         "morph": "HC/Td/Ncmsa",
@@ -26,7 +119,7 @@
           "existing": "gdl",
           "word": 0
         },
-        "gloss": "great",
+        "gloss": "high",
         "language": "he",
         "lemma": "גָּדוֹל",
         "morph": "HTd/Aamsa",
@@ -42,7 +135,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "more than brothers his",
+        "gloss": "among his brothers",
         "language": "he",
         "lemma": "אָח",
         "morph": "HR/Ncmpc/Sp3ms",
@@ -58,7 +151,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "whom",
+        "gloss": "the one",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -74,7 +167,7 @@
           "existing": "y9q",
           "word": 0
         },
-        "gloss": "it was poured",
+        "gloss": "was poured",
         "language": "he",
         "lemma": "יָצַק",
         "morph": "HVHi3ms",
@@ -106,7 +199,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "head his",
+        "gloss": "whose head",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HNcmsc/Sp3ms",
@@ -122,7 +215,7 @@
           "existing": "xmn",
           "word": 0
         },
-        "gloss": "the oil of",
+        "gloss": "oil",
         "language": "he",
         "lemma": "שֶׁמֶן",
         "morph": "HNcmsc",
@@ -138,7 +231,7 @@
           "existing": "mx7",
           "word": 2
         },
-        "gloss": "anointing",
+        "gloss": "the anointing",
         "language": "he",
         "lemma": "מִשְׁחָה",
         "morph": "HTd/Ncfsa",
@@ -154,7 +247,7 @@
           "existing": "ml2",
           "word": 0
         },
-        "gloss": "and he has filled",
+        "gloss": "and whose was filled",
         "language": "he",
         "lemma": "מָלֵא",
         "morph": "HC/Vpq3ms",
@@ -170,7 +263,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -186,7 +279,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand his",
+        "gloss": "hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp3ms",
@@ -218,7 +311,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -234,7 +327,7 @@
           "existing": "bgd",
           "word": 0
         },
-        "gloss": "the garments",
+        "gloss": "the priestly garments",
         "language": "he",
         "lemma": "בֶּגֶד",
         "morph": "HTd/Ncmpa",
@@ -250,7 +343,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -266,7 +359,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "head his",
+        "gloss": "the hair of his head",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HNcmsc/Sp3ms",
@@ -298,7 +391,7 @@
           "existing": "pr3",
           "word": 0
         },
-        "gloss": "he will let loose",
+        "gloss": "shall let hang loose",
         "language": "he",
         "lemma": "פָּרַע",
         "morph": "HVqi3ms",
@@ -314,7 +407,7 @@
           "existing": "bgd",
           "word": 0
         },
-        "gloss": "and garments his",
+        "gloss": "his garments",
         "language": "he",
         "lemma": "בֶּגֶד",
         "morph": "HC/Ncmpc/Sp3ms",
@@ -348,7 +441,7 @@
           },
           "word": 0
         },
-        "gloss": "he will tear",
+        "gloss": "He shall tear",
         "language": "he",
         "lemma": "פָּרַם",
         "morph": "HVqi3ms",

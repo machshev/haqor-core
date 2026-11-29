@@ -1,6 +1,43 @@
 {
   "book": 3,
   "chapter": 19,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "not",
+        "position": 0
+      },
+      {
+        "gloss": "You shall steal",
+        "position": 1
+      },
+      {
+        "gloss": "nor",
+        "position": 2
+      },
+      {
+        "gloss": "deal falsely",
+        "position": 3
+      },
+      {
+        "gloss": "nor",
+        "position": 4
+      },
+      {
+        "gloss": "lie",
+        "position": 5
+      },
+      {
+        "gloss": "to one",
+        "position": 6
+      },
+      {
+        "gloss": "another",
+        "position": 7
+      }
+    ],
+    "translation": "[You shall|1] [not|0] [steal|1], [nor|2] [deal falsely|3], [nor|4] [lie|5] [to one|6] [another|7]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -26,7 +63,7 @@
           "existing": "gnb",
           "word": 0
         },
-        "gloss": "you will steal",
+        "gloss": "You shall steal",
         "language": "he",
         "lemma": "גָּנַב",
         "morph": "HVqi2mp",
@@ -42,7 +79,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "nor",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -58,7 +95,7 @@
           "existing": "k7x",
           "word": 0
         },
-        "gloss": "you will deceive",
+        "gloss": "deal falsely",
         "language": "he",
         "lemma": "כָּחַשׁ",
         "morph": "HVpi2mp",
@@ -74,7 +111,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "nor",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -90,7 +127,7 @@
           "existing": "xqr",
           "word": 1
         },
-        "gloss": "you will deal falsely",
+        "gloss": "lie",
         "language": "he",
         "lemma": "שָׁקַר",
         "morph": "HVpi2mp",
@@ -106,7 +143,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "anyone",
+        "gloss": "to one",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -124,7 +161,7 @@
           },
           "word": 1
         },
-        "gloss": "with fellow citizen his",
+        "gloss": "another",
         "language": "he",
         "lemma": "עָמִית",
         "morph": "HR/Ncmsc/Sp3ms",

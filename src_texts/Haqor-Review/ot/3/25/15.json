@@ -1,6 +1,59 @@
 {
   "book": 3,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "According to the number of",
+        "position": 0
+      },
+      {
+        "gloss": "years",
+        "position": 1
+      },
+      {
+        "gloss": "after",
+        "position": 2
+      },
+      {
+        "gloss": "the Jubilee",
+        "position": 3
+      },
+      {
+        "gloss": "you shall buy",
+        "position": 4
+      },
+      {
+        "gloss": "from",
+        "position": 5
+      },
+      {
+        "gloss": "your fellow",
+        "position": 6
+      },
+      {
+        "gloss": "According to the number of",
+        "position": 7
+      },
+      {
+        "gloss": "years of",
+        "position": 8
+      },
+      {
+        "gloss": "crops",
+        "position": 9
+      },
+      {
+        "gloss": "he shall sell",
+        "position": 10
+      },
+      {
+        "gloss": "to you",
+        "position": 11
+      }
+    ],
+    "translation": "[According to the number of|0] [years|1] [after|2] [the Jubilee|3] [you shall buy|4] [from|5] [your fellow|6]. [According to the number of|7] [years of|8] [crops|9] [he shall sell|10] [to you|11]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "spr",
           "word": 2
         },
-        "gloss": "by the number of",
+        "gloss": "According to the number of",
         "language": "he",
         "lemma": "מִסְפָּר",
         "morph": "HR/Ncmsc",
@@ -58,7 +111,7 @@
           "existing": "ybl",
           "word": 7
         },
-        "gloss": "the jubilee",
+        "gloss": "the Jubilee",
         "language": "he",
         "lemma": "יוֹבֵל",
         "morph": "HTd/Ncmsa",
@@ -74,7 +127,7 @@
           "existing": "qnh",
           "word": 0
         },
-        "gloss": "you will buy",
+        "gloss": "you shall buy",
         "language": "he",
         "lemma": "קָנָה",
         "morph": "HVqi2ms",
@@ -90,7 +143,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "from with",
+        "gloss": "from",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR/R",
@@ -108,7 +161,7 @@
           },
           "word": 1
         },
-        "gloss": "fellow citizen your",
+        "gloss": "your fellow",
         "language": "he",
         "lemma": "עָמִית",
         "morph": "HNcmsc/Sp2ms",
@@ -124,7 +177,7 @@
           "existing": "spr",
           "word": 2
         },
-        "gloss": "by the number of",
+        "gloss": "According to the number of",
         "language": "he",
         "lemma": "מִסְפָּר",
         "morph": "HR/Ncmsc",
@@ -140,7 +193,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "the years of",
+        "gloss": "years of",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HAcmdc",
@@ -156,7 +209,7 @@
           "existing": "bw2",
           "word": 1
         },
-        "gloss": "produce",
+        "gloss": "crops",
         "language": "he",
         "lemma": "תְּבוּאָה",
         "morph": "HNcfpa",
@@ -172,7 +225,7 @@
           "existing": "mkr",
           "word": 0
         },
-        "gloss": "he will sell it",
+        "gloss": "he shall sell",
         "language": "he",
         "lemma": "מָכַר",
         "morph": "HVqi3ms",

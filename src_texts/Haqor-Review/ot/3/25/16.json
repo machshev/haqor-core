@@ -1,6 +1,75 @@
 {
   "book": 3,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In proportion to",
+        "position": 0
+      },
+      {
+        "gloss": "the greater number of",
+        "position": 1
+      },
+      {
+        "gloss": "years",
+        "position": 2
+      },
+      {
+        "gloss": "you shall raise",
+        "position": 3
+      },
+      {
+        "gloss": "the price",
+        "position": 4
+      },
+      {
+        "gloss": "and in proportion to",
+        "position": 5
+      },
+      {
+        "gloss": "the smaller number of",
+        "position": 6
+      },
+      {
+        "gloss": "years",
+        "position": 7
+      },
+      {
+        "gloss": "you shall lower",
+        "position": 8
+      },
+      {
+        "gloss": "the price",
+        "position": 9
+      },
+      {
+        "gloss": "For",
+        "position": 10
+      },
+      {
+        "gloss": "a number",
+        "position": 11
+      },
+      {
+        "gloss": "of harvests",
+        "position": 12
+      },
+      {
+        "gloss": "he",
+        "position": 13
+      },
+      {
+        "gloss": "sells",
+        "position": 14
+      },
+      {
+        "gloss": "you",
+        "position": 15
+      }
+    ],
+    "translation": "[In proportion to|0] [the greater number of|1] [years|2], [you shall raise|3] [the price|4], [and in proportion to|5] [the smaller number of|6] [years|7], [you shall lower|8] [the price|9]. [For|10] [he|13] [sells|14] [you|15] [a number|11] [of harvests|12]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "ph",
           "word": 0
         },
-        "gloss": "to the mouth of",
+        "gloss": "In proportion to",
         "language": "he",
         "lemma": "פֶּה",
         "morph": "HR/Ncmsc",
@@ -26,7 +95,7 @@
           "existing": "rbb",
           "word": 2
         },
-        "gloss": "the abundance of",
+        "gloss": "the greater number of",
         "language": "he",
         "lemma": "רֹב",
         "morph": "HNcbsc",
@@ -42,7 +111,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "the years",
+        "gloss": "years",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HTd/Ncfpa",
@@ -58,7 +127,7 @@
           "existing": "rbh",
           "word": 0
         },
-        "gloss": "you will increase",
+        "gloss": "you shall raise",
         "language": "he",
         "lemma": "רָבָה",
         "morph": "HVhi2ms",
@@ -74,7 +143,7 @@
           "existing": "qnh",
           "word": 3
         },
-        "gloss": "purchase price its",
+        "gloss": "the price",
         "language": "he",
         "lemma": "מִקְנָה",
         "morph": "HNcfsc/Sp3ms",
@@ -90,7 +159,7 @@
           "existing": "ph",
           "word": 0
         },
-        "gloss": "and to the mouth of",
+        "gloss": "and in proportion to",
         "language": "he",
         "lemma": "פֶּה",
         "morph": "HC/R/Ncmsc",
@@ -106,7 +175,7 @@
           "existing": "m36",
           "word": 1
         },
-        "gloss": "the being small of",
+        "gloss": "the smaller number of",
         "language": "he",
         "lemma": "מָעַט",
         "morph": "HVqc",
@@ -122,7 +191,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "the years",
+        "gloss": "years",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HTd/Ncfpa",
@@ -138,7 +207,7 @@
           "existing": "m36",
           "word": 1
         },
-        "gloss": "you will make small",
+        "gloss": "you shall lower",
         "language": "he",
         "lemma": "מָעַט",
         "morph": "HVhi2ms",
@@ -154,7 +223,7 @@
           "existing": "qnh",
           "word": 3
         },
-        "gloss": "purchase price its",
+        "gloss": "the price",
         "language": "he",
         "lemma": "מִקְנָה",
         "morph": "HNcfsc/Sp3ms",
@@ -170,7 +239,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -186,7 +255,7 @@
           "existing": "spr",
           "word": 2
         },
-        "gloss": "the number of",
+        "gloss": "a number",
         "language": "he",
         "lemma": "מִסְפָּר",
         "morph": "HNcmsc",
@@ -202,7 +271,7 @@
           "existing": "bw2",
           "word": 1
         },
-        "gloss": "produce",
+        "gloss": "of harvests",
         "language": "he",
         "lemma": "תְּבוּאָה",
         "morph": "HNcfpa",
@@ -234,7 +303,7 @@
           "existing": "mkr",
           "word": 0
         },
-        "gloss": "is selling",
+        "gloss": "sells",
         "language": "he",
         "lemma": "מָכַר",
         "morph": "HVqrmsa",
@@ -250,7 +319,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to you",
+        "gloss": "you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2fs",

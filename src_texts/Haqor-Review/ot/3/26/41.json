@@ -1,6 +1,83 @@
 {
   "book": 3,
   "chapter": 26,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "also",
+        "position": 0
+      },
+      {
+        "gloss": "I",
+        "position": 1
+      },
+      {
+        "gloss": "I walked",
+        "position": 2
+      },
+      {
+        "gloss": "with them",
+        "position": 3
+      },
+      {
+        "gloss": "in hostility",
+        "position": 4
+      },
+      {
+        "gloss": "and brought",
+        "position": 5
+      },
+      {
+        "gloss": "them",
+        "position": 6
+      },
+      {
+        "gloss": "into the land of",
+        "position": 7
+      },
+      {
+        "gloss": "their enemies",
+        "position": 8
+      },
+      {
+        "gloss": "if",
+        "position": 9
+      },
+      {
+        "gloss": "then",
+        "position": 10
+      },
+      {
+        "gloss": "is humbled",
+        "position": 11
+      },
+      {
+        "gloss": "their heart",
+        "position": 12
+      },
+      {
+        "gloss": "uncircumcised",
+        "position": 13
+      },
+      {
+        "gloss": "and",
+        "position": 14
+      },
+      {
+        "gloss": "they accept",
+        "position": 15
+      },
+      {
+        "gloss": "object",
+        "position": 16
+      },
+      {
+        "gloss": "their iniquity",
+        "position": 17
+      }
+    ],
+    "translation": "([I|1] [also|0], [I walked|2] [with them|3] [in hostility|4] [and brought|5] [them|6] [into the land of|7] [their enemies|8])—[if|9] [then|10] [their|12] [uncircumcised|13] [heart|12] [is humbled|11], [and|14] [they accept|15] {([object|16])} [their iniquity|17],"
+  },
   "source": "ot",
   "verse": 41,
   "words": [
@@ -42,7 +119,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "I will walk",
+        "gloss": "I walked",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqi1cs",
@@ -76,7 +153,7 @@
           },
           "word": 3
         },
-        "gloss": "in contrariness",
+        "gloss": "in hostility",
         "language": "he",
         "lemma": "קְרִי",
         "morph": "HR/Ncmsa",
@@ -92,7 +169,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and I will bring",
+        "gloss": "and brought",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vhq1cs",
@@ -108,7 +185,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← them",
+        "gloss": "them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",
@@ -124,7 +201,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "in the land of",
+        "gloss": "into the land of",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HR/Ncbsc",
@@ -140,7 +217,7 @@
           "existing": "2yb",
           "word": 0
         },
-        "gloss": "enemies their",
+        "gloss": "their enemies",
         "language": "he",
         "lemma": "אָיַב",
         "morph": "HVqrmpc/Sp3mp",
@@ -156,7 +233,7 @@
           "existing": "2w",
           "word": 0
         },
-        "gloss": "or",
+        "gloss": "if",
         "language": "he",
         "lemma": "אוֹ",
         "morph": "HC",
@@ -188,7 +265,7 @@
           "existing": "kn3",
           "word": 0
         },
-        "gloss": "it will humble itself",
+        "gloss": "is humbled",
         "language": "he",
         "lemma": "כָּנַע",
         "morph": "HVNi3ms",
@@ -204,7 +281,7 @@
           "existing": "lbb",
           "word": 1
         },
-        "gloss": "heart their",
+        "gloss": "their heart",
         "language": "he",
         "lemma": "לֵבָב",
         "morph": "HNcmsc/Sp3mp",
@@ -236,7 +313,7 @@
           "existing": "2z",
           "word": 0
         },
-        "gloss": "and then",
+        "gloss": "and",
         "language": "he",
         "lemma": "אָז",
         "morph": "HC/D",
@@ -252,7 +329,7 @@
           "existing": "r9h",
           "word": 0
         },
-        "gloss": "they will accept",
+        "gloss": "they accept",
         "language": "he",
         "lemma": "רָצָה",
         "morph": "HVqi3mp",
@@ -268,7 +345,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -284,7 +361,7 @@
           "existing": "3wh",
           "word": 0
         },
-        "gloss": "iniquity their",
+        "gloss": "their iniquity",
         "language": "he",
         "lemma": "עָוֺן",
         "morph": "HNcbsc/Sp3mp",

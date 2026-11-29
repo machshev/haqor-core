@@ -1,6 +1,75 @@
 {
   "book": 3,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The houses of",
+        "position": 0
+      },
+      {
+        "gloss": "villages",
+        "position": 1
+      },
+      {
+        "gloss": "which",
+        "position": 2
+      },
+      {
+        "gloss": "have no",
+        "position": 3
+      },
+      {
+        "gloss": "of their own",
+        "position": 4
+      },
+      {
+        "gloss": "wall",
+        "position": 5
+      },
+      {
+        "gloss": "surrounding",
+        "position": 6
+      },
+      {
+        "gloss": "as",
+        "position": 7
+      },
+      {
+        "gloss": "the fields of",
+        "position": 8
+      },
+      {
+        "gloss": "the land",
+        "position": 9
+      },
+      {
+        "gloss": "shall be counted",
+        "position": 10
+      },
+      {
+        "gloss": "A right of redemption",
+        "position": 11
+      },
+      {
+        "gloss": "shall apply",
+        "position": 12
+      },
+      {
+        "gloss": "to such a house",
+        "position": 13
+      },
+      {
+        "gloss": "and at the Jubilee",
+        "position": 14
+      },
+      {
+        "gloss": "it shall be released",
+        "position": 15
+      }
+    ],
+    "translation": "[The houses of|0] [villages|1] [which|2] [have no|3] [surrounding|6] [wall|5] [of their own|4] [shall be counted|10] [as|7] [the fields of|8] [the land|9]. [A right of redemption|11] [shall apply|12] [to such a house|13], [and at the Jubilee|14] [it shall be released|15]."
+  },
   "source": "ot",
   "verse": 31,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "and the houses of",
+        "gloss": "The houses of",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HC/Ncmpc",
@@ -26,7 +95,7 @@
           "existing": "79r",
           "word": 0
         },
-        "gloss": "the villages",
+        "gloss": "villages",
         "language": "he",
         "lemma": "חָצֵר",
         "morph": "HTd/Ncbpa",
@@ -58,7 +127,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "have no",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HTn",
@@ -74,7 +143,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "belongs to them",
+        "gloss": "of their own",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3mp",
@@ -90,7 +159,7 @@
           "existing": "7mh",
           "word": 0
         },
-        "gloss": "a wall",
+        "gloss": "wall",
         "language": "he",
         "lemma": "חוֹמָה",
         "morph": "HNcfsa",
@@ -106,7 +175,7 @@
           "existing": "sbb",
           "word": 0
         },
-        "gloss": "round about",
+        "gloss": "surrounding",
         "language": "he",
         "lemma": "סָבִיב",
         "morph": "HNcbsa",
@@ -122,7 +191,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "as",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -138,7 +207,7 @@
           "existing": "cdh",
           "word": 0
         },
-        "gloss": "the field of",
+        "gloss": "the fields of",
         "language": "he",
         "lemma": "שָׂדֶה",
         "morph": "HNcmsc",
@@ -170,7 +239,7 @@
           "existing": "7xb",
           "word": 0
         },
-        "gloss": "it will be reckoned",
+        "gloss": "shall be counted",
         "language": "he",
         "lemma": "חָשַׁב",
         "morph": "HVNi3ms",
@@ -186,7 +255,7 @@
           "existing": "g2l",
           "word": 1
         },
-        "gloss": "a right of redemption",
+        "gloss": "A right of redemption",
         "language": "he",
         "lemma": "גְּאֻלָּה",
         "morph": "HNcfsa",
@@ -202,7 +271,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will belong",
+        "gloss": "shall apply",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3fs",
@@ -218,7 +287,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to it",
+        "gloss": "to such a house",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -234,7 +303,7 @@
           "existing": "ybl",
           "word": 7
         },
-        "gloss": "and in the jubilee",
+        "gloss": "and at the Jubilee",
         "language": "he",
         "lemma": "יוֹבֵל",
         "morph": "HC/Rd/Ncmsa",
@@ -250,7 +319,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "it will go out",
+        "gloss": "it shall be released",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HVqi3ms",

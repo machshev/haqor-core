@@ -1,6 +1,51 @@
 {
   "book": 3,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "object",
+        "position": 0
+      },
+      {
+        "gloss": "Your silver",
+        "position": 1
+      },
+      {
+        "gloss": "not",
+        "position": 2
+      },
+      {
+        "gloss": "you shall give",
+        "position": 3
+      },
+      {
+        "gloss": "to him",
+        "position": 4
+      },
+      {
+        "gloss": "with interest",
+        "position": 5
+      },
+      {
+        "gloss": "and for profit",
+        "position": 6
+      },
+      {
+        "gloss": "not",
+        "position": 7
+      },
+      {
+        "gloss": "you shall give",
+        "position": 8
+      },
+      {
+        "gloss": "your food",
+        "position": 9
+      }
+    ],
+    "translation": "{([object|0])} [Your silver|1] [you shall|3] [not|2] [give|3] [to him|4] [with interest|5], [and for profit|6] [you shall|8] [not|7] [give|8] [your food|9]."
+  },
   "source": "ot",
   "verse": 37,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -26,7 +71,7 @@
           "existing": "ksp",
           "word": 0
         },
-        "gloss": "silver your",
+        "gloss": "Your silver",
         "language": "he",
         "lemma": "כֶּסֶף",
         "morph": "HNcmsc/Sp2ms",
@@ -58,7 +103,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "you will give",
+        "gloss": "you shall give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqi2ms",
@@ -90,7 +135,7 @@
           "existing": "nxk",
           "word": 2
         },
-        "gloss": "for interest",
+        "gloss": "with interest",
         "language": "he",
         "lemma": "נֶשֶׁךְ",
         "morph": "HR/Ncmsa",
@@ -138,7 +183,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "you will give",
+        "gloss": "you shall give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqi2ms",
@@ -154,7 +199,7 @@
           "existing": "2kl",
           "word": 1
         },
-        "gloss": "food your",
+        "gloss": "your food",
         "language": "he",
         "lemma": "אֹכֶל",
         "morph": "HNcmsc/Sp2ms",

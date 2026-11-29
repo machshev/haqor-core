@@ -1,6 +1,67 @@
 {
   "book": 3,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "a priest",
+        "position": 0
+      },
+      {
+        "gloss": "When",
+        "position": 1
+      },
+      {
+        "gloss": "buys",
+        "position": 2
+      },
+      {
+        "gloss": "a person",
+        "position": 3
+      },
+      {
+        "gloss": "as property",
+        "position": 4
+      },
+      {
+        "gloss": "with his silver",
+        "position": 5
+      },
+      {
+        "gloss": "that person",
+        "position": 6
+      },
+      {
+        "gloss": "may eat",
+        "position": 7
+      },
+      {
+        "gloss": "of it",
+        "position": 8
+      },
+      {
+        "gloss": "Those born in",
+        "position": 9
+      },
+      {
+        "gloss": "his household",
+        "position": 10
+      },
+      {
+        "gloss": "they too",
+        "position": 11
+      },
+      {
+        "gloss": "may eat",
+        "position": 12
+      },
+      {
+        "gloss": "his food",
+        "position": 13
+      }
+    ],
+    "translation": "[When|1] [a priest|0] [buys|2] [a person|3] [as property|4] [with his silver|5], [that person|6] [may eat|7] [of it|8]. [Those born in|9] [his household|10], [they too|11] [may eat|12] [his food|13]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "khn",
           "word": 0
         },
-        "gloss": "and a priest",
+        "gloss": "a priest",
         "language": "he",
         "lemma": "כֹּהֵן",
         "morph": "HC/Ncmsa",
@@ -26,7 +87,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "When",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -42,7 +103,7 @@
           "existing": "qnh",
           "word": 0
         },
-        "gloss": "he will acquire",
+        "gloss": "buys",
         "language": "he",
         "lemma": "קָנָה",
         "morph": "HVqi3ms",
@@ -74,7 +135,7 @@
           "existing": "qnh",
           "word": 4
         },
-        "gloss": "the acquisition of",
+        "gloss": "as property",
         "language": "he",
         "lemma": "קִנְיָן",
         "morph": "HNcmsc",
@@ -90,7 +151,7 @@
           "existing": "ksp",
           "word": 0
         },
-        "gloss": "money his",
+        "gloss": "with his silver",
         "language": "he",
         "lemma": "כֶּסֶף",
         "morph": "HNcmsc/Sp3ms",
@@ -106,7 +167,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he",
+        "gloss": "that person",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -122,7 +183,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "he will eat",
+        "gloss": "may eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi3ms",
@@ -138,7 +199,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "in it",
+        "gloss": "of it",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3ms",
@@ -154,7 +215,7 @@
           "existing": "yld",
           "word": 4
         },
-        "gloss": "and the one born of",
+        "gloss": "Those born in",
         "language": "he",
         "lemma": "יָלִיד",
         "morph": "HC/Ncmsc",
@@ -170,7 +231,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "household his",
+        "gloss": "his household",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc/Sp3ms",
@@ -186,7 +247,7 @@
           "existing": "hw2",
           "word": 2
         },
-        "gloss": "they",
+        "gloss": "they too",
         "language": "he",
         "lemma": "הֵם",
         "morph": "HPp3mp",
@@ -202,7 +263,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "they will eat",
+        "gloss": "may eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi3mp",
@@ -218,7 +279,7 @@
           "existing": "l7m",
           "word": 0
         },
-        "gloss": "in food his",
+        "gloss": "his food",
         "language": "he",
         "lemma": "לֶחֶם",
         "morph": "HR/Ncbsc/Sp3ms",

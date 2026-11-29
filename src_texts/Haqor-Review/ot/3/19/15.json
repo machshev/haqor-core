@@ -1,6 +1,71 @@
 {
   "book": 3,
   "chapter": 19,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "not",
+        "position": 0
+      },
+      {
+        "gloss": "You shall commit",
+        "position": 1
+      },
+      {
+        "gloss": "injustice",
+        "position": 2
+      },
+      {
+        "gloss": "in judgment",
+        "position": 3
+      },
+      {
+        "gloss": "not",
+        "position": 4
+      },
+      {
+        "gloss": "You shall favor",
+        "position": 5
+      },
+      {
+        "gloss": "the person of",
+        "position": 6
+      },
+      {
+        "gloss": "the poor",
+        "position": 7
+      },
+      {
+        "gloss": "or",
+        "position": 8
+      },
+      {
+        "gloss": "defer to",
+        "position": 9
+      },
+      {
+        "gloss": "the person of",
+        "position": 10
+      },
+      {
+        "gloss": "the great",
+        "position": 11
+      },
+      {
+        "gloss": "With justice",
+        "position": 12
+      },
+      {
+        "gloss": "you shall judge",
+        "position": 13
+      },
+      {
+        "gloss": "your neighbor",
+        "position": 14
+      }
+    ],
+    "translation": "[You shall|1] [not|0] [commit|1] [injustice|2] [in judgment|3]. [You shall|5] [not|4] [favor|5] [the person of|6] [the poor|7] [or|8] [defer to|9] [the person of|10] [the great|11]. [With justice|12] [you shall judge|13] [your neighbor|14]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -26,7 +91,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "you will do",
+        "gloss": "You shall commit",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqi2mp",
@@ -90,7 +155,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "you will lift up",
+        "gloss": "You shall favor",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqi2ms",
@@ -106,7 +171,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "the face of",
+        "gloss": "the person of",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HNcbpc",
@@ -122,7 +187,7 @@
           "existing": "dll",
           "word": 0
         },
-        "gloss": "a poor person",
+        "gloss": "the poor",
         "language": "he",
         "lemma": "דַּל",
         "morph": "HAamsa",
@@ -138,7 +203,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "or",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -154,7 +219,7 @@
           "existing": "hdr",
           "word": 1
         },
-        "gloss": "you will honor",
+        "gloss": "defer to",
         "language": "he",
         "lemma": "הָדַר",
         "morph": "HVqi2ms",
@@ -170,7 +235,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "the face of",
+        "gloss": "the person of",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HNcbpc",
@@ -186,7 +251,7 @@
           "existing": "gdl",
           "word": 0
         },
-        "gloss": "a great person",
+        "gloss": "the great",
         "language": "he",
         "lemma": "גָּדוֹל",
         "morph": "HAamsa",
@@ -202,7 +267,7 @@
           "existing": "9dq",
           "word": 2
         },
-        "gloss": "in righteousness",
+        "gloss": "With justice",
         "language": "he",
         "lemma": "צֶדֶק",
         "morph": "HR/Ncmsa",
@@ -218,7 +283,7 @@
           "existing": "xp6",
           "word": 1
         },
-        "gloss": "you will judge",
+        "gloss": "you shall judge",
         "language": "he",
         "lemma": "שָׁפַט",
         "morph": "HVqi2ms",
@@ -236,7 +301,7 @@
           },
           "word": 1
         },
-        "gloss": "fellow citizen your",
+        "gloss": "your neighbor",
         "language": "he",
         "lemma": "עָמִית",
         "morph": "HNcmsc/Sp2ms",

@@ -1,6 +1,55 @@
 {
   "book": 3,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Six",
+        "position": 0
+      },
+      {
+        "gloss": "years",
+        "position": 1
+      },
+      {
+        "gloss": "you shall sow",
+        "position": 2
+      },
+      {
+        "gloss": "your field",
+        "position": 3
+      },
+      {
+        "gloss": "and six",
+        "position": 4
+      },
+      {
+        "gloss": "years",
+        "position": 5
+      },
+      {
+        "gloss": "you shall prune",
+        "position": 6
+      },
+      {
+        "gloss": "your vineyard",
+        "position": 7
+      },
+      {
+        "gloss": "and you shall gather",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "its produce",
+        "position": 10
+      }
+    ],
+    "translation": "[Six|0] [years|1] [you shall sow|2] [your field|3], [and six|4] [years|5] [you shall prune|6] [your vineyard|7], [and you shall gather|8] {([object|9])} [its produce|10]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "xx",
           "word": 0
         },
-        "gloss": "six",
+        "gloss": "Six",
         "language": "he",
         "lemma": "שֵׁשׁ",
         "morph": "HAcfsa",
@@ -42,7 +91,7 @@
           "existing": "zr3",
           "word": 1
         },
-        "gloss": "you will sow",
+        "gloss": "you shall sow",
         "language": "he",
         "lemma": "זָרַע",
         "morph": "HVqi2ms",
@@ -58,7 +107,7 @@
           "existing": "cdh",
           "word": 0
         },
-        "gloss": "field your",
+        "gloss": "your field",
         "language": "he",
         "lemma": "שָׂדֶה",
         "morph": "HNcmsc/Sp2ms",
@@ -106,7 +155,7 @@
           "existing": "zmr",
           "word": 8
         },
-        "gloss": "you will prune",
+        "gloss": "you shall prune",
         "language": "he",
         "lemma": "זָמַר",
         "morph": "HVqi2ms",
@@ -122,7 +171,7 @@
           "existing": "krm",
           "word": 0
         },
-        "gloss": "vineyard your",
+        "gloss": "your vineyard",
         "language": "he",
         "lemma": "כֶּרֶם",
         "morph": "HNcbsc/Sp2ms",
@@ -138,7 +187,7 @@
           "existing": "2sp",
           "word": 0
         },
-        "gloss": "and you will gather",
+        "gloss": "and you shall gather",
         "language": "he",
         "lemma": "אָסַף",
         "morph": "HC/Vqq2ms",
@@ -154,7 +203,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -170,7 +219,7 @@
           "existing": "bw2",
           "word": 1
         },
-        "gloss": "produce its",
+        "gloss": "its produce",
         "language": "he",
         "lemma": "תְּבוּאָה",
         "morph": "HNcfsc/Sp3fs",

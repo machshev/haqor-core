@@ -1,6 +1,47 @@
 {
   "book": 3,
   "chapter": 26,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "will lay waste",
+        "position": 0
+      },
+      {
+        "gloss": "I myself",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the land",
+        "position": 3
+      },
+      {
+        "gloss": "will be appalled",
+        "position": 4
+      },
+      {
+        "gloss": "at it",
+        "position": 5
+      },
+      {
+        "gloss": "Your enemies",
+        "position": 6
+      },
+      {
+        "gloss": "who settle",
+        "position": 7
+      },
+      {
+        "gloss": "in it",
+        "position": 8
+      }
+    ],
+    "translation": "[I myself|1] [will lay|0] {([object|2])} [the land|3] [waste|0]. [Your enemies|6] [who settle|7] [in it|8] [will be appalled|4] [at it|5]."
+  },
   "source": "ot",
   "verse": 32,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "xmm",
           "word": 0
         },
-        "gloss": "and I will devastate",
+        "gloss": "will lay waste",
         "language": "he",
         "lemma": "שָׁמֵם",
         "morph": "HC/Vhq1cs",
@@ -26,7 +67,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "I",
+        "gloss": "I myself",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HPp1cs",
@@ -42,7 +83,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +115,7 @@
           "existing": "xmm",
           "word": 0
         },
-        "gloss": "and they will be appalled",
+        "gloss": "will be appalled",
         "language": "he",
         "lemma": "שָׁמֵם",
         "morph": "HC/Vqq3cp",
@@ -90,7 +131,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on it",
+        "gloss": "at it",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp3fs",
@@ -106,7 +147,7 @@
           "existing": "2yb",
           "word": 0
         },
-        "gloss": "enemies your",
+        "gloss": "Your enemies",
         "language": "he",
         "lemma": "אָיַב",
         "morph": "HVqrmpc/Sp2mp",
@@ -122,7 +163,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "who dwell",
+        "gloss": "who settle",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HTd/Vqrmpa",

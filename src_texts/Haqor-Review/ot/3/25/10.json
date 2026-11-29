@@ -1,6 +1,99 @@
 {
   "book": 3,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you shall consecrate",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the year",
+        "position": 2
+      },
+      {
+        "gloss": "the fiftieth",
+        "position": 3
+      },
+      {
+        "gloss": "year",
+        "position": 4
+      },
+      {
+        "gloss": "and you shall proclaim",
+        "position": 5
+      },
+      {
+        "gloss": "liberty",
+        "position": 6
+      },
+      {
+        "gloss": "in the land",
+        "position": 7
+      },
+      {
+        "gloss": "to all",
+        "position": 8
+      },
+      {
+        "gloss": "its inhabitants",
+        "position": 9
+      },
+      {
+        "gloss": "a jubilee",
+        "position": 10
+      },
+      {
+        "gloss": "It",
+        "position": 11
+      },
+      {
+        "gloss": "shall be",
+        "position": 12
+      },
+      {
+        "gloss": "for you",
+        "position": 13
+      },
+      {
+        "gloss": "and you shall return",
+        "position": 14
+      },
+      {
+        "gloss": "each",
+        "position": 15
+      },
+      {
+        "gloss": "to",
+        "position": 16
+      },
+      {
+        "gloss": "his possession",
+        "position": 17
+      },
+      {
+        "gloss": "and each",
+        "position": 18
+      },
+      {
+        "gloss": "to",
+        "position": 19
+      },
+      {
+        "gloss": "his family",
+        "position": 20
+      },
+      {
+        "gloss": "you shall return",
+        "position": 21
+      }
+    ],
+    "translation": "[And you shall consecrate|0] {([object|1])} [the year|2], [the fiftieth|3] [year|4], [and you shall proclaim|5] [liberty|6] [in the land|7] [to all|8] [its inhabitants|9]. [It|11] [shall be|12] [a jubilee|10] [for you|13], [and you shall return|14], [each|15] [to|16] [his possession|17], [and each|18] [to|19] [his family|20] [you shall return|21]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "qdx",
           "word": 1
         },
-        "gloss": "and you will set apart as holy",
+        "gloss": "And you shall consecrate",
         "language": "he",
         "lemma": "קָדַשׁ",
         "morph": "HC/Vpq2mp",
@@ -26,7 +119,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +135,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "the year of",
+        "gloss": "the year",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HNcfsc",
@@ -58,7 +151,7 @@
           "existing": "7mx",
           "word": 1
         },
-        "gloss": "the fifty",
+        "gloss": "the fiftieth",
         "language": "he",
         "lemma": "חֲמִשִּׁים",
         "morph": "HTd/Acbpa",
@@ -90,7 +183,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "and you will proclaim",
+        "gloss": "and you shall proclaim",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HC/Vqq2mp",
@@ -138,7 +231,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "for all",
+        "gloss": "to all",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -154,7 +247,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "inhabitants its",
+        "gloss": "its inhabitants",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HVqrmpc/Sp3fs",
@@ -186,7 +279,7 @@
           "existing": "hw2",
           "word": 1
         },
-        "gloss": "it",
+        "gloss": "It",
         "language": "he",
         "lemma": "הִיא",
         "morph": "HPp3fs",
@@ -202,7 +295,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will be",
+        "gloss": "shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3fs",
@@ -218,7 +311,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to you",
+        "gloss": "for you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2mp",
@@ -234,7 +327,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "and you will return",
+        "gloss": "and you shall return",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HC/Vqq2mp",
@@ -250,7 +343,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "each one",
+        "gloss": "each",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -282,7 +375,7 @@
           "existing": "27z",
           "word": 1
         },
-        "gloss": "possession his",
+        "gloss": "his possession",
         "language": "he",
         "lemma": "אֲחֻזָּה",
         "morph": "HNcfsc/Sp3ms",
@@ -298,7 +391,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "and each one",
+        "gloss": "and each",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HC/Ncmsa",
@@ -330,7 +423,7 @@
           "existing": "xp7",
           "word": 0
         },
-        "gloss": "clan his",
+        "gloss": "his family",
         "language": "he",
         "lemma": "מִשְׁפָּחָה",
         "morph": "HNcfsc/Sp3ms",
@@ -346,7 +439,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "you will return",
+        "gloss": "you shall return",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HVqi2mp",

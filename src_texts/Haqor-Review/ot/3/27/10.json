@@ -1,6 +1,91 @@
 {
   "book": 3,
   "chapter": 27,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "not",
+        "position": 0
+      },
+      {
+        "gloss": "He shall exchange it",
+        "position": 1
+      },
+      {
+        "gloss": "or",
+        "position": 2
+      },
+      {
+        "gloss": "substitute another for",
+        "position": 3
+      },
+      {
+        "gloss": "it",
+        "position": 4
+      },
+      {
+        "gloss": "good",
+        "position": 5
+      },
+      {
+        "gloss": "for bad",
+        "position": 6
+      },
+      {
+        "gloss": "or",
+        "position": 7
+      },
+      {
+        "gloss": "bad",
+        "position": 8
+      },
+      {
+        "gloss": "for good",
+        "position": 9
+      },
+      {
+        "gloss": "If",
+        "position": 10
+      },
+      {
+        "gloss": "does",
+        "position": 11
+      },
+      {
+        "gloss": "he substitute",
+        "position": 12
+      },
+      {
+        "gloss": "one animal",
+        "position": 13
+      },
+      {
+        "gloss": "for another",
+        "position": 14
+      },
+      {
+        "gloss": "it follows that",
+        "position": 15
+      },
+      {
+        "gloss": "both it",
+        "position": 16
+      },
+      {
+        "gloss": "and its substitute",
+        "position": 17
+      },
+      {
+        "gloss": "shall be",
+        "position": 18
+      },
+      {
+        "gloss": "holy",
+        "position": 19
+      }
+    ],
+    "translation": "[He shall|1] [not|0] [exchange it|1] [or|2] [substitute another for|3] [it|4], [good|5] [for bad|6] [or|7] [bad|8] [for good|9]. [If|10] [he|12] [does|11] [substitute|12] [one animal|13] [for another|14], [it follows that|15] [both it|16] [and its substitute|17] [shall be|18] [holy|19]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -26,7 +111,7 @@
           "existing": "7lp",
           "word": 1
         },
-        "gloss": "he will substitute it",
+        "gloss": "He shall exchange it",
         "language": "he",
         "lemma": "חָלַף",
         "morph": "HVhi3ms/Sp3ms",
@@ -42,7 +127,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "or",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -58,7 +143,7 @@
           "existing": "mwr",
           "word": 0
         },
-        "gloss": "he will exchange",
+        "gloss": "substitute another for",
         "language": "he",
         "lemma": "מוּר",
         "morph": "HVhi3ms",
@@ -74,7 +159,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← it",
+        "gloss": "it",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3ms",
@@ -170,7 +255,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "and if",
+        "gloss": "If",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC/C",
@@ -186,7 +271,7 @@
           "existing": "mwr",
           "word": 0
         },
-        "gloss": "ever",
+        "gloss": "does",
         "language": "he",
         "lemma": "מוּר",
         "morph": "HVha",
@@ -202,7 +287,7 @@
           "existing": "mwr",
           "word": 0
         },
-        "gloss": "he will exchange",
+        "gloss": "he substitute",
         "language": "he",
         "lemma": "מוּר",
         "morph": "HVhi3ms",
@@ -218,7 +303,7 @@
           "existing": "bhm",
           "word": 0
         },
-        "gloss": "an animal",
+        "gloss": "one animal",
         "language": "he",
         "lemma": "בְּהֵמָה",
         "morph": "HNcfsa",
@@ -234,7 +319,7 @@
           "existing": "bhm",
           "word": 0
         },
-        "gloss": "for an animal",
+        "gloss": "for another",
         "language": "he",
         "lemma": "בְּהֵמָה",
         "morph": "HR/Ncfsa",
@@ -250,7 +335,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it will be",
+        "gloss": "it follows that",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqq3ms",
@@ -266,7 +351,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "it",
+        "gloss": "both it",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -282,7 +367,7 @@
           "existing": "mwr",
           "word": 1
         },
-        "gloss": "and substitute its",
+        "gloss": "and its substitute",
         "language": "he",
         "lemma": "תְּמוּרָה",
         "morph": "HC/Ncfsc/Sp3ms",
@@ -298,7 +383,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will be",
+        "gloss": "shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -314,7 +399,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "a holy thing",
+        "gloss": "holy",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HNcmsa",

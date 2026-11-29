@@ -1,6 +1,39 @@
 {
   "book": 3,
   "chapter": 26,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I will put",
+        "position": 0
+      },
+      {
+        "gloss": "my dwelling place",
+        "position": 1
+      },
+      {
+        "gloss": "in your midst",
+        "position": 2
+      },
+      {
+        "gloss": "and not",
+        "position": 3
+      },
+      {
+        "gloss": "will reject",
+        "position": 4
+      },
+      {
+        "gloss": "my soul",
+        "position": 5
+      },
+      {
+        "gloss": "you",
+        "position": 6
+      }
+    ],
+    "translation": "[And I will put|0] [my dwelling place|1] [in your midst|2], [and|3] [my soul|5] [will|4] [not|3] [reject|4] [you|6]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and I will put",
+        "gloss": "And I will put",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqq1cs",
@@ -26,7 +59,7 @@
           "existing": "xkn",
           "word": 1
         },
-        "gloss": "dwelling place my",
+        "gloss": "my dwelling place",
         "language": "he",
         "lemma": "מִשְׁכָּן",
         "morph": "HNcmsc/Sp1cs",
@@ -42,7 +75,7 @@
           "existing": "twk",
           "word": 0
         },
-        "gloss": "in midst of you",
+        "gloss": "in your midst",
         "language": "he",
         "lemma": "תָּוֶךְ",
         "morph": "HR/Ncmsc/Sp2mp",
@@ -76,7 +109,7 @@
           },
           "word": 0
         },
-        "gloss": "it will abhor",
+        "gloss": "will reject",
         "language": "he",
         "lemma": "גָּעַל",
         "morph": "HVqi3fs",
@@ -92,7 +125,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "self my",
+        "gloss": "my soul",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsc/Sp1cs",
@@ -108,7 +141,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2mp",

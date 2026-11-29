@@ -1,6 +1,99 @@
 {
   "book": 3,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Now",
+        "position": 0
+      },
+      {
+        "gloss": "on plus five",
+        "position": 1
+      },
+      {
+        "gloss": "ten",
+        "position": 2
+      },
+      {
+        "gloss": "day",
+        "position": 3
+      },
+      {
+        "gloss": "of the month",
+        "position": 4
+      },
+      {
+        "gloss": "seventh",
+        "position": 5
+      },
+      {
+        "gloss": "when you have gathered",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "the produce of",
+        "position": 8
+      },
+      {
+        "gloss": "the land",
+        "position": 9
+      },
+      {
+        "gloss": "you shall celebrate",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "the feast of",
+        "position": 12
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 13
+      },
+      {
+        "gloss": "for seven",
+        "position": 14
+      },
+      {
+        "gloss": "days",
+        "position": 15
+      },
+      {
+        "gloss": "On the day",
+        "position": 16
+      },
+      {
+        "gloss": "first",
+        "position": 17
+      },
+      {
+        "gloss": "there shall be a rest",
+        "position": 18
+      },
+      {
+        "gloss": "and on the day",
+        "position": 19
+      },
+      {
+        "gloss": "eighth",
+        "position": 20
+      },
+      {
+        "gloss": "there shall be a rest",
+        "position": 21
+      }
+    ],
+    "translation": "[Now|0], [on|1] [day|3] [ten|2] [plus five|1] [of the|4] [seventh|5] [month|4], [when you have gathered|6] {([object|7])} [the produce of|8] [the land|9], [you shall celebrate|10] {([object|11])} [the feast of|12] [Yahweh|13] [for seven|14] [days|15]. [On the|16] [first|17] [day|16] [there shall be a rest|18], [and on the|19] [eighth|20] [day|19] [there shall be a rest|21]."
+  },
   "source": "ot",
   "verse": 39,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "2k",
           "word": 0
         },
-        "gloss": "surely",
+        "gloss": "Now",
         "language": "he",
         "lemma": "אַךְ",
         "morph": "HTa",
@@ -26,7 +119,7 @@
           "existing": "7mx",
           "word": 0
         },
-        "gloss": "on the fif-",
+        "gloss": "on plus five",
         "language": "he",
         "lemma": "חָמֵשׁ",
         "morph": "HR/Acmsa",
@@ -42,7 +135,7 @@
           "existing": "3cr",
           "word": 0
         },
-        "gloss": "teen",
+        "gloss": "ten",
         "language": "he",
         "lemma": "עָשָׂר",
         "morph": "HAcmsa",
@@ -106,7 +199,7 @@
           "existing": "2sp",
           "word": 0
         },
-        "gloss": "when have gathered you",
+        "gloss": "when you have gathered",
         "language": "he",
         "lemma": "אָסַף",
         "morph": "HR/Vqc/Sp2mp",
@@ -122,7 +215,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -170,7 +263,7 @@
           "existing": "7gg",
           "word": 1
         },
-        "gloss": "you will celebrate a festival",
+        "gloss": "you shall celebrate",
         "language": "he",
         "lemma": "חָגַג",
         "morph": "HVqi2mp",
@@ -186,7 +279,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -202,7 +295,7 @@
           "existing": "7gg",
           "word": 0
         },
-        "gloss": "the festival of",
+        "gloss": "the feast of",
         "language": "he",
         "lemma": "חַג",
         "morph": "HNcmsc",
@@ -234,7 +327,7 @@
           "existing": "xb3",
           "word": 0
         },
-        "gloss": "seven",
+        "gloss": "for seven",
         "language": "he",
         "lemma": "שֶׁבַע",
         "morph": "HAcmsc",
@@ -266,7 +359,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "is on the day",
+        "gloss": "On the day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HRd/Ncmsa",
@@ -298,7 +391,7 @@
           "existing": "xbt",
           "word": 2
         },
-        "gloss": "a sabbath observance",
+        "gloss": "there shall be a rest",
         "language": "he",
         "lemma": "שַׁבָּתוֹן",
         "morph": "HNcmsa",
@@ -314,7 +407,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "and is on the day",
+        "gloss": "and on the day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HC/Rd/Ncmsa",
@@ -346,7 +439,7 @@
           "existing": "xbt",
           "word": 2
         },
-        "gloss": "a sabbath observance",
+        "gloss": "there shall be a rest",
         "language": "he",
         "lemma": "שַׁבָּתוֹן",
         "morph": "HNcmsa",

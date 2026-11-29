@@ -1,6 +1,83 @@
 {
   "book": 3,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And from the hand of",
+        "position": 0
+      },
+      {
+        "gloss": "a son of",
+        "position": 1
+      },
+      {
+        "gloss": "a foreigner",
+        "position": 2
+      },
+      {
+        "gloss": "not",
+        "position": 3
+      },
+      {
+        "gloss": "you shall present",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "the bread of",
+        "position": 6
+      },
+      {
+        "gloss": "your God",
+        "position": 7
+      },
+      {
+        "gloss": "from any of",
+        "position": 8
+      },
+      {
+        "gloss": "these",
+        "position": 9
+      },
+      {
+        "gloss": "because",
+        "position": 10
+      },
+      {
+        "gloss": "their corruption",
+        "position": 11
+      },
+      {
+        "gloss": "is on them",
+        "position": 12
+      },
+      {
+        "gloss": "and a blemish",
+        "position": 13
+      },
+      {
+        "gloss": "is on them",
+        "position": 14
+      },
+      {
+        "gloss": "not",
+        "position": 15
+      },
+      {
+        "gloss": "They will be accepted",
+        "position": 16
+      },
+      {
+        "gloss": "for you",
+        "position": 17
+      }
+    ],
+    "translation": "[And from the hand of|0] [a son of|1] [a foreigner|2], [you shall|4] [not|3] [present|4] {([object|5])} [the bread of|6] [your God|7] [from any of|8] [these|9] [because|10] [their corruption|11] [is on them|12] [and a blemish|13] [is on them|14]. [They will|16] [not|15] [be accepted|16] [for you|17].’”"
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "and from the hand of",
+        "gloss": "And from the hand of",
         "language": "he",
         "lemma": "יָד",
         "morph": "HC/R/Ncbsc",
@@ -42,7 +119,7 @@
           "existing": "nkr",
           "word": 2
         },
-        "gloss": "foreignness",
+        "gloss": "a foreigner",
         "language": "he",
         "lemma": "נֵכָר",
         "morph": "HNcmsa",
@@ -74,7 +151,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "you must present",
+        "gloss": "you shall present",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HVhi2mp",
@@ -90,7 +167,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +183,7 @@
           "existing": "l7m",
           "word": 0
         },
-        "gloss": "the food of",
+        "gloss": "the bread of",
         "language": "he",
         "lemma": "לֶחֶם",
         "morph": "HNcbsc",
@@ -122,7 +199,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2mp",
@@ -138,7 +215,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "any of all",
+        "gloss": "from any of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -154,7 +231,7 @@
           "existing": "2lh",
           "word": 2
         },
-        "gloss": "these animals",
+        "gloss": "these",
         "language": "he",
         "lemma": "אֵלֶּה",
         "morph": "HPdxcp",
@@ -170,7 +247,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "because",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -186,7 +263,7 @@
           "existing": "x7t",
           "word": 5
         },
-        "gloss": "disfigurement their",
+        "gloss": "their corruption",
         "language": "he",
         "lemma": "מָשְׁחָת",
         "morph": "HNcmsc/Sp3mp",
@@ -202,7 +279,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "is in them",
+        "gloss": "is on them",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3mp",
@@ -220,7 +297,7 @@
           },
           "word": 0
         },
-        "gloss": "a blemish",
+        "gloss": "and a blemish",
         "language": "he",
         "lemma": "מוּם",
         "morph": "HNcmsa",
@@ -237,7 +314,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "is in them",
+        "gloss": "is on them",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3mp",
@@ -269,7 +346,7 @@
           "existing": "r9h",
           "word": 0
         },
-        "gloss": "they will be accepted",
+        "gloss": "They will be accepted",
         "language": "he",
         "lemma": "רָצָה",
         "morph": "HVNi3mp",

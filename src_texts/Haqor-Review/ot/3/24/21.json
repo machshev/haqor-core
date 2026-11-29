@@ -1,6 +1,35 @@
 {
   "book": 3,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Whoever kills",
+        "position": 0
+      },
+      {
+        "gloss": "an animal",
+        "position": 1
+      },
+      {
+        "gloss": "shall make restitution for it",
+        "position": 2
+      },
+      {
+        "gloss": "Whoever kills",
+        "position": 3
+      },
+      {
+        "gloss": "a human being",
+        "position": 4
+      },
+      {
+        "gloss": "shall be put to death",
+        "position": 5
+      }
+    ],
+    "translation": "[Whoever kills|0] [an animal|1] [shall make restitution for it|2]. [Whoever kills|3] [a human being|4] [shall be put to death|5]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "and one who strikes down",
+        "gloss": "Whoever kills",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HC/Vhrmsc",
@@ -42,7 +71,7 @@
           "existing": "xlm",
           "word": 1
         },
-        "gloss": "he will repay it",
+        "gloss": "shall make restitution for it",
         "language": "he",
         "lemma": "שָׁלֵם",
         "morph": "HVpi3ms/Sp3fs",
@@ -58,7 +87,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "and one who strikes down",
+        "gloss": "Whoever kills",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HC/Vhrmsc",
@@ -74,7 +103,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "a person",
+        "gloss": "a human being",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HNcmsa",
@@ -90,7 +119,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "he will be put to death",
+        "gloss": "shall be put to death",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HVHi3ms",

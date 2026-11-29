@@ -1,6 +1,39 @@
 {
   "book": 3,
   "chapter": 26,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "object",
+        "position": 0
+      },
+      {
+        "gloss": "my sabbaths",
+        "position": 1
+      },
+      {
+        "gloss": "You shall keep",
+        "position": 2
+      },
+      {
+        "gloss": "and my sanctuary",
+        "position": 3
+      },
+      {
+        "gloss": "revere",
+        "position": 4
+      },
+      {
+        "gloss": "I",
+        "position": 5
+      },
+      {
+        "gloss": "am Yahweh",
+        "position": 6
+      }
+    ],
+    "translation": "[You shall keep|2] {([object|0])} [my sabbaths|1] [and|3] [revere|4] [my sanctuary|3]. [I|5] [am Yahweh|6]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -26,7 +59,7 @@
           "existing": "xbt",
           "word": 0
         },
-        "gloss": "sabbaths my",
+        "gloss": "my sabbaths",
         "language": "he",
         "lemma": "שַׁבָּת",
         "morph": "HNcbpc/Sp1cs",
@@ -42,7 +75,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "you will keep",
+        "gloss": "You shall keep",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HVqi2mp",
@@ -58,7 +91,7 @@
           "existing": "qdx",
           "word": 3
         },
-        "gloss": "and sanctuary my",
+        "gloss": "and my sanctuary",
         "language": "he",
         "lemma": "מִקְדָּשׁ",
         "morph": "HC/Ncmsc/Sp1cs",
@@ -74,7 +107,7 @@
           "existing": "yr2",
           "word": 0
         },
-        "gloss": "you will fear",
+        "gloss": "revere",
         "language": "he",
         "lemma": "יָרֵא",
         "morph": "HVqi2mp",

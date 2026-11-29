@@ -1,6 +1,123 @@
 {
   "book": 3,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And a man",
+        "position": 0
+      },
+      {
+        "gloss": "who",
+        "position": 1
+      },
+      {
+        "gloss": "takes",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "his sister",
+        "position": 4
+      },
+      {
+        "gloss": "the daughter of",
+        "position": 5
+      },
+      {
+        "gloss": "his father",
+        "position": 6
+      },
+      {
+        "gloss": "or",
+        "position": 7
+      },
+      {
+        "gloss": "the daughter of",
+        "position": 8
+      },
+      {
+        "gloss": "his mother",
+        "position": 9
+      },
+      {
+        "gloss": "and he sees",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "her nakedness",
+        "position": 12
+      },
+      {
+        "gloss": "and herself",
+        "position": 13
+      },
+      {
+        "gloss": "she sees",
+        "position": 14
+      },
+      {
+        "gloss": "object",
+        "position": 15
+      },
+      {
+        "gloss": "his nakedness",
+        "position": 16
+      },
+      {
+        "gloss": "is a disgrace",
+        "position": 17
+      },
+      {
+        "gloss": "it",
+        "position": 18
+      },
+      {
+        "gloss": "And they shall be cut off",
+        "position": 19
+      },
+      {
+        "gloss": "in the eyes of",
+        "position": 20
+      },
+      {
+        "gloss": "the sons of",
+        "position": 21
+      },
+      {
+        "gloss": "their people",
+        "position": 22
+      },
+      {
+        "gloss": "The nakedness of",
+        "position": 23
+      },
+      {
+        "gloss": "his sister",
+        "position": 24
+      },
+      {
+        "gloss": "he has uncovered",
+        "position": 25
+      },
+      {
+        "gloss": "his iniquity",
+        "position": 26
+      },
+      {
+        "gloss": "he shall bear",
+        "position": 27
+      }
+    ],
+    "translation": "[And a man|0] [who|1] [takes|2] {([object|3])} [his sister|4], [the daughter of|5] [his father|6] [or|7] [the daughter of|8] [his mother|9], [and he sees|10] {([object|11])} [her nakedness|12], [and|13] [she|14] [herself|13] [sees|14] {([object|15])} [his nakedness|16]—[it|18] [is a disgrace|17]. [And they shall be cut off|19] [in the eyes of|20] [the sons of|21] [their people|22]. [The nakedness of|23] [his sister|24] [he has uncovered|25]; [he shall bear|27] [his iniquity|26]."
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +127,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "and a man",
+        "gloss": "And a man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HC/Ncmsa",
@@ -42,7 +159,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "he will take",
+        "gloss": "takes",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVqi3ms",
@@ -58,7 +175,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +191,7 @@
           "existing": "27h",
           "word": 1
         },
-        "gloss": "sister his",
+        "gloss": "his sister",
         "language": "he",
         "lemma": "אָחוֹת",
         "morph": "HNcfsc/Sp3ms",
@@ -106,7 +223,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father his",
+        "gloss": "his father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp3ms",
@@ -154,7 +271,7 @@
           "existing": "2mm",
           "word": 1
         },
-        "gloss": "mother his",
+        "gloss": "his mother",
         "language": "he",
         "lemma": "אֵם",
         "morph": "HNcfsc/Sp3ms",
@@ -170,7 +287,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "and he will see",
+        "gloss": "and he sees",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/Vqq3ms",
@@ -186,7 +303,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -202,7 +319,7 @@
           "existing": "3rh",
           "word": 3
         },
-        "gloss": "nakedness her",
+        "gloss": "her nakedness",
         "language": "he",
         "lemma": "עֶרְוָה",
         "morph": "HNcfsc/Sp3fs",
@@ -218,7 +335,7 @@
           "existing": "hw2",
           "word": 1
         },
-        "gloss": "and she",
+        "gloss": "and herself",
         "language": "he",
         "lemma": "הִיא",
         "morph": "HC/Pp3fs",
@@ -234,7 +351,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "she will see",
+        "gloss": "she sees",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HVqi3fs",
@@ -250,7 +367,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -266,7 +383,7 @@
           "existing": "3rh",
           "word": 3
         },
-        "gloss": "nakedness his",
+        "gloss": "his nakedness",
         "language": "he",
         "lemma": "עֶרְוָה",
         "morph": "HNcfsc/Sp3ms",
@@ -282,7 +399,7 @@
           "existing": "7sd",
           "word": 0
         },
-        "gloss": "is a shame",
+        "gloss": "is a disgrace",
         "language": "he",
         "lemma": "חֶסֶד",
         "morph": "HNcmsa",
@@ -314,7 +431,7 @@
           "existing": "krt",
           "word": 0
         },
-        "gloss": "and they will be cut off",
+        "gloss": "And they shall be cut off",
         "language": "he",
         "lemma": "כָּרַת",
         "morph": "HC/VNq3cp",
@@ -330,7 +447,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "to the eyes of",
+        "gloss": "in the eyes of",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HR/Ncbdc",
@@ -362,7 +479,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people their",
+        "gloss": "their people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsc/Sp3mp",
@@ -378,7 +495,7 @@
           "existing": "3rh",
           "word": 3
         },
-        "gloss": "the nakedness of",
+        "gloss": "The nakedness of",
         "language": "he",
         "lemma": "עֶרְוָה",
         "morph": "HNcfsc",
@@ -394,7 +511,7 @@
           "existing": "27h",
           "word": 1
         },
-        "gloss": "sister his",
+        "gloss": "his sister",
         "language": "he",
         "lemma": "אָחוֹת",
         "morph": "HNcfsc/Sp3ms",
@@ -426,7 +543,7 @@
           "existing": "3wh",
           "word": 0
         },
-        "gloss": "iniquity his",
+        "gloss": "his iniquity",
         "language": "he",
         "lemma": "עָוֺן",
         "morph": "HNcbsc/Sp3ms",
@@ -442,7 +559,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "he will bear",
+        "gloss": "he shall bear",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqi3ms",

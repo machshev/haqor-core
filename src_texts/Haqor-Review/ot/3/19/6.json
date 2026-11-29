@@ -1,6 +1,51 @@
 {
   "book": 3,
   "chapter": 19,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "on the day",
+        "position": 0
+      },
+      {
+        "gloss": "you sacrifice it",
+        "position": 1
+      },
+      {
+        "gloss": "It shall be eaten",
+        "position": 2
+      },
+      {
+        "gloss": "or on the following day",
+        "position": 3
+      },
+      {
+        "gloss": "Whatever remains",
+        "position": 4
+      },
+      {
+        "gloss": "until",
+        "position": 5
+      },
+      {
+        "gloss": "the day",
+        "position": 6
+      },
+      {
+        "gloss": "third",
+        "position": 7
+      },
+      {
+        "gloss": "with fire",
+        "position": 8
+      },
+      {
+        "gloss": "shall be burned",
+        "position": 9
+      }
+    ],
+    "translation": "[It shall be eaten|2] [on the day|0] [you sacrifice it|1] [or on the following day|3]. [Whatever remains|4] [until|5] [the|6] [third|7] [day|6] [shall be burned|9] [with fire|8]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "on the day of",
+        "gloss": "on the day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HR/Ncmsc",
@@ -26,7 +71,7 @@
           "existing": "zb7",
           "word": 1
         },
-        "gloss": "sacrifice your",
+        "gloss": "you sacrifice it",
         "language": "he",
         "lemma": "זֶבַח",
         "morph": "HNcmsc/Sp2mp",
@@ -42,7 +87,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "it will be eaten",
+        "gloss": "It shall be eaten",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVNi3ms",
@@ -58,7 +103,7 @@
           "existing": "m7r",
           "word": 1
         },
-        "gloss": "and from the next day",
+        "gloss": "or on the following day",
         "language": "he",
         "lemma": "מָחֳרָת",
         "morph": "HC/R/Ncfsa",
@@ -74,7 +119,7 @@
           "existing": "ytr",
           "word": 0
         },
-        "gloss": "and what remains",
+        "gloss": "Whatever remains",
         "language": "he",
         "lemma": "יָתַר",
         "morph": "HC/Td/VNrmsa",
@@ -154,7 +199,7 @@
           "existing": "crp",
           "word": 0
         },
-        "gloss": "it will be burned",
+        "gloss": "shall be burned",
         "language": "he",
         "lemma": "שָׂרַף",
         "morph": "HVNi3ms",

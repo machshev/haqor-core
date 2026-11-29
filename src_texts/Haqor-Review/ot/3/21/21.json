@@ -1,6 +1,99 @@
 {
   "book": 3,
   "chapter": 21,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Any",
+        "position": 0
+      },
+      {
+        "gloss": "man",
+        "position": 1
+      },
+      {
+        "gloss": "whom",
+        "position": 2
+      },
+      {
+        "gloss": "on",
+        "position": 3
+      },
+      {
+        "gloss": "is a blemish",
+        "position": 4
+      },
+      {
+        "gloss": "among the descendants of",
+        "position": 5
+      },
+      {
+        "gloss": "Aaron",
+        "position": 6
+      },
+      {
+        "gloss": "the priest",
+        "position": 7
+      },
+      {
+        "gloss": "not",
+        "position": 8
+      },
+      {
+        "gloss": "shall approach",
+        "position": 9
+      },
+      {
+        "gloss": "to present",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "the offerings by fire of",
+        "position": 12
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 13
+      },
+      {
+        "gloss": "A blemish",
+        "position": 14
+      },
+      {
+        "gloss": "is on him",
+        "position": 15
+      },
+      {
+        "gloss": "object",
+        "position": 16
+      },
+      {
+        "gloss": "the bread of",
+        "position": 17
+      },
+      {
+        "gloss": "his God",
+        "position": 18
+      },
+      {
+        "gloss": "not",
+        "position": 19
+      },
+      {
+        "gloss": "He shall approach",
+        "position": 20
+      },
+      {
+        "gloss": "to present",
+        "position": 21
+      }
+    ],
+    "translation": "[Any|0] [man|1] [on|3] [whom|2] [is a blemish|4] [among the descendants of|5] [Aaron|6] [the priest|7] [shall|9] [not|8] [approach|9] [to present|10] {([object|11])} [the offerings by fire of|12] [Yahweh|13]. [A blemish|14] [is on him|15]. [He shall|20] [not|19] [approach|20] [to present|21] {([object|16])} [the bread of|17] [his God|18]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "any",
+        "gloss": "Any",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -58,7 +151,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "is in him",
+        "gloss": "on",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3ms",
@@ -76,7 +169,7 @@
           },
           "word": 0
         },
-        "gloss": "a blemish",
+        "gloss": "is a blemish",
         "language": "he",
         "lemma": "מוּם",
         "morph": "HNcmsa",
@@ -93,7 +186,7 @@
           "existing": "zr3",
           "word": 0
         },
-        "gloss": "from the offspring of",
+        "gloss": "among the descendants of",
         "language": "he",
         "lemma": "זֶרַע",
         "morph": "HR/Ncmsc",
@@ -157,7 +250,7 @@
           "existing": "ngx",
           "word": 0
         },
-        "gloss": "he will draw near",
+        "gloss": "shall approach",
         "language": "he",
         "lemma": "נָגַשׁ",
         "morph": "HVqi3ms",
@@ -189,7 +282,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -205,7 +298,7 @@
           "existing": "2xh",
           "word": 1
         },
-        "gloss": "the fire offerings of",
+        "gloss": "the offerings by fire of",
         "language": "he",
         "lemma": "אִשֶּׁה",
         "morph": "HNcmpc",
@@ -239,7 +332,7 @@
           },
           "word": 0
         },
-        "gloss": "a blemish",
+        "gloss": "A blemish",
         "language": "he",
         "lemma": "מוּם",
         "morph": "HNcmsa",
@@ -256,7 +349,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "is in him",
+        "gloss": "is on him",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3ms",
@@ -272,7 +365,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -288,7 +381,7 @@
           "existing": "l7m",
           "word": 0
         },
-        "gloss": "the food of",
+        "gloss": "the bread of",
         "language": "he",
         "lemma": "לֶחֶם",
         "morph": "HNcbsc",
@@ -304,7 +397,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God his",
+        "gloss": "his God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp3ms",
@@ -336,7 +429,7 @@
           "existing": "ngx",
           "word": 0
         },
-        "gloss": "he will draw near",
+        "gloss": "He shall approach",
         "language": "he",
         "lemma": "נָגַשׁ",
         "morph": "HVqi3ms",

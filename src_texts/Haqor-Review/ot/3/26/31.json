@@ -1,6 +1,55 @@
 {
   "book": 3,
   "chapter": 26,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I will make",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "your cities",
+        "position": 2
+      },
+      {
+        "gloss": "a waste",
+        "position": 3
+      },
+      {
+        "gloss": "and I will make desolate",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "your holy places",
+        "position": 6
+      },
+      {
+        "gloss": "not",
+        "position": 7
+      },
+      {
+        "gloss": "and I will smell",
+        "position": 8
+      },
+      {
+        "gloss": "your aromas",
+        "position": 9
+      },
+      {
+        "gloss": "pleasing",
+        "position": 10
+      }
+    ],
+    "translation": "[And I will make|0] {([object|1])} [your cities|2] [a waste|3], [and I will make desolate|4] {([object|5])} [your holy places|6], [and I will|8] [not|7] [smell|8] [your|9] [pleasing|10] [aromas|9]."
+  },
   "source": "ot",
   "verse": 31,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and I will make",
+        "gloss": "And I will make",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqq1cs",
@@ -26,7 +75,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +91,7 @@
           "existing": "3yr",
           "word": 0
         },
-        "gloss": "cities your",
+        "gloss": "your cities",
         "language": "he",
         "lemma": "עִיר",
         "morph": "HNcfpc/Sp2mp",
@@ -58,7 +107,7 @@
           "existing": "7rb",
           "word": 2
         },
-        "gloss": "a waste place",
+        "gloss": "a waste",
         "language": "he",
         "lemma": "חָרְבָּה",
         "morph": "HNcfsa",
@@ -74,7 +123,7 @@
           "existing": "xmm",
           "word": 0
         },
-        "gloss": "and I will devastate",
+        "gloss": "and I will make desolate",
         "language": "he",
         "lemma": "שָׁמֵם",
         "morph": "HC/Vhq1cs",
@@ -90,7 +139,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +155,7 @@
           "existing": "qdx",
           "word": 3
         },
-        "gloss": "sanctuaries your",
+        "gloss": "your holy places",
         "language": "he",
         "lemma": "מִקְדָּשׁ",
         "morph": "HNcmpc/Sp2mp",
@@ -122,7 +171,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -138,7 +187,7 @@
           "existing": "rw7",
           "word": 3
         },
-        "gloss": "I will smell",
+        "gloss": "and I will smell",
         "language": "he",
         "lemma": "רִיחַ",
         "morph": "HVhi1cs",
@@ -154,7 +203,7 @@
           "existing": "rw7",
           "word": 1
         },
-        "gloss": "the odor of",
+        "gloss": "your aromas",
         "language": "he",
         "lemma": "רֵיחַ",
         "morph": "HR/Ncmsc",
@@ -170,7 +219,7 @@
           "existing": "nw7",
           "word": 2
         },
-        "gloss": "soothing your",
+        "gloss": "pleasing",
         "language": "he",
         "lemma": "נִיחֹחַ",
         "morph": "HNcmsc/Sp2mp",

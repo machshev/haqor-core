@@ -1,6 +1,63 @@
 {
   "book": 3,
   "chapter": 19,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "not",
+        "position": 0
+      },
+      {
+        "gloss": "You shall oppress",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "your neighbor",
+        "position": 3
+      },
+      {
+        "gloss": "or",
+        "position": 4
+      },
+      {
+        "gloss": "rob him",
+        "position": 5
+      },
+      {
+        "gloss": "not",
+        "position": 6
+      },
+      {
+        "gloss": "shall remain",
+        "position": 7
+      },
+      {
+        "gloss": "The wages of",
+        "position": 8
+      },
+      {
+        "gloss": "a hired worker",
+        "position": 9
+      },
+      {
+        "gloss": "with you",
+        "position": 10
+      },
+      {
+        "gloss": "until",
+        "position": 11
+      },
+      {
+        "gloss": "morning",
+        "position": 12
+      }
+    ],
+    "translation": "[You shall|1] [not|0] [oppress|1] {([object|2])} [your neighbor|3] [or|4] [rob him|5]. [The wages of|8] [a hired worker|9] [shall|7] [not|6] [remain|7] [with you|10] [until|11] [morning|12]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -26,7 +83,7 @@
           "existing": "3xq",
           "word": 3
         },
-        "gloss": "you will oppress",
+        "gloss": "You shall oppress",
         "language": "he",
         "lemma": "עָשַׁק",
         "morph": "HVqi2ms",
@@ -42,7 +99,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +115,7 @@
           "existing": "r3h",
           "word": 1
         },
-        "gloss": "neighbor your",
+        "gloss": "your neighbor",
         "language": "he",
         "lemma": "רֵעַ",
         "morph": "HNcmsc/Sp2ms",
@@ -74,7 +131,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "or",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -90,7 +147,7 @@
           "existing": "gzl",
           "word": 0
         },
-        "gloss": "you will rob him",
+        "gloss": "rob him",
         "language": "he",
         "lemma": "גָּזַל",
         "morph": "HVqi2ms",
@@ -122,7 +179,7 @@
           "existing": "lwn",
           "word": 0
         },
-        "gloss": "it will remain overnight",
+        "gloss": "shall remain",
         "language": "he",
         "lemma": "לוּן",
         "morph": "HVqi3fs",
@@ -138,7 +195,7 @@
           "existing": "p3l",
           "word": 2
         },
-        "gloss": "the wages of",
+        "gloss": "The wages of",
         "language": "he",
         "lemma": "פְּעֻלָּה",
         "morph": "HNcfsc",
@@ -154,7 +211,7 @@
           "existing": "ckr",
           "word": 2
         },
-        "gloss": "a hired laborer",
+        "gloss": "a hired worker",
         "language": "he",
         "lemma": "שָׂכִיר",
         "morph": "HAamsa",

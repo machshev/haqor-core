@@ -1,6 +1,63 @@
 {
   "book": 3,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "A man",
+        "position": 0
+      },
+      {
+        "gloss": "who",
+        "position": 1
+      },
+      {
+        "gloss": "takes",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "the wife of",
+        "position": 4
+      },
+      {
+        "gloss": "his brother",
+        "position": 5
+      },
+      {
+        "gloss": "commits impurity",
+        "position": 6
+      },
+      {
+        "gloss": "by doing so",
+        "position": 7
+      },
+      {
+        "gloss": "the nakedness of",
+        "position": 8
+      },
+      {
+        "gloss": "his brother",
+        "position": 9
+      },
+      {
+        "gloss": "He has uncovered",
+        "position": 10
+      },
+      {
+        "gloss": "childless",
+        "position": 11
+      },
+      {
+        "gloss": "They shall be",
+        "position": 12
+      }
+    ],
+    "translation": "[A man|0] [who|1] [takes|2] {([object|3])} [the wife of|4] [his brother|5] [commits impurity|6] [by doing so|7]. [He has uncovered|10] [the nakedness of|8] [his brother|9]. [They shall be|12] [childless|11]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "and a man",
+        "gloss": "A man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HC/Ncmsa",
@@ -42,7 +99,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "he will take",
+        "gloss": "takes",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVqi3ms",
@@ -58,7 +115,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +147,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "brother his",
+        "gloss": "his brother",
         "language": "he",
         "lemma": "אָח",
         "morph": "HNcmsc/Sp3ms",
@@ -106,7 +163,7 @@
           "existing": "ndd",
           "word": 3
         },
-        "gloss": "is impurity",
+        "gloss": "commits impurity",
         "language": "he",
         "lemma": "נִדָּה",
         "morph": "HNcfsa",
@@ -122,7 +179,7 @@
           "existing": "hw2",
           "word": 1
         },
-        "gloss": "it",
+        "gloss": "by doing so",
         "language": "he",
         "lemma": "הִיא",
         "morph": "HPp3fs",
@@ -154,7 +211,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "brother his",
+        "gloss": "his brother",
         "language": "he",
         "lemma": "אָח",
         "morph": "HNcmsc/Sp3ms",
@@ -170,7 +227,7 @@
           "existing": "glh",
           "word": 0
         },
-        "gloss": "he has uncovered",
+        "gloss": "He has uncovered",
         "language": "he",
         "lemma": "גָּלָה",
         "morph": "HVpp3ms",
@@ -202,7 +259,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "they will be",
+        "gloss": "They shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3mp",

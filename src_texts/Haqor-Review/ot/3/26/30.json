@@ -1,6 +1,71 @@
 {
   "book": 3,
   "chapter": 26,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I will destroy",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "your high places",
+        "position": 2
+      },
+      {
+        "gloss": "and I will cut down",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "your incense altars",
+        "position": 5
+      },
+      {
+        "gloss": "and I will pile",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "your corpses",
+        "position": 8
+      },
+      {
+        "gloss": "on",
+        "position": 9
+      },
+      {
+        "gloss": "the corpses of",
+        "position": 10
+      },
+      {
+        "gloss": "your idols",
+        "position": 11
+      },
+      {
+        "gloss": "and will detest",
+        "position": 12
+      },
+      {
+        "gloss": "my soul",
+        "position": 13
+      },
+      {
+        "gloss": "you",
+        "position": 14
+      }
+    ],
+    "translation": "[And I will destroy|0] {([object|1])} [your high places|2], [and I will cut down|3] {([object|4])} [your incense altars|5], [and I will pile|6] {([object|7])} [your corpses|8] [on|9] [the corpses of|10] [your idols|11], [and|12] [my soul|13] [will detest|12] [you|14]."
+  },
   "source": "ot",
   "verse": 30,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "xmd",
           "word": 0
         },
-        "gloss": "and I will destroy",
+        "gloss": "And I will destroy",
         "language": "he",
         "lemma": "שָׁמַד",
         "morph": "HC/Vhq1cs",
@@ -26,7 +91,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +107,7 @@
           "existing": "bmh",
           "word": 0
         },
-        "gloss": "high places your",
+        "gloss": "your high places",
         "language": "he",
         "lemma": "בָּמָה",
         "morph": "HNcfpc/Sp2mp",
@@ -74,7 +139,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +155,7 @@
           "existing": "7mm",
           "word": 4
         },
-        "gloss": "incense altars your",
+        "gloss": "your incense altars",
         "language": "he",
         "lemma": "חַמָּן",
         "morph": "HNcmpc/Sp2mp",
@@ -106,7 +171,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and I will put",
+        "gloss": "and I will pile",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqq1cs",
@@ -122,7 +187,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +203,7 @@
           "existing": "pgr",
           "word": 0
         },
-        "gloss": "corpses your",
+        "gloss": "your corpses",
         "language": "he",
         "lemma": "פֶּגֶר",
         "morph": "HNcmpc/Sp2mp",
@@ -186,7 +251,7 @@
           "existing": "gll",
           "word": 0
         },
-        "gloss": "idols your",
+        "gloss": "your idols",
         "language": "he",
         "lemma": "גִּלּוּל",
         "morph": "HNcmpc/Sp2mp",
@@ -204,7 +269,7 @@
           },
           "word": 0
         },
-        "gloss": "and it will abhor",
+        "gloss": "and will detest",
         "language": "he",
         "lemma": "גָּעַל",
         "morph": "HC/Vqq3fs",
@@ -220,7 +285,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "self my",
+        "gloss": "my soul",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsc/Sp1cs",
@@ -236,7 +301,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2mp",

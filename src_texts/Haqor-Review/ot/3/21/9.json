@@ -1,6 +1,59 @@
 {
   "book": 3,
   "chapter": 21,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "the daughter of",
+        "position": 0
+      },
+      {
+        "gloss": "a man",
+        "position": 1
+      },
+      {
+        "gloss": "who is a priest",
+        "position": 2
+      },
+      {
+        "gloss": "If",
+        "position": 3
+      },
+      {
+        "gloss": "profanes herself",
+        "position": 4
+      },
+      {
+        "gloss": "by prostitution",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "her father",
+        "position": 7
+      },
+      {
+        "gloss": "she",
+        "position": 8
+      },
+      {
+        "gloss": "profanes",
+        "position": 9
+      },
+      {
+        "gloss": "with fire",
+        "position": 10
+      },
+      {
+        "gloss": "She shall be burned",
+        "position": 11
+      }
+    ],
+    "translation": "[If|3] [the daughter of|0] [a man|1] [who is a priest|2] [profanes herself|4] [by prostitution|5], [she|8] [profanes|9] {([object|6])} [her father|7]. [She shall be burned|11] [with fire|10]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "bnh",
           "word": 1
         },
-        "gloss": "and a daughter of",
+        "gloss": "the daughter of",
         "language": "he",
         "lemma": "בַּת",
         "morph": "HC/Ncfsc",
@@ -42,7 +95,7 @@
           "existing": "khn",
           "word": 0
         },
-        "gloss": "a priest",
+        "gloss": "who is a priest",
         "language": "he",
         "lemma": "כֹּהֵן",
         "morph": "HNcmsa",
@@ -58,7 +111,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "If",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -74,7 +127,7 @@
           "existing": "7ll",
           "word": 0
         },
-        "gloss": "she will profane herself",
+        "gloss": "profanes herself",
         "language": "he",
         "lemma": "חָלַל",
         "morph": "HVNi3fs",
@@ -90,7 +143,7 @@
           "existing": "znh",
           "word": 0
         },
-        "gloss": "by acting as a prostitute",
+        "gloss": "by prostitution",
         "language": "he",
         "lemma": "זָנָה",
         "morph": "HR/Vqc",
@@ -106,7 +159,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +175,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father her",
+        "gloss": "her father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp3fs",
@@ -154,7 +207,7 @@
           "existing": "7ll",
           "word": 0
         },
-        "gloss": "is profaning",
+        "gloss": "profanes",
         "language": "he",
         "lemma": "חָלַל",
         "morph": "HVprfsa",
@@ -186,7 +239,7 @@
           "existing": "crp",
           "word": 0
         },
-        "gloss": "she will be burned",
+        "gloss": "She shall be burned",
         "language": "he",
         "lemma": "שָׂרַף",
         "morph": "HVNi3fs",

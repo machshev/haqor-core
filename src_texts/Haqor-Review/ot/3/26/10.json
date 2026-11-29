@@ -1,6 +1,39 @@
 {
   "book": 3,
   "chapter": 26,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "You will eat",
+        "position": 0
+      },
+      {
+        "gloss": "old grain",
+        "position": 1
+      },
+      {
+        "gloss": "long stored away",
+        "position": 2
+      },
+      {
+        "gloss": "the old",
+        "position": 3
+      },
+      {
+        "gloss": "to make room for",
+        "position": 4
+      },
+      {
+        "gloss": "the new",
+        "position": 5
+      },
+      {
+        "gloss": "and you will clear out",
+        "position": 6
+      }
+    ],
+    "translation": "[You will eat|0] [old grain|1] [long stored away|2], [and you will clear out|6] [the old|3] [to make room for|4] [the new|5]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "and you will eat",
+        "gloss": "You will eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HC/Vqq2mp",
@@ -26,7 +59,7 @@
           "existing": "yxn",
           "word": 3
         },
-        "gloss": "old harvest",
+        "gloss": "old grain",
         "language": "he",
         "lemma": "יָשָׁן",
         "morph": "HAamsa",
@@ -42,7 +75,7 @@
           "existing": "yxn",
           "word": 0
         },
-        "gloss": "growing old",
+        "gloss": "long stored away",
         "language": "he",
         "lemma": "יָשֵׁן",
         "morph": "HVNsmsa",
@@ -58,7 +91,7 @@
           "existing": "yxn",
           "word": 3
         },
-        "gloss": "and old harvest",
+        "gloss": "the old",
         "language": "he",
         "lemma": "יָשָׁן",
         "morph": "HC/Aamsa",
@@ -74,7 +107,7 @@
           "existing": "pnh",
           "word": 2
         },
-        "gloss": "from before",
+        "gloss": "to make room for",
         "language": "he",
         "lemma": "מִפְּנֵי",
         "morph": "HR/Ncbpc",
@@ -90,7 +123,7 @@
           "existing": "7dx",
           "word": 1
         },
-        "gloss": "the new harvest",
+        "gloss": "the new",
         "language": "he",
         "lemma": "חָדָשׁ",
         "morph": "HAamsa",
@@ -106,7 +139,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "you will bring out",
+        "gloss": "and you will clear out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HVhi2mp",

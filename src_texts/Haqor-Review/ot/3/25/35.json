@@ -1,6 +1,59 @@
 {
   "book": 3,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "If",
+        "position": 0
+      },
+      {
+        "gloss": "becomes poor",
+        "position": 1
+      },
+      {
+        "gloss": "your brother",
+        "position": 2
+      },
+      {
+        "gloss": "and loses",
+        "position": 3
+      },
+      {
+        "gloss": "the means to support himself",
+        "position": 4
+      },
+      {
+        "gloss": "beside you",
+        "position": 5
+      },
+      {
+        "gloss": "you shall support",
+        "position": 6
+      },
+      {
+        "gloss": "him",
+        "position": 7
+      },
+      {
+        "gloss": "As a resident alien",
+        "position": 8
+      },
+      {
+        "gloss": "or a temporary resident",
+        "position": 9
+      },
+      {
+        "gloss": "he shall live",
+        "position": 10
+      },
+      {
+        "gloss": "with you",
+        "position": 11
+      }
+    ],
+    "translation": "[If|0] [your brother|2] [becomes poor|1] [and loses|3] [the means to support himself|4] [beside you|5], [you shall support|6] [him|7]. [As a resident alien|8] [or a temporary resident|9] [he shall live|10] [with you|11]."
+  },
   "source": "ot",
   "verse": 35,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "and if",
+        "gloss": "If",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC/C",
@@ -28,7 +81,7 @@
           },
           "word": 0
         },
-        "gloss": "he will become impoverished",
+        "gloss": "becomes poor",
         "language": "he",
         "lemma": "מוּךְ",
         "morph": "HVqi3ms",
@@ -44,7 +97,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "brother your",
+        "gloss": "your brother",
         "language": "he",
         "lemma": "אָח",
         "morph": "HNcmsc/Sp2ms",
@@ -60,7 +113,7 @@
           "existing": "mw6",
           "word": 0
         },
-        "gloss": "and it will slip",
+        "gloss": "and loses",
         "language": "he",
         "lemma": "מוֹט",
         "morph": "HC/Vqq3fs",
@@ -76,7 +129,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand his",
+        "gloss": "the means to support himself",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp3ms",
@@ -92,7 +145,7 @@
           "existing": "3mm",
           "word": 1
         },
-        "gloss": "with you",
+        "gloss": "beside you",
         "language": "he",
         "lemma": "עִם",
         "morph": "HR/Sp2fs",
@@ -108,7 +161,7 @@
           "existing": "7zq",
           "word": 0
         },
-        "gloss": "and you will strengthen",
+        "gloss": "you shall support",
         "language": "he",
         "lemma": "חָזַק",
         "morph": "HC/Vhq2ms",
@@ -140,7 +193,7 @@
           "existing": "gwr",
           "word": 1
         },
-        "gloss": "a sojourner",
+        "gloss": "As a resident alien",
         "language": "he",
         "lemma": "גֵּר",
         "morph": "HNcmsa",
@@ -156,7 +209,7 @@
           "existing": "yxb",
           "word": 2
         },
-        "gloss": "and a resident alien",
+        "gloss": "or a temporary resident",
         "language": "he",
         "lemma": "תּוֹשָׁב",
         "morph": "HC/Ncmsa",
@@ -172,7 +225,7 @@
           "existing": "7yh",
           "word": 1
         },
-        "gloss": "and he will live",
+        "gloss": "he shall live",
         "language": "he",
         "lemma": "חָיָה",
         "morph": "HC/Vqq3ms",

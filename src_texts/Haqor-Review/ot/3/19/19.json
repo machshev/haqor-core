@@ -1,6 +1,79 @@
 {
   "book": 3,
   "chapter": 19,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "object",
+        "position": 0
+      },
+      {
+        "gloss": "my statutes",
+        "position": 1
+      },
+      {
+        "gloss": "You shall keep",
+        "position": 2
+      },
+      {
+        "gloss": "your livestock",
+        "position": 3
+      },
+      {
+        "gloss": "not",
+        "position": 4
+      },
+      {
+        "gloss": "You shall breed",
+        "position": 5
+      },
+      {
+        "gloss": "with another kind",
+        "position": 6
+      },
+      {
+        "gloss": "your field",
+        "position": 7
+      },
+      {
+        "gloss": "not",
+        "position": 8
+      },
+      {
+        "gloss": "You shall sow",
+        "position": 9
+      },
+      {
+        "gloss": "with two kinds of seed",
+        "position": 10
+      },
+      {
+        "gloss": "A garment",
+        "position": 11
+      },
+      {
+        "gloss": "of two kinds",
+        "position": 12
+      },
+      {
+        "gloss": "of fiber woven together",
+        "position": 13
+      },
+      {
+        "gloss": "not",
+        "position": 14
+      },
+      {
+        "gloss": "shall be worn",
+        "position": 15
+      },
+      {
+        "gloss": "by you",
+        "position": 16
+      }
+    ],
+    "translation": "[You shall keep|2] {([object|0])} [my statutes|1]. [You shall|5] [not|4] [breed|5] [your livestock|3] [with another kind|6]. [You shall|9] [not|8] [sow|9] [your field|7] [with two kinds of seed|10]. [A garment|11] [of two kinds|12] [of fiber woven together|13] [shall|15] [not|14] [be worn|15] [by you|16]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -26,7 +99,7 @@
           "existing": "7qq",
           "word": 1
         },
-        "gloss": "statutes my",
+        "gloss": "my statutes",
         "language": "he",
         "lemma": "חֻקָּה",
         "morph": "HNcbpc/Sp1cs",
@@ -42,7 +115,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "you will keep",
+        "gloss": "You shall keep",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HVqi2mp",
@@ -58,7 +131,7 @@
           "existing": "bhm",
           "word": 0
         },
-        "gloss": "livestock your",
+        "gloss": "your livestock",
         "language": "he",
         "lemma": "בְּהֵמָה",
         "morph": "HNcfsc/Sp2ms",
@@ -90,7 +163,7 @@
           "existing": "rb3",
           "word": 7
         },
-        "gloss": "you will make lie",
+        "gloss": "You shall breed",
         "language": "he",
         "lemma": "רָבַע",
         "morph": "HVhi2ms",
@@ -106,7 +179,7 @@
           "existing": "kl2",
           "word": 2
         },
-        "gloss": "two kinds",
+        "gloss": "with another kind",
         "language": "he",
         "lemma": "כִּלְאַיִם",
         "morph": "HNcmda",
@@ -122,7 +195,7 @@
           "existing": "cdh",
           "word": 0
         },
-        "gloss": "field your",
+        "gloss": "your field",
         "language": "he",
         "lemma": "שָׂדֶה",
         "morph": "HNcmsc/Sp2ms",
@@ -154,7 +227,7 @@
           "existing": "zr3",
           "word": 1
         },
-        "gloss": "you will sow",
+        "gloss": "You shall sow",
         "language": "he",
         "lemma": "זָרַע",
         "morph": "HVqi2ms",
@@ -170,7 +243,7 @@
           "existing": "kl2",
           "word": 2
         },
-        "gloss": "two kinds",
+        "gloss": "with two kinds of seed",
         "language": "he",
         "lemma": "כִּלְאַיִם",
         "morph": "HNcmda",
@@ -186,7 +259,7 @@
           "existing": "bgd",
           "word": 0
         },
-        "gloss": "and clothing",
+        "gloss": "A garment",
         "language": "he",
         "lemma": "בֶּגֶד",
         "morph": "HC/Ncmsc",
@@ -202,7 +275,7 @@
           "existing": "kl2",
           "word": 2
         },
-        "gloss": "two kinds",
+        "gloss": "of two kinds",
         "language": "he",
         "lemma": "כִּלְאַיִם",
         "morph": "HNcmda",
@@ -220,7 +293,7 @@
           },
           "word": 0
         },
-        "gloss": "mixed stuff",
+        "gloss": "of fiber woven together",
         "language": "he",
         "lemma": "שַׁעַטְנֵז",
         "morph": "HNcmsa",
@@ -253,7 +326,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "it will go up",
+        "gloss": "shall be worn",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HVqi3ms",
@@ -269,7 +342,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on you",
+        "gloss": "by you",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp2ms",

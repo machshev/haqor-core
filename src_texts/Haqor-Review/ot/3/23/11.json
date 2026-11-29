@@ -1,6 +1,51 @@
 {
   "book": 3,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he shall wave",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the sheaf",
+        "position": 2
+      },
+      {
+        "gloss": "before",
+        "position": 3
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 4
+      },
+      {
+        "gloss": "for your acceptance",
+        "position": 5
+      },
+      {
+        "gloss": "On the day after",
+        "position": 6
+      },
+      {
+        "gloss": "the Sabbath",
+        "position": 7
+      },
+      {
+        "gloss": "shall wave it",
+        "position": 8
+      },
+      {
+        "gloss": "the priest",
+        "position": 9
+      }
+    ],
+    "translation": "[And he shall wave|0] {([object|1])} [the sheaf|2] [before|3] [Yahweh|4] [for your acceptance|5]. [On the day after|6] [the Sabbath|7] [the priest|9] [shall wave it|8]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "nwp",
           "word": 0
         },
-        "gloss": "and he will wave",
+        "gloss": "And he shall wave",
         "language": "he",
         "lemma": "נוּף",
         "morph": "HC/Vhq3ms",
@@ -26,7 +71,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +135,7 @@
           "existing": "r9h",
           "word": 1
         },
-        "gloss": "for acceptance your",
+        "gloss": "for your acceptance",
         "language": "he",
         "lemma": "רָצוֹן",
         "morph": "HR/Ncmsc/Sp2mp",
@@ -106,7 +151,7 @@
           "existing": "m7r",
           "word": 1
         },
-        "gloss": "from the next day of",
+        "gloss": "On the day after",
         "language": "he",
         "lemma": "מָחֳרָת",
         "morph": "HR/Ncfsc",
@@ -122,7 +167,7 @@
           "existing": "xbt",
           "word": 0
         },
-        "gloss": "the sabbath",
+        "gloss": "the Sabbath",
         "language": "he",
         "lemma": "שַׁבָּת",
         "morph": "HTd/Ncbsa",
@@ -138,7 +183,7 @@
           "existing": "nwp",
           "word": 0
         },
-        "gloss": "he will wave it",
+        "gloss": "shall wave it",
         "language": "he",
         "lemma": "נוּף",
         "morph": "HVhi3ms/Sp3ms",

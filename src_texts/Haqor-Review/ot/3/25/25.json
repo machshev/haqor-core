@@ -1,6 +1,63 @@
 {
   "book": 3,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "If",
+        "position": 0
+      },
+      {
+        "gloss": "becomes poor",
+        "position": 1
+      },
+      {
+        "gloss": "your brother",
+        "position": 2
+      },
+      {
+        "gloss": "and sells",
+        "position": 3
+      },
+      {
+        "gloss": "some of his possession",
+        "position": 4
+      },
+      {
+        "gloss": "then shall come",
+        "position": 5
+      },
+      {
+        "gloss": "his redeemer",
+        "position": 6
+      },
+      {
+        "gloss": "the nearest",
+        "position": 7
+      },
+      {
+        "gloss": "to him",
+        "position": 8
+      },
+      {
+        "gloss": "and redeem",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "the thing sold",
+        "position": 11
+      },
+      {
+        "gloss": "by his brother",
+        "position": 12
+      }
+    ],
+    "translation": "[If|0] [your brother|2] [becomes poor|1] [and sells|3] [some of his possession|4], [then|5] [his redeemer|6], [the nearest|7] [to him|8], [shall come|5] [and redeem|9] {([object|10])} [the thing sold|11] [by his brother|12]."
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "If",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -28,7 +85,7 @@
           },
           "word": 0
         },
-        "gloss": "he will become impoverished",
+        "gloss": "becomes poor",
         "language": "he",
         "lemma": "מוּךְ",
         "morph": "HVqi3ms",
@@ -44,7 +101,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "brother your",
+        "gloss": "your brother",
         "language": "he",
         "lemma": "אָח",
         "morph": "HNcmsc/Sp2ms",
@@ -60,7 +117,7 @@
           "existing": "mkr",
           "word": 0
         },
-        "gloss": "and he will sell",
+        "gloss": "and sells",
         "language": "he",
         "lemma": "מָכַר",
         "morph": "HC/Vqq3ms",
@@ -76,7 +133,7 @@
           "existing": "27z",
           "word": 1
         },
-        "gloss": "some of possession his",
+        "gloss": "some of his possession",
         "language": "he",
         "lemma": "אֲחֻזָּה",
         "morph": "HR/Ncfsc/Sp3ms",
@@ -92,7 +149,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he will come",
+        "gloss": "then shall come",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqq3ms",
@@ -108,7 +165,7 @@
           "existing": "g2l",
           "word": 0
         },
-        "gloss": "kinsman-redeemer his",
+        "gloss": "his redeemer",
         "language": "he",
         "lemma": "גָּאַל",
         "morph": "HVqrmsc/Sp3ms",
@@ -124,7 +181,7 @@
           "existing": "qrb",
           "word": 3
         },
-        "gloss": "near",
+        "gloss": "the nearest",
         "language": "he",
         "lemma": "קָרוֹב",
         "morph": "HTd/Aamsa",
@@ -156,7 +213,7 @@
           "existing": "g2l",
           "word": 0
         },
-        "gloss": "and he will redeem",
+        "gloss": "and redeem",
         "language": "he",
         "lemma": "גָּאַל",
         "morph": "HC/Vqq3ms",
@@ -172,7 +229,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -188,7 +245,7 @@
           "existing": "mkr",
           "word": 1
         },
-        "gloss": "the thing sold of",
+        "gloss": "the thing sold",
         "language": "he",
         "lemma": "מִמְכָּר",
         "morph": "HNcmsc",
@@ -204,7 +261,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "brother his",
+        "gloss": "by his brother",
         "language": "he",
         "lemma": "אָח",
         "morph": "HNcmsc/Sp3ms",

@@ -1,6 +1,43 @@
 {
   "book": 3,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And declared",
+        "position": 0
+      },
+      {
+        "gloss": "Moses",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the appointed times of",
+        "position": 3
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 4
+      },
+      {
+        "gloss": "to",
+        "position": 5
+      },
+      {
+        "gloss": "the sons of",
+        "position": 6
+      },
+      {
+        "gloss": "Israel",
+        "position": 7
+      }
+    ],
+    "translation": "[And|0] [Moses|1] [declared|0] {([object|2])} [the appointed times of|3] [Yahweh|4] [to|5] [the sons of|6] [Israel|7]."
+  },
   "source": "ot",
   "verse": 44,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "and he spoke",
+        "gloss": "And declared",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HC/Vpw3ms",
@@ -42,7 +79,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +95,7 @@
           "existing": "y3d",
           "word": 0
         },
-        "gloss": "the appointed feasts of",
+        "gloss": "the appointed times of",
         "language": "he",
         "lemma": "מוֹעֵד",
         "morph": "HNcmpc",
@@ -106,7 +143,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",

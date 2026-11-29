@@ -1,6 +1,35 @@
 {
   "book": 3,
   "chapter": 26,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you will eat",
+        "position": 0
+      },
+      {
+        "gloss": "the flesh of",
+        "position": 1
+      },
+      {
+        "gloss": "your sons",
+        "position": 2
+      },
+      {
+        "gloss": "and the flesh of",
+        "position": 3
+      },
+      {
+        "gloss": "your daughters",
+        "position": 4
+      },
+      {
+        "gloss": "you will eat",
+        "position": 5
+      }
+    ],
+    "translation": "[And you will eat|0] [the flesh of|1] [your sons|2], [and the flesh of|3] [your daughters|4] [you will eat|5]."
+  },
   "source": "ot",
   "verse": 29,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "and you will eat",
+        "gloss": "And you will eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HC/Vqq2mp",
@@ -42,7 +71,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "sons your",
+        "gloss": "your sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc/Sp2mp",
@@ -74,7 +103,7 @@
           "existing": "bnh",
           "word": 1
         },
-        "gloss": "daughters your",
+        "gloss": "your daughters",
         "language": "he",
         "lemma": "בַּת",
         "morph": "HNcfpc/Sp2mp",

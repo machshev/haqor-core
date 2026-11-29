@@ -1,6 +1,67 @@
 {
   "book": 3,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "object",
+        "position": 0
+      },
+      {
+        "gloss": "The self grown produce of",
+        "position": 1
+      },
+      {
+        "gloss": "your harvest",
+        "position": 2
+      },
+      {
+        "gloss": "not",
+        "position": 3
+      },
+      {
+        "gloss": "you shall reap",
+        "position": 4
+      },
+      {
+        "gloss": "and",
+        "position": 5
+      },
+      {
+        "gloss": "the grapes of",
+        "position": 6
+      },
+      {
+        "gloss": "your untrimmed vines",
+        "position": 7
+      },
+      {
+        "gloss": "not",
+        "position": 8
+      },
+      {
+        "gloss": "you shall gather",
+        "position": 9
+      },
+      {
+        "gloss": "a year of",
+        "position": 10
+      },
+      {
+        "gloss": "sabbath",
+        "position": 11
+      },
+      {
+        "gloss": "It shall be",
+        "position": 12
+      },
+      {
+        "gloss": "for the land",
+        "position": 13
+      }
+    ],
+    "translation": "{([object|0])} [The self|1]-[grown produce of|1] [your harvest|2] [you shall|4] [not|3] [reap|4], [and|5] [the grapes of|6] [your untrimmed vines|7] [you shall|9] [not|8] [gather|9]. [It shall be|12] [a year of|10] [sabbath|11] [for the land|13]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -28,7 +89,7 @@
           },
           "word": 2
         },
-        "gloss": "the self-sown grain of",
+        "gloss": "The self grown produce of",
         "language": "he",
         "lemma": "סָפִיחַ",
         "morph": "HNcmsc",
@@ -44,7 +105,7 @@
           "existing": "q9r",
           "word": 0
         },
-        "gloss": "harvest your",
+        "gloss": "your harvest",
         "language": "he",
         "lemma": "קָצִיר",
         "morph": "HNcmsc/Sp2ms",
@@ -76,7 +137,7 @@
           "existing": "q9r",
           "word": 1
         },
-        "gloss": "you will harvest",
+        "gloss": "you shall reap",
         "language": "he",
         "lemma": "קָצַר",
         "morph": "HVqi2ms",
@@ -92,7 +153,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -108,7 +169,7 @@
           "existing": "3nb",
           "word": 0
         },
-        "gloss": "the grapes",
+        "gloss": "the grapes of",
         "language": "he",
         "lemma": "עֵנָב",
         "morph": "HNcmpc",
@@ -124,7 +185,7 @@
           "existing": "nzr",
           "word": 0
         },
-        "gloss": "untrimmed vines your",
+        "gloss": "your untrimmed vines",
         "language": "he",
         "lemma": "נָזִיר",
         "morph": "HNcmpc/Sp2ms",
@@ -156,7 +217,7 @@
           "existing": "b9r",
           "word": 0
         },
-        "gloss": "you will gather grapes",
+        "gloss": "you shall gather",
         "language": "he",
         "lemma": "בָּצַר",
         "morph": "HVqi2ms",
@@ -188,7 +249,7 @@
           "existing": "xbt",
           "word": 2
         },
-        "gloss": "sabbath observance",
+        "gloss": "sabbath",
         "language": "he",
         "lemma": "שַׁבָּתוֹן",
         "morph": "HNcmsa",
@@ -204,7 +265,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will belong",
+        "gloss": "It shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -220,7 +281,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "to the land",
+        "gloss": "for the land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HRd/Ncbsa",

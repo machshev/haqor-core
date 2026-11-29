@@ -1,6 +1,59 @@
 {
   "book": 3,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And a man",
+        "position": 0
+      },
+      {
+        "gloss": "who",
+        "position": 1
+      },
+      {
+        "gloss": "lies",
+        "position": 2
+      },
+      {
+        "gloss": "with",
+        "position": 3
+      },
+      {
+        "gloss": "his aunt",
+        "position": 4
+      },
+      {
+        "gloss": "the nakedness of",
+        "position": 5
+      },
+      {
+        "gloss": "his uncle",
+        "position": 6
+      },
+      {
+        "gloss": "he has uncovered",
+        "position": 7
+      },
+      {
+        "gloss": "their sin",
+        "position": 8
+      },
+      {
+        "gloss": "They will bear",
+        "position": 9
+      },
+      {
+        "gloss": "childless",
+        "position": 10
+      },
+      {
+        "gloss": "they will die",
+        "position": 11
+      }
+    ],
+    "translation": "[And a man|0] [who|1] [lies|2] [with|3] [his aunt|4], [he has uncovered|7] [the nakedness of|5] [his uncle|6]. [They will bear|9] [their sin|8]; [they will die|11] [childless|10]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "and a man",
+        "gloss": "And a man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HC/Ncmsa",
@@ -42,7 +95,7 @@
           "existing": "xkb",
           "word": 0
         },
-        "gloss": "he will lie with",
+        "gloss": "lies",
         "language": "he",
         "lemma": "שָׁכַב",
         "morph": "HVqi3ms",
@@ -58,7 +111,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "←",
+        "gloss": "with",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR",
@@ -74,7 +127,7 @@
           "existing": "dwd",
           "word": 3
         },
-        "gloss": "aunt his",
+        "gloss": "his aunt",
         "language": "he",
         "lemma": "דֹּדָה",
         "morph": "HNcfsc/Sp3ms",
@@ -106,7 +159,7 @@
           "existing": "dwd",
           "word": 0
         },
-        "gloss": "uncle his",
+        "gloss": "his uncle",
         "language": "he",
         "lemma": "דּוֹד",
         "morph": "HNcmsc/Sp3ms",
@@ -138,7 +191,7 @@
           "existing": "762",
           "word": 2
         },
-        "gloss": "sin their",
+        "gloss": "their sin",
         "language": "he",
         "lemma": "חֵטְא",
         "morph": "HNcmsc/Sp3mp",
@@ -154,7 +207,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "they will bear",
+        "gloss": "They will bear",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqi3mp",

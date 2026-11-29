@@ -1,6 +1,75 @@
 {
   "book": 3,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "any",
+        "position": 1
+      },
+      {
+        "gloss": "man",
+        "position": 2
+      },
+      {
+        "gloss": "who",
+        "position": 3
+      },
+      {
+        "gloss": "curses",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "his father",
+        "position": 6
+      },
+      {
+        "gloss": "or",
+        "position": 7
+      },
+      {
+        "gloss": "his mother",
+        "position": 8
+      },
+      {
+        "gloss": "certainly",
+        "position": 9
+      },
+      {
+        "gloss": "shall be put to death",
+        "position": 10
+      },
+      {
+        "gloss": "his father",
+        "position": 11
+      },
+      {
+        "gloss": "or his mother",
+        "position": 12
+      },
+      {
+        "gloss": "He has cursed",
+        "position": 13
+      },
+      {
+        "gloss": "His blood",
+        "position": 14
+      },
+      {
+        "gloss": "is on him",
+        "position": 15
+      }
+    ],
+    "translation": "[For|0] [any|1] [man|2] [who|3] [curses|4] {([object|5])} [his father|6] [or|7] [his mother|8] [shall|10] [certainly|9] [be put to death|10]. [He has cursed|13] [his father|11] [or his mother|12]. [His blood|14] [is on him|15]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +95,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "a person",
+        "gloss": "any",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -42,7 +111,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "a person",
+        "gloss": "man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -74,7 +143,7 @@
           "existing": "qll",
           "word": 0
         },
-        "gloss": "he will curse",
+        "gloss": "curses",
         "language": "he",
         "lemma": "קָלַל",
         "morph": "HVpi3ms",
@@ -90,7 +159,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +175,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father his",
+        "gloss": "his father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp3ms",
@@ -122,7 +191,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "or",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -138,7 +207,7 @@
           "existing": "2mm",
           "word": 1
         },
-        "gloss": "mother his",
+        "gloss": "his mother",
         "language": "he",
         "lemma": "אֵם",
         "morph": "HNcfsc/Sp3ms",
@@ -170,7 +239,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "he will be put to death",
+        "gloss": "shall be put to death",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HVHi3ms",
@@ -186,7 +255,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father his",
+        "gloss": "his father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp3ms",
@@ -202,7 +271,7 @@
           "existing": "2mm",
           "word": 1
         },
-        "gloss": "and mother his",
+        "gloss": "or his mother",
         "language": "he",
         "lemma": "אֵם",
         "morph": "HC/Ncfsc/Sp3ms",
@@ -218,7 +287,7 @@
           "existing": "qll",
           "word": 0
         },
-        "gloss": "he has cursed",
+        "gloss": "He has cursed",
         "language": "he",
         "lemma": "קָלַל",
         "morph": "HVpp3ms",
@@ -234,7 +303,7 @@
           "existing": "dm",
           "word": 0
         },
-        "gloss": "blood his",
+        "gloss": "His blood",
         "language": "he",
         "lemma": "דָּם",
         "morph": "HNcmpc/Sp3ms",
@@ -250,7 +319,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "are on him",
+        "gloss": "is on him",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3ms",

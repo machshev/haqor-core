@@ -1,6 +1,55 @@
 {
   "book": 3,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Any",
+        "position": 0
+      },
+      {
+        "gloss": "layperson",
+        "position": 1
+      },
+      {
+        "gloss": "not",
+        "position": 2
+      },
+      {
+        "gloss": "may eat",
+        "position": 3
+      },
+      {
+        "gloss": "sacred food",
+        "position": 4
+      },
+      {
+        "gloss": "A resident of",
+        "position": 5
+      },
+      {
+        "gloss": "a priest’s household",
+        "position": 6
+      },
+      {
+        "gloss": "or a hired worker",
+        "position": 7
+      },
+      {
+        "gloss": "not",
+        "position": 8
+      },
+      {
+        "gloss": "may eat",
+        "position": 9
+      },
+      {
+        "gloss": "sacred food",
+        "position": 10
+      }
+    ],
+    "translation": "[Any|0] [layperson|1] [may|3] [not|2] [eat|3] [sacred food|4]. [A resident of|5] [a priest’s household|6] [or a hired worker|7] [may|9] [not|8] [eat|9] [sacred food|10]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "and any",
+        "gloss": "Any",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/Ncmsc",
@@ -26,7 +75,7 @@
           "existing": "zwr",
           "word": 0
         },
-        "gloss": "stranger",
+        "gloss": "layperson",
         "language": "he",
         "lemma": "זוּר",
         "morph": "HAamsa",
@@ -58,7 +107,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "he will eat",
+        "gloss": "may eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi3ms",
@@ -74,7 +123,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "a holy thing",
+        "gloss": "sacred food",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HNcmsa",
@@ -90,7 +139,7 @@
           "existing": "yxb",
           "word": 2
         },
-        "gloss": "a resident alien of",
+        "gloss": "A resident of",
         "language": "he",
         "lemma": "תּוֹשָׁב",
         "morph": "HNcmsc",
@@ -106,7 +155,7 @@
           "existing": "khn",
           "word": 0
         },
-        "gloss": "a priest",
+        "gloss": "a priest’s household",
         "language": "he",
         "lemma": "כֹּהֵן",
         "morph": "HNcmsa",
@@ -122,7 +171,7 @@
           "existing": "ckr",
           "word": 2
         },
-        "gloss": "and a hired laborer",
+        "gloss": "or a hired worker",
         "language": "he",
         "lemma": "שָׂכִיר",
         "morph": "HC/Ncmsa",
@@ -154,7 +203,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "he will eat",
+        "gloss": "may eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi3ms",
@@ -170,7 +219,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "a holy thing",
+        "gloss": "sacred food",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HNcmsa",

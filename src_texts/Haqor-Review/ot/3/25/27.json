@@ -1,6 +1,63 @@
 {
   "book": 3,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "he shall calculate",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the years since",
+        "position": 2
+      },
+      {
+        "gloss": "its sale",
+        "position": 3
+      },
+      {
+        "gloss": "and repay",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "the balance",
+        "position": 6
+      },
+      {
+        "gloss": "to the man",
+        "position": 7
+      },
+      {
+        "gloss": "whom",
+        "position": 8
+      },
+      {
+        "gloss": "he sold it",
+        "position": 9
+      },
+      {
+        "gloss": "to",
+        "position": 10
+      },
+      {
+        "gloss": "Then he may return",
+        "position": 11
+      },
+      {
+        "gloss": "to his holding",
+        "position": 12
+      }
+    ],
+    "translation": "[he shall calculate|0] {([object|1])} [the years since|2] [its sale|3] [and repay|4] {([object|5])} [the balance|6] [to the man|7] [to|10] [whom|8] [he sold it|9]. [Then he may return|11] [to his holding|12]."
+  },
   "source": "ot",
   "verse": 27,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "7xb",
           "word": 0
         },
-        "gloss": "and he will calculate",
+        "gloss": "he shall calculate",
         "language": "he",
         "lemma": "חָשַׁב",
         "morph": "HC/Vpq3ms",
@@ -26,7 +83,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +99,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "the years of",
+        "gloss": "the years since",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HAcmdc",
@@ -58,7 +115,7 @@
           "existing": "mkr",
           "word": 1
         },
-        "gloss": "sale its",
+        "gloss": "its sale",
         "language": "he",
         "lemma": "מִמְכָּר",
         "morph": "HNcmsc/Sp3ms",
@@ -74,7 +131,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "and he will repay",
+        "gloss": "and repay",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HC/Vhq3ms",
@@ -90,7 +147,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +163,7 @@
           "existing": "3dp",
           "word": 0
         },
-        "gloss": "the surplus",
+        "gloss": "the balance",
         "language": "he",
         "lemma": "עָדַף",
         "morph": "HTd/Vqrmsa",
@@ -122,7 +179,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "to the person",
+        "gloss": "to the man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HRd/Ncmsa",
@@ -170,7 +227,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to him",
+        "gloss": "to",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -186,7 +243,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "and he will return",
+        "gloss": "Then he may return",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HC/Vqq3ms",
@@ -202,7 +259,7 @@
           "existing": "27z",
           "word": 1
         },
-        "gloss": "to possession his",
+        "gloss": "to his holding",
         "language": "he",
         "lemma": "אֲחֻזָּה",
         "morph": "HR/Ncfsc/Sp3ms",

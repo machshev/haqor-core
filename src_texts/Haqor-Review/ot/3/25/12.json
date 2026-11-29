@@ -1,6 +1,55 @@
 {
   "book": 3,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "a jubilee",
+        "position": 1
+      },
+      {
+        "gloss": "it is",
+        "position": 2
+      },
+      {
+        "gloss": "Holy",
+        "position": 3
+      },
+      {
+        "gloss": "it shall be",
+        "position": 4
+      },
+      {
+        "gloss": "to you",
+        "position": 5
+      },
+      {
+        "gloss": "From",
+        "position": 6
+      },
+      {
+        "gloss": "the field",
+        "position": 7
+      },
+      {
+        "gloss": "you shall eat",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "its produce",
+        "position": 10
+      }
+    ],
+    "translation": "[For|0] [it is|2] [a jubilee|1]. [Holy|3] [it shall be|4] [to you|5]. [From|6] [the field|7] [you shall eat|8] {([object|9])} [its produce|10]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +75,7 @@
           "existing": "ybl",
           "word": 7
         },
-        "gloss": "is a jubilee",
+        "gloss": "a jubilee",
         "language": "he",
         "lemma": "יוֹבֵל",
         "morph": "HNcmsa",
@@ -42,7 +91,7 @@
           "existing": "hw2",
           "word": 1
         },
-        "gloss": "it",
+        "gloss": "it is",
         "language": "he",
         "lemma": "הִיא",
         "morph": "HPp3fs",
@@ -58,7 +107,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "a holy thing",
+        "gloss": "Holy",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HNcmsa",
@@ -74,7 +123,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will be",
+        "gloss": "it shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3fs",
@@ -106,7 +155,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "from",
+        "gloss": "From",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR",
@@ -138,7 +187,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "you will eat",
+        "gloss": "you shall eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi2mp",
@@ -154,7 +203,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -170,7 +219,7 @@
           "existing": "bw2",
           "word": 1
         },
-        "gloss": "produce its",
+        "gloss": "its produce",
         "language": "he",
         "lemma": "תְּבוּאָה",
         "morph": "HNcfsc/Sp3fs",

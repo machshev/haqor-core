@@ -1,6 +1,55 @@
 {
   "book": 3,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "You shall offer",
+        "position": 0
+      },
+      {
+        "gloss": "on the day",
+        "position": 1
+      },
+      {
+        "gloss": "you wave",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "the sheaf",
+        "position": 4
+      },
+      {
+        "gloss": "a lamb",
+        "position": 5
+      },
+      {
+        "gloss": "without blemish",
+        "position": 6
+      },
+      {
+        "gloss": "in",
+        "position": 7
+      },
+      {
+        "gloss": "its first year",
+        "position": 8
+      },
+      {
+        "gloss": "as a burnt offering",
+        "position": 9
+      },
+      {
+        "gloss": "to Yahweh",
+        "position": 10
+      }
+    ],
+    "translation": "[You shall offer|0], [on the day|1] [you wave|2] {([object|3])} [the sheaf|4], [a lamb|5] [without blemish|6], [in|7] [its first year|8], [as a burnt offering|9] [to Yahweh|10]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and you will offer",
+        "gloss": "You shall offer",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqq2mp",
@@ -42,7 +91,7 @@
           "existing": "nwp",
           "word": 0
         },
-        "gloss": "wave you",
+        "gloss": "you wave",
         "language": "he",
         "lemma": "נוּף",
         "morph": "HVhc/Sp2mp",
@@ -58,7 +107,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +139,7 @@
           "existing": "kbc",
           "word": 0
         },
-        "gloss": "a male lamb",
+        "gloss": "a lamb",
         "language": "he",
         "lemma": "כֶּבֶשׂ",
         "morph": "HNcmsa",
@@ -106,7 +155,7 @@
           "existing": "tmm",
           "word": 0
         },
-        "gloss": "unblemished",
+        "gloss": "without blemish",
         "language": "he",
         "lemma": "תָּמִים",
         "morph": "HAamsa",
@@ -122,7 +171,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "a son of",
+        "gloss": "in",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -138,7 +187,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "year its",
+        "gloss": "its first year",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HNcfsc/Sp3ms",
@@ -154,7 +203,7 @@
           "existing": "3lh",
           "word": 2
         },
-        "gloss": "to a burnt offering",
+        "gloss": "as a burnt offering",
         "language": "he",
         "lemma": "עֹלָה",
         "morph": "HR/Ncfsa",

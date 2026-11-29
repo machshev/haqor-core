@@ -1,6 +1,91 @@
 {
   "book": 3,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "You shall keep",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "all",
+        "position": 2
+      },
+      {
+        "gloss": "my statutes",
+        "position": 3
+      },
+      {
+        "gloss": "and",
+        "position": 4
+      },
+      {
+        "gloss": "all",
+        "position": 5
+      },
+      {
+        "gloss": "my judgments",
+        "position": 6
+      },
+      {
+        "gloss": "and carry out",
+        "position": 7
+      },
+      {
+        "gloss": "them",
+        "position": 8
+      },
+      {
+        "gloss": "Then not",
+        "position": 9
+      },
+      {
+        "gloss": "will vomit out",
+        "position": 10
+      },
+      {
+        "gloss": "you",
+        "position": 11
+      },
+      {
+        "gloss": "the land",
+        "position": 12
+      },
+      {
+        "gloss": "to which",
+        "position": 13
+      },
+      {
+        "gloss": "I am",
+        "position": 14
+      },
+      {
+        "gloss": "bringing",
+        "position": 15
+      },
+      {
+        "gloss": "you",
+        "position": 16
+      },
+      {
+        "gloss": "there",
+        "position": 17
+      },
+      {
+        "gloss": "to dwell",
+        "position": 18
+      },
+      {
+        "gloss": "in it",
+        "position": 19
+      }
+    ],
+    "translation": "[You shall keep|0] {([object|1])} [all|2] [my statutes|3] [and|4] [all|5] [my judgments|6] [and carry|7] [them|8] [out|7]. [Then|9] [the land|12] [to which|13] [I am|14] [bringing|15] [you|16], [there|17] [to dwell|18] [in it|19], [will|10] [not|9] [vomit|10] [you|11] [out|10]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "and you will keep",
+        "gloss": "You shall keep",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HC/Vqq2mp",
@@ -26,7 +111,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +143,7 @@
           "existing": "7qq",
           "word": 1
         },
-        "gloss": "statutes my",
+        "gloss": "my statutes",
         "language": "he",
         "lemma": "חֻקָּה",
         "morph": "HNcbpc/Sp1cs",
@@ -74,7 +159,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -106,7 +191,7 @@
           "existing": "xp6",
           "word": 0
         },
-        "gloss": "judgments my",
+        "gloss": "my judgments",
         "language": "he",
         "lemma": "מִשְׁפָּט",
         "morph": "HNcmpc/Sp1cs",
@@ -122,7 +207,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and you will do",
+        "gloss": "and carry out",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqq2mp",
@@ -138,7 +223,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← them",
+        "gloss": "them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",
@@ -154,7 +239,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "Then not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -172,7 +257,7 @@
           },
           "word": 0
         },
-        "gloss": "it will vomit up",
+        "gloss": "will vomit out",
         "language": "he",
         "lemma": "קִיא",
         "morph": "HVhi3fs",
@@ -188,7 +273,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2mp",
@@ -220,7 +305,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "where",
+        "gloss": "to which",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -236,7 +321,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "I",
+        "gloss": "I am",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HPp1cs",
@@ -252,7 +337,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "am about to bring",
+        "gloss": "bringing",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVhrmsa",
@@ -268,7 +353,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2mp",
@@ -284,7 +369,7 @@
           "existing": "xm",
           "word": 1
         },
-        "gloss": "there towards",
+        "gloss": "there",
         "language": "he",
         "lemma": "שָׁם",
         "morph": "HD/Sd",
