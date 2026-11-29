@@ -9809,6 +9809,24 @@ mod tests {
     }
 
     #[test]
+    fn builtin_commentary_comes_from_the_runtime_database() {
+        require_data!();
+        let bible = Bible::open(data_dir()).unwrap();
+        let notes = bible.builtin_commentary().unwrap();
+        // The shipped notes, each in the app's shape, if this database has
+        // them; none from one built before there were any.
+        if bible.has_table("commentary").unwrap() {
+            assert!(notes.iter().any(|(id, _)| id == "gen-2-15-set-down"));
+            for (_, json) in &notes {
+                let note: serde_json::Value = serde_json::from_str(json).unwrap();
+                assert!(note["text"].as_str().is_some_and(|t| !t.is_empty()));
+            }
+        } else {
+            assert!(notes.is_empty());
+        }
+    }
+
+    #[test]
     fn commentary_notes_save_and_delete_by_id() {
         require_data!();
         let bible = Bible::open(data_dir()).unwrap();

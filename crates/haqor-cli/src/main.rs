@@ -407,6 +407,16 @@ enum DbCommands {
         #[arg(short, long, default_value = "src_texts")]
         src_texts: PathBuf,
     },
+    /// Rebuild the commentary of a runtime haqor.db in place from
+    /// `data/commentary`, checking every note first.
+    GenCommentary {
+        /// Runtime database to update.
+        #[arg(short, long, default_value = "data/haqor.db")]
+        db: PathBuf,
+        /// Haqor's commentary, one note per file.
+        #[arg(long, default_value = "data/commentary")]
+        commentary: PathBuf,
+    },
     /// Rebuild the apologetics of a runtime haqor.db in place from
     /// `data/apologetics.json`.
     GenApologetics {
@@ -886,6 +896,16 @@ fn main() -> Result<()> {
                 print!(
                     "{}",
                     haqor_db_gen::lexicon_brief(&data_dir, &root, examples, min_score, &src_texts)?
+                );
+            }
+            DbCommands::GenCommentary { db, commentary } => {
+                let summary = haqor_db_gen::gen_commentary(&db, &commentary)?;
+                println!(
+                    "Wrote {} commentary notes, on {} passages and {} other elements, to {}",
+                    summary.notes,
+                    summary.anchors,
+                    summary.refs,
+                    db.display()
                 );
             }
             DbCommands::GenApologetics {

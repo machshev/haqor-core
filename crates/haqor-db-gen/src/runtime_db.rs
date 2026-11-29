@@ -438,6 +438,11 @@ pub fn generate_runtime(
         &data_dir.join(crate::haqor_lexicon::LEXICON_DIR),
         src_texts,
     )?;
+    // After the verses and names its notes are checked against.
+    crate::commentary::build_commentary(
+        &Connection::open(output)?,
+        &data_dir.join(crate::commentary::COMMENTARY_DIR),
+    )?;
 
     // VACUUM cannot run on an attached database, so the reclaim happens on the
     // finished file. It matters: the bulk load leaves the free pages that make

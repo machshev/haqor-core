@@ -8,6 +8,7 @@ mod apologetics;
 mod artifacts;
 mod cognate_search;
 mod cognates;
+mod commentary;
 mod egyptian;
 mod events;
 mod geocoding;
@@ -48,6 +49,7 @@ mod xml;
 pub use apologetics::{APOLOGETICS, ApologeticsSummary, build_apologetics, gen_apologetics};
 pub use artifacts::{ARTIFACTS, ArtifactsSummary, build_artifacts, gen_artifacts};
 pub use cognates::{Lang as CognateLang, cognate_keys};
+pub use commentary::{COMMENTARY_DIR, CommentarySummary, build_commentary, gen_commentary};
 pub use events::{EVENT_OVERRIDES, EventsSummary};
 pub use haqor_core::normalize_surface;
 pub use haqor_lexicon::{

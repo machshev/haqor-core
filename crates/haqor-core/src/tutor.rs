@@ -1715,6 +1715,21 @@ impl Bible {
             .collect()
     }
 
+    /// Haqor's own commentary, built into the runtime database from
+    /// `data/commentary`, as `(id, json)` in id order: notes in the same shape
+    /// as the reader's, which every reader sees and none can change. Empty for
+    /// a database built before there was any.
+    pub fn builtin_commentary(&self) -> rusqlite::Result<Vec<(String, String)>> {
+        if !self.has_table("commentary")? {
+            return Ok(Vec::new());
+        }
+        let mut stmt = self
+            .conn()
+            .prepare("SELECT id, note_json FROM data.commentary ORDER BY id")?;
+        stmt.query_map([], |row| Ok((row.get(0)?, row.get(1)?)))?
+            .collect()
+    }
+
     /// Save one commentary note, advancing its revision even when two writes
     /// happen during the same wall-clock second.
     pub fn set_commentary_note(
