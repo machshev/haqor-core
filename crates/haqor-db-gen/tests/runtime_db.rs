@@ -102,7 +102,7 @@ fn stored_renderings_match_live_resolution() {
             // A reviewed word's analysis refines a generated one (base_id); it
             // is the generated one that must match live resolution.
             "SELECT vw.surface_id, s.text, p.source_word, p.lemma, p.morph,
-                    MIN(coalesce(wi.base_id, w.info_id))
+                    MIN(CASE WHEN wi.flags & 4 != 0 THEN wi.base_id ELSE w.info_id END)
              FROM hebrewdb.verse_word vw
              JOIN hebrewdb.surface s ON s.surface_id = vw.surface_id
              JOIN rt.word w ON w.ref = ((vw.book << 16) | (vw.chapter << 8) | vw.verse)
@@ -201,7 +201,7 @@ fn stored_renderings_match_live_resolution() {
             .query_row(
                 // Through a reviewed token to the generated rendering it refines.
                 "SELECT EXISTS(SELECT 1 FROM rt.word w LEFT JOIN rt.word_info wi ON wi.info_id = w.info_id \
-                 WHERE w.surface_id = ?1 AND coalesce(wi.base_id, w.info_id) = ?2)",
+                 WHERE w.surface_id = ?1 AND CASE WHEN wi.flags & 4 != 0 THEN wi.base_id ELSE w.info_id END = ?2)",
                 rusqlite::params![surface_id, info_id],
                 |row| row.get(0),
             )
@@ -661,6 +661,50 @@ fn reviewed_translation_packets_round_trip_through_reader() {
     std::fs::copy(data_dir().join("haqor.db"), &output).expect("copying runtime fixture");
     gen_translation(&output, &src_texts(), &data_dir()).expect("refreshing runtime translations");
     let bible = Bible::open(&temp).expect("opening generated runtime");
+    // Genesis has a reviewed English rendering and a root/lexeme link for
+    // every source position, including readings with no generated analysis.
+    let db = rusqlite::Connection::open(&output).unwrap();
+    let mut counts = db.prepare(
+        "SELECT count(*), count(i.lexeme), count(nullif(i.root,'')), count(nullif(i.entry_id,''))
+         FROM word w LEFT JOIN word_info i USING(info_id) WHERE w.ref = ?1",
+    ).unwrap();
+    let mut verse_total = 0;
+    let mut word_total = 0;
+    for chapter in 1..=50 {
+        for (verse, spans) in bible.chapter_translation(1, chapter).unwrap() {
+            let reference = pack_ref(1, chapter.into(), verse.into());
+            let (words, lexemes, roots, articles): (i64, i64, i64, i64) = counts
+                .query_row([reference], |r| {
+                    Ok((r.get(0)?, r.get(1)?, r.get(2)?, r.get(3)?))
+                })
+                .unwrap();
+            assert_eq!(
+                (lexemes, roots, articles),
+                (words, words, words),
+                "Gen {chapter}:{verse}"
+            );
+            let mut linked = vec![false; usize::try_from(words).unwrap()];
+            for span in spans {
+                let lexical = span.text.chars().any(char::is_alphanumeric);
+                if lexical || !span.words.is_empty() {
+                    assert!(
+                        lexical && span.words.len() == 1,
+                        "Gen {chapter}:{verse} {span:?}"
+                    );
+                    let owner = &span.words[0];
+                    assert_eq!((owner.chapter, owner.verse), (chapter, verse));
+                    linked[usize::from(owner.position)] = true;
+                }
+            }
+            assert!(
+                linked.iter().all(|covered| *covered),
+                "Gen {chapter}:{verse}"
+            );
+            verse_total += 1;
+            word_total += words;
+        }
+    }
+    assert_eq!((verse_total, word_total), (1533, 20614));
     let mut files = Vec::new();
     fn visit(dir: &Path, files: &mut Vec<PathBuf>) {
         for entry in std::fs::read_dir(dir).unwrap() {
