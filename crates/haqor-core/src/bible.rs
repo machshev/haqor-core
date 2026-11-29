@@ -7059,6 +7059,34 @@ impl Bible {
         }))
     }
 
+    /// The other records bearing the name of the record `id`, so a reader can
+    /// tell one Enoch from the other: those of its own kind first (the other
+    /// people of a person's name, then the places), each in the order of
+    /// their ids, which is TIPNR's.
+    pub fn namesakes(&self, id: u32) -> rusqlite::Result<Vec<crate::names::NameSummary>> {
+        if !self.has_table("name_entity")? {
+            return Ok(Vec::new());
+        }
+        self.db
+            .prepare_cached(
+                "SELECT o.entity_id, o.name, o.kind, o.description, o.origin, o.occurrences \
+                 FROM data.name_entity e JOIN data.name_entity o \
+                   ON o.name = e.name COLLATE NOCASE AND o.entity_id <> e.entity_id \
+                 WHERE e.entity_id = ?1 ORDER BY o.kind <> e.kind, o.kind, o.entity_id",
+            )?
+            .query_map([id], |row| {
+                Ok(crate::names::NameSummary {
+                    id: row.get(0)?,
+                    name: row.get(1)?,
+                    kind: crate::names::NameKind::parse(&row.get::<_, String>(2)?),
+                    description: row.get(3)?,
+                    origin: row.get(4)?,
+                    occurrences: row.get(5)?,
+                })
+            })?
+            .collect()
+    }
+
     /// Every word of the text naming a person, place or other named thing,
     /// in canonical order.
     pub fn name_occurrences(&self, id: u32) -> rusqlite::Result<Vec<crate::names::WordAt>> {
@@ -8858,6 +8886,21 @@ mod tests {
             verse: 29,
             position: 8
         }));
+
+        // Zechariah is one of many of his name, the people before any place.
+        let namesakes = bible.namesakes(zechariah.summary.id).unwrap();
+        assert!(namesakes.len() > 20, "{}", namesakes.len());
+        assert!(
+            namesakes
+                .iter()
+                .all(|n| { n.name == "Zechariah" && n.id != zechariah.summary.id })
+        );
+        // The two Enochs tell each other apart, as Haqor describes them.
+        let enoch = bible.word_name(1, 5, 22, 1).unwrap().unwrap();
+        let others = bible.namesakes(enoch.summary.id).unwrap();
+        assert_eq!(others.len(), 1, "{others:?}");
+        assert!(others[0].description.contains("Cain"), "{others:?}");
+        assert!(enoch.summary.description.contains("Jared"), "{enoch:?}");
 
         // Ruth 1 names Bethlehem of Judah, south of Jerusalem.
         let places = bible.chapter_places(31, 1..=1).unwrap();
