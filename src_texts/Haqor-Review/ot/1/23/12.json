@@ -1,6 +1,31 @@
 {
   "book": 1,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and he bowed down",
+        "position": 0
+      },
+      {
+        "gloss": "Abraham",
+        "position": 1
+      },
+      {
+        "gloss": "before",
+        "position": 2
+      },
+      {
+        "gloss": "the people of",
+        "position": 3
+      },
+      {
+        "gloss": "the land",
+        "position": 4
+      }
+    ],
+    "translation": "[Then|0] [Abraham|1] [bowed|0] [before|2] [the people of|3] [the land|4],"
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -40,11 +65,11 @@
       "analysis": {
         "entry": {
           "existing": "pnh",
-          "word": 0
+          "word": 1
         },
         "gloss": "before",
         "language": "he",
-        "lemma": "פָּנִים",
+        "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc",
         "root": "פנה",
         "segments": "לִ/פְנֵי"

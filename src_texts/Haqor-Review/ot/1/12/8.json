@@ -1,6 +1,91 @@
 {
   "book": 1,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and he moved on",
+        "position": 0
+      },
+      {
+        "gloss": "from there",
+        "position": 1
+      },
+      {
+        "gloss": "to the hill country",
+        "position": 2
+      },
+      {
+        "gloss": "from the east",
+        "position": 3
+      },
+      {
+        "gloss": "house of (in Bethel, “house of God”)",
+        "position": 4
+      },
+      {
+        "gloss": "God",
+        "position": 5
+      },
+      {
+        "gloss": "and he pitched",
+        "position": 6
+      },
+      {
+        "gloss": "his tent",
+        "position": 7
+      },
+      {
+        "gloss": "house of",
+        "position": 8
+      },
+      {
+        "gloss": "God",
+        "position": 9
+      },
+      {
+        "gloss": "on the west",
+        "position": 10
+      },
+      {
+        "gloss": "and Ai",
+        "position": 11
+      },
+      {
+        "gloss": "from the east",
+        "position": 12
+      },
+      {
+        "gloss": "and he built",
+        "position": 13
+      },
+      {
+        "gloss": "there",
+        "position": 14
+      },
+      {
+        "gloss": "an altar",
+        "position": 15
+      },
+      {
+        "gloss": "to Yahweh",
+        "position": 16
+      },
+      {
+        "gloss": "and he called on",
+        "position": 17
+      },
+      {
+        "gloss": "on the name of",
+        "position": 18
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 19
+      }
+    ],
+    "translation": "[Then|0] [from there|1] [he went on|0] [to the mountains|2] [to the east|3] [of Beth|4]-[el|5] [and pitched|6] [his tent|7], {[with|8]} [Beth|8]-[el|9] [on the west|10] [and Ai|11] [on the east|12]. [And|13] [there|14] [he built|13] [an altar|15] [to Yahweh|16], [and he called|17] [on the name of|18] [Yahweh|19]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -96,14 +181,13 @@
     {
       "analysis": {
         "entry": {
-          "existing": "byt",
-          "sense": "house",
+          "existing": "bbeeyt-2eel",
           "word": 0
         },
         "evidence": "The verse places Abram’s camp east of בֵּית אֵל and then identifies the same town as west of his tent. The proper name denotes the town, and the marked בֵית supplies its “house of” element.",
         "gloss": "house of (in Bethel, “house of God”)",
         "language": "he",
-        "lemma": "בַּיִת",
+        "lemma": "בֵּית אֵל",
         "morph": "HR/Ncmsc",
         "morphology": "The preposition לְ marks the reference point in מִקֶּדֶם לְבֵית אֵל, “east of Bethel.” בֵית is the masculine singular construct of בַּיִת, with אֵל as its complement.",
         "qualifier": "",
@@ -117,18 +201,17 @@
     {
       "analysis": {
         "entry": {
-          "existing": "2lh",
-          "sense": "the-mighty-one-a",
-          "word": 3
+          "existing": "bbeeyt-2eel",
+          "word": 0
         },
         "evidence": "In מִקֶּדֶם לְבֵית אֵל, “east of Bethel,” בֵית means “house of” and אֵל supplies “God.” The verse then places Bethel west of Abram’s tent and Ai to the east, confirming that the full phrase names a place.",
         "gloss": "God",
         "language": "he",
-        "lemma": "אֵל",
+        "lemma": "בֵּית אֵל",
         "morph": "HNcmsa",
         "morphology": "Masculine singular absolute noun completing the construct phrase בֵית אֵל.",
         "qualifier": "noun",
-        "root": "אלה",
+        "root": "בית",
         "segments": "אֵל",
         "sense": "the Mighty One"
       },
@@ -180,14 +263,13 @@
     {
       "analysis": {
         "entry": {
-          "existing": "byt",
-          "sense": "house",
+          "existing": "bbeeyt-2eel",
           "word": 0
         },
         "evidence": "בֵּית אֵל מִיָּם places Bethel west of Abram’s tent, opposite Ai to the east. Within the name בֵּית אֵל, “house of God,” the marked בֵּית supplies “house of.”",
         "gloss": "house of",
         "language": "he",
-        "lemma": "בַּיִת",
+        "lemma": "בֵּית אֵל",
         "morph": "HNcmsc",
         "morphology": "Masculine singular construct noun bound to the following אֵל. Together the two words form the place name Bethel.",
         "qualifier": "",
@@ -201,18 +283,17 @@
     {
       "analysis": {
         "entry": {
-          "existing": "2lh",
-          "sense": "the-mighty-one-a",
-          "word": 3
+          "existing": "bbeeyt-2eel",
+          "word": 0
         },
         "evidence": "בֵּית אֵל מִיָּם places Bethel west of Abram’s tent, and וְהָעַי מִקֶּדֶם places Ai to the east. The proper-name tag applies to Bethel as a whole. Within the name, בֵּית means “house of” and the marked אֵל means “God.”",
         "gloss": "God",
         "language": "he",
-        "lemma": "אֵל",
+        "lemma": "בֵּית אֵל",
         "morph": "HNcmsa",
         "morphology": "Masculine singular absolute noun completing the construct phrase בֵּית אֵל.",
         "qualifier": "noun",
-        "root": "אלה",
+        "root": "בית",
         "segments": "אֵל",
         "sense": "the Mighty One"
       },

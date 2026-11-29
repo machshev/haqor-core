@@ -81,6 +81,12 @@ The queue contains the detailed work and staged articles. For a consistent backu
 sqlite3 .haqor-review/progress.sqlite ".backup '/tmp/haqor-review-backup.sqlite'"
 ```
 
+## Genesis word links
+
+The Genesis review covers each word in the reader’s Hebrew verse numbering. Each linked English span has one owner. Supplied words retain braces. Where English cannot idiomatically express the direct-object particle אֵת, a supplied “(object)” identifies its grammatical function.
+
+The [Genesis missing-entry report](genesis-missing-entries.tsv) groups occurrences by the article and lexeme they need. Word indices and verse positions start at zero. A missing lexeme has a reserved index after the article’s current words. When adding it, check that the final index matches the verse packets. The report also lists published names whose root remains unassigned. A root marked `filing key` identifies the form under which the occurrence is filed while its derivation is uncertain.
+
 ## People and places
 
 The verse reviewer identifies each explicit person or place at its source position. The packet includes existing occurrence tags, candidate records for matching names, and descriptions that distinguish namesakes. The reviewer selects a bearer by its stable record key and gives evidence from the verse. If the dataset lacks the bearer, the reviewer proposes a new person or place with a distinguishing description. An unresolved identity keeps the verse open. When resuming a queue created before identity review, the harness reopens completed verses and retains their word analyses.
