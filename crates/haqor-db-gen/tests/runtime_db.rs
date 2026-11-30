@@ -75,6 +75,7 @@ fn stored_word(db: &rusqlite::Connection, info_id: i64, text: &str) -> Option<He
                 vav_con: flags & 1 != 0,
                 obj_suffix: some(row.get(10)?),
                 is_name: flags & 2 != 0,
+                reviewed: flags & 4 != 0,
             })
         },
     )

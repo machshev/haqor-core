@@ -274,6 +274,7 @@ pub fn generated_word(db: &Connection, surface_id: i64, norm: String) -> Option<
         let (person, gender, number) = decode_pgn(pgn);
         let gloss = root_gloss(db, root);
         return Some(HebrewWord {
+            reviewed: false,
             word: norm,
             root: root.clone(),
             gloss,
@@ -367,6 +368,7 @@ pub fn generated_word(db: &Connection, surface_id: i64, norm: String) -> Option<
             }
         }
         return Some(HebrewWord {
+            reviewed: false,
             word: norm,
             root: n.root,
             gloss: n.gloss,
@@ -403,6 +405,7 @@ pub fn generated_word(db: &Connection, surface_id: i64, norm: String) -> Option<
     // which the tutor's family gating relies on.
     if let Some((root, gloss)) = curated_gloss(db, &norm) {
         return Some(HebrewWord {
+            reviewed: false,
             word: norm,
             root,
             gloss,
@@ -425,6 +428,7 @@ pub fn generated_word(db: &Connection, surface_id: i64, norm: String) -> Option<
     // in word info rather than falling through as an unknown OT parse.
     if let Some(curated) = crate::vocab_gloss::curated_gloss(db, &norm) {
         return Some(HebrewWord {
+            reviewed: false,
             word: norm,
             root: String::new(),
             gloss: curated.gloss.to_string(),
@@ -463,6 +467,7 @@ pub fn generated_word(db: &Connection, surface_id: i64, norm: String) -> Option<
         // for these falls back to the gloss-text sniff (`is_name_gloss`)
         // in the tutor.
         return Some(HebrewWord {
+            reviewed: false,
             word: norm,
             root,
             gloss,

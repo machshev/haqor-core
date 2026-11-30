@@ -535,6 +535,11 @@ pub struct HebrewWord {
     /// words as "(a name)" and never lets them inherit their (usually
     /// spurious) root's corpus frequency.
     pub is_name: bool,
+    /// True when the analysis is a reviewed one, whose `gloss` is the
+    /// reviewer's rendering of the word in its verse, proclitics and
+    /// inflection included ("and the earth", "and he said"):
+    /// [`inflected_gloss`] shows it as it is rather than inflecting it again.
+    pub reviewed: bool,
 }
 
 /// One OSHB token tagging as `hebrew.db` stores it: the slash-segmented
@@ -2757,6 +2762,9 @@ fn proclitic_words(prefix: &str, infer_article: bool) -> Vec<&'static str> {
 /// back to the bare gloss for function words, proper nouns, and anything with no
 /// usable sense.
 pub fn inflected_gloss(w: &HebrewWord) -> String {
+    if w.reviewed {
+        return w.gloss.clone();
+    }
     let base = primary_sense(&w.gloss);
     if base.is_empty() {
         return w.gloss.clone();
@@ -3306,6 +3314,7 @@ fn word_from_row(
         vav_con: flags & FLAG_VAV_CON != 0,
         obj_suffix: some(row.get(first + 10)?),
         is_name: flags & FLAG_IS_NAME != 0,
+        reviewed: flags & FLAG_REVIEWED != 0,
     }))
 }
 
@@ -3938,6 +3947,8 @@ impl Bible {
                 {
                     info.root = root;
                     info.gloss = gloss;
+                    // A lemma gloss again, for inflecting.
+                    info.reviewed = false;
                 }
                 info
             });
@@ -4208,6 +4219,8 @@ impl Bible {
         if let Some((root, gloss, _)) = self.lexicon_entry_override(&info.word).ok().flatten() {
             info.root = root;
             info.gloss = gloss;
+            // A lemma gloss again, for inflecting.
+            info.reviewed = false;
         }
         Some(info)
     }
@@ -4266,6 +4279,8 @@ impl Bible {
         if let Some((root, gloss, _)) = self.lexicon_entry_override(&info.word).ok().flatten() {
             info.root = root;
             info.gloss = gloss;
+            // A lemma gloss again, for inflecting.
+            info.reviewed = false;
         }
         Some(info)
     }
@@ -10667,6 +10682,43 @@ mod tests {
                 None => eprintln!("{surface:14} -> (no parse)"),
             }
         }
+    }
+
+    #[test]
+    fn inflected_gloss_keeps_a_reviewed_rendering() {
+        // וְהָאָרֶץ: the reviewer's gloss already renders the proclitics, so
+        // composing them again read "and the and the earth".
+        let noun = HebrewWord {
+            word: "וְהָאָרֶץ".to_string(),
+            gloss: "and the earth".to_string(),
+            part_of_speech: Some("Noun".to_string()),
+            number: Some("Singular".to_string()),
+            state: Some("Absolute".to_string()),
+            prefix: Some("וְהָ".to_string()),
+            reviewed: true,
+            ..Default::default()
+        };
+        assert_eq!(inflected_gloss(&noun), "and the earth");
+        // A verb's is not inflected again either.
+        let verb = HebrewWord {
+            gloss: "And they set them".to_string(),
+            form: Some("Qal".to_string()),
+            tense: Some("Wayyiqtol".to_string()),
+            person: Some("Third".to_string()),
+            number: Some("Plural".to_string()),
+            prefix: Some("וַ".to_string()),
+            vav_con: true,
+            reviewed: true,
+            ..Default::default()
+        };
+        assert_eq!(inflected_gloss(&verb), "And they set them");
+        // The same analysis unreviewed carries a lemma gloss, still composed.
+        let lemma = HebrewWord {
+            gloss: "earth".to_string(),
+            reviewed: false,
+            ..noun
+        };
+        assert_eq!(inflected_gloss(&lemma), "and the earth");
     }
 
     #[test]
