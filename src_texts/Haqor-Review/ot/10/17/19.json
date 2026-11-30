@@ -1,6 +1,83 @@
 {
   "book": 10,
   "chapter": 17,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he said",
+        "position": 0
+      },
+      {
+        "gloss": "to her",
+        "position": 1
+      },
+      {
+        "gloss": "Give",
+        "position": 2
+      },
+      {
+        "gloss": "to me",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "your son",
+        "position": 5
+      },
+      {
+        "gloss": "And he took him",
+        "position": 6
+      },
+      {
+        "gloss": "from her lap",
+        "position": 7
+      },
+      {
+        "gloss": "and he brought him up",
+        "position": 8
+      },
+      {
+        "gloss": "to",
+        "position": 9
+      },
+      {
+        "gloss": "the upper room",
+        "position": 10
+      },
+      {
+        "gloss": "where",
+        "position": 11
+      },
+      {
+        "gloss": "he",
+        "position": 12
+      },
+      {
+        "gloss": "was staying",
+        "position": 13
+      },
+      {
+        "gloss": "at the time",
+        "position": 14
+      },
+      {
+        "gloss": "and he laid him down",
+        "position": 15
+      },
+      {
+        "gloss": "on",
+        "position": 16
+      },
+      {
+        "gloss": "his bed",
+        "position": 17
+      }
+    ],
+    "translation": "[And he said|0] [to her|1], “[Give|2] {([object|4])} [your son|5] [to me|3].” [And he took him|6] [from her lap|7], [and he brought him up|8] [to|9] [the upper room|10] [where|11] [he|12] [was staying|13] [at the time|14], [and he laid him down|15] [on|16] [his bed|17]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -42,7 +119,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "give",
+        "gloss": "Give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqv2fs",
@@ -74,7 +151,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +167,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son your",
+        "gloss": "your son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc/Sp2fs",
@@ -106,7 +183,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and he took him",
+        "gloss": "And he took him",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqw3ms/Sp3ms",
@@ -122,7 +199,7 @@
           "existing": "7wq",
           "word": 0
         },
-        "gloss": "from bosom her",
+        "gloss": "from her lap",
         "language": "he",
         "lemma": "חֵיק",
         "morph": "HR/Ncmsc/Sp3fs",
@@ -138,7 +215,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "and he took up him",
+        "gloss": "and he brought him up",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HC/Vhw3ms/Sp3ms",
@@ -218,7 +295,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "was dwelling",
+        "gloss": "was staying",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HVqrmsa",
@@ -234,7 +311,7 @@
           "existing": "xm",
           "word": 1
         },
-        "gloss": "there",
+        "gloss": "at the time",
         "language": "he",
         "lemma": "שָׁם",
         "morph": "HD",
@@ -250,7 +327,7 @@
           "existing": "xkb",
           "word": 0
         },
-        "gloss": "and he made lie him",
+        "gloss": "and he laid him down",
         "language": "he",
         "lemma": "שָׁכַב",
         "morph": "HC/Vhw3ms/Sp3ms",
@@ -282,7 +359,7 @@
           "existing": "n6h",
           "word": 2
         },
-        "gloss": "bed his",
+        "gloss": "his bed",
         "language": "he",
         "lemma": "מִטָּה",
         "morph": "HNcfsc/Sp3ms",

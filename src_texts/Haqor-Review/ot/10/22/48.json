@@ -1,6 +1,31 @@
 {
   "book": 10,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And king",
+        "position": 0
+      },
+      {
+        "gloss": "no",
+        "position": 1
+      },
+      {
+        "gloss": "was in Edom",
+        "position": 2
+      },
+      {
+        "gloss": "A deputy",
+        "position": 3
+      },
+      {
+        "gloss": "was king",
+        "position": 4
+      }
+    ],
+    "translation": "[And|0] [no|1] [king|0] {[was|2]} [in Edom|2]. [A deputy|3] [was king|4]."
+  },
   "source": "ot",
   "verse": 48,
   "words": [
@@ -10,7 +35,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "and was a king",
+        "gloss": "And king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HC/Ncmsa",
@@ -26,7 +51,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "there not",
+        "gloss": "no",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HTn",
@@ -42,7 +67,7 @@
           "existing": "2eaedwom",
           "word": 0
         },
-        "gloss": "in Edom",
+        "gloss": "was in Edom",
         "language": "he",
         "lemma": "אֱדוֹם",
         "morph": "HR/Np",
@@ -58,7 +83,7 @@
           "existing": "n9b",
           "word": 0
         },
-        "gloss": "a deputy",
+        "gloss": "A deputy",
         "language": "he",
         "lemma": "נָצַב",
         "morph": "HVNrmsa",

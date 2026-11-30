@@ -1,6 +1,47 @@
 {
   "book": 10,
   "chapter": 18,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he arranged",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the wood",
+        "position": 2
+      },
+      {
+        "gloss": "and he cut up",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "the bull",
+        "position": 5
+      },
+      {
+        "gloss": "and he set it",
+        "position": 6
+      },
+      {
+        "gloss": "on",
+        "position": 7
+      },
+      {
+        "gloss": "the wood",
+        "position": 8
+      }
+    ],
+    "translation": "[And he arranged|0] {([object|1])} [the wood|2], [and he cut up|3] {([object|4])} [the bull|5], [and he set|6] {[it|6]} [on|7] [the wood|8]."
+  },
   "source": "ot",
   "verse": 33,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "3rk",
           "word": 0
         },
-        "gloss": "and he arranged",
+        "gloss": "And he arranged",
         "language": "he",
         "lemma": "עָרַךְ",
         "morph": "HC/Vqw3ms",
@@ -26,7 +67,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +99,7 @@
           "existing": "nt7",
           "word": 1
         },
-        "gloss": "and he cut it in pieces",
+        "gloss": "and he cut up",
         "language": "he",
         "lemma": "נָתַח",
         "morph": "HC/Vpw3ms",
@@ -74,7 +115,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +131,7 @@
           "existing": "prr",
           "word": 0
         },
-        "gloss": "the young bull",
+        "gloss": "the bull",
         "language": "he",
         "lemma": "פַּר",
         "morph": "HTd/Ncmsa",
@@ -106,7 +147,7 @@
           "existing": "cwm",
           "word": 0
         },
-        "gloss": "and he put it",
+        "gloss": "and he set it",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HC/Vqw3ms",

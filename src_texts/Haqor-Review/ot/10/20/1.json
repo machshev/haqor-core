@@ -1,6 +1,91 @@
 {
   "book": 10,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Now Ben",
+        "position": 0
+      },
+      {
+        "gloss": "Hadad",
+        "position": 1
+      },
+      {
+        "gloss": "the king of",
+        "position": 2
+      },
+      {
+        "gloss": "Aram",
+        "position": 3
+      },
+      {
+        "gloss": "gathered",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "all of",
+        "position": 6
+      },
+      {
+        "gloss": "his army",
+        "position": 7
+      },
+      {
+        "gloss": "and thirty",
+        "position": 8
+      },
+      {
+        "gloss": "two",
+        "position": 9
+      },
+      {
+        "gloss": "kings",
+        "position": 10
+      },
+      {
+        "gloss": "with him",
+        "position": 11
+      },
+      {
+        "gloss": "and horse",
+        "position": 12
+      },
+      {
+        "gloss": "and chariot",
+        "position": 13
+      },
+      {
+        "gloss": "And he went up",
+        "position": 14
+      },
+      {
+        "gloss": "and laid siege",
+        "position": 15
+      },
+      {
+        "gloss": "to",
+        "position": 16
+      },
+      {
+        "gloss": "Samaria",
+        "position": 17
+      },
+      {
+        "gloss": "and fought",
+        "position": 18
+      },
+      {
+        "gloss": "against it",
+        "position": 19
+      }
+    ],
+    "translation": "[Now Ben|0] [Hadad|1], [the king of|2] [Aram|3], [gathered|4] {([object|5])} [all of|6] [his army|7], [and thirty|8]-[two|9] [kings|10] [with him|11], [and horse|12] [and chariot|13]. [And he went up|14] [and laid siege|15] [to|16] [Samaria|17] [and fought|18] [against it|19]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -12,7 +97,7 @@
           },
           "word": 0
         },
-        "gloss": "and Ben",
+        "gloss": "Now Ben",
         "language": "he",
         "lemma": "בֶּן־הֲדַד",
         "morph": "HC/Np",
@@ -78,7 +163,7 @@
           "existing": "qb9",
           "word": 0
         },
-        "gloss": "he gathered",
+        "gloss": "gathered",
         "language": "he",
         "lemma": "קָבַץ",
         "morph": "HVqp3ms",
@@ -94,7 +179,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -110,7 +195,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -126,7 +211,7 @@
           "existing": "7wl",
           "word": 0
         },
-        "gloss": "army his",
+        "gloss": "his army",
         "language": "he",
         "lemma": "חַיִל",
         "morph": "HNcmsc/Sp3ms",
@@ -158,7 +243,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "and two",
+        "gloss": "two",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HC/Acmda",
@@ -190,7 +275,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "were with him",
+        "gloss": "with him",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR/Sp3ms",
@@ -206,7 +291,7 @@
           "existing": "sws",
           "word": 0
         },
-        "gloss": "and horses",
+        "gloss": "and horse",
         "language": "he",
         "lemma": "סוּס",
         "morph": "HC/Ncmsa",
@@ -222,7 +307,7 @@
           "existing": "rkb",
           "word": 0
         },
-        "gloss": "and chariotry",
+        "gloss": "and chariot",
         "language": "he",
         "lemma": "רֶכֶב",
         "morph": "HC/Ncmsa",
@@ -238,7 +323,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "and he went up",
+        "gloss": "And he went up",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HC/Vqw3ms",
@@ -254,7 +339,7 @@
           "existing": "9wr",
           "word": 1
         },
-        "gloss": "and he laid siege",
+        "gloss": "and laid siege",
         "language": "he",
         "lemma": "צוּר",
         "morph": "HC/Vqw3ms",
@@ -270,7 +355,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "to",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -304,7 +389,7 @@
           "existing": "l7m",
           "word": 2
         },
-        "gloss": "and he fought",
+        "gloss": "and fought",
         "language": "he",
         "lemma": "לָחַם",
         "morph": "HC/VNw3ms",

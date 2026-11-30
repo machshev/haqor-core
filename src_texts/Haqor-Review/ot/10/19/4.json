@@ -1,6 +1,111 @@
 {
   "book": 10,
   "chapter": 19,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he",
+        "position": 0
+      },
+      {
+        "gloss": "he went",
+        "position": 1
+      },
+      {
+        "gloss": "into the wilderness",
+        "position": 2
+      },
+      {
+        "gloss": "the journey of",
+        "position": 3
+      },
+      {
+        "gloss": "a day",
+        "position": 4
+      },
+      {
+        "gloss": "and he came",
+        "position": 5
+      },
+      {
+        "gloss": "and sat",
+        "position": 6
+      },
+      {
+        "gloss": "under",
+        "position": 7
+      },
+      {
+        "gloss": "broom tree",
+        "position": 8
+      },
+      {
+        "gloss": "a",
+        "position": 9
+      },
+      {
+        "gloss": "And he asked",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "regarding his life",
+        "position": 12
+      },
+      {
+        "gloss": "to die",
+        "position": 13
+      },
+      {
+        "gloss": "and he said",
+        "position": 14
+      },
+      {
+        "gloss": "Enough",
+        "position": 15
+      },
+      {
+        "gloss": "now",
+        "position": 16
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 17
+      },
+      {
+        "gloss": "Take",
+        "position": 18
+      },
+      {
+        "gloss": "my life",
+        "position": 19
+      },
+      {
+        "gloss": "for",
+        "position": 20
+      },
+      {
+        "gloss": "not",
+        "position": 21
+      },
+      {
+        "gloss": "am better",
+        "position": 22
+      },
+      {
+        "gloss": "I",
+        "position": 23
+      },
+      {
+        "gloss": "than my fathers",
+        "position": 24
+      }
+    ],
+    "translation": "[And he|0], [he went|1] [the journey of|3] [a day|4] [into the wilderness|2], [and he came|5] [and sat|6] [under|7] [a|9] [broom tree|8]. [And he asked|10], {([object|11])} {[regarding|12]} [his life|12], [to die|13], [and he said|14], “[Enough|15]! [Take|18] [my life|19] [now|16], [Yahweh|17], [for|20] [I|23] [am|22] [not|21] [better|22] [than my fathers|24].”"
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +115,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "and he",
+        "gloss": "And he",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HC/Pp3ms",
@@ -42,7 +147,7 @@
           "existing": "dbr",
           "word": 2
         },
-        "gloss": "in the wilderness",
+        "gloss": "into the wilderness",
         "language": "he",
         "lemma": "מִדְבָּר",
         "morph": "HRd/Ncmsa",
@@ -58,7 +163,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "a journey of",
+        "gloss": "the journey of",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HNcbsc",
@@ -106,7 +211,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "and he sat",
+        "gloss": "and sat",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HC/Vqw3ms",
@@ -140,7 +245,7 @@
           },
           "word": 0
         },
-        "gloss": "a broom plant",
+        "gloss": "broom tree",
         "language": "he",
         "lemma": "רֹתֶם",
         "morph": "HNcmsa",
@@ -156,7 +261,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "one",
+        "gloss": "a",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HAcmsa",
@@ -172,7 +277,7 @@
           "existing": "x2l",
           "word": 0
         },
-        "gloss": "and he asked",
+        "gloss": "And he asked",
         "language": "he",
         "lemma": "שָׁאַל",
         "morph": "HC/Vqw3ms",
@@ -188,7 +293,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -204,7 +309,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "self his",
+        "gloss": "regarding his life",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsc/Sp3ms",
@@ -252,7 +357,7 @@
           "existing": "rbb",
           "word": 0
         },
-        "gloss": "enough",
+        "gloss": "Enough",
         "language": "he",
         "lemma": "רַב",
         "morph": "HAamsa",
@@ -284,7 +389,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "O Yahweh",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -300,7 +405,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "take",
+        "gloss": "Take",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVqv2ms",
@@ -316,7 +421,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "life my",
+        "gloss": "my life",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsc/Sp1cs",
@@ -364,7 +469,7 @@
           "existing": "6wb",
           "word": 0
         },
-        "gloss": "am good",
+        "gloss": "am better",
         "language": "he",
         "lemma": "טוֹב",
         "morph": "HAamsa",
@@ -396,7 +501,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "more than ancestors my",
+        "gloss": "than my fathers",
         "language": "he",
         "lemma": "אָב",
         "morph": "HR/Ncmpc/Sp1cs",

@@ -1,6 +1,99 @@
 {
   "book": 10,
   "chapter": 19,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he went",
+        "position": 0
+      },
+      {
+        "gloss": "from there",
+        "position": 1
+      },
+      {
+        "gloss": "and he found",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "Elisha",
+        "position": 4
+      },
+      {
+        "gloss": "the son of",
+        "position": 5
+      },
+      {
+        "gloss": "Shaphat",
+        "position": 6
+      },
+      {
+        "gloss": "And he was",
+        "position": 7
+      },
+      {
+        "gloss": "plowing with",
+        "position": 8
+      },
+      {
+        "gloss": "2",
+        "position": 9
+      },
+      {
+        "gloss": "1",
+        "position": 10
+      },
+      {
+        "gloss": "teams of oxen",
+        "position": 11
+      },
+      {
+        "gloss": "ahead of him",
+        "position": 12
+      },
+      {
+        "gloss": "and he",
+        "position": 13
+      },
+      {
+        "gloss": "was with the 2",
+        "position": 14
+      },
+      {
+        "gloss": "1 th team",
+        "position": 15
+      },
+      {
+        "gloss": "And passed over",
+        "position": 16
+      },
+      {
+        "gloss": "Elijah",
+        "position": 17
+      },
+      {
+        "gloss": "to him",
+        "position": 18
+      },
+      {
+        "gloss": "and he threw",
+        "position": 19
+      },
+      {
+        "gloss": "his cloak",
+        "position": 20
+      },
+      {
+        "gloss": "on him",
+        "position": 21
+      }
+    ],
+    "translation": "[And he went|0] [from there|1], [and he found|2] {([object|3])} [Elisha|4], [the son of|5] [Shaphat|6]. [And he was|7] [plowing|8] [with|8] [1|10][2|9] [teams of oxen|11] [ahead of him|12], [and he|13] [was with the|14] [1|15][2|14][th team|15]. [And|16] [Elijah|17] [passed over|16] [to him|18], [and he threw|19] [his cloak|20] [on him|21]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "and he went",
+        "gloss": "And he went",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HC/Vqw3ms",
@@ -58,7 +151,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -124,7 +217,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "and he",
+        "gloss": "And he was",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HC/Pp3ms",
@@ -140,7 +233,7 @@
           "existing": "7rx",
           "word": 3
         },
-        "gloss": "was plowing",
+        "gloss": "plowing with",
         "language": "he",
         "lemma": "חָרַשׁ",
         "morph": "HVqrmsa",
@@ -156,7 +249,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "two plus",
+        "gloss": "2",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HAcmda",
@@ -172,7 +265,7 @@
           "existing": "3cr",
           "word": 0
         },
-        "gloss": "ten",
+        "gloss": "1",
         "language": "he",
         "lemma": "עָשָׂר",
         "morph": "HAcmsa",
@@ -188,7 +281,7 @@
           "existing": "9md",
           "word": 0
         },
-        "gloss": "pairs",
+        "gloss": "teams of oxen",
         "language": "he",
         "lemma": "צֶמֶד",
         "morph": "HNcmpa",
@@ -204,7 +297,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "were before him",
+        "gloss": "ahead of him",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc/Sp3ms",
@@ -236,7 +329,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "was with two plus",
+        "gloss": "was with the 2",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HR/Acmda",
@@ -252,7 +345,7 @@
           "existing": "3cr",
           "word": 0
         },
-        "gloss": "the ten",
+        "gloss": "1 th team",
         "language": "he",
         "lemma": "עָשָׂר",
         "morph": "HTd/Acmsa",
@@ -268,7 +361,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "and he passed on",
+        "gloss": "And passed over",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HC/Vqw3ms",
@@ -334,7 +427,7 @@
           "existing": "2dr",
           "word": 3
         },
-        "gloss": "cloak his",
+        "gloss": "his cloak",
         "language": "he",
         "lemma": "אַדֶּרֶת",
         "morph": "HNcfsc/Sp3ms",
@@ -350,7 +443,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to him",
+        "gloss": "on him",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR/Sp3ms",

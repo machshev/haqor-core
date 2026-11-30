@@ -1,6 +1,135 @@
 {
   "book": 10,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And said",
+        "position": 0
+      },
+      {
+        "gloss": "the king of",
+        "position": 1
+      },
+      {
+        "gloss": "Israel",
+        "position": 2
+      },
+      {
+        "gloss": "to",
+        "position": 3
+      },
+      {
+        "gloss": "Jehoshaphat",
+        "position": 4
+      },
+      {
+        "gloss": "There is still",
+        "position": 5
+      },
+      {
+        "gloss": "man",
+        "position": 6
+      },
+      {
+        "gloss": "one",
+        "position": 7
+      },
+      {
+        "gloss": "we may inquire of",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 10
+      },
+      {
+        "gloss": "through whom",
+        "position": 11
+      },
+      {
+        "gloss": "but I",
+        "position": 12
+      },
+      {
+        "gloss": "I hate him",
+        "position": 13
+      },
+      {
+        "gloss": "because",
+        "position": 14
+      },
+      {
+        "gloss": "not",
+        "position": 15
+      },
+      {
+        "gloss": "he does prophesy",
+        "position": 16
+      },
+      {
+        "gloss": "about me",
+        "position": 17
+      },
+      {
+        "gloss": "good",
+        "position": 18
+      },
+      {
+        "gloss": "but",
+        "position": 19
+      },
+      {
+        "gloss": "rather",
+        "position": 20
+      },
+      {
+        "gloss": "evil",
+        "position": 21
+      },
+      {
+        "gloss": "Micaiah",
+        "position": 22
+      },
+      {
+        "gloss": "the son of",
+        "position": 23
+      },
+      {
+        "gloss": "Imlah",
+        "position": 24
+      },
+      {
+        "gloss": "And said",
+        "position": 25
+      },
+      {
+        "gloss": "Jehoshaphat",
+        "position": 26
+      },
+      {
+        "gloss": "not",
+        "position": 27
+      },
+      {
+        "gloss": "May say",
+        "position": 28
+      },
+      {
+        "gloss": "the king",
+        "position": 29
+      },
+      {
+        "gloss": "thus",
+        "position": 30
+      }
+    ],
+    "translation": "[And|0] [the king of|1] [Israel|2] [said|0] [to|3] [Jehoshaphat|4], “{[There is|5]} [still|5] [one|7] [man|6] [through whom|11] [we may inquire of|8] {([object|9])} [Yahweh|10], [but I|12], [I hate him|13] [because|14] [he does|16] [not|15] [prophesy|16] [good|18] [about me|17], [but|19] [rather|20] [evil|21], [Micaiah|22], [the son of|23] [Imlah|24].” [And|25] [Jehoshaphat|26] [said|25], “[May|28] [the king|29] [not|27] [say|28] [thus|30].”"
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +139,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -90,7 +219,7 @@
           "existing": "3wd",
           "word": 0
         },
-        "gloss": "still",
+        "gloss": "There is still",
         "language": "he",
         "lemma": "עוֹד",
         "morph": "HD",
@@ -106,7 +235,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "a man",
+        "gloss": "man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -138,7 +267,7 @@
           "existing": "drx",
           "word": 0
         },
-        "gloss": "to consult",
+        "gloss": "we may inquire of",
         "language": "he",
         "lemma": "דָּרַשׁ",
         "morph": "HR/Vqc",
@@ -154,7 +283,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -184,12 +313,12 @@
       "analysis": {
         "entry": {
           "existing": "2t",
-          "word": 0
+          "word": 1
         },
-        "gloss": "from ← him",
+        "gloss": "through whom",
         "language": "he",
         "lemma": "אֵת",
-        "morph": "HR/To/Sp3ms",
+        "morph": "HR/R/Sp3ms",
         "root": "את",
         "segments": "מֵ/אֹת/וֹ"
       },
@@ -202,7 +331,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "and I",
+        "gloss": "but I",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HC/Pp1cs",
@@ -234,7 +363,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "because",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -266,7 +395,7 @@
           "existing": "nb2",
           "word": 1
         },
-        "gloss": "he prophesies",
+        "gloss": "he does prophesy",
         "language": "he",
         "lemma": "נָבָא",
         "morph": "HVti3ms",
@@ -282,7 +411,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on me",
+        "gloss": "about me",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp1cs",
@@ -296,7 +425,7 @@
       "analysis": {
         "entry": {
           "existing": "6wb",
-          "word": 0
+          "word": 1
         },
         "gloss": "good",
         "language": "he",
@@ -314,7 +443,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "but",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -330,7 +459,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "except",
+        "gloss": "rather",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -410,7 +539,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -442,7 +571,7 @@
           "existing": "2ll",
           "word": 0
         },
-        "gloss": "may not",
+        "gloss": "not",
         "language": "he",
         "lemma": "אַל",
         "morph": "HTn",
@@ -458,7 +587,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "he speak",
+        "gloss": "May say",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqj3ms",

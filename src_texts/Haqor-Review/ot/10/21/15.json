@@ -1,6 +1,123 @@
 {
   "book": 10,
   "chapter": 21,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it happened",
+        "position": 0
+      },
+      {
+        "gloss": "when heard",
+        "position": 1
+      },
+      {
+        "gloss": "Jezebel",
+        "position": 2
+      },
+      {
+        "gloss": "that",
+        "position": 3
+      },
+      {
+        "gloss": "had been stoned",
+        "position": 4
+      },
+      {
+        "gloss": "Naboth",
+        "position": 5
+      },
+      {
+        "gloss": "and had died",
+        "position": 6
+      },
+      {
+        "gloss": "that said",
+        "position": 7
+      },
+      {
+        "gloss": "Jezebel",
+        "position": 8
+      },
+      {
+        "gloss": "to",
+        "position": 9
+      },
+      {
+        "gloss": "Ahab",
+        "position": 10
+      },
+      {
+        "gloss": "Arise",
+        "position": 11
+      },
+      {
+        "gloss": "Possess",
+        "position": 12
+      },
+      {
+        "gloss": "object",
+        "position": 13
+      },
+      {
+        "gloss": "the vineyard of",
+        "position": 14
+      },
+      {
+        "gloss": "Naboth",
+        "position": 15
+      },
+      {
+        "gloss": "the Jezreelite",
+        "position": 16
+      },
+      {
+        "gloss": "that",
+        "position": 17
+      },
+      {
+        "gloss": "he refused",
+        "position": 18
+      },
+      {
+        "gloss": "to give",
+        "position": 19
+      },
+      {
+        "gloss": "to you",
+        "position": 20
+      },
+      {
+        "gloss": "for silver",
+        "position": 21
+      },
+      {
+        "gloss": "for",
+        "position": 22
+      },
+      {
+        "gloss": "is not",
+        "position": 23
+      },
+      {
+        "gloss": "Naboth",
+        "position": 24
+      },
+      {
+        "gloss": "alive",
+        "position": 25
+      },
+      {
+        "gloss": "but",
+        "position": 26
+      },
+      {
+        "gloss": "he is dead",
+        "position": 27
+      }
+    ],
+    "translation": "[And it happened|0], [when|1] [Jezebel|2] [heard|1] [that|3] [Naboth|5] [had been stoned|4] [and had died|6], [that|7] [Jezebel|8] [said|7] [to|9] [Ahab|10], “[Arise|11]! [Possess|12] {([object|13])} [the vineyard of|14] [Naboth|15] [the Jezreelite|16] [that|17] [he refused|18] [to give|19] [to you|20] [for silver|21], [for|22] [Naboth|24] {[is|23]} [not|23] [alive|25], [but|26] [he is dead|27]!”"
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +127,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it was",
+        "gloss": "And it happened",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -76,7 +193,7 @@
           "existing": "sql",
           "word": 0
         },
-        "gloss": "he had been stoned",
+        "gloss": "had been stoned",
         "language": "he",
         "lemma": "סָקַל",
         "morph": "HVPp3ms",
@@ -111,7 +228,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "and he had died",
+        "gloss": "and had died",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HC/Vqw3ms",
@@ -127,7 +244,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and she said",
+        "gloss": "that said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3fs",
@@ -195,7 +312,7 @@
           "existing": "qwm",
           "word": 0
         },
-        "gloss": "arise",
+        "gloss": "Arise",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HVqv2ms",
@@ -211,7 +328,7 @@
           "existing": "yrx",
           "word": 0
         },
-        "gloss": "take possession of",
+        "gloss": "Possess",
         "language": "he",
         "lemma": "יָרַשׁ",
         "morph": "HVqv2ms",
@@ -227,7 +344,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -296,7 +413,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -360,7 +477,7 @@
           "existing": "ksp",
           "word": 0
         },
-        "gloss": "for money",
+        "gloss": "for silver",
         "language": "he",
         "lemma": "כֶּסֶף",
         "morph": "HR/Ncmsa",
@@ -392,7 +509,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "is not",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HTn",
@@ -427,7 +544,7 @@
           "existing": "7yh",
           "word": 0
         },
-        "gloss": "is alive",
+        "gloss": "alive",
         "language": "he",
         "lemma": "חַי",
         "morph": "HAamsa",
@@ -443,7 +560,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "but",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -459,7 +576,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "he has died",
+        "gloss": "he is dead",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HVqp3ms",

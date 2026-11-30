@@ -1,6 +1,83 @@
 {
   "book": 10,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he said",
+        "position": 0
+      },
+      {
+        "gloss": "to him",
+        "position": 1
+      },
+      {
+        "gloss": "In view of the fact",
+        "position": 2
+      },
+      {
+        "gloss": "that",
+        "position": 3
+      },
+      {
+        "gloss": "not",
+        "position": 4
+      },
+      {
+        "gloss": "you did listen",
+        "position": 5
+      },
+      {
+        "gloss": "to the voice of",
+        "position": 6
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 7
+      },
+      {
+        "gloss": "look",
+        "position": 8
+      },
+      {
+        "gloss": "when you leave",
+        "position": 9
+      },
+      {
+        "gloss": "me",
+        "position": 10
+      },
+      {
+        "gloss": "will strike you down",
+        "position": 11
+      },
+      {
+        "gloss": "a lion",
+        "position": 12
+      },
+      {
+        "gloss": "And he went",
+        "position": 13
+      },
+      {
+        "gloss": "from beside him",
+        "position": 14
+      },
+      {
+        "gloss": "and found him",
+        "position": 15
+      },
+      {
+        "gloss": "a lion",
+        "position": 16
+      },
+      {
+        "gloss": "and struck him",
+        "position": 17
+      }
+    ],
+    "translation": "[And he said|0] [to him|1], “[In view of the fact|2] [that|3] [you did|5] [not|4] [listen|5] [to the voice of|6] [Yahweh|7], [look|8], [when you leave|9] [me|10], [a lion|12] [will strike you down|11].” [And he went|13] [from beside him|14], [and|15] [a lion|16] [found him|15] [and struck him|17]."
+  },
   "source": "ot",
   "verse": 36,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -42,7 +119,7 @@
           "existing": "3nh",
           "word": 3
         },
-        "gloss": "because",
+        "gloss": "In view of the fact",
         "language": "he",
         "lemma": "יַעַן",
         "morph": "HC",
@@ -90,7 +167,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "you listened",
+        "gloss": "you did listen",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HVqp2ms",
@@ -138,7 +215,7 @@
           "existing": "hnh",
           "word": 1
         },
-        "gloss": "here you",
+        "gloss": "look",
         "language": "he",
         "lemma": "הֵן",
         "morph": "HTm/Sp2ms",
@@ -154,7 +231,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "are about to go",
+        "gloss": "when you leave",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqrmsa",
@@ -170,7 +247,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "from with me",
+        "gloss": "me",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR/R/Sp1cs",
@@ -186,7 +263,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "and it will strike down you",
+        "gloss": "will strike you down",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HC/Vhp3ms/Sp2ms",
@@ -202,7 +279,7 @@
           "existing": "2rh",
           "word": 0
         },
-        "gloss": "the lion",
+        "gloss": "a lion",
         "language": "he",
         "lemma": "אַרְיֵה",
         "morph": "HTd/Ncmsa",
@@ -218,7 +295,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "and he went",
+        "gloss": "And he went",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HC/Vqw3ms",
@@ -250,7 +327,7 @@
           "existing": "m92",
           "word": 0
         },
-        "gloss": "and it met him",
+        "gloss": "and found him",
         "language": "he",
         "lemma": "מָצָא",
         "morph": "HC/Vqw3ms/Sp3ms",
@@ -266,7 +343,7 @@
           "existing": "2rh",
           "word": 0
         },
-        "gloss": "the lion",
+        "gloss": "a lion",
         "language": "he",
         "lemma": "אַרְיֵה",
         "morph": "HTd/Ncmsa",
@@ -282,7 +359,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "and it struck down him",
+        "gloss": "and struck him",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HC/Vhw3ms/Sp3ms",

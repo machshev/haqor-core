@@ -1,6 +1,79 @@
 {
   "book": 10,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And the sons of",
+        "position": 0
+      },
+      {
+        "gloss": "Israel",
+        "position": 1
+      },
+      {
+        "gloss": "were mustered",
+        "position": 2
+      },
+      {
+        "gloss": "and provisioned",
+        "position": 3
+      },
+      {
+        "gloss": "and they went",
+        "position": 4
+      },
+      {
+        "gloss": "to meet them",
+        "position": 5
+      },
+      {
+        "gloss": "And camped",
+        "position": 6
+      },
+      {
+        "gloss": "the sons of",
+        "position": 7
+      },
+      {
+        "gloss": "Israel",
+        "position": 8
+      },
+      {
+        "gloss": "in front of them",
+        "position": 9
+      },
+      {
+        "gloss": "like two",
+        "position": 10
+      },
+      {
+        "gloss": "little flocks of",
+        "position": 11
+      },
+      {
+        "gloss": "goats",
+        "position": 12
+      },
+      {
+        "gloss": "but Aram",
+        "position": 13
+      },
+      {
+        "gloss": "filled",
+        "position": 14
+      },
+      {
+        "gloss": "object",
+        "position": 15
+      },
+      {
+        "gloss": "the land",
+        "position": 16
+      }
+    ],
+    "translation": "[And the sons of|0] [Israel|1] [were mustered|2] [and provisioned|3], [and they went|4] [to meet them|5]. [And|6] [the sons of|7] [Israel|8] [camped|6] [in front of them|9] [like two|10] [little flocks of|11] [goats|12], [but Aram|13] [filled|14] {([object|15])} [the land|16]."
+  },
   "source": "ot",
   "verse": 27,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "and the people of",
+        "gloss": "And the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HC/Ncmpc",
@@ -42,7 +115,7 @@
           "existing": "pqd",
           "word": 0
         },
-        "gloss": "they were mustered",
+        "gloss": "were mustered",
         "language": "he",
         "lemma": "פָּקַד",
         "morph": "HVup3cp",
@@ -58,7 +131,7 @@
           "existing": "kwl",
           "word": 0
         },
-        "gloss": "and they were supplied",
+        "gloss": "and provisioned",
         "language": "he",
         "lemma": "כּוּל",
         "morph": "HC/VLp3cp",
@@ -106,7 +179,7 @@
           "existing": "7nh",
           "word": 1
         },
-        "gloss": "and they encamped",
+        "gloss": "And camped",
         "language": "he",
         "lemma": "חָנָה",
         "morph": "HC/Vqw3mp",
@@ -122,7 +195,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -154,7 +227,7 @@
           "existing": "ngd",
           "word": 1
         },
-        "gloss": "before them",
+        "gloss": "in front of them",
         "language": "he",
         "lemma": "נֶגֶד",
         "morph": "HR/Sp3mp",
@@ -218,7 +291,7 @@
           "existing": "2rm",
           "word": 1
         },
-        "gloss": "and Aram",
+        "gloss": "but Aram",
         "language": "he",
         "lemma": "אֲרָם",
         "morph": "HC/Np",
@@ -234,7 +307,7 @@
           "existing": "ml2",
           "word": 0
         },
-        "gloss": "they filled",
+        "gloss": "filled",
         "language": "he",
         "lemma": "מָלֵא",
         "morph": "HVpp3cp",
@@ -250,7 +323,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",

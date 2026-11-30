@@ -1,6 +1,51 @@
 {
   "book": 10,
   "chapter": 21,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "any who die",
+        "position": 0
+      },
+      {
+        "gloss": "of Ahab’s family",
+        "position": 1
+      },
+      {
+        "gloss": "in the city",
+        "position": 2
+      },
+      {
+        "gloss": "will eat",
+        "position": 3
+      },
+      {
+        "gloss": "Dogs",
+        "position": 4
+      },
+      {
+        "gloss": "anyone who dies",
+        "position": 5
+      },
+      {
+        "gloss": "in the field",
+        "position": 6
+      },
+      {
+        "gloss": "will eat",
+        "position": 7
+      },
+      {
+        "gloss": "and birds",
+        "position": 8
+      },
+      {
+        "gloss": "of the sky",
+        "position": 9
+      }
+    ],
+    "translation": "[Dogs|4] [will eat|3] [any|0] [of Ahab’s family|1] [who die|0] [in the city|2], [and birds|8] [of the sky|9] [will eat|7] [anyone who dies|5] [in the field|6].”"
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "the one who dies",
+        "gloss": "any who die",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HTd/Vqrmsa",
@@ -28,7 +73,7 @@
           },
           "word": 0
         },
-        "gloss": "of Ahab",
+        "gloss": "of Ahab’s family",
         "language": "he",
         "lemma": "אַחְאָב",
         "morph": "HR/Np",
@@ -60,7 +105,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "they will devour",
+        "gloss": "will eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi3mp",
@@ -76,7 +121,7 @@
           "existing": "klb",
           "word": 0
         },
-        "gloss": "the dogs",
+        "gloss": "Dogs",
         "language": "he",
         "lemma": "כֶּלֶב",
         "morph": "HTd/Ncmpa",
@@ -92,7 +137,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "and the one who dies",
+        "gloss": "anyone who dies",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HC/Td/Vqrmsa",
@@ -108,7 +153,7 @@
           "existing": "cdh",
           "word": 0
         },
-        "gloss": "in the open country",
+        "gloss": "in the field",
         "language": "he",
         "lemma": "שָׂדֶה",
         "morph": "HRd/Ncmsa",
@@ -124,7 +169,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "they will devour",
+        "gloss": "will eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi3mp",
@@ -140,7 +185,7 @@
           "existing": "3wp",
           "word": 1
         },
-        "gloss": "the birds of",
+        "gloss": "and birds",
         "language": "he",
         "lemma": "עוֹף",
         "morph": "HNcmsc",
@@ -156,7 +201,7 @@
           "existing": "xmh",
           "word": 0
         },
-        "gloss": "the heavens",
+        "gloss": "of the sky",
         "language": "he",
         "lemma": "שָׁמַיִם",
         "morph": "HTd/Ncmpa",

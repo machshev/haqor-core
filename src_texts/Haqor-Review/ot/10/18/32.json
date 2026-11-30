@@ -1,6 +1,63 @@
 {
   "book": 10,
   "chapter": 18,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he built",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the stones",
+        "position": 2
+      },
+      {
+        "gloss": "into an altar",
+        "position": 3
+      },
+      {
+        "gloss": "in the name of",
+        "position": 4
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 5
+      },
+      {
+        "gloss": "And he made",
+        "position": 6
+      },
+      {
+        "gloss": "a trench",
+        "position": 7
+      },
+      {
+        "gloss": "large enough to hold",
+        "position": 8
+      },
+      {
+        "gloss": "two seahs of",
+        "position": 9
+      },
+      {
+        "gloss": "seed",
+        "position": 10
+      },
+      {
+        "gloss": "around",
+        "position": 11
+      },
+      {
+        "gloss": "the altar",
+        "position": 12
+      }
+    ],
+    "translation": "[And he built|0] {([object|1])} [the stones|2] [into an altar|3] [in the name of|4] [Yahweh|5]. [And he made|6] [a trench|7] [around|11] [the altar|12] [large enough to hold|8] [two seahs|9] {[of|9]} [seed|10]."
+  },
   "source": "ot",
   "verse": 32,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "bnh",
           "word": 2
         },
-        "gloss": "and he built",
+        "gloss": "And he built",
         "language": "he",
         "lemma": "בָּנָה",
         "morph": "HC/Vqw3ms",
@@ -26,7 +83,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +115,7 @@
           "existing": "zb7",
           "word": 0
         },
-        "gloss": "an altar",
+        "gloss": "into an altar",
         "language": "he",
         "lemma": "מִזְבֵּחַ",
         "morph": "HNcmsa",
@@ -106,7 +163,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and he made",
+        "gloss": "And he made",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqw3ms",
@@ -138,7 +195,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "like a receptacle of",
+        "gloss": "large enough to hold",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HR/Ncmsc",
@@ -154,7 +211,7 @@
           "existing": "s2h",
           "word": 0
         },
-        "gloss": "two seahs",
+        "gloss": "two seahs of",
         "language": "he",
         "lemma": "סְאָה",
         "morph": "HNcfda",

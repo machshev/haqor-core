@@ -1,6 +1,123 @@
 {
   "book": 10,
   "chapter": 21,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he said",
+        "position": 0
+      },
+      {
+        "gloss": "to her",
+        "position": 1
+      },
+      {
+        "gloss": "Because",
+        "position": 2
+      },
+      {
+        "gloss": "I spoke",
+        "position": 3
+      },
+      {
+        "gloss": "to",
+        "position": 4
+      },
+      {
+        "gloss": "Naboth",
+        "position": 5
+      },
+      {
+        "gloss": "the Jezreelite",
+        "position": 6
+      },
+      {
+        "gloss": "and I said",
+        "position": 7
+      },
+      {
+        "gloss": "to him",
+        "position": 8
+      },
+      {
+        "gloss": "Give",
+        "position": 9
+      },
+      {
+        "gloss": "to me",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "your vineyard",
+        "position": 12
+      },
+      {
+        "gloss": "for silver",
+        "position": 13
+      },
+      {
+        "gloss": "or",
+        "position": 14
+      },
+      {
+        "gloss": "if",
+        "position": 15
+      },
+      {
+        "gloss": "are desiring",
+        "position": 16
+      },
+      {
+        "gloss": "you",
+        "position": 17
+      },
+      {
+        "gloss": "let me give",
+        "position": 18
+      },
+      {
+        "gloss": "to you",
+        "position": 19
+      },
+      {
+        "gloss": "a vineyard",
+        "position": 20
+      },
+      {
+        "gloss": "in its place",
+        "position": 21
+      },
+      {
+        "gloss": "But he said",
+        "position": 22
+      },
+      {
+        "gloss": "not",
+        "position": 23
+      },
+      {
+        "gloss": "I will give",
+        "position": 24
+      },
+      {
+        "gloss": "to you",
+        "position": 25
+      },
+      {
+        "gloss": "object",
+        "position": 26
+      },
+      {
+        "gloss": "my vineyard",
+        "position": 27
+      }
+    ],
+    "translation": "[And he said|0] [to her|1], “[Because|2] [I spoke|3] [to|4] [Naboth|5] [the Jezreelite|6], [and I said|7] [to him|8], ‘[Give|9] {([object|11])} [your vineyard|12] [to me|10] [for silver|13] [or|14], [if|15] [you|17] [are desiring|16], [let me give|18] [a vineyard|20] [to you|19] [in its place|21].’ [But he said|22], ‘[I will|24] [not|23] [give|24] {([object|26])} [my vineyard|27] [to you|25].’”"
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +127,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "and he spoke",
+        "gloss": "And he said",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HC/Vpw3ms",
@@ -42,7 +159,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "Because",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -159,7 +276,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "give !",
+        "gloss": "Give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqv2ms/Sh",
@@ -191,7 +308,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -207,7 +324,7 @@
           "existing": "krm",
           "word": 0
         },
-        "gloss": "vineyard your",
+        "gloss": "your vineyard",
         "language": "he",
         "lemma": "כֶּרֶם",
         "morph": "HNcbsc/Sp2ms",
@@ -223,7 +340,7 @@
           "existing": "ksp",
           "word": 0
         },
-        "gloss": "for money",
+        "gloss": "for silver",
         "language": "he",
         "lemma": "כֶּסֶף",
         "morph": "HR/Ncmsa",
@@ -303,7 +420,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "I will give",
+        "gloss": "let me give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqh1cs",
@@ -351,7 +468,7 @@
           "existing": "t7t",
           "word": 0
         },
-        "gloss": "in place of it",
+        "gloss": "in its place",
         "language": "he",
         "lemma": "תַּחַת",
         "morph": "HR/Sp3ms",
@@ -367,7 +484,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "But he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -431,7 +548,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -447,7 +564,7 @@
           "existing": "krm",
           "word": 0
         },
-        "gloss": "vineyard my",
+        "gloss": "my vineyard",
         "language": "he",
         "lemma": "כֶּרֶם",
         "morph": "HNcbsc/Sp1cs",

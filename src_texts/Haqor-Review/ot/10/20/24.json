@@ -1,6 +1,55 @@
 {
   "book": 10,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And",
+        "position": 0
+      },
+      {
+        "gloss": "thing",
+        "position": 1
+      },
+      {
+        "gloss": "this",
+        "position": 2
+      },
+      {
+        "gloss": "do",
+        "position": 3
+      },
+      {
+        "gloss": "remove",
+        "position": 4
+      },
+      {
+        "gloss": "the kings",
+        "position": 5
+      },
+      {
+        "gloss": "a man",
+        "position": 6
+      },
+      {
+        "gloss": "from his place",
+        "position": 7
+      },
+      {
+        "gloss": "and appoint",
+        "position": 8
+      },
+      {
+        "gloss": "captains",
+        "position": 9
+      },
+      {
+        "gloss": "instead of them",
+        "position": 10
+      }
+    ],
+    "translation": "[And|0] [do|3] [this|2] [thing|1]: [remove|4] [the kings|5], [a man|6] [from his place|7], [and appoint|8] [captains|9] [instead of them|10]."
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "And",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -26,7 +75,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "the thing",
+        "gloss": "thing",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HTd/Ncmsa",
@@ -106,7 +155,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "each",
+        "gloss": "a man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -122,7 +171,7 @@
           "existing": "qwm",
           "word": 1
         },
-        "gloss": "from place his",
+        "gloss": "from his place",
         "language": "he",
         "lemma": "מָקוֹם",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -156,7 +205,7 @@
           },
           "word": 0
         },
-        "gloss": "governors",
+        "gloss": "captains",
         "language": "he",
         "lemma": "פֶּחָה",
         "morph": "HNcmpa",
@@ -173,7 +222,7 @@
           "existing": "t7t",
           "word": 0
         },
-        "gloss": "in place of them",
+        "gloss": "instead of them",
         "language": "he",
         "lemma": "תַּחַת",
         "morph": "HR/Sp3mp",

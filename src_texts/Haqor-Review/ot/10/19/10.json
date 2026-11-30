@@ -1,6 +1,111 @@
 {
   "book": 10,
   "chapter": 19,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he said",
+        "position": 0
+      },
+      {
+        "gloss": "deeply",
+        "position": 1
+      },
+      {
+        "gloss": "I have been zealous",
+        "position": 2
+      },
+      {
+        "gloss": "for Yahweh",
+        "position": 3
+      },
+      {
+        "gloss": "the God of",
+        "position": 4
+      },
+      {
+        "gloss": "Armies",
+        "position": 5
+      },
+      {
+        "gloss": "for",
+        "position": 6
+      },
+      {
+        "gloss": "have forsaken",
+        "position": 7
+      },
+      {
+        "gloss": "your covenant",
+        "position": 8
+      },
+      {
+        "gloss": "the sons of",
+        "position": 9
+      },
+      {
+        "gloss": "Israel",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "your altars",
+        "position": 12
+      },
+      {
+        "gloss": "they have torn down",
+        "position": 13
+      },
+      {
+        "gloss": "and",
+        "position": 14
+      },
+      {
+        "gloss": "your prophets",
+        "position": 15
+      },
+      {
+        "gloss": "they have killed",
+        "position": 16
+      },
+      {
+        "gloss": "with the sword",
+        "position": 17
+      },
+      {
+        "gloss": "And I am left",
+        "position": 18
+      },
+      {
+        "gloss": "I",
+        "position": 19
+      },
+      {
+        "gloss": "alone",
+        "position": 20
+      },
+      {
+        "gloss": "and they seek",
+        "position": 21
+      },
+      {
+        "gloss": "object",
+        "position": 22
+      },
+      {
+        "gloss": "my life",
+        "position": 23
+      },
+      {
+        "gloss": "to take it",
+        "position": 24
+      }
+    ],
+    "translation": "[And he said|0], “[I have been|2] [deeply|1] [zealous|2] [for Yahweh|3], [the God of|4] [Armies|5], [for|6] [the sons of|9] [Israel|10] [have forsaken|7] [your covenant|8], [they have torn down|13] {([object|11])} [your altars|12], [and|14] [they have killed|16] [your prophets|15] [with the sword|17]. [And I am left|18], [I|19] [alone|20], [and they seek|21] {([object|22])} [my life|23], [to take it|24].”"
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +115,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -26,7 +131,7 @@
           "existing": "qn2",
           "word": 1
         },
-        "gloss": "certainly",
+        "gloss": "deeply",
         "language": "he",
         "lemma": "קָנָא",
         "morph": "HVpa",
@@ -90,7 +195,7 @@
           "existing": "9b2",
           "word": 0
         },
-        "gloss": "hosts",
+        "gloss": "Armies",
         "language": "he",
         "lemma": "צָבָא",
         "morph": "HNcbpa",
@@ -122,7 +227,7 @@
           "existing": "3zb",
           "word": 0
         },
-        "gloss": "they have forsaken",
+        "gloss": "have forsaken",
         "language": "he",
         "lemma": "עָזַב",
         "morph": "HVqp3cp",
@@ -138,7 +243,7 @@
           "existing": "brh",
           "word": 0
         },
-        "gloss": "covenant your",
+        "gloss": "your covenant",
         "language": "he",
         "lemma": "בְּרִית",
         "morph": "HNcfsc/Sp2ms",
@@ -154,7 +259,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -186,7 +291,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -202,7 +307,7 @@
           "existing": "zb7",
           "word": 0
         },
-        "gloss": "altars your",
+        "gloss": "your altars",
         "language": "he",
         "lemma": "מִזְבֵּחַ",
         "morph": "HNcmpc/Sp2ms",
@@ -234,7 +339,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -250,7 +355,7 @@
           "existing": "nb2",
           "word": 0
         },
-        "gloss": "prophets your",
+        "gloss": "your prophets",
         "language": "he",
         "lemma": "נָבִיא",
         "morph": "HNcmpc/Sp2ms",
@@ -298,7 +403,7 @@
           "existing": "ytr",
           "word": 0
         },
-        "gloss": "and I am left",
+        "gloss": "And I am left",
         "language": "he",
         "lemma": "יָתַר",
         "morph": "HC/VNw1cs",
@@ -330,7 +435,7 @@
           "existing": "bdd",
           "word": 0
         },
-        "gloss": "to alone me",
+        "gloss": "alone",
         "language": "he",
         "lemma": "בַּד",
         "morph": "HR/Ncmsc/Sp1cs",
@@ -346,7 +451,7 @@
           "existing": "bqx",
           "word": 0
         },
-        "gloss": "and they have sought",
+        "gloss": "and they seek",
         "language": "he",
         "lemma": "בָּקַשׁ",
         "morph": "HC/Vpw3mp",
@@ -362,7 +467,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -378,7 +483,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "life my",
+        "gloss": "my life",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsc/Sp1cs",
@@ -394,7 +499,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "to take away it",
+        "gloss": "to take it",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HR/Vqc/Sp3fs",

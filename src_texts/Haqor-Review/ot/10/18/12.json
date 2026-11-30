@@ -1,6 +1,99 @@
 {
   "book": 10,
   "chapter": 18,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it will happen",
+        "position": 0
+      },
+      {
+        "gloss": "that I",
+        "position": 1
+      },
+      {
+        "gloss": "I will go",
+        "position": 2
+      },
+      {
+        "gloss": "away from you",
+        "position": 3
+      },
+      {
+        "gloss": "and the Spirit of",
+        "position": 4
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 5
+      },
+      {
+        "gloss": "will carry you",
+        "position": 6
+      },
+      {
+        "gloss": "to",
+        "position": 7
+      },
+      {
+        "gloss": "where",
+        "position": 8
+      },
+      {
+        "gloss": "not",
+        "position": 9
+      },
+      {
+        "gloss": "I do know",
+        "position": 10
+      },
+      {
+        "gloss": "And I will come",
+        "position": 11
+      },
+      {
+        "gloss": "to declare",
+        "position": 12
+      },
+      {
+        "gloss": "to Ahab",
+        "position": 13
+      },
+      {
+        "gloss": "but not",
+        "position": 14
+      },
+      {
+        "gloss": "he will find you",
+        "position": 15
+      },
+      {
+        "gloss": "and he will kill me",
+        "position": 16
+      },
+      {
+        "gloss": "But your servant",
+        "position": 17
+      },
+      {
+        "gloss": "has been fearing",
+        "position": 18
+      },
+      {
+        "gloss": "object",
+        "position": 19
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 20
+      },
+      {
+        "gloss": "from my youth",
+        "position": 21
+      }
+    ],
+    "translation": "[And it will happen|0] [that I|1], [I will go|2] [away from you|3], [and the Spirit of|4] [Yahweh|5] [will carry you|6] [to|7] [where|8] [I do|10] [not|9] [know|10]. [And I will come|11] [to declare|12] [to Ahab|13], [but|14] [he will|15] [not|14] [find you|15], [and he will kill me|16]. [But your servant|17] {[has been|18]} [fearing|18] {([object|19])} [Yahweh|20] [from my youth|21]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it will be",
+        "gloss": "And it will happen",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqp3ms",
@@ -26,7 +119,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "I",
+        "gloss": "that I",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HPp1cs",
@@ -58,7 +151,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "from with you",
+        "gloss": "away from you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR/R/Sp2fs",
@@ -74,7 +167,7 @@
           "existing": "rw7",
           "word": 0
         },
-        "gloss": "and the spirit of",
+        "gloss": "and the Spirit of",
         "language": "he",
         "lemma": "רוּחַ",
         "morph": "HC/Ncbsc",
@@ -106,7 +199,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "it will carry away you",
+        "gloss": "will carry you",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqi3ms/Sp2ms",
@@ -170,7 +263,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "I know",
+        "gloss": "I do know",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVqi1cs",
@@ -186,7 +279,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and I will go",
+        "gloss": "And I will come",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqp1cs",
@@ -202,7 +295,7 @@
           "existing": "ngd",
           "word": 0
         },
-        "gloss": "to tell",
+        "gloss": "to declare",
         "language": "he",
         "lemma": "נָגַד",
         "morph": "HR/Vhc",
@@ -236,7 +329,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "but not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -284,7 +377,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "and servant your",
+        "gloss": "But your servant",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HC/Ncmsc/Sp2ms",
@@ -300,7 +393,7 @@
           "existing": "yr2",
           "word": 1
         },
-        "gloss": "is fearing",
+        "gloss": "has been fearing",
         "language": "he",
         "lemma": "יָרֵא",
         "morph": "HAamsa",
@@ -314,12 +407,12 @@
       "analysis": {
         "entry": {
           "existing": "2t",
-          "word": 1
+          "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
-        "morph": "HR",
+        "morph": "HTo",
         "root": "את",
         "segments": "אֶת"
       },
@@ -348,7 +441,7 @@
           "existing": "n3r",
           "word": 2
         },
-        "gloss": "since youth my",
+        "gloss": "from my youth",
         "language": "he",
         "lemma": "נְעוּרִים",
         "morph": "HR/Ncbpc/Sp1cs",

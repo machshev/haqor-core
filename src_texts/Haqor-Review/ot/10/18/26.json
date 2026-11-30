@@ -1,6 +1,111 @@
 {
   "book": 10,
   "chapter": 18,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And they took",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the bull",
+        "position": 2
+      },
+      {
+        "gloss": "that",
+        "position": 3
+      },
+      {
+        "gloss": "one gave",
+        "position": 4
+      },
+      {
+        "gloss": "to them",
+        "position": 5
+      },
+      {
+        "gloss": "and they prepared",
+        "position": 6
+      },
+      {
+        "gloss": "and they called",
+        "position": 7
+      },
+      {
+        "gloss": "on the name of",
+        "position": 8
+      },
+      {
+        "gloss": "Baal",
+        "position": 9
+      },
+      {
+        "gloss": "from morning",
+        "position": 10
+      },
+      {
+        "gloss": "and to",
+        "position": 11
+      },
+      {
+        "gloss": "midday",
+        "position": 12
+      },
+      {
+        "gloss": "saying",
+        "position": 13
+      },
+      {
+        "gloss": "Baal",
+        "position": 14
+      },
+      {
+        "gloss": "answer us",
+        "position": 15
+      },
+      {
+        "gloss": "But there was no",
+        "position": 16
+      },
+      {
+        "gloss": "voice",
+        "position": 17
+      },
+      {
+        "gloss": "and no one",
+        "position": 18
+      },
+      {
+        "gloss": "answered",
+        "position": 19
+      },
+      {
+        "gloss": "And they limped",
+        "position": 20
+      },
+      {
+        "gloss": "beside",
+        "position": 21
+      },
+      {
+        "gloss": "the altar",
+        "position": 22
+      },
+      {
+        "gloss": "that",
+        "position": 23
+      },
+      {
+        "gloss": "one had made",
+        "position": 24
+      }
+    ],
+    "translation": "[And they took|0] {([object|1])} [the bull|2] [that|3] [one gave|4] [to them|5], [and they prepared|6], [and they called|7] [on the name of|8] [Baal|9] [from morning|10] [and to|11] [midday|12], [saying|13], “[Baal|14], [answer us|15]!” [But there was no|16] [voice|17] [and no one|18] [answered|19]. [And they limped|20] [beside|21] [the altar|22] [that|23] [one had made|24]."
+  },
   "source": "ot",
   "verse": 26,
   "words": [
@@ -10,7 +115,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and they took",
+        "gloss": "And they took",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqw3mp",
@@ -26,7 +131,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +147,7 @@
           "existing": "prr",
           "word": 0
         },
-        "gloss": "the young bull",
+        "gloss": "the bull",
         "language": "he",
         "lemma": "פַּר",
         "morph": "HTd/Ncmsa",
@@ -58,7 +163,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -74,7 +179,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "someone gave",
+        "gloss": "one gave",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqp3ms",
@@ -106,7 +211,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and they prepared it",
+        "gloss": "and they prepared",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqw3mp",
@@ -170,7 +275,7 @@
           "existing": "bqr",
           "word": 0
         },
-        "gloss": "from the morning",
+        "gloss": "from morning",
         "language": "he",
         "lemma": "בֹּקֶר",
         "morph": "HR/Td/Ncmsa",
@@ -186,7 +291,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "and until",
+        "gloss": "and to",
         "language": "he",
         "lemma": "עַד",
         "morph": "HC/R",
@@ -202,7 +307,7 @@
           "existing": "9hr",
           "word": 0
         },
-        "gloss": "the noontide",
+        "gloss": "midday",
         "language": "he",
         "lemma": "צֹ֫הַר",
         "morph": "HTd/Ncmpa",
@@ -234,7 +339,7 @@
           "existing": "bba3al",
           "word": 0
         },
-        "gloss": "O Baal",
+        "gloss": "Baal",
         "language": "he",
         "lemma": "בַּעַל",
         "morph": "HTd/Np",
@@ -266,7 +371,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "and there not",
+        "gloss": "But there was no",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HC/Tn",
@@ -282,7 +387,7 @@
           "existing": "qwl",
           "word": 0
         },
-        "gloss": "was a sound",
+        "gloss": "voice",
         "language": "he",
         "lemma": "קוֹל",
         "morph": "HNcmsa",
@@ -298,7 +403,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "and there not",
+        "gloss": "and no one",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HC/Tn",
@@ -314,7 +419,7 @@
           "existing": "3nh",
           "word": 4
         },
-        "gloss": "was one who answered",
+        "gloss": "answered",
         "language": "he",
         "lemma": "עָנָה",
         "morph": "HVqrmsa",
@@ -330,7 +435,7 @@
           "existing": "ps7",
           "word": 1
         },
-        "gloss": "and they limped around",
+        "gloss": "And they limped",
         "language": "he",
         "lemma": "פָּסַח",
         "morph": "HC/Vpw3mp",
@@ -346,7 +451,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "at",
+        "gloss": "beside",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -378,7 +483,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -394,7 +499,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "he had made",
+        "gloss": "one had made",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp3ms",

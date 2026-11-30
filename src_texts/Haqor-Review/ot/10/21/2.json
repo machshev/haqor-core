@@ -1,6 +1,139 @@
 {
   "book": 10,
   "chapter": 21,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And spoke",
+        "position": 0
+      },
+      {
+        "gloss": "Ahab",
+        "position": 1
+      },
+      {
+        "gloss": "to",
+        "position": 2
+      },
+      {
+        "gloss": "Naboth",
+        "position": 3
+      },
+      {
+        "gloss": "saying",
+        "position": 4
+      },
+      {
+        "gloss": "Give",
+        "position": 5
+      },
+      {
+        "gloss": "to me",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "your vineyard",
+        "position": 8
+      },
+      {
+        "gloss": "and it will be",
+        "position": 9
+      },
+      {
+        "gloss": "to me",
+        "position": 10
+      },
+      {
+        "gloss": "for a garden of",
+        "position": 11
+      },
+      {
+        "gloss": "vegetables",
+        "position": 12
+      },
+      {
+        "gloss": "for",
+        "position": 13
+      },
+      {
+        "gloss": "it is",
+        "position": 14
+      },
+      {
+        "gloss": "near",
+        "position": 15
+      },
+      {
+        "gloss": "beside",
+        "position": 16
+      },
+      {
+        "gloss": "my house",
+        "position": 17
+      },
+      {
+        "gloss": "And let me give",
+        "position": 18
+      },
+      {
+        "gloss": "to you",
+        "position": 19
+      },
+      {
+        "gloss": "in its place",
+        "position": 20
+      },
+      {
+        "gloss": "a vineyard",
+        "position": 21
+      },
+      {
+        "gloss": "better",
+        "position": 22
+      },
+      {
+        "gloss": "than it",
+        "position": 23
+      },
+      {
+        "gloss": "If",
+        "position": 24
+      },
+      {
+        "gloss": "it is good",
+        "position": 25
+      },
+      {
+        "gloss": "in your eyes",
+        "position": 26
+      },
+      {
+        "gloss": "let me pay",
+        "position": 27
+      },
+      {
+        "gloss": "you",
+        "position": 28
+      },
+      {
+        "gloss": "in silver",
+        "position": 29
+      },
+      {
+        "gloss": "the price of",
+        "position": 30
+      },
+      {
+        "gloss": "this vineyard",
+        "position": 31
+      }
+    ],
+    "translation": "[And|0] [Ahab|1] [spoke|0] [to|2] [Naboth|3], [saying|4], “[Give|5] {([object|7])} [your vineyard|8] [to me|6], [and it will be|9] [to me|10] [for a garden of|11] [vegetables|12], [for|13] [it is|14] [near|15] [beside|16] [my house|17]. [And let me give|18] [to you|19] [in its place|20] [a|21] [better|22] [vineyard|21] [than it|23]. [If|24] [it is good|25] [in your eyes|26], [let me pay|27] [you|28] [the price of|30] [this vineyard|31] [in silver|29].”"
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +143,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "and he spoke",
+        "gloss": "And spoke",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HC/Vpw3ms",
@@ -95,7 +228,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "give !",
+        "gloss": "Give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqv2ms/Sh",
@@ -127,7 +260,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -143,7 +276,7 @@
           "existing": "krm",
           "word": 0
         },
-        "gloss": "vineyard your",
+        "gloss": "your vineyard",
         "language": "he",
         "lemma": "כֶּרֶם",
         "morph": "HNcbsc/Sp2ms",
@@ -159,7 +292,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "so may it belong",
+        "gloss": "and it will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqj3ms",
@@ -191,7 +324,7 @@
           "existing": "gnn",
           "word": 2
         },
-        "gloss": "to a garden of",
+        "gloss": "for a garden of",
         "language": "he",
         "lemma": "גַּן",
         "morph": "HR/Ncbsc",
@@ -239,7 +372,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "it",
+        "gloss": "it is",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -255,7 +388,7 @@
           "existing": "qrb",
           "word": 3
         },
-        "gloss": "is near",
+        "gloss": "near",
         "language": "he",
         "lemma": "קָרוֹב",
         "morph": "HAamsa",
@@ -287,7 +420,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "house my",
+        "gloss": "my house",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc/Sp1cs",
@@ -303,7 +436,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and I will give",
+        "gloss": "And let me give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqh1cs",
@@ -335,7 +468,7 @@
           "existing": "t7t",
           "word": 0
         },
-        "gloss": "in place of it",
+        "gloss": "in its place",
         "language": "he",
         "lemma": "תַּחַת",
         "morph": "HR/Sp3ms",
@@ -367,7 +500,7 @@
           "existing": "6wb",
           "word": 0
         },
-        "gloss": "good",
+        "gloss": "better",
         "language": "he",
         "lemma": "טוֹב",
         "morph": "HAamsa",
@@ -383,7 +516,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "more than it",
+        "gloss": "than it",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR/Sp1cp",
@@ -399,7 +532,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "If",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -431,7 +564,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "in view your",
+        "gloss": "in your eyes",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HR/Ncbdc/Sp2ms",
@@ -447,7 +580,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "I will give",
+        "gloss": "let me pay",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqh1cs",
@@ -463,7 +596,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to you",
+        "gloss": "you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2ms",
@@ -479,7 +612,7 @@
           "existing": "ksp",
           "word": 0
         },
-        "gloss": "money",
+        "gloss": "in silver",
         "language": "he",
         "lemma": "כֶּסֶף",
         "morph": "HNcmsc",
@@ -511,7 +644,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this one",
+        "gloss": "this vineyard",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HPdxms",

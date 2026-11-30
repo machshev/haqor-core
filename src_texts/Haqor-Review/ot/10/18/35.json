@@ -1,6 +1,47 @@
 {
   "book": 10,
   "chapter": 18,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And went",
+        "position": 0
+      },
+      {
+        "gloss": "the water",
+        "position": 1
+      },
+      {
+        "gloss": "around",
+        "position": 2
+      },
+      {
+        "gloss": "the altar",
+        "position": 3
+      },
+      {
+        "gloss": "and even",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "the trench",
+        "position": 6
+      },
+      {
+        "gloss": "it filled",
+        "position": 7
+      },
+      {
+        "gloss": "with water",
+        "position": 8
+      }
+    ],
+    "translation": "[And|0] [the water|1] [went|0] [around|2] [the altar|3], [and|4] [it|7] [even|4] [filled|7] {([object|5])} [the trench|6] [with water|8]."
+  },
   "source": "ot",
   "verse": 35,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "and they went",
+        "gloss": "And went",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HC/Vqw3mp",
@@ -26,7 +67,7 @@
           "existing": "mym",
           "word": 0
         },
-        "gloss": "the waters",
+        "gloss": "the water",
         "language": "he",
         "lemma": "מַיִם",
         "morph": "HTd/Ncmpa",
@@ -74,7 +115,7 @@
           "existing": "gmm",
           "word": 0
         },
-        "gloss": "and also",
+        "gloss": "and even",
         "language": "he",
         "lemma": "גַּם",
         "morph": "HC/Ta",
@@ -90,7 +131,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +163,7 @@
           "existing": "ml2",
           "word": 0
         },
-        "gloss": "he filled",
+        "gloss": "it filled",
         "language": "he",
         "lemma": "מָלֵא",
         "morph": "HVpp3ms",
@@ -138,7 +179,7 @@
           "existing": "mym",
           "word": 0
         },
-        "gloss": "water",
+        "gloss": "with water",
         "language": "he",
         "lemma": "מַיִם",
         "morph": "HNcmpa",

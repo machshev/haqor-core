@@ -1,6 +1,55 @@
 {
   "book": 10,
   "chapter": 18,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he said",
+        "position": 0
+      },
+      {
+        "gloss": "How",
+        "position": 1
+      },
+      {
+        "gloss": "have I sinned",
+        "position": 2
+      },
+      {
+        "gloss": "that",
+        "position": 3
+      },
+      {
+        "gloss": "you",
+        "position": 4
+      },
+      {
+        "gloss": "are putting",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "your servant",
+        "position": 7
+      },
+      {
+        "gloss": "into the hand of",
+        "position": 8
+      },
+      {
+        "gloss": "Ahab",
+        "position": 9
+      },
+      {
+        "gloss": "to kill me",
+        "position": 10
+      }
+    ],
+    "translation": "[And he said|0], “[How|1] [have I sinned|2], [that|3] [you|4] [are putting|5] {([object|6])} [your servant|7] [into the hand of|8] [Ahab|9] [to kill me|10]?"
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -26,7 +75,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "what?",
+        "gloss": "How",
         "language": "he",
         "lemma": "מָה",
         "morph": "HTi",
@@ -90,7 +139,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "are giving",
+        "gloss": "are putting",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqrmsa",
@@ -106,7 +155,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +171,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "servant your",
+        "gloss": "your servant",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmsc/Sp2ms",
@@ -138,7 +187,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "in the hand of",
+        "gloss": "into the hand of",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc",
@@ -172,7 +221,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "to put to death me",
+        "gloss": "to kill me",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HR/Vhc/Sp1cs",

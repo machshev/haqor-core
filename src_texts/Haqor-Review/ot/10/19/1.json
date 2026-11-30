@@ -1,6 +1,75 @@
 {
   "book": 10,
   "chapter": 19,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And declared",
+        "position": 0
+      },
+      {
+        "gloss": "Ahab",
+        "position": 1
+      },
+      {
+        "gloss": "to Jezebel",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "all",
+        "position": 4
+      },
+      {
+        "gloss": "that",
+        "position": 5
+      },
+      {
+        "gloss": "had done",
+        "position": 6
+      },
+      {
+        "gloss": "Elijah",
+        "position": 7
+      },
+      {
+        "gloss": "and",
+        "position": 8
+      },
+      {
+        "gloss": "exactly",
+        "position": 9
+      },
+      {
+        "gloss": "how",
+        "position": 10
+      },
+      {
+        "gloss": "he had killed",
+        "position": 11
+      },
+      {
+        "gloss": "object",
+        "position": 12
+      },
+      {
+        "gloss": "all of the",
+        "position": 13
+      },
+      {
+        "gloss": "prophets",
+        "position": 14
+      },
+      {
+        "gloss": "with the sword",
+        "position": 15
+      }
+    ],
+    "translation": "[And|0] [Ahab|1] [declared|0] [to Jezebel|2] {([object|3])} [all|4] [that|5] [Elijah|7] [had done|6] [and|8] [exactly|9] [how|10] [he had killed|11] {([object|12])} [all of the|13] [prophets|14] [with the sword|15]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "ngd",
           "word": 0
         },
-        "gloss": "and he told",
+        "gloss": "And declared",
         "language": "he",
         "lemma": "נָגַד",
         "morph": "HC/Vhw3ms",
@@ -62,7 +131,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -110,7 +179,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "he had done",
+        "gloss": "had done",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp3ms",
@@ -144,7 +213,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -160,7 +229,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "exactly",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -176,7 +245,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "how",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -208,7 +277,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -224,7 +293,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of the",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -240,7 +309,7 @@
           "existing": "nb2",
           "word": 0
         },
-        "gloss": "the prophets",
+        "gloss": "prophets",
         "language": "he",
         "lemma": "נָבִיא",
         "morph": "HTd/Ncmpa",

@@ -1,6 +1,103 @@
 {
   "book": 10,
   "chapter": 18,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "not",
+        "position": 0
+      },
+      {
+        "gloss": "Has it been declared",
+        "position": 1
+      },
+      {
+        "gloss": "to my lord",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "what",
+        "position": 4
+      },
+      {
+        "gloss": "I did",
+        "position": 5
+      },
+      {
+        "gloss": "when killed",
+        "position": 6
+      },
+      {
+        "gloss": "Jezebel",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "the prophets of",
+        "position": 9
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 10
+      },
+      {
+        "gloss": "that I hid",
+        "position": 11
+      },
+      {
+        "gloss": "from the prophets of",
+        "position": 12
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 13
+      },
+      {
+        "gloss": "100",
+        "position": 14
+      },
+      {
+        "gloss": "men",
+        "position": 15
+      },
+      {
+        "gloss": "fifty",
+        "position": 16
+      },
+      {
+        "gloss": "fifty to the other",
+        "position": 17
+      },
+      {
+        "gloss": "men",
+        "position": 18
+      },
+      {
+        "gloss": "to a cave",
+        "position": 19
+      },
+      {
+        "gloss": "and I sustained them",
+        "position": 20
+      },
+      {
+        "gloss": "with bread",
+        "position": 21
+      },
+      {
+        "gloss": "and water",
+        "position": 22
+      }
+    ],
+    "translation": "[Has it|1] [not|0] [been declared|1] [to my lord|2] {([object|3])} [what|4] [I did|5] [when|6] [Jezebel|7] [killed|6] {([object|8])} [the prophets of|9] [Yahweh|10], [that I hid|11] [100|14] [men|15] [from the prophets of|12] [Yahweh|13], [fifty|16] [men|18] [to a cave|19], [fifty to the other|17], [and I sustained them|20] [with bread|21] [and water|22]?"
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "¿ not",
+        "gloss": "not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTi/Tn",
@@ -26,7 +123,7 @@
           "existing": "ngd",
           "word": 0
         },
-        "gloss": "has it been told",
+        "gloss": "Has it been declared",
         "language": "he",
         "lemma": "נָגַד",
         "morph": "HVHp3ms",
@@ -42,7 +139,7 @@
           "existing": "2dn",
           "word": 0
         },
-        "gloss": "to lord my",
+        "gloss": "to my lord",
         "language": "he",
         "lemma": "אָדוֹן",
         "morph": "HR/Ncmsc/Sp1cs",
@@ -58,7 +155,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +171,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that which",
+        "gloss": "what",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -140,7 +237,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -188,7 +285,7 @@
           "existing": "7b2",
           "word": 0
         },
-        "gloss": "and I hid",
+        "gloss": "that I hid",
         "language": "he",
         "lemma": "חָבָא",
         "morph": "HC/Vhw1cs",
@@ -204,7 +301,7 @@
           "existing": "nb2",
           "word": 0
         },
-        "gloss": "of the prophets of",
+        "gloss": "from the prophets of",
         "language": "he",
         "lemma": "נָבִיא",
         "morph": "HR/Ncmpc",
@@ -236,7 +333,7 @@
           "existing": "m2h",
           "word": 0
         },
-        "gloss": "one hundred",
+        "gloss": "100",
         "language": "he",
         "lemma": "מֵאָה",
         "morph": "HAcbsa",
@@ -252,7 +349,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "man",
+        "gloss": "men",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -284,7 +381,7 @@
           "existing": "7mx",
           "word": 1
         },
-        "gloss": "fifty",
+        "gloss": "fifty to the other",
         "language": "he",
         "lemma": "חֲמִשִּׁים",
         "morph": "HAcbpa",
@@ -300,7 +397,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "man",
+        "gloss": "men",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -316,7 +413,7 @@
           "existing": "3wr",
           "word": 18
         },
-        "gloss": "in the cave",
+        "gloss": "to a cave",
         "language": "he",
         "lemma": "מְעָרָה",
         "morph": "HRd/Ncfsa",
@@ -332,7 +429,7 @@
           "existing": "kwl",
           "word": 0
         },
-        "gloss": "and I supplied them",
+        "gloss": "and I sustained them",
         "language": "he",
         "lemma": "כּוּל",
         "morph": "HC/Vlw1cs/Sp3mp",
@@ -348,7 +445,7 @@
           "existing": "l7m",
           "word": 0
         },
-        "gloss": "food",
+        "gloss": "with bread",
         "language": "he",
         "lemma": "לֶחֶם",
         "morph": "HNcbsa",

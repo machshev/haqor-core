@@ -1,6 +1,91 @@
 {
   "book": 10,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And the servants of",
+        "position": 0
+      },
+      {
+        "gloss": "the king of",
+        "position": 1
+      },
+      {
+        "gloss": "Aram",
+        "position": 2
+      },
+      {
+        "gloss": "said",
+        "position": 3
+      },
+      {
+        "gloss": "to him",
+        "position": 4
+      },
+      {
+        "gloss": "are gods of",
+        "position": 5
+      },
+      {
+        "gloss": "the hills",
+        "position": 6
+      },
+      {
+        "gloss": "Their gods",
+        "position": 7
+      },
+      {
+        "gloss": "For",
+        "position": 8
+      },
+      {
+        "gloss": "this reason",
+        "position": 9
+      },
+      {
+        "gloss": "they were stronger",
+        "position": 10
+      },
+      {
+        "gloss": "than us",
+        "position": 11
+      },
+      {
+        "gloss": "But indeed",
+        "position": 12
+      },
+      {
+        "gloss": "we shall fight",
+        "position": 13
+      },
+      {
+        "gloss": "them",
+        "position": 14
+      },
+      {
+        "gloss": "in the plain",
+        "position": 15
+      },
+      {
+        "gloss": "Will we",
+        "position": 16
+      },
+      {
+        "gloss": "not",
+        "position": 17
+      },
+      {
+        "gloss": "be stronger",
+        "position": 18
+      },
+      {
+        "gloss": "than they are",
+        "position": 19
+      }
+    ],
+    "translation": "[And the servants of|0] [the king of|1] [Aram|2] [said|3] [to him|4], “[Their gods|7] [are gods of|5] [the hills|6]. [For|8] [this reason|9] [they were stronger|10] [than us|11]. [But indeed|12], [we shall fight|13] [them|14] [in the plain|15]. [Will we|16] [not|17] [be stronger|18] [than they are|19]?"
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "and the servants of",
+        "gloss": "And the servants of",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HC/Ncmpc",
@@ -58,7 +143,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "they said",
+        "gloss": "said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3cp",
@@ -90,7 +175,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "is a god of",
+        "gloss": "are gods of",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc",
@@ -106,7 +191,7 @@
           "existing": "hrr",
           "word": 0
         },
-        "gloss": "mountains",
+        "gloss": "the hills",
         "language": "he",
         "lemma": "הַר",
         "morph": "HNcmpa",
@@ -122,7 +207,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God their",
+        "gloss": "Their gods",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp3mp",
@@ -138,7 +223,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "there-",
+        "gloss": "For",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -154,7 +239,7 @@
           "existing": "kwn",
           "word": 0
         },
-        "gloss": "-fore",
+        "gloss": "this reason",
         "language": "he",
         "lemma": "כֵּן",
         "morph": "HTm",
@@ -170,7 +255,7 @@
           "existing": "7zq",
           "word": 0
         },
-        "gloss": "they were strong",
+        "gloss": "they were stronger",
         "language": "he",
         "lemma": "חָזַק",
         "morph": "HVqp3cp",
@@ -186,7 +271,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "more than us",
+        "gloss": "than us",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR/Sp1cp",
@@ -202,7 +287,7 @@
           "existing": "2wl",
           "word": 17
         },
-        "gloss": "and but",
+        "gloss": "But indeed",
         "language": "he",
         "lemma": "אוּלָם",
         "morph": "HC/D",
@@ -218,7 +303,7 @@
           "existing": "l7m",
           "word": 2
         },
-        "gloss": "let us do battle",
+        "gloss": "we shall fight",
         "language": "he",
         "lemma": "לָחַם",
         "morph": "HVNi1cp",
@@ -234,7 +319,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "with them",
+        "gloss": "them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR/Sp3mp",
@@ -250,7 +335,7 @@
           "existing": "yxr",
           "word": 2
         },
-        "gloss": "on the level ground",
+        "gloss": "in the plain",
         "language": "he",
         "lemma": "מִישׁוֹר",
         "morph": "HRd/Ncmsa",
@@ -266,7 +351,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "Will we",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -298,7 +383,7 @@
           "existing": "7zq",
           "word": 0
         },
-        "gloss": "we will be strong",
+        "gloss": "be stronger",
         "language": "he",
         "lemma": "חָזַק",
         "morph": "HVqi1cp",
@@ -314,7 +399,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "more than them",
+        "gloss": "than they are",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR/Sp3mp",

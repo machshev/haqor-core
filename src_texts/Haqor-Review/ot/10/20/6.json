@@ -1,6 +1,95 @@
 {
   "book": 10,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "but",
+        "position": 0
+      },
+      {
+        "gloss": "rather",
+        "position": 1
+      },
+      {
+        "gloss": "around this time",
+        "position": 2
+      },
+      {
+        "gloss": "tomorrow",
+        "position": 3
+      },
+      {
+        "gloss": "I will send",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "my servants",
+        "position": 6
+      },
+      {
+        "gloss": "to you",
+        "position": 7
+      },
+      {
+        "gloss": "and they will search",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "your house",
+        "position": 10
+      },
+      {
+        "gloss": "and",
+        "position": 11
+      },
+      {
+        "gloss": "the houses of",
+        "position": 12
+      },
+      {
+        "gloss": "your servants",
+        "position": 13
+      },
+      {
+        "gloss": "And it will happen",
+        "position": 14
+      },
+      {
+        "gloss": "every",
+        "position": 15
+      },
+      {
+        "gloss": "thing precious to",
+        "position": 16
+      },
+      {
+        "gloss": "your eyes",
+        "position": 17
+      },
+      {
+        "gloss": "they will put",
+        "position": 18
+      },
+      {
+        "gloss": "in their hand",
+        "position": 19
+      },
+      {
+        "gloss": "and take away",
+        "position": 20
+      }
+    ],
+    "translation": "[but|0] [rather|1], [around|2] {[this|2]} [time|2] [tomorrow|3] [I will send|4] {([object|5])} [my servants|6] [to you|7], [and they will search|8] {([object|9])} [your house|10] [and|11] [the houses of|12] [your servants|13]. [And it will happen|14], [every|15] [thing precious to|16] [your eyes|17], [they will put|18] [in their hand|19] [and take away|20].’”"
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "but",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +115,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "except",
+        "gloss": "rather",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -42,7 +131,7 @@
           "existing": "3nh",
           "word": 1
         },
-        "gloss": "about this time",
+        "gloss": "around this time",
         "language": "he",
         "lemma": "עֵת",
         "morph": "HRd/Ncbsa",
@@ -90,7 +179,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +195,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "servants my",
+        "gloss": "my servants",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmpc/Sp1cs",
@@ -154,7 +243,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -170,7 +259,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "house your",
+        "gloss": "your house",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc/Sp2ms",
@@ -186,7 +275,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -218,7 +307,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "servants your",
+        "gloss": "your servants",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmpc/Sp2ms",
@@ -234,7 +323,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it will be",
+        "gloss": "And it will happen",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqp3ms",
@@ -266,7 +355,7 @@
           "existing": "7md",
           "word": 4
         },
-        "gloss": "desirable thing of",
+        "gloss": "thing precious to",
         "language": "he",
         "lemma": "מַחְמָד",
         "morph": "HNcmsc",
@@ -282,7 +371,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "eyes your",
+        "gloss": "your eyes",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HNcbdc/Sp2ms",
@@ -314,7 +403,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "in hand their",
+        "gloss": "in their hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc/Sp3mp",
@@ -330,7 +419,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and they will take it",
+        "gloss": "and take away",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqp3cp",

@@ -1,6 +1,79 @@
 {
   "book": 10,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it happened",
+        "position": 0
+      },
+      {
+        "gloss": "when he heard",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "word",
+        "position": 3
+      },
+      {
+        "gloss": "this",
+        "position": 4
+      },
+      {
+        "gloss": "and he",
+        "position": 5
+      },
+      {
+        "gloss": "was drinking",
+        "position": 6
+      },
+      {
+        "gloss": "he",
+        "position": 7
+      },
+      {
+        "gloss": "and the kings",
+        "position": 8
+      },
+      {
+        "gloss": "in huts",
+        "position": 9
+      },
+      {
+        "gloss": "that he said",
+        "position": 10
+      },
+      {
+        "gloss": "to",
+        "position": 11
+      },
+      {
+        "gloss": "his servants",
+        "position": 12
+      },
+      {
+        "gloss": "Take up positions",
+        "position": 13
+      },
+      {
+        "gloss": "And they took up positions",
+        "position": 14
+      },
+      {
+        "gloss": "against",
+        "position": 15
+      },
+      {
+        "gloss": "the city",
+        "position": 16
+      }
+    ],
+    "translation": "[And it happened|0] [when he heard|1] [this|4] {([object|2])} [word|3] ([and he|5] [was drinking|6], [he|7] [and the kings|8], [in huts|9]), [that he said|10] [to|11] [his servants|12], “[Take up positions|13]!” [And they took up positions|14] [against|15] [the city|16]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it was",
+        "gloss": "And it happened",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -26,7 +99,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "when heard",
+        "gloss": "when he heard",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HR/Vqc",
@@ -42,7 +115,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +131,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "the word",
+        "gloss": "word",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HTd/Ncmsa",
@@ -154,7 +227,7 @@
           "existing": "skk",
           "word": 0
         },
-        "gloss": "in the booths",
+        "gloss": "in huts",
         "language": "he",
         "lemma": "סֻכָּה",
         "morph": "HRd/Ncfpa",
@@ -170,7 +243,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "that he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -202,7 +275,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "servants his",
+        "gloss": "his servants",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmpc/Sp3ms",
@@ -218,7 +291,7 @@
           "existing": "cwm",
           "word": 0
         },
-        "gloss": "set yourselves",
+        "gloss": "Take up positions",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HVqv2mp",
@@ -234,7 +307,7 @@
           "existing": "cwm",
           "word": 0
         },
-        "gloss": "and they set themselves",
+        "gloss": "And they took up positions",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HC/Vqw3mp",
@@ -250,7 +323,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "against",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",

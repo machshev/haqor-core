@@ -1,6 +1,103 @@
 {
   "book": 10,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Now the king of",
+        "position": 0
+      },
+      {
+        "gloss": "Aram",
+        "position": 1
+      },
+      {
+        "gloss": "had commanded",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "the commanders of",
+        "position": 4
+      },
+      {
+        "gloss": "the chariotry",
+        "position": 5
+      },
+      {
+        "gloss": "that",
+        "position": 6
+      },
+      {
+        "gloss": "was to him",
+        "position": 7
+      },
+      {
+        "gloss": "thirty",
+        "position": 8
+      },
+      {
+        "gloss": "two",
+        "position": 9
+      },
+      {
+        "gloss": "saying",
+        "position": 10
+      },
+      {
+        "gloss": "not",
+        "position": 11
+      },
+      {
+        "gloss": "You shall fight",
+        "position": 12
+      },
+      {
+        "gloss": "with",
+        "position": 13
+      },
+      {
+        "gloss": "small",
+        "position": 14
+      },
+      {
+        "gloss": "or with",
+        "position": 15
+      },
+      {
+        "gloss": "great",
+        "position": 16
+      },
+      {
+        "gloss": "but",
+        "position": 17
+      },
+      {
+        "gloss": "only",
+        "position": 18
+      },
+      {
+        "gloss": "with",
+        "position": 19
+      },
+      {
+        "gloss": "the king of",
+        "position": 20
+      },
+      {
+        "gloss": "Israel",
+        "position": 21
+      },
+      {
+        "gloss": "alone",
+        "position": 22
+      }
+    ],
+    "translation": "[Now the king of|0] [Aram|1] [had commanded|2] {([object|3])} [the|4] [thirty|8]-[two|9] [commanders of|4] [the chariotry|5] [that|6] {[was|7]} [to him|7], [saying|10], “[You shall|12] [not|11] [fight|12] [with|13] [small|14] [or with|15] [great|16] [but|17] [only|18] [with|19] [the king of|20] [Israel|21] [alone|22].”"
+  },
   "source": "ot",
   "verse": 31,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "and king of",
+        "gloss": "Now the king of",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HC/Ncmsc",
@@ -42,7 +139,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "he had commanded",
+        "gloss": "had commanded",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVpp3ms",
@@ -58,7 +155,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +203,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -122,7 +219,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "belonged to him",
+        "gloss": "was to him",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -154,7 +251,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "and two",
+        "gloss": "two",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HC/Acmda",
@@ -202,7 +299,7 @@
           "existing": "l7m",
           "word": 2
         },
-        "gloss": "you must do battle",
+        "gloss": "You shall fight",
         "language": "he",
         "lemma": "לָחַם",
         "morph": "HVNi2mp",
@@ -234,7 +331,7 @@
           "existing": "q6n",
           "word": 0
         },
-        "gloss": "the small",
+        "gloss": "small",
         "language": "he",
         "lemma": "קָטֹן",
         "morph": "HAamsa",
@@ -250,7 +347,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "and with",
+        "gloss": "or with",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/R",
@@ -266,7 +363,7 @@
           "existing": "gdl",
           "word": 0
         },
-        "gloss": "the great",
+        "gloss": "great",
         "language": "he",
         "lemma": "גָּדוֹל",
         "morph": "HAamsa",
@@ -282,7 +379,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "but",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -298,7 +395,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "except",
+        "gloss": "only",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -362,7 +459,7 @@
           "existing": "bdd",
           "word": 0
         },
-        "gloss": "to only him",
+        "gloss": "alone",
         "language": "he",
         "lemma": "בַּד",
         "morph": "HR/Ncmsc/Sp3ms",

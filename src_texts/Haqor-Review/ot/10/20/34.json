@@ -1,6 +1,107 @@
 {
   "book": 10,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he said",
+        "position": 0
+      },
+      {
+        "gloss": "to him",
+        "position": 1
+      },
+      {
+        "gloss": "the cities",
+        "position": 2
+      },
+      {
+        "gloss": "that",
+        "position": 3
+      },
+      {
+        "gloss": "took",
+        "position": 4
+      },
+      {
+        "gloss": "my father",
+        "position": 5
+      },
+      {
+        "gloss": "from",
+        "position": 6
+      },
+      {
+        "gloss": "your father",
+        "position": 7
+      },
+      {
+        "gloss": "I will return",
+        "position": 8
+      },
+      {
+        "gloss": "marketplaces",
+        "position": 9
+      },
+      {
+        "gloss": "and you may establish",
+        "position": 10
+      },
+      {
+        "gloss": "for yourself",
+        "position": 11
+      },
+      {
+        "gloss": "in Damascus",
+        "position": 12
+      },
+      {
+        "gloss": "just as",
+        "position": 13
+      },
+      {
+        "gloss": "established them",
+        "position": 14
+      },
+      {
+        "gloss": "my father",
+        "position": 15
+      },
+      {
+        "gloss": "in Samaria",
+        "position": 16
+      },
+      {
+        "gloss": "And I",
+        "position": 17
+      },
+      {
+        "gloss": "with a covenant",
+        "position": 18
+      },
+      {
+        "gloss": "I will send you away",
+        "position": 19
+      },
+      {
+        "gloss": "And he cut",
+        "position": 20
+      },
+      {
+        "gloss": "with him",
+        "position": 21
+      },
+      {
+        "gloss": "a covenant",
+        "position": 22
+      },
+      {
+        "gloss": "and he sent him away",
+        "position": 23
+      }
+    ],
+    "translation": "[And he said|0] [to him|1], “[I will return|8] [the cities|2] [that|3] [my father|5] [took|4] [from|6] [your father|7], [and you may establish|10] [marketplaces|9] [for yourself|11] [in Damascus|12], [just as|13] [my father|15] [established them|14] [in Samaria|16].” “[And I|17], [I will send you away|19] [with a covenant|18].” [And he cut|20] [a covenant|22] [with him|21], [and he sent him away|23]."
+  },
   "source": "ot",
   "verse": 34,
   "words": [
@@ -10,7 +111,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -58,7 +159,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -74,7 +175,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "he took",
+        "gloss": "took",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVqp3ms",
@@ -90,7 +191,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father my",
+        "gloss": "my father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp1cs",
@@ -106,7 +207,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "from with",
+        "gloss": "from",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR/R",
@@ -122,7 +223,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father your",
+        "gloss": "your father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp2ms",
@@ -154,7 +255,7 @@
           "existing": "7w9",
           "word": 0
         },
-        "gloss": "and streets",
+        "gloss": "marketplaces",
         "language": "he",
         "lemma": "חוּץ",
         "morph": "HC/Ncmpa",
@@ -170,7 +271,7 @@
           "existing": "cwm",
           "word": 0
         },
-        "gloss": "you will make",
+        "gloss": "and you may establish",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HVqi2ms",
@@ -235,7 +336,7 @@
           "existing": "cwm",
           "word": 0
         },
-        "gloss": "he made",
+        "gloss": "established them",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HVqp3ms",
@@ -251,7 +352,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father my",
+        "gloss": "my father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp1cs",
@@ -285,7 +386,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "and I",
+        "gloss": "And I",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HC/Pp1cs",
@@ -301,7 +402,7 @@
           "existing": "brh",
           "word": 0
         },
-        "gloss": "with the covenant",
+        "gloss": "with a covenant",
         "language": "he",
         "lemma": "בְּרִית",
         "morph": "HRd/Ncfsa",
@@ -317,7 +418,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "I will let go you",
+        "gloss": "I will send you away",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HVpi1cs/Sp2ms",
@@ -333,7 +434,7 @@
           "existing": "krt",
           "word": 0
         },
-        "gloss": "and he made",
+        "gloss": "And he cut",
         "language": "he",
         "lemma": "כָּרַת",
         "morph": "HC/Vqw3ms",
@@ -349,7 +450,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to him",
+        "gloss": "with him",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -381,7 +482,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "and he let go him",
+        "gloss": "and he sent him away",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HC/Vpw3ms/Sp3ms",

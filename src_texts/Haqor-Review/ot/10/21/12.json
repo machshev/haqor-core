@@ -1,6 +1,39 @@
 {
   "book": 10,
   "chapter": 21,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "They proclaimed",
+        "position": 0
+      },
+      {
+        "gloss": "a fast",
+        "position": 1
+      },
+      {
+        "gloss": "and they seated",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "Naboth",
+        "position": 4
+      },
+      {
+        "gloss": "at the head of",
+        "position": 5
+      },
+      {
+        "gloss": "the people",
+        "position": 6
+      }
+    ],
+    "translation": "[They proclaimed|0] [a fast|1], [and they seated|2] {([object|3])} [Naboth|4] [at the head of|5] [the people|6]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "they proclaimed",
+        "gloss": "They proclaimed",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HVqp3cp",
@@ -42,7 +75,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "and they made sit",
+        "gloss": "and they seated",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HC/Vhp3cp",
@@ -58,7 +91,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",

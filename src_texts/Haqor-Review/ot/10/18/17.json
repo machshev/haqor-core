@@ -1,6 +1,59 @@
 {
   "book": 10,
   "chapter": 18,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it happened",
+        "position": 0
+      },
+      {
+        "gloss": "when saw",
+        "position": 1
+      },
+      {
+        "gloss": "Ahab",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "Elijah",
+        "position": 4
+      },
+      {
+        "gloss": "that said",
+        "position": 5
+      },
+      {
+        "gloss": "Ahab",
+        "position": 6
+      },
+      {
+        "gloss": "to him",
+        "position": 7
+      },
+      {
+        "gloss": "you",
+        "position": 8
+      },
+      {
+        "gloss": "Is this",
+        "position": 9
+      },
+      {
+        "gloss": "one troubling",
+        "position": 10
+      },
+      {
+        "gloss": "Israel",
+        "position": 11
+      }
+    ],
+    "translation": "[And it happened|0], [when|1] [Ahab|2] [saw|1] {([object|3])} [Elijah|4], [that|5] [Ahab|6] [said|5] [to him|7], “{[Is|9]} [this|9] [you|8], [one troubling|10] [Israel|11]?”"
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it was",
+        "gloss": "And it happened",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -60,7 +113,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -94,7 +147,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "that said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -144,7 +197,7 @@
           "existing": "2nt",
           "word": 0
         },
-        "gloss": "¿ you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אַתָּה",
         "morph": "HTi/Pp2ms",
@@ -160,7 +213,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "is this",
+        "gloss": "Is this",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HPdxms",
@@ -176,7 +229,7 @@
           "existing": "3kr",
           "word": 0
         },
-        "gloss": "O one who troubles",
+        "gloss": "one troubling",
         "language": "he",
         "lemma": "עָכַר",
         "morph": "HVqrmsa",

@@ -1,6 +1,83 @@
 {
   "book": 10,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And approached",
+        "position": 0
+      },
+      {
+        "gloss": "Zedekiah",
+        "position": 1
+      },
+      {
+        "gloss": "the son of",
+        "position": 2
+      },
+      {
+        "gloss": "Kenaanah",
+        "position": 3
+      },
+      {
+        "gloss": "and struck",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "Micaiah",
+        "position": 6
+      },
+      {
+        "gloss": "on",
+        "position": 7
+      },
+      {
+        "gloss": "the cheek",
+        "position": 8
+      },
+      {
+        "gloss": "And he said",
+        "position": 9
+      },
+      {
+        "gloss": "Which",
+        "position": 10
+      },
+      {
+        "gloss": "way did",
+        "position": 11
+      },
+      {
+        "gloss": "pass",
+        "position": 12
+      },
+      {
+        "gloss": "the Spirit of",
+        "position": 13
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 14
+      },
+      {
+        "gloss": "from me",
+        "position": 15
+      },
+      {
+        "gloss": "to speak",
+        "position": 16
+      },
+      {
+        "gloss": "with you",
+        "position": 17
+      }
+    ],
+    "translation": "[And|0] [Zedekiah|1], [the son of|2] [Kenaanah|3], [approached|0] [and struck|4] {([object|5])} [Micaiah|6] [on|7] [the cheek|8]. [And he said|9], “[Which|10] [way did|11] [the Spirit of|13] [Yahweh|14] [pass|12] [from me|15] [to speak|16] [with you|17]?”"
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "ngx",
           "word": 0
         },
-        "gloss": "and he drew near",
+        "gloss": "And approached",
         "language": "he",
         "lemma": "נָגַשׁ",
         "morph": "HC/Vqw3ms",
@@ -74,7 +151,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "and he struck",
+        "gloss": "and struck",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HC/Vhw3ms",
@@ -90,7 +167,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +231,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -170,7 +247,7 @@
           "existing": "2y",
           "word": 2
         },
-        "gloss": "where?",
+        "gloss": "Which",
         "language": "he",
         "lemma": "אַי",
         "morph": "HTi",
@@ -186,7 +263,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "way did",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HPdxms",
@@ -202,7 +279,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "did it pass on",
+        "gloss": "pass",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVqp3ms",
@@ -218,7 +295,7 @@
           "existing": "rw7",
           "word": 0
         },
-        "gloss": "the spirit of",
+        "gloss": "the Spirit of",
         "language": "he",
         "lemma": "רוּחַ",
         "morph": "HNcbsc",
@@ -250,7 +327,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "from with me",
+        "gloss": "from me",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR/R/Sp1cs",
@@ -280,12 +357,12 @@
       "analysis": {
         "entry": {
           "existing": "2t",
-          "word": 0
+          "word": 1
         },
         "gloss": "with you",
         "language": "he",
         "lemma": "אֵת",
-        "morph": "HTo/Sp2fs",
+        "morph": "HR/Sp2ms",
         "root": "את",
         "segments": "אוֹתָ/ךְ"
       },

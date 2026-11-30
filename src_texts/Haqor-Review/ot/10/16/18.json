@@ -1,6 +1,83 @@
 {
   "book": 10,
   "chapter": 16,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it happened",
+        "position": 0
+      },
+      {
+        "gloss": "when saw",
+        "position": 1
+      },
+      {
+        "gloss": "Zimri",
+        "position": 2
+      },
+      {
+        "gloss": "that",
+        "position": 3
+      },
+      {
+        "gloss": "had been taken",
+        "position": 4
+      },
+      {
+        "gloss": "the city",
+        "position": 5
+      },
+      {
+        "gloss": "that he entered",
+        "position": 6
+      },
+      {
+        "gloss": "into",
+        "position": 7
+      },
+      {
+        "gloss": "the citadel of",
+        "position": 8
+      },
+      {
+        "gloss": "the house of",
+        "position": 9
+      },
+      {
+        "gloss": "the king",
+        "position": 10
+      },
+      {
+        "gloss": "And he burned",
+        "position": 11
+      },
+      {
+        "gloss": "over himself",
+        "position": 12
+      },
+      {
+        "gloss": "object",
+        "position": 13
+      },
+      {
+        "gloss": "the house of",
+        "position": 14
+      },
+      {
+        "gloss": "the king",
+        "position": 15
+      },
+      {
+        "gloss": "with fire",
+        "position": 16
+      },
+      {
+        "gloss": "and he died",
+        "position": 17
+      }
+    ],
+    "translation": "[And it happened|0], [when|1] [Zimri|2] [saw|1] [that|3] [the city|5] [had been taken|4], [that he entered|6] [into|7] [the citadel of|8] [the house of|9] [the king|10]. [And he burned|11] {([object|13])} [the house of|14] [the king|15] [over himself|12] [with fire|16], [and he died|17],"
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it was",
+        "gloss": "And it happened",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -74,7 +151,7 @@
           "existing": "lkd",
           "word": 0
         },
-        "gloss": "it was captured",
+        "gloss": "had been taken",
         "language": "he",
         "lemma": "לָכַד",
         "morph": "HVNp3fs",
@@ -106,7 +183,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he went",
+        "gloss": "that he entered",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqw3ms",
@@ -138,7 +215,7 @@
           "existing": "2rm",
           "word": 0
         },
-        "gloss": "the fortress of",
+        "gloss": "the citadel of",
         "language": "he",
         "lemma": "אַרְמוֹן",
         "morph": "HNcmsc",
@@ -186,7 +263,7 @@
           "existing": "crp",
           "word": 0
         },
-        "gloss": "and he burned",
+        "gloss": "And he burned",
         "language": "he",
         "lemma": "שָׂרַף",
         "morph": "HC/Vqw3ms",
@@ -218,7 +295,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",

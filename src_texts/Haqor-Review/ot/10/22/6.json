@@ -1,6 +1,103 @@
 {
   "book": 10,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And gathered",
+        "position": 0
+      },
+      {
+        "gloss": "the king of",
+        "position": 1
+      },
+      {
+        "gloss": "Israel",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "the prophets",
+        "position": 4
+      },
+      {
+        "gloss": "about four",
+        "position": 5
+      },
+      {
+        "gloss": "hundred",
+        "position": 6
+      },
+      {
+        "gloss": "men",
+        "position": 7
+      },
+      {
+        "gloss": "and he said",
+        "position": 8
+      },
+      {
+        "gloss": "to them",
+        "position": 9
+      },
+      {
+        "gloss": "Shall I go",
+        "position": 10
+      },
+      {
+        "gloss": "against",
+        "position": 11
+      },
+      {
+        "gloss": "Ramoth",
+        "position": 12
+      },
+      {
+        "gloss": "Gilead",
+        "position": 13
+      },
+      {
+        "gloss": "to war",
+        "position": 14
+      },
+      {
+        "gloss": "or",
+        "position": 15
+      },
+      {
+        "gloss": "shall I refrain",
+        "position": 16
+      },
+      {
+        "gloss": "And they said",
+        "position": 17
+      },
+      {
+        "gloss": "Go up",
+        "position": 18
+      },
+      {
+        "gloss": "for will give it",
+        "position": 19
+      },
+      {
+        "gloss": "the Lord",
+        "position": 20
+      },
+      {
+        "gloss": "into the hand of",
+        "position": 21
+      },
+      {
+        "gloss": "the king",
+        "position": 22
+      }
+    ],
+    "translation": "[And|0] [the king of|1] [Israel|2] [gathered|0] {([object|3])} [the prophets|4], [about four|5] [hundred|6] [men|7], [and he said|8] [to them|9], “[Shall I go|10] [to war|14] [against|11] [Ramoth|12] [Gilead|13], [or|15] [shall I refrain|16]?” [And they said|17], “[Go up|18], [for|19] [the Lord|20] [will give|19] {[it|19]} [into the hand of|21] [the king|22].”"
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "qb9",
           "word": 0
         },
-        "gloss": "and he gathered",
+        "gloss": "And gathered",
         "language": "he",
         "lemma": "קָבַץ",
         "morph": "HC/Vqw3ms",
@@ -58,7 +155,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +219,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "man",
+        "gloss": "men",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -170,7 +267,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "¿ will I go",
+        "gloss": "Shall I go",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HTi/Vqi1cs",
@@ -186,7 +283,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "against",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -234,7 +331,7 @@
           "existing": "l7m",
           "word": 1
         },
-        "gloss": "for battle",
+        "gloss": "to war",
         "language": "he",
         "lemma": "מִלְחָמָה",
         "morph": "HRd/Ncfsa",
@@ -250,7 +347,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "or?",
+        "gloss": "or",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -266,7 +363,7 @@
           "existing": "7dl",
           "word": 0
         },
-        "gloss": "will I refrain",
+        "gloss": "shall I refrain",
         "language": "he",
         "lemma": "חָדַל",
         "morph": "HVqi1cs",
@@ -282,7 +379,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and they said",
+        "gloss": "And they said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3mp",
@@ -298,7 +395,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "go up",
+        "gloss": "Go up",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HVqv2ms",
@@ -314,7 +411,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "so he may give it",
+        "gloss": "for will give it",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqj3ms",
@@ -346,7 +443,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "in the hand of",
+        "gloss": "into the hand of",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc",

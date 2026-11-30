@@ -1,6 +1,59 @@
 {
   "book": 10,
   "chapter": 21,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And said",
+        "position": 0
+      },
+      {
+        "gloss": "Naboth",
+        "position": 1
+      },
+      {
+        "gloss": "to",
+        "position": 2
+      },
+      {
+        "gloss": "Ahab",
+        "position": 3
+      },
+      {
+        "gloss": "forbid",
+        "position": 4
+      },
+      {
+        "gloss": "me",
+        "position": 5
+      },
+      {
+        "gloss": "May Yahweh",
+        "position": 6
+      },
+      {
+        "gloss": "to give",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "the inheritance of",
+        "position": 9
+      },
+      {
+        "gloss": "my fathers",
+        "position": 10
+      },
+      {
+        "gloss": "to you",
+        "position": 11
+      }
+    ],
+    "translation": "[And|0] [Naboth|1] [said|0] [to|2] [Ahab|3], “[May Yahweh|6] [forbid|4] [me|5] [to give|7] {([object|8])} [the inheritance of|9] [my fathers|10] [to you|11]!”"
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -79,7 +132,7 @@
           "existing": "7ll",
           "word": 4
         },
-        "gloss": "far be it",
+        "gloss": "forbid",
         "language": "he",
         "lemma": "חָלִילָה",
         "morph": "HTj/Sh",
@@ -95,7 +148,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to me",
+        "gloss": "me",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp1cs",
@@ -111,7 +164,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "from Yahweh",
+        "gloss": "May Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HR/Np",
@@ -127,7 +180,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "than to give I",
+        "gloss": "to give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HR/Vqc/Sp1cs",
@@ -143,7 +196,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -175,7 +228,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "ancestors my",
+        "gloss": "my fathers",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmpc/Sp1cs",

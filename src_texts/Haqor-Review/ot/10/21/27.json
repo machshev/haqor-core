@@ -1,6 +1,79 @@
 {
   "book": 10,
   "chapter": 21,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it happened",
+        "position": 0
+      },
+      {
+        "gloss": "when heard",
+        "position": 1
+      },
+      {
+        "gloss": "Ahab",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "words",
+        "position": 4
+      },
+      {
+        "gloss": "these",
+        "position": 5
+      },
+      {
+        "gloss": "that he tore",
+        "position": 6
+      },
+      {
+        "gloss": "his garments",
+        "position": 7
+      },
+      {
+        "gloss": "and put",
+        "position": 8
+      },
+      {
+        "gloss": "sackcloth",
+        "position": 9
+      },
+      {
+        "gloss": "upon",
+        "position": 10
+      },
+      {
+        "gloss": "his flesh",
+        "position": 11
+      },
+      {
+        "gloss": "and he fasted",
+        "position": 12
+      },
+      {
+        "gloss": "And he lay down",
+        "position": 13
+      },
+      {
+        "gloss": "in sackcloth",
+        "position": 14
+      },
+      {
+        "gloss": "and he walked",
+        "position": 15
+      },
+      {
+        "gloss": "softly",
+        "position": 16
+      }
+    ],
+    "translation": "[And it happened|0], [when|1] [Ahab|2] [heard|1] [these|5] {([object|3])} [words|4], [that he tore|6] [his garments|7] [and put|8] [sackcloth|9] [upon|10] [his flesh|11], [and he fasted|12]. [And he lay down|13] [in sackcloth|14], [and he walked|15] [softly|16]."
+  },
   "source": "ot",
   "verse": 27,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it was",
+        "gloss": "And it happened",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -60,7 +133,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -76,7 +149,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "the words",
+        "gloss": "words",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HTd/Ncmpa",
@@ -108,7 +181,7 @@
           "existing": "qr3",
           "word": 0
         },
-        "gloss": "and he tore",
+        "gloss": "that he tore",
         "language": "he",
         "lemma": "קָרַע",
         "morph": "HC/Vqw3ms",
@@ -124,7 +197,7 @@
           "existing": "bgd",
           "word": 0
         },
-        "gloss": "clothes his",
+        "gloss": "his garments",
         "language": "he",
         "lemma": "בֶּגֶד",
         "morph": "HNcmpc/Sp3ms",
@@ -140,7 +213,7 @@
           "existing": "cwm",
           "word": 0
         },
-        "gloss": "and he put",
+        "gloss": "and put",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HC/Vqw3ms",
@@ -172,7 +245,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "upon",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -188,7 +261,7 @@
           "existing": "bcr",
           "word": 0
         },
-        "gloss": "body his",
+        "gloss": "his flesh",
         "language": "he",
         "lemma": "בָּשָׂר",
         "morph": "HNcmsc/Sp3ms",
@@ -220,7 +293,7 @@
           "existing": "xkb",
           "word": 0
         },
-        "gloss": "and he lay down",
+        "gloss": "And he lay down",
         "language": "he",
         "lemma": "שָׁכַב",
         "morph": "HC/Vqw3ms",
@@ -236,7 +309,7 @@
           "existing": "cqq",
           "word": 0
         },
-        "gloss": "in the sackcloth",
+        "gloss": "in sackcloth",
         "language": "he",
         "lemma": "שַׂק",
         "morph": "HRd/Ncmsa",
@@ -252,7 +325,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "and he went about",
+        "gloss": "and he walked",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HC/Vpw3ms",
@@ -268,7 +341,7 @@
           "existing": "266",
           "word": 0
         },
-        "gloss": "dejectedly",
+        "gloss": "softly",
         "language": "he",
         "lemma": "אַט",
         "morph": "HD",

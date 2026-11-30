@@ -1,6 +1,111 @@
 {
   "book": 10,
   "chapter": 21,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And came",
+        "position": 0
+      },
+      {
+        "gloss": "two",
+        "position": 1
+      },
+      {
+        "gloss": "the men",
+        "position": 2
+      },
+      {
+        "gloss": "the sons of",
+        "position": 3
+      },
+      {
+        "gloss": "wickedness",
+        "position": 4
+      },
+      {
+        "gloss": "and they sat",
+        "position": 5
+      },
+      {
+        "gloss": "in front of him",
+        "position": 6
+      },
+      {
+        "gloss": "and witnessed against",
+        "position": 7
+      },
+      {
+        "gloss": "the men of",
+        "position": 8
+      },
+      {
+        "gloss": "wickedness",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "Naboth",
+        "position": 11
+      },
+      {
+        "gloss": "in front of",
+        "position": 12
+      },
+      {
+        "gloss": "the people",
+        "position": 13
+      },
+      {
+        "gloss": "saying",
+        "position": 14
+      },
+      {
+        "gloss": "cursed",
+        "position": 15
+      },
+      {
+        "gloss": "Naboth",
+        "position": 16
+      },
+      {
+        "gloss": "God",
+        "position": 17
+      },
+      {
+        "gloss": "and the king",
+        "position": 18
+      },
+      {
+        "gloss": "And they brought him",
+        "position": 19
+      },
+      {
+        "gloss": "to the outside of",
+        "position": 20
+      },
+      {
+        "gloss": "the city",
+        "position": 21
+      },
+      {
+        "gloss": "and they stoned him",
+        "position": 22
+      },
+      {
+        "gloss": "with stones",
+        "position": 23
+      },
+      {
+        "gloss": "and he died",
+        "position": 24
+      }
+    ],
+    "translation": "[And|0] [the|2] [two|1] [men|2] [came|0], [the sons of|3] [wickedness|4], [and they sat|5] [in front of him|6], [and|7] [the men of|8] [wickedness|9] [witnessed against|7] {([object|10])} [Naboth|11] [in front of|12] [the people|13], [saying|14], “[Naboth|16] [cursed|15] [God|17] [and the king|18].” [And they brought him|19] [to the outside of|20] [the city|21], [and they stoned him|22] [with stones|23], [and he died|24]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +115,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and they came",
+        "gloss": "And came",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqw3mp",
@@ -26,7 +131,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "the two",
+        "gloss": "two",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HAcmdc",
@@ -58,7 +163,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "sons of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -74,7 +179,7 @@
           "existing": "blh",
           "word": 5
         },
-        "gloss": "worthlessness",
+        "gloss": "wickedness",
         "language": "he",
         "lemma": "בְּלִיַּעַל",
         "morph": "HNcmsa",
@@ -106,7 +211,7 @@
           "existing": "ngd",
           "word": 1
         },
-        "gloss": "before him",
+        "gloss": "in front of him",
         "language": "he",
         "lemma": "נֶגֶד",
         "morph": "HR/Sp3ms",
@@ -122,7 +227,7 @@
           "existing": "3wd",
           "word": 3
         },
-        "gloss": "and they testified against him",
+        "gloss": "and witnessed against",
         "language": "he",
         "lemma": "עוּד",
         "morph": "HC/Vhw3mp/Sp3ms",
@@ -154,7 +259,7 @@
           "existing": "blh",
           "word": 5
         },
-        "gloss": "worthlessness",
+        "gloss": "wickedness",
         "language": "he",
         "lemma": "בְּלִיַּעַל",
         "morph": "HTd/Ncmsa",
@@ -170,7 +275,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -205,7 +310,7 @@
           "existing": "ngd",
           "word": 1
         },
-        "gloss": "before",
+        "gloss": "in front of",
         "language": "he",
         "lemma": "נֶגֶד",
         "morph": "HR",
@@ -253,7 +358,7 @@
           "existing": "brk",
           "word": 0
         },
-        "gloss": "he has blessed",
+        "gloss": "cursed",
         "language": "he",
         "lemma": "בָּרַךְ",
         "morph": "HVpp3ms",
@@ -320,7 +425,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "and they took out him",
+        "gloss": "And they brought him",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HC/Vhw3mp/Sp3ms",
@@ -336,7 +441,7 @@
           "existing": "7w9",
           "word": 0
         },
-        "gloss": "from the outside",
+        "gloss": "to the outside of",
         "language": "he",
         "lemma": "חוּץ",
         "morph": "HR/Ncmsa",
@@ -352,7 +457,7 @@
           "existing": "3yr",
           "word": 0
         },
-        "gloss": "of the city",
+        "gloss": "the city",
         "language": "he",
         "lemma": "עִיר",
         "morph": "HRd/Ncfsa",

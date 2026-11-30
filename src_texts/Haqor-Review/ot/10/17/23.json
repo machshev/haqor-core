@@ -1,6 +1,71 @@
 {
   "book": 10,
   "chapter": 17,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And took",
+        "position": 0
+      },
+      {
+        "gloss": "Elijah",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the child",
+        "position": 3
+      },
+      {
+        "gloss": "and he brought him down",
+        "position": 4
+      },
+      {
+        "gloss": "from",
+        "position": 5
+      },
+      {
+        "gloss": "the upper room",
+        "position": 6
+      },
+      {
+        "gloss": "to the house",
+        "position": 7
+      },
+      {
+        "gloss": "and he gave him",
+        "position": 8
+      },
+      {
+        "gloss": "to his mother",
+        "position": 9
+      },
+      {
+        "gloss": "And said",
+        "position": 10
+      },
+      {
+        "gloss": "Elijah",
+        "position": 11
+      },
+      {
+        "gloss": "See",
+        "position": 12
+      },
+      {
+        "gloss": "lives",
+        "position": 13
+      },
+      {
+        "gloss": "your son",
+        "position": 14
+      }
+    ],
+    "translation": "[And|0] [Elijah|1] [took|0] {([object|2])} [the child|3], [and he brought him down|4] [from|5] [the upper room|6] [to the house|7], [and he gave him|8] [to his mother|9]. [And|10] [Elijah|11] [said|10], “[See|12], [your son|14] [lives|13].”"
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and he took",
+        "gloss": "And took",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqw3ms",
@@ -44,7 +109,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -60,7 +125,7 @@
           "existing": "yld",
           "word": 1
         },
-        "gloss": "the lad",
+        "gloss": "the child",
         "language": "he",
         "lemma": "יֶלֶד",
         "morph": "HTd/Ncmsa",
@@ -76,7 +141,7 @@
           "existing": "yrd",
           "word": 0
         },
-        "gloss": "and he brought down him",
+        "gloss": "and he brought him down",
         "language": "he",
         "lemma": "יָרַד",
         "morph": "HC/Vhw3ms/Sp3ms",
@@ -124,7 +189,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "the house towards",
+        "gloss": "to the house",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HTd/Ncmsa/Sd",
@@ -156,7 +221,7 @@
           "existing": "2mm",
           "word": 1
         },
-        "gloss": "to mother his",
+        "gloss": "to his mother",
         "language": "he",
         "lemma": "אֵם",
         "morph": "HR/Ncfsc/Sp3ms",
@@ -172,7 +237,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -206,7 +271,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "see",
+        "gloss": "See",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HVqv2fs",
@@ -222,7 +287,7 @@
           "existing": "7yh",
           "word": 0
         },
-        "gloss": "is alive",
+        "gloss": "lives",
         "language": "he",
         "lemma": "חַי",
         "morph": "HAamsa",
@@ -238,7 +303,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son your",
+        "gloss": "your son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc/Sp2fs",

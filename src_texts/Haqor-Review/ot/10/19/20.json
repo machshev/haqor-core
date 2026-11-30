@@ -1,6 +1,95 @@
 {
   "book": 10,
   "chapter": 19,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he left",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the oxen",
+        "position": 2
+      },
+      {
+        "gloss": "and he ran",
+        "position": 3
+      },
+      {
+        "gloss": "after",
+        "position": 4
+      },
+      {
+        "gloss": "Elijah",
+        "position": 5
+      },
+      {
+        "gloss": "and he said",
+        "position": 6
+      },
+      {
+        "gloss": "let me kiss",
+        "position": 7
+      },
+      {
+        "gloss": "Please",
+        "position": 8
+      },
+      {
+        "gloss": "my father",
+        "position": 9
+      },
+      {
+        "gloss": "and my mother",
+        "position": 10
+      },
+      {
+        "gloss": "then let me go",
+        "position": 11
+      },
+      {
+        "gloss": "after you",
+        "position": 12
+      },
+      {
+        "gloss": "And he said",
+        "position": 13
+      },
+      {
+        "gloss": "to him",
+        "position": 14
+      },
+      {
+        "gloss": "Go",
+        "position": 15
+      },
+      {
+        "gloss": "return",
+        "position": 16
+      },
+      {
+        "gloss": "for",
+        "position": 17
+      },
+      {
+        "gloss": "what",
+        "position": 18
+      },
+      {
+        "gloss": "have I done",
+        "position": 19
+      },
+      {
+        "gloss": "to you",
+        "position": 20
+      }
+    ],
+    "translation": "[And he left|0] {([object|1])} [the oxen|2], [and he ran|3] [after|4] [Elijah|5], [and he said|6], “[Please|8] [let me kiss|7] [my father|9] [and my mother|10], [then let me go|11] [after you|12].” [And he said|13] [to him|14], “[Go|15], [return|16], [for|17] [what|18] [have I done|19] [to you|20]?”"
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "3zb",
           "word": 0
         },
-        "gloss": "and he left",
+        "gloss": "And he left",
         "language": "he",
         "lemma": "עָזַב",
         "morph": "HC/Vqw3ms",
@@ -26,7 +115,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -124,7 +213,7 @@
           "existing": "nxq",
           "word": 0
         },
-        "gloss": "I want to kiss",
+        "gloss": "let me kiss",
         "language": "he",
         "lemma": "נָשַׁק",
         "morph": "HVqh1cs",
@@ -140,7 +229,7 @@
           "existing": "n2",
           "word": 0
         },
-        "gloss": "please",
+        "gloss": "Please",
         "language": "he",
         "lemma": "נָא",
         "morph": "HTj",
@@ -156,7 +245,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father my",
+        "gloss": "my father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HR/Ncmsc/Sp1cs",
@@ -172,7 +261,7 @@
           "existing": "2mm",
           "word": 1
         },
-        "gloss": "and mother my",
+        "gloss": "and my mother",
         "language": "he",
         "lemma": "אֵם",
         "morph": "HC/R/Ncfsc/Sp1cs",
@@ -188,7 +277,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "and I will go",
+        "gloss": "then let me go",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HC/Vqh1cs",
@@ -220,7 +309,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -252,7 +341,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "go",
+        "gloss": "Go",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqv2ms",
@@ -268,7 +357,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "turn back",
+        "gloss": "return",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HVqv2ms",
@@ -300,7 +389,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "what?",
+        "gloss": "what",
         "language": "he",
         "lemma": "מָה",
         "morph": "HTi",

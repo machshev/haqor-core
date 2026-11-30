@@ -1,6 +1,75 @@
 {
   "book": 10,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And said",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "Who",
+        "position": 2
+      },
+      {
+        "gloss": "will deceive",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "Ahab",
+        "position": 5
+      },
+      {
+        "gloss": "so that he may go up",
+        "position": 6
+      },
+      {
+        "gloss": "and fall",
+        "position": 7
+      },
+      {
+        "gloss": "at Ramoth",
+        "position": 8
+      },
+      {
+        "gloss": "Gilead",
+        "position": 9
+      },
+      {
+        "gloss": "And said",
+        "position": 10
+      },
+      {
+        "gloss": "this one",
+        "position": 11
+      },
+      {
+        "gloss": "One way",
+        "position": 12
+      },
+      {
+        "gloss": "and that one",
+        "position": 13
+      },
+      {
+        "gloss": "was saying",
+        "position": 14
+      },
+      {
+        "gloss": "Another way",
+        "position": 15
+      }
+    ],
+    "translation": "[And|0] [Yahweh|1] [said|0], ‘[Who|2] [will deceive|3] {([object|4])} [Ahab|5] [so that he may go up|6] [and fall|7] {[at|8]} [Ramoth|8] [Gilead|9]?’ [And|10] [this|11] {[one|11]} [said|10], ‘[One way|12],’ [and that|13] {[one|13]} [was saying|14], ‘[Another way|15].’"
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -42,7 +111,7 @@
           "existing": "my",
           "word": 0
         },
-        "gloss": "who?",
+        "gloss": "Who",
         "language": "he",
         "lemma": "מִי",
         "morph": "HTi",
@@ -58,7 +127,7 @@
           "existing": "pth",
           "word": 1
         },
-        "gloss": "will he deceive",
+        "gloss": "will deceive",
         "language": "he",
         "lemma": "פָּתָה",
         "morph": "HVpi3ms",
@@ -74,7 +143,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -108,7 +177,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "so he may go up",
+        "gloss": "so that he may go up",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HC/Vqj3ms",
@@ -124,7 +193,7 @@
           "existing": "npl",
           "word": 0
         },
-        "gloss": "and he may fall",
+        "gloss": "and fall",
         "language": "he",
         "lemma": "נָפַל",
         "morph": "HC/Vqj3ms",
@@ -172,7 +241,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and it said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -204,7 +273,7 @@
           "existing": "kh",
           "word": 0
         },
-        "gloss": "by thus",
+        "gloss": "One way",
         "language": "he",
         "lemma": "כֹּה",
         "morph": "HR/D",
@@ -220,7 +289,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "and this one",
+        "gloss": "and that one",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HC/Pdxms",
@@ -252,7 +321,7 @@
           "existing": "kh",
           "word": 0
         },
-        "gloss": "by thus",
+        "gloss": "Another way",
         "language": "he",
         "lemma": "כֹּה",
         "morph": "HR/D",
