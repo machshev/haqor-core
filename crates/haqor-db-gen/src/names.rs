@@ -1889,7 +1889,6 @@ mod tests {
                 "SELECT count(*) FROM name_entity e WHERE kind <> 'place' \
                  AND (description LIKE '%living at the time of United Monarchy%' \
                    OR description LIKE '%living at the time of Divided Monarchy%') \
-                 AND name NOT IN ('Zadok', 'Abiathar') \
                  AND EXISTS (SELECT 1 FROM word_name w WHERE w.entity_id = e.entity_id \
                    AND (w.ref >> 8 IN ((38 << 8) + 12, (38 << 8) + 27) \
                      OR w.ref BETWEEN (9 << 16) + (23 << 8) + 8 AND (9 << 16) + (23 << 8) + 39 \
@@ -1917,6 +1916,14 @@ mod tests {
             ),
             0
         );
+        // Kishi is the father of Ethan (1 Chronicles 6:44), whom TIPNR takes
+        // for Jeduthun; the "sons" of Heman and Jeduthun in Hezekiah's day
+        // (2 Chronicles 29:14) are of their line.
+        let jeduthun = links("Jeduthun", "One of David's three chief singers%");
+        assert!(jeduthun.contains(&("father".into(), "Kishi".into(), "?".into())));
+        assert!(jeduthun.contains(&("child".into(), "Uzziel".into(), "a".into())));
+        let heman = links("Heman", "Son of Joel, grandson of Samuel%");
+        assert!(heman.contains(&("child".into(), "Jehuel".into(), "a".into())), "{heman:?}");
         // The Hagrites are a people; Mibhar is "the son of the Hagrite".
         assert_eq!(
             count("SELECT count(*) FROM name_entity WHERE name = 'Hagri' AND category = 'Group'"),

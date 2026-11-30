@@ -495,3 +495,29 @@ and the house of Abinadab that kept the ark.
 Where the two lists of mighty men have different men in one place (Paarai
 and Naarai, Eliphelet and Eliphal, Bani and Mibhar, Igal and Joel), TIPNR's
 two records are kept, and each summary names the other.
+
+The priests and singers of David's day: Abiathar and Zadok with their
+fathers and sons, Ahimelech of Nob, Samuel's forefathers, Heman, Asaph and
+Jeduthun with their sons and the twenty-four lots of the singers (1
+Chronicles 25), and the Levites, singers, gatekeepers and priests who
+brought up the ark (1 Chronicles 15-16).
+
+- **Jeduthun** was linked to Kishi as his father. 1 Chronicles 6:44 makes
+  Kishi the father of Ethan, who stands with Heman and Asaph where Jeduthun
+  stands from 16:41; TIPNR takes the two for one man, and the link is
+  marked uncertain.
+- **The sons of Heman and of Jeduthun** in Hezekiah's day (2 Chronicles
+  29:14) were linked as their sons. They are of their line, and are linked
+  as descendants (flag `a`).
+- **Obed-edom** keeps one record for the Gittite in whose house the ark
+  stayed (2 Samuel 6:10-12) and the Levite gatekeeper and harpist of
+  Chronicles, whom the Chronicler seems to mean as one man (God "blessed
+  him", 1 Chronicles 13:14; 26:5). His link to Jeduthun rests on
+  "Obed-edom the son of Jeduthun" (16:38), where the verse names Obed-edom
+  twice, and is marked uncertain, with his links to Jeduthun's sons.
+
+Still as TIPNR has them, with the reason in each summary: one record for
+Benaiah the Levite who played the lyre and Benaiah the priest who blew the
+trumpet (1 Chronicles 15:18, 24), for Chenaniah of the carrying of the ark
+and Chenaniah the Izharite (15:22; 26:29), and for Asaph's father Berechiah
+and the gatekeeper of the ark (6:39; 15:23).
