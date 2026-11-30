@@ -1,6 +1,119 @@
 {
   "book": 10,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "answered",
+        "position": 0
+      },
+      {
+        "gloss": "King",
+        "position": 1
+      },
+      {
+        "gloss": "Solomon",
+        "position": 2
+      },
+      {
+        "gloss": "and said",
+        "position": 3
+      },
+      {
+        "gloss": "to his mother",
+        "position": 4
+      },
+      {
+        "gloss": "Why",
+        "position": 5
+      },
+      {
+        "gloss": "you",
+        "position": 6
+      },
+      {
+        "gloss": "are asking for",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "Abishag",
+        "position": 9
+      },
+      {
+        "gloss": "the Shunammite",
+        "position": 10
+      },
+      {
+        "gloss": "for Adonijah",
+        "position": 11
+      },
+      {
+        "gloss": "You might as well ask for",
+        "position": 12
+      },
+      {
+        "gloss": "for him",
+        "position": 13
+      },
+      {
+        "gloss": "object",
+        "position": 14
+      },
+      {
+        "gloss": "the kingdom",
+        "position": 15
+      },
+      {
+        "gloss": "After all",
+        "position": 16
+      },
+      {
+        "gloss": "he",
+        "position": 17
+      },
+      {
+        "gloss": "is my brother",
+        "position": 18
+      },
+      {
+        "gloss": "older",
+        "position": 19
+      },
+      {
+        "gloss": "than I",
+        "position": 20
+      },
+      {
+        "gloss": "and on his side",
+        "position": 21
+      },
+      {
+        "gloss": "are Abiathar",
+        "position": 22
+      },
+      {
+        "gloss": "the priest",
+        "position": 23
+      },
+      {
+        "gloss": "and Joab",
+        "position": 24
+      },
+      {
+        "gloss": "son of",
+        "position": 25
+      },
+      {
+        "gloss": "Zeruiah",
+        "position": 26
+      }
+    ],
+    "translation": "[King|1] [Solomon|2] [answered|0] [and said|3] [to his mother|4], “[Why|5] [are|7] [you|6] [asking for|7] {([object|8])} [Abishag|9] [the Shunammite|10] [for Adonijah|11]? [You might as well ask for|12] {([object|14])} [the kingdom|15] [for him|13]! [After all|16], [he|17] [is my brother|18], [older|19] [than I|20], [and on his side|21] [are Abiathar|22] [the priest|23] [and Joab|24] [son of|25] [Zeruiah|26]!”"
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +123,7 @@
           "existing": "3nh",
           "word": 4
         },
-        "gloss": "and he answered",
+        "gloss": "answered",
         "language": "he",
         "lemma": "עָנָה",
         "morph": "HC/Vqw3ms",
@@ -26,7 +139,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king",
+        "gloss": "King",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -58,7 +171,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "and said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -74,7 +187,7 @@
           "existing": "2mm",
           "word": 1
         },
-        "gloss": "to mother his",
+        "gloss": "to his mother",
         "language": "he",
         "lemma": "אֵם",
         "morph": "HR/Ncfsc/Sp3ms",
@@ -90,7 +203,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "and why?",
+        "gloss": "Why",
         "language": "he",
         "lemma": "מָה",
         "morph": "HC/R/Ti",
@@ -106,7 +219,7 @@
           "existing": "2nt",
           "word": 2
         },
-        "gloss": "are you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אַתְּ",
         "morph": "HPp2fs",
@@ -122,7 +235,7 @@
           "existing": "x2l",
           "word": 0
         },
-        "gloss": "asking",
+        "gloss": "are asking for",
         "language": "he",
         "lemma": "שָׁאַל",
         "morph": "HVqrfsa",
@@ -138,7 +251,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -206,7 +319,7 @@
           "existing": "x2l",
           "word": 0
         },
-        "gloss": "and ask",
+        "gloss": "You might as well ask for",
         "language": "he",
         "lemma": "שָׁאַל",
         "morph": "HC/Vqv2fs",
@@ -238,7 +351,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -254,7 +367,7 @@
           "existing": "mlk",
           "word": 5
         },
-        "gloss": "the kingship",
+        "gloss": "the kingdom",
         "language": "he",
         "lemma": "מְלוּכָה",
         "morph": "HTd/Ncfsa",
@@ -270,7 +383,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "After all",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -302,7 +415,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "is brother my",
+        "gloss": "is my brother",
         "language": "he",
         "lemma": "אָח",
         "morph": "HNcmsc/Sp1cs",
@@ -318,7 +431,7 @@
           "existing": "gdl",
           "word": 0
         },
-        "gloss": "old",
+        "gloss": "older",
         "language": "he",
         "lemma": "גָּדוֹל",
         "morph": "HTd/Aamsa",
@@ -334,7 +447,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "more than me",
+        "gloss": "than I",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR/Sp1cs",
@@ -350,7 +463,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "and for him",
+        "gloss": "and on his side",
         "language": "he",
         "lemma": "לְ",
         "morph": "HC/R/Sp3ms",
@@ -366,7 +479,7 @@
           "existing": "2aebeyaataar",
           "word": 0
         },
-        "gloss": "and for Abiathar",
+        "gloss": "are Abiathar",
         "language": "he",
         "lemma": "אֶבְיָתָר",
         "morph": "HC/R/Np",
@@ -398,7 +511,7 @@
           "existing": "ywo2aab",
           "word": 0
         },
-        "gloss": "and for Joab",
+        "gloss": "and Joab",
         "language": "he",
         "lemma": "יוֹאָב",
         "morph": "HC/R/Np",
@@ -414,7 +527,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the son of",
+        "gloss": "son of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",

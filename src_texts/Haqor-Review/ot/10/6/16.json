@@ -1,6 +1,83 @@
 {
   "book": 10,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He partitioned off",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "twenty",
+        "position": 2
+      },
+      {
+        "gloss": "cubits",
+        "position": 3
+      },
+      {
+        "gloss": "at the back of",
+        "position": 4
+      },
+      {
+        "gloss": "the house",
+        "position": 5
+      },
+      {
+        "gloss": "with boards of",
+        "position": 6
+      },
+      {
+        "gloss": "cedar",
+        "position": 7
+      },
+      {
+        "gloss": "from",
+        "position": 8
+      },
+      {
+        "gloss": "the floor",
+        "position": 9
+      },
+      {
+        "gloss": "to",
+        "position": 10
+      },
+      {
+        "gloss": "the walls above",
+        "position": 11
+      },
+      {
+        "gloss": "He built this section",
+        "position": 12
+      },
+      {
+        "gloss": "the house",
+        "position": 13
+      },
+      {
+        "gloss": "inside",
+        "position": 14
+      },
+      {
+        "gloss": "as an inner sanctuary",
+        "position": 15
+      },
+      {
+        "gloss": "the Holy of",
+        "position": 16
+      },
+      {
+        "gloss": "Holies",
+        "position": 17
+      }
+    ],
+    "translation": "[He partitioned off|0] {([object|1])} [twenty|2] [cubits|3] [at the back of|4] [the house|5] [with boards of|6] [cedar|7], [from|8] [the floor|9] [to|10] [the walls above|11]. [He built this section|12] [inside|14] [the house|13] [as an inner sanctuary|15], [the Holy of|16] [Holies|17]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "bnh",
           "word": 2
         },
-        "gloss": "and he built",
+        "gloss": "He partitioned off",
         "language": "he",
         "lemma": "בָּנָה",
         "morph": "HC/Vqw3ms",
@@ -26,7 +103,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +151,7 @@
           "existing": "yrk",
           "word": 1
         },
-        "gloss": "from the innermost parts of",
+        "gloss": "at the back of",
         "language": "he",
         "lemma": "יַרְכָה",
         "morph": "HR/Ncfdc",
@@ -186,7 +263,7 @@
           "existing": "qyr",
           "word": 0
         },
-        "gloss": "the walls",
+        "gloss": "the walls above",
         "language": "he",
         "lemma": "קִיר",
         "morph": "HTd/Ncmpa",
@@ -202,7 +279,7 @@
           "existing": "bnh",
           "word": 2
         },
-        "gloss": "and he built",
+        "gloss": "He built this section",
         "language": "he",
         "lemma": "בָּנָה",
         "morph": "HC/Vqw3ms",
@@ -218,7 +295,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "for it",
+        "gloss": "the house",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -234,7 +311,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "from inside",
+        "gloss": "inside",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HR/Ncmsa",
@@ -250,7 +327,7 @@
           "existing": "dbr",
           "word": 4
         },
-        "gloss": "to an innermost room",
+        "gloss": "as an inner sanctuary",
         "language": "he",
         "lemma": "דְּבִיר",
         "morph": "HR/Ncmsa",
@@ -266,7 +343,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "to the holy place of",
+        "gloss": "the Holy of",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HR/Ncmsc",
@@ -282,7 +359,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "the holy places",
+        "gloss": "Holies",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HTd/Ncmpa",

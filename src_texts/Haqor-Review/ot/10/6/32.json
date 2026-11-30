@@ -1,6 +1,91 @@
 {
   "book": 10,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The two",
+        "position": 0
+      },
+      {
+        "gloss": "doors",
+        "position": 1
+      },
+      {
+        "gloss": "were of wood",
+        "position": 2
+      },
+      {
+        "gloss": "olive",
+        "position": 3
+      },
+      {
+        "gloss": "He carved",
+        "position": 4
+      },
+      {
+        "gloss": "on them",
+        "position": 5
+      },
+      {
+        "gloss": "figures of",
+        "position": 6
+      },
+      {
+        "gloss": "cherubim",
+        "position": 7
+      },
+      {
+        "gloss": "palm trees",
+        "position": 8
+      },
+      {
+        "gloss": "and open",
+        "position": 9
+      },
+      {
+        "gloss": "flowers",
+        "position": 10
+      },
+      {
+        "gloss": "and overlaid them",
+        "position": 11
+      },
+      {
+        "gloss": "with gold",
+        "position": 12
+      },
+      {
+        "gloss": "He spread",
+        "position": 13
+      },
+      {
+        "gloss": "over",
+        "position": 14
+      },
+      {
+        "gloss": "the cherubim",
+        "position": 15
+      },
+      {
+        "gloss": "and over",
+        "position": 16
+      },
+      {
+        "gloss": "the palm trees",
+        "position": 17
+      },
+      {
+        "gloss": "object",
+        "position": 18
+      },
+      {
+        "gloss": "the gold",
+        "position": 19
+      }
+    ],
+    "translation": "[The two|0] [doors|1] [were of|2] [olive|3] [wood|2]. [He carved|4] [on them|5] [figures of|6] [cherubim|7], [palm trees|8], [and open|9] [flowers|10], [and overlaid them|11] [with gold|12]. [He spread|13] {([object|18])} [the gold|19] [over|14] [the cherubim|15] [and over|16] [the palm trees|17]."
+  },
   "source": "ot",
   "verse": 32,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "and two",
+        "gloss": "The two",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HC/Acfdc",
@@ -26,7 +111,7 @@
           "existing": "dlh",
           "word": 3
         },
-        "gloss": "doors of",
+        "gloss": "doors",
         "language": "he",
         "lemma": "דֶּלֶת",
         "morph": "HNcfpc",
@@ -42,7 +127,7 @@
           "existing": "39h",
           "word": 0
         },
-        "gloss": "wood of",
+        "gloss": "were of wood",
         "language": "he",
         "lemma": "עֵץ",
         "morph": "HNcmpc",
@@ -76,7 +161,7 @@
           },
           "word": 4
         },
-        "gloss": "and he carved",
+        "gloss": "He carved",
         "language": "he",
         "lemma": "קָלַע",
         "morph": "HC/Vqp3ms",
@@ -110,7 +195,7 @@
           },
           "word": 3
         },
-        "gloss": "carvings of",
+        "gloss": "figures of",
         "language": "he",
         "lemma": "מִקְלַעַת",
         "morph": "HNcfpc",
@@ -142,7 +227,7 @@
           "existing": "tmr",
           "word": 1
         },
-        "gloss": "and palm trees",
+        "gloss": "palm trees",
         "language": "he",
         "lemma": "תִּמֹרָה",
         "morph": "HC/Ncfpa",
@@ -158,7 +243,7 @@
           "existing": "p6r",
           "word": 0
         },
-        "gloss": "and spread out things of",
+        "gloss": "and open",
         "language": "he",
         "lemma": "פָּטַר",
         "morph": "HC/Vqsmpc",
@@ -190,7 +275,7 @@
           "existing": "9ph",
           "word": 1
         },
-        "gloss": "and he overlaid them",
+        "gloss": "and overlaid them",
         "language": "he",
         "lemma": "צָפָה",
         "morph": "HC/Vpp3ms",
@@ -206,7 +291,7 @@
           "existing": "zhb",
           "word": 0
         },
-        "gloss": "gold",
+        "gloss": "with gold",
         "language": "he",
         "lemma": "זָהָב",
         "morph": "HNcmsa",
@@ -224,7 +309,7 @@
           },
           "word": 0
         },
-        "gloss": "and he hammered out",
+        "gloss": "He spread",
         "language": "he",
         "lemma": "רָדַד",
         "morph": "HC/Vhw3ms",
@@ -240,7 +325,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "over",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -272,7 +357,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "and on",
+        "gloss": "and over",
         "language": "he",
         "lemma": "עַל",
         "morph": "HC/R",
@@ -304,7 +389,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",

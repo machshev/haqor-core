@@ -1,6 +1,107 @@
 {
   "book": 10,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "also",
+        "position": 0
+      },
+      {
+        "gloss": "came",
+        "position": 1
+      },
+      {
+        "gloss": "The servants of",
+        "position": 2
+      },
+      {
+        "gloss": "the king",
+        "position": 3
+      },
+      {
+        "gloss": "to bless",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "our lord",
+        "position": 6
+      },
+      {
+        "gloss": "King",
+        "position": 7
+      },
+      {
+        "gloss": "David",
+        "position": 8
+      },
+      {
+        "gloss": "saying",
+        "position": 9
+      },
+      {
+        "gloss": "May make more illustrious",
+        "position": 10
+      },
+      {
+        "gloss": "God",
+        "position": 11
+      },
+      {
+        "gloss": "object",
+        "position": 12
+      },
+      {
+        "gloss": "the name of",
+        "position": 13
+      },
+      {
+        "gloss": "Solomon",
+        "position": 14
+      },
+      {
+        "gloss": "than your name",
+        "position": 15
+      },
+      {
+        "gloss": "and may he make greater",
+        "position": 16
+      },
+      {
+        "gloss": "object",
+        "position": 17
+      },
+      {
+        "gloss": "his throne",
+        "position": 18
+      },
+      {
+        "gloss": "than your throne",
+        "position": 19
+      },
+      {
+        "gloss": "bowed",
+        "position": 20
+      },
+      {
+        "gloss": "The king",
+        "position": 21
+      },
+      {
+        "gloss": "on",
+        "position": 22
+      },
+      {
+        "gloss": "his bed",
+        "position": 23
+      }
+    ],
+    "translation": "[The servants of|2] [the king|3] [also|0] [came|1] [to bless|4] {([object|5])} [our lord|6] [King|7] [David|8], [saying|9], ‘[May|10] [God|11] [make|10] {([object|12])} [the name of|13] [Solomon|14] [more illustrious|10] [than your name|15], [and may he make|16] {([object|17])} [his throne|18] [greater|16] [than your throne|19].’ [The king|21] [bowed|20] [on|22] [his bed|23]."
+  },
   "source": "ot",
   "verse": 47,
   "words": [
@@ -10,7 +111,7 @@
           "existing": "gmm",
           "word": 0
         },
-        "gloss": "and also",
+        "gloss": "also",
         "language": "he",
         "lemma": "גַּם",
         "morph": "HC/Ta",
@@ -26,7 +127,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "they have come",
+        "gloss": "came",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqp3cp",
@@ -42,7 +143,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "the servants of",
+        "gloss": "The servants of",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmpc",
@@ -90,7 +191,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +207,7 @@
           "existing": "2dn",
           "word": 0
         },
-        "gloss": "lord our",
+        "gloss": "our lord",
         "language": "he",
         "lemma": "אָדוֹן",
         "morph": "HNcmpc/Sp1cp",
@@ -122,7 +223,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king",
+        "gloss": "King",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -170,7 +271,7 @@
           "existing": "6wb",
           "word": 5
         },
-        "gloss": "may he make good",
+        "gloss": "May make more illustrious",
         "language": "he",
         "lemma": "יָטַב",
         "morph": "HVhj3ms",
@@ -202,7 +303,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -250,7 +351,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "more than name your",
+        "gloss": "than your name",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HR/Ncmsc/Sp2ms",
@@ -266,7 +367,7 @@
           "existing": "gdl",
           "word": 1
         },
-        "gloss": "and may he make great",
+        "gloss": "and may he make greater",
         "language": "he",
         "lemma": "גָּדַל",
         "morph": "HC/Vpi3ms",
@@ -282,7 +383,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -298,7 +399,7 @@
           "existing": "ks2",
           "word": 0
         },
-        "gloss": "throne his",
+        "gloss": "his throne",
         "language": "he",
         "lemma": "כִּסֵּא",
         "morph": "HNcmsc/Sp3ms",
@@ -314,7 +415,7 @@
           "existing": "ks2",
           "word": 0
         },
-        "gloss": "more than throne your",
+        "gloss": "than your throne",
         "language": "he",
         "lemma": "כִּסֵּא",
         "morph": "HR/Ncmsc/Sp2ms",
@@ -330,7 +431,7 @@
           "existing": "x7h",
           "word": 0
         },
-        "gloss": "and he bowed down",
+        "gloss": "bowed",
         "language": "he",
         "lemma": "שָׁחָה",
         "morph": "HC/Vtw3ms",
@@ -346,7 +447,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king",
+        "gloss": "The king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -378,7 +479,7 @@
           "existing": "xkb",
           "word": 1
         },
-        "gloss": "the bed",
+        "gloss": "his bed",
         "language": "he",
         "lemma": "מִשְׁכָּב",
         "morph": "HTd/Ncmsa",

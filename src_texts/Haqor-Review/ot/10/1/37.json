@@ -1,6 +1,79 @@
 {
   "book": 10,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Just as",
+        "position": 0
+      },
+      {
+        "gloss": "has been",
+        "position": 1
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "with",
+        "position": 3
+      },
+      {
+        "gloss": "my lord",
+        "position": 4
+      },
+      {
+        "gloss": "the king",
+        "position": 5
+      },
+      {
+        "gloss": "so",
+        "position": 6
+      },
+      {
+        "gloss": "may he be",
+        "position": 7
+      },
+      {
+        "gloss": "with",
+        "position": 8
+      },
+      {
+        "gloss": "Solomon",
+        "position": 9
+      },
+      {
+        "gloss": "And may he make greater",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "his throne",
+        "position": 12
+      },
+      {
+        "gloss": "than the throne of",
+        "position": 13
+      },
+      {
+        "gloss": "my lord",
+        "position": 14
+      },
+      {
+        "gloss": "King",
+        "position": 15
+      },
+      {
+        "gloss": "David",
+        "position": 16
+      }
+    ],
+    "translation": "[Just as|0] [Yahweh|2] [has been|1] [with|3] [my lord|4] [the king|5], [so|6] [may he be|7] [with|8] [Solomon|9]. [And may he make|10] {([object|11])} [his throne|12] [greater|10] [than the throne of|13] [my lord|14] [King|15] [David|16].”"
+  },
   "source": "ot",
   "verse": 37,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "just as",
+        "gloss": "Just as",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HR/Tr",
@@ -26,7 +99,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "he has been",
+        "gloss": "has been",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3ms",
@@ -74,7 +147,7 @@
           "existing": "2dn",
           "word": 0
         },
-        "gloss": "lord my",
+        "gloss": "my lord",
         "language": "he",
         "lemma": "אָדוֹן",
         "morph": "HNcmsc/Sp1cs",
@@ -122,7 +195,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "he will be",
+        "gloss": "may he be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -170,7 +243,7 @@
           "existing": "gdl",
           "word": 1
         },
-        "gloss": "and may he make great",
+        "gloss": "And may he make greater",
         "language": "he",
         "lemma": "גָּדַל",
         "morph": "HC/Vpi3ms",
@@ -186,7 +259,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -202,7 +275,7 @@
           "existing": "ks2",
           "word": 0
         },
-        "gloss": "throne his",
+        "gloss": "his throne",
         "language": "he",
         "lemma": "כִּסֵּא",
         "morph": "HNcmsc/Sp3ms",
@@ -218,7 +291,7 @@
           "existing": "ks2",
           "word": 0
         },
-        "gloss": "more than the throne of",
+        "gloss": "than the throne of",
         "language": "he",
         "lemma": "כִּסֵּא",
         "morph": "HR/Ncmsc",
@@ -234,7 +307,7 @@
           "existing": "2dn",
           "word": 0
         },
-        "gloss": "lord my",
+        "gloss": "my lord",
         "language": "he",
         "lemma": "אָדוֹן",
         "morph": "HNcmsc/Sp1cs",
@@ -250,7 +323,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king",
+        "gloss": "King",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",

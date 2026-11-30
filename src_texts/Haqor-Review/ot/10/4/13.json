@@ -1,20 +1,111 @@
 {
   "book": 10,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Ben",
+        "position": 0
+      },
+      {
+        "gloss": "Geber",
+        "position": 1
+      },
+      {
+        "gloss": "in Ramoth",
+        "position": 2
+      },
+      {
+        "gloss": "gilead",
+        "position": 3
+      },
+      {
+        "gloss": "His district included",
+        "position": 4
+      },
+      {
+        "gloss": "the villages of",
+        "position": 5
+      },
+      {
+        "gloss": "Jair",
+        "position": 6
+      },
+      {
+        "gloss": "son of",
+        "position": 7
+      },
+      {
+        "gloss": "Manasseh",
+        "position": 8
+      },
+      {
+        "gloss": "which",
+        "position": 9
+      },
+      {
+        "gloss": "were in Gilead",
+        "position": 10
+      },
+      {
+        "gloss": "He also governed",
+        "position": 11
+      },
+      {
+        "gloss": "the region of",
+        "position": 12
+      },
+      {
+        "gloss": "Argob",
+        "position": 13
+      },
+      {
+        "gloss": "which",
+        "position": 14
+      },
+      {
+        "gloss": "was in Bashan",
+        "position": 15
+      },
+      {
+        "gloss": "sixty",
+        "position": 16
+      },
+      {
+        "gloss": "cities",
+        "position": 17
+      },
+      {
+        "gloss": "large",
+        "position": 18
+      },
+      {
+        "gloss": "with walls",
+        "position": 19
+      },
+      {
+        "gloss": "and bars of",
+        "position": 20
+      },
+      {
+        "gloss": "bronze",
+        "position": 21
+      }
+    ],
+    "translation": "[Ben|0]-[Geber|1], [in Ramoth|2]-[gilead|3]. [His district included|4] [the villages of|5] [Jair|6] [son of|7] [Manasseh|8], [which|9] [were in Gilead|10]. [He also governed|11] [the region of|12] [Argob|13], [which|14] [was in Bashan|15], [sixty|16] [large|18] [cities|17] [with walls|19] [and bars of|20] [bronze|21]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
     {
       "analysis": {
         "entry": {
-          "draft": {
-            "article_id": "bbaen--ggaebaer"
-          },
+          "existing": "bnh",
           "word": 0
         },
-        "gloss": "Ben-",
+        "gloss": "Ben",
         "language": "he",
-        "lemma": "בֶּן־גֶּבֶר",
+        "lemma": "בֵּן",
         "morph": "HNcmsc",
         "root": "בנה",
         "segments": "בֶּן"
@@ -25,16 +116,14 @@
     {
       "analysis": {
         "entry": {
-          "draft": {
-            "article_id": "bbaen--ggaebaer"
-          },
+          "existing": "ggaebaer",
           "word": 0
         },
         "gloss": "Geber",
         "language": "he",
-        "lemma": "בֶּן־גֶּבֶר",
+        "lemma": "גֶּבֶר",
         "morph": "HNp",
-        "root": "בנה",
+        "root": "גבר",
         "segments": "גֶּבֶר"
       },
       "position": 1,
@@ -62,7 +151,7 @@
           "existing": "gl3d",
           "word": 0
         },
-        "gloss": "Gilead",
+        "gloss": "gilead",
         "language": "he",
         "lemma": "גִּלְעָד",
         "morph": "HNp",
@@ -78,7 +167,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "belonged to him",
+        "gloss": "His district included",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -126,7 +215,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the son of",
+        "gloss": "son of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -174,7 +263,7 @@
           "existing": "gl3d",
           "word": 0
         },
-        "gloss": "are in Gilead",
+        "gloss": "were in Gilead",
         "language": "he",
         "lemma": "גִּלְעָד",
         "morph": "HRd/Np",
@@ -190,7 +279,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "belonged to him",
+        "gloss": "He also governed",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -255,7 +344,7 @@
           "existing": "bxn",
           "word": 0
         },
-        "gloss": "is in Bashan",
+        "gloss": "was in Bashan",
         "language": "he",
         "lemma": "בָּשָׁן",
         "morph": "HRd/Np",
@@ -319,7 +408,7 @@
           "existing": "7mh",
           "word": 0
         },
-        "gloss": "a wall",
+        "gloss": "with walls",
         "language": "he",
         "lemma": "חוֹמָה",
         "morph": "HNcfsa",

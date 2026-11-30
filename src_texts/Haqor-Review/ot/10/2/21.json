@@ -1,6 +1,43 @@
 {
   "book": 10,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "She said",
+        "position": 0
+      },
+      {
+        "gloss": "Let be given",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "Abishag",
+        "position": 3
+      },
+      {
+        "gloss": "the Shunammite",
+        "position": 4
+      },
+      {
+        "gloss": "to Adonijah",
+        "position": 5
+      },
+      {
+        "gloss": "your brother",
+        "position": 6
+      },
+      {
+        "gloss": "as his wife",
+        "position": 7
+      }
+    ],
+    "translation": "[She said|0], “[Let|1] {([object|2])} [Abishag|3] [the Shunammite|4] [be given|1] [to Adonijah|5] [your brother|6] [as his wife|7].”"
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and she said",
+        "gloss": "She said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3fs",
@@ -26,7 +63,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "let it be given",
+        "gloss": "Let be given",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVQj3ms",
@@ -42,7 +79,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -110,7 +147,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "brother your",
+        "gloss": "your brother",
         "language": "he",
         "lemma": "אָח",
         "morph": "HNcmsc/Sp2ms",
@@ -126,7 +163,7 @@
           "existing": "2nx",
           "word": 0
         },
-        "gloss": "to a wife",
+        "gloss": "as his wife",
         "language": "he",
         "lemma": "אִשָּׁה",
         "morph": "HR/Ncfsa",

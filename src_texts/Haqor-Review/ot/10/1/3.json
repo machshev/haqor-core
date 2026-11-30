@@ -1,6 +1,63 @@
 {
   "book": 10,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "They searched for",
+        "position": 0
+      },
+      {
+        "gloss": "a young woman",
+        "position": 1
+      },
+      {
+        "gloss": "beautiful",
+        "position": 2
+      },
+      {
+        "gloss": "throughout",
+        "position": 3
+      },
+      {
+        "gloss": "the territory of",
+        "position": 4
+      },
+      {
+        "gloss": "Israel",
+        "position": 5
+      },
+      {
+        "gloss": "They found",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "Abishag",
+        "position": 8
+      },
+      {
+        "gloss": "the Shunammite",
+        "position": 9
+      },
+      {
+        "gloss": "and brought",
+        "position": 10
+      },
+      {
+        "gloss": "her",
+        "position": 11
+      },
+      {
+        "gloss": "to the king",
+        "position": 12
+      }
+    ],
+    "translation": "[They searched|0] [throughout|3] [the territory of|4] [Israel|5] [for|0] [a|1] [beautiful|2] [young woman|1]. [They found|6] {([object|7])} [Abishag|8] [the Shunammite|9] [and brought|10] [her|11] [to the king|12]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "bqx",
           "word": 0
         },
-        "gloss": "and they sought",
+        "gloss": "They searched for",
         "language": "he",
         "lemma": "בָּקַשׁ",
         "morph": "HC/Vpw3mp",
@@ -58,7 +115,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "in all",
+        "gloss": "throughout",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -106,7 +163,7 @@
           "existing": "m92",
           "word": 0
         },
-        "gloss": "and they found",
+        "gloss": "They found",
         "language": "he",
         "lemma": "מָצָא",
         "morph": "HC/Vqw3mp",
@@ -122,7 +179,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -174,7 +231,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and they brought",
+        "gloss": "and brought",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vhw3mp",
@@ -190,7 +247,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← her",
+        "gloss": "her",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3fs",

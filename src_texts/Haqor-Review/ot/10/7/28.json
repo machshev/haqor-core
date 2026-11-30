@@ -1,6 +1,43 @@
 {
   "book": 10,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "This",
+        "position": 0
+      },
+      {
+        "gloss": "was the design of",
+        "position": 1
+      },
+      {
+        "gloss": "the stands",
+        "position": 2
+      },
+      {
+        "gloss": "panels",
+        "position": 3
+      },
+      {
+        "gloss": "They had",
+        "position": 4
+      },
+      {
+        "gloss": "and the panels",
+        "position": 5
+      },
+      {
+        "gloss": "were set between",
+        "position": 6
+      },
+      {
+        "gloss": "the frames",
+        "position": 7
+      }
+    ],
+    "translation": "[This|0] [was the design of|1] [the stands|2]. [They had|4] [panels|3], [and the panels|5] [were set between|6] [the frames|7]."
+  },
   "source": "ot",
   "verse": 28,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "and this",
+        "gloss": "This",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HC/Pdxms",
@@ -26,7 +63,7 @@
           "existing": "3ch",
           "word": 1
         },
-        "gloss": "was the work of",
+        "gloss": "was the design of",
         "language": "he",
         "lemma": "מַעֲשֶׂה",
         "morph": "HNcmsc",
@@ -42,7 +79,7 @@
           "existing": "kwn",
           "word": 4
         },
-        "gloss": "the stand",
+        "gloss": "the stands",
         "language": "he",
         "lemma": "מְכוֹנָה",
         "morph": "HTd/Ncfsa",
@@ -58,7 +95,7 @@
           "existing": "sgr",
           "word": 5
         },
-        "gloss": "rims",
+        "gloss": "panels",
         "language": "he",
         "lemma": "מִסְגֶּרֶת",
         "morph": "HNcfpa",
@@ -74,7 +111,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "belonged to them",
+        "gloss": "They had",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3mp",
@@ -90,7 +127,7 @@
           "existing": "sgr",
           "word": 5
         },
-        "gloss": "and rims",
+        "gloss": "and the panels",
         "language": "he",
         "lemma": "מִסְגֶּרֶת",
         "morph": "HC/Ncfpa",
@@ -106,7 +143,7 @@
           "existing": "byn",
           "word": 0
         },
-        "gloss": "were between",
+        "gloss": "were set between",
         "language": "he",
         "lemma": "בַּיִן",
         "morph": "HR",
@@ -124,7 +161,7 @@
           },
           "word": 1
         },
-        "gloss": "the cross bars",
+        "gloss": "the frames",
         "language": "he",
         "lemma": "שַׁלָבִּים",
         "morph": "HTd/Ncmpa",

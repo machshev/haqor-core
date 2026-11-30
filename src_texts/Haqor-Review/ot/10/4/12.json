@@ -1,6 +1,95 @@
 {
   "book": 10,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Baana",
+        "position": 0
+      },
+      {
+        "gloss": "son of",
+        "position": 1
+      },
+      {
+        "gloss": "Ahilud",
+        "position": 2
+      },
+      {
+        "gloss": "in Taanach",
+        "position": 3
+      },
+      {
+        "gloss": "Megiddo",
+        "position": 4
+      },
+      {
+        "gloss": "and all",
+        "position": 5
+      },
+      {
+        "gloss": "Beth",
+        "position": 6
+      },
+      {
+        "gloss": "shan",
+        "position": 7
+      },
+      {
+        "gloss": "which",
+        "position": 8
+      },
+      {
+        "gloss": "lies beside",
+        "position": 9
+      },
+      {
+        "gloss": "Zarethan",
+        "position": 10
+      },
+      {
+        "gloss": "below",
+        "position": 11
+      },
+      {
+        "gloss": "Jezreel",
+        "position": 12
+      },
+      {
+        "gloss": "from Beth",
+        "position": 13
+      },
+      {
+        "gloss": "shan",
+        "position": 14
+      },
+      {
+        "gloss": "to",
+        "position": 15
+      },
+      {
+        "gloss": "Abel",
+        "position": 16
+      },
+      {
+        "gloss": "meholah",
+        "position": 17
+      },
+      {
+        "gloss": "and on",
+        "position": 18
+      },
+      {
+        "gloss": "beyond",
+        "position": 19
+      },
+      {
+        "gloss": "Jokmeam",
+        "position": 20
+      }
+    ],
+    "translation": "[Baana|0] [son of|1] [Ahilud|2], [in Taanach|3], [Megiddo|4], [and all|5] [Beth|6]-[shan|7], [which|8] [lies beside|9] [Zarethan|10] [below|11] [Jezreel|12], [from Beth|13]-[shan|14] [to|15] [Abel|16]-[meholah|17] [and on|18] [beyond|19] [Jokmeam|20]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -29,7 +118,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the son of",
+        "gloss": "son of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -61,7 +150,7 @@
           "existing": "tta3eanaake",
           "word": 0
         },
-        "gloss": "Taanach",
+        "gloss": "in Taanach",
         "language": "he",
         "lemma": "תַּעֲנָךְ",
         "morph": "HNp",
@@ -78,7 +167,7 @@
           "existing": "megiddwo",
           "word": 0
         },
-        "gloss": "and Megiddo",
+        "gloss": "Megiddo",
         "language": "he",
         "lemma": "מְגִדּוֹ",
         "morph": "HC/Np",
@@ -127,7 +216,7 @@
           "existing": "bbeeyt-xe2aan",
           "word": 0
         },
-        "gloss": "Shean",
+        "gloss": "shan",
         "language": "he",
         "lemma": "בֵּית שְׁאָן",
         "morph": "HNp",
@@ -159,7 +248,7 @@
           "existing": "29l",
           "word": 0
         },
-        "gloss": "is beside",
+        "gloss": "lies beside",
         "language": "he",
         "lemma": "אֵצֶל",
         "morph": "HR",
@@ -192,7 +281,7 @@
           "existing": "t7t",
           "word": 0
         },
-        "gloss": "from under",
+        "gloss": "below",
         "language": "he",
         "lemma": "תַּחַת",
         "morph": "HR/R",
@@ -208,7 +297,7 @@
           "existing": "yizere3ae2l",
           "word": 0
         },
-        "gloss": "to Jezreel",
+        "gloss": "Jezreel",
         "language": "he",
         "lemma": "יִזְרְעֶאל",
         "morph": "HR/Np",
@@ -240,7 +329,7 @@
           "existing": "bbeeyt-xe2aan",
           "word": 0
         },
-        "gloss": "Shean",
+        "gloss": "shan",
         "language": "he",
         "lemma": "בֵּית שְׁאָן",
         "morph": "HNp",
@@ -288,7 +377,7 @@
           "existing": "2aabeel-me7wolaah",
           "word": 0
         },
-        "gloss": "Meholah",
+        "gloss": "meholah",
         "language": "he",
         "lemma": "אָבֵל מְחוֹלָה",
         "morph": "HNp",
@@ -304,7 +393,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "and on",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -320,7 +409,7 @@
           "existing": "3br",
           "word": 1
         },
-        "gloss": "from the other side",
+        "gloss": "beyond",
         "language": "he",
         "lemma": "עֵבֶר",
         "morph": "HR/Ncmsa",
@@ -338,7 +427,7 @@
           },
           "word": 0
         },
-        "gloss": "of Jokmeam",
+        "gloss": "Jokmeam",
         "language": "he",
         "lemma": "יׇקְמְעָם",
         "morph": "HR/Np",

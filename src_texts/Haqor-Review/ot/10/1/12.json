@@ -1,6 +1,59 @@
 {
   "book": 10,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Now",
+        "position": 0
+      },
+      {
+        "gloss": "come",
+        "position": 1
+      },
+      {
+        "gloss": "let me give you",
+        "position": 2
+      },
+      {
+        "gloss": "please",
+        "position": 3
+      },
+      {
+        "gloss": "some advice",
+        "position": 4
+      },
+      {
+        "gloss": "so you can save",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "your life",
+        "position": 7
+      },
+      {
+        "gloss": "and",
+        "position": 8
+      },
+      {
+        "gloss": "the life of",
+        "position": 9
+      },
+      {
+        "gloss": "your son",
+        "position": 10
+      },
+      {
+        "gloss": "Solomon",
+        "position": 11
+      }
+    ],
+    "translation": "[Now|0] [come|1], [please|3] [let me give you|2] [some advice|4], [so you can save|5] {([object|6])} [your life|7] [and|8] [the life of|9] [your son|10] [Solomon|11]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "3nh",
           "word": 0
         },
-        "gloss": "and therefore",
+        "gloss": "Now",
         "language": "he",
         "lemma": "עַתָּה",
         "morph": "HC/D",
@@ -42,7 +95,7 @@
           "existing": "y39",
           "word": 1
         },
-        "gloss": "let me counsel you",
+        "gloss": "let me give you",
         "language": "he",
         "lemma": "יָעַץ",
         "morph": "HVqh1cs/Sp2fs",
@@ -74,7 +127,7 @@
           "existing": "y39",
           "word": 0
         },
-        "gloss": "counsel",
+        "gloss": "some advice",
         "language": "he",
         "lemma": "עֵצָה",
         "morph": "HNcfsa",
@@ -90,7 +143,7 @@
           "existing": "ml6",
           "word": 0
         },
-        "gloss": "and save",
+        "gloss": "so you can save",
         "language": "he",
         "lemma": "מָלַט",
         "morph": "HC/Vpv2fs",
@@ -106,7 +159,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +175,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "life your",
+        "gloss": "your life",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsc/Sp2fs",
@@ -138,7 +191,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -170,7 +223,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son your",
+        "gloss": "your son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc/Sp2fs",

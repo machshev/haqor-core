@@ -1,6 +1,67 @@
 {
   "book": 10,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "overlaid",
+        "position": 0
+      },
+      {
+        "gloss": "Solomon",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the house",
+        "position": 3
+      },
+      {
+        "gloss": "inside",
+        "position": 4
+      },
+      {
+        "gloss": "with gold",
+        "position": 5
+      },
+      {
+        "gloss": "pure",
+        "position": 6
+      },
+      {
+        "gloss": "He stretched",
+        "position": 7
+      },
+      {
+        "gloss": "chains of",
+        "position": 8
+      },
+      {
+        "gloss": "gold",
+        "position": 9
+      },
+      {
+        "gloss": "across the front of",
+        "position": 10
+      },
+      {
+        "gloss": "the inner sanctuary",
+        "position": 11
+      },
+      {
+        "gloss": "and overlaid it",
+        "position": 12
+      },
+      {
+        "gloss": "with gold",
+        "position": 13
+      }
+    ],
+    "translation": "[Solomon|1] [overlaid|0] {([object|2])} [the house|3] [inside|4] [with|5] [pure|6] [gold|5]. [He stretched|7] [chains of|8] [gold|9] [across the front of|10] [the inner sanctuary|11] [and overlaid it|12] [with gold|13]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "9ph",
           "word": 1
         },
-        "gloss": "and he overlaid",
+        "gloss": "overlaid",
         "language": "he",
         "lemma": "צָפָה",
         "morph": "HC/Vpw3ms",
@@ -42,7 +103,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +135,7 @@
           "existing": "pnh",
           "word": 5
         },
-        "gloss": "from within",
+        "gloss": "inside",
         "language": "he",
         "lemma": "פְּנִימָה",
         "morph": "HR/D",
@@ -90,7 +151,7 @@
           "existing": "zhb",
           "word": 0
         },
-        "gloss": "gold",
+        "gloss": "with gold",
         "language": "he",
         "lemma": "זָהָב",
         "morph": "HNcmsa",
@@ -106,7 +167,7 @@
           "existing": "sgr",
           "word": 0
         },
-        "gloss": "gold plate",
+        "gloss": "pure",
         "language": "he",
         "lemma": "סָגַר",
         "morph": "HNcmsa",
@@ -122,7 +183,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "and he made pass",
+        "gloss": "He stretched",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HC/Vpw3ms",
@@ -140,7 +201,7 @@
           },
           "word": 0
         },
-        "gloss": "with chains of",
+        "gloss": "chains of",
         "language": "he",
         "lemma": "רַתִּיקָה",
         "morph": "HR/Ncfpc",
@@ -172,7 +233,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "before",
+        "gloss": "across the front of",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc",
@@ -188,7 +249,7 @@
           "existing": "dbr",
           "word": 4
         },
-        "gloss": "the innermost room",
+        "gloss": "the inner sanctuary",
         "language": "he",
         "lemma": "דְּבִיר",
         "morph": "HTd/Ncmsa",
@@ -204,7 +265,7 @@
           "existing": "9ph",
           "word": 1
         },
-        "gloss": "and he overlaid it",
+        "gloss": "and overlaid it",
         "language": "he",
         "lemma": "צָפָה",
         "morph": "HC/Vpw3ms/Sp3ms",
@@ -220,7 +281,7 @@
           "existing": "zhb",
           "word": 0
         },
-        "gloss": "gold",
+        "gloss": "with gold",
         "language": "he",
         "lemma": "זָהָב",
         "morph": "HNcmsa",

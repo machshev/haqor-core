@@ -1,6 +1,67 @@
 {
   "book": 10,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "answered",
+        "position": 0
+      },
+      {
+        "gloss": "King",
+        "position": 1
+      },
+      {
+        "gloss": "David",
+        "position": 2
+      },
+      {
+        "gloss": "and said",
+        "position": 3
+      },
+      {
+        "gloss": "Summon",
+        "position": 4
+      },
+      {
+        "gloss": "for me",
+        "position": 5
+      },
+      {
+        "gloss": "Bath",
+        "position": 6
+      },
+      {
+        "gloss": "sheba",
+        "position": 7
+      },
+      {
+        "gloss": "So she came",
+        "position": 8
+      },
+      {
+        "gloss": "before",
+        "position": 9
+      },
+      {
+        "gloss": "the king",
+        "position": 10
+      },
+      {
+        "gloss": "and stood",
+        "position": 11
+      },
+      {
+        "gloss": "in the presence of",
+        "position": 12
+      },
+      {
+        "gloss": "the king",
+        "position": 13
+      }
+    ],
+    "translation": "[King|1] [David|2] [answered|0] [and said|3], “[Summon|4] [Bath|6][sheba|7] [for me|5].” [So she came|8] [before|9] [the king|10] [and stood|11] [in the presence of|12] [the king|13]."
+  },
   "source": "ot",
   "verse": 28,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "3nh",
           "word": 4
         },
-        "gloss": "and he answered",
+        "gloss": "answered",
         "language": "he",
         "lemma": "עָנָה",
         "morph": "HC/Vqw3ms",
@@ -26,7 +87,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king",
+        "gloss": "King",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -58,7 +119,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "and said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -74,7 +135,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "summon",
+        "gloss": "Summon",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HVqv2mp",
@@ -106,7 +167,7 @@
           "existing": "bbat--xaeba3",
           "word": 0
         },
-        "gloss": "Bath-",
+        "gloss": "Bath",
         "language": "he",
         "lemma": "בַּת־שֶׁבַע",
         "morph": "HR/Np",
@@ -122,7 +183,7 @@
           "existing": "bbat--xaeba3",
           "word": 0
         },
-        "gloss": "-sheba",
+        "gloss": "sheba",
         "language": "he",
         "lemma": "בַּת־שֶׁבַע",
         "morph": "HNp",
@@ -138,7 +199,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and she came",
+        "gloss": "So she came",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqw3fs",
@@ -186,7 +247,7 @@
           "existing": "3md",
           "word": 0
         },
-        "gloss": "and she stood",
+        "gloss": "and stood",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HC/Vqw3fs",
@@ -202,7 +263,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "before",
+        "gloss": "in the presence of",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc",

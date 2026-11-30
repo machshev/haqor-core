@@ -1,6 +1,47 @@
 {
   "book": 10,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "bowed low",
+        "position": 0
+      },
+      {
+        "gloss": "Bath",
+        "position": 1
+      },
+      {
+        "gloss": "sheba",
+        "position": 2
+      },
+      {
+        "gloss": "and paid homage",
+        "position": 3
+      },
+      {
+        "gloss": "to the king",
+        "position": 4
+      },
+      {
+        "gloss": "asked",
+        "position": 5
+      },
+      {
+        "gloss": "The king",
+        "position": 6
+      },
+      {
+        "gloss": "What",
+        "position": 7
+      },
+      {
+        "gloss": "do you want",
+        "position": 8
+      }
+    ],
+    "translation": "[Bath|1][sheba|2] [bowed low|0] [and paid homage|3] [to the king|4]. [The king|6] [asked|5], “[What|7] [do you want|8]?”"
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "qdd",
           "word": 0
         },
-        "gloss": "and she bowed low",
+        "gloss": "bowed low",
         "language": "he",
         "lemma": "קָדַד",
         "morph": "HC/Vqw3fs",
@@ -26,7 +67,7 @@
           "existing": "bbat--xaeba3",
           "word": 0
         },
-        "gloss": "Bath-",
+        "gloss": "Bath",
         "language": "he",
         "lemma": "בַּת־שֶׁבַע",
         "morph": "HNp",
@@ -42,7 +83,7 @@
           "existing": "bbat--xaeba3",
           "word": 0
         },
-        "gloss": "-sheba",
+        "gloss": "sheba",
         "language": "he",
         "lemma": "בַּת־שֶׁבַע",
         "morph": "HAcfsa",
@@ -58,7 +99,7 @@
           "existing": "x7h",
           "word": 0
         },
-        "gloss": "and she bowed down",
+        "gloss": "and paid homage",
         "language": "he",
         "lemma": "שָׁחָה",
         "morph": "HC/Vvw3fs",
@@ -90,7 +131,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "asked",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -106,7 +147,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king",
+        "gloss": "The king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -122,7 +163,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "what?",
+        "gloss": "What",
         "language": "he",
         "lemma": "מָה",
         "morph": "HTi",
@@ -138,7 +179,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "is to you",
+        "gloss": "do you want",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2fs",

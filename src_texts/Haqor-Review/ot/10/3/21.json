@@ -1,6 +1,75 @@
 {
   "book": 10,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "I got up",
+        "position": 0
+      },
+      {
+        "gloss": "in the morning",
+        "position": 1
+      },
+      {
+        "gloss": "to nurse",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "my son",
+        "position": 4
+      },
+      {
+        "gloss": "and there",
+        "position": 5
+      },
+      {
+        "gloss": "he was, dead",
+        "position": 6
+      },
+      {
+        "gloss": "But when I looked closely",
+        "position": 7
+      },
+      {
+        "gloss": "at him",
+        "position": 8
+      },
+      {
+        "gloss": "in the morning",
+        "position": 9
+      },
+      {
+        "gloss": "I saw",
+        "position": 10
+      },
+      {
+        "gloss": "not",
+        "position": 11
+      },
+      {
+        "gloss": "he was",
+        "position": 12
+      },
+      {
+        "gloss": "the son",
+        "position": 13
+      },
+      {
+        "gloss": "whom",
+        "position": 14
+      },
+      {
+        "gloss": "I had borne",
+        "position": 15
+      }
+    ],
+    "translation": "[I got up|0] [in the morning|1] [to nurse|2] {([object|3])} [my son|4], [and there|5] [he was, dead|6]. [But when I looked closely|7] [at him|8] [in the morning|9], [I saw|10] [he was|12] [not|11] [the son|13] [whom|14] [I had borne|15].”"
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "qwm",
           "word": 0
         },
-        "gloss": "and I rose",
+        "gloss": "I got up",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HC/Vqw1cs",
@@ -42,7 +111,7 @@
           "existing": "ynq",
           "word": 0
         },
-        "gloss": "to suckle",
+        "gloss": "to nurse",
         "language": "he",
         "lemma": "יָנַק",
         "morph": "HR/Vhc",
@@ -58,7 +127,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +143,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son my",
+        "gloss": "my son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc/Sp1cs",
@@ -90,7 +159,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "and there!",
+        "gloss": "and there",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HC/Tm",
@@ -106,7 +175,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "he had died",
+        "gloss": "he was, dead",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HVqp3ms",
@@ -122,7 +191,7 @@
           "existing": "byn",
           "word": 1
         },
-        "gloss": "and I looked carefully",
+        "gloss": "But when I looked closely",
         "language": "he",
         "lemma": "בִּין",
         "morph": "HC/Vrw1cs",
@@ -138,7 +207,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to him",
+        "gloss": "at him",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR/Sp3ms",
@@ -170,7 +239,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "and there!",
+        "gloss": "I saw",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HC/Tm",
@@ -202,7 +271,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it was",
+        "gloss": "he was",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3ms",
@@ -218,7 +287,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son my",
+        "gloss": "the son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc/Sp1cs",

@@ -1,6 +1,59 @@
 {
   "book": 10,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "the barley",
+        "position": 0
+      },
+      {
+        "gloss": "and straw",
+        "position": 1
+      },
+      {
+        "gloss": "for the horses",
+        "position": 2
+      },
+      {
+        "gloss": "and swift steeds",
+        "position": 3
+      },
+      {
+        "gloss": "They brought delivering them",
+        "position": 4
+      },
+      {
+        "gloss": "to",
+        "position": 5
+      },
+      {
+        "gloss": "the place",
+        "position": 6
+      },
+      {
+        "gloss": "where",
+        "position": 7
+      },
+      {
+        "gloss": "they were needed",
+        "position": 8
+      },
+      {
+        "gloss": "there",
+        "position": 9
+      },
+      {
+        "gloss": "each man",
+        "position": 10
+      },
+      {
+        "gloss": "according to his assignment",
+        "position": 11
+      }
+    ],
+    "translation": "[They brought|4] [the barley|0] [and straw|1] [for the horses|2] [and swift steeds|3] [to|5] [the place|6] [where|7] [they were needed|8], [each man|10] [delivering them|4] [there|9] [according to his assignment|11]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "c3r",
           "word": 1
         },
-        "gloss": "and the barley",
+        "gloss": "the barley",
         "language": "he",
         "lemma": "שְׂעֹרָה",
         "morph": "HC/Td/Ncfpa",
@@ -26,7 +79,7 @@
           "existing": "tbn",
           "word": 0
         },
-        "gloss": "and the straw",
+        "gloss": "and straw",
         "language": "he",
         "lemma": "תֶּבֶן",
         "morph": "HC/Td/Ncmsa",
@@ -60,7 +113,7 @@
           },
           "word": 2
         },
-        "gloss": "and for the steeds",
+        "gloss": "and swift steeds",
         "language": "he",
         "lemma": "רֶכֶשׁ",
         "morph": "HC/Rd/Ncmsa",
@@ -76,7 +129,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "they brought",
+        "gloss": "They brought delivering them",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVhi3mp",
@@ -140,7 +193,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it was",
+        "gloss": "they were needed",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -172,7 +225,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "each",
+        "gloss": "each man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -188,7 +241,7 @@
           "existing": "xp6",
           "word": 0
         },
-        "gloss": "according to measure his",
+        "gloss": "according to his assignment",
         "language": "he",
         "lemma": "מִשְׁפָּט",
         "morph": "HR/Ncmsc/Sp3ms",

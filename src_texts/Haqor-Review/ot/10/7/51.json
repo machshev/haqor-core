@@ -1,6 +1,111 @@
 {
   "book": 10,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "was complete",
+        "position": 0
+      },
+      {
+        "gloss": "All",
+        "position": 1
+      },
+      {
+        "gloss": "the work",
+        "position": 2
+      },
+      {
+        "gloss": "that",
+        "position": 3
+      },
+      {
+        "gloss": "had done",
+        "position": 4
+      },
+      {
+        "gloss": "King",
+        "position": 5
+      },
+      {
+        "gloss": "Solomon",
+        "position": 6
+      },
+      {
+        "gloss": "for the house of",
+        "position": 7
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 8
+      },
+      {
+        "gloss": "brought in",
+        "position": 9
+      },
+      {
+        "gloss": "Solomon",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "the things dedicated by",
+        "position": 12
+      },
+      {
+        "gloss": "David",
+        "position": 13
+      },
+      {
+        "gloss": "his father",
+        "position": 14
+      },
+      {
+        "gloss": "object",
+        "position": 15
+      },
+      {
+        "gloss": "the silver",
+        "position": 16
+      },
+      {
+        "gloss": "and",
+        "position": 17
+      },
+      {
+        "gloss": "the gold",
+        "position": 18
+      },
+      {
+        "gloss": "and",
+        "position": 19
+      },
+      {
+        "gloss": "the vessels",
+        "position": 20
+      },
+      {
+        "gloss": "He put",
+        "position": 21
+      },
+      {
+        "gloss": "in the storerooms of",
+        "position": 22
+      },
+      {
+        "gloss": "the house of",
+        "position": 23
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 24
+      }
+    ],
+    "translation": "[All|1] [the work|2] [that|3] [King|5] [Solomon|6] [had done|4] [for the house of|7] [Yahweh|8] [was complete|0]. [Solomon|10] [brought in|9] {([object|11])} [the things dedicated by|12] [David|13] [his father|14]. [He put|21] {([object|15])} [the silver|16] [and|17] [the gold|18] [and|19] [the vessels|20] [in the storerooms of|22] [the house of|23] [Yahweh|24]."
+  },
   "source": "ot",
   "verse": 51,
   "words": [
@@ -10,7 +115,7 @@
           "existing": "xlm",
           "word": 1
         },
-        "gloss": "and it was complete",
+        "gloss": "was complete",
         "language": "he",
         "lemma": "שָׁלֵם",
         "morph": "HC/Vqw3fs",
@@ -26,7 +131,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "All",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -58,7 +163,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -74,7 +179,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "he did",
+        "gloss": "had done",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp3ms",
@@ -90,7 +195,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king",
+        "gloss": "King",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -122,7 +227,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "the house of",
+        "gloss": "for the house of",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc",
@@ -154,7 +259,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he brought",
+        "gloss": "brought in",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vhw3ms",
@@ -186,7 +291,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -202,7 +307,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "the holy things of",
+        "gloss": "the things dedicated by",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HNcmpc",
@@ -234,7 +339,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father his",
+        "gloss": "his father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp3ms",
@@ -250,7 +355,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -282,7 +387,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -314,7 +419,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -330,7 +435,7 @@
           "existing": "klh",
           "word": 0
         },
-        "gloss": "the utensils",
+        "gloss": "the vessels",
         "language": "he",
         "lemma": "כְּלִי",
         "morph": "HTd/Ncmpa",
@@ -346,7 +451,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "he put them",
+        "gloss": "He put",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqp3ms",
@@ -362,7 +467,7 @@
           "existing": "29r",
           "word": 0
         },
-        "gloss": "in the treasuries of",
+        "gloss": "in the storerooms of",
         "language": "he",
         "lemma": "אוֹצָר",
         "morph": "HR/Ncmpc",

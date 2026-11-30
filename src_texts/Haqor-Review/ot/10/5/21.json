@@ -1,6 +1,95 @@
 {
   "book": 10,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "when heard",
+        "position": 1
+      },
+      {
+        "gloss": "Hiram",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "the words of",
+        "position": 4
+      },
+      {
+        "gloss": "Solomon",
+        "position": 5
+      },
+      {
+        "gloss": "he rejoiced",
+        "position": 6
+      },
+      {
+        "gloss": "greatly",
+        "position": 7
+      },
+      {
+        "gloss": "He said",
+        "position": 8
+      },
+      {
+        "gloss": "Blessed be",
+        "position": 9
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 10
+      },
+      {
+        "gloss": "today",
+        "position": 11
+      },
+      {
+        "gloss": "who",
+        "position": 12
+      },
+      {
+        "gloss": "has given",
+        "position": 13
+      },
+      {
+        "gloss": "David",
+        "position": 14
+      },
+      {
+        "gloss": "a son",
+        "position": 15
+      },
+      {
+        "gloss": "wise",
+        "position": 16
+      },
+      {
+        "gloss": "to rule over",
+        "position": 17
+      },
+      {
+        "gloss": "people",
+        "position": 18
+      },
+      {
+        "gloss": "numerous",
+        "position": 19
+      },
+      {
+        "gloss": "this",
+        "position": 20
+      }
+    ],
+    "translation": "[Then|0], [when|1] [Hiram|2] [heard|1] {([object|3])} [the words of|4] [Solomon|5], [he rejoiced|6] [greatly|7]. [He said|8], “[Blessed be|9] [Yahweh|10] [today|11], [who|12] [has given|13] [David|14] [a|15] [wise|16] [son|15] [to rule over|17] [this|20] [numerous|19] [people|18].”"
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it was",
+        "gloss": "Then",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -59,7 +148,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -107,7 +196,7 @@
           "existing": "cm7",
           "word": 0
         },
-        "gloss": "and he rejoiced",
+        "gloss": "he rejoiced",
         "language": "he",
         "lemma": "שָׂמַח",
         "morph": "HC/Vqw3ms",
@@ -123,7 +212,7 @@
           "existing": "m2d",
           "word": 0
         },
-        "gloss": "exceedingly",
+        "gloss": "greatly",
         "language": "he",
         "lemma": "מְאֹד",
         "morph": "HD",
@@ -139,7 +228,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "He said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -155,7 +244,7 @@
           "existing": "brk",
           "word": 0
         },
-        "gloss": "be blessed",
+        "gloss": "Blessed be",
         "language": "he",
         "lemma": "בָּרַךְ",
         "morph": "HVqsmsa",
@@ -187,7 +276,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "this day",
+        "gloss": "today",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmsa",
@@ -219,7 +308,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "he has given",
+        "gloss": "has given",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqp3ms",
@@ -235,7 +324,7 @@
           "existing": "ddaawid",
           "word": 0
         },
-        "gloss": "to David",
+        "gloss": "David",
         "language": "he",
         "lemma": "דָּוִד",
         "morph": "HR/Np",
@@ -283,7 +372,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "over",
+        "gloss": "to rule over",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -299,7 +388,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "the people",
+        "gloss": "people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HTd/Ncmsa",
@@ -315,7 +404,7 @@
           "existing": "rbb",
           "word": 0
         },
-        "gloss": "great",
+        "gloss": "numerous",
         "language": "he",
         "lemma": "רַב",
         "morph": "HTd/Aamsa",

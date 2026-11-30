@@ -1,6 +1,47 @@
 {
   "book": 10,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "said",
+        "position": 0
+      },
+      {
+        "gloss": "Bath",
+        "position": 1
+      },
+      {
+        "gloss": "sheba",
+        "position": 2
+      },
+      {
+        "gloss": "Very well",
+        "position": 3
+      },
+      {
+        "gloss": "I",
+        "position": 4
+      },
+      {
+        "gloss": "will speak",
+        "position": 5
+      },
+      {
+        "gloss": "on your behalf",
+        "position": 6
+      },
+      {
+        "gloss": "to",
+        "position": 7
+      },
+      {
+        "gloss": "the king",
+        "position": 8
+      }
+    ],
+    "translation": "[Bath|1][sheba|2] [said|0], “[Very well|3]. [I|4] [will speak|5] [to|7] [the king|8] [on your behalf|6].”"
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and she said",
+        "gloss": "said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3fs",
@@ -26,7 +67,7 @@
           "existing": "bbat--xaeba3",
           "word": 0
         },
-        "gloss": "Bath-",
+        "gloss": "Bath",
         "language": "he",
         "lemma": "בַּת־שֶׁבַע",
         "morph": "HNp",
@@ -42,7 +83,7 @@
           "existing": "bbat--xaeba3",
           "word": 0
         },
-        "gloss": "-sheba",
+        "gloss": "sheba",
         "language": "he",
         "lemma": "בַּת־שֶׁבַע",
         "morph": "HAcfsa",
@@ -58,7 +99,7 @@
           "existing": "6wb",
           "word": 0
         },
-        "gloss": "good",
+        "gloss": "Very well",
         "language": "he",
         "lemma": "טוֹב",
         "morph": "HAamsa",
@@ -90,7 +131,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "I will speak",
+        "gloss": "will speak",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpi1cs",
@@ -106,7 +147,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on you",
+        "gloss": "on your behalf",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp2ms",

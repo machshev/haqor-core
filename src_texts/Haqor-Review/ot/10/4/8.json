@@ -1,6 +1,35 @@
 {
   "book": 10,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "These",
+        "position": 0
+      },
+      {
+        "gloss": "were their names",
+        "position": 1
+      },
+      {
+        "gloss": "Ben",
+        "position": 2
+      },
+      {
+        "gloss": "Hur",
+        "position": 3
+      },
+      {
+        "gloss": "in the hill country of",
+        "position": 4
+      },
+      {
+        "gloss": "Ephraim",
+        "position": 5
+      }
+    ],
+    "translation": "[These|0] [were their names|1]. [Ben|2]-[Hur|3], [in the hill country of|4] [Ephraim|5]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "2lh",
           "word": 2
         },
-        "gloss": "and these",
+        "gloss": "These",
         "language": "he",
         "lemma": "אֵלֶּה",
         "morph": "HC/Pdxcp",
@@ -26,7 +55,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "are names their",
+        "gloss": "were their names",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HNcmpc/Sp3mp",
@@ -39,14 +68,12 @@
     {
       "analysis": {
         "entry": {
-          "draft": {
-            "article_id": "bbaen--7wwr"
-          },
+          "existing": "bnh",
           "word": 0
         },
-        "gloss": "Ben-",
+        "gloss": "Ben",
         "language": "he",
-        "lemma": "בֶּן־חוּר",
+        "lemma": "בֵּן",
         "morph": "HNcmsc",
         "root": "בנה",
         "segments": "בֶּן"
@@ -57,16 +84,15 @@
     {
       "analysis": {
         "entry": {
-          "draft": {
-            "article_id": "bbaen--7wwr"
-          },
+          "existing": "7wwr",
           "word": 0
         },
         "gloss": "Hur",
         "language": "he",
-        "lemma": "בֶּן־חוּר",
+        "lemma": "חוּר",
         "morph": "HNp",
-        "root": "בנה",
+        "root": "חור",
+        "root_status": "filing key; derivation unestablished",
         "segments": "חוּר"
       },
       "position": 3,

@@ -1,6 +1,55 @@
 {
   "book": 10,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "answered",
+        "position": 0
+      },
+      {
+        "gloss": "Jonathan",
+        "position": 1
+      },
+      {
+        "gloss": "and said",
+        "position": 2
+      },
+      {
+        "gloss": "to Adonijah",
+        "position": 3
+      },
+      {
+        "gloss": "On the contrary",
+        "position": 4
+      },
+      {
+        "gloss": "our lord",
+        "position": 5
+      },
+      {
+        "gloss": "King",
+        "position": 6
+      },
+      {
+        "gloss": "David",
+        "position": 7
+      },
+      {
+        "gloss": "has made king",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "Solomon",
+        "position": 10
+      }
+    ],
+    "translation": "[Jonathan|1] [answered|0] [and said|2] [to Adonijah|3], “[On the contrary|4], [our lord|5] [King|6] [David|7] [has made|8] {([object|9])} [Solomon|10] [king|8]."
+  },
   "source": "ot",
   "verse": 43,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "3nh",
           "word": 4
         },
-        "gloss": "and he answered",
+        "gloss": "answered",
         "language": "he",
         "lemma": "עָנָה",
         "morph": "HC/Vqw3ms",
@@ -42,7 +91,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "and said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -74,7 +123,7 @@
           "existing": "2bl",
           "word": 3
         },
-        "gloss": "indeed",
+        "gloss": "On the contrary",
         "language": "he",
         "lemma": "אֲבָל",
         "morph": "HD",
@@ -90,7 +139,7 @@
           "existing": "2dn",
           "word": 0
         },
-        "gloss": "lord our",
+        "gloss": "our lord",
         "language": "he",
         "lemma": "אָדוֹן",
         "morph": "HNcmpc/Sp1cp",
@@ -106,7 +155,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king",
+        "gloss": "King",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -138,7 +187,7 @@
           "existing": "mlk",
           "word": 1
         },
-        "gloss": "he has made king",
+        "gloss": "has made king",
         "language": "he",
         "lemma": "מָלַךְ",
         "morph": "HVhp3ms",
@@ -154,7 +203,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",

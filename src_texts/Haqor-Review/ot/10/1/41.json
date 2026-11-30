@@ -1,6 +1,87 @@
 {
   "book": 10,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "heard it",
+        "position": 0
+      },
+      {
+        "gloss": "Adonijah",
+        "position": 1
+      },
+      {
+        "gloss": "and all",
+        "position": 2
+      },
+      {
+        "gloss": "the guests",
+        "position": 3
+      },
+      {
+        "gloss": "who",
+        "position": 4
+      },
+      {
+        "gloss": "were with him",
+        "position": 5
+      },
+      {
+        "gloss": "as they",
+        "position": 6
+      },
+      {
+        "gloss": "finished",
+        "position": 7
+      },
+      {
+        "gloss": "eating",
+        "position": 8
+      },
+      {
+        "gloss": "heard",
+        "position": 9
+      },
+      {
+        "gloss": "Joab",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "the sound of",
+        "position": 12
+      },
+      {
+        "gloss": "the ram’s horn",
+        "position": 13
+      },
+      {
+        "gloss": "and asked",
+        "position": 14
+      },
+      {
+        "gloss": "Why",
+        "position": 15
+      },
+      {
+        "gloss": "does with such noise",
+        "position": 16
+      },
+      {
+        "gloss": "the city",
+        "position": 17
+      },
+      {
+        "gloss": "resound",
+        "position": 18
+      }
+    ],
+    "translation": "[Adonijah|1] [and all|2] [the guests|3] [who|4] [were with him|5] [heard it|0] [as they|6] [finished|7] [eating|8]. [Joab|10] [heard|9] {([object|11])} [the sound of|12] [the ram’s horn|13] [and asked|14], “[Why|15] [does|16] [the city|17] [resound|18] [with such noise|16]?”"
+  },
   "source": "ot",
   "verse": 41,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "and he heard",
+        "gloss": "heard it",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HC/Vqw3ms",
@@ -58,7 +139,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "those who were invited",
+        "gloss": "the guests",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HTd/Vqsmpa",
@@ -106,7 +187,7 @@
           "existing": "hw2",
           "word": 2
         },
-        "gloss": "and they",
+        "gloss": "as they",
         "language": "he",
         "lemma": "הֵם",
         "morph": "HC/Pp3mp",
@@ -122,7 +203,7 @@
           "existing": "klh",
           "word": 1
         },
-        "gloss": "they had finished",
+        "gloss": "finished",
         "language": "he",
         "lemma": "כָּלָה",
         "morph": "HVpp3cp",
@@ -138,7 +219,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "to eat",
+        "gloss": "eating",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HR/Vqc",
@@ -154,7 +235,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "and he heard",
+        "gloss": "heard",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HC/Vqw3ms",
@@ -186,7 +267,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -218,7 +299,7 @@
           "existing": "xpr",
           "word": 0
         },
-        "gloss": "the ram's horn",
+        "gloss": "the ram’s horn",
         "language": "he",
         "lemma": "שׁוֹפָר",
         "morph": "HTd/Ncmsa",
@@ -234,7 +315,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "and asked",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -250,7 +331,7 @@
           "existing": "yd3",
           "word": 2
         },
-        "gloss": "why?",
+        "gloss": "Why",
         "language": "he",
         "lemma": "מַדּוּעַ",
         "morph": "HTi",
@@ -266,7 +347,7 @@
           "existing": "qwl",
           "word": 0
         },
-        "gloss": "is the sound of",
+        "gloss": "does with such noise",
         "language": "he",
         "lemma": "קוֹל",
         "morph": "HNcmsc",
@@ -282,7 +363,7 @@
           "existing": "qrh",
           "word": 0
         },
-        "gloss": "the town",
+        "gloss": "the city",
         "language": "he",
         "lemma": "קִרְיָה",
         "morph": "HTd/Ncfsa",
@@ -298,7 +379,7 @@
           "existing": "hmh",
           "word": 0
         },
-        "gloss": "in an uproar",
+        "gloss": "resound",
         "language": "he",
         "lemma": "הָמָה",
         "morph": "HVqrfsa",

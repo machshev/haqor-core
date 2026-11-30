@@ -1,6 +1,83 @@
 {
   "book": 10,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Solomon had",
+        "position": 0
+      },
+      {
+        "gloss": "and two more",
+        "position": 1
+      },
+      {
+        "gloss": "ten",
+        "position": 2
+      },
+      {
+        "gloss": "district governors",
+        "position": 3
+      },
+      {
+        "gloss": "over",
+        "position": 4
+      },
+      {
+        "gloss": "all",
+        "position": 5
+      },
+      {
+        "gloss": "Israel",
+        "position": 6
+      },
+      {
+        "gloss": "They supplied provisions for",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "the king",
+        "position": 9
+      },
+      {
+        "gloss": "and",
+        "position": 10
+      },
+      {
+        "gloss": "his household",
+        "position": 11
+      },
+      {
+        "gloss": "one month",
+        "position": 12
+      },
+      {
+        "gloss": "of the year",
+        "position": 13
+      },
+      {
+        "gloss": "was",
+        "position": 14
+      },
+      {
+        "gloss": "responsible",
+        "position": 15
+      },
+      {
+        "gloss": "Each one",
+        "position": 16
+      },
+      {
+        "gloss": "for supplying provisions",
+        "position": 17
+      }
+    ],
+    "translation": "[Solomon had|0] [ten|2] [district governors|3] [and two more|1] [over|4] [all|5] [Israel|6]. [They supplied provisions for|7] {([object|8])} [the king|9] [and|10] [his household|11]. [Each one|16] [was|14] [responsible|15] [for supplying provisions|17] [one month|12] [of the year|13]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "xelomoh",
           "word": 0
         },
-        "gloss": "and belonged to Solomon",
+        "gloss": "Solomon had",
         "language": "he",
         "lemma": "שְׁלֹמֹה",
         "morph": "HC/R/Np",
@@ -26,7 +103,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "two plus",
+        "gloss": "and two more",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HAcmda",
@@ -58,7 +135,7 @@
           "existing": "n9b",
           "word": 0
         },
-        "gloss": "overseers",
+        "gloss": "district governors",
         "language": "he",
         "lemma": "נָצַב",
         "morph": "HVNrmpa",
@@ -122,7 +199,7 @@
           "existing": "kwl",
           "word": 0
         },
-        "gloss": "and they supplied",
+        "gloss": "They supplied provisions for",
         "language": "he",
         "lemma": "כּוּל",
         "morph": "HC/Vlp3cp",
@@ -138,7 +215,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -170,7 +247,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -186,7 +263,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "household his",
+        "gloss": "his household",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc/Sp3ms",
@@ -202,7 +279,7 @@
           "existing": "7dx",
           "word": 0
         },
-        "gloss": "a month",
+        "gloss": "one month",
         "language": "he",
         "lemma": "חֹדֶשׁ",
         "morph": "HNcmsa",
@@ -218,7 +295,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "in the year",
+        "gloss": "of the year",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HRd/Ncfsa",
@@ -234,7 +311,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it was",
+        "gloss": "was",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -250,7 +327,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "responsible",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -266,7 +343,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "the one",
+        "gloss": "Each one",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HTd/Acmsa",
@@ -282,7 +359,7 @@
           "existing": "kwl",
           "word": 0
         },
-        "gloss": "to supply",
+        "gloss": "for supplying provisions",
         "language": "he",
         "lemma": "כּוּל",
         "morph": "HR/Vlc",

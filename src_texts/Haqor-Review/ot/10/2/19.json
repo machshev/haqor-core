@@ -1,6 +1,107 @@
 {
   "book": 10,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "went",
+        "position": 0
+      },
+      {
+        "gloss": "Bath",
+        "position": 1
+      },
+      {
+        "gloss": "sheba",
+        "position": 2
+      },
+      {
+        "gloss": "to",
+        "position": 3
+      },
+      {
+        "gloss": "King",
+        "position": 4
+      },
+      {
+        "gloss": "Solomon",
+        "position": 5
+      },
+      {
+        "gloss": "to speak",
+        "position": 6
+      },
+      {
+        "gloss": "to him",
+        "position": 7
+      },
+      {
+        "gloss": "about",
+        "position": 8
+      },
+      {
+        "gloss": "Adonijah",
+        "position": 9
+      },
+      {
+        "gloss": "rose",
+        "position": 10
+      },
+      {
+        "gloss": "The king",
+        "position": 11
+      },
+      {
+        "gloss": "to meet her",
+        "position": 12
+      },
+      {
+        "gloss": "and bowed",
+        "position": 13
+      },
+      {
+        "gloss": "to her",
+        "position": 14
+      },
+      {
+        "gloss": "Then he sat",
+        "position": 15
+      },
+      {
+        "gloss": "on",
+        "position": 16
+      },
+      {
+        "gloss": "his throne",
+        "position": 17
+      },
+      {
+        "gloss": "and had placed",
+        "position": 18
+      },
+      {
+        "gloss": "a throne",
+        "position": 19
+      },
+      {
+        "gloss": "for the mother of",
+        "position": 20
+      },
+      {
+        "gloss": "the king",
+        "position": 21
+      },
+      {
+        "gloss": "She sat",
+        "position": 22
+      },
+      {
+        "gloss": "at his right hand",
+        "position": 23
+      }
+    ],
+    "translation": "[Bath|1][sheba|2] [went|0] [to|3] [King|4] [Solomon|5] [to speak|6] [to him|7] [about|8] [Adonijah|9]. [The king|11] [rose|10] [to meet her|12] [and bowed|13] [to her|14]. [Then he sat|15] [on|16] [his throne|17] [and had|18] [a throne|19] [placed|18] [for the mother of|20] [the king|21]. [She sat|22] [at his right hand|23]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,7 +111,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and she went",
+        "gloss": "went",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqw3fs",
@@ -26,7 +127,7 @@
           "existing": "bbat--xaeba3",
           "word": 0
         },
-        "gloss": "Bath-",
+        "gloss": "Bath",
         "language": "he",
         "lemma": "בַּת־שֶׁבַע",
         "morph": "HNp",
@@ -42,7 +143,7 @@
           "existing": "bbat--xaeba3",
           "word": 0
         },
-        "gloss": "-sheba",
+        "gloss": "sheba",
         "language": "he",
         "lemma": "בַּת־שֶׁבַע",
         "morph": "HAcfsa",
@@ -74,7 +175,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king",
+        "gloss": "King",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -138,7 +239,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "about",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -170,7 +271,7 @@
           "existing": "qwm",
           "word": 0
         },
-        "gloss": "and he rose",
+        "gloss": "rose",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HC/Vqw3ms",
@@ -186,7 +287,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king",
+        "gloss": "The king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -218,7 +319,7 @@
           "existing": "x7h",
           "word": 0
         },
-        "gloss": "and he bowed down",
+        "gloss": "and bowed",
         "language": "he",
         "lemma": "שָׁחָה",
         "morph": "HC/Vtw3ms",
@@ -250,7 +351,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "and he sat",
+        "gloss": "Then he sat",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HC/Vqw3ms",
@@ -282,7 +383,7 @@
           "existing": "ks2",
           "word": 0
         },
-        "gloss": "throne his",
+        "gloss": "his throne",
         "language": "he",
         "lemma": "כִּסֵּא",
         "morph": "HNcmsc/Sp3ms",
@@ -298,7 +399,7 @@
           "existing": "cwm",
           "word": 0
         },
-        "gloss": "and he placed",
+        "gloss": "and had placed",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HC/Vqw3ms",
@@ -362,7 +463,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "and she sat",
+        "gloss": "She sat",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HC/Vqw3fs",
@@ -378,7 +479,7 @@
           "existing": "ymn",
           "word": 0
         },
-        "gloss": "to right hand his",
+        "gloss": "at his right hand",
         "language": "he",
         "lemma": "יָמִין",
         "morph": "HR/Ncfsc/Sp3ms",

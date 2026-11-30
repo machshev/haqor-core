@@ -1,6 +1,103 @@
 {
   "book": 10,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "It stood",
+        "position": 0
+      },
+      {
+        "gloss": "on",
+        "position": 1
+      },
+      {
+        "gloss": "and two more",
+        "position": 2
+      },
+      {
+        "gloss": "ten",
+        "position": 3
+      },
+      {
+        "gloss": "oxen",
+        "position": 4
+      },
+      {
+        "gloss": "three",
+        "position": 5
+      },
+      {
+        "gloss": "facing",
+        "position": 6
+      },
+      {
+        "gloss": "north",
+        "position": 7
+      },
+      {
+        "gloss": "three",
+        "position": 8
+      },
+      {
+        "gloss": "facing",
+        "position": 9
+      },
+      {
+        "gloss": "west",
+        "position": 10
+      },
+      {
+        "gloss": "three",
+        "position": 11
+      },
+      {
+        "gloss": "facing",
+        "position": 12
+      },
+      {
+        "gloss": "south",
+        "position": 13
+      },
+      {
+        "gloss": "and three",
+        "position": 14
+      },
+      {
+        "gloss": "facing",
+        "position": 15
+      },
+      {
+        "gloss": "east",
+        "position": 16
+      },
+      {
+        "gloss": "The Sea",
+        "position": 17
+      },
+      {
+        "gloss": "rested on them",
+        "position": 18
+      },
+      {
+        "gloss": "above",
+        "position": 19
+      },
+      {
+        "gloss": "with all",
+        "position": 20
+      },
+      {
+        "gloss": "their hindquarters",
+        "position": 21
+      },
+      {
+        "gloss": "facing inward",
+        "position": 22
+      }
+    ],
+    "translation": "[It stood|0] [on|1] [ten|3] [oxen|4] [and two more|2], [three|5] [facing|6] [north|7], [three|8] [facing|9] [west|10], [three|11] [facing|12] [south|13], [and three|14] [facing|15] [east|16]. [The Sea|17] [rested on them|18] [above|19], [with all|20] [their hindquarters|21] [facing inward|22]."
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "3md",
           "word": 0
         },
-        "gloss": "it was standing",
+        "gloss": "It stood",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HVqrmsa",
@@ -42,7 +139,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "two plus",
+        "gloss": "and two more",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HAcmdc",
@@ -106,7 +203,7 @@
           "existing": "pnh",
           "word": 3
         },
-        "gloss": "were turning",
+        "gloss": "facing",
         "language": "he",
         "lemma": "פָּנָה",
         "morph": "HVqrmpa",
@@ -122,7 +219,7 @@
           "existing": "9pn",
           "word": 0
         },
-        "gloss": "north -ward",
+        "gloss": "north",
         "language": "he",
         "lemma": "צָפוֹן",
         "morph": "HNcfsa/Sd",
@@ -138,7 +235,7 @@
           "existing": "xlx",
           "word": 0
         },
-        "gloss": "and three",
+        "gloss": "three",
         "language": "he",
         "lemma": "שָׁלֹשׁ",
         "morph": "HC/Acmsa",
@@ -154,7 +251,7 @@
           "existing": "pnh",
           "word": 3
         },
-        "gloss": "were turning",
+        "gloss": "facing",
         "language": "he",
         "lemma": "פָּנָה",
         "morph": "HVqrmpa",
@@ -170,7 +267,7 @@
           "existing": "ymm",
           "word": 0
         },
-        "gloss": "west -ward",
+        "gloss": "west",
         "language": "he",
         "lemma": "יָם",
         "morph": "HNcmsa/Sd",
@@ -186,7 +283,7 @@
           "existing": "xlx",
           "word": 0
         },
-        "gloss": "and three",
+        "gloss": "three",
         "language": "he",
         "lemma": "שָׁלֹשׁ",
         "morph": "HC/Acmsa",
@@ -202,7 +299,7 @@
           "existing": "pnh",
           "word": 3
         },
-        "gloss": "were turning",
+        "gloss": "facing",
         "language": "he",
         "lemma": "פָּנָה",
         "morph": "HVqrmpa",
@@ -218,7 +315,7 @@
           "existing": "ngb",
           "word": 0
         },
-        "gloss": "the south towards",
+        "gloss": "south",
         "language": "he",
         "lemma": "נֶגֶב",
         "morph": "HNcmsa/Sd",
@@ -250,7 +347,7 @@
           "existing": "pnh",
           "word": 3
         },
-        "gloss": "were turning",
+        "gloss": "facing",
         "language": "he",
         "lemma": "פָּנָה",
         "morph": "HVqrmpa",
@@ -266,7 +363,7 @@
           "existing": "zr7",
           "word": 0
         },
-        "gloss": "east -ward",
+        "gloss": "east",
         "language": "he",
         "lemma": "מִזְרָח",
         "morph": "HNcmsa/Sd",
@@ -282,7 +379,7 @@
           "existing": "ymm",
           "word": 0
         },
-        "gloss": "and the sea",
+        "gloss": "The Sea",
         "language": "he",
         "lemma": "יָם",
         "morph": "HC/Td/Ncmsa",
@@ -298,7 +395,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "was on them",
+        "gloss": "rested on them",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp3mp",
@@ -314,7 +411,7 @@
           "existing": "3lh",
           "word": 3
         },
-        "gloss": "from to above",
+        "gloss": "above",
         "language": "he",
         "lemma": "מַעַל",
         "morph": "HR/R/D/Sd",
@@ -330,7 +427,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "and all",
+        "gloss": "with all",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/Ncmsc",
@@ -346,7 +443,7 @@
           "existing": "27r",
           "word": 4
         },
-        "gloss": "hindquarters their",
+        "gloss": "their hindquarters",
         "language": "he",
         "lemma": "אָחוֹר",
         "morph": "HNcmpc/Sp3mp",
@@ -362,7 +459,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "were inside towards",
+        "gloss": "facing inward",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsa/Sd",

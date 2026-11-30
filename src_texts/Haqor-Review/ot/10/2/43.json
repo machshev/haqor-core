@@ -1,6 +1,55 @@
 {
   "book": 10,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Why then",
+        "position": 0
+      },
+      {
+        "gloss": "not",
+        "position": 1
+      },
+      {
+        "gloss": "did you keep",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "the oath sworn to",
+        "position": 4
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 5
+      },
+      {
+        "gloss": "and",
+        "position": 6
+      },
+      {
+        "gloss": "the command",
+        "position": 7
+      },
+      {
+        "gloss": "that",
+        "position": 8
+      },
+      {
+        "gloss": "I laid",
+        "position": 9
+      },
+      {
+        "gloss": "on you",
+        "position": 10
+      }
+    ],
+    "translation": "[Why then|0] [did you|2] [not|1] [keep|2] {([object|3])} [the oath sworn to|4] [Yahweh|5] [and|6] [the command|7] [that|8] [I laid|9] [on you|10]?”"
+  },
   "source": "ot",
   "verse": 43,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "yd3",
           "word": 2
         },
-        "gloss": "and why?",
+        "gloss": "Why then",
         "language": "he",
         "lemma": "מַדּוּעַ",
         "morph": "HC/Ti",
@@ -42,7 +91,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "have you kept",
+        "gloss": "did you keep",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HVqp2ms",
@@ -58,7 +107,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +123,7 @@
           "existing": "xb3",
           "word": 4
         },
-        "gloss": "the oath of",
+        "gloss": "the oath sworn to",
         "language": "he",
         "lemma": "שְׁבוּעָה",
         "morph": "HNcfsc",
@@ -106,7 +155,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -138,7 +187,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -154,7 +203,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "I commanded",
+        "gloss": "I laid",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVpp1cs",
@@ -170,7 +219,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "to you",
+        "gloss": "on you",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp2ms",

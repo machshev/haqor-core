@@ -1,6 +1,83 @@
 {
   "book": 10,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "swore",
+        "position": 0
+      },
+      {
+        "gloss": "King",
+        "position": 1
+      },
+      {
+        "gloss": "Solomon",
+        "position": 2
+      },
+      {
+        "gloss": "by Yahweh",
+        "position": 3
+      },
+      {
+        "gloss": "saying",
+        "position": 4
+      },
+      {
+        "gloss": "this",
+        "position": 5
+      },
+      {
+        "gloss": "May do",
+        "position": 6
+      },
+      {
+        "gloss": "to me",
+        "position": 7
+      },
+      {
+        "gloss": "God",
+        "position": 8
+      },
+      {
+        "gloss": "and even",
+        "position": 9
+      },
+      {
+        "gloss": "more",
+        "position": 10
+      },
+      {
+        "gloss": "if",
+        "position": 11
+      },
+      {
+        "gloss": "at the cost of his life",
+        "position": 12
+      },
+      {
+        "gloss": "has not spoken",
+        "position": 13
+      },
+      {
+        "gloss": "Adonijah",
+        "position": 14
+      },
+      {
+        "gloss": "object",
+        "position": 15
+      },
+      {
+        "gloss": "word",
+        "position": 16
+      },
+      {
+        "gloss": "this",
+        "position": 17
+      }
+    ],
+    "translation": "[King|1] [Solomon|2] [swore|0] [by Yahweh|3], [saying|4], “[May|6] [God|8] [do|6] [this|5] [to me|7] [and even|9] [more|10], [if|11] [Adonijah|14] [has not spoken|13] [this|17] {([object|15])} [word|16] [at the cost of his life|12]!"
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "xb3",
           "word": 1
         },
-        "gloss": "and he swore an oath",
+        "gloss": "swore",
         "language": "he",
         "lemma": "שָׁבַע",
         "morph": "HC/VNw3ms",
@@ -26,7 +103,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king",
+        "gloss": "King",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -90,7 +167,7 @@
           "existing": "kh",
           "word": 0
         },
-        "gloss": "thus",
+        "gloss": "this",
         "language": "he",
         "lemma": "כֹּה",
         "morph": "HD",
@@ -106,7 +183,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "may he do",
+        "gloss": "May do",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqj3ms",
@@ -154,7 +231,7 @@
           "existing": "kh",
           "word": 0
         },
-        "gloss": "and thus",
+        "gloss": "and even",
         "language": "he",
         "lemma": "כֹּה",
         "morph": "HC/D",
@@ -170,7 +247,7 @@
           "existing": "ysp",
           "word": 0
         },
-        "gloss": "may he add",
+        "gloss": "more",
         "language": "he",
         "lemma": "יָסַף",
         "morph": "HVhj3ms",
@@ -202,7 +279,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "by own life his",
+        "gloss": "at the cost of his life",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HR/Ncbsc/Sp3ms",
@@ -218,7 +295,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "he has spoken",
+        "gloss": "has not spoken",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpp3ms",
@@ -250,7 +327,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -266,7 +343,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "the word",
+        "gloss": "word",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HTd/Ncmsa",

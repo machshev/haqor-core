@@ -1,6 +1,35 @@
 {
   "book": 10,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He said",
+        "position": 0
+      },
+      {
+        "gloss": "something to say",
+        "position": 1
+      },
+      {
+        "gloss": "I have",
+        "position": 2
+      },
+      {
+        "gloss": "to you",
+        "position": 3
+      },
+      {
+        "gloss": "She said",
+        "position": 4
+      },
+      {
+        "gloss": "Speak",
+        "position": 5
+      }
+    ],
+    "translation": "[He said|0], “[I have|2] [something to say|1] [to you|3].” [She said|4], “[Speak|5].”"
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "He said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -26,7 +55,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "a word",
+        "gloss": "something to say",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmsa",
@@ -42,7 +71,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "belongs to me",
+        "gloss": "I have",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp1cs",
@@ -74,7 +103,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and she said",
+        "gloss": "She said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3fs",
@@ -90,7 +119,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "speak",
+        "gloss": "Speak",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpv2ms",

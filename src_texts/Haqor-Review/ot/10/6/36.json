@@ -1,6 +1,51 @@
 {
   "book": 10,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he built",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the courtyard",
+        "position": 2
+      },
+      {
+        "gloss": "inner",
+        "position": 3
+      },
+      {
+        "gloss": "with three",
+        "position": 4
+      },
+      {
+        "gloss": "rows of",
+        "position": 5
+      },
+      {
+        "gloss": "hewn stone",
+        "position": 6
+      },
+      {
+        "gloss": "and a row of",
+        "position": 7
+      },
+      {
+        "gloss": "beams of",
+        "position": 8
+      },
+      {
+        "gloss": "cedar",
+        "position": 9
+      }
+    ],
+    "translation": "[And he built|0] [the|2] [inner|3] {([object|1])} [courtyard|2] {[with|4]} [three|4] [rows of|5] [hewn stone|6] [and a row of|7] [beams of|8] [cedar|9]."
+  },
   "source": "ot",
   "verse": 36,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "bnh",
           "word": 2
         },
-        "gloss": "and he built",
+        "gloss": "And he built",
         "language": "he",
         "lemma": "בָּנָה",
         "morph": "HC/Vqw3ms",
@@ -26,7 +71,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +87,7 @@
           "existing": "79r",
           "word": 0
         },
-        "gloss": "the court",
+        "gloss": "the courtyard",
         "language": "he",
         "lemma": "חָצֵר",
         "morph": "HTd/Ncbsa",
@@ -74,7 +119,7 @@
           "existing": "xlx",
           "word": 0
         },
-        "gloss": "three",
+        "gloss": "with three",
         "language": "he",
         "lemma": "שָׁלֹשׁ",
         "morph": "HAcmsa",

@@ -1,6 +1,91 @@
 {
   "book": 10,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Now",
+        "position": 0
+      },
+      {
+        "gloss": "as lives",
+        "position": 1
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "who",
+        "position": 3
+      },
+      {
+        "gloss": "has established me",
+        "position": 4
+      },
+      {
+        "gloss": "and seated me",
+        "position": 5
+      },
+      {
+        "gloss": "on",
+        "position": 6
+      },
+      {
+        "gloss": "the throne of",
+        "position": 7
+      },
+      {
+        "gloss": "David",
+        "position": 8
+      },
+      {
+        "gloss": "my father",
+        "position": 9
+      },
+      {
+        "gloss": "and who",
+        "position": 10
+      },
+      {
+        "gloss": "has built",
+        "position": 11
+      },
+      {
+        "gloss": "me",
+        "position": 12
+      },
+      {
+        "gloss": "a dynasty",
+        "position": 13
+      },
+      {
+        "gloss": "as",
+        "position": 14
+      },
+      {
+        "gloss": "he promised",
+        "position": 15
+      },
+      {
+        "gloss": "shall surely",
+        "position": 16
+      },
+      {
+        "gloss": "today",
+        "position": 17
+      },
+      {
+        "gloss": "be put to death",
+        "position": 18
+      },
+      {
+        "gloss": "Adonijah",
+        "position": 19
+      }
+    ],
+    "translation": "[Now|0], [as|1] [Yahweh|2] [lives|1], [who|3] [has established me|4] [and seated me|5] [on|6] [the throne of|7] [David|8] [my father|9], [and who|10] [has built|11] [me|12] [a dynasty|13] [as|14] [he promised|15], [Adonijah|19] [shall surely|16] [be put to death|18] [today|17].”"
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "3nh",
           "word": 0
         },
-        "gloss": "and therefore",
+        "gloss": "Now",
         "language": "he",
         "lemma": "עַתָּה",
         "morph": "HC/D",
@@ -26,7 +111,7 @@
           "existing": "7yh",
           "word": 0
         },
-        "gloss": "by the life",
+        "gloss": "as lives",
         "language": "he",
         "lemma": "חַי",
         "morph": "HAamsa",
@@ -42,7 +127,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "of Yahweh",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -74,7 +159,7 @@
           "existing": "kwn",
           "word": 2
         },
-        "gloss": "he appointed me",
+        "gloss": "has established me",
         "language": "he",
         "lemma": "כּוּן",
         "morph": "HVhp3ms/Sp1cs",
@@ -90,7 +175,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "and he made sit me",
+        "gloss": "and seated me",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HC/Vhw3ms/Sp1cs",
@@ -154,7 +239,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father my",
+        "gloss": "my father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp1cs",
@@ -186,7 +271,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "he has made",
+        "gloss": "has built",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp3ms",
@@ -202,7 +287,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "for me",
+        "gloss": "me",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp1cs",
@@ -218,7 +303,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "a house",
+        "gloss": "a dynasty",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsa",
@@ -234,7 +319,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "just as",
+        "gloss": "as",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HR/Tr",
@@ -250,7 +335,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "he spoke",
+        "gloss": "he promised",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpp3ms",
@@ -266,7 +351,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "shall surely",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -282,7 +367,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "this day",
+        "gloss": "today",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmsa",
@@ -298,7 +383,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "he will be put to death",
+        "gloss": "be put to death",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HVHi3ms",

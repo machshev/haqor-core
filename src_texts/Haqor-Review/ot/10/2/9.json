@@ -1,6 +1,79 @@
 {
   "book": 10,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Now",
+        "position": 0
+      },
+      {
+        "gloss": "not",
+        "position": 1
+      },
+      {
+        "gloss": "do hold him guiltless",
+        "position": 2
+      },
+      {
+        "gloss": "For",
+        "position": 3
+      },
+      {
+        "gloss": "a man",
+        "position": 4
+      },
+      {
+        "gloss": "wise",
+        "position": 5
+      },
+      {
+        "gloss": "you are",
+        "position": 6
+      },
+      {
+        "gloss": "and you know",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "what",
+        "position": 9
+      },
+      {
+        "gloss": "to do",
+        "position": 10
+      },
+      {
+        "gloss": "with him",
+        "position": 11
+      },
+      {
+        "gloss": "Bring down",
+        "position": 12
+      },
+      {
+        "gloss": "object",
+        "position": 13
+      },
+      {
+        "gloss": "his gray head",
+        "position": 14
+      },
+      {
+        "gloss": "in blood",
+        "position": 15
+      },
+      {
+        "gloss": "to the grave",
+        "position": 16
+      }
+    ],
+    "translation": "[Now|0] [do|2] [not|1] [hold him guiltless|2]. [For|3] [you are|6] [a|4] [wise|5] [man|4], [and you know|7] {([object|8])} [what|9] [to do|10] [with him|11]. [Bring|12] {([object|13])} [his gray head|14] [down|12] [in blood|15] [to the grave|16].”"
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "3nh",
           "word": 0
         },
-        "gloss": "and therefore",
+        "gloss": "Now",
         "language": "he",
         "lemma": "עַתָּה",
         "morph": "HC/D",
@@ -26,7 +99,7 @@
           "existing": "2ll",
           "word": 0
         },
-        "gloss": "may not",
+        "gloss": "not",
         "language": "he",
         "lemma": "אַל",
         "morph": "HTn",
@@ -42,7 +115,7 @@
           "existing": "nqh",
           "word": 0
         },
-        "gloss": "you leave unpunished him",
+        "gloss": "do hold him guiltless",
         "language": "he",
         "lemma": "נָקָה",
         "morph": "HVpj2ms/Sp3ms",
@@ -58,7 +131,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -74,7 +147,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "are a man",
+        "gloss": "a man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -106,7 +179,7 @@
           "existing": "2nt",
           "word": 0
         },
-        "gloss": "you",
+        "gloss": "you are",
         "language": "he",
         "lemma": "אַתָּה",
         "morph": "HPp2ms",
@@ -122,7 +195,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "and you will know",
+        "gloss": "and you know",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HC/Vqq2ms",
@@ -138,7 +211,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +227,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that which",
+        "gloss": "what",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -170,7 +243,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "you will do",
+        "gloss": "to do",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqi2ms",
@@ -186,7 +259,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to him",
+        "gloss": "with him",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -202,7 +275,7 @@
           "existing": "yrd",
           "word": 0
         },
-        "gloss": "and you will bring down",
+        "gloss": "Bring down",
         "language": "he",
         "lemma": "יָרַד",
         "morph": "HC/Vhq2ms",
@@ -218,7 +291,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -234,7 +307,7 @@
           "existing": "cyb",
           "word": 0
         },
-        "gloss": "grey hair his",
+        "gloss": "his gray head",
         "language": "he",
         "lemma": "שֵׂיבָה",
         "morph": "HNcfsc/Sp3ms",
@@ -266,7 +339,7 @@
           "existing": "x2l",
           "word": 1
         },
-        "gloss": "Sheol",
+        "gloss": "to the grave",
         "language": "he",
         "lemma": "שְׁאוֹל",
         "morph": "HNp",

@@ -1,6 +1,79 @@
 {
   "book": 10,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "sent",
+        "position": 0
+      },
+      {
+        "gloss": "The king",
+        "position": 1
+      },
+      {
+        "gloss": "and summoned",
+        "position": 2
+      },
+      {
+        "gloss": "Shimei",
+        "position": 3
+      },
+      {
+        "gloss": "and said",
+        "position": 4
+      },
+      {
+        "gloss": "to him",
+        "position": 5
+      },
+      {
+        "gloss": "Build",
+        "position": 6
+      },
+      {
+        "gloss": "yourself",
+        "position": 7
+      },
+      {
+        "gloss": "a house",
+        "position": 8
+      },
+      {
+        "gloss": "in Jerusalem",
+        "position": 9
+      },
+      {
+        "gloss": "and live",
+        "position": 10
+      },
+      {
+        "gloss": "there",
+        "position": 11
+      },
+      {
+        "gloss": "not",
+        "position": 12
+      },
+      {
+        "gloss": "Do go out",
+        "position": 13
+      },
+      {
+        "gloss": "from there",
+        "position": 14
+      },
+      {
+        "gloss": "in one direction",
+        "position": 15
+      },
+      {
+        "gloss": "or another",
+        "position": 16
+      }
+    ],
+    "translation": "[The king|1] [sent|0] [and summoned|2] [Shimei|3] [and said|4] [to him|5], “[Build|6] [yourself|7] [a house|8] [in Jerusalem|9] [and live|10] [there|11]. [Do|13] [not|12] [go out|13] [from there|14] [in one direction|15] [or another|16]."
+  },
   "source": "ot",
   "verse": 36,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "and he sent",
+        "gloss": "sent",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HC/Vqw3ms",
@@ -26,7 +99,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king",
+        "gloss": "The king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -42,7 +115,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "and he summoned",
+        "gloss": "and summoned",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HC/Vqw3ms",
@@ -74,7 +147,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "and said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -106,7 +179,7 @@
           "existing": "bnh",
           "word": 2
         },
-        "gloss": "build",
+        "gloss": "Build",
         "language": "he",
         "lemma": "בָּנָה",
         "morph": "HVqv2ms",
@@ -122,7 +195,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "for yourself",
+        "gloss": "yourself",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2ms",
@@ -170,7 +243,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "and you will dwell",
+        "gloss": "and live",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HC/Vqq2ms",
@@ -202,7 +275,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -218,7 +291,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "you must go out",
+        "gloss": "Do go out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HVqi2ms",
@@ -250,7 +323,7 @@
           "existing": "2yn",
           "word": 2
         },
-        "gloss": "where?",
+        "gloss": "in one direction",
         "language": "he",
         "lemma": "אָן",
         "morph": "HD",
@@ -266,7 +339,7 @@
           "existing": "2yn",
           "word": 2
         },
-        "gloss": "and where?",
+        "gloss": "or another",
         "language": "he",
         "lemma": "אָן",
         "morph": "HC/Ti",

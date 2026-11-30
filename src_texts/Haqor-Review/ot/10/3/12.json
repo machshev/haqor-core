@@ -1,6 +1,83 @@
 {
   "book": 10,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "look",
+        "position": 0
+      },
+      {
+        "gloss": "I have done",
+        "position": 1
+      },
+      {
+        "gloss": "as you asked",
+        "position": 2
+      },
+      {
+        "gloss": "See",
+        "position": 3
+      },
+      {
+        "gloss": "I have given",
+        "position": 4
+      },
+      {
+        "gloss": "you",
+        "position": 5
+      },
+      {
+        "gloss": "a heart",
+        "position": 6
+      },
+      {
+        "gloss": "wise",
+        "position": 7
+      },
+      {
+        "gloss": "and discerning",
+        "position": 8
+      },
+      {
+        "gloss": "so that",
+        "position": 9
+      },
+      {
+        "gloss": "like you",
+        "position": 10
+      },
+      {
+        "gloss": "no",
+        "position": 11
+      },
+      {
+        "gloss": "one has existed",
+        "position": 12
+      },
+      {
+        "gloss": "before you",
+        "position": 13
+      },
+      {
+        "gloss": "after you",
+        "position": 14
+      },
+      {
+        "gloss": "and no",
+        "position": 15
+      },
+      {
+        "gloss": "one will arise",
+        "position": 16
+      },
+      {
+        "gloss": "like you",
+        "position": 17
+      }
+    ],
+    "translation": "[look|0], [I have done|1] [as you asked|2]. [See|3], [I have given|4] [you|5] [a|6] [wise|7] [and discerning|8] [heart|6], [so that|9] [no|11] [one|12] [like you|10] [has existed|12] [before you|13], [and no|15] [one|16] [like you|17] [will arise|16] [after you|14]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "here!",
+        "gloss": "look",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HTm",
@@ -26,7 +103,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "I do",
+        "gloss": "I have done",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp1cs",
@@ -42,7 +119,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "according to words your",
+        "gloss": "as you asked",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HR/Ncmpc/Sp2ms",
@@ -58,7 +135,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "here!",
+        "gloss": "See",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HTm",
@@ -74,7 +151,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "I give",
+        "gloss": "I have given",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqp1cs",
@@ -90,7 +167,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to you",
+        "gloss": "you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2ms",
@@ -138,7 +215,7 @@
           "existing": "byn",
           "word": 1
         },
-        "gloss": "and understanding",
+        "gloss": "and discerning",
         "language": "he",
         "lemma": "בִּין",
         "morph": "HC/VNrmsa",
@@ -154,7 +231,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "so that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -186,7 +263,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "no",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -202,7 +279,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "anyone has been",
+        "gloss": "one has existed",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3ms",
@@ -234,7 +311,7 @@
           "existing": "27r",
           "word": 0
         },
-        "gloss": "and after you",
+        "gloss": "after you",
         "language": "he",
         "lemma": "אַחַר",
         "morph": "HC/R/Sp2ms",
@@ -250,7 +327,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "and no",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -266,7 +343,7 @@
           "existing": "qwm",
           "word": 0
         },
-        "gloss": "anyone will arise",
+        "gloss": "one will arise",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HVqi3ms",

@@ -1,6 +1,91 @@
 {
   "book": 10,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He made",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the pillars",
+        "position": 2
+      },
+      {
+        "gloss": "and two",
+        "position": 3
+      },
+      {
+        "gloss": "rows",
+        "position": 4
+      },
+      {
+        "gloss": "all around",
+        "position": 5
+      },
+      {
+        "gloss": "on",
+        "position": 6
+      },
+      {
+        "gloss": "lattice",
+        "position": 7
+      },
+      {
+        "gloss": "one",
+        "position": 8
+      },
+      {
+        "gloss": "to cover",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "the capitals",
+        "position": 11
+      },
+      {
+        "gloss": "that",
+        "position": 12
+      },
+      {
+        "gloss": "were",
+        "position": 13
+      },
+      {
+        "gloss": "at the top of",
+        "position": 14
+      },
+      {
+        "gloss": "the pomegranates",
+        "position": 15
+      },
+      {
+        "gloss": "the same",
+        "position": 16
+      },
+      {
+        "gloss": "He did",
+        "position": 17
+      },
+      {
+        "gloss": "for the capital",
+        "position": 18
+      },
+      {
+        "gloss": "second",
+        "position": 19
+      }
+    ],
+    "translation": "[He made|0] {([object|1])} [the pillars|2] [and two|3] [rows|4] [all around|5] [on|6] [one|8] [lattice|7], [to cover|9] {([object|10])} [the capitals|11] [that|12] [were|13] [at the top of|14] [the pomegranates|15]. [He did|17] [the same|16] [for the|18] [second|19] [capital|18]."
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and he made",
+        "gloss": "He made",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqw3ms",
@@ -26,7 +111,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +175,7 @@
           "existing": "sbb",
           "word": 0
         },
-        "gloss": "were all around",
+        "gloss": "all around",
         "language": "he",
         "lemma": "סָבִיב",
         "morph": "HNcbsa",
@@ -124,7 +209,7 @@
           },
           "word": 1
         },
-        "gloss": "the network",
+        "gloss": "lattice",
         "language": "he",
         "lemma": "שְׂבָכָה",
         "morph": "HTd/Ncfsa",
@@ -172,7 +257,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -204,7 +289,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -220,7 +305,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "were on",
+        "gloss": "were",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -236,7 +321,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "the top of",
+        "gloss": "at the top of",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HNcmsc",
@@ -268,7 +353,7 @@
           "existing": "kwn",
           "word": 0
         },
-        "gloss": "and thus",
+        "gloss": "the same",
         "language": "he",
         "lemma": "כֵּן",
         "morph": "HC/Tm",
@@ -284,7 +369,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "he did",
+        "gloss": "He did",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp3ms",

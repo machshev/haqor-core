@@ -1,6 +1,47 @@
 {
   "book": 10,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "said",
+        "position": 0
+      },
+      {
+        "gloss": "The king",
+        "position": 1
+      },
+      {
+        "gloss": "Bring",
+        "position": 2
+      },
+      {
+        "gloss": "me",
+        "position": 3
+      },
+      {
+        "gloss": "a sword",
+        "position": 4
+      },
+      {
+        "gloss": "They brought",
+        "position": 5
+      },
+      {
+        "gloss": "the sword",
+        "position": 6
+      },
+      {
+        "gloss": "before",
+        "position": 7
+      },
+      {
+        "gloss": "the king",
+        "position": 8
+      }
+    ],
+    "translation": "[The king|1] [said|0], “[Bring|2] [me|3] [a sword|4].” [They brought|5] [the sword|6] [before|7] [the king|8]."
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -26,7 +67,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king",
+        "gloss": "The king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -42,7 +83,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "take",
+        "gloss": "Bring",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVqv2mp",
@@ -58,7 +99,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "for me",
+        "gloss": "me",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp1cs",
@@ -90,7 +131,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and they brought",
+        "gloss": "They brought",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vhw3mp",

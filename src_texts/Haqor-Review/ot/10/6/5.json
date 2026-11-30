@@ -1,6 +1,71 @@
 {
   "book": 10,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He built",
+        "position": 0
+      },
+      {
+        "gloss": "against",
+        "position": 1
+      },
+      {
+        "gloss": "the wall",
+        "position": 2
+      },
+      {
+        "gloss": "of the house",
+        "position": 3
+      },
+      {
+        "gloss": "an annex",
+        "position": 4
+      },
+      {
+        "gloss": "all around",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "the walls of",
+        "position": 7
+      },
+      {
+        "gloss": "the house",
+        "position": 8
+      },
+      {
+        "gloss": "that surrounded",
+        "position": 9
+      },
+      {
+        "gloss": "the main hall",
+        "position": 10
+      },
+      {
+        "gloss": "and the inner sanctuary",
+        "position": 11
+      },
+      {
+        "gloss": "He made",
+        "position": 12
+      },
+      {
+        "gloss": "side chambers",
+        "position": 13
+      },
+      {
+        "gloss": "all around",
+        "position": 14
+      }
+    ],
+    "translation": "[He built|0] [an annex|4] [all around|5] [the wall|2] [of the house|3], [against|1] {([object|6])} [the walls of|7] [the house|8] [that surrounded|9] [the main hall|10] [and the inner sanctuary|11]. [He made|12] [side chambers|13] [all around|14]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "bnh",
           "word": 2
         },
-        "gloss": "and he built",
+        "gloss": "He built",
         "language": "he",
         "lemma": "בָּנָה",
         "morph": "HC/Vqw3ms",
@@ -26,7 +91,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "against",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -42,7 +107,7 @@
           "existing": "qyr",
           "word": 0
         },
-        "gloss": "the wall of",
+        "gloss": "the wall",
         "language": "he",
         "lemma": "קִיר",
         "morph": "HNcmsc",
@@ -58,7 +123,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "the house",
+        "gloss": "of the house",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HTd/Ncmsa",
@@ -74,7 +139,7 @@
           "existing": "y93",
           "word": 1
         },
-        "gloss": "an extension",
+        "gloss": "an annex",
         "language": "he",
         "lemma": "יָצִיעַ",
         "morph": "HNcmsa",
@@ -106,7 +171,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +219,7 @@
           "existing": "sbb",
           "word": 0
         },
-        "gloss": "around",
+        "gloss": "that surrounded",
         "language": "he",
         "lemma": "סָבִיב",
         "morph": "HNcbsa",
@@ -170,7 +235,7 @@
           "existing": "hykl",
           "word": 0
         },
-        "gloss": "the temple",
+        "gloss": "the main hall",
         "language": "he",
         "lemma": "הֵיכָל",
         "morph": "HRd/Ncmsa",
@@ -186,7 +251,7 @@
           "existing": "dbr",
           "word": 4
         },
-        "gloss": "and the innermost room",
+        "gloss": "and the inner sanctuary",
         "language": "he",
         "lemma": "דְּבִיר",
         "morph": "HC/Rd/Ncmsa",
@@ -202,7 +267,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and he made",
+        "gloss": "He made",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqw3ms",
@@ -218,7 +283,7 @@
           "existing": "9l3",
           "word": 0
         },
-        "gloss": "side-chambers",
+        "gloss": "side chambers",
         "language": "he",
         "lemma": "צֵלָע",
         "morph": "HNcbpa",

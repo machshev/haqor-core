@@ -1,6 +1,63 @@
 {
   "book": 10,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Now",
+        "position": 0
+      },
+      {
+        "gloss": "favor",
+        "position": 1
+      },
+      {
+        "gloss": "one",
+        "position": 2
+      },
+      {
+        "gloss": "I",
+        "position": 3
+      },
+      {
+        "gloss": "ask",
+        "position": 4
+      },
+      {
+        "gloss": "of you",
+        "position": 5
+      },
+      {
+        "gloss": "Do not",
+        "position": 6
+      },
+      {
+        "gloss": "turn away",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "me",
+        "position": 9
+      },
+      {
+        "gloss": "She said",
+        "position": 10
+      },
+      {
+        "gloss": "to him",
+        "position": 11
+      },
+      {
+        "gloss": "Speak",
+        "position": 12
+      }
+    ],
+    "translation": "[Now|0] [I|3] [ask|4] [one|2] [favor|1] [of you|5]. [Do not|6] [turn|7] {([object|8])} [me|9] [away|7].” [She said|10] [to him|11], “[Speak|12].”"
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "3nh",
           "word": 0
         },
-        "gloss": "and now",
+        "gloss": "Now",
         "language": "he",
         "lemma": "עַתָּה",
         "morph": "HC/D",
@@ -26,7 +83,7 @@
           "existing": "x2l",
           "word": 2
         },
-        "gloss": "a petition",
+        "gloss": "favor",
         "language": "he",
         "lemma": "שְׁאֵלָה",
         "morph": "HNcfsa",
@@ -74,7 +131,7 @@
           "existing": "x2l",
           "word": 0
         },
-        "gloss": "am asking",
+        "gloss": "ask",
         "language": "he",
         "lemma": "שָׁאַל",
         "morph": "HVqrmsa",
@@ -90,7 +147,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "from with you",
+        "gloss": "of you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR/R/Sp2fs",
@@ -106,7 +163,7 @@
           "existing": "2ll",
           "word": 0
         },
-        "gloss": "may not",
+        "gloss": "Do not",
         "language": "he",
         "lemma": "אַל",
         "morph": "HTn",
@@ -122,7 +179,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "you turn away",
+        "gloss": "turn away",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HVhj2fs",
@@ -138,7 +195,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +211,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "face my",
+        "gloss": "me",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HNcbpc/Sp1cs",
@@ -170,7 +227,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and she said",
+        "gloss": "She said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3fs",
@@ -202,7 +259,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "speak",
+        "gloss": "Speak",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpv2ms",

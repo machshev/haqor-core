@@ -1,6 +1,95 @@
 {
   "book": 10,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He erected",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the pillars",
+        "position": 2
+      },
+      {
+        "gloss": "at the porch of",
+        "position": 3
+      },
+      {
+        "gloss": "the temple",
+        "position": 4
+      },
+      {
+        "gloss": "He set up",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "the pillar",
+        "position": 7
+      },
+      {
+        "gloss": "right-hand",
+        "position": 8
+      },
+      {
+        "gloss": "and called",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "it",
+        "position": 11
+      },
+      {
+        "gloss": "Jachin",
+        "position": 12
+      },
+      {
+        "gloss": "He set up",
+        "position": 13
+      },
+      {
+        "gloss": "object",
+        "position": 14
+      },
+      {
+        "gloss": "the pillar",
+        "position": 15
+      },
+      {
+        "gloss": "left-hand",
+        "position": 16
+      },
+      {
+        "gloss": "and called",
+        "position": 17
+      },
+      {
+        "gloss": "object",
+        "position": 18
+      },
+      {
+        "gloss": "it",
+        "position": 19
+      },
+      {
+        "gloss": "Boaz",
+        "position": 20
+      }
+    ],
+    "translation": "[He erected|0] {([object|1])} [the pillars|2] [at the porch of|3] [the temple|4]. [He set up|5] {([object|6])} [the|7] [right-hand|8] [pillar|7] [and called|9] {([object|10])} [it|11] [Jachin|12]. [He set up|13] {([object|14])} [the|15] [left-hand|16] [pillar|15] [and called|17] {([object|18])} [it|19] [Boaz|20]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "qwm",
           "word": 0
         },
-        "gloss": "and he set up",
+        "gloss": "He erected",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HC/Vhw3ms",
@@ -26,7 +115,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +147,7 @@
           "existing": "2wl",
           "word": 1
         },
-        "gloss": "of the porch of",
+        "gloss": "at the porch of",
         "language": "he",
         "lemma": "אוּלָם",
         "morph": "HR/Ncmsc",
@@ -90,7 +179,7 @@
           "existing": "qwm",
           "word": 0
         },
-        "gloss": "and he set up",
+        "gloss": "He set up",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HC/Vhw3ms",
@@ -106,7 +195,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +227,7 @@
           "existing": "ymn",
           "word": 1
         },
-        "gloss": "south",
+        "gloss": "right-hand",
         "language": "he",
         "lemma": "יְמָנִי",
         "morph": "HTd/Aamsa",
@@ -154,7 +243,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "and he called",
+        "gloss": "and called",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HC/Vqw3ms",
@@ -170,7 +259,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -186,7 +275,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "name its",
+        "gloss": "it",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HNcmsc/Sp3ms",
@@ -202,7 +291,7 @@
           "existing": "yaakiyn",
           "word": 0
         },
-        "gloss": "Jakin",
+        "gloss": "Jachin",
         "language": "he",
         "lemma": "יָכִין",
         "morph": "HNp",
@@ -218,7 +307,7 @@
           "existing": "qwm",
           "word": 0
         },
-        "gloss": "and he set up",
+        "gloss": "He set up",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HC/Vhw3ms",
@@ -234,7 +323,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -266,7 +355,7 @@
           "existing": "cm2l",
           "word": 2
         },
-        "gloss": "north",
+        "gloss": "left-hand",
         "language": "he",
         "lemma": "שְׂמָאלִי",
         "morph": "HTd/Aamsa",
@@ -282,7 +371,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "and he called",
+        "gloss": "and called",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HC/Vqw3ms",
@@ -298,7 +387,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -314,7 +403,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "name its",
+        "gloss": "it",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HNcmsc/Sp3ms",

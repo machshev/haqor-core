@@ -1,6 +1,87 @@
 {
   "book": 10,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "said",
+        "position": 0
+      },
+      {
+        "gloss": "to him",
+        "position": 1
+      },
+      {
+        "gloss": "The king",
+        "position": 2
+      },
+      {
+        "gloss": "Do",
+        "position": 3
+      },
+      {
+        "gloss": "as",
+        "position": 4
+      },
+      {
+        "gloss": "he says",
+        "position": 5
+      },
+      {
+        "gloss": "Strike",
+        "position": 6
+      },
+      {
+        "gloss": "him down",
+        "position": 7
+      },
+      {
+        "gloss": "and bury him",
+        "position": 8
+      },
+      {
+        "gloss": "and clear away",
+        "position": 9
+      },
+      {
+        "gloss": "the blood",
+        "position": 10
+      },
+      {
+        "gloss": "without cause",
+        "position": 11
+      },
+      {
+        "gloss": "that",
+        "position": 12
+      },
+      {
+        "gloss": "shed",
+        "position": 13
+      },
+      {
+        "gloss": "Joab",
+        "position": 14
+      },
+      {
+        "gloss": "from me",
+        "position": 15
+      },
+      {
+        "gloss": "and from",
+        "position": 16
+      },
+      {
+        "gloss": "the house of",
+        "position": 17
+      },
+      {
+        "gloss": "my father",
+        "position": 18
+      }
+    ],
+    "translation": "[The king|2] [said|0] [to him|1], “[Do|3] [as|4] [he says|5]. [Strike|6] [him down|7] [and bury him|8], [and clear away|9] [from me|15] [and from|16] [the house of|17] [my father|18] [the blood|10] [that|12] [Joab|14] [shed|13] [without cause|11]."
+  },
   "source": "ot",
   "verse": 31,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -42,7 +123,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king",
+        "gloss": "The king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -58,7 +139,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "do",
+        "gloss": "Do",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqv2ms",
@@ -74,7 +155,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "just as",
+        "gloss": "as",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HR/Tr",
@@ -90,7 +171,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "he has spoken",
+        "gloss": "he says",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpp3ms",
@@ -106,7 +187,7 @@
           "existing": "pg3",
           "word": 0
         },
-        "gloss": "and fall",
+        "gloss": "Strike",
         "language": "he",
         "lemma": "פָּגַע",
         "morph": "HC/Vqv2ms",
@@ -122,7 +203,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "on him",
+        "gloss": "him down",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3ms",
@@ -138,7 +219,7 @@
           "existing": "qbr",
           "word": 0
         },
-        "gloss": "and you will bury him",
+        "gloss": "and bury him",
         "language": "he",
         "lemma": "קָבַר",
         "morph": "HC/Vqq2ms/Sp3ms",
@@ -154,7 +235,7 @@
           "existing": "swr",
           "word": 0
         },
-        "gloss": "and you will remove",
+        "gloss": "and clear away",
         "language": "he",
         "lemma": "סוּר",
         "morph": "HC/Vhq2ms",
@@ -170,7 +251,7 @@
           "existing": "dm",
           "word": 0
         },
-        "gloss": "blood of",
+        "gloss": "the blood",
         "language": "he",
         "lemma": "דָּם",
         "morph": "HNcmpc",
@@ -202,7 +283,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -218,7 +299,7 @@
           "existing": "xpk",
           "word": 0
         },
-        "gloss": "he has shed",
+        "gloss": "shed",
         "language": "he",
         "lemma": "שָׁפַךְ",
         "morph": "HVqp3ms",
@@ -250,7 +331,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "from on me",
+        "gloss": "from me",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/R/Sp1cs",
@@ -266,7 +347,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "and from on",
+        "gloss": "and from",
         "language": "he",
         "lemma": "עַל",
         "morph": "HC/R/R",
@@ -298,7 +379,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father my",
+        "gloss": "my father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp1cs",

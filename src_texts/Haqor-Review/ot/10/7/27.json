@@ -1,6 +1,75 @@
 {
   "book": 10,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He made",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "stands",
+        "position": 2
+      },
+      {
+        "gloss": "ten",
+        "position": 3
+      },
+      {
+        "gloss": "bronze",
+        "position": 4
+      },
+      {
+        "gloss": "four",
+        "position": 5
+      },
+      {
+        "gloss": "cubits",
+        "position": 6
+      },
+      {
+        "gloss": "was long",
+        "position": 7
+      },
+      {
+        "gloss": "stand",
+        "position": 8
+      },
+      {
+        "gloss": "Each",
+        "position": 9
+      },
+      {
+        "gloss": "four",
+        "position": 10
+      },
+      {
+        "gloss": "cubits",
+        "position": 11
+      },
+      {
+        "gloss": "wide",
+        "position": 12
+      },
+      {
+        "gloss": "and three",
+        "position": 13
+      },
+      {
+        "gloss": "cubits",
+        "position": 14
+      },
+      {
+        "gloss": "high",
+        "position": 15
+      }
+    ],
+    "translation": "[He made|0] [ten|3] [bronze|4] {([object|1])} [stands|2]. [Each|9] [stand|8] [was|7] [four|5] [cubits|6] [long|7], [four|10] [cubits|11] [wide|12], [and three|13] [cubits|14] [high|15]."
+  },
   "source": "ot",
   "verse": 27,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and he made",
+        "gloss": "He made",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqw3ms",
@@ -26,7 +95,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +111,7 @@
           "existing": "kwn",
           "word": 4
         },
-        "gloss": "the stands",
+        "gloss": "stands",
         "language": "he",
         "lemma": "מְכוֹנָה",
         "morph": "HTd/Ncfpa",
@@ -90,7 +159,7 @@
           "existing": "rb3",
           "word": 0
         },
-        "gloss": "was four",
+        "gloss": "four",
         "language": "he",
         "lemma": "אַרְבַּע",
         "morph": "HAcfsa",
@@ -106,7 +175,7 @@
           "existing": "2mm",
           "word": 0
         },
-        "gloss": "by the cubit",
+        "gloss": "cubits",
         "language": "he",
         "lemma": "אַמָּה",
         "morph": "HRd/Ncfsa",
@@ -122,7 +191,7 @@
           "existing": "2rk",
           "word": 0
         },
-        "gloss": "the length of",
+        "gloss": "was long",
         "language": "he",
         "lemma": "אֹרֶךְ",
         "morph": "HNcmsc",
@@ -138,7 +207,7 @@
           "existing": "kwn",
           "word": 4
         },
-        "gloss": "the stand",
+        "gloss": "stand",
         "language": "he",
         "lemma": "מְכוֹנָה",
         "morph": "HTd/Ncfsa",
@@ -154,7 +223,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "one",
+        "gloss": "Each",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HTd/Acfsa",
@@ -170,7 +239,7 @@
           "existing": "rb3",
           "word": 0
         },
-        "gloss": "and was four",
+        "gloss": "four",
         "language": "he",
         "lemma": "אַרְבַּע",
         "morph": "HC/Acfsa",
@@ -186,7 +255,7 @@
           "existing": "2mm",
           "word": 0
         },
-        "gloss": "by the cubit",
+        "gloss": "cubits",
         "language": "he",
         "lemma": "אַמָּה",
         "morph": "HRd/Ncfsa",
@@ -202,7 +271,7 @@
           "existing": "r7b",
           "word": 0
         },
-        "gloss": "breadth its",
+        "gloss": "wide",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HNcmsc/Sp3fs",
@@ -218,7 +287,7 @@
           "existing": "xlx",
           "word": 0
         },
-        "gloss": "and was three",
+        "gloss": "and three",
         "language": "he",
         "lemma": "שָׁלֹשׁ",
         "morph": "HC/Acfsa",
@@ -234,7 +303,7 @@
           "existing": "2mm",
           "word": 0
         },
-        "gloss": "by the cubit",
+        "gloss": "cubits",
         "language": "he",
         "lemma": "אַמָּה",
         "morph": "HRd/Ncfsa",
@@ -250,7 +319,7 @@
           "existing": "qwm",
           "word": 2
         },
-        "gloss": "height its",
+        "gloss": "high",
         "language": "he",
         "lemma": "קוֹמָה",
         "morph": "HNcfsc/Sp3fs",

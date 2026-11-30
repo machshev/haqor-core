@@ -1,6 +1,59 @@
 {
   "book": 10,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Look",
+        "position": 0
+      },
+      {
+        "gloss": "still",
+        "position": 1
+      },
+      {
+        "gloss": "while you are speaking",
+        "position": 2
+      },
+      {
+        "gloss": "there",
+        "position": 3
+      },
+      {
+        "gloss": "with",
+        "position": 4
+      },
+      {
+        "gloss": "the king",
+        "position": 5
+      },
+      {
+        "gloss": "I",
+        "position": 6
+      },
+      {
+        "gloss": "will come in",
+        "position": 7
+      },
+      {
+        "gloss": "after you",
+        "position": 8
+      },
+      {
+        "gloss": "and confirm",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "your words",
+        "position": 11
+      }
+    ],
+    "translation": "[Look|0], [while you are|2] [still|1] [speaking|2] [there|3] [with|4] [the king|5], [I|6] [will come in|7] [after you|8] [and confirm|9] {([object|10])} [your words|11].”"
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "there!",
+        "gloss": "Look",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HTm",
@@ -26,7 +79,7 @@
           "existing": "3wd",
           "word": 0
         },
-        "gloss": "still you",
+        "gloss": "still",
         "language": "he",
         "lemma": "עוֹד",
         "morph": "HD/Sp2fs",
@@ -42,7 +95,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "are speaking",
+        "gloss": "while you are speaking",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVprfsa",
@@ -106,7 +159,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "and I",
+        "gloss": "I",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HC/Pp1cs",
@@ -122,7 +175,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "I will come",
+        "gloss": "will come in",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqi1cs",
@@ -154,7 +207,7 @@
           "existing": "ml2",
           "word": 0
         },
-        "gloss": "and I will confirm",
+        "gloss": "and confirm",
         "language": "he",
         "lemma": "מָלֵא",
         "morph": "HC/Vpq1cs",
@@ -170,7 +223,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -186,7 +239,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "words your",
+        "gloss": "your words",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmpc/Sp2fs",

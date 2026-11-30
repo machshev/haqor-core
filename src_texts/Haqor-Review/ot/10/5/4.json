@@ -1,6 +1,87 @@
 {
   "book": 10,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "he",
+        "position": 1
+      },
+      {
+        "gloss": "ruled",
+        "position": 2
+      },
+      {
+        "gloss": "over all the territory",
+        "position": 3
+      },
+      {
+        "gloss": "west of",
+        "position": 4
+      },
+      {
+        "gloss": "the Euphrates",
+        "position": 5
+      },
+      {
+        "gloss": "from Tiphsah",
+        "position": 6
+      },
+      {
+        "gloss": "to",
+        "position": 7
+      },
+      {
+        "gloss": "Gaza",
+        "position": 8
+      },
+      {
+        "gloss": "over all",
+        "position": 9
+      },
+      {
+        "gloss": "the kings",
+        "position": 10
+      },
+      {
+        "gloss": "west of",
+        "position": 11
+      },
+      {
+        "gloss": "the river",
+        "position": 12
+      },
+      {
+        "gloss": "Peace",
+        "position": 13
+      },
+      {
+        "gloss": "was",
+        "position": 14
+      },
+      {
+        "gloss": "his",
+        "position": 15
+      },
+      {
+        "gloss": "on every",
+        "position": 16
+      },
+      {
+        "gloss": "side",
+        "position": 17
+      },
+      {
+        "gloss": "around him",
+        "position": 18
+      }
+    ],
+    "translation": "[For|0] [he|1] [ruled|2] [over all the territory|3] [west of|4] [the Euphrates|5], [from Tiphsah|6] [to|7] [Gaza|8], [over all|9] [the kings|10] [west of|11] [the river|12]. [Peace|13] [was|14] [his|15] [on every|16] [side|17] [around him|18]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -42,7 +123,7 @@
           "existing": "rdh",
           "word": 0
         },
-        "gloss": "was ruling",
+        "gloss": "ruled",
         "language": "he",
         "lemma": "רָדָה",
         "morph": "HVqrmsa",
@@ -58,7 +139,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "over all",
+        "gloss": "over all the territory",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -74,7 +155,7 @@
           "existing": "3br",
           "word": 1
         },
-        "gloss": "the other side of",
+        "gloss": "west of",
         "language": "he",
         "lemma": "עֵבֶר",
         "morph": "HNcmsc",
@@ -90,7 +171,7 @@
           "existing": "nhr",
           "word": 0
         },
-        "gloss": "the River",
+        "gloss": "the Euphrates",
         "language": "he",
         "lemma": "נָהָר",
         "morph": "HTd/Ncmsa",
@@ -124,7 +205,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "and to",
+        "gloss": "to",
         "language": "he",
         "lemma": "עַד",
         "morph": "HC/R",
@@ -173,7 +254,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the kings of",
+        "gloss": "the kings",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HNcmpc",
@@ -189,7 +270,7 @@
           "existing": "3br",
           "word": 1
         },
-        "gloss": "the other side of",
+        "gloss": "west of",
         "language": "he",
         "lemma": "עֵבֶר",
         "morph": "HNcmsc",
@@ -205,7 +286,7 @@
           "existing": "nhr",
           "word": 0
         },
-        "gloss": "the River",
+        "gloss": "the river",
         "language": "he",
         "lemma": "נָהָר",
         "morph": "HTd/Ncmsa",
@@ -221,7 +302,7 @@
           "existing": "xlm",
           "word": 0
         },
-        "gloss": "and peace",
+        "gloss": "Peace",
         "language": "he",
         "lemma": "שָׁלוֹם",
         "morph": "HC/Ncmsa",
@@ -237,7 +318,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it belonged",
+        "gloss": "was",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3ms",
@@ -253,7 +334,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to him",
+        "gloss": "his",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -269,7 +350,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "from all",
+        "gloss": "on every",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -285,7 +366,7 @@
           "existing": "3br",
           "word": 1
         },
-        "gloss": "sides his",
+        "gloss": "side",
         "language": "he",
         "lemma": "עֵבֶר",
         "morph": "HNcmpc/Sp3ms",
@@ -301,7 +382,7 @@
           "existing": "sbb",
           "word": 0
         },
-        "gloss": "from round about",
+        "gloss": "around him",
         "language": "he",
         "lemma": "סָבִיב",
         "morph": "HR/Ncbsa",

@@ -1,6 +1,87 @@
 {
   "book": 10,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "sent word",
+        "position": 0
+      },
+      {
+        "gloss": "Hiram",
+        "position": 1
+      },
+      {
+        "gloss": "to",
+        "position": 2
+      },
+      {
+        "gloss": "Solomon",
+        "position": 3
+      },
+      {
+        "gloss": "saying",
+        "position": 4
+      },
+      {
+        "gloss": "I have heard",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "what",
+        "position": 7
+      },
+      {
+        "gloss": "you sent",
+        "position": 8
+      },
+      {
+        "gloss": "to me",
+        "position": 9
+      },
+      {
+        "gloss": "I",
+        "position": 10
+      },
+      {
+        "gloss": "will do",
+        "position": 11
+      },
+      {
+        "gloss": "object",
+        "position": 12
+      },
+      {
+        "gloss": "all",
+        "position": 13
+      },
+      {
+        "gloss": "you desire",
+        "position": 14
+      },
+      {
+        "gloss": "concerning the timber of",
+        "position": 15
+      },
+      {
+        "gloss": "cedar",
+        "position": 16
+      },
+      {
+        "gloss": "and the timber of",
+        "position": 17
+      },
+      {
+        "gloss": "cypress",
+        "position": 18
+      }
+    ],
+    "translation": "[Hiram|1] [sent word|0] [to|2] [Solomon|3], [saying|4], “[I have heard|5] {([object|6])} [what|7] [you sent|8] [to me|9]. [I|10] [will do|11] {([object|12])} [all|13] [you desire|14] [concerning the timber of|15] [cedar|16] [and the timber of|17] [cypress|18]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "and he sent",
+        "gloss": "sent word",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HC/Vqw3ms",
@@ -107,7 +188,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -123,7 +204,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that which",
+        "gloss": "what",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -187,7 +268,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "I will do",
+        "gloss": "will do",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqi1cs",
@@ -203,7 +284,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -235,7 +316,7 @@
           "existing": "7p9",
           "word": 1
         },
-        "gloss": "desire your",
+        "gloss": "you desire",
         "language": "he",
         "lemma": "חֵפֶץ",
         "morph": "HNcmsc/Sp2ms",
@@ -251,7 +332,7 @@
           "existing": "39h",
           "word": 0
         },
-        "gloss": "in wood of",
+        "gloss": "concerning the timber of",
         "language": "he",
         "lemma": "עֵץ",
         "morph": "HR/Ncmpc",
@@ -283,7 +364,7 @@
           "existing": "39h",
           "word": 0
         },
-        "gloss": "and in wood of",
+        "gloss": "and the timber of",
         "language": "he",
         "lemma": "עֵץ",
         "morph": "HC/R/Ncmpc",

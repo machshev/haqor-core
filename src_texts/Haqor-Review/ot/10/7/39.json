@@ -1,6 +1,99 @@
 {
   "book": 10,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He placed",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the stands",
+        "position": 2
+      },
+      {
+        "gloss": "five",
+        "position": 3
+      },
+      {
+        "gloss": "on",
+        "position": 4
+      },
+      {
+        "gloss": "the side of",
+        "position": 5
+      },
+      {
+        "gloss": "the house",
+        "position": 6
+      },
+      {
+        "gloss": "right",
+        "position": 7
+      },
+      {
+        "gloss": "and five",
+        "position": 8
+      },
+      {
+        "gloss": "on",
+        "position": 9
+      },
+      {
+        "gloss": "the side of",
+        "position": 10
+      },
+      {
+        "gloss": "the house",
+        "position": 11
+      },
+      {
+        "gloss": "left",
+        "position": 12
+      },
+      {
+        "gloss": "And",
+        "position": 13
+      },
+      {
+        "gloss": "the Sea",
+        "position": 14
+      },
+      {
+        "gloss": "he set",
+        "position": 15
+      },
+      {
+        "gloss": "on the side of",
+        "position": 16
+      },
+      {
+        "gloss": "the house",
+        "position": 17
+      },
+      {
+        "gloss": "right",
+        "position": 18
+      },
+      {
+        "gloss": "eastward",
+        "position": 19
+      },
+      {
+        "gloss": "toward",
+        "position": 20
+      },
+      {
+        "gloss": "the south",
+        "position": 21
+      }
+    ],
+    "translation": "[He placed|0] {([object|1])} [the stands|2], [five|3] [on|4] [the|5] [right|7] [side of|5] [the house|6] [and five|8] [on|9] [the|10] [left|12] [side of|10] [the house|11]. [And|13] [he set|15] [the Sea|14] [on the|16] [right|18] [side of|16] [the house|17], [eastward|19] [toward|20] [the south|21]."
+  },
   "source": "ot",
   "verse": 39,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and he put",
+        "gloss": "He placed",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqw3ms",
@@ -26,7 +119,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +215,7 @@
           "existing": "ymn",
           "word": 0
         },
-        "gloss": "from the south",
+        "gloss": "right",
         "language": "he",
         "lemma": "יָמִין",
         "morph": "HR/Ncfsa",
@@ -202,7 +295,7 @@
           "existing": "cm2l",
           "word": 0
         },
-        "gloss": "from left its",
+        "gloss": "left",
         "language": "he",
         "lemma": "שְׂמֹאל",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -218,7 +311,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "And",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -234,7 +327,7 @@
           "existing": "ymm",
           "word": 0
         },
-        "gloss": "the sea",
+        "gloss": "the Sea",
         "language": "he",
         "lemma": "יָם",
         "morph": "HTd/Ncmsa",
@@ -250,7 +343,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "he put",
+        "gloss": "he set",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqp3ms",
@@ -266,7 +359,7 @@
           "existing": "ktp",
           "word": 0
         },
-        "gloss": "from the side of",
+        "gloss": "on the side of",
         "language": "he",
         "lemma": "כָּתֵף",
         "morph": "HR/Ncfsc",
@@ -298,7 +391,7 @@
           "existing": "ymn",
           "word": 1
         },
-        "gloss": "south",
+        "gloss": "right",
         "language": "he",
         "lemma": "יְמָנִי",
         "morph": "HTd/Aafsa",
@@ -314,7 +407,7 @@
           "existing": "qdm",
           "word": 0
         },
-        "gloss": "east -ward",
+        "gloss": "eastward",
         "language": "he",
         "lemma": "קֶדֶם",
         "morph": "HNcmsa/Sd",
@@ -330,7 +423,7 @@
           "existing": "mwl",
           "word": 1
         },
-        "gloss": "from in front of",
+        "gloss": "toward",
         "language": "he",
         "lemma": "מוּל",
         "morph": "HR/R",

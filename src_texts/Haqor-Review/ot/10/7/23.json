@@ -1,6 +1,91 @@
 {
   "book": 10,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He made",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the Sea",
+        "position": 2
+      },
+      {
+        "gloss": "cast",
+        "position": 3
+      },
+      {
+        "gloss": "ten",
+        "position": 4
+      },
+      {
+        "gloss": "cubits",
+        "position": 5
+      },
+      {
+        "gloss": "from rim",
+        "position": 6
+      },
+      {
+        "gloss": "to",
+        "position": 7
+      },
+      {
+        "gloss": "rim",
+        "position": 8
+      },
+      {
+        "gloss": "circular",
+        "position": 9
+      },
+      {
+        "gloss": "in outline",
+        "position": 10
+      },
+      {
+        "gloss": "five",
+        "position": 11
+      },
+      {
+        "gloss": "cubits",
+        "position": 12
+      },
+      {
+        "gloss": "It stood high",
+        "position": 13
+      },
+      {
+        "gloss": "and a cord",
+        "position": 14
+      },
+      {
+        "gloss": "thirty",
+        "position": 15
+      },
+      {
+        "gloss": "cubits long",
+        "position": 16
+      },
+      {
+        "gloss": "went",
+        "position": 17
+      },
+      {
+        "gloss": "it",
+        "position": 18
+      },
+      {
+        "gloss": "around",
+        "position": 19
+      }
+    ],
+    "translation": "[He made|0] {([object|1])} [the|2] [cast|3] [Sea|2], [ten|4] [cubits|5] [from rim|6] [to|7] [rim|8], [circular|9] [in outline|10]. [It stood|13] [five|11] [cubits|12] [high|13], [and a cord|14] [thirty|15] [cubits long|16] [went|17] [around|19] [it|18]."
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and he made",
+        "gloss": "He made",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqw3ms",
@@ -26,7 +111,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +127,7 @@
           "existing": "ymm",
           "word": 0
         },
-        "gloss": "the sea",
+        "gloss": "the Sea",
         "language": "he",
         "lemma": "יָם",
         "morph": "HTd/Ncmsa",
@@ -58,7 +143,7 @@
           "existing": "y9q",
           "word": 1
         },
-        "gloss": "cast metal",
+        "gloss": "cast",
         "language": "he",
         "lemma": "מוּצָק",
         "morph": "HVHsmsa",
@@ -74,7 +159,7 @@
           "existing": "3cr",
           "word": 2
         },
-        "gloss": "was ten",
+        "gloss": "ten",
         "language": "he",
         "lemma": "עֶשֶׂר",
         "morph": "HAcfsa",
@@ -90,7 +175,7 @@
           "existing": "2mm",
           "word": 0
         },
-        "gloss": "by the cubit",
+        "gloss": "cubits",
         "language": "he",
         "lemma": "אַמָּה",
         "morph": "HRd/Ncfsa",
@@ -106,7 +191,7 @@
           "existing": "cph",
           "word": 0
         },
-        "gloss": "from lip its",
+        "gloss": "from rim",
         "language": "he",
         "lemma": "שָׂפָה",
         "morph": "HR/Ncfsc/Sp3ms",
@@ -138,7 +223,7 @@
           "existing": "cph",
           "word": 0
         },
-        "gloss": "lip its",
+        "gloss": "rim",
         "language": "he",
         "lemma": "שָׂפָה",
         "morph": "HNcbsc/Sp3ms",
@@ -154,7 +239,7 @@
           "existing": "3gl",
           "word": 1
         },
-        "gloss": "round",
+        "gloss": "circular",
         "language": "he",
         "lemma": "עָגֹל",
         "morph": "HAamsa",
@@ -170,7 +255,7 @@
           "existing": "sbb",
           "word": 0
         },
-        "gloss": "all around",
+        "gloss": "in outline",
         "language": "he",
         "lemma": "סָבִיב",
         "morph": "HNcbsa",
@@ -186,7 +271,7 @@
           "existing": "7mx",
           "word": 0
         },
-        "gloss": "and was five",
+        "gloss": "five",
         "language": "he",
         "lemma": "חָמֵשׁ",
         "morph": "HC/Acfsa",
@@ -202,7 +287,7 @@
           "existing": "2mm",
           "word": 0
         },
-        "gloss": "by the cubit",
+        "gloss": "cubits",
         "language": "he",
         "lemma": "אַמָּה",
         "morph": "HRd/Ncfsa",
@@ -218,7 +303,7 @@
           "existing": "qwm",
           "word": 2
         },
-        "gloss": "height its",
+        "gloss": "It stood high",
         "language": "he",
         "lemma": "קוֹמָה",
         "morph": "HNcfsc/Sp3ms",
@@ -234,7 +319,7 @@
           "existing": "qwh",
           "word": 4
         },
-        "gloss": "and a measuring-line",
+        "gloss": "and a cord",
         "language": "he",
         "lemma": "קַו",
         "morph": "HC/Ncmsc",
@@ -266,7 +351,7 @@
           "existing": "2mm",
           "word": 0
         },
-        "gloss": "by the cubit",
+        "gloss": "cubits long",
         "language": "he",
         "lemma": "אַמָּה",
         "morph": "HRd/Ncfsa",
@@ -282,7 +367,7 @@
           "existing": "sbb",
           "word": 1
         },
-        "gloss": "it went round",
+        "gloss": "went",
         "language": "he",
         "lemma": "סָבַב",
         "morph": "HVqi3ms",
@@ -298,7 +383,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← it",
+        "gloss": "it",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3ms",
@@ -314,7 +399,7 @@
           "existing": "sbb",
           "word": 0
         },
-        "gloss": "all around",
+        "gloss": "around",
         "language": "he",
         "lemma": "סָבִיב",
         "morph": "HNcbsa",

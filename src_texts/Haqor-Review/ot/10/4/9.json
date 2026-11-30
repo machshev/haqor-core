@@ -1,20 +1,59 @@
 {
   "book": 10,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Ben",
+        "position": 0
+      },
+      {
+        "gloss": "Deker",
+        "position": 1
+      },
+      {
+        "gloss": "in Makaz",
+        "position": 2
+      },
+      {
+        "gloss": "Shaalbim",
+        "position": 3
+      },
+      {
+        "gloss": "Beth",
+        "position": 4
+      },
+      {
+        "gloss": "shemesh",
+        "position": 5
+      },
+      {
+        "gloss": "and Elon",
+        "position": 6
+      },
+      {
+        "gloss": "beth",
+        "position": 7
+      },
+      {
+        "gloss": "hanan",
+        "position": 8
+      }
+    ],
+    "translation": "[Ben|0]-[Deker|1], [in Makaz|2], [Shaalbim|3], [Beth|4]-[shemesh|5], [and Elon|6]-[beth|7]-[hanan|8]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
     {
       "analysis": {
         "entry": {
-          "draft": {
-            "article_id": "bbaen--ddaeqaer"
-          },
+          "existing": "bnh",
           "word": 0
         },
-        "gloss": "Ben-",
+        "gloss": "Ben",
         "language": "he",
-        "lemma": "בֶּן־דֶּקֶר",
+        "lemma": "בֵּן",
         "morph": "HNcmsc",
         "root": "בנה",
         "segments": "בֶּן"
@@ -26,15 +65,15 @@
       "analysis": {
         "entry": {
           "draft": {
-            "article_id": "bbaen--ddaeqaer"
+            "article_id": "ddaeqaer"
           },
           "word": 0
         },
         "gloss": "Deker",
         "language": "he",
-        "lemma": "בֶּן־דֶּקֶר",
+        "lemma": "דֶּקֶר",
         "morph": "HNp",
-        "root": "בנה",
+        "root": "דקר",
         "segments": "דֶּקֶר"
       },
       "position": 1,
@@ -64,7 +103,7 @@
           "existing": "x3l",
           "word": 5
         },
-        "gloss": "and in Shaalbim",
+        "gloss": "Shaalbim",
         "language": "he",
         "lemma": "שַׁעַלְבִים",
         "morph": "HC/R/Np",
@@ -80,7 +119,7 @@
           "existing": "bbeeyt-xaemaex",
           "word": 0
         },
-        "gloss": "and in Beth",
+        "gloss": "Beth",
         "language": "he",
         "lemma": "בֵּית שֶׁמֶשׁ",
         "morph": "HC/Np",
@@ -96,7 +135,7 @@
           "existing": "bbeeyt-xaemaex",
           "word": 0
         },
-        "gloss": "Shemesh",
+        "gloss": "shemesh",
         "language": "he",
         "lemma": "בֵּית שֶׁמֶשׁ",
         "morph": "HNp",
@@ -132,7 +171,7 @@
           },
           "word": 0
         },
-        "gloss": "Beth",
+        "gloss": "beth",
         "language": "he",
         "lemma": "אֵילוֹן בֵּית חָנָן",
         "morph": "HNp",
@@ -150,7 +189,7 @@
           },
           "word": 0
         },
-        "gloss": "Hanan",
+        "gloss": "hanan",
         "language": "he",
         "lemma": "אֵילוֹן בֵּית חָנָן",
         "morph": "HNp",

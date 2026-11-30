@@ -1,6 +1,67 @@
 {
   "book": 10,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And said",
+        "position": 0
+      },
+      {
+        "gloss": "the king",
+        "position": 1
+      },
+      {
+        "gloss": "Divide",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "the child",
+        "position": 4
+      },
+      {
+        "gloss": "living",
+        "position": 5
+      },
+      {
+        "gloss": "in two",
+        "position": 6
+      },
+      {
+        "gloss": "and give",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "half",
+        "position": 9
+      },
+      {
+        "gloss": "to one",
+        "position": 10
+      },
+      {
+        "gloss": "and",
+        "position": 11
+      },
+      {
+        "gloss": "half",
+        "position": 12
+      },
+      {
+        "gloss": "to the other",
+        "position": 13
+      }
+    ],
+    "translation": "[And|0] [the king|1] [said|0], “[Divide|2] [the|4] [living|5] {([object|3])} [child|4] [in two|6], [and give|7] {([object|8])} [half|9] [to one|10] [and|11] [half|12] [to the other|13].”"
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -44,7 +105,7 @@
           },
           "word": 4
         },
-        "gloss": "cut",
+        "gloss": "Divide",
         "language": "he",
         "lemma": "גָּזַר",
         "morph": "HVqv2mp",
@@ -60,7 +121,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -108,7 +169,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "into two",
+        "gloss": "in two",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HR/Acmda",
@@ -140,7 +201,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -188,7 +249,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -220,7 +281,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "to one",
+        "gloss": "to the other",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HR/Acfsa",

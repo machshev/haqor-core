@@ -1,6 +1,67 @@
 {
   "book": 10,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He built",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the annex",
+        "position": 2
+      },
+      {
+        "gloss": "against",
+        "position": 3
+      },
+      {
+        "gloss": "the whole",
+        "position": 4
+      },
+      {
+        "gloss": "house",
+        "position": 5
+      },
+      {
+        "gloss": "five",
+        "position": 6
+      },
+      {
+        "gloss": "cubits",
+        "position": 7
+      },
+      {
+        "gloss": "each story high",
+        "position": 8
+      },
+      {
+        "gloss": "and attached it to",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "the house",
+        "position": 11
+      },
+      {
+        "gloss": "with timbers of",
+        "position": 12
+      },
+      {
+        "gloss": "cedar",
+        "position": 13
+      }
+    ],
+    "translation": "[He built|0] {([object|1])} [the annex|2] [against|3] [the whole|4] [house|5], [each story|8] [five|6] [cubits|7] [high|8], [and attached it to|9] {([object|10])} [the house|11] [with timbers of|12] [cedar|13]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "bnh",
           "word": 2
         },
-        "gloss": "and he built",
+        "gloss": "He built",
         "language": "he",
         "lemma": "בָּנָה",
         "morph": "HC/Vqw3ms",
@@ -26,7 +87,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +103,7 @@
           "existing": "y93",
           "word": 1
         },
-        "gloss": "the extension",
+        "gloss": "the annex",
         "language": "he",
         "lemma": "יָצִיעַ",
         "morph": "HTd/Ncmsa",
@@ -58,7 +119,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "against",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -74,7 +135,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "the whole",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -90,7 +151,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "the house",
+        "gloss": "house",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HTd/Ncmsa",
@@ -106,7 +167,7 @@
           "existing": "7mx",
           "word": 0
         },
-        "gloss": "was five",
+        "gloss": "five",
         "language": "he",
         "lemma": "חָמֵשׁ",
         "morph": "HAcfsa",
@@ -138,7 +199,7 @@
           "existing": "qwm",
           "word": 2
         },
-        "gloss": "height its",
+        "gloss": "each story high",
         "language": "he",
         "lemma": "קוֹמָה",
         "morph": "HNcfsc/Sp3ms",
@@ -154,7 +215,7 @@
           "existing": "27z",
           "word": 0
         },
-        "gloss": "and he covered",
+        "gloss": "and attached it to",
         "language": "he",
         "lemma": "אָחַז",
         "morph": "HC/Vqw3ms",
@@ -170,7 +231,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -202,7 +263,7 @@
           "existing": "39h",
           "word": 0
         },
-        "gloss": "with wood of",
+        "gloss": "with timbers of",
         "language": "he",
         "lemma": "עֵץ",
         "morph": "HR/Ncmpc",

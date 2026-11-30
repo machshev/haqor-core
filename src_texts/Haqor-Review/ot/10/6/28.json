@@ -1,6 +1,27 @@
 {
   "book": 10,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He overlaid",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the cherubim",
+        "position": 2
+      },
+      {
+        "gloss": "with gold",
+        "position": 3
+      }
+    ],
+    "translation": "[He overlaid|0] {([object|1])} [the cherubim|2] [with gold|3]."
+  },
   "source": "ot",
   "verse": 28,
   "words": [
@@ -10,7 +31,7 @@
           "existing": "9ph",
           "word": 1
         },
-        "gloss": "and he overlaid",
+        "gloss": "He overlaid",
         "language": "he",
         "lemma": "צָפָה",
         "morph": "HC/Vpw3ms",
@@ -26,7 +47,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +79,7 @@
           "existing": "zhb",
           "word": 0
         },
-        "gloss": "gold",
+        "gloss": "with gold",
         "language": "he",
         "lemma": "זָהָב",
         "morph": "HNcmsa",

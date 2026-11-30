@@ -1,6 +1,67 @@
 {
   "book": 10,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "ten",
+        "position": 0
+      },
+      {
+        "gloss": "cattle",
+        "position": 1
+      },
+      {
+        "gloss": "fattened",
+        "position": 2
+      },
+      {
+        "gloss": "twenty",
+        "position": 3
+      },
+      {
+        "gloss": "cattle",
+        "position": 4
+      },
+      {
+        "gloss": "pasture-fed",
+        "position": 5
+      },
+      {
+        "gloss": "and a hundred",
+        "position": 6
+      },
+      {
+        "gloss": "sheep",
+        "position": 7
+      },
+      {
+        "gloss": "apart",
+        "position": 8
+      },
+      {
+        "gloss": "from deer",
+        "position": 9
+      },
+      {
+        "gloss": "gazelles",
+        "position": 10
+      },
+      {
+        "gloss": "fallow deer",
+        "position": 11
+      },
+      {
+        "gloss": "and fowl",
+        "position": 12
+      },
+      {
+        "gloss": "fattened",
+        "position": 13
+      }
+    ],
+    "translation": "[ten|0] [fattened|2] [cattle|1], [twenty|3] [pasture-fed|5] [cattle|4], [and a hundred|6] [sheep|7], [apart|8] [from deer|9], [gazelles|10], [fallow deer|11], [and|12] [fattened|13] [fowl|12]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -42,7 +103,7 @@
           "existing": "br2",
           "word": 1
         },
-        "gloss": "fat",
+        "gloss": "fattened",
         "language": "he",
         "lemma": "בָּרִיא",
         "morph": "HAampa",
@@ -58,7 +119,7 @@
           "existing": "3cr",
           "word": 1
         },
-        "gloss": "and twenty",
+        "gloss": "twenty",
         "language": "he",
         "lemma": "עֶשְׂרִים",
         "morph": "HC/Acbpa",
@@ -90,7 +151,7 @@
           "existing": "r3h",
           "word": 12
         },
-        "gloss": "pasture",
+        "gloss": "pasture-fed",
         "language": "he",
         "lemma": "רְעִי",
         "morph": "HNcmsa",
@@ -106,7 +167,7 @@
           "existing": "m2h",
           "word": 0
         },
-        "gloss": "and one hundred",
+        "gloss": "and a hundred",
         "language": "he",
         "lemma": "מֵאָה",
         "morph": "HC/Acbsa",
@@ -170,7 +231,7 @@
           "existing": "9bh",
           "word": 2
         },
-        "gloss": "and gazelle",
+        "gloss": "gazelles",
         "language": "he",
         "lemma": "צְבִי",
         "morph": "HC/Ncbsa",
@@ -186,7 +247,7 @@
           "existing": "7mr",
           "word": 9
         },
-        "gloss": "and roe-deer",
+        "gloss": "fallow deer",
         "language": "he",
         "lemma": "יַחְמוּר",
         "morph": "HC/Ncmsa",
@@ -202,7 +263,7 @@
           "existing": "brr",
           "word": 7
         },
-        "gloss": "and birds",
+        "gloss": "and fowl",
         "language": "he",
         "lemma": "בַּרְבֻּרִים",
         "morph": "HC/Ncmpa",

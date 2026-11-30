@@ -1,6 +1,71 @@
 {
   "book": 10,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "sent word",
+        "position": 0
+      },
+      {
+        "gloss": "King",
+        "position": 1
+      },
+      {
+        "gloss": "Solomon",
+        "position": 2
+      },
+      {
+        "gloss": "and they brought him down",
+        "position": 3
+      },
+      {
+        "gloss": "from beside",
+        "position": 4
+      },
+      {
+        "gloss": "the altar",
+        "position": 5
+      },
+      {
+        "gloss": "He came",
+        "position": 6
+      },
+      {
+        "gloss": "and bowed",
+        "position": 7
+      },
+      {
+        "gloss": "to King",
+        "position": 8
+      },
+      {
+        "gloss": "Solomon",
+        "position": 9
+      },
+      {
+        "gloss": "said",
+        "position": 10
+      },
+      {
+        "gloss": "to him",
+        "position": 11
+      },
+      {
+        "gloss": "Solomon",
+        "position": 12
+      },
+      {
+        "gloss": "Go",
+        "position": 13
+      },
+      {
+        "gloss": "home",
+        "position": 14
+      }
+    ],
+    "translation": "[King|1] [Solomon|2] [sent word|0], [and they brought him down|3] [from beside|4] [the altar|5]. [He came|6] [and bowed|7] [to King|8] [Solomon|9]. [Solomon|12] [said|10] [to him|11], “[Go|13] [home|14].”"
+  },
   "source": "ot",
   "verse": 53,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "and he sent",
+        "gloss": "sent word",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HC/Vqw3ms",
@@ -26,7 +91,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king",
+        "gloss": "King",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -58,7 +123,7 @@
           "existing": "yrd",
           "word": 0
         },
-        "gloss": "and they brought down him",
+        "gloss": "and they brought him down",
         "language": "he",
         "lemma": "יָרַד",
         "morph": "HC/Vhw3mp/Sp3ms",
@@ -74,7 +139,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "from at",
+        "gloss": "from beside",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/R",
@@ -106,7 +171,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he came",
+        "gloss": "He came",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqw3ms",
@@ -122,7 +187,7 @@
           "existing": "x7h",
           "word": 0
         },
-        "gloss": "and he bowed down",
+        "gloss": "and bowed",
         "language": "he",
         "lemma": "שָׁחָה",
         "morph": "HC/Vtw3ms",
@@ -138,7 +203,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "to the king",
+        "gloss": "to King",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HRd/Ncmsa",
@@ -170,7 +235,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -218,7 +283,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "go",
+        "gloss": "Go",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqv2ms",
@@ -234,7 +299,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "to house your",
+        "gloss": "home",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HR/Ncmsc/Sp2ms",

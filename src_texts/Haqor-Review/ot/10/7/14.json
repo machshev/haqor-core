@@ -1,6 +1,131 @@
 {
   "book": 10,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "was the son of",
+        "position": 0
+      },
+      {
+        "gloss": "a woman",
+        "position": 1
+      },
+      {
+        "gloss": "who was a widow",
+        "position": 2
+      },
+      {
+        "gloss": "He",
+        "position": 3
+      },
+      {
+        "gloss": "from the tribe of",
+        "position": 4
+      },
+      {
+        "gloss": "Naphtali",
+        "position": 5
+      },
+      {
+        "gloss": "and his father",
+        "position": 6
+      },
+      {
+        "gloss": "was a man of",
+        "position": 7
+      },
+      {
+        "gloss": "Tyre",
+        "position": 8
+      },
+      {
+        "gloss": "a worker in",
+        "position": 9
+      },
+      {
+        "gloss": "bronze",
+        "position": 10
+      },
+      {
+        "gloss": "He was filled with",
+        "position": 11
+      },
+      {
+        "gloss": "object",
+        "position": 12
+      },
+      {
+        "gloss": "skill",
+        "position": 13
+      },
+      {
+        "gloss": "and",
+        "position": 14
+      },
+      {
+        "gloss": "understanding",
+        "position": 15
+      },
+      {
+        "gloss": "and",
+        "position": 16
+      },
+      {
+        "gloss": "knowledge",
+        "position": 17
+      },
+      {
+        "gloss": "to do",
+        "position": 18
+      },
+      {
+        "gloss": "every kind of",
+        "position": 19
+      },
+      {
+        "gloss": "work",
+        "position": 20
+      },
+      {
+        "gloss": "in bronze",
+        "position": 21
+      },
+      {
+        "gloss": "He came",
+        "position": 22
+      },
+      {
+        "gloss": "to",
+        "position": 23
+      },
+      {
+        "gloss": "King",
+        "position": 24
+      },
+      {
+        "gloss": "Solomon",
+        "position": 25
+      },
+      {
+        "gloss": "and did",
+        "position": 26
+      },
+      {
+        "gloss": "object",
+        "position": 27
+      },
+      {
+        "gloss": "all",
+        "position": 28
+      },
+      {
+        "gloss": "his work",
+        "position": 29
+      }
+    ],
+    "translation": "[He|3] [was the son of|0] [a woman|1] [who was a widow|2] [from the tribe of|4] [Naphtali|5], [and his father|6] [was a man of|7] [Tyre|8], [a worker in|9] [bronze|10]. [He was filled with|11] {([object|12])} [skill|13] [and|14] [understanding|15] [and|16] [knowledge|17] [to do|18] [every kind of|19] [work|20] [in bronze|21]. [He came|22] [to|23] [King|24] [Solomon|25] [and did|26] {([object|27])} [all|28] [his work|29]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +135,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "was a son of",
+        "gloss": "was the son of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -42,7 +167,7 @@
           "existing": "2lmn",
           "word": 0
         },
-        "gloss": "a widow",
+        "gloss": "who was a widow",
         "language": "he",
         "lemma": "אַלְמָנָה",
         "morph": "HNcfsa",
@@ -58,7 +183,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he",
+        "gloss": "He",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -106,7 +231,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "and father his",
+        "gloss": "and his father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HC/Ncmsc/Sp3ms",
@@ -122,7 +247,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "was a man",
+        "gloss": "was a man of",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -138,7 +263,7 @@
           "existing": "9r",
           "word": 1
         },
-        "gloss": "Tyrian",
+        "gloss": "Tyre",
         "language": "he",
         "lemma": "צֹרִי",
         "morph": "HNgmsa",
@@ -154,7 +279,7 @@
           "existing": "7rx",
           "word": 3
         },
-        "gloss": "a worker",
+        "gloss": "a worker in",
         "language": "he",
         "lemma": "חָרַשׁ",
         "morph": "HVqrmsa",
@@ -170,7 +295,7 @@
           "existing": "n7x",
           "word": 0
         },
-        "gloss": "of bronze",
+        "gloss": "bronze",
         "language": "he",
         "lemma": "נְחֹשֶׁת",
         "morph": "HNcfsa",
@@ -186,7 +311,7 @@
           "existing": "ml2",
           "word": 0
         },
-        "gloss": "and he was filled",
+        "gloss": "He was filled with",
         "language": "he",
         "lemma": "מָלֵא",
         "morph": "HC/VNw3ms",
@@ -202,7 +327,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -218,7 +343,7 @@
           "existing": "7km",
           "word": 0
         },
-        "gloss": "the wisdom",
+        "gloss": "skill",
         "language": "he",
         "lemma": "חָכְמָה",
         "morph": "HTd/Ncfsa",
@@ -234,7 +359,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -250,7 +375,7 @@
           "existing": "byn",
           "word": 2
         },
-        "gloss": "the skill",
+        "gloss": "understanding",
         "language": "he",
         "lemma": "תְּבוּנָה",
         "morph": "HTd/Ncfsa",
@@ -266,7 +391,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -282,7 +407,7 @@
           "existing": "yd3",
           "word": 1
         },
-        "gloss": "the knowledge",
+        "gloss": "knowledge",
         "language": "he",
         "lemma": "דַּעַת",
         "morph": "HTd/Ncfsa",
@@ -314,7 +439,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "any",
+        "gloss": "every kind of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -346,7 +471,7 @@
           "existing": "n7x",
           "word": 0
         },
-        "gloss": "with bronze",
+        "gloss": "in bronze",
         "language": "he",
         "lemma": "נְחֹשֶׁת",
         "morph": "HRd/Ncfsa",
@@ -362,7 +487,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he came",
+        "gloss": "He came",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqw3ms",
@@ -394,7 +519,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king",
+        "gloss": "King",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -426,7 +551,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and he did",
+        "gloss": "and did",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqw3ms",
@@ -442,7 +567,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -474,7 +599,7 @@
           "existing": "l2k",
           "word": 1
         },
-        "gloss": "work his",
+        "gloss": "his work",
         "language": "he",
         "lemma": "מְלָאכָה",
         "morph": "HNcfsc/Sp3ms",

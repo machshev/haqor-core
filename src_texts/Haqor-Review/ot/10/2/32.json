@@ -1,6 +1,143 @@
 {
   "book": 10,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "will bring back",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "his blood",
+        "position": 3
+      },
+      {
+        "gloss": "on",
+        "position": 4
+      },
+      {
+        "gloss": "his own head",
+        "position": 5
+      },
+      {
+        "gloss": "because",
+        "position": 6
+      },
+      {
+        "gloss": "he struck down",
+        "position": 7
+      },
+      {
+        "gloss": "two",
+        "position": 8
+      },
+      {
+        "gloss": "men",
+        "position": 9
+      },
+      {
+        "gloss": "righteous",
+        "position": 10
+      },
+      {
+        "gloss": "and better",
+        "position": 11
+      },
+      {
+        "gloss": "more than himself",
+        "position": 12
+      },
+      {
+        "gloss": "and killed them",
+        "position": 13
+      },
+      {
+        "gloss": "with the sword",
+        "position": 14
+      },
+      {
+        "gloss": "while my father",
+        "position": 15
+      },
+      {
+        "gloss": "David",
+        "position": 16
+      },
+      {
+        "gloss": "nothing",
+        "position": 17
+      },
+      {
+        "gloss": "knew of it",
+        "position": 18
+      },
+      {
+        "gloss": "object",
+        "position": 19
+      },
+      {
+        "gloss": "They were Abner",
+        "position": 20
+      },
+      {
+        "gloss": "son of",
+        "position": 21
+      },
+      {
+        "gloss": "Ner",
+        "position": 22
+      },
+      {
+        "gloss": "commander of",
+        "position": 23
+      },
+      {
+        "gloss": "the army of",
+        "position": 24
+      },
+      {
+        "gloss": "Israel",
+        "position": 25
+      },
+      {
+        "gloss": "and",
+        "position": 26
+      },
+      {
+        "gloss": "Amasa",
+        "position": 27
+      },
+      {
+        "gloss": "son of",
+        "position": 28
+      },
+      {
+        "gloss": "Jether",
+        "position": 29
+      },
+      {
+        "gloss": "commander of",
+        "position": 30
+      },
+      {
+        "gloss": "the army of",
+        "position": 31
+      },
+      {
+        "gloss": "Judah",
+        "position": 32
+      }
+    ],
+    "translation": "[Yahweh|1] [will bring|0] {([object|2])} [his blood|3] [back|0] [on|4] [his own head|5], [because|6] [he struck down|7] [two|8] [men|9] [more|12] [righteous|10] [and better|11] [than himself|12] [and killed them|13] [with the sword|14], [while my father|15] [David|16] [knew|18] [nothing|17] [of it|18]. {([object|19])} [They were Abner|20] [son of|21] [Ner|22], [commander of|23] [the army of|24] [Israel|25], [and|26] [Amasa|27] [son of|28] [Jether|29], [commander of|30] [the army of|31] [Judah|32]."
+  },
   "source": "ot",
   "verse": 32,
   "words": [
@@ -10,7 +147,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "and he will bring back",
+        "gloss": "will bring back",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HC/Vhq3ms",
@@ -42,7 +179,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +195,7 @@
           "existing": "dm",
           "word": 0
         },
-        "gloss": "blood his",
+        "gloss": "his blood",
         "language": "he",
         "lemma": "דָּם",
         "morph": "HNcmsc/Sp3ms",
@@ -90,7 +227,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "head his",
+        "gloss": "his own head",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HNcmsc/Sp3ms",
@@ -106,7 +243,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "who",
+        "gloss": "because",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -122,7 +259,7 @@
           "existing": "pg3",
           "word": 0
         },
-        "gloss": "he fell",
+        "gloss": "he struck down",
         "language": "he",
         "lemma": "פָּגַע",
         "morph": "HVqp3ms",
@@ -138,7 +275,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "on two",
+        "gloss": "two",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HR/Acmdc",
@@ -186,7 +323,7 @@
           "existing": "6wb",
           "word": 0
         },
-        "gloss": "and good",
+        "gloss": "and better",
         "language": "he",
         "lemma": "טוֹב",
         "morph": "HC/Aampa",
@@ -202,7 +339,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "more than him",
+        "gloss": "more than himself",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR/Sp1cp",
@@ -218,7 +355,7 @@
           "existing": "hrg",
           "word": 0
         },
-        "gloss": "and he killed them",
+        "gloss": "and killed them",
         "language": "he",
         "lemma": "הָרַג",
         "morph": "HC/Vqw3ms/Sp3mp",
@@ -250,7 +387,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "and father my",
+        "gloss": "while my father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HC/Ncmsc/Sp1cs",
@@ -282,7 +419,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "nothing",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -298,7 +435,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "he knew",
+        "gloss": "knew of it",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVqp3ms",
@@ -314,7 +451,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -330,7 +467,7 @@
           "existing": "2abeneer",
           "word": 0
         },
-        "gloss": "Abner",
+        "gloss": "They were Abner",
         "language": "he",
         "lemma": "אַבְנֵר",
         "morph": "HNp",
@@ -346,7 +483,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the son of",
+        "gloss": "son of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -378,7 +515,7 @@
           "existing": "crh",
           "word": 0
         },
-        "gloss": "the commander of",
+        "gloss": "commander of",
         "language": "he",
         "lemma": "שַׂר",
         "morph": "HNcmsc",
@@ -426,7 +563,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -459,7 +596,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the son of",
+        "gloss": "son of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -491,7 +628,7 @@
           "existing": "crh",
           "word": 0
         },
-        "gloss": "the commander of",
+        "gloss": "commander of",
         "language": "he",
         "lemma": "שַׂר",
         "morph": "HNcmsc",

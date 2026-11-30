@@ -1,6 +1,75 @@
 {
   "book": 10,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He said",
+        "position": 0
+      },
+      {
+        "gloss": "ask",
+        "position": 1
+      },
+      {
+        "gloss": "Please",
+        "position": 2
+      },
+      {
+        "gloss": "Solomon",
+        "position": 3
+      },
+      {
+        "gloss": "King",
+        "position": 4
+      },
+      {
+        "gloss": "for",
+        "position": 5
+      },
+      {
+        "gloss": "not",
+        "position": 6
+      },
+      {
+        "gloss": "he will turn away",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "you",
+        "position": 9
+      },
+      {
+        "gloss": "to give",
+        "position": 10
+      },
+      {
+        "gloss": "me",
+        "position": 11
+      },
+      {
+        "gloss": "object",
+        "position": 12
+      },
+      {
+        "gloss": "Abishag",
+        "position": 13
+      },
+      {
+        "gloss": "the Shunammite",
+        "position": 14
+      },
+      {
+        "gloss": "as my wife",
+        "position": 15
+      }
+    ],
+    "translation": "[He said|0], “[Please|2] [ask|1] [King|4] [Solomon|3] [to give|10] [me|11] {([object|12])} [Abishag|13] [the Shunammite|14] [as my wife|15], [for|5] [he will|7] [not|6] [turn|7] {([object|8])} [you|9] [away|7].”"
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "He said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -26,7 +95,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "speak",
+        "gloss": "ask",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqv2fs",
@@ -42,7 +111,7 @@
           "existing": "n2",
           "word": 0
         },
-        "gloss": "please",
+        "gloss": "Please",
         "language": "he",
         "lemma": "נָא",
         "morph": "HTe",
@@ -58,7 +127,7 @@
           "existing": "xelomoh",
           "word": 0
         },
-        "gloss": "to Solomon",
+        "gloss": "Solomon",
         "language": "he",
         "lemma": "שְׁלֹמֹה",
         "morph": "HR/Np",
@@ -74,7 +143,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king",
+        "gloss": "King",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -138,7 +207,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +223,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "face your",
+        "gloss": "you",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HNcbpc/Sp2fs",
@@ -170,7 +239,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "so he may give",
+        "gloss": "to give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqi3ms",
@@ -186,7 +255,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to me",
+        "gloss": "me",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp1cs",
@@ -202,7 +271,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -254,7 +323,7 @@
           "existing": "2nx",
           "word": 0
         },
-        "gloss": "to a wife",
+        "gloss": "as my wife",
         "language": "he",
         "lemma": "אִשָּׁה",
         "morph": "HR/Ncfsa",

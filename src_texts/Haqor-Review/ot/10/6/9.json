@@ -1,6 +1,51 @@
 {
   "book": 10,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He built",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the house",
+        "position": 2
+      },
+      {
+        "gloss": "and completed it",
+        "position": 3
+      },
+      {
+        "gloss": "He roofed",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "the house",
+        "position": 6
+      },
+      {
+        "gloss": "with beams",
+        "position": 7
+      },
+      {
+        "gloss": "and boards of",
+        "position": 8
+      },
+      {
+        "gloss": "cedar",
+        "position": 9
+      }
+    ],
+    "translation": "[He built|0] {([object|1])} [the house|2] [and completed it|3]. [He roofed|4] {([object|5])} [the house|6] [with beams|7] [and boards of|8] [cedar|9]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "bnh",
           "word": 2
         },
-        "gloss": "and he built",
+        "gloss": "He built",
         "language": "he",
         "lemma": "בָּנָה",
         "morph": "HC/Vqw3ms",
@@ -26,7 +71,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +103,7 @@
           "existing": "klh",
           "word": 1
         },
-        "gloss": "and he finished it",
+        "gloss": "and completed it",
         "language": "he",
         "lemma": "כָּלָה",
         "morph": "HC/Vpw3ms/Sp3ms",
@@ -74,7 +119,7 @@
           "existing": "spn",
           "word": 0
         },
-        "gloss": "and he covered",
+        "gloss": "He roofed",
         "language": "he",
         "lemma": "סָפַן",
         "morph": "HC/Vqw3ms",
@@ -90,7 +135,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -124,7 +169,7 @@
           },
           "word": 0
         },
-        "gloss": "beams",
+        "gloss": "with beams",
         "language": "he",
         "lemma": "גֵּב",
         "morph": "HNcmpa",
@@ -142,7 +187,7 @@
           },
           "word": 1
         },
-        "gloss": "and planks",
+        "gloss": "and boards of",
         "language": "he",
         "lemma": "שְׂדֵרָה",
         "morph": "HC/Ncfpa",
@@ -158,7 +203,7 @@
           "existing": "2rz",
           "word": 0
         },
-        "gloss": "with cedar",
+        "gloss": "cedar",
         "language": "he",
         "lemma": "אֶרֶז",
         "morph": "HRd/Ncmpa",

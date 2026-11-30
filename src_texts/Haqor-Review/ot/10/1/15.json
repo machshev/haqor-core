@@ -1,6 +1,67 @@
 {
   "book": 10,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "went",
+        "position": 0
+      },
+      {
+        "gloss": "Bath",
+        "position": 1
+      },
+      {
+        "gloss": "sheba",
+        "position": 2
+      },
+      {
+        "gloss": "to",
+        "position": 3
+      },
+      {
+        "gloss": "the king",
+        "position": 4
+      },
+      {
+        "gloss": "in his chamber",
+        "position": 5
+      },
+      {
+        "gloss": "The king",
+        "position": 6
+      },
+      {
+        "gloss": "was old",
+        "position": 7
+      },
+      {
+        "gloss": "very",
+        "position": 8
+      },
+      {
+        "gloss": "and Abishag",
+        "position": 9
+      },
+      {
+        "gloss": "the Shunammite",
+        "position": 10
+      },
+      {
+        "gloss": "was attending",
+        "position": 11
+      },
+      {
+        "gloss": "object",
+        "position": 12
+      },
+      {
+        "gloss": "him",
+        "position": 13
+      }
+    ],
+    "translation": "[Bath|1][sheba|2] [went|0] [to|3] [the king|4] [in his chamber|5]. [The king|6] [was|7] [very|8] [old|7], [and Abishag|9] [the Shunammite|10] [was attending|11] {([object|12])} [him|13]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and she went",
+        "gloss": "went",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqw3fs",
@@ -26,7 +87,7 @@
           "existing": "bbat--xaeba3",
           "word": 0
         },
-        "gloss": "Bath-",
+        "gloss": "Bath",
         "language": "he",
         "lemma": "בַּת־שֶׁבַע",
         "morph": "HNp",
@@ -42,7 +103,7 @@
           "existing": "bbat--xaeba3",
           "word": 0
         },
-        "gloss": "-sheba",
+        "gloss": "sheba",
         "language": "he",
         "lemma": "בַּת־שֶׁבַע",
         "morph": "HNp",
@@ -90,7 +151,7 @@
           "existing": "7dr",
           "word": 0
         },
-        "gloss": "the room towards",
+        "gloss": "in his chamber",
         "language": "he",
         "lemma": "חֶדֶר",
         "morph": "HTd/Ncmsa/Sd",
@@ -106,7 +167,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "and the king",
+        "gloss": "The king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HC/Td/Ncmsa",
@@ -122,7 +183,7 @@
           "existing": "zqn",
           "word": 1
         },
-        "gloss": "he was old",
+        "gloss": "was old",
         "language": "he",
         "lemma": "זָקֵן",
         "morph": "HVqp3ms",
@@ -190,7 +251,7 @@
           "existing": "xrt",
           "word": 0
         },
-        "gloss": "was serving",
+        "gloss": "was attending",
         "language": "he",
         "lemma": "שָׁרַת",
         "morph": "HVprfsa",
@@ -206,7 +267,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -222,7 +283,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king",
+        "gloss": "him",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",

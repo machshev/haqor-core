@@ -1,6 +1,79 @@
 {
   "book": 10,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Now",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "my God",
+        "position": 2
+      },
+      {
+        "gloss": "you",
+        "position": 3
+      },
+      {
+        "gloss": "have made king",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "your servant",
+        "position": 6
+      },
+      {
+        "gloss": "in place of",
+        "position": 7
+      },
+      {
+        "gloss": "David",
+        "position": 8
+      },
+      {
+        "gloss": "my father",
+        "position": 9
+      },
+      {
+        "gloss": "yet I",
+        "position": 10
+      },
+      {
+        "gloss": "am a child",
+        "position": 11
+      },
+      {
+        "gloss": "young",
+        "position": 12
+      },
+      {
+        "gloss": "not",
+        "position": 13
+      },
+      {
+        "gloss": "I do know how",
+        "position": 14
+      },
+      {
+        "gloss": "to go out",
+        "position": 15
+      },
+      {
+        "gloss": "or come in",
+        "position": 16
+      }
+    ],
+    "translation": "[Now|0], [Yahweh|1] [my God|2], [you|3] [have made|4] {([object|5])} [your servant|6] [king|4] [in place of|7] [David|8] [my father|9], [yet I|10] [am a|11] [young|12] [child|11]. [I do|14] [not|13] [know how|14] [to go out|15] [or come in|16]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "3nh",
           "word": 0
         },
-        "gloss": "and now",
+        "gloss": "Now",
         "language": "he",
         "lemma": "עַתָּה",
         "morph": "HC/D",
@@ -26,7 +99,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "O Yahweh",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -42,7 +115,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God my",
+        "gloss": "my God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp1cs",
@@ -74,7 +147,7 @@
           "existing": "mlk",
           "word": 1
         },
-        "gloss": "you have made king",
+        "gloss": "have made king",
         "language": "he",
         "lemma": "מָלַךְ",
         "morph": "HVhp2ms",
@@ -90,7 +163,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +179,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "servant your",
+        "gloss": "your servant",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmsc/Sp2ms",
@@ -154,7 +227,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father my",
+        "gloss": "my father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp1cs",
@@ -170,7 +243,7 @@
           "existing": "2ny",
           "word": 1
         },
-        "gloss": "and I",
+        "gloss": "yet I",
         "language": "he",
         "lemma": "אָנֹכִי",
         "morph": "HC/Pp1cs",
@@ -186,7 +259,7 @@
           "existing": "n3r",
           "word": 0
         },
-        "gloss": "am a lad",
+        "gloss": "am a child",
         "language": "he",
         "lemma": "נַעַר",
         "morph": "HNcmsa",
@@ -234,7 +307,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "I know",
+        "gloss": "I do know how",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVqi1cs",
@@ -266,7 +339,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and to come",
+        "gloss": "or come in",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqc",

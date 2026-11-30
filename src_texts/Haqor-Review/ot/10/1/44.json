@@ -1,6 +1,87 @@
 {
   "book": 10,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "sent",
+        "position": 0
+      },
+      {
+        "gloss": "with him",
+        "position": 1
+      },
+      {
+        "gloss": "The king",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "Zadok",
+        "position": 4
+      },
+      {
+        "gloss": "the priest",
+        "position": 5
+      },
+      {
+        "gloss": "and",
+        "position": 6
+      },
+      {
+        "gloss": "Nathan",
+        "position": 7
+      },
+      {
+        "gloss": "the prophet",
+        "position": 8
+      },
+      {
+        "gloss": "Benaiah",
+        "position": 9
+      },
+      {
+        "gloss": "son of",
+        "position": 10
+      },
+      {
+        "gloss": "Jehoiada",
+        "position": 11
+      },
+      {
+        "gloss": "the Cherethites",
+        "position": 12
+      },
+      {
+        "gloss": "and the Pelethites",
+        "position": 13
+      },
+      {
+        "gloss": "They set",
+        "position": 14
+      },
+      {
+        "gloss": "him",
+        "position": 15
+      },
+      {
+        "gloss": "on",
+        "position": 16
+      },
+      {
+        "gloss": "the mule of",
+        "position": 17
+      },
+      {
+        "gloss": "the king",
+        "position": 18
+      }
+    ],
+    "translation": "[The king|2] [sent|0] [with him|1] {([object|3])} [Zadok|4] [the priest|5] [and|6] [Nathan|7] [the prophet|8], [Benaiah|9] [son of|10] [Jehoiada|11], [the Cherethites|12], [and the Pelethites|13]. [They set|14] [him|15] [on|16] [the mule of|17] [the king|18]."
+  },
   "source": "ot",
   "verse": 44,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "and he has sent",
+        "gloss": "sent",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HC/Vqw3ms",
@@ -42,7 +123,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king",
+        "gloss": "The king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -58,7 +139,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +187,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -154,7 +235,7 @@
           "existing": "bbenaayaahww",
           "word": 0
         },
-        "gloss": "and Benaiah",
+        "gloss": "Benaiah",
         "language": "he",
         "lemma": "בְּנָיָהוּ",
         "morph": "HC/Np",
@@ -170,7 +251,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the son of",
+        "gloss": "son of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -202,7 +283,7 @@
           "existing": "krt",
           "word": 2
         },
-        "gloss": "and the Kerethites",
+        "gloss": "the Cherethites",
         "language": "he",
         "lemma": "כְּרֵתִי",
         "morph": "HC/Td/Ngmsa",
@@ -234,7 +315,7 @@
           "existing": "rkb",
           "word": 1
         },
-        "gloss": "and they have caused to ride",
+        "gloss": "They set",
         "language": "he",
         "lemma": "רָכַב",
         "morph": "HC/Vhw3mp",
@@ -250,7 +331,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← him",
+        "gloss": "him",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3ms",

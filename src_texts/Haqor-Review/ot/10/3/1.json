@@ -1,6 +1,115 @@
 {
   "book": 10,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "made a marriage alliance",
+        "position": 0
+      },
+      {
+        "gloss": "Solomon",
+        "position": 1
+      },
+      {
+        "gloss": "with",
+        "position": 2
+      },
+      {
+        "gloss": "Pharaoh",
+        "position": 3
+      },
+      {
+        "gloss": "king of",
+        "position": 4
+      },
+      {
+        "gloss": "Egypt",
+        "position": 5
+      },
+      {
+        "gloss": "He married",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "the daughter of",
+        "position": 8
+      },
+      {
+        "gloss": "Pharaoh",
+        "position": 9
+      },
+      {
+        "gloss": "and brought her",
+        "position": 10
+      },
+      {
+        "gloss": "into",
+        "position": 11
+      },
+      {
+        "gloss": "the City of",
+        "position": 12
+      },
+      {
+        "gloss": "David",
+        "position": 13
+      },
+      {
+        "gloss": "until",
+        "position": 14
+      },
+      {
+        "gloss": "he finished",
+        "position": 15
+      },
+      {
+        "gloss": "building",
+        "position": 16
+      },
+      {
+        "gloss": "object",
+        "position": 17
+      },
+      {
+        "gloss": "his palace",
+        "position": 18
+      },
+      {
+        "gloss": "and",
+        "position": 19
+      },
+      {
+        "gloss": "the house of",
+        "position": 20
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 21
+      },
+      {
+        "gloss": "and",
+        "position": 22
+      },
+      {
+        "gloss": "the wall",
+        "position": 23
+      },
+      {
+        "gloss": "Jerusalem",
+        "position": 24
+      },
+      {
+        "gloss": "around",
+        "position": 25
+      }
+    ],
+    "translation": "[Solomon|1] [made a marriage alliance|0] [with|2] [Pharaoh|3] [king of|4] [Egypt|5]. [He married|6] {([object|7])} [the daughter of|8] [Pharaoh|9] [and brought her|10] [into|11] [the City of|12] [David|13] [until|14] [he finished|15] [building|16] {([object|17])} [his palace|18], [and|19] [the house of|20] [Yahweh|21], [and|22] [the wall|23] [around|25] [Jerusalem|24]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +119,7 @@
           "existing": "7tn",
           "word": 0
         },
-        "gloss": "and he became son-in-law",
+        "gloss": "made a marriage alliance",
         "language": "he",
         "lemma": "חָתַן",
         "morph": "HC/Vtw3ms",
@@ -75,7 +184,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king of",
+        "gloss": "king of",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HNcmsc",
@@ -107,7 +216,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and he took",
+        "gloss": "He married",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqw3ms",
@@ -123,7 +232,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -172,7 +281,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he brought her",
+        "gloss": "and brought her",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vhw3ms/Sp3fs",
@@ -188,7 +297,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "into",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -204,7 +313,7 @@
           "existing": "3yr",
           "word": 0
         },
-        "gloss": "the city of",
+        "gloss": "the City of",
         "language": "he",
         "lemma": "עִיר",
         "morph": "HNcfsc",
@@ -252,7 +361,7 @@
           "existing": "klh",
           "word": 1
         },
-        "gloss": "finished he",
+        "gloss": "he finished",
         "language": "he",
         "lemma": "כָּלָה",
         "morph": "HVpc/Sp3ms",
@@ -268,7 +377,7 @@
           "existing": "bnh",
           "word": 2
         },
-        "gloss": "to build",
+        "gloss": "building",
         "language": "he",
         "lemma": "בָּנָה",
         "morph": "HR/Vqc",
@@ -284,7 +393,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -300,7 +409,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "house his",
+        "gloss": "his palace",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc/Sp3ms",
@@ -316,7 +425,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -364,7 +473,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -380,7 +489,7 @@
           "existing": "7mh",
           "word": 0
         },
-        "gloss": "the wall of",
+        "gloss": "the wall",
         "language": "he",
         "lemma": "חוֹמָה",
         "morph": "HNcfsc",
@@ -412,7 +521,7 @@
           "existing": "sbb",
           "word": 0
         },
-        "gloss": "all around",
+        "gloss": "around",
         "language": "he",
         "lemma": "סָבִיב",
         "morph": "HNcbsa",

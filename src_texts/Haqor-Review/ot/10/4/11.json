@@ -1,20 +1,67 @@
 {
   "book": 10,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Ben",
+        "position": 0
+      },
+      {
+        "gloss": "Abinadab",
+        "position": 1
+      },
+      {
+        "gloss": "over all",
+        "position": 2
+      },
+      {
+        "gloss": "Naphath",
+        "position": 3
+      },
+      {
+        "gloss": "dor",
+        "position": 4
+      },
+      {
+        "gloss": "Taphath",
+        "position": 5
+      },
+      {
+        "gloss": "the daughter of",
+        "position": 6
+      },
+      {
+        "gloss": "Solomon",
+        "position": 7
+      },
+      {
+        "gloss": "had become",
+        "position": 8
+      },
+      {
+        "gloss": "his",
+        "position": 9
+      },
+      {
+        "gloss": "wife",
+        "position": 10
+      }
+    ],
+    "translation": "[Ben|0]-[Abinadab|1], [over all|2] [Naphath|3]-[dor|4]. [Taphath|5], [the daughter of|6] [Solomon|7], [had become|8] [his|9] [wife|10]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
     {
       "analysis": {
         "entry": {
-          "draft": {
-            "article_id": "bbaen--2eabiynaadaab"
-          },
+          "existing": "bnh",
           "word": 0
         },
-        "gloss": "Ben-",
+        "gloss": "Ben",
         "language": "he",
-        "lemma": "בֶּן־אֲבִינָדָב",
+        "lemma": "בֵּן",
         "morph": "HNcmsc",
         "root": "בנה",
         "segments": "בֶּן"
@@ -25,16 +72,14 @@
     {
       "analysis": {
         "entry": {
-          "draft": {
-            "article_id": "bbaen--2eabiynaadaab"
-          },
+          "existing": "2eabiynaadaab",
           "word": 0
         },
         "gloss": "Abinadab",
         "language": "he",
-        "lemma": "בֶּן־אֲבִינָדָב",
+        "lemma": "אֲבִינָדָב",
         "morph": "HNp",
-        "root": "בנה",
+        "root": "נדב",
         "segments": "אֲבִינָדָב"
       },
       "position": 1,
@@ -46,7 +91,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "over all",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -62,7 +107,7 @@
           "existing": "nwp",
           "word": 4
         },
-        "gloss": "Naphath of",
+        "gloss": "Naphath",
         "language": "he",
         "lemma": "נָפָה",
         "morph": "HNcfsc",
@@ -78,7 +123,7 @@
           "existing": "ddo2r",
           "word": 0
         },
-        "gloss": "Dor",
+        "gloss": "dor",
         "language": "he",
         "lemma": "דֹּאר",
         "morph": "HNp",
@@ -146,7 +191,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "she became",
+        "gloss": "had become",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3fs",
@@ -162,7 +207,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "of him",
+        "gloss": "his",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -178,7 +223,7 @@
           "existing": "2nx",
           "word": 0
         },
-        "gloss": "a wife",
+        "gloss": "wife",
         "language": "he",
         "lemma": "אִשָּׁה",
         "morph": "HR/Ncfsa",

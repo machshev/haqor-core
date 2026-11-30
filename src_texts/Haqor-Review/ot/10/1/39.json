@@ -1,6 +1,87 @@
 {
   "book": 10,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "took",
+        "position": 0
+      },
+      {
+        "gloss": "Zadok",
+        "position": 1
+      },
+      {
+        "gloss": "the priest",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "the horn of",
+        "position": 4
+      },
+      {
+        "gloss": "oil",
+        "position": 5
+      },
+      {
+        "gloss": "from",
+        "position": 6
+      },
+      {
+        "gloss": "the tent",
+        "position": 7
+      },
+      {
+        "gloss": "and anointed",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "Solomon",
+        "position": 10
+      },
+      {
+        "gloss": "They blew",
+        "position": 11
+      },
+      {
+        "gloss": "the ram’s horn",
+        "position": 12
+      },
+      {
+        "gloss": "and said",
+        "position": 13
+      },
+      {
+        "gloss": "all",
+        "position": 14
+      },
+      {
+        "gloss": "the people",
+        "position": 15
+      },
+      {
+        "gloss": "Long live",
+        "position": 16
+      },
+      {
+        "gloss": "King",
+        "position": 17
+      },
+      {
+        "gloss": "Solomon",
+        "position": 18
+      }
+    ],
+    "translation": "[Zadok|1] [the priest|2] [took|0] {([object|3])} [the horn of|4] [oil|5] [from|6] [the tent|7] [and anointed|8] {([object|9])} [Solomon|10]. [They blew|11] [the ram’s horn|12], [and|13] [all|14] [the people|15] [said|13], “[Long live|16] [King|17] [Solomon|18]!”"
+  },
   "source": "ot",
   "verse": 39,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and he took",
+        "gloss": "took",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqw3ms",
@@ -58,7 +139,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +219,7 @@
           "existing": "mx7",
           "word": 0
         },
-        "gloss": "and he anointed",
+        "gloss": "and anointed",
         "language": "he",
         "lemma": "מָשַׁח",
         "morph": "HC/Vqw3ms",
@@ -154,7 +235,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -186,7 +267,7 @@
           "existing": "tq3",
           "word": 0
         },
-        "gloss": "and they gave a blast",
+        "gloss": "They blew",
         "language": "he",
         "lemma": "תָּקַע",
         "morph": "HC/Vqw3mp",
@@ -202,7 +283,7 @@
           "existing": "xpr",
           "word": 0
         },
-        "gloss": "on the ram's horn",
+        "gloss": "the ram’s horn",
         "language": "he",
         "lemma": "שׁוֹפָר",
         "morph": "HRd/Ncmsa",
@@ -218,7 +299,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and they said",
+        "gloss": "and said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3mp",
@@ -266,7 +347,7 @@
           "existing": "7yh",
           "word": 1
         },
-        "gloss": "may he live",
+        "gloss": "Long live",
         "language": "he",
         "lemma": "חָיָה",
         "morph": "HVqj3ms",
@@ -282,7 +363,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king",
+        "gloss": "King",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",

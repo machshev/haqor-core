@@ -1,6 +1,31 @@
 {
   "book": 10,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He made",
+        "position": 0
+      },
+      {
+        "gloss": "for the house",
+        "position": 1
+      },
+      {
+        "gloss": "windows",
+        "position": 2
+      },
+      {
+        "gloss": "with frames",
+        "position": 3
+      },
+      {
+        "gloss": "recessed",
+        "position": 4
+      }
+    ],
+    "translation": "[He made|0] [windows|2] [for the house|1] [with|3] [recessed|4] [frames|3]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +35,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and he made",
+        "gloss": "He made",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqw3ms",
@@ -42,7 +67,7 @@
           "existing": "7ll",
           "word": 2
         },
-        "gloss": "windows of",
+        "gloss": "windows",
         "language": "he",
         "lemma": "חַלּוֹן",
         "morph": "HNcbpc",
@@ -58,7 +83,7 @@
           "existing": "xqp",
           "word": 3
         },
-        "gloss": "frames",
+        "gloss": "with frames",
         "language": "he",
         "lemma": "שָׁקוּף",
         "morph": "HNcmpa",
@@ -74,7 +99,7 @@
           "existing": "26m",
           "word": 0
         },
-        "gloss": "shut",
+        "gloss": "recessed",
         "language": "he",
         "lemma": "אָטַם",
         "morph": "HVqsmpa",

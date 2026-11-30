@@ -1,6 +1,39 @@
 {
   "book": 10,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Now was",
+        "position": 0
+      },
+      {
+        "gloss": "King",
+        "position": 1
+      },
+      {
+        "gloss": "Solomon",
+        "position": 2
+      },
+      {
+        "gloss": "king",
+        "position": 3
+      },
+      {
+        "gloss": "over",
+        "position": 4
+      },
+      {
+        "gloss": "all of",
+        "position": 5
+      },
+      {
+        "gloss": "Israel",
+        "position": 6
+      }
+    ],
+    "translation": "[Now|0] [King|1] [Solomon|2] [was|0] [king|3] [over|4] [all of|5] [Israel|6]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and he was",
+        "gloss": "Now was",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -26,7 +59,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king",
+        "gloss": "King",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -90,7 +123,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",

@@ -1,6 +1,83 @@
 {
   "book": 10,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "supplied provisions for",
+        "position": 0
+      },
+      {
+        "gloss": "governors",
+        "position": 1
+      },
+      {
+        "gloss": "Those",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "King",
+        "position": 4
+      },
+      {
+        "gloss": "Solomon",
+        "position": 5
+      },
+      {
+        "gloss": "and",
+        "position": 6
+      },
+      {
+        "gloss": "all",
+        "position": 7
+      },
+      {
+        "gloss": "who came",
+        "position": 8
+      },
+      {
+        "gloss": "to",
+        "position": 9
+      },
+      {
+        "gloss": "the table of",
+        "position": 10
+      },
+      {
+        "gloss": "King",
+        "position": 11
+      },
+      {
+        "gloss": "Solomon",
+        "position": 12
+      },
+      {
+        "gloss": "each",
+        "position": 13
+      },
+      {
+        "gloss": "in his assigned month",
+        "position": 14
+      },
+      {
+        "gloss": "nothing",
+        "position": 15
+      },
+      {
+        "gloss": "They let be lacking",
+        "position": 16
+      },
+      {
+        "gloss": "in any respect",
+        "position": 17
+      }
+    ],
+    "translation": "[Those|2] [governors|1] [supplied provisions for|0] {([object|3])} [King|4] [Solomon|5] [and|6] [all|7] [who came|8] [to|9] [the table of|10] [King|11] [Solomon|12], [each|13] [in his assigned month|14]. [They let|16] [nothing|15] [be lacking|16] [in any respect|17]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "kwl",
           "word": 0
         },
-        "gloss": "and they supplied",
+        "gloss": "supplied provisions for",
         "language": "he",
         "lemma": "כּוּל",
         "morph": "HC/Vlp3cp",
@@ -26,7 +103,7 @@
           "existing": "n9b",
           "word": 0
         },
-        "gloss": "the overseers",
+        "gloss": "governors",
         "language": "he",
         "lemma": "נָצַב",
         "morph": "HTd/VNrmpa",
@@ -42,7 +119,7 @@
           "existing": "2lh",
           "word": 2
         },
-        "gloss": "these",
+        "gloss": "Those",
         "language": "he",
         "lemma": "אֵלֶּה",
         "morph": "HTd/Pdxcp",
@@ -58,7 +135,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +151,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king",
+        "gloss": "King",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -106,7 +183,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -122,7 +199,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "every",
+        "gloss": "all",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -138,7 +215,7 @@
           "existing": "qrb",
           "word": 4
         },
-        "gloss": "person approaching",
+        "gloss": "who came",
         "language": "he",
         "lemma": "קָרֵב",
         "morph": "HTd/Aamsa",
@@ -186,7 +263,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king",
+        "gloss": "King",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -234,7 +311,7 @@
           "existing": "7dx",
           "word": 0
         },
-        "gloss": "month his",
+        "gloss": "in his assigned month",
         "language": "he",
         "lemma": "חֹדֶשׁ",
         "morph": "HNcmsc/Sp3ms",
@@ -250,7 +327,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "nothing",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -266,7 +343,7 @@
           "existing": "3dr",
           "word": 4
         },
-        "gloss": "they left lacking",
+        "gloss": "They let be lacking",
         "language": "he",
         "lemma": "עָדַר",
         "morph": "HVpi3mp",
@@ -282,7 +359,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "anything",
+        "gloss": "in any respect",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmsa",

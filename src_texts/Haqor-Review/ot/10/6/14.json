@@ -1,6 +1,31 @@
 {
   "book": 10,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And built",
+        "position": 0
+      },
+      {
+        "gloss": "Solomon",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the house",
+        "position": 3
+      },
+      {
+        "gloss": "and finished it",
+        "position": 4
+      }
+    ],
+    "translation": "[And|0] [Solomon|1] [built|0] {([object|2])} [the house|3] [and finished it|4]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +35,7 @@
           "existing": "bnh",
           "word": 2
         },
-        "gloss": "and he built",
+        "gloss": "And built",
         "language": "he",
         "lemma": "בָּנָה",
         "morph": "HC/Vqw3ms",
@@ -42,7 +67,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +99,7 @@
           "existing": "klh",
           "word": 1
         },
-        "gloss": "and he finished it",
+        "gloss": "and finished it",
         "language": "he",
         "lemma": "כָּלָה",
         "morph": "HC/Vpw3ms/Sp3ms",

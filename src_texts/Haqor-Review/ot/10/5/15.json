@@ -1,6 +1,103 @@
 {
   "book": 10,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "sent",
+        "position": 0
+      },
+      {
+        "gloss": "Hiram",
+        "position": 1
+      },
+      {
+        "gloss": "king of",
+        "position": 2
+      },
+      {
+        "gloss": "Tyre",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "his servants",
+        "position": 5
+      },
+      {
+        "gloss": "to",
+        "position": 6
+      },
+      {
+        "gloss": "Solomon",
+        "position": 7
+      },
+      {
+        "gloss": "when",
+        "position": 8
+      },
+      {
+        "gloss": "he heard",
+        "position": 9
+      },
+      {
+        "gloss": "that",
+        "position": 10
+      },
+      {
+        "gloss": "him",
+        "position": 11
+      },
+      {
+        "gloss": "they had anointed",
+        "position": 12
+      },
+      {
+        "gloss": "king",
+        "position": 13
+      },
+      {
+        "gloss": "in place of",
+        "position": 14
+      },
+      {
+        "gloss": "his father",
+        "position": 15
+      },
+      {
+        "gloss": "for",
+        "position": 16
+      },
+      {
+        "gloss": "friend",
+        "position": 17
+      },
+      {
+        "gloss": "had been",
+        "position": 18
+      },
+      {
+        "gloss": "Hiram",
+        "position": 19
+      },
+      {
+        "gloss": "David’s",
+        "position": 20
+      },
+      {
+        "gloss": "all",
+        "position": 21
+      },
+      {
+        "gloss": "his life",
+        "position": 22
+      }
+    ],
+    "translation": "[Hiram|1] [king of|2] [Tyre|3] [sent|0] {([object|4])} [his servants|5] [to|6] [Solomon|7] [when|8] [he heard|9] [that|10] [they had anointed|12] [him|11] [king|13] [in place of|14] [his father|15], [for|16] [Hiram|19] [had been|18] [David’s|20] [friend|17] [all|21] [his life|22]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "and he sent",
+        "gloss": "sent",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HC/Vqw3ms",
@@ -43,7 +140,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king of",
+        "gloss": "king of",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HNcmsc",
@@ -75,7 +172,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -91,7 +188,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "servants his",
+        "gloss": "his servants",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmpc/Sp3ms",
@@ -139,7 +236,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "when",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -155,7 +252,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "he had heard",
+        "gloss": "he heard",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HVqp3ms",
@@ -187,7 +284,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← him",
+        "gloss": "him",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3ms",
@@ -203,7 +300,7 @@
           "existing": "mx7",
           "word": 0
         },
-        "gloss": "people had anointed",
+        "gloss": "they had anointed",
         "language": "he",
         "lemma": "מָשַׁח",
         "morph": "HVqp3cp",
@@ -219,7 +316,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "to king",
+        "gloss": "king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HR/Ncmsa",
@@ -251,7 +348,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father his",
+        "gloss": "his father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp3ms",
@@ -283,7 +380,7 @@
           "existing": "2hb",
           "word": 0
         },
-        "gloss": "a friend",
+        "gloss": "friend",
         "language": "he",
         "lemma": "אָהֵב",
         "morph": "HVqrmsa",
@@ -299,7 +396,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "he had been",
+        "gloss": "had been",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3ms",
@@ -332,7 +429,7 @@
           "existing": "ddaawid",
           "word": 0
         },
-        "gloss": "of David",
+        "gloss": "David’s",
         "language": "he",
         "lemma": "דָּוִד",
         "morph": "HR/Np",
@@ -364,7 +461,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "the days",
+        "gloss": "his life",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmpa",

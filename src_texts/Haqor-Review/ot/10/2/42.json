@@ -1,6 +1,119 @@
 {
   "book": 10,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "sent",
+        "position": 0
+      },
+      {
+        "gloss": "The king",
+        "position": 1
+      },
+      {
+        "gloss": "and summoned",
+        "position": 2
+      },
+      {
+        "gloss": "Shimei",
+        "position": 3
+      },
+      {
+        "gloss": "and said",
+        "position": 4
+      },
+      {
+        "gloss": "to him",
+        "position": 5
+      },
+      {
+        "gloss": "not",
+        "position": 6
+      },
+      {
+        "gloss": "Did I make you swear",
+        "position": 7
+      },
+      {
+        "gloss": "by Yahweh",
+        "position": 8
+      },
+      {
+        "gloss": "and warn",
+        "position": 9
+      },
+      {
+        "gloss": "you",
+        "position": 10
+      },
+      {
+        "gloss": "by saying",
+        "position": 11
+      },
+      {
+        "gloss": "The day",
+        "position": 12
+      },
+      {
+        "gloss": "you leave",
+        "position": 13
+      },
+      {
+        "gloss": "and go",
+        "position": 14
+      },
+      {
+        "gloss": "in one direction",
+        "position": 15
+      },
+      {
+        "gloss": "or another",
+        "position": 16
+      },
+      {
+        "gloss": "for certain",
+        "position": 17
+      },
+      {
+        "gloss": "know",
+        "position": 18
+      },
+      {
+        "gloss": "that",
+        "position": 19
+      },
+      {
+        "gloss": "surely",
+        "position": 20
+      },
+      {
+        "gloss": "you will die",
+        "position": 21
+      },
+      {
+        "gloss": "And you said",
+        "position": 22
+      },
+      {
+        "gloss": "to me",
+        "position": 23
+      },
+      {
+        "gloss": "are good",
+        "position": 24
+      },
+      {
+        "gloss": "The terms",
+        "position": 25
+      },
+      {
+        "gloss": "I have heard",
+        "position": 26
+      }
+    ],
+    "translation": "[The king|1] [sent|0] [and summoned|2] [Shimei|3] [and said|4] [to him|5], “[Did I|7] [not|6] [make you swear|7] [by Yahweh|8] [and warn|9] [you|10] [by saying|11], ‘[The day|12] [you leave|13] [and go|14] [in one direction|15] [or another|16], [know|18] [for certain|17] [that|19] [you will|21] [surely|20] [die|21]’? [And you said|22] [to me|23], ‘[The terms|25] [I have heard|26] [are good|24].’"
+  },
   "source": "ot",
   "verse": 42,
   "words": [
@@ -10,7 +123,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "and he sent",
+        "gloss": "sent",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HC/Vqw3ms",
@@ -26,7 +139,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king",
+        "gloss": "The king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -42,7 +155,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "and he summoned",
+        "gloss": "and summoned",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HC/Vqw3ms",
@@ -74,7 +187,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "and said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -106,7 +219,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "¿ not",
+        "gloss": "not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTi/Tn",
@@ -122,7 +235,7 @@
           "existing": "xb3",
           "word": 1
         },
-        "gloss": "did I make swear you",
+        "gloss": "Did I make you swear",
         "language": "he",
         "lemma": "שָׁבַע",
         "morph": "HVhp1cs/Sp2ms",
@@ -154,7 +267,7 @@
           "existing": "3wd",
           "word": 3
         },
-        "gloss": "and did I warn?",
+        "gloss": "and warn",
         "language": "he",
         "lemma": "עוּד",
         "morph": "HC/Vhw1cs",
@@ -186,7 +299,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "saying",
+        "gloss": "by saying",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HR/Vqc",
@@ -202,7 +315,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "on the day",
+        "gloss": "The day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HR/Ncmsc",
@@ -218,7 +331,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "going out you",
+        "gloss": "you leave",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HVqc/Sp2ms",
@@ -234,7 +347,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "and you will go",
+        "gloss": "and go",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HC/Vqq2ms",
@@ -250,7 +363,7 @@
           "existing": "2yn",
           "word": 2
         },
-        "gloss": "where?",
+        "gloss": "in one direction",
         "language": "he",
         "lemma": "אָן",
         "morph": "HD",
@@ -266,7 +379,7 @@
           "existing": "2yn",
           "word": 2
         },
-        "gloss": "and where?",
+        "gloss": "or another",
         "language": "he",
         "lemma": "אָן",
         "morph": "HC/Ti",
@@ -282,7 +395,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "certainly",
+        "gloss": "for certain",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVqa",
@@ -298,7 +411,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "you will know",
+        "gloss": "know",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVqi2ms",
@@ -330,7 +443,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "certainly",
+        "gloss": "surely",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HVqa",
@@ -362,7 +475,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and you said",
+        "gloss": "And you said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw2ms",
@@ -394,7 +507,7 @@
           "existing": "6wb",
           "word": 0
         },
-        "gloss": "is good",
+        "gloss": "are good",
         "language": "he",
         "lemma": "טוֹב",
         "morph": "HAamsa",
@@ -410,7 +523,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "the word",
+        "gloss": "The terms",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HTd/Ncmsa",

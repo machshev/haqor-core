@@ -1,6 +1,39 @@
 {
   "book": 10,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And",
+        "position": 0
+      },
+      {
+        "gloss": "the floor of",
+        "position": 1
+      },
+      {
+        "gloss": "the house",
+        "position": 2
+      },
+      {
+        "gloss": "he overlaid",
+        "position": 3
+      },
+      {
+        "gloss": "with gold",
+        "position": 4
+      },
+      {
+        "gloss": "in the inner room",
+        "position": 5
+      },
+      {
+        "gloss": "and in the outer room",
+        "position": 6
+      }
+    ],
+    "translation": "[And|0] [he overlaid|3] [the floor of|1] [the house|2] [with gold|4], [in the inner room|5] [and in the outer room|6]."
+  },
   "source": "ot",
   "verse": 30,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "And",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -74,7 +107,7 @@
           "existing": "zhb",
           "word": 0
         },
-        "gloss": "gold",
+        "gloss": "with gold",
         "language": "he",
         "lemma": "זָהָב",
         "morph": "HNcmsa",
@@ -90,7 +123,7 @@
           "existing": "pnh",
           "word": 5
         },
-        "gloss": "to within",
+        "gloss": "in the inner room",
         "language": "he",
         "lemma": "פְּנִימָה",
         "morph": "HR/D",
@@ -106,7 +139,7 @@
           "existing": "7w9",
           "word": 1
         },
-        "gloss": "and to the outer",
+        "gloss": "and in the outer room",
         "language": "he",
         "lemma": "חִיצוֹן",
         "morph": "HC/Rd/Aamsa",

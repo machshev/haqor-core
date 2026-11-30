@@ -1,6 +1,71 @@
 {
   "book": 10,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He sent them",
+        "position": 0
+      },
+      {
+        "gloss": "to Lebanon",
+        "position": 1
+      },
+      {
+        "gloss": "ten",
+        "position": 2
+      },
+      {
+        "gloss": "thousand",
+        "position": 3
+      },
+      {
+        "gloss": "a month",
+        "position": 4
+      },
+      {
+        "gloss": "in shifts",
+        "position": 5
+      },
+      {
+        "gloss": "one month",
+        "position": 6
+      },
+      {
+        "gloss": "They spent",
+        "position": 7
+      },
+      {
+        "gloss": "in Lebanon",
+        "position": 8
+      },
+      {
+        "gloss": "and two",
+        "position": 9
+      },
+      {
+        "gloss": "months",
+        "position": 10
+      },
+      {
+        "gloss": "at home",
+        "position": 11
+      },
+      {
+        "gloss": "Adoniram",
+        "position": 12
+      },
+      {
+        "gloss": "was in charge of",
+        "position": 13
+      },
+      {
+        "gloss": "the labor force",
+        "position": 14
+      }
+    ],
+    "translation": "[He sent them|0] [to Lebanon|1], [ten|2] [thousand|3] [a month|4], [in shifts|5]. [They spent|7] [one month|6] [in Lebanon|8] [and two|9] [months|10] [at home|11]. [Adoniram|12] [was in charge of|13] [the labor force|14]."
+  },
   "source": "ot",
   "verse": 28,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "and he sent them",
+        "gloss": "He sent them",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HC/Vqw3ms/Sp3mp",
@@ -26,7 +91,7 @@
           "existing": "lbn",
           "word": 8
         },
-        "gloss": "Lebanon towards",
+        "gloss": "to Lebanon",
         "language": "he",
         "lemma": "לְבָנוֹן",
         "morph": "HNp/Sd",
@@ -74,7 +139,7 @@
           "existing": "7dx",
           "word": 0
         },
-        "gloss": "in the month",
+        "gloss": "a month",
         "language": "he",
         "lemma": "חֹדֶשׁ",
         "morph": "HRd/Ncmsa",
@@ -90,7 +155,7 @@
           "existing": "7lp",
           "word": 0
         },
-        "gloss": "relays",
+        "gloss": "in shifts",
         "language": "he",
         "lemma": "חֲלִיפָה",
         "morph": "HNcfpa",
@@ -106,7 +171,7 @@
           "existing": "7dx",
           "word": 0
         },
-        "gloss": "a month",
+        "gloss": "one month",
         "language": "he",
         "lemma": "חֹדֶשׁ",
         "morph": "HNcmsa",
@@ -122,7 +187,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "they were",
+        "gloss": "They spent",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3mp",
@@ -154,7 +219,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "two",
+        "gloss": "and two",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HAcmda",
@@ -186,7 +251,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "in home his",
+        "gloss": "at home",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -202,7 +267,7 @@
           "existing": "2eadoniyraam",
           "word": 0
         },
-        "gloss": "and Adoniram",
+        "gloss": "Adoniram",
         "language": "he",
         "lemma": "אֲדֹנִירָם",
         "morph": "HC/Np",
@@ -218,7 +283,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "was over",
+        "gloss": "was in charge of",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -234,7 +299,7 @@
           "existing": "ms",
           "word": 0
         },
-        "gloss": "the forced labor",
+        "gloss": "the labor force",
         "language": "he",
         "lemma": "מַס",
         "morph": "HTd/Ncmsa",

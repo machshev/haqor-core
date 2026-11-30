@@ -1,6 +1,59 @@
 {
   "book": 10,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In this way",
+        "position": 0
+      },
+      {
+        "gloss": "he made",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the ten",
+        "position": 3
+      },
+      {
+        "gloss": "stands",
+        "position": 4
+      },
+      {
+        "gloss": "casting",
+        "position": 5
+      },
+      {
+        "gloss": "the same",
+        "position": 6
+      },
+      {
+        "gloss": "measurements",
+        "position": 7
+      },
+      {
+        "gloss": "the same",
+        "position": 8
+      },
+      {
+        "gloss": "shape",
+        "position": 9
+      },
+      {
+        "gloss": "and the same",
+        "position": 10
+      },
+      {
+        "gloss": "They all had",
+        "position": 11
+      }
+    ],
+    "translation": "[In this way|0] [he made|1] {([object|2])} [the ten|3] [stands|4]. [They all had|11] [the same|6] [casting|5], [the same|8] [measurements|7], [and the same|10] [shape|9]."
+  },
   "source": "ot",
   "verse": 37,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "like this",
+        "gloss": "In this way",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HR/Pdxfs",
@@ -42,7 +95,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +127,7 @@
           "existing": "kwn",
           "word": 4
         },
-        "gloss": "the stands",
+        "gloss": "stands",
         "language": "he",
         "lemma": "מְכוֹנָה",
         "morph": "HTd/Ncfpa",
@@ -90,7 +143,7 @@
           "existing": "y9q",
           "word": 1
         },
-        "gloss": "a casting",
+        "gloss": "casting",
         "language": "he",
         "lemma": "מוּצָק",
         "morph": "HNcmsa",
@@ -106,7 +159,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "one",
+        "gloss": "the same",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HAcmsa",
@@ -122,7 +175,7 @@
           "existing": "mdd",
           "word": 0
         },
-        "gloss": "a measurement",
+        "gloss": "measurements",
         "language": "he",
         "lemma": "מִדָּה",
         "morph": "HNcfsa",
@@ -138,7 +191,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "one",
+        "gloss": "the same",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HAcfsa",
@@ -156,7 +209,7 @@
           },
           "word": 0
         },
-        "gloss": "a shape",
+        "gloss": "shape",
         "language": "he",
         "lemma": "קֶצֶב",
         "morph": "HNcmsa",
@@ -172,7 +225,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "one",
+        "gloss": "and the same",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HAcmsa",
@@ -188,7 +241,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "for all of them",
+        "gloss": "They all had",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc/Sp3fp",

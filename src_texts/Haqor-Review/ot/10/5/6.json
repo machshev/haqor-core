@@ -1,6 +1,55 @@
 {
   "book": 10,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "had",
+        "position": 0
+      },
+      {
+        "gloss": "Solomon",
+        "position": 1
+      },
+      {
+        "gloss": "forty",
+        "position": 2
+      },
+      {
+        "gloss": "thousand",
+        "position": 3
+      },
+      {
+        "gloss": "stalls",
+        "position": 4
+      },
+      {
+        "gloss": "for horses",
+        "position": 5
+      },
+      {
+        "gloss": "for his chariots",
+        "position": 6
+      },
+      {
+        "gloss": "and plus two more",
+        "position": 7
+      },
+      {
+        "gloss": "ten",
+        "position": 8
+      },
+      {
+        "gloss": "thousand thousand",
+        "position": 9
+      },
+      {
+        "gloss": "horsemen",
+        "position": 10
+      }
+    ],
+    "translation": "[Solomon|1] [had|0] [forty|2] [thousand|3] [stalls|4] [for horses|5] [for his chariots|6], [and|7] [ten|8] [thousand|9] [horsemen|10] [plus two|7] [thousand|9] [more|7]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it belonged",
+        "gloss": "had",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -26,7 +75,7 @@
           "existing": "xelomoh",
           "word": 0
         },
-        "gloss": "to Solomon",
+        "gloss": "Solomon",
         "language": "he",
         "lemma": "שְׁלֹמֹה",
         "morph": "HR/Np",
@@ -74,7 +123,7 @@
           "existing": "2rh",
           "word": 4
         },
-        "gloss": "stalls of",
+        "gloss": "stalls",
         "language": "he",
         "lemma": "אֻרְיָה",
         "morph": "HNcfpc",
@@ -90,7 +139,7 @@
           "existing": "sws",
           "word": 0
         },
-        "gloss": "horses",
+        "gloss": "for horses",
         "language": "he",
         "lemma": "סוּס",
         "morph": "HNcmpa",
@@ -106,7 +155,7 @@
           "existing": "rkb",
           "word": 4
         },
-        "gloss": "for chariotry his",
+        "gloss": "for his chariots",
         "language": "he",
         "lemma": "מֶרְכָּב",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -122,7 +171,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "and two plus",
+        "gloss": "and plus two more",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HC/Acmda",
@@ -154,7 +203,7 @@
           "existing": "2lp",
           "word": 0
         },
-        "gloss": "thousand",
+        "gloss": "thousand thousand",
         "language": "he",
         "lemma": "אֶלֶף",
         "morph": "HAcbsa",

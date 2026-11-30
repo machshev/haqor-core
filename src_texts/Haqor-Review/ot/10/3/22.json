@@ -1,6 +1,91 @@
 {
   "book": 10,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "said",
+        "position": 0
+      },
+      {
+        "gloss": "The woman",
+        "position": 1
+      },
+      {
+        "gloss": "other",
+        "position": 2
+      },
+      {
+        "gloss": "No",
+        "position": 3
+      },
+      {
+        "gloss": "because",
+        "position": 4
+      },
+      {
+        "gloss": "my son",
+        "position": 5
+      },
+      {
+        "gloss": "is alive",
+        "position": 6
+      },
+      {
+        "gloss": "and your son",
+        "position": 7
+      },
+      {
+        "gloss": "is dead",
+        "position": 8
+      },
+      {
+        "gloss": "The first woman",
+        "position": 9
+      },
+      {
+        "gloss": "replied",
+        "position": 10
+      },
+      {
+        "gloss": "No",
+        "position": 11
+      },
+      {
+        "gloss": "it is",
+        "position": 12
+      },
+      {
+        "gloss": "your son",
+        "position": 13
+      },
+      {
+        "gloss": "who is dead",
+        "position": 14
+      },
+      {
+        "gloss": "and my son",
+        "position": 15
+      },
+      {
+        "gloss": "is alive",
+        "position": 16
+      },
+      {
+        "gloss": "So they argued",
+        "position": 17
+      },
+      {
+        "gloss": "before",
+        "position": 18
+      },
+      {
+        "gloss": "the king",
+        "position": 19
+      }
+    ],
+    "translation": "[The|1] [other|2] [woman|1] [said|0], “[No|3], [because|4] [my son|5] [is alive|6] [and your son|7] [is dead|8].” [The first woman|9] [replied|10], “[No|11], [it is|12] [your son|13] [who is dead|14], [and my son|15] [is alive|16].” [So they argued|17] [before|18] [the king|19]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and she said",
+        "gloss": "said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3fs",
@@ -26,7 +111,7 @@
           "existing": "2nx",
           "word": 0
         },
-        "gloss": "the woman",
+        "gloss": "The woman",
         "language": "he",
         "lemma": "אִשָּׁה",
         "morph": "HTd/Ncfsa",
@@ -58,7 +143,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "In-",
+        "gloss": "No",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -74,7 +159,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "deed",
+        "gloss": "because",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -90,7 +175,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "is son my",
+        "gloss": "my son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc/Sp1cs",
@@ -106,7 +191,7 @@
           "existing": "7yh",
           "word": 0
         },
-        "gloss": "the living one",
+        "gloss": "is alive",
         "language": "he",
         "lemma": "חַי",
         "morph": "HTd/Aamsa",
@@ -122,7 +207,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "and is son your",
+        "gloss": "and your son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HC/Ncmsc/Sp2fs",
@@ -138,7 +223,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "the dead one",
+        "gloss": "is dead",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HTd/Vqrmsa",
@@ -154,7 +239,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "and this one",
+        "gloss": "The first woman",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HC/Pdxfs",
@@ -170,7 +255,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "was saying",
+        "gloss": "replied",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqrfsa",
@@ -186,7 +271,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "In-",
+        "gloss": "No",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -202,7 +287,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "deed",
+        "gloss": "it is",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -218,7 +303,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "is son your",
+        "gloss": "your son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc/Sp2fs",
@@ -234,7 +319,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "the dead one",
+        "gloss": "who is dead",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HTd/Vqrmsa",
@@ -250,7 +335,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "and is son my",
+        "gloss": "and my son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HC/Ncmsc/Sp1cs",
@@ -266,7 +351,7 @@
           "existing": "7yh",
           "word": 0
         },
-        "gloss": "the living one",
+        "gloss": "is alive",
         "language": "he",
         "lemma": "חַי",
         "morph": "HTd/Aamsa",
@@ -282,7 +367,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "and they spoke",
+        "gloss": "So they argued",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HC/Vpw3fp",

@@ -1,6 +1,51 @@
 {
   "book": 10,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "sent the order",
+        "position": 0
+      },
+      {
+        "gloss": "King",
+        "position": 1
+      },
+      {
+        "gloss": "Solomon",
+        "position": 2
+      },
+      {
+        "gloss": "through",
+        "position": 3
+      },
+      {
+        "gloss": "Benaiah",
+        "position": 4
+      },
+      {
+        "gloss": "son of",
+        "position": 5
+      },
+      {
+        "gloss": "Jehoiada",
+        "position": 6
+      },
+      {
+        "gloss": "who struck",
+        "position": 7
+      },
+      {
+        "gloss": "him down",
+        "position": 8
+      },
+      {
+        "gloss": "and he died",
+        "position": 9
+      }
+    ],
+    "translation": "[King|1] [Solomon|2] [sent the order|0] [through|3] [Benaiah|4] [son of|5] [Jehoiada|6], [who struck|7] [him down|8], [and he died|9]."
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "and he sent",
+        "gloss": "sent the order",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HC/Vqw3ms",
@@ -26,7 +71,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king",
+        "gloss": "King",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -58,7 +103,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "by the hand of",
+        "gloss": "through",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc",
@@ -90,7 +135,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the son of",
+        "gloss": "son of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -122,7 +167,7 @@
           "existing": "pg3",
           "word": 0
         },
-        "gloss": "and he fell",
+        "gloss": "who struck",
         "language": "he",
         "lemma": "פָּגַע",
         "morph": "HC/Vqw3ms",
@@ -138,7 +183,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "on him",
+        "gloss": "him down",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3ms",

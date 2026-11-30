@@ -1,6 +1,43 @@
 {
   "book": 10,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He spoke",
+        "position": 0
+      },
+      {
+        "gloss": "three",
+        "position": 1
+      },
+      {
+        "gloss": "thousand",
+        "position": 2
+      },
+      {
+        "gloss": "proverbs",
+        "position": 3
+      },
+      {
+        "gloss": "and numbered",
+        "position": 4
+      },
+      {
+        "gloss": "his songs",
+        "position": 5
+      },
+      {
+        "gloss": "and five",
+        "position": 6
+      },
+      {
+        "gloss": "one thousand",
+        "position": 7
+      }
+    ],
+    "translation": "[He spoke|0] [three|1] [thousand|2] [proverbs|3], [and|4] [his songs|5] [numbered|4] [one thousand|7] [and five|6]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "and he spoke",
+        "gloss": "He spoke",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HC/Vpw3ms",
@@ -74,7 +111,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it was",
+        "gloss": "and numbered",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -90,7 +127,7 @@
           "existing": "xyr",
           "word": 1
         },
-        "gloss": "song his",
+        "gloss": "his songs",
         "language": "he",
         "lemma": "שִׁיר",
         "morph": "HNcbsc/Sp3ms",
@@ -106,7 +143,7 @@
           "existing": "7mx",
           "word": 0
         },
-        "gloss": "five",
+        "gloss": "and five",
         "language": "he",
         "lemma": "חָמֵשׁ",
         "morph": "HAcmsa",
@@ -122,7 +159,7 @@
           "existing": "2lp",
           "word": 0
         },
-        "gloss": "and one thousand",
+        "gloss": "one thousand",
         "language": "he",
         "lemma": "אֶלֶף",
         "morph": "HC/Acbsa",

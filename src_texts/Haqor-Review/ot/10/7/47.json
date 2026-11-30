@@ -1,6 +1,59 @@
 {
   "book": 10,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "left unweighed",
+        "position": 0
+      },
+      {
+        "gloss": "Solomon",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "all",
+        "position": 3
+      },
+      {
+        "gloss": "the vessels",
+        "position": 4
+      },
+      {
+        "gloss": "because there were many",
+        "position": 5
+      },
+      {
+        "gloss": "so",
+        "position": 6
+      },
+      {
+        "gloss": "very",
+        "position": 7
+      },
+      {
+        "gloss": "never",
+        "position": 8
+      },
+      {
+        "gloss": "was determined",
+        "position": 9
+      },
+      {
+        "gloss": "The weight of",
+        "position": 10
+      },
+      {
+        "gloss": "the bronze",
+        "position": 11
+      }
+    ],
+    "translation": "[Solomon|1] [left|0] {([object|2])} [all|3] [the vessels|4] [unweighed|0], [because there were|5] [so|6] [very|7] [many|5]. [The weight of|10] [the bronze|11] [was|9] [never|8] [determined|9]."
+  },
   "source": "ot",
   "verse": 47,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "nw7",
           "word": 0
         },
-        "gloss": "and he left",
+        "gloss": "left unweighed",
         "language": "he",
         "lemma": "נוּחַ",
         "morph": "HC/Vhw3ms",
@@ -42,7 +95,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +127,7 @@
           "existing": "klh",
           "word": 0
         },
-        "gloss": "the utensils",
+        "gloss": "the vessels",
         "language": "he",
         "lemma": "כְּלִי",
         "morph": "HTd/Ncmpa",
@@ -90,7 +143,7 @@
           "existing": "rbb",
           "word": 2
         },
-        "gloss": "from abundance",
+        "gloss": "because there were many",
         "language": "he",
         "lemma": "רֹב",
         "morph": "HR/Ncbsa",
@@ -106,7 +159,7 @@
           "existing": "m2d",
           "word": 0
         },
-        "gloss": "very",
+        "gloss": "so",
         "language": "he",
         "lemma": "מְאֹד",
         "morph": "HD",
@@ -138,7 +191,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "never",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -154,7 +207,7 @@
           "existing": "7qr",
           "word": 0
         },
-        "gloss": "it was ascertained",
+        "gloss": "was determined",
         "language": "he",
         "lemma": "חָקַר",
         "morph": "HVNp3ms",
@@ -170,7 +223,7 @@
           "existing": "xql",
           "word": 1
         },
-        "gloss": "the weight of",
+        "gloss": "The weight of",
         "language": "he",
         "lemma": "מִשְׁקָל",
         "morph": "HNcmsc",

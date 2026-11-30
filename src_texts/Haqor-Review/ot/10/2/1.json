@@ -1,6 +1,47 @@
 {
   "book": 10,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "As approached",
+        "position": 0
+      },
+      {
+        "gloss": "the time of",
+        "position": 1
+      },
+      {
+        "gloss": "David’s",
+        "position": 2
+      },
+      {
+        "gloss": "death",
+        "position": 3
+      },
+      {
+        "gloss": "he charged",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "Solomon",
+        "position": 6
+      },
+      {
+        "gloss": "his son",
+        "position": 7
+      },
+      {
+        "gloss": "saying",
+        "position": 8
+      }
+    ],
+    "translation": "[As|0] [the time of|1] [David’s|2] [death|3] [approached|0], [he charged|4] {([object|5])} [Solomon|6] [his son|7], [saying|8],"
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "and they drew near",
+        "gloss": "As approached",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HC/Vqw3mp",
@@ -26,7 +67,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "the days of",
+        "gloss": "the time of",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HNcmpc",
@@ -42,7 +83,7 @@
           "existing": "ddaawid",
           "word": 0
         },
-        "gloss": "David",
+        "gloss": "David’s",
         "language": "he",
         "lemma": "דָּוִד",
         "morph": "HNp",
@@ -58,7 +99,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "to die",
+        "gloss": "death",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HR/Vqc",
@@ -74,7 +115,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "and he commanded",
+        "gloss": "he charged",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HC/Vpw3ms",
@@ -90,7 +131,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +163,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son his",
+        "gloss": "his son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc/Sp3ms",

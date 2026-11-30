@@ -1,6 +1,55 @@
 {
   "book": 10,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "gave orders",
+        "position": 0
+      },
+      {
+        "gloss": "The king",
+        "position": 1
+      },
+      {
+        "gloss": "and they quarried",
+        "position": 2
+      },
+      {
+        "gloss": "stones",
+        "position": 3
+      },
+      {
+        "gloss": "large",
+        "position": 4
+      },
+      {
+        "gloss": "stones",
+        "position": 5
+      },
+      {
+        "gloss": "costly",
+        "position": 6
+      },
+      {
+        "gloss": "to lay the foundation of",
+        "position": 7
+      },
+      {
+        "gloss": "the house",
+        "position": 8
+      },
+      {
+        "gloss": "with stone",
+        "position": 9
+      },
+      {
+        "gloss": "hewn",
+        "position": 10
+      }
+    ],
+    "translation": "[The king|1] [gave orders|0], [and they quarried|2] [large|4] [stones|3], [costly|6] [stones|5], [to lay the foundation of|7] [the house|8] [with|9] [hewn|10] [stone|9]."
+  },
   "source": "ot",
   "verse": 31,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "and he commanded",
+        "gloss": "gave orders",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HC/Vpw3ms",
@@ -26,7 +75,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king",
+        "gloss": "The king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -122,7 +171,7 @@
           "existing": "ysd",
           "word": 0
         },
-        "gloss": "to found",
+        "gloss": "to lay the foundation of",
         "language": "he",
         "lemma": "יָסַד",
         "morph": "HR/Vpc",
@@ -154,7 +203,7 @@
           "existing": "2bn",
           "word": 0
         },
-        "gloss": "stones of",
+        "gloss": "with stone",
         "language": "he",
         "lemma": "אֶבֶן",
         "morph": "HNcfpc",
@@ -170,7 +219,7 @@
           "existing": "gzh",
           "word": 1
         },
-        "gloss": "hewn stone",
+        "gloss": "hewn",
         "language": "he",
         "lemma": "גָּזִית",
         "morph": "HNcfsa",

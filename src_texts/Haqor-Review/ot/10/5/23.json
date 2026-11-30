@@ -1,6 +1,111 @@
 {
   "book": 10,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "My servants",
+        "position": 0
+      },
+      {
+        "gloss": "will bring the logs down",
+        "position": 1
+      },
+      {
+        "gloss": "from",
+        "position": 2
+      },
+      {
+        "gloss": "Lebanon",
+        "position": 3
+      },
+      {
+        "gloss": "to the sea",
+        "position": 4
+      },
+      {
+        "gloss": "I",
+        "position": 5
+      },
+      {
+        "gloss": "will make them into",
+        "position": 6
+      },
+      {
+        "gloss": "rafts",
+        "position": 7
+      },
+      {
+        "gloss": "on the sea",
+        "position": 8
+      },
+      {
+        "gloss": "to reach",
+        "position": 9
+      },
+      {
+        "gloss": "the place",
+        "position": 10
+      },
+      {
+        "gloss": "that",
+        "position": 11
+      },
+      {
+        "gloss": "you specify",
+        "position": 12
+      },
+      {
+        "gloss": "for me",
+        "position": 13
+      },
+      {
+        "gloss": "I will break them up",
+        "position": 14
+      },
+      {
+        "gloss": "there",
+        "position": 15
+      },
+      {
+        "gloss": "and you",
+        "position": 16
+      },
+      {
+        "gloss": "can carry them away",
+        "position": 17
+      },
+      {
+        "gloss": "You",
+        "position": 18
+      },
+      {
+        "gloss": "will fulfill",
+        "position": 19
+      },
+      {
+        "gloss": "object",
+        "position": 20
+      },
+      {
+        "gloss": "my wish",
+        "position": 21
+      },
+      {
+        "gloss": "by supplying",
+        "position": 22
+      },
+      {
+        "gloss": "food",
+        "position": 23
+      },
+      {
+        "gloss": "for my household",
+        "position": 24
+      }
+    ],
+    "translation": "[My servants|0] [will bring the logs down|1] [from|2] [Lebanon|3] [to the sea|4]. [I|5] [will make them into|6] [rafts|7] [on the sea|8] [to reach|9] [the place|10] [that|11] [you specify|12] [for me|13]. [I will break them up|14] [there|15], [and you|16] [can carry them away|17]. [You|18] [will fulfill|19] {([object|20])} [my wish|21] [by supplying|22] [food|23] [for my household|24].”"
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,7 +115,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "servants my",
+        "gloss": "My servants",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmpc/Sp1cs",
@@ -26,7 +131,7 @@
           "existing": "yrd",
           "word": 0
         },
-        "gloss": "they will bring them down",
+        "gloss": "will bring the logs down",
         "language": "he",
         "lemma": "יָרַד",
         "morph": "HVhi3mp",
@@ -74,7 +179,7 @@
           "existing": "ymm",
           "word": 0
         },
-        "gloss": "the sea towards",
+        "gloss": "to the sea",
         "language": "he",
         "lemma": "יָם",
         "morph": "HNcmsa/Sd",
@@ -90,7 +195,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "and I",
+        "gloss": "I",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HC/Pp1cs",
@@ -106,7 +211,7 @@
           "existing": "cwm",
           "word": 0
         },
-        "gloss": "I will make them",
+        "gloss": "will make them into",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HVqi1cs/Sp3mp",
@@ -154,7 +259,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "to reach",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -186,7 +291,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -202,7 +307,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "you will send",
+        "gloss": "you specify",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HVqi2ms",
@@ -218,7 +323,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to me",
+        "gloss": "for me",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR/Sp1cs",
@@ -234,7 +339,7 @@
           "existing": "np9",
           "word": 0
         },
-        "gloss": "and I will break up them",
+        "gloss": "I will break them up",
         "language": "he",
         "lemma": "נָפַץ",
         "morph": "HC/Vpq1cs/Sp3mp",
@@ -282,7 +387,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "you will carry them away",
+        "gloss": "can carry them away",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqi2ms",
@@ -298,7 +403,7 @@
           "existing": "2nt",
           "word": 0
         },
-        "gloss": "and you",
+        "gloss": "You",
         "language": "he",
         "lemma": "אַתָּה",
         "morph": "HC/Pp2ms",
@@ -314,7 +419,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "you will do",
+        "gloss": "will fulfill",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqi2ms",
@@ -330,7 +435,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -346,7 +451,7 @@
           "existing": "7p9",
           "word": 1
         },
-        "gloss": "desire my",
+        "gloss": "my wish",
         "language": "he",
         "lemma": "חֵפֶץ",
         "morph": "HNcmsc/Sp1cs",
@@ -362,7 +467,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "by giving",
+        "gloss": "by supplying",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HR/Vqc",
@@ -378,7 +483,7 @@
           "existing": "l7m",
           "word": 0
         },
-        "gloss": "the food of",
+        "gloss": "food",
         "language": "he",
         "lemma": "לֶחֶם",
         "morph": "HNcbsc",
@@ -394,7 +499,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "household my",
+        "gloss": "for my household",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc/Sp1cs",

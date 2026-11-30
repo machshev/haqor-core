@@ -1,6 +1,67 @@
 {
   "book": 10,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "came",
+        "position": 0
+      },
+      {
+        "gloss": "Adonijah",
+        "position": 1
+      },
+      {
+        "gloss": "son of",
+        "position": 2
+      },
+      {
+        "gloss": "Haggith",
+        "position": 3
+      },
+      {
+        "gloss": "to",
+        "position": 4
+      },
+      {
+        "gloss": "Bath",
+        "position": 5
+      },
+      {
+        "gloss": "sheba",
+        "position": 6
+      },
+      {
+        "gloss": "the mother of",
+        "position": 7
+      },
+      {
+        "gloss": "Solomon",
+        "position": 8
+      },
+      {
+        "gloss": "She asked",
+        "position": 9
+      },
+      {
+        "gloss": "in peace",
+        "position": 10
+      },
+      {
+        "gloss": "Do you come",
+        "position": 11
+      },
+      {
+        "gloss": "He answered",
+        "position": 12
+      },
+      {
+        "gloss": "In peace",
+        "position": 13
+      }
+    ],
+    "translation": "[Adonijah|1] [son of|2] [Haggith|3] [came|0] [to|4] [Bath|5][sheba|6], [the mother of|7] [Solomon|8]. [She asked|9], “[Do you come|11] [in peace|10]?” [He answered|12], “[In peace|13].”"
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he came",
+        "gloss": "came",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqw3ms",
@@ -42,7 +103,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the son of",
+        "gloss": "son of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -90,7 +151,7 @@
           "existing": "bbat--xaeba3",
           "word": 0
         },
-        "gloss": "Bath-",
+        "gloss": "Bath",
         "language": "he",
         "lemma": "בַּת־שֶׁבַע",
         "morph": "HNp",
@@ -106,7 +167,7 @@
           "existing": "bbat--xaeba3",
           "word": 0
         },
-        "gloss": "-sheba",
+        "gloss": "sheba",
         "language": "he",
         "lemma": "בַּת־שֶׁבַע",
         "morph": "HAcfsa",
@@ -154,7 +215,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and she said",
+        "gloss": "She asked",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3fs",
@@ -170,7 +231,7 @@
           "existing": "xlm",
           "word": 0
         },
-        "gloss": "¿ peace",
+        "gloss": "in peace",
         "language": "he",
         "lemma": "שָׁלוֹם",
         "morph": "HTi/Ncmsa",
@@ -186,7 +247,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "are coming you",
+        "gloss": "Do you come",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqc/Sp2ms",
@@ -202,7 +263,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "He answered",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -218,7 +279,7 @@
           "existing": "xlm",
           "word": 0
         },
-        "gloss": "peace",
+        "gloss": "In peace",
         "language": "he",
         "lemma": "שָׁלוֹם",
         "morph": "HNcmsa",

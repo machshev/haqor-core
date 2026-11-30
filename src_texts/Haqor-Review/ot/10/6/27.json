@@ -1,6 +1,123 @@
 {
   "book": 10,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He set",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the cherubim",
+        "position": 2
+      },
+      {
+        "gloss": "inside",
+        "position": 3
+      },
+      {
+        "gloss": "the room",
+        "position": 4
+      },
+      {
+        "gloss": "innermost",
+        "position": 5
+      },
+      {
+        "gloss": "and spread out",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "the wings of",
+        "position": 8
+      },
+      {
+        "gloss": "the cherubim",
+        "position": 9
+      },
+      {
+        "gloss": "touched",
+        "position": 10
+      },
+      {
+        "gloss": "The wing of",
+        "position": 11
+      },
+      {
+        "gloss": "one",
+        "position": 12
+      },
+      {
+        "gloss": "one wall",
+        "position": 13
+      },
+      {
+        "gloss": "and the wing of",
+        "position": 14
+      },
+      {
+        "gloss": "the cherub",
+        "position": 15
+      },
+      {
+        "gloss": "second",
+        "position": 16
+      },
+      {
+        "gloss": "touched",
+        "position": 17
+      },
+      {
+        "gloss": "the wall",
+        "position": 18
+      },
+      {
+        "gloss": "other",
+        "position": 19
+      },
+      {
+        "gloss": "Their wings",
+        "position": 20
+      },
+      {
+        "gloss": "toward",
+        "position": 21
+      },
+      {
+        "gloss": "the center of",
+        "position": 22
+      },
+      {
+        "gloss": "the room",
+        "position": 23
+      },
+      {
+        "gloss": "touched",
+        "position": 24
+      },
+      {
+        "gloss": "wing",
+        "position": 25
+      },
+      {
+        "gloss": "to",
+        "position": 26
+      },
+      {
+        "gloss": "wing",
+        "position": 27
+      }
+    ],
+    "translation": "[He set|0] {([object|1])} [the cherubim|2] [inside|3] [the|4] [innermost|5] [room|4] [and spread out|6] {([object|7])} [the wings of|8] [the cherubim|9]. [The wing of|11] [one|12] [touched|10] [one wall|13], [and the wing of|14] [the|15] [second|16] [cherub|15] [touched|17] [the|18] [other|19] [wall|18]. [Their wings|20] [touched|24] [wing|25] [to|26] [wing|27] [toward|21] [the center of|22] [the room|23]."
+  },
   "source": "ot",
   "verse": 27,
   "words": [
@@ -10,7 +127,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and he put",
+        "gloss": "He set",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqw3ms",
@@ -26,7 +143,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +175,7 @@
           "existing": "twk",
           "word": 0
         },
-        "gloss": "in the middle of",
+        "gloss": "inside",
         "language": "he",
         "lemma": "תָּוֶךְ",
         "morph": "HR/Ncmsc",
@@ -74,7 +191,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "the house",
+        "gloss": "the room",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HTd/Ncmsa",
@@ -90,7 +207,7 @@
           "existing": "pnh",
           "word": 4
         },
-        "gloss": "inner",
+        "gloss": "innermost",
         "language": "he",
         "lemma": "פְּנִימִי",
         "morph": "HTd/Aamsa",
@@ -106,7 +223,7 @@
           "existing": "prc",
           "word": 0
         },
-        "gloss": "and they spread out",
+        "gloss": "and spread out",
         "language": "he",
         "lemma": "פָּרַשׂ",
         "morph": "HC/Vqw3mp",
@@ -122,7 +239,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -170,7 +287,7 @@
           "existing": "ng3",
           "word": 0
         },
-        "gloss": "and it touched",
+        "gloss": "touched",
         "language": "he",
         "lemma": "נָגַע",
         "morph": "HC/Vqw3fs",
@@ -186,7 +303,7 @@
           "existing": "knp",
           "word": 0
         },
-        "gloss": "the wing of",
+        "gloss": "The wing of",
         "language": "he",
         "lemma": "כָּנָף",
         "morph": "HNcfsc",
@@ -202,7 +319,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "the one cherub",
+        "gloss": "one",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HTd/Acmsa",
@@ -218,7 +335,7 @@
           "existing": "qyr",
           "word": 0
         },
-        "gloss": "the wall",
+        "gloss": "one wall",
         "language": "he",
         "lemma": "קִיר",
         "morph": "HRd/Ncmsa",
@@ -282,7 +399,7 @@
           "existing": "ng3",
           "word": 0
         },
-        "gloss": "was touching",
+        "gloss": "touched",
         "language": "he",
         "lemma": "נָגַע",
         "morph": "HVqrfsa",
@@ -314,7 +431,7 @@
           "existing": "xnh",
           "word": 4
         },
-        "gloss": "second",
+        "gloss": "other",
         "language": "he",
         "lemma": "שֵׁנִי",
         "morph": "HTd/Aomsa",
@@ -330,7 +447,7 @@
           "existing": "knp",
           "word": 0
         },
-        "gloss": "and wings their",
+        "gloss": "Their wings",
         "language": "he",
         "lemma": "כָּנָף",
         "morph": "HC/Ncfdc/Sp3mp",
@@ -346,7 +463,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "toward",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -362,7 +479,7 @@
           "existing": "twk",
           "word": 0
         },
-        "gloss": "the middle of",
+        "gloss": "the center of",
         "language": "he",
         "lemma": "תָּוֶךְ",
         "morph": "HNcmsc",
@@ -378,7 +495,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "the house",
+        "gloss": "the room",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HTd/Ncmsa",
@@ -394,7 +511,7 @@
           "existing": "ng3",
           "word": 0
         },
-        "gloss": "were touching",
+        "gloss": "touched",
         "language": "he",
         "lemma": "נָגַע",
         "morph": "HVqrfpa",
