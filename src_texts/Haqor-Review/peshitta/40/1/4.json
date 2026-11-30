@@ -44,7 +44,8 @@
                 "resolve the bearer and validate its name article against the current lexicon"
               ]
             }
-          }
+          },
+          "word": 0
         },
         "evidence": "In אָרָמ אַולֵדֿ לעַמִינָדָֿבֿ, Aram is the father of Amminadab. The genealogy continues from verse 3, where Aram is named as Hezron’s son.",
         "gloss": "Aram",
@@ -53,7 +54,8 @@
         "morphology": "Masculine singular personal name with no prefix or suffix, serving as the subject of אַולֵדֿ.",
         "qualifier": "",
         "root": "ארמ",
-        "sense": "Aram, son of Hezron"
+        "sense": "Aram, son of Hezron",
+        "root_status": "filing key; derivation unestablished"
       },
       "position": 0,
       "surface": "אָרָמ"
@@ -141,7 +143,7 @@
         "evidence": "In עַמִינָדָֿבֿ אַולֵדֿ לנַחשָונ, Amminadab fathers Nahshon. The next clause repeats the name without ל as its subject and says that Nahshon fathered Salmon. Ruth 4:20 gives the same succession.",
         "gloss": "Nahshon",
         "language": "syc",
-        "lemma": "נַחשָונ",
+        "lemma": "נַחשֻונ",
         "morphology": "Masculine singular personal name with prefixed ל marking the direct object of אַולֵדֿ, “fathered.”",
         "qualifier": "",
         "root": "נחש",
@@ -186,6 +188,20 @@
       },
       "position": 7,
       "surface": "אַולֵדֿ"
+    },
+    {
+      "position": 8,
+      "surface": "לסַלמָונ",
+      "analysis": {
+        "entry": {
+          "existing": "salmaawn5",
+          "word": 0
+        },
+        "language": "syc",
+        "lemma": "סַלמָונ",
+        "root": "סלמונ",
+        "root_status": "filing key; derivation unestablished"
+      }
     }
   ]
 }

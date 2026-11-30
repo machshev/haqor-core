@@ -69,6 +69,18 @@
     {
       "analysis": {
         "entry": {
+          "existing": "zaera7",
+          "word": 0
+        },
+        "evidence": "The ל־ appears on both לפַרצ and וַלזַרח, pairing Perez and Zerah as the sons Judah fathered. מֵנ תָּמָר identifies Tamar as their mother.",
+        "gloss": "Zerah",
+        "language": "syc",
+        "lemma": "זַרח",
+        "morphology": "Masculine singular personal name with prefixed וַ־ ‘and’ and ל־ marking the direct object of אַולֵדֿ ‘fathered’.",
+        "qualifier": "",
+        "root": "זרח",
+        "sense": "Zerah, son of Judah and Tamar and brother of Perez.",
+        "previous_entry": {
           "draft": {
             "article_id": "zar7",
             "base": null,
@@ -108,18 +120,23 @@
               ]
             }
           }
-        },
-        "evidence": "The ל־ appears on both לפַרצ and וַלזַרח, pairing Perez and Zerah as the sons Judah fathered. מֵנ תָּמָר identifies Tamar as their mother.",
-        "gloss": "Zerah",
-        "language": "syc",
-        "lemma": "זַרח",
-        "morphology": "Masculine singular personal name with prefixed וַ־ ‘and’ and ל־ marking the direct object of אַולֵדֿ ‘fathered’.",
-        "qualifier": "",
-        "root": "זרח",
-        "sense": "Zerah, son of Judah and Tamar and brother of Perez."
+        }
       },
       "position": 3,
       "surface": "וַלזַרח"
+    },
+    {
+      "position": 4,
+      "surface": "מֵנ",
+      "analysis": {
+        "entry": {
+          "existing": "mn",
+          "word": 5
+        },
+        "language": "syc",
+        "lemma": "מֵנ",
+        "root": "מנ"
+      }
     },
     {
       "analysis": {
@@ -165,7 +182,8 @@
                 "resolve the bearer and validate its name article against the current lexicon"
               ]
             }
-          }
+          },
+          "word": 0
         },
         "evidence": "In Mat.1.3, Judah is the subject of אַולֵדֿ, “fathered.” After naming both sons, the phrase מֵנ תָּמָר, “by Tamar,” identifies their mother.",
         "gloss": "Tamar",
@@ -225,7 +243,7 @@
         "evidence": "In פַּרצ אַולֵדֿ לחֵצרָונ, Perez fathers Hezron. The next clause repeats Hezron’s name without ל as the subject who fathers Ram.",
         "gloss": "Hezron",
         "language": "syc",
-        "lemma": "חֵצרָונ",
+        "lemma": "חֵצרֻונ",
         "morphology": "Masculine singular personal name with prefixed ל marking the direct object of אַולֵדֿ ‘fathered’.",
         "qualifier": "",
         "root": "חצר",
@@ -311,7 +329,8 @@
                 "resolve the bearer and validate its name article against the current lexicon"
               ]
             }
-          }
+          },
+          "word": 0
         },
         "evidence": "In חֵצרֻונ אַולֵדֿ לָארָמ, “Hezron fathered Aram,” the ל marks the child, just as it marks Hezron in the preceding clause, “Perez fathered Hezron.” Ruth 4:19 calls this son of Hezron רָם (Ram).",
         "gloss": "Aram",
@@ -320,7 +339,8 @@
         "morphology": "Masculine singular personal name with prefixed ל marking the direct object of אַולֵדֿ.",
         "qualifier": "",
         "root": "ארמ",
-        "sense": "Aram, son of Hezron"
+        "sense": "Aram, son of Hezron",
+        "root_status": "filing key; derivation unestablished"
       },
       "position": 11,
       "surface": "לָארָמ"

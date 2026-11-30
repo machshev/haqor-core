@@ -39,7 +39,8 @@
                 "resolve the bearer and validate its name article against the current lexicon"
               ]
             }
-          }
+          },
+          "word": 0
         },
         "evidence": "In סַלמָונ אַולֵדֿ לבָֿעָז מֵנ רָחָבֿ, Salmon is the father, the prefixed ל marks Boaz as the child he fathered, and מֵנ רָחָבֿ identifies Rahab as the mother. Boaz then takes Salmon’s place as subject of the same verb in the next clause.",
         "gloss": "Salmon",
@@ -47,8 +48,9 @@
         "lemma": "סַלמָונ",
         "morphology": "Masculine singular personal name, without prefix or suffix. Subject of אַולֵדֿ.",
         "qualifier": "",
-        "root": "",
-        "sense": "The personal name of the father of Boaz."
+        "root": "סלמונ",
+        "sense": "The personal name of the father of Boaz.",
+        "root_status": "filing key; derivation unestablished"
       },
       "position": 0,
       "surface": "סַלמָונ"
@@ -75,6 +77,18 @@
     {
       "analysis": {
         "entry": {
+          "existing": "bbo3az",
+          "word": 0
+        },
+        "evidence": "סַלמָונ אַולֵדֿ לבָֿעָז מֵנ רָחָבֿ names Boaz as the child Salmon fathered by Rahab. The next clause repeats the name without ל as its subject, בָּעָז אַולֵדֿ לעֻובִֿידֿ, “Boaz fathered Obed”.",
+        "gloss": "Boaz",
+        "language": "syc",
+        "lemma": "בָּעָז",
+        "morphology": "Masculine singular personal name with prefixed ל marking the direct object of אַולֵדֿ, “fathered”.",
+        "qualifier": "",
+        "root": "בעז",
+        "sense": "Boaz, the son of Salmon and Rahab and the father of Obed.",
+        "previous_entry": {
           "draft": {
             "article_id": "bbaa3aaz",
             "base": null,
@@ -110,17 +124,23 @@
             }
           }
         },
-        "evidence": "סַלמָונ אַולֵדֿ לבָֿעָז מֵנ רָחָבֿ names Boaz as the child Salmon fathered by Rahab. The next clause repeats the name without ל as its subject, בָּעָז אַולֵדֿ לעֻובִֿידֿ, “Boaz fathered Obed”.",
-        "gloss": "Boaz",
-        "language": "syc",
-        "lemma": "בָּעָז",
-        "morphology": "Masculine singular personal name with prefixed ל marking the direct object of אַולֵדֿ, “fathered”.",
-        "qualifier": "",
-        "root": "בעז",
-        "sense": "Boaz, the son of Salmon and Rahab and the father of Obed."
+        "root_status": "filing key; derivation unestablished"
       },
       "position": 2,
       "surface": "לבָֿעָז"
+    },
+    {
+      "position": 3,
+      "surface": "מֵנ",
+      "analysis": {
+        "entry": {
+          "existing": "mn",
+          "word": 5
+        },
+        "language": "syc",
+        "lemma": "מֵנ",
+        "root": "מנ"
+      }
     },
     {
       "analysis": {
@@ -143,6 +163,18 @@
     {
       "analysis": {
         "entry": {
+          "existing": "bbo3az",
+          "word": 0
+        },
+        "evidence": "The clause בָּעָז אַולֵדֿ לעֻובִֿידֿ מֵנ רָעֻותֿ says that Boaz fathered Obed by Ruth. The preceding clause names the same Boaz as the son of Salmon and Rahab.",
+        "gloss": "Boaz",
+        "language": "syc",
+        "lemma": "בָּעָז",
+        "morphology": "Masculine singular personal name, unprefixed and unsuffixed, serving as the subject of אַולֵדֿ.",
+        "qualifier": "",
+        "root": "בעז",
+        "sense": "Boaz, the father of Obed by Ruth.",
+        "previous_entry": {
           "draft": {
             "article_id": "bbaa3aaz",
             "base": null,
@@ -178,14 +210,7 @@
             }
           }
         },
-        "evidence": "The clause בָּעָז אַולֵדֿ לעֻובִֿידֿ מֵנ רָעֻותֿ says that Boaz fathered Obed by Ruth. The preceding clause names the same Boaz as the son of Salmon and Rahab.",
-        "gloss": "Boaz",
-        "language": "syc",
-        "lemma": "בָּעָז",
-        "morphology": "Masculine singular personal name, unprefixed and unsuffixed, serving as the subject of אַולֵדֿ.",
-        "qualifier": "",
-        "root": "בעז",
-        "sense": "Boaz, the father of Obed by Ruth."
+        "root_status": "filing key; derivation unestablished"
       },
       "position": 5,
       "surface": "בָּעָז"
@@ -253,7 +278,8 @@
                 "resolve the bearer and validate its name article against the current lexicon"
               ]
             }
-          }
+          },
+          "word": 0
         },
         "evidence": "In בָּעָז אַולֵדֿ לעֻובִֿידֿ מֵנ רָעֻותֿ, Boaz fathers Obed by Ruth. The next clause repeats עֻובִֿידֿ without ל as the subject who fathers Jesse, confirming where the name begins.",
         "gloss": "Obed",
@@ -266,6 +292,19 @@
       },
       "position": 7,
       "surface": "לעֻובִֿידֿ"
+    },
+    {
+      "position": 8,
+      "surface": "מֵנ",
+      "analysis": {
+        "entry": {
+          "existing": "mn",
+          "word": 5
+        },
+        "language": "syc",
+        "lemma": "מֵנ",
+        "root": "מנ"
+      }
     },
     {
       "analysis": {
@@ -308,7 +347,8 @@
                 "resolve the bearer and validate its name article against the current lexicon"
               ]
             }
-          }
+          },
+          "word": 0
         },
         "evidence": "בָּעָז אַולֵדֿ לעֻובִֿידֿ מֵנ רָעֻותֿ means “Boaz fathered Obed by Ruth.” The preceding clause uses the same construction to name Rahab as the mother of Boaz.",
         "gloss": "Ruth",
@@ -366,7 +406,8 @@
                 "resolve the bearer and validate its name article against the current lexicon"
               ]
             }
-          }
+          },
+          "word": 0
         },
         "evidence": "The preceding clause names Obed with prefixed ל as the son Boaz fathered by Ruth. The marked occurrence repeats his name without the prefix in עֻובִֿידֿ אַולֵדֿ לִאישַי, “Obed fathered Jesse.”",
         "gloss": "Obed",
@@ -402,6 +443,18 @@
     {
       "analysis": {
         "entry": {
+          "existing": "yxy",
+          "word": 1
+        },
+        "evidence": "In עֻובִֿידֿ אַולֵדֿ לִאישַי, “Obed fathered Jesse,” Jesse occupies the same position after אַולֵדֿ that Obed occupies in the preceding clause. The prefixed ל marks the child being named.",
+        "gloss": "Jesse",
+        "language": "syc",
+        "lemma": "אִישַי",
+        "morphology": "Masculine singular personal name with prefixed ל marking the direct object of אַולֵדֿ.",
+        "qualifier": "",
+        "root": "אישי",
+        "sense": "Jesse, son of Obed",
+        "previous_entry": {
           "draft": {
             "article_id": "2iyjay",
             "base": null,
@@ -439,15 +492,7 @@
               ]
             }
           }
-        },
-        "evidence": "In עֻובִֿידֿ אַולֵדֿ לִאישַי, “Obed fathered Jesse,” Jesse occupies the same position after אַולֵדֿ that Obed occupies in the preceding clause. The prefixed ל marks the child being named.",
-        "gloss": "Jesse",
-        "language": "syc",
-        "lemma": "אִישַי",
-        "morphology": "Masculine singular personal name with prefixed ל marking the direct object of אַולֵדֿ.",
-        "qualifier": "",
-        "root": "ישי",
-        "sense": "Jesse, son of Obed"
+        }
       },
       "position": 12,
       "surface": "לִאישַי"
