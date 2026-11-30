@@ -1,6 +1,43 @@
 {
   "book": 28,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Never",
+        "position": 0
+      },
+      {
+        "gloss": "promote yourself",
+        "position": 1
+      },
+      {
+        "gloss": "in the presence of",
+        "position": 2
+      },
+      {
+        "gloss": "the king",
+        "position": 3
+      },
+      {
+        "gloss": "and in the place of",
+        "position": 4
+      },
+      {
+        "gloss": "the great",
+        "position": 5
+      },
+      {
+        "gloss": "not",
+        "position": 6
+      },
+      {
+        "gloss": "do stand",
+        "position": 7
+      }
+    ],
+    "translation": "[Never|0] [promote yourself|1] [in the presence of|2] [the king|3] [and|4] [do|7] [not|6] [stand|7] [in the place of|4] [the great|5]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "2ll",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "Never",
         "language": "he",
         "lemma": "אַל",
         "morph": "HTn",
@@ -26,7 +63,7 @@
           "existing": "hdr",
           "word": 1
         },
-        "gloss": "to honor",
+        "gloss": "promote yourself",
         "language": "he",
         "lemma": "הָדַר",
         "morph": "HVtj2ms",
@@ -42,7 +79,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "face",
+        "gloss": "in the presence of",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc",
@@ -58,7 +95,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "the king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HNcmsa",
@@ -74,7 +111,7 @@
           "existing": "qwm",
           "word": 1
         },
-        "gloss": "place",
+        "gloss": "and in the place of",
         "language": "he",
         "lemma": "מָקוֹם",
         "morph": "HC/R/Ncmsc",
@@ -90,7 +127,7 @@
           "existing": "gdl",
           "word": 0
         },
-        "gloss": "great: large",
+        "gloss": "the great",
         "language": "he",
         "lemma": "גָּדוֹל",
         "morph": "HAampa",
@@ -122,7 +159,7 @@
           "existing": "3md",
           "word": 0
         },
-        "gloss": "to stand: stand",
+        "gloss": "do stand",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HVqj2ms",

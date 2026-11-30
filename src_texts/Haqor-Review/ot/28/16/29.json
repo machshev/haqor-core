@@ -1,6 +1,43 @@
 {
   "book": 28,
   "chapter": 16,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "A person",
+        "position": 0
+      },
+      {
+        "gloss": "violent",
+        "position": 1
+      },
+      {
+        "gloss": "entices",
+        "position": 2
+      },
+      {
+        "gloss": "his neighbor",
+        "position": 3
+      },
+      {
+        "gloss": "and leads him",
+        "position": 4
+      },
+      {
+        "gloss": "down a path",
+        "position": 5
+      },
+      {
+        "gloss": "not",
+        "position": 6
+      },
+      {
+        "gloss": "that is good",
+        "position": 7
+      }
+    ],
+    "translation": "[A|0] [violent|1] [person|0] [entices|2] [his neighbor|3] [and leads him|4] [down a path|5] [that is|7] [not|6] [good|7]."
+  },
   "source": "ot",
   "verse": 29,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "man",
+        "gloss": "A person",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsc",
@@ -26,7 +63,7 @@
           "existing": "7ms",
           "word": 0
         },
-        "gloss": "violence",
+        "gloss": "violent",
         "language": "he",
         "lemma": "חָמָס",
         "morph": "HNcmsa",
@@ -42,7 +79,7 @@
           "existing": "pth",
           "word": 1
         },
-        "gloss": "to entice",
+        "gloss": "entices",
         "language": "he",
         "lemma": "פָּתָה",
         "morph": "HVpi3ms",
@@ -58,7 +95,7 @@
           "existing": "r3h",
           "word": 1
         },
-        "gloss": "neighbor",
+        "gloss": "his neighbor",
         "language": "he",
         "lemma": "רֵעַ",
         "morph": "HNcmsc/Sp3ms",
@@ -74,7 +111,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "to go: take",
+        "gloss": "and leads him",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HC/Vhp3ms/Sp3ms",
@@ -90,7 +127,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "way: conduct",
+        "gloss": "down a path",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HR/Ncbsa",
@@ -122,7 +159,7 @@
           "existing": "6wb",
           "word": 0
         },
-        "gloss": "pleasant",
+        "gloss": "that is good",
         "language": "he",
         "lemma": "טוֹב",
         "morph": "HAamsa",

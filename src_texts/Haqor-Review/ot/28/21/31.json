@@ -1,6 +1,35 @@
 {
   "book": 28,
   "chapter": 21,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The horse",
+        "position": 0
+      },
+      {
+        "gloss": "is prepared",
+        "position": 1
+      },
+      {
+        "gloss": "for the day of",
+        "position": 2
+      },
+      {
+        "gloss": "battle",
+        "position": 3
+      },
+      {
+        "gloss": "but belongs to Yahweh",
+        "position": 4
+      },
+      {
+        "gloss": "victory",
+        "position": 5
+      }
+    ],
+    "translation": "[The horse|0] [is prepared|1] [for the day of|2] [battle|3], [but|4] [victory|5] [belongs to Yahweh|4]."
+  },
   "source": "ot",
   "verse": 31,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "sws",
           "word": 0
         },
-        "gloss": "horse",
+        "gloss": "The horse",
         "language": "he",
         "lemma": "סוּס",
         "morph": "HNcmsa",
@@ -26,7 +55,7 @@
           "existing": "kwn",
           "word": 2
         },
-        "gloss": "to establish: prepare",
+        "gloss": "is prepared",
         "language": "he",
         "lemma": "כּוּן",
         "morph": "HVHsmsa",
@@ -42,7 +71,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "day",
+        "gloss": "for the day of",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HR/Ncmsc",
@@ -74,7 +103,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "but belongs to Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HC/R/Np",
@@ -90,7 +119,7 @@
           "existing": "yx3",
           "word": 3
         },
-        "gloss": "deliverance: victory",
+        "gloss": "victory",
         "language": "he",
         "lemma": "תְּשׁוּעָה",
         "morph": "HTd/Ncfsa",

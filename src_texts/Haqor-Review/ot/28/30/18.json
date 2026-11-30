@@ -1,6 +1,39 @@
 {
   "book": 28,
   "chapter": 30,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "three things",
+        "position": 0
+      },
+      {
+        "gloss": "There are",
+        "position": 1
+      },
+      {
+        "gloss": "too wonderful",
+        "position": 2
+      },
+      {
+        "gloss": "for me",
+        "position": 3
+      },
+      {
+        "gloss": "four",
+        "position": 4
+      },
+      {
+        "gloss": "not",
+        "position": 5
+      },
+      {
+        "gloss": "I do understand",
+        "position": 6
+      }
+    ],
+    "translation": "[There are|1] [three things|0] [too wonderful|2] [for me|3], [four|4] [I do|6] [not|5] [understand|6]."
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "xlx",
           "word": 0
         },
-        "gloss": "three",
+        "gloss": "three things",
         "language": "he",
         "lemma": "שָׁלֹשׁ",
         "morph": "HAcmsa",
@@ -26,7 +59,7 @@
           "existing": "hw2",
           "word": 2
         },
-        "gloss": "they(masc.)",
+        "gloss": "There are",
         "language": "he",
         "lemma": "הֵם",
         "morph": "HPp3mp",
@@ -42,7 +75,7 @@
           "existing": "pl2",
           "word": 0
         },
-        "gloss": "to wonder",
+        "gloss": "too wonderful",
         "language": "he",
         "lemma": "פָּלָא",
         "morph": "HVNp3cp",
@@ -58,7 +91,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "from",
+        "gloss": "for me",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR/Sp1cs",
@@ -106,7 +139,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "to know",
+        "gloss": "I do understand",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVqp1cs/Sp3mp",

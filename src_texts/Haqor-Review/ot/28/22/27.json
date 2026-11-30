@@ -1,6 +1,43 @@
 {
   "book": 28,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "If",
+        "position": 0
+      },
+      {
+        "gloss": "nothing",
+        "position": 1
+      },
+      {
+        "gloss": "you have",
+        "position": 2
+      },
+      {
+        "gloss": "to pay with",
+        "position": 3
+      },
+      {
+        "gloss": "why",
+        "position": 4
+      },
+      {
+        "gloss": "should the creditor take",
+        "position": 5
+      },
+      {
+        "gloss": "your bed",
+        "position": 6
+      },
+      {
+        "gloss": "from under you",
+        "position": 7
+      }
+    ],
+    "translation": "[If|0] [you have|2] [nothing|1] [to pay with|3], [why|4] [should the creditor take|5] [your bed|6] [from under you|7]?"
+  },
   "source": "ot",
   "verse": 27,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "If",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -42,7 +79,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "you",
+        "gloss": "you have",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2ms",
@@ -58,7 +95,7 @@
           "existing": "xlm",
           "word": 1
         },
-        "gloss": "to complete",
+        "gloss": "to pay with",
         "language": "he",
         "lemma": "שָׁלֵם",
         "morph": "HR/Vpc",
@@ -74,7 +111,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "what?",
+        "gloss": "why",
         "language": "he",
         "lemma": "מָה",
         "morph": "HR/Ti",
@@ -90,7 +127,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "to take: take",
+        "gloss": "should the creditor take",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVqi3ms",
@@ -106,7 +143,7 @@
           "existing": "xkb",
           "word": 1
         },
-        "gloss": "bed",
+        "gloss": "your bed",
         "language": "he",
         "lemma": "מִשְׁכָּב",
         "morph": "HNcmsc/Sp2ms",
@@ -122,7 +159,7 @@
           "existing": "t7t",
           "word": 0
         },
-        "gloss": "underneath: under",
+        "gloss": "from under you",
         "language": "he",
         "lemma": "תַּחַת",
         "morph": "HR/R/Sp2ms",

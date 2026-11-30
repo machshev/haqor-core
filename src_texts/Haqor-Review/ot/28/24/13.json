@@ -1,6 +1,47 @@
 {
   "book": 28,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "eat",
+        "position": 0
+      },
+      {
+        "gloss": "My son",
+        "position": 1
+      },
+      {
+        "gloss": "honey",
+        "position": 2
+      },
+      {
+        "gloss": "because",
+        "position": 3
+      },
+      {
+        "gloss": "it is good",
+        "position": 4
+      },
+      {
+        "gloss": "and the fresh honey",
+        "position": 5
+      },
+      {
+        "gloss": "is sweet",
+        "position": 6
+      },
+      {
+        "gloss": "on",
+        "position": 7
+      },
+      {
+        "gloss": "your palate",
+        "position": 8
+      }
+    ],
+    "translation": "[My son|1], [eat|0] [honey|2] [because|3] {[it is|4]} [good|4] [and the fresh honey|5] {[is|6]} [sweet|6] [on|7] [your palate|8]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "to eat",
+        "gloss": "eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqv2ms",
@@ -26,7 +67,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: child",
+        "gloss": "My son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc/Sp1cs",
@@ -58,7 +99,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "because",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -74,7 +115,7 @@
           "existing": "6wb",
           "word": 0
         },
-        "gloss": "pleasant",
+        "gloss": "it is good",
         "language": "he",
         "lemma": "טוֹב",
         "morph": "HAamsa",
@@ -90,7 +131,7 @@
           "existing": "nwp",
           "word": 7
         },
-        "gloss": "honey",
+        "gloss": "and the fresh honey",
         "language": "he",
         "lemma": "נֹפֶת",
         "morph": "HC/Ncmsa",
@@ -106,7 +147,7 @@
           "existing": "mtq",
           "word": 0
         },
-        "gloss": "sweet",
+        "gloss": "is sweet",
         "language": "he",
         "lemma": "מָתוֹק",
         "morph": "HAamsa",
@@ -122,7 +163,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "on",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -138,7 +179,7 @@
           "existing": "7nk",
           "word": 5
         },
-        "gloss": "palate",
+        "gloss": "your palate",
         "language": "he",
         "lemma": "חֵךְ",
         "morph": "HNcmsc/Sp2ms",

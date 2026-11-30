@@ -1,6 +1,35 @@
 {
   "book": 28,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The hand of",
+        "position": 0
+      },
+      {
+        "gloss": "the diligent",
+        "position": 1
+      },
+      {
+        "gloss": "will rule",
+        "position": 2
+      },
+      {
+        "gloss": "but the lazy",
+        "position": 3
+      },
+      {
+        "gloss": "will be put",
+        "position": 4
+      },
+      {
+        "gloss": "to forced labor",
+        "position": 5
+      }
+    ],
+    "translation": "[The hand of|0] [the diligent|1] [will rule|2], [but the lazy|3] [will be put|4] [to forced labor|5]."
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand",
+        "gloss": "The hand of",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc",
@@ -26,7 +55,7 @@
           "existing": "7r9",
           "word": 1
         },
-        "gloss": "sharp",
+        "gloss": "the diligent",
         "language": "he",
         "lemma": "חָרוּץ",
         "morph": "HAampa",
@@ -42,7 +71,7 @@
           "existing": "mxl",
           "word": 0
         },
-        "gloss": "to rule",
+        "gloss": "will rule",
         "language": "he",
         "lemma": "מָשַׁל",
         "morph": "HVqi3fs",
@@ -58,7 +87,7 @@
           "existing": "rmh",
           "word": 2
         },
-        "gloss": "slackness",
+        "gloss": "but the lazy",
         "language": "he",
         "lemma": "רְמִיָּה",
         "morph": "HC/Ncfsa",
@@ -74,7 +103,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "to be",
+        "gloss": "will be put",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3fs",
@@ -90,7 +119,7 @@
           "existing": "ms",
           "word": 0
         },
-        "gloss": "taskworker",
+        "gloss": "to forced labor",
         "language": "he",
         "lemma": "מַס",
         "morph": "HR/Ncmsa",

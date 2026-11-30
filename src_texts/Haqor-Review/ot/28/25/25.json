@@ -1,6 +1,47 @@
 {
   "book": 28,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "water",
+        "position": 0
+      },
+      {
+        "gloss": "cold",
+        "position": 1
+      },
+      {
+        "gloss": "to",
+        "position": 2
+      },
+      {
+        "gloss": "a soul",
+        "position": 3
+      },
+      {
+        "gloss": "weary",
+        "position": 4
+      },
+      {
+        "gloss": "news is like",
+        "position": 5
+      },
+      {
+        "gloss": "Good",
+        "position": 6
+      },
+      {
+        "gloss": "from a land",
+        "position": 7
+      },
+      {
+        "gloss": "distant",
+        "position": 8
+      }
+    ],
+    "translation": "[Good|6] [news|5] [from a|7] [distant|8] [land|7] [is like|5] [cold|1] [water|0] [to|2] [a|3] [weary|4] [soul|3]."
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -28,7 +69,7 @@
           },
           "word": 4
         },
-        "gloss": "cool",
+        "gloss": "cold",
         "language": "he",
         "lemma": "קַר",
         "morph": "HAampa",
@@ -44,7 +85,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "to",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -60,7 +101,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "soul",
+        "gloss": "a soul",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsa",
@@ -76,7 +117,7 @@
           "existing": "3yp",
           "word": 0
         },
-        "gloss": "faint",
+        "gloss": "weary",
         "language": "he",
         "lemma": "עָיֵף",
         "morph": "HAafsa",
@@ -92,7 +133,7 @@
           "existing": "xm3",
           "word": 3
         },
-        "gloss": "tidings",
+        "gloss": "news is like",
         "language": "he",
         "lemma": "שְׁמוּעָה",
         "morph": "HC/Ncfsa",
@@ -108,7 +149,7 @@
           "existing": "6wb",
           "word": 0
         },
-        "gloss": "pleasant",
+        "gloss": "Good",
         "language": "he",
         "lemma": "טוֹב",
         "morph": "HAafsa",
@@ -124,7 +165,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land: country/planet",
+        "gloss": "from a land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HR/Ncbsc",
@@ -140,7 +181,7 @@
           "existing": "r7q",
           "word": 2
         },
-        "gloss": "distance",
+        "gloss": "distant",
         "language": "he",
         "lemma": "מֶרְחָק",
         "morph": "HNcmsa",

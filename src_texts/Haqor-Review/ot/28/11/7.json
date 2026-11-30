@@ -1,6 +1,43 @@
 {
   "book": 28,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "When dies",
+        "position": 0
+      },
+      {
+        "gloss": "a person",
+        "position": 1
+      },
+      {
+        "gloss": "wicked",
+        "position": 2
+      },
+      {
+        "gloss": "perishes",
+        "position": 3
+      },
+      {
+        "gloss": "his hope",
+        "position": 4
+      },
+      {
+        "gloss": "and the hopes he placed in",
+        "position": 5
+      },
+      {
+        "gloss": "his strength",
+        "position": 6
+      },
+      {
+        "gloss": "die with him",
+        "position": 7
+      }
+    ],
+    "translation": "[When|0] [a|1] [wicked|2] [person|1] [dies|0], [his hope|4] [perishes|3], [and the hopes he placed in|5] [his strength|6] [die with him|7]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "mwt",
           "word": 1
         },
-        "gloss": "death",
+        "gloss": "When dies",
         "language": "he",
         "lemma": "מָוֶת",
         "morph": "HR/Ncmsc",
@@ -26,7 +63,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "man",
+        "gloss": "a person",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HNcmsa",
@@ -58,7 +95,7 @@
           "existing": "2bd",
           "word": 0
         },
-        "gloss": "to perish",
+        "gloss": "perishes",
         "language": "he",
         "lemma": "אָבַד",
         "morph": "HVqi3fs",
@@ -74,7 +111,7 @@
           "existing": "qwh",
           "word": 2
         },
-        "gloss": "hope",
+        "gloss": "his hope",
         "language": "he",
         "lemma": "תִּקְוָה",
         "morph": "HNcfsa",
@@ -90,7 +127,7 @@
           "existing": "y7l",
           "word": 1
         },
-        "gloss": "hope",
+        "gloss": "and the hopes he placed in",
         "language": "he",
         "lemma": "תּוֹחֶלֶת",
         "morph": "HC/Ncfsc",
@@ -106,7 +143,7 @@
           "existing": "2wn",
           "word": 0
         },
-        "gloss": "strength",
+        "gloss": "his strength",
         "language": "he",
         "lemma": "אָוֶן",
         "morph": "HNcmpa",
@@ -122,7 +159,7 @@
           "existing": "2bd",
           "word": 0
         },
-        "gloss": "to perish",
+        "gloss": "die with him",
         "language": "he",
         "lemma": "אָבַד",
         "morph": "HVqp3fs",

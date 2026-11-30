@@ -1,6 +1,39 @@
 {
   "book": 28,
   "chapter": 26,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "says",
+        "position": 0
+      },
+      {
+        "gloss": "The sluggard",
+        "position": 1
+      },
+      {
+        "gloss": "There’s a lion",
+        "position": 2
+      },
+      {
+        "gloss": "on the road",
+        "position": 3
+      },
+      {
+        "gloss": "A lion",
+        "position": 4
+      },
+      {
+        "gloss": "is out in",
+        "position": 5
+      },
+      {
+        "gloss": "the squares",
+        "position": 6
+      }
+    ],
+    "translation": "[The sluggard|1] [says|0], “[There’s a lion|2] [on the road|3]! [A lion|4] [is out in|5] [the squares|6]!”"
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "says",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -28,7 +61,7 @@
           },
           "word": 1
         },
-        "gloss": "sluggish",
+        "gloss": "The sluggard",
         "language": "he",
         "lemma": "עָצֵל",
         "morph": "HAamsa",
@@ -44,7 +77,7 @@
           "existing": "x7l",
           "word": 0
         },
-        "gloss": "lion",
+        "gloss": "There’s a lion",
         "language": "he",
         "lemma": "שַׁחַל",
         "morph": "HNcmsa",
@@ -60,7 +93,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "way: road",
+        "gloss": "on the road",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HRd/Ncbsa",
@@ -76,7 +109,7 @@
           "existing": "2rh",
           "word": 0
         },
-        "gloss": "lion",
+        "gloss": "A lion",
         "language": "he",
         "lemma": "אַרְיֵה",
         "morph": "HNcmsa",
@@ -92,7 +125,7 @@
           "existing": "byn",
           "word": 0
         },
-        "gloss": "between",
+        "gloss": "is out in",
         "language": "he",
         "lemma": "בַּיִן",
         "morph": "HR",
@@ -108,7 +141,7 @@
           "existing": "r7b",
           "word": 1
         },
-        "gloss": "street/plaza",
+        "gloss": "the squares",
         "language": "he",
         "lemma": "רְחוֹב",
         "morph": "HTd/Ncfpa",

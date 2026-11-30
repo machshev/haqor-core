@@ -1,6 +1,35 @@
 {
   "book": 28,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The plans of",
+        "position": 0
+      },
+      {
+        "gloss": "the righteous",
+        "position": 1
+      },
+      {
+        "gloss": "are just",
+        "position": 2
+      },
+      {
+        "gloss": "but the schemes of",
+        "position": 3
+      },
+      {
+        "gloss": "the wicked",
+        "position": 4
+      },
+      {
+        "gloss": "are deceitful",
+        "position": 5
+      }
+    ],
+    "translation": "[The plans of|0] [the righteous|1] [are just|2], [but the schemes of|3] [the wicked|4] [are deceitful|5]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "7xb",
           "word": 1
         },
-        "gloss": "plot",
+        "gloss": "The plans of",
         "language": "he",
         "lemma": "מַחֲשָׁבָה",
         "morph": "HNcfpc",
@@ -26,7 +55,7 @@
           "existing": "9dq",
           "word": 0
         },
-        "gloss": "righteous",
+        "gloss": "the righteous",
         "language": "he",
         "lemma": "צַדִּיק",
         "morph": "HAampa",
@@ -42,7 +71,7 @@
           "existing": "xp6",
           "word": 0
         },
-        "gloss": "justice",
+        "gloss": "are just",
         "language": "he",
         "lemma": "מִשְׁפָּט",
         "morph": "HNcmsa",
@@ -58,7 +87,7 @@
           "existing": "7bl",
           "word": 9
         },
-        "gloss": "counsel",
+        "gloss": "but the schemes of",
         "language": "he",
         "lemma": "תַּחְבֻּלָה",
         "morph": "HNcfpc",
@@ -74,7 +103,7 @@
           "existing": "rx3",
           "word": 0
         },
-        "gloss": "wicked",
+        "gloss": "the wicked",
         "language": "he",
         "lemma": "רָשָׁע",
         "morph": "HAampa",
@@ -90,7 +119,7 @@
           "existing": "rmh",
           "word": 1
         },
-        "gloss": "deceit",
+        "gloss": "are deceitful",
         "language": "he",
         "lemma": "מִרְמָה",
         "morph": "HNcfsa",

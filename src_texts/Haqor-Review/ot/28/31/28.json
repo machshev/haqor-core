@@ -1,6 +1,31 @@
 {
   "book": 28,
   "chapter": 31,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "rise up",
+        "position": 0
+      },
+      {
+        "gloss": "Her sons",
+        "position": 1
+      },
+      {
+        "gloss": "and call her blessed",
+        "position": 2
+      },
+      {
+        "gloss": "her husband",
+        "position": 3
+      },
+      {
+        "gloss": "also praises her",
+        "position": 4
+      }
+    ],
+    "translation": "[Her sons|1] [rise up|0] [and call her blessed|2]; [her husband|3] [also praises her|4]."
+  },
   "source": "ot",
   "verse": 28,
   "words": [
@@ -10,7 +35,7 @@
           "existing": "qwm",
           "word": 0
         },
-        "gloss": "to arise: rise",
+        "gloss": "rise up",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HVqp3cp",
@@ -26,7 +51,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: child",
+        "gloss": "Her sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc/Sp3fs",
@@ -42,7 +67,7 @@
           "existing": "2xr",
           "word": 2
         },
-        "gloss": "to bless",
+        "gloss": "and call her blessed",
         "language": "he",
         "lemma": "אָשַׁר",
         "morph": "HC/Vpw3mp/Sp3fs",
@@ -58,7 +83,7 @@
           "existing": "b3l",
           "word": 0
         },
-        "gloss": "master: husband",
+        "gloss": "her husband",
         "language": "he",
         "lemma": "בַּעַל",
         "morph": "HNcmsc/Sp3fs",
@@ -74,7 +99,7 @@
           "existing": "hll",
           "word": 0
         },
-        "gloss": "to boast: praise",
+        "gloss": "also praises her",
         "language": "he",
         "lemma": "הָלַל",
         "morph": "HC/Vpw3ms/Sp3fs",

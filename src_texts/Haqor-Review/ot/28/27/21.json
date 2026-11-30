@@ -1,6 +1,39 @@
 {
   "book": 28,
   "chapter": 27,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The crucible",
+        "position": 0
+      },
+      {
+        "gloss": "tests silver",
+        "position": 1
+      },
+      {
+        "gloss": "and the furnace",
+        "position": 2
+      },
+      {
+        "gloss": "tests gold",
+        "position": 3
+      },
+      {
+        "gloss": "A person is tested",
+        "position": 4
+      },
+      {
+        "gloss": "by",
+        "position": 5
+      },
+      {
+        "gloss": "the praise he receives",
+        "position": 6
+      }
+    ],
+    "translation": "[The crucible|0] [tests silver|1] [and the furnace|2] [tests gold|3]. [A person is tested|4] [by|5] [the praise he receives|6]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "9rp",
           "word": 1
         },
-        "gloss": "crucible",
+        "gloss": "The crucible",
         "language": "he",
         "lemma": "מַצְרֵף",
         "morph": "HNcmsa",
@@ -26,7 +59,7 @@
           "existing": "ksp",
           "word": 0
         },
-        "gloss": "silver: money",
+        "gloss": "tests silver",
         "language": "he",
         "lemma": "כֶּסֶף",
         "morph": "HRd/Ncmsa",
@@ -42,7 +75,7 @@
           "existing": "kwr",
           "word": 4
         },
-        "gloss": "furnace",
+        "gloss": "and the furnace",
         "language": "he",
         "lemma": "כּוּר",
         "morph": "HC/Ncmsa",
@@ -58,7 +91,7 @@
           "existing": "zhb",
           "word": 0
         },
-        "gloss": "gold",
+        "gloss": "tests gold",
         "language": "he",
         "lemma": "זָהָב",
         "morph": "HRd/Ncmsa",
@@ -74,7 +107,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "man",
+        "gloss": "A person is tested",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HC/Ncmsa",
@@ -90,7 +123,7 @@
           "existing": "ph",
           "word": 0
         },
-        "gloss": "lip",
+        "gloss": "by",
         "language": "he",
         "lemma": "פֶּה",
         "morph": "HR/Ncmsc",
@@ -106,7 +139,7 @@
           "existing": "hll",
           "word": 3
         },
-        "gloss": "praise",
+        "gloss": "the praise he receives",
         "language": "he",
         "lemma": "מַהֲלָל",
         "morph": "HNcmsc/Sp3ms",

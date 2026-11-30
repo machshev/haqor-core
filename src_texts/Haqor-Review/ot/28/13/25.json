@@ -1,6 +1,39 @@
 {
   "book": 28,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The righteous",
+        "position": 0
+      },
+      {
+        "gloss": "eat",
+        "position": 1
+      },
+      {
+        "gloss": "enough to satisfy",
+        "position": 2
+      },
+      {
+        "gloss": "their appetite",
+        "position": 3
+      },
+      {
+        "gloss": "but the stomach of",
+        "position": 4
+      },
+      {
+        "gloss": "the wicked",
+        "position": 5
+      },
+      {
+        "gloss": "goes hungry",
+        "position": 6
+      }
+    ],
+    "translation": "[The righteous|0] [eat|1] [enough to satisfy|2] [their appetite|3], [but the stomach of|4] [the wicked|5] [goes hungry|6]."
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "9dq",
           "word": 0
         },
-        "gloss": "righteous",
+        "gloss": "The righteous",
         "language": "he",
         "lemma": "צַדִּיק",
         "morph": "HAamsa",
@@ -26,7 +59,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "to eat",
+        "gloss": "eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqrmsa",
@@ -42,7 +75,7 @@
           "existing": "cb3",
           "word": 2
         },
-        "gloss": "satiety",
+        "gloss": "enough to satisfy",
         "language": "he",
         "lemma": "שֹׂבַע",
         "morph": "HR/Ncmsc",
@@ -58,7 +91,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "soul: appetite",
+        "gloss": "their appetite",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsc/Sp3ms",
@@ -74,7 +107,7 @@
           "existing": "b6n",
           "word": 0
         },
-        "gloss": "belly: abdomen",
+        "gloss": "but the stomach of",
         "language": "he",
         "lemma": "בֶּטֶן",
         "morph": "HC/Ncfsc",
@@ -90,7 +123,7 @@
           "existing": "rx3",
           "word": 0
         },
-        "gloss": "wicked",
+        "gloss": "the wicked",
         "language": "he",
         "lemma": "רָשָׁע",
         "morph": "HAampa",
@@ -106,7 +139,7 @@
           "existing": "7sr",
           "word": 0
         },
-        "gloss": "to lack",
+        "gloss": "goes hungry",
         "language": "he",
         "lemma": "חָסֵר",
         "morph": "HVqi3fs",

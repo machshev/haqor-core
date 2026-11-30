@@ -1,6 +1,39 @@
 {
   "book": 28,
   "chapter": 30,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "There is a generation that",
+        "position": 0
+      },
+      {
+        "gloss": "its father",
+        "position": 1
+      },
+      {
+        "gloss": "curses",
+        "position": 2
+      },
+      {
+        "gloss": "and",
+        "position": 3
+      },
+      {
+        "gloss": "its mother",
+        "position": 4
+      },
+      {
+        "gloss": "not",
+        "position": 5
+      },
+      {
+        "gloss": "does bless",
+        "position": 6
+      }
+    ],
+    "translation": "[There is a generation that|0] [curses|2] [its father|1] [and|3] [does|6] [not|5] [bless|6] [its mother|4]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "dwr",
           "word": 0
         },
-        "gloss": "generation",
+        "gloss": "There is a generation that",
         "language": "he",
         "lemma": "דּוֹר",
         "morph": "HNcmsa",
@@ -26,7 +59,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father",
+        "gloss": "its father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp3ms",
@@ -42,7 +75,7 @@
           "existing": "qll",
           "word": 0
         },
-        "gloss": "to lighten",
+        "gloss": "curses",
         "language": "he",
         "lemma": "קָלַל",
         "morph": "HVpi3ms",
@@ -58,7 +91,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -74,7 +107,7 @@
           "existing": "2mm",
           "word": 1
         },
-        "gloss": "mother",
+        "gloss": "its mother",
         "language": "he",
         "lemma": "אֵם",
         "morph": "HNcfsc/Sp3ms",
@@ -106,7 +139,7 @@
           "existing": "brk",
           "word": 0
         },
-        "gloss": "to bless",
+        "gloss": "does bless",
         "language": "he",
         "lemma": "בָּרַךְ",
         "morph": "HVpi3ms",

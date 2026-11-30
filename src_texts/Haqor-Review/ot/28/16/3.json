@@ -1,6 +1,35 @@
 {
   "book": 28,
   "chapter": 16,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Commit",
+        "position": 0
+      },
+      {
+        "gloss": "to",
+        "position": 1
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "your work",
+        "position": 3
+      },
+      {
+        "gloss": "and will be established",
+        "position": 4
+      },
+      {
+        "gloss": "your plans",
+        "position": 5
+      }
+    ],
+    "translation": "[Commit|0] [your work|3] [to|1] [Yahweh|2], [and|4] [your plans|5] [will be established|4]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "gll",
           "word": 3
         },
-        "gloss": "to roll",
+        "gloss": "Commit",
         "language": "he",
         "lemma": "גָּלַל",
         "morph": "HVqv2ms",
@@ -26,7 +55,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to(wards)",
+        "gloss": "to",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -42,7 +71,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -58,7 +87,7 @@
           "existing": "3ch",
           "word": 1
         },
-        "gloss": "deed: work",
+        "gloss": "your work",
         "language": "he",
         "lemma": "מַעֲשֶׂה",
         "morph": "HNcmpc/Sp2ms",
@@ -74,7 +103,7 @@
           "existing": "kwn",
           "word": 2
         },
-        "gloss": "to establish: establish",
+        "gloss": "and will be established",
         "language": "he",
         "lemma": "כּוּן",
         "morph": "HC/VNj3mp",
@@ -90,7 +119,7 @@
           "existing": "7xb",
           "word": 1
         },
-        "gloss": "plot",
+        "gloss": "your plans",
         "language": "he",
         "lemma": "מַחֲשָׁבָה",
         "morph": "HNcfpc/Sp2ms",

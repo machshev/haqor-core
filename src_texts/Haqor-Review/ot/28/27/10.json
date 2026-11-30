@@ -1,6 +1,75 @@
 {
   "book": 28,
   "chapter": 27,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "your friend",
+        "position": 0
+      },
+      {
+        "gloss": "or the friend of",
+        "position": 1
+      },
+      {
+        "gloss": "your father",
+        "position": 2
+      },
+      {
+        "gloss": "Never",
+        "position": 3
+      },
+      {
+        "gloss": "forsake",
+        "position": 4
+      },
+      {
+        "gloss": "and the house of",
+        "position": 5
+      },
+      {
+        "gloss": "your brother",
+        "position": 6
+      },
+      {
+        "gloss": "not",
+        "position": 7
+      },
+      {
+        "gloss": "do go to",
+        "position": 8
+      },
+      {
+        "gloss": "on the day",
+        "position": 9
+      },
+      {
+        "gloss": "disaster strikes you",
+        "position": 10
+      },
+      {
+        "gloss": "is better",
+        "position": 11
+      },
+      {
+        "gloss": "A neighbor",
+        "position": 12
+      },
+      {
+        "gloss": "nearby",
+        "position": 13
+      },
+      {
+        "gloss": "than a brother",
+        "position": 14
+      },
+      {
+        "gloss": "distant",
+        "position": 15
+      }
+    ],
+    "translation": "[Never|3] [forsake|4] [your friend|0] [or the friend of|1] [your father|2], [and|5] [do|8] [not|7] [go to|8] [the house of|5] [your brother|6] [on the day|9] [disaster strikes you|10]. [A|12] [nearby|13] [neighbor|12] [is better|11] [than a|14] [distant|15] [brother|14]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "r3h",
           "word": 1
         },
-        "gloss": "neighbor",
+        "gloss": "your friend",
         "language": "he",
         "lemma": "רֵעַ",
         "morph": "HNcmsc/Sp2ms",
@@ -26,7 +95,7 @@
           "existing": "r3h",
           "word": 1
         },
-        "gloss": "neighbor",
+        "gloss": "or the friend of",
         "language": "he",
         "lemma": "רֵעַ",
         "morph": "HC/Ncmsc",
@@ -42,7 +111,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father",
+        "gloss": "your father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp2ms",
@@ -58,7 +127,7 @@
           "existing": "2ll",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "Never",
         "language": "he",
         "lemma": "אַל",
         "morph": "HTn",
@@ -74,7 +143,7 @@
           "existing": "3zb",
           "word": 0
         },
-        "gloss": "to leave: forsake",
+        "gloss": "forsake",
         "language": "he",
         "lemma": "עָזַב",
         "morph": "HVqj2ms",
@@ -90,7 +159,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "house: home",
+        "gloss": "and the house of",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HC/Ncmsc",
@@ -106,7 +175,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "brother: male-sibling",
+        "gloss": "your brother",
         "language": "he",
         "lemma": "אָח",
         "morph": "HNcmsc/Sp2ms",
@@ -138,7 +207,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "to come (in): come",
+        "gloss": "do go to",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqj2ms",
@@ -154,7 +223,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "day",
+        "gloss": "on the day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HR/Ncmsc",
@@ -170,7 +239,7 @@
           "existing": "2wd",
           "word": 0
         },
-        "gloss": "calamity",
+        "gloss": "disaster strikes you",
         "language": "he",
         "lemma": "אֵיד",
         "morph": "HNcmsc/Sp2ms",
@@ -186,7 +255,7 @@
           "existing": "6wb",
           "word": 0
         },
-        "gloss": "pleasant",
+        "gloss": "is better",
         "language": "he",
         "lemma": "טוֹב",
         "morph": "HAamsa",
@@ -202,7 +271,7 @@
           "existing": "xkn",
           "word": 2
         },
-        "gloss": "neighboring",
+        "gloss": "A neighbor",
         "language": "he",
         "lemma": "שָׁכֵן",
         "morph": "HAamsa",
@@ -218,7 +287,7 @@
           "existing": "qrb",
           "word": 3
         },
-        "gloss": "near",
+        "gloss": "nearby",
         "language": "he",
         "lemma": "קָרוֹב",
         "morph": "HAamsa",
@@ -234,7 +303,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "brother: male-sibling",
+        "gloss": "than a brother",
         "language": "he",
         "lemma": "אָח",
         "morph": "HR/Ncmsa",

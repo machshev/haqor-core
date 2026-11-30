@@ -1,6 +1,39 @@
 {
   "book": 28,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "A messenger",
+        "position": 0
+      },
+      {
+        "gloss": "wicked",
+        "position": 1
+      },
+      {
+        "gloss": "falls",
+        "position": 2
+      },
+      {
+        "gloss": "into trouble",
+        "position": 3
+      },
+      {
+        "gloss": "but a envoy",
+        "position": 4
+      },
+      {
+        "gloss": "faithful",
+        "position": 5
+      },
+      {
+        "gloss": "brings healing",
+        "position": 6
+      }
+    ],
+    "translation": "[A|0] [wicked|1] [messenger|0] [falls|2] [into trouble|3], [but a|4] [faithful|5] [envoy|4] [brings healing|6]."
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "l2k",
           "word": 0
         },
-        "gloss": "messenger",
+        "gloss": "A messenger",
         "language": "he",
         "lemma": "מַלְאָךְ",
         "morph": "HNcmsa",
@@ -42,7 +75,7 @@
           "existing": "npl",
           "word": 0
         },
-        "gloss": "to fall: fall",
+        "gloss": "falls",
         "language": "he",
         "lemma": "נָפַל",
         "morph": "HVqi3ms",
@@ -58,7 +91,7 @@
           "existing": "r33",
           "word": 1
         },
-        "gloss": "bad: evil",
+        "gloss": "into trouble",
         "language": "he",
         "lemma": "רַע",
         "morph": "HR/Aamsa",
@@ -76,7 +109,7 @@
           },
           "word": 2
         },
-        "gloss": "envoy",
+        "gloss": "but a envoy",
         "language": "he",
         "lemma": "צִיר",
         "morph": "HC/Ncmsc",
@@ -108,7 +141,7 @@
           "existing": "rp2",
           "word": 1
         },
-        "gloss": "healing",
+        "gloss": "brings healing",
         "language": "he",
         "lemma": "מַרְפֵּא",
         "morph": "HNcmsa",

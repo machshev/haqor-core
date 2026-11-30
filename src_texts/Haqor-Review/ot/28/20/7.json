@@ -1,6 +1,35 @@
 {
   "book": 28,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "walk",
+        "position": 0
+      },
+      {
+        "gloss": "in integrity",
+        "position": 1
+      },
+      {
+        "gloss": "The righteous",
+        "position": 2
+      },
+      {
+        "gloss": "Blessed are",
+        "position": 3
+      },
+      {
+        "gloss": "their children",
+        "position": 4
+      },
+      {
+        "gloss": "after them",
+        "position": 5
+      }
+    ],
+    "translation": "[The righteous|2] [walk|0] [in integrity|1]. [Blessed are|3] [their children|4] [after them|5]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "to go: walk",
+        "gloss": "walk",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVtrmsa",
@@ -26,7 +55,7 @@
           "existing": "tmm",
           "word": 2
         },
-        "gloss": "integrity",
+        "gloss": "in integrity",
         "language": "he",
         "lemma": "תֹּם",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -42,7 +71,7 @@
           "existing": "9dq",
           "word": 0
         },
-        "gloss": "righteous",
+        "gloss": "The righteous",
         "language": "he",
         "lemma": "צַדִּיק",
         "morph": "HAamsa",
@@ -58,7 +87,7 @@
           "existing": "2xr",
           "word": 1
         },
-        "gloss": "blessed",
+        "gloss": "Blessed are",
         "language": "he",
         "lemma": "אֶשֶׁר",
         "morph": "HNcmpa",
@@ -74,7 +103,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: child",
+        "gloss": "their children",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc/Sp3ms",
@@ -90,7 +119,7 @@
           "existing": "27r",
           "word": 0
         },
-        "gloss": "after",
+        "gloss": "after them",
         "language": "he",
         "lemma": "אַחַר",
         "morph": "HR/Sp3ms",

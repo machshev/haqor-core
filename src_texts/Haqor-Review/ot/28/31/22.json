@@ -1,6 +1,35 @@
 {
   "book": 28,
   "chapter": 31,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "bedcovers",
+        "position": 0
+      },
+      {
+        "gloss": "She makes",
+        "position": 1
+      },
+      {
+        "gloss": "for herself",
+        "position": 2
+      },
+      {
+        "gloss": "fine linen",
+        "position": 3
+      },
+      {
+        "gloss": "and purple",
+        "position": 4
+      },
+      {
+        "gloss": "Her clothing is",
+        "position": 5
+      }
+    ],
+    "translation": "[She makes|1] [bedcovers|0] [for herself|2]. [Her clothing is|5] [fine linen|3] [and purple|4]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -12,7 +41,7 @@
           },
           "word": 1
         },
-        "gloss": "covering",
+        "gloss": "bedcovers",
         "language": "he",
         "lemma": "מַרְבָד",
         "morph": "HNcmpa",
@@ -28,7 +57,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to make",
+        "gloss": "She makes",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp3fs",
@@ -44,7 +73,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "her",
+        "gloss": "for herself",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3fs",
@@ -60,7 +89,7 @@
           "existing": "xx",
           "word": 9
         },
-        "gloss": "linen",
+        "gloss": "fine linen",
         "language": "he",
         "lemma": "שֵׁשׁ",
         "morph": "HAcfsa",
@@ -76,7 +105,7 @@
           "existing": "2rgmn",
           "word": 0
         },
-        "gloss": "purple",
+        "gloss": "and purple",
         "language": "he",
         "lemma": "אַרְגָּמָן",
         "morph": "HC/Ncmsa",
@@ -92,7 +121,7 @@
           "existing": "lbx",
           "word": 1
         },
-        "gloss": "clothing",
+        "gloss": "Her clothing is",
         "language": "he",
         "lemma": "לְבוּשׁ",
         "morph": "HNcmsc/Sp3fs",

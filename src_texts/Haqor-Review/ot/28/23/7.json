@@ -1,6 +1,63 @@
 {
   "book": 28,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "as",
+        "position": 1
+      },
+      {
+        "gloss": "he calculates",
+        "position": 2
+      },
+      {
+        "gloss": "within himself",
+        "position": 3
+      },
+      {
+        "gloss": "so",
+        "position": 4
+      },
+      {
+        "gloss": "he is",
+        "position": 5
+      },
+      {
+        "gloss": "Eat",
+        "position": 6
+      },
+      {
+        "gloss": "and drink",
+        "position": 7
+      },
+      {
+        "gloss": "he says",
+        "position": 8
+      },
+      {
+        "gloss": "to you",
+        "position": 9
+      },
+      {
+        "gloss": "but his heart",
+        "position": 10
+      },
+      {
+        "gloss": "is not",
+        "position": 11
+      },
+      {
+        "gloss": "with you",
+        "position": 12
+      }
+    ],
+    "translation": "[For|0] [as|1] [he calculates|2] [within himself|3], [so|4] [he is|5]. “[Eat|6] [and drink|7],” [he says|8] [to you|9], [but his heart|10] [is not|11] [with you|12]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +83,7 @@
           "existing": "k",
           "word": 1
         },
-        "gloss": "like",
+        "gloss": "as",
         "language": "he",
         "lemma": "כְּמוֹ",
         "morph": "HR",
@@ -42,7 +99,7 @@
           "existing": "x3r",
           "word": 3
         },
-        "gloss": "to calculate",
+        "gloss": "he calculates",
         "language": "he",
         "lemma": "שָׁעַר",
         "morph": "HVqp3ms",
@@ -58,7 +115,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "soul",
+        "gloss": "within himself",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HR/Ncbsc/Sp3ms",
@@ -90,7 +147,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he/she/it",
+        "gloss": "he is",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -106,7 +163,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "to eat",
+        "gloss": "Eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqv2ms",
@@ -122,7 +179,7 @@
           "existing": "xth",
           "word": 0
         },
-        "gloss": "to drink",
+        "gloss": "and drink",
         "language": "he",
         "lemma": "שָׁתָה",
         "morph": "HC/Vqv2ms",
@@ -138,7 +195,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "he says",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqi3ms",
@@ -154,7 +211,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "you",
+        "gloss": "to you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2fs",
@@ -170,7 +227,7 @@
           "existing": "lbb",
           "word": 0
         },
-        "gloss": "heart",
+        "gloss": "but his heart",
         "language": "he",
         "lemma": "לֵב",
         "morph": "HC/Ncmsc/Sp3ms",
@@ -186,7 +243,7 @@
           "existing": "blh",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "is not",
         "language": "he",
         "lemma": "בַּל",
         "morph": "HTn",
@@ -202,7 +259,7 @@
           "existing": "3mm",
           "word": 1
         },
-        "gloss": "with",
+        "gloss": "with you",
         "language": "he",
         "lemma": "עִם",
         "morph": "HR/Sp2fs",

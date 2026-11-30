@@ -1,6 +1,39 @@
 {
   "book": 28,
   "chapter": 29,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "A king",
+        "position": 0
+      },
+      {
+        "gloss": "through justice",
+        "position": 1
+      },
+      {
+        "gloss": "gives stability to",
+        "position": 2
+      },
+      {
+        "gloss": "the land",
+        "position": 3
+      },
+      {
+        "gloss": "but someone",
+        "position": 4
+      },
+      {
+        "gloss": "who exacts tribute",
+        "position": 5
+      },
+      {
+        "gloss": "tears it down",
+        "position": 6
+      }
+    ],
+    "translation": "[A king|0] [gives stability to|2] [the land|3] [through justice|1], [but someone|4] [who exacts tribute|5] [tears it down|6]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "A king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HNcmsa",
@@ -26,7 +59,7 @@
           "existing": "xp6",
           "word": 0
         },
-        "gloss": "justice",
+        "gloss": "through justice",
         "language": "he",
         "lemma": "מִשְׁפָּט",
         "morph": "HR/Ncmsa",
@@ -42,7 +75,7 @@
           "existing": "3md",
           "word": 0
         },
-        "gloss": "to stand: rise",
+        "gloss": "gives stability to",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HVhi3ms",
@@ -58,7 +91,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land: country/planet",
+        "gloss": "the land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HNcbsa",
@@ -74,7 +107,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "man",
+        "gloss": "but someone",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HC/Ncmsc",
@@ -90,7 +123,7 @@
           "existing": "rwm",
           "word": 1
         },
-        "gloss": "contribution",
+        "gloss": "who exacts tribute",
         "language": "he",
         "lemma": "תְּרוּמָה",
         "morph": "HNcfpa",
@@ -106,7 +139,7 @@
           "existing": "hrs",
           "word": 0
         },
-        "gloss": "to overthrow",
+        "gloss": "tears it down",
         "language": "he",
         "lemma": "הָרַס",
         "morph": "HVqi3ms/Sp3fs",

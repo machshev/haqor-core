@@ -1,6 +1,39 @@
 {
   "book": 28,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "in the cold season",
+        "position": 0
+      },
+      {
+        "gloss": "The lazy",
+        "position": 1
+      },
+      {
+        "gloss": "not",
+        "position": 2
+      },
+      {
+        "gloss": "do plow",
+        "position": 3
+      },
+      {
+        "gloss": "they ask for food",
+        "position": 4
+      },
+      {
+        "gloss": "At harvest",
+        "position": 5
+      },
+      {
+        "gloss": "but there is none",
+        "position": 6
+      }
+    ],
+    "translation": "[The lazy|1] [do|3] [not|2] [plow|3] [in the cold season|0]. [At harvest|5] [they ask for food|4], [but there is none|6]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "7rp",
           "word": 2
         },
-        "gloss": "autumn",
+        "gloss": "in the cold season",
         "language": "he",
         "lemma": "חֹרֶף",
         "morph": "HR/Ncmsa",
@@ -28,7 +61,7 @@
           },
           "word": 1
         },
-        "gloss": "sluggish",
+        "gloss": "The lazy",
         "language": "he",
         "lemma": "עָצֵל",
         "morph": "HAamsa",
@@ -60,7 +93,7 @@
           "existing": "7rx",
           "word": 3
         },
-        "gloss": "to plow/plot",
+        "gloss": "do plow",
         "language": "he",
         "lemma": "חָרַשׁ",
         "morph": "HVqi3ms",
@@ -76,7 +109,7 @@
           "existing": "x2l",
           "word": 0
         },
-        "gloss": "to ask",
+        "gloss": "they ask for food",
         "language": "he",
         "lemma": "שָׁאַל",
         "morph": "HC/Vqq3ms",
@@ -92,7 +125,7 @@
           "existing": "q9r",
           "word": 0
         },
-        "gloss": "harvest",
+        "gloss": "At harvest",
         "language": "he",
         "lemma": "קָצִיר",
         "morph": "HRd/Ncmsa",
@@ -108,7 +141,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "nothing",
+        "gloss": "but there is none",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HC/Tn",

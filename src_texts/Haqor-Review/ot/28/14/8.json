@@ -1,6 +1,39 @@
 {
   "book": 28,
   "chapter": 14,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The wisdom of",
+        "position": 0
+      },
+      {
+        "gloss": "the prudent",
+        "position": 1
+      },
+      {
+        "gloss": "is to understand",
+        "position": 2
+      },
+      {
+        "gloss": "their way",
+        "position": 3
+      },
+      {
+        "gloss": "but the folly of",
+        "position": 4
+      },
+      {
+        "gloss": "fools",
+        "position": 5
+      },
+      {
+        "gloss": "is deceit",
+        "position": 6
+      }
+    ],
+    "translation": "[The wisdom of|0] [the prudent|1] [is to understand|2] [their way|3], [but the folly of|4] [fools|5] [is deceit|6]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "7km",
           "word": 0
         },
-        "gloss": "wisdom",
+        "gloss": "The wisdom of",
         "language": "he",
         "lemma": "חָכְמָה",
         "morph": "HNcfsc",
@@ -26,7 +59,7 @@
           "existing": "3rm",
           "word": 0
         },
-        "gloss": "prudent",
+        "gloss": "the prudent",
         "language": "he",
         "lemma": "עָרוּם",
         "morph": "HAamsa",
@@ -42,7 +75,7 @@
           "existing": "byn",
           "word": 1
         },
-        "gloss": "to understand",
+        "gloss": "is to understand",
         "language": "he",
         "lemma": "בִּין",
         "morph": "HVhc",
@@ -58,7 +91,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "way: conduct",
+        "gloss": "their way",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HNcbsc/Sp3ms",
@@ -74,7 +107,7 @@
           "existing": "2wl",
           "word": 3
         },
-        "gloss": "folly",
+        "gloss": "but the folly of",
         "language": "he",
         "lemma": "אִוֶּלֶת",
         "morph": "HC/Ncfsc",
@@ -90,7 +123,7 @@
           "existing": "ksl",
           "word": 1
         },
-        "gloss": "fool",
+        "gloss": "fools",
         "language": "he",
         "lemma": "כְּסִיל",
         "morph": "HAampa",
@@ -106,7 +139,7 @@
           "existing": "rmh",
           "word": 1
         },
-        "gloss": "deceit",
+        "gloss": "is deceit",
         "language": "he",
         "lemma": "מִרְמָה",
         "morph": "HNcfsa",

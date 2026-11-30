@@ -1,6 +1,39 @@
 {
   "book": 28,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "says",
+        "position": 0
+      },
+      {
+        "gloss": "The sluggard",
+        "position": 1
+      },
+      {
+        "gloss": "There’s a lion",
+        "position": 2
+      },
+      {
+        "gloss": "outside",
+        "position": 3
+      },
+      {
+        "gloss": "in the middle of",
+        "position": 4
+      },
+      {
+        "gloss": "the square",
+        "position": 5
+      },
+      {
+        "gloss": "I’ll be killed",
+        "position": 6
+      }
+    ],
+    "translation": "[The sluggard|1] [says|0], “[There’s a lion|2] [outside|3]! [I’ll be killed|6] [in the middle of|4] [the square|5]!”"
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "says",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -28,7 +61,7 @@
           },
           "word": 1
         },
-        "gloss": "sluggish",
+        "gloss": "The sluggard",
         "language": "he",
         "lemma": "עָצֵל",
         "morph": "HAamsa",
@@ -44,7 +77,7 @@
           "existing": "2rh",
           "word": 0
         },
-        "gloss": "lion",
+        "gloss": "There’s a lion",
         "language": "he",
         "lemma": "אַרְיֵה",
         "morph": "HNcmsa",
@@ -76,7 +109,7 @@
           "existing": "twk",
           "word": 0
         },
-        "gloss": "midst",
+        "gloss": "in the middle of",
         "language": "he",
         "lemma": "תָּוֶךְ",
         "morph": "HR/Ncmsc",
@@ -92,7 +125,7 @@
           "existing": "r7b",
           "word": 1
         },
-        "gloss": "street/plaza",
+        "gloss": "the square",
         "language": "he",
         "lemma": "רְחוֹב",
         "morph": "HNcfpa",
@@ -108,7 +141,7 @@
           "existing": "r97",
           "word": 0
         },
-        "gloss": "to murder",
+        "gloss": "I’ll be killed",
         "language": "he",
         "lemma": "רָצַח",
         "morph": "HVNi1cs",

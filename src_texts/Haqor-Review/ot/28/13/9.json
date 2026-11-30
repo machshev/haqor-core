@@ -1,6 +1,35 @@
 {
   "book": 28,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The light of",
+        "position": 0
+      },
+      {
+        "gloss": "the righteous",
+        "position": 1
+      },
+      {
+        "gloss": "shines joyfully",
+        "position": 2
+      },
+      {
+        "gloss": "but the lamp of",
+        "position": 3
+      },
+      {
+        "gloss": "the wicked",
+        "position": 4
+      },
+      {
+        "gloss": "goes out",
+        "position": 5
+      }
+    ],
+    "translation": "[The light of|0] [the righteous|1] [shines joyfully|2], [but the lamp of|3] [the wicked|4] [goes out|5]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "2wr",
           "word": 0
         },
-        "gloss": "light",
+        "gloss": "The light of",
         "language": "he",
         "lemma": "אוֹר",
         "morph": "HNcbsc",
@@ -26,7 +55,7 @@
           "existing": "9dq",
           "word": 0
         },
-        "gloss": "righteous",
+        "gloss": "the righteous",
         "language": "he",
         "lemma": "צַדִּיק",
         "morph": "HAampa",
@@ -42,7 +71,7 @@
           "existing": "cm7",
           "word": 0
         },
-        "gloss": "to rejoice",
+        "gloss": "shines joyfully",
         "language": "he",
         "lemma": "שָׂמַח",
         "morph": "HVqi3ms",
@@ -58,7 +87,7 @@
           "existing": "nwr",
           "word": 0
         },
-        "gloss": "lamp",
+        "gloss": "but the lamp of",
         "language": "he",
         "lemma": "נֵר",
         "morph": "HC/Ncmsc",
@@ -74,7 +103,7 @@
           "existing": "rx3",
           "word": 0
         },
-        "gloss": "wicked",
+        "gloss": "the wicked",
         "language": "he",
         "lemma": "רָשָׁע",
         "morph": "HAampa",
@@ -90,7 +119,7 @@
           "existing": "d3k",
           "word": 0
         },
-        "gloss": "to put out",
+        "gloss": "goes out",
         "language": "he",
         "lemma": "דָּעַךְ",
         "morph": "HVqi3ms",

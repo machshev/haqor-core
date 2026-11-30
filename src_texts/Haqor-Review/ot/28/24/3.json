@@ -1,6 +1,31 @@
 {
   "book": 28,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "By wisdom",
+        "position": 0
+      },
+      {
+        "gloss": "is built",
+        "position": 1
+      },
+      {
+        "gloss": "a house",
+        "position": 2
+      },
+      {
+        "gloss": "and by understanding",
+        "position": 3
+      },
+      {
+        "gloss": "it is established",
+        "position": 4
+      }
+    ],
+    "translation": "[By wisdom|0] [a house|2] [is built|1], [and by understanding|3] [it is established|4]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +35,7 @@
           "existing": "7km",
           "word": 0
         },
-        "gloss": "wisdom",
+        "gloss": "By wisdom",
         "language": "he",
         "lemma": "חָכְמָה",
         "morph": "HR/Ncfsa",
@@ -26,7 +51,7 @@
           "existing": "bnh",
           "word": 2
         },
-        "gloss": "to build",
+        "gloss": "is built",
         "language": "he",
         "lemma": "בָּנָה",
         "morph": "HVNi3ms",
@@ -42,7 +67,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "house: home",
+        "gloss": "a house",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsa",
@@ -58,7 +83,7 @@
           "existing": "byn",
           "word": 2
         },
-        "gloss": "understanding",
+        "gloss": "and by understanding",
         "language": "he",
         "lemma": "תְּבוּנָה",
         "morph": "HC/R/Ncfsa",
@@ -74,7 +99,7 @@
           "existing": "kwn",
           "word": 2
         },
-        "gloss": "to establish: establish",
+        "gloss": "it is established",
         "language": "he",
         "lemma": "כּוּן",
         "morph": "HVri3ms",

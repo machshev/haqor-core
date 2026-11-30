@@ -1,6 +1,31 @@
 {
   "book": 28,
   "chapter": 27,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "the lambs",
+        "position": 0
+      },
+      {
+        "gloss": "provide your clothing",
+        "position": 1
+      },
+      {
+        "gloss": "and fetch the price of",
+        "position": 2
+      },
+      {
+        "gloss": "a field",
+        "position": 3
+      },
+      {
+        "gloss": "the goats",
+        "position": 4
+      }
+    ],
+    "translation": "[the lambs|0] [provide your clothing|1], [and|2] [the goats|4] [fetch the price of|2] [a field|3]."
+  },
   "source": "ot",
   "verse": 26,
   "words": [
@@ -10,7 +35,7 @@
           "existing": "kbc",
           "word": 0
         },
-        "gloss": "lamb",
+        "gloss": "the lambs",
         "language": "he",
         "lemma": "כֶּבֶשׂ",
         "morph": "HNcmpa",
@@ -26,7 +51,7 @@
           "existing": "lbx",
           "word": 1
         },
-        "gloss": "clothing",
+        "gloss": "provide your clothing",
         "language": "he",
         "lemma": "לְבוּשׁ",
         "morph": "HR/Ncmsc/Sp2ms",
@@ -42,7 +67,7 @@
           "existing": "m7r",
           "word": 2
         },
-        "gloss": "price",
+        "gloss": "and fetch the price of",
         "language": "he",
         "lemma": "מְחִיר",
         "morph": "HC/Ncmsc",
@@ -58,7 +83,7 @@
           "existing": "cdh",
           "word": 0
         },
-        "gloss": "land: country",
+        "gloss": "a field",
         "language": "he",
         "lemma": "שָׂדֶה",
         "morph": "HNcmsa",
@@ -74,7 +99,7 @@
           "existing": "3td",
           "word": 0
         },
-        "gloss": "goat",
+        "gloss": "the goats",
         "language": "he",
         "lemma": "עַתּוּד",
         "morph": "HNcmpa",

@@ -1,6 +1,31 @@
 {
   "book": 28,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In the end",
+        "position": 0
+      },
+      {
+        "gloss": "like a snake",
+        "position": 1
+      },
+      {
+        "gloss": "it bites",
+        "position": 2
+      },
+      {
+        "gloss": "and like a viper",
+        "position": 3
+      },
+      {
+        "gloss": "stings",
+        "position": 4
+      }
+    ],
+    "translation": "[In the end|0] [it bites|2] [like a snake|1] [and|3] [stings|4] [like a viper|3]."
+  },
   "source": "ot",
   "verse": 32,
   "words": [
@@ -10,7 +35,7 @@
           "existing": "27r",
           "word": 2
         },
-        "gloss": "end",
+        "gloss": "In the end",
         "language": "he",
         "lemma": "אַחֲרִית",
         "morph": "HNcfsc/Sp3ms",
@@ -26,7 +51,7 @@
           "existing": "n7x",
           "word": 1
         },
-        "gloss": "serpent",
+        "gloss": "like a snake",
         "language": "he",
         "lemma": "נָחָשׁ",
         "morph": "HR/Ncmsa",
@@ -42,7 +67,7 @@
           "existing": "nxk",
           "word": 0
         },
-        "gloss": "to bite",
+        "gloss": "it bites",
         "language": "he",
         "lemma": "נָשַׁךְ",
         "morph": "HVqi3ms",
@@ -60,7 +85,7 @@
           },
           "word": 0
         },
-        "gloss": "serpent",
+        "gloss": "and like a viper",
         "language": "he",
         "lemma": "צִפְעוֹנִי",
         "morph": "HC/R/Ncmsa",
@@ -78,7 +103,7 @@
           },
           "word": 5
         },
-        "gloss": "to pierce",
+        "gloss": "stings",
         "language": "he",
         "lemma": "פָּרַשׁ",
         "morph": "HVhi3ms",

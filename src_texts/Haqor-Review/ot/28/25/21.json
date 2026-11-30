@@ -1,6 +1,47 @@
 {
   "book": 28,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "If",
+        "position": 0
+      },
+      {
+        "gloss": "is hungry",
+        "position": 1
+      },
+      {
+        "gloss": "your enemy",
+        "position": 2
+      },
+      {
+        "gloss": "feed him",
+        "position": 3
+      },
+      {
+        "gloss": "bread",
+        "position": 4
+      },
+      {
+        "gloss": "If",
+        "position": 5
+      },
+      {
+        "gloss": "he is thirsty",
+        "position": 6
+      },
+      {
+        "gloss": "give him a drink of",
+        "position": 7
+      },
+      {
+        "gloss": "water",
+        "position": 8
+      }
+    ],
+    "translation": "[If|0] [your enemy|2] [is hungry|1], [feed him|3] [bread|4]. [If|5] [he is thirsty|6], [give him a drink of|7] [water|8],"
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "If",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -26,7 +67,7 @@
           "existing": "r3b",
           "word": 1
         },
-        "gloss": "hungry",
+        "gloss": "is hungry",
         "language": "he",
         "lemma": "רָעֵב",
         "morph": "HAamsa",
@@ -42,7 +83,7 @@
           "existing": "cn2",
           "word": 0
         },
-        "gloss": "to hate",
+        "gloss": "your enemy",
         "language": "he",
         "lemma": "שָׂנֵא",
         "morph": "HVqrmsc/Sp2ms",
@@ -58,7 +99,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "to eat",
+        "gloss": "feed him",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVhv2ms/Sp3ms",
@@ -74,7 +115,7 @@
           "existing": "l7m",
           "word": 0
         },
-        "gloss": "food: bread",
+        "gloss": "bread",
         "language": "he",
         "lemma": "לֶחֶם",
         "morph": "HNcbsa",
@@ -90,7 +131,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "If",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC/C",
@@ -106,7 +147,7 @@
           "existing": "9m2",
           "word": 2
         },
-        "gloss": "thirsty",
+        "gloss": "he is thirsty",
         "language": "he",
         "lemma": "צָמֵא",
         "morph": "HAamsa",
@@ -122,7 +163,7 @@
           "existing": "xqh",
           "word": 0
         },
-        "gloss": "to water: drink",
+        "gloss": "give him a drink of",
         "language": "he",
         "lemma": "שָׁקָה",
         "morph": "HVhv2ms/Sp3ms",

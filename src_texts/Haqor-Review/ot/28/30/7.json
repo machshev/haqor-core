@@ -1,6 +1,43 @@
 {
   "book": 28,
   "chapter": 30,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "two things",
+        "position": 0
+      },
+      {
+        "gloss": "I ask",
+        "position": 1
+      },
+      {
+        "gloss": "of you",
+        "position": 2
+      },
+      {
+        "gloss": "Do not",
+        "position": 3
+      },
+      {
+        "gloss": "withhold them",
+        "position": 4
+      },
+      {
+        "gloss": "from me",
+        "position": 5
+      },
+      {
+        "gloss": "before",
+        "position": 6
+      },
+      {
+        "gloss": "I die",
+        "position": 7
+      }
+    ],
+    "translation": "[I ask|1] [two things|0] [of you|2]. [Do not|3] [withhold them|4] [from me|5] [before|6] [I die|7]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "two",
+        "gloss": "two things",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HAcfda",
@@ -26,7 +63,7 @@
           "existing": "x2l",
           "word": 0
         },
-        "gloss": "to ask",
+        "gloss": "I ask",
         "language": "he",
         "lemma": "שָׁאַל",
         "morph": "HVqp1cs",
@@ -42,7 +79,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "with",
+        "gloss": "of you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR/R/Sp2fs",
@@ -58,7 +95,7 @@
           "existing": "2ll",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "Do not",
         "language": "he",
         "lemma": "אַל",
         "morph": "HTn",
@@ -74,7 +111,7 @@
           "existing": "mn3",
           "word": 0
         },
-        "gloss": "to withhold",
+        "gloss": "withhold them",
         "language": "he",
         "lemma": "מָנַע",
         "morph": "HVqj2ms",
@@ -90,7 +127,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "from",
+        "gloss": "from me",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR/Sp1cs",
@@ -122,7 +159,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "to die",
+        "gloss": "I die",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HVqi1cs",

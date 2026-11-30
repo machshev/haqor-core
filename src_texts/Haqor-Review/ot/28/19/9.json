@@ -1,6 +1,39 @@
 {
   "book": 28,
   "chapter": 19,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "A witness",
+        "position": 0
+      },
+      {
+        "gloss": "false",
+        "position": 1
+      },
+      {
+        "gloss": "not",
+        "position": 2
+      },
+      {
+        "gloss": "will go unpunished",
+        "position": 3
+      },
+      {
+        "gloss": "and whoever breathes out",
+        "position": 4
+      },
+      {
+        "gloss": "lies",
+        "position": 5
+      },
+      {
+        "gloss": "will perish",
+        "position": 6
+      }
+    ],
+    "translation": "[A|0] [false|1] [witness|0] [will|3] [not|2] [go unpunished|3], [and whoever breathes out|4] [lies|5] [will perish|6]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "3wd",
           "word": 1
         },
-        "gloss": "witness",
+        "gloss": "A witness",
         "language": "he",
         "lemma": "עֵד",
         "morph": "HNcmsc",
@@ -26,7 +59,7 @@
           "existing": "xqr",
           "word": 0
         },
-        "gloss": "deception",
+        "gloss": "false",
         "language": "he",
         "lemma": "שֶׁקֶר",
         "morph": "HNcmpa",
@@ -58,7 +91,7 @@
           "existing": "nqh",
           "word": 0
         },
-        "gloss": "to clear",
+        "gloss": "will go unpunished",
         "language": "he",
         "lemma": "נָקָה",
         "morph": "HVNi3ms",
@@ -74,7 +107,7 @@
           "existing": "pw7",
           "word": 0
         },
-        "gloss": "to breathe",
+        "gloss": "and whoever breathes out",
         "language": "he",
         "lemma": "פּוּחַ",
         "morph": "HC/Vhi3ms",
@@ -90,7 +123,7 @@
           "existing": "kzb",
           "word": 1
         },
-        "gloss": "lie",
+        "gloss": "lies",
         "language": "he",
         "lemma": "כָּזָב",
         "morph": "HNcmpa",
@@ -106,7 +139,7 @@
           "existing": "2bd",
           "word": 0
         },
-        "gloss": "to perish",
+        "gloss": "will perish",
         "language": "he",
         "lemma": "אָבַד",
         "morph": "HVqi3ms",

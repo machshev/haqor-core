@@ -1,6 +1,39 @@
 {
   "book": 28,
   "chapter": 31,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Give",
+        "position": 0
+      },
+      {
+        "gloss": "her",
+        "position": 1
+      },
+      {
+        "gloss": "the fruit of",
+        "position": 2
+      },
+      {
+        "gloss": "her hands",
+        "position": 3
+      },
+      {
+        "gloss": "and let praise her",
+        "position": 4
+      },
+      {
+        "gloss": "at the city gates",
+        "position": 5
+      },
+      {
+        "gloss": "her works",
+        "position": 6
+      }
+    ],
+    "translation": "[Give|0] [her|1] [the fruit of|2] [her hands|3], [and let|4] [her works|6] [praise her|4] [at the city gates|5]."
+  },
   "source": "ot",
   "verse": 31,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "to give: give",
+        "gloss": "Give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqv2mp",
@@ -42,7 +75,7 @@
           "existing": "prh",
           "word": 0
         },
-        "gloss": "fruit",
+        "gloss": "the fruit of",
         "language": "he",
         "lemma": "פְּרִי",
         "morph": "HR/Ncmsc",
@@ -58,7 +91,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand",
+        "gloss": "her hands",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbdc/Sp3fs",
@@ -74,7 +107,7 @@
           "existing": "hll",
           "word": 0
         },
-        "gloss": "to boast: praise",
+        "gloss": "and let praise her",
         "language": "he",
         "lemma": "הָלַל",
         "morph": "HC/Vpi3mp/Sp3fs",
@@ -90,7 +123,7 @@
           "existing": "x3r",
           "word": 0
         },
-        "gloss": "gate",
+        "gloss": "at the city gates",
         "language": "he",
         "lemma": "שַׁעַר",
         "morph": "HRd/Ncmpa",
@@ -106,7 +139,7 @@
           "existing": "3ch",
           "word": 1
         },
-        "gloss": "deed: work",
+        "gloss": "her works",
         "language": "he",
         "lemma": "מַעֲשֶׂה",
         "morph": "HNcmpc/Sp3fs",

@@ -1,6 +1,39 @@
 {
   "book": 28,
   "chapter": 17,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "at all",
+        "position": 0
+      },
+      {
+        "gloss": "times",
+        "position": 1
+      },
+      {
+        "gloss": "loves",
+        "position": 2
+      },
+      {
+        "gloss": "A friend",
+        "position": 3
+      },
+      {
+        "gloss": "and a brother",
+        "position": 4
+      },
+      {
+        "gloss": "for adversity",
+        "position": 5
+      },
+      {
+        "gloss": "is born",
+        "position": 6
+      }
+    ],
+    "translation": "[A friend|3] [loves|2] [at all|0] [times|1], [and a brother|4] [is born|6] [for adversity|5]."
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "at all",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -26,7 +59,7 @@
           "existing": "3nh",
           "word": 1
         },
-        "gloss": "time",
+        "gloss": "times",
         "language": "he",
         "lemma": "עֵת",
         "morph": "HNcbsa",
@@ -42,7 +75,7 @@
           "existing": "2hb",
           "word": 0
         },
-        "gloss": "to love: lover",
+        "gloss": "loves",
         "language": "he",
         "lemma": "אָהֵב",
         "morph": "HVqrmsa",
@@ -58,7 +91,7 @@
           "existing": "r3h",
           "word": 1
         },
-        "gloss": "neighbor",
+        "gloss": "A friend",
         "language": "he",
         "lemma": "רֵעַ",
         "morph": "HTd/Ncmsa",
@@ -74,7 +107,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "brother: male-sibling",
+        "gloss": "and a brother",
         "language": "he",
         "lemma": "אָח",
         "morph": "HC/Ncmsa",
@@ -90,7 +123,7 @@
           "existing": "9rr",
           "word": 1
         },
-        "gloss": "distress",
+        "gloss": "for adversity",
         "language": "he",
         "lemma": "צָרָה",
         "morph": "HR/Ncfsa",
@@ -106,7 +139,7 @@
           "existing": "yld",
           "word": 0
         },
-        "gloss": "to beget",
+        "gloss": "is born",
         "language": "he",
         "lemma": "יָלַד",
         "morph": "HVNi3ms",

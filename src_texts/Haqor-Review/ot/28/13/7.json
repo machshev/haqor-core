@@ -1,6 +1,39 @@
 {
   "book": 28,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Some",
+        "position": 0
+      },
+      {
+        "gloss": "pretend to be rich",
+        "position": 1
+      },
+      {
+        "gloss": "yet have nothing",
+        "position": 2
+      },
+      {
+        "gloss": "at all",
+        "position": 3
+      },
+      {
+        "gloss": "Others pretend to be poor",
+        "position": 4
+      },
+      {
+        "gloss": "yet have wealth",
+        "position": 5
+      },
+      {
+        "gloss": "great",
+        "position": 6
+      }
+    ],
+    "translation": "[Some|0] [pretend to be rich|1] [yet have nothing|2] [at all|3]. [Others pretend to be poor|4] [yet have|5] [great|6] [wealth|5]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "yx",
           "word": 0
         },
-        "gloss": "there",
+        "gloss": "Some",
         "language": "he",
         "lemma": "יֵשׁ",
         "morph": "HTm",
@@ -26,7 +59,7 @@
           "existing": "3xr",
           "word": 2
         },
-        "gloss": "to enrich",
+        "gloss": "pretend to be rich",
         "language": "he",
         "lemma": "עָשַׁר",
         "morph": "HVtrmsa",
@@ -42,7 +75,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "nothing",
+        "gloss": "yet have nothing",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HC/Tn",
@@ -58,7 +91,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "at all",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsa",
@@ -74,7 +107,7 @@
           "existing": "rwx",
           "word": 0
         },
-        "gloss": "be poor",
+        "gloss": "Others pretend to be poor",
         "language": "he",
         "lemma": "רוּשׁ",
         "morph": "HVrrmsa",
@@ -90,7 +123,7 @@
           "existing": "hwn",
           "word": 0
         },
-        "gloss": "substance",
+        "gloss": "yet have wealth",
         "language": "he",
         "lemma": "הוֹן",
         "morph": "HC/Ncmsa",
@@ -106,7 +139,7 @@
           "existing": "rbb",
           "word": 0
         },
-        "gloss": "many",
+        "gloss": "great",
         "language": "he",
         "lemma": "רַב",
         "morph": "HAamsa",

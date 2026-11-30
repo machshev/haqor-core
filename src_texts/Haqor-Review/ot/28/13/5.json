@@ -1,6 +1,39 @@
 {
   "book": 28,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "words",
+        "position": 0
+      },
+      {
+        "gloss": "lying",
+        "position": 1
+      },
+      {
+        "gloss": "hate",
+        "position": 2
+      },
+      {
+        "gloss": "The righteous",
+        "position": 3
+      },
+      {
+        "gloss": "but the wicked",
+        "position": 4
+      },
+      {
+        "gloss": "bring disgrace",
+        "position": 5
+      },
+      {
+        "gloss": "and shame",
+        "position": 6
+      }
+    ],
+    "translation": "[The righteous|3] [hate|2] [lying|1] [words|0], [but the wicked|4] [bring disgrace|5] [and shame|6]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "word: because",
+        "gloss": "words",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmsc",
@@ -26,7 +59,7 @@
           "existing": "xqr",
           "word": 0
         },
-        "gloss": "deception",
+        "gloss": "lying",
         "language": "he",
         "lemma": "שֶׁקֶר",
         "morph": "HNcmsa",
@@ -42,7 +75,7 @@
           "existing": "cn2",
           "word": 0
         },
-        "gloss": "to hate",
+        "gloss": "hate",
         "language": "he",
         "lemma": "שָׂנֵא",
         "morph": "HVqi3ms",
@@ -58,7 +91,7 @@
           "existing": "9dq",
           "word": 0
         },
-        "gloss": "righteous",
+        "gloss": "The righteous",
         "language": "he",
         "lemma": "צַדִּיק",
         "morph": "HAamsa",
@@ -74,7 +107,7 @@
           "existing": "rx3",
           "word": 0
         },
-        "gloss": "wicked",
+        "gloss": "but the wicked",
         "language": "he",
         "lemma": "רָשָׁע",
         "morph": "HC/Aamsa",
@@ -90,7 +123,7 @@
           "existing": "b2x",
           "word": 0
         },
-        "gloss": "to stink",
+        "gloss": "bring disgrace",
         "language": "he",
         "lemma": "בָּאַשׁ",
         "morph": "HVhi3ms",
@@ -106,7 +139,7 @@
           "existing": "7pr",
           "word": 1
         },
-        "gloss": "be ashamed",
+        "gloss": "and shame",
         "language": "he",
         "lemma": "חָפֵר",
         "morph": "HC/Vhi3ms",

@@ -1,6 +1,43 @@
 {
   "book": 28,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "sure",
+        "position": 0
+      },
+      {
+        "gloss": "you are to suffer",
+        "position": 1
+      },
+      {
+        "gloss": "If",
+        "position": 2
+      },
+      {
+        "gloss": "you guarantee the debt of",
+        "position": 3
+      },
+      {
+        "gloss": "a stranger",
+        "position": 4
+      },
+      {
+        "gloss": "but whoever avoids",
+        "position": 5
+      },
+      {
+        "gloss": "such pledges",
+        "position": 6
+      },
+      {
+        "gloss": "is safe",
+        "position": 7
+      }
+    ],
+    "translation": "[If|2] [you guarantee the debt of|3] [a stranger|4], [you are|1] [sure|0] [to suffer|1], [but whoever avoids|5] [such pledges|6] [is safe|7]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "r33",
           "word": 3
         },
-        "gloss": "bad: evil",
+        "gloss": "sure",
         "language": "he",
         "lemma": "רָעַע",
         "morph": "HVqa",
@@ -26,7 +63,7 @@
           "existing": "r33",
           "word": 3
         },
-        "gloss": "be evil",
+        "gloss": "you are to suffer",
         "language": "he",
         "lemma": "רָעַע",
         "morph": "HVNi3ms",
@@ -42,7 +79,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "If",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -58,7 +95,7 @@
           "existing": "3rb",
           "word": 2
         },
-        "gloss": "to pledge",
+        "gloss": "you guarantee the debt of",
         "language": "he",
         "lemma": "עָרַב",
         "morph": "HVqp3ms",
@@ -74,7 +111,7 @@
           "existing": "zwr",
           "word": 0
         },
-        "gloss": "be a stranger",
+        "gloss": "a stranger",
         "language": "he",
         "lemma": "זוּר",
         "morph": "HAamsa",
@@ -90,7 +127,7 @@
           "existing": "cn2",
           "word": 0
         },
-        "gloss": "to hate",
+        "gloss": "but whoever avoids",
         "language": "he",
         "lemma": "שָׂנֵא",
         "morph": "HC/Vqrmsa",
@@ -106,10 +143,10 @@
           "existing": "tq3",
           "word": 0
         },
-        "gloss": "to blow",
+        "gloss": "such pledges",
         "language": "he",
         "lemma": "תָּקַע",
-        "morph": "HNcmpa",
+        "morph": "HVqrmpa",
         "root": "תקע",
         "segments": "תֹקְעִים"
       },
@@ -122,7 +159,7 @@
           "existing": "b67",
           "word": 0
         },
-        "gloss": "to trust",
+        "gloss": "is safe",
         "language": "he",
         "lemma": "בָּטַח",
         "morph": "HVqrmsa",

@@ -1,6 +1,35 @@
 {
   "book": 28,
   "chapter": 30,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "a lizard",
+        "position": 0
+      },
+      {
+        "gloss": "in your hands",
+        "position": 1
+      },
+      {
+        "gloss": "You can catch",
+        "position": 2
+      },
+      {
+        "gloss": "yet it lives",
+        "position": 3
+      },
+      {
+        "gloss": "in the palaces of",
+        "position": 4
+      },
+      {
+        "gloss": "a king",
+        "position": 5
+      }
+    ],
+    "translation": "[You can catch|2] [a lizard|0] [in your hands|1], [yet it lives|3] [in the palaces of|4] [a king|5]."
+  },
   "source": "ot",
   "verse": 28,
   "words": [
@@ -12,7 +41,7 @@
           },
           "word": 0
         },
-        "gloss": "lizard",
+        "gloss": "a lizard",
         "language": "he",
         "lemma": "שְׂמָמִית",
         "morph": "HNcfsa",
@@ -29,7 +58,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand",
+        "gloss": "in your hands",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbda",
@@ -45,7 +74,7 @@
           "existing": "tpc",
           "word": 0
         },
-        "gloss": "to capture",
+        "gloss": "You can catch",
         "language": "he",
         "lemma": "תָּפַשׂ",
         "morph": "HVpi2ms",
@@ -61,7 +90,7 @@
           "existing": "hw2",
           "word": 1
         },
-        "gloss": "he/she/it",
+        "gloss": "yet it lives",
         "language": "he",
         "lemma": "הִיא",
         "morph": "HC/Pp3fs",
@@ -77,7 +106,7 @@
           "existing": "hykl",
           "word": 0
         },
-        "gloss": "temple: palace",
+        "gloss": "in the palaces of",
         "language": "he",
         "lemma": "הֵיכָל",
         "morph": "HR/Ncmpc",
@@ -93,7 +122,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "a king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HNcmsa",

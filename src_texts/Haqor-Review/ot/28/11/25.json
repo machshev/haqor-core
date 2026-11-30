@@ -1,6 +1,39 @@
 {
   "book": 28,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "A person",
+        "position": 0
+      },
+      {
+        "gloss": "generous",
+        "position": 1
+      },
+      {
+        "gloss": "will prosper",
+        "position": 2
+      },
+      {
+        "gloss": "Whoever gives others a drink",
+        "position": 3
+      },
+      {
+        "gloss": "as well",
+        "position": 4
+      },
+      {
+        "gloss": "himself",
+        "position": 5
+      },
+      {
+        "gloss": "will be given a drink",
+        "position": 6
+      }
+    ],
+    "translation": "[A|0] [generous|1] [person|0] [will prosper|2]. [Whoever gives others a drink|3] [will be given a drink|6] [himself|5] [as well|4]."
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "soul: myself",
+        "gloss": "A person",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsc",
@@ -26,7 +59,7 @@
           "existing": "brk",
           "word": 1
         },
-        "gloss": "blessing",
+        "gloss": "generous",
         "language": "he",
         "lemma": "בְּרָכָה",
         "morph": "HNcfsa",
@@ -42,7 +75,7 @@
           "existing": "dxn",
           "word": 0
         },
-        "gloss": "to prosper",
+        "gloss": "will prosper",
         "language": "he",
         "lemma": "דָּשֵׁן",
         "morph": "HVPi3fs",
@@ -58,7 +91,7 @@
           "existing": "rwh",
           "word": 0
         },
-        "gloss": "to quench",
+        "gloss": "Whoever gives others a drink",
         "language": "he",
         "lemma": "רָוָה",
         "morph": "HC/Vhrmsa",
@@ -74,7 +107,7 @@
           "existing": "gmm",
           "word": 0
         },
-        "gloss": "also",
+        "gloss": "as well",
         "language": "he",
         "lemma": "גַּם",
         "morph": "HTa",
@@ -90,7 +123,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he/she/it",
+        "gloss": "himself",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -106,7 +139,7 @@
           "existing": "yrh",
           "word": 2
         },
-        "gloss": "to shoot",
+        "gloss": "will be given a drink",
         "language": "he",
         "lemma": "יָרָה",
         "morph": "HVHi3ms",

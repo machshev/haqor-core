@@ -1,6 +1,35 @@
 {
   "book": 28,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "the morsel",
+        "position": 0
+      },
+      {
+        "gloss": "you ate",
+        "position": 1
+      },
+      {
+        "gloss": "You will vomit up",
+        "position": 2
+      },
+      {
+        "gloss": "and waste",
+        "position": 3
+      },
+      {
+        "gloss": "your words",
+        "position": 4
+      },
+      {
+        "gloss": "pleasant",
+        "position": 5
+      }
+    ],
+    "translation": "[You will vomit up|2] [the morsel|0] [you ate|1] [and waste|3] [your|4] [pleasant|5] [words|4]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "ptt",
           "word": 0
         },
-        "gloss": "morsel",
+        "gloss": "the morsel",
         "language": "he",
         "lemma": "פַּת",
         "morph": "HNcfsc/Sp2ms",
@@ -26,7 +55,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "to eat",
+        "gloss": "you ate",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqp2ms",
@@ -42,7 +71,7 @@
           "existing": "qy2",
           "word": 0
         },
-        "gloss": "to vomit",
+        "gloss": "You will vomit up",
         "language": "he",
         "lemma": "קִיא",
         "morph": "HVhi2ms/Sp3fs",
@@ -58,7 +87,7 @@
           "existing": "x7t",
           "word": 0
         },
-        "gloss": "to ruin",
+        "gloss": "and waste",
         "language": "he",
         "lemma": "שָׁחַת",
         "morph": "HC/Vpq2ms",
@@ -74,7 +103,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "word",
+        "gloss": "your words",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmpc/Sp2ms",

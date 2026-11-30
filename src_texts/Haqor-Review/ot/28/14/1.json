@@ -1,6 +1,39 @@
 {
   "book": 28,
   "chapter": 14,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "A wise",
+        "position": 0
+      },
+      {
+        "gloss": "woman",
+        "position": 1
+      },
+      {
+        "gloss": "builds",
+        "position": 2
+      },
+      {
+        "gloss": "her house",
+        "position": 3
+      },
+      {
+        "gloss": "but a foolish one",
+        "position": 4
+      },
+      {
+        "gloss": "with her own hands",
+        "position": 5
+      },
+      {
+        "gloss": "tears it down",
+        "position": 6
+      }
+    ],
+    "translation": "[A wise|0] [woman|1] [builds|2] [her house|3], [but a foolish one|4] [tears it down|6] [with her own hands|5]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "7km",
           "word": 1
         },
-        "gloss": "wise",
+        "gloss": "A wise",
         "language": "he",
         "lemma": "חָכָם",
         "morph": "HAafpc",
@@ -42,7 +75,7 @@
           "existing": "bnh",
           "word": 2
         },
-        "gloss": "to build",
+        "gloss": "builds",
         "language": "he",
         "lemma": "בָּנָה",
         "morph": "HVqp3fs",
@@ -58,7 +91,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "house: home",
+        "gloss": "her house",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc/Sp3fs",
@@ -74,7 +107,7 @@
           "existing": "2wl",
           "word": 3
         },
-        "gloss": "folly",
+        "gloss": "but a foolish one",
         "language": "he",
         "lemma": "אִוֶּלֶת",
         "morph": "HC/Ncfsa",
@@ -90,7 +123,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand",
+        "gloss": "with her own hands",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbdc/Sp3fs",
@@ -106,7 +139,7 @@
           "existing": "hrs",
           "word": 0
         },
-        "gloss": "to overthrow",
+        "gloss": "tears it down",
         "language": "he",
         "lemma": "הָרַס",
         "morph": "HVqi3fs/Sp3ms",

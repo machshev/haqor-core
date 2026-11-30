@@ -1,6 +1,51 @@
 {
   "book": 28,
   "chapter": 30,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The words of",
+        "position": 0
+      },
+      {
+        "gloss": "Agur",
+        "position": 1
+      },
+      {
+        "gloss": "son of",
+        "position": 2
+      },
+      {
+        "gloss": "Jakeh",
+        "position": 3
+      },
+      {
+        "gloss": "An oracle",
+        "position": 4
+      },
+      {
+        "gloss": "The declaration of",
+        "position": 5
+      },
+      {
+        "gloss": "the man",
+        "position": 6
+      },
+      {
+        "gloss": "to Ithiel",
+        "position": 7
+      },
+      {
+        "gloss": "to Ithiel",
+        "position": 8
+      },
+      {
+        "gloss": "and Ucal",
+        "position": 9
+      }
+    ],
+    "translation": "[The words of|0] [Agur|1] [son of|2] [Jakeh|3]. [An oracle|4]. [The declaration of|5] [the man|6] [to Ithiel|7], [to Ithiel|8] [and Ucal|9]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "word",
+        "gloss": "The words of",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmpc",
@@ -45,7 +90,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: child",
+        "gloss": "son of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -80,7 +125,7 @@
           "existing": "nc2",
           "word": 3
         },
-        "gloss": "burden",
+        "gloss": "An oracle",
         "language": "he",
         "lemma": "מַשָּׂא",
         "morph": "HTd/Ncmsa",
@@ -96,7 +141,7 @@
           "existing": "n2m",
           "word": 0
         },
-        "gloss": "utterance",
+        "gloss": "The declaration of",
         "language": "he",
         "lemma": "נְאֻם",
         "morph": "HNcmsc",
@@ -112,7 +157,7 @@
           "existing": "gbr",
           "word": 1
         },
-        "gloss": "great man",
+        "gloss": "the man",
         "language": "he",
         "lemma": "גֶּבֶר",
         "morph": "HTd/Ncmsa",
@@ -128,7 +173,7 @@
           "existing": "2iytiy2eel",
           "word": 0
         },
-        "gloss": "Ithiel",
+        "gloss": "to Ithiel",
         "language": "he",
         "lemma": "אִיתִיאֵל",
         "morph": "HR/Np",
@@ -145,7 +190,7 @@
           "existing": "2iytiy2eel",
           "word": 0
         },
-        "gloss": "Ithiel",
+        "gloss": "to Ithiel",
         "language": "he",
         "lemma": "אִיתִיאֵל",
         "morph": "HR/Np",
@@ -164,7 +209,7 @@
           },
           "word": 0
         },
-        "gloss": "Ucal",
+        "gloss": "and Ucal",
         "language": "he",
         "lemma": "אֻכָל",
         "morph": "HC/Np",

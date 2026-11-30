@@ -1,6 +1,39 @@
 {
   "book": 28,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "benefits",
+        "position": 0
+      },
+      {
+        "gloss": "himself",
+        "position": 1
+      },
+      {
+        "gloss": "A person",
+        "position": 2
+      },
+      {
+        "gloss": "kind",
+        "position": 3
+      },
+      {
+        "gloss": "but harms",
+        "position": 4
+      },
+      {
+        "gloss": "his own body",
+        "position": 5
+      },
+      {
+        "gloss": "a cruel one",
+        "position": 6
+      }
+    ],
+    "translation": "[A|2] [kind|3] [person|2] [benefits|0] [himself|1], [but|4] [a cruel one|6] [harms|4] [his own body|5]."
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "gml",
           "word": 2
         },
-        "gloss": "to wean",
+        "gloss": "benefits",
         "language": "he",
         "lemma": "גָּמַל",
         "morph": "HVqrmsa",
@@ -26,7 +59,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "soul: myself",
+        "gloss": "himself",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsc/Sp3ms",
@@ -42,7 +75,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "man",
+        "gloss": "A person",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsc",
@@ -58,7 +91,7 @@
           "existing": "7sd",
           "word": 0
         },
-        "gloss": "kindness",
+        "gloss": "kind",
         "language": "he",
         "lemma": "חֶסֶד",
         "morph": "HNcmsa",
@@ -74,7 +107,7 @@
           "existing": "3kr",
           "word": 0
         },
-        "gloss": "to trouble",
+        "gloss": "but harms",
         "language": "he",
         "lemma": "עָכַר",
         "morph": "HC/Vqrmsa",
@@ -90,7 +123,7 @@
           "existing": "x2r",
           "word": 4
         },
-        "gloss": "flesh",
+        "gloss": "his own body",
         "language": "he",
         "lemma": "שְׁאֵר",
         "morph": "HNcmsc/Sp3ms",
@@ -108,7 +141,7 @@
           },
           "word": 1
         },
-        "gloss": "cruel",
+        "gloss": "a cruel one",
         "language": "he",
         "lemma": "אַכְזָרִי",
         "morph": "HAamsa",

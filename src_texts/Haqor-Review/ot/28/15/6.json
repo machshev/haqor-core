@@ -1,6 +1,39 @@
 {
   "book": 28,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The house of",
+        "position": 0
+      },
+      {
+        "gloss": "the righteous",
+        "position": 1
+      },
+      {
+        "gloss": "holds treasure",
+        "position": 2
+      },
+      {
+        "gloss": "great",
+        "position": 3
+      },
+      {
+        "gloss": "but the income of",
+        "position": 4
+      },
+      {
+        "gloss": "the wicked",
+        "position": 5
+      },
+      {
+        "gloss": "brings trouble",
+        "position": 6
+      }
+    ],
+    "translation": "[The house of|0] [the righteous|1] [holds|2] [great|3] [treasure|2], [but the income of|4] [the wicked|5] [brings trouble|6]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "house: home",
+        "gloss": "The house of",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc",
@@ -26,7 +59,7 @@
           "existing": "9dq",
           "word": 0
         },
-        "gloss": "righteous",
+        "gloss": "the righteous",
         "language": "he",
         "lemma": "צַדִּיק",
         "morph": "HAamsa",
@@ -44,7 +77,7 @@
           },
           "word": 1
         },
-        "gloss": "wealth",
+        "gloss": "holds treasure",
         "language": "he",
         "lemma": "חֹסֶן",
         "morph": "HNcmsa",
@@ -60,7 +93,7 @@
           "existing": "rbb",
           "word": 0
         },
-        "gloss": "many",
+        "gloss": "great",
         "language": "he",
         "lemma": "רַב",
         "morph": "HAamsa",
@@ -76,7 +109,7 @@
           "existing": "bw2",
           "word": 1
         },
-        "gloss": "produce",
+        "gloss": "but the income of",
         "language": "he",
         "lemma": "תְּבוּאָה",
         "morph": "HC/R/Ncfsc",
@@ -92,7 +125,7 @@
           "existing": "rx3",
           "word": 0
         },
-        "gloss": "wicked",
+        "gloss": "the wicked",
         "language": "he",
         "lemma": "רָשָׁע",
         "morph": "HAamsa",
@@ -108,7 +141,7 @@
           "existing": "3kr",
           "word": 0
         },
-        "gloss": "to trouble",
+        "gloss": "brings trouble",
         "language": "he",
         "lemma": "עָכַר",
         "morph": "HVNrfsa",

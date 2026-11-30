@@ -1,6 +1,35 @@
 {
   "book": 28,
   "chapter": 31,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "linen garments",
+        "position": 0
+      },
+      {
+        "gloss": "She makes",
+        "position": 1
+      },
+      {
+        "gloss": "and sells them",
+        "position": 2
+      },
+      {
+        "gloss": "and belts",
+        "position": 3
+      },
+      {
+        "gloss": "supplies",
+        "position": 4
+      },
+      {
+        "gloss": "to the merchant",
+        "position": 5
+      }
+    ],
+    "translation": "[She makes|1] [linen garments|0] [and sells them|2], [and|3] [supplies|4] [belts|3] [to the merchant|5]."
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "sdyn",
           "word": 0
         },
-        "gloss": "linen",
+        "gloss": "linen garments",
         "language": "he",
         "lemma": "סָדִין",
         "morph": "HNcmsa",
@@ -26,7 +55,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to make",
+        "gloss": "She makes",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp3fs",
@@ -42,7 +71,7 @@
           "existing": "mkr",
           "word": 0
         },
-        "gloss": "to sell",
+        "gloss": "and sells them",
         "language": "he",
         "lemma": "מָכַר",
         "morph": "HC/Vqw3fs",
@@ -58,7 +87,7 @@
           "existing": "7gr",
           "word": 1
         },
-        "gloss": "belt",
+        "gloss": "and belts",
         "language": "he",
         "lemma": "חֲגוֹר",
         "morph": "HC/Ncmsa",
@@ -74,7 +103,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "to give: give",
+        "gloss": "supplies",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqp3fs",
@@ -90,7 +119,7 @@
           "existing": "kn3",
           "word": 2
         },
-        "gloss": "merchant",
+        "gloss": "to the merchant",
         "language": "he",
         "lemma": "כְּנַעֲנִי",
         "morph": "HRd/Ngmsa",

@@ -1,6 +1,39 @@
 {
   "book": 28,
   "chapter": 26,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "A door",
+        "position": 0
+      },
+      {
+        "gloss": "turns",
+        "position": 1
+      },
+      {
+        "gloss": "on",
+        "position": 2
+      },
+      {
+        "gloss": "its hinge",
+        "position": 3
+      },
+      {
+        "gloss": "and a sluggard",
+        "position": 4
+      },
+      {
+        "gloss": "on",
+        "position": 5
+      },
+      {
+        "gloss": "his bed",
+        "position": 6
+      }
+    ],
+    "translation": "[A door|0] [turns|1] [on|2] [its hinge|3], [and a sluggard|4] [on|5] [his bed|6]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "dlh",
           "word": 3
         },
-        "gloss": "door",
+        "gloss": "A door",
         "language": "he",
         "lemma": "דֶּלֶת",
         "morph": "HTd/Ncfsa",
@@ -26,7 +59,7 @@
           "existing": "sbb",
           "word": 1
         },
-        "gloss": "to turn: turn",
+        "gloss": "turns",
         "language": "he",
         "lemma": "סָבַב",
         "morph": "HVqi3fs",
@@ -42,7 +75,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "on",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -60,7 +93,7 @@
           },
           "word": 3
         },
-        "gloss": "hinge",
+        "gloss": "its hinge",
         "language": "he",
         "lemma": "צִיר",
         "morph": "HNcmsc/Sp3fs",
@@ -78,7 +111,7 @@
           },
           "word": 1
         },
-        "gloss": "sluggish",
+        "gloss": "and a sluggard",
         "language": "he",
         "lemma": "עָצֵל",
         "morph": "HC/Aamsa",
@@ -94,7 +127,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "on",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -110,7 +143,7 @@
           "existing": "n6h",
           "word": 2
         },
-        "gloss": "bed",
+        "gloss": "his bed",
         "language": "he",
         "lemma": "מִטָּה",
         "morph": "HNcfsc/Sp3ms",

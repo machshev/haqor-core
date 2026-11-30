@@ -1,6 +1,35 @@
 {
   "book": 28,
   "chapter": 18,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "seems right",
+        "position": 0
+      },
+      {
+        "gloss": "The first to speak",
+        "position": 1
+      },
+      {
+        "gloss": "in a dispute",
+        "position": 2
+      },
+      {
+        "gloss": "Then comes",
+        "position": 3
+      },
+      {
+        "gloss": "his opponent",
+        "position": 4
+      },
+      {
+        "gloss": "and questions him",
+        "position": 5
+      }
+    ],
+    "translation": "[The first to speak|1] [in a dispute|2] [seems right|0]. [Then|3] [his opponent|4] [comes|3] [and questions him|5]."
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "9dq",
           "word": 0
         },
-        "gloss": "righteous",
+        "gloss": "seems right",
         "language": "he",
         "lemma": "צַדִּיק",
         "morph": "HAamsa",
@@ -26,7 +55,7 @@
           "existing": "r2x",
           "word": 1
         },
-        "gloss": "first",
+        "gloss": "The first to speak",
         "language": "he",
         "lemma": "רִאשׁוֹן",
         "morph": "HTd/Aomsa",
@@ -42,7 +71,7 @@
           "existing": "ryb",
           "word": 1
         },
-        "gloss": "strife",
+        "gloss": "in a dispute",
         "language": "he",
         "lemma": "רִיב",
         "morph": "HR/Ncbsc/Sp3ms",
@@ -58,7 +87,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "to come (in): come",
+        "gloss": "Then comes",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqq3ms",
@@ -74,7 +103,7 @@
           "existing": "r3h",
           "word": 1
         },
-        "gloss": "neighbor",
+        "gloss": "his opponent",
         "language": "he",
         "lemma": "רֵעַ",
         "morph": "HNcmsc/Sp3ms",
@@ -90,7 +119,7 @@
           "existing": "7qr",
           "word": 0
         },
-        "gloss": "to search",
+        "gloss": "and questions him",
         "language": "he",
         "lemma": "חָקַר",
         "morph": "HC/Vqp3ms/Sp3ms",

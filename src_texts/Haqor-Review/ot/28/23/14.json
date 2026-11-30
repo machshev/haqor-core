@@ -1,6 +1,35 @@
 {
   "book": 28,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "You",
+        "position": 0
+      },
+      {
+        "gloss": "with the rod",
+        "position": 1
+      },
+      {
+        "gloss": "will strike him",
+        "position": 2
+      },
+      {
+        "gloss": "and his life",
+        "position": 3
+      },
+      {
+        "gloss": "from Sheol",
+        "position": 4
+      },
+      {
+        "gloss": "rescue",
+        "position": 5
+      }
+    ],
+    "translation": "[You|0] [will strike him|2] [with the rod|1] [and|3] [rescue|5] [his life|3] [from Sheol|4]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "2nt",
           "word": 0
         },
-        "gloss": "you(m.s.)",
+        "gloss": "You",
         "language": "he",
         "lemma": "אַתָּה",
         "morph": "HPp2ms",
@@ -26,7 +55,7 @@
           "existing": "xb6",
           "word": 0
         },
-        "gloss": "tribe: staff",
+        "gloss": "with the rod",
         "language": "he",
         "lemma": "שֵׁבֶט",
         "morph": "HRd/Ncmsa",
@@ -42,7 +71,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "to smite",
+        "gloss": "will strike him",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HVhi2ms/Sp3ms",
@@ -58,7 +87,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "soul",
+        "gloss": "and his life",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HC/Ncbsc/Sp3ms",
@@ -74,7 +103,7 @@
           "existing": "x2l",
           "word": 1
         },
-        "gloss": "Shᵉ’ōl",
+        "gloss": "from Sheol",
         "language": "he",
         "lemma": "שְׁאוֹל",
         "morph": "HR/Np",
@@ -90,7 +119,7 @@
           "existing": "n9l",
           "word": 0
         },
-        "gloss": "to rescue",
+        "gloss": "rescue",
         "language": "he",
         "lemma": "נָצַל",
         "morph": "HVhi2ms",

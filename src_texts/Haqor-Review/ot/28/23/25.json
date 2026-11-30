@@ -1,6 +1,31 @@
 {
   "book": 28,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "May be glad",
+        "position": 0
+      },
+      {
+        "gloss": "your father",
+        "position": 1
+      },
+      {
+        "gloss": "and mother",
+        "position": 2
+      },
+      {
+        "gloss": "and may rejoice",
+        "position": 3
+      },
+      {
+        "gloss": "she who bore you",
+        "position": 4
+      }
+    ],
+    "translation": "[May|0] [your father|1] [and mother|2] [be glad|0], [and may|3] [she who bore you|4] [rejoice|3]."
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -10,7 +35,7 @@
           "existing": "cm7",
           "word": 0
         },
-        "gloss": "to rejoice",
+        "gloss": "May be glad",
         "language": "he",
         "lemma": "שָׂמַח",
         "morph": "HVqj3ms",
@@ -26,7 +51,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father",
+        "gloss": "your father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp2ms",
@@ -42,7 +67,7 @@
           "existing": "2mm",
           "word": 1
         },
-        "gloss": "mother",
+        "gloss": "and mother",
         "language": "he",
         "lemma": "אֵם",
         "morph": "HC/Ncfsc/Sp2ms",
@@ -58,7 +83,7 @@
           "existing": "gyl",
           "word": 0
         },
-        "gloss": "to rejoice",
+        "gloss": "and may rejoice",
         "language": "he",
         "lemma": "גִּיל",
         "morph": "HC/Vqj3fs",
@@ -74,7 +99,7 @@
           "existing": "yld",
           "word": 0
         },
-        "gloss": "to beget",
+        "gloss": "she who bore you",
         "language": "he",
         "lemma": "יָלַד",
         "morph": "HVqrfsc/Sp2ms",

@@ -1,6 +1,35 @@
 {
   "book": 28,
   "chapter": 14,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The crown of",
+        "position": 0
+      },
+      {
+        "gloss": "the wise",
+        "position": 1
+      },
+      {
+        "gloss": "is their wealth",
+        "position": 2
+      },
+      {
+        "gloss": "but the folly of",
+        "position": 3
+      },
+      {
+        "gloss": "fools",
+        "position": 4
+      },
+      {
+        "gloss": "is folly",
+        "position": 5
+      }
+    ],
+    "translation": "[The crown of|0] [the wise|1] [is their wealth|2], [but the folly of|3] [fools|4] [is folly|5]."
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "36r",
           "word": 1
         },
-        "gloss": "crown",
+        "gloss": "The crown of",
         "language": "he",
         "lemma": "עֲטָרָה",
         "morph": "HNcfsc",
@@ -26,7 +55,7 @@
           "existing": "7km",
           "word": 1
         },
-        "gloss": "wise",
+        "gloss": "the wise",
         "language": "he",
         "lemma": "חָכָם",
         "morph": "HAampa",
@@ -42,7 +71,7 @@
           "existing": "3xr",
           "word": 0
         },
-        "gloss": "riches",
+        "gloss": "is their wealth",
         "language": "he",
         "lemma": "עֹשֶׁר",
         "morph": "HNcmsc/Sp3mp",
@@ -58,7 +87,7 @@
           "existing": "2wl",
           "word": 3
         },
-        "gloss": "folly",
+        "gloss": "but the folly of",
         "language": "he",
         "lemma": "אִוֶּלֶת",
         "morph": "HNcfsc",
@@ -74,7 +103,7 @@
           "existing": "ksl",
           "word": 1
         },
-        "gloss": "fool",
+        "gloss": "fools",
         "language": "he",
         "lemma": "כְּסִיל",
         "morph": "HAampa",
@@ -90,7 +119,7 @@
           "existing": "2wl",
           "word": 3
         },
-        "gloss": "folly",
+        "gloss": "is folly",
         "language": "he",
         "lemma": "אִוֶּלֶת",
         "morph": "HNcfsa",
