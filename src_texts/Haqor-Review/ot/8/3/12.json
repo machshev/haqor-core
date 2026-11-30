@@ -1,6 +1,63 @@
 {
   "book": 8,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In day",
+        "position": 0
+      },
+      {
+        "gloss": "that",
+        "position": 1
+      },
+      {
+        "gloss": "I will raise up",
+        "position": 2
+      },
+      {
+        "gloss": "against",
+        "position": 3
+      },
+      {
+        "gloss": "Eli",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "all of",
+        "position": 6
+      },
+      {
+        "gloss": "what",
+        "position": 7
+      },
+      {
+        "gloss": "I have spoken",
+        "position": 8
+      },
+      {
+        "gloss": "against",
+        "position": 9
+      },
+      {
+        "gloss": "his house",
+        "position": 10
+      },
+      {
+        "gloss": "from the beginning",
+        "position": 11
+      },
+      {
+        "gloss": "to the end",
+        "position": 12
+      }
+    ],
+    "translation": "[In|0] [that|1] [day|0] [I will raise up|2] [against|3] [Eli|4] {([object|5])} [all of|6] [what|7] [I have spoken|8] [against|9] [his house|10], [from the beginning|11] [to the end|12]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "on the day",
+        "gloss": "In day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HRd/Ncmsa",
@@ -42,7 +99,7 @@
           "existing": "qwm",
           "word": 0
         },
-        "gloss": "I will carry out",
+        "gloss": "I will raise up",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HVhi1cs",
@@ -93,7 +150,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -109,7 +166,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -125,7 +182,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "what",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -173,7 +230,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "house his",
+        "gloss": "his house",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc/Sp3ms",
@@ -189,7 +246,7 @@
           "existing": "7ll",
           "word": 0
         },
-        "gloss": "beginning",
+        "gloss": "from the beginning",
         "language": "he",
         "lemma": "חָלַל",
         "morph": "HVha",
@@ -205,7 +262,7 @@
           "existing": "klh",
           "word": 1
         },
-        "gloss": "and ending",
+        "gloss": "to the end",
         "language": "he",
         "lemma": "כָּלָה",
         "morph": "HC/Vpa",

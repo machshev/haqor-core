@@ -1,6 +1,51 @@
 {
   "book": 8,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And said",
+        "position": 0
+      },
+      {
+        "gloss": "to her",
+        "position": 1
+      },
+      {
+        "gloss": "Eli",
+        "position": 2
+      },
+      {
+        "gloss": "For",
+        "position": 3
+      },
+      {
+        "gloss": "how long",
+        "position": 4
+      },
+      {
+        "gloss": "will you stay drunk",
+        "position": 5
+      },
+      {
+        "gloss": "Remove",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "your wine",
+        "position": 8
+      },
+      {
+        "gloss": "from you",
+        "position": 9
+      }
+    ],
+    "translation": "[And|0] [Eli|2] [said|0] [to her|1], “[For|3] [how long|4] [will you stay drunk|5]? [Remove|6] {([object|7])} [your wine|8] [from you|9]!”"
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -61,7 +106,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "until",
+        "gloss": "For",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -77,7 +122,7 @@
           "existing": "mty",
           "word": 0
         },
-        "gloss": "when?",
+        "gloss": "how long",
         "language": "he",
         "lemma": "מָתַי",
         "morph": "HTi",
@@ -93,7 +138,7 @@
           "existing": "xkr",
           "word": 1
         },
-        "gloss": "will you be drunk !",
+        "gloss": "will you stay drunk",
         "language": "he",
         "lemma": "שָׁכַר",
         "morph": "HVti2fs/Sn",
@@ -109,7 +154,7 @@
           "existing": "swr",
           "word": 0
         },
-        "gloss": "remove",
+        "gloss": "Remove",
         "language": "he",
         "lemma": "סוּר",
         "morph": "HVhv2fs",
@@ -125,7 +170,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -141,7 +186,7 @@
           "existing": "yyn",
           "word": 0
         },
-        "gloss": "wine your",
+        "gloss": "your wine",
         "language": "he",
         "lemma": "יַיִן",
         "morph": "HNcmsc/Sp2fs",
@@ -157,7 +202,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "from with you",
+        "gloss": "from you",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/R/Sp2fs",

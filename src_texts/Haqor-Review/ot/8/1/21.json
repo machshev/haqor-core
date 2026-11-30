@@ -1,6 +1,59 @@
 {
   "book": 8,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And went up",
+        "position": 0
+      },
+      {
+        "gloss": "the man",
+        "position": 1
+      },
+      {
+        "gloss": "Elkanah",
+        "position": 2
+      },
+      {
+        "gloss": "and all of",
+        "position": 3
+      },
+      {
+        "gloss": "his house",
+        "position": 4
+      },
+      {
+        "gloss": "to sacrifice",
+        "position": 5
+      },
+      {
+        "gloss": "to Yahweh",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "sacrifice",
+        "position": 8
+      },
+      {
+        "gloss": "his annual",
+        "position": 9
+      },
+      {
+        "gloss": "and",
+        "position": 10
+      },
+      {
+        "gloss": "his vow",
+        "position": 11
+      }
+    ],
+    "translation": "[And|0] [the man|1] [Elkanah|2] [and all of|3] [his house|4] [went up|0] [to sacrifice|5] [to Yahweh|6] [his annual|9] {([object|7])} [sacrifice|8] [and|10] [his vow|11]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "and he went up",
+        "gloss": "And went up",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HC/Vqw3ms",
@@ -58,7 +111,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "and all",
+        "gloss": "and all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/Ncmsc",
@@ -74,7 +127,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "household his",
+        "gloss": "his house",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc/Sp3ms",
@@ -122,7 +175,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +191,7 @@
           "existing": "zb7",
           "word": 1
         },
-        "gloss": "the sacrifice of",
+        "gloss": "sacrifice",
         "language": "he",
         "lemma": "זֶבַח",
         "morph": "HNcmsc",
@@ -154,7 +207,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "the days",
+        "gloss": "his annual",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmpa",
@@ -170,7 +223,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -186,7 +239,7 @@
           "existing": "ndr",
           "word": 0
         },
-        "gloss": "vow his",
+        "gloss": "his vow",
         "language": "he",
         "lemma": "נֶדֶר",
         "morph": "HNcmsc/Sp3ms",

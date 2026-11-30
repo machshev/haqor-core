@@ -1,6 +1,67 @@
 {
   "book": 8,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And Samuel",
+        "position": 0
+      },
+      {
+        "gloss": "saw",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "Saul",
+        "position": 3
+      },
+      {
+        "gloss": "and Yahweh",
+        "position": 4
+      },
+      {
+        "gloss": "answered him",
+        "position": 5
+      },
+      {
+        "gloss": "Behold",
+        "position": 6
+      },
+      {
+        "gloss": "the man",
+        "position": 7
+      },
+      {
+        "gloss": "about whom",
+        "position": 8
+      },
+      {
+        "gloss": "I spoke",
+        "position": 9
+      },
+      {
+        "gloss": "to you",
+        "position": 10
+      },
+      {
+        "gloss": "This one",
+        "position": 11
+      },
+      {
+        "gloss": "will restrain",
+        "position": 12
+      },
+      {
+        "gloss": "my people",
+        "position": 13
+      }
+    ],
+    "translation": "[And Samuel|0] [saw|1] {([object|2])} [Saul|3], [and Yahweh|4] [answered him|5], “[Behold|6] [the man|7] {[about|8]} [whom|8] [I spoke|9] [to you|10]! [This|11] {[one|11]} [will restrain|12] [my people|13].”"
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "xemww2eel",
           "word": 0
         },
-        "gloss": "and Samuel",
+        "gloss": "And Samuel",
         "language": "he",
         "lemma": "שְׁמוּאֵל",
         "morph": "HC/Np",
@@ -26,7 +87,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "he saw",
+        "gloss": "saw",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HVqp3ms",
@@ -42,7 +103,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +151,7 @@
           "existing": "3nh",
           "word": 4
         },
-        "gloss": "he answered him",
+        "gloss": "answered him",
         "language": "he",
         "lemma": "עָנָה",
         "morph": "HVqp3ms/Sp3ms",
@@ -106,7 +167,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "here!",
+        "gloss": "Behold",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HTm",
@@ -138,7 +199,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "whom",
+        "gloss": "about whom",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -186,7 +247,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this one",
+        "gloss": "This one",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HPdxms",
@@ -202,7 +263,7 @@
           "existing": "39r",
           "word": 0
         },
-        "gloss": "he will rule",
+        "gloss": "will restrain",
         "language": "he",
         "lemma": "עָצַר",
         "morph": "HVqi3ms",
@@ -218,7 +279,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "over people my",
+        "gloss": "my people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HR/Ncmsc/Sp1cs",

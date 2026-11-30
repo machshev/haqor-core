@@ -1,6 +1,63 @@
 {
   "book": 8,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And answered",
+        "position": 0
+      },
+      {
+        "gloss": "Eli",
+        "position": 1
+      },
+      {
+        "gloss": "and said",
+        "position": 2
+      },
+      {
+        "gloss": "Go",
+        "position": 3
+      },
+      {
+        "gloss": "in peace",
+        "position": 4
+      },
+      {
+        "gloss": "And the God of",
+        "position": 5
+      },
+      {
+        "gloss": "Israel",
+        "position": 6
+      },
+      {
+        "gloss": "may grant",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "your request",
+        "position": 9
+      },
+      {
+        "gloss": "that",
+        "position": 10
+      },
+      {
+        "gloss": "you requested",
+        "position": 11
+      },
+      {
+        "gloss": "from him",
+        "position": 12
+      }
+    ],
+    "translation": "[And|0] [Eli|1] [answered|0] [and said|2], “[Go|3] [in peace|4]. [And|5] [may|7] [the God of|5] [Israel|6] [grant|7] {([object|8])} [your request|9] [that|10] [you requested|11] [from him|12].”"
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "3nh",
           "word": 4
         },
-        "gloss": "and he answered",
+        "gloss": "And answered",
         "language": "he",
         "lemma": "עָנָה",
         "morph": "HC/Vqw3ms",
@@ -45,7 +102,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "and said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -61,7 +118,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "go",
+        "gloss": "Go",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqv2fs",
@@ -77,7 +134,7 @@
           "existing": "xlm",
           "word": 0
         },
-        "gloss": "to peace",
+        "gloss": "in peace",
         "language": "he",
         "lemma": "שָׁלוֹם",
         "morph": "HR/Ncmsa",
@@ -93,7 +150,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "and the God of",
+        "gloss": "And the God of",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HC/Ncmpc",
@@ -125,7 +182,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "may he grant",
+        "gloss": "may grant",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqi3ms",
@@ -141,7 +198,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -157,7 +214,7 @@
           "existing": "x2l",
           "word": 2
         },
-        "gloss": "petition your",
+        "gloss": "your request",
         "language": "he",
         "lemma": "שְׁאֵלָה",
         "morph": "HNcfsc/Sp2fs",
@@ -173,7 +230,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -189,7 +246,7 @@
           "existing": "x2l",
           "word": 0
         },
-        "gloss": "you have asked",
+        "gloss": "you requested",
         "language": "he",
         "lemma": "שָׁאַל",
         "morph": "HVqp2fs",
@@ -205,7 +262,7 @@
           "existing": "3mm",
           "word": 2
         },
-        "gloss": "from with him",
+        "gloss": "from him",
         "language": "he",
         "lemma": "מֵעִם",
         "morph": "HR/R/Sp3ms",

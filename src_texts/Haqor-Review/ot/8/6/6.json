@@ -1,6 +1,75 @@
 {
   "book": 8,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And why",
+        "position": 0
+      },
+      {
+        "gloss": "do you make heavy",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "your heart",
+        "position": 3
+      },
+      {
+        "gloss": "just as",
+        "position": 4
+      },
+      {
+        "gloss": "made heavy",
+        "position": 5
+      },
+      {
+        "gloss": "the Egyptians",
+        "position": 6
+      },
+      {
+        "gloss": "and Pharaoh",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "their heart",
+        "position": 9
+      },
+      {
+        "gloss": "not",
+        "position": 10
+      },
+      {
+        "gloss": "When",
+        "position": 11
+      },
+      {
+        "gloss": "he mocked",
+        "position": 12
+      },
+      {
+        "gloss": "them",
+        "position": 13
+      },
+      {
+        "gloss": "did they send them away",
+        "position": 14
+      },
+      {
+        "gloss": "and they went",
+        "position": 15
+      }
+    ],
+    "translation": "[And why|0] [do you make|1] {([object|2])} [your heart|3] [heavy|1], [just as|4] [the Egyptians|6] [and Pharaoh|7] [made|5] {([object|8])} [their heart|9] [heavy|5]? [When|11] [he mocked|12] [them|13], [did they|14] [not|10] [send them away|14], [and they went|15]?"
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "and why?",
+        "gloss": "And why",
         "language": "he",
         "lemma": "מָה",
         "morph": "HC/R/Ti",
@@ -26,7 +95,7 @@
           "existing": "kbd",
           "word": 1
         },
-        "gloss": "will you harden",
+        "gloss": "do you make heavy",
         "language": "he",
         "lemma": "כָּבֵד",
         "morph": "HVpi2mp",
@@ -42,7 +111,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +127,7 @@
           "existing": "lbb",
           "word": 1
         },
-        "gloss": "heart your",
+        "gloss": "your heart",
         "language": "he",
         "lemma": "לֵבָב",
         "morph": "HNcmsc/Sp2mp",
@@ -90,7 +159,7 @@
           "existing": "kbd",
           "word": 1
         },
-        "gloss": "they hardened",
+        "gloss": "made heavy",
         "language": "he",
         "lemma": "כָּבֵד",
         "morph": "HVpp3cp",
@@ -106,7 +175,7 @@
           "existing": "m9r",
           "word": 0
         },
-        "gloss": "Egypt",
+        "gloss": "the Egyptians",
         "language": "he",
         "lemma": "מִצְרַיִם",
         "morph": "HNp",
@@ -139,7 +208,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -155,7 +224,7 @@
           "existing": "lbb",
           "word": 0
         },
-        "gloss": "heart their",
+        "gloss": "their heart",
         "language": "he",
         "lemma": "לֵב",
         "morph": "HNcmsc/Sp3mp",
@@ -171,7 +240,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "¿ not",
+        "gloss": "not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTi/Tn",
@@ -187,7 +256,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "just when",
+        "gloss": "When",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HR/Tr",
@@ -203,7 +272,7 @@
           "existing": "3ll",
           "word": 3
         },
-        "gloss": "he dealt wantonly",
+        "gloss": "he mocked",
         "language": "he",
         "lemma": "עָלַל",
         "morph": "HVtp3ms",
@@ -219,7 +288,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "with them",
+        "gloss": "them",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3mp",
@@ -235,7 +304,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "and they sent away them",
+        "gloss": "did they send them away",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HC/Vpw3mp/Sp3mp",

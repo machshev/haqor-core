@@ -1,6 +1,75 @@
 {
   "book": 8,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But took",
+        "position": 0
+      },
+      {
+        "gloss": "Samuel",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "Saul",
+        "position": 3
+      },
+      {
+        "gloss": "and",
+        "position": 4
+      },
+      {
+        "gloss": "his servant",
+        "position": 5
+      },
+      {
+        "gloss": "and brought them",
+        "position": 6
+      },
+      {
+        "gloss": "to the room",
+        "position": 7
+      },
+      {
+        "gloss": "And he gave",
+        "position": 8
+      },
+      {
+        "gloss": "to them",
+        "position": 9
+      },
+      {
+        "gloss": "a place",
+        "position": 10
+      },
+      {
+        "gloss": "at the head of",
+        "position": 11
+      },
+      {
+        "gloss": "the invited ones",
+        "position": 12
+      },
+      {
+        "gloss": "Now they",
+        "position": 13
+      },
+      {
+        "gloss": "about 30",
+        "position": 14
+      },
+      {
+        "gloss": "were men",
+        "position": 15
+      }
+    ],
+    "translation": "[But|0] [Samuel|1] [took|0] {([object|2])} [Saul|3] [and|4] [his servant|5] [and brought them|6] [to the room|7]. [And he gave|8] [to them|9] [a place|10] [at the head of|11] [the invited|12] {[ones|12]}. ([Now they|13] {[were|15]} [about 30|14] [men|15].)"
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and he took",
+        "gloss": "But took",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqw3ms",
@@ -42,7 +111,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +143,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -90,7 +159,7 @@
           "existing": "n3r",
           "word": 0
         },
-        "gloss": "servant his",
+        "gloss": "his servant",
         "language": "he",
         "lemma": "נַעַר",
         "morph": "HNcmsc/Sp3ms",
@@ -106,7 +175,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he brought them",
+        "gloss": "and brought them",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vhw3ms/Sp3mp",
@@ -124,7 +193,7 @@
           },
           "word": 0
         },
-        "gloss": "the room towards",
+        "gloss": "to the room",
         "language": "he",
         "lemma": "לִשְׁכָּה",
         "morph": "HNcfsa/Sd",
@@ -140,7 +209,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and he gave",
+        "gloss": "And he gave",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqw3ms",
@@ -204,7 +273,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "those who were invited",
+        "gloss": "the invited ones",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HTd/Vqsmpa",
@@ -220,7 +289,7 @@
           "existing": "hw2",
           "word": 2
         },
-        "gloss": "and they",
+        "gloss": "Now they",
         "language": "he",
         "lemma": "הֵם",
         "morph": "HC/Pp3mp",
@@ -236,7 +305,7 @@
           "existing": "xlx",
           "word": 1
         },
-        "gloss": "were about thirty",
+        "gloss": "about 30",
         "language": "he",
         "lemma": "שְׁלֹשִׁים",
         "morph": "HR/Acbpa",
@@ -252,7 +321,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "man",
+        "gloss": "were men",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",

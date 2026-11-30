@@ -1,6 +1,35 @@
 {
   "book": 8,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The bow of",
+        "position": 0
+      },
+      {
+        "gloss": "the mighty",
+        "position": 1
+      },
+      {
+        "gloss": "are broken",
+        "position": 2
+      },
+      {
+        "gloss": "but the stumbling ones",
+        "position": 3
+      },
+      {
+        "gloss": "gird on",
+        "position": 4
+      },
+      {
+        "gloss": "strength",
+        "position": 5
+      }
+    ],
+    "translation": "[The bow of|0] [the mighty|1] [are broken|2], [but the stumbling ones|3] [gird on|4] [strength|5]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "qxt",
           "word": 0
         },
-        "gloss": "the bow of",
+        "gloss": "The bow of",
         "language": "he",
         "lemma": "קֶשֶׁת",
         "morph": "HNcfsc",
@@ -26,7 +55,7 @@
           "existing": "gbr",
           "word": 0
         },
-        "gloss": "warriors",
+        "gloss": "the mighty",
         "language": "he",
         "lemma": "גִּבּוֹר",
         "morph": "HAampa",
@@ -44,7 +73,7 @@
           },
           "word": 3
         },
-        "gloss": "are shattered",
+        "gloss": "are broken",
         "language": "he",
         "lemma": "חַת",
         "morph": "HAampa",
@@ -60,7 +89,7 @@
           "existing": "kxl",
           "word": 0
         },
-        "gloss": "and those who stumble",
+        "gloss": "but the stumbling ones",
         "language": "he",
         "lemma": "כָּשַׁל",
         "morph": "HC/VNrmpa",
@@ -76,7 +105,7 @@
           "existing": "2zr",
           "word": 0
         },
-        "gloss": "they gird on",
+        "gloss": "gird on",
         "language": "he",
         "lemma": "אָזַר",
         "morph": "HVqp3cp",

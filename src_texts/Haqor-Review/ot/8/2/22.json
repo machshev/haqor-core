@@ -1,6 +1,91 @@
 {
   "book": 8,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Now Eli",
+        "position": 0
+      },
+      {
+        "gloss": "was old",
+        "position": 1
+      },
+      {
+        "gloss": "very",
+        "position": 2
+      },
+      {
+        "gloss": "And he heard",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "all",
+        "position": 5
+      },
+      {
+        "gloss": "that",
+        "position": 6
+      },
+      {
+        "gloss": "were doing",
+        "position": 7
+      },
+      {
+        "gloss": "his sons",
+        "position": 8
+      },
+      {
+        "gloss": "to all of",
+        "position": 9
+      },
+      {
+        "gloss": "Israel",
+        "position": 10
+      },
+      {
+        "gloss": "and",
+        "position": 11
+      },
+      {
+        "gloss": "that",
+        "position": 12
+      },
+      {
+        "gloss": "they were lying",
+        "position": 13
+      },
+      {
+        "gloss": "with",
+        "position": 14
+      },
+      {
+        "gloss": "the women",
+        "position": 15
+      },
+      {
+        "gloss": "serving",
+        "position": 16
+      },
+      {
+        "gloss": "at the entrance of",
+        "position": 17
+      },
+      {
+        "gloss": "the tent of",
+        "position": 18
+      },
+      {
+        "gloss": "meeting",
+        "position": 19
+      }
+    ],
+    "translation": "[Now Eli|0] [was|1] [very|2] [old|1]. [And he heard|3] {([object|4])} [all|5] [that|6] [his sons|8] [were doing|7] [to all of|9] [Israel|10] [and|11] [that|12] [they were lying|13] [with|14] [the women|15] [serving|16] {[at|17]} [the entrance of|17] [the tent of|18] [meeting|19]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -12,7 +97,7 @@
           },
           "word": 0
         },
-        "gloss": "and Eli",
+        "gloss": "Now Eli",
         "language": "he",
         "lemma": "עֵלִי",
         "morph": "HC/Np",
@@ -29,7 +114,7 @@
           "existing": "zqn",
           "word": 1
         },
-        "gloss": "he was old",
+        "gloss": "was old",
         "language": "he",
         "lemma": "זָקֵן",
         "morph": "HVqp3ms",
@@ -45,7 +130,7 @@
           "existing": "m2d",
           "word": 0
         },
-        "gloss": "exceedingly",
+        "gloss": "very",
         "language": "he",
         "lemma": "מְאֹד",
         "morph": "HD",
@@ -61,7 +146,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "and he heard",
+        "gloss": "And he heard",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HC/Vqq3ms",
@@ -77,7 +162,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -125,7 +210,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "they did !",
+        "gloss": "were doing",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqi3mp/Sn",
@@ -141,7 +226,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "sons his",
+        "gloss": "his sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc/Sp3ms",
@@ -157,7 +242,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "to all",
+        "gloss": "to all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -189,7 +274,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -205,7 +290,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "he heard this:",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -221,7 +306,7 @@
           "existing": "xkb",
           "word": 0
         },
-        "gloss": "they were lying with !",
+        "gloss": "they were lying",
         "language": "he",
         "lemma": "שָׁכַב",
         "morph": "HVqi3mp/Sn",
@@ -237,7 +322,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "←",
+        "gloss": "with",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR",
@@ -269,7 +354,7 @@
           "existing": "9b2",
           "word": 1
         },
-        "gloss": "who were serving",
+        "gloss": "serving",
         "language": "he",
         "lemma": "צָבָא",
         "morph": "HTd/Vqrfpa",
@@ -285,7 +370,7 @@
           "existing": "pt7",
           "word": 1
         },
-        "gloss": "the opening of",
+        "gloss": "at the entrance of",
         "language": "he",
         "lemma": "פֶּתַח",
         "morph": "HNcmsc",

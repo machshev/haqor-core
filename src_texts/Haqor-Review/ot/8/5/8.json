@@ -1,6 +1,107 @@
 {
   "book": 8,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "So they sent",
+        "position": 0
+      },
+      {
+        "gloss": "and gathered",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "all of",
+        "position": 3
+      },
+      {
+        "gloss": "the lords of",
+        "position": 4
+      },
+      {
+        "gloss": "the Philistines",
+        "position": 5
+      },
+      {
+        "gloss": "to them",
+        "position": 6
+      },
+      {
+        "gloss": "and they said",
+        "position": 7
+      },
+      {
+        "gloss": "What",
+        "position": 8
+      },
+      {
+        "gloss": "shall we do",
+        "position": 9
+      },
+      {
+        "gloss": "with the ark of",
+        "position": 10
+      },
+      {
+        "gloss": "the God of",
+        "position": 11
+      },
+      {
+        "gloss": "Israel",
+        "position": 12
+      },
+      {
+        "gloss": "And they said",
+        "position": 13
+      },
+      {
+        "gloss": "to Gath",
+        "position": 14
+      },
+      {
+        "gloss": "Let be moved",
+        "position": 15
+      },
+      {
+        "gloss": "the ark of",
+        "position": 16
+      },
+      {
+        "gloss": "the God of",
+        "position": 17
+      },
+      {
+        "gloss": "Israel",
+        "position": 18
+      },
+      {
+        "gloss": "So they brought around",
+        "position": 19
+      },
+      {
+        "gloss": "object",
+        "position": 20
+      },
+      {
+        "gloss": "the ark of",
+        "position": 21
+      },
+      {
+        "gloss": "the God of",
+        "position": 22
+      },
+      {
+        "gloss": "Israel",
+        "position": 23
+      }
+    ],
+    "translation": "[So they sent|0] [and gathered|1] {([object|2])} [all of|3] [the lords of|4] [the Philistines|5] [to them|6], [and they said|7], “[What|8] [shall we do|9] [with the ark of|10] [the God of|11] [Israel|12]?” [And they said|13], “[Let|15] [the ark of|16] [the God of|17] [Israel|18] [be moved|15] {[to|14]} [Gath|14].” [So they brought around|19] {([object|20])} [the ark of|21] [the God of|22] [Israel|23]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +111,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "and they sent",
+        "gloss": "So they sent",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HC/Vqw3mp",
@@ -26,7 +127,7 @@
           "existing": "2sp",
           "word": 0
         },
-        "gloss": "and they gathered",
+        "gloss": "and gathered",
         "language": "he",
         "lemma": "אָסַף",
         "morph": "HC/Vqw3mp",
@@ -42,7 +143,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +159,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -74,7 +175,7 @@
           "existing": "srn",
           "word": 0
         },
-        "gloss": "the rulers of",
+        "gloss": "the lords of",
         "language": "he",
         "lemma": "סֶרֶן",
         "morph": "HNcmpc",
@@ -138,7 +239,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "what?",
+        "gloss": "What",
         "language": "he",
         "lemma": "מָה",
         "morph": "HTi",
@@ -154,7 +255,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "will we do",
+        "gloss": "shall we do",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqi1cp",
@@ -170,7 +271,7 @@
           "existing": "2rn",
           "word": 0
         },
-        "gloss": "to the ark of",
+        "gloss": "with the ark of",
         "language": "he",
         "lemma": "אֲרוֹן",
         "morph": "HR/Ncbsc",
@@ -218,7 +319,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and they said",
+        "gloss": "And they said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3mp",
@@ -234,7 +335,7 @@
           "existing": "ygn",
           "word": 1
         },
-        "gloss": "Gath",
+        "gloss": "to Gath",
         "language": "he",
         "lemma": "גַּת",
         "morph": "HNp",
@@ -250,7 +351,7 @@
           "existing": "sbb",
           "word": 1
         },
-        "gloss": "let it go round",
+        "gloss": "Let be moved",
         "language": "he",
         "lemma": "סָבַב",
         "morph": "HVqi3ms",
@@ -314,7 +415,7 @@
           "existing": "sbb",
           "word": 1
         },
-        "gloss": "and they brought round",
+        "gloss": "So they brought around",
         "language": "he",
         "lemma": "סָבַב",
         "morph": "HC/Vhw3mp",
@@ -330,7 +431,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",

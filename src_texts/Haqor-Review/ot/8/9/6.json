@@ -1,6 +1,115 @@
 {
   "book": 8,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he said",
+        "position": 0
+      },
+      {
+        "gloss": "to him",
+        "position": 1
+      },
+      {
+        "gloss": "Behold",
+        "position": 2
+      },
+      {
+        "gloss": "please",
+        "position": 3
+      },
+      {
+        "gloss": "a man of",
+        "position": 4
+      },
+      {
+        "gloss": "God",
+        "position": 5
+      },
+      {
+        "gloss": "is in city",
+        "position": 6
+      },
+      {
+        "gloss": "this",
+        "position": 7
+      },
+      {
+        "gloss": "and the man",
+        "position": 8
+      },
+      {
+        "gloss": "is honored",
+        "position": 9
+      },
+      {
+        "gloss": "All",
+        "position": 10
+      },
+      {
+        "gloss": "that",
+        "position": 11
+      },
+      {
+        "gloss": "he speaks",
+        "position": 12
+      },
+      {
+        "gloss": "surely",
+        "position": 13
+      },
+      {
+        "gloss": "comes true",
+        "position": 14
+      },
+      {
+        "gloss": "Now",
+        "position": 15
+      },
+      {
+        "gloss": "let us go",
+        "position": 16
+      },
+      {
+        "gloss": "there",
+        "position": 17
+      },
+      {
+        "gloss": "Perhaps",
+        "position": 18
+      },
+      {
+        "gloss": "he will declare",
+        "position": 19
+      },
+      {
+        "gloss": "to us",
+        "position": 20
+      },
+      {
+        "gloss": "object",
+        "position": 21
+      },
+      {
+        "gloss": "our way",
+        "position": 22
+      },
+      {
+        "gloss": "which",
+        "position": 23
+      },
+      {
+        "gloss": "we have gone",
+        "position": 24
+      },
+      {
+        "gloss": "on",
+        "position": 25
+      }
+    ],
+    "translation": "[And he said|0] [to him|1], “[Behold|2], [please|3], [a man of|4] [God|5] {[is|6]} [in|6] [this|7] [city|6], [and the man|8] [is honored|9]. [All|10] [that|11] [he speaks|12], [surely|13] [comes true|14]. [Now|15] [let us go|16] [there|17]. [Perhaps|18] [he will declare|19] [to us|20] {([object|21])} [our way|22] [on|25] [which|23] [we have gone|24].”"
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +119,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -42,7 +151,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "here!",
+        "gloss": "Behold",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HTm",
@@ -106,7 +215,7 @@
           "existing": "3yr",
           "word": 0
         },
-        "gloss": "is in the city",
+        "gloss": "is in city",
         "language": "he",
         "lemma": "עִיר",
         "morph": "HRd/Ncfsa",
@@ -170,7 +279,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "All",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsa",
@@ -218,7 +327,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "actually",
+        "gloss": "surely",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqa",
@@ -234,7 +343,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "it comes",
+        "gloss": "comes true",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqi3ms",
@@ -250,7 +359,7 @@
           "existing": "3nh",
           "word": 0
         },
-        "gloss": "now",
+        "gloss": "Now",
         "language": "he",
         "lemma": "עַתָּה",
         "morph": "HD",
@@ -298,7 +407,7 @@
           "existing": "2wly",
           "word": 0
         },
-        "gloss": "perhaps",
+        "gloss": "Perhaps",
         "language": "he",
         "lemma": "אוּלַי",
         "morph": "HD",
@@ -314,7 +423,7 @@
           "existing": "ngd",
           "word": 0
         },
-        "gloss": "he will tell",
+        "gloss": "he will declare",
         "language": "he",
         "lemma": "נָגַד",
         "morph": "HVhi3ms",
@@ -346,7 +455,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -362,7 +471,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "journey our",
+        "gloss": "our way",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HNcbsc/Sp1cp",
@@ -394,7 +503,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "we have walked",
+        "gloss": "we have gone",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqp1cp",
@@ -410,7 +519,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on it",
+        "gloss": "on",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp3fs",

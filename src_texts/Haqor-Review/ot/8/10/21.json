@@ -1,6 +1,71 @@
 {
   "book": 8,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he brought near",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the tribe of",
+        "position": 2
+      },
+      {
+        "gloss": "Benjamin",
+        "position": 3
+      },
+      {
+        "gloss": "according to its clans",
+        "position": 4
+      },
+      {
+        "gloss": "and was taken",
+        "position": 5
+      },
+      {
+        "gloss": "the clan of",
+        "position": 6
+      },
+      {
+        "gloss": "the Matrite",
+        "position": 7
+      },
+      {
+        "gloss": "And was taken",
+        "position": 8
+      },
+      {
+        "gloss": "Saul",
+        "position": 9
+      },
+      {
+        "gloss": "the son of",
+        "position": 10
+      },
+      {
+        "gloss": "Kish",
+        "position": 11
+      },
+      {
+        "gloss": "so they sought him",
+        "position": 12
+      },
+      {
+        "gloss": "but not",
+        "position": 13
+      },
+      {
+        "gloss": "he was found",
+        "position": 14
+      }
+    ],
+    "translation": "[And he brought near|0] {([object|1])} [the tribe of|2] [Benjamin|3] [according to its clans|4], [and|5] [the clan of|6] [the Matrite|7] [was taken|5]. [And|8] [Saul|9], [the son of|10] [Kish|11], [was taken|8], [so they sought him|12], [but|13] [he was|14] [not|13] [found|14]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "and he brought near",
+        "gloss": "And he brought near",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HC/Vhw3ms",
@@ -26,7 +91,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +139,7 @@
           "existing": "xp7",
           "word": 0
         },
-        "gloss": "to families its",
+        "gloss": "according to its clans",
         "language": "he",
         "lemma": "מִשְׁפָּחָה",
         "morph": "HR/Ncfpc/Sp3ms",
@@ -90,7 +155,7 @@
           "existing": "lkd",
           "word": 0
         },
-        "gloss": "and it was taken by lot",
+        "gloss": "and was taken",
         "language": "he",
         "lemma": "לָכַד",
         "morph": "HC/VNw3fs",
@@ -122,7 +187,7 @@
           "existing": "ma6eriy",
           "word": 0
         },
-        "gloss": "Matri",
+        "gloss": "the Matrite",
         "language": "he",
         "lemma": "מַטְרִי",
         "morph": "HTd/Ngmsa",
@@ -138,7 +203,7 @@
           "existing": "lkd",
           "word": 0
         },
-        "gloss": "and he was taken by lot",
+        "gloss": "And was taken",
         "language": "he",
         "lemma": "לָכַד",
         "morph": "HC/VNw3ms",
@@ -205,7 +270,7 @@
           "existing": "bqx",
           "word": 0
         },
-        "gloss": "and they sought him",
+        "gloss": "so they sought him",
         "language": "he",
         "lemma": "בָּקַשׁ",
         "morph": "HC/Vpw3mp/Sp3ms",
@@ -221,7 +286,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "but not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",

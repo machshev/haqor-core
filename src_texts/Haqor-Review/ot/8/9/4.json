@@ -1,6 +1,79 @@
 {
   "book": 8,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he passed through",
+        "position": 0
+      },
+      {
+        "gloss": "the hill country of",
+        "position": 1
+      },
+      {
+        "gloss": "Ephraim",
+        "position": 2
+      },
+      {
+        "gloss": "and he passed through",
+        "position": 3
+      },
+      {
+        "gloss": "the land of",
+        "position": 4
+      },
+      {
+        "gloss": "Shalishah",
+        "position": 5
+      },
+      {
+        "gloss": "but not",
+        "position": 6
+      },
+      {
+        "gloss": "they did find them",
+        "position": 7
+      },
+      {
+        "gloss": "And they passed through",
+        "position": 8
+      },
+      {
+        "gloss": "the land of",
+        "position": 9
+      },
+      {
+        "gloss": "Shaalim",
+        "position": 10
+      },
+      {
+        "gloss": "but nothing",
+        "position": 11
+      },
+      {
+        "gloss": "And he passed through",
+        "position": 12
+      },
+      {
+        "gloss": "the land of",
+        "position": 13
+      },
+      {
+        "gloss": "the Benjaminite",
+        "position": 14
+      },
+      {
+        "gloss": "but not",
+        "position": 15
+      },
+      {
+        "gloss": "they did find them",
+        "position": 16
+      }
+    ],
+    "translation": "[And he passed through|0] [the hill country of|1] [Ephraim|2], [and he passed through|3] [the land of|4] [Shalishah|5], [but|6] [they did|7] [not|6] [find|7] {[them|7]}. [And they passed through|8] [the land of|9] [Shaalim|10], [but nothing|11]. [And he passed through|12] [the land of|13] [the Benjaminite|14], [but|15] [they did|16] [not|15] [find|16] {[them|16]}."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "and he passed",
+        "gloss": "And he passed through",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HC/Vqw3ms",
@@ -26,7 +99,7 @@
           "existing": "hrr",
           "word": 0
         },
-        "gloss": "in the hill country of",
+        "gloss": "the hill country of",
         "language": "he",
         "lemma": "הַר",
         "morph": "HR/Ncmsc",
@@ -58,7 +131,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "and he passed",
+        "gloss": "and he passed through",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HC/Vqw3ms",
@@ -74,7 +147,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "in the land of",
+        "gloss": "the land of",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HR/Ncbsc",
@@ -92,7 +165,7 @@
           },
           "word": 0
         },
-        "gloss": "Shalisha",
+        "gloss": "Shalishah",
         "language": "he",
         "lemma": "שָׁלִשָׁה",
         "morph": "HNp",
@@ -108,7 +181,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "but not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -124,7 +197,7 @@
           "existing": "m92",
           "word": 0
         },
-        "gloss": "they found them",
+        "gloss": "they did find them",
         "language": "he",
         "lemma": "מָצָא",
         "morph": "HVqp3cp",
@@ -140,7 +213,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "and they passed",
+        "gloss": "And they passed through",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HC/Vqw3mp",
@@ -156,7 +229,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "in the land of",
+        "gloss": "the land of",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HR/Ncbsc",
@@ -188,7 +261,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "and there not",
+        "gloss": "but nothing",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HC/Tn",
@@ -204,7 +277,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "and he passed",
+        "gloss": "And he passed through",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HC/Vqw3ms",
@@ -220,7 +293,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "in the land of",
+        "gloss": "the land of",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HR/Ncbsc",
@@ -236,7 +309,7 @@
           "existing": "ymn",
           "word": 4
         },
-        "gloss": "the Jaminites",
+        "gloss": "the Benjaminite",
         "language": "he",
         "lemma": "יְמִינִי",
         "morph": "HNgmsa",
@@ -252,7 +325,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "but not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -268,7 +341,7 @@
           "existing": "m92",
           "word": 0
         },
-        "gloss": "they found them",
+        "gloss": "they did find them",
         "language": "he",
         "lemma": "מָצָא",
         "morph": "HVqp3cp",

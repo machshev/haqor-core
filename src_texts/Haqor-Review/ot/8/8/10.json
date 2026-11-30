@@ -1,6 +1,55 @@
 {
   "book": 8,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And told",
+        "position": 0
+      },
+      {
+        "gloss": "Samuel",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "all of",
+        "position": 3
+      },
+      {
+        "gloss": "the words of",
+        "position": 4
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 5
+      },
+      {
+        "gloss": "to",
+        "position": 6
+      },
+      {
+        "gloss": "the people",
+        "position": 7
+      },
+      {
+        "gloss": "who asked",
+        "position": 8
+      },
+      {
+        "gloss": "him",
+        "position": 9
+      },
+      {
+        "gloss": "for a king",
+        "position": 10
+      }
+    ],
+    "translation": "[And|0] [Samuel|1] [told|0] {([object|2])} [all of|3] [the words of|4] [Yahweh|5] [to|6] [the people|7] [who asked|8] [him|9] [for a king|10]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he spoke",
+        "gloss": "And told",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -42,7 +91,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +107,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -138,7 +187,7 @@
           "existing": "x2l",
           "word": 0
         },
-        "gloss": "who were asking",
+        "gloss": "who asked",
         "language": "he",
         "lemma": "שָׁאַל",
         "morph": "HTd/Vqrmpa",
@@ -154,7 +203,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "from with him",
+        "gloss": "him",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR/R/Sp3ms",
@@ -170,7 +219,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "a king",
+        "gloss": "for a king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HNcmsa",

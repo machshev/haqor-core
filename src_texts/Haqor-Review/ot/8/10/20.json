@@ -1,6 +1,47 @@
 {
   "book": 8,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And brought near",
+        "position": 0
+      },
+      {
+        "gloss": "Samuel",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "all of",
+        "position": 3
+      },
+      {
+        "gloss": "the tribes of",
+        "position": 4
+      },
+      {
+        "gloss": "Israel",
+        "position": 5
+      },
+      {
+        "gloss": "and was taken",
+        "position": 6
+      },
+      {
+        "gloss": "the tribe of",
+        "position": 7
+      },
+      {
+        "gloss": "Benjamin",
+        "position": 8
+      }
+    ],
+    "translation": "[And|0] [Samuel|1] [brought near|0] {([object|2])} [all of|3] [the tribes of|4] [Israel|5], [and|6] [the tribe of|7] [Benjamin|8] [was taken|6]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "and he brought near",
+        "gloss": "And brought near",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HC/Vhw3ms",
@@ -42,7 +83,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +99,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -106,7 +147,7 @@
           "existing": "lkd",
           "word": 0
         },
-        "gloss": "and it was taken by lot",
+        "gloss": "and was taken",
         "language": "he",
         "lemma": "לָכַד",
         "morph": "HC/VNw3ms",

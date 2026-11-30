@@ -1,6 +1,131 @@
 {
   "book": 8,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And they sent",
+        "position": 0
+      },
+      {
+        "gloss": "and gathered",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "all of",
+        "position": 3
+      },
+      {
+        "gloss": "the lords of",
+        "position": 4
+      },
+      {
+        "gloss": "the Philistines",
+        "position": 5
+      },
+      {
+        "gloss": "and they said",
+        "position": 6
+      },
+      {
+        "gloss": "Send away",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "the ark of",
+        "position": 9
+      },
+      {
+        "gloss": "the God of",
+        "position": 10
+      },
+      {
+        "gloss": "Israel",
+        "position": 11
+      },
+      {
+        "gloss": "that it may return",
+        "position": 12
+      },
+      {
+        "gloss": "to its place",
+        "position": 13
+      },
+      {
+        "gloss": "and not",
+        "position": 14
+      },
+      {
+        "gloss": "it will kill",
+        "position": 15
+      },
+      {
+        "gloss": "me",
+        "position": 16
+      },
+      {
+        "gloss": "and",
+        "position": 17
+      },
+      {
+        "gloss": "my people",
+        "position": 18
+      },
+      {
+        "gloss": "For",
+        "position": 19
+      },
+      {
+        "gloss": "there was",
+        "position": 20
+      },
+      {
+        "gloss": "a tumult of",
+        "position": 21
+      },
+      {
+        "gloss": "death",
+        "position": 22
+      },
+      {
+        "gloss": "in all of",
+        "position": 23
+      },
+      {
+        "gloss": "the city",
+        "position": 24
+      },
+      {
+        "gloss": "was heavy",
+        "position": 25
+      },
+      {
+        "gloss": "very",
+        "position": 26
+      },
+      {
+        "gloss": "The hand of",
+        "position": 27
+      },
+      {
+        "gloss": "God",
+        "position": 28
+      },
+      {
+        "gloss": "there",
+        "position": 29
+      }
+    ],
+    "translation": "[And they sent|0] [and gathered|1] {([object|2])} [all of|3] [the lords of|4] [the Philistines|5], [and they said|6], “[Send away|7] {([object|8])} [the ark of|9] [the God of|10] [Israel|11] [that it may return|12] [to its place|13], [and|14] [it will|15] [not|14] [kill|15] [me|16] [and|17] [my people|18]!” [For|19] [there was|20] [a tumult of|21] [death|22] [in all of|23] [the city|24]. [The hand of|27] [God|28] {[was|25]} [very|26] [heavy|25] [there|29]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +135,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "and they sent",
+        "gloss": "And they sent",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HC/Vqw3mp",
@@ -26,7 +151,7 @@
           "existing": "2sp",
           "word": 0
         },
-        "gloss": "and they gathered",
+        "gloss": "and gathered",
         "language": "he",
         "lemma": "אָסַף",
         "morph": "HC/Vqw3mp",
@@ -42,7 +167,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +183,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -74,7 +199,7 @@
           "existing": "srn",
           "word": 0
         },
-        "gloss": "the rulers of",
+        "gloss": "the lords of",
         "language": "he",
         "lemma": "סֶרֶן",
         "morph": "HNcmpc",
@@ -122,7 +247,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "send away",
+        "gloss": "Send away",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HVpv2mp",
@@ -138,7 +263,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -202,7 +327,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "so may it return",
+        "gloss": "that it may return",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HC/Vqj3ms",
@@ -218,7 +343,7 @@
           "existing": "qwm",
           "word": 1
         },
-        "gloss": "to own place its",
+        "gloss": "to its place",
         "language": "he",
         "lemma": "מָקוֹם",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -266,7 +391,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← me",
+        "gloss": "me",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp1cs",
@@ -282,7 +407,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -298,7 +423,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people my",
+        "gloss": "my people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsc/Sp1cs",
@@ -314,7 +439,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -330,7 +455,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it was",
+        "gloss": "there was",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3fs",
@@ -346,7 +471,7 @@
           "existing": "hwm",
           "word": 1
         },
-        "gloss": "panic of",
+        "gloss": "a tumult of",
         "language": "he",
         "lemma": "מְהוּמָה",
         "morph": "HNcfsc",
@@ -378,7 +503,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "in all",
+        "gloss": "in all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -410,7 +535,7 @@
           "existing": "kbd",
           "word": 1
         },
-        "gloss": "it was heavy",
+        "gloss": "was heavy",
         "language": "he",
         "lemma": "כָּבֵד",
         "morph": "HVqp3fs",
@@ -426,7 +551,7 @@
           "existing": "m2d",
           "word": 0
         },
-        "gloss": "exceedingly",
+        "gloss": "very",
         "language": "he",
         "lemma": "מְאֹד",
         "morph": "HD",
@@ -442,7 +567,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "the hand of",
+        "gloss": "The hand of",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc",

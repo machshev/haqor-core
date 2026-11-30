@@ -1,6 +1,99 @@
 {
   "book": 8,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And now",
+        "position": 0
+      },
+      {
+        "gloss": "take",
+        "position": 1
+      },
+      {
+        "gloss": "and make",
+        "position": 2
+      },
+      {
+        "gloss": "cart",
+        "position": 3
+      },
+      {
+        "gloss": "new",
+        "position": 4
+      },
+      {
+        "gloss": "a",
+        "position": 5
+      },
+      {
+        "gloss": "and two",
+        "position": 6
+      },
+      {
+        "gloss": "cows",
+        "position": 7
+      },
+      {
+        "gloss": "nursing",
+        "position": 8
+      },
+      {
+        "gloss": "which",
+        "position": 9
+      },
+      {
+        "gloss": "not",
+        "position": 10
+      },
+      {
+        "gloss": "has gone up",
+        "position": 11
+      },
+      {
+        "gloss": "upon",
+        "position": 12
+      },
+      {
+        "gloss": "a yoke",
+        "position": 13
+      },
+      {
+        "gloss": "And you shall harness",
+        "position": 14
+      },
+      {
+        "gloss": "object",
+        "position": 15
+      },
+      {
+        "gloss": "the cows",
+        "position": 16
+      },
+      {
+        "gloss": "to the cart",
+        "position": 17
+      },
+      {
+        "gloss": "but you shall return",
+        "position": 18
+      },
+      {
+        "gloss": "their calves",
+        "position": 19
+      },
+      {
+        "gloss": "from behind them",
+        "position": 20
+      },
+      {
+        "gloss": "to the house",
+        "position": 21
+      }
+    ],
+    "translation": "[And now|0], [take|1] [and make|2] [a|5] [new|4] [cart|3], [and two|6] [nursing|8] [cows|7] [upon|12] [which|9] [a yoke|13] [has|11] [not|10] [gone up|11]. [And you shall harness|14] {([object|15])} [the cows|16] [to the cart|17], [but you shall return|18] [their calves|19] [from behind them|20] [to the house|21]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "3nh",
           "word": 0
         },
-        "gloss": "and therefore",
+        "gloss": "And now",
         "language": "he",
         "lemma": "עַתָּה",
         "morph": "HC/D",
@@ -58,7 +151,7 @@
           "existing": "3gl",
           "word": 2
         },
-        "gloss": "a cart",
+        "gloss": "cart",
         "language": "he",
         "lemma": "עֲגָלָה",
         "morph": "HNcfsa",
@@ -90,7 +183,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "one",
+        "gloss": "a",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HAcfsa",
@@ -186,7 +279,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "it has gone up",
+        "gloss": "has gone up",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HVqp3ms",
@@ -202,7 +295,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on them",
+        "gloss": "upon",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp3mp",
@@ -234,7 +327,7 @@
           "existing": "2sr",
           "word": 0
         },
-        "gloss": "and you will harness",
+        "gloss": "And you shall harness",
         "language": "he",
         "lemma": "אָסַר",
         "morph": "HC/Vqq2mp",
@@ -250,7 +343,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -282,7 +375,7 @@
           "existing": "3gl",
           "word": 2
         },
-        "gloss": "on the cart",
+        "gloss": "to the cart",
         "language": "he",
         "lemma": "עֲגָלָה",
         "morph": "HRd/Ncfsa",
@@ -298,7 +391,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "and you will take back",
+        "gloss": "but you shall return",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HC/Vhq2mp",
@@ -314,7 +407,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "young ones their",
+        "gloss": "their calves",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc/Sp3mp",
@@ -330,7 +423,7 @@
           "existing": "27r",
           "word": 0
         },
-        "gloss": "from after them",
+        "gloss": "from behind them",
         "language": "he",
         "lemma": "אַחַר",
         "morph": "HR/R/Sp3mp",
@@ -346,7 +439,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "the house towards",
+        "gloss": "to the house",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HTd/Ncmsa/Sd",

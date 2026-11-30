@@ -1,6 +1,75 @@
 {
   "book": 8,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he went",
+        "position": 0
+      },
+      {
+        "gloss": "according to",
+        "position": 1
+      },
+      {
+        "gloss": "year",
+        "position": 2
+      },
+      {
+        "gloss": "by year",
+        "position": 3
+      },
+      {
+        "gloss": "and went around",
+        "position": 4
+      },
+      {
+        "gloss": "Beth",
+        "position": 5
+      },
+      {
+        "gloss": "el",
+        "position": 6
+      },
+      {
+        "gloss": "and Gilgal",
+        "position": 7
+      },
+      {
+        "gloss": "and Mizpah",
+        "position": 8
+      },
+      {
+        "gloss": "and he judged",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "Israel",
+        "position": 11
+      },
+      {
+        "gloss": "in",
+        "position": 12
+      },
+      {
+        "gloss": "all of",
+        "position": 13
+      },
+      {
+        "gloss": "places",
+        "position": 14
+      },
+      {
+        "gloss": "those",
+        "position": 15
+      }
+    ],
+    "translation": "[And he went|0] [according to|1] [year|2] [by year|3] [and went around|4] [Beth|5][el|6] [and Gilgal|7] [and Mizpah|8], [and he judged|9] {([object|10])} [Israel|11] {[in|12]} [all of|13] [those|15] [places|14]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "and he went",
+        "gloss": "And he went",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HC/Vqp3ms",
@@ -26,7 +95,7 @@
           "existing": "dy",
           "word": 0
         },
-        "gloss": "as often as",
+        "gloss": "according to",
         "language": "he",
         "lemma": "דַּי",
         "morph": "HR/Ncmsc",
@@ -42,7 +111,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "a year",
+        "gloss": "year",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HNcfsa",
@@ -58,7 +127,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "in a year",
+        "gloss": "by year",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HR/Ncfsa",
@@ -74,7 +143,7 @@
           "existing": "sbb",
           "word": 1
         },
-        "gloss": "and he went round",
+        "gloss": "and went around",
         "language": "he",
         "lemma": "סָבַב",
         "morph": "HC/Vqp3ms",
@@ -90,7 +159,7 @@
           "existing": "bbeeyt-2eel",
           "word": 0
         },
-        "gloss": "Beth-",
+        "gloss": "Beth",
         "language": "he",
         "lemma": "בֵּית אֵל",
         "morph": "HNp",
@@ -106,7 +175,7 @@
           "existing": "bbeeyt-2eel",
           "word": 0
         },
-        "gloss": "-el",
+        "gloss": "el",
         "language": "he",
         "lemma": "בֵּית אֵל",
         "morph": "HNp",
@@ -170,7 +239,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -202,7 +271,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "in",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -218,7 +287,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -234,7 +303,7 @@
           "existing": "qwm",
           "word": 1
         },
-        "gloss": "the places",
+        "gloss": "places",
         "language": "he",
         "lemma": "מָקוֹם",
         "morph": "HTd/Ncmpa",
@@ -250,7 +319,7 @@
           "existing": "2lh",
           "word": 2
         },
-        "gloss": "these",
+        "gloss": "those",
         "language": "he",
         "lemma": "אֵלֶּה",
         "morph": "HTd/Pdxcp",

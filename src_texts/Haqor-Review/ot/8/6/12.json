@@ -1,6 +1,107 @@
 {
   "book": 8,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And went straight",
+        "position": 0
+      },
+      {
+        "gloss": "the cows",
+        "position": 1
+      },
+      {
+        "gloss": "in the way",
+        "position": 2
+      },
+      {
+        "gloss": "on",
+        "position": 3
+      },
+      {
+        "gloss": "the way of",
+        "position": 4
+      },
+      {
+        "gloss": "Beth",
+        "position": 5
+      },
+      {
+        "gloss": "Shemesh",
+        "position": 6
+      },
+      {
+        "gloss": "in path",
+        "position": 7
+      },
+      {
+        "gloss": "one",
+        "position": 8
+      },
+      {
+        "gloss": "They went",
+        "position": 9
+      },
+      {
+        "gloss": "going",
+        "position": 10
+      },
+      {
+        "gloss": "and lowing",
+        "position": 11
+      },
+      {
+        "gloss": "and not",
+        "position": 12
+      },
+      {
+        "gloss": "they did turn",
+        "position": 13
+      },
+      {
+        "gloss": "to the right",
+        "position": 14
+      },
+      {
+        "gloss": "or to the left",
+        "position": 15
+      },
+      {
+        "gloss": "And the lords of",
+        "position": 16
+      },
+      {
+        "gloss": "the Philistines",
+        "position": 17
+      },
+      {
+        "gloss": "were going",
+        "position": 18
+      },
+      {
+        "gloss": "after them",
+        "position": 19
+      },
+      {
+        "gloss": "unto",
+        "position": 20
+      },
+      {
+        "gloss": "the border of",
+        "position": 21
+      },
+      {
+        "gloss": "Beth",
+        "position": 22
+      },
+      {
+        "gloss": "Shemesh",
+        "position": 23
+      }
+    ],
+    "translation": "[And|0] [the cows|1] [went straight|0] [in the way|2] [on|3] [the way of|4] [Beth|5] [Shemesh|6]. [They went|9] [in|7] [one|8] [path|7], [going|10] [and lowing|11], [and|12] [they did|13] [not|12] [turn|13] {[to|14]} [the right|14] [or|15] {[to|15]} [the left|15]. [And the lords of|16] [the Philistines|17] [were going|18] [after them|19] [unto|20] [the border of|21] [Beth|22] [Shemesh|23]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +111,7 @@
           "existing": "yxr",
           "word": 1
         },
-        "gloss": "and they were straight",
+        "gloss": "And went straight",
         "language": "he",
         "lemma": "יָשַׁר",
         "morph": "HC/Vqw3fp",
@@ -42,7 +143,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "in the road",
+        "gloss": "in the way",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HRd/Ncbsa",
@@ -74,7 +175,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "the road of",
+        "gloss": "the way of",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HNcbsc",
@@ -122,7 +223,7 @@
           "existing": "sll",
           "word": 1
         },
-        "gloss": "on a highway",
+        "gloss": "in path",
         "language": "he",
         "lemma": "מְסִלָּה",
         "morph": "HR/Ncfsa",
@@ -154,7 +255,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "they went",
+        "gloss": "They went",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqp3cp",
@@ -170,7 +271,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "continuously",
+        "gloss": "going",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqa",
@@ -188,7 +289,7 @@
           },
           "word": 0
         },
-        "gloss": "and lowed",
+        "gloss": "and lowing",
         "language": "he",
         "lemma": "גָּעָה",
         "morph": "HC/Vqa",
@@ -220,7 +321,7 @@
           "existing": "swr",
           "word": 0
         },
-        "gloss": "they turned aside",
+        "gloss": "they did turn",
         "language": "he",
         "lemma": "סוּר",
         "morph": "HVqp3cp",
@@ -236,7 +337,7 @@
           "existing": "ymn",
           "word": 0
         },
-        "gloss": "right hand",
+        "gloss": "to the right",
         "language": "he",
         "lemma": "יָמִין",
         "morph": "HNcfsa",
@@ -252,7 +353,7 @@
           "existing": "cm2l",
           "word": 0
         },
-        "gloss": "and left hand",
+        "gloss": "or to the left",
         "language": "he",
         "lemma": "שְׂמֹאל",
         "morph": "HC/Ncmsa",
@@ -268,7 +369,7 @@
           "existing": "srn",
           "word": 0
         },
-        "gloss": "and the rulers of",
+        "gloss": "And the lords of",
         "language": "he",
         "lemma": "סֶרֶן",
         "morph": "HC/Ncmpc",
@@ -332,7 +433,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "unto",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",

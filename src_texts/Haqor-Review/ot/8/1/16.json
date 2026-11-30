@@ -1,6 +1,67 @@
 {
   "book": 8,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Do not",
+        "position": 0
+      },
+      {
+        "gloss": "take",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "your servant",
+        "position": 3
+      },
+      {
+        "gloss": "for",
+        "position": 4
+      },
+      {
+        "gloss": "a woman",
+        "position": 5
+      },
+      {
+        "gloss": "worthless",
+        "position": 6
+      },
+      {
+        "gloss": "For",
+        "position": 7
+      },
+      {
+        "gloss": "from the abundance of",
+        "position": 8
+      },
+      {
+        "gloss": "my complaint",
+        "position": 9
+      },
+      {
+        "gloss": "and my provocation",
+        "position": 10
+      },
+      {
+        "gloss": "I have been speaking",
+        "position": 11
+      },
+      {
+        "gloss": "until",
+        "position": 12
+      },
+      {
+        "gloss": "now",
+        "position": 13
+      }
+    ],
+    "translation": "[Do not|0] [take|1] {([object|2])} [your servant|3] [for|4] [a|5] [worthless|6] [woman|5]. [For|7] [from the abundance of|8] [my complaint|9] [and my provocation|10] [I have been speaking|11] [until|12] [now|13].”"
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "2ll",
           "word": 0
         },
-        "gloss": "may not",
+        "gloss": "Do not",
         "language": "he",
         "lemma": "אַל",
         "morph": "HTn",
@@ -26,7 +87,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "you give",
+        "gloss": "take",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqj2ms",
@@ -42,7 +103,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +119,7 @@
           "existing": "2mh",
           "word": 0
         },
-        "gloss": "maidservant your",
+        "gloss": "your servant",
         "language": "he",
         "lemma": "אָמָה",
         "morph": "HNcfsc/Sp2ms",
@@ -74,7 +135,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "before",
+        "gloss": "for",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc",
@@ -90,7 +151,7 @@
           "existing": "bnh",
           "word": 1
         },
-        "gloss": "a daughter of",
+        "gloss": "a woman",
         "language": "he",
         "lemma": "בַּת",
         "morph": "HNcfsc",
@@ -106,7 +167,7 @@
           "existing": "blh",
           "word": 5
         },
-        "gloss": "worthlessness",
+        "gloss": "worthless",
         "language": "he",
         "lemma": "בְּלִיַּעַל",
         "morph": "HNcmsa",
@@ -122,7 +183,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -138,7 +199,7 @@
           "existing": "rbb",
           "word": 2
         },
-        "gloss": "from the greatness of",
+        "gloss": "from the abundance of",
         "language": "he",
         "lemma": "רֹב",
         "morph": "HR/Ncbsc",
@@ -154,7 +215,7 @@
           "existing": "cy7",
           "word": 0
         },
-        "gloss": "complaint my",
+        "gloss": "my complaint",
         "language": "he",
         "lemma": "שִׂיחַ",
         "morph": "HNcmsc/Sp1cs",
@@ -170,7 +231,7 @@
           "existing": "k3s",
           "word": 1
         },
-        "gloss": "and provocation my",
+        "gloss": "and my provocation",
         "language": "he",
         "lemma": "כַּעַס",
         "morph": "HC/Ncmsc/Sp1cs",
@@ -186,7 +247,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "I have spoken",
+        "gloss": "I have been speaking",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpp1cs",

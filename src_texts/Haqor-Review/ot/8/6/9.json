@@ -1,6 +1,115 @@
 {
   "book": 8,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you shall look",
+        "position": 0
+      },
+      {
+        "gloss": "if",
+        "position": 1
+      },
+      {
+        "gloss": "the way of",
+        "position": 2
+      },
+      {
+        "gloss": "its border",
+        "position": 3
+      },
+      {
+        "gloss": "it goes up",
+        "position": 4
+      },
+      {
+        "gloss": "to Beth",
+        "position": 5
+      },
+      {
+        "gloss": "Shemesh",
+        "position": 6
+      },
+      {
+        "gloss": "he",
+        "position": 7
+      },
+      {
+        "gloss": "has done",
+        "position": 8
+      },
+      {
+        "gloss": "to us",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "harm",
+        "position": 11
+      },
+      {
+        "gloss": "great",
+        "position": 12
+      },
+      {
+        "gloss": "this",
+        "position": 13
+      },
+      {
+        "gloss": "But if",
+        "position": 14
+      },
+      {
+        "gloss": "not",
+        "position": 15
+      },
+      {
+        "gloss": "then we will know",
+        "position": 16
+      },
+      {
+        "gloss": "that",
+        "position": 17
+      },
+      {
+        "gloss": "not",
+        "position": 18
+      },
+      {
+        "gloss": "his hand",
+        "position": 19
+      },
+      {
+        "gloss": "has touched",
+        "position": 20
+      },
+      {
+        "gloss": "us",
+        "position": 21
+      },
+      {
+        "gloss": "by chance",
+        "position": 22
+      },
+      {
+        "gloss": "it",
+        "position": 23
+      },
+      {
+        "gloss": "has happened",
+        "position": 24
+      },
+      {
+        "gloss": "to us",
+        "position": 25
+      }
+    ],
+    "translation": "[And you shall look|0]; [if|1] [it goes up|4] [the way of|2] [its border|3], [to Beth|5] [Shemesh|6], [he|7] [has done|8] [this|13] [great|12] {([object|10])} [harm|11] [to us|9]. [But if|14] [not|15], [then we will know|16] [that|17] [his hand|19] [has|20] [not|18] [touched|20] [us|21]; [it|23] [has happened|24] [to us|25] {[by|22]} [chance|22].”"
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +119,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "and you will see",
+        "gloss": "And you shall look",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/Vqq2mp",
@@ -58,7 +167,7 @@
           "existing": "gbl",
           "word": 0
         },
-        "gloss": "own territory its",
+        "gloss": "its border",
         "language": "he",
         "lemma": "גְּבוּל",
         "morph": "HNcmsc/Sp3ms",
@@ -74,7 +183,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "it will go up",
+        "gloss": "it goes up",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HVqi3ms",
@@ -90,7 +199,7 @@
           "existing": "bbeeyt-xaemaex",
           "word": 0
         },
-        "gloss": "Beth",
+        "gloss": "to Beth",
         "language": "he",
         "lemma": "בֵּית שֶׁמֶשׁ",
         "morph": "HNp",
@@ -138,7 +247,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "he has done",
+        "gloss": "has done",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp3ms",
@@ -170,7 +279,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -186,7 +295,7 @@
           "existing": "r33",
           "word": 2
         },
-        "gloss": "the harm",
+        "gloss": "harm",
         "language": "he",
         "lemma": "רָעָה",
         "morph": "HTd/Ncfsa",
@@ -234,7 +343,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "and if",
+        "gloss": "But if",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC/C",
@@ -266,7 +375,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "and we will know",
+        "gloss": "then we will know",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HC/Vqq1cp",
@@ -314,7 +423,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand his",
+        "gloss": "his hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp3ms",
@@ -330,7 +439,7 @@
           "existing": "ng3",
           "word": 0
         },
-        "gloss": "it touched",
+        "gloss": "has touched",
         "language": "he",
         "lemma": "נָגַע",
         "morph": "HVqp3fs",
@@ -362,7 +471,7 @@
           "existing": "qrh",
           "word": 5
         },
-        "gloss": "chance",
+        "gloss": "by chance",
         "language": "he",
         "lemma": "מִקְרֶה",
         "morph": "HNcmsa",
@@ -394,7 +503,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it happened",
+        "gloss": "has happened",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3ms",

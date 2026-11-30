@@ -1,6 +1,119 @@
 {
   "book": 8,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And lifted",
+        "position": 0
+      },
+      {
+        "gloss": "the cook",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the thigh",
+        "position": 3
+      },
+      {
+        "gloss": "and the thing on it",
+        "position": 4
+      },
+      {
+        "gloss": "and he set it",
+        "position": 5
+      },
+      {
+        "gloss": "before",
+        "position": 6
+      },
+      {
+        "gloss": "Saul",
+        "position": 7
+      },
+      {
+        "gloss": "And he said",
+        "position": 8
+      },
+      {
+        "gloss": "Behold",
+        "position": 9
+      },
+      {
+        "gloss": "the reserved portion",
+        "position": 10
+      },
+      {
+        "gloss": "is set",
+        "position": 11
+      },
+      {
+        "gloss": "before you",
+        "position": 12
+      },
+      {
+        "gloss": "Eat",
+        "position": 13
+      },
+      {
+        "gloss": "for",
+        "position": 14
+      },
+      {
+        "gloss": "for the appointed time",
+        "position": 15
+      },
+      {
+        "gloss": "it has been kept",
+        "position": 16
+      },
+      {
+        "gloss": "for you",
+        "position": 17
+      },
+      {
+        "gloss": "saying",
+        "position": 18
+      },
+      {
+        "gloss": "the people",
+        "position": 19
+      },
+      {
+        "gloss": "I have invited",
+        "position": 20
+      },
+      {
+        "gloss": "So ate",
+        "position": 21
+      },
+      {
+        "gloss": "Saul",
+        "position": 22
+      },
+      {
+        "gloss": "with",
+        "position": 23
+      },
+      {
+        "gloss": "Samuel",
+        "position": 24
+      },
+      {
+        "gloss": "on day",
+        "position": 25
+      },
+      {
+        "gloss": "that",
+        "position": 26
+      }
+    ],
+    "translation": "[And|0] [the cook|1] [lifted|0] {([object|2])} [the thigh|3] [and the|4] {[thing|4]} [on it|4], [and he set|5] {[it|5]} [before|6] [Saul|7]. [And he said|8], “[Behold|9], [the reserved|10] {[portion|10]} [is set|11] [before you|12]. [Eat|13], [for|14] {[it has been|16]} [kept|16] [for you|17] [for the appointed time|15], [saying|18], ‘[I have invited|20] [the people|19].’” [So|21] [Saul|22] [ate|21] [with|23] [Samuel|24] [on|25] [that|26] [day|25]."
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +123,7 @@
           "existing": "rwm",
           "word": 0
         },
-        "gloss": "and he lifted up",
+        "gloss": "And lifted",
         "language": "he",
         "lemma": "רוּם",
         "morph": "HC/Vhw3ms",
@@ -42,7 +155,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +187,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "and the on it",
+        "gloss": "and the thing on it",
         "language": "he",
         "lemma": "עַל",
         "morph": "HC/Td/R/Sp3fs",
@@ -90,7 +203,7 @@
           "existing": "cwm",
           "word": 0
         },
-        "gloss": "and he put it",
+        "gloss": "and he set it",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HC/Vqw3ms",
@@ -138,7 +251,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -154,7 +267,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "here!",
+        "gloss": "Behold",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HTm",
@@ -170,7 +283,7 @@
           "existing": "x2r",
           "word": 0
         },
-        "gloss": "the part which remains",
+        "gloss": "the reserved portion",
         "language": "he",
         "lemma": "שָׁאַר",
         "morph": "HTd/VNrmsa",
@@ -186,7 +299,7 @@
           "existing": "cwm",
           "word": 0
         },
-        "gloss": "set it",
+        "gloss": "is set",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HVqv2ms",
@@ -218,7 +331,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "eat it",
+        "gloss": "Eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqv2ms",
@@ -250,7 +363,7 @@
           "existing": "y3d",
           "word": 0
         },
-        "gloss": "to the appointed time",
+        "gloss": "for the appointed time",
         "language": "he",
         "lemma": "מוֹעֵד",
         "morph": "HRd/Ncmsa",
@@ -266,7 +379,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "it was kept",
+        "gloss": "it has been kept",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HVqsmsa",
@@ -346,7 +459,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "and he ate",
+        "gloss": "So ate",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HC/Vqw3ms",
@@ -410,7 +523,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "on the day",
+        "gloss": "on day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HRd/Ncmsa",

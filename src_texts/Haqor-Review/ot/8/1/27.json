@@ -1,6 +1,59 @@
 {
   "book": 8,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "boy",
+        "position": 1
+      },
+      {
+        "gloss": "this",
+        "position": 2
+      },
+      {
+        "gloss": "I prayed",
+        "position": 3
+      },
+      {
+        "gloss": "and gave",
+        "position": 4
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 5
+      },
+      {
+        "gloss": "to me",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "my request",
+        "position": 8
+      },
+      {
+        "gloss": "that",
+        "position": 9
+      },
+      {
+        "gloss": "I requested",
+        "position": 10
+      },
+      {
+        "gloss": "from him",
+        "position": 11
+      }
+    ],
+    "translation": "[For|0] [this|2] [boy|1] [I prayed|3], [and|4] [Yahweh|5] [gave|4] [to me|6] {([object|7])} [my request|8] [that|9] [I requested|10] [from him|11]."
+  },
   "source": "ot",
   "verse": 27,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "concerning",
+        "gloss": "For",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -26,7 +79,7 @@
           "existing": "n3r",
           "word": 0
         },
-        "gloss": "the lad",
+        "gloss": "boy",
         "language": "he",
         "lemma": "נַעַר",
         "morph": "HTd/Ncmsa",
@@ -74,7 +127,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and he has granted",
+        "gloss": "and gave",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqw3ms",
@@ -122,7 +175,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +191,7 @@
           "existing": "x2l",
           "word": 2
         },
-        "gloss": "petition my",
+        "gloss": "my request",
         "language": "he",
         "lemma": "שְׁאֵלָה",
         "morph": "HNcfsc/Sp1cs",
@@ -154,7 +207,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -170,7 +223,7 @@
           "existing": "x2l",
           "word": 0
         },
-        "gloss": "I asked",
+        "gloss": "I requested",
         "language": "he",
         "lemma": "שָׁאַל",
         "morph": "HVqp1cs",
@@ -186,7 +239,7 @@
           "existing": "3mm",
           "word": 2
         },
-        "gloss": "from with him",
+        "gloss": "from him",
         "language": "he",
         "lemma": "מֵעִם",
         "morph": "HR/R/Sp3ms",

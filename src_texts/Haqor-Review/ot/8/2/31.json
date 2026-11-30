@@ -1,6 +1,63 @@
 {
   "book": 8,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Behold",
+        "position": 0
+      },
+      {
+        "gloss": "the days",
+        "position": 1
+      },
+      {
+        "gloss": "are coming",
+        "position": 2
+      },
+      {
+        "gloss": "when I will cut off",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "your arm",
+        "position": 5
+      },
+      {
+        "gloss": "and",
+        "position": 6
+      },
+      {
+        "gloss": "the arm of",
+        "position": 7
+      },
+      {
+        "gloss": "the house of",
+        "position": 8
+      },
+      {
+        "gloss": "your father",
+        "position": 9
+      },
+      {
+        "gloss": "from the being of",
+        "position": 10
+      },
+      {
+        "gloss": "an old man",
+        "position": 11
+      },
+      {
+        "gloss": "in your house",
+        "position": 12
+      }
+    ],
+    "translation": "[Behold|0], [the days|1] [are coming|2] [when I will cut off|3] {([object|4])} [your arm|5] [and|6] [the arm of|7] [the house of|8] [your father|9] [from the being of|10] [an old man|11] [in your house|12]."
+  },
   "source": "ot",
   "verse": 31,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "here!",
+        "gloss": "Behold",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HTm",
@@ -26,7 +83,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "days",
+        "gloss": "the days",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HNcmpa",
@@ -58,7 +115,7 @@
           "existing": "gd3",
           "word": 0
         },
-        "gloss": "and I will cut off",
+        "gloss": "when I will cut off",
         "language": "he",
         "lemma": "גָּדַע",
         "morph": "HC/Vqq1cs",
@@ -74,7 +131,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +147,7 @@
           "existing": "zr3",
           "word": 2
         },
-        "gloss": "arm your",
+        "gloss": "your arm",
         "language": "he",
         "lemma": "זְרוֹעַ",
         "morph": "HNcbsc/Sp2ms",
@@ -106,7 +163,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -154,7 +211,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "ancestor your",
+        "gloss": "your father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp2ms",
@@ -170,7 +227,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "from being",
+        "gloss": "from the being of",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HR/Vqc",
@@ -202,7 +259,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "in house your",
+        "gloss": "in your house",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HR/Ncmsc/Sp2ms",

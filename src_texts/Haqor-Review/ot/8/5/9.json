@@ -1,6 +1,95 @@
 {
   "book": 8,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it happened",
+        "position": 0
+      },
+      {
+        "gloss": "after",
+        "position": 1
+      },
+      {
+        "gloss": "they brought around",
+        "position": 2
+      },
+      {
+        "gloss": "it",
+        "position": 3
+      },
+      {
+        "gloss": "that was",
+        "position": 4
+      },
+      {
+        "gloss": "the hand of",
+        "position": 5
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 6
+      },
+      {
+        "gloss": "on the city",
+        "position": 7
+      },
+      {
+        "gloss": "a panic",
+        "position": 8
+      },
+      {
+        "gloss": "great",
+        "position": 9
+      },
+      {
+        "gloss": "very",
+        "position": 10
+      },
+      {
+        "gloss": "And he struck",
+        "position": 11
+      },
+      {
+        "gloss": "object",
+        "position": 12
+      },
+      {
+        "gloss": "the men of",
+        "position": 13
+      },
+      {
+        "gloss": "the city",
+        "position": 14
+      },
+      {
+        "gloss": "from small",
+        "position": 15
+      },
+      {
+        "gloss": "and unto",
+        "position": 16
+      },
+      {
+        "gloss": "great",
+        "position": 17
+      },
+      {
+        "gloss": "And broke out",
+        "position": 18
+      },
+      {
+        "gloss": "on them",
+        "position": 19
+      },
+      {
+        "gloss": "tumors",
+        "position": 20
+      }
+    ],
+    "translation": "[And it happened|0] [after|1] [they brought|2] [it|3] [around|2] [that|4] [the hand of|5] [Yahweh|6] [was|4] [on the city|7], [a|8] [very|10] [great|9] [panic|8]. [And he struck|11] {([object|12])} [the men of|13] [the city|14] [from small|15] [and unto|16] [great|17]. [And|18] [tumors|20] [broke out|18] [on them|19]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it was",
+        "gloss": "And it happened",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -42,7 +131,7 @@
           "existing": "sbb",
           "word": 1
         },
-        "gloss": "they had brought round",
+        "gloss": "they brought around",
         "language": "he",
         "lemma": "סָבַב",
         "morph": "HVhp3cp",
@@ -58,7 +147,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← it",
+        "gloss": "it",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3ms",
@@ -74,7 +163,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it was",
+        "gloss": "that was",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3fs",
@@ -138,7 +227,7 @@
           "existing": "hwm",
           "word": 1
         },
-        "gloss": "panic",
+        "gloss": "a panic",
         "language": "he",
         "lemma": "מְהוּמָה",
         "morph": "HNcfsa",
@@ -170,7 +259,7 @@
           "existing": "m2d",
           "word": 0
         },
-        "gloss": "exceedingly",
+        "gloss": "very",
         "language": "he",
         "lemma": "מְאֹד",
         "morph": "HD",
@@ -186,7 +275,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "and he struck",
+        "gloss": "And he struck",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HC/Vhw3ms",
@@ -202,7 +291,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -250,7 +339,7 @@
           "existing": "q6n",
           "word": 0
         },
-        "gloss": "from young",
+        "gloss": "from small",
         "language": "he",
         "lemma": "קָטֹן",
         "morph": "HR/Aamsa",
@@ -282,7 +371,7 @@
           "existing": "gdl",
           "word": 0
         },
-        "gloss": "the old",
+        "gloss": "great",
         "language": "he",
         "lemma": "גָּדוֹל",
         "morph": "HAamsa",
@@ -300,7 +389,7 @@
           },
           "word": 0
         },
-        "gloss": "and they broke out",
+        "gloss": "And broke out",
         "language": "he",
         "lemma": "שָׂתַר",
         "morph": "HC/VNw3mp",
@@ -316,7 +405,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to them",
+        "gloss": "on them",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3mp",

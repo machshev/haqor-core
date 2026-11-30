@@ -1,6 +1,79 @@
 {
   "book": 8,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But a man",
+        "position": 0
+      },
+      {
+        "gloss": "not",
+        "position": 1
+      },
+      {
+        "gloss": "I will cut off",
+        "position": 2
+      },
+      {
+        "gloss": "to you",
+        "position": 3
+      },
+      {
+        "gloss": "from near",
+        "position": 4
+      },
+      {
+        "gloss": "my altar",
+        "position": 5
+      },
+      {
+        "gloss": "to make fail",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "your eyes",
+        "position": 8
+      },
+      {
+        "gloss": "and to make grieve",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "your soul",
+        "position": 11
+      },
+      {
+        "gloss": "And all of",
+        "position": 12
+      },
+      {
+        "gloss": "the increase of",
+        "position": 13
+      },
+      {
+        "gloss": "your house",
+        "position": 14
+      },
+      {
+        "gloss": "will die",
+        "position": 15
+      },
+      {
+        "gloss": "as men",
+        "position": 16
+      }
+    ],
+    "translation": "[But|0] [I will|2] [not|1] [cut off|2] [a man|0] [to you|3] [from near|4] [my altar|5], [to make|6] {([object|7])} [your eyes|8] [fail|6] [and to make|9] {([object|10])} [your soul|11] [grieve|9]. [And all of|12] [the increase of|13] [your house|14] [will die|15] {[as|16]} [men|16]."
+  },
   "source": "ot",
   "verse": 33,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "and a man",
+        "gloss": "But a man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HC/Ncmsa",
@@ -74,7 +147,7 @@
           "existing": "3mm",
           "word": 2
         },
-        "gloss": "from with",
+        "gloss": "from near",
         "language": "he",
         "lemma": "מֵעִם",
         "morph": "HR/R",
@@ -90,7 +163,7 @@
           "existing": "zb7",
           "word": 0
         },
-        "gloss": "altar my",
+        "gloss": "my altar",
         "language": "he",
         "lemma": "מִזְבֵּחַ",
         "morph": "HNcmsc/Sp1cs",
@@ -106,7 +179,7 @@
           "existing": "klh",
           "word": 1
         },
-        "gloss": "to cause to fail",
+        "gloss": "to make fail",
         "language": "he",
         "lemma": "כָּלָה",
         "morph": "HR/Vpc",
@@ -122,7 +195,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +211,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "eyes your",
+        "gloss": "your eyes",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HNcbdc/Sp2ms",
@@ -156,7 +229,7 @@
           },
           "word": 0
         },
-        "gloss": "and to cause to grieve",
+        "gloss": "and to make grieve",
         "language": "he",
         "lemma": "אָדַב",
         "morph": "HC/R/Vhc",
@@ -172,7 +245,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -188,7 +261,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "self your",
+        "gloss": "your soul",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsc/Sp2ms",
@@ -204,7 +277,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "and all",
+        "gloss": "And all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/Ncmsc",
@@ -236,7 +309,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "house your",
+        "gloss": "your house",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc/Sp2ms",
@@ -252,7 +325,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "they will die",
+        "gloss": "will die",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HVqi3mp",
@@ -268,7 +341,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "men",
+        "gloss": "as men",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmpa",

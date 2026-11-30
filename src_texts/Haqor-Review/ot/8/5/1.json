@@ -1,6 +1,47 @@
 {
   "book": 8,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Now the Philistines",
+        "position": 0
+      },
+      {
+        "gloss": "had taken",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the ark of",
+        "position": 3
+      },
+      {
+        "gloss": "God",
+        "position": 4
+      },
+      {
+        "gloss": "and brought it",
+        "position": 5
+      },
+      {
+        "gloss": "from Eben",
+        "position": 6
+      },
+      {
+        "gloss": "ezer",
+        "position": 7
+      },
+      {
+        "gloss": "to Ashdod",
+        "position": 8
+      }
+    ],
+    "translation": "[Now the Philistines|0] [had taken|1] {([object|2])} [the ark of|3] [God|4] [and brought it|5] [from Eben|6][ezer|7] [to Ashdod|8]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "plx",
           "word": 0
         },
-        "gloss": "and the Philistines",
+        "gloss": "Now the Philistines",
         "language": "he",
         "lemma": "פְּלִשְׁתִּי",
         "morph": "HC/Ngmpa",
@@ -26,7 +67,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "they took",
+        "gloss": "had taken",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVqp3cp",
@@ -42,7 +83,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +131,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and they brought it",
+        "gloss": "and brought it",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vhw3mp/Sp3ms",
@@ -108,7 +149,7 @@
           },
           "word": 0
         },
-        "gloss": "from Eben-",
+        "gloss": "from Eben",
         "language": "he",
         "lemma": "אֶבֶן הָעֵזֶר",
         "morph": "HC/Np",
@@ -126,7 +167,7 @@
           },
           "word": 0
         },
-        "gloss": "-ezer",
+        "gloss": "ezer",
         "language": "he",
         "lemma": "אֶבֶן הָעֵזֶר",
         "morph": "HNp",
@@ -142,7 +183,7 @@
           "existing": "2axeddwod",
           "word": 0
         },
-        "gloss": "Ashdod towards",
+        "gloss": "to Ashdod",
         "language": "he",
         "lemma": "אַשְׁדּוֹד",
         "morph": "HNp/Sd",

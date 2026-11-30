@@ -1,6 +1,43 @@
 {
   "book": 8,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And they slaughtered",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the bull",
+        "position": 2
+      },
+      {
+        "gloss": "and they brought",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "the boy",
+        "position": 5
+      },
+      {
+        "gloss": "to",
+        "position": 6
+      },
+      {
+        "gloss": "Eli",
+        "position": 7
+      }
+    ],
+    "translation": "[And they slaughtered|0] {([object|1])} [the bull|2], [and they brought|3] {([object|4])} [the boy|5] [to|6] [Eli|7]."
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "x76",
           "word": 0
         },
-        "gloss": "and they slaughtered",
+        "gloss": "And they slaughtered",
         "language": "he",
         "lemma": "שָׁחַט",
         "morph": "HC/Vqw3mp",
@@ -26,7 +63,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +79,7 @@
           "existing": "prr",
           "word": 0
         },
-        "gloss": "the young bull",
+        "gloss": "the bull",
         "language": "he",
         "lemma": "פַּר",
         "morph": "HTd/Ncmsa",
@@ -74,7 +111,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +127,7 @@
           "existing": "n3r",
           "word": 0
         },
-        "gloss": "the lad",
+        "gloss": "the boy",
         "language": "he",
         "lemma": "נַעַר",
         "morph": "HTd/Ncmsa",

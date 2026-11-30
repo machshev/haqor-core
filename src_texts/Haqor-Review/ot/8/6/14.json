@@ -1,6 +1,95 @@
 {
   "book": 8,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And the cart",
+        "position": 0
+      },
+      {
+        "gloss": "came",
+        "position": 1
+      },
+      {
+        "gloss": "into",
+        "position": 2
+      },
+      {
+        "gloss": "the field of",
+        "position": 3
+      },
+      {
+        "gloss": "Joshua",
+        "position": 4
+      },
+      {
+        "gloss": "the Beth",
+        "position": 5
+      },
+      {
+        "gloss": "shemite",
+        "position": 6
+      },
+      {
+        "gloss": "and it stood still",
+        "position": 7
+      },
+      {
+        "gloss": "there",
+        "position": 8
+      },
+      {
+        "gloss": "Now was there",
+        "position": 9
+      },
+      {
+        "gloss": "a stone",
+        "position": 10
+      },
+      {
+        "gloss": "great",
+        "position": 11
+      },
+      {
+        "gloss": "And they broke up",
+        "position": 12
+      },
+      {
+        "gloss": "object",
+        "position": 13
+      },
+      {
+        "gloss": "the wood of",
+        "position": 14
+      },
+      {
+        "gloss": "the cart",
+        "position": 15
+      },
+      {
+        "gloss": "and",
+        "position": 16
+      },
+      {
+        "gloss": "the cows",
+        "position": 17
+      },
+      {
+        "gloss": "they offered",
+        "position": 18
+      },
+      {
+        "gloss": "as a burnt offering",
+        "position": 19
+      },
+      {
+        "gloss": "to Yahweh",
+        "position": 20
+      }
+    ],
+    "translation": "[And the cart|0] [came|1] [into|2] [the field of|3] [Joshua|4] [the Beth|5][shemite|6], [and it stood still|7] [there|8]. [Now|9] [a|10] [great|11] [stone|10] [was there|9]. [And they broke up|12] {([object|13])} [the wood of|14] [the cart|15], [and|16] [they offered|18] [the cows|17] {[as|19]} [a burnt offering|19] [to Yahweh|20]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "3gl",
           "word": 2
         },
-        "gloss": "and the cart",
+        "gloss": "And the cart",
         "language": "he",
         "lemma": "עֲגָלָה",
         "morph": "HC/Td/Ncfsa",
@@ -26,7 +115,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "it came",
+        "gloss": "came",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqp3fs",
@@ -42,7 +131,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "into",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -110,7 +199,7 @@
           },
           "word": 2
         },
-        "gloss": "Shemeshite",
+        "gloss": "shemite",
         "language": "he",
         "lemma": "בֵּית־הַשִּׁמְשִׁי",
         "morph": "HNgmsa",
@@ -126,7 +215,7 @@
           "existing": "3md",
           "word": 0
         },
-        "gloss": "and it stopped",
+        "gloss": "and it stood still",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HC/Vqw3fs",
@@ -158,7 +247,7 @@
           "existing": "xm",
           "word": 1
         },
-        "gloss": "and was there",
+        "gloss": "Now was there",
         "language": "he",
         "lemma": "שָׁם",
         "morph": "HC/D",
@@ -190,7 +279,7 @@
           "existing": "gdl",
           "word": 0
         },
-        "gloss": "large",
+        "gloss": "great",
         "language": "he",
         "lemma": "גָּדוֹל",
         "morph": "HAafsa",
@@ -206,7 +295,7 @@
           "existing": "bq3",
           "word": 0
         },
-        "gloss": "and they split",
+        "gloss": "And they broke up",
         "language": "he",
         "lemma": "בָּקַע",
         "morph": "HC/Vpw3mp",
@@ -222,7 +311,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -270,7 +359,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -302,7 +391,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "they offered up",
+        "gloss": "they offered",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HVhp3cp",
@@ -318,7 +407,7 @@
           "existing": "3lh",
           "word": 2
         },
-        "gloss": "a burnt offering",
+        "gloss": "as a burnt offering",
         "language": "he",
         "lemma": "עֹלָה",
         "morph": "HNcfsa",

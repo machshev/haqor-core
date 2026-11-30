@@ -1,6 +1,43 @@
 {
   "book": 8,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Now the sons of",
+        "position": 0
+      },
+      {
+        "gloss": "Eli",
+        "position": 1
+      },
+      {
+        "gloss": "were men",
+        "position": 2
+      },
+      {
+        "gloss": "worthless",
+        "position": 3
+      },
+      {
+        "gloss": "not",
+        "position": 4
+      },
+      {
+        "gloss": "They did know",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 7
+      }
+    ],
+    "translation": "[Now the sons of|0] [Eli|1] [were|2] [worthless|3] [men|2]. [They did|5] [not|4] [know|5] {([object|6])} [Yahweh|7]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "and the sons of",
+        "gloss": "Now the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HC/Ncmpc",
@@ -45,7 +82,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "were sons of",
+        "gloss": "were men",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -61,7 +98,7 @@
           "existing": "blh",
           "word": 5
         },
-        "gloss": "worthlessness",
+        "gloss": "worthless",
         "language": "he",
         "lemma": "בְּלִיַּעַל",
         "morph": "HNcmsa",
@@ -93,7 +130,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "they knew",
+        "gloss": "They did know",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVqp3cp",
@@ -109,7 +146,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",

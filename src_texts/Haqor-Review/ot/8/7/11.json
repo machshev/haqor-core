@@ -1,6 +1,63 @@
 {
   "book": 8,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For went out",
+        "position": 0
+      },
+      {
+        "gloss": "the men of",
+        "position": 1
+      },
+      {
+        "gloss": "Israel",
+        "position": 2
+      },
+      {
+        "gloss": "from",
+        "position": 3
+      },
+      {
+        "gloss": "Mizpah",
+        "position": 4
+      },
+      {
+        "gloss": "and they pursued",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "the Philistines",
+        "position": 7
+      },
+      {
+        "gloss": "and they struck them",
+        "position": 8
+      },
+      {
+        "gloss": "as far as",
+        "position": 9
+      },
+      {
+        "gloss": "the slopes below",
+        "position": 10
+      },
+      {
+        "gloss": "Beth",
+        "position": 11
+      },
+      {
+        "gloss": "Kar",
+        "position": 12
+      }
+    ],
+    "translation": "[For|0] [the men of|1] [Israel|2] [went out|0] [from|3] [Mizpah|4], [and they pursued|5] {([object|6])} [the Philistines|7], [and they struck them|8] [as far as|9] [the slopes below|10] [Beth|11] [Kar|12]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "and they went out",
+        "gloss": "For went out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HC/Vqw3mp",
@@ -106,7 +163,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +195,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "and they struck down them",
+        "gloss": "and they struck them",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HC/Vhw3mp/Sp3mp",
@@ -154,7 +211,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "as far as",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -170,7 +227,7 @@
           "existing": "t7t",
           "word": 0
         },
-        "gloss": "from below",
+        "gloss": "the slopes below",
         "language": "he",
         "lemma": "תַּחַת",
         "morph": "HR/R",
@@ -188,7 +245,7 @@
           },
           "word": 0
         },
-        "gloss": "to Beth",
+        "gloss": "Beth",
         "language": "he",
         "lemma": "בֵּית כָּר",
         "morph": "HR/Np",
@@ -206,7 +263,7 @@
           },
           "word": 0
         },
-        "gloss": "Car",
+        "gloss": "Kar",
         "language": "he",
         "lemma": "בֵּית כָּר",
         "morph": "HNp",

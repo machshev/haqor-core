@@ -1,6 +1,83 @@
 {
   "book": 8,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he said",
+        "position": 0
+      },
+      {
+        "gloss": "This",
+        "position": 1
+      },
+      {
+        "gloss": "will be",
+        "position": 2
+      },
+      {
+        "gloss": "the custom of",
+        "position": 3
+      },
+      {
+        "gloss": "the king",
+        "position": 4
+      },
+      {
+        "gloss": "who",
+        "position": 5
+      },
+      {
+        "gloss": "will reign",
+        "position": 6
+      },
+      {
+        "gloss": "over you",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "your sons",
+        "position": 9
+      },
+      {
+        "gloss": "He will take",
+        "position": 10
+      },
+      {
+        "gloss": "and appoint them",
+        "position": 11
+      },
+      {
+        "gloss": "for himself",
+        "position": 12
+      },
+      {
+        "gloss": "in his chariot",
+        "position": 13
+      },
+      {
+        "gloss": "and among his horsemen",
+        "position": 14
+      },
+      {
+        "gloss": "and they will run",
+        "position": 15
+      },
+      {
+        "gloss": "before",
+        "position": 16
+      },
+      {
+        "gloss": "his chariot",
+        "position": 17
+      }
+    ],
+    "translation": "[And he said|0], “[This|1] [will be|2] [the custom of|3] [the king|4] [who|5] [will reign|6] [over you|7]. [He will take|10] {([object|8])} [your sons|9] [and appoint|11] {[them|11]} [for himself|12] [in his chariot|13] [and among his horsemen|14], [and they will run|15] [before|16] [his chariot|17]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -26,7 +103,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "This",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HPdxms",
@@ -42,7 +119,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will be",
+        "gloss": "will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -58,7 +135,7 @@
           "existing": "xp6",
           "word": 0
         },
-        "gloss": "the rights of",
+        "gloss": "the custom of",
         "language": "he",
         "lemma": "מִשְׁפָּט",
         "morph": "HNcmsc",
@@ -106,7 +183,7 @@
           "existing": "mlk",
           "word": 1
         },
-        "gloss": "he will reign",
+        "gloss": "will reign",
         "language": "he",
         "lemma": "מָלַךְ",
         "morph": "HVqi3ms",
@@ -138,7 +215,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +231,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "sons your",
+        "gloss": "your sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc/Sp2mp",
@@ -170,7 +247,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "he will take",
+        "gloss": "He will take",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVqi3ms",
@@ -186,7 +263,7 @@
           "existing": "cwm",
           "word": 0
         },
-        "gloss": "and he will appoint them",
+        "gloss": "and appoint them",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HC/Vqq3ms",
@@ -218,7 +295,7 @@
           "existing": "rkb",
           "word": 2
         },
-        "gloss": "in chariots his",
+        "gloss": "in his chariot",
         "language": "he",
         "lemma": "מֶרְכָּבָה",
         "morph": "HR/Ncfsc/Sp3ms",
@@ -234,7 +311,7 @@
           "existing": "prx",
           "word": 0
         },
-        "gloss": "and among horsemen his",
+        "gloss": "and among his horsemen",
         "language": "he",
         "lemma": "פָּרָשׁ",
         "morph": "HC/R/Ncmpc/Sp3ms",
@@ -282,7 +359,7 @@
           "existing": "rkb",
           "word": 2
         },
-        "gloss": "chariot his",
+        "gloss": "his chariot",
         "language": "he",
         "lemma": "מֶרְכָּבָה",
         "morph": "HNcfsc/Sp3ms",

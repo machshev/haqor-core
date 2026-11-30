@@ -1,6 +1,67 @@
 {
   "book": 8,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And approached",
+        "position": 0
+      },
+      {
+        "gloss": "Saul",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "Samuel",
+        "position": 3
+      },
+      {
+        "gloss": "in the midst of",
+        "position": 4
+      },
+      {
+        "gloss": "the gate",
+        "position": 5
+      },
+      {
+        "gloss": "And he said",
+        "position": 6
+      },
+      {
+        "gloss": "declare",
+        "position": 7
+      },
+      {
+        "gloss": "Please",
+        "position": 8
+      },
+      {
+        "gloss": "to me",
+        "position": 9
+      },
+      {
+        "gloss": "where",
+        "position": 10
+      },
+      {
+        "gloss": "is this",
+        "position": 11
+      },
+      {
+        "gloss": "the house of",
+        "position": 12
+      },
+      {
+        "gloss": "the seer",
+        "position": 13
+      }
+    ],
+    "translation": "[And|0] [Saul|1] [approached|0] {([object|2])} [Samuel|3] [in the midst of|4] [the gate|5]. [And he said|6], “[Please|8] [declare|7] [to me|9], [where|10] {[is|11]} [this|11], [the house of|12] [the seer|13]?”"
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "ngx",
           "word": 0
         },
-        "gloss": "and he approached",
+        "gloss": "And approached",
         "language": "he",
         "lemma": "נָגַשׁ",
         "morph": "HC/Vqw3ms",
@@ -42,7 +103,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +135,7 @@
           "existing": "twk",
           "word": 0
         },
-        "gloss": "in the middle of",
+        "gloss": "in the midst of",
         "language": "he",
         "lemma": "תָּוֶךְ",
         "morph": "HR/Ncmsc",
@@ -106,7 +167,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -122,7 +183,7 @@
           "existing": "ngd",
           "word": 0
         },
-        "gloss": "tell !",
+        "gloss": "declare",
         "language": "he",
         "lemma": "נָגַד",
         "morph": "HVhv2ms/Sh",
@@ -138,7 +199,7 @@
           "existing": "n2",
           "word": 0
         },
-        "gloss": "please",
+        "gloss": "Please",
         "language": "he",
         "lemma": "נָא",
         "morph": "HTj",
@@ -170,7 +231,7 @@
           "existing": "2y",
           "word": 2
         },
-        "gloss": "where?",
+        "gloss": "where",
         "language": "he",
         "lemma": "אַי",
         "morph": "HTi",
@@ -186,7 +247,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "is this",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HPdxms",
@@ -202,7 +263,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "is the house of",
+        "gloss": "the house of",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc",

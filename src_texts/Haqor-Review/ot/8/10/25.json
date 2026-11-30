@@ -1,6 +1,87 @@
 {
   "book": 8,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And spoke",
+        "position": 0
+      },
+      {
+        "gloss": "Samuel",
+        "position": 1
+      },
+      {
+        "gloss": "to",
+        "position": 2
+      },
+      {
+        "gloss": "the people",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "the custom of",
+        "position": 5
+      },
+      {
+        "gloss": "the kingship",
+        "position": 6
+      },
+      {
+        "gloss": "and he wrote it",
+        "position": 7
+      },
+      {
+        "gloss": "in a book",
+        "position": 8
+      },
+      {
+        "gloss": "and he made it rest",
+        "position": 9
+      },
+      {
+        "gloss": "before",
+        "position": 10
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 11
+      },
+      {
+        "gloss": "And sent away",
+        "position": 12
+      },
+      {
+        "gloss": "Samuel",
+        "position": 13
+      },
+      {
+        "gloss": "object",
+        "position": 14
+      },
+      {
+        "gloss": "all of",
+        "position": 15
+      },
+      {
+        "gloss": "the people",
+        "position": 16
+      },
+      {
+        "gloss": "a man",
+        "position": 17
+      },
+      {
+        "gloss": "to his house",
+        "position": 18
+      }
+    ],
+    "translation": "[And|0] [Samuel|1] [spoke|0] [to|2] [the people|3] {([object|4])} [the custom of|5] [the kingship|6], [and he wrote|7] {[it|7]} [in a book|8], [and he made|9] {[it|9]} [rest|9] [before|10] [Yahweh|11]. [And|12] [Samuel|13] [sent away|12] {([object|14])} [all of|15] [the people|16], [a man|17] [to his house|18]."
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "and he spoke",
+        "gloss": "And spoke",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HC/Vpw3ms",
@@ -74,7 +155,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +171,7 @@
           "existing": "xp6",
           "word": 0
         },
-        "gloss": "the rights of",
+        "gloss": "the custom of",
         "language": "he",
         "lemma": "מִשְׁפָּט",
         "morph": "HNcmsc",
@@ -122,7 +203,7 @@
           "existing": "ktb",
           "word": 0
         },
-        "gloss": "and he wrote",
+        "gloss": "and he wrote it",
         "language": "he",
         "lemma": "כָּתַב",
         "morph": "HC/Vqw3ms",
@@ -138,7 +219,7 @@
           "existing": "spr",
           "word": 0
         },
-        "gloss": "in the book",
+        "gloss": "in a book",
         "language": "he",
         "lemma": "סֵפֶר",
         "morph": "HRd/Ncmsa",
@@ -154,7 +235,7 @@
           "existing": "nw7",
           "word": 0
         },
-        "gloss": "and he set it",
+        "gloss": "and he made it rest",
         "language": "he",
         "lemma": "נוּחַ",
         "morph": "HC/Vhw3ms",
@@ -202,7 +283,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "and he sent away",
+        "gloss": "And sent away",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HC/Vpw3ms",
@@ -234,7 +315,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -250,7 +331,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -282,7 +363,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "each man",
+        "gloss": "a man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -298,7 +379,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "to own house his",
+        "gloss": "to his house",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HR/Ncmsc/Sp3ms",

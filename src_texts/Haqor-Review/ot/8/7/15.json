@@ -1,6 +1,39 @@
 {
   "book": 8,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And judged",
+        "position": 0
+      },
+      {
+        "gloss": "Samuel",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "Israel",
+        "position": 3
+      },
+      {
+        "gloss": "all of",
+        "position": 4
+      },
+      {
+        "gloss": "the days of",
+        "position": 5
+      },
+      {
+        "gloss": "his life",
+        "position": 6
+      }
+    ],
+    "translation": "[And|0] [Samuel|1] [judged|0] {([object|2])} [Israel|3] [all of|4] [the days of|5] [his life|6]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "xp6",
           "word": 1
         },
-        "gloss": "and he judged",
+        "gloss": "And judged",
         "language": "he",
         "lemma": "שָׁפַט",
         "morph": "HC/Vqw3ms",
@@ -42,7 +75,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +107,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -106,7 +139,7 @@
           "existing": "7yh",
           "word": 2
         },
-        "gloss": "life his",
+        "gloss": "his life",
         "language": "he",
         "lemma": "חַיִּים",
         "morph": "HNcmpc/Sp3ms",

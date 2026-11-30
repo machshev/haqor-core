@@ -1,6 +1,95 @@
 {
   "book": 8,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you shall make",
+        "position": 0
+      },
+      {
+        "gloss": "images of",
+        "position": 1
+      },
+      {
+        "gloss": "your tumors",
+        "position": 2
+      },
+      {
+        "gloss": "and images of",
+        "position": 3
+      },
+      {
+        "gloss": "your mice",
+        "position": 4
+      },
+      {
+        "gloss": "the ones destroying",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "the land",
+        "position": 7
+      },
+      {
+        "gloss": "and you shall give",
+        "position": 8
+      },
+      {
+        "gloss": "to the God of",
+        "position": 9
+      },
+      {
+        "gloss": "Israel",
+        "position": 10
+      },
+      {
+        "gloss": "glory",
+        "position": 11
+      },
+      {
+        "gloss": "Perhaps",
+        "position": 12
+      },
+      {
+        "gloss": "he will ease",
+        "position": 13
+      },
+      {
+        "gloss": "object",
+        "position": 14
+      },
+      {
+        "gloss": "his hand",
+        "position": 15
+      },
+      {
+        "gloss": "from upon you",
+        "position": 16
+      },
+      {
+        "gloss": "and from upon",
+        "position": 17
+      },
+      {
+        "gloss": "your gods",
+        "position": 18
+      },
+      {
+        "gloss": "and from upon",
+        "position": 19
+      },
+      {
+        "gloss": "your land",
+        "position": 20
+      }
+    ],
+    "translation": "[And you shall make|0] [images of|1] [your tumors|2] [and images of|3] [your mice|4], [the ones destroying|5] {([object|6])} [the land|7], [and you shall give|8] [glory|11] [to the God of|9] [Israel|10]. [Perhaps|12] [he will ease|13] {([object|14])} [his hand|15] [from upon you|16] [and from upon|17] [your gods|18] [and from upon|19] [your land|20]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and you will make",
+        "gloss": "And you shall make",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqq2mp",
@@ -42,7 +131,7 @@
           "existing": "67r",
           "word": 0
         },
-        "gloss": "tumors your",
+        "gloss": "your tumors",
         "language": "he",
         "lemma": "טְחֹר",
         "morph": "HNcmpc/Sp2mp",
@@ -74,7 +163,7 @@
           "existing": "3kbr",
           "word": 0
         },
-        "gloss": "mice your",
+        "gloss": "your mice",
         "language": "he",
         "lemma": "עַכְבָּר",
         "morph": "HNcmpc/Sp2mp",
@@ -90,7 +179,7 @@
           "existing": "x7t",
           "word": 0
         },
-        "gloss": "which are ruining",
+        "gloss": "the ones destroying",
         "language": "he",
         "lemma": "שָׁחַת",
         "morph": "HTd/Vhrmpa",
@@ -106,7 +195,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +227,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and you will give",
+        "gloss": "and you shall give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqq2mp",
@@ -186,7 +275,7 @@
           "existing": "kbd",
           "word": 0
         },
-        "gloss": "honor",
+        "gloss": "glory",
         "language": "he",
         "lemma": "כָּבוֹד",
         "morph": "HNcbsa",
@@ -202,7 +291,7 @@
           "existing": "2wly",
           "word": 0
         },
-        "gloss": "perhaps",
+        "gloss": "Perhaps",
         "language": "he",
         "lemma": "אוּלַי",
         "morph": "HD",
@@ -218,7 +307,7 @@
           "existing": "qll",
           "word": 0
         },
-        "gloss": "he will lighten",
+        "gloss": "he will ease",
         "language": "he",
         "lemma": "קָלַל",
         "morph": "HVhi3ms",
@@ -234,7 +323,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -250,7 +339,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand his",
+        "gloss": "his hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp3ms",
@@ -266,7 +355,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "from with you",
+        "gloss": "from upon you",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/R/Sp2mp",
@@ -282,7 +371,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "and from on",
+        "gloss": "and from upon",
         "language": "he",
         "lemma": "עַל",
         "morph": "HC/R/R",
@@ -298,7 +387,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "gods your",
+        "gloss": "your gods",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2mp",
@@ -314,7 +403,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "and from on",
+        "gloss": "and from upon",
         "language": "he",
         "lemma": "עַל",
         "morph": "HC/R/R",
@@ -330,7 +419,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land your",
+        "gloss": "your land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HNcbsc/Sp2mp",

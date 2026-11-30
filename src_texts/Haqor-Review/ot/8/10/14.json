@@ -1,6 +1,83 @@
 {
   "book": 8,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And said",
+        "position": 0
+      },
+      {
+        "gloss": "the uncle of",
+        "position": 1
+      },
+      {
+        "gloss": "Saul",
+        "position": 2
+      },
+      {
+        "gloss": "to him",
+        "position": 3
+      },
+      {
+        "gloss": "and to",
+        "position": 4
+      },
+      {
+        "gloss": "his servant",
+        "position": 5
+      },
+      {
+        "gloss": "Where",
+        "position": 6
+      },
+      {
+        "gloss": "did you go",
+        "position": 7
+      },
+      {
+        "gloss": "And he said",
+        "position": 8
+      },
+      {
+        "gloss": "To seek",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "the female donkeys",
+        "position": 11
+      },
+      {
+        "gloss": "And we saw",
+        "position": 12
+      },
+      {
+        "gloss": "that",
+        "position": 13
+      },
+      {
+        "gloss": "they were not",
+        "position": 14
+      },
+      {
+        "gloss": "so we came",
+        "position": 15
+      },
+      {
+        "gloss": "to",
+        "position": 16
+      },
+      {
+        "gloss": "Samuel",
+        "position": 17
+      }
+    ],
+    "translation": "[And|0] [the uncle of|1] [Saul|2] [said|0] [to him|3] [and to|4] [his servant|5], “[Where|6] [did you go|7]?” [And he said|8], “[To seek|9] {([object|10])} [the female donkeys|11]. [And we saw|12] [that|13] {[they were|14]} [not|14], [so we came|15] [to|16] [Samuel|17].”"
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -90,7 +167,7 @@
           "existing": "n3r",
           "word": 0
         },
-        "gloss": "servant his",
+        "gloss": "his servant",
         "language": "he",
         "lemma": "נַעַר",
         "morph": "HNcmsc/Sp3ms",
@@ -106,7 +183,7 @@
           "existing": "2yn",
           "word": 2
         },
-        "gloss": "where?",
+        "gloss": "Where",
         "language": "he",
         "lemma": "אָן",
         "morph": "HTi",
@@ -138,7 +215,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -154,7 +231,7 @@
           "existing": "bqx",
           "word": 0
         },
-        "gloss": "to seek",
+        "gloss": "To seek",
         "language": "he",
         "lemma": "בָּקַשׁ",
         "morph": "HR/Vpc",
@@ -170,7 +247,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -186,7 +263,7 @@
           "existing": "2tn",
           "word": 0
         },
-        "gloss": "the she-asses",
+        "gloss": "the female donkeys",
         "language": "he",
         "lemma": "אָתוֹן",
         "morph": "HTd/Ncfpa",
@@ -202,7 +279,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "and we saw",
+        "gloss": "And we saw",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/Vqw1cp",
@@ -234,7 +311,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "there not",
+        "gloss": "they were not",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HTn",
@@ -250,7 +327,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and we went",
+        "gloss": "so we came",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqw1cp",

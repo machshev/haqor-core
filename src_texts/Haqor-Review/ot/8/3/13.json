@@ -1,6 +1,87 @@
 {
   "book": 8,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Now I have declared",
+        "position": 0
+      },
+      {
+        "gloss": "to him",
+        "position": 1
+      },
+      {
+        "gloss": "that",
+        "position": 2
+      },
+      {
+        "gloss": "am judging",
+        "position": 3
+      },
+      {
+        "gloss": "I",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "his house",
+        "position": 6
+      },
+      {
+        "gloss": "for",
+        "position": 7
+      },
+      {
+        "gloss": "all time",
+        "position": 8
+      },
+      {
+        "gloss": "for the iniquity",
+        "position": 9
+      },
+      {
+        "gloss": "that",
+        "position": 10
+      },
+      {
+        "gloss": "he knew",
+        "position": 11
+      },
+      {
+        "gloss": "For",
+        "position": 12
+      },
+      {
+        "gloss": "have brought a curse",
+        "position": 13
+      },
+      {
+        "gloss": "on themselves",
+        "position": 14
+      },
+      {
+        "gloss": "his sons",
+        "position": 15
+      },
+      {
+        "gloss": "but not",
+        "position": 16
+      },
+      {
+        "gloss": "he has restrained",
+        "position": 17
+      },
+      {
+        "gloss": "them",
+        "position": 18
+      }
+    ],
+    "translation": "[Now I have declared|0] [to him|1] [that|2] [I|4] [am judging|3] {([object|5])} [his house|6] [for|7] [all time|8] [for the iniquity|9] [that|10] [he knew|11]. [For|12] [his sons|15] [have brought a curse|13] [on themselves|14], [but|16] [he has|17] [not|16] [restrained|17] [them|18]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "ngd",
           "word": 0
         },
-        "gloss": "and I tell",
+        "gloss": "Now I have declared",
         "language": "he",
         "lemma": "נָגַד",
         "morph": "HC/Vhq1cs",
@@ -58,7 +139,7 @@
           "existing": "xp6",
           "word": 1
         },
-        "gloss": "am about to judge",
+        "gloss": "am judging",
         "language": "he",
         "lemma": "שָׁפַט",
         "morph": "HVqrmsa",
@@ -90,7 +171,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +187,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "house his",
+        "gloss": "his house",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc/Sp3ms",
@@ -122,7 +203,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "until",
+        "gloss": "for",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -138,7 +219,7 @@
           "existing": "3lm",
           "word": 0
         },
-        "gloss": "perpetuity",
+        "gloss": "all time",
         "language": "he",
         "lemma": "עוֹלָם",
         "morph": "HNcmsa",
@@ -170,7 +251,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -202,7 +283,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -218,7 +299,7 @@
           "existing": "qll",
           "word": 0
         },
-        "gloss": "were bringing a curse",
+        "gloss": "have brought a curse",
         "language": "he",
         "lemma": "קָלַל",
         "morph": "HVprmpa",
@@ -234,7 +315,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to themselves",
+        "gloss": "on themselves",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3mp",
@@ -250,7 +331,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "sons his",
+        "gloss": "his sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc/Sp3ms",
@@ -266,7 +347,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "but not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -284,7 +365,7 @@
           },
           "word": 2
         },
-        "gloss": "he rebuked",
+        "gloss": "he has restrained",
         "language": "he",
         "lemma": "כָּהָה",
         "morph": "HVpp3ms",

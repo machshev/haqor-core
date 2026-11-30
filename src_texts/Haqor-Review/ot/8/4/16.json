@@ -1,6 +1,83 @@
 {
   "book": 8,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And said",
+        "position": 0
+      },
+      {
+        "gloss": "the man",
+        "position": 1
+      },
+      {
+        "gloss": "to",
+        "position": 2
+      },
+      {
+        "gloss": "Eli",
+        "position": 3
+      },
+      {
+        "gloss": "I",
+        "position": 4
+      },
+      {
+        "gloss": "am the one coming",
+        "position": 5
+      },
+      {
+        "gloss": "from",
+        "position": 6
+      },
+      {
+        "gloss": "the array",
+        "position": 7
+      },
+      {
+        "gloss": "and myself",
+        "position": 8
+      },
+      {
+        "gloss": "from",
+        "position": 9
+      },
+      {
+        "gloss": "the array",
+        "position": 10
+      },
+      {
+        "gloss": "I fled",
+        "position": 11
+      },
+      {
+        "gloss": "today",
+        "position": 12
+      },
+      {
+        "gloss": "And he said",
+        "position": 13
+      },
+      {
+        "gloss": "What",
+        "position": 14
+      },
+      {
+        "gloss": "was",
+        "position": 15
+      },
+      {
+        "gloss": "the event",
+        "position": 16
+      },
+      {
+        "gloss": "my son",
+        "position": 17
+      }
+    ],
+    "translation": "[And|0] [the man|1] [said|0] [to|2] [Eli|3], “[I|4] {[am|5]} [the one coming|5] [from|6] [the array|7], [and|8] [I|11] [myself|8] [fled|11] [from|9] [the array|10] [today|12].” [And he said|13], “[What|14] [was|15] [the event|16], [my son|17]?”"
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -93,7 +170,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "am the one who comes",
+        "gloss": "am the one coming",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HTd/Vqrmsa",
@@ -125,7 +202,7 @@
           "existing": "3rk",
           "word": 2
         },
-        "gloss": "the battle line",
+        "gloss": "the array",
         "language": "he",
         "lemma": "מַעֲרָכָה",
         "morph": "HTd/Ncfsa",
@@ -141,7 +218,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "and I",
+        "gloss": "and myself",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HC/Pp1cs",
@@ -173,7 +250,7 @@
           "existing": "3rk",
           "word": 2
         },
-        "gloss": "the battle line",
+        "gloss": "the array",
         "language": "he",
         "lemma": "מַעֲרָכָה",
         "morph": "HTd/Ncfsa",
@@ -189,7 +266,7 @@
           "existing": "nws",
           "word": 0
         },
-        "gloss": "I have fled",
+        "gloss": "I fled",
         "language": "he",
         "lemma": "נוּס",
         "morph": "HVqp1cs",
@@ -205,7 +282,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "this day",
+        "gloss": "today",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmsa",
@@ -221,7 +298,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -237,7 +314,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "what?",
+        "gloss": "What",
         "language": "he",
         "lemma": "מָה",
         "morph": "HTi",
@@ -253,7 +330,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "was it",
+        "gloss": "was",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3ms",
@@ -269,7 +346,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "the word",
+        "gloss": "the event",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HTd/Ncmsa",
@@ -285,7 +362,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "O son my",
+        "gloss": "my son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc/Sp1cs",

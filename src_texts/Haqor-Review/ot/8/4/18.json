@@ -1,6 +1,111 @@
 {
   "book": 8,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it happened",
+        "position": 0
+      },
+      {
+        "gloss": "in his mentioning of",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the ark of",
+        "position": 3
+      },
+      {
+        "gloss": "God",
+        "position": 4
+      },
+      {
+        "gloss": "that he fell",
+        "position": 5
+      },
+      {
+        "gloss": "from upon",
+        "position": 6
+      },
+      {
+        "gloss": "the seat",
+        "position": 7
+      },
+      {
+        "gloss": "backward",
+        "position": 8
+      },
+      {
+        "gloss": "at",
+        "position": 9
+      },
+      {
+        "gloss": "the side of",
+        "position": 10
+      },
+      {
+        "gloss": "the gate",
+        "position": 11
+      },
+      {
+        "gloss": "was broken",
+        "position": 12
+      },
+      {
+        "gloss": "And his neck",
+        "position": 13
+      },
+      {
+        "gloss": "and he died",
+        "position": 14
+      },
+      {
+        "gloss": "for",
+        "position": 15
+      },
+      {
+        "gloss": "was old",
+        "position": 16
+      },
+      {
+        "gloss": "the man",
+        "position": 17
+      },
+      {
+        "gloss": "and heavy",
+        "position": 18
+      },
+      {
+        "gloss": "And he",
+        "position": 19
+      },
+      {
+        "gloss": "had judged",
+        "position": 20
+      },
+      {
+        "gloss": "object",
+        "position": 21
+      },
+      {
+        "gloss": "Israel",
+        "position": 22
+      },
+      {
+        "gloss": "40",
+        "position": 23
+      },
+      {
+        "gloss": "years",
+        "position": 24
+      }
+    ],
+    "translation": "[And it happened|0], [in his mentioning of|1] {([object|2])} [the ark of|3] [God|4], [that he fell|5] [backward|8] [from upon|6] [the seat|7] [at|9] [the side of|10] [the gate|11]. [And his neck|13] [was broken|12], [and he died|14], [for|15] [the man|17] {[was|16]} [old|16] [and heavy|18]. [And he|19] [had judged|20] {([object|21])} [Israel|22] [40|23] [years|24]."
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,7 +115,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it was",
+        "gloss": "And it happened",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -26,7 +131,7 @@
           "existing": "zkr",
           "word": 0
         },
-        "gloss": "when brought to remembrance he",
+        "gloss": "in his mentioning of",
         "language": "he",
         "lemma": "זָכַר",
         "morph": "HR/Vhc/Sp3ms",
@@ -42,7 +147,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +195,7 @@
           "existing": "npl",
           "word": 0
         },
-        "gloss": "and he fell",
+        "gloss": "that he fell",
         "language": "he",
         "lemma": "נָפַל",
         "morph": "HC/Vqw3ms",
@@ -106,7 +211,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "from on",
+        "gloss": "from upon",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/R",
@@ -138,7 +243,7 @@
           "existing": "27r",
           "word": 6
         },
-        "gloss": "backwards",
+        "gloss": "backward",
         "language": "he",
         "lemma": "אֲחֹרַנִּית",
         "morph": "HD",
@@ -154,7 +259,7 @@
           "existing": "b3d",
           "word": 0
         },
-        "gloss": "behind",
+        "gloss": "at",
         "language": "he",
         "lemma": "בַּעַד",
         "morph": "HR",
@@ -202,7 +307,7 @@
           "existing": "xbr",
           "word": 0
         },
-        "gloss": "and it was broken",
+        "gloss": "was broken",
         "language": "he",
         "lemma": "שָׁבַר",
         "morph": "HC/VNw3fs",
@@ -218,7 +323,7 @@
           "existing": "prq",
           "word": 2
         },
-        "gloss": "neck his",
+        "gloss": "And his neck",
         "language": "he",
         "lemma": "מַפְרֶקֶת",
         "morph": "HNcfsc/Sp3ms",
@@ -266,7 +371,7 @@
           "existing": "zqn",
           "word": 1
         },
-        "gloss": "he was old",
+        "gloss": "was old",
         "language": "he",
         "lemma": "זָקֵן",
         "morph": "HVqp3ms",
@@ -314,7 +419,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "and he",
+        "gloss": "And he",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HC/Pp3ms",
@@ -330,7 +435,7 @@
           "existing": "xp6",
           "word": 1
         },
-        "gloss": "he had judged",
+        "gloss": "had judged",
         "language": "he",
         "lemma": "שָׁפַט",
         "morph": "HVqp3ms",
@@ -346,7 +451,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -378,7 +483,7 @@
           "existing": "rb3",
           "word": 1
         },
-        "gloss": "forty",
+        "gloss": "40",
         "language": "he",
         "lemma": "אַרְבָּעִים",
         "morph": "HAcbpa",

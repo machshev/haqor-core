@@ -1,6 +1,91 @@
 {
   "book": 8,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And answered",
+        "position": 0
+      },
+      {
+        "gloss": "Samuel",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "Saul",
+        "position": 3
+      },
+      {
+        "gloss": "and said",
+        "position": 4
+      },
+      {
+        "gloss": "I",
+        "position": 5
+      },
+      {
+        "gloss": "am the seer",
+        "position": 6
+      },
+      {
+        "gloss": "Go up",
+        "position": 7
+      },
+      {
+        "gloss": "to my face",
+        "position": 8
+      },
+      {
+        "gloss": "to the high place",
+        "position": 9
+      },
+      {
+        "gloss": "and you shall eat",
+        "position": 10
+      },
+      {
+        "gloss": "with me",
+        "position": 11
+      },
+      {
+        "gloss": "today",
+        "position": 12
+      },
+      {
+        "gloss": "And I will send you away",
+        "position": 13
+      },
+      {
+        "gloss": "in the morning",
+        "position": 14
+      },
+      {
+        "gloss": "and all",
+        "position": 15
+      },
+      {
+        "gloss": "that",
+        "position": 16
+      },
+      {
+        "gloss": "is in your heart",
+        "position": 17
+      },
+      {
+        "gloss": "I will declare",
+        "position": 18
+      },
+      {
+        "gloss": "to you",
+        "position": 19
+      }
+    ],
+    "translation": "[And|0] [Samuel|1] [answered|0] {([object|2])} [Saul|3] [and said|4], “[I|5] {[am|6]} [the seer|6]. [Go up|7] [to my face|8] [to the high place|9], [and you shall eat|10] [with me|11] [today|12]. [And I will send you away|13] [in the morning|14], [and|15] [I will declare|18] [to you|19] [all|15] [that|16] {[is|17]} [in your heart|17]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "3nh",
           "word": 4
         },
-        "gloss": "and he answered",
+        "gloss": "And answered",
         "language": "he",
         "lemma": "עָנָה",
         "morph": "HC/Vqw3ms",
@@ -42,7 +127,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +159,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "and said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -122,7 +207,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "go up",
+        "gloss": "Go up",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HVqv2ms",
@@ -138,7 +223,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "before me",
+        "gloss": "to my face",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc/Sp1cs",
@@ -154,7 +239,7 @@
           "existing": "bmh",
           "word": 0
         },
-        "gloss": "the high place",
+        "gloss": "to the high place",
         "language": "he",
         "lemma": "בָּמָה",
         "morph": "HTd/Ncfsa",
@@ -170,7 +255,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "and you will eat",
+        "gloss": "and you shall eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HC/Vqq2mp",
@@ -202,7 +287,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "this day",
+        "gloss": "today",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmsa",
@@ -218,7 +303,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "and I will send away you",
+        "gloss": "And I will send you away",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HC/Vpq1cs/Sp2ms",
@@ -282,7 +367,7 @@
           "existing": "lbb",
           "word": 1
         },
-        "gloss": "is in heart your",
+        "gloss": "is in your heart",
         "language": "he",
         "lemma": "לֵבָב",
         "morph": "HR/Ncmsc/Sp2ms",
@@ -298,7 +383,7 @@
           "existing": "ngd",
           "word": 0
         },
-        "gloss": "I will tell",
+        "gloss": "I will declare",
         "language": "he",
         "lemma": "נָגַד",
         "morph": "HVhi1cs",
