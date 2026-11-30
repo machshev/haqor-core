@@ -2894,6 +2894,13 @@
           ]
         },
         {
+          "basis": "Luke 21:20-24 foretells it; AD 70 (Josephus, Jewish War 6) falls after Paul's two years in Rome (Acts 28:30-31)",
+          "events": [
+            "Paul's First Roman imprisonment",
+            "Jerusalem and the house burned by the Romans"
+          ]
+        },
+        {
           "basis": "Galatians: date disputed",
           "events": [
             "Paul Writes Galatians"
@@ -2976,7 +2983,8 @@
                 "Agrippa and Bernice meet Festus",
                 "Paul goes before Agrippa",
                 "Paul's Journey to Rome",
-                "Paul's First Roman imprisonment"
+                "Paul's First Roman imprisonment",
+                "Jerusalem and the house burned by the Romans"
               ]
             },
             {
@@ -2989,6 +2997,15 @@
         }
       ],
       "events": {
+        "Jerusalem and the house burned by the Romans": {
+          "kinds": [
+            "judgement"
+          ],
+          "region": "judea",
+          "places": [
+            "yerwwxaala8im@Gen.14.18"
+          ]
+        },
         "The Holy Spirit is promised": {
           "kinds": [
             "revelation"
@@ -4118,6 +4135,14 @@
           ]
         },
         {
+          "basis": "Genesis 4:2-8: the offerings, then the murder",
+          "events": [
+            "The Fall",
+            "Cain and Abel bring offerings before Yahweh",
+            "Cain kills Abel"
+          ]
+        },
+        {
           "basis": "Genesis 4:25-26; 5:3-32: successive births",
           "events": [
             "The Fall",
@@ -4138,6 +4163,13 @@
           "events": [
             "Birth of Enoch",
             "Enoch taken up"
+          ]
+        },
+        {
+          "basis": "Genesis 4:25-26: in the days of Enosh",
+          "events": [
+            "Birth of Enos",
+            "Men begin to call on the name of Yahweh"
           ]
         },
         {
@@ -4308,10 +4340,12 @@
                 "Creation of all things",
                 "Creation of Adam and Eve",
                 "The Fall",
+                "Cain and Abel bring offerings before Yahweh",
                 "Cain kills Abel",
                 "God curses Cain",
                 "Birth of Seth",
                 "Birth of Enos",
+                "Men begin to call on the name of Yahweh",
                 "Birth of Cainan",
                 "Birth of Mahlaleel",
                 "Birth of Jared",
@@ -4369,6 +4403,16 @@
         }
       ],
       "events": {
+        "Cain and Abel bring offerings before Yahweh": {
+          "kinds": [
+            "encounter"
+          ]
+        },
+        "Men begin to call on the name of Yahweh": {
+          "kinds": [
+            "encounter"
+          ]
+        },
         "Creation of all things": {
           "kinds": [
             "creation"
@@ -4672,6 +4716,13 @@
             "The flood subsides",
             "Leaving the Ark"
           ]
+        },
+        {
+          "basis": "Genesis 8:18-22",
+          "events": [
+            "Leaving the Ark",
+            "Noah builds an altar; summer and winter shall not cease"
+          ]
         }
       ],
       "expands": "The Great Flood",
@@ -4692,13 +4743,25 @@
               "title": "The waters recede",
               "events": [
                 "The flood subsides",
-                "Leaving the Ark"
+                "Leaving the Ark",
+                "Noah builds an altar; summer and winter shall not cease"
               ]
             }
           ]
         }
       ],
       "events": {
+        "Noah builds an altar; summer and winter shall not cease": {
+          "places": [
+            {
+              "label": "Where the ark rested",
+              "key": "resting-place-of-the-ark@Gen.8.4"
+            }
+          ],
+          "kinds": [
+            "covenant"
+          ]
+        },
         "The Great Flood begins": {
           "kinds": [
             "judgement"
@@ -5944,6 +6007,13 @@
           ]
         },
         {
+          "basis": "Exodus 40:17-38",
+          "events": [
+            "Tabernacle Built",
+            "The glory of Yahweh fills the tabernacle"
+          ]
+        },
+        {
           "basis": "Exodus 13-18: from the sea to the mount of God",
           "events": [
             "Crossing the Red Sea",
@@ -5988,7 +6058,8 @@
               "title": "Covenant and dwelling",
               "events": [
                 "Ten Commandments Given",
-                "Tabernacle Built"
+                "Tabernacle Built",
+                "The glory of Yahweh fills the tabernacle"
               ]
             },
             {
@@ -6006,6 +6077,20 @@
         }
       ],
       "events": {
+        "The glory of Yahweh fills the tabernacle": {
+          "places": [
+            {
+              "label": "Mount Sinai",
+              "key": "siynay@Exo.3.1"
+            }
+          ],
+          "tracks": [
+            "Israel"
+          ],
+          "kinds": [
+            "sign"
+          ]
+        },
         "Crossing the Red Sea": {
           "tracks": [
             "Israel"
@@ -6810,6 +6895,14 @@
           ]
         },
         {
+          "basis": "1 Kings 6:38-8:11",
+          "events": [
+            "Construction of Solomon's Temple",
+            "The ark brought in; the glory of Yahweh fills the house",
+            "Death of Solomon"
+          ]
+        },
+        {
           "basis": "1 Samuel 9-31",
           "events": [
             "Saul anointed by Samuel",
@@ -6884,6 +6977,7 @@
                 "Death of David",
                 "Solomon's dream at Gibeon",
                 "Construction of Solomon's Temple",
+                "The ark brought in; the glory of Yahweh fills the house",
                 "Death of Solomon"
               ]
             }
@@ -6891,6 +6985,20 @@
         }
       ],
       "events": {
+        "The ark brought in; the glory of Yahweh fills the house": {
+          "tracks": [
+            "Solomon"
+          ],
+          "places": [
+            {
+              "label": "Mount Moriah: the temple",
+              "key": "moriyyaah@Gen.22.2"
+            }
+          ],
+          "kinds": [
+            "sign"
+          ]
+        },
         "Birth of Saul": {
           "kinds": [
             "birth"
@@ -8256,6 +8364,13 @@
           ]
         },
         {
+          "basis": "Ezekiel 10:18-19; 11:22-23: in Ezekiel's visions",
+          "events": [
+            "Prophecies of Ezekiel",
+            "The glory of Yahweh departs from the house"
+          ]
+        },
+        {
           "basis": "Obad.1.1: prophetic ministry, without an asserted order against the other prophets",
           "events": [
             "Prophecies of Obadiah"
@@ -8304,6 +8419,7 @@
                 "Prophecies of Habakkuk",
                 "Prophecies of Daniel",
                 "Prophecies of Ezekiel",
+                "The glory of Yahweh departs from the house",
                 "Prophecies of Obadiah",
                 "Prophecies of Haggai",
                 "Prophecies of Zechariah",
@@ -8314,6 +8430,19 @@
         }
       ],
       "events": {
+        "The glory of Yahweh departs from the house": {
+          "places": [
+            {
+              "key": "kkebaar@Ezk.1.1",
+              "label": "The river Chebar"
+            },
+            "tteel-2aabiyb@Ezk.3.15"
+          ],
+          "kinds": [
+            "prophecy",
+            "judgement"
+          ]
+        },
         "Prophecies of Elijah": {
           "kinds": [
             "prophecy"
