@@ -794,3 +794,15 @@ Salu, the sons of Gad, Zebulun and Dan who went down to Egypt and their
 clans, Gilead's sons and Zelophehad's daughters, Nobah, and the leaders
 chosen to divide the land (Numbers 34). With them every record named in
 Numbers is described.
+
+The rest of Jeremiah: the two Pashhurs, Zephaniah the second priest,
+Hananiah of Gibeon and the lying prophets in Babylon, Shemaiah the
+Nehelamite, the Rechabites and Jonadab their father, the officials who
+heard Jeremiah's scroll and Jehudi who read it to the king, those sent to
+seize Baruch and Jeremiah, the officials who had him imprisoned and thrown
+into the cistern, the captains who came to Gedaliah, and Jeremiah of Libnah.
+With them every record named in Jeremiah is described.
+
+Still as TIPNR has them: Jezaniah the son of Hoshaiah (Jeremiah 42:1) as
+Jaazaniah the son of the Maacathite (2 Kings 25:23), and Malchiah the
+father of Pashhur keeping "the king's son" of Jeremiah 38:6.
