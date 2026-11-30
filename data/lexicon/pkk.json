@@ -4,8 +4,8 @@
   "status": "draft",
   "created": "2026-11-30",
   "updated": "2026-11-30",
-  "gloss": "flask",
-  "summary": "A small container from which liquid can be poured. Samuel pours a flask of oil over Saul’s head when he anoints him.",
+  "gloss": "flask, trickle",
+  "summary": "A small container from which liquid can be poured. Samuel pours a flask of oil over Saul’s head when he anoints him. In the temple vision, פָּכָה describes the water trickling out beside the gate.",
   "words": [
     {
       "lemma": "פַּךְ",
@@ -31,6 +31,33 @@
             }
           ]
         }
+      ]
+    },
+    {
+      "lemma": "פָּכָה",
+      "pos": "verb",
+      "gloss": "trickle",
+      "stems": [
+        {
+          "stem": "piel",
+          "gloss": "trickle",
+          "senses": [
+            {
+              "id": "trickle",
+              "gloss": "trickle",
+              "definition": "To flow in a small stream. Water emerges beside the east-facing temple gate.",
+              "evidence": [
+                {
+                  "ref": "Ezk.47.2",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "bdb": [
+        "q.bj.ac"
       ]
     }
   ],

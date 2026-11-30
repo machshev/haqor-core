@@ -4,7 +4,7 @@
   "status": "draft",
   "created": "2026-11-30",
   "updated": "2026-11-30",
-  "gloss": "swaddling band",
+  "gloss": "swaddle, swaddling band, bandage",
   "summary": "A strip of cloth for wrapping an infant. Yahweh pictures the newborn sea wrapped in thick darkness.",
   "words": [
     {
@@ -27,6 +27,72 @@
             }
           ]
         }
+      ]
+    },
+    {
+      "lemma": "חָתַל",
+      "pos": "verb",
+      "gloss": "be swaddled",
+      "stems": [
+        {
+          "stem": "hophal",
+          "gloss": "be swaddled",
+          "senses": [
+            {
+              "id": "be-swaddled-hophal",
+              "gloss": "be swaddled",
+              "definition": "To be wrapped in cloth after birth. The abandoned newborn received none of this care.",
+              "evidence": [
+                {
+                  "ref": "Ezk.16.4",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "pual",
+          "gloss": "be swaddled",
+          "senses": [
+            {
+              "id": "be-swaddled-pual",
+              "gloss": "be swaddled",
+              "definition": "To be wrapped in cloth after birth. The abandoned newborn received none of this care.",
+              "evidence": [
+                {
+                  "ref": "Ezk.16.4",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "bdb": [
+        "h.ha.aa"
+      ]
+    },
+    {
+      "lemma": "חִתּוּל",
+      "pos": "noun",
+      "gloss": "bandage",
+      "gender": "m",
+      "senses": [
+        {
+          "id": "bandage",
+          "gloss": "bandage",
+          "definition": "A wrap used to bind an injured limb. Pharaoh’s broken arm receives no bandage to restore its strength.",
+          "evidence": [
+            {
+              "ref": "Ezk.30.21",
+              "role": "defining"
+            }
+          ]
+        }
+      ],
+      "bdb": [
+        "h.ha.ac"
       ]
     }
   ],

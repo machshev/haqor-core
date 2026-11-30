@@ -4,8 +4,8 @@
   "status": "draft",
   "created": "2026-11-29",
   "updated": "2026-11-30",
-  "gloss": "talebearer, slanderer",
-  "summary": "Someone who goes about spreading damaging reports. Israel is forbidden to go among its people in this capacity.",
+  "gloss": "talebearer, slanderer, merchandise, marketplace",
+  "summary": "Someone who goes about spreading damaging reports. Israel is forbidden to go among its people in this capacity. In the lament over Tyre, רְכֻלָּה is the merchandise and מַרְכֹּלֶת the market where merchants bring it.",
   "words": [
     {
       "lemma": "רָכִיל",
@@ -54,6 +54,62 @@
             }
           ]
         }
+      ]
+    },
+    {
+      "lemma": "רְכֻלָּה",
+      "pos": "noun",
+      "gloss": "merchandise",
+      "gender": "f",
+      "senses": [
+        {
+          "id": "merchandise",
+          "gloss": "merchandise",
+          "definition": "Goods bought and sold. The attackers who strip Tyre of wealth also plunder its merchandise.",
+          "evidence": [
+            {
+              "ref": "Ezk.26.12",
+              "role": "defining"
+            },
+            {
+              "ref": "Ezk.28.5",
+              "role": "example"
+            },
+            {
+              "ref": "Ezk.28.16",
+              "role": "example"
+            },
+            {
+              "ref": "Ezk.28.18",
+              "role": "example"
+            }
+          ]
+        }
+      ],
+      "bdb": [
+        "t.cs.ab"
+      ]
+    },
+    {
+      "lemma": "מַרְכֹּלֶת",
+      "pos": "noun",
+      "gloss": "marketplace",
+      "gender": "f",
+      "senses": [
+        {
+          "id": "marketplace",
+          "gloss": "marketplace",
+          "definition": "A place of trade. The merchants bring textiles and other wares to Tyre’s market.",
+          "evidence": [
+            {
+              "ref": "Ezk.27.24",
+              "role": "defining"
+            }
+          ]
+        }
+      ],
+      "bdb": [
+        "t.cs.ae"
       ]
     }
   ],

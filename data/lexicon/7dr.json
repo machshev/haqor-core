@@ -3,8 +3,8 @@
   "root": "חדר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
-  "gloss": "inner room",
+  "updated": "2026-11-30",
+  "gloss": "inner room, encircle",
   "summary": "A private chamber inside a house. Joseph withdraws into the room to weep away from his brothers.",
   "words": [
     {
@@ -27,6 +27,33 @@
       ],
       "bdb": [
         "h.av.ab"
+      ]
+    },
+    {
+      "lemma": "חָדַר",
+      "pos": "verb",
+      "gloss": "encircle",
+      "stems": [
+        {
+          "stem": "qal",
+          "gloss": "encircle",
+          "senses": [
+            {
+              "id": "encircle",
+              "gloss": "encircle",
+              "definition": "To close in around someone. The sword is pictured surrounding those it strikes.",
+              "evidence": [
+                {
+                  "ref": "Ezk.21.19",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "bdb": [
+        "h.av.aa"
       ]
     }
   ],

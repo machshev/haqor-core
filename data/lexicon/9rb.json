@@ -4,7 +4,7 @@
   "status": "draft",
   "created": "2026-11-29",
   "updated": "2026-11-30",
-  "gloss": "scar, scorching",
+  "gloss": "scorch, scar",
   "summary": "A mark left after a boil or burn. When the mark stays in place, the priest can recognize it as the trace of the earlier injury.",
   "words": [
     {
@@ -52,6 +52,33 @@
             }
           ]
         }
+      ]
+    },
+    {
+      "lemma": "צָרַב",
+      "pos": "verb",
+      "gloss": "be scorched",
+      "stems": [
+        {
+          "stem": "niphal",
+          "gloss": "be scorched",
+          "senses": [
+            {
+              "id": "be-scorched",
+              "gloss": "be scorched",
+              "definition": "To be singed by fire. The unquenchable blaze in the forest scorches faces from south to north.",
+              "evidence": [
+                {
+                  "ref": "Ezk.21.3",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "bdb": [
+        "r.ds.aa"
       ]
     }
   ],

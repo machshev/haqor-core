@@ -4,8 +4,8 @@
   "status": "draft",
   "created": "2026-11-29",
   "updated": "2026-11-30",
-  "gloss": "go about, whip, scourge, rowing",
-  "summary": "To move from place to place, as the people do while gathering manna. An instrument for striking. Joshua compares the nations that remain in the land to a whip against Israel’s sides.",
+  "gloss": "go about, scourge, despise, row",
+  "summary": "To move from place to place, as the people do while gathering manna. An instrument for striking. Joshua compares the nations that remain in the land to a whip against Israel’s sides. In the lament over Tyre the sailors row with oak oars. Elsewhere in Ezekiel the same spelling expresses contempt for another people.",
   "words": [
     {
       "lemma": "שׁוּט",
@@ -102,6 +102,147 @@
             }
           ]
         }
+      ]
+    },
+    {
+      "lemma": "שׁוּט",
+      "pos": "verb",
+      "gloss": "despise",
+      "summary": "How this use relates to the other words under the same root spelling is uncertain.",
+      "stems": [
+        {
+          "stem": "qal",
+          "gloss": "despise",
+          "senses": [
+            {
+              "id": "despise",
+              "gloss": "despise",
+              "definition": "To treat someone with scorn. Jerusalem becomes an object of reproach to the neighbors who despise her.",
+              "evidence": [
+                {
+                  "ref": "Ezk.16.57",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Ezk.28.24",
+                  "role": "example"
+                },
+                {
+                  "ref": "Ezk.28.26",
+                  "role": "example"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "bdb": [
+        "v.bt.aa"
+      ]
+    },
+    {
+      "lemma": "שְׁאָט",
+      "pos": "noun",
+      "gloss": "contempt",
+      "gender": "m",
+      "senses": [
+        {
+          "id": "contempt",
+          "gloss": "contempt",
+          "definition": "Scorn expressed toward another people. Ammon shows it in clapping and stamping at Israel’s distress.",
+          "evidence": [
+            {
+              "ref": "Ezk.25.6",
+              "role": "defining"
+            },
+            {
+              "ref": "Ezk.25.15",
+              "role": "example"
+            },
+            {
+              "ref": "Ezk.36.5",
+              "role": "example"
+            }
+          ]
+        }
+      ],
+      "bdb": [
+        "v.bt.ab"
+      ]
+    },
+    {
+      "lemma": "מִשּׁוֹט",
+      "pos": "noun",
+      "gloss": "oars",
+      "gender": "m",
+      "senses": [
+        {
+          "id": "oars",
+          "gloss": "oars",
+          "definition": "Implements for propelling a vessel, made for Tyre from the oaks of Bashan.",
+          "evidence": [
+            {
+              "ref": "Ezk.27.6",
+              "role": "defining"
+            }
+          ]
+        }
+      ],
+      "bdb": [
+        "v.bs.ag"
+      ]
+    },
+    {
+      "lemma": "שׁוּט",
+      "pos": "verb",
+      "gloss": "row",
+      "stems": [
+        {
+          "stem": "qal",
+          "gloss": "row",
+          "senses": [
+            {
+              "id": "row",
+              "gloss": "row",
+              "definition": "To propel a ship with oars. Men from Sidon and Arvad row for Tyre alongside her pilots.",
+              "evidence": [
+                {
+                  "ref": "Ezk.27.8",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Ezk.27.26",
+                  "role": "example"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "bdb": [
+        "v.bs.ae"
+      ]
+    },
+    {
+      "lemma": "מָשׁוֹט",
+      "pos": "noun",
+      "gloss": "oar",
+      "gender": "m",
+      "senses": [
+        {
+          "id": "oar",
+          "gloss": "oar",
+          "definition": "An implement a sailor grips to propel a ship. Those who grasp an oar leave their ships to stand on shore.",
+          "evidence": [
+            {
+              "ref": "Ezk.27.29",
+              "role": "defining"
+            }
+          ]
+        }
+      ],
+      "bdb": [
+        "v.bs.af"
       ]
     }
   ],
