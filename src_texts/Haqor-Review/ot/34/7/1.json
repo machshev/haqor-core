@@ -1,6 +1,39 @@
 {
   "book": 34,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "came",
+        "position": 0
+      },
+      {
+        "gloss": "The king",
+        "position": 1
+      },
+      {
+        "gloss": "and Haman",
+        "position": 2
+      },
+      {
+        "gloss": "to drink",
+        "position": 3
+      },
+      {
+        "gloss": "with",
+        "position": 4
+      },
+      {
+        "gloss": "Esther",
+        "position": 5
+      },
+      {
+        "gloss": "Queen",
+        "position": 6
+      }
+    ],
+    "translation": "[The king|1] [and Haman|2] [came|0] [to drink|3] [with|4] [Queen|6] [Esther|5]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "to come (in): come",
+        "gloss": "came",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqw3ms",
@@ -26,7 +59,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "The king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -44,7 +77,7 @@
           },
           "word": 0
         },
-        "gloss": "Haman",
+        "gloss": "and Haman",
         "language": "he",
         "lemma": "הָמָן",
         "morph": "HC/Np",
@@ -112,7 +145,7 @@
           "existing": "mlk",
           "word": 4
         },
-        "gloss": "queen",
+        "gloss": "Queen",
         "language": "he",
         "lemma": "מַלְכָּה",
         "morph": "HTd/Ncfsa",

@@ -1,6 +1,71 @@
 {
   "book": 34,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "said",
+        "position": 0
+      },
+      {
+        "gloss": "the king",
+        "position": 1
+      },
+      {
+        "gloss": "to Esther",
+        "position": 2
+      },
+      {
+        "gloss": "As they drank",
+        "position": 3
+      },
+      {
+        "gloss": "wine",
+        "position": 4
+      },
+      {
+        "gloss": "What",
+        "position": 5
+      },
+      {
+        "gloss": "is your petition",
+        "position": 6
+      },
+      {
+        "gloss": "It will be granted",
+        "position": 7
+      },
+      {
+        "gloss": "to you",
+        "position": 8
+      },
+      {
+        "gloss": "And what",
+        "position": 9
+      },
+      {
+        "gloss": "is your request",
+        "position": 10
+      },
+      {
+        "gloss": "Ask for up to",
+        "position": 11
+      },
+      {
+        "gloss": "half",
+        "position": 12
+      },
+      {
+        "gloss": "the kingdom",
+        "position": 13
+      },
+      {
+        "gloss": "and it will be done",
+        "position": 14
+      }
+    ],
+    "translation": "[As they drank|3] [wine|4], [the king|1] [said|0] [to Esther|2], “[What|5] [is your petition|6]? [It will be granted|7] [to you|8]. [And what|9] [is your request|10]? [Ask for up to|11] [half|12] [the kingdom|13], [and it will be done|14].”"
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -26,7 +91,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "the king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -44,7 +109,7 @@
           },
           "word": 0
         },
-        "gloss": "Esther",
+        "gloss": "to Esther",
         "language": "he",
         "lemma": "אֶסְתֵּר",
         "morph": "HR/Np",
@@ -61,7 +126,7 @@
           "existing": "xth",
           "word": 1
         },
-        "gloss": "feast",
+        "gloss": "As they drank",
         "language": "he",
         "lemma": "מִשְׁתֶּה",
         "morph": "HR/Ncmsc",
@@ -93,7 +158,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "what?",
+        "gloss": "What",
         "language": "he",
         "lemma": "מָה",
         "morph": "HTi",
@@ -109,7 +174,7 @@
           "existing": "x2l",
           "word": 2
         },
-        "gloss": "petition",
+        "gloss": "is your petition",
         "language": "he",
         "lemma": "שְׁאֵלָה",
         "morph": "HNcfsc/Sp2fs",
@@ -125,7 +190,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "to give: give",
+        "gloss": "It will be granted",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/VNj3ms",
@@ -141,7 +206,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "you",
+        "gloss": "to you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2fs",
@@ -157,7 +222,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "what?",
+        "gloss": "And what",
         "language": "he",
         "lemma": "מָה",
         "morph": "HC/Ti",
@@ -173,7 +238,7 @@
           "existing": "bqx",
           "word": 1
         },
-        "gloss": "request",
+        "gloss": "is your request",
         "language": "he",
         "lemma": "בַּקָּשָׁה",
         "morph": "HNcfsc/Sp2fs",
@@ -189,7 +254,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "till",
+        "gloss": "Ask for up to",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -221,7 +286,7 @@
           "existing": "mlk",
           "word": 3
         },
-        "gloss": "royalty",
+        "gloss": "the kingdom",
         "language": "he",
         "lemma": "מַלְכוּת",
         "morph": "HTd/Ncfsa",
@@ -237,7 +302,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to make: do",
+        "gloss": "and it will be done",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/VNj3fs",

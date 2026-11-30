@@ -1,6 +1,55 @@
 {
   "book": 34,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "went out",
+        "position": 0
+      },
+      {
+        "gloss": "Hathak",
+        "position": 1
+      },
+      {
+        "gloss": "to",
+        "position": 2
+      },
+      {
+        "gloss": "Mordecai",
+        "position": 3
+      },
+      {
+        "gloss": "to",
+        "position": 4
+      },
+      {
+        "gloss": "square",
+        "position": 5
+      },
+      {
+        "gloss": "the city",
+        "position": 6
+      },
+      {
+        "gloss": "that lay",
+        "position": 7
+      },
+      {
+        "gloss": "in front of",
+        "position": 8
+      },
+      {
+        "gloss": "gate",
+        "position": 9
+      },
+      {
+        "gloss": "the king’s",
+        "position": 10
+      }
+    ],
+    "translation": "[Hathak|1] [went out|0] [to|2] [Mordecai|3], [to|4] [the city|6] [square|5] [that lay|7] [in front of|8] [the king’s|10] [gate|9]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "to come out: come",
+        "gloss": "went out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HC/Vqw3ms",
@@ -28,7 +77,7 @@
           },
           "word": 0
         },
-        "gloss": "Hatach",
+        "gloss": "Hathak",
         "language": "he",
         "lemma": "הֲתָךְ",
         "morph": "HNp",
@@ -45,7 +94,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to(wards)",
+        "gloss": "to",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -78,7 +127,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to(wards)",
+        "gloss": "to",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -94,7 +143,7 @@
           "existing": "r7b",
           "word": 1
         },
-        "gloss": "street/plaza",
+        "gloss": "square",
         "language": "he",
         "lemma": "רְחוֹב",
         "morph": "HNcfsc",
@@ -110,7 +159,7 @@
           "existing": "3yr",
           "word": 0
         },
-        "gloss": "city",
+        "gloss": "the city",
         "language": "he",
         "lemma": "עִיר",
         "morph": "HTd/Ncfsa",
@@ -126,7 +175,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that lay",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -142,7 +191,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "face: before",
+        "gloss": "in front of",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc",
@@ -174,7 +223,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "the king’s",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",

@@ -1,6 +1,79 @@
 {
   "book": 34,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "said",
+        "position": 0
+      },
+      {
+        "gloss": "The king",
+        "position": 1
+      },
+      {
+        "gloss": "Send quickly",
+        "position": 2
+      },
+      {
+        "gloss": "for",
+        "position": 3
+      },
+      {
+        "gloss": "Haman",
+        "position": 4
+      },
+      {
+        "gloss": "so we can carry out",
+        "position": 5
+      },
+      {
+        "gloss": "the",
+        "position": 6
+      },
+      {
+        "gloss": "wish of",
+        "position": 7
+      },
+      {
+        "gloss": "Esther",
+        "position": 8
+      },
+      {
+        "gloss": "came",
+        "position": 9
+      },
+      {
+        "gloss": "The king",
+        "position": 10
+      },
+      {
+        "gloss": "and Haman",
+        "position": 11
+      },
+      {
+        "gloss": "to",
+        "position": 12
+      },
+      {
+        "gloss": "the banquet",
+        "position": 13
+      },
+      {
+        "gloss": "that",
+        "position": 14
+      },
+      {
+        "gloss": "had prepared",
+        "position": 15
+      },
+      {
+        "gloss": "Esther",
+        "position": 16
+      }
+    ],
+    "translation": "[The king|1] [said|0], “[Send quickly|2] [for|3] [Haman|4], [so we can carry out|5] [the|6] [wish of|7] [Esther|8].” [The king|10] [and Haman|11] [came|9] [to|12] [the banquet|13] [that|14] [Esther|16] [had prepared|15]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -26,7 +99,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "The king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -42,7 +115,7 @@
           "existing": "mhr",
           "word": 2
         },
-        "gloss": "to hasten",
+        "gloss": "Send quickly",
         "language": "he",
         "lemma": "מָהַר",
         "morph": "HVpv2mp",
@@ -58,7 +131,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "for",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -93,7 +166,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to make: do",
+        "gloss": "so we can carry out",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HR/Vqc",
@@ -109,7 +182,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "the",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -125,7 +198,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "word: speaking",
+        "gloss": "wish of",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmsc",
@@ -160,7 +233,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "to come (in): come",
+        "gloss": "came",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqw3ms",
@@ -176,7 +249,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "The king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -194,7 +267,7 @@
           },
           "word": 0
         },
-        "gloss": "Haman",
+        "gloss": "and Haman",
         "language": "he",
         "lemma": "הָמָן",
         "morph": "HC/Np",
@@ -211,7 +284,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to(wards)",
+        "gloss": "to",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -227,7 +300,7 @@
           "existing": "xth",
           "word": 1
         },
-        "gloss": "feast",
+        "gloss": "the banquet",
         "language": "he",
         "lemma": "מִשְׁתֶּה",
         "morph": "HTd/Ncmsa",
@@ -243,7 +316,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -259,7 +332,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to make",
+        "gloss": "had prepared",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp3fs",

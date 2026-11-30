@@ -1,6 +1,107 @@
 {
   "book": 34,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "said",
+        "position": 0
+      },
+      {
+        "gloss": "The king",
+        "position": 1
+      },
+      {
+        "gloss": "to Haman",
+        "position": 2
+      },
+      {
+        "gloss": "Hurry",
+        "position": 3
+      },
+      {
+        "gloss": "Take",
+        "position": 4
+      },
+      {
+        "gloss": "the",
+        "position": 5
+      },
+      {
+        "gloss": "robe",
+        "position": 6
+      },
+      {
+        "gloss": "and",
+        "position": 7
+      },
+      {
+        "gloss": "the horse",
+        "position": 8
+      },
+      {
+        "gloss": "just as",
+        "position": 9
+      },
+      {
+        "gloss": "you have said",
+        "position": 10
+      },
+      {
+        "gloss": "and do",
+        "position": 11
+      },
+      {
+        "gloss": "all this",
+        "position": 12
+      },
+      {
+        "gloss": "for Mordecai",
+        "position": 13
+      },
+      {
+        "gloss": "the Jew",
+        "position": 14
+      },
+      {
+        "gloss": "who sits",
+        "position": 15
+      },
+      {
+        "gloss": "at gate",
+        "position": 16
+      },
+      {
+        "gloss": "the king’s",
+        "position": 17
+      },
+      {
+        "gloss": "not",
+        "position": 18
+      },
+      {
+        "gloss": "Do leave out",
+        "position": 19
+      },
+      {
+        "gloss": "a word",
+        "position": 20
+      },
+      {
+        "gloss": "of all",
+        "position": 21
+      },
+      {
+        "gloss": "that",
+        "position": 22
+      },
+      {
+        "gloss": "you have said",
+        "position": 23
+      }
+    ],
+    "translation": "[The king|1] [said|0] [to Haman|2], “[Hurry|3]! [Take|4] [the|5] [robe|6] [and|7] [the horse|8], [just as|9] [you have said|10], [and do|11] [all this|12] [for Mordecai|13] [the Jew|14] [who sits|15] [at|16] [the king’s|17] [gate|16]. [Do|19] [not|18] [leave out|19] [a word|20] [of all|21] [that|22] [you have said|23].”"
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +111,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -26,7 +127,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "The king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -44,7 +145,7 @@
           },
           "word": 0
         },
-        "gloss": "Haman",
+        "gloss": "to Haman",
         "language": "he",
         "lemma": "הָמָן",
         "morph": "HR/Np",
@@ -61,7 +162,7 @@
           "existing": "mhr",
           "word": 2
         },
-        "gloss": "to hasten",
+        "gloss": "Hurry",
         "language": "he",
         "lemma": "מָהַר",
         "morph": "HVpv2ms",
@@ -77,7 +178,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "to take: take",
+        "gloss": "Take",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVqv2ms",
@@ -93,7 +194,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "the",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -109,7 +210,7 @@
           "existing": "lbx",
           "word": 1
         },
-        "gloss": "clothing",
+        "gloss": "robe",
         "language": "he",
         "lemma": "לְבוּשׁ",
         "morph": "HTd/Ncmsa",
@@ -125,7 +226,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -141,7 +242,7 @@
           "existing": "sws",
           "word": 0
         },
-        "gloss": "horse",
+        "gloss": "the horse",
         "language": "he",
         "lemma": "סוּס",
         "morph": "HTd/Ncmsa",
@@ -157,7 +258,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "as which",
+        "gloss": "just as",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HR/Tr",
@@ -173,7 +274,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "to speak: speak",
+        "gloss": "you have said",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpp2ms",
@@ -189,7 +290,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to make: do",
+        "gloss": "and do",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqv2ms",
@@ -205,7 +306,7 @@
           "existing": "kwn",
           "word": 0
         },
-        "gloss": "so",
+        "gloss": "all this",
         "language": "he",
         "lemma": "כֵּן",
         "morph": "HD",
@@ -221,7 +322,7 @@
           "existing": "maoreddeaokay",
           "word": 0
         },
-        "gloss": "Mordecai",
+        "gloss": "for Mordecai",
         "language": "he",
         "lemma": "מׇרְדֳּכַי",
         "morph": "HR/Np",
@@ -238,7 +339,7 @@
           "existing": "ydh",
           "word": 7
         },
-        "gloss": "Jew",
+        "gloss": "the Jew",
         "language": "he",
         "lemma": "יְהוּדִי",
         "morph": "HTd/Ngmsa",
@@ -254,7 +355,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "to dwell",
+        "gloss": "who sits",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HTd/Vqrmsa",
@@ -270,7 +371,7 @@
           "existing": "x3r",
           "word": 0
         },
-        "gloss": "gate",
+        "gloss": "at gate",
         "language": "he",
         "lemma": "שַׁעַר",
         "morph": "HR/Ncmsc",
@@ -286,7 +387,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "the king’s",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -318,7 +419,7 @@
           "existing": "npl",
           "word": 0
         },
-        "gloss": "to fall: fall",
+        "gloss": "Do leave out",
         "language": "he",
         "lemma": "נָפַל",
         "morph": "HVhj2ms",
@@ -334,7 +435,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "word: thing",
+        "gloss": "a word",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmsa",
@@ -350,7 +451,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "of all",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsa",
@@ -366,7 +467,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -382,7 +483,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "to speak: speak",
+        "gloss": "you have said",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpp2ms",

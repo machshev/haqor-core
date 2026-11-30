@@ -1,6 +1,79 @@
 {
   "book": 34,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "summoned",
+        "position": 0
+      },
+      {
+        "gloss": "Esther",
+        "position": 1
+      },
+      {
+        "gloss": "Hathak",
+        "position": 2
+      },
+      {
+        "gloss": "one of eunuchs",
+        "position": 3
+      },
+      {
+        "gloss": "the king’s",
+        "position": 4
+      },
+      {
+        "gloss": "whom",
+        "position": 5
+      },
+      {
+        "gloss": "he had appointed",
+        "position": 6
+      },
+      {
+        "gloss": "to attend her",
+        "position": 7
+      },
+      {
+        "gloss": "She instructed him",
+        "position": 8
+      },
+      {
+        "gloss": "from",
+        "position": 9
+      },
+      {
+        "gloss": "Mordecai",
+        "position": 10
+      },
+      {
+        "gloss": "to find out",
+        "position": 11
+      },
+      {
+        "gloss": "what",
+        "position": 12
+      },
+      {
+        "gloss": "was happening",
+        "position": 13
+      },
+      {
+        "gloss": "and for",
+        "position": 14
+      },
+      {
+        "gloss": "what reason",
+        "position": 15
+      },
+      {
+        "gloss": "this was happening",
+        "position": 16
+      }
+    ],
+    "translation": "[Esther|1] [summoned|0] [Hathak|2], [one of|3] [the king’s|4] [eunuchs|3] [whom|5] [he had appointed|6] [to attend her|7]. [She instructed him|8] [to find out|11] [from|9] [Mordecai|10] [what|12] [was happening|13] [and for|14] [what reason|15] [this was happening|16]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "to call: call to",
+        "gloss": "summoned",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HC/Vqw3fs",
@@ -47,7 +120,7 @@
           },
           "word": 0
         },
-        "gloss": "Hatach",
+        "gloss": "Hathak",
         "language": "he",
         "lemma": "הֲתָךְ",
         "morph": "HR/Np",
@@ -64,7 +137,7 @@
           "existing": "srys",
           "word": 0
         },
-        "gloss": "eunuch",
+        "gloss": "one of eunuchs",
         "language": "he",
         "lemma": "סָרִיס",
         "morph": "HR/Ncmpc",
@@ -80,7 +153,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "the king’s",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -96,7 +169,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "whom",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -112,7 +185,7 @@
           "existing": "3md",
           "word": 0
         },
-        "gloss": "to stand: appoint",
+        "gloss": "he had appointed",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HVhp3ms",
@@ -128,7 +201,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "face: before",
+        "gloss": "to attend her",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc/Sp3fs",
@@ -144,7 +217,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "to command",
+        "gloss": "She instructed him",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HC/Vpw3fs/Sp3ms",
@@ -160,7 +233,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "from",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -193,7 +266,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "to know",
+        "gloss": "to find out",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HR/Vqc",
@@ -209,7 +282,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "what?",
+        "gloss": "what",
         "language": "he",
         "lemma": "מָה",
         "morph": "HTi",
@@ -225,7 +298,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "was happening",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HPdxms",
@@ -241,7 +314,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "and for",
         "language": "he",
         "lemma": "עַל",
         "morph": "HC/R",
@@ -257,7 +330,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "what?",
+        "gloss": "what reason",
         "language": "he",
         "lemma": "מָה",
         "morph": "HTi",
@@ -273,7 +346,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "this was happening",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HPdxms",

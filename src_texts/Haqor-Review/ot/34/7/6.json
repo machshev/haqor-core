@@ -1,6 +1,63 @@
 {
   "book": 34,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "said",
+        "position": 0
+      },
+      {
+        "gloss": "Esther",
+        "position": 1
+      },
+      {
+        "gloss": "The man is",
+        "position": 2
+      },
+      {
+        "gloss": "an adversary",
+        "position": 3
+      },
+      {
+        "gloss": "and an enemy",
+        "position": 4
+      },
+      {
+        "gloss": "Haman",
+        "position": 5
+      },
+      {
+        "gloss": "wicked",
+        "position": 6
+      },
+      {
+        "gloss": "this",
+        "position": 7
+      },
+      {
+        "gloss": "Haman",
+        "position": 8
+      },
+      {
+        "gloss": "was terrified",
+        "position": 9
+      },
+      {
+        "gloss": "in the presence of",
+        "position": 10
+      },
+      {
+        "gloss": "the king",
+        "position": 11
+      },
+      {
+        "gloss": "and queen",
+        "position": 12
+      }
+    ],
+    "translation": "[Esther|1] [said|0], “[The man is|2] [an adversary|3] [and an enemy|4]—[this|7] [wicked|6] [Haman|5]!” [Haman|8] [was terrified|9] [in the presence of|10] [the king|11] [and queen|12]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3fs",
@@ -45,7 +102,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "man",
+        "gloss": "The man is",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -61,7 +118,7 @@
           "existing": "9rr",
           "word": 0
         },
-        "gloss": "enemy",
+        "gloss": "an adversary",
         "language": "he",
         "lemma": "צַר",
         "morph": "HNcmsa",
@@ -77,7 +134,7 @@
           "existing": "2yb",
           "word": 0
         },
-        "gloss": "enemy",
+        "gloss": "and an enemy",
         "language": "he",
         "lemma": "אָיַב",
         "morph": "HC/Vqrmsa",
@@ -112,7 +169,7 @@
           "existing": "r33",
           "word": 0
         },
-        "gloss": "bad: evil",
+        "gloss": "wicked",
         "language": "he",
         "lemma": "רַע",
         "morph": "HTd/Aamsa",
@@ -163,7 +220,7 @@
           "existing": "b3t",
           "word": 0
         },
-        "gloss": "to terrify",
+        "gloss": "was terrified",
         "language": "he",
         "lemma": "בָּעַת",
         "morph": "HVNp3ms",
@@ -179,7 +236,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "face: before",
+        "gloss": "in the presence of",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/R/Ncbpc",
@@ -195,7 +252,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "the king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -211,7 +268,7 @@
           "existing": "mlk",
           "word": 4
         },
-        "gloss": "queen",
+        "gloss": "and queen",
         "language": "he",
         "lemma": "מַלְכָּה",
         "morph": "HC/Td/Ncfsa",

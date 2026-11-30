@@ -1,6 +1,31 @@
 {
   "book": 34,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In reply",
+        "position": 0
+      },
+      {
+        "gloss": "Esther",
+        "position": 1
+      },
+      {
+        "gloss": "said",
+        "position": 2
+      },
+      {
+        "gloss": "My petition",
+        "position": 3
+      },
+      {
+        "gloss": "and my request are these",
+        "position": 4
+      }
+    ],
+    "translation": "[In reply|0], [Esther|1] [said|2], “[My petition|3] [and my request are these|4]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +35,7 @@
           "existing": "3nh",
           "word": 4
         },
-        "gloss": "to answer",
+        "gloss": "In reply",
         "language": "he",
         "lemma": "עָנָה",
         "morph": "HC/Vqw3fs",
@@ -45,7 +70,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3fs",
@@ -61,7 +86,7 @@
           "existing": "x2l",
           "word": 2
         },
-        "gloss": "petition",
+        "gloss": "My petition",
         "language": "he",
         "lemma": "שְׁאֵלָה",
         "morph": "HNcfsc/Sp1cs",
@@ -77,7 +102,7 @@
           "existing": "bqx",
           "word": 1
         },
-        "gloss": "request",
+        "gloss": "and my request are these",
         "language": "he",
         "lemma": "בַּקָּשָׁה",
         "morph": "HC/Ncfsc/Sp1cs",

@@ -1,6 +1,103 @@
 {
   "book": 34,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The king",
+        "position": 0
+      },
+      {
+        "gloss": "rose and went",
+        "position": 1
+      },
+      {
+        "gloss": "in a rage",
+        "position": 2
+      },
+      {
+        "gloss": "from the banquet",
+        "position": 3
+      },
+      {
+        "gloss": "wine",
+        "position": 4
+      },
+      {
+        "gloss": "to",
+        "position": 5
+      },
+      {
+        "gloss": "garden",
+        "position": 6
+      },
+      {
+        "gloss": "the palace",
+        "position": 7
+      },
+      {
+        "gloss": "Haman",
+        "position": 8
+      },
+      {
+        "gloss": "stayed behind",
+        "position": 9
+      },
+      {
+        "gloss": "to plead",
+        "position": 10
+      },
+      {
+        "gloss": "for",
+        "position": 11
+      },
+      {
+        "gloss": "his life",
+        "position": 12
+      },
+      {
+        "gloss": "with Esther",
+        "position": 13
+      },
+      {
+        "gloss": "Queen",
+        "position": 14
+      },
+      {
+        "gloss": "for",
+        "position": 15
+      },
+      {
+        "gloss": "he saw",
+        "position": 16
+      },
+      {
+        "gloss": "that",
+        "position": 17
+      },
+      {
+        "gloss": "was in store",
+        "position": 18
+      },
+      {
+        "gloss": "for him",
+        "position": 19
+      },
+      {
+        "gloss": "disaster",
+        "position": 20
+      },
+      {
+        "gloss": "at the hands of",
+        "position": 21
+      },
+      {
+        "gloss": "the king",
+        "position": 22
+      }
+    ],
+    "translation": "[The king|0] [rose|1] [in a rage|2] [from the|3] [wine|4] [banquet|3] [and went|1] [to|5] [the palace|7] [garden|6]. [Haman|8] [stayed behind|9] [to plead|10] [for|11] [his life|12] [with|13] [Queen|14] [Esther|13], [for|15] [he saw|16] [that|17] [disaster|20] [was in store|18] [for him|19] [at the hands of|21] [the king|22]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "The king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HC/Td/Ncmsa",
@@ -26,7 +123,7 @@
           "existing": "qwm",
           "word": 0
         },
-        "gloss": "to arise: rise",
+        "gloss": "rose and went",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HVqp3ms",
@@ -42,7 +139,7 @@
           "existing": "y7m",
           "word": 0
         },
-        "gloss": "rage",
+        "gloss": "in a rage",
         "language": "he",
         "lemma": "חֵמָה",
         "morph": "HR/Ncfsc/Sp3ms",
@@ -58,7 +155,7 @@
           "existing": "xth",
           "word": 1
         },
-        "gloss": "feast",
+        "gloss": "from the banquet",
         "language": "he",
         "lemma": "מִשְׁתֶּה",
         "morph": "HR/Ncmsc",
@@ -90,7 +187,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to(wards)",
+        "gloss": "to",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -122,7 +219,7 @@
           "existing": "byt",
           "word": 4
         },
-        "gloss": "palace",
+        "gloss": "the palace",
         "language": "he",
         "lemma": "בִּיתָן",
         "morph": "HTd/Ncmsa",
@@ -157,7 +254,7 @@
           "existing": "3md",
           "word": 0
         },
-        "gloss": "to stand: stand",
+        "gloss": "stayed behind",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HVqp3ms",
@@ -173,7 +270,7 @@
           "existing": "bqx",
           "word": 0
         },
-        "gloss": "to seek",
+        "gloss": "to plead",
         "language": "he",
         "lemma": "בָּקַשׁ",
         "morph": "HR/Vpc",
@@ -189,7 +286,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "for",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -205,7 +302,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "soul: life",
+        "gloss": "his life",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsc/Sp3ms",
@@ -223,7 +320,7 @@
           },
           "word": 0
         },
-        "gloss": "Esther",
+        "gloss": "with Esther",
         "language": "he",
         "lemma": "אֶסְתֵּר",
         "morph": "HR/Np",
@@ -240,7 +337,7 @@
           "existing": "mlk",
           "word": 4
         },
-        "gloss": "queen",
+        "gloss": "Queen",
         "language": "he",
         "lemma": "מַלְכָּה",
         "morph": "HTd/Ncfsa",
@@ -272,7 +369,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "to see: see",
+        "gloss": "he saw",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HVqp3ms",
@@ -288,7 +385,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "that",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -304,7 +401,7 @@
           "existing": "klh",
           "word": 1
         },
-        "gloss": "to end: decides",
+        "gloss": "was in store",
         "language": "he",
         "lemma": "כָּלָה",
         "morph": "HVqp3fs",
@@ -320,7 +417,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to(wards)",
+        "gloss": "for him",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR/Sp3ms",
@@ -336,7 +433,7 @@
           "existing": "r33",
           "word": 2
         },
-        "gloss": "distress: harm",
+        "gloss": "disaster",
         "language": "he",
         "lemma": "רָעָה",
         "morph": "HTd/Ncfsa",
@@ -352,7 +449,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "with",
+        "gloss": "at the hands of",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR/R",
@@ -368,7 +465,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "the king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
