@@ -840,3 +840,8 @@ sons).
 - The Medes and Media (מָדַי: 2 Kings 17:6, Daniel 5:28 and the rest) are
   retagged from **Medan** the son of Keturah (מְדָן) to Media, and Nodab
   (1 Chronicles 5:19) from **Kedemah**, whose name stands next to it.
+
+Then those of the rest of the Old Testament: Moses' and Aaron's houses,
+the judges and their fathers, Samuel's, Saul's and David's households, the
+kings' mothers, the house of Elimelech, David's line after the exile in
+1 Chronicles 3, and Rehoboam's and Jehoshaphat's sons.

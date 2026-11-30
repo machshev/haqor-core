@@ -480,7 +480,15 @@
       ]
     },
 
-    { "key": "na3eamaah@1Ki.14.21", "name": "Naamah", "description": "Ammonite wife of Solomon; mother of King Rehoboam" },
+    {
+      "key": "na3eamaah@1Ki.14.21",
+      "name": "Naamah",
+      "description": "Ammonite wife of Solomon; mother of King Rehoboam",
+      "summary": [
+        "The Ammonite, mother of Rehoboam, who was forty-one when he began to reign (1 Kings 14:21, 31; 2 Chronicles 12:13).",
+        "Rehoboam was Solomon's son (1 Kings 11:43), so she was one of Solomon's wives, of the Ammonite women he loved (1 Kings 11:1)."
+      ]
+    },
     {
       "key": "3iyraad@Gen.4.18",
       "name": "Irad",
@@ -1600,14 +1608,97 @@
       "unlink": [["mother", "naa7aax@2Sa.17.25"], ["sibling", "2eabiygayil@2Sa.17.25"]],
       "link": [["sibling", "2eabiygayil@2Sa.17.25", ""]]
     },
-    { "key": "2eaeliy2aab@1Sa.16.6", "name": "Eliab", "description": "Firstborn of Jesse, eldest brother of David", "unlink": [["mother", "naa7aax@2Sa.17.25"], ["sibling", "2eabiygayil@2Sa.17.25"]], "link": [["sibling", "2eabiygayil@2Sa.17.25", ""]] },
-    { "key": "2eabiynaadaab@1Sa.16.8", "name": "Abinadab", "description": "Second son of Jesse, brother of David", "unlink": [["mother", "naa7aax@2Sa.17.25"], ["sibling", "2eabiygayil@2Sa.17.25"]], "link": [["sibling", "2eabiygayil@2Sa.17.25", ""]] },
-    { "key": "xime3aah@1Sa.16.9", "name": "Shimeah", "names": [{"name": "Shammah", "kind": "also", "note": "1 Samuel 16:9; 17:13"}, {"name": "Shimea", "kind": "spelling", "note": "1 Chronicles 2:13"}, {"name": "Shimei", "kind": "spelling", "note": "2 Samuel 21:21"}], "description": "Third son of Jesse, brother of David; also called Shammah and Shimea", "unlink": [["mother", "naa7aax@2Sa.17.25"], ["sibling", "2eabiygayil@2Sa.17.25"]], "link": [["sibling", "2eabiygayil@2Sa.17.25", ""]] },
-    { "key": "netane2eel@1Ch.2.14", "name": "Nethanel", "description": "Fourth son of Jesse, brother of David", "unlink": [["mother", "naa7aax@2Sa.17.25"], ["sibling", "2eabiygayil@2Sa.17.25"]], "link": [["sibling", "2eabiygayil@2Sa.17.25", ""]] },
-    { "key": "radday@1Ch.2.14", "name": "Raddai", "description": "Fifth son of Jesse, brother of David", "unlink": [["mother", "naa7aax@2Sa.17.25"], ["sibling", "2eabiygayil@2Sa.17.25"]], "link": [["sibling", "2eabiygayil@2Sa.17.25", ""]] },
-    { "key": "2o9aem@1Ch.2.15", "name": "Ozem", "description": "Sixth son of Jesse, brother of David", "unlink": [["mother", "naa7aax@2Sa.17.25"], ["sibling", "2eabiygayil@2Sa.17.25"]], "link": [["sibling", "2eabiygayil@2Sa.17.25", ""]] },
-    { "key": "2eaeliyhww@1Ch.27.18", "name": "Elihu", "description": "One of David's brothers, chief officer over the tribe of Judah", "unlink": [["mother", "naa7aax@2Sa.17.25"], ["sibling", "2eabiygayil@2Sa.17.25"]], "link": [["sibling", "2eabiygayil@2Sa.17.25", ""]] },
-    { "key": "9erwwyaah@1Sa.26.6", "name": "Zeruiah", "description": "Sister of David; mother of Abishai, Joab and Asahel", "unlink": [["mother", "naa7aax@2Sa.17.25"], ["sibling", "2eabiygayil@2Sa.17.25"], ["partner", "husband-of-zeruiah@1Sa.26.6"]], "link": [["sibling", "2eabiygayil@2Sa.17.25", ""]] },
+    {
+      "key": "2eaeliy2aab@1Sa.16.6",
+      "name": "Eliab",
+      "description": "Firstborn of Jesse, eldest brother of David",
+      "summary": [
+        "Firstborn of Jesse, David's eldest brother (1 Samuel 16:6; 17:13; 1 Chronicles 2:13).",
+        "When Samuel saw him he thought, \"Surely Yahweh's anointed is before him\", but Yahweh said, \"Do not look on his appearance... Yahweh looks on the heart\" (1 Samuel 16:6-7).",
+        "He went with Saul to war against Goliath and burned with anger at David: \"I know your presumption and the evil of your heart\" (1 Samuel 17:13, 28).",
+        "His daughter Abihail was the mother of Rehoboam's wife Mahalath (2 Chronicles 11:18)."
+      ],
+      "unlink": [["mother", "naa7aax@2Sa.17.25"], ["sibling", "2eabiygayil@2Sa.17.25"]],
+      "link": [["sibling", "2eabiygayil@2Sa.17.25", ""]]
+    },
+    {
+      "key": "2eabiynaadaab@1Sa.16.8",
+      "name": "Abinadab",
+      "description": "Second son of Jesse, brother of David",
+      "summary": [
+        "Second son of Jesse, brother of David (1 Samuel 16:8; 1 Chronicles 2:13).",
+        "Jesse made him pass before Samuel, but Yahweh had not chosen him (1 Samuel 16:8). He went to war with Saul against Goliath (1 Samuel 17:13)."
+      ],
+      "unlink": [["mother", "naa7aax@2Sa.17.25"], ["sibling", "2eabiygayil@2Sa.17.25"]],
+      "link": [["sibling", "2eabiygayil@2Sa.17.25", ""]]
+    },
+    {
+      "key": "xime3aah@1Sa.16.9",
+      "name": "Shimeah",
+      "names": [{"name": "Shammah", "kind": "also", "note": "1 Samuel 16:9; 17:13"}, {"name": "Shimea", "kind": "spelling", "note": "1 Chronicles 2:13"}, {"name": "Shimei", "kind": "spelling", "note": "2 Samuel 21:21"}],
+      "description": "Third son of Jesse, brother of David; also called Shammah and Shimea",
+      "summary": [
+        "Third son of Jesse, brother of David; called Shammah, Shimea and Shimei (1 Samuel 16:9; 17:13; 1 Chronicles 2:13).",
+        "He passed before Samuel, but Yahweh had not chosen him; he went to war with Saul (1 Samuel 16:9; 17:13).",
+        "Father of Jonadab, Amnon's crafty friend, and of Jonathan, who killed a giant of Gath with six fingers on each hand (2 Samuel 13:3, 32; 21:21; 1 Chronicles 20:7)."
+      ],
+      "unlink": [["mother", "naa7aax@2Sa.17.25"], ["sibling", "2eabiygayil@2Sa.17.25"]],
+      "link": [["sibling", "2eabiygayil@2Sa.17.25", ""]]
+    },
+    {
+      "key": "netane2eel@1Ch.2.14",
+      "name": "Nethanel",
+      "description": "Fourth son of Jesse, brother of David",
+      "summary": [
+        "Fourth son of Jesse, David's brother (1 Chronicles 2:14)."
+      ],
+      "unlink": [["mother", "naa7aax@2Sa.17.25"], ["sibling", "2eabiygayil@2Sa.17.25"]],
+      "link": [["sibling", "2eabiygayil@2Sa.17.25", ""]]
+    },
+    {
+      "key": "radday@1Ch.2.14",
+      "name": "Raddai",
+      "description": "Fifth son of Jesse, brother of David",
+      "summary": [
+        "Fifth son of Jesse, David's brother (1 Chronicles 2:14)."
+      ],
+      "unlink": [["mother", "naa7aax@2Sa.17.25"], ["sibling", "2eabiygayil@2Sa.17.25"]],
+      "link": [["sibling", "2eabiygayil@2Sa.17.25", ""]]
+    },
+    {
+      "key": "2o9aem@1Ch.2.15",
+      "name": "Ozem",
+      "description": "Sixth son of Jesse, brother of David",
+      "summary": [
+        "Sixth son of Jesse; David was the seventh (1 Chronicles 2:15).",
+        "Chronicles names seven sons of Jesse; Samuel says he had eight, David the youngest (1 Samuel 16:10-11; 17:12)."
+      ],
+      "unlink": [["mother", "naa7aax@2Sa.17.25"], ["sibling", "2eabiygayil@2Sa.17.25"]],
+      "link": [["sibling", "2eabiygayil@2Sa.17.25", ""]]
+    },
+    {
+      "key": "2eaeliyhww@1Ch.27.18",
+      "name": "Elihu",
+      "description": "One of David's brothers, chief officer over the tribe of Judah",
+      "summary": [
+        "\"Of the brothers of David\", the chief officer over the tribe of Judah in David's list of tribal leaders (1 Chronicles 27:18).",
+        "No son of Jesse is named Elihu elsewhere; the text does not say which brother this is, or whether \"brothers\" means kinsmen."
+      ],
+      "unlink": [["mother", "naa7aax@2Sa.17.25"], ["sibling", "2eabiygayil@2Sa.17.25"]],
+      "link": [["sibling", "2eabiygayil@2Sa.17.25", ""]]
+    },
+    {
+      "key": "9erwwyaah@1Sa.26.6",
+      "name": "Zeruiah",
+      "description": "Sister of David; mother of Abishai, Joab and Asahel",
+      "summary": [
+        "Sister of David, with Abigail (1 Chronicles 2:16).",
+        "Mother of Abishai, Joab and Asahel, who are named as \"the sons of Zeruiah\" throughout (1 Samuel 26:6; 2 Samuel 2:18; 1 Chronicles 2:16).",
+        "\"These men, the sons of Zeruiah, are too hard for me,\" said David (2 Samuel 3:39; 16:10; 19:22)."
+      ],
+      "unlink": [["mother", "naa7aax@2Sa.17.25"], ["sibling", "2eabiygayil@2Sa.17.25"], ["partner", "husband-of-zeruiah@1Sa.26.6"]],
+      "link": [["sibling", "2eabiygayil@2Sa.17.25", ""]]
+    },
 
     {
       "key": "zimeraan@Gen.25.2",
@@ -2221,7 +2312,15 @@
       ]
     },
 
-    { "key": "bbat-xww3a@Gen.38.2", "name": "Bath-shua", "description": "Daughter of Shua the Canaanite; wife of Judah, mother of Er, Onan and Shelah" },
+    {
+      "key": "bbat-xww3a@Gen.38.2",
+      "name": "Bath-shua",
+      "description": "Daughter of Shua the Canaanite; wife of Judah, mother of Er, Onan and Shelah",
+      "summary": [
+        "\"The daughter of Shua the Canaanite\", whom Judah saw at Adullam and took (Genesis 38:2; 1 Chronicles 2:3).",
+        "She bore him Er, Onan and Shelah (Genesis 38:3-5; 1 Chronicles 2:3). She died, and Judah was comforted (Genesis 38:12)."
+      ]
+    },
     {
       "key": "3eer@Gen.38.3",
       "name": "Er",
@@ -2270,24 +2369,181 @@
         "Father of the Hezronite clan of Reuben (Numbers 26:6). Hezron son of Perez of Judah is another (Genesis 46:12)."
       ]
     },
-    { "key": "yera7eme2eel@1Sa.27.10", "name": "Jerahmeel", "description": "Firstborn of Hezron, of Judah; father of the Jerahmeelites", "unlink": [["partner", "a-wife-of-jerahmeel@1Ch.2.26"], ["mother", "a-wife-of-hezron@1Ch.2.9"]] },
-    { "key": "kkaaleeb@1Ch.2.9", "name": "Caleb", "names": [{"name": "Chelubai", "kind": "spelling", "note": "1 Chronicles 2:9 names Hezron's sons Jerahmeel, Ram and Chelubai; 2:18 goes on with \"Caleb the son of Hezron\""}, {"name": "Carmi", "kind": "perhaps", "note": "1 Chronicles 4:1 lists Perez, Hezron, Carmi, Hur and Shobal, a line of descent in which Carmi stands where chapter 2 has Caleb, the father of Hur (2:19). Elsewhere Carmi is the father of Achan (Joshua 7:1)"}], "description": "Son of Hezron, brother of Ram; also called Chelubai", "note": "TIPNR gave him a mother it inferred, who is dropped, and made him the father of the sons of Jahdai (1 Chronicles 2:47), whom the verse does not join to him; those links are marked uncertain.", "unlink": [["mother", "a-wife-of-hezron@1Ch.2.9"], ["child", "raegaem@1Ch.2.47"], ["child", "ywotaam@1Ch.2.47"], ["child", "ggeeyxaan@1Ch.2.47"], ["child", "ppaelae6@1Ch.2.47"], ["child", "3eeypaah@1Ch.2.47"], ["child", "xa3ap@1Ch.2.47"]], "link": [["child", "raegaem@1Ch.2.47", "?"], ["child", "ywotaam@1Ch.2.47", "?"], ["child", "ggeeyxaan@1Ch.2.47", "?"], ["child", "ppaelae6@1Ch.2.47", "?"], ["child", "3eeypaah@1Ch.2.47", "?"], ["child", "xa3ap@1Ch.2.47", "?"]] },
-    { "key": "cegwwb@1Ch.2.21", "name": "Segub", "description": "Son of Hezron by the daughter of Machir; father of Jair" },
-    { "key": "2axe7wwr@1Ch.2.24", "name": "Ashhur", "description": "Son of Hezron by Abijah, born after his father's death; father of Tekoa" },
-    { "key": "2eabiyyaah@1Ch.2.24", "name": "Abiah", "names": [{"name": "Abijah", "kind": "spelling", "note": "1 Chronicles 2:24"}], "description": "Abijah, wife of Hezron; mother of Ashhur" },
-    { "key": "raam@1Ch.2.25", "name": "Ram", "description": "Firstborn of Jerahmeel, grandson of Hezron", "unlink": [["mother", "a-wife-of-jerahmeel@1Ch.2.26"]] },
-    { "key": "2eaeliyxaeba3@Exo.6.23", "name": "Elisheba", "description": "Daughter of Amminadab, sister of Nahshon; wife of Aaron" },
-    { "key": "calemaa2@1Ch.2.51", "name": "Salma", "description": "Of Caleb's line through Hur; called the father of Bethlehem", "unlink": [["child", "2eaeliymaelaeke@Rut.1.2"]] },
+    {
+      "key": "yera7eme2eel@1Sa.27.10",
+      "name": "Jerahmeel",
+      "description": "Firstborn of Hezron, of Judah; father of the Jerahmeelites",
+      "summary": [
+        "Firstborn of Hezron, grandson of Perez, of Judah (1 Chronicles 2:9, 25).",
+        "Father of Ram, Bunah, Oren, Ozem and Ahijah, and by his second wife Atarah of Onam (1 Chronicles 2:25-27).",
+        "The Jerahmeelites lived in the Negeb of Judah; David told Achish he had raided against them, and sent them spoil from Ziklag (1 Samuel 27:10; 30:29)."
+      ],
+      "unlink": [["partner", "a-wife-of-jerahmeel@1Ch.2.26"], ["mother", "a-wife-of-hezron@1Ch.2.9"]]
+    },
+    {
+      "key": "kkaaleeb@1Ch.2.9",
+      "name": "Caleb",
+      "names": [{"name": "Chelubai", "kind": "spelling", "note": "1 Chronicles 2:9 names Hezron's sons Jerahmeel, Ram and Chelubai; 2:18 goes on with \"Caleb the son of Hezron\""}, {"name": "Carmi", "kind": "perhaps", "note": "1 Chronicles 4:1 lists Perez, Hezron, Carmi, Hur and Shobal, a line of descent in which Carmi stands where chapter 2 has Caleb, the father of Hur (2:19). Elsewhere Carmi is the father of Achan (Joshua 7:1)"}],
+      "description": "Son of Hezron, brother of Ram; also called Chelubai",
+      "summary": [
+        "Son of Hezron, grandson of Perez, of Judah; called Chelubai and Caleb (1 Chronicles 2:9, 18).",
+        "By Azubah and Jerioth he fathered Jesher, Shobab and Ardon; when Azubah died he took Ephrath, who bore Hur, the grandfather of Bezalel (1 Chronicles 2:18-20).",
+        "By Ephah and Maacah, his concubines, he had more sons; his line through Hur's son Shobal and through Salma and Hareph founded Kiriath-jearim, Bethlehem and Beth-gader (1 Chronicles 2:42-55).",
+        "Caleb the son of Jephunneh, the spy, is another (Numbers 13:6)."
+      ],
+      "note": "TIPNR gave him a mother it inferred, who is dropped, and made him the father of the sons of Jahdai (1 Chronicles 2:47), whom the verse does not join to him; those links are marked uncertain.",
+      "unlink": [["mother", "a-wife-of-hezron@1Ch.2.9"], ["child", "raegaem@1Ch.2.47"], ["child", "ywotaam@1Ch.2.47"], ["child", "ggeeyxaan@1Ch.2.47"], ["child", "ppaelae6@1Ch.2.47"], ["child", "3eeypaah@1Ch.2.47"], ["child", "xa3ap@1Ch.2.47"]],
+      "link": [["child", "raegaem@1Ch.2.47", "?"], ["child", "ywotaam@1Ch.2.47", "?"], ["child", "ggeeyxaan@1Ch.2.47", "?"], ["child", "ppaelae6@1Ch.2.47", "?"], ["child", "3eeypaah@1Ch.2.47", "?"], ["child", "xa3ap@1Ch.2.47", "?"]]
+    },
+    {
+      "key": "cegwwb@1Ch.2.21",
+      "name": "Segub",
+      "description": "Son of Hezron by the daughter of Machir; father of Jair",
+      "summary": [
+        "Son of Hezron of Judah by the daughter of Machir the father of Gilead, whom Hezron took at sixty (1 Chronicles 2:21).",
+        "Father of Jair, who had twenty-three cities in the land of Gilead (1 Chronicles 2:22)."
+      ]
+    },
+    {
+      "key": "2axe7wwr@1Ch.2.24",
+      "name": "Ashhur",
+      "description": "Son of Hezron by Abijah, born after his father's death; father of Tekoa",
+      "summary": [
+        "Son of Hezron by his wife Abijah, born after Hezron's death in Caleb-ephrathah; the father of Tekoa (1 Chronicles 2:24).",
+        "He had two wives, Helah and Naarah, and their sons are listed (1 Chronicles 4:5-7)."
+      ]
+    },
+    {
+      "key": "2eabiyyaah@1Ch.2.24",
+      "name": "Abiah",
+      "names": [{"name": "Abijah", "kind": "spelling", "note": "1 Chronicles 2:24"}],
+      "description": "Abijah, wife of Hezron; mother of Ashhur",
+      "summary": [
+        "Abijah, the wife of Hezron of Judah, who bore him Ashhur, the father of Tekoa, after his death (1 Chronicles 2:24)."
+      ]
+    },
+    {
+      "key": "raam@1Ch.2.25",
+      "name": "Ram",
+      "description": "Firstborn of Jerahmeel, grandson of Hezron",
+      "summary": [
+        "Firstborn of Jerahmeel, Hezron's firstborn (1 Chronicles 2:25).",
+        "Father of Maaz, Jamin and Eker (1 Chronicles 2:27).",
+        "Ram son of Hezron, his uncle, in David's line, is another (1 Chronicles 2:9-10)."
+      ],
+      "unlink": [["mother", "a-wife-of-jerahmeel@1Ch.2.26"]]
+    },
+    {
+      "key": "2eaeliyxaeba3@Exo.6.23",
+      "name": "Elisheba",
+      "description": "Daughter of Amminadab, sister of Nahshon; wife of Aaron",
+      "summary": [
+        "Daughter of Amminadab and sister of Nahshon, prince of Judah; Aaron took her as his wife (Exodus 6:23).",
+        "She bore Nadab, Abihu, Eleazar and Ithamar (Exodus 6:23)."
+      ]
+    },
+    {
+      "key": "calemaa2@1Ch.2.51",
+      "name": "Salma",
+      "description": "Of Caleb's line through Hur; called the father of Bethlehem",
+      "summary": [
+        "Son of Hur, of Caleb's line through Ephrathah; \"the father of Bethlehem\" (1 Chronicles 2:50-51).",
+        "His sons were Bethlehem, the Netophathites, Atroth-beth-joab, half the Manahathites and the Zorites (1 Chronicles 2:54).",
+        "Salma (Salmon) the father of Boaz is another (Ruth 4:20)."
+      ],
+      "unlink": [["child", "2eaeliymaelaeke@Rut.1.2"]]
+    },
 
-    { "key": "miykal@1Sa.14.49", "name": "Michal", "description": "Younger daughter of Saul; David's first wife" },
-    { "key": "2eabiygayil@1Sa.25.3", "name": "Abigail", "description": "Widow of Nabal of Carmel; wife of David, mother of Chileab" },
-    { "key": "2ea7iyno3am@1Sa.25.43", "name": "Ahinoam", "description": "Of Jezreel; wife of David, mother of his firstborn Amnon" },
-    { "key": "ma3eakaah@2Sa.3.3", "name": "Maacah", "description": "Daughter of Talmai king of Geshur; wife of David, mother of Absalom" },
-    { "key": "7aggiyt@2Sa.3.4", "name": "Haggith", "description": "Wife of David; mother of Adonijah" },
-    { "key": "2eabiy6aal@2Sa.3.4", "name": "Abital", "description": "Wife of David; mother of Shephatiah" },
-    { "key": "3aegelaah@2Sa.3.5", "name": "Eglah", "description": "Wife of David; mother of Ithream" },
-    { "key": "bbat--xaeba3@2Sa.11.3", "name": "Bathsheba", "description": "Daughter of Eliam, wife of Uriah the Hittite and then of David; mother of Solomon" },
-    { "key": "ttaamaar@2Sa.13.1", "name": "Tamar", "description": "Daughter of David and Maacah, sister of Absalom" },
+    {
+      "key": "miykal@1Sa.14.49",
+      "name": "Michal",
+      "description": "Younger daughter of Saul; David's first wife",
+      "summary": [
+        "Younger daughter of Saul (1 Samuel 14:49).",
+        "She loved David; Saul gave her to him for a hundred foreskins of the Philistines, hoping he would fall (1 Samuel 18:20-28).",
+        "She let David down through a window when Saul sent to kill him, and put a household idol in his bed (1 Samuel 19:11-17).",
+        "Saul gave her to Palti son of Laish; David demanded her back from Ish-bosheth, and her husband followed her weeping to Bahurim (1 Samuel 25:44; 2 Samuel 3:13-16).",
+        "When she saw David dancing before the ark she despised him in her heart; she had no child to the day of her death (2 Samuel 6:16-23; 1 Chronicles 15:29)."
+      ]
+    },
+    {
+      "key": "2eabiygayil@1Sa.25.3",
+      "name": "Abigail",
+      "description": "Widow of Nabal of Carmel; wife of David, mother of Chileab",
+      "summary": [
+        "Wife of Nabal of Carmel, \"of good understanding and beautiful\" (1 Samuel 25:3).",
+        "When Nabal railed at David's men, she brought bread, wine, sheep and fruit to David and turned him from bloodshed: \"Blessed be your discretion\" (1 Samuel 25:14-35).",
+        "When Yahweh struck Nabal dead, David sent and took her as his wife (1 Samuel 25:36-42).",
+        "She was taken captive at Ziklag and recovered; she went up with David to Hebron and bore him Chileab (Daniel) (1 Samuel 30:5, 18; 2 Samuel 2:2; 3:3; 1 Chronicles 3:1)."
+      ]
+    },
+    {
+      "key": "2ea7iyno3am@1Sa.25.43",
+      "name": "Ahinoam",
+      "description": "Of Jezreel; wife of David, mother of his firstborn Amnon",
+      "summary": [
+        "Of Jezreel; David took her as wife (1 Samuel 25:43).",
+        "She was with him at Gath and Ziklag, was taken captive there and recovered, and went up with him to Hebron (1 Samuel 27:3; 30:5, 18; 2 Samuel 2:2).",
+        "She bore Amnon, David's firstborn, at Hebron (2 Samuel 3:2; 1 Chronicles 3:1)."
+      ]
+    },
+    {
+      "key": "ma3eakaah@2Sa.3.3",
+      "name": "Maacah",
+      "description": "Daughter of Talmai king of Geshur; wife of David, mother of Absalom",
+      "summary": [
+        "Daughter of Talmai king of Geshur; David's wife (2 Samuel 3:3; 1 Chronicles 3:2).",
+        "She bore Absalom at Hebron (2 Samuel 3:3), and Tamar his sister (2 Samuel 13:1). Absalom fled to her father Talmai after killing Amnon (2 Samuel 13:37)."
+      ]
+    },
+    {
+      "key": "7aggiyt@2Sa.3.4",
+      "name": "Haggith",
+      "description": "Wife of David; mother of Adonijah",
+      "summary": [
+        "David's wife, who bore him Adonijah at Hebron (2 Samuel 3:4; 1 Chronicles 3:2).",
+        "Adonijah is called \"the son of Haggith\" when he exalted himself to be king, and when he asked Bathsheba for Abishag (1 Kings 1:5, 11; 2:13)."
+      ]
+    },
+    {
+      "key": "2eabiy6aal@2Sa.3.4",
+      "name": "Abital",
+      "description": "Wife of David; mother of Shephatiah",
+      "summary": [
+        "David's wife, who bore him Shephatiah at Hebron (2 Samuel 3:4; 1 Chronicles 3:3)."
+      ]
+    },
+    {
+      "key": "3aegelaah@2Sa.3.5",
+      "name": "Eglah",
+      "description": "Wife of David; mother of Ithream",
+      "summary": [
+        "\"David's wife\", who bore him Ithream at Hebron (2 Samuel 3:5; 1 Chronicles 3:3)."
+      ]
+    },
+    {
+      "key": "bbat--xaeba3@2Sa.11.3",
+      "name": "Bathsheba",
+      "description": "Daughter of Eliam, wife of Uriah the Hittite and then of David; mother of Solomon",
+      "summary": [
+        "Daughter of Eliam, wife of Uriah the Hittite (2 Samuel 11:3).",
+        "David saw her bathing from his roof, took her and lay with her; when she conceived he had Uriah killed in battle and took her as his wife. Their child died (2 Samuel 11:2-27; 12:15-23).",
+        "She bore Solomon, whom Yahweh loved (2 Samuel 12:24-25); Chronicles names her Bath-shua, mother of Shimea, Shobab, Nathan and Solomon (1 Chronicles 3:5). Psalm 51 is headed with Nathan's coming to David after he had gone in to her.",
+        "With Nathan she reminded the old king of his oath that Solomon should reign (1 Kings 1:11-31).",
+        "As the king's mother she took Adonijah's request for Abishag to Solomon, who sat her at his right hand and refused it (1 Kings 2:13-25).",
+        "Matthew names her in Christ's line as \"her of Uriah\" (Matthew 1:6)."
+      ]
+    },
+    {
+      "key": "ttaamaar@2Sa.13.1",
+      "name": "Tamar",
+      "description": "Daughter of David and Maacah, sister of Absalom",
+      "summary": [
+        "Daughter of David and Maacah; Absalom's sister, a beautiful virgin (2 Samuel 13:1; 1 Chronicles 3:9).",
+        "Her half-brother Amnon feigned sickness, had her bake cakes for him, and forced her; then he hated her and had her put out. She tore her long-sleeved robe, put ashes on her head, and lived desolate in Absalom's house (2 Samuel 13:1-20).",
+        "Absalom hated Amnon \"because he had humbled his sister Tamar\", and two years later had him killed (2 Samuel 13:22, 32)."
+      ]
+    },
     {
       "key": "xelomoh@2Sa.5.14",
       "name": "Solomon",
@@ -2334,7 +2590,19 @@
         "He had seventy sons by many wives, and Abimelech by his concubine in Shechem. The land had rest forty years (Judges 8:28-32). Named among the faithful (Hebrews 11:32)."
       ]
     },
-    { "key": "nao3eaomiy@Rut.1.2", "name": "Naomi", "names": [{"name": "Mara", "kind": "also", "note": "\"bitter\", the name she asked to be called (Ruth 1:20)"}], "description": "Wife of Elimelech of Bethlehem; mother-in-law of Ruth, with whom she came back from Moab" },
+    {
+      "key": "nao3eaomiy@Rut.1.2",
+      "name": "Naomi",
+      "names": [{"name": "Mara", "kind": "also", "note": "\"bitter\", the name she asked to be called (Ruth 1:20)"}],
+      "description": "Wife of Elimelech of Bethlehem; mother-in-law of Ruth, with whom she came back from Moab",
+      "summary": [
+        "Wife of Elimelech, an Ephrathite of Bethlehem in Judah; they went to Moab in a famine with their sons Mahlon and Chilion (Ruth 1:1-2).",
+        "Her husband died, and after ten years her two sons, who had married Moabite women (Ruth 1:3-5).",
+        "She returned to Bethlehem with Ruth, who would not leave her: \"Do not call me Naomi; call me Mara, for the Almighty has dealt very bitterly with me\" (Ruth 1:6-22).",
+        "She told Ruth that Boaz was their near kinsman and sent her to him at the threshing floor (Ruth 2:20; 3:1-4).",
+        "When Ruth bore Obed, the women said, \"A son has been born to Naomi\"; she became his nurse (Ruth 4:14-17)."
+      ]
+    },
     {
       "key": "2aesetteer@Est.2.7",
       "name": "Esther",
@@ -2454,8 +2722,29 @@
         "Father of Jotham by Jerusha (2 Kings 15:32-33)."
       ]
     },
-    { "key": "yiterwo@Exo.2.18", "name": "Jethro", "names": [{"name": "Reuel", "kind": "also", "note": "Exodus 2:18 names the father of the priest of Midian's seven daughters Reuel; Exodus 3:1 names Moses' father-in-law, the priest of Midian, Jethro. Numbers 10:29 has \"Hobab the son of Reuel the Midianite, Moses' father-in-law\""}, {"name": "Jether", "kind": "spelling", "note": "Exodus 4:18"}], "description": "Priest of Midian, father-in-law of Moses, who counselled him to appoint judges" },
-    { "key": "meeraab@1Sa.14.49", "name": "Merab", "names": [], "description": "Elder daughter of Saul, promised to David and given to Adriel the Meholathite" },
+    {
+      "key": "yiterwo@Exo.2.18",
+      "name": "Jethro",
+      "names": [{"name": "Reuel", "kind": "also", "note": "Exodus 2:18 names the father of the priest of Midian's seven daughters Reuel; Exodus 3:1 names Moses' father-in-law, the priest of Midian, Jethro. Numbers 10:29 has \"Hobab the son of Reuel the Midianite, Moses' father-in-law\""}, {"name": "Jether", "kind": "spelling", "note": "Exodus 4:18"}],
+      "description": "Priest of Midian, father-in-law of Moses, who counselled him to appoint judges",
+      "summary": [
+        "The priest of Midian, father of seven daughters; Moses drove off the shepherds from them at the well and lived with him (Exodus 2:16-21).",
+        "He is called Reuel when his daughters came home (Exodus 2:18), and \"Reuel the Midianite, Moses' father-in-law\" is the father of Hobab (Numbers 10:29).",
+        "He gave Moses his daughter Zipporah. Moses kept his flock at Horeb and asked his leave to go back to Egypt (Exodus 2:21; 3:1; 4:18).",
+        "He brought Zipporah and her sons to Moses in the wilderness, rejoiced at all Yahweh had done, and said, \"Now I know that Yahweh is greater than all gods\". He offered sacrifices, ate bread with Aaron and the elders before God, and counselled Moses to set able men as judges over the people (Exodus 18:1-27)."
+      ]
+    },
+    {
+      "key": "meeraab@1Sa.14.49",
+      "name": "Merab",
+      "names": [],
+      "description": "Elder daughter of Saul, promised to David and given to Adriel the Meholathite",
+      "summary": [
+        "Elder daughter of Saul (1 Samuel 14:49).",
+        "Saul promised her to David if he fought Yahweh's battles, but when the time came she was given to Adriel the Meholathite (1 Samuel 18:17-19).",
+        "2 Samuel 21:8 names the five sons of Adriel given to the Gibeonites as sons of Michal; her name stands there where Merab was Adriel's wife."
+      ]
+    },
     {
       "key": "petros@Mat.4.18",
       "name": "Peter",
@@ -2485,8 +2774,26 @@
         "He wrote letters to the churches. \"I have fought the good fight, I have finished the course, I have kept the faith\" (2 Timothy 4:7)."
       ]
     },
-    { "key": "2eabiy@2Ki.18.2", "name": "Abi", "names": [{"name": "Abijah", "kind": "spelling", "note": "the full form: 2 Chronicles 29:1, where 2 Kings 18:2 has Abi, both of Hezekiah's mother, the daughter of Zechariah"}], "description": "Daughter of Zechariah; wife of Ahaz, mother of King Hezekiah" },
-    { "key": "2eabiynaadaab@1Sa.14.49", "name": "Abinadab", "names": [{"name": "Ishvi", "kind": "perhaps", "note": "1 Samuel 14:49 names Saul's sons Jonathan, Ishvi and Malchi-shua; 31:2 names Jonathan, Abinadab and Malchi-shua. Ishvi stands where Abinadab does, but 1 Chronicles 8:33 gives Saul a fourth son, Eshbaal, and Ishvi may be he"}], "description": "Son of Saul, killed with his father on Mount Gilboa" },
+    {
+      "key": "2eabiy@2Ki.18.2",
+      "name": "Abi",
+      "names": [{"name": "Abijah", "kind": "spelling", "note": "the full form: 2 Chronicles 29:1, where 2 Kings 18:2 has Abi, both of Hezekiah's mother, the daughter of Zechariah"}],
+      "description": "Daughter of Zechariah; wife of Ahaz, mother of King Hezekiah",
+      "summary": [
+        "Daughter of Zechariah; mother of Hezekiah king of Judah, Ahaz's son (2 Kings 18:2).",
+        "2 Chronicles 29:1 has her name as Abijah."
+      ]
+    },
+    {
+      "key": "2eabiynaadaab@1Sa.14.49",
+      "name": "Abinadab",
+      "names": [{"name": "Ishvi", "kind": "perhaps", "note": "1 Samuel 14:49 names Saul's sons Jonathan, Ishvi and Malchi-shua; 31:2 names Jonathan, Abinadab and Malchi-shua. Ishvi stands where Abinadab does, but 1 Chronicles 8:33 gives Saul a fourth son, Eshbaal, and Ishvi may be he"}],
+      "description": "Son of Saul, killed with his father on Mount Gilboa",
+      "summary": [
+        "Son of Saul (1 Chronicles 8:33; 9:39).",
+        "1 Samuel 14:49 names Saul's sons Jonathan, Ishvi and Malchi-shua; Abinadab is named with Jonathan and Malchi-shua when the Philistines killed all three on Mount Gilboa (1 Samuel 31:2; 1 Chronicles 10:2)."
+      ]
+    },
     {
       "key": "2abexaalwom@2Sa.3.3",
       "name": "Absalom",
@@ -2573,7 +2880,17 @@
         "Diseased in his feet in his old age, he sought the physicians and not Yahweh (2 Chronicles 16:12). Father of Jehoshaphat by Azubah (1 Kings 22:41-42)."
       ]
     },
-    { "key": "3eazareyaahww@2Ch.21.2", "name": "Azariahu", "names": [{"name": "Azariah", "kind": "spelling", "note": "as most translations write it, though the same verse names a brother Azariah (2 Chronicles 21:2); the Hebrew of this one is the longer Azaryahu"}], "description": "Son of Jehoshaphat, killed by his brother Jehoram when he took the kingdom" },
+    {
+      "key": "3eazareyaahww@2Ch.21.2",
+      "name": "Azariahu",
+      "names": [{"name": "Azariah", "kind": "spelling", "note": "as most translations write it, though the same verse names a brother Azariah (2 Chronicles 21:2); the Hebrew of this one is the longer Azaryahu"}],
+      "description": "Son of Jehoshaphat, killed by his brother Jehoram when he took the kingdom",
+      "summary": [
+        "Son of Jehoshaphat, Jehoram's brother (2 Chronicles 21:2).",
+        "Jehoshaphat gave his sons silver, gold and fortified cities, but the kingdom to Jehoram the firstborn. When Jehoram was established he killed all his brothers with the sword (2 Chronicles 21:3-4).",
+        "Two of the six brothers are named Azariah, written Azariah and Azariahu."
+      ]
+    },
     {
       "key": "bbaaraaq@Jdg.4.6",
       "name": "Barak",
@@ -2611,7 +2928,17 @@
       ],
       "links": []
     },
-    { "key": "kkile2aab@2Sa.3.3", "name": "Chileab", "names": [{"name": "Daniel", "kind": "also", "note": "1 Chronicles 3:1, David's second son, by Abigail the Carmelite, whom 2 Samuel 3:3 names Chileab"}], "description": "David's second son, by Abigail the widow of Nabal; born in Hebron" },
+    {
+      "key": "kkile2aab@2Sa.3.3",
+      "name": "Chileab",
+      "names": [{"name": "Daniel", "kind": "also", "note": "1 Chronicles 3:1, David's second son, by Abigail the Carmelite, whom 2 Samuel 3:3 names Chileab"}],
+      "description": "David's second son, by Abigail the widow of Nabal; born in Hebron",
+      "summary": [
+        "Second son of David, born at Hebron, by Abigail the widow of Nabal of Carmel (2 Samuel 3:3).",
+        "1 Chronicles 3:1 names David's second son by Abigail as Daniel.",
+        "Nothing more is said of him."
+      ]
+    },
     {
       "key": "ddiyxaan@Gen.36.21",
       "name": "Dishan",
@@ -2630,7 +2957,16 @@
         "Son of Seir the Horite and a chief of the Horites (Genesis 36:21, 30; 1 Chronicles 1:38). TIPNR makes Hemdan, Eshban, Ithran and Cheran his sons: Genesis 36:26 writes their father Dishan, after Anah's son Dishon (36:25), and 1 Chronicles 1:41 Dishon, straight after \"the sons of Anah: Dishon\"."
       ]
     },
-    { "key": "2aeleyaadaa3@2Sa.5.16", "name": "Eliada", "names": [{"name": "Beeliada", "kind": "also", "note": "1 Chronicles 14:7, among David's sons born in Jerusalem, where 2 Samuel 5:16 and 1 Chronicles 3:8 have Eliada; \"Baal knows\" for \"God knows\""}], "description": "Son of David, born in Jerusalem" },
+    {
+      "key": "2aeleyaadaa3@2Sa.5.16",
+      "name": "Eliada",
+      "names": [{"name": "Beeliada", "kind": "also", "note": "1 Chronicles 14:7, among David's sons born in Jerusalem, where 2 Samuel 5:16 and 1 Chronicles 3:8 have Eliada; \"Baal knows\" for \"God knows\""}],
+      "description": "Son of David, born in Jerusalem",
+      "summary": [
+        "Son of David born in Jerusalem (2 Samuel 5:16; 1 Chronicles 3:8).",
+        "1 Chronicles 14:7 has the name as Beeliada."
+      ]
+    },
     {
       "key": "2eaeliy3aam@2Sa.11.3",
       "name": "Eliam",
@@ -2640,8 +2976,26 @@
         "Father of Bathsheba, the wife of Uriah the Hittite (2 Samuel 11:3). 1 Chronicles 3:5 calls Solomon's mother Bath-shua the daughter of Ammiel. Eliam the son of Ahithophel the Gilonite was one of David's mighty men (2 Samuel 23:34); the text does not say whether he is the same man."
       ]
     },
-    { "key": "2eaeliyxww3a@2Sa.5.15", "name": "Elishua", "names": [{"name": "Elishama", "kind": "also", "note": "1 Chronicles 3:6, among David's sons, where 2 Samuel 5:15 and 1 Chronicles 14:5 have Elishua; the list names another Elishama in 3:8"}], "description": "Son of David, born in Jerusalem" },
-    { "key": "2aeleppaalae6@1Ch.3.6", "name": "Elpelet", "names": [{"name": "Eliphelet", "kind": "spelling", "note": "1 Chronicles 3:6, where the same list in 14:5 has Elpelet; both lists name another Eliphelet last"}], "description": "Son of David, born in Jerusalem; named in Chronicles only" },
+    {
+      "key": "2eaeliyxww3a@2Sa.5.15",
+      "name": "Elishua",
+      "names": [{"name": "Elishama", "kind": "also", "note": "1 Chronicles 3:6, among David's sons, where 2 Samuel 5:15 and 1 Chronicles 14:5 have Elishua; the list names another Elishama in 3:8"}],
+      "description": "Son of David, born in Jerusalem",
+      "summary": [
+        "Son of David born in Jerusalem (2 Samuel 5:15; 1 Chronicles 14:5).",
+        "1 Chronicles 3:6 has the name as Elishama."
+      ]
+    },
+    {
+      "key": "2aeleppaalae6@1Ch.3.6",
+      "name": "Elpelet",
+      "names": [{"name": "Eliphelet", "kind": "spelling", "note": "1 Chronicles 3:6, where the same list in 14:5 has Elpelet; both lists name another Eliphelet last"}],
+      "description": "Son of David, born in Jerusalem; named in Chronicles only",
+      "summary": [
+        "Son of David born in Jerusalem, named in Chronicles' lists after Elishua (1 Chronicles 14:5).",
+        "1 Chronicles 3:6 has the name as Eliphelet; Samuel's list does not have him (2 Samuel 5:14-16)."
+      ]
+    },
     {
       "key": "fhstos@Act.24.27",
       "name": "Festus",
@@ -2653,7 +3007,18 @@
         "He laid Paul's case before King Agrippa. As Paul made his defence he said, \"Paul, you are mad\" (Acts 25:13-26:24)."
       ]
     },
-    { "key": "ggeeraa2@1Ch.8.7", "name": "Gera", "names": [], "description": "Benjamite, of the sons of Ehud who were heads of houses at Geba", "unlink": [["father", "2eehwwd@Jdg.3.15"]], "link": [["father", "2eehwwd@Jdg.3.15", "?"]] },
+    {
+      "key": "ggeeraa2@1Ch.8.7",
+      "name": "Gera",
+      "names": [],
+      "description": "Benjamite, of the sons of Ehud who were heads of houses at Geba",
+      "summary": [
+        "Benjaminite, of the house of Ehud, heads of fathers' houses of the inhabitants of Geba who were carried into exile to Manahath: \"Naaman, Ahijah and Gera; he carried them into exile, and fathered Uzza and Ahihud\" (1 Chronicles 8:6-7).",
+        "The text does not settle whether \"he\" who led them into exile and fathered Uzza and Ahihud is Gera."
+      ],
+      "unlink": [["father", "2eehwwd@Jdg.3.15"]],
+      "link": [["father", "2eehwwd@Jdg.3.15", "?"]]
+    },
     {
       "key": "ggeerexwon@Gen.46.11",
       "name": "Gershon",
@@ -2760,7 +3125,15 @@
         "Rechab and Baanah, two of his captains, killed him on his bed at noon and brought his head to David, who had them put to death (2 Samuel 4)."
       ]
     },
-    { "key": "yehwo3addaan@2Ki.14.2", "name": "Jehoaddan", "names": [{"name": "Jehoaddin", "kind": "spelling", "note": "2 Kings 14:2 as the Hebrew is written; it is read Jehoaddan, as in 2 Chronicles 25:1"}], "description": "Woman of Jerusalem; wife of Joash, mother of King Amaziah" },
+    {
+      "key": "yehwo3addaan@2Ki.14.2",
+      "name": "Jehoaddan",
+      "names": [{"name": "Jehoaddin", "kind": "spelling", "note": "2 Kings 14:2 as the Hebrew is written; it is read Jehoaddan, as in 2 Chronicles 25:1"}],
+      "description": "Woman of Jerusalem; wife of Joash, mother of King Amaziah",
+      "summary": [
+        "Of Jerusalem; mother of Amaziah king of Judah, Joash's son (2 Kings 14:2; 2 Chronicles 25:1)."
+      ]
+    },
     {
       "key": "yehwo2aa7aaz@2Ki.10.35",
       "name": "Jehoahaz",
@@ -2827,7 +3200,15 @@
       "unlink": [["mother", "3eataleyaahww@2Ki.8.26"], ["child", "zekareyaahww@2Ch.24.20"]],
       "link": [["mother", "3eataleyaahww@2Ki.8.26", "?"], ["child", "zekareyaahww@2Ch.24.20", "?"]]
     },
-    { "key": "yerwwxaa2@2Ki.15.33", "name": "Jerusha", "names": [{"name": "Jerushah", "kind": "spelling", "note": "2 Chronicles 27:1, where 2 Kings 15:33 has Jerusha"}], "description": "Daughter of Zadok; wife of Uzziah, mother of King Jotham" },
+    {
+      "key": "yerwwxaa2@2Ki.15.33",
+      "name": "Jerusha",
+      "names": [{"name": "Jerushah", "kind": "spelling", "note": "2 Chronicles 27:1, where 2 Kings 15:33 has Jerusha"}],
+      "description": "Daughter of Zadok; wife of Uzziah, mother of King Jotham",
+      "summary": [
+        "Daughter of Zadok; mother of Jotham king of Judah, Uzziah's son (2 Kings 15:33; 2 Chronicles 27:1)."
+      ]
+    },
     {
       "key": "yaetaer@2Sa.17.25",
       "name": "Jether",
@@ -3113,7 +3494,16 @@
         "In Hezekiah's fourth year Shalmaneser came up against Samaria and besieged it, and at the end of three years they took it (2 Kings 18:9-10). Hosea's \"Shalman\", who destroyed Beth-arbel (Hosea 10:14), is given as a name he perhaps bore."
       ]
     },
-    { "key": "xammww3a@2Sa.5.14", "name": "Shammua", "names": [{"name": "Shimea", "kind": "spelling", "note": "1 Chronicles 3:5, where 2 Samuel 5:14 and 1 Chronicles 14:4 have Shammua, David's son"}], "description": "Son of David and Bathsheba, born in Jerusalem; brother of Solomon and Nathan" },
+    {
+      "key": "xammww3a@2Sa.5.14",
+      "name": "Shammua",
+      "names": [{"name": "Shimea", "kind": "spelling", "note": "1 Chronicles 3:5, where 2 Samuel 5:14 and 1 Chronicles 14:4 have Shammua, David's son"}],
+      "description": "Son of David and Bathsheba, born in Jerusalem; brother of Solomon and Nathan",
+      "summary": [
+        "Son of David born in Jerusalem, the first named; called Shimea in 1 Chronicles 3:5 (2 Samuel 5:14; 1 Chronicles 14:4).",
+        "Chronicles counts him one of the four sons of Bathsheba (Bath-shua), with Shobab, Nathan and Solomon (1 Chronicles 3:5)."
+      ]
+    },
     {
       "key": "xwobake@2Sa.10.16",
       "name": "Shobach",
@@ -3214,7 +3604,17 @@
       "unlink": [["child", "xallwwm@1Ch.3.15"], ["partner", "a-wife-of-josiah@1Ch.3.15"]]
     },
     { "key": "xallwwm@1Ch.3.15", "name": "Shallum", "note": "He is Jehoahaz (Jeremiah 22:11); the verse is tagged to Jehoahaz's record, and this one is left without links.", "description": "Josiah's fourth son, who reigned as Jehoahaz: see Jehoahaz", "summary": ["Josiah's fourth son (1 Chronicles 3:15). He is King Jehoahaz: \"Shallum the son of Josiah, king of Judah, who reigned in place of Josiah his father\" (Jeremiah 22:11; 2 Kings 23:30-34). What the text says of him is under Jehoahaz."], "names": [{"name": "Jehoahaz", "kind": "also", "note": "the name he reigned under (2 Kings 23:30; Jeremiah 22:11)"}], "links": [] },
-    { "key": "2amenwon@2Sa.3.2", "name": "Amnon", "description": "David's firstborn, by Ahinoam of Jezreel; killed by Absalom's men for forcing Tamar" },
+    {
+      "key": "2amenwon@2Sa.3.2",
+      "name": "Amnon",
+      "description": "David's firstborn, by Ahinoam of Jezreel; killed by Absalom's men for forcing Tamar",
+      "summary": [
+        "Firstborn of David, by Ahinoam of Jezreel, born at Hebron (2 Samuel 3:2; 1 Chronicles 3:1).",
+        "He loved his half-sister Tamar, and on the advice of Jonadab feigned sickness, forced her and then hated her and sent her out (2 Samuel 13:1-19).",
+        "Two years later Absalom had his servants kill him at the sheep-shearing at Baal-hazor (2 Samuel 13:22-33).",
+        "David mourned for him, and then was comforted (2 Samuel 13:37-39)."
+      ]
+    },
     {
       "key": "2eadoniyyaahww@2Sa.3.4",
       "name": "Adonijah",
@@ -3225,9 +3625,31 @@
         "Solomon spared him. After David's death he asked through Bathsheba for Abishag the Shunammite as wife, and Solomon had him put to death (1 Kings 1:50-53; 2:13-25)."
       ]
     },
-    { "key": "xepa6eyaahww@2Sa.3.4", "name": "Shephatiah", "description": "David's fifth son, by Abital; born in Hebron" },
-    { "key": "yitere3aam@2Sa.3.5", "name": "Ithream", "description": "David's sixth son, by Eglah; born in Hebron" },
-    { "key": "xwobaab@2Sa.5.14", "name": "Shobab", "description": "Son of David and Bathsheba, born in Jerusalem; brother of Solomon and Nathan" },
+    {
+      "key": "xepa6eyaahww@2Sa.3.4",
+      "name": "Shephatiah",
+      "description": "David's fifth son, by Abital; born in Hebron",
+      "summary": [
+        "Fifth son of David, born at Hebron, by Abital (2 Samuel 3:4; 1 Chronicles 3:3)."
+      ]
+    },
+    {
+      "key": "yitere3aam@2Sa.3.5",
+      "name": "Ithream",
+      "description": "David's sixth son, by Eglah; born in Hebron",
+      "summary": [
+        "Sixth son of David, born at Hebron, by Eglah (2 Samuel 3:5; 1 Chronicles 3:3)."
+      ]
+    },
+    {
+      "key": "xwobaab@2Sa.5.14",
+      "name": "Shobab",
+      "description": "Son of David and Bathsheba, born in Jerusalem; brother of Solomon and Nathan",
+      "summary": [
+        "Son of David born in Jerusalem (2 Samuel 5:14; 1 Chronicles 14:4).",
+        "Chronicles counts him one of the four sons of Bathsheba (Bath-shua), with Shimea, Nathan and Solomon (1 Chronicles 3:5)."
+      ]
+    },
     {
       "key": "naataan@2Sa.5.14",
       "name": "Nathan",
@@ -3239,19 +3661,133 @@
         "He is not Nathan the prophet (2 Samuel 7:2; 12:1)."
       ]
     },
-    { "key": "yibe7aar@2Sa.5.15", "name": "Ibhar", "description": "Son of David, born in Jerusalem" },
-    { "key": "naepaeg@2Sa.5.15", "name": "Nepheg", "description": "Son of David, born in Jerusalem" },
-    { "key": "yaapiy3a@2Sa.5.15", "name": "Japhia", "description": "Son of David, born in Jerusalem" },
-    { "key": "2eaeliyxaamaa3@2Sa.5.16", "name": "Elishama", "description": "Son of David, born in Jerusalem" },
-    { "key": "2eaeliypaalae6@2Sa.5.16", "name": "Eliphelet", "description": "Son of David, born in Jerusalem; the last named" },
-    { "key": "nogahh@1Ch.3.7", "name": "Nogah", "description": "Son of David, born in Jerusalem; named in Chronicles only" },
-    { "key": "yereemwot@2Ch.11.18", "name": "Jerimoth", "note": "TIPNR gave him David's Jerusalem wives for a mother, uncertainly. He is in none of the lists of David's sons, and the text names no mother; the link is removed.", "description": "Son of David, named only as father of Rehoboam's wife Mahalath", "unlink": [["mother", "jerusalem-wives@2Sa.5.13"]] },
-    { "key": "jerusalem-wives@2Sa.5.13", "name": "Jerusalem wives", "note": "The wives David took in Jerusalem (2 Samuel 5:13), whom TIPNR classes as one woman.", "category": "Group", "description": "The wives and concubines David took in Jerusalem, mothers of his sons born there", "unlink": [["child", "yereemwot@2Ch.11.18"]] },
-    { "key": "ttaamaar@2Sa.14.27", "name": "Tamar", "note": "TIPNR made her the wife of Uriel of Gibeah and mother of Rehoboam's wife Maacah, to join 'Maacah the daughter of Absalom' (2 Chronicles 11:20) with 'Micaiah the daughter of Uriel' (13:2). No verse says so; both links are marked uncertain.", "description": "Absalom's only daughter, a woman fair to look on", "unlink": [["partner", "2wwriy2eel@2Ch.13.2"], ["child", "ma3eakaah@1Ki.15.2"]], "link": [["partner", "2wwriy2eel@2Ch.13.2", "?"], ["child", "ma3eakaah@1Ki.15.2", "?"]] },
-    { "key": "2wwriy2eel@2Ch.13.2", "name": "Uriel", "description": "Man of Gibeah; father of Micaiah (Maacah), the mother of King Abijah", "unlink": [["partner", "ttaamaar@2Sa.14.27"]], "link": [["partner", "ttaamaar@2Sa.14.27", "?"]] },
-    { "key": "6aapat@1Ki.4.11", "name": "Taphath", "description": "Daughter of Solomon; wife of Ben-abinadab, his officer over Naphoth-dor", "unlink": [["mother", "a-wife-of-solomon@1Ki.4.11"]] },
-    { "key": "bbaacemat@1Ki.4.15", "name": "Basemath", "description": "Daughter of Solomon; wife of Ahimaaz, his officer in Naphtali", "unlink": [["mother", "a-wife-of-solomon@1Ki.4.11"]] },
-    { "key": "daughter-of-pharaoh@1Ki.3.1", "name": "daughter of Pharaoh", "note": "TIPNR gave her Tahpenes for a mother. Tahpenes is the queen of the Pharaoh who sheltered Hadad the Edomite (1 Kings 11:19-20); nothing says she was the mother of Solomon's wife.", "description": "Daughter of Pharaoh king of Egypt; wife of Solomon, who built her a house", "unlink": [["mother", "tta7eppeneeys@1Ki.11.19"]] },
+    {
+      "key": "yibe7aar@2Sa.5.15",
+      "name": "Ibhar",
+      "description": "Son of David, born in Jerusalem",
+      "summary": [
+        "Son of David born in Jerusalem (2 Samuel 5:15; 1 Chronicles 3:6; 14:5)."
+      ]
+    },
+    {
+      "key": "naepaeg@2Sa.5.15",
+      "name": "Nepheg",
+      "description": "Son of David, born in Jerusalem",
+      "summary": [
+        "Son of David born in Jerusalem (2 Samuel 5:15; 1 Chronicles 3:7; 14:6).",
+        "Nepheg son of Izhar of Levi is another (Exodus 6:21)."
+      ]
+    },
+    {
+      "key": "yaapiy3a@2Sa.5.15",
+      "name": "Japhia",
+      "description": "Son of David, born in Jerusalem",
+      "summary": [
+        "Son of David born in Jerusalem (2 Samuel 5:15; 1 Chronicles 3:7; 14:6)."
+      ]
+    },
+    {
+      "key": "2eaeliyxaamaa3@2Sa.5.16",
+      "name": "Elishama",
+      "description": "Son of David, born in Jerusalem",
+      "summary": [
+        "Son of David born in Jerusalem (2 Samuel 5:16; 1 Chronicles 3:8; 14:7)."
+      ]
+    },
+    {
+      "key": "2eaeliypaalae6@2Sa.5.16",
+      "name": "Eliphelet",
+      "description": "Son of David, born in Jerusalem; the last named",
+      "summary": [
+        "Son of David born in Jerusalem, the last named (2 Samuel 5:16; 1 Chronicles 3:8; 14:7).",
+        "Chronicles names an Elpelet (Eliphelet) earlier in the list as well (1 Chronicles 3:6; 14:5)."
+      ]
+    },
+    {
+      "key": "nogahh@1Ch.3.7",
+      "name": "Nogah",
+      "description": "Son of David, born in Jerusalem; named in Chronicles only",
+      "summary": [
+        "Son of David born in Jerusalem, named only in Chronicles' lists (1 Chronicles 3:7; 14:6)."
+      ]
+    },
+    {
+      "key": "yereemwot@2Ch.11.18",
+      "name": "Jerimoth",
+      "note": "TIPNR gave him David's Jerusalem wives for a mother, uncertainly. He is in none of the lists of David's sons, and the text names no mother; the link is removed.",
+      "description": "Son of David, named only as father of Rehoboam's wife Mahalath",
+      "summary": [
+        "\"The son of David\", father of Mahalath whom Rehoboam took to wife (2 Chronicles 11:18).",
+        "He is not in the lists of David's sons by his wives (1 Chronicles 3:1-9), which leave out the sons of his concubines."
+      ],
+      "unlink": [["mother", "jerusalem-wives@2Sa.5.13"]]
+    },
+    {
+      "key": "jerusalem-wives@2Sa.5.13",
+      "name": "Jerusalem wives",
+      "note": "The wives David took in Jerusalem (2 Samuel 5:13), whom TIPNR classes as one woman.",
+      "category": "Group",
+      "description": "The wives and concubines David took in Jerusalem, mothers of his sons born there",
+      "summary": [
+        "After he came from Hebron, David took more concubines and wives out of Jerusalem, and more sons and daughters were born to him (2 Samuel 5:13; 1 Chronicles 14:3).",
+        "The sons born to him there besides Bathsheba's four were Ibhar, Elishua, Elpelet, Nogah, Nepheg, Japhia, Elishama, Eliada and Eliphelet (1 Chronicles 3:5-8; 14:4-7; 2 Samuel 5:14-16).",
+        "The text does not name these women or say which son was whose."
+      ],
+      "unlink": [["child", "yereemwot@2Ch.11.18"]]
+    },
+    {
+      "key": "ttaamaar@2Sa.14.27",
+      "name": "Tamar",
+      "note": "TIPNR made her the wife of Uriel of Gibeah and mother of Rehoboam's wife Maacah, to join 'Maacah the daughter of Absalom' (2 Chronicles 11:20) with 'Micaiah the daughter of Uriel' (13:2). No verse says so; both links are marked uncertain.",
+      "description": "Absalom's only daughter, a woman fair to look on",
+      "summary": [
+        "Daughter of Absalom, born after his three sons; \"she was a woman beautiful in appearance\" (2 Samuel 14:27)."
+      ],
+      "unlink": [["partner", "2wwriy2eel@2Ch.13.2"], ["child", "ma3eakaah@1Ki.15.2"]],
+      "link": [["partner", "2wwriy2eel@2Ch.13.2", "?"], ["child", "ma3eakaah@1Ki.15.2", "?"]]
+    },
+    {
+      "key": "2wwriy2eel@2Ch.13.2",
+      "name": "Uriel",
+      "description": "Man of Gibeah; father of Micaiah (Maacah), the mother of King Abijah",
+      "summary": [
+        "Of Gibeah; father of Micaiah, the mother of Abijah king of Judah (2 Chronicles 13:2).",
+        "Elsewhere Abijah's mother is \"Maacah the daughter of Abishalom (Absalom)\" (1 Kings 15:2; 2 Chronicles 11:20); the text does not reconcile the two."
+      ],
+      "unlink": [["partner", "ttaamaar@2Sa.14.27"]],
+      "link": [["partner", "ttaamaar@2Sa.14.27", "?"]]
+    },
+    {
+      "key": "6aapat@1Ki.4.11",
+      "name": "Taphath",
+      "description": "Daughter of Solomon; wife of Ben-abinadab, his officer over Naphoth-dor",
+      "summary": [
+        "Daughter of Solomon; wife of Ben-abinadab, Solomon's officer over all Naphath-dor (1 Kings 4:11)."
+      ],
+      "unlink": [["mother", "a-wife-of-solomon@1Ki.4.11"]]
+    },
+    {
+      "key": "bbaacemat@1Ki.4.15",
+      "name": "Basemath",
+      "description": "Daughter of Solomon; wife of Ahimaaz, his officer in Naphtali",
+      "summary": [
+        "Daughter of Solomon; wife of Ahimaaz, Solomon's officer in Naphtali (1 Kings 4:15)."
+      ],
+      "unlink": [["mother", "a-wife-of-solomon@1Ki.4.11"]]
+    },
+    {
+      "key": "daughter-of-pharaoh@1Ki.3.1",
+      "name": "daughter of Pharaoh",
+      "note": "TIPNR gave her Tahpenes for a mother. Tahpenes is the queen of the Pharaoh who sheltered Hadad the Edomite (1 Kings 11:19-20); nothing says she was the mother of Solomon's wife.",
+      "description": "Daughter of Pharaoh king of Egypt; wife of Solomon, who built her a house",
+      "summary": [
+        "Solomon made a marriage alliance with Pharaoh king of Egypt and took his daughter, bringing her into the city of David until he had finished building (1 Kings 3:1).",
+        "Pharaoh gave her Gezer, which he had taken and burned, as a dowry (1 Kings 9:16).",
+        "Solomon built her a house like his own hall, and brought her up from the city of David to it, \"for the places to which the ark of Yahweh has come are holy\" (1 Kings 7:8; 9:24; 2 Chronicles 8:11).",
+        "She is named with the many foreign women Solomon loved (1 Kings 11:1)."
+      ],
+      "unlink": [["mother", "tta7eppeneeys@1Ki.11.19"]]
+    },
     {
       "key": "tta7eppeneeys@1Ki.11.19",
       "name": "Tahpenes",
@@ -3279,8 +3815,25 @@
       ],
       "unlink": [["partner", "2eabiy7ayil@2Ch.11.18"]]
     },
-    { "key": "ma7ealat@2Ch.11.18", "name": "Mahalath", "description": "Daughter of David's son Jerimoth and of Abihail; wife of Rehoboam" },
-    { "key": "2eabiy7ayil@2Ch.11.18", "name": "Abihail", "note": "TIPNR made her Rehoboam's wife as well as Jerimoth's (see Rehoboam).", "description": "Daughter of Eliab, David's eldest brother; mother of Rehoboam's wife Mahalath", "unlink": [["partner", "re7abe3aam@1Ki.11.43"]] },
+    {
+      "key": "ma7ealat@2Ch.11.18",
+      "name": "Mahalath",
+      "description": "Daughter of David's son Jerimoth and of Abihail; wife of Rehoboam",
+      "summary": [
+        "Daughter of Jerimoth son of David and of Abihail daughter of Eliab, Jesse's son; Rehoboam's wife (2 Chronicles 11:18).",
+        "She bore him Jeush, Shemariah and Zaham (2 Chronicles 11:19)."
+      ]
+    },
+    {
+      "key": "2eabiy7ayil@2Ch.11.18",
+      "name": "Abihail",
+      "note": "TIPNR made her Rehoboam's wife as well as Jerimoth's (see Rehoboam).",
+      "description": "Daughter of Eliab, David's eldest brother; mother of Rehoboam's wife Mahalath",
+      "summary": [
+        "Daughter of Eliab, David's eldest brother; wife of Jerimoth son of David, and mother of Rehoboam's wife Mahalath (2 Chronicles 11:18)."
+      ],
+      "unlink": [["partner", "re7abe3aam@1Ki.11.43"]]
+    },
     {
       "key": "2eabiyyaah@1Ki.14.31",
       "name": "Abijah",
@@ -3292,13 +3845,62 @@
         "He took fourteen wives, and had twenty-two sons and sixteen daughters (2 Chronicles 13:21). Father of Asa (1 Kings 15:8)."
       ]
     },
-    { "key": "ye3wwx@2Ch.11.19", "name": "Jeush", "description": "Son of Rehoboam by Mahalath" },
-    { "key": "xemareyaahww@2Ch.11.19", "name": "Shemariah", "description": "Son of Rehoboam by Mahalath" },
-    { "key": "zaaham@2Ch.11.19", "name": "Zaham", "description": "Son of Rehoboam by Mahalath" },
-    { "key": "3attay@2Ch.11.20", "name": "Attai", "description": "Son of Rehoboam by Maacah, brother of King Abijah" },
-    { "key": "ziyzaa2@2Ch.11.20", "name": "Ziza", "description": "Son of Rehoboam by Maacah, brother of King Abijah" },
-    { "key": "xelomiyt@2Ch.11.20", "name": "Shelomith", "description": "Child of Rehoboam by Maacah, named last after King Abijah" },
-    { "key": "3eazwwbaah@1Ki.22.42", "name": "Azubah", "description": "Daughter of Shilhi; wife of Asa, mother of King Jehoshaphat" },
+    {
+      "key": "ye3wwx@2Ch.11.19",
+      "name": "Jeush",
+      "description": "Son of Rehoboam by Mahalath",
+      "summary": [
+        "Son of Rehoboam by Mahalath (2 Chronicles 11:19)."
+      ]
+    },
+    {
+      "key": "xemareyaahww@2Ch.11.19",
+      "name": "Shemariah",
+      "description": "Son of Rehoboam by Mahalath",
+      "summary": [
+        "Son of Rehoboam by Mahalath (2 Chronicles 11:19)."
+      ]
+    },
+    {
+      "key": "zaaham@2Ch.11.19",
+      "name": "Zaham",
+      "description": "Son of Rehoboam by Mahalath",
+      "summary": [
+        "Son of Rehoboam by Mahalath (2 Chronicles 11:19)."
+      ]
+    },
+    {
+      "key": "3attay@2Ch.11.20",
+      "name": "Attai",
+      "description": "Son of Rehoboam by Maacah, brother of King Abijah",
+      "summary": [
+        "Son of Rehoboam by Maacah daughter of Absalom; brother of Abijah, whom Rehoboam made chief among his brothers (2 Chronicles 11:20-22)."
+      ]
+    },
+    {
+      "key": "ziyzaa2@2Ch.11.20",
+      "name": "Ziza",
+      "description": "Son of Rehoboam by Maacah, brother of King Abijah",
+      "summary": [
+        "Son of Rehoboam by Maacah daughter of Absalom; brother of Abijah, whom Rehoboam made chief among his brothers (2 Chronicles 11:20-22)."
+      ]
+    },
+    {
+      "key": "xelomiyt@2Ch.11.20",
+      "name": "Shelomith",
+      "description": "Child of Rehoboam by Maacah, named last after King Abijah",
+      "summary": [
+        "Child of Rehoboam by Maacah daughter of Absalom, named last after Abijah, Attai and Ziza (2 Chronicles 11:20)."
+      ]
+    },
+    {
+      "key": "3eazwwbaah@1Ki.22.42",
+      "name": "Azubah",
+      "description": "Daughter of Shilhi; wife of Asa, mother of King Jehoshaphat",
+      "summary": [
+        "Daughter of Shilhi; mother of Jehoshaphat king of Judah, Asa's son (1 Kings 22:42; 2 Chronicles 20:31)."
+      ]
+    },
     {
       "key": "yehwoxaapaa6@1Ki.15.24",
       "name": "Jehoshaphat",
@@ -3312,11 +3914,51 @@
         "He gave the kingdom to Jehoram his firstborn, and gifts and fortified cities to his six other sons (2 Chronicles 21:1-3)."
       ]
     },
-    { "key": "3eazareyaah@2Ch.21.2", "name": "Azariah", "description": "Son of Jehoshaphat, killed by his brother Jehoram when he took the kingdom" },
-    { "key": "ye7iy2eel@2Ch.21.2", "name": "Jehiel", "description": "Son of Jehoshaphat, killed by his brother Jehoram when he took the kingdom" },
-    { "key": "zekareyaahww@2Ch.21.2", "name": "Zechariah", "description": "Son of Jehoshaphat, killed by his brother Jehoram when he took the kingdom" },
-    { "key": "miykaa2eel@2Ch.21.2", "name": "Michael", "description": "Son of Jehoshaphat, killed by his brother Jehoram when he took the kingdom" },
-    { "key": "xepa6eyaahww@2Ch.21.2", "name": "Shephatiah", "description": "Son of Jehoshaphat, killed by his brother Jehoram when he took the kingdom" },
+    {
+      "key": "3eazareyaah@2Ch.21.2",
+      "name": "Azariah",
+      "description": "Son of Jehoshaphat, killed by his brother Jehoram when he took the kingdom",
+      "summary": [
+        "Son of Jehoshaphat, Jehoram's brother, the first named (2 Chronicles 21:2).",
+        "Jehoshaphat gave his sons silver, gold and fortified cities, but the kingdom to Jehoram the firstborn. When Jehoram was established he killed all his brothers with the sword (2 Chronicles 21:3-4)."
+      ]
+    },
+    {
+      "key": "ye7iy2eel@2Ch.21.2",
+      "name": "Jehiel",
+      "description": "Son of Jehoshaphat, killed by his brother Jehoram when he took the kingdom",
+      "summary": [
+        "Son of Jehoshaphat, Jehoram's brother (2 Chronicles 21:2).",
+        "Jehoram killed all his brothers with the sword when he was established in the kingdom (2 Chronicles 21:3-4)."
+      ]
+    },
+    {
+      "key": "zekareyaahww@2Ch.21.2",
+      "name": "Zechariah",
+      "description": "Son of Jehoshaphat, killed by his brother Jehoram when he took the kingdom",
+      "summary": [
+        "Son of Jehoshaphat, Jehoram's brother (2 Chronicles 21:2).",
+        "Jehoram killed all his brothers with the sword when he was established in the kingdom (2 Chronicles 21:3-4)."
+      ]
+    },
+    {
+      "key": "miykaa2eel@2Ch.21.2",
+      "name": "Michael",
+      "description": "Son of Jehoshaphat, killed by his brother Jehoram when he took the kingdom",
+      "summary": [
+        "Son of Jehoshaphat, Jehoram's brother (2 Chronicles 21:2).",
+        "Jehoram killed all his brothers with the sword when he was established in the kingdom (2 Chronicles 21:3-4)."
+      ]
+    },
+    {
+      "key": "xepa6eyaahww@2Ch.21.2",
+      "name": "Shephatiah",
+      "description": "Son of Jehoshaphat, killed by his brother Jehoram when he took the kingdom",
+      "summary": [
+        "Son of Jehoshaphat, Jehoram's brother, the last named (2 Chronicles 21:2).",
+        "Jehoram killed all his brothers with the sword when he was established in the kingdom (2 Chronicles 21:3-4)."
+      ]
+    },
     {
       "key": "3eataleyaahww@2Ki.8.26",
       "name": "Athaliah",
@@ -3331,7 +3973,14 @@
       "unlink": [["child", "yehwoxaeba3@2Ki.11.2"], ["sibling", "ywo2aax@1Ki.22.26"]],
       "link": [["child", "yehwoxaeba3@2Ki.11.2", "?"], ["sibling", "ywo2aax@1Ki.22.26", "?"]]
     },
-    { "key": "9ibeyaah@2Ki.12.1", "name": "Zibiah", "description": "Woman of Beersheba; mother of King Joash of Judah" },
+    {
+      "key": "9ibeyaah@2Ki.12.1",
+      "name": "Zibiah",
+      "description": "Woman of Beersheba; mother of King Joash of Judah",
+      "summary": [
+        "Of Beersheba; mother of Joash (Jehoash) king of Judah, Ahaziah's son, who began to reign at seven (2 Kings 12:1; 2 Chronicles 24:1)."
+      ]
+    },
     {
       "key": "zekareyaahww@2Ch.24.20",
       "name": "Zechariah",
@@ -3357,7 +4006,14 @@
         "A conspiracy was made against him in Jerusalem; he fled to Lachish and was killed there (2 Kings 14:19-20). Father of Uzziah by Jecoliah (2 Kings 15:1-2)."
       ]
     },
-    { "key": "yekaaleyaahww@2Ki.15.2", "name": "Jecoliah", "description": "Woman of Jerusalem; wife of Amaziah, mother of King Uzziah" },
+    {
+      "key": "yekaaleyaahww@2Ki.15.2",
+      "name": "Jecoliah",
+      "description": "Woman of Jerusalem; wife of Amaziah, mother of King Uzziah",
+      "summary": [
+        "Of Jerusalem; mother of Azariah (Uzziah) king of Judah, Amaziah's son (2 Kings 15:2; 2 Chronicles 26:3)."
+      ]
+    },
     {
       "key": "ywotaam@2Ki.15.5",
       "name": "Jotham",
@@ -3381,8 +4037,23 @@
         "He shut the doors of the house of Yahweh (2 Chronicles 28:24). Father of Hezekiah by Abi the daughter of Zechariah (2 Kings 18:1-2)."
       ]
     },
-    { "key": "ma3eaceeyaahww@2Ch.28.7", "name": "Maaseiah", "description": "\"The king's son\", killed by Zichri of Ephraim in the days of Ahaz" },
-    { "key": "7aepe9iy--baahh@2Ki.21.1", "name": "Hephzibah", "description": "Wife of Hezekiah; mother of King Manasseh" },
+    {
+      "key": "ma3eaceeyaahww@2Ch.28.7",
+      "name": "Maaseiah",
+      "description": "\"The king's son\", killed by Zichri of Ephraim in the days of Ahaz",
+      "summary": [
+        "\"The king's son\", killed by Zichri, a mighty man of Ephraim, with Azrikam the commander of the house and Elkanah who was second to the king, when Pekah struck Judah in the days of Ahaz (2 Chronicles 28:6-7).",
+        "The text does not say whose son he was."
+      ]
+    },
+    {
+      "key": "7aepe9iy--baahh@2Ki.21.1",
+      "name": "Hephzibah",
+      "description": "Wife of Hezekiah; mother of King Manasseh",
+      "summary": [
+        "Mother of Manasseh king of Judah, Hezekiah's son, who began to reign at twelve (2 Kings 21:1)."
+      ]
+    },
     {
       "key": "menaxxaeh@2Ki.20.21",
       "name": "Manasseh",
@@ -3395,12 +4066,57 @@
         "Father of Amon by Meshullemeth (2 Kings 21:18-19)."
       ]
     },
-    { "key": "mexullaemaet@2Ki.21.19", "name": "Meshullemeth", "description": "Daughter of Haruz of Jotbah; wife of Manasseh, mother of King Amon" },
-    { "key": "yediydaah@2Ki.22.1", "name": "Jedidah", "description": "Daughter of Adaiah of Bozkath; wife of Amon, mother of King Josiah" },
-    { "key": "7eamww6al@2Ki.23.31", "name": "Hamutal", "description": "Daughter of Jeremiah of Libnah; wife of Josiah, mother of Kings Jehoahaz and Zedekiah" },
-    { "key": "zebwwdaah@2Ki.23.36", "name": "Zebidah", "description": "Daughter of Pedaiah of Rumah; wife of Josiah, mother of King Jehoiakim" },
-    { "key": "ne7uxettaa2@2Ki.24.8", "name": "Nehushta", "description": "Daughter of Elnathan of Jerusalem; wife of Jehoiakim, mother of King Jehoiachin" },
-    { "key": "9ideqiyyaahww@1Ch.3.16", "name": "Zedekiah", "description": "Named after Jeconiah under the sons of Jehoiakim; not King Zedekiah, Josiah's son" },
+    {
+      "key": "mexullaemaet@2Ki.21.19",
+      "name": "Meshullemeth",
+      "description": "Daughter of Haruz of Jotbah; wife of Manasseh, mother of King Amon",
+      "summary": [
+        "Daughter of Haruz of Jotbah; mother of Amon king of Judah, Manasseh's son (2 Kings 21:19)."
+      ]
+    },
+    {
+      "key": "yediydaah@2Ki.22.1",
+      "name": "Jedidah",
+      "description": "Daughter of Adaiah of Bozkath; wife of Amon, mother of King Josiah",
+      "summary": [
+        "Daughter of Adaiah of Bozkath; mother of Josiah king of Judah, Amon's son, who began to reign at eight (2 Kings 22:1)."
+      ]
+    },
+    {
+      "key": "7eamww6al@2Ki.23.31",
+      "name": "Hamutal",
+      "description": "Daughter of Jeremiah of Libnah; wife of Josiah, mother of Kings Jehoahaz and Zedekiah",
+      "summary": [
+        "Daughter of Jeremiah of Libnah; Josiah's wife (2 Kings 23:31).",
+        "Mother of two kings of Judah: Jehoahaz, who reigned three months and was taken to Egypt, and Zedekiah (Mattaniah), the last king (2 Kings 23:31; 24:17-18; Jeremiah 52:1)."
+      ]
+    },
+    {
+      "key": "zebwwdaah@2Ki.23.36",
+      "name": "Zebidah",
+      "description": "Daughter of Pedaiah of Rumah; wife of Josiah, mother of King Jehoiakim",
+      "summary": [
+        "Daughter of Pedaiah of Rumah; Josiah's wife, mother of Jehoiakim king of Judah (2 Kings 23:36)."
+      ]
+    },
+    {
+      "key": "ne7uxettaa2@2Ki.24.8",
+      "name": "Nehushta",
+      "description": "Daughter of Elnathan of Jerusalem; wife of Jehoiakim, mother of King Jehoiachin",
+      "summary": [
+        "Daughter of Elnathan of Jerusalem; mother of Jehoiachin king of Judah, Jehoiakim's son (2 Kings 24:8).",
+        "She went into exile to Babylon with her son when Nebuchadnezzar took Jerusalem (2 Kings 24:12, 15; Jeremiah 29:2)."
+      ]
+    },
+    {
+      "key": "9ideqiyyaahww@1Ch.3.16",
+      "name": "Zedekiah",
+      "description": "Named after Jeconiah under the sons of Jehoiakim; not King Zedekiah, Josiah's son",
+      "summary": [
+        "Named among \"the sons of Jehoiakim: Jeconiah his son, Zedekiah his son\" (1 Chronicles 3:16). The text does not settle whether he was Jehoiakim's son or Jeconiah's.",
+        "King Zedekiah, Josiah's son, is another (1 Chronicles 3:15)."
+      ]
+    },
     {
       "key": "xe2alettiy2eel@1Ch.3.17",
       "name": "Shealtiel",
@@ -3413,43 +4129,335 @@
       ],
       "links": [["father", "yehwoyaakiyn@2Ki.24.6", ""], ["sibling", "9ideqiyyaahww@1Ch.3.16", "?"], ["sibling", "malekkiyraam@1Ch.3.18", ""], ["sibling", "ppedaayaahww@1Ch.3.18", ""], ["sibling", "xaene2a99ar@1Ch.3.18", ""], ["sibling", "yeqameyaah@1Ch.3.18", ""], ["sibling", "yehwoxaamaa3@1Ch.3.18", ""], ["sibling", "nedabeyaah@1Ch.3.18", ""], ["child", "zerubbaabael@1Ch.3.19", ""]]
     },
-    { "key": "malekkiyraam@1Ch.3.18", "name": "Malchiram", "description": "Son of King Jeconiah, born in the exile", "unlink": [["father", "xe2alettiy2eel@1Ch.3.17"]], "link": [["father", "yehwoyaakiyn@2Ki.24.6", ""], ["sibling", "xe2alettiy2eel@1Ch.3.17", ""]] },
-    { "key": "ppedaayaahww@1Ch.3.18", "name": "Pedaiah", "description": "Son of King Jeconiah; father of Zerubbabel and Shimei in the list of Chronicles", "unlink": [["father", "xe2alettiy2eel@1Ch.3.17"]], "link": [["father", "yehwoyaakiyn@2Ki.24.6", ""], ["sibling", "xe2alettiy2eel@1Ch.3.17", ""]] },
-    { "key": "xaene2a99ar@1Ch.3.18", "name": "Shenazzar", "description": "Son of King Jeconiah, born in the exile", "unlink": [["father", "xe2alettiy2eel@1Ch.3.17"]], "link": [["father", "yehwoyaakiyn@2Ki.24.6", ""], ["sibling", "xe2alettiy2eel@1Ch.3.17", ""]] },
-    { "key": "yeqameyaah@1Ch.3.18", "name": "Jekamiah", "description": "Son of King Jeconiah, born in the exile", "unlink": [["father", "xe2alettiy2eel@1Ch.3.17"]], "link": [["father", "yehwoyaakiyn@2Ki.24.6", ""], ["sibling", "xe2alettiy2eel@1Ch.3.17", ""]] },
-    { "key": "yehwoxaamaa3@1Ch.3.18", "name": "Hoshama", "description": "Son of King Jeconiah, born in the exile", "unlink": [["father", "xe2alettiy2eel@1Ch.3.17"]], "link": [["father", "yehwoyaakiyn@2Ki.24.6", ""], ["sibling", "xe2alettiy2eel@1Ch.3.17", ""]] },
-    { "key": "nedabeyaah@1Ch.3.18", "name": "Nedabiah", "description": "Son of King Jeconiah, born in the exile", "unlink": [["father", "xe2alettiy2eel@1Ch.3.17"]], "link": [["father", "yehwoyaakiyn@2Ki.24.6", ""], ["sibling", "xe2alettiy2eel@1Ch.3.17", ""]] },
-    { "key": "xime3iy@1Ch.3.19", "name": "Shimei", "description": "Son of Pedaiah, brother of Zerubbabel" },
-    { "key": "mexullaam@1Ch.3.19", "name": "Meshullam", "description": "Son of Zerubbabel, named first" },
-    { "key": "7eananeyaahww@1Ch.3.19", "name": "Hananiah", "note": "TIPNR made Rephaiah, Arnan, Obadiah and Shecaniah his sons. 1 Chronicles 3:21 names his sons Pelatiah and Jeshaiah, and goes on 'the sons of Rephaiah, the sons of Arnan, the sons of Obadiah, the sons of Shecaniah', without saying whose sons those four were. Their links are marked uncertain.", "description": "Son of Zerubbabel; father of Pelatiah and Jeshaiah", "unlink": [["child", "repaayaah@1Ch.3.21"], ["child", "2arenaan@1Ch.3.21"], ["child", "3obadeyaahww@1Ch.3.21"], ["child", "xekaneyaahww@1Ch.3.21"]], "link": [["child", "repaayaah@1Ch.3.21", "?"], ["child", "2arenaan@1Ch.3.21", "?"], ["child", "3obadeyaahww@1Ch.3.21", "?"], ["child", "xekaneyaahww@1Ch.3.21", "?"]] },
-    { "key": "xelomiyt@1Ch.3.19", "name": "Shelomith", "description": "Daughter of Zerubbabel, sister of Meshullam and Hananiah" },
-    { "key": "7eaxubaah@1Ch.3.20", "name": "Hashubah", "description": "Son of Zerubbabel, one of five named together" },
-    { "key": "2ohael@1Ch.3.20", "name": "Ohel", "description": "Son of Zerubbabel, one of five named together" },
-    { "key": "bbaeraekeyaah@1Ch.3.20", "name": "Berechiah", "description": "Son of Zerubbabel, one of five named together" },
-    { "key": "7easadeyaah@1Ch.3.20", "name": "Hasadiah", "description": "Son of Zerubbabel, one of five named together" },
-    { "key": "ywwxab-7aesaed@1Ch.3.20", "name": "Jushab-hesed", "description": "Son of Zerubbabel, one of five named together" },
-    { "key": "ppela6eyaahww@1Ch.3.21", "name": "Pelatiah", "description": "Son of Hananiah, grandson of Zerubbabel" },
-    { "key": "yexa3eyaah@1Ch.3.21", "name": "Jeshaiah", "description": "Son of Hananiah, grandson of Zerubbabel" },
-    { "key": "repaayaah@1Ch.3.21", "name": "Rephaiah", "description": "Head of a family of David's line after the exile, named after the sons of Hananiah", "unlink": [["father", "7eananeyaahww@1Ch.3.19"]], "link": [["father", "7eananeyaahww@1Ch.3.19", "?"]] },
-    { "key": "2arenaan@1Ch.3.21", "name": "Arnan", "description": "Head of a family of David's line after the exile, named after the sons of Hananiah", "unlink": [["father", "7eananeyaahww@1Ch.3.19"]], "link": [["father", "7eananeyaahww@1Ch.3.19", "?"]] },
-    { "key": "3obadeyaahww@1Ch.3.21", "name": "Obadiah", "description": "Head of a family of David's line after the exile, named after the sons of Hananiah", "unlink": [["father", "7eananeyaahww@1Ch.3.19"]], "link": [["father", "7eananeyaahww@1Ch.3.19", "?"]] },
-    { "key": "xekaneyaahww@1Ch.3.21", "name": "Shecaniah", "description": "Head of a family of David's line after the exile; father of Shemaiah", "unlink": [["father", "7eananeyaahww@1Ch.3.19"]], "link": [["father", "7eananeyaahww@1Ch.3.19", "?"]] },
-    { "key": "xema3eyaahww@1Ch.3.22", "name": "Shemaiah", "description": "Son of Shecaniah, of David's line after the exile; father of Hattush and his brothers" },
-    { "key": "7a66wwx@1Ch.3.22", "name": "Hattush", "description": "Son of Shemaiah, of David's line after the exile" },
-    { "key": "yige2aal@1Ch.3.22", "name": "Igal", "description": "Son of Shemaiah, of David's line after the exile" },
-    { "key": "bbaariy7a@1Ch.3.22", "name": "Bariah", "description": "Son of Shemaiah, of David's line after the exile" },
-    { "key": "ne3areyaah@1Ch.3.22", "name": "Neariah", "description": "Son of Shemaiah, of David's line after the exile; father of Elioenai" },
-    { "key": "xaapaa6@1Ch.3.22", "name": "Shaphat", "description": "Son of Shemaiah, of David's line after the exile" },
-    { "key": "2aeleywo3eeynay@1Ch.3.23", "name": "Elioenai", "description": "Son of Neariah, of David's line after the exile; father of seven sons" },
-    { "key": "7izeqiyyaahww@1Ch.3.23", "name": "Hizkiah", "description": "Son of Neariah, of David's line after the exile" },
-    { "key": "3azeriyqaam@1Ch.3.23", "name": "Azrikam", "description": "Son of Neariah, of David's line after the exile" },
-    { "key": "hwodaweyaah@1Ch.3.24", "name": "Hodaviah", "description": "Son of Elioenai, of the last generation of David's line that Chronicles names" },
-    { "key": "2aeleyaaxiyb@1Ch.3.24", "name": "Eliashib", "description": "Son of Elioenai, of the last generation of David's line that Chronicles names" },
-    { "key": "ppelaayaah@1Ch.3.24", "name": "Pelaiah", "description": "Son of Elioenai, of the last generation of David's line that Chronicles names" },
-    { "key": "3aqqwwb@1Ch.3.24", "name": "Akkub", "description": "Son of Elioenai, of the last generation of David's line that Chronicles names" },
-    { "key": "ywo7aanaan@1Ch.3.24", "name": "Johanan", "description": "Son of Elioenai, of the last generation of David's line that Chronicles names" },
-    { "key": "ddelaayaahww@1Ch.3.24", "name": "Delaiah", "description": "Son of Elioenai, of the last generation of David's line that Chronicles names" },
-    { "key": "3eanaaniy@1Ch.3.24", "name": "Anani", "description": "Son of Elioenai, of the last generation of David's line that Chronicles names" },
+    {
+      "key": "malekkiyraam@1Ch.3.18",
+      "name": "Malchiram",
+      "description": "Son of King Jeconiah, born in the exile",
+      "summary": [
+        "Son of Jeconiah \"the captive\", with Shealtiel, Pedaiah, Shenazzar, Jekamiah, Hoshama and Nedabiah (1 Chronicles 3:17-18)."
+      ],
+      "unlink": [["father", "xe2alettiy2eel@1Ch.3.17"]],
+      "link": [["father", "yehwoyaakiyn@2Ki.24.6", ""], ["sibling", "xe2alettiy2eel@1Ch.3.17", ""]]
+    },
+    {
+      "key": "ppedaayaahww@1Ch.3.18",
+      "name": "Pedaiah",
+      "description": "Son of King Jeconiah; father of Zerubbabel and Shimei in the list of Chronicles",
+      "summary": [
+        "Son of Jeconiah \"the captive\" (1 Chronicles 3:17-18).",
+        "Father of Zerubbabel and Shimei (1 Chronicles 3:19). Elsewhere Zerubbabel is \"the son of Shealtiel\", Pedaiah's brother (Ezra 3:2; Haggai 1:1; Matthew 1:12); the text does not reconcile them."
+      ],
+      "unlink": [["father", "xe2alettiy2eel@1Ch.3.17"]],
+      "link": [["father", "yehwoyaakiyn@2Ki.24.6", ""], ["sibling", "xe2alettiy2eel@1Ch.3.17", ""]]
+    },
+    {
+      "key": "xaene2a99ar@1Ch.3.18",
+      "name": "Shenazzar",
+      "description": "Son of King Jeconiah, born in the exile",
+      "summary": [
+        "Son of Jeconiah \"the captive\" (1 Chronicles 3:17-18)."
+      ],
+      "unlink": [["father", "xe2alettiy2eel@1Ch.3.17"]],
+      "link": [["father", "yehwoyaakiyn@2Ki.24.6", ""], ["sibling", "xe2alettiy2eel@1Ch.3.17", ""]]
+    },
+    {
+      "key": "yeqameyaah@1Ch.3.18",
+      "name": "Jekamiah",
+      "description": "Son of King Jeconiah, born in the exile",
+      "summary": [
+        "Son of Jeconiah \"the captive\" (1 Chronicles 3:17-18)."
+      ],
+      "unlink": [["father", "xe2alettiy2eel@1Ch.3.17"]],
+      "link": [["father", "yehwoyaakiyn@2Ki.24.6", ""], ["sibling", "xe2alettiy2eel@1Ch.3.17", ""]]
+    },
+    {
+      "key": "yehwoxaamaa3@1Ch.3.18",
+      "name": "Hoshama",
+      "description": "Son of King Jeconiah, born in the exile",
+      "summary": [
+        "Son of Jeconiah \"the captive\" (1 Chronicles 3:17-18)."
+      ],
+      "unlink": [["father", "xe2alettiy2eel@1Ch.3.17"]],
+      "link": [["father", "yehwoyaakiyn@2Ki.24.6", ""], ["sibling", "xe2alettiy2eel@1Ch.3.17", ""]]
+    },
+    {
+      "key": "nedabeyaah@1Ch.3.18",
+      "name": "Nedabiah",
+      "description": "Son of King Jeconiah, born in the exile",
+      "summary": [
+        "Son of Jeconiah \"the captive\", the last named (1 Chronicles 3:17-18)."
+      ],
+      "unlink": [["father", "xe2alettiy2eel@1Ch.3.17"]],
+      "link": [["father", "yehwoyaakiyn@2Ki.24.6", ""], ["sibling", "xe2alettiy2eel@1Ch.3.17", ""]]
+    },
+    {
+      "key": "xime3iy@1Ch.3.19",
+      "name": "Shimei",
+      "description": "Son of Pedaiah, brother of Zerubbabel",
+      "summary": [
+        "Son of Pedaiah, Jeconiah's son; brother of Zerubbabel (1 Chronicles 3:19)."
+      ]
+    },
+    {
+      "key": "mexullaam@1Ch.3.19",
+      "name": "Meshullam",
+      "description": "Son of Zerubbabel, named first",
+      "summary": [
+        "Son of Zerubbabel, named first, with Hananiah and their sister Shelomith (1 Chronicles 3:19)."
+      ]
+    },
+    {
+      "key": "7eananeyaahww@1Ch.3.19",
+      "name": "Hananiah",
+      "note": "TIPNR made Rephaiah, Arnan, Obadiah and Shecaniah his sons. 1 Chronicles 3:21 names his sons Pelatiah and Jeshaiah, and goes on 'the sons of Rephaiah, the sons of Arnan, the sons of Obadiah, the sons of Shecaniah', without saying whose sons those four were. Their links are marked uncertain.",
+      "description": "Son of Zerubbabel; father of Pelatiah and Jeshaiah",
+      "summary": [
+        "Son of Zerubbabel, brother of Meshullam and Shelomith (1 Chronicles 3:19).",
+        "Father of Pelatiah and Jeshaiah (1 Chronicles 3:21)."
+      ],
+      "unlink": [["child", "repaayaah@1Ch.3.21"], ["child", "2arenaan@1Ch.3.21"], ["child", "3obadeyaahww@1Ch.3.21"], ["child", "xekaneyaahww@1Ch.3.21"]],
+      "link": [["child", "repaayaah@1Ch.3.21", "?"], ["child", "2arenaan@1Ch.3.21", "?"], ["child", "3obadeyaahww@1Ch.3.21", "?"], ["child", "xekaneyaahww@1Ch.3.21", "?"]]
+    },
+    {
+      "key": "xelomiyt@1Ch.3.19",
+      "name": "Shelomith",
+      "description": "Daughter of Zerubbabel, sister of Meshullam and Hananiah",
+      "summary": [
+        "Daughter of Zerubbabel, \"their sister\", of Meshullam and Hananiah (1 Chronicles 3:19)."
+      ]
+    },
+    {
+      "key": "7eaxubaah@1Ch.3.20",
+      "name": "Hashubah",
+      "description": "Son of Zerubbabel, one of five named together",
+      "summary": [
+        "Son of Zerubbabel, one of five named together after Meshullam, Hananiah and Shelomith: Hashubah, Ohel, Berechiah, Hasadiah and Jushab-hesed (1 Chronicles 3:20)."
+      ]
+    },
+    {
+      "key": "2ohael@1Ch.3.20",
+      "name": "Ohel",
+      "description": "Son of Zerubbabel, one of five named together",
+      "summary": [
+        "Son of Zerubbabel, one of the five named together in 1 Chronicles 3:20."
+      ]
+    },
+    {
+      "key": "bbaeraekeyaah@1Ch.3.20",
+      "name": "Berechiah",
+      "description": "Son of Zerubbabel, one of five named together",
+      "summary": [
+        "Son of Zerubbabel, one of the five named together in 1 Chronicles 3:20."
+      ]
+    },
+    {
+      "key": "7easadeyaah@1Ch.3.20",
+      "name": "Hasadiah",
+      "description": "Son of Zerubbabel, one of five named together",
+      "summary": [
+        "Son of Zerubbabel, one of the five named together in 1 Chronicles 3:20."
+      ]
+    },
+    {
+      "key": "ywwxab-7aesaed@1Ch.3.20",
+      "name": "Jushab-hesed",
+      "description": "Son of Zerubbabel, one of five named together",
+      "summary": [
+        "Son of Zerubbabel, the last of the five named together in 1 Chronicles 3:20."
+      ]
+    },
+    {
+      "key": "ppela6eyaahww@1Ch.3.21",
+      "name": "Pelatiah",
+      "description": "Son of Hananiah, grandson of Zerubbabel",
+      "summary": [
+        "Son of Hananiah, grandson of Zerubbabel, with Jeshaiah (1 Chronicles 3:21)."
+      ]
+    },
+    {
+      "key": "yexa3eyaah@1Ch.3.21",
+      "name": "Jeshaiah",
+      "description": "Son of Hananiah, grandson of Zerubbabel",
+      "summary": [
+        "Son of Hananiah, grandson of Zerubbabel, with Pelatiah (1 Chronicles 3:21)."
+      ]
+    },
+    {
+      "key": "repaayaah@1Ch.3.21",
+      "name": "Rephaiah",
+      "description": "Head of a family of David's line after the exile, named after the sons of Hananiah",
+      "summary": [
+        "Named in David's line after the sons of Hananiah: \"the sons of Rephaiah, the sons of Arnan, the sons of Obadiah, the sons of Shecaniah\" (1 Chronicles 3:21).",
+        "The text does not say how he joins to Hananiah."
+      ],
+      "unlink": [["father", "7eananeyaahww@1Ch.3.19"]],
+      "link": [["father", "7eananeyaahww@1Ch.3.19", "?"]]
+    },
+    {
+      "key": "2arenaan@1Ch.3.21",
+      "name": "Arnan",
+      "description": "Head of a family of David's line after the exile, named after the sons of Hananiah",
+      "summary": [
+        "Named in David's line after the sons of Hananiah: \"the sons of Rephaiah, the sons of Arnan, the sons of Obadiah, the sons of Shecaniah\" (1 Chronicles 3:21).",
+        "The text does not say how he joins to Hananiah."
+      ],
+      "unlink": [["father", "7eananeyaahww@1Ch.3.19"]],
+      "link": [["father", "7eananeyaahww@1Ch.3.19", "?"]]
+    },
+    {
+      "key": "3obadeyaahww@1Ch.3.21",
+      "name": "Obadiah",
+      "description": "Head of a family of David's line after the exile, named after the sons of Hananiah",
+      "summary": [
+        "Named in David's line after the sons of Hananiah: \"the sons of Rephaiah, the sons of Arnan, the sons of Obadiah, the sons of Shecaniah\" (1 Chronicles 3:21).",
+        "The text does not say how he joins to Hananiah."
+      ],
+      "unlink": [["father", "7eananeyaahww@1Ch.3.19"]],
+      "link": [["father", "7eananeyaahww@1Ch.3.19", "?"]]
+    },
+    {
+      "key": "xekaneyaahww@1Ch.3.21",
+      "name": "Shecaniah",
+      "description": "Head of a family of David's line after the exile; father of Shemaiah",
+      "summary": [
+        "Named in David's line after the sons of Hananiah, the last of four whose sons are counted (1 Chronicles 3:21).",
+        "\"The sons of Shecaniah: Shemaiah\" (1 Chronicles 3:22)."
+      ],
+      "unlink": [["father", "7eananeyaahww@1Ch.3.19"]],
+      "link": [["father", "7eananeyaahww@1Ch.3.19", "?"]]
+    },
+    {
+      "key": "xema3eyaahww@1Ch.3.22",
+      "name": "Shemaiah",
+      "description": "Son of Shecaniah, of David's line after the exile; father of Hattush and his brothers",
+      "summary": [
+        "Son of Shecaniah, of David's line after the exile (1 Chronicles 3:22).",
+        "\"The sons of Shemaiah: Hattush, Igal, Bariah, Neariah and Shaphat, six\"; the verse names five (1 Chronicles 3:22)."
+      ]
+    },
+    {
+      "key": "7a66wwx@1Ch.3.22",
+      "name": "Hattush",
+      "description": "Son of Shemaiah, of David's line after the exile",
+      "summary": [
+        "Son of Shemaiah, of David's line after the exile (1 Chronicles 3:22).",
+        "Hattush \"of the sons of David\" came up with Ezra (Ezra 8:2); the text does not say whether he is this man."
+      ]
+    },
+    {
+      "key": "yige2aal@1Ch.3.22",
+      "name": "Igal",
+      "description": "Son of Shemaiah, of David's line after the exile",
+      "summary": [
+        "Son of Shemaiah, of David's line after the exile (1 Chronicles 3:22)."
+      ]
+    },
+    {
+      "key": "bbaariy7a@1Ch.3.22",
+      "name": "Bariah",
+      "description": "Son of Shemaiah, of David's line after the exile",
+      "summary": [
+        "Son of Shemaiah, of David's line after the exile (1 Chronicles 3:22)."
+      ]
+    },
+    {
+      "key": "ne3areyaah@1Ch.3.22",
+      "name": "Neariah",
+      "description": "Son of Shemaiah, of David's line after the exile; father of Elioenai",
+      "summary": [
+        "Son of Shemaiah, of David's line after the exile (1 Chronicles 3:22).",
+        "Father of Elioenai, Hizkiah and Azrikam (1 Chronicles 3:23)."
+      ]
+    },
+    {
+      "key": "xaapaa6@1Ch.3.22",
+      "name": "Shaphat",
+      "description": "Son of Shemaiah, of David's line after the exile",
+      "summary": [
+        "Son of Shemaiah, of David's line after the exile, the last named (1 Chronicles 3:22)."
+      ]
+    },
+    {
+      "key": "2aeleywo3eeynay@1Ch.3.23",
+      "name": "Elioenai",
+      "description": "Son of Neariah, of David's line after the exile; father of seven sons",
+      "summary": [
+        "Son of Neariah, of David's line after the exile (1 Chronicles 3:23).",
+        "Father of seven sons: Hodaviah, Eliashib, Pelaiah, Akkub, Johanan, Delaiah and Anani (1 Chronicles 3:24)."
+      ]
+    },
+    {
+      "key": "7izeqiyyaahww@1Ch.3.23",
+      "name": "Hizkiah",
+      "description": "Son of Neariah, of David's line after the exile",
+      "summary": [
+        "Son of Neariah, of David's line after the exile (1 Chronicles 3:23)."
+      ]
+    },
+    {
+      "key": "3azeriyqaam@1Ch.3.23",
+      "name": "Azrikam",
+      "description": "Son of Neariah, of David's line after the exile",
+      "summary": [
+        "Son of Neariah, of David's line after the exile (1 Chronicles 3:23)."
+      ]
+    },
+    {
+      "key": "hwodaweyaah@1Ch.3.24",
+      "name": "Hodaviah",
+      "description": "Son of Elioenai, of the last generation of David's line that Chronicles names",
+      "summary": [
+        "First of the seven sons of Elioenai, the last generation of David's line that Chronicles names (1 Chronicles 3:24)."
+      ]
+    },
+    {
+      "key": "2aeleyaaxiyb@1Ch.3.24",
+      "name": "Eliashib",
+      "description": "Son of Elioenai, of the last generation of David's line that Chronicles names",
+      "summary": [
+        "Son of Elioenai, of the last generation of David's line that Chronicles names (1 Chronicles 3:24)."
+      ]
+    },
+    {
+      "key": "ppelaayaah@1Ch.3.24",
+      "name": "Pelaiah",
+      "description": "Son of Elioenai, of the last generation of David's line that Chronicles names",
+      "summary": [
+        "Son of Elioenai, of the last generation of David's line that Chronicles names (1 Chronicles 3:24)."
+      ]
+    },
+    {
+      "key": "3aqqwwb@1Ch.3.24",
+      "name": "Akkub",
+      "description": "Son of Elioenai, of the last generation of David's line that Chronicles names",
+      "summary": [
+        "Son of Elioenai, of the last generation of David's line that Chronicles names (1 Chronicles 3:24)."
+      ]
+    },
+    {
+      "key": "ywo7aanaan@1Ch.3.24",
+      "name": "Johanan",
+      "description": "Son of Elioenai, of the last generation of David's line that Chronicles names",
+      "summary": [
+        "Son of Elioenai, of the last generation of David's line that Chronicles names (1 Chronicles 3:24)."
+      ]
+    },
+    {
+      "key": "ddelaayaahww@1Ch.3.24",
+      "name": "Delaiah",
+      "description": "Son of Elioenai, of the last generation of David's line that Chronicles names",
+      "summary": [
+        "Son of Elioenai, of the last generation of David's line that Chronicles names (1 Chronicles 3:24)."
+      ]
+    },
+    {
+      "key": "3eanaaniy@1Ch.3.24",
+      "name": "Anani",
+      "description": "Son of Elioenai, of the last generation of David's line that Chronicles names",
+      "summary": [
+        "Last of the seven sons of Elioenai, the last generation of David's line that Chronicles names (1 Chronicles 3:24)."
+      ]
+    },
     { "key": "abioud@Mat.1.13", "name": "Abiud", "description": "Son of Zerubbabel and father of Eliakim, in Matthew's line from Zerubbabel to Joseph" },
     { "key": "matqan@Mat.1.15", "name": "Matthan", "note": "TIPNR put nine unnamed generations between him and Jacob, 'inferred from the number of generations in Luke 3'. Matthew 1:15 says 'Matthan fathered Jacob', and 1:17 counts the generations. Jacob is linked as his son.", "description": "Son of Eleazar and father of Jacob, the grandfather of Joseph, in Matthew's line", "links": [["father", "eleazar@Mat.1.15", ""], ["child", "iakwb@Mat.1.15", ""]] },
     { "key": "iakwb@Mat.1.15", "name": "Jacob", "note": "TIPNR made him the son of the last of nine unnamed generations after Matthan (see Matthan), and gave him a second son, Alphaeus, uncertainly. That rests on Hegesippus, who says Clopas was the brother of Joseph (Eusebius, Church History 3.11), and on Clopas being Alphaeus; no verse says either.", "description": "Son of Matthan; father of Joseph the husband of Mary", "links": [["father", "matqan@Mat.1.15", ""], ["child", "iwshf@Mat.1.16", ""]] },
@@ -3575,11 +4583,56 @@
         "The Merarite clans camped on the north side of the tabernacle and carried its frames, bars, pillars and bases, under Ithamar (Numbers 3:33-37; 4:29-33)."
       ]
     },
-    { "key": "3ameraam@Exo.6.18", "name": "Amram", "description": "Son of Kohath, grandson of Levi; husband of Jochebed, father of Aaron, Moses and Miriam" },
-    { "key": "yi9ehaar@Exo.6.18", "name": "Izhar", "description": "Son of Kohath, uncle of Moses and Aaron; father of Korah" },
-    { "key": "7aeberwon@Exo.6.18", "name": "Hebron", "description": "Son of Kohath, uncle of Moses and Aaron" },
-    { "key": "3uzziy2eel@Exo.6.18", "name": "Uzziel", "description": "Youngest son of Kohath, uncle of Moses and Aaron; father of Mishael and Elzaphan" },
-    { "key": "ywokaebaed@Exo.6.20", "name": "Jochebed", "description": "Daughter of Levi, born in Egypt; wife of Amram, mother of Aaron, Moses and Miriam" },
+    {
+      "key": "3ameraam@Exo.6.18",
+      "name": "Amram",
+      "description": "Son of Kohath, grandson of Levi; husband of Jochebed, father of Aaron, Moses and Miriam",
+      "summary": [
+        "Son of Kohath, grandson of Levi (Exodus 6:18; Numbers 3:19; 1 Chronicles 6:2).",
+        "He took Jochebed, his father's sister, as his wife; she bore him Aaron and Moses, and Miriam their sister (Exodus 6:20; Numbers 26:59; 1 Chronicles 6:3).",
+        "He lived 137 years (Exodus 6:20). The Amramites were among the clans of Kohath (Numbers 3:27; 1 Chronicles 26:23)."
+      ]
+    },
+    {
+      "key": "yi9ehaar@Exo.6.18",
+      "name": "Izhar",
+      "description": "Son of Kohath, uncle of Moses and Aaron; father of Korah",
+      "summary": [
+        "Son of Kohath, brother of Amram; so the uncle of Moses and Aaron (Exodus 6:18; 1 Chronicles 6:2, 18).",
+        "Father of Korah, Nepheg and Zichri (Exodus 6:21). Korah the son of Izhar led the rebellion against Moses and Aaron (Numbers 16:1).",
+        "The Izharites under Shelomith served in David's day; Chenaniah and his sons were officers and judges over Israel (1 Chronicles 23:18; 24:22; 26:29)."
+      ]
+    },
+    {
+      "key": "7aeberwon@Exo.6.18",
+      "name": "Hebron",
+      "description": "Son of Kohath, uncle of Moses and Aaron",
+      "summary": [
+        "Third son of Kohath, uncle of Moses and Aaron (Exodus 6:18; Numbers 3:19; 1 Chronicles 6:2).",
+        "The Hebronites, with Eliel their chief and his eighty brothers, brought up the ark under David (1 Chronicles 15:9).",
+        "In David's fortieth year the Hebronites were found at Jazer in Gilead; Hashabiah and Jerijah and their brothers were set over Israel on both sides of the Jordan for the work of Yahweh and the service of the king (1 Chronicles 23:19; 26:30-32)."
+      ]
+    },
+    {
+      "key": "3uzziy2eel@Exo.6.18",
+      "name": "Uzziel",
+      "description": "Youngest son of Kohath, uncle of Moses and Aaron; father of Mishael and Elzaphan",
+      "summary": [
+        "Youngest son of Kohath, uncle of Moses and Aaron (Exodus 6:18; 1 Chronicles 6:2).",
+        "Father of Mishael, Elzaphan and Sithri (Exodus 6:22). Moses called Mishael and Elzaphan to carry out their dead kinsmen Nadab and Abihu (Leviticus 10:4). Elizaphan son of Uzziel was chief of the Kohathites in the wilderness (Numbers 3:30).",
+        "The sons of Uzziel, with Amminadab their chief and his 112 brothers, brought up the ark under David (1 Chronicles 15:10; 23:20; 24:24)."
+      ]
+    },
+    {
+      "key": "ywokaebaed@Exo.6.20",
+      "name": "Jochebed",
+      "description": "Daughter of Levi, born in Egypt; wife of Amram, mother of Aaron, Moses and Miriam",
+      "summary": [
+        "Daughter of Levi, born to Levi in Egypt (Numbers 26:59).",
+        "She was the sister of Amram's father Kohath; Amram took her as his wife, and she bore him Aaron, Moses and Miriam (Exodus 6:20; Numbers 26:59).",
+        "Exodus 2:1-10 tells, without naming her, how a woman of Levi hid her son three months and set him in the reeds of the Nile, and was given him back to nurse."
+      ]
+    },
     {
       "key": "mireyaam@Exo.15.20",
       "name": "Miriam",
@@ -3623,11 +4676,60 @@
         "Hebrews sets the priesthood of Christ, after the order of Melchizedek, above his (Hebrews 5:4-6; 7:11)."
       ]
     },
-    { "key": "9ipporaah@Exo.2.21", "name": "Zipporah", "description": "Daughter of Jethro (Reuel) the priest of Midian; wife of Moses, mother of Gershom and Eliezer" },
-    { "key": "ggeerexom@Exo.2.22", "name": "Gershom", "description": "Firstborn of Moses and Zipporah, born in Midian", "note": "TIPNR made Shebuel his son. Shebuel was over the treasuries under David (1 Chronicles 26:24); he is of Gershom's line, and the link is marked as to a descendant.", "unlink": [["child", "xebww2eel@1Ch.23.16"]], "link": [["child", "xebww2eel@1Ch.23.16", "a"]] },
-    { "key": "2eaeliy3aezaer@Exo.18.4", "name": "Eliezer", "description": "Second son of Moses and Zipporah; father of Rehabiah" },
-    { "key": "naadaab@Exo.6.23", "name": "Nadab", "description": "Firstborn of Aaron; he and Abihu died offering strange fire before Yahweh" },
-    { "key": "2eabiyhww2@Exo.6.23", "name": "Abihu", "description": "Second son of Aaron; he and Nadab died offering strange fire before Yahweh" },
+    {
+      "key": "9ipporaah@Exo.2.21",
+      "name": "Zipporah",
+      "description": "Daughter of Jethro (Reuel) the priest of Midian; wife of Moses, mother of Gershom and Eliezer",
+      "summary": [
+        "Daughter of the priest of Midian, Reuel (Jethro); given to Moses as his wife (Exodus 2:21).",
+        "She bore him Gershom and Eliezer (Exodus 2:22; 18:3-4).",
+        "On the way to Egypt, when Yahweh sought to kill Moses, she cut off her son's foreskin and touched his feet with it: \"Surely a bridegroom of blood you are to me\" (Exodus 4:24-26).",
+        "Moses sent her back, and Jethro brought her and her sons to him in the wilderness (Exodus 18:2-6)."
+      ]
+    },
+    {
+      "key": "ggeerexom@Exo.2.22",
+      "name": "Gershom",
+      "description": "Firstborn of Moses and Zipporah, born in Midian",
+      "summary": [
+        "Firstborn of Moses and Zipporah, born in Midian. Moses named him \"for I have been a sojourner in a foreign land\" (Exodus 2:22; 18:3).",
+        "His sons were counted with the tribe of Levi; Shebuel was chief of them (1 Chronicles 23:14-16), and \"Shebuel the son of Gershom, the son of Moses\" was over David's treasuries (1 Chronicles 26:24).",
+        "The priest of Dan's idol was \"Jonathan the son of Gershom, the son of Manasseh\"; the Hebrew writes Manasseh with a raised nun over the letters of Moses (Judges 18:30)."
+      ],
+      "note": "TIPNR made Shebuel his son. Shebuel was over the treasuries under David (1 Chronicles 26:24); he is of Gershom's line, and the link is marked as to a descendant.",
+      "unlink": [["child", "xebww2eel@1Ch.23.16"]],
+      "link": [["child", "xebww2eel@1Ch.23.16", "a"]]
+    },
+    {
+      "key": "2eaeliy3aezaer@Exo.18.4",
+      "name": "Eliezer",
+      "description": "Second son of Moses and Zipporah; father of Rehabiah",
+      "summary": [
+        "Second son of Moses and Zipporah. Moses named him \"for the God of my father was my help, and delivered me from the sword of Pharaoh\" (Exodus 18:4).",
+        "He had one son, Rehabiah, whose sons were very many (1 Chronicles 23:15, 17). Shelomoth, of his line through Rehabiah, Jeshaiah, Joram and Zichri, was over the treasuries of the dedicated things (1 Chronicles 26:25-26)."
+      ]
+    },
+    {
+      "key": "naadaab@Exo.6.23",
+      "name": "Nadab",
+      "description": "Firstborn of Aaron; he and Abihu died offering strange fire before Yahweh",
+      "summary": [
+        "Firstborn of Aaron and Elisheba (Exodus 6:23; Numbers 3:2).",
+        "With Abihu and seventy elders he went up the mountain with Moses and Aaron and they saw the God of Israel (Exodus 24:1, 9-11).",
+        "He was anointed a priest with his father and brothers (Exodus 28:1).",
+        "He and Abihu offered strange fire before Yahweh, which he had not commanded them; fire came out from before Yahweh and consumed them. They died without sons (Leviticus 10:1-2; Numbers 3:4; 26:61; 1 Chronicles 24:2)."
+      ]
+    },
+    {
+      "key": "2eabiyhww2@Exo.6.23",
+      "name": "Abihu",
+      "description": "Second son of Aaron; he and Nadab died offering strange fire before Yahweh",
+      "summary": [
+        "Second son of Aaron and Elisheba (Exodus 6:23; Numbers 3:2).",
+        "With Nadab and seventy elders he went up the mountain and saw the God of Israel (Exodus 24:1, 9-11), and was anointed a priest (Exodus 28:1).",
+        "He and Nadab offered strange fire before Yahweh and were consumed by fire from before Yahweh; they died without sons (Leviticus 10:1-2; Numbers 3:4; 26:61; 1 Chronicles 24:2)."
+      ]
+    },
     {
       "key": "2aele3aazaar@Exo.6.23",
       "name": "Eleazar",
@@ -3640,8 +4742,27 @@
         "He died and was buried at Gibeah of Phinehas his son, in the hill country of Ephraim (Joshua 24:33)."
       ]
     },
-    { "key": "2iytaamaar@Exo.6.23", "name": "Ithamar", "note": "TIPNR hung four unnamed generations from him down to Eli, 'inferred from 1 Kings 2:27'. Eli's father is not named; Eli is linked to him as an ancestor instead (see Eli).", "description": "Youngest son of Aaron; priest over the Levites' work on the tabernacle, and ancestor of Eli's house", "unlink": [["child", "2iytaamaar@1Ki.2.27a"]] },
-    { "key": "daughter-of-putiel@Exo.6.25", "name": "daughter of Putiel", "description": "One of the daughters of Putiel; wife of Eleazar, mother of Phinehas" },
+    {
+      "key": "2iytaamaar@Exo.6.23",
+      "name": "Ithamar",
+      "note": "TIPNR hung four unnamed generations from him down to Eli, 'inferred from 1 Kings 2:27'. Eli's father is not named; Eli is linked to him as an ancestor instead (see Eli).",
+      "description": "Youngest son of Aaron; priest over the Levites' work on the tabernacle, and ancestor of Eli's house",
+      "summary": [
+        "Youngest son of Aaron and Elisheba; anointed a priest with his father and brothers (Exodus 6:23; 28:1).",
+        "He kept the reckoning of the tabernacle, and the Gershonites and Merarites served under his hand (Exodus 38:21; Numbers 4:28, 33; 7:8).",
+        "After Nadab and Abihu died, Moses was angry with him and Eleazar that the sin offering was not eaten in the holy place; Aaron answered for them (Leviticus 10:6, 12, 16-20).",
+        "His house was one of the two from which David divided the priests into courses: eight from Ithamar, sixteen from Eleazar; Ahimelech the son of Abiathar was of his sons (1 Chronicles 24:1-6). Daniel of the sons of Ithamar came up with Ezra (Ezra 8:2)."
+      ],
+      "unlink": [["child", "2iytaamaar@1Ki.2.27a"]]
+    },
+    {
+      "key": "daughter-of-putiel@Exo.6.25",
+      "name": "daughter of Putiel",
+      "description": "One of the daughters of Putiel; wife of Eleazar, mother of Phinehas",
+      "summary": [
+        "One of the daughters of Putiel, whom Eleazar son of Aaron took as his wife; she bore him Phinehas (Exodus 6:25)."
+      ]
+    },
     {
       "key": "ppiyne7aas@Exo.6.25",
       "name": "Phinehas",
@@ -3653,9 +4774,36 @@
         "He stood before the ark in the days of the war with Benjamin (Judges 20:28). Father of Abishua (1 Chronicles 6:4)."
       ]
     },
-    { "key": "2eabiyxww3a@1Ch.6.4", "name": "Abishua", "description": "Son of Phinehas, great-grandson of Aaron, in the line of the high priests" },
-    { "key": "nwwn@Exo.33.11", "name": "Nun", "description": "Son of Elishama, of Ephraim; father of Joshua" },
-    { "key": "yepunnaeh@Num.13.6", "name": "Jephunneh", "description": "A Kenizzite; father of Caleb", "unlink": [["child", "qenaz@Num.32.12"]], "link": [["child", "qenaz@Num.32.12", "?"]] },
+    {
+      "key": "2eabiyxww3a@1Ch.6.4",
+      "name": "Abishua",
+      "description": "Son of Phinehas, great-grandson of Aaron, in the line of the high priests",
+      "summary": [
+        "Son of Phinehas, grandson of Eleazar, Aaron's son; father of Bukki, in the line of the high priests (1 Chronicles 6:4-5, 50).",
+        "Ezra is traced to Aaron through him (Ezra 7:5)."
+      ]
+    },
+    {
+      "key": "nwwn@Exo.33.11",
+      "name": "Nun",
+      "description": "Son of Elishama, of Ephraim; father of Joshua",
+      "summary": [
+        "Father of Joshua, Moses' servant, who is called \"Joshua the son of Nun\" throughout (Exodus 33:11; Numbers 13:8, 16; Joshua 1:1).",
+        "Of Ephraim: 1 Chronicles 7:27 has him in Ephraim's line, \"Non his son, Joshua his son\"."
+      ]
+    },
+    {
+      "key": "yepunnaeh@Num.13.6",
+      "name": "Jephunneh",
+      "description": "A Kenizzite; father of Caleb",
+      "summary": [
+        "Father of Caleb, who is called \"Caleb the son of Jephunneh\" (Numbers 13:6; 14:6, 30, 38; Joshua 14:6).",
+        "A Kenizzite: \"Caleb the son of Jephunneh the Kenizzite\" (Numbers 32:12; Joshua 14:6, 14).",
+        "Caleb's sons were Iru, Elah and Naam (1 Chronicles 4:15)."
+      ],
+      "unlink": [["child", "qenaz@Num.32.12"]],
+      "link": [["child", "qenaz@Num.32.12", "?"]]
+    },
     {
       "key": "kkaaleeb@Num.13.6",
       "name": "Caleb",
@@ -3668,14 +4816,79 @@
         "His sons were Iru, Elah and Naam (1 Chronicles 4:15). He is not Caleb the son of Hezron (1 Chronicles 2:18)."
       ]
     },
-    { "key": "qenaz@Num.32.12", "name": "Kenaz", "note": "TIPNR made him a son of Jephunneh, brother of Caleb. Judges 1:13 has 'Othniel the son of Kenaz, Caleb's younger brother', which may say it of Kenaz or of Othniel; the link is marked uncertain.", "description": "Father of Othniel and Seraiah; kin of Caleb", "unlink": [["father", "yepunnaeh@Num.13.6"]], "link": [["father", "yepunnaeh@Num.13.6", "?"]] },
-    { "key": "3akesaah@Jos.15.16", "name": "Achsah", "description": "Daughter of Caleb; wife of Othniel, who asked her father for springs of water" },
-    { "key": "3iyrww@1Ch.4.15", "name": "Iru", "description": "Son of Caleb the son of Jephunneh" },
-    { "key": "2eelaah@1Ch.4.15", "name": "Elah", "description": "Son of Caleb the son of Jephunneh; father of Kenaz" },
-    { "key": "naa3am@1Ch.4.15", "name": "Naam", "description": "Son of Caleb the son of Jephunneh" },
-    { "key": "ceraayaahww@1Ch.4.13", "name": "Seraiah", "description": "Son of Kenaz, brother of Othniel; father of Joab, the father of the valley of craftsmen" },
-    { "key": "7eatat@1Ch.4.13", "name": "Hathath", "description": "Son of Othniel" },
-    { "key": "me3wonotay@1Ch.4.14", "name": "Meonothai", "description": "Father of Ophrah, named next after Othniel's son Hathath" },
+    {
+      "key": "qenaz@Num.32.12",
+      "name": "Kenaz",
+      "note": "TIPNR made him a son of Jephunneh, brother of Caleb. Judges 1:13 has 'Othniel the son of Kenaz, Caleb's younger brother', which may say it of Kenaz or of Othniel; the link is marked uncertain.",
+      "description": "Father of Othniel and Seraiah; kin of Caleb",
+      "summary": [
+        "Father of Othniel, who took Debir and was given Achsah, and of Seraiah (Joshua 15:17; Judges 1:13; 3:9, 11; 1 Chronicles 4:13).",
+        "Othniel is called \"the son of Kenaz, Caleb's younger brother\" (Judges 1:13; 3:9).",
+        "Caleb is called \"the Kenizzite\", of the clan of Kenaz (Numbers 32:12; Joshua 14:6, 14); the text does not say whether he was of this man."
+      ],
+      "unlink": [["father", "yepunnaeh@Num.13.6"]],
+      "link": [["father", "yepunnaeh@Num.13.6", "?"]]
+    },
+    {
+      "key": "3akesaah@Jos.15.16",
+      "name": "Achsah",
+      "description": "Daughter of Caleb; wife of Othniel, who asked her father for springs of water",
+      "summary": [
+        "Daughter of Caleb. He promised her as wife to whoever struck Kiriath-sepher (Debir), and Othniel son of Kenaz took it (Joshua 15:16-17; Judges 1:12-13).",
+        "She urged her husband to ask her father for a field, and herself asked Caleb for a blessing: \"Give me also springs of water\". He gave her the upper and lower springs (Joshua 15:18-19; Judges 1:14-15; 1 Chronicles 2:49)."
+      ]
+    },
+    {
+      "key": "3iyrww@1Ch.4.15",
+      "name": "Iru",
+      "description": "Son of Caleb the son of Jephunneh",
+      "summary": [
+        "First-named son of Caleb the son of Jephunneh (1 Chronicles 4:15)."
+      ]
+    },
+    {
+      "key": "2eelaah@1Ch.4.15",
+      "name": "Elah",
+      "description": "Son of Caleb the son of Jephunneh; father of Kenaz",
+      "summary": [
+        "Son of Caleb the son of Jephunneh (1 Chronicles 4:15).",
+        "Father of Kenaz (1 Chronicles 4:15)."
+      ]
+    },
+    {
+      "key": "naa3am@1Ch.4.15",
+      "name": "Naam",
+      "description": "Son of Caleb the son of Jephunneh",
+      "summary": [
+        "Son of Caleb the son of Jephunneh (1 Chronicles 4:15)."
+      ]
+    },
+    {
+      "key": "ceraayaahww@1Ch.4.13",
+      "name": "Seraiah",
+      "description": "Son of Kenaz, brother of Othniel; father of Joab, the father of the valley of craftsmen",
+      "summary": [
+        "Son of Kenaz, brother of Othniel, of Judah (1 Chronicles 4:13).",
+        "Father of Joab, \"the father of Ge-harashim, for they were craftsmen\" (1 Chronicles 4:14)."
+      ]
+    },
+    {
+      "key": "7eatat@1Ch.4.13",
+      "name": "Hathath",
+      "description": "Son of Othniel",
+      "summary": [
+        "Son of Othniel the son of Kenaz (1 Chronicles 4:13)."
+      ]
+    },
+    {
+      "key": "me3wonotay@1Ch.4.14",
+      "name": "Meonothai",
+      "description": "Father of Ophrah, named next after Othniel's son Hathath",
+      "summary": [
+        "\"Meonothai fathered Ophrah\", named after Othniel's son Hathath (1 Chronicles 4:14).",
+        "The text does not say whose son he was."
+      ]
+    },
     {
       "key": "3aoteniy2eel@Jos.15.17",
       "name": "Othniel",
@@ -3712,13 +4925,74 @@
       "unlink": [["father", "ggeeraa2@Gen.46.21"], ["child", "na3eamaan@1Ch.8.7"], ["child", "2ea7iyyaahww@1Ch.8.7"], ["child", "ggeeraa2@1Ch.8.7"], ["child", "3uzzaa2@1Ch.8.7"], ["child", "2ea7iy7ud@1Ch.8.7"]],
       "link": [["father", "ggeeraa2@Gen.46.21", "a"], ["child", "na3eamaan@1Ch.8.7", "?"], ["child", "2ea7iyyaahww@1Ch.8.7", "?"], ["child", "ggeeraa2@1Ch.8.7", "?"], ["child", "3uzzaa2@1Ch.8.7", "?"], ["child", "2ea7iy7ud@1Ch.8.7", "?"]]
     },
-    { "key": "na3eamaan@1Ch.8.7", "name": "Naaman", "description": "Benjamite, of the sons of Ehud who were heads of houses at Geba", "unlink": [["father", "2eehwwd@Jdg.3.15"]], "link": [["father", "2eehwwd@Jdg.3.15", "?"]] },
-    { "key": "2ea7iyyaahww@1Ch.8.7", "name": "Ahijah", "description": "Benjamite, of the sons of Ehud who were heads of houses at Geba", "unlink": [["father", "2eehwwd@Jdg.3.15"]], "link": [["father", "2eehwwd@Jdg.3.15", "?"]] },
-    { "key": "3uzzaa2@1Ch.8.7", "name": "Uzza", "description": "Benjamite of the house of Ehud at Geba, brother of Ahihud", "unlink": [["father", "2eehwwd@Jdg.3.15"]], "link": [["father", "2eehwwd@Jdg.3.15", "?"]] },
-    { "key": "2ea7iy7ud@1Ch.8.7", "name": "Ahihud", "description": "Benjamite of the house of Ehud at Geba, brother of Uzza", "unlink": [["father", "2eehwwd@Jdg.3.15"]], "link": [["father", "2eehwwd@Jdg.3.15", "?"]] },
-    { "key": "3eanaat@Jdg.3.31", "name": "Anath", "description": "Named as the parent of Shamgar the judge" },
-    { "key": "xameggar@Jdg.3.31", "name": "Shamgar", "description": "Son of Anath; he struck six hundred Philistines with an ox goad, and saved Israel" },
-    { "key": "lappiydwot@Jdg.4.4", "name": "Lappidoth", "note": "TIPNR classes Lappidoth as a woman, which the category amends; Deborah is 'the wife of Lappidoth' (Judges 4:4).", "category": "Male", "description": "Husband of Deborah the prophetess" },
+    {
+      "key": "na3eamaan@1Ch.8.7",
+      "name": "Naaman",
+      "description": "Benjamite, of the sons of Ehud who were heads of houses at Geba",
+      "summary": [
+        "Benjaminite, of the house of Ehud, among the heads of fathers' houses of Geba who were carried into exile to Manahath (1 Chronicles 8:6-7)."
+      ],
+      "unlink": [["father", "2eehwwd@Jdg.3.15"]],
+      "link": [["father", "2eehwwd@Jdg.3.15", "?"]]
+    },
+    {
+      "key": "2ea7iyyaahww@1Ch.8.7",
+      "name": "Ahijah",
+      "description": "Benjamite, of the sons of Ehud who were heads of houses at Geba",
+      "summary": [
+        "Benjaminite, of the house of Ehud, among the heads of fathers' houses of Geba who were carried into exile to Manahath (1 Chronicles 8:6-7)."
+      ],
+      "unlink": [["father", "2eehwwd@Jdg.3.15"]],
+      "link": [["father", "2eehwwd@Jdg.3.15", "?"]]
+    },
+    {
+      "key": "3uzzaa2@1Ch.8.7",
+      "name": "Uzza",
+      "description": "Benjamite of the house of Ehud at Geba, brother of Ahihud",
+      "summary": [
+        "Benjaminite of the house of Ehud at Geba; son, with Ahihud, of the man who carried Naaman, Ahijah and Gera into exile to Manahath (1 Chronicles 8:6-7)."
+      ],
+      "unlink": [["father", "2eehwwd@Jdg.3.15"]],
+      "link": [["father", "2eehwwd@Jdg.3.15", "?"]]
+    },
+    {
+      "key": "2ea7iy7ud@1Ch.8.7",
+      "name": "Ahihud",
+      "description": "Benjamite of the house of Ehud at Geba, brother of Uzza",
+      "summary": [
+        "Benjaminite of the house of Ehud at Geba; son, with Uzza, of the man who carried Naaman, Ahijah and Gera into exile to Manahath (1 Chronicles 8:6-7)."
+      ],
+      "unlink": [["father", "2eehwwd@Jdg.3.15"]],
+      "link": [["father", "2eehwwd@Jdg.3.15", "?"]]
+    },
+    {
+      "key": "3eanaat@Jdg.3.31",
+      "name": "Anath",
+      "description": "Named as the parent of Shamgar the judge",
+      "summary": [
+        "Named only as the parent of Shamgar: \"Shamgar the son of Anath\" (Judges 3:31; 5:6)."
+      ]
+    },
+    {
+      "key": "xameggar@Jdg.3.31",
+      "name": "Shamgar",
+      "description": "Son of Anath; he struck six hundred Philistines with an ox goad, and saved Israel",
+      "summary": [
+        "\"Shamgar the son of Anath\" struck six hundred Philistines with an ox goad, and he also saved Israel (Judges 3:31).",
+        "In his days, and in the days of Jael, the highways were abandoned and travellers went by winding paths (Judges 5:6)."
+      ]
+    },
+    {
+      "key": "lappiydwot@Jdg.4.4",
+      "name": "Lappidoth",
+      "note": "TIPNR classes Lappidoth as a woman, which the category amends; Deborah is 'the wife of Lappidoth' (Judges 4:4).",
+      "category": "Male",
+      "description": "Husband of Deborah the prophetess",
+      "summary": [
+        "\"Deborah, a prophetess, the wife of Lappidoth\", who was judging Israel (Judges 4:4).",
+        "Nothing more is said of him."
+      ]
+    },
     {
       "key": "ddebworaah@Jdg.4.4",
       "name": "Deborah",
@@ -3729,10 +5003,43 @@
         "Her song with Barak is Judges 5: \"until I, Deborah, arose, a mother in Israel\" (Judges 5:7)."
       ]
     },
-    { "key": "2eabiyno3am@Jdg.4.6", "name": "Abinoam", "description": "Father of Barak, of Kedesh in Naphtali" },
-    { "key": "ywo2aax@Jdg.6.11", "name": "Joash", "description": "An Abiezrite of Ophrah, father of Gideon; he would not defend Baal's altar" },
-    { "key": "yaetaer@Jdg.8.20", "name": "Jether", "description": "Firstborn of Gideon, a youth who feared to draw his sword" },
-    { "key": "ywotaam@Jdg.9.5", "name": "Jotham", "description": "Youngest son of Gideon, who escaped Abimelech and told the fable of the trees" },
+    {
+      "key": "2eabiyno3am@Jdg.4.6",
+      "name": "Abinoam",
+      "description": "Father of Barak, of Kedesh in Naphtali",
+      "summary": [
+        "Father of Barak, of Kedesh in Naphtali, whom Deborah called to go against Sisera (Judges 4:6, 12).",
+        "Deborah sang with \"Barak the son of Abinoam\" (Judges 5:1, 12)."
+      ]
+    },
+    {
+      "key": "ywo2aax@Jdg.6.11",
+      "name": "Joash",
+      "description": "An Abiezrite of Ophrah, father of Gideon; he would not defend Baal's altar",
+      "summary": [
+        "Of the Abiezrites at Ophrah; father of Gideon, who beat out wheat in the winepress there when the angel of Yahweh came (Judges 6:11).",
+        "Gideon pulled down his father's altar of Baal by night. When the men of the city wanted Gideon's death, Joash said, \"Will you contend for Baal? If he is a god, let him contend for himself\", and Gideon was called Jerubbaal (Judges 6:25-32).",
+        "Gideon was buried in his tomb at Ophrah (Judges 8:32)."
+      ]
+    },
+    {
+      "key": "yaetaer@Jdg.8.20",
+      "name": "Jether",
+      "description": "Firstborn of Gideon, a youth who feared to draw his sword",
+      "summary": [
+        "Firstborn of Gideon. Told by his father to kill Zebah and Zalmunna, the youth did not draw his sword, for he was afraid, being still young (Judges 8:20)."
+      ]
+    },
+    {
+      "key": "ywotaam@Jdg.9.5",
+      "name": "Jotham",
+      "description": "Youngest son of Gideon, who escaped Abimelech and told the fable of the trees",
+      "summary": [
+        "Youngest son of Gideon (Jerubbaal); he alone escaped when Abimelech killed his seventy brothers on one stone, for he hid himself (Judges 9:5).",
+        "From the top of Mount Gerizim he told the men of Shechem the parable of the trees that anointed the bramble king, and fled to Beer (Judges 9:7-21).",
+        "\"The curse of Jotham the son of Jerubbaal\" came on Abimelech and Shechem (Judges 9:56-57)."
+      ]
+    },
     {
       "key": "2eabiymaelaeke@Jdg.8.31",
       "name": "Abimelech",
@@ -3745,10 +5052,42 @@
         "At Thebez a woman dropped an upper millstone on his head, and his armour-bearer ran him through at his own word (Judges 9:50-57; 2 Samuel 11:21)."
       ]
     },
-    { "key": "ppww2aah@Jdg.10.1", "name": "Puah", "description": "Son of Dodo, of Issachar; father of Tola the judge" },
-    { "key": "ttwolaa3@Jdg.10.1", "name": "Tola", "description": "Son of Puah, of Issachar; he judged Israel twenty-three years at Shamir" },
-    { "key": "yaa2iyr@Jdg.10.3", "name": "Jair", "description": "A Gileadite who judged Israel twenty-two years; his thirty sons had thirty towns" },
-    { "key": "ggile3aad@Jdg.11.1", "name": "Gilead", "description": "Father of Jephthah the judge" },
+    {
+      "key": "ppww2aah@Jdg.10.1",
+      "name": "Puah",
+      "description": "Son of Dodo, of Issachar; father of Tola the judge",
+      "summary": [
+        "Son of Dodo, of Issachar; father of Tola the judge (Judges 10:1).",
+        "Puah (Puvah) son of Issachar, founder of the Punite clan, is another (Genesis 46:13; 1 Chronicles 7:1)."
+      ]
+    },
+    {
+      "key": "ttwolaa3@Jdg.10.1",
+      "name": "Tola",
+      "description": "Son of Puah, of Issachar; he judged Israel twenty-three years at Shamir",
+      "summary": [
+        "\"Tola the son of Puah, the son of Dodo, a man of Issachar\", who rose to save Israel after Abimelech (Judges 10:1).",
+        "He lived at Shamir in the hill country of Ephraim, judged Israel twenty-three years, and died and was buried at Shamir (Judges 10:1-2)."
+      ]
+    },
+    {
+      "key": "yaa2iyr@Jdg.10.3",
+      "name": "Jair",
+      "description": "A Gileadite who judged Israel twenty-two years; his thirty sons had thirty towns",
+      "summary": [
+        "A Gileadite who judged Israel twenty-two years after Tola (Judges 10:3).",
+        "He had thirty sons who rode thirty donkeys and had thirty cities, called Havvoth-jair, in Gilead. He died and was buried in Kamon (Judges 10:4-5)."
+      ]
+    },
+    {
+      "key": "ggile3aad@Jdg.11.1",
+      "name": "Gilead",
+      "description": "Father of Jephthah the judge",
+      "summary": [
+        "Father of Jephthah by a prostitute (Judges 11:1).",
+        "His wife's sons drove Jephthah out: \"You shall not inherit in our father's house\" (Judges 11:2)."
+      ]
+    },
     {
       "key": "yipettaa7@Jdg.11.1",
       "name": "Jephthah",
@@ -3760,11 +5099,52 @@
         "He fought Ephraim at the fords of the Jordan, where they were known by saying Sibboleth (Judges 12:1-6). He judged Israel six years (Judges 12:7). Named among the faithful (Hebrews 11:32)."
       ]
     },
-    { "key": "2ibe9aan@Jdg.12.8", "name": "Ibzan", "description": "Of Bethlehem; he judged Israel seven years, and had thirty sons and thirty daughters" },
-    { "key": "2eelwon@Jdg.12.11", "name": "Elon", "description": "A Zebulunite who judged Israel ten years" },
-    { "key": "hilleel@Jdg.12.13", "name": "Hillel", "description": "A Pirathonite, father of Abdon the judge" },
-    { "key": "3abeddwon@Jdg.12.13", "name": "Abdon", "description": "Son of Hillel, of Pirathon in Ephraim; he judged Israel eight years" },
-    { "key": "maanwo7a@Jdg.13.2", "name": "Manoah", "description": "A Danite of Zorah; father of Samson" },
+    {
+      "key": "2ibe9aan@Jdg.12.8",
+      "name": "Ibzan",
+      "description": "Of Bethlehem; he judged Israel seven years, and had thirty sons and thirty daughters",
+      "summary": [
+        "Of Bethlehem; he judged Israel after Jephthah (Judges 12:8).",
+        "He had thirty sons and thirty daughters; he gave his daughters in marriage outside his clan and brought in thirty daughters from outside for his sons. He judged Israel seven years, and died and was buried at Bethlehem (Judges 12:9-10)."
+      ]
+    },
+    {
+      "key": "2eelwon@Jdg.12.11",
+      "name": "Elon",
+      "description": "A Zebulunite who judged Israel ten years",
+      "summary": [
+        "A Zebulunite who judged Israel ten years after Ibzan (Judges 12:11).",
+        "He died and was buried at Aijalon in the land of Zebulun (Judges 12:12)."
+      ]
+    },
+    {
+      "key": "hilleel@Jdg.12.13",
+      "name": "Hillel",
+      "description": "A Pirathonite, father of Abdon the judge",
+      "summary": [
+        "The Pirathonite, father of Abdon the judge (Judges 12:13, 15)."
+      ]
+    },
+    {
+      "key": "3abeddwon@Jdg.12.13",
+      "name": "Abdon",
+      "description": "Son of Hillel, of Pirathon in Ephraim; he judged Israel eight years",
+      "summary": [
+        "Son of Hillel the Pirathonite; he judged Israel after Elon (Judges 12:13).",
+        "He had forty sons and thirty grandsons who rode seventy donkeys. He judged Israel eight years, and died and was buried at Pirathon in the land of Ephraim (Judges 12:14-15)."
+      ]
+    },
+    {
+      "key": "maanwo7a@Jdg.13.2",
+      "name": "Manoah",
+      "description": "A Danite of Zorah; father of Samson",
+      "summary": [
+        "A man of Zorah, of the clan of the Danites, whose wife was barren (Judges 13:2).",
+        "The angel of Yahweh told his wife she would bear a son who would be a Nazirite. Manoah prayed that the man of God would come again to teach them; he asked the angel's name and was told, \"It is wonderful\" (Judges 13:3-18).",
+        "When the angel went up in the flame of the altar, he feared, \"We shall surely die, for we have seen God\"; his wife answered that Yahweh would not then have accepted their offering (Judges 13:19-23).",
+        "Father of Samson; Samson was buried between Zorah and Eshtaol in his tomb (Judges 14:2-4; 16:31)."
+      ]
+    },
     {
       "key": "ximexwon@Jdg.13.24",
       "name": "Samson",
@@ -3777,11 +5157,57 @@
         "His hair began to grow again. In the house of Dagon he called on Yahweh and pulled down the two middle pillars, killing more in his death than in his life (Judges 16:22-30). Named among the faithful (Hebrews 11:32)."
       ]
     },
-    { "key": "ddeliylaah@Jdg.16.4", "name": "Delilah", "description": "Woman of the valley of Sorek whom Samson loved; she betrayed him to the Philistines" },
-    { "key": "2eaeliymaelaeke@Rut.1.2", "name": "Elimelech", "note": "TIPNR made him a son of Salma, uncertainly. The text names no father; Boaz is 'of the clan of Elimelech' and calls him 'our brother' (Ruth 2:1; 4:3). The link is removed.", "description": "Man of Bethlehem, husband of Naomi; he went to Moab in the famine and died there", "unlink": [["father", "calemaa2@1Ch.2.51"]] },
-    { "key": "ma7elwon@Rut.1.2", "name": "Mahlon", "description": "Son of Elimelech and Naomi; first husband of Ruth, who died in Moab" },
-    { "key": "kkileywon@Rut.1.2", "name": "Chilion", "description": "Son of Elimelech and Naomi; husband of Orpah, who died in Moab" },
-    { "key": "3aoreppaah@Rut.1.4", "name": "Orpah", "description": "Moabite, wife of Chilion; she went back to her people" },
+    {
+      "key": "ddeliylaah@Jdg.16.4",
+      "name": "Delilah",
+      "description": "Woman of the valley of Sorek whom Samson loved; she betrayed him to the Philistines",
+      "summary": [
+        "A woman in the valley of Sorek whom Samson loved (Judges 16:4).",
+        "The lords of the Philistines each offered her eleven hundred pieces of silver to find where his great strength lay (Judges 16:5).",
+        "Three times he deceived her; when he told her all his heart, she had his seven locks shaved while he slept and called the Philistines, who seized him and gouged out his eyes (Judges 16:6-21)."
+      ]
+    },
+    {
+      "key": "2eaeliymaelaeke@Rut.1.2",
+      "name": "Elimelech",
+      "note": "TIPNR made him a son of Salma, uncertainly. The text names no father; Boaz is 'of the clan of Elimelech' and calls him 'our brother' (Ruth 2:1; 4:3). The link is removed.",
+      "description": "Man of Bethlehem, husband of Naomi; he went to Moab in the famine and died there",
+      "summary": [
+        "An Ephrathite of Bethlehem in Judah, husband of Naomi, father of Mahlon and Chilion; he went to sojourn in Moab in a famine and died there (Ruth 1:1-3).",
+        "Boaz was of his clan, a man of wealth (Ruth 2:1, 3).",
+        "Boaz bought from Naomi all that was Elimelech's, Chilion's and Mahlon's, and took Ruth to raise up the name of the dead on his inheritance (Ruth 4:3, 9-10)."
+      ],
+      "unlink": [["father", "calemaa2@1Ch.2.51"]]
+    },
+    {
+      "key": "ma7elwon@Rut.1.2",
+      "name": "Mahlon",
+      "description": "Son of Elimelech and Naomi; first husband of Ruth, who died in Moab",
+      "summary": [
+        "Son of Elimelech and Naomi, an Ephrathite of Bethlehem, who went with them to Moab (Ruth 1:2).",
+        "He married there and died with his brother (Ruth 1:4-5). Ruth the Moabite was his wife (Ruth 4:10).",
+        "Boaz took Ruth \"to raise up the name of the dead on his inheritance\" (Ruth 4:9-10)."
+      ]
+    },
+    {
+      "key": "kkileywon@Rut.1.2",
+      "name": "Chilion",
+      "description": "Son of Elimelech and Naomi; husband of Orpah, who died in Moab",
+      "summary": [
+        "Son of Elimelech and Naomi, an Ephrathite of Bethlehem, who went with them to Moab (Ruth 1:2).",
+        "He married there and died with his brother Mahlon (Ruth 1:4-5). Ruth was Mahlon's wife (Ruth 4:10), so Orpah was his.",
+        "Boaz bought all that was his and Mahlon's from Naomi (Ruth 4:9)."
+      ]
+    },
+    {
+      "key": "3aoreppaah@Rut.1.4",
+      "name": "Orpah",
+      "description": "Moabite, wife of Chilion; she went back to her people",
+      "summary": [
+        "A Moabite woman, wife of one of Naomi's sons, and so of Chilion (Ruth 1:4; 4:10).",
+        "She set out with Naomi toward Judah, but when Naomi urged her to return, she kissed her mother-in-law and went back \"to her people and to her gods\" (Ruth 1:7-15)."
+      ]
+    },
     {
       "key": "3eeliy@1Sa.1.3",
       "name": "Eli",
@@ -3795,11 +5221,55 @@
       ],
       "links": [["father", "2iytaamaar@Exo.6.23", "a"], ["child", "7aopeniy@1Sa.1.3", ""], ["child", "ppiyne7aas@1Sa.1.3", ""]]
     },
-    { "key": "7aopeniy@1Sa.1.3", "name": "Hophni", "description": "Son of Eli, priest at Shiloh; killed when the ark was taken" },
-    { "key": "ppiyne7aas@1Sa.1.3", "name": "Phinehas", "description": "Son of Eli, priest at Shiloh, killed when the ark was taken; father of Ahitub and Ichabod" },
-    { "key": "2iy--kaabwod@1Sa.4.21", "name": "Ichabod", "description": "Son of Phinehas, grandson of Eli; born as the ark was taken, \"the glory has departed\"" },
-    { "key": "2aeleqaanaah@1Sa.1.1", "name": "Elkanah", "description": "Son of Jeroham, of Ramathaim in Ephraim; husband of Hannah and Peninnah, father of Samuel" },
-    { "key": "ppeninnaah@1Sa.1.2", "name": "Peninnah", "description": "Wife of Elkanah, who had children and provoked Hannah" },
+    {
+      "key": "7aopeniy@1Sa.1.3",
+      "name": "Hophni",
+      "description": "Son of Eli, priest at Shiloh; killed when the ark was taken",
+      "summary": [
+        "Son of Eli, a priest of Yahweh at Shiloh with his brother Phinehas (1 Samuel 1:3).",
+        "\"The sons of Eli were worthless men; they did not know Yahweh\": they took the meat by force before the fat was burned and lay with the women who served at the entrance of the tent (1 Samuel 2:12-17, 22).",
+        "A man of God foretold that both would die on one day (1 Samuel 2:34). They brought the ark into battle at Ebenezer, and when the Philistines took it, both were killed (1 Samuel 4:4, 11, 17)."
+      ]
+    },
+    {
+      "key": "ppiyne7aas@1Sa.1.3",
+      "name": "Phinehas",
+      "description": "Son of Eli, priest at Shiloh, killed when the ark was taken; father of Ahitub and Ichabod",
+      "summary": [
+        "Son of Eli, a priest of Yahweh at Shiloh with his brother Hophni; one of the worthless sons who took the offerings by force (1 Samuel 1:3; 2:12-17).",
+        "He was killed when the Philistines took the ark, as the man of God had foretold (1 Samuel 2:34; 4:11, 17).",
+        "His wife, hearing the news, gave birth and died, naming the child Ichabod (1 Samuel 4:19-22). His son Ahitub was the father of Ahijah, priest with Saul (1 Samuel 14:3)."
+      ]
+    },
+    {
+      "key": "2iy--kaabwod@1Sa.4.21",
+      "name": "Ichabod",
+      "description": "Son of Phinehas, grandson of Eli; born as the ark was taken, \"the glory has departed\"",
+      "summary": [
+        "Son of Phinehas, grandson of Eli. His mother bore him when she heard the ark was taken and her husband and father-in-law were dead, and named him \"the glory has departed from Israel\" (1 Samuel 4:19-22).",
+        "His brother Ahitub was the father of Ahijah, priest in Saul's day (1 Samuel 14:3)."
+      ]
+    },
+    {
+      "key": "2aeleqaanaah@1Sa.1.1",
+      "name": "Elkanah",
+      "description": "Son of Jeroham, of Ramathaim in Ephraim; husband of Hannah and Peninnah, father of Samuel",
+      "summary": [
+        "Son of Jeroham, of Ramathaim-zophim in the hill country of Ephraim (1 Samuel 1:1).",
+        "He had two wives, Hannah and Peninnah, and went up yearly to worship at Shiloh, giving Hannah a double portion, \"for he loved Hannah\": \"Am I not better to you than ten sons?\" (1 Samuel 1:2-8).",
+        "Hannah bore him Samuel, whom she left with Eli; Eli blessed Elkanah and his wife, and they had three more sons and two daughters (1 Samuel 1:19-28; 2:11, 20-21).",
+        "Chronicles counts him in the Kohathite line of Levi, father of Samuel and ancestor of Heman the singer (1 Chronicles 6:27, 33-34)."
+      ]
+    },
+    {
+      "key": "ppeninnaah@1Sa.1.2",
+      "name": "Peninnah",
+      "description": "Wife of Elkanah, who had children and provoked Hannah",
+      "summary": [
+        "Elkanah's other wife, who had children when Hannah had none (1 Samuel 1:2).",
+        "Year by year at Shiloh she provoked Hannah grievously, to irritate her, because Yahweh had closed her womb (1 Samuel 1:4-7)."
+      ]
+    },
     {
       "key": "7annaah@1Sa.1.2",
       "name": "Hannah",
@@ -3824,11 +5294,64 @@
         "He died, and was buried at Ramah (1 Samuel 25:1). Named with Moses as one who called on Yahweh (Psalm 99:6; Jeremiah 15:1), and as the prophet with whom the judges end and the prophets begin (Acts 3:24; 13:20)."
       ]
     },
-    { "key": "ywo2eel@1Sa.8.2", "name": "Joel", "description": "Firstborn of Samuel, a judge at Beersheba who took bribes; father of Heman the singer" },
-    { "key": "2eabiyyaah@1Sa.8.2", "name": "Abijah", "description": "Second son of Samuel, a judge at Beersheba who took bribes" },
-    { "key": "qiyx@1Sa.9.1", "name": "Kish", "note": "TIPNR gave him Maacah for a mother, the wife of the father of Gibeon (1 Chronicles 8:29-30), reading that man, Jeiel, as Abiel. The text does not say they are one man; the link is marked uncertain.", "description": "Son of Abiel, a Benjamite of standing; father of Saul", "unlink": [["mother", "ma3eakaah@1Ch.8.29"]], "link": [["mother", "ma3eakaah@1Ch.8.29", "?"]] },
-    { "key": "neer@1Sa.14.50", "name": "Ner", "note": "As Kish: his mother Maacah is marked uncertain.", "description": "Son of Abiel, brother of Kish; father of Abner", "unlink": [["mother", "ma3eakaah@1Ch.8.29"]], "link": [["mother", "ma3eakaah@1Ch.8.29", "?"]] },
-    { "key": "ma3eakaah@1Ch.8.29", "name": "Maacah", "note": "TIPNR reads her husband Jeiel, the father of Gibeon, as Abiel the father of Kish and Ner (1 Samuel 14:51), and so keeps one record for the two men. The text does not say so; her links to Kish and Ner are marked uncertain, and the rest of the household is as TIPNR has it.", "description": "Wife of the father of Gibeon, of Benjamin", "unlink": [["child", "qiyx@1Sa.9.1"], ["child", "neer@1Sa.14.50"]], "link": [["child", "qiyx@1Sa.9.1", "?"], ["child", "neer@1Sa.14.50", "?"]] },
+    {
+      "key": "ywo2eel@1Sa.8.2",
+      "name": "Joel",
+      "description": "Firstborn of Samuel, a judge at Beersheba who took bribes; father of Heman the singer",
+      "summary": [
+        "Firstborn of Samuel. When Samuel was old he made his sons judges at Beersheba; they turned aside after gain, took bribes and perverted justice, and so the elders asked for a king (1 Samuel 8:1-5).",
+        "Father of Heman the singer, \"Heman the son of Joel, the son of Samuel\" (1 Chronicles 6:33; 15:17).",
+        "1 Chronicles 6:28 has his place in the list as \"the firstborn Vashni\"."
+      ]
+    },
+    {
+      "key": "2eabiyyaah@1Sa.8.2",
+      "name": "Abijah",
+      "description": "Second son of Samuel, a judge at Beersheba who took bribes",
+      "summary": [
+        "Second son of Samuel, judge with his brother Joel at Beersheba (1 Samuel 8:2; 1 Chronicles 6:28).",
+        "They took bribes and perverted justice (1 Samuel 8:3)."
+      ]
+    },
+    {
+      "key": "qiyx@1Sa.9.1",
+      "name": "Kish",
+      "note": "TIPNR gave him Maacah for a mother, the wife of the father of Gibeon (1 Chronicles 8:29-30), reading that man, Jeiel, as Abiel. The text does not say they are one man; the link is marked uncertain.",
+      "description": "Son of Abiel, a Benjamite of standing; father of Saul",
+      "summary": [
+        "Son of Abiel, a Benjaminite, \"a man of wealth\"; father of Saul (1 Samuel 9:1-2).",
+        "When his donkeys were lost he sent Saul to look for them, and Saul met Samuel (1 Samuel 9:3-20). \"What has come over the son of Kish? Is Saul also among the prophets?\" (1 Samuel 10:11).",
+        "Saul and Jonathan were buried in his tomb at Zela (2 Samuel 21:14). Paul names him as Saul's father (Acts 13:21).",
+        "1 Chronicles makes Ner the father of Kish (8:33; 9:39), and also names a Kish among the sons of Jeiel of Gibeon (8:30; 9:36); 1 Samuel 14:51 makes Kish and Ner both sons of Abiel. This record joins them."
+      ],
+      "unlink": [["mother", "ma3eakaah@1Ch.8.29"]],
+      "link": [["mother", "ma3eakaah@1Ch.8.29", "?"]]
+    },
+    {
+      "key": "neer@1Sa.14.50",
+      "name": "Ner",
+      "note": "As Kish: his mother Maacah is marked uncertain.",
+      "description": "Son of Abiel, brother of Kish; father of Abner",
+      "summary": [
+        "Father of Abner, the commander of Saul's army (1 Samuel 14:50; 26:5, 14; 2 Samuel 2:8).",
+        "\"Kish the father of Saul and Ner the father of Abner were sons of Abiel\" (1 Samuel 14:51); So Ner was Saul's uncle.",
+        "1 Chronicles makes Ner the father of Kish and a son of Jeiel of Gibeon (8:33; 9:36, 39). This record joins them."
+      ],
+      "unlink": [["mother", "ma3eakaah@1Ch.8.29"]],
+      "link": [["mother", "ma3eakaah@1Ch.8.29", "?"]]
+    },
+    {
+      "key": "ma3eakaah@1Ch.8.29",
+      "name": "Maacah",
+      "note": "TIPNR reads her husband Jeiel, the father of Gibeon, as Abiel the father of Kish and Ner (1 Samuel 14:51), and so keeps one record for the two men. The text does not say so; her links to Kish and Ner are marked uncertain, and the rest of the household is as TIPNR has it.",
+      "description": "Wife of the father of Gibeon, of Benjamin",
+      "summary": [
+        "Wife of the father of Gibeon, who dwelt at Gibeon; 1 Chronicles 9:35 names him Jeiel (1 Chronicles 8:29; 9:35).",
+        "Their sons were Abdon the firstborn, Zur, Kish, Baal, Ner, Nadab, Gedor, Ahio, Zecher and Mikloth (1 Chronicles 8:30-32; 9:36-37)."
+      ],
+      "unlink": [["child", "qiyx@1Sa.9.1"], ["child", "neer@1Sa.14.50"]],
+      "link": [["child", "qiyx@1Sa.9.1", "?"], ["child", "neer@1Sa.14.50", "?"]]
+    },
     {
       "key": "xaa2wwl@1Sa.9.2",
       "name": "Saul",
@@ -3844,7 +5367,14 @@
         "His wife was Ahinoam the daughter of Ahimaaz, and his concubine Rizpah the daughter of Aiah (1 Samuel 14:50; 2 Samuel 3:7)."
       ]
     },
-    { "key": "2ea7iyno3am@1Sa.14.50", "name": "Ahinoam", "description": "Daughter of Ahimaaz; wife of Saul" },
+    {
+      "key": "2ea7iyno3am@1Sa.14.50",
+      "name": "Ahinoam",
+      "description": "Daughter of Ahimaaz; wife of Saul",
+      "summary": [
+        "Daughter of Ahimaaz; Saul's wife (1 Samuel 14:50)."
+      ]
+    },
     {
       "key": "yehwonaataan@1Sa.13.2",
       "name": "Jonathan",
@@ -3857,10 +5387,44 @@
         "Father of Mephibosheth, to whom David showed kindness for his sake (2 Samuel 4:4; 9:1-7)."
       ]
     },
-    { "key": "malekkiyxww3a@1Sa.14.49", "name": "Malchi-shua", "description": "Son of Saul, killed with his father on Mount Gilboa" },
-    { "key": "ri9eppaah@2Sa.3.7", "name": "Rizpah", "description": "Daughter of Aiah, concubine of Saul; she kept watch over her dead sons at Gibeah" },
-    { "key": "2aremoniy@2Sa.21.8", "name": "Armoni", "description": "Son of Saul and Rizpah, given to the Gibeonites and hanged" },
-    { "key": "mepiyboxaet@2Sa.21.8", "name": "Mephibosheth", "description": "Son of Saul and Rizpah, given to the Gibeonites and hanged" },
+    {
+      "key": "malekkiyxww3a@1Sa.14.49",
+      "name": "Malchi-shua",
+      "description": "Son of Saul, killed with his father on Mount Gilboa",
+      "summary": [
+        "Son of Saul (1 Samuel 14:49; 1 Chronicles 8:33; 9:39).",
+        "The Philistines killed him with Jonathan and Abinadab on Mount Gilboa, where Saul fell (1 Samuel 31:2; 1 Chronicles 10:2)."
+      ]
+    },
+    {
+      "key": "ri9eppaah@2Sa.3.7",
+      "name": "Rizpah",
+      "description": "Daughter of Aiah, concubine of Saul; she kept watch over her dead sons at Gibeah",
+      "summary": [
+        "Daughter of Aiah; Saul's concubine (2 Samuel 3:7).",
+        "Ish-bosheth charged Abner with going in to her, and Abner in anger turned the kingdom to David (2 Samuel 3:7-12).",
+        "Her two sons by Saul, Armoni and Mephibosheth, were given to the Gibeonites and hanged on the mountain before Yahweh (2 Samuel 21:8-9).",
+        "She spread sackcloth on the rock and kept the birds and beasts from their bodies from the beginning of harvest until rain fell; when David heard, he buried the bones of Saul and Jonathan with theirs (2 Samuel 21:10-14)."
+      ]
+    },
+    {
+      "key": "2aremoniy@2Sa.21.8",
+      "name": "Armoni",
+      "description": "Son of Saul and Rizpah, given to the Gibeonites and hanged",
+      "summary": [
+        "Son of Saul by Rizpah daughter of Aiah (2 Samuel 21:8).",
+        "David gave him with his brother Mephibosheth and five grandsons of Saul to the Gibeonites, whom Saul had sought to destroy; they hanged them on the mountain before Yahweh at the beginning of the barley harvest (2 Samuel 21:1-9)."
+      ]
+    },
+    {
+      "key": "mepiyboxaet@2Sa.21.8",
+      "name": "Mephibosheth",
+      "description": "Son of Saul and Rizpah, given to the Gibeonites and hanged",
+      "summary": [
+        "Son of Saul by Rizpah daughter of Aiah; not Jonathan's son of the name, whom David spared (2 Samuel 21:7-8).",
+        "He was given with his brother Armoni and five grandsons of Saul to the Gibeonites and hanged on the mountain before Yahweh (2 Samuel 21:8-9)."
+      ]
+    },
     {
       "key": "2eabiyneer@1Sa.14.50",
       "name": "Abner",
@@ -3872,7 +5436,14 @@
         "Joab killed him in the gate of Hebron for the blood of Asahel his brother. David wept at his grave: \"a prince and a great man has fallen this day in Israel\" (2 Samuel 3:27-38)."
       ]
     },
-    { "key": "ya3eaciy2eel@1Ch.27.21", "name": "Jaasiel", "description": "Son of Abner; chief of Benjamin under David" },
+    {
+      "key": "ya3eaciy2eel@1Ch.27.21",
+      "name": "Jaasiel",
+      "description": "Son of Abner; chief of Benjamin under David",
+      "summary": [
+        "Son of Abner; the chief officer over Benjamin in David's list of tribal leaders (1 Chronicles 27:21)."
+      ]
+    },
     {
       "key": "2eabaddwon@Job.26.6",
       "name": "Abaddon",
