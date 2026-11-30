@@ -845,3 +845,20 @@ Then those of the rest of the Old Testament: Moses' and Aaron's houses,
 the judges and their fathers, Samuel's, Saul's and David's households, the
 kings' mothers, the house of Elimelech, David's line after the exile in
 1 Chronicles 3, and Rehoboam's and Jehoshaphat's sons.
+
+Then those of the New Testament: Luke's and Matthew's genealogies, Jesus'
+brothers, the people of Acts and those Paul greets. With them every record
+with a hand description has a hand summary.
+
+- The Caesar to whom Paul appealed (Acts 25:8-12, 21; 26:32; 27:24;
+  28:19) is retagged from **Claudius** to Nero, who sent Festus (Josephus,
+  Antiquities 20.8.9); Demetrius of 3 John 12 is taken off the silversmith
+  of Ephesus.
+
+Last, the sixty peoples and clans TIPNR left with its own guessed
+description ("People from Zuz(?)"): the early peoples of the land, the
+Hebrews, Kenites and Rephaim, David's guard and the clans of his mighty
+men, the gentilics of Job's friends, Chronicles' clans of Judah, Ashtaroth
+and the Tartan. "His wife the Judahite" (1 Chronicles 4:18) is retagged
+from Judah to **Jehudijah**. No record keeps a TIPNR summary, and the
+names test asserts it.

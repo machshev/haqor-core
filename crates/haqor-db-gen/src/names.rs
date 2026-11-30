@@ -1948,6 +1948,16 @@ mod tests {
             ),
             0
         );
+        // Nor keeps its summary ("A man living at the time of ..., first
+        // mentioned at ..."), or its guessed origin ("People from Zuz(?)").
+        assert_eq!(
+            count(
+                "SELECT count(*) FROM name_entity WHERE kind <> 'place' \
+                 AND (summary LIKE '%mentioned at %' OR summary LIKE '%inferred at %' \
+                   OR summary LIKE '%living at the time%' OR description LIKE '%(?)%')"
+            ),
+            0
+        );
         // Every record TIPNR dates to the united monarchy is described by
         // hand, and the wife of Jerahmeel and father of Hodiah it inferred
         // are gone.
