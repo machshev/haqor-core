@@ -1726,21 +1726,18 @@ impl Checker<'_> {
                 self.fault(&at, format_args!("`{key}` is no TIPNR key (`Name@Ref`)"));
             } else if let Some(people) = people {
                 match people.get(key) {
-                    None => self.fault(
-                        &at,
-                        format_args!("`{key}` is the key of no person or place"),
-                    ),
-                    // A name is borne by a person or a people (TIPNR's
-                    // groups are persons), a place, or God or another named
-                    // being (TIPNR's Supernatural records): never by a time,
-                    // a title or a musical term.
+                    None => self.fault(&at, format_args!("`{key}` is the key of no named record")),
+                    // Months and named objects can bear proper names too. For
+                    // these broad TIPNR categories require the record's own name.
                     Some((_, kind, category))
-                        if kind != "person" && kind != "place" && category != "Supernatural" =>
+                        if kind != "person"
+                            && kind != "place"
+                            && category != "Supernatural"
+                            && !(kind == "other"
+                                && matches!(category.as_str(), "Time" | "Other")
+                                && key.split_once('@').is_some_and(|(id, _)| id == name.id)) =>
                     {
-                        self.fault(
-                            &at,
-                            format_args!("`{key}` is a {kind}, not a person or place"),
-                        )
+                        self.fault(&at, format_args!("`{key}` is no bearer of this name"));
                     }
                     Some(_) => {}
                 }
@@ -2722,6 +2719,24 @@ mod tests {
         assert!(is_name_entry(NAME));
         assert!(!is_name_entry(ENTRY));
         assert_eq!(check_name(NAME).unwrap().names, 1);
+    }
+
+    #[test]
+    fn months_and_objects_use_their_own_name_record() -> Result<()> {
+        let mut lexicon = Lexicon {
+            sources: sources(),
+            entries: vec![serde_json::from_str(ENTRY)?],
+            names: vec![serde_json::from_str(NAME)?],
+        };
+        for category in ["Time", "Other"] {
+            for (key, valid) in [("naapiyx@Gen.25.15", true), ("another@Gen.25.15", false)] {
+                lexicon.names[0].people = vec![key.into()];
+                let records = HashMap::from([(key.into(), (1, "other".into(), category.into()))]);
+                let result = check_lexicon(&lexicon, &verses(), None, Some(&records));
+                assert_eq!(result.is_ok(), valid, "{category} {key}: {result:?}");
+            }
+        }
+        Ok(())
     }
 
     #[test]
