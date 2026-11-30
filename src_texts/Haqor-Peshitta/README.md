@@ -160,6 +160,23 @@ and the forming of the Messiah in 4:19 both use `9wr#13`. In 5:21
 Existing entries could also use senses for caring in 2:10 (`b6l#3`),
 idolatrous worship in 5:20 (`pl7#7`), and obeying in 5:25 (`xlm#12`).
 
+The six Ephesians chapters have 155 verse reviews. All 1,894 English spans
+select one Aramaic word, covering all 1,774 source positions. Each review
+records the pointed surface, contextual English, root, dictionary form,
+article ID and zero-based lexeme index. The report lists all 25 occurrences
+of the 22 missing targets. Seventeen need a lexeme in an existing article
+and five need a new article.
+[Ephesians verse reviews](../Haqor-Review/peshitta/49) ·
+[Ephesians missing-entry report](../../doc/lexicon/ephesians-missing-entries.tsv)
+
+In 1:20 and 5:14, “the place of the dead” uses the construct sense of
+`byt#1`. In 6:19, “in full public view” reflects the eye expression with
+the adverb at `glh#10`. Several existing entries need additional senses. The noun at `qr2#9` means “calling” in 1:18, 4:1 and
+4:4. The Greek loan at `q2rs2#0` means “opportunity” in 5:16, and the
+verb at `2rk#10` describes a long life in 6:3. Other examples include kindness in
+2:7 (`bsm#3`), diligence in 4:3 (`7p6#1`), grieving someone in 4:30
+(`3q#0`) and covetousness in 5:5 (`3lb#1`).
+
 Current coverage: Matthew 1-28, Mark 1-16, Luke 1-24, John 1-21, Acts 1-28, Romans 1-16, 1 Corinthians 1-16, 2 Corinthians 1-13, Galatians 1-6, Ephesians 1-6, Philippians 1-4, Colossians 1-4, 1 Thessalonians 1-5, 2 Thessalonians 1-3, 1 Timothy 1-6, 2 Timothy 1-4, Titus 1-3, Philemon, Hebrews 1-13, James 1-5, 1 Peter 1-5, 2 Peter 1-3, 1 John 1-5, 2 John, 3 John, Jude, and Revelation 1-22
 (7,958 of 7,958 Peshitta verses; 0 remain). All Peshitta verses are translated and linked.
 All Peshitta verses use the reviewed, linked source; none requires the
@@ -7242,6 +7259,31 @@ Source checks for Galatians 6:
   Verse 18 likewise preserves one owner of grace, the benediction,
   your spirit, my brothers and Amen.
 
+Ephesians chapter review notes
+
+- In 1:10 the two words in the recurrence idiom select “all over” and
+  “again.” The clause continues across 1:23–2:1, where “you too” is the
+  object of “fills” and “who were dead” describes the addressees.
+- In 2:7 the feminine verb agrees with “kindness.” In 2:15 the translation
+  reads “by his decrees,” taking the masculine suffix to refer to the
+  Messiah. The masculine noun “law” is another possible antecedent.
+- In 3:11 “This wisdom” makes the feminine demonstrative’s antecedent
+  explicit. In 3:20 the first power noun has no suffix (“with power”).
+  The second has a third-person suffix (“his power”).
+- In 4:15 the translation reads the imperfect as first-person plural,
+  “we may grow,” following SEDRA. The same form also admits a singular
+  reading with “every part of us” as the subject. In 4:18 the Syriac has
+  plural minds and a singular heart with a plural possessor.
+- In 5:14 “from,” “the place of” and “the dead” each have their own
+  selection. In 5:20 and 5:25 “on behalf of” is divided across the words
+  that express the relationship.
+- In 6:8 the person who does good receives it back from the Lord. In 6:11
+  “guile” conveys the device or stratagem. In 6:19 the eye expression
+  gives “in full public view,” while 6:20 uses the noun for boldness.
+
+<details>
+<summary>Earlier Ephesians translation notes, before the single-word alignment review</summary>
+
 Source checks for Ephesians 1:
 
 - Verses 1–3 keep the named owners of the will and fatherhood distinct
@@ -7597,6 +7639,8 @@ Source checks for Ephesians 6:
 - Verses 23–24 retain our brothers, peace, love with faith, God the
   Father, our Lord Jesus Messiah, all those who love him, and Amen.
   “Without” and “corruption” split as ordinary negative and noun owners.
+
+</details>
 
 Source checks for Philippians 1:
 
