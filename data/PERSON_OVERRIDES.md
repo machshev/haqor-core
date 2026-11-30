@@ -621,3 +621,20 @@ who went to Mount Seir. With them, the sons of Simeon who went down to Egypt
 - **Ishbah** (4:17) keeps Mered and Bithiah for his parents, marked
   uncertain as his brother and sister Shammai's and Miriam's already were:
   the verses do not say whose "she" and "his" are.
+
+The tribes east of the Jordan in 1 Chronicles 5: the sons of Reuben and the
+line of Beerah whom Tiglath-pileser carried away, the chiefs of Gad enrolled
+under Jotham and Jeroboam, and the heads of the half-tribe of Manasseh. With
+them, the line of the high priests from Eleazar to the exile (6:1-15,
+Hebrew 5:27-41), Manasseh the son of Joseph, and Ezra.
+
+- **Ezra** was made the son of Seraiah the chief priest, whom Nebuchadnezzar
+  killed at Riblah (2 Kings 25:18-21), and so Jehozadak's brother. He came up
+  under Artaxerxes, and "Ezra the son of Seraiah" (Ezra 7:1) is of his line;
+  the link is marked as to an ancestor, and the brother dropped.
+- **Gemariah the son of Hilkiah**, Zedekiah's envoy (Jeremiah 29:3), was made
+  the son of Hilkiah the high priest; the link is marked uncertain.
+
+Still as TIPNR has them: Meraioth the son of Zerahiah keeps the Meraioth
+that 1 Chronicles 9:11 and Nehemiah 11:11 set between the later Ahitub and
+Zadok.

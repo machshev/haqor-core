@@ -1991,7 +1991,7 @@ mod tests {
         );
         // The tribal genealogies of 1 Chronicles are described by hand,
         // chapter by chapter, whatever age TIPNR gives their people.
-        for chapter in [2, 4] {
+        for chapter in [2, 4, 5] {
             assert_eq!(
                 count(&format!(
                     "SELECT count(*) FROM name_entity e WHERE kind <> 'place' \
@@ -2011,6 +2011,9 @@ mod tests {
         );
         let regem = links("Regem", "Son of Jahdai%");
         assert!(regem.contains(&("father".into(), "Caleb".into(), "?".into())), "{regem:?}");
+        // Ezra is of the line of Seraiah, killed at Riblah, not his son.
+        let ezra = links("Ezra", "Priest and scribe skilled in the law of Moses%");
+        assert_eq!(ezra, [("father".into(), "Seraiah".into(), "a".into())]);
         // Simeon's sons have no mother named but Shaul's; the Zerahites of
         // Judah are named from Judah's son, not Simeon's.
         assert_eq!(
