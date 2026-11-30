@@ -2018,14 +2018,14 @@ mod tests {
             ),
             0
         );
-        // And in 2 Chronicles; and the father TIPNR inferred for Conaniah and
+        // And in Numbers and 2 Chronicles; and the father TIPNR inferred for Conaniah and
         // Shimei is gone.
         assert_eq!(
             count(
                 "SELECT count(*) FROM name_entity e WHERE kind <> 'place' \
                  AND description LIKE '%living at the time%' \
                  AND EXISTS (SELECT 1 FROM word_name w WHERE w.entity_id = e.entity_id \
-                   AND w.ref >> 16 = 39)"
+                   AND w.ref >> 16 IN (4, 39))"
             ),
             0
         );

@@ -786,3 +786,11 @@ Still as TIPNR has them: one Conaniah for the Levite over Hezekiah's
 contributions and the chief of the Levites at Josiah's Passover (31:12;
 35:9); and two records for Joah, the son of Zimmah and the father of Eden
 (29:12).
+
+The rest of Numbers: the leaders of the tribes and their fathers (Numbers
+1-2, 7, 10), the chiefs of the Gershonites and Merarites, Eldad and Medad,
+the twelve spies and their fathers, Dathan, Abiram and On, Zimri the son of
+Salu, the sons of Gad, Zebulun and Dan who went down to Egypt and their
+clans, Gilead's sons and Zelophehad's daughters, Nobah, and the leaders
+chosen to divide the land (Numbers 34). With them every record named in
+Numbers is described.
