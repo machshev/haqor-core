@@ -1,6 +1,75 @@
 {
   "book": 8,
   "chapter": 16,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And did",
+        "position": 0
+      },
+      {
+        "gloss": "Samuel",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "what",
+        "position": 3
+      },
+      {
+        "gloss": "had spoken",
+        "position": 4
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 5
+      },
+      {
+        "gloss": "and he came",
+        "position": 6
+      },
+      {
+        "gloss": "to Beth",
+        "position": 7
+      },
+      {
+        "gloss": "lehem",
+        "position": 8
+      },
+      {
+        "gloss": "And trembled",
+        "position": 9
+      },
+      {
+        "gloss": "the elders of",
+        "position": 10
+      },
+      {
+        "gloss": "the city",
+        "position": 11
+      },
+      {
+        "gloss": "to meet him and",
+        "position": 12
+      },
+      {
+        "gloss": "they said",
+        "position": 13
+      },
+      {
+        "gloss": "in peace",
+        "position": 14
+      },
+      {
+        "gloss": "Is your coming",
+        "position": 15
+      }
+    ],
+    "translation": "[And|0] [Samuel|1] [did|0] {([object|2])} [what|3] [Yahweh|5] [had spoken|4], [and he came|6] [to Beth|7][lehem|8]. [And|9] [the elders of|10] [the city|11] [trembled|9] [to meet him|12], [and|12] [they said|13], “{[Is|15]} [your coming|15] {[in|14]} [peace|14]?”"
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and he did",
+        "gloss": "And did",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqw3ms",
@@ -42,7 +111,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +127,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that which",
+        "gloss": "what",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -74,7 +143,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "he said",
+        "gloss": "had spoken",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpp3ms",
@@ -122,7 +191,7 @@
           "existing": "bbeeyt-lae7aem",
           "word": 0
         },
-        "gloss": "Beth-",
+        "gloss": "to Beth",
         "language": "he",
         "lemma": "בֵּית לֶחֶם",
         "morph": "HNp",
@@ -138,7 +207,7 @@
           "existing": "bbeeyt-lae7aem",
           "word": 0
         },
-        "gloss": "-lehem",
+        "gloss": "lehem",
         "language": "he",
         "lemma": "בֵּית לֶחֶם",
         "morph": "HNp",
@@ -154,7 +223,7 @@
           "existing": "7rd",
           "word": 1
         },
-        "gloss": "and they trembled",
+        "gloss": "And trembled",
         "language": "he",
         "lemma": "חָרַד",
         "morph": "HC/Vqw3mp",
@@ -202,7 +271,7 @@
           "existing": "qr2",
           "word": 5
         },
-        "gloss": "to meet him",
+        "gloss": "to meet him and",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HR/Vqc/Sp3ms",
@@ -218,7 +287,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and someone said",
+        "gloss": "they said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -250,7 +319,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "are coming? you",
+        "gloss": "Is your coming",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqc/Sp2ms",

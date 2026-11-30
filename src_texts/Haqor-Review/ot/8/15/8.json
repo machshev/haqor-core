@@ -1,6 +1,59 @@
 {
   "book": 8,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Now he seized",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "Agag",
+        "position": 2
+      },
+      {
+        "gloss": "the king of",
+        "position": 3
+      },
+      {
+        "gloss": "Amalek",
+        "position": 4
+      },
+      {
+        "gloss": "alive",
+        "position": 5
+      },
+      {
+        "gloss": "but",
+        "position": 6
+      },
+      {
+        "gloss": "all of",
+        "position": 7
+      },
+      {
+        "gloss": "the people",
+        "position": 8
+      },
+      {
+        "gloss": "he devoted",
+        "position": 9
+      },
+      {
+        "gloss": "to the mouth of",
+        "position": 10
+      },
+      {
+        "gloss": "the sword",
+        "position": 11
+      }
+    ],
+    "translation": "[Now he seized|0] {([object|1])} [Agag|2], [the king of|3] [Amalek|4], [alive|5], [but|6] [he devoted|9] [all of|7] [the people|8] [to the mouth of|10] [the sword|11]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "tpc",
           "word": 0
         },
-        "gloss": "and he seized",
+        "gloss": "Now he seized",
         "language": "he",
         "lemma": "תָּפַשׂ",
         "morph": "HC/Vqw3ms",
@@ -26,7 +79,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -108,7 +161,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "but",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -124,7 +177,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -156,7 +209,7 @@
           "existing": "7rm",
           "word": 1
         },
-        "gloss": "he totally destroyed",
+        "gloss": "he devoted",
         "language": "he",
         "lemma": "חָרַם",
         "morph": "HVhp3ms",

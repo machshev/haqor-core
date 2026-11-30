@@ -1,6 +1,111 @@
 {
   "book": 8,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And said",
+        "position": 0
+      },
+      {
+        "gloss": "Jonathan",
+        "position": 1
+      },
+      {
+        "gloss": "to",
+        "position": 2
+      },
+      {
+        "gloss": "David",
+        "position": 3
+      },
+      {
+        "gloss": "By Yahweh",
+        "position": 4
+      },
+      {
+        "gloss": "the God of",
+        "position": 5
+      },
+      {
+        "gloss": "Israel",
+        "position": 6
+      },
+      {
+        "gloss": "that",
+        "position": 7
+      },
+      {
+        "gloss": "I will examine",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "my father",
+        "position": 10
+      },
+      {
+        "gloss": "around this time",
+        "position": 11
+      },
+      {
+        "gloss": "tomorrow",
+        "position": 12
+      },
+      {
+        "gloss": "the third day",
+        "position": 13
+      },
+      {
+        "gloss": "And behold",
+        "position": 14
+      },
+      {
+        "gloss": "if good",
+        "position": 15
+      },
+      {
+        "gloss": "is to",
+        "position": 16
+      },
+      {
+        "gloss": "David",
+        "position": 17
+      },
+      {
+        "gloss": "not then",
+        "position": 18
+      },
+      {
+        "gloss": "then",
+        "position": 19
+      },
+      {
+        "gloss": "will I send",
+        "position": 20
+      },
+      {
+        "gloss": "to you",
+        "position": 21
+      },
+      {
+        "gloss": "and tell",
+        "position": 22
+      },
+      {
+        "gloss": "object",
+        "position": 23
+      },
+      {
+        "gloss": "you personally",
+        "position": 24
+      }
+    ],
+    "translation": "[And|0] [Jonathan|1] [said|0] [to|2] [David|3], “{[By|4]} [Yahweh|4], [the God of|5] [Israel|6], [that|7] [I will examine|8] {([object|9])} [my father|10] [around this time|11] [tomorrow|12], [the third day|13]. [And behold|14], {[if|15]} [good|15] {[is|16]} [to|16] [David|17], [then|19] [will I|20] [not then|18] [send|20] [to you|21] [and tell|22] {([object|23])} [you personally|24]?"
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +115,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -74,7 +179,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Yahweh",
+        "gloss": "By Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -138,7 +243,7 @@
           "existing": "7qr",
           "word": 0
         },
-        "gloss": "I will sound out",
+        "gloss": "I will examine",
         "language": "he",
         "lemma": "חָקַר",
         "morph": "HVqi1cs",
@@ -154,7 +259,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -170,7 +275,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father my",
+        "gloss": "my father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp1cs",
@@ -186,7 +291,7 @@
           "existing": "3nh",
           "word": 1
         },
-        "gloss": "about this time",
+        "gloss": "around this time",
         "language": "he",
         "lemma": "עֵת",
         "morph": "HRd/Ncbsa",
@@ -218,7 +323,7 @@
           "existing": "xlx",
           "word": 2
         },
-        "gloss": "the third",
+        "gloss": "the third day",
         "language": "he",
         "lemma": "שְׁלִישִׁי",
         "morph": "HTd/Aofsa",
@@ -234,7 +339,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "and there!",
+        "gloss": "And behold",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HC/Tm",
@@ -250,7 +355,7 @@
           "existing": "6wb",
           "word": 0
         },
-        "gloss": "good",
+        "gloss": "if good",
         "language": "he",
         "lemma": "טוֹב",
         "morph": "HAamsa",
@@ -298,7 +403,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not?",
+        "gloss": "not then",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -362,7 +467,7 @@
           "existing": "glh",
           "word": 0
         },
-        "gloss": "and I will uncover",
+        "gloss": "and tell",
         "language": "he",
         "lemma": "גָּלָה",
         "morph": "HC/Vqq1cs",
@@ -378,7 +483,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -394,7 +499,7 @@
           "existing": "2zn",
           "word": 0
         },
-        "gloss": "ear your",
+        "gloss": "you personally",
         "language": "he",
         "lemma": "אֹזֶן",
         "morph": "HNcfsc/Sp2ms",

@@ -1,6 +1,55 @@
 {
   "book": 8,
   "chapter": 17,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And took",
+        "position": 0
+      },
+      {
+        "gloss": "David",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the head of",
+        "position": 3
+      },
+      {
+        "gloss": "the Philistine",
+        "position": 4
+      },
+      {
+        "gloss": "and he brought it",
+        "position": 5
+      },
+      {
+        "gloss": "to Jerusalem",
+        "position": 6
+      },
+      {
+        "gloss": "and",
+        "position": 7
+      },
+      {
+        "gloss": "his equipment",
+        "position": 8
+      },
+      {
+        "gloss": "he put",
+        "position": 9
+      },
+      {
+        "gloss": "in his tent",
+        "position": 10
+      }
+    ],
+    "translation": "[And|0] [David|1] [took|0] {([object|2])} [the head of|3] [the Philistine|4], [and he brought it|5] {[to|6]} [Jerusalem|6], [and|7] [he put|9] [his equipment|8] [in his tent|10]."
+  },
   "source": "ot",
   "verse": 54,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and he took",
+        "gloss": "And took",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqw3ms",
@@ -42,7 +91,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +155,7 @@
           "existing": "yrh",
           "word": 0
         },
-        "gloss": "Jerusalem",
+        "gloss": "to Jerusalem",
         "language": "he",
         "lemma": "יְרוּשָׁלַ͏ִם",
         "morph": "HNp",
@@ -122,7 +171,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -138,7 +187,7 @@
           "existing": "klh",
           "word": 0
         },
-        "gloss": "weapons his",
+        "gloss": "his equipment",
         "language": "he",
         "lemma": "כְּלִי",
         "morph": "HNcmpc/Sp3ms",
@@ -170,7 +219,7 @@
           "existing": "2hl",
           "word": 0
         },
-        "gloss": "in own tent his",
+        "gloss": "in his tent",
         "language": "he",
         "lemma": "אֹהֶל",
         "morph": "HR/Ncmsc/Sp3ms",

@@ -1,6 +1,103 @@
 {
   "book": 8,
   "chapter": 17,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And arose",
+        "position": 0
+      },
+      {
+        "gloss": "the men of",
+        "position": 1
+      },
+      {
+        "gloss": "Israel",
+        "position": 2
+      },
+      {
+        "gloss": "and Judah",
+        "position": 3
+      },
+      {
+        "gloss": "and they shouted",
+        "position": 4
+      },
+      {
+        "gloss": "and pursued",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "the Philistines",
+        "position": 7
+      },
+      {
+        "gloss": "unto",
+        "position": 8
+      },
+      {
+        "gloss": "your coming",
+        "position": 9
+      },
+      {
+        "gloss": "to the valley",
+        "position": 10
+      },
+      {
+        "gloss": "and as far as",
+        "position": 11
+      },
+      {
+        "gloss": "the gates of",
+        "position": 12
+      },
+      {
+        "gloss": "Ekron",
+        "position": 13
+      },
+      {
+        "gloss": "And fell",
+        "position": 14
+      },
+      {
+        "gloss": "the pierced of",
+        "position": 15
+      },
+      {
+        "gloss": "the Philistines",
+        "position": 16
+      },
+      {
+        "gloss": "on the way",
+        "position": 17
+      },
+      {
+        "gloss": "of Shaaraim",
+        "position": 18
+      },
+      {
+        "gloss": "as far as",
+        "position": 19
+      },
+      {
+        "gloss": "Gath",
+        "position": 20
+      },
+      {
+        "gloss": "and as far as",
+        "position": 21
+      },
+      {
+        "gloss": "Ekron",
+        "position": 22
+      }
+    ],
+    "translation": "[And|0] [the men of|1] [Israel|2] [and Judah|3] [arose|0], [and they shouted|4] [and pursued|5] {([object|6])} [the Philistines|7] [unto|8] [your coming|9] {[to|10]} [the valley|10] [and as far as|11] [the gates of|12] [Ekron|13]. [And|14] [the pierced of|15] [the Philistines|16] [fell|14] [on the way|17] [of Shaaraim|18] [as far as|19] [Gath|20] [and as far as|21] [Ekron|22]."
+  },
   "source": "ot",
   "verse": 52,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "qwm",
           "word": 0
         },
-        "gloss": "and they arose",
+        "gloss": "And arose",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HC/Vqw3mp",
@@ -74,7 +171,7 @@
           "existing": "rw3",
           "word": 0
         },
-        "gloss": "and they shouted a war cry",
+        "gloss": "and they shouted",
         "language": "he",
         "lemma": "רוּעַ",
         "morph": "HC/Vhw3mp",
@@ -90,7 +187,7 @@
           "existing": "rdp",
           "word": 0
         },
-        "gloss": "and they pursued",
+        "gloss": "and pursued",
         "language": "he",
         "lemma": "רָדַף",
         "morph": "HC/Vqw3mp",
@@ -106,7 +203,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +235,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "until",
+        "gloss": "unto",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -154,7 +251,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "coming you",
+        "gloss": "your coming",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqc/Sp2ms",
@@ -170,7 +267,7 @@
           "existing": "gy2",
           "word": 0
         },
-        "gloss": "to Gath",
+        "gloss": "to the valley",
         "language": "he",
         "lemma": "גֵּיא",
         "morph": "HNcbsa",
@@ -186,7 +283,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "and to",
+        "gloss": "and as far as",
         "language": "he",
         "lemma": "עַד",
         "morph": "HC/R",
@@ -235,7 +332,7 @@
           "existing": "npl",
           "word": 0
         },
-        "gloss": "and they fell",
+        "gloss": "And fell",
         "language": "he",
         "lemma": "נָפַל",
         "morph": "HC/Vqw3mp",
@@ -251,7 +348,7 @@
           "existing": "7ll",
           "word": 1
         },
-        "gloss": "those slain of",
+        "gloss": "the pierced of",
         "language": "he",
         "lemma": "חָלָל",
         "morph": "HAampc",
@@ -283,7 +380,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "on the way of",
+        "gloss": "on the way",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HR/Ncbsc",
@@ -299,7 +396,7 @@
           "existing": "xa3earayim",
           "word": 0
         },
-        "gloss": "Shaaraim",
+        "gloss": "of Shaaraim",
         "language": "he",
         "lemma": "שַׁעֲרַיִם",
         "morph": "HNp",
@@ -316,7 +413,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "and to",
+        "gloss": "as far as",
         "language": "he",
         "lemma": "עַד",
         "morph": "HC/R",
@@ -348,7 +445,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "and to",
+        "gloss": "and as far as",
         "language": "he",
         "lemma": "עַד",
         "morph": "HC/R",

@@ -1,6 +1,95 @@
 {
   "book": 8,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "When",
+        "position": 0
+      },
+      {
+        "gloss": "had entered",
+        "position": 1
+      },
+      {
+        "gloss": "Jacob",
+        "position": 2
+      },
+      {
+        "gloss": "Egypt",
+        "position": 3
+      },
+      {
+        "gloss": "and cried out",
+        "position": 4
+      },
+      {
+        "gloss": "your fathers",
+        "position": 5
+      },
+      {
+        "gloss": "to",
+        "position": 6
+      },
+      {
+        "gloss": "Yahweh then",
+        "position": 7
+      },
+      {
+        "gloss": "sent",
+        "position": 8
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "Moses",
+        "position": 11
+      },
+      {
+        "gloss": "and",
+        "position": 12
+      },
+      {
+        "gloss": "Aaron",
+        "position": 13
+      },
+      {
+        "gloss": "and they brought out",
+        "position": 14
+      },
+      {
+        "gloss": "object",
+        "position": 15
+      },
+      {
+        "gloss": "your fathers",
+        "position": 16
+      },
+      {
+        "gloss": "from Egypt",
+        "position": 17
+      },
+      {
+        "gloss": "and they made them dwell",
+        "position": 18
+      },
+      {
+        "gloss": "in place",
+        "position": 19
+      },
+      {
+        "gloss": "this",
+        "position": 20
+      }
+    ],
+    "translation": "[When|0] [Jacob|2] [had entered|1] [Egypt|3] [and|4] [your fathers|5] [cried out|4] [to|6] [Yahweh|7], [then|7] [Yahweh|9] [sent|8] {([object|10])} [Moses|11] [and|12] [Aaron|13], [and they brought out|14] {([object|15])} [your fathers|16] [from Egypt|17] [and they made them dwell|18] [in|19] [this|20] [place|19]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "just when",
+        "gloss": "When",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HR/Tr",
@@ -26,7 +115,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "he went",
+        "gloss": "had entered",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqp3ms",
@@ -74,7 +163,7 @@
           "existing": "z3q",
           "word": 0
         },
-        "gloss": "and they cried out",
+        "gloss": "and cried out",
         "language": "he",
         "lemma": "זָעַק",
         "morph": "HC/Vqw3mp",
@@ -90,7 +179,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "ancestors your",
+        "gloss": "your fathers",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmpc/Sp2mp",
@@ -122,7 +211,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Yahweh",
+        "gloss": "Yahweh then",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -138,7 +227,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "and he sent",
+        "gloss": "sent",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HC/Vqw3ms",
@@ -170,7 +259,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -202,7 +291,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -250,7 +339,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -266,7 +355,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "ancestors your",
+        "gloss": "your fathers",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmpc/Sp2mp",
@@ -298,7 +387,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "and they caused to dwell them",
+        "gloss": "and they made them dwell",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HC/Vhw3mp/Sp3mp",
@@ -314,7 +403,7 @@
           "existing": "qwm",
           "word": 1
         },
-        "gloss": "in the place",
+        "gloss": "in place",
         "language": "he",
         "lemma": "מָקוֹם",
         "morph": "HRd/Ncmsa",

@@ -1,6 +1,95 @@
 {
   "book": 8,
   "chapter": 17,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But ran",
+        "position": 0
+      },
+      {
+        "gloss": "David",
+        "position": 1
+      },
+      {
+        "gloss": "and stood",
+        "position": 2
+      },
+      {
+        "gloss": "over",
+        "position": 3
+      },
+      {
+        "gloss": "the Philistine",
+        "position": 4
+      },
+      {
+        "gloss": "and took",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "his sword",
+        "position": 7
+      },
+      {
+        "gloss": "and drew it",
+        "position": 8
+      },
+      {
+        "gloss": "from its sheath",
+        "position": 9
+      },
+      {
+        "gloss": "and killed him",
+        "position": 10
+      },
+      {
+        "gloss": "and cut off",
+        "position": 11
+      },
+      {
+        "gloss": "with it",
+        "position": 12
+      },
+      {
+        "gloss": "object",
+        "position": 13
+      },
+      {
+        "gloss": "his head",
+        "position": 14
+      },
+      {
+        "gloss": "And saw",
+        "position": 15
+      },
+      {
+        "gloss": "the Philistines",
+        "position": 16
+      },
+      {
+        "gloss": "that",
+        "position": 17
+      },
+      {
+        "gloss": "had died",
+        "position": 18
+      },
+      {
+        "gloss": "their warrior",
+        "position": 19
+      },
+      {
+        "gloss": "and they fled",
+        "position": 20
+      }
+    ],
+    "translation": "[But|0] [David|1] [ran|0] [and stood|2] [over|3] [the Philistine|4] [and took|5] {([object|6])} [his sword|7] [and drew it|8] [from its sheath|9] [and killed him|10] [and cut off|11] {([object|13])} [his head|14] [with it|12]. [And|15] [the Philistines|16] [saw|15] [that|17] [their warrior|19] [had died|18], [and they fled|20]."
+  },
   "source": "ot",
   "verse": 51,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "rw9",
           "word": 0
         },
-        "gloss": "and he ran",
+        "gloss": "But ran",
         "language": "he",
         "lemma": "רוּץ",
         "morph": "HC/Vqw3ms",
@@ -42,7 +131,7 @@
           "existing": "3md",
           "word": 0
         },
-        "gloss": "and he stood",
+        "gloss": "and stood",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HC/Vqw3ms",
@@ -58,7 +147,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "over",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -90,7 +179,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and he took",
+        "gloss": "and took",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqw3ms",
@@ -106,7 +195,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +211,7 @@
           "existing": "7rb",
           "word": 0
         },
-        "gloss": "sword his",
+        "gloss": "his sword",
         "language": "he",
         "lemma": "חֶרֶב",
         "morph": "HNcfsc/Sp3ms",
@@ -138,7 +227,7 @@
           "existing": "xlp",
           "word": 0
         },
-        "gloss": "and he drew out it",
+        "gloss": "and drew it",
         "language": "he",
         "lemma": "שָׁלַף",
         "morph": "HC/Vqw3ms/Sp3fs",
@@ -154,7 +243,7 @@
           "existing": "3rh",
           "word": 0
         },
-        "gloss": "from sheath its",
+        "gloss": "from its sheath",
         "language": "he",
         "lemma": "תַּעַר",
         "morph": "HR/Ncbsc/Sp3fs",
@@ -170,7 +259,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "and he killed him",
+        "gloss": "and killed him",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HC/Vow3ms/Sp3ms",
@@ -186,7 +275,7 @@
           "existing": "krt",
           "word": 0
         },
-        "gloss": "and he cut off",
+        "gloss": "and cut off",
         "language": "he",
         "lemma": "כָּרַת",
         "morph": "HC/Vqw3ms",
@@ -218,7 +307,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -234,7 +323,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "head his",
+        "gloss": "his head",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HNcmsc/Sp3ms",
@@ -250,7 +339,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "and they saw",
+        "gloss": "And saw",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/Vqw3mp",
@@ -298,7 +387,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "he had died",
+        "gloss": "had died",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HVqp3ms",
@@ -314,7 +403,7 @@
           "existing": "gbr",
           "word": 0
         },
-        "gloss": "mighty man their",
+        "gloss": "their warrior",
         "language": "he",
         "lemma": "גִּבּוֹר",
         "morph": "HAamsc/Sp3mp",

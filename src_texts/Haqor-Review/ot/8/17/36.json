@@ -1,6 +1,83 @@
 {
   "book": 8,
   "chapter": 17,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "both",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the lion",
+        "position": 2
+      },
+      {
+        "gloss": "and",
+        "position": 3
+      },
+      {
+        "gloss": "the bear",
+        "position": 4
+      },
+      {
+        "gloss": "has struck",
+        "position": 5
+      },
+      {
+        "gloss": "Your servant",
+        "position": 6
+      },
+      {
+        "gloss": "and will be",
+        "position": 7
+      },
+      {
+        "gloss": "Philistine",
+        "position": 8
+      },
+      {
+        "gloss": "uncircumcised",
+        "position": 9
+      },
+      {
+        "gloss": "this",
+        "position": 10
+      },
+      {
+        "gloss": "like one",
+        "position": 11
+      },
+      {
+        "gloss": "of them",
+        "position": 12
+      },
+      {
+        "gloss": "for",
+        "position": 13
+      },
+      {
+        "gloss": "he has taunted",
+        "position": 14
+      },
+      {
+        "gloss": "the arrays of",
+        "position": 15
+      },
+      {
+        "gloss": "the God",
+        "position": 16
+      },
+      {
+        "gloss": "living",
+        "position": 17
+      }
+    ],
+    "translation": "[Your servant|6] [has struck|5] [both|0] {([object|1])} [the lion|2] [and|3] [the bear|4], [and|7] [this|10] [uncircumcised|9] [Philistine|8] [will be|7] [like one|11] [of them|12], [for|13] [he has taunted|14] [the arrays of|15] [the|16] [living|17] [God|16].”"
+  },
   "source": "ot",
   "verse": 36,
   "words": [
@@ -26,7 +103,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +135,7 @@
           "existing": "gmm",
           "word": 0
         },
-        "gloss": "as well as",
+        "gloss": "and",
         "language": "he",
         "lemma": "גַּם",
         "morph": "HTa",
@@ -90,7 +167,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "he has struck down",
+        "gloss": "has struck",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HVhp3ms",
@@ -106,7 +183,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "servant your",
+        "gloss": "Your servant",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmsc/Sp2ms",
@@ -122,7 +199,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and he will be",
+        "gloss": "and will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqp3ms",
@@ -138,7 +215,7 @@
           "existing": "plx",
           "word": 0
         },
-        "gloss": "the Philistine",
+        "gloss": "Philistine",
         "language": "he",
         "lemma": "פְּלִשְׁתִּי",
         "morph": "HTd/Ngmsa",
@@ -202,7 +279,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "from them",
+        "gloss": "of them",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR/Sp3mp",
@@ -234,7 +311,7 @@
           "existing": "7rp",
           "word": 0
         },
-        "gloss": "he has defied",
+        "gloss": "he has taunted",
         "language": "he",
         "lemma": "חָרַף",
         "morph": "HVpp3ms",
@@ -250,7 +327,7 @@
           "existing": "3rk",
           "word": 2
         },
-        "gloss": "the battle lines of",
+        "gloss": "the arrays of",
         "language": "he",
         "lemma": "מַעֲרָכָה",
         "morph": "HNcfpc",
@@ -266,7 +343,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God",
+        "gloss": "the God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpa",

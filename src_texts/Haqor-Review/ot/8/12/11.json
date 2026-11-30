@@ -1,6 +1,79 @@
 {
   "book": 8,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "So sent",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "Jerubbaal",
+        "position": 3
+      },
+      {
+        "gloss": "and",
+        "position": 4
+      },
+      {
+        "gloss": "Bedan",
+        "position": 5
+      },
+      {
+        "gloss": "and",
+        "position": 6
+      },
+      {
+        "gloss": "Jephthah",
+        "position": 7
+      },
+      {
+        "gloss": "and",
+        "position": 8
+      },
+      {
+        "gloss": "Samuel",
+        "position": 9
+      },
+      {
+        "gloss": "And he delivered",
+        "position": 10
+      },
+      {
+        "gloss": "you",
+        "position": 11
+      },
+      {
+        "gloss": "from the hand of",
+        "position": 12
+      },
+      {
+        "gloss": "your enemies",
+        "position": 13
+      },
+      {
+        "gloss": "from all around",
+        "position": 14
+      },
+      {
+        "gloss": "and you dwelled",
+        "position": 15
+      },
+      {
+        "gloss": "in security",
+        "position": 16
+      }
+    ],
+    "translation": "[So|0] [Yahweh|1] [sent|0] {([object|2])} [Jerubbaal|3] [and|4] [Bedan|5] [and|6] [Jephthah|7] [and|8] [Samuel|9]. [And he delivered|10] [you|11] [from the hand of|12] [your enemies|13] [from all around|14], [and you dwelled|15] [in security|16]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "and he sent",
+        "gloss": "So sent",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HC/Vqw3ms",
@@ -42,7 +115,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +131,7 @@
           "existing": "yerubba3al",
           "word": 0
         },
-        "gloss": "Jerub-Baal",
+        "gloss": "Jerubbaal",
         "language": "he",
         "lemma": "יְרֻבַּעַל",
         "morph": "HNp",
@@ -74,7 +147,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -109,7 +182,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -141,7 +214,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -173,7 +246,7 @@
           "existing": "n9l",
           "word": 0
         },
-        "gloss": "and he delivered",
+        "gloss": "And he delivered",
         "language": "he",
         "lemma": "נָצַל",
         "morph": "HC/Vhw3ms",
@@ -189,7 +262,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2mp",
@@ -221,7 +294,7 @@
           "existing": "2yb",
           "word": 0
         },
-        "gloss": "enemies your",
+        "gloss": "your enemies",
         "language": "he",
         "lemma": "אָיַב",
         "morph": "HVqrmpc/Sp2mp",
@@ -237,7 +310,7 @@
           "existing": "sbb",
           "word": 0
         },
-        "gloss": "from round about",
+        "gloss": "from all around",
         "language": "he",
         "lemma": "סָבִיב",
         "morph": "HR/Ncbsa",
@@ -253,7 +326,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "and you dwelt",
+        "gloss": "and you dwelled",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HC/Vqw2mp",
@@ -269,7 +342,7 @@
           "existing": "b67",
           "word": 1
         },
-        "gloss": "security",
+        "gloss": "in security",
         "language": "he",
         "lemma": "בֶּטַח",
         "morph": "HNcmsa",

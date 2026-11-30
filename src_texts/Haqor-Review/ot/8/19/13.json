@@ -1,6 +1,67 @@
 {
   "book": 8,
   "chapter": 19,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And took",
+        "position": 0
+      },
+      {
+        "gloss": "Michal",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the teraphim",
+        "position": 3
+      },
+      {
+        "gloss": "and put it",
+        "position": 4
+      },
+      {
+        "gloss": "on",
+        "position": 5
+      },
+      {
+        "gloss": "the bed",
+        "position": 6
+      },
+      {
+        "gloss": "And",
+        "position": 7
+      },
+      {
+        "gloss": "a weaving of",
+        "position": 8
+      },
+      {
+        "gloss": "goats",
+        "position": 9
+      },
+      {
+        "gloss": "she put",
+        "position": 10
+      },
+      {
+        "gloss": "at its head",
+        "position": 11
+      },
+      {
+        "gloss": "and she covered it",
+        "position": 12
+      },
+      {
+        "gloss": "with clothing",
+        "position": 13
+      }
+    ],
+    "translation": "[And|0] [Michal|1] [took|0] {([object|2])} [the teraphim|3] [and put|4] {[it|4]} [on|5] [the bed|6]. [And|7] [she put|10] [a weaving of|8] [goats|9] [at its head|11], [and she covered|12] {[it|12]} [with clothing|13]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and she took",
+        "gloss": "And took",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqw3fs",
@@ -45,7 +106,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -77,7 +138,7 @@
           "existing": "cwm",
           "word": 0
         },
-        "gloss": "and she put it",
+        "gloss": "and put it",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HC/Vqw3fs",
@@ -93,7 +154,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "into",
+        "gloss": "on",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -125,7 +186,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "And",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -143,7 +204,7 @@
           },
           "word": 2
         },
-        "gloss": "quilt of",
+        "gloss": "a weaving of",
         "language": "he",
         "lemma": "כָּבִיר",
         "morph": "HNcmsc",
@@ -159,7 +220,7 @@
           "existing": "3nz",
           "word": 0
         },
-        "gloss": "goat hair",
+        "gloss": "goats",
         "language": "he",
         "lemma": "עֵז",
         "morph": "HTd/Ncfpa",
@@ -191,7 +252,7 @@
           "existing": "r2x",
           "word": 4
         },
-        "gloss": "the place of head its",
+        "gloss": "at its head",
         "language": "he",
         "lemma": "מְרַאֲשׁוֹת",
         "morph": "HNcfpc/Sp3ms",
@@ -223,7 +284,7 @@
           "existing": "bgd",
           "word": 0
         },
-        "gloss": "with the garment",
+        "gloss": "with clothing",
         "language": "he",
         "lemma": "בֶּגֶד",
         "morph": "HRd/Ncmsa",

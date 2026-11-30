@@ -1,6 +1,63 @@
 {
   "book": 8,
   "chapter": 18,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it happened",
+        "position": 0
+      },
+      {
+        "gloss": "at the time",
+        "position": 1
+      },
+      {
+        "gloss": "to give",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "Merab",
+        "position": 4
+      },
+      {
+        "gloss": "the daughter of",
+        "position": 5
+      },
+      {
+        "gloss": "Saul",
+        "position": 6
+      },
+      {
+        "gloss": "to David",
+        "position": 7
+      },
+      {
+        "gloss": "that she",
+        "position": 8
+      },
+      {
+        "gloss": "was given",
+        "position": 9
+      },
+      {
+        "gloss": "to Adriel",
+        "position": 10
+      },
+      {
+        "gloss": "the Meholathite",
+        "position": 11
+      },
+      {
+        "gloss": "for a wife",
+        "position": 12
+      }
+    ],
+    "translation": "[And it happened|0], [at the time|1] [to give|2] {([object|3])} [Merab|4], [the daughter of|5] [Saul|6] [to David|7], [that she|8] [was given|9] [to Adriel|10] [the Meholathite|11] [for a wife|12]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it was",
+        "gloss": "And it happened",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -42,7 +99,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "gave",
+        "gloss": "to give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqc",
@@ -58,7 +115,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -141,7 +198,7 @@
           "existing": "hw2",
           "word": 1
         },
-        "gloss": "and she",
+        "gloss": "that she",
         "language": "he",
         "lemma": "הִיא",
         "morph": "HC/Pp3fs",
@@ -157,7 +214,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "she was given",
+        "gloss": "was given",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVNp3fs",
@@ -207,7 +264,7 @@
           "existing": "2nx",
           "word": 0
         },
-        "gloss": "to a wife",
+        "gloss": "for a wife",
         "language": "he",
         "lemma": "אִשָּׁה",
         "morph": "HR/Ncfsa",

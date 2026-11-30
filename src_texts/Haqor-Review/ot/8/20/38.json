@@ -1,6 +1,75 @@
 {
   "book": 8,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And called",
+        "position": 0
+      },
+      {
+        "gloss": "Jonathan",
+        "position": 1
+      },
+      {
+        "gloss": "after",
+        "position": 2
+      },
+      {
+        "gloss": "the boy",
+        "position": 3
+      },
+      {
+        "gloss": "Quickly",
+        "position": 4
+      },
+      {
+        "gloss": "hurry",
+        "position": 5
+      },
+      {
+        "gloss": "not",
+        "position": 6
+      },
+      {
+        "gloss": "Do stay",
+        "position": 7
+      },
+      {
+        "gloss": "And picked up",
+        "position": 8
+      },
+      {
+        "gloss": "the boy of",
+        "position": 9
+      },
+      {
+        "gloss": "Jonathan",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "the arrows",
+        "position": 12
+      },
+      {
+        "gloss": "and came",
+        "position": 13
+      },
+      {
+        "gloss": "to",
+        "position": 14
+      },
+      {
+        "gloss": "his master",
+        "position": 15
+      }
+    ],
+    "translation": "[And|0] [Jonathan|1] [called|0] [after|2] [the boy|3], “[Quickly|4], [hurry|5]! [Do|7] [not|6] [stay|7]!” [And|8] [the boy of|9] [Jonathan|10] [picked up|8] {([object|11])} [the arrows|12] [and came|13] [to|14] [his master|15]."
+  },
   "source": "ot",
   "verse": 38,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "and he called out",
+        "gloss": "And called",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HC/Vqw3ms",
@@ -58,7 +127,7 @@
           "existing": "n3r",
           "word": 0
         },
-        "gloss": "the lad",
+        "gloss": "the boy",
         "language": "he",
         "lemma": "נַעַר",
         "morph": "HTd/Ncmsa",
@@ -74,7 +143,7 @@
           "existing": "mhr",
           "word": 5
         },
-        "gloss": "quickly",
+        "gloss": "Quickly",
         "language": "he",
         "lemma": "מְהֵרָה",
         "morph": "HNcfsa",
@@ -90,7 +159,7 @@
           "existing": "7wx",
           "word": 0
         },
-        "gloss": "make haste !",
+        "gloss": "hurry",
         "language": "he",
         "lemma": "חוּשׁ",
         "morph": "HVqv2ms/Sh",
@@ -106,7 +175,7 @@
           "existing": "2ll",
           "word": 0
         },
-        "gloss": "may not",
+        "gloss": "not",
         "language": "he",
         "lemma": "אַל",
         "morph": "HTn",
@@ -122,7 +191,7 @@
           "existing": "3md",
           "word": 0
         },
-        "gloss": "you delay",
+        "gloss": "Do stay",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HVqj2ms",
@@ -138,7 +207,7 @@
           "existing": "lq6",
           "word": 0
         },
-        "gloss": "and he picked up",
+        "gloss": "And picked up",
         "language": "he",
         "lemma": "לָקַט",
         "morph": "HC/Vpw3ms",
@@ -154,7 +223,7 @@
           "existing": "n3r",
           "word": 0
         },
-        "gloss": "the lad of",
+        "gloss": "the boy of",
         "language": "he",
         "lemma": "נַעַר",
         "morph": "HNcmsc",
@@ -186,7 +255,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -199,14 +268,14 @@
     {
       "analysis": {
         "entry": {
-          "existing": "79h",
-          "word": 5
+          "existing": "799",
+          "word": 0
         },
         "gloss": "the arrows",
         "language": "he",
-        "lemma": "חֵצִי",
+        "lemma": "חֵץ",
         "morph": "HTd/Ncmpa",
-        "root": "חצה",
+        "root": "חצצ",
         "segments": "הַ/חִצִּים"
       },
       "position": 12,
@@ -218,7 +287,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he came",
+        "gloss": "and came",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqw3ms",
@@ -250,7 +319,7 @@
           "existing": "2dn",
           "word": 0
         },
-        "gloss": "master his",
+        "gloss": "his master",
         "language": "he",
         "lemma": "אָדוֹן",
         "morph": "HNcmpc/Sp3ms",

@@ -1,6 +1,115 @@
 {
   "book": 8,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Now",
+        "position": 0
+      },
+      {
+        "gloss": "go",
+        "position": 1
+      },
+      {
+        "gloss": "and strike",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "Amalek",
+        "position": 4
+      },
+      {
+        "gloss": "and devote to destruction",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "all",
+        "position": 7
+      },
+      {
+        "gloss": "that",
+        "position": 8
+      },
+      {
+        "gloss": "is to him",
+        "position": 9
+      },
+      {
+        "gloss": "and not",
+        "position": 10
+      },
+      {
+        "gloss": "do have compassion",
+        "position": 11
+      },
+      {
+        "gloss": "on him",
+        "position": 12
+      },
+      {
+        "gloss": "but kill",
+        "position": 13
+      },
+      {
+        "gloss": "from man",
+        "position": 14
+      },
+      {
+        "gloss": "to",
+        "position": 15
+      },
+      {
+        "gloss": "woman",
+        "position": 16
+      },
+      {
+        "gloss": "from child",
+        "position": 17
+      },
+      {
+        "gloss": "and to",
+        "position": 18
+      },
+      {
+        "gloss": "infant",
+        "position": 19
+      },
+      {
+        "gloss": "from ox",
+        "position": 20
+      },
+      {
+        "gloss": "and to",
+        "position": 21
+      },
+      {
+        "gloss": "sheep",
+        "position": 22
+      },
+      {
+        "gloss": "from camel",
+        "position": 23
+      },
+      {
+        "gloss": "and to",
+        "position": 24
+      },
+      {
+        "gloss": "donkey",
+        "position": 25
+      }
+    ],
+    "translation": "[Now|0] [go|1] [and strike|2] {([object|3])} [Amalek|4] [and devote to destruction|5] {([object|6])} [all|7] [that|8] {[is|9]} [to him|9], [and|10] [do|11] [not|10] [have compassion|11] [on him|12], [but kill|13] [from man|14] [to|15] [woman|16], [from child|17] [and to|18] [infant|19], [from ox|20] [and to|21] [sheep|22], [from camel|23] [and to|24] [donkey|25].’”"
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +119,7 @@
           "existing": "3nh",
           "word": 0
         },
-        "gloss": "now",
+        "gloss": "Now",
         "language": "he",
         "lemma": "עַתָּה",
         "morph": "HD",
@@ -42,7 +151,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "and you will attack",
+        "gloss": "and strike",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HC/Vhq2ms",
@@ -58,7 +167,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -91,7 +200,7 @@
           "existing": "7rm",
           "word": 1
         },
-        "gloss": "and you will totally destroy",
+        "gloss": "and devote to destruction",
         "language": "he",
         "lemma": "חָרַם",
         "morph": "HC/Vhq2mp",
@@ -107,7 +216,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -155,7 +264,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "belongs to it",
+        "gloss": "is to him",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -187,7 +296,7 @@
           "existing": "7ml",
           "word": 1
         },
-        "gloss": "you must have compassion",
+        "gloss": "do have compassion",
         "language": "he",
         "lemma": "חָמַל",
         "morph": "HVqi2ms",
@@ -203,7 +312,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on it",
+        "gloss": "on him",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp3ms",
@@ -219,7 +328,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "and you will put to death",
+        "gloss": "but kill",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HC/Vhq2ms",
@@ -235,7 +344,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "from a man",
+        "gloss": "from man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HR/Ncmsa",
@@ -251,7 +360,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "unto",
+        "gloss": "to",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -267,7 +376,7 @@
           "existing": "2nx",
           "word": 0
         },
-        "gloss": "a woman",
+        "gloss": "woman",
         "language": "he",
         "lemma": "אִשָּׁה",
         "morph": "HNcfsa",
@@ -283,7 +392,7 @@
           "existing": "3ll",
           "word": 4
         },
-        "gloss": "from a child",
+        "gloss": "from child",
         "language": "he",
         "lemma": "עוֹלֵל",
         "morph": "HR/Ncmsa",
@@ -299,7 +408,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "and unto",
+        "gloss": "and to",
         "language": "he",
         "lemma": "עַד",
         "morph": "HC/R",
@@ -315,7 +424,7 @@
           "existing": "ynq",
           "word": 0
         },
-        "gloss": "a suckling-child",
+        "gloss": "infant",
         "language": "he",
         "lemma": "יָנַק",
         "morph": "HVqrmsa",
@@ -331,7 +440,7 @@
           "existing": "xwr",
           "word": 3
         },
-        "gloss": "from an ox",
+        "gloss": "from ox",
         "language": "he",
         "lemma": "שׁוֹר",
         "morph": "HR/Ncmsa",
@@ -347,7 +456,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "and unto",
+        "gloss": "and to",
         "language": "he",
         "lemma": "עַד",
         "morph": "HC/R",
@@ -363,7 +472,7 @@
           "existing": "ch",
           "word": 0
         },
-        "gloss": "a sheep",
+        "gloss": "sheep",
         "language": "he",
         "lemma": "שֶׂה",
         "morph": "HNcbsa",
@@ -379,7 +488,7 @@
           "existing": "gml",
           "word": 0
         },
-        "gloss": "from a camel",
+        "gloss": "from camel",
         "language": "he",
         "lemma": "גָּמָל",
         "morph": "HR/Ncmsa",
@@ -395,7 +504,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "and unto",
+        "gloss": "and to",
         "language": "he",
         "lemma": "עַד",
         "morph": "HC/R",
@@ -411,7 +520,7 @@
           "existing": "7mr",
           "word": 0
         },
-        "gloss": "a donkey",
+        "gloss": "donkey",
         "language": "he",
         "lemma": "חֲמוֹר",
         "morph": "HNcbsa",

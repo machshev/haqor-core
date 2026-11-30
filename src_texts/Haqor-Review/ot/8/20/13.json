@@ -1,6 +1,115 @@
 {
   "book": 8,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Thus",
+        "position": 0
+      },
+      {
+        "gloss": "may do",
+        "position": 1
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "to Jonathan",
+        "position": 3
+      },
+      {
+        "gloss": "and thus",
+        "position": 4
+      },
+      {
+        "gloss": "may he add",
+        "position": 5
+      },
+      {
+        "gloss": "if",
+        "position": 6
+      },
+      {
+        "gloss": "is good",
+        "position": 7
+      },
+      {
+        "gloss": "to",
+        "position": 8
+      },
+      {
+        "gloss": "my father",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "harm",
+        "position": 11
+      },
+      {
+        "gloss": "upon you",
+        "position": 12
+      },
+      {
+        "gloss": "then I will uncover",
+        "position": 13
+      },
+      {
+        "gloss": "object",
+        "position": 14
+      },
+      {
+        "gloss": "your ear",
+        "position": 15
+      },
+      {
+        "gloss": "and send you away",
+        "position": 16
+      },
+      {
+        "gloss": "so you may go",
+        "position": 17
+      },
+      {
+        "gloss": "in peace",
+        "position": 18
+      },
+      {
+        "gloss": "And may be",
+        "position": 19
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 20
+      },
+      {
+        "gloss": "with you",
+        "position": 21
+      },
+      {
+        "gloss": "just as",
+        "position": 22
+      },
+      {
+        "gloss": "he was",
+        "position": 23
+      },
+      {
+        "gloss": "with",
+        "position": 24
+      },
+      {
+        "gloss": "my father",
+        "position": 25
+      }
+    ],
+    "translation": "[Thus|0] [may|1] [Yahweh|2] [do|1] [to Jonathan|3], [and thus|4] [may he add|5]: [if|6] {([object|10])} [harm|11] [upon you|12] [is good|7] [to|8] [my father|9], [then I will uncover|13] {([object|14])} [your ear|15] [and send you away|16] [so you may go|17] [in peace|18]. [And may|19] [Yahweh|20] [be|19] [with you|21] [just as|22] [he was|23] [with|24] [my father|25]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +119,7 @@
           "existing": "kh",
           "word": 0
         },
-        "gloss": "thus",
+        "gloss": "Thus",
         "language": "he",
         "lemma": "כֹּה",
         "morph": "HD",
@@ -26,7 +135,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "may he do",
+        "gloss": "may do",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqj3ms",
@@ -122,7 +231,7 @@
           "existing": "6wb",
           "word": 5
         },
-        "gloss": "it will make good",
+        "gloss": "is good",
         "language": "he",
         "lemma": "יָטַב",
         "morph": "HVhi3ms",
@@ -154,7 +263,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father my",
+        "gloss": "my father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp1cs",
@@ -170,7 +279,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -202,7 +311,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on you",
+        "gloss": "upon you",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp2ms",
@@ -218,7 +327,7 @@
           "existing": "glh",
           "word": 0
         },
-        "gloss": "and I will uncover",
+        "gloss": "then I will uncover",
         "language": "he",
         "lemma": "גָּלָה",
         "morph": "HC/Vqq1cs",
@@ -234,7 +343,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -250,7 +359,7 @@
           "existing": "2zn",
           "word": 0
         },
-        "gloss": "ear your",
+        "gloss": "your ear",
         "language": "he",
         "lemma": "אֹזֶן",
         "morph": "HNcfsc/Sp2ms",
@@ -266,7 +375,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "and I will send away you",
+        "gloss": "and send you away",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HC/Vpq1cs/Sp2ms",
@@ -282,7 +391,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "and you will go",
+        "gloss": "so you may go",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HC/Vqq2ms",
@@ -298,7 +407,7 @@
           "existing": "xlm",
           "word": 0
         },
-        "gloss": "to peace",
+        "gloss": "in peace",
         "language": "he",
         "lemma": "שָׁלוֹם",
         "morph": "HR/Ncmsa",
@@ -314,7 +423,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and may he be",
+        "gloss": "And may be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqj3ms",
@@ -378,7 +487,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "he has been",
+        "gloss": "he was",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3ms",
@@ -410,7 +519,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father my",
+        "gloss": "my father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp1cs",

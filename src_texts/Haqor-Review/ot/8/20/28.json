@@ -1,6 +1,55 @@
 {
   "book": 8,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And answered",
+        "position": 0
+      },
+      {
+        "gloss": "Jonathan",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "Saul",
+        "position": 3
+      },
+      {
+        "gloss": "Asking",
+        "position": 4
+      },
+      {
+        "gloss": "asked",
+        "position": 5
+      },
+      {
+        "gloss": "David",
+        "position": 6
+      },
+      {
+        "gloss": "from me",
+        "position": 7
+      },
+      {
+        "gloss": "to",
+        "position": 8
+      },
+      {
+        "gloss": "Beth",
+        "position": 9
+      },
+      {
+        "gloss": "lehem",
+        "position": 10
+      }
+    ],
+    "translation": "[And|0] [Jonathan|1] [answered|0] {([object|2])} [Saul|3], “[Asking|4], [David|6] [asked|5] [from me|7] [to|8] [Beth|9][lehem|10]."
+  },
   "source": "ot",
   "verse": 28,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "3nh",
           "word": 4
         },
-        "gloss": "and he answered",
+        "gloss": "And answered",
         "language": "he",
         "lemma": "עָנָה",
         "morph": "HC/Vqw3ms",
@@ -42,7 +91,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +123,7 @@
           "existing": "x2l",
           "word": 0
         },
-        "gloss": "certainly",
+        "gloss": "Asking",
         "language": "he",
         "lemma": "שָׁאַל",
         "morph": "HVNa",
@@ -90,7 +139,7 @@
           "existing": "x2l",
           "word": 0
         },
-        "gloss": "he asked for himself",
+        "gloss": "asked",
         "language": "he",
         "lemma": "שָׁאַל",
         "morph": "HVNp3ms",
@@ -122,7 +171,7 @@
           "existing": "3mm",
           "word": 1
         },
-        "gloss": "from with me",
+        "gloss": "from me",
         "language": "he",
         "lemma": "עִם",
         "morph": "HR/R/Sp1cs",
@@ -154,7 +203,7 @@
           "existing": "bbeeyt-lae7aem",
           "word": 0
         },
-        "gloss": "Beth-",
+        "gloss": "Beth",
         "language": "he",
         "lemma": "בֵּית לֶחֶם",
         "morph": "HNp",
@@ -170,7 +219,7 @@
           "existing": "bbeeyt-lae7aem",
           "word": 0
         },
-        "gloss": "-lehem",
+        "gloss": "lehem",
         "language": "he",
         "lemma": "בֵּית לֶחֶם",
         "morph": "HNp",

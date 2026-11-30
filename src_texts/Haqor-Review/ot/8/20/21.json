@@ -1,6 +1,111 @@
 {
   "book": 8,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And behold",
+        "position": 0
+      },
+      {
+        "gloss": "I will send",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "a boy",
+        "position": 3
+      },
+      {
+        "gloss": "Go",
+        "position": 4
+      },
+      {
+        "gloss": "find",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "the arrows",
+        "position": 7
+      },
+      {
+        "gloss": "If",
+        "position": 8
+      },
+      {
+        "gloss": "saying",
+        "position": 9
+      },
+      {
+        "gloss": "I say",
+        "position": 10
+      },
+      {
+        "gloss": "boy",
+        "position": 11
+      },
+      {
+        "gloss": "to the Behold",
+        "position": 12
+      },
+      {
+        "gloss": "the arrows",
+        "position": 13
+      },
+      {
+        "gloss": "are from you",
+        "position": 14
+      },
+      {
+        "gloss": "and hither",
+        "position": 15
+      },
+      {
+        "gloss": "get them",
+        "position": 16
+      },
+      {
+        "gloss": "then come",
+        "position": 17
+      },
+      {
+        "gloss": "for",
+        "position": 18
+      },
+      {
+        "gloss": "peace",
+        "position": 19
+      },
+      {
+        "gloss": "is for you",
+        "position": 20
+      },
+      {
+        "gloss": "and there is no",
+        "position": 21
+      },
+      {
+        "gloss": "matter",
+        "position": 22
+      },
+      {
+        "gloss": "the life of",
+        "position": 23
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 24
+      }
+    ],
+    "translation": "[And behold|0], [I will send|1] {([object|2])} [a boy|3], ‘[Go|4] [find|5] {([object|6])} [the arrows|7].’ [If|8] [saying|9], [I say|10] [to the|12] [boy|11], ‘[Behold|12], [the arrows|13] {[are|14]} [from you|14], [and hither|15], [get them|16],’ [then come|17], [for|18] [peace|19] {[is|20]} [for you|20] [and there is no|21] [matter|22], [the life of|23] [Yahweh|24]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +115,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "and there!",
+        "gloss": "And behold",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HC/Tm",
@@ -42,7 +147,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +163,7 @@
           "existing": "n3r",
           "word": 0
         },
-        "gloss": "the lad",
+        "gloss": "a boy",
         "language": "he",
         "lemma": "נַעַר",
         "morph": "HTd/Ncmsa",
@@ -74,7 +179,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "go",
+        "gloss": "Go",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqv2ms",
@@ -106,7 +211,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -119,14 +224,14 @@
     {
       "analysis": {
         "entry": {
-          "existing": "79h",
-          "word": 5
+          "existing": "799",
+          "word": 0
         },
         "gloss": "the arrows",
         "language": "he",
-        "lemma": "חֵצִי",
+        "lemma": "חֵץ",
         "morph": "HTd/Ncmpa",
-        "root": "חצה",
+        "root": "חצצ",
         "segments": "הַ/חִצִּים"
       },
       "position": 7,
@@ -138,7 +243,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "If",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -154,7 +259,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "certainly if",
+        "gloss": "saying",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqa",
@@ -170,7 +275,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "I will say",
+        "gloss": "I say",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqi1cs",
@@ -186,7 +291,7 @@
           "existing": "n3r",
           "word": 0
         },
-        "gloss": "to the lad",
+        "gloss": "boy",
         "language": "he",
         "lemma": "נַעַר",
         "morph": "HRd/Ncmsa",
@@ -202,7 +307,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "there!",
+        "gloss": "to the Behold",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HTm",
@@ -215,14 +320,14 @@
     {
       "analysis": {
         "entry": {
-          "existing": "79h",
-          "word": 5
+          "existing": "799",
+          "word": 0
         },
         "gloss": "the arrows",
         "language": "he",
-        "lemma": "חֵצִי",
+        "lemma": "חֵץ",
         "morph": "HTd/Ncmpa",
-        "root": "חצה",
+        "root": "חצצ",
         "segments": "הַ/חִצִּים"
       },
       "position": 13,
@@ -266,7 +371,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "fetch it",
+        "gloss": "get them",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVqv2ms/Sp3ms",
@@ -282,7 +387,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and come !",
+        "gloss": "then come",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqv2ms/Sh",
@@ -314,7 +419,7 @@
           "existing": "xlm",
           "word": 0
         },
-        "gloss": "safety",
+        "gloss": "peace",
         "language": "he",
         "lemma": "שָׁלוֹם",
         "morph": "HNcmsa",
@@ -330,7 +435,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "belongs to you",
+        "gloss": "is for you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2ms",
@@ -346,7 +451,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "and there not",
+        "gloss": "and there is no",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HC/Tn",
@@ -362,7 +467,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "is anything",
+        "gloss": "matter",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmsa",
@@ -378,7 +483,7 @@
           "existing": "7yh",
           "word": 0
         },
-        "gloss": "by the life",
+        "gloss": "the life of",
         "language": "he",
         "lemma": "חַי",
         "morph": "HAamsa",
@@ -394,7 +499,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "of Yahweh",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",

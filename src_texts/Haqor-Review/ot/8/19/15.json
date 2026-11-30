@@ -1,6 +1,63 @@
 {
   "book": 8,
   "chapter": 19,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "So sent",
+        "position": 0
+      },
+      {
+        "gloss": "Saul",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "messengers",
+        "position": 3
+      },
+      {
+        "gloss": "to see",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "David",
+        "position": 6
+      },
+      {
+        "gloss": "saying",
+        "position": 7
+      },
+      {
+        "gloss": "Bring up",
+        "position": 8
+      },
+      {
+        "gloss": "him",
+        "position": 9
+      },
+      {
+        "gloss": "in the bed",
+        "position": 10
+      },
+      {
+        "gloss": "to me",
+        "position": 11
+      },
+      {
+        "gloss": "to kill him",
+        "position": 12
+      }
+    ],
+    "translation": "[So|0] [Saul|1] [sent|0] {([object|2])} [messengers|3] [to see|4] {([object|5])} [David|6], [saying|7], “[Bring|8] [him|9] [up|8] [to me|11] [in the bed|10] [to kill him|12].”"
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "and he sent",
+        "gloss": "So sent",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HC/Vqw3ms",
@@ -42,7 +99,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +115,7 @@
           "existing": "l2k",
           "word": 0
         },
-        "gloss": "the messengers",
+        "gloss": "messengers",
         "language": "he",
         "lemma": "מַלְאָךְ",
         "morph": "HTd/Ncmpa",
@@ -90,7 +147,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +195,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "bring up",
+        "gloss": "Bring up",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HVhv2mp",
@@ -154,7 +211,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← him",
+        "gloss": "him",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3ms",
@@ -170,7 +227,7 @@
           "existing": "n6h",
           "word": 2
         },
-        "gloss": "on the bed",
+        "gloss": "in the bed",
         "language": "he",
         "lemma": "מִטָּה",
         "morph": "HRd/Ncfsa",

@@ -1,6 +1,79 @@
 {
   "book": 8,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But said",
+        "position": 0
+      },
+      {
+        "gloss": "Samuel",
+        "position": 1
+      },
+      {
+        "gloss": "Just as",
+        "position": 2
+      },
+      {
+        "gloss": "has made childless",
+        "position": 3
+      },
+      {
+        "gloss": "women",
+        "position": 4
+      },
+      {
+        "gloss": "your sword",
+        "position": 5
+      },
+      {
+        "gloss": "so",
+        "position": 6
+      },
+      {
+        "gloss": "will be childless",
+        "position": 7
+      },
+      {
+        "gloss": "among women",
+        "position": 8
+      },
+      {
+        "gloss": "your mother",
+        "position": 9
+      },
+      {
+        "gloss": "And hacked to pieces",
+        "position": 10
+      },
+      {
+        "gloss": "Samuel",
+        "position": 11
+      },
+      {
+        "gloss": "object",
+        "position": 12
+      },
+      {
+        "gloss": "Agag",
+        "position": 13
+      },
+      {
+        "gloss": "to the face",
+        "position": 14
+      },
+      {
+        "gloss": "of Yahweh",
+        "position": 15
+      },
+      {
+        "gloss": "at Gilgal",
+        "position": 16
+      }
+    ],
+    "translation": "[But|0] [Samuel|1] [said|0], “[Just as|2] [your sword|5] [has made|3] [women|4] [childless|3], [so|6] [your mother|9] [will be childless|7] [among women|8].” [And|10] [Samuel|11] [hacked|10] {([object|12])} [Agag|13] [to pieces|10] [to the face|14] [of Yahweh|15] [at Gilgal|16]."
+  },
   "source": "ot",
   "verse": 33,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "But said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -42,7 +115,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "just as",
+        "gloss": "Just as",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HR/Tr",
@@ -58,7 +131,7 @@
           "existing": "xkl",
           "word": 0
         },
-        "gloss": "it has made childless",
+        "gloss": "has made childless",
         "language": "he",
         "lemma": "שָׁכֹל",
         "morph": "HVpp3fs",
@@ -90,7 +163,7 @@
           "existing": "7rb",
           "word": 0
         },
-        "gloss": "sword your",
+        "gloss": "your sword",
         "language": "he",
         "lemma": "חֶרֶב",
         "morph": "HNcfsc/Sp2ms",
@@ -122,7 +195,7 @@
           "existing": "xkl",
           "word": 0
         },
-        "gloss": "she will become childless",
+        "gloss": "will be childless",
         "language": "he",
         "lemma": "שָׁכֹל",
         "morph": "HVqi3fs",
@@ -138,7 +211,7 @@
           "existing": "2nx",
           "word": 1
         },
-        "gloss": "from women",
+        "gloss": "among women",
         "language": "he",
         "lemma": "נָשִׁים",
         "morph": "HR/Ncfpa",
@@ -154,7 +227,7 @@
           "existing": "2mm",
           "word": 1
         },
-        "gloss": "mother your",
+        "gloss": "your mother",
         "language": "he",
         "lemma": "אֵם",
         "morph": "HNcfsc/Sp2ms",
@@ -172,7 +245,7 @@
           },
           "word": 0
         },
-        "gloss": "and he cut to pieces",
+        "gloss": "And hacked to pieces",
         "language": "he",
         "lemma": "שָׁסַף",
         "morph": "HC/Vpw3ms",
@@ -204,7 +277,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -237,7 +310,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "before",
+        "gloss": "to the face",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc",
@@ -253,7 +326,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Yahweh",
+        "gloss": "of Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -269,7 +342,7 @@
           "existing": "gll",
           "word": 1
         },
-        "gloss": "in Gilgal",
+        "gloss": "at Gilgal",
         "language": "he",
         "lemma": "גִּלְגָּל",
         "morph": "HRd/Np",

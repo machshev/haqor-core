@@ -1,6 +1,83 @@
 {
   "book": 8,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And now",
+        "position": 0
+      },
+      {
+        "gloss": "behold",
+        "position": 1
+      },
+      {
+        "gloss": "the king",
+        "position": 2
+      },
+      {
+        "gloss": "is walking",
+        "position": 3
+      },
+      {
+        "gloss": "before you",
+        "position": 4
+      },
+      {
+        "gloss": "Now myself",
+        "position": 5
+      },
+      {
+        "gloss": "I have aged",
+        "position": 6
+      },
+      {
+        "gloss": "and have become gray headed",
+        "position": 7
+      },
+      {
+        "gloss": "and my sons",
+        "position": 8
+      },
+      {
+        "gloss": "behold them",
+        "position": 9
+      },
+      {
+        "gloss": "with you",
+        "position": 10
+      },
+      {
+        "gloss": "Now myself",
+        "position": 11
+      },
+      {
+        "gloss": "I have walked",
+        "position": 12
+      },
+      {
+        "gloss": "before you",
+        "position": 13
+      },
+      {
+        "gloss": "from my youth",
+        "position": 14
+      },
+      {
+        "gloss": "to",
+        "position": 15
+      },
+      {
+        "gloss": "day",
+        "position": 16
+      },
+      {
+        "gloss": "this",
+        "position": 17
+      }
+    ],
+    "translation": "[And now|0], [behold|1], [the king|2] [is walking|3] [before you|4]. [Now|5] [I|6] [myself|5] [have aged|6] [and have become gray|7]-[headed|7] [and my sons|8], [behold them|9] [with you|10]. [Now|11] [I|12] [myself|11] [have walked|12] [before you|13] [from my youth|14] [to|15] [this|17] [day|16]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "3nh",
           "word": 0
         },
-        "gloss": "and now",
+        "gloss": "And now",
         "language": "he",
         "lemma": "עַתָּה",
         "morph": "HC/D",
@@ -26,7 +103,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "here!",
+        "gloss": "behold",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HTm",
@@ -58,7 +135,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "is walking about",
+        "gloss": "is walking",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVtrmsa",
@@ -90,7 +167,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "and I",
+        "gloss": "Now myself",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HC/Pp1cs",
@@ -106,7 +183,7 @@
           "existing": "zqn",
           "word": 1
         },
-        "gloss": "I am old",
+        "gloss": "I have aged",
         "language": "he",
         "lemma": "זָקֵן",
         "morph": "HVqp1cs",
@@ -122,7 +199,7 @@
           "existing": "cyb",
           "word": 2
         },
-        "gloss": "and I am gray haired",
+        "gloss": "and have become gray headed",
         "language": "he",
         "lemma": "שִׂיב",
         "morph": "HC/Vqp1cs",
@@ -138,7 +215,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "and sons my",
+        "gloss": "and my sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HC/Ncmpc/Sp1cs",
@@ -154,7 +231,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "here they",
+        "gloss": "behold them",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HTm/Sp3mp",
@@ -170,7 +247,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "are with you",
+        "gloss": "with you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR/Sp2mp",
@@ -186,7 +263,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "and I",
+        "gloss": "Now myself",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HC/Pp1cs",
@@ -202,7 +279,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "I have walked about",
+        "gloss": "I have walked",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVtp1cs",
@@ -234,7 +311,7 @@
           "existing": "n3r",
           "word": 2
         },
-        "gloss": "since youth my",
+        "gloss": "from my youth",
         "language": "he",
         "lemma": "נְעוּרִים",
         "morph": "HR/Ncbpc/Sp1cs",
@@ -250,7 +327,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "until",
+        "gloss": "to",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -266,7 +343,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "the day",
+        "gloss": "day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmsa",

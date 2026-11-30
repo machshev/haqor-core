@@ -1,6 +1,103 @@
 {
   "book": 8,
   "chapter": 19,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he put",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "his life",
+        "position": 2
+      },
+      {
+        "gloss": "in his palm",
+        "position": 3
+      },
+      {
+        "gloss": "and struck",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "the Philistine",
+        "position": 6
+      },
+      {
+        "gloss": "and made",
+        "position": 7
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 8
+      },
+      {
+        "gloss": "a salvation",
+        "position": 9
+      },
+      {
+        "gloss": "great",
+        "position": 10
+      },
+      {
+        "gloss": "for all of",
+        "position": 11
+      },
+      {
+        "gloss": "Israel",
+        "position": 12
+      },
+      {
+        "gloss": "You saw",
+        "position": 13
+      },
+      {
+        "gloss": "and rejoiced",
+        "position": 14
+      },
+      {
+        "gloss": "So why",
+        "position": 15
+      },
+      {
+        "gloss": "would you sin",
+        "position": 16
+      },
+      {
+        "gloss": "against blood",
+        "position": 17
+      },
+      {
+        "gloss": "innocent",
+        "position": 18
+      },
+      {
+        "gloss": "by killing",
+        "position": 19
+      },
+      {
+        "gloss": "object",
+        "position": 20
+      },
+      {
+        "gloss": "David",
+        "position": 21
+      },
+      {
+        "gloss": "without cause",
+        "position": 22
+      }
+    ],
+    "translation": "[And he put|0] {([object|1])} [his life|2] [in his palm|3] [and struck|4] {([object|5])} [the Philistine|6], [and|7] [Yahweh|8] [made|7] [a|9] [great|10] [salvation|9] [for all of|11] [Israel|12]. [You saw|13] [and rejoiced|14]. [So why|15] [would you sin|16] [against|17] [innocent|18] [blood|17] [by killing|19] {([object|20])} [David|21] [without cause|22]?”"
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "cwm",
           "word": 0
         },
-        "gloss": "and he put",
+        "gloss": "And he put",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HC/Vqw3ms",
@@ -26,7 +123,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +139,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "life his",
+        "gloss": "his life",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsc/Sp3ms",
@@ -58,7 +155,7 @@
           "existing": "kpp",
           "word": 0
         },
-        "gloss": "in palm his",
+        "gloss": "in his palm",
         "language": "he",
         "lemma": "כַּף",
         "morph": "HR/Ncfsc/Sp3ms",
@@ -74,7 +171,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "and he struck down",
+        "gloss": "and struck",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HC/Vhw3ms",
@@ -90,7 +187,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +219,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and he made",
+        "gloss": "and made",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqw3ms",
@@ -154,7 +251,7 @@
           "existing": "yx3",
           "word": 3
         },
-        "gloss": "a deliverance",
+        "gloss": "a salvation",
         "language": "he",
         "lemma": "תְּשׁוּעָה",
         "morph": "HNcfsa",
@@ -186,7 +283,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "for all",
+        "gloss": "for all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -218,7 +315,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "you saw",
+        "gloss": "You saw",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HVqp2ms",
@@ -234,7 +331,7 @@
           "existing": "cm7",
           "word": 0
         },
-        "gloss": "and you rejoiced",
+        "gloss": "and rejoiced",
         "language": "he",
         "lemma": "שָׂמַח",
         "morph": "HC/Vqw2ms",
@@ -250,7 +347,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "and why?",
+        "gloss": "So why",
         "language": "he",
         "lemma": "מָה",
         "morph": "HC/R/Ti",
@@ -266,7 +363,7 @@
           "existing": "762",
           "word": 1
         },
-        "gloss": "will you sin",
+        "gloss": "would you sin",
         "language": "he",
         "lemma": "חָטָא",
         "morph": "HVqi2ms",
@@ -330,7 +427,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",

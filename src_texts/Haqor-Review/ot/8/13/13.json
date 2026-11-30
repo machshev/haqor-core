@@ -1,6 +1,103 @@
 {
   "book": 8,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And said",
+        "position": 0
+      },
+      {
+        "gloss": "Samuel",
+        "position": 1
+      },
+      {
+        "gloss": "to",
+        "position": 2
+      },
+      {
+        "gloss": "Saul",
+        "position": 3
+      },
+      {
+        "gloss": "You have acted foolishly",
+        "position": 4
+      },
+      {
+        "gloss": "not",
+        "position": 5
+      },
+      {
+        "gloss": "You have kept",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "the command of",
+        "position": 8
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 9
+      },
+      {
+        "gloss": "your God",
+        "position": 10
+      },
+      {
+        "gloss": "that",
+        "position": 11
+      },
+      {
+        "gloss": "he commanded you",
+        "position": 12
+      },
+      {
+        "gloss": "For",
+        "position": 13
+      },
+      {
+        "gloss": "now",
+        "position": 14
+      },
+      {
+        "gloss": "would have established",
+        "position": 15
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 16
+      },
+      {
+        "gloss": "object",
+        "position": 17
+      },
+      {
+        "gloss": "your kingdom",
+        "position": 18
+      },
+      {
+        "gloss": "over",
+        "position": 19
+      },
+      {
+        "gloss": "Israel",
+        "position": 20
+      },
+      {
+        "gloss": "for",
+        "position": 21
+      },
+      {
+        "gloss": "all time",
+        "position": 22
+      }
+    ],
+    "translation": "[And|0] [Samuel|1] [said|0] [to|2] [Saul|3], “[You have acted foolishly|4]! [You have|6] [not|5] [kept|6] {([object|7])} [the command of|8] [Yahweh|9] [your God|10] [that|11] [he commanded you|12]. [For|13] [now|14] [Yahweh|16] [would have established|15] {([object|17])} [your kingdom|18] [over|19] [Israel|20] [for|21] [all time|22]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -74,7 +171,7 @@
           "existing": "skl",
           "word": 0
         },
-        "gloss": "you have acted foolishly",
+        "gloss": "You have acted foolishly",
         "language": "he",
         "lemma": "סָכַל",
         "morph": "HVNp2ms",
@@ -106,7 +203,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "you have kept",
+        "gloss": "You have kept",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HVqp2ms",
@@ -122,7 +219,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +235,7 @@
           "existing": "9wh",
           "word": 1
         },
-        "gloss": "the commandment of",
+        "gloss": "the command of",
         "language": "he",
         "lemma": "מִצְוָה",
         "morph": "HNcfsc",
@@ -170,7 +267,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -186,7 +283,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -218,7 +315,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -250,7 +347,7 @@
           "existing": "kwn",
           "word": 2
         },
-        "gloss": "he established",
+        "gloss": "would have established",
         "language": "he",
         "lemma": "כּוּן",
         "morph": "HVhp3ms",
@@ -282,7 +379,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -298,7 +395,7 @@
           "existing": "mlk",
           "word": 2
         },
-        "gloss": "kingdom your",
+        "gloss": "your kingdom",
         "language": "he",
         "lemma": "מַמְלָכָה",
         "morph": "HNcfsc/Sp2ms",
@@ -314,7 +411,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "over",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -346,7 +443,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "until",
+        "gloss": "for",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -362,7 +459,7 @@
           "existing": "3lm",
           "word": 0
         },
-        "gloss": "perpetuity",
+        "gloss": "all time",
         "language": "he",
         "lemma": "עוֹלָם",
         "morph": "HNcmsa",

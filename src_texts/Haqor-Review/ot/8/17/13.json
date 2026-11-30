@@ -1,6 +1,95 @@
 {
   "book": 8,
   "chapter": 17,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And went",
+        "position": 0
+      },
+      {
+        "gloss": "the three of",
+        "position": 1
+      },
+      {
+        "gloss": "the sons of",
+        "position": 2
+      },
+      {
+        "gloss": "Jesse",
+        "position": 3
+      },
+      {
+        "gloss": "oldest",
+        "position": 4
+      },
+      {
+        "gloss": "they went",
+        "position": 5
+      },
+      {
+        "gloss": "after",
+        "position": 6
+      },
+      {
+        "gloss": "Saul",
+        "position": 7
+      },
+      {
+        "gloss": "to the battle",
+        "position": 8
+      },
+      {
+        "gloss": "And the names of",
+        "position": 9
+      },
+      {
+        "gloss": "the three of",
+        "position": 10
+      },
+      {
+        "gloss": "his sons",
+        "position": 11
+      },
+      {
+        "gloss": "who",
+        "position": 12
+      },
+      {
+        "gloss": "went",
+        "position": 13
+      },
+      {
+        "gloss": "into the battle",
+        "position": 14
+      },
+      {
+        "gloss": "were Eliab",
+        "position": 15
+      },
+      {
+        "gloss": "the firstborn",
+        "position": 16
+      },
+      {
+        "gloss": "and his second",
+        "position": 17
+      },
+      {
+        "gloss": "Abinadab",
+        "position": 18
+      },
+      {
+        "gloss": "and the third",
+        "position": 19
+      },
+      {
+        "gloss": "Shammah",
+        "position": 20
+      }
+    ],
+    "translation": "[And|0] [the|1] [oldest|4] [three of|1] [the sons of|2] [Jesse|3] [went|0], [they went|5] [after|6] [Saul|7] [to the battle|8]. [And the names of|9] [the three of|10] [his sons|11] [who|12] [went|13] [into the battle|14] {[were|15]} [Eliab|15], [the firstborn|16], [and his second|17], [Abinadab|18], [and the third|19], [Shammah|20]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "and they had gone",
+        "gloss": "And went",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HC/Vqw3mp",
@@ -26,7 +115,7 @@
           "existing": "xlx",
           "word": 0
         },
-        "gloss": "the three",
+        "gloss": "the three of",
         "language": "he",
         "lemma": "שָׁלֹשׁ",
         "morph": "HAcmsc",
@@ -74,7 +163,7 @@
           "existing": "gdl",
           "word": 0
         },
-        "gloss": "old",
+        "gloss": "oldest",
         "language": "he",
         "lemma": "גָּדוֹל",
         "morph": "HTd/Aampa",
@@ -90,7 +179,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "they had gone",
+        "gloss": "they went",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqp3cp",
@@ -138,7 +227,7 @@
           "existing": "l7m",
           "word": 1
         },
-        "gloss": "to battle",
+        "gloss": "to the battle",
         "language": "he",
         "lemma": "מִלְחָמָה",
         "morph": "HRd/Ncfsa",
@@ -154,7 +243,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "and the name of",
+        "gloss": "And the names of",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HC/Ncmsc",
@@ -186,7 +275,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "sons his",
+        "gloss": "his sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc/Sp3ms",
@@ -218,7 +307,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "they had gone",
+        "gloss": "went",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqp3cp",
@@ -234,7 +323,7 @@
           "existing": "l7m",
           "word": 1
         },
-        "gloss": "in the battle",
+        "gloss": "into the battle",
         "language": "he",
         "lemma": "מִלְחָמָה",
         "morph": "HRd/Ncfsa",
@@ -250,7 +339,7 @@
           "existing": "2eaeliy2aab",
           "word": 0
         },
-        "gloss": "was Eliab",
+        "gloss": "were Eliab",
         "language": "he",
         "lemma": "אֱלִיאָב",
         "morph": "HNp",
@@ -282,7 +371,7 @@
           "existing": "xnh",
           "word": 5
         },
-        "gloss": "and second his",
+        "gloss": "and his second",
         "language": "he",
         "lemma": "מִשְׁנֶה",
         "morph": "HC/Ncmsc/Sp3ms",
@@ -300,7 +389,7 @@
           },
           "word": 0
         },
-        "gloss": "was Abinadab",
+        "gloss": "Abinadab",
         "language": "he",
         "lemma": "אֲבִינָדָב",
         "morph": "HNp",
@@ -332,7 +421,7 @@
           "existing": "xammaah",
           "word": 0
         },
-        "gloss": "was Shammah",
+        "gloss": "Shammah",
         "language": "he",
         "lemma": "שַׁמָּה",
         "morph": "HNp",

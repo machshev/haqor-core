@@ -1,6 +1,47 @@
 {
   "book": 8,
   "chapter": 19,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And lowered",
+        "position": 0
+      },
+      {
+        "gloss": "Michal",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "David",
+        "position": 3
+      },
+      {
+        "gloss": "through",
+        "position": 4
+      },
+      {
+        "gloss": "the window",
+        "position": 5
+      },
+      {
+        "gloss": "And he went",
+        "position": 6
+      },
+      {
+        "gloss": "and fled",
+        "position": 7
+      },
+      {
+        "gloss": "and rescued himself",
+        "position": 8
+      }
+    ],
+    "translation": "[And|0] [Michal|1] [lowered|0] {([object|2])} [David|3] [through|4] [the window|5]. [And he went|6] [and fled|7] [and rescued himself|8]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "yrd",
           "word": 0
         },
-        "gloss": "and she let down",
+        "gloss": "And lowered",
         "language": "he",
         "lemma": "יָרַד",
         "morph": "HC/Vhw3fs",
@@ -45,7 +86,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -109,7 +150,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "and he went",
+        "gloss": "And he went",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HC/Vqw3ms",
@@ -125,7 +166,7 @@
           "existing": "br7",
           "word": 0
         },
-        "gloss": "and he fled",
+        "gloss": "and fled",
         "language": "he",
         "lemma": "בָּרַח",
         "morph": "HC/Vqw3ms",
@@ -141,7 +182,7 @@
           "existing": "ml6",
           "word": 0
         },
-        "gloss": "and he escaped",
+        "gloss": "and rescued himself",
         "language": "he",
         "lemma": "מָלַט",
         "morph": "HC/VNw3ms",

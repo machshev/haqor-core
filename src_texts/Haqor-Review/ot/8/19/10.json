@@ -1,6 +1,83 @@
 {
   "book": 8,
   "chapter": 19,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And sought",
+        "position": 0
+      },
+      {
+        "gloss": "Saul",
+        "position": 1
+      },
+      {
+        "gloss": "to strike",
+        "position": 2
+      },
+      {
+        "gloss": "with the spear",
+        "position": 3
+      },
+      {
+        "gloss": "David",
+        "position": 4
+      },
+      {
+        "gloss": "and into the wall",
+        "position": 5
+      },
+      {
+        "gloss": "but he escaped",
+        "position": 6
+      },
+      {
+        "gloss": "from before",
+        "position": 7
+      },
+      {
+        "gloss": "Saul",
+        "position": 8
+      },
+      {
+        "gloss": "and he struck",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "the spear",
+        "position": 11
+      },
+      {
+        "gloss": "into the wall",
+        "position": 12
+      },
+      {
+        "gloss": "And David",
+        "position": 13
+      },
+      {
+        "gloss": "fled",
+        "position": 14
+      },
+      {
+        "gloss": "and escaped",
+        "position": 15
+      },
+      {
+        "gloss": "night",
+        "position": 16
+      },
+      {
+        "gloss": "that",
+        "position": 17
+      }
+    ],
+    "translation": "[And|0] [Saul|1] [sought|0] [to strike|2] [David|4] [with the spear|3], [and into the wall|5], [but he escaped|6] [from before|7] [Saul|8], [and he struck|9] {([object|10])} [the spear|11] [into the wall|12]. [And David|13] [fled|14] [and escaped|15] [that|17] [night|16]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "bqx",
           "word": 0
         },
-        "gloss": "and he sought",
+        "gloss": "And sought",
         "language": "he",
         "lemma": "בָּקַשׁ",
         "morph": "HC/Vpw3ms",
@@ -90,7 +167,7 @@
           "existing": "qyr",
           "word": 0
         },
-        "gloss": "and the wall",
+        "gloss": "and into the wall",
         "language": "he",
         "lemma": "קִיר",
         "morph": "HC/Rd/Ncmsa",
@@ -106,7 +183,7 @@
           "existing": "p6r",
           "word": 0
         },
-        "gloss": "and he escaped",
+        "gloss": "but he escaped",
         "language": "he",
         "lemma": "פָּטַר",
         "morph": "HC/Vqw3ms",
@@ -170,7 +247,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -202,7 +279,7 @@
           "existing": "qyr",
           "word": 0
         },
-        "gloss": "in the wall",
+        "gloss": "into the wall",
         "language": "he",
         "lemma": "קִיר",
         "morph": "HRd/Ncmsa",
@@ -218,7 +295,7 @@
           "existing": "ddaawid",
           "word": 0
         },
-        "gloss": "and David",
+        "gloss": "And David",
         "language": "he",
         "lemma": "דָּוִד",
         "morph": "HC/Np",
@@ -234,7 +311,7 @@
           "existing": "nws",
           "word": 0
         },
-        "gloss": "he fled",
+        "gloss": "fled",
         "language": "he",
         "lemma": "נוּס",
         "morph": "HVqp3ms",
@@ -250,7 +327,7 @@
           "existing": "ml6",
           "word": 0
         },
-        "gloss": "and he escaped",
+        "gloss": "and escaped",
         "language": "he",
         "lemma": "מָלַט",
         "morph": "HC/VNw3ms",
@@ -266,7 +343,7 @@
           "existing": "lyl",
           "word": 0
         },
-        "gloss": "in the night",
+        "gloss": "night",
         "language": "he",
         "lemma": "לַיְלָה",
         "morph": "HRd/Ncmsa",

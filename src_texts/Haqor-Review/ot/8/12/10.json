@@ -1,6 +1,87 @@
 {
   "book": 8,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then they cried out",
+        "position": 0
+      },
+      {
+        "gloss": "to",
+        "position": 1
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "and said",
+        "position": 3
+      },
+      {
+        "gloss": "We have sinned",
+        "position": 4
+      },
+      {
+        "gloss": "for",
+        "position": 5
+      },
+      {
+        "gloss": "we have forsaken",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 8
+      },
+      {
+        "gloss": "and have served",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "the Baals",
+        "position": 11
+      },
+      {
+        "gloss": "and",
+        "position": 12
+      },
+      {
+        "gloss": "the Ashtoreths",
+        "position": 13
+      },
+      {
+        "gloss": "And now",
+        "position": 14
+      },
+      {
+        "gloss": "deliver us",
+        "position": 15
+      },
+      {
+        "gloss": "from the hand of",
+        "position": 16
+      },
+      {
+        "gloss": "our enemies",
+        "position": 17
+      },
+      {
+        "gloss": "and we will serve you",
+        "position": 18
+      }
+    ],
+    "translation": "[Then they cried out|0] [to|1] [Yahweh|2] [and said|3], ‘[We have sinned|4], [for|5] [we have forsaken|6] {([object|7])} [Yahweh|8] [and have served|9] {([object|10])} [the Baals|11] [and|12] [the Ashtoreths|13]. [And now|14], [deliver us|15] [from the hand of|16] [our enemies|17], [and we will serve you|18].’"
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "z3q",
           "word": 0
         },
-        "gloss": "and they cried out",
+        "gloss": "Then they cried out",
         "language": "he",
         "lemma": "זָעַק",
         "morph": "HC/Vqw3mp",
@@ -58,7 +139,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and they said",
+        "gloss": "and said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3mp",
@@ -74,7 +155,7 @@
           "existing": "762",
           "word": 1
         },
-        "gloss": "we have sinned",
+        "gloss": "We have sinned",
         "language": "he",
         "lemma": "חָטָא",
         "morph": "HVqp1cp",
@@ -122,7 +203,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +235,7 @@
           "existing": "3bd",
           "word": 1
         },
-        "gloss": "and we have served",
+        "gloss": "and have served",
         "language": "he",
         "lemma": "עָבַד",
         "morph": "HC/Vqw1cp",
@@ -170,7 +251,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -202,7 +283,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -218,7 +299,7 @@
           "existing": "3axettoraet",
           "word": 0
         },
-        "gloss": "the Ashtaroth",
+        "gloss": "the Ashtoreths",
         "language": "he",
         "lemma": "עַשְׁתֹּרֶת",
         "morph": "HTd/Np",
@@ -235,7 +316,7 @@
           "existing": "3nh",
           "word": 0
         },
-        "gloss": "and now",
+        "gloss": "And now",
         "language": "he",
         "lemma": "עַתָּה",
         "morph": "HC/D",
@@ -283,7 +364,7 @@
           "existing": "2yb",
           "word": 0
         },
-        "gloss": "enemies our",
+        "gloss": "our enemies",
         "language": "he",
         "lemma": "אָיַב",
         "morph": "HVqrmpc/Sp1cp",
@@ -299,7 +380,7 @@
           "existing": "3bd",
           "word": 1
         },
-        "gloss": "so we may serve you",
+        "gloss": "and we will serve you",
         "language": "he",
         "lemma": "עָבַד",
         "morph": "HC/Vqi1cp/Sp2ms",

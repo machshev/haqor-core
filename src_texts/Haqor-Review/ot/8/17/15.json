@@ -1,6 +1,55 @@
 {
   "book": 8,
   "chapter": 17,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But David",
+        "position": 0
+      },
+      {
+        "gloss": "was going",
+        "position": 1
+      },
+      {
+        "gloss": "and returning",
+        "position": 2
+      },
+      {
+        "gloss": "from with",
+        "position": 3
+      },
+      {
+        "gloss": "Saul",
+        "position": 4
+      },
+      {
+        "gloss": "to tend",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "the flock of",
+        "position": 7
+      },
+      {
+        "gloss": "his father",
+        "position": 8
+      },
+      {
+        "gloss": "at Beth",
+        "position": 9
+      },
+      {
+        "gloss": "lehem",
+        "position": 10
+      }
+    ],
+    "translation": "[But David|0] [was going|1] [and returning|2] [from with|3] [Saul|4] [to tend|5] {([object|6])} [the flock of|7] [his father|8] [at Beth|9][lehem|10]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "ddaawid",
           "word": 0
         },
-        "gloss": "and David",
+        "gloss": "But David",
         "language": "he",
         "lemma": "דָּוִד",
         "morph": "HC/Np",
@@ -42,7 +91,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "and was returning",
+        "gloss": "and returning",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HC/Vqrmsa",
@@ -90,7 +139,7 @@
           "existing": "r3h",
           "word": 0
         },
-        "gloss": "to shepherd",
+        "gloss": "to tend",
         "language": "he",
         "lemma": "רָעָה",
         "morph": "HR/Vqc",
@@ -106,7 +155,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +187,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father his",
+        "gloss": "his father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp3ms",
@@ -154,7 +203,7 @@
           "existing": "bbeeyt-lae7aem",
           "word": 0
         },
-        "gloss": "Beth-",
+        "gloss": "at Beth",
         "language": "he",
         "lemma": "בֵּית לֶחֶם",
         "morph": "HNp",
@@ -170,7 +219,7 @@
           "existing": "bbeeyt-lae7aem",
           "word": 0
         },
-        "gloss": "-lehem",
+        "gloss": "lehem",
         "language": "he",
         "lemma": "בֵּית לֶחֶם",
         "morph": "HNp",

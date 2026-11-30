@@ -1,6 +1,87 @@
 {
   "book": 8,
   "chapter": 18,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And commanded",
+        "position": 0
+      },
+      {
+        "gloss": "Saul",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "his servants",
+        "position": 3
+      },
+      {
+        "gloss": "Speak",
+        "position": 4
+      },
+      {
+        "gloss": "to",
+        "position": 5
+      },
+      {
+        "gloss": "David",
+        "position": 6
+      },
+      {
+        "gloss": "in secrecy",
+        "position": 7
+      },
+      {
+        "gloss": "saying",
+        "position": 8
+      },
+      {
+        "gloss": "Behold",
+        "position": 9
+      },
+      {
+        "gloss": "delights",
+        "position": 10
+      },
+      {
+        "gloss": "in you",
+        "position": 11
+      },
+      {
+        "gloss": "the king",
+        "position": 12
+      },
+      {
+        "gloss": "and all of",
+        "position": 13
+      },
+      {
+        "gloss": "his servants",
+        "position": 14
+      },
+      {
+        "gloss": "love you",
+        "position": 15
+      },
+      {
+        "gloss": "And now",
+        "position": 16
+      },
+      {
+        "gloss": "make yourself a son in law",
+        "position": 17
+      },
+      {
+        "gloss": "of the king",
+        "position": 18
+      }
+    ],
+    "translation": "[And|0] [Saul|1] [commanded|0] {([object|2])} [his servants|3], “[Speak|4] [to|5] [David|6] [in secrecy|7], [saying|8], ‘[Behold|9], [the king|12] [delights|10] [in you|11], [and all of|13] [his servants|14] [love you|15]. [And now|16], [make yourself a son|17]-[in|17]-[law|17] [of the king|18].’”"
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "and he commanded",
+        "gloss": "And commanded",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HC/Vpw3ms",
@@ -42,7 +123,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +139,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "slave",
+        "gloss": "his servants",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmpc/Sp3ms",
@@ -74,7 +155,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "speak",
+        "gloss": "Speak",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpv2mp",
@@ -154,7 +235,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "here!",
+        "gloss": "Behold",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HTm",
@@ -170,7 +251,7 @@
           "existing": "7p9",
           "word": 0
         },
-        "gloss": "he delights",
+        "gloss": "delights",
         "language": "he",
         "lemma": "חָפֵץ",
         "morph": "HVqp3ms",
@@ -218,7 +299,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "and all",
+        "gloss": "and all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/Ncmsc",
@@ -234,7 +315,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "servants his",
+        "gloss": "his servants",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmpc/Sp3ms",
@@ -250,7 +331,7 @@
           "existing": "2hb",
           "word": 0
         },
-        "gloss": "they love you",
+        "gloss": "love you",
         "language": "he",
         "lemma": "אָהֵב",
         "morph": "HVqp3cp/Sp2ms",
@@ -266,7 +347,7 @@
           "existing": "3nh",
           "word": 0
         },
-        "gloss": "and therefore",
+        "gloss": "And now",
         "language": "he",
         "lemma": "עַתָּה",
         "morph": "HC/D",
@@ -282,7 +363,7 @@
           "existing": "7tn",
           "word": 0
         },
-        "gloss": "be son-in-law",
+        "gloss": "make yourself a son in law",
         "language": "he",
         "lemma": "חָתַן",
         "morph": "HVtv2ms",
@@ -298,7 +379,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "to the king",
+        "gloss": "of the king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HRd/Ncmsa",

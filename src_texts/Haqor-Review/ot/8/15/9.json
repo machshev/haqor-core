@@ -1,6 +1,107 @@
 {
   "book": 8,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But had compassion",
+        "position": 0
+      },
+      {
+        "gloss": "Saul",
+        "position": 1
+      },
+      {
+        "gloss": "and the people",
+        "position": 2
+      },
+      {
+        "gloss": "on",
+        "position": 3
+      },
+      {
+        "gloss": "Agag",
+        "position": 4
+      },
+      {
+        "gloss": "and on",
+        "position": 5
+      },
+      {
+        "gloss": "the best of",
+        "position": 6
+      },
+      {
+        "gloss": "the sheep",
+        "position": 7
+      },
+      {
+        "gloss": "and the cattle",
+        "position": 8
+      },
+      {
+        "gloss": "and the fatlings",
+        "position": 9
+      },
+      {
+        "gloss": "and on",
+        "position": 10
+      },
+      {
+        "gloss": "the lambs",
+        "position": 11
+      },
+      {
+        "gloss": "and on",
+        "position": 12
+      },
+      {
+        "gloss": "all of",
+        "position": 13
+      },
+      {
+        "gloss": "the good",
+        "position": 14
+      },
+      {
+        "gloss": "and not",
+        "position": 15
+      },
+      {
+        "gloss": "they were willing",
+        "position": 16
+      },
+      {
+        "gloss": "to destroy them",
+        "position": 17
+      },
+      {
+        "gloss": "But all of",
+        "position": 18
+      },
+      {
+        "gloss": "the property",
+        "position": 19
+      },
+      {
+        "gloss": "despised",
+        "position": 20
+      },
+      {
+        "gloss": "and weakened",
+        "position": 21
+      },
+      {
+        "gloss": "it",
+        "position": 22
+      },
+      {
+        "gloss": "they destroyed",
+        "position": 23
+      }
+    ],
+    "translation": "[But|0] [Saul|1] [and the people|2] [had compassion|0] [on|3] [Agag|4] [and on|5] [the best of|6] [the sheep|7] [and the cattle|8] [and the fatlings|9] [and on|10] [the lambs|11] [and on|12] [all of|13] [the good|14], [and|15] [they were|16] [not|15] [willing|16] [to destroy them|17]. [But all of|18] [the|19] [despised|20] [and weakened|21] [property|19], [they destroyed|23] [it|22]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +111,7 @@
           "existing": "7ml",
           "word": 1
         },
-        "gloss": "and he had compassion",
+        "gloss": "But had compassion",
         "language": "he",
         "lemma": "חָמַל",
         "morph": "HC/Vqw3ms",
@@ -155,7 +256,7 @@
           "existing": "xnh",
           "word": 5
         },
-        "gloss": "and the second",
+        "gloss": "and the fatlings",
         "language": "he",
         "lemma": "מִשְׁנֶה",
         "morph": "HC/Td/Ncmpa",
@@ -219,7 +320,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -283,7 +384,7 @@
           "existing": "7rm",
           "word": 1
         },
-        "gloss": "to totally destroy them",
+        "gloss": "to destroy them",
         "language": "he",
         "lemma": "חָרַם",
         "morph": "HVhc/Sp3mp",
@@ -299,7 +400,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "and all",
+        "gloss": "But all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/Ncmsc",
@@ -328,12 +429,14 @@
     {
       "analysis": {
         "entry": {
-          "existing": "bzh",
-          "word": 0
+          "draft": {
+            "article_id": "bzh"
+          },
+          "word": 2
         },
         "gloss": "despised",
         "language": "he",
-        "lemma": "בָּזָה",
+        "lemma": "נְמִבְזֶה",
         "morph": "HNcfsa",
         "root": "בזה",
         "segments": "נְמִבְזָה"
@@ -347,7 +450,7 @@
           "existing": "mss",
           "word": 0
         },
-        "gloss": "and worthless",
+        "gloss": "and weakened",
         "language": "he",
         "lemma": "מָסַס",
         "morph": "HC/VNrmsa",
@@ -363,7 +466,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← it",
+        "gloss": "it",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3fs",
@@ -379,7 +482,7 @@
           "existing": "7rm",
           "word": 1
         },
-        "gloss": "they totally destroyed",
+        "gloss": "they destroyed",
         "language": "he",
         "lemma": "חָרַם",
         "morph": "HVhp3cp",

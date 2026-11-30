@@ -1,6 +1,103 @@
 {
   "book": 8,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The boy",
+        "position": 0
+      },
+      {
+        "gloss": "went",
+        "position": 1
+      },
+      {
+        "gloss": "David",
+        "position": 2
+      },
+      {
+        "gloss": "and arose",
+        "position": 3
+      },
+      {
+        "gloss": "from beside",
+        "position": 4
+      },
+      {
+        "gloss": "the south",
+        "position": 5
+      },
+      {
+        "gloss": "and he fell",
+        "position": 6
+      },
+      {
+        "gloss": "on his face",
+        "position": 7
+      },
+      {
+        "gloss": "to the ground",
+        "position": 8
+      },
+      {
+        "gloss": "and he prostrated himself",
+        "position": 9
+      },
+      {
+        "gloss": "three",
+        "position": 10
+      },
+      {
+        "gloss": "times",
+        "position": 11
+      },
+      {
+        "gloss": "And kissed",
+        "position": 12
+      },
+      {
+        "gloss": "each man",
+        "position": 13
+      },
+      {
+        "gloss": "object",
+        "position": 14
+      },
+      {
+        "gloss": "the other",
+        "position": 15
+      },
+      {
+        "gloss": "And wept",
+        "position": 16
+      },
+      {
+        "gloss": "each",
+        "position": 17
+      },
+      {
+        "gloss": "with",
+        "position": 18
+      },
+      {
+        "gloss": "the other",
+        "position": 19
+      },
+      {
+        "gloss": "until",
+        "position": 20
+      },
+      {
+        "gloss": "David",
+        "position": 21
+      },
+      {
+        "gloss": "wept the more",
+        "position": 22
+      }
+    ],
+    "translation": "[The boy|0] [went|1], [and|3] [David|2] [arose|3] [from beside|4] [the south|5], [and he fell|6] [on his face|7] [to the ground|8], [and he prostrated himself|9] [three|10] [times|11]. [And|12] [each man|13] [kissed|12] {([object|14])} [the other|15]. [And|16] [each|17] [wept|16] [with|18] [the other|19], [until|20] [David|21] [wept the more|22]."
+  },
   "source": "ot",
   "verse": 41,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "n3r",
           "word": 0
         },
-        "gloss": "the lad",
+        "gloss": "The boy",
         "language": "he",
         "lemma": "נַעַר",
         "morph": "HTd/Ncmsa",
@@ -26,7 +123,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "he went",
+        "gloss": "went",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqp3ms",
@@ -42,7 +139,7 @@
           "existing": "ddaawid",
           "word": 0
         },
-        "gloss": "and David",
+        "gloss": "David",
         "language": "he",
         "lemma": "דָּוִד",
         "morph": "HC/Np",
@@ -58,7 +155,7 @@
           "existing": "qwm",
           "word": 0
         },
-        "gloss": "he arose",
+        "gloss": "and arose",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HVqp3ms",
@@ -122,7 +219,7 @@
           "existing": "2np",
           "word": 0
         },
-        "gloss": "to face his",
+        "gloss": "on his face",
         "language": "he",
         "lemma": "אַף",
         "morph": "HR/Ncmdc/Sp3ms",
@@ -138,7 +235,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "the ground towards",
+        "gloss": "to the ground",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HNcbsa/Sd",
@@ -154,7 +251,7 @@
           "existing": "x7h",
           "word": 0
         },
-        "gloss": "and he bowed down",
+        "gloss": "and he prostrated himself",
         "language": "he",
         "lemma": "שָׁחָה",
         "morph": "HC/Vtw3ms",
@@ -202,7 +299,7 @@
           "existing": "nxq",
           "word": 0
         },
-        "gloss": "and they kissed",
+        "gloss": "And kissed",
         "language": "he",
         "lemma": "נָשַׁק",
         "morph": "HC/Vqw3mp",
@@ -218,7 +315,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "each",
+        "gloss": "each man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -234,7 +331,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -250,7 +347,7 @@
           "existing": "r3h",
           "word": 1
         },
-        "gloss": "friend his",
+        "gloss": "the other",
         "language": "he",
         "lemma": "רֵעַ",
         "morph": "HNcmsc/Sp3ms",
@@ -266,7 +363,7 @@
           "existing": "bkh",
           "word": 0
         },
-        "gloss": "and they wept for",
+        "gloss": "And wept",
         "language": "he",
         "lemma": "בָּכָה",
         "morph": "HC/Vqw3mp",
@@ -296,12 +393,12 @@
       "analysis": {
         "entry": {
           "existing": "2t",
-          "word": 0
+          "word": 1
         },
-        "gloss": "←",
+        "gloss": "with",
         "language": "he",
         "lemma": "אֵת",
-        "morph": "HTo",
+        "morph": "HR",
         "root": "את",
         "segments": "אֶת"
       },
@@ -314,7 +411,7 @@
           "existing": "r3h",
           "word": 1
         },
-        "gloss": "friend his",
+        "gloss": "the other",
         "language": "he",
         "lemma": "רֵעַ",
         "morph": "HNcmsc/Sp3ms",
@@ -362,7 +459,7 @@
           "existing": "gdl",
           "word": 1
         },
-        "gloss": "he did great things",
+        "gloss": "wept the more",
         "language": "he",
         "lemma": "גָּדַל",
         "morph": "HVhp3ms",

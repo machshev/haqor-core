@@ -1,6 +1,95 @@
 {
   "book": 8,
   "chapter": 19,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And said",
+        "position": 0
+      },
+      {
+        "gloss": "Saul",
+        "position": 1
+      },
+      {
+        "gloss": "to",
+        "position": 2
+      },
+      {
+        "gloss": "Michal",
+        "position": 3
+      },
+      {
+        "gloss": "Why",
+        "position": 4
+      },
+      {
+        "gloss": "like this",
+        "position": 5
+      },
+      {
+        "gloss": "have you deceived me",
+        "position": 6
+      },
+      {
+        "gloss": "and let go",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "my enemy",
+        "position": 9
+      },
+      {
+        "gloss": "so that he rescued himself",
+        "position": 10
+      },
+      {
+        "gloss": "And said",
+        "position": 11
+      },
+      {
+        "gloss": "Michal",
+        "position": 12
+      },
+      {
+        "gloss": "to",
+        "position": 13
+      },
+      {
+        "gloss": "Saul",
+        "position": 14
+      },
+      {
+        "gloss": "himself",
+        "position": 15
+      },
+      {
+        "gloss": "He said",
+        "position": 16
+      },
+      {
+        "gloss": "to me",
+        "position": 17
+      },
+      {
+        "gloss": "Let me go",
+        "position": 18
+      },
+      {
+        "gloss": "Why",
+        "position": 19
+      },
+      {
+        "gloss": "should I kill you",
+        "position": 20
+      }
+    ],
+    "translation": "[And|0] [Saul|1] [said|0] [to|2] [Michal|3], “[Why|4] [have you deceived me|6] [like this|5] [and let|7] {([object|8])} [my enemy|9] [go|7], [so that he rescued himself|10]?” [And|11] [Michal|12] [said|11] [to|13] [Saul|14], “[He|16] [himself|15] [said|16] [to me|17], ‘[Let me go|18]. [Why|19] [should I kill you|20]?’”"
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -77,7 +166,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "why?",
+        "gloss": "Why",
         "language": "he",
         "lemma": "מָה",
         "morph": "HR/Ti",
@@ -93,7 +182,7 @@
           "existing": "kkh",
           "word": 0
         },
-        "gloss": "thus",
+        "gloss": "like this",
         "language": "he",
         "lemma": "כָּכָה",
         "morph": "HD",
@@ -125,7 +214,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "and you have let go",
+        "gloss": "and let go",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HC/Vpw2fs",
@@ -141,7 +230,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -157,7 +246,7 @@
           "existing": "2yb",
           "word": 0
         },
-        "gloss": "enemy my",
+        "gloss": "my enemy",
         "language": "he",
         "lemma": "אָיַב",
         "morph": "HVqrmsc/Sp1cs",
@@ -173,7 +262,7 @@
           "existing": "ml6",
           "word": 0
         },
-        "gloss": "and he has escaped",
+        "gloss": "so that he rescued himself",
         "language": "he",
         "lemma": "מָלַט",
         "morph": "HC/VNw3ms",
@@ -189,7 +278,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and she said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3fs",
@@ -256,7 +345,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he",
+        "gloss": "himself",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -272,7 +361,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "he said",
+        "gloss": "He said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -304,7 +393,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "let go me",
+        "gloss": "Let me go",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HVpv2fs/Sp1cs",
@@ -320,7 +409,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "why?",
+        "gloss": "Why",
         "language": "he",
         "lemma": "מָה",
         "morph": "HR/Ti",
@@ -336,7 +425,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "will I kill you",
+        "gloss": "should I kill you",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HVhi1cs/Sp2fs",

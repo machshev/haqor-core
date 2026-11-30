@@ -1,6 +1,55 @@
 {
   "book": 8,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And answered",
+        "position": 0
+      },
+      {
+        "gloss": "Jonathan",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "Saul",
+        "position": 3
+      },
+      {
+        "gloss": "his father",
+        "position": 4
+      },
+      {
+        "gloss": "and said",
+        "position": 5
+      },
+      {
+        "gloss": "to him",
+        "position": 6
+      },
+      {
+        "gloss": "Why",
+        "position": 7
+      },
+      {
+        "gloss": "should he be killed",
+        "position": 8
+      },
+      {
+        "gloss": "What",
+        "position": 9
+      },
+      {
+        "gloss": "has he done",
+        "position": 10
+      }
+    ],
+    "translation": "[And|0] [Jonathan|1] [answered|0] {([object|2])} [Saul|3] [his father|4] [and said|5] [to him|6], “[Why|7] [should he be killed|8]? [What|9] [has he done|10]?”"
+  },
   "source": "ot",
   "verse": 32,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "3nh",
           "word": 4
         },
-        "gloss": "and he answered",
+        "gloss": "And answered",
         "language": "he",
         "lemma": "עָנָה",
         "morph": "HC/Vqw3ms",
@@ -42,7 +91,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +123,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father his",
+        "gloss": "his father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp3ms",
@@ -90,7 +139,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "and said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -122,7 +171,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "why?",
+        "gloss": "Why",
         "language": "he",
         "lemma": "מָה",
         "morph": "HR/Ti",
@@ -138,7 +187,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "will he be put to death",
+        "gloss": "should he be killed",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HVHi3ms",
@@ -154,7 +203,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "what?",
+        "gloss": "What",
         "language": "he",
         "lemma": "מָה",
         "morph": "HTi",

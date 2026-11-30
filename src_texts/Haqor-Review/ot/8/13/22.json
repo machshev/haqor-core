@@ -1,6 +1,87 @@
 {
   "book": 8,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "So it was",
+        "position": 0
+      },
+      {
+        "gloss": "on the day of",
+        "position": 1
+      },
+      {
+        "gloss": "battle that",
+        "position": 2
+      },
+      {
+        "gloss": "not",
+        "position": 3
+      },
+      {
+        "gloss": "was found",
+        "position": 4
+      },
+      {
+        "gloss": "a sword",
+        "position": 5
+      },
+      {
+        "gloss": "or spear",
+        "position": 6
+      },
+      {
+        "gloss": "in the hand of",
+        "position": 7
+      },
+      {
+        "gloss": "any of",
+        "position": 8
+      },
+      {
+        "gloss": "the people",
+        "position": 9
+      },
+      {
+        "gloss": "who",
+        "position": 10
+      },
+      {
+        "gloss": "were with",
+        "position": 11
+      },
+      {
+        "gloss": "Saul",
+        "position": 12
+      },
+      {
+        "gloss": "and with",
+        "position": 13
+      },
+      {
+        "gloss": "Jonathan",
+        "position": 14
+      },
+      {
+        "gloss": "but one was found",
+        "position": 15
+      },
+      {
+        "gloss": "for Saul",
+        "position": 16
+      },
+      {
+        "gloss": "and for Jonathan",
+        "position": 17
+      },
+      {
+        "gloss": "his son",
+        "position": 18
+      }
+    ],
+    "translation": "[So it was|0] [on the day of|1] [battle that|2] [a sword|5] [or spear|6] {[was|4]} [not|3] [found|4] [in the hand of|7] [any of|8] [the people|9] [who|10] {[were|11]} [with|11] [Saul|12] [and with|13] [Jonathan|14], [but one was found|15] [for Saul|16] [and for|17] [his son|18] [Jonathan|17]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it was",
+        "gloss": "So it was",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqp3ms",
@@ -26,7 +107,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "on a day of",
+        "gloss": "on the day of",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HR/Ncmsc",
@@ -42,7 +123,7 @@
           "existing": "l7m",
           "word": 1
         },
-        "gloss": "battle",
+        "gloss": "battle that",
         "language": "he",
         "lemma": "מִלְחָמָה",
         "morph": "HNcfsa",
@@ -58,7 +139,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -74,7 +155,7 @@
           "existing": "m92",
           "word": 0
         },
-        "gloss": "it was found",
+        "gloss": "was found",
         "language": "he",
         "lemma": "מָצָא",
         "morph": "HVNp3ms",
@@ -106,7 +187,7 @@
           "existing": "7nh",
           "word": 2
         },
-        "gloss": "and a spear",
+        "gloss": "or spear",
         "language": "he",
         "lemma": "חֲנִית",
         "morph": "HC/Ncfsa",
@@ -170,7 +251,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "who",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -186,7 +267,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "was with",
+        "gloss": "were with",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR",
@@ -250,7 +331,7 @@
           "existing": "m92",
           "word": 0
         },
-        "gloss": "and it was found",
+        "gloss": "but one was found",
         "language": "he",
         "lemma": "מָצָא",
         "morph": "HC/VNw3fs",
@@ -266,7 +347,7 @@
           "existing": "xaa2wwl",
           "word": 0
         },
-        "gloss": "to Saul",
+        "gloss": "for Saul",
         "language": "he",
         "lemma": "שָׁאוּל",
         "morph": "HR/Np",
@@ -282,7 +363,7 @@
           "existing": "yehwonaataan",
           "word": 0
         },
-        "gloss": "and to Jonathan",
+        "gloss": "and for Jonathan",
         "language": "he",
         "lemma": "יְהוֹנָתָן",
         "morph": "HC/R/Np",
@@ -298,7 +379,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son his",
+        "gloss": "his son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc/Sp3ms",

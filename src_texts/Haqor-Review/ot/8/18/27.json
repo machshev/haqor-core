@@ -1,6 +1,107 @@
 {
   "book": 8,
   "chapter": 18,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and arose",
+        "position": 0
+      },
+      {
+        "gloss": "David",
+        "position": 1
+      },
+      {
+        "gloss": "and went",
+        "position": 2
+      },
+      {
+        "gloss": "he",
+        "position": 3
+      },
+      {
+        "gloss": "and his men",
+        "position": 4
+      },
+      {
+        "gloss": "and he struck",
+        "position": 5
+      },
+      {
+        "gloss": "among the Philistines",
+        "position": 6
+      },
+      {
+        "gloss": "two hundred",
+        "position": 7
+      },
+      {
+        "gloss": "men",
+        "position": 8
+      },
+      {
+        "gloss": "And brought",
+        "position": 9
+      },
+      {
+        "gloss": "David",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "their foreskins",
+        "position": 12
+      },
+      {
+        "gloss": "and delivered them in full",
+        "position": 13
+      },
+      {
+        "gloss": "to the king",
+        "position": 14
+      },
+      {
+        "gloss": "to make himself son in law",
+        "position": 15
+      },
+      {
+        "gloss": "of the king",
+        "position": 16
+      },
+      {
+        "gloss": "And gave",
+        "position": 17
+      },
+      {
+        "gloss": "to him",
+        "position": 18
+      },
+      {
+        "gloss": "Saul",
+        "position": 19
+      },
+      {
+        "gloss": "object",
+        "position": 20
+      },
+      {
+        "gloss": "Michal",
+        "position": 21
+      },
+      {
+        "gloss": "his daughter",
+        "position": 22
+      },
+      {
+        "gloss": "for a wife",
+        "position": 23
+      }
+    ],
+    "translation": "[and|0] [David|1] [arose|0] [and went|2], [he|3] [and his men|4], [and he struck|5] [two hundred|7] [men|8] [among the Philistines|6]. [And|9] [David|10] [brought|9] {([object|11])} [their foreskins|12], [and delivered them in full|13] [to the king|14], [to make himself son|15]-[in|15]-[law|15] [of the king|16]. [And|17] [Saul|19] [gave|17] {([object|20])} [Michal|21], [his daughter|22], [to him|18] [for a wife|23]."
+  },
   "source": "ot",
   "verse": 27,
   "words": [
@@ -10,7 +111,7 @@
           "existing": "qwm",
           "word": 0
         },
-        "gloss": "and he arose",
+        "gloss": "and arose",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HC/Vqw3ms",
@@ -42,7 +143,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "and he went",
+        "gloss": "and went",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HC/Vqw3ms",
@@ -74,7 +175,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "and men his",
+        "gloss": "and his men",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HC/Ncmpc/Sp3ms",
@@ -90,7 +191,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "and he struck down",
+        "gloss": "and he struck",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HC/Vhw3ms",
@@ -138,7 +239,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "man",
+        "gloss": "men",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -154,7 +255,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he brought",
+        "gloss": "And brought",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vhw3ms",
@@ -186,7 +287,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -202,7 +303,7 @@
           "existing": "3rl",
           "word": 1
         },
-        "gloss": "foreskins their",
+        "gloss": "their foreskins",
         "language": "he",
         "lemma": "עׇרְלָה",
         "morph": "HNcfpc/Sp3mp",
@@ -218,7 +319,7 @@
           "existing": "ml2",
           "word": 0
         },
-        "gloss": "and people gave in full them",
+        "gloss": "and delivered them in full",
         "language": "he",
         "lemma": "מָלֵא",
         "morph": "HC/Vpw3mp/Sp3mp",
@@ -250,7 +351,7 @@
           "existing": "7tn",
           "word": 0
         },
-        "gloss": "to be son-in-law",
+        "gloss": "to make himself son in law",
         "language": "he",
         "lemma": "חָתַן",
         "morph": "HR/Vtc",
@@ -266,7 +367,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "to the king",
+        "gloss": "of the king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HRd/Ncmsa",
@@ -282,7 +383,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and he gave",
+        "gloss": "And gave",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqw3ms",
@@ -330,7 +431,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -365,7 +466,7 @@
           "existing": "bnh",
           "word": 1
         },
-        "gloss": "daughter his",
+        "gloss": "his daughter",
         "language": "he",
         "lemma": "בַּת",
         "morph": "HNcfsc/Sp3ms",
@@ -381,7 +482,7 @@
           "existing": "2nx",
           "word": 0
         },
-        "gloss": "to a wife",
+        "gloss": "for a wife",
         "language": "he",
         "lemma": "אִשָּׁה",
         "morph": "HR/Ncfsa",

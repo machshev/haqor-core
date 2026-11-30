@@ -1,6 +1,43 @@
 {
   "book": 8,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And myself",
+        "position": 0
+      },
+      {
+        "gloss": "three",
+        "position": 1
+      },
+      {
+        "gloss": "arrows",
+        "position": 2
+      },
+      {
+        "gloss": "to the side of it",
+        "position": 3
+      },
+      {
+        "gloss": "I will shoot",
+        "position": 4
+      },
+      {
+        "gloss": "to send forth",
+        "position": 5
+      },
+      {
+        "gloss": "for me",
+        "position": 6
+      },
+      {
+        "gloss": "to a target",
+        "position": 7
+      }
+    ],
+    "translation": "[And|0] [I|4] [myself|0] [will shoot|4] [three|1] [arrows|2] {[to|3]} [the side of it|3], [to send forth|5] [for me|6] [to a target|7]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "and I",
+        "gloss": "And myself",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HC/Pp1cs",
@@ -26,7 +63,7 @@
           "existing": "xlx",
           "word": 0
         },
-        "gloss": "the three",
+        "gloss": "three",
         "language": "he",
         "lemma": "שָׁלֹשׁ",
         "morph": "HAcmsc",
@@ -39,14 +76,14 @@
     {
       "analysis": {
         "entry": {
-          "existing": "79h",
-          "word": 5
+          "existing": "799",
+          "word": 0
         },
-        "gloss": "the arrows",
+        "gloss": "arrows",
         "language": "he",
-        "lemma": "חֵצִי",
+        "lemma": "חֵץ",
         "morph": "HTd/Ncmpa",
-        "root": "חצה",
+        "root": "חצצ",
         "segments": "הַ/חִצִּים"
       },
       "position": 2,
@@ -58,7 +95,7 @@
           "existing": "9dd",
           "word": 0
         },
-        "gloss": "its side",
+        "gloss": "to the side of it",
         "language": "he",
         "lemma": "צַד",
         "morph": "HNcmsc/Sp3fs",
@@ -90,7 +127,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "to send them",
+        "gloss": "to send forth",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HR/Vpc",
@@ -106,7 +143,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "for myself",
+        "gloss": "for me",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp1cs",

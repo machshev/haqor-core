@@ -1,6 +1,47 @@
 {
   "book": 8,
   "chapter": 19,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And sent",
+        "position": 0
+      },
+      {
+        "gloss": "Saul",
+        "position": 1
+      },
+      {
+        "gloss": "messengers",
+        "position": 2
+      },
+      {
+        "gloss": "to take",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "David",
+        "position": 5
+      },
+      {
+        "gloss": "But she said",
+        "position": 6
+      },
+      {
+        "gloss": "is sick",
+        "position": 7
+      },
+      {
+        "gloss": "He",
+        "position": 8
+      }
+    ],
+    "translation": "[And|0] [Saul|1] [sent|0] [messengers|2] [to take|3] {([object|4])} [David|5]. [But she said|6], “[He|8] {[is|7]} [sick|7].”"
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "and he sent",
+        "gloss": "And sent",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HC/Vqw3ms",
@@ -58,7 +99,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "to fetch",
+        "gloss": "to take",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HR/Vqc",
@@ -74,7 +115,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +147,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and she said",
+        "gloss": "But she said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3fs",
@@ -138,7 +179,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he",
+        "gloss": "He",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",

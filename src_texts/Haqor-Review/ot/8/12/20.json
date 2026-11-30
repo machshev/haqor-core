@@ -1,6 +1,99 @@
 {
   "book": 8,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And said",
+        "position": 0
+      },
+      {
+        "gloss": "Samuel",
+        "position": 1
+      },
+      {
+        "gloss": "to",
+        "position": 2
+      },
+      {
+        "gloss": "the people",
+        "position": 3
+      },
+      {
+        "gloss": "not",
+        "position": 4
+      },
+      {
+        "gloss": "Do fear",
+        "position": 5
+      },
+      {
+        "gloss": "You",
+        "position": 6
+      },
+      {
+        "gloss": "you have done",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "all of",
+        "position": 9
+      },
+      {
+        "gloss": "evil",
+        "position": 10
+      },
+      {
+        "gloss": "this",
+        "position": 11
+      },
+      {
+        "gloss": "but",
+        "position": 12
+      },
+      {
+        "gloss": "not",
+        "position": 13
+      },
+      {
+        "gloss": "do turn aside",
+        "position": 14
+      },
+      {
+        "gloss": "from after",
+        "position": 15
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 16
+      },
+      {
+        "gloss": "but serve",
+        "position": 17
+      },
+      {
+        "gloss": "object",
+        "position": 18
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 19
+      },
+      {
+        "gloss": "with all of",
+        "position": 20
+      },
+      {
+        "gloss": "your heart",
+        "position": 21
+      }
+    ],
+    "translation": "[And|0] [Samuel|1] [said|0] [to|2] [the people|3], “[Do|5] [not|4] [fear|5]. [You|6], [you have done|7] {([object|8])} [all of|9] [this|11] [evil|10], [but|12] [do|14] [not|13] [turn aside|14] [from after|15] [Yahweh|16], [but serve|17] {([object|18])} [Yahweh|19] [with all of|20] [your heart|21]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -74,7 +167,7 @@
           "existing": "2ll",
           "word": 0
         },
-        "gloss": "may not",
+        "gloss": "not",
         "language": "he",
         "lemma": "אַל",
         "morph": "HTn",
@@ -90,7 +183,7 @@
           "existing": "yr2",
           "word": 0
         },
-        "gloss": "you be afraid",
+        "gloss": "Do fear",
         "language": "he",
         "lemma": "יָרֵא",
         "morph": "HVqj2mp",
@@ -106,7 +199,7 @@
           "existing": "2nt",
           "word": 1
         },
-        "gloss": "you",
+        "gloss": "You",
         "language": "he",
         "lemma": "אַתֶּם",
         "morph": "HPp2mp",
@@ -138,7 +231,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +247,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -170,7 +263,7 @@
           "existing": "r33",
           "word": 2
         },
-        "gloss": "the evil",
+        "gloss": "evil",
         "language": "he",
         "lemma": "רָעָה",
         "morph": "HTd/Ncfsa",
@@ -202,7 +295,7 @@
           "existing": "2k",
           "word": 0
         },
-        "gloss": "nevertheless",
+        "gloss": "but",
         "language": "he",
         "lemma": "אַךְ",
         "morph": "HTa",
@@ -218,7 +311,7 @@
           "existing": "2ll",
           "word": 0
         },
-        "gloss": "may not",
+        "gloss": "not",
         "language": "he",
         "lemma": "אַל",
         "morph": "HTn",
@@ -234,7 +327,7 @@
           "existing": "swr",
           "word": 0
         },
-        "gloss": "you turn aside",
+        "gloss": "do turn aside",
         "language": "he",
         "lemma": "סוּר",
         "morph": "HVqj2mp",
@@ -282,7 +375,7 @@
           "existing": "3bd",
           "word": 1
         },
-        "gloss": "and you will serve",
+        "gloss": "but serve",
         "language": "he",
         "lemma": "עָבַד",
         "morph": "HC/Vqq2mp",
@@ -298,7 +391,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -330,7 +423,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "with all",
+        "gloss": "with all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -346,7 +439,7 @@
           "existing": "lbb",
           "word": 1
         },
-        "gloss": "heart your",
+        "gloss": "your heart",
         "language": "he",
         "lemma": "לֵבָב",
         "morph": "HNcmsc/Sp2mp",

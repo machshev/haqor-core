@@ -1,6 +1,99 @@
 {
   "book": 8,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And not",
+        "position": 0
+      },
+      {
+        "gloss": "did resume",
+        "position": 1
+      },
+      {
+        "gloss": "Samuel",
+        "position": 2
+      },
+      {
+        "gloss": "to see",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "Saul",
+        "position": 5
+      },
+      {
+        "gloss": "up to",
+        "position": 6
+      },
+      {
+        "gloss": "the day of",
+        "position": 7
+      },
+      {
+        "gloss": "his death",
+        "position": 8
+      },
+      {
+        "gloss": "but",
+        "position": 9
+      },
+      {
+        "gloss": "mourned",
+        "position": 10
+      },
+      {
+        "gloss": "Samuel",
+        "position": 11
+      },
+      {
+        "gloss": "for",
+        "position": 12
+      },
+      {
+        "gloss": "Saul",
+        "position": 13
+      },
+      {
+        "gloss": "And Yahweh",
+        "position": 14
+      },
+      {
+        "gloss": "regretted",
+        "position": 15
+      },
+      {
+        "gloss": "that",
+        "position": 16
+      },
+      {
+        "gloss": "he had made reign",
+        "position": 17
+      },
+      {
+        "gloss": "object",
+        "position": 18
+      },
+      {
+        "gloss": "Saul",
+        "position": 19
+      },
+      {
+        "gloss": "over",
+        "position": 20
+      },
+      {
+        "gloss": "Israel",
+        "position": 21
+      }
+    ],
+    "translation": "[And|0] [Samuel|2] [did|1] [not|0] [resume|1] [to see|3] {([object|4])} [Saul|5] [up to|6] [the day of|7] [his death|8], [but|9] [Samuel|11] [mourned|10] [for|12] [Saul|13]. [And Yahweh|14] [regretted|15] [that|16] [he had made|17] {([object|18])} [Saul|19] [reign|17] [over|20] [Israel|21]."
+  },
   "source": "ot",
   "verse": 35,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "And not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -26,7 +119,7 @@
           "existing": "ysp",
           "word": 0
         },
-        "gloss": "he repeated",
+        "gloss": "did resume",
         "language": "he",
         "lemma": "יָסַף",
         "morph": "HVqp3ms",
@@ -74,7 +167,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +199,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "until",
+        "gloss": "up to",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -138,7 +231,7 @@
           "existing": "mwt",
           "word": 1
         },
-        "gloss": "death his",
+        "gloss": "his death",
         "language": "he",
         "lemma": "מָוֶת",
         "morph": "HNcmsc/Sp3ms",
@@ -154,7 +247,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "but",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -170,7 +263,7 @@
           "existing": "2bl",
           "word": 0
         },
-        "gloss": "he mourned",
+        "gloss": "mourned",
         "language": "he",
         "lemma": "אָבַל",
         "morph": "HVtp3ms",
@@ -202,7 +295,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "concerning",
+        "gloss": "for",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -234,7 +327,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "and Yahweh",
+        "gloss": "And Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HC/Np",
@@ -250,7 +343,7 @@
           "existing": "n7m",
           "word": 0
         },
-        "gloss": "he regretted",
+        "gloss": "regretted",
         "language": "he",
         "lemma": "נָחַם",
         "morph": "HVNp3ms",
@@ -282,7 +375,7 @@
           "existing": "mlk",
           "word": 1
         },
-        "gloss": "he had made king",
+        "gloss": "he had made reign",
         "language": "he",
         "lemma": "מָלַךְ",
         "morph": "HVhp3ms",
@@ -298,7 +391,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",

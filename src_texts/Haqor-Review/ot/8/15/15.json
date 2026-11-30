@@ -1,6 +1,83 @@
 {
   "book": 8,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And said",
+        "position": 0
+      },
+      {
+        "gloss": "Saul",
+        "position": 1
+      },
+      {
+        "gloss": "from the Amalekite",
+        "position": 2
+      },
+      {
+        "gloss": "They have brought them",
+        "position": 3
+      },
+      {
+        "gloss": "For",
+        "position": 4
+      },
+      {
+        "gloss": "had compassion",
+        "position": 5
+      },
+      {
+        "gloss": "the people",
+        "position": 6
+      },
+      {
+        "gloss": "on",
+        "position": 7
+      },
+      {
+        "gloss": "the best of",
+        "position": 8
+      },
+      {
+        "gloss": "the flock",
+        "position": 9
+      },
+      {
+        "gloss": "and the cattle",
+        "position": 10
+      },
+      {
+        "gloss": "to",
+        "position": 11
+      },
+      {
+        "gloss": "sacrifice them",
+        "position": 12
+      },
+      {
+        "gloss": "to Yahweh",
+        "position": 13
+      },
+      {
+        "gloss": "your God",
+        "position": 14
+      },
+      {
+        "gloss": "But",
+        "position": 15
+      },
+      {
+        "gloss": "the remainder",
+        "position": 16
+      },
+      {
+        "gloss": "we devoted",
+        "position": 17
+      }
+    ],
+    "translation": "[And|0] [Saul|1] [said|0], “[They have brought them|3] [from the Amalekite|2]. [For|4] [the people|6] [had compassion|5] [on|7] [the best of|8] [the flock|9] [and the cattle|10], [to|11] [sacrifice|12] {[them|12]} [to Yahweh|13] [your God|14]. [But|15] [the remainder|16], [we devoted|17].”"
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -42,7 +119,7 @@
           "existing": "3eamaaleeqiy",
           "word": 0
         },
-        "gloss": "from the Amalekites",
+        "gloss": "from the Amalekite",
         "language": "he",
         "lemma": "עֲמָלֵקִי",
         "morph": "HR/Ngmsa",
@@ -59,7 +136,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "people brought them",
+        "gloss": "They have brought them",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVhp3cp/Sp3mp",
@@ -75,7 +152,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "For",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -91,7 +168,7 @@
           "existing": "7ml",
           "word": 1
         },
-        "gloss": "it had compassion",
+        "gloss": "had compassion",
         "language": "he",
         "lemma": "חָמַל",
         "morph": "HVqp3ms",
@@ -155,7 +232,7 @@
           "existing": "92n",
           "word": 0
         },
-        "gloss": "the sheep",
+        "gloss": "the flock",
         "language": "he",
         "lemma": "צֹאן",
         "morph": "HTd/Ncbsa",
@@ -187,7 +264,7 @@
           "existing": "3nh",
           "word": 2
         },
-        "gloss": "so as",
+        "gloss": "to",
         "language": "he",
         "lemma": "מַעַן",
         "morph": "HR",
@@ -203,7 +280,7 @@
           "existing": "zb7",
           "word": 2
         },
-        "gloss": "to sacrifice them",
+        "gloss": "sacrifice them",
         "language": "he",
         "lemma": "זָבַח",
         "morph": "HVqc",
@@ -235,7 +312,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -251,7 +328,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "But",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -265,11 +342,11 @@
       "analysis": {
         "entry": {
           "existing": "ytr",
-          "word": 0
+          "word": 5
         },
-        "gloss": "the rest",
+        "gloss": "the remainder",
         "language": "he",
-        "lemma": "יָתַר",
+        "lemma": "יוֹתֵר",
         "morph": "HTd/Ncmsa",
         "root": "יתר",
         "segments": "הַ/יּוֹתֵר"
@@ -283,7 +360,7 @@
           "existing": "7rm",
           "word": 1
         },
-        "gloss": "we totally destroyed",
+        "gloss": "we devoted",
         "language": "he",
         "lemma": "חָרַם",
         "morph": "HVhp1cp",
