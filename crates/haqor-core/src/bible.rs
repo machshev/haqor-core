@@ -11589,7 +11589,7 @@ mod tests {
         let (article, _, lexeme) = bible.haqor_lexicon_entry_at(48, 1, 1, 17).unwrap().unwrap();
         assert_eq!((article.as_str(), lexeme), ("byn", Some(10)));
 
-        // Ephesians 4:5 still uses the first SEDRA gloss at each position.
+        // Reviewed Ephesians glosses follow Syriac word order.
         let ephesians = bible
             .chapter_reader_metadata(49, 4, true, false, true, true)
             .unwrap()
@@ -11597,9 +11597,27 @@ mod tests {
             .expect("Ephesians 4:5 metadata");
         assert_eq!(
             ephesians.glosses,
-            ["one", "he", "for", "lord", "one", "faith", "one", "baptism"]
+            [
+                "one", "there is", "For", "Lord", "and one", "faith", "and one", "baptism"
+            ]
         );
         assert_eq!(bible.verse_glosses(49, 4, 5).unwrap(), ephesians.glosses);
+
+        // The adverb in the eye expression in Ephesians 6:19 means “openly”.
+        let (article, _, lexeme) = bible.haqor_lexicon_entry_at(49, 6, 19, 8).unwrap().unwrap();
+        assert_eq!((article.as_str(), lexeme), ("glh", Some(10)));
+
+        // Philippians 1:3 still uses the first SEDRA gloss at each position.
+        let philippians = bible
+            .chapter_reader_metadata(50, 1, true, false, true, true)
+            .unwrap()
+            .remove(&3)
+            .expect("Philippians 1:3 metadata");
+        assert_eq!(
+            philippians.glosses,
+            ["confess", "I", "God", "on", "remembrance", "constant"]
+        );
+        assert_eq!(bible.verse_glosses(50, 1, 3).unwrap(), philippians.glosses);
 
         // Mark's verse packets carry the contextual gloss on each word.
         let mark = bible
