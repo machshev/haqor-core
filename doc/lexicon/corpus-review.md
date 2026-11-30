@@ -97,6 +97,12 @@ The [1 Chronicles missing-entry report](1-chronicles-missing-entries.tsv) gives 
 
 The reviews use the Hebrew chapter and verse numbers in the reader. The five names beginning with Jeremiah in 12:5 have their own verse. In 15:13 the reader splits לְמַ and בָּרִאשׁוֹנָה, while in 20:4 it treats אַחֲרֵיכֵן (“afterward”) as one word.
 
+## Jeremiah word links
+
+Jeremiah uses the reader’s Hebrew verse numbers and follows its reading text (qere) where it differs from the written text. The 15 words of Jeremiah 10:11 link to Aramaic lexemes. A supplied “(object)” marks a direct-object particle where English has no corresponding word.
+
+The [Jeremiah missing-entry report](jeremiah-missing-entries.tsv) gives the intended article ID, lexeme index, and every verse and word position for each gap. Both indices start at zero. The report also identifies names with uncertain roots and people or places whose name article needs an additional sense.
+
 ## People and places
 
 The verse reviewer identifies each explicit person or place at its source position. The packet includes existing occurrence tags, candidate records for matching names, and descriptions that distinguish namesakes. The reviewer selects a bearer by its stable record key and gives evidence from the verse. If the dataset lacks the bearer, the reviewer proposes a new person or place with a distinguishing description. An unresolved identity keeps the verse open. When resuming a queue created before identity review, the harness reopens completed verses and retains their word analyses.
