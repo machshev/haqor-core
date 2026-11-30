@@ -3,13 +3,13 @@
   "root": "חדה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-11-30",
   "tags": [
     "joy",
     "worship"
   ],
-  "gloss": "rejoice, gladden, joy",
-  "summary": "Jethro rejoices at news of Israel’s deliverance. The king’s gladness comes from being in Yahweh’s presence.",
+  "gloss": "rejoice, gladden, joy, sharpen",
+  "summary": "Jethro rejoices at news of Israel’s deliverance. The king’s gladness comes from being in Yahweh’s presence. Proverbs also uses a verb of this spelling for sharpening iron.",
   "words": [
     {
       "lemma": "חָדָה",
@@ -166,6 +166,33 @@
       "root": "חדי",
       "cognate_ids": [
         "arc-chedwetha"
+      ]
+    },
+    {
+      "lemma": "חָדַה",
+      "pos": "verb",
+      "gloss": "sharpen",
+      "bdb": [
+        "h.ar.aa"
+      ],
+      "stems": [
+        {
+          "stem": "hiphil",
+          "gloss": "sharpen",
+          "senses": [
+            {
+              "id": "sharpen",
+              "gloss": "sharpen",
+              "definition": "To give an edge to something. The action of iron on iron illustrates the effect one person can have on another.",
+              "evidence": [
+                {
+                  "ref": "Pro.27.17",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
       ]
     }
   ],

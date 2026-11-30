@@ -3,21 +3,21 @@
   "root": "רגנ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
-  "gloss": "grumble",
-  "summary": "To voice a resentful complaint. Israel grumbled in its tents, accusing Yahweh of bringing the people out of Egypt out of hatred.",
+  "updated": "2026-11-30",
+  "gloss": "grumble, whisper about others",
+  "summary": "To voice a resentful complaint. Israel grumbled in its tents, accusing Yahweh of bringing the people out of Egypt out of hatred. The same participle describes someone whose whispers divide friends.",
   "words": [
     {
       "lemma": "רָגַן",
       "pos": "verb",
-      "gloss": "grumble",
+      "gloss": "grumble, whisper about others",
       "bdb": [
         "t.at.aa"
       ],
       "stems": [
         {
           "stem": "niphal",
-          "gloss": "grumble",
+          "gloss": "grumble, gossip",
           "senses": [
             {
               "id": "grumble",
@@ -27,6 +27,29 @@
                 {
                   "ref": "Deu.1.27",
                   "role": "defining"
+                }
+              ]
+            },
+            {
+              "id": "whisper-about-others",
+              "gloss": "whisper about others",
+              "definition": "In the participle, someone who passes on damaging talk. A gossip separates friends, and a quarrel dies down when the gossip leaves.",
+              "evidence": [
+                {
+                  "ref": "Pro.16.28",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Pro.18.8",
+                  "role": "example"
+                },
+                {
+                  "ref": "Pro.26.20",
+                  "role": "example"
+                },
+                {
+                  "ref": "Pro.26.22",
+                  "role": "example"
                 }
               ]
             }

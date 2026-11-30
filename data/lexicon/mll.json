@@ -3,12 +3,12 @@
   "root": "מלל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "tags": [
     "speech"
   ],
-  "gloss": "speak, word",
-  "summary": "Psalm 19 says that the heavens’ words reach the end of the world. Job repeatedly asks his hearers to attend to his words.",
+  "gloss": "speak, word, signal with the feet",
+  "summary": "Psalm 19 says that the heavens’ words reach the end of the world. Job repeatedly asks his hearers to attend to his words. In the description of secret gestures, מָלַל refers to a movement of the feet.",
   "words": [
     {
       "lemma": "מִלָּה",
@@ -190,6 +190,33 @@
             {
               "ref": "Deu.23.26",
               "role": "defining"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "מָלַל",
+      "pos": "verb",
+      "gloss": "signal with the feet",
+      "bdb": [
+        "m.cg.aa"
+      ],
+      "stems": [
+        {
+          "stem": "qal",
+          "gloss": "signal with the feet",
+          "senses": [
+            {
+              "id": "signal-with-the-feet",
+              "gloss": "signal with the feet",
+              "definition": "To communicate by moving or rubbing the feet. The gesture belongs to the same sequence as winking and pointing with the fingers.",
+              "evidence": [
+                {
+                  "ref": "Pro.6.13",
+                  "role": "defining"
+                }
+              ]
             }
           ]
         }

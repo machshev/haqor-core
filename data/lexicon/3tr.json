@@ -3,9 +3,9 @@
   "root": "עתר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
-  "gloss": "entreat, answer prayer",
-  "summary": "To appeal earnestly to God. Isaac pleads with Yahweh on behalf of Rebekah, who has borne no children.",
+  "updated": "2026-11-30",
+  "gloss": "entreat, answer prayer, be profuse",
+  "summary": "To appeal earnestly to God. Isaac pleads with Yahweh on behalf of Rebekah, who has borne no children. A second verb of this spelling describes the profusion of an enemy’s kisses.",
   "words": [
     {
       "lemma": "עָתַר",
@@ -50,6 +50,34 @@
       "bdb": [
         "p.gm.aa"
       ]
+    },
+    {
+      "lemma": "עָתַר",
+      "pos": "verb",
+      "gloss": "be profuse",
+      "bdb": [
+        "p.gn.aa"
+      ],
+      "stems": [
+        {
+          "stem": "niphal",
+          "gloss": "be profuse",
+          "senses": [
+            {
+              "id": "be-profuse",
+              "gloss": "be profuse",
+              "definition": "To be given in abundance. An enemy lavishes kisses even as a faithful friend risks giving a wound.",
+              "evidence": [
+                {
+                  "ref": "Pro.27.6",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "summary": "The connection with the verb for entreating is uncertain."
     }
   ],
   "cognates": [],

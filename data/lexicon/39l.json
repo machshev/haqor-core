@@ -4,7 +4,7 @@
   "status": "draft",
   "created": "2026-11-30",
   "updated": "2026-11-30",
-  "gloss": "be sluggish, hang back",
+  "gloss": "be sluggish, hang back, lazy, sluggard",
   "summary": "To delay taking action. The returning Danite scouts urge their brothers to stop holding back and go take possession of the land.",
   "words": [
     {
@@ -32,6 +32,123 @@
       ],
       "bdb": [
         "p.ep.aa"
+      ]
+    },
+    {
+      "lemma": "עָצֵל",
+      "pos": "adjective",
+      "gloss": "lazy, sluggard",
+      "bdb": [
+        "p.ep.ab"
+      ],
+      "senses": [
+        {
+          "id": "lazy-sluggard",
+          "gloss": "lazy, sluggard",
+          "definition": "Slow or unwilling to work. The sluggard must learn from the ant, turns over in bed like a door on its hinge, and makes excuses for staying indoors.",
+          "evidence": [
+            {
+              "ref": "Pro.6.6",
+              "role": "defining"
+            },
+            {
+              "ref": "Pro.6.9",
+              "role": "example"
+            },
+            {
+              "ref": "Pro.10.26",
+              "role": "example"
+            },
+            {
+              "ref": "Pro.13.4",
+              "role": "example"
+            },
+            {
+              "ref": "Pro.15.19",
+              "role": "example"
+            },
+            {
+              "ref": "Pro.19.24",
+              "role": "example"
+            },
+            {
+              "ref": "Pro.20.4",
+              "role": "example"
+            },
+            {
+              "ref": "Pro.21.25",
+              "role": "example"
+            },
+            {
+              "ref": "Pro.22.13",
+              "role": "example"
+            },
+            {
+              "ref": "Pro.24.30",
+              "role": "example"
+            },
+            {
+              "ref": "Pro.26.13",
+              "role": "example"
+            },
+            {
+              "ref": "Pro.26.14",
+              "role": "example"
+            },
+            {
+              "ref": "Pro.26.15",
+              "role": "example"
+            },
+            {
+              "ref": "Pro.26.16",
+              "role": "example"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "עַצְלָה",
+      "pos": "noun",
+      "gloss": "laziness",
+      "bdb": [
+        "p.ep.ac"
+      ],
+      "gender": "f",
+      "senses": [
+        {
+          "id": "laziness",
+          "gloss": "laziness",
+          "definition": "An unwillingness to exert oneself that gives way to sleep. The parallel line describes an idle person going hungry.",
+          "evidence": [
+            {
+              "ref": "Pro.19.15",
+              "role": "defining"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "עַצְלוּת",
+      "pos": "noun",
+      "gloss": "idleness",
+      "bdb": [
+        "p.ep.ad"
+      ],
+      "gender": "f",
+      "senses": [
+        {
+          "id": "idleness",
+          "gloss": "idleness",
+          "definition": "Inactivity, pictured as bread one might eat. The woman who watches over her household refuses that bread.",
+          "evidence": [
+            {
+              "ref": "Pro.31.27",
+              "role": "defining"
+            }
+          ]
+        }
       ]
     }
   ],
