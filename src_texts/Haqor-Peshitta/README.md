@@ -49,6 +49,20 @@ For two proposed Syriac name entries, the lexicon already discusses the
 corresponding Hebrew names under `9rp#3` (Zarephath, 4:26) and
 `xl7#9` (Siloam, 13:4).
 
+John’s 21 chapters have 879 verse reviews covering all 12,409 Aramaic word
+positions. Every English span has one source owner. Each word records its
+contextual English, root, lemma, article ID and zero-based lexeme index.
+The report identifies the 84 proposed targets and lists all 130 positions
+that use them. A proposed lexeme takes the listed slot in its article. A
+new name article starts at slot zero. The reviews flag provisional name
+roots with `root_status`. [John verse reviews](../Haqor-Review/peshitta/43) ·
+[John missing-entry report](../../doc/lexicon/john-missing-entries.tsv)
+
+Some existing articles need additional uses illustrated in John. Examples
+include dwelling in 1:14 (`gn#1`), purification in 2:6 and 3:25
+(`dk2#4`), begging in 9:8 (`7dr#2`), wiping in 11:2, 12:3 and 13:5
+(`xwh#5`), and sufficiency in 14:8 (`kdw#0`).
+
 Current coverage: Matthew 1-28, Mark 1-16, Luke 1-24, John 1-21, Acts 1-28, Romans 1-16, 1 Corinthians 1-16, 2 Corinthians 1-13, Galatians 1-6, Ephesians 1-6, Philippians 1-4, Colossians 1-4, 1 Thessalonians 1-5, 2 Thessalonians 1-3, 1 Timothy 1-6, 2 Timothy 1-4, Titus 1-3, Philemon, Hebrews 1-13, James 1-5, 1 Peter 1-5, 2 Peter 1-3, 1 John 1-5, 2 John, 3 John, Jude, and Revelation 1-22
 (7,958 of 7,958 Peshitta verses; 0 remain). All Peshitta verses are translated and linked.
 All Peshitta verses use the reviewed, linked source; none requires the
@@ -2353,6 +2367,14 @@ Source checks for Luke 24:
   In 24:50 Bethany and his lifted hands remain; blessing, separation,
   ascent, worship, return, continual praise, and Amen complete 24:51-53.
 
+<details>
+<summary>Historical source notes from the earlier John translation and shared-span review</summary>
+
+These notes preserve the reasoning behind the earlier translation. The
+current chapter reviews supersede their English quotations, pronoun
+choices and shared-span counts. All 21 chapters now have one Aramaic
+owner per English span. The current rendering uses “it” for the Spirit.
+
 Source checks for John 1:
 
 - English uses it/its for the Word, light, and Spirit in this chapter.
@@ -2774,6 +2796,8 @@ Source checks for John 21:
 - John 21:20-21 keeps Simon Cephas turning, the loved disciple coming after him, the recollection of supper and Jesus' breast, “my Lord,” the betrayal question, and the question about this other disciple. There is no added “called” predicate between Simon and Cephas, and the demonstrative is rendered “this one.”
 - John 21:22-23 preserves “this one” remaining, coming, the personal question and the emphatic “You come after me,” then distinguishes the brothers' report from what Jesus actually said. הנא refers to the disciple and is not an added locative “here.” The first לכ is read with coming (“come to you”), while the second remains in the question “what is that to you?” Both forms are preserved in the repeated saying. The negative saying clause keeps the actual speech predicate before the contrasting conditional quotation.
 - John 21:24-25 retains the disciple's testimony about all these things, his also writing them, plural “we know” and true testimony, many other things Jesus did, “one by one,” the world's insufficiency for the books, singular “I suppose,” and the further writing clause. The negative remains with “not even the world itself.” The final relative/anaphoric link is rendered through two natural English sentences, retaining its reference as “they” in the conditional.
+
+</details>
 
 Source checks for Acts 1:
 
