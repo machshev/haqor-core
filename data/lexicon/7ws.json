@@ -3,7 +3,7 @@
   "root": "חוס",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-11-30",
   "gloss": "spare",
   "summary": "חוס expresses sparing or having compassion for someone in distress.",
   "words": [
@@ -47,6 +47,32 @@
       ],
       "cognate_ids": [
         "arc-spare"
+      ]
+    },
+    {
+      "lemma": "חָס",
+      "lang": "syc",
+      "root": "חס",
+      "pos": "verb",
+      "gloss": "spare",
+      "stems": [
+        {
+          "stem": "peal",
+          "gloss": "spare",
+          "senses": [
+            {
+              "id": "syriac-spare",
+              "gloss": "spare",
+              "definition": "To show pity by holding back from harm. Paul warns of wolves that will have no pity on the flock.",
+              "evidence": [
+                {
+                  "ref": "Act.20.29",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
       ]
     }
   ],
