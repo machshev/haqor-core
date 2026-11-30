@@ -2007,13 +2007,13 @@ mod tests {
             );
         }
         // So is every record named in the list of those who came up from the
-        // exile (Ezra 2).
+        // exile and with Ezra (Ezra 2-8).
         assert_eq!(
             count(
                 "SELECT count(*) FROM name_entity e WHERE kind <> 'place' \
                  AND description LIKE '%living at the time%' \
                  AND EXISTS (SELECT 1 FROM word_name w WHERE w.entity_id = e.entity_id \
-                   AND w.ref >> 8 = (36 << 8) + 2)"
+                   AND w.ref BETWEEN (36 << 16) + (1 << 8) AND (36 << 16) + (9 << 8))"
             ),
             0
         );

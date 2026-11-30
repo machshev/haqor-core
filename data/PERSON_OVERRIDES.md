@@ -708,3 +708,17 @@ Still as TIPNR has them: Rehum of the leaders (Ezra 2:2) keeps the priest
 Rehum and Harim of Nehemiah 12:3, 15 and 10:5; Seraiah of the leaders keeps
 the priest Seraiah of Nehemiah 12:1, 12 and 10:2; and Elam keeps "the other
 Elam" (Ezra 2:31).
+
+Those who came up with Ezra (Ezra 8): the heads of fathers' houses and the
+men with them, the leaders he sent to Iddo for Levites, the Levites who came
+to him at Ahava, and the priests and Levites who received the silver and
+gold in Jerusalem; and Henadad, whose sons oversaw the building of the house
+(3:9).
+
+- **Shelomith the son of Josiphiah** (8:10), head of a fathers' house of 160
+  men, was classed a woman.
+
+Still as TIPNR has them: Parosh of Ezra 8:3 apart from Parosh of 2:3, though
+they are one forefather; three records for the three men named Elnathan in
+8:16, all of whose words are tagged to the first; and Meremoth the son of
+Uriah keeping the Meremoth who came up with Zerubbabel (Nehemiah 12:3, 15).
