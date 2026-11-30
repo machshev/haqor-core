@@ -1,6 +1,35 @@
 {
   "book": 29,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "the poison of",
+        "position": 0
+      },
+      {
+        "gloss": "asps",
+        "position": 1
+      },
+      {
+        "gloss": "He will suck",
+        "position": 2
+      },
+      {
+        "gloss": "will kill him",
+        "position": 3
+      },
+      {
+        "gloss": "the tongue of",
+        "position": 4
+      },
+      {
+        "gloss": "the viper",
+        "position": 5
+      }
+    ],
+    "translation": "[He will suck|2] [the poison of|0] [asps|1]; [the tongue of|4] [the viper|5] [will kill him|3]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "r2x",
           "word": 3
         },
-        "gloss": "poison",
+        "gloss": "the poison of",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HNcmsc",
@@ -26,7 +55,7 @@
           "existing": "ptn",
           "word": 0
         },
-        "gloss": "cobra",
+        "gloss": "asps",
         "language": "he",
         "lemma": "פֶּתֶן",
         "morph": "HNcmpa",
@@ -42,7 +71,7 @@
           "existing": "ynq",
           "word": 0
         },
-        "gloss": "suck",
+        "gloss": "He will suck",
         "language": "he",
         "lemma": "יָנַק",
         "morph": "HVqi3ms",
@@ -58,7 +87,7 @@
           "existing": "hrg",
           "word": 0
         },
-        "gloss": "to kill",
+        "gloss": "will kill him",
         "language": "he",
         "lemma": "הָרַג",
         "morph": "HVqi3fs/Sp3ms",
@@ -74,7 +103,7 @@
           "existing": "lxn",
           "word": 0
         },
-        "gloss": "tongue",
+        "gloss": "the tongue of",
         "language": "he",
         "lemma": "לָשׁוֹן",
         "morph": "HNcbsc",
@@ -90,7 +119,7 @@
           "existing": "p3h",
           "word": 1
         },
-        "gloss": "viper",
+        "gloss": "the viper",
         "language": "he",
         "lemma": "אֶפְעֶה",
         "morph": "HNcmsa",

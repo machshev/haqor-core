@@ -1,6 +1,39 @@
 {
   "book": 29,
   "chapter": 30,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "I cry",
+        "position": 0
+      },
+      {
+        "gloss": "to you",
+        "position": 1
+      },
+      {
+        "gloss": "but not",
+        "position": 2
+      },
+      {
+        "gloss": "you do answer me",
+        "position": 3
+      },
+      {
+        "gloss": "I stand",
+        "position": 4
+      },
+      {
+        "gloss": "but you gaze",
+        "position": 5
+      },
+      {
+        "gloss": "at me",
+        "position": 6
+      }
+    ],
+    "translation": "[I cry|0] [to you|1], [but|2] [you do|3] [not|2] [answer me|3]; [I stand|4], [but you gaze|5] [at me|6]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "xw3",
           "word": 0
         },
-        "gloss": "to cry",
+        "gloss": "I cry",
         "language": "he",
         "lemma": "שָׁוַע",
         "morph": "HVpi1cs",
@@ -26,7 +59,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to(wards)",
+        "gloss": "to you",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR/Sp2ms",
@@ -42,7 +75,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "but not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -58,7 +91,7 @@
           "existing": "3nh",
           "word": 4
         },
-        "gloss": "to answer",
+        "gloss": "you do answer me",
         "language": "he",
         "lemma": "עָנָה",
         "morph": "HVqi2ms/Sp1cs",
@@ -74,7 +107,7 @@
           "existing": "3md",
           "word": 0
         },
-        "gloss": "to stand: stand",
+        "gloss": "I stand",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HVqp1cs",
@@ -90,7 +123,7 @@
           "existing": "byn",
           "word": 1
         },
-        "gloss": "to understand",
+        "gloss": "but you gaze",
         "language": "he",
         "lemma": "בִּין",
         "morph": "HC/Vrw2ms",
@@ -106,7 +139,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "me",
+        "gloss": "at me",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp1cs",

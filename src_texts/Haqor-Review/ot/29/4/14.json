@@ -1,6 +1,35 @@
 {
   "book": 29,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "fear",
+        "position": 0
+      },
+      {
+        "gloss": "happened to me",
+        "position": 1
+      },
+      {
+        "gloss": "and trembling",
+        "position": 2
+      },
+      {
+        "gloss": "and all",
+        "position": 3
+      },
+      {
+        "gloss": "my bones",
+        "position": 4
+      },
+      {
+        "gloss": "it frightened",
+        "position": 5
+      }
+    ],
+    "translation": "[fear|0] [happened to me|1], [and trembling|2], [and|3] [it frightened|5] [all|3] [my bones|4]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "p7d",
           "word": 1
         },
-        "gloss": "dread",
+        "gloss": "fear",
         "language": "he",
         "lemma": "פַּחַד",
         "morph": "HNcmsa",
@@ -26,7 +55,7 @@
           "existing": "qr2",
           "word": 5
         },
-        "gloss": "to encounter: toward",
+        "gloss": "happened to me",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HVqp3ms/Sp1cs",
@@ -40,11 +69,11 @@
       "analysis": {
         "entry": {
           "existing": "r3d",
-          "word": 0
+          "word": 1
         },
-        "gloss": "trembling",
+        "gloss": "and trembling",
         "language": "he",
-        "lemma": "רַעַד",
+        "lemma": "רְעָדָה",
         "morph": "HC/Ncfsa",
         "root": "רעד",
         "segments": "וּ/רְעָדָה"
@@ -58,7 +87,7 @@
           "existing": "rbb",
           "word": 2
         },
-        "gloss": "abundance",
+        "gloss": "and all",
         "language": "he",
         "lemma": "רֹב",
         "morph": "HC/Ncbsc",
@@ -74,7 +103,7 @@
           "existing": "39m",
           "word": 0
         },
-        "gloss": "bone",
+        "gloss": "my bones",
         "language": "he",
         "lemma": "עֶצֶם",
         "morph": "HNcfpc/Sp1cs",
@@ -90,7 +119,7 @@
           "existing": "p7d",
           "word": 0
         },
-        "gloss": "to dread",
+        "gloss": "it frightened",
         "language": "he",
         "lemma": "פָּחַד",
         "morph": "HVhp3ms",

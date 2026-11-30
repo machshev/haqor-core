@@ -1,6 +1,35 @@
 {
   "book": 29,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "were born to",
+        "position": 0
+      },
+      {
+        "gloss": "him",
+        "position": 1
+      },
+      {
+        "gloss": "Seven",
+        "position": 2
+      },
+      {
+        "gloss": "sons",
+        "position": 3
+      },
+      {
+        "gloss": "and three",
+        "position": 4
+      },
+      {
+        "gloss": "daughters",
+        "position": 5
+      }
+    ],
+    "translation": "[Seven|2] [sons|3] [and three|4] [daughters|5] [were born to|0] [him|1]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "yld",
           "word": 0
         },
-        "gloss": "to beget",
+        "gloss": "were born to",
         "language": "he",
         "lemma": "יָלַד",
         "morph": "HC/VNw3mp",
@@ -42,7 +71,7 @@
           "existing": "xb3",
           "word": 0
         },
-        "gloss": "seven",
+        "gloss": "Seven",
         "language": "he",
         "lemma": "שֶׁבַע",
         "morph": "HAcmsa",
@@ -58,7 +87,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: child",
+        "gloss": "sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpa",
@@ -74,7 +103,7 @@
           "existing": "xlx",
           "word": 0
         },
-        "gloss": "three",
+        "gloss": "and three",
         "language": "he",
         "lemma": "שָׁלֹשׁ",
         "morph": "HC/Acfsa",
@@ -90,7 +119,7 @@
           "existing": "bnh",
           "word": 1
         },
-        "gloss": "daughter",
+        "gloss": "daughters",
         "language": "he",
         "lemma": "בַּת",
         "morph": "HNcfpa",

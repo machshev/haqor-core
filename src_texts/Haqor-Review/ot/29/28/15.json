@@ -1,6 +1,43 @@
 {
   "book": 29,
   "chapter": 28,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "not",
+        "position": 0
+      },
+      {
+        "gloss": "is given",
+        "position": 1
+      },
+      {
+        "gloss": "Gold",
+        "position": 2
+      },
+      {
+        "gloss": "for it",
+        "position": 3
+      },
+      {
+        "gloss": "nor",
+        "position": 4
+      },
+      {
+        "gloss": "is weighed",
+        "position": 5
+      },
+      {
+        "gloss": "silver",
+        "position": 6
+      },
+      {
+        "gloss": "for its price",
+        "position": 7
+      }
+    ],
+    "translation": "[Gold|2] [is|1] [not|0] [given|1] [for it|3], [nor|4] [is|5] [silver|6] [weighed|5] [for its price|7]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -26,7 +63,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "to give: give",
+        "gloss": "is given",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVHi3ms",
@@ -42,7 +79,7 @@
           "existing": "sgr",
           "word": 2
         },
-        "gloss": "enclosure",
+        "gloss": "Gold",
         "language": "he",
         "lemma": "סְגוֹר",
         "morph": "HNcmsa",
@@ -58,7 +95,7 @@
           "existing": "t7t",
           "word": 0
         },
-        "gloss": "underneath: instead",
+        "gloss": "for it",
         "language": "he",
         "lemma": "תַּחַת",
         "morph": "HR/Sp3fs",
@@ -74,7 +111,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "nor",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -90,7 +127,7 @@
           "existing": "xql",
           "word": 2
         },
-        "gloss": "to weigh",
+        "gloss": "is weighed",
         "language": "he",
         "lemma": "שָׁקַל",
         "morph": "HVNi3ms",
@@ -106,7 +143,7 @@
           "existing": "ksp",
           "word": 0
         },
-        "gloss": "silver: money",
+        "gloss": "silver",
         "language": "he",
         "lemma": "כֶּסֶף",
         "morph": "HNcmsa",
@@ -122,7 +159,7 @@
           "existing": "m7r",
           "word": 2
         },
-        "gloss": "price",
+        "gloss": "for its price",
         "language": "he",
         "lemma": "מְחִיר",
         "morph": "HNcmsc/Sp3fs",

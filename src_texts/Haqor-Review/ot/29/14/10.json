@@ -1,6 +1,35 @@
 {
   "book": 29,
   "chapter": 14,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But a man",
+        "position": 0
+      },
+      {
+        "gloss": "dies",
+        "position": 1
+      },
+      {
+        "gloss": "and weakens",
+        "position": 2
+      },
+      {
+        "gloss": "and expires",
+        "position": 3
+      },
+      {
+        "gloss": "a man",
+        "position": 4
+      },
+      {
+        "gloss": "and where is he",
+        "position": 5
+      }
+    ],
+    "translation": "[But a man|0] [dies|1], [and|2] [a man|4] [weakens|2] [and expires|3], [and where is he|5]?"
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "gbr",
           "word": 1
         },
-        "gloss": "great man",
+        "gloss": "But a man",
         "language": "he",
         "lemma": "גֶּבֶר",
         "morph": "HC/Ncmsa",
@@ -26,7 +55,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "to die",
+        "gloss": "dies",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HVqi3ms",
@@ -42,7 +71,7 @@
           "existing": "7lx",
           "word": 1
         },
-        "gloss": "to weaken",
+        "gloss": "and weakens",
         "language": "he",
         "lemma": "חָלַשׁ",
         "morph": "HC/Vqw3ms",
@@ -58,7 +87,7 @@
           "existing": "gw3",
           "word": 0
         },
-        "gloss": "to die",
+        "gloss": "and expires",
         "language": "he",
         "lemma": "גָּוַע",
         "morph": "HC/Vqw3ms",
@@ -74,7 +103,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "man",
+        "gloss": "a man",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HNcmsa",
@@ -90,7 +119,7 @@
           "existing": "2yh",
           "word": 0
         },
-        "gloss": "where?",
+        "gloss": "and where is he",
         "language": "he",
         "lemma": "אַיֵּה",
         "morph": "HC/Ti/Sp3ms",

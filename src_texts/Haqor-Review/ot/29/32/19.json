@@ -1,6 +1,43 @@
 {
   "book": 29,
   "chapter": 32,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Behold",
+        "position": 0
+      },
+      {
+        "gloss": "my belly",
+        "position": 1
+      },
+      {
+        "gloss": "is like wine",
+        "position": 2
+      },
+      {
+        "gloss": "no",
+        "position": 3
+      },
+      {
+        "gloss": "that has vent",
+        "position": 4
+      },
+      {
+        "gloss": "like wineskins",
+        "position": 5
+      },
+      {
+        "gloss": "new",
+        "position": 6
+      },
+      {
+        "gloss": "it is bursting open",
+        "position": 7
+      }
+    ],
+    "translation": "[Behold|0], [my belly|1] [is like wine|2] [that has|4] [no|3] [vent|4]; [like|5] [new|6] [wineskins|5], [it is bursting open|7]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "behold",
+        "gloss": "Behold",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HTm",
@@ -26,7 +63,7 @@
           "existing": "b6n",
           "word": 0
         },
-        "gloss": "belly: abdomen",
+        "gloss": "my belly",
         "language": "he",
         "lemma": "בֶּטֶן",
         "morph": "HNcfsc/Sp1cs",
@@ -42,7 +79,7 @@
           "existing": "yyn",
           "word": 0
         },
-        "gloss": "wine",
+        "gloss": "is like wine",
         "language": "he",
         "lemma": "יַיִן",
         "morph": "HR/Ncmsa",
@@ -58,7 +95,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "no",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -74,7 +111,7 @@
           "existing": "pt7",
           "word": 0
         },
-        "gloss": "to open",
+        "gloss": "that has vent",
         "language": "he",
         "lemma": "פָּתַח",
         "morph": "HVNi3ms",
@@ -87,10 +124,12 @@
     {
       "analysis": {
         "entry": {
-          "existing": "2wb",
-          "word": 0
+          "draft": {
+            "article_id": "2wb"
+          },
+          "word": 1
         },
-        "gloss": "medium",
+        "gloss": "like wineskins",
         "language": "he",
         "lemma": "אוֹב",
         "morph": "HR/Ncmpa",
@@ -122,7 +161,7 @@
           "existing": "bq3",
           "word": 0
         },
-        "gloss": "to break up/open",
+        "gloss": "it is bursting open",
         "language": "he",
         "lemma": "בָּקַע",
         "morph": "HVNi3ms",

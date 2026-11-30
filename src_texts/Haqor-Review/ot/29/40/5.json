@@ -1,6 +1,39 @@
 {
   "book": 29,
   "chapter": 40,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "once",
+        "position": 0
+      },
+      {
+        "gloss": "I spoke",
+        "position": 1
+      },
+      {
+        "gloss": "but not",
+        "position": 2
+      },
+      {
+        "gloss": "I will answer",
+        "position": 3
+      },
+      {
+        "gloss": "and twice",
+        "position": 4
+      },
+      {
+        "gloss": "but not",
+        "position": 5
+      },
+      {
+        "gloss": "I will continue",
+        "position": 6
+      }
+    ],
+    "translation": "[I spoke|1] [once|0], [but|2] [I will|3] [not|2] [answer|3], [and twice|4], [but|5] [I will|6] [not|5] [continue|6].”"
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "one",
+        "gloss": "once",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HAcfsa",
@@ -26,7 +59,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "to speak: speak",
+        "gloss": "I spoke",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpp1cs",
@@ -42,7 +75,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "but not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -58,7 +91,7 @@
           "existing": "3nh",
           "word": 4
         },
-        "gloss": "to answer",
+        "gloss": "I will answer",
         "language": "he",
         "lemma": "עָנָה",
         "morph": "HVqi1cs",
@@ -74,7 +107,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "two",
+        "gloss": "and twice",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HC/Acfda",
@@ -90,7 +123,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "but not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -106,7 +139,7 @@
           "existing": "ysp",
           "word": 0
         },
-        "gloss": "to add: again",
+        "gloss": "I will continue",
         "language": "he",
         "lemma": "יָסַף",
         "morph": "HVhi1cs",

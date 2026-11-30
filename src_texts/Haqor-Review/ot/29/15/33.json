@@ -1,6 +1,35 @@
 {
   "book": 29,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He will shake off",
+        "position": 0
+      },
+      {
+        "gloss": "like a grapevine",
+        "position": 1
+      },
+      {
+        "gloss": "his unripe grapes",
+        "position": 2
+      },
+      {
+        "gloss": "and he will cast off",
+        "position": 3
+      },
+      {
+        "gloss": "like an olive tree",
+        "position": 4
+      },
+      {
+        "gloss": "his blossoms",
+        "position": 5
+      }
+    ],
+    "translation": "[He will shake off|0] [his unripe grapes|2] [like a grapevine|1], [and he will cast off|3] [his blossoms|5] [like an olive tree|4]."
+  },
   "source": "ot",
   "verse": 33,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "7ms",
           "word": 1
         },
-        "gloss": "to injure",
+        "gloss": "He will shake off",
         "language": "he",
         "lemma": "חָמַס",
         "morph": "HVqi3ms",
@@ -26,7 +55,7 @@
           "existing": "gpn",
           "word": 0
         },
-        "gloss": "vine",
+        "gloss": "like a grapevine",
         "language": "he",
         "lemma": "גֶּפֶן",
         "morph": "HRd/Ncbsa",
@@ -44,7 +73,7 @@
           },
           "word": 0
         },
-        "gloss": "unripe grape",
+        "gloss": "his unripe grapes",
         "language": "he",
         "lemma": "בֶּסֶר",
         "morph": "HNcmsc/Sp3ms",
@@ -60,7 +89,7 @@
           "existing": "xlk",
           "word": 0
         },
-        "gloss": "to throw",
+        "gloss": "and he will cast off",
         "language": "he",
         "lemma": "שָׁלַךְ",
         "morph": "HC/Vhi3ms",
@@ -76,7 +105,7 @@
           "existing": "zyt",
           "word": 0
         },
-        "gloss": "olive",
+        "gloss": "like an olive tree",
         "language": "he",
         "lemma": "זַיִת",
         "morph": "HRd/Ncmsa",
@@ -94,7 +123,7 @@
           },
           "word": 2
         },
-        "gloss": "flower",
+        "gloss": "his blossoms",
         "language": "he",
         "lemma": "נִצָּה",
         "morph": "HNcfsc/Sp3ms",

@@ -1,6 +1,35 @@
 {
   "book": 29,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "If",
+        "position": 0
+      },
+      {
+        "gloss": "I sinned",
+        "position": 1
+      },
+      {
+        "gloss": "then you would notice me",
+        "position": 2
+      },
+      {
+        "gloss": "and of my iniquity",
+        "position": 3
+      },
+      {
+        "gloss": "not",
+        "position": 4
+      },
+      {
+        "gloss": "you would acquit me",
+        "position": 5
+      }
+    ],
+    "translation": "[If|0] [I sinned|1], [then you would notice me|2], [and|3] [you would|5] [not|4] [acquit me|5] [of my iniquity|3]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "If",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -26,7 +55,7 @@
           "existing": "762",
           "word": 1
         },
-        "gloss": "to sin",
+        "gloss": "I sinned",
         "language": "he",
         "lemma": "חָטָא",
         "morph": "HVqp1cs",
@@ -42,7 +71,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "to keep: look at",
+        "gloss": "then you would notice me",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HC/Vqq2ms/Sp1cs",
@@ -58,7 +87,7 @@
           "existing": "3wh",
           "word": 0
         },
-        "gloss": "iniquity",
+        "gloss": "and of my iniquity",
         "language": "he",
         "lemma": "עָוֺן",
         "morph": "HC/R/Ncbsc/Sp1cs",
@@ -90,7 +119,7 @@
           "existing": "nqh",
           "word": 0
         },
-        "gloss": "to clear",
+        "gloss": "you would acquit me",
         "language": "he",
         "lemma": "נָקָה",
         "morph": "HVpi2ms/Sp1cs",

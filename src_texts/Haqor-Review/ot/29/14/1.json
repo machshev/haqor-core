@@ -1,6 +1,39 @@
 {
   "book": 29,
   "chapter": 14,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Man",
+        "position": 0
+      },
+      {
+        "gloss": "born of",
+        "position": 1
+      },
+      {
+        "gloss": "woman",
+        "position": 2
+      },
+      {
+        "gloss": "few of",
+        "position": 3
+      },
+      {
+        "gloss": "days",
+        "position": 4
+      },
+      {
+        "gloss": "and full of",
+        "position": 5
+      },
+      {
+        "gloss": "trouble",
+        "position": 6
+      }
+    ],
+    "translation": "[Man|0], [born of|1] [woman|2]— [few of|3] [days|4] [and full of|5] [trouble|6]!"
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "man",
+        "gloss": "Man",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HNcmsa",
@@ -26,7 +59,7 @@
           "existing": "yld",
           "word": 0
         },
-        "gloss": "to beget",
+        "gloss": "born of",
         "language": "he",
         "lemma": "יָלַד",
         "morph": "HVqsmsc",
@@ -58,7 +91,7 @@
           "existing": "q9r",
           "word": 4
         },
-        "gloss": "short",
+        "gloss": "few of",
         "language": "he",
         "lemma": "קָצֵר",
         "morph": "HAamsc",
@@ -74,7 +107,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "day",
+        "gloss": "days",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HNcmpa",
@@ -90,7 +123,7 @@
           "existing": "cb3",
           "word": 1
         },
-        "gloss": "sated",
+        "gloss": "and full of",
         "language": "he",
         "lemma": "שָׂבֵעַ",
         "morph": "HC/Aamsc",
@@ -106,7 +139,7 @@
           "existing": "rgz",
           "word": 1
         },
-        "gloss": "turmoil",
+        "gloss": "trouble",
         "language": "he",
         "lemma": "רֹגֶז",
         "morph": "HNcmsa",

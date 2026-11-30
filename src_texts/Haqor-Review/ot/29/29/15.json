@@ -1,6 +1,35 @@
 {
   "book": 29,
   "chapter": 29,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "eyes",
+        "position": 0
+      },
+      {
+        "gloss": "I was",
+        "position": 1
+      },
+      {
+        "gloss": "to the blind",
+        "position": 2
+      },
+      {
+        "gloss": "and feet",
+        "position": 3
+      },
+      {
+        "gloss": "to the lame",
+        "position": 4
+      },
+      {
+        "gloss": "I was",
+        "position": 5
+      }
+    ],
+    "translation": "[I was|1] [eyes|0] [to the blind|2], [and|3] [I was|5] [feet|3] [to the lame|4]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "eye",
+        "gloss": "eyes",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HNcbda",
@@ -26,7 +55,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "to be",
+        "gloss": "I was",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp1cs",
@@ -42,7 +71,7 @@
           "existing": "3wr",
           "word": 2
         },
-        "gloss": "blind",
+        "gloss": "to the blind",
         "language": "he",
         "lemma": "עִוֵּר",
         "morph": "HRd/Aamsa",
@@ -58,7 +87,7 @@
           "existing": "rgl",
           "word": 0
         },
-        "gloss": "foot",
+        "gloss": "and feet",
         "language": "he",
         "lemma": "רֶגֶל",
         "morph": "HC/Ncfda",
@@ -74,7 +103,7 @@
           "existing": "ps7",
           "word": 2
         },
-        "gloss": "lame",
+        "gloss": "to the lame",
         "language": "he",
         "lemma": "פִּסֵּחַ",
         "morph": "HRd/Aamsa",
@@ -90,7 +119,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "I",
+        "gloss": "I was",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HPp1cs",

@@ -1,6 +1,39 @@
 {
   "book": 29,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "If",
+        "position": 0
+      },
+      {
+        "gloss": "I washed myself",
+        "position": 1
+      },
+      {
+        "gloss": "with water of",
+        "position": 2
+      },
+      {
+        "gloss": "snow",
+        "position": 3
+      },
+      {
+        "gloss": "and cleansed",
+        "position": 4
+      },
+      {
+        "gloss": "with lye",
+        "position": 5
+      },
+      {
+        "gloss": "my hands",
+        "position": 6
+      }
+    ],
+    "translation": "[If|0] [I washed myself|1] [with water of|2] [snow|3] [and cleansed|4] [my hands|6] [with lye|5],"
+  },
   "source": "ot",
   "verse": 30,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "If",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -26,7 +59,7 @@
           "existing": "r79",
           "word": 0
         },
-        "gloss": "to wash: wash",
+        "gloss": "I washed myself",
         "language": "he",
         "lemma": "רָחַץ",
         "morph": "HVtp1cs",
@@ -42,7 +75,7 @@
           "existing": "mym",
           "word": 0
         },
-        "gloss": "water",
+        "gloss": "with water of",
         "language": "he",
         "lemma": "מַיִם",
         "morph": "HR/Ncmpc",
@@ -76,7 +109,7 @@
           },
           "word": 1
         },
-        "gloss": "be clean",
+        "gloss": "and cleansed",
         "language": "he",
         "lemma": "זָכַךְ",
         "morph": "HC/Vhq1cs",
@@ -92,7 +125,7 @@
           "existing": "brr",
           "word": 3
         },
-        "gloss": "lye",
+        "gloss": "with lye",
         "language": "he",
         "lemma": "בֹּר",
         "morph": "HR/Ncmsa",
@@ -108,7 +141,7 @@
           "existing": "kpp",
           "word": 0
         },
-        "gloss": "palm",
+        "gloss": "my hands",
         "language": "he",
         "lemma": "כַּף",
         "morph": "HNcfdc/Sp1cs",

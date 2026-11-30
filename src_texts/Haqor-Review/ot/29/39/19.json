@@ -1,6 +1,35 @@
 {
   "book": 29,
   "chapter": 39,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Have you given",
+        "position": 0
+      },
+      {
+        "gloss": "to the horse",
+        "position": 1
+      },
+      {
+        "gloss": "strength",
+        "position": 2
+      },
+      {
+        "gloss": "Have you clothed",
+        "position": 3
+      },
+      {
+        "gloss": "its neck",
+        "position": 4
+      },
+      {
+        "gloss": "with a mane",
+        "position": 5
+      }
+    ],
+    "translation": "[Have you given|0] [strength|2] [to the horse|1]? [Have you clothed|3] [its neck|4] [with a mane|5]?"
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "to give: give",
+        "gloss": "Have you given",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HTi/Vqi2ms",
@@ -26,7 +55,7 @@
           "existing": "sws",
           "word": 0
         },
-        "gloss": "horse",
+        "gloss": "to the horse",
         "language": "he",
         "lemma": "סוּס",
         "morph": "HRd/Ncmsa",
@@ -42,7 +71,7 @@
           "existing": "gbr",
           "word": 2
         },
-        "gloss": "might",
+        "gloss": "strength",
         "language": "he",
         "lemma": "גְּבוּרָה",
         "morph": "HNcfsa",
@@ -58,7 +87,7 @@
           "existing": "lbx",
           "word": 0
         },
-        "gloss": "to clothe",
+        "gloss": "Have you clothed",
         "language": "he",
         "lemma": "לָבֵשׁ",
         "morph": "HTi/Vhi2ms",
@@ -74,7 +103,7 @@
           "existing": "9wr",
           "word": 2
         },
-        "gloss": "neck",
+        "gloss": "its neck",
         "language": "he",
         "lemma": "צַוָּאר",
         "morph": "HNcmsc/Sp3ms",
@@ -90,7 +119,7 @@
           "existing": "r3m",
           "word": 2
         },
-        "gloss": "mane",
+        "gloss": "with a mane",
         "language": "he",
         "lemma": "רַעְמָה",
         "morph": "HNcfsa",

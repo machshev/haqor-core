@@ -1,6 +1,35 @@
 {
   "book": 29,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "with skin",
+        "position": 0
+      },
+      {
+        "gloss": "and flesh",
+        "position": 1
+      },
+      {
+        "gloss": "You have clothed me",
+        "position": 2
+      },
+      {
+        "gloss": "and with bones",
+        "position": 3
+      },
+      {
+        "gloss": "and tendons",
+        "position": 4
+      },
+      {
+        "gloss": "you have knit me together",
+        "position": 5
+      }
+    ],
+    "translation": "[You have clothed me|2] [with skin|0] [and flesh|1] [and|3] [you have knit me together|5] [with bones|3] [and tendons|4]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "3wr",
           "word": 1
         },
-        "gloss": "skin",
+        "gloss": "with skin",
         "language": "he",
         "lemma": "עוֹר",
         "morph": "HNcmsa",
@@ -26,7 +55,7 @@
           "existing": "bcr",
           "word": 0
         },
-        "gloss": "flesh",
+        "gloss": "and flesh",
         "language": "he",
         "lemma": "בָּשָׂר",
         "morph": "HC/Ncmsa",
@@ -42,7 +71,7 @@
           "existing": "lbx",
           "word": 0
         },
-        "gloss": "to clothe",
+        "gloss": "You have clothed me",
         "language": "he",
         "lemma": "לָבֵשׁ",
         "morph": "HVhi2ms/Sp1cs",
@@ -58,7 +87,7 @@
           "existing": "39m",
           "word": 0
         },
-        "gloss": "bone",
+        "gloss": "and with bones",
         "language": "he",
         "lemma": "עֶצֶם",
         "morph": "HC/R/Ncfpa",
@@ -74,7 +103,7 @@
           "existing": "gyd",
           "word": 0
         },
-        "gloss": "sinew",
+        "gloss": "and tendons",
         "language": "he",
         "lemma": "גִּיד",
         "morph": "HC/Ncmpa",
@@ -90,7 +119,7 @@
           "existing": "skk",
           "word": 2
         },
-        "gloss": "to weave",
+        "gloss": "you have knit me together",
         "language": "he",
         "lemma": "סָכַךְ",
         "morph": "HVmi2ms/Sp1cs",

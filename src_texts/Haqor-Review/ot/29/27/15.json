@@ -1,6 +1,35 @@
 {
   "book": 29,
   "chapter": 27,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "His survivors",
+        "position": 0
+      },
+      {
+        "gloss": "by death",
+        "position": 1
+      },
+      {
+        "gloss": "are buried",
+        "position": 2
+      },
+      {
+        "gloss": "and his widows",
+        "position": 3
+      },
+      {
+        "gloss": "not",
+        "position": 4
+      },
+      {
+        "gloss": "do weep",
+        "position": 5
+      }
+    ],
+    "translation": "[His survivors|0] [are buried|2] [by death|1], [and his widows|3] [do|5] [not|4] [weep|5]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "crd",
           "word": 1
         },
-        "gloss": "survivor",
+        "gloss": "His survivors",
         "language": "he",
         "lemma": "שָׂרִיד",
         "morph": "HNcmpc/Sp3ms",
@@ -26,7 +55,7 @@
           "existing": "mwt",
           "word": 1
         },
-        "gloss": "death",
+        "gloss": "by death",
         "language": "he",
         "lemma": "מָוֶת",
         "morph": "HRd/Ncmsa",
@@ -42,7 +71,7 @@
           "existing": "qbr",
           "word": 0
         },
-        "gloss": "to bury",
+        "gloss": "are buried",
         "language": "he",
         "lemma": "קָבַר",
         "morph": "HVNi3mp",
@@ -58,7 +87,7 @@
           "existing": "2lmn",
           "word": 0
         },
-        "gloss": "widow",
+        "gloss": "and his widows",
         "language": "he",
         "lemma": "אַלְמָנָה",
         "morph": "HC/Ncfpc/Sp3ms",
@@ -90,7 +119,7 @@
           "existing": "bkh",
           "word": 0
         },
-        "gloss": "to weep",
+        "gloss": "do weep",
         "language": "he",
         "lemma": "בָּכָה",
         "morph": "HVqi3fp",

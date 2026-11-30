@@ -1,6 +1,59 @@
 {
   "book": 29,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "If",
+        "position": 0
+      },
+      {
+        "gloss": "I am wicked",
+        "position": 1
+      },
+      {
+        "gloss": "woe",
+        "position": 2
+      },
+      {
+        "gloss": "to me",
+        "position": 3
+      },
+      {
+        "gloss": "And if I am righteous",
+        "position": 4
+      },
+      {
+        "gloss": "not",
+        "position": 5
+      },
+      {
+        "gloss": "I will lift",
+        "position": 6
+      },
+      {
+        "gloss": "my head",
+        "position": 7
+      },
+      {
+        "gloss": "I am full of",
+        "position": 8
+      },
+      {
+        "gloss": "disgrace",
+        "position": 9
+      },
+      {
+        "gloss": "Yes see",
+        "position": 10
+      },
+      {
+        "gloss": "my affliction",
+        "position": 11
+      }
+    ],
+    "translation": "[If|0] [I am wicked|1], [woe|2] [to me|3]! [And if I am righteous|4], [I will|6] [not|5] [lift|6] [my head|7]. [I am full of|8] [disgrace|9]. [Yes|10], [see|10] [my affliction|11]!"
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "If",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -26,7 +79,7 @@
           "existing": "rx3",
           "word": 1
         },
-        "gloss": "be wicked",
+        "gloss": "I am wicked",
         "language": "he",
         "lemma": "רָשַׁע",
         "morph": "HVqp1cs",
@@ -44,7 +97,7 @@
           },
           "word": 0
         },
-        "gloss": "woe!",
+        "gloss": "woe",
         "language": "he",
         "lemma": "אַלְלַי",
         "morph": "HTj",
@@ -61,7 +114,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "me",
+        "gloss": "to me",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp1cs",
@@ -77,7 +130,7 @@
           "existing": "9dq",
           "word": 3
         },
-        "gloss": "to justify",
+        "gloss": "And if I am righteous",
         "language": "he",
         "lemma": "צָדֵק",
         "morph": "HC/Vqq1cs",
@@ -109,7 +162,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "to lift: kindness",
+        "gloss": "I will lift",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqi1cs",
@@ -125,7 +178,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "head",
+        "gloss": "my head",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HNcmsc/Sp1cs",
@@ -141,7 +194,7 @@
           "existing": "cb3",
           "word": 1
         },
-        "gloss": "sated",
+        "gloss": "I am full of",
         "language": "he",
         "lemma": "שָׂבֵעַ",
         "morph": "HAamsc",
@@ -157,7 +210,7 @@
           "existing": "qlh",
           "word": 0
         },
-        "gloss": "dishonor",
+        "gloss": "disgrace",
         "language": "he",
         "lemma": "קָלוֹן",
         "morph": "HNcmsa",
@@ -173,7 +226,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "to see",
+        "gloss": "Yes see",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/Vqv2ms",
@@ -189,7 +242,7 @@
           "existing": "3nh",
           "word": 7
         },
-        "gloss": "affliction",
+        "gloss": "my affliction",
         "language": "he",
         "lemma": "עֳנִי",
         "morph": "HNcmsc/Sp1cs",

@@ -1,6 +1,43 @@
 {
   "book": 29,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Behold",
+        "position": 0
+      },
+      {
+        "gloss": "to the east",
+        "position": 1
+      },
+      {
+        "gloss": "I go",
+        "position": 2
+      },
+      {
+        "gloss": "but he is not there",
+        "position": 3
+      },
+      {
+        "gloss": "and to the west",
+        "position": 4
+      },
+      {
+        "gloss": "but not",
+        "position": 5
+      },
+      {
+        "gloss": "I do perceive",
+        "position": 6
+      },
+      {
+        "gloss": "him",
+        "position": 7
+      }
+    ],
+    "translation": "[Behold|0], [I go|2] [to the east|1], [but he is not there|3], [and to the west|4], [but|5] [I do|6] [not|5] [perceive|6] [him|7];"
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "hnh",
           "word": 1
         },
-        "gloss": "look!",
+        "gloss": "Behold",
         "language": "he",
         "lemma": "הֵן",
         "morph": "HTm",
@@ -26,7 +63,7 @@
           "existing": "qdm",
           "word": 0
         },
-        "gloss": "front: forward",
+        "gloss": "to the east",
         "language": "he",
         "lemma": "קֶדֶם",
         "morph": "HNcmsa",
@@ -42,7 +79,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "to go: went",
+        "gloss": "I go",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqi1cs",
@@ -58,7 +95,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "nothing",
+        "gloss": "but he is not there",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HC/Tn/Sp3ms",
@@ -74,7 +111,7 @@
           "existing": "27r",
           "word": 4
         },
-        "gloss": "back",
+        "gloss": "and to the west",
         "language": "he",
         "lemma": "אָחוֹר",
         "morph": "HC/Ncmsa",
@@ -90,7 +127,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "but not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -106,7 +143,7 @@
           "existing": "byn",
           "word": 1
         },
-        "gloss": "to understand",
+        "gloss": "I do perceive",
         "language": "he",
         "lemma": "בִּין",
         "morph": "HVqi1cs",

@@ -1,6 +1,35 @@
 {
   "book": 29,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "making",
+        "position": 0
+      },
+      {
+        "gloss": "the Bear",
+        "position": 1
+      },
+      {
+        "gloss": "Orion",
+        "position": 2
+      },
+      {
+        "gloss": "the Pleiades",
+        "position": 3
+      },
+      {
+        "gloss": "and the chambers of",
+        "position": 4
+      },
+      {
+        "gloss": "the south",
+        "position": 5
+      }
+    ],
+    "translation": "[making|0] [the Bear|1], [Orion|2], [the Pleiades|3], [and the chambers of|4] [the south|5];"
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to make",
+        "gloss": "making",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqrmsa",
@@ -28,7 +57,7 @@
           },
           "word": 0
         },
-        "gloss": "Great Bear",
+        "gloss": "the Bear",
         "language": "he",
         "lemma": "עַיִשׁ",
         "morph": "HNcfsa",
@@ -63,7 +92,7 @@
           },
           "word": 0
         },
-        "gloss": "Pleiades",
+        "gloss": "the Pleiades",
         "language": "he",
         "lemma": "כִּימָה",
         "morph": "HC/Ncfsa",
@@ -80,7 +109,7 @@
           "existing": "7dr",
           "word": 0
         },
-        "gloss": "chamber",
+        "gloss": "and the chambers of",
         "language": "he",
         "lemma": "חֶדֶר",
         "morph": "HC/Ncmpc",
@@ -96,7 +125,7 @@
           "existing": "ymn",
           "word": 2
         },
-        "gloss": "south",
+        "gloss": "the south",
         "language": "he",
         "lemma": "תֵּימָן",
         "morph": "HNcfsa",

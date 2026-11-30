@@ -1,6 +1,35 @@
 {
   "book": 29,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "widows",
+        "position": 0
+      },
+      {
+        "gloss": "You have sent away",
+        "position": 1
+      },
+      {
+        "gloss": "empty",
+        "position": 2
+      },
+      {
+        "gloss": "and the arms of",
+        "position": 3
+      },
+      {
+        "gloss": "the fatherless",
+        "position": 4
+      },
+      {
+        "gloss": "have been broken",
+        "position": 5
+      }
+    ],
+    "translation": "[You have sent|1] [widows|0] [away|1] [empty|2], [and the arms of|3] [the fatherless|4] [have been broken|5]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "2lmn",
           "word": 0
         },
-        "gloss": "widow",
+        "gloss": "widows",
         "language": "he",
         "lemma": "אַלְמָנָה",
         "morph": "HNcfpa",
@@ -26,7 +55,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "to send: depart",
+        "gloss": "You have sent away",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HVpp2ms",
@@ -42,7 +71,7 @@
           "existing": "ryq",
           "word": 1
         },
-        "gloss": "emptily",
+        "gloss": "empty",
         "language": "he",
         "lemma": "רֵיקָם",
         "morph": "HD",
@@ -58,7 +87,7 @@
           "existing": "zr3",
           "word": 2
         },
-        "gloss": "arm",
+        "gloss": "and the arms of",
         "language": "he",
         "lemma": "זְרוֹעַ",
         "morph": "HC/Ncbpc",
@@ -74,7 +103,7 @@
           "existing": "ytm",
           "word": 0
         },
-        "gloss": "orphan",
+        "gloss": "the fatherless",
         "language": "he",
         "lemma": "יָתוֹם",
         "morph": "HNcmpa",
@@ -90,7 +119,7 @@
           "existing": "dk2",
           "word": 0
         },
-        "gloss": "to crush",
+        "gloss": "have been broken",
         "language": "he",
         "lemma": "דָּכָא",
         "morph": "HVPi3ms",

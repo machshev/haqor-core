@@ -1,6 +1,31 @@
 {
   "book": 29,
   "chapter": 40,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "with its eyes",
+        "position": 0
+      },
+      {
+        "gloss": "Will one capture it",
+        "position": 1
+      },
+      {
+        "gloss": "with cords",
+        "position": 2
+      },
+      {
+        "gloss": "Will one pierce",
+        "position": 3
+      },
+      {
+        "gloss": "its nose",
+        "position": 4
+      }
+    ],
+    "translation": "[Will one capture it|1] [with its eyes|0]? [Will one pierce|3] [its nose|4] [with cords|2]?"
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +35,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "eye",
+        "gloss": "with its eyes",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HR/Ncbdc/Sp3ms",
@@ -26,7 +51,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "to take: take",
+        "gloss": "Will one capture it",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVqi3ms/Sp3ms",
@@ -42,7 +67,7 @@
           "existing": "yqx",
           "word": 1
         },
-        "gloss": "snare",
+        "gloss": "with cords",
         "language": "he",
         "lemma": "מוֹקֵשׁ",
         "morph": "HR/Ncmpa",
@@ -58,7 +83,7 @@
           "existing": "qbb",
           "word": 0
         },
-        "gloss": "to pierce",
+        "gloss": "Will one pierce",
         "language": "he",
         "lemma": "קָבַב",
         "morph": "HVqi3ms",
@@ -74,7 +99,7 @@
           "existing": "2np",
           "word": 0
         },
-        "gloss": "face: nose",
+        "gloss": "its nose",
         "language": "he",
         "lemma": "אַף",
         "morph": "HNcmsa",

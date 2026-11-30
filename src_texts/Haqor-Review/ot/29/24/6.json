@@ -1,6 +1,35 @@
 {
   "book": 29,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "in the field",
+        "position": 0
+      },
+      {
+        "gloss": "his fodder",
+        "position": 1
+      },
+      {
+        "gloss": "They gather",
+        "position": 2
+      },
+      {
+        "gloss": "and the vineyard of",
+        "position": 3
+      },
+      {
+        "gloss": "the wicked",
+        "position": 4
+      },
+      {
+        "gloss": "they glean",
+        "position": 5
+      }
+    ],
+    "translation": "[They gather|2] [his fodder|1] [in the field|0], [and the vineyard of|3] [the wicked|4] [they glean|5]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "cdh",
           "word": 0
         },
-        "gloss": "land: country",
+        "gloss": "in the field",
         "language": "he",
         "lemma": "שָׂדֶה",
         "morph": "HRd/Ncmsa",
@@ -26,7 +55,7 @@
           "existing": "bll",
           "word": 1
         },
-        "gloss": "fodder",
+        "gloss": "his fodder",
         "language": "he",
         "lemma": "בְּלִיל",
         "morph": "HNcmsc/Sp3ms",
@@ -42,7 +71,7 @@
           "existing": "q9r",
           "word": 1
         },
-        "gloss": "to reap",
+        "gloss": "They gather",
         "language": "he",
         "lemma": "קָצַר",
         "morph": "HVqi3mp",
@@ -58,7 +87,7 @@
           "existing": "krm",
           "word": 0
         },
-        "gloss": "vineyard",
+        "gloss": "and the vineyard of",
         "language": "he",
         "lemma": "כֶּרֶם",
         "morph": "HC/Ncbsa",
@@ -74,7 +103,7 @@
           "existing": "rx3",
           "word": 0
         },
-        "gloss": "wicked",
+        "gloss": "the wicked",
         "language": "he",
         "lemma": "רָשָׁע",
         "morph": "HAamsa",
@@ -92,7 +121,7 @@
           },
           "word": 1
         },
-        "gloss": "to glean",
+        "gloss": "they glean",
         "language": "he",
         "lemma": "לָקַשׁ",
         "morph": "HVpi3mp",

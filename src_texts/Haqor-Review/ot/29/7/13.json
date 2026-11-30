@@ -1,6 +1,39 @@
 {
   "book": 29,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "When",
+        "position": 0
+      },
+      {
+        "gloss": "I say",
+        "position": 1
+      },
+      {
+        "gloss": "will comfort me",
+        "position": 2
+      },
+      {
+        "gloss": "My couch",
+        "position": 3
+      },
+      {
+        "gloss": "will take away",
+        "position": 4
+      },
+      {
+        "gloss": "my complaint",
+        "position": 5
+      },
+      {
+        "gloss": "my bed",
+        "position": 6
+      }
+    ],
+    "translation": "[When|0] [I say|1], ‘[My couch|3] [will comfort me|2], [my bed|6] [will take away|4] [my complaint|5],’"
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "When",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +59,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "I say",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp1cs",
@@ -42,7 +75,7 @@
           "existing": "n7m",
           "word": 0
         },
-        "gloss": "to be sorry: comfort",
+        "gloss": "will comfort me",
         "language": "he",
         "lemma": "נָחַם",
         "morph": "HVpi3fs/Sp1cs",
@@ -58,7 +91,7 @@
           "existing": "3rc",
           "word": 0
         },
-        "gloss": "bed",
+        "gloss": "My couch",
         "language": "he",
         "lemma": "עֶרֶשׂ",
         "morph": "HNcfsc/Sp1cs",
@@ -74,7 +107,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "to lift: forgive",
+        "gloss": "will take away",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqi3ms",
@@ -90,7 +123,7 @@
           "existing": "cy7",
           "word": 0
         },
-        "gloss": "complaint",
+        "gloss": "my complaint",
         "language": "he",
         "lemma": "שִׂיחַ",
         "morph": "HR/Ncmsc/Sp1cs",
@@ -106,7 +139,7 @@
           "existing": "xkb",
           "word": 1
         },
-        "gloss": "bed",
+        "gloss": "my bed",
         "language": "he",
         "lemma": "מִשְׁכָּב",
         "morph": "HNcmsc/Sp1cs",

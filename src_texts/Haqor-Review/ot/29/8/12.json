@@ -1,6 +1,43 @@
 {
   "book": 29,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "It is still",
+        "position": 0
+      },
+      {
+        "gloss": "in its greenness",
+        "position": 1
+      },
+      {
+        "gloss": "not",
+        "position": 2
+      },
+      {
+        "gloss": "it is cut down",
+        "position": 3
+      },
+      {
+        "gloss": "but before",
+        "position": 4
+      },
+      {
+        "gloss": "any",
+        "position": 5
+      },
+      {
+        "gloss": "other plant",
+        "position": 6
+      },
+      {
+        "gloss": "it withers",
+        "position": 7
+      }
+    ],
+    "translation": "[It is still|0] [in its greenness|1], [it is|3] [not|2] [cut down|3], [but|4] [it withers|7] [before|4] [any|5] [other plant|6]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "3wd",
           "word": 0
         },
-        "gloss": "still",
+        "gloss": "It is still",
         "language": "he",
         "lemma": "עוֹד",
         "morph": "HD/Sp3ms",
@@ -28,7 +65,7 @@
           },
           "word": 1
         },
-        "gloss": "greenery",
+        "gloss": "in its greenness",
         "language": "he",
         "lemma": "אֵב",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -60,7 +97,7 @@
           "existing": "q6p",
           "word": 0
         },
-        "gloss": "to pluck",
+        "gloss": "it is cut down",
         "language": "he",
         "lemma": "קָטַף",
         "morph": "HVNi3ms",
@@ -76,7 +113,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "face: before",
+        "gloss": "but before",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HC/R/Ncbpc",
@@ -92,7 +129,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "any",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -108,7 +145,7 @@
           "existing": "79r",
           "word": 2
         },
-        "gloss": "grass",
+        "gloss": "other plant",
         "language": "he",
         "lemma": "חָצִיר",
         "morph": "HNcmsa",
@@ -124,7 +161,7 @@
           "existing": "ybx",
           "word": 0
         },
-        "gloss": "to wither",
+        "gloss": "it withers",
         "language": "he",
         "lemma": "יָבֵשׁ",
         "morph": "HVqi3ms",

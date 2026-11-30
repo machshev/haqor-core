@@ -1,6 +1,39 @@
 {
   "book": 29,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The roar of",
+        "position": 0
+      },
+      {
+        "gloss": "the lion",
+        "position": 1
+      },
+      {
+        "gloss": "The voice of",
+        "position": 2
+      },
+      {
+        "gloss": "the fierce lion",
+        "position": 3
+      },
+      {
+        "gloss": "But the teeth of",
+        "position": 4
+      },
+      {
+        "gloss": "the young lions",
+        "position": 5
+      },
+      {
+        "gloss": "are broken",
+        "position": 6
+      }
+    ],
+    "translation": "[The roar of|0] [the lion|1]! [The voice of|2] [the fierce lion|3]! [But the teeth of|4] [the young lions|5] [are broken|6]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "x2g",
           "word": 1
         },
-        "gloss": "roaring",
+        "gloss": "The roar of",
         "language": "he",
         "lemma": "שְׁאָגָה",
         "morph": "HNcfsc",
@@ -26,7 +59,7 @@
           "existing": "2rh",
           "word": 0
         },
-        "gloss": "lion",
+        "gloss": "the lion",
         "language": "he",
         "lemma": "אַרְיֵה",
         "morph": "HNcmsa",
@@ -42,7 +75,7 @@
           "existing": "qwl",
           "word": 0
         },
-        "gloss": "voice",
+        "gloss": "The voice of",
         "language": "he",
         "lemma": "קוֹל",
         "morph": "HC/Ncmsc",
@@ -58,7 +91,7 @@
           "existing": "x7l",
           "word": 0
         },
-        "gloss": "lion",
+        "gloss": "the fierce lion",
         "language": "he",
         "lemma": "שַׁחַל",
         "morph": "HNcmsa",
@@ -74,7 +107,7 @@
           "existing": "xnn",
           "word": 0
         },
-        "gloss": "tooth",
+        "gloss": "But the teeth of",
         "language": "he",
         "lemma": "שֵׁן",
         "morph": "HC/Ncbdc",
@@ -90,7 +123,7 @@
           "existing": "kpr",
           "word": 5
         },
-        "gloss": "lion",
+        "gloss": "the young lions",
         "language": "he",
         "lemma": "כְּפִיר",
         "morph": "HNcmpa",
@@ -108,7 +141,7 @@
           },
           "word": 0
         },
-        "gloss": "to break",
+        "gloss": "are broken",
         "language": "he",
         "lemma": "נָתַע",
         "morph": "HVNp3cp",

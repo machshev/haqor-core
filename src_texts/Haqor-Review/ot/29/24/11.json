@@ -1,6 +1,35 @@
 {
   "book": 29,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Within",
+        "position": 0
+      },
+      {
+        "gloss": "their walls",
+        "position": 1
+      },
+      {
+        "gloss": "they press oil",
+        "position": 2
+      },
+      {
+        "gloss": "their winepresses",
+        "position": 3
+      },
+      {
+        "gloss": "they tread",
+        "position": 4
+      },
+      {
+        "gloss": "but they thirst",
+        "position": 5
+      }
+    ],
+    "translation": "[Within|0] [their walls|1] [they press oil|2]; [they tread|4] [their winepresses|3], [but they thirst|5]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "byn",
           "word": 0
         },
-        "gloss": "between: among",
+        "gloss": "Within",
         "language": "he",
         "lemma": "בַּיִן",
         "morph": "HR",
@@ -26,7 +55,7 @@
           "existing": "xwr",
           "word": 5
         },
-        "gloss": "wall",
+        "gloss": "their walls",
         "language": "he",
         "lemma": "שׁוּרָה",
         "morph": "HNcfpc/Sp3mp",
@@ -42,7 +71,7 @@
           "existing": "9hr",
           "word": 3
         },
-        "gloss": "to press",
+        "gloss": "they press oil",
         "language": "he",
         "lemma": "צָהַר",
         "morph": "HVhi3mp",
@@ -58,7 +87,7 @@
           "existing": "yqb",
           "word": 0
         },
-        "gloss": "wine",
+        "gloss": "their winepresses",
         "language": "he",
         "lemma": "יֶקֶב",
         "morph": "HNcmpa",
@@ -74,7 +103,7 @@
           "existing": "drk",
           "word": 1
         },
-        "gloss": "to tread",
+        "gloss": "they tread",
         "language": "he",
         "lemma": "דָּרַךְ",
         "morph": "HVqp3cp",
@@ -90,7 +119,7 @@
           "existing": "9m2",
           "word": 1
         },
-        "gloss": "to thirst",
+        "gloss": "but they thirst",
         "language": "he",
         "lemma": "צָמֵא",
         "morph": "HC/Vqw3mp",

@@ -1,6 +1,55 @@
 {
   "book": 29,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "All",
+        "position": 0
+      },
+      {
+        "gloss": "darkness",
+        "position": 1
+      },
+      {
+        "gloss": "is hidden",
+        "position": 2
+      },
+      {
+        "gloss": "for his treasured things",
+        "position": 3
+      },
+      {
+        "gloss": "will devour him",
+        "position": 4
+      },
+      {
+        "gloss": "a fire",
+        "position": 5
+      },
+      {
+        "gloss": "not",
+        "position": 6
+      },
+      {
+        "gloss": "blown",
+        "position": 7
+      },
+      {
+        "gloss": "it will consume",
+        "position": 8
+      },
+      {
+        "gloss": "the remnant",
+        "position": 9
+      },
+      {
+        "gloss": "in his tent",
+        "position": 10
+      }
+    ],
+    "translation": "[All|0] [darkness|1] [is hidden|2] [for his treasured things|3]; [a fire|5] [not|6] [blown|7] [will devour him|4]; [it will consume|8] [the remnant|9] [in his tent|10]."
+  },
   "source": "ot",
   "verse": 26,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "All",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -42,7 +91,7 @@
           "existing": "6mn",
           "word": 0
         },
-        "gloss": "to hide",
+        "gloss": "is hidden",
         "language": "he",
         "lemma": "טָמַן",
         "morph": "HVqsmsa",
@@ -58,7 +107,7 @@
           "existing": "9pn",
           "word": 1
         },
-        "gloss": "to treasure",
+        "gloss": "for his treasured things",
         "language": "he",
         "lemma": "צָפַן",
         "morph": "HR/Vqsmpc/Sp3ms",
@@ -74,7 +123,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "to eat",
+        "gloss": "will devour him",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi3fs/Sp3ms",
@@ -90,7 +139,7 @@
           "existing": "2xh",
           "word": 0
         },
-        "gloss": "fire",
+        "gloss": "a fire",
         "language": "he",
         "lemma": "אֵשׁ",
         "morph": "HNcbsa",
@@ -122,7 +171,7 @@
           "existing": "np7",
           "word": 0
         },
-        "gloss": "to breathe",
+        "gloss": "blown",
         "language": "he",
         "lemma": "נָפַח",
         "morph": "HVPp3ms",
@@ -135,14 +184,14 @@
     {
       "analysis": {
         "entry": {
-          "existing": "yr3",
-          "word": 1
+          "existing": "r3h",
+          "word": 0
         },
-        "gloss": "be evil",
+        "gloss": "it will consume",
         "language": "he",
-        "lemma": "יָרַע",
+        "lemma": "רָעָה",
         "morph": "HVqi3ms",
-        "root": "ירע",
+        "root": "רעה",
         "segments": "יֵרַע"
       },
       "position": 8,
@@ -154,7 +203,7 @@
           "existing": "crd",
           "word": 1
         },
-        "gloss": "survivor",
+        "gloss": "the remnant",
         "language": "he",
         "lemma": "שָׂרִיד",
         "morph": "HNcmsa",
@@ -170,7 +219,7 @@
           "existing": "2hl",
           "word": 0
         },
-        "gloss": "tent",
+        "gloss": "in his tent",
         "language": "he",
         "lemma": "אֹהֶל",
         "morph": "HR/Ncmsc/Sp3ms",

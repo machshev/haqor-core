@@ -1,6 +1,35 @@
 {
   "book": 29,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "first",
+        "position": 0
+      },
+      {
+        "gloss": "the man",
+        "position": 1
+      },
+      {
+        "gloss": "Were you born",
+        "position": 2
+      },
+      {
+        "gloss": "and to the face of",
+        "position": 3
+      },
+      {
+        "gloss": "the hills",
+        "position": 4
+      },
+      {
+        "gloss": "were you formed",
+        "position": 5
+      }
+    ],
+    "translation": "[Were you born|2] [the|1] [first|0] [man|1], [and to the face of|3] [the hills|4] [were you formed|5]?"
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -26,7 +55,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "man",
+        "gloss": "the man",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HNcmsa",
@@ -42,7 +71,7 @@
           "existing": "yld",
           "word": 0
         },
-        "gloss": "to beget",
+        "gloss": "Were you born",
         "language": "he",
         "lemma": "יָלַד",
         "morph": "HVNi2ms",
@@ -58,7 +87,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "face: before",
+        "gloss": "and to the face of",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HC/R/Ncbpc",
@@ -74,7 +103,7 @@
           "existing": "gb3",
           "word": 0
         },
-        "gloss": "hill",
+        "gloss": "the hills",
         "language": "he",
         "lemma": "גִּבְעָה",
         "morph": "HNcfpa",
@@ -90,7 +119,7 @@
           "existing": "7wl",
           "word": 3
         },
-        "gloss": "to twist: give birth",
+        "gloss": "were you formed",
         "language": "he",
         "lemma": "חוּל",
         "morph": "HVOp2ms",

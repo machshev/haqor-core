@@ -1,6 +1,39 @@
 {
   "book": 29,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "not",
+        "position": 0
+      },
+      {
+        "gloss": "with water",
+        "position": 1
+      },
+      {
+        "gloss": "the weary",
+        "position": 2
+      },
+      {
+        "gloss": "You have quenched",
+        "position": 3
+      },
+      {
+        "gloss": "and from the hungry",
+        "position": 4
+      },
+      {
+        "gloss": "you have withheld",
+        "position": 5
+      },
+      {
+        "gloss": "bread",
+        "position": 6
+      }
+    ],
+    "translation": "[You have|3] [not|0] [quenched|3] [the weary|2] [with water|1], [and from the hungry|4] [you have withheld|5] [bread|6]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -26,7 +59,7 @@
           "existing": "mym",
           "word": 0
         },
-        "gloss": "water",
+        "gloss": "with water",
         "language": "he",
         "lemma": "מַיִם",
         "morph": "HNcmpa",
@@ -42,7 +75,7 @@
           "existing": "3yp",
           "word": 0
         },
-        "gloss": "faint",
+        "gloss": "the weary",
         "language": "he",
         "lemma": "עָיֵף",
         "morph": "HAamsa",
@@ -58,7 +91,7 @@
           "existing": "xqh",
           "word": 0
         },
-        "gloss": "to water: drink",
+        "gloss": "You have quenched",
         "language": "he",
         "lemma": "שָׁקָה",
         "morph": "HVhi2ms",
@@ -74,7 +107,7 @@
           "existing": "r3b",
           "word": 1
         },
-        "gloss": "hungry",
+        "gloss": "and from the hungry",
         "language": "he",
         "lemma": "רָעֵב",
         "morph": "HC/R/Aamsa",
@@ -90,7 +123,7 @@
           "existing": "mn3",
           "word": 0
         },
-        "gloss": "to withhold",
+        "gloss": "you have withheld",
         "language": "he",
         "lemma": "מָנַע",
         "morph": "HVqi2ms",
@@ -106,7 +139,7 @@
           "existing": "l7m",
           "word": 0
         },
-        "gloss": "food: bread",
+        "gloss": "bread",
         "language": "he",
         "lemma": "לֶחֶם",
         "morph": "HNcbsa",

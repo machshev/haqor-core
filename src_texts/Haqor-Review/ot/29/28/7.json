@@ -1,6 +1,43 @@
 {
   "book": 29,
   "chapter": 28,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "the path",
+        "position": 0
+      },
+      {
+        "gloss": "No",
+        "position": 1
+      },
+      {
+        "gloss": "knows",
+        "position": 2
+      },
+      {
+        "gloss": "bird of prey",
+        "position": 3
+      },
+      {
+        "gloss": "and not",
+        "position": 4
+      },
+      {
+        "gloss": "has seen it",
+        "position": 5
+      },
+      {
+        "gloss": "the eye of",
+        "position": 6
+      },
+      {
+        "gloss": "the falcon",
+        "position": 7
+      }
+    ],
+    "translation": "[No|1] [bird of prey|3] [knows|2] [the path|0], [and|4] [the eye of|6] [the falcon|7] [has|5] [not|4] [seen it|5]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "ntb",
           "word": 0
         },
-        "gloss": "path",
+        "gloss": "the path",
         "language": "he",
         "lemma": "נָתִיב",
         "morph": "HNcbsa",
@@ -26,7 +63,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "No",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -42,7 +79,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "to know",
+        "gloss": "knows",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVqp3ms/Sp3ms",
@@ -74,7 +111,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "and not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -92,7 +129,7 @@
           },
           "word": 0
         },
-        "gloss": "to see",
+        "gloss": "has seen it",
         "language": "he",
         "lemma": "שָׁזַף",
         "morph": "HVqp3fs/Sp3ms",
@@ -108,7 +145,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "eye",
+        "gloss": "the eye of",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HNcbsc",
@@ -124,7 +161,7 @@
           "existing": "2wh",
           "word": 6
         },
-        "gloss": "falcon",
+        "gloss": "the falcon",
         "language": "he",
         "lemma": "אַיָּה",
         "morph": "HNcfsa",

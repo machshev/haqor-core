@@ -1,6 +1,31 @@
 {
   "book": 29,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "not",
+        "position": 0
+      },
+      {
+        "gloss": "like milk",
+        "position": 1
+      },
+      {
+        "gloss": "Have you poured me",
+        "position": 2
+      },
+      {
+        "gloss": "and like cheese",
+        "position": 3
+      },
+      {
+        "gloss": "caused me to curdle",
+        "position": 4
+      }
+    ],
+    "translation": "[Have you|2] [not|0] [poured me|2] [like milk|1] [and|3] [caused me to curdle|4] [like cheese|3]?"
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -26,7 +51,7 @@
           "existing": "7lb",
           "word": 1
         },
-        "gloss": "milk",
+        "gloss": "like milk",
         "language": "he",
         "lemma": "חָלָב",
         "morph": "HRd/Ncmsa",
@@ -42,7 +67,7 @@
           "existing": "ntk",
           "word": 0
         },
-        "gloss": "to pour",
+        "gloss": "Have you poured me",
         "language": "he",
         "lemma": "נָתַךְ",
         "morph": "HVhi2ms/Sp1cs",
@@ -58,7 +83,7 @@
           "existing": "gbn",
           "word": 2
         },
-        "gloss": "cheese",
+        "gloss": "and like cheese",
         "language": "he",
         "lemma": "גְּבִינָה",
         "morph": "HC/Rd/Ncfsa",
@@ -74,7 +99,7 @@
           "existing": "qp2",
           "word": 0
         },
-        "gloss": "to congeal",
+        "gloss": "caused me to curdle",
         "language": "he",
         "lemma": "קָפָא",
         "morph": "HVhi2ms/Sp1cs",

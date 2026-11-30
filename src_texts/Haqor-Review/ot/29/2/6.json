@@ -1,6 +1,51 @@
 {
   "book": 29,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "said",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "to",
+        "position": 2
+      },
+      {
+        "gloss": "the adversary",
+        "position": 3
+      },
+      {
+        "gloss": "Look, he is",
+        "position": 4
+      },
+      {
+        "gloss": "in your hand",
+        "position": 5
+      },
+      {
+        "gloss": "Only",
+        "position": 6
+      },
+      {
+        "gloss": "over",
+        "position": 7
+      },
+      {
+        "gloss": "his life",
+        "position": 8
+      },
+      {
+        "gloss": "keep watch",
+        "position": 9
+      }
+    ],
+    "translation": "[Yahweh|1] [said|0] [to|2] [the adversary|3], “[Look, he is|4] [in your hand|5]. [Only|6] [keep watch|9] [over|7] [his life|8].”"
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -26,7 +71,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -42,7 +87,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to(wards)",
+        "gloss": "to",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -58,7 +103,7 @@
           "existing": "c6n",
           "word": 0
         },
-        "gloss": "adversary",
+        "gloss": "the adversary",
         "language": "he",
         "lemma": "שָׂטָן",
         "morph": "HTd/Ncmsa",
@@ -72,11 +117,11 @@
       "analysis": {
         "entry": {
           "existing": "hnh",
-          "word": 1
+          "word": 0
         },
-        "gloss": "look!",
+        "gloss": "Look, he is",
         "language": "he",
-        "lemma": "הֵן",
+        "lemma": "הִנֵּה",
         "morph": "HTj/Sp3ms",
         "root": "הנה",
         "segments": "הִנּ/וֹ"
@@ -90,7 +135,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand",
+        "gloss": "in your hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc/Sp2ms",
@@ -106,7 +151,7 @@
           "existing": "2k",
           "word": 0
         },
-        "gloss": "surely",
+        "gloss": "Only",
         "language": "he",
         "lemma": "אַךְ",
         "morph": "HTa",
@@ -122,7 +167,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "over",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +183,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "soul: life",
+        "gloss": "his life",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsc/Sp3ms",
@@ -154,7 +199,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "to keep: guard",
+        "gloss": "keep watch",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HVqv2ms",

@@ -1,6 +1,39 @@
 {
   "book": 29,
   "chapter": 41,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "reaching it",
+        "position": 0
+      },
+      {
+        "gloss": "The sword",
+        "position": 1
+      },
+      {
+        "gloss": "not",
+        "position": 2
+      },
+      {
+        "gloss": "does stand",
+        "position": 3
+      },
+      {
+        "gloss": "the spear",
+        "position": 4
+      },
+      {
+        "gloss": "the dart",
+        "position": 5
+      },
+      {
+        "gloss": "the javelin",
+        "position": 6
+      }
+    ],
+    "translation": "[The sword|1] [reaching it|0] [does|3] [not|2] [stand|3]; [the spear|4], [the dart|5], [the javelin|6]."
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "ncg",
           "word": 0
         },
-        "gloss": "to overtake",
+        "gloss": "reaching it",
         "language": "he",
         "lemma": "נָשַׂג",
         "morph": "HVhrmsc/Sp3ms",
@@ -26,7 +59,7 @@
           "existing": "7rb",
           "word": 0
         },
-        "gloss": "sword",
+        "gloss": "The sword",
         "language": "he",
         "lemma": "חֶרֶב",
         "morph": "HNcfsa",
@@ -42,7 +75,7 @@
           "existing": "blh",
           "word": 1
         },
-        "gloss": "without",
+        "gloss": "not",
         "language": "he",
         "lemma": "בְּלִי",
         "morph": "HTn",
@@ -58,7 +91,7 @@
           "existing": "qwm",
           "word": 0
         },
-        "gloss": "to arise: establish",
+        "gloss": "does stand",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HVqi3fs",
@@ -74,7 +107,7 @@
           "existing": "7nh",
           "word": 2
         },
-        "gloss": "spear",
+        "gloss": "the spear",
         "language": "he",
         "lemma": "חֲנִית",
         "morph": "HNcfsa",
@@ -90,7 +123,7 @@
           "existing": "ns3",
           "word": 3
         },
-        "gloss": "missile",
+        "gloss": "the dart",
         "language": "he",
         "lemma": "מַסָּע",
         "morph": "HNcmsa",
@@ -108,7 +141,7 @@
           },
           "word": 3
         },
-        "gloss": "lance",
+        "gloss": "the javelin",
         "language": "he",
         "lemma": "שִׁרְיָה",
         "morph": "HC/Ncfsa",

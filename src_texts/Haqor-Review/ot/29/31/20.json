@@ -1,6 +1,39 @@
 {
   "book": 29,
   "chapter": 31,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "if",
+        "position": 0
+      },
+      {
+        "gloss": "not",
+        "position": 1
+      },
+      {
+        "gloss": "have blessed me",
+        "position": 2
+      },
+      {
+        "gloss": "his loins",
+        "position": 3
+      },
+      {
+        "gloss": "and from the wool of",
+        "position": 4
+      },
+      {
+        "gloss": "my sheep",
+        "position": 5
+      },
+      {
+        "gloss": "he has not warmed himself",
+        "position": 6
+      }
+    ],
+    "translation": "[if|0] [his loins|3] [have|2] [not|1] [blessed me|2] [and|4] [he has not warmed himself|6] [from the wool of|4] [my sheep|5],"
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -42,7 +75,7 @@
           "existing": "brk",
           "word": 0
         },
-        "gloss": "to bless",
+        "gloss": "have blessed me",
         "language": "he",
         "lemma": "בָּרַךְ",
         "morph": "HVpp3cp/Sp1cs",
@@ -58,7 +91,7 @@
           "existing": "7l9",
           "word": 1
         },
-        "gloss": "loin",
+        "gloss": "his loins",
         "language": "he",
         "lemma": "חָלָץ",
         "morph": "HNcbdc/Sp3ms",
@@ -74,7 +107,7 @@
           "existing": "gzz",
           "word": 2
         },
-        "gloss": "fleece",
+        "gloss": "and from the wool of",
         "language": "he",
         "lemma": "גֵּז",
         "morph": "HC/R/Ncmsc",
@@ -90,7 +123,7 @@
           "existing": "kbc",
           "word": 0
         },
-        "gloss": "lamb",
+        "gloss": "my sheep",
         "language": "he",
         "lemma": "כֶּבֶשׂ",
         "morph": "HNcmpc/Sp1cs",
@@ -106,7 +139,7 @@
           "existing": "7mm",
           "word": 1
         },
-        "gloss": "to warm",
+        "gloss": "he has not warmed himself",
         "language": "he",
         "lemma": "חָמַם",
         "morph": "HVti3ms",

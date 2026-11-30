@@ -1,6 +1,43 @@
 {
   "book": 29,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Behold",
+        "position": 0
+      },
+      {
+        "gloss": "all",
+        "position": 1
+      },
+      {
+        "gloss": "has seen",
+        "position": 2
+      },
+      {
+        "gloss": "my eye",
+        "position": 3
+      },
+      {
+        "gloss": "has heard",
+        "position": 4
+      },
+      {
+        "gloss": "my ear",
+        "position": 5
+      },
+      {
+        "gloss": "and understood",
+        "position": 6
+      },
+      {
+        "gloss": "it",
+        "position": 7
+      }
+    ],
+    "translation": "[Behold|0], [my eye|3] [has seen|2] [all|1]; [my ear|5] [has heard|4] [and understood|6] [it|7]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "hnh",
           "word": 1
         },
-        "gloss": "look!",
+        "gloss": "Behold",
         "language": "he",
         "lemma": "הֵן",
         "morph": "HTj",
@@ -42,7 +79,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "to see: see",
+        "gloss": "has seen",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HVqp3fs",
@@ -58,7 +95,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "eye",
+        "gloss": "my eye",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HNcbsc/Sp1cs",
@@ -74,7 +111,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "to hear: hear",
+        "gloss": "has heard",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HVqp3fs",
@@ -90,7 +127,7 @@
           "existing": "2zn",
           "word": 0
         },
-        "gloss": "ear",
+        "gloss": "my ear",
         "language": "he",
         "lemma": "אֹזֶן",
         "morph": "HNcfsc/Sp1cs",
@@ -106,7 +143,7 @@
           "existing": "byn",
           "word": 1
         },
-        "gloss": "to understand",
+        "gloss": "and understood",
         "language": "he",
         "lemma": "בִּין",
         "morph": "HC/Vqw3fs",
@@ -122,7 +159,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "her",
+        "gloss": "it",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3fs",

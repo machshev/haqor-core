@@ -1,6 +1,31 @@
 {
   "book": 29,
   "chapter": 31,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "let me sow",
+        "position": 0
+      },
+      {
+        "gloss": "and another",
+        "position": 1
+      },
+      {
+        "gloss": "may eat",
+        "position": 2
+      },
+      {
+        "gloss": "or my crops",
+        "position": 3
+      },
+      {
+        "gloss": "may be uprooted",
+        "position": 4
+      }
+    ],
+    "translation": "[let me sow|0] [and|1] [may|2] [another|1] [eat|2], [or|3] [may|4] [my crops|3] [be uprooted|4]!"
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +35,7 @@
           "existing": "zr3",
           "word": 1
         },
-        "gloss": "to sow",
+        "gloss": "let me sow",
         "language": "he",
         "lemma": "זָרַע",
         "morph": "HVqh1cs",
@@ -26,7 +51,7 @@
           "existing": "27r",
           "word": 1
         },
-        "gloss": "another",
+        "gloss": "and another",
         "language": "he",
         "lemma": "אַחֵר",
         "morph": "HC/Aamsa",
@@ -42,7 +67,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "to eat",
+        "gloss": "may eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi3ms",
@@ -58,7 +83,7 @@
           "existing": "y92",
           "word": 3
         },
-        "gloss": "offspring",
+        "gloss": "or my crops",
         "language": "he",
         "lemma": "צֶאֱצָא",
         "morph": "HC/Ncmpc/Sp1cs",
@@ -74,7 +99,7 @@
           "existing": "xrx",
           "word": 0
         },
-        "gloss": "to uproot",
+        "gloss": "may be uprooted",
         "language": "he",
         "lemma": "שָׁרַשׁ",
         "morph": "HVPi3mp",

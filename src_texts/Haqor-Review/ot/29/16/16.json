@@ -1,6 +1,39 @@
 {
   "book": 29,
   "chapter": 16,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "My face",
+        "position": 0
+      },
+      {
+        "gloss": "is red",
+        "position": 1
+      },
+      {
+        "gloss": "with",
+        "position": 2
+      },
+      {
+        "gloss": "weeping",
+        "position": 3
+      },
+      {
+        "gloss": "and on",
+        "position": 4
+      },
+      {
+        "gloss": "my eyelids",
+        "position": 5
+      },
+      {
+        "gloss": "is a dark shadow",
+        "position": 6
+      }
+    ],
+    "translation": "[My face|0] [is red|1] [with|2] [weeping|3], [and on|4] [my eyelids|5] [is a dark shadow|6],"
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "face",
+        "gloss": "My face",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HNcbpc/Sp1cs",
@@ -26,7 +59,7 @@
           "existing": "7mr",
           "word": 3
         },
-        "gloss": "be red",
+        "gloss": "is red",
         "language": "he",
         "lemma": "חָמַר",
         "morph": "HVjp3cp",
@@ -42,7 +75,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "from",
+        "gloss": "with",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR",
@@ -74,7 +107,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "and on",
         "language": "he",
         "lemma": "עַל",
         "morph": "HC/R",
@@ -90,7 +123,7 @@
           "existing": "3wp",
           "word": 3
         },
-        "gloss": "eyelid",
+        "gloss": "my eyelids",
         "language": "he",
         "lemma": "עַפְעַף",
         "morph": "HNcmdc/Sp1cs",
@@ -106,7 +139,7 @@
           "existing": "9ll",
           "word": 2
         },
-        "gloss": "shadow",
+        "gloss": "is a dark shadow",
         "language": "he",
         "lemma": "צַלְמָוֶת",
         "morph": "HNcmsa",

@@ -1,6 +1,35 @@
 {
   "book": 29,
   "chapter": 42,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "By the hearing of",
+        "position": 0
+      },
+      {
+        "gloss": "the ear",
+        "position": 1
+      },
+      {
+        "gloss": "I had heard of you",
+        "position": 2
+      },
+      {
+        "gloss": "but now",
+        "position": 3
+      },
+      {
+        "gloss": "my eye",
+        "position": 4
+      },
+      {
+        "gloss": "sees you",
+        "position": 5
+      }
+    ],
+    "translation": "[By the hearing of|0] [the ear|1] [I had heard of you|2], [but now|3] [my eye|4] [sees you|5]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "xm3",
           "word": 1
         },
-        "gloss": "report",
+        "gloss": "By the hearing of",
         "language": "he",
         "lemma": "שֵׁמַע",
         "morph": "HR/Ncmsc",
@@ -26,7 +55,7 @@
           "existing": "2zn",
           "word": 0
         },
-        "gloss": "ear",
+        "gloss": "the ear",
         "language": "he",
         "lemma": "אֹזֶן",
         "morph": "HNcfsa",
@@ -42,7 +71,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "to hear: hear",
+        "gloss": "I had heard of you",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HVqp1cs/Sp2ms",
@@ -58,7 +87,7 @@
           "existing": "3nh",
           "word": 0
         },
-        "gloss": "now",
+        "gloss": "but now",
         "language": "he",
         "lemma": "עַתָּה",
         "morph": "HC/D",
@@ -74,7 +103,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "eye",
+        "gloss": "my eye",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HNcbsc/Sp1cs",
@@ -90,7 +119,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "to see: see",
+        "gloss": "sees you",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HVqp3fs/Sp2ms",

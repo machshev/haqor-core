@@ -1,6 +1,35 @@
 {
   "book": 29,
   "chapter": 31,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "my upper arm",
+        "position": 0
+      },
+      {
+        "gloss": "from the shoulder blade",
+        "position": 1
+      },
+      {
+        "gloss": "may fall",
+        "position": 2
+      },
+      {
+        "gloss": "yes my arm",
+        "position": 3
+      },
+      {
+        "gloss": "from its socket",
+        "position": 4
+      },
+      {
+        "gloss": "may be broken",
+        "position": 5
+      }
+    ],
+    "translation": "[may|2] [my upper arm|0] [fall|2] [from the shoulder blade|1]; [yes|3], [may|5] [my arm|3] [be broken|5] [from its socket|4]!"
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "ktp",
           "word": 0
         },
-        "gloss": "shoulder",
+        "gloss": "my upper arm",
         "language": "he",
         "lemma": "כָּתֵף",
         "morph": "HNcfsc/Sp1cs",
@@ -26,7 +55,7 @@
           "existing": "xkm",
           "word": 0
         },
-        "gloss": "shoulder",
+        "gloss": "from the shoulder blade",
         "language": "he",
         "lemma": "שְׁכֶם",
         "morph": "HR/Ncmsc/Sp3fs",
@@ -42,7 +71,7 @@
           "existing": "npl",
           "word": 0
         },
-        "gloss": "to fall: fall",
+        "gloss": "may fall",
         "language": "he",
         "lemma": "נָפַל",
         "morph": "HVqi3fs",
@@ -58,7 +87,7 @@
           "existing": "zr3",
           "word": 3
         },
-        "gloss": "arm",
+        "gloss": "yes my arm",
         "language": "he",
         "lemma": "אֶזְרוֹעַ",
         "morph": "HC/Ncfsc/Sp1cs",
@@ -74,7 +103,7 @@
           "existing": "qnh",
           "word": 2
         },
-        "gloss": "branch: shoulder",
+        "gloss": "from its socket",
         "language": "he",
         "lemma": "קָנֶה",
         "morph": "HR/Ncmsc/Sp3fs",
@@ -90,7 +119,7 @@
           "existing": "xbr",
           "word": 0
         },
-        "gloss": "to break",
+        "gloss": "may be broken",
         "language": "he",
         "lemma": "שָׁבַר",
         "morph": "HVNi3fs",

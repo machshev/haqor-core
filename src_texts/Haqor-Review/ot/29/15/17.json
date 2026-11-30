@@ -1,6 +1,35 @@
 {
   "book": 29,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "I will show you",
+        "position": 0
+      },
+      {
+        "gloss": "listen",
+        "position": 1
+      },
+      {
+        "gloss": "to me",
+        "position": 2
+      },
+      {
+        "gloss": "and what",
+        "position": 3
+      },
+      {
+        "gloss": "I have seen",
+        "position": 4
+      },
+      {
+        "gloss": "let me also recount",
+        "position": 5
+      }
+    ],
+    "translation": "[I will show you|0]; [listen|1] [to me|2], [and what|3] [I have seen|4], [let me also recount|5],"
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "7wh",
           "word": 0
         },
-        "gloss": "to explain",
+        "gloss": "I will show you",
         "language": "he",
         "lemma": "חָוָה",
         "morph": "HVpi1cs/Sp2ms",
@@ -26,7 +55,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "to hear: hear",
+        "gloss": "listen",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HVqv2ms",
@@ -42,7 +71,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "me",
+        "gloss": "to me",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp1cs",
@@ -58,7 +87,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "and what",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HC/Pdxms",
@@ -74,7 +103,7 @@
           "existing": "7zh",
           "word": 0
         },
-        "gloss": "to see",
+        "gloss": "I have seen",
         "language": "he",
         "lemma": "חָזָה",
         "morph": "HVqp1cs",
@@ -90,7 +119,7 @@
           "existing": "spr",
           "word": 1
         },
-        "gloss": "to recount",
+        "gloss": "let me also recount",
         "language": "he",
         "lemma": "סָפַר",
         "morph": "HC/Vph1cs",

@@ -1,6 +1,35 @@
 {
   "book": 29,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "I would set forth",
+        "position": 0
+      },
+      {
+        "gloss": "to his face",
+        "position": 1
+      },
+      {
+        "gloss": "my case",
+        "position": 2
+      },
+      {
+        "gloss": "and my mouth",
+        "position": 3
+      },
+      {
+        "gloss": "I would fill",
+        "position": 4
+      },
+      {
+        "gloss": "with arguments",
+        "position": 5
+      }
+    ],
+    "translation": "[I would set forth|0] [my case|2] [to his face|1], [and|3] [I would fill|4] [my mouth|3] [with arguments|5]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "3rk",
           "word": 0
         },
-        "gloss": "to arrange",
+        "gloss": "I would set forth",
         "language": "he",
         "lemma": "עָרַךְ",
         "morph": "HVqh1cs",
@@ -26,7 +55,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "face: before",
+        "gloss": "to his face",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc/Sp3ms",
@@ -42,7 +71,7 @@
           "existing": "xp6",
           "word": 0
         },
-        "gloss": "justice",
+        "gloss": "my case",
         "language": "he",
         "lemma": "מִשְׁפָּט",
         "morph": "HNcmsa",
@@ -58,7 +87,7 @@
           "existing": "ph",
           "word": 0
         },
-        "gloss": "lip",
+        "gloss": "and my mouth",
         "language": "he",
         "lemma": "פֶּה",
         "morph": "HC/Ncmsc/Sp1cs",
@@ -74,7 +103,7 @@
           "existing": "ml2",
           "word": 0
         },
-        "gloss": "to fill",
+        "gloss": "I would fill",
         "language": "he",
         "lemma": "מָלֵא",
         "morph": "HVpi1cs",
@@ -88,11 +117,11 @@
       "analysis": {
         "entry": {
           "existing": "yk7",
-          "word": 0
+          "word": 2
         },
-        "gloss": "argument",
+        "gloss": "with arguments",
         "language": "he",
-        "lemma": "תּוֹכַחַת",
+        "lemma": "תּוֹכֵחָה",
         "morph": "HNcfpa",
         "root": "יכח",
         "segments": "תוֹכָחוֹת"

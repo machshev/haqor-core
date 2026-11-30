@@ -1,6 +1,39 @@
 {
   "book": 29,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "From morning",
+        "position": 0
+      },
+      {
+        "gloss": "to evening",
+        "position": 1
+      },
+      {
+        "gloss": "they are destroyed",
+        "position": 2
+      },
+      {
+        "gloss": "without",
+        "position": 3
+      },
+      {
+        "gloss": "anyone noticing",
+        "position": 4
+      },
+      {
+        "gloss": "forever",
+        "position": 5
+      },
+      {
+        "gloss": "they perish",
+        "position": 6
+      }
+    ],
+    "translation": "[From morning|0] [to evening|1] [they are destroyed|2]; [they perish|6] [forever|5] [without|3] [anyone noticing|4]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "bqr",
           "word": 0
         },
-        "gloss": "morning",
+        "gloss": "From morning",
         "language": "he",
         "lemma": "בֹּקֶר",
         "morph": "HR/Ncmsa",
@@ -26,7 +59,7 @@
           "existing": "3rb",
           "word": 0
         },
-        "gloss": "evening",
+        "gloss": "to evening",
         "language": "he",
         "lemma": "עֶרֶב",
         "morph": "HRd/Ncmsa",
@@ -42,7 +75,7 @@
           "existing": "ktt",
           "word": 1
         },
-        "gloss": "to crush",
+        "gloss": "they are destroyed",
         "language": "he",
         "lemma": "כָּתַת",
         "morph": "HVHi3mp",
@@ -74,7 +107,7 @@
           "existing": "cwm",
           "word": 0
         },
-        "gloss": "to set: consider",
+        "gloss": "anyone noticing",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HVhrmsa",
@@ -90,7 +123,7 @@
           "existing": "n97",
           "word": 1
         },
-        "gloss": "perpetuity",
+        "gloss": "forever",
         "language": "he",
         "lemma": "נֵצַח",
         "morph": "HR/Ncmsa",
@@ -106,7 +139,7 @@
           "existing": "2bd",
           "word": 0
         },
-        "gloss": "to perish",
+        "gloss": "they perish",
         "language": "he",
         "lemma": "אָבַד",
         "morph": "HVqi3mp",

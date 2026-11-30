@@ -1,6 +1,35 @@
 {
   "book": 29,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "by day",
+        "position": 0
+      },
+      {
+        "gloss": "They encounter",
+        "position": 1
+      },
+      {
+        "gloss": "darkness",
+        "position": 2
+      },
+      {
+        "gloss": "and as at night",
+        "position": 3
+      },
+      {
+        "gloss": "they grope",
+        "position": 4
+      },
+      {
+        "gloss": "at midday",
+        "position": 5
+      }
+    ],
+    "translation": "[They encounter|1] [darkness|2] [by day|0], [and|3] [they grope|4] [at midday|5] [as at night|3]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -26,7 +55,7 @@
           "existing": "pgx",
           "word": 0
         },
-        "gloss": "to meet",
+        "gloss": "They encounter",
         "language": "he",
         "lemma": "פָּגַשׁ",
         "morph": "HVpi3mp",
@@ -58,7 +87,7 @@
           "existing": "lyl",
           "word": 0
         },
-        "gloss": "night",
+        "gloss": "and as at night",
         "language": "he",
         "lemma": "לַיְלָה",
         "morph": "HC/Rd/Ncmsa",
@@ -74,7 +103,7 @@
           "existing": "mxx",
           "word": 0
         },
-        "gloss": "to feel",
+        "gloss": "they grope",
         "language": "he",
         "lemma": "מָשַׁשׁ",
         "morph": "HVpi3mp",
@@ -90,7 +119,7 @@
           "existing": "9hr",
           "word": 0
         },
-        "gloss": "midday",
+        "gloss": "at midday",
         "language": "he",
         "lemma": "צֹ֫הַר",
         "morph": "HRd/Ncmpa",

@@ -1,6 +1,35 @@
 {
   "book": 29,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In famine",
+        "position": 0
+      },
+      {
+        "gloss": "he will redeem you",
+        "position": 1
+      },
+      {
+        "gloss": "from death",
+        "position": 2
+      },
+      {
+        "gloss": "and in war",
+        "position": 3
+      },
+      {
+        "gloss": "from the hands of",
+        "position": 4
+      },
+      {
+        "gloss": "the sword",
+        "position": 5
+      }
+    ],
+    "translation": "[In famine|0] [he will redeem you|1] [from death|2], [and in war|3], [from the hands of|4] [the sword|5]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "r3b",
           "word": 0
         },
-        "gloss": "famine",
+        "gloss": "In famine",
         "language": "he",
         "lemma": "רָעָב",
         "morph": "HR/Ncmsa",
@@ -26,7 +55,7 @@
           "existing": "pdh",
           "word": 0
         },
-        "gloss": "to ransom",
+        "gloss": "he will redeem you",
         "language": "he",
         "lemma": "פָּדָה",
         "morph": "HVqp3ms/Sp2ms",
@@ -42,7 +71,7 @@
           "existing": "mwt",
           "word": 1
         },
-        "gloss": "death",
+        "gloss": "from death",
         "language": "he",
         "lemma": "מָוֶת",
         "morph": "HR/Ncmsa",
@@ -58,7 +87,7 @@
           "existing": "l7m",
           "word": 1
         },
-        "gloss": "battle",
+        "gloss": "and in war",
         "language": "he",
         "lemma": "מִלְחָמָה",
         "morph": "HC/R/Ncfsa",
@@ -74,7 +103,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand: power",
+        "gloss": "from the hands of",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbdc",
@@ -90,7 +119,7 @@
           "existing": "7rb",
           "word": 0
         },
-        "gloss": "sword",
+        "gloss": "the sword",
         "language": "he",
         "lemma": "חֶרֶב",
         "morph": "HNcfsa",

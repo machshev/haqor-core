@@ -1,6 +1,71 @@
 {
   "book": 29,
   "chapter": 42,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "lived",
+        "position": 0
+      },
+      {
+        "gloss": "Job",
+        "position": 1
+      },
+      {
+        "gloss": "After",
+        "position": 2
+      },
+      {
+        "gloss": "this",
+        "position": 3
+      },
+      {
+        "gloss": "a hundred",
+        "position": 4
+      },
+      {
+        "gloss": "and forty",
+        "position": 5
+      },
+      {
+        "gloss": "years",
+        "position": 6
+      },
+      {
+        "gloss": "He looked",
+        "position": 7
+      },
+      {
+        "gloss": "upon",
+        "position": 8
+      },
+      {
+        "gloss": "his sons",
+        "position": 9
+      },
+      {
+        "gloss": "and",
+        "position": 10
+      },
+      {
+        "gloss": "the sons of",
+        "position": 11
+      },
+      {
+        "gloss": "his sons",
+        "position": 12
+      },
+      {
+        "gloss": "four",
+        "position": 13
+      },
+      {
+        "gloss": "generations",
+        "position": 14
+      }
+    ],
+    "translation": "[After|2] [this|3], [Job|1] [lived|0] [a hundred|4] [and forty|5] [years|6]. [He looked|7] [upon|8] [his sons|9] [and|10] [the sons of|11] [his sons|12], [four|13] [generations|14]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "7yh",
           "word": 1
         },
-        "gloss": "to live",
+        "gloss": "lived",
         "language": "he",
         "lemma": "חָיָה",
         "morph": "HC/Vqw3ms",
@@ -44,7 +109,7 @@
           "existing": "27r",
           "word": 0
         },
-        "gloss": "after",
+        "gloss": "After",
         "language": "he",
         "lemma": "אַחַר",
         "morph": "HR",
@@ -76,7 +141,7 @@
           "existing": "m2h",
           "word": 0
         },
-        "gloss": "hundred",
+        "gloss": "a hundred",
         "language": "he",
         "lemma": "מֵאָה",
         "morph": "HAcbsa",
@@ -92,7 +157,7 @@
           "existing": "rb3",
           "word": 1
         },
-        "gloss": "forty",
+        "gloss": "and forty",
         "language": "he",
         "lemma": "אַרְבָּעִים",
         "morph": "HC/Acbpa",
@@ -108,7 +173,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "year",
+        "gloss": "years",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HNcfsa",
@@ -124,7 +189,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "to see: see",
+        "gloss": "He looked",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/Vqw3ms",
@@ -140,7 +205,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "upon",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -156,7 +221,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: child",
+        "gloss": "his sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc/Sp3ms",
@@ -172,7 +237,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -188,7 +253,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: child",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -204,7 +269,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: child",
+        "gloss": "his sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc/Sp3ms",
@@ -236,7 +301,7 @@
           "existing": "dwr",
           "word": 0
         },
-        "gloss": "generation",
+        "gloss": "generations",
         "language": "he",
         "lemma": "דּוֹר",
         "morph": "HNcmpa",

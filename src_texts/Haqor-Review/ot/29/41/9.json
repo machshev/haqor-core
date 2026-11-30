@@ -1,6 +1,35 @@
 {
   "book": 29,
   "chapter": 41,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "A man",
+        "position": 0
+      },
+      {
+        "gloss": "with his brother",
+        "position": 1
+      },
+      {
+        "gloss": "they are joined together",
+        "position": 2
+      },
+      {
+        "gloss": "they clasp themselves",
+        "position": 3
+      },
+      {
+        "gloss": "and not",
+        "position": 4
+      },
+      {
+        "gloss": "they do separate themselves",
+        "position": 5
+      }
+    ],
+    "translation": "[A man|0] [with his brother|1], [they are joined together|2]; [they clasp themselves|3] [and|4] [they do|5] [not|4] [separate themselves|5]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "man: anyone",
+        "gloss": "A man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -26,7 +55,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "brother: compatriot",
+        "gloss": "with his brother",
         "language": "he",
         "lemma": "אָח",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -42,7 +71,7 @@
           "existing": "dbq",
           "word": 0
         },
-        "gloss": "to cleave",
+        "gloss": "they are joined together",
         "language": "he",
         "lemma": "דָּבַק",
         "morph": "HVPi3mp",
@@ -58,7 +87,7 @@
           "existing": "lkd",
           "word": 0
         },
-        "gloss": "to capture",
+        "gloss": "they clasp themselves",
         "language": "he",
         "lemma": "לָכַד",
         "morph": "HVti3mp",
@@ -74,7 +103,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "and not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -90,7 +119,7 @@
           "existing": "prd",
           "word": 0
         },
-        "gloss": "to separate",
+        "gloss": "they do separate themselves",
         "language": "he",
         "lemma": "פָּרַד",
         "morph": "HVti3mp",

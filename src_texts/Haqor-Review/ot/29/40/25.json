@@ -1,6 +1,35 @@
 {
   "book": 29,
   "chapter": 40,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Will you draw out",
+        "position": 0
+      },
+      {
+        "gloss": "Leviathan",
+        "position": 1
+      },
+      {
+        "gloss": "with a hook",
+        "position": 2
+      },
+      {
+        "gloss": "Or with a rope",
+        "position": 3
+      },
+      {
+        "gloss": "will you tie",
+        "position": 4
+      },
+      {
+        "gloss": "its tongue",
+        "position": 5
+      }
+    ],
+    "translation": "[Will you draw out|0] [Leviathan|1] [with a hook|2]? [Or|3] [will you tie|4] [its tongue|5] [with a rope|3]?"
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "mxk",
           "word": 0
         },
-        "gloss": "to draw",
+        "gloss": "Will you draw out",
         "language": "he",
         "lemma": "מָשַׁךְ",
         "morph": "HVqi2ms",
@@ -26,7 +55,7 @@
           "existing": "lwh",
           "word": 4
         },
-        "gloss": "serpent",
+        "gloss": "Leviathan",
         "language": "he",
         "lemma": "לִוְיָתָן",
         "morph": "HNcmsa",
@@ -44,7 +73,7 @@
           },
           "word": 6
         },
-        "gloss": "hook",
+        "gloss": "with a hook",
         "language": "he",
         "lemma": "חַכָּה",
         "morph": "HR/Ncfsa",
@@ -60,7 +89,7 @@
           "existing": "7bl",
           "word": 2
         },
-        "gloss": "cord",
+        "gloss": "Or with a rope",
         "language": "he",
         "lemma": "חֶבֶל",
         "morph": "HC/R/Ncbsa",
@@ -76,7 +105,7 @@
           "existing": "xq3",
           "word": 0
         },
-        "gloss": "to sink",
+        "gloss": "will you tie",
         "language": "he",
         "lemma": "שָׁקַע",
         "morph": "HVhi2ms",
@@ -92,7 +121,7 @@
           "existing": "lxn",
           "word": 0
         },
-        "gloss": "tongue",
+        "gloss": "its tongue",
         "language": "he",
         "lemma": "לָשׁוֹן",
         "morph": "HNcbsc/Sp3ms",

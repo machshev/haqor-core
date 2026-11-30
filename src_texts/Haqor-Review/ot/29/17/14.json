@@ -1,6 +1,39 @@
 {
   "book": 29,
   "chapter": 17,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "to the pit",
+        "position": 0
+      },
+      {
+        "gloss": "if I call",
+        "position": 1
+      },
+      {
+        "gloss": "my father",
+        "position": 2
+      },
+      {
+        "gloss": "You are",
+        "position": 3
+      },
+      {
+        "gloss": "My mother",
+        "position": 4
+      },
+      {
+        "gloss": "or My sister",
+        "position": 5
+      },
+      {
+        "gloss": "to the worm",
+        "position": 6
+      }
+    ],
+    "translation": "[if I call|1] [to the pit|0], ‘[You are|3] [my father|2],’ [to the worm|6], ‘[My mother|4]’ [or|5] ‘[My sister|5],’"
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "x7t",
           "word": 2
         },
-        "gloss": "pit: grave",
+        "gloss": "to the pit",
         "language": "he",
         "lemma": "שַׁחַת",
         "morph": "HRd/Ncfsa",
@@ -26,7 +59,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "to call: call out",
+        "gloss": "if I call",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HVqp1cs",
@@ -42,7 +75,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father",
+        "gloss": "my father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp1cs",
@@ -58,7 +91,7 @@
           "existing": "2nt",
           "word": 0
         },
-        "gloss": "you(m.s.)",
+        "gloss": "You are",
         "language": "he",
         "lemma": "אַתָּה",
         "morph": "HPp2ms",
@@ -74,7 +107,7 @@
           "existing": "2mm",
           "word": 1
         },
-        "gloss": "mother",
+        "gloss": "My mother",
         "language": "he",
         "lemma": "אֵם",
         "morph": "HNcfsc/Sp1cs",
@@ -90,7 +123,7 @@
           "existing": "27h",
           "word": 1
         },
-        "gloss": "sister",
+        "gloss": "or My sister",
         "language": "he",
         "lemma": "אָחוֹת",
         "morph": "HC/Ncfsc/Sp1cs",
@@ -106,7 +139,7 @@
           "existing": "rmm",
           "word": 0
         },
-        "gloss": "worm",
+        "gloss": "to the worm",
         "language": "he",
         "lemma": "רִמָּה",
         "morph": "HRd/Ncfsa",
