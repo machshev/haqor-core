@@ -9354,12 +9354,7 @@ mod tests {
         assert_eq!(id("צצצ", "", ""), None);
         // Which words of the text the entry is for: the particle is, the name
         // Asher and "yesterday" (filed by BDB under אמר) are not.
-        assert!(
-            bible
-                .haqor_lexicon_keys("2xr")
-                .unwrap()
-                .contains("a.gk.aa")
-        );
+        assert!(bible.haqor_lexicon_keys("2xr").unwrap().contains("a.gk.aa"));
         let covers =
             |id: &str, surface: &str| bible.haqor_lexicon_covers_surface(id, surface).unwrap();
         assert_eq!(covers("2xr", "אֲשֶׁר"), Some(true));
