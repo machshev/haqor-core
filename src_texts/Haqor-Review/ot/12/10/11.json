@@ -1,6 +1,47 @@
 {
   "book": 12,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "not",
+        "position": 0
+      },
+      {
+        "gloss": "as",
+        "position": 1
+      },
+      {
+        "gloss": "I have done",
+        "position": 2
+      },
+      {
+        "gloss": "Samaria to",
+        "position": 3
+      },
+      {
+        "gloss": "and to its idols",
+        "position": 4
+      },
+      {
+        "gloss": "thus",
+        "position": 5
+      },
+      {
+        "gloss": "shall I do",
+        "position": 6
+      },
+      {
+        "gloss": "to Jerusalem",
+        "position": 7
+      },
+      {
+        "gloss": "to its idols and",
+        "position": 8
+      }
+    ],
+    "translation": "[as|1] [I have done|2] [to|7] [Samaria|3] [and|4] [to its idols|8], [shall I|6] [not|0] [do|6] [thus|5] [to|3] [Jerusalem|7] [and|8] [to its idols|4]?”"
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -26,7 +67,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "as which",
+        "gloss": "as",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HR/Tr",
@@ -42,7 +83,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to make: do",
+        "gloss": "I have done",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp1cs",
@@ -58,7 +99,7 @@
           "existing": "xomerwon",
           "word": 0
         },
-        "gloss": "Samaria",
+        "gloss": "Samaria to",
         "language": "he",
         "lemma": "שֹׁמְרוֹן",
         "morph": "HR/Np",
@@ -74,7 +115,7 @@
           "existing": "2ll",
           "word": 2
         },
-        "gloss": "idol",
+        "gloss": "and to its idols",
         "language": "he",
         "lemma": "אֱלִיל",
         "morph": "HC/R/Ncmpc/Sp3fs",
@@ -90,7 +131,7 @@
           "existing": "kwn",
           "word": 0
         },
-        "gloss": "so",
+        "gloss": "thus",
         "language": "he",
         "lemma": "כֵּן",
         "morph": "HTm",
@@ -106,7 +147,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to make: do",
+        "gloss": "shall I do",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqi1cs",
@@ -122,7 +163,7 @@
           "existing": "yrh",
           "word": 0
         },
-        "gloss": "Jerusalem",
+        "gloss": "to Jerusalem",
         "language": "he",
         "lemma": "יְרוּשָׁלַ͏ִם",
         "morph": "HR/Np",
@@ -138,7 +179,7 @@
           "existing": "39b",
           "word": 8
         },
-        "gloss": "idol",
+        "gloss": "to its idols and",
         "language": "he",
         "lemma": "עָצָב",
         "morph": "HC/R/Ncmpc/Sp3fs",

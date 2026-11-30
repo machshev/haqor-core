@@ -1,6 +1,75 @@
 {
   "book": 12,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In the year of",
+        "position": 0
+      },
+      {
+        "gloss": "the death of",
+        "position": 1
+      },
+      {
+        "gloss": "King",
+        "position": 2
+      },
+      {
+        "gloss": "Uzziah",
+        "position": 3
+      },
+      {
+        "gloss": "I saw",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "the Lord",
+        "position": 6
+      },
+      {
+        "gloss": "sitting",
+        "position": 7
+      },
+      {
+        "gloss": "on",
+        "position": 8
+      },
+      {
+        "gloss": "a throne",
+        "position": 9
+      },
+      {
+        "gloss": "high",
+        "position": 10
+      },
+      {
+        "gloss": "and lifted up",
+        "position": 11
+      },
+      {
+        "gloss": "and his hems",
+        "position": 12
+      },
+      {
+        "gloss": "were filling",
+        "position": 13
+      },
+      {
+        "gloss": "object",
+        "position": 14
+      },
+      {
+        "gloss": "the temple",
+        "position": 15
+      }
+    ],
+    "translation": "[In the year of|0] [the death of|1] [King|2] [Uzziah|3], [I saw|4] {([object|5])} [the Lord|6] [sitting|7] [on|8] [a throne|9], [high|10] [and lifted up|11], [and his hems|12] [were filling|13] {([object|14])} [the temple|15]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "year",
+        "gloss": "In the year of",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HR/Ncfsc",
@@ -26,7 +95,7 @@
           "existing": "mwt",
           "word": 1
         },
-        "gloss": "death",
+        "gloss": "the death of",
         "language": "he",
         "lemma": "מָוֶת",
         "morph": "HNcmsc",
@@ -42,7 +111,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "King",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -74,7 +143,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "to see: see",
+        "gloss": "I saw",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/Vqw1cs",
@@ -90,7 +159,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +175,7 @@
           "existing": "2dn",
           "word": 0
         },
-        "gloss": "lord",
+        "gloss": "the Lord",
         "language": "he",
         "lemma": "אָדוֹן",
         "morph": "HNcmpc/Sp1cs",
@@ -122,7 +191,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "to dwell",
+        "gloss": "sitting",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HVqrmsa",
@@ -138,7 +207,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "on",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -154,7 +223,7 @@
           "existing": "ks2",
           "word": 0
         },
-        "gloss": "throne",
+        "gloss": "a throne",
         "language": "he",
         "lemma": "כִּסֵּא",
         "morph": "HNcmsa",
@@ -170,7 +239,7 @@
           "existing": "rwm",
           "word": 0
         },
-        "gloss": "to exalt",
+        "gloss": "high",
         "language": "he",
         "lemma": "רוּם",
         "morph": "HVqrmsa",
@@ -186,7 +255,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "to lift: raise",
+        "gloss": "and lifted up",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HC/VNrmsa",
@@ -202,7 +271,7 @@
           "existing": "xwl",
           "word": 0
         },
-        "gloss": "hem",
+        "gloss": "and his hems",
         "language": "he",
         "lemma": "שׁוּל",
         "morph": "HC/Ncmpc/Sp3ms",
@@ -218,7 +287,7 @@
           "existing": "ml2",
           "word": 0
         },
-        "gloss": "to fill",
+        "gloss": "were filling",
         "language": "he",
         "lemma": "מָלֵא",
         "morph": "HVqrmpa",
@@ -234,7 +303,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -250,7 +319,7 @@
           "existing": "hykl",
           "word": 0
         },
-        "gloss": "temple",
+        "gloss": "the temple",
         "language": "he",
         "lemma": "הֵיכָל",
         "morph": "HTd/Ncmsa",

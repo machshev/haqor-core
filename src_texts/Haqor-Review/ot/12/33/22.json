@@ -1,6 +1,47 @@
 {
   "book": 12,
   "chapter": 33,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "is our judge",
+        "position": 2
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 3
+      },
+      {
+        "gloss": "is our lawgiver",
+        "position": 4
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 5
+      },
+      {
+        "gloss": "is our king",
+        "position": 6
+      },
+      {
+        "gloss": "He",
+        "position": 7
+      },
+      {
+        "gloss": "he will save us",
+        "position": 8
+      }
+    ],
+    "translation": "[For|0] [Yahweh|1] {[is|2]} [our judge|2]; [Yahweh|3] {[is|4]} [our lawgiver|4]; [Yahweh|5] {[is|6]} [our king|6]. [He|7], [he will save us|8]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +67,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -42,7 +83,7 @@
           "existing": "xp6",
           "word": 1
         },
-        "gloss": "to judge",
+        "gloss": "is our judge",
         "language": "he",
         "lemma": "שָׁפַט",
         "morph": "HVqrmsc/Sp1cp",
@@ -58,7 +99,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -74,7 +115,7 @@
           "existing": "7qq",
           "word": 2
         },
-        "gloss": "to decree",
+        "gloss": "is our lawgiver",
         "language": "he",
         "lemma": "חָקַק",
         "morph": "HVmrmsc/Sp1cp",
@@ -90,7 +131,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -106,7 +147,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "is our king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HNcmsc/Sp1cp",
@@ -122,7 +163,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he/she/it",
+        "gloss": "He",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -138,7 +179,7 @@
           "existing": "yx3",
           "word": 0
         },
-        "gloss": "to save",
+        "gloss": "he will save us",
         "language": "he",
         "lemma": "יָשַׁע",
         "morph": "HVhi3ms/Sp1cp",

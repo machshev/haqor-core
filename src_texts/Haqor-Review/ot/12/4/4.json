@@ -1,6 +1,75 @@
 {
   "book": 12,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "when",
+        "position": 0
+      },
+      {
+        "gloss": "has washed away",
+        "position": 1
+      },
+      {
+        "gloss": "the Lord",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "the filth of",
+        "position": 4
+      },
+      {
+        "gloss": "the daughters of",
+        "position": 5
+      },
+      {
+        "gloss": "Zion",
+        "position": 6
+      },
+      {
+        "gloss": "and",
+        "position": 7
+      },
+      {
+        "gloss": "the blood of",
+        "position": 8
+      },
+      {
+        "gloss": "Jerusalem",
+        "position": 9
+      },
+      {
+        "gloss": "has cleansed",
+        "position": 10
+      },
+      {
+        "gloss": "from its midst",
+        "position": 11
+      },
+      {
+        "gloss": "by a spirit of",
+        "position": 12
+      },
+      {
+        "gloss": "judgment",
+        "position": 13
+      },
+      {
+        "gloss": "and by a spirit of",
+        "position": 14
+      },
+      {
+        "gloss": "burning",
+        "position": 15
+      }
+    ],
+    "translation": "[when|0] [the Lord|2] [has washed away|1] {([object|3])} [the filth of|4] [the daughters of|5] [Zion|6] [and|7] [has cleansed|10] [the blood of|8] [Jerusalem|9] [from its midst|11] [by a spirit of|12] [judgment|13] [and by a spirit of|14] [burning|15]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "when",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -26,7 +95,7 @@
           "existing": "r79",
           "word": 0
         },
-        "gloss": "to wash: wash",
+        "gloss": "has washed away",
         "language": "he",
         "lemma": "רָחַץ",
         "morph": "HVqp3ms",
@@ -42,7 +111,7 @@
           "existing": "2dn",
           "word": 0
         },
-        "gloss": "lord",
+        "gloss": "the Lord",
         "language": "he",
         "lemma": "אָדוֹן",
         "morph": "HNcmpc/Sp1cs",
@@ -58,7 +127,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +143,7 @@
           "existing": "9w2",
           "word": 1
         },
-        "gloss": "filth",
+        "gloss": "the filth of",
         "language": "he",
         "lemma": "צֹאָה",
         "morph": "HNcfsc",
@@ -90,7 +159,7 @@
           "existing": "bnh",
           "word": 1
         },
-        "gloss": "daughter",
+        "gloss": "the daughters of",
         "language": "he",
         "lemma": "בַּת",
         "morph": "HNcfpc",
@@ -123,7 +192,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -139,7 +208,7 @@
           "existing": "dm",
           "word": 0
         },
-        "gloss": "blood",
+        "gloss": "the blood of",
         "language": "he",
         "lemma": "דָּם",
         "morph": "HNcmpc",
@@ -171,7 +240,7 @@
           "existing": "dw7",
           "word": 0
         },
-        "gloss": "to wash",
+        "gloss": "has cleansed",
         "language": "he",
         "lemma": "דּוּחַ",
         "morph": "HVhi3ms",
@@ -187,7 +256,7 @@
           "existing": "qrb",
           "word": 1
         },
-        "gloss": "entrails: among",
+        "gloss": "from its midst",
         "language": "he",
         "lemma": "קֶרֶב",
         "morph": "HR/Ncmsc/Sp3fs",
@@ -203,7 +272,7 @@
           "existing": "rw7",
           "word": 0
         },
-        "gloss": "spirit",
+        "gloss": "by a spirit of",
         "language": "he",
         "lemma": "רוּחַ",
         "morph": "HR/Ncbsc",
@@ -219,7 +288,7 @@
           "existing": "xp6",
           "word": 0
         },
-        "gloss": "justice: judgement",
+        "gloss": "judgment",
         "language": "he",
         "lemma": "מִשְׁפָּט",
         "morph": "HNcmsa",
@@ -235,7 +304,7 @@
           "existing": "rw7",
           "word": 0
         },
-        "gloss": "spirit",
+        "gloss": "and by a spirit of",
         "language": "he",
         "lemma": "רוּחַ",
         "morph": "HC/R/Ncbsc",
@@ -251,7 +320,7 @@
           "existing": "b3r",
           "word": 0
         },
-        "gloss": "to burn: burn",
+        "gloss": "burning",
         "language": "he",
         "lemma": "בָּעַר",
         "morph": "HVpa",

@@ -1,6 +1,71 @@
 {
   "book": 12,
   "chapter": 55,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "in joy",
+        "position": 1
+      },
+      {
+        "gloss": "you will go out",
+        "position": 2
+      },
+      {
+        "gloss": "and in peace",
+        "position": 3
+      },
+      {
+        "gloss": "you will be led",
+        "position": 4
+      },
+      {
+        "gloss": "The mountains",
+        "position": 5
+      },
+      {
+        "gloss": "and the hills",
+        "position": 6
+      },
+      {
+        "gloss": "will break out",
+        "position": 7
+      },
+      {
+        "gloss": "to your faces",
+        "position": 8
+      },
+      {
+        "gloss": "in singing",
+        "position": 9
+      },
+      {
+        "gloss": "and all of",
+        "position": 10
+      },
+      {
+        "gloss": "the trees of",
+        "position": 11
+      },
+      {
+        "gloss": "the field",
+        "position": 12
+      },
+      {
+        "gloss": "will clap",
+        "position": 13
+      },
+      {
+        "gloss": "the palm",
+        "position": 14
+      }
+    ],
+    "translation": "[For|0] [you will go out|2] [in joy|1], [and|3] [you will be led|4] [in peace|3]. [The mountains|5] [and the hills|6] [will break out|7] [to your faces|8] {[in|9]} [singing|9], [and all of|10] [the trees of|11] [the field|12] [will clap|13] [the palm|14]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +91,7 @@
           "existing": "cm7",
           "word": 1
         },
-        "gloss": "joy",
+        "gloss": "in joy",
         "language": "he",
         "lemma": "שִׂמְחָה",
         "morph": "HR/Ncfsa",
@@ -42,7 +107,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "to come out: come",
+        "gloss": "you will go out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HVqi2mp",
@@ -58,7 +123,7 @@
           "existing": "xlm",
           "word": 0
         },
-        "gloss": "peace",
+        "gloss": "and in peace",
         "language": "he",
         "lemma": "שָׁלוֹם",
         "morph": "HC/R/Ncmsa",
@@ -74,7 +139,7 @@
           "existing": "ybl",
           "word": 1
         },
-        "gloss": "to conduct",
+        "gloss": "you will be led",
         "language": "he",
         "lemma": "יָבַל",
         "morph": "HVHi2mp/Sn",
@@ -90,7 +155,7 @@
           "existing": "hrr",
           "word": 0
         },
-        "gloss": "mountain: mount",
+        "gloss": "The mountains",
         "language": "he",
         "lemma": "הַר",
         "morph": "HTd/Ncmpa",
@@ -106,7 +171,7 @@
           "existing": "gb3",
           "word": 0
         },
-        "gloss": "hill",
+        "gloss": "and the hills",
         "language": "he",
         "lemma": "גִּבְעָה",
         "morph": "HC/Td/Ncfpa",
@@ -122,7 +187,7 @@
           "existing": "p97",
           "word": 0
         },
-        "gloss": "to break out",
+        "gloss": "will break out",
         "language": "he",
         "lemma": "פָּצַח",
         "morph": "HVqi3mp",
@@ -138,7 +203,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "face: before",
+        "gloss": "to your faces",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc/Sp2mp",
@@ -154,7 +219,7 @@
           "existing": "rnn",
           "word": 1
         },
-        "gloss": "cry",
+        "gloss": "in singing",
         "language": "he",
         "lemma": "רִנָּה",
         "morph": "HNcfsa",
@@ -170,7 +235,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "and all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/Ncmsc",
@@ -186,7 +251,7 @@
           "existing": "39h",
           "word": 0
         },
-        "gloss": "tree",
+        "gloss": "the trees of",
         "language": "he",
         "lemma": "עֵץ",
         "morph": "HNcmpc",
@@ -202,7 +267,7 @@
           "existing": "cdh",
           "word": 0
         },
-        "gloss": "land: country",
+        "gloss": "the field",
         "language": "he",
         "lemma": "שָׂדֶה",
         "morph": "HTd/Ncmsa",
@@ -218,7 +283,7 @@
           "existing": "m7h",
           "word": 3
         },
-        "gloss": "to clap",
+        "gloss": "will clap",
         "language": "he",
         "lemma": "מָחָא",
         "morph": "HVqi3mp",
@@ -234,7 +299,7 @@
           "existing": "kpp",
           "word": 0
         },
-        "gloss": "palm",
+        "gloss": "the palm",
         "language": "he",
         "lemma": "כַּף",
         "morph": "HNcfsa",

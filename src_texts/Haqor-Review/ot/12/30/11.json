@@ -1,6 +1,55 @@
 {
   "book": 12,
   "chapter": 30,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Turn aside",
+        "position": 0
+      },
+      {
+        "gloss": "from",
+        "position": 1
+      },
+      {
+        "gloss": "the way",
+        "position": 2
+      },
+      {
+        "gloss": "turn away",
+        "position": 3
+      },
+      {
+        "gloss": "from",
+        "position": 4
+      },
+      {
+        "gloss": "the path",
+        "position": 5
+      },
+      {
+        "gloss": "Make cease",
+        "position": 6
+      },
+      {
+        "gloss": "from our faces",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "the Holy One of",
+        "position": 9
+      },
+      {
+        "gloss": "Israel",
+        "position": 10
+      }
+    ],
+    "translation": "[Turn aside|0] [from|1] [the way|2]; [turn away|3] [from|4] [the path|5]. [Make|6] {([object|8])} [the Holy|9] {[One|9]} [of|9] [Israel|10] [cease|6] [from our faces|7].”"
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "swr",
           "word": 0
         },
-        "gloss": "to turn aside: depart",
+        "gloss": "Turn aside",
         "language": "he",
         "lemma": "סוּר",
         "morph": "HVqv2mp",
@@ -42,7 +91,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "way: journey",
+        "gloss": "the way",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HNcbsa",
@@ -58,7 +107,7 @@
           "existing": "n6h",
           "word": 1
         },
-        "gloss": "to stretch",
+        "gloss": "turn away",
         "language": "he",
         "lemma": "נָטָה",
         "morph": "HVhv2mp",
@@ -90,7 +139,7 @@
           "existing": "2r7",
           "word": 0
         },
-        "gloss": "way",
+        "gloss": "the path",
         "language": "he",
         "lemma": "אֹרַח",
         "morph": "HNcbsa",
@@ -106,7 +155,7 @@
           "existing": "xbt",
           "word": 1
         },
-        "gloss": "to cease",
+        "gloss": "Make cease",
         "language": "he",
         "lemma": "שָׁבַת",
         "morph": "HVhv2mp",
@@ -122,7 +171,7 @@
           "existing": "pnh",
           "word": 2
         },
-        "gloss": "face: before",
+        "gloss": "from our faces",
         "language": "he",
         "lemma": "מִפְּנֵי",
         "morph": "HR/Ncbpc/Sp1cp",
@@ -138,7 +187,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +203,7 @@
           "existing": "qdx",
           "word": 2
         },
-        "gloss": "holy",
+        "gloss": "the Holy One of",
         "language": "he",
         "lemma": "קָדוֹשׁ",
         "morph": "HAamsc",

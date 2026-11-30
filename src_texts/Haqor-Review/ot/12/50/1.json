@@ -1,6 +1,103 @@
 {
   "book": 12,
   "chapter": 50,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Thus",
+        "position": 0
+      },
+      {
+        "gloss": "says",
+        "position": 1
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "Where",
+        "position": 3
+      },
+      {
+        "gloss": "is this",
+        "position": 4
+      },
+      {
+        "gloss": "the writing of",
+        "position": 5
+      },
+      {
+        "gloss": "divorce of",
+        "position": 6
+      },
+      {
+        "gloss": "your mother",
+        "position": 7
+      },
+      {
+        "gloss": "whom",
+        "position": 8
+      },
+      {
+        "gloss": "I sent her away",
+        "position": 9
+      },
+      {
+        "gloss": "Or",
+        "position": 10
+      },
+      {
+        "gloss": "who is it",
+        "position": 11
+      },
+      {
+        "gloss": "among my creditors",
+        "position": 12
+      },
+      {
+        "gloss": "whom",
+        "position": 13
+      },
+      {
+        "gloss": "I sold",
+        "position": 14
+      },
+      {
+        "gloss": "you",
+        "position": 15
+      },
+      {
+        "gloss": "to",
+        "position": 16
+      },
+      {
+        "gloss": "Behold",
+        "position": 17
+      },
+      {
+        "gloss": "because of your iniquities",
+        "position": 18
+      },
+      {
+        "gloss": "you were sold",
+        "position": 19
+      },
+      {
+        "gloss": "and because of your transgressions",
+        "position": 20
+      },
+      {
+        "gloss": "was sent away",
+        "position": 21
+      },
+      {
+        "gloss": "your mother",
+        "position": 22
+      }
+    ],
+    "translation": "[Thus|0] [says|1] [Yahweh|2], “[Where|3] [is this|4], [the writing of|5] [divorce of|6] [your mother|7], [whom|8] [I sent her away|9]? [Or|10] [who|11] {[is it|11]} [among my creditors|12] [to|16] [whom|13] [I sold|14] [you|15]? [Behold|17], [you were sold|19] [because of your iniquities|18], [and|20] [your mother|22] [was sent away|21] [because of your transgressions|20]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "kh",
           "word": 0
         },
-        "gloss": "thus",
+        "gloss": "Thus",
         "language": "he",
         "lemma": "כֹּה",
         "morph": "HD",
@@ -26,7 +123,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "says",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -42,7 +139,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -58,7 +155,7 @@
           "existing": "2y",
           "word": 2
         },
-        "gloss": "where?",
+        "gloss": "Where",
         "language": "he",
         "lemma": "אַי",
         "morph": "HTi",
@@ -74,7 +171,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "is this",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HPdxms",
@@ -90,7 +187,7 @@
           "existing": "spr",
           "word": 0
         },
-        "gloss": "scroll: document",
+        "gloss": "the writing of",
         "language": "he",
         "lemma": "סֵפֶר",
         "morph": "HNcmsc",
@@ -106,7 +203,7 @@
           "existing": "krt",
           "word": 1
         },
-        "gloss": "divorce",
+        "gloss": "divorce of",
         "language": "he",
         "lemma": "כְּרִיתוּת",
         "morph": "HNcfsc",
@@ -122,7 +219,7 @@
           "existing": "2mm",
           "word": 1
         },
-        "gloss": "mother",
+        "gloss": "your mother",
         "language": "he",
         "lemma": "אֵם",
         "morph": "HNcfsc/Sp2mp",
@@ -138,7 +235,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "whom",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -154,7 +251,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "to send: divorce",
+        "gloss": "I sent her away",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HVpp1cs/Sp3fs",
@@ -170,7 +267,7 @@
           "existing": "2w",
           "word": 0
         },
-        "gloss": "or",
+        "gloss": "Or",
         "language": "he",
         "lemma": "אוֹ",
         "morph": "HC",
@@ -186,7 +283,7 @@
           "existing": "my",
           "word": 0
         },
-        "gloss": "who?",
+        "gloss": "who is it",
         "language": "he",
         "lemma": "מִי",
         "morph": "HTi",
@@ -202,7 +299,7 @@
           "existing": "nxh",
           "word": 0
         },
-        "gloss": "to lend",
+        "gloss": "among my creditors",
         "language": "he",
         "lemma": "נָשָׁה",
         "morph": "HR/Vqrmpc/Sp1cs",
@@ -218,7 +315,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "whom",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -234,7 +331,7 @@
           "existing": "mkr",
           "word": 0
         },
-        "gloss": "to sell",
+        "gloss": "I sold",
         "language": "he",
         "lemma": "מָכַר",
         "morph": "HVqp1cs",
@@ -250,7 +347,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2mp",
@@ -266,7 +363,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "him",
+        "gloss": "to",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -282,7 +379,7 @@
           "existing": "hnh",
           "word": 1
         },
-        "gloss": "look!",
+        "gloss": "Behold",
         "language": "he",
         "lemma": "הֵן",
         "morph": "HTm",
@@ -298,7 +395,7 @@
           "existing": "3wh",
           "word": 0
         },
-        "gloss": "iniquity",
+        "gloss": "because of your iniquities",
         "language": "he",
         "lemma": "עָוֺן",
         "morph": "HR/Ncbpc/Sp2mp",
@@ -314,7 +411,7 @@
           "existing": "mkr",
           "word": 0
         },
-        "gloss": "to sell",
+        "gloss": "you were sold",
         "language": "he",
         "lemma": "מָכַר",
         "morph": "HVNp2mp",
@@ -330,7 +427,7 @@
           "existing": "px3",
           "word": 0
         },
-        "gloss": "transgression",
+        "gloss": "and because of your transgressions",
         "language": "he",
         "lemma": "פֶּשַׁע",
         "morph": "HC/R/Ncmpc/Sp2mp",
@@ -346,7 +443,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "to send: divorce",
+        "gloss": "was sent away",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HVPp3fs",
@@ -362,7 +459,7 @@
           "existing": "2mm",
           "word": 1
         },
-        "gloss": "mother",
+        "gloss": "your mother",
         "language": "he",
         "lemma": "אֵם",
         "morph": "HNcfsc/Sp2mp",

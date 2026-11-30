@@ -1,6 +1,63 @@
 {
   "book": 12,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "What",
+        "position": 0
+      },
+      {
+        "gloss": "is there to do",
+        "position": 1
+      },
+      {
+        "gloss": "more",
+        "position": 2
+      },
+      {
+        "gloss": "for my vineyard",
+        "position": 3
+      },
+      {
+        "gloss": "that not",
+        "position": 4
+      },
+      {
+        "gloss": "I have done",
+        "position": 5
+      },
+      {
+        "gloss": "in it",
+        "position": 6
+      },
+      {
+        "gloss": "Why",
+        "position": 7
+      },
+      {
+        "gloss": "did I wait",
+        "position": 8
+      },
+      {
+        "gloss": "for it to produce",
+        "position": 9
+      },
+      {
+        "gloss": "grapes",
+        "position": 10
+      },
+      {
+        "gloss": "but it produced",
+        "position": 11
+      },
+      {
+        "gloss": "wild grapes",
+        "position": 12
+      }
+    ],
+    "translation": "[What|0] [more|2] {[is there|1]} [to do|1] [for my vineyard|3] [that|4] [I have|5] [not|4] [done|5] [in it|6]? [Why|7] [did I wait|8] [for|9] {[it|9]} [to produce|9] [grapes|10], [but it produced|11] [wild grapes|12]?"
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "what?",
+        "gloss": "What",
         "language": "he",
         "lemma": "מָה",
         "morph": "HTi",
@@ -26,7 +83,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to make: do",
+        "gloss": "is there to do",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HR/Vqc",
@@ -42,7 +99,7 @@
           "existing": "3wd",
           "word": 0
         },
-        "gloss": "still",
+        "gloss": "more",
         "language": "he",
         "lemma": "עוֹד",
         "morph": "HD",
@@ -58,7 +115,7 @@
           "existing": "krm",
           "word": 0
         },
-        "gloss": "vineyard",
+        "gloss": "for my vineyard",
         "language": "he",
         "lemma": "כֶּרֶם",
         "morph": "HR/Ncbsc/Sp1cs",
@@ -74,7 +131,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "that not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -90,7 +147,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to make: do",
+        "gloss": "I have done",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp1cs",
@@ -106,7 +163,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "him",
+        "gloss": "in it",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3ms",
@@ -122,7 +179,7 @@
           "existing": "yd3",
           "word": 2
         },
-        "gloss": "why?",
+        "gloss": "Why",
         "language": "he",
         "lemma": "מַדּוּעַ",
         "morph": "HTi",
@@ -138,7 +195,7 @@
           "existing": "qwh",
           "word": 0
         },
-        "gloss": "to await",
+        "gloss": "did I wait",
         "language": "he",
         "lemma": "קָוָה",
         "morph": "HVpp1cs",
@@ -154,7 +211,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to make",
+        "gloss": "for it to produce",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HR/Vqc",
@@ -170,7 +227,7 @@
           "existing": "3nb",
           "word": 0
         },
-        "gloss": "grape",
+        "gloss": "grapes",
         "language": "he",
         "lemma": "עֵנָב",
         "morph": "HNcmpa",
@@ -186,7 +243,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to make",
+        "gloss": "but it produced",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqw3ms",
@@ -202,7 +259,7 @@
           "existing": "b2x",
           "word": 3
         },
-        "gloss": "sour grapes",
+        "gloss": "wild grapes",
         "language": "he",
         "lemma": "בְּאֻשִׁים",
         "morph": "HNcmpa",

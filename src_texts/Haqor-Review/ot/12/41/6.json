@@ -1,6 +1,39 @@
 {
   "book": 12,
   "chapter": 41,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "A man",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "his neighbor",
+        "position": 2
+      },
+      {
+        "gloss": "helps",
+        "position": 3
+      },
+      {
+        "gloss": "and to his brother",
+        "position": 4
+      },
+      {
+        "gloss": "he says",
+        "position": 5
+      },
+      {
+        "gloss": "Be strong",
+        "position": 6
+      }
+    ],
+    "translation": "[A man|0] [helps|3] {([object|1])} [his neighbor|2], [and|4] [he says|5] [to his brother|4], “[Be strong|6].”"
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "man: anyone",
+        "gloss": "A man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -26,7 +59,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +75,7 @@
           "existing": "r3h",
           "word": 1
         },
-        "gloss": "neighbor",
+        "gloss": "his neighbor",
         "language": "he",
         "lemma": "רֵעַ",
         "morph": "HNcmsc/Sp3ms",
@@ -58,7 +91,7 @@
           "existing": "3zr",
           "word": 0
         },
-        "gloss": "to help",
+        "gloss": "helps",
         "language": "he",
         "lemma": "עָזַר",
         "morph": "HVqi3mp",
@@ -74,7 +107,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "brother: male-sibling",
+        "gloss": "and to his brother",
         "language": "he",
         "lemma": "אָח",
         "morph": "HC/R/Ncmsc/Sp3ms",
@@ -90,7 +123,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "he says",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqi3ms",
@@ -106,7 +139,7 @@
           "existing": "7zq",
           "word": 0
         },
-        "gloss": "to strengthen: strengthen",
+        "gloss": "Be strong",
         "language": "he",
         "lemma": "חָזַק",
         "morph": "HVqv2ms",

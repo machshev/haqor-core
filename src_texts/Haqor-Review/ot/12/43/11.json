@@ -1,6 +1,35 @@
 {
   "book": 12,
   "chapter": 43,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "I",
+        "position": 0
+      },
+      {
+        "gloss": "I",
+        "position": 1
+      },
+      {
+        "gloss": "am Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "and there is no",
+        "position": 3
+      },
+      {
+        "gloss": "except me",
+        "position": 4
+      },
+      {
+        "gloss": "savior",
+        "position": 5
+      }
+    ],
+    "translation": "[I|1], [I|0] {[am|2]} [Yahweh|2], [and there is no|3] [savior|5] [except me|4]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -42,7 +71,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "am Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -58,7 +87,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "nothing",
+        "gloss": "and there is no",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HC/Tn",
@@ -74,7 +103,7 @@
           "existing": "blh",
           "word": 4
         },
-        "gloss": "beside",
+        "gloss": "except me",
         "language": "he",
         "lemma": "בִּלְעֲדֵי",
         "morph": "HR/R/Sp1cs",
@@ -90,7 +119,7 @@
           "existing": "yx3",
           "word": 0
         },
-        "gloss": "to save",
+        "gloss": "savior",
         "language": "he",
         "lemma": "יָשַׁע",
         "morph": "HVhrmsa",

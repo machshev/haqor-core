@@ -1,6 +1,59 @@
 {
   "book": 12,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "knows",
+        "position": 0
+      },
+      {
+        "gloss": "An ox",
+        "position": 1
+      },
+      {
+        "gloss": "its owner",
+        "position": 2
+      },
+      {
+        "gloss": "and a donkey",
+        "position": 3
+      },
+      {
+        "gloss": "the manger of",
+        "position": 4
+      },
+      {
+        "gloss": "its master",
+        "position": 5
+      },
+      {
+        "gloss": "Israel",
+        "position": 6
+      },
+      {
+        "gloss": "not",
+        "position": 7
+      },
+      {
+        "gloss": "does know",
+        "position": 8
+      },
+      {
+        "gloss": "my people",
+        "position": 9
+      },
+      {
+        "gloss": "not",
+        "position": 10
+      },
+      {
+        "gloss": "do understand",
+        "position": 11
+      }
+    ],
+    "translation": "[An ox|1] [knows|0] [its owner|2] [and a donkey|3], [the manger of|4] [its master|5]; [Israel|6] [does|8] [not|7] [know|8], [my people|9] [do|11] [not|10] [understand|11].”"
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "to know",
+        "gloss": "knows",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVqp3ms",
@@ -26,7 +79,7 @@
           "existing": "xwr",
           "word": 3
         },
-        "gloss": "cattle",
+        "gloss": "An ox",
         "language": "he",
         "lemma": "שׁוֹר",
         "morph": "HNcmsa",
@@ -42,7 +95,7 @@
           "existing": "qnh",
           "word": 0
         },
-        "gloss": "to buy",
+        "gloss": "its owner",
         "language": "he",
         "lemma": "קָנָה",
         "morph": "HVqrmsc/Sp3ms",
@@ -58,7 +111,7 @@
           "existing": "7mr",
           "word": 0
         },
-        "gloss": "donkey",
+        "gloss": "and a donkey",
         "language": "he",
         "lemma": "חֲמוֹר",
         "morph": "HC/Ncbsa",
@@ -74,7 +127,7 @@
           "existing": "2bs",
           "word": 1
         },
-        "gloss": "crib",
+        "gloss": "the manger of",
         "language": "he",
         "lemma": "אֵבוּס",
         "morph": "HNcmsc",
@@ -90,7 +143,7 @@
           "existing": "b3l",
           "word": 0
         },
-        "gloss": "master",
+        "gloss": "its master",
         "language": "he",
         "lemma": "בַּעַל",
         "morph": "HNcmpc/Sp3ms",
@@ -138,7 +191,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "to know",
+        "gloss": "does know",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVqp3ms",
@@ -154,7 +207,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people",
+        "gloss": "my people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsc/Sp1cs",
@@ -186,7 +239,7 @@
           "existing": "byn",
           "word": 1
         },
-        "gloss": "to understand",
+        "gloss": "do understand",
         "language": "he",
         "lemma": "בִּין",
         "morph": "HVrp3ms",

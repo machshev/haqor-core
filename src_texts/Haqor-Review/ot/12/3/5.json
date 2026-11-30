@@ -1,6 +1,55 @@
 {
   "book": 12,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And will be oppressed",
+        "position": 0
+      },
+      {
+        "gloss": "the people",
+        "position": 1
+      },
+      {
+        "gloss": "a man",
+        "position": 2
+      },
+      {
+        "gloss": "by a man",
+        "position": 3
+      },
+      {
+        "gloss": "and a man",
+        "position": 4
+      },
+      {
+        "gloss": "by his neighbor",
+        "position": 5
+      },
+      {
+        "gloss": "will act insolently",
+        "position": 6
+      },
+      {
+        "gloss": "The youth",
+        "position": 7
+      },
+      {
+        "gloss": "against the elderly",
+        "position": 8
+      },
+      {
+        "gloss": "and the despised",
+        "position": 9
+      },
+      {
+        "gloss": "against the honored",
+        "position": 10
+      }
+    ],
+    "translation": "[And|0] [the people|1] [will be oppressed|0], [a man|2] [by a man|3] [and a man|4] [by his neighbor|5]. [The youth|7] [will act insolently|6] [against the elderly|8], [and the despised|9] [against the honored|10]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "ngc",
           "word": 0
         },
-        "gloss": "to oppress",
+        "gloss": "And will be oppressed",
         "language": "he",
         "lemma": "נָגַשׂ",
         "morph": "HC/VNq3ms",
@@ -26,7 +75,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people",
+        "gloss": "the people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HTd/Ncmsa",
@@ -42,7 +91,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "man: anyone",
+        "gloss": "a man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -58,7 +107,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "man",
+        "gloss": "by a man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HR/Ncmsa",
@@ -74,7 +123,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "man: anyone",
+        "gloss": "and a man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HC/Ncmsa",
@@ -90,7 +139,7 @@
           "existing": "r3h",
           "word": 1
         },
-        "gloss": "neighbor",
+        "gloss": "by his neighbor",
         "language": "he",
         "lemma": "רֵעַ",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -106,7 +155,7 @@
           "existing": "rhb",
           "word": 1
         },
-        "gloss": "to be assertive",
+        "gloss": "will act insolently",
         "language": "he",
         "lemma": "רָהַב",
         "morph": "HVqi3mp",
@@ -122,7 +171,7 @@
           "existing": "n3r",
           "word": 0
         },
-        "gloss": "youth",
+        "gloss": "The youth",
         "language": "he",
         "lemma": "נַעַר",
         "morph": "HTd/Ncmsa",
@@ -138,7 +187,7 @@
           "existing": "zqn",
           "word": 0
         },
-        "gloss": "old: elder",
+        "gloss": "against the elderly",
         "language": "he",
         "lemma": "זָקֵן",
         "morph": "HRd/Aamsa",
@@ -154,7 +203,7 @@
           "existing": "qlh",
           "word": 1
         },
-        "gloss": "to dishonor",
+        "gloss": "and the despised",
         "language": "he",
         "lemma": "קָלָה",
         "morph": "HC/Td/VNrmsa",
@@ -170,7 +219,7 @@
           "existing": "kbd",
           "word": 1
         },
-        "gloss": "to honor: honour",
+        "gloss": "against the honored",
         "language": "he",
         "lemma": "כָּבֵד",
         "morph": "HRd/VNsmsa",

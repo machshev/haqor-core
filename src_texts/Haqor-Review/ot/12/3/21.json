@@ -1,6 +1,23 @@
 {
   "book": 12,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "the signet rings",
+        "position": 0
+      },
+      {
+        "gloss": "and the rings of",
+        "position": 1
+      },
+      {
+        "gloss": "the nose",
+        "position": 2
+      }
+    ],
+    "translation": "[the signet rings|0] [and the rings of|1] [the nose|2],"
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +27,7 @@
           "existing": "6b3",
           "word": 1
         },
-        "gloss": "ring",
+        "gloss": "the signet rings",
         "language": "he",
         "lemma": "טַבַּעַת",
         "morph": "HTd/Ncfpa",
@@ -26,7 +43,7 @@
           "existing": "nzm",
           "word": 0
         },
-        "gloss": "ring",
+        "gloss": "and the rings of",
         "language": "he",
         "lemma": "נֶזֶם",
         "morph": "HC/Ncmpc",
@@ -42,7 +59,7 @@
           "existing": "2np",
           "word": 0
         },
-        "gloss": "face: nose",
+        "gloss": "the nose",
         "language": "he",
         "lemma": "אַף",
         "morph": "HTd/Ncmsa",

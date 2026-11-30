@@ -1,6 +1,55 @@
 {
   "book": 12,
   "chapter": 64,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And now",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "our Father",
+        "position": 2
+      },
+      {
+        "gloss": "you are",
+        "position": 3
+      },
+      {
+        "gloss": "We",
+        "position": 4
+      },
+      {
+        "gloss": "are the clay",
+        "position": 5
+      },
+      {
+        "gloss": "and you",
+        "position": 6
+      },
+      {
+        "gloss": "are our potter",
+        "position": 7
+      },
+      {
+        "gloss": "and are the work of",
+        "position": 8
+      },
+      {
+        "gloss": "your hand",
+        "position": 9
+      },
+      {
+        "gloss": "all of us",
+        "position": 10
+      }
+    ],
+    "translation": "[And now|0], [Yahweh|1], [you|3] {[are|3]} [our Father|2]. [We|4] {[are|5]} [the clay|5], [and you|6] {[are|7]} [our potter|7], [and|8] [all of us|10] {[are|8]} [the work of|8] [your hand|9]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "3nh",
           "word": 0
         },
-        "gloss": "now",
+        "gloss": "And now",
         "language": "he",
         "lemma": "עַתָּה",
         "morph": "HC/D",
@@ -26,7 +75,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -42,7 +91,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father",
+        "gloss": "our Father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp1cp",
@@ -58,7 +107,7 @@
           "existing": "2nt",
           "word": 0
         },
-        "gloss": "you(m.s.)",
+        "gloss": "you are",
         "language": "he",
         "lemma": "אַתָּה",
         "morph": "HPp2ms",
@@ -74,7 +123,7 @@
           "existing": "2ny",
           "word": 2
         },
-        "gloss": "we",
+        "gloss": "We",
         "language": "he",
         "lemma": "אֲנַחְנוּ",
         "morph": "HPp1cp",
@@ -90,7 +139,7 @@
           "existing": "7mr",
           "word": 1
         },
-        "gloss": "clay",
+        "gloss": "are the clay",
         "language": "he",
         "lemma": "חֹמֶר",
         "morph": "HTd/Ncmsa",
@@ -106,7 +155,7 @@
           "existing": "2nt",
           "word": 0
         },
-        "gloss": "you(m.s.)",
+        "gloss": "and you",
         "language": "he",
         "lemma": "אַתָּה",
         "morph": "HC/Pp2ms",
@@ -122,7 +171,7 @@
           "existing": "y9r",
           "word": 0
         },
-        "gloss": "to form: potter",
+        "gloss": "are our potter",
         "language": "he",
         "lemma": "יָצַר",
         "morph": "HVqrmsc/Sp1cp",
@@ -138,7 +187,7 @@
           "existing": "3ch",
           "word": 1
         },
-        "gloss": "deed: work",
+        "gloss": "and are the work of",
         "language": "he",
         "lemma": "מַעֲשֶׂה",
         "morph": "HC/Ncmsc",
@@ -154,7 +203,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand",
+        "gloss": "your hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp2ms",
@@ -170,7 +219,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of us",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc/Sp1cp",

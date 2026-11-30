@@ -1,6 +1,35 @@
 {
   "book": 12,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "he says",
+        "position": 1
+      },
+      {
+        "gloss": "Are not",
+        "position": 2
+      },
+      {
+        "gloss": "my commanders",
+        "position": 3
+      },
+      {
+        "gloss": "all",
+        "position": 4
+      },
+      {
+        "gloss": "kings",
+        "position": 5
+      }
+    ],
+    "translation": "[For|0] [he says|1], “{[Are|2]} [not|2] [my commanders|3] [all|4] [kings|5]?"
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +55,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "he says",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqi3ms",
@@ -42,7 +71,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "Are not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTi/Tn",
@@ -58,7 +87,7 @@
           "existing": "crh",
           "word": 0
         },
-        "gloss": "ruler",
+        "gloss": "my commanders",
         "language": "he",
         "lemma": "שַׂר",
         "morph": "HNcmpc/Sp1cs",
@@ -74,7 +103,7 @@
           "existing": "y7d",
           "word": 0
         },
-        "gloss": "together",
+        "gloss": "all",
         "language": "he",
         "lemma": "יַחְדָּו",
         "morph": "HD",
@@ -90,7 +119,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "kings",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HNcmpa",

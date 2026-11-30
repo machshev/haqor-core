@@ -1,6 +1,39 @@
 {
   "book": 12,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "warrior",
+        "position": 0
+      },
+      {
+        "gloss": "and man of",
+        "position": 1
+      },
+      {
+        "gloss": "war",
+        "position": 2
+      },
+      {
+        "gloss": "judge",
+        "position": 3
+      },
+      {
+        "gloss": "and prophet",
+        "position": 4
+      },
+      {
+        "gloss": "and diviner",
+        "position": 5
+      },
+      {
+        "gloss": "and elder",
+        "position": 6
+      }
+    ],
+    "translation": "[warrior|0] [and man of|1] [war|2], [judge|3] [and prophet|4] [and diviner|5] [and elder|6],"
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "gbr",
           "word": 0
         },
-        "gloss": "mighty man",
+        "gloss": "warrior",
         "language": "he",
         "lemma": "גִּבּוֹר",
         "morph": "HAamsa",
@@ -26,7 +59,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "man",
+        "gloss": "and man of",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HC/Ncmsc",
@@ -42,7 +75,7 @@
           "existing": "l7m",
           "word": 1
         },
-        "gloss": "battle",
+        "gloss": "war",
         "language": "he",
         "lemma": "מִלְחָמָה",
         "morph": "HNcfsa",
@@ -58,7 +91,7 @@
           "existing": "xp6",
           "word": 1
         },
-        "gloss": "to judge",
+        "gloss": "judge",
         "language": "he",
         "lemma": "שָׁפַט",
         "morph": "HVqrmsa",
@@ -74,7 +107,7 @@
           "existing": "nb2",
           "word": 0
         },
-        "gloss": "prophet",
+        "gloss": "and prophet",
         "language": "he",
         "lemma": "נָבִיא",
         "morph": "HC/Ncmsa",
@@ -90,7 +123,7 @@
           "existing": "qsm",
           "word": 0
         },
-        "gloss": "to divine",
+        "gloss": "and diviner",
         "language": "he",
         "lemma": "קָסַם",
         "morph": "HC/Vqrmsa",
@@ -106,7 +139,7 @@
           "existing": "zqn",
           "word": 0
         },
-        "gloss": "old: elder",
+        "gloss": "and elder",
         "language": "he",
         "lemma": "זָקֵן",
         "morph": "HC/Aamsa",

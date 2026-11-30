@@ -1,6 +1,63 @@
 {
   "book": 12,
   "chapter": 34,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "There",
+        "position": 0
+      },
+      {
+        "gloss": "will nest",
+        "position": 1
+      },
+      {
+        "gloss": "the great owl",
+        "position": 2
+      },
+      {
+        "gloss": "and lay",
+        "position": 3
+      },
+      {
+        "gloss": "and hatch",
+        "position": 4
+      },
+      {
+        "gloss": "and brood",
+        "position": 5
+      },
+      {
+        "gloss": "in its shade",
+        "position": 6
+      },
+      {
+        "gloss": "Indeed",
+        "position": 7
+      },
+      {
+        "gloss": "there",
+        "position": 8
+      },
+      {
+        "gloss": "will be gathered",
+        "position": 9
+      },
+      {
+        "gloss": "hawks",
+        "position": 10
+      },
+      {
+        "gloss": "each",
+        "position": 11
+      },
+      {
+        "gloss": "with its companion",
+        "position": 12
+      }
+    ],
+    "translation": "[There|0] [the great owl|2] [will nest|1] [and lay|3] [and hatch|4] [and brood|5] [in its shade|6]. [Indeed|7], [there|8] [hawks|10] [will be gathered|9], [each|11] {[with|12]} [its companion|12]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "xm",
           "word": 1
         },
-        "gloss": "there",
+        "gloss": "There",
         "language": "he",
         "lemma": "שָׁם",
         "morph": "HD/Sd",
@@ -26,7 +83,7 @@
           "existing": "qnn",
           "word": 1
         },
-        "gloss": "to make a nest",
+        "gloss": "will nest",
         "language": "he",
         "lemma": "קָנַן",
         "morph": "HVpp3fs",
@@ -44,7 +101,7 @@
           },
           "word": 0
         },
-        "gloss": "arrow snake",
+        "gloss": "the great owl",
         "language": "he",
         "lemma": "קִפּוֹז",
         "morph": "HNcfsa",
@@ -60,7 +117,7 @@
           "existing": "ml6",
           "word": 0
         },
-        "gloss": "to escape",
+        "gloss": "and lay",
         "language": "he",
         "lemma": "מָלַט",
         "morph": "HC/Vpw3fs",
@@ -76,7 +133,7 @@
           "existing": "bq3",
           "word": 0
         },
-        "gloss": "to break up/open",
+        "gloss": "and hatch",
         "language": "he",
         "lemma": "בָּקַע",
         "morph": "HC/Vqq3fs",
@@ -94,7 +151,7 @@
           },
           "word": 0
         },
-        "gloss": "to gather",
+        "gloss": "and brood",
         "language": "he",
         "lemma": "דָּגַר",
         "morph": "HC/Vqq3fs",
@@ -110,7 +167,7 @@
           "existing": "9ll",
           "word": 0
         },
-        "gloss": "shadow",
+        "gloss": "in its shade",
         "language": "he",
         "lemma": "צֵל",
         "morph": "HR/Ncmsc/Sp3fs",
@@ -126,7 +183,7 @@
           "existing": "2k",
           "word": 0
         },
-        "gloss": "surely",
+        "gloss": "Indeed",
         "language": "he",
         "lemma": "אַךְ",
         "morph": "HTa",
@@ -158,7 +215,7 @@
           "existing": "qb9",
           "word": 0
         },
-        "gloss": "to gather",
+        "gloss": "will be gathered",
         "language": "he",
         "lemma": "קָבַץ",
         "morph": "HVNp3cp",
@@ -174,7 +231,7 @@
           "existing": "d2h",
           "word": 2
         },
-        "gloss": "hawk",
+        "gloss": "hawks",
         "language": "he",
         "lemma": "דַּיָּה",
         "morph": "HNcfpa",
@@ -190,7 +247,7 @@
           "existing": "2nx",
           "word": 0
         },
-        "gloss": "woman: another",
+        "gloss": "each",
         "language": "he",
         "lemma": "אִשָּׁה",
         "morph": "HNcfsa",
@@ -206,7 +263,7 @@
           "existing": "r3h",
           "word": 7
         },
-        "gloss": "neighbor",
+        "gloss": "with its companion",
         "language": "he",
         "lemma": "רְעוּת",
         "morph": "HNcfsc/Sp3fs",

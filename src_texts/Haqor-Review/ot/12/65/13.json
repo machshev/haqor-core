@@ -1,6 +1,91 @@
 {
   "book": 12,
   "chapter": 65,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Therefore",
+        "position": 0
+      },
+      {
+        "gloss": "thus",
+        "position": 1
+      },
+      {
+        "gloss": "says",
+        "position": 2
+      },
+      {
+        "gloss": "the Lord",
+        "position": 3
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 4
+      },
+      {
+        "gloss": "Behold",
+        "position": 5
+      },
+      {
+        "gloss": "my servants",
+        "position": 6
+      },
+      {
+        "gloss": "will eat",
+        "position": 7
+      },
+      {
+        "gloss": "but you",
+        "position": 8
+      },
+      {
+        "gloss": "you will hunger",
+        "position": 9
+      },
+      {
+        "gloss": "Behold",
+        "position": 10
+      },
+      {
+        "gloss": "my servants",
+        "position": 11
+      },
+      {
+        "gloss": "will drink",
+        "position": 12
+      },
+      {
+        "gloss": "but you",
+        "position": 13
+      },
+      {
+        "gloss": "you will thirst",
+        "position": 14
+      },
+      {
+        "gloss": "Behold",
+        "position": 15
+      },
+      {
+        "gloss": "my servants",
+        "position": 16
+      },
+      {
+        "gloss": "will rejoice",
+        "position": 17
+      },
+      {
+        "gloss": "but you",
+        "position": 18
+      },
+      {
+        "gloss": "you will have shame",
+        "position": 19
+      }
+    ],
+    "translation": "[Therefore|0], [thus|1] [says|2] [the Lord|3] [Yahweh|4], “[Behold|5], [my servants|6] [will eat|7], [but you|8], [you will hunger|9]. [Behold|10], [my servants|16] [will drink|12], [but you|13], [you will thirst|14]. [Behold|15], [my servants|11] [will rejoice|17], [but you|18], [you will have shame|19]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "kwn",
           "word": 0
         },
-        "gloss": "so",
+        "gloss": "Therefore",
         "language": "he",
         "lemma": "כֵּן",
         "morph": "HR/D",
@@ -42,7 +127,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "says",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -58,7 +143,7 @@
           "existing": "2dn",
           "word": 0
         },
-        "gloss": "lord",
+        "gloss": "the Lord",
         "language": "he",
         "lemma": "אָדוֹן",
         "morph": "HNcmpc/Sp1cs",
@@ -74,7 +159,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "God",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -90,7 +175,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "behold",
+        "gloss": "Behold",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HTm",
@@ -106,7 +191,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "servant/slave",
+        "gloss": "my servants",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmpc/Sp1cs",
@@ -122,7 +207,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "to eat",
+        "gloss": "will eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi3mp",
@@ -138,7 +223,7 @@
           "existing": "2nt",
           "word": 1
         },
-        "gloss": "you(m.p.)",
+        "gloss": "but you",
         "language": "he",
         "lemma": "אַתֶּם",
         "morph": "HC/Pp2mp",
@@ -154,7 +239,7 @@
           "existing": "r3b",
           "word": 2
         },
-        "gloss": "be hungry",
+        "gloss": "you will hunger",
         "language": "he",
         "lemma": "רָעֵב",
         "morph": "HVqi2mp",
@@ -170,7 +255,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "behold",
+        "gloss": "Behold",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HTm",
@@ -186,7 +271,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "servant/slave",
+        "gloss": "my servants",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmpc/Sp1cs",
@@ -202,7 +287,7 @@
           "existing": "xth",
           "word": 0
         },
-        "gloss": "to drink",
+        "gloss": "will drink",
         "language": "he",
         "lemma": "שָׁתָה",
         "morph": "HVqi3mp",
@@ -218,7 +303,7 @@
           "existing": "2nt",
           "word": 1
         },
-        "gloss": "you(m.p.)",
+        "gloss": "but you",
         "language": "he",
         "lemma": "אַתֶּם",
         "morph": "HC/Pp2mp",
@@ -234,7 +319,7 @@
           "existing": "9m2",
           "word": 1
         },
-        "gloss": "to thirst",
+        "gloss": "you will thirst",
         "language": "he",
         "lemma": "צָמֵא",
         "morph": "HVqi2mp",
@@ -250,7 +335,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "behold",
+        "gloss": "Behold",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HTm",
@@ -266,7 +351,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "servant/slave",
+        "gloss": "my servants",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmpc/Sp1cs",
@@ -282,7 +367,7 @@
           "existing": "cm7",
           "word": 0
         },
-        "gloss": "to rejoice",
+        "gloss": "will rejoice",
         "language": "he",
         "lemma": "שָׂמַח",
         "morph": "HVqi3mp",
@@ -298,7 +383,7 @@
           "existing": "2nt",
           "word": 1
         },
-        "gloss": "you(m.p.)",
+        "gloss": "but you",
         "language": "he",
         "lemma": "אַתֶּם",
         "morph": "HC/Pp2mp",
@@ -314,7 +399,7 @@
           "existing": "bwx",
           "word": 0
         },
-        "gloss": "be ashamed",
+        "gloss": "you will have shame",
         "language": "he",
         "lemma": "בּוֹשׁ",
         "morph": "HVqi2mp",

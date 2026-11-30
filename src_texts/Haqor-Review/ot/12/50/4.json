@@ -1,6 +1,87 @@
 {
   "book": 12,
   "chapter": 50,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The Lord",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "has given",
+        "position": 2
+      },
+      {
+        "gloss": "to me",
+        "position": 3
+      },
+      {
+        "gloss": "a tongue of",
+        "position": 4
+      },
+      {
+        "gloss": "the learned",
+        "position": 5
+      },
+      {
+        "gloss": "to know",
+        "position": 6
+      },
+      {
+        "gloss": "to sustain",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "the weary",
+        "position": 9
+      },
+      {
+        "gloss": "with a word",
+        "position": 10
+      },
+      {
+        "gloss": "He awakens me",
+        "position": 11
+      },
+      {
+        "gloss": "in the morning",
+        "position": 12
+      },
+      {
+        "gloss": "in the morning",
+        "position": 13
+      },
+      {
+        "gloss": "he awakens",
+        "position": 14
+      },
+      {
+        "gloss": "for me",
+        "position": 15
+      },
+      {
+        "gloss": "an ear",
+        "position": 16
+      },
+      {
+        "gloss": "to hear",
+        "position": 17
+      },
+      {
+        "gloss": "like the learned",
+        "position": 18
+      }
+    ],
+    "translation": "[The Lord|0] [Yahweh|1] [has given|2] [to me|3] [a tongue of|4] [the learned|5], [to know|6] [to sustain|7] {([object|8])} [the weary|9] {[with|10]} [a word|10]. [He awakens|11] {[me|11]} [in the morning|12]; [in the morning|13] [he awakens|14] [for me|15] [an ear|16] [to hear|17] [like the learned|18]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "2dn",
           "word": 0
         },
-        "gloss": "lord",
+        "gloss": "The Lord",
         "language": "he",
         "lemma": "אָדוֹן",
         "morph": "HNcmpc/Sp1cs",
@@ -26,7 +107,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "God",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -42,7 +123,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "to give: give",
+        "gloss": "has given",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqp3ms",
@@ -58,7 +139,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "me",
+        "gloss": "to me",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp1cs",
@@ -74,7 +155,7 @@
           "existing": "lxn",
           "word": 0
         },
-        "gloss": "tongue",
+        "gloss": "a tongue of",
         "language": "he",
         "lemma": "לָשׁוֹן",
         "morph": "HNcbsc",
@@ -90,7 +171,7 @@
           "existing": "lmd",
           "word": 1
         },
-        "gloss": "disciple",
+        "gloss": "the learned",
         "language": "he",
         "lemma": "לִמּוּד",
         "morph": "HAampa",
@@ -124,7 +205,7 @@
           },
           "word": 1
         },
-        "gloss": "to help",
+        "gloss": "to sustain",
         "language": "he",
         "lemma": "עוּת",
         "morph": "HR/Vqc",
@@ -140,7 +221,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -156,7 +237,7 @@
           "existing": "y3p",
           "word": 1
         },
-        "gloss": "weary",
+        "gloss": "the weary",
         "language": "he",
         "lemma": "יָעֵף",
         "morph": "HAamsa",
@@ -172,7 +253,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "word",
+        "gloss": "with a word",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmsa",
@@ -188,7 +269,7 @@
           "existing": "3wr",
           "word": 0
         },
-        "gloss": "to rouse",
+        "gloss": "He awakens me",
         "language": "he",
         "lemma": "עוּר",
         "morph": "HVhi3ms",
@@ -204,7 +285,7 @@
           "existing": "bqr",
           "word": 0
         },
-        "gloss": "morning",
+        "gloss": "in the morning",
         "language": "he",
         "lemma": "בֹּקֶר",
         "morph": "HRd/Ncmsa",
@@ -220,7 +301,7 @@
           "existing": "bqr",
           "word": 0
         },
-        "gloss": "morning",
+        "gloss": "in the morning",
         "language": "he",
         "lemma": "בֹּקֶר",
         "morph": "HRd/Ncmsa",
@@ -236,7 +317,7 @@
           "existing": "3wr",
           "word": 0
         },
-        "gloss": "to rouse",
+        "gloss": "he awakens",
         "language": "he",
         "lemma": "עוּר",
         "morph": "HVhi3ms",
@@ -252,7 +333,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "me",
+        "gloss": "for me",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp1cs",
@@ -268,7 +349,7 @@
           "existing": "2zn",
           "word": 0
         },
-        "gloss": "ear",
+        "gloss": "an ear",
         "language": "he",
         "lemma": "אֹזֶן",
         "morph": "HNcfsa",
@@ -284,7 +365,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "to hear: hear",
+        "gloss": "to hear",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HR/Vqc",
@@ -300,7 +381,7 @@
           "existing": "lmd",
           "word": 1
         },
-        "gloss": "disciple",
+        "gloss": "like the learned",
         "language": "he",
         "lemma": "לִמּוּד",
         "morph": "HRd/Aampa",

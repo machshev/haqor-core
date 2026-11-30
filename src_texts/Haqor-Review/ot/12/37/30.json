@@ -1,6 +1,79 @@
 {
   "book": 12,
   "chapter": 37,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And this",
+        "position": 0
+      },
+      {
+        "gloss": "for you",
+        "position": 1
+      },
+      {
+        "gloss": "will be the sign",
+        "position": 2
+      },
+      {
+        "gloss": "you will eat",
+        "position": 3
+      },
+      {
+        "gloss": "This year",
+        "position": 4
+      },
+      {
+        "gloss": "wild grain",
+        "position": 5
+      },
+      {
+        "gloss": "and in the year",
+        "position": 6
+      },
+      {
+        "gloss": "second",
+        "position": 7
+      },
+      {
+        "gloss": "its offspring",
+        "position": 8
+      },
+      {
+        "gloss": "But in the year",
+        "position": 9
+      },
+      {
+        "gloss": "third",
+        "position": 10
+      },
+      {
+        "gloss": "sow",
+        "position": 11
+      },
+      {
+        "gloss": "and harvest",
+        "position": 12
+      },
+      {
+        "gloss": "and plant",
+        "position": 13
+      },
+      {
+        "gloss": "vineyards",
+        "position": 14
+      },
+      {
+        "gloss": "and eat",
+        "position": 15
+      },
+      {
+        "gloss": "their fruit",
+        "position": 16
+      }
+    ],
+    "translation": "[And this|0] {[will be|2]} [the sign|2] [for you|1]. [This year|4], [you will eat|3] [wild grain|5], [and in the|6] [second|7] [year|6], {[its|8]} [offspring|8]. [But in the|9] [third|10] [year|9], [sow|11] [and harvest|12], [and plant|13] [vineyards|14] [and eat|15] [their fruit|16]."
+  },
   "source": "ot",
   "verse": 30,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "And this",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HC/Pdxms",
@@ -26,7 +99,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "you",
+        "gloss": "for you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2ms",
@@ -42,7 +115,7 @@
           "existing": "2wh",
           "word": 0
         },
-        "gloss": "sign:  indicator",
+        "gloss": "will be the sign",
         "language": "he",
         "lemma": "אוֹת",
         "morph": "HTd/Ncbsa",
@@ -58,7 +131,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "to eat",
+        "gloss": "you will eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqa",
@@ -74,7 +147,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "year",
+        "gloss": "This year",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HTd/Ncfsa",
@@ -90,7 +163,7 @@
           "existing": "sp7",
           "word": 2
         },
-        "gloss": "aftergrowth",
+        "gloss": "wild grain",
         "language": "he",
         "lemma": "סָפִיחַ",
         "morph": "HNcmsa",
@@ -106,7 +179,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "year",
+        "gloss": "and in the year",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HC/Rd/Ncfsa",
@@ -138,7 +211,7 @@
           "existing": "s7yx",
           "word": 0
         },
-        "gloss": "offspring",
+        "gloss": "its offspring",
         "language": "he",
         "lemma": "סָחִישׁ",
         "morph": "HNcmsa",
@@ -154,7 +227,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "year",
+        "gloss": "But in the year",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HC/Rd/Ncfsa",
@@ -186,7 +259,7 @@
           "existing": "zr3",
           "word": 1
         },
-        "gloss": "to sow",
+        "gloss": "sow",
         "language": "he",
         "lemma": "זָרַע",
         "morph": "HVqv2mp",
@@ -202,7 +275,7 @@
           "existing": "q9r",
           "word": 1
         },
-        "gloss": "to reap",
+        "gloss": "and harvest",
         "language": "he",
         "lemma": "קָצַר",
         "morph": "HC/Vqv2mp",
@@ -218,7 +291,7 @@
           "existing": "n63",
           "word": 0
         },
-        "gloss": "to plant",
+        "gloss": "and plant",
         "language": "he",
         "lemma": "נָטַע",
         "morph": "HC/Vqv2mp",
@@ -234,7 +307,7 @@
           "existing": "krm",
           "word": 0
         },
-        "gloss": "vineyard",
+        "gloss": "vineyards",
         "language": "he",
         "lemma": "כֶּרֶם",
         "morph": "HNcbpa",
@@ -250,7 +323,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "to eat",
+        "gloss": "and eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HC/Vqv2mp",
@@ -266,7 +339,7 @@
           "existing": "prh",
           "word": 0
         },
-        "gloss": "fruit",
+        "gloss": "their fruit",
         "language": "he",
         "lemma": "פְּרִי",
         "morph": "HNcmsc/Sp3mp",

@@ -1,6 +1,35 @@
 {
   "book": 12,
   "chapter": 42,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Let them give",
+        "position": 0
+      },
+      {
+        "gloss": "to Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "glory",
+        "position": 2
+      },
+      {
+        "gloss": "and his praise",
+        "position": 3
+      },
+      {
+        "gloss": "in the coastlands",
+        "position": 4
+      },
+      {
+        "gloss": "let them declare",
+        "position": 5
+      }
+    ],
+    "translation": "[Let them give|0] [glory|2] [to Yahweh|1] [and|3] [let them declare|5] [his praise|3] [in the coastlands|4]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "cwm",
           "word": 0
         },
-        "gloss": "to set: put",
+        "gloss": "Let them give",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HVqi3mp",
@@ -26,7 +55,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "to Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HR/Np",
@@ -58,7 +87,7 @@
           "existing": "hll",
           "word": 1
         },
-        "gloss": "praise",
+        "gloss": "and his praise",
         "language": "he",
         "lemma": "תְּהִלָּה",
         "morph": "HC/Ncfsc/Sp3ms",
@@ -74,7 +103,7 @@
           "existing": "2y",
           "word": 0
         },
-        "gloss": "coastland",
+        "gloss": "in the coastlands",
         "language": "he",
         "lemma": "אִי",
         "morph": "HRd/Ncmpa",
@@ -90,7 +119,7 @@
           "existing": "ngd",
           "word": 0
         },
-        "gloss": "to tell",
+        "gloss": "let them declare",
         "language": "he",
         "lemma": "נָגַד",
         "morph": "HVhi3mp",

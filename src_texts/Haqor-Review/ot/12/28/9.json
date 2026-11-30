@@ -1,6 +1,59 @@
 {
   "book": 12,
   "chapter": 28,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "object",
+        "position": 0
+      },
+      {
+        "gloss": "Whom",
+        "position": 1
+      },
+      {
+        "gloss": "will he teach",
+        "position": 2
+      },
+      {
+        "gloss": "knowledge",
+        "position": 3
+      },
+      {
+        "gloss": "and",
+        "position": 4
+      },
+      {
+        "gloss": "whom",
+        "position": 5
+      },
+      {
+        "gloss": "will he make understand",
+        "position": 6
+      },
+      {
+        "gloss": "the report",
+        "position": 7
+      },
+      {
+        "gloss": "The ones weaned",
+        "position": 8
+      },
+      {
+        "gloss": "from milk",
+        "position": 9
+      },
+      {
+        "gloss": "the ones withdrawn",
+        "position": 10
+      },
+      {
+        "gloss": "from the breasts",
+        "position": 11
+      }
+    ],
+    "translation": "“{([object|0])} [Whom|1] [will he teach|2] [knowledge|3], [and|4] [whom|5] [will he make understand|6] [the report|7]? [The ones weaned|8] [from milk|9], [the ones withdrawn|10] [from the breasts|11]?"
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -26,7 +79,7 @@
           "existing": "my",
           "word": 0
         },
-        "gloss": "who?",
+        "gloss": "Whom",
         "language": "he",
         "lemma": "מִי",
         "morph": "HTi",
@@ -42,7 +95,7 @@
           "existing": "yrh",
           "word": 2
         },
-        "gloss": "to show",
+        "gloss": "will he teach",
         "language": "he",
         "lemma": "יָרָה",
         "morph": "HVhi3ms",
@@ -74,7 +127,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -90,7 +143,7 @@
           "existing": "my",
           "word": 0
         },
-        "gloss": "who?",
+        "gloss": "whom",
         "language": "he",
         "lemma": "מִי",
         "morph": "HTi",
@@ -106,7 +159,7 @@
           "existing": "byn",
           "word": 1
         },
-        "gloss": "to understand",
+        "gloss": "will he make understand",
         "language": "he",
         "lemma": "בִּין",
         "morph": "HVhi3ms",
@@ -122,7 +175,7 @@
           "existing": "xm3",
           "word": 3
         },
-        "gloss": "tidings",
+        "gloss": "the report",
         "language": "he",
         "lemma": "שְׁמוּעָה",
         "morph": "HNcfsa",
@@ -138,7 +191,7 @@
           "existing": "gml",
           "word": 2
         },
-        "gloss": "to wean",
+        "gloss": "The ones weaned",
         "language": "he",
         "lemma": "גָּמַל",
         "morph": "HVqsmpc",
@@ -154,7 +207,7 @@
           "existing": "7lb",
           "word": 1
         },
-        "gloss": "milk",
+        "gloss": "from milk",
         "language": "he",
         "lemma": "חָלָב",
         "morph": "HR/Ncmsa",
@@ -170,7 +223,7 @@
           "existing": "3tq",
           "word": 2
         },
-        "gloss": "ancient/taken",
+        "gloss": "the ones withdrawn",
         "language": "he",
         "lemma": "עַתִּיק",
         "morph": "HAampc",
@@ -186,7 +239,7 @@
           "existing": "xdd",
           "word": 3
         },
-        "gloss": "breast",
+        "gloss": "from the breasts",
         "language": "he",
         "lemma": "שַׁד",
         "morph": "HR/Ncmda",

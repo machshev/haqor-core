@@ -1,6 +1,43 @@
 {
   "book": 12,
   "chapter": 16,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "This",
+        "position": 0
+      },
+      {
+        "gloss": "is the word",
+        "position": 1
+      },
+      {
+        "gloss": "that",
+        "position": 2
+      },
+      {
+        "gloss": "spoke",
+        "position": 3
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 4
+      },
+      {
+        "gloss": "about",
+        "position": 5
+      },
+      {
+        "gloss": "Moab",
+        "position": 6
+      },
+      {
+        "gloss": "from then",
+        "position": 7
+      }
+    ],
+    "translation": "[This|0] {[is|1]} [the word|1] [that|2] [Yahweh|4] [spoke|3] [about|5] [Moab|6] [from then|7]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "This",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HPdxms",
@@ -26,7 +63,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "word",
+        "gloss": "is the word",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HTd/Ncmsa",
@@ -42,7 +79,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -58,7 +95,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "to speak: speak",
+        "gloss": "spoke",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpp3ms",
@@ -74,7 +111,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -90,7 +127,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to(wards)",
+        "gloss": "about",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -122,7 +159,7 @@
           "existing": "2z",
           "word": 1
         },
-        "gloss": "the past",
+        "gloss": "from then",
         "language": "he",
         "lemma": "מֵאָז",
         "morph": "HR/D",

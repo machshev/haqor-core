@@ -1,6 +1,35 @@
 {
   "book": 12,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "the headdresses",
+        "position": 0
+      },
+      {
+        "gloss": "and the ankle chains",
+        "position": 1
+      },
+      {
+        "gloss": "and the sashes",
+        "position": 2
+      },
+      {
+        "gloss": "and the boxes of",
+        "position": 3
+      },
+      {
+        "gloss": "perfume",
+        "position": 4
+      },
+      {
+        "gloss": "and the amulets",
+        "position": 5
+      }
+    ],
+    "translation": "[the headdresses|0] [and the ankle chains|1] [and the sashes|2] [and the boxes of|3] [perfume|4] [and the amulets|5],"
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "p2r",
           "word": 2
         },
-        "gloss": "headdress",
+        "gloss": "the headdresses",
         "language": "he",
         "lemma": "פְּאֵר",
         "morph": "HTd/Ncmpa",
@@ -26,7 +55,7 @@
           "existing": "93d",
           "word": 4
         },
-        "gloss": "bracelette",
+        "gloss": "and the ankle chains",
         "language": "he",
         "lemma": "צְעָדָה",
         "morph": "HC/Td/Ncfpa",
@@ -44,7 +73,7 @@
           },
           "word": 2
         },
-        "gloss": "sash",
+        "gloss": "and the sashes",
         "language": "he",
         "lemma": "קִשֻּׁרִים",
         "morph": "HC/Td/Ncmpa",
@@ -60,7 +89,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "house: home",
+        "gloss": "and the boxes of",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HC/Ncmpc",
@@ -76,7 +105,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "soul: life",
+        "gloss": "perfume",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HTd/Ncbsa",
@@ -92,7 +121,7 @@
           "existing": "l7x",
           "word": 0
         },
-        "gloss": "charm",
+        "gloss": "and the amulets",
         "language": "he",
         "lemma": "לַחַשׁ",
         "morph": "HC/Td/Ncmpa",

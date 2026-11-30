@@ -1,6 +1,43 @@
 {
   "book": 12,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "As",
+        "position": 0
+      },
+      {
+        "gloss": "has found",
+        "position": 1
+      },
+      {
+        "gloss": "my hand",
+        "position": 2
+      },
+      {
+        "gloss": "kingdoms of",
+        "position": 3
+      },
+      {
+        "gloss": "the idol",
+        "position": 4
+      },
+      {
+        "gloss": "and their images",
+        "position": 5
+      },
+      {
+        "gloss": "were more than Jerusalem",
+        "position": 6
+      },
+      {
+        "gloss": "and than Samaria",
+        "position": 7
+      }
+    ],
+    "translation": "[As|0] [my hand|2] [has found|1] [kingdoms of|3] [the idol|4], [and their images|5] {[were more|6]} [than Jerusalem|6] [and than Samaria|7],"
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "as which",
+        "gloss": "As",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HR/Tr",
@@ -26,7 +63,7 @@
           "existing": "m92",
           "word": 0
         },
-        "gloss": "to find",
+        "gloss": "has found",
         "language": "he",
         "lemma": "מָצָא",
         "morph": "HVqp3fs",
@@ -42,7 +79,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand",
+        "gloss": "my hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp1cs",
@@ -58,7 +95,7 @@
           "existing": "mlk",
           "word": 2
         },
-        "gloss": "kingdom",
+        "gloss": "kingdoms of",
         "language": "he",
         "lemma": "מַמְלָכָה",
         "morph": "HR/Ncfpc",
@@ -74,7 +111,7 @@
           "existing": "2ll",
           "word": 2
         },
-        "gloss": "idol",
+        "gloss": "the idol",
         "language": "he",
         "lemma": "אֱלִיל",
         "morph": "HTd/Ncmsa",
@@ -90,7 +127,7 @@
           "existing": "psl",
           "word": 0
         },
-        "gloss": "idol",
+        "gloss": "and their images",
         "language": "he",
         "lemma": "פָּסִיל",
         "morph": "HC/Ncmpc/Sp3mp",
@@ -106,7 +143,7 @@
           "existing": "yrh",
           "word": 0
         },
-        "gloss": "Jerusalem",
+        "gloss": "were more than Jerusalem",
         "language": "he",
         "lemma": "יְרוּשָׁלַ͏ִם",
         "morph": "HR/Np",
@@ -122,7 +159,7 @@
           "existing": "xomerwon",
           "word": 0
         },
-        "gloss": "Samaria",
+        "gloss": "and than Samaria",
         "language": "he",
         "lemma": "שֹׁמְרוֹן",
         "morph": "HC/R/Np",

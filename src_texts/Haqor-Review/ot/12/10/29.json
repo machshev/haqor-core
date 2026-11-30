@@ -1,6 +1,51 @@
 {
   "book": 12,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "They have passed through",
+        "position": 0
+      },
+      {
+        "gloss": "the pass",
+        "position": 1
+      },
+      {
+        "gloss": "Geba",
+        "position": 2
+      },
+      {
+        "gloss": "is a lodging",
+        "position": 3
+      },
+      {
+        "gloss": "for us",
+        "position": 4
+      },
+      {
+        "gloss": "trembles",
+        "position": 5
+      },
+      {
+        "gloss": "Ramah",
+        "position": 6
+      },
+      {
+        "gloss": "Gibeah of",
+        "position": 7
+      },
+      {
+        "gloss": "Saul",
+        "position": 8
+      },
+      {
+        "gloss": "flees",
+        "position": 9
+      }
+    ],
+    "translation": "[They have passed through|0] [the pass|1]; “[Geba|2] {[is|3]} [a lodging|3] [for us|4].” [Ramah|6] [trembles|5]; [Gibeah of|7] [Saul|8] [flees|9]."
+  },
   "source": "ot",
   "verse": 29,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "to pass",
+        "gloss": "They have passed through",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVqp3cp",
@@ -26,7 +71,7 @@
           "existing": "3br",
           "word": 6
         },
-        "gloss": "ford",
+        "gloss": "the pass",
         "language": "he",
         "lemma": "מַעְבָּרָה",
         "morph": "HNcfsa",
@@ -42,7 +87,7 @@
           "existing": "ggaeba3",
           "word": 0
         },
-        "gloss": "Gaba",
+        "gloss": "Geba",
         "language": "he",
         "lemma": "גֶּבַע",
         "morph": "HNp",
@@ -58,7 +103,7 @@
           "existing": "lwn",
           "word": 2
         },
-        "gloss": "lodging",
+        "gloss": "is a lodging",
         "language": "he",
         "lemma": "מָלוֹן",
         "morph": "HNcmsa",
@@ -74,7 +119,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "us",
+        "gloss": "for us",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp1cp",
@@ -90,7 +135,7 @@
           "existing": "7rd",
           "word": 1
         },
-        "gloss": "to tremble",
+        "gloss": "trembles",
         "language": "he",
         "lemma": "חָרַד",
         "morph": "HVqp3fs",
@@ -122,7 +167,7 @@
           "existing": "ggibe3aah",
           "word": 0
         },
-        "gloss": "Gibeah",
+        "gloss": "Gibeah of",
         "language": "he",
         "lemma": "גִּבְעָה",
         "morph": "HNp",
@@ -154,7 +199,7 @@
           "existing": "nws",
           "word": 0
         },
-        "gloss": "to flee",
+        "gloss": "flees",
         "language": "he",
         "lemma": "נוּס",
         "morph": "HVqp3fs",

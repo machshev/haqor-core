@@ -1,6 +1,51 @@
 {
   "book": 12,
   "chapter": 50,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "my back",
+        "position": 0
+      },
+      {
+        "gloss": "I gave",
+        "position": 1
+      },
+      {
+        "gloss": "to the ones striking",
+        "position": 2
+      },
+      {
+        "gloss": "and my cheeks",
+        "position": 3
+      },
+      {
+        "gloss": "to the ones plucking",
+        "position": 4
+      },
+      {
+        "gloss": "my face",
+        "position": 5
+      },
+      {
+        "gloss": "not",
+        "position": 6
+      },
+      {
+        "gloss": "I did hide",
+        "position": 7
+      },
+      {
+        "gloss": "from disgraces",
+        "position": 8
+      },
+      {
+        "gloss": "and spitting",
+        "position": 9
+      }
+    ],
+    "translation": "[I gave|1] [my back|0] [to the ones striking|2], [and my cheeks|3] [to the ones plucking|4]; [I did|7] [not|6] [hide|7] [my face|5] [from disgraces|8] [and spitting|9]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "gwh",
           "word": 2
         },
-        "gloss": "back",
+        "gloss": "my back",
         "language": "he",
         "lemma": "גֵּו",
         "morph": "HNcmsc/Sp1cs",
@@ -26,7 +71,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "to give: give",
+        "gloss": "I gave",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqp1cs",
@@ -42,7 +87,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "to smite",
+        "gloss": "to the ones striking",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HR/Vhrmpa",
@@ -58,7 +103,7 @@
           "existing": "l7h",
           "word": 0
         },
-        "gloss": "jaw",
+        "gloss": "and my cheeks",
         "language": "he",
         "lemma": "לְחִי",
         "morph": "HC/Ncbdc/Sp1cs",
@@ -74,7 +119,7 @@
           "existing": "mr6",
           "word": 0
         },
-        "gloss": "to smooth",
+        "gloss": "to the ones plucking",
         "language": "he",
         "lemma": "מָרַט",
         "morph": "HR/Vqrmpa",
@@ -90,7 +135,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "face",
+        "gloss": "my face",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HNcbpc/Sp1cs",
@@ -122,7 +167,7 @@
           "existing": "str",
           "word": 0
         },
-        "gloss": "to hide",
+        "gloss": "I did hide",
         "language": "he",
         "lemma": "סָתַר",
         "morph": "HVhp1cs",
@@ -138,7 +183,7 @@
           "existing": "klm",
           "word": 1
         },
-        "gloss": "shame",
+        "gloss": "from disgraces",
         "language": "he",
         "lemma": "כְּלִמָּה",
         "morph": "HR/Ncfpa",
@@ -154,7 +199,7 @@
           "existing": "rqq",
           "word": 4
         },
-        "gloss": "spittle",
+        "gloss": "and spitting",
         "language": "he",
         "lemma": "רֹק",
         "morph": "HC/Ncmsa",

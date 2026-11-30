@@ -1,6 +1,59 @@
 {
   "book": 12,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Who",
+        "position": 0
+      },
+      {
+        "gloss": "determined",
+        "position": 1
+      },
+      {
+        "gloss": "this",
+        "position": 2
+      },
+      {
+        "gloss": "against",
+        "position": 3
+      },
+      {
+        "gloss": "Tyre",
+        "position": 4
+      },
+      {
+        "gloss": "the one crowning",
+        "position": 5
+      },
+      {
+        "gloss": "whose",
+        "position": 6
+      },
+      {
+        "gloss": "merchants",
+        "position": 7
+      },
+      {
+        "gloss": "were princes",
+        "position": 8
+      },
+      {
+        "gloss": "whose traders",
+        "position": 9
+      },
+      {
+        "gloss": "were honored ones of",
+        "position": 10
+      },
+      {
+        "gloss": "the earth",
+        "position": 11
+      }
+    ],
+    "translation": "[Who|0] [determined|1] [this|2] [against|3] [Tyre|4], [the one crowning|5], [whose|6] [merchants|7] {[were|8]} [princes|8], [whose traders|9] {[were|10]} [honored ones of|10] [the earth|11]?"
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "my",
           "word": 0
         },
-        "gloss": "who?",
+        "gloss": "Who",
         "language": "he",
         "lemma": "מִי",
         "morph": "HTi",
@@ -26,7 +79,7 @@
           "existing": "y39",
           "word": 1
         },
-        "gloss": "to advise",
+        "gloss": "determined",
         "language": "he",
         "lemma": "יָעַץ",
         "morph": "HVqp3ms",
@@ -58,7 +111,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "against",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -90,7 +143,7 @@
           "existing": "36r",
           "word": 0
         },
-        "gloss": "to crown",
+        "gloss": "the one crowning",
         "language": "he",
         "lemma": "עָטַר",
         "morph": "HTd/Vhrfsa",
@@ -106,7 +159,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "whose",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -122,7 +175,7 @@
           "existing": "s7r",
           "word": 0
         },
-        "gloss": "to trade",
+        "gloss": "merchants",
         "language": "he",
         "lemma": "סָחַר",
         "morph": "HVqrmpc/Sp3fs",
@@ -138,7 +191,7 @@
           "existing": "crh",
           "word": 0
         },
-        "gloss": "ruler",
+        "gloss": "were princes",
         "language": "he",
         "lemma": "שַׂר",
         "morph": "HNcmpa",
@@ -154,7 +207,7 @@
           "existing": "kn3",
           "word": 1
         },
-        "gloss": "merchant",
+        "gloss": "whose traders",
         "language": "he",
         "lemma": "כְּנַעַן",
         "morph": "HNcmpc/Sp3fs",
@@ -170,7 +223,7 @@
           "existing": "kbd",
           "word": 1
         },
-        "gloss": "be heavy",
+        "gloss": "were honored ones of",
         "language": "he",
         "lemma": "כָּבֵד",
         "morph": "HVNrmpc",
@@ -186,7 +239,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land: country/planet",
+        "gloss": "the earth",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HNcbsa",

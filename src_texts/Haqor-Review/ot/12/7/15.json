@@ -1,6 +1,43 @@
 {
   "book": 12,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "curds",
+        "position": 0
+      },
+      {
+        "gloss": "and honey",
+        "position": 1
+      },
+      {
+        "gloss": "He will eat",
+        "position": 2
+      },
+      {
+        "gloss": "to his knowing",
+        "position": 3
+      },
+      {
+        "gloss": "to refuse",
+        "position": 4
+      },
+      {
+        "gloss": "the evil",
+        "position": 5
+      },
+      {
+        "gloss": "and to choose",
+        "position": 6
+      },
+      {
+        "gloss": "the good",
+        "position": 7
+      }
+    ],
+    "translation": "[He will eat|2] [curds|0] [and honey|1] [to his knowing|3] [to refuse|4] [the evil|5] [and to choose|6] [the good|7]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "7m2",
           "word": 0
         },
-        "gloss": "curd",
+        "gloss": "curds",
         "language": "he",
         "lemma": "חֶמְאָה",
         "morph": "HNcfsa",
@@ -26,7 +63,7 @@
           "existing": "dbx",
           "word": 0
         },
-        "gloss": "honey",
+        "gloss": "and honey",
         "language": "he",
         "lemma": "דְּבַשׁ",
         "morph": "HC/Ncmsa",
@@ -42,7 +79,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "to eat",
+        "gloss": "He will eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi3ms",
@@ -58,7 +95,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "to know",
+        "gloss": "to his knowing",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HR/Vqc/Sp3ms",
@@ -74,7 +111,7 @@
           "existing": "m2s",
           "word": 0
         },
-        "gloss": "to reject",
+        "gloss": "to refuse",
         "language": "he",
         "lemma": "מָאַס",
         "morph": "HVqa",
@@ -90,7 +127,7 @@
           "existing": "r33",
           "word": 1
         },
-        "gloss": "bad: evil",
+        "gloss": "the evil",
         "language": "he",
         "lemma": "רַע",
         "morph": "HRd/Aamsa",
@@ -106,7 +143,7 @@
           "existing": "b7r",
           "word": 0
         },
-        "gloss": "to choose",
+        "gloss": "and to choose",
         "language": "he",
         "lemma": "בָּחַר",
         "morph": "HC/Vqa",
@@ -122,7 +159,7 @@
           "existing": "6wb",
           "word": 1
         },
-        "gloss": "good",
+        "gloss": "the good",
         "language": "he",
         "lemma": "טוֹב",
         "morph": "HRd/Aamsa",

@@ -1,6 +1,63 @@
 {
   "book": 12,
   "chapter": 49,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Shout joyfully",
+        "position": 0
+      },
+      {
+        "gloss": "heavens",
+        "position": 1
+      },
+      {
+        "gloss": "and rejoice",
+        "position": 2
+      },
+      {
+        "gloss": "earth",
+        "position": 3
+      },
+      {
+        "gloss": "and break forth",
+        "position": 4
+      },
+      {
+        "gloss": "mountains",
+        "position": 5
+      },
+      {
+        "gloss": "into singing",
+        "position": 6
+      },
+      {
+        "gloss": "For",
+        "position": 7
+      },
+      {
+        "gloss": "will comfort",
+        "position": 8
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 9
+      },
+      {
+        "gloss": "his people",
+        "position": 10
+      },
+      {
+        "gloss": "and on his afflicted",
+        "position": 11
+      },
+      {
+        "gloss": "he will have compassion",
+        "position": 12
+      }
+    ],
+    "translation": "[Shout joyfully|0], [heavens|1], [and rejoice|2], [earth|3], [and break forth|4] {[into|6]} [singing|6], [mountains|5]! [For|7] [Yahweh|9] [will comfort|8] [his people|10], [and|11] [he will have compassion|12] [on his afflicted|11]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "rnn",
           "word": 0
         },
-        "gloss": "to sing",
+        "gloss": "Shout joyfully",
         "language": "he",
         "lemma": "רָנַן",
         "morph": "HVqv2mp",
@@ -26,7 +83,7 @@
           "existing": "xmh",
           "word": 0
         },
-        "gloss": "heaven",
+        "gloss": "heavens",
         "language": "he",
         "lemma": "שָׁמַיִם",
         "morph": "HNcmpa",
@@ -42,7 +99,7 @@
           "existing": "gyl",
           "word": 0
         },
-        "gloss": "to rejoice",
+        "gloss": "and rejoice",
         "language": "he",
         "lemma": "גִּיל",
         "morph": "HC/Vqv2fs",
@@ -58,7 +115,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land: country/planet",
+        "gloss": "earth",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HNcbsa",
@@ -74,7 +131,7 @@
           "existing": "p97",
           "word": 0
         },
-        "gloss": "to break out",
+        "gloss": "and break forth",
         "language": "he",
         "lemma": "פָּצַח",
         "morph": "HC/Vqv2mp",
@@ -90,7 +147,7 @@
           "existing": "hrr",
           "word": 0
         },
-        "gloss": "mountain: mount",
+        "gloss": "mountains",
         "language": "he",
         "lemma": "הַר",
         "morph": "HNcmpa",
@@ -106,7 +163,7 @@
           "existing": "rnn",
           "word": 1
         },
-        "gloss": "cry",
+        "gloss": "into singing",
         "language": "he",
         "lemma": "רִנָּה",
         "morph": "HNcfsa",
@@ -122,7 +179,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -138,7 +195,7 @@
           "existing": "n7m",
           "word": 0
         },
-        "gloss": "to be sorry: comfort",
+        "gloss": "will comfort",
         "language": "he",
         "lemma": "נָחַם",
         "morph": "HVpp3ms",
@@ -154,7 +211,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -170,7 +227,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people",
+        "gloss": "his people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsc/Sp3ms",
@@ -186,7 +243,7 @@
           "existing": "3nh",
           "word": 6
         },
-        "gloss": "afflicted",
+        "gloss": "and on his afflicted",
         "language": "he",
         "lemma": "עָנִי",
         "morph": "HC/Aampc/Sp3ms",
@@ -202,7 +259,7 @@
           "existing": "r7m",
           "word": 2
         },
-        "gloss": "to have compassion",
+        "gloss": "he will have compassion",
         "language": "he",
         "lemma": "רָחַם",
         "morph": "HVpi3ms",

@@ -1,6 +1,79 @@
 {
   "book": 12,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "for",
+        "position": 0
+      },
+      {
+        "gloss": "before",
+        "position": 1
+      },
+      {
+        "gloss": "knows",
+        "position": 2
+      },
+      {
+        "gloss": "the boy",
+        "position": 3
+      },
+      {
+        "gloss": "to call out",
+        "position": 4
+      },
+      {
+        "gloss": "my father",
+        "position": 5
+      },
+      {
+        "gloss": "or my mother",
+        "position": 6
+      },
+      {
+        "gloss": "one will carry away",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "the wealth of",
+        "position": 9
+      },
+      {
+        "gloss": "Damascus",
+        "position": 10
+      },
+      {
+        "gloss": "and",
+        "position": 11
+      },
+      {
+        "gloss": "the spoil of",
+        "position": 12
+      },
+      {
+        "gloss": "Samaria",
+        "position": 13
+      },
+      {
+        "gloss": "to the face of",
+        "position": 14
+      },
+      {
+        "gloss": "the king of",
+        "position": 15
+      },
+      {
+        "gloss": "Assyria",
+        "position": 16
+      }
+    ],
+    "translation": "[for|0] [before|1] [the boy|3] [knows|2] [to call out|4] ‘[my father|5]’ [or|6] ‘[my mother|6],’ [one will carry away|7] {([object|8])} [the wealth of|9] [Damascus|10] [and|11] [the spoil of|12] [Samaria|13] [to the face of|14] [the king of|15] [Assyria|16].”"
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -42,7 +115,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "to know",
+        "gloss": "knows",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVqi3ms",
@@ -58,7 +131,7 @@
           "existing": "n3r",
           "word": 0
         },
-        "gloss": "youth",
+        "gloss": "the boy",
         "language": "he",
         "lemma": "נַעַר",
         "morph": "HTd/Ncmsa",
@@ -74,7 +147,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "to call: call to",
+        "gloss": "to call out",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HVqc",
@@ -90,7 +163,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father",
+        "gloss": "my father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp1cs",
@@ -106,7 +179,7 @@
           "existing": "2mm",
           "word": 1
         },
-        "gloss": "mother",
+        "gloss": "or my mother",
         "language": "he",
         "lemma": "אֵם",
         "morph": "HC/Ncfsc/Sp1cs",
@@ -122,7 +195,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "to lift: bear",
+        "gloss": "one will carry away",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqi3ms",
@@ -138,7 +211,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +227,7 @@
           "existing": "7wl",
           "word": 0
         },
-        "gloss": "strength: rich",
+        "gloss": "the wealth of",
         "language": "he",
         "lemma": "חַיִל",
         "morph": "HNcmsc",
@@ -187,7 +260,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -203,7 +276,7 @@
           "existing": "xll",
           "word": 0
         },
-        "gloss": "spoil",
+        "gloss": "the spoil of",
         "language": "he",
         "lemma": "שָׁלָל",
         "morph": "HNcmsc",
@@ -235,7 +308,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "face: before",
+        "gloss": "to the face of",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc",
@@ -251,7 +324,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "the king of",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HNcmsc",
@@ -267,7 +340,7 @@
           "existing": "2axxwwr",
           "word": 0
         },
-        "gloss": "Asshur",
+        "gloss": "Assyria",
         "language": "he",
         "lemma": "אַשּׁוּר",
         "morph": "HNp",

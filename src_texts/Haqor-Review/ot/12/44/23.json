@@ -1,6 +1,95 @@
 {
   "book": 12,
   "chapter": 44,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Sing",
+        "position": 0
+      },
+      {
+        "gloss": "heavens",
+        "position": 1
+      },
+      {
+        "gloss": "for",
+        "position": 2
+      },
+      {
+        "gloss": "has done this",
+        "position": 3
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 4
+      },
+      {
+        "gloss": "shout",
+        "position": 5
+      },
+      {
+        "gloss": "depths of",
+        "position": 6
+      },
+      {
+        "gloss": "the earth",
+        "position": 7
+      },
+      {
+        "gloss": "Break forth",
+        "position": 8
+      },
+      {
+        "gloss": "mountains",
+        "position": 9
+      },
+      {
+        "gloss": "into a joyful shout",
+        "position": 10
+      },
+      {
+        "gloss": "the forest",
+        "position": 11
+      },
+      {
+        "gloss": "and every",
+        "position": 12
+      },
+      {
+        "gloss": "tree",
+        "position": 13
+      },
+      {
+        "gloss": "in it",
+        "position": 14
+      },
+      {
+        "gloss": "For",
+        "position": 15
+      },
+      {
+        "gloss": "has redeemed",
+        "position": 16
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 17
+      },
+      {
+        "gloss": "Jacob",
+        "position": 18
+      },
+      {
+        "gloss": "and in Israel",
+        "position": 19
+      },
+      {
+        "gloss": "he will glorify himself",
+        "position": 20
+      }
+    ],
+    "translation": "[Sing|0], [heavens|1], [for|2] [Yahweh|4] [has done|3] {[this|3]}; [shout|5], [depths of|6] [the earth|7]! [Break forth|8], [mountains|9], {[into|10]} [a joyful shout|10], [the forest|11] [and every|12] [tree|13] [in it|14]! [For|15] [Yahweh|17] [has redeemed|16] [Jacob|18], [and|19] [he will glorify himself|20] [in Israel|19]."
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "rnn",
           "word": 0
         },
-        "gloss": "to sing",
+        "gloss": "Sing",
         "language": "he",
         "lemma": "רָנַן",
         "morph": "HVqv2mp",
@@ -26,7 +115,7 @@
           "existing": "xmh",
           "word": 0
         },
-        "gloss": "heaven",
+        "gloss": "heavens",
         "language": "he",
         "lemma": "שָׁמַיִם",
         "morph": "HNcmpa",
@@ -58,7 +147,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to make: do",
+        "gloss": "has done this",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp3ms",
@@ -74,7 +163,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -90,7 +179,7 @@
           "existing": "rw3",
           "word": 0
         },
-        "gloss": "to shout",
+        "gloss": "shout",
         "language": "he",
         "lemma": "רוּעַ",
         "morph": "HVhv2mp",
@@ -106,7 +195,7 @@
           "existing": "t7t",
           "word": 1
         },
-        "gloss": "lower",
+        "gloss": "depths of",
         "language": "he",
         "lemma": "תַּחְתִּי",
         "morph": "HAafpc",
@@ -122,7 +211,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land: country/planet",
+        "gloss": "the earth",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HNcbsa",
@@ -138,7 +227,7 @@
           "existing": "p97",
           "word": 0
         },
-        "gloss": "to break out",
+        "gloss": "Break forth",
         "language": "he",
         "lemma": "פָּצַח",
         "morph": "HVqv2mp",
@@ -154,7 +243,7 @@
           "existing": "hrr",
           "word": 0
         },
-        "gloss": "mountain: mount",
+        "gloss": "mountains",
         "language": "he",
         "lemma": "הַר",
         "morph": "HNcmpa",
@@ -170,7 +259,7 @@
           "existing": "rnn",
           "word": 1
         },
-        "gloss": "cry",
+        "gloss": "into a joyful shout",
         "language": "he",
         "lemma": "רִנָּה",
         "morph": "HNcfsa",
@@ -186,7 +275,7 @@
           "existing": "y3r",
           "word": 0
         },
-        "gloss": "wood",
+        "gloss": "the forest",
         "language": "he",
         "lemma": "יַעַר",
         "morph": "HNcmsa",
@@ -202,7 +291,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "and every",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/Ncmsc",
@@ -234,7 +323,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "him",
+        "gloss": "in it",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3ms",
@@ -250,7 +339,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -266,7 +355,7 @@
           "existing": "g2l",
           "word": 0
         },
-        "gloss": "to redeem: redeem",
+        "gloss": "has redeemed",
         "language": "he",
         "lemma": "גָּאַל",
         "morph": "HVqp3ms",
@@ -282,7 +371,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -314,7 +403,7 @@
           "existing": "yiceraa2eel",
           "word": 0
         },
-        "gloss": "Israel",
+        "gloss": "and in Israel",
         "language": "he",
         "lemma": "יִשְׂרָאֵל",
         "morph": "HC/R/Np",
@@ -330,7 +419,7 @@
           "existing": "p2r",
           "word": 1
         },
-        "gloss": "to beautify",
+        "gloss": "he will glorify himself",
         "language": "he",
         "lemma": "פָּאַר",
         "morph": "HVti3ms",

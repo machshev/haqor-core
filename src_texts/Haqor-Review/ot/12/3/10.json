@@ -1,6 +1,43 @@
 {
   "book": 12,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Tell",
+        "position": 0
+      },
+      {
+        "gloss": "the righteous",
+        "position": 1
+      },
+      {
+        "gloss": "that",
+        "position": 2
+      },
+      {
+        "gloss": "it will be well",
+        "position": 3
+      },
+      {
+        "gloss": "for",
+        "position": 4
+      },
+      {
+        "gloss": "the fruit of",
+        "position": 5
+      },
+      {
+        "gloss": "their deeds",
+        "position": 6
+      },
+      {
+        "gloss": "they will eat",
+        "position": 7
+      }
+    ],
+    "translation": "[Tell|0] [the righteous|1] [that|2] {[it will be|3]} [well|3], [for|4] [they will eat|7] [the fruit of|5] [their deeds|6]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "Tell",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqv2mp",
@@ -26,7 +63,7 @@
           "existing": "9dq",
           "word": 0
         },
-        "gloss": "righteous",
+        "gloss": "the righteous",
         "language": "he",
         "lemma": "צַדִּיק",
         "morph": "HAamsa",
@@ -42,7 +79,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "that",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -58,7 +95,7 @@
           "existing": "6wb",
           "word": 0
         },
-        "gloss": "be pleasing",
+        "gloss": "it will be well",
         "language": "he",
         "lemma": "טוֹב",
         "morph": "HAamsa",
@@ -90,7 +127,7 @@
           "existing": "prh",
           "word": 0
         },
-        "gloss": "fruit",
+        "gloss": "the fruit of",
         "language": "he",
         "lemma": "פְּרִי",
         "morph": "HNcmsc",
@@ -106,7 +143,7 @@
           "existing": "3ll",
           "word": 0
         },
-        "gloss": "deed",
+        "gloss": "their deeds",
         "language": "he",
         "lemma": "מַעֲלָל",
         "morph": "HNcmpc/Sp3mp",
@@ -122,7 +159,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "to eat",
+        "gloss": "they will eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi3mp",

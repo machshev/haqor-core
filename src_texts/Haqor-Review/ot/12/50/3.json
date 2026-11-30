@@ -1,6 +1,35 @@
 {
   "book": 12,
   "chapter": 50,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "I clothe",
+        "position": 0
+      },
+      {
+        "gloss": "the heavens",
+        "position": 1
+      },
+      {
+        "gloss": "with darkness",
+        "position": 2
+      },
+      {
+        "gloss": "and sackcloth",
+        "position": 3
+      },
+      {
+        "gloss": "I make",
+        "position": 4
+      },
+      {
+        "gloss": "their covering",
+        "position": 5
+      }
+    ],
+    "translation": "[I clothe|0] [the heavens|1] {[with|2]} [darkness|2], [and|3] [I make|4] [sackcloth|3] [their covering|5].”"
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "lbx",
           "word": 0
         },
-        "gloss": "to clothe",
+        "gloss": "I clothe",
         "language": "he",
         "lemma": "לָבֵשׁ",
         "morph": "HVhi1cs",
@@ -26,7 +55,7 @@
           "existing": "xmh",
           "word": 0
         },
-        "gloss": "heaven",
+        "gloss": "the heavens",
         "language": "he",
         "lemma": "שָׁמַיִם",
         "morph": "HNcmpa",
@@ -42,7 +71,7 @@
           "existing": "qdr",
           "word": 1
         },
-        "gloss": "darkness",
+        "gloss": "with darkness",
         "language": "he",
         "lemma": "קַדְרוּת",
         "morph": "HNcfsa",
@@ -58,7 +87,7 @@
           "existing": "cqq",
           "word": 0
         },
-        "gloss": "sackcloth",
+        "gloss": "and sackcloth",
         "language": "he",
         "lemma": "שַׂק",
         "morph": "HC/Ncmsa",
@@ -74,7 +103,7 @@
           "existing": "cwm",
           "word": 0
         },
-        "gloss": "to set: make",
+        "gloss": "I make",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HVqi1cs",
@@ -90,7 +119,7 @@
           "existing": "ksh",
           "word": 2
         },
-        "gloss": "covering",
+        "gloss": "their covering",
         "language": "he",
         "lemma": "כְּסוּת",
         "morph": "HNcfsc/Sp3mp",

@@ -1,6 +1,39 @@
 {
   "book": 12,
   "chapter": 42,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Who",
+        "position": 0
+      },
+      {
+        "gloss": "among you",
+        "position": 1
+      },
+      {
+        "gloss": "will listen to",
+        "position": 2
+      },
+      {
+        "gloss": "this",
+        "position": 3
+      },
+      {
+        "gloss": "will attend",
+        "position": 4
+      },
+      {
+        "gloss": "and hear",
+        "position": 5
+      },
+      {
+        "gloss": "for afterward",
+        "position": 6
+      }
+    ],
+    "translation": "[Who|0] [among you|1] [will listen to|2] [this|3], [will attend|4] [and hear|5] [for afterward|6]?"
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "my",
           "word": 0
         },
-        "gloss": "who?",
+        "gloss": "Who",
         "language": "he",
         "lemma": "מִי",
         "morph": "HTi",
@@ -26,7 +59,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "you",
+        "gloss": "among you",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp2mp",
@@ -42,7 +75,7 @@
           "existing": "2zn",
           "word": 1
         },
-        "gloss": "to listen",
+        "gloss": "will listen to",
         "language": "he",
         "lemma": "אָזַן",
         "morph": "HVhi3ms",
@@ -74,7 +107,7 @@
           "existing": "qxb",
           "word": 0
         },
-        "gloss": "to listen",
+        "gloss": "will attend",
         "language": "he",
         "lemma": "קָשַׁב",
         "morph": "HVhi3ms",
@@ -90,7 +123,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "to hear: hear",
+        "gloss": "and hear",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HC/Vqi3ms",
@@ -106,7 +139,7 @@
           "existing": "27r",
           "word": 4
         },
-        "gloss": "back",
+        "gloss": "for afterward",
         "language": "he",
         "lemma": "אָחוֹר",
         "morph": "HR/Ncmsa",

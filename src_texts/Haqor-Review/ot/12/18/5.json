@@ -1,6 +1,75 @@
 {
   "book": 12,
   "chapter": 18,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "to the face of",
+        "position": 1
+      },
+      {
+        "gloss": "the harvest",
+        "position": 2
+      },
+      {
+        "gloss": "when is complete",
+        "position": 3
+      },
+      {
+        "gloss": "the blossom",
+        "position": 4
+      },
+      {
+        "gloss": "and the grape",
+        "position": 5
+      },
+      {
+        "gloss": "ripening",
+        "position": 6
+      },
+      {
+        "gloss": "is",
+        "position": 7
+      },
+      {
+        "gloss": "in the flower",
+        "position": 8
+      },
+      {
+        "gloss": "then he will cut off",
+        "position": 9
+      },
+      {
+        "gloss": "the shoots",
+        "position": 10
+      },
+      {
+        "gloss": "with pruning hooks",
+        "position": 11
+      },
+      {
+        "gloss": "and",
+        "position": 12
+      },
+      {
+        "gloss": "the spreading branches",
+        "position": 13
+      },
+      {
+        "gloss": "he will remove",
+        "position": 14
+      },
+      {
+        "gloss": "he will cut off",
+        "position": 15
+      }
+    ],
+    "translation": "[For|0] [to the face of|1] [the harvest|2], [when|3] [the blossom|4] [is complete|3] [and the grape|5] [is|7] [ripening|6] {[in|8]} [the flower|8], [then he will cut off|9] [the shoots|10] [with pruning hooks|11], [and|12] [the spreading branches|13], [he will remove|14], [he will cut off|15]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +95,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "face: before",
+        "gloss": "to the face of",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc",
@@ -42,7 +111,7 @@
           "existing": "q9r",
           "word": 0
         },
-        "gloss": "harvest",
+        "gloss": "the harvest",
         "language": "he",
         "lemma": "קָצִיר",
         "morph": "HNcmsa",
@@ -58,7 +127,7 @@
           "existing": "tmm",
           "word": 1
         },
-        "gloss": "to finish",
+        "gloss": "when is complete",
         "language": "he",
         "lemma": "תָּמַם",
         "morph": "HR/Vqc",
@@ -74,7 +143,7 @@
           "existing": "pr7",
           "word": 1
         },
-        "gloss": "flower",
+        "gloss": "the blossom",
         "language": "he",
         "lemma": "פֶּרַח",
         "morph": "HNcmsa",
@@ -90,7 +159,7 @@
           "existing": "bsr",
           "word": 0
         },
-        "gloss": "unripe grape",
+        "gloss": "and the grape",
         "language": "he",
         "lemma": "בֶּסֶר",
         "morph": "HC/Ncmsa",
@@ -106,7 +175,7 @@
           "existing": "gml",
           "word": 2
         },
-        "gloss": "to wean",
+        "gloss": "ripening",
         "language": "he",
         "lemma": "גָּמַל",
         "morph": "HVqrmsa",
@@ -122,7 +191,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "to be",
+        "gloss": "is",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -138,7 +207,7 @@
           "existing": "n99",
           "word": 2
         },
-        "gloss": "flower",
+        "gloss": "in the flower",
         "language": "he",
         "lemma": "נִצָּה",
         "morph": "HNcfsa",
@@ -154,7 +223,7 @@
           "existing": "krt",
           "word": 0
         },
-        "gloss": "to cut: cut",
+        "gloss": "then he will cut off",
         "language": "he",
         "lemma": "כָּרַת",
         "morph": "HC/Vqp3ms",
@@ -170,7 +239,7 @@
           "existing": "zll",
           "word": 3
         },
-        "gloss": "tendril",
+        "gloss": "the shoots",
         "language": "he",
         "lemma": "זַלְזַל",
         "morph": "HTd/Ncmpa",
@@ -186,7 +255,7 @@
           "existing": "zmr",
           "word": 6
         },
-        "gloss": "pruner",
+        "gloss": "with pruning hooks",
         "language": "he",
         "lemma": "מַזְמֵרָה",
         "morph": "HRd/Ncfpa",
@@ -202,7 +271,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -218,7 +287,7 @@
           "existing": "n6x",
           "word": 1
         },
-        "gloss": "tendril",
+        "gloss": "the spreading branches",
         "language": "he",
         "lemma": "נְטִישָׁה",
         "morph": "HTd/Ncfpa",
@@ -234,7 +303,7 @@
           "existing": "swr",
           "word": 0
         },
-        "gloss": "to turn aside: remove",
+        "gloss": "he will remove",
         "language": "he",
         "lemma": "סוּר",
         "morph": "HVhp3ms",
@@ -252,7 +321,7 @@
           },
           "word": 0
         },
-        "gloss": "to strike away",
+        "gloss": "he will cut off",
         "language": "he",
         "lemma": "תָּזַז",
         "morph": "HVhp3ms",

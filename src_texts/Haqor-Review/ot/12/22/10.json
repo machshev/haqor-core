@@ -1,6 +1,43 @@
 {
   "book": 12,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And",
+        "position": 0
+      },
+      {
+        "gloss": "the houses of",
+        "position": 1
+      },
+      {
+        "gloss": "Jerusalem",
+        "position": 2
+      },
+      {
+        "gloss": "you counted",
+        "position": 3
+      },
+      {
+        "gloss": "and you tore down",
+        "position": 4
+      },
+      {
+        "gloss": "houses",
+        "position": 5
+      },
+      {
+        "gloss": "to fortify",
+        "position": 6
+      },
+      {
+        "gloss": "the wall",
+        "position": 7
+      }
+    ],
+    "translation": "[And|0] [you counted|3] [the houses of|1] [Jerusalem|2], [and you tore down|4] [houses|5] [to fortify|6] [the wall|7]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "And",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -26,7 +63,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "house: home",
+        "gloss": "the houses of",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmpc",
@@ -58,7 +95,7 @@
           "existing": "spr",
           "word": 1
         },
-        "gloss": "to recount",
+        "gloss": "you counted",
         "language": "he",
         "lemma": "סָפַר",
         "morph": "HVqp2mp",
@@ -74,7 +111,7 @@
           "existing": "nt9",
           "word": 0
         },
-        "gloss": "pull down",
+        "gloss": "and you tore down",
         "language": "he",
         "lemma": "נָתַץ",
         "morph": "HC/Vqw2mp",
@@ -90,7 +127,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "house: home",
+        "gloss": "houses",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HTd/Ncmpa",
@@ -106,7 +143,7 @@
           "existing": "b9r",
           "word": 0
         },
-        "gloss": "to gather/restrain/fortify",
+        "gloss": "to fortify",
         "language": "he",
         "lemma": "בָּצַר",
         "morph": "HR/Vpc",
@@ -122,7 +159,7 @@
           "existing": "7mh",
           "word": 0
         },
-        "gloss": "wall",
+        "gloss": "the wall",
         "language": "he",
         "lemma": "חוֹמָה",
         "morph": "HTd/Ncfsa",

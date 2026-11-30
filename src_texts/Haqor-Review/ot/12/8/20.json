@@ -1,6 +1,55 @@
 {
   "book": 12,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "To the instruction",
+        "position": 0
+      },
+      {
+        "gloss": "and to the testimony",
+        "position": 1
+      },
+      {
+        "gloss": "If",
+        "position": 2
+      },
+      {
+        "gloss": "not",
+        "position": 3
+      },
+      {
+        "gloss": "they do speak",
+        "position": 4
+      },
+      {
+        "gloss": "according to word",
+        "position": 5
+      },
+      {
+        "gloss": "this",
+        "position": 6
+      },
+      {
+        "gloss": "it is that",
+        "position": 7
+      },
+      {
+        "gloss": "there is no",
+        "position": 8
+      },
+      {
+        "gloss": "for him",
+        "position": 9
+      },
+      {
+        "gloss": "dawn",
+        "position": 10
+      }
+    ],
+    "translation": "[To the instruction|0] [and to the testimony|1]! [If|2] [they do|4] [not|3] [speak|4] [according to|5] [this|6] [word|5], {[it is|7]} [that|7] [there is no|8] [dawn|10] [for him|9]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "yrh",
           "word": 1
         },
-        "gloss": "instruction",
+        "gloss": "To the instruction",
         "language": "he",
         "lemma": "תּוֹרָה",
         "morph": "HR/Ncfsa",
@@ -26,7 +75,7 @@
           "existing": "3wd",
           "word": 5
         },
-        "gloss": "testimony",
+        "gloss": "and to the testimony",
         "language": "he",
         "lemma": "תְּעוּדָה",
         "morph": "HC/R/Ncfsa",
@@ -42,7 +91,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "If",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -74,7 +123,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "they do speak",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqi3mp",
@@ -90,7 +139,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "Chronicles",
+        "gloss": "according to word",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HRd/Ncmsa",
@@ -122,7 +171,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "it is that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -138,7 +187,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "nothing",
+        "gloss": "there is no",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HTn",
@@ -154,7 +203,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "him",
+        "gloss": "for him",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",

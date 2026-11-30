@@ -1,6 +1,35 @@
 {
   "book": 12,
   "chapter": 63,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Why",
+        "position": 0
+      },
+      {
+        "gloss": "is red",
+        "position": 1
+      },
+      {
+        "gloss": "your clothing",
+        "position": 2
+      },
+      {
+        "gloss": "and your garments",
+        "position": 3
+      },
+      {
+        "gloss": "like one treading",
+        "position": 4
+      },
+      {
+        "gloss": "in a wine press",
+        "position": 5
+      }
+    ],
+    "translation": "[Why|0] {[is|1]} [your clothing|2] [red|1] [and your garments|3], [like one treading|4] [in a wine press|5]?"
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "yd3",
           "word": 2
         },
-        "gloss": "why?",
+        "gloss": "Why",
         "language": "he",
         "lemma": "מַדּוּעַ",
         "morph": "HTi",
@@ -26,7 +55,7 @@
           "existing": "2dm",
           "word": 2
         },
-        "gloss": "red",
+        "gloss": "is red",
         "language": "he",
         "lemma": "אָדֹם",
         "morph": "HAamsa",
@@ -42,7 +71,7 @@
           "existing": "lbx",
           "word": 1
         },
-        "gloss": "clothing",
+        "gloss": "your clothing",
         "language": "he",
         "lemma": "לְבוּשׁ",
         "morph": "HR/Ncmsc/Sp2ms",
@@ -58,7 +87,7 @@
           "existing": "bgd",
           "word": 0
         },
-        "gloss": "garment",
+        "gloss": "and your garments",
         "language": "he",
         "lemma": "בֶּגֶד",
         "morph": "HC/Ncmpc/Sp2ms",
@@ -74,7 +103,7 @@
           "existing": "drk",
           "word": 1
         },
-        "gloss": "to tread",
+        "gloss": "like one treading",
         "language": "he",
         "lemma": "דָּרַךְ",
         "morph": "HR/Vqrmsa",
@@ -90,7 +119,7 @@
           "existing": "ygn",
           "word": 0
         },
-        "gloss": "wine press",
+        "gloss": "in a wine press",
         "language": "he",
         "lemma": "גַּת",
         "morph": "HR/Ncfsa",

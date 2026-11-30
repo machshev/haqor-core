@@ -1,6 +1,79 @@
 {
   "book": 12,
   "chapter": 39,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "At time",
+        "position": 0
+      },
+      {
+        "gloss": "that",
+        "position": 1
+      },
+      {
+        "gloss": "sent",
+        "position": 2
+      },
+      {
+        "gloss": "Merodach",
+        "position": 3
+      },
+      {
+        "gloss": "Baladan",
+        "position": 4
+      },
+      {
+        "gloss": "the son of",
+        "position": 5
+      },
+      {
+        "gloss": "Baladan",
+        "position": 6
+      },
+      {
+        "gloss": "the king of",
+        "position": 7
+      },
+      {
+        "gloss": "Babylon",
+        "position": 8
+      },
+      {
+        "gloss": "writings",
+        "position": 9
+      },
+      {
+        "gloss": "and a gift",
+        "position": 10
+      },
+      {
+        "gloss": "to",
+        "position": 11
+      },
+      {
+        "gloss": "Hezekiah",
+        "position": 12
+      },
+      {
+        "gloss": "for he had heard",
+        "position": 13
+      },
+      {
+        "gloss": "that",
+        "position": 14
+      },
+      {
+        "gloss": "he had been sick",
+        "position": 15
+      },
+      {
+        "gloss": "and had become strong",
+        "position": 16
+      }
+    ],
+    "translation": "[At|0] [that|1] [time|0], [Merodach|3] [Baladan|4], [the son of|5] [Baladan|6], [the king of|7] [Babylon|8], [sent|2] [writings|9] [and a gift|10] [to|11] [Hezekiah|12], [for he had heard|13] [that|14] [he had been sick|15] [and had become strong|16]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "3nh",
           "word": 1
         },
-        "gloss": "time",
+        "gloss": "At time",
         "language": "he",
         "lemma": "עֵת",
         "morph": "HRd/Ncbsa",
@@ -26,7 +99,7 @@
           "existing": "hw2",
           "word": 1
         },
-        "gloss": "he/she/it",
+        "gloss": "that",
         "language": "he",
         "lemma": "הִיא",
         "morph": "HTd/Pp3fs",
@@ -42,7 +115,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "to send: depart",
+        "gloss": "sent",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HVqp3ms",
@@ -58,7 +131,7 @@
           "existing": "bbero2dake-bbale2eadaan",
           "word": 0
         },
-        "gloss": "Merodach-baladan. Compare",
+        "gloss": "Merodach",
         "language": "he",
         "lemma": "בְּרֹאדַךְ בַּלְאֲדָן",
         "morph": "HNp",
@@ -75,7 +148,7 @@
           "existing": "bbero2dake-bbale2eadaan",
           "word": 0
         },
-        "gloss": "Merodach-baladan. Compare",
+        "gloss": "Baladan",
         "language": "he",
         "lemma": "בְּרֹאדַךְ בַּלְאֲדָן",
         "morph": "HNp",
@@ -92,7 +165,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: child",
+        "gloss": "the son of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -125,7 +198,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "the king of",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HNcmsc",
@@ -141,7 +214,7 @@
           "existing": "bbaabael",
           "word": 0
         },
-        "gloss": "Babel",
+        "gloss": "Babylon",
         "language": "he",
         "lemma": "בָּבֶל",
         "morph": "HNp",
@@ -158,7 +231,7 @@
           "existing": "spr",
           "word": 0
         },
-        "gloss": "scroll: document",
+        "gloss": "writings",
         "language": "he",
         "lemma": "סֵפֶר",
         "morph": "HNcmpa",
@@ -174,7 +247,7 @@
           "existing": "mn7",
           "word": 0
         },
-        "gloss": "offering: gift",
+        "gloss": "and a gift",
         "language": "he",
         "lemma": "מִנְחָה",
         "morph": "HC/Ncfsa",
@@ -190,7 +263,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to(wards)",
+        "gloss": "to",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -222,7 +295,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "to hear: hear",
+        "gloss": "for he had heard",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HC/Vqw3ms",
@@ -238,7 +311,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "that",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -254,7 +327,7 @@
           "existing": "7lh",
           "word": 0
         },
-        "gloss": "be weak: ill",
+        "gloss": "he had been sick",
         "language": "he",
         "lemma": "חָלָה",
         "morph": "HVqp3ms",
@@ -270,7 +343,7 @@
           "existing": "7zq",
           "word": 0
         },
-        "gloss": "to strengthen: strengthen",
+        "gloss": "and had become strong",
         "language": "he",
         "lemma": "חָזַק",
         "morph": "HC/Vqw3ms",

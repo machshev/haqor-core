@@ -1,6 +1,55 @@
 {
   "book": 12,
   "chapter": 42,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "a reed",
+        "position": 0
+      },
+      {
+        "gloss": "crushed",
+        "position": 1
+      },
+      {
+        "gloss": "not",
+        "position": 2
+      },
+      {
+        "gloss": "He will break",
+        "position": 3
+      },
+      {
+        "gloss": "and a wick",
+        "position": 4
+      },
+      {
+        "gloss": "dim",
+        "position": 5
+      },
+      {
+        "gloss": "not",
+        "position": 6
+      },
+      {
+        "gloss": "he will quench",
+        "position": 7
+      },
+      {
+        "gloss": "in faithfulness",
+        "position": 8
+      },
+      {
+        "gloss": "He will bring forth",
+        "position": 9
+      },
+      {
+        "gloss": "justice",
+        "position": 10
+      }
+    ],
+    "translation": "[He will|3] [not|2] [break|3] [a|0] [crushed|1] [reed|0], [and|4] [he will|7] [not|6] [quench|7] [a|4] [dim|5] [wick|4]. [He will bring forth|9] [justice|10] [in faithfulness|8]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "qnh",
           "word": 2
         },
-        "gloss": "branch: stem",
+        "gloss": "a reed",
         "language": "he",
         "lemma": "קָנֶה",
         "morph": "HNcmsa",
@@ -26,7 +75,7 @@
           "existing": "r99",
           "word": 0
         },
-        "gloss": "to crush",
+        "gloss": "crushed",
         "language": "he",
         "lemma": "רָצַץ",
         "morph": "HVqsmsa",
@@ -58,7 +107,7 @@
           "existing": "xbr",
           "word": 0
         },
-        "gloss": "to break",
+        "gloss": "He will break",
         "language": "he",
         "lemma": "שָׁבַר",
         "morph": "HVqi3ms",
@@ -74,7 +123,7 @@
           "existing": "pxth",
           "word": 0
         },
-        "gloss": "flax",
+        "gloss": "and a wick",
         "language": "he",
         "lemma": "פִּשְׁתָּה",
         "morph": "HC/Ncfsa",
@@ -90,7 +139,7 @@
           "existing": "khh",
           "word": 1
         },
-        "gloss": "faint",
+        "gloss": "dim",
         "language": "he",
         "lemma": "כֵּהֶה",
         "morph": "HAafsa",
@@ -122,7 +171,7 @@
           "existing": "kbh",
           "word": 0
         },
-        "gloss": "to quench",
+        "gloss": "he will quench",
         "language": "he",
         "lemma": "כָּבָה",
         "morph": "HVpi3ms/Sp3fs",
@@ -138,7 +187,7 @@
           "existing": "2mn",
           "word": 1
         },
-        "gloss": "truth: faithful",
+        "gloss": "in faithfulness",
         "language": "he",
         "lemma": "אֱמֶת",
         "morph": "HR/Ncfsa",
@@ -154,7 +203,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "to come out: send",
+        "gloss": "He will bring forth",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HVhi3ms",

@@ -1,6 +1,47 @@
 {
   "book": 12,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And Elam",
+        "position": 0
+      },
+      {
+        "gloss": "lifted up",
+        "position": 1
+      },
+      {
+        "gloss": "the quiver",
+        "position": 2
+      },
+      {
+        "gloss": "with chariots of",
+        "position": 3
+      },
+      {
+        "gloss": "men",
+        "position": 4
+      },
+      {
+        "gloss": "and horsemen",
+        "position": 5
+      },
+      {
+        "gloss": "and Kir",
+        "position": 6
+      },
+      {
+        "gloss": "uncovered",
+        "position": 7
+      },
+      {
+        "gloss": "the shield",
+        "position": 8
+      }
+    ],
+    "translation": "[And Elam|0] [lifted up|1] [the quiver|2], [with chariots of|3] [men|4] {[and|5]} [horsemen|5], [and Kir|6] [uncovered|7] [the shield|8]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "3eeylaam",
           "word": 0
         },
-        "gloss": "Elam",
+        "gloss": "And Elam",
         "language": "he",
         "lemma": "עֵילָם",
         "morph": "HC/Np",
@@ -27,7 +68,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "to lift: bear",
+        "gloss": "lifted up",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqp3ms",
@@ -43,7 +84,7 @@
           "existing": "2xp",
           "word": 0
         },
-        "gloss": "quiver",
+        "gloss": "the quiver",
         "language": "he",
         "lemma": "אַשְׁפָּה",
         "morph": "HNcfsa",
@@ -59,7 +100,7 @@
           "existing": "rkb",
           "word": 0
         },
-        "gloss": "chariot",
+        "gloss": "with chariots of",
         "language": "he",
         "lemma": "רֶכֶב",
         "morph": "HR/Ncmsc",
@@ -75,7 +116,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "man",
+        "gloss": "men",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HNcmsa",
@@ -91,7 +132,7 @@
           "existing": "prx",
           "word": 0
         },
-        "gloss": "horseman",
+        "gloss": "and horsemen",
         "language": "he",
         "lemma": "פָּרָשׁ",
         "morph": "HNcmpa",
@@ -107,7 +148,7 @@
           "existing": "qiyr",
           "word": 0
         },
-        "gloss": "Kir",
+        "gloss": "and Kir",
         "language": "he",
         "lemma": "קִיר",
         "morph": "HC/Np",
@@ -123,7 +164,7 @@
           "existing": "3rh",
           "word": 1
         },
-        "gloss": "to uncover",
+        "gloss": "uncovered",
         "language": "he",
         "lemma": "עָרָה",
         "morph": "HVpp3ms",
@@ -139,7 +180,7 @@
           "existing": "gnn",
           "word": 1
         },
-        "gloss": "shield",
+        "gloss": "the shield",
         "language": "he",
         "lemma": "מָגֵן",
         "morph": "HNcbsa",

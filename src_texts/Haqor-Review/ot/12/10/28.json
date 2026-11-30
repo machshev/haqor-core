@@ -1,6 +1,43 @@
 {
   "book": 12,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He has come",
+        "position": 0
+      },
+      {
+        "gloss": "against",
+        "position": 1
+      },
+      {
+        "gloss": "Aiath",
+        "position": 2
+      },
+      {
+        "gloss": "he has passed through",
+        "position": 3
+      },
+      {
+        "gloss": "Migron",
+        "position": 4
+      },
+      {
+        "gloss": "at Michmash",
+        "position": 5
+      },
+      {
+        "gloss": "he stores",
+        "position": 6
+      },
+      {
+        "gloss": "his equipment",
+        "position": 7
+      }
+    ],
+    "translation": "[He has come|0] [against|1] [Aiath|2]; [he has passed through|3] [Migron|4]; [at Michmash|5], [he stores|6] [his equipment|7]."
+  },
   "source": "ot",
   "verse": 28,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "to come (in): come",
+        "gloss": "He has come",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqp3ms",
@@ -26,7 +63,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "against",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -42,7 +79,7 @@
           "existing": "3ay",
           "word": 0
         },
-        "gloss": "Ai",
+        "gloss": "Aiath",
         "language": "he",
         "lemma": "עַי",
         "morph": "HNp",
@@ -58,7 +95,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "to pass",
+        "gloss": "he has passed through",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVqp3ms",
@@ -91,7 +128,7 @@
           "existing": "mikemaas",
           "word": 0
         },
-        "gloss": "Mikmas",
+        "gloss": "at Michmash",
         "language": "he",
         "lemma": "מִכְמָס",
         "morph": "HR/Np",
@@ -108,7 +145,7 @@
           "existing": "pqd",
           "word": 0
         },
-        "gloss": "to reckon: put",
+        "gloss": "he stores",
         "language": "he",
         "lemma": "פָּקַד",
         "morph": "HVhi3ms",
@@ -124,7 +161,7 @@
           "existing": "klh",
           "word": 0
         },
-        "gloss": "article/utensil",
+        "gloss": "his equipment",
         "language": "he",
         "lemma": "כְּלִי",
         "morph": "HNcmpc/Sp3ms",

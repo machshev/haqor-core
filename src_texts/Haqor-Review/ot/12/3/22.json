@@ -1,6 +1,27 @@
 {
   "book": 12,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "the festal robes",
+        "position": 0
+      },
+      {
+        "gloss": "and the capes",
+        "position": 1
+      },
+      {
+        "gloss": "and the cloaks",
+        "position": 2
+      },
+      {
+        "gloss": "and the purses",
+        "position": 3
+      }
+    ],
+    "translation": "[the festal robes|0] [and the capes|1] [and the cloaks|2] [and the purses|3],"
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +31,7 @@
           "existing": "7l9",
           "word": 3
         },
-        "gloss": "robe",
+        "gloss": "the festal robes",
         "language": "he",
         "lemma": "מַחֲלָצָה",
         "morph": "HTd/Ncfpa",
@@ -26,7 +47,7 @@
           "existing": "36p",
           "word": 1
         },
-        "gloss": "overtunic",
+        "gloss": "and the capes",
         "language": "he",
         "lemma": "מַעֲטָפָה",
         "morph": "HC/Td/Ncfpa",
@@ -42,7 +63,7 @@
           "existing": "6p7",
           "word": 3
         },
-        "gloss": "cloak",
+        "gloss": "and the cloaks",
         "language": "he",
         "lemma": "מִטְפַּחַת",
         "morph": "HC/Td/Ncfpa",
@@ -58,7 +79,7 @@
           "existing": "7r6",
           "word": 2
         },
-        "gloss": "purse",
+        "gloss": "and the purses",
         "language": "he",
         "lemma": "חָרִיט",
         "morph": "HC/Td/Ncmpa",

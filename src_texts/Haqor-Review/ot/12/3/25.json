@@ -1,6 +1,31 @@
 {
   "book": 12,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Your men",
+        "position": 0
+      },
+      {
+        "gloss": "by the sword",
+        "position": 1
+      },
+      {
+        "gloss": "will fall",
+        "position": 2
+      },
+      {
+        "gloss": "and your might",
+        "position": 3
+      },
+      {
+        "gloss": "in battle",
+        "position": 4
+      }
+    ],
+    "translation": "[Your men|0] [will fall|2] [by the sword|1], [and your might|3], [in battle|4]."
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -10,7 +35,7 @@
           "existing": "mt",
           "word": 0
         },
-        "gloss": "man",
+        "gloss": "Your men",
         "language": "he",
         "lemma": "מַת",
         "morph": "HNcmpc/Sp2fs",
@@ -26,7 +51,7 @@
           "existing": "7rb",
           "word": 0
         },
-        "gloss": "sword",
+        "gloss": "by the sword",
         "language": "he",
         "lemma": "חֶרֶב",
         "morph": "HRd/Ncfsa",
@@ -42,7 +67,7 @@
           "existing": "npl",
           "word": 0
         },
-        "gloss": "to fall: fall",
+        "gloss": "will fall",
         "language": "he",
         "lemma": "נָפַל",
         "morph": "HVqi3mp",
@@ -58,7 +83,7 @@
           "existing": "gbr",
           "word": 2
         },
-        "gloss": "might",
+        "gloss": "and your might",
         "language": "he",
         "lemma": "גְּבוּרָה",
         "morph": "HC/Ncfsc/Sp2fs",
@@ -74,7 +99,7 @@
           "existing": "l7m",
           "word": 1
         },
-        "gloss": "battle",
+        "gloss": "in battle",
         "language": "he",
         "lemma": "מִלְחָמָה",
         "morph": "HRd/Ncfsa",

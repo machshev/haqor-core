@@ -1,6 +1,39 @@
 {
   "book": 12,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Every",
+        "position": 0
+      },
+      {
+        "gloss": "one found",
+        "position": 1
+      },
+      {
+        "gloss": "will be stabbed",
+        "position": 2
+      },
+      {
+        "gloss": "and every",
+        "position": 3
+      },
+      {
+        "gloss": "one swept up",
+        "position": 4
+      },
+      {
+        "gloss": "will fall",
+        "position": 5
+      },
+      {
+        "gloss": "by the sword",
+        "position": 6
+      }
+    ],
+    "translation": "[Every|0] [one found|1] [will be stabbed|2], [and every|3] [one swept up|4] [will fall|5] [by the sword|6]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "Every",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -26,7 +59,7 @@
           "existing": "m92",
           "word": 0
         },
-        "gloss": "to find",
+        "gloss": "one found",
         "language": "he",
         "lemma": "מָצָא",
         "morph": "HTd/VNrmsa",
@@ -42,7 +75,7 @@
           "existing": "dqr",
           "word": 0
         },
-        "gloss": "to pierce",
+        "gloss": "will be stabbed",
         "language": "he",
         "lemma": "דָּקַר",
         "morph": "HVNi3ms",
@@ -58,7 +91,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "and every",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/Ncmsc",
@@ -74,7 +107,7 @@
           "existing": "sph",
           "word": 0
         },
-        "gloss": "to snatch",
+        "gloss": "one swept up",
         "language": "he",
         "lemma": "סָפָה",
         "morph": "HTd/VNrmsa",
@@ -90,7 +123,7 @@
           "existing": "npl",
           "word": 0
         },
-        "gloss": "to fall: kill",
+        "gloss": "will fall",
         "language": "he",
         "lemma": "נָפַל",
         "morph": "HVqi3ms",
@@ -106,7 +139,7 @@
           "existing": "7rb",
           "word": 0
         },
-        "gloss": "sword",
+        "gloss": "by the sword",
         "language": "he",
         "lemma": "חֶרֶב",
         "morph": "HRd/Ncfsa",

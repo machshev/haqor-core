@@ -1,6 +1,35 @@
 {
   "book": 12,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "is left",
+        "position": 0
+      },
+      {
+        "gloss": "in the city",
+        "position": 1
+      },
+      {
+        "gloss": "Desolation",
+        "position": 2
+      },
+      {
+        "gloss": "and into a ruin",
+        "position": 3
+      },
+      {
+        "gloss": "is beaten",
+        "position": 4
+      },
+      {
+        "gloss": "the gate",
+        "position": 5
+      }
+    ],
+    "translation": "[Desolation|2] [is left|0] [in the city|1], [and|3] [the gate|5] [is beaten|4] {[into|3]} [a ruin|3]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "x2r",
           "word": 0
         },
-        "gloss": "to remain",
+        "gloss": "is left",
         "language": "he",
         "lemma": "שָׁאַר",
         "morph": "HVNp3ms",
@@ -26,7 +55,7 @@
           "existing": "3yr",
           "word": 0
         },
-        "gloss": "city",
+        "gloss": "in the city",
         "language": "he",
         "lemma": "עִיר",
         "morph": "HRd/Ncfsa",
@@ -42,7 +71,7 @@
           "existing": "xmm",
           "word": 2
         },
-        "gloss": "horror: destroyed",
+        "gloss": "Desolation",
         "language": "he",
         "lemma": "שַׁמָּה",
         "morph": "HNcfsa",
@@ -58,7 +87,7 @@
           "existing": "x2h",
           "word": 3
         },
-        "gloss": "ruin",
+        "gloss": "and into a ruin",
         "language": "he",
         "lemma": "שְׁאִיָּה",
         "morph": "HC/Ncfsa",
@@ -74,7 +103,7 @@
           "existing": "ktt",
           "word": 1
         },
-        "gloss": "to crush",
+        "gloss": "is beaten",
         "language": "he",
         "lemma": "כָּתַת",
         "morph": "HVHi3ms",
@@ -90,7 +119,7 @@
           "existing": "x3r",
           "word": 0
         },
-        "gloss": "gate",
+        "gloss": "the gate",
         "language": "he",
         "lemma": "שַׁעַר",
         "morph": "HNcmsa",

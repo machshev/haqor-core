@@ -1,6 +1,55 @@
 {
   "book": 12,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Is not",
+        "position": 0
+      },
+      {
+        "gloss": "like Carchemish",
+        "position": 1
+      },
+      {
+        "gloss": "Calno",
+        "position": 2
+      },
+      {
+        "gloss": "Or",
+        "position": 3
+      },
+      {
+        "gloss": "is not",
+        "position": 4
+      },
+      {
+        "gloss": "like Arpad",
+        "position": 5
+      },
+      {
+        "gloss": "Hamath",
+        "position": 6
+      },
+      {
+        "gloss": "Or",
+        "position": 7
+      },
+      {
+        "gloss": "is not",
+        "position": 8
+      },
+      {
+        "gloss": "like Damascus",
+        "position": 9
+      },
+      {
+        "gloss": "Samaria",
+        "position": 10
+      }
+    ],
+    "translation": "{[Is|0]} [not|0] [Calno|2] [like Carchemish|1]? [Or|3] {[is|4]} [not|4] [Hamath|6] [like Arpad|5]? [Or|7] {[is|8]} [not|8] [Samaria|10] [like Damascus|9]?"
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "Is not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTi/Tn",
@@ -26,7 +75,7 @@
           "existing": "kkarekkemiyx",
           "word": 0
         },
-        "gloss": "Carchemish",
+        "gloss": "like Carchemish",
         "language": "he",
         "lemma": "כַּרְכְּמִישׁ",
         "morph": "HR/Np",
@@ -45,7 +94,7 @@
           },
           "word": 0
         },
-        "gloss": "Calneh",
+        "gloss": "Calno",
         "language": "he",
         "lemma": "כַּלְנֶה",
         "morph": "HNp",
@@ -62,7 +111,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if: surely yes",
+        "gloss": "Or",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -78,7 +127,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "is not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -94,7 +143,7 @@
           "existing": "2areppad",
           "word": 0
         },
-        "gloss": "Arpad",
+        "gloss": "like Arpad",
         "language": "he",
         "lemma": "אַרְפַּד",
         "morph": "HR/Np",
@@ -128,7 +177,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if: surely yes",
+        "gloss": "Or",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -144,7 +193,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "is not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -160,7 +209,7 @@
           "existing": "ddammaecaeq",
           "word": 0
         },
-        "gloss": "Damascus",
+        "gloss": "like Damascus",
         "language": "he",
         "lemma": "דַּמֶּשֶׂק",
         "morph": "HR/Np",

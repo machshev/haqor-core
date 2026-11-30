@@ -1,6 +1,79 @@
 {
   "book": 12,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "None",
+        "position": 0
+      },
+      {
+        "gloss": "is weary",
+        "position": 1
+      },
+      {
+        "gloss": "and none",
+        "position": 2
+      },
+      {
+        "gloss": "is stumbling",
+        "position": 3
+      },
+      {
+        "gloss": "among it",
+        "position": 4
+      },
+      {
+        "gloss": "not",
+        "position": 5
+      },
+      {
+        "gloss": "he does slumber",
+        "position": 6
+      },
+      {
+        "gloss": "and",
+        "position": 7
+      },
+      {
+        "gloss": "he does not sleep",
+        "position": 8
+      },
+      {
+        "gloss": "And not",
+        "position": 9
+      },
+      {
+        "gloss": "is opened",
+        "position": 10
+      },
+      {
+        "gloss": "the belt of",
+        "position": 11
+      },
+      {
+        "gloss": "his loins",
+        "position": 12
+      },
+      {
+        "gloss": "and not",
+        "position": 13
+      },
+      {
+        "gloss": "is broken",
+        "position": 14
+      },
+      {
+        "gloss": "the strap of",
+        "position": 15
+      },
+      {
+        "gloss": "his sandals",
+        "position": 16
+      }
+    ],
+    "translation": "[None|0] {[is|1]} [weary|1] [and none|2] {[is|3]} [stumbling|3] [among it|4]; [he does|6] [not|5] [slumber|6] [and|7] [he does not sleep|8]. [And|9] [the belt of|11] [his loins|12] [is|10] [not|9] [opened|10], [and|13] [the strap of|15] [his sandals|16] [is|14] [not|13] [broken|14],"
+  },
   "source": "ot",
   "verse": 27,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "nothing",
+        "gloss": "None",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HTn",
@@ -26,7 +99,7 @@
           "existing": "3yp",
           "word": 0
         },
-        "gloss": "faint",
+        "gloss": "is weary",
         "language": "he",
         "lemma": "עָיֵף",
         "morph": "HAamsa",
@@ -42,7 +115,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "nothing",
+        "gloss": "and none",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HC/Tn",
@@ -58,7 +131,7 @@
           "existing": "kxl",
           "word": 0
         },
-        "gloss": "to stumble",
+        "gloss": "is stumbling",
         "language": "he",
         "lemma": "כָּשַׁל",
         "morph": "HVqrmsa",
@@ -74,7 +147,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "him",
+        "gloss": "among it",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3ms",
@@ -106,7 +179,7 @@
           "existing": "nwm",
           "word": 0
         },
-        "gloss": "to slumber",
+        "gloss": "he does slumber",
         "language": "he",
         "lemma": "נוּם",
         "morph": "HVqi3ms",
@@ -122,7 +195,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "and",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -138,7 +211,7 @@
           "existing": "yxn",
           "word": 0
         },
-        "gloss": "to sleep",
+        "gloss": "he does not sleep",
         "language": "he",
         "lemma": "יָשֵׁן",
         "morph": "HVqi3ms",
@@ -154,7 +227,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "And not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -170,7 +243,7 @@
           "existing": "pt7",
           "word": 0
         },
-        "gloss": "to open",
+        "gloss": "is opened",
         "language": "he",
         "lemma": "פָּתַח",
         "morph": "HVNp3ms",
@@ -186,7 +259,7 @@
           "existing": "2zr",
           "word": 1
         },
-        "gloss": "girdle",
+        "gloss": "the belt of",
         "language": "he",
         "lemma": "אֵזוֹר",
         "morph": "HNcmsc",
@@ -202,7 +275,7 @@
           "existing": "7l9",
           "word": 1
         },
-        "gloss": "loin",
+        "gloss": "his loins",
         "language": "he",
         "lemma": "חָלָץ",
         "morph": "HNcbdc/Sp3ms",
@@ -218,7 +291,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "and not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -234,7 +307,7 @@
           "existing": "ntq",
           "word": 0
         },
-        "gloss": "to tear",
+        "gloss": "is broken",
         "language": "he",
         "lemma": "נָתַק",
         "morph": "HVNp3ms",
@@ -250,7 +323,7 @@
           "existing": "crk",
           "word": 0
         },
-        "gloss": "thong",
+        "gloss": "the strap of",
         "language": "he",
         "lemma": "שְׂרוֹךְ",
         "morph": "HNcmsc",
@@ -266,7 +339,7 @@
           "existing": "n3l",
           "word": 0
         },
-        "gloss": "sandal",
+        "gloss": "his sandals",
         "language": "he",
         "lemma": "נַעַל",
         "morph": "HNcfpc/Sp3ms",

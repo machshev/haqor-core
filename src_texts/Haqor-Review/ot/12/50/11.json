@@ -1,6 +1,79 @@
 {
   "book": 12,
   "chapter": 50,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Behold",
+        "position": 0
+      },
+      {
+        "gloss": "all of you",
+        "position": 1
+      },
+      {
+        "gloss": "kindlers of",
+        "position": 2
+      },
+      {
+        "gloss": "fire",
+        "position": 3
+      },
+      {
+        "gloss": "ones girding on",
+        "position": 4
+      },
+      {
+        "gloss": "torches",
+        "position": 5
+      },
+      {
+        "gloss": "walk",
+        "position": 6
+      },
+      {
+        "gloss": "in the light of",
+        "position": 7
+      },
+      {
+        "gloss": "your fire",
+        "position": 8
+      },
+      {
+        "gloss": "and in the torches",
+        "position": 9
+      },
+      {
+        "gloss": "you have kindled",
+        "position": 10
+      },
+      {
+        "gloss": "from my hand",
+        "position": 11
+      },
+      {
+        "gloss": "will be",
+        "position": 12
+      },
+      {
+        "gloss": "This",
+        "position": 13
+      },
+      {
+        "gloss": "for you",
+        "position": 14
+      },
+      {
+        "gloss": "in anguish",
+        "position": 15
+      },
+      {
+        "gloss": "you will lie down",
+        "position": 16
+      }
+    ],
+    "translation": "[Behold|0], [all of you|1] [kindlers of|2] [fire|3], [ones girding on|4] [torches|5], [walk|6] [in the light of|7] [your fire|8] [and in the torches|9] [you have kindled|10]! [This|13] [will be|12] [for you|14] [from my hand|11]: [you will lie down|16] [in anguish|15]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "hnh",
           "word": 1
         },
-        "gloss": "look!",
+        "gloss": "Behold",
         "language": "he",
         "lemma": "הֵן",
         "morph": "HTm",
@@ -26,7 +99,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of you",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc/Sp2mp",
@@ -42,7 +115,7 @@
           "existing": "qd7",
           "word": 1
         },
-        "gloss": "to kindle",
+        "gloss": "kindlers of",
         "language": "he",
         "lemma": "קָדַח",
         "morph": "HVqrmpc",
@@ -74,7 +147,7 @@
           "existing": "2zr",
           "word": 0
         },
-        "gloss": "to gird",
+        "gloss": "ones girding on",
         "language": "he",
         "lemma": "אָזַר",
         "morph": "HVprmpc",
@@ -90,7 +163,7 @@
           "existing": "zqq",
           "word": 3
         },
-        "gloss": "missile",
+        "gloss": "torches",
         "language": "he",
         "lemma": "זֵק",
         "morph": "HNcbpa",
@@ -106,7 +179,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "to go: walk",
+        "gloss": "walk",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqv2mp",
@@ -122,7 +195,7 @@
           "existing": "2wr",
           "word": 3
         },
-        "gloss": "flame",
+        "gloss": "in the light of",
         "language": "he",
         "lemma": "אוּר",
         "morph": "HR/Ncmsc",
@@ -138,7 +211,7 @@
           "existing": "2xh",
           "word": 0
         },
-        "gloss": "fire",
+        "gloss": "your fire",
         "language": "he",
         "lemma": "אֵשׁ",
         "morph": "HNcbsc/Sp2mp",
@@ -154,7 +227,7 @@
           "existing": "zqq",
           "word": 3
         },
-        "gloss": "missile",
+        "gloss": "and in the torches",
         "language": "he",
         "lemma": "זֵק",
         "morph": "HC/R/Ncbpa",
@@ -170,7 +243,7 @@
           "existing": "b3r",
           "word": 0
         },
-        "gloss": "to burn: burn",
+        "gloss": "you have kindled",
         "language": "he",
         "lemma": "בָּעַר",
         "morph": "HVpp2mp",
@@ -186,7 +259,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand",
+        "gloss": "from my hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc/Sp1cs",
@@ -202,7 +275,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "to be",
+        "gloss": "will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3fs",
@@ -218,7 +291,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "This",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HPdxfs",
@@ -234,7 +307,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "you",
+        "gloss": "for you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2mp",
@@ -250,7 +323,7 @@
           "existing": "39b",
           "word": 6
         },
-        "gloss": "torment",
+        "gloss": "in anguish",
         "language": "he",
         "lemma": "מַעֲצֵבָה",
         "morph": "HR/Ncfsa",
@@ -266,7 +339,7 @@
           "existing": "xkb",
           "word": 0
         },
-        "gloss": "to lie down: lay down",
+        "gloss": "you will lie down",
         "language": "he",
         "lemma": "שָׁכַב",
         "morph": "HVqi2mp/Sn",

@@ -1,6 +1,35 @@
 {
   "book": 12,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Your silver",
+        "position": 0
+      },
+      {
+        "gloss": "has become",
+        "position": 1
+      },
+      {
+        "gloss": "dross",
+        "position": 2
+      },
+      {
+        "gloss": "your wine",
+        "position": 3
+      },
+      {
+        "gloss": "diluted",
+        "position": 4
+      },
+      {
+        "gloss": "with water",
+        "position": 5
+      }
+    ],
+    "translation": "[Your silver|0] [has become|1] [dross|2], [your wine|3], [diluted|4] [with water|5]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "ksp",
           "word": 0
         },
-        "gloss": "silver: money",
+        "gloss": "Your silver",
         "language": "he",
         "lemma": "כֶּסֶף",
         "morph": "HNcmsc/Sp2fs",
@@ -26,7 +55,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "to be",
+        "gloss": "has become",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3ms",
@@ -60,7 +89,7 @@
           },
           "word": 1
         },
-        "gloss": "liquor",
+        "gloss": "your wine",
         "language": "he",
         "lemma": "סֹבֶא",
         "morph": "HNcmsc/Sp2fs",
@@ -78,7 +107,7 @@
           },
           "word": 0
         },
-        "gloss": "to weaken",
+        "gloss": "diluted",
         "language": "he",
         "lemma": "מָהַל",
         "morph": "HVqsmsa",
@@ -94,7 +123,7 @@
           "existing": "mym",
           "word": 0
         },
-        "gloss": "water",
+        "gloss": "with water",
         "language": "he",
         "lemma": "מַיִם",
         "morph": "HRd/Ncmpa",

@@ -1,6 +1,43 @@
 {
   "book": 12,
   "chapter": 28,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "all of",
+        "position": 0
+      },
+      {
+        "gloss": "the day",
+        "position": 1
+      },
+      {
+        "gloss": "Is plowing",
+        "position": 2
+      },
+      {
+        "gloss": "a plowman",
+        "position": 3
+      },
+      {
+        "gloss": "to sow",
+        "position": 4
+      },
+      {
+        "gloss": "Does he open",
+        "position": 5
+      },
+      {
+        "gloss": "and harrow",
+        "position": 6
+      },
+      {
+        "gloss": "his ground",
+        "position": 7
+      }
+    ],
+    "translation": "[Is|2] [a plowman|3] [plowing|2] [all of|0] [the day|1] [to sow|4]? [Does he open|5] [and harrow|6] [his ground|7]?"
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HTi/Ncmsc",
@@ -26,7 +63,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "day: daily",
+        "gloss": "the day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmsa",
@@ -42,7 +79,7 @@
           "existing": "7rx",
           "word": 3
         },
-        "gloss": "to plow/plot",
+        "gloss": "Is plowing",
         "language": "he",
         "lemma": "חָרַשׁ",
         "morph": "HVqi3ms",
@@ -58,7 +95,7 @@
           "existing": "7rx",
           "word": 3
         },
-        "gloss": "to plow/plot",
+        "gloss": "a plowman",
         "language": "he",
         "lemma": "חָרַשׁ",
         "morph": "HTd/Vqrmsa",
@@ -90,7 +127,7 @@
           "existing": "pt7",
           "word": 0
         },
-        "gloss": "to open",
+        "gloss": "Does he open",
         "language": "he",
         "lemma": "פָּתַח",
         "morph": "HVpi3ms",
@@ -106,7 +143,7 @@
           "existing": "cdd",
           "word": 0
         },
-        "gloss": "harrow",
+        "gloss": "and harrow",
         "language": "he",
         "lemma": "שָׂדַד",
         "morph": "HC/Vpi3ms",
@@ -122,7 +159,7 @@
           "existing": "2dm",
           "word": 1
         },
-        "gloss": "land: soil",
+        "gloss": "his ground",
         "language": "he",
         "lemma": "אֲדָמָה",
         "morph": "HNcfsc/Sp3ms",

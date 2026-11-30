@@ -1,6 +1,35 @@
 {
   "book": 12,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "a word",
+        "position": 0
+      },
+      {
+        "gloss": "has sent",
+        "position": 1
+      },
+      {
+        "gloss": "The Lord",
+        "position": 2
+      },
+      {
+        "gloss": "against Jacob",
+        "position": 3
+      },
+      {
+        "gloss": "and it has fallen",
+        "position": 4
+      },
+      {
+        "gloss": "on Israel",
+        "position": 5
+      }
+    ],
+    "translation": "[The Lord|2] [has sent|1] [a word|0] [against Jacob|3], [and it has fallen|4] [on Israel|5]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "word",
+        "gloss": "a word",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmsa",
@@ -26,7 +55,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "to send: depart",
+        "gloss": "has sent",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HVqp3ms",
@@ -42,7 +71,7 @@
           "existing": "2dn",
           "word": 0
         },
-        "gloss": "lord",
+        "gloss": "The Lord",
         "language": "he",
         "lemma": "אָדוֹן",
         "morph": "HNcmpc/Sp1cs",
@@ -58,7 +87,7 @@
           "existing": "ya3eaqob",
           "word": 0
         },
-        "gloss": "Jacob",
+        "gloss": "against Jacob",
         "language": "he",
         "lemma": "יַעֲקֹב",
         "morph": "HR/Np",
@@ -74,7 +103,7 @@
           "existing": "npl",
           "word": 0
         },
-        "gloss": "to fall: fall",
+        "gloss": "and it has fallen",
         "language": "he",
         "lemma": "נָפַל",
         "morph": "HC/Vqq3ms",
@@ -90,7 +119,7 @@
           "existing": "yiceraa2eel",
           "word": 0
         },
-        "gloss": "Israel",
+        "gloss": "on Israel",
         "language": "he",
         "lemma": "יִשְׂרָאֵל",
         "morph": "HR/Np",

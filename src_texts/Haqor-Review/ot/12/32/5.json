@@ -1,6 +1,47 @@
 {
   "book": 12,
   "chapter": 32,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "no",
+        "position": 0
+      },
+      {
+        "gloss": "It will be called",
+        "position": 1
+      },
+      {
+        "gloss": "longer",
+        "position": 2
+      },
+      {
+        "gloss": "to the fool",
+        "position": 3
+      },
+      {
+        "gloss": "honorable",
+        "position": 4
+      },
+      {
+        "gloss": "and of the scoundrel",
+        "position": 5
+      },
+      {
+        "gloss": "not",
+        "position": 6
+      },
+      {
+        "gloss": "it will be said",
+        "position": 7
+      },
+      {
+        "gloss": "noble",
+        "position": 8
+      }
+    ],
+    "translation": "[It will|1] [no|0] [longer|2] [be called|1] [to the fool|3], “[noble|8],” [and|5] [it will|7] [not|6] [be said|7] [of the scoundrel|5], “[honorable|4].”"
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "no",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -26,7 +67,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "to call: call by",
+        "gloss": "It will be called",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HVNi3ms",
@@ -42,7 +83,7 @@
           "existing": "3wd",
           "word": 0
         },
-        "gloss": "still",
+        "gloss": "longer",
         "language": "he",
         "lemma": "עוֹד",
         "morph": "HD",
@@ -58,7 +99,7 @@
           "existing": "nbl",
           "word": 3
         },
-        "gloss": "foolish",
+        "gloss": "to the fool",
         "language": "he",
         "lemma": "נָבָל",
         "morph": "HR/Aamsa",
@@ -74,7 +115,7 @@
           "existing": "ndb",
           "word": 0
         },
-        "gloss": "noble",
+        "gloss": "honorable",
         "language": "he",
         "lemma": "נָדִיב",
         "morph": "HAamsa",
@@ -92,7 +133,7 @@
           },
           "word": 2
         },
-        "gloss": "rogue",
+        "gloss": "and of the scoundrel",
         "language": "he",
         "lemma": "כִּילַי",
         "morph": "HC/R/Ncmsa",
@@ -124,7 +165,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "it will be said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVNi3ms",
@@ -140,7 +181,7 @@
           "existing": "yx3",
           "word": 5
         },
-        "gloss": "rich",
+        "gloss": "noble",
         "language": "he",
         "lemma": "שׁוֹעַ",
         "morph": "HNcmsa",

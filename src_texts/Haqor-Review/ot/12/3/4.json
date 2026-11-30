@@ -1,6 +1,35 @@
 {
   "book": 12,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I will make",
+        "position": 0
+      },
+      {
+        "gloss": "youths",
+        "position": 1
+      },
+      {
+        "gloss": "their princes",
+        "position": 2
+      },
+      {
+        "gloss": "and capriciousness",
+        "position": 3
+      },
+      {
+        "gloss": "will rule",
+        "position": 4
+      },
+      {
+        "gloss": "over them",
+        "position": 5
+      }
+    ],
+    "translation": "[And I will make|0] [youths|1] [their princes|2], [and capriciousness|3] [will rule|4] [over them|5]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "to give: make",
+        "gloss": "And I will make",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqq1cs",
@@ -26,7 +55,7 @@
           "existing": "n3r",
           "word": 0
         },
-        "gloss": "youth",
+        "gloss": "youths",
         "language": "he",
         "lemma": "נַעַר",
         "morph": "HNcmpa",
@@ -42,7 +71,7 @@
           "existing": "crh",
           "word": 0
         },
-        "gloss": "ruler",
+        "gloss": "their princes",
         "language": "he",
         "lemma": "שַׂר",
         "morph": "HNcmpc/Sp3mp",
@@ -58,7 +87,7 @@
           "existing": "3ll",
           "word": 6
         },
-        "gloss": "caprice",
+        "gloss": "and capriciousness",
         "language": "he",
         "lemma": "תַּעֲלוּלִים",
         "morph": "HC/Ncmpa",
@@ -74,7 +103,7 @@
           "existing": "mxl",
           "word": 0
         },
-        "gloss": "to rule",
+        "gloss": "will rule",
         "language": "he",
         "lemma": "מָשַׁל",
         "morph": "HVqi3mp",
@@ -90,7 +119,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "them",
+        "gloss": "over them",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3mp",

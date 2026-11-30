@@ -1,6 +1,51 @@
 {
   "book": 12,
   "chapter": 21,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "wanders",
+        "position": 0
+      },
+      {
+        "gloss": "My heart",
+        "position": 1
+      },
+      {
+        "gloss": "horror",
+        "position": 2
+      },
+      {
+        "gloss": "terrifies me",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "The twilight of",
+        "position": 5
+      },
+      {
+        "gloss": "my desire",
+        "position": 6
+      },
+      {
+        "gloss": "he has made",
+        "position": 7
+      },
+      {
+        "gloss": "for me",
+        "position": 8
+      },
+      {
+        "gloss": "trembling",
+        "position": 9
+      }
+    ],
+    "translation": "[My heart|1] [wanders|0]; [horror|2] [terrifies me|3]. {([object|4])} [The twilight of|5] [my desire|6], [he has made|7] [trembling|9] [for me|8]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "t3h",
           "word": 0
         },
-        "gloss": "to go astray",
+        "gloss": "wanders",
         "language": "he",
         "lemma": "תָּעָה",
         "morph": "HVqp3ms",
@@ -26,7 +71,7 @@
           "existing": "lbb",
           "word": 1
         },
-        "gloss": "heart",
+        "gloss": "My heart",
         "language": "he",
         "lemma": "לֵבָב",
         "morph": "HNcmsc/Sp1cs",
@@ -42,7 +87,7 @@
           "existing": "pl9",
           "word": 0
         },
-        "gloss": "shuddering",
+        "gloss": "horror",
         "language": "he",
         "lemma": "פַּלָּצוּת",
         "morph": "HNcfsa",
@@ -58,7 +103,7 @@
           "existing": "b3t",
           "word": 0
         },
-        "gloss": "to terrify",
+        "gloss": "terrifies me",
         "language": "he",
         "lemma": "בָּעַת",
         "morph": "HVpp3fs/Sp1cs",
@@ -74,7 +119,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +135,7 @@
           "existing": "nxp",
           "word": 2
         },
-        "gloss": "twilight",
+        "gloss": "The twilight of",
         "language": "he",
         "lemma": "נֶשֶׁף",
         "morph": "HNcmsc",
@@ -106,7 +151,7 @@
           "existing": "7xq",
           "word": 4
         },
-        "gloss": "desire",
+        "gloss": "my desire",
         "language": "he",
         "lemma": "חֵשֶׁק",
         "morph": "HNcmsc/Sp1cs",
@@ -122,7 +167,7 @@
           "existing": "cwm",
           "word": 0
         },
-        "gloss": "to set: make",
+        "gloss": "he has made",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HVqp3ms",
@@ -138,7 +183,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "me",
+        "gloss": "for me",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp1cs",

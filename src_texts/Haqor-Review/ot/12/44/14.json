@@ -1,6 +1,67 @@
 {
   "book": 12,
   "chapter": 44,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He cuts down",
+        "position": 0
+      },
+      {
+        "gloss": "for it",
+        "position": 1
+      },
+      {
+        "gloss": "cedars",
+        "position": 2
+      },
+      {
+        "gloss": "or he takes",
+        "position": 3
+      },
+      {
+        "gloss": "a cypress",
+        "position": 4
+      },
+      {
+        "gloss": "or an oak",
+        "position": 5
+      },
+      {
+        "gloss": "and secures it",
+        "position": 6
+      },
+      {
+        "gloss": "for himself",
+        "position": 7
+      },
+      {
+        "gloss": "among the trees of",
+        "position": 8
+      },
+      {
+        "gloss": "the forest",
+        "position": 9
+      },
+      {
+        "gloss": "he planted",
+        "position": 10
+      },
+      {
+        "gloss": "a pine tree",
+        "position": 11
+      },
+      {
+        "gloss": "and the rain",
+        "position": 12
+      },
+      {
+        "gloss": "it made grow",
+        "position": 13
+      }
+    ],
+    "translation": "[He cuts down|0] [cedars|2] [for it|1], [or he takes|3] [a cypress|4] [or an oak|5] [and secures|6] {[it|13]} [for himself|7] [among the trees of|8] [the forest|9]; [he planted|10] [a pine tree|11] [and the rain|12] [made|13] {[it|6]} [grow|13]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "krt",
           "word": 0
         },
-        "gloss": "to cut: cut",
+        "gloss": "He cuts down",
         "language": "he",
         "lemma": "כָּרַת",
         "morph": "HR/Vqc",
@@ -26,7 +87,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "him",
+        "gloss": "for it",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -42,7 +103,7 @@
           "existing": "2rz",
           "word": 0
         },
-        "gloss": "cedar",
+        "gloss": "cedars",
         "language": "he",
         "lemma": "אֶרֶז",
         "morph": "HNcmpa",
@@ -58,7 +119,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "to take: take",
+        "gloss": "or he takes",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqw3ms",
@@ -76,7 +137,7 @@
           },
           "word": 0
         },
-        "gloss": "cypress",
+        "gloss": "a cypress",
         "language": "he",
         "lemma": "תִּרְזָה",
         "morph": "HNcfsa",
@@ -93,7 +154,7 @@
           "existing": "2wl",
           "word": 9
         },
-        "gloss": "oak",
+        "gloss": "or an oak",
         "language": "he",
         "lemma": "אַלּוֹן",
         "morph": "HC/Ncmsa",
@@ -109,7 +170,7 @@
           "existing": "2m9",
           "word": 0
         },
-        "gloss": "to strengthen",
+        "gloss": "and secures it",
         "language": "he",
         "lemma": "אָמֵץ",
         "morph": "HC/Vpw3ms",
@@ -125,7 +186,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "him",
+        "gloss": "for himself",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -141,7 +202,7 @@
           "existing": "39h",
           "word": 0
         },
-        "gloss": "tree",
+        "gloss": "among the trees of",
         "language": "he",
         "lemma": "עֵץ",
         "morph": "HR/Ncmpc",
@@ -157,7 +218,7 @@
           "existing": "y3r",
           "word": 0
         },
-        "gloss": "wood",
+        "gloss": "the forest",
         "language": "he",
         "lemma": "יַעַר",
         "morph": "HNcmsa",
@@ -173,7 +234,7 @@
           "existing": "n63",
           "word": 0
         },
-        "gloss": "to plant",
+        "gloss": "he planted",
         "language": "he",
         "lemma": "נָטַע",
         "morph": "HVqp3ms",
@@ -189,7 +250,7 @@
           "existing": "2rn",
           "word": 1
         },
-        "gloss": "fir",
+        "gloss": "a pine tree",
         "language": "he",
         "lemma": "אֹרֶן",
         "morph": "HNcmsa",
@@ -205,7 +266,7 @@
           "existing": "gxm",
           "word": 0
         },
-        "gloss": "rain",
+        "gloss": "and the rain",
         "language": "he",
         "lemma": "גֶּשֶׁם",
         "morph": "HC/Ncmsa",
@@ -221,7 +282,7 @@
           "existing": "gdl",
           "word": 1
         },
-        "gloss": "to magnify",
+        "gloss": "it made grow",
         "language": "he",
         "lemma": "גָּדַל",
         "morph": "HVpi3ms",

@@ -1,6 +1,51 @@
 {
   "book": 12,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "you will be",
+        "position": 1
+      },
+      {
+        "gloss": "like an oak",
+        "position": 2
+      },
+      {
+        "gloss": "withering",
+        "position": 3
+      },
+      {
+        "gloss": "its leaf",
+        "position": 4
+      },
+      {
+        "gloss": "and like a garden",
+        "position": 5
+      },
+      {
+        "gloss": "that",
+        "position": 6
+      },
+      {
+        "gloss": "water",
+        "position": 7
+      },
+      {
+        "gloss": "no",
+        "position": 8
+      },
+      {
+        "gloss": "is to it",
+        "position": 9
+      }
+    ],
+    "translation": "[For|0] [you will be|1] [like an oak|2], [its leaf|4] [withering|3], [and like a garden|5] [that|6] [no|8] [water|7] {[is|9]} [to it|9]."
+  },
   "source": "ot",
   "verse": 30,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +71,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "to be",
+        "gloss": "you will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi2mp",
@@ -42,7 +87,7 @@
           "existing": "2wl",
           "word": 4
         },
-        "gloss": "oak",
+        "gloss": "like an oak",
         "language": "he",
         "lemma": "אֵלָה",
         "morph": "HR/Ncfsa",
@@ -58,7 +103,7 @@
           "existing": "nbl",
           "word": 0
         },
-        "gloss": "to wither",
+        "gloss": "withering",
         "language": "he",
         "lemma": "נָבֵל",
         "morph": "HVqrfsc",
@@ -74,7 +119,7 @@
           "existing": "3lh",
           "word": 4
         },
-        "gloss": "leaf",
+        "gloss": "its leaf",
         "language": "he",
         "lemma": "עָלֶה",
         "morph": "HNcmsc/Sp3fs",
@@ -90,7 +135,7 @@
           "existing": "gnn",
           "word": 3
         },
-        "gloss": "garden",
+        "gloss": "and like a garden",
         "language": "he",
         "lemma": "גַּנָּה",
         "morph": "HC/R/Ncfsa",
@@ -106,7 +151,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -138,7 +183,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "nothing",
+        "gloss": "no",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HTn",
@@ -154,7 +199,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "her",
+        "gloss": "is to it",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3fs",

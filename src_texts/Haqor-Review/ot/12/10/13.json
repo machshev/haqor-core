@@ -1,6 +1,75 @@
 {
   "book": 12,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "he has said",
+        "position": 1
+      },
+      {
+        "gloss": "By the strength of",
+        "position": 2
+      },
+      {
+        "gloss": "my hand",
+        "position": 3
+      },
+      {
+        "gloss": "I have done it",
+        "position": 4
+      },
+      {
+        "gloss": "and by my wisdom",
+        "position": 5
+      },
+      {
+        "gloss": "for",
+        "position": 6
+      },
+      {
+        "gloss": "I understand",
+        "position": 7
+      },
+      {
+        "gloss": "And I have removed",
+        "position": 8
+      },
+      {
+        "gloss": "the borders of",
+        "position": 9
+      },
+      {
+        "gloss": "peoples",
+        "position": 10
+      },
+      {
+        "gloss": "and their treasures",
+        "position": 11
+      },
+      {
+        "gloss": "I have plundered",
+        "position": 12
+      },
+      {
+        "gloss": "and I have brought down",
+        "position": 13
+      },
+      {
+        "gloss": "like a mighty one",
+        "position": 14
+      },
+      {
+        "gloss": "the sitters",
+        "position": 15
+      }
+    ],
+    "translation": "[For|0] [he has said|1], “[By the strength of|2] [my hand|3] [I have done|4] {[it|4]}, [and by my wisdom|5], [for|6] [I understand|7]. [And I have removed|8] [the borders of|9] [peoples|10], [and|11] [I have plundered|12] [their treasures|11], [and|13] [like a mighty|14] {[one|14]}, [I have brought down|13] [the sitters|15]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +95,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "he has said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -42,7 +111,7 @@
           "existing": "kw7",
           "word": 0
         },
-        "gloss": "strength",
+        "gloss": "By the strength of",
         "language": "he",
         "lemma": "כֹּחַ",
         "morph": "HR/Ncmsc",
@@ -58,7 +127,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand: power",
+        "gloss": "my hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp1cs",
@@ -74,7 +143,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to make: do",
+        "gloss": "I have done it",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp1cs",
@@ -90,7 +159,7 @@
           "existing": "7km",
           "word": 0
         },
-        "gloss": "wisdom",
+        "gloss": "and by my wisdom",
         "language": "he",
         "lemma": "חָכְמָה",
         "morph": "HC/R/Ncfsc/Sp1cs",
@@ -122,7 +191,7 @@
           "existing": "byn",
           "word": 1
         },
-        "gloss": "to understand",
+        "gloss": "I understand",
         "language": "he",
         "lemma": "בִּין",
         "morph": "HVNp1cs",
@@ -138,7 +207,7 @@
           "existing": "swr",
           "word": 0
         },
-        "gloss": "to turn aside: remove",
+        "gloss": "And I have removed",
         "language": "he",
         "lemma": "סוּר",
         "morph": "HC/Vhi1cs",
@@ -154,7 +223,7 @@
           "existing": "gbl",
           "word": 1
         },
-        "gloss": "border",
+        "gloss": "the borders of",
         "language": "he",
         "lemma": "גְּבוּלָה",
         "morph": "HNcfpc",
@@ -170,7 +239,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people",
+        "gloss": "peoples",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmpa",
@@ -186,7 +255,7 @@
           "existing": "3td",
           "word": 1
         },
-        "gloss": "ready",
+        "gloss": "and their treasures",
         "language": "he",
         "lemma": "עָתִיד",
         "morph": "HC/Aampc/Sp3mp",
@@ -202,7 +271,7 @@
           "existing": "xsh",
           "word": 0
         },
-        "gloss": "to plunder",
+        "gloss": "I have plundered",
         "language": "he",
         "lemma": "שָׁסָה",
         "morph": "HVmp1cs",
@@ -218,7 +287,7 @@
           "existing": "yrd",
           "word": 0
         },
-        "gloss": "to go down",
+        "gloss": "and I have brought down",
         "language": "he",
         "lemma": "יָרַד",
         "morph": "HC/Vhi1cs",
@@ -234,7 +303,7 @@
           "existing": "2br",
           "word": 0
         },
-        "gloss": "mighty: ox",
+        "gloss": "like a mighty one",
         "language": "he",
         "lemma": "אַבִּיר",
         "morph": "HR/Aamsa",
@@ -250,7 +319,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "to dwell",
+        "gloss": "the sitters",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HVqrmpa",

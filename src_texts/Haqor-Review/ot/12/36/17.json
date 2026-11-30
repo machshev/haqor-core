@@ -1,6 +1,63 @@
 {
   "book": 12,
   "chapter": 36,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "until",
+        "position": 0
+      },
+      {
+        "gloss": "I come",
+        "position": 1
+      },
+      {
+        "gloss": "and take",
+        "position": 2
+      },
+      {
+        "gloss": "you",
+        "position": 3
+      },
+      {
+        "gloss": "to",
+        "position": 4
+      },
+      {
+        "gloss": "a land",
+        "position": 5
+      },
+      {
+        "gloss": "like your land",
+        "position": 6
+      },
+      {
+        "gloss": "a land of",
+        "position": 7
+      },
+      {
+        "gloss": "grain",
+        "position": 8
+      },
+      {
+        "gloss": "and new wine",
+        "position": 9
+      },
+      {
+        "gloss": "a land of",
+        "position": 10
+      },
+      {
+        "gloss": "bread",
+        "position": 11
+      },
+      {
+        "gloss": "and vineyards",
+        "position": 12
+      }
+    ],
+    "translation": "[until|0] [I come|1] [and take|2] [you|3] [to|4] [a land|5] [like your land|6], [a land of|7] [grain|8] [and new wine|9], [a land of|10] [bread|11] [and vineyards|12],"
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "till",
+        "gloss": "until",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -26,7 +83,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "to come (in): come",
+        "gloss": "I come",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqc/Sp1cs",
@@ -42,7 +99,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "to take: take",
+        "gloss": "and take",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqq1cs",
@@ -58,7 +115,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2mp",
@@ -74,7 +131,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to(wards)",
+        "gloss": "to",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -90,7 +147,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land: country/planet",
+        "gloss": "a land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HNcbsa",
@@ -106,7 +163,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land: country/planet",
+        "gloss": "like your land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HR/Ncbsc/Sp2mp",
@@ -122,7 +179,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land: country/planet",
+        "gloss": "a land of",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HNcbsc",
@@ -154,7 +211,7 @@
           "existing": "yrx",
           "word": 1
         },
-        "gloss": "new wine",
+        "gloss": "and new wine",
         "language": "he",
         "lemma": "תִּירוֹשׁ",
         "morph": "HC/Ncmsa",
@@ -170,7 +227,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land: country/planet",
+        "gloss": "a land of",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HNcbsc",
@@ -186,7 +243,7 @@
           "existing": "l7m",
           "word": 0
         },
-        "gloss": "food: bread",
+        "gloss": "bread",
         "language": "he",
         "lemma": "לֶחֶם",
         "morph": "HNcbsa",
@@ -202,7 +259,7 @@
           "existing": "krm",
           "word": 0
         },
-        "gloss": "vineyard",
+        "gloss": "and vineyards",
         "language": "he",
         "lemma": "כֶּרֶם",
         "morph": "HC/Ncbpa",

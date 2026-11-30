@@ -1,6 +1,35 @@
 {
   "book": 12,
   "chapter": 43,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Your father",
+        "position": 0
+      },
+      {
+        "gloss": "first",
+        "position": 1
+      },
+      {
+        "gloss": "sinned",
+        "position": 2
+      },
+      {
+        "gloss": "and your representatives",
+        "position": 3
+      },
+      {
+        "gloss": "transgressed",
+        "position": 4
+      },
+      {
+        "gloss": "against me",
+        "position": 5
+      }
+    ],
+    "translation": "[Your|0] [first|1] [father|0] [sinned|2], [and your representatives|3] [transgressed|4] [against me|5]."
+  },
   "source": "ot",
   "verse": 27,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father",
+        "gloss": "Your father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp2ms",
@@ -42,7 +71,7 @@
           "existing": "762",
           "word": 1
         },
-        "gloss": "to sin",
+        "gloss": "sinned",
         "language": "he",
         "lemma": "חָטָא",
         "morph": "HVqp3ms",
@@ -58,7 +87,7 @@
           "existing": "ly9",
           "word": 0
         },
-        "gloss": "to mock",
+        "gloss": "and your representatives",
         "language": "he",
         "lemma": "לִיץ",
         "morph": "HC/Vhrmpc/Sp2ms",
@@ -74,7 +103,7 @@
           "existing": "px3",
           "word": 1
         },
-        "gloss": "to transgress",
+        "gloss": "transgressed",
         "language": "he",
         "lemma": "פָּשַׁע",
         "morph": "HVqp3cp",
@@ -90,7 +119,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "me",
+        "gloss": "against me",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp1cs",

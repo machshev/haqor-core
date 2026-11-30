@@ -1,6 +1,43 @@
 {
   "book": 12,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Woe to",
+        "position": 0
+      },
+      {
+        "gloss": "Assyria",
+        "position": 1
+      },
+      {
+        "gloss": "the rod of",
+        "position": 2
+      },
+      {
+        "gloss": "my nose",
+        "position": 3
+      },
+      {
+        "gloss": "and the staff",
+        "position": 4
+      },
+      {
+        "gloss": "it is",
+        "position": 5
+      },
+      {
+        "gloss": "in their hand",
+        "position": 6
+      },
+      {
+        "gloss": "my fury",
+        "position": 7
+      }
+    ],
+    "translation": "[Woe to|0] [Assyria|1], [the rod of|2] [my nose|3], [and the staff|4] [in their hand|6], [it|5] {[is|5]} [my fury|7]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "hwy",
           "word": 0
         },
-        "gloss": "woe!",
+        "gloss": "Woe to",
         "language": "he",
         "lemma": "הוֹי",
         "morph": "HTj",
@@ -26,7 +63,7 @@
           "existing": "2axxwwr",
           "word": 0
         },
-        "gloss": "Asshur",
+        "gloss": "Assyria",
         "language": "he",
         "lemma": "אַשּׁוּר",
         "morph": "HNp",
@@ -43,7 +80,7 @@
           "existing": "xb6",
           "word": 0
         },
-        "gloss": "tribe: staff",
+        "gloss": "the rod of",
         "language": "he",
         "lemma": "שֵׁבֶט",
         "morph": "HNcmsc",
@@ -59,7 +96,7 @@
           "existing": "2np",
           "word": 0
         },
-        "gloss": "face: anger",
+        "gloss": "my nose",
         "language": "he",
         "lemma": "אַף",
         "morph": "HNcmsc/Sp1cs",
@@ -75,7 +112,7 @@
           "existing": "n6h",
           "word": 0
         },
-        "gloss": "tribe: rod",
+        "gloss": "and the staff",
         "language": "he",
         "lemma": "מַטֶּה",
         "morph": "HC/Ncmsa",
@@ -91,7 +128,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he/she/it",
+        "gloss": "it is",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -107,7 +144,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand",
+        "gloss": "in their hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc/Sp3mp",
@@ -123,7 +160,7 @@
           "existing": "z3m",
           "word": 0
         },
-        "gloss": "indignation",
+        "gloss": "my fury",
         "language": "he",
         "lemma": "זַעַם",
         "morph": "HNcmsc/Sp1cs",

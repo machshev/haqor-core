@@ -1,6 +1,51 @@
 {
   "book": 12,
   "chapter": 42,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "to open",
+        "position": 0
+      },
+      {
+        "gloss": "eyes",
+        "position": 1
+      },
+      {
+        "gloss": "blind",
+        "position": 2
+      },
+      {
+        "gloss": "to bring forth",
+        "position": 3
+      },
+      {
+        "gloss": "from the dungeon",
+        "position": 4
+      },
+      {
+        "gloss": "the prisoner",
+        "position": 5
+      },
+      {
+        "gloss": "from the house of",
+        "position": 6
+      },
+      {
+        "gloss": "confinement",
+        "position": 7
+      },
+      {
+        "gloss": "the dwellers of",
+        "position": 8
+      },
+      {
+        "gloss": "darkness",
+        "position": 9
+      }
+    ],
+    "translation": "[to open|0] [blind|2] [eyes|1], [to bring forth|3] [the prisoner|5] [from the dungeon|4], [from the house of|6] [confinement|7], [the dwellers of|8] [darkness|9]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -26,7 +71,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "eye",
+        "gloss": "eyes",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HNcbda",
@@ -58,7 +103,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "to come out: send",
+        "gloss": "to bring forth",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HR/Vhc",
@@ -74,7 +119,7 @@
           "existing": "sgr",
           "word": 4
         },
-        "gloss": "locksmith",
+        "gloss": "from the dungeon",
         "language": "he",
         "lemma": "מַסְגֵּר",
         "morph": "HR/Ncmsa",
@@ -90,7 +135,7 @@
           "existing": "2sr",
           "word": 5
         },
-        "gloss": "prisoner",
+        "gloss": "the prisoner",
         "language": "he",
         "lemma": "אַסִּיר",
         "morph": "HNcmsa",
@@ -106,7 +151,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "house: home",
+        "gloss": "from the house of",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HR/Ncmsc",
@@ -122,7 +167,7 @@
           "existing": "kl2",
           "word": 1
         },
-        "gloss": "prison",
+        "gloss": "confinement",
         "language": "he",
         "lemma": "כֶּלֶא",
         "morph": "HNcmsa",
@@ -138,7 +183,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "to dwell",
+        "gloss": "the dwellers of",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HVqrmpc",

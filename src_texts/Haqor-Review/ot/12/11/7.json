@@ -1,6 +1,51 @@
 {
   "book": 12,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And the cow",
+        "position": 0
+      },
+      {
+        "gloss": "and the bear",
+        "position": 1
+      },
+      {
+        "gloss": "will graze",
+        "position": 2
+      },
+      {
+        "gloss": "together",
+        "position": 3
+      },
+      {
+        "gloss": "will lie down",
+        "position": 4
+      },
+      {
+        "gloss": "their young",
+        "position": 5
+      },
+      {
+        "gloss": "and the lion",
+        "position": 6
+      },
+      {
+        "gloss": "like the ox",
+        "position": 7
+      },
+      {
+        "gloss": "will eat",
+        "position": 8
+      },
+      {
+        "gloss": "straw",
+        "position": 9
+      }
+    ],
+    "translation": "[And the cow|0] [and the bear|1] [will graze|2] [together|3]; [their young|5] [will lie down|4], [and the lion|6] [will eat|8] [straw|9] [like the ox|7]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "prr",
           "word": 2
         },
-        "gloss": "heifer",
+        "gloss": "And the cow",
         "language": "he",
         "lemma": "פָּרָה",
         "morph": "HC/Ncfsa",
@@ -26,7 +71,7 @@
           "existing": "dbb",
           "word": 0
         },
-        "gloss": "bear",
+        "gloss": "and the bear",
         "language": "he",
         "lemma": "דֹּב",
         "morph": "HC/Ncmsa",
@@ -42,7 +87,7 @@
           "existing": "r3h",
           "word": 0
         },
-        "gloss": "to accompany",
+        "gloss": "will graze",
         "language": "he",
         "lemma": "רָעָה",
         "morph": "HVqi3fp",
@@ -74,7 +119,7 @@
           "existing": "rb9",
           "word": 0
         },
-        "gloss": "to stretch",
+        "gloss": "will lie down",
         "language": "he",
         "lemma": "רָבַץ",
         "morph": "HVqi3mp",
@@ -90,7 +135,7 @@
           "existing": "yld",
           "word": 1
         },
-        "gloss": "youth",
+        "gloss": "their young",
         "language": "he",
         "lemma": "יֶלֶד",
         "morph": "HNcmpc/Sp3fp",
@@ -106,7 +151,7 @@
           "existing": "2rh",
           "word": 0
         },
-        "gloss": "lion",
+        "gloss": "and the lion",
         "language": "he",
         "lemma": "אַרְיֵה",
         "morph": "HC/Ncmsa",
@@ -122,7 +167,7 @@
           "existing": "bqr",
           "word": 1
         },
-        "gloss": "cattle",
+        "gloss": "like the ox",
         "language": "he",
         "lemma": "בָּקָר",
         "morph": "HRd/Ncbsa",
@@ -138,7 +183,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "to eat",
+        "gloss": "will eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi3ms",

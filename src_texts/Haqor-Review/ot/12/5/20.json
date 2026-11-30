@@ -1,6 +1,75 @@
 {
   "book": 12,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Woe to",
+        "position": 0
+      },
+      {
+        "gloss": "the ones saying of",
+        "position": 1
+      },
+      {
+        "gloss": "evil",
+        "position": 2
+      },
+      {
+        "gloss": "Good",
+        "position": 3
+      },
+      {
+        "gloss": "and of good",
+        "position": 4
+      },
+      {
+        "gloss": "Evil",
+        "position": 5
+      },
+      {
+        "gloss": "the ones putting",
+        "position": 6
+      },
+      {
+        "gloss": "darkness",
+        "position": 7
+      },
+      {
+        "gloss": "for light",
+        "position": 8
+      },
+      {
+        "gloss": "and light",
+        "position": 9
+      },
+      {
+        "gloss": "for darkness",
+        "position": 10
+      },
+      {
+        "gloss": "the ones putting",
+        "position": 11
+      },
+      {
+        "gloss": "bitter",
+        "position": 12
+      },
+      {
+        "gloss": "for sweet",
+        "position": 13
+      },
+      {
+        "gloss": "and sweet",
+        "position": 14
+      },
+      {
+        "gloss": "for bitter",
+        "position": 15
+      }
+    ],
+    "translation": "[Woe to|0] [the ones saying of|1] [evil|2], “[Good|3],” [and of good|4], “[Evil|5],” [the ones putting|6] [darkness|7] [for light|8] [and light|9] [for darkness|10], [the ones putting|11] [bitter|12] [for sweet|13] [and sweet|14] [for bitter|15]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "hwy",
           "word": 0
         },
-        "gloss": "woe!",
+        "gloss": "Woe to",
         "language": "he",
         "lemma": "הוֹי",
         "morph": "HTj",
@@ -26,7 +95,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "the ones saying of",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HTd/Vqrmpa",
@@ -42,7 +111,7 @@
           "existing": "r33",
           "word": 1
         },
-        "gloss": "bad: evil",
+        "gloss": "evil",
         "language": "he",
         "lemma": "רַע",
         "morph": "HRd/Aamsa",
@@ -58,7 +127,7 @@
           "existing": "6wb",
           "word": 1
         },
-        "gloss": "good",
+        "gloss": "Good",
         "language": "he",
         "lemma": "טוֹב",
         "morph": "HAamsa",
@@ -74,7 +143,7 @@
           "existing": "6wb",
           "word": 1
         },
-        "gloss": "good",
+        "gloss": "and of good",
         "language": "he",
         "lemma": "טוֹב",
         "morph": "HC/Rd/Aamsa",
@@ -90,7 +159,7 @@
           "existing": "r33",
           "word": 1
         },
-        "gloss": "bad: evil",
+        "gloss": "Evil",
         "language": "he",
         "lemma": "רַע",
         "morph": "HAamsa",
@@ -106,7 +175,7 @@
           "existing": "cwm",
           "word": 0
         },
-        "gloss": "to set: put",
+        "gloss": "the ones putting",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HVqrmpa",
@@ -138,7 +207,7 @@
           "existing": "2wr",
           "word": 0
         },
-        "gloss": "light",
+        "gloss": "for light",
         "language": "he",
         "lemma": "אוֹר",
         "morph": "HR/Ncbsa",
@@ -154,7 +223,7 @@
           "existing": "2wr",
           "word": 0
         },
-        "gloss": "light",
+        "gloss": "and light",
         "language": "he",
         "lemma": "אוֹר",
         "morph": "HC/Ncbsa",
@@ -170,7 +239,7 @@
           "existing": "7xk",
           "word": 0
         },
-        "gloss": "darkness",
+        "gloss": "for darkness",
         "language": "he",
         "lemma": "חֹשֶׁךְ",
         "morph": "HR/Ncmsa",
@@ -186,7 +255,7 @@
           "existing": "cwm",
           "word": 0
         },
-        "gloss": "to set: put",
+        "gloss": "the ones putting",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HVqrmpa",
@@ -218,7 +287,7 @@
           "existing": "mtq",
           "word": 0
         },
-        "gloss": "sweet",
+        "gloss": "for sweet",
         "language": "he",
         "lemma": "מָתוֹק",
         "morph": "HR/Aamsa",
@@ -234,7 +303,7 @@
           "existing": "mtq",
           "word": 0
         },
-        "gloss": "sweet",
+        "gloss": "and sweet",
         "language": "he",
         "lemma": "מָתוֹק",
         "morph": "HC/Aamsa",
@@ -250,7 +319,7 @@
           "existing": "mrr",
           "word": 0
         },
-        "gloss": "bitter",
+        "gloss": "for bitter",
         "language": "he",
         "lemma": "מַר",
         "morph": "HR/Aamsa",

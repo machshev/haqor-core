@@ -1,6 +1,47 @@
 {
   "book": 12,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "object",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh of",
+        "position": 1
+      },
+      {
+        "gloss": "Armies",
+        "position": 2
+      },
+      {
+        "gloss": "him",
+        "position": 3
+      },
+      {
+        "gloss": "you shall sanctify",
+        "position": 4
+      },
+      {
+        "gloss": "and he",
+        "position": 5
+      },
+      {
+        "gloss": "shall be your fear",
+        "position": 6
+      },
+      {
+        "gloss": "and he",
+        "position": 7
+      },
+      {
+        "gloss": "shall be your dread",
+        "position": 8
+      }
+    ],
+    "translation": "{([object|0])} [Yahweh of|1] [Armies|2], [him|3] [you shall sanctify|4], [and he|5] {[shall be|6]} [your fear|6], [and he|7] {[shall be|8]} [your dread|8]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -26,7 +67,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh of",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -42,7 +83,7 @@
           "existing": "9b2",
           "word": 0
         },
-        "gloss": "army",
+        "gloss": "Armies",
         "language": "he",
         "lemma": "צָבָא",
         "morph": "HNcbpa",
@@ -58,7 +99,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "him",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3ms",
@@ -74,7 +115,7 @@
           "existing": "qdx",
           "word": 1
         },
-        "gloss": "to consecrate: consecate",
+        "gloss": "you shall sanctify",
         "language": "he",
         "lemma": "קָדַשׁ",
         "morph": "HVhi2mp",
@@ -90,7 +131,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he/she/it",
+        "gloss": "and he",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HC/Pp3ms",
@@ -106,7 +147,7 @@
           "existing": "yr2",
           "word": 3
         },
-        "gloss": "fear",
+        "gloss": "shall be your fear",
         "language": "he",
         "lemma": "מוֹרָא",
         "morph": "HNcmsc/Sp2mp",
@@ -122,7 +163,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he/she/it",
+        "gloss": "and he",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HC/Pp3ms",
@@ -138,7 +179,7 @@
           "existing": "3r9",
           "word": 0
         },
-        "gloss": "to tremble",
+        "gloss": "shall be your dread",
         "language": "he",
         "lemma": "עָרַץ",
         "morph": "HVhrmsc/Sp2mp",

@@ -1,6 +1,39 @@
 {
   "book": 12,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "with song",
+        "position": 0
+      },
+      {
+        "gloss": "not",
+        "position": 1
+      },
+      {
+        "gloss": "They do drink",
+        "position": 2
+      },
+      {
+        "gloss": "wine",
+        "position": 3
+      },
+      {
+        "gloss": "is bitter",
+        "position": 4
+      },
+      {
+        "gloss": "beer",
+        "position": 5
+      },
+      {
+        "gloss": "to its drinkers",
+        "position": 6
+      }
+    ],
+    "translation": "[They do|2] [not|1] [drink|2] [wine|3] [with song|0]; [beer|5] [is bitter|4] [to its drinkers|6]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "xyr",
           "word": 1
         },
-        "gloss": "song",
+        "gloss": "with song",
         "language": "he",
         "lemma": "שִׁיר",
         "morph": "HRd/Ncbsa",
@@ -42,7 +75,7 @@
           "existing": "xth",
           "word": 0
         },
-        "gloss": "to drink",
+        "gloss": "They do drink",
         "language": "he",
         "lemma": "שָׁתָה",
         "morph": "HVqi3mp",
@@ -74,7 +107,7 @@
           "existing": "mrr",
           "word": 1
         },
-        "gloss": "to provoke",
+        "gloss": "is bitter",
         "language": "he",
         "lemma": "מָרַר",
         "morph": "HVqi3ms",
@@ -90,7 +123,7 @@
           "existing": "xkr",
           "word": 0
         },
-        "gloss": "strong drink",
+        "gloss": "beer",
         "language": "he",
         "lemma": "שֵׁכָר",
         "morph": "HNcmsa",
@@ -106,7 +139,7 @@
           "existing": "xth",
           "word": 0
         },
-        "gloss": "to drink",
+        "gloss": "to its drinkers",
         "language": "he",
         "lemma": "שָׁתָה",
         "morph": "HR/Vqrmpc/Sp3ms",

@@ -1,6 +1,39 @@
 {
   "book": 12,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Behold",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "hurling you",
+        "position": 2
+      },
+      {
+        "gloss": "with a hurling",
+        "position": 3
+      },
+      {
+        "gloss": "man",
+        "position": 4
+      },
+      {
+        "gloss": "and he will wrap you",
+        "position": 5
+      },
+      {
+        "gloss": "wrapping",
+        "position": 6
+      }
+    ],
+    "translation": "[Behold|0] [Yahweh|1], [hurling you|2] {[with|3]} [a hurling|3], [man|4], [and|5] [wrapping|6], [he will wrap you|5]."
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "behold",
+        "gloss": "Behold",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HTm",
@@ -26,7 +59,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -42,7 +75,7 @@
           "existing": "6wl",
           "word": 0
         },
-        "gloss": "to cast",
+        "gloss": "hurling you",
         "language": "he",
         "lemma": "טוּל",
         "morph": "HVlrmsc/Sp2ms",
@@ -58,7 +91,7 @@
           "existing": "6wl",
           "word": 1
         },
-        "gloss": "captivity",
+        "gloss": "with a hurling",
         "language": "he",
         "lemma": "טַלְטֵלָה",
         "morph": "HNcfsa",
@@ -74,7 +107,7 @@
           "existing": "gbr",
           "word": 1
         },
-        "gloss": "great man",
+        "gloss": "man",
         "language": "he",
         "lemma": "גֶּבֶר",
         "morph": "HNcmsa",
@@ -90,7 +123,7 @@
           "existing": "36h",
           "word": 0
         },
-        "gloss": "to grasp",
+        "gloss": "and he will wrap you",
         "language": "he",
         "lemma": "עָטָה",
         "morph": "HC/Vqrmsc/Sp2ms",
@@ -106,7 +139,7 @@
           "existing": "36h",
           "word": 0
         },
-        "gloss": "to grasp",
+        "gloss": "wrapping",
         "language": "he",
         "lemma": "עָטָה",
         "morph": "HVqa",

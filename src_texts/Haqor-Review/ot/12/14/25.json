@@ -1,6 +1,63 @@
 {
   "book": 12,
   "chapter": 14,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "to break",
+        "position": 0
+      },
+      {
+        "gloss": "Assyria",
+        "position": 1
+      },
+      {
+        "gloss": "in my land",
+        "position": 2
+      },
+      {
+        "gloss": "and on",
+        "position": 3
+      },
+      {
+        "gloss": "my mountains",
+        "position": 4
+      },
+      {
+        "gloss": "I will trample him",
+        "position": 5
+      },
+      {
+        "gloss": "And will turn aside",
+        "position": 6
+      },
+      {
+        "gloss": "from upon them",
+        "position": 7
+      },
+      {
+        "gloss": "his yoke",
+        "position": 8
+      },
+      {
+        "gloss": "and his burden",
+        "position": 9
+      },
+      {
+        "gloss": "from upon",
+        "position": 10
+      },
+      {
+        "gloss": "their shoulder",
+        "position": 11
+      },
+      {
+        "gloss": "will turn aside",
+        "position": 12
+      }
+    ],
+    "translation": "[to break|0] [Assyria|1] [in my land|2], [and|3] [I will trample him|5] [on|3] [my mountains|4]. [And|6] [his yoke|8] [will turn aside|6] [from upon them|7], [and his burden|9] [will turn aside|12] [from upon|10] [their shoulder|11].”"
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -26,7 +83,7 @@
           "existing": "2axxwwr",
           "word": 0
         },
-        "gloss": "Asshur",
+        "gloss": "Assyria",
         "language": "he",
         "lemma": "אַשּׁוּר",
         "morph": "HNp",
@@ -43,7 +100,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land: country/planet",
+        "gloss": "in my land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HR/Ncbsc/Sp1cs",
@@ -59,7 +116,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "and on",
         "language": "he",
         "lemma": "עַל",
         "morph": "HC/R",
@@ -75,7 +132,7 @@
           "existing": "hrr",
           "word": 0
         },
-        "gloss": "mountain: mount",
+        "gloss": "my mountains",
         "language": "he",
         "lemma": "הַר",
         "morph": "HNcmpc/Sp1cs",
@@ -91,7 +148,7 @@
           "existing": "bws",
           "word": 0
         },
-        "gloss": "to trample",
+        "gloss": "I will trample him",
         "language": "he",
         "lemma": "בּוּס",
         "morph": "HVqi1cs/Sp3ms",
@@ -107,7 +164,7 @@
           "existing": "swr",
           "word": 0
         },
-        "gloss": "to turn aside: depart",
+        "gloss": "And will turn aside",
         "language": "he",
         "lemma": "סוּר",
         "morph": "HC/Vqq3ms",
@@ -123,7 +180,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "from upon them",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/R/Sp3mp",
@@ -139,7 +196,7 @@
           "existing": "3ll",
           "word": 1
         },
-        "gloss": "yoke",
+        "gloss": "his yoke",
         "language": "he",
         "lemma": "עֹל",
         "morph": "HNcmsc/Sp3ms",
@@ -157,7 +214,7 @@
           },
           "word": 6
         },
-        "gloss": "burden",
+        "gloss": "and his burden",
         "language": "he",
         "lemma": "סֹבֶל",
         "morph": "HC/Ncmsc/Sp3ms",
@@ -173,7 +230,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "from upon",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/R",
@@ -189,7 +246,7 @@
           "existing": "xkm",
           "word": 0
         },
-        "gloss": "shoulder",
+        "gloss": "their shoulder",
         "language": "he",
         "lemma": "שְׁכֶם",
         "morph": "HNcmsc/Sp3ms",
@@ -205,7 +262,7 @@
           "existing": "swr",
           "word": 0
         },
-        "gloss": "to turn aside: remove",
+        "gloss": "will turn aside",
         "language": "he",
         "lemma": "סוּר",
         "morph": "HVqi3ms",

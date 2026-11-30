@@ -1,6 +1,63 @@
 {
   "book": 12,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "the waters of",
+        "position": 1
+      },
+      {
+        "gloss": "Nimrim",
+        "position": 2
+      },
+      {
+        "gloss": "desolations",
+        "position": 3
+      },
+      {
+        "gloss": "are",
+        "position": 4
+      },
+      {
+        "gloss": "for",
+        "position": 5
+      },
+      {
+        "gloss": "withers",
+        "position": 6
+      },
+      {
+        "gloss": "the grass",
+        "position": 7
+      },
+      {
+        "gloss": "ends",
+        "position": 8
+      },
+      {
+        "gloss": "the vegetation",
+        "position": 9
+      },
+      {
+        "gloss": "greenery",
+        "position": 10
+      },
+      {
+        "gloss": "no",
+        "position": 11
+      },
+      {
+        "gloss": "there is",
+        "position": 12
+      }
+    ],
+    "translation": "[For|0] [the waters of|1] [Nimrim|2] [are|4] [desolations|3], [for|5] [the grass|7] [withers|6], [the vegetation|9] [ends|8], {[there|12]} [is|12] [no|11] [greenery|10]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +83,7 @@
           "existing": "mym",
           "word": 0
         },
-        "gloss": "water",
+        "gloss": "the waters of",
         "language": "he",
         "lemma": "מַיִם",
         "morph": "HNcmpc",
@@ -42,7 +99,7 @@
           "existing": "nmr",
           "word": 4
         },
-        "gloss": "Nimrim. Compare",
+        "gloss": "Nimrim",
         "language": "he",
         "lemma": "נִמְרִים",
         "morph": "HNp",
@@ -58,7 +115,7 @@
           "existing": "xmm",
           "word": 4
         },
-        "gloss": "devastation",
+        "gloss": "desolations",
         "language": "he",
         "lemma": "מְשַׁמָּה",
         "morph": "HNcfpa",
@@ -74,7 +131,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "to be",
+        "gloss": "are",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3mp",
@@ -106,7 +163,7 @@
           "existing": "ybx",
           "word": 0
         },
-        "gloss": "to wither",
+        "gloss": "withers",
         "language": "he",
         "lemma": "יָבֵשׁ",
         "morph": "HVqp3ms",
@@ -122,7 +179,7 @@
           "existing": "79r",
           "word": 2
         },
-        "gloss": "grass",
+        "gloss": "the grass",
         "language": "he",
         "lemma": "חָצִיר",
         "morph": "HNcmsa",
@@ -138,7 +195,7 @@
           "existing": "klh",
           "word": 1
         },
-        "gloss": "to end: expend",
+        "gloss": "ends",
         "language": "he",
         "lemma": "כָּלָה",
         "morph": "HVqp3ms",
@@ -154,7 +211,7 @@
           "existing": "dx2",
           "word": 0
         },
-        "gloss": "grass",
+        "gloss": "the vegetation",
         "language": "he",
         "lemma": "דֶּשֶׁא",
         "morph": "HNcmsa",
@@ -170,7 +227,7 @@
           "existing": "yrq",
           "word": 0
         },
-        "gloss": "green",
+        "gloss": "greenery",
         "language": "he",
         "lemma": "יֶ֫רֶק",
         "morph": "HNcmsa",
@@ -186,7 +243,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "no",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -202,7 +259,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "to be",
+        "gloss": "there is",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3ms",

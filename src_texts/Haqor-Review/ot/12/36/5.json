@@ -1,6 +1,67 @@
 {
   "book": 12,
   "chapter": 36,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "You speak",
+        "position": 0
+      },
+      {
+        "gloss": "only",
+        "position": 1
+      },
+      {
+        "gloss": "a word of",
+        "position": 2
+      },
+      {
+        "gloss": "lips",
+        "position": 3
+      },
+      {
+        "gloss": "Counsel",
+        "position": 4
+      },
+      {
+        "gloss": "and might",
+        "position": 5
+      },
+      {
+        "gloss": "for war",
+        "position": 6
+      },
+      {
+        "gloss": "Now",
+        "position": 7
+      },
+      {
+        "gloss": "in",
+        "position": 8
+      },
+      {
+        "gloss": "whom",
+        "position": 9
+      },
+      {
+        "gloss": "do you trust",
+        "position": 10
+      },
+      {
+        "gloss": "that",
+        "position": 11
+      },
+      {
+        "gloss": "you rebel",
+        "position": 12
+      },
+      {
+        "gloss": "against me",
+        "position": 13
+      }
+    ],
+    "translation": "[You speak|0] [only|1] [a word of|2] [lips|3], ‘[Counsel|4] [and might|5] [for war|6].’ [Now|7] [in|8] [whom|9] [do you trust|10], [that|11] [you rebel|12] [against me|13]?"
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "You speak",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp1cs",
@@ -26,7 +87,7 @@
           "existing": "2k",
           "word": 0
         },
-        "gloss": "surely",
+        "gloss": "only",
         "language": "he",
         "lemma": "אַךְ",
         "morph": "HTa",
@@ -42,7 +103,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "word",
+        "gloss": "a word of",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmsc",
@@ -58,7 +119,7 @@
           "existing": "cph",
           "word": 0
         },
-        "gloss": "lip: words",
+        "gloss": "lips",
         "language": "he",
         "lemma": "שָׂפָה",
         "morph": "HNcfda",
@@ -74,7 +135,7 @@
           "existing": "y39",
           "word": 0
         },
-        "gloss": "counsel",
+        "gloss": "Counsel",
         "language": "he",
         "lemma": "עֵצָה",
         "morph": "HNcfsa",
@@ -90,7 +151,7 @@
           "existing": "gbr",
           "word": 2
         },
-        "gloss": "might",
+        "gloss": "and might",
         "language": "he",
         "lemma": "גְּבוּרָה",
         "morph": "HC/Ncfsa",
@@ -106,7 +167,7 @@
           "existing": "l7m",
           "word": 1
         },
-        "gloss": "battle",
+        "gloss": "for war",
         "language": "he",
         "lemma": "מִלְחָמָה",
         "morph": "HRd/Ncfsa",
@@ -122,7 +183,7 @@
           "existing": "3nh",
           "word": 0
         },
-        "gloss": "now",
+        "gloss": "Now",
         "language": "he",
         "lemma": "עַתָּה",
         "morph": "HD",
@@ -138,7 +199,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "in",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -154,7 +215,7 @@
           "existing": "my",
           "word": 0
         },
-        "gloss": "who?",
+        "gloss": "whom",
         "language": "he",
         "lemma": "מִי",
         "morph": "HTi",
@@ -170,7 +231,7 @@
           "existing": "b67",
           "word": 0
         },
-        "gloss": "to trust",
+        "gloss": "do you trust",
         "language": "he",
         "lemma": "בָּטַח",
         "morph": "HVqp2ms",
@@ -186,7 +247,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "that",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -202,7 +263,7 @@
           "existing": "mrd",
           "word": 0
         },
-        "gloss": "to rebel",
+        "gloss": "you rebel",
         "language": "he",
         "lemma": "מָרַד",
         "morph": "HVqp2ms",
@@ -218,7 +279,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "me",
+        "gloss": "against me",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp1cs",

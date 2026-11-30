@@ -1,6 +1,75 @@
 {
   "book": 12,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he dug it up",
+        "position": 0
+      },
+      {
+        "gloss": "and he cleared it of stones",
+        "position": 1
+      },
+      {
+        "gloss": "and he planted it",
+        "position": 2
+      },
+      {
+        "gloss": "with a choice vine",
+        "position": 3
+      },
+      {
+        "gloss": "and he built",
+        "position": 4
+      },
+      {
+        "gloss": "a tower",
+        "position": 5
+      },
+      {
+        "gloss": "in the midst of it",
+        "position": 6
+      },
+      {
+        "gloss": "and also",
+        "position": 7
+      },
+      {
+        "gloss": "a winepress",
+        "position": 8
+      },
+      {
+        "gloss": "he hewed out",
+        "position": 9
+      },
+      {
+        "gloss": "in it",
+        "position": 10
+      },
+      {
+        "gloss": "And he waited",
+        "position": 11
+      },
+      {
+        "gloss": "for it to produce",
+        "position": 12
+      },
+      {
+        "gloss": "grapes",
+        "position": 13
+      },
+      {
+        "gloss": "but it produced",
+        "position": 14
+      },
+      {
+        "gloss": "wild grapes",
+        "position": 15
+      }
+    ],
+    "translation": "[And he dug it up|0], [and he cleared it of stones|1], [and he planted it|2] {[with|3]} [a choice vine|3], [and he built|4] [a tower|5] [in the midst of it|6], [and|7] [he|9] [also|7] [hewed out|9] [a winepress|8] [in it|10]. [And he waited|11] [for|12] {[it|12]} [to produce|12] [grapes|13], [but it produced|14] [wild grapes|15]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -12,7 +81,7 @@
           },
           "word": 0
         },
-        "gloss": "to dig about",
+        "gloss": "And he dug it up",
         "language": "he",
         "lemma": "עָזַק",
         "morph": "HC/Vpw3ms/Sp3ms",
@@ -28,7 +97,7 @@
           "existing": "sql",
           "word": 0
         },
-        "gloss": "to stone",
+        "gloss": "and he cleared it of stones",
         "language": "he",
         "lemma": "סָקַל",
         "morph": "HC/Vpw3ms/Sp3ms",
@@ -44,7 +113,7 @@
           "existing": "n63",
           "word": 0
         },
-        "gloss": "to plant",
+        "gloss": "and he planted it",
         "language": "he",
         "lemma": "נָטַע",
         "morph": "HC/Vqw3ms/Sp3ms",
@@ -62,7 +131,7 @@
           },
           "word": 1
         },
-        "gloss": "vine",
+        "gloss": "with a choice vine",
         "language": "he",
         "lemma": "שֹׂרֵק",
         "morph": "HNcmsa",
@@ -78,7 +147,7 @@
           "existing": "bnh",
           "word": 2
         },
-        "gloss": "to build",
+        "gloss": "and he built",
         "language": "he",
         "lemma": "בָּנָה",
         "morph": "HC/Vqw3ms",
@@ -94,7 +163,7 @@
           "existing": "gdl",
           "word": 2
         },
-        "gloss": "tower",
+        "gloss": "a tower",
         "language": "he",
         "lemma": "מִגְדָּל",
         "morph": "HNcbsa",
@@ -110,7 +179,7 @@
           "existing": "twk",
           "word": 0
         },
-        "gloss": "midst",
+        "gloss": "in the midst of it",
         "language": "he",
         "lemma": "תָּוֶךְ",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -126,7 +195,7 @@
           "existing": "gmm",
           "word": 0
         },
-        "gloss": "also",
+        "gloss": "and also",
         "language": "he",
         "lemma": "גַּם",
         "morph": "HC/Ta",
@@ -142,7 +211,7 @@
           "existing": "yqb",
           "word": 0
         },
-        "gloss": "wine",
+        "gloss": "a winepress",
         "language": "he",
         "lemma": "יֶקֶב",
         "morph": "HNcmsa",
@@ -158,7 +227,7 @@
           "existing": "79b",
           "word": 0
         },
-        "gloss": "to hew",
+        "gloss": "he hewed out",
         "language": "he",
         "lemma": "חָצַב",
         "morph": "HVqp3ms",
@@ -174,7 +243,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "him",
+        "gloss": "in it",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3ms",
@@ -190,7 +259,7 @@
           "existing": "qwh",
           "word": 0
         },
-        "gloss": "to await",
+        "gloss": "And he waited",
         "language": "he",
         "lemma": "קָוָה",
         "morph": "HC/Vpw3ms",
@@ -206,7 +275,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to make: do",
+        "gloss": "for it to produce",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HR/Vqc",
@@ -222,7 +291,7 @@
           "existing": "3nb",
           "word": 0
         },
-        "gloss": "grape",
+        "gloss": "grapes",
         "language": "he",
         "lemma": "עֵנָב",
         "morph": "HNcmpa",
@@ -238,7 +307,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to make: do",
+        "gloss": "but it produced",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqw3ms",
@@ -254,7 +323,7 @@
           "existing": "b2x",
           "word": 3
         },
-        "gloss": "sour grapes",
+        "gloss": "wild grapes",
         "language": "he",
         "lemma": "בְּאֻשִׁים",
         "morph": "HNcmpa",

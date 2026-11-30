@@ -1,6 +1,39 @@
 {
   "book": 12,
   "chapter": 42,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Yahweh",
+        "position": 0
+      },
+      {
+        "gloss": "delighted",
+        "position": 1
+      },
+      {
+        "gloss": "for the sake of",
+        "position": 2
+      },
+      {
+        "gloss": "his righteousness",
+        "position": 3
+      },
+      {
+        "gloss": "that he should magnify",
+        "position": 4
+      },
+      {
+        "gloss": "the law",
+        "position": 5
+      },
+      {
+        "gloss": "and glorify it",
+        "position": 6
+      }
+    ],
+    "translation": "[Yahweh|0] [delighted|1], [for the sake of|2] [his righteousness|3], {[that|4]} [he should magnify|4] [the law|5] [and glorify|6] {[it|6]}."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -26,7 +59,7 @@
           "existing": "7p9",
           "word": 0
         },
-        "gloss": "to delight in",
+        "gloss": "delighted",
         "language": "he",
         "lemma": "חָפֵץ",
         "morph": "HVqp3ms",
@@ -42,7 +75,7 @@
           "existing": "3nh",
           "word": 2
         },
-        "gloss": "because",
+        "gloss": "for the sake of",
         "language": "he",
         "lemma": "מַעַן",
         "morph": "HR",
@@ -58,7 +91,7 @@
           "existing": "9dq",
           "word": 2
         },
-        "gloss": "righteousness",
+        "gloss": "his righteousness",
         "language": "he",
         "lemma": "צֶדֶק",
         "morph": "HNcmsc/Sp3ms",
@@ -74,7 +107,7 @@
           "existing": "gdl",
           "word": 1
         },
-        "gloss": "to magnify",
+        "gloss": "that he should magnify",
         "language": "he",
         "lemma": "גָּדַל",
         "morph": "HVhi3ms",
@@ -90,7 +123,7 @@
           "existing": "yrh",
           "word": 1
         },
-        "gloss": "instruction",
+        "gloss": "the law",
         "language": "he",
         "lemma": "תּוֹרָה",
         "morph": "HNcfsa",
@@ -106,7 +139,7 @@
           "existing": "2dr",
           "word": 1
         },
-        "gloss": "be glorious",
+        "gloss": "and glorify it",
         "language": "he",
         "lemma": "אָדַר",
         "morph": "HC/Vhi3ms",

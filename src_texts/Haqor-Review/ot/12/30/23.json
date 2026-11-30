@@ -1,6 +1,87 @@
 {
   "book": 12,
   "chapter": 30,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he will give",
+        "position": 0
+      },
+      {
+        "gloss": "rain",
+        "position": 1
+      },
+      {
+        "gloss": "for your seed",
+        "position": 2
+      },
+      {
+        "gloss": "with which",
+        "position": 3
+      },
+      {
+        "gloss": "you sow",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "the ground",
+        "position": 6
+      },
+      {
+        "gloss": "and bread of",
+        "position": 7
+      },
+      {
+        "gloss": "the produce of",
+        "position": 8
+      },
+      {
+        "gloss": "the ground",
+        "position": 9
+      },
+      {
+        "gloss": "and it will be",
+        "position": 10
+      },
+      {
+        "gloss": "rich",
+        "position": 11
+      },
+      {
+        "gloss": "and fat",
+        "position": 12
+      },
+      {
+        "gloss": "will graze",
+        "position": 13
+      },
+      {
+        "gloss": "your livestock",
+        "position": 14
+      },
+      {
+        "gloss": "In day",
+        "position": 15
+      },
+      {
+        "gloss": "that",
+        "position": 16
+      },
+      {
+        "gloss": "in a pasture",
+        "position": 17
+      },
+      {
+        "gloss": "broadened",
+        "position": 18
+      }
+    ],
+    "translation": "[And he will give|0] [rain|1] [for your seed|2] {[with|3]} [which|3] [you sow|4] {([object|5])} [the ground|6], [and bread of|7] [the produce of|8] [the ground|9], [and it will be|10] [rich|11] [and fat|12]. [In|15] [that|16] [day|15], [your livestock|14] [will graze|13] {[in|17]} [a|17] [broadened|18] [pasture|17]."
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "to give: give",
+        "gloss": "And he will give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqq3ms",
@@ -42,7 +123,7 @@
           "existing": "zr3",
           "word": 0
         },
-        "gloss": "seed",
+        "gloss": "for your seed",
         "language": "he",
         "lemma": "זֶרַע",
         "morph": "HNcmsc/Sp2ms",
@@ -58,7 +139,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "with which",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -74,7 +155,7 @@
           "existing": "zr3",
           "word": 1
         },
-        "gloss": "to sow",
+        "gloss": "you sow",
         "language": "he",
         "lemma": "זָרַע",
         "morph": "HVqi2ms",
@@ -90,7 +171,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +187,7 @@
           "existing": "2dm",
           "word": 1
         },
-        "gloss": "land: soil",
+        "gloss": "the ground",
         "language": "he",
         "lemma": "אֲדָמָה",
         "morph": "HTd/Ncfsa",
@@ -122,7 +203,7 @@
           "existing": "l7m",
           "word": 0
         },
-        "gloss": "food: bread",
+        "gloss": "and bread of",
         "language": "he",
         "lemma": "לֶחֶם",
         "morph": "HC/Ncbsa",
@@ -138,7 +219,7 @@
           "existing": "bw2",
           "word": 1
         },
-        "gloss": "produce",
+        "gloss": "the produce of",
         "language": "he",
         "lemma": "תְּבוּאָה",
         "morph": "HNcfsc",
@@ -154,7 +235,7 @@
           "existing": "2dm",
           "word": 1
         },
-        "gloss": "land: soil",
+        "gloss": "the ground",
         "language": "he",
         "lemma": "אֲדָמָה",
         "morph": "HTd/Ncfsa",
@@ -170,7 +251,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "to be",
+        "gloss": "and it will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqq3ms",
@@ -186,7 +267,7 @@
           "existing": "dxn",
           "word": 2
         },
-        "gloss": "fat",
+        "gloss": "rich",
         "language": "he",
         "lemma": "דָּשֵׁן",
         "morph": "HAamsa",
@@ -202,7 +283,7 @@
           "existing": "xmn",
           "word": 1
         },
-        "gloss": "rich",
+        "gloss": "and fat",
         "language": "he",
         "lemma": "שָׁמֵן",
         "morph": "HC/Aamsa",
@@ -218,7 +299,7 @@
           "existing": "r3h",
           "word": 0
         },
-        "gloss": "to pasture",
+        "gloss": "will graze",
         "language": "he",
         "lemma": "רָעָה",
         "morph": "HVqi3ms",
@@ -234,7 +315,7 @@
           "existing": "qnh",
           "word": 1
         },
-        "gloss": "livestock",
+        "gloss": "your livestock",
         "language": "he",
         "lemma": "מִקְנֶה",
         "morph": "HNcmsc/Sp2ms",
@@ -250,7 +331,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "day",
+        "gloss": "In day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HRd/Ncmsa",
@@ -266,7 +347,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he/she/it",
+        "gloss": "that",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HTd/Pp3ms",
@@ -282,7 +363,7 @@
           "existing": "krr",
           "word": 0
         },
-        "gloss": "pasture",
+        "gloss": "in a pasture",
         "language": "he",
         "lemma": "כַּר",
         "morph": "HNcmsa",
@@ -298,7 +379,7 @@
           "existing": "r7b",
           "word": 3
         },
-        "gloss": "to enlarge",
+        "gloss": "broadened",
         "language": "he",
         "lemma": "רָחַב",
         "morph": "HVNrmsa",

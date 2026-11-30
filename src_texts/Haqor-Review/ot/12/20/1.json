@@ -1,6 +1,59 @@
 {
   "book": 12,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In the year of",
+        "position": 0
+      },
+      {
+        "gloss": "the coming of",
+        "position": 1
+      },
+      {
+        "gloss": "the Tartan",
+        "position": 2
+      },
+      {
+        "gloss": "to Ashdod",
+        "position": 3
+      },
+      {
+        "gloss": "when sent",
+        "position": 4
+      },
+      {
+        "gloss": "him",
+        "position": 5
+      },
+      {
+        "gloss": "Sargon",
+        "position": 6
+      },
+      {
+        "gloss": "the king of",
+        "position": 7
+      },
+      {
+        "gloss": "Assyria",
+        "position": 8
+      },
+      {
+        "gloss": "and he fought",
+        "position": 9
+      },
+      {
+        "gloss": "against Ashdod",
+        "position": 10
+      },
+      {
+        "gloss": "and captured it",
+        "position": 11
+      }
+    ],
+    "translation": "[In the year of|0] [the coming of|1] [the Tartan|2] [to Ashdod|3], [when|4] [Sargon|6], [the king of|7] [Assyria|8], [sent|4] [him|5], [and he fought|9] [against Ashdod|10] [and captured it|11],"
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "year",
+        "gloss": "In the year of",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HR/Ncfsc",
@@ -26,7 +79,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "to come (in): come",
+        "gloss": "the coming of",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqc",
@@ -42,7 +95,7 @@
           "existing": "trtn",
           "word": 0
         },
-        "gloss": "field-marshal",
+        "gloss": "the Tartan",
         "language": "he",
         "lemma": "תַּרְתָּן",
         "morph": "HNp",
@@ -58,7 +111,7 @@
           "existing": "2axeddwod",
           "word": 0
         },
-        "gloss": "Ahdod",
+        "gloss": "to Ashdod",
         "language": "he",
         "lemma": "אַשְׁדּוֹד",
         "morph": "HNp/Sd",
@@ -75,7 +128,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "to send: depart",
+        "gloss": "when sent",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HR/Vqc",
@@ -91,7 +144,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "him",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3ms",
@@ -126,7 +179,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "the king of",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HNcmsc",
@@ -142,7 +195,7 @@
           "existing": "2axxwwr",
           "word": 0
         },
-        "gloss": "Asshur",
+        "gloss": "Assyria",
         "language": "he",
         "lemma": "אַשּׁוּר",
         "morph": "HNp",
@@ -159,7 +212,7 @@
           "existing": "l7m",
           "word": 2
         },
-        "gloss": "to fight",
+        "gloss": "and he fought",
         "language": "he",
         "lemma": "לָחַם",
         "morph": "HC/VNw3ms",
@@ -175,7 +228,7 @@
           "existing": "2axeddwod",
           "word": 0
         },
-        "gloss": "Ahdod",
+        "gloss": "against Ashdod",
         "language": "he",
         "lemma": "אַשְׁדּוֹד",
         "morph": "HR/Np",
@@ -192,7 +245,7 @@
           "existing": "lkd",
           "word": 0
         },
-        "gloss": "to capture",
+        "gloss": "and captured it",
         "language": "he",
         "lemma": "לָכַד",
         "morph": "HC/Vqw3ms/Sp3fs",

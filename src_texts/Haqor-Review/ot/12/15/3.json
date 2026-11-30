@@ -1,6 +1,51 @@
 {
   "book": 12,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In its streets",
+        "position": 0
+      },
+      {
+        "gloss": "they gird on",
+        "position": 1
+      },
+      {
+        "gloss": "sackcloth",
+        "position": 2
+      },
+      {
+        "gloss": "On",
+        "position": 3
+      },
+      {
+        "gloss": "its housetops",
+        "position": 4
+      },
+      {
+        "gloss": "and in its squares",
+        "position": 5
+      },
+      {
+        "gloss": "all of it",
+        "position": 6
+      },
+      {
+        "gloss": "wails",
+        "position": 7
+      },
+      {
+        "gloss": "coming down",
+        "position": 8
+      },
+      {
+        "gloss": "with weeping",
+        "position": 9
+      }
+    ],
+    "translation": "[In its streets|0] [they gird on|1] [sackcloth|2]. [On|3] [its housetops|4] [and in its squares|5], [all of it|6] [wails|7], [coming down|8] [with weeping|9]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "7w9",
           "word": 0
         },
-        "gloss": "outside",
+        "gloss": "In its streets",
         "language": "he",
         "lemma": "חוּץ",
         "morph": "HR/Ncmpc/Sp3ms",
@@ -26,7 +71,7 @@
           "existing": "7gr",
           "word": 0
         },
-        "gloss": "to gird",
+        "gloss": "they gird on",
         "language": "he",
         "lemma": "חָגַר",
         "morph": "HVqp3cp",
@@ -58,7 +103,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "On",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -74,7 +119,7 @@
           "existing": "gg",
           "word": 0
         },
-        "gloss": "roof",
+        "gloss": "its housetops",
         "language": "he",
         "lemma": "גָּג",
         "morph": "HNcmpc/Sp3fs",
@@ -90,7 +135,7 @@
           "existing": "r7b",
           "word": 1
         },
-        "gloss": "street/plaza",
+        "gloss": "and in its squares",
         "language": "he",
         "lemma": "רְחוֹב",
         "morph": "HC/R/Ncfpc/Sp3fs",
@@ -106,7 +151,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of it",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc/Sp3ms",
@@ -124,7 +169,7 @@
           },
           "word": 1
         },
-        "gloss": "to wail",
+        "gloss": "wails",
         "language": "he",
         "lemma": "יָלַל",
         "morph": "HVhi3ms",
@@ -140,7 +185,7 @@
           "existing": "yrd",
           "word": 0
         },
-        "gloss": "to go down",
+        "gloss": "coming down",
         "language": "he",
         "lemma": "יָרַד",
         "morph": "HVqrmsa",
@@ -156,7 +201,7 @@
           "existing": "bkh",
           "word": 1
         },
-        "gloss": "weeping",
+        "gloss": "with weeping",
         "language": "he",
         "lemma": "בְּכִי",
         "morph": "HRd/Ncmsa",

@@ -1,6 +1,83 @@
 {
   "book": 12,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In day",
+        "position": 0
+      },
+      {
+        "gloss": "that",
+        "position": 1
+      },
+      {
+        "gloss": "will shave",
+        "position": 2
+      },
+      {
+        "gloss": "the Lord",
+        "position": 3
+      },
+      {
+        "gloss": "with a razor",
+        "position": 4
+      },
+      {
+        "gloss": "hired",
+        "position": 5
+      },
+      {
+        "gloss": "from beyond",
+        "position": 6
+      },
+      {
+        "gloss": "the River",
+        "position": 7
+      },
+      {
+        "gloss": "with the king of",
+        "position": 8
+      },
+      {
+        "gloss": "Assyria",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "the head",
+        "position": 11
+      },
+      {
+        "gloss": "and the hair of",
+        "position": 12
+      },
+      {
+        "gloss": "the feet",
+        "position": 13
+      },
+      {
+        "gloss": "and also",
+        "position": 14
+      },
+      {
+        "gloss": "object",
+        "position": 15
+      },
+      {
+        "gloss": "the beard",
+        "position": 16
+      },
+      {
+        "gloss": "it will take away",
+        "position": 17
+      }
+    ],
+    "translation": "[In|0] [that|1] [day|0] [the Lord|3] [will shave|2] [with a razor|4] [hired|5] [from beyond|6] [the River|7], [with the king of|8] [Assyria|9], {([object|10])} [the head|11] [and the hair of|12] [the feet|13], [and|14] [it will|17] [also|14] [take away|17] {([object|15])} [the beard|16]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "day",
+        "gloss": "In day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HRd/Ncmsa",
@@ -26,7 +103,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he/she/it",
+        "gloss": "that",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HTd/Pp3ms",
@@ -42,7 +119,7 @@
           "existing": "gl7",
           "word": 0
         },
-        "gloss": "to shave",
+        "gloss": "will shave",
         "language": "he",
         "lemma": "גָּלַח",
         "morph": "HVpi3ms",
@@ -58,7 +135,7 @@
           "existing": "2dn",
           "word": 0
         },
-        "gloss": "lord",
+        "gloss": "the Lord",
         "language": "he",
         "lemma": "אָדוֹן",
         "morph": "HNcmpc/Sp1cs",
@@ -74,7 +151,7 @@
           "existing": "3rh",
           "word": 0
         },
-        "gloss": "razor",
+        "gloss": "with a razor",
         "language": "he",
         "lemma": "תַּעַר",
         "morph": "HR/Ncbsa",
@@ -106,7 +183,7 @@
           "existing": "3br",
           "word": 1
         },
-        "gloss": "side: beyond",
+        "gloss": "from beyond",
         "language": "he",
         "lemma": "עֵבֶר",
         "morph": "HR/Ncmpc",
@@ -122,7 +199,7 @@
           "existing": "nhr",
           "word": 0
         },
-        "gloss": "stream",
+        "gloss": "the River",
         "language": "he",
         "lemma": "נָהָר",
         "morph": "HNcmsa",
@@ -138,7 +215,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "with the king of",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HR/Ncmsc",
@@ -154,7 +231,7 @@
           "existing": "2axxwwr",
           "word": 0
         },
-        "gloss": "Asshur",
+        "gloss": "Assyria",
         "language": "he",
         "lemma": "אַשּׁוּר",
         "morph": "HNp",
@@ -171,7 +248,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -187,7 +264,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "head",
+        "gloss": "the head",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HTd/Ncmsa",
@@ -203,7 +280,7 @@
           "existing": "c3r",
           "word": 2
         },
-        "gloss": "hair",
+        "gloss": "and the hair of",
         "language": "he",
         "lemma": "שֵׂעָר",
         "morph": "HC/Ncmsc",
@@ -219,7 +296,7 @@
           "existing": "rgl",
           "word": 0
         },
-        "gloss": "foot",
+        "gloss": "the feet",
         "language": "he",
         "lemma": "רֶגֶל",
         "morph": "HTd/Ncfda",
@@ -235,7 +312,7 @@
           "existing": "gmm",
           "word": 0
         },
-        "gloss": "also",
+        "gloss": "and also",
         "language": "he",
         "lemma": "גַּם",
         "morph": "HC/Ta",
@@ -251,7 +328,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -267,7 +344,7 @@
           "existing": "zqn",
           "word": 2
         },
-        "gloss": "beard",
+        "gloss": "the beard",
         "language": "he",
         "lemma": "זָקָן",
         "morph": "HTd/Ncbsa",
@@ -283,7 +360,7 @@
           "existing": "sph",
           "word": 0
         },
-        "gloss": "to snatch",
+        "gloss": "it will take away",
         "language": "he",
         "lemma": "סָפָה",
         "morph": "HVqi3fs",

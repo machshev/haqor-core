@@ -1,6 +1,51 @@
 {
   "book": 12,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "mourns",
+        "position": 0
+      },
+      {
+        "gloss": "it withers",
+        "position": 1
+      },
+      {
+        "gloss": "The earth",
+        "position": 2
+      },
+      {
+        "gloss": "is enfeebled",
+        "position": 3
+      },
+      {
+        "gloss": "it withers",
+        "position": 4
+      },
+      {
+        "gloss": "The world",
+        "position": 5
+      },
+      {
+        "gloss": "They are enfeebled",
+        "position": 6
+      },
+      {
+        "gloss": "the height of",
+        "position": 7
+      },
+      {
+        "gloss": "the people of",
+        "position": 8
+      },
+      {
+        "gloss": "the earth",
+        "position": 9
+      }
+    ],
+    "translation": "[The earth|2] [mourns|0]; [it withers|1]. [The world|5] [is enfeebled|3]; [it withers|4]. [They are enfeebled|6], [the height of|7] [the people of|8] [the earth|9]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "2bl",
           "word": 0
         },
-        "gloss": "to mourn",
+        "gloss": "mourns",
         "language": "he",
         "lemma": "אָבַל",
         "morph": "HVqp3fs",
@@ -26,7 +71,7 @@
           "existing": "nbl",
           "word": 0
         },
-        "gloss": "to wither",
+        "gloss": "it withers",
         "language": "he",
         "lemma": "נָבֵל",
         "morph": "HVqp3fs",
@@ -42,7 +87,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land: country/planet",
+        "gloss": "The earth",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HTd/Ncbsa",
@@ -58,7 +103,7 @@
           "existing": "2ml",
           "word": 0
         },
-        "gloss": "to weaken",
+        "gloss": "is enfeebled",
         "language": "he",
         "lemma": "אָמַל",
         "morph": "HVKp3fs",
@@ -74,7 +119,7 @@
           "existing": "nbl",
           "word": 0
         },
-        "gloss": "to wither",
+        "gloss": "it withers",
         "language": "he",
         "lemma": "נָבֵל",
         "morph": "HVqp3fs",
@@ -90,7 +135,7 @@
           "existing": "ybl",
           "word": 0
         },
-        "gloss": "world",
+        "gloss": "The world",
         "language": "he",
         "lemma": "תֵּבֵל",
         "morph": "HNcfsa",
@@ -106,7 +151,7 @@
           "existing": "2ml",
           "word": 0
         },
-        "gloss": "to weaken",
+        "gloss": "They are enfeebled",
         "language": "he",
         "lemma": "אָמַל",
         "morph": "HVKp3cp",
@@ -122,7 +167,7 @@
           "existing": "rwm",
           "word": 2
         },
-        "gloss": "height",
+        "gloss": "the height of",
         "language": "he",
         "lemma": "מָרוֹם",
         "morph": "HNcmsc",
@@ -138,7 +183,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people",
+        "gloss": "the people of",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsc",
@@ -154,7 +199,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land: country/planet",
+        "gloss": "the earth",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HTd/Ncbsa",

@@ -1,6 +1,47 @@
 {
   "book": 12,
   "chapter": 40,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "An idol",
+        "position": 0
+      },
+      {
+        "gloss": "casts it",
+        "position": 1
+      },
+      {
+        "gloss": "A craftsman",
+        "position": 2
+      },
+      {
+        "gloss": "and a metalworker",
+        "position": 3
+      },
+      {
+        "gloss": "with gold",
+        "position": 4
+      },
+      {
+        "gloss": "overlays it",
+        "position": 5
+      },
+      {
+        "gloss": "and chains of",
+        "position": 6
+      },
+      {
+        "gloss": "silver",
+        "position": 7
+      },
+      {
+        "gloss": "he is forging",
+        "position": 8
+      }
+    ],
+    "translation": "[An idol|0]? [A craftsman|2] [casts|1] {[it|1]}, [and a metalworker|3] [overlays it|5] [with gold|4], [and|6] [he is forging|8] [chains of|6] [silver|7]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "psl",
           "word": 2
         },
-        "gloss": "idol",
+        "gloss": "An idol",
         "language": "he",
         "lemma": "פֶּסֶל",
         "morph": "HTd/Ncmsa",
@@ -26,7 +67,7 @@
           "existing": "nsk",
           "word": 2
         },
-        "gloss": "to pour",
+        "gloss": "casts it",
         "language": "he",
         "lemma": "נָסַךְ",
         "morph": "HVqp3ms",
@@ -42,7 +83,7 @@
           "existing": "7rx",
           "word": 4
         },
-        "gloss": "artificer",
+        "gloss": "A craftsman",
         "language": "he",
         "lemma": "חָרָשׁ",
         "morph": "HNcmsa",
@@ -58,7 +99,7 @@
           "existing": "9rp",
           "word": 0
         },
-        "gloss": "to refine",
+        "gloss": "and a metalworker",
         "language": "he",
         "lemma": "צָרַף",
         "morph": "HC/Vqrmsa",
@@ -74,7 +115,7 @@
           "existing": "zhb",
           "word": 0
         },
-        "gloss": "gold",
+        "gloss": "with gold",
         "language": "he",
         "lemma": "זָהָב",
         "morph": "HRd/Ncmsa",
@@ -90,7 +131,7 @@
           "existing": "rq3",
           "word": 0
         },
-        "gloss": "to beat",
+        "gloss": "overlays it",
         "language": "he",
         "lemma": "רָקַע",
         "morph": "HVpi3ms/Sp3ms",
@@ -108,7 +149,7 @@
           },
           "word": 2
         },
-        "gloss": "chain",
+        "gloss": "and chains of",
         "language": "he",
         "lemma": "רְתֻקָה",
         "morph": "HC/Ncfpc",
@@ -124,7 +165,7 @@
           "existing": "ksp",
           "word": 0
         },
-        "gloss": "silver: money",
+        "gloss": "silver",
         "language": "he",
         "lemma": "כֶּסֶף",
         "morph": "HNcmsa",
@@ -140,7 +181,7 @@
           "existing": "9rp",
           "word": 0
         },
-        "gloss": "to refine",
+        "gloss": "he is forging",
         "language": "he",
         "lemma": "צָרַף",
         "morph": "HVqrmsa",

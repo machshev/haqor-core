@@ -1,6 +1,47 @@
 {
   "book": 12,
   "chapter": 48,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For the sake of",
+        "position": 0
+      },
+      {
+        "gloss": "my name",
+        "position": 1
+      },
+      {
+        "gloss": "I will lengthen",
+        "position": 2
+      },
+      {
+        "gloss": "my nose",
+        "position": 3
+      },
+      {
+        "gloss": "and for my praise",
+        "position": 4
+      },
+      {
+        "gloss": "I will restrain",
+        "position": 5
+      },
+      {
+        "gloss": "for you",
+        "position": 6
+      },
+      {
+        "gloss": "so as not",
+        "position": 7
+      },
+      {
+        "gloss": "to cut you off",
+        "position": 8
+      }
+    ],
+    "translation": "[For the sake of|0] [my name|1], [I will lengthen|2] [my nose|3], [and|4] {[for|4]} [my praise|4], [I will restrain|5] [for you|6], [so as not|7] [to cut you off|8]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "3nh",
           "word": 2
         },
-        "gloss": "because",
+        "gloss": "For the sake of",
         "language": "he",
         "lemma": "מַעַן",
         "morph": "HR",
@@ -26,7 +67,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "name",
+        "gloss": "my name",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HNcmsc/Sp1cs",
@@ -42,7 +83,7 @@
           "existing": "2rk",
           "word": 1
         },
-        "gloss": "to prolong",
+        "gloss": "I will lengthen",
         "language": "he",
         "lemma": "אָרַךְ",
         "morph": "HVhi1cs",
@@ -58,7 +99,7 @@
           "existing": "2np",
           "word": 0
         },
-        "gloss": "face: anger",
+        "gloss": "my nose",
         "language": "he",
         "lemma": "אַף",
         "morph": "HNcmsc/Sp1cs",
@@ -74,7 +115,7 @@
           "existing": "hll",
           "word": 1
         },
-        "gloss": "praise",
+        "gloss": "and for my praise",
         "language": "he",
         "lemma": "תְּהִלָּה",
         "morph": "HC/Ncfsc/Sp1cs",
@@ -92,7 +133,7 @@
           },
           "word": 0
         },
-        "gloss": "to restrain",
+        "gloss": "I will restrain",
         "language": "he",
         "lemma": "חָטַם",
         "morph": "HVqi1cs",
@@ -108,7 +149,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "you",
+        "gloss": "for you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2fs",
@@ -124,7 +165,7 @@
           "existing": "blh",
           "word": 3
         },
-        "gloss": "lest",
+        "gloss": "so as not",
         "language": "he",
         "lemma": "בִּלְתִּי",
         "morph": "HR/C",
@@ -140,7 +181,7 @@
           "existing": "krt",
           "word": 0
         },
-        "gloss": "to cut: eliminate",
+        "gloss": "to cut you off",
         "language": "he",
         "lemma": "כָּרַת",
         "morph": "HVhc/Sp2ms",

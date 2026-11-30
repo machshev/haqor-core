@@ -1,6 +1,83 @@
 {
   "book": 12,
   "chapter": 44,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The craftsman of",
+        "position": 0
+      },
+      {
+        "gloss": "iron",
+        "position": 1
+      },
+      {
+        "gloss": "has a tool",
+        "position": 2
+      },
+      {
+        "gloss": "and he works",
+        "position": 3
+      },
+      {
+        "gloss": "over the coal",
+        "position": 4
+      },
+      {
+        "gloss": "and with hammers",
+        "position": 5
+      },
+      {
+        "gloss": "he forms it",
+        "position": 6
+      },
+      {
+        "gloss": "and he works it",
+        "position": 7
+      },
+      {
+        "gloss": "with the arm of",
+        "position": 8
+      },
+      {
+        "gloss": "his strength",
+        "position": 9
+      },
+      {
+        "gloss": "also",
+        "position": 10
+      },
+      {
+        "gloss": "He hungers",
+        "position": 11
+      },
+      {
+        "gloss": "and there is no",
+        "position": 12
+      },
+      {
+        "gloss": "strength",
+        "position": 13
+      },
+      {
+        "gloss": "not",
+        "position": 14
+      },
+      {
+        "gloss": "he does drink",
+        "position": 15
+      },
+      {
+        "gloss": "water",
+        "position": 16
+      },
+      {
+        "gloss": "and he tires",
+        "position": 17
+      }
+    ],
+    "translation": "[The craftsman of|0] [iron|1] {[has|2]} [a tool|2], [and he works|3] [over the coal|4], [and|5] [he forms it|6] [with hammers|5], [and he works it|7] [with the arm of|8] [his strength|9]. [He|11] [also|10] [hungers|11], [and there is no|12] [strength|13]; [he does|15] [not|14] [drink|15] [water|16], [and he tires|17]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "7rx",
           "word": 4
         },
-        "gloss": "artificer",
+        "gloss": "The craftsman of",
         "language": "he",
         "lemma": "חָרָשׁ",
         "morph": "HNcmsc",
@@ -44,7 +121,7 @@
           },
           "word": 0
         },
-        "gloss": "axe",
+        "gloss": "has a tool",
         "language": "he",
         "lemma": "מַעֲצָד",
         "morph": "HNcmsa",
@@ -60,7 +137,7 @@
           "existing": "p3l",
           "word": 0
         },
-        "gloss": "to work",
+        "gloss": "and he works",
         "language": "he",
         "lemma": "פָּעַל",
         "morph": "HC/Vqp3ms",
@@ -76,7 +153,7 @@
           "existing": "p7m",
           "word": 0
         },
-        "gloss": "coal",
+        "gloss": "over the coal",
         "language": "he",
         "lemma": "פֶּחָם",
         "morph": "HRd/Ncmsa",
@@ -92,7 +169,7 @@
           "existing": "nqb",
           "word": 3
         },
-        "gloss": "hammer",
+        "gloss": "and with hammers",
         "language": "he",
         "lemma": "מַקֶּבֶת",
         "morph": "HC/Rd/Ncfpa",
@@ -108,7 +185,7 @@
           "existing": "y9r",
           "word": 0
         },
-        "gloss": "to form: formed",
+        "gloss": "he forms it",
         "language": "he",
         "lemma": "יָצַר",
         "morph": "HVqi3ms/Sp3ms",
@@ -124,7 +201,7 @@
           "existing": "p3l",
           "word": 0
         },
-        "gloss": "to work",
+        "gloss": "and he works it",
         "language": "he",
         "lemma": "פָּעַל",
         "morph": "HC/Vqw3ms/Sp3ms",
@@ -140,7 +217,7 @@
           "existing": "zr3",
           "word": 2
         },
-        "gloss": "arm",
+        "gloss": "with the arm of",
         "language": "he",
         "lemma": "זְרוֹעַ",
         "morph": "HR/Ncbsc",
@@ -156,7 +233,7 @@
           "existing": "kw7",
           "word": 0
         },
-        "gloss": "strength",
+        "gloss": "his strength",
         "language": "he",
         "lemma": "כֹּחַ",
         "morph": "HNcmsc/Sp3ms",
@@ -188,7 +265,7 @@
           "existing": "r3b",
           "word": 2
         },
-        "gloss": "be hungry",
+        "gloss": "He hungers",
         "language": "he",
         "lemma": "רָעֵב",
         "morph": "HVqp3ms",
@@ -204,7 +281,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "nothing",
+        "gloss": "and there is no",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HC/Tn",
@@ -252,7 +329,7 @@
           "existing": "xth",
           "word": 0
         },
-        "gloss": "to drink",
+        "gloss": "he does drink",
         "language": "he",
         "lemma": "שָׁתָה",
         "morph": "HVqp3ms",
@@ -286,7 +363,7 @@
           },
           "word": 2
         },
-        "gloss": "to faint",
+        "gloss": "and he tires",
         "language": "he",
         "lemma": "יָעֵף",
         "morph": "HC/Vqw3ms",

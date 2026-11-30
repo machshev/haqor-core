@@ -1,6 +1,39 @@
 {
   "book": 12,
   "chapter": 28,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "is short",
+        "position": 1
+      },
+      {
+        "gloss": "the bed",
+        "position": 2
+      },
+      {
+        "gloss": "too to stretch oneself out",
+        "position": 3
+      },
+      {
+        "gloss": "and the blanket",
+        "position": 4
+      },
+      {
+        "gloss": "is narrow",
+        "position": 5
+      },
+      {
+        "gloss": "as to wrap oneself",
+        "position": 6
+      }
+    ],
+    "translation": "[For|0] [the bed|2] [is|1] [too|3] [short|1] [to stretch oneself out|3], [and the blanket|4] [is narrow|5] [as to wrap oneself|6]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +59,7 @@
           "existing": "q9r",
           "word": 2
         },
-        "gloss": "be short",
+        "gloss": "is short",
         "language": "he",
         "lemma": "קָצֵר",
         "morph": "HVqp3ms",
@@ -42,7 +75,7 @@
           "existing": "y93",
           "word": 3
         },
-        "gloss": "bed",
+        "gloss": "the bed",
         "language": "he",
         "lemma": "מַצָּע",
         "morph": "HTd/Ncmsa",
@@ -58,7 +91,7 @@
           "existing": "cr3",
           "word": 0
         },
-        "gloss": "to extend",
+        "gloss": "too to stretch oneself out",
         "language": "he",
         "lemma": "שָׂרַע",
         "morph": "HR/Vtc",
@@ -74,7 +107,7 @@
           "existing": "nsk",
           "word": 1
         },
-        "gloss": "woven stuff",
+        "gloss": "and the blanket",
         "language": "he",
         "lemma": "מַסֵּכָה",
         "morph": "HC/Td/Ncfsa",
@@ -90,7 +123,7 @@
           "existing": "9rr",
           "word": 3
         },
-        "gloss": "to constrain",
+        "gloss": "is narrow",
         "language": "he",
         "lemma": "צָרַר",
         "morph": "HVqp3fs",
@@ -106,7 +139,7 @@
           "existing": "kns",
           "word": 0
         },
-        "gloss": "to gather",
+        "gloss": "as to wrap oneself",
         "language": "he",
         "lemma": "כָּנַס",
         "morph": "HR/Vtc",

@@ -1,6 +1,47 @@
 {
   "book": 12,
   "chapter": 66,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Before",
+        "position": 0
+      },
+      {
+        "gloss": "she writhes",
+        "position": 1
+      },
+      {
+        "gloss": "she births",
+        "position": 2
+      },
+      {
+        "gloss": "before",
+        "position": 3
+      },
+      {
+        "gloss": "comes",
+        "position": 4
+      },
+      {
+        "gloss": "pain",
+        "position": 5
+      },
+      {
+        "gloss": "to her",
+        "position": 6
+      },
+      {
+        "gloss": "then she delivers",
+        "position": 7
+      },
+      {
+        "gloss": "a male",
+        "position": 8
+      }
+    ],
+    "translation": "[Before|0] [she writhes|1], [she births|2]; [before|3] [pain|5] [comes|4] [to her|6], [then she delivers|7] [a male|8]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "6rm",
           "word": 0
         },
-        "gloss": "before",
+        "gloss": "Before",
         "language": "he",
         "lemma": "טֶרֶם",
         "morph": "HR/D",
@@ -26,7 +67,7 @@
           "existing": "7wl",
           "word": 3
         },
-        "gloss": "to twist: writh in pain",
+        "gloss": "she writhes",
         "language": "he",
         "lemma": "חוּל",
         "morph": "HVqi3fs",
@@ -42,7 +83,7 @@
           "existing": "yld",
           "word": 0
         },
-        "gloss": "to beget",
+        "gloss": "she births",
         "language": "he",
         "lemma": "יָלַד",
         "morph": "HVqp3fs",
@@ -74,7 +115,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "to come (in): come",
+        "gloss": "comes",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqi3ms",
@@ -106,7 +147,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "her",
+        "gloss": "to her",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3fs",
@@ -122,7 +163,7 @@
           "existing": "ml6",
           "word": 0
         },
-        "gloss": "to escape",
+        "gloss": "then she delivers",
         "language": "he",
         "lemma": "מָלַט",
         "morph": "HC/Vhq3fs",
@@ -138,7 +179,7 @@
           "existing": "zkr",
           "word": 1
         },
-        "gloss": "male",
+        "gloss": "a male",
         "language": "he",
         "lemma": "זָכָר",
         "morph": "HAamsa",

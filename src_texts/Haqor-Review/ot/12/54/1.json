@@ -1,6 +1,79 @@
 {
   "book": 12,
   "chapter": 54,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Sing joyfully",
+        "position": 0
+      },
+      {
+        "gloss": "barren one",
+        "position": 1
+      },
+      {
+        "gloss": "not",
+        "position": 2
+      },
+      {
+        "gloss": "she has birthed",
+        "position": 3
+      },
+      {
+        "gloss": "break forth",
+        "position": 4
+      },
+      {
+        "gloss": "into joyful singing",
+        "position": 5
+      },
+      {
+        "gloss": "and cry aloud",
+        "position": 6
+      },
+      {
+        "gloss": "not",
+        "position": 7
+      },
+      {
+        "gloss": "she has writhed",
+        "position": 8
+      },
+      {
+        "gloss": "for",
+        "position": 9
+      },
+      {
+        "gloss": "are more",
+        "position": 10
+      },
+      {
+        "gloss": "the sons of",
+        "position": 11
+      },
+      {
+        "gloss": "the one being desolate",
+        "position": 12
+      },
+      {
+        "gloss": "than the sons of",
+        "position": 13
+      },
+      {
+        "gloss": "the married",
+        "position": 14
+      },
+      {
+        "gloss": "says",
+        "position": 15
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 16
+      }
+    ],
+    "translation": "“[Sing joyfully|0], [barren|1] {[one|1]}, [she has|3] [not|2] [birthed|3], [break forth|4] {[into|5]} [joyful singing|5], [and cry aloud|6], [she has|8] [not|7] [writhed|8], [for|9] [the sons of|11] [the one being desolate|12] {[are|10]} [more|10] [than the sons of|13] [the married|14],” [says|15] [Yahweh|16]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "rnn",
           "word": 0
         },
-        "gloss": "to sing",
+        "gloss": "Sing joyfully",
         "language": "he",
         "lemma": "רָנַן",
         "morph": "HVqv2fs",
@@ -26,7 +99,7 @@
           "existing": "3qr",
           "word": 0
         },
-        "gloss": "barren",
+        "gloss": "barren one",
         "language": "he",
         "lemma": "עָקָר",
         "morph": "HAafsa",
@@ -58,7 +131,7 @@
           "existing": "yld",
           "word": 0
         },
-        "gloss": "to beget",
+        "gloss": "she has birthed",
         "language": "he",
         "lemma": "יָלַד",
         "morph": "HVqp3fs",
@@ -74,7 +147,7 @@
           "existing": "p97",
           "word": 0
         },
-        "gloss": "to break out",
+        "gloss": "break forth",
         "language": "he",
         "lemma": "פָּצַח",
         "morph": "HVqv2fs",
@@ -90,7 +163,7 @@
           "existing": "rnn",
           "word": 1
         },
-        "gloss": "cry",
+        "gloss": "into joyful singing",
         "language": "he",
         "lemma": "רִנָּה",
         "morph": "HNcfsa",
@@ -106,7 +179,7 @@
           "existing": "9hl",
           "word": 0
         },
-        "gloss": "to cry out",
+        "gloss": "and cry aloud",
         "language": "he",
         "lemma": "צָהַל",
         "morph": "HC/Vqv2fs",
@@ -138,7 +211,7 @@
           "existing": "7wl",
           "word": 3
         },
-        "gloss": "to twist: writh in pain",
+        "gloss": "she has writhed",
         "language": "he",
         "lemma": "חוּל",
         "morph": "HVqp3fs",
@@ -170,7 +243,7 @@
           "existing": "rbb",
           "word": 0
         },
-        "gloss": "many",
+        "gloss": "are more",
         "language": "he",
         "lemma": "רַב",
         "morph": "HAampa",
@@ -186,7 +259,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: child",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -202,7 +275,7 @@
           "existing": "xmm",
           "word": 0
         },
-        "gloss": "be desolate: destroyed",
+        "gloss": "the one being desolate",
         "language": "he",
         "lemma": "שָׁמֵם",
         "morph": "HVqrfsa",
@@ -218,7 +291,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: child",
+        "gloss": "than the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HR/Ncmpc",
@@ -234,7 +307,7 @@
           "existing": "b3l",
           "word": 1
         },
-        "gloss": "rule: to marry",
+        "gloss": "the married",
         "language": "he",
         "lemma": "בָּעַל",
         "morph": "HVqsfsa",
@@ -250,7 +323,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "says",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -266,7 +339,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",

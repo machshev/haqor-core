@@ -1,6 +1,39 @@
 {
   "book": 12,
   "chapter": 33,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "At the sound of",
+        "position": 0
+      },
+      {
+        "gloss": "a tumult",
+        "position": 1
+      },
+      {
+        "gloss": "flee",
+        "position": 2
+      },
+      {
+        "gloss": "peoples",
+        "position": 3
+      },
+      {
+        "gloss": "at your exaltation",
+        "position": 4
+      },
+      {
+        "gloss": "scatter",
+        "position": 5
+      },
+      {
+        "gloss": "nations",
+        "position": 6
+      }
+    ],
+    "translation": "[At the sound of|0] [a tumult|1], [peoples|3] [flee|2]; [at your exaltation|4], [nations|6] [scatter|5]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "qwl",
           "word": 0
         },
-        "gloss": "voice: sound",
+        "gloss": "At the sound of",
         "language": "he",
         "lemma": "קוֹל",
         "morph": "HR/Ncmsc",
@@ -26,7 +59,7 @@
           "existing": "hmh",
           "word": 1
         },
-        "gloss": "crowd",
+        "gloss": "a tumult",
         "language": "he",
         "lemma": "הָמוֹן",
         "morph": "HNcmsa",
@@ -42,7 +75,7 @@
           "existing": "ndd",
           "word": 0
         },
-        "gloss": "to wander",
+        "gloss": "flee",
         "language": "he",
         "lemma": "נָדַד",
         "morph": "HVqp3cp",
@@ -58,7 +91,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people",
+        "gloss": "peoples",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmpa",
@@ -74,7 +107,7 @@
           "existing": "rwm",
           "word": 8
         },
-        "gloss": "uplifting",
+        "gloss": "at your exaltation",
         "language": "he",
         "lemma": "רוֹמֵמוּת",
         "morph": "HR/Ncfsc/Sp2ms",
@@ -90,7 +123,7 @@
           "existing": "np9",
           "word": 0
         },
-        "gloss": "to disperse",
+        "gloss": "scatter",
         "language": "he",
         "lemma": "נָפַץ",
         "morph": "HVqp3cp",
@@ -106,7 +139,7 @@
           "existing": "gwh",
           "word": 0
         },
-        "gloss": "nation",
+        "gloss": "nations",
         "language": "he",
         "lemma": "גּוֹי",
         "morph": "HNcmpa",

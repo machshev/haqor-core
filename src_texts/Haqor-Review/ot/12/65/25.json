@@ -1,6 +1,91 @@
 {
   "book": 12,
   "chapter": 65,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The wolf",
+        "position": 0
+      },
+      {
+        "gloss": "and the lamb",
+        "position": 1
+      },
+      {
+        "gloss": "will graze",
+        "position": 2
+      },
+      {
+        "gloss": "as one",
+        "position": 3
+      },
+      {
+        "gloss": "and the lion",
+        "position": 4
+      },
+      {
+        "gloss": "like the ox",
+        "position": 5
+      },
+      {
+        "gloss": "will eat",
+        "position": 6
+      },
+      {
+        "gloss": "straw",
+        "position": 7
+      },
+      {
+        "gloss": "But the serpent",
+        "position": 8
+      },
+      {
+        "gloss": "dust",
+        "position": 9
+      },
+      {
+        "gloss": "will be its bread",
+        "position": 10
+      },
+      {
+        "gloss": "not",
+        "position": 11
+      },
+      {
+        "gloss": "They will harm",
+        "position": 12
+      },
+      {
+        "gloss": "and not",
+        "position": 13
+      },
+      {
+        "gloss": "they will destroy",
+        "position": 14
+      },
+      {
+        "gloss": "on all of",
+        "position": 15
+      },
+      {
+        "gloss": "the mountain of",
+        "position": 16
+      },
+      {
+        "gloss": "my holiness",
+        "position": 17
+      },
+      {
+        "gloss": "says",
+        "position": 18
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 19
+      }
+    ],
+    "translation": "[The wolf|0] [and the lamb|1] [will graze|2] [as one|3], [and the lion|4] [will eat|6] [straw|7] [like the ox|5]. [But the serpent|8], [dust|9] {[will be|10]} [its bread|10]. [They will|12] [not|11] [harm|12] [and|13] [they will|14] [not|13] [destroy|14] [on all of|15] [the mountain of|16] [my holiness|17],” [says|18] [Yahweh|19]."
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "z2b",
           "word": 0
         },
-        "gloss": "wolf",
+        "gloss": "The wolf",
         "language": "he",
         "lemma": "זְאֵב",
         "morph": "HNcmsa",
@@ -26,7 +111,7 @@
           "existing": "6lh",
           "word": 0
         },
-        "gloss": "lamb",
+        "gloss": "and the lamb",
         "language": "he",
         "lemma": "טָלֶה",
         "morph": "HC/Ncmsa",
@@ -42,7 +127,7 @@
           "existing": "r3h",
           "word": 0
         },
-        "gloss": "to pasture",
+        "gloss": "will graze",
         "language": "he",
         "lemma": "רָעָה",
         "morph": "HVqi3mp",
@@ -58,7 +143,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "one",
+        "gloss": "as one",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HR/Acmsa",
@@ -74,7 +159,7 @@
           "existing": "2rh",
           "word": 0
         },
-        "gloss": "lion",
+        "gloss": "and the lion",
         "language": "he",
         "lemma": "אַרְיֵה",
         "morph": "HC/Ncmsa",
@@ -90,7 +175,7 @@
           "existing": "bqr",
           "word": 1
         },
-        "gloss": "cattle",
+        "gloss": "like the ox",
         "language": "he",
         "lemma": "בָּקָר",
         "morph": "HRd/Ncbsa",
@@ -106,7 +191,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "to eat",
+        "gloss": "will eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi3ms",
@@ -138,7 +223,7 @@
           "existing": "n7x",
           "word": 1
         },
-        "gloss": "serpent",
+        "gloss": "But the serpent",
         "language": "he",
         "lemma": "נָחָשׁ",
         "morph": "HC/Ncmsa",
@@ -170,7 +255,7 @@
           "existing": "l7m",
           "word": 0
         },
-        "gloss": "food",
+        "gloss": "will be its bread",
         "language": "he",
         "lemma": "לֶחֶם",
         "morph": "HNcbsc/Sp3ms",
@@ -202,7 +287,7 @@
           "existing": "r33",
           "word": 3
         },
-        "gloss": "be evil",
+        "gloss": "They will harm",
         "language": "he",
         "lemma": "רָעַע",
         "morph": "HVhi3mp",
@@ -218,7 +303,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "and not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -234,7 +319,7 @@
           "existing": "x7t",
           "word": 0
         },
-        "gloss": "to ruin",
+        "gloss": "they will destroy",
         "language": "he",
         "lemma": "שָׁחַת",
         "morph": "HVhi3mp",
@@ -250,7 +335,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "on all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -266,7 +351,7 @@
           "existing": "hrr",
           "word": 0
         },
-        "gloss": "mountain: mount",
+        "gloss": "the mountain of",
         "language": "he",
         "lemma": "הַר",
         "morph": "HNcmsc",
@@ -282,7 +367,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "holiness",
+        "gloss": "my holiness",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HNcmsc/Sp1cs",
@@ -298,7 +383,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "says",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -314,7 +399,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",

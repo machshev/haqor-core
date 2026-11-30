@@ -1,6 +1,83 @@
 {
   "book": 12,
   "chapter": 40,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Indeed",
+        "position": 0
+      },
+      {
+        "gloss": "not",
+        "position": 1
+      },
+      {
+        "gloss": "they are planted",
+        "position": 2
+      },
+      {
+        "gloss": "indeed",
+        "position": 3
+      },
+      {
+        "gloss": "not",
+        "position": 4
+      },
+      {
+        "gloss": "they are sown",
+        "position": 5
+      },
+      {
+        "gloss": "indeed",
+        "position": 6
+      },
+      {
+        "gloss": "not",
+        "position": 7
+      },
+      {
+        "gloss": "has rooted",
+        "position": 8
+      },
+      {
+        "gloss": "in the earth",
+        "position": 9
+      },
+      {
+        "gloss": "their stem",
+        "position": 10
+      },
+      {
+        "gloss": "and also",
+        "position": 11
+      },
+      {
+        "gloss": "he blows",
+        "position": 12
+      },
+      {
+        "gloss": "on them",
+        "position": 13
+      },
+      {
+        "gloss": "and they dry up",
+        "position": 14
+      },
+      {
+        "gloss": "and a whirlwind",
+        "position": 15
+      },
+      {
+        "gloss": "like straw",
+        "position": 16
+      },
+      {
+        "gloss": "carries them away",
+        "position": 17
+      }
+    ],
+    "translation": "[Indeed|0], [they are|2] [not|1] [planted|2]; [indeed|3], [they are|5] [not|4] [sown|5]; [indeed|6], [their stem|10] [has|8] [not|7] [rooted|8] [in the earth|9], [and also|11] [he blows|12] [on them|13] [and they dry up|14], [and a whirlwind|15] [carries them away|17] [like straw|16]."
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "2p",
           "word": 0
         },
-        "gloss": "also",
+        "gloss": "Indeed",
         "language": "he",
         "lemma": "אַף",
         "morph": "HTa",
@@ -42,7 +119,7 @@
           "existing": "n63",
           "word": 0
         },
-        "gloss": "to plant",
+        "gloss": "they are planted",
         "language": "he",
         "lemma": "נָטַע",
         "morph": "HVNp3cp",
@@ -58,7 +135,7 @@
           "existing": "2p",
           "word": 0
         },
-        "gloss": "also",
+        "gloss": "indeed",
         "language": "he",
         "lemma": "אַף",
         "morph": "HTa",
@@ -90,7 +167,7 @@
           "existing": "zr3",
           "word": 1
         },
-        "gloss": "to sow",
+        "gloss": "they are sown",
         "language": "he",
         "lemma": "זָרַע",
         "morph": "HVPp3cp",
@@ -106,7 +183,7 @@
           "existing": "2p",
           "word": 0
         },
-        "gloss": "also",
+        "gloss": "indeed",
         "language": "he",
         "lemma": "אַף",
         "morph": "HTa",
@@ -138,7 +215,7 @@
           "existing": "xrx",
           "word": 0
         },
-        "gloss": "to uproot",
+        "gloss": "has rooted",
         "language": "he",
         "lemma": "שָׁרַשׁ",
         "morph": "HVmp3ms",
@@ -154,7 +231,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land: country/planet",
+        "gloss": "in the earth",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HRd/Ncbsa",
@@ -170,7 +247,7 @@
           "existing": "gz3",
           "word": 0
         },
-        "gloss": "stock",
+        "gloss": "their stem",
         "language": "he",
         "lemma": "גֶּזַע",
         "morph": "HNcmsc/Sp3mp",
@@ -186,7 +263,7 @@
           "existing": "gmm",
           "word": 0
         },
-        "gloss": "also",
+        "gloss": "and also",
         "language": "he",
         "lemma": "גַּם",
         "morph": "HC/Ta",
@@ -202,7 +279,7 @@
           "existing": "nxp",
           "word": 0
         },
-        "gloss": "to blow",
+        "gloss": "he blows",
         "language": "he",
         "lemma": "נָשַׁף",
         "morph": "HVqp3ms",
@@ -218,7 +295,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "them",
+        "gloss": "on them",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3mp",
@@ -234,7 +311,7 @@
           "existing": "ybx",
           "word": 0
         },
-        "gloss": "to wither",
+        "gloss": "and they dry up",
         "language": "he",
         "lemma": "יָבֵשׁ",
         "morph": "HC/Vqw3mp",
@@ -250,7 +327,7 @@
           "existing": "s3r",
           "word": 1
         },
-        "gloss": "tempest",
+        "gloss": "and a whirlwind",
         "language": "he",
         "lemma": "סְעָרָה",
         "morph": "HC/Ncfsa",
@@ -266,7 +343,7 @@
           "existing": "qxx",
           "word": 0
         },
-        "gloss": "stubble",
+        "gloss": "like straw",
         "language": "he",
         "lemma": "קַשׁ",
         "morph": "HRd/Ncmsa",
@@ -282,7 +359,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "to lift: bear",
+        "gloss": "carries them away",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqi3fs/Sp3mp",

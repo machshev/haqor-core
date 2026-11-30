@@ -1,6 +1,75 @@
 {
   "book": 12,
   "chapter": 40,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Who",
+        "position": 0
+      },
+      {
+        "gloss": "has measured",
+        "position": 1
+      },
+      {
+        "gloss": "in his palm",
+        "position": 2
+      },
+      {
+        "gloss": "the waters",
+        "position": 3
+      },
+      {
+        "gloss": "or the heavens",
+        "position": 4
+      },
+      {
+        "gloss": "with a span",
+        "position": 5
+      },
+      {
+        "gloss": "measured",
+        "position": 6
+      },
+      {
+        "gloss": "or held",
+        "position": 7
+      },
+      {
+        "gloss": "in a triple",
+        "position": 8
+      },
+      {
+        "gloss": "the dust of",
+        "position": 9
+      },
+      {
+        "gloss": "the earth",
+        "position": 10
+      },
+      {
+        "gloss": "or weighed",
+        "position": 11
+      },
+      {
+        "gloss": "in a scale",
+        "position": 12
+      },
+      {
+        "gloss": "the mountains",
+        "position": 13
+      },
+      {
+        "gloss": "or the hills",
+        "position": 14
+      },
+      {
+        "gloss": "in a balance",
+        "position": 15
+      }
+    ],
+    "translation": "[Who|0] [has measured|1] [the waters|3] [in his palm|2] [or|4] [measured|6] [the heavens|4] [with a span|5] [or held|7] [the dust of|9] [the earth|10] [in a triple|8] [or weighed|11] [the mountains|13] [in a scale|12] [or the hills|14] [in a balance|15]?"
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "my",
           "word": 0
         },
-        "gloss": "who?",
+        "gloss": "Who",
         "language": "he",
         "lemma": "מִי",
         "morph": "HTi",
@@ -26,7 +95,7 @@
           "existing": "mdd",
           "word": 1
         },
-        "gloss": "to measure",
+        "gloss": "has measured",
         "language": "he",
         "lemma": "מָדַד",
         "morph": "HVqp3ms",
@@ -42,7 +111,7 @@
           "existing": "x3l",
           "word": 2
         },
-        "gloss": "handful",
+        "gloss": "in his palm",
         "language": "he",
         "lemma": "שֹׁעַל",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -58,7 +127,7 @@
           "existing": "mym",
           "word": 0
         },
-        "gloss": "water",
+        "gloss": "the waters",
         "language": "he",
         "lemma": "מַיִם",
         "morph": "HNcmpa",
@@ -74,7 +143,7 @@
           "existing": "xmh",
           "word": 0
         },
-        "gloss": "heaven",
+        "gloss": "or the heavens",
         "language": "he",
         "lemma": "שָׁמַיִם",
         "morph": "HC/Ncmpa",
@@ -90,7 +159,7 @@
           "existing": "zrh",
           "word": 2
         },
-        "gloss": "span",
+        "gloss": "with a span",
         "language": "he",
         "lemma": "זֶרֶת",
         "morph": "HRd/Ncfsa",
@@ -106,7 +175,7 @@
           "existing": "tkn",
           "word": 0
         },
-        "gloss": "to measure",
+        "gloss": "measured",
         "language": "he",
         "lemma": "תָּכַן",
         "morph": "HVpp3ms",
@@ -122,7 +191,7 @@
           "existing": "kwl",
           "word": 0
         },
-        "gloss": "to sustain",
+        "gloss": "or held",
         "language": "he",
         "lemma": "כּוּל",
         "morph": "HC/Vqp3ms",
@@ -138,7 +207,7 @@
           "existing": "xlx",
           "word": 5
         },
-        "gloss": "third",
+        "gloss": "in a triple",
         "language": "he",
         "lemma": "שָׁלִשׁ",
         "morph": "HRd/Ncmsa",
@@ -154,7 +223,7 @@
           "existing": "3pr",
           "word": 0
         },
-        "gloss": "dust",
+        "gloss": "the dust of",
         "language": "he",
         "lemma": "עָפָר",
         "morph": "HNcmsc",
@@ -170,7 +239,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land: country/planet",
+        "gloss": "the earth",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HTd/Ncbsa",
@@ -186,7 +255,7 @@
           "existing": "xql",
           "word": 2
         },
-        "gloss": "to weigh",
+        "gloss": "or weighed",
         "language": "he",
         "lemma": "שָׁקַל",
         "morph": "HC/Vqq3ms",
@@ -202,7 +271,7 @@
           "existing": "pls",
           "word": 1
         },
-        "gloss": "balance",
+        "gloss": "in a scale",
         "language": "he",
         "lemma": "פֶּלֶס",
         "morph": "HRd/Ncmsa",
@@ -218,7 +287,7 @@
           "existing": "hrr",
           "word": 0
         },
-        "gloss": "mountain: mount",
+        "gloss": "the mountains",
         "language": "he",
         "lemma": "הַר",
         "morph": "HNcmpa",
@@ -234,7 +303,7 @@
           "existing": "gb3",
           "word": 0
         },
-        "gloss": "hill",
+        "gloss": "or the hills",
         "language": "he",
         "lemma": "גִּבְעָה",
         "morph": "HC/Ncfpa",
@@ -250,7 +319,7 @@
           "existing": "2zn",
           "word": 2
         },
-        "gloss": "balance",
+        "gloss": "in a balance",
         "language": "he",
         "lemma": "מֹאזְנַיִם",
         "morph": "HR/Ncmda",

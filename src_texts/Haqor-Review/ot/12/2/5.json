@@ -1,6 +1,35 @@
 {
   "book": 12,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "House of",
+        "position": 0
+      },
+      {
+        "gloss": "Jacob",
+        "position": 1
+      },
+      {
+        "gloss": "come",
+        "position": 2
+      },
+      {
+        "gloss": "and let us walk in",
+        "position": 3
+      },
+      {
+        "gloss": "the light of",
+        "position": 4
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 5
+      }
+    ],
+    "translation": "[House of|0] [Jacob|1], [come|2], [and let us walk in|3] [the light of|4] [Yahweh|5]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "house: household",
+        "gloss": "House of",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc",
@@ -42,7 +71,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "to go: come!",
+        "gloss": "come",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqv2mp",
@@ -58,7 +87,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "to go: walk",
+        "gloss": "and let us walk in",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HC/Vqh1cp",
@@ -74,7 +103,7 @@
           "existing": "2wr",
           "word": 0
         },
-        "gloss": "light",
+        "gloss": "the light of",
         "language": "he",
         "lemma": "אוֹר",
         "morph": "HR/Ncbsc",
@@ -90,7 +119,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",

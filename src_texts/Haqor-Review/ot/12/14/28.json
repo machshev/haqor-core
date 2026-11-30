@@ -1,6 +1,39 @@
 {
   "book": 12,
   "chapter": 14,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In the year of",
+        "position": 0
+      },
+      {
+        "gloss": "the death of",
+        "position": 1
+      },
+      {
+        "gloss": "King",
+        "position": 2
+      },
+      {
+        "gloss": "Ahaz",
+        "position": 3
+      },
+      {
+        "gloss": "was",
+        "position": 4
+      },
+      {
+        "gloss": "burden",
+        "position": 5
+      },
+      {
+        "gloss": "this",
+        "position": 6
+      }
+    ],
+    "translation": "[In the year of|0] [the death of|1] [King|2] [Ahaz|3], [this|6] [burden|5] [was|4]:"
+  },
   "source": "ot",
   "verse": 28,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "year",
+        "gloss": "In the year of",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HR/Ncfsc",
@@ -26,7 +59,7 @@
           "existing": "mwt",
           "word": 1
         },
-        "gloss": "death",
+        "gloss": "the death of",
         "language": "he",
         "lemma": "מָוֶת",
         "morph": "HNcmsc",
@@ -42,7 +75,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "King",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -74,7 +107,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "to be",
+        "gloss": "was",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3ms",
@@ -90,7 +123,7 @@
           "existing": "nc2",
           "word": 3
         },
-        "gloss": "oracle",
+        "gloss": "burden",
         "language": "he",
         "lemma": "מַשָּׂא",
         "morph": "HTd/Ncmsa",

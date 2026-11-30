@@ -1,6 +1,47 @@
 {
   "book": 12,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Your new moons",
+        "position": 0
+      },
+      {
+        "gloss": "and your annual festivals",
+        "position": 1
+      },
+      {
+        "gloss": "hates",
+        "position": 2
+      },
+      {
+        "gloss": "my soul",
+        "position": 3
+      },
+      {
+        "gloss": "They have become",
+        "position": 4
+      },
+      {
+        "gloss": "upon me",
+        "position": 5
+      },
+      {
+        "gloss": "a burden",
+        "position": 6
+      },
+      {
+        "gloss": "I am wearied",
+        "position": 7
+      },
+      {
+        "gloss": "from bearing them",
+        "position": 8
+      }
+    ],
+    "translation": "[Your new moons|0] [and your annual festivals|1], [my soul|3] [hates|2]. [They have become|4] [a burden|6] [upon me|5]; [I am wearied|7] {[from|8]} [bearing|8] {[them|8]}."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "7dx",
           "word": 0
         },
-        "gloss": "month: new moon",
+        "gloss": "Your new moons",
         "language": "he",
         "lemma": "חֹדֶשׁ",
         "morph": "HNcmpc/Sp2mp",
@@ -26,7 +67,7 @@
           "existing": "y3d",
           "word": 0
         },
-        "gloss": "meeting: festival",
+        "gloss": "and your annual festivals",
         "language": "he",
         "lemma": "מוֹעֵד",
         "morph": "HC/Ncmpc/Sp2mp",
@@ -42,7 +83,7 @@
           "existing": "cn2",
           "word": 0
         },
-        "gloss": "to hate",
+        "gloss": "hates",
         "language": "he",
         "lemma": "שָׂנֵא",
         "morph": "HVqp3fs",
@@ -58,7 +99,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "soul",
+        "gloss": "my soul",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsc/Sp1cs",
@@ -74,7 +115,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "to be",
+        "gloss": "They have become",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3cp",
@@ -90,7 +131,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "upon me",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp1cs",
@@ -106,7 +147,7 @@
           "existing": "6r7",
           "word": 0
         },
-        "gloss": "burden",
+        "gloss": "a burden",
         "language": "he",
         "lemma": "טֹרַח",
         "morph": "HR/Ncmsa",
@@ -122,7 +163,7 @@
           "existing": "l2h",
           "word": 0
         },
-        "gloss": "be weary",
+        "gloss": "I am wearied",
         "language": "he",
         "lemma": "לָאָה",
         "morph": "HVNp1cs",
@@ -138,7 +179,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "to lift: bear",
+        "gloss": "from bearing them",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqc",

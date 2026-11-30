@@ -1,6 +1,67 @@
 {
   "book": 12,
   "chapter": 45,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Thus",
+        "position": 0
+      },
+      {
+        "gloss": "says",
+        "position": 1
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "the Holy One of",
+        "position": 3
+      },
+      {
+        "gloss": "Israel",
+        "position": 4
+      },
+      {
+        "gloss": "and his fashioner",
+        "position": 5
+      },
+      {
+        "gloss": "the coming things",
+        "position": 6
+      },
+      {
+        "gloss": "Do you ask me",
+        "position": 7
+      },
+      {
+        "gloss": "concerning",
+        "position": 8
+      },
+      {
+        "gloss": "my sons",
+        "position": 9
+      },
+      {
+        "gloss": "or concerning",
+        "position": 10
+      },
+      {
+        "gloss": "the work of",
+        "position": 11
+      },
+      {
+        "gloss": "my hands",
+        "position": 12
+      },
+      {
+        "gloss": "command me",
+        "position": 13
+      }
+    ],
+    "translation": "[Thus|0] [says|1] [Yahweh|2], [the Holy One of|3] [Israel|4] [and his fashioner|5]: “[Do you ask me|7] [the coming|6] {[things|6]} [concerning|8] [my sons|9], [or|10] [command me|13] [concerning|10] [the work of|11] [my hands|12]?"
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "kh",
           "word": 0
         },
-        "gloss": "thus",
+        "gloss": "Thus",
         "language": "he",
         "lemma": "כֹּה",
         "morph": "HD",
@@ -26,7 +87,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "says",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -42,7 +103,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -58,7 +119,7 @@
           "existing": "qdx",
           "word": 2
         },
-        "gloss": "holy",
+        "gloss": "the Holy One of",
         "language": "he",
         "lemma": "קָדוֹשׁ",
         "morph": "HAamsc",
@@ -90,7 +151,7 @@
           "existing": "y9r",
           "word": 0
         },
-        "gloss": "to form: formed",
+        "gloss": "and his fashioner",
         "language": "he",
         "lemma": "יָצַר",
         "morph": "HC/Vqrmsc/Sp3ms",
@@ -106,7 +167,7 @@
           "existing": "2th",
           "word": 0
         },
-        "gloss": "to come",
+        "gloss": "the coming things",
         "language": "he",
         "lemma": "אָתָה",
         "morph": "HTd/Vqrfpa",
@@ -122,7 +183,7 @@
           "existing": "x2l",
           "word": 0
         },
-        "gloss": "to ask",
+        "gloss": "Do you ask me",
         "language": "he",
         "lemma": "שָׁאַל",
         "morph": "HVqv2mp/Sp1cs",
@@ -138,7 +199,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "concerning",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -154,7 +215,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: child",
+        "gloss": "my sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc/Sp1cs",
@@ -170,7 +231,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "or concerning",
         "language": "he",
         "lemma": "עַל",
         "morph": "HC/R",
@@ -186,7 +247,7 @@
           "existing": "p3l",
           "word": 1
         },
-        "gloss": "work",
+        "gloss": "the work of",
         "language": "he",
         "lemma": "פֹּעַל",
         "morph": "HNcmsc",
@@ -202,7 +263,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand",
+        "gloss": "my hands",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbdc/Sp1cs",
@@ -218,7 +279,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "to command",
+        "gloss": "command me",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVpi2mp/Sp1cs",

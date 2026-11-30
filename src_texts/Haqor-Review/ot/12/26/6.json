@@ -1,6 +1,35 @@
 {
   "book": 12,
   "chapter": 26,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "tramples it",
+        "position": 0
+      },
+      {
+        "gloss": "A foot",
+        "position": 1
+      },
+      {
+        "gloss": "the feet of",
+        "position": 2
+      },
+      {
+        "gloss": "the poor",
+        "position": 3
+      },
+      {
+        "gloss": "the steps of",
+        "position": 4
+      },
+      {
+        "gloss": "the needy",
+        "position": 5
+      }
+    ],
+    "translation": "[A foot|1] [tramples it|0], [the feet of|2] [the poor|3], [the steps of|4] [the needy|5].”"
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "rms",
           "word": 0
         },
-        "gloss": "to trample",
+        "gloss": "tramples it",
         "language": "he",
         "lemma": "רָמַס",
         "morph": "HVqi3fs/Sp3fs",
@@ -26,7 +55,7 @@
           "existing": "rgl",
           "word": 0
         },
-        "gloss": "foot",
+        "gloss": "A foot",
         "language": "he",
         "lemma": "רֶגֶל",
         "morph": "HNcfsa",
@@ -42,7 +71,7 @@
           "existing": "rgl",
           "word": 0
         },
-        "gloss": "foot",
+        "gloss": "the feet of",
         "language": "he",
         "lemma": "רֶגֶל",
         "morph": "HNcfdc",
@@ -58,7 +87,7 @@
           "existing": "3nh",
           "word": 6
         },
-        "gloss": "afflicted",
+        "gloss": "the poor",
         "language": "he",
         "lemma": "עָנִי",
         "morph": "HAamsa",
@@ -74,7 +103,7 @@
           "existing": "p3m",
           "word": 0
         },
-        "gloss": "beat",
+        "gloss": "the steps of",
         "language": "he",
         "lemma": "פַּעַם",
         "morph": "HNcfpc",
@@ -90,7 +119,7 @@
           "existing": "dll",
           "word": 0
         },
-        "gloss": "poor",
+        "gloss": "the needy",
         "language": "he",
         "lemma": "דַּל",
         "morph": "HAampa",

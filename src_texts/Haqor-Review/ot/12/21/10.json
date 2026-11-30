@@ -1,6 +1,59 @@
 {
   "book": 12,
   "chapter": 21,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "My threshing",
+        "position": 0
+      },
+      {
+        "gloss": "and the son of",
+        "position": 1
+      },
+      {
+        "gloss": "my threshing floor",
+        "position": 2
+      },
+      {
+        "gloss": "what",
+        "position": 3
+      },
+      {
+        "gloss": "I have heard",
+        "position": 4
+      },
+      {
+        "gloss": "from",
+        "position": 5
+      },
+      {
+        "gloss": "Yahweh of",
+        "position": 6
+      },
+      {
+        "gloss": "Armies",
+        "position": 7
+      },
+      {
+        "gloss": "the God of",
+        "position": 8
+      },
+      {
+        "gloss": "Israel",
+        "position": 9
+      },
+      {
+        "gloss": "I have declared",
+        "position": 10
+      },
+      {
+        "gloss": "to you",
+        "position": 11
+      }
+    ],
+    "translation": "[My threshing|0] [and the son of|1] [my threshing floor|2], [what|3] [I have heard|4] [from|5] [Yahweh of|6] [Armies|7], [the God of|8] [Israel|9], [I have declared|10] [to you|11]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -12,7 +65,7 @@
           },
           "word": 3
         },
-        "gloss": "threshed",
+        "gloss": "My threshing",
         "language": "he",
         "lemma": "מְדֻשָֿׁה",
         "morph": "HNcfsc/Sp1cs",
@@ -28,7 +81,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: type of",
+        "gloss": "and the son of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HC/Ncmsc",
@@ -44,7 +97,7 @@
           "existing": "grn",
           "word": 0
         },
-        "gloss": "threshing floor",
+        "gloss": "my threshing floor",
         "language": "he",
         "lemma": "גֹּרֶן",
         "morph": "HNcbsc/Sp1cs",
@@ -60,7 +113,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "what",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -76,7 +129,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "to hear: hear",
+        "gloss": "I have heard",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HVqp1cs",
@@ -92,7 +145,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "with",
+        "gloss": "from",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR/R",
@@ -108,7 +161,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh of",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -124,7 +177,7 @@
           "existing": "9b2",
           "word": 0
         },
-        "gloss": "army",
+        "gloss": "Armies",
         "language": "he",
         "lemma": "צָבָא",
         "morph": "HNcbpa",
@@ -140,7 +193,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "gods",
+        "gloss": "the God of",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc",
@@ -172,7 +225,7 @@
           "existing": "ngd",
           "word": 0
         },
-        "gloss": "to tell",
+        "gloss": "I have declared",
         "language": "he",
         "lemma": "נָגַד",
         "morph": "HVhp1cs",
@@ -188,7 +241,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "you",
+        "gloss": "to you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2mp",

@@ -1,6 +1,43 @@
 {
   "book": 12,
   "chapter": 42,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "You see",
+        "position": 0
+      },
+      {
+        "gloss": "many things",
+        "position": 1
+      },
+      {
+        "gloss": "but not",
+        "position": 2
+      },
+      {
+        "gloss": "you do observe them",
+        "position": 3
+      },
+      {
+        "gloss": "he has opened",
+        "position": 4
+      },
+      {
+        "gloss": "the ears",
+        "position": 5
+      },
+      {
+        "gloss": "but not",
+        "position": 6
+      },
+      {
+        "gloss": "he does hear",
+        "position": 7
+      }
+    ],
+    "translation": "[You see|0] [many|1] {[things|1]}, [but|2] [you do|3] [not|2] [observe|3] {[them|3]}; [he has opened|4] [the ears|5], [but|6] [he does|7] [not|6] [hear|7].”"
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "to see: see",
+        "gloss": "You see",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HVqa",
@@ -26,7 +63,7 @@
           "existing": "rbb",
           "word": 0
         },
-        "gloss": "many",
+        "gloss": "many things",
         "language": "he",
         "lemma": "רַב",
         "morph": "HAafpa",
@@ -42,7 +79,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "but not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -58,7 +95,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "to keep: look at",
+        "gloss": "you do observe them",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HVqi2ms",
@@ -74,7 +111,7 @@
           "existing": "pq7",
           "word": 0
         },
-        "gloss": "to open",
+        "gloss": "he has opened",
         "language": "he",
         "lemma": "פָּקַח",
         "morph": "HVqa",
@@ -90,7 +127,7 @@
           "existing": "2zn",
           "word": 0
         },
-        "gloss": "ear",
+        "gloss": "the ears",
         "language": "he",
         "lemma": "אֹזֶן",
         "morph": "HNcfda",
@@ -106,7 +143,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "but not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -122,7 +159,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "to hear: hear",
+        "gloss": "he does hear",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HVqi3ms",

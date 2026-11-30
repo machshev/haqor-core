@@ -1,6 +1,75 @@
 {
   "book": 12,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "they",
+        "position": 0
+      },
+      {
+        "gloss": "And will fly on the shoulder of",
+        "position": 1
+      },
+      {
+        "gloss": "the Philistines",
+        "position": 2
+      },
+      {
+        "gloss": "seaward",
+        "position": 3
+      },
+      {
+        "gloss": "together",
+        "position": 4
+      },
+      {
+        "gloss": "they will plunder",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "the sons of",
+        "position": 7
+      },
+      {
+        "gloss": "the east",
+        "position": 8
+      },
+      {
+        "gloss": "Edom",
+        "position": 9
+      },
+      {
+        "gloss": "and Moab",
+        "position": 10
+      },
+      {
+        "gloss": "will be the sending forth of",
+        "position": 11
+      },
+      {
+        "gloss": "their hand",
+        "position": 12
+      },
+      {
+        "gloss": "and the sons of",
+        "position": 13
+      },
+      {
+        "gloss": "Ammon",
+        "position": 14
+      },
+      {
+        "gloss": "will be their listener",
+        "position": 15
+      }
+    ],
+    "translation": "[And|1] [they|0] [will fly on the shoulder of|1] [the Philistines|2] [seaward|3]; [together|4] [they will plunder|5] {([object|6])} [the sons of|7] [the east|8]. [Edom|9] [and Moab|10] {[will be|11]} [the sending forth of|11] [their hand|12], [and the sons of|13] [Ammon|14] {[will be|15]} [their listener|15]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "3wp",
           "word": 0
         },
-        "gloss": "to fly",
+        "gloss": "they",
         "language": "he",
         "lemma": "עוּף",
         "morph": "HC/Vqq3cp",
@@ -26,7 +95,7 @@
           "existing": "ktp",
           "word": 0
         },
-        "gloss": "shoulder",
+        "gloss": "And will fly on the shoulder of",
         "language": "he",
         "lemma": "כָּתֵף",
         "morph": "HR/Ncfsa",
@@ -42,7 +111,7 @@
           "existing": "plx",
           "word": 0
         },
-        "gloss": "Philistine",
+        "gloss": "the Philistines",
         "language": "he",
         "lemma": "פְּלִשְׁתִּי",
         "morph": "HNgmpa",
@@ -58,7 +127,7 @@
           "existing": "ymm",
           "word": 0
         },
-        "gloss": "sea: west",
+        "gloss": "seaward",
         "language": "he",
         "lemma": "יָם",
         "morph": "HNcmsa/Sd",
@@ -90,7 +159,7 @@
           "existing": "bzz",
           "word": 0
         },
-        "gloss": "to plunder",
+        "gloss": "they will plunder",
         "language": "he",
         "lemma": "בָּזַז",
         "morph": "HVqi3mp",
@@ -106,7 +175,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +191,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: descendant/people",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -138,7 +207,7 @@
           "existing": "qdm",
           "word": 0
         },
-        "gloss": "front: east",
+        "gloss": "the east",
         "language": "he",
         "lemma": "קֶדֶם",
         "morph": "HNcmsa",
@@ -170,7 +239,7 @@
           "existing": "mwo2aab",
           "word": 0
         },
-        "gloss": "Moab",
+        "gloss": "and Moab",
         "language": "he",
         "lemma": "מוֹאָב",
         "morph": "HC/Np",
@@ -186,7 +255,7 @@
           "existing": "xl7",
           "word": 5
         },
-        "gloss": "sending",
+        "gloss": "will be the sending forth of",
         "language": "he",
         "lemma": "מִשְׁלוֹחַ",
         "morph": "HNcmsc",
@@ -202,7 +271,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand: power",
+        "gloss": "their hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp3mp",
@@ -218,7 +287,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: descendant/people",
+        "gloss": "and the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HC/Ncmpc",
@@ -250,7 +319,7 @@
           "existing": "xm3",
           "word": 5
         },
-        "gloss": "guard",
+        "gloss": "will be their listener",
         "language": "he",
         "lemma": "מִשְׁמַעַת",
         "morph": "HNcfsc/Sp3mp",

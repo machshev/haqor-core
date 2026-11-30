@@ -1,6 +1,35 @@
 {
   "book": 12,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Terror",
+        "position": 0
+      },
+      {
+        "gloss": "and pit",
+        "position": 1
+      },
+      {
+        "gloss": "and snare",
+        "position": 2
+      },
+      {
+        "gloss": "are upon you",
+        "position": 3
+      },
+      {
+        "gloss": "dweller of",
+        "position": 4
+      },
+      {
+        "gloss": "the earth",
+        "position": 5
+      }
+    ],
+    "translation": "[Terror|0] [and pit|1] [and snare|2] {[are|3]} [upon you|3], [dweller of|4] [the earth|5]!"
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "p7d",
           "word": 1
         },
-        "gloss": "dread",
+        "gloss": "Terror",
         "language": "he",
         "lemma": "פַּחַד",
         "morph": "HNcmsa",
@@ -26,7 +55,7 @@
           "existing": "p7t",
           "word": 1
         },
-        "gloss": "pit",
+        "gloss": "and pit",
         "language": "he",
         "lemma": "פַּחַת",
         "morph": "HC/Ncmsa",
@@ -42,7 +71,7 @@
           "existing": "p77",
           "word": 0
         },
-        "gloss": "snare",
+        "gloss": "and snare",
         "language": "he",
         "lemma": "פַּח",
         "morph": "HC/Ncmsa",
@@ -58,7 +87,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "are upon you",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp2ms",
@@ -74,7 +103,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "to dwell",
+        "gloss": "dweller of",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HVqrmsc",
@@ -90,7 +119,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land: country/planet",
+        "gloss": "the earth",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HTd/Ncbsa",

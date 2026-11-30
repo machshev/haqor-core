@@ -1,6 +1,47 @@
 {
   "book": 12,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "yet",
+        "position": 1
+      },
+      {
+        "gloss": "a little",
+        "position": 2
+      },
+      {
+        "gloss": "a trifle",
+        "position": 3
+      },
+      {
+        "gloss": "and will end",
+        "position": 4
+      },
+      {
+        "gloss": "the fury",
+        "position": 5
+      },
+      {
+        "gloss": "and my nose",
+        "position": 6
+      },
+      {
+        "gloss": "will be to",
+        "position": 7
+      },
+      {
+        "gloss": "their destruction",
+        "position": 8
+      }
+    ],
+    "translation": "[For|0] [yet|1] [a little|2], [a trifle|3], [and|4] [the fury|5] [will end|4], [and my nose|6] {[will be|7]} [to|7] [their destruction|8].”"
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +67,7 @@
           "existing": "3wd",
           "word": 0
         },
-        "gloss": "still",
+        "gloss": "yet",
         "language": "he",
         "lemma": "עוֹד",
         "morph": "HD",
@@ -42,7 +83,7 @@
           "existing": "m36",
           "word": 0
         },
-        "gloss": "little",
+        "gloss": "a little",
         "language": "he",
         "lemma": "מְעַט",
         "morph": "HNcmsc",
@@ -60,7 +101,7 @@
           },
           "word": 1
         },
-        "gloss": "little",
+        "gloss": "a trifle",
         "language": "he",
         "lemma": "מִזְעָר",
         "morph": "HNcmsa",
@@ -76,7 +117,7 @@
           "existing": "klh",
           "word": 1
         },
-        "gloss": "to end: finish",
+        "gloss": "and will end",
         "language": "he",
         "lemma": "כָּלָה",
         "morph": "HC/Vqq3ms",
@@ -92,7 +133,7 @@
           "existing": "z3m",
           "word": 0
         },
-        "gloss": "indignation",
+        "gloss": "the fury",
         "language": "he",
         "lemma": "זַעַם",
         "morph": "HNcmsa",
@@ -108,7 +149,7 @@
           "existing": "2np",
           "word": 0
         },
-        "gloss": "face: anger",
+        "gloss": "and my nose",
         "language": "he",
         "lemma": "אַף",
         "morph": "HC/Ncmsc/Sp1cs",
@@ -124,7 +165,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "will be to",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -140,7 +181,7 @@
           "existing": "blh",
           "word": 9
         },
-        "gloss": "destruction",
+        "gloss": "their destruction",
         "language": "he",
         "lemma": "תַּבְלִית",
         "morph": "HNcfsc/Sp3mp",

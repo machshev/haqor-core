@@ -1,6 +1,39 @@
 {
   "book": 12,
   "chapter": 41,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He pursues them",
+        "position": 0
+      },
+      {
+        "gloss": "he passes through",
+        "position": 1
+      },
+      {
+        "gloss": "in peace",
+        "position": 2
+      },
+      {
+        "gloss": "a path",
+        "position": 3
+      },
+      {
+        "gloss": "with his feet",
+        "position": 4
+      },
+      {
+        "gloss": "not",
+        "position": 5
+      },
+      {
+        "gloss": "he does enter",
+        "position": 6
+      }
+    ],
+    "translation": "[He pursues them|0], [he passes through|1] {[in|2]} [peace|2], [he does|6] [not|5] [enter|6] [a path|3] [with his feet|4]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "rdp",
           "word": 0
         },
-        "gloss": "to pursue",
+        "gloss": "He pursues them",
         "language": "he",
         "lemma": "רָדַף",
         "morph": "HVqi3ms/Sp3mp",
@@ -26,7 +59,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "to pass",
+        "gloss": "he passes through",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVqi3ms",
@@ -42,7 +75,7 @@
           "existing": "xlm",
           "word": 0
         },
-        "gloss": "peace: well-being",
+        "gloss": "in peace",
         "language": "he",
         "lemma": "שָׁלוֹם",
         "morph": "HNcmsa",
@@ -58,7 +91,7 @@
           "existing": "2r7",
           "word": 0
         },
-        "gloss": "way",
+        "gloss": "a path",
         "language": "he",
         "lemma": "אֹרַח",
         "morph": "HNcbsa",
@@ -74,7 +107,7 @@
           "existing": "rgl",
           "word": 0
         },
-        "gloss": "foot",
+        "gloss": "with his feet",
         "language": "he",
         "lemma": "רֶגֶל",
         "morph": "HR/Ncfdc/Sp3ms",
@@ -106,7 +139,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "to come (in): come",
+        "gloss": "he does enter",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqi3ms",

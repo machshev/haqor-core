@@ -1,6 +1,67 @@
 {
   "book": 12,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "the stars of",
+        "position": 1
+      },
+      {
+        "gloss": "the heavens",
+        "position": 2
+      },
+      {
+        "gloss": "and their constellations",
+        "position": 3
+      },
+      {
+        "gloss": "not",
+        "position": 4
+      },
+      {
+        "gloss": "will shine",
+        "position": 5
+      },
+      {
+        "gloss": "their light",
+        "position": 6
+      },
+      {
+        "gloss": "will be dark",
+        "position": 7
+      },
+      {
+        "gloss": "the sun",
+        "position": 8
+      },
+      {
+        "gloss": "at its coming out",
+        "position": 9
+      },
+      {
+        "gloss": "and the moon",
+        "position": 10
+      },
+      {
+        "gloss": "will not",
+        "position": 11
+      },
+      {
+        "gloss": "make shine",
+        "position": 12
+      },
+      {
+        "gloss": "its light",
+        "position": 13
+      }
+    ],
+    "translation": "[For|0] [the stars of|1] [the heavens|2] [and their constellations|3] [will|5] [not|4] [shine|5] [their light|6]; [the sun|8] [will be dark|7] [at its coming out|9], [and the moon|10] [will not|11] [make|12] [its light|13] [shine|12]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +87,7 @@
           "existing": "kbb",
           "word": 0
         },
-        "gloss": "star",
+        "gloss": "the stars of",
         "language": "he",
         "lemma": "כּוֹכָב",
         "morph": "HNcmpc",
@@ -42,7 +103,7 @@
           "existing": "xmh",
           "word": 0
         },
-        "gloss": "heaven",
+        "gloss": "the heavens",
         "language": "he",
         "lemma": "שָׁמַיִם",
         "morph": "HTd/Ncmpa",
@@ -58,7 +119,7 @@
           "existing": "ksl",
           "word": 5
         },
-        "gloss": "constellation",
+        "gloss": "and their constellations",
         "language": "he",
         "lemma": "כְּסִיל",
         "morph": "HC/Ncmpc/Sp3mp",
@@ -90,7 +151,7 @@
           "existing": "hll",
           "word": 0
         },
-        "gloss": "to shine",
+        "gloss": "will shine",
         "language": "he",
         "lemma": "הָלַל",
         "morph": "HVhi3mp",
@@ -106,7 +167,7 @@
           "existing": "2wr",
           "word": 0
         },
-        "gloss": "light",
+        "gloss": "their light",
         "language": "he",
         "lemma": "אוֹר",
         "morph": "HNcbsc/Sp3mp",
@@ -122,7 +183,7 @@
           "existing": "7xk",
           "word": 1
         },
-        "gloss": "to darken",
+        "gloss": "will be dark",
         "language": "he",
         "lemma": "חָשַׁךְ",
         "morph": "HVqp3ms",
@@ -138,7 +199,7 @@
           "existing": "xmx",
           "word": 0
         },
-        "gloss": "sun",
+        "gloss": "the sun",
         "language": "he",
         "lemma": "שֶׁמֶשׁ",
         "morph": "HTd/Ncbsa",
@@ -154,7 +215,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "to come out: (sun)rise",
+        "gloss": "at its coming out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HR/Vqc/Sp3ms",
@@ -170,7 +231,7 @@
           "existing": "yr7",
           "word": 0
         },
-        "gloss": "moon",
+        "gloss": "and the moon",
         "language": "he",
         "lemma": "יָרֵחַ",
         "morph": "HC/Ncmsa",
@@ -186,7 +247,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "will not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -202,7 +263,7 @@
           "existing": "ngh",
           "word": 0
         },
-        "gloss": "to shine",
+        "gloss": "make shine",
         "language": "he",
         "lemma": "נָגַהּ",
         "morph": "HVhi3ms",
@@ -218,7 +279,7 @@
           "existing": "2wr",
           "word": 0
         },
-        "gloss": "light",
+        "gloss": "its light",
         "language": "he",
         "lemma": "אוֹר",
         "morph": "HNcbsc/Sp3ms",

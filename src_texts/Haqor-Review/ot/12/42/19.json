@@ -1,6 +1,67 @@
 {
   "book": 12,
   "chapter": 42,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Who",
+        "position": 0
+      },
+      {
+        "gloss": "is blind",
+        "position": 1
+      },
+      {
+        "gloss": "but",
+        "position": 2
+      },
+      {
+        "gloss": "only",
+        "position": 3
+      },
+      {
+        "gloss": "my servant",
+        "position": 4
+      },
+      {
+        "gloss": "or deaf",
+        "position": 5
+      },
+      {
+        "gloss": "like my messenger",
+        "position": 6
+      },
+      {
+        "gloss": "whom I send",
+        "position": 7
+      },
+      {
+        "gloss": "Who",
+        "position": 8
+      },
+      {
+        "gloss": "is blind",
+        "position": 9
+      },
+      {
+        "gloss": "like the covenanted one",
+        "position": 10
+      },
+      {
+        "gloss": "or blind",
+        "position": 11
+      },
+      {
+        "gloss": "like the servant of",
+        "position": 12
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 13
+      }
+    ],
+    "translation": "[Who|0] {[is|1]} [blind|1] [but|2] [only|3] [my servant|4], [or deaf|5] [like my messenger|6] {[whom|7]} [I send|7]? [Who|8] {[is|9]} [blind|9] [like the covenanted one|10], [or blind|11] [like the servant of|12] [Yahweh|13]?"
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "my",
           "word": 0
         },
-        "gloss": "who?",
+        "gloss": "Who",
         "language": "he",
         "lemma": "מִי",
         "morph": "HTi",
@@ -26,7 +87,7 @@
           "existing": "3wr",
           "word": 2
         },
-        "gloss": "blind",
+        "gloss": "is blind",
         "language": "he",
         "lemma": "עִוֵּר",
         "morph": "HAamsa",
@@ -42,7 +103,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "that if: except",
+        "gloss": "but",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -58,7 +119,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if: except",
+        "gloss": "only",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -74,7 +135,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "servant/slave",
+        "gloss": "my servant",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmsc/Sp1cs",
@@ -90,7 +151,7 @@
           "existing": "7rx",
           "word": 1
         },
-        "gloss": "deaf",
+        "gloss": "or deaf",
         "language": "he",
         "lemma": "חֵרֵשׁ",
         "morph": "HC/Aamsa",
@@ -106,7 +167,7 @@
           "existing": "l2k",
           "word": 0
         },
-        "gloss": "messenger",
+        "gloss": "like my messenger",
         "language": "he",
         "lemma": "מַלְאָךְ",
         "morph": "HR/Ncmsc/Sp1cs",
@@ -122,7 +183,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "to send: depart",
+        "gloss": "whom I send",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HVqi1cs",
@@ -138,7 +199,7 @@
           "existing": "my",
           "word": 0
         },
-        "gloss": "who?",
+        "gloss": "Who",
         "language": "he",
         "lemma": "מִי",
         "morph": "HTi",
@@ -154,7 +215,7 @@
           "existing": "3wr",
           "word": 2
         },
-        "gloss": "blind",
+        "gloss": "is blind",
         "language": "he",
         "lemma": "עִוֵּר",
         "morph": "HAamsa",
@@ -170,7 +231,7 @@
           "existing": "xlm",
           "word": 1
         },
-        "gloss": "to ally",
+        "gloss": "like the covenanted one",
         "language": "he",
         "lemma": "שָׁלֵם",
         "morph": "HR/VPsmsa",
@@ -186,7 +247,7 @@
           "existing": "3wr",
           "word": 2
         },
-        "gloss": "blind",
+        "gloss": "or blind",
         "language": "he",
         "lemma": "עִוֵּר",
         "morph": "HC/Aamsa",
@@ -202,7 +263,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "servant/slave",
+        "gloss": "like the servant of",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HR/Ncmsc",
@@ -218,7 +279,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",

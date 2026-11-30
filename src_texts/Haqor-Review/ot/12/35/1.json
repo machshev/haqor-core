@@ -1,6 +1,39 @@
 {
   "book": 12,
   "chapter": 35,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "will rejoice",
+        "position": 0
+      },
+      {
+        "gloss": "The wilderness",
+        "position": 1
+      },
+      {
+        "gloss": "and the desert",
+        "position": 2
+      },
+      {
+        "gloss": "and will be glad",
+        "position": 3
+      },
+      {
+        "gloss": "the Arabah",
+        "position": 4
+      },
+      {
+        "gloss": "and blossom",
+        "position": 5
+      },
+      {
+        "gloss": "like a crocus",
+        "position": 6
+      }
+    ],
+    "translation": "[The wilderness|1] [and the desert|2] [will rejoice|0], [and|3] [the Arabah|4] [will be glad|3] [and blossom|5] [like a crocus|6]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "cwc",
           "word": 0
         },
-        "gloss": "to rejoice",
+        "gloss": "will rejoice",
         "language": "he",
         "lemma": "שׂוּשׂ",
         "morph": "HVqi3mp/Sp3mp",
@@ -26,7 +59,7 @@
           "existing": "dbr",
           "word": 2
         },
-        "gloss": "wilderness",
+        "gloss": "The wilderness",
         "language": "he",
         "lemma": "מִדְבָּר",
         "morph": "HNcmsa",
@@ -42,7 +75,7 @@
           "existing": "9yh",
           "word": 0
         },
-        "gloss": "dryness",
+        "gloss": "and the desert",
         "language": "he",
         "lemma": "צִיָּה",
         "morph": "HC/Ncfsa",
@@ -58,7 +91,7 @@
           "existing": "gyl",
           "word": 0
         },
-        "gloss": "to rejoice",
+        "gloss": "and will be glad",
         "language": "he",
         "lemma": "גִּיל",
         "morph": "HC/Vqi3fs",
@@ -74,7 +107,7 @@
           "existing": "3rb",
           "word": 1
         },
-        "gloss": "desert-plain",
+        "gloss": "the Arabah",
         "language": "he",
         "lemma": "עֲרָבָה",
         "morph": "HNcfsa",
@@ -90,7 +123,7 @@
           "existing": "pr7",
           "word": 0
         },
-        "gloss": "to sprout",
+        "gloss": "and blossom",
         "language": "he",
         "lemma": "פָּרַח",
         "morph": "HC/Vqi3fs",
@@ -106,7 +139,7 @@
           "existing": "7b9l",
           "word": 0
         },
-        "gloss": "crocus",
+        "gloss": "like a crocus",
         "language": "he",
         "lemma": "חֲבַצֶּלֶת",
         "morph": "HR/Ncfsa",

@@ -1,6 +1,35 @@
 {
   "book": 12,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Woe to",
+        "position": 0
+      },
+      {
+        "gloss": "the wise",
+        "position": 1
+      },
+      {
+        "gloss": "in their own eyes",
+        "position": 2
+      },
+      {
+        "gloss": "and before",
+        "position": 3
+      },
+      {
+        "gloss": "their own faces",
+        "position": 4
+      },
+      {
+        "gloss": "the ones having understanding",
+        "position": 5
+      }
+    ],
+    "translation": "[Woe to|0] [the wise|1] [in their|2] {[own|2]} [eyes|2] [and|3] [the ones having understanding|5] [before|3] [their own faces|4]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "hwy",
           "word": 0
         },
-        "gloss": "woe!",
+        "gloss": "Woe to",
         "language": "he",
         "lemma": "הוֹי",
         "morph": "HTj",
@@ -26,7 +55,7 @@
           "existing": "7km",
           "word": 1
         },
-        "gloss": "wise",
+        "gloss": "the wise",
         "language": "he",
         "lemma": "חָכָם",
         "morph": "HAampa",
@@ -42,7 +71,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "eye",
+        "gloss": "in their own eyes",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HR/Ncbdc/Sp3mp",
@@ -58,7 +87,7 @@
           "existing": "ngd",
           "word": 1
         },
-        "gloss": "before",
+        "gloss": "and before",
         "language": "he",
         "lemma": "נֶגֶד",
         "morph": "HC/R",
@@ -74,7 +103,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "face: before",
+        "gloss": "their own faces",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HNcbpc/Sp3mp",
@@ -90,7 +119,7 @@
           "existing": "byn",
           "word": 1
         },
-        "gloss": "to understand",
+        "gloss": "the ones having understanding",
         "language": "he",
         "lemma": "בִּין",
         "morph": "HVNrmpa",

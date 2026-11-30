@@ -1,6 +1,27 @@
 {
   "book": 12,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I will thrust you",
+        "position": 0
+      },
+      {
+        "gloss": "from your station",
+        "position": 1
+      },
+      {
+        "gloss": "and from your position",
+        "position": 2
+      },
+      {
+        "gloss": "one will tear you down",
+        "position": 3
+      }
+    ],
+    "translation": "[And I will thrust you|0] [from your station|1], [and from your position|2] [one will tear you down|3]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,7 +31,7 @@
           "existing": "hdp",
           "word": 0
         },
-        "gloss": "to thrust",
+        "gloss": "And I will thrust you",
         "language": "he",
         "lemma": "הָדַף",
         "morph": "HC/Vqq1cs/Sp2ms",
@@ -26,7 +47,7 @@
           "existing": "n9b",
           "word": 3
         },
-        "gloss": "station",
+        "gloss": "from your station",
         "language": "he",
         "lemma": "מַצָּב",
         "morph": "HR/Ncmsc/Sp2ms",
@@ -42,7 +63,7 @@
           "existing": "3md",
           "word": 3
         },
-        "gloss": "office",
+        "gloss": "and from your position",
         "language": "he",
         "lemma": "מַעֲמָד",
         "morph": "HC/R/Ncmsc/Sp2ms",
@@ -58,7 +79,7 @@
           "existing": "hrs",
           "word": 0
         },
-        "gloss": "to overthrow",
+        "gloss": "one will tear you down",
         "language": "he",
         "lemma": "הָרַס",
         "morph": "HVqi3ms/Sp2ms",

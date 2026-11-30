@@ -1,6 +1,59 @@
 {
   "book": 12,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "goes around",
+        "position": 1
+      },
+      {
+        "gloss": "the outcry",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "the border of",
+        "position": 4
+      },
+      {
+        "gloss": "Moab",
+        "position": 5
+      },
+      {
+        "gloss": "is to",
+        "position": 6
+      },
+      {
+        "gloss": "Eglaim",
+        "position": 7
+      },
+      {
+        "gloss": "its wailing",
+        "position": 8
+      },
+      {
+        "gloss": "and to Beer",
+        "position": 9
+      },
+      {
+        "gloss": "Elim",
+        "position": 10
+      },
+      {
+        "gloss": "its wailing",
+        "position": 11
+      }
+    ],
+    "translation": "[For|0] [the outcry|2] [goes around|1] {([object|3])} [the border of|4] [Moab|5]; [its wailing|8] {[is|6]} [to|6] [Eglaim|7], [and|9] [its wailing|11], {[to|9]} [Beer|9] [Elim|10]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +79,7 @@
           "existing": "nqp",
           "word": 0
         },
-        "gloss": "to surround",
+        "gloss": "goes around",
         "language": "he",
         "lemma": "נָקַף",
         "morph": "HVhp3fs",
@@ -42,7 +95,7 @@
           "existing": "z3q",
           "word": 1
         },
-        "gloss": "outcry",
+        "gloss": "the outcry",
         "language": "he",
         "lemma": "זְעָקָה",
         "morph": "HTd/Ncfsa",
@@ -58,7 +111,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +127,7 @@
           "existing": "gbl",
           "word": 0
         },
-        "gloss": "border: area",
+        "gloss": "the border of",
         "language": "he",
         "lemma": "גְּבוּל",
         "morph": "HNcmsc",
@@ -106,7 +159,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "till",
+        "gloss": "is to",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -143,7 +196,7 @@
           },
           "word": 2
         },
-        "gloss": "wailing",
+        "gloss": "its wailing",
         "language": "he",
         "lemma": "יְלָלָה",
         "morph": "HNcfsc/Sp3fs",
@@ -159,7 +212,7 @@
           "existing": "b2r",
           "word": 1
         },
-        "gloss": "Beer-elim",
+        "gloss": "and to Beer",
         "language": "he",
         "lemma": "בְּאֵר",
         "morph": "HC/Np",
@@ -175,7 +228,7 @@
           "existing": "b2r",
           "word": 1
         },
-        "gloss": "Beer-elim",
+        "gloss": "Elim",
         "language": "he",
         "lemma": "בְּאֵר",
         "morph": "HNp",
@@ -193,7 +246,7 @@
           },
           "word": 2
         },
-        "gloss": "wailing",
+        "gloss": "its wailing",
         "language": "he",
         "lemma": "יְלָלָה",
         "morph": "HNcfsc/Sp3fs",

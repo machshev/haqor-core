@@ -1,6 +1,35 @@
 {
   "book": 12,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "When",
+        "position": 0
+      },
+      {
+        "gloss": "the report",
+        "position": 1
+      },
+      {
+        "gloss": "is to Egypt",
+        "position": 2
+      },
+      {
+        "gloss": "they will writhe",
+        "position": 3
+      },
+      {
+        "gloss": "at the report of",
+        "position": 4
+      },
+      {
+        "gloss": "Tyre",
+        "position": 5
+      }
+    ],
+    "translation": "[When|0] [the report|1] {[is|2]} [to Egypt|2], [they will writhe|3] [at the report of|4] [Tyre|5]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "as which",
+        "gloss": "When",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HR/Tr",
@@ -26,7 +55,7 @@
           "existing": "xm3",
           "word": 1
         },
-        "gloss": "report",
+        "gloss": "the report",
         "language": "he",
         "lemma": "שֵׁמַע",
         "morph": "HNcmsa",
@@ -42,7 +71,7 @@
           "existing": "m9r",
           "word": 0
         },
-        "gloss": "Egypt",
+        "gloss": "is to Egypt",
         "language": "he",
         "lemma": "מִצְרַיִם",
         "morph": "HR/Np",
@@ -58,7 +87,7 @@
           "existing": "7wl",
           "word": 3
         },
-        "gloss": "to twist: writh in pain",
+        "gloss": "they will writhe",
         "language": "he",
         "lemma": "חוּל",
         "morph": "HVqi3mp",
@@ -74,7 +103,7 @@
           "existing": "xm3",
           "word": 1
         },
-        "gloss": "report",
+        "gloss": "at the report of",
         "language": "he",
         "lemma": "שֵׁמַע",
         "morph": "HR/Ncmsc",

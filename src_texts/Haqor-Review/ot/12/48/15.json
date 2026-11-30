@@ -1,6 +1,43 @@
 {
   "book": 12,
   "chapter": 48,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "I",
+        "position": 0
+      },
+      {
+        "gloss": "I",
+        "position": 1
+      },
+      {
+        "gloss": "I have spoken",
+        "position": 2
+      },
+      {
+        "gloss": "indeed",
+        "position": 3
+      },
+      {
+        "gloss": "I have called him",
+        "position": 4
+      },
+      {
+        "gloss": "I have brought him",
+        "position": 5
+      },
+      {
+        "gloss": "and he will prosper",
+        "position": 6
+      },
+      {
+        "gloss": "his way",
+        "position": 7
+      }
+    ],
+    "translation": "[I|0], [I|1], [I have spoken|2]; [indeed|3], [I have called him|4]. [I have brought him|5], [and he will prosper|6] [his way|7]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -42,7 +79,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "to speak: speak",
+        "gloss": "I have spoken",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpp1cs",
@@ -58,7 +95,7 @@
           "existing": "2p",
           "word": 0
         },
-        "gloss": "also",
+        "gloss": "indeed",
         "language": "he",
         "lemma": "אַף",
         "morph": "HTa",
@@ -74,7 +111,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "to call: call to",
+        "gloss": "I have called him",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HVqp1cs/Sp3ms",
@@ -90,7 +127,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "to come (in): bring",
+        "gloss": "I have brought him",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVhp1cs/Sp3ms",
@@ -106,7 +143,7 @@
           "existing": "9l7",
           "word": 0
         },
-        "gloss": "to prosper",
+        "gloss": "and he will prosper",
         "language": "he",
         "lemma": "צָלַח",
         "morph": "HC/Vhq3ms",
@@ -122,7 +159,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "way: journey",
+        "gloss": "his way",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HNcbsc/Sp3ms",

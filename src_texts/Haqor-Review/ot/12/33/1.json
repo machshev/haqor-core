@@ -1,6 +1,75 @@
 {
   "book": 12,
   "chapter": 33,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Woe",
+        "position": 0
+      },
+      {
+        "gloss": "destroyer",
+        "position": 1
+      },
+      {
+        "gloss": "and you",
+        "position": 2
+      },
+      {
+        "gloss": "not",
+        "position": 3
+      },
+      {
+        "gloss": "have been destroyed",
+        "position": 4
+      },
+      {
+        "gloss": "and betrayer",
+        "position": 5
+      },
+      {
+        "gloss": "and not",
+        "position": 6
+      },
+      {
+        "gloss": "they have betrayed",
+        "position": 7
+      },
+      {
+        "gloss": "him",
+        "position": 8
+      },
+      {
+        "gloss": "When you finish",
+        "position": 9
+      },
+      {
+        "gloss": "destroying",
+        "position": 10
+      },
+      {
+        "gloss": "you will be destroyed",
+        "position": 11
+      },
+      {
+        "gloss": "when you stop",
+        "position": 12
+      },
+      {
+        "gloss": "betraying",
+        "position": 13
+      },
+      {
+        "gloss": "they will betray",
+        "position": 14
+      },
+      {
+        "gloss": "you",
+        "position": 15
+      }
+    ],
+    "translation": "[Woe|0], [destroyer|1], [and you|2] [have|4] [not|3] [been destroyed|4], [and betrayer|5], [and|6] [they have|7] [not|6] [betrayed|7] [him|8]! [When you finish|9] [destroying|10], [you will be destroyed|11]; [when you stop|12] [betraying|13], [they will betray|14] [you|15]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "hwy",
           "word": 0
         },
-        "gloss": "woe!",
+        "gloss": "Woe",
         "language": "he",
         "lemma": "הוֹי",
         "morph": "HTj",
@@ -26,7 +95,7 @@
           "existing": "xdd",
           "word": 0
         },
-        "gloss": "to ruin",
+        "gloss": "destroyer",
         "language": "he",
         "lemma": "שָׁדַד",
         "morph": "HVqrmsa",
@@ -42,7 +111,7 @@
           "existing": "2nt",
           "word": 0
         },
-        "gloss": "you(m.s.)",
+        "gloss": "and you",
         "language": "he",
         "lemma": "אַתָּה",
         "morph": "HC/Pp2ms",
@@ -74,7 +143,7 @@
           "existing": "xdd",
           "word": 0
         },
-        "gloss": "to ruin",
+        "gloss": "have been destroyed",
         "language": "he",
         "lemma": "שָׁדַד",
         "morph": "HVqsmsa",
@@ -90,7 +159,7 @@
           "existing": "bgd",
           "word": 1
         },
-        "gloss": "to act treacherously",
+        "gloss": "and betrayer",
         "language": "he",
         "lemma": "בָּגַד",
         "morph": "HC/Vqrmsa",
@@ -106,7 +175,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "and not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -122,7 +191,7 @@
           "existing": "bgd",
           "word": 1
         },
-        "gloss": "to act treacherously",
+        "gloss": "they have betrayed",
         "language": "he",
         "lemma": "בָּגַד",
         "morph": "HVqp3cp",
@@ -154,7 +223,7 @@
           "existing": "tmm",
           "word": 1
         },
-        "gloss": "to finish",
+        "gloss": "When you finish",
         "language": "he",
         "lemma": "תָּמַם",
         "morph": "HR/Vhc/Sp2ms",
@@ -170,7 +239,7 @@
           "existing": "xdd",
           "word": 0
         },
-        "gloss": "to ruin",
+        "gloss": "destroying",
         "language": "he",
         "lemma": "שָׁדַד",
         "morph": "HVqrmsa",
@@ -186,7 +255,7 @@
           "existing": "xdd",
           "word": 0
         },
-        "gloss": "to ruin",
+        "gloss": "you will be destroyed",
         "language": "he",
         "lemma": "שָׁדַד",
         "morph": "HVQi2ms",
@@ -204,7 +273,7 @@
           },
           "word": 1
         },
-        "gloss": "to cease",
+        "gloss": "when you stop",
         "language": "he",
         "lemma": "נָלָה",
         "morph": "HR/Vhc/Sp2ms",
@@ -220,7 +289,7 @@
           "existing": "bgd",
           "word": 1
         },
-        "gloss": "to act treacherously",
+        "gloss": "betraying",
         "language": "he",
         "lemma": "בָּגַד",
         "morph": "HR/Vqc",
@@ -236,7 +305,7 @@
           "existing": "bgd",
           "word": 1
         },
-        "gloss": "to act treacherously",
+        "gloss": "they will betray",
         "language": "he",
         "lemma": "בָּגַד",
         "morph": "HVqi3mp",

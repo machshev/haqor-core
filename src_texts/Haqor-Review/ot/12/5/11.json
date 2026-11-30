@@ -1,6 +1,47 @@
 {
   "book": 12,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Woe to",
+        "position": 0
+      },
+      {
+        "gloss": "the ones rising early",
+        "position": 1
+      },
+      {
+        "gloss": "in the morning",
+        "position": 2
+      },
+      {
+        "gloss": "beer",
+        "position": 3
+      },
+      {
+        "gloss": "they pursue",
+        "position": 4
+      },
+      {
+        "gloss": "the ones lingering",
+        "position": 5
+      },
+      {
+        "gloss": "into the twilight",
+        "position": 6
+      },
+      {
+        "gloss": "wine",
+        "position": 7
+      },
+      {
+        "gloss": "inflames them",
+        "position": 8
+      }
+    ],
+    "translation": "[Woe to|0] [the ones rising early|1] [in the morning|2], [they pursue|4] [beer|3]; [the ones lingering|5] [into the twilight|6], [wine|7] [inflames them|8]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "hwy",
           "word": 0
         },
-        "gloss": "woe!",
+        "gloss": "Woe to",
         "language": "he",
         "lemma": "הוֹי",
         "morph": "HTj",
@@ -26,7 +67,7 @@
           "existing": "xkm",
           "word": 1
         },
-        "gloss": "to rise",
+        "gloss": "the ones rising early",
         "language": "he",
         "lemma": "שָׁכַם",
         "morph": "HVhrmpc",
@@ -42,7 +83,7 @@
           "existing": "bqr",
           "word": 0
         },
-        "gloss": "morning",
+        "gloss": "in the morning",
         "language": "he",
         "lemma": "בֹּקֶר",
         "morph": "HRd/Ncmsa",
@@ -58,7 +99,7 @@
           "existing": "xkr",
           "word": 0
         },
-        "gloss": "strong drink",
+        "gloss": "beer",
         "language": "he",
         "lemma": "שֵׁכָר",
         "morph": "HNcmsa",
@@ -74,7 +115,7 @@
           "existing": "rdp",
           "word": 0
         },
-        "gloss": "to pursue",
+        "gloss": "they pursue",
         "language": "he",
         "lemma": "רָדַף",
         "morph": "HVqi3mp",
@@ -90,7 +131,7 @@
           "existing": "27r",
           "word": 5
         },
-        "gloss": "to delay",
+        "gloss": "the ones lingering",
         "language": "he",
         "lemma": "אָחַר",
         "morph": "HVprmpc",
@@ -106,7 +147,7 @@
           "existing": "nxp",
           "word": 2
         },
-        "gloss": "twilight",
+        "gloss": "into the twilight",
         "language": "he",
         "lemma": "נֶשֶׁף",
         "morph": "HRd/Ncmsa",
@@ -138,7 +179,7 @@
           "existing": "dlq",
           "word": 0
         },
-        "gloss": "to burn/pursue",
+        "gloss": "inflames them",
         "language": "he",
         "lemma": "דָּלַק",
         "morph": "HVhi3ms/Sp3mp",

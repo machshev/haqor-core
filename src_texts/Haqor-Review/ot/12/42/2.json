@@ -1,6 +1,43 @@
 {
   "book": 12,
   "chapter": 42,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "not",
+        "position": 0
+      },
+      {
+        "gloss": "He will cry out",
+        "position": 1
+      },
+      {
+        "gloss": "and not",
+        "position": 2
+      },
+      {
+        "gloss": "he will lift up his voice",
+        "position": 3
+      },
+      {
+        "gloss": "and not",
+        "position": 4
+      },
+      {
+        "gloss": "he will make heard",
+        "position": 5
+      },
+      {
+        "gloss": "outside",
+        "position": 6
+      },
+      {
+        "gloss": "his voice",
+        "position": 7
+      }
+    ],
+    "translation": "[He will|1] [not|0] [cry out|1], [and|2] [he will|3] [not|2] [lift up|3] {[his voice|3]}, [and|4] [he will|5] [not|4] [make|5] [his voice|7] [heard|5] [outside|6]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -26,7 +63,7 @@
           "existing": "93q",
           "word": 0
         },
-        "gloss": "to cry",
+        "gloss": "He will cry out",
         "language": "he",
         "lemma": "צָעַק",
         "morph": "HVqi3ms",
@@ -42,7 +79,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "and not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -58,7 +95,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "to lift: loud",
+        "gloss": "he will lift up his voice",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqi3ms",
@@ -74,7 +111,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "and not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -90,7 +127,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "to hear: hear",
+        "gloss": "he will make heard",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HVhi3ms",
@@ -122,7 +159,7 @@
           "existing": "qwl",
           "word": 0
         },
-        "gloss": "voice",
+        "gloss": "his voice",
         "language": "he",
         "lemma": "קוֹל",
         "morph": "HNcmsc/Sp3ms",

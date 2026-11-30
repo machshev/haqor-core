@@ -1,6 +1,43 @@
 {
   "book": 12,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Woe",
+        "position": 0
+      },
+      {
+        "gloss": "to the wicked",
+        "position": 1
+      },
+      {
+        "gloss": "it will be harm",
+        "position": 2
+      },
+      {
+        "gloss": "for",
+        "position": 3
+      },
+      {
+        "gloss": "the recompense of",
+        "position": 4
+      },
+      {
+        "gloss": "his hands",
+        "position": 5
+      },
+      {
+        "gloss": "will be done",
+        "position": 6
+      },
+      {
+        "gloss": "to him",
+        "position": 7
+      }
+    ],
+    "translation": "[Woe|0] [to the wicked|1]—{[it will be|2]} [harm|2], [for|3] [the recompense of|4] [his hands|5] [will be done|6] [to him|7]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "2wy",
           "word": 0
         },
-        "gloss": "woe!",
+        "gloss": "Woe",
         "language": "he",
         "lemma": "אוֹי",
         "morph": "HTj",
@@ -26,7 +63,7 @@
           "existing": "rx3",
           "word": 0
         },
-        "gloss": "wicked",
+        "gloss": "to the wicked",
         "language": "he",
         "lemma": "רָשָׁע",
         "morph": "HR/Aamsa",
@@ -42,7 +79,7 @@
           "existing": "r33",
           "word": 3
         },
-        "gloss": "be evil",
+        "gloss": "it will be harm",
         "language": "he",
         "lemma": "רָעַע",
         "morph": "HVqp3ms",
@@ -74,7 +111,7 @@
           "existing": "gml",
           "word": 3
         },
-        "gloss": "recompense",
+        "gloss": "the recompense of",
         "language": "he",
         "lemma": "גְּמוּל",
         "morph": "HNcmsc",
@@ -90,7 +127,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand",
+        "gloss": "his hands",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbdc/Sp3ms",
@@ -106,7 +143,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to make: do",
+        "gloss": "will be done",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVNi3ms",
@@ -122,7 +159,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "him",
+        "gloss": "to him",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",

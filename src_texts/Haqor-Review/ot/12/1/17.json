@@ -1,6 +1,51 @@
 {
   "book": 12,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Learn",
+        "position": 0
+      },
+      {
+        "gloss": "to do good",
+        "position": 1
+      },
+      {
+        "gloss": "seek",
+        "position": 2
+      },
+      {
+        "gloss": "justice",
+        "position": 3
+      },
+      {
+        "gloss": "gladden",
+        "position": 4
+      },
+      {
+        "gloss": "the oppressed",
+        "position": 5
+      },
+      {
+        "gloss": "judge",
+        "position": 6
+      },
+      {
+        "gloss": "for the orphan",
+        "position": 7
+      },
+      {
+        "gloss": "plead",
+        "position": 8
+      },
+      {
+        "gloss": "for the widow",
+        "position": 9
+      }
+    ],
+    "translation": "[Learn|0] [to do good|1], [seek|2] [justice|3], [gladden|4] [the oppressed|5], [judge|6] {[for|7]} [the orphan|7], [plead|8] {[for|9]} [the widow|9].”"
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "lmd",
           "word": 0
         },
-        "gloss": "to learn: learn",
+        "gloss": "Learn",
         "language": "he",
         "lemma": "לָמַד",
         "morph": "HVqv2mp",
@@ -26,7 +71,7 @@
           "existing": "6wb",
           "word": 5
         },
-        "gloss": "be good",
+        "gloss": "to do good",
         "language": "he",
         "lemma": "יָטַב",
         "morph": "HVha",
@@ -42,7 +87,7 @@
           "existing": "drx",
           "word": 0
         },
-        "gloss": "to seek",
+        "gloss": "seek",
         "language": "he",
         "lemma": "דָּרַשׁ",
         "morph": "HVqv2mp",
@@ -74,7 +119,7 @@
           "existing": "2xr",
           "word": 2
         },
-        "gloss": "to bless",
+        "gloss": "gladden",
         "language": "he",
         "lemma": "אָשַׁר",
         "morph": "HVpv2mp",
@@ -90,7 +135,7 @@
           "existing": "7m9",
           "word": 7
         },
-        "gloss": "oppression",
+        "gloss": "the oppressed",
         "language": "he",
         "lemma": "חָמוֹץ",
         "morph": "HNcmsa",
@@ -106,7 +151,7 @@
           "existing": "xp6",
           "word": 1
         },
-        "gloss": "to judge",
+        "gloss": "judge",
         "language": "he",
         "lemma": "שָׁפַט",
         "morph": "HVqv2mp",
@@ -122,7 +167,7 @@
           "existing": "ytm",
           "word": 0
         },
-        "gloss": "orphan",
+        "gloss": "for the orphan",
         "language": "he",
         "lemma": "יָתוֹם",
         "morph": "HNcmsa",
@@ -138,7 +183,7 @@
           "existing": "ryb",
           "word": 0
         },
-        "gloss": "to contend",
+        "gloss": "plead",
         "language": "he",
         "lemma": "רִיב",
         "morph": "HVqv2mp",
@@ -154,7 +199,7 @@
           "existing": "2lmn",
           "word": 0
         },
-        "gloss": "widow",
+        "gloss": "for the widow",
         "language": "he",
         "lemma": "אַלְמָנָה",
         "morph": "HNcfsa",

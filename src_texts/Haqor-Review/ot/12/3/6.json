@@ -1,6 +1,71 @@
 {
   "book": 12,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "will seize",
+        "position": 1
+      },
+      {
+        "gloss": "a man",
+        "position": 2
+      },
+      {
+        "gloss": "his brother",
+        "position": 3
+      },
+      {
+        "gloss": "in the house of",
+        "position": 4
+      },
+      {
+        "gloss": "his father",
+        "position": 5
+      },
+      {
+        "gloss": "a cloak",
+        "position": 6
+      },
+      {
+        "gloss": "You have",
+        "position": 7
+      },
+      {
+        "gloss": "ruler",
+        "position": 8
+      },
+      {
+        "gloss": "you shall be",
+        "position": 9
+      },
+      {
+        "gloss": "over us",
+        "position": 10
+      },
+      {
+        "gloss": "and ruin",
+        "position": 11
+      },
+      {
+        "gloss": "this",
+        "position": 12
+      },
+      {
+        "gloss": "under",
+        "position": 13
+      },
+      {
+        "gloss": "your hand",
+        "position": 14
+      }
+    ],
+    "translation": "[For|0] [a man|2] [will seize|1] [his brother|3] {[in|4]} [the house of|4] [his father|5], “[You have|7] [a cloak|6]; [you shall be|9] [ruler|8] [over us|10], [and|11] [this|12] [ruin|11], [under|13] [your hand|14].”"
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +91,7 @@
           "existing": "tpc",
           "word": 0
         },
-        "gloss": "to capture",
+        "gloss": "will seize",
         "language": "he",
         "lemma": "תָּפַשׂ",
         "morph": "HVqi3ms",
@@ -42,7 +107,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "man: anyone",
+        "gloss": "a man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -58,7 +123,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "brother: male-sibling",
+        "gloss": "his brother",
         "language": "he",
         "lemma": "אָח",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -74,7 +139,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "house: household",
+        "gloss": "in the house of",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc",
@@ -90,7 +155,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father",
+        "gloss": "his father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp3ms",
@@ -106,7 +171,7 @@
           "existing": "cml",
           "word": 0
         },
-        "gloss": "mantle",
+        "gloss": "a cloak",
         "language": "he",
         "lemma": "שִׂמְלָה",
         "morph": "HNcfsa",
@@ -122,7 +187,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "you",
+        "gloss": "You have",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2ms",
@@ -138,7 +203,7 @@
           "existing": "q9h",
           "word": 8
         },
-        "gloss": "chief",
+        "gloss": "ruler",
         "language": "he",
         "lemma": "קָצִין",
         "morph": "HNcmsa",
@@ -154,7 +219,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "to be",
+        "gloss": "you shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi2ms",
@@ -170,7 +235,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "us",
+        "gloss": "over us",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp1cp",
@@ -186,7 +251,7 @@
           "existing": "kxl",
           "word": 2
         },
-        "gloss": "ruins",
+        "gloss": "and ruin",
         "language": "he",
         "lemma": "מַכְשֵׁלָה",
         "morph": "HC/Td/Ncfsa",
@@ -218,7 +283,7 @@
           "existing": "t7t",
           "word": 0
         },
-        "gloss": "underneath: owning",
+        "gloss": "under",
         "language": "he",
         "lemma": "תַּחַת",
         "morph": "HR",
@@ -234,7 +299,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand: owner",
+        "gloss": "your hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp2ms",

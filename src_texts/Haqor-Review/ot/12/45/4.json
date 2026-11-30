@@ -1,6 +1,55 @@
 {
   "book": 12,
   "chapter": 45,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For the sake of",
+        "position": 0
+      },
+      {
+        "gloss": "my servant",
+        "position": 1
+      },
+      {
+        "gloss": "Jacob",
+        "position": 2
+      },
+      {
+        "gloss": "and Israel",
+        "position": 3
+      },
+      {
+        "gloss": "my chosen",
+        "position": 4
+      },
+      {
+        "gloss": "I have called",
+        "position": 5
+      },
+      {
+        "gloss": "you",
+        "position": 6
+      },
+      {
+        "gloss": "by your name",
+        "position": 7
+      },
+      {
+        "gloss": "I have surnamed you",
+        "position": 8
+      },
+      {
+        "gloss": "though not",
+        "position": 9
+      },
+      {
+        "gloss": "you have known me",
+        "position": 10
+      }
+    ],
+    "translation": "[For the sake of|0] [my servant|1] [Jacob|2], [and Israel|3] [my chosen|4], [I have called|5] [you|6] [by your name|7]. [I have surnamed you|8], [though|9] [you have|10] [not|9] [known me|10]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "3nh",
           "word": 2
         },
-        "gloss": "because",
+        "gloss": "For the sake of",
         "language": "he",
         "lemma": "מַעַן",
         "morph": "HR",
@@ -26,7 +75,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "servant/slave",
+        "gloss": "my servant",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmsc/Sp1cs",
@@ -58,7 +107,7 @@
           "existing": "yiceraa2eel",
           "word": 0
         },
-        "gloss": "Israel",
+        "gloss": "and Israel",
         "language": "he",
         "lemma": "יִשְׂרָאֵל",
         "morph": "HC/Np",
@@ -74,7 +123,7 @@
           "existing": "b7r",
           "word": 3
         },
-        "gloss": "chosen",
+        "gloss": "my chosen",
         "language": "he",
         "lemma": "בָּחִיר",
         "morph": "HAamsc/Sp1cs",
@@ -90,7 +139,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "to call: call to",
+        "gloss": "I have called",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HC/Vqw1cs",
@@ -122,7 +171,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "name",
+        "gloss": "by your name",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HR/Ncmsc/Sp2ms",
@@ -138,7 +187,7 @@
           "existing": "knh",
           "word": 0
         },
-        "gloss": "to flatter",
+        "gloss": "I have surnamed you",
         "language": "he",
         "lemma": "כָּנָה",
         "morph": "HVpi1cs/Sp2ms",
@@ -154,7 +203,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "though not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -170,7 +219,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "to know",
+        "gloss": "you have known me",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVqp2ms/Sp1cs",

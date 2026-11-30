@@ -1,6 +1,83 @@
 {
   "book": 12,
   "chapter": 43,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "When",
+        "position": 0
+      },
+      {
+        "gloss": "you pass through",
+        "position": 1
+      },
+      {
+        "gloss": "the waters",
+        "position": 2
+      },
+      {
+        "gloss": "will be with you",
+        "position": 3
+      },
+      {
+        "gloss": "I",
+        "position": 4
+      },
+      {
+        "gloss": "and through the rivers",
+        "position": 5
+      },
+      {
+        "gloss": "not",
+        "position": 6
+      },
+      {
+        "gloss": "they will overwhelm you",
+        "position": 7
+      },
+      {
+        "gloss": "When",
+        "position": 8
+      },
+      {
+        "gloss": "you walk",
+        "position": 9
+      },
+      {
+        "gloss": "through",
+        "position": 10
+      },
+      {
+        "gloss": "the fire",
+        "position": 11
+      },
+      {
+        "gloss": "not",
+        "position": 12
+      },
+      {
+        "gloss": "you will be burned",
+        "position": 13
+      },
+      {
+        "gloss": "and the flame",
+        "position": 14
+      },
+      {
+        "gloss": "not",
+        "position": 15
+      },
+      {
+        "gloss": "will burn up",
+        "position": 16
+      },
+      {
+        "gloss": "you",
+        "position": 17
+      }
+    ],
+    "translation": "[When|0] [you pass through|1] [the waters|2], [I|4] {[will be|3]} [with you|3], [and through the rivers|5], [they will|7] [not|6] [overwhelm you|7]. [When|8] [you walk|9] [through|10] [the fire|11], [you will|13] [not|12] [be burned|13], [and the flame|14] [will|16] [not|15] [burn|16] [you|17] [up|16]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "When",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +103,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "to pass",
+        "gloss": "you pass through",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVqi2ms",
@@ -42,7 +119,7 @@
           "existing": "mym",
           "word": 0
         },
-        "gloss": "water",
+        "gloss": "the waters",
         "language": "he",
         "lemma": "מַיִם",
         "morph": "HRd/Ncmpa",
@@ -58,7 +135,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "with",
+        "gloss": "will be with you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR/Sp2ms",
@@ -90,7 +167,7 @@
           "existing": "nhr",
           "word": 0
         },
-        "gloss": "river",
+        "gloss": "and through the rivers",
         "language": "he",
         "lemma": "נָהָר",
         "morph": "HC/Rd/Ncmpa",
@@ -122,7 +199,7 @@
           "existing": "x6p",
           "word": 0
         },
-        "gloss": "to overflow",
+        "gloss": "they will overwhelm you",
         "language": "he",
         "lemma": "שָׁטַף",
         "morph": "HVqi3mp/Sp2ms",
@@ -138,7 +215,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "When",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -154,7 +231,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "to go: walk",
+        "gloss": "you walk",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqi2ms",
@@ -170,7 +247,7 @@
           "existing": "b",
           "word": 1
         },
-        "gloss": "in/at/by",
+        "gloss": "through",
         "language": "he",
         "lemma": "בְּמוֹ",
         "morph": "HR",
@@ -186,7 +263,7 @@
           "existing": "2xh",
           "word": 0
         },
-        "gloss": "fire",
+        "gloss": "the fire",
         "language": "he",
         "lemma": "אֵשׁ",
         "morph": "HNcbsa",
@@ -218,7 +295,7 @@
           "existing": "kwh",
           "word": 1
         },
-        "gloss": "to burn",
+        "gloss": "you will be burned",
         "language": "he",
         "lemma": "כָּוָה",
         "morph": "HVNi2ms",
@@ -234,7 +311,7 @@
           "existing": "lhb",
           "word": 0
         },
-        "gloss": "flame",
+        "gloss": "and the flame",
         "language": "he",
         "lemma": "לֶהָבָה",
         "morph": "HC/Ncfsa",
@@ -266,7 +343,7 @@
           "existing": "b3r",
           "word": 0
         },
-        "gloss": "to burn: burn",
+        "gloss": "will burn up",
         "language": "he",
         "lemma": "בָּעַר",
         "morph": "HVqi3fs",
