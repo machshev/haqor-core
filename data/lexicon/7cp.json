@@ -3,14 +3,14 @@
   "root": "חשׂפ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-11-30",
   "tags": [
     "psalms",
     "creation",
     "worship"
   ],
-  "gloss": "strip bare",
-  "summary": "To strip bare is to uncover what was covered. Psalm 29 says Yahweh’s voice uncovers the forests.",
+  "gloss": "strip bare, draw out",
+  "summary": "The verb describes uncovering the forests in Psalm 29 and drawing wine from a vat in Haggai 2.",
   "words": [
     {
       "lemma": "חָשַׂף",
@@ -18,11 +18,11 @@
         "h.gq.aa"
       ],
       "pos": "verb",
-      "gloss": "strip, uncover",
+      "gloss": "strip bare, draw out",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "strip bare",
+          "gloss": "strip bare, draw out",
           "senses": [
             {
               "id": "strip-bare",
@@ -35,6 +35,18 @@
                 },
                 {
                   "ref": "2Ki.18.16"
+                }
+              ]
+            },
+            {
+              "id": "draw-from-a-vat",
+              "gloss": "draw out liquid",
+              "definition": "To draw off a quantity of liquid from a container.",
+              "evidence": [
+                {
+                  "ref": "Hag.2.16",
+                  "role": "defining",
+                  "note": "The person who comes to the wine vat to draw fifty measures finds only twenty."
                 }
               ]
             }
