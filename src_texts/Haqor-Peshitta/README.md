@@ -102,6 +102,31 @@ in 11:29 `qr2#9` means “calling.” The olive-tree passage in
 from definitions illustrating those senses. [Comprehensive Aramaic Lexicon,
 Romans 11:23](https://cal.huc.edu/getlex.php?coord=620451123&word=8)
 
+The 437 verse reviews for 1 Corinthians cover all 5,987 Aramaic words.
+Each English span selects one source word. The reviews record the Aramaic surface, contextual English,
+root, dictionary form, article ID and zero-based lexeme index for each word.
+The report groups missing targets by article and index and gives every affected
+verse and source position. The four proposed name articles use the name as a
+provisional filing root.
+[1 Corinthians verse reviews](../Haqor-Review/peshitta/46) ·
+[1 Corinthians missing-entry report](../../doc/lexicon/1-corinthians-missing-entries.tsv)
+
+Two proposed lexemes distinguish easily confused forms. In 1:26, קרָיתּכֻֿונ
+means “your calling” (`qr2#12`). In 9:24, the runners enter a racecourse
+(`2s6dy2#1`). Several existing entries also need examples of their senses
+here. In 7:20, `qr2#9` means “calling.” In 13:1, `n7x2#0` names the
+resounding metal. In 16:2, the plural at `gb2#6` means “collections.”
+Payne Smith records both election and the collection of alms under this last
+noun. The verse-specific links also identify the verb “reveal” in 2:10, the
+flock in 9:7 and the comparative preposition in 10:13. Each has a
+homograph in the source morphology. In 7:36–38 “his virgin daughter”
+interprets the relationship from the reference to giving her in marriage.
+Other existing entries need the senses “announce good news” in 1:17 and
+15:1–2 (`sbr#2`), “be disciplined” in 11:32 (`rd2#0`), and “subject”
+or “be subjected” in 15:27–28 (`3bd#11`). The Syriac name in 15:7
+refers to James. Its article, `ya3quwb1`, currently describes the patriarch
+Jacob. [Payne Smith](../PayneSmith/lexicon.txt)
+
 Current coverage: Matthew 1-28, Mark 1-16, Luke 1-24, John 1-21, Acts 1-28, Romans 1-16, 1 Corinthians 1-16, 2 Corinthians 1-13, Galatians 1-6, Ephesians 1-6, Philippians 1-4, Colossians 1-4, 1 Thessalonians 1-5, 2 Thessalonians 1-3, 1 Timothy 1-6, 2 Timothy 1-4, Titus 1-3, Philemon, Hebrews 1-13, James 1-5, 1 Peter 1-5, 2 Peter 1-3, 1 John 1-5, 2 John, 3 John, Jude, and Revelation 1-22
 (7,958 of 7,958 Peshitta verses; 0 remain). All Peshitta verses are translated and linked.
 All Peshitta verses use the reviewed, linked source; none requires the
@@ -4295,6 +4320,10 @@ Source checks for Romans 16:
   English be without claiming an unexpressed Syriac finite verb.
   Romans 16:27 likewise retains its separate nominal grace wish, the
   grace/our Lord ownership chain, Jesus/Messiah and with/all of you.
+
+The following 1 Corinthians notes preserve the earlier shared-span review.
+The verse reviews and alignment ledger record the current English and source
+positions for each chapter.
 
 Source checks for 1 Corinthians 1:
 
