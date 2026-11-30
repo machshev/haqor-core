@@ -1,6 +1,63 @@
 {
   "book": 11,
   "chapter": 18,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And exiled",
+        "position": 0
+      },
+      {
+        "gloss": "the king of",
+        "position": 1
+      },
+      {
+        "gloss": "Assyria",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "Israel",
+        "position": 4
+      },
+      {
+        "gloss": "to Assyria",
+        "position": 5
+      },
+      {
+        "gloss": "And he led them",
+        "position": 6
+      },
+      {
+        "gloss": "into Halah",
+        "position": 7
+      },
+      {
+        "gloss": "and into the Habor",
+        "position": 8
+      },
+      {
+        "gloss": "the river of",
+        "position": 9
+      },
+      {
+        "gloss": "Gozan",
+        "position": 10
+      },
+      {
+        "gloss": "and into the cities of",
+        "position": 11
+      },
+      {
+        "gloss": "Media",
+        "position": 12
+      }
+    ],
+    "translation": "[And|0] [the king of|1] [Assyria|2] [exiled|0] {([object|3])} [Israel|4] [to Assyria|5]. [And he led them|6] [into Halah|7] [and into the Habor|8], [the river of|9] [Gozan|10], [and|11] {[into|11]} [the cities of|11] [Media|12],"
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "glh",
           "word": 0
         },
-        "gloss": "and he took into exile",
+        "gloss": "And exiled",
         "language": "he",
         "lemma": "גָּלָה",
         "morph": "HC/Vhw3ms",
@@ -59,7 +116,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -91,7 +148,7 @@
           "existing": "2axxwwr",
           "word": 0
         },
-        "gloss": "Assyria towards",
+        "gloss": "to Assyria",
         "language": "he",
         "lemma": "אַשּׁוּר",
         "morph": "HNp/Sd",
@@ -108,7 +165,7 @@
           "existing": "n7h",
           "word": 0
         },
-        "gloss": "and he led them",
+        "gloss": "And he led them",
         "language": "he",
         "lemma": "נָחָה",
         "morph": "HC/Vhw3ms/Sp3mp",
@@ -126,7 +183,7 @@
           },
           "word": 0
         },
-        "gloss": "in Halah",
+        "gloss": "into Halah",
         "language": "he",
         "lemma": "חֲלַח",
         "morph": "HR/Np",
@@ -145,7 +202,7 @@
           },
           "word": 0
         },
-        "gloss": "and on the Habor",
+        "gloss": "and into the Habor",
         "language": "he",
         "lemma": "חָבוֹר",
         "morph": "HC/R/Np",
@@ -197,7 +254,7 @@
           "existing": "3yr",
           "word": 0
         },
-        "gloss": "and the cities of",
+        "gloss": "and into the cities of",
         "language": "he",
         "lemma": "עִיר",
         "morph": "HC/Ncfpc",

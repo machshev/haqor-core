@@ -1,6 +1,51 @@
 {
   "book": 11,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he said",
+        "position": 0
+      },
+      {
+        "gloss": "Bring",
+        "position": 1
+      },
+      {
+        "gloss": "to me",
+        "position": 2
+      },
+      {
+        "gloss": "a bowl",
+        "position": 3
+      },
+      {
+        "gloss": "new",
+        "position": 4
+      },
+      {
+        "gloss": "and put",
+        "position": 5
+      },
+      {
+        "gloss": "there",
+        "position": 6
+      },
+      {
+        "gloss": "salt",
+        "position": 7
+      },
+      {
+        "gloss": "And they brought it",
+        "position": 8
+      },
+      {
+        "gloss": "to him",
+        "position": 9
+      }
+    ],
+    "translation": "[And he said|0], “[Bring|1] [to me|2] [a|3] [new|4] [bowl|3], [and put|5] [salt|7] [there|6].” [And they brought|8] {[it|8]} [to him|9]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -26,7 +71,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "fetch",
+        "gloss": "Bring",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVqv2mp",
@@ -42,7 +87,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "for me",
+        "gloss": "to me",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp1cs",
@@ -58,7 +103,7 @@
           "existing": "9l7",
           "word": 5
         },
-        "gloss": "a jar",
+        "gloss": "a bowl",
         "language": "he",
         "lemma": "צְלֹחִית",
         "morph": "HNcfsa",
@@ -138,7 +183,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and they took it",
+        "gloss": "And they brought it",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqw3mp",

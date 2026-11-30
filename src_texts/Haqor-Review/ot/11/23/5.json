@@ -1,6 +1,99 @@
 {
   "book": 11,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he made cease",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the idol priests",
+        "position": 2
+      },
+      {
+        "gloss": "whom",
+        "position": 3
+      },
+      {
+        "gloss": "had appointed",
+        "position": 4
+      },
+      {
+        "gloss": "the kings of",
+        "position": 5
+      },
+      {
+        "gloss": "Judah",
+        "position": 6
+      },
+      {
+        "gloss": "that one should burn incense",
+        "position": 7
+      },
+      {
+        "gloss": "in the high places",
+        "position": 8
+      },
+      {
+        "gloss": "in the cities of",
+        "position": 9
+      },
+      {
+        "gloss": "Judah",
+        "position": 10
+      },
+      {
+        "gloss": "and the environs of",
+        "position": 11
+      },
+      {
+        "gloss": "Jerusalem",
+        "position": 12
+      },
+      {
+        "gloss": "and",
+        "position": 13
+      },
+      {
+        "gloss": "the ones burning incense",
+        "position": 14
+      },
+      {
+        "gloss": "to Baal",
+        "position": 15
+      },
+      {
+        "gloss": "to the sun",
+        "position": 16
+      },
+      {
+        "gloss": "and to the moon",
+        "position": 17
+      },
+      {
+        "gloss": "and to the constellations",
+        "position": 18
+      },
+      {
+        "gloss": "and to the whole",
+        "position": 19
+      },
+      {
+        "gloss": "army of",
+        "position": 20
+      },
+      {
+        "gloss": "the heavens",
+        "position": 21
+      }
+    ],
+    "translation": "[And he made cease|0] {([object|1])} [the idol|2]-[priests|2] [whom|3] [the kings of|5] [Judah|6] [had appointed|4] [that one should burn incense|7] [in the high places|8] [in the cities of|9] [Judah|10] [and the environs of|11] [Jerusalem|12] [and|13] [the ones burning incense|14] [to Baal|15], [to the sun|16] [and to the moon|17] [and to the constellations|18] [and to the whole|19] [army of|20] [the heavens|21]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "xbt",
           "word": 1
         },
-        "gloss": "and he removed",
+        "gloss": "And he made cease",
         "language": "he",
         "lemma": "שָׁבַת",
         "morph": "HC/Vhp3ms",
@@ -26,7 +119,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -44,7 +137,7 @@
           },
           "word": 1
         },
-        "gloss": "the pagan priests",
+        "gloss": "the idol priests",
         "language": "he",
         "lemma": "כֹּמֶר",
         "morph": "HTd/Ncmpa",
@@ -76,7 +169,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "they had appointed",
+        "gloss": "had appointed",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqp3cp",
@@ -124,7 +217,7 @@
           "existing": "q6r",
           "word": 0
         },
-        "gloss": "and he made smoke",
+        "gloss": "that one should burn incense",
         "language": "he",
         "lemma": "קָטַר",
         "morph": "HC/Vpw3ms",
@@ -140,7 +233,7 @@
           "existing": "bmh",
           "word": 0
         },
-        "gloss": "at the high places",
+        "gloss": "in the high places",
         "language": "he",
         "lemma": "בָּמָה",
         "morph": "HRd/Ncfpa",
@@ -188,7 +281,7 @@
           "existing": "sbb",
           "word": 2
         },
-        "gloss": "and the surroundings of",
+        "gloss": "and the environs of",
         "language": "he",
         "lemma": "מֵסַב",
         "morph": "HC/Ncbpc",
@@ -220,7 +313,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -236,7 +329,7 @@
           "existing": "q6r",
           "word": 0
         },
-        "gloss": "the ones who made smoke",
+        "gloss": "the ones burning incense",
         "language": "he",
         "lemma": "קָטַר",
         "morph": "HTd/Vprmpa",
@@ -319,7 +412,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "and to all",
+        "gloss": "and to the whole",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/R/Ncmsc",
@@ -335,7 +428,7 @@
           "existing": "9b2",
           "word": 0
         },
-        "gloss": "the host of",
+        "gloss": "army of",
         "language": "he",
         "lemma": "צָבָא",
         "morph": "HNcbsc",

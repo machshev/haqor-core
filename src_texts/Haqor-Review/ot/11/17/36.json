@@ -1,6 +1,87 @@
 {
   "book": 11,
   "chapter": 17,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "but",
+        "position": 0
+      },
+      {
+        "gloss": "only",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 3
+      },
+      {
+        "gloss": "who",
+        "position": 4
+      },
+      {
+        "gloss": "brought up",
+        "position": 5
+      },
+      {
+        "gloss": "you",
+        "position": 6
+      },
+      {
+        "gloss": "from the land of",
+        "position": 7
+      },
+      {
+        "gloss": "Egypt",
+        "position": 8
+      },
+      {
+        "gloss": "with power",
+        "position": 9
+      },
+      {
+        "gloss": "great",
+        "position": 10
+      },
+      {
+        "gloss": "and an arm",
+        "position": 11
+      },
+      {
+        "gloss": "outstretched",
+        "position": 12
+      },
+      {
+        "gloss": "him",
+        "position": 13
+      },
+      {
+        "gloss": "You shall fear",
+        "position": 14
+      },
+      {
+        "gloss": "and to him",
+        "position": 15
+      },
+      {
+        "gloss": "you shall prostrate yourselves",
+        "position": 16
+      },
+      {
+        "gloss": "and to him",
+        "position": 17
+      },
+      {
+        "gloss": "you shall sacrifice",
+        "position": 18
+      }
+    ],
+    "translation": "[but|0] [only|1] {([object|2])} [Yahweh|3], [who|4] [brought|5] [you|6] [up|5] [from the land of|7] [Egypt|8] [with|9] [great|10] [power|9] [and an|11] [outstretched|12] [arm|11]. [You shall fear|14] [him|13], [and|15] [you shall prostrate yourselves|16] [to him|15], [and|17] [you shall sacrifice|18] [to him|17]."
+  },
   "source": "ot",
   "verse": 36,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "but",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +107,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "except",
+        "gloss": "only",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -42,7 +123,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +171,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "he brought up",
+        "gloss": "brought up",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HVhp3ms",
@@ -106,7 +187,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2mp",
@@ -186,7 +267,7 @@
           "existing": "zr3",
           "word": 2
         },
-        "gloss": "and by an arm",
+        "gloss": "and an arm",
         "language": "he",
         "lemma": "זְרוֹעַ",
         "morph": "HC/R/Ncbsa",
@@ -218,7 +299,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← him",
+        "gloss": "him",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3ms",
@@ -234,7 +315,7 @@
           "existing": "yr2",
           "word": 0
         },
-        "gloss": "you will fear",
+        "gloss": "You shall fear",
         "language": "he",
         "lemma": "יָרֵא",
         "morph": "HVqi2mp",
@@ -266,7 +347,7 @@
           "existing": "x7h",
           "word": 0
         },
-        "gloss": "you will bow down",
+        "gloss": "you shall prostrate yourselves",
         "language": "he",
         "lemma": "שָׁחָה",
         "morph": "HVvi2mp",
@@ -298,7 +379,7 @@
           "existing": "zb7",
           "word": 2
         },
-        "gloss": "you will sacrifice",
+        "gloss": "you shall sacrifice",
         "language": "he",
         "lemma": "זָבַח",
         "morph": "HVqi2mp",

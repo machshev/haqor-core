@@ -1,6 +1,107 @@
 {
   "book": 11,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And said",
+        "position": 0
+      },
+      {
+        "gloss": "Hazael",
+        "position": 1
+      },
+      {
+        "gloss": "Why",
+        "position": 2
+      },
+      {
+        "gloss": "my lord",
+        "position": 3
+      },
+      {
+        "gloss": "is weeping",
+        "position": 4
+      },
+      {
+        "gloss": "And he said",
+        "position": 5
+      },
+      {
+        "gloss": "Because",
+        "position": 6
+      },
+      {
+        "gloss": "I know",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "what",
+        "position": 9
+      },
+      {
+        "gloss": "you will do",
+        "position": 10
+      },
+      {
+        "gloss": "to the sons of",
+        "position": 11
+      },
+      {
+        "gloss": "Israel",
+        "position": 12
+      },
+      {
+        "gloss": "harm",
+        "position": 13
+      },
+      {
+        "gloss": "Their fortresses",
+        "position": 14
+      },
+      {
+        "gloss": "you will send",
+        "position": 15
+      },
+      {
+        "gloss": "into fire",
+        "position": 16
+      },
+      {
+        "gloss": "and their choice youths",
+        "position": 17
+      },
+      {
+        "gloss": "with the sword",
+        "position": 18
+      },
+      {
+        "gloss": "you will kill",
+        "position": 19
+      },
+      {
+        "gloss": "and their infants",
+        "position": 20
+      },
+      {
+        "gloss": "you will dash to pieces",
+        "position": 21
+      },
+      {
+        "gloss": "and their pregnant women",
+        "position": 22
+      },
+      {
+        "gloss": "you will rip open",
+        "position": 23
+      }
+    ],
+    "translation": "[And|0] [Hazael|1] [said|0], “[Why|2] [is|4] [my lord|3] [weeping|4]?” [And he said|5], “[Because|6] [I know|7] {([object|8])} [what|9] [harm|13] [you will do|10] [to the sons of|11] [Israel|12]. [Their fortresses|14], [you will send|15] [into fire|16], [and their choice youths|17], [you will kill|19] [with the sword|18], [and their infants|20], [you will dash to pieces|21], [and their pregnant women|22], [you will rip open|23].”"
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +111,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -42,7 +143,7 @@
           "existing": "yd3",
           "word": 2
         },
-        "gloss": "why?",
+        "gloss": "Why",
         "language": "he",
         "lemma": "מַדּוּעַ",
         "morph": "HTi",
@@ -58,7 +159,7 @@
           "existing": "2dn",
           "word": 0
         },
-        "gloss": "is lord my",
+        "gloss": "my lord",
         "language": "he",
         "lemma": "אָדוֹן",
         "morph": "HNcmsc/Sp1cs",
@@ -74,7 +175,7 @@
           "existing": "bkh",
           "word": 0
         },
-        "gloss": "weeping",
+        "gloss": "is weeping",
         "language": "he",
         "lemma": "בָּכָה",
         "morph": "HVqrmsa",
@@ -90,7 +191,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -106,7 +207,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "Because",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -138,7 +239,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +255,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "this:",
+        "gloss": "what",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -186,7 +287,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "to the people of",
+        "gloss": "to the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HR/Ncmpc",
@@ -234,7 +335,7 @@
           "existing": "b9r",
           "word": 2
         },
-        "gloss": "fortifications their",
+        "gloss": "Their fortresses",
         "language": "he",
         "lemma": "מִבְצָר",
         "morph": "HNcmpc/Sp3mp",
@@ -266,7 +367,7 @@
           "existing": "2xh",
           "word": 0
         },
-        "gloss": "in fire",
+        "gloss": "into fire",
         "language": "he",
         "lemma": "אֵשׁ",
         "morph": "HRd/Ncbsa",
@@ -282,7 +383,7 @@
           "existing": "b7r",
           "word": 1
         },
-        "gloss": "and young men their",
+        "gloss": "and their choice youths",
         "language": "he",
         "lemma": "בָּחוּר",
         "morph": "HC/Ncmpc/Sp3mp",
@@ -330,7 +431,7 @@
           "existing": "3ll",
           "word": 4
         },
-        "gloss": "and children their",
+        "gloss": "and their infants",
         "language": "he",
         "lemma": "עוֹלֵל",
         "morph": "HC/Ncmpc/Sp3mp",
@@ -348,7 +449,7 @@
           },
           "word": 0
         },
-        "gloss": "you will dash in pieces",
+        "gloss": "you will dash to pieces",
         "language": "he",
         "lemma": "רָטַשׁ",
         "morph": "HVpi2ms",
@@ -364,7 +465,7 @@
           "existing": "hrh",
           "word": 1
         },
-        "gloss": "and pregnant women their",
+        "gloss": "and their pregnant women",
         "language": "he",
         "lemma": "הָרָה",
         "morph": "HC/Aafpc/Sp3mp",

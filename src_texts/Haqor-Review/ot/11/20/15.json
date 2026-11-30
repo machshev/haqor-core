@@ -1,6 +1,83 @@
 {
   "book": 11,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he said",
+        "position": 0
+      },
+      {
+        "gloss": "What",
+        "position": 1
+      },
+      {
+        "gloss": "did they see",
+        "position": 2
+      },
+      {
+        "gloss": "in your house",
+        "position": 3
+      },
+      {
+        "gloss": "And said",
+        "position": 4
+      },
+      {
+        "gloss": "Hezekiah",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "everything",
+        "position": 7
+      },
+      {
+        "gloss": "that",
+        "position": 8
+      },
+      {
+        "gloss": "is in my house",
+        "position": 9
+      },
+      {
+        "gloss": "They saw",
+        "position": 10
+      },
+      {
+        "gloss": "not",
+        "position": 11
+      },
+      {
+        "gloss": "There was",
+        "position": 12
+      },
+      {
+        "gloss": "a thing",
+        "position": 13
+      },
+      {
+        "gloss": "that",
+        "position": 14
+      },
+      {
+        "gloss": "not",
+        "position": 15
+      },
+      {
+        "gloss": "I did show them",
+        "position": 16
+      },
+      {
+        "gloss": "in my treasuries",
+        "position": 17
+      }
+    ],
+    "translation": "[And he said|0], “[What|1] [did they see|2] [in your house|3]?” [And|4] [Hezekiah|5] [said|4], “[They saw|10] {([object|6])} [everything|7] [that|8] {[is|9]} [in my house|9]. [There was|12] [not|11] [a thing|13] [in my treasuries|17] [that|14] [I did|16] [not|15] [show them|16].”"
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -26,7 +103,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "what?",
+        "gloss": "What",
         "language": "he",
         "lemma": "מָה",
         "morph": "HTi",
@@ -58,7 +135,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "in house your",
+        "gloss": "in your house",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HR/Ncmsc/Sp2ms",
@@ -74,7 +151,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -106,7 +183,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +199,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "everything",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -154,7 +231,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "is in house my",
+        "gloss": "is in my house",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HR/Ncmsc/Sp1cs",
@@ -170,7 +247,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "they saw",
+        "gloss": "They saw",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HVqp3cp",
@@ -202,7 +279,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it was",
+        "gloss": "There was",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3ms",
@@ -218,7 +295,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "anything",
+        "gloss": "a thing",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmsa",
@@ -234,7 +311,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -266,7 +343,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "I showed them",
+        "gloss": "I did show them",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HVhp1cs/Sp3mp",
@@ -282,7 +359,7 @@
           "existing": "29r",
           "word": 0
         },
-        "gloss": "in storehouses my",
+        "gloss": "in my treasuries",
         "language": "he",
         "lemma": "אוֹצָר",
         "morph": "HR/Ncmpc/Sp1cs",

@@ -1,6 +1,35 @@
 {
   "book": 11,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And they brought out",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the pillars of",
+        "position": 2
+      },
+      {
+        "gloss": "the house of",
+        "position": 3
+      },
+      {
+        "gloss": "Baal",
+        "position": 4
+      },
+      {
+        "gloss": "and they burned it",
+        "position": 5
+      }
+    ],
+    "translation": "[And they brought out|0] {([object|1])} [the pillars of|2] [the house of|3] [Baal|4], [and they burned it|5]."
+  },
   "source": "ot",
   "verse": 26,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "and they brought out",
+        "gloss": "And they brought out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HC/Vhw3mp",
@@ -26,7 +55,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +71,7 @@
           "existing": "n9b",
           "word": 1
         },
-        "gloss": "the sacred pillars of",
+        "gloss": "the pillars of",
         "language": "he",
         "lemma": "מַצֵּבָה",
         "morph": "HNcfpc",

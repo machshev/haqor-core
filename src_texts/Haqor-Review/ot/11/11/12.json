@@ -1,6 +1,83 @@
 {
   "book": 11,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he brought out",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the son of",
+        "position": 2
+      },
+      {
+        "gloss": "the king",
+        "position": 3
+      },
+      {
+        "gloss": "and he set",
+        "position": 4
+      },
+      {
+        "gloss": "on him",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "a crown",
+        "position": 7
+      },
+      {
+        "gloss": "and",
+        "position": 8
+      },
+      {
+        "gloss": "the testimony",
+        "position": 9
+      },
+      {
+        "gloss": "and they made king",
+        "position": 10
+      },
+      {
+        "gloss": "him",
+        "position": 11
+      },
+      {
+        "gloss": "and they anointed him",
+        "position": 12
+      },
+      {
+        "gloss": "And they struck",
+        "position": 13
+      },
+      {
+        "gloss": "palm",
+        "position": 14
+      },
+      {
+        "gloss": "and they said",
+        "position": 15
+      },
+      {
+        "gloss": "May live",
+        "position": 16
+      },
+      {
+        "gloss": "the king",
+        "position": 17
+      }
+    ],
+    "translation": "[And he brought out|0] {([object|1])} [the son of|2] [the king|3], [and he set|4] {([object|6])} [a crown|7] [on him|5], [and|8] [the testimony|9], [and they made|10] [him|11] [king|10], [and they anointed him|12]. [And they struck|13] [palm|14], [and they said|15], “[May|16] [the king|17] [live|16]!”"
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "and he brought out",
+        "gloss": "And he brought out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HC/Vhw3ms",
@@ -26,7 +103,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +151,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and he put",
+        "gloss": "and he set",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqw3ms",
@@ -106,7 +183,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +199,7 @@
           "existing": "nzr",
           "word": 1
         },
-        "gloss": "the crown",
+        "gloss": "a crown",
         "language": "he",
         "lemma": "נֵזֶר",
         "morph": "HTd/Ncmsa",
@@ -138,7 +215,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -186,7 +263,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← him",
+        "gloss": "him",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3ms",
@@ -218,7 +295,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "and they struck",
+        "gloss": "And they struck",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HC/Vhw3mp",
@@ -234,7 +311,7 @@
           "existing": "kpp",
           "word": 0
         },
-        "gloss": "a palm",
+        "gloss": "palm",
         "language": "he",
         "lemma": "כַּף",
         "morph": "HNcfsa",
@@ -266,7 +343,7 @@
           "existing": "7yh",
           "word": 1
         },
-        "gloss": "may he live",
+        "gloss": "May live",
         "language": "he",
         "lemma": "חָיָה",
         "morph": "HVqj3ms",

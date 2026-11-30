@@ -1,6 +1,51 @@
 {
   "book": 11,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it happened",
+        "position": 0
+      },
+      {
+        "gloss": "when heard",
+        "position": 1
+      },
+      {
+        "gloss": "the king",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "the words of",
+        "position": 4
+      },
+      {
+        "gloss": "the scroll of",
+        "position": 5
+      },
+      {
+        "gloss": "the Law",
+        "position": 6
+      },
+      {
+        "gloss": "that he tore",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "his clothes",
+        "position": 9
+      }
+    ],
+    "translation": "[And it happened|0] [when|1] [the king|2] [heard|1] {([object|3])} [the words of|4] [the scroll of|5] [the Law|6] [that he tore|7] {([object|8])} [his clothes|9]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it was",
+        "gloss": "And it happened",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -58,7 +103,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +151,7 @@
           "existing": "yrh",
           "word": 1
         },
-        "gloss": "the law",
+        "gloss": "the Law",
         "language": "he",
         "lemma": "תּוֹרָה",
         "morph": "HTd/Ncfsa",
@@ -122,7 +167,7 @@
           "existing": "qr3",
           "word": 0
         },
-        "gloss": "and he tore",
+        "gloss": "that he tore",
         "language": "he",
         "lemma": "קָרַע",
         "morph": "HC/Vqw3ms",
@@ -138,7 +183,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +199,7 @@
           "existing": "bgd",
           "word": 0
         },
-        "gloss": "clothes his",
+        "gloss": "his clothes",
         "language": "he",
         "lemma": "בֶּגֶד",
         "morph": "HNcmpc/Sp3ms",

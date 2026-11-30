@@ -1,6 +1,103 @@
 {
   "book": 11,
   "chapter": 16,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And cut off",
+        "position": 0
+      },
+      {
+        "gloss": "King",
+        "position": 1
+      },
+      {
+        "gloss": "Ahaz",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "the panels of",
+        "position": 4
+      },
+      {
+        "gloss": "the stands",
+        "position": 5
+      },
+      {
+        "gloss": "and he removed",
+        "position": 6
+      },
+      {
+        "gloss": "from upon them",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "the basin",
+        "position": 9
+      },
+      {
+        "gloss": "and",
+        "position": 10
+      },
+      {
+        "gloss": "the sea",
+        "position": 11
+      },
+      {
+        "gloss": "he took down",
+        "position": 12
+      },
+      {
+        "gloss": "from",
+        "position": 13
+      },
+      {
+        "gloss": "upon the oxen of",
+        "position": 14
+      },
+      {
+        "gloss": "bronze",
+        "position": 15
+      },
+      {
+        "gloss": "that",
+        "position": 16
+      },
+      {
+        "gloss": "were beneath it",
+        "position": 17
+      },
+      {
+        "gloss": "and put",
+        "position": 18
+      },
+      {
+        "gloss": "it",
+        "position": 19
+      },
+      {
+        "gloss": "on",
+        "position": 20
+      },
+      {
+        "gloss": "a pavement of",
+        "position": 21
+      },
+      {
+        "gloss": "stones",
+        "position": 22
+      }
+    ],
+    "translation": "[And|0] [King|1] [Ahaz|2] [cut off|0] {([object|3])} [the panels of|4] [the stands|5], [and he removed|6] {([object|8])} [the basin|9] [from upon them|7], [and|10] [he took down|12] [the sea|11] [from|13] [upon the oxen of|14] [bronze|15] [that|16] {[were|17]} [beneath it|17] [and put|18] [it|19] [on|20] [a pavement of|21] [stones|22],"
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "q99",
           "word": 1
         },
-        "gloss": "and he cut off",
+        "gloss": "And cut off",
         "language": "he",
         "lemma": "קָצַץ",
         "morph": "HC/Vpw3ms",
@@ -26,7 +123,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king",
+        "gloss": "King",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -58,7 +155,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +171,7 @@
           "existing": "sgr",
           "word": 5
         },
-        "gloss": "the rims of",
+        "gloss": "the panels of",
         "language": "he",
         "lemma": "מִסְגֶּרֶת",
         "morph": "HTd/Ncfpa",
@@ -122,7 +219,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "from on them",
+        "gloss": "from upon them",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/R/Sp3mp",
@@ -138,7 +235,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +251,7 @@
           "existing": "kwr",
           "word": 2
         },
-        "gloss": "the laver",
+        "gloss": "the basin",
         "language": "he",
         "lemma": "כִּיֹּר",
         "morph": "HTd/Ncmsa",
@@ -170,7 +267,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -218,7 +315,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "from on",
+        "gloss": "from",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/R",
@@ -234,7 +331,7 @@
           "existing": "bqr",
           "word": 1
         },
-        "gloss": "the oxen",
+        "gloss": "upon the oxen of",
         "language": "he",
         "lemma": "בָּקָר",
         "morph": "HTd/Ncbsa",
@@ -250,7 +347,7 @@
           "existing": "n7x",
           "word": 0
         },
-        "gloss": "the bronze",
+        "gloss": "bronze",
         "language": "he",
         "lemma": "נְחֹשֶׁת",
         "morph": "HTd/Ncfsa",
@@ -266,7 +363,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -282,7 +379,7 @@
           "existing": "t7t",
           "word": 0
         },
-        "gloss": "were under it",
+        "gloss": "were beneath it",
         "language": "he",
         "lemma": "תַּחַת",
         "morph": "HR/Sp3fs",
@@ -298,7 +395,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and he put",
+        "gloss": "and put",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqw3ms",
@@ -314,7 +411,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← it",
+        "gloss": "it",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3ms",
@@ -364,7 +461,7 @@
           "existing": "2bn",
           "word": 0
         },
-        "gloss": "stone",
+        "gloss": "stones",
         "language": "he",
         "lemma": "אֶבֶן",
         "morph": "HNcfpa",

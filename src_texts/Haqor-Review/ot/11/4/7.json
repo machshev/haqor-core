@@ -1,6 +1,75 @@
 {
   "book": 11,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And she came",
+        "position": 0
+      },
+      {
+        "gloss": "and declared",
+        "position": 1
+      },
+      {
+        "gloss": "to the man of",
+        "position": 2
+      },
+      {
+        "gloss": "God",
+        "position": 3
+      },
+      {
+        "gloss": "and he said",
+        "position": 4
+      },
+      {
+        "gloss": "Go",
+        "position": 5
+      },
+      {
+        "gloss": "sell",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "the oil",
+        "position": 8
+      },
+      {
+        "gloss": "and repay",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "your debt",
+        "position": 11
+      },
+      {
+        "gloss": "And you",
+        "position": 12
+      },
+      {
+        "gloss": "and your sons",
+        "position": 13
+      },
+      {
+        "gloss": "you may live",
+        "position": 14
+      },
+      {
+        "gloss": "on the rest",
+        "position": 15
+      }
+    ],
+    "translation": "[And she came|0] [and declared|1] [to the man of|2] [God|3], [and he said|4], “[Go|5], [sell|6] {([object|7])} [the oil|8] [and repay|9] {([object|10])} [your debt|11]. [And|12] [you may live|14] [on the rest|15], [you|12] [and your sons|13].”"
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and she came",
+        "gloss": "And she came",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqw3fs",
@@ -26,7 +95,7 @@
           "existing": "ngd",
           "word": 0
         },
-        "gloss": "and she told",
+        "gloss": "and declared",
         "language": "he",
         "lemma": "נָגַד",
         "morph": "HC/Vhw3fs",
@@ -90,7 +159,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "go",
+        "gloss": "Go",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqv2fs",
@@ -122,7 +191,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +223,7 @@
           "existing": "xlm",
           "word": 1
         },
-        "gloss": "and pay",
+        "gloss": "and repay",
         "language": "he",
         "lemma": "שָׁלֵם",
         "morph": "HC/Vpv2fs",
@@ -170,7 +239,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -186,7 +255,7 @@
           "existing": "nxh",
           "word": 5
         },
-        "gloss": "debt your",
+        "gloss": "your debt",
         "language": "he",
         "lemma": "נְשִׁי",
         "morph": "HNcmsc/Sp2fs",
@@ -202,7 +271,7 @@
           "existing": "2nt",
           "word": 2
         },
-        "gloss": "and you",
+        "gloss": "And you",
         "language": "he",
         "lemma": "אַתְּ",
         "morph": "HC/Pp2fs",
@@ -218,7 +287,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "and children your",
+        "gloss": "and your sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HC/Ncmpc/Sp2fs",
@@ -234,7 +303,7 @@
           "existing": "7yh",
           "word": 1
         },
-        "gloss": "you will live",
+        "gloss": "you may live",
         "language": "he",
         "lemma": "חָיָה",
         "morph": "HVqi2fs",
@@ -250,7 +319,7 @@
           "existing": "ytr",
           "word": 0
         },
-        "gloss": "by the remainder",
+        "gloss": "on the rest",
         "language": "he",
         "lemma": "יָתַר",
         "morph": "HRd/VNrmsa",

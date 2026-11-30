@@ -1,6 +1,87 @@
 {
   "book": 11,
   "chapter": 14,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he took",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "all of",
+        "position": 2
+      },
+      {
+        "gloss": "the gold",
+        "position": 3
+      },
+      {
+        "gloss": "and the silver",
+        "position": 4
+      },
+      {
+        "gloss": "and",
+        "position": 5
+      },
+      {
+        "gloss": "all of",
+        "position": 6
+      },
+      {
+        "gloss": "the articles",
+        "position": 7
+      },
+      {
+        "gloss": "found",
+        "position": 8
+      },
+      {
+        "gloss": "in the house of",
+        "position": 9
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 10
+      },
+      {
+        "gloss": "and in the treasuries of",
+        "position": 11
+      },
+      {
+        "gloss": "the house of",
+        "position": 12
+      },
+      {
+        "gloss": "the king",
+        "position": 13
+      },
+      {
+        "gloss": "and",
+        "position": 14
+      },
+      {
+        "gloss": "sons of",
+        "position": 15
+      },
+      {
+        "gloss": "pledges",
+        "position": 16
+      },
+      {
+        "gloss": "And he returned",
+        "position": 17
+      },
+      {
+        "gloss": "to Samaria",
+        "position": 18
+      }
+    ],
+    "translation": "[And he took|0] {([object|1])} [all of|2] [the gold|3] [and the silver|4] [and|5] [all of|6] [the articles|7] [found|8] {[in|9]} [the house of|9] [Yahweh|10] [and in the treasuries of|11] [the house of|12] [the king|13], [and|14] [sons of|15] [pledges|16]. [And he returned|17] [to Samaria|18]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and he took",
+        "gloss": "And he took",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqp3ms",
@@ -26,7 +107,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +123,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -90,7 +171,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -106,7 +187,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -138,7 +219,7 @@
           "existing": "m92",
           "word": 0
         },
-        "gloss": "which were found",
+        "gloss": "found",
         "language": "he",
         "lemma": "מָצָא",
         "morph": "HTd/VNrmpa",
@@ -154,7 +235,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "the house of",
+        "gloss": "in the house of",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc",
@@ -234,7 +315,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -250,7 +331,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the sons of",
+        "gloss": "sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -266,7 +347,7 @@
           "existing": "3rb",
           "word": 15
         },
-        "gloss": "the pledges",
+        "gloss": "pledges",
         "language": "he",
         "lemma": "תַּעֲרֻבָה",
         "morph": "HTd/Ncfpa",
@@ -282,7 +363,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "and he returned",
+        "gloss": "And he returned",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HC/Vqw3ms",
@@ -298,7 +379,7 @@
           "existing": "xomerwon",
           "word": 0
         },
-        "gloss": "Samaria towards",
+        "gloss": "to Samaria",
         "language": "he",
         "lemma": "שֹׁמְרוֹן",
         "morph": "HNp/Sd",

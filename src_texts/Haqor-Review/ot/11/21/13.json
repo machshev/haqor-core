@@ -1,6 +1,95 @@
 {
   "book": 11,
   "chapter": 21,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I will stretch",
+        "position": 0
+      },
+      {
+        "gloss": "over",
+        "position": 1
+      },
+      {
+        "gloss": "Jerusalem",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "the measuring line of",
+        "position": 4
+      },
+      {
+        "gloss": "Samaria",
+        "position": 5
+      },
+      {
+        "gloss": "and",
+        "position": 6
+      },
+      {
+        "gloss": "the plumb line of",
+        "position": 7
+      },
+      {
+        "gloss": "the house of",
+        "position": 8
+      },
+      {
+        "gloss": "Ahab",
+        "position": 9
+      },
+      {
+        "gloss": "And I will wipe away",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "Jerusalem",
+        "position": 12
+      },
+      {
+        "gloss": "just as",
+        "position": 13
+      },
+      {
+        "gloss": "one wipes",
+        "position": 14
+      },
+      {
+        "gloss": "object",
+        "position": 15
+      },
+      {
+        "gloss": "a dish",
+        "position": 16
+      },
+      {
+        "gloss": "he wipes it",
+        "position": 17
+      },
+      {
+        "gloss": "and turns it",
+        "position": 18
+      },
+      {
+        "gloss": "on",
+        "position": 19
+      },
+      {
+        "gloss": "its face",
+        "position": 20
+      }
+    ],
+    "translation": "[And I will stretch|0] [over|1] [Jerusalem|2] {([object|3])} [the measuring line of|4] [Samaria|5] [and|6] [the plumb line of|7] [the house of|8] [Ahab|9]. [And I will wipe|10] {([object|11])} [Jerusalem|12] [away|10], [just as|13] [one wipes|14] {([object|15])} [a dish|16], [he wipes|17] {[it|17]} [and turns|18] {[it|18]} [on|19] [its face|20]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "n6h",
           "word": 1
         },
-        "gloss": "and I will stretch out",
+        "gloss": "And I will stretch",
         "language": "he",
         "lemma": "נָטָה",
         "morph": "HC/Vqq1cs",
@@ -58,7 +147,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +163,7 @@
           "existing": "qwh",
           "word": 4
         },
-        "gloss": "the measuring-line of",
+        "gloss": "the measuring line of",
         "language": "he",
         "lemma": "קַו",
         "morph": "HNcmsc",
@@ -106,7 +195,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -122,7 +211,7 @@
           "existing": "xql",
           "word": 3
         },
-        "gloss": "the leveling tool of",
+        "gloss": "the plumb line of",
         "language": "he",
         "lemma": "מִשְׁקֶלֶת",
         "morph": "HNcfsc",
@@ -170,7 +259,7 @@
           "existing": "m7h",
           "word": 0
         },
-        "gloss": "and I will wipe clean",
+        "gloss": "And I will wipe away",
         "language": "he",
         "lemma": "מָחָה",
         "morph": "HC/Vqq1cs",
@@ -186,7 +275,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -234,7 +323,7 @@
           "existing": "m7h",
           "word": 0
         },
-        "gloss": "someone wipes clean",
+        "gloss": "one wipes",
         "language": "he",
         "lemma": "מָחָה",
         "morph": "HVqi3ms",
@@ -250,7 +339,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -266,7 +355,7 @@
           "existing": "9l7",
           "word": 3
         },
-        "gloss": "the bowl",
+        "gloss": "a dish",
         "language": "he",
         "lemma": "צַלַּחַת",
         "morph": "HTd/Ncfsa",
@@ -282,7 +371,7 @@
           "existing": "m7h",
           "word": 0
         },
-        "gloss": "he wipes it clean",
+        "gloss": "he wipes it",
         "language": "he",
         "lemma": "מָחָה",
         "morph": "HVqp3ms",
@@ -298,7 +387,7 @@
           "existing": "hpk",
           "word": 0
         },
-        "gloss": "and he turns it over",
+        "gloss": "and turns it",
         "language": "he",
         "lemma": "הָפַךְ",
         "morph": "HC/Vqq3ms",
@@ -330,7 +419,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "face its",
+        "gloss": "its face",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HNcbpc/Sp3fs",

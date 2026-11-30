@@ -1,6 +1,63 @@
 {
   "book": 11,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Now Athaliah",
+        "position": 0
+      },
+      {
+        "gloss": "was the mother of",
+        "position": 1
+      },
+      {
+        "gloss": "Ahaziah",
+        "position": 2
+      },
+      {
+        "gloss": "and she saw",
+        "position": 3
+      },
+      {
+        "gloss": "that",
+        "position": 4
+      },
+      {
+        "gloss": "had died",
+        "position": 5
+      },
+      {
+        "gloss": "her son",
+        "position": 6
+      },
+      {
+        "gloss": "And she arose",
+        "position": 7
+      },
+      {
+        "gloss": "and killed",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "all of",
+        "position": 10
+      },
+      {
+        "gloss": "offspring",
+        "position": 11
+      },
+      {
+        "gloss": "the royal",
+        "position": 12
+      }
+    ],
+    "translation": "[Now Athaliah|0] {[was|1]} [the mother of|1] [Ahaziah|2], [and she saw|3] [that|4] [her son|6] [had died|5]. [And she arose|7], [and killed|8] {([object|9])} [all of|10] [the royal|12] [offspring|11]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -12,7 +69,7 @@
           },
           "word": 0
         },
-        "gloss": "and Athaliah",
+        "gloss": "Now Athaliah",
         "language": "he",
         "lemma": "עֲתַלְיָהוּ",
         "morph": "HC/Np",
@@ -28,7 +85,7 @@
           "existing": "2mm",
           "word": 1
         },
-        "gloss": "the mother of",
+        "gloss": "was the mother of",
         "language": "he",
         "lemma": "אֵם",
         "morph": "HNcfsc",
@@ -60,7 +117,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "she saw",
+        "gloss": "and she saw",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HVqp3fs",
@@ -92,7 +149,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "he was dead",
+        "gloss": "had died",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HVqp3ms",
@@ -108,7 +165,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son her",
+        "gloss": "her son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc/Sp3fs",
@@ -124,7 +181,7 @@
           "existing": "qwm",
           "word": 0
         },
-        "gloss": "and she arose",
+        "gloss": "And she arose",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HC/Vqw3fs",
@@ -140,7 +197,7 @@
           "existing": "2bd",
           "word": 0
         },
-        "gloss": "and she destroyed",
+        "gloss": "and killed",
         "language": "he",
         "lemma": "אָבַד",
         "morph": "HC/Vpw3fs",
@@ -156,7 +213,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -172,7 +229,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -188,7 +245,7 @@
           "existing": "zr3",
           "word": 0
         },
-        "gloss": "the offspring of",
+        "gloss": "offspring",
         "language": "he",
         "lemma": "זֶרַע",
         "morph": "HNcmsc",
@@ -204,7 +261,7 @@
           "existing": "mlk",
           "word": 2
         },
-        "gloss": "royalty",
+        "gloss": "the royal",
         "language": "he",
         "lemma": "מַמְלָכָה",
         "morph": "HTd/Ncfsa",

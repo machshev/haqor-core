@@ -1,6 +1,63 @@
 {
   "book": 11,
   "chapter": 19,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Behold",
+        "position": 0
+      },
+      {
+        "gloss": "you",
+        "position": 1
+      },
+      {
+        "gloss": "you have heard",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "what",
+        "position": 4
+      },
+      {
+        "gloss": "have done",
+        "position": 5
+      },
+      {
+        "gloss": "the kings of",
+        "position": 6
+      },
+      {
+        "gloss": "Assyria",
+        "position": 7
+      },
+      {
+        "gloss": "to all of",
+        "position": 8
+      },
+      {
+        "gloss": "the lands",
+        "position": 9
+      },
+      {
+        "gloss": "by destroying them",
+        "position": 10
+      },
+      {
+        "gloss": "So you",
+        "position": 11
+      },
+      {
+        "gloss": "will you be delivered",
+        "position": 12
+      }
+    ],
+    "translation": "[Behold|0], [you|1], [you have heard|2] {([object|3])} [what|4] [the kings of|6] [Assyria|7] [have done|5] [to all of|8] [the lands|9] [by destroying them|10]. [So you|11], [will you be delivered|12]?"
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "here!",
+        "gloss": "Behold",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HTm",
@@ -58,7 +115,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +131,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that which",
+        "gloss": "what",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -90,7 +147,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "they have done",
+        "gloss": "have done",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp3cp",
@@ -139,7 +196,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "to all",
+        "gloss": "to all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -171,7 +228,7 @@
           "existing": "7rm",
           "word": 1
         },
-        "gloss": "by totally destroying them",
+        "gloss": "by destroying them",
         "language": "he",
         "lemma": "חָרַם",
         "morph": "HR/Vhc/Sp3mp",
@@ -187,7 +244,7 @@
           "existing": "2nt",
           "word": 0
         },
-        "gloss": "and you",
+        "gloss": "So you",
         "language": "he",
         "lemma": "אַתָּה",
         "morph": "HC/Pp2ms",
@@ -203,7 +260,7 @@
           "existing": "n9l",
           "word": 0
         },
-        "gloss": "will you be delivered?",
+        "gloss": "will you be delivered",
         "language": "he",
         "lemma": "נָצַל",
         "morph": "HVNi2ms",

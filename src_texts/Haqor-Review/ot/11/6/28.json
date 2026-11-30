@@ -1,6 +1,87 @@
 {
   "book": 11,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And said",
+        "position": 0
+      },
+      {
+        "gloss": "to her",
+        "position": 1
+      },
+      {
+        "gloss": "the king",
+        "position": 2
+      },
+      {
+        "gloss": "What",
+        "position": 3
+      },
+      {
+        "gloss": "to you",
+        "position": 4
+      },
+      {
+        "gloss": "And she said",
+        "position": 5
+      },
+      {
+        "gloss": "woman",
+        "position": 6
+      },
+      {
+        "gloss": "This",
+        "position": 7
+      },
+      {
+        "gloss": "said",
+        "position": 8
+      },
+      {
+        "gloss": "to me",
+        "position": 9
+      },
+      {
+        "gloss": "Give",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "your son",
+        "position": 12
+      },
+      {
+        "gloss": "and we will eat him",
+        "position": 13
+      },
+      {
+        "gloss": "today",
+        "position": 14
+      },
+      {
+        "gloss": "and",
+        "position": 15
+      },
+      {
+        "gloss": "my son",
+        "position": 16
+      },
+      {
+        "gloss": "we will eat",
+        "position": 17
+      },
+      {
+        "gloss": "tomorrow",
+        "position": 18
+      }
+    ],
+    "translation": "[And|0] [the king|2] [said|0] [to her|1], “[What|3] [to you|4]?” [And she said|5], “[This|7] [woman|6] [said|8] [to me|9], ‘[Give|10] {([object|11])} [your son|12], [and we will eat him|13] [today|14], [and|15] [we will eat|17] [my son|16] [tomorrow|18].’"
+  },
   "source": "ot",
   "verse": 28,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -58,7 +139,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "what?",
+        "gloss": "What",
         "language": "he",
         "lemma": "מָה",
         "morph": "HTi",
@@ -74,7 +155,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "is to you",
+        "gloss": "to you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2fs",
@@ -90,7 +171,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and she said",
+        "gloss": "And she said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3fs",
@@ -106,7 +187,7 @@
           "existing": "2nx",
           "word": 0
         },
-        "gloss": "the woman",
+        "gloss": "woman",
         "language": "he",
         "lemma": "אִשָּׁה",
         "morph": "HTd/Ncfsa",
@@ -122,7 +203,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "This",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HTd/Pdxfs",
@@ -138,7 +219,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "she said",
+        "gloss": "said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3fs",
@@ -170,7 +251,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "give",
+        "gloss": "Give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqv2fs",
@@ -186,7 +267,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -202,7 +283,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son your",
+        "gloss": "your son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc/Sp2fs",
@@ -218,7 +299,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "so we may eat him",
+        "gloss": "and we will eat him",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HC/Vqi1cp/Sp3ms",
@@ -234,7 +315,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "this day",
+        "gloss": "today",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmsa",
@@ -250,7 +331,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -266,7 +347,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son my",
+        "gloss": "my son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc/Sp1cs",

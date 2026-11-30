@@ -1,6 +1,103 @@
 {
   "book": 11,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And also",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "all of",
+        "position": 2
+      },
+      {
+        "gloss": "the houses of",
+        "position": 3
+      },
+      {
+        "gloss": "the high places",
+        "position": 4
+      },
+      {
+        "gloss": "that",
+        "position": 5
+      },
+      {
+        "gloss": "were in the cities of",
+        "position": 6
+      },
+      {
+        "gloss": "Samaria",
+        "position": 7
+      },
+      {
+        "gloss": "which",
+        "position": 8
+      },
+      {
+        "gloss": "had made",
+        "position": 9
+      },
+      {
+        "gloss": "the kings of",
+        "position": 10
+      },
+      {
+        "gloss": "Israel",
+        "position": 11
+      },
+      {
+        "gloss": "provoking anger",
+        "position": 12
+      },
+      {
+        "gloss": "removed",
+        "position": 13
+      },
+      {
+        "gloss": "Josiah",
+        "position": 14
+      },
+      {
+        "gloss": "And he did",
+        "position": 15
+      },
+      {
+        "gloss": "to them",
+        "position": 16
+      },
+      {
+        "gloss": "like all of",
+        "position": 17
+      },
+      {
+        "gloss": "the works",
+        "position": 18
+      },
+      {
+        "gloss": "that",
+        "position": 19
+      },
+      {
+        "gloss": "he had done",
+        "position": 20
+      },
+      {
+        "gloss": "in Beth",
+        "position": 21
+      },
+      {
+        "gloss": "el",
+        "position": 22
+      }
+    ],
+    "translation": "[And|0] [Josiah|14] [also|0] [removed|13] {([object|1])} [all of|2] [the houses of|3] [the high places|4] [that|5] {[were|6]} [in the cities of|6] [Samaria|7], [which|8] [the kings of|10] [Israel|11] [had made|9], [provoking anger|12]. [And he did|15] [to them|16] [like all of|17] [the works|18] [that|19] [he had done|20] [in Beth|21]-[el|22]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "gmm",
           "word": 0
         },
-        "gloss": "and also",
+        "gloss": "And also",
         "language": "he",
         "lemma": "גַּם",
         "morph": "HC/Ta",
@@ -26,7 +123,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +139,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -90,7 +187,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -154,7 +251,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "they had made",
+        "gloss": "had made",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp3cp",
@@ -202,7 +299,7 @@
           "existing": "k3s",
           "word": 0
         },
-        "gloss": "to provoke anger",
+        "gloss": "provoking anger",
         "language": "he",
         "lemma": "כָּעַס",
         "morph": "HR/Vhc",
@@ -218,7 +315,7 @@
           "existing": "swr",
           "word": 0
         },
-        "gloss": "he removed",
+        "gloss": "removed",
         "language": "he",
         "lemma": "סוּר",
         "morph": "HVhp3ms",
@@ -250,7 +347,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and he did",
+        "gloss": "And he did",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqw3ms",
@@ -282,7 +379,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "according to all",
+        "gloss": "like all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -298,7 +395,7 @@
           "existing": "3ch",
           "word": 1
         },
-        "gloss": "the deeds",
+        "gloss": "the works",
         "language": "he",
         "lemma": "מַעֲשֶׂה",
         "morph": "HTd/Ncmpa",
@@ -314,7 +411,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -346,7 +443,7 @@
           "existing": "bbeeyt-2eel",
           "word": 0
         },
-        "gloss": "at Beth-",
+        "gloss": "in Beth",
         "language": "he",
         "lemma": "בֵּית אֵל",
         "morph": "HR/Np",
@@ -362,7 +459,7 @@
           "existing": "bbeeyt-2eel",
           "word": 0
         },
-        "gloss": "-el",
+        "gloss": "el",
         "language": "he",
         "lemma": "בֵּית אֵל",
         "morph": "HNp",

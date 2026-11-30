@@ -1,6 +1,55 @@
 {
   "book": 11,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he changed",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the clothes of",
+        "position": 2
+      },
+      {
+        "gloss": "his imprisonment",
+        "position": 3
+      },
+      {
+        "gloss": "and he ate",
+        "position": 4
+      },
+      {
+        "gloss": "bread",
+        "position": 5
+      },
+      {
+        "gloss": "regularly",
+        "position": 6
+      },
+      {
+        "gloss": "to his face",
+        "position": 7
+      },
+      {
+        "gloss": "all of",
+        "position": 8
+      },
+      {
+        "gloss": "the days of",
+        "position": 9
+      },
+      {
+        "gloss": "his life",
+        "position": 10
+      }
+    ],
+    "translation": "[And he changed|0] {([object|1])} [the clothes of|2] [his imprisonment|3], [and he ate|4] [bread|5] [regularly|6] [to his face|7] [all of|8] [the days of|9] [his life|10]."
+  },
   "source": "ot",
   "verse": 29,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "xnh",
           "word": 2
         },
-        "gloss": "and he changed",
+        "gloss": "And he changed",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HC/Vpq3ms",
@@ -26,7 +75,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +107,7 @@
           "existing": "kl2",
           "word": 1
         },
-        "gloss": "imprisonment his",
+        "gloss": "his imprisonment",
         "language": "he",
         "lemma": "כֶּלֶא",
         "morph": "HNcmsc/Sp3ms",
@@ -106,7 +155,7 @@
           "existing": "mwd",
           "word": 0
         },
-        "gloss": "continually",
+        "gloss": "regularly",
         "language": "he",
         "lemma": "תָּמִיד",
         "morph": "HNcmsa",
@@ -122,7 +171,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "before him",
+        "gloss": "to his face",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc/Sp3ms",
@@ -138,7 +187,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -170,7 +219,7 @@
           "existing": "7yh",
           "word": 2
         },
-        "gloss": "life his",
+        "gloss": "his life",
         "language": "he",
         "lemma": "חַיִּים",
         "morph": "HNcmpc/Sp3ms",

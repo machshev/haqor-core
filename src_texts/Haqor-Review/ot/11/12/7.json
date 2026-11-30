@@ -1,6 +1,63 @@
 {
   "book": 11,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it happened",
+        "position": 0
+      },
+      {
+        "gloss": "in year",
+        "position": 1
+      },
+      {
+        "gloss": "twenty",
+        "position": 2
+      },
+      {
+        "gloss": "three",
+        "position": 3
+      },
+      {
+        "gloss": "of the reign",
+        "position": 4
+      },
+      {
+        "gloss": "of King",
+        "position": 5
+      },
+      {
+        "gloss": "Joash",
+        "position": 6
+      },
+      {
+        "gloss": "not",
+        "position": 7
+      },
+      {
+        "gloss": "had repaired",
+        "position": 8
+      },
+      {
+        "gloss": "the priests",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "the damage to",
+        "position": 11
+      },
+      {
+        "gloss": "the house",
+        "position": 12
+      }
+    ],
+    "translation": "[And it happened|0] [in year|1] [twenty|2]-[three|3] [of the reign|4] [of King|5] [Joash|6], [the priests|9] [had|8] [not|7] [repaired|8] {([object|10])} [the damage to|11] [the house|12]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it was",
+        "gloss": "And it happened",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -58,7 +115,7 @@
           "existing": "xlx",
           "word": 0
         },
-        "gloss": "and three",
+        "gloss": "three",
         "language": "he",
         "lemma": "שָׁלֹשׁ",
         "morph": "HC/Acfsa",
@@ -74,7 +131,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "year",
+        "gloss": "of the reign",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HNcfsa",
@@ -90,7 +147,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "of the king",
+        "gloss": "of King",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HRd/Ncmsa",
@@ -106,7 +163,7 @@
           "existing": "ywo2aax",
           "word": 0
         },
-        "gloss": "Jehoash",
+        "gloss": "Joash",
         "language": "he",
         "lemma": "יוֹאָשׁ",
         "morph": "HNp",
@@ -138,7 +195,7 @@
           "existing": "7zq",
           "word": 0
         },
-        "gloss": "they had repaired",
+        "gloss": "had repaired",
         "language": "he",
         "lemma": "חָזַק",
         "morph": "HVpp3cp",
@@ -170,7 +227,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -188,7 +245,7 @@
           },
           "word": 0
         },
-        "gloss": "the damage of",
+        "gloss": "the damage to",
         "language": "he",
         "lemma": "בֶּדֶק",
         "morph": "HNcmsc",

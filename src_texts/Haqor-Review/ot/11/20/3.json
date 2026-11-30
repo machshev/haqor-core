@@ -1,6 +1,83 @@
 {
   "book": 11,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Oh",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "remember",
+        "position": 2
+      },
+      {
+        "gloss": "please",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "that",
+        "position": 5
+      },
+      {
+        "gloss": "I have walked about",
+        "position": 6
+      },
+      {
+        "gloss": "to your face",
+        "position": 7
+      },
+      {
+        "gloss": "in faithfulness",
+        "position": 8
+      },
+      {
+        "gloss": "and with a heart",
+        "position": 9
+      },
+      {
+        "gloss": "whole",
+        "position": 10
+      },
+      {
+        "gloss": "and good",
+        "position": 11
+      },
+      {
+        "gloss": "in your eyes",
+        "position": 12
+      },
+      {
+        "gloss": "I have done",
+        "position": 13
+      },
+      {
+        "gloss": "And wept",
+        "position": 14
+      },
+      {
+        "gloss": "Hezekiah",
+        "position": 15
+      },
+      {
+        "gloss": "a weeping",
+        "position": 16
+      },
+      {
+        "gloss": "great",
+        "position": 17
+      }
+    ],
+    "translation": "“[Oh|0] [Yahweh|1], [please|3] [remember|2] {([object|4])} [that|5] [I have walked about|6] [to your face|7] [in faithfulness|8] [and with a|9] [whole|10] [heart|9], [and|11] [I have done|13] [good|11] [in your eyes|12].” [And|14] [Hezekiah|15] [wept|14] [a|16] [great|17] [weeping|16]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "n2",
           "word": 1
         },
-        "gloss": "I beg you",
+        "gloss": "Oh",
         "language": "he",
         "lemma": "אָנָּא",
         "morph": "HTj",
@@ -26,7 +103,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "O Yahweh",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -74,7 +151,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +167,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "this:",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -122,7 +199,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "before you",
+        "gloss": "to your face",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc/Sp2ms",
@@ -170,7 +247,7 @@
           "existing": "xlm",
           "word": 3
         },
-        "gloss": "complete",
+        "gloss": "whole",
         "language": "he",
         "lemma": "שָׁלֵם",
         "morph": "HAamsa",
@@ -186,7 +263,7 @@
           "existing": "6wb",
           "word": 0
         },
-        "gloss": "and the good",
+        "gloss": "and good",
         "language": "he",
         "lemma": "טוֹב",
         "morph": "HC/Td/Aamsa",
@@ -202,7 +279,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "in view your",
+        "gloss": "in your eyes",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HR/Ncbdc/Sp2ms",
@@ -234,7 +311,7 @@
           "existing": "bkh",
           "word": 0
         },
-        "gloss": "and he wept",
+        "gloss": "And wept",
         "language": "he",
         "lemma": "בָּכָה",
         "morph": "HC/Vqw3ms",
@@ -266,7 +343,7 @@
           "existing": "bkh",
           "word": 1
         },
-        "gloss": "weeping",
+        "gloss": "a weeping",
         "language": "he",
         "lemma": "בְּכִי",
         "morph": "HNcmsa",

@@ -1,6 +1,67 @@
 {
   "book": 11,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In year",
+        "position": 0
+      },
+      {
+        "gloss": "seven",
+        "position": 1
+      },
+      {
+        "gloss": "of Jehu",
+        "position": 2
+      },
+      {
+        "gloss": "reigned",
+        "position": 3
+      },
+      {
+        "gloss": "Joash",
+        "position": 4
+      },
+      {
+        "gloss": "And 40",
+        "position": 5
+      },
+      {
+        "gloss": "years",
+        "position": 6
+      },
+      {
+        "gloss": "he reigned",
+        "position": 7
+      },
+      {
+        "gloss": "in Jerusalem",
+        "position": 8
+      },
+      {
+        "gloss": "And the name of",
+        "position": 9
+      },
+      {
+        "gloss": "his mother",
+        "position": 10
+      },
+      {
+        "gloss": "was Zibiah",
+        "position": 11
+      },
+      {
+        "gloss": "from Beer",
+        "position": 12
+      },
+      {
+        "gloss": "sheba",
+        "position": 13
+      }
+    ],
+    "translation": "[In year|0] [seven|1] [of Jehu|2], [Joash|4] [reigned|3]. [And|5] [he reigned|7] [40|5] [years|6] [in Jerusalem|8]. [And the name of|9] [his mother|10] {[was|11]} [Zibiah|11], [from Beer|12]-[sheba|13]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "in year",
+        "gloss": "In year",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HR/Ncfsc",
@@ -58,7 +119,7 @@
           "existing": "mlk",
           "word": 1
         },
-        "gloss": "he became king",
+        "gloss": "reigned",
         "language": "he",
         "lemma": "מָלַךְ",
         "morph": "HVqp3ms",
@@ -74,7 +135,7 @@
           "existing": "ywo2aax",
           "word": 0
         },
-        "gloss": "Jehoash",
+        "gloss": "Joash",
         "language": "he",
         "lemma": "יוֹאָשׁ",
         "morph": "HNp",
@@ -90,7 +151,7 @@
           "existing": "rb3",
           "word": 1
         },
-        "gloss": "and forty",
+        "gloss": "And 40",
         "language": "he",
         "lemma": "אַרְבָּעִים",
         "morph": "HC/Acbpa",
@@ -154,7 +215,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "and the name of",
+        "gloss": "And the name of",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HC/Ncmsc",
@@ -170,7 +231,7 @@
           "existing": "2mm",
           "word": 1
         },
-        "gloss": "mother his",
+        "gloss": "his mother",
         "language": "he",
         "lemma": "אֵם",
         "morph": "HNcfsc/Sp3ms",
@@ -220,7 +281,7 @@
           "existing": "b2r",
           "word": 4
         },
-        "gloss": "Sheba",
+        "gloss": "sheba",
         "language": "he",
         "lemma": "בְּאֵר שֶׁבַע",
         "morph": "HNp",

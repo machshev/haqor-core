@@ -1,6 +1,107 @@
 {
   "book": 11,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "If",
+        "position": 0
+      },
+      {
+        "gloss": "not",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the blood of",
+        "position": 3
+      },
+      {
+        "gloss": "Naboth",
+        "position": 4
+      },
+      {
+        "gloss": "and",
+        "position": 5
+      },
+      {
+        "gloss": "the blood of",
+        "position": 6
+      },
+      {
+        "gloss": "his sons",
+        "position": 7
+      },
+      {
+        "gloss": "I have seen",
+        "position": 8
+      },
+      {
+        "gloss": "yesterday",
+        "position": 9
+      },
+      {
+        "gloss": "the declaration of",
+        "position": 10
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 11
+      },
+      {
+        "gloss": "and I will repay",
+        "position": 12
+      },
+      {
+        "gloss": "you",
+        "position": 13
+      },
+      {
+        "gloss": "on portion",
+        "position": 14
+      },
+      {
+        "gloss": "this",
+        "position": 15
+      },
+      {
+        "gloss": "the declaration of",
+        "position": 16
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 17
+      },
+      {
+        "gloss": "And now",
+        "position": 18
+      },
+      {
+        "gloss": "pick him up",
+        "position": 19
+      },
+      {
+        "gloss": "throw him",
+        "position": 20
+      },
+      {
+        "gloss": "onto the portion",
+        "position": 21
+      },
+      {
+        "gloss": "according to the word of",
+        "position": 22
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 23
+      }
+    ],
+    "translation": "‘“[If|0] [I have|8] [not|1] [seen|8] {([object|2])} [the blood of|3] [Naboth|4] [and|5] [the blood of|6] [his sons|7] [yesterday|9],” [the declaration of|10] [Yahweh|11], “[and I will repay|12] [you|13] [on|14] [this|15] [portion|14],” [the declaration of|16] [Yahweh|17].’ [And now|18], [pick|19] {[him|19]} [up|19], [throw him|20] [onto the portion|21], [according to the word of|22] [Yahweh|23].”"
+  },
   "source": "ot",
   "verse": 26,
   "words": [
@@ -10,7 +111,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "If",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -42,7 +143,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -91,7 +192,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -123,7 +224,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "sons his",
+        "gloss": "his sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc/Sp3ms",
@@ -139,7 +240,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "I saw",
+        "gloss": "I have seen",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HVqp1cs",
@@ -171,7 +272,7 @@
           "existing": "n2m",
           "word": 0
         },
-        "gloss": "the utterance of",
+        "gloss": "the declaration of",
         "language": "he",
         "lemma": "נְאֻם",
         "morph": "HNcmsc",
@@ -219,7 +320,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to you",
+        "gloss": "you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2ms",
@@ -235,7 +336,7 @@
           "existing": "7lq",
           "word": 3
         },
-        "gloss": "on the portion of land",
+        "gloss": "on portion",
         "language": "he",
         "lemma": "חֶלְקָה",
         "morph": "HRd/Ncfsa",
@@ -267,7 +368,7 @@
           "existing": "n2m",
           "word": 0
         },
-        "gloss": "the utterance of",
+        "gloss": "the declaration of",
         "language": "he",
         "lemma": "נְאֻם",
         "morph": "HNcmsc",
@@ -299,7 +400,7 @@
           "existing": "3nh",
           "word": 0
         },
-        "gloss": "and therefore",
+        "gloss": "And now",
         "language": "he",
         "lemma": "עַתָּה",
         "morph": "HC/D",
@@ -347,7 +448,7 @@
           "existing": "7lq",
           "word": 3
         },
-        "gloss": "on the portion of land",
+        "gloss": "onto the portion",
         "language": "he",
         "lemma": "חֶלְקָה",
         "morph": "HRd/Ncfsa",

@@ -1,6 +1,79 @@
 {
   "book": 11,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it happened",
+        "position": 0
+      },
+      {
+        "gloss": "when saw",
+        "position": 1
+      },
+      {
+        "gloss": "Jehoram",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "Jehu",
+        "position": 4
+      },
+      {
+        "gloss": "that he said",
+        "position": 5
+      },
+      {
+        "gloss": "Peace",
+        "position": 6
+      },
+      {
+        "gloss": "Jehu",
+        "position": 7
+      },
+      {
+        "gloss": "And he said",
+        "position": 8
+      },
+      {
+        "gloss": "What",
+        "position": 9
+      },
+      {
+        "gloss": "peace",
+        "position": 10
+      },
+      {
+        "gloss": "while",
+        "position": 11
+      },
+      {
+        "gloss": "the infidelities of",
+        "position": 12
+      },
+      {
+        "gloss": "Jezebel",
+        "position": 13
+      },
+      {
+        "gloss": "your mother",
+        "position": 14
+      },
+      {
+        "gloss": "and her sorceries continue",
+        "position": 15
+      },
+      {
+        "gloss": "many",
+        "position": 16
+      }
+    ],
+    "translation": "[And it happened|0] [when|1] [Jehoram|2] [saw|1] {([object|3])} [Jehu|4] [that he said|5], “[Peace|6], [Jehu|7]?” [And he said|8], “[What|9] [peace|10], [while|11] [the infidelities of|12] [Jezebel|13] [your mother|14] [and her|15] [many|16] [sorceries continue|15]?”"
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it was",
+        "gloss": "And it happened",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -58,7 +131,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +163,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "that he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -106,7 +179,7 @@
           "existing": "xlm",
           "word": 0
         },
-        "gloss": "¿ peace",
+        "gloss": "Peace",
         "language": "he",
         "lemma": "שָׁלוֹם",
         "morph": "HTi/Ncmsa",
@@ -122,7 +195,7 @@
           "existing": "yeehww2",
           "word": 0
         },
-        "gloss": "O Jehu",
+        "gloss": "Jehu",
         "language": "he",
         "lemma": "יֵהוּא",
         "morph": "HNp",
@@ -138,7 +211,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -154,7 +227,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "what?",
+        "gloss": "What",
         "language": "he",
         "lemma": "מָה",
         "morph": "HTi",
@@ -170,7 +243,7 @@
           "existing": "xlm",
           "word": 0
         },
-        "gloss": "is peace",
+        "gloss": "peace",
         "language": "he",
         "lemma": "שָׁלוֹם",
         "morph": "HTd/Ncmsa",
@@ -186,7 +259,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "until",
+        "gloss": "while",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -202,7 +275,7 @@
           "existing": "znh",
           "word": 2
         },
-        "gloss": "the prostitutions of",
+        "gloss": "the infidelities of",
         "language": "he",
         "lemma": "זְנוּנִים",
         "morph": "HNcmpc",
@@ -234,7 +307,7 @@
           "existing": "2mm",
           "word": 1
         },
-        "gloss": "mother your",
+        "gloss": "your mother",
         "language": "he",
         "lemma": "אֵם",
         "morph": "HNcfsc/Sp2ms",
@@ -252,7 +325,7 @@
           },
           "word": 1
         },
-        "gloss": "and sorceries her",
+        "gloss": "and her sorceries continue",
         "language": "he",
         "lemma": "כֶּשֶׁף",
         "morph": "HC/Ncmpc/Sp3fs",

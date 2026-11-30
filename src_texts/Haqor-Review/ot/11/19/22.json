@@ -1,6 +1,67 @@
 {
   "book": 11,
   "chapter": 19,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "object",
+        "position": 0
+      },
+      {
+        "gloss": "Whom",
+        "position": 1
+      },
+      {
+        "gloss": "have you mocked",
+        "position": 2
+      },
+      {
+        "gloss": "and taunted",
+        "position": 3
+      },
+      {
+        "gloss": "And against",
+        "position": 4
+      },
+      {
+        "gloss": "whom",
+        "position": 5
+      },
+      {
+        "gloss": "have you raised",
+        "position": 6
+      },
+      {
+        "gloss": "a voice",
+        "position": 7
+      },
+      {
+        "gloss": "and lifted",
+        "position": 8
+      },
+      {
+        "gloss": "upward",
+        "position": 9
+      },
+      {
+        "gloss": "your eyes",
+        "position": 10
+      },
+      {
+        "gloss": "Against",
+        "position": 11
+      },
+      {
+        "gloss": "the Holy One of",
+        "position": 12
+      },
+      {
+        "gloss": "Israel",
+        "position": 13
+      }
+    ],
+    "translation": "{([object|0])} [Whom|1] [have you mocked|2] [and taunted|3]? [And against|4] [whom|5] [have you raised|6] [a voice|7] [and lifted|8] [your eyes|10] [upward|9]? [Against|11] [the Holy|12] {[One|12]} [of|12] [Israel|13]!"
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -26,7 +87,7 @@
           "existing": "my",
           "word": 0
         },
-        "gloss": "whom?",
+        "gloss": "Whom",
         "language": "he",
         "lemma": "מִי",
         "morph": "HTi",
@@ -42,7 +103,7 @@
           "existing": "7rp",
           "word": 0
         },
-        "gloss": "have you taunted",
+        "gloss": "have you mocked",
         "language": "he",
         "lemma": "חָרַף",
         "morph": "HVpp2ms",
@@ -58,7 +119,7 @@
           "existing": "gdp",
           "word": 0
         },
-        "gloss": "and have you blasphemed?",
+        "gloss": "and taunted",
         "language": "he",
         "lemma": "גָּדַף",
         "morph": "HC/Vpp2ms",
@@ -74,7 +135,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "and on",
+        "gloss": "And against",
         "language": "he",
         "lemma": "עַל",
         "morph": "HC/R",
@@ -90,7 +151,7 @@
           "existing": "my",
           "word": 0
         },
-        "gloss": "whom?",
+        "gloss": "whom",
         "language": "he",
         "lemma": "מִי",
         "morph": "HTi",
@@ -106,7 +167,7 @@
           "existing": "rwm",
           "word": 0
         },
-        "gloss": "have you lifted up",
+        "gloss": "have you raised",
         "language": "he",
         "lemma": "רוּם",
         "morph": "HVhp2ms",
@@ -138,7 +199,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "and have you lifted up?",
+        "gloss": "and lifted",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HC/Vqw2ms",
@@ -154,7 +215,7 @@
           "existing": "rwm",
           "word": 2
         },
-        "gloss": "height",
+        "gloss": "upward",
         "language": "he",
         "lemma": "מָרוֹם",
         "morph": "HNcmsa",
@@ -170,7 +231,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "eyes your",
+        "gloss": "your eyes",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HNcbdc/Sp2ms",
@@ -186,7 +247,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "Against",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -202,7 +263,7 @@
           "existing": "qdx",
           "word": 2
         },
-        "gloss": "the holy one of",
+        "gloss": "the Holy One of",
         "language": "he",
         "lemma": "קָדוֹשׁ",
         "morph": "HAamsc",

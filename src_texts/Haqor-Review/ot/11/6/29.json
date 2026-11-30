@@ -1,6 +1,71 @@
 {
   "book": 11,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "So we boiled",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "my son",
+        "position": 2
+      },
+      {
+        "gloss": "and we ate him",
+        "position": 3
+      },
+      {
+        "gloss": "And I said",
+        "position": 4
+      },
+      {
+        "gloss": "to her",
+        "position": 5
+      },
+      {
+        "gloss": "on the day",
+        "position": 6
+      },
+      {
+        "gloss": "next",
+        "position": 7
+      },
+      {
+        "gloss": "Give",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "your son",
+        "position": 10
+      },
+      {
+        "gloss": "and we will eat him",
+        "position": 11
+      },
+      {
+        "gloss": "But she hid",
+        "position": 12
+      },
+      {
+        "gloss": "object",
+        "position": 13
+      },
+      {
+        "gloss": "her son",
+        "position": 14
+      }
+    ],
+    "translation": "[So we boiled|0] {([object|1])} [my son|2], [and we ate him|3]. [And I said|4] [to her|5] [on the|6] [next|7] [day|6], ‘[Give|8] {([object|9])} [your son|10], [and we will eat him|11].’ [But she hid|12] {([object|13])} [her son|14].”"
+  },
   "source": "ot",
   "verse": 29,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "bxl",
           "word": 0
         },
-        "gloss": "and we cooked",
+        "gloss": "So we boiled",
         "language": "he",
         "lemma": "בָּשַׁל",
         "morph": "HC/Vpw1cp",
@@ -26,7 +91,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +107,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son my",
+        "gloss": "my son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc/Sp1cs",
@@ -74,7 +139,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and I said",
+        "gloss": "And I said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw1cs",
@@ -122,7 +187,7 @@
           "existing": "27r",
           "word": 1
         },
-        "gloss": "other",
+        "gloss": "next",
         "language": "he",
         "lemma": "אַחֵר",
         "morph": "HTd/Aamsa",
@@ -138,7 +203,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "give",
+        "gloss": "Give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqv2fs",
@@ -154,7 +219,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -170,7 +235,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son your",
+        "gloss": "your son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc/Sp2fs",
@@ -186,7 +251,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "so we may eat him",
+        "gloss": "and we will eat him",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HC/Vqi1cp/Sp3ms",
@@ -202,7 +267,7 @@
           "existing": "7b2",
           "word": 0
         },
-        "gloss": "and she had hidden",
+        "gloss": "But she hid",
         "language": "he",
         "lemma": "חָבָא",
         "morph": "HC/Vhw3fs",
@@ -218,7 +283,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -234,7 +299,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son her",
+        "gloss": "her son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc/Sp3fs",

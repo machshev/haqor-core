@@ -1,6 +1,35 @@
 {
   "book": 11,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And said",
+        "position": 0
+      },
+      {
+        "gloss": "Jehu",
+        "position": 1
+      },
+      {
+        "gloss": "Consecrate",
+        "position": 2
+      },
+      {
+        "gloss": "a solemn assembly",
+        "position": 3
+      },
+      {
+        "gloss": "for Baal",
+        "position": 4
+      },
+      {
+        "gloss": "And they proclaimed",
+        "position": 5
+      }
+    ],
+    "translation": "[And|0] [Jehu|1] [said|0], “[Consecrate|2] [a solemn assembly|3] [for Baal|4].” [And they proclaimed|5]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -42,7 +71,7 @@
           "existing": "qdx",
           "word": 1
         },
-        "gloss": "consecrate",
+        "gloss": "Consecrate",
         "language": "he",
         "lemma": "קָדַשׁ",
         "morph": "HVpv2mp",
@@ -58,7 +87,7 @@
           "existing": "39r",
           "word": 1
         },
-        "gloss": "an assembly",
+        "gloss": "a solemn assembly",
         "language": "he",
         "lemma": "עֲצָרָה",
         "morph": "HNcfsa",
@@ -74,7 +103,7 @@
           "existing": "bba3al",
           "word": 0
         },
-        "gloss": "to Baal",
+        "gloss": "for Baal",
         "language": "he",
         "lemma": "בַּעַל",
         "morph": "HRd/Np",
@@ -90,7 +119,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "and they proclaimed it",
+        "gloss": "And they proclaimed",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HC/Vqw3mp",

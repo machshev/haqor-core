@@ -1,6 +1,79 @@
 {
   "book": 11,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Behold",
+        "position": 0
+      },
+      {
+        "gloss": "came down",
+        "position": 1
+      },
+      {
+        "gloss": "fire",
+        "position": 2
+      },
+      {
+        "gloss": "from",
+        "position": 3
+      },
+      {
+        "gloss": "the heavens",
+        "position": 4
+      },
+      {
+        "gloss": "and it consumed",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "two",
+        "position": 7
+      },
+      {
+        "gloss": "the captains of",
+        "position": 8
+      },
+      {
+        "gloss": "fifty",
+        "position": 9
+      },
+      {
+        "gloss": "first",
+        "position": 10
+      },
+      {
+        "gloss": "and",
+        "position": 11
+      },
+      {
+        "gloss": "their fifties",
+        "position": 12
+      },
+      {
+        "gloss": "But now",
+        "position": 13
+      },
+      {
+        "gloss": "let be valuable",
+        "position": 14
+      },
+      {
+        "gloss": "my life",
+        "position": 15
+      },
+      {
+        "gloss": "in your eyes",
+        "position": 16
+      }
+    ],
+    "translation": "[Behold|0], [fire|2] [came down|1] [from|3] [the heavens|4], [and it consumed|5] [the|8] [first|10] {([object|6])} [two|7] [captains of|8] [fifty|9] [and|11] [their fifties|12]. [But now|13], [let|14] [my life|15] [be valuable|14] [in your eyes|16].”"
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "here!",
+        "gloss": "Behold",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HTm",
@@ -26,7 +99,7 @@
           "existing": "yrd",
           "word": 0
         },
-        "gloss": "it has come down",
+        "gloss": "came down",
         "language": "he",
         "lemma": "יָרַד",
         "morph": "HVqp3fs",
@@ -90,7 +163,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "and it has consumed",
+        "gloss": "and it consumed",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HC/Vqw3fs",
@@ -106,7 +179,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +195,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "the two",
+        "gloss": "two",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HAcmdc",
@@ -138,7 +211,7 @@
           "existing": "crh",
           "word": 0
         },
-        "gloss": "the commanders of",
+        "gloss": "the captains of",
         "language": "he",
         "lemma": "שַׂר",
         "morph": "HNcmpc",
@@ -154,7 +227,7 @@
           "existing": "7mx",
           "word": 1
         },
-        "gloss": "the fifties",
+        "gloss": "fifty",
         "language": "he",
         "lemma": "חֲמִשִּׁים",
         "morph": "HTd/Acbpa",
@@ -170,7 +243,7 @@
           "existing": "r2x",
           "word": 1
         },
-        "gloss": "former",
+        "gloss": "first",
         "language": "he",
         "lemma": "רִאשׁוֹן",
         "morph": "HTd/Aampa",
@@ -186,7 +259,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -202,7 +275,7 @@
           "existing": "7mx",
           "word": 1
         },
-        "gloss": "fifty men their",
+        "gloss": "their fifties",
         "language": "he",
         "lemma": "חֲמִשִּׁים",
         "morph": "HAcbpc/Sp3mp",
@@ -218,7 +291,7 @@
           "existing": "3nh",
           "word": 0
         },
-        "gloss": "and now",
+        "gloss": "But now",
         "language": "he",
         "lemma": "עַתָּה",
         "morph": "HC/D",
@@ -234,7 +307,7 @@
           "existing": "yqr",
           "word": 2
         },
-        "gloss": "let it be precious",
+        "gloss": "let be valuable",
         "language": "he",
         "lemma": "יָקַר",
         "morph": "HVqi3fs",
@@ -250,7 +323,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "life my",
+        "gloss": "my life",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsc/Sp1cs",
@@ -266,7 +339,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "in view your",
+        "gloss": "in your eyes",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HR/Ncbdc/Sp2ms",

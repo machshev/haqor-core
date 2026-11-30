@@ -1,6 +1,75 @@
 {
   "book": 11,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he defiled",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "Topheth",
+        "position": 2
+      },
+      {
+        "gloss": "which",
+        "position": 3
+      },
+      {
+        "gloss": "was in the Valley of",
+        "position": 4
+      },
+      {
+        "gloss": "Ben",
+        "position": 5
+      },
+      {
+        "gloss": "Hinnom",
+        "position": 6
+      },
+      {
+        "gloss": "so that not",
+        "position": 7
+      },
+      {
+        "gloss": "could make pass through",
+        "position": 8
+      },
+      {
+        "gloss": "a man",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "his son",
+        "position": 11
+      },
+      {
+        "gloss": "or",
+        "position": 12
+      },
+      {
+        "gloss": "his daughter",
+        "position": 13
+      },
+      {
+        "gloss": "the fire",
+        "position": 14
+      },
+      {
+        "gloss": "to Molech",
+        "position": 15
+      }
+    ],
+    "translation": "[And he defiled|0] {([object|1])} [Topheth|2], [which|3] {[was|4]} [in the Valley of|4] [Ben|5] [Hinnom|6], [so that|7] [a man|9] [could|8] [not|7] [make|8] {([object|10])} [his son|11] [or|12] [his daughter|13] [pass through|8] [the fire|14] [to Molech|15]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "6m2",
           "word": 0
         },
-        "gloss": "and he made unclean",
+        "gloss": "And he defiled",
         "language": "he",
         "lemma": "טָמֵא",
         "morph": "HC/Vpp3ms",
@@ -26,7 +95,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -77,7 +146,7 @@
           "existing": "gy2",
           "word": 0
         },
-        "gloss": "was in the valley of",
+        "gloss": "was in the Valley of",
         "language": "he",
         "lemma": "גֵּיא",
         "morph": "HR/Ncbsc",
@@ -126,7 +195,7 @@
           "existing": "blh",
           "word": 3
         },
-        "gloss": "to not",
+        "gloss": "so that not",
         "language": "he",
         "lemma": "בִּלְתִּי",
         "morph": "HR/C",
@@ -142,7 +211,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "to make pass",
+        "gloss": "could make pass through",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HR/Vhc",
@@ -158,7 +227,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "anyone",
+        "gloss": "a man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -174,7 +243,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -190,7 +259,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son his",
+        "gloss": "his son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc/Sp3ms",
@@ -206,7 +275,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "or",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -222,7 +291,7 @@
           "existing": "bnh",
           "word": 1
         },
-        "gloss": "daughter his",
+        "gloss": "his daughter",
         "language": "he",
         "lemma": "בַּת",
         "morph": "HNcfsc/Sp3ms",
@@ -238,7 +307,7 @@
           "existing": "2xh",
           "word": 0
         },
-        "gloss": "in the fire",
+        "gloss": "the fire",
         "language": "he",
         "lemma": "אֵשׁ",
         "morph": "HRd/Ncbsa",

@@ -1,6 +1,83 @@
 {
   "book": 11,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it happened",
+        "position": 0
+      },
+      {
+        "gloss": "when came",
+        "position": 1
+      },
+      {
+        "gloss": "the letter",
+        "position": 2
+      },
+      {
+        "gloss": "to them",
+        "position": 3
+      },
+      {
+        "gloss": "that they took",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "the sons of",
+        "position": 6
+      },
+      {
+        "gloss": "the king",
+        "position": 7
+      },
+      {
+        "gloss": "and slaughtered",
+        "position": 8
+      },
+      {
+        "gloss": "70",
+        "position": 9
+      },
+      {
+        "gloss": "men",
+        "position": 10
+      },
+      {
+        "gloss": "And they put",
+        "position": 11
+      },
+      {
+        "gloss": "object",
+        "position": 12
+      },
+      {
+        "gloss": "their heads",
+        "position": 13
+      },
+      {
+        "gloss": "in baskets",
+        "position": 14
+      },
+      {
+        "gloss": "and sent them",
+        "position": 15
+      },
+      {
+        "gloss": "to him",
+        "position": 16
+      },
+      {
+        "gloss": "in Jezreel",
+        "position": 17
+      }
+    ],
+    "translation": "[And it happened|0] [when|1] [the letter|2] [came|1] [to them|3] [that they took|4] {([object|5])} [the sons of|6] [the king|7] [and slaughtered|8] [70|9] [men|10]. [And they put|11] {([object|12])} [their heads|13] [in baskets|14] [and sent|15] {[them|15]} [to him|16] [in Jezreel|17]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it was",
+        "gloss": "And it happened",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -74,7 +151,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and they took",
+        "gloss": "that they took",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqw3mp",
@@ -90,7 +167,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +215,7 @@
           "existing": "x76",
           "word": 0
         },
-        "gloss": "and they slaughtered",
+        "gloss": "and slaughtered",
         "language": "he",
         "lemma": "שָׁחַט",
         "morph": "HC/Vqw3mp",
@@ -154,7 +231,7 @@
           "existing": "xb3",
           "word": 3
         },
-        "gloss": "seventy",
+        "gloss": "70",
         "language": "he",
         "lemma": "שִׁבְעִים",
         "morph": "HAcbpa",
@@ -170,7 +247,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "man",
+        "gloss": "men",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -186,7 +263,7 @@
           "existing": "cwm",
           "word": 0
         },
-        "gloss": "and they put",
+        "gloss": "And they put",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HC/Vqw3mp",
@@ -202,7 +279,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -218,7 +295,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "heads their",
+        "gloss": "their heads",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HNcmpc/Sp3mp",
@@ -250,7 +327,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "and they sent them",
+        "gloss": "and sent them",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HC/Vqw3mp",
@@ -282,7 +359,7 @@
           "existing": "yizere3ae2l",
           "word": 0
         },
-        "gloss": "Jezreel towards",
+        "gloss": "in Jezreel",
         "language": "he",
         "lemma": "יִזְרְעֶאל",
         "morph": "HNp/Sd",

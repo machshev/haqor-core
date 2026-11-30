@@ -1,6 +1,63 @@
 {
   "book": 11,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "However",
+        "position": 0
+      },
+      {
+        "gloss": "to the sins of",
+        "position": 1
+      },
+      {
+        "gloss": "Jeroboam",
+        "position": 2
+      },
+      {
+        "gloss": "the son of",
+        "position": 3
+      },
+      {
+        "gloss": "Nebat",
+        "position": 4
+      },
+      {
+        "gloss": "who",
+        "position": 5
+      },
+      {
+        "gloss": "caused to sin",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "Israel",
+        "position": 8
+      },
+      {
+        "gloss": "he clung",
+        "position": 9
+      },
+      {
+        "gloss": "not",
+        "position": 10
+      },
+      {
+        "gloss": "He did turn",
+        "position": 11
+      },
+      {
+        "gloss": "away from it",
+        "position": 12
+      }
+    ],
+    "translation": "[However|0], [he clung|9] [to the sins of|1] [Jeroboam|2], [the son of|3] [Nebat|4], [who|5] [caused|6] {([object|7])} [Israel|8] [to sin|6]. [He did|11] [not|10] [turn|11] [away from it|12]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "rqq",
           "word": 0
         },
-        "gloss": "only",
+        "gloss": "However",
         "language": "he",
         "lemma": "רַק",
         "morph": "HTa",
@@ -90,7 +147,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "who",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -106,7 +163,7 @@
           "existing": "762",
           "word": 1
         },
-        "gloss": "he caused to sin",
+        "gloss": "caused to sin",
         "language": "he",
         "lemma": "חָטָא",
         "morph": "HVhp3ms",
@@ -122,7 +179,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -186,7 +243,7 @@
           "existing": "swr",
           "word": 0
         },
-        "gloss": "he turned aside",
+        "gloss": "He did turn",
         "language": "he",
         "lemma": "סוּר",
         "morph": "HVqp3ms",
@@ -202,7 +259,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "from it",
+        "gloss": "away from it",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR/Sp3fs",

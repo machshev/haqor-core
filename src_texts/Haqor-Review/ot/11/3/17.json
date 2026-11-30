@@ -1,6 +1,83 @@
 {
   "book": 11,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "thus",
+        "position": 1
+      },
+      {
+        "gloss": "says",
+        "position": 2
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 3
+      },
+      {
+        "gloss": "not",
+        "position": 4
+      },
+      {
+        "gloss": "You will see",
+        "position": 5
+      },
+      {
+        "gloss": "wind",
+        "position": 6
+      },
+      {
+        "gloss": "and not",
+        "position": 7
+      },
+      {
+        "gloss": "you will see",
+        "position": 8
+      },
+      {
+        "gloss": "rain",
+        "position": 9
+      },
+      {
+        "gloss": "but valley",
+        "position": 10
+      },
+      {
+        "gloss": "this",
+        "position": 11
+      },
+      {
+        "gloss": "will be filled",
+        "position": 12
+      },
+      {
+        "gloss": "with water",
+        "position": 13
+      },
+      {
+        "gloss": "And you will drink",
+        "position": 14
+      },
+      {
+        "gloss": "you",
+        "position": 15
+      },
+      {
+        "gloss": "and your cattle",
+        "position": 16
+      },
+      {
+        "gloss": "and your animals",
+        "position": 17
+      }
+    ],
+    "translation": "[For|0] [thus|1] [says|2] [Yahweh|3], ‘[You will|5] [not|4] [see|5] [wind|6], [and|7] [you will|8] [not|7] [see|8] [rain|9], [but|10] [this|11] [valley|10] [will be filled|12] {[with|13]} [water|13]. [And you will drink|14], [you|15] [and your cattle|16] [and your animals|17].’"
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -42,7 +119,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "he says",
+        "gloss": "says",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -90,7 +167,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "you will see",
+        "gloss": "You will see",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HVqi2mp",
@@ -170,7 +247,7 @@
           "existing": "n7l",
           "word": 1
         },
-        "gloss": "and the wadi",
+        "gloss": "but valley",
         "language": "he",
         "lemma": "נַחַל",
         "morph": "HC/Td/Ncmsa",
@@ -186,7 +263,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "this",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HTd/Pp3ms",
@@ -202,7 +279,7 @@
           "existing": "ml2",
           "word": 0
         },
-        "gloss": "it will be filled",
+        "gloss": "will be filled",
         "language": "he",
         "lemma": "מָלֵא",
         "morph": "HVNi3ms",
@@ -218,7 +295,7 @@
           "existing": "mym",
           "word": 0
         },
-        "gloss": "water",
+        "gloss": "with water",
         "language": "he",
         "lemma": "מַיִם",
         "morph": "HNcmpa",
@@ -234,7 +311,7 @@
           "existing": "xth",
           "word": 0
         },
-        "gloss": "and you will drink",
+        "gloss": "And you will drink",
         "language": "he",
         "lemma": "שָׁתָה",
         "morph": "HC/Vqq2mp",
@@ -266,7 +343,7 @@
           "existing": "qnh",
           "word": 1
         },
-        "gloss": "and livestock your",
+        "gloss": "and your cattle",
         "language": "he",
         "lemma": "מִקְנֶה",
         "morph": "HC/Ncmpc/Sp2mp",
@@ -282,7 +359,7 @@
           "existing": "bhm",
           "word": 0
         },
-        "gloss": "and animals your",
+        "gloss": "and your animals",
         "language": "he",
         "lemma": "בְּהֵמָה",
         "morph": "HC/Ncfsc/Sp2mp",

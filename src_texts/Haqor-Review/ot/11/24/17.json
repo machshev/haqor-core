@@ -1,6 +1,55 @@
 {
   "book": 11,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And made king",
+        "position": 0
+      },
+      {
+        "gloss": "the king of",
+        "position": 1
+      },
+      {
+        "gloss": "Babylon",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "Mattaniah",
+        "position": 4
+      },
+      {
+        "gloss": "his uncle",
+        "position": 5
+      },
+      {
+        "gloss": "in his place",
+        "position": 6
+      },
+      {
+        "gloss": "and he changed",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "his name",
+        "position": 9
+      },
+      {
+        "gloss": "to Zedekiah",
+        "position": 10
+      }
+    ],
+    "translation": "[And|0] [the king of|1] [Babylon|2] [made|0] {([object|3])} [Mattaniah|4], [his uncle|5], [king|0] [in his place|6], [and he changed|7] {([object|8])} [his name|9] {[to|10]} [Zedekiah|10]."
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "mlk",
           "word": 1
         },
-        "gloss": "and he made king",
+        "gloss": "And made king",
         "language": "he",
         "lemma": "מָלַךְ",
         "morph": "HC/Vhw3ms",
@@ -59,7 +108,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -93,7 +142,7 @@
           "existing": "dwd",
           "word": 0
         },
-        "gloss": "uncle his",
+        "gloss": "his uncle",
         "language": "he",
         "lemma": "דּוֹד",
         "morph": "HNcmsc/Sp3ms",
@@ -109,7 +158,7 @@
           "existing": "t7t",
           "word": 0
         },
-        "gloss": "in place of him",
+        "gloss": "in his place",
         "language": "he",
         "lemma": "תַּחַת",
         "morph": "HR/Sp3ms",
@@ -141,7 +190,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -157,7 +206,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "name his",
+        "gloss": "his name",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HNcmsc/Sp3ms",
@@ -173,7 +222,7 @@
           "existing": "9ideqiyyaahww",
           "word": 0
         },
-        "gloss": "Zedekiah",
+        "gloss": "to Zedekiah",
         "language": "he",
         "lemma": "צִדְקִיָּהוּ",
         "morph": "HNp",

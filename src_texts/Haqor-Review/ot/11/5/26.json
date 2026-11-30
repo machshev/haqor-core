@@ -1,6 +1,103 @@
 {
   "book": 11,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he said",
+        "position": 0
+      },
+      {
+        "gloss": "to him",
+        "position": 1
+      },
+      {
+        "gloss": "not",
+        "position": 2
+      },
+      {
+        "gloss": "my heart",
+        "position": 3
+      },
+      {
+        "gloss": "Did go",
+        "position": 4
+      },
+      {
+        "gloss": "when",
+        "position": 5
+      },
+      {
+        "gloss": "turned",
+        "position": 6
+      },
+      {
+        "gloss": "the man",
+        "position": 7
+      },
+      {
+        "gloss": "from upon",
+        "position": 8
+      },
+      {
+        "gloss": "his chariot",
+        "position": 9
+      },
+      {
+        "gloss": "to meet you",
+        "position": 10
+      },
+      {
+        "gloss": "Is this a time",
+        "position": 11
+      },
+      {
+        "gloss": "to take",
+        "position": 12
+      },
+      {
+        "gloss": "object",
+        "position": 13
+      },
+      {
+        "gloss": "silver",
+        "position": 14
+      },
+      {
+        "gloss": "or to take",
+        "position": 15
+      },
+      {
+        "gloss": "clothing",
+        "position": 16
+      },
+      {
+        "gloss": "or olive trees",
+        "position": 17
+      },
+      {
+        "gloss": "or vineyards",
+        "position": 18
+      },
+      {
+        "gloss": "or sheep",
+        "position": 19
+      },
+      {
+        "gloss": "or cattle",
+        "position": 20
+      },
+      {
+        "gloss": "or male servants",
+        "position": 21
+      },
+      {
+        "gloss": "or female servants",
+        "position": 22
+      }
+    ],
+    "translation": "[And he said|0] [to him|1], “[Did|4] [my heart|3] [not|2] [go|4] [when|5] [the man|7] [turned|6] [from upon|8] [his chariot|9] [to meet you|10]? {[Is this|11]} [a time|11] [to take|12] {([object|13])} [silver|14] [or to take|15] [clothing|16] [or olive trees|17] [or vineyards|18] [or sheep|19] [or cattle|20] [or male servants|21] [or female servants|22]?"
+  },
   "source": "ot",
   "verse": 26,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -58,7 +155,7 @@
           "existing": "lbb",
           "word": 0
         },
-        "gloss": "heart my",
+        "gloss": "my heart",
         "language": "he",
         "lemma": "לֵב",
         "morph": "HNcmsc/Sp1cs",
@@ -74,7 +171,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "did it go?",
+        "gloss": "Did go",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqp3ms",
@@ -90,7 +187,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "just when",
+        "gloss": "when",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HR/Tr",
@@ -106,7 +203,7 @@
           "existing": "hpk",
           "word": 0
         },
-        "gloss": "he turned",
+        "gloss": "turned",
         "language": "he",
         "lemma": "הָפַךְ",
         "morph": "HVqp3ms",
@@ -122,7 +219,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "a man",
+        "gloss": "the man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -138,7 +235,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "from on",
+        "gloss": "from upon",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/R",
@@ -154,7 +251,7 @@
           "existing": "rkb",
           "word": 2
         },
-        "gloss": "chariot his",
+        "gloss": "his chariot",
         "language": "he",
         "lemma": "מֶרְכָּבָה",
         "morph": "HNcfsc/Sp3ms",
@@ -186,7 +283,7 @@
           "existing": "3nh",
           "word": 1
         },
-        "gloss": "¿ a time",
+        "gloss": "Is this a time",
         "language": "he",
         "lemma": "עֵת",
         "morph": "HTi/Ncbsa",
@@ -202,7 +299,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "to accept",
+        "gloss": "to take",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HR/Vqc",
@@ -218,7 +315,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -250,7 +347,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and to accept",
+        "gloss": "or to take",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/R/Vqc",
@@ -266,7 +363,7 @@
           "existing": "bgd",
           "word": 0
         },
-        "gloss": "clothes",
+        "gloss": "clothing",
         "language": "he",
         "lemma": "בֶּגֶד",
         "morph": "HNcmpa",
@@ -282,7 +379,7 @@
           "existing": "zyt",
           "word": 0
         },
-        "gloss": "and olive trees",
+        "gloss": "or olive trees",
         "language": "he",
         "lemma": "זַיִת",
         "morph": "HC/Ncmpa",
@@ -298,7 +395,7 @@
           "existing": "krm",
           "word": 0
         },
-        "gloss": "and vineyards",
+        "gloss": "or vineyards",
         "language": "he",
         "lemma": "כֶּרֶם",
         "morph": "HC/Ncbpa",
@@ -314,7 +411,7 @@
           "existing": "92n",
           "word": 0
         },
-        "gloss": "and sheep",
+        "gloss": "or sheep",
         "language": "he",
         "lemma": "צֹאן",
         "morph": "HC/Ncbsa",
@@ -330,7 +427,7 @@
           "existing": "bqr",
           "word": 1
         },
-        "gloss": "and cattle",
+        "gloss": "or cattle",
         "language": "he",
         "lemma": "בָּקָר",
         "morph": "HC/Ncbsa",
@@ -346,7 +443,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "and male servants",
+        "gloss": "or male servants",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HC/Ncmpa",
@@ -362,7 +459,7 @@
           "existing": "xp7",
           "word": 1
         },
-        "gloss": "and maidservants",
+        "gloss": "or female servants",
         "language": "he",
         "lemma": "שִׁפְחָה",
         "morph": "HC/Ncfpa",

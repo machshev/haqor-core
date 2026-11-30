@@ -1,6 +1,71 @@
 {
   "book": 11,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And gathered",
+        "position": 0
+      },
+      {
+        "gloss": "Jehu",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "all of",
+        "position": 3
+      },
+      {
+        "gloss": "the people",
+        "position": 4
+      },
+      {
+        "gloss": "and he said",
+        "position": 5
+      },
+      {
+        "gloss": "to them",
+        "position": 6
+      },
+      {
+        "gloss": "Ahab",
+        "position": 7
+      },
+      {
+        "gloss": "served",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "Baal",
+        "position": 10
+      },
+      {
+        "gloss": "a little",
+        "position": 11
+      },
+      {
+        "gloss": "Jehu",
+        "position": 12
+      },
+      {
+        "gloss": "will serve him",
+        "position": 13
+      },
+      {
+        "gloss": "much",
+        "position": 14
+      }
+    ],
+    "translation": "[And|0] [Jehu|1] [gathered|0] {([object|2])} [all of|3] [the people|4], [and he said|5] [to them|6], “[Ahab|7] [served|8] {([object|9])} [Baal|10] [a little|11]. [Jehu|12] [will serve him|13] [much|14]."
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "qb9",
           "word": 0
         },
-        "gloss": "and he gathered",
+        "gloss": "And gathered",
         "language": "he",
         "lemma": "קָבַץ",
         "morph": "HC/Vqw3ms",
@@ -42,7 +107,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +123,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -138,7 +203,7 @@
           "existing": "3bd",
           "word": 1
         },
-        "gloss": "he served",
+        "gloss": "served",
         "language": "he",
         "lemma": "עָבַד",
         "morph": "HVqp3ms",
@@ -154,7 +219,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -218,7 +283,7 @@
           "existing": "3bd",
           "word": 1
         },
-        "gloss": "he will serve him",
+        "gloss": "will serve him",
         "language": "he",
         "lemma": "עָבַד",
         "morph": "HVqi3ms/Sp1cp",

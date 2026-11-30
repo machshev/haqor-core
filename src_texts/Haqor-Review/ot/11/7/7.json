@@ -1,6 +1,75 @@
 {
   "book": 11,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And they arose",
+        "position": 0
+      },
+      {
+        "gloss": "and they fled",
+        "position": 1
+      },
+      {
+        "gloss": "in the twilight",
+        "position": 2
+      },
+      {
+        "gloss": "And they abandoned",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "their tents",
+        "position": 5
+      },
+      {
+        "gloss": "and",
+        "position": 6
+      },
+      {
+        "gloss": "their horses",
+        "position": 7
+      },
+      {
+        "gloss": "and",
+        "position": 8
+      },
+      {
+        "gloss": "their donkeys",
+        "position": 9
+      },
+      {
+        "gloss": "the camp",
+        "position": 10
+      },
+      {
+        "gloss": "just as",
+        "position": 11
+      },
+      {
+        "gloss": "it was",
+        "position": 12
+      },
+      {
+        "gloss": "and they fled",
+        "position": 13
+      },
+      {
+        "gloss": "for",
+        "position": 14
+      },
+      {
+        "gloss": "their life",
+        "position": 15
+      }
+    ],
+    "translation": "[And they arose|0], [and they fled|1] [in the twilight|2]. [And they abandoned|3] {([object|4])} [their tents|5] [and|6] [their horses|7] [and|8] [their donkeys|9], [the camp|10] [just as|11] [it|12] {[was|12]}, [and they fled|13] [for|14] [their life|15]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "qwm",
           "word": 0
         },
-        "gloss": "and they arose",
+        "gloss": "And they arose",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HC/Vqw3mp",
@@ -42,7 +111,7 @@
           "existing": "nxp",
           "word": 2
         },
-        "gloss": "at twilight",
+        "gloss": "in the twilight",
         "language": "he",
         "lemma": "נֶשֶׁף",
         "morph": "HRd/Ncmsa",
@@ -58,7 +127,7 @@
           "existing": "3zb",
           "word": 0
         },
-        "gloss": "and they abandoned",
+        "gloss": "And they abandoned",
         "language": "he",
         "lemma": "עָזַב",
         "morph": "HC/Vqw3mp",
@@ -74,7 +143,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +159,7 @@
           "existing": "2hl",
           "word": 0
         },
-        "gloss": "tents their",
+        "gloss": "their tents",
         "language": "he",
         "lemma": "אֹהֶל",
         "morph": "HNcmpc/Sp3mp",
@@ -106,7 +175,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -122,7 +191,7 @@
           "existing": "sws",
           "word": 0
         },
-        "gloss": "horses their",
+        "gloss": "their horses",
         "language": "he",
         "lemma": "סוּס",
         "morph": "HNcmpc/Sp3mp",
@@ -138,7 +207,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -154,7 +223,7 @@
           "existing": "7mr",
           "word": 0
         },
-        "gloss": "donkeys their",
+        "gloss": "their donkeys",
         "language": "he",
         "lemma": "חֲמוֹר",
         "morph": "HNcbpc/Sp3mp",
@@ -186,7 +255,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "was just as",
+        "gloss": "just as",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HR/Tr",
@@ -234,7 +303,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "for",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -250,7 +319,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "life their",
+        "gloss": "their life",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsc/Sp3mp",

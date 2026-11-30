@@ -1,6 +1,35 @@
 {
   "book": 11,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he said",
+        "position": 0
+      },
+      {
+        "gloss": "Lift it up",
+        "position": 1
+      },
+      {
+        "gloss": "for yourself",
+        "position": 2
+      },
+      {
+        "gloss": "And he stretched out",
+        "position": 3
+      },
+      {
+        "gloss": "his hand",
+        "position": 4
+      },
+      {
+        "gloss": "and took it",
+        "position": 5
+      }
+    ],
+    "translation": "[And he said|0], “[Lift|1] {[it|1]} [up|1] [for yourself|2].” [And he stretched out|3] [his hand|4] [and took it|5]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -26,7 +55,7 @@
           "existing": "rwm",
           "word": 0
         },
-        "gloss": "lift it",
+        "gloss": "Lift it up",
         "language": "he",
         "lemma": "רוּם",
         "morph": "HVhv2ms",
@@ -42,7 +71,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "yourself",
+        "gloss": "for yourself",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2fs",
@@ -58,7 +87,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "and he stretched out",
+        "gloss": "And he stretched out",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HC/Vqw3ms",
@@ -74,7 +103,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand his",
+        "gloss": "his hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp3ms",
@@ -90,7 +119,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and he took it",
+        "gloss": "and took it",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqw3ms/Sp3ms",

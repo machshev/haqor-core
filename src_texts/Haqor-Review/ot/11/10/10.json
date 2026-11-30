@@ -1,6 +1,99 @@
 {
   "book": 11,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Know",
+        "position": 0
+      },
+      {
+        "gloss": "then",
+        "position": 1
+      },
+      {
+        "gloss": "that",
+        "position": 2
+      },
+      {
+        "gloss": "nothing",
+        "position": 3
+      },
+      {
+        "gloss": "has fallen",
+        "position": 4
+      },
+      {
+        "gloss": "from the word of",
+        "position": 5
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 6
+      },
+      {
+        "gloss": "to the ground",
+        "position": 7
+      },
+      {
+        "gloss": "that",
+        "position": 8
+      },
+      {
+        "gloss": "spoke",
+        "position": 9
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 10
+      },
+      {
+        "gloss": "about",
+        "position": 11
+      },
+      {
+        "gloss": "the house of",
+        "position": 12
+      },
+      {
+        "gloss": "Ahab",
+        "position": 13
+      },
+      {
+        "gloss": "For Yahweh",
+        "position": 14
+      },
+      {
+        "gloss": "has done",
+        "position": 15
+      },
+      {
+        "gloss": "object",
+        "position": 16
+      },
+      {
+        "gloss": "what",
+        "position": 17
+      },
+      {
+        "gloss": "he spoke",
+        "position": 18
+      },
+      {
+        "gloss": "by the hand of",
+        "position": 19
+      },
+      {
+        "gloss": "his servant",
+        "position": 20
+      },
+      {
+        "gloss": "Elijah",
+        "position": 21
+      }
+    ],
+    "translation": "[Know|0] [then|1] [that|2] [nothing|3] [from the word of|5] [Yahweh|6] [that|8] [Yahweh|10] [spoke|9] [about|11] [the house of|12] [Ahab|13] [has fallen|4] [to the ground|7]. [For Yahweh|14] [has done|15] {([object|16])} [what|17] [he spoke|18] [by the hand of|19] [his servant|20] [Elijah|21].”"
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "know",
+        "gloss": "Know",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVqv2mp",
@@ -58,7 +151,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "nothing",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -74,7 +167,7 @@
           "existing": "npl",
           "word": 0
         },
-        "gloss": "it will fall",
+        "gloss": "has fallen",
         "language": "he",
         "lemma": "נָפַל",
         "morph": "HVqi3ms",
@@ -90,7 +183,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "any of the word of",
+        "gloss": "from the word of",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HR/Ncmsc",
@@ -122,7 +215,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "the ground towards",
+        "gloss": "to the ground",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HNcbsa/Sd",
@@ -138,7 +231,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -154,7 +247,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "he has spoken",
+        "gloss": "spoke",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpp3ms",
@@ -186,7 +279,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "about",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -234,7 +327,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "and Yahweh",
+        "gloss": "For Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HC/Np",
@@ -250,7 +343,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "he has done",
+        "gloss": "has done",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp3ms",
@@ -266,7 +359,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -282,7 +375,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that which",
+        "gloss": "what",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -330,7 +423,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "servant his",
+        "gloss": "his servant",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmsc/Sp3ms",

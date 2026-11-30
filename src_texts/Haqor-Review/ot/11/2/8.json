@@ -1,6 +1,67 @@
 {
   "book": 11,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And took",
+        "position": 0
+      },
+      {
+        "gloss": "Elijah",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "his cloak",
+        "position": 3
+      },
+      {
+        "gloss": "and rolled it up",
+        "position": 4
+      },
+      {
+        "gloss": "and he struck",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "the waters",
+        "position": 7
+      },
+      {
+        "gloss": "and they were divided",
+        "position": 8
+      },
+      {
+        "gloss": "here",
+        "position": 9
+      },
+      {
+        "gloss": "and here",
+        "position": 10
+      },
+      {
+        "gloss": "And crossed over",
+        "position": 11
+      },
+      {
+        "gloss": "the two of them",
+        "position": 12
+      },
+      {
+        "gloss": "on dry ground",
+        "position": 13
+      }
+    ],
+    "translation": "[And|0] [Elijah|1] [took|0] {([object|2])} [his cloak|3] [and rolled|4] {[it|4]} [up|4], [and he struck|5] {([object|6])} [the waters|7], [and they were divided|8], [here|9] [and here|10]. [And|11] [the two of them|12] [crossed over|11] [on dry ground|13]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and he took",
+        "gloss": "And took",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqw3ms",
@@ -42,7 +103,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +119,7 @@
           "existing": "2dr",
           "word": 3
         },
-        "gloss": "cloak his",
+        "gloss": "his cloak",
         "language": "he",
         "lemma": "אַדֶּרֶת",
         "morph": "HNcfsc/Sp3ms",
@@ -76,7 +137,7 @@
           },
           "word": 0
         },
-        "gloss": "and he folded it up",
+        "gloss": "and rolled it up",
         "language": "he",
         "lemma": "גָּלַם",
         "morph": "HC/Vqw3ms",
@@ -108,7 +169,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -156,7 +217,7 @@
           "existing": "hnh",
           "word": 2
         },
-        "gloss": "hither",
+        "gloss": "here",
         "language": "he",
         "lemma": "הֵנָּה",
         "morph": "HD",
@@ -172,7 +233,7 @@
           "existing": "hnh",
           "word": 2
         },
-        "gloss": "and hither",
+        "gloss": "and here",
         "language": "he",
         "lemma": "הֵנָּה",
         "morph": "HC/D",
@@ -188,7 +249,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "and they passed over",
+        "gloss": "And crossed over",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HC/Vqw3mp",
@@ -220,7 +281,7 @@
           "existing": "7rb",
           "word": 5
         },
-        "gloss": "on the dry ground",
+        "gloss": "on dry ground",
         "language": "he",
         "lemma": "חָרָבָה",
         "morph": "HRd/Ncfsa",

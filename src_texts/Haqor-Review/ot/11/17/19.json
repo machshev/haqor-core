@@ -1,6 +1,63 @@
 {
   "book": 11,
   "chapter": 17,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Even",
+        "position": 0
+      },
+      {
+        "gloss": "Judah",
+        "position": 1
+      },
+      {
+        "gloss": "not",
+        "position": 2
+      },
+      {
+        "gloss": "did keep",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "the commandments of",
+        "position": 5
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 6
+      },
+      {
+        "gloss": "their God",
+        "position": 7
+      },
+      {
+        "gloss": "And they walked",
+        "position": 8
+      },
+      {
+        "gloss": "in the statutes of",
+        "position": 9
+      },
+      {
+        "gloss": "Israel",
+        "position": 10
+      },
+      {
+        "gloss": "that",
+        "position": 11
+      },
+      {
+        "gloss": "they did",
+        "position": 12
+      }
+    ],
+    "translation": "[Even|0] [Judah|1] [did|3] [not|2] [keep|3] {([object|4])} [the commandments of|5] [Yahweh|6] [their God|7]. [And they walked|8] [in the statutes of|9] [Israel|10] [that|11] [they did|12]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "gmm",
           "word": 0
         },
-        "gloss": "also",
+        "gloss": "Even",
         "language": "he",
         "lemma": "גַּם",
         "morph": "HTa",
@@ -58,7 +115,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "it kept",
+        "gloss": "did keep",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HVqp3ms",
@@ -74,7 +131,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +179,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God their",
+        "gloss": "their God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp3mp",
@@ -138,7 +195,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "and they walked",
+        "gloss": "And they walked",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HC/Vqw3mp",
@@ -154,7 +211,7 @@
           "existing": "7qq",
           "word": 1
         },
-        "gloss": "in the customs of",
+        "gloss": "in the statutes of",
         "language": "he",
         "lemma": "חֻקָּה",
         "morph": "HR/Ncbpc",
@@ -186,7 +243,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -202,7 +259,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "they had done",
+        "gloss": "they did",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp3cp",

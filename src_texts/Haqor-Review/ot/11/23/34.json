@@ -1,6 +1,95 @@
 {
   "book": 11,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And made reign",
+        "position": 0
+      },
+      {
+        "gloss": "Pharaoh",
+        "position": 1
+      },
+      {
+        "gloss": "Neco",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "Eliakim",
+        "position": 4
+      },
+      {
+        "gloss": "the son of",
+        "position": 5
+      },
+      {
+        "gloss": "Josiah",
+        "position": 6
+      },
+      {
+        "gloss": "in place of",
+        "position": 7
+      },
+      {
+        "gloss": "Josiah",
+        "position": 8
+      },
+      {
+        "gloss": "his father",
+        "position": 9
+      },
+      {
+        "gloss": "and he changed",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "his name",
+        "position": 12
+      },
+      {
+        "gloss": "to Jehoiakim",
+        "position": 13
+      },
+      {
+        "gloss": "But",
+        "position": 14
+      },
+      {
+        "gloss": "Jehoahaz",
+        "position": 15
+      },
+      {
+        "gloss": "he took",
+        "position": 16
+      },
+      {
+        "gloss": "and he came",
+        "position": 17
+      },
+      {
+        "gloss": "to Egypt",
+        "position": 18
+      },
+      {
+        "gloss": "and he died",
+        "position": 19
+      },
+      {
+        "gloss": "there",
+        "position": 20
+      }
+    ],
+    "translation": "[And|0] [Pharaoh|1] [Neco|2] [made|0] {([object|3])} [Eliakim|4], [the son of|5] [Josiah|6], [reign|0] [in place of|7] [Josiah|8] [his father|9], [and he changed|10] {([object|11])} [his name|12] {[to|13]} [Jehoiakim|13]. [But|14] [he took|16] [Jehoahaz|15], [and he came|17] {[to|18]} [Egypt|18], [and he died|19] [there|20]."
+  },
   "source": "ot",
   "verse": 34,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "mlk",
           "word": 1
         },
-        "gloss": "and he made king",
+        "gloss": "And made reign",
         "language": "he",
         "lemma": "מָלַךְ",
         "morph": "HC/Vhw3ms",
@@ -47,7 +136,7 @@
           },
           "word": 0
         },
-        "gloss": "Necho",
+        "gloss": "Neco",
         "language": "he",
         "lemma": "פַּרְעֹה נְכֹה",
         "morph": "HNp",
@@ -64,7 +153,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -162,7 +251,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father his",
+        "gloss": "his father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp3ms",
@@ -194,7 +283,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -210,7 +299,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "name his",
+        "gloss": "his name",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HNcmsc/Sp3ms",
@@ -228,7 +317,7 @@
           },
           "word": 0
         },
-        "gloss": "Jehoiakim",
+        "gloss": "to Jehoiakim",
         "language": "he",
         "lemma": "יְהוֹיָקִים",
         "morph": "HNp",
@@ -244,7 +333,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "But",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -308,7 +397,7 @@
           "existing": "m9r",
           "word": 0
         },
-        "gloss": "Egypt",
+        "gloss": "to Egypt",
         "language": "he",
         "lemma": "מִצְרַיִם",
         "morph": "HNp",

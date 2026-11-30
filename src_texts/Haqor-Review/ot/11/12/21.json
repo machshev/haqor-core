@@ -1,6 +1,55 @@
 {
   "book": 11,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And arose",
+        "position": 0
+      },
+      {
+        "gloss": "his servants",
+        "position": 1
+      },
+      {
+        "gloss": "and they conspired",
+        "position": 2
+      },
+      {
+        "gloss": "a conspiracy",
+        "position": 3
+      },
+      {
+        "gloss": "and they struck",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "Joash",
+        "position": 6
+      },
+      {
+        "gloss": "in Beth",
+        "position": 7
+      },
+      {
+        "gloss": "Millo",
+        "position": 8
+      },
+      {
+        "gloss": "on the descent",
+        "position": 9
+      },
+      {
+        "gloss": "to Silla",
+        "position": 10
+      }
+    ],
+    "translation": "[And|0] [his servants|1] [arose|0], [and they conspired|2] [a conspiracy|3], [and they struck|4] {([object|5])} [Joash|6] {[in|7]} [Beth|7]-[Millo|8], [on the descent|9] {[to|10]} [Silla|10]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "qwm",
           "word": 0
         },
-        "gloss": "and they arose",
+        "gloss": "And arose",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HC/Vqw3mp",
@@ -26,7 +75,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "servants his",
+        "gloss": "his servants",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmpc/Sp3ms",
@@ -74,7 +123,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "and they struck down",
+        "gloss": "and they struck",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HC/Vhw3mp",
@@ -90,7 +139,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +171,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "Beth-",
+        "gloss": "in Beth",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc",
@@ -154,7 +203,7 @@
           "existing": "yrd",
           "word": 0
         },
-        "gloss": "which goes down",
+        "gloss": "on the descent",
         "language": "he",
         "lemma": "יָרַד",
         "morph": "HTd/Vqrmsa",
@@ -172,7 +221,7 @@
           },
           "word": 0
         },
-        "gloss": "Silla",
+        "gloss": "to Silla",
         "language": "he",
         "lemma": "סִלָּא",
         "morph": "HNp",

@@ -1,6 +1,111 @@
 {
   "book": 11,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And brought forth",
+        "position": 0
+      },
+      {
+        "gloss": "Menahem",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the silver",
+        "position": 3
+      },
+      {
+        "gloss": "over",
+        "position": 4
+      },
+      {
+        "gloss": "Israel",
+        "position": 5
+      },
+      {
+        "gloss": "over",
+        "position": 6
+      },
+      {
+        "gloss": "all of",
+        "position": 7
+      },
+      {
+        "gloss": "the mighty of",
+        "position": 8
+      },
+      {
+        "gloss": "valor",
+        "position": 9
+      },
+      {
+        "gloss": "to give",
+        "position": 10
+      },
+      {
+        "gloss": "to the king of",
+        "position": 11
+      },
+      {
+        "gloss": "Assyria",
+        "position": 12
+      },
+      {
+        "gloss": "50",
+        "position": 13
+      },
+      {
+        "gloss": "shekels",
+        "position": 14
+      },
+      {
+        "gloss": "silver",
+        "position": 15
+      },
+      {
+        "gloss": "to man",
+        "position": 16
+      },
+      {
+        "gloss": "one",
+        "position": 17
+      },
+      {
+        "gloss": "And returned",
+        "position": 18
+      },
+      {
+        "gloss": "the king of",
+        "position": 19
+      },
+      {
+        "gloss": "Assyria",
+        "position": 20
+      },
+      {
+        "gloss": "and not",
+        "position": 21
+      },
+      {
+        "gloss": "he did stay",
+        "position": 22
+      },
+      {
+        "gloss": "there",
+        "position": 23
+      },
+      {
+        "gloss": "in the land",
+        "position": 24
+      }
+    ],
+    "translation": "[And|0] [Menahem|1] [brought forth|0] {([object|2])} [the silver|3] [over|4] [Israel|5], [over|6] [all of|7] [the mighty of|8] [valor|9], [to give|10] [to the king of|11] [Assyria|12], [50|13] [silver|15] [shekels|14] [to|16] [one|17] [man|16]. [And|18] [the king of|19] [Assyria|20] [returned|18], [and|21] [he did|22] [not|21] [stay|22] [there|23] [in the land|24]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +115,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "and he brought out",
+        "gloss": "And brought forth",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HC/Vhw3ms",
@@ -42,7 +147,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +179,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "over",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -106,7 +211,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "over",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -122,7 +227,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -138,7 +243,7 @@
           "existing": "gbr",
           "word": 0
         },
-        "gloss": "the mighty men of",
+        "gloss": "the mighty of",
         "language": "he",
         "lemma": "גִּבּוֹר",
         "morph": "HAampc",
@@ -154,7 +259,7 @@
           "existing": "7wl",
           "word": 0
         },
-        "gloss": "wealth",
+        "gloss": "valor",
         "language": "he",
         "lemma": "חַיִל",
         "morph": "HTd/Ncmsa",
@@ -170,7 +275,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "to give it",
+        "gloss": "to give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HR/Vqc",
@@ -219,7 +324,7 @@
           "existing": "7mx",
           "word": 1
         },
-        "gloss": "fifty",
+        "gloss": "50",
         "language": "he",
         "lemma": "חֲמִשִּׁים",
         "morph": "HAcbpa",
@@ -267,7 +372,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "to a man",
+        "gloss": "to man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HR/Ncmsa",
@@ -299,7 +404,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "and he returned",
+        "gloss": "And returned",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HC/Vqw3ms",
@@ -364,7 +469,7 @@
           "existing": "3md",
           "word": 0
         },
-        "gloss": "he remained",
+        "gloss": "he did stay",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HVqp3ms",

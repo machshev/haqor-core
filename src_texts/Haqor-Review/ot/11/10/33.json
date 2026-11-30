@@ -1,6 +1,83 @@
 {
   "book": 11,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "from",
+        "position": 0
+      },
+      {
+        "gloss": "the Jordan",
+        "position": 1
+      },
+      {
+        "gloss": "from the rising of",
+        "position": 2
+      },
+      {
+        "gloss": "the sun",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "all of",
+        "position": 5
+      },
+      {
+        "gloss": "the land of",
+        "position": 6
+      },
+      {
+        "gloss": "Gilead",
+        "position": 7
+      },
+      {
+        "gloss": "the Gadite",
+        "position": 8
+      },
+      {
+        "gloss": "and the Reubenite",
+        "position": 9
+      },
+      {
+        "gloss": "and the Manassite",
+        "position": 10
+      },
+      {
+        "gloss": "from Aroer",
+        "position": 11
+      },
+      {
+        "gloss": "which",
+        "position": 12
+      },
+      {
+        "gloss": "is near",
+        "position": 13
+      },
+      {
+        "gloss": "the valley of",
+        "position": 14
+      },
+      {
+        "gloss": "Arnon",
+        "position": 15
+      },
+      {
+        "gloss": "and Gilead",
+        "position": 16
+      },
+      {
+        "gloss": "and Bashan",
+        "position": 17
+      }
+    ],
+    "translation": "[from|0] [the Jordan|1] [from the rising of|2] [the sun|3], {([object|4])} [all of|5] [the land of|6] [Gilead|7], [the Gadite|8] [and the Reubenite|9] [and the Manassite|10], [from Aroer|11], [which|12] {[is|13]} [near|13] [the valley of|14] [Arnon|15], [and Gilead|16] [and Bashan|17]."
+  },
   "source": "ot",
   "verse": 33,
   "words": [
@@ -42,7 +119,7 @@
           "existing": "zr7",
           "word": 0
         },
-        "gloss": "the rising of",
+        "gloss": "from the rising of",
         "language": "he",
         "lemma": "מִזְרָח",
         "morph": "HNcmsc",
@@ -74,7 +151,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +167,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -138,7 +215,7 @@
           "existing": "gdd",
           "word": 7
         },
-        "gloss": "the Gadites",
+        "gloss": "the Gadite",
         "language": "he",
         "lemma": "גָּדִי",
         "morph": "HTd/Ngmsa",
@@ -154,7 +231,7 @@
           "existing": "r2h",
           "word": 10
         },
-        "gloss": "and the Reubenites",
+        "gloss": "and the Reubenite",
         "language": "he",
         "lemma": "רְאוּבֵנִי",
         "morph": "HC/Td/Ngmsa",
@@ -172,7 +249,7 @@
           },
           "word": 7
         },
-        "gloss": "and the Manassites",
+        "gloss": "and the Manassite",
         "language": "he",
         "lemma": "מְנַשִּׁי",
         "morph": "HC/Td/Ngmsa",
@@ -221,7 +298,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "is at",
+        "gloss": "is near",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -237,7 +314,7 @@
           "existing": "n7l",
           "word": 1
         },
-        "gloss": "the wadi of",
+        "gloss": "the valley of",
         "language": "he",
         "lemma": "נַחַל",
         "morph": "HNcmsc",

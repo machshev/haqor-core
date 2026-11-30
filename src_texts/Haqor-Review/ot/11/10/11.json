@@ -1,6 +1,79 @@
 {
   "book": 11,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And struck",
+        "position": 0
+      },
+      {
+        "gloss": "Jehu",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "everyone",
+        "position": 3
+      },
+      {
+        "gloss": "remaining",
+        "position": 4
+      },
+      {
+        "gloss": "to the house of",
+        "position": 5
+      },
+      {
+        "gloss": "Ahab",
+        "position": 6
+      },
+      {
+        "gloss": "in Jezreel",
+        "position": 7
+      },
+      {
+        "gloss": "and all of",
+        "position": 8
+      },
+      {
+        "gloss": "his great ones",
+        "position": 9
+      },
+      {
+        "gloss": "and his acquaintances",
+        "position": 10
+      },
+      {
+        "gloss": "and his priests",
+        "position": 11
+      },
+      {
+        "gloss": "until",
+        "position": 12
+      },
+      {
+        "gloss": "no",
+        "position": 13
+      },
+      {
+        "gloss": "he left",
+        "position": 14
+      },
+      {
+        "gloss": "to him",
+        "position": 15
+      },
+      {
+        "gloss": "survivor",
+        "position": 16
+      }
+    ],
+    "translation": "[And|0] [Jehu|1] [struck|0] {([object|2])} [everyone|3] [remaining|4] [to the house of|5] [Ahab|6] [in Jezreel|7] [and all of|8] [his great|9] {[ones|9]} [and his acquaintances|10] [and his priests|11], [until|12] [he left|14] [to him|15] [no|13] [survivor|16]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "and he struck down",
+        "gloss": "And struck",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HC/Vhw3ms",
@@ -42,7 +115,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +131,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "everyone",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -74,7 +147,7 @@
           "existing": "x2r",
           "word": 0
         },
-        "gloss": "those who remained",
+        "gloss": "remaining",
         "language": "he",
         "lemma": "שָׁאַר",
         "morph": "HTd/VNrmpa",
@@ -90,7 +163,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "of the house of",
+        "gloss": "to the house of",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HR/Ncmsc",
@@ -138,7 +211,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "and all",
+        "gloss": "and all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/Ncmsc",
@@ -154,7 +227,7 @@
           "existing": "gdl",
           "word": 0
         },
-        "gloss": "great men his",
+        "gloss": "his great ones",
         "language": "he",
         "lemma": "גָּדוֹל",
         "morph": "HAampc/Sp3ms",
@@ -170,7 +243,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "and acquaintances his",
+        "gloss": "and his acquaintances",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HC/VPsmpc/Sp3ms",
@@ -186,7 +259,7 @@
           "existing": "khn",
           "word": 0
         },
-        "gloss": "and priests his",
+        "gloss": "and his priests",
         "language": "he",
         "lemma": "כֹּהֵן",
         "morph": "HC/Ncmpc/Sp3ms",
@@ -218,7 +291,7 @@
           "existing": "blh",
           "word": 3
         },
-        "gloss": "not",
+        "gloss": "no",
         "language": "he",
         "lemma": "בִּלְתִּי",
         "morph": "HC",
@@ -234,7 +307,7 @@
           "existing": "x2r",
           "word": 0
         },
-        "gloss": "he had left",
+        "gloss": "he left",
         "language": "he",
         "lemma": "שָׁאַר",
         "morph": "HVhp3ms",
@@ -266,7 +339,7 @@
           "existing": "crd",
           "word": 1
         },
-        "gloss": "a survivor",
+        "gloss": "survivor",
         "language": "he",
         "lemma": "שָׂרִיד",
         "morph": "HNcmsa",

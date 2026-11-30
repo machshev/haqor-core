@@ -1,6 +1,99 @@
 {
   "book": 11,
   "chapter": 17,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For are",
+        "position": 0
+      },
+      {
+        "gloss": "nations",
+        "position": 1
+      },
+      {
+        "gloss": "these",
+        "position": 2
+      },
+      {
+        "gloss": "fearing",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 5
+      },
+      {
+        "gloss": "but",
+        "position": 6
+      },
+      {
+        "gloss": "their idols",
+        "position": 7
+      },
+      {
+        "gloss": "they",
+        "position": 8
+      },
+      {
+        "gloss": "are serving",
+        "position": 9
+      },
+      {
+        "gloss": "Both",
+        "position": 10
+      },
+      {
+        "gloss": "their sons",
+        "position": 11
+      },
+      {
+        "gloss": "and the sons of",
+        "position": 12
+      },
+      {
+        "gloss": "their sons",
+        "position": 13
+      },
+      {
+        "gloss": "just as",
+        "position": 14
+      },
+      {
+        "gloss": "acted",
+        "position": 15
+      },
+      {
+        "gloss": "their fathers",
+        "position": 16
+      },
+      {
+        "gloss": "they",
+        "position": 17
+      },
+      {
+        "gloss": "are acting",
+        "position": 18
+      },
+      {
+        "gloss": "to",
+        "position": 19
+      },
+      {
+        "gloss": "day",
+        "position": 20
+      },
+      {
+        "gloss": "this",
+        "position": 21
+      }
+    ],
+    "translation": "[For|0] [these|2] [nations|1] [are|0] [fearing|3] {([object|4])} [Yahweh|5], [but|6] [they|8] [are serving|9] [their idols|7]. [Both|10] [their sons|11] [and the sons of|12] [their sons|13], [just as|14] [their fathers|16] [acted|15], [they|17] [are acting|18] [to|19] [this|21] [day|20]."
+  },
   "source": "ot",
   "verse": 41,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and they were",
+        "gloss": "For are",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3mp",
@@ -26,7 +119,7 @@
           "existing": "gwh",
           "word": 0
         },
-        "gloss": "the nations",
+        "gloss": "nations",
         "language": "he",
         "lemma": "גּוֹי",
         "morph": "HTd/Ncmpa",
@@ -74,7 +167,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +199,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "but",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -122,7 +215,7 @@
           "existing": "psl",
           "word": 0
         },
-        "gloss": "idols their",
+        "gloss": "their idols",
         "language": "he",
         "lemma": "פָּסִיל",
         "morph": "HNcmpc/Sp3mp",
@@ -138,7 +231,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "they were",
+        "gloss": "they",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3cp",
@@ -154,7 +247,7 @@
           "existing": "3bd",
           "word": 1
         },
-        "gloss": "serving",
+        "gloss": "are serving",
         "language": "he",
         "lemma": "עָבַד",
         "morph": "HVqrmpa",
@@ -170,7 +263,7 @@
           "existing": "gmm",
           "word": 0
         },
-        "gloss": "also",
+        "gloss": "Both",
         "language": "he",
         "lemma": "גַּם",
         "morph": "HTa",
@@ -186,7 +279,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "children their",
+        "gloss": "their sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc/Sp3mp",
@@ -202,7 +295,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "and the children of",
+        "gloss": "and the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HC/Ncmpc",
@@ -218,7 +311,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "children their",
+        "gloss": "their sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc/Sp3mp",
@@ -250,7 +343,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "they did",
+        "gloss": "acted",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp3cp",
@@ -266,7 +359,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "fathers their",
+        "gloss": "their fathers",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmpc/Sp3mp",
@@ -298,7 +391,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "are doing",
+        "gloss": "are acting",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqrmpa",
@@ -314,7 +407,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "until",
+        "gloss": "to",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -330,7 +423,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "the day",
+        "gloss": "day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmsa",

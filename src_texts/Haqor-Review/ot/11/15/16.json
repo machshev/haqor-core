@@ -1,6 +1,91 @@
 {
   "book": 11,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "struck",
+        "position": 1
+      },
+      {
+        "gloss": "Menahem",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "Tiphsah",
+        "position": 4
+      },
+      {
+        "gloss": "and",
+        "position": 5
+      },
+      {
+        "gloss": "all",
+        "position": 6
+      },
+      {
+        "gloss": "who",
+        "position": 7
+      },
+      {
+        "gloss": "were in it",
+        "position": 8
+      },
+      {
+        "gloss": "and",
+        "position": 9
+      },
+      {
+        "gloss": "its borders",
+        "position": 10
+      },
+      {
+        "gloss": "from Tirzah",
+        "position": 11
+      },
+      {
+        "gloss": "because",
+        "position": 12
+      },
+      {
+        "gloss": "not",
+        "position": 13
+      },
+      {
+        "gloss": "one did open",
+        "position": 14
+      },
+      {
+        "gloss": "And he struck them",
+        "position": 15
+      },
+      {
+        "gloss": "object",
+        "position": 16
+      },
+      {
+        "gloss": "all of",
+        "position": 17
+      },
+      {
+        "gloss": "its pregnant women",
+        "position": 18
+      },
+      {
+        "gloss": "he ripped open",
+        "position": 19
+      }
+    ],
+    "translation": "[Then|0] [Menahem|2] [struck|1] {([object|3])} [Tiphsah|4] [and|5] [all|6] [who|7] {[were|8]} [in it|8] [and|9] [its borders|10], [from Tirzah|11], [because|12] [one did|14] [not|13] [open|14]. [And he struck|15] {[them|15]}, {([object|16])} [all of|17] [its pregnant women|18] [he ripped open|19]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "2z",
           "word": 0
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "he",
         "lemma": "אָז",
         "morph": "HD",
@@ -26,7 +111,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "he struck",
+        "gloss": "struck",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HVhi3ms",
@@ -58,7 +143,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +175,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -122,7 +207,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "those who",
+        "gloss": "who",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -154,7 +239,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -170,7 +255,7 @@
           "existing": "gbl",
           "word": 0
         },
-        "gloss": "territories its",
+        "gloss": "its borders",
         "language": "he",
         "lemma": "גְּבוּל",
         "morph": "HNcmpc/Sp3fs",
@@ -202,7 +287,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "because",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -234,7 +319,7 @@
           "existing": "pt7",
           "word": 0
         },
-        "gloss": "it opened",
+        "gloss": "one did open",
         "language": "he",
         "lemma": "פָּתַח",
         "morph": "HVqp3ms",
@@ -250,7 +335,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "and he struck it",
+        "gloss": "And he struck them",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HC/Vhw3ms",
@@ -266,7 +351,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -282,7 +367,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -298,7 +383,7 @@
           "existing": "hrh",
           "word": 1
         },
-        "gloss": "pregnant women its",
+        "gloss": "its pregnant women",
         "language": "he",
         "lemma": "הָרָה",
         "morph": "HTd/Aafpc/Sp3fs",

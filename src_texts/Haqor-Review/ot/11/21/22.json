@@ -1,6 +1,47 @@
 {
   "book": 11,
   "chapter": 21,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he abandoned",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "the God of",
+        "position": 3
+      },
+      {
+        "gloss": "his fathers",
+        "position": 4
+      },
+      {
+        "gloss": "and not",
+        "position": 5
+      },
+      {
+        "gloss": "he did walk",
+        "position": 6
+      },
+      {
+        "gloss": "in the way of",
+        "position": 7
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 8
+      }
+    ],
+    "translation": "[And he abandoned|0] {([object|1])} [Yahweh|2], [the God of|3] [his fathers|4], [and|5] [he did|6] [not|5] [walk|6] [in the way of|7] [Yahweh|8]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "3zb",
           "word": 0
         },
-        "gloss": "and he forsook",
+        "gloss": "And he abandoned",
         "language": "he",
         "lemma": "עָזַב",
         "morph": "HC/Vqw3ms",
@@ -26,7 +67,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +115,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "ancestors his",
+        "gloss": "his fathers",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmpc/Sp3ms",
@@ -106,7 +147,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "he walked",
+        "gloss": "he did walk",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqp3ms",

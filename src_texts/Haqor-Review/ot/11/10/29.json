@@ -1,6 +1,91 @@
 {
   "book": 11,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Only",
+        "position": 0
+      },
+      {
+        "gloss": "the sins of",
+        "position": 1
+      },
+      {
+        "gloss": "Jeroboam",
+        "position": 2
+      },
+      {
+        "gloss": "the son of",
+        "position": 3
+      },
+      {
+        "gloss": "Nebat",
+        "position": 4
+      },
+      {
+        "gloss": "who",
+        "position": 5
+      },
+      {
+        "gloss": "caused to sin",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "Israel",
+        "position": 8
+      },
+      {
+        "gloss": "not",
+        "position": 9
+      },
+      {
+        "gloss": "did turn away",
+        "position": 10
+      },
+      {
+        "gloss": "Jehu",
+        "position": 11
+      },
+      {
+        "gloss": "from after them",
+        "position": 12
+      },
+      {
+        "gloss": "the calves of",
+        "position": 13
+      },
+      {
+        "gloss": "gold",
+        "position": 14
+      },
+      {
+        "gloss": "that",
+        "position": 15
+      },
+      {
+        "gloss": "were in Beth",
+        "position": 16
+      },
+      {
+        "gloss": "el",
+        "position": 17
+      },
+      {
+        "gloss": "and that",
+        "position": 18
+      },
+      {
+        "gloss": "were in Dan",
+        "position": 19
+      }
+    ],
+    "translation": "[Only|0] [the sins of|1] [Jeroboam|2], [the son of|3] [Nebat|4], [who|5] [caused|6] {([object|7])} [Israel|8] [to sin|6], [Jehu|11] [did|10] [not|9] [turn away|10] [from after them|12], [the calves of|13] [gold|14] [that|15] {[were in|16]} [Beth|16]-[el|17] [and that|18] {[were|19]} [in Dan|19]."
+  },
   "source": "ot",
   "verse": 29,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "rqq",
           "word": 0
         },
-        "gloss": "only",
+        "gloss": "Only",
         "language": "he",
         "lemma": "רַק",
         "morph": "HTa",
@@ -90,7 +175,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "who",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -106,7 +191,7 @@
           "existing": "762",
           "word": 1
         },
-        "gloss": "he caused to sin",
+        "gloss": "caused to sin",
         "language": "he",
         "lemma": "חָטָא",
         "morph": "HVhp3ms",
@@ -122,7 +207,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -170,7 +255,7 @@
           "existing": "swr",
           "word": 0
         },
-        "gloss": "he turned aside",
+        "gloss": "did turn away",
         "language": "he",
         "lemma": "סוּר",
         "morph": "HVqp3ms",
@@ -250,7 +335,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -266,7 +351,7 @@
           "existing": "bbeeyt-2eel",
           "word": 0
         },
-        "gloss": "were Beth-",
+        "gloss": "were in Beth",
         "language": "he",
         "lemma": "בֵּית אֵל",
         "morph": "HNp",
@@ -282,7 +367,7 @@
           "existing": "bbeeyt-2eel",
           "word": 0
         },
-        "gloss": "-el",
+        "gloss": "el",
         "language": "he",
         "lemma": "בֵּית אֵל",
         "morph": "HNp",
@@ -298,7 +383,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "and which",
+        "gloss": "and that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HC/Tr",

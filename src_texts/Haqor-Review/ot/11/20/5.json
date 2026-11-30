@@ -1,6 +1,115 @@
 {
   "book": 11,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Return",
+        "position": 0
+      },
+      {
+        "gloss": "and you shall say",
+        "position": 1
+      },
+      {
+        "gloss": "to",
+        "position": 2
+      },
+      {
+        "gloss": "Hezekiah",
+        "position": 3
+      },
+      {
+        "gloss": "the leader of",
+        "position": 4
+      },
+      {
+        "gloss": "my people",
+        "position": 5
+      },
+      {
+        "gloss": "Thus",
+        "position": 6
+      },
+      {
+        "gloss": "says",
+        "position": 7
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 8
+      },
+      {
+        "gloss": "the God of",
+        "position": 9
+      },
+      {
+        "gloss": "David",
+        "position": 10
+      },
+      {
+        "gloss": "your father",
+        "position": 11
+      },
+      {
+        "gloss": "I have heard",
+        "position": 12
+      },
+      {
+        "gloss": "object",
+        "position": 13
+      },
+      {
+        "gloss": "your prayer",
+        "position": 14
+      },
+      {
+        "gloss": "I have seen",
+        "position": 15
+      },
+      {
+        "gloss": "object",
+        "position": 16
+      },
+      {
+        "gloss": "your weeping",
+        "position": 17
+      },
+      {
+        "gloss": "Behold me",
+        "position": 18
+      },
+      {
+        "gloss": "healing",
+        "position": 19
+      },
+      {
+        "gloss": "you",
+        "position": 20
+      },
+      {
+        "gloss": "On the day",
+        "position": 21
+      },
+      {
+        "gloss": "third",
+        "position": 22
+      },
+      {
+        "gloss": "you will go up",
+        "position": 23
+      },
+      {
+        "gloss": "to the house of",
+        "position": 24
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 25
+      }
+    ],
+    "translation": "“[Return|0], [and you shall say|1] [to|2] [Hezekiah|3], [the leader of|4] [my people|5], ‘[Thus|6] [says|7] [Yahweh|8], [the God of|9] [David|10] [your father|11], “[I have heard|12] {([object|13])} [your prayer|14]. [I have seen|15] {([object|16])} [your weeping|17]. [Behold me|18], [healing|19] [you|20]. [On the|21] [third|22] [day|21], [you will go up|23] {[to|24]} [the house of|24] [Yahweh|25]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +119,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "go back",
+        "gloss": "Return",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HVqv2ms",
@@ -26,7 +135,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and you will say",
+        "gloss": "and you shall say",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqq2ms",
@@ -74,7 +183,7 @@
           "existing": "ngd",
           "word": 2
         },
-        "gloss": "the ruler of",
+        "gloss": "the leader of",
         "language": "he",
         "lemma": "נָגִיד",
         "morph": "HNcmsc",
@@ -90,7 +199,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people my",
+        "gloss": "my people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsc/Sp1cs",
@@ -106,7 +215,7 @@
           "existing": "kh",
           "word": 0
         },
-        "gloss": "thus",
+        "gloss": "Thus",
         "language": "he",
         "lemma": "כֹּה",
         "morph": "HD",
@@ -122,7 +231,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "he says",
+        "gloss": "says",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -186,7 +295,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "ancestor your",
+        "gloss": "your father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp2ms",
@@ -218,7 +327,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -234,7 +343,7 @@
           "existing": "pll",
           "word": 1
         },
-        "gloss": "prayer your",
+        "gloss": "your prayer",
         "language": "he",
         "lemma": "תְּפִלָּה",
         "morph": "HNcfsc/Sp2ms",
@@ -266,7 +375,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -282,7 +391,7 @@
           "existing": "dm3",
           "word": 0
         },
-        "gloss": "tears your",
+        "gloss": "your weeping",
         "language": "he",
         "lemma": "דִּמְעָה",
         "morph": "HNcfsc/Sp2ms",
@@ -298,7 +407,7 @@
           "existing": "hnh",
           "word": 1
         },
-        "gloss": "here I",
+        "gloss": "Behold me",
         "language": "he",
         "lemma": "הֵן",
         "morph": "HTm/Sp1cs",
@@ -314,7 +423,7 @@
           "existing": "rp2",
           "word": 0
         },
-        "gloss": "am about to heal",
+        "gloss": "healing",
         "language": "he",
         "lemma": "רָפָא",
         "morph": "HVqrmsa",
@@ -346,7 +455,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "on the day",
+        "gloss": "On the day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HRd/Ncmsa",
@@ -394,7 +503,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "the house of",
+        "gloss": "to the house of",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc",

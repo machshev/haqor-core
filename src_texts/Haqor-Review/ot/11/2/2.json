@@ -1,6 +1,107 @@
 {
   "book": 11,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And said",
+        "position": 0
+      },
+      {
+        "gloss": "Elijah",
+        "position": 1
+      },
+      {
+        "gloss": "to",
+        "position": 2
+      },
+      {
+        "gloss": "Elisha",
+        "position": 3
+      },
+      {
+        "gloss": "Stay",
+        "position": 4
+      },
+      {
+        "gloss": "please",
+        "position": 5
+      },
+      {
+        "gloss": "here",
+        "position": 6
+      },
+      {
+        "gloss": "because",
+        "position": 7
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 8
+      },
+      {
+        "gloss": "has sent me",
+        "position": 9
+      },
+      {
+        "gloss": "to",
+        "position": 10
+      },
+      {
+        "gloss": "Beth",
+        "position": 11
+      },
+      {
+        "gloss": "el",
+        "position": 12
+      },
+      {
+        "gloss": "And said",
+        "position": 13
+      },
+      {
+        "gloss": "Elisha",
+        "position": 14
+      },
+      {
+        "gloss": "As surely as lives",
+        "position": 15
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 16
+      },
+      {
+        "gloss": "and as surely as live",
+        "position": 17
+      },
+      {
+        "gloss": "you",
+        "position": 18
+      },
+      {
+        "gloss": "never",
+        "position": 19
+      },
+      {
+        "gloss": "I will leave you",
+        "position": 20
+      },
+      {
+        "gloss": "And they went down",
+        "position": 21
+      },
+      {
+        "gloss": "to Beth",
+        "position": 22
+      },
+      {
+        "gloss": "el",
+        "position": 23
+      }
+    ],
+    "translation": "[And|0] [Elijah|1] [said|0] [to|2] [Elisha|3], “[Stay|4] [here|6], [please|5], [because|7] [Yahweh|8] [has sent me|9] [to|10] [Beth|11]-[el|12].” [And|13] [Elisha|14] [said|13], “[As surely as|15] [Yahweh|16] [lives|15] [and as surely as|17] [you|18] [live|17], [I will|20] [never|19] [leave you|20].” [And they went down|21] {[to|22]} [Beth|22]-[el|23]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +111,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -74,7 +175,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "remain",
+        "gloss": "Stay",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HVqv2ms",
@@ -122,7 +223,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "because",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -154,7 +255,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "he has sent me",
+        "gloss": "has sent me",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HVqp3ms/Sp1cs",
@@ -186,7 +287,7 @@
           "existing": "bbeeyt-2eel",
           "word": 0
         },
-        "gloss": "Beth-",
+        "gloss": "Beth",
         "language": "he",
         "lemma": "בֵּית אֵל",
         "morph": "HNp",
@@ -202,7 +303,7 @@
           "existing": "bbeeyt-2eel",
           "word": 0
         },
-        "gloss": "-el",
+        "gloss": "el",
         "language": "he",
         "lemma": "בֵּית אֵל",
         "morph": "HNp",
@@ -218,7 +319,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -250,7 +351,7 @@
           "existing": "7yh",
           "word": 0
         },
-        "gloss": "by the life",
+        "gloss": "As surely as lives",
         "language": "he",
         "lemma": "חַי",
         "morph": "HAamsa",
@@ -266,7 +367,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "of Yahweh",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -282,7 +383,7 @@
           "existing": "7yh",
           "word": 0
         },
-        "gloss": "and by the life of",
+        "gloss": "and as surely as live",
         "language": "he",
         "lemma": "חַי",
         "morph": "HC/Aamsa",
@@ -298,7 +399,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "self your",
+        "gloss": "you",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsc/Sp2ms",
@@ -314,7 +415,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "never",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -346,7 +447,7 @@
           "existing": "yrd",
           "word": 0
         },
-        "gloss": "and they went down",
+        "gloss": "And they went down",
         "language": "he",
         "lemma": "יָרַד",
         "morph": "HC/Vqw3mp",
@@ -362,7 +463,7 @@
           "existing": "bbeeyt-2eel",
           "word": 0
         },
-        "gloss": "Beth-",
+        "gloss": "to Beth",
         "language": "he",
         "lemma": "בֵּית אֵל",
         "morph": "HNp",
@@ -378,7 +479,7 @@
           "existing": "bbeeyt-2eel",
           "word": 0
         },
-        "gloss": "-el",
+        "gloss": "el",
         "language": "he",
         "lemma": "בֵּית אֵל",
         "morph": "HNp",

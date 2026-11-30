@@ -1,6 +1,47 @@
 {
   "book": 11,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he turned",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "his face",
+        "position": 2
+      },
+      {
+        "gloss": "to",
+        "position": 3
+      },
+      {
+        "gloss": "the wall",
+        "position": 4
+      },
+      {
+        "gloss": "and he prayed",
+        "position": 5
+      },
+      {
+        "gloss": "to",
+        "position": 6
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 7
+      },
+      {
+        "gloss": "saying",
+        "position": 8
+      }
+    ],
+    "translation": "[And he turned|0] {([object|1])} [his face|2] [to|3] [the wall|4], [and he prayed|5] [to|6] [Yahweh|7], [saying|8],"
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "sbb",
           "word": 1
         },
-        "gloss": "and he turned around",
+        "gloss": "And he turned",
         "language": "he",
         "lemma": "סָבַב",
         "morph": "HC/Vhw3ms",
@@ -26,7 +67,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +83,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "face his",
+        "gloss": "his face",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HNcbpc/Sp3ms",

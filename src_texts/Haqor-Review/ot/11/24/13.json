@@ -1,6 +1,111 @@
 {
   "book": 11,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he brought out",
+        "position": 0
+      },
+      {
+        "gloss": "from there",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "all of",
+        "position": 3
+      },
+      {
+        "gloss": "the treasuries of",
+        "position": 4
+      },
+      {
+        "gloss": "the house of",
+        "position": 5
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 6
+      },
+      {
+        "gloss": "and the treasuries of",
+        "position": 7
+      },
+      {
+        "gloss": "the house of",
+        "position": 8
+      },
+      {
+        "gloss": "the king",
+        "position": 9
+      },
+      {
+        "gloss": "and he cut off",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "all of",
+        "position": 12
+      },
+      {
+        "gloss": "the furnishings of",
+        "position": 13
+      },
+      {
+        "gloss": "gold",
+        "position": 14
+      },
+      {
+        "gloss": "that",
+        "position": 15
+      },
+      {
+        "gloss": "had made",
+        "position": 16
+      },
+      {
+        "gloss": "Solomon",
+        "position": 17
+      },
+      {
+        "gloss": "the king of",
+        "position": 18
+      },
+      {
+        "gloss": "Israel",
+        "position": 19
+      },
+      {
+        "gloss": "for the temple of",
+        "position": 20
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 21
+      },
+      {
+        "gloss": "just as",
+        "position": 22
+      },
+      {
+        "gloss": "had spoken",
+        "position": 23
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 24
+      }
+    ],
+    "translation": "[And he brought out|0] [from there|1] {([object|2])} [all of|3] [the treasuries of|4] [the house of|5] [Yahweh|6] [and the treasuries of|7] [the house of|8] [the king|9], [and he cut off|10] {([object|11])} [all of|12] [the furnishings of|13] [gold|14] [that|15] [Solomon|17], [the king of|18] [Israel|19], [had made|16] [for the temple of|20] [Yahweh|21], [just as|22] [Yahweh|24] [had spoken|23]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +115,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "and he brought out",
+        "gloss": "And he brought out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HC/Vhw3ms",
@@ -42,7 +147,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +163,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -74,7 +179,7 @@
           "existing": "29r",
           "word": 0
         },
-        "gloss": "the treasures of",
+        "gloss": "the treasuries of",
         "language": "he",
         "lemma": "אוֹצָר",
         "morph": "HNcmpc",
@@ -122,7 +227,7 @@
           "existing": "29r",
           "word": 0
         },
-        "gloss": "and the treasures of",
+        "gloss": "and the treasuries of",
         "language": "he",
         "lemma": "אוֹצָר",
         "morph": "HC/Ncmpc",
@@ -170,7 +275,7 @@
           "existing": "q99",
           "word": 1
         },
-        "gloss": "and he cut up",
+        "gloss": "and he cut off",
         "language": "he",
         "lemma": "קָצַץ",
         "morph": "HC/Vpw3ms",
@@ -186,7 +291,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -202,7 +307,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -218,7 +323,7 @@
           "existing": "klh",
           "word": 0
         },
-        "gloss": "the articles of",
+        "gloss": "the furnishings of",
         "language": "he",
         "lemma": "כְּלִי",
         "morph": "HNcmpc",
@@ -250,7 +355,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -266,7 +371,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "he had made",
+        "gloss": "had made",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp3ms",
@@ -378,7 +483,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "he had spoken",
+        "gloss": "had spoken",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpp3ms",

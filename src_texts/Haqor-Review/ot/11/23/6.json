@@ -1,6 +1,103 @@
 {
   "book": 11,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he brought out",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the Asherah",
+        "position": 2
+      },
+      {
+        "gloss": "from the house of",
+        "position": 3
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 4
+      },
+      {
+        "gloss": "to outside",
+        "position": 5
+      },
+      {
+        "gloss": "of Jerusalem",
+        "position": 6
+      },
+      {
+        "gloss": "to",
+        "position": 7
+      },
+      {
+        "gloss": "the Valley of",
+        "position": 8
+      },
+      {
+        "gloss": "Kidron",
+        "position": 9
+      },
+      {
+        "gloss": "and he burned",
+        "position": 10
+      },
+      {
+        "gloss": "it",
+        "position": 11
+      },
+      {
+        "gloss": "in the Valley of",
+        "position": 12
+      },
+      {
+        "gloss": "Kidron",
+        "position": 13
+      },
+      {
+        "gloss": "And he crushed it",
+        "position": 14
+      },
+      {
+        "gloss": "to dust",
+        "position": 15
+      },
+      {
+        "gloss": "and he threw",
+        "position": 16
+      },
+      {
+        "gloss": "object",
+        "position": 17
+      },
+      {
+        "gloss": "its dust",
+        "position": 18
+      },
+      {
+        "gloss": "over",
+        "position": 19
+      },
+      {
+        "gloss": "the grave of",
+        "position": 20
+      },
+      {
+        "gloss": "the sons of",
+        "position": 21
+      },
+      {
+        "gloss": "the people",
+        "position": 22
+      }
+    ],
+    "translation": "[And he brought out|0] {([object|1])} [the Asherah|2] [from the house of|3] [Yahweh|4] [to outside|5] [of Jerusalem|6], [to|7] [the Valley of|8] [Kidron|9], [and he burned|10] [it|11] [in the Valley of|12] [Kidron|13]. [And he crushed|14] {[it|14]} [to dust|15], [and he threw|16] {([object|17])} [its dust|18] [over|19] [the grave of|20] [the sons of|21] [the people|22]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "and he brought out",
+        "gloss": "And he brought out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HC/Vhw3ms",
@@ -26,7 +123,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +139,7 @@
           "existing": "2xr",
           "word": 8
         },
-        "gloss": "the Asherah pole",
+        "gloss": "the Asherah",
         "language": "he",
         "lemma": "אֲשֵׁרָה",
         "morph": "HTd/Np",
@@ -90,7 +187,7 @@
           "existing": "7w9",
           "word": 0
         },
-        "gloss": "from the outside",
+        "gloss": "to outside",
         "language": "he",
         "lemma": "חוּץ",
         "morph": "HR/Ncmsa",
@@ -138,7 +235,7 @@
           "existing": "n7l",
           "word": 1
         },
-        "gloss": "the wadi of",
+        "gloss": "the Valley of",
         "language": "he",
         "lemma": "נַחַל",
         "morph": "HNcmsc",
@@ -187,7 +284,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← it",
+        "gloss": "it",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3fs",
@@ -203,7 +300,7 @@
           "existing": "n7l",
           "word": 1
         },
-        "gloss": "in the wadi of",
+        "gloss": "in the Valley of",
         "language": "he",
         "lemma": "נַחַל",
         "morph": "HR/Ncmsc",
@@ -236,7 +333,7 @@
           "existing": "dqq",
           "word": 1
         },
-        "gloss": "and he crushed it",
+        "gloss": "And he crushed it",
         "language": "he",
         "lemma": "דָּקַק",
         "morph": "HC/Vhw3ms",
@@ -284,7 +381,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -300,7 +397,7 @@
           "existing": "3pr",
           "word": 0
         },
-        "gloss": "dust its",
+        "gloss": "its dust",
         "language": "he",
         "lemma": "עָפָר",
         "morph": "HNcmsc/Sp3fs",
@@ -316,7 +413,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "over",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -332,7 +429,7 @@
           "existing": "qbr",
           "word": 1
         },
-        "gloss": "the burial site of",
+        "gloss": "the grave of",
         "language": "he",
         "lemma": "קֶבֶר",
         "morph": "HNcmsc",

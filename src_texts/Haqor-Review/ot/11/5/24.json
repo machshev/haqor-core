@@ -1,6 +1,55 @@
 {
   "book": 11,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he came",
+        "position": 0
+      },
+      {
+        "gloss": "to",
+        "position": 1
+      },
+      {
+        "gloss": "the hill",
+        "position": 2
+      },
+      {
+        "gloss": "and he took them",
+        "position": 3
+      },
+      {
+        "gloss": "from their hand",
+        "position": 4
+      },
+      {
+        "gloss": "and he deposited them",
+        "position": 5
+      },
+      {
+        "gloss": "in the house",
+        "position": 6
+      },
+      {
+        "gloss": "And he sent away",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "the men",
+        "position": 9
+      },
+      {
+        "gloss": "and they went",
+        "position": 10
+      }
+    ],
+    "translation": "[And he came|0] [to|1] [the hill|2], [and he took|3] {[them|3]} [from their hand|4], [and he deposited|5] {[them|5]} [in the house|6]. [And he sent|7] {([object|8])} [the men|9] [away|7], [and they went|10]."
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he came",
+        "gloss": "And he came",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqw3ms",
@@ -76,7 +125,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "from hand their",
+        "gloss": "from their hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc/Sp3mp",
@@ -124,7 +173,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "and he sent away",
+        "gloss": "And he sent away",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HC/Vpw3ms",
@@ -140,7 +189,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",

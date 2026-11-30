@@ -1,6 +1,139 @@
 {
   "book": 11,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he went",
+        "position": 0
+      },
+      {
+        "gloss": "from there",
+        "position": 1
+      },
+      {
+        "gloss": "and he found",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "Jehonadab",
+        "position": 4
+      },
+      {
+        "gloss": "the son of",
+        "position": 5
+      },
+      {
+        "gloss": "Recab",
+        "position": 6
+      },
+      {
+        "gloss": "to meet him",
+        "position": 7
+      },
+      {
+        "gloss": "And he blessed him",
+        "position": 8
+      },
+      {
+        "gloss": "and he said",
+        "position": 9
+      },
+      {
+        "gloss": "to him",
+        "position": 10
+      },
+      {
+        "gloss": "Is",
+        "position": 11
+      },
+      {
+        "gloss": "object",
+        "position": 12
+      },
+      {
+        "gloss": "your heart",
+        "position": 13
+      },
+      {
+        "gloss": "right",
+        "position": 14
+      },
+      {
+        "gloss": "just as",
+        "position": 15
+      },
+      {
+        "gloss": "my heart",
+        "position": 16
+      },
+      {
+        "gloss": "is with",
+        "position": 17
+      },
+      {
+        "gloss": "your heart",
+        "position": 18
+      },
+      {
+        "gloss": "And said",
+        "position": 19
+      },
+      {
+        "gloss": "Jehonadab",
+        "position": 20
+      },
+      {
+        "gloss": "It is",
+        "position": 21
+      },
+      {
+        "gloss": "If it is",
+        "position": 22
+      },
+      {
+        "gloss": "give",
+        "position": 23
+      },
+      {
+        "gloss": "object",
+        "position": 24
+      },
+      {
+        "gloss": "your hand",
+        "position": 25
+      },
+      {
+        "gloss": "And he gave",
+        "position": 26
+      },
+      {
+        "gloss": "his hand",
+        "position": 27
+      },
+      {
+        "gloss": "Then he lifted him",
+        "position": 28
+      },
+      {
+        "gloss": "to himself",
+        "position": 29
+      },
+      {
+        "gloss": "into",
+        "position": 30
+      },
+      {
+        "gloss": "the chariot",
+        "position": 31
+      }
+    ],
+    "translation": "[And he went|0] [from there|1], [and he found|2] {([object|3])} [Jehonadab|4], [the son of|5] [Recab|6], [to meet him|7]. [And he blessed him|8], [and he said|9] [to him|10], “[Is|11] {([object|12])} [your heart|13] [right|14], [just as|15] [my heart|16] {[is|17]} [with|17] [your heart|18]?” [And|19] [Jehonadab|20] [said|19], “[It is|21].” “[If it is|22], [give|23] {([object|24])} [your hand|25].” [And he gave|26] [his hand|27]. [Then he lifted him|28] [to himself|29] [into|30] [the chariot|31]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +143,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "and he went",
+        "gloss": "And he went",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HC/Vqw3ms",
@@ -58,7 +191,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +207,7 @@
           "existing": "ywonaadaab",
           "word": 0
         },
-        "gloss": "Jonadab",
+        "gloss": "Jehonadab",
         "language": "he",
         "lemma": "יוֹנָדָב",
         "morph": "HNp",
@@ -106,7 +239,7 @@
           "existing": "reekaab",
           "word": 0
         },
-        "gloss": "Rechab",
+        "gloss": "Recab",
         "language": "he",
         "lemma": "רֵכָב",
         "morph": "HNp",
@@ -138,7 +271,7 @@
           "existing": "brk",
           "word": 0
         },
-        "gloss": "and he blessed him",
+        "gloss": "And he blessed him",
         "language": "he",
         "lemma": "בָּרַךְ",
         "morph": "HC/Vpw3ms/Sp3ms",
@@ -186,7 +319,7 @@
           "existing": "yx",
           "word": 0
         },
-        "gloss": "¿ is there",
+        "gloss": "Is",
         "language": "he",
         "lemma": "יֵשׁ",
         "morph": "HTi/Tm",
@@ -202,7 +335,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "with",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -218,7 +351,7 @@
           "existing": "lbb",
           "word": 1
         },
-        "gloss": "heart your",
+        "gloss": "your heart",
         "language": "he",
         "lemma": "לֵבָב",
         "morph": "HNcmsc/Sp2ms",
@@ -266,7 +399,7 @@
           "existing": "lbb",
           "word": 1
         },
-        "gloss": "heart my",
+        "gloss": "my heart",
         "language": "he",
         "lemma": "לֵבָב",
         "morph": "HNcmsc/Sp1cs",
@@ -298,7 +431,7 @@
           "existing": "lbb",
           "word": 1
         },
-        "gloss": "heart your",
+        "gloss": "your heart",
         "language": "he",
         "lemma": "לֵבָב",
         "morph": "HNcmsc/Sp2ms",
@@ -314,7 +447,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -330,7 +463,7 @@
           "existing": "ywonaadaab",
           "word": 0
         },
-        "gloss": "Jonadab",
+        "gloss": "Jehonadab",
         "language": "he",
         "lemma": "יוֹנָדָב",
         "morph": "HNp",
@@ -346,7 +479,7 @@
           "existing": "yx",
           "word": 0
         },
-        "gloss": "there is",
+        "gloss": "It is",
         "language": "he",
         "lemma": "יֵשׁ",
         "morph": "HTm",
@@ -362,7 +495,7 @@
           "existing": "yx",
           "word": 0
         },
-        "gloss": "and there is",
+        "gloss": "If it is",
         "language": "he",
         "lemma": "יֵשׁ",
         "morph": "HC/Tm",
@@ -378,7 +511,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "give !",
+        "gloss": "give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqv2ms/Sh",
@@ -394,7 +527,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -410,7 +543,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand your",
+        "gloss": "your hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp2ms",
@@ -426,7 +559,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and he gave",
+        "gloss": "And he gave",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqw3ms",
@@ -442,7 +575,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand his",
+        "gloss": "his hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp3ms",
@@ -458,7 +591,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "and he took up him",
+        "gloss": "Then he lifted him",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HC/Vhw3ms/Sp3ms",
