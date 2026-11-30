@@ -1,6 +1,35 @@
 {
   "book": 14,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In the way of",
+        "position": 0
+      },
+      {
+        "gloss": "your sister",
+        "position": 1
+      },
+      {
+        "gloss": "you have walked",
+        "position": 2
+      },
+      {
+        "gloss": "So I will give",
+        "position": 3
+      },
+      {
+        "gloss": "her cup",
+        "position": 4
+      },
+      {
+        "gloss": "into your hand",
+        "position": 5
+      }
+    ],
+    "translation": "[In the way of|0] [your sister|1], [you have walked|2]. [So I will give|3] [her cup|4] [into your hand|5].’"
+  },
   "source": "ot",
   "verse": 31,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "in the way of",
+        "gloss": "In the way of",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HR/Ncbsc",
@@ -26,7 +55,7 @@
           "existing": "27h",
           "word": 1
         },
-        "gloss": "sister your",
+        "gloss": "your sister",
         "language": "he",
         "lemma": "אָחוֹת",
         "morph": "HNcfsc/Sp2fs",
@@ -58,7 +87,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and I will put",
+        "gloss": "So I will give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqq1cs",
@@ -74,7 +103,7 @@
           "existing": "kws",
           "word": 0
         },
-        "gloss": "cup her",
+        "gloss": "her cup",
         "language": "he",
         "lemma": "כּוֹס",
         "morph": "HNcfsc/Sp3fs",
@@ -90,7 +119,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "in hand your",
+        "gloss": "into your hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc/Sp2fs",

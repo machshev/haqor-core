@@ -1,6 +1,63 @@
 {
   "book": 14,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The remote one",
+        "position": 0
+      },
+      {
+        "gloss": "by the plague",
+        "position": 1
+      },
+      {
+        "gloss": "he will die",
+        "position": 2
+      },
+      {
+        "gloss": "and the near one",
+        "position": 3
+      },
+      {
+        "gloss": "by the sword",
+        "position": 4
+      },
+      {
+        "gloss": "he will fall",
+        "position": 5
+      },
+      {
+        "gloss": "and the remaining one",
+        "position": 6
+      },
+      {
+        "gloss": "and the spared one",
+        "position": 7
+      },
+      {
+        "gloss": "by the famine",
+        "position": 8
+      },
+      {
+        "gloss": "he will die",
+        "position": 9
+      },
+      {
+        "gloss": "So I will complete",
+        "position": 10
+      },
+      {
+        "gloss": "my wrath",
+        "position": 11
+      },
+      {
+        "gloss": "among them",
+        "position": 12
+      }
+    ],
+    "translation": "[The remote|0] {[one|0]}—[by the plague|1], [he will die|2]; [and the near|3] {[one|3]}—[by the sword|4], [he will fall|5]; [and the remaining|6] {[one|6]} [and the spared|7] {[one|7]}—[by the famine|8], [he will die|9]. [So I will complete|10] [my wrath|11] [among them|12]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "r7q",
           "word": 0
         },
-        "gloss": "the distant person",
+        "gloss": "The remote one",
         "language": "he",
         "lemma": "רָחֹק",
         "morph": "HTd/Aamsa",
@@ -26,7 +83,7 @@
           "existing": "dbr",
           "word": 3
         },
-        "gloss": "by the pestilence",
+        "gloss": "by the plague",
         "language": "he",
         "lemma": "דֶּבֶר",
         "morph": "HRd/Ncmsa",
@@ -58,7 +115,7 @@
           "existing": "qrb",
           "word": 3
         },
-        "gloss": "and the near person",
+        "gloss": "and the near one",
         "language": "he",
         "lemma": "קָרוֹב",
         "morph": "HC/Td/Aamsa",
@@ -106,7 +163,7 @@
           "existing": "x2r",
           "word": 0
         },
-        "gloss": "and the one who is left alive",
+        "gloss": "and the remaining one",
         "language": "he",
         "lemma": "שָׁאַר",
         "morph": "HC/Td/VNrmsa",
@@ -122,7 +179,7 @@
           "existing": "n9r",
           "word": 0
         },
-        "gloss": "and the one who is preserved",
+        "gloss": "and the spared one",
         "language": "he",
         "lemma": "נָצַר",
         "morph": "HC/Td/Vqsmsa",
@@ -138,7 +195,7 @@
           "existing": "r3b",
           "word": 0
         },
-        "gloss": "by famine",
+        "gloss": "by the famine",
         "language": "he",
         "lemma": "רָעָב",
         "morph": "HRd/Ncmsa",
@@ -170,7 +227,7 @@
           "existing": "klh",
           "word": 1
         },
-        "gloss": "and I will complete",
+        "gloss": "So I will complete",
         "language": "he",
         "lemma": "כָּלָה",
         "morph": "HC/Vpq1cs",
@@ -186,7 +243,7 @@
           "existing": "y7m",
           "word": 0
         },
-        "gloss": "rage my",
+        "gloss": "my wrath",
         "language": "he",
         "lemma": "חֵמָה",
         "morph": "HNcfsc/Sp1cs",
@@ -202,7 +259,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "on them",
+        "gloss": "among them",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3mp",

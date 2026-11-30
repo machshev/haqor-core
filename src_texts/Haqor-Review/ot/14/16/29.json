@@ -1,6 +1,55 @@
 {
   "book": 14,
   "chapter": 16,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you multiplied",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "your prostitution",
+        "position": 2
+      },
+      {
+        "gloss": "toward",
+        "position": 3
+      },
+      {
+        "gloss": "the land of",
+        "position": 4
+      },
+      {
+        "gloss": "merchants",
+        "position": 5
+      },
+      {
+        "gloss": "toward Chaldea",
+        "position": 6
+      },
+      {
+        "gloss": "and even",
+        "position": 7
+      },
+      {
+        "gloss": "in this",
+        "position": 8
+      },
+      {
+        "gloss": "not",
+        "position": 9
+      },
+      {
+        "gloss": "you were satisfied",
+        "position": 10
+      }
+    ],
+    "translation": "[And you multiplied|0] {([object|1])} [your prostitution|2] [toward|3] [the land of|4] [merchants|5], [toward Chaldea|6]; [and even|7] [in this|8] [you were|10] [not|9] [satisfied|10]."
+  },
   "source": "ot",
   "verse": 29,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "rbh",
           "word": 0
         },
-        "gloss": "and you increased",
+        "gloss": "And you multiplied",
         "language": "he",
         "lemma": "רָבָה",
         "morph": "HC/Vhw2fs",
@@ -26,7 +75,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +91,7 @@
           "existing": "znh",
           "word": 1
         },
-        "gloss": "prostitution your",
+        "gloss": "your prostitution",
         "language": "he",
         "lemma": "תַּזְנוּת",
         "morph": "HNcfsc/Sp2fs",
@@ -58,7 +107,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "toward",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -74,7 +123,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "a land of",
+        "gloss": "the land of",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HNcbsc",
@@ -88,11 +137,11 @@
       "analysis": {
         "entry": {
           "existing": "kn3",
-          "word": 2
+          "word": 1
         },
         "gloss": "merchants",
         "language": "he",
-        "lemma": "כְּנַעֲנִי",
+        "lemma": "כְּנַעַן",
         "morph": "HNp",
         "root": "כנע",
         "segments": "כְּנַעַן"
@@ -106,7 +155,7 @@
           "existing": "kkaceddiy",
           "word": 0
         },
-        "gloss": "Chaldea towards",
+        "gloss": "toward Chaldea",
         "language": "he",
         "lemma": "כַּשְׂדִּי",
         "morph": "HNp/Sd",
@@ -123,7 +172,7 @@
           "existing": "gmm",
           "word": 0
         },
-        "gloss": "and also",
+        "gloss": "and even",
         "language": "he",
         "lemma": "גַּם",
         "morph": "HC/Ta",
@@ -139,7 +188,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "by this",
+        "gloss": "in this",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HR/Pdxfs",

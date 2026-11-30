@@ -1,6 +1,47 @@
 {
   "book": 14,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then he said",
+        "position": 0
+      },
+      {
+        "gloss": "to me",
+        "position": 1
+      },
+      {
+        "gloss": "Son of",
+        "position": 2
+      },
+      {
+        "gloss": "man",
+        "position": 3
+      },
+      {
+        "gloss": "stand",
+        "position": 4
+      },
+      {
+        "gloss": "on",
+        "position": 5
+      },
+      {
+        "gloss": "your feet",
+        "position": 6
+      },
+      {
+        "gloss": "so that I might speak",
+        "position": 7
+      },
+      {
+        "gloss": "to you",
+        "position": 8
+      }
+    ],
+    "translation": "[Then he said|0] [to me|1], “[Son of|2] [man|3], [stand|4] [on|5] [your feet|6], [so that I might speak|7] [to you|8].”"
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "Then he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -42,7 +83,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "O son of",
+        "gloss": "Son of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -58,7 +99,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "humankind",
+        "gloss": "man",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HNcmsa",
@@ -106,7 +147,7 @@
           "existing": "rgl",
           "word": 0
         },
-        "gloss": "feet your",
+        "gloss": "your feet",
         "language": "he",
         "lemma": "רֶגֶל",
         "morph": "HNcfdc/Sp2ms",
@@ -122,7 +163,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "so I may speak",
+        "gloss": "so that I might speak",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HC/Vph1cs",
@@ -138,7 +179,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← you",
+        "gloss": "to you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2fs",

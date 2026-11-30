@@ -1,6 +1,79 @@
 {
   "book": 14,
   "chapter": 18,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "at interest",
+        "position": 0
+      },
+      {
+        "gloss": "he lent",
+        "position": 1
+      },
+      {
+        "gloss": "and usury",
+        "position": 2
+      },
+      {
+        "gloss": "he took",
+        "position": 3
+      },
+      {
+        "gloss": "and will he live",
+        "position": 4
+      },
+      {
+        "gloss": "not",
+        "position": 5
+      },
+      {
+        "gloss": "He will live",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "All",
+        "position": 8
+      },
+      {
+        "gloss": "abominations",
+        "position": 9
+      },
+      {
+        "gloss": "these",
+        "position": 10
+      },
+      {
+        "gloss": "he did",
+        "position": 11
+      },
+      {
+        "gloss": "surely",
+        "position": 12
+      },
+      {
+        "gloss": "He will be put to death",
+        "position": 13
+      },
+      {
+        "gloss": "his blood",
+        "position": 14
+      },
+      {
+        "gloss": "upon him",
+        "position": 15
+      },
+      {
+        "gloss": "will be",
+        "position": 16
+      }
+    ],
+    "translation": "[he lent|1] [at interest|0], [and usury|2] [he took|3]— [and will he live|4]? [He will|6] [not|5] [live|6]! {([object|7])} [All|8] [these|10] [abominations|9] [he did|11]. [He will|13] [surely|12] [be put to death|13]; [his blood|14] [will be|16] [upon him|15]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "nxk",
           "word": 2
         },
-        "gloss": "for interest",
+        "gloss": "at interest",
         "language": "he",
         "lemma": "נֶשֶׁךְ",
         "morph": "HRd/Ncmsa",
@@ -26,7 +99,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "he has lent",
+        "gloss": "he lent",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqp3ms",
@@ -42,7 +115,7 @@
           "existing": "rbh",
           "word": 3
         },
-        "gloss": "and interest",
+        "gloss": "and usury",
         "language": "he",
         "lemma": "תַּרְבִּית",
         "morph": "HC/Ncfsa",
@@ -58,7 +131,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "he has taken",
+        "gloss": "he took",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVqp3ms",
@@ -74,7 +147,7 @@
           "existing": "7yh",
           "word": 1
         },
-        "gloss": "and will he live?",
+        "gloss": "and will he live",
         "language": "he",
         "lemma": "חָיָה",
         "morph": "HC/Vqq3ms",
@@ -106,7 +179,7 @@
           "existing": "7yh",
           "word": 1
         },
-        "gloss": "he will live",
+        "gloss": "He will live",
         "language": "he",
         "lemma": "חָיָה",
         "morph": "HVqi3ms",
@@ -122,7 +195,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +211,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "All",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -154,7 +227,7 @@
           "existing": "t3b",
           "word": 0
         },
-        "gloss": "the abominations",
+        "gloss": "abominations",
         "language": "he",
         "lemma": "תּוֹעֵבָה",
         "morph": "HTd/Ncfpa",
@@ -186,7 +259,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "he has done",
+        "gloss": "he did",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp3ms",
@@ -202,7 +275,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "certainly",
+        "gloss": "surely",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HVqa",
@@ -218,7 +291,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "he will be put to death",
+        "gloss": "He will be put to death",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HVHi3ms",
@@ -234,7 +307,7 @@
           "existing": "dm",
           "word": 0
         },
-        "gloss": "blood his",
+        "gloss": "his blood",
         "language": "he",
         "lemma": "דָּם",
         "morph": "HNcmpc/Sp3ms",
@@ -250,7 +323,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "on him",
+        "gloss": "upon him",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3ms",
@@ -266,7 +339,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will be",
+        "gloss": "will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",

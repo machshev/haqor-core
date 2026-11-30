@@ -1,6 +1,39 @@
 {
   "book": 14,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "You have multiplied",
+        "position": 0
+      },
+      {
+        "gloss": "your slain",
+        "position": 1
+      },
+      {
+        "gloss": "in city",
+        "position": 2
+      },
+      {
+        "gloss": "this",
+        "position": 3
+      },
+      {
+        "gloss": "and you have filled",
+        "position": 4
+      },
+      {
+        "gloss": "her streets",
+        "position": 5
+      },
+      {
+        "gloss": "with the slain",
+        "position": 6
+      }
+    ],
+    "translation": "[You have multiplied|0] [your slain|1] [in|2] [this|3] [city|2], [and you have filled|4] [her streets|5] {[with|6]} [the slain|6].”"
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "rbh",
           "word": 0
         },
-        "gloss": "you have multiplied",
+        "gloss": "You have multiplied",
         "language": "he",
         "lemma": "רָבָה",
         "morph": "HVhp2mp",
@@ -26,7 +59,7 @@
           "existing": "7ll",
           "word": 1
         },
-        "gloss": "slain ones your",
+        "gloss": "your slain",
         "language": "he",
         "lemma": "חָלָל",
         "morph": "HAampc/Sp2mp",
@@ -42,7 +75,7 @@
           "existing": "3yr",
           "word": 0
         },
-        "gloss": "in the city",
+        "gloss": "in city",
         "language": "he",
         "lemma": "עִיר",
         "morph": "HRd/Ncfsa",
@@ -90,7 +123,7 @@
           "existing": "7w9",
           "word": 0
         },
-        "gloss": "streets its",
+        "gloss": "her streets",
         "language": "he",
         "lemma": "חוּץ",
         "morph": "HNcmpc/Sp3fs",
@@ -106,7 +139,7 @@
           "existing": "7ll",
           "word": 1
         },
-        "gloss": "the slain",
+        "gloss": "with the slain",
         "language": "he",
         "lemma": "חָלָל",
         "morph": "HAamsa",

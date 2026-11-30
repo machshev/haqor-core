@@ -1,6 +1,43 @@
 {
   "book": 14,
   "chapter": 16,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I clothed you",
+        "position": 0
+      },
+      {
+        "gloss": "with embroidery",
+        "position": 1
+      },
+      {
+        "gloss": "and shod you",
+        "position": 2
+      },
+      {
+        "gloss": "with leather",
+        "position": 3
+      },
+      {
+        "gloss": "and I wrapped you",
+        "position": 4
+      },
+      {
+        "gloss": "with linen",
+        "position": 5
+      },
+      {
+        "gloss": "and I covered you",
+        "position": 6
+      },
+      {
+        "gloss": "with silk",
+        "position": 7
+      }
+    ],
+    "translation": "[And I clothed you|0] {[with|1]} [embroidery|1] [and shod you|2] {[with|3]} [leather|3], [and I wrapped you|4] {[with|5]} [linen|5], [and I covered you|6] {[with|7]} [silk|7]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "lbx",
           "word": 0
         },
-        "gloss": "and I clothed you",
+        "gloss": "And I clothed you",
         "language": "he",
         "lemma": "לָבֵשׁ",
         "morph": "HC/Vhw1cs/Sp2fs",
@@ -26,7 +63,7 @@
           "existing": "rqm",
           "word": 0
         },
-        "gloss": "multicolored cloth",
+        "gloss": "with embroidery",
         "language": "he",
         "lemma": "רִקְמָה",
         "morph": "HNcfsa",
@@ -42,7 +79,7 @@
           "existing": "n3l",
           "word": 2
         },
-        "gloss": "and I shod you",
+        "gloss": "and shod you",
         "language": "he",
         "lemma": "נָעַל",
         "morph": "HC/Vqw1cs/Sp2fs",
@@ -58,7 +95,7 @@
           "existing": "t7x",
           "word": 0
         },
-        "gloss": "leather",
+        "gloss": "with leather",
         "language": "he",
         "lemma": "תַּחַשׁ",
         "morph": "HNcmsa",
@@ -74,7 +111,7 @@
           "existing": "7bx",
           "word": 0
         },
-        "gloss": "and I wrapped head your",
+        "gloss": "and I wrapped you",
         "language": "he",
         "lemma": "חָבַשׁ",
         "morph": "HC/Vqw1cs/Sp2fs",
@@ -90,7 +127,7 @@
           "existing": "xx",
           "word": 9
         },
-        "gloss": "with fine linen",
+        "gloss": "with linen",
         "language": "he",
         "lemma": "שֵׁשׁ",
         "morph": "HRd/Ncmsa",
@@ -124,7 +161,7 @@
           },
           "word": 0
         },
-        "gloss": "silk",
+        "gloss": "with silk",
         "language": "he",
         "lemma": "מֶשִׁי",
         "morph": "HNcmsa",

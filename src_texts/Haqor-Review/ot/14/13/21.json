@@ -1,6 +1,75 @@
 {
   "book": 14,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I will tear off",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "your veils",
+        "position": 2
+      },
+      {
+        "gloss": "and I will rescue",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "my people",
+        "position": 5
+      },
+      {
+        "gloss": "from your hand",
+        "position": 6
+      },
+      {
+        "gloss": "and no",
+        "position": 7
+      },
+      {
+        "gloss": "they will be",
+        "position": 8
+      },
+      {
+        "gloss": "longer",
+        "position": 9
+      },
+      {
+        "gloss": "in your hand",
+        "position": 10
+      },
+      {
+        "gloss": "as prey",
+        "position": 11
+      },
+      {
+        "gloss": "Then you will know",
+        "position": 12
+      },
+      {
+        "gloss": "that",
+        "position": 13
+      },
+      {
+        "gloss": "I am",
+        "position": 14
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 15
+      }
+    ],
+    "translation": "[And I will tear off|0] {([object|1])} [your veils|2], [and I will rescue|3] {([object|4])} [my people|5] [from your hand|6], [and|7] [they will|8] [no|7] [longer|9] [be|8] [in your hand|10] [as prey|11]. [Then you will know|12] [that|13] [I|14] {[am|14]} [Yahweh|15]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "qr3",
           "word": 0
         },
-        "gloss": "and I will tear away",
+        "gloss": "And I will tear off",
         "language": "he",
         "lemma": "קָרַע",
         "morph": "HC/Vqq1cs",
@@ -26,7 +95,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -44,7 +113,7 @@
           },
           "word": 7
         },
-        "gloss": "long veils your",
+        "gloss": "your veils",
         "language": "he",
         "lemma": "מִסְפָּחָה",
         "morph": "HNcfpc/Sp2mp",
@@ -60,7 +129,7 @@
           "existing": "n9l",
           "word": 0
         },
-        "gloss": "and I will deliver",
+        "gloss": "and I will rescue",
         "language": "he",
         "lemma": "נָצַל",
         "morph": "HC/Vhq1cs",
@@ -76,7 +145,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -92,7 +161,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people my",
+        "gloss": "my people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsc/Sp1cs",
@@ -108,7 +177,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "from hand your",
+        "gloss": "from your hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc/Sp2fp",
@@ -124,7 +193,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "and no",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -140,7 +209,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "they will become",
+        "gloss": "they will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3mp",
@@ -156,7 +225,7 @@
           "existing": "3wd",
           "word": 0
         },
-        "gloss": "again",
+        "gloss": "longer",
         "language": "he",
         "lemma": "עוֹד",
         "morph": "HD",
@@ -172,7 +241,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "in hand your",
+        "gloss": "in your hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc/Sp2fp",
@@ -188,7 +257,7 @@
           "existing": "9wd",
           "word": 8
         },
-        "gloss": "prey",
+        "gloss": "as prey",
         "language": "he",
         "lemma": "מְצוּדָה",
         "morph": "HR/Ncfsa",
@@ -204,7 +273,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "and you will know",
+        "gloss": "Then you will know",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HC/Vqq2fp",
@@ -236,7 +305,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "I",
+        "gloss": "I am",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HPp1cs",
@@ -252,7 +321,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "am Yahweh",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",

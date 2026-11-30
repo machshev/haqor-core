@@ -1,6 +1,55 @@
 {
   "book": 14,
   "chapter": 17,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "object",
+        "position": 0
+      },
+      {
+        "gloss": "The head of",
+        "position": 1
+      },
+      {
+        "gloss": "its shoots",
+        "position": 2
+      },
+      {
+        "gloss": "he plucked",
+        "position": 3
+      },
+      {
+        "gloss": "and he brought it",
+        "position": 4
+      },
+      {
+        "gloss": "to",
+        "position": 5
+      },
+      {
+        "gloss": "the land of",
+        "position": 6
+      },
+      {
+        "gloss": "trade",
+        "position": 7
+      },
+      {
+        "gloss": "in a city of",
+        "position": 8
+      },
+      {
+        "gloss": "traders",
+        "position": 9
+      },
+      {
+        "gloss": "he put it",
+        "position": 10
+      }
+    ],
+    "translation": "{([object|0])} [The head of|1] [its shoots|2] [he plucked|3], [and he brought it|4] [to|5] [the land of|6] [trade|7]; [in a city of|8] [traders|9] [he put it|10]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -26,7 +75,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "the top",
+        "gloss": "The head of",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HNcmsc",
@@ -42,7 +91,7 @@
           "existing": "ynq",
           "word": 3
         },
-        "gloss": "shoots its",
+        "gloss": "its shoots",
         "language": "he",
         "lemma": "יְנִיקָה",
         "morph": "HNcfpc/Sp3ms",
@@ -58,7 +107,7 @@
           "existing": "q6p",
           "word": 0
         },
-        "gloss": "it plucked off",
+        "gloss": "he plucked",
         "language": "he",
         "lemma": "קָטַף",
         "morph": "HVqp3ms",
@@ -74,7 +123,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and it brought it",
+        "gloss": "and he brought it",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vhw3ms/Sp3ms",
@@ -106,7 +155,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "a land of",
+        "gloss": "the land of",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HNcbsc",
@@ -120,11 +169,11 @@
       "analysis": {
         "entry": {
           "existing": "kn3",
-          "word": 2
+          "word": 1
         },
-        "gloss": "merchants",
+        "gloss": "trade",
         "language": "he",
-        "lemma": "כְּנַעֲנִי",
+        "lemma": "כְּנַעַן",
         "morph": "HNp",
         "root": "כנע",
         "segments": "כְּנַעַן"
@@ -170,7 +219,7 @@
           "existing": "cwm",
           "word": 0
         },
-        "gloss": "it placed it",
+        "gloss": "he put it",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HVqp3ms/Sp3ms",

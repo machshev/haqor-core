@@ -1,6 +1,63 @@
 {
   "book": 14,
   "chapter": 32,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "will speak",
+        "position": 0
+      },
+      {
+        "gloss": "to him",
+        "position": 1
+      },
+      {
+        "gloss": "The mighty ones of",
+        "position": 2
+      },
+      {
+        "gloss": "the warriors",
+        "position": 3
+      },
+      {
+        "gloss": "from the midst of",
+        "position": 4
+      },
+      {
+        "gloss": "the grave",
+        "position": 5
+      },
+      {
+        "gloss": "with",
+        "position": 6
+      },
+      {
+        "gloss": "his helpers",
+        "position": 7
+      },
+      {
+        "gloss": "They have gone down",
+        "position": 8
+      },
+      {
+        "gloss": "they lie",
+        "position": 9
+      },
+      {
+        "gloss": "the uncircumcised",
+        "position": 10
+      },
+      {
+        "gloss": "the slain of",
+        "position": 11
+      },
+      {
+        "gloss": "the sword",
+        "position": 12
+      }
+    ],
+    "translation": "[The mighty ones of|2] [the warriors|3] [will speak|0] [to him|1] [from the midst of|4] [the grave|5] [with|6] [his helpers|7], ‘[They have gone down|8]; [they lie|9], [the uncircumcised|10], [the slain of|11] [the sword|12].’"
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "they will speak",
+        "gloss": "will speak",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpi3mp",
@@ -39,14 +96,14 @@
     {
       "analysis": {
         "entry": {
-          "existing": "2lh",
-          "word": 3
+          "existing": "2wl",
+          "word": 0
         },
-        "gloss": "the leaders of",
+        "gloss": "The mighty ones of",
         "language": "he",
-        "lemma": "אֵל",
+        "lemma": "אַיִל",
         "morph": "HNcmpc",
-        "root": "אלה",
+        "root": "אול",
         "segments": "אֵלֵי"
       },
       "position": 2,
@@ -58,7 +115,7 @@
           "existing": "gbr",
           "word": 0
         },
-        "gloss": "the mighty ones",
+        "gloss": "the warriors",
         "language": "he",
         "lemma": "גִּבּוֹר",
         "morph": "HAampa",
@@ -90,7 +147,7 @@
           "existing": "x2l",
           "word": 1
         },
-        "gloss": "Sheol",
+        "gloss": "the grave",
         "language": "he",
         "lemma": "שְׁאוֹל",
         "morph": "HNp",
@@ -122,7 +179,7 @@
           "existing": "3zr",
           "word": 0
         },
-        "gloss": "helpers his",
+        "gloss": "his helpers",
         "language": "he",
         "lemma": "עָזַר",
         "morph": "HVqrmpc/Sp3ms",
@@ -138,7 +195,7 @@
           "existing": "yrd",
           "word": 0
         },
-        "gloss": "they have come down",
+        "gloss": "They have gone down",
         "language": "he",
         "lemma": "יָרַד",
         "morph": "HVqp3cp",
@@ -154,7 +211,7 @@
           "existing": "xkb",
           "word": 0
         },
-        "gloss": "they have lain down",
+        "gloss": "they lie",
         "language": "he",
         "lemma": "שָׁכַב",
         "morph": "HVqp3cp",
@@ -170,7 +227,7 @@
           "existing": "3rl",
           "word": 0
         },
-        "gloss": "the uncircumcised men",
+        "gloss": "the uncircumcised",
         "language": "he",
         "lemma": "עָרֵל",
         "morph": "HTd/Aampa",
@@ -186,7 +243,7 @@
           "existing": "7ll",
           "word": 1
         },
-        "gloss": "those slain of",
+        "gloss": "the slain of",
         "language": "he",
         "lemma": "חָלָל",
         "morph": "HAampc",
@@ -202,7 +259,7 @@
           "existing": "7rb",
           "word": 0
         },
-        "gloss": "a sword",
+        "gloss": "the sword",
         "language": "he",
         "lemma": "חֶרֶב",
         "morph": "HNcfsa",

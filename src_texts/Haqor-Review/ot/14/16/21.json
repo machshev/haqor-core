@@ -1,6 +1,39 @@
 {
   "book": 14,
   "chapter": 16,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "that you slaughtered",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "my sons",
+        "position": 2
+      },
+      {
+        "gloss": "and you gave them",
+        "position": 3
+      },
+      {
+        "gloss": "by making pass through",
+        "position": 4
+      },
+      {
+        "gloss": "them",
+        "position": 5
+      },
+      {
+        "gloss": "for them",
+        "position": 6
+      }
+    ],
+    "translation": "[that you slaughtered|0] {([object|1])} [my sons|2], [and you gave them|3] [by making|4] [them|5] [pass through|4] [for them|6]?"
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "x76",
           "word": 0
         },
-        "gloss": "and you slaughtered",
+        "gloss": "that you slaughtered",
         "language": "he",
         "lemma": "שָׁחַט",
         "morph": "HC/Vqw2fs",
@@ -26,7 +59,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +75,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "children my",
+        "gloss": "my sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc/Sp1cs",
@@ -74,7 +107,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "when made pass through",
+        "gloss": "by making pass through",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HR/Vhc",
@@ -90,7 +123,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← them",
+        "gloss": "them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",
@@ -106,7 +139,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to them",
+        "gloss": "for them",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3mp",

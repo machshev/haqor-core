@@ -1,6 +1,111 @@
 {
   "book": 14,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Therefore",
+        "position": 0
+      },
+      {
+        "gloss": "say",
+        "position": 1
+      },
+      {
+        "gloss": "to them",
+        "position": 2
+      },
+      {
+        "gloss": "Thus",
+        "position": 3
+      },
+      {
+        "gloss": "says",
+        "position": 4
+      },
+      {
+        "gloss": "the Lord",
+        "position": 5
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 6
+      },
+      {
+        "gloss": "I will put an end to",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "proverb",
+        "position": 9
+      },
+      {
+        "gloss": "this",
+        "position": 10
+      },
+      {
+        "gloss": "and not",
+        "position": 11
+      },
+      {
+        "gloss": "they will recite",
+        "position": 12
+      },
+      {
+        "gloss": "it",
+        "position": 13
+      },
+      {
+        "gloss": "anymore",
+        "position": 14
+      },
+      {
+        "gloss": "in Israel",
+        "position": 15
+      },
+      {
+        "gloss": "But",
+        "position": 16
+      },
+      {
+        "gloss": "instead",
+        "position": 17
+      },
+      {
+        "gloss": "speak",
+        "position": 18
+      },
+      {
+        "gloss": "to them",
+        "position": 19
+      },
+      {
+        "gloss": "are drawing near",
+        "position": 20
+      },
+      {
+        "gloss": "The days",
+        "position": 21
+      },
+      {
+        "gloss": "and the word of",
+        "position": 22
+      },
+      {
+        "gloss": "every",
+        "position": 23
+      },
+      {
+        "gloss": "vision",
+        "position": 24
+      }
+    ],
+    "translation": "[Therefore|0], [say|1] [to them|2], ‘[Thus|3] [says|4] [the Lord|5] [Yahweh|6], “[I will put an end to|7] [this|10] {([object|8])} [proverb|9], [and|11] [they will|12] [not|11] [recite|12] [it|13] [anymore|14] [in Israel|15].”’ [But|16] [instead|17], [speak|18] [to them|19], ‘[The days|21] [are drawing near|20], [and the word of|22] [every|23] [vision|24]."
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,7 +115,7 @@
           "existing": "kwn",
           "word": 0
         },
-        "gloss": "therefore",
+        "gloss": "Therefore",
         "language": "he",
         "lemma": "כֵּן",
         "morph": "HR/D",
@@ -58,7 +163,7 @@
           "existing": "kh",
           "word": 0
         },
-        "gloss": "thus",
+        "gloss": "Thus",
         "language": "he",
         "lemma": "כֹּה",
         "morph": "HD",
@@ -74,7 +179,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "he says",
+        "gloss": "says",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -122,7 +227,7 @@
           "existing": "xbt",
           "word": 1
         },
-        "gloss": "I will make to cease",
+        "gloss": "I will put an end to",
         "language": "he",
         "lemma": "שָׁבַת",
         "morph": "HVhp1cs",
@@ -138,7 +243,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +259,7 @@
           "existing": "mxl",
           "word": 1
         },
-        "gloss": "the proverb",
+        "gloss": "proverb",
         "language": "he",
         "lemma": "מָשָׁל",
         "morph": "HTd/Ncmsa",
@@ -202,7 +307,7 @@
           "existing": "mxl",
           "word": 2
         },
-        "gloss": "people will use as a proverb",
+        "gloss": "they will recite",
         "language": "he",
         "lemma": "מָשַׁל",
         "morph": "HVqi3mp",
@@ -218,7 +323,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← it",
+        "gloss": "it",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3ms",
@@ -234,7 +339,7 @@
           "existing": "3wd",
           "word": 0
         },
-        "gloss": "again",
+        "gloss": "anymore",
         "language": "he",
         "lemma": "עוֹד",
         "morph": "HD",
@@ -266,7 +371,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "But",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -282,7 +387,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "except",
+        "gloss": "instead",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -330,7 +435,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "they have drawn near",
+        "gloss": "are drawing near",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HVqp3cp",
@@ -346,7 +451,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "the days",
+        "gloss": "The days",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmpa",
@@ -362,7 +467,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "and the matter of",
+        "gloss": "and the word of",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HC/Ncmsc",

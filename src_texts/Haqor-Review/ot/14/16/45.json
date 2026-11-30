@@ -1,6 +1,79 @@
 {
   "book": 14,
   "chapter": 16,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The daughter of",
+        "position": 0
+      },
+      {
+        "gloss": "your mother",
+        "position": 1
+      },
+      {
+        "gloss": "are you",
+        "position": 2
+      },
+      {
+        "gloss": "the one loathing",
+        "position": 3
+      },
+      {
+        "gloss": "her husband",
+        "position": 4
+      },
+      {
+        "gloss": "and her sons",
+        "position": 5
+      },
+      {
+        "gloss": "and the sister of",
+        "position": 6
+      },
+      {
+        "gloss": "your sisters",
+        "position": 7
+      },
+      {
+        "gloss": "are you",
+        "position": 8
+      },
+      {
+        "gloss": "who",
+        "position": 9
+      },
+      {
+        "gloss": "loathed",
+        "position": 10
+      },
+      {
+        "gloss": "their husbands",
+        "position": 11
+      },
+      {
+        "gloss": "and their sons",
+        "position": 12
+      },
+      {
+        "gloss": "Your mother",
+        "position": 13
+      },
+      {
+        "gloss": "was a Hittite",
+        "position": 14
+      },
+      {
+        "gloss": "and your father",
+        "position": 15
+      },
+      {
+        "gloss": "was an Amorite",
+        "position": 16
+      }
+    ],
+    "translation": "[The daughter of|0] [your mother|1] {[are|2]} [you|2], [the one loathing|3] [her husband|4] [and her sons|5], [and the sister of|6] [your sisters|7] {[are|8]} [you|8], [who|9] [loathed|10] [their husbands|11] [and their sons|12]. [Your mother|13] {[was|14]} [a Hittite|14], [and your father|15] {[was|16]} [an Amorite|16]."
+  },
   "source": "ot",
   "verse": 45,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "bnh",
           "word": 1
         },
-        "gloss": "are the daughter of",
+        "gloss": "The daughter of",
         "language": "he",
         "lemma": "בַּת",
         "morph": "HNcfsc",
@@ -26,7 +99,7 @@
           "existing": "2mm",
           "word": 1
         },
-        "gloss": "mother your",
+        "gloss": "your mother",
         "language": "he",
         "lemma": "אֵם",
         "morph": "HNcfsc/Sp2fs",
@@ -42,7 +115,7 @@
           "existing": "2nt",
           "word": 2
         },
-        "gloss": "you",
+        "gloss": "are you",
         "language": "he",
         "lemma": "אַתְּ",
         "morph": "HPp2fs",
@@ -58,7 +131,7 @@
           "existing": "g3l",
           "word": 0
         },
-        "gloss": "who loathed",
+        "gloss": "the one loathing",
         "language": "he",
         "lemma": "גָּעַל",
         "morph": "HVqrfsa",
@@ -74,7 +147,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "husband her",
+        "gloss": "her husband",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsc/Sp3fs",
@@ -90,7 +163,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "and children her",
+        "gloss": "and her sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HC/Ncmpc/Sp3fs",
@@ -106,7 +179,7 @@
           "existing": "27h",
           "word": 1
         },
-        "gloss": "and are the sister of",
+        "gloss": "and the sister of",
         "language": "he",
         "lemma": "אָחוֹת",
         "morph": "HC/Ncfsc",
@@ -122,7 +195,7 @@
           "existing": "27h",
           "word": 1
         },
-        "gloss": "sister your",
+        "gloss": "your sisters",
         "language": "he",
         "lemma": "אָחוֹת",
         "morph": "HNcfsc/Sp2fs",
@@ -138,7 +211,7 @@
           "existing": "2nt",
           "word": 2
         },
-        "gloss": "you",
+        "gloss": "are you",
         "language": "he",
         "lemma": "אַתְּ",
         "morph": "HPp2fs",
@@ -170,7 +243,7 @@
           "existing": "g3l",
           "word": 0
         },
-        "gloss": "they loathed",
+        "gloss": "loathed",
         "language": "he",
         "lemma": "גָּעַל",
         "morph": "HVqp3cp",
@@ -186,7 +259,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "husbands their",
+        "gloss": "their husbands",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmpc/Sp3fp",
@@ -202,7 +275,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "and children their",
+        "gloss": "and their sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HC/Ncmpc/Sp3fp",
@@ -218,7 +291,7 @@
           "existing": "2mm",
           "word": 1
         },
-        "gloss": "mother your",
+        "gloss": "Your mother",
         "language": "he",
         "lemma": "אֵם",
         "morph": "HNcfsc/Sp2fp",
@@ -251,7 +324,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "and father your",
+        "gloss": "and your father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HC/Ncmsc/Sp2fp",

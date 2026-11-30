@@ -1,6 +1,47 @@
 {
   "book": 14,
   "chapter": 20,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Will you judge",
+        "position": 0
+      },
+      {
+        "gloss": "them",
+        "position": 1
+      },
+      {
+        "gloss": "Will you judge",
+        "position": 2
+      },
+      {
+        "gloss": "son of",
+        "position": 3
+      },
+      {
+        "gloss": "man",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "the abominations of",
+        "position": 6
+      },
+      {
+        "gloss": "their fathers",
+        "position": 7
+      },
+      {
+        "gloss": "Make them know",
+        "position": 8
+      }
+    ],
+    "translation": "[Will you judge|0] [them|1]? [Will you judge|2], [son of|3] [man|4]? [Make them know|8] {([object|5])} [the abominations of|6] [their fathers|7]!"
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "xp6",
           "word": 1
         },
-        "gloss": "¿ will you judge",
+        "gloss": "Will you judge",
         "language": "he",
         "lemma": "שָׁפַט",
         "morph": "HTi/Vqi2ms",
@@ -26,7 +67,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← them",
+        "gloss": "them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",
@@ -42,7 +83,7 @@
           "existing": "xp6",
           "word": 1
         },
-        "gloss": "¿ will you judge",
+        "gloss": "Will you judge",
         "language": "he",
         "lemma": "שָׁפַט",
         "morph": "HTi/Vqi2ms",
@@ -58,7 +99,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "O son of",
+        "gloss": "son of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -74,7 +115,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "humankind",
+        "gloss": "man",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HNcmsa",
@@ -90,7 +131,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +163,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "ancestors their",
+        "gloss": "their fathers",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmpc/Sp3mp",
@@ -138,7 +179,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "make known to them",
+        "gloss": "Make them know",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVhv2ms/Sp3mp",

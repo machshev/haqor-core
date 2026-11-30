@@ -1,6 +1,35 @@
 {
   "book": 14,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And they will strip you of",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "your garments",
+        "position": 2
+      },
+      {
+        "gloss": "and they will take",
+        "position": 3
+      },
+      {
+        "gloss": "the vessels of",
+        "position": 4
+      },
+      {
+        "gloss": "your beauty",
+        "position": 5
+      }
+    ],
+    "translation": "[And they will strip you of|0] {([object|1])} [your garments|2], [and they will take|3] [the vessels of|4] [your beauty|5]."
+  },
   "source": "ot",
   "verse": 26,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "px6",
           "word": 0
         },
-        "gloss": "and they will strip off you",
+        "gloss": "And they will strip you of",
         "language": "he",
         "lemma": "פָּשַׁט",
         "morph": "HC/Vhq3cp/Sp2fs",
@@ -26,7 +55,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +71,7 @@
           "existing": "bgd",
           "word": 0
         },
-        "gloss": "clothes your",
+        "gloss": "your garments",
         "language": "he",
         "lemma": "בֶּגֶד",
         "morph": "HNcmpc/Sp2fs",
@@ -58,7 +87,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and they will take away",
+        "gloss": "and they will take",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqq3cp",
@@ -74,7 +103,7 @@
           "existing": "klh",
           "word": 0
         },
-        "gloss": "the articles of",
+        "gloss": "the vessels of",
         "language": "he",
         "lemma": "כְּלִי",
         "morph": "HNcmpc",
@@ -90,7 +119,7 @@
           "existing": "p2r",
           "word": 0
         },
-        "gloss": "beauty your",
+        "gloss": "your beauty",
         "language": "he",
         "lemma": "תִּפְאָרָה",
         "morph": "HNcfsc/Sp2fs",

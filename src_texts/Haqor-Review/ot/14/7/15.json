@@ -1,6 +1,67 @@
 {
   "book": 14,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The sword",
+        "position": 0
+      },
+      {
+        "gloss": "is outside",
+        "position": 1
+      },
+      {
+        "gloss": "and the plague",
+        "position": 2
+      },
+      {
+        "gloss": "and the famine",
+        "position": 3
+      },
+      {
+        "gloss": "inside",
+        "position": 4
+      },
+      {
+        "gloss": "The one",
+        "position": 5
+      },
+      {
+        "gloss": "in the field",
+        "position": 6
+      },
+      {
+        "gloss": "by the sword",
+        "position": 7
+      },
+      {
+        "gloss": "he will die",
+        "position": 8
+      },
+      {
+        "gloss": "and the one",
+        "position": 9
+      },
+      {
+        "gloss": "in the city",
+        "position": 10
+      },
+      {
+        "gloss": "famine",
+        "position": 11
+      },
+      {
+        "gloss": "and plague",
+        "position": 12
+      },
+      {
+        "gloss": "will consume him",
+        "position": 13
+      }
+    ],
+    "translation": "[The sword|0] {[is|1]} [outside|1], [and the plague|2] [and the famine|3]—[inside|4]. [The one|5] [in the field|6]—[by the sword|7], [he will die|8]; [and the one|9] [in the city|10]—[famine|11] [and plague|12] [will consume him|13]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "7rb",
           "word": 0
         },
-        "gloss": "the sword",
+        "gloss": "The sword",
         "language": "he",
         "lemma": "חֶרֶב",
         "morph": "HTd/Ncfsa",
@@ -26,7 +87,7 @@
           "existing": "7w9",
           "word": 0
         },
-        "gloss": "is on the outside",
+        "gloss": "is outside",
         "language": "he",
         "lemma": "חוּץ",
         "morph": "HRd/Ncmsa",
@@ -42,7 +103,7 @@
           "existing": "dbr",
           "word": 3
         },
-        "gloss": "and pestilence",
+        "gloss": "and the plague",
         "language": "he",
         "lemma": "דֶּבֶר",
         "morph": "HC/Td/Ncmsa",
@@ -58,7 +119,7 @@
           "existing": "r3b",
           "word": 0
         },
-        "gloss": "and famine",
+        "gloss": "and the famine",
         "language": "he",
         "lemma": "רָעָב",
         "morph": "HC/Td/Ncmsa",
@@ -74,7 +135,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "are from inside",
+        "gloss": "inside",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HR/Ncmsa",
@@ -90,7 +151,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "the one who",
+        "gloss": "The one",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -106,7 +167,7 @@
           "existing": "cdh",
           "word": 0
         },
-        "gloss": "is in the open country",
+        "gloss": "in the field",
         "language": "he",
         "lemma": "שָׂדֶה",
         "morph": "HRd/Ncmsa",
@@ -154,7 +215,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "and the one who",
+        "gloss": "and the one",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HC/Tr",
@@ -170,7 +231,7 @@
           "existing": "3yr",
           "word": 0
         },
-        "gloss": "is in the city",
+        "gloss": "in the city",
         "language": "he",
         "lemma": "עִיר",
         "morph": "HRd/Ncfsa",
@@ -202,7 +263,7 @@
           "existing": "dbr",
           "word": 3
         },
-        "gloss": "and pestilence",
+        "gloss": "and plague",
         "language": "he",
         "lemma": "דֶּבֶר",
         "morph": "HC/Ncmsa",
@@ -218,7 +279,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "it will consume him",
+        "gloss": "will consume him",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi3ms/Sp3ms",

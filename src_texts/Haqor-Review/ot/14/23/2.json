@@ -1,6 +1,43 @@
 {
   "book": 14,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Son of",
+        "position": 0
+      },
+      {
+        "gloss": "man",
+        "position": 1
+      },
+      {
+        "gloss": "two",
+        "position": 2
+      },
+      {
+        "gloss": "women",
+        "position": 3
+      },
+      {
+        "gloss": "daughters of",
+        "position": 4
+      },
+      {
+        "gloss": "mother",
+        "position": 5
+      },
+      {
+        "gloss": "one",
+        "position": 6
+      },
+      {
+        "gloss": "there were",
+        "position": 7
+      }
+    ],
+    "translation": "“[Son of|0] [man|1], [there were|7] [two|2] [women|3], [daughters of|4] [one|6] [mother|5]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "O son of",
+        "gloss": "Son of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -26,7 +63,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "humankind",
+        "gloss": "man",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HNcmsa",
@@ -90,7 +127,7 @@
           "existing": "2mm",
           "word": 1
         },
-        "gloss": "a mother",
+        "gloss": "mother",
         "language": "he",
         "lemma": "אֵם",
         "morph": "HNcfsa",
@@ -122,7 +159,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "they were",
+        "gloss": "there were",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3cp",

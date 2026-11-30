@@ -1,6 +1,115 @@
 {
   "book": 14,
   "chapter": 17,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Say",
+        "position": 0
+      },
+      {
+        "gloss": "Thus",
+        "position": 1
+      },
+      {
+        "gloss": "says",
+        "position": 2
+      },
+      {
+        "gloss": "the Lord",
+        "position": 3
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 4
+      },
+      {
+        "gloss": "Will it prosper",
+        "position": 5
+      },
+      {
+        "gloss": "Will not",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "its roots",
+        "position": 8
+      },
+      {
+        "gloss": "he tear up",
+        "position": 9
+      },
+      {
+        "gloss": "and",
+        "position": 10
+      },
+      {
+        "gloss": "its fruit",
+        "position": 11
+      },
+      {
+        "gloss": "strip off",
+        "position": 12
+      },
+      {
+        "gloss": "and it will wither",
+        "position": 13
+      },
+      {
+        "gloss": "All",
+        "position": 14
+      },
+      {
+        "gloss": "the leaves of",
+        "position": 15
+      },
+      {
+        "gloss": "its sprouting",
+        "position": 16
+      },
+      {
+        "gloss": "will wither",
+        "position": 17
+      },
+      {
+        "gloss": "It will not",
+        "position": 18
+      },
+      {
+        "gloss": "arm",
+        "position": 19
+      },
+      {
+        "gloss": "take a mighty",
+        "position": 20
+      },
+      {
+        "gloss": "or people",
+        "position": 21
+      },
+      {
+        "gloss": "many",
+        "position": 22
+      },
+      {
+        "gloss": "to lift",
+        "position": 23
+      },
+      {
+        "gloss": "it",
+        "position": 24
+      },
+      {
+        "gloss": "from its roots",
+        "position": 25
+      }
+    ],
+    "translation": "[Say|0], ‘[Thus|1] [says|2] [the Lord|3] [Yahweh|4], “[Will it prosper|5]? [Will|6] [he|9] [not|6] [tear up|9] {([object|7])} [its roots|8] [and|10] [strip off|12] [its fruit|11], [and it will wither|13]? [All|14] [the leaves of|15] [its sprouting|16] [will wither|17]. ([It will not|18] [take a mighty|20] [arm|19] [or|21] [many|22] [people|21] [to lift|23] [it|24] [from its roots|25].)"
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +119,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "say",
+        "gloss": "Say",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqv2ms",
@@ -26,7 +135,7 @@
           "existing": "kh",
           "word": 0
         },
-        "gloss": "thus",
+        "gloss": "Thus",
         "language": "he",
         "lemma": "כֹּה",
         "morph": "HD",
@@ -42,7 +151,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "he says",
+        "gloss": "says",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -90,7 +199,7 @@
           "existing": "9l7",
           "word": 0
         },
-        "gloss": "will it prosper?",
+        "gloss": "Will it prosper",
         "language": "he",
         "lemma": "צָלַח",
         "morph": "HVqi3fs",
@@ -106,7 +215,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "¿ not",
+        "gloss": "Will not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTi/Tn",
@@ -122,7 +231,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +247,7 @@
           "existing": "xrx",
           "word": 1
         },
-        "gloss": "roots its",
+        "gloss": "its roots",
         "language": "he",
         "lemma": "שֹׁרֶשׁ",
         "morph": "HNcmpc/Sp3fs",
@@ -154,7 +263,7 @@
           "existing": "ntq",
           "word": 0
         },
-        "gloss": "will it pull up",
+        "gloss": "he tear up",
         "language": "he",
         "lemma": "נָתַק",
         "morph": "HVpi3ms",
@@ -170,7 +279,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -186,7 +295,7 @@
           "existing": "prh",
           "word": 0
         },
-        "gloss": "fruit its",
+        "gloss": "its fruit",
         "language": "he",
         "lemma": "פְּרִי",
         "morph": "HNcmsc/Sp3fs",
@@ -204,7 +313,7 @@
           },
           "word": 0
         },
-        "gloss": "will it strip off?",
+        "gloss": "strip off",
         "language": "he",
         "lemma": "קָסַס",
         "morph": "HVmi3ms",
@@ -236,7 +345,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "All",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -252,7 +361,7 @@
           "existing": "6rp",
           "word": 1
         },
-        "gloss": "the fresh things of",
+        "gloss": "the leaves of",
         "language": "he",
         "lemma": "טֶרֶף",
         "morph": "HAampc",
@@ -268,7 +377,7 @@
           "existing": "9m7",
           "word": 1
         },
-        "gloss": "growth its",
+        "gloss": "its sprouting",
         "language": "he",
         "lemma": "צֶמַח",
         "morph": "HNcmsc/Sp3fs",
@@ -284,7 +393,7 @@
           "existing": "ybx",
           "word": 0
         },
-        "gloss": "it will wither",
+        "gloss": "will wither",
         "language": "he",
         "lemma": "יָבֵשׁ",
         "morph": "HVqi3fs",
@@ -300,7 +409,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "It will not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -316,7 +425,7 @@
           "existing": "zr3",
           "word": 2
         },
-        "gloss": "by an arm",
+        "gloss": "arm",
         "language": "he",
         "lemma": "זְרוֹעַ",
         "morph": "HR/Ncbsa",
@@ -332,7 +441,7 @@
           "existing": "gdl",
           "word": 0
         },
-        "gloss": "great",
+        "gloss": "take a mighty",
         "language": "he",
         "lemma": "גָּדוֹל",
         "morph": "HAafsa",
@@ -348,7 +457,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "and by a people",
+        "gloss": "or people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HC/R/Ncmsa",
@@ -364,7 +473,7 @@
           "existing": "rbb",
           "word": 0
         },
-        "gloss": "numerous",
+        "gloss": "many",
         "language": "he",
         "lemma": "רַב",
         "morph": "HAamsa",
@@ -380,7 +489,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "to lift up",
+        "gloss": "to lift",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HR/Vqc",
@@ -396,7 +505,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← it",
+        "gloss": "it",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3fs",
@@ -412,7 +521,7 @@
           "existing": "xrx",
           "word": 1
         },
-        "gloss": "from roots its",
+        "gloss": "from its roots",
         "language": "he",
         "lemma": "שֹׁרֶשׁ",
         "morph": "HR/Ncmpc/Sp3fs",
