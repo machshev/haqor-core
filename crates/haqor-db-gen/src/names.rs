@@ -2007,13 +2007,14 @@ mod tests {
             );
         }
         // So is every record named in the list of those who came up from the
-        // exile and with Ezra (Ezra 2-8).
+        // exile and with Ezra, and of those who had married foreign wives (all of
+        // Ezra).
         assert_eq!(
             count(
                 "SELECT count(*) FROM name_entity e WHERE kind <> 'place' \
                  AND description LIKE '%living at the time%' \
                  AND EXISTS (SELECT 1 FROM word_name w WHERE w.entity_id = e.entity_id \
-                   AND w.ref BETWEEN (36 << 16) + (1 << 8) AND (36 << 16) + (9 << 8))"
+                   AND w.ref >> 16 = 36)"
             ),
             0
         );

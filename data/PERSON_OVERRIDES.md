@@ -722,3 +722,8 @@ Still as TIPNR has them: Parosh of Ezra 8:3 apart from Parosh of 2:3, though
 they are one forefather; three records for the three men named Elnathan in
 8:16, all of whose words are tagged to the first; and Meremoth the son of
 Uriah keeping the Meremoth who came up with Zerubbabel (Nehemiah 12:3, 15).
+
+Those who had married foreign wives (Ezra 10): Shecaniah who first confessed
+it, Jehohanan to whose chamber Ezra withdrew, the four who stood against the
+putting away, and the priests, Levites, singers, gatekeepers and men of
+Israel named in the list. With them every record named in Ezra is described.
