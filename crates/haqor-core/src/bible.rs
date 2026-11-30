@@ -11430,35 +11430,40 @@ mod tests {
         }
         let bible = Bible::open(&data).unwrap();
 
-        // An unreviewed verse: SEDRA's lexeme glosses, in source-token order.
-        let text = bible.get(40, 2, 1).unwrap();
-        let mut metadata = bible
-            .chapter_reader_metadata(40, 2, true, false, true, true)
-            .unwrap();
-        let verse = metadata.remove(&1).expect("Matthew 2:1 metadata");
+        // Luke 1:37 has five distinct SEDRA glosses, in source-token order.
+        let text = bible.get(42, 1, 37).unwrap();
+        let verse = bible
+            .chapter_reader_metadata(42, 1, true, false, true, true)
+            .unwrap()
+            .remove(&37)
+            .expect("Luke 1:37 metadata");
         assert_eq!(verse.glosses.len(), text.split_whitespace().count());
         assert_eq!(
             verse.glosses,
-            [
-                "when",
-                "but",
-                "beget",
-                "Jesus",
-                "Bethlehem",
-                "Judea",
-                "day",
-                "Herod the Great",
-                "king",
-                "come",
-                "Magi",
-                "from",
-                "east",
-                "Jerusalem",
-            ]
+            ["because", "no", "stubborn", "God", "something"]
         );
         assert_eq!(verse.roots.len(), verse.glosses.len());
-        assert_eq!(&verse.roots[2..4], ["ילד", "ישוע"]);
-        assert_eq!(bible.verse_glosses(40, 2, 1).unwrap(), verse.glosses);
+        assert_eq!(&verse.roots[2..4], ["עטל", "אלה"]);
+        assert_eq!(bible.verse_glosses(42, 1, 37).unwrap(), verse.glosses);
+
+        // Mark's verse packets carry the contextual gloss on each word.
+        let mark = bible
+            .chapter_reader_metadata(41, 1, true, false, true, true)
+            .unwrap()
+            .remove(&1)
+            .expect("Mark 1:1 metadata");
+        assert_eq!(
+            mark.glosses,
+            [
+                "The beginning",
+                "of the gospel",
+                "of Jesus",
+                "the Messiah",
+                "the Son",
+                "of God"
+            ]
+        );
+        assert_eq!(bible.verse_glosses(41, 1, 1).unwrap(), mark.glosses);
 
         // A reviewed verse reads the reviewer's glosses in context, which the
         // build merged into its words, whatever the review now says.
