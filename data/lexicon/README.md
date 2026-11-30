@@ -197,6 +197,7 @@ cites what ties the name to it.
 | `id` | The pointed `name` transliterated (see "Ids"): `xiperaah` for `שִׁפְרָה`. The file is `names/<id>.json`. |
 | `name` | The pointed name as the text spells it (`שִׁפְרָה`). |
 | `english` | The name in English (`Shiphrah`). |
+| `lang` | `syc` for a name as the Peshitta spells it (its Syriac name articles), `arc` for Biblical Aramaic; left out for Hebrew. The word sheet shows a Syriac name only on the Peshitta's words, and a Hebrew one on the Hebrew text's. |
 | `root` | The root key it is formed from: the root entry's own, or one of its words' `root`s. A draft whose etymology is unknown leaves this and `entry` empty. |
 | `additional_roots` | Other root keys in a compound name, in name order. These need not have entries yet; `root` and `entry` identify the linked root entry. |
 | `entry` | The `id` of that root's entry, which must exist. An unassigned draft leaves it empty and also omits `word`, `additional_roots` and `cognate_ids`. |

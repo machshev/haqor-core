@@ -1930,6 +1930,11 @@ fn display(s: String) -> String {
     crate::transliterate::hebrew_display(&s)
 }
 
+/// The `lang` of a Haqor name entry's JSON: `None` for a Hebrew name.
+fn name_lang(name: &serde_json::Value) -> Option<&str> {
+    name.get("lang").and_then(|v| v.as_str())
+}
+
 /// Consonant skeleton of a pointed Hebrew word, and the key every root and
 /// lexeme is filed under: niqqud stripped, final forms folded to medial, and
 /// a sin kept apart from a shin. Shin and sin are different consonants, so a
@@ -4627,7 +4632,8 @@ impl Bible {
 
     /// The Haqor name entry (`data/lexicon/names`) of the person
     /// `entity_id` (a `name_entity` id), as its id and JSON. `None` where
-    /// Haqor has none, or the database was built without them.
+    /// Haqor has none, or the database was built without them. A Hebrew
+    /// name entry comes before a Syriac one.
     pub fn haqor_lexicon_name_for_entity(
         &self,
         entity_id: i64,
@@ -4639,26 +4645,88 @@ impl Bible {
             .query_row(
                 "SELECT n.id, n.json FROM data.haqor_lexicon_person p \
                  JOIN data.haqor_lexicon_name n ON n.id = p.id \
-                 WHERE p.entity_id = ?1 ORDER BY n.id LIMIT 1",
+                 WHERE p.entity_id = ?1 \
+                 ORDER BY IFNULL(json_extract(n.json, '$.lang'), '') = 'syc', n.id LIMIT 1",
                 [entity_id],
                 |row| Ok((row.get(0)?, row.get(1)?)),
             )
             .optional()
     }
 
-    /// The Haqor name entry for the word `surface` of the text, which names
-    /// the person `entity_id`: [`Self::haqor_lexicon_name_for_entity`], but
-    /// only a name entry whose `bdb` keys are among those `surface` is filed
-    /// under, or one that lists none. One person can be named by several
-    /// words (the Deity by יהוה, אֱלֹהִים, אֲדֹנָי…), and a name entry is
-    /// one of them. A spelling filed under no BDB entry keeps every name.
+    /// The Haqor name entry for the word `surface` of the Hebrew text, which
+    /// names the person `entity_id`: [`Self::haqor_lexicon_name_for_entity`],
+    /// but only a name entry of the Hebrew text (not the Peshitta's: see
+    /// [`Self::haqor_lexicon_name_for_syriac_word`]) whose `bdb` keys are
+    /// among those `surface` is filed under, or one that lists none. One
+    /// person can be named by several words (the Deity by יהוה, אֱלֹהִים,
+    /// אֲדֹנָי…), and a name entry is one of them. A spelling filed under no
+    /// BDB entry keeps every name.
     pub fn haqor_lexicon_name_for_word(
         &self,
         entity_id: i64,
         surface: &str,
     ) -> rusqlite::Result<Option<(String, String)>> {
-        if !self.has_table("haqor_lexicon_person")? {
+        let names: Vec<_> = self
+            .haqor_lexicon_names_of_person(entity_id)?
+            .into_iter()
+            .filter(|(_, name)| name_lang(name) != Some("syc"))
+            .collect();
+        if names.is_empty() {
             return Ok(None);
+        }
+        let filed = self.surface_bdb_keys(surface)?;
+        Ok(names
+            .into_iter()
+            .find(|(_, name)| {
+                let keys: Vec<String> = name
+                    .get("bdb")
+                    .cloned()
+                    .and_then(|v| serde_json::from_value(v).ok())
+                    .unwrap_or_default();
+                keys.is_empty() || filed.is_empty() || keys.iter().any(|k| filed.contains(k))
+            })
+            .map(|(id, name)| (id, name.to_string())))
+    }
+
+    /// The Haqor name entry for the word `surface` of the Peshitta (in Hebrew
+    /// letters), which names the person `entity_id`: the Syriac name entry
+    /// (`lang` `syc`) spelled with its letters, after any proclitics (ܘ ܕ ܠ
+    /// ܒ). A person with no Syriac name entry is given their Hebrew one, as
+    /// [`Self::haqor_lexicon_name_for_word`] finds it.
+    pub fn haqor_lexicon_name_for_syriac_word(
+        &self,
+        entity_id: i64,
+        surface: &str,
+    ) -> rusqlite::Result<Option<(String, String)>> {
+        let names = self.haqor_lexicon_names_of_person(entity_id)?;
+        let syriac: Vec<_> = names
+            .into_iter()
+            .filter(|(_, name)| name_lang(name) == Some("syc"))
+            .collect();
+        if syriac.is_empty() {
+            return self.haqor_lexicon_name_for_word(entity_id, surface);
+        }
+        let word = bare_letters(surface);
+        Ok(syriac
+            .into_iter()
+            .find(|(_, name)| {
+                let spelled = bare_letters(name.get("name").and_then(|v| v.as_str()).unwrap_or(""));
+                !spelled.is_empty()
+                    && word
+                        .strip_suffix(spelled.as_str())
+                        .is_some_and(|before| before.chars().all(|c| "ודלב".contains(c)))
+            })
+            .map(|(id, name)| (id, name.to_string())))
+    }
+
+    /// The Haqor name entries naming the person `entity_id`, as id and
+    /// parsed JSON, in id order.
+    fn haqor_lexicon_names_of_person(
+        &self,
+        entity_id: i64,
+    ) -> rusqlite::Result<Vec<(String, serde_json::Value)>> {
+        if !self.has_table("haqor_lexicon_person")? {
+            return Ok(Vec::new());
         }
         let names: Vec<(String, String)> = self
             .db
@@ -4669,18 +4737,10 @@ impl Bible {
             )?
             .query_map([entity_id], |row| Ok((row.get(0)?, row.get(1)?)))?
             .collect::<rusqlite::Result<_>>()?;
-        if names.is_empty() {
-            return Ok(None);
-        }
-        let filed = self.surface_bdb_keys(surface)?;
-        Ok(names.into_iter().find(|(_, json)| {
-            let keys: Vec<String> = serde_json::from_str::<serde_json::Value>(json)
-                .ok()
-                .and_then(|v| v.get("bdb").cloned())
-                .and_then(|v| serde_json::from_value(v).ok())
-                .unwrap_or_default();
-            keys.is_empty() || filed.is_empty() || keys.iter().any(|k| filed.contains(k))
-        }))
+        Ok(names
+            .into_iter()
+            .filter_map(|(id, json)| Some((id, serde_json::from_str(&json).ok()?)))
+            .collect())
     }
 
     /// The BDB keys the text's spelling `surface` is filed under, matched
@@ -9419,6 +9479,16 @@ mod tests {
                 .as_deref(),
             Some("yahewaeh")
         );
+        // The Peshitta's Syriac name is shown on its own words only: Eli
+        // (Mat 27:46) on אִיל, not on אַלָהָא.
+        let syriac = |surface: &str| {
+            bible
+                .haqor_lexicon_name_for_syriac_word(deity, surface)
+                .unwrap()
+                .map(|(id, _)| id)
+        };
+        assert_eq!(syriac("איל").as_deref(), Some("2iyl"));
+        assert_eq!(syriac("אלהא"), None);
     }
 
     #[test]

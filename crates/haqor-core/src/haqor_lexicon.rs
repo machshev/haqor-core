@@ -193,6 +193,10 @@ pub struct NameEntry {
     pub name: String,
     /// The name in English (`Shiphrah`).
     pub english: String,
+    /// The language of the text that spells it so: `syc` for the Peshitta's
+    /// Syriac, `arc` for Biblical Aramaic; `None` for Hebrew.
+    #[serde(default)]
+    pub lang: Option<String>,
     /// The root key the name is formed from.
     pub root: String,
     /// Other root keys in a compound name, in the order they occur.
@@ -1642,6 +1646,11 @@ impl Checker<'_> {
             self.fault(&at, format_args!("name `{}` must be Hebrew", name.name));
         }
         self.text(&at, "english", &name.english);
+        if let Some(lang) = &name.lang
+            && !WORD_LANGS.contains(&lang.as_str())
+        {
+            self.fault(&at, format_args!("unknown language `{lang}`"));
+        }
         // A draft can record a real name and its bearers before etymology is
         // established. Empty `root` and `entry` are the explicit unknown-
         // etymology marker. Do not allow partial links or inherited root
@@ -2766,6 +2775,19 @@ mod tests {
         assert!(is_name_entry(NAME));
         assert!(!is_name_entry(ENTRY));
         assert_eq!(check_name(NAME).unwrap().names, 1);
+    }
+
+    #[test]
+    fn a_name_lang_is_a_word_language() {
+        let with = |lang: &str| {
+            NAME.replace(
+                r#""english": "Naphish","#,
+                &format!(r#""english": "Naphish", "lang": "{lang}","#),
+            )
+        };
+        assert_eq!(check_name(&with("syc")).unwrap().names, 1);
+        let error = format!("{:#}", check_name(&with("grc")).unwrap_err());
+        assert!(error.contains("unknown language `grc`"), "{error}");
     }
 
     #[test]
