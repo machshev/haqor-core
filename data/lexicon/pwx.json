@@ -78,6 +78,37 @@
         }
       ],
       "origin": "be-scattered"
+    },
+    {
+      "lemma": "פָּש",
+      "lang": "syc",
+      "root": "פש",
+      "origin": "remain",
+      "pos": "verb",
+      "gloss": "remain",
+      "stems": [
+        {
+          "stem": "peal",
+          "gloss": "remain",
+          "senses": [
+            {
+              "id": "syriac-peal-remain",
+              "gloss": "remain",
+              "definition": "To stay in a place. Jesus stays behind in Jerusalem, and the travelers later ask him to stay with them.",
+              "evidence": [
+                {
+                  "ref": "Luk.2.43",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Luk.24.29",
+                  "role": "example"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "cognates": [],
@@ -92,6 +123,11 @@
       "id": "be-scattered",
       "gloss": "be scattered",
       "note": "To be dispersed over an area. The people are spread across the mountains, with no one to gather them."
+    },
+    {
+      "id": "remain",
+      "gloss": "stay or remain",
+      "note": "The Syriac verb describes staying in a place. Its historical relationship to the Hebrew uses is unclear."
     }
   ]
 }
