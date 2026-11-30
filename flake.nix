@@ -27,10 +27,12 @@
           # Keep the CLI installable on its own, while also exposing the
           # workspace crates as buildable package outputs for downstream
           # flakes.
+          # The workspace version cargo-release bumps, so the label never drifts.
+          version = (builtins.fromTOML (builtins.readFile ./Cargo.toml)).workspace.package.version;
+
           mkHaqorCrate = crate: pname:
             pkgs.rustPlatform.buildRustPackage {
-              inherit pname;
-              version = "0.6.1";
+              inherit pname version;
               src = ./.;
               cargoLock.lockFile = ./Cargo.lock;
               cargoBuildFlags = ["-p" crate];
