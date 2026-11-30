@@ -5,7 +5,7 @@
   "created": "2026-11-30",
   "updated": "2026-11-30",
   "gloss": "time, appoint",
-  "summary": "The Aramaic noun marks an occasion. The Hebrew verb describes times fixed in advance.",
+  "summary": "The Aramaic noun marks an occasion. The Hebrew verb describes times fixed in advance. The Hebrew noun marks a time set for a return or an observance.",
   "words": [
     {
       "lemma": "זְמַן",
@@ -52,6 +52,36 @@
                   "role": "defining"
                 }
               ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "זְמָן",
+      "pos": "noun",
+      "gloss": "appointed time",
+      "bdb": [
+        "g.bp.ab"
+      ],
+      "gender": "m",
+      "senses": [
+        {
+          "id": "appointed-time",
+          "gloss": "appointed time",
+          "definition": "A time fixed for something to happen. When the king asks when he will return, Nehemiah gives him a time.",
+          "evidence": [
+            {
+              "ref": "Neh.2.6",
+              "role": "defining"
+            },
+            {
+              "ref": "Ecc.3.1",
+              "role": "example"
+            },
+            {
+              "ref": "Est.9.27",
+              "role": "example"
             }
           ]
         }

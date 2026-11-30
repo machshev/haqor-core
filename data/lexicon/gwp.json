@@ -3,8 +3,8 @@
   "root": "גופ",
   "status": "draft",
   "created": "2026-11-30",
-  "gloss": "corpse",
-  "summary": "The body of a dead person. The men of Jabesh retrieve the bodies of Saul and his sons for burial.",
+  "gloss": "corpse, shut",
+  "summary": "The body of a dead person. The men of Jabesh retrieve the bodies of Saul and his sons for burial. The verb describes shutting a door. Its relation to the noun for a corpse is uncertain.",
   "words": [
     {
       "lemma": "גּוּפָה",
@@ -23,6 +23,33 @@
             {
               "ref": "1Ch.10.12",
               "role": "defining"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "גּוּף",
+      "pos": "verb",
+      "gloss": "shut",
+      "bdb": [
+        "c.be.aa"
+      ],
+      "stems": [
+        {
+          "stem": "hiphil",
+          "gloss": "shut",
+          "senses": [
+            {
+              "id": "shut",
+              "gloss": "shut",
+              "definition": "To close a door. Nehemiah orders the guards to shut the city gates and secure them with bars.",
+              "evidence": [
+                {
+                  "ref": "Neh.7.3",
+                  "role": "defining"
+                }
+              ]
             }
           ]
         }
