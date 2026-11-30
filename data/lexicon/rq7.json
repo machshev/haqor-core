@@ -4,7 +4,7 @@
   "status": "draft",
   "created": "2026-11-29",
   "updated": "2026-11-30",
-  "gloss": "blend aromatics",
+  "gloss": "blend aromatics, perfume, spice mixture",
   "summary": "A perfumer combines fragrant ingredients to make incense and anointing oil. Related nouns name the preparations.",
   "words": [
     {
@@ -154,6 +154,50 @@
           "evidence": [
             {
               "ref": "Job.41.23",
+              "role": "defining"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "מֶרְקָח",
+      "pos": "noun",
+      "gloss": "perfume",
+      "bdb": [
+        "t.em.ag"
+      ],
+      "gender": "m",
+      "senses": [
+        {
+          "id": "perfume",
+          "gloss": "perfume",
+          "definition": "An aromatic preparation. The scent of the beloved's cheeks is pictured through beds of spices and perfumes.",
+          "evidence": [
+            {
+              "ref": "Sng.5.13",
+              "role": "defining"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "רֶקַח",
+      "pos": "noun",
+      "gloss": "spice mixture",
+      "bdb": [
+        "t.em.ab"
+      ],
+      "gender": "m",
+      "senses": [
+        {
+          "id": "spice-mixture",
+          "gloss": "spice mixture",
+          "definition": "A blend of aromatics used to flavor a drink. The woman offers wine seasoned with it alongside pomegranate juice.",
+          "evidence": [
+            {
+              "ref": "Sng.8.2",
               "role": "defining"
             }
           ]
