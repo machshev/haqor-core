@@ -63,6 +63,22 @@ include dwelling in 1:14 (`gn#1`), purification in 2:6 and 3:25
 (`dk2#4`), begging in 9:8 (`7dr#2`), wiping in 11:2, 12:3 and 13:5
 (`xwh#5`), and sufficiency in 14:8 (`kdw#0`).
 
+The [Acts verse reviews](../Haqor-Review/peshitta/44) cover 1,007 verses
+and 15,385 Aramaic word positions across all 28 chapters. Each English
+span selects one source word. Each word records its contextual English,
+root, dictionary form, article ID and zero-based lexeme index.
+The [Acts missing-entry report](../../doc/lexicon/acts-missing-entries.tsv)
+lists each proposed target with its SEDRA lexeme IDs and verse positions.
+New lexemes take the indicated slots after the article’s current words.
+The reviews mark provisional name roots with `root_status`.
+
+Attalia (14:25) and Italy have identical Syriac spellings. Attalia has
+its own proposed name article. Italy and the adjective “Italian” take
+separate slots in `2y6ly2`. The two cities named Antioch share a name
+article, and its report row retains both SEDRA IDs.
+Philippi takes a proposed place lexeme, `pylypws#0`, in 16:12 and 20:6.
+The personal name Philip has its own existing article.
+
 Current coverage: Matthew 1-28, Mark 1-16, Luke 1-24, John 1-21, Acts 1-28, Romans 1-16, 1 Corinthians 1-16, 2 Corinthians 1-13, Galatians 1-6, Ephesians 1-6, Philippians 1-4, Colossians 1-4, 1 Thessalonians 1-5, 2 Thessalonians 1-3, 1 Timothy 1-6, 2 Timothy 1-4, Titus 1-3, Philemon, Hebrews 1-13, James 1-5, 1 Peter 1-5, 2 Peter 1-3, 1 John 1-5, 2 John, 3 John, Jude, and Revelation 1-22
 (7,958 of 7,958 Peshitta verses; 0 remain). All Peshitta verses are translated and linked.
 All Peshitta verses use the reviewed, linked source; none requires the

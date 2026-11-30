@@ -11459,15 +11459,25 @@ mod tests {
         assert_eq!(john.roots, ["אתא", "הוא", "דמע", "ישע"]);
         assert_eq!(bible.verse_glosses(43, 11, 35).unwrap(), john.glosses);
 
-        // Acts 14:7 uses the first SEDRA gloss for each source word.
+        // Acts 14:7 puts the English auxiliary before the participle.
         let acts = bible
             .chapter_reader_metadata(44, 14, true, false, true, true)
             .unwrap()
             .remove(&7)
             .expect("Acts 14:7 metadata");
-        assert_eq!(acts.glosses, ["there", "preach", "be"]);
+        assert_eq!(acts.glosses, ["And there", "preaching", "they were"]);
         assert_eq!(acts.roots, ["תמן", "סבר", "הוא"]);
         assert_eq!(bible.verse_glosses(44, 14, 7).unwrap(), acts.glosses);
+
+        // Romans 3:16 still uses the first SEDRA gloss for each source word.
+        let romans = bible
+            .chapter_reader_metadata(45, 3, true, false, true, true)
+            .unwrap()
+            .remove(&16)
+            .expect("Romans 3:16 metadata");
+        assert_eq!(romans.glosses, ["harassment", "misery", "way"]);
+        assert_eq!(romans.roots, ["שחק", "דוא", "ארח"]);
+        assert_eq!(bible.verse_glosses(45, 3, 16).unwrap(), romans.glosses);
 
         // Mark's verse packets carry the contextual gloss on each word.
         let mark = bible
