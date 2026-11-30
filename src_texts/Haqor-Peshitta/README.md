@@ -78,6 +78,13 @@ separate slots in `2y6ly2`. The two cities named Antioch share a name
 article, and its report row retains both SEDRA IDs.
 Philippi takes a proposed place lexeme, `pylypws#0`, in 16:12 and 20:6.
 The personal name Philip has its own existing article.
+Beth-Nahrin in 2:9 and 7:2 also has a proposed article. The lexicon
+records the related Hebrew place name under `2earam-nahearayim`.
+
+Two existing lexemes need additional senses. In 2:20, `d7l#4`
+describes the day of the Lord as fearsome. In 27:29 the sailors
+themselves feel afraid. The lot in `ps#1` also means an allotted
+share in 1:17, 1:25 and 8:21.
 
 Current coverage: Matthew 1-28, Mark 1-16, Luke 1-24, John 1-21, Acts 1-28, Romans 1-16, 1 Corinthians 1-16, 2 Corinthians 1-13, Galatians 1-6, Ephesians 1-6, Philippians 1-4, Colossians 1-4, 1 Thessalonians 1-5, 2 Thessalonians 1-3, 1 Timothy 1-6, 2 Timothy 1-4, Titus 1-3, Philemon, Hebrews 1-13, James 1-5, 1 Peter 1-5, 2 Peter 1-3, 1 John 1-5, 2 John, 3 John, Jude, and Revelation 1-22
 (7,958 of 7,958 Peshitta verses; 0 remain). All Peshitta verses are translated and linked.
