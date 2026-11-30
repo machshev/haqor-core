@@ -61,7 +61,7 @@ pub fn build_haqor_lexicon(db: &Connection, dir: &Path, src_texts: &Path) -> Res
     let lexicon = read_lexicon(dir)?;
     // After the names build, whose records the name entries name.
     let people = people_records(db)?;
-    check_lexicon(&lexicon, &verses_of(db)?, Some(src_texts), Some(&people))?;
+    check_runtime_lexicon(db, &lexicon, src_texts, &people)?;
     let unknown = unknown_bdb_keys(db, "", &lexicon)?;
     if !unknown.is_empty() {
         bail!(

@@ -1620,6 +1620,7 @@ impl Checker<'_> {
         name: &NameEntry,
         entries: &[Entry],
         people: Option<&HashMap<String, (i64, String, String)>>,
+        title_forms: &HashSet<(i64, String)>,
     ) {
         let at = format!("{NAMES_DIR}/{}.json", name.id);
         self.summary.names += 1;
@@ -1729,10 +1730,13 @@ impl Checker<'_> {
                     None => self.fault(&at, format_args!("`{key}` is the key of no named record")),
                     // Groups, months and named objects can bear proper names. For
                     // these broad TIPNR categories require the record's own name.
-                    Some((_, kind, category))
+                    Some((entity_id, kind, category))
                         if kind != "person"
                             && kind != "place"
                             && category != "Supernatural"
+                            && !(category == "Title"
+                                && (key.split_once('@').is_some_and(|(id, _)| id == name.id)
+                                    || title_forms.contains(&(*entity_id, name.id.clone()))))
                             && !(kind == "other"
                                 && matches!(category.as_str(), "Group" | "Time" | "Other")
                                 && key.split_once('@').is_some_and(|(id, _)| id == name.id)) =>
@@ -1754,6 +1758,43 @@ pub fn check_lexicon(
     verses: &HashSet<i64>,
     src_texts: Option<&Path>,
     people: Option<&HashMap<String, (i64, String, String)>>,
+) -> Result<LexiconSummary> {
+    check_lexicon_with_title_forms(lexicon, verses, src_texts, people, &HashSet::new())
+}
+
+/// Validate against the runtime verses and registered spellings of named titles.
+pub fn check_runtime_lexicon(
+    db: &Connection,
+    lexicon: &Lexicon,
+    src_texts: &Path,
+    people: &HashMap<String, (i64, String, String)>,
+) -> Result<LexiconSummary> {
+    let mut query = db.prepare(
+        "SELECT entity_id, hebrew FROM name_form JOIN name_entity USING(entity_id)
+         WHERE category = 'Title'",
+    )?;
+    let mut forms = HashSet::new();
+    for row in query.query_map([], |r| Ok((r.get::<_, i64>(0)?, r.get::<_, String>(1)?)))? {
+        let (entity_id, spelling) = row?;
+        if let Ok(id) = word_id(&spelling) {
+            forms.insert((entity_id, id));
+        }
+    }
+    check_lexicon_with_title_forms(
+        lexicon,
+        &verses_of(db)?,
+        Some(src_texts),
+        Some(people),
+        &forms,
+    )
+}
+
+fn check_lexicon_with_title_forms(
+    lexicon: &Lexicon,
+    verses: &HashSet<i64>,
+    src_texts: Option<&Path>,
+    people: Option<&HashMap<String, (i64, String, String)>>,
+    title_forms: &HashSet<(i64, String)>,
 ) -> Result<LexiconSummary> {
     let mut checker = Checker {
         verses,
@@ -1826,7 +1867,7 @@ pub fn check_lexicon(
                 );
             }
         }
-        checker.name(name, &lexicon.entries, people);
+        checker.name(name, &lexicon.entries, people, title_forms);
         for key in &name.bdb {
             if let Some(other) = bdb_keys.insert(key, &name.id) {
                 checker.fault(
@@ -1852,7 +1893,7 @@ pub fn check_lexicon_dir(dir: &Path, db: &Path, src_texts: &Path) -> Result<Lexi
     let lexicon = read_lexicon(dir)?;
     let db = Connection::open(db).with_context(|| format!("opening {}", db.display()))?;
     let people = people_records(&db)?;
-    let summary = check_lexicon(&lexicon, &verses_of(&db)?, Some(src_texts), Some(&people))?;
+    let summary = check_runtime_lexicon(&db, &lexicon, src_texts, &people)?;
     let unknown = unknown_bdb_keys(&db, "", &lexicon)?;
     if !unknown.is_empty() {
         bail!(
@@ -2728,7 +2769,7 @@ mod tests {
             entries: vec![serde_json::from_str(ENTRY)?],
             names: vec![serde_json::from_str(NAME)?],
         };
-        for category in ["Group", "Time", "Other"] {
+        for category in ["Group", "Time", "Other", "Title"] {
             for (key, valid) in [("naapiyx@Gen.25.15", true), ("another@Gen.25.15", false)] {
                 lexicon.names[0].people = vec![key.into()];
                 let records = HashMap::from([(key.into(), (1, "other".into(), category.into()))]);
