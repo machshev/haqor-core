@@ -4,8 +4,8 @@
   "status": "draft",
   "created": "2026-11-30",
   "updated": "2026-11-30",
-  "gloss": "bonds, fetters",
-  "summary": "Restraints in which Agag appears before Samuel, on one reading of this difficult phrase. Job uses the same pointed plural of the bonds of the Pleiades.",
+  "gloss": "bind on, bonds",
+  "summary": "The verb describes binding something around the neck or on the head. Job speaks of the bonds of the Pleiades. Reading the same noun in the account of Agag gives the sense “in fetters.”",
   "words": [
     {
       "lemma": "מַעֲדַנּוֹת",
@@ -19,12 +19,46 @@
           "definition": "Restraints in which Agag appears before Samuel, on one reading of this difficult phrase. Job uses the same pointed plural of the bonds of the Pleiades.",
           "evidence": [
             {
-              "ref": "1Sa.15.32",
+              "ref": "Job.38.31",
               "role": "defining"
             },
             {
-              "ref": "Job.38.31",
+              "ref": "1Sa.15.32",
               "role": "example"
+            }
+          ]
+        }
+      ],
+      "bdb": [
+        "p.ds.ab"
+      ]
+    },
+    {
+      "lemma": "עָנַד",
+      "pos": "verb",
+      "gloss": "bind on",
+      "bdb": [
+        "p.ds.aa"
+      ],
+      "stems": [
+        {
+          "stem": "qal",
+          "gloss": "bind on",
+          "senses": [
+            {
+              "id": "bind-on",
+              "gloss": "bind on",
+              "definition": "Fasten something about oneself as an ornament or reminder. Proverbs speaks of tying teaching around the neck, and Job imagines binding the written charge on himself as a crown.",
+              "evidence": [
+                {
+                  "ref": "Pro.6.21",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Job.31.36",
+                  "role": "example"
+                }
+              ]
             }
           ]
         }
