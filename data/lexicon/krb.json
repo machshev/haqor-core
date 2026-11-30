@@ -31,17 +31,17 @@
   ],
   "created": "2026-11-19",
   "doctrine": [],
-  "gloss": "cherub, winged guardian",
+  "gloss": "cherub, plough",
   "id": "krb",
   "note": "The return lists use the same spelling for a place. Their shared index key is attached to the common noun. The historical relationship of the Hebrew and Akkadian terms is clearer than the direction of borrowing.",
   "root": "כרב",
   "status": "draft",
-  "summary": "Guardians stand at the approach to Eden, while the figures over the ark mark the place where Yahweh speaks to Moses. David depicts Yahweh riding on a cherub in response to his cry.",
+  "summary": "Guardians stand at the approach to Eden, while the figures over the ark mark the place where Yahweh speaks to Moses. David depicts Yahweh riding on a cherub in response to his cry. In Syriac the same spelling also serves for ploughing and the person who ploughs.",
   "tags": [
     "sanctuary",
     "glory"
   ],
-  "updated": "2026-11-20",
+  "updated": "2026-11-30",
   "words": [
     {
       "bdb": [
@@ -143,6 +143,51 @@
             }
           ],
           "gloss": "cherub"
+        }
+      ]
+    },
+    {
+      "lemma": "כּרַבֿ",
+      "lang": "syc",
+      "pos": "verb",
+      "gloss": "plough",
+      "stems": [
+        {
+          "stem": "peal",
+          "gloss": "plough",
+          "senses": [
+            {
+              "id": "plough",
+              "gloss": "plough",
+              "definition": "To turn the soil for a crop. The worker is entitled to plough in hope of sharing the harvest.",
+              "evidence": [
+                {
+                  "ref": "1Co.9.10",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "summary": "The relationship of this agricultural use to the cherub is unclear."
+    },
+    {
+      "lemma": "כָּרֻובָֿא",
+      "lang": "syc",
+      "pos": "noun",
+      "gloss": "ploughman",
+      "senses": [
+        {
+          "id": "ploughman",
+          "gloss": "ploughman",
+          "definition": "The worker who turns the soil. Paul pairs the ploughman with the one who threshes, each entitled to hope for a share of the crop.",
+          "evidence": [
+            {
+              "ref": "1Co.9.10",
+              "role": "defining"
+            }
+          ]
         }
       ]
     }

@@ -4,8 +4,8 @@
   "status": "draft",
   "created": "2026-11-30",
   "updated": "2026-11-30",
-  "gloss": "stade",
-  "summary": "A unit of distance used to describe how far the boat is from land.",
+  "gloss": "stade, racecourse",
+  "summary": "A unit of distance used to describe how far the boat is from land. In the racing image in 1 Corinthians the Syriac noun names the course itself.",
   "words": [
     {
       "lemma": "אֵסטדָֿא",
@@ -20,6 +20,25 @@
           "evidence": [
             {
               "ref": "Mat.14.24",
+              "role": "defining"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "אֵסטַדִֿיָונ",
+      "lang": "syc",
+      "pos": "noun",
+      "gloss": "racecourse",
+      "senses": [
+        {
+          "id": "racecourse",
+          "gloss": "racecourse",
+          "definition": "The place where runners compete for a prize. All the runners enter the same racecourse, though only one wins.",
+          "evidence": [
+            {
+              "ref": "1Co.9.24",
               "role": "defining"
             }
           ]
