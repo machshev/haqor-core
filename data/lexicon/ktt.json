@@ -4,8 +4,8 @@
   "status": "draft",
   "created": "2026-11-29",
   "updated": "2026-11-30",
-  "gloss": "beaten, crush",
-  "summary": "Describes the olive oil obtained by pounding, specified for the lamp and the offering. The verb describes crushing, including an injury to an animal.",
+  "gloss": "crush, beat into shape",
+  "summary": "Pounding yields oil for the lamp and offerings. In Micah, hammering reshapes weapons into farming tools.",
   "words": [
     {
       "lemma": "כָּתִית",
@@ -35,7 +35,7 @@
     {
       "lemma": "כָּתַת",
       "pos": "verb",
-      "gloss": "crush",
+      "gloss": "crush, beat into shape",
       "bdb": [
         "k.dv.aa"
       ],
@@ -52,6 +52,27 @@
                 {
                   "ref": "Lev.22.24",
                   "role": "defining"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "piel",
+          "gloss": "beat into shape",
+          "senses": [
+            {
+              "id": "beat-into-shape",
+              "gloss": "beat into shape",
+              "definition": "Hammer metal into a different form. As the nations cease fighting, they beat swords into plowshares and spears into pruning hooks.",
+              "evidence": [
+                {
+                  "ref": "Mic.4.3",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Isa.2.4",
+                  "role": "example"
                 }
               ]
             }

@@ -3,9 +3,9 @@
   "root": "הלא",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
-  "gloss": "farther, beyond",
-  "summary": "Indicates movement past a point or away from where someone stands. Israel pitches his tent beyond Migdal-eder.",
+  "updated": "2026-11-30",
+  "gloss": "farther away, beyond",
+  "summary": "The adverb describes movement beyond a point. The verb describes those driven far from home.",
   "words": [
     {
       "lemma": "הָלְאָה",
@@ -30,6 +30,33 @@
       ],
       "bdb": [
         "e.bj.aa"
+      ]
+    },
+    {
+      "lemma": "הָלָא",
+      "pos": "verb",
+      "gloss": "be driven far away",
+      "bdb": [
+        "e.bj.ab"
+      ],
+      "stems": [
+        {
+          "stem": "niphal",
+          "gloss": "be driven far away",
+          "senses": [
+            {
+              "id": "be-driven-far-away",
+              "gloss": "be driven far away",
+              "definition": "Be removed to a distant place. Yahweh promises to make those driven far away into a strong nation, alongside the limping whom he will preserve as a remnant.",
+              "evidence": [
+                {
+                  "ref": "Mic.4.7",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
       ]
     }
   ],

@@ -4,8 +4,8 @@
   "status": "draft",
   "created": "2026-11-29",
   "updated": "2026-11-30",
-  "gloss": "lean, poor",
-  "summary": "Of land, lacking fertility. Moses asks the scouts to distinguish rich land from poor land.",
+  "gloss": "lean, deficient",
+  "summary": "Land can be lean and people can waste away. Micah applies the same language to a trader’s measure that holds too little.",
   "words": [
     {
       "lemma": "רָזֶה",
@@ -71,6 +71,43 @@
           "evidence": [
             {
               "ref": "Isa.24.16",
+              "role": "defining"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "רָזוֹן",
+      "pos": "noun",
+      "gloss": "leanness, scantness",
+      "bdb": [
+        "t.bs.ad"
+      ],
+      "gender": "m",
+      "senses": [
+        {
+          "id": "leanness",
+          "gloss": "leanness, wasting",
+          "definition": "A wasting away of strength. Isaiah sets leanness against the well-fed condition of those on whom Yahweh sends it.",
+          "evidence": [
+            {
+              "ref": "Isa.10.16",
+              "role": "defining"
+            },
+            {
+              "ref": "Psa.106.15",
+              "role": "defining"
+            }
+          ]
+        },
+        {
+          "id": "short-measure",
+          "gloss": "scantness, short measure",
+          "definition": "A deficiency in quantity. An “ephah of scantness” cheats the buyer by measuring out too little grain.",
+          "evidence": [
+            {
+              "ref": "Mic.6.10",
               "role": "defining"
             }
           ]

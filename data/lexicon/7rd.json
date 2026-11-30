@@ -4,8 +4,8 @@
   "status": "draft",
   "created": "2026-11-29",
   "updated": "2026-11-30",
-  "gloss": "tremble, trembling",
-  "summary": "The verb describes a person shaking with alarm. Isaac’s reaction to the discovery that he blessed Jacob pairs the verb with the noun for the trembling itself.",
+  "gloss": "tremble, frighten",
+  "summary": "The verb describes shaking with alarm or making someone afraid. Isaac trembles when he discovers whom he has blessed. In Micah, people sit in peace with no one to frighten them.",
   "words": [
     {
       "lemma": "חֲרָדָה",
@@ -32,7 +32,7 @@
     {
       "lemma": "חָרַד",
       "pos": "verb",
-      "gloss": "tremble",
+      "gloss": "tremble, frighten",
       "stems": [
         {
           "stem": "qal",
@@ -49,6 +49,27 @@
                 },
                 {
                   "ref": "Gen.42.28",
+                  "role": "example"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "hiphil",
+          "gloss": "frighten",
+          "senses": [
+            {
+              "id": "frighten",
+              "gloss": "frighten",
+              "definition": "Cause someone to tremble with fear. Each person sits under vine and fig tree in safety because no one frightens them.",
+              "evidence": [
+                {
+                  "ref": "Mic.4.4",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Lev.26.6",
                   "role": "example"
                 }
               ]
