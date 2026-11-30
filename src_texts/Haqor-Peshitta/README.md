@@ -33,6 +33,22 @@ Some existing Syriac lexemes also need fuller definitions. Mark uses
 The garments in 11:7, 15:20 and 15:24 belong to `m2n#4`. The contextual
 gloss for `mnh#9` in 12:42 is “coins.”
 
+The [Luke verse reviews](../Haqor-Review/peshitta/42) cover all 1,151
+verses and 15,234 Aramaic word positions. Each English span selects one
+source word. The [Luke missing-entry report](../../doc/lexicon/luke-missing-entries.tsv)
+gives the intended root, dictionary form, article ID and zero-based index
+for each missing target, with every affected verse and position. New
+lexemes take the listed slots after the article's existing words. A
+proposed name article starts at slot zero. The reviews mark provisional
+name roots as filing keys where the derivation is unestablished.
+
+Some existing entries need additional senses. In Luke, `dk2#4` means
+“purification” (2:22, 5:14), `b6l#3` expresses care (10:34, 10:40),
+and `kdw#0` gives the exclamation “Enough!” (22:51).
+For two proposed Syriac name entries, the lexicon already discusses the
+corresponding Hebrew names under `9rp#3` (Zarephath, 4:26) and
+`xl7#9` (Siloam, 13:4).
+
 Current coverage: Matthew 1-28, Mark 1-16, Luke 1-24, John 1-21, Acts 1-28, Romans 1-16, 1 Corinthians 1-16, 2 Corinthians 1-13, Galatians 1-6, Ephesians 1-6, Philippians 1-4, Colossians 1-4, 1 Thessalonians 1-5, 2 Thessalonians 1-3, 1 Timothy 1-6, 2 Timothy 1-4, Titus 1-3, Philemon, Hebrews 1-13, James 1-5, 1 Peter 1-5, 2 Peter 1-3, 1 John 1-5, 2 John, 3 John, Jude, and Revelation 1-22
 (7,958 of 7,958 Peshitta verses; 0 remain). All Peshitta verses are translated and linked.
 All Peshitta verses use the reviewed, linked source; none requires the
