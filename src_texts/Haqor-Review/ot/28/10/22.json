@@ -1,6 +1,43 @@
 {
   "book": 28,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "the blessing of",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "It is",
+        "position": 2
+      },
+      {
+        "gloss": "that brings riches",
+        "position": 3
+      },
+      {
+        "gloss": "and nothing",
+        "position": 4
+      },
+      {
+        "gloss": "adds",
+        "position": 5
+      },
+      {
+        "gloss": "toil",
+        "position": 6
+      },
+      {
+        "gloss": "to it",
+        "position": 7
+      }
+    ],
+    "translation": "[It is|2] [the blessing of|0] [Yahweh|1] [that brings riches|3], [and|4] [toil|6] [adds|5] [nothing|4] [to it|7]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "brk",
           "word": 1
         },
-        "gloss": "blessing",
+        "gloss": "the blessing of",
         "language": "he",
         "lemma": "בְּרָכָה",
         "morph": "HNcfsc",
@@ -26,7 +63,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -42,7 +79,7 @@
           "existing": "hw2",
           "word": 1
         },
-        "gloss": "he/she/it",
+        "gloss": "It is",
         "language": "he",
         "lemma": "הִיא",
         "morph": "HPp3fs",
@@ -58,7 +95,7 @@
           "existing": "3xr",
           "word": 2
         },
-        "gloss": "to enrich",
+        "gloss": "that brings riches",
         "language": "he",
         "lemma": "עָשַׁר",
         "morph": "HVhi3fs",
@@ -74,7 +111,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "and nothing",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -90,7 +127,7 @@
           "existing": "ysp",
           "word": 0
         },
-        "gloss": "to add",
+        "gloss": "adds",
         "language": "he",
         "lemma": "יָסַף",
         "morph": "HVhi3ms",
@@ -122,7 +159,7 @@
           "existing": "3mm",
           "word": 1
         },
-        "gloss": "with",
+        "gloss": "to it",
         "language": "he",
         "lemma": "עִם",
         "morph": "HR/Sp3fs",

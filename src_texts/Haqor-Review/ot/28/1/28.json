@@ -1,6 +1,39 @@
 {
   "book": 28,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "they will call out to me",
+        "position": 1
+      },
+      {
+        "gloss": "but not",
+        "position": 2
+      },
+      {
+        "gloss": "I will answer",
+        "position": 3
+      },
+      {
+        "gloss": "They will diligently seek me",
+        "position": 4
+      },
+      {
+        "gloss": "but not",
+        "position": 5
+      },
+      {
+        "gloss": "they will find me",
+        "position": 6
+      }
+    ],
+    "translation": "[Then|0] [they will call out to me|1], [but|2] [I will|3] [not|2] [answer|3]. [They will diligently seek me|4], [but|5] [they will|6] [not|5] [find me|6],"
+  },
   "source": "ot",
   "verse": 28,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "2z",
           "word": 0
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "he",
         "lemma": "אָז",
         "morph": "HD",
@@ -26,7 +59,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "to call: call to",
+        "gloss": "they will call out to me",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HVqi3mp/Sp1cs",
@@ -42,7 +75,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "but not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -58,7 +91,7 @@
           "existing": "3nh",
           "word": 4
         },
-        "gloss": "to answer",
+        "gloss": "I will answer",
         "language": "he",
         "lemma": "עָנָה",
         "morph": "HVqi1cs",
@@ -74,7 +107,7 @@
           "existing": "x7r",
           "word": 1
         },
-        "gloss": "to seek",
+        "gloss": "They will diligently seek me",
         "language": "he",
         "lemma": "שָׁחַר",
         "morph": "HVpi3mp/Sp1cs",
@@ -90,7 +123,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "but not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -106,7 +139,7 @@
           "existing": "m92",
           "word": 0
         },
-        "gloss": "to find",
+        "gloss": "they will find me",
         "language": "he",
         "lemma": "מָצָא",
         "morph": "HVqi3mp/Sp1cs",

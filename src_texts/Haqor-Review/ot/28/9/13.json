@@ -1,6 +1,39 @@
 {
   "book": 28,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The woman",
+        "position": 0
+      },
+      {
+        "gloss": "Folly",
+        "position": 1
+      },
+      {
+        "gloss": "is loud",
+        "position": 2
+      },
+      {
+        "gloss": "and naive",
+        "position": 3
+      },
+      {
+        "gloss": "nothing",
+        "position": 4
+      },
+      {
+        "gloss": "She knows",
+        "position": 5
+      },
+      {
+        "gloss": "at all",
+        "position": 6
+      }
+    ],
+    "translation": "[The woman|0] [Folly|1] [is loud|2] [and naive|3]. [She|5] [knows|5] [nothing|4] [at all|6]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "2nx",
           "word": 0
         },
-        "gloss": "woman",
+        "gloss": "The woman",
         "language": "he",
         "lemma": "אִשָּׁה",
         "morph": "HNcfsc",
@@ -26,7 +59,7 @@
           "existing": "ksl",
           "word": 4
         },
-        "gloss": "stupidity",
+        "gloss": "Folly",
         "language": "he",
         "lemma": "כְּסִילוּת",
         "morph": "HNcfsa",
@@ -42,7 +75,7 @@
           "existing": "hmh",
           "word": 0
         },
-        "gloss": "to roar",
+        "gloss": "is loud",
         "language": "he",
         "lemma": "הָמָה",
         "morph": "HVqrfsa",
@@ -58,7 +91,7 @@
           "existing": "pth",
           "word": 4
         },
-        "gloss": "naivite",
+        "gloss": "and naive",
         "language": "he",
         "lemma": "פְּתַיּוּת",
         "morph": "HNcfsa",
@@ -74,7 +107,7 @@
           "existing": "blh",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "nothing",
         "language": "he",
         "lemma": "בַּל",
         "morph": "HC/Tn",
@@ -90,7 +123,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "to know",
+        "gloss": "She knows",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVqp3fs",
@@ -106,7 +139,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "what?",
+        "gloss": "at all",
         "language": "he",
         "lemma": "מָה",
         "morph": "HTi",

@@ -1,6 +1,35 @@
 {
   "book": 28,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "water",
+        "position": 0
+      },
+      {
+        "gloss": "Stolen",
+        "position": 1
+      },
+      {
+        "gloss": "is sweet",
+        "position": 2
+      },
+      {
+        "gloss": "and bread",
+        "position": 3
+      },
+      {
+        "gloss": "eaten in secret",
+        "position": 4
+      },
+      {
+        "gloss": "is delicious",
+        "position": 5
+      }
+    ],
+    "translation": "“[Stolen|1] [water|0] [is sweet|2], [and bread|3] [eaten in secret|4] [is delicious|5].”"
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -26,7 +55,7 @@
           "existing": "gnb",
           "word": 0
         },
-        "gloss": "to steal",
+        "gloss": "Stolen",
         "language": "he",
         "lemma": "גָּנַב",
         "morph": "HVqsmpa",
@@ -42,7 +71,7 @@
           "existing": "mtq",
           "word": 1
         },
-        "gloss": "be sweet",
+        "gloss": "is sweet",
         "language": "he",
         "lemma": "מָתֹק",
         "morph": "HVqi3mp",
@@ -58,7 +87,7 @@
           "existing": "l7m",
           "word": 0
         },
-        "gloss": "food: bread",
+        "gloss": "and bread",
         "language": "he",
         "lemma": "לֶחֶם",
         "morph": "HC/Ncbsc",
@@ -74,7 +103,7 @@
           "existing": "str",
           "word": 1
         },
-        "gloss": "secrecy",
+        "gloss": "eaten in secret",
         "language": "he",
         "lemma": "סֵתֶר",
         "morph": "HNcmpa",
@@ -90,7 +119,7 @@
           "existing": "n3m",
           "word": 0
         },
-        "gloss": "be pleasant",
+        "gloss": "is delicious",
         "language": "he",
         "lemma": "נָעֵם",
         "morph": "HVqi3ms",

@@ -1,6 +1,35 @@
 {
   "book": 28,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "My son",
+        "position": 0
+      },
+      {
+        "gloss": "to my wisdom",
+        "position": 1
+      },
+      {
+        "gloss": "listen attentively",
+        "position": 2
+      },
+      {
+        "gloss": "to my understanding",
+        "position": 3
+      },
+      {
+        "gloss": "incline",
+        "position": 4
+      },
+      {
+        "gloss": "your ear",
+        "position": 5
+      }
+    ],
+    "translation": "[My son|0], [listen attentively|2] [to my wisdom|1]; [incline|4] [your ear|5] [to my understanding|3]"
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: child",
+        "gloss": "My son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc/Sp1cs",
@@ -26,7 +55,7 @@
           "existing": "7km",
           "word": 0
         },
-        "gloss": "wisdom",
+        "gloss": "to my wisdom",
         "language": "he",
         "lemma": "חָכְמָה",
         "morph": "HR/Ncfsc/Sp1cs",
@@ -42,7 +71,7 @@
           "existing": "qxb",
           "word": 0
         },
-        "gloss": "to listen",
+        "gloss": "listen attentively",
         "language": "he",
         "lemma": "קָשַׁב",
         "morph": "HVhv2ms/Sh",
@@ -58,7 +87,7 @@
           "existing": "byn",
           "word": 2
         },
-        "gloss": "understanding",
+        "gloss": "to my understanding",
         "language": "he",
         "lemma": "תְּבוּנָה",
         "morph": "HR/Ncfsc/Sp1cs",
@@ -74,7 +103,7 @@
           "existing": "n6h",
           "word": 1
         },
-        "gloss": "to stretch",
+        "gloss": "incline",
         "language": "he",
         "lemma": "נָטָה",
         "morph": "HVhv2ms",
@@ -90,7 +119,7 @@
           "existing": "2zn",
           "word": 0
         },
-        "gloss": "ear",
+        "gloss": "your ear",
         "language": "he",
         "lemma": "אֹזֶן",
         "morph": "HNcfsc/Sp2ms",

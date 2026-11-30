@@ -1,6 +1,39 @@
 {
   "book": 28,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "My son",
+        "position": 0
+      },
+      {
+        "gloss": "my teaching",
+        "position": 1
+      },
+      {
+        "gloss": "not",
+        "position": 2
+      },
+      {
+        "gloss": "do forget",
+        "position": 3
+      },
+      {
+        "gloss": "and my commands",
+        "position": 4
+      },
+      {
+        "gloss": "let keep",
+        "position": 5
+      },
+      {
+        "gloss": "your heart",
+        "position": 6
+      }
+    ],
+    "translation": "[My son|0], [do|3] [not|2] [forget|3] [my teaching|1], [and|4] [let|5] [your heart|6] [keep|5] [my commands|4]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: child",
+        "gloss": "My son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc/Sp1cs",
@@ -26,7 +59,7 @@
           "existing": "yrh",
           "word": 1
         },
-        "gloss": "instruction",
+        "gloss": "my teaching",
         "language": "he",
         "lemma": "תּוֹרָה",
         "morph": "HNcfsc/Sp1cs",
@@ -58,7 +91,7 @@
           "existing": "xk7",
           "word": 0
         },
-        "gloss": "to forget",
+        "gloss": "do forget",
         "language": "he",
         "lemma": "שָׁכַח",
         "morph": "HVqj2ms",
@@ -74,7 +107,7 @@
           "existing": "9wh",
           "word": 1
         },
-        "gloss": "commandment",
+        "gloss": "and my commands",
         "language": "he",
         "lemma": "מִצְוָה",
         "morph": "HC/Ncfpc/Sp1cs",
@@ -90,7 +123,7 @@
           "existing": "n9r",
           "word": 0
         },
-        "gloss": "to watch",
+        "gloss": "let keep",
         "language": "he",
         "lemma": "נָצַר",
         "morph": "HVqj3ms",
@@ -106,7 +139,7 @@
           "existing": "lbb",
           "word": 0
         },
-        "gloss": "heart",
+        "gloss": "your heart",
         "language": "he",
         "lemma": "לֵב",
         "morph": "HNcmsc/Sp2ms",

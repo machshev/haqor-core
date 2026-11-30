@@ -1,6 +1,31 @@
 {
   "book": 28,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "if",
+        "position": 0
+      },
+      {
+        "gloss": "you seek it",
+        "position": 1
+      },
+      {
+        "gloss": "like silver",
+        "position": 2
+      },
+      {
+        "gloss": "and like hidden treasure",
+        "position": 3
+      },
+      {
+        "gloss": "search for it",
+        "position": 4
+      }
+    ],
+    "translation": "[if|0] [you seek it|1] [like silver|2] [and|3] [search for it|4] [like hidden treasure|3],"
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -26,7 +51,7 @@
           "existing": "bqx",
           "word": 0
         },
-        "gloss": "to seek",
+        "gloss": "you seek it",
         "language": "he",
         "lemma": "בָּקַשׁ",
         "morph": "HVpi2ms/Sp3fs",
@@ -42,7 +67,7 @@
           "existing": "ksp",
           "word": 0
         },
-        "gloss": "silver: money",
+        "gloss": "like silver",
         "language": "he",
         "lemma": "כֶּסֶף",
         "morph": "HRd/Ncmsa",
@@ -58,7 +83,7 @@
           "existing": "6mn",
           "word": 1
         },
-        "gloss": "treasure",
+        "gloss": "and like hidden treasure",
         "language": "he",
         "lemma": "מַטְמוֹן",
         "morph": "HC/Rd/Ncmpa",
@@ -74,7 +99,7 @@
           "existing": "7pc",
           "word": 0
         },
-        "gloss": "to search",
+        "gloss": "search for it",
         "language": "he",
         "lemma": "חָפַשׂ",
         "morph": "HVqi2ms/Sp3fs",

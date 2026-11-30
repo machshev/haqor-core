@@ -1,6 +1,35 @@
 {
   "book": 28,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "with coverings",
+        "position": 0
+      },
+      {
+        "gloss": "I have spread",
+        "position": 1
+      },
+      {
+        "gloss": "my couch",
+        "position": 2
+      },
+      {
+        "gloss": "colored",
+        "position": 3
+      },
+      {
+        "gloss": "linen of",
+        "position": 4
+      },
+      {
+        "gloss": "Egypt",
+        "position": 5
+      }
+    ],
+    "translation": "[I have spread|1] [my couch|2] {[with|0]} [coverings|0], [colored|3] [linen of|4] [Egypt|5]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -12,7 +41,7 @@
           },
           "word": 1
         },
-        "gloss": "covering",
+        "gloss": "with coverings",
         "language": "he",
         "lemma": "מַרְבָד",
         "morph": "HNcmpa",
@@ -30,7 +59,7 @@
           },
           "word": 2
         },
-        "gloss": "to spread",
+        "gloss": "I have spread",
         "language": "he",
         "lemma": "רָבַד",
         "morph": "HVqp1cs",
@@ -46,7 +75,7 @@
           "existing": "3rc",
           "word": 0
         },
-        "gloss": "bed",
+        "gloss": "my couch",
         "language": "he",
         "lemma": "עֶרֶשׂ",
         "morph": "HNcfsc/Sp1cs",
@@ -80,7 +109,7 @@
           "existing": "26n",
           "word": 0
         },
-        "gloss": "fine linen",
+        "gloss": "linen of",
         "language": "he",
         "lemma": "אֵטוּן",
         "morph": "HNcmsc",

@@ -1,6 +1,39 @@
 {
   "book": 28,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "My son",
+        "position": 0
+      },
+      {
+        "gloss": "if",
+        "position": 1
+      },
+      {
+        "gloss": "you accept",
+        "position": 2
+      },
+      {
+        "gloss": "my words",
+        "position": 3
+      },
+      {
+        "gloss": "and my commands",
+        "position": 4
+      },
+      {
+        "gloss": "store up",
+        "position": 5
+      },
+      {
+        "gloss": "within you",
+        "position": 6
+      }
+    ],
+    "translation": "[My son|0], [if|1] [you accept|2] [my words|3] [and|4] [store up|5] [my commands|4] [within you|6],"
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: child",
+        "gloss": "My son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc/Sp1cs",
@@ -42,7 +75,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "to take: recieve",
+        "gloss": "you accept",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVqi2ms",
@@ -58,7 +91,7 @@
           "existing": "2mr",
           "word": 2
         },
-        "gloss": "word",
+        "gloss": "my words",
         "language": "he",
         "lemma": "אֹמֶר",
         "morph": "HNcmpc/Sp1cs",
@@ -74,7 +107,7 @@
           "existing": "9wh",
           "word": 1
         },
-        "gloss": "commandment",
+        "gloss": "and my commands",
         "language": "he",
         "lemma": "מִצְוָה",
         "morph": "HC/Ncfpc/Sp1cs",
@@ -90,7 +123,7 @@
           "existing": "9pn",
           "word": 1
         },
-        "gloss": "to treasure",
+        "gloss": "store up",
         "language": "he",
         "lemma": "צָפַן",
         "morph": "HVqi2ms",
@@ -106,7 +139,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "with",
+        "gloss": "within you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR/Sp2fs",

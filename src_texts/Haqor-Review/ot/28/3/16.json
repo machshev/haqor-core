@@ -1,6 +1,35 @@
 {
   "book": 28,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Length of",
+        "position": 0
+      },
+      {
+        "gloss": "days",
+        "position": 1
+      },
+      {
+        "gloss": "is in her right hand",
+        "position": 2
+      },
+      {
+        "gloss": "in her left hand",
+        "position": 3
+      },
+      {
+        "gloss": "are riches",
+        "position": 4
+      },
+      {
+        "gloss": "and honor",
+        "position": 5
+      }
+    ],
+    "translation": "[Length of|0] [days|1] {[is|2]} [in her right hand|2]; [in her left hand|3] {[are|4]} [riches|4] [and honor|5]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "2rk",
           "word": 0
         },
-        "gloss": "length",
+        "gloss": "Length of",
         "language": "he",
         "lemma": "אֹרֶךְ",
         "morph": "HNcmsc",
@@ -26,7 +55,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "day",
+        "gloss": "days",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HNcmpa",
@@ -42,7 +71,7 @@
           "existing": "ymn",
           "word": 0
         },
-        "gloss": "right",
+        "gloss": "is in her right hand",
         "language": "he",
         "lemma": "יָמִין",
         "morph": "HR/Ncfsc/Sp3fs",
@@ -58,7 +87,7 @@
           "existing": "cm2l",
           "word": 0
         },
-        "gloss": "left",
+        "gloss": "in her left hand",
         "language": "he",
         "lemma": "שְׂמֹאל",
         "morph": "HR/Ncmsc/Sp3fs",
@@ -74,7 +103,7 @@
           "existing": "3xr",
           "word": 0
         },
-        "gloss": "riches",
+        "gloss": "are riches",
         "language": "he",
         "lemma": "עֹשֶׁר",
         "morph": "HNcmsa",
@@ -90,7 +119,7 @@
           "existing": "kbd",
           "word": 0
         },
-        "gloss": "glory",
+        "gloss": "and honor",
         "language": "he",
         "lemma": "כָּבוֹד",
         "morph": "HC/Ncbsa",

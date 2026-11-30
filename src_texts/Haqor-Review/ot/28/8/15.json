@@ -1,6 +1,35 @@
 {
   "book": 28,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "By me",
+        "position": 0
+      },
+      {
+        "gloss": "kings",
+        "position": 1
+      },
+      {
+        "gloss": "reign",
+        "position": 2
+      },
+      {
+        "gloss": "and rulers",
+        "position": 3
+      },
+      {
+        "gloss": "decree",
+        "position": 4
+      },
+      {
+        "gloss": "what is just",
+        "position": 5
+      }
+    ],
+    "translation": "[By me|0] [kings|1] [reign|2] [and rulers|3] [decree|4] [what is just|5]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "me",
+        "gloss": "By me",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp1cs",
@@ -26,7 +55,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "kings",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HNcmpa",
@@ -42,7 +71,7 @@
           "existing": "mlk",
           "word": 1
         },
-        "gloss": "to reign",
+        "gloss": "reign",
         "language": "he",
         "lemma": "מָלַךְ",
         "morph": "HVqi3mp",
@@ -58,7 +87,7 @@
           "existing": "rzn",
           "word": 0
         },
-        "gloss": "to rule",
+        "gloss": "and rulers",
         "language": "he",
         "lemma": "רָזַן",
         "morph": "HC/Vqrmpa",
@@ -74,7 +103,7 @@
           "existing": "7qq",
           "word": 2
         },
-        "gloss": "to decree",
+        "gloss": "decree",
         "language": "he",
         "lemma": "חָקַק",
         "morph": "HVmi3mp",
@@ -90,7 +119,7 @@
           "existing": "9dq",
           "word": 2
         },
-        "gloss": "righteousness",
+        "gloss": "what is just",
         "language": "he",
         "lemma": "צֶדֶק",
         "morph": "HNcmsa",

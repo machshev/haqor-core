@@ -1,6 +1,39 @@
 {
   "book": 28,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "If",
+        "position": 0
+      },
+      {
+        "gloss": "you are wise",
+        "position": 1
+      },
+      {
+        "gloss": "your wisdom is",
+        "position": 2
+      },
+      {
+        "gloss": "for your own benefit",
+        "position": 3
+      },
+      {
+        "gloss": "If you mock",
+        "position": 4
+      },
+      {
+        "gloss": "alone",
+        "position": 5
+      },
+      {
+        "gloss": "you will bear the consequences",
+        "position": 6
+      }
+    ],
+    "translation": "[If|0] [you are wise|1], [your wisdom is|2] [for your own benefit|3]. [If you mock|4], [you|6] [alone|5] [will bear the consequences|6]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "If",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -26,7 +59,7 @@
           "existing": "7km",
           "word": 2
         },
-        "gloss": "be wise",
+        "gloss": "you are wise",
         "language": "he",
         "lemma": "חָכַם",
         "morph": "HVqp2ms",
@@ -42,7 +75,7 @@
           "existing": "7km",
           "word": 2
         },
-        "gloss": "be wise",
+        "gloss": "your wisdom is",
         "language": "he",
         "lemma": "חָכַם",
         "morph": "HVqp2ms",
@@ -58,7 +91,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "you",
+        "gloss": "for your own benefit",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2fs",
@@ -74,7 +107,7 @@
           "existing": "ly9",
           "word": 0
         },
-        "gloss": "to mock",
+        "gloss": "If you mock",
         "language": "he",
         "lemma": "לִיץ",
         "morph": "HC/Vqp2ms",
@@ -106,7 +139,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "to lift: bear",
+        "gloss": "you will bear the consequences",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqi2ms",

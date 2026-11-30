@@ -1,6 +1,43 @@
 {
   "book": 28,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "At the head of",
+        "position": 0
+      },
+      {
+        "gloss": "the noisy streets",
+        "position": 1
+      },
+      {
+        "gloss": "she calls out",
+        "position": 2
+      },
+      {
+        "gloss": "At the entrances to",
+        "position": 3
+      },
+      {
+        "gloss": "the gates",
+        "position": 4
+      },
+      {
+        "gloss": "in the city",
+        "position": 5
+      },
+      {
+        "gloss": "these words",
+        "position": 6
+      },
+      {
+        "gloss": "she speaks",
+        "position": 7
+      }
+    ],
+    "translation": "[At the head of|0] [the noisy streets|1] [she calls out|2]. [At the entrances to|3] [the gates|4] [in the city|5], [she speaks|7] [these words|6],"
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "head: top",
+        "gloss": "At the head of",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HR/Ncmsc",
@@ -26,7 +63,7 @@
           "existing": "hmh",
           "word": 0
         },
-        "gloss": "to roar",
+        "gloss": "the noisy streets",
         "language": "he",
         "lemma": "הָמָה",
         "morph": "HVqrfpa",
@@ -42,7 +79,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "to call: call out",
+        "gloss": "she calls out",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HVqi3fs",
@@ -58,7 +95,7 @@
           "existing": "pt7",
           "word": 1
         },
-        "gloss": "entrance",
+        "gloss": "At the entrances to",
         "language": "he",
         "lemma": "פֶּתַח",
         "morph": "HR/Ncmpc",
@@ -74,7 +111,7 @@
           "existing": "x3r",
           "word": 0
         },
-        "gloss": "gate",
+        "gloss": "the gates",
         "language": "he",
         "lemma": "שַׁעַר",
         "morph": "HNcmpa",
@@ -90,7 +127,7 @@
           "existing": "3yr",
           "word": 0
         },
-        "gloss": "city",
+        "gloss": "in the city",
         "language": "he",
         "lemma": "עִיר",
         "morph": "HRd/Ncfsa",
@@ -106,7 +143,7 @@
           "existing": "2mr",
           "word": 2
         },
-        "gloss": "word",
+        "gloss": "these words",
         "language": "he",
         "lemma": "אֹמֶר",
         "morph": "HNcmpc/Sp3fs",
@@ -122,7 +159,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "she speaks",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqi3fs",

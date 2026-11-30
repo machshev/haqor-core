@@ -1,6 +1,47 @@
 {
   "book": 28,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "not",
+        "position": 0
+      },
+      {
+        "gloss": "Do say",
+        "position": 1
+      },
+      {
+        "gloss": "to your neighbor",
+        "position": 2
+      },
+      {
+        "gloss": "Go",
+        "position": 3
+      },
+      {
+        "gloss": "and come back",
+        "position": 4
+      },
+      {
+        "gloss": "and tomorrow",
+        "position": 5
+      },
+      {
+        "gloss": "I will give it to you",
+        "position": 6
+      },
+      {
+        "gloss": "when it is",
+        "position": 7
+      },
+      {
+        "gloss": "already with you",
+        "position": 8
+      }
+    ],
+    "translation": "[Do|1] [not|0] [say|1] [to your neighbor|2], “[Go|3] [and come back|4], [and tomorrow|5] [I will give it to you|6],” [when it is|7] [already with you|8]."
+  },
   "source": "ot",
   "verse": 28,
   "words": [
@@ -26,7 +67,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "Do say",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqj2ms",
@@ -42,7 +83,7 @@
           "existing": "r3h",
           "word": 1
         },
-        "gloss": "neighbor",
+        "gloss": "to your neighbor",
         "language": "he",
         "lemma": "רֵעַ",
         "morph": "HR/Ncmsc/Sp2ms",
@@ -58,7 +99,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "to go: went",
+        "gloss": "Go",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqv2ms",
@@ -74,7 +115,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "to return: again",
+        "gloss": "and come back",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HC/Vqv2ms",
@@ -90,7 +131,7 @@
           "existing": "m7r",
           "word": 0
         },
-        "gloss": "tomorrow",
+        "gloss": "and tomorrow",
         "language": "he",
         "lemma": "מָחָר",
         "morph": "HC/Ncmsa",
@@ -106,7 +147,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "to give: give",
+        "gloss": "I will give it to you",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqi1cs",
@@ -122,7 +163,7 @@
           "existing": "yx",
           "word": 0
         },
-        "gloss": "there",
+        "gloss": "when it is",
         "language": "he",
         "lemma": "יֵשׁ",
         "morph": "HC/Tm",
@@ -138,7 +179,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "with",
+        "gloss": "already with you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR/Sp2fs",

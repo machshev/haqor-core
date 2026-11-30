@@ -1,6 +1,39 @@
 {
   "book": 28,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He was passing",
+        "position": 0
+      },
+      {
+        "gloss": "along the street",
+        "position": 1
+      },
+      {
+        "gloss": "near",
+        "position": 2
+      },
+      {
+        "gloss": "her corner",
+        "position": 3
+      },
+      {
+        "gloss": "and the road to",
+        "position": 4
+      },
+      {
+        "gloss": "her house",
+        "position": 5
+      },
+      {
+        "gloss": "he took",
+        "position": 6
+      }
+    ],
+    "translation": "[He was passing|0] [along the street|1] [near|2] [her corner|3], [and|4] [he took|6] [the road to|4] [her house|5],"
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "to pass",
+        "gloss": "He was passing",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVqrmsa",
@@ -26,7 +59,7 @@
           "existing": "xwq",
           "word": 1
         },
-        "gloss": "street",
+        "gloss": "along the street",
         "language": "he",
         "lemma": "שׁוּק",
         "morph": "HRd/Ncmsa",
@@ -42,7 +75,7 @@
           "existing": "29l",
           "word": 0
         },
-        "gloss": "beside",
+        "gloss": "near",
         "language": "he",
         "lemma": "אֵצֶל",
         "morph": "HR",
@@ -58,7 +91,7 @@
           "existing": "pnh",
           "word": 7
         },
-        "gloss": "corner",
+        "gloss": "her corner",
         "language": "he",
         "lemma": "פִּנָּה",
         "morph": "HNcfsc/Sp3fs",
@@ -74,7 +107,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "way: road",
+        "gloss": "and the road to",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HC/Ncbsc",
@@ -90,7 +123,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "house: home",
+        "gloss": "her house",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc/Sp3fs",
@@ -106,7 +139,7 @@
           "existing": "93d",
           "word": 0
         },
-        "gloss": "to march",
+        "gloss": "he took",
         "language": "he",
         "lemma": "צָעַד",
         "morph": "HVqi3ms",

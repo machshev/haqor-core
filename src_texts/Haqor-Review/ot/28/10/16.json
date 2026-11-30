@@ -1,6 +1,35 @@
 {
   "book": 28,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The wages of",
+        "position": 0
+      },
+      {
+        "gloss": "the righteous",
+        "position": 1
+      },
+      {
+        "gloss": "lead to life",
+        "position": 2
+      },
+      {
+        "gloss": "the income of",
+        "position": 3
+      },
+      {
+        "gloss": "the wicked",
+        "position": 4
+      },
+      {
+        "gloss": "to sin",
+        "position": 5
+      }
+    ],
+    "translation": "[The wages of|0] [the righteous|1] [lead to life|2], [the income of|3] [the wicked|4] [to sin|5]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "p3l",
           "word": 2
         },
-        "gloss": "wages",
+        "gloss": "The wages of",
         "language": "he",
         "lemma": "פְּעֻלָּה",
         "morph": "HNcfsc",
@@ -26,7 +55,7 @@
           "existing": "9dq",
           "word": 0
         },
-        "gloss": "righteous",
+        "gloss": "the righteous",
         "language": "he",
         "lemma": "צַדִּיק",
         "morph": "HAamsa",
@@ -42,7 +71,7 @@
           "existing": "7yh",
           "word": 2
         },
-        "gloss": "life",
+        "gloss": "lead to life",
         "language": "he",
         "lemma": "חַיִּים",
         "morph": "HR/Ncmpa",
@@ -58,7 +87,7 @@
           "existing": "bw2",
           "word": 1
         },
-        "gloss": "produce",
+        "gloss": "the income of",
         "language": "he",
         "lemma": "תְּבוּאָה",
         "morph": "HNcfsc",
@@ -74,7 +103,7 @@
           "existing": "rx3",
           "word": 0
         },
-        "gloss": "wicked",
+        "gloss": "the wicked",
         "language": "he",
         "lemma": "רָשָׁע",
         "morph": "HAamsa",
@@ -90,7 +119,7 @@
           "existing": "762",
           "word": 0
         },
-        "gloss": "sin",
+        "gloss": "to sin",
         "language": "he",
         "lemma": "חַטָּאת",
         "morph": "HR/Ncfsa",

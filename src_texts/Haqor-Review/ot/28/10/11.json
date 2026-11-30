@@ -1,6 +1,43 @@
 {
   "book": 28,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "is a fountain of",
+        "position": 0
+      },
+      {
+        "gloss": "life",
+        "position": 1
+      },
+      {
+        "gloss": "The mouth of",
+        "position": 2
+      },
+      {
+        "gloss": "the righteous",
+        "position": 3
+      },
+      {
+        "gloss": "but the mouth of",
+        "position": 4
+      },
+      {
+        "gloss": "the wicked",
+        "position": 5
+      },
+      {
+        "gloss": "conceals",
+        "position": 6
+      },
+      {
+        "gloss": "violence",
+        "position": 7
+      }
+    ],
+    "translation": "[The mouth of|2] [the righteous|3] [is a fountain of|0] [life|1], [but the mouth of|4] [the wicked|5] [conceals|6] [violence|7]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "qwr",
           "word": 0
         },
-        "gloss": "fountain",
+        "gloss": "is a fountain of",
         "language": "he",
         "lemma": "מָקוֹר",
         "morph": "HNcmsc",
@@ -42,7 +79,7 @@
           "existing": "ph",
           "word": 0
         },
-        "gloss": "lip",
+        "gloss": "The mouth of",
         "language": "he",
         "lemma": "פֶּה",
         "morph": "HNcmsc",
@@ -58,7 +95,7 @@
           "existing": "9dq",
           "word": 0
         },
-        "gloss": "righteous",
+        "gloss": "the righteous",
         "language": "he",
         "lemma": "צַדִּיק",
         "morph": "HAamsa",
@@ -74,7 +111,7 @@
           "existing": "ph",
           "word": 0
         },
-        "gloss": "lip",
+        "gloss": "but the mouth of",
         "language": "he",
         "lemma": "פֶּה",
         "morph": "HC/Ncmsc",
@@ -90,7 +127,7 @@
           "existing": "rx3",
           "word": 0
         },
-        "gloss": "wicked",
+        "gloss": "the wicked",
         "language": "he",
         "lemma": "רָשָׁע",
         "morph": "HAampa",
@@ -106,7 +143,7 @@
           "existing": "ksh",
           "word": 0
         },
-        "gloss": "to cover",
+        "gloss": "conceals",
         "language": "he",
         "lemma": "כָּסָה",
         "morph": "HVpi3ms",

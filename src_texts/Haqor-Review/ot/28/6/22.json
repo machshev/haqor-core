@@ -1,6 +1,47 @@
 {
   "book": 28,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "When you walk",
+        "position": 0
+      },
+      {
+        "gloss": "it will guide",
+        "position": 1
+      },
+      {
+        "gloss": "you",
+        "position": 2
+      },
+      {
+        "gloss": "When you lie down",
+        "position": 3
+      },
+      {
+        "gloss": "it will watch",
+        "position": 4
+      },
+      {
+        "gloss": "over you",
+        "position": 5
+      },
+      {
+        "gloss": "When you wake",
+        "position": 6
+      },
+      {
+        "gloss": "it",
+        "position": 7
+      },
+      {
+        "gloss": "will speak with you",
+        "position": 8
+      }
+    ],
+    "translation": "[When you walk|0], [it will guide|1] [you|2]. [When you lie down|3], [it will watch|4] [over you|5]. [When you wake|6], [it|7] [will speak with you|8]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "to go: walk",
+        "gloss": "When you walk",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HR/Vtc/Sp2ms",
@@ -26,7 +67,7 @@
           "existing": "n7h",
           "word": 0
         },
-        "gloss": "to lead",
+        "gloss": "it will guide",
         "language": "he",
         "lemma": "נָחָה",
         "morph": "HVhi3fs",
@@ -42,7 +83,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2fs",
@@ -58,7 +99,7 @@
           "existing": "xkb",
           "word": 0
         },
-        "gloss": "to lie down: lay down",
+        "gloss": "When you lie down",
         "language": "he",
         "lemma": "שָׁכַב",
         "morph": "HR/Vqc/Sp2ms",
@@ -74,7 +115,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "to keep: guard",
+        "gloss": "it will watch",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HVqi3fs",
@@ -90,7 +131,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "over you",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp2ms",
@@ -106,7 +147,7 @@
           "existing": "qy9",
           "word": 0
         },
-        "gloss": "to awake",
+        "gloss": "When you wake",
         "language": "he",
         "lemma": "קִיץ",
         "morph": "HC/Vhq2ms",
@@ -122,7 +163,7 @@
           "existing": "hw2",
           "word": 1
         },
-        "gloss": "he/she/it",
+        "gloss": "it",
         "language": "he",
         "lemma": "הִיא",
         "morph": "HPp3fs",
@@ -138,7 +179,7 @@
           "existing": "cy7",
           "word": 1
         },
-        "gloss": "to muse",
+        "gloss": "will speak with you",
         "language": "he",
         "lemma": "שִׂיחַ",
         "morph": "HVqi3fs/Sp2ms",

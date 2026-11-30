@@ -1,6 +1,35 @@
 {
   "book": 28,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The memory of",
+        "position": 0
+      },
+      {
+        "gloss": "the righteous",
+        "position": 1
+      },
+      {
+        "gloss": "is a blessing",
+        "position": 2
+      },
+      {
+        "gloss": "but the name of",
+        "position": 3
+      },
+      {
+        "gloss": "the wicked",
+        "position": 4
+      },
+      {
+        "gloss": "will rot",
+        "position": 5
+      }
+    ],
+    "translation": "[The memory of|0] [the righteous|1] [is a blessing|2], [but the name of|3] [the wicked|4] [will rot|5]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "zkr",
           "word": 2
         },
-        "gloss": "memorial",
+        "gloss": "The memory of",
         "language": "he",
         "lemma": "זֵכֶר",
         "morph": "HNcmsc",
@@ -26,7 +55,7 @@
           "existing": "9dq",
           "word": 0
         },
-        "gloss": "righteous",
+        "gloss": "the righteous",
         "language": "he",
         "lemma": "צַדִּיק",
         "morph": "HAamsa",
@@ -42,7 +71,7 @@
           "existing": "brk",
           "word": 1
         },
-        "gloss": "blessing",
+        "gloss": "is a blessing",
         "language": "he",
         "lemma": "בְּרָכָה",
         "morph": "HR/Ncfsa",
@@ -58,7 +87,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "name",
+        "gloss": "but the name of",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HC/Ncmsc",
@@ -74,7 +103,7 @@
           "existing": "rx3",
           "word": 0
         },
-        "gloss": "wicked",
+        "gloss": "the wicked",
         "language": "he",
         "lemma": "רָשָׁע",
         "morph": "HAampa",
@@ -92,7 +121,7 @@
           },
           "word": 2
         },
-        "gloss": "to rot",
+        "gloss": "will rot",
         "language": "he",
         "lemma": "רָקֵב",
         "morph": "HVqi3ms",

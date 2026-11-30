@@ -1,6 +1,39 @@
 {
   "book": 28,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "By me",
+        "position": 0
+      },
+      {
+        "gloss": "princes",
+        "position": 1
+      },
+      {
+        "gloss": "rule",
+        "position": 2
+      },
+      {
+        "gloss": "and nobles",
+        "position": 3
+      },
+      {
+        "gloss": "all",
+        "position": 4
+      },
+      {
+        "gloss": "who judge",
+        "position": 5
+      },
+      {
+        "gloss": "justly",
+        "position": 6
+      }
+    ],
+    "translation": "[By me|0] [princes|1] [rule|2], [and nobles|3], [all|4] [who judge|5] [justly|6]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "me",
+        "gloss": "By me",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp1cs",
@@ -26,7 +59,7 @@
           "existing": "crh",
           "word": 0
         },
-        "gloss": "ruler",
+        "gloss": "princes",
         "language": "he",
         "lemma": "שַׂר",
         "morph": "HNcmpa",
@@ -42,7 +75,7 @@
           "existing": "crh",
           "word": 2
         },
-        "gloss": "to rule",
+        "gloss": "rule",
         "language": "he",
         "lemma": "שָׂרַר",
         "morph": "HVqi3mp",
@@ -58,7 +91,7 @@
           "existing": "ndb",
           "word": 0
         },
-        "gloss": "noble",
+        "gloss": "and nobles",
         "language": "he",
         "lemma": "נָדִיב",
         "morph": "HC/Aampa",
@@ -90,7 +123,7 @@
           "existing": "xp6",
           "word": 1
         },
-        "gloss": "to judge",
+        "gloss": "who judge",
         "language": "he",
         "lemma": "שָׁפַט",
         "morph": "HVqrmpc",
@@ -106,7 +139,7 @@
           "existing": "9dq",
           "word": 2
         },
-        "gloss": "righteousness",
+        "gloss": "justly",
         "language": "he",
         "lemma": "צֶדֶק",
         "morph": "HNcmsa",

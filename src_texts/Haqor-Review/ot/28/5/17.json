@@ -1,6 +1,35 @@
 {
   "book": 28,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Let them be",
+        "position": 0
+      },
+      {
+        "gloss": "for you",
+        "position": 1
+      },
+      {
+        "gloss": "for you alone",
+        "position": 2
+      },
+      {
+        "gloss": "and not",
+        "position": 3
+      },
+      {
+        "gloss": "for strangers",
+        "position": 4
+      },
+      {
+        "gloss": "with you",
+        "position": 5
+      }
+    ],
+    "translation": "[Let them be|0] [for you|1], [for you alone|2], [and not|3] [for strangers|4] [with you|5]."
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "to be",
+        "gloss": "Let them be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqj3mp",
@@ -26,7 +55,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "you",
+        "gloss": "for you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2ms",
@@ -42,7 +71,7 @@
           "existing": "bdd",
           "word": 0
         },
-        "gloss": "alone",
+        "gloss": "for you alone",
         "language": "he",
         "lemma": "בַּד",
         "morph": "HR/Ncmsc/Sp2ms",
@@ -58,7 +87,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "nothing",
+        "gloss": "and not",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HC/Tn",
@@ -74,7 +103,7 @@
           "existing": "zwr",
           "word": 0
         },
-        "gloss": "be a stranger",
+        "gloss": "for strangers",
         "language": "he",
         "lemma": "זוּר",
         "morph": "HR/Aampa",
@@ -90,7 +119,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "with",
+        "gloss": "with you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR/Sp2ms",

@@ -1,6 +1,39 @@
 {
   "book": 28,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "If",
+        "position": 0
+      },
+      {
+        "gloss": "you lie down",
+        "position": 1
+      },
+      {
+        "gloss": "not",
+        "position": 2
+      },
+      {
+        "gloss": "you will be in dread",
+        "position": 3
+      },
+      {
+        "gloss": "You will lie down",
+        "position": 4
+      },
+      {
+        "gloss": "and will be pleasant",
+        "position": 5
+      },
+      {
+        "gloss": "your sleep",
+        "position": 6
+      }
+    ],
+    "translation": "[If|0] [you lie down|1], [you will|3] [not|2] [be in dread|3]. [You will lie down|4], [and|5] [your sleep|6] [will be pleasant|5]."
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "If",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -26,7 +59,7 @@
           "existing": "xkb",
           "word": 0
         },
-        "gloss": "to lie down: lay down",
+        "gloss": "you lie down",
         "language": "he",
         "lemma": "שָׁכַב",
         "morph": "HVqi2ms",
@@ -58,7 +91,7 @@
           "existing": "p7d",
           "word": 0
         },
-        "gloss": "to dread",
+        "gloss": "you will be in dread",
         "language": "he",
         "lemma": "פָּחַד",
         "morph": "HVqi2ms",
@@ -74,7 +107,7 @@
           "existing": "xkb",
           "word": 0
         },
-        "gloss": "to lie down: lay down",
+        "gloss": "You will lie down",
         "language": "he",
         "lemma": "שָׁכַב",
         "morph": "HC/Vqq2ms",
@@ -90,7 +123,7 @@
           "existing": "3rb",
           "word": 9
         },
-        "gloss": "to please",
+        "gloss": "and will be pleasant",
         "language": "he",
         "lemma": "עָרַב",
         "morph": "HC/Vqq3fs",
@@ -106,7 +139,7 @@
           "existing": "yxn",
           "word": 2
         },
-        "gloss": "sleep",
+        "gloss": "your sleep",
         "language": "he",
         "lemma": "שֵׁנָה",
         "morph": "HNcfsc/Sp2ms",

@@ -1,6 +1,35 @@
 {
   "book": 28,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Come",
+        "position": 0
+      },
+      {
+        "gloss": "eat",
+        "position": 1
+      },
+      {
+        "gloss": "my bread",
+        "position": 2
+      },
+      {
+        "gloss": "and drink",
+        "position": 3
+      },
+      {
+        "gloss": "the wine",
+        "position": 4
+      },
+      {
+        "gloss": "I have mixed",
+        "position": 5
+      }
+    ],
+    "translation": "“[Come|0], [eat|1] [my bread|2], [and drink|3] [the wine|4] [I have mixed|5]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "to go: come!",
+        "gloss": "Come",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqv2mp",
@@ -26,7 +55,7 @@
           "existing": "l7m",
           "word": 2
         },
-        "gloss": "to feed on",
+        "gloss": "eat",
         "language": "he",
         "lemma": "לָחַם",
         "morph": "HVqv2mp",
@@ -42,7 +71,7 @@
           "existing": "l7m",
           "word": 0
         },
-        "gloss": "food: bread",
+        "gloss": "my bread",
         "language": "he",
         "lemma": "לֶחֶם",
         "morph": "HR/Ncbsc/Sp1cs",
@@ -58,7 +87,7 @@
           "existing": "xth",
           "word": 0
         },
-        "gloss": "to drink",
+        "gloss": "and drink",
         "language": "he",
         "lemma": "שָׁתָה",
         "morph": "HC/Vqv2mp",
@@ -74,7 +103,7 @@
           "existing": "yyn",
           "word": 0
         },
-        "gloss": "wine",
+        "gloss": "the wine",
         "language": "he",
         "lemma": "יַיִן",
         "morph": "HR/Ncmsa",
@@ -90,7 +119,7 @@
           "existing": "msk",
           "word": 1
         },
-        "gloss": "to mix",
+        "gloss": "I have mixed",
         "language": "he",
         "lemma": "מָסַךְ",
         "morph": "HVqp1cs",

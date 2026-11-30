@@ -1,6 +1,39 @@
 {
   "book": 28,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "is better",
+        "position": 0
+      },
+      {
+        "gloss": "My fruit",
+        "position": 1
+      },
+      {
+        "gloss": "than gold",
+        "position": 2
+      },
+      {
+        "gloss": "even fine gold",
+        "position": 3
+      },
+      {
+        "gloss": "and my yield",
+        "position": 4
+      },
+      {
+        "gloss": "better than silver",
+        "position": 5
+      },
+      {
+        "gloss": "choice",
+        "position": 6
+      }
+    ],
+    "translation": "[My fruit|1] [is better|0] [than gold|2], [even fine gold|3], [and my yield|4] [better than|5] [choice|6] [silver|5]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "6wb",
           "word": 0
         },
-        "gloss": "pleasant",
+        "gloss": "is better",
         "language": "he",
         "lemma": "טוֹב",
         "morph": "HAamsa",
@@ -26,7 +59,7 @@
           "existing": "prh",
           "word": 0
         },
-        "gloss": "fruit",
+        "gloss": "My fruit",
         "language": "he",
         "lemma": "פְּרִי",
         "morph": "HNcmsc/Sp1cs",
@@ -42,7 +75,7 @@
           "existing": "7r9",
           "word": 0
         },
-        "gloss": "gold",
+        "gloss": "than gold",
         "language": "he",
         "lemma": "חָרוּץ",
         "morph": "HR/Ncmsa",
@@ -58,7 +91,7 @@
           "existing": "pzz",
           "word": 0
         },
-        "gloss": "pure gold",
+        "gloss": "even fine gold",
         "language": "he",
         "lemma": "פָּז",
         "morph": "HC/R/Ncmsa",
@@ -74,7 +107,7 @@
           "existing": "bw2",
           "word": 1
         },
-        "gloss": "produce",
+        "gloss": "and my yield",
         "language": "he",
         "lemma": "תְּבוּאָה",
         "morph": "HC/Ncfsc/Sp1cs",
@@ -90,7 +123,7 @@
           "existing": "ksp",
           "word": 0
         },
-        "gloss": "silver: money",
+        "gloss": "better than silver",
         "language": "he",
         "lemma": "כֶּסֶף",
         "morph": "HR/Ncmsa",
@@ -106,7 +139,7 @@
           "existing": "b7r",
           "word": 0
         },
-        "gloss": "to choose",
+        "gloss": "choice",
         "language": "he",
         "lemma": "בָּחַר",
         "morph": "HVNrmsa",

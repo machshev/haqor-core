@@ -1,6 +1,43 @@
 {
   "book": 28,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "When you walk",
+        "position": 0
+      },
+      {
+        "gloss": "not",
+        "position": 1
+      },
+      {
+        "gloss": "will be hindered",
+        "position": 2
+      },
+      {
+        "gloss": "your steps",
+        "position": 3
+      },
+      {
+        "gloss": "and if",
+        "position": 4
+      },
+      {
+        "gloss": "you run",
+        "position": 5
+      },
+      {
+        "gloss": "not",
+        "position": 6
+      },
+      {
+        "gloss": "you will stumble",
+        "position": 7
+      }
+    ],
+    "translation": "[When you walk|0], [your steps|3] [will|2] [not|1] [be hindered|2], [and if|4] [you run|5], [you will|7] [not|6] [stumble|7]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "to go: walk",
+        "gloss": "When you walk",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HR/Vqc/Sp2ms",
@@ -42,7 +79,7 @@
           "existing": "9rr",
           "word": 3
         },
-        "gloss": "be distressed",
+        "gloss": "will be hindered",
         "language": "he",
         "lemma": "צָרַר",
         "morph": "HVqi3ms",
@@ -58,7 +95,7 @@
           "existing": "93d",
           "word": 1
         },
-        "gloss": "step",
+        "gloss": "your steps",
         "language": "he",
         "lemma": "צַעַד",
         "morph": "HNcmsc/Sp2ms",
@@ -74,7 +111,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "and if",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC/C",
@@ -90,7 +127,7 @@
           "existing": "rw9",
           "word": 0
         },
-        "gloss": "to run: run",
+        "gloss": "you run",
         "language": "he",
         "lemma": "רוּץ",
         "morph": "HVqi2ms",
@@ -122,7 +159,7 @@
           "existing": "kxl",
           "word": 0
         },
-        "gloss": "to stumble",
+        "gloss": "you will stumble",
         "language": "he",
         "lemma": "כָּשַׁל",
         "morph": "HVNi2ms",

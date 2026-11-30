@@ -1,6 +1,35 @@
 {
   "book": 28,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Her feet",
+        "position": 0
+      },
+      {
+        "gloss": "go down to",
+        "position": 1
+      },
+      {
+        "gloss": "death",
+        "position": 2
+      },
+      {
+        "gloss": "the grave",
+        "position": 3
+      },
+      {
+        "gloss": "Her steps",
+        "position": 4
+      },
+      {
+        "gloss": "lead straight to",
+        "position": 5
+      }
+    ],
+    "translation": "[Her feet|0] [go down to|1] [death|2]. [Her steps|4] [lead straight to|5] [the grave|3]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "rgl",
           "word": 0
         },
-        "gloss": "foot",
+        "gloss": "Her feet",
         "language": "he",
         "lemma": "רֶגֶל",
         "morph": "HNcfdc/Sp3fs",
@@ -26,7 +55,7 @@
           "existing": "yrd",
           "word": 0
         },
-        "gloss": "to go down",
+        "gloss": "go down to",
         "language": "he",
         "lemma": "יָרַד",
         "morph": "HVqrfpa",
@@ -58,7 +87,7 @@
           "existing": "x2l",
           "word": 1
         },
-        "gloss": "Shᵉ’ōl",
+        "gloss": "the grave",
         "language": "he",
         "lemma": "שְׁאוֹל",
         "morph": "HNp",
@@ -74,7 +103,7 @@
           "existing": "93d",
           "word": 1
         },
-        "gloss": "step",
+        "gloss": "Her steps",
         "language": "he",
         "lemma": "צַעַד",
         "morph": "HNcmpc/Sp3fs",
@@ -90,7 +119,7 @@
           "existing": "tmk",
           "word": 0
         },
-        "gloss": "to grasp",
+        "gloss": "lead straight to",
         "language": "he",
         "lemma": "תָּמַךְ",
         "morph": "HVqi3mp",

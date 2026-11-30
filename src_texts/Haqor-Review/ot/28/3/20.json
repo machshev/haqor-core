@@ -1,6 +1,35 @@
 {
   "book": 28,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "By his knowledge",
+        "position": 0
+      },
+      {
+        "gloss": "the depths",
+        "position": 1
+      },
+      {
+        "gloss": "broke open",
+        "position": 2
+      },
+      {
+        "gloss": "and the clouds",
+        "position": 3
+      },
+      {
+        "gloss": "dripped",
+        "position": 4
+      },
+      {
+        "gloss": "dew",
+        "position": 5
+      }
+    ],
+    "translation": "[By his knowledge|0], [the depths|1] [broke open|2] [and the clouds|3] [dripped|4] [dew|5]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "yd3",
           "word": 1
         },
-        "gloss": "knowledge",
+        "gloss": "By his knowledge",
         "language": "he",
         "lemma": "דַּעַת",
         "morph": "HR/Ncfsc/Sp3ms",
@@ -26,7 +55,7 @@
           "existing": "thm",
           "word": 0
         },
-        "gloss": "abyss",
+        "gloss": "the depths",
         "language": "he",
         "lemma": "תְּהוֹם",
         "morph": "HNcbpa",
@@ -42,7 +71,7 @@
           "existing": "bq3",
           "word": 0
         },
-        "gloss": "to break up/open",
+        "gloss": "broke open",
         "language": "he",
         "lemma": "בָּקַע",
         "morph": "HVNp3cp",
@@ -58,7 +87,7 @@
           "existing": "x7q",
           "word": 1
         },
-        "gloss": "cloud",
+        "gloss": "and the clouds",
         "language": "he",
         "lemma": "שַׁחַק",
         "morph": "HC/Ncmpa",
@@ -74,7 +103,7 @@
           "existing": "r3p",
           "word": 0
         },
-        "gloss": "to drip",
+        "gloss": "dripped",
         "language": "he",
         "lemma": "רָעַף",
         "morph": "HVqi3mp",

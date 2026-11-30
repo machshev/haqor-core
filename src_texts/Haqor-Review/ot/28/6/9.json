@@ -1,6 +1,39 @@
 {
   "book": 28,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "long",
+        "position": 0
+      },
+      {
+        "gloss": "How",
+        "position": 1
+      },
+      {
+        "gloss": "you sluggard",
+        "position": 2
+      },
+      {
+        "gloss": "will you lie there",
+        "position": 3
+      },
+      {
+        "gloss": "When",
+        "position": 4
+      },
+      {
+        "gloss": "will you rise",
+        "position": 5
+      },
+      {
+        "gloss": "from your sleep",
+        "position": 6
+      }
+    ],
+    "translation": "[How|1] [long|0] [will you lie there|3], [you sluggard|2]? [When|4] [will you rise|5] [from your sleep|6]?"
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "till",
+        "gloss": "long",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -26,7 +59,7 @@
           "existing": "mty",
           "word": 0
         },
-        "gloss": "how",
+        "gloss": "How",
         "language": "he",
         "lemma": "מָתַי",
         "morph": "HTi",
@@ -44,7 +77,7 @@
           },
           "word": 1
         },
-        "gloss": "sluggish",
+        "gloss": "you sluggard",
         "language": "he",
         "lemma": "עָצֵל",
         "morph": "HAamsa",
@@ -60,7 +93,7 @@
           "existing": "xkb",
           "word": 0
         },
-        "gloss": "to lie down: lay down",
+        "gloss": "will you lie there",
         "language": "he",
         "lemma": "שָׁכַב",
         "morph": "HVqi2ms",
@@ -76,7 +109,7 @@
           "existing": "mty",
           "word": 0
         },
-        "gloss": "how",
+        "gloss": "When",
         "language": "he",
         "lemma": "מָתַי",
         "morph": "HTi",
@@ -92,7 +125,7 @@
           "existing": "qwm",
           "word": 0
         },
-        "gloss": "to arise: rise",
+        "gloss": "will you rise",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HVqi2ms",
@@ -108,7 +141,7 @@
           "existing": "yxn",
           "word": 2
         },
-        "gloss": "sleep",
+        "gloss": "from your sleep",
         "language": "he",
         "lemma": "שֵׁנָה",
         "morph": "HR/Ncfsc/Sp2ms",

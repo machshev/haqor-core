@@ -1,6 +1,31 @@
 {
   "book": 28,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "I have sprinkled",
+        "position": 0
+      },
+      {
+        "gloss": "my bed",
+        "position": 1
+      },
+      {
+        "gloss": "with myrrh",
+        "position": 2
+      },
+      {
+        "gloss": "aloes",
+        "position": 3
+      },
+      {
+        "gloss": "and cinnamon",
+        "position": 4
+      }
+    ],
+    "translation": "[I have sprinkled|0] [my bed|1] {[with|2]} [myrrh|2], [aloes|3], [and cinnamon|4]."
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +35,7 @@
           "existing": "nwp",
           "word": 0
         },
-        "gloss": "to sprinkle",
+        "gloss": "I have sprinkled",
         "language": "he",
         "lemma": "נוּף",
         "morph": "HVqp1cs",
@@ -26,7 +51,7 @@
           "existing": "xkb",
           "word": 1
         },
-        "gloss": "bed",
+        "gloss": "my bed",
         "language": "he",
         "lemma": "מִשְׁכָּב",
         "morph": "HNcmsc/Sp1cs",
@@ -42,7 +67,7 @@
           "existing": "mrr",
           "word": 2
         },
-        "gloss": "myrrh",
+        "gloss": "with myrrh",
         "language": "he",
         "lemma": "מֹר",
         "morph": "HNcmsa",
@@ -58,7 +83,7 @@
           "existing": "2hl",
           "word": 3
         },
-        "gloss": "aloe",
+        "gloss": "aloes",
         "language": "he",
         "lemma": "אֲהָלִים",
         "morph": "HNcmpa",
@@ -74,7 +99,7 @@
           "existing": "qnmn",
           "word": 0
         },
-        "gloss": "cinnamon",
+        "gloss": "and cinnamon",
         "language": "he",
         "lemma": "קִנָּמוֹן",
         "morph": "HC/Ncmsa",

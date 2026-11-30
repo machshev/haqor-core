@@ -1,6 +1,35 @@
 {
   "book": 28,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Wisdom",
+        "position": 0
+      },
+      {
+        "gloss": "in the street",
+        "position": 1
+      },
+      {
+        "gloss": "cries out",
+        "position": 2
+      },
+      {
+        "gloss": "in the public squares",
+        "position": 3
+      },
+      {
+        "gloss": "She raises",
+        "position": 4
+      },
+      {
+        "gloss": "her voice",
+        "position": 5
+      }
+    ],
+    "translation": "[Wisdom|0] [cries out|2] [in the street|1]. [She raises|4] [her voice|5] [in the public squares|3]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "7km",
           "word": 0
         },
-        "gloss": "wisdom",
+        "gloss": "Wisdom",
         "language": "he",
         "lemma": "חָכְמָה",
         "morph": "HNcfpa",
@@ -26,7 +55,7 @@
           "existing": "7w9",
           "word": 0
         },
-        "gloss": "outside",
+        "gloss": "in the street",
         "language": "he",
         "lemma": "חוּץ",
         "morph": "HRd/Ncmsa",
@@ -42,7 +71,7 @@
           "existing": "rnn",
           "word": 0
         },
-        "gloss": "to sing",
+        "gloss": "cries out",
         "language": "he",
         "lemma": "רָנַן",
         "morph": "HVqi3fs",
@@ -58,7 +87,7 @@
           "existing": "r7b",
           "word": 1
         },
-        "gloss": "street/plaza",
+        "gloss": "in the public squares",
         "language": "he",
         "lemma": "רְחוֹב",
         "morph": "HRd/Ncfpa",
@@ -74,7 +103,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "to give: cry out",
+        "gloss": "She raises",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqi3fs",
@@ -90,7 +119,7 @@
           "existing": "qwl",
           "word": 0
         },
-        "gloss": "voice",
+        "gloss": "her voice",
         "language": "he",
         "lemma": "קוֹל",
         "morph": "HNcmsc/Sp3fs",

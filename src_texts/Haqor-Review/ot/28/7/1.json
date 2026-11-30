@@ -1,6 +1,35 @@
 {
   "book": 28,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "My son",
+        "position": 0
+      },
+      {
+        "gloss": "keep",
+        "position": 1
+      },
+      {
+        "gloss": "my sayings",
+        "position": 2
+      },
+      {
+        "gloss": "and my commandments",
+        "position": 3
+      },
+      {
+        "gloss": "store up",
+        "position": 4
+      },
+      {
+        "gloss": "with you",
+        "position": 5
+      }
+    ],
+    "translation": "[My son|0], [keep|1] [my sayings|2] [and|3] [store up|4] [my commandments|3] [with you|5]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: child",
+        "gloss": "My son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc/Sp1cs",
@@ -26,7 +55,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "to keep: guard",
+        "gloss": "keep",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HVqv2ms",
@@ -42,7 +71,7 @@
           "existing": "2mr",
           "word": 2
         },
-        "gloss": "word",
+        "gloss": "my sayings",
         "language": "he",
         "lemma": "אֹמֶר",
         "morph": "HNcmpc/Sp1cs",
@@ -58,7 +87,7 @@
           "existing": "9wh",
           "word": 1
         },
-        "gloss": "commandment",
+        "gloss": "and my commandments",
         "language": "he",
         "lemma": "מִצְוָה",
         "morph": "HC/Ncfpc/Sp1cs",
@@ -74,7 +103,7 @@
           "existing": "9pn",
           "word": 1
         },
-        "gloss": "to treasure",
+        "gloss": "store up",
         "language": "he",
         "lemma": "צָפַן",
         "morph": "HVqi2ms",
@@ -90,7 +119,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "with",
+        "gloss": "with you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR/Sp2fs",

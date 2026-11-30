@@ -1,6 +1,35 @@
 {
   "book": 28,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The hope of",
+        "position": 0
+      },
+      {
+        "gloss": "the righteous",
+        "position": 1
+      },
+      {
+        "gloss": "brings joy",
+        "position": 2
+      },
+      {
+        "gloss": "but the expectation of",
+        "position": 3
+      },
+      {
+        "gloss": "the wicked",
+        "position": 4
+      },
+      {
+        "gloss": "perishes",
+        "position": 5
+      }
+    ],
+    "translation": "[The hope of|0] [the righteous|1] [brings joy|2], [but the expectation of|3] [the wicked|4] [perishes|5]."
+  },
   "source": "ot",
   "verse": 28,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "y7l",
           "word": 1
         },
-        "gloss": "hope",
+        "gloss": "The hope of",
         "language": "he",
         "lemma": "תּוֹחֶלֶת",
         "morph": "HNcfsc",
@@ -26,7 +55,7 @@
           "existing": "9dq",
           "word": 0
         },
-        "gloss": "righteous",
+        "gloss": "the righteous",
         "language": "he",
         "lemma": "צַדִּיק",
         "morph": "HAampa",
@@ -42,7 +71,7 @@
           "existing": "cm7",
           "word": 1
         },
-        "gloss": "joy",
+        "gloss": "brings joy",
         "language": "he",
         "lemma": "שִׂמְחָה",
         "morph": "HNcfsa",
@@ -58,7 +87,7 @@
           "existing": "qwh",
           "word": 2
         },
-        "gloss": "hope",
+        "gloss": "but the expectation of",
         "language": "he",
         "lemma": "תִּקְוָה",
         "morph": "HC/Ncfsc",
@@ -74,7 +103,7 @@
           "existing": "rx3",
           "word": 0
         },
-        "gloss": "wicked",
+        "gloss": "the wicked",
         "language": "he",
         "lemma": "רָשָׁע",
         "morph": "HAampa",
@@ -90,7 +119,7 @@
           "existing": "2bd",
           "word": 0
         },
-        "gloss": "to perish",
+        "gloss": "perishes",
         "language": "he",
         "lemma": "אָבַד",
         "morph": "HVqi3fs",

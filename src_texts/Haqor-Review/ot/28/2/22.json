@@ -1,6 +1,35 @@
 {
   "book": 28,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "but the wicked",
+        "position": 0
+      },
+      {
+        "gloss": "from the land",
+        "position": 1
+      },
+      {
+        "gloss": "will be cut off",
+        "position": 2
+      },
+      {
+        "gloss": "and the treacherous",
+        "position": 3
+      },
+      {
+        "gloss": "will be torn",
+        "position": 4
+      },
+      {
+        "gloss": "from it",
+        "position": 5
+      }
+    ],
+    "translation": "[but the wicked|0] [will be cut off|2] [from the land|1], [and the treacherous|3] [will be torn|4] [from it|5]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "rx3",
           "word": 0
         },
-        "gloss": "wicked",
+        "gloss": "but the wicked",
         "language": "he",
         "lemma": "רָשָׁע",
         "morph": "HC/Aampa",
@@ -26,7 +55,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land: country/planet",
+        "gloss": "from the land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HR/Ncbsa",
@@ -42,7 +71,7 @@
           "existing": "krt",
           "word": 0
         },
-        "gloss": "to cut: eliminate",
+        "gloss": "will be cut off",
         "language": "he",
         "lemma": "כָּרַת",
         "morph": "HVNi3mp",
@@ -58,7 +87,7 @@
           "existing": "bgd",
           "word": 1
         },
-        "gloss": "to act treacherously",
+        "gloss": "and the treacherous",
         "language": "he",
         "lemma": "בָּגַד",
         "morph": "HC/Vqrmpa",
@@ -74,7 +103,7 @@
           "existing": "ns7",
           "word": 0
         },
-        "gloss": "to pull",
+        "gloss": "will be torn",
         "language": "he",
         "lemma": "נָסַח",
         "morph": "HVqi3mp",
@@ -90,7 +119,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "from",
+        "gloss": "from it",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR/Sp3fs",

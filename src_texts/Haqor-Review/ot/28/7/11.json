@@ -1,6 +1,39 @@
 {
   "book": 28,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "is loud",
+        "position": 0
+      },
+      {
+        "gloss": "She",
+        "position": 1
+      },
+      {
+        "gloss": "and defiant",
+        "position": 2
+      },
+      {
+        "gloss": "at home",
+        "position": 3
+      },
+      {
+        "gloss": "not",
+        "position": 4
+      },
+      {
+        "gloss": "do stay",
+        "position": 5
+      },
+      {
+        "gloss": "Her feet",
+        "position": 6
+      }
+    ],
+    "translation": "[She|1] [is loud|0] [and defiant|2]. [Her feet|6] [do|5] [not|4] [stay|5] [at home|3]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "hmh",
           "word": 0
         },
-        "gloss": "to roar",
+        "gloss": "is loud",
         "language": "he",
         "lemma": "הָמָה",
         "morph": "HVqrfsa",
@@ -26,7 +59,7 @@
           "existing": "hw2",
           "word": 1
         },
-        "gloss": "he/she/it",
+        "gloss": "She",
         "language": "he",
         "lemma": "הִיא",
         "morph": "HPp3fs",
@@ -42,7 +75,7 @@
           "existing": "srr",
           "word": 0
         },
-        "gloss": "to rebel",
+        "gloss": "and defiant",
         "language": "he",
         "lemma": "סָרַר",
         "morph": "HC/Vqrfsa",
@@ -58,7 +91,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "house: home",
+        "gloss": "at home",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HR/Ncmsc/Sp3fs",
@@ -90,7 +123,7 @@
           "existing": "xkn",
           "word": 0
         },
-        "gloss": "to dwell",
+        "gloss": "do stay",
         "language": "he",
         "lemma": "שָׁכַן",
         "morph": "HVqi3mp",
@@ -106,7 +139,7 @@
           "existing": "rgl",
           "word": 0
         },
-        "gloss": "foot",
+        "gloss": "Her feet",
         "language": "he",
         "lemma": "רֶגֶל",
         "morph": "HNcfdc/Sp3fs",

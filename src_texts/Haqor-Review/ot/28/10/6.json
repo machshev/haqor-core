@@ -1,6 +1,39 @@
 {
   "book": 28,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Blessings",
+        "position": 0
+      },
+      {
+        "gloss": "are for the head of",
+        "position": 1
+      },
+      {
+        "gloss": "the righteous",
+        "position": 2
+      },
+      {
+        "gloss": "but the mouth of",
+        "position": 3
+      },
+      {
+        "gloss": "the wicked",
+        "position": 4
+      },
+      {
+        "gloss": "covers",
+        "position": 5
+      },
+      {
+        "gloss": "violence",
+        "position": 6
+      }
+    ],
+    "translation": "[Blessings|0] {[are|1]} [for the head of|1] [the righteous|2], [but the mouth of|3] [the wicked|4] [covers|5] [violence|6]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "brk",
           "word": 1
         },
-        "gloss": "blessing",
+        "gloss": "Blessings",
         "language": "he",
         "lemma": "בְּרָכָה",
         "morph": "HNcfpa",
@@ -26,7 +59,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "head",
+        "gloss": "are for the head of",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HR/Ncmsa",
@@ -42,7 +75,7 @@
           "existing": "9dq",
           "word": 0
         },
-        "gloss": "righteous",
+        "gloss": "the righteous",
         "language": "he",
         "lemma": "צַדִּיק",
         "morph": "HAamsa",
@@ -58,7 +91,7 @@
           "existing": "ph",
           "word": 0
         },
-        "gloss": "lip",
+        "gloss": "but the mouth of",
         "language": "he",
         "lemma": "פֶּה",
         "morph": "HC/Ncmsc",
@@ -74,7 +107,7 @@
           "existing": "rx3",
           "word": 0
         },
-        "gloss": "wicked",
+        "gloss": "the wicked",
         "language": "he",
         "lemma": "רָשָׁע",
         "morph": "HAampa",
@@ -90,7 +123,7 @@
           "existing": "ksh",
           "word": 0
         },
-        "gloss": "to cover",
+        "gloss": "covers",
         "language": "he",
         "lemma": "כָּסָה",
         "morph": "HVpi3ms",

@@ -1,6 +1,35 @@
 {
   "book": 28,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "honor",
+        "position": 0
+      },
+      {
+        "gloss": "The wise",
+        "position": 1
+      },
+      {
+        "gloss": "inherit",
+        "position": 2
+      },
+      {
+        "gloss": "but fools",
+        "position": 3
+      },
+      {
+        "gloss": "carry away",
+        "position": 4
+      },
+      {
+        "gloss": "disgrace",
+        "position": 5
+      }
+    ],
+    "translation": "[The wise|1] [inherit|2] [honor|0], [but fools|3] [carry away|4] [disgrace|5]."
+  },
   "source": "ot",
   "verse": 35,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "kbd",
           "word": 0
         },
-        "gloss": "glory",
+        "gloss": "honor",
         "language": "he",
         "lemma": "כָּבוֹד",
         "morph": "HNcbsa",
@@ -26,7 +55,7 @@
           "existing": "7km",
           "word": 1
         },
-        "gloss": "wise",
+        "gloss": "The wise",
         "language": "he",
         "lemma": "חָכָם",
         "morph": "HAampa",
@@ -42,7 +71,7 @@
           "existing": "n7l",
           "word": 2
         },
-        "gloss": "to inherit",
+        "gloss": "inherit",
         "language": "he",
         "lemma": "נָחַל",
         "morph": "HVqi3mp",
@@ -58,7 +87,7 @@
           "existing": "ksl",
           "word": 1
         },
-        "gloss": "fool",
+        "gloss": "but fools",
         "language": "he",
         "lemma": "כְּסִיל",
         "morph": "HC/Ncmpa",
@@ -74,7 +103,7 @@
           "existing": "rwm",
           "word": 0
         },
-        "gloss": "to exalt",
+        "gloss": "carry away",
         "language": "he",
         "lemma": "רוּם",
         "morph": "HVhrmsa",
@@ -90,7 +119,7 @@
           "existing": "qlh",
           "word": 0
         },
-        "gloss": "dishonor",
+        "gloss": "disgrace",
         "language": "he",
         "lemma": "קָלוֹן",
         "morph": "HNcmsa",

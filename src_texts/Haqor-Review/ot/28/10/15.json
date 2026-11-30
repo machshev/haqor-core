@@ -1,6 +1,39 @@
 {
   "book": 28,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "wealth",
+        "position": 0
+      },
+      {
+        "gloss": "A rich man's",
+        "position": 1
+      },
+      {
+        "gloss": "city",
+        "position": 2
+      },
+      {
+        "gloss": "is his fortified",
+        "position": 3
+      },
+      {
+        "gloss": "The ruin of",
+        "position": 4
+      },
+      {
+        "gloss": "the poor",
+        "position": 5
+      },
+      {
+        "gloss": "is their poverty",
+        "position": 6
+      }
+    ],
+    "translation": "[A rich man's|1] [wealth|0] [is his|3] [fortified|3] [city|2]. [The ruin of|4] [the poor|5] [is their poverty|6]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "hwn",
           "word": 0
         },
-        "gloss": "substance",
+        "gloss": "wealth",
         "language": "he",
         "lemma": "הוֹן",
         "morph": "HNcmsa",
@@ -26,7 +59,7 @@
           "existing": "3xr",
           "word": 1
         },
-        "gloss": "rich",
+        "gloss": "A rich man's",
         "language": "he",
         "lemma": "עָשִׁיר",
         "morph": "HAamsa",
@@ -42,7 +75,7 @@
           "existing": "qrh",
           "word": 0
         },
-        "gloss": "town",
+        "gloss": "city",
         "language": "he",
         "lemma": "קִרְיָה",
         "morph": "HNcfsc",
@@ -58,7 +91,7 @@
           "existing": "3zz",
           "word": 0
         },
-        "gloss": "strength",
+        "gloss": "is his fortified",
         "language": "he",
         "lemma": "עֹז",
         "morph": "HNcmsc/Sp3ms",
@@ -74,7 +107,7 @@
           "existing": "7tt",
           "word": 5
         },
-        "gloss": "terror",
+        "gloss": "The ruin of",
         "language": "he",
         "lemma": "מְחִתָּה",
         "morph": "HNcfsc",
@@ -90,7 +123,7 @@
           "existing": "dll",
           "word": 0
         },
-        "gloss": "poor",
+        "gloss": "the poor",
         "language": "he",
         "lemma": "דַּל",
         "morph": "HAampa",
@@ -106,7 +139,7 @@
           "existing": "rwx",
           "word": 1
         },
-        "gloss": "poverty",
+        "gloss": "is their poverty",
         "language": "he",
         "lemma": "רִישׁ",
         "morph": "HNcmsc/Sp3mp",
