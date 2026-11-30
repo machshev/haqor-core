@@ -1727,14 +1727,14 @@ impl Checker<'_> {
             } else if let Some(people) = people {
                 match people.get(key) {
                     None => self.fault(&at, format_args!("`{key}` is the key of no named record")),
-                    // Months and named objects can bear proper names too. For
+                    // Groups, months and named objects can bear proper names. For
                     // these broad TIPNR categories require the record's own name.
                     Some((_, kind, category))
                         if kind != "person"
                             && kind != "place"
                             && category != "Supernatural"
                             && !(kind == "other"
-                                && matches!(category.as_str(), "Time" | "Other")
+                                && matches!(category.as_str(), "Group" | "Time" | "Other")
                                 && key.split_once('@').is_some_and(|(id, _)| id == name.id)) =>
                     {
                         self.fault(&at, format_args!("`{key}` is no bearer of this name"));
@@ -2722,13 +2722,13 @@ mod tests {
     }
 
     #[test]
-    fn months_and_objects_use_their_own_name_record() -> Result<()> {
+    fn groups_months_and_objects_use_their_own_name_record() -> Result<()> {
         let mut lexicon = Lexicon {
             sources: sources(),
             entries: vec![serde_json::from_str(ENTRY)?],
             names: vec![serde_json::from_str(NAME)?],
         };
-        for category in ["Time", "Other"] {
+        for category in ["Group", "Time", "Other"] {
             for (key, valid) in [("naapiyx@Gen.25.15", true), ("another@Gen.25.15", false)] {
                 lexicon.names[0].people = vec![key.into()];
                 let records = HashMap::from([(key.into(), (1, "other".into(), category.into()))]);
