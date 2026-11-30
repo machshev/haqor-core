@@ -1,0 +1,94 @@
+{
+  "id": "cbr",
+  "root": "שׂבר",
+  "status": "draft",
+  "created": "2026-11-30",
+  "gloss": "wait in hope, inspect",
+  "summary": "In the Piel the verb describes looking ahead in hope. In the Qal Nehemiah uses it of examining the wall before rebuilding it. The noun names the hope someone rests in Yahweh.",
+  "words": [
+    {
+      "lemma": "שָׂבַר",
+      "pos": "verb",
+      "gloss": "wait in hope, inspect",
+      "bdb": [
+        "u.af.aa",
+        "u.ae.aa"
+      ],
+      "stems": [
+        {
+          "stem": "piel",
+          "gloss": "wait in hope",
+          "senses": [
+            {
+              "id": "wait",
+              "gloss": "wait expectantly",
+              "definition": "Naomi asks whether the widows would wait for her sons to grow up. The psalmist uses the verb of living things looking to Yahweh for food.",
+              "evidence": [
+                {
+                  "ref": "Rut.1.13",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Psa.104.27",
+                  "role": "example"
+                },
+                {
+                  "ref": "Psa.145.15",
+                  "role": "example"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "qal",
+          "gloss": "inspect",
+          "senses": [
+            {
+              "id": "inspect",
+              "gloss": "inspect",
+              "definition": "Nehemiah goes out at night to examine the damaged walls of Jerusalem.",
+              "evidence": [
+                {
+                  "ref": "Neh.2.13",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Neh.2.15",
+                  "role": "example"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "שֵׂבֶר",
+      "pos": "noun",
+      "gloss": "hope",
+      "gender": "m",
+      "bdb": [
+        "u.af.ab"
+      ],
+      "senses": [
+        {
+          "id": "hope",
+          "gloss": "hope",
+          "definition": "The psalmist calls the person whose hope rests in Yahweh happy.",
+          "evidence": [
+            {
+              "ref": "Psa.146.5",
+              "role": "defining"
+            },
+            {
+              "ref": "Psa.119.116",
+              "role": "example"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "updated": "2026-11-30"
+}
