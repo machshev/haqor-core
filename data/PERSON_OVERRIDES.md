@@ -521,3 +521,23 @@ Benaiah the Levite who played the lyre and Benaiah the priest who blew the
 trumpet (1 Chronicles 15:18, 24), for Chenaniah of the carrying of the ark
 and Chenaniah the Izharite (15:22; 26:29), and for Asaph's father Berechiah
 and the gatekeeper of the ark (6:39; 15:23).
+
+The divisions David made of the Levites, the twenty-four courses of the
+priests, the gatekeepers and the treasurers (1 Chronicles 23-24; 26), which
+TIPNR dated to the divided monarchy, are described as of his day.
+
+- **Jeshua the son of Jozadak** (Ezra 10:18) was tagged to the head of the
+  ninth course of priests under David (1 Chronicles 24:11), and Jozadak made
+  his father. He is the high priest of the return, Joshua the son of
+  Jehozadak (Ezra 3:2; Haggai 1:1); both words are retagged to the high
+  priest and his father, and the record of Jozadak is left pointing to
+  Jehozadak.
+- **Shelomoth**, the treasurer of the dedicated gifts (1 Chronicles 26:25),
+  was classed a woman. "This Shelomoth and his brothers" (26:26); the name
+  is written Shelomith.
+
+Still as TIPNR has them: Harim keeps the sons of Harim among the priests and
+among the people (Ezra 10:21, 31); Zechariah the son of Meshelemiah keeps
+the Zechariah of the singers and the priest of the trumpets (1 Chronicles
+15:18, 24); and Jehiel the Gershonite keeps Jahath the son of Libni (6:20,
+43) as a name he perhaps bore.

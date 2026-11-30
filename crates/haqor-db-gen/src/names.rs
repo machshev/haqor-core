@@ -1916,6 +1916,31 @@ mod tests {
             ),
             0
         );
+        // The priests, Levites, singers and gatekeepers of David's day (1
+        // Chronicles 15-16; 23-26) are described by hand.
+        assert_eq!(
+            count(
+                "SELECT count(*) FROM name_entity e WHERE kind <> 'place' \
+                 AND description LIKE '%living at the time %' \
+                 AND description NOT LIKE '%Egypt and Wilderness%' \
+                 AND description NOT LIKE '%Patriarchs%' \
+                 AND EXISTS (SELECT 1 FROM word_name w WHERE w.entity_id = e.entity_id \
+                   AND w.ref >> 8 IN ((38 << 8) + 15, (38 << 8) + 16, (38 << 8) + 23, \
+                     (38 << 8) + 24, (38 << 8) + 25, (38 << 8) + 26))"
+            ),
+            0
+        );
+        // Jeshua the son of Jozadak (Ezra 10:18) is the high priest of the
+        // return, not the head of the ninth course under David.
+        let jeshua = links("Jeshua", "Head of the ninth of the twenty-four courses%");
+        assert!(jeshua.is_empty(), "{jeshua:?}");
+        assert_eq!(
+            count(
+                "SELECT count(*) FROM name_entity WHERE name = 'Shelomoth' \
+                 AND category = 'Female'"
+            ),
+            0
+        );
         // Kishi is the father of Ethan (1 Chronicles 6:44), whom TIPNR takes
         // for Jeduthun; the "sons" of Heman and Jeduthun in Hezekiah's day
         // (2 Chronicles 29:14) are of their line.
