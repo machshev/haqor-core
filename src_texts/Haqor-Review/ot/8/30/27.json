@@ -1,6 +1,43 @@
 {
   "book": 8,
   "chapter": 30,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "to those who",
+        "position": 0
+      },
+      {
+        "gloss": "were in Beth",
+        "position": 1
+      },
+      {
+        "gloss": "el",
+        "position": 2
+      },
+      {
+        "gloss": "and to those who",
+        "position": 3
+      },
+      {
+        "gloss": "were in Ramoth",
+        "position": 4
+      },
+      {
+        "gloss": "of the South",
+        "position": 5
+      },
+      {
+        "gloss": "and to those who",
+        "position": 6
+      },
+      {
+        "gloss": "were in Jattir",
+        "position": 7
+      }
+    ],
+    "translation": "[to those who|0] [were in Beth|1][el|2] [and to those who|3] {[were|4]} [in Ramoth|4] [of the South|5] [and to those who|6] {[were|7]} [in Jattir|7]"
+  },
   "source": "ot",
   "verse": 27,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "for those who",
+        "gloss": "to those who",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HR/Tr",
@@ -26,7 +63,7 @@
           "existing": "bbeeyt-2eel",
           "word": 0
         },
-        "gloss": "were in Beth-",
+        "gloss": "were in Beth",
         "language": "he",
         "lemma": "בֵּית אֵל",
         "morph": "HR/Np",
@@ -42,7 +79,7 @@
           "existing": "bbeeyt-2eel",
           "word": 0
         },
-        "gloss": "-el",
+        "gloss": "el",
         "language": "he",
         "lemma": "בֵּית אֵל",
         "morph": "HNp",
@@ -58,7 +95,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "and for those who",
+        "gloss": "and to those who",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HC/R/Tr",
@@ -88,15 +125,14 @@
     {
       "analysis": {
         "entry": {
-          "existing": "raa2mwot",
+          "existing": "ngb",
           "word": 0
         },
-        "gloss": "Negev",
+        "gloss": "of the South",
         "language": "he",
-        "lemma": "רָאמוֹת",
+        "lemma": "נֶגֶב",
         "morph": "HNp",
-        "root": "ראמות",
-        "root_status": "filing key; derivation unestablished",
+        "root": "נגב",
         "segments": "נֶגֶב"
       },
       "position": 5,
@@ -108,7 +144,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "and for those who",
+        "gloss": "and to those who",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HC/R/Tr",

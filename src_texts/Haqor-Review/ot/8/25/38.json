@@ -1,6 +1,43 @@
 {
   "book": 8,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it was",
+        "position": 0
+      },
+      {
+        "gloss": "about ten",
+        "position": 1
+      },
+      {
+        "gloss": "days",
+        "position": 2
+      },
+      {
+        "gloss": "and struck",
+        "position": 3
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "Nabal",
+        "position": 6
+      },
+      {
+        "gloss": "and he died",
+        "position": 7
+      }
+    ],
+    "translation": "[And it was|0] [about ten|1] [days|2], [and|3] [Yahweh|4] [struck|3] {([object|5])} [Nabal|6] [and he died|7]."
+  },
   "source": "ot",
   "verse": 38,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it was",
+        "gloss": "And it was",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -26,7 +63,7 @@
           "existing": "3cr",
           "word": 2
         },
-        "gloss": "about the ten",
+        "gloss": "about ten",
         "language": "he",
         "lemma": "עֶשֶׂר",
         "morph": "HR/Acmsc",
@@ -42,7 +79,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "the days",
+        "gloss": "days",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmpa",
@@ -58,7 +95,7 @@
           "existing": "ngp",
           "word": 2
         },
-        "gloss": "and he struck",
+        "gloss": "and struck",
         "language": "he",
         "lemma": "נָגַף",
         "morph": "HC/Vqw3ms",
@@ -90,7 +127,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",

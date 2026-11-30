@@ -1,6 +1,103 @@
 {
   "book": 8,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Ask",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "your young men",
+        "position": 2
+      },
+      {
+        "gloss": "and they will declare",
+        "position": 3
+      },
+      {
+        "gloss": "to you",
+        "position": 4
+      },
+      {
+        "gloss": "So let find",
+        "position": 5
+      },
+      {
+        "gloss": "the young men",
+        "position": 6
+      },
+      {
+        "gloss": "favor",
+        "position": 7
+      },
+      {
+        "gloss": "in your eyes",
+        "position": 8
+      },
+      {
+        "gloss": "for",
+        "position": 9
+      },
+      {
+        "gloss": "on",
+        "position": 10
+      },
+      {
+        "gloss": "a day",
+        "position": 11
+      },
+      {
+        "gloss": "good",
+        "position": 12
+      },
+      {
+        "gloss": "we have come",
+        "position": 13
+      },
+      {
+        "gloss": "give",
+        "position": 14
+      },
+      {
+        "gloss": "Please",
+        "position": 15
+      },
+      {
+        "gloss": "object",
+        "position": 16
+      },
+      {
+        "gloss": "whatever",
+        "position": 17
+      },
+      {
+        "gloss": "finds",
+        "position": 18
+      },
+      {
+        "gloss": "your hand",
+        "position": 19
+      },
+      {
+        "gloss": "to your servants",
+        "position": 20
+      },
+      {
+        "gloss": "and to your son",
+        "position": 21
+      },
+      {
+        "gloss": "to David",
+        "position": 22
+      }
+    ],
+    "translation": "[Ask|0] {([object|1])} [your young men|2], [and they will declare|3] [to you|4]. [So let|5] [the young men|6] [find|5] [favor|7] [in your eyes|8], [for|9] [we have come|13] [on|10] [a|11] [good|12] [day|11]. [Please|15] [give|14] {([object|16])} [whatever|17] [your hand|19] [finds|18] [to your servants|20] [and to your son|21], [to David|22].’”"
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "x2l",
           "word": 0
         },
-        "gloss": "ask",
+        "gloss": "Ask",
         "language": "he",
         "lemma": "שָׁאַל",
         "morph": "HVqv2ms",
@@ -26,7 +123,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +139,7 @@
           "existing": "n3r",
           "word": 0
         },
-        "gloss": "own young men your",
+        "gloss": "your young men",
         "language": "he",
         "lemma": "נַעַר",
         "morph": "HNcmpc/Sp2ms",
@@ -58,7 +155,7 @@
           "existing": "ngd",
           "word": 0
         },
-        "gloss": "so they may tell",
+        "gloss": "and they will declare",
         "language": "he",
         "lemma": "נָגַד",
         "morph": "HC/Vhi3mp",
@@ -90,7 +187,7 @@
           "existing": "m92",
           "word": 0
         },
-        "gloss": "and let them find",
+        "gloss": "So let find",
         "language": "he",
         "lemma": "מָצָא",
         "morph": "HC/Vqi3mp",
@@ -138,7 +235,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "in view your",
+        "gloss": "in your eyes",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HR/Ncbdc/Sp2ms",
@@ -234,7 +331,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "give !",
+        "gloss": "give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqv2ms/Sh",
@@ -250,7 +347,7 @@
           "existing": "n2",
           "word": 0
         },
-        "gloss": "please",
+        "gloss": "Please",
         "language": "he",
         "lemma": "נָא",
         "morph": "HTj",
@@ -266,7 +363,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -282,7 +379,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that which",
+        "gloss": "whatever",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -298,7 +395,7 @@
           "existing": "m92",
           "word": 0
         },
-        "gloss": "it will find",
+        "gloss": "finds",
         "language": "he",
         "lemma": "מָצָא",
         "morph": "HVqi3fs",
@@ -314,7 +411,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand your",
+        "gloss": "your hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp2ms",
@@ -330,7 +427,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "to servants your",
+        "gloss": "to your servants",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HR/Ncmpc/Sp2ms",
@@ -346,7 +443,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "and to son your",
+        "gloss": "and to your son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HC/R/Ncmsc/Sp2ms",

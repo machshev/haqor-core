@@ -1,6 +1,71 @@
 {
   "book": 8,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For you",
+        "position": 0
+      },
+      {
+        "gloss": "have declared",
+        "position": 1
+      },
+      {
+        "gloss": "today",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "that",
+        "position": 4
+      },
+      {
+        "gloss": "you have done",
+        "position": 5
+      },
+      {
+        "gloss": "with me",
+        "position": 6
+      },
+      {
+        "gloss": "good",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "that",
+        "position": 9
+      },
+      {
+        "gloss": "enclosed me",
+        "position": 10
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 11
+      },
+      {
+        "gloss": "in your hand",
+        "position": 12
+      },
+      {
+        "gloss": "but not",
+        "position": 13
+      },
+      {
+        "gloss": "you did kill me",
+        "position": 14
+      }
+    ],
+    "translation": "[For you|0] [have declared|1] [today|2] {([object|3])} [that|4] [you have done|5] [good|7] [with me|6], {([object|8])} [that|9] [Yahweh|11] [enclosed me|10] [in your hand|12], [but|13] [you did|14] [not|13] [kill me|14]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -8,11 +73,11 @@
       "analysis": {
         "entry": {
           "existing": "2nt",
-          "word": 2
+          "word": 0
         },
-        "gloss": "and you",
+        "gloss": "For you",
         "language": "he",
-        "lemma": "אַתְּ",
+        "lemma": "אַתָּה",
         "morph": "HC/Pp2ms",
         "root": "אנת",
         "segments": "וְ/אַתָּה"
@@ -26,7 +91,7 @@
           "existing": "ngd",
           "word": 0
         },
-        "gloss": "you have told",
+        "gloss": "have declared",
         "language": "he",
         "lemma": "נָגַד",
         "morph": "HVhp2ms",
@@ -42,7 +107,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "this day",
+        "gloss": "today",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmsa",
@@ -58,7 +123,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +139,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "this:",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -138,7 +203,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +219,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "and this:",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -170,7 +235,7 @@
           "existing": "sgr",
           "word": 0
         },
-        "gloss": "he delivered up me",
+        "gloss": "enclosed me",
         "language": "he",
         "lemma": "סָגַר",
         "morph": "HVpp3ms/Sp1cs",
@@ -202,7 +267,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "in hand your",
+        "gloss": "in your hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc/Sp2ms",
@@ -218,7 +283,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "but not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -234,7 +299,7 @@
           "existing": "hrg",
           "word": 0
         },
-        "gloss": "you killed me",
+        "gloss": "you did kill me",
         "language": "he",
         "lemma": "הָרַג",
         "morph": "HVqp2ms/Sp1cs",

@@ -1,6 +1,71 @@
 {
   "book": 8,
   "chapter": 31,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And they cut off",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "his head",
+        "position": 2
+      },
+      {
+        "gloss": "and stripped off",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "his equipment",
+        "position": 5
+      },
+      {
+        "gloss": "And they sent",
+        "position": 6
+      },
+      {
+        "gloss": "into the land of",
+        "position": 7
+      },
+      {
+        "gloss": "the Philistines",
+        "position": 8
+      },
+      {
+        "gloss": "all around",
+        "position": 9
+      },
+      {
+        "gloss": "to announce",
+        "position": 10
+      },
+      {
+        "gloss": "to the house of",
+        "position": 11
+      },
+      {
+        "gloss": "their idols",
+        "position": 12
+      },
+      {
+        "gloss": "and",
+        "position": 13
+      },
+      {
+        "gloss": "to the people",
+        "position": 14
+      }
+    ],
+    "translation": "[And they cut off|0] {([object|1])} [his head|2] [and stripped off|3] {([object|4])} [his equipment|5]. [And they sent|6] [into the land of|7] [the Philistines|8] [all around|9] [to announce|10] {[to|11]} [the house of|11] [their idols|12] [and|13] {[to|14]} [the people|14]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "krt",
           "word": 0
         },
-        "gloss": "and they cut off",
+        "gloss": "And they cut off",
         "language": "he",
         "lemma": "כָּרַת",
         "morph": "HC/Vqw3mp",
@@ -26,7 +91,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +107,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "head his",
+        "gloss": "his head",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HNcmsc/Sp3ms",
@@ -58,7 +123,7 @@
           "existing": "px6",
           "word": 0
         },
-        "gloss": "and they stripped off",
+        "gloss": "and stripped off",
         "language": "he",
         "lemma": "פָּשַׁט",
         "morph": "HC/Vhw3mp",
@@ -74,7 +139,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +155,7 @@
           "existing": "klh",
           "word": 0
         },
-        "gloss": "armor his",
+        "gloss": "his equipment",
         "language": "he",
         "lemma": "כְּלִי",
         "morph": "HNcmpc/Sp3ms",
@@ -106,7 +171,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "and they sent",
+        "gloss": "And they sent",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HC/Vpw3mp",
@@ -122,7 +187,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "in the land of",
+        "gloss": "into the land of",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HR/Ncbsc",
@@ -170,7 +235,7 @@
           "existing": "bcr",
           "word": 3
         },
-        "gloss": "to bear the news",
+        "gloss": "to announce",
         "language": "he",
         "lemma": "בָּשַׂר",
         "morph": "HR/Vpc",
@@ -186,7 +251,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "the house of",
+        "gloss": "to the house of",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc",
@@ -202,7 +267,7 @@
           "existing": "39b",
           "word": 8
         },
-        "gloss": "idols their",
+        "gloss": "their idols",
         "language": "he",
         "lemma": "עָצָב",
         "morph": "HNcmpc/Sp3mp",
@@ -218,7 +283,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -234,7 +299,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "the people",
+        "gloss": "to the people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HTd/Ncmsa",

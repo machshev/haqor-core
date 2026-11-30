@@ -1,6 +1,91 @@
 {
   "book": 8,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "go",
+        "position": 0
+      },
+      {
+        "gloss": "Please",
+        "position": 1
+      },
+      {
+        "gloss": "confirm",
+        "position": 2
+      },
+      {
+        "gloss": "again",
+        "position": 3
+      },
+      {
+        "gloss": "and know",
+        "position": 4
+      },
+      {
+        "gloss": "and see",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "his place",
+        "position": 7
+      },
+      {
+        "gloss": "where",
+        "position": 8
+      },
+      {
+        "gloss": "is",
+        "position": 9
+      },
+      {
+        "gloss": "his foot",
+        "position": 10
+      },
+      {
+        "gloss": "Who",
+        "position": 11
+      },
+      {
+        "gloss": "has seen him",
+        "position": 12
+      },
+      {
+        "gloss": "there",
+        "position": 13
+      },
+      {
+        "gloss": "For",
+        "position": 14
+      },
+      {
+        "gloss": "one has said",
+        "position": 15
+      },
+      {
+        "gloss": "to me",
+        "position": 16
+      },
+      {
+        "gloss": "very",
+        "position": 17
+      },
+      {
+        "gloss": "is crafty",
+        "position": 18
+      },
+      {
+        "gloss": "He",
+        "position": 19
+      }
+    ],
+    "translation": "[Please|1] [go|0], [confirm|2] [again|3], [and know|4] [and see|5] {([object|6])} [his place|7], [where|8] [his foot|10] [is|9]. [Who|11] [has seen him|12] [there|13]? [For|14] [one has said|15] [to me|16], ‘[He|19] [is|18] [very|17] [crafty|18].’"
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -26,7 +111,7 @@
           "existing": "n2",
           "word": 0
         },
-        "gloss": "please",
+        "gloss": "Please",
         "language": "he",
         "lemma": "נָא",
         "morph": "HTe",
@@ -42,7 +127,7 @@
           "existing": "kwn",
           "word": 2
         },
-        "gloss": "prepare",
+        "gloss": "confirm",
         "language": "he",
         "lemma": "כּוּן",
         "morph": "HVhv2mp",
@@ -58,7 +143,7 @@
           "existing": "3wd",
           "word": 0
         },
-        "gloss": "still",
+        "gloss": "again",
         "language": "he",
         "lemma": "עוֹד",
         "morph": "HD",
@@ -106,7 +191,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +207,7 @@
           "existing": "qwm",
           "word": 1
         },
-        "gloss": "place his",
+        "gloss": "his place",
         "language": "he",
         "lemma": "מָקוֹם",
         "morph": "HNcmsc/Sp3ms",
@@ -154,7 +239,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it is",
+        "gloss": "is",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3fs",
@@ -170,7 +255,7 @@
           "existing": "rgl",
           "word": 0
         },
-        "gloss": "foot his",
+        "gloss": "his foot",
         "language": "he",
         "lemma": "רֶגֶל",
         "morph": "HNcfsc/Sp3ms",
@@ -186,7 +271,7 @@
           "existing": "my",
           "word": 0
         },
-        "gloss": "who?",
+        "gloss": "Who",
         "language": "he",
         "lemma": "מִי",
         "morph": "HTi",
@@ -202,7 +287,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "has he seen him",
+        "gloss": "has seen him",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HVqp3ms/Sp3ms",
@@ -234,7 +319,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -250,7 +335,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "someone has said",
+        "gloss": "one has said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -284,7 +369,7 @@
           },
           "word": 5
         },
-        "gloss": "certainly",
+        "gloss": "very",
         "language": "he",
         "lemma": "עָרֹם",
         "morph": "HVqa",
@@ -302,7 +387,7 @@
           },
           "word": 5
         },
-        "gloss": "he is crafty",
+        "gloss": "is crafty",
         "language": "he",
         "lemma": "עָרֹם",
         "morph": "HVqi3ms",
@@ -318,7 +403,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he",
+        "gloss": "He",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",

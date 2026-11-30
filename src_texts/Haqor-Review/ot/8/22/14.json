@@ -1,6 +1,79 @@
 {
   "book": 8,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And answered",
+        "position": 0
+      },
+      {
+        "gloss": "Ahimelech",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the king",
+        "position": 3
+      },
+      {
+        "gloss": "and said",
+        "position": 4
+      },
+      {
+        "gloss": "Now who",
+        "position": 5
+      },
+      {
+        "gloss": "among all of",
+        "position": 6
+      },
+      {
+        "gloss": "your servants",
+        "position": 7
+      },
+      {
+        "gloss": "as David",
+        "position": 8
+      },
+      {
+        "gloss": "is as faithful",
+        "position": 9
+      },
+      {
+        "gloss": "and the son in law of",
+        "position": 10
+      },
+      {
+        "gloss": "the king",
+        "position": 11
+      },
+      {
+        "gloss": "and commander",
+        "position": 12
+      },
+      {
+        "gloss": "over",
+        "position": 13
+      },
+      {
+        "gloss": "your bodyguard",
+        "position": 14
+      },
+      {
+        "gloss": "and being honored",
+        "position": 15
+      },
+      {
+        "gloss": "in your house",
+        "position": 16
+      }
+    ],
+    "translation": "[And|0] [Ahimelech|1] [answered|0] {([object|2])} [the king|3] [and said|4], “[Now who|5] [among all of|6] [your servants|7] [is as faithful|9] [as David|8], [and the son|10]-[in|10]-[law of|10] [the king|11], [and commander|12] [over|13] [your bodyguard|14], [and being honored|15] [in your house|16]?"
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "3nh",
           "word": 4
         },
-        "gloss": "and he answered",
+        "gloss": "And answered",
         "language": "he",
         "lemma": "עָנָה",
         "morph": "HC/Vqw3ms",
@@ -42,7 +115,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +147,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "and said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -90,7 +163,7 @@
           "existing": "my",
           "word": 0
         },
-        "gloss": "and who?",
+        "gloss": "Now who",
         "language": "he",
         "lemma": "מִי",
         "morph": "HC/Ti",
@@ -106,7 +179,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "among all",
+        "gloss": "among all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -122,7 +195,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "servants your",
+        "gloss": "your servants",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmpc/Sp2ms",
@@ -138,7 +211,7 @@
           "existing": "ddaawid",
           "word": 0
         },
-        "gloss": "is like David",
+        "gloss": "as David",
         "language": "he",
         "lemma": "דָּוִד",
         "morph": "HR/Np",
@@ -154,7 +227,7 @@
           "existing": "2mn",
           "word": 0
         },
-        "gloss": "faithful",
+        "gloss": "is as faithful",
         "language": "he",
         "lemma": "אָמַן",
         "morph": "HVNrmsa",
@@ -170,7 +243,7 @@
           "existing": "7tn",
           "word": 1
         },
-        "gloss": "and the son-in-law of",
+        "gloss": "and the son in law of",
         "language": "he",
         "lemma": "חָתָן",
         "morph": "HC/Ncmsc",
@@ -202,7 +275,7 @@
           "existing": "swr",
           "word": 0
         },
-        "gloss": "and one who turns aside",
+        "gloss": "and commander",
         "language": "he",
         "lemma": "סוּר",
         "morph": "HC/Vqrmsa",
@@ -218,7 +291,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "over",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -234,7 +307,7 @@
           "existing": "xm3",
           "word": 5
         },
-        "gloss": "bodyguard your",
+        "gloss": "your bodyguard",
         "language": "he",
         "lemma": "מִשְׁמַעַת",
         "morph": "HNcfsc/Sp2ms",
@@ -250,7 +323,7 @@
           "existing": "kbd",
           "word": 1
         },
-        "gloss": "and honored",
+        "gloss": "and being honored",
         "language": "he",
         "lemma": "כָּבֵד",
         "morph": "HC/VNrmsa",
@@ -266,7 +339,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "in household your",
+        "gloss": "in your house",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HR/Ncmsc/Sp2ms",

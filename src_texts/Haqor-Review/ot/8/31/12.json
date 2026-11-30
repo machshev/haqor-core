@@ -1,6 +1,99 @@
 {
   "book": 8,
   "chapter": 31,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And arose",
+        "position": 0
+      },
+      {
+        "gloss": "all of",
+        "position": 1
+      },
+      {
+        "gloss": "the men of",
+        "position": 2
+      },
+      {
+        "gloss": "valor",
+        "position": 3
+      },
+      {
+        "gloss": "and went",
+        "position": 4
+      },
+      {
+        "gloss": "all of",
+        "position": 5
+      },
+      {
+        "gloss": "the night",
+        "position": 6
+      },
+      {
+        "gloss": "and took",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "the corpse of",
+        "position": 9
+      },
+      {
+        "gloss": "Saul",
+        "position": 10
+      },
+      {
+        "gloss": "and",
+        "position": 11
+      },
+      {
+        "gloss": "the corpses of",
+        "position": 12
+      },
+      {
+        "gloss": "his sons",
+        "position": 13
+      },
+      {
+        "gloss": "from the wall of",
+        "position": 14
+      },
+      {
+        "gloss": "Beth",
+        "position": 15
+      },
+      {
+        "gloss": "Shan",
+        "position": 16
+      },
+      {
+        "gloss": "And they came",
+        "position": 17
+      },
+      {
+        "gloss": "to Jabesh",
+        "position": 18
+      },
+      {
+        "gloss": "and they burned",
+        "position": 19
+      },
+      {
+        "gloss": "them",
+        "position": 20
+      },
+      {
+        "gloss": "there",
+        "position": 21
+      }
+    ],
+    "translation": "[And|0] [all of|1] [the men of|2] [valor|3] [arose|0] [and went|4] [all of|5] [the night|6] [and took|7] {([object|8])} [the corpse of|9] [Saul|10] [and|11] [the corpses of|12] [his sons|13] [from the wall of|14] [Beth|15] [Shan|16]. [And they came|17] {[to|18]} [Jabesh|18], [and they burned|19] [them|20] [there|21]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "qwm",
           "word": 0
         },
-        "gloss": "and they arose",
+        "gloss": "And arose",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HC/Vqw3mp",
@@ -26,7 +119,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "every",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -42,7 +135,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "man of",
+        "gloss": "the men of",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsc",
@@ -58,7 +151,7 @@
           "existing": "7wl",
           "word": 0
         },
-        "gloss": "strength",
+        "gloss": "valor",
         "language": "he",
         "lemma": "חַיִל",
         "morph": "HNcmsa",
@@ -74,7 +167,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "and they went",
+        "gloss": "and went",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HC/Vqw3mp",
@@ -90,7 +183,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -122,7 +215,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and they took",
+        "gloss": "and took",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqw3mp",
@@ -138,7 +231,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -186,7 +279,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -218,7 +311,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "sons his",
+        "gloss": "his sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc/Sp3ms",
@@ -282,7 +375,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and they went",
+        "gloss": "And they came",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqw3mp",
@@ -298,7 +391,7 @@
           "existing": "yaabeex",
           "word": 0
         },
-        "gloss": "Jabesh towards",
+        "gloss": "to Jabesh",
         "language": "he",
         "lemma": "יָבֵשׁ",
         "morph": "HNp/Sd",
@@ -330,7 +423,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← them",
+        "gloss": "them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",

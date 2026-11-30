@@ -1,6 +1,87 @@
 {
   "book": 8,
   "chapter": 30,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But said",
+        "position": 0
+      },
+      {
+        "gloss": "David",
+        "position": 1
+      },
+      {
+        "gloss": "not",
+        "position": 2
+      },
+      {
+        "gloss": "You shall do",
+        "position": 3
+      },
+      {
+        "gloss": "thus",
+        "position": 4
+      },
+      {
+        "gloss": "my brothers",
+        "position": 5
+      },
+      {
+        "gloss": "with",
+        "position": 6
+      },
+      {
+        "gloss": "what",
+        "position": 7
+      },
+      {
+        "gloss": "has given",
+        "position": 8
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 9
+      },
+      {
+        "gloss": "to us",
+        "position": 10
+      },
+      {
+        "gloss": "For he has kept",
+        "position": 11
+      },
+      {
+        "gloss": "us",
+        "position": 12
+      },
+      {
+        "gloss": "and given",
+        "position": 13
+      },
+      {
+        "gloss": "object",
+        "position": 14
+      },
+      {
+        "gloss": "the band",
+        "position": 15
+      },
+      {
+        "gloss": "having come",
+        "position": 16
+      },
+      {
+        "gloss": "against us",
+        "position": 17
+      },
+      {
+        "gloss": "into our hand",
+        "position": 18
+      }
+    ],
+    "translation": "[But|0] [David|1] [said|0], “[You shall|3] [not|2] [do|3] [thus|4], [my brothers|5], [with|6] [what|7] [Yahweh|9] [has given|8] [to us|10]. [For he has kept|11] [us|12] [and given|13] {([object|14])} [the band|15] [having come|16] [against us|17] [into our hand|18]."
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "But said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -58,7 +139,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "you must do",
+        "gloss": "You shall do",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqi2mp",
@@ -90,7 +171,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "O brothers my",
+        "gloss": "my brothers",
         "language": "he",
         "lemma": "אָח",
         "morph": "HNcmpc/Sp1cs",
@@ -106,7 +187,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "←",
+        "gloss": "with",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR",
@@ -122,7 +203,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that which",
+        "gloss": "what",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -138,7 +219,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "he has given",
+        "gloss": "has given",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqp3ms",
@@ -186,7 +267,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "and he has kept",
+        "gloss": "For he has kept",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HC/Vqw3ms",
@@ -202,7 +283,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← us",
+        "gloss": "us",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp1cp",
@@ -218,7 +299,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and he has given",
+        "gloss": "and given",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqw3ms",
@@ -234,7 +315,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -250,7 +331,7 @@
           "existing": "gdd",
           "word": 0
         },
-        "gloss": "the marauding band",
+        "gloss": "the band",
         "language": "he",
         "lemma": "גְּדוּד",
         "morph": "HTd/Ncmsa",
@@ -266,7 +347,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "which came",
+        "gloss": "having come",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HTd/Vqrmsa",
@@ -282,7 +363,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on us",
+        "gloss": "against us",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp1cp",
@@ -298,7 +379,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "in hand our",
+        "gloss": "into our hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc/Sp1cp",

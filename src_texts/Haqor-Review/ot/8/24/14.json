@@ -1,6 +1,55 @@
 {
   "book": 8,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "As",
+        "position": 0
+      },
+      {
+        "gloss": "says",
+        "position": 1
+      },
+      {
+        "gloss": "the proverb of",
+        "position": 2
+      },
+      {
+        "gloss": "the ancient",
+        "position": 3
+      },
+      {
+        "gloss": "from the wicked",
+        "position": 4
+      },
+      {
+        "gloss": "comes out",
+        "position": 5
+      },
+      {
+        "gloss": "Wickedness",
+        "position": 6
+      },
+      {
+        "gloss": "But my hand",
+        "position": 7
+      },
+      {
+        "gloss": "not",
+        "position": 8
+      },
+      {
+        "gloss": "will be",
+        "position": 9
+      },
+      {
+        "gloss": "against you",
+        "position": 10
+      }
+    ],
+    "translation": "[As|0] [the proverb of|2] [the ancient|3] [says|1], ‘[Wickedness|6] [comes out|5] [from the wicked|4].’ [But my hand|7] [will|9] [not|8] [be|9] [against you|10]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "just as",
+        "gloss": "As",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HR/Tr",
@@ -26,7 +75,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "it says",
+        "gloss": "says",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqi3ms",
@@ -58,7 +107,7 @@
           "existing": "qdm",
           "word": 4
         },
-        "gloss": "the ancients",
+        "gloss": "the ancient",
         "language": "he",
         "lemma": "קַדְמֹנִי",
         "morph": "HTd/Aamsa",
@@ -72,11 +121,11 @@
       "analysis": {
         "entry": {
           "existing": "rx3",
-          "word": 1
+          "word": 0
         },
-        "gloss": "from wicked people",
+        "gloss": "from the wicked",
         "language": "he",
-        "lemma": "רָשַׁע",
+        "lemma": "רָשָׁע",
         "morph": "HR/Aampa",
         "root": "רשע",
         "segments": "מֵ/רְשָׁעִים"
@@ -90,7 +139,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "it comes forth",
+        "gloss": "comes out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HVqi3ms",
@@ -106,7 +155,7 @@
           "existing": "rx3",
           "word": 2
         },
-        "gloss": "wickedness",
+        "gloss": "Wickedness",
         "language": "he",
         "lemma": "רֶשַׁע",
         "morph": "HNcmsa",
@@ -122,7 +171,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "and hand my",
+        "gloss": "But my hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HC/Ncbsc/Sp1cs",
@@ -154,7 +203,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will be",
+        "gloss": "will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3fs",
@@ -170,7 +219,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "on you",
+        "gloss": "against you",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp2fs",

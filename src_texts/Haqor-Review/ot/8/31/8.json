@@ -1,6 +1,75 @@
 {
   "book": 8,
   "chapter": 31,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it happened",
+        "position": 0
+      },
+      {
+        "gloss": "on the next day",
+        "position": 1
+      },
+      {
+        "gloss": "that came",
+        "position": 2
+      },
+      {
+        "gloss": "the Philistines",
+        "position": 3
+      },
+      {
+        "gloss": "to strip",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "the pierced",
+        "position": 6
+      },
+      {
+        "gloss": "And they found",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "Saul",
+        "position": 9
+      },
+      {
+        "gloss": "and",
+        "position": 10
+      },
+      {
+        "gloss": "the three of",
+        "position": 11
+      },
+      {
+        "gloss": "his sons",
+        "position": 12
+      },
+      {
+        "gloss": "fallen",
+        "position": 13
+      },
+      {
+        "gloss": "on Mount",
+        "position": 14
+      },
+      {
+        "gloss": "Gilboa",
+        "position": 15
+      }
+    ],
+    "translation": "[And it happened|0] [on the next day|1] [that|2] [the Philistines|3] [came|2] [to strip|4] {([object|5])} [the pierced|6]. [And they found|7] {([object|8])} [Saul|9] [and|10] [the three of|11] [his sons|12] [fallen|13] [on Mount|14] [Gilboa|15]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it was",
+        "gloss": "And it happened",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -26,7 +95,7 @@
           "existing": "m7r",
           "word": 1
         },
-        "gloss": "from the next day",
+        "gloss": "on the next day",
         "language": "he",
         "lemma": "מָחֳרָת",
         "morph": "HR/Ncfsa",
@@ -42,7 +111,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and they came",
+        "gloss": "that came",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqw3mp",
@@ -90,7 +159,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +175,7 @@
           "existing": "7ll",
           "word": 1
         },
-        "gloss": "the ones slain",
+        "gloss": "the pierced",
         "language": "he",
         "lemma": "חָלָל",
         "morph": "HTd/Aampa",
@@ -122,7 +191,7 @@
           "existing": "m92",
           "word": 0
         },
-        "gloss": "and they found",
+        "gloss": "And they found",
         "language": "he",
         "lemma": "מָצָא",
         "morph": "HC/Vqw3mp",
@@ -138,7 +207,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -170,7 +239,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -186,7 +255,7 @@
           "existing": "xlx",
           "word": 0
         },
-        "gloss": "the three",
+        "gloss": "the three of",
         "language": "he",
         "lemma": "שָׁלֹשׁ",
         "morph": "HAcmsc",
@@ -202,7 +271,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "sons his",
+        "gloss": "his sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc/Sp3ms",
@@ -234,7 +303,7 @@
           "existing": "hrr",
           "word": 0
         },
-        "gloss": "on the mountain of",
+        "gloss": "on Mount",
         "language": "he",
         "lemma": "הַר",
         "morph": "HR/Ncmsc",

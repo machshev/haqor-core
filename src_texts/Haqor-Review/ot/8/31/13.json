@@ -1,6 +1,51 @@
 {
   "book": 8,
   "chapter": 31,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And they took",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "their bones",
+        "position": 2
+      },
+      {
+        "gloss": "and buried them",
+        "position": 3
+      },
+      {
+        "gloss": "under",
+        "position": 4
+      },
+      {
+        "gloss": "the tamarisk tree",
+        "position": 5
+      },
+      {
+        "gloss": "in Jabesh",
+        "position": 6
+      },
+      {
+        "gloss": "And they fasted",
+        "position": 7
+      },
+      {
+        "gloss": "seven",
+        "position": 8
+      },
+      {
+        "gloss": "days",
+        "position": 9
+      }
+    ],
+    "translation": "[And they took|0] {([object|1])} [their bones|2] [and buried|3] {[them|3]} [under|4] [the tamarisk tree|5] [in Jabesh|6]. [And they fasted|7] [seven|8] [days|9]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and they took",
+        "gloss": "And they took",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqw3mp",
@@ -26,7 +71,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +87,7 @@
           "existing": "39m",
           "word": 0
         },
-        "gloss": "bones their",
+        "gloss": "their bones",
         "language": "he",
         "lemma": "עֶצֶם",
         "morph": "HNcfpc/Sp3mp",
@@ -58,7 +103,7 @@
           "existing": "qbr",
           "word": 0
         },
-        "gloss": "and they buried them",
+        "gloss": "and buried them",
         "language": "he",
         "lemma": "קָבַר",
         "morph": "HC/Vqw3mp",
@@ -106,7 +151,7 @@
           "existing": "yaabeex",
           "word": 0
         },
-        "gloss": "at Jabesh",
+        "gloss": "in Jabesh",
         "language": "he",
         "lemma": "יָבֵשׁ",
         "morph": "HR/Np/Sd",
@@ -122,7 +167,7 @@
           "existing": "9wm",
           "word": 1
         },
-        "gloss": "and they fasted",
+        "gloss": "And they fasted",
         "language": "he",
         "lemma": "צוּם",
         "morph": "HC/Vqw3mp",

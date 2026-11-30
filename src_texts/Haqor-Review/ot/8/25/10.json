@@ -1,6 +1,83 @@
 {
   "book": 8,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And answered",
+        "position": 0
+      },
+      {
+        "gloss": "Nabal",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the servants of",
+        "position": 3
+      },
+      {
+        "gloss": "David",
+        "position": 4
+      },
+      {
+        "gloss": "and said",
+        "position": 5
+      },
+      {
+        "gloss": "Who",
+        "position": 6
+      },
+      {
+        "gloss": "is David",
+        "position": 7
+      },
+      {
+        "gloss": "And who",
+        "position": 8
+      },
+      {
+        "gloss": "is the son of",
+        "position": 9
+      },
+      {
+        "gloss": "Jesse",
+        "position": 10
+      },
+      {
+        "gloss": "Today",
+        "position": 11
+      },
+      {
+        "gloss": "there are many",
+        "position": 12
+      },
+      {
+        "gloss": "servants",
+        "position": 13
+      },
+      {
+        "gloss": "who are breaking away",
+        "position": 14
+      },
+      {
+        "gloss": "each man",
+        "position": 15
+      },
+      {
+        "gloss": "from the presence of",
+        "position": 16
+      },
+      {
+        "gloss": "his master",
+        "position": 17
+      }
+    ],
+    "translation": "[And|0] [Nabal|1] [answered|0] {([object|2])} [the servants of|3] [David|4] [and said|5], “[Who|6] {[is|7]} [David|7]? [And who|8] {[is|9]} [the son of|9] [Jesse|10]? [Today|11] [there are many|12] [servants|13] {[who|14]} [are breaking away|14], [each man|15] [from the presence of|16] [his master|17]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "3nh",
           "word": 4
         },
-        "gloss": "and he answered",
+        "gloss": "And answered",
         "language": "he",
         "lemma": "עָנָה",
         "morph": "HC/Vqw3ms",
@@ -42,7 +119,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +167,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "and said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -106,7 +183,7 @@
           "existing": "my",
           "word": 0
         },
-        "gloss": "who?",
+        "gloss": "Who",
         "language": "he",
         "lemma": "מִי",
         "morph": "HTi",
@@ -138,7 +215,7 @@
           "existing": "my",
           "word": 0
         },
-        "gloss": "and who?",
+        "gloss": "And who",
         "language": "he",
         "lemma": "מִי",
         "morph": "HC/Ti",
@@ -186,7 +263,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "this day",
+        "gloss": "Today",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmsa",
@@ -202,7 +279,7 @@
           "existing": "rbh",
           "word": 0
         },
-        "gloss": "they are many",
+        "gloss": "there are many",
         "language": "he",
         "lemma": "רָבָה",
         "morph": "HVqp3cp",
@@ -234,7 +311,7 @@
           "existing": "pr9",
           "word": 0
         },
-        "gloss": "who break away",
+        "gloss": "who are breaking away",
         "language": "he",
         "lemma": "פָּרַץ",
         "morph": "HTd/Vtrmpa",
@@ -250,7 +327,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "each one",
+        "gloss": "each man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -266,7 +343,7 @@
           "existing": "pnh",
           "word": 2
         },
-        "gloss": "from before",
+        "gloss": "from the presence of",
         "language": "he",
         "lemma": "מִפְּנֵי",
         "morph": "HR/Ncbpc",
@@ -282,7 +359,7 @@
           "existing": "2dn",
           "word": 0
         },
-        "gloss": "master his",
+        "gloss": "his master",
         "language": "he",
         "lemma": "אָדוֹן",
         "morph": "HNcmpc/Sp3ms",

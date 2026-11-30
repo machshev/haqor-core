@@ -1,6 +1,71 @@
 {
   "book": 8,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And saw",
+        "position": 0
+      },
+      {
+        "gloss": "Abigail",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "David",
+        "position": 3
+      },
+      {
+        "gloss": "and she hurried",
+        "position": 4
+      },
+      {
+        "gloss": "and got down",
+        "position": 5
+      },
+      {
+        "gloss": "from upon",
+        "position": 6
+      },
+      {
+        "gloss": "the donkey",
+        "position": 7
+      },
+      {
+        "gloss": "And she fell",
+        "position": 8
+      },
+      {
+        "gloss": "before",
+        "position": 9
+      },
+      {
+        "gloss": "David",
+        "position": 10
+      },
+      {
+        "gloss": "on",
+        "position": 11
+      },
+      {
+        "gloss": "her face",
+        "position": 12
+      },
+      {
+        "gloss": "and prostrated herself",
+        "position": 13
+      },
+      {
+        "gloss": "on the ground",
+        "position": 14
+      }
+    ],
+    "translation": "[And|0] [Abigail|1] [saw|0] {([object|2])} [David|3], [and she hurried|4] [and got down|5] [from upon|6] [the donkey|7]. [And she fell|8] [before|9] [David|10] [on|11] [her face|12] [and prostrated herself|13] {[on|14]} [the ground|14]."
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "and she saw",
+        "gloss": "And saw",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/Vqw3fs",
@@ -44,7 +109,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -76,7 +141,7 @@
           "existing": "mhr",
           "word": 2
         },
-        "gloss": "and she made haste",
+        "gloss": "and she hurried",
         "language": "he",
         "lemma": "מָהַר",
         "morph": "HC/Vpw3fs",
@@ -92,7 +157,7 @@
           "existing": "yrd",
           "word": 0
         },
-        "gloss": "and she came down",
+        "gloss": "and got down",
         "language": "he",
         "lemma": "יָרַד",
         "morph": "HC/Vqw3fs",
@@ -108,7 +173,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "from on",
+        "gloss": "from upon",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/R",
@@ -140,7 +205,7 @@
           "existing": "npl",
           "word": 0
         },
-        "gloss": "and she fell",
+        "gloss": "And she fell",
         "language": "he",
         "lemma": "נָפַל",
         "morph": "HC/Vqw3fs",
@@ -156,7 +221,7 @@
           "existing": "2np",
           "word": 0
         },
-        "gloss": "to the face of",
+        "gloss": "before",
         "language": "he",
         "lemma": "אַף",
         "morph": "HR/Ncmdc",
@@ -204,7 +269,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "face her",
+        "gloss": "her face",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HNcbpc/Sp3fs",
@@ -220,7 +285,7 @@
           "existing": "x7h",
           "word": 0
         },
-        "gloss": "and she bowed down",
+        "gloss": "and prostrated herself",
         "language": "he",
         "lemma": "שָׁחָה",
         "morph": "HC/Vvw3fs",
@@ -236,7 +301,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "the ground",
+        "gloss": "on the ground",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HNcbsa",

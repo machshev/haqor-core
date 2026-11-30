@@ -1,6 +1,87 @@
 {
   "book": 8,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And sent",
+        "position": 0
+      },
+      {
+        "gloss": "the king",
+        "position": 1
+      },
+      {
+        "gloss": "call",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "Ahimelech",
+        "position": 4
+      },
+      {
+        "gloss": "the son of",
+        "position": 5
+      },
+      {
+        "gloss": "Ahitub",
+        "position": 6
+      },
+      {
+        "gloss": "the priest",
+        "position": 7
+      },
+      {
+        "gloss": "and",
+        "position": 8
+      },
+      {
+        "gloss": "all of",
+        "position": 9
+      },
+      {
+        "gloss": "the house of",
+        "position": 10
+      },
+      {
+        "gloss": "his father",
+        "position": 11
+      },
+      {
+        "gloss": "the priests",
+        "position": 12
+      },
+      {
+        "gloss": "who",
+        "position": 13
+      },
+      {
+        "gloss": "were in Nob",
+        "position": 14
+      },
+      {
+        "gloss": "And came",
+        "position": 15
+      },
+      {
+        "gloss": "all of them",
+        "position": 16
+      },
+      {
+        "gloss": "to",
+        "position": 17
+      },
+      {
+        "gloss": "to the king",
+        "position": 18
+      }
+    ],
+    "translation": "[And|0] [the king|1] [sent|0] [to|17] [call|2] {([object|3])} [Ahimelech|4], [the son of|5] [Ahitub|6], [the priest|7], [and|8] [all of|9] [the house of|10] [his father|11], [the priests|12] [who|13] {[were|14]} [in Nob|14]. [And|15] [all of them|16] [came|15] [to the king|18]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "and he sent",
+        "gloss": "And sent",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HC/Vqw3ms",
@@ -42,7 +123,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "to summon",
+        "gloss": "call",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HR/Vqc",
@@ -58,7 +139,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -140,7 +221,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -156,7 +237,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -188,7 +269,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father his",
+        "gloss": "his father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp3ms",
@@ -238,7 +319,7 @@
           },
           "word": 0
         },
-        "gloss": "were at Nob",
+        "gloss": "were in Nob",
         "language": "he",
         "lemma": "נֹב",
         "morph": "HR/Np",
@@ -255,7 +336,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and they came",
+        "gloss": "And came",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqw3mp",
@@ -303,7 +384,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king",
+        "gloss": "to the king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",

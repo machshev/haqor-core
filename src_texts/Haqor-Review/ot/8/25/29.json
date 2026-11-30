@@ -1,6 +1,99 @@
 {
   "book": 8,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "If arises",
+        "position": 0
+      },
+      {
+        "gloss": "a man",
+        "position": 1
+      },
+      {
+        "gloss": "to pursue you",
+        "position": 2
+      },
+      {
+        "gloss": "and to seek",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "your life",
+        "position": 5
+      },
+      {
+        "gloss": "then will be",
+        "position": 6
+      },
+      {
+        "gloss": "the life of",
+        "position": 7
+      },
+      {
+        "gloss": "my master",
+        "position": 8
+      },
+      {
+        "gloss": "bound",
+        "position": 9
+      },
+      {
+        "gloss": "in the bundle of",
+        "position": 10
+      },
+      {
+        "gloss": "the living",
+        "position": 11
+      },
+      {
+        "gloss": "by",
+        "position": 12
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 13
+      },
+      {
+        "gloss": "your God",
+        "position": 14
+      },
+      {
+        "gloss": "But",
+        "position": 15
+      },
+      {
+        "gloss": "the life of",
+        "position": 16
+      },
+      {
+        "gloss": "your enemies",
+        "position": 17
+      },
+      {
+        "gloss": "he will sling it away",
+        "position": 18
+      },
+      {
+        "gloss": "in the midst of",
+        "position": 19
+      },
+      {
+        "gloss": "the pocket of",
+        "position": 20
+      },
+      {
+        "gloss": "a sling",
+        "position": 21
+      }
+    ],
+    "translation": "[If|0] [a man|1] [arises|0] [to pursue you|2] [and to seek|3] {([object|4])} [your life|5], [then|6] [the life of|7] [my master|8] [will be|6] [bound|9] [in the bundle of|10] [the living|11] [by|12] [Yahweh|13] [your God|14]. [But|15] [the life of|16] [your enemies|17], [he will sling it away|18] [in the midst of|19] [the pocket of|20] [a sling|21]."
+  },
   "source": "ot",
   "verse": 29,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "qwm",
           "word": 0
         },
-        "gloss": "and he has arisen",
+        "gloss": "If arises",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HC/Vqw3ms",
@@ -74,7 +167,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +183,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "life your",
+        "gloss": "your life",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsc/Sp2ms",
@@ -106,7 +199,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it will be",
+        "gloss": "then will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqq3fs",
@@ -138,7 +231,7 @@
           "existing": "2dn",
           "word": 0
         },
-        "gloss": "lord my",
+        "gloss": "my master",
         "language": "he",
         "lemma": "אָדוֹן",
         "morph": "HNcmsc/Sp1cs",
@@ -154,7 +247,7 @@
           "existing": "9rr",
           "word": 3
         },
-        "gloss": "bound up",
+        "gloss": "bound",
         "language": "he",
         "lemma": "צָרַר",
         "morph": "HVqsfsa",
@@ -202,7 +295,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "with",
+        "gloss": "by",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR",
@@ -234,7 +327,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -250,7 +343,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "But",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -282,7 +375,7 @@
           "existing": "2yb",
           "word": 0
         },
-        "gloss": "enemies your",
+        "gloss": "your enemies",
         "language": "he",
         "lemma": "אָיַב",
         "morph": "HVqrmpc/Sp2ms",
@@ -298,7 +391,7 @@
           "existing": "ql3",
           "word": 1
         },
-        "gloss": "he will sling out it",
+        "gloss": "he will sling it away",
         "language": "he",
         "lemma": "קָלַע",
         "morph": "HVpi3ms/Sp3fs",
@@ -330,7 +423,7 @@
           "existing": "kpp",
           "word": 0
         },
-        "gloss": "the hollow of",
+        "gloss": "the pocket of",
         "language": "he",
         "lemma": "כַּף",
         "morph": "HNcfsc",
@@ -348,7 +441,7 @@
           },
           "word": 2
         },
-        "gloss": "sling",
+        "gloss": "a sling",
         "language": "he",
         "lemma": "קֶלַע",
         "morph": "HTd/Ncmsa",

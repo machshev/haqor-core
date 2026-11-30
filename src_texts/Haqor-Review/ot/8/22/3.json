@@ -1,6 +1,95 @@
 {
   "book": 8,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And went",
+        "position": 0
+      },
+      {
+        "gloss": "David",
+        "position": 1
+      },
+      {
+        "gloss": "from there",
+        "position": 2
+      },
+      {
+        "gloss": "to Mizpeh of",
+        "position": 3
+      },
+      {
+        "gloss": "Moab",
+        "position": 4
+      },
+      {
+        "gloss": "And he said",
+        "position": 5
+      },
+      {
+        "gloss": "to",
+        "position": 6
+      },
+      {
+        "gloss": "the king of",
+        "position": 7
+      },
+      {
+        "gloss": "Moab",
+        "position": 8
+      },
+      {
+        "gloss": "let come out",
+        "position": 9
+      },
+      {
+        "gloss": "Please",
+        "position": 10
+      },
+      {
+        "gloss": "my father",
+        "position": 11
+      },
+      {
+        "gloss": "and my mother",
+        "position": 12
+      },
+      {
+        "gloss": "and be with you",
+        "position": 13
+      },
+      {
+        "gloss": "until",
+        "position": 14
+      },
+      {
+        "gloss": "when",
+        "position": 15
+      },
+      {
+        "gloss": "I know",
+        "position": 16
+      },
+      {
+        "gloss": "what",
+        "position": 17
+      },
+      {
+        "gloss": "will do",
+        "position": 18
+      },
+      {
+        "gloss": "for me",
+        "position": 19
+      },
+      {
+        "gloss": "God",
+        "position": 20
+      }
+    ],
+    "translation": "[And|0] [David|1] [went|0] [from there|2] {[to|3]} [Mizpeh of|3] [Moab|4]. [And he said|5] [to|6] [the king of|7] [Moab|8], “[Please|10] [let|9] [my father|11] [and my mother|12] [come out|9] {[and be|13]} [with you|13] [until|14] [when|15] [I know|16] [what|17] [God|20] [will do|18] [for me|19].”"
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "and he went",
+        "gloss": "And went",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HC/Vqw3ms",
@@ -58,7 +147,7 @@
           "existing": "9ph",
           "word": 6
         },
-        "gloss": "Mizpah of",
+        "gloss": "to Mizpeh of",
         "language": "he",
         "lemma": "מִצְפֶּה",
         "morph": "HNp",
@@ -90,7 +179,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -154,7 +243,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "let him go out",
+        "gloss": "let come out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HVqj3ms",
@@ -170,7 +259,7 @@
           "existing": "n2",
           "word": 0
         },
-        "gloss": "please",
+        "gloss": "Please",
         "language": "he",
         "lemma": "נָא",
         "morph": "HTe",
@@ -186,7 +275,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father my",
+        "gloss": "my father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp1cs",
@@ -202,7 +291,7 @@
           "existing": "2mm",
           "word": 1
         },
-        "gloss": "and mother my",
+        "gloss": "and my mother",
         "language": "he",
         "lemma": "אֵם",
         "morph": "HC/Ncfsc/Sp1cs",
@@ -218,7 +307,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "with you",
+        "gloss": "and be with you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR/Sp2mp",
@@ -250,7 +339,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "when",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -266,7 +355,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "I will know",
+        "gloss": "I know",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVqi1cs",
@@ -282,7 +371,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "what?",
+        "gloss": "what",
         "language": "he",
         "lemma": "מָה",
         "morph": "HTi",
@@ -298,7 +387,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "will he do",
+        "gloss": "will do",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqi3ms",

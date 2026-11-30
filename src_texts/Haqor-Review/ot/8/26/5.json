@@ -1,6 +1,123 @@
 {
   "book": 8,
   "chapter": 26,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And arose",
+        "position": 0
+      },
+      {
+        "gloss": "David",
+        "position": 1
+      },
+      {
+        "gloss": "and came",
+        "position": 2
+      },
+      {
+        "gloss": "to",
+        "position": 3
+      },
+      {
+        "gloss": "the place",
+        "position": 4
+      },
+      {
+        "gloss": "where",
+        "position": 5
+      },
+      {
+        "gloss": "had camped",
+        "position": 6
+      },
+      {
+        "gloss": "there",
+        "position": 7
+      },
+      {
+        "gloss": "Saul",
+        "position": 8
+      },
+      {
+        "gloss": "And saw",
+        "position": 9
+      },
+      {
+        "gloss": "David",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "the place",
+        "position": 12
+      },
+      {
+        "gloss": "where",
+        "position": 13
+      },
+      {
+        "gloss": "lay",
+        "position": 14
+      },
+      {
+        "gloss": "there",
+        "position": 15
+      },
+      {
+        "gloss": "Saul",
+        "position": 16
+      },
+      {
+        "gloss": "and Abner",
+        "position": 17
+      },
+      {
+        "gloss": "the son of",
+        "position": 18
+      },
+      {
+        "gloss": "Ner",
+        "position": 19
+      },
+      {
+        "gloss": "the commander of",
+        "position": 20
+      },
+      {
+        "gloss": "his army",
+        "position": 21
+      },
+      {
+        "gloss": "And Saul",
+        "position": 22
+      },
+      {
+        "gloss": "lay",
+        "position": 23
+      },
+      {
+        "gloss": "within the camp",
+        "position": 24
+      },
+      {
+        "gloss": "and the people",
+        "position": 25
+      },
+      {
+        "gloss": "were camped",
+        "position": 26
+      },
+      {
+        "gloss": "around him",
+        "position": 27
+      }
+    ],
+    "translation": "[And|0] [David|1] [arose|0] [and came|2] [to|3] [the place|4] [where|5] [Saul|8] [had camped|6] [there|7]. [And|9] [David|10] [saw|9] {([object|11])} [the place|12] [where|13] [Saul|16] [lay|14] [there|15], [and Abner|17], [the son of|18] [Ner|19], [the commander of|20] [his army|21]. [And Saul|22] [lay|23] [within the camp|24], [and the people|25] [were camped|26] [around him|27]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +127,7 @@
           "existing": "qwm",
           "word": 0
         },
-        "gloss": "and he arose",
+        "gloss": "And arose",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HC/Vqw3ms",
@@ -42,7 +159,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he went",
+        "gloss": "and came",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqw3ms",
@@ -106,7 +223,7 @@
           "existing": "7nh",
           "word": 1
         },
-        "gloss": "he had encamped",
+        "gloss": "had camped",
         "language": "he",
         "lemma": "חָנָה",
         "morph": "HVqp3ms",
@@ -154,7 +271,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "and he saw",
+        "gloss": "And saw",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/Vqw3ms",
@@ -186,7 +303,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -234,7 +351,7 @@
           "existing": "xkb",
           "word": 0
         },
-        "gloss": "he lay",
+        "gloss": "lay",
         "language": "he",
         "lemma": "שָׁכַב",
         "morph": "HVqp3ms",
@@ -346,7 +463,7 @@
           "existing": "9b2",
           "word": 0
         },
-        "gloss": "army his",
+        "gloss": "his army",
         "language": "he",
         "lemma": "צָבָא",
         "morph": "HNcbsc/Sp3ms",
@@ -362,7 +479,7 @@
           "existing": "xaa2wwl",
           "word": 0
         },
-        "gloss": "and Saul",
+        "gloss": "And Saul",
         "language": "he",
         "lemma": "שָׁאוּל",
         "morph": "HC/Np",
@@ -378,7 +495,7 @@
           "existing": "xkb",
           "word": 0
         },
-        "gloss": "was lying",
+        "gloss": "lay",
         "language": "he",
         "lemma": "שָׁכַב",
         "morph": "HVqrmsa",
@@ -394,7 +511,7 @@
           "existing": "3gl",
           "word": 0
         },
-        "gloss": "in the camp",
+        "gloss": "within the camp",
         "language": "he",
         "lemma": "מַעְגָּל",
         "morph": "HRd/Ncmsa",
@@ -426,7 +543,7 @@
           "existing": "7nh",
           "word": 1
         },
-        "gloss": "was encamped",
+        "gloss": "were camped",
         "language": "he",
         "lemma": "חָנָה",
         "morph": "HVqrmpa",

@@ -1,6 +1,63 @@
 {
   "book": 8,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And said",
+        "position": 0
+      },
+      {
+        "gloss": "David",
+        "position": 1
+      },
+      {
+        "gloss": "to Saul",
+        "position": 2
+      },
+      {
+        "gloss": "Why",
+        "position": 3
+      },
+      {
+        "gloss": "do you listen",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "to the words of",
+        "position": 6
+      },
+      {
+        "gloss": "a man",
+        "position": 7
+      },
+      {
+        "gloss": "saying",
+        "position": 8
+      },
+      {
+        "gloss": "Behold",
+        "position": 9
+      },
+      {
+        "gloss": "David",
+        "position": 10
+      },
+      {
+        "gloss": "is seeking",
+        "position": 11
+      },
+      {
+        "gloss": "your harm",
+        "position": 12
+      }
+    ],
+    "translation": "[And|0] [David|1] [said|0] [to Saul|2], “[Why|3] [do you listen|4] {([object|5])} [to the words of|6] [a man|7], [saying|8], ‘[Behold|9], [David|10] [is seeking|11] [your harm|12]’?"
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -58,7 +115,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "why?",
+        "gloss": "Why",
         "language": "he",
         "lemma": "מָה",
         "morph": "HR/Ti",
@@ -74,7 +131,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "do you listen to",
+        "gloss": "do you listen",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HVqi2ms",
@@ -90,7 +147,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +163,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "the words of",
+        "gloss": "to the words of",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmpc",
@@ -122,7 +179,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "someone",
+        "gloss": "a man",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HNcmsa",
@@ -154,7 +211,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "there!",
+        "gloss": "Behold",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HTm",
@@ -202,7 +259,7 @@
           "existing": "r33",
           "word": 2
         },
-        "gloss": "harm your",
+        "gloss": "your harm",
         "language": "he",
         "lemma": "רָעָה",
         "morph": "HNcfsc/Sp2ms",

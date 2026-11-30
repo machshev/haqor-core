@@ -1,6 +1,59 @@
 {
   "book": 8,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And saw",
+        "position": 0
+      },
+      {
+        "gloss": "David",
+        "position": 1
+      },
+      {
+        "gloss": "that",
+        "position": 2
+      },
+      {
+        "gloss": "had come out",
+        "position": 3
+      },
+      {
+        "gloss": "Saul",
+        "position": 4
+      },
+      {
+        "gloss": "to seek",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "his life",
+        "position": 7
+      },
+      {
+        "gloss": "Now David",
+        "position": 8
+      },
+      {
+        "gloss": "was in the wilderness of",
+        "position": 9
+      },
+      {
+        "gloss": "Ziph",
+        "position": 10
+      },
+      {
+        "gloss": "in the forest",
+        "position": 11
+      }
+    ],
+    "translation": "[And|0] [David|1] [saw|0] [that|2] [Saul|4] [had come out|3] [to seek|5] {([object|6])} [his life|7]. [Now David|8] {[was|9]} [in the wilderness of|9] [Ziph|10], [in the forest|11]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "and he saw",
+        "gloss": "And saw",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/Vqw3ms",
@@ -58,7 +111,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "he had come forth",
+        "gloss": "had come out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HVqp3ms",
@@ -106,7 +159,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +175,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "life his",
+        "gloss": "his life",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsc/Sp3ms",
@@ -138,7 +191,7 @@
           "existing": "ddaawid",
           "word": 0
         },
-        "gloss": "and David",
+        "gloss": "Now David",
         "language": "he",
         "lemma": "דָּוִד",
         "morph": "HC/Np",
@@ -188,7 +241,7 @@
           },
           "word": 0
         },
-        "gloss": "at Horesh",
+        "gloss": "in the forest",
         "language": "he",
         "lemma": "חֹרֶשׁ",
         "morph": "HRd/Np",

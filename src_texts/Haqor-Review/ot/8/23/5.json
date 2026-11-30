@@ -1,6 +1,83 @@
 {
   "book": 8,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And went",
+        "position": 0
+      },
+      {
+        "gloss": "David",
+        "position": 1
+      },
+      {
+        "gloss": "and his men",
+        "position": 2
+      },
+      {
+        "gloss": "to Keilah",
+        "position": 3
+      },
+      {
+        "gloss": "and fought",
+        "position": 4
+      },
+      {
+        "gloss": "with the Philistines",
+        "position": 5
+      },
+      {
+        "gloss": "And he drove off",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "their livestock",
+        "position": 8
+      },
+      {
+        "gloss": "and struck",
+        "position": 9
+      },
+      {
+        "gloss": "them",
+        "position": 10
+      },
+      {
+        "gloss": "a blow",
+        "position": 11
+      },
+      {
+        "gloss": "great",
+        "position": 12
+      },
+      {
+        "gloss": "And saved",
+        "position": 13
+      },
+      {
+        "gloss": "David",
+        "position": 14
+      },
+      {
+        "gloss": "object",
+        "position": 15
+      },
+      {
+        "gloss": "the dwellers of",
+        "position": 16
+      },
+      {
+        "gloss": "Keilah",
+        "position": 17
+      }
+    ],
+    "translation": "[And|0] [David|1] [and his men|2] [went|0] [to Keilah|3] [and fought|4] [with the Philistines|5]. [And he drove off|6] {([object|7])} [their livestock|8] [and struck|9] [them|10] [a|11] [great|12] [blow|11]. [And|13] [David|14] [saved|13] {([object|15])} [the dwellers of|16] [Keilah|17]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "and he went",
+        "gloss": "And went",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HC/Vqw3ms",
@@ -42,7 +119,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "and men his",
+        "gloss": "and his men",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HC/Ncmpc/Sp3ms",
@@ -58,7 +135,7 @@
           "existing": "qe3iylaah",
           "word": 0
         },
-        "gloss": "Keilah",
+        "gloss": "to Keilah",
         "language": "he",
         "lemma": "קְעִילָה",
         "morph": "HNp",
@@ -75,7 +152,7 @@
           "existing": "l7m",
           "word": 2
         },
-        "gloss": "and he fought",
+        "gloss": "and fought",
         "language": "he",
         "lemma": "לָחַם",
         "morph": "HC/VNw3ms",
@@ -91,7 +168,7 @@
           "existing": "plx",
           "word": 0
         },
-        "gloss": "against the Philistines",
+        "gloss": "with the Philistines",
         "language": "he",
         "lemma": "פְּלִשְׁתִּי",
         "morph": "HRd/Ngmpa",
@@ -107,7 +184,7 @@
           "existing": "nhg",
           "word": 0
         },
-        "gloss": "and he drove away",
+        "gloss": "And he drove off",
         "language": "he",
         "lemma": "נָהַג",
         "morph": "HC/Vqw3ms",
@@ -123,7 +200,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -139,7 +216,7 @@
           "existing": "qnh",
           "word": 1
         },
-        "gloss": "livestock their",
+        "gloss": "their livestock",
         "language": "he",
         "lemma": "מִקְנֶה",
         "morph": "HNcmsc/Sp3mp",
@@ -155,7 +232,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "and he defeated",
+        "gloss": "and struck",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HC/Vhw3ms",
@@ -187,7 +264,7 @@
           "existing": "nkh",
           "word": 1
         },
-        "gloss": "a defeat",
+        "gloss": "a blow",
         "language": "he",
         "lemma": "מַכָּה",
         "morph": "HNcfsa",
@@ -219,7 +296,7 @@
           "existing": "yx3",
           "word": 0
         },
-        "gloss": "and he delivered",
+        "gloss": "And saved",
         "language": "he",
         "lemma": "יָשַׁע",
         "morph": "HC/Vhw3ms",
@@ -251,7 +328,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -267,7 +344,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "the inhabitants of",
+        "gloss": "the dwellers of",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HVqrmpc",

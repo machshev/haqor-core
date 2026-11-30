@@ -1,6 +1,95 @@
 {
   "book": 8,
   "chapter": 30,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And said",
+        "position": 0
+      },
+      {
+        "gloss": "to him",
+        "position": 1
+      },
+      {
+        "gloss": "David",
+        "position": 2
+      },
+      {
+        "gloss": "To whom",
+        "position": 3
+      },
+      {
+        "gloss": "are you",
+        "position": 4
+      },
+      {
+        "gloss": "And where",
+        "position": 5
+      },
+      {
+        "gloss": "from this",
+        "position": 6
+      },
+      {
+        "gloss": "are you",
+        "position": 7
+      },
+      {
+        "gloss": "And he said",
+        "position": 8
+      },
+      {
+        "gloss": "an young man",
+        "position": 9
+      },
+      {
+        "gloss": "Egyptian",
+        "position": 10
+      },
+      {
+        "gloss": "I am",
+        "position": 11
+      },
+      {
+        "gloss": "the slave of",
+        "position": 12
+      },
+      {
+        "gloss": "a man of",
+        "position": 13
+      },
+      {
+        "gloss": "the Amalekite",
+        "position": 14
+      },
+      {
+        "gloss": "But abandoned me",
+        "position": 15
+      },
+      {
+        "gloss": "my master",
+        "position": 16
+      },
+      {
+        "gloss": "because",
+        "position": 17
+      },
+      {
+        "gloss": "I became sick",
+        "position": 18
+      },
+      {
+        "gloss": "day",
+        "position": 19
+      },
+      {
+        "gloss": "the third",
+        "position": 20
+      }
+    ],
+    "translation": "[And|0] [David|2] [said|0] [to him|1], “[To whom|3] {[are|4]} [you|4]? [And where|5] [from this|6] {[are|7]} [you|7]?” [And he said|8], “[I|11] {[am|11]} [an|9] [Egyptian|10] [young man|9], [the slave of|12] [a man of|13] [the Amalekite|14]. [But|15] [my master|16] [abandoned me|15] [the third|20] [day|19] [because|17] [I became sick|18]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -58,7 +147,7 @@
           "existing": "my",
           "word": 0
         },
-        "gloss": "belong to whom?",
+        "gloss": "To whom",
         "language": "he",
         "lemma": "מִי",
         "morph": "HR/Ti",
@@ -74,7 +163,7 @@
           "existing": "2nt",
           "word": 0
         },
-        "gloss": "you",
+        "gloss": "are you",
         "language": "he",
         "lemma": "אַתָּה",
         "morph": "HPp2ms",
@@ -90,7 +179,7 @@
           "existing": "2y",
           "word": 2
         },
-        "gloss": "and where?",
+        "gloss": "And where",
         "language": "he",
         "lemma": "אַי",
         "morph": "HC/Ti",
@@ -138,7 +227,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -154,7 +243,7 @@
           "existing": "n3r",
           "word": 0
         },
-        "gloss": "am a young man",
+        "gloss": "an young man",
         "language": "he",
         "lemma": "נַעַר",
         "morph": "HNcmsa",
@@ -186,7 +275,7 @@
           "existing": "2ny",
           "word": 1
         },
-        "gloss": "I",
+        "gloss": "I am",
         "language": "he",
         "lemma": "אָנֹכִי",
         "morph": "HPp1cs",
@@ -202,7 +291,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "a slave",
+        "gloss": "the slave of",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmsa",
@@ -218,7 +307,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "of a man",
+        "gloss": "a man of",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HR/Ncmsa",
@@ -234,7 +323,7 @@
           "existing": "3eamaaleeqiy",
           "word": 0
         },
-        "gloss": "Amalekite",
+        "gloss": "the Amalekite",
         "language": "he",
         "lemma": "עֲמָלֵקִי",
         "morph": "HNgmsa",
@@ -251,7 +340,7 @@
           "existing": "3zb",
           "word": 0
         },
-        "gloss": "and he abandoned me",
+        "gloss": "But abandoned me",
         "language": "he",
         "lemma": "עָזַב",
         "morph": "HC/Vqw3ms/Sp1cs",
@@ -267,7 +356,7 @@
           "existing": "2dn",
           "word": 0
         },
-        "gloss": "master my",
+        "gloss": "my master",
         "language": "he",
         "lemma": "אָדוֹן",
         "morph": "HNcmsc/Sp1cs",
@@ -283,7 +372,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "because",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -299,7 +388,7 @@
           "existing": "7lh",
           "word": 0
         },
-        "gloss": "I was sick",
+        "gloss": "I became sick",
         "language": "he",
         "lemma": "חָלָה",
         "morph": "HVqp1cs",
@@ -315,7 +404,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "the day",
+        "gloss": "day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmsa",
@@ -331,7 +420,7 @@
           "existing": "xlx",
           "word": 0
         },
-        "gloss": "three",
+        "gloss": "the third",
         "language": "he",
         "lemma": "שָׁלֹשׁ",
         "morph": "HAcmsa",
