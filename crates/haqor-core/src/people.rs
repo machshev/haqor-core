@@ -171,6 +171,19 @@ pub struct LineKin {
     pub flag: String,
     /// The index in [`LineOfChrist::line`] of the one they are linked to.
     pub generation: usize,
+    pub sort: PersonSort,
+    /// Their parents as the records give them, fathers first: which wife
+    /// bore a child.
+    pub parents: Vec<u32>,
+}
+
+/// One generation of [`LineOfChrist::line`].
+#[derive(Clone, Debug, PartialEq)]
+pub struct LinePerson {
+    pub person: NameSummary,
+    pub sort: PersonSort,
+    /// Their parents as the records give them, fathers first.
+    pub parents: Vec<u32>,
 }
 
 /// The line from Adam to Christ, generation by generation, and everyone
@@ -178,7 +191,7 @@ pub struct LineKin {
 #[derive(Clone, Debug, PartialEq)]
 pub struct LineOfChrist {
     /// Adam first, Jesus last, each the child of the one before.
-    pub line: Vec<NameSummary>,
+    pub line: Vec<LinePerson>,
     /// Each person linked to the line once, under the first generation they
     /// are linked to, in the order of that one's links.
     pub kin: Vec<LineKin>,
@@ -197,12 +210,15 @@ impl Bible {
             return Ok(None);
         }
         let conn = self.conn();
+        let mut sorts: HashMap<u32, PersonSort> = HashMap::new();
         let mut summaries: HashMap<u32, NameSummary> = conn
             .prepare(
-                "SELECT entity_id, key, name, kind, description, origin, occurrences \
+                "SELECT entity_id, key, name, kind, description, origin, occurrences, \
+                   category \
                  FROM data.name_entity",
             )?
             .query_map([], |row| {
+                sorts.insert(row.get(0)?, PersonSort::parse(&row.get::<_, String>(7)?));
                 Ok((
                     row.get(0)?,
                     NameSummary {
@@ -248,6 +264,19 @@ impl Bible {
                 }
             }
         }
+        // Parents as recorded either way: by the child's father and mother,
+        // or by the parent's child.
+        let mut recorded = parents.clone();
+        for (&id, own) in &links {
+            for (_, _, child) in own.iter().filter(|(r, _, _)| r == "child") {
+                let of = recorded.entry(*child).or_default();
+                if !of.contains(&id) {
+                    of.push(id);
+                }
+            }
+        }
+        let parents_of = |id: &u32| recorded.get(id).cloned().unwrap_or_default();
+        let sort_of = |id: &u32| sorts.get(id).copied().unwrap_or(PersonSort::Other);
         // Generations down from Adam.
         let mut depth: HashMap<u32, usize> = HashMap::from([(adam, 0)]);
         let mut queue = VecDeque::from([adam]);
@@ -294,6 +323,8 @@ impl Bible {
                             relation: relation.clone(),
                             flag: flag.clone(),
                             generation,
+                            sort: sort_of(other),
+                            parents: parents_of(other),
                         });
                     }
                 }
@@ -301,7 +332,16 @@ impl Bible {
         }
         // In the order of the line, each generation's partners first.
         kin.sort_by_key(|k: &LineKin| k.generation);
-        let line: Vec<NameSummary> = ids.iter().filter_map(|id| summaries.remove(id)).collect();
+        let line: Vec<LinePerson> = ids
+            .iter()
+            .filter_map(|id| {
+                Some(LinePerson {
+                    person: summaries.remove(id)?,
+                    sort: sort_of(id),
+                    parents: parents_of(id),
+                })
+            })
+            .collect();
         // A link to a record the build left out breaks the line.
         Ok((line.len() == ids.len()).then_some(LineOfChrist { line, kin }))
     }
@@ -371,9 +411,9 @@ mod tests {
             eprintln!("skipping: haqor.db does not join Adam to Christ");
             return;
         };
-        let names: Vec<&str> = line.line.iter().map(|p| p.name.as_str()).collect();
-        assert_eq!(line.line.first().unwrap().key, ADAM_KEY);
-        assert_eq!(line.line.last().unwrap().key, CHRIST_KEY);
+        let names: Vec<&str> = line.line.iter().map(|p| p.person.name.as_str()).collect();
+        assert_eq!(line.line.first().unwrap().person.key, ADAM_KEY);
+        assert_eq!(line.line.last().unwrap().person.key, CHRIST_KEY);
         assert_eq!(&names[..3], ["Adam", "Seth", "Enosh"], "{names:?}");
         let at = |name: &str| names.iter().position(|n| *n == name).unwrap();
         // Isaac through Abraham, not Sarah; Israel through Isaac.
@@ -391,7 +431,7 @@ mod tests {
         assert_eq!(kin("Eve").generation, 0);
         assert_eq!(kin("Cain").relation, "child");
         assert_eq!(kin("Sarah").relation, "partner");
-        assert_eq!(line.line[kin("Solomon").generation].name, "David");
+        assert_eq!(line.line[kin("Solomon").generation].person.name, "David");
         // Joseph, Mary's husband, not Israel's son.
         let joseph = line
             .kin
@@ -399,7 +439,7 @@ mod tests {
             .find(|k| k.person.key == "iwshf@Mat.1.16")
             .unwrap();
         assert_eq!(joseph.relation, "partner");
-        assert_eq!(line.line[joseph.generation].name, "Mary");
+        assert_eq!(line.line[joseph.generation].person.name, "Mary");
         assert!(
             line.kin
                 .windows(2)
@@ -407,10 +447,16 @@ mod tests {
         );
         // No one is listed twice, nor anyone on the line.
         let mut ids: Vec<u32> = line.kin.iter().map(|k| k.person.id).collect();
-        ids.extend(line.line.iter().map(|p| p.id));
+        ids.extend(line.line.iter().map(|p| p.person.id));
         let count = ids.len();
         ids.sort();
         ids.dedup();
         assert_eq!(ids.len(), count);
+        // Each says whether a man or a woman, and whose child.
+        assert_eq!(line.line[0].sort, PersonSort::Man);
+        assert_eq!(line.line[line.line.len() - 2].sort, PersonSort::Woman);
+        let hagar = kin("Hagar");
+        assert_eq!(hagar.sort, PersonSort::Woman);
+        assert!(kin("Ishmael").parents.contains(&hagar.person.id));
     }
 }
