@@ -3,12 +3,12 @@
   "root": "שכל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-11-30",
   "tags": [
     "psalm-35"
   ],
   "gloss": "bereave",
-  "summary": "bereave in Psalm 35",
+  "summary": "The verb describes losing children or depriving someone of them. Malachi applies the same image to a vine that loses its fruit.",
   "words": [
     {
       "lemma": "שָׁכֹל",
@@ -41,7 +41,7 @@
         },
         {
           "stem": "piel",
-          "gloss": "bereave",
+          "gloss": "bereave, drop unripe fruit",
           "senses": [
             {
               "id": "bereave",
@@ -51,6 +51,18 @@
                 {
                   "ref": "Gen.42.36",
                   "role": "defining"
+                }
+              ]
+            },
+            {
+              "id": "drop-unripe-fruit",
+              "gloss": "drop fruit before it ripens",
+              "definition": "Of a vine, to shed its fruit before it matures.",
+              "evidence": [
+                {
+                  "ref": "Mal.3.11",
+                  "role": "defining",
+                  "note": "Yahweh promises to protect the produce of the ground from the devourer. The parallel promise concerns the vine in the field retaining its fruit."
                 }
               ]
             }
