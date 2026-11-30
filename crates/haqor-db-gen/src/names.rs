@@ -2019,7 +2019,7 @@ mod tests {
             0
         );
         // And in Nehemiah, chapter by chapter.
-        for chapter in 1..=10 {
+        for chapter in 1..=13 {
             assert_eq!(
                 count(&format!(
                     "SELECT count(*) FROM name_entity e WHERE kind <> 'place' \

@@ -746,3 +746,17 @@ heads of the people who set their seal to the covenant (10:1-27, Hebrew
 10:2-28). Many of the sealers bear the names of houses of the return or of
 heads of the priests who came up with Zerubbabel; each summary says so, and
 where TIPNR keeps the sealer and the head of the house in one record.
+
+The rest of Nehemiah (11-13): those who lived in Jerusalem and their
+overseers, the heads of the priests and Levites who came up with
+Zerubbabel and of their houses in the days of Joiakim, the high priests
+from Joiakim to Jaddua, those who went in the processions at the
+dedication of the wall, Eliashib who lodged Tobiah, and Nehemiah's
+treasurers. With them every record named in Nehemiah is described.
+
+- **The kinsmen of Zechariah the trumpeter** (12:36), Shemaiah, Azarel,
+  Milalai, Gilalai, Maai, Nethanel, Judah and Hanani, were made sons of his
+  father Jonathan; "his kinsmen" need not be brothers, and the links are
+  marked uncertain.
+- **The son of Joiada** who married Sanballat's daughter (13:28) is
+  described as the text has him, unnamed.
