@@ -1983,7 +1983,10 @@ mod tests {
         assert!(jeduthun.contains(&("father".into(), "Kishi".into(), "?".into())));
         assert!(jeduthun.contains(&("child".into(), "Uzziel".into(), "a".into())));
         let heman = links("Heman", "Son of Joel, grandson of Samuel%");
-        assert!(heman.contains(&("child".into(), "Jehuel".into(), "a".into())), "{heman:?}");
+        assert!(
+            heman.contains(&("child".into(), "Jehuel".into(), "a".into())),
+            "{heman:?}"
+        );
         // The Hagrites are a people; Mibhar is "the son of the Hagrite".
         assert_eq!(
             count("SELECT count(*) FROM name_entity WHERE name = 'Hagri' AND category = 'Group'"),
@@ -1991,7 +1994,7 @@ mod tests {
         );
         // The tribal genealogies of 1 Chronicles are described by hand,
         // chapter by chapter, whatever age TIPNR gives their people.
-        for chapter in [2, 4, 5, 6] {
+        for chapter in [2, 4, 5, 6, 7] {
             assert_eq!(
                 count(&format!(
                     "SELECT count(*) FROM name_entity e WHERE kind <> 'place' \
@@ -2010,14 +2013,19 @@ mod tests {
             0
         );
         let regem = links("Regem", "Son of Jahdai%");
-        assert!(regem.contains(&("father".into(), "Caleb".into(), "?".into())), "{regem:?}");
+        assert!(
+            regem.contains(&("father".into(), "Caleb".into(), "?".into())),
+            "{regem:?}"
+        );
         // Ezra is of the line of Seraiah, killed at Riblah, not his son.
         let ezra = links("Ezra", "Priest and scribe skilled in the law of Moses%");
         assert_eq!(ezra, [("father".into(), "Seraiah".into(), "a".into())]);
         // Simeon's sons have no mother named but Shaul's; the Zerahites of
         // Judah are named from Judah's son, not Simeon's.
         assert_eq!(
-            count("SELECT count(*) FROM name_entity WHERE name = 'a wife of Simeon'"),
+            count(
+                "SELECT count(*) FROM name_entity WHERE name IN ('a wife of Simeon', 'husband of Hammolecheth')"
+            ),
             0
         );
         assert_eq!(

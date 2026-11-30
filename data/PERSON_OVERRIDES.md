@@ -646,3 +646,20 @@ records keep the names TIPNR gives the men of the first lines in the
 singers' lines (Iddo as Adaiah, Jeatherai as Ethni, Joah as Ethan, Uriel as
 Zephaniah, Uzziah as Azariah, Shaul as Joel), and each summary says which
 the other list has.
+
+The northern tribes of 1 Chronicles 7: Issachar's sons and the house of
+Tola, Benjamin's sons Bela, Becher and Jediael and their houses, Naphtali's
+sons, Machir's house in Manasseh with Zelophehad and his daughters, the line
+of Ephraim to Joshua, and the house of Asher, with the sons of Jacob's sons
+who went down to Egypt (Genesis 46).
+
+- **A husband of Hammolecheth**, inferred as father of Ishhod, Abiezer and
+  Mahlah (7:18), is dropped.
+- **Maacah, Machir's wife**, was made the daughter of Ir and sister of
+  Huppim and Shuppim, one reading of 7:15; the link to Ir is marked
+  uncertain.
+
+Still as TIPNR has them: Helem (7:35) as Hotham, Shual as Ulla and Ithran
+as Jether (7:37-39); Asriel "the son of Manasseh" (7:14) apart from Asriel
+the son of Gilead (Numbers 26:31); and Hushim "the son of Aher" (7:12)
+apart from Hushim the son of Dan (Genesis 46:23).
