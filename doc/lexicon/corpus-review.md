@@ -81,27 +81,13 @@ The queue contains the detailed work and staged articles. For a consistent backu
 sqlite3 .haqor-review/progress.sqlite ".backup '/tmp/haqor-review-backup.sqlite'"
 ```
 
-## Genesis word links
+## Book word links
 
-The Genesis review covers each word in the reader’s Hebrew verse numbering. Each linked English span has one owner. Supplied words retain braces. Where English cannot idiomatically express the direct-object particle אֵת, a supplied “(object)” identifies its grammatical function.
+Each book's review covers every word in the reader's Hebrew chapter and verse numbering and follows its reading text (qere) where it differs from the written text. Each linked English span has one owner. Supplied words keep their braces. Where English has no word for the direct-object particle אֵת, a supplied "(object)" marks its function. Aramaic passages, such as Jeremiah 10:11, link to Aramaic lexemes.
 
-The [Genesis missing-entry report](genesis-missing-entries.tsv) groups occurrences by the article and lexeme they need. Word indices and verse positions start at zero. A missing lexeme has a reserved index after the article’s current words. When adding it, check that the final index matches the verse packets. The report also lists published names whose root remains unassigned. A root marked `filing key` identifies the form under which the occurrence is filed while its derivation is uncertain.
+Each Hebrew word links to an article and lexeme by its article ID and zero-based word index. A name whose derivation is uncertain is filed under a provisional root, marked `filing key`, until the derivation is established. To find an occurrence, open `src_texts/Haqor-Review/ot/<book>/<chapter>/<verse>.json` and look for its `position`.
 
-## Exodus word links
-
-The [Exodus missing-entry report](exodus-missing-entries.tsv) lists each pending article or lexeme with its reserved zero-based word index and every affected Hebrew position. To locate an occurrence, open `src_texts/Haqor-Review/ot/2/<chapter>/<verse>.json` and look for the listed `position`. Rows marked `Unassigned name root` already open a name article. Their occurrences use a provisional filing key until the derivation is established.
-
-## 1 Chronicles word links
-
-The [1 Chronicles missing-entry report](1-chronicles-missing-entries.tsv) gives the article ID, zero-based lexeme index, and every affected Hebrew word position. A missing article or lexeme already has its intended link in the verse. Rows for unassigned name roots and missing bearers identify additions to existing articles. A filing key is provisional where the derivation is uncertain.
-
-The reviews use the Hebrew chapter and verse numbers in the reader. The five names beginning with Jeremiah in 12:5 have their own verse. In 15:13 the reader splits לְמַ and בָּרִאשׁוֹנָה, while in 20:4 it treats אַחֲרֵיכֵן (“afterward”) as one word.
-
-## Jeremiah word links
-
-Jeremiah uses the reader’s Hebrew verse numbers and follows its reading text (qere) where it differs from the written text. The 15 words of Jeremiah 10:11 link to Aramaic lexemes. A supplied “(object)” marks a direct-object particle where English has no corresponding word.
-
-The [Jeremiah missing-entry report](jeremiah-missing-entries.tsv) gives the intended article ID, lexeme index, and every verse and word position for each gap. Both indices start at zero. The report also identifies names with uncertain roots and people or places whose name article needs an additional sense.
+The reader's word division differs from some editions in a few places. In 1 Chronicles 12:5 the five names beginning with Jeremiah have their own verse. In 1 Chronicles 15:13 the reader splits לְמַ and בָּרִאשׁוֹנָה, and in 20:4 it treats אַחֲרֵיכֵן ("afterward") as one word.
 
 ## People and places
 
