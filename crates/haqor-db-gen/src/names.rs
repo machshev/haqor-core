@@ -1992,9 +1992,9 @@ mod tests {
             count("SELECT count(*) FROM name_entity WHERE name = 'Hagri' AND category = 'Group'"),
             1
         );
-        // The tribal genealogies of 1 Chronicles are described by hand,
+        // Every record named in 1 Chronicles is described by hand,
         // chapter by chapter, whatever age TIPNR gives their people.
-        for chapter in [2, 4, 5, 6, 7, 8, 9] {
+        for chapter in 1..=29 {
             assert_eq!(
                 count(&format!(
                     "SELECT count(*) FROM name_entity e WHERE kind <> 'place' \

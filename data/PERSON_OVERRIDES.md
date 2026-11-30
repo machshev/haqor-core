@@ -688,3 +688,11 @@ gatekeepers under Shallum.
   Shallum as forefather, and Ebiasaph to Kore as forefather.
 - **Malchijah, Pashhur's father** (9:12), was made the son of "Hammelech",
   "the king" of Jeremiah 38:6; the link is marked uncertain.
+
+The rest of the Levites of David's divisions (1 Chronicles 23-24) whom TIPNR
+dated to the wilderness, Elizaphan the son of Uzziel, and Nacon of the
+threshing floor. With them every record named in 1 Chronicles is described.
+
+- **Shebuel "the son of Gershom, the son of Moses"** was over the treasuries
+  under David (1 Chronicles 26:24); his link to Gershom is marked as to an
+  ancestor.
