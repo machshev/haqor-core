@@ -760,3 +760,12 @@ treasurers. With them every record named in Nehemiah is described.
   marked uncertain.
 - **The son of Joiada** who married Sanballat's daughter (13:28) is
   described as the text has him, unnamed.
+
+Four records of Ezra and Nehemiah with no word tagged to them: Bani the
+forefather of Uthai (1 Chronicles 9:4), Zabbai the father of Baruch
+(Nehemiah 3:20, whose word is tagged to Zaccai), Asen, a name the Greek
+alone gives in Nehemiah 10:19, and Jeremoth of the sons of Bani (Ezra
+10:29).
+
+- **Jeremoth**, written Ramoth (Ezra 10:29), was tagged to the town
+  Baalath-beer, Ramoth of the Negeb; the word is retagged to him.
