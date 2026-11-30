@@ -1620,7 +1620,7 @@ impl Checker<'_> {
         name: &NameEntry,
         entries: &[Entry],
         people: Option<&HashMap<String, (i64, String, String)>>,
-        title_forms: &HashSet<(i64, String)>,
+        registered_forms: &HashSet<(i64, String)>,
     ) {
         let at = format!("{NAMES_DIR}/{}.json", name.id);
         self.summary.names += 1;
@@ -1728,17 +1728,17 @@ impl Checker<'_> {
             } else if let Some(people) = people {
                 match people.get(key) {
                     None => self.fault(&at, format_args!("`{key}` is the key of no named record")),
-                    // Groups, months and named objects can bear proper names. For
-                    // these broad TIPNR categories require the record's own name.
+                    // A month or title may also have a registered alternate name.
                     Some((entity_id, kind, category))
                         if kind != "person"
                             && kind != "place"
                             && category != "Supernatural"
-                            && !(category == "Title"
+                            && !(matches!(category.as_str(), "Title" | "Time")
                                 && (key.split_once('@').is_some_and(|(id, _)| id == name.id)
-                                    || title_forms.contains(&(*entity_id, name.id.clone()))))
+                                    || registered_forms
+                                        .contains(&(*entity_id, name.id.clone()))))
                             && !(kind == "other"
-                                && matches!(category.as_str(), "Group" | "Time" | "Other")
+                                && matches!(category.as_str(), "Group" | "Other")
                                 && key.split_once('@').is_some_and(|(id, _)| id == name.id)) =>
                     {
                         self.fault(&at, format_args!("`{key}` is no bearer of this name"));
@@ -1759,10 +1759,10 @@ pub fn check_lexicon(
     src_texts: Option<&Path>,
     people: Option<&HashMap<String, (i64, String, String)>>,
 ) -> Result<LexiconSummary> {
-    check_lexicon_with_title_forms(lexicon, verses, src_texts, people, &HashSet::new())
+    check_lexicon_with_registered_forms(lexicon, verses, src_texts, people, &HashSet::new())
 }
 
-/// Validate against the runtime verses and registered spellings of named titles.
+/// Validate against the runtime verses and registered spellings of titles and months.
 pub fn check_runtime_lexicon(
     db: &Connection,
     lexicon: &Lexicon,
@@ -1771,7 +1771,7 @@ pub fn check_runtime_lexicon(
 ) -> Result<LexiconSummary> {
     let mut query = db.prepare(
         "SELECT entity_id, hebrew FROM name_form JOIN name_entity USING(entity_id)
-         WHERE category = 'Title'",
+         WHERE category IN ('Title', 'Time')",
     )?;
     let mut forms = HashSet::new();
     for row in query.query_map([], |r| Ok((r.get::<_, i64>(0)?, r.get::<_, String>(1)?)))? {
@@ -1780,7 +1780,7 @@ pub fn check_runtime_lexicon(
             forms.insert((entity_id, id));
         }
     }
-    check_lexicon_with_title_forms(
+    check_lexicon_with_registered_forms(
         lexicon,
         &verses_of(db)?,
         Some(src_texts),
@@ -1789,12 +1789,12 @@ pub fn check_runtime_lexicon(
     )
 }
 
-fn check_lexicon_with_title_forms(
+fn check_lexicon_with_registered_forms(
     lexicon: &Lexicon,
     verses: &HashSet<i64>,
     src_texts: Option<&Path>,
     people: Option<&HashMap<String, (i64, String, String)>>,
-    title_forms: &HashSet<(i64, String)>,
+    registered_forms: &HashSet<(i64, String)>,
 ) -> Result<LexiconSummary> {
     let mut checker = Checker {
         verses,
@@ -1867,7 +1867,7 @@ fn check_lexicon_with_title_forms(
                 );
             }
         }
-        checker.name(name, &lexicon.entries, people, title_forms);
+        checker.name(name, &lexicon.entries, people, registered_forms);
         for key in &name.bdb {
             if let Some(other) = bdb_keys.insert(key, &name.id) {
                 checker.fault(
@@ -2781,7 +2781,7 @@ mod tests {
     }
 
     #[test]
-    fn alternate_title_spelling_must_belong_to_the_linked_record() -> Result<()> {
+    fn alternate_title_or_month_spelling_must_belong_to_the_linked_record() -> Result<()> {
         let key = "another@Gen.25.15";
         let mut name: NameEntry = serde_json::from_str(NAME)?;
         name.people = vec![key.into()];
@@ -2791,12 +2791,19 @@ mod tests {
             entries: vec![serde_json::from_str(ENTRY)?],
             names: vec![name],
         };
-        let records = HashMap::from([(key.into(), (1, "other".into(), "Title".into()))]);
-        for (entity_id, valid) in [(1, true), (2, false)] {
-            let forms = HashSet::from([(entity_id, id.clone())]);
-            let result =
-                check_lexicon_with_title_forms(&lexicon, &verses(), None, Some(&records), &forms);
-            assert_eq!(result.is_ok(), valid, "{result:?}");
+        for category in ["Title", "Time"] {
+            let records = HashMap::from([(key.into(), (1, "other".into(), category.into()))]);
+            for (entity_id, valid) in [(1, true), (2, false)] {
+                let forms = HashSet::from([(entity_id, id.clone())]);
+                let result = check_lexicon_with_registered_forms(
+                    &lexicon,
+                    &verses(),
+                    None,
+                    Some(&records),
+                    &forms,
+                );
+                assert_eq!(result.is_ok(), valid, "{result:?}");
+            }
         }
         Ok(())
     }
