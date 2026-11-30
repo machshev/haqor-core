@@ -769,3 +769,20 @@ alone gives in Nehemiah 10:19, and Jeremoth of the sons of Bani (Ezra
 
 - **Jeremoth**, written Ramoth (Ezra 10:29), was tagged to the town
   Baalath-beer, Ramoth of the Negeb; the word is retagged to him.
+
+The rest of 2 Chronicles and its parallels in Kings: Zerah the Cushite,
+Jehoshaphat's teachers and commanders, Zedekiah the son of Chenaanah and
+Amon of Samaria, Jahaziel and Eliezer the prophets, Jehoiada's commanders,
+Mattan the priest of Baal, Uzziah's officers and Azariah who withstood
+him, the chiefs of Ephraim who sent Judah's captives home, the Levites of
+Hezekiah's cleansing and contributions, Shaphan the secretary and those
+sent to Huldah, and the Levites of Josiah's repairs and Passover. With them
+every record named in 2 Chronicles is described.
+
+- **A father of Conaniah and Shimei** (2 Chronicles 31:12), inferred to
+  make them brothers, is dropped; the verse calls Shimei his brother.
+
+Still as TIPNR has them: one Conaniah for the Levite over Hezekiah's
+contributions and the chief of the Levites at Josiah's Passover (31:12;
+35:9); and two records for Joah, the son of Zimmah and the father of Eden
+(29:12).

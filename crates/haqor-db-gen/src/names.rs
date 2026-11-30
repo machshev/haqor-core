@@ -2018,6 +2018,21 @@ mod tests {
             ),
             0
         );
+        // And in 2 Chronicles; and the father TIPNR inferred for Conaniah and
+        // Shimei is gone.
+        assert_eq!(
+            count(
+                "SELECT count(*) FROM name_entity e WHERE kind <> 'place' \
+                 AND description LIKE '%living at the time%' \
+                 AND EXISTS (SELECT 1 FROM word_name w WHERE w.entity_id = e.entity_id \
+                   AND w.ref >> 16 = 39)"
+            ),
+            0
+        );
+        assert_eq!(
+            count("SELECT count(*) FROM name_entity WHERE name = 'father of Conaniah'"),
+            0
+        );
         // And in Nehemiah, chapter by chapter.
         for chapter in 1..=13 {
             assert_eq!(
