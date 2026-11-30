@@ -122,7 +122,8 @@ flock in 9:7 and the comparative preposition in 10:13. Each has a
 homograph in the source morphology. In 7:36–38 “his virgin daughter”
 interprets the relationship from the reference to giving her in marriage.
 Other existing entries need the senses “announce good news” in 1:17 and
-15:1–2 (`sbr#2`), “be disciplined” in 11:32 (`rd2#0`), and “subject”
+15:1–2 (`sbr#2`), “use” in 7:31 (`7x7#4`), “thresh” in 9:9–10
+(`drk#3`), “be disciplined” in 11:32 (`rd2#0`), and “subject”
 or “be subjected” in 15:27–28 (`3bd#11`). The Syriac name in 15:7
 refers to James. Its article, `ya3quwb1`, currently describes the patriarch
 Jacob. [Payne Smith](../PayneSmith/lexicon.txt)
