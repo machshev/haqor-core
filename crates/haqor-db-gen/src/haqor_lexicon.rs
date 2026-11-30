@@ -10,6 +10,7 @@
 //! the root entry it links back to) and `haqor_lexicon_person` (the people
 //! each names, by `name_entity` id).
 
+use std::collections::{HashMap, HashSet};
 use std::path::Path;
 
 use anyhow::{Context, Result, bail};
@@ -22,6 +23,7 @@ pub use haqor_core::haqor_lexicon::*;
 const SCHEMA: &str = "
 DROP TABLE IF EXISTS haqor_lexicon;
 DROP TABLE IF EXISTS haqor_lexicon_root;
+DROP TABLE IF EXISTS haqor_lexicon_sedra_root;
 DROP TABLE IF EXISTS haqor_lexicon_bdb;
 DROP TABLE IF EXISTS haqor_lexicon_name;
 DROP TABLE IF EXISTS haqor_lexicon_person;
@@ -34,6 +36,14 @@ CREATE TABLE haqor_lexicon_root (
     root TEXT NOT NULL,
     id TEXT NOT NULL,
     PRIMARY KEY (root, id)
+) WITHOUT ROWID;
+-- The SEDRA roots (`syriac_root.root_id`) of an entry's Peshitta words, so
+-- a Peshitta word finds its entry by its own root where SEDRA spells two
+-- roots alike (ܒܪ son and ܒܪ outside).
+CREATE TABLE haqor_lexicon_sedra_root (
+    root_id INTEGER NOT NULL,
+    id TEXT NOT NULL,
+    PRIMARY KEY (root_id, id)
 ) WITHOUT ROWID;
 CREATE TABLE haqor_lexicon_bdb (
     key TEXT PRIMARY KEY,
@@ -70,6 +80,15 @@ pub fn build_haqor_lexicon(db: &Connection, dir: &Path, src_texts: &Path) -> Res
             unknown.join("\n  ")
         );
     }
+    let sedra = SedraRoots::of(db)?;
+    let claims = sedra.claims(&lexicon);
+    if !claims.faults.is_empty() {
+        bail!(
+            "the lexicon has {} Peshitta words whose SEDRA root is unsettled:\n  {}",
+            claims.faults.len(),
+            claims.faults.join("\n  ")
+        );
+    }
     let texts = read_entry_texts(dir)?;
     let tx = db.unchecked_transaction()?;
     tx.execute_batch(SCHEMA)?;
@@ -79,6 +98,12 @@ pub fn build_haqor_lexicon(db: &Connection, dir: &Path, src_texts: &Path) -> Res
         let mut root_row =
             tx.prepare("INSERT OR IGNORE INTO haqor_lexicon_root (root, id) VALUES (?1, ?2)")?;
         let mut bdb_row = tx.prepare("INSERT INTO haqor_lexicon_bdb (key, id) VALUES (?1, ?2)")?;
+        let mut sedra_row = tx.prepare(
+            "INSERT OR IGNORE INTO haqor_lexicon_sedra_root (root_id, id) VALUES (?1, ?2)",
+        )?;
+        for (root_id, id) in &claims.roots {
+            sedra_row.execute(params![root_id, id])?;
+        }
         for entry in &lexicon.entries {
             let (_, json) = texts
                 .iter()
@@ -87,7 +112,9 @@ pub fn build_haqor_lexicon(db: &Connection, dir: &Path, src_texts: &Path) -> Res
             entry_row.execute(params![entry.id, entry.root, json])?;
             root_row.execute(params![entry.root, entry.id])?;
             for word in &entry.words {
-                if let Some(root) = &word.root {
+                // A Peshitta word whose letters SEDRA gives to several roots
+                // claims its own by id (`haqor_lexicon_sedra_root`) instead.
+                if let Some(root) = word.root.as_ref().filter(|_| word.sedra_root.is_none()) {
                     root_row.execute(params![root, entry.id])?;
                 }
                 for key in &word.bdb {
@@ -211,6 +238,97 @@ pub fn check_review_lexemes(lexicon: &Lexicon, src_texts: &Path) -> Result<usize
     Ok(wrong.len())
 }
 
+/// SEDRA's roots by their letters (`syriac_root`): more than one id where
+/// SEDRA tells homograph roots apart (ܒܪ "son" 314, "outside" 313).
+struct SedraRoots(HashMap<String, Vec<i64>>);
+
+/// What the lexicon's Peshitta words claim of SEDRA's roots.
+#[derive(Debug, Default, PartialEq)]
+struct SedraClaims {
+    /// (SEDRA root id, entry id), for `haqor_lexicon_sedra_root`.
+    roots: Vec<(i64, String)>,
+    /// A word whose letters SEDRA gives to several roots and that names none
+    /// of them, or names one not spelled so.
+    faults: Vec<String>,
+}
+
+impl SedraRoots {
+    /// Empty where the database has no SEDRA (the claims then go unchecked).
+    fn of(db: &Connection) -> Result<Self> {
+        let mut roots: HashMap<String, Vec<i64>> = HashMap::new();
+        let has: bool = db.query_row(
+            "SELECT EXISTS(SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'syriac_root')",
+            [],
+            |row| row.get(0),
+        )?;
+        if has {
+            let mut stmt = db.prepare("SELECT root, root_id FROM syriac_root ORDER BY root_id")?;
+            for row in stmt.query_map([], |r| Ok((r.get::<_, String>(0)?, r.get::<_, i64>(1)?)))? {
+                let (root, id) = row?;
+                roots.entry(root).or_default().push(id);
+            }
+        }
+        Ok(Self(roots))
+    }
+
+    /// Each Peshitta (`syc`) word's SEDRA root: the one spelled like its root
+    /// (its own `root`, else the entry's), or the one its `sedra_root` names,
+    /// which it must where SEDRA spells several roots so.
+    fn claims(&self, lexicon: &Lexicon) -> SedraClaims {
+        let mut claims = SedraClaims::default();
+        if self.0.is_empty() {
+            return claims;
+        }
+        let mut seen = HashSet::new();
+        for entry in &lexicon.entries {
+            for word in &entry.words {
+                let at = || format!("entry `{}`, word {}", entry.id, word.lemma);
+                if word.lang.as_deref() != Some("syc") {
+                    if word.sedra_root.is_some() {
+                        claims
+                            .faults
+                            .push(format!("{}: sedra_root on a word not `syc`", at()));
+                    }
+                    continue;
+                }
+                let letters = word.root.as_deref().unwrap_or(&entry.root);
+                let ids = self.0.get(letters).map(Vec::as_slice).unwrap_or_default();
+                let list = || {
+                    ids.iter()
+                        .map(i64::to_string)
+                        .collect::<Vec<_>>()
+                        .join(", ")
+                };
+                let id = match (word.sedra_root, ids) {
+                    // SEDRA may file the word under a root spelled otherwise
+                    // (חַן under חנ in an entry of חננ): any of its roots will do.
+                    (Some(id), _) if self.0.values().any(|ids| ids.contains(&id)) => id,
+                    (Some(id), _) => {
+                        claims
+                            .faults
+                            .push(format!("{}: sedra_root {id} is not a SEDRA root", at()));
+                        continue;
+                    }
+                    (None, [id]) => *id,
+                    (None, []) => continue,
+                    (None, _) => {
+                        claims.faults.push(format!(
+                            "{}: SEDRA has roots {} spelled {letters}; set sedra_root",
+                            at(),
+                            list()
+                        ));
+                        continue;
+                    }
+                };
+                if seen.insert((id, entry.id.clone())) {
+                    claims.roots.push((id, entry.id.clone()));
+                }
+            }
+        }
+        claims
+    }
+}
+
 /// `db gen-haqor-lexicon`: rebuild the lexicon tables of the runtime database
 /// at `path` in place and re-stamp it, so syncing it to the app reinstalls it.
 pub fn gen_haqor_lexicon(path: &Path, dir: &Path, src_texts: &Path) -> Result<usize> {
@@ -252,6 +370,62 @@ mod tests {
         write(vec![word(0, "בְּרָכָה", 0), word(1, "בְּרָכָה", 7)])?;
         assert_eq!(check_review_lexemes(&lexicon, &src)?, 2);
         std::fs::remove_dir_all(src)?;
+        Ok(())
+    }
+
+    #[test]
+    fn a_peshitta_word_of_a_homograph_sedra_root_must_name_it() -> Result<()> {
+        let sedra = SedraRoots(HashMap::from([
+            ("בר".to_string(), vec![313, 314]),
+            ("בנא".to_string(), vec![282]),
+        ]));
+        let lexicon = |words: serde_json::Value| -> Result<Lexicon> {
+            let entry: Entry = serde_json::from_value(serde_json::json!({
+                "id":"bnh","root":"בנה","status":"draft","updated":"2026-11-30","gloss":"build","summary":"",
+                "words": words
+            }))?;
+            Ok(Lexicon {
+                sources: Vec::new(),
+                entries: vec![entry],
+                names: Vec::new(),
+            })
+        };
+        // An unambiguous root needs no id; a word of no SEDRA root claims none.
+        let claims = sedra.claims(&lexicon(serde_json::json!([
+            {"lemma":"בְּנָא","lang":"syc","root":"בנא","pos":"verb","gloss":"build"},
+            {"lemma":"בָּנָה","pos":"verb","gloss":"build"},
+            {"lemma":"בַּנָּיָא","lang":"syc","pos":"noun","gloss":"builder"}
+        ]))?);
+        assert_eq!(claims.roots, vec![(282, "bnh".to_string())]);
+        assert!(claims.faults.is_empty());
+        // ܒܪ "son" must say which ܒܪ it is.
+        let son =
+            serde_json::json!({"lemma":"בְּרָא","lang":"syc","root":"בר","pos":"noun","gloss":"son"});
+        let claims = sedra.claims(&lexicon(serde_json::json!([son.clone()]))?);
+        assert!(claims.roots.is_empty());
+        assert_eq!(claims.faults.len(), 1);
+        assert!(claims.faults[0].contains("313, 314"), "{:?}", claims.faults);
+        let mut named = son.clone();
+        named["sedra_root"] = 314.into();
+        let claims = sedra.claims(&lexicon(serde_json::json!([named]))?);
+        assert_eq!(claims.roots, vec![(314, "bnh".to_string())]);
+        assert!(claims.faults.is_empty());
+        // SEDRA may file a word under a root of another spelling; an id it
+        // lacks, or one on a Hebrew word, is a fault.
+        let mut other = son.clone();
+        other["sedra_root"] = 282.into();
+        let claims = sedra.claims(&lexicon(serde_json::json!([other]))?);
+        assert_eq!(claims.roots, vec![(282, "bnh".to_string())]);
+        let mut wrong = son;
+        wrong["sedra_root"] = 999.into();
+        let hebrew = serde_json::json!({"lemma":"בֵּן","pos":"noun","gloss":"son","sedra_root":314});
+        assert_eq!(
+            sedra
+                .claims(&lexicon(serde_json::json!([wrong, hebrew]))?)
+                .faults
+                .len(),
+            2
+        );
         Ok(())
     }
 }

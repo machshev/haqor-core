@@ -4561,6 +4561,62 @@ impl Bible {
         Ok(None)
     }
 
+    /// The Haqor lexicon entry for a Peshitta word of the SEDRA root
+    /// `key_root`. SEDRA tells apart roots spelled alike (ܒܪ "son" 314,
+    /// "outside" 313), and an entry's Peshitta words name theirs: the entry
+    /// that holds this root by id answers; where it holds another root of the
+    /// same letters, none does, since those letters are that root's. Only a
+    /// root whose spelling no entry has claimed by id falls back to
+    /// [`Self::haqor_lexicon_entry`] by its letters.
+    pub fn haqor_lexicon_entry_for_sedra_root(
+        &self,
+        key_root: i64,
+    ) -> rusqlite::Result<Option<(String, String)>> {
+        let Some(root) = self
+            .db
+            .query_row(
+                "SELECT root FROM data.syriac_root WHERE root_id = ?1",
+                [key_root],
+                |row| row.get::<_, String>(0),
+            )
+            .optional()?
+        else {
+            return Ok(None);
+        };
+        if self.has_table("haqor_lexicon_sedra_root")? {
+            let by_id: Option<String> = self
+                .db
+                .query_row(
+                    "SELECT id FROM data.haqor_lexicon_sedra_root WHERE root_id = ?1 \
+                     ORDER BY id LIMIT 1",
+                    [key_root],
+                    |row| row.get(0),
+                )
+                .optional()?;
+            if let Some(id) = by_id {
+                return self
+                    .db
+                    .query_row(
+                        "SELECT id, json FROM data.haqor_lexicon WHERE id = ?1",
+                        [&id],
+                        |row| Ok((row.get(0)?, row.get(1)?)),
+                    )
+                    .optional();
+            }
+            let homograph_claimed: bool = self.db.query_row(
+                "SELECT EXISTS(SELECT 1 FROM data.haqor_lexicon_sedra_root h \
+                 JOIN data.syriac_root r ON r.root_id = h.root_id \
+                 WHERE r.root = ?1 AND r.root_id <> ?2)",
+                rusqlite::params![root, key_root],
+                |row| row.get(0),
+            )?;
+            if homograph_claimed {
+                return Ok(None);
+            }
+        }
+        self.haqor_lexicon_entry(&root, "", "")
+    }
+
     fn reviewed_lexicon_link_at(
         &self,
         book: u8,
@@ -9393,6 +9449,60 @@ mod tests {
             bible.haqor_lexicon_entry("עכר", "עָכַר", "").unwrap(),
             Some(("akar".into(), "{}".into()))
         );
+    }
+
+    #[test]
+    fn haqor_lexicon_peshitta_lookup_tells_sedra_homograph_roots_apart() {
+        let db = Connection::open_in_memory().unwrap();
+        db.execute_batch(
+            "ATTACH DATABASE ':memory:' AS data;
+             CREATE TABLE data.haqor_lexicon(id TEXT, root TEXT, json TEXT);
+             CREATE TABLE data.haqor_lexicon_root(root TEXT, id TEXT);
+             CREATE TABLE data.haqor_lexicon_bdb(key TEXT, id TEXT);
+             CREATE TABLE data.haqor_lexicon_sedra_root(root_id INTEGER, id TEXT);
+             CREATE TABLE data.entry_root(key TEXT, root TEXT, ord INTEGER);
+             CREATE TABLE data.syriac_root(root_id INTEGER, root TEXT);
+             INSERT INTO data.syriac_root VALUES
+                 (313, 'בר'), (314, 'בר'), (320, 'בר'), (583, 'חב'), (602, 'חב'),
+                 (282, 'בנא');
+             INSERT INTO data.haqor_lexicon VALUES
+                 ('bnh', 'בנה', '{}'), ('7wb', 'חוב', '{}'), ('7bb', 'חבב', '{}');
+             -- The letters stay claimed for the Hebrew and Aramaic words.
+             INSERT INTO data.haqor_lexicon_root VALUES
+                 ('בנה', 'bnh'), ('בר', 'bnh'), ('חב', '7bb');
+             INSERT INTO data.haqor_lexicon_sedra_root VALUES (314, 'bnh'), (602, '7wb');",
+        )
+        .unwrap();
+        let bible = Bible {
+            db,
+            blobs: BlobReader::Plain,
+            runtime_lexicon_entries: RefCell::new(HashMap::new()),
+        };
+        let id = |key_root| {
+            bible
+                .haqor_lexicon_entry_for_sedra_root(key_root)
+                .unwrap()
+                .map(|(id, _)| id)
+        };
+        // ܒܪܐ "son" is בנה's; ܒܪܐ "outside" and ܒܪܝܪܘܬܐ are not, though the
+        // letters בר are claimed by בנה's Hebrew בַּר.
+        assert_eq!(id(314).as_deref(), Some("bnh"));
+        assert_eq!(id(313), None);
+        assert_eq!(id(320), None);
+        // The id wins over the letters' entry.
+        assert_eq!(id(602).as_deref(), Some("7wb"));
+        assert_eq!(id(583), None);
+        // A root no entry claims by id still falls back to its letters.
+        assert_eq!(id(282), None);
+        bible
+            .db
+            .execute(
+                "INSERT INTO data.haqor_lexicon_root VALUES ('בנא', 'bnh')",
+                [],
+            )
+            .unwrap();
+        assert_eq!(id(282).as_deref(), Some("bnh"));
+        assert_eq!(id(999), None);
     }
 
     /// A prophecy is found from its own passage and from a fulfilment; the

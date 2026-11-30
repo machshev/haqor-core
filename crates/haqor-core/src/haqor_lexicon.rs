@@ -333,6 +333,11 @@ pub struct Word {
     /// (Aramaic דהב under Hebrew זהב).
     #[serde(default)]
     pub root: Option<String>,
+    /// SEDRA's key (`keyRoot`) for a Peshitta word's root, where SEDRA has
+    /// more than one root spelled like it (ܒܪ "son" and "outside"): the
+    /// Peshitta word sheet finds the entry by this, not by the letters.
+    #[serde(default)]
+    pub sedra_root: Option<i64>,
     /// The `id` of the entry's origin (older root) this word is formed from,
     /// where the entry lists `origins`.
     #[serde(default)]

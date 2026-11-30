@@ -140,6 +140,7 @@ Cantillation and meteg are not part of the word and are left out.
 | `lemma` | The pointed dictionary form (`נֶפֶשׁ`, `אָמַר`), in Hebrew script for the Aramaic too (`אֲמַר`). |
 | `lang` | `arc` for Biblical Aramaic, `syc` for the Peshitta's Syriac; left out for Hebrew. |
 | `root` | The word's own root key, where its spelling differs from the entry's (`דהב`, `אתר`); left out otherwise. |
+| `sedra_root` | For a `syc` word: SEDRA's root key (`syriac_root.root_id`), required where SEDRA has more than one root spelled like the word's root (its `root`, else the entry's). It may name a root spelled otherwise where SEDRA files the word there (×Ö·× under `×× ` in the entry of `×× × `). ܒܪ is 314 for "son" (בְּרָא) but 313 for "outside", so the Peshitta word sheet finds the entry by this key and "outside" no longer opens the entry for "son". The build names each word that lacks one, with the candidates; left out otherwise. |
 | `origin` | The `id` of the entry's origin (older root) the word is formed from, where the entry lists `origins`; left out otherwise. |
 | `bdb` | Optional: the BDB keys (`a.gj.ab`, as the brief lists them) whose tokens in the text are this word, so its uses are counted. Where BDB lists the same occurrences under two keys, name one. |
 | `cognate_ids` | Optional: the `id`s of the entry's cognates that go with this word. Its stems and senses inherit them. |
