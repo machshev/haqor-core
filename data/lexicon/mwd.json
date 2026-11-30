@@ -3,13 +3,13 @@
   "root": "מוד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-21",
+  "updated": "2026-11-30",
   "tags": [
     "time",
     "worship"
   ],
-  "gloss": "continually, regularly",
-  "summary": "The context determines whether continuity means uninterrupted action or an established practice that recurs at appointed times. Psalm 16 describes the speaker’s constant attention to Yahweh.",
+  "gloss": "continually, regularly, shake",
+  "summary": "The context determines whether continuity means uninterrupted action or an established practice that recurs at appointed times. Psalm 16 describes the speaker’s constant attention to Yahweh. In Habakkuk a disputed verb describes what Yahweh does to the earth. Its connection with the noun is uncertain.",
   "words": [
     {
       "lemma": "תָּמִיד",
@@ -70,6 +70,33 @@
         }
       ],
       "gender": "m"
+    },
+    {
+      "lemma": "מוּד",
+      "bdb": [
+        "m.av.aa"
+      ],
+      "pos": "verb",
+      "gloss": "shake",
+      "stems": [
+        {
+          "stem": "polel",
+          "gloss": "shake",
+          "senses": [
+            {
+              "id": "shake-the-earth",
+              "gloss": "shake",
+              "definition": "To set the earth shaking. On this reading, the earth moves when Yahweh stands, just as the nations leap when he looks. The form also admits the reading “measured” from מדד.",
+              "evidence": [
+                {
+                  "ref": "Hab.3.6",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "cognates": [
@@ -90,5 +117,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The lexicon indexes this noun under מוד. Its historical derivation is uncertain. Habakkuk 3:6 has a disputed verbal form and cannot independently establish the origin of תָּמִיד.\n\nRoot (2026-11-21): Kept under the hollow root מוד: תָּמִיד is a ta- noun of a hollow root, as תְּקוּמָה is of קוּם. The root is otherwise unattested in Hebrew; a link with Arabic مَدَّ 'stretch' would point to מדד (mdd.json) instead, but the form has no geminate."
+  "note": "The lexicon indexes this noun under מוד. Its historical derivation is uncertain. Habakkuk 3:6 has a disputed verbal form and cannot independently establish the origin of תָּמִיד. The noun is filed here as a ta- formation from a hollow root, comparable in form to תְּקוּמָה from קוּם. A connection with Arabic مَدَّ would point instead to מדד."
 }

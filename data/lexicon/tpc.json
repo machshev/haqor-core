@@ -3,7 +3,7 @@
   "root": "תפשׂ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-11-30",
   "tags": [
     "action",
     "capture"
@@ -17,11 +17,11 @@
         "w.bn.aa"
       ],
       "pos": "verb",
-      "gloss": "seize, grasp, handle",
+      "gloss": "seize, grasp, handle, overlay",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "take hold",
+          "gloss": "take hold, be overlaid",
           "senses": [
             {
               "id": "seize-or-capture",
@@ -54,6 +54,17 @@
                 },
                 {
                   "ref": "Jer.50.16"
+                }
+              ]
+            },
+            {
+              "id": "be-overlaid",
+              "gloss": "be overlaid, encased",
+              "definition": "To be covered with a layer of material. The passive participle describes the image encased in gold and silver, with no breath inside it.",
+              "evidence": [
+                {
+                  "ref": "Hab.2.19",
+                  "role": "defining"
                 }
               ]
             }
