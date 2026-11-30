@@ -4,8 +4,8 @@
   "status": "draft",
   "created": "2026-11-30",
   "updated": "2026-11-30",
-  "gloss": "ewe",
-  "summary": "A female sheep. Jesus uses the flock image when he entrusts his ewes to Cephas to feed.",
+  "gloss": "ewe, be poured out",
+  "summary": "Jesus calls the sheep entrusted to Cephas his ewes. Paul uses the verb of a drink offering being poured out. The connection between the two uses is unclear.",
   "words": [
     {
       "lemma": "נֵקיָא",
@@ -21,6 +21,35 @@
             {
               "ref": "Jhn.21.17",
               "role": "defining"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "נקָא",
+      "lang": "syc",
+      "pos": "verb",
+      "gloss": "offer or be poured out as a drink offering",
+      "stems": [
+        {
+          "stem": "ethpaal",
+          "gloss": "be poured out as a drink offering",
+          "senses": [
+            {
+              "id": "syriac-poured-out",
+              "gloss": "be poured out as a drink offering",
+              "definition": "To be poured out as an offering. Paul pictures his own life as a drink offering poured over the sacrifice and service of the Philippians' faith.",
+              "evidence": [
+                {
+                  "ref": "Php.2.17",
+                  "role": "defining"
+                },
+                {
+                  "ref": "2Ti.4.6",
+                  "role": "example"
+                }
+              ]
             }
           ]
         }
