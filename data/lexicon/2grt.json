@@ -27,13 +27,78 @@
             {
               "ref": "2Ch.30.6",
               "role": "example"
+            },
+            {
+              "ref": "Neh.2.7",
+              "role": "example"
+            },
+            {
+              "ref": "Neh.6.5",
+              "role": "example"
+            },
+            {
+              "ref": "Est.9.29",
+              "role": "example"
             }
           ]
+        }
+      ],
+      "cognate_ids": [
+        "akk-egertu"
+      ]
+    },
+    {
+      "lemma": "אִגְּרָא",
+      "lang": "arc",
+      "pos": "noun",
+      "gender": "f",
+      "gloss": "letter",
+      "bdb": [
+        "xa.ac.ad"
+      ],
+      "senses": [
+        {
+          "id": "aramaic-letter",
+          "gloss": "letter",
+          "definition": "A written communication. Ezra reproduces copies of letters sent to the Persian kings about Jerusalem and its temple.",
+          "evidence": [
+            {
+              "ref": "Ezr.4.8",
+              "role": "defining"
+            },
+            {
+              "ref": "Ezr.4.11",
+              "role": "example"
+            },
+            {
+              "ref": "Ezr.5.6",
+              "role": "example"
+            }
+          ]
+        }
+      ],
+      "cognate_ids": [
+        "akk-egertu"
+      ]
+    }
+  ],
+  "cognates": [
+    {
+      "id": "akk-egertu",
+      "lang": "akk",
+      "form": "egertu",
+      "translit": "egertu",
+      "gloss": "document, letter",
+      "relation": "loan",
+      "note": "Neo-Assyrian uses egertu for an inscribed tablet, including a letter. Aramaic and Hebrew have closely related terms for the written message.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "atae x000014720, egertu [inscribed tablet] N"
         }
       ]
     }
   ],
-  "cognates": [],
   "doctrine": [],
   "updated": "2026-11-30"
 }
