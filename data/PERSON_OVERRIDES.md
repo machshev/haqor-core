@@ -831,3 +831,12 @@ With them no record keeps a TIPNR formula for its description.
 
 - **Jashar** (Joshua 10:13; 2 Samuel 1:18) is a book, not a man, and is
   classed as another named thing.
+
+Summaries for the records first given only a description: those of
+Genesis (Cain's line, the table of the nations, Nahor's, Keturah's and
+Ishmael's sons, Esau's wives and sons, Jacob's sons and daughter, Levi's
+sons).
+
+- The Medes and Media (מָדַי: 2 Kings 17:6, Daniel 5:28 and the rest) are
+  retagged from **Medan** the son of Keturah (מְדָן) to Media, and Nodab
+  (1 Chronicles 5:19) from **Kedemah**, whose name stands next to it.

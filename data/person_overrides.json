@@ -17,7 +17,9 @@
     { "from": "ywo9aadaaq@Ezr.10.18", "name": "Jozadak", "to": "yehwo9aadaaq@1Ch.6.14", "refs": ["Ezr.10.18"], "note": "Jozadak the father of Jeshua is Jehozadak the father of the high priest (Ezra 3:2; Haggai 1:1), who went into exile (1 Chronicles 6:15)." },
     { "from": "zaera7@Gen.46.10", "name": "Zerah", "to": "zaera7@Gen.38.30", "refs": ["Num.26.20", "Jos.7.17", "1Ch.27.11", "1Ch.27.13"], "note": "The Zerahite clan of Judah, of Achan and of David's captains Sibbecai and Maharai, is named from Zerah the son of Judah, not Zerah the son of Simeon." },
     { "from": "cwokowo@1Ch.4.18", "name": "Soco", "to": "cwokoh@Jos.15.35", "refs": ["2Ch.11.7", "2Ch.28.18"], "note": "The town Socoh of the lowland, which Rehoboam fortified and the Philistines took under Ahaz, not the son of Heber." },
-    { "from": "bba3ealat-bbe2eer@Jos.15.24", "name": "Baalath-beer", "to": "yereemwot@Ezr.10.29", "refs": ["Ezr.10.29"], "note": "Jeremoth, written Ramoth, the last of the sons of Bani who had married foreign women; not the town Ramoth of the Negeb." }
+    { "from": "bba3ealat-bbe2eer@Jos.15.24", "name": "Baalath-beer", "to": "yereemwot@Ezr.10.29", "refs": ["Ezr.10.29"], "note": "Jeremoth, written Ramoth, the last of the sons of Bani who had married foreign women; not the town Ramoth of the Negeb." },
+    { "from": "medaan@Gen.25.2", "name": "Medan", "to": "maaday@2Ki.17.6", "refs": ["2Ki.17.6", "2Ki.18.11", "Isa.13.17", "Jer.51.11", "Jer.51.28", "Est.1.19", "Dan.5.28", "Dan.6.9", "Dan.6.13", "Dan.6.16", "Dan.9.1", "Dan.11.1"], "note": "Media and the Medes (מָדַי), of the cities of the Medes, the laws of the Medes and Persians, Darius the Mede; not Medan the son of Keturah (מְדָן)." },
+    { "from": "qeedemaah@Gen.25.15", "name": "Kedemah", "refs": ["1Ch.5.19"], "note": "Nodab, the last of the peoples Reuben, Gad and half Manasseh made war on (\"the Hagrites, Jetur, Naphish and Nodab\"). No record is kept of Nodab." }
   ],
   "drops": [
     { "key": "father-of-hilkiah@Jer.32.7", "name": "father of Hilkiah", "note": "A father TIPNR inferred for Hilkiah and Shallum, to make them brothers. Shallum is Jeremiah's uncle (Jeremiah 32:7); his father and Hilkiah's is not named." },
@@ -479,87 +481,714 @@
     },
 
     { "key": "na3eamaah@1Ki.14.21", "name": "Naamah", "description": "Ammonite wife of Solomon; mother of King Rehoboam" },
-    { "key": "3iyraad@Gen.4.18", "name": "Irad", "description": "Son of Enoch, grandson of Cain" },
-    { "key": "me7wwyaa2eel@Gen.4.18", "name": "Mehujael", "description": "Son of Irad, in Cain's line" },
-    { "key": "metwwxaa2eel@Gen.4.18", "name": "Methushael", "description": "Son of Mehujael in Cain's line; father of Lamech" },
-    { "key": "3aadaah@Gen.4.19", "name": "Adah", "description": "Wife of Lamech of Cain's line; mother of Jabal and Jubal" },
-    { "key": "9illaah@Gen.4.19", "name": "Zillah", "description": "Wife of Lamech of Cain's line; mother of Tubal-cain and Naamah" },
-    { "key": "yaabaal@Gen.4.20", "name": "Jabal", "description": "Son of Lamech and Adah; father of those who live in tents with livestock" },
-    { "key": "ywwbaal@Gen.4.21", "name": "Jubal", "description": "Son of Lamech and Adah; father of all who play the lyre and pipe" },
-    { "key": "nepiliym@Gen.6.4", "name": "Nephilim", "description": "On the earth in the days before the flood, and also afterwards" },
+    {
+      "key": "3iyraad@Gen.4.18",
+      "name": "Irad",
+      "description": "Son of Enoch, grandson of Cain",
+      "summary": [
+        "Son of Enoch, Cain's son, and father of Mehujael (Genesis 4:18).",
+        "He is in Cain's line, not Seth's; Jared in Seth's line is another man (Genesis 5:15)."
+      ]
+    },
+    {
+      "key": "me7wwyaa2eel@Gen.4.18",
+      "name": "Mehujael",
+      "description": "Son of Irad, in Cain's line",
+      "summary": [
+        "Son of Irad and father of Methushael, in Cain's line (Genesis 4:18)."
+      ]
+    },
+    {
+      "key": "metwwxaa2eel@Gen.4.18",
+      "name": "Methushael",
+      "description": "Son of Mehujael in Cain's line; father of Lamech",
+      "summary": [
+        "Son of Mehujael and father of Lamech, in Cain's line (Genesis 4:18).",
+        "Methuselah in Seth's line is another man (Genesis 5:21)."
+      ]
+    },
+    {
+      "key": "3aadaah@Gen.4.19",
+      "name": "Adah",
+      "description": "Wife of Lamech of Cain's line; mother of Jabal and Jubal",
+      "summary": [
+        "One of the two wives of Lamech of Cain's line, the first man the text says took two wives (Genesis 4:19).",
+        "Mother of Jabal, father of those who dwell in tents with livestock, and of Jubal, father of those who play the lyre and pipe (Genesis 4:20-21).",
+        "Lamech addressed his song of vengeance to her and Zillah (Genesis 4:23-24)."
+      ]
+    },
+    {
+      "key": "9illaah@Gen.4.19",
+      "name": "Zillah",
+      "description": "Wife of Lamech of Cain's line; mother of Tubal-cain and Naamah",
+      "summary": [
+        "The second wife of Lamech of Cain's line (Genesis 4:19).",
+        "Mother of Tubal-cain, forger of every tool of bronze and iron, and of his sister Naamah (Genesis 4:22).",
+        "Lamech addressed his song of vengeance to her and Adah (Genesis 4:23-24)."
+      ]
+    },
+    {
+      "key": "yaabaal@Gen.4.20",
+      "name": "Jabal",
+      "description": "Son of Lamech and Adah; father of those who live in tents with livestock",
+      "summary": [
+        "Son of Lamech and Adah, in Cain's line (Genesis 4:20).",
+        "\"The father of those who dwell in tents and have livestock\" (Genesis 4:20)."
+      ]
+    },
+    {
+      "key": "ywwbaal@Gen.4.21",
+      "name": "Jubal",
+      "description": "Son of Lamech and Adah; father of all who play the lyre and pipe",
+      "summary": [
+        "Son of Lamech and Adah, brother of Jabal (Genesis 4:21).",
+        "\"The father of all who play the lyre and pipe\" (Genesis 4:21)."
+      ]
+    },
+    {
+      "key": "nepiliym@Gen.6.4",
+      "name": "Nephilim",
+      "description": "On the earth in the days before the flood, and also afterwards",
+      "summary": [
+        "\"The Nephilim were on the earth in those days, and also afterward\", when the sons of God came in to the daughters of men (Genesis 6:4).",
+        "The spies of Canaan said they saw the Nephilim there, the sons of Anak, \"and we were like grasshoppers in our own eyes\" (Numbers 13:33)."
+      ]
+    },
 
-    { "key": "lwo6@Gen.11.27", "name": "Lot", "description": "Son of Haran, nephew of Abraham" },
-    { "key": "milekkaah@Gen.11.29", "name": "Milcah", "description": "Daughter of Haran; wife of her uncle Nahor, Abraham's brother" },
-    { "key": "yisekkaah@Gen.11.29", "name": "Iscah", "description": "Daughter of Haran; sister of Milcah and Lot" },
+    {
+      "key": "lwo6@Gen.11.27",
+      "name": "Lot",
+      "description": "Son of Haran, nephew of Abraham",
+      "summary": [
+        "Son of Haran, who died in Ur before his father Terah; so Abram's nephew (Genesis 11:27-28).",
+        "He went with Terah and Abram from Ur to Haran, and with Abram into Canaan and down to Egypt (Genesis 11:31; 12:4-5; 13:1).",
+        "When their flocks were too great for the land, he chose the well-watered plain of the Jordan and pitched his tent toward Sodom (Genesis 13:5-12).",
+        "Taken captive with Sodom by the four kings, he was rescued by Abram (Genesis 14:12-16).",
+        "He took in the two angels at Sodom; they brought him, his wife and his two daughters out before Yahweh overthrew the cities. His wife looked back and became a pillar of salt (Genesis 19:1-26).",
+        "His daughters made him drunk in a cave above Zoar and bore Moab and Ben-ammi, fathers of the Moabites and the Ammonites, \"the sons of Lot\" (Genesis 19:30-38; Deuteronomy 2:9, 19; Psalm 83:8).",
+        "Jesus likened the day of the Son of man to the days of Lot (Luke 17:28-32); Peter calls him righteous Lot, distressed by the lawless (2 Peter 2:7-8)."
+      ]
+    },
+    {
+      "key": "milekkaah@Gen.11.29",
+      "name": "Milcah",
+      "description": "Daughter of Haran; wife of her uncle Nahor, Abraham's brother",
+      "summary": [
+        "Daughter of Haran, sister of Iscah and Lot; wife of Nahor, Abraham's brother (Genesis 11:29).",
+        "She bore Nahor eight sons: Uz, Buz, Kemuel, Chesed, Hazo, Pildash, Jidlaph and Bethuel (Genesis 22:20-23).",
+        "Grandmother of Rebekah, who told Abraham's servant she was \"the daughter of Bethuel the son of Milcah, whom she bore to Nahor\" (Genesis 24:15, 24, 47)."
+      ]
+    },
+    {
+      "key": "yisekkaah@Gen.11.29",
+      "name": "Iscah",
+      "description": "Daughter of Haran; sister of Milcah and Lot",
+      "summary": [
+        "Daughter of Haran, sister of Milcah and of Lot (Genesis 11:27-29).",
+        "Nothing more is said of her."
+      ]
+    },
 
-    { "key": "ggomaer@Gen.10.2", "name": "Gomer", "description": "Son of Japheth; father of Ashkenaz, Riphath and Togarmah" },
-    { "key": "maagwog@Gen.10.2", "name": "Magog", "description": "Son of Japheth, grandson of Noah" },
-    { "key": "maaday@Gen.10.2", "name": "Madai", "description": "Son of Japheth, grandson of Noah" },
-    { "key": "yaawaan@Gen.10.2", "name": "Javan", "names": [], "description": "Son of Japheth; father of Elishah and Tarshish, the Kittim and the Dodanim" },
-    { "key": "ttwwbal@Gen.10.2", "name": "Tubal", "description": "Son of Japheth, grandson of Noah" },
-    { "key": "maexaeke@Gen.10.2", "name": "Meshech", "description": "Son of Japheth, grandson of Noah" },
-    { "key": "ttiyraas@Gen.10.2", "name": "Tiras", "description": "Son of Japheth, grandson of Noah" },
-    { "key": "2axekkenaz@Gen.10.3", "name": "Ashkenaz", "description": "Son of Gomer, grandson of Japheth" },
-    { "key": "riypat@Gen.10.3", "name": "Riphath", "description": "Son of Gomer, grandson of Japheth" },
-    { "key": "ttogaremaah@Gen.10.3", "name": "Togarmah", "description": "Son of Gomer, grandson of Japheth" },
-    { "key": "2eaeliyxaah@Gen.10.4", "name": "Elishah", "description": "Son of Javan, grandson of Japheth" },
-    { "key": "ttarexiyx@Gen.10.4", "name": "Tarshish", "description": "Son of Javan, grandson of Japheth" },
-    { "key": "kkittiy@Gen.10.4", "name": "Kittim", "description": "A people descended from Javan son of Japheth" },
-    { "key": "rwodaaniym@Gen.10.4", "name": "Dodanim", "description": "A people descended from Javan son of Japheth" },
+    {
+      "key": "ggomaer@Gen.10.2",
+      "name": "Gomer",
+      "description": "Son of Japheth; father of Ashkenaz, Riphath and Togarmah",
+      "summary": [
+        "First-named son of Japheth, grandson of Noah (Genesis 10:2; 1 Chronicles 1:5).",
+        "Father of Ashkenaz, Riphath and Togarmah (Genesis 10:3).",
+        "Ezekiel names Gomer and all its bands among the hosts of Gog (Ezekiel 38:6)."
+      ]
+    },
+    {
+      "key": "maagwog@Gen.10.2",
+      "name": "Magog",
+      "description": "Son of Japheth, grandson of Noah",
+      "summary": [
+        "Son of Japheth, grandson of Noah (Genesis 10:2; 1 Chronicles 1:5).",
+        "Ezekiel speaks of \"Gog, of the land of Magog\" (Ezekiel 38:2; 39:6), and Revelation of \"Gog and Magog\" (Revelation 20:8)."
+      ]
+    },
+    {
+      "key": "maaday@Gen.10.2",
+      "name": "Madai",
+      "description": "Son of Japheth, grandson of Noah",
+      "summary": [
+        "Son of Japheth, grandson of Noah (Genesis 10:2; 1 Chronicles 1:5).",
+        "His name is the Hebrew name of Media and the Medes (2 Kings 17:6; Daniel 5:28)."
+      ]
+    },
+    {
+      "key": "yaawaan@Gen.10.2",
+      "name": "Javan",
+      "names": [],
+      "description": "Son of Japheth; father of Elishah and Tarshish, the Kittim and the Dodanim",
+      "summary": [
+        "Son of Japheth, grandson of Noah (Genesis 10:2; 1 Chronicles 1:5).",
+        "Father of Elishah and Tarshish, Kittim and Dodanim; from these the coastland peoples spread (Genesis 10:4-5).",
+        "His name is the Hebrew name of Greece: Joel speaks of Judah's sons sold to \"the sons of the Greeks\" (Joel 3:6). The Greeks of the New Testament are tagged to this record."
+      ]
+    },
+    {
+      "key": "ttwwbal@Gen.10.2",
+      "name": "Tubal",
+      "description": "Son of Japheth, grandson of Noah",
+      "summary": [
+        "Son of Japheth, grandson of Noah (Genesis 10:2; 1 Chronicles 1:5).",
+        "Tubal is named beside Meshech as a people trading in slaves and bronze with Tyre and as a people of Gog (Ezekiel 27:13; 38:2)."
+      ]
+    },
+    {
+      "key": "maexaeke@Gen.10.2",
+      "name": "Meshech",
+      "description": "Son of Japheth, grandson of Noah",
+      "summary": [
+        "Son of Japheth, grandson of Noah (Genesis 10:2; 1 Chronicles 1:5).",
+        "Meshech is named beside Tubal as a people trading with Tyre and a people of Gog (Ezekiel 27:13; 38:2), and in the psalm \"Woe is me, that I sojourn in Meshech\" (Psalm 120:5)."
+      ]
+    },
+    {
+      "key": "ttiyraas@Gen.10.2",
+      "name": "Tiras",
+      "description": "Son of Japheth, grandson of Noah",
+      "summary": [
+        "Last-named son of Japheth, grandson of Noah (Genesis 10:2; 1 Chronicles 1:5).",
+        "Nothing more is said of him."
+      ]
+    },
+    {
+      "key": "2axekkenaz@Gen.10.3",
+      "name": "Ashkenaz",
+      "description": "Son of Gomer, grandson of Japheth",
+      "summary": [
+        "Son of Gomer, grandson of Japheth (Genesis 10:3; 1 Chronicles 1:6).",
+        "Jeremiah calls the kingdom of Ashkenaz against Babylon (Jeremiah 51:27)."
+      ]
+    },
+    {
+      "key": "riypat@Gen.10.3",
+      "name": "Riphath",
+      "description": "Son of Gomer, grandson of Japheth",
+      "summary": [
+        "Son of Gomer, grandson of Japheth (Genesis 10:3).",
+        "1 Chronicles 1:6 has the name as Diphath, with ד for ר."
+      ]
+    },
+    {
+      "key": "ttogaremaah@Gen.10.3",
+      "name": "Togarmah",
+      "description": "Son of Gomer, grandson of Japheth",
+      "summary": [
+        "Son of Gomer, grandson of Japheth (Genesis 10:3; 1 Chronicles 1:6).",
+        "Beth-togarmah traded horses and mules with Tyre and is among the hosts of Gog (Ezekiel 27:14; 38:6)."
+      ]
+    },
+    {
+      "key": "2eaeliyxaah@Gen.10.4",
+      "name": "Elishah",
+      "description": "Son of Javan, grandson of Japheth",
+      "summary": [
+        "Son of Javan, grandson of Japheth (Genesis 10:4; 1 Chronicles 1:7).",
+        "Tyre's awnings were blue and purple \"from the coastlands of Elishah\" (Ezekiel 27:7)."
+      ]
+    },
+    {
+      "key": "ttarexiyx@Gen.10.4",
+      "name": "Tarshish",
+      "description": "Son of Javan, grandson of Japheth",
+      "summary": [
+        "Son of Javan, grandson of Japheth (Genesis 10:4; 1 Chronicles 1:7).",
+        "Tarshish the far trading place of ships bears his name (Jonah 1:3; Ezekiel 27:12)."
+      ]
+    },
+    {
+      "key": "kkittiy@Gen.10.4",
+      "name": "Kittim",
+      "description": "A people descended from Javan son of Japheth",
+      "summary": [
+        "A people descended from Javan son of Japheth (Genesis 10:4; 1 Chronicles 1:7).",
+        "Balaam foresaw ships from the coast of Kittim afflicting Asshur and Eber (Numbers 24:24), and Daniel ships of Kittim coming against the king of the north (Daniel 11:30)."
+      ]
+    },
+    {
+      "key": "rwodaaniym@Gen.10.4",
+      "name": "Dodanim",
+      "description": "A people descended from Javan son of Japheth",
+      "summary": [
+        "A people descended from Javan son of Japheth (Genesis 10:4).",
+        "1 Chronicles 1:7 has Rodanim, with ר for ד."
+      ]
+    },
 
-    { "key": "kkwwx@Gen.10.6", "name": "Cush", "description": "Son of Ham; father of Nimrod" },
-    { "key": "mi9erayim@Gen.10.6", "name": "Egypt", "description": "Mizraim, son of Ham; father of the peoples of Egypt" },
-    { "key": "ppww6@Gen.10.6", "name": "Put", "description": "Son of Ham, grandson of Noah" },
-    { "key": "kkena3an@Gen.9.18", "name": "Canaan", "description": "Son of Ham, cursed by Noah; father of the peoples of Canaan" },
-    { "key": "sebaa2@Gen.10.7", "name": "Seba", "description": "Son of Cush, grandson of Ham" },
-    { "key": "7eawiylaah@Gen.10.7", "name": "Havilah", "description": "Son of Cush, in Ham's line" },
-    { "key": "sabettaah@Gen.10.7", "name": "Sabtah", "description": "Son of Cush, grandson of Ham" },
-    { "key": "ra3emaah@Gen.10.7", "name": "Raamah", "description": "Son of Cush; father of Sheba and Dedan" },
-    { "key": "sabettekaa2@Gen.10.7", "name": "Sabteca", "description": "Son of Cush, grandson of Ham" },
-    { "key": "xebaa2@Gen.10.7", "name": "Sheba", "description": "Son of Raamah, grandson of Cush, in Ham's line" },
-    { "key": "rodaan@Gen.10.7", "name": "Dedan", "description": "Son of Raamah, grandson of Cush, in Ham's line" },
-    { "key": "nimerod@Gen.10.8", "name": "Nimrod", "description": "Son of Cush; a mighty hunter, whose kingdom began at Babel" },
-    { "key": "lwwdiy@Gen.10.13", "name": "Ludim", "description": "A people descended from Egypt (Mizraim) son of Ham" },
-    { "key": "3eanaamiym@Gen.10.13", "name": "Anamim", "description": "A people descended from Egypt (Mizraim) son of Ham" },
-    { "key": "lehaabiym@Gen.10.13", "name": "Lehabim", "description": "A people descended from Egypt (Mizraim) son of Ham" },
-    { "key": "napettu7iym@Gen.10.13", "name": "Naphtuhim", "description": "A people descended from Egypt (Mizraim) son of Ham" },
-    { "key": "ppaterusiym@Gen.10.14", "name": "Pathrusim", "description": "A people descended from Egypt (Mizraim) son of Ham" },
-    { "key": "kkaselu7iym@Gen.10.14", "name": "Casluhim", "description": "A people descended from Egypt (Mizraim); the Philistines came out from them" },
-    { "key": "kkapettoriy@Gen.10.14", "name": "Caphtorim", "description": "A people descended from Egypt (Mizraim) son of Ham" },
-    { "key": "ppelixettiy@Gen.10.14", "name": "Philistine", "description": "The Philistines, who came out from the Casluhim" },
-    { "key": "9iydwon@Gen.10.15", "name": "Sidon", "description": "Firstborn of Canaan, grandson of Ham" },
-    { "key": "7eet@Gen.10.15", "name": "Heth", "description": "Son of Canaan; father of the sons of Heth, the Hittites" },
-    { "key": "yebwwsiy@Gen.10.16", "name": "Jebusites", "description": "A people descended from Canaan son of Ham" },
-    { "key": "2eaemoriy@Gen.10.16", "name": "Amorites", "description": "A people descended from Canaan son of Ham" },
-    { "key": "ggireggaaxiy@Gen.10.16", "name": "Girgashites", "description": "A people descended from Canaan son of Ham" },
-    { "key": "7iwwiy@Gen.10.17", "name": "Hivites", "description": "A people descended from Canaan son of Ham" },
-    { "key": "3areqiy@Gen.10.17", "name": "Arkites", "description": "A people descended from Canaan son of Ham" },
-    { "key": "siyniy@Gen.10.17", "name": "Sinites", "description": "A people descended from Canaan son of Ham" },
-    { "key": "2arewaadiy@Gen.10.18", "name": "Arvadites", "description": "A people descended from Canaan son of Ham" },
-    { "key": "9emaariy@Gen.10.18", "name": "Zemarites", "description": "A people descended from Canaan son of Ham" },
-    { "key": "7eamaatiy@Gen.10.18", "name": "Hamathites", "description": "A people descended from Canaan son of Ham" },
+    {
+      "key": "kkwwx@Gen.10.6",
+      "name": "Cush",
+      "description": "Son of Ham; father of Nimrod",
+      "summary": [
+        "First-named son of Ham, Noah's son (Genesis 10:6; 1 Chronicles 1:8).",
+        "Father of Seba, Havilah, Sabtah, Raamah and Sabteca, and of Nimrod, the first mighty one on the earth (Genesis 10:7-8).",
+        "His name is the Hebrew name of the land and people of Cush, south of Egypt."
+      ]
+    },
+    {
+      "key": "mi9erayim@Gen.10.6",
+      "name": "Egypt",
+      "description": "Mizraim, son of Ham; father of the peoples of Egypt",
+      "summary": [
+        "Mizraim, son of Ham, Noah's son (Genesis 10:6; 1 Chronicles 1:8).",
+        "Father of the Ludim, Anamim, Lehabim, Naphtuhim, Pathrusim, Casluhim and Caphtorim (Genesis 10:13-14).",
+        "His name is the Hebrew name of Egypt."
+      ]
+    },
+    {
+      "key": "ppww6@Gen.10.6",
+      "name": "Put",
+      "description": "Son of Ham, grandson of Noah",
+      "summary": [
+        "Son of Ham, Noah's son (Genesis 10:6; 1 Chronicles 1:8).",
+        "Put is named among the peoples who fought for Egypt and for Tyre (Jeremiah 46:9; Ezekiel 27:10)."
+      ]
+    },
+    {
+      "key": "kkena3an@Gen.9.18",
+      "name": "Canaan",
+      "description": "Son of Ham, cursed by Noah; father of the peoples of Canaan",
+      "summary": [
+        "Last-named son of Ham, Noah's son (Genesis 9:18; 10:6).",
+        "When Ham saw his father's nakedness, Noah cursed Canaan: a servant of servants to his brothers, and servant to Shem and Japheth (Genesis 9:22-27).",
+        "Father of Sidon his firstborn, of Heth, and of the Jebusite, Amorite, Girgashite, Hivite, Arkite, Sinite, Arvadite, Zemarite and Hamathite; the border of the Canaanites ran from Sidon to Gaza and Lasha (Genesis 10:15-19; 1 Chronicles 1:13-16)."
+      ]
+    },
+    {
+      "key": "sebaa2@Gen.10.7",
+      "name": "Seba",
+      "description": "Son of Cush, grandson of Ham",
+      "summary": [
+        "First-named son of Cush, grandson of Ham (Genesis 10:7; 1 Chronicles 1:9).",
+        "The kings of Sheba and Seba will bring gifts (Psalm 72:10), and Yahweh gives Cush and Seba for Israel's ransom (Isaiah 43:3)."
+      ]
+    },
+    {
+      "key": "7eawiylaah@Gen.10.7",
+      "name": "Havilah",
+      "description": "Son of Cush, in Ham's line",
+      "summary": [
+        "Son of Cush, grandson of Ham (Genesis 10:7; 1 Chronicles 1:9).",
+        "Joktan's son Havilah of Shem's line is another (Genesis 10:29)."
+      ]
+    },
+    {
+      "key": "sabettaah@Gen.10.7",
+      "name": "Sabtah",
+      "description": "Son of Cush, grandson of Ham",
+      "summary": [
+        "Son of Cush, grandson of Ham (Genesis 10:7).",
+        "1 Chronicles 1:9 spells the name Sabta."
+      ]
+    },
+    {
+      "key": "ra3emaah@Gen.10.7",
+      "name": "Raamah",
+      "description": "Son of Cush; father of Sheba and Dedan",
+      "summary": [
+        "Son of Cush, grandson of Ham (Genesis 10:7; 1 Chronicles 1:9).",
+        "Father of Sheba and Dedan (Genesis 10:7).",
+        "The traders of Sheba and Raamah brought spices, precious stones and gold to Tyre (Ezekiel 27:22)."
+      ]
+    },
+    {
+      "key": "sabettekaa2@Gen.10.7",
+      "name": "Sabteca",
+      "description": "Son of Cush, grandson of Ham",
+      "summary": [
+        "Son of Cush, grandson of Ham (Genesis 10:7; 1 Chronicles 1:9)."
+      ]
+    },
+    {
+      "key": "xebaa2@Gen.10.7",
+      "name": "Sheba",
+      "description": "Son of Raamah, grandson of Cush, in Ham's line",
+      "summary": [
+        "Son of Raamah, grandson of Cush, in Ham's line (Genesis 10:7; 1 Chronicles 1:9).",
+        "Sheba son of Joktan in Shem's line, and Sheba son of Jokshan, Abraham's grandson, are others (Genesis 10:28; 25:3). The Sabeans of Job 1:15 and Joel 3:8 are tagged to this record; the text does not say from which Sheba they come."
+      ]
+    },
+    {
+      "key": "rodaan@Gen.10.7",
+      "name": "Dedan",
+      "description": "Son of Raamah, grandson of Cush, in Ham's line",
+      "summary": [
+        "Son of Raamah, grandson of Cush, in Ham's line (Genesis 10:7; 1 Chronicles 1:9).",
+        "Dedan son of Jokshan, Abraham's grandson, is another (Genesis 25:3)."
+      ]
+    },
+    {
+      "key": "nimerod@Gen.10.8",
+      "name": "Nimrod",
+      "description": "Son of Cush; a mighty hunter, whose kingdom began at Babel",
+      "summary": [
+        "Son of Cush; he began to be a mighty one on the earth (Genesis 10:8; 1 Chronicles 1:10).",
+        "\"A mighty hunter before Yahweh\"; so the saying \"Like Nimrod, a mighty hunter before Yahweh\" (Genesis 10:9).",
+        "His kingdom began at Babel, Erech, Accad and Calneh in the land of Shinar; from there he went out to Assyria and built Nineveh (Genesis 10:10-11).",
+        "Micah calls Assyria \"the land of Nimrod\" (Micah 5:6)."
+      ]
+    },
+    {
+      "key": "lwwdiy@Gen.10.13",
+      "name": "Ludim",
+      "description": "A people descended from Egypt (Mizraim) son of Ham",
+      "summary": [
+        "A people descended from Egypt (Mizraim), son of Ham (Genesis 10:13; 1 Chronicles 1:11).",
+        "Jeremiah names the Ludim, who handle and bend the bow, among Egypt's forces (Jeremiah 46:9)."
+      ]
+    },
+    {
+      "key": "3eanaamiym@Gen.10.13",
+      "name": "Anamim",
+      "description": "A people descended from Egypt (Mizraim) son of Ham",
+      "summary": [
+        "A people descended from Egypt (Mizraim), son of Ham (Genesis 10:13; 1 Chronicles 1:11)."
+      ]
+    },
+    {
+      "key": "lehaabiym@Gen.10.13",
+      "name": "Lehabim",
+      "description": "A people descended from Egypt (Mizraim) son of Ham",
+      "summary": [
+        "A people descended from Egypt (Mizraim), son of Ham (Genesis 10:13; 1 Chronicles 1:11)."
+      ]
+    },
+    {
+      "key": "napettu7iym@Gen.10.13",
+      "name": "Naphtuhim",
+      "description": "A people descended from Egypt (Mizraim) son of Ham",
+      "summary": [
+        "A people descended from Egypt (Mizraim), son of Ham (Genesis 10:13; 1 Chronicles 1:11)."
+      ]
+    },
+    {
+      "key": "ppaterusiym@Gen.10.14",
+      "name": "Pathrusim",
+      "description": "A people descended from Egypt (Mizraim) son of Ham",
+      "summary": [
+        "A people descended from Egypt (Mizraim), son of Ham (Genesis 10:14; 1 Chronicles 1:12).",
+        "Their name is that of Pathros, the land of Upper Egypt (Isaiah 11:11; Jeremiah 44:1)."
+      ]
+    },
+    {
+      "key": "kkaselu7iym@Gen.10.14",
+      "name": "Casluhim",
+      "description": "A people descended from Egypt (Mizraim); the Philistines came out from them",
+      "summary": [
+        "A people descended from Egypt (Mizraim), son of Ham (Genesis 10:14; 1 Chronicles 1:12).",
+        "\"From whom the Philistines came out\" (Genesis 10:14)."
+      ]
+    },
+    {
+      "key": "kkapettoriy@Gen.10.14",
+      "name": "Caphtorim",
+      "description": "A people descended from Egypt (Mizraim) son of Ham",
+      "summary": [
+        "A people descended from Egypt (Mizraim), son of Ham (Genesis 10:14; 1 Chronicles 1:12).",
+        "\"The Caphtorim who came out of Caphtor\" destroyed the Avvim as far as Gaza and dwelt in their place (Deuteronomy 2:23). Amos and Jeremiah say the Philistines came from Caphtor (Amos 9:7; Jeremiah 47:4)."
+      ]
+    },
+    {
+      "key": "ppelixettiy@Gen.10.14",
+      "name": "Philistine",
+      "description": "The Philistines, who came out from the Casluhim",
+      "summary": [
+        "The Philistines, who came out from the Casluhim, of Mizraim's line (Genesis 10:14; 1 Chronicles 1:12).",
+        "Elsewhere they are said to come from Caphtor (Amos 9:7; Jeremiah 47:4)."
+      ]
+    },
+    {
+      "key": "9iydwon@Gen.10.15",
+      "name": "Sidon",
+      "description": "Firstborn of Canaan, grandson of Ham",
+      "summary": [
+        "Firstborn of Canaan, grandson of Ham (Genesis 10:15; 1 Chronicles 1:13).",
+        "The city of Sidon, at the northern end of the Canaanites' border, bears his name (Genesis 10:19)."
+      ]
+    },
+    {
+      "key": "7eet@Gen.10.15",
+      "name": "Heth",
+      "description": "Son of Canaan; father of the sons of Heth, the Hittites",
+      "summary": [
+        "Son of Canaan, grandson of Ham (Genesis 10:15; 1 Chronicles 1:13).",
+        "The sons of Heth, the Hittites, held Hebron in Abraham's day: Ephron the Hittite sold him the cave of Machpelah before them (Genesis 23:3-20; 49:29-32).",
+        "Esau's Hittite wives grieved Rebekah: \"I loathe my life because of the daughters of Heth\" (Genesis 26:34-35; 27:46).",
+        "The Hittites are among the peoples of Canaan whom Israel was to dispossess (Exodus 3:8; Deuteronomy 7:1)."
+      ]
+    },
+    {
+      "key": "yebwwsiy@Gen.10.16",
+      "name": "Jebusites",
+      "description": "A people descended from Canaan son of Ham",
+      "summary": [
+        "A people descended from Canaan son of Ham (Genesis 10:16; 1 Chronicles 1:14).",
+        "One of the peoples of the land promised to Abraham's seed (Genesis 15:21; Exodus 3:8).",
+        "They held Jerusalem, Jebus, which Judah and Benjamin could not take (Joshua 15:63; Judges 1:21; 19:10-11), until David took the stronghold of Zion (2 Samuel 5:6-9).",
+        "David bought the threshing floor of Araunah the Jebusite, where the temple was built (2 Samuel 24:16-25; 2 Chronicles 3:1)."
+      ]
+    },
+    {
+      "key": "2eaemoriy@Gen.10.16",
+      "name": "Amorites",
+      "description": "A people descended from Canaan son of Ham",
+      "summary": [
+        "A people descended from Canaan son of Ham (Genesis 10:16; 1 Chronicles 1:14).",
+        "Yahweh told Abraham his seed would return in the fourth generation, \"for the iniquity of the Amorites is not yet complete\" (Genesis 15:16).",
+        "Israel took the land of Sihon king of the Amorites at Heshbon, and of Og of Bashan, the two kings of the Amorites beyond the Jordan (Numbers 21:21-35; Deuteronomy 3:8).",
+        "Five kings of the Amorites came against Gibeon, and Yahweh fought for Israel the day the sun stood still (Joshua 10:5-14)."
+      ]
+    },
+    {
+      "key": "ggireggaaxiy@Gen.10.16",
+      "name": "Girgashites",
+      "description": "A people descended from Canaan son of Ham",
+      "summary": [
+        "A people descended from Canaan son of Ham (Genesis 10:16; 1 Chronicles 1:14).",
+        "Named among the peoples of the land promised to Abraham's seed and driven out before Israel (Genesis 15:21; Deuteronomy 7:1; Joshua 3:10; 24:11; Nehemiah 9:8)."
+      ]
+    },
+    {
+      "key": "7iwwiy@Gen.10.17",
+      "name": "Hivites",
+      "description": "A people descended from Canaan son of Ham",
+      "summary": [
+        "A people descended from Canaan son of Ham (Genesis 10:17; 1 Chronicles 1:15).",
+        "Shechem son of Hamor the Hivite took Dinah (Genesis 34:2).",
+        "The Gibeonites, Hivites, made a covenant with Joshua by deceit (Joshua 9:3-7; 11:19); others lived under Mount Hermon and in Lebanon (Joshua 11:3; Judges 3:3)."
+      ]
+    },
+    {
+      "key": "3areqiy@Gen.10.17",
+      "name": "Arkites",
+      "description": "A people descended from Canaan son of Ham",
+      "summary": [
+        "A people descended from Canaan son of Ham (Genesis 10:17; 1 Chronicles 1:15)."
+      ]
+    },
+    {
+      "key": "siyniy@Gen.10.17",
+      "name": "Sinites",
+      "description": "A people descended from Canaan son of Ham",
+      "summary": [
+        "A people descended from Canaan son of Ham (Genesis 10:17; 1 Chronicles 1:15)."
+      ]
+    },
+    {
+      "key": "2arewaadiy@Gen.10.18",
+      "name": "Arvadites",
+      "description": "A people descended from Canaan son of Ham",
+      "summary": [
+        "A people descended from Canaan son of Ham (Genesis 10:18; 1 Chronicles 1:16).",
+        "The men of Arvad were Tyre's rowers and soldiers on its walls (Ezekiel 27:8, 11)."
+      ]
+    },
+    {
+      "key": "9emaariy@Gen.10.18",
+      "name": "Zemarites",
+      "description": "A people descended from Canaan son of Ham",
+      "summary": [
+        "A people descended from Canaan son of Ham (Genesis 10:18; 1 Chronicles 1:16)."
+      ]
+    },
+    {
+      "key": "7eamaatiy@Gen.10.18",
+      "name": "Hamathites",
+      "description": "A people descended from Canaan son of Ham",
+      "summary": [
+        "A people descended from Canaan son of Ham (Genesis 10:18; 1 Chronicles 1:16).",
+        "The city of Hamath on the Orontes is named from them."
+      ]
+    },
 
-    { "key": "3eeylaam@Gen.10.22", "name": "Elam", "description": "Son of Shem, grandson of Noah" },
-    { "key": "2axxwwr@Gen.10.22", "name": "Asshur", "description": "Son of Shem, grandson of Noah; Assyria bears his name" },
-    { "key": "lwwd@Gen.10.22", "name": "Lud", "description": "Son of Shem, grandson of Noah" },
-    { "key": "2earaam@Gen.10.22", "name": "Aram", "description": "Son of Shem; father of Uz, Hul, Gether and Mash" },
-    { "key": "3ww9@Gen.10.23", "name": "Uz", "description": "Son of Aram, grandson of Shem" },
-    { "key": "7wwl@Gen.10.23", "name": "Hul", "description": "Son of Aram, grandson of Shem" },
-    { "key": "ggaetaer@Gen.10.23", "name": "Gether", "description": "Son of Aram, grandson of Shem" },
-    { "key": "max@Gen.10.23", "name": "Mash", "names": [{"name": "Meshech", "kind": "also", "note": "1 Chronicles 1:17, where Genesis 10:23 has Mash among the sons of Aram"}], "description": "Son of Aram, grandson of Shem" },
-    { "key": "2alemwodaad@Gen.10.26", "name": "Almodad", "description": "Son of Joktan, in Shem's line through Eber" },
-    { "key": "xaelaep@Gen.10.26", "name": "Sheleph", "description": "Son of Joktan, in Shem's line through Eber" },
-    { "key": "7ea9aremaawaet@Gen.10.26", "name": "Hazarmaveth", "description": "Son of Joktan, in Shem's line through Eber" },
-    { "key": "yaera7@Gen.10.26", "name": "Jerah", "description": "Son of Joktan, in Shem's line through Eber" },
-    { "key": "headworaam@Gen.10.27", "name": "Hadoram", "description": "Son of Joktan, in Shem's line through Eber" },
-    { "key": "2wwzaal@Gen.10.27", "name": "Uzal", "description": "Son of Joktan, in Shem's line through Eber" },
-    { "key": "ddiqelaah@Gen.10.27", "name": "Diklah", "description": "Son of Joktan, in Shem's line through Eber" },
-    { "key": "3wobaal@Gen.10.28", "name": "Obal", "description": "Son of Joktan, in Shem's line through Eber" },
-    { "key": "2eabiymaa2eel@Gen.10.28", "name": "Abimael", "description": "Son of Joktan, in Shem's line through Eber" },
-    { "key": "xebaa2@Gen.10.28", "name": "Sheba", "description": "Son of Joktan, in Shem's line through Eber" },
-    { "key": "2wopiyr@Gen.10.29", "name": "Ophir", "description": "Son of Joktan, in Shem's line through Eber" },
-    { "key": "7eawiylaah@Gen.10.29", "name": "Havilah", "description": "Son of Joktan, in Shem's line through Eber" },
-    { "key": "ywobaab@Gen.10.29", "name": "Jobab", "description": "Son of Joktan, in Shem's line through Eber" },
+    {
+      "key": "3eeylaam@Gen.10.22",
+      "name": "Elam",
+      "description": "Son of Shem, grandson of Noah",
+      "summary": [
+        "First-named son of Shem, grandson of Noah (Genesis 10:22; 1 Chronicles 1:17).",
+        "His name is the Hebrew name of Elam, east of Babylon, whose king Chedorlaomer ruled in Abraham's day (Genesis 14:1)."
+      ]
+    },
+    {
+      "key": "2axxwwr@Gen.10.22",
+      "name": "Asshur",
+      "description": "Son of Shem, grandson of Noah; Assyria bears his name",
+      "summary": [
+        "Son of Shem, grandson of Noah (Genesis 10:22; 1 Chronicles 1:17).",
+        "His name is the Hebrew name of Assyria."
+      ]
+    },
+    {
+      "key": "lwwd@Gen.10.22",
+      "name": "Lud",
+      "description": "Son of Shem, grandson of Noah",
+      "summary": [
+        "Son of Shem, grandson of Noah (Genesis 10:22; 1 Chronicles 1:17).",
+        "Lud is named among the far peoples, archers, and among the soldiers of Tyre and the allies of Egypt (Isaiah 66:19; Ezekiel 27:10; 30:5)."
+      ]
+    },
+    {
+      "key": "2earaam@Gen.10.22",
+      "name": "Aram",
+      "description": "Son of Shem; father of Uz, Hul, Gether and Mash",
+      "summary": [
+        "Son of Shem, grandson of Noah (Genesis 10:22; 1 Chronicles 1:17).",
+        "Father of Uz, Hul, Gether and Mash (Genesis 10:23).",
+        "His name is the Hebrew name of Aram, Syria."
+      ]
+    },
+    {
+      "key": "3ww9@Gen.10.23",
+      "name": "Uz",
+      "description": "Son of Aram, grandson of Shem",
+      "summary": [
+        "Son of Aram, grandson of Shem (Genesis 10:23).",
+        "1 Chronicles 1:17 lists him with the sons of Shem.",
+        "Uz son of Nahor and Uz of Seir's line are others (Genesis 22:21; 36:28); the text does not say from which of them Job's land of Uz took its name (Job 1:1)."
+      ]
+    },
+    {
+      "key": "7wwl@Gen.10.23",
+      "name": "Hul",
+      "description": "Son of Aram, grandson of Shem",
+      "summary": [
+        "Son of Aram, grandson of Shem (Genesis 10:23; 1 Chronicles 1:17)."
+      ]
+    },
+    {
+      "key": "ggaetaer@Gen.10.23",
+      "name": "Gether",
+      "description": "Son of Aram, grandson of Shem",
+      "summary": [
+        "Son of Aram, grandson of Shem (Genesis 10:23; 1 Chronicles 1:17)."
+      ]
+    },
+    {
+      "key": "max@Gen.10.23",
+      "name": "Mash",
+      "names": [{"name": "Meshech", "kind": "also", "note": "1 Chronicles 1:17, where Genesis 10:23 has Mash among the sons of Aram"}],
+      "description": "Son of Aram, grandson of Shem",
+      "summary": [
+        "Son of Aram, grandson of Shem (Genesis 10:23).",
+        "1 Chronicles 1:17 has the name as Meshech."
+      ]
+    },
+    {
+      "key": "2alemwodaad@Gen.10.26",
+      "name": "Almodad",
+      "description": "Son of Joktan, in Shem's line through Eber",
+      "summary": [
+        "First-named of the thirteen sons of Joktan, in Shem's line through Eber (Genesis 10:25-26; 1 Chronicles 1:20).",
+        "The sons of Joktan dwelt from Mesha toward Sephar, the hill country of the east (Genesis 10:30)."
+      ]
+    },
+    {
+      "key": "xaelaep@Gen.10.26",
+      "name": "Sheleph",
+      "description": "Son of Joktan, in Shem's line through Eber",
+      "summary": [
+        "Son of Joktan, in Shem's line through Eber (Genesis 10:26; 1 Chronicles 1:20)."
+      ]
+    },
+    {
+      "key": "7ea9aremaawaet@Gen.10.26",
+      "name": "Hazarmaveth",
+      "description": "Son of Joktan, in Shem's line through Eber",
+      "summary": [
+        "Son of Joktan, in Shem's line through Eber (Genesis 10:26; 1 Chronicles 1:20)."
+      ]
+    },
+    {
+      "key": "yaera7@Gen.10.26",
+      "name": "Jerah",
+      "description": "Son of Joktan, in Shem's line through Eber",
+      "summary": [
+        "Son of Joktan, in Shem's line through Eber (Genesis 10:26; 1 Chronicles 1:20)."
+      ]
+    },
+    {
+      "key": "headworaam@Gen.10.27",
+      "name": "Hadoram",
+      "description": "Son of Joktan, in Shem's line through Eber",
+      "summary": [
+        "Son of Joktan, in Shem's line through Eber (Genesis 10:27; 1 Chronicles 1:21).",
+        "Hadoram son of Tou king of Hamath, sent to David, is another (1 Chronicles 18:10)."
+      ]
+    },
+    {
+      "key": "2wwzaal@Gen.10.27",
+      "name": "Uzal",
+      "description": "Son of Joktan, in Shem's line through Eber",
+      "summary": [
+        "Son of Joktan, in Shem's line through Eber (Genesis 10:27; 1 Chronicles 1:21)."
+      ]
+    },
+    {
+      "key": "ddiqelaah@Gen.10.27",
+      "name": "Diklah",
+      "description": "Son of Joktan, in Shem's line through Eber",
+      "summary": [
+        "Son of Joktan, in Shem's line through Eber (Genesis 10:27; 1 Chronicles 1:21)."
+      ]
+    },
+    {
+      "key": "3wobaal@Gen.10.28",
+      "name": "Obal",
+      "description": "Son of Joktan, in Shem's line through Eber",
+      "summary": [
+        "Son of Joktan, in Shem's line through Eber (Genesis 10:28).",
+        "1 Chronicles 1:22 spells the name Ebal."
+      ]
+    },
+    {
+      "key": "2eabiymaa2eel@Gen.10.28",
+      "name": "Abimael",
+      "description": "Son of Joktan, in Shem's line through Eber",
+      "summary": [
+        "Son of Joktan, in Shem's line through Eber (Genesis 10:28; 1 Chronicles 1:22)."
+      ]
+    },
+    {
+      "key": "xebaa2@Gen.10.28",
+      "name": "Sheba",
+      "description": "Son of Joktan, in Shem's line through Eber",
+      "summary": [
+        "Son of Joktan, in Shem's line through Eber (Genesis 10:28; 1 Chronicles 1:22).",
+        "Sheba son of Raamah and Sheba son of Jokshan are others (Genesis 10:7; 25:3)."
+      ]
+    },
+    {
+      "key": "2wopiyr@Gen.10.29",
+      "name": "Ophir",
+      "description": "Son of Joktan, in Shem's line through Eber",
+      "summary": [
+        "Son of Joktan, in Shem's line through Eber (Genesis 10:29; 1 Chronicles 1:23).",
+        "Ophir, from which Solomon's ships brought gold, bears the name (1 Kings 9:28)."
+      ]
+    },
+    {
+      "key": "7eawiylaah@Gen.10.29",
+      "name": "Havilah",
+      "description": "Son of Joktan, in Shem's line through Eber",
+      "summary": [
+        "Son of Joktan, in Shem's line through Eber (Genesis 10:29; 1 Chronicles 1:23).",
+        "Havilah son of Cush is another (Genesis 10:7)."
+      ]
+    },
+    {
+      "key": "ywobaab@Gen.10.29",
+      "name": "Jobab",
+      "description": "Son of Joktan, in Shem's line through Eber",
+      "summary": [
+        "Last-named of the thirteen sons of Joktan, in Shem's line through Eber (Genesis 10:29; 1 Chronicles 1:23).",
+        "Jobab king of Edom is another (Genesis 36:33)."
+      ]
+    },
 
     {
       "key": "ihsous@Mat.1.1",
@@ -767,6 +1396,11 @@
       "key": "2wonaan@Gen.38.4",
       "name": "Onan",
       "description": "Second son of Judah by Shua's daughter; he died in Canaan",
+      "summary": [
+        "Second son of Judah, by the daughter of Shua (Genesis 38:4).",
+        "Told to raise up offspring for his dead brother Er by Tamar, he spilled his seed on the ground, knowing the offspring would not be his; Yahweh put him to death also (Genesis 38:8-10).",
+        "He died in the land of Canaan (Genesis 46:12; Numbers 26:19)."
+      ],
       "link": [["partner", "ttaamaar@Gen.38.6", ""]]
     },
     {
@@ -975,87 +1609,667 @@
     { "key": "2eaeliyhww@1Ch.27.18", "name": "Elihu", "description": "One of David's brothers, chief officer over the tribe of Judah", "unlink": [["mother", "naa7aax@2Sa.17.25"], ["sibling", "2eabiygayil@2Sa.17.25"]], "link": [["sibling", "2eabiygayil@2Sa.17.25", ""]] },
     { "key": "9erwwyaah@1Sa.26.6", "name": "Zeruiah", "description": "Sister of David; mother of Abishai, Joab and Asahel", "unlink": [["mother", "naa7aax@2Sa.17.25"], ["sibling", "2eabiygayil@2Sa.17.25"], ["partner", "husband-of-zeruiah@1Sa.26.6"]], "link": [["sibling", "2eabiygayil@2Sa.17.25", ""]] },
 
-    { "key": "zimeraan@Gen.25.2", "name": "Zimran", "description": "Son of Abraham by Keturah" },
-    { "key": "yaoqexaan@Gen.25.2", "name": "Jokshan", "description": "Son of Abraham by Keturah; father of Sheba and Dedan" },
-    { "key": "medaan@Gen.25.2", "name": "Medan", "description": "Son of Abraham by Keturah" },
-    { "key": "mideyaan@Gen.25.2", "name": "Midian", "description": "Son of Abraham by Keturah; father of the Midianites" },
-    { "key": "yixebbaaq@Gen.25.2", "name": "Ishbak", "description": "Son of Abraham by Keturah" },
-    { "key": "xww7a@Gen.25.2", "name": "Shuah", "description": "Son of Abraham by Keturah" },
-    { "key": "xebaa2@Gen.25.3", "name": "Sheba", "description": "Son of Jokshan, grandson of Abraham and Keturah" },
-    { "key": "rodaan@Gen.25.3", "name": "Dedan", "description": "Son of Jokshan, grandson of Abraham and Keturah" },
-    { "key": "3eeypaah@Gen.25.4", "name": "Ephah", "description": "Son of Midian, grandson of Abraham and Keturah" },
-    { "key": "3eepaer@Gen.25.4", "name": "Epher", "description": "Son of Midian, grandson of Abraham and Keturah" },
-    { "key": "7eanwoke@Gen.25.4", "name": "Hanoch", "description": "Son of Midian, grandson of Abraham and Keturah" },
-    { "key": "2eabiydaa3@Gen.25.4", "name": "Abida", "description": "Son of Midian, grandson of Abraham and Keturah" },
-    { "key": "2aeleddaa3aah@Gen.25.4", "name": "Eldaah", "description": "Son of Midian, grandson of Abraham and Keturah" },
+    {
+      "key": "zimeraan@Gen.25.2",
+      "name": "Zimran",
+      "description": "Son of Abraham by Keturah",
+      "summary": [
+        "Son of Abraham by Keturah (Genesis 25:1-2; 1 Chronicles 1:32).",
+        "Abraham gave his sons by his concubines gifts and sent them away eastward from Isaac (Genesis 25:6)."
+      ]
+    },
+    {
+      "key": "yaoqexaan@Gen.25.2",
+      "name": "Jokshan",
+      "description": "Son of Abraham by Keturah; father of Sheba and Dedan",
+      "summary": [
+        "Son of Abraham by Keturah (Genesis 25:2; 1 Chronicles 1:32).",
+        "Father of Sheba and Dedan (Genesis 25:3)."
+      ]
+    },
+    {
+      "key": "medaan@Gen.25.2",
+      "name": "Medan",
+      "description": "Son of Abraham by Keturah",
+      "summary": [
+        "Son of Abraham by Keturah (Genesis 25:2; 1 Chronicles 1:32).",
+        "Nothing more is said of him."
+      ]
+    },
+    {
+      "key": "mideyaan@Gen.25.2",
+      "name": "Midian",
+      "description": "Son of Abraham by Keturah; father of the Midianites",
+      "summary": [
+        "Son of Abraham by Keturah (Genesis 25:2; 1 Chronicles 1:32).",
+        "Father of Ephah, Epher, Hanoch, Abida and Eldaah (Genesis 25:4; 1 Chronicles 1:33).",
+        "The Midianites, among whom Moses lived and married, are his descendants (Exodus 2:15-21)."
+      ]
+    },
+    {
+      "key": "yixebbaaq@Gen.25.2",
+      "name": "Ishbak",
+      "description": "Son of Abraham by Keturah",
+      "summary": [
+        "Son of Abraham by Keturah (Genesis 25:2; 1 Chronicles 1:32)."
+      ]
+    },
+    {
+      "key": "xww7a@Gen.25.2",
+      "name": "Shuah",
+      "description": "Son of Abraham by Keturah",
+      "summary": [
+        "Son of Abraham by Keturah (Genesis 25:2; 1 Chronicles 1:32).",
+        "Bildad, Job's friend, was a Shuhite (Job 2:11)."
+      ]
+    },
+    {
+      "key": "xebaa2@Gen.25.3",
+      "name": "Sheba",
+      "description": "Son of Jokshan, grandson of Abraham and Keturah",
+      "summary": [
+        "Son of Jokshan, grandson of Abraham and Keturah (Genesis 25:3; 1 Chronicles 1:32)."
+      ]
+    },
+    {
+      "key": "rodaan@Gen.25.3",
+      "name": "Dedan",
+      "description": "Son of Jokshan, grandson of Abraham and Keturah",
+      "summary": [
+        "Son of Jokshan, grandson of Abraham and Keturah (Genesis 25:3; 1 Chronicles 1:32).",
+        "His sons were the Asshurim, Letushim and Leummim (Genesis 25:3)."
+      ]
+    },
+    {
+      "key": "3eeypaah@Gen.25.4",
+      "name": "Ephah",
+      "description": "Son of Midian, grandson of Abraham and Keturah",
+      "summary": [
+        "First-named son of Midian, grandson of Abraham and Keturah (Genesis 25:4; 1 Chronicles 1:33).",
+        "Isaiah sees the young camels of Midian and Ephah bringing gold and frankincense to Zion (Isaiah 60:6)."
+      ]
+    },
+    {
+      "key": "3eepaer@Gen.25.4",
+      "name": "Epher",
+      "description": "Son of Midian, grandson of Abraham and Keturah",
+      "summary": [
+        "Son of Midian, grandson of Abraham and Keturah (Genesis 25:4; 1 Chronicles 1:33)."
+      ]
+    },
+    {
+      "key": "7eanwoke@Gen.25.4",
+      "name": "Hanoch",
+      "description": "Son of Midian, grandson of Abraham and Keturah",
+      "summary": [
+        "Son of Midian, grandson of Abraham and Keturah (Genesis 25:4; 1 Chronicles 1:33).",
+        "Hanoch son of Reuben is another (Genesis 46:9)."
+      ]
+    },
+    {
+      "key": "2eabiydaa3@Gen.25.4",
+      "name": "Abida",
+      "description": "Son of Midian, grandson of Abraham and Keturah",
+      "summary": [
+        "Son of Midian, grandson of Abraham and Keturah (Genesis 25:4; 1 Chronicles 1:33)."
+      ]
+    },
+    {
+      "key": "2aeleddaa3aah@Gen.25.4",
+      "name": "Eldaah",
+      "description": "Son of Midian, grandson of Abraham and Keturah",
+      "summary": [
+        "Last-named son of Midian, grandson of Abraham and Keturah (Genesis 25:4; 1 Chronicles 1:33)."
+      ]
+    },
 
-    { "key": "nebaaywot@Gen.25.13", "name": "Nebaioth", "description": "Firstborn of Ishmael, grandson of Abraham" },
-    { "key": "qeedaar@Gen.25.13", "name": "Kedar", "description": "Second son of Ishmael, grandson of Abraham" },
-    { "key": "2adebbe2eel@Gen.25.13", "name": "Adbeel", "description": "Son of Ishmael, grandson of Abraham" },
-    { "key": "mibecaam@Gen.25.13", "name": "Mibsam", "description": "Son of Ishmael, grandson of Abraham" },
-    { "key": "mixemaa3@Gen.25.14", "name": "Mishma", "description": "Son of Ishmael, grandson of Abraham" },
-    { "key": "ddwwmaah@Gen.25.14", "name": "Dumah", "description": "Son of Ishmael, grandson of Abraham" },
-    { "key": "maccaa2@Gen.25.14", "name": "Massa", "description": "Son of Ishmael, grandson of Abraham" },
-    { "key": "7eadad@Gen.25.15", "name": "Hadad", "names": [{"name": "Hadar", "kind": "spelling", "note": "as some Hebrew manuscripts and translations read at Genesis 25:15; the text here and 1 Chronicles 1:30 have Hadad"}], "description": "Son of Ishmael, grandson of Abraham" },
-    { "key": "tteeymaa2@Gen.25.15", "name": "Tema", "description": "Son of Ishmael, grandson of Abraham" },
-    { "key": "ye6wwr@Gen.25.15", "name": "Jetur", "description": "Son of Ishmael, grandson of Abraham" },
-    { "key": "naapiyx@Gen.25.15", "name": "Naphish", "description": "Son of Ishmael, grandson of Abraham" },
-    { "key": "qeedemaah@Gen.25.15", "name": "Kedemah", "names": [{"name": "Nodab", "kind": "perhaps", "note": "1 Chronicles 5:19 names Jetur, Naphish and Nodab with the Hagrites; Ishmael's last three sons are Jetur, Naphish and Kedemah (Genesis 25:15)"}], "description": "Son of Ishmael, grandson of Abraham" },
-    { "key": "ma7ealat@Gen.28.9", "name": "Mahalath", "names": [{"name": "Basemath", "kind": "also", "note": "Genesis 36:3, \"Basemath, Ishmael's daughter, the sister of Nebaioth\", where Genesis 28:9 has \"Mahalath the daughter of Ishmael, the sister of Nebaioth\". Genesis 26:34 gives the name Basemath to Elon's daughter; the text does not explain the difference"}], "description": "Daughter of Ishmael, sister of Nebaioth; wife of Esau" },
+    {
+      "key": "nebaaywot@Gen.25.13",
+      "name": "Nebaioth",
+      "description": "Firstborn of Ishmael, grandson of Abraham",
+      "summary": [
+        "Firstborn of Ishmael, grandson of Abraham (Genesis 25:13; 1 Chronicles 1:29).",
+        "Esau married his sister Mahalath (Genesis 28:9; 36:3).",
+        "\"The rams of Nebaioth\" will minister to Zion (Isaiah 60:7)."
+      ]
+    },
+    {
+      "key": "qeedaar@Gen.25.13",
+      "name": "Kedar",
+      "description": "Second son of Ishmael, grandson of Abraham",
+      "summary": [
+        "Second son of Ishmael, grandson of Abraham (Genesis 25:13; 1 Chronicles 1:29).",
+        "The people of Kedar dwelt in tents in the desert, with flocks and archers; their glory was to fail (Isaiah 21:16-17; 42:11; 60:7; Jeremiah 49:28-29; Ezekiel 27:21).",
+        "\"I dwell among the tents of Kedar\" (Psalm 120:5); \"dark, but lovely, like the tents of Kedar\" (Song of Songs 1:5)."
+      ]
+    },
+    {
+      "key": "2adebbe2eel@Gen.25.13",
+      "name": "Adbeel",
+      "description": "Son of Ishmael, grandson of Abraham",
+      "summary": [
+        "Third son of Ishmael, grandson of Abraham (Genesis 25:13; 1 Chronicles 1:29)."
+      ]
+    },
+    {
+      "key": "mibecaam@Gen.25.13",
+      "name": "Mibsam",
+      "description": "Son of Ishmael, grandson of Abraham",
+      "summary": [
+        "Fourth son of Ishmael, grandson of Abraham (Genesis 25:13; 1 Chronicles 1:29).",
+        "Mibsam of Simeon is another (1 Chronicles 4:25)."
+      ]
+    },
+    {
+      "key": "mixemaa3@Gen.25.14",
+      "name": "Mishma",
+      "description": "Son of Ishmael, grandson of Abraham",
+      "summary": [
+        "Fifth son of Ishmael, grandson of Abraham (Genesis 25:14; 1 Chronicles 1:30).",
+        "Mishma of Simeon is another (1 Chronicles 4:25)."
+      ]
+    },
+    {
+      "key": "ddwwmaah@Gen.25.14",
+      "name": "Dumah",
+      "description": "Son of Ishmael, grandson of Abraham",
+      "summary": [
+        "Sixth son of Ishmael, grandson of Abraham (Genesis 25:14; 1 Chronicles 1:30)."
+      ]
+    },
+    {
+      "key": "maccaa2@Gen.25.14",
+      "name": "Massa",
+      "description": "Son of Ishmael, grandson of Abraham",
+      "summary": [
+        "Seventh son of Ishmael, grandson of Abraham (Genesis 25:14; 1 Chronicles 1:30)."
+      ]
+    },
+    {
+      "key": "7eadad@Gen.25.15",
+      "name": "Hadad",
+      "names": [{"name": "Hadar", "kind": "spelling", "note": "as some Hebrew manuscripts and translations read at Genesis 25:15; the text here and 1 Chronicles 1:30 have Hadad"}],
+      "description": "Son of Ishmael, grandson of Abraham",
+      "summary": [
+        "Eighth son of Ishmael, grandson of Abraham (Genesis 25:15; 1 Chronicles 1:30)."
+      ]
+    },
+    {
+      "key": "tteeymaa2@Gen.25.15",
+      "name": "Tema",
+      "description": "Son of Ishmael, grandson of Abraham",
+      "summary": [
+        "Ninth son of Ishmael, grandson of Abraham (Genesis 25:15; 1 Chronicles 1:30).",
+        "The caravans and people of Tema in the desert are named in Job 6:19, Isaiah 21:14 and Jeremiah 25:23."
+      ]
+    },
+    {
+      "key": "ye6wwr@Gen.25.15",
+      "name": "Jetur",
+      "description": "Son of Ishmael, grandson of Abraham",
+      "summary": [
+        "Tenth son of Ishmael, grandson of Abraham (Genesis 25:15; 1 Chronicles 1:31)."
+      ]
+    },
+    {
+      "key": "naapiyx@Gen.25.15",
+      "name": "Naphish",
+      "description": "Son of Ishmael, grandson of Abraham",
+      "summary": [
+        "Eleventh son of Ishmael, grandson of Abraham (Genesis 25:15; 1 Chronicles 1:31).",
+        "Reuben, Gad and half Manasseh made war with the Hagrites, Jetur, Naphish and Nodab, and dwelt in their place until the exile (1 Chronicles 5:18-22)."
+      ]
+    },
+    {
+      "key": "qeedemaah@Gen.25.15",
+      "name": "Kedemah",
+      "names": [{"name": "Nodab", "kind": "perhaps", "note": "1 Chronicles 5:19 names Jetur, Naphish and Nodab with the Hagrites; Ishmael's last three sons are Jetur, Naphish and Kedemah (Genesis 25:15)"}],
+      "description": "Son of Ishmael, grandson of Abraham",
+      "summary": [
+        "Twelfth and last son of Ishmael, grandson of Abraham (Genesis 25:15; 1 Chronicles 1:31).",
+        "Ishmael's twelve sons were twelve princes by their tribes (Genesis 25:16)."
+      ]
+    },
+    {
+      "key": "ma7ealat@Gen.28.9",
+      "name": "Mahalath",
+      "names": [{"name": "Basemath", "kind": "also", "note": "Genesis 36:3, \"Basemath, Ishmael's daughter, the sister of Nebaioth\", where Genesis 28:9 has \"Mahalath the daughter of Ishmael, the sister of Nebaioth\". Genesis 26:34 gives the name Basemath to Elon's daughter; the text does not explain the difference"}],
+      "description": "Daughter of Ishmael, sister of Nebaioth; wife of Esau",
+      "summary": [
+        "Daughter of Ishmael, sister of Nebaioth (Genesis 28:9).",
+        "Esau took her to wife besides his other wives, when he saw that the daughters of Canaan displeased Isaac (Genesis 28:8-9).",
+        "Genesis 36 calls her Basemath, Ishmael's daughter, Nebaioth's sister. She bore Reuel, whose sons were chiefs in Edom (Genesis 36:3-4, 10, 13, 17)."
+      ]
+    },
 
-    { "key": "3ww9@Gen.22.21", "name": "Uz", "description": "Firstborn of Nahor and Milcah, nephew of Abraham" },
-    { "key": "bbwwz@Gen.22.21", "name": "Buz", "description": "Son of Nahor and Milcah, nephew of Abraham" },
-    { "key": "qemww2eel@Gen.22.21", "name": "Kemuel", "description": "Son of Nahor and Milcah, nephew of Abraham; father of Aram" },
-    { "key": "kkaecaed@Gen.22.22", "name": "Chesed", "description": "Son of Nahor and Milcah, nephew of Abraham" },
-    { "key": "7eazwo@Gen.22.22", "name": "Hazo", "description": "Son of Nahor and Milcah, nephew of Abraham" },
-    { "key": "ppileddaax@Gen.22.22", "name": "Pildash", "description": "Son of Nahor and Milcah, nephew of Abraham" },
-    { "key": "yidelaap@Gen.22.22", "name": "Jidlaph", "description": "Son of Nahor and Milcah, nephew of Abraham" },
-    { "key": "bbetww2eel@Gen.22.22", "name": "Bethuel", "description": "Son of Nahor and Milcah; father of Rebekah and Laban" },
-    { "key": "re2wwmaah@Gen.22.24", "name": "Reumah", "description": "Concubine of Nahor, Abraham's brother; mother of four of his children" },
-    { "key": "6aeba7@Gen.22.24", "name": "Tebah", "description": "Child of Nahor by his concubine Reumah" },
-    { "key": "gga7am@Gen.22.24", "name": "Gaham", "description": "Child of Nahor by his concubine Reumah" },
-    { "key": "tta7ax@Gen.22.24", "name": "Tahash", "description": "Child of Nahor by his concubine Reumah" },
-    { "key": "ma3eakaah@Gen.22.24", "name": "Maacah", "description": "Child of Nahor by his concubine Reumah" },
-    { "key": "laabaan@Gen.24.29", "name": "Laban", "description": "Son of Bethuel, brother of Rebekah; father of Leah and Rachel" },
-    { "key": "mwo2aab@Gen.19.37a", "name": "Moab", "description": "Son of Lot by his elder daughter; father of the Moabites" },
-    { "key": "bbaen--3ammiy@Gen.19.38", "name": "Ben-ammi", "description": "Son of Lot by his younger daughter; father of the Ammonites" },
+    {
+      "key": "3ww9@Gen.22.21",
+      "name": "Uz",
+      "description": "Firstborn of Nahor and Milcah, nephew of Abraham",
+      "summary": [
+        "Firstborn of Nahor, Abraham's brother, and Milcah (Genesis 22:20-21)."
+      ]
+    },
+    {
+      "key": "bbwwz@Gen.22.21",
+      "name": "Buz",
+      "description": "Son of Nahor and Milcah, nephew of Abraham",
+      "summary": [
+        "Son of Nahor, Abraham's brother, and Milcah; brother of Uz (Genesis 22:21).",
+        "Elihu, Job's young friend, was \"the son of Barachel the Buzite\" (Job 32:2)."
+      ]
+    },
+    {
+      "key": "qemww2eel@Gen.22.21",
+      "name": "Kemuel",
+      "description": "Son of Nahor and Milcah, nephew of Abraham; father of Aram",
+      "summary": [
+        "Son of Nahor, Abraham's brother, and Milcah (Genesis 22:21).",
+        "Father of Aram (Genesis 22:21)."
+      ]
+    },
+    {
+      "key": "kkaecaed@Gen.22.22",
+      "name": "Chesed",
+      "description": "Son of Nahor and Milcah, nephew of Abraham",
+      "summary": [
+        "Son of Nahor, Abraham's brother, and Milcah (Genesis 22:22).",
+        "His name is that of the Chaldeans (Kasdim), of whose Ur Abraham came (Genesis 11:28); the text does not join them to him."
+      ]
+    },
+    {
+      "key": "7eazwo@Gen.22.22",
+      "name": "Hazo",
+      "description": "Son of Nahor and Milcah, nephew of Abraham",
+      "summary": [
+        "Son of Nahor, Abraham's brother, and Milcah (Genesis 22:22)."
+      ]
+    },
+    {
+      "key": "ppileddaax@Gen.22.22",
+      "name": "Pildash",
+      "description": "Son of Nahor and Milcah, nephew of Abraham",
+      "summary": [
+        "Son of Nahor, Abraham's brother, and Milcah (Genesis 22:22)."
+      ]
+    },
+    {
+      "key": "yidelaap@Gen.22.22",
+      "name": "Jidlaph",
+      "description": "Son of Nahor and Milcah, nephew of Abraham",
+      "summary": [
+        "Son of Nahor, Abraham's brother, and Milcah (Genesis 22:22)."
+      ]
+    },
+    {
+      "key": "bbetww2eel@Gen.22.22",
+      "name": "Bethuel",
+      "description": "Son of Nahor and Milcah; father of Rebekah and Laban",
+      "summary": [
+        "Youngest of the eight sons of Nahor and Milcah (Genesis 22:22-23).",
+        "Father of Rebekah and of Laban; Rebekah told Abraham's servant she was his daughter (Genesis 22:23; 24:15, 24, 47).",
+        "With Laban he answered the servant, \"The thing comes from Yahweh\", and let Rebekah go to be Isaac's wife (Genesis 24:50-51).",
+        "Called \"Bethuel the Aramean of Paddan-aram\"; Jacob was sent to his house to take a wife from Laban's daughters (Genesis 25:20; 28:2, 5)."
+      ]
+    },
+    {
+      "key": "re2wwmaah@Gen.22.24",
+      "name": "Reumah",
+      "description": "Concubine of Nahor, Abraham's brother; mother of four of his children",
+      "summary": [
+        "Concubine of Nahor, Abraham's brother (Genesis 22:24).",
+        "She bore Tebah, Gaham, Tahash and Maacah (Genesis 22:24)."
+      ]
+    },
+    {
+      "key": "6aeba7@Gen.22.24",
+      "name": "Tebah",
+      "description": "Child of Nahor by his concubine Reumah",
+      "summary": [
+        "Child of Nahor, Abraham's brother, by his concubine Reumah (Genesis 22:24)."
+      ]
+    },
+    {
+      "key": "gga7am@Gen.22.24",
+      "name": "Gaham",
+      "description": "Child of Nahor by his concubine Reumah",
+      "summary": [
+        "Child of Nahor, Abraham's brother, by his concubine Reumah (Genesis 22:24)."
+      ]
+    },
+    {
+      "key": "tta7ax@Gen.22.24",
+      "name": "Tahash",
+      "description": "Child of Nahor by his concubine Reumah",
+      "summary": [
+        "Child of Nahor, Abraham's brother, by his concubine Reumah (Genesis 22:24)."
+      ]
+    },
+    {
+      "key": "ma3eakaah@Gen.22.24",
+      "name": "Maacah",
+      "description": "Child of Nahor by his concubine Reumah",
+      "summary": [
+        "Child of Nahor, Abraham's brother, by his concubine Reumah (Genesis 22:24).",
+        "The text does not say whether this is a son or a daughter."
+      ]
+    },
+    {
+      "key": "laabaan@Gen.24.29",
+      "name": "Laban",
+      "description": "Son of Bethuel, brother of Rebekah; father of Leah and Rachel",
+      "summary": [
+        "Son of Bethuel, brother of Rebekah; called the Aramean (Genesis 24:29; 25:20).",
+        "He ran out to Abraham's servant when he saw the gold given to his sister, and with Bethuel let her go to Isaac (Genesis 24:29-60).",
+        "Jacob fled to him from Esau; he gave Jacob Leah and then Rachel, his daughters, for fourteen years' service, putting Leah in at night in Rachel's place (Genesis 27:43; 29:13-30).",
+        "He gave Zilpah to Leah and Bilhah to Rachel as their maids (Genesis 29:24, 29).",
+        "He changed Jacob's wages ten times, but God made Jacob's flocks increase (Genesis 30:25-43; 31:7).",
+        "When Jacob fled, he pursued him to Gilead, warned by God in a dream not to speak good or bad; Rachel hid his household gods. They made a covenant at the heap, which Laban called Jegar-sahadutha and Jacob Galeed (Genesis 31:19-55)."
+      ]
+    },
+    {
+      "key": "mwo2aab@Gen.19.37a",
+      "name": "Moab",
+      "description": "Son of Lot by his elder daughter; father of the Moabites",
+      "summary": [
+        "Son of Lot by his elder daughter, born after the overthrow of Sodom (Genesis 19:33-37).",
+        "\"He is the father of the Moabites to this day\" (Genesis 19:37)."
+      ]
+    },
+    {
+      "key": "bbaen--3ammiy@Gen.19.38",
+      "name": "Ben-ammi",
+      "description": "Son of Lot by his younger daughter; father of the Ammonites",
+      "summary": [
+        "Son of Lot by his younger daughter (Genesis 19:35-38).",
+        "\"He is the father of the sons of Ammon to this day\" (Genesis 19:38)."
+      ]
+    },
 
-    { "key": "3aadaah@Gen.26.34", "name": "Adah", "names": [{"name": "Basemath", "kind": "also", "note": "Genesis 26:34, \"Basemath the daughter of Elon the Hittite\"; Genesis 36:2 names Elon's daughter Adah, and gives the name Basemath to Ishmael's daughter. The text does not explain the difference"}], "description": "Daughter of Elon the Hittite; wife of Esau, mother of Eliphaz" },
-    { "key": "yehwwdiyt@Gen.26.34", "name": "Judith", "description": "Daughter of Beeri the Hittite; wife of Esau" },
-    { "key": "2aoheaoliybaamaah@Gen.36.2", "name": "Oholibamah", "description": "Daughter of Anah; wife of Esau, mother of Jeush, Jalam and Korah" },
+    {
+      "key": "3aadaah@Gen.26.34",
+      "name": "Adah",
+      "names": [{"name": "Basemath", "kind": "also", "note": "Genesis 26:34, \"Basemath the daughter of Elon the Hittite\"; Genesis 36:2 names Elon's daughter Adah, and gives the name Basemath to Ishmael's daughter. The text does not explain the difference"}],
+      "description": "Daughter of Elon the Hittite; wife of Esau, mother of Eliphaz",
+      "summary": [
+        "Daughter of Elon the Hittite; wife of Esau (Genesis 36:2).",
+        "Genesis 26:34 names Esau's wife the daughter of Elon the Hittite as Basemath; these wives grieved Isaac and Rebekah (26:35).",
+        "She bore Eliphaz, Esau's firstborn, through whom she was grandmother of Teman and of Amalek and their chiefs (Genesis 36:4, 10-12, 15-16)."
+      ]
+    },
+    {
+      "key": "yehwwdiyt@Gen.26.34",
+      "name": "Judith",
+      "description": "Daughter of Beeri the Hittite; wife of Esau",
+      "summary": [
+        "Daughter of Beeri the Hittite, whom Esau took to wife at forty, with Basemath daughter of Elon (Genesis 26:34).",
+        "\"They were a bitterness of spirit to Isaac and Rebekah\" (Genesis 26:35).",
+        "She is not named in the list of Esau's wives in Genesis 36:2-3; the text does not say whether she is one of those named there."
+      ]
+    },
+    {
+      "key": "2aoheaoliybaamaah@Gen.36.2",
+      "name": "Oholibamah",
+      "description": "Daughter of Anah; wife of Esau, mother of Jeush, Jalam and Korah",
+      "summary": [
+        "Daughter of Anah, granddaughter of Zibeon the Hivite; wife of Esau (Genesis 36:2, 14).",
+        "She bore Jeush, Jalam and Korah, chiefs in Edom (Genesis 36:5, 14, 18).",
+        "A chief of Edom bore her name (Genesis 36:41; 1 Chronicles 1:52)."
+      ]
+    },
     {
       "key": "2eaeliypaz@Gen.36.4",
       "name": "Eliphaz",
       "note": "TIPNR gave him a wife it inferred, as mother of his sons other than Amalek; the text does not name their mother, and she is dropped.",
       "description": "Firstborn of Esau, by Adah; father of Teman and Amalek",
+      "summary": [
+        "Firstborn of Esau, by Adah (Genesis 36:4, 15; 1 Chronicles 1:35).",
+        "Father of Teman, Omar, Zepho, Gatam and Kenaz, and of Amalek by his concubine Timna; his sons were chiefs in Edom (Genesis 36:11-12, 15-16; 1 Chronicles 1:36).",
+        "Eliphaz the Temanite, Job's friend, is another (Job 2:11)."
+      ],
       "unlink": [["partner", "a-wife-of-eliphaz@Gen.36.11"]]
     },
-    { "key": "re3ww2eel@Gen.36.4", "name": "Reuel", "description": "Son of Esau by Ishmael's daughter" },
-    { "key": "ye3wwx@Gen.36.5", "name": "Jeush", "description": "Son of Esau by Oholibamah" },
-    { "key": "ya3elaam@Gen.36.5", "name": "Jalam", "description": "Son of Esau by Oholibamah" },
-    { "key": "qora7@Gen.36.5", "name": "Korah", "description": "Son of Esau by Oholibamah" },
+    {
+      "key": "re3ww2eel@Gen.36.4",
+      "name": "Reuel",
+      "description": "Son of Esau by Ishmael's daughter",
+      "summary": [
+        "Son of Esau by Basemath, Ishmael's daughter (Genesis 36:4, 10; 1 Chronicles 1:35).",
+        "Father of Nahath, Zerah, Shammah and Mizzah, chiefs in Edom (Genesis 36:13, 17; 1 Chronicles 1:37)."
+      ]
+    },
+    {
+      "key": "ye3wwx@Gen.36.5",
+      "name": "Jeush",
+      "description": "Son of Esau by Oholibamah",
+      "summary": [
+        "Son of Esau by Oholibamah, born in Canaan (Genesis 36:5, 14; 1 Chronicles 1:35).",
+        "A chief in Edom (Genesis 36:18)."
+      ]
+    },
+    {
+      "key": "ya3elaam@Gen.36.5",
+      "name": "Jalam",
+      "description": "Son of Esau by Oholibamah",
+      "summary": [
+        "Son of Esau by Oholibamah, born in Canaan (Genesis 36:5, 14; 1 Chronicles 1:35).",
+        "A chief in Edom (Genesis 36:18)."
+      ]
+    },
+    {
+      "key": "qora7@Gen.36.5",
+      "name": "Korah",
+      "description": "Son of Esau by Oholibamah",
+      "summary": [
+        "Son of Esau by Oholibamah, born in Canaan (Genesis 36:5, 14; 1 Chronicles 1:35).",
+        "A chief in Edom (Genesis 36:18).",
+        "Korah of Levi who rebelled against Moses is another (Numbers 16:1)."
+      ]
+    },
 
-    { "key": "bbilehaah@Gen.29.29", "name": "Bilhah", "description": "Rachel's maid, given to Jacob; mother of Dan and Naphtali" },
-    { "key": "zileppaah@Gen.29.24", "name": "Zilpah", "description": "Leah's maid, given to Jacob; mother of Gad and Asher" },
-    { "key": "re2wwbeen@Gen.29.32", "name": "Reuben", "description": "Firstborn of Jacob, by Leah; father of the tribe of Reuben" },
-    { "key": "xime3won@Gen.29.33", "name": "Simeon", "description": "Second son of Jacob, by Leah; father of the tribe of Simeon", "unlink": [["partner", "a-wife-of-simeon@Gen.46.10"]] },
-    { "key": "leewiy@Gen.29.34", "name": "Levi", "description": "Third son of Jacob, by Leah; father of the Levites, ancestor of Moses and Aaron" },
-    { "key": "ddaan@Gen.30.6", "name": "Dan", "description": "Fifth son of Jacob, by Bilhah; father of the tribe of Dan" },
-    { "key": "napettaaliy@Gen.30.8", "name": "Naphtali", "description": "Sixth son of Jacob, by Bilhah; father of the tribe of Naphtali" },
-    { "key": "ggaad@Gen.30.11", "name": "Gad", "description": "Seventh son of Jacob, by Zilpah; father of the tribe of Gad" },
-    { "key": "2aaxeer@Gen.30.13", "name": "Asher", "description": "Eighth son of Jacob, by Zilpah; father of the tribe of Asher" },
-    { "key": "yiccaajkaar@Gen.30.18", "name": "Issachar", "description": "Ninth son of Jacob, by Leah; father of the tribe of Issachar" },
-    { "key": "zebwwlun@Gen.30.20", "name": "Zebulun", "description": "Tenth son of Jacob, by Leah; father of the tribe of Zebulun" },
-    { "key": "ddiynaah@Gen.30.21", "name": "Dinah", "description": "Daughter of Jacob and Leah" },
-    { "key": "ywoseep@Gen.30.24", "name": "Joseph", "names": [{"name": "Zaphenath-paneah", "kind": "also", "note": "the name Pharaoh gave him when he set him over Egypt (Genesis 41:45)"}], "description": "Eleventh son of Jacob, Rachel's firstborn; sold into Egypt, where he ruled under Pharaoh" },
-    { "key": "bbineyaamiyn@Gen.35.18", "name": "Benjamin", "names": [{"name": "Ben-oni", "kind": "earlier", "note": "the name Rachel gave him as she died; his father called him Benjamin (Genesis 35:18)"}], "description": "Twelfth son of Jacob, by Rachel, who died bearing him; father of the tribe of Benjamin" },
+    {
+      "key": "bbilehaah@Gen.29.29",
+      "name": "Bilhah",
+      "description": "Rachel's maid, given to Jacob; mother of Dan and Naphtali",
+      "summary": [
+        "Maidservant whom Laban gave to his daughter Rachel (Genesis 29:29).",
+        "Rachel, childless, gave her to Jacob, \"that she may bear on my knees\"; she bore Dan and Naphtali (Genesis 30:3-8; 35:25).",
+        "Reuben lay with her, and Israel heard of it (Genesis 35:22).",
+        "Her sons and grandsons who went down to Egypt were seven souls (Genesis 46:23-25; 1 Chronicles 7:13)."
+      ]
+    },
+    {
+      "key": "zileppaah@Gen.29.24",
+      "name": "Zilpah",
+      "description": "Leah's maid, given to Jacob; mother of Gad and Asher",
+      "summary": [
+        "Maidservant whom Laban gave to his daughter Leah (Genesis 29:24).",
+        "When Leah stopped bearing she gave Zilpah to Jacob as a wife; she bore Gad and Asher (Genesis 30:9-13; 35:26).",
+        "Her sons and grandsons who went down to Egypt were sixteen souls (Genesis 46:16-18)."
+      ]
+    },
+    {
+      "key": "re2wwbeen@Gen.29.32",
+      "name": "Reuben",
+      "description": "Firstborn of Jacob, by Leah; father of the tribe of Reuben",
+      "summary": [
+        "Firstborn of Jacob, by Leah: \"Yahweh has looked on my affliction\" (Genesis 29:32).",
+        "He found mandrakes for his mother (Genesis 30:14).",
+        "He lay with Bilhah, his father's concubine (Genesis 35:22), and so lost the firstborn's place: \"Unstable as water, you shall not excel\" (Genesis 49:3-4; 1 Chronicles 5:1).",
+        "He kept his brothers from killing Joseph, meaning to bring him back, and grieved when he found the pit empty (Genesis 37:21-22, 29-30). In Egypt he offered his two sons as pledge for Benjamin (Genesis 42:22, 37).",
+        "Father of Hanoch, Pallu, Hezron and Carmi; the tribe of Reuben took its land east of the Jordan (Genesis 46:9; Numbers 32:1-33)."
+      ]
+    },
+    {
+      "key": "xime3won@Gen.29.33",
+      "name": "Simeon",
+      "description": "Second son of Jacob, by Leah; father of the tribe of Simeon",
+      "summary": [
+        "Second son of Jacob, by Leah: \"Yahweh has heard that I am hated\" (Genesis 29:33).",
+        "With Levi he killed the men of Shechem for Dinah's sake (Genesis 34:25-30); so Jacob cursed their anger and scattered them in Israel (Genesis 49:5-7).",
+        "Joseph bound him and kept him in Egypt as a pledge until his brothers brought Benjamin (Genesis 42:24, 36; 43:23).",
+        "Father of Jemuel, Jamin, Ohad, Jachin, Zohar and Shaul, the son of a Canaanite woman (Genesis 46:10). The tribe of Simeon had its towns within Judah's land (Joshua 19:1-9)."
+      ],
+      "unlink": [["partner", "a-wife-of-simeon@Gen.46.10"]]
+    },
+    {
+      "key": "leewiy@Gen.29.34",
+      "name": "Levi",
+      "description": "Third son of Jacob, by Leah; father of the Levites, ancestor of Moses and Aaron",
+      "summary": [
+        "Third son of Jacob, by Leah: \"Now my husband will be joined to me\" (Genesis 29:34).",
+        "With Simeon he killed the men of Shechem for Dinah's sake; Jacob cursed their anger and scattered them in Israel (Genesis 34:25-30; 49:5-7).",
+        "Father of Gershon, Kohath and Merari; he lived 137 years (Genesis 46:11; Exodus 6:16).",
+        "Moses and Aaron were of his house (Exodus 2:1; 6:16-20). His sons rallied to Moses at the golden calf (Exodus 32:26-29), and the Levites were taken for Yahweh in place of the firstborn, to serve the tabernacle; they had no inheritance of land but cities to dwell in (Numbers 3:12; 18:20-24; 35:1-8)."
+      ]
+    },
+    {
+      "key": "ddaan@Gen.30.6",
+      "name": "Dan",
+      "description": "Fifth son of Jacob, by Bilhah; father of the tribe of Dan",
+      "summary": [
+        "Fifth son of Jacob, by Bilhah, Rachel's maid: \"God has judged me\" (Genesis 30:6; 35:25).",
+        "Father of Hushim (Genesis 46:23).",
+        "\"Dan shall judge his people as one of the tribes of Israel; Dan shall be a serpent by the way\" (Genesis 49:16-17)."
+      ]
+    },
+    {
+      "key": "napettaaliy@Gen.30.8",
+      "name": "Naphtali",
+      "description": "Sixth son of Jacob, by Bilhah; father of the tribe of Naphtali",
+      "summary": [
+        "Sixth son of Jacob, by Bilhah, Rachel's maid: \"With mighty wrestlings I have wrestled with my sister\" (Genesis 30:8; 35:25).",
+        "Father of Jahzeel, Guni, Jezer and Shillem (Genesis 46:24).",
+        "\"Naphtali is a doe let loose; he gives beautiful words\" (Genesis 49:21). The tribe had its land in Galilee, where Isaiah saw a great light (Isaiah 9:1-2; Matthew 4:13-16)."
+      ]
+    },
+    {
+      "key": "ggaad@Gen.30.11",
+      "name": "Gad",
+      "description": "Seventh son of Jacob, by Zilpah; father of the tribe of Gad",
+      "summary": [
+        "Seventh son of Jacob, by Zilpah, Leah's maid: \"Good fortune has come!\" (Genesis 30:11; 35:26).",
+        "Father of Ziphion, Haggi, Shuni, Ezbon, Eri, Arodi and Areli (Genesis 46:16).",
+        "\"Raiders shall raid Gad, but he shall raid at their heels\" (Genesis 49:19). The tribe of Gad took its land east of the Jordan (Numbers 32:1-33)."
+      ]
+    },
+    {
+      "key": "2aaxeer@Gen.30.13",
+      "name": "Asher",
+      "description": "Eighth son of Jacob, by Zilpah; father of the tribe of Asher",
+      "summary": [
+        "Eighth son of Jacob, by Zilpah, Leah's maid: \"Happy am I!\" (Genesis 30:13; 35:26).",
+        "Father of Imnah, Ishvah, Ishvi, Beriah and their sister Serah (Genesis 46:17).",
+        "\"Asher's food shall be rich, and he shall yield royal delicacies\" (Genesis 49:20). Anna the prophetess was of his tribe (Luke 2:36)."
+      ]
+    },
+    {
+      "key": "yiccaajkaar@Gen.30.18",
+      "name": "Issachar",
+      "description": "Ninth son of Jacob, by Leah; father of the tribe of Issachar",
+      "summary": [
+        "Ninth son of Jacob, the fifth by Leah, born after she gave her maid to Jacob: \"God has given me my wages\" (Genesis 30:17-18).",
+        "Father of Tola, Puvah, Iob and Shimron (Genesis 46:13).",
+        "\"Issachar is a strong donkey\"; he bowed his shoulder to bear (Genesis 49:14-15)."
+      ]
+    },
+    {
+      "key": "zebwwlun@Gen.30.20",
+      "name": "Zebulun",
+      "description": "Tenth son of Jacob, by Leah; father of the tribe of Zebulun",
+      "summary": [
+        "Tenth son of Jacob, the sixth by Leah: \"Now my husband will honour me\" (Genesis 30:20).",
+        "Father of Sered, Elon and Jahleel (Genesis 46:14).",
+        "\"Zebulun shall dwell at the shore of the sea\" (Genesis 49:13)."
+      ]
+    },
+    {
+      "key": "ddiynaah@Gen.30.21",
+      "name": "Dinah",
+      "description": "Daughter of Jacob and Leah",
+      "summary": [
+        "Daughter of Jacob and Leah, born after her six brothers (Genesis 30:21; 46:15).",
+        "Shechem son of Hamor the Hivite took her and humbled her, then sought her in marriage (Genesis 34:1-12).",
+        "Her brothers Simeon and Levi killed the men of the city, having made them circumcise themselves, and took her out of Shechem's house (Genesis 34:13-31).",
+        "She went down with Jacob to Egypt (Genesis 46:15)."
+      ]
+    },
+    {
+      "key": "ywoseep@Gen.30.24",
+      "name": "Joseph",
+      "names": [{"name": "Zaphenath-paneah", "kind": "also", "note": "the name Pharaoh gave him when he set him over Egypt (Genesis 41:45)"}],
+      "description": "Eleventh son of Jacob, Rachel's firstborn; sold into Egypt, where he ruled under Pharaoh",
+      "summary": [
+        "Eleventh son of Jacob, Rachel's firstborn: \"May Yahweh add to me another son\" (Genesis 30:22-24).",
+        "Loved by Israel more than his brothers and given a long-sleeved robe, he dreamed his brothers' sheaves and the sun, moon and stars bowed to him; his brothers hated him and sold him to traders for Egypt (Genesis 37).",
+        "Bought by Potiphar, he refused his master's wife and was put in prison; Yahweh was with him (Genesis 39).",
+        "He interpreted the dreams of the cupbearer and the baker, and then Pharaoh's of the seven good and seven lean years; Pharaoh set him over all Egypt, named him Zaphenath-paneah and gave him Asenath, who bore Manasseh and Ephraim (Genesis 40-41).",
+        "When his brothers came for grain he tested them, then made himself known: \"You meant evil against me, but God meant it for good\" (Genesis 42-45; 50:20). He brought Jacob and his house down to Egypt and settled them in Goshen (Genesis 46-47).",
+        "Jacob adopted his two sons as his own and blessed him above his brothers (Genesis 48; 49:22-26). He died at 110 and made Israel swear to carry his bones up; Moses did, and they were buried at Shechem (Genesis 50:22-26; Exodus 13:19; Joshua 24:32; Hebrews 11:22)."
+      ]
+    },
+    {
+      "key": "bbineyaamiyn@Gen.35.18",
+      "name": "Benjamin",
+      "names": [{"name": "Ben-oni", "kind": "earlier", "note": "the name Rachel gave him as she died; his father called him Benjamin (Genesis 35:18)"}],
+      "description": "Twelfth son of Jacob, by Rachel, who died bearing him; father of the tribe of Benjamin",
+      "summary": [
+        "Twelfth and youngest son of Jacob, Rachel's second son, born on the way to Ephrath. Rachel, dying, called him Ben-oni; his father named him Benjamin (Genesis 35:16-18).",
+        "Jacob would not let him go down to Egypt for fear of harm, until Judah stood surety for him (Genesis 42:4, 36-38; 43:1-15).",
+        "Joseph, his full brother, gave him five times as much as the others, put his cup in his sack, and then wept on his neck (Genesis 43:29-34; 44:1-12; 45:14).",
+        "\"Benjamin is a ravenous wolf\" (Genesis 49:27). His tribe was nearly wiped out after Gibeah (Judges 20-21); Saul and Paul were of it (1 Samuel 9:1-2; Philippians 3:5)."
+      ]
+    },
 
     { "key": "bbat-xww3a@Gen.38.2", "name": "Bath-shua", "description": "Daughter of Shua the Canaanite; wife of Judah, mother of Er, Onan and Shelah" },
-    { "key": "3eer@Gen.38.3", "name": "Er", "description": "Firstborn of Judah, husband of Tamar; he died in Canaan" },
-    { "key": "xeelaah@Gen.38.5", "name": "Shelah", "description": "Third son of Judah by Shua's daughter" },
-    { "key": "zaera7@Gen.38.30", "name": "Zerah", "description": "Son of Judah and Tamar, twin of Perez" },
-    { "key": "7aamwwl@Gen.46.12", "name": "Hamul", "description": "Son of Perez, grandson of Judah; brother of Hezron" },
-    { "key": "7ae9erwon@Gen.46.9", "name": "Hezron", "description": "Son of Reuben, grandson of Jacob" },
+    {
+      "key": "3eer@Gen.38.3",
+      "name": "Er",
+      "description": "Firstborn of Judah, husband of Tamar; he died in Canaan",
+      "summary": [
+        "Firstborn of Judah, by the daughter of Shua the Canaanite (Genesis 38:2-3).",
+        "Judah took Tamar as his wife. \"Er was evil in the sight of Yahweh, and Yahweh put him to death\" (Genesis 38:6-7).",
+        "He died in the land of Canaan (Genesis 46:12; Numbers 26:19; 1 Chronicles 2:3)."
+      ]
+    },
+    {
+      "key": "xeelaah@Gen.38.5",
+      "name": "Shelah",
+      "description": "Third son of Judah by Shua's daughter",
+      "summary": [
+        "Third son of Judah, by the daughter of Shua, born at Chezib (Genesis 38:5).",
+        "Judah held him back from Tamar for fear he would die like his brothers; so Tamar sat by the road (Genesis 38:11, 14, 26).",
+        "Father of the Shelanite clan: Er the father of Lecah, Laadah the father of Mareshah, and the linen-workers of Beth-ashbea (Numbers 26:20; 1 Chronicles 4:21-23)."
+      ]
+    },
+    {
+      "key": "zaera7@Gen.38.30",
+      "name": "Zerah",
+      "description": "Son of Judah and Tamar, twin of Perez",
+      "summary": [
+        "Son of Judah and Tamar, twin of Perez. His hand came out first and the midwife tied a scarlet thread on it, but Perez was born before him (Genesis 38:27-30).",
+        "Father of the Zerahite clan (Numbers 26:20): of Zimri (Zabdi), grandfather of Achan, who took of the devoted things (Joshua 7:1, 17-18), and of Ethan, Heman, Calcol and Dara (1 Chronicles 2:6).",
+        "David's captains Sibbecai and Maharai were Zerahites (1 Chronicles 27:11, 13). Matthew names him in Christ's line beside Perez (Matthew 1:3)."
+      ]
+    },
+    {
+      "key": "7aamwwl@Gen.46.12",
+      "name": "Hamul",
+      "description": "Son of Perez, grandson of Judah; brother of Hezron",
+      "summary": [
+        "Son of Perez, grandson of Judah; brother of Hezron (Genesis 46:12; 1 Chronicles 2:5).",
+        "Father of the Hamulite clan (Numbers 26:21)."
+      ]
+    },
+    {
+      "key": "7ae9erwon@Gen.46.9",
+      "name": "Hezron",
+      "description": "Son of Reuben, grandson of Jacob",
+      "summary": [
+        "Son of Reuben, grandson of Jacob (Genesis 46:9; Exodus 6:14; 1 Chronicles 5:3).",
+        "Father of the Hezronite clan of Reuben (Numbers 26:6). Hezron son of Perez of Judah is another (Genesis 46:12)."
+      ]
+    },
     { "key": "yera7eme2eel@1Sa.27.10", "name": "Jerahmeel", "description": "Firstborn of Hezron, of Judah; father of the Jerahmeelites", "unlink": [["partner", "a-wife-of-jerahmeel@1Ch.2.26"], ["mother", "a-wife-of-hezron@1Ch.2.9"]] },
     { "key": "kkaaleeb@1Ch.2.9", "name": "Caleb", "names": [{"name": "Chelubai", "kind": "spelling", "note": "1 Chronicles 2:9 names Hezron's sons Jerahmeel, Ram and Chelubai; 2:18 goes on with \"Caleb the son of Hezron\""}, {"name": "Carmi", "kind": "perhaps", "note": "1 Chronicles 4:1 lists Perez, Hezron, Carmi, Hur and Shobal, a line of descent in which Carmi stands where chapter 2 has Caleb, the father of Hur (2:19). Elsewhere Carmi is the father of Achan (Joshua 7:1)"}], "description": "Son of Hezron, brother of Ram; also called Chelubai", "note": "TIPNR gave him a mother it inferred, who is dropped, and made him the father of the sons of Jahdai (1 Chronicles 2:47), whom the verse does not join to him; those links are marked uncertain.", "unlink": [["mother", "a-wife-of-hezron@1Ch.2.9"], ["child", "raegaem@1Ch.2.47"], ["child", "ywotaam@1Ch.2.47"], ["child", "ggeeyxaan@1Ch.2.47"], ["child", "ppaelae6@1Ch.2.47"], ["child", "3eeypaah@1Ch.2.47"], ["child", "xa3ap@1Ch.2.47"]], "link": [["child", "raegaem@1Ch.2.47", "?"], ["child", "ywotaam@1Ch.2.47", "?"], ["child", "ggeeyxaan@1Ch.2.47", "?"], ["child", "ppaelae6@1Ch.2.47", "?"], ["child", "3eeypaah@1Ch.2.47", "?"], ["child", "xa3ap@1Ch.2.47", "?"]] },
     { "key": "cegwwb@1Ch.2.21", "name": "Segub", "description": "Son of Hezron by the daughter of Machir; father of Jair" },
@@ -1440,7 +2654,17 @@
       ]
     },
     { "key": "ggeeraa2@1Ch.8.7", "name": "Gera", "names": [], "description": "Benjamite, of the sons of Ehud who were heads of houses at Geba", "unlink": [["father", "2eehwwd@Jdg.3.15"]], "link": [["father", "2eehwwd@Jdg.3.15", "?"]] },
-    { "key": "ggeerexwon@Gen.46.11", "name": "Gershon", "names": [{"name": "Gershom", "kind": "spelling", "note": "in Chronicles (1 Chronicles 6:16-17; 15:7); Gershon in Genesis 46:11 and Numbers 3:17. Moses' son Gershom is another (Exodus 2:22)"}], "description": "Eldest son of Levi; his clan carried the curtains and coverings of the tabernacle" },
+    {
+      "key": "ggeerexwon@Gen.46.11",
+      "name": "Gershon",
+      "names": [{"name": "Gershom", "kind": "spelling", "note": "in Chronicles (1 Chronicles 6:16-17; 15:7); Gershon in Genesis 46:11 and Numbers 3:17. Moses' son Gershom is another (Exodus 2:22)"}],
+      "description": "Eldest son of Levi; his clan carried the curtains and coverings of the tabernacle",
+      "summary": [
+        "First-named son of Levi; went down with Jacob to Egypt (Genesis 46:11; Exodus 6:16).",
+        "Father of Libni and Shimei (Exodus 6:17; Numbers 3:18).",
+        "The Gershonite clans camped behind the tabernacle on the west and carried its curtains, the tent, its coverings, the screen for the door and the hangings of the court, under Ithamar (Numbers 3:21-26; 4:22-28)."
+      ]
+    },
     {
       "key": "headad@Gen.36.39",
       "name": "Hadad",
@@ -2331,8 +3555,26 @@
     { "key": "axeim@Mat.1.14", "name": "Achim", "description": "Son of Zadok and father of Eliud, in Matthew's line from Zerubbabel to Joseph" },
     { "key": "elioud@Mat.1.14", "name": "Eliud", "description": "Son of Achim and father of Eleazar, in Matthew's line from Zerubbabel to Joseph" },
     { "key": "eleazar@Mat.1.15", "name": "Eleazar", "description": "Son of Eliud and father of Matthan, in Matthew's line from Zerubbabel to Joseph" },
-    { "key": "qehaat@Gen.46.11", "name": "Kohath", "description": "Second son of Levi, grandfather of Moses and Aaron; his clan carried the holy things" },
-    { "key": "meraariy@Gen.46.11", "name": "Merari", "description": "Third son of Levi; his clan carried the frames and pillars of the tabernacle" },
+    {
+      "key": "qehaat@Gen.46.11",
+      "name": "Kohath",
+      "description": "Second son of Levi, grandfather of Moses and Aaron; his clan carried the holy things",
+      "summary": [
+        "Second son of Levi; went down with Jacob to Egypt (Genesis 46:11; Exodus 6:16).",
+        "Father of Amram, Izhar, Hebron and Uzziel; Amram was the father of Aaron, Moses and Miriam (Exodus 6:18-20). He lived 133 years (Exodus 6:18).",
+        "The Kohathite clans camped on the south side of the tabernacle and carried the ark, the table, the lampstand and the altars, once the priests had covered them; they were not to touch the holy things or die (Numbers 3:27-31; 4:1-20)."
+      ]
+    },
+    {
+      "key": "meraariy@Gen.46.11",
+      "name": "Merari",
+      "description": "Third son of Levi; his clan carried the frames and pillars of the tabernacle",
+      "summary": [
+        "Third son of Levi; went down with Jacob to Egypt (Genesis 46:11; Exodus 6:16).",
+        "Father of Mahli and Mushi (Exodus 6:19; Numbers 3:20).",
+        "The Merarite clans camped on the north side of the tabernacle and carried its frames, bars, pillars and bases, under Ithamar (Numbers 3:33-37; 4:29-33)."
+      ]
+    },
     { "key": "3ameraam@Exo.6.18", "name": "Amram", "description": "Son of Kohath, grandson of Levi; husband of Jochebed, father of Aaron, Moses and Miriam" },
     { "key": "yi9ehaar@Exo.6.18", "name": "Izhar", "description": "Son of Kohath, uncle of Moses and Aaron; father of Korah" },
     { "key": "7aeberwon@Exo.6.18", "name": "Hebron", "description": "Son of Kohath, uncle of Moses and Aaron" },
@@ -2444,7 +3686,18 @@
         "The spirit of Yahweh came upon him and he judged Israel. He delivered them from Cushan-rishathaim king of Aram-naharaim, and the land had rest forty years (Judges 3:9-11)."
       ]
     },
-    { "key": "ggeeraa2@Gen.46.21", "name": "Gera", "note": "TIPNR made Ehud the judge his son. Ehud is 'the son of Gera, the Benjamite' (Judges 3:15) generations after Benjamin's sons went down to Egypt; Gera is his clan. The link is removed here, and Ehud's to him marked as to an ancestor.", "description": "Son of Benjamin; the clan of Ehud the judge", "unlink": [["child", "2eehwwd@Jdg.3.15"]] },
+    {
+      "key": "ggeeraa2@Gen.46.21",
+      "name": "Gera",
+      "note": "TIPNR made Ehud the judge his son. Ehud is 'the son of Gera, the Benjamite' (Judges 3:15) generations after Benjamin's sons went down to Egypt; Gera is his clan. The link is removed here, and Ehud's to him marked as to an ancestor.",
+      "description": "Son of Benjamin; the clan of Ehud the judge",
+      "summary": [
+        "Son of Benjamin, who went down with Jacob to Egypt (Genesis 46:21).",
+        "Ehud the judge, who killed Eglon, was \"the son of Gera, a Benjaminite\" (Judges 3:15).",
+        "1 Chronicles 8:3-7 names a Gera among the sons of Bela, Benjamin's firstborn; this record joins them, and the text does not say whether they are one man."
+      ],
+      "unlink": [["child", "2eehwwd@Jdg.3.15"]]
+    },
     {
       "key": "2eehwwd@Jdg.3.15",
       "name": "Ehud",
@@ -3089,7 +4342,17 @@
         "Of Cana in Galilee; he was by the Sea of Tiberias when Jesus appeared to the disciples (John 21:2)."
       ]
     },
-    { "key": "naaziyr@Num.6.2", "name": "Nazirites", "description": "Those separated to Yahweh by a vow, who drank no wine and let no razor touch their head" },
+    {
+      "key": "naaziyr@Num.6.2",
+      "name": "Nazirites",
+      "description": "Those separated to Yahweh by a vow, who drank no wine and let no razor touch their head",
+      "summary": [
+        "Those, man or woman, who made the vow of a Nazirite to separate themselves to Yahweh (Numbers 6:2).",
+        "For the days of the vow they drank no wine nor anything from the vine, let no razor touch their head, and went near no dead body; at the end they shaved their consecrated head at the tent of meeting and offered sacrifices (Numbers 6:3-21).",
+        "Samson was a Nazirite to God from the womb (Judges 13:5, 7; 16:17). Amos charges Israel with making the Nazirites drink wine (Amos 2:11-12).",
+        "Joseph is called \"the one separated (nazir) from his brothers\" (Genesis 49:26; Deuteronomy 33:16), and the untrimmed vine of the sabbath and jubilee years is called by the same word (Leviticus 25:5, 11)."
+      ]
+    },
     { "key": "nhreus@Rom.16.15", "name": "Nereus", "description": "Greeted by Paul at Rome, with his sister" },
     { "key": "nerwn@Php.4.22", "name": "Nero", "description": "Caesar, of whose household saints greeted the Philippians" },
     { "key": "nikanwr@Act.6.5", "name": "Nicanor", "description": "One of the seven chosen to serve the tables" },
