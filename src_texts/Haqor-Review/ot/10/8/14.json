@@ -1,6 +1,63 @@
 {
   "book": 10,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And turned around",
+        "position": 0
+      },
+      {
+        "gloss": "the king",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "his face",
+        "position": 3
+      },
+      {
+        "gloss": "and he blessed",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "all",
+        "position": 6
+      },
+      {
+        "gloss": "the assembly of",
+        "position": 7
+      },
+      {
+        "gloss": "Israel",
+        "position": 8
+      },
+      {
+        "gloss": "Now all of",
+        "position": 9
+      },
+      {
+        "gloss": "the assembly of",
+        "position": 10
+      },
+      {
+        "gloss": "Israel",
+        "position": 11
+      },
+      {
+        "gloss": "was standing",
+        "position": 12
+      }
+    ],
+    "translation": "[And|0] [the king|1] [turned|0] {([object|2])} [his face|3] [around|0], [and he blessed|4] {([object|5])} [all|6] [the assembly of|7] [Israel|8]. [Now all of|9] [the assembly of|10] [Israel|11] [was standing|12]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "sbb",
           "word": 1
         },
-        "gloss": "and he turned",
+        "gloss": "And turned around",
         "language": "he",
         "lemma": "סָבַב",
         "morph": "HC/Vhw3ms",
@@ -42,7 +99,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +115,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "face his",
+        "gloss": "his face",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HNcbpc/Sp3ms",
@@ -90,7 +147,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +211,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "and all",
+        "gloss": "Now all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/Ncmsc",

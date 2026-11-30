@@ -1,6 +1,63 @@
 {
   "book": 10,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he made",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "a house of",
+        "position": 2
+      },
+      {
+        "gloss": "high places",
+        "position": 3
+      },
+      {
+        "gloss": "And he made",
+        "position": 4
+      },
+      {
+        "gloss": "priests",
+        "position": 5
+      },
+      {
+        "gloss": "from all ranks of",
+        "position": 6
+      },
+      {
+        "gloss": "the people",
+        "position": 7
+      },
+      {
+        "gloss": "who",
+        "position": 8
+      },
+      {
+        "gloss": "not",
+        "position": 9
+      },
+      {
+        "gloss": "were",
+        "position": 10
+      },
+      {
+        "gloss": "from the sons of",
+        "position": 11
+      },
+      {
+        "gloss": "Levi",
+        "position": 12
+      }
+    ],
+    "translation": "[And he made|0] {([object|1])} [a house of|2] [high places|3]. [And he made|4] [priests|5] [from all ranks of|6] [the people|7], [who|8] [were|10] [not|9] [from the sons of|11] [Levi|12]."
+  },
   "source": "ot",
   "verse": 31,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and he made",
+        "gloss": "And he made",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqw3ms",
@@ -26,7 +83,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +131,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and he appointed",
+        "gloss": "And he made",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqw3ms",
@@ -106,7 +163,7 @@
           "existing": "q9h",
           "word": 1
         },
-        "gloss": "from the ends of",
+        "gloss": "from all ranks of",
         "language": "he",
         "lemma": "קָצָה",
         "morph": "HR/Ncbpc",
@@ -170,7 +227,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "they were",
+        "gloss": "were",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3cp",
@@ -186,7 +243,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "from the descendants of",
+        "gloss": "from the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HR/Ncmpc",

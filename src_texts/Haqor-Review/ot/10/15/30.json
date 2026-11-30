@@ -1,6 +1,75 @@
 {
   "book": 10,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "because of",
+        "position": 0
+      },
+      {
+        "gloss": "the sins of",
+        "position": 1
+      },
+      {
+        "gloss": "Jeroboam",
+        "position": 2
+      },
+      {
+        "gloss": "that",
+        "position": 3
+      },
+      {
+        "gloss": "he sinned",
+        "position": 4
+      },
+      {
+        "gloss": "and that",
+        "position": 5
+      },
+      {
+        "gloss": "he caused to sin",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "Israel",
+        "position": 8
+      },
+      {
+        "gloss": "by his provocation",
+        "position": 9
+      },
+      {
+        "gloss": "by which",
+        "position": 10
+      },
+      {
+        "gloss": "he provoked",
+        "position": 11
+      },
+      {
+        "gloss": "object",
+        "position": 12
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 13
+      },
+      {
+        "gloss": "the God of",
+        "position": 14
+      },
+      {
+        "gloss": "Israel",
+        "position": 15
+      }
+    ],
+    "translation": "[because of|0] [the sins of|1] [Jeroboam|2] [that|3] [he sinned|4] [and that|5] [he caused|6] {([object|7])} [Israel|8] [to sin|6], [by his provocation|9] {[by|10]} [which|10] [he provoked|11] {([object|12])} [Yahweh|13], [the God of|14] [Israel|15]."
+  },
   "source": "ot",
   "verse": 30,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "because of",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -60,7 +129,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -92,7 +161,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "and which",
+        "gloss": "and that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HC/Tr",
@@ -124,7 +193,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -156,7 +225,7 @@
           "existing": "k3s",
           "word": 1
         },
-        "gloss": "by provocation his",
+        "gloss": "by his provocation",
         "language": "he",
         "lemma": "כַּעַס",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -172,7 +241,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "by which",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -188,7 +257,7 @@
           "existing": "k3s",
           "word": 0
         },
-        "gloss": "he provoked to anger",
+        "gloss": "he provoked",
         "language": "he",
         "lemma": "כָּעַס",
         "morph": "HVhp3ms",
@@ -204,7 +273,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",

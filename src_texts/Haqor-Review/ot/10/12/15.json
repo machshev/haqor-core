@@ -1,6 +1,107 @@
 {
   "book": 10,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And not",
+        "position": 0
+      },
+      {
+        "gloss": "did listen",
+        "position": 1
+      },
+      {
+        "gloss": "the king",
+        "position": 2
+      },
+      {
+        "gloss": "to",
+        "position": 3
+      },
+      {
+        "gloss": "the people",
+        "position": 4
+      },
+      {
+        "gloss": "for",
+        "position": 5
+      },
+      {
+        "gloss": "was",
+        "position": 6
+      },
+      {
+        "gloss": "this turn of events",
+        "position": 7
+      },
+      {
+        "gloss": "from",
+        "position": 8
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 9
+      },
+      {
+        "gloss": "so that",
+        "position": 10
+      },
+      {
+        "gloss": "he might fulfill",
+        "position": 11
+      },
+      {
+        "gloss": "object",
+        "position": 12
+      },
+      {
+        "gloss": "his word",
+        "position": 13
+      },
+      {
+        "gloss": "which",
+        "position": 14
+      },
+      {
+        "gloss": "had spoken",
+        "position": 15
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 16
+      },
+      {
+        "gloss": "by the hand of",
+        "position": 17
+      },
+      {
+        "gloss": "Ahijah",
+        "position": 18
+      },
+      {
+        "gloss": "the Shilonite",
+        "position": 19
+      },
+      {
+        "gloss": "to",
+        "position": 20
+      },
+      {
+        "gloss": "Jeroboam",
+        "position": 21
+      },
+      {
+        "gloss": "the son of",
+        "position": 22
+      },
+      {
+        "gloss": "Nebat",
+        "position": 23
+      }
+    ],
+    "translation": "[And|0] [the king|2] [did|1] [not|0] [listen|1] [to|3] [the people|4], [for|5] [this turn of events|7] [was|6] [from|8] [Yahweh|9], [so that|10] [he might fulfill|11] {([object|12])} [his word|13], [which|14] [Yahweh|16] [had spoken|15] [by the hand of|17] [Ahijah|18] [the Shilonite|19] [to|20] [Jeroboam|21], [the son of|22] [Nebat|23]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +111,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "And not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -26,7 +127,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "he listened",
+        "gloss": "did listen",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HVqp3ms",
@@ -106,7 +207,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it was",
+        "gloss": "was",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3fs",
@@ -122,7 +223,7 @@
           "existing": "sbb",
           "word": 3
         },
-        "gloss": "a turn",
+        "gloss": "this turn of events",
         "language": "he",
         "lemma": "סִבָּה",
         "morph": "HNcfsa",
@@ -138,7 +239,7 @@
           "existing": "3mm",
           "word": 2
         },
-        "gloss": "from with",
+        "gloss": "from",
         "language": "he",
         "lemma": "מֵעִם",
         "morph": "HR/R",
@@ -170,7 +271,7 @@
           "existing": "3nh",
           "word": 2
         },
-        "gloss": "so as",
+        "gloss": "so that",
         "language": "he",
         "lemma": "מַעַן",
         "morph": "HR",
@@ -186,7 +287,7 @@
           "existing": "qwm",
           "word": 0
         },
-        "gloss": "to establish",
+        "gloss": "he might fulfill",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HVhc",
@@ -202,7 +303,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -218,7 +319,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "word his",
+        "gloss": "his word",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmsc/Sp3ms",
@@ -250,7 +351,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "he had spoken",
+        "gloss": "had spoken",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpp3ms",
@@ -316,7 +417,7 @@
           },
           "word": 9
         },
-        "gloss": "Shilonite",
+        "gloss": "the Shilonite",
         "language": "he",
         "lemma": "שִׁילֹנִי",
         "morph": "HTd/Ngmsa",

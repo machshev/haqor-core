@@ -1,6 +1,47 @@
 {
   "book": 10,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he set",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "one",
+        "position": 2
+      },
+      {
+        "gloss": "in Beth",
+        "position": 3
+      },
+      {
+        "gloss": "el",
+        "position": 4
+      },
+      {
+        "gloss": "and",
+        "position": 5
+      },
+      {
+        "gloss": "one",
+        "position": 6
+      },
+      {
+        "gloss": "he put",
+        "position": 7
+      },
+      {
+        "gloss": "in Dan",
+        "position": 8
+      }
+    ],
+    "translation": "[And he set|0] {([object|1])} [one|2] [in Beth|3][el|4], [and|5] [he put|7] [one|6] [in Dan|8]."
+  },
   "source": "ot",
   "verse": 29,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "cwm",
           "word": 0
         },
-        "gloss": "and he set",
+        "gloss": "And he set",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HC/Vqw3ms",
@@ -26,7 +67,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +83,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "the one calf",
+        "gloss": "one",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HTd/Acmsa",
@@ -58,7 +99,7 @@
           "existing": "bbeeyt-2eel",
           "word": 0
         },
-        "gloss": "in Beth-",
+        "gloss": "in Beth",
         "language": "he",
         "lemma": "בֵּית אֵל",
         "morph": "HR/Np",
@@ -74,7 +115,7 @@
           "existing": "bbeeyt-2eel",
           "word": 0
         },
-        "gloss": "-el",
+        "gloss": "el",
         "language": "he",
         "lemma": "בֵּית אֵל",
         "morph": "HNp",
@@ -90,7 +131,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -106,7 +147,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "the one calf",
+        "gloss": "one",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HTd/Acmsa",

@@ -1,6 +1,79 @@
 {
   "book": 10,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And also",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "Maacah",
+        "position": 2
+      },
+      {
+        "gloss": "his mother",
+        "position": 3
+      },
+      {
+        "gloss": "he removed her",
+        "position": 4
+      },
+      {
+        "gloss": "from being queen mother",
+        "position": 5
+      },
+      {
+        "gloss": "because",
+        "position": 6
+      },
+      {
+        "gloss": "she had made",
+        "position": 7
+      },
+      {
+        "gloss": "a repulsive image",
+        "position": 8
+      },
+      {
+        "gloss": "for Asherah",
+        "position": 9
+      },
+      {
+        "gloss": "And cut down",
+        "position": 10
+      },
+      {
+        "gloss": "Asa",
+        "position": 11
+      },
+      {
+        "gloss": "object",
+        "position": 12
+      },
+      {
+        "gloss": "her repulsive image",
+        "position": 13
+      },
+      {
+        "gloss": "and he burned it",
+        "position": 14
+      },
+      {
+        "gloss": "in the wadi of",
+        "position": 15
+      },
+      {
+        "gloss": "Kidron",
+        "position": 16
+      }
+    ],
+    "translation": "[And also|0] {([object|1])} [Maacah|2] [his mother|3], [he removed her|4] [from|5] {[being|5]} [queen mother|5] [because|6] [she had made|7] [a repulsive image|8] [for Asherah|9]. [And|10] [Asa|11] [cut down|10] {([object|12])} [her repulsive image|13], [and he burned|14] {[it|14]} [in the wadi of|15] [Kidron|16]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "gmm",
           "word": 0
         },
-        "gloss": "and also",
+        "gloss": "And also",
         "language": "he",
         "lemma": "גַּם",
         "morph": "HC/Ta",
@@ -26,7 +99,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -59,7 +132,7 @@
           "existing": "2mm",
           "word": 1
         },
-        "gloss": "mother his",
+        "gloss": "his mother",
         "language": "he",
         "lemma": "אֵם",
         "morph": "HNcfsc/Sp3ms",
@@ -75,7 +148,7 @@
           "existing": "swr",
           "word": 0
         },
-        "gloss": "and he removed her",
+        "gloss": "he removed her",
         "language": "he",
         "lemma": "סוּר",
         "morph": "HC/Vhw3ms/Sp3fs",
@@ -91,7 +164,7 @@
           "existing": "gbr",
           "word": 6
         },
-        "gloss": "from queen-mother",
+        "gloss": "from being queen mother",
         "language": "he",
         "lemma": "גְּבִירָה",
         "morph": "HR/Ncfsa",
@@ -107,7 +180,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "because",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -139,7 +212,7 @@
           "existing": "pl9",
           "word": 1
         },
-        "gloss": "an abominable image",
+        "gloss": "a repulsive image",
         "language": "he",
         "lemma": "מִפְלֶצֶת",
         "morph": "HNcfsa",
@@ -155,7 +228,7 @@
           "existing": "2xr",
           "word": 8
         },
-        "gloss": "to Asherah pole",
+        "gloss": "for Asherah",
         "language": "he",
         "lemma": "אֲשֵׁרָה",
         "morph": "HRd/Np",
@@ -171,7 +244,7 @@
           "existing": "krt",
           "word": 0
         },
-        "gloss": "and he cut down",
+        "gloss": "And cut down",
         "language": "he",
         "lemma": "כָּרַת",
         "morph": "HC/Vqw3ms",
@@ -206,7 +279,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -222,7 +295,7 @@
           "existing": "pl9",
           "word": 1
         },
-        "gloss": "abominable image her",
+        "gloss": "her repulsive image",
         "language": "he",
         "lemma": "מִפְלֶצֶת",
         "morph": "HNcfsc/Sp3fs",

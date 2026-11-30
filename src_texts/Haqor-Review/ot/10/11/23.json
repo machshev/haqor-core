@@ -1,6 +1,71 @@
 {
   "book": 10,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And raised up",
+        "position": 0
+      },
+      {
+        "gloss": "God",
+        "position": 1
+      },
+      {
+        "gloss": "against him",
+        "position": 2
+      },
+      {
+        "gloss": "an adversary",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "Rezon",
+        "position": 5
+      },
+      {
+        "gloss": "the son of",
+        "position": 6
+      },
+      {
+        "gloss": "Eliada",
+        "position": 7
+      },
+      {
+        "gloss": "who",
+        "position": 8
+      },
+      {
+        "gloss": "had fled",
+        "position": 9
+      },
+      {
+        "gloss": "from",
+        "position": 10
+      },
+      {
+        "gloss": "Hadadezer",
+        "position": 11
+      },
+      {
+        "gloss": "the king of",
+        "position": 12
+      },
+      {
+        "gloss": "Zobah",
+        "position": 13
+      },
+      {
+        "gloss": "his master",
+        "position": 14
+      }
+    ],
+    "translation": "[And|0] [God|1] [raised up|0] [an adversary|3] [against him|2], {([object|4])} [Rezon|5], [the son of|6] [Eliada|7], [who|8] [had fled|9] [from|10] [Hadadezer|11], [the king of|12] [Zobah|13], [his master|14]."
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "qwm",
           "word": 0
         },
-        "gloss": "and he raised up",
+        "gloss": "And raised up",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HC/Vhw3ms",
@@ -42,7 +107,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to him",
+        "gloss": "against him",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -74,7 +139,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -156,7 +221,7 @@
           "existing": "br7",
           "word": 0
         },
-        "gloss": "he had fled",
+        "gloss": "had fled",
         "language": "he",
         "lemma": "בָּרַח",
         "morph": "HVqp3ms",
@@ -172,7 +237,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "from with",
+        "gloss": "from",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR/R",
@@ -237,7 +302,7 @@
           "existing": "2dn",
           "word": 0
         },
-        "gloss": "master his",
+        "gloss": "his master",
         "language": "he",
         "lemma": "אָדוֹן",
         "morph": "HNcmpc/Sp3ms",

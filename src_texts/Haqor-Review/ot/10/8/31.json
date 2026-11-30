@@ -1,6 +1,71 @@
 {
   "book": 10,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "object",
+        "position": 0
+      },
+      {
+        "gloss": "When",
+        "position": 1
+      },
+      {
+        "gloss": "sins",
+        "position": 2
+      },
+      {
+        "gloss": "a man",
+        "position": 3
+      },
+      {
+        "gloss": "against his neighbor",
+        "position": 4
+      },
+      {
+        "gloss": "and one imposes",
+        "position": 5
+      },
+      {
+        "gloss": "on him",
+        "position": 6
+      },
+      {
+        "gloss": "an oath",
+        "position": 7
+      },
+      {
+        "gloss": "to make him swear",
+        "position": 8
+      },
+      {
+        "gloss": "and he comes",
+        "position": 9
+      },
+      {
+        "gloss": "under oath",
+        "position": 10
+      },
+      {
+        "gloss": "before",
+        "position": 11
+      },
+      {
+        "gloss": "your altar",
+        "position": 12
+      },
+      {
+        "gloss": "in house",
+        "position": 13
+      },
+      {
+        "gloss": "this",
+        "position": 14
+      }
+    ],
+    "translation": "{([object|0])} [When|1] [a man|3] [sins|2] [against his neighbor|4], [and one imposes|5] [an oath|7] [on him|6] [to make him swear|8], [and he comes|9] [under oath|10] [before|11] [your altar|12] [in|13] [this|14] [house|13],"
+  },
   "source": "ot",
   "verse": 31,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -26,7 +91,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that which",
+        "gloss": "When",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -42,7 +107,7 @@
           "existing": "762",
           "word": 1
         },
-        "gloss": "he will sin",
+        "gloss": "sins",
         "language": "he",
         "lemma": "חָטָא",
         "morph": "HVqi3ms",
@@ -58,7 +123,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "anyone",
+        "gloss": "a man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -74,7 +139,7 @@
           "existing": "r3h",
           "word": 1
         },
-        "gloss": "to neighbor his",
+        "gloss": "against his neighbor",
         "language": "he",
         "lemma": "רֵעַ",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -90,7 +155,7 @@
           "existing": "nx2",
           "word": 3
         },
-        "gloss": "and he will impose",
+        "gloss": "and one imposes",
         "language": "he",
         "lemma": "נָשָׁא",
         "morph": "HC/Vqq3ms",
@@ -138,7 +203,7 @@
           "existing": "2lh",
           "word": 6
         },
-        "gloss": "to put under an oath him",
+        "gloss": "to make him swear",
         "language": "he",
         "lemma": "אָלָה",
         "morph": "HR/Vhc/Sp3ms",
@@ -154,7 +219,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he will come",
+        "gloss": "and he comes",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqq3ms",
@@ -170,7 +235,7 @@
           "existing": "2lh",
           "word": 5
         },
-        "gloss": "he will swear an oath",
+        "gloss": "under oath",
         "language": "he",
         "lemma": "אָלָה",
         "morph": "HNcfsa",
@@ -202,7 +267,7 @@
           "existing": "zb7",
           "word": 0
         },
-        "gloss": "altar your",
+        "gloss": "your altar",
         "language": "he",
         "lemma": "מִזְבֵּחַ",
         "morph": "HNcmsc/Sp2ms",
@@ -218,7 +283,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "in the house",
+        "gloss": "in house",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HRd/Ncmsa",

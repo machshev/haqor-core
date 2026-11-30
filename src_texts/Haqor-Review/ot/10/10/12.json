@@ -1,6 +1,103 @@
 {
   "book": 10,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And made",
+        "position": 0
+      },
+      {
+        "gloss": "the king",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the wood of",
+        "position": 3
+      },
+      {
+        "gloss": "almug",
+        "position": 4
+      },
+      {
+        "gloss": "a support",
+        "position": 5
+      },
+      {
+        "gloss": "for the house of",
+        "position": 6
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 7
+      },
+      {
+        "gloss": "and for the house",
+        "position": 8
+      },
+      {
+        "gloss": "of the king",
+        "position": 9
+      },
+      {
+        "gloss": "and harps",
+        "position": 10
+      },
+      {
+        "gloss": "and lyres",
+        "position": 11
+      },
+      {
+        "gloss": "for the singers",
+        "position": 12
+      },
+      {
+        "gloss": "not",
+        "position": 13
+      },
+      {
+        "gloss": "had come",
+        "position": 14
+      },
+      {
+        "gloss": "Such",
+        "position": 15
+      },
+      {
+        "gloss": "wood of",
+        "position": 16
+      },
+      {
+        "gloss": "almug",
+        "position": 17
+      },
+      {
+        "gloss": "not",
+        "position": 18
+      },
+      {
+        "gloss": "and has been seen",
+        "position": 19
+      },
+      {
+        "gloss": "to",
+        "position": 20
+      },
+      {
+        "gloss": "day",
+        "position": 21
+      },
+      {
+        "gloss": "this",
+        "position": 22
+      }
+    ],
+    "translation": "[And|0] [the king|1] [made|0] {([object|2])} [the wood of|3] [almug|4] [a support|5] [for the house of|6] [Yahweh|7] [and for the house|8] [of the king|9] [and harps|10] [and lyres|11] [for the singers|12]. [Such|15] [wood of|16] [almug|17] [had|14] [not|13] [come|14] [and has|19] [not|18] [been seen|19] [to|20] [this|22] [day|21].)"
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and he made",
+        "gloss": "And made",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqw3ms",
@@ -42,7 +139,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -76,7 +173,7 @@
           },
           "word": 0
         },
-        "gloss": "the almug",
+        "gloss": "almug",
         "language": "he",
         "lemma": "אַלְמֻגִּים",
         "morph": "HTd/Ncmpa",
@@ -93,7 +190,7 @@
           "existing": "s3d",
           "word": 1
         },
-        "gloss": "supports",
+        "gloss": "a support",
         "language": "he",
         "lemma": "מִסְעָד",
         "morph": "HNcmsa",
@@ -141,7 +238,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "and for the house of",
+        "gloss": "and for the house",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HC/R/Ncmsc",
@@ -157,7 +254,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king",
+        "gloss": "of the king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -237,7 +334,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "it has come",
+        "gloss": "had come",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqp3ms",
@@ -253,7 +350,7 @@
           "existing": "kwn",
           "word": 0
         },
-        "gloss": "thus",
+        "gloss": "Such",
         "language": "he",
         "lemma": "כֵּן",
         "morph": "HD",
@@ -304,7 +401,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -320,7 +417,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "it has been seen",
+        "gloss": "and has been seen",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HVNp3ms",
@@ -336,7 +433,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "until",
+        "gloss": "to",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -352,7 +449,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "the day",
+        "gloss": "day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmsa",

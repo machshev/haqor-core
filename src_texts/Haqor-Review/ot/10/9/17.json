@@ -1,6 +1,43 @@
 {
   "book": 10,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And built",
+        "position": 0
+      },
+      {
+        "gloss": "Solomon",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "Gezer",
+        "position": 3
+      },
+      {
+        "gloss": "and",
+        "position": 4
+      },
+      {
+        "gloss": "Beth",
+        "position": 5
+      },
+      {
+        "gloss": "horon",
+        "position": 6
+      },
+      {
+        "gloss": "Lower",
+        "position": 7
+      }
+    ],
+    "translation": "[And|0] [Solomon|1] [built|0] {([object|2])} [Gezer|3] [and|4] [Lower|7] [Beth|5]-[horon|6]"
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "bnh",
           "word": 2
         },
-        "gloss": "and he rebuilt",
+        "gloss": "And built",
         "language": "he",
         "lemma": "בָּנָה",
         "morph": "HC/Vqw3ms",
@@ -42,7 +79,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +111,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -106,7 +143,7 @@
           "existing": "bbeeyt-7woron",
           "word": 0
         },
-        "gloss": "Horon",
+        "gloss": "horon",
         "language": "he",
         "lemma": "בֵּית חוֹרֹן",
         "morph": "HNp",
@@ -122,7 +159,7 @@
           "existing": "t7t",
           "word": 2
         },
-        "gloss": "lower",
+        "gloss": "Lower",
         "language": "he",
         "lemma": "תַּחְתּוֹן",
         "morph": "HAamsa",

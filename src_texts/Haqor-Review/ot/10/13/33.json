@@ -1,6 +1,95 @@
 {
   "book": 10,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "After",
+        "position": 0
+      },
+      {
+        "gloss": "matter",
+        "position": 1
+      },
+      {
+        "gloss": "this",
+        "position": 2
+      },
+      {
+        "gloss": "not",
+        "position": 3
+      },
+      {
+        "gloss": "did return",
+        "position": 4
+      },
+      {
+        "gloss": "Jeroboam",
+        "position": 5
+      },
+      {
+        "gloss": "from his way",
+        "position": 6
+      },
+      {
+        "gloss": "evil",
+        "position": 7
+      },
+      {
+        "gloss": "but he returned",
+        "position": 8
+      },
+      {
+        "gloss": "and made",
+        "position": 9
+      },
+      {
+        "gloss": "from all ranks of",
+        "position": 10
+      },
+      {
+        "gloss": "the people",
+        "position": 11
+      },
+      {
+        "gloss": "priests of",
+        "position": 12
+      },
+      {
+        "gloss": "the high places",
+        "position": 13
+      },
+      {
+        "gloss": "Whoever wished it",
+        "position": 14
+      },
+      {
+        "gloss": "he would fill",
+        "position": 15
+      },
+      {
+        "gloss": "object",
+        "position": 16
+      },
+      {
+        "gloss": "his hand for priestly service",
+        "position": 17
+      },
+      {
+        "gloss": "and he became",
+        "position": 18
+      },
+      {
+        "gloss": "one of the priests of",
+        "position": 19
+      },
+      {
+        "gloss": "the high places",
+        "position": 20
+      }
+    ],
+    "translation": "[After|0] [this|2] [matter|1] [Jeroboam|5] [did|4] [not|3] [return|4] [from his|6] [evil|7] [way|6], [but he returned|8] [and made|9] [priests of|12] [the high places|13] [from all ranks of|10] [the people|11]. [Whoever wished it|14], [he would fill|15] {([object|16])} [his hand for priestly service|17], [and he became|18] [one of the priests of|19] [the high places|20]."
+  },
   "source": "ot",
   "verse": 33,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "27r",
           "word": 0
         },
-        "gloss": "after",
+        "gloss": "After",
         "language": "he",
         "lemma": "אַחַר",
         "morph": "HR",
@@ -26,7 +115,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "the matter",
+        "gloss": "matter",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HTd/Ncmsa",
@@ -74,7 +163,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "he turned back",
+        "gloss": "did return",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HVqp3ms",
@@ -108,7 +197,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "from way his",
+        "gloss": "from his way",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HR/Ncbsc/Sp3ms",
@@ -140,7 +229,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "and he returned",
+        "gloss": "but he returned",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HC/Vqw3ms",
@@ -156,7 +245,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and he appointed",
+        "gloss": "and made",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqw3ms",
@@ -172,7 +261,7 @@
           "existing": "q9h",
           "word": 1
         },
-        "gloss": "from the ends of",
+        "gloss": "from all ranks of",
         "language": "he",
         "lemma": "קָצָה",
         "morph": "HR/Ncbpc",
@@ -220,7 +309,7 @@
           "existing": "bmh",
           "word": 0
         },
-        "gloss": "high places",
+        "gloss": "the high places",
         "language": "he",
         "lemma": "בָּמָה",
         "morph": "HNcfpa",
@@ -236,7 +325,7 @@
           "existing": "7p9",
           "word": 2
         },
-        "gloss": "the one desiring",
+        "gloss": "Whoever wished it",
         "language": "he",
         "lemma": "חָפֵץ",
         "morph": "HTd/Aamsa",
@@ -252,7 +341,7 @@
           "existing": "ml2",
           "word": 0
         },
-        "gloss": "he filled",
+        "gloss": "he would fill",
         "language": "he",
         "lemma": "מָלֵא",
         "morph": "HVpi3ms",
@@ -268,7 +357,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -284,7 +373,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand his",
+        "gloss": "his hand for priestly service",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp3ms",
@@ -300,7 +389,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and he may be",
+        "gloss": "and he became",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqj3ms",
@@ -316,7 +405,7 @@
           "existing": "khn",
           "word": 0
         },
-        "gloss": "priests of",
+        "gloss": "one of the priests of",
         "language": "he",
         "lemma": "כֹּהֵן",
         "morph": "HNcmpc",
@@ -332,7 +421,7 @@
           "existing": "bmh",
           "word": 0
         },
-        "gloss": "high places",
+        "gloss": "the high places",
         "language": "he",
         "lemma": "בָּמָה",
         "morph": "HNcfpa",

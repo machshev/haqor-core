@@ -1,6 +1,47 @@
 {
   "book": 10,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But I will take",
+        "position": 0
+      },
+      {
+        "gloss": "the kingdom",
+        "position": 1
+      },
+      {
+        "gloss": "from the hand of",
+        "position": 2
+      },
+      {
+        "gloss": "his son",
+        "position": 3
+      },
+      {
+        "gloss": "and I will give it",
+        "position": 4
+      },
+      {
+        "gloss": "to you",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "ten of",
+        "position": 7
+      },
+      {
+        "gloss": "the tribes",
+        "position": 8
+      }
+    ],
+    "translation": "[But I will take|0] [the kingdom|1] [from the hand of|2] [his son|3], [and I will give it|4] [to you|5], {([object|6])} [ten of|7] [the tribes|8]."
+  },
   "source": "ot",
   "verse": 35,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and I will take",
+        "gloss": "But I will take",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqq1cs",
@@ -26,7 +67,7 @@
           "existing": "mlk",
           "word": 5
         },
-        "gloss": "the kingship",
+        "gloss": "the kingdom",
         "language": "he",
         "lemma": "מְלוּכָה",
         "morph": "HTd/Ncfsa",
@@ -58,7 +99,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son his",
+        "gloss": "his son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc/Sp3ms",
@@ -106,7 +147,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +163,7 @@
           "existing": "3cr",
           "word": 2
         },
-        "gloss": "the ten",
+        "gloss": "ten of",
         "language": "he",
         "lemma": "עֶשֶׂר",
         "morph": "HAcmsc",

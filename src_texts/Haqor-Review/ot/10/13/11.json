@@ -1,6 +1,123 @@
 {
   "book": 10,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Now prophet",
+        "position": 0
+      },
+      {
+        "gloss": "one",
+        "position": 1
+      },
+      {
+        "gloss": "old",
+        "position": 2
+      },
+      {
+        "gloss": "was dwelling",
+        "position": 3
+      },
+      {
+        "gloss": "in Beth",
+        "position": 4
+      },
+      {
+        "gloss": "el",
+        "position": 5
+      },
+      {
+        "gloss": "and came",
+        "position": 6
+      },
+      {
+        "gloss": "his son",
+        "position": 7
+      },
+      {
+        "gloss": "and he recounted",
+        "position": 8
+      },
+      {
+        "gloss": "to him",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "everything",
+        "position": 11
+      },
+      {
+        "gloss": "about the deed",
+        "position": 12
+      },
+      {
+        "gloss": "that",
+        "position": 13
+      },
+      {
+        "gloss": "had done",
+        "position": 14
+      },
+      {
+        "gloss": "the man of",
+        "position": 15
+      },
+      {
+        "gloss": "God",
+        "position": 16
+      },
+      {
+        "gloss": "that day",
+        "position": 17
+      },
+      {
+        "gloss": "in Beth",
+        "position": 18
+      },
+      {
+        "gloss": "el",
+        "position": 19
+      },
+      {
+        "gloss": "object",
+        "position": 20
+      },
+      {
+        "gloss": "The words",
+        "position": 21
+      },
+      {
+        "gloss": "that",
+        "position": 22
+      },
+      {
+        "gloss": "he had spoken",
+        "position": 23
+      },
+      {
+        "gloss": "to",
+        "position": 24
+      },
+      {
+        "gloss": "the king",
+        "position": 25
+      },
+      {
+        "gloss": "also they recounted them",
+        "position": 26
+      },
+      {
+        "gloss": "to their father",
+        "position": 27
+      }
+    ],
+    "translation": "[Now|0] [one|1] [old|2] [prophet|0] [was dwelling|3] [in Beth|4][el|5], [and|6] [his son|7] [came|6], [and he recounted|8] [to him|9] {([object|10])} [everything|11] [about the deed|12] [that|13] [the man of|15] [God|16] [had done|14] [that day|17] [in Beth|18][el|19]. {([object|20])} [The words|21] [that|22] [he had spoken|23] [to|24] [the king|25], [also they recounted them|26] [to their father|27]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +127,7 @@
           "existing": "nb2",
           "word": 0
         },
-        "gloss": "and a prophet",
+        "gloss": "Now prophet",
         "language": "he",
         "lemma": "נָבִיא",
         "morph": "HC/Ncmsa",
@@ -74,7 +191,7 @@
           "existing": "bbeeyt-2eel",
           "word": 0
         },
-        "gloss": "in Beth-",
+        "gloss": "in Beth",
         "language": "he",
         "lemma": "בֵּית אֵל",
         "morph": "HR/Np",
@@ -90,7 +207,7 @@
           "existing": "bbeeyt-2eel",
           "word": 0
         },
-        "gloss": "-el",
+        "gloss": "el",
         "language": "he",
         "lemma": "בֵּית אֵל",
         "morph": "HNp",
@@ -106,7 +223,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he came",
+        "gloss": "and came",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqw3ms",
@@ -122,7 +239,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son his",
+        "gloss": "his son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc/Sp3ms",
@@ -170,7 +287,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -186,7 +303,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "every",
+        "gloss": "everything",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -202,7 +319,7 @@
           "existing": "3ch",
           "word": 1
         },
-        "gloss": "deed",
+        "gloss": "about the deed",
         "language": "he",
         "lemma": "מַעֲשֶׂה",
         "morph": "HTd/Ncmsa",
@@ -218,7 +335,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -234,7 +351,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "he had done",
+        "gloss": "had done",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp3ms",
@@ -282,7 +399,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "this day",
+        "gloss": "that day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmsa",
@@ -298,7 +415,7 @@
           "existing": "bbeeyt-2eel",
           "word": 0
         },
-        "gloss": "in Beth-",
+        "gloss": "in Beth",
         "language": "he",
         "lemma": "בֵּית אֵל",
         "morph": "HR/Np",
@@ -314,7 +431,7 @@
           "existing": "bbeeyt-2eel",
           "word": 0
         },
-        "gloss": "-el",
+        "gloss": "el",
         "language": "he",
         "lemma": "בֵּית אֵל",
         "morph": "HNp",
@@ -330,7 +447,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -346,7 +463,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "the words",
+        "gloss": "The words",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HTd/Ncmpa",
@@ -362,7 +479,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -426,7 +543,7 @@
           "existing": "spr",
           "word": 1
         },
-        "gloss": "and they recounted them",
+        "gloss": "also they recounted them",
         "language": "he",
         "lemma": "סָפַר",
         "morph": "HC/Vpw3mp/Sp3mp",
@@ -442,7 +559,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "to father their",
+        "gloss": "to their father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HR/Ncmsc/Sp3mp",

@@ -1,6 +1,95 @@
 {
   "book": 10,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it happened that",
+        "position": 0
+      },
+      {
+        "gloss": "when finished",
+        "position": 1
+      },
+      {
+        "gloss": "Solomon",
+        "position": 2
+      },
+      {
+        "gloss": "praying",
+        "position": 3
+      },
+      {
+        "gloss": "to",
+        "position": 4
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "all",
+        "position": 7
+      },
+      {
+        "gloss": "prayer",
+        "position": 8
+      },
+      {
+        "gloss": "and supplication",
+        "position": 9
+      },
+      {
+        "gloss": "this",
+        "position": 10
+      },
+      {
+        "gloss": "he arose",
+        "position": 11
+      },
+      {
+        "gloss": "from before",
+        "position": 12
+      },
+      {
+        "gloss": "the altar of",
+        "position": 13
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 14
+      },
+      {
+        "gloss": "from kneeling",
+        "position": 15
+      },
+      {
+        "gloss": "on",
+        "position": 16
+      },
+      {
+        "gloss": "his knees",
+        "position": 17
+      },
+      {
+        "gloss": "with his palms",
+        "position": 18
+      },
+      {
+        "gloss": "spread out",
+        "position": 19
+      },
+      {
+        "gloss": "toward the heavens",
+        "position": 20
+      }
+    ],
+    "translation": "[And it happened that|0] [when|1] [Solomon|2] [finished|1] [praying|3] [to|4] [Yahweh|5] {([object|6])} [all|7] [this|10] [prayer|8] [and supplication|9], [he arose|11] [from before|12] [the altar of|13] [Yahweh|14], [from kneeling|15] [on|16] [his knees|17] [with his palms|18] [spread out|19] {[toward|20]} [the heavens|20]."
+  },
   "source": "ot",
   "verse": 54,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it was",
+        "gloss": "And it happened that",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -26,7 +115,7 @@
           "existing": "klh",
           "word": 1
         },
-        "gloss": "when had finished",
+        "gloss": "when finished",
         "language": "he",
         "lemma": "כָּלָה",
         "morph": "HR/Vpc",
@@ -58,7 +147,7 @@
           "existing": "pll",
           "word": 0
         },
-        "gloss": "to pray",
+        "gloss": "praying",
         "language": "he",
         "lemma": "פָּלַל",
         "morph": "HR/Vtc",
@@ -106,7 +195,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +227,7 @@
           "existing": "pll",
           "word": 1
         },
-        "gloss": "the prayer",
+        "gloss": "prayer",
         "language": "he",
         "lemma": "תְּפִלָּה",
         "morph": "HTd/Ncfsa",
@@ -154,7 +243,7 @@
           "existing": "7nn",
           "word": 3
         },
-        "gloss": "and the supplication",
+        "gloss": "and supplication",
         "language": "he",
         "lemma": "תְּחִנָּה",
         "morph": "HC/Td/Ncfsa",
@@ -186,7 +275,7 @@
           "existing": "qwm",
           "word": 0
         },
-        "gloss": "he stood up",
+        "gloss": "he arose",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HVqp3ms",
@@ -202,7 +291,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "from to before",
+        "gloss": "from before",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/R/Ncbpc",
@@ -250,7 +339,7 @@
           "existing": "kr3",
           "word": 0
         },
-        "gloss": "from bowing down",
+        "gloss": "from kneeling",
         "language": "he",
         "lemma": "כָּרַע",
         "morph": "HR/Vqc",
@@ -282,7 +371,7 @@
           "existing": "brk",
           "word": 2
         },
-        "gloss": "knees his",
+        "gloss": "his knees",
         "language": "he",
         "lemma": "בֶּרֶךְ",
         "morph": "HNcfdc/Sp3ms",
@@ -298,7 +387,7 @@
           "existing": "kpp",
           "word": 0
         },
-        "gloss": "and palms his",
+        "gloss": "with his palms",
         "language": "he",
         "lemma": "כַּף",
         "morph": "HC/Ncfdc/Sp3ms",
@@ -314,7 +403,7 @@
           "existing": "prc",
           "word": 0
         },
-        "gloss": "were spread out",
+        "gloss": "spread out",
         "language": "he",
         "lemma": "פָּרַשׂ",
         "morph": "HVqsfpa",
@@ -330,7 +419,7 @@
           "existing": "xmh",
           "word": 0
         },
-        "gloss": "the heavens",
+        "gloss": "toward the heavens",
         "language": "he",
         "lemma": "שָׁמַיִם",
         "morph": "HTd/Ncmpa",

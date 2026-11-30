@@ -1,6 +1,63 @@
 {
   "book": 10,
   "chapter": 14,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The one dying",
+        "position": 0
+      },
+      {
+        "gloss": "to Jeroboam",
+        "position": 1
+      },
+      {
+        "gloss": "in the city",
+        "position": 2
+      },
+      {
+        "gloss": "will eat",
+        "position": 3
+      },
+      {
+        "gloss": "dogs",
+        "position": 4
+      },
+      {
+        "gloss": "and the one dying",
+        "position": 5
+      },
+      {
+        "gloss": "in the field",
+        "position": 6
+      },
+      {
+        "gloss": "will eat",
+        "position": 7
+      },
+      {
+        "gloss": "birds",
+        "position": 8
+      },
+      {
+        "gloss": "of the sky",
+        "position": 9
+      },
+      {
+        "gloss": "For",
+        "position": 10
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 11
+      },
+      {
+        "gloss": "has spoken",
+        "position": 12
+      }
+    ],
+    "translation": "[The one|0] [to Jeroboam|1] [dying|0] [in the city|2], [dogs|4] [will eat|3], [and the one dying|5] [in the field|6], [birds|8] [of the sky|9] [will eat|7].” [For|10] [Yahweh|11] [has spoken|12].’"
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "the one who dies",
+        "gloss": "The one dying",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HTd/Vqrmsa",
@@ -28,7 +85,7 @@
           },
           "word": 0
         },
-        "gloss": "of Jeroboam",
+        "gloss": "to Jeroboam",
         "language": "he",
         "lemma": "יָרָבְעָם",
         "morph": "HR/Np",
@@ -60,7 +117,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "they will devour",
+        "gloss": "will eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi3mp",
@@ -76,7 +133,7 @@
           "existing": "klb",
           "word": 0
         },
-        "gloss": "the dogs",
+        "gloss": "dogs",
         "language": "he",
         "lemma": "כֶּלֶב",
         "morph": "HTd/Ncmpa",
@@ -92,7 +149,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "and the one who dies",
+        "gloss": "and the one dying",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HC/Td/Vqrmsa",
@@ -108,7 +165,7 @@
           "existing": "cdh",
           "word": 0
         },
-        "gloss": "in the open country",
+        "gloss": "in the field",
         "language": "he",
         "lemma": "שָׂדֶה",
         "morph": "HRd/Ncmsa",
@@ -124,7 +181,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "they will devour",
+        "gloss": "will eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi3mp",
@@ -140,7 +197,7 @@
           "existing": "3wp",
           "word": 1
         },
-        "gloss": "the birds of",
+        "gloss": "birds",
         "language": "he",
         "lemma": "עוֹף",
         "morph": "HNcmsc",
@@ -156,7 +213,7 @@
           "existing": "xmh",
           "word": 0
         },
-        "gloss": "the heavens",
+        "gloss": "of the sky",
         "language": "he",
         "lemma": "שָׁמַיִם",
         "morph": "HTd/Ncmpa",
@@ -172,7 +229,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -204,7 +261,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "he has spoken",
+        "gloss": "has spoken",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpp3ms",

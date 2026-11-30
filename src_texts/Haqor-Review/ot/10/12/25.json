@@ -1,6 +1,63 @@
 {
   "book": 10,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And built",
+        "position": 0
+      },
+      {
+        "gloss": "Jeroboam",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "Shechem",
+        "position": 3
+      },
+      {
+        "gloss": "in the hill country of",
+        "position": 4
+      },
+      {
+        "gloss": "Ephraim",
+        "position": 5
+      },
+      {
+        "gloss": "and he dwelled",
+        "position": 6
+      },
+      {
+        "gloss": "in it",
+        "position": 7
+      },
+      {
+        "gloss": "And he went out",
+        "position": 8
+      },
+      {
+        "gloss": "from there",
+        "position": 9
+      },
+      {
+        "gloss": "and he built",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "Penuel",
+        "position": 12
+      }
+    ],
+    "translation": "[And|0] [Jeroboam|1] [built|0] {([object|2])} [Shechem|3] [in the hill country of|4] [Ephraim|5], [and he dwelled|6] [in it|7]. [And he went out|8] [from there|9], [and he built|10] {([object|11])} [Penuel|12]."
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "bnh",
           "word": 2
         },
-        "gloss": "and he built",
+        "gloss": "And built",
         "language": "he",
         "lemma": "בָּנָה",
         "morph": "HC/Vqw3ms",
@@ -44,7 +101,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -108,7 +165,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "and he dwelt",
+        "gloss": "and he dwelled",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HC/Vqw3ms",
@@ -140,7 +197,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "and he went out",
+        "gloss": "And he went out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HC/Vqw3ms",
@@ -188,7 +245,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",

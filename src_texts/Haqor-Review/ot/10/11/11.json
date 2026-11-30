@@ -1,6 +1,99 @@
 {
   "book": 10,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And said",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "to Solomon",
+        "position": 2
+      },
+      {
+        "gloss": "For the reason",
+        "position": 3
+      },
+      {
+        "gloss": "that",
+        "position": 4
+      },
+      {
+        "gloss": "is",
+        "position": 5
+      },
+      {
+        "gloss": "this",
+        "position": 6
+      },
+      {
+        "gloss": "with you",
+        "position": 7
+      },
+      {
+        "gloss": "that not",
+        "position": 8
+      },
+      {
+        "gloss": "you have kept",
+        "position": 9
+      },
+      {
+        "gloss": "my covenant",
+        "position": 10
+      },
+      {
+        "gloss": "and my statutes",
+        "position": 11
+      },
+      {
+        "gloss": "that",
+        "position": 12
+      },
+      {
+        "gloss": "I commanded",
+        "position": 13
+      },
+      {
+        "gloss": "concerning you",
+        "position": 14
+      },
+      {
+        "gloss": "surely",
+        "position": 15
+      },
+      {
+        "gloss": "I will tear",
+        "position": 16
+      },
+      {
+        "gloss": "object",
+        "position": 17
+      },
+      {
+        "gloss": "the kingdom",
+        "position": 18
+      },
+      {
+        "gloss": "away from you",
+        "position": 19
+      },
+      {
+        "gloss": "and I will give it",
+        "position": 20
+      },
+      {
+        "gloss": "to your servant",
+        "position": 21
+      }
+    ],
+    "translation": "[And|0] [Yahweh|1] [said|0] [to Solomon|2], “[For the reason|3] [that|4] [this|6] [is|5] [with you|7], [that|8] [you have|9] [not|8] [kept|9] [my covenant|10] [and my statutes|11] [that|12] [I commanded|13] [concerning you|14], [I will|16] [surely|15] [tear|16] {([object|17])} [the kingdom|18] [away from you|19], [and I will give it|20] [to your servant|21]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -58,7 +151,7 @@
           "existing": "3nh",
           "word": 3
         },
-        "gloss": "because",
+        "gloss": "For the reason",
         "language": "he",
         "lemma": "יַעַן",
         "morph": "HC",
@@ -90,7 +183,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it has been",
+        "gloss": "is",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3fs",
@@ -138,7 +231,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "that not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -154,7 +247,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "you have observed",
+        "gloss": "you have kept",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HVqp2ms",
@@ -170,7 +263,7 @@
           "existing": "brh",
           "word": 0
         },
-        "gloss": "covenant my",
+        "gloss": "my covenant",
         "language": "he",
         "lemma": "בְּרִית",
         "morph": "HNcfsc/Sp1cs",
@@ -186,7 +279,7 @@
           "existing": "7qq",
           "word": 1
         },
-        "gloss": "and statutes my",
+        "gloss": "and my statutes",
         "language": "he",
         "lemma": "חֻקָּה",
         "morph": "HC/Ncbpc/Sp1cs",
@@ -202,7 +295,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -234,7 +327,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "to you",
+        "gloss": "concerning you",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp2ms",
@@ -250,7 +343,7 @@
           "existing": "qr3",
           "word": 0
         },
-        "gloss": "certainly",
+        "gloss": "surely",
         "language": "he",
         "lemma": "קָרַע",
         "morph": "HVqa",
@@ -266,7 +359,7 @@
           "existing": "qr3",
           "word": 0
         },
-        "gloss": "I will tear away",
+        "gloss": "I will tear",
         "language": "he",
         "lemma": "קָרַע",
         "morph": "HVqi1cs",
@@ -282,7 +375,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -314,7 +407,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "from with you",
+        "gloss": "away from you",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/R/Sp2ms",
@@ -346,7 +439,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "to servant your",
+        "gloss": "to your servant",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HR/Ncmsc/Sp2ms",

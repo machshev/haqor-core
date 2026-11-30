@@ -1,6 +1,103 @@
 {
   "book": 10,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "then I will cut off",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "Israel",
+        "position": 2
+      },
+      {
+        "gloss": "from",
+        "position": 3
+      },
+      {
+        "gloss": "the face of",
+        "position": 4
+      },
+      {
+        "gloss": "the ground",
+        "position": 5
+      },
+      {
+        "gloss": "that",
+        "position": 6
+      },
+      {
+        "gloss": "I have given",
+        "position": 7
+      },
+      {
+        "gloss": "to them",
+        "position": 8
+      },
+      {
+        "gloss": "and",
+        "position": 9
+      },
+      {
+        "gloss": "the house",
+        "position": 10
+      },
+      {
+        "gloss": "that",
+        "position": 11
+      },
+      {
+        "gloss": "I have consecrated",
+        "position": 12
+      },
+      {
+        "gloss": "for my name",
+        "position": 13
+      },
+      {
+        "gloss": "I will send away",
+        "position": 14
+      },
+      {
+        "gloss": "from before",
+        "position": 15
+      },
+      {
+        "gloss": "my face",
+        "position": 16
+      },
+      {
+        "gloss": "and will be",
+        "position": 17
+      },
+      {
+        "gloss": "Israel",
+        "position": 18
+      },
+      {
+        "gloss": "for a proverb",
+        "position": 19
+      },
+      {
+        "gloss": "and for a taunt",
+        "position": 20
+      },
+      {
+        "gloss": "among all of",
+        "position": 21
+      },
+      {
+        "gloss": "the peoples",
+        "position": 22
+      }
+    ],
+    "translation": "[then I will cut off|0] {([object|1])} [Israel|2] [from|3] [the face of|4] [the ground|5] [that|6] [I have given|7] [to them|8], [and|9] [the house|10] [that|11] [I have consecrated|12] [for my name|13], [I will send away|14] [from before|15] [my face|16], [and|17] [Israel|18] [will be|17] [for a proverb|19] [and for a taunt|20] [among all of|21] [the peoples|22]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "krt",
           "word": 0
         },
-        "gloss": "and I will cut off",
+        "gloss": "then I will cut off",
         "language": "he",
         "lemma": "כָּרַת",
         "morph": "HC/Vhq1cs",
@@ -26,7 +123,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +155,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "from on",
+        "gloss": "from",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/R",
@@ -74,7 +171,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "the surface of",
+        "gloss": "the face of",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HNcbpc",
@@ -106,7 +203,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -154,7 +251,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -186,7 +283,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -218,7 +315,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "for name my",
+        "gloss": "for my name",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HR/Ncmsc/Sp1cs",
@@ -234,7 +331,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "I will cast out",
+        "gloss": "I will send away",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HVpi1cs",
@@ -250,7 +347,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "from on",
+        "gloss": "from before",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/R",
@@ -266,7 +363,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "face my",
+        "gloss": "my face",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HNcbpc/Sp1cs",
@@ -282,7 +379,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it will become",
+        "gloss": "and will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqp3ms",
@@ -314,7 +411,7 @@
           "existing": "mxl",
           "word": 1
         },
-        "gloss": "a byword",
+        "gloss": "for a proverb",
         "language": "he",
         "lemma": "מָשָׁל",
         "morph": "HR/Ncmsa",
@@ -330,7 +427,7 @@
           "existing": "xnn",
           "word": 2
         },
-        "gloss": "and a taunt",
+        "gloss": "and for a taunt",
         "language": "he",
         "lemma": "שְׁנִינָה",
         "morph": "HC/R/Ncfsa",
@@ -346,7 +443,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "among all",
+        "gloss": "among all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",

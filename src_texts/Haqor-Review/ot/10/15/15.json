@@ -1,6 +1,51 @@
 {
   "book": 10,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he brought",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the holy things of",
+        "position": 2
+      },
+      {
+        "gloss": "his father",
+        "position": 3
+      },
+      {
+        "gloss": "and his holy things",
+        "position": 4
+      },
+      {
+        "gloss": "into the house of",
+        "position": 5
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 6
+      },
+      {
+        "gloss": "silver",
+        "position": 7
+      },
+      {
+        "gloss": "and gold",
+        "position": 8
+      },
+      {
+        "gloss": "and vessels",
+        "position": 9
+      }
+    ],
+    "translation": "[And he brought|0] {([object|1])} [the holy things of|2] [his father|3] [and his holy things|4] {[into|5]} [the house of|5] [Yahweh|6], [silver|7] [and gold|8] [and vessels|9]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he brought",
+        "gloss": "And he brought",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vhw3ms",
@@ -26,7 +71,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +103,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father his",
+        "gloss": "his father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp3ms",
@@ -74,7 +119,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "and the holy things",
+        "gloss": "and his holy things",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HC/Ncmpc",
@@ -90,7 +135,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "the house of",
+        "gloss": "into the house of",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc",
@@ -154,7 +199,7 @@
           "existing": "klh",
           "word": 0
         },
-        "gloss": "and utensils",
+        "gloss": "and vessels",
         "language": "he",
         "lemma": "כְּלִי",
         "morph": "HC/Ncmpa",

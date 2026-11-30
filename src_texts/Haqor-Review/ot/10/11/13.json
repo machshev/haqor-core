@@ -1,6 +1,79 @@
 {
   "book": 10,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Only",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "all",
+        "position": 2
+      },
+      {
+        "gloss": "the kingdom",
+        "position": 3
+      },
+      {
+        "gloss": "not",
+        "position": 4
+      },
+      {
+        "gloss": "I will tear away",
+        "position": 5
+      },
+      {
+        "gloss": "tribe",
+        "position": 6
+      },
+      {
+        "gloss": "one",
+        "position": 7
+      },
+      {
+        "gloss": "I will give",
+        "position": 8
+      },
+      {
+        "gloss": "to your son",
+        "position": 9
+      },
+      {
+        "gloss": "for the sake of",
+        "position": 10
+      },
+      {
+        "gloss": "David",
+        "position": 11
+      },
+      {
+        "gloss": "my servant",
+        "position": 12
+      },
+      {
+        "gloss": "and for the sake of",
+        "position": 13
+      },
+      {
+        "gloss": "Jerusalem",
+        "position": 14
+      },
+      {
+        "gloss": "which",
+        "position": 15
+      },
+      {
+        "gloss": "I have chosen",
+        "position": 16
+      }
+    ],
+    "translation": "[Only|0] [I will|5] [not|4] [tear away|5] {([object|1])} [all|2] [the kingdom|3]. [I will give|8] [one|7] [tribe|6] [to your son|9] [for the sake of|10] [David|11] [my servant|12] [and for the sake of|13] [Jerusalem|14], [which|15] [I have chosen|16].”"
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "rqq",
           "word": 0
         },
-        "gloss": "only",
+        "gloss": "Only",
         "language": "he",
         "lemma": "רַק",
         "morph": "HTa",
@@ -26,7 +99,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +179,7 @@
           "existing": "xb6",
           "word": 0
         },
-        "gloss": "a tribe",
+        "gloss": "tribe",
         "language": "he",
         "lemma": "שֵׁבֶט",
         "morph": "HNcmsa",
@@ -154,7 +227,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "to son your",
+        "gloss": "to your son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HR/Ncmsc/Sp2ms",
@@ -202,7 +275,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "servant my",
+        "gloss": "my servant",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmsc/Sp1cs",

@@ -1,6 +1,63 @@
 {
   "book": 10,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And all of",
+        "position": 0
+      },
+      {
+        "gloss": "the earth",
+        "position": 1
+      },
+      {
+        "gloss": "was seeking",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "the face of",
+        "position": 4
+      },
+      {
+        "gloss": "Solomon",
+        "position": 5
+      },
+      {
+        "gloss": "to hear",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "his wisdom",
+        "position": 8
+      },
+      {
+        "gloss": "which",
+        "position": 9
+      },
+      {
+        "gloss": "had put",
+        "position": 10
+      },
+      {
+        "gloss": "God",
+        "position": 11
+      },
+      {
+        "gloss": "in his heart",
+        "position": 12
+      }
+    ],
+    "translation": "[And all of|0] [the earth|1] [was seeking|2] {([object|3])} [the face of|4] [Solomon|5] [to hear|6] {([object|7])} [his wisdom|8], [which|9] [God|11] [had put|10] [in his heart|12]."
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "and all",
+        "gloss": "And all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/Ncmsc",
@@ -42,7 +99,7 @@
           "existing": "bqx",
           "word": 0
         },
-        "gloss": "were seeking",
+        "gloss": "was seeking",
         "language": "he",
         "lemma": "בָּקַשׁ",
         "morph": "HVprmpa",
@@ -58,7 +115,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +179,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +195,7 @@
           "existing": "7km",
           "word": 0
         },
-        "gloss": "wisdom his",
+        "gloss": "his wisdom",
         "language": "he",
         "lemma": "חָכְמָה",
         "morph": "HNcfsc/Sp3ms",
@@ -170,7 +227,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "he had put",
+        "gloss": "had put",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqp3ms",
@@ -202,7 +259,7 @@
           "existing": "lbb",
           "word": 0
         },
-        "gloss": "in heart his",
+        "gloss": "in his heart",
         "language": "he",
         "lemma": "לֵב",
         "morph": "HR/Ncmsc/Sp3ms",

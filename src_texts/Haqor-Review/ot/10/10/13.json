@@ -1,6 +1,99 @@
 {
   "book": 10,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And King",
+        "position": 0
+      },
+      {
+        "gloss": "Solomon",
+        "position": 1
+      },
+      {
+        "gloss": "gave",
+        "position": 2
+      },
+      {
+        "gloss": "to the Queen of",
+        "position": 3
+      },
+      {
+        "gloss": "Sheba",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "all",
+        "position": 6
+      },
+      {
+        "gloss": "her desire",
+        "position": 7
+      },
+      {
+        "gloss": "that",
+        "position": 8
+      },
+      {
+        "gloss": "she asked",
+        "position": 9
+      },
+      {
+        "gloss": "besides",
+        "position": 10
+      },
+      {
+        "gloss": "what",
+        "position": 11
+      },
+      {
+        "gloss": "he gave",
+        "position": 12
+      },
+      {
+        "gloss": "to her",
+        "position": 13
+      },
+      {
+        "gloss": "according to the hand of",
+        "position": 14
+      },
+      {
+        "gloss": "King",
+        "position": 15
+      },
+      {
+        "gloss": "Solomon",
+        "position": 16
+      },
+      {
+        "gloss": "And she turned",
+        "position": 17
+      },
+      {
+        "gloss": "and went",
+        "position": 18
+      },
+      {
+        "gloss": "to her land",
+        "position": 19
+      },
+      {
+        "gloss": "she",
+        "position": 20
+      },
+      {
+        "gloss": "and her servants",
+        "position": 21
+      }
+    ],
+    "translation": "[And King|0] [Solomon|1] [gave|2] [to the Queen of|3] [Sheba|4] {([object|5])} [all|6] [her desire|7] [that|8] [she asked|9], [besides|10] [what|11] [he gave|12] [to her|13] [according to the hand of|14] [King|15] [Solomon|16]. [And she turned|17] [and went|18] [to her land|19], [she|20] [and her servants|21]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "and the king",
+        "gloss": "And King",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HC/Td/Ncmsa",
@@ -42,7 +135,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "he gave",
+        "gloss": "gave",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqp3ms",
@@ -58,7 +151,7 @@
           "existing": "mlk",
           "word": 4
         },
-        "gloss": "to the queen of",
+        "gloss": "to the Queen of",
         "language": "he",
         "lemma": "מַלְכָּה",
         "morph": "HR/Ncfsc",
@@ -91,7 +184,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -123,7 +216,7 @@
           "existing": "7p9",
           "word": 1
         },
-        "gloss": "desire her",
+        "gloss": "her desire",
         "language": "he",
         "lemma": "חֵפֶץ",
         "morph": "HNcmsc/Sp3fs",
@@ -139,7 +232,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -187,7 +280,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that which",
+        "gloss": "what",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -203,7 +296,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "he had given",
+        "gloss": "he gave",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqp3ms",
@@ -251,7 +344,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king",
+        "gloss": "King",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -283,7 +376,7 @@
           "existing": "pnh",
           "word": 3
         },
-        "gloss": "and she turned",
+        "gloss": "And she turned",
         "language": "he",
         "lemma": "פָּנָה",
         "morph": "HC/Vqw3fs",
@@ -299,7 +392,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "and she went",
+        "gloss": "and went",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HC/Vqw3fs",
@@ -315,7 +408,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "to own land her",
+        "gloss": "to her land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HR/Ncbsc/Sp3fs",
@@ -347,7 +440,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "and servants her",
+        "gloss": "and her servants",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HC/Ncmpc/Sp3fs",

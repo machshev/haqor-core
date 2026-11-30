@@ -1,6 +1,99 @@
 {
   "book": 10,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But not",
+        "position": 0
+      },
+      {
+        "gloss": "I will take",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "all of the",
+        "position": 3
+      },
+      {
+        "gloss": "kingdom",
+        "position": 4
+      },
+      {
+        "gloss": "from his hand",
+        "position": 5
+      },
+      {
+        "gloss": "Rather",
+        "position": 6
+      },
+      {
+        "gloss": "as a leader",
+        "position": 7
+      },
+      {
+        "gloss": "I will put him",
+        "position": 8
+      },
+      {
+        "gloss": "all",
+        "position": 9
+      },
+      {
+        "gloss": "the days of",
+        "position": 10
+      },
+      {
+        "gloss": "his life",
+        "position": 11
+      },
+      {
+        "gloss": "for the sake of",
+        "position": 12
+      },
+      {
+        "gloss": "David",
+        "position": 13
+      },
+      {
+        "gloss": "my servant",
+        "position": 14
+      },
+      {
+        "gloss": "whom",
+        "position": 15
+      },
+      {
+        "gloss": "I chose",
+        "position": 16
+      },
+      {
+        "gloss": "him",
+        "position": 17
+      },
+      {
+        "gloss": "who",
+        "position": 18
+      },
+      {
+        "gloss": "kept",
+        "position": 19
+      },
+      {
+        "gloss": "my commandments",
+        "position": 20
+      },
+      {
+        "gloss": "and my statutes",
+        "position": 21
+      }
+    ],
+    "translation": "[But|0] [I will|1] [not|0] [take|1] {([object|2])} [all of the|3] [kingdom|4] [from his hand|5]. [Rather|6], [I will put him|8] [as a leader|7] [all|9] [the days of|10] [his life|11] [for the sake of|12] [David|13] [my servant|14], [him|17] [whom|15] [I chose|16], [who|18] [kept|19] [my commandments|20] [and my statutes|21]."
+  },
   "source": "ot",
   "verse": 34,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "But not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -42,7 +135,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +151,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of the",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -74,7 +167,7 @@
           "existing": "mlk",
           "word": 2
         },
-        "gloss": "the kingdom",
+        "gloss": "kingdom",
         "language": "he",
         "lemma": "מַמְלָכָה",
         "morph": "HTd/Ncfsa",
@@ -90,7 +183,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "from hand his",
+        "gloss": "from his hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc/Sp3ms",
@@ -106,7 +199,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "Rather",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -122,7 +215,7 @@
           "existing": "nc2",
           "word": 1
         },
-        "gloss": "ruler",
+        "gloss": "as a leader",
         "language": "he",
         "lemma": "נָשִׂיא",
         "morph": "HNcmsa",
@@ -138,7 +231,7 @@
           "existing": "xyt",
           "word": 0
         },
-        "gloss": "I will make him",
+        "gloss": "I will put him",
         "language": "he",
         "lemma": "שִׁית",
         "morph": "HVqi1cs/Sp3ms",
@@ -186,7 +279,7 @@
           "existing": "7yh",
           "word": 2
         },
-        "gloss": "life his",
+        "gloss": "his life",
         "language": "he",
         "lemma": "חַיִּים",
         "morph": "HNcmpc/Sp3ms",
@@ -234,7 +327,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "servant my",
+        "gloss": "my servant",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmsc/Sp1cs",
@@ -282,7 +375,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← him",
+        "gloss": "him",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3ms",
@@ -314,7 +407,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "he observed",
+        "gloss": "kept",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HVqp3ms",
@@ -330,7 +423,7 @@
           "existing": "9wh",
           "word": 1
         },
-        "gloss": "commandments my",
+        "gloss": "my commandments",
         "language": "he",
         "lemma": "מִצְוָה",
         "morph": "HNcfpc/Sp1cs",
@@ -346,7 +439,7 @@
           "existing": "7qq",
           "word": 1
         },
-        "gloss": "and statutes my",
+        "gloss": "and my statutes",
         "language": "he",
         "lemma": "חֻקָּה",
         "morph": "HC/Ncbpc/Sp1cs",

@@ -1,6 +1,95 @@
 {
   "book": 10,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he spoke",
+        "position": 0
+      },
+      {
+        "gloss": "to them",
+        "position": 1
+      },
+      {
+        "gloss": "according to the counsel of",
+        "position": 2
+      },
+      {
+        "gloss": "the young men",
+        "position": 3
+      },
+      {
+        "gloss": "saying",
+        "position": 4
+      },
+      {
+        "gloss": "My father",
+        "position": 5
+      },
+      {
+        "gloss": "made heavy",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "your yoke",
+        "position": 8
+      },
+      {
+        "gloss": "but I",
+        "position": 9
+      },
+      {
+        "gloss": "I will add",
+        "position": 10
+      },
+      {
+        "gloss": "to",
+        "position": 11
+      },
+      {
+        "gloss": "your yoke",
+        "position": 12
+      },
+      {
+        "gloss": "My father",
+        "position": 13
+      },
+      {
+        "gloss": "disciplined",
+        "position": 14
+      },
+      {
+        "gloss": "you",
+        "position": 15
+      },
+      {
+        "gloss": "with whips",
+        "position": 16
+      },
+      {
+        "gloss": "but I",
+        "position": 17
+      },
+      {
+        "gloss": "I will discipline",
+        "position": 18
+      },
+      {
+        "gloss": "you",
+        "position": 19
+      },
+      {
+        "gloss": "with scorpions",
+        "position": 20
+      }
+    ],
+    "translation": "[And he spoke|0] [to them|1] [according to the counsel of|2] [the young men|3], [saying|4], “[My father|5] [made|6] {([object|7])} [your yoke|8] [heavy|6], [but I|9], [I will add|10] [to|11] [your yoke|12]. [My father|13] [disciplined|14] [you|15] [with whips|16], [but I|17], [I will discipline|18] [you|19] [with scorpions|20].”"
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "and he spoke",
+        "gloss": "And he spoke",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HC/Vpw3ms",
@@ -90,7 +179,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father my",
+        "gloss": "My father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp1cs",
@@ -106,7 +195,7 @@
           "existing": "kbd",
           "word": 1
         },
-        "gloss": "he made heavy",
+        "gloss": "made heavy",
         "language": "he",
         "lemma": "כָּבֵד",
         "morph": "HVhp3ms",
@@ -122,7 +211,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +227,7 @@
           "existing": "3ll",
           "word": 1
         },
-        "gloss": "yoke your",
+        "gloss": "your yoke",
         "language": "he",
         "lemma": "עֹל",
         "morph": "HNcmsc/Sp2mp",
@@ -154,7 +243,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "and I",
+        "gloss": "but I",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HC/Pp1cs",
@@ -202,7 +291,7 @@
           "existing": "3ll",
           "word": 1
         },
-        "gloss": "yoke your",
+        "gloss": "your yoke",
         "language": "he",
         "lemma": "עֹל",
         "morph": "HNcmsc/Sp2mp",
@@ -218,7 +307,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father my",
+        "gloss": "My father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp1cs",
@@ -234,7 +323,7 @@
           "existing": "ysr",
           "word": 1
         },
-        "gloss": "he disciplined",
+        "gloss": "disciplined",
         "language": "he",
         "lemma": "יָסַר",
         "morph": "HVpp3ms",
@@ -250,7 +339,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2mp",
@@ -284,7 +373,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "and I",
+        "gloss": "but I",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HC/Pp1cs",
@@ -316,7 +405,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2mp",

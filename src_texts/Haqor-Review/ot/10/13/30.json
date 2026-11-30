@@ -1,6 +1,43 @@
 {
   "book": 10,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he laid",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "his corpse",
+        "position": 2
+      },
+      {
+        "gloss": "in his grave",
+        "position": 3
+      },
+      {
+        "gloss": "And they mourned",
+        "position": 4
+      },
+      {
+        "gloss": "over him",
+        "position": 5
+      },
+      {
+        "gloss": "Alas",
+        "position": 6
+      },
+      {
+        "gloss": "my brother",
+        "position": 7
+      }
+    ],
+    "translation": "[And he laid|0] {([object|1])} [his corpse|2] [in his grave|3]. [And they mourned|4] [over him|5], “[Alas|6], [my brother|7]!”"
+  },
   "source": "ot",
   "verse": 30,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "nw7",
           "word": 0
         },
-        "gloss": "and he placed",
+        "gloss": "And he laid",
         "language": "he",
         "lemma": "נוּחַ",
         "morph": "HC/Vhw3ms",
@@ -26,7 +63,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +79,7 @@
           "existing": "nbl",
           "word": 1
         },
-        "gloss": "corpse his",
+        "gloss": "his corpse",
         "language": "he",
         "lemma": "נְבֵלָה",
         "morph": "HNcfsc/Sp3ms",
@@ -58,7 +95,7 @@
           "existing": "qbr",
           "word": 1
         },
-        "gloss": "in own grave his",
+        "gloss": "in his grave",
         "language": "he",
         "lemma": "קֶבֶר",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -74,7 +111,7 @@
           "existing": "spd",
           "word": 0
         },
-        "gloss": "and people mourned",
+        "gloss": "And they mourned",
         "language": "he",
         "lemma": "סָפַד",
         "morph": "HC/Vqw3mp",
@@ -90,7 +127,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on him",
+        "gloss": "over him",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp3ms",
@@ -108,7 +145,7 @@
           },
           "word": 0
         },
-        "gloss": "alas!",
+        "gloss": "Alas",
         "language": "he",
         "lemma": "הוֹי",
         "morph": "HTj",
@@ -125,7 +162,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "O brother my",
+        "gloss": "my brother",
         "language": "he",
         "lemma": "אָח",
         "morph": "HNcmsc/Sp1cs",

@@ -1,6 +1,123 @@
 {
   "book": 10,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And they will say",
+        "position": 0
+      },
+      {
+        "gloss": "On the grounds",
+        "position": 1
+      },
+      {
+        "gloss": "that",
+        "position": 2
+      },
+      {
+        "gloss": "they forsook",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 5
+      },
+      {
+        "gloss": "their God",
+        "position": 6
+      },
+      {
+        "gloss": "who",
+        "position": 7
+      },
+      {
+        "gloss": "brought out",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "their fathers",
+        "position": 10
+      },
+      {
+        "gloss": "from the land of",
+        "position": 11
+      },
+      {
+        "gloss": "Egypt",
+        "position": 12
+      },
+      {
+        "gloss": "and they held",
+        "position": 13
+      },
+      {
+        "gloss": "onto gods",
+        "position": 14
+      },
+      {
+        "gloss": "other",
+        "position": 15
+      },
+      {
+        "gloss": "and prostrated themselves",
+        "position": 16
+      },
+      {
+        "gloss": "to them",
+        "position": 17
+      },
+      {
+        "gloss": "and served them",
+        "position": 18
+      },
+      {
+        "gloss": "For",
+        "position": 19
+      },
+      {
+        "gloss": "this reason",
+        "position": 20
+      },
+      {
+        "gloss": "brought",
+        "position": 21
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 22
+      },
+      {
+        "gloss": "upon them",
+        "position": 23
+      },
+      {
+        "gloss": "object",
+        "position": 24
+      },
+      {
+        "gloss": "all",
+        "position": 25
+      },
+      {
+        "gloss": "harm",
+        "position": 26
+      },
+      {
+        "gloss": "this",
+        "position": 27
+      }
+    ],
+    "translation": "[And they will say|0], ‘[On the grounds|1] [that|2] [they forsook|3] {([object|4])} [Yahweh|5] [their God|6], [who|7] [brought|8] {([object|9])} [their fathers|10] [out|8] [from the land of|11] [Egypt|12], [and they held|13] [onto|14] [other|15] [gods|14] [and prostrated themselves|16] [to them|17] [and served them|18]. [For|19] [this reason|20] [Yahweh|22] [brought|21] [upon them|23] {([object|24])} [all|25] [this|27] [harm|26].’”"
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +127,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and they will say",
+        "gloss": "And they will say",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqp3cp",
@@ -26,7 +143,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "On the grounds",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -74,7 +191,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +223,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God their",
+        "gloss": "their God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp3mp",
@@ -138,7 +255,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "he brought out",
+        "gloss": "brought out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HVhp3ms",
@@ -154,7 +271,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -170,7 +287,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "ancestors their",
+        "gloss": "their fathers",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmpc/Sp3mp",
@@ -218,7 +335,7 @@
           "existing": "7zq",
           "word": 0
         },
-        "gloss": "and they took hold",
+        "gloss": "and they held",
         "language": "he",
         "lemma": "חָזַק",
         "morph": "HC/Vhw3mp",
@@ -234,7 +351,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "on gods",
+        "gloss": "onto gods",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HR/Ncmpa",
@@ -266,7 +383,7 @@
           "existing": "x7h",
           "word": 0
         },
-        "gloss": "and they bowed down",
+        "gloss": "and prostrated themselves",
         "language": "he",
         "lemma": "שָׁחָה",
         "morph": "HC/Vvw3mp",
@@ -298,7 +415,7 @@
           "existing": "3bd",
           "word": 1
         },
-        "gloss": "and they served them",
+        "gloss": "and served them",
         "language": "he",
         "lemma": "עָבַד",
         "morph": "HC/Vqw3mp/Sp3mp",
@@ -314,7 +431,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "there-",
+        "gloss": "For",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -330,7 +447,7 @@
           "existing": "kwn",
           "word": 0
         },
-        "gloss": "-fore",
+        "gloss": "this reason",
         "language": "he",
         "lemma": "כֵּן",
         "morph": "HTm",
@@ -346,7 +463,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "he has brought",
+        "gloss": "brought",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVhp3ms",
@@ -378,7 +495,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on them",
+        "gloss": "upon them",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp3mp",
@@ -394,7 +511,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -426,7 +543,7 @@
           "existing": "r33",
           "word": 2
         },
-        "gloss": "the calamity",
+        "gloss": "harm",
         "language": "he",
         "lemma": "רָעָה",
         "morph": "HTd/Ncfsa",

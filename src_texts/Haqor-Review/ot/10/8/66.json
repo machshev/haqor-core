@@ -1,6 +1,103 @@
 {
   "book": 10,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "On the day",
+        "position": 0
+      },
+      {
+        "gloss": "eighth",
+        "position": 1
+      },
+      {
+        "gloss": "he sent away",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "the people",
+        "position": 4
+      },
+      {
+        "gloss": "and they blessed",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "the king",
+        "position": 7
+      },
+      {
+        "gloss": "and they went",
+        "position": 8
+      },
+      {
+        "gloss": "to their tents",
+        "position": 9
+      },
+      {
+        "gloss": "rejoicing",
+        "position": 10
+      },
+      {
+        "gloss": "and glad of",
+        "position": 11
+      },
+      {
+        "gloss": "heart",
+        "position": 12
+      },
+      {
+        "gloss": "over",
+        "position": 13
+      },
+      {
+        "gloss": "all",
+        "position": 14
+      },
+      {
+        "gloss": "the good",
+        "position": 15
+      },
+      {
+        "gloss": "that",
+        "position": 16
+      },
+      {
+        "gloss": "had done",
+        "position": 17
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 18
+      },
+      {
+        "gloss": "for David",
+        "position": 19
+      },
+      {
+        "gloss": "his servant",
+        "position": 20
+      },
+      {
+        "gloss": "and for Israel",
+        "position": 21
+      },
+      {
+        "gloss": "his people",
+        "position": 22
+      }
+    ],
+    "translation": "[On the|0] [eighth|1] [day|0] [he sent|2] {([object|3])} [the people|4] [away|2], [and they blessed|5] {([object|6])} [the king|7], [and they went|8] [to their tents|9] [rejoicing|10] [and glad of|11] [heart|12] [over|13] [all|14] [the good|15] [that|16] [Yahweh|18] [had done|17] [for David|19] [his servant|20] [and for Israel|21] [his people|22]."
+  },
   "source": "ot",
   "verse": 66,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "on the day",
+        "gloss": "On the day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HRd/Ncmsa",
@@ -58,7 +155,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +203,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +251,7 @@
           "existing": "2hl",
           "word": 0
         },
-        "gloss": "to tents their",
+        "gloss": "to their tents",
         "language": "he",
         "lemma": "אֹהֶל",
         "morph": "HR/Ncmpc/Sp3mp",
@@ -170,7 +267,7 @@
           "existing": "cm7",
           "word": 2
         },
-        "gloss": "joyful",
+        "gloss": "rejoicing",
         "language": "he",
         "lemma": "שָׂמֵחַ",
         "morph": "HAampa",
@@ -186,7 +283,7 @@
           "existing": "6wb",
           "word": 0
         },
-        "gloss": "and good of",
+        "gloss": "and glad of",
         "language": "he",
         "lemma": "טוֹב",
         "morph": "HC/Aampc",
@@ -218,7 +315,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "over",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -266,7 +363,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -282,7 +379,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "he had done",
+        "gloss": "had done",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp3ms",
@@ -314,7 +411,7 @@
           "existing": "ddaawid",
           "word": 0
         },
-        "gloss": "to David",
+        "gloss": "for David",
         "language": "he",
         "lemma": "דָּוִד",
         "morph": "HR/Np",
@@ -330,7 +427,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "servant his",
+        "gloss": "his servant",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmsc/Sp3ms",
@@ -346,7 +443,7 @@
           "existing": "yiceraa2eel",
           "word": 0
         },
-        "gloss": "and to Israel",
+        "gloss": "and for Israel",
         "language": "he",
         "lemma": "יִשְׂרָאֵל",
         "morph": "HC/R/Np",
@@ -362,7 +459,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people his",
+        "gloss": "his people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsc/Sp3ms",

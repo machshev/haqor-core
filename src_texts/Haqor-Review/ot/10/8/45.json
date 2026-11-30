@@ -1,6 +1,43 @@
 {
   "book": 10,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "then may you hear",
+        "position": 0
+      },
+      {
+        "gloss": "in the heavens",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "their prayer",
+        "position": 3
+      },
+      {
+        "gloss": "and",
+        "position": 4
+      },
+      {
+        "gloss": "their supplication",
+        "position": 5
+      },
+      {
+        "gloss": "and may you uphold",
+        "position": 6
+      },
+      {
+        "gloss": "their cause",
+        "position": 7
+      }
+    ],
+    "translation": "[then may you hear|0] {[in|1]} [the heavens|1] {([object|2])} [their prayer|3] [and|4] [their supplication|5], [and may you uphold|6] [their cause|7]."
+  },
   "source": "ot",
   "verse": 45,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "and you will hear",
+        "gloss": "then may you hear",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HC/Vqq2ms",
@@ -26,7 +63,7 @@
           "existing": "xmh",
           "word": 0
         },
-        "gloss": "the heavens",
+        "gloss": "in the heavens",
         "language": "he",
         "lemma": "שָׁמַיִם",
         "morph": "HTd/Ncmpa",
@@ -42,7 +79,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +95,7 @@
           "existing": "pll",
           "word": 1
         },
-        "gloss": "prayer their",
+        "gloss": "their prayer",
         "language": "he",
         "lemma": "תְּפִלָּה",
         "morph": "HNcfsc/Sp3mp",
@@ -74,7 +111,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -90,7 +127,7 @@
           "existing": "7nn",
           "word": 3
         },
-        "gloss": "supplication their",
+        "gloss": "their supplication",
         "language": "he",
         "lemma": "תְּחִנָּה",
         "morph": "HNcfsc/Sp3mp",
@@ -106,7 +143,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and you will do",
+        "gloss": "and may you uphold",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqq2ms",
@@ -122,7 +159,7 @@
           "existing": "xp6",
           "word": 0
         },
-        "gloss": "justice their",
+        "gloss": "their cause",
         "language": "he",
         "lemma": "מִשְׁפָּט",
         "morph": "HNcmsc/Sp3mp",

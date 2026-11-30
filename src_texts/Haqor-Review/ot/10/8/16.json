@@ -1,6 +1,115 @@
 {
   "book": 10,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "From",
+        "position": 0
+      },
+      {
+        "gloss": "the day",
+        "position": 1
+      },
+      {
+        "gloss": "when",
+        "position": 2
+      },
+      {
+        "gloss": "I brought out",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "my people",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "Israel",
+        "position": 7
+      },
+      {
+        "gloss": "from Egypt",
+        "position": 8
+      },
+      {
+        "gloss": "not",
+        "position": 9
+      },
+      {
+        "gloss": "I did choose",
+        "position": 10
+      },
+      {
+        "gloss": "a city",
+        "position": 11
+      },
+      {
+        "gloss": "from all of",
+        "position": 12
+      },
+      {
+        "gloss": "the tribes of",
+        "position": 13
+      },
+      {
+        "gloss": "Israel",
+        "position": 14
+      },
+      {
+        "gloss": "to build",
+        "position": 15
+      },
+      {
+        "gloss": "a house",
+        "position": 16
+      },
+      {
+        "gloss": "for to be",
+        "position": 17
+      },
+      {
+        "gloss": "my name",
+        "position": 18
+      },
+      {
+        "gloss": "there",
+        "position": 19
+      },
+      {
+        "gloss": "But I chose",
+        "position": 20
+      },
+      {
+        "gloss": "David",
+        "position": 21
+      },
+      {
+        "gloss": "to be",
+        "position": 22
+      },
+      {
+        "gloss": "over",
+        "position": 23
+      },
+      {
+        "gloss": "my people",
+        "position": 24
+      },
+      {
+        "gloss": "Israel",
+        "position": 25
+      }
+    ],
+    "translation": "‘[From|0] [the day|1] [when|2] [I brought out|3] {([object|4])} [my people|5], {([object|6])} [Israel|7], [from Egypt|8], [I did|10] [not|9] [choose|10] [a city|11] [from all of|12] [the tribes of|13] [Israel|14] [to build|15] [a house|16] [for|17] [my name|18] [to be|17] [there|19]. [But I chose|20] [David|21] [to be|22] [over|23] [my people|24] [Israel|25].’"
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +119,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "since",
+        "gloss": "From",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR",
@@ -74,7 +183,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +199,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people my",
+        "gloss": "my people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsc/Sp1cs",
@@ -106,7 +215,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -170,7 +279,7 @@
           "existing": "b7r",
           "word": 0
         },
-        "gloss": "I chose",
+        "gloss": "I did choose",
         "language": "he",
         "lemma": "בָּחַר",
         "morph": "HVqp1cs",
@@ -202,7 +311,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "from all",
+        "gloss": "from all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -282,7 +391,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "to be",
+        "gloss": "for to be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HR/Vqc",
@@ -298,7 +407,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "name my",
+        "gloss": "my name",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HNcmsc/Sp1cs",
@@ -330,7 +439,7 @@
           "existing": "b7r",
           "word": 0
         },
-        "gloss": "and I have chosen",
+        "gloss": "But I chose",
         "language": "he",
         "lemma": "בָּחַר",
         "morph": "HC/Vqw1cs",
@@ -394,7 +503,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people my",
+        "gloss": "my people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsc/Sp1cs",

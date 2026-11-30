@@ -1,6 +1,75 @@
 {
   "book": 10,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Now this",
+        "position": 0
+      },
+      {
+        "gloss": "was the reason",
+        "position": 1
+      },
+      {
+        "gloss": "why",
+        "position": 2
+      },
+      {
+        "gloss": "he raised",
+        "position": 3
+      },
+      {
+        "gloss": "a hand",
+        "position": 4
+      },
+      {
+        "gloss": "against the king",
+        "position": 5
+      },
+      {
+        "gloss": "Solomon",
+        "position": 6
+      },
+      {
+        "gloss": "had built",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "the Millo",
+        "position": 9
+      },
+      {
+        "gloss": "he had closed up",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "the breach of",
+        "position": 12
+      },
+      {
+        "gloss": "the City of",
+        "position": 13
+      },
+      {
+        "gloss": "David",
+        "position": 14
+      },
+      {
+        "gloss": "his father",
+        "position": 15
+      }
+    ],
+    "translation": "[Now this|0] {[was|1]} [the reason|1] [why|2] [he raised|3] [a hand|4] [against the king|5]. [Solomon|6] [had built|7] {([object|8])} [the Millo|9]; [he had closed up|10] {([object|11])} [the breach of|12] [the City of|13] [David|14] [his father|15]."
+  },
   "source": "ot",
   "verse": 27,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "and this",
+        "gloss": "Now this",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HC/Pdxms",
@@ -26,7 +95,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "is the reason",
+        "gloss": "was the reason",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HTd/Ncmsa",
@@ -90,7 +159,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "on the king",
+        "gloss": "against the king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HRd/Ncmsa",
@@ -122,7 +191,7 @@
           "existing": "bnh",
           "word": 2
         },
-        "gloss": "he built",
+        "gloss": "had built",
         "language": "he",
         "lemma": "בָּנָה",
         "morph": "HVqp3ms",
@@ -138,7 +207,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -171,7 +240,7 @@
           "existing": "sgr",
           "word": 0
         },
-        "gloss": "he closed up",
+        "gloss": "he had closed up",
         "language": "he",
         "lemma": "סָגַר",
         "morph": "HVqp3ms",
@@ -187,7 +256,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -219,7 +288,7 @@
           "existing": "3yr",
           "word": 0
         },
-        "gloss": "the city of",
+        "gloss": "the City of",
         "language": "he",
         "lemma": "עִיר",
         "morph": "HNcfsc",
@@ -251,7 +320,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father his",
+        "gloss": "his father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp3ms",

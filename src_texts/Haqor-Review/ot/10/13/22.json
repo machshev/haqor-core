@@ -1,6 +1,95 @@
 {
   "book": 10,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and you have returned",
+        "position": 0
+      },
+      {
+        "gloss": "and you have eaten",
+        "position": 1
+      },
+      {
+        "gloss": "bread",
+        "position": 2
+      },
+      {
+        "gloss": "and you have drunk",
+        "position": 3
+      },
+      {
+        "gloss": "water",
+        "position": 4
+      },
+      {
+        "gloss": "in the place",
+        "position": 5
+      },
+      {
+        "gloss": "about which",
+        "position": 6
+      },
+      {
+        "gloss": "he spoke",
+        "position": 7
+      },
+      {
+        "gloss": "to you",
+        "position": 8
+      },
+      {
+        "gloss": "not",
+        "position": 9
+      },
+      {
+        "gloss": "You shall eat",
+        "position": 10
+      },
+      {
+        "gloss": "bread",
+        "position": 11
+      },
+      {
+        "gloss": "and not",
+        "position": 12
+      },
+      {
+        "gloss": "you shall drink",
+        "position": 13
+      },
+      {
+        "gloss": "water",
+        "position": 14
+      },
+      {
+        "gloss": "not",
+        "position": 15
+      },
+      {
+        "gloss": "shall enter",
+        "position": 16
+      },
+      {
+        "gloss": "your corpse",
+        "position": 17
+      },
+      {
+        "gloss": "into",
+        "position": 18
+      },
+      {
+        "gloss": "the grave of",
+        "position": 19
+      },
+      {
+        "gloss": "your fathers",
+        "position": 20
+      }
+    ],
+    "translation": "[and you have returned|0] [and you have eaten|1] [bread|2] [and you have drunk|3] [water|4] [in the place|5] {[about|6]} [which|6] [he spoke|7] [to you|8], “[You shall|10] [not|9] [eat|10] [bread|11] [and|12] [you shall|13] [not|12] [drink|13] [water|14],” [your corpse|17] [shall|16] [not|15] [enter|16] [into|18] [the grave of|19] [your fathers|20].’”"
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "and you went back",
+        "gloss": "and you have returned",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HC/Vqw2ms",
@@ -26,7 +115,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "and you ate",
+        "gloss": "and you have eaten",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HC/Vqw2ms",
@@ -58,7 +147,7 @@
           "existing": "xth",
           "word": 0
         },
-        "gloss": "and you drank",
+        "gloss": "and you have drunk",
         "language": "he",
         "lemma": "שָׁתָה",
         "morph": "HC/Vqw2ms",
@@ -106,7 +195,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "about which",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -154,7 +243,7 @@
           "existing": "2ll",
           "word": 0
         },
-        "gloss": "may not",
+        "gloss": "not",
         "language": "he",
         "lemma": "אַל",
         "morph": "HTn",
@@ -170,7 +259,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "you eat",
+        "gloss": "You shall eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqj2ms",
@@ -202,7 +291,7 @@
           "existing": "2ll",
           "word": 0
         },
-        "gloss": "and may not",
+        "gloss": "and not",
         "language": "he",
         "lemma": "אַל",
         "morph": "HC/Tn",
@@ -218,7 +307,7 @@
           "existing": "xth",
           "word": 0
         },
-        "gloss": "you drink",
+        "gloss": "you shall drink",
         "language": "he",
         "lemma": "שָׁתָה",
         "morph": "HVqj3ms",
@@ -266,7 +355,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "it will go",
+        "gloss": "shall enter",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqi3fs",
@@ -282,7 +371,7 @@
           "existing": "nbl",
           "word": 1
         },
-        "gloss": "corpse your",
+        "gloss": "your corpse",
         "language": "he",
         "lemma": "נְבֵלָה",
         "morph": "HNcfsc/Sp2ms",
@@ -298,7 +387,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "into",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -330,7 +419,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "ancestors your",
+        "gloss": "your fathers",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmpc/Sp2ms",

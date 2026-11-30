@@ -1,6 +1,55 @@
 {
   "book": 10,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Now the Queen of",
+        "position": 0
+      },
+      {
+        "gloss": "Sheba",
+        "position": 1
+      },
+      {
+        "gloss": "heard",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "the report of",
+        "position": 4
+      },
+      {
+        "gloss": "Solomon",
+        "position": 5
+      },
+      {
+        "gloss": "regarding the name of",
+        "position": 6
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 7
+      },
+      {
+        "gloss": "And she came",
+        "position": 8
+      },
+      {
+        "gloss": "to test him",
+        "position": 9
+      },
+      {
+        "gloss": "with difficult questions",
+        "position": 10
+      }
+    ],
+    "translation": "[Now the Queen of|0] [Sheba|1] [heard|2] {([object|3])} [the report of|4] [Solomon|5] [regarding the name of|6] [Yahweh|7]. [And she came|8] [to test him|9] [with difficult questions|10]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "mlk",
           "word": 4
         },
-        "gloss": "and the queen of",
+        "gloss": "Now the Queen of",
         "language": "he",
         "lemma": "מַלְכָּה",
         "morph": "HC/Ncfsc",
@@ -43,7 +92,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "was hearing",
+        "gloss": "heard",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HVqrfsa",
@@ -59,7 +108,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -107,7 +156,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "to the name of",
+        "gloss": "regarding the name of",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HR/Ncmsc",
@@ -139,7 +188,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and she came",
+        "gloss": "And she came",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqw3fs",
@@ -155,7 +204,7 @@
           "existing": "nsh",
           "word": 0
         },
-        "gloss": "to put to the test him",
+        "gloss": "to test him",
         "language": "he",
         "lemma": "נָסָה",
         "morph": "HR/Vpc/Sp3ms",
@@ -171,7 +220,7 @@
           "existing": "7wd",
           "word": 0
         },
-        "gloss": "by difficult matters",
+        "gloss": "with difficult questions",
         "language": "he",
         "lemma": "חִידָה",
         "morph": "HR/Ncfpa",

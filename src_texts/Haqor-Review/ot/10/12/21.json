@@ -1,6 +1,119 @@
 {
   "book": 10,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And entered",
+        "position": 0
+      },
+      {
+        "gloss": "Rehoboam",
+        "position": 1
+      },
+      {
+        "gloss": "Jerusalem",
+        "position": 2
+      },
+      {
+        "gloss": "and he assembled",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "all",
+        "position": 5
+      },
+      {
+        "gloss": "the house of",
+        "position": 6
+      },
+      {
+        "gloss": "Judah",
+        "position": 7
+      },
+      {
+        "gloss": "and",
+        "position": 8
+      },
+      {
+        "gloss": "the tribe of",
+        "position": 9
+      },
+      {
+        "gloss": "Benjamin",
+        "position": 10
+      },
+      {
+        "gloss": "one hundred",
+        "position": 11
+      },
+      {
+        "gloss": "and eighty",
+        "position": 12
+      },
+      {
+        "gloss": "thousand",
+        "position": 13
+      },
+      {
+        "gloss": "chosen",
+        "position": 14
+      },
+      {
+        "gloss": "men trained in",
+        "position": 15
+      },
+      {
+        "gloss": "warfare",
+        "position": 16
+      },
+      {
+        "gloss": "to fight",
+        "position": 17
+      },
+      {
+        "gloss": "with",
+        "position": 18
+      },
+      {
+        "gloss": "the house of",
+        "position": 19
+      },
+      {
+        "gloss": "Israel",
+        "position": 20
+      },
+      {
+        "gloss": "to return",
+        "position": 21
+      },
+      {
+        "gloss": "object",
+        "position": 22
+      },
+      {
+        "gloss": "the kingdom",
+        "position": 23
+      },
+      {
+        "gloss": "to Rehoboam",
+        "position": 24
+      },
+      {
+        "gloss": "the son of",
+        "position": 25
+      },
+      {
+        "gloss": "Solomon",
+        "position": 26
+      }
+    ],
+    "translation": "[And|0] [Rehoboam|1] [entered|0] [Jerusalem|2], [and he assembled|3] {([object|4])} [all|5] [the house of|6] [Judah|7] [and|8] [the tribe of|9] [Benjamin|10], [one hundred|11] [and eighty|12] [thousand|13] [chosen|14] [men trained in|15] [warfare|16], [to fight|17] [with|18] [the house of|19] [Israel|20] [to return|21] {([object|22])} [the kingdom|23] [to Rehoboam|24], [the son of|25] [Solomon|26]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +123,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he came",
+        "gloss": "And entered",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqw3ms",
@@ -58,7 +171,7 @@
           "existing": "qhl",
           "word": 1
         },
-        "gloss": "and he called together",
+        "gloss": "and he assembled",
         "language": "he",
         "lemma": "קָהַל",
         "morph": "HC/Vhw3ms",
@@ -74,7 +187,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +251,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -234,7 +347,7 @@
           "existing": "b7r",
           "word": 0
         },
-        "gloss": "chosen man",
+        "gloss": "chosen",
         "language": "he",
         "lemma": "בָּחַר",
         "morph": "HVqsmsa",
@@ -250,7 +363,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "makers of",
+        "gloss": "men trained in",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqrmsc",
@@ -266,7 +379,7 @@
           "existing": "l7m",
           "word": 1
         },
-        "gloss": "war",
+        "gloss": "warfare",
         "language": "he",
         "lemma": "מִלְחָמָה",
         "morph": "HNcfsa",
@@ -282,7 +395,7 @@
           "existing": "l7m",
           "word": 2
         },
-        "gloss": "to do battle",
+        "gloss": "to fight",
         "language": "he",
         "lemma": "לָחַם",
         "morph": "HR/VNc",
@@ -346,7 +459,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "to restore",
+        "gloss": "to return",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HR/Vhc",
@@ -362,7 +475,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -378,7 +491,7 @@
           "existing": "mlk",
           "word": 5
         },
-        "gloss": "the kingship",
+        "gloss": "the kingdom",
         "language": "he",
         "lemma": "מְלוּכָה",
         "morph": "HTd/Ncfsa",

@@ -1,6 +1,43 @@
 {
   "book": 10,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And came",
+        "position": 0
+      },
+      {
+        "gloss": "all",
+        "position": 1
+      },
+      {
+        "gloss": "the elders of",
+        "position": 2
+      },
+      {
+        "gloss": "Israel",
+        "position": 3
+      },
+      {
+        "gloss": "and carried",
+        "position": 4
+      },
+      {
+        "gloss": "the priests",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "the ark",
+        "position": 7
+      }
+    ],
+    "translation": "[And|0] [all|1] [the elders of|2] [Israel|3] [came|0], [and|4] [the priests|5] [carried|4] {([object|6])} [the ark|7]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and they came",
+        "gloss": "And came",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqw3mp",
@@ -74,7 +111,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "and they lifted",
+        "gloss": "and carried",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HC/Vqw3mp",
@@ -106,7 +143,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",

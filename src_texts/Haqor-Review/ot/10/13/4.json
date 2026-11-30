@@ -1,6 +1,131 @@
 {
   "book": 10,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it happened",
+        "position": 0
+      },
+      {
+        "gloss": "when heard",
+        "position": 1
+      },
+      {
+        "gloss": "the king",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "the word of",
+        "position": 4
+      },
+      {
+        "gloss": "the man of",
+        "position": 5
+      },
+      {
+        "gloss": "God",
+        "position": 6
+      },
+      {
+        "gloss": "that",
+        "position": 7
+      },
+      {
+        "gloss": "he had cried out",
+        "position": 8
+      },
+      {
+        "gloss": "against",
+        "position": 9
+      },
+      {
+        "gloss": "the altar",
+        "position": 10
+      },
+      {
+        "gloss": "at Beth",
+        "position": 11
+      },
+      {
+        "gloss": "el",
+        "position": 12
+      },
+      {
+        "gloss": "that stretched out",
+        "position": 13
+      },
+      {
+        "gloss": "Jeroboam",
+        "position": 14
+      },
+      {
+        "gloss": "object",
+        "position": 15
+      },
+      {
+        "gloss": "his hand",
+        "position": 16
+      },
+      {
+        "gloss": "from over",
+        "position": 17
+      },
+      {
+        "gloss": "the altar",
+        "position": 18
+      },
+      {
+        "gloss": "saying",
+        "position": 19
+      },
+      {
+        "gloss": "Seize him",
+        "position": 20
+      },
+      {
+        "gloss": "And dried up",
+        "position": 21
+      },
+      {
+        "gloss": "his hand",
+        "position": 22
+      },
+      {
+        "gloss": "that",
+        "position": 23
+      },
+      {
+        "gloss": "he had stretched out",
+        "position": 24
+      },
+      {
+        "gloss": "against him",
+        "position": 25
+      },
+      {
+        "gloss": "and not",
+        "position": 26
+      },
+      {
+        "gloss": "he was able",
+        "position": 27
+      },
+      {
+        "gloss": "to bring it back",
+        "position": 28
+      },
+      {
+        "gloss": "to himself",
+        "position": 29
+      }
+    ],
+    "translation": "[And it happened|0], [when|1] [the king|2] [heard|1] {([object|3])} [the word of|4] [the man of|5] [God|6] [that|7] [he had cried out|8] [against|9] [the altar|10] [at Beth|11][el|12], [that|13] [Jeroboam|14] [stretched out|13] {([object|15])} [his hand|16] [from over|17] [the altar|18], [saying|19], “[Seize him|20]!” [And|21] [his hand|22] [that|23] [he had stretched out|24] [against him|25] [dried up|21], [and|26] [he was|27] [not|26] [able|27] [to bring it back|28] [to himself|29]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +135,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it was",
+        "gloss": "And it happened",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -58,7 +183,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +247,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -138,7 +263,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "he called out",
+        "gloss": "he had cried out",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HVqp3ms",
@@ -154,7 +279,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "against",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -186,7 +311,7 @@
           "existing": "bbeeyt-2eel",
           "word": 0
         },
-        "gloss": "at Beth-",
+        "gloss": "at Beth",
         "language": "he",
         "lemma": "בֵּית אֵל",
         "morph": "HR/Np",
@@ -202,7 +327,7 @@
           "existing": "bbeeyt-2eel",
           "word": 0
         },
-        "gloss": "-el",
+        "gloss": "el",
         "language": "he",
         "lemma": "בֵּית אֵל",
         "morph": "HNp",
@@ -218,7 +343,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "and he stretched out",
+        "gloss": "that stretched out",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HC/Vqw3ms",
@@ -252,7 +377,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -268,7 +393,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand his",
+        "gloss": "his hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp3ms",
@@ -284,7 +409,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "from at",
+        "gloss": "from over",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/R",
@@ -332,7 +457,7 @@
           "existing": "tpc",
           "word": 0
         },
-        "gloss": "seize him",
+        "gloss": "Seize him",
         "language": "he",
         "lemma": "תָּפַשׂ",
         "morph": "HVqv2mp/Sp3ms",
@@ -348,7 +473,7 @@
           "existing": "ybx",
           "word": 0
         },
-        "gloss": "and it dried up",
+        "gloss": "And dried up",
         "language": "he",
         "lemma": "יָבֵשׁ",
         "morph": "HC/Vqw3fs",
@@ -364,7 +489,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand his",
+        "gloss": "his hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp3ms",
@@ -380,7 +505,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -412,7 +537,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on him",
+        "gloss": "against him",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp3ms",
@@ -460,7 +585,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "to bring back it",
+        "gloss": "to bring it back",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HR/Vhc/Sp3fs",

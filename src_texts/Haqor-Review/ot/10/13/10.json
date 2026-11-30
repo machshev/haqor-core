@@ -1,6 +1,59 @@
 {
   "book": 10,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he went",
+        "position": 0
+      },
+      {
+        "gloss": "by road",
+        "position": 1
+      },
+      {
+        "gloss": "another",
+        "position": 2
+      },
+      {
+        "gloss": "not",
+        "position": 3
+      },
+      {
+        "gloss": "and he did return",
+        "position": 4
+      },
+      {
+        "gloss": "by the road",
+        "position": 5
+      },
+      {
+        "gloss": "which",
+        "position": 6
+      },
+      {
+        "gloss": "he had come",
+        "position": 7
+      },
+      {
+        "gloss": "by",
+        "position": 8
+      },
+      {
+        "gloss": "to",
+        "position": 9
+      },
+      {
+        "gloss": "Beth",
+        "position": 10
+      },
+      {
+        "gloss": "el",
+        "position": 11
+      }
+    ],
+    "translation": "[And he went|0] [by|1] [another|2] [road|1], [and he did|4] [not|3] [return|4] [by the road|5] {[by|8]} [which|6] [he had come|7] [to|9] [Beth|10][el|11]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "and he went",
+        "gloss": "And he went",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HC/Vqw3ms",
@@ -26,7 +79,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "by a way",
+        "gloss": "by road",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HR/Ncbsa",
@@ -58,7 +111,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -74,7 +127,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "he returned",
+        "gloss": "and he did return",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HVqp3ms",
@@ -90,7 +143,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "by the way",
+        "gloss": "by the road",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HRd/Ncbsa",
@@ -138,7 +191,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "by it",
+        "gloss": "by",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3fs",
@@ -170,7 +223,7 @@
           "existing": "bbeeyt-2eel",
           "word": 0
         },
-        "gloss": "Beth-",
+        "gloss": "Beth",
         "language": "he",
         "lemma": "בֵּית אֵל",
         "morph": "HNp",
@@ -186,7 +239,7 @@
           "existing": "bbeeyt-2eel",
           "word": 0
         },
-        "gloss": "-el",
+        "gloss": "el",
         "language": "he",
         "lemma": "בֵּית אֵל",
         "morph": "HNp",

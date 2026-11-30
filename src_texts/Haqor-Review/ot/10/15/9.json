@@ -1,6 +1,47 @@
 {
   "book": 10,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Now in the year",
+        "position": 0
+      },
+      {
+        "gloss": "twentieth",
+        "position": 1
+      },
+      {
+        "gloss": "of Jeroboam",
+        "position": 2
+      },
+      {
+        "gloss": "the king of",
+        "position": 3
+      },
+      {
+        "gloss": "Israel",
+        "position": 4
+      },
+      {
+        "gloss": "reigned",
+        "position": 5
+      },
+      {
+        "gloss": "Asa",
+        "position": 6
+      },
+      {
+        "gloss": "as the king of",
+        "position": 7
+      },
+      {
+        "gloss": "Judah",
+        "position": 8
+      }
+    ],
+    "translation": "[Now in the|0] [twentieth|1] [year|0] [of Jeroboam|2], [the king of|3] [Israel|4], [Asa|6] [reigned|5] {[as|7]} [the king of|7] [Judah|8]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "and in year",
+        "gloss": "Now in the year",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HC/R/Ncfsc",
@@ -26,7 +67,7 @@
           "existing": "3cr",
           "word": 1
         },
-        "gloss": "twenty",
+        "gloss": "twentieth",
         "language": "he",
         "lemma": "עֶשְׂרִים",
         "morph": "HAcbpa",
@@ -92,7 +133,7 @@
           "existing": "mlk",
           "word": 1
         },
-        "gloss": "he became king",
+        "gloss": "reigned",
         "language": "he",
         "lemma": "מָלַךְ",
         "morph": "HVqp3ms",
@@ -127,7 +168,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king of",
+        "gloss": "as the king of",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HNcmsc",

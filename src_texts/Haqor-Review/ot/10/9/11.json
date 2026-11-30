@@ -1,6 +1,99 @@
 {
   "book": 10,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Hiram",
+        "position": 0
+      },
+      {
+        "gloss": "the king of",
+        "position": 1
+      },
+      {
+        "gloss": "Tyre",
+        "position": 2
+      },
+      {
+        "gloss": "had supplied",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "Solomon",
+        "position": 5
+      },
+      {
+        "gloss": "with timber of",
+        "position": 6
+      },
+      {
+        "gloss": "cedar",
+        "position": 7
+      },
+      {
+        "gloss": "and with timber of",
+        "position": 8
+      },
+      {
+        "gloss": "cypress",
+        "position": 9
+      },
+      {
+        "gloss": "and with gold",
+        "position": 10
+      },
+      {
+        "gloss": "according to all of",
+        "position": 11
+      },
+      {
+        "gloss": "his delight",
+        "position": 12
+      },
+      {
+        "gloss": "Then",
+        "position": 13
+      },
+      {
+        "gloss": "gave",
+        "position": 14
+      },
+      {
+        "gloss": "King",
+        "position": 15
+      },
+      {
+        "gloss": "Solomon",
+        "position": 16
+      },
+      {
+        "gloss": "to Hiram",
+        "position": 17
+      },
+      {
+        "gloss": "20",
+        "position": 18
+      },
+      {
+        "gloss": "cities",
+        "position": 19
+      },
+      {
+        "gloss": "in the land of",
+        "position": 20
+      },
+      {
+        "gloss": "Galilee",
+        "position": 21
+      }
+    ],
+    "translation": "[Hiram|0], [the king of|1] [Tyre|2], [had supplied|3] {([object|4])} [Solomon|5] [with timber of|6] [cedar|7] [and with timber of|8] [cypress|9] [and with gold|10], [according to all of|11] [his delight|12]. [Then|13] [King|15] [Solomon|16] [gave|14] [to Hiram|17] [20|18] [cities|19] [in the land of|20] [Galilee|21]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -59,7 +152,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "he had supported",
+        "gloss": "had supplied",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVpp3ms",
@@ -75,7 +168,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -107,7 +200,7 @@
           "existing": "39h",
           "word": 0
         },
-        "gloss": "with wood of",
+        "gloss": "with timber of",
         "language": "he",
         "lemma": "עֵץ",
         "morph": "HR/Ncmpc",
@@ -139,7 +232,7 @@
           "existing": "39h",
           "word": 0
         },
-        "gloss": "and with wood of",
+        "gloss": "and with timber of",
         "language": "he",
         "lemma": "עֵץ",
         "morph": "HC/R/Ncmpc",
@@ -155,7 +248,7 @@
           "existing": "brx",
           "word": 0
         },
-        "gloss": "cypresses",
+        "gloss": "cypress",
         "language": "he",
         "lemma": "בְּרוֹשׁ",
         "morph": "HNcmpa",
@@ -187,7 +280,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "to all",
+        "gloss": "according to all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -203,7 +296,7 @@
           "existing": "7p9",
           "word": 1
         },
-        "gloss": "desire his",
+        "gloss": "his delight",
         "language": "he",
         "lemma": "חֵפֶץ",
         "morph": "HNcmsc/Sp3ms",
@@ -219,7 +312,7 @@
           "existing": "2z",
           "word": 0
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "he",
         "lemma": "אָז",
         "morph": "HD",
@@ -235,7 +328,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "he gave",
+        "gloss": "gave",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqi3ms",
@@ -251,7 +344,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king",
+        "gloss": "King",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -300,7 +393,7 @@
           "existing": "3cr",
           "word": 1
         },
-        "gloss": "twenty",
+        "gloss": "20",
         "language": "he",
         "lemma": "עֶשְׂרִים",
         "morph": "HAcbpa",

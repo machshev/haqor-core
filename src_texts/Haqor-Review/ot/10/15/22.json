@@ -1,6 +1,115 @@
 {
   "book": 10,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And King",
+        "position": 0
+      },
+      {
+        "gloss": "Asa",
+        "position": 1
+      },
+      {
+        "gloss": "summoned",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "all",
+        "position": 4
+      },
+      {
+        "gloss": "Judah",
+        "position": 5
+      },
+      {
+        "gloss": "None",
+        "position": 6
+      },
+      {
+        "gloss": "was exempt",
+        "position": 7
+      },
+      {
+        "gloss": "And they carried away",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "the stones of",
+        "position": 10
+      },
+      {
+        "gloss": "Ramah",
+        "position": 11
+      },
+      {
+        "gloss": "and",
+        "position": 12
+      },
+      {
+        "gloss": "its wood",
+        "position": 13
+      },
+      {
+        "gloss": "with which",
+        "position": 14
+      },
+      {
+        "gloss": "had been building",
+        "position": 15
+      },
+      {
+        "gloss": "Baasha",
+        "position": 16
+      },
+      {
+        "gloss": "And built",
+        "position": 17
+      },
+      {
+        "gloss": "with them",
+        "position": 18
+      },
+      {
+        "gloss": "King",
+        "position": 19
+      },
+      {
+        "gloss": "Asa",
+        "position": 20
+      },
+      {
+        "gloss": "object",
+        "position": 21
+      },
+      {
+        "gloss": "Geba of",
+        "position": 22
+      },
+      {
+        "gloss": "Benjamin",
+        "position": 23
+      },
+      {
+        "gloss": "and",
+        "position": 24
+      },
+      {
+        "gloss": "Mizpah",
+        "position": 25
+      }
+    ],
+    "translation": "[And King|0] [Asa|1] [summoned|2] {([object|3])} [all|4] [Judah|5]. [None|6] {[was|7]} [exempt|7]. [And they carried away|8] {([object|9])} [the stones of|10] [Ramah|11] [and|12] [its wood|13], {[with|14]} [which|14] [Baasha|16] [had been building|15]. [And|17] [with them|18] [King|19] [Asa|20] [built|17] {([object|21])} [Geba of|22] [Benjamin|23] [and|24] [Mizpah|25]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +119,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "and the king",
+        "gloss": "And King",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HC/Td/Ncmsa",
@@ -45,7 +154,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "he made proclamation to",
+        "gloss": "summoned",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HVhp3ms",
@@ -61,7 +170,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -109,7 +218,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "there not",
+        "gloss": "None",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HTn",
@@ -125,7 +234,7 @@
           "existing": "nqh",
           "word": 1
         },
-        "gloss": "was an exempt person",
+        "gloss": "was exempt",
         "language": "he",
         "lemma": "נָקִי",
         "morph": "HAamsa",
@@ -141,7 +250,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "and they carried off",
+        "gloss": "And they carried away",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HC/Vqw3mp",
@@ -157,7 +266,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -205,7 +314,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -221,7 +330,7 @@
           "existing": "39h",
           "word": 0
         },
-        "gloss": "wood its",
+        "gloss": "its wood",
         "language": "he",
         "lemma": "עֵץ",
         "morph": "HNcmpc/Sp3fs",
@@ -237,7 +346,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "with which",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -253,7 +362,7 @@
           "existing": "bnh",
           "word": 2
         },
-        "gloss": "he had built",
+        "gloss": "had been building",
         "language": "he",
         "lemma": "בָּנָה",
         "morph": "HVqp3ms",
@@ -288,7 +397,7 @@
           "existing": "bnh",
           "word": 2
         },
-        "gloss": "and he built",
+        "gloss": "And built",
         "language": "he",
         "lemma": "בָּנָה",
         "morph": "HC/Vqw3ms",
@@ -320,7 +429,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king",
+        "gloss": "King",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -355,7 +464,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -371,7 +480,7 @@
           "existing": "ggaeba3",
           "word": 0
         },
-        "gloss": "Geba",
+        "gloss": "Geba of",
         "language": "he",
         "lemma": "גֶּבַע",
         "morph": "HNp",
@@ -387,7 +496,7 @@
           "existing": "bbineyaamiyn",
           "word": 0
         },
-        "gloss": "of Benjamin",
+        "gloss": "Benjamin",
         "language": "he",
         "lemma": "בִּנְיָמִין",
         "morph": "HNp",
@@ -403,7 +512,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",

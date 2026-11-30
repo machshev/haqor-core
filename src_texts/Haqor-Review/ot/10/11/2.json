@@ -1,6 +1,111 @@
 {
   "book": 10,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "from",
+        "position": 0
+      },
+      {
+        "gloss": "the nations",
+        "position": 1
+      },
+      {
+        "gloss": "about which",
+        "position": 2
+      },
+      {
+        "gloss": "had said",
+        "position": 3
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 4
+      },
+      {
+        "gloss": "to",
+        "position": 5
+      },
+      {
+        "gloss": "the sons of",
+        "position": 6
+      },
+      {
+        "gloss": "Israel",
+        "position": 7
+      },
+      {
+        "gloss": "not",
+        "position": 8
+      },
+      {
+        "gloss": "You must intermarry",
+        "position": 9
+      },
+      {
+        "gloss": "with them",
+        "position": 10
+      },
+      {
+        "gloss": "and they",
+        "position": 11
+      },
+      {
+        "gloss": "not",
+        "position": 12
+      },
+      {
+        "gloss": "must intermarry",
+        "position": 13
+      },
+      {
+        "gloss": "with you",
+        "position": 14
+      },
+      {
+        "gloss": "Surely",
+        "position": 15
+      },
+      {
+        "gloss": "they will turn",
+        "position": 16
+      },
+      {
+        "gloss": "object",
+        "position": 17
+      },
+      {
+        "gloss": "your heart",
+        "position": 18
+      },
+      {
+        "gloss": "after",
+        "position": 19
+      },
+      {
+        "gloss": "their gods",
+        "position": 20
+      },
+      {
+        "gloss": "to them",
+        "position": 21
+      },
+      {
+        "gloss": "clung",
+        "position": 22
+      },
+      {
+        "gloss": "Solomon",
+        "position": 23
+      },
+      {
+        "gloss": "in love",
+        "position": 24
+      }
+    ],
+    "translation": "[from|0] [the nations|1] {[about|2]} [which|2] [Yahweh|4] [had said|3] [to|5] [the sons of|6] [Israel|7], “[You must|9] [not|8] [intermarry|9] [with them|10], [and they|11] [must|13] [not|12] [intermarry|13] [with you|14]. [Surely|15] [they will turn|16] {([object|17])} [your heart|18] [after|19] [their gods|20].” [Solomon|23] [clung|22] [to them|21] [in love|24]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -42,7 +147,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "about which",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -58,7 +163,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "he had said",
+        "gloss": "had said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -106,7 +211,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -154,7 +259,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "you must go",
+        "gloss": "You must intermarry",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqi2mp",
@@ -170,7 +275,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "among them",
+        "gloss": "with them",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3mp",
@@ -218,7 +323,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "they will go",
+        "gloss": "must intermarry",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqi3mp",
@@ -234,7 +339,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "among you",
+        "gloss": "with you",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp2mp",
@@ -250,7 +355,7 @@
           "existing": "kwn",
           "word": 7
         },
-        "gloss": "truly",
+        "gloss": "Surely",
         "language": "he",
         "lemma": "אָכֵן",
         "morph": "HD",
@@ -266,7 +371,7 @@
           "existing": "n6h",
           "word": 1
         },
-        "gloss": "they will turn aside",
+        "gloss": "they will turn",
         "language": "he",
         "lemma": "נָטָה",
         "morph": "HVhi3mp",
@@ -282,7 +387,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -298,7 +403,7 @@
           "existing": "lbb",
           "word": 1
         },
-        "gloss": "heart your",
+        "gloss": "your heart",
         "language": "he",
         "lemma": "לֵבָב",
         "morph": "HNcmsc/Sp2mp",
@@ -330,7 +435,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "gods their",
+        "gloss": "their gods",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp3mp",
@@ -362,7 +467,7 @@
           "existing": "dbq",
           "word": 0
         },
-        "gloss": "he cleaved",
+        "gloss": "clung",
         "language": "he",
         "lemma": "דָּבַק",
         "morph": "HVqp3ms",
@@ -394,7 +499,7 @@
           "existing": "2hb",
           "word": 0
         },
-        "gloss": "to love them",
+        "gloss": "in love",
         "language": "he",
         "lemma": "אָהֵב",
         "morph": "HR/Vqc",

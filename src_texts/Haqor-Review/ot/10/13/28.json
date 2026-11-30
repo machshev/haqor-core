@@ -1,6 +1,91 @@
 {
   "book": 10,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he went",
+        "position": 0
+      },
+      {
+        "gloss": "and he found",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the corpse",
+        "position": 3
+      },
+      {
+        "gloss": "thrown",
+        "position": 4
+      },
+      {
+        "gloss": "in the road",
+        "position": 5
+      },
+      {
+        "gloss": "and the donkey",
+        "position": 6
+      },
+      {
+        "gloss": "and the lion",
+        "position": 7
+      },
+      {
+        "gloss": "standing",
+        "position": 8
+      },
+      {
+        "gloss": "beside",
+        "position": 9
+      },
+      {
+        "gloss": "the corpse",
+        "position": 10
+      },
+      {
+        "gloss": "not",
+        "position": 11
+      },
+      {
+        "gloss": "had eaten",
+        "position": 12
+      },
+      {
+        "gloss": "The lion",
+        "position": 13
+      },
+      {
+        "gloss": "object",
+        "position": 14
+      },
+      {
+        "gloss": "the corpse",
+        "position": 15
+      },
+      {
+        "gloss": "and not",
+        "position": 16
+      },
+      {
+        "gloss": "it had torn apart",
+        "position": 17
+      },
+      {
+        "gloss": "object",
+        "position": 18
+      },
+      {
+        "gloss": "the donkey",
+        "position": 19
+      }
+    ],
+    "translation": "[And he went|0], [and he found|1] {([object|2])} [the corpse|3] [thrown|4] [in the road|5] [and the donkey|6] [and the lion|7] [standing|8] [beside|9] [the corpse|10]. [The lion|13] [had|12] [not|11] [eaten|12] {([object|14])} [the corpse|15], [and|16] [it had|17] [not|16] [torn apart|17] {([object|18])} [the donkey|19]."
+  },
   "source": "ot",
   "verse": 28,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "and he went",
+        "gloss": "And he went",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HC/Vqw3ms",
@@ -42,7 +127,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +143,7 @@
           "existing": "nbl",
           "word": 1
         },
-        "gloss": "corpse his",
+        "gloss": "the corpse",
         "language": "he",
         "lemma": "נְבֵלָה",
         "morph": "HNcfsc/Sp3ms",
@@ -74,7 +159,7 @@
           "existing": "xlk",
           "word": 0
         },
-        "gloss": "thrown down",
+        "gloss": "thrown",
         "language": "he",
         "lemma": "שָׁלַךְ",
         "morph": "HVHsfsa",
@@ -138,7 +223,7 @@
           "existing": "3md",
           "word": 0
         },
-        "gloss": "were standing",
+        "gloss": "standing",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HVqrmpa",
@@ -202,7 +287,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "it had eaten",
+        "gloss": "had eaten",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqp3ms",
@@ -218,7 +303,7 @@
           "existing": "2rh",
           "word": 0
         },
-        "gloss": "the lion",
+        "gloss": "The lion",
         "language": "he",
         "lemma": "אַרְיֵה",
         "morph": "HTd/Ncmsa",
@@ -234,7 +319,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -282,7 +367,7 @@
           "existing": "xbr",
           "word": 0
         },
-        "gloss": "it had mauled",
+        "gloss": "it had torn apart",
         "language": "he",
         "lemma": "שָׁבַר",
         "morph": "HVqp3ms",
@@ -298,7 +383,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",

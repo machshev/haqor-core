@@ -1,6 +1,135 @@
 {
   "book": 10,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And saw",
+        "position": 0
+      },
+      {
+        "gloss": "all",
+        "position": 1
+      },
+      {
+        "gloss": "Israel",
+        "position": 2
+      },
+      {
+        "gloss": "that",
+        "position": 3
+      },
+      {
+        "gloss": "not",
+        "position": 4
+      },
+      {
+        "gloss": "had listened",
+        "position": 5
+      },
+      {
+        "gloss": "the king",
+        "position": 6
+      },
+      {
+        "gloss": "to them",
+        "position": 7
+      },
+      {
+        "gloss": "and answered",
+        "position": 8
+      },
+      {
+        "gloss": "the people",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "the king",
+        "position": 11
+      },
+      {
+        "gloss": "with a word",
+        "position": 12
+      },
+      {
+        "gloss": "saying",
+        "position": 13
+      },
+      {
+        "gloss": "What",
+        "position": 14
+      },
+      {
+        "gloss": "is to us",
+        "position": 15
+      },
+      {
+        "gloss": "portion",
+        "position": 16
+      },
+      {
+        "gloss": "in David",
+        "position": 17
+      },
+      {
+        "gloss": "And no",
+        "position": 18
+      },
+      {
+        "gloss": "inheritance",
+        "position": 19
+      },
+      {
+        "gloss": "in the son of",
+        "position": 20
+      },
+      {
+        "gloss": "Jesse",
+        "position": 21
+      },
+      {
+        "gloss": "To your tents",
+        "position": 22
+      },
+      {
+        "gloss": "Israel",
+        "position": 23
+      },
+      {
+        "gloss": "Now",
+        "position": 24
+      },
+      {
+        "gloss": "see",
+        "position": 25
+      },
+      {
+        "gloss": "your house",
+        "position": 26
+      },
+      {
+        "gloss": "David",
+        "position": 27
+      },
+      {
+        "gloss": "And went",
+        "position": 28
+      },
+      {
+        "gloss": "Israel",
+        "position": 29
+      },
+      {
+        "gloss": "to its tents",
+        "position": 30
+      }
+    ],
+    "translation": "[And|0] [all|1] [Israel|2] [saw|0] [that|3] [the king|6] [had|5] [not|4] [listened|5] [to them|7], [and|8] [the people|9] [answered|8] {([object|10])} [the king|11] {[with|12]} [a word|12], [saying|13], “[What|14] [portion|16] {[is|15]} [to us|15] [in David|17]? [And no|18] [inheritance|19] [in the son of|20] [Jesse|21]! [To your tents|22], [Israel|23]! [Now|24] [see|25] [your house|26], [David|27]!” [And|28] [Israel|29] [went|28] [to its tents|30]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +139,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "and it saw",
+        "gloss": "And saw",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/Vqw3ms",
@@ -90,7 +219,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "he had listened",
+        "gloss": "had listened",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HVqp3ms",
@@ -138,7 +267,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "and they brought back",
+        "gloss": "and answered",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HC/Vhw3mp",
@@ -170,7 +299,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "direct-object marker",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -202,7 +331,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "word",
+        "gloss": "with a word",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmsa",
@@ -234,7 +363,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "what?",
+        "gloss": "What",
         "language": "he",
         "lemma": "מָה",
         "morph": "HTi",
@@ -250,7 +379,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "belongs to us",
+        "gloss": "is to us",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp1cp",
@@ -298,7 +427,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "And no",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -314,7 +443,7 @@
           "existing": "n7l",
           "word": 0
         },
-        "gloss": "an inheritance",
+        "gloss": "inheritance",
         "language": "he",
         "lemma": "נַחֲלָה",
         "morph": "HNcfsa",
@@ -362,7 +491,7 @@
           "existing": "2hl",
           "word": 0
         },
-        "gloss": "to tents your",
+        "gloss": "To your tents",
         "language": "he",
         "lemma": "אֹהֶל",
         "morph": "HR/Ncmpc/Sp2ms",
@@ -378,7 +507,7 @@
           "existing": "yiceraa2eel",
           "word": 0
         },
-        "gloss": "O Israel",
+        "gloss": "Israel",
         "language": "he",
         "lemma": "יִשְׂרָאֵל",
         "morph": "HNp",
@@ -394,7 +523,7 @@
           "existing": "3nh",
           "word": 0
         },
-        "gloss": "now",
+        "gloss": "Now",
         "language": "he",
         "lemma": "עַתָּה",
         "morph": "HD",
@@ -410,7 +539,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "consider",
+        "gloss": "see",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HVqv2ms",
@@ -426,7 +555,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "own house your",
+        "gloss": "your house",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc/Sp2ms",
@@ -442,7 +571,7 @@
           "existing": "ddaawid",
           "word": 0
         },
-        "gloss": "O David",
+        "gloss": "David",
         "language": "he",
         "lemma": "דָּוִד",
         "morph": "HNp",
@@ -458,7 +587,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "and it went",
+        "gloss": "And went",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HC/Vqw3ms",
@@ -490,7 +619,7 @@
           "existing": "2hl",
           "word": 0
         },
-        "gloss": "to tents its",
+        "gloss": "to its tents",
         "language": "he",
         "lemma": "אֹהֶל",
         "morph": "HR/Ncmpc/Sp3ms",
