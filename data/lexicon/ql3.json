@@ -3,9 +3,9 @@
   "root": "קלע",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
-  "gloss": "hanging",
-  "summary": "A textile panel suspended between pillars to enclose the courtyard.",
+  "updated": "2026-11-30",
+  "gloss": "hanging, sling",
+  "summary": "A textile panel suspended between pillars to enclose the courtyard. To hurl a stone with a sling. The selected Benjaminites can aim at a hair and hit it.",
   "words": [
     {
       "lemma": "קֶלַע",
@@ -39,6 +39,33 @@
             }
           ]
         }
+      ]
+    },
+    {
+      "lemma": "קָלַע",
+      "pos": "verb",
+      "gloss": "sling",
+      "stems": [
+        {
+          "stem": "qal",
+          "gloss": "sling",
+          "senses": [
+            {
+              "id": "sling",
+              "gloss": "sling",
+              "definition": "To hurl a stone with a sling. The selected Benjaminites can aim at a hair and hit it.",
+              "evidence": [
+                {
+                  "ref": "Jdg.20.16",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "bdb": [
+        "s.bt.aa"
       ]
     }
   ],

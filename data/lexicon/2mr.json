@@ -4,7 +4,7 @@
   "root": "אמר",
   "status": "reviewed",
   "reviewed": "2026-11-08",
-  "updated": "2026-11-08",
+  "updated": "2026-11-30",
   "tags": [
     "speech",
     "thought",
@@ -12,7 +12,7 @@
     "word-of-god",
     "creation"
   ],
-  "gloss": "say, speak; say in the heart, think; command",
+  "gloss": "say, speak; say in the heart, think; command, utterance, reply",
   "summary": "The Hebrew Bible's ordinary verb of saying: it introduces nearly every reported speech, from \"And God said\" at creation to the prophets' \"Thus says יַהְוֶה\". What is said may be spoken to another, said \"in the heart\" as thought or resolve, or spoken with authority as a command. Its nouns name what is said, and אִמְרָה above all names יַהְוֶה's word, called refined and trusted as his promise. Aramaic, Syriac and Phoenician share the sense \"say\", Arabic has \"command\" and Ge'ez \"show, make known\"; Akkadian and Ugaritic have a verb ʾmr \"see\", which may be the same root.",
   "words": [
     {
@@ -685,6 +685,25 @@
         "phn-amar",
         "moab-amar",
         "arc-amar"
+      ]
+    },
+    {
+      "lemma": "אֵמֶר",
+      "pos": "noun",
+      "gloss": "utterance, reply",
+      "gender": "m",
+      "senses": [
+        {
+          "id": "utterance-reply",
+          "gloss": "utterance, reply",
+          "definition": "A spoken response. Sisera’s mother repeats her own answer after her attendants answer her.",
+          "evidence": [
+            {
+              "ref": "Jdg.5.29",
+              "role": "defining"
+            }
+          ]
+        }
       ]
     }
   ],

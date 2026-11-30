@@ -3,14 +3,14 @@
   "root": "פשט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
-  "gloss": "strip off",
-  "summary": "To remove a garment from someone. Joseph’s brothers strip him of his distinctive tunic.",
+  "updated": "2026-11-30",
+  "gloss": "strip off, make a raid",
+  "summary": "To remove a garment from someone. Joseph’s brothers strip him of his distinctive tunic. To rush out against a target. Zebul tells Abimelech to move against the city at sunrise, and the attacking companies rush against the people in the field.",
   "words": [
     {
       "lemma": "פָּשַׁט",
       "pos": "verb",
-      "gloss": "strip off",
+      "gloss": "strip off, make a raid",
       "stems": [
         {
           "stem": "hiphil",
@@ -24,6 +24,27 @@
                 {
                   "ref": "Gen.37.23",
                   "role": "defining"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "qal",
+          "gloss": "make a raid",
+          "senses": [
+            {
+              "id": "make-a-raid",
+              "gloss": "make a raid",
+              "definition": "To rush out against a target. Zebul tells Abimelech to move against the city at sunrise, and the attacking companies rush against the people in the field.",
+              "evidence": [
+                {
+                  "ref": "Jdg.9.33",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Jdg.9.44",
+                  "role": "example"
                 }
               ]
             }

@@ -3,9 +3,9 @@
   "root": "גרפ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
-  "gloss": "fist",
-  "summary": "The closed hand used to strike another in a quarrel.",
+  "updated": "2026-11-30",
+  "gloss": "fist, sweep away",
+  "summary": "The closed hand used to strike another in a quarrel. To carry off in a rush of water. In Deborah’s song the Kishon sweeps away the enemy.",
   "words": [
     {
       "lemma": "אֶגְרֹף",
@@ -27,6 +27,33 @@
             }
           ]
         }
+      ]
+    },
+    {
+      "lemma": "גָּרַף",
+      "pos": "verb",
+      "gloss": "sweep away",
+      "stems": [
+        {
+          "stem": "qal",
+          "gloss": "sweep away",
+          "senses": [
+            {
+              "id": "sweep-away",
+              "gloss": "sweep away",
+              "definition": "To carry off in a rush of water. In Deborah’s song the Kishon sweeps away the enemy.",
+              "evidence": [
+                {
+                  "ref": "Jdg.5.21",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "bdb": [
+        "c.de.aa"
       ]
     }
   ],

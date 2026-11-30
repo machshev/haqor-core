@@ -2,9 +2,9 @@
   "id": "krr",
   "root": "כרר",
   "status": "draft",
-  "updated": "2026-11-29",
-  "gloss": "pasture",
-  "summary": "A pasture or fat grazing place. The Psalm uses the plural for the fat of pasture, which vanishes like smoke. In Genesis 13:10, כִּכָּר designates the plain along the Jordan. Lot surveys the whole district and sees that it is well watered.",
+  "updated": "2026-11-30",
+  "gloss": "pasture, loaf of bread",
+  "summary": "A pasture or fat grazing place. The Psalm uses the plural for the fat of pasture, which vanishes like smoke. In Genesis 13:10, כִּכָּר designates the plain along the Jordan. Lot surveys the whole district and sees that it is well watered. A single loaf, counted as a portion of bread. Gideon asks the people of Succoth for loaves to feed his exhausted followers.",
   "words": [
     {
       "lemma": "כַּר",
@@ -34,7 +34,7 @@
     },
     {
       "gender": "mf",
-      "gloss": "plain, district",
+      "gloss": "plain, district, loaf of bread",
       "greek": [],
       "lemma": "כִּכָּר",
       "pos": "noun",
@@ -50,13 +50,27 @@
           ],
           "gloss": "river plain",
           "id": "river-plain"
+        },
+        {
+          "id": "loaf-of-bread",
+          "gloss": "loaf of bread",
+          "definition": "A single loaf, counted as a portion of bread. Gideon asks the people of Succoth for loaves to feed his exhausted followers.",
+          "evidence": [
+            {
+              "ref": "Jdg.8.5",
+              "role": "defining"
+            }
+          ]
         }
       ],
       "usage": {
         "opposites": [],
         "parallels": [],
         "phrases": []
-      }
+      },
+      "bdb": [
+        "k.df.ad"
+      ]
     },
     {
       "lemma": "כַּר",

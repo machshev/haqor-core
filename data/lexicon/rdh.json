@@ -3,9 +3,9 @@
   "created": "2026-11-19",
   "root": "רדה",
   "status": "draft",
-  "updated": "2026-11-19",
-  "gloss": "rule, have dominion",
-  "summary": "רָדָה describes ruling or exercising dominion. In Psalm 49 the upright will rule over the wicked in the morning.",
+  "updated": "2026-11-30",
+  "gloss": "rule, have dominion, scrape out, gather",
+  "summary": "רָדָה describes ruling or exercising dominion. In Psalm 49 the upright will rule over the wicked in the morning. To take something out by scraping or scooping. Samson gathers honey from the lion’s carcass into his hands.",
   "words": [
     {
       "lemma": "רָדָה",
@@ -35,6 +35,33 @@
             }
           ]
         }
+      ]
+    },
+    {
+      "lemma": "רָדָה",
+      "pos": "verb",
+      "gloss": "scrape out, gather",
+      "stems": [
+        {
+          "stem": "qal",
+          "gloss": "scrape out, gather",
+          "senses": [
+            {
+              "id": "scrape-out-gather",
+              "gloss": "scrape out, gather",
+              "definition": "To take something out by scraping or scooping. Samson gathers honey from the lion’s carcass into his hands.",
+              "evidence": [
+                {
+                  "ref": "Jdg.14.9",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "bdb": [
+        "t.ba.aa"
       ]
     }
   ],
