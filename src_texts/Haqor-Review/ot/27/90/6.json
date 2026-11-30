@@ -1,6 +1,35 @@
 {
   "book": 27,
   "chapter": 90,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In the morning",
+        "position": 0
+      },
+      {
+        "gloss": "it sprouts",
+        "position": 1
+      },
+      {
+        "gloss": "and passes along",
+        "position": 2
+      },
+      {
+        "gloss": "in the evening",
+        "position": 3
+      },
+      {
+        "gloss": "it withers",
+        "position": 4
+      },
+      {
+        "gloss": "and dries up",
+        "position": 5
+      }
+    ],
+    "translation": "[In the morning|0] [it sprouts|1] [and passes along|2]; [in the evening|3] [it withers|4] [and dries up|5]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "bqr",
           "word": 0
         },
-        "gloss": "morning",
+        "gloss": "In the morning",
         "language": "he",
         "lemma": "בֹּקֶר",
         "morph": "HRd/Ncmsa",
@@ -26,7 +55,7 @@
           "existing": "9w9",
           "word": 0
         },
-        "gloss": "to blossom",
+        "gloss": "it sprouts",
         "language": "he",
         "lemma": "צוּץ",
         "morph": "HVhi3ms",
@@ -42,7 +71,7 @@
           "existing": "7lp",
           "word": 1
         },
-        "gloss": "to pass",
+        "gloss": "and passes along",
         "language": "he",
         "lemma": "חָלַף",
         "morph": "HC/Vqq3ms",
@@ -58,7 +87,7 @@
           "existing": "3rb",
           "word": 0
         },
-        "gloss": "evening",
+        "gloss": "in the evening",
         "language": "he",
         "lemma": "עֶרֶב",
         "morph": "HRd/Ncmsa",
@@ -74,7 +103,7 @@
           "existing": "mwl",
           "word": 0
         },
-        "gloss": "to circumcise",
+        "gloss": "it withers",
         "language": "he",
         "lemma": "מוּל",
         "morph": "HVmi3ms",
@@ -90,7 +119,7 @@
           "existing": "ybx",
           "word": 0
         },
-        "gloss": "to wither",
+        "gloss": "and dries up",
         "language": "he",
         "lemma": "יָבֵשׁ",
         "morph": "HC/Vqq3ms",

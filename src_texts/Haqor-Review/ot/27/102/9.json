@@ -1,6 +1,39 @@
 {
   "book": 27,
   "chapter": 102,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "all",
+        "position": 0
+      },
+      {
+        "gloss": "the day",
+        "position": 1
+      },
+      {
+        "gloss": "taunt me",
+        "position": 2
+      },
+      {
+        "gloss": "My enemies",
+        "position": 3
+      },
+      {
+        "gloss": "those mocking me",
+        "position": 4
+      },
+      {
+        "gloss": "by me",
+        "position": 5
+      },
+      {
+        "gloss": "swear",
+        "position": 6
+      }
+    ],
+    "translation": "[My enemies|3] [taunt me|2] [all|0] [the day|1]; [those mocking me|4] [swear|6] [by me|5]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -26,7 +59,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "day",
+        "gloss": "the day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmsa",
@@ -42,7 +75,7 @@
           "existing": "7rp",
           "word": 0
         },
-        "gloss": "to taunt",
+        "gloss": "taunt me",
         "language": "he",
         "lemma": "חָרַף",
         "morph": "HVpp3cp/Sp1cs",
@@ -58,7 +91,7 @@
           "existing": "2yb",
           "word": 0
         },
-        "gloss": "enemy",
+        "gloss": "My enemies",
         "language": "he",
         "lemma": "אָיַב",
         "morph": "HVqrmpc/Sp1cs",
@@ -74,7 +107,7 @@
           "existing": "hll",
           "word": 0
         },
-        "gloss": "to boast: rave madly",
+        "gloss": "those mocking me",
         "language": "he",
         "lemma": "הָלַל",
         "morph": "HVMsmpc/Sp1cs",
@@ -90,7 +123,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "me",
+        "gloss": "by me",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp1cs",
@@ -106,7 +139,7 @@
           "existing": "xb3",
           "word": 1
         },
-        "gloss": "to swear",
+        "gloss": "swear",
         "language": "he",
         "lemma": "שָׁבַע",
         "morph": "HVNp3cp",

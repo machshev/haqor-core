@@ -1,6 +1,35 @@
 {
   "book": 27,
   "chapter": 111,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "food",
+        "position": 0
+      },
+      {
+        "gloss": "He gives",
+        "position": 1
+      },
+      {
+        "gloss": "to those fearing him",
+        "position": 2
+      },
+      {
+        "gloss": "He remembers",
+        "position": 3
+      },
+      {
+        "gloss": "forever",
+        "position": 4
+      },
+      {
+        "gloss": "his covenant",
+        "position": 5
+      }
+    ],
+    "translation": "[He gives|1] [food|0] [to those fearing him|2]. [He remembers|3] [his covenant|5] [forever|4]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "6rp",
           "word": 1
         },
-        "gloss": "prey",
+        "gloss": "food",
         "language": "he",
         "lemma": "טֶרֶף",
         "morph": "HNcmsa",
@@ -26,7 +55,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "to give: give",
+        "gloss": "He gives",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqp3ms",
@@ -42,7 +71,7 @@
           "existing": "yr2",
           "word": 1
         },
-        "gloss": "afraid",
+        "gloss": "to those fearing him",
         "language": "he",
         "lemma": "יָרֵא",
         "morph": "HR/Aampc/Sp3ms",
@@ -58,7 +87,7 @@
           "existing": "zkr",
           "word": 0
         },
-        "gloss": "to remember",
+        "gloss": "He remembers",
         "language": "he",
         "lemma": "זָכַר",
         "morph": "HVqi3ms",
@@ -74,7 +103,7 @@
           "existing": "3lm",
           "word": 0
         },
-        "gloss": "forever: enduring",
+        "gloss": "forever",
         "language": "he",
         "lemma": "עוֹלָם",
         "morph": "HR/Ncmsa",
@@ -90,7 +119,7 @@
           "existing": "brh",
           "word": 0
         },
-        "gloss": "covenant",
+        "gloss": "his covenant",
         "language": "he",
         "lemma": "בְּרִית",
         "morph": "HNcfsc/Sp3ms",

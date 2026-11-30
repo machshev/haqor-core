@@ -1,6 +1,31 @@
 {
   "book": 27,
   "chapter": 119,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "is a lamp",
+        "position": 0
+      },
+      {
+        "gloss": "to my foot",
+        "position": 1
+      },
+      {
+        "gloss": "Your word",
+        "position": 2
+      },
+      {
+        "gloss": "and a light",
+        "position": 3
+      },
+      {
+        "gloss": "to my path",
+        "position": 4
+      }
+    ],
+    "translation": "[Your word|2] [is a lamp|0] [to my foot|1] [and a light|3] [to my path|4]."
+  },
   "source": "ot",
   "verse": 105,
   "words": [
@@ -10,7 +35,7 @@
           "existing": "nwr",
           "word": 0
         },
-        "gloss": "lamp",
+        "gloss": "is a lamp",
         "language": "he",
         "lemma": "נֵר",
         "morph": "HNcmsa",
@@ -26,7 +51,7 @@
           "existing": "rgl",
           "word": 0
         },
-        "gloss": "foot",
+        "gloss": "to my foot",
         "language": "he",
         "lemma": "רֶגֶל",
         "morph": "HR/Ncfsc/Sp1cs",
@@ -42,7 +67,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "word",
+        "gloss": "Your word",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmsc/Sp2ms",
@@ -58,7 +83,7 @@
           "existing": "2wr",
           "word": 0
         },
-        "gloss": "light",
+        "gloss": "and a light",
         "language": "he",
         "lemma": "אוֹר",
         "morph": "HC/Ncbsa",
@@ -74,7 +99,7 @@
           "existing": "ntb",
           "word": 1
         },
-        "gloss": "path",
+        "gloss": "to my path",
         "language": "he",
         "lemma": "נְתִיבָה",
         "morph": "HR/Ncbsc/Sp1cs",

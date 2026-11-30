@@ -1,6 +1,31 @@
 {
   "book": 27,
   "chapter": 88,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "over me",
+        "position": 0
+      },
+      {
+        "gloss": "pass",
+        "position": 1
+      },
+      {
+        "gloss": "Your indignations",
+        "position": 2
+      },
+      {
+        "gloss": "your terrors",
+        "position": 3
+      },
+      {
+        "gloss": "destroy me",
+        "position": 4
+      }
+    ],
+    "translation": "[Your indignations|2] [pass|1] [over me|0]; [your terrors|3] [destroy me|4]."
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +35,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "over me",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp1cs",
@@ -26,7 +51,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "to pass",
+        "gloss": "pass",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVqp3cp",
@@ -42,7 +67,7 @@
           "existing": "7rh",
           "word": 1
         },
-        "gloss": "burning anger",
+        "gloss": "Your indignations",
         "language": "he",
         "lemma": "חָרוֹן",
         "morph": "HNcmpc/Sp2ms",
@@ -58,7 +83,7 @@
           "existing": "b3t",
           "word": 2
         },
-        "gloss": "terror",
+        "gloss": "your terrors",
         "language": "he",
         "lemma": "בִּעוּתִים",
         "morph": "HNcmpc/Sp2ms",
@@ -74,7 +99,7 @@
           "existing": "9mt",
           "word": 0
         },
-        "gloss": "to destroy",
+        "gloss": "destroy me",
         "language": "he",
         "lemma": "צָמַת",
         "morph": "HVlp3cp/Sp1cs",

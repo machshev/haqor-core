@@ -1,6 +1,31 @@
 {
   "book": 27,
   "chapter": 94,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "the widow",
+        "position": 0
+      },
+      {
+        "gloss": "and the sojourner",
+        "position": 1
+      },
+      {
+        "gloss": "They kill",
+        "position": 2
+      },
+      {
+        "gloss": "and the fatherless",
+        "position": 3
+      },
+      {
+        "gloss": "they murder",
+        "position": 4
+      }
+    ],
+    "translation": "[They kill|2] [the widow|0] [and the sojourner|1], [and|3] [they murder|4] [the fatherless|3]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +35,7 @@
           "existing": "2lmn",
           "word": 0
         },
-        "gloss": "widow",
+        "gloss": "the widow",
         "language": "he",
         "lemma": "אַלְמָנָה",
         "morph": "HNcfsa",
@@ -26,7 +51,7 @@
           "existing": "gwr",
           "word": 1
         },
-        "gloss": "sojourner",
+        "gloss": "and the sojourner",
         "language": "he",
         "lemma": "גֵּר",
         "morph": "HC/Ncmsa",
@@ -42,7 +67,7 @@
           "existing": "hrg",
           "word": 0
         },
-        "gloss": "to kill",
+        "gloss": "They kill",
         "language": "he",
         "lemma": "הָרַג",
         "morph": "HVqi3mp",
@@ -58,7 +83,7 @@
           "existing": "ytm",
           "word": 0
         },
-        "gloss": "orphan",
+        "gloss": "and the fatherless",
         "language": "he",
         "lemma": "יָתוֹם",
         "morph": "HC/Ncmpa",
@@ -74,7 +99,7 @@
           "existing": "r97",
           "word": 0
         },
-        "gloss": "to murder",
+        "gloss": "they murder",
         "language": "he",
         "lemma": "רָצַח",
         "morph": "HVpi3mp",

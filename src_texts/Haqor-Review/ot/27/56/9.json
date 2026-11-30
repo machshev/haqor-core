@@ -1,6 +1,43 @@
 {
   "book": 27,
   "chapter": 56,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "my wandering",
+        "position": 0
+      },
+      {
+        "gloss": "record",
+        "position": 1
+      },
+      {
+        "gloss": "You",
+        "position": 2
+      },
+      {
+        "gloss": "Put",
+        "position": 3
+      },
+      {
+        "gloss": "my tears",
+        "position": 4
+      },
+      {
+        "gloss": "in your wineskin",
+        "position": 5
+      },
+      {
+        "gloss": "Are they not",
+        "position": 6
+      },
+      {
+        "gloss": "in your record",
+        "position": 7
+      }
+    ],
+    "translation": "[You|2] [record|1] [my wandering|0]. [Put|3] [my tears|4] [in your wineskin|5]. [Are they not|6] [in your record|7]?"
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "nwd",
           "word": 2
         },
-        "gloss": "wandering",
+        "gloss": "my wandering",
         "language": "he",
         "lemma": "נוֹד",
         "morph": "HNcmsc/Sp1cs",
@@ -26,7 +63,7 @@
           "existing": "spr",
           "word": 1
         },
-        "gloss": "to recount",
+        "gloss": "record",
         "language": "he",
         "lemma": "סָפַר",
         "morph": "HVqp2ms",
@@ -42,7 +79,7 @@
           "existing": "2nt",
           "word": 0
         },
-        "gloss": "you(m.s.)",
+        "gloss": "You",
         "language": "he",
         "lemma": "אַתָּה",
         "morph": "HPp2ms",
@@ -58,7 +95,7 @@
           "existing": "cwm",
           "word": 0
         },
-        "gloss": "to set: put",
+        "gloss": "Put",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HVqv2ms/Sh",
@@ -74,7 +111,7 @@
           "existing": "dm3",
           "word": 0
         },
-        "gloss": "tears",
+        "gloss": "my tears",
         "language": "he",
         "lemma": "דִּמְעָה",
         "morph": "HNcfsc/Sp1cs",
@@ -90,7 +127,7 @@
           "existing": "n2d",
           "word": 0
         },
-        "gloss": "wineskin",
+        "gloss": "in your wineskin",
         "language": "he",
         "lemma": "נֹאד",
         "morph": "HR/Ncmsc/Sp2ms",
@@ -106,7 +143,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "Are they not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTi/Tn",
@@ -122,7 +159,7 @@
           "existing": "spr",
           "word": 6
         },
-        "gloss": "scroll",
+        "gloss": "in your record",
         "language": "he",
         "lemma": "סִפְרָה",
         "morph": "HR/Ncfsc/Sp2ms",

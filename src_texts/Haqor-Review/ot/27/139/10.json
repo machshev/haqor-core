@@ -1,6 +1,35 @@
 {
   "book": 27,
   "chapter": 139,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "even",
+        "position": 0
+      },
+      {
+        "gloss": "there",
+        "position": 1
+      },
+      {
+        "gloss": "your hand",
+        "position": 2
+      },
+      {
+        "gloss": "will lead me",
+        "position": 3
+      },
+      {
+        "gloss": "and will hold me",
+        "position": 4
+      },
+      {
+        "gloss": "your right hand",
+        "position": 5
+      }
+    ],
+    "translation": "[even|0] [there|1] [your hand|2] [will lead me|3], [and|4] [your right hand|5] [will hold me|4]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "gmm",
           "word": 0
         },
-        "gloss": "also",
+        "gloss": "even",
         "language": "he",
         "lemma": "גַּם",
         "morph": "HTa",
@@ -42,7 +71,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand",
+        "gloss": "your hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp2ms",
@@ -58,7 +87,7 @@
           "existing": "n7h",
           "word": 0
         },
-        "gloss": "to lead",
+        "gloss": "will lead me",
         "language": "he",
         "lemma": "נָחָה",
         "morph": "HVhi3fs/Sp1cs",
@@ -74,7 +103,7 @@
           "existing": "27z",
           "word": 0
         },
-        "gloss": "to grasp",
+        "gloss": "and will hold me",
         "language": "he",
         "lemma": "אָחַז",
         "morph": "HC/Vqi3fs/Sp1cs",
@@ -90,7 +119,7 @@
           "existing": "ymn",
           "word": 0
         },
-        "gloss": "right",
+        "gloss": "your right hand",
         "language": "he",
         "lemma": "יָמִין",
         "morph": "HNcfsc/Sp2ms",

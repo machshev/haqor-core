@@ -1,6 +1,35 @@
 {
   "book": 27,
   "chapter": 69,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "a stranger",
+        "position": 0
+      },
+      {
+        "gloss": "I have become",
+        "position": 1
+      },
+      {
+        "gloss": "to my brothers",
+        "position": 2
+      },
+      {
+        "gloss": "and a foreigner",
+        "position": 3
+      },
+      {
+        "gloss": "to the sons of",
+        "position": 4
+      },
+      {
+        "gloss": "my mother",
+        "position": 5
+      }
+    ],
+    "translation": "[I have become|1] [a stranger|0] [to my brothers|2] [and a foreigner|3] [to the sons of|4] [my mother|5]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "zwr",
           "word": 0
         },
-        "gloss": "be a stranger",
+        "gloss": "a stranger",
         "language": "he",
         "lemma": "זוּר",
         "morph": "HVHsmsa",
@@ -26,7 +55,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "to be",
+        "gloss": "I have become",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp1cs",
@@ -42,7 +71,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "brother: male-sibling",
+        "gloss": "to my brothers",
         "language": "he",
         "lemma": "אָח",
         "morph": "HR/Ncmpc/Sp1cs",
@@ -58,7 +87,7 @@
           "existing": "nkr",
           "word": 1
         },
-        "gloss": "foreign",
+        "gloss": "and a foreigner",
         "language": "he",
         "lemma": "נָכְרִי",
         "morph": "HC/Aamsa",
@@ -74,7 +103,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: descendant/people",
+        "gloss": "to the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HR/Ncmpc",
@@ -90,7 +119,7 @@
           "existing": "2mm",
           "word": 1
         },
-        "gloss": "mother",
+        "gloss": "my mother",
         "language": "he",
         "lemma": "אֵם",
         "morph": "HNcfsc/Sp1cs",

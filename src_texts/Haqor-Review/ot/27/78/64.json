@@ -1,6 +1,35 @@
 {
   "book": 27,
   "chapter": 78,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "His priests",
+        "position": 0
+      },
+      {
+        "gloss": "by the sword",
+        "position": 1
+      },
+      {
+        "gloss": "fell",
+        "position": 2
+      },
+      {
+        "gloss": "and his widows",
+        "position": 3
+      },
+      {
+        "gloss": "did not",
+        "position": 4
+      },
+      {
+        "gloss": "weep",
+        "position": 5
+      }
+    ],
+    "translation": "[His priests|0] [fell|2] [by the sword|1], [and his widows|3] [did not|4] [weep|5]."
+  },
   "source": "ot",
   "verse": 64,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "khn",
           "word": 0
         },
-        "gloss": "priest",
+        "gloss": "His priests",
         "language": "he",
         "lemma": "כֹּהֵן",
         "morph": "HNcmpc/Sp3ms",
@@ -26,7 +55,7 @@
           "existing": "7rb",
           "word": 0
         },
-        "gloss": "sword",
+        "gloss": "by the sword",
         "language": "he",
         "lemma": "חֶרֶב",
         "morph": "HRd/Ncfsa",
@@ -42,7 +71,7 @@
           "existing": "npl",
           "word": 0
         },
-        "gloss": "to fall: kill",
+        "gloss": "fell",
         "language": "he",
         "lemma": "נָפַל",
         "morph": "HVqp3cp",
@@ -58,7 +87,7 @@
           "existing": "2lmn",
           "word": 0
         },
-        "gloss": "widow",
+        "gloss": "and his widows",
         "language": "he",
         "lemma": "אַלְמָנָה",
         "morph": "HC/Ncfpc/Sp3ms",
@@ -74,7 +103,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "did not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -90,7 +119,7 @@
           "existing": "bkh",
           "word": 0
         },
-        "gloss": "to weep",
+        "gloss": "weep",
         "language": "he",
         "lemma": "בָּכָה",
         "morph": "HVqi3fp",

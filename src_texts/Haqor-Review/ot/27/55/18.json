@@ -1,6 +1,39 @@
 {
   "book": 27,
   "chapter": 55,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Evening",
+        "position": 0
+      },
+      {
+        "gloss": "and morning",
+        "position": 1
+      },
+      {
+        "gloss": "and noon",
+        "position": 2
+      },
+      {
+        "gloss": "let me complain",
+        "position": 3
+      },
+      {
+        "gloss": "and moan",
+        "position": 4
+      },
+      {
+        "gloss": "and he will hear",
+        "position": 5
+      },
+      {
+        "gloss": "my voice",
+        "position": 6
+      }
+    ],
+    "translation": "[Evening|0] [and morning|1] [and noon|2], [let me complain|3] [and moan|4], [and he will hear|5] [my voice|6]."
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "3rb",
           "word": 0
         },
-        "gloss": "evening",
+        "gloss": "Evening",
         "language": "he",
         "lemma": "עֶרֶב",
         "morph": "HNcmsa",
@@ -26,7 +59,7 @@
           "existing": "bqr",
           "word": 0
         },
-        "gloss": "morning",
+        "gloss": "and morning",
         "language": "he",
         "lemma": "בֹּקֶר",
         "morph": "HC/Ncmsa",
@@ -42,7 +75,7 @@
           "existing": "9hr",
           "word": 0
         },
-        "gloss": "midday",
+        "gloss": "and noon",
         "language": "he",
         "lemma": "צֹ֫הַר",
         "morph": "HC/Ncmpa",
@@ -58,7 +91,7 @@
           "existing": "cy7",
           "word": 1
         },
-        "gloss": "to muse",
+        "gloss": "let me complain",
         "language": "he",
         "lemma": "שִׂיחַ",
         "morph": "HVqh1cs",
@@ -74,7 +107,7 @@
           "existing": "hmh",
           "word": 0
         },
-        "gloss": "to roar",
+        "gloss": "and moan",
         "language": "he",
         "lemma": "הָמָה",
         "morph": "HC/Vqh1cs",
@@ -90,7 +123,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "to hear: hear",
+        "gloss": "and he will hear",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HC/Vqw3ms",
@@ -106,7 +139,7 @@
           "existing": "qwl",
           "word": 0
         },
-        "gloss": "voice",
+        "gloss": "my voice",
         "language": "he",
         "lemma": "קוֹל",
         "morph": "HNcmsc/Sp1cs",

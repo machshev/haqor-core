@@ -1,6 +1,43 @@
 {
   "book": 27,
   "chapter": 89,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The north",
+        "position": 0
+      },
+      {
+        "gloss": "and the south",
+        "position": 1
+      },
+      {
+        "gloss": "you",
+        "position": 2
+      },
+      {
+        "gloss": "created them",
+        "position": 3
+      },
+      {
+        "gloss": "Tabor",
+        "position": 4
+      },
+      {
+        "gloss": "and Hermon",
+        "position": 5
+      },
+      {
+        "gloss": "in your name",
+        "position": 6
+      },
+      {
+        "gloss": "shout joyfully",
+        "position": 7
+      }
+    ],
+    "translation": "[The north|0] [and the south|1], [you|2] [created them|3]; [Tabor|4] [and Hermon|5] [shout joyfully|7] [in your name|6]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "9pn",
           "word": 0
         },
-        "gloss": "north",
+        "gloss": "The north",
         "language": "he",
         "lemma": "צָפוֹן",
         "morph": "HNcfsa",
@@ -26,7 +63,7 @@
           "existing": "ymn",
           "word": 0
         },
-        "gloss": "right: south",
+        "gloss": "and the south",
         "language": "he",
         "lemma": "יָמִין",
         "morph": "HC/Ncfsa",
@@ -42,7 +79,7 @@
           "existing": "2nt",
           "word": 0
         },
-        "gloss": "you(m.s.)",
+        "gloss": "you",
         "language": "he",
         "lemma": "אַתָּה",
         "morph": "HPp2ms",
@@ -58,7 +95,7 @@
           "existing": "br2",
           "word": 0
         },
-        "gloss": "to create",
+        "gloss": "created them",
         "language": "he",
         "lemma": "בָּרָא",
         "morph": "HVqp2ms/Sp3mp",
@@ -91,7 +128,7 @@
           "existing": "7aeremwon",
           "word": 0
         },
-        "gloss": "Hermon",
+        "gloss": "and Hermon",
         "language": "he",
         "lemma": "חֶרְמוֹן",
         "morph": "HC/Np",
@@ -107,7 +144,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "name",
+        "gloss": "in your name",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HR/Ncmsc/Sp2ms",
@@ -123,7 +160,7 @@
           "existing": "rnn",
           "word": 0
         },
-        "gloss": "to sing",
+        "gloss": "shout joyfully",
         "language": "he",
         "lemma": "רָנַן",
         "morph": "HVpi3mp",

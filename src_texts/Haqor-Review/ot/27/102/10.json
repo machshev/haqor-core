@@ -1,6 +1,39 @@
 {
   "book": 27,
   "chapter": 102,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "ashes",
+        "position": 1
+      },
+      {
+        "gloss": "like bread",
+        "position": 2
+      },
+      {
+        "gloss": "I have eaten",
+        "position": 3
+      },
+      {
+        "gloss": "and my drink",
+        "position": 4
+      },
+      {
+        "gloss": "with weeping",
+        "position": 5
+      },
+      {
+        "gloss": "I mix",
+        "position": 6
+      }
+    ],
+    "translation": "[For|0] [I have eaten|3] [ashes|1] [like bread|2], [and|4] [I mix|6] [my drink|4] [with weeping|5]"
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -42,7 +75,7 @@
           "existing": "l7m",
           "word": 0
         },
-        "gloss": "food: bread",
+        "gloss": "like bread",
         "language": "he",
         "lemma": "לֶחֶם",
         "morph": "HRd/Ncbsa",
@@ -58,7 +91,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "to eat",
+        "gloss": "I have eaten",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqp1cs",
@@ -74,7 +107,7 @@
           "existing": "xqh",
           "word": 2
         },
-        "gloss": "drink",
+        "gloss": "and my drink",
         "language": "he",
         "lemma": "שִׁקּוּי",
         "morph": "HC/Ncmpc/Sp1cs",
@@ -90,7 +123,7 @@
           "existing": "bkh",
           "word": 1
         },
-        "gloss": "weeping",
+        "gloss": "with weeping",
         "language": "he",
         "lemma": "בְּכִי",
         "morph": "HR/Ncmsa",
@@ -106,7 +139,7 @@
           "existing": "msk",
           "word": 1
         },
-        "gloss": "to mix",
+        "gloss": "I mix",
         "language": "he",
         "lemma": "מָסַךְ",
         "morph": "HVqp1cs",

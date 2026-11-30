@@ -1,6 +1,43 @@
 {
   "book": 27,
   "chapter": 89,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "You",
+        "position": 0
+      },
+      {
+        "gloss": "shattered",
+        "position": 1
+      },
+      {
+        "gloss": "like a slain one",
+        "position": 2
+      },
+      {
+        "gloss": "Rahab",
+        "position": 3
+      },
+      {
+        "gloss": "with the arm of",
+        "position": 4
+      },
+      {
+        "gloss": "your strength",
+        "position": 5
+      },
+      {
+        "gloss": "you scattered",
+        "position": 6
+      },
+      {
+        "gloss": "your enemies",
+        "position": 7
+      }
+    ],
+    "translation": "[You|0] [shattered|1] [Rahab|3] [like a slain one|2]; [with the arm of|4] [your strength|5] [you scattered|6] [your enemies|7]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "2nt",
           "word": 0
         },
-        "gloss": "you(m.s.)",
+        "gloss": "You",
         "language": "he",
         "lemma": "אַתָּה",
         "morph": "HPp2ms",
@@ -26,7 +63,7 @@
           "existing": "dk2",
           "word": 0
         },
-        "gloss": "to crush",
+        "gloss": "shattered",
         "language": "he",
         "lemma": "דָּכָא",
         "morph": "HVpp2ms",
@@ -42,7 +79,7 @@
           "existing": "7ll",
           "word": 1
         },
-        "gloss": "slain: killed",
+        "gloss": "like a slain one",
         "language": "he",
         "lemma": "חָלָל",
         "morph": "HRd/Aamsa",
@@ -74,7 +111,7 @@
           "existing": "zr3",
           "word": 2
         },
-        "gloss": "arm",
+        "gloss": "with the arm of",
         "language": "he",
         "lemma": "זְרוֹעַ",
         "morph": "HR/Ncbsc",
@@ -90,7 +127,7 @@
           "existing": "3zz",
           "word": 0
         },
-        "gloss": "strength",
+        "gloss": "your strength",
         "language": "he",
         "lemma": "עֹז",
         "morph": "HNcmsc/Sp2ms",
@@ -106,7 +143,7 @@
           "existing": "pzr",
           "word": 0
         },
-        "gloss": "to scatter",
+        "gloss": "you scattered",
         "language": "he",
         "lemma": "פָּזַר",
         "morph": "HVpp2ms",
@@ -122,7 +159,7 @@
           "existing": "2yb",
           "word": 0
         },
-        "gloss": "enemy",
+        "gloss": "your enemies",
         "language": "he",
         "lemma": "אָיַב",
         "morph": "HVqrmpc/Sp2ms",

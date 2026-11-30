@@ -1,6 +1,35 @@
 {
   "book": 27,
   "chapter": 80,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "You have made us",
+        "position": 0
+      },
+      {
+        "gloss": "strife",
+        "position": 1
+      },
+      {
+        "gloss": "to our neighbors",
+        "position": 2
+      },
+      {
+        "gloss": "and our enemies",
+        "position": 3
+      },
+      {
+        "gloss": "mock",
+        "position": 4
+      },
+      {
+        "gloss": "among themselves",
+        "position": 5
+      }
+    ],
+    "translation": "[You have made us|0] [strife|1] [to our neighbors|2], [and our enemies|3] [mock|4] [among themselves|5]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "cwm",
           "word": 0
         },
-        "gloss": "to set: make",
+        "gloss": "You have made us",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HVqi2ms/Sp1cp",
@@ -42,7 +71,7 @@
           "existing": "xkn",
           "word": 2
         },
-        "gloss": "neighboring",
+        "gloss": "to our neighbors",
         "language": "he",
         "lemma": "שָׁכֵן",
         "morph": "HR/Aampc/Sp1cp",
@@ -58,7 +87,7 @@
           "existing": "2yb",
           "word": 0
         },
-        "gloss": "enemy",
+        "gloss": "and our enemies",
         "language": "he",
         "lemma": "אָיַב",
         "morph": "HC/Vqrmpc/Sp1cp",
@@ -74,7 +103,7 @@
           "existing": "l3g",
           "word": 0
         },
-        "gloss": "to mock",
+        "gloss": "mock",
         "language": "he",
         "lemma": "לָעַג",
         "morph": "HVqi3mp",
@@ -90,7 +119,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "them",
+        "gloss": "among themselves",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3mp",

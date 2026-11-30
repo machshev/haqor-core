@@ -1,6 +1,35 @@
 {
   "book": 27,
   "chapter": 83,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "As fire",
+        "position": 0
+      },
+      {
+        "gloss": "burns",
+        "position": 1
+      },
+      {
+        "gloss": "a forest",
+        "position": 2
+      },
+      {
+        "gloss": "and as flame",
+        "position": 3
+      },
+      {
+        "gloss": "kindles",
+        "position": 4
+      },
+      {
+        "gloss": "mountains",
+        "position": 5
+      }
+    ],
+    "translation": "[As fire|0] [burns|1] [a forest|2], [and as flame|3] [kindles|4] [mountains|5],"
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "2xh",
           "word": 0
         },
-        "gloss": "fire",
+        "gloss": "As fire",
         "language": "he",
         "lemma": "אֵשׁ",
         "morph": "HR/Ncbsa",
@@ -26,7 +55,7 @@
           "existing": "b3r",
           "word": 0
         },
-        "gloss": "to burn: burn",
+        "gloss": "burns",
         "language": "he",
         "lemma": "בָּעַר",
         "morph": "HVqi3fs",
@@ -42,7 +71,7 @@
           "existing": "y3r",
           "word": 0
         },
-        "gloss": "wood",
+        "gloss": "a forest",
         "language": "he",
         "lemma": "יַעַר",
         "morph": "HNcmsa",
@@ -58,7 +87,7 @@
           "existing": "lhb",
           "word": 0
         },
-        "gloss": "flame",
+        "gloss": "and as flame",
         "language": "he",
         "lemma": "לֶהָבָה",
         "morph": "HC/R/Ncfsa",
@@ -74,7 +103,7 @@
           "existing": "lh6",
           "word": 0
         },
-        "gloss": "to kindle",
+        "gloss": "kindles",
         "language": "he",
         "lemma": "לָהַט",
         "morph": "HVpi3fs",
@@ -90,7 +119,7 @@
           "existing": "hrr",
           "word": 0
         },
-        "gloss": "mountain: mount",
+        "gloss": "mountains",
         "language": "he",
         "lemma": "הַר",
         "morph": "HNcmpa",

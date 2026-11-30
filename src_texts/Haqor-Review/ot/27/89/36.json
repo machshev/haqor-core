@@ -1,6 +1,35 @@
 {
   "book": 27,
   "chapter": 89,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Once for all",
+        "position": 0
+      },
+      {
+        "gloss": "I have sworn",
+        "position": 1
+      },
+      {
+        "gloss": "by my holiness",
+        "position": 2
+      },
+      {
+        "gloss": "never",
+        "position": 3
+      },
+      {
+        "gloss": "to David",
+        "position": 4
+      },
+      {
+        "gloss": "I will lie",
+        "position": 5
+      }
+    ],
+    "translation": "[Once for all|0] [I have sworn|1] [by my holiness|2], ‘[I will|5] [never|3] [lie|5] [to David|4]!"
+  },
   "source": "ot",
   "verse": 36,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "one",
+        "gloss": "Once for all",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HAcfsa",
@@ -26,7 +55,7 @@
           "existing": "xb3",
           "word": 1
         },
-        "gloss": "to swear",
+        "gloss": "I have sworn",
         "language": "he",
         "lemma": "שָׁבַע",
         "morph": "HVNp1cs",
@@ -42,7 +71,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "holiness",
+        "gloss": "by my holiness",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HR/Ncmsc/Sp1cs",
@@ -58,7 +87,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if: surely no",
+        "gloss": "never",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -74,7 +103,7 @@
           "existing": "ddaawid",
           "word": 0
         },
-        "gloss": "David",
+        "gloss": "to David",
         "language": "he",
         "lemma": "דָּוִד",
         "morph": "HR/Np",
@@ -90,7 +119,7 @@
           "existing": "kzb",
           "word": 0
         },
-        "gloss": "to lie",
+        "gloss": "I will lie",
         "language": "he",
         "lemma": "כָּזַב",
         "morph": "HVpi1cs",

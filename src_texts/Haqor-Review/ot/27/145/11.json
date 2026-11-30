@@ -1,6 +1,31 @@
 {
   "book": 27,
   "chapter": 145,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "the glory of",
+        "position": 0
+      },
+      {
+        "gloss": "your kingdom",
+        "position": 1
+      },
+      {
+        "gloss": "They will tell",
+        "position": 2
+      },
+      {
+        "gloss": "and of your power",
+        "position": 3
+      },
+      {
+        "gloss": "they will speak",
+        "position": 4
+      }
+    ],
+    "translation": "[They will tell|2] [the glory of|0] [your kingdom|1], [and|3] [they will speak|4] [of your power|3],"
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +35,7 @@
           "existing": "kbd",
           "word": 0
         },
-        "gloss": "glory",
+        "gloss": "the glory of",
         "language": "he",
         "lemma": "כָּבוֹד",
         "morph": "HNcbsc",
@@ -26,7 +51,7 @@
           "existing": "mlk",
           "word": 3
         },
-        "gloss": "royalty",
+        "gloss": "your kingdom",
         "language": "he",
         "lemma": "מַלְכוּת",
         "morph": "HNcfsc/Sp2ms",
@@ -42,7 +67,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "They will tell",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqi3mp",
@@ -58,7 +83,7 @@
           "existing": "gbr",
           "word": 2
         },
-        "gloss": "might",
+        "gloss": "and of your power",
         "language": "he",
         "lemma": "גְּבוּרָה",
         "morph": "HC/Ncfsc/Sp2ms",
@@ -74,7 +99,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "to speak: speak",
+        "gloss": "they will speak",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpi3mp",

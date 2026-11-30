@@ -1,6 +1,43 @@
 {
   "book": 27,
   "chapter": 115,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "ears",
+        "position": 0
+      },
+      {
+        "gloss": "they have",
+        "position": 1
+      },
+      {
+        "gloss": "but not",
+        "position": 2
+      },
+      {
+        "gloss": "they do hear",
+        "position": 3
+      },
+      {
+        "gloss": "noses",
+        "position": 4
+      },
+      {
+        "gloss": "they have",
+        "position": 5
+      },
+      {
+        "gloss": "but not",
+        "position": 6
+      },
+      {
+        "gloss": "they do smell",
+        "position": 7
+      }
+    ],
+    "translation": "[they have|1] [ears|0], [but|2] [they do|3] [not|2] [hear|3]; [they have|5] [noses|4], [but|6] [they do|7] [not|6] [smell|7]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "2zn",
           "word": 0
         },
-        "gloss": "ear",
+        "gloss": "ears",
         "language": "he",
         "lemma": "אֹזֶן",
         "morph": "HNcfda",
@@ -26,7 +63,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "them",
+        "gloss": "they have",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3mp",
@@ -42,7 +79,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "but not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -58,7 +95,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "to hear: hear",
+        "gloss": "they do hear",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HVqi3mp",
@@ -74,10 +111,10 @@
           "existing": "2np",
           "word": 0
         },
-        "gloss": "face: nose",
+        "gloss": "noses",
         "language": "he",
         "lemma": "אַף",
-        "morph": "HTa",
+        "morph": "HNcmsa",
         "root": "אנפ",
         "segments": "אַף"
       },
@@ -90,7 +127,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "them",
+        "gloss": "they have",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3mp",
@@ -106,7 +143,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "but not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -122,7 +159,7 @@
           "existing": "rw7",
           "word": 3
         },
-        "gloss": "to smell",
+        "gloss": "they do smell",
         "language": "he",
         "lemma": "רִיחַ",
         "morph": "HVhi3mp/Sn",

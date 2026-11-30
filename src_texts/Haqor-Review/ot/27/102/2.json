@@ -1,6 +1,35 @@
 {
   "book": 27,
   "chapter": 102,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Yahweh",
+        "position": 0
+      },
+      {
+        "gloss": "Hear",
+        "position": 1
+      },
+      {
+        "gloss": "my prayer",
+        "position": 2
+      },
+      {
+        "gloss": "my cry",
+        "position": 3
+      },
+      {
+        "gloss": "unto you",
+        "position": 4
+      },
+      {
+        "gloss": "let come",
+        "position": 5
+      }
+    ],
+    "translation": "[Hear|1] [my prayer|2], [Yahweh|0]; [let|5] [my cry|3] [come|5] [unto you|4]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -26,7 +55,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "to hear: hear",
+        "gloss": "Hear",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HVqv2ms/Sh",
@@ -42,7 +71,7 @@
           "existing": "pll",
           "word": 1
         },
-        "gloss": "prayer",
+        "gloss": "my prayer",
         "language": "he",
         "lemma": "תְּפִלָּה",
         "morph": "HNcfsc/Sp1cs",
@@ -58,7 +87,7 @@
           "existing": "xw3",
           "word": 2
         },
-        "gloss": "cry",
+        "gloss": "my cry",
         "language": "he",
         "lemma": "שַׁוְעָה",
         "morph": "HC/Ncfsc/Sp1cs",
@@ -74,7 +103,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to(wards)",
+        "gloss": "unto you",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR/Sp2ms",
@@ -90,7 +119,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "to come (in): come",
+        "gloss": "let come",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqi3fs",

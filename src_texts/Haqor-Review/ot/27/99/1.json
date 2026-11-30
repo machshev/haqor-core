@@ -1,6 +1,43 @@
 {
   "book": 27,
   "chapter": 99,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Yahweh",
+        "position": 0
+      },
+      {
+        "gloss": "reigns",
+        "position": 1
+      },
+      {
+        "gloss": "let tremble",
+        "position": 2
+      },
+      {
+        "gloss": "the peoples",
+        "position": 3
+      },
+      {
+        "gloss": "sitting above",
+        "position": 4
+      },
+      {
+        "gloss": "the cherubim",
+        "position": 5
+      },
+      {
+        "gloss": "let quake",
+        "position": 6
+      },
+      {
+        "gloss": "the earth",
+        "position": 7
+      }
+    ],
+    "translation": "[Yahweh|0] [reigns|1]—[let|2] [the peoples|3] [tremble|2]— [sitting above|4] [the cherubim|5]; [let|6] [the earth|7] [quake|6]!"
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -26,7 +63,7 @@
           "existing": "mlk",
           "word": 1
         },
-        "gloss": "to reign",
+        "gloss": "reigns",
         "language": "he",
         "lemma": "מָלַךְ",
         "morph": "HVqp3ms",
@@ -42,7 +79,7 @@
           "existing": "rgz",
           "word": 0
         },
-        "gloss": "to tremble",
+        "gloss": "let tremble",
         "language": "he",
         "lemma": "רָגַז",
         "morph": "HVqi3mp",
@@ -58,7 +95,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people",
+        "gloss": "the peoples",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmpa",
@@ -74,7 +111,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "to dwell",
+        "gloss": "sitting above",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HVqrmsa",
@@ -90,7 +127,7 @@
           "existing": "krb",
           "word": 0
         },
-        "gloss": "cherub",
+        "gloss": "the cherubim",
         "language": "he",
         "lemma": "כְּרוּב",
         "morph": "HNcmpa",
@@ -108,7 +145,7 @@
           },
           "word": 0
         },
-        "gloss": "to shake",
+        "gloss": "let quake",
         "language": "he",
         "lemma": "נוּט",
         "morph": "HVqi3fs",
@@ -124,7 +161,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land: country/planet",
+        "gloss": "the earth",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HTd/Ncbsa",

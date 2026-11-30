@@ -1,6 +1,39 @@
 {
   "book": 27,
   "chapter": 111,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The works",
+        "position": 0
+      },
+      {
+        "gloss": "of his hands",
+        "position": 1
+      },
+      {
+        "gloss": "are truth",
+        "position": 2
+      },
+      {
+        "gloss": "and justice",
+        "position": 3
+      },
+      {
+        "gloss": "are reliable",
+        "position": 4
+      },
+      {
+        "gloss": "all of",
+        "position": 5
+      },
+      {
+        "gloss": "his precepts",
+        "position": 6
+      }
+    ],
+    "translation": "[The works|0] [of his hands|1] [are truth|2] [and justice|3]; [all of|5] [his precepts|6] [are reliable|4]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "3ch",
           "word": 1
         },
-        "gloss": "deed: work",
+        "gloss": "The works",
         "language": "he",
         "lemma": "מַעֲשֶׂה",
         "morph": "HNcmpc",
@@ -26,7 +59,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand",
+        "gloss": "of his hands",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbdc/Sp3ms",
@@ -42,7 +75,7 @@
           "existing": "2mn",
           "word": 1
         },
-        "gloss": "truth: faithful",
+        "gloss": "are truth",
         "language": "he",
         "lemma": "אֱמֶת",
         "morph": "HNcfsa",
@@ -58,7 +91,7 @@
           "existing": "xp6",
           "word": 0
         },
-        "gloss": "justice",
+        "gloss": "and justice",
         "language": "he",
         "lemma": "מִשְׁפָּט",
         "morph": "HC/Ncmsa",
@@ -74,7 +107,7 @@
           "existing": "2mn",
           "word": 0
         },
-        "gloss": "be faithful",
+        "gloss": "are reliable",
         "language": "he",
         "lemma": "אָמַן",
         "morph": "HVNrmpa",
@@ -90,7 +123,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -106,7 +139,7 @@
           "existing": "pqd",
           "word": 2
         },
-        "gloss": "precept",
+        "gloss": "his precepts",
         "language": "he",
         "lemma": "פִּקּוּד",
         "morph": "HNcmpc/Sp3ms",

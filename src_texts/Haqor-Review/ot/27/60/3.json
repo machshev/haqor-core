@@ -1,6 +1,35 @@
 {
   "book": 27,
   "chapter": 60,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "God",
+        "position": 0
+      },
+      {
+        "gloss": "you have rejected us",
+        "position": 1
+      },
+      {
+        "gloss": "you have broken through us",
+        "position": 2
+      },
+      {
+        "gloss": "You have become angry",
+        "position": 3
+      },
+      {
+        "gloss": "restore",
+        "position": 4
+      },
+      {
+        "gloss": "us",
+        "position": 5
+      }
+    ],
+    "translation": "[God|0], [you have rejected us|1]; [you have broken through us|2]. [You have become angry|3]; [restore|4] [us|5]!"
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "gods",
+        "gloss": "God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpa",
@@ -26,7 +55,7 @@
           "existing": "zn7",
           "word": 0
         },
-        "gloss": "to reject",
+        "gloss": "you have rejected us",
         "language": "he",
         "lemma": "זָנַח",
         "morph": "HVqp2ms/Sp1cp",
@@ -42,7 +71,7 @@
           "existing": "pr9",
           "word": 0
         },
-        "gloss": "to break through",
+        "gloss": "you have broken through us",
         "language": "he",
         "lemma": "פָּרַץ",
         "morph": "HVqp2ms/Sp1cp",
@@ -58,7 +87,7 @@
           "existing": "2np",
           "word": 1
         },
-        "gloss": "be angry",
+        "gloss": "You have become angry",
         "language": "he",
         "lemma": "אָנֵף",
         "morph": "HVqp2ms",
@@ -74,7 +103,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "to return: rescue",
+        "gloss": "restore",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HVoi2ms",

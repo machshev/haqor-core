@@ -1,6 +1,35 @@
 {
   "book": 27,
   "chapter": 102,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "to hear",
+        "position": 0
+      },
+      {
+        "gloss": "the groaning",
+        "position": 1
+      },
+      {
+        "gloss": "of the prisoner",
+        "position": 2
+      },
+      {
+        "gloss": "to release",
+        "position": 3
+      },
+      {
+        "gloss": "those condemned to",
+        "position": 4
+      },
+      {
+        "gloss": "death",
+        "position": 5
+      }
+    ],
+    "translation": "[to hear|0] [the groaning|1] [of the prisoner|2], [to release|3] [those condemned to|4] [death|5]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "to hear: hear",
+        "gloss": "to hear",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HR/Vqc",
@@ -26,7 +55,7 @@
           "existing": "2nq",
           "word": 1
         },
-        "gloss": "groaning",
+        "gloss": "the groaning",
         "language": "he",
         "lemma": "אֲנָקָה",
         "morph": "HNcfsc",
@@ -42,7 +71,7 @@
           "existing": "2sr",
           "word": 1
         },
-        "gloss": "prisoner",
+        "gloss": "of the prisoner",
         "language": "he",
         "lemma": "אָסִיר",
         "morph": "HNcmsa",
@@ -58,7 +87,7 @@
           "existing": "pt7",
           "word": 0
         },
-        "gloss": "to open",
+        "gloss": "to release",
         "language": "he",
         "lemma": "פָּתַח",
         "morph": "HR/Vpc",
@@ -74,7 +103,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: descendant/people",
+        "gloss": "those condemned to",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",

@@ -1,6 +1,39 @@
 {
   "book": 27,
   "chapter": 123,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Be gracious to us",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "be gracious to us",
+        "position": 2
+      },
+      {
+        "gloss": "for",
+        "position": 3
+      },
+      {
+        "gloss": "greatly",
+        "position": 4
+      },
+      {
+        "gloss": "we are satiated",
+        "position": 5
+      },
+      {
+        "gloss": "with contempt",
+        "position": 6
+      }
+    ],
+    "translation": "[Be gracious to us|0], [Yahweh|1], [be gracious to us|2], [for|3] [we are|5] [greatly|4] [satiated|5] [with contempt|6]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "7nn",
           "word": 0
         },
-        "gloss": "be gracious",
+        "gloss": "Be gracious to us",
         "language": "he",
         "lemma": "חָנַן",
         "morph": "HVqv2ms/Sp1cp",
@@ -26,7 +59,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -42,7 +75,7 @@
           "existing": "7nn",
           "word": 0
         },
-        "gloss": "be gracious",
+        "gloss": "be gracious to us",
         "language": "he",
         "lemma": "חָנַן",
         "morph": "HVqv2ms/Sp1cp",
@@ -74,7 +107,7 @@
           "existing": "rbb",
           "word": 0
         },
-        "gloss": "many",
+        "gloss": "greatly",
         "language": "he",
         "lemma": "רַב",
         "morph": "HAamsa",
@@ -90,7 +123,7 @@
           "existing": "cb3",
           "word": 0
         },
-        "gloss": "to satisfy",
+        "gloss": "we are satiated",
         "language": "he",
         "lemma": "שָׂבַע",
         "morph": "HVqp1cp",
@@ -106,7 +139,7 @@
           "existing": "bwz",
           "word": 1
         },
-        "gloss": "contempt",
+        "gloss": "with contempt",
         "language": "he",
         "lemma": "בּוּז",
         "morph": "HNcmsa",

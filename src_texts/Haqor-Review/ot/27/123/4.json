@@ -1,6 +1,43 @@
 {
   "book": 27,
   "chapter": 123,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Greatly",
+        "position": 0
+      },
+      {
+        "gloss": "is satiated",
+        "position": 1
+      },
+      {
+        "gloss": "with it",
+        "position": 2
+      },
+      {
+        "gloss": "our soul",
+        "position": 3
+      },
+      {
+        "gloss": "the scorn of",
+        "position": 4
+      },
+      {
+        "gloss": "the arrogant",
+        "position": 5
+      },
+      {
+        "gloss": "the contempt of",
+        "position": 6
+      },
+      {
+        "gloss": "the proud",
+        "position": 7
+      }
+    ],
+    "translation": "[Greatly|0] [our soul|3] [is satiated|1] [with it|2], [the scorn of|4] [the arrogant|5], [the contempt of|6] [the proud|7]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "rbb",
           "word": 0
         },
-        "gloss": "many",
+        "gloss": "Greatly",
         "language": "he",
         "lemma": "רַב",
         "morph": "HAafsc",
@@ -26,7 +63,7 @@
           "existing": "cb3",
           "word": 0
         },
-        "gloss": "to satisfy",
+        "gloss": "is satiated",
         "language": "he",
         "lemma": "שָׂבַע",
         "morph": "HVqp3fs",
@@ -42,7 +79,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "her",
+        "gloss": "with it",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3fs",
@@ -58,7 +95,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "soul",
+        "gloss": "our soul",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsc/Sp1cp",
@@ -74,7 +111,7 @@
           "existing": "l3g",
           "word": 1
         },
-        "gloss": "derision",
+        "gloss": "the scorn of",
         "language": "he",
         "lemma": "לַעַג",
         "morph": "HTd/Ncmsa",
@@ -90,7 +127,7 @@
           "existing": "x2n",
           "word": 0
         },
-        "gloss": "secure",
+        "gloss": "the arrogant",
         "language": "he",
         "lemma": "שַׁאֲנָן",
         "morph": "HTd/Aampa",
@@ -106,7 +143,7 @@
           "existing": "bwz",
           "word": 1
         },
-        "gloss": "contempt",
+        "gloss": "the contempt of",
         "language": "he",
         "lemma": "בּוּז",
         "morph": "HTd/Ncmsa",
@@ -122,7 +159,7 @@
           "existing": "g2h",
           "word": 7
         },
-        "gloss": "proud",
+        "gloss": "the proud",
         "language": "he",
         "lemma": "גַּאֲיוֹן",
         "morph": "HR/Aampa",

@@ -1,6 +1,35 @@
 {
   "book": 27,
   "chapter": 129,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Upon",
+        "position": 0
+      },
+      {
+        "gloss": "my back",
+        "position": 1
+      },
+      {
+        "gloss": "plowed",
+        "position": 2
+      },
+      {
+        "gloss": "the plowers",
+        "position": 3
+      },
+      {
+        "gloss": "they made long",
+        "position": 4
+      },
+      {
+        "gloss": "their furrow",
+        "position": 5
+      }
+    ],
+    "translation": "[Upon|0] [my back|1] [the plowers|3] [plowed|2]; [they made long|4] [their furrow|5]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "Upon",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -26,7 +55,7 @@
           "existing": "gbb",
           "word": 0
         },
-        "gloss": "back/rim/brow",
+        "gloss": "my back",
         "language": "he",
         "lemma": "גַּב",
         "morph": "HNcbsc/Sp1cs",
@@ -42,7 +71,7 @@
           "existing": "7rx",
           "word": 3
         },
-        "gloss": "to plow/plot",
+        "gloss": "plowed",
         "language": "he",
         "lemma": "חָרַשׁ",
         "morph": "HVqp3cp",
@@ -58,7 +87,7 @@
           "existing": "7rx",
           "word": 3
         },
-        "gloss": "to plow/plot",
+        "gloss": "the plowers",
         "language": "he",
         "lemma": "חָרַשׁ",
         "morph": "HVqrmpa",
@@ -74,7 +103,7 @@
           "existing": "2rk",
           "word": 1
         },
-        "gloss": "to prolong",
+        "gloss": "they made long",
         "language": "he",
         "lemma": "אָרַךְ",
         "morph": "HVhp3cp",
@@ -90,7 +119,7 @@
           "existing": "3nh",
           "word": 19
         },
-        "gloss": "furrow",
+        "gloss": "their furrow",
         "language": "he",
         "lemma": "מַעֲנָה",
         "morph": "HR/Ncfsc/Sp3mp",

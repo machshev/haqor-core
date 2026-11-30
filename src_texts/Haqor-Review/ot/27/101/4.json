@@ -1,6 +1,39 @@
 {
   "book": 27,
   "chapter": 101,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "A heart",
+        "position": 0
+      },
+      {
+        "gloss": "perverse",
+        "position": 1
+      },
+      {
+        "gloss": "will turn away",
+        "position": 2
+      },
+      {
+        "gloss": "from me",
+        "position": 3
+      },
+      {
+        "gloss": "evil",
+        "position": 4
+      },
+      {
+        "gloss": "not",
+        "position": 5
+      },
+      {
+        "gloss": "I will know",
+        "position": 6
+      }
+    ],
+    "translation": "[A|0] [perverse|1] [heart|0] [will turn away|2] [from me|3]; [I will|6] [not|5] [know|6] [evil|4]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "lbb",
           "word": 1
         },
-        "gloss": "heart",
+        "gloss": "A heart",
         "language": "he",
         "lemma": "לֵבָב",
         "morph": "HNcmsa",
@@ -26,7 +59,7 @@
           "existing": "3qx",
           "word": 1
         },
-        "gloss": "twisted",
+        "gloss": "perverse",
         "language": "he",
         "lemma": "עִקֵּשׁ",
         "morph": "HAamsa",
@@ -42,7 +75,7 @@
           "existing": "swr",
           "word": 0
         },
-        "gloss": "to turn aside: remove",
+        "gloss": "will turn away",
         "language": "he",
         "lemma": "סוּר",
         "morph": "HVqi3ms",
@@ -58,7 +91,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "from",
+        "gloss": "from me",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR/Sp1cs",
@@ -74,7 +107,7 @@
           "existing": "r33",
           "word": 0
         },
-        "gloss": "bad: evil",
+        "gloss": "evil",
         "language": "he",
         "lemma": "רַע",
         "morph": "HAamsa",
@@ -106,7 +139,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "to know",
+        "gloss": "I will know",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVqi1cs",

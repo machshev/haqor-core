@@ -1,6 +1,43 @@
 {
   "book": 27,
   "chapter": 123,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "A song of",
+        "position": 0
+      },
+      {
+        "gloss": "ascents",
+        "position": 1
+      },
+      {
+        "gloss": "to you",
+        "position": 2
+      },
+      {
+        "gloss": "I lift",
+        "position": 3
+      },
+      {
+        "gloss": "the",
+        "position": 4
+      },
+      {
+        "gloss": "gaze of my eyes",
+        "position": 5
+      },
+      {
+        "gloss": "you who dwell",
+        "position": 6
+      },
+      {
+        "gloss": "in the heavens",
+        "position": 7
+      }
+    ],
+    "translation": "[A song of|0] [ascents|1]. [I lift|3] [the|4] [gaze of my eyes|5] [to you|2], [you who dwell|6] [in the heavens|7]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "xyr",
           "word": 1
         },
-        "gloss": "song",
+        "gloss": "A song of",
         "language": "he",
         "lemma": "שִׁיר",
         "morph": "HNcbsc",
@@ -26,7 +63,7 @@
           "existing": "3lh",
           "word": 5
         },
-        "gloss": "step",
+        "gloss": "ascents",
         "language": "he",
         "lemma": "מַעֲלָה",
         "morph": "HTd/Ncfpa",
@@ -42,7 +79,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to(wards)",
+        "gloss": "to you",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR/Sp2ms",
@@ -58,7 +95,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "to lift: look",
+        "gloss": "I lift",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqp1cs",
@@ -74,7 +111,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "the",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +127,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "eye",
+        "gloss": "gaze of my eyes",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HNcbdc/Sp1cs",
@@ -106,7 +143,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "to dwell",
+        "gloss": "you who dwell",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HTd/Vqrmsc",
@@ -122,7 +159,7 @@
           "existing": "xmh",
           "word": 0
         },
-        "gloss": "heaven",
+        "gloss": "in the heavens",
         "language": "he",
         "lemma": "שָׁמַיִם",
         "morph": "HRd/Ncmpa",
