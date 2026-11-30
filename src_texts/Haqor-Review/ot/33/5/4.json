@@ -1,6 +1,39 @@
 {
   "book": 33,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "It is better",
+        "position": 0
+      },
+      {
+        "gloss": "that",
+        "position": 1
+      },
+      {
+        "gloss": "no",
+        "position": 2
+      },
+      {
+        "gloss": "you make vow",
+        "position": 3
+      },
+      {
+        "gloss": "than that you make one",
+        "position": 4
+      },
+      {
+        "gloss": "and never",
+        "position": 5
+      },
+      {
+        "gloss": "fulfill it",
+        "position": 6
+      }
+    ],
+    "translation": "[It is better|0] [that|1] [you make|3] [no|2] [vow|3] [than that you make one|4] [and never|5] [fulfill it|6]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "6wb",
           "word": 0
         },
-        "gloss": "pleasant",
+        "gloss": "It is better",
         "language": "he",
         "lemma": "טוֹב",
         "morph": "HAamsa",
@@ -26,7 +59,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -42,7 +75,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "no",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -58,7 +91,7 @@
           "existing": "ndr",
           "word": 1
         },
-        "gloss": "to vow",
+        "gloss": "you make vow",
         "language": "he",
         "lemma": "נָדַר",
         "morph": "HVqi2ms",
@@ -74,7 +107,7 @@
           "existing": "ndr",
           "word": 1
         },
-        "gloss": "to vow",
+        "gloss": "than that you make one",
         "language": "he",
         "lemma": "נָדַר",
         "morph": "HR/Tr/Vqi2ms",
@@ -90,7 +123,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "and never",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -106,7 +139,7 @@
           "existing": "xlm",
           "word": 1
         },
-        "gloss": "to complete",
+        "gloss": "fulfill it",
         "language": "he",
         "lemma": "שָׁלֵם",
         "morph": "HVpi2ms",

@@ -1,6 +1,95 @@
 {
   "book": 33,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "On a day of",
+        "position": 0
+      },
+      {
+        "gloss": "prosperity",
+        "position": 1
+      },
+      {
+        "gloss": "be",
+        "position": 2
+      },
+      {
+        "gloss": "glad",
+        "position": 3
+      },
+      {
+        "gloss": "On a day of",
+        "position": 4
+      },
+      {
+        "gloss": "adversity",
+        "position": 5
+      },
+      {
+        "gloss": "consider",
+        "position": 6
+      },
+      {
+        "gloss": "this too",
+        "position": 7
+      },
+      {
+        "gloss": "the",
+        "position": 8
+      },
+      {
+        "gloss": "one",
+        "position": 9
+      },
+      {
+        "gloss": "as well as",
+        "position": 10
+      },
+      {
+        "gloss": "the other",
+        "position": 11
+      },
+      {
+        "gloss": "has made",
+        "position": 12
+      },
+      {
+        "gloss": "God",
+        "position": 13
+      },
+      {
+        "gloss": "in",
+        "position": 14
+      },
+      {
+        "gloss": "order",
+        "position": 15
+      },
+      {
+        "gloss": "that no",
+        "position": 16
+      },
+      {
+        "gloss": "can discover",
+        "position": 17
+      },
+      {
+        "gloss": "one",
+        "position": 18
+      },
+      {
+        "gloss": "that will come after him",
+        "position": 19
+      },
+      {
+        "gloss": "anything",
+        "position": 20
+      }
+    ],
+    "translation": "[On a day of|0] [prosperity|1], [be|2] [glad|3]. [On a day of|4] [adversity|5], [consider|6] [this too|7]: [God|13] [has made|12] [the|8] [one|9] [as well as|10] [the other|11], [in|14] [order|15] [that no|16] [one|18] [can discover|17] [anything|20] [that will come after him|19]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "day",
+        "gloss": "On a day of",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HR/Ncmsc",
@@ -26,7 +115,7 @@
           "existing": "6wb",
           "word": 2
         },
-        "gloss": "welfare",
+        "gloss": "prosperity",
         "language": "he",
         "lemma": "טוֹבָה",
         "morph": "HAafsa",
@@ -42,7 +131,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "to be",
+        "gloss": "be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqv2ms",
@@ -58,7 +147,7 @@
           "existing": "6wb",
           "word": 1
         },
-        "gloss": "good",
+        "gloss": "glad",
         "language": "he",
         "lemma": "טוֹב",
         "morph": "HR/Aamsa",
@@ -74,7 +163,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "day",
+        "gloss": "On a day of",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HC/R/Ncmsc",
@@ -90,7 +179,7 @@
           "existing": "r33",
           "word": 2
         },
-        "gloss": "distress: harm",
+        "gloss": "adversity",
         "language": "he",
         "lemma": "רָעָה",
         "morph": "HNcfsa",
@@ -106,7 +195,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "to see: examine",
+        "gloss": "consider",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HVqv2ms",
@@ -122,7 +211,7 @@
           "existing": "gmm",
           "word": 0
         },
-        "gloss": "also",
+        "gloss": "this too",
         "language": "he",
         "lemma": "גַּם",
         "morph": "HTa",
@@ -138,7 +227,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "the",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +243,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "one",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HPdxms",
@@ -170,7 +259,7 @@
           "existing": "3mh",
           "word": 0
         },
-        "gloss": "close",
+        "gloss": "as well as",
         "language": "he",
         "lemma": "עֻמָּה",
         "morph": "HR/Ncfsc",
@@ -186,7 +275,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "the other",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HPdxms",
@@ -202,7 +291,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to make",
+        "gloss": "has made",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqp3ms",
@@ -218,7 +307,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "gods",
+        "gloss": "God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HTd/Ncmpa",
@@ -234,7 +323,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "in",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -250,7 +339,7 @@
           "existing": "dbr",
           "word": 5
         },
-        "gloss": "cause",
+        "gloss": "order",
         "language": "he",
         "lemma": "דִּבְרָה",
         "morph": "HNcfsc",
@@ -266,7 +355,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "that no",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTr/Tn",
@@ -282,7 +371,7 @@
           "existing": "m92",
           "word": 0
         },
-        "gloss": "to find",
+        "gloss": "can discover",
         "language": "he",
         "lemma": "מָצָא",
         "morph": "HVqi3ms",
@@ -298,7 +387,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "man",
+        "gloss": "one",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HTd/Ncmsa",
@@ -314,7 +403,7 @@
           "existing": "27r",
           "word": 0
         },
-        "gloss": "after",
+        "gloss": "that will come after him",
         "language": "he",
         "lemma": "אַחַר",
         "morph": "HR/Sp3ms",
