@@ -1994,7 +1994,7 @@ mod tests {
         );
         // The tribal genealogies of 1 Chronicles are described by hand,
         // chapter by chapter, whatever age TIPNR gives their people.
-        for chapter in [2, 4, 5, 6, 7] {
+        for chapter in [2, 4, 5, 6, 7, 8] {
             assert_eq!(
                 count(&format!(
                     "SELECT count(*) FROM name_entity e WHERE kind <> 'place' \
@@ -2017,6 +2017,10 @@ mod tests {
             regem.contains(&("father".into(), "Caleb".into(), "?".into())),
             "{regem:?}"
         );
+        // "Binea; Raphah his son, Eleasah his son, Azel his son" (1
+        // Chronicles 8:37) is a line, not four brothers.
+        let azel = links("Azel", "Of Saul's line, son of Eleasah%");
+        assert!(azel.contains(&("father".into(), "Eleasah".into(), String::new())));
         // Ezra is of the line of Seraiah, killed at Riblah, not his son.
         let ezra = links("Ezra", "Priest and scribe skilled in the law of Moses%");
         assert_eq!(ezra, [("father".into(), "Seraiah".into(), "a".into())]);

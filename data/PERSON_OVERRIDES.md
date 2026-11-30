@@ -663,3 +663,15 @@ Still as TIPNR has them: Helem (7:35) as Hotham, Shual as Ulla and Ithran
 as Jether (7:37-39); Asriel "the son of Manasseh" (7:14) apart from Asriel
 the son of Gilead (Numbers 26:31); and Hushim "the son of Aher" (7:12)
 apart from Hushim the son of Dan (Genesis 46:23).
+
+The house of Benjamin in 1 Chronicles 8: Bela's sons, Shaharaim's in Moab,
+the heads of Aijalon and of Jerusalem, and the later line of Saul from
+Jehoaddah to the archers of Ulam. With them, the sons of Benjamin who went
+down to Egypt (Genesis 46:21).
+
+- **Binea's line** (8:37; 9:43), "Raphah his son, Eleasah his son, Azel his
+  son", was made four brothers, sons of Binea. Each is now the son of the one
+  before.
+- **Ulam, Jeush and Eliphelet** (8:39) were made Eleasah's sons; they are the
+  sons of Eshek, Azel's brother, and so his grandsons. Their links to him are
+  marked as to an ancestor. Eshek has no record (see the retag of 8:39).
