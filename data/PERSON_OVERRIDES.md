@@ -572,3 +572,28 @@ Jerahmeel (2:25-26).
   from "the wife of Hodiah, the sister of Naham" (1 Chronicles 4:19), which
   may make Hodiah the wife or her husband. The father is dropped and the
   sibling link marked uncertain.
+
+The house of Judah in 1 Chronicles 2: the sons of Jerahmeel, Sheshan's line
+through his Egyptian servant Jarha, the houses of Caleb the son of Hezron by
+his wives and concubines, Hur and his sons, and Machir, Gilead and Jair of
+Manasseh, whom Hezron's marriage brings into Judah's list.
+
+- **A wife of Hezron**, whom TIPNR inferred as the mother of Jerahmeel and
+  Caleb, is dropped. His wives named are the daughter of Machir and Abijah
+  (1 Chronicles 2:21, 24).
+- **The sons of Jahdai** (2:47) were made Caleb's sons, with Jahdai his wife
+  marked uncertain. The verse does not join Jahdai to Caleb; the sons' links
+  to him are marked uncertain too.
+- **Jerioth** (2:18) was made the mother of Mesha, Caleb's firstborn (2:42),
+  on no verse; the link is dropped.
+- **Mareshah, "the father of Hebron"** (2:42), keeps Mesha for his father,
+  marked uncertain, and **Hammath, "the father of the house of Rechab"**
+  (2:55), keeps Rechab for his son, marked uncertain: the house's forebear,
+  not his father.
+- **Mesha** (2:42) is described, though the word naming him there is not
+  tagged to him.
+
+Still as TIPNR has them: one Hur for the man who held up Moses's hands and
+for Bezalel's grandfather, the son of Caleb and Ephrath; and Achsah the
+daughter of Caleb (2:49) kept apart from Achsah the daughter of Caleb the son
+of Jephunneh (Joshua 15:16).

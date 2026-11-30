@@ -48,7 +48,8 @@
     { "key": "father-of-nathan@1Ch.11.38", "name": "father of Nathan", "note": "A father TIPNR inferred to make Joel and Nathan brothers. 1 Chronicles 11:38 calls Joel \"the brother of Nathan\", and that link is kept; no father is named." },
     { "key": "a-wife-of-solomon@1Ki.4.11", "name": "a wife of Solomon", "note": "A wife TIPNR inferred for Solomon, as mother of Taphath and Basemath. The text names their father alone (1 Kings 4:11, 15)." },
     { "key": "a-wife-of-jerahmeel@1Ch.2.26", "name": "a wife of Jerahmeel", "note": "A wife TIPNR inferred for Jerahmeel, as mother of Ram, Bunah, Oren, Ozem and Ahijah, from \"Jerahmeel had another wife\" (1 Chronicles 2:26). The first is not named, unless Ahijah, last named in 2:25, is she." },
-    { "key": "father-of-hodiah@1Ch.4.19", "name": "father of Hodiah", "note": "A father TIPNR inferred to make Hodiah and Naham siblings, from \"the wife of Hodiah, the sister of Naham\" (1 Chronicles 4:19). The verse does not name a father, nor settle whether Hodiah is the wife or her husband." }
+    { "key": "father-of-hodiah@1Ch.4.19", "name": "father of Hodiah", "note": "A father TIPNR inferred to make Hodiah and Naham siblings, from \"the wife of Hodiah, the sister of Naham\" (1 Chronicles 4:19). The verse does not name a father, nor settle whether Hodiah is the wife or her husband." },
+    { "key": "a-wife-of-hezron@1Ch.2.9", "name": "a wife of Hezron", "note": "A wife TIPNR inferred for Hezron as mother of Jerahmeel and Caleb. The text names none; his named wives are the daughter of Machir and Abijah (1 Chronicles 2:21, 24)." }
   ],
   "people": [
     {
@@ -783,7 +784,7 @@
         "At 60 he married the daughter of Machir, who bore him Segub; his wife Abijah bore Ashhur after his death (1 Chronicles 2:21, 24).",
         "He is not Hezron the son of Reuben (Genesis 46:9)."
       ],
-      "unlink": [["partner", "2aeperaataah@Rut.1.2"]]
+      "unlink": [["partner", "2aeperaataah@Rut.1.2"], ["partner", "a-wife-of-hezron@1Ch.2.9"]]
     },
     {
       "key": "2aeperaataah@Rut.1.2",
@@ -1049,8 +1050,8 @@
     { "key": "zaera7@Gen.38.30", "name": "Zerah", "description": "Son of Judah and Tamar, twin of Perez" },
     { "key": "7aamwwl@Gen.46.12", "name": "Hamul", "description": "Son of Perez, grandson of Judah; brother of Hezron" },
     { "key": "7ae9erwon@Gen.46.9", "name": "Hezron", "description": "Son of Reuben, grandson of Jacob" },
-    { "key": "yera7eme2eel@1Sa.27.10", "name": "Jerahmeel", "description": "Firstborn of Hezron, of Judah; father of the Jerahmeelites", "unlink": [["partner", "a-wife-of-jerahmeel@1Ch.2.26"]] },
-    { "key": "kkaaleeb@1Ch.2.9", "name": "Caleb", "names": [{"name": "Chelubai", "kind": "spelling", "note": "1 Chronicles 2:9 names Hezron's sons Jerahmeel, Ram and Chelubai; 2:18 goes on with \"Caleb the son of Hezron\""}, {"name": "Carmi", "kind": "perhaps", "note": "1 Chronicles 4:1 lists Perez, Hezron, Carmi, Hur and Shobal, a line of descent in which Carmi stands where chapter 2 has Caleb, the father of Hur (2:19). Elsewhere Carmi is the father of Achan (Joshua 7:1)"}], "description": "Son of Hezron, brother of Ram; also called Chelubai" },
+    { "key": "yera7eme2eel@1Sa.27.10", "name": "Jerahmeel", "description": "Firstborn of Hezron, of Judah; father of the Jerahmeelites", "unlink": [["partner", "a-wife-of-jerahmeel@1Ch.2.26"], ["mother", "a-wife-of-hezron@1Ch.2.9"]] },
+    { "key": "kkaaleeb@1Ch.2.9", "name": "Caleb", "names": [{"name": "Chelubai", "kind": "spelling", "note": "1 Chronicles 2:9 names Hezron's sons Jerahmeel, Ram and Chelubai; 2:18 goes on with \"Caleb the son of Hezron\""}, {"name": "Carmi", "kind": "perhaps", "note": "1 Chronicles 4:1 lists Perez, Hezron, Carmi, Hur and Shobal, a line of descent in which Carmi stands where chapter 2 has Caleb, the father of Hur (2:19). Elsewhere Carmi is the father of Achan (Joshua 7:1)"}], "description": "Son of Hezron, brother of Ram; also called Chelubai", "note": "TIPNR gave him a mother it inferred, who is dropped, and made him the father of the sons of Jahdai (1 Chronicles 2:47), whom the verse does not join to him; those links are marked uncertain.", "unlink": [["mother", "a-wife-of-hezron@1Ch.2.9"], ["child", "raegaem@1Ch.2.47"], ["child", "ywotaam@1Ch.2.47"], ["child", "ggeeyxaan@1Ch.2.47"], ["child", "ppaelae6@1Ch.2.47"], ["child", "3eeypaah@1Ch.2.47"], ["child", "xa3ap@1Ch.2.47"]], "link": [["child", "raegaem@1Ch.2.47", "?"], ["child", "ywotaam@1Ch.2.47", "?"], ["child", "ggeeyxaan@1Ch.2.47", "?"], ["child", "ppaelae6@1Ch.2.47", "?"], ["child", "3eeypaah@1Ch.2.47", "?"], ["child", "xa3ap@1Ch.2.47", "?"]] },
     { "key": "cegwwb@1Ch.2.21", "name": "Segub", "description": "Son of Hezron by the daughter of Machir; father of Jair" },
     { "key": "2axe7wwr@1Ch.2.24", "name": "Ashhur", "description": "Son of Hezron by Abijah, born after his father's death; father of Tekoa" },
     { "key": "2eabiyyaah@1Ch.2.24", "name": "Abiah", "names": [{"name": "Abijah", "kind": "spelling", "note": "1 Chronicles 2:24"}], "description": "Abijah, wife of Hezron; mother of Ashhur" },
@@ -1470,7 +1471,6 @@
         "Father of Tikvah, the father of Shallum, Huldah's husband (2 Kings 22:14)."
       ]
     },
-    { "key": "ro2aeh@1Ch.2.52", "name": "Haroeh", "names": [{"name": "Reaiah", "kind": "also", "note": "1 Chronicles 4:2, \"Reaiah the son of Shobal\"; 2:52 gives Shobal the son Haroeh, \"the seer\""}] },
     { "key": "senww2aah@1Ch.9.7", "name": "Hassenuah", "names": [] },
     { "key": "7aeledday@Zec.6.10", "name": "Heldai", "names": [{"name": "Helem", "kind": "also", "note": "Zechariah 6:14 names Helem, Tobijah and Jedaiah, where 6:10 names the same men Heldai, Tobijah and Jedaiah"}] },
     {
@@ -4924,6 +4924,11 @@
       "key": "2a7elaay@1Ch.2.31",
       "name": "Ahlai",
       "note": "TIPNR takes her for the unnamed daughter Sheshan gave Jarha (1 Chronicles 2:34-35); the links to Jarha and Attai are marked uncertain.",
+      "description": "Child of Sheshan of Jerahmeel's line; perhaps the daughter he gave to Jarha",
+      "summary": [
+        "\"The sons of Sheshan: Ahlai\" (1 Chronicles 2:31). Sheshan had no sons, only daughters, and gave his daughter to Jarha his Egyptian servant, who bore him Attai (2:34-35); TIPNR takes that daughter to be Ahlai.",
+        "Zabad, the son of Ahlai, is among David's mighty men (1 Chronicles 11:41), and a Zabad stands in Attai's line (2:36)."
+      ],
       "unlink": [["partner", "yare7aa3@1Ch.2.34"], ["child", "3attay@1Ch.2.35"]],
       "link": [["partner", "yare7aa3@1Ch.2.34", "?"], ["child", "3attay@1Ch.2.35", "?"]]
     },
@@ -4931,6 +4936,10 @@
       "key": "3attay@1Ch.2.35",
       "name": "Attai",
       "note": "His mother is Sheshan's unnamed daughter (1 Chronicles 2:35); TIPNR's Ahlai is marked uncertain.",
+      "description": "Son of Jarha the Egyptian by Sheshan's daughter; father of Nathan",
+      "summary": [
+        "Sheshan gave his daughter to Jarha his Egyptian servant, \"and she bore him Attai\"; Attai fathered Nathan (1 Chronicles 2:35-36), and his line runs to Elishama (2:41)."
+      ],
       "unlink": [["mother", "2a7elaay@1Ch.2.31"]],
       "link": [["mother", "2a7elaay@1Ch.2.31", "?"]]
     },
@@ -10055,6 +10064,671 @@
       ],
       "unlink": [["father", "father-of-hodiah@1Ch.4.19"], ["sibling", "hwodiyyaah@1Ch.4.19"]],
       "link": [["sibling", "hwodiyyaah@1Ch.4.19", "?"]]
+    },
+    {
+      "key": "xww3a@Gen.38.2",
+      "name": "Shua",
+      "description": "A Canaanite, father of Judah's wife",
+      "summary": [
+        "Judah saw there \"the daughter of a Canaanite man, and his name was Shua\", and took her; she bore Er, Onan and Shelah (Genesis 38:2-5; 1 Chronicles 2:3, \"Bath-shua the Canaanitess\"). Her death is told in Genesis 38:12."
+      ]
+    },
+    {
+      "key": "maakiyr@Gen.50.23",
+      "name": "Machir",
+      "description": "Firstborn of Manasseh, father of Gilead",
+      "summary": [
+        "Son of Manasseh by his Aramean concubine; his sons were born on Joseph's knees (Genesis 50:23; 1 Chronicles 7:14).",
+        "Firstborn of Manasseh and \"a man of war\"; his sons took Gilead from the Amorites, and Moses gave it to him (Numbers 32:39-40; Deuteronomy 3:15; Joshua 17:1). Father of Gilead, from whom the clans of Manasseh in Gilead are counted, to Zelophehad and his daughters (Numbers 26:29-33; 27:1; 36:1).",
+        "He took a wife from Huppim and Shuppim, Maacah, who bore Peresh and Sheresh (1 Chronicles 7:15-16). Hezron of Judah married his daughter, who bore Segub, and the towns of Jair are counted to \"the sons of Machir, the father of Gilead\" (1 Chronicles 2:21-23).",
+        "In Deborah's song \"from Machir came down commanders\" stands for the tribe (Judges 5:14). He is not Machir the son of Ammiel of Lo-debar (2 Samuel 9:4)."
+      ]
+    },
+    {
+      "key": "daughter-of-machir@1Ch.2.21",
+      "name": "daughter of Machir",
+      "description": "Daughter of Machir, wife of Hezron of Judah, mother of Segub",
+      "summary": [
+        "\"Hezron went in to the daughter of Machir, the father of Gilead\", whom he had married when he was sixty, and she bore him Segub, the father of Jair (1 Chronicles 2:21-22). Her name is not given."
+      ]
+    },
+    {
+      "key": "ggile3aad@Num.26.29",
+      "name": "Gilead",
+      "description": "Son of Machir, grandson of Manasseh; father of the clans of Gilead",
+      "summary": [
+        "Son of Machir; from his sons Iezer (Abiezer), Helek, Asriel, Shechem, Shemida and Hepher come the clans of Manasseh in Gilead, and Hepher's son is Zelophehad (Numbers 26:29-33; 27:1; Joshua 17:3). Joshua 17:2 counts the same six as \"the sons of Manasseh\".",
+        "Machir is called \"the father of Gilead\", the son and the land alike (Joshua 17:1; 1 Chronicles 2:21, 23); the sons of Peresh and Sheresh are counted \"the sons of Gilead\" (1 Chronicles 7:17). He is not Gilead the father of Jephthah (Judges 11:1)."
+      ]
+    },
+    {
+      "key": "yaa2iyr@Num.32.41",
+      "name": "Jair",
+      "description": "Of Manasseh, who took the villages of Gilead and called them Havvoth-jair",
+      "summary": [
+        "\"Jair the son of Manasseh\" captured the villages of the Amorites in Gilead and called them Havvoth-jair, and took all the region of Argob as far as Geshur and Maacah (Numbers 32:41; Deuteronomy 3:14). Solomon's officer at Ramoth-gilead had \"the towns of Jair the son of Manasseh\" (1 Kings 4:13).",
+        "Chronicles makes him the son of Segub, the son of Hezron of Judah by the daughter of Machir, with 23 cities in Gilead; Geshur and Aram later took Havvoth-jair from them (1 Chronicles 2:21-23). Manasseh's is his mother's line.",
+        "Ira \"the Jairite\", David's priest, is named from him or his clan (2 Samuel 20:26). He is not Jair the Gileadite who judged Israel (Judges 10:3-5), whose sons also had towns called Havvoth-jair."
+      ]
+    },
+    {
+      "key": "7wwr@Exo.17.10",
+      "name": "Hur",
+      "note": "TIPNR keeps one record for Hur who held up Moses's hands and Hur the grandfather of Bezalel; the text does not join them, nor part them.",
+      "description": "Son of Caleb and Ephrath, grandfather of Bezalel; with Aaron held up Moses's hands",
+      "summary": [
+        "With Aaron he held up Moses's hands on the hill while Israel fought Amalek (Exodus 17:10-12), and with Aaron he was left over the people when Moses went up the mountain (Exodus 24:14).",
+        "Bezalel, who made the tabernacle, was \"the son of Uri, the son of Hur, of the tribe of Judah\" (Exodus 31:2; 35:30; 38:22; 2 Chronicles 1:5). That Hur is the son of Caleb the son of Hezron by Ephrath, her firstborn, \"the father of Bethlehem\"; his sons are Shobal, Salma and Hareph, and in 1 Chronicles 4 the fathers of Etam, Gedor and Hushah (1 Chronicles 2:19-20, 50-51; 4:1-4).",
+        "The text does not say that Moses's companion and Bezalel's grandfather are one man; TIPNR keeps one record for both. He is not Hur the king of Midian (Numbers 31:8)."
+      ]
+    },
+    {
+      "key": "2wwriy@Exo.31.2",
+      "name": "Uri",
+      "description": "Son of Hur, of Judah; father of Bezalel",
+      "summary": [
+        "Son of Hur, of the tribe of Judah, and father of Bezalel (Exodus 31:2; 35:30; 38:22; 1 Chronicles 2:20; 2 Chronicles 1:5)."
+      ]
+    },
+    {
+      "key": "bbe9ale2eel@Exo.31.2",
+      "name": "Bezalel",
+      "description": "Son of Uri, of Judah, whom Yahweh filled with skill to make the tabernacle",
+      "summary": [
+        "Yahweh called Bezalel the son of Uri, the son of Hur, of Judah, by name and filled him with the spirit of God, in wisdom, understanding and knowledge in every craft, to work in gold, silver and bronze, stone and wood; Oholiab of Dan was given him, and both to teach (Exodus 31:1-6; 35:30-35).",
+        "He and every skilled man made the tabernacle; he made the ark, the mercy seat and cherubim, the table, lampstand, altars and the holy garments' oil and incense, \"all that Yahweh commanded Moses\" (Exodus 36:1-2; 37:1-29; 38:22).",
+        "The bronze altar he made was still before the tabernacle at Gibeon when Solomon sought Yahweh there (2 Chronicles 1:5). He is not Bezalel of the sons of Pahath-moab (Ezra 10:30)."
+      ]
+    },
+    {
+      "key": "reekaab@2Ki.10.15",
+      "name": "Rechab",
+      "note": "TIPNR made Hammath his father. \"Hammath, the father of the house of Rechab\" (1 Chronicles 2:55) is the house's forebear; the link is marked uncertain.",
+      "description": "Father of Jonadab, from whom the Rechabites are named",
+      "summary": [
+        "Father of Jehonadab, whom Jehu took up into his chariot to see his zeal for Yahweh (2 Kings 10:15, 23).",
+        "His descendants, the house of the Rechabites, kept Jonadab's command not to drink wine, build houses, sow or plant, but to live in tents; Jeremiah set wine before them in the house of Yahweh, and Yahweh held their faithfulness up to Judah: \"Jonadab the son of Rechab shall not lack a man to stand before me\" (Jeremiah 35:1-19).",
+        "The Kenites \"who came from Hammath, the father of the house of Rechab\" (1 Chronicles 2:55). He is not Rechab the son of Rimmon (2 Samuel 4:2)."
+      ],
+      "unlink": [["father", "7ammat@1Ch.2.55"]],
+      "link": [["father", "7ammat@1Ch.2.55", "?"]]
+    },
+    {
+      "key": "7ammat@1Ch.2.55",
+      "name": "Hammath",
+      "note": "TIPNR made him Rechab's father; the text calls him \"the father of the house of Rechab\", a forebear, and the link is marked uncertain.",
+      "description": "Forebear of the Kenite house of Rechab",
+      "summary": [
+        "The clans of the scribes at Jabez, the Tirathites, Shimeathites and Sucathites, \"are the Kenites who came from Hammath, the father of the house of Rechab\" (1 Chronicles 2:55). Hammath is also the name of a town of Naphtali (Joshua 19:35)."
+      ],
+      "unlink": [["child", "reekaab@2Ki.10.15"]],
+      "link": [["child", "reekaab@2Ki.10.15", "?"]]
+    },
+    {
+      "key": "3eazareyaah@1Ch.2.8",
+      "name": "Azariah",
+      "description": "Son of Ethan the son of Zerah, of Judah",
+      "summary": [
+        "\"The sons of Ethan: Azariah\" (1 Chronicles 2:8), of the line of Zerah the son of Judah."
+      ]
+    },
+    {
+      "key": "3eazwwbaah@1Ch.2.18",
+      "name": "Azubah",
+      "description": "Wife of Caleb son of Hezron",
+      "summary": [
+        "\"Caleb the son of Hezron fathered children with Azubah his wife, and with Jerioth; and these were her sons: Jesher, Shobab and Ardon\" (1 Chronicles 2:18). The verse does not settle whose sons they are. When Azubah died Caleb took Ephrath (2:19).",
+        "She is not Azubah the mother of King Jehoshaphat (1 Kings 22:42)."
+      ]
+    },
+    {
+      "key": "yeriy3wot@1Ch.2.18",
+      "name": "Jerioth",
+      "note": "TIPNR made her the mother of Mesha, Caleb's firstborn (1 Chronicles 2:42). No verse says so; the link is dropped on both sides.",
+      "description": "Named with Azubah, Caleb's wife, in 1 Chronicles 2:18",
+      "summary": [
+        "\"Caleb the son of Hezron fathered children with Azubah his wife, and with Jerioth\" (1 Chronicles 2:18). She may be a second wife, or Azubah's daughter; the verse goes on \"and these were her sons\"."
+      ],
+      "unlink": [["child", "meeyxaa3@1Ch.2.42"]]
+    },
+    {
+      "key": "meeyxaa3@1Ch.2.42",
+      "name": "Mesha",
+      "note": "TIPNR made Jerioth his mother; no verse says so, and the link is dropped on both sides. The word of 1 Chronicles 2:42 is not tagged to him.",
+      "description": "Firstborn of Caleb the brother of Jerahmeel; father of Ziph",
+      "summary": [
+        "\"The sons of Caleb the brother of Jerahmeel: Mesha his firstborn, who was the father of Ziph\" (1 Chronicles 2:42). Ziph is a town of Judah (Joshua 15:24, 55)."
+      ],
+      "unlink": [["mother", "yeriy3wot@1Ch.2.18"]]
+    },
+    {
+      "key": "yaexaer@1Ch.2.18",
+      "name": "Jesher",
+      "description": "Son of Caleb son of Hezron, by Azubah or Jerioth",
+      "summary": [
+        "Named with Shobab and Ardon: \"these were her sons\", of Azubah, Caleb's wife, or of Jerioth (1 Chronicles 2:18)."
+      ]
+    },
+    {
+      "key": "xwobaab@1Ch.2.18",
+      "name": "Shobab",
+      "description": "Son of Caleb son of Hezron, by Azubah or Jerioth",
+      "summary": [
+        "Named with Jesher and Ardon among the sons of Caleb by Azubah, or Jerioth (1 Chronicles 2:18). He is not Shobab the son of David (2 Samuel 5:14)."
+      ]
+    },
+    {
+      "key": "2areddwon@1Ch.2.18",
+      "name": "Ardon",
+      "description": "Son of Caleb son of Hezron, by Azubah or Jerioth",
+      "summary": [
+        "Named with Jesher and Shobab among the sons of Caleb by Azubah, or Jerioth (1 Chronicles 2:18)."
+      ]
+    },
+    {
+      "key": "3eeqaer@1Ch.2.27",
+      "name": "Eker",
+      "description": "Son of Ram the firstborn of Jerahmeel",
+      "summary": [
+        "\"The sons of Ram the firstborn of Jerahmeel: Maaz, Jamin and Eker\" (1 Chronicles 2:27)."
+      ]
+    },
+    {
+      "key": "yaamiyn@1Ch.2.27",
+      "name": "Jamin",
+      "description": "Son of Ram the firstborn of Jerahmeel",
+      "summary": [
+        "Son of Ram the firstborn of Jerahmeel, of Judah (1 Chronicles 2:27). He is not Jamin the son of Simeon (Genesis 46:10)."
+      ]
+    },
+    {
+      "key": "ma3a9@1Ch.2.27",
+      "name": "Maaz",
+      "description": "Son of Ram the firstborn of Jerahmeel",
+      "summary": [
+        "First named of the sons of Ram the firstborn of Jerahmeel (1 Chronicles 2:27)."
+      ]
+    },
+    {
+      "key": "xammay@1Ch.2.28",
+      "name": "Shammai",
+      "description": "Son of Onam, of Jerahmeel's line; father of Nadab and Abishur",
+      "summary": [
+        "\"The sons of Onam: Shammai and Jada. And the sons of Shammai: Nadab and Abishur\" (1 Chronicles 2:28). Jada is called \"the brother of Shammai\" (2:32)."
+      ]
+    },
+    {
+      "key": "yaadaa3@1Ch.2.28",
+      "name": "Jada",
+      "description": "Son of Onam, brother of Shammai; father of Jether and Jonathan",
+      "summary": [
+        "Son of Onam of Jerahmeel's line; his sons were Jether, who died without sons, and Jonathan (1 Chronicles 2:28, 32)."
+      ]
+    },
+    {
+      "key": "naadaab@1Ch.2.28",
+      "name": "Nadab",
+      "description": "Son of Shammai, of Jerahmeel's line; father of Seled and Appaim",
+      "summary": [
+        "Son of Shammai the son of Onam; his sons were Seled, who died without sons, and Appaim (1 Chronicles 2:28, 30). He is not Nadab the son of Aaron, nor the king of Israel."
+      ]
+    },
+    {
+      "key": "2eabiyxwwr@1Ch.2.28",
+      "name": "Abishur",
+      "description": "Son of Shammai, of Jerahmeel's line; husband of Abihail",
+      "summary": [
+        "Son of Shammai; \"the name of the wife of Abishur was Abihail, and she bore him Ahban and Molid\" (1 Chronicles 2:28-29)."
+      ]
+    },
+    {
+      "key": "2eabiy7ayil@1Ch.2.29",
+      "name": "Abihail",
+      "description": "Wife of Abishur, of Jerahmeel's line; mother of Ahban and Molid",
+      "summary": [
+        "\"The name of the wife of Abishur was Abihail, and she bore him Ahban and Molid\" (1 Chronicles 2:29). She is not Abihail the mother of Rehoboam's wife (2 Chronicles 11:18)."
+      ]
+    },
+    {
+      "key": "2a7ebaan@1Ch.2.29",
+      "name": "Ahban",
+      "description": "Son of Abishur and Abihail, of Jerahmeel's line",
+      "summary": [
+        "Son of Abishur by Abihail (1 Chronicles 2:29)."
+      ]
+    },
+    {
+      "key": "mwoliyd@1Ch.2.29",
+      "name": "Molid",
+      "description": "Son of Abishur and Abihail, of Jerahmeel's line",
+      "summary": [
+        "Son of Abishur by Abihail (1 Chronicles 2:29)."
+      ]
+    },
+    {
+      "key": "saelaed@1Ch.2.30",
+      "name": "Seled",
+      "description": "Son of Nadab, of Jerahmeel's line, who died without sons",
+      "summary": [
+        "\"The sons of Nadab: Seled and Appaim; and Seled died without sons\" (1 Chronicles 2:30)."
+      ]
+    },
+    {
+      "key": "yixe3iy@1Ch.2.31",
+      "name": "Ishi",
+      "description": "Son of Appaim, of Jerahmeel's line; father of Sheshan",
+      "summary": [
+        "\"The sons of Appaim: Ishi. And the sons of Ishi: Sheshan\" (1 Chronicles 2:31)."
+      ]
+    },
+    {
+      "key": "xeexaan@1Ch.2.31",
+      "name": "Sheshan",
+      "description": "Of Jerahmeel's line, who had only daughters and gave one to his Egyptian servant Jarha",
+      "summary": [
+        "Son of Ishi; \"the sons of Sheshan: Ahlai\" (1 Chronicles 2:31). He had no sons, only daughters, and gave his daughter to his Egyptian servant Jarha, who bore him Attai, whose line runs thirteen generations to Elishama (2:34-41)."
+      ]
+    },
+    {
+      "key": "yaetaer@1Ch.2.32",
+      "name": "Jether",
+      "description": "Son of Jada, of Jerahmeel's line, who died without sons",
+      "summary": [
+        "\"The sons of Jada the brother of Shammai: Jether and Jonathan; and Jether died without sons\" (1 Chronicles 2:32)."
+      ]
+    },
+    {
+      "key": "ywonaataan@1Ch.2.32",
+      "name": "Jonathan",
+      "description": "Son of Jada, of Jerahmeel's line; father of Peleth and Zaza",
+      "summary": [
+        "Son of Jada, and father of Peleth and Zaza; \"these were the sons of Jerahmeel\" (1 Chronicles 2:32-33)."
+      ]
+    },
+    {
+      "key": "ppaelaet@1Ch.2.33",
+      "name": "Peleth",
+      "description": "Son of Jonathan, of Jerahmeel's line",
+      "summary": [
+        "Son of Jonathan the son of Jada (1 Chronicles 2:33). He is not Peleth the father of On (Numbers 16:1)."
+      ]
+    },
+    {
+      "key": "zaazaa2@1Ch.2.33",
+      "name": "Zaza",
+      "description": "Son of Jonathan, of Jerahmeel's line",
+      "summary": [
+        "Son of Jonathan the son of Jada (1 Chronicles 2:33)."
+      ]
+    },
+    {
+      "key": "naataan@1Ch.2.36",
+      "name": "Nathan",
+      "description": "Son of Attai, of Sheshan's line; father of Zabad",
+      "summary": [
+        "\"Attai fathered Nathan, and Nathan fathered Zabad\" (1 Chronicles 2:36)."
+      ]
+    },
+    {
+      "key": "zaabaad@1Ch.2.36",
+      "name": "Zabad",
+      "description": "Son of Nathan, of Sheshan's line; father of Ephlal",
+      "summary": [
+        "Son of Nathan and father of Ephlal, in the line of Attai (1 Chronicles 2:36-37). Zabad the son of Ahlai, one of David's mighty men (11:41), may be he, if Ahlai is Sheshan's daughter."
+      ]
+    },
+    {
+      "key": "2aepelaal@1Ch.2.37",
+      "name": "Ephlal",
+      "description": "Son of Zabad, of Sheshan's line; father of Obed",
+      "summary": [
+        "\"Zabad fathered Ephlal, and Ephlal fathered Obed\" (1 Chronicles 2:37)."
+      ]
+    },
+    {
+      "key": "3wobeed@1Ch.2.37",
+      "name": "Obed",
+      "description": "Son of Ephlal, of Sheshan's line; father of Jehu",
+      "summary": [
+        "Son of Ephlal and father of Jehu, in the line of Attai (1 Chronicles 2:37-38). He is not Obed the son of Boaz."
+      ]
+    },
+    {
+      "key": "yeehww2@1Ch.2.38",
+      "name": "Jehu",
+      "description": "Son of Obed, of Sheshan's line; father of Azariah",
+      "summary": [
+        "\"Obed fathered Jehu, and Jehu fathered Azariah\" (1 Chronicles 2:38). He is not Jehu the king of Israel."
+      ]
+    },
+    {
+      "key": "3eazareyaah@1Ch.2.38",
+      "name": "Azariah",
+      "description": "Son of Jehu, of Sheshan's line; father of Helez",
+      "summary": [
+        "\"Jehu fathered Azariah, and Azariah fathered Helez\" (1 Chronicles 2:38-39)."
+      ]
+    },
+    {
+      "key": "7aelae9@1Ch.2.39",
+      "name": "Helez",
+      "description": "Son of Azariah, of Sheshan's line; father of Eleasah",
+      "summary": [
+        "\"Azariah fathered Helez, and Helez fathered Eleasah\" (1 Chronicles 2:39). He is not Helez the Paltite, one of David's mighty men."
+      ]
+    },
+    {
+      "key": "2aele3aacaah@1Ch.2.39",
+      "name": "Eleasah",
+      "description": "Son of Helez, of Sheshan's line; father of Sismai",
+      "summary": [
+        "\"Helez fathered Eleasah, and Eleasah fathered Sismai\" (1 Chronicles 2:39-40)."
+      ]
+    },
+    {
+      "key": "sisemay@1Ch.2.40",
+      "name": "Sismai",
+      "description": "Son of Eleasah, of Sheshan's line; father of Shallum",
+      "summary": [
+        "\"Eleasah fathered Sismai, and Sismai fathered Shallum\" (1 Chronicles 2:40)."
+      ]
+    },
+    {
+      "key": "xallwwm@1Ch.2.40",
+      "name": "Shallum",
+      "description": "Son of Sismai, of Sheshan's line; father of Jekamiah",
+      "summary": [
+        "\"Sismai fathered Shallum, and Shallum fathered Jekamiah\" (1 Chronicles 2:40-41)."
+      ]
+    },
+    {
+      "key": "yeqameyaah@1Ch.2.41",
+      "name": "Jekamiah",
+      "description": "Son of Shallum, of Sheshan's line; father of Elishama",
+      "summary": [
+        "\"Shallum fathered Jekamiah, and Jekamiah fathered Elishama\" (1 Chronicles 2:41). He is not Jekamiah the son of Jeconiah (3:18)."
+      ]
+    },
+    {
+      "key": "2eaeliyxaamaa3@1Ch.2.41",
+      "name": "Elishama",
+      "description": "Son of Jekamiah, last of Sheshan's line through Jarha",
+      "summary": [
+        "Son of Jekamiah, the last named of the line of Attai, Sheshan's grandson by his Egyptian servant Jarha (1 Chronicles 2:34-41)."
+      ]
+    },
+    {
+      "key": "maareexaah@1Ch.2.42",
+      "name": "Mareshah",
+      "note": "TIPNR made him Mesha's son. The verse runs on from Mesha, \"the father of Ziph\", to \"the sons of Mareshah, the father of Hebron\"; the link is marked uncertain.",
+      "description": "Of Caleb's line, \"the father of Hebron\"",
+      "summary": [
+        "\"Mesha his firstborn, who was the father of Ziph; and the sons of Mareshah, the father of Hebron\" (1 Chronicles 2:42). The Hebrew is hard; TIPNR takes Mareshah to be Mesha's son. Mareshah is also a town of the lowland of Judah (Joshua 15:44)."
+      ],
+      "unlink": [["father", "meeyxaa3@1Ch.2.42"]],
+      "link": [["father", "meeyxaa3@1Ch.2.42", "?"]]
+    },
+    {
+      "key": "7aeberwon@1Ch.2.42",
+      "name": "Hebron",
+      "description": "Of Caleb's line, son of Mareshah; father of Korah, Tappuah, Rekem and Shema",
+      "summary": [
+        "Mareshah is \"the father of Hebron\", and \"the sons of Hebron: Korah, Tappuah, Rekem and Shema\" (1 Chronicles 2:42-43). Hebron, Tappuah and Shema are also towns of Judah (Joshua 15:26, 34, 54), and the names may stand for the towns' founders. He is not Hebron the son of Kohath."
+      ]
+    },
+    {
+      "key": "qora7@1Ch.2.43",
+      "name": "Korah",
+      "description": "Son of Hebron, of Caleb's line",
+      "summary": [
+        "First named of the sons of Hebron (1 Chronicles 2:43). He is not Korah the Levite who rebelled against Moses, nor Korah the son of Esau."
+      ]
+    },
+    {
+      "key": "ttappu7a@1Ch.2.43",
+      "name": "Tappuah",
+      "description": "Son of Hebron, of Caleb's line",
+      "summary": [
+        "Son of Hebron (1 Chronicles 2:43). Tappuah is also a town of the lowland of Judah (Joshua 15:34)."
+      ]
+    },
+    {
+      "key": "raeqaem@1Ch.2.43",
+      "name": "Rekem",
+      "description": "Son of Hebron, of Caleb's line; father of Shammai",
+      "summary": [
+        "Son of Hebron; \"Rekem fathered Shammai\" (1 Chronicles 2:43-44). He is not Rekem the king of Midian (Numbers 31:8)."
+      ]
+    },
+    {
+      "key": "xaema3@1Ch.2.43",
+      "name": "Shema",
+      "description": "Son of Hebron, of Caleb's line; father of Raham",
+      "summary": [
+        "Son of Hebron; \"Shema fathered Raham, the father of Jorkeam\" (1 Chronicles 2:43-44). Shema is also a town of the Negeb of Judah (Joshua 15:26)."
+      ]
+    },
+    {
+      "key": "ra7am@1Ch.2.44",
+      "name": "Raham",
+      "description": "Son of Shema, of Caleb's line; father of Jorkeam",
+      "summary": [
+        "\"Shema fathered Raham, the father of Jorkeam\" (1 Chronicles 2:44)."
+      ]
+    },
+    {
+      "key": "xammay@1Ch.2.44",
+      "name": "Shammai",
+      "description": "Son of Rekem, of Caleb's line; father of Maon",
+      "summary": [
+        "\"Rekem fathered Shammai. And the son of Shammai was Maon\" (1 Chronicles 2:44-45)."
+      ]
+    },
+    {
+      "key": "maa3won@1Ch.2.45",
+      "name": "Maon",
+      "description": "Son of Shammai, of Caleb's line; father of Beth-zur",
+      "summary": [
+        "\"The son of Shammai was Maon, and Maon was the father of Beth-zur\" (1 Chronicles 2:45). Maon and Beth-zur are both towns of the hill country of Judah (Joshua 15:55, 58)."
+      ]
+    },
+    {
+      "key": "3eeypaah@1Ch.2.46",
+      "name": "Ephah",
+      "description": "Concubine of Caleb son of Hezron; mother of Haran, Moza and Gazez",
+      "summary": [
+        "\"Ephah, Caleb's concubine, bore Haran, Moza and Gazez\" (1 Chronicles 2:46)."
+      ]
+    },
+    {
+      "key": "7aaraan@1Ch.2.46",
+      "name": "Haran",
+      "description": "Son of Caleb son of Hezron by his concubine Ephah; father of Gazez",
+      "summary": [
+        "Son of Caleb by Ephah his concubine; \"Haran fathered Gazez\" (1 Chronicles 2:46). He is not Haran the brother of Abraham."
+      ]
+    },
+    {
+      "key": "mwo9aa2@1Ch.2.46",
+      "name": "Moza",
+      "description": "Son of Caleb son of Hezron by his concubine Ephah",
+      "summary": [
+        "Son of Caleb by Ephah his concubine (1 Chronicles 2:46). He is not Moza of Saul's line (8:36-37)."
+      ]
+    },
+    {
+      "key": "ggaazeez@1Ch.2.46a",
+      "name": "Gazez",
+      "description": "Son of Caleb son of Hezron by his concubine Ephah",
+      "summary": [
+        "Son of Caleb by Ephah his concubine, named with Haran and Moza (1 Chronicles 2:46). The verse goes on \"and Haran fathered Gazez\", his nephew of the same name."
+      ]
+    },
+    {
+      "key": "ggaazeez@1Ch.2.46b",
+      "name": "Gazez",
+      "description": "Son of Haran, grandson of Caleb son of Hezron",
+      "summary": [
+        "\"Haran fathered Gazez\" (1 Chronicles 2:46), named for his uncle, the son of Caleb by Ephah."
+      ]
+    },
+    {
+      "key": "yahedday@1Ch.2.47",
+      "name": "Jahdai",
+      "note": "TIPNR makes Jahdai Caleb's wife (marked uncertain) but Caleb the father of Jahdai's sons outright. The verse does not join Jahdai to Caleb; the sons' links to Caleb are marked uncertain.",
+      "description": "Named among the descendants of Caleb son of Hezron; father or mother of Regem and his brothers",
+      "summary": [
+        "\"The sons of Jahdai: Regem, Jotham, Geshan, Pelet, Ephah and Shaaph\" (1 Chronicles 2:47), between Caleb's sons by Ephah and by Maacah. The verse does not say who Jahdai is; TIPNR takes Jahdai for another of Caleb's wives."
+      ]
+    },
+    {
+      "key": "raegaem@1Ch.2.47",
+      "name": "Regem",
+      "note": "Caleb is not named his father; the link is marked uncertain (see Jahdai).",
+      "description": "Son of Jahdai, among the descendants of Caleb son of Hezron",
+      "summary": [
+        "First named of \"the sons of Jahdai\", in the list of the house of Caleb (1 Chronicles 2:47)."
+      ],
+      "unlink": [["father", "kkaaleeb@1Ch.2.9"]],
+      "link": [["father", "kkaaleeb@1Ch.2.9", "?"]]
+    },
+    {
+      "key": "ywotaam@1Ch.2.47",
+      "name": "Jotham",
+      "note": "Caleb is not named his father; the link is marked uncertain (see Jahdai).",
+      "description": "Son of Jahdai, among the descendants of Caleb son of Hezron",
+      "summary": [
+        "Son of Jahdai, in the list of the house of Caleb (1 Chronicles 2:47). He is not Jotham the son of Gideon, nor the king of Judah."
+      ],
+      "unlink": [["father", "kkaaleeb@1Ch.2.9"]],
+      "link": [["father", "kkaaleeb@1Ch.2.9", "?"]]
+    },
+    {
+      "key": "ggeeyxaan@1Ch.2.47",
+      "name": "Geshan",
+      "note": "Caleb is not named his father; the link is marked uncertain (see Jahdai).",
+      "description": "Son of Jahdai, among the descendants of Caleb son of Hezron",
+      "summary": [
+        "Son of Jahdai, in the list of the house of Caleb (1 Chronicles 2:47)."
+      ],
+      "unlink": [["father", "kkaaleeb@1Ch.2.9"]],
+      "link": [["father", "kkaaleeb@1Ch.2.9", "?"]]
+    },
+    {
+      "key": "ppaelae6@1Ch.2.47",
+      "name": "Pelet",
+      "note": "Caleb is not named his father; the link is marked uncertain (see Jahdai).",
+      "description": "Son of Jahdai, among the descendants of Caleb son of Hezron",
+      "summary": [
+        "Son of Jahdai, in the list of the house of Caleb (1 Chronicles 2:47). He is not Pelet the son of Azmaveth, who came to David at Ziklag (12:3)."
+      ],
+      "unlink": [["father", "kkaaleeb@1Ch.2.9"]],
+      "link": [["father", "kkaaleeb@1Ch.2.9", "?"]]
+    },
+    {
+      "key": "3eeypaah@1Ch.2.47",
+      "name": "Ephah",
+      "note": "Caleb is not named his father; the link is marked uncertain (see Jahdai).",
+      "description": "Son of Jahdai, among the descendants of Caleb son of Hezron",
+      "summary": [
+        "Son of Jahdai, in the list of the house of Caleb (1 Chronicles 2:47). He is not Ephah, Caleb's concubine (2:46), nor Ephah the son of Midian."
+      ],
+      "unlink": [["father", "kkaaleeb@1Ch.2.9"]],
+      "link": [["father", "kkaaleeb@1Ch.2.9", "?"]]
+    },
+    {
+      "key": "xa3ap@1Ch.2.47",
+      "name": "Shaaph",
+      "note": "Caleb is not named his father; the link is marked uncertain (see Jahdai).",
+      "description": "Son of Jahdai, among the descendants of Caleb son of Hezron",
+      "summary": [
+        "Last named of the sons of Jahdai, in the list of the house of Caleb (1 Chronicles 2:47). He is not Shaaph the son of Caleb by Maacah (2:49)."
+      ],
+      "unlink": [["father", "kkaaleeb@1Ch.2.9"]],
+      "link": [["father", "kkaaleeb@1Ch.2.9", "?"]]
+    },
+    {
+      "key": "ma3eakaah@1Ch.2.48",
+      "name": "Maacah",
+      "description": "Concubine of Caleb son of Hezron; mother of Sheber, Tirhanah, Shaaph and Sheva",
+      "summary": [
+        "\"Maacah, Caleb's concubine, bore Sheber and Tirhanah. She also bore Shaaph the father of Madmannah, Sheva the father of Machbenah and the father of Gibea\" (1 Chronicles 2:48-49)."
+      ]
+    },
+    {
+      "key": "xaebaer@1Ch.2.48",
+      "name": "Sheber",
+      "description": "Son of Caleb son of Hezron by his concubine Maacah",
+      "summary": [
+        "Son of Caleb by Maacah his concubine (1 Chronicles 2:48)."
+      ]
+    },
+    {
+      "key": "ttire7eanaah@1Ch.2.48",
+      "name": "Tirhanah",
+      "description": "Son of Caleb son of Hezron by his concubine Maacah",
+      "summary": [
+        "Son of Caleb by Maacah his concubine (1 Chronicles 2:48)."
+      ]
+    },
+    {
+      "key": "xa3ap@1Ch.2.49",
+      "name": "Shaaph",
+      "description": "Son of Caleb son of Hezron by Maacah; father of Madmannah",
+      "summary": [
+        "Maacah, Caleb's concubine, \"also bore Shaaph the father of Madmannah\" (1 Chronicles 2:49). Madmannah is a town of the Negeb of Judah (Joshua 15:31)."
+      ]
+    },
+    {
+      "key": "mademannaah@1Ch.2.49",
+      "name": "Madmannah",
+      "description": "Of Caleb's line, son of Shaaph; or the town he founded",
+      "summary": [
+        "\"Shaaph the father of Madmannah\" (1 Chronicles 2:49): the town of the Negeb of Judah (Joshua 15:31), or its founder."
+      ]
+    },
+    {
+      "key": "xewaa2@1Ch.2.49",
+      "name": "Sheva",
+      "description": "Son of Caleb son of Hezron by Maacah; father of Machbenah and Gibea",
+      "summary": [
+        "Maacah bore \"Sheva the father of Machbenah and the father of Gibea\" (1 Chronicles 2:49). He is not Sheva, David's scribe (2 Samuel 20:25)."
+      ]
+    },
+    {
+      "key": "3akesaah@1Ch.2.49",
+      "name": "Achsah",
+      "description": "Daughter of Caleb, named at the end of the house of Caleb son of Hezron",
+      "summary": [
+        "\"And the daughter of Caleb was Achsah\" (1 Chronicles 2:49), at the end of the list of the sons of Caleb the son of Hezron.",
+        "Achsah the daughter of Caleb the son of Jephunneh was given to Othniel (Joshua 15:16-17; Judges 1:12-13); TIPNR keeps her in another record. The verse may name her here, with the Calebites of the Negeb."
+      ]
+    },
+    {
+      "key": "xwobaal@1Ch.2.50",
+      "name": "Shobal",
+      "description": "Son of Hur, of Judah; father of Kiriath-jearim",
+      "summary": [
+        "Son of Hur, the firstborn of Ephrathah, and \"the father of Kiriath-jearim\"; his sons were Haroeh and half of the Menuhoth, and from him come the clans of Kiriath-jearim and, from them, the Zorathites and Eshtaolites (1 Chronicles 2:50, 52-53).",
+        "Named in the line Perez, Hezron, Carmi, Hur and Shobal, and the father of Reaiah, from whom come the clans of the Zorathites (1 Chronicles 4:1-2). He is not Shobal the Horite (Genesis 36:20)."
+      ]
+    },
+    {
+      "key": "7aareep@1Ch.2.51",
+      "name": "Hareph",
+      "description": "Son of Hur, of Judah; father of Beth-gader",
+      "summary": [
+        "\"Hareph, the father of Beth-gader\", named with Shobal and Salma among the sons of Hur (1 Chronicles 2:50-51)."
+      ]
+    },
+    {
+      "key": "ro2aeh@1Ch.2.52",
+      "name": "Haroeh",
+      "names": [{"name": "Reaiah", "kind": "also", "note": "1 Chronicles 4:2, \"Reaiah the son of Shobal\"; 2:52 gives Shobal the son Haroeh, \"the seer\""}],
+      "description": "Son of Shobal, of Judah; father of Jahath",
+      "summary": [
+        "\"The sons of Shobal, the father of Kiriath-jearim: Haroeh, half of the Menuhoth\" (1 Chronicles 2:52). Haroeh is read as Reaiah, \"Reaiah the son of Shobal fathered Jahath\" (4:2)."
+      ]
     }
   ]
 }

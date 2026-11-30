@@ -1989,6 +1989,28 @@ mod tests {
             count("SELECT count(*) FROM name_entity WHERE name = 'Hagri' AND category = 'Group'"),
             1
         );
+        // The tribal genealogies of 1 Chronicles are described by hand,
+        // chapter by chapter, whatever age TIPNR gives their people.
+        for chapter in [2] {
+            assert_eq!(
+                count(&format!(
+                    "SELECT count(*) FROM name_entity e WHERE kind <> 'place' \
+                     AND description LIKE '%living at the time%' \
+                     AND EXISTS (SELECT 1 FROM word_name w WHERE w.entity_id = e.entity_id \
+                       AND w.ref >> 8 = (38 << 8) + {chapter})"
+                )),
+                0,
+                "1 Chronicles {chapter}"
+            );
+        }
+        // The wife TIPNR inferred for Hezron is gone; the sons of Jahdai are
+        // not said to be Caleb's.
+        assert_eq!(
+            count("SELECT count(*) FROM name_entity WHERE name = 'a wife of Hezron'"),
+            0
+        );
+        let regem = links("Regem", "Son of Jahdai%");
+        assert!(regem.contains(&("father".into(), "Caleb".into(), "?".into())), "{regem:?}");
 
         // Bethlehem of Judah is on the map, south of Jerusalem.
         let (latitude, longitude): (f64, f64) = db
