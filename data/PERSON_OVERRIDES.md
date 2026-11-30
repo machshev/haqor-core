@@ -638,3 +638,11 @@ Hebrew 5:27-41), Manasseh the son of Joseph, and Ezra.
 Still as TIPNR has them: Meraioth the son of Zerahiah keeps the Meraioth
 that 1 Chronicles 9:11 and Nehemiah 11:11 set between the later Ahitub and
 Zadok.
+
+The Levites of 1 Chronicles 6 (Hebrew 6:1-38): the lines of Gershom, Kohath
+and Merari, and the forefathers of Heman, Asaph and Ethan the singers, with
+Korah who rose against Moses, his sons, and Ephraim the son of Joseph. The
+records keep the names TIPNR gives the men of the first lines in the
+singers' lines (Iddo as Adaiah, Jeatherai as Ethni, Joah as Ethan, Uriel as
+Zephaniah, Uzziah as Azariah, Shaul as Joel), and each summary says which
+the other list has.

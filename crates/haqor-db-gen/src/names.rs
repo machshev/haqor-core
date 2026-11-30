@@ -1991,7 +1991,7 @@ mod tests {
         );
         // The tribal genealogies of 1 Chronicles are described by hand,
         // chapter by chapter, whatever age TIPNR gives their people.
-        for chapter in [2, 4, 5] {
+        for chapter in [2, 4, 5, 6] {
             assert_eq!(
                 count(&format!(
                     "SELECT count(*) FROM name_entity e WHERE kind <> 'place' \
