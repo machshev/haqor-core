@@ -59,14 +59,14 @@
       "lemma": "שְׁרָא",
       "lang": "arc",
       "pos": "verb",
-      "gloss": "begin",
+      "gloss": "begin, dwell, loose, untie",
       "bdb": [
         "xv.be.aa"
       ],
       "stems": [
         {
           "stem": "pael",
-          "gloss": "begin",
+          "gloss": "begin, untangle problems",
           "senses": [
             {
               "id": "begin",
@@ -75,6 +75,79 @@
               "evidence": [
                 {
                   "ref": "Ezr.5.2",
+                  "role": "defining"
+                }
+              ]
+            },
+            {
+              "id": "untangle-problems",
+              "gloss": "untangle problems",
+              "definition": "Daniel can untie knots, an image for solving difficult problems.",
+              "evidence": [
+                {
+                  "ref": "Dan.5.12",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "peal",
+          "gloss": "dwell, untie a knot",
+          "senses": [
+            {
+              "id": "dwell",
+              "gloss": "dwell",
+              "definition": "To have one's dwelling with someone. Daniel says that light dwells with the God who knows what is in darkness.",
+              "evidence": [
+                {
+                  "ref": "Dan.2.22",
+                  "role": "defining"
+                }
+              ]
+            },
+            {
+              "id": "untie-a-knot",
+              "gloss": "untie a knot",
+              "definition": "Belshazzar appeals to Daniel’s ability to untangle a difficult matter.",
+              "evidence": [
+                {
+                  "ref": "Dan.5.16",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "peil",
+          "gloss": "be unbound",
+          "senses": [
+            {
+              "id": "be-unbound",
+              "gloss": "be unbound",
+              "definition": "The king sees the men walking freely in the furnace after being thrown in bound.",
+              "evidence": [
+                {
+                  "ref": "Dan.3.25",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "hithpaal",
+          "gloss": "give way",
+          "senses": [
+            {
+              "id": "give-way",
+              "gloss": "give way",
+              "definition": "The joints of the terrified king’s hips slacken and his knees knock together.",
+              "evidence": [
+                {
+                  "ref": "Dan.5.6",
                   "role": "defining"
                 }
               ]

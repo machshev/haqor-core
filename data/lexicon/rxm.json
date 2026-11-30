@@ -1,0 +1,105 @@
+{
+  "id": "rxm",
+  "root": "רשמ",
+  "status": "draft",
+  "created": "2026-11-30",
+  "updated": "2026-11-30",
+  "gloss": "inscribe, sign",
+  "summary": "To put words or an authorization in writing. A hand writes on the wall, and Darius signs the decree.",
+  "words": [
+    {
+      "lemma": "רְשַׁם",
+      "pos": "verb",
+      "gloss": "inscribe, sign",
+      "lang": "arc",
+      "bdb": [
+        "xt.ao.aa"
+      ],
+      "stems": [
+        {
+          "stem": "peil",
+          "gloss": "be inscribed, be signed",
+          "senses": [
+            {
+              "id": "be-inscribed-be-signed",
+              "gloss": "be inscribed, be signed",
+              "definition": "Writing appears on the wall and a royal ban bears the king’s signature.",
+              "evidence": [
+                {
+                  "ref": "Dan.5.24",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Dan.5.25",
+                  "role": "example"
+                },
+                {
+                  "ref": "Dan.6.11",
+                  "role": "example"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "peal",
+          "gloss": "sign a decree",
+          "senses": [
+            {
+              "id": "sign-a-decree",
+              "gloss": "sign a decree",
+              "definition": "The king gives written authorization to a decree.",
+              "evidence": [
+                {
+                  "ref": "Dan.6.9",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Dan.6.10",
+                  "role": "example"
+                },
+                {
+                  "ref": "Dan.6.13",
+                  "role": "example"
+                },
+                {
+                  "ref": "Dan.6.14",
+                  "role": "example"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "רָשַׁם",
+      "pos": "verb",
+      "gloss": "inscribe",
+      "bdb": [
+        "t.es.aa"
+      ],
+      "stems": [
+        {
+          "stem": "qal",
+          "gloss": "inscribe",
+          "senses": [
+            {
+              "id": "inscribe",
+              "gloss": "inscribe",
+              "definition": "To put something on record in writing. Daniel's visitor announces what stands inscribed in the book of truth.",
+              "evidence": [
+                {
+                  "ref": "Dan.10.21",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cognates": [],
+  "doctrine": []
+}
