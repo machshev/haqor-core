@@ -11552,18 +11552,38 @@ mod tests {
             "has revealed it"
         );
 
-        // 2 Corinthians 13:13 uses the first SEDRA gloss for each source word.
+        // The greeting in 2 Corinthians 13:13 reads in Syriac token order.
         let corinthians = bible
             .chapter_reader_metadata(47, 13, true, false, true, true)
             .unwrap()
             .remove(&13)
             .expect("2 Corinthians 13:13 metadata");
-        assert_eq!(corinthians.glosses, ["ask", "peace", "all", "holy"]);
+        assert_eq!(
+            corinthians.glosses,
+            ["send", "you greetings of peace", "All", "the holy ones"]
+        );
         assert_eq!(corinthians.roots, ["שאל", "שלם", "כל", "קדש"]);
         assert_eq!(
             bible.verse_glosses(47, 13, 13).unwrap(),
             corinthians.glosses
         );
+
+        // The wide-open heart in 6:11 belongs to the verb for being wide.
+        let (article, _, lexeme) = bible.haqor_lexicon_entry_at(47, 6, 11, 6).unwrap().unwrap();
+        assert_eq!(article, "rw7");
+        assert_eq!(lexeme, Some(10));
+
+        // Galatians 5:9 still uses the first SEDRA gloss at each position.
+        let galatians = bible
+            .chapter_reader_metadata(48, 5, true, false, true, true)
+            .unwrap()
+            .remove(&9)
+            .expect("Galatians 5:9 metadata");
+        assert_eq!(
+            galatians.glosses,
+            ["leaven", "little", "all", "lump (of dough)", "leaven"]
+        );
+        assert_eq!(bible.verse_glosses(48, 5, 9).unwrap(), galatians.glosses);
 
         // Mark's verse packets carry the contextual gloss on each word.
         let mark = bible
