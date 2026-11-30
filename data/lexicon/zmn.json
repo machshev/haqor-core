@@ -1,0 +1,63 @@
+{
+  "id": "zmn",
+  "root": "זמנ",
+  "status": "draft",
+  "created": "2026-11-30",
+  "updated": "2026-11-30",
+  "gloss": "time, appoint",
+  "summary": "The Aramaic noun marks an occasion. The Hebrew verb describes times fixed in advance.",
+  "words": [
+    {
+      "lemma": "זְמַן",
+      "lang": "arc",
+      "pos": "noun",
+      "gloss": "time",
+      "gender": "m",
+      "bdb": [
+        "xg.af.aa"
+      ],
+      "senses": [
+        {
+          "id": "time",
+          "gloss": "time",
+          "definition": "A particular occasion. The phrase “at that time” places Tattenai's visit during the rebuilding.",
+          "evidence": [
+            {
+              "ref": "Ezr.5.3",
+              "role": "defining"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "זָמַן",
+      "pos": "verb",
+      "gloss": "appoint",
+      "bdb": [
+        "g.bp.aa"
+      ],
+      "stems": [
+        {
+          "stem": "pual",
+          "gloss": "appoint",
+          "senses": [
+            {
+              "id": "appoint",
+              "gloss": "appoint",
+              "definition": "To fix a time in advance. The assembly proposes appointed times for the hearings.",
+              "evidence": [
+                {
+                  "ref": "Ezr.10.14",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cognates": [],
+  "doctrine": []
+}
