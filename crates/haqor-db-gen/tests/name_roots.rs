@@ -173,7 +173,9 @@ fn a_name_filed_under_another_names_article_keeps_its_own_roots() {
         .hebrew_root_options(&info.word, &info.root)
         .expect("root options for Mephibosheth");
     let roots: Vec<&str> = options.iter().map(|o| o.root.as_str()).collect();
-    assert_eq!(roots, vec!["ריב", "פאה", "בוש"]);
+    // The reviewed text files the word under Haqor's own name entry with root
+    // בוש (its element בֹּשֶׁת), so that root leads; BDB's ריב and פאה follow.
+    assert_eq!(roots, vec!["בוש", "ריב", "פאה"]);
 
     // The family BDB files it in holds ריב's lexemes, not the Klein and Jastrow
     // articles that only share a short spelling with a stub of it (רִב "see
