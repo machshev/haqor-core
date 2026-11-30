@@ -1,6 +1,55 @@
 {
   "book": 38,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The sons of",
+        "position": 0
+      },
+      {
+        "gloss": "Salma",
+        "position": 1
+      },
+      {
+        "gloss": "Beth",
+        "position": 2
+      },
+      {
+        "gloss": "lehem",
+        "position": 3
+      },
+      {
+        "gloss": "and the Netophathite",
+        "position": 4
+      },
+      {
+        "gloss": "Atroth",
+        "position": 5
+      },
+      {
+        "gloss": "Beth",
+        "position": 6
+      },
+      {
+        "gloss": "Joab",
+        "position": 7
+      },
+      {
+        "gloss": "and half of the",
+        "position": 8
+      },
+      {
+        "gloss": "Manahathite",
+        "position": 9
+      },
+      {
+        "gloss": "the Zorite",
+        "position": 10
+      }
+    ],
+    "translation": "[The sons of|0] [Salma|1]: [Beth|2]-[lehem|3] [and the Netophathite|4], [Atroth|5] [Beth|6] [Joab|7] [and half of the|8] [Manahathite|9], [the Zorite|10],"
+  },
   "source": "ot",
   "verse": 54,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the sons of",
+        "gloss": "The sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -23,14 +72,16 @@
     {
       "analysis": {
         "entry": {
-          "existing": "calemwon",
+          "draft": {
+            "article_id": "calemaa2"
+          },
           "word": 0
         },
         "gloss": "Salma",
         "language": "he",
-        "lemma": "שַׂלְמוֹן",
+        "lemma": "שַׂלְמָא",
         "morph": "HNp",
-        "root": "שׂלמונ",
+        "root": "שׂלמא",
         "root_status": "filing key; derivation unestablished",
         "segments": "שַׂלְמָא"
       },
@@ -43,7 +94,7 @@
           "existing": "bbeeyt-lae7aem",
           "word": 0
         },
-        "gloss": "Beth-",
+        "gloss": "Beth",
         "language": "he",
         "lemma": "בֵּית לֶחֶם",
         "morph": "HNp",
@@ -59,7 +110,7 @@
           "existing": "bbeeyt-lae7aem",
           "word": 0
         },
-        "gloss": "-lehem",
+        "gloss": "lehem",
         "language": "he",
         "lemma": "בֵּית לֶחֶם",
         "morph": "HNp",
@@ -75,7 +126,7 @@
           "existing": "n6p",
           "word": 4
         },
-        "gloss": "and the Netophathites",
+        "gloss": "and the Netophathite",
         "language": "he",
         "lemma": "נְטֹפָתִי",
         "morph": "HC/Ngmsa",
@@ -111,7 +162,7 @@
           },
           "word": 0
         },
-        "gloss": "Beth-",
+        "gloss": "Beth",
         "language": "he",
         "lemma": "עַטְרוֹת בֵּית יוֹאָב",
         "morph": "HNp",
@@ -145,7 +196,7 @@
           "existing": "79h",
           "word": 0
         },
-        "gloss": "and the half of",
+        "gloss": "and half of the",
         "language": "he",
         "lemma": "חֲצִי",
         "morph": "HC/Ncmsc",
@@ -163,7 +214,7 @@
           },
           "word": 12
         },
-        "gloss": "the Manahathites",
+        "gloss": "Manahathite",
         "language": "he",
         "lemma": "מָנַחְתִּי",
         "morph": "HTd/Ngmsa",
@@ -181,7 +232,7 @@
           },
           "word": 3
         },
-        "gloss": "the Zorites",
+        "gloss": "the Zorite",
         "language": "he",
         "lemma": "צׇרְעָתִי",
         "morph": "HTd/Ngmsa",

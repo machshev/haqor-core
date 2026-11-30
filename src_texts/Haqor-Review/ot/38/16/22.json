@@ -1,6 +1,35 @@
 {
   "book": 38,
   "chapter": 16,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "not",
+        "position": 0
+      },
+      {
+        "gloss": "May you touch",
+        "position": 1
+      },
+      {
+        "gloss": "my anointed ones",
+        "position": 2
+      },
+      {
+        "gloss": "and my prophets",
+        "position": 3
+      },
+      {
+        "gloss": "not",
+        "position": 4
+      },
+      {
+        "gloss": "may you harm",
+        "position": 5
+      }
+    ],
+    "translation": "‘[May you|1] [not|0] [touch|1] [my anointed|2] {[ones|2]}, [and|3] [may you|5] [not|4] [harm|5] [my prophets|3].’"
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "2ll",
           "word": 0
         },
-        "gloss": "may not",
+        "gloss": "not",
         "language": "he",
         "lemma": "אַל",
         "morph": "HTn",
@@ -26,7 +55,7 @@
           "existing": "ng3",
           "word": 0
         },
-        "gloss": "you touch",
+        "gloss": "May you touch",
         "language": "he",
         "lemma": "נָגַע",
         "morph": "HVqj2mp",
@@ -42,7 +71,7 @@
           "existing": "mx7",
           "word": 1
         },
-        "gloss": "anointed ones my",
+        "gloss": "my anointed ones",
         "language": "he",
         "lemma": "מָשִׁיחַ",
         "morph": "HR/Aampc/Sp1cs",
@@ -58,7 +87,7 @@
           "existing": "nb2",
           "word": 0
         },
-        "gloss": "and to prophets my",
+        "gloss": "and my prophets",
         "language": "he",
         "lemma": "נָבִיא",
         "morph": "HC/R/Ncmpc/Sp1cs",
@@ -74,7 +103,7 @@
           "existing": "2ll",
           "word": 0
         },
-        "gloss": "may not",
+        "gloss": "not",
         "language": "he",
         "lemma": "אַל",
         "morph": "HTn",
@@ -90,7 +119,7 @@
           "existing": "r33",
           "word": 3
         },
-        "gloss": "you do harm",
+        "gloss": "may you harm",
         "language": "he",
         "lemma": "רָעַע",
         "morph": "HVhj2mp",

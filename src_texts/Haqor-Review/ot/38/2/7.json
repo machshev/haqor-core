@@ -1,6 +1,43 @@
 {
   "book": 38,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And the sons of",
+        "position": 0
+      },
+      {
+        "gloss": "Carmi",
+        "position": 1
+      },
+      {
+        "gloss": "Achar",
+        "position": 2
+      },
+      {
+        "gloss": "who brought trouble on",
+        "position": 3
+      },
+      {
+        "gloss": "Israel",
+        "position": 4
+      },
+      {
+        "gloss": "when he",
+        "position": 5
+      },
+      {
+        "gloss": "acted unfaithfully concerning",
+        "position": 6
+      },
+      {
+        "gloss": "what was devoted to destruction",
+        "position": 7
+      }
+    ],
+    "translation": "[And the sons of|0] [Carmi|1]: [Achar|2], [who brought trouble on|3] [Israel|4] [when he|5] [acted unfaithfully concerning|6] [what was devoted to destruction|7]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "and the sons of",
+        "gloss": "And the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HC/Ncmpc",
@@ -39,15 +76,16 @@
     {
       "analysis": {
         "entry": {
-          "existing": "3aakaan",
+          "draft": {
+            "article_id": "3aakaar"
+          },
           "word": 0
         },
         "gloss": "Achar",
         "language": "he",
-        "lemma": "עָכָן",
+        "lemma": "עָכָר",
         "morph": "HNp",
-        "root": "עכנ",
-        "root_status": "filing key; derivation unestablished",
+        "root": "עכר",
         "segments": "עָכָר"
       },
       "position": 2,
@@ -59,7 +97,7 @@
           "existing": "3kr",
           "word": 0
         },
-        "gloss": "who troubled",
+        "gloss": "who brought trouble on",
         "language": "he",
         "lemma": "עָכַר",
         "morph": "HVqrmsa",
@@ -91,7 +129,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "who",
+        "gloss": "when he",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -107,7 +145,7 @@
           "existing": "m3l",
           "word": 2
         },
-        "gloss": "he acted unfaithfully",
+        "gloss": "acted unfaithfully concerning",
         "language": "he",
         "lemma": "מָעַל",
         "morph": "HVqp3ms",
@@ -123,7 +161,7 @@
           "existing": "7rm",
           "word": 2
         },
-        "gloss": "in the devoted things",
+        "gloss": "what was devoted to destruction",
         "language": "he",
         "lemma": "חֵרֶם",
         "morph": "HRd/Ncmsa",

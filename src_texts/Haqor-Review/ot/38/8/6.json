@@ -1,6 +1,59 @@
 {
   "book": 38,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And these",
+        "position": 0
+      },
+      {
+        "gloss": "were the sons of",
+        "position": 1
+      },
+      {
+        "gloss": "Ehud",
+        "position": 2
+      },
+      {
+        "gloss": "these",
+        "position": 3
+      },
+      {
+        "gloss": "men were",
+        "position": 4
+      },
+      {
+        "gloss": "heads of",
+        "position": 5
+      },
+      {
+        "gloss": "ancestral families",
+        "position": 6
+      },
+      {
+        "gloss": "among the dwellers of",
+        "position": 7
+      },
+      {
+        "gloss": "Geba",
+        "position": 8
+      },
+      {
+        "gloss": "but they exiled them",
+        "position": 9
+      },
+      {
+        "gloss": "to",
+        "position": 10
+      },
+      {
+        "gloss": "Manahath",
+        "position": 11
+      }
+    ],
+    "translation": "[And these|0] {[were|1]} [the sons of|1] [Ehud|2]—[these|3] [men were|4] [heads of|5] [ancestral families|6] [among the dwellers of|7] [Geba|8], [but they exiled them|9] [to|10] [Manahath|11],"
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "2lh",
           "word": 2
         },
-        "gloss": "and these",
+        "gloss": "And these",
         "language": "he",
         "lemma": "אֵלֶּה",
         "morph": "HC/Pdxcp",
@@ -48,7 +101,8 @@
         "language": "he",
         "lemma": "אֵחוּד",
         "morph": "HNp",
-        "root": "חדד",
+        "root": "אחוד",
+        "root_status": "filing key; derivation unestablished",
         "segments": "אֵחוּד"
       },
       "position": 2,
@@ -76,7 +130,7 @@
           "existing": "hw2",
           "word": 2
         },
-        "gloss": "they",
+        "gloss": "men were",
         "language": "he",
         "lemma": "הֵם",
         "morph": "HPp3mp",
@@ -92,7 +146,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "were the chiefs of",
+        "gloss": "heads of",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HNcmpc",
@@ -108,7 +162,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "fathers",
+        "gloss": "ancestral families",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmpa",
@@ -124,7 +178,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "of the inhabitants of",
+        "gloss": "among the dwellers of",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HR/Vqrmpc",
@@ -156,7 +210,7 @@
           "existing": "glh",
           "word": 0
         },
-        "gloss": "and people took into exile them",
+        "gloss": "but they exiled them",
         "language": "he",
         "lemma": "גָּלָה",
         "morph": "HC/Vhw3mp/Sp3mp",

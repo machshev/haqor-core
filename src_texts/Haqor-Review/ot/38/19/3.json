@@ -1,6 +1,103 @@
 {
   "book": 38,
   "chapter": 19,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And said",
+        "position": 0
+      },
+      {
+        "gloss": "the commanders of",
+        "position": 1
+      },
+      {
+        "gloss": "the sons of",
+        "position": 2
+      },
+      {
+        "gloss": "Ammon",
+        "position": 3
+      },
+      {
+        "gloss": "to Hanun",
+        "position": 4
+      },
+      {
+        "gloss": "is honoring",
+        "position": 5
+      },
+      {
+        "gloss": "David",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "your father",
+        "position": 8
+      },
+      {
+        "gloss": "In your eyes",
+        "position": 9
+      },
+      {
+        "gloss": "since",
+        "position": 10
+      },
+      {
+        "gloss": "he has sent",
+        "position": 11
+      },
+      {
+        "gloss": "to you",
+        "position": 12
+      },
+      {
+        "gloss": "consolers",
+        "position": 13
+      },
+      {
+        "gloss": "Is it not",
+        "position": 14
+      },
+      {
+        "gloss": "in order",
+        "position": 15
+      },
+      {
+        "gloss": "to explore",
+        "position": 16
+      },
+      {
+        "gloss": "and to overthrow",
+        "position": 17
+      },
+      {
+        "gloss": "and to spy on",
+        "position": 18
+      },
+      {
+        "gloss": "the land",
+        "position": 19
+      },
+      {
+        "gloss": "that have come",
+        "position": 20
+      },
+      {
+        "gloss": "his servants",
+        "position": 21
+      },
+      {
+        "gloss": "to you",
+        "position": 22
+      }
+    ],
+    "translation": "[And|0] [the commanders of|1] [the sons of|2] [Ammon|3] [said|0] [to Hanun|4], “[In your eyes|9], [is|5] [David|6] [honoring|5] {([object|7])} [your father|8], [since|10] [he has sent|11] [consolers|13] [to you|12]? {[Is it|14]} [not|14] [in order|15] [to explore|16] [and to overthrow|17] [and to spy on|18] [the land|19] {[that|20]} [his servants|21] [have come|20] [to you|22]?”"
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and they said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3mp",
@@ -26,7 +123,7 @@
           "existing": "crh",
           "word": 0
         },
-        "gloss": "the officials of",
+        "gloss": "the commanders of",
         "language": "he",
         "lemma": "שַׂר",
         "morph": "HNcmpc",
@@ -42,7 +139,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -90,7 +187,7 @@
           "existing": "kbd",
           "word": 1
         },
-        "gloss": "¿ is honoring",
+        "gloss": "is honoring",
         "language": "he",
         "lemma": "כָּבֵד",
         "morph": "HTi/Vprmsa",
@@ -122,7 +219,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +235,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father your",
+        "gloss": "your father",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmsc/Sp2ms",
@@ -154,7 +251,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "in view your",
+        "gloss": "In your eyes",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HR/Ncbdc/Sp2ms",
@@ -170,7 +267,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "since",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -218,7 +315,7 @@
           "existing": "n7m",
           "word": 0
         },
-        "gloss": "comforters",
+        "gloss": "consolers",
         "language": "he",
         "lemma": "נָחַם",
         "morph": "HVprmpa",
@@ -234,7 +331,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "¿ not",
+        "gloss": "Is it not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTi/Tn",
@@ -298,7 +395,7 @@
           "existing": "rgl",
           "word": 1
         },
-        "gloss": "and to spy out",
+        "gloss": "and to spy on",
         "language": "he",
         "lemma": "רָגַל",
         "morph": "HC/R/Vpc",
@@ -330,7 +427,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "have they come",
+        "gloss": "that have come",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqp3cp",
@@ -346,7 +443,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "servants his",
+        "gloss": "his servants",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmpc/Sp3ms",

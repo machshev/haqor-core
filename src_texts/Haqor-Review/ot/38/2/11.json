@@ -1,6 +1,43 @@
 {
   "book": 38,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And Nahshon",
+        "position": 0
+      },
+      {
+        "gloss": "fathered",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "Salma",
+        "position": 3
+      },
+      {
+        "gloss": "and Salma",
+        "position": 4
+      },
+      {
+        "gloss": "fathered",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "Boaz",
+        "position": 7
+      }
+    ],
+    "translation": "[And Nahshon|0] [fathered|1] {([object|2])} [Salma|3], [and Salma|4] [fathered|5] {([object|6])} [Boaz|7]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "na7exwon",
           "word": 0
         },
-        "gloss": "and Nahshon",
+        "gloss": "And Nahshon",
         "language": "he",
         "lemma": "נַחְשׁוֹן",
         "morph": "HC/Np",
@@ -26,7 +63,7 @@
           "existing": "yld",
           "word": 0
         },
-        "gloss": "he fathered",
+        "gloss": "fathered",
         "language": "he",
         "lemma": "יָלַד",
         "morph": "HVhp3ms",
@@ -42,7 +79,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -55,14 +92,16 @@
     {
       "analysis": {
         "entry": {
-          "existing": "calemwon",
+          "draft": {
+            "article_id": "calemaa2"
+          },
           "word": 0
         },
         "gloss": "Salma",
         "language": "he",
-        "lemma": "שַׂלְמוֹן",
+        "lemma": "שַׂלְמָא",
         "morph": "HNp",
-        "root": "שׂלמונ",
+        "root": "שׂלמא",
         "root_status": "filing key; derivation unestablished",
         "segments": "שַׂלְמָא"
       },
@@ -72,14 +111,16 @@
     {
       "analysis": {
         "entry": {
-          "existing": "calemwon",
+          "draft": {
+            "article_id": "calemaa2"
+          },
           "word": 0
         },
         "gloss": "and Salma",
         "language": "he",
-        "lemma": "שַׂלְמוֹן",
+        "lemma": "שַׂלְמָא",
         "morph": "HC/Np",
-        "root": "שׂלמונ",
+        "root": "שׂלמא",
         "root_status": "filing key; derivation unestablished",
         "segments": "וְ/שַׂלְמָא"
       },
@@ -92,7 +133,7 @@
           "existing": "yld",
           "word": 0
         },
-        "gloss": "he fathered",
+        "gloss": "fathered",
         "language": "he",
         "lemma": "יָלַד",
         "morph": "HVhp3ms",
@@ -108,7 +149,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",

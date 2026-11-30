@@ -1,6 +1,39 @@
 {
   "book": 38,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he gathered",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "all of",
+        "position": 2
+      },
+      {
+        "gloss": "the rulers of",
+        "position": 3
+      },
+      {
+        "gloss": "Israel",
+        "position": 4
+      },
+      {
+        "gloss": "and the priests",
+        "position": 5
+      },
+      {
+        "gloss": "and the Levites",
+        "position": 6
+      }
+    ],
+    "translation": "[And he gathered|0] {([object|1])} [all of|2] [the rulers of|3] [Israel|4] [and the priests|5] [and the Levites|6]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "2sp",
           "word": 0
         },
-        "gloss": "and he gathered",
+        "gloss": "And he gathered",
         "language": "he",
         "lemma": "אָסַף",
         "morph": "HC/Vqw3ms",
@@ -26,7 +59,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +75,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -58,7 +91,7 @@
           "existing": "crh",
           "word": 0
         },
-        "gloss": "the leaders of",
+        "gloss": "the rulers of",
         "language": "he",
         "lemma": "שַׂר",
         "morph": "HNcmpc",

@@ -1,6 +1,111 @@
 {
   "book": 38,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Benaiah",
+        "position": 0
+      },
+      {
+        "gloss": "the son of",
+        "position": 1
+      },
+      {
+        "gloss": "Jehoiada",
+        "position": 2
+      },
+      {
+        "gloss": "was a son of",
+        "position": 3
+      },
+      {
+        "gloss": "a man of",
+        "position": 4
+      },
+      {
+        "gloss": "valor",
+        "position": 5
+      },
+      {
+        "gloss": "whose",
+        "position": 6
+      },
+      {
+        "gloss": "deeds were many",
+        "position": 7
+      },
+      {
+        "gloss": "from",
+        "position": 8
+      },
+      {
+        "gloss": "Kabzeel",
+        "position": 9
+      },
+      {
+        "gloss": "He",
+        "position": 10
+      },
+      {
+        "gloss": "struck down",
+        "position": 11
+      },
+      {
+        "gloss": "object",
+        "position": 12
+      },
+      {
+        "gloss": "the two",
+        "position": 13
+      },
+      {
+        "gloss": "champions of",
+        "position": 14
+      },
+      {
+        "gloss": "Moab",
+        "position": 15
+      },
+      {
+        "gloss": "And he",
+        "position": 16
+      },
+      {
+        "gloss": "went down",
+        "position": 17
+      },
+      {
+        "gloss": "and struck",
+        "position": 18
+      },
+      {
+        "gloss": "object",
+        "position": 19
+      },
+      {
+        "gloss": "a lion",
+        "position": 20
+      },
+      {
+        "gloss": "in the midst of",
+        "position": 21
+      },
+      {
+        "gloss": "the pit",
+        "position": 22
+      },
+      {
+        "gloss": "on a day of",
+        "position": 23
+      },
+      {
+        "gloss": "snow",
+        "position": 24
+      }
+    ],
+    "translation": "[Benaiah|0], [the son of|1] [Jehoiada|2], {[was|3]} [a son of|3] [a man of|4] [valor|5], [whose|6] [deeds were many|7], [from|8] [Kabzeel|9]. [He|10] [struck down|11] {([object|12])} [the two|13] [champions|14] {[of|14]} [Moab|15]. [And he|16] [went down|17] [and struck|18] {([object|19])} [a lion|20] [in the midst of|21] [the pit|22] [on a day of|23] [snow|24]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -90,7 +195,7 @@
           "existing": "7wl",
           "word": 0
         },
-        "gloss": "strength",
+        "gloss": "valor",
         "language": "he",
         "lemma": "חַיִל",
         "morph": "HNcmsa",
@@ -106,7 +211,7 @@
           "existing": "rbb",
           "word": 0
         },
-        "gloss": "great of",
+        "gloss": "whose",
         "language": "he",
         "lemma": "רַב",
         "morph": "HAamsc",
@@ -122,7 +227,7 @@
           "existing": "p3l",
           "word": 1
         },
-        "gloss": "deeds",
+        "gloss": "deeds were many",
         "language": "he",
         "lemma": "פֹּעַל",
         "morph": "HNcmpa",
@@ -170,7 +275,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he",
+        "gloss": "He",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -186,7 +291,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "he struck down",
+        "gloss": "struck down",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HVhp3ms",
@@ -202,7 +307,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -218,7 +323,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "two",
+        "gloss": "the two",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HAcmdc",
@@ -234,10 +339,10 @@
           "existing": "2rh",
           "word": 6
         },
-        "gloss": "Ariel of",
+        "gloss": "champions of",
         "language": "he",
         "lemma": "אֶרְאֵל",
-        "morph": "HNp",
+        "morph": "HNcmsa",
         "root": "ארה",
         "segments": "אֲרִיאֵל"
       },
@@ -266,7 +371,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "and he",
+        "gloss": "And he",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HC/Pp3ms",
@@ -282,7 +387,7 @@
           "existing": "yrd",
           "word": 0
         },
-        "gloss": "he went down",
+        "gloss": "went down",
         "language": "he",
         "lemma": "יָרַד",
         "morph": "HVqp3ms",
@@ -298,7 +403,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "and he struck down",
+        "gloss": "and struck",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HC/Vhp3ms",
@@ -314,7 +419,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -330,7 +435,7 @@
           "existing": "2rh",
           "word": 0
         },
-        "gloss": "the lion",
+        "gloss": "a lion",
         "language": "he",
         "lemma": "אַרְיֵה",
         "morph": "HTd/Ncmsa",
@@ -378,7 +483,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "on the day of",
+        "gloss": "on a day of",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HR/Ncmsc",
@@ -394,7 +499,7 @@
           "existing": "xlg",
           "word": 0
         },
-        "gloss": "the snow",
+        "gloss": "snow",
         "language": "he",
         "lemma": "שֶׁלֶג",
         "morph": "HTd/Ncmsa",

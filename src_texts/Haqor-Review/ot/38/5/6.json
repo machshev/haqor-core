@@ -1,6 +1,55 @@
 {
   "book": 38,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Beerah",
+        "position": 0
+      },
+      {
+        "gloss": "his son",
+        "position": 1
+      },
+      {
+        "gloss": "whom",
+        "position": 2
+      },
+      {
+        "gloss": "exiled",
+        "position": 3
+      },
+      {
+        "gloss": "Tiglath",
+        "position": 4
+      },
+      {
+        "gloss": "Pileser",
+        "position": 5
+      },
+      {
+        "gloss": "the king of",
+        "position": 6
+      },
+      {
+        "gloss": "Assyria",
+        "position": 7
+      },
+      {
+        "gloss": "He",
+        "position": 8
+      },
+      {
+        "gloss": "was a leader of",
+        "position": 9
+      },
+      {
+        "gloss": "the Reubenite",
+        "position": 10
+      }
+    ],
+    "translation": "[Beerah|0], [his son|1], [whom|2] [Tiglath|4] [Pileser|5], [the king of|6] [Assyria|7], [exiled|3]. [He|8] {[was|9]} [a leader of|9] [the Reubenite|10]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -26,7 +75,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son his",
+        "gloss": "his son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc/Sp3ms",
@@ -58,7 +107,7 @@
           "existing": "glh",
           "word": 0
         },
-        "gloss": "he took into exile",
+        "gloss": "exiled",
         "language": "he",
         "lemma": "גָּלָה",
         "morph": "HVhp3ms",
@@ -74,7 +123,7 @@
           "existing": "ttigelat-ppile2aesaer",
           "word": 0
         },
-        "gloss": "Tiglath-",
+        "gloss": "Tiglath",
         "language": "he",
         "lemma": "תִּגְלַת פִּלְאֶסֶר",
         "morph": "HNp",
@@ -91,7 +140,7 @@
           "existing": "ttigelat-ppile2aesaer",
           "word": 0
         },
-        "gloss": "pileser",
+        "gloss": "Pileser",
         "language": "he",
         "lemma": "תִּגְלַת פִּלְאֶסֶר",
         "morph": "HNp",
@@ -141,7 +190,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he",
+        "gloss": "He",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -157,7 +206,7 @@
           "existing": "nc2",
           "word": 1
         },
-        "gloss": "was a leader",
+        "gloss": "was a leader of",
         "language": "he",
         "lemma": "נָשִׂיא",
         "morph": "HNcmsa",
@@ -173,7 +222,7 @@
           "existing": "r2h",
           "word": 10
         },
-        "gloss": "of the Reubenites",
+        "gloss": "the Reubenite",
         "language": "he",
         "lemma": "רְאוּבֵנִי",
         "morph": "HRd/Ngmsa",

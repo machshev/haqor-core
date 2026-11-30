@@ -1,6 +1,47 @@
 {
   "book": 38,
   "chapter": 18,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And Zadok",
+        "position": 0
+      },
+      {
+        "gloss": "the son of",
+        "position": 1
+      },
+      {
+        "gloss": "Ahitub",
+        "position": 2
+      },
+      {
+        "gloss": "and Ahimelech",
+        "position": 3
+      },
+      {
+        "gloss": "the son of",
+        "position": 4
+      },
+      {
+        "gloss": "Abiathar",
+        "position": 5
+      },
+      {
+        "gloss": "were priests",
+        "position": 6
+      },
+      {
+        "gloss": "and Shavsha",
+        "position": 7
+      },
+      {
+        "gloss": "was the scribe",
+        "position": 8
+      }
+    ],
+    "translation": "[And Zadok|0], [the son of|1] [Ahitub|2], [and Ahimelech|3], [the son of|4] [Abiathar|5], {[were|6]} [priests|6], [and Shavsha|7] {[was|8]} [the scribe|8]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "9aadwoq",
           "word": 0
         },
-        "gloss": "and Zadok",
+        "gloss": "And Zadok",
         "language": "he",
         "lemma": "צָדוֹק",
         "morph": "HC/Np",
@@ -58,7 +99,7 @@
           "existing": "2eabiymaelaeke",
           "word": 0
         },
-        "gloss": "and Abimelech",
+        "gloss": "and Ahimelech",
         "language": "he",
         "lemma": "אֲבִימֶ֫לֶךְ",
         "morph": "HC/Np",
@@ -119,14 +160,17 @@
     {
       "analysis": {
         "entry": {
-          "existing": "ceraayaahww",
+          "draft": {
+            "article_id": "xawexaa2"
+          },
           "word": 0
         },
         "gloss": "and Shavsha",
         "language": "he",
-        "lemma": "שְׂרָיָהוּ",
+        "lemma": "שַׁוְשָׁא",
         "morph": "HC/Np",
-        "root": "שׂרה",
+        "root": "שושא",
+        "root_status": "filing key; derivation unestablished",
         "segments": "וְ/שַׁוְשָׁא"
       },
       "position": 7,

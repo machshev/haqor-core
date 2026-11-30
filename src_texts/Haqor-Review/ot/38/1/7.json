@@ -1,6 +1,35 @@
 {
   "book": 38,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And the sons of",
+        "position": 0
+      },
+      {
+        "gloss": "Javan",
+        "position": 1
+      },
+      {
+        "gloss": "Elishah",
+        "position": 2
+      },
+      {
+        "gloss": "and Tarshish",
+        "position": 3
+      },
+      {
+        "gloss": "the Kittites",
+        "position": 4
+      },
+      {
+        "gloss": "and the Rodanites",
+        "position": 5
+      }
+    ],
+    "translation": "[And the sons of|0] [Javan|1]: [Elishah|2] [and Tarshish|3], [the Kittites|4] [and the Rodanites|5]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "and the sons of",
+        "gloss": "And the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HC/Ncmpc",
@@ -42,7 +71,7 @@
           "existing": "2eaeliyxaah",
           "word": 0
         },
-        "gloss": "were Elishah",
+        "gloss": "Elishah",
         "language": "he",
         "lemma": "אֱלִישָׁה",
         "morph": "HNp",
@@ -75,7 +104,7 @@
           "existing": "kkittiym",
           "word": 0
         },
-        "gloss": "Kittim",
+        "gloss": "the Kittites",
         "language": "he",
         "lemma": "כִּתִּים",
         "morph": "HNp",
@@ -89,14 +118,16 @@
     {
       "analysis": {
         "entry": {
-          "existing": "ddodaaniym",
+          "draft": {
+            "article_id": "rwodaaniym"
+          },
           "word": 0
         },
-        "gloss": "and Rodanim",
+        "gloss": "and the Rodanites",
         "language": "he",
-        "lemma": "דֹּדָנִים",
+        "lemma": "רוֹדָנִים",
         "morph": "HC/Np",
-        "root": "דדנימ",
+        "root": "רודנימ",
         "root_status": "filing key; derivation unestablished",
         "segments": "וְ/רוֹדָנִים"
       },

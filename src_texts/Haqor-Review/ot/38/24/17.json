@@ -1,6 +1,35 @@
 {
   "book": 38,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "for Jachin",
+        "position": 0
+      },
+      {
+        "gloss": "first",
+        "position": 1
+      },
+      {
+        "gloss": "the twenty",
+        "position": 2
+      },
+      {
+        "gloss": "for Gamul",
+        "position": 3
+      },
+      {
+        "gloss": "second",
+        "position": 4
+      },
+      {
+        "gloss": "the twenty",
+        "position": 5
+      }
+    ],
+    "translation": "[the twenty|2]-[first|1], [for Jachin|0]; [the twenty|5]-[second|4], [for Gamul|3];"
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "yaakiyn",
           "word": 0
         },
-        "gloss": "to Jakin",
+        "gloss": "for Jachin",
         "language": "he",
         "lemma": "יָכִין",
         "morph": "HR/Np",
@@ -26,7 +55,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "one",
+        "gloss": "first",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HAcmsa",
@@ -42,7 +71,7 @@
           "existing": "3cr",
           "word": 1
         },
-        "gloss": "and twenty",
+        "gloss": "the twenty",
         "language": "he",
         "lemma": "עֶשְׂרִים",
         "morph": "HC/Acbpa",
@@ -60,7 +89,7 @@
           },
           "word": 0
         },
-        "gloss": "to Gamul",
+        "gloss": "for Gamul",
         "language": "he",
         "lemma": "גָּמוּל",
         "morph": "HR/Np",
@@ -77,7 +106,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "two",
+        "gloss": "second",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HAcmda",
@@ -93,7 +122,7 @@
           "existing": "3cr",
           "word": 1
         },
-        "gloss": "and twenty",
+        "gloss": "the twenty",
         "language": "he",
         "lemma": "עֶשְׂרִים",
         "morph": "HC/Acbpa",

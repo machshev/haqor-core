@@ -1,6 +1,35 @@
 {
   "book": 38,
   "chapter": 24,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "for Eliashib",
+        "position": 0
+      },
+      {
+        "gloss": "the first",
+        "position": 1
+      },
+      {
+        "gloss": "after the tenth",
+        "position": 2
+      },
+      {
+        "gloss": "for Jakim",
+        "position": 3
+      },
+      {
+        "gloss": "the second",
+        "position": 4
+      },
+      {
+        "gloss": "after the tenth",
+        "position": 5
+      }
+    ],
+    "translation": "[the first|1] [after the tenth|2], [for Eliashib|0]; [the second|4] [after the tenth|5], [for Jakim|3];"
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -12,7 +41,7 @@
           },
           "word": 0
         },
-        "gloss": "to Eliashib",
+        "gloss": "for Eliashib",
         "language": "he",
         "lemma": "אֶלְיָשִׁיב",
         "morph": "HR/Np",
@@ -28,7 +57,7 @@
           "existing": "3xt",
           "word": 0
         },
-        "gloss": "one plus",
+        "gloss": "the first",
         "language": "he",
         "lemma": "עַשְׁתֵּי",
         "morph": "HAobpc",
@@ -44,7 +73,7 @@
           "existing": "3cr",
           "word": 0
         },
-        "gloss": "ten",
+        "gloss": "after the tenth",
         "language": "he",
         "lemma": "עָשָׂר",
         "morph": "HAcmsa",
@@ -62,7 +91,7 @@
           },
           "word": 0
         },
-        "gloss": "to Jakim",
+        "gloss": "for Jakim",
         "language": "he",
         "lemma": "יָקִים",
         "morph": "HR/Np",
@@ -78,7 +107,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "two plus",
+        "gloss": "the second",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HAcmda",
@@ -94,7 +123,7 @@
           "existing": "3cr",
           "word": 0
         },
-        "gloss": "ten",
+        "gloss": "after the tenth",
         "language": "he",
         "lemma": "עָשָׂר",
         "morph": "HAcmsa",

@@ -1,6 +1,39 @@
 {
   "book": 38,
   "chapter": 16,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Recount",
+        "position": 0
+      },
+      {
+        "gloss": "among the nations",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "his glory",
+        "position": 3
+      },
+      {
+        "gloss": "among all of",
+        "position": 4
+      },
+      {
+        "gloss": "the peoples",
+        "position": 5
+      },
+      {
+        "gloss": "his wonderful doings",
+        "position": 6
+      }
+    ],
+    "translation": "[Recount|0] {([object|2])} [his glory|3] [among the nations|1], [his wonderful doings|6] [among all of|4] [the peoples|5]."
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "spr",
           "word": 1
         },
-        "gloss": "recount",
+        "gloss": "Recount",
         "language": "he",
         "lemma": "סָפַר",
         "morph": "HVpv2mp",
@@ -42,7 +75,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +91,7 @@
           "existing": "kbd",
           "word": 0
         },
-        "gloss": "glory his",
+        "gloss": "his glory",
         "language": "he",
         "lemma": "כָּבוֹד",
         "morph": "HNcbsc/Sp3ms",
@@ -74,7 +107,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "among all",
+        "gloss": "among all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -106,7 +139,7 @@
           "existing": "pl2",
           "word": 0
         },
-        "gloss": "wonders his",
+        "gloss": "his wonderful doings",
         "language": "he",
         "lemma": "פָּלָא",
         "morph": "HVNrfpc/Sp3ms",
