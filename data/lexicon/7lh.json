@@ -3,16 +3,16 @@
   "root": "חלה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-11-30",
   "tags": [
     "psalm-35"
   ],
   "gloss": "be sick",
-  "summary": "be sick in Psalm 35",
+  "summary": "A person can be sick, as in the psalmist’s account of fasting for the sick. Nahum uses the Niphal of a grievous wound.",
   "words": [
     {
       "lemma": "חָלָה",
-      "gloss": "be sick",
+      "gloss": "be sick, be grievously hurt",
       "bdb": [
         "h.cn.aa"
       ],
@@ -29,6 +29,23 @@
               "evidence": [
                 {
                   "ref": "Psa.35.13",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "niphal",
+          "gloss": "be grievous, of a wound",
+          "senses": [
+            {
+              "id": "grievously-wounded",
+              "gloss": "be grievous, of a wound",
+              "definition": "To be so severe that relief is beyond reach. Nahum applies the participle to the king’s wound immediately after declaring that his injury admits of no relief.",
+              "evidence": [
+                {
+                  "ref": "Nam.3.19",
                   "role": "defining"
                 }
               ]

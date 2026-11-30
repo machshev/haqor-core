@@ -4,8 +4,8 @@
   "status": "draft",
   "created": "2026-11-30",
   "updated": "2026-11-30",
-  "gloss": "spring about, range abroad",
-  "summary": "To leap with exuberance. Babylon's plunderers behave like a heifer frisking on the threshing floor.",
+  "gloss": "spring about, range abroad, be scattered",
+  "summary": "To leap with exuberance. Babylon's plunderers behave like a heifer frisking on the threshing floor. A second verb of this spelling describes a people scattered across the mountains.",
   "words": [
     {
       "lemma": "פּוּשׁ",
@@ -48,9 +48,50 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "spring"
+    },
+    {
+      "lemma": "פּוּשׁ",
+      "pos": "verb",
+      "bdb": [
+        "q.ax.aa"
+      ],
+      "gloss": "be scattered",
+      "stems": [
+        {
+          "stem": "niphal",
+          "gloss": "be scattered",
+          "senses": [
+            {
+              "id": "be-scattered",
+              "gloss": "be scattered",
+              "definition": "To be dispersed over an area. The people are spread across the mountains, with no one to gather them.",
+              "evidence": [
+                {
+                  "ref": "Nam.3.18",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "origin": "be-scattered"
     }
   ],
   "cognates": [],
-  "doctrine": []
+  "doctrine": [],
+  "origins": [
+    {
+      "id": "spring",
+      "gloss": "spring about or range abroad",
+      "note": "To leap with exuberance. Babylon's plunderers behave like a heifer frisking on the threshing floor."
+    },
+    {
+      "id": "be-scattered",
+      "gloss": "be scattered",
+      "note": "To be dispersed over an area. The people are spread across the mountains, with no one to gather them."
+    }
+  ]
 }

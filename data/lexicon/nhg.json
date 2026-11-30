@@ -3,9 +3,9 @@
   "created": "2026-11-19",
   "root": "נהג",
   "status": "draft",
-  "updated": "2026-11-19",
-  "gloss": "guide",
-  "summary": "נָהַג means to guide or lead. Yahweh guides his people continually, even beyond death.",
+  "updated": "2026-11-30",
+  "gloss": "guide, moan in grief",
+  "summary": "נָהַג means to guide or lead. Yahweh guides his people continually, even beyond death. A second verb of this spelling describes the mourning cry of the maids.",
   "words": [
     {
       "lemma": "נָהַג",
@@ -53,7 +53,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "lead"
     },
     {
       "lemma": "מִנְהָג",
@@ -78,7 +79,36 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "lead"
+    },
+    {
+      "lemma": "נָהַג",
+      "pos": "verb",
+      "bdb": [
+        "n.bl.aa"
+      ],
+      "gloss": "moan in grief",
+      "stems": [
+        {
+          "stem": "piel",
+          "gloss": "moan in grief",
+          "senses": [
+            {
+              "id": "moan",
+              "gloss": "moan in grief",
+              "definition": "To utter a low cry of grief. The maids beat their breasts, and their voices sound like doves.",
+              "evidence": [
+                {
+                  "ref": "Nam.2.8",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "origin": "moan"
     }
   ],
   "cognates": [
@@ -94,8 +124,21 @@
           "source": "jastrow-1903",
           "locator": "N00251, נְהַג, Targum Ruth 4:7"
         }
-      ]
+      ],
+      "origin": "lead"
     }
   ],
-  "note": "Targumic נְהַג denotes customary practice (Jastrow N00251), alongside the Hebrew senses of leading and conduct."
+  "note": "Targumic נְהַג denotes customary practice (Jastrow N00251), alongside the Hebrew senses of leading and conduct.",
+  "origins": [
+    {
+      "id": "lead",
+      "gloss": "drive or lead",
+      "note": "נָהַג means to guide or lead. Yahweh guides his people continually, even beyond death."
+    },
+    {
+      "id": "moan",
+      "gloss": "moan in grief",
+      "note": "To utter a low cry of grief. The maids beat their breasts, and their voices sound like doves."
+    }
+  ]
 }
