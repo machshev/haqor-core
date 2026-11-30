@@ -68,17 +68,17 @@ and 15,385 Aramaic word positions across all 28 chapters. Each English
 span selects one source word. Each word records its contextual English,
 root, dictionary form, article ID and zero-based lexeme index.
 The [Acts missing-entry report](../../doc/lexicon/acts-missing-entries.tsv)
-lists each proposed target with its SEDRA lexeme IDs and verse positions.
-New lexemes take the indicated slots after the article’s current words.
+records the 339 targets added to the lexicon, with their SEDRA lexeme IDs
+and verse positions. Each row gives the word’s zero-based slot in its article.
 The reviews mark provisional name roots with `root_status`.
 
 Attalia (14:25) and Italy have identical Syriac spellings. Attalia has
-its own proposed name article. Italy and the adjective “Italian” take
+its own name article. Italy and the adjective “Italian” take
 separate slots in `2y6ly2`. The two cities named Antioch share a name
 article, and its report row retains both SEDRA IDs.
-Philippi takes a proposed place lexeme, `pylypws#0`, in 16:12 and 20:6.
+Philippi takes the place lexeme `pylypws#0` in 16:12 and 20:6.
 The personal name Philip has its own existing article.
-Beth-Nahrin in 2:9 and 7:2 also has a proposed article. The lexicon
+Beth-Nahrin in 2:9 and 7:2 also has its own article. The lexicon
 records the related Hebrew place name under `2earam-nahearayim`.
 
 Two existing lexemes need additional senses. In 2:20, `d7l#4`

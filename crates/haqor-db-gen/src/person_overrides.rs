@@ -212,6 +212,19 @@ fn amend_from(json: &Value, at: &str, records: &mut [Value]) -> Result<usize> {
             );
         }
         let mut amended = false;
+        if let Some(form) = entry.get("syriac_form") {
+            let spelling = form.as_str().context("expected a Syriac dictionary form")?;
+            haqor_core::haqor_lexicon::word_id(spelling)
+                .with_context(|| format!("invalid Syriac form for {key} in {at}"))?;
+            let forms = record["forms"]
+                .as_array_mut()
+                .context("missing name forms")?;
+            if forms.iter().any(|f| f["hebrew"] == spelling) {
+                bail!("{key} in {at} already has the form {spelling}");
+            }
+            forms.push(json!({"hebrew": spelling, "english": [], "significance": "Named"}));
+            amended = true;
+        }
         if let Some(description) = entry["description"].as_str() {
             if description.trim().is_empty() {
                 bail!("{key} in {at} has an empty description");

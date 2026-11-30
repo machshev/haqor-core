@@ -14,6 +14,8 @@ Each entry of `people` amends one TIPNR record, a person or other named thing
   changed key cannot amend another person.
 - `note` says what was wrong with TIPNR's record and on what evidence it is
   changed. It is for whoever edits the file, not shown in the app.
+- `syriac_form`, if given, adds the pointed Peshitta dictionary form in
+  Hebrew script to the record’s registered spellings.
 - `description`, if given, replaces TIPNR's: a few words saying who this is,
   shown under the name in the family tree, on word sheets and in the list of
   others of the same name. Where several people share a name, say what tells

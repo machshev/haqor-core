@@ -16,7 +16,8 @@ pub fn extend(records: &mut Vec<Value>, review: &ReviewedNames) -> Result<()> {
             "reviewed identity {key} collides with an existing record"
         );
         let b = &record.bearer;
-        records.push(json!({"id":record.id,"key":key,"name":b.name,"kind":b.kind,"category":b.kind,"summary":b.description,"description":b.description,
+        let category = if b.kind == "other" { "Other" } else { &b.kind };
+        records.push(json!({"id":record.id,"key":key,"name":b.name,"kind":b.kind,"category":category,"summary":b.description,"description":b.description,
             "forms":[{"hebrew":if haqor_core::data_support::fold_consonants(&record.form).is_empty(){""}else{&record.form},"english":[b.name],"significance":"Named"}]}));
     }
     Ok(())
