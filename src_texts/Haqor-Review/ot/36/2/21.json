@@ -1,6 +1,35 @@
 {
   "book": 36,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The people of",
+        "position": 0
+      },
+      {
+        "gloss": "Beth",
+        "position": 1
+      },
+      {
+        "gloss": "lehem",
+        "position": 2
+      },
+      {
+        "gloss": "one hundred",
+        "position": 3
+      },
+      {
+        "gloss": "twenty",
+        "position": 4
+      },
+      {
+        "gloss": "three",
+        "position": 5
+      }
+    ],
+    "translation": "[The people of|0] [Beth|1][lehem|2], [one hundred|3] [twenty|4]-[three|5]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: descendant/people",
+        "gloss": "The people of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -26,7 +55,7 @@
           "existing": "bbeeyt-lae7aem",
           "word": 0
         },
-        "gloss": "Bethlehem",
+        "gloss": "Beth",
         "language": "he",
         "lemma": "בֵּית לֶחֶם",
         "morph": "HNp",
@@ -42,7 +71,7 @@
           "existing": "bbeeyt-lae7aem",
           "word": 0
         },
-        "gloss": "Bethlehem",
+        "gloss": "lehem",
         "language": "he",
         "lemma": "בֵּית לֶחֶם",
         "morph": "HNp",
@@ -58,7 +87,7 @@
           "existing": "m2h",
           "word": 0
         },
-        "gloss": "hundred",
+        "gloss": "one hundred",
         "language": "he",
         "lemma": "מֵאָה",
         "morph": "HAcbsa",
