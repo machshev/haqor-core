@@ -1738,7 +1738,7 @@ impl Checker<'_> {
                                     || registered_forms
                                         .contains(&(*entity_id, name.id.clone()))))
                             && !(kind == "other"
-                                && matches!(category.as_str(), "Group" | "Other")
+                                && matches!(category.as_str(), "Group" | "Other" | "Star")
                                 && key.split_once('@').is_some_and(|(id, _)| id == name.id)) =>
                     {
                         self.fault(&at, format_args!("`{key}` is no bearer of this name"));
@@ -2769,7 +2769,7 @@ mod tests {
             entries: vec![serde_json::from_str(ENTRY)?],
             names: vec![serde_json::from_str(NAME)?],
         };
-        for category in ["Group", "Time", "Other", "Title"] {
+        for category in ["Group", "Time", "Other", "Title", "Star"] {
             for (key, valid) in [("naapiyx@Gen.25.15", true), ("another@Gen.25.15", false)] {
                 lexicon.names[0].people = vec![key.into()];
                 let records = HashMap::from([(key.into(), (1, "other".into(), category.into()))]);
