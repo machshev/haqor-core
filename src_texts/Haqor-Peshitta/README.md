@@ -105,13 +105,13 @@ Romans 11:23](https://cal.huc.edu/getlex.php?coord=620451123&word=8)
 The 437 verse reviews for 1 Corinthians cover all 5,987 Aramaic words.
 Each English span selects one source word. The reviews record the Aramaic surface, contextual English,
 root, dictionary form, article ID and zero-based lexeme index for each word.
-The report groups missing targets by article and index and gives every affected
-verse and source position. The four proposed name articles use the name as a
-provisional filing root.
+The report records the 54 Syriac lexemes and four name articles added for
+1 Corinthians and lists all 76 source positions that link to them. The verse
+reviews use each personal name as its provisional filing root.
 [1 Corinthians verse reviews](../Haqor-Review/peshitta/46) ·
 [1 Corinthians missing-entry report](../../doc/lexicon/1-corinthians-missing-entries.tsv)
 
-Two proposed lexemes distinguish easily confused forms. In 1:26, קרָיתּכֻֿונ
+Two lexemes distinguish easily confused forms. In 1:26, קרָיתּכֻֿונ
 means “your calling” (`qr2#12`). In 9:24, the runners enter a racecourse
 (`2s6dy2#1`). Several existing entries also need examples of their senses
 here. In 7:20, `qr2#9` means “calling.” In 13:1, `n7x2#0` names the
