@@ -144,6 +144,22 @@ its own word. Existing lexemes also need fuller definitions for being
 disciplined in 6:9 (`rd2#0`), being concerned in 8:17 (`b6l#3`),
 and being a burden in 11:9 (`yqr#9`).
 
+Galatians has 149 verse reviews covering 1,940 Aramaic words. Every English
+span selects one source word. The report lists 17 missing targets across
+22 occurrences, with the root, lemma, article ID and intended word index.
+The Syriac name for Arabia has a proposed article at slot zero, with its
+spelling as a provisional filing root. The related Hebrew place name has
+an existing article at `3earaab`.
+[Galatians verse reviews](../Haqor-Review/peshitta/48) ·
+[Galatians missing-entry report](../../doc/lexicon/galatians-missing-entries.tsv)
+
+In 1:1 the word rendered “among” belongs to the preposition at `byn#10`.
+The verb for blessing in 3:8–9 links to `brk#7`. The portrayal in 3:1
+and the forming of the Messiah in 4:19 both use `9wr#13`. In 5:21
+“revelry” follows the sense of `zmr#15` illustrated by this verse.
+Existing entries could also use senses for caring in 2:10 (`b6l#3`),
+idolatrous worship in 5:20 (`pl7#7`), and obeying in 5:25 (`xlm#12`).
+
 Current coverage: Matthew 1-28, Mark 1-16, Luke 1-24, John 1-21, Acts 1-28, Romans 1-16, 1 Corinthians 1-16, 2 Corinthians 1-13, Galatians 1-6, Ephesians 1-6, Philippians 1-4, Colossians 1-4, 1 Thessalonians 1-5, 2 Thessalonians 1-3, 1 Timothy 1-6, 2 Timothy 1-4, Titus 1-3, Philemon, Hebrews 1-13, James 1-5, 1 Peter 1-5, 2 Peter 1-3, 1 John 1-5, 2 John, 3 John, Jude, and Revelation 1-22
 (7,958 of 7,958 Peshitta verses; 0 remain). All Peshitta verses are translated and linked.
 All Peshitta verses use the reviewed, linked source; none requires the
@@ -6819,6 +6835,11 @@ Source checks for 2 Corinthians 13:
   blessing's "be with" belongs with the with-preposition, and you-all
   remains separate. The preposition is not treated as a lexical be verb,
   and no lexical English is left unlinked. Amen remains explicit.
+
+The notes for Galatians 1–6 below record the earlier alignment review.
+The [current verse reviews](../Haqor-Review/peshitta/48) give the revised
+English and source positions, including the passages previously recorded
+as shared spans.
 
 Source checks for Galatians 1:
 
