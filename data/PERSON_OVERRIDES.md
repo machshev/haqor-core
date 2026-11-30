@@ -675,3 +675,16 @@ down to Egypt (Genesis 46:21).
 - **Ulam, Jeush and Eliphelet** (8:39) were made Eleasah's sons; they are the
   sons of Eshek, Azel's brother, and so his grandsons. Their links to him are
   marked as to an ancestor. Eshek has no record (see the retag of 8:39).
+
+The first to live again in Jerusalem, in 1 Chronicles 9 and their fellows
+in Nehemiah 11: the men of Judah and Benjamin, the priests of the houses of
+Pashhur and Immer, the Levites of Asaph's and Jeduthun's lines, and the
+gatekeepers under Shallum.
+
+- **Shallum, the chief gatekeeper** (9:17), had no father, though he is "the
+  son of Kore, the son of Ebiasaph, the son of Korah" (9:19). **Kore**, dated
+  to the wilderness as Ebiasaph's son, is the father of Meshelemiah, David's
+  gatekeeper (26:1). Kore is now linked to Meshelemiah as father and to
+  Shallum as forefather, and Ebiasaph to Kore as forefather.
+- **Malchijah, Pashhur's father** (9:12), was made the son of "Hammelech",
+  "the king" of Jeremiah 38:6; the link is marked uncertain.
