@@ -4,8 +4,8 @@
   "status": "draft",
   "created": "2026-11-29",
   "updated": "2026-11-30",
-  "gloss": "piece cut in two, cut off",
-  "summary": "A section of an animal that has been divided. The smoking firepot and flaming torch pass between the pieces Abram has laid out. In the atonement rite, גְּזֵרָה describes the isolated land into which the goat is sent.",
+  "gloss": "cut, section, form",
+  "summary": "A section of an animal that has been divided. The smoking firepot and flaming torch pass between the pieces Abram has laid out. In the atonement rite, גְּזֵרָה describes the isolated land into which the goat is sent. גִּזְרָה can describe a person’s figure or a separate area of the temple precinct.",
   "words": [
     {
       "lemma": "גֶּזֶר",
@@ -120,6 +120,43 @@
                   "role": "example"
                 }
               ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "גִּזְרָה",
+      "pos": "noun",
+      "gloss": "form, separate area",
+      "bdb": [
+        "c.bp.af"
+      ],
+      "gender": "f",
+      "senses": [
+        {
+          "id": "bodily-form",
+          "gloss": "form, figure",
+          "definition": "The visible form of a person. The poet compares the Nazirites’ appearance to sapphire.",
+          "evidence": [
+            {
+              "ref": "Lam.4.7",
+              "role": "defining"
+            }
+          ]
+        },
+        {
+          "id": "separate-area",
+          "gloss": "separate area",
+          "definition": "A distinct area in the temple plan. Ezekiel measures the building facing it on the west and gives its dimensions in relation to the temple.",
+          "evidence": [
+            {
+              "ref": "Ezk.41.12",
+              "role": "defining"
+            },
+            {
+              "ref": "Ezk.41.13",
+              "role": "example"
             }
           ]
         }

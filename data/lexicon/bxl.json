@@ -3,14 +3,14 @@
   "root": "בשל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
-  "gloss": "ripen, boiled",
-  "summary": "To reach maturity, of fruit. In the cupbearer’s dream the vine blossoms and its clusters ripen into grapes. The Passover instructions use the adjective of meat cooked in water.",
+  "updated": "2026-11-30",
+  "gloss": "ripen, cook, boiled",
+  "summary": "To reach maturity, of fruit. In the cupbearer’s dream the vine blossoms and its clusters ripen into grapes. The Passover instructions use the adjective of meat cooked in water. The Piel describes cooking food.",
   "words": [
     {
       "lemma": "בָּשַׁל",
       "pos": "verb",
-      "gloss": "ripen",
+      "gloss": "ripen, cook",
       "stems": [
         {
           "stem": "hiphil",
@@ -24,6 +24,27 @@
                 {
                   "ref": "Gen.40.10",
                   "role": "defining"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "piel",
+          "gloss": "cook, boil",
+          "senses": [
+            {
+              "id": "cook-food",
+              "gloss": "cook, boil",
+              "definition": "To prepare food by heating it. In the famine, women who once showed compassion cook their own children for food.",
+              "evidence": [
+                {
+                  "ref": "Lam.4.10",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Exo.23.19",
+                  "role": "example"
                 }
               ]
             }

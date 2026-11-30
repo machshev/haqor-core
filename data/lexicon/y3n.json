@@ -3,9 +3,9 @@
   "root": "יענ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "gloss": "ostrich",
-  "summary": "A bird named in the expression בַּת הַיַּעֲנָה in the list of birds excluded from food. The expression as a whole designates the bird.",
+  "summary": "A bird named in the expression בַּת הַיַּעֲנָה in the list of birds excluded from food. The expression as a whole designates the bird. Lamentations uses the plural of יָעֵן for ostriches in the wilderness.",
   "words": [
     {
       "lemma": "יַעֲנָה",
@@ -23,6 +23,28 @@
           "evidence": [
             {
               "ref": "Lev.11.16",
+              "role": "defining"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "יָעֵן",
+      "pos": "noun",
+      "gloss": "ostrich",
+      "bdb": [
+        "j.ch.ab"
+      ],
+      "gender": "m",
+      "senses": [
+        {
+          "id": "wilderness-ostrich",
+          "gloss": "ostrich",
+          "definition": "A bird of the wilderness. The lament compares the people’s treatment of their children to that of ostriches, after describing jackals nursing their young.",
+          "evidence": [
+            {
+              "ref": "Lam.4.3",
               "role": "defining"
             }
           ]
