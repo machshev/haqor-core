@@ -4,8 +4,8 @@
   "status": "draft",
   "created": "2026-11-29",
   "updated": "2026-11-30",
-  "gloss": "be scoured, broth",
-  "summary": "To be rubbed clean. A bronze vessel in which the offering was boiled is scoured and rinsed with water. The liquid from cooking meat. Gideon brings the meat in a basket and the broth in a pot, then pours out the broth.",
+  "gloss": "be scoured, broth, cosmetics, beauty treatment",
+  "summary": "A bronze vessel is scoured and rinsed after meat has been boiled in it. In Esther, תַּמְרוּק denotes the cosmetics supplied to the women and מָרוּק their course of treatment. Another noun of this spelling, מָרָק, denotes the broth that Gideon brings with the meat.",
   "words": [
     {
       "lemma": "מָרַק",
@@ -59,6 +59,58 @@
       "bdb": [
         "m.dp.ab"
       ]
+    },
+    {
+      "lemma": "תַּמְרוּק",
+      "pos": "noun",
+      "gloss": "cosmetics",
+      "bdb": [
+        "m.do.ac"
+      ],
+      "senses": [
+        {
+          "id": "cosmetics",
+          "gloss": "cosmetics",
+          "definition": "Preparations supplied to the women before their audience with the king. Hegai provides them for Esther along with her food allowance.",
+          "evidence": [
+            {
+              "ref": "Est.2.9",
+              "role": "defining"
+            },
+            {
+              "ref": "Est.2.3",
+              "role": "example"
+            },
+            {
+              "ref": "Est.2.12",
+              "role": "example"
+            }
+          ]
+        }
+      ],
+      "gender": "m"
+    },
+    {
+      "lemma": "מָרוּק",
+      "pos": "noun",
+      "gloss": "beauty treatment",
+      "bdb": [
+        "m.do.ab"
+      ],
+      "senses": [
+        {
+          "id": "beauty-treatment",
+          "gloss": "beauty treatment",
+          "definition": "The course of bodily preparation required of each woman. The days of her treatment comprise six months with myrrh oil and six with perfumes and cosmetics.",
+          "evidence": [
+            {
+              "ref": "Est.2.12",
+              "role": "defining"
+            }
+          ]
+        }
+      ],
+      "gender": "m"
     }
   ],
   "cognates": [],

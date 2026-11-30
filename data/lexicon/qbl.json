@@ -4,13 +4,13 @@
   "status": "draft",
   "created": "2026-11-29",
   "updated": "2026-11-30",
-  "gloss": "correspond",
-  "summary": "To stand in matching positions. Loops on one curtain edge face those on the other.",
+  "gloss": "correspond, accept",
+  "summary": "To stand in matching positions. Loops on one curtain edge face those on the other. In the Piel the verb means accepting a gift or undertaking an obligation.",
   "words": [
     {
       "lemma": "קָבַל",
       "pos": "verb",
-      "gloss": "correspond",
+      "gloss": "correspond, accept",
       "bdb": [
         "s.ae.aa"
       ],
@@ -30,6 +30,38 @@
                 },
                 {
                   "ref": "Exo.36.12",
+                  "role": "example"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "piel",
+          "gloss": "accept, undertake",
+          "senses": [
+            {
+              "id": "accept",
+              "gloss": "accept",
+              "definition": "To receive what someone offers. Mordecai refuses the clothes Esther sends to replace his sackcloth.",
+              "evidence": [
+                {
+                  "ref": "Est.4.4",
+                  "role": "defining"
+                }
+              ]
+            },
+            {
+              "id": "undertake-observance",
+              "gloss": "undertake an obligation",
+              "definition": "To accept a practice as binding. The Jews undertake to keep the two days each year and bind their descendants to the observance.",
+              "evidence": [
+                {
+                  "ref": "Est.9.27",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Est.9.23",
                   "role": "example"
                 }
               ]

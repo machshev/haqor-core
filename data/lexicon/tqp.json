@@ -4,8 +4,8 @@
   "status": "draft",
   "created": "2026-11-30",
   "updated": "2026-11-30",
-  "gloss": "powerful",
-  "summary": "Possessing enough strength to rule. Jerusalem's former kings held authority throughout Beyond the River.",
+  "gloss": "powerful, authority, might",
+  "summary": "Possessing enough strength to rule. Jerusalem's former kings held authority throughout Beyond the River. In Esther the noun denotes authority to write or the might displayed in royal deeds.",
   "words": [
     {
       "lemma": "תַּקִּיף",
@@ -28,6 +28,32 @@
           ]
         }
       ]
+    },
+    {
+      "lemma": "תֹּקֶף",
+      "pos": "noun",
+      "gloss": "authority, might",
+      "bdb": [
+        "w.bq.ab"
+      ],
+      "senses": [
+        {
+          "id": "authority-might",
+          "gloss": "authority, might",
+          "definition": "Power to act. Esther and Mordecai write with full authority, and the royal chronicle records the king’s acts of might.",
+          "evidence": [
+            {
+              "ref": "Est.9.29",
+              "role": "defining"
+            },
+            {
+              "ref": "Est.10.2",
+              "role": "example"
+            }
+          ]
+        }
+      ],
+      "gender": "m"
     }
   ],
   "cognates": [],
