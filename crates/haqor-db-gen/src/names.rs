@@ -1930,6 +1930,15 @@ mod tests {
             ),
             0
         );
+        // Every record TIPNR described "living at the time of" an age is
+        // described by hand.
+        assert_eq!(
+            count(
+                "SELECT count(*) FROM name_entity WHERE kind <> 'place' \
+                 AND description LIKE '%living at the time%'"
+            ),
+            0
+        );
         // Every record TIPNR dates to the united monarchy is described by
         // hand, and the wife of Jerahmeel and father of Hodiah it inferred
         // are gone.

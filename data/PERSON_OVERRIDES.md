@@ -806,3 +806,16 @@ With them every record named in Jeremiah is described.
 Still as TIPNR has them: Jezaniah the son of Hoshaiah (Jeremiah 42:1) as
 Jaazaniah the son of the Maacathite (2 Kings 25:23), and Malchiah the
 father of Pashhur keeping "the king's son" of Jeremiah 38:6.
+
+The last records TIPNR described "living at the time of" an age: those of
+Genesis, Exodus and Leviticus (Eliezer of Damascus, Hirah, Shiloh, the
+midwives Shiphrah and Puah, Izhar's and Uzziel's sons, Putiel, Oholiab,
+Shelomith the daughter of Dibri, Lot's wife and daughters), of Kings and
+Isaiah (Tibni, Shemer, Hiel and his sons, Obadiah, Naboth, Baal-zebub,
+Gehazi, Uriah the priest, Eliakim, Shebna and Joah, the kings' mothers'
+fathers), of Ezekiel, Amos and Zechariah, and Job, his friends and his
+daughters.
+
+- **Baal-zebub**, the god of Ekron (2 Kings 1:2), is classed a deity, and
+  **Oholah and Oholibah**, Samaria and Jerusalem in Ezekiel's parable
+  (Ezekiel 23:4), as other named things.
