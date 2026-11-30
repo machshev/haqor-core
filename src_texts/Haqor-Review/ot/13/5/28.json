@@ -1,6 +1,75 @@
 {
   "book": 13,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "They are fat",
+        "position": 0
+      },
+      {
+        "gloss": "they are sleek",
+        "position": 1
+      },
+      {
+        "gloss": "also",
+        "position": 2
+      },
+      {
+        "gloss": "They trespass",
+        "position": 3
+      },
+      {
+        "gloss": "with acts of",
+        "position": 4
+      },
+      {
+        "gloss": "evil",
+        "position": 5
+      },
+      {
+        "gloss": "the legal cause",
+        "position": 6
+      },
+      {
+        "gloss": "not",
+        "position": 7
+      },
+      {
+        "gloss": "They do plead",
+        "position": 8
+      },
+      {
+        "gloss": "the legal cause of",
+        "position": 9
+      },
+      {
+        "gloss": "the fatherless one",
+        "position": 10
+      },
+      {
+        "gloss": "yet they prosper",
+        "position": 11
+      },
+      {
+        "gloss": "but the justice of",
+        "position": 12
+      },
+      {
+        "gloss": "the needy ones",
+        "position": 13
+      },
+      {
+        "gloss": "not",
+        "position": 14
+      },
+      {
+        "gloss": "they have given justice",
+        "position": 15
+      }
+    ],
+    "translation": "[They are fat|0]; [they are sleek|1]. [They|3] [also|2] [trespass|3] {[with|4]} [acts of|4] [evil|5]. [They do|8] [not|7] [plead|8] [the legal cause|6]— [the legal cause of|9] [the fatherless one|10], [yet they prosper|11], [but the justice of|12] [the needy ones|13]— [they have|15] [not|14] [given justice|15]."
+  },
   "source": "ot",
   "verse": 28,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "xmn",
           "word": 2
         },
-        "gloss": "to grow fat",
+        "gloss": "They are fat",
         "language": "he",
         "lemma": "שָׁמֵן",
         "morph": "HVqp3cp",
@@ -28,7 +97,7 @@
           },
           "word": 4
         },
-        "gloss": "to gleam",
+        "gloss": "they are sleek",
         "language": "he",
         "lemma": "עָשַׁת",
         "morph": "HVqp3cp",
@@ -60,7 +129,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "to pass: trespass",
+        "gloss": "They trespass",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVqp3cp",
@@ -76,7 +145,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "word: deed",
+        "gloss": "with acts of",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmpc",
@@ -92,7 +161,7 @@
           "existing": "r33",
           "word": 1
         },
-        "gloss": "bad: evil",
+        "gloss": "evil",
         "language": "he",
         "lemma": "רַע",
         "morph": "HAamsa",
@@ -108,7 +177,7 @@
           "existing": "dyn",
           "word": 1
         },
-        "gloss": "judgment",
+        "gloss": "the legal cause",
         "language": "he",
         "lemma": "דִּין",
         "morph": "HNcmsa",
@@ -140,7 +209,7 @@
           "existing": "dyn",
           "word": 0
         },
-        "gloss": "to judge",
+        "gloss": "They do plead",
         "language": "he",
         "lemma": "דִּין",
         "morph": "HVqp3cp",
@@ -156,7 +225,7 @@
           "existing": "dyn",
           "word": 1
         },
-        "gloss": "judgment",
+        "gloss": "the legal cause of",
         "language": "he",
         "lemma": "דִּין",
         "morph": "HNcmsc",
@@ -172,7 +241,7 @@
           "existing": "ytm",
           "word": 0
         },
-        "gloss": "orphan",
+        "gloss": "the fatherless one",
         "language": "he",
         "lemma": "יָתוֹם",
         "morph": "HNcmsa",
@@ -188,7 +257,7 @@
           "existing": "9l7",
           "word": 0
         },
-        "gloss": "to prosper",
+        "gloss": "yet they prosper",
         "language": "he",
         "lemma": "צָלַח",
         "morph": "HC/Vqw3mp",
@@ -204,7 +273,7 @@
           "existing": "xp6",
           "word": 0
         },
-        "gloss": "justice",
+        "gloss": "but the justice of",
         "language": "he",
         "lemma": "מִשְׁפָּט",
         "morph": "HC/Ncmsc",
@@ -220,7 +289,7 @@
           "existing": "2bh",
           "word": 1
         },
-        "gloss": "needy",
+        "gloss": "the needy ones",
         "language": "he",
         "lemma": "אֶבְיוֹן",
         "morph": "HAampa",
@@ -252,7 +321,7 @@
           "existing": "xp6",
           "word": 1
         },
-        "gloss": "to judge",
+        "gloss": "they have given justice",
         "language": "he",
         "lemma": "שָׁפַט",
         "morph": "HVqp3cp",

@@ -1,6 +1,67 @@
 {
   "book": 13,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Yet the shame",
+        "position": 0
+      },
+      {
+        "gloss": "has consumed",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "the toil of",
+        "position": 3
+      },
+      {
+        "gloss": "our fathers",
+        "position": 4
+      },
+      {
+        "gloss": "from our youth",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "their flock",
+        "position": 7
+      },
+      {
+        "gloss": "and",
+        "position": 8
+      },
+      {
+        "gloss": "their cattle",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "their sons",
+        "position": 11
+      },
+      {
+        "gloss": "and",
+        "position": 12
+      },
+      {
+        "gloss": "their daughters",
+        "position": 13
+      }
+    ],
+    "translation": "[Yet|0] [from our youth|5] [the shame|0] [has consumed|1] {([object|2])} [the toil of|3] [our fathers|4]— {([object|6])} [their flock|7] [and|8] [their cattle|9], {([object|10])} [their sons|11] [and|12] [their daughters|13]!"
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "bwx",
           "word": 1
         },
-        "gloss": "shame",
+        "gloss": "Yet the shame",
         "language": "he",
         "lemma": "בֹּשֶׁת",
         "morph": "HC/Td/Ncfsa",
@@ -26,7 +87,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "to eat",
+        "gloss": "has consumed",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqp3fs",
@@ -42,7 +103,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +119,7 @@
           "existing": "yg3",
           "word": 1
         },
-        "gloss": "toil",
+        "gloss": "the toil of",
         "language": "he",
         "lemma": "יְגִיעַ",
         "morph": "HNcmsc",
@@ -74,7 +135,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father",
+        "gloss": "our fathers",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmpc/Sp1cp",
@@ -90,7 +151,7 @@
           "existing": "n3r",
           "word": 2
         },
-        "gloss": "youth",
+        "gloss": "from our youth",
         "language": "he",
         "lemma": "נְעוּרִים",
         "morph": "HR/Ncbpc/Sp1cp",
@@ -106,7 +167,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +183,7 @@
           "existing": "92n",
           "word": 0
         },
-        "gloss": "flock",
+        "gloss": "their flock",
         "language": "he",
         "lemma": "צֹאן",
         "morph": "HNcbsc/Sp3mp",
@@ -138,7 +199,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -154,7 +215,7 @@
           "existing": "bqr",
           "word": 1
         },
-        "gloss": "cattle",
+        "gloss": "their cattle",
         "language": "he",
         "lemma": "בָּקָר",
         "morph": "HNcbsc/Sp3mp",
@@ -170,7 +231,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -186,7 +247,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: child",
+        "gloss": "their sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc/Sp3mp",
@@ -202,7 +263,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -218,7 +279,7 @@
           "existing": "bnh",
           "word": 1
         },
-        "gloss": "daughter",
+        "gloss": "their daughters",
         "language": "he",
         "lemma": "בַּת",
         "morph": "HNcfpc/Sp3mp",

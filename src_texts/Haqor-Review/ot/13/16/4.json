@@ -1,6 +1,99 @@
 {
   "book": 13,
   "chapter": 16,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "deaths of",
+        "position": 0
+      },
+      {
+        "gloss": "diseases",
+        "position": 1
+      },
+      {
+        "gloss": "They will die",
+        "position": 2
+      },
+      {
+        "gloss": "not",
+        "position": 3
+      },
+      {
+        "gloss": "They shall be lamented",
+        "position": 4
+      },
+      {
+        "gloss": "and not",
+        "position": 5
+      },
+      {
+        "gloss": "they shall be buried",
+        "position": 6
+      },
+      {
+        "gloss": "as dung",
+        "position": 7
+      },
+      {
+        "gloss": "on",
+        "position": 8
+      },
+      {
+        "gloss": "the face of",
+        "position": 9
+      },
+      {
+        "gloss": "the ground",
+        "position": 10
+      },
+      {
+        "gloss": "they shall be",
+        "position": 11
+      },
+      {
+        "gloss": "and by the sword",
+        "position": 12
+      },
+      {
+        "gloss": "and by famine",
+        "position": 13
+      },
+      {
+        "gloss": "they shall be consumed",
+        "position": 14
+      },
+      {
+        "gloss": "and shall be",
+        "position": 15
+      },
+      {
+        "gloss": "their corpses",
+        "position": 16
+      },
+      {
+        "gloss": "food",
+        "position": 17
+      },
+      {
+        "gloss": "for the bird of",
+        "position": 18
+      },
+      {
+        "gloss": "the skies",
+        "position": 19
+      },
+      {
+        "gloss": "and for the beast of",
+        "position": 20
+      },
+      {
+        "gloss": "the earth",
+        "position": 21
+      }
+    ],
+    "translation": "“[They will die|2] [deaths of|0] [diseases|1]. [They shall|4] [not|3] [be lamented|4], [and|5] [they shall|6] [not|5] [be buried|6]; [they shall be|11] [as dung|7] [on|8] [the face of|9] [the ground|10], [and by the sword|12] [and by famine|13] [they shall be consumed|14], [and|15] [their corpses|16] [shall be|15] [food|17] [for the bird of|18] [the skies|19] [and for the beast of|20] [the earth|21].”"
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "mwt",
           "word": 2
         },
-        "gloss": "death",
+        "gloss": "deaths of",
         "language": "he",
         "lemma": "מָמוֹת",
         "morph": "HNcmpc",
@@ -26,7 +119,7 @@
           "existing": "7l2",
           "word": 0
         },
-        "gloss": "disease",
+        "gloss": "diseases",
         "language": "he",
         "lemma": "תַּחֲלֻאִים",
         "morph": "HNcmpa",
@@ -42,7 +135,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "to die",
+        "gloss": "They will die",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HVqi3mp",
@@ -74,7 +167,7 @@
           "existing": "spd",
           "word": 0
         },
-        "gloss": "to mourn",
+        "gloss": "They shall be lamented",
         "language": "he",
         "lemma": "סָפַד",
         "morph": "HVNi3mp",
@@ -90,7 +183,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "and not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -106,7 +199,7 @@
           "existing": "qbr",
           "word": 0
         },
-        "gloss": "to bury",
+        "gloss": "they shall be buried",
         "language": "he",
         "lemma": "קָבַר",
         "morph": "HVNi3mp",
@@ -122,7 +215,7 @@
           "existing": "dmn",
           "word": 0
         },
-        "gloss": "dung",
+        "gloss": "as dung",
         "language": "he",
         "lemma": "דֹּמֶן",
         "morph": "HR/Ncmsa",
@@ -138,7 +231,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "on",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -154,7 +247,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "face: surface",
+        "gloss": "the face of",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HNcbpc",
@@ -170,7 +263,7 @@
           "existing": "2dm",
           "word": 1
         },
-        "gloss": "land: soil",
+        "gloss": "the ground",
         "language": "he",
         "lemma": "אֲדָמָה",
         "morph": "HTd/Ncfsa",
@@ -186,7 +279,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "to be",
+        "gloss": "they shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3mp",
@@ -202,7 +295,7 @@
           "existing": "7rb",
           "word": 0
         },
-        "gloss": "sword",
+        "gloss": "and by the sword",
         "language": "he",
         "lemma": "חֶרֶב",
         "morph": "HC/Rd/Ncfsa",
@@ -218,7 +311,7 @@
           "existing": "r3b",
           "word": 0
         },
-        "gloss": "famine",
+        "gloss": "and by famine",
         "language": "he",
         "lemma": "רָעָב",
         "morph": "HC/Rd/Ncmsa",
@@ -234,7 +327,7 @@
           "existing": "klh",
           "word": 1
         },
-        "gloss": "to end: destroy",
+        "gloss": "they shall be consumed",
         "language": "he",
         "lemma": "כָּלָה",
         "morph": "HVqi3mp",
@@ -250,7 +343,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "to be",
+        "gloss": "and shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqq3fs",
@@ -266,7 +359,7 @@
           "existing": "nbl",
           "word": 1
         },
-        "gloss": "carcass",
+        "gloss": "their corpses",
         "language": "he",
         "lemma": "נְבֵלָה",
         "morph": "HNcfsc/Sp3mp",
@@ -298,7 +391,7 @@
           "existing": "3wp",
           "word": 1
         },
-        "gloss": "bird",
+        "gloss": "for the bird of",
         "language": "he",
         "lemma": "עוֹף",
         "morph": "HR/Ncmsc",
@@ -314,7 +407,7 @@
           "existing": "xmh",
           "word": 0
         },
-        "gloss": "heaven",
+        "gloss": "the skies",
         "language": "he",
         "lemma": "שָׁמַיִם",
         "morph": "HTd/Ncmpa",
@@ -330,7 +423,7 @@
           "existing": "bhm",
           "word": 0
         },
-        "gloss": "animal",
+        "gloss": "and for the beast of",
         "language": "he",
         "lemma": "בְּהֵמָה",
         "morph": "HC/R/Ncfsc",
@@ -346,7 +439,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land: soil",
+        "gloss": "the earth",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HTd/Ncbsa",

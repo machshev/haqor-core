@@ -1,6 +1,83 @@
 {
   "book": 13,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Therefore",
+        "position": 0
+      },
+      {
+        "gloss": "thus",
+        "position": 1
+      },
+      {
+        "gloss": "says",
+        "position": 2
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 3
+      },
+      {
+        "gloss": "concerning",
+        "position": 4
+      },
+      {
+        "gloss": "the men of",
+        "position": 5
+      },
+      {
+        "gloss": "Anathoth",
+        "position": 6
+      },
+      {
+        "gloss": "who are seeking",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "your life",
+        "position": 9
+      },
+      {
+        "gloss": "saying",
+        "position": 10
+      },
+      {
+        "gloss": "not",
+        "position": 11
+      },
+      {
+        "gloss": "Do prophesy",
+        "position": 12
+      },
+      {
+        "gloss": "in the name of",
+        "position": 13
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 14
+      },
+      {
+        "gloss": "and not",
+        "position": 15
+      },
+      {
+        "gloss": "you will die",
+        "position": 16
+      },
+      {
+        "gloss": "by our hand",
+        "position": 17
+      }
+    ],
+    "translation": "[Therefore|0], [thus|1] [says|2] [Yahweh|3] [concerning|4] [the men of|5] [Anathoth|6] [who|7] {[are|7]} [seeking|7] {([object|8])} [your life|9], [saying|10], “[Do|12] [not|11] [prophesy|12] [in the name of|13] [Yahweh|14], [and|15] [you will|16] [not|15] [die|16] [by our hand|17].”"
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "kwn",
           "word": 0
         },
-        "gloss": "so",
+        "gloss": "Therefore",
         "language": "he",
         "lemma": "כֵּן",
         "morph": "HR/D",
@@ -42,7 +119,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "says",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -58,7 +135,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -74,7 +151,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "concerning",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -90,7 +167,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "human",
+        "gloss": "the men of",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmpc",
@@ -123,7 +200,7 @@
           "existing": "bqx",
           "word": 0
         },
-        "gloss": "to seek",
+        "gloss": "who are seeking",
         "language": "he",
         "lemma": "בָּקַשׁ",
         "morph": "HTd/Vprmpa",
@@ -139,7 +216,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -155,7 +232,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "soul: life",
+        "gloss": "your life",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsc/Sp2ms",
@@ -171,7 +248,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "saying",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HR/Vqc",
@@ -203,7 +280,7 @@
           "existing": "nb2",
           "word": 1
         },
-        "gloss": "to prophesy",
+        "gloss": "Do prophesy",
         "language": "he",
         "lemma": "נָבָא",
         "morph": "HVNi2ms",
@@ -219,7 +296,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "name",
+        "gloss": "in the name of",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HR/Ncmsc",
@@ -235,7 +312,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -251,7 +328,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "and not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -267,7 +344,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "to die",
+        "gloss": "you will die",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HVqi2ms",
@@ -283,7 +360,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand",
+        "gloss": "by our hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc/Sp1cp",

@@ -1,6 +1,79 @@
 {
   "book": 13,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "not",
+        "position": 0
+      },
+      {
+        "gloss": "Do weep",
+        "position": 1
+      },
+      {
+        "gloss": "for the dead one",
+        "position": 2
+      },
+      {
+        "gloss": "and not",
+        "position": 3
+      },
+      {
+        "gloss": "do mourn",
+        "position": 4
+      },
+      {
+        "gloss": "for him",
+        "position": 5
+      },
+      {
+        "gloss": "Weep",
+        "position": 6
+      },
+      {
+        "gloss": "to weep",
+        "position": 7
+      },
+      {
+        "gloss": "for the one going away",
+        "position": 8
+      },
+      {
+        "gloss": "for",
+        "position": 9
+      },
+      {
+        "gloss": "not",
+        "position": 10
+      },
+      {
+        "gloss": "he will return",
+        "position": 11
+      },
+      {
+        "gloss": "again",
+        "position": 12
+      },
+      {
+        "gloss": "nor see",
+        "position": 13
+      },
+      {
+        "gloss": "object",
+        "position": 14
+      },
+      {
+        "gloss": "land",
+        "position": 15
+      },
+      {
+        "gloss": "his native",
+        "position": 16
+      }
+    ],
+    "translation": "[Do|1] [not|0] [weep|1] [for the dead one|2], [and|3] [do|4] [not|3] [mourn|4] [for him|5]. [Weep|6] [to weep|7] [for the one going away|8], [for|9] [he will|11] [not|10] [return|11] [again|12] [nor see|13] [his native|16] {([object|14])} [land|15]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -26,7 +99,7 @@
           "existing": "bkh",
           "word": 0
         },
-        "gloss": "to weep",
+        "gloss": "Do weep",
         "language": "he",
         "lemma": "בָּכָה",
         "morph": "HVqj2mp",
@@ -42,7 +115,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "to die",
+        "gloss": "for the dead one",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HR/Vqrmsa",
@@ -58,7 +131,7 @@
           "existing": "2ll",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "and not",
         "language": "he",
         "lemma": "אַל",
         "morph": "HC/Tn",
@@ -74,7 +147,7 @@
           "existing": "nwd",
           "word": 0
         },
-        "gloss": "to wander",
+        "gloss": "do mourn",
         "language": "he",
         "lemma": "נוּד",
         "morph": "HVqj2mp",
@@ -90,7 +163,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "him",
+        "gloss": "for him",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -106,7 +179,7 @@
           "existing": "bkh",
           "word": 0
         },
-        "gloss": "to weep",
+        "gloss": "Weep",
         "language": "he",
         "lemma": "בָּכָה",
         "morph": "HVqv2mp",
@@ -138,7 +211,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "to go: went",
+        "gloss": "for the one going away",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HRd/Vqrmsa",
@@ -186,7 +259,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "to return: return",
+        "gloss": "he will return",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HVqi3ms",
@@ -202,7 +275,7 @@
           "existing": "3wd",
           "word": 0
         },
-        "gloss": "still",
+        "gloss": "again",
         "language": "he",
         "lemma": "עוֹד",
         "morph": "HD",
@@ -218,7 +291,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "to see: see",
+        "gloss": "nor see",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/Vqq3ms",
@@ -234,7 +307,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -250,7 +323,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land: country/planet",
+        "gloss": "land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HNcbsc",
@@ -266,7 +339,7 @@
           "existing": "yld",
           "word": 3
         },
-        "gloss": "relatives",
+        "gloss": "his native",
         "language": "he",
         "lemma": "מוֹלֶדֶת",
         "morph": "HNcfsc/Sp3ms",

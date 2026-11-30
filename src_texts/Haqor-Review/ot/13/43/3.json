@@ -1,6 +1,79 @@
 {
   "book": 13,
   "chapter": 43,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "Baruch",
+        "position": 1
+      },
+      {
+        "gloss": "son of",
+        "position": 2
+      },
+      {
+        "gloss": "Neriah",
+        "position": 3
+      },
+      {
+        "gloss": "is inciting",
+        "position": 4
+      },
+      {
+        "gloss": "you",
+        "position": 5
+      },
+      {
+        "gloss": "against us",
+        "position": 6
+      },
+      {
+        "gloss": "in order",
+        "position": 7
+      },
+      {
+        "gloss": "to give",
+        "position": 8
+      },
+      {
+        "gloss": "us",
+        "position": 9
+      },
+      {
+        "gloss": "into the hand of",
+        "position": 10
+      },
+      {
+        "gloss": "the Chaldeans",
+        "position": 11
+      },
+      {
+        "gloss": "to put to death",
+        "position": 12
+      },
+      {
+        "gloss": "us",
+        "position": 13
+      },
+      {
+        "gloss": "or to exile",
+        "position": 14
+      },
+      {
+        "gloss": "us",
+        "position": 15
+      },
+      {
+        "gloss": "to Babylon",
+        "position": 16
+      }
+    ],
+    "translation": "[For|0] [Baruch|1] [son of|2] [Neriah|3] [is inciting|4] [you|5] [against us|6], [in order|7] [to give|8] [us|9] [into the hand of|10] [the Chaldeans|11], [to put|12] [us|13] [to death|12] [or to exile|14] [us|15] {[to|16]} [Babylon|16].”"
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -42,7 +115,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: child",
+        "gloss": "son of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -74,7 +147,7 @@
           "existing": "swt",
           "word": 0
         },
-        "gloss": "to incite",
+        "gloss": "is inciting",
         "language": "he",
         "lemma": "סוּת",
         "morph": "HVhrmsa",
@@ -90,7 +163,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2ms",
@@ -106,7 +179,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "us",
+        "gloss": "against us",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp1cp",
@@ -122,7 +195,7 @@
           "existing": "3nh",
           "word": 2
         },
-        "gloss": "because",
+        "gloss": "in order",
         "language": "he",
         "lemma": "מַעַן",
         "morph": "HR",
@@ -138,7 +211,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "to give: give",
+        "gloss": "to give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqc",
@@ -154,7 +227,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "us",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp1cp",
@@ -170,7 +243,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand: power",
+        "gloss": "into the hand of",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc",
@@ -186,7 +259,7 @@
           "existing": "kkaceddiy",
           "word": 0
         },
-        "gloss": "Chaldeans",
+        "gloss": "the Chaldeans",
         "language": "he",
         "lemma": "כַּשְׂדִּי",
         "morph": "HTd/Np",
@@ -203,7 +276,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "to die",
+        "gloss": "to put to death",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HR/Vhc",
@@ -219,7 +292,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "us",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp1cp",
@@ -235,7 +308,7 @@
           "existing": "glh",
           "word": 0
         },
-        "gloss": "to reveal: remove",
+        "gloss": "or to exile",
         "language": "he",
         "lemma": "גָּלָה",
         "morph": "HC/R/Vhc",
@@ -251,7 +324,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "us",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp1cp",
@@ -267,7 +340,7 @@
           "existing": "bbaabael",
           "word": 0
         },
-        "gloss": "Babel",
+        "gloss": "to Babylon",
         "language": "he",
         "lemma": "בָּבֶל",
         "morph": "HNp",

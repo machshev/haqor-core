@@ -1,6 +1,39 @@
 {
   "book": 13,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And if",
+        "position": 0
+      },
+      {
+        "gloss": "As is alive",
+        "position": 1
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "they say",
+        "position": 3
+      },
+      {
+        "gloss": "surely",
+        "position": 4
+      },
+      {
+        "gloss": "falsely",
+        "position": 5
+      },
+      {
+        "gloss": "they swear",
+        "position": 6
+      }
+    ],
+    "translation": "[And if|0] [they say|3], ‘{[As|1]} [Yahweh|2] {[is|1]} [alive|1],’ [surely|4] [they swear|6] [falsely|5].”"
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "And if",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC/C",
@@ -26,7 +59,7 @@
           "existing": "7yh",
           "word": 0
         },
-        "gloss": "alive",
+        "gloss": "As is alive",
         "language": "he",
         "lemma": "חַי",
         "morph": "HAamsa",
@@ -42,7 +75,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -58,7 +91,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "they say",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqi3mp",
@@ -74,7 +107,7 @@
           "existing": "kwn",
           "word": 0
         },
-        "gloss": "so",
+        "gloss": "surely",
         "language": "he",
         "lemma": "כֵּן",
         "morph": "HR/D",
@@ -90,7 +123,7 @@
           "existing": "xqr",
           "word": 0
         },
-        "gloss": "deception",
+        "gloss": "falsely",
         "language": "he",
         "lemma": "שֶׁקֶר",
         "morph": "HRd/Ncmsa",
@@ -106,7 +139,7 @@
           "existing": "xb3",
           "word": 1
         },
-        "gloss": "to swear",
+        "gloss": "they swear",
         "language": "he",
         "lemma": "שָׁבַע",
         "morph": "HVNi3mp",

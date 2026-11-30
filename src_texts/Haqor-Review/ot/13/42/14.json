@@ -1,6 +1,87 @@
 {
   "book": 13,
   "chapter": 42,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "saying",
+        "position": 0
+      },
+      {
+        "gloss": "No",
+        "position": 1
+      },
+      {
+        "gloss": "for",
+        "position": 2
+      },
+      {
+        "gloss": "the land of",
+        "position": 3
+      },
+      {
+        "gloss": "Egypt",
+        "position": 4
+      },
+      {
+        "gloss": "we will go to",
+        "position": 5
+      },
+      {
+        "gloss": "where",
+        "position": 6
+      },
+      {
+        "gloss": "not",
+        "position": 7
+      },
+      {
+        "gloss": "we will see",
+        "position": 8
+      },
+      {
+        "gloss": "war",
+        "position": 9
+      },
+      {
+        "gloss": "and the sound of",
+        "position": 10
+      },
+      {
+        "gloss": "a shofar",
+        "position": 11
+      },
+      {
+        "gloss": "not",
+        "position": 12
+      },
+      {
+        "gloss": "we will hear",
+        "position": 13
+      },
+      {
+        "gloss": "and for bread",
+        "position": 14
+      },
+      {
+        "gloss": "not",
+        "position": 15
+      },
+      {
+        "gloss": "we will hunger",
+        "position": 16
+      },
+      {
+        "gloss": "and there",
+        "position": 17
+      },
+      {
+        "gloss": "we will dwell",
+        "position": 18
+      }
+    ],
+    "translation": "[saying|0], ‘[No|1], [for|2] [we will go to|5] [the land of|3] [Egypt|4], [where|6] [we will|8] [not|7] [see|8] [war|9] [and|10] [we will|13] [not|12] [hear|13] [the sound of|10] [a shofar|11] [and|14] [we will|16] [not|15] [hunger|16] [for bread|14], [and there|17] [we will dwell|18],’"
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "saying",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HR/Vqc",
@@ -26,7 +107,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "No",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -58,7 +139,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land: country/planet",
+        "gloss": "the land of",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HNcbsc",
@@ -90,7 +171,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "to come (in): come",
+        "gloss": "we will go to",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqi1cp",
@@ -106,7 +187,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "where",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -138,7 +219,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "to see: see",
+        "gloss": "we will see",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HVqi1cp",
@@ -154,7 +235,7 @@
           "existing": "l7m",
           "word": 1
         },
-        "gloss": "battle",
+        "gloss": "war",
         "language": "he",
         "lemma": "מִלְחָמָה",
         "morph": "HNcfsa",
@@ -170,7 +251,7 @@
           "existing": "qwl",
           "word": 0
         },
-        "gloss": "voice: sound",
+        "gloss": "and the sound of",
         "language": "he",
         "lemma": "קוֹל",
         "morph": "HC/Ncmsc",
@@ -186,7 +267,7 @@
           "existing": "xpr",
           "word": 0
         },
-        "gloss": "trumpet",
+        "gloss": "a shofar",
         "language": "he",
         "lemma": "שׁוֹפָר",
         "morph": "HNcmsa",
@@ -218,7 +299,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "to hear: hear",
+        "gloss": "we will hear",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HVqi1cp",
@@ -234,7 +315,7 @@
           "existing": "l7m",
           "word": 0
         },
-        "gloss": "food: bread",
+        "gloss": "and for bread",
         "language": "he",
         "lemma": "לֶחֶם",
         "morph": "HC/Rd/Ncbsa",
@@ -266,7 +347,7 @@
           "existing": "r3b",
           "word": 2
         },
-        "gloss": "be hungry",
+        "gloss": "we will hunger",
         "language": "he",
         "lemma": "רָעֵב",
         "morph": "HVqi1cp",
@@ -282,7 +363,7 @@
           "existing": "xm",
           "word": 1
         },
-        "gloss": "there",
+        "gloss": "and there",
         "language": "he",
         "lemma": "שָׁם",
         "morph": "HC/D",
@@ -298,7 +379,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "to dwell",
+        "gloss": "we will dwell",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HVqi1cp",

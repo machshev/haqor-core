@@ -1,6 +1,75 @@
 {
   "book": 13,
   "chapter": 34,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "to send away",
+        "position": 0
+      },
+      {
+        "gloss": "a man",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "his male servant",
+        "position": 3
+      },
+      {
+        "gloss": "and a man",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "his female servant",
+        "position": 6
+      },
+      {
+        "gloss": "the Hebrew man",
+        "position": 7
+      },
+      {
+        "gloss": "and the Hebrew woman",
+        "position": 8
+      },
+      {
+        "gloss": "free",
+        "position": 9
+      },
+      {
+        "gloss": "to not",
+        "position": 10
+      },
+      {
+        "gloss": "serve",
+        "position": 11
+      },
+      {
+        "gloss": "by them",
+        "position": 12
+      },
+      {
+        "gloss": "on a Jew",
+        "position": 13
+      },
+      {
+        "gloss": "his brother",
+        "position": 14
+      },
+      {
+        "gloss": "man",
+        "position": 15
+      }
+    ],
+    "translation": "[to send away|0], [a man|1] {([object|2])} [his male servant|3] [and a man|4] {([object|5])} [his female servant|6], [the Hebrew man|7] [and the Hebrew woman|8], [free|9], [to not|10] [serve|11] [by them|12]—[on a Jew|13], [his brother|14] [man|15]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "to send: let go",
+        "gloss": "to send away",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HR/Vpc",
@@ -26,7 +95,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "man: anyone",
+        "gloss": "a man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -42,7 +111,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +127,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "servant/slave",
+        "gloss": "his male servant",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmsc/Sp3ms",
@@ -74,7 +143,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "man: anyone",
+        "gloss": "and a man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HC/Ncmsa",
@@ -90,7 +159,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +175,7 @@
           "existing": "xp7",
           "word": 1
         },
-        "gloss": "maidservant",
+        "gloss": "his female servant",
         "language": "he",
         "lemma": "שִׁפְחָה",
         "morph": "HNcfsc/Sp3ms",
@@ -122,7 +191,7 @@
           "existing": "3br",
           "word": 4
         },
-        "gloss": "Hebrew",
+        "gloss": "the Hebrew man",
         "language": "he",
         "lemma": "עִבְרִי",
         "morph": "HTd/Ngmsa",
@@ -138,7 +207,7 @@
           "existing": "3br",
           "word": 4
         },
-        "gloss": "Hebrew",
+        "gloss": "and the Hebrew woman",
         "language": "he",
         "lemma": "עִבְרִי",
         "morph": "HC/Td/Ngfsa",
@@ -170,7 +239,7 @@
           "existing": "blh",
           "word": 3
         },
-        "gloss": "lest",
+        "gloss": "to not",
         "language": "he",
         "lemma": "בִּלְתִּי",
         "morph": "HR/C",
@@ -186,7 +255,7 @@
           "existing": "3bd",
           "word": 1
         },
-        "gloss": "to serve",
+        "gloss": "serve",
         "language": "he",
         "lemma": "עָבַד",
         "morph": "HVqc",
@@ -202,7 +271,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "them",
+        "gloss": "by them",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3mp",
@@ -218,7 +287,7 @@
           "existing": "ydh",
           "word": 7
         },
-        "gloss": "Jew",
+        "gloss": "on a Jew",
         "language": "he",
         "lemma": "יְהוּדִי",
         "morph": "HR/Ngmsa",
@@ -234,7 +303,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "brother: compatriot",
+        "gloss": "his brother",
         "language": "he",
         "lemma": "אָח",
         "morph": "HNcmsc/Sp3ms",
@@ -250,7 +319,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "man: anyone",
+        "gloss": "man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",

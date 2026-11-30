@@ -1,6 +1,75 @@
 {
   "book": 13,
   "chapter": 15,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "said",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "I swear",
+        "position": 2
+      },
+      {
+        "gloss": "beyond doubt that",
+        "position": 3
+      },
+      {
+        "gloss": "I have loosened you",
+        "position": 4
+      },
+      {
+        "gloss": "for good",
+        "position": 5
+      },
+      {
+        "gloss": "I swear",
+        "position": 6
+      },
+      {
+        "gloss": "beyond doubt that",
+        "position": 7
+      },
+      {
+        "gloss": "I will make plead",
+        "position": 8
+      },
+      {
+        "gloss": "with you",
+        "position": 9
+      },
+      {
+        "gloss": "in the time of",
+        "position": 10
+      },
+      {
+        "gloss": "disaster",
+        "position": 11
+      },
+      {
+        "gloss": "and in the time of",
+        "position": 12
+      },
+      {
+        "gloss": "distress",
+        "position": 13
+      },
+      {
+        "gloss": "object",
+        "position": 14
+      },
+      {
+        "gloss": "the enemy",
+        "position": 15
+      }
+    ],
+    "translation": "[Yahweh|1] [said|0]: “[I swear|2] [beyond doubt that|3] [I have loosened you|4] [for good|5]; [I swear|6] [beyond doubt that|7] [I will make|8] {([object|14])} [the enemy|15] [plead|8] [with you|9] [in the time of|10] [disaster|11] [and in the time of|12] [distress|13]!"
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -26,7 +95,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -42,7 +111,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if: surely yes",
+        "gloss": "I swear",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -58,7 +127,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "beyond doubt that",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -76,7 +145,7 @@
           },
           "word": 4
         },
-        "gloss": "to free",
+        "gloss": "I have loosened you",
         "language": "he",
         "lemma": "שָׁרָה",
         "morph": "HVpp1cs/Sp2ms",
@@ -92,7 +161,7 @@
           "existing": "6wb",
           "word": 1
         },
-        "gloss": "good",
+        "gloss": "for good",
         "language": "he",
         "lemma": "טוֹב",
         "morph": "HR/Aamsa",
@@ -108,7 +177,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if: surely no",
+        "gloss": "I swear",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -124,7 +193,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "beyond doubt that",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -140,7 +209,7 @@
           "existing": "pg3",
           "word": 0
         },
-        "gloss": "to fall on",
+        "gloss": "I will make plead",
         "language": "he",
         "lemma": "פָּגַע",
         "morph": "HVhp1cs",
@@ -156,7 +225,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "you",
+        "gloss": "with you",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp2ms",
@@ -172,7 +241,7 @@
           "existing": "3nh",
           "word": 1
         },
-        "gloss": "time",
+        "gloss": "in the time of",
         "language": "he",
         "lemma": "עֵת",
         "morph": "HR/Ncbsc",
@@ -188,7 +257,7 @@
           "existing": "r33",
           "word": 0
         },
-        "gloss": "bad: harmful",
+        "gloss": "disaster",
         "language": "he",
         "lemma": "רַע",
         "morph": "HAafsa",
@@ -204,7 +273,7 @@
           "existing": "3nh",
           "word": 1
         },
-        "gloss": "time",
+        "gloss": "and in the time of",
         "language": "he",
         "lemma": "עֵת",
         "morph": "HC/R/Ncbsc",
@@ -236,7 +305,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -252,7 +321,7 @@
           "existing": "2yb",
           "word": 0
         },
-        "gloss": "enemy",
+        "gloss": "the enemy",
         "language": "he",
         "lemma": "אָיַב",
         "morph": "HTd/Vqrmsa",

@@ -1,6 +1,35 @@
 {
   "book": 13,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "My comfort",
+        "position": 0
+      },
+      {
+        "gloss": "in",
+        "position": 1
+      },
+      {
+        "gloss": "sorrow",
+        "position": 2
+      },
+      {
+        "gloss": "within me",
+        "position": 3
+      },
+      {
+        "gloss": "my heart",
+        "position": 4
+      },
+      {
+        "gloss": "is faint",
+        "position": 5
+      }
+    ],
+    "translation": "[My comfort|0] [in|1] [sorrow|2]; [my heart|4] {[is|5]} [faint|5] [within me|3]."
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "blg",
           "word": 1
         },
-        "gloss": "cheer",
+        "gloss": "My comfort",
         "language": "he",
         "lemma": "מַבְלִיגִית",
         "morph": "HNcfsc/Sp1cs",
@@ -26,7 +55,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "in",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -58,7 +87,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "within me",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp1cs",
@@ -74,7 +103,7 @@
           "existing": "lbb",
           "word": 0
         },
-        "gloss": "heart",
+        "gloss": "my heart",
         "language": "he",
         "lemma": "לֵב",
         "morph": "HNcmsc/Sp1cs",
@@ -90,7 +119,7 @@
           "existing": "dwh",
           "word": 3
         },
-        "gloss": "faint",
+        "gloss": "is faint",
         "language": "he",
         "lemma": "דַּוָּי",
         "morph": "HAamsa",

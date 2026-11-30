@@ -1,6 +1,31 @@
 {
   "book": 13,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Its quiver",
+        "position": 0
+      },
+      {
+        "gloss": "is like an grave",
+        "position": 1
+      },
+      {
+        "gloss": "open",
+        "position": 2
+      },
+      {
+        "gloss": "All of them",
+        "position": 3
+      },
+      {
+        "gloss": "are warriors",
+        "position": 4
+      }
+    ],
+    "translation": "[Its quiver|0] {[is|1]} [like an|1] [open|2] [grave|1]. [All of them|3] {[are|4]} [warriors|4]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +35,7 @@
           "existing": "2xp",
           "word": 0
         },
-        "gloss": "quiver",
+        "gloss": "Its quiver",
         "language": "he",
         "lemma": "אַשְׁפָּה",
         "morph": "HNcfsc/Sp3ms",
@@ -26,7 +51,7 @@
           "existing": "qbr",
           "word": 1
         },
-        "gloss": "grave",
+        "gloss": "is like an grave",
         "language": "he",
         "lemma": "קֶבֶר",
         "morph": "HR/Ncmsa",
@@ -42,7 +67,7 @@
           "existing": "pt7",
           "word": 0
         },
-        "gloss": "to open",
+        "gloss": "open",
         "language": "he",
         "lemma": "פָּתַח",
         "morph": "HVqsmsa",
@@ -58,7 +83,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "All of them",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc/Sp3mp",
@@ -74,7 +99,7 @@
           "existing": "gbr",
           "word": 0
         },
-        "gloss": "mighty man",
+        "gloss": "are warriors",
         "language": "he",
         "lemma": "גִּבּוֹר",
         "morph": "HAampa",

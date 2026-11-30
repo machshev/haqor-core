@@ -1,6 +1,79 @@
 {
   "book": 13,
   "chapter": 50,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Cut off",
+        "position": 0
+      },
+      {
+        "gloss": "the sower",
+        "position": 1
+      },
+      {
+        "gloss": "from Babylon",
+        "position": 2
+      },
+      {
+        "gloss": "and the one grasping",
+        "position": 3
+      },
+      {
+        "gloss": "the sickle",
+        "position": 4
+      },
+      {
+        "gloss": "at the time of",
+        "position": 5
+      },
+      {
+        "gloss": "harvest",
+        "position": 6
+      },
+      {
+        "gloss": "From the face of",
+        "position": 7
+      },
+      {
+        "gloss": "sword",
+        "position": 8
+      },
+      {
+        "gloss": "the oppressing",
+        "position": 9
+      },
+      {
+        "gloss": "each man",
+        "position": 10
+      },
+      {
+        "gloss": "to",
+        "position": 11
+      },
+      {
+        "gloss": "his people",
+        "position": 12
+      },
+      {
+        "gloss": "will turn",
+        "position": 13
+      },
+      {
+        "gloss": "and each man",
+        "position": 14
+      },
+      {
+        "gloss": "to his land",
+        "position": 15
+      },
+      {
+        "gloss": "will flee",
+        "position": 16
+      }
+    ],
+    "translation": "[Cut off|0] [the sower|1] [from Babylon|2], [and the one grasping|3] [the sickle|4] [at the time of|5] [harvest|6]. [From the face of|7] [the oppressing|9] [sword|8] [each man|10] [will turn|13] [to|11] [his people|12], [and each man|14] [will flee|16] [to his land|15]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "krt",
           "word": 0
         },
-        "gloss": "to cut: eliminate",
+        "gloss": "Cut off",
         "language": "he",
         "lemma": "כָּרַת",
         "morph": "HVqv2mp",
@@ -26,7 +99,7 @@
           "existing": "zr3",
           "word": 1
         },
-        "gloss": "to sow",
+        "gloss": "the sower",
         "language": "he",
         "lemma": "זָרַע",
         "morph": "HVqrmsa",
@@ -42,7 +115,7 @@
           "existing": "bbaabael",
           "word": 0
         },
-        "gloss": "Babel",
+        "gloss": "from Babylon",
         "language": "he",
         "lemma": "בָּבֶל",
         "morph": "HR/Np",
@@ -59,7 +132,7 @@
           "existing": "tpc",
           "word": 0
         },
-        "gloss": "to capture",
+        "gloss": "and the one grasping",
         "language": "he",
         "lemma": "תָּפַשׂ",
         "morph": "HC/Vqrmsc",
@@ -77,7 +150,7 @@
           },
           "word": 0
         },
-        "gloss": "sickle",
+        "gloss": "the sickle",
         "language": "he",
         "lemma": "מַגָּל",
         "morph": "HNcmsa",
@@ -93,7 +166,7 @@
           "existing": "3nh",
           "word": 1
         },
-        "gloss": "time",
+        "gloss": "at the time of",
         "language": "he",
         "lemma": "עֵת",
         "morph": "HR/Ncbsc",
@@ -125,7 +198,7 @@
           "existing": "pnh",
           "word": 2
         },
-        "gloss": "face: before",
+        "gloss": "From the face of",
         "language": "he",
         "lemma": "מִפְּנֵי",
         "morph": "HR/Ncbpc",
@@ -157,7 +230,7 @@
           "existing": "ynh",
           "word": 0
         },
-        "gloss": "to oppress",
+        "gloss": "the oppressing",
         "language": "he",
         "lemma": "יָנָה",
         "morph": "HTd/Vqrfsa",
@@ -173,7 +246,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "man: anyone",
+        "gloss": "each man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -189,7 +262,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to(wards)",
+        "gloss": "to",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -205,7 +278,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people",
+        "gloss": "his people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsc/Sp3ms",
@@ -221,7 +294,7 @@
           "existing": "pnh",
           "word": 3
         },
-        "gloss": "to turn",
+        "gloss": "will turn",
         "language": "he",
         "lemma": "פָּנָה",
         "morph": "HVqi3mp",
@@ -237,7 +310,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "man: anyone",
+        "gloss": "and each man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HC/Ncmsa",
@@ -253,7 +326,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land: country/planet",
+        "gloss": "to his land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HR/Ncbsc/Sp3ms",
@@ -269,7 +342,7 @@
           "existing": "nws",
           "word": 0
         },
-        "gloss": "to flee",
+        "gloss": "will flee",
         "language": "he",
         "lemma": "נוּס",
         "morph": "HVqi3mp",

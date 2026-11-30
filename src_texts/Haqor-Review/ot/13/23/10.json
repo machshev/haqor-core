@@ -1,6 +1,83 @@
 {
   "book": 13,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "adulterers",
+        "position": 1
+      },
+      {
+        "gloss": "is full of",
+        "position": 2
+      },
+      {
+        "gloss": "the land",
+        "position": 3
+      },
+      {
+        "gloss": "for",
+        "position": 4
+      },
+      {
+        "gloss": "because of the face of",
+        "position": 5
+      },
+      {
+        "gloss": "a curse",
+        "position": 6
+      },
+      {
+        "gloss": "mourns",
+        "position": 7
+      },
+      {
+        "gloss": "the land",
+        "position": 8
+      },
+      {
+        "gloss": "have dried up",
+        "position": 9
+      },
+      {
+        "gloss": "the pastures of",
+        "position": 10
+      },
+      {
+        "gloss": "the wilderness",
+        "position": 11
+      },
+      {
+        "gloss": "is",
+        "position": 12
+      },
+      {
+        "gloss": "Their course",
+        "position": 13
+      },
+      {
+        "gloss": "evil",
+        "position": 14
+      },
+      {
+        "gloss": "and their might",
+        "position": 15
+      },
+      {
+        "gloss": "is not",
+        "position": 16
+      },
+      {
+        "gloss": "right",
+        "position": 17
+      }
+    ],
+    "translation": "[For|0] [the land|3] [is full of|2] [adulterers|1], [for|4] [because of the face of|5] [a curse|6], [the land|8] [mourns|7], [the pastures of|10] [the wilderness|11] [have dried up|9]. [Their course|13] [is|12] [evil|14], [and their might|15] {[is|16]} [not|16] [right|17]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +103,7 @@
           "existing": "n2p",
           "word": 0
         },
-        "gloss": "to commit adultery",
+        "gloss": "adulterers",
         "language": "he",
         "lemma": "נָאַף",
         "morph": "HVprmpa",
@@ -42,7 +119,7 @@
           "existing": "ml2",
           "word": 0
         },
-        "gloss": "to fill",
+        "gloss": "is full of",
         "language": "he",
         "lemma": "מָלֵא",
         "morph": "HVqp3fs",
@@ -58,7 +135,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land: country/planet",
+        "gloss": "the land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HTd/Ncbsa",
@@ -90,7 +167,7 @@
           "existing": "pnh",
           "word": 2
         },
-        "gloss": "face: because",
+        "gloss": "because of the face of",
         "language": "he",
         "lemma": "מִפְּנֵי",
         "morph": "HR/Ncbpc",
@@ -106,7 +183,7 @@
           "existing": "2lh",
           "word": 5
         },
-        "gloss": "oath",
+        "gloss": "a curse",
         "language": "he",
         "lemma": "אָלָה",
         "morph": "HNcfsa",
@@ -122,7 +199,7 @@
           "existing": "2bl",
           "word": 0
         },
-        "gloss": "to mourn",
+        "gloss": "mourns",
         "language": "he",
         "lemma": "אָבַל",
         "morph": "HVqp3fs",
@@ -138,7 +215,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land: country/planet",
+        "gloss": "the land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HTd/Ncbsa",
@@ -154,7 +231,7 @@
           "existing": "ybx",
           "word": 0
         },
-        "gloss": "to wither",
+        "gloss": "have dried up",
         "language": "he",
         "lemma": "יָבֵשׁ",
         "morph": "HVqp3cp",
@@ -170,7 +247,7 @@
           "existing": "nwh",
           "word": 1
         },
-        "gloss": "habitation",
+        "gloss": "the pastures of",
         "language": "he",
         "lemma": "נָוָה",
         "morph": "HNcfpc",
@@ -186,7 +263,7 @@
           "existing": "dbr",
           "word": 2
         },
-        "gloss": "wilderness",
+        "gloss": "the wilderness",
         "language": "he",
         "lemma": "מִדְבָּר",
         "morph": "HNcmsa",
@@ -202,7 +279,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "to be",
+        "gloss": "is",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3fs",
@@ -218,7 +295,7 @@
           "existing": "rw9",
           "word": 2
         },
-        "gloss": "running",
+        "gloss": "Their course",
         "language": "he",
         "lemma": "מְרוּצָה",
         "morph": "HNcfsc/Sp3mp",
@@ -234,7 +311,7 @@
           "existing": "r33",
           "word": 0
         },
-        "gloss": "bad: evil",
+        "gloss": "evil",
         "language": "he",
         "lemma": "רַע",
         "morph": "HAafsa",
@@ -250,7 +327,7 @@
           "existing": "gbr",
           "word": 2
         },
-        "gloss": "might",
+        "gloss": "and their might",
         "language": "he",
         "lemma": "גְּבוּרָה",
         "morph": "HC/Ncfsc/Sp3mp",
@@ -266,7 +343,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "is not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",

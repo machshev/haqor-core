@@ -1,6 +1,59 @@
 {
   "book": 13,
   "chapter": 48,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Woe",
+        "position": 0
+      },
+      {
+        "gloss": "to you",
+        "position": 1
+      },
+      {
+        "gloss": "Moab",
+        "position": 2
+      },
+      {
+        "gloss": "have perished",
+        "position": 3
+      },
+      {
+        "gloss": "The people of",
+        "position": 4
+      },
+      {
+        "gloss": "Chemosh",
+        "position": 5
+      },
+      {
+        "gloss": "for",
+        "position": 6
+      },
+      {
+        "gloss": "have been taken",
+        "position": 7
+      },
+      {
+        "gloss": "your sons",
+        "position": 8
+      },
+      {
+        "gloss": "into captivity",
+        "position": 9
+      },
+      {
+        "gloss": "and your daughters",
+        "position": 10
+      },
+      {
+        "gloss": "into captivity",
+        "position": 11
+      }
+    ],
+    "translation": "[Woe|0] [to you|1], [Moab|2]! [The people of|4] [Chemosh|5] [have perished|3], [for|6] [your sons|8] [have been taken|7] [into captivity|9], [and your daughters|10] [into captivity|11]."
+  },
   "source": "ot",
   "verse": 46,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "2wy",
           "word": 0
         },
-        "gloss": "woe!",
+        "gloss": "Woe",
         "language": "he",
         "lemma": "אוֹי",
         "morph": "HTj",
@@ -26,7 +79,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "you",
+        "gloss": "to you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2ms",
@@ -58,7 +111,7 @@
           "existing": "2bd",
           "word": 0
         },
-        "gloss": "to perish",
+        "gloss": "have perished",
         "language": "he",
         "lemma": "אָבַד",
         "morph": "HVqp3ms",
@@ -74,7 +127,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people",
+        "gloss": "The people of",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsc",
@@ -123,7 +176,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "to take: take",
+        "gloss": "have been taken",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVPp3cp",
@@ -139,7 +192,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: child",
+        "gloss": "your sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc/Sp2ms",
@@ -155,7 +208,7 @@
           "existing": "xbh",
           "word": 1
         },
-        "gloss": "captivity",
+        "gloss": "into captivity",
         "language": "he",
         "lemma": "שְׁבִי",
         "morph": "HRd/Ncbsa",
@@ -171,7 +224,7 @@
           "existing": "bnh",
           "word": 1
         },
-        "gloss": "daughter",
+        "gloss": "and your daughters",
         "language": "he",
         "lemma": "בַּת",
         "morph": "HC/Ncfpc/Sp2ms",
@@ -187,7 +240,7 @@
           "existing": "xbh",
           "word": 3
         },
-        "gloss": "captive",
+        "gloss": "into captivity",
         "language": "he",
         "lemma": "שִׁבְיָה",
         "morph": "HRd/Ncbsa",

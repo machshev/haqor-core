@@ -1,6 +1,83 @@
 {
   "book": 13,
   "chapter": 27,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Why",
+        "position": 0
+      },
+      {
+        "gloss": "will you die",
+        "position": 1
+      },
+      {
+        "gloss": "you",
+        "position": 2
+      },
+      {
+        "gloss": "and your people",
+        "position": 3
+      },
+      {
+        "gloss": "by the sword",
+        "position": 4
+      },
+      {
+        "gloss": "by the famine",
+        "position": 5
+      },
+      {
+        "gloss": "and by the plague",
+        "position": 6
+      },
+      {
+        "gloss": "as",
+        "position": 7
+      },
+      {
+        "gloss": "has spoken",
+        "position": 8
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 9
+      },
+      {
+        "gloss": "concerning",
+        "position": 10
+      },
+      {
+        "gloss": "the nation",
+        "position": 11
+      },
+      {
+        "gloss": "that",
+        "position": 12
+      },
+      {
+        "gloss": "not",
+        "position": 13
+      },
+      {
+        "gloss": "does serve",
+        "position": 14
+      },
+      {
+        "gloss": "object",
+        "position": 15
+      },
+      {
+        "gloss": "the king of",
+        "position": 16
+      },
+      {
+        "gloss": "Babylon",
+        "position": 17
+      }
+    ],
+    "translation": "[Why|0] [will you die|1], [you|2] [and your people|3], [by the sword|4], [by the famine|5], [and by the plague|6], [as|7] [Yahweh|9] [has spoken|8] [concerning|10] [the nation|11] [that|12] [does|14] [not|13] [serve|14] {([object|15])} [the king of|16] [Babylon|17]?"
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "what?",
+        "gloss": "Why",
         "language": "he",
         "lemma": "מָה",
         "morph": "HR/Ti",
@@ -26,7 +103,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "to die",
+        "gloss": "will you die",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HVqi2mp",
@@ -42,7 +119,7 @@
           "existing": "2nt",
           "word": 0
         },
-        "gloss": "you(m.s.)",
+        "gloss": "you",
         "language": "he",
         "lemma": "אַתָּה",
         "morph": "HPp2ms",
@@ -58,7 +135,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people",
+        "gloss": "and your people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HC/Ncmsc/Sp2ms",
@@ -74,7 +151,7 @@
           "existing": "7rb",
           "word": 0
         },
-        "gloss": "sword",
+        "gloss": "by the sword",
         "language": "he",
         "lemma": "חֶרֶב",
         "morph": "HRd/Ncfsa",
@@ -90,7 +167,7 @@
           "existing": "r3b",
           "word": 0
         },
-        "gloss": "famine",
+        "gloss": "by the famine",
         "language": "he",
         "lemma": "רָעָב",
         "morph": "HRd/Ncmsa",
@@ -106,7 +183,7 @@
           "existing": "dbr",
           "word": 3
         },
-        "gloss": "pestilence",
+        "gloss": "and by the plague",
         "language": "he",
         "lemma": "דֶּבֶר",
         "morph": "HC/Rd/Ncmsa",
@@ -122,7 +199,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "as which",
+        "gloss": "as",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HR/Tr",
@@ -138,7 +215,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "to speak: speak",
+        "gloss": "has spoken",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpp3ms",
@@ -154,7 +231,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -170,7 +247,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to(wards)",
+        "gloss": "concerning",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -186,7 +263,7 @@
           "existing": "gwh",
           "word": 0
         },
-        "gloss": "nation",
+        "gloss": "the nation",
         "language": "he",
         "lemma": "גּוֹי",
         "morph": "HTd/Ncmsa",
@@ -202,7 +279,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -234,7 +311,7 @@
           "existing": "3bd",
           "word": 1
         },
-        "gloss": "to serve",
+        "gloss": "does serve",
         "language": "he",
         "lemma": "עָבַד",
         "morph": "HVqi3ms",
@@ -250,7 +327,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -266,7 +343,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "the king of",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HNcmsc",
@@ -282,7 +359,7 @@
           "existing": "bbaabael",
           "word": 0
         },
-        "gloss": "Babel",
+        "gloss": "Babylon",
         "language": "he",
         "lemma": "בָּבֶל",
         "morph": "HNp",

@@ -1,6 +1,43 @@
 {
   "book": 13,
   "chapter": 14,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "We know",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "our wickedness",
+        "position": 2
+      },
+      {
+        "gloss": "the iniquity of",
+        "position": 3
+      },
+      {
+        "gloss": "our fathers",
+        "position": 4
+      },
+      {
+        "gloss": "for",
+        "position": 5
+      },
+      {
+        "gloss": "we have sinned",
+        "position": 6
+      },
+      {
+        "gloss": "against you",
+        "position": 7
+      }
+    ],
+    "translation": "[We know|0], [Yahweh|1], [our wickedness|2], [the iniquity of|3] [our fathers|4], [for|5] [we have sinned|6] [against you|7]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "to know",
+        "gloss": "We know",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVqp1cp",
@@ -26,7 +63,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -42,7 +79,7 @@
           "existing": "rx3",
           "word": 2
         },
-        "gloss": "wickedness",
+        "gloss": "our wickedness",
         "language": "he",
         "lemma": "רֶשַׁע",
         "morph": "HNcmsc/Sp1cp",
@@ -58,7 +95,7 @@
           "existing": "3wh",
           "word": 0
         },
-        "gloss": "iniquity",
+        "gloss": "the iniquity of",
         "language": "he",
         "lemma": "עָוֺן",
         "morph": "HNcbsc",
@@ -74,7 +111,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father",
+        "gloss": "our fathers",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmpc/Sp1cp",
@@ -106,7 +143,7 @@
           "existing": "762",
           "word": 1
         },
-        "gloss": "to sin",
+        "gloss": "we have sinned",
         "language": "he",
         "lemma": "חָטָא",
         "morph": "HVqp1cp",
@@ -122,7 +159,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "you",
+        "gloss": "against you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2fs",

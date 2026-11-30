@@ -1,6 +1,91 @@
 {
   "book": 13,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Therefore",
+        "position": 0
+      },
+      {
+        "gloss": "I will give",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "their wives",
+        "position": 3
+      },
+      {
+        "gloss": "to others",
+        "position": 4
+      },
+      {
+        "gloss": "their fields",
+        "position": 5
+      },
+      {
+        "gloss": "to those possessing them",
+        "position": 6
+      },
+      {
+        "gloss": "because",
+        "position": 7
+      },
+      {
+        "gloss": "from the least",
+        "position": 8
+      },
+      {
+        "gloss": "to",
+        "position": 9
+      },
+      {
+        "gloss": "the greatest",
+        "position": 10
+      },
+      {
+        "gloss": "everyone",
+        "position": 11
+      },
+      {
+        "gloss": "is greedy",
+        "position": 12
+      },
+      {
+        "gloss": "for dishonest gain",
+        "position": 13
+      },
+      {
+        "gloss": "From the prophet",
+        "position": 14
+      },
+      {
+        "gloss": "to",
+        "position": 15
+      },
+      {
+        "gloss": "the priest",
+        "position": 16
+      },
+      {
+        "gloss": "everyone",
+        "position": 17
+      },
+      {
+        "gloss": "deals",
+        "position": 18
+      },
+      {
+        "gloss": "deceitfully",
+        "position": 19
+      }
+    ],
+    "translation": "[Therefore|0], [I will give|1] {([object|2])} [their wives|3] [to others|4], [their fields|5], [to those possessing them|6], [because|7] [from the least|8] [to|9] [the greatest|10], [everyone|11] [is greedy|12] [for dishonest gain|13]. [From the prophet|14] [to|15] [the priest|16], [everyone|17] [deals|18] [deceitfully|19]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "kwn",
           "word": 0
         },
-        "gloss": "so",
+        "gloss": "Therefore",
         "language": "he",
         "lemma": "כֵּן",
         "morph": "HR/D",
@@ -26,7 +111,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "to give: give",
+        "gloss": "I will give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqi1cs",
@@ -42,7 +127,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +143,7 @@
           "existing": "2nx",
           "word": 1
         },
-        "gloss": "woman: wife",
+        "gloss": "their wives",
         "language": "he",
         "lemma": "נָשִׁים",
         "morph": "HNcfpc/Sp3mp",
@@ -74,7 +159,7 @@
           "existing": "27r",
           "word": 1
         },
-        "gloss": "another",
+        "gloss": "to others",
         "language": "he",
         "lemma": "אַחֵר",
         "morph": "HR/Aampa",
@@ -90,7 +175,7 @@
           "existing": "cdh",
           "word": 0
         },
-        "gloss": "land: country",
+        "gloss": "their fields",
         "language": "he",
         "lemma": "שָׂדֶה",
         "morph": "HNcmpc/Sp3mp",
@@ -106,7 +191,7 @@
           "existing": "yrx",
           "word": 0
         },
-        "gloss": "to possess: take",
+        "gloss": "to those possessing them",
         "language": "he",
         "lemma": "יָרַשׁ",
         "morph": "HR/Vqrmpa",
@@ -122,7 +207,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "because",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -138,7 +223,7 @@
           "existing": "q6n",
           "word": 0
         },
-        "gloss": "small",
+        "gloss": "from the least",
         "language": "he",
         "lemma": "קָטֹן",
         "morph": "HR/Aamsa",
@@ -154,7 +239,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "till",
+        "gloss": "to",
         "language": "he",
         "lemma": "עַד",
         "morph": "HC/R",
@@ -170,7 +255,7 @@
           "existing": "gdl",
           "word": 0
         },
-        "gloss": "great: large",
+        "gloss": "the greatest",
         "language": "he",
         "lemma": "גָּדוֹל",
         "morph": "HAamsa",
@@ -186,7 +271,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "everyone",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc/Sp3ms",
@@ -202,7 +287,7 @@
           "existing": "b93",
           "word": 0
         },
-        "gloss": "to cut off: to gain",
+        "gloss": "is greedy",
         "language": "he",
         "lemma": "בָּצַע",
         "morph": "HVqrmsa",
@@ -218,7 +303,7 @@
           "existing": "b93",
           "word": 1
         },
-        "gloss": "unjust-gain",
+        "gloss": "for dishonest gain",
         "language": "he",
         "lemma": "בֶּצַע",
         "morph": "HNcmsa",
@@ -234,7 +319,7 @@
           "existing": "nb2",
           "word": 0
         },
-        "gloss": "prophet",
+        "gloss": "From the prophet",
         "language": "he",
         "lemma": "נָבִיא",
         "morph": "HR/Ncmsa",
@@ -250,7 +335,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "till",
+        "gloss": "to",
         "language": "he",
         "lemma": "עַד",
         "morph": "HC/R",
@@ -266,7 +351,7 @@
           "existing": "khn",
           "word": 0
         },
-        "gloss": "priest",
+        "gloss": "the priest",
         "language": "he",
         "lemma": "כֹּהֵן",
         "morph": "HNcmsa",
@@ -282,7 +367,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "everyone",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc/Sp3ms",
@@ -298,7 +383,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to make: do",
+        "gloss": "deals",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqrmsa",
@@ -314,7 +399,7 @@
           "existing": "xqr",
           "word": 0
         },
-        "gloss": "deception",
+        "gloss": "deceitfully",
         "language": "he",
         "lemma": "שֶׁקֶר",
         "morph": "HNcmsa",

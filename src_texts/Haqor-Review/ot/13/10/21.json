@@ -1,6 +1,67 @@
 {
   "book": 13,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "are stupid",
+        "position": 1
+      },
+      {
+        "gloss": "the shepherds",
+        "position": 2
+      },
+      {
+        "gloss": "and",
+        "position": 3
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 4
+      },
+      {
+        "gloss": "not",
+        "position": 5
+      },
+      {
+        "gloss": "they do seek",
+        "position": 6
+      },
+      {
+        "gloss": "for",
+        "position": 7
+      },
+      {
+        "gloss": "that reason",
+        "position": 8
+      },
+      {
+        "gloss": "not",
+        "position": 9
+      },
+      {
+        "gloss": "they have prospered",
+        "position": 10
+      },
+      {
+        "gloss": "and all",
+        "position": 11
+      },
+      {
+        "gloss": "their flock",
+        "position": 12
+      },
+      {
+        "gloss": "is scattered",
+        "position": 13
+      }
+    ],
+    "translation": "[For|0] [the shepherds|2] [are stupid|1], [and|3] [they do|6] [not|5] [seek|6] [Yahweh|4], [for|7] [that reason|8], [they have|10] [not|9] [prospered|10], [and all|11] [their flock|12] [is scattered|13]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +87,7 @@
           "existing": "b3r",
           "word": 1
         },
-        "gloss": "be brutish",
+        "gloss": "are stupid",
         "language": "he",
         "lemma": "בָּעַר",
         "morph": "HVNp3cp",
@@ -42,7 +103,7 @@
           "existing": "r3h",
           "word": 0
         },
-        "gloss": "to pasture",
+        "gloss": "the shepherds",
         "language": "he",
         "lemma": "רָעָה",
         "morph": "HTd/Vqrmpa",
@@ -58,7 +119,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -74,7 +135,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -106,7 +167,7 @@
           "existing": "drx",
           "word": 0
         },
-        "gloss": "to seek",
+        "gloss": "they do seek",
         "language": "he",
         "lemma": "דָּרַשׁ",
         "morph": "HVqp3cp",
@@ -122,7 +183,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "for",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -138,7 +199,7 @@
           "existing": "kwn",
           "word": 0
         },
-        "gloss": "so",
+        "gloss": "that reason",
         "language": "he",
         "lemma": "כֵּן",
         "morph": "HTm",
@@ -170,7 +231,7 @@
           "existing": "ckl",
           "word": 0
         },
-        "gloss": "be prudent",
+        "gloss": "they have prospered",
         "language": "he",
         "lemma": "שָׂכַל",
         "morph": "HVhp3cp",
@@ -186,7 +247,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "and all",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/Ncmsc",
@@ -202,7 +263,7 @@
           "existing": "r3h",
           "word": 4
         },
-        "gloss": "pasturing",
+        "gloss": "their flock",
         "language": "he",
         "lemma": "מַרְעִית",
         "morph": "HNcfsc/Sp3mp",
@@ -218,7 +279,7 @@
           "existing": "pw9",
           "word": 0
         },
-        "gloss": "to scatter",
+        "gloss": "is scattered",
         "language": "he",
         "lemma": "פּוּץ",
         "morph": "HVNp3fs",

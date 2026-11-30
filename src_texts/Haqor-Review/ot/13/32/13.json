@@ -1,6 +1,31 @@
 {
   "book": 13,
   "chapter": 32,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I commanded",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "Baruch",
+        "position": 2
+      },
+      {
+        "gloss": "before their eyes",
+        "position": 3
+      },
+      {
+        "gloss": "saying",
+        "position": 4
+      }
+    ],
+    "translation": "[And I commanded|0] {([object|1])} [Baruch|2] [before their eyes|3], [saying|4],"
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +35,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "to command",
+        "gloss": "And I commanded",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HC/Vpw1cs",
@@ -26,7 +51,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +83,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "eye: before(the eyes)",
+        "gloss": "before their eyes",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HR/Ncbdc/Sp3mp",
@@ -74,7 +99,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "saying",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HR/Vqc",

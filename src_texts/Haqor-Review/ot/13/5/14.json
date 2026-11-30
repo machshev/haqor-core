@@ -1,6 +1,91 @@
 {
   "book": 13,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Therefore",
+        "position": 0
+      },
+      {
+        "gloss": "thus",
+        "position": 1
+      },
+      {
+        "gloss": "says",
+        "position": 2
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 3
+      },
+      {
+        "gloss": "the God of",
+        "position": 4
+      },
+      {
+        "gloss": "Armies",
+        "position": 5
+      },
+      {
+        "gloss": "Because",
+        "position": 6
+      },
+      {
+        "gloss": "you have spoken",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "word",
+        "position": 9
+      },
+      {
+        "gloss": "this",
+        "position": 10
+      },
+      {
+        "gloss": "behold me",
+        "position": 11
+      },
+      {
+        "gloss": "placing",
+        "position": 12
+      },
+      {
+        "gloss": "my word",
+        "position": 13
+      },
+      {
+        "gloss": "in your mouth",
+        "position": 14
+      },
+      {
+        "gloss": "for a fire",
+        "position": 15
+      },
+      {
+        "gloss": "and people",
+        "position": 16
+      },
+      {
+        "gloss": "this",
+        "position": 17
+      },
+      {
+        "gloss": "will be wood",
+        "position": 18
+      },
+      {
+        "gloss": "and it will consume them",
+        "position": 19
+      }
+    ],
+    "translation": "[Therefore|0], [thus|1] [says|2] [Yahweh|3] [the God of|4] [Armies|5]: “[Because|6] [you have spoken|7] [this|10] {([object|8])} [word|9], [behold me|11] [placing|12] [my word|13] [in your mouth|14] [for a fire|15], [and|16] [this|17] [people|16] {[will be|18]} [wood|18], [and it will consume them|19]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "kwn",
           "word": 0
         },
-        "gloss": "so",
+        "gloss": "Therefore",
         "language": "he",
         "lemma": "כֵּן",
         "morph": "HR/D",
@@ -42,7 +127,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "says",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -58,7 +143,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -74,7 +159,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "gods",
+        "gloss": "the God of",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc",
@@ -90,7 +175,7 @@
           "existing": "9b2",
           "word": 0
         },
-        "gloss": "army",
+        "gloss": "Armies",
         "language": "he",
         "lemma": "צָבָא",
         "morph": "HNcbpa",
@@ -106,7 +191,7 @@
           "existing": "3nh",
           "word": 3
         },
-        "gloss": "because",
+        "gloss": "Because",
         "language": "he",
         "lemma": "יַעַן",
         "morph": "HC",
@@ -122,7 +207,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "to speak: speak",
+        "gloss": "you have spoken",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpc/Sp2mp",
@@ -138,7 +223,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -186,7 +271,7 @@
           "existing": "hnh",
           "word": 1
         },
-        "gloss": "look!",
+        "gloss": "behold me",
         "language": "he",
         "lemma": "הֵן",
         "morph": "HTm/Sp1cs",
@@ -202,7 +287,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "to give: make",
+        "gloss": "placing",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqrmsa",
@@ -218,7 +303,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "word",
+        "gloss": "my word",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmpc/Sp1cs",
@@ -234,7 +319,7 @@
           "existing": "ph",
           "word": 0
         },
-        "gloss": "lip",
+        "gloss": "in your mouth",
         "language": "he",
         "lemma": "פֶּה",
         "morph": "HR/Ncmsc/Sp2ms",
@@ -250,7 +335,7 @@
           "existing": "2xh",
           "word": 0
         },
-        "gloss": "fire",
+        "gloss": "for a fire",
         "language": "he",
         "lemma": "אֵשׁ",
         "morph": "HR/Ncbsa",
@@ -266,7 +351,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people",
+        "gloss": "and people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HC/Td/Ncmsa",
@@ -298,7 +383,7 @@
           "existing": "39h",
           "word": 0
         },
-        "gloss": "tree: wood",
+        "gloss": "will be wood",
         "language": "he",
         "lemma": "עֵץ",
         "morph": "HNcmpa",
@@ -314,7 +399,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "to eat",
+        "gloss": "and it will consume them",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HC/Vqq3fs/Sp3mp",

@@ -1,6 +1,91 @@
 {
   "book": 13,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "like scarecrows of",
+        "position": 0
+      },
+      {
+        "gloss": "a cucumber field",
+        "position": 1
+      },
+      {
+        "gloss": "They are",
+        "position": 2
+      },
+      {
+        "gloss": "and not",
+        "position": 3
+      },
+      {
+        "gloss": "they do speak",
+        "position": 4
+      },
+      {
+        "gloss": "carrying",
+        "position": 5
+      },
+      {
+        "gloss": "they are carried",
+        "position": 6
+      },
+      {
+        "gloss": "because",
+        "position": 7
+      },
+      {
+        "gloss": "not",
+        "position": 8
+      },
+      {
+        "gloss": "they do walk",
+        "position": 9
+      },
+      {
+        "gloss": "not",
+        "position": 10
+      },
+      {
+        "gloss": "Do be afraid of",
+        "position": 11
+      },
+      {
+        "gloss": "them",
+        "position": 12
+      },
+      {
+        "gloss": "for",
+        "position": 13
+      },
+      {
+        "gloss": "not",
+        "position": 14
+      },
+      {
+        "gloss": "they will do harm",
+        "position": 15
+      },
+      {
+        "gloss": "and also",
+        "position": 16
+      },
+      {
+        "gloss": "good",
+        "position": 17
+      },
+      {
+        "gloss": "there is not",
+        "position": 18
+      },
+      {
+        "gloss": "with them",
+        "position": 19
+      }
+    ],
+    "translation": "[They|2] {[are|2]} [like scarecrows of|0] [a cucumber field|1], [and|3] [they do|4] [not|3] [speak|4], [carrying|5], [they are carried|6] [because|7] [they do|9] [not|8] [walk|9]. [Do|11] [not|10] [be afraid of|11] [them|12], [for|13] [they will|15] [not|14] [do harm|15], [and also|16] [there is not|18] [good|17] [with them|19].”"
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "tmr",
           "word": 3
         },
-        "gloss": "palm",
+        "gloss": "like scarecrows of",
         "language": "he",
         "lemma": "תֹּמֶר",
         "morph": "HR/Ncmsc",
@@ -26,7 +111,7 @@
           "existing": "qxh",
           "word": 2
         },
-        "gloss": "cucumber field",
+        "gloss": "a cucumber field",
         "language": "he",
         "lemma": "מִקְשָׁה",
         "morph": "HNcfsa",
@@ -42,7 +127,7 @@
           "existing": "hw2",
           "word": 2
         },
-        "gloss": "they(masc.)",
+        "gloss": "They are",
         "language": "he",
         "lemma": "הֵם",
         "morph": "HPp3mp",
@@ -58,7 +143,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "and not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -74,7 +159,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "to speak: speak",
+        "gloss": "they do speak",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpi3mp",
@@ -90,7 +175,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "to lift: bear",
+        "gloss": "carrying",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqa",
@@ -106,7 +191,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "to lift: bear",
+        "gloss": "they are carried",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVNi3mp",
@@ -122,7 +207,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "because",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -154,7 +239,7 @@
           "existing": "93d",
           "word": 0
         },
-        "gloss": "to march",
+        "gloss": "they do walk",
         "language": "he",
         "lemma": "צָעַד",
         "morph": "HVqi3mp",
@@ -186,7 +271,7 @@
           "existing": "yr2",
           "word": 0
         },
-        "gloss": "to fear",
+        "gloss": "Do be afraid of",
         "language": "he",
         "lemma": "יָרֵא",
         "morph": "HVqj2mp",
@@ -250,7 +335,7 @@
           "existing": "r33",
           "word": 3
         },
-        "gloss": "be evil",
+        "gloss": "they will do harm",
         "language": "he",
         "lemma": "רָעַע",
         "morph": "HVhi3mp",
@@ -266,7 +351,7 @@
           "existing": "gmm",
           "word": 0
         },
-        "gloss": "also",
+        "gloss": "and also",
         "language": "he",
         "lemma": "גַּם",
         "morph": "HC/Ta",
@@ -282,7 +367,7 @@
           "existing": "6wb",
           "word": 5
         },
-        "gloss": "be good",
+        "gloss": "good",
         "language": "he",
         "lemma": "יָטַב",
         "morph": "HVha",
@@ -298,7 +383,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "nothing",
+        "gloss": "there is not",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HTn",
@@ -314,7 +399,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "with",
+        "gloss": "with them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",

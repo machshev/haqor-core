@@ -1,6 +1,63 @@
 {
   "book": 13,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "So you shall speak",
+        "position": 0
+      },
+      {
+        "gloss": "to them",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "all",
+        "position": 3
+      },
+      {
+        "gloss": "words",
+        "position": 4
+      },
+      {
+        "gloss": "these",
+        "position": 5
+      },
+      {
+        "gloss": "but not",
+        "position": 6
+      },
+      {
+        "gloss": "they will listen",
+        "position": 7
+      },
+      {
+        "gloss": "to you",
+        "position": 8
+      },
+      {
+        "gloss": "And you shall call",
+        "position": 9
+      },
+      {
+        "gloss": "to them",
+        "position": 10
+      },
+      {
+        "gloss": "but not",
+        "position": 11
+      },
+      {
+        "gloss": "they will answer you",
+        "position": 12
+      }
+    ],
+    "translation": "[So you shall speak|0] {([object|2])} [all|3] [these|5] [words|4] [to them|1], [but|6] [they will|7] [not|6] [listen|7] [to you|8]. [And you shall call|9] [to them|10], [but|11] [they will|12] [not|11] [answer you|12]."
+  },
   "source": "ot",
   "verse": 27,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "to speak: speak",
+        "gloss": "So you shall speak",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HC/Vpq2ms",
@@ -26,7 +83,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to(wards)",
+        "gloss": "to them",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR/Sp3mp",
@@ -42,7 +99,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +131,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "word",
+        "gloss": "words",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HTd/Ncmpa",
@@ -106,7 +163,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "but not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -122,7 +179,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "to hear: hear",
+        "gloss": "they will listen",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HVqi3mp",
@@ -138,7 +195,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to(wards)",
+        "gloss": "to you",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR/Sp2ms",
@@ -154,7 +211,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "to call: call to",
+        "gloss": "And you shall call",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HC/Vqq2ms",
@@ -170,7 +227,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to(wards)",
+        "gloss": "to them",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR/Sp3mp",
@@ -186,7 +243,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "but not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -202,7 +259,7 @@
           "existing": "3nh",
           "word": 4
         },
-        "gloss": "to answer",
+        "gloss": "they will answer you",
         "language": "he",
         "lemma": "עָנָה",
         "morph": "HVqi3mp/Sp2ms",

@@ -1,6 +1,79 @@
 {
   "book": 13,
   "chapter": 32,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "So I bought",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the field",
+        "position": 2
+      },
+      {
+        "gloss": "from",
+        "position": 3
+      },
+      {
+        "gloss": "Hanamel",
+        "position": 4
+      },
+      {
+        "gloss": "the son of",
+        "position": 5
+      },
+      {
+        "gloss": "my uncle",
+        "position": 6
+      },
+      {
+        "gloss": "which was",
+        "position": 7
+      },
+      {
+        "gloss": "in Anathoth",
+        "position": 8
+      },
+      {
+        "gloss": "and I weighed out",
+        "position": 9
+      },
+      {
+        "gloss": "for him",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "the silver",
+        "position": 12
+      },
+      {
+        "gloss": "seven",
+        "position": 13
+      },
+      {
+        "gloss": "shekels",
+        "position": 14
+      },
+      {
+        "gloss": "and ten of",
+        "position": 15
+      },
+      {
+        "gloss": "the silver",
+        "position": 16
+      }
+    ],
+    "translation": "[So I bought|0] {([object|1])} [the field|2] [from|3] [Hanamel|4], [the son of|5] [my uncle|6], [which was|7] [in Anathoth|8], [and I weighed out|9] [for him|10] {([object|11])} [the silver|12], [seven|13] [shekels|14] [and ten of|15] [the silver|16]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "qnh",
           "word": 0
         },
-        "gloss": "to buy",
+        "gloss": "So I bought",
         "language": "he",
         "lemma": "קָנָה",
         "morph": "HC/Vqw1cs",
@@ -26,7 +99,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +115,7 @@
           "existing": "cdh",
           "word": 0
         },
-        "gloss": "land: country",
+        "gloss": "the field",
         "language": "he",
         "lemma": "שָׂדֶה",
         "morph": "HTd/Ncmsa",
@@ -58,7 +131,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "with",
+        "gloss": "from",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR/R",
@@ -76,7 +149,7 @@
           },
           "word": 0
         },
-        "gloss": "Hanameel",
+        "gloss": "Hanamel",
         "language": "he",
         "lemma": "חֲנַמְאֵל",
         "morph": "HNp",
@@ -93,7 +166,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: descendant/people",
+        "gloss": "the son of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -109,7 +182,7 @@
           "existing": "dwd",
           "word": 0
         },
-        "gloss": "beloved: male relative",
+        "gloss": "my uncle",
         "language": "he",
         "lemma": "דּוֹד",
         "morph": "HNcmsc/Sp1cs",
@@ -125,7 +198,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "which was",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -141,7 +214,7 @@
           "existing": "3eanaatwot",
           "word": 0
         },
-        "gloss": "Anathoth",
+        "gloss": "in Anathoth",
         "language": "he",
         "lemma": "עֲנָתוֹת",
         "morph": "HR/Np",
@@ -158,7 +231,7 @@
           "existing": "xql",
           "word": 2
         },
-        "gloss": "to weigh",
+        "gloss": "and I weighed out",
         "language": "he",
         "lemma": "שָׁקַל",
         "morph": "HC/Vqw1cs/Sh",
@@ -174,7 +247,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "him",
+        "gloss": "for him",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -190,7 +263,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -206,7 +279,7 @@
           "existing": "ksp",
           "word": 0
         },
-        "gloss": "silver: money",
+        "gloss": "the silver",
         "language": "he",
         "lemma": "כֶּסֶף",
         "morph": "HTd/Ncmsa",
@@ -238,7 +311,7 @@
           "existing": "xql",
           "word": 0
         },
-        "gloss": "shekel",
+        "gloss": "shekels",
         "language": "he",
         "lemma": "שֶׁקֶל",
         "morph": "HNcmpa",
@@ -254,7 +327,7 @@
           "existing": "3cr",
           "word": 2
         },
-        "gloss": "ten",
+        "gloss": "and ten of",
         "language": "he",
         "lemma": "עֶשֶׂר",
         "morph": "HC/Acmsa",
@@ -270,7 +343,7 @@
           "existing": "ksp",
           "word": 0
         },
-        "gloss": "silver: money",
+        "gloss": "the silver",
         "language": "he",
         "lemma": "כֶּסֶף",
         "morph": "HTd/Ncmsa",

@@ -1,6 +1,87 @@
 {
   "book": 13,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The priests",
+        "position": 0
+      },
+      {
+        "gloss": "not",
+        "position": 1
+      },
+      {
+        "gloss": "did say",
+        "position": 2
+      },
+      {
+        "gloss": "Where",
+        "position": 3
+      },
+      {
+        "gloss": "is Yahweh",
+        "position": 4
+      },
+      {
+        "gloss": "and the handlers of",
+        "position": 5
+      },
+      {
+        "gloss": "the law",
+        "position": 6
+      },
+      {
+        "gloss": "not",
+        "position": 7
+      },
+      {
+        "gloss": "did know me",
+        "position": 8
+      },
+      {
+        "gloss": "and the shepherds",
+        "position": 9
+      },
+      {
+        "gloss": "transgressed",
+        "position": 10
+      },
+      {
+        "gloss": "against me",
+        "position": 11
+      },
+      {
+        "gloss": "and the prophets",
+        "position": 12
+      },
+      {
+        "gloss": "prophesied",
+        "position": 13
+      },
+      {
+        "gloss": "by Baal",
+        "position": 14
+      },
+      {
+        "gloss": "and after",
+        "position": 15
+      },
+      {
+        "gloss": "not",
+        "position": 16
+      },
+      {
+        "gloss": "things profitable",
+        "position": 17
+      },
+      {
+        "gloss": "walked",
+        "position": 18
+      }
+    ],
+    "translation": "[The priests|0] [did|2] [not|1] [say|2], ‘[Where|3] {[is|4]} [Yahweh|4]?’ [and the handlers of|5] [the law|6] [did|8] [not|7] [know me|8], [and the shepherds|9] [transgressed|10] [against me|11], [and the prophets|12] [prophesied|13] [by Baal|14] [and|15] [walked|18] [after|15] {[things|17]} [not|16] [profitable|17]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "khn",
           "word": 0
         },
-        "gloss": "priest",
+        "gloss": "The priests",
         "language": "he",
         "lemma": "כֹּהֵן",
         "morph": "HTd/Ncmpa",
@@ -42,7 +123,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "did say",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3cp",
@@ -58,7 +139,7 @@
           "existing": "2yh",
           "word": 0
         },
-        "gloss": "where?",
+        "gloss": "Where",
         "language": "he",
         "lemma": "אַיֵּה",
         "morph": "HTi",
@@ -74,7 +155,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "is Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -90,7 +171,7 @@
           "existing": "tpc",
           "word": 0
         },
-        "gloss": "to capture",
+        "gloss": "and the handlers of",
         "language": "he",
         "lemma": "תָּפַשׂ",
         "morph": "HC/Vqrmpc",
@@ -106,7 +187,7 @@
           "existing": "yrh",
           "word": 1
         },
-        "gloss": "instruction",
+        "gloss": "the law",
         "language": "he",
         "lemma": "תּוֹרָה",
         "morph": "HTd/Ncfsa",
@@ -138,7 +219,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "to know",
+        "gloss": "did know me",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVqp3cp/Sp1cs",
@@ -154,7 +235,7 @@
           "existing": "r3h",
           "word": 0
         },
-        "gloss": "to pasture",
+        "gloss": "and the shepherds",
         "language": "he",
         "lemma": "רָעָה",
         "morph": "HC/Td/Vqrmpa",
@@ -170,7 +251,7 @@
           "existing": "px3",
           "word": 1
         },
-        "gloss": "to transgress",
+        "gloss": "transgressed",
         "language": "he",
         "lemma": "פָּשַׁע",
         "morph": "HVqp3cp",
@@ -186,7 +267,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "me",
+        "gloss": "against me",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp1cs",
@@ -202,7 +283,7 @@
           "existing": "nb2",
           "word": 0
         },
-        "gloss": "prophet",
+        "gloss": "and the prophets",
         "language": "he",
         "lemma": "נָבִיא",
         "morph": "HC/Td/Ncmpa",
@@ -218,7 +299,7 @@
           "existing": "nb2",
           "word": 1
         },
-        "gloss": "to prophesy",
+        "gloss": "prophesied",
         "language": "he",
         "lemma": "נָבָא",
         "morph": "HVNp3cp",
@@ -234,7 +315,7 @@
           "existing": "bba3al",
           "word": 0
         },
-        "gloss": "Baal",
+        "gloss": "by Baal",
         "language": "he",
         "lemma": "בַּעַל",
         "morph": "HRd/Np",
@@ -250,7 +331,7 @@
           "existing": "27r",
           "word": 0
         },
-        "gloss": "after",
+        "gloss": "and after",
         "language": "he",
         "lemma": "אַחַר",
         "morph": "HC/R",
@@ -282,7 +363,7 @@
           "existing": "y3l",
           "word": 1
         },
-        "gloss": "to gain",
+        "gloss": "things profitable",
         "language": "he",
         "lemma": "יָעַל",
         "morph": "HVhi3mp",
@@ -298,7 +379,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "to go: follow",
+        "gloss": "walked",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqp3cp",

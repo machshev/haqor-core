@@ -1,6 +1,75 @@
 {
   "book": 13,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "if",
+        "position": 1
+      },
+      {
+        "gloss": "making good",
+        "position": 2
+      },
+      {
+        "gloss": "you make good",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "your ways",
+        "position": 5
+      },
+      {
+        "gloss": "and",
+        "position": 6
+      },
+      {
+        "gloss": "your deeds",
+        "position": 7
+      },
+      {
+        "gloss": "if",
+        "position": 8
+      },
+      {
+        "gloss": "doing",
+        "position": 9
+      },
+      {
+        "gloss": "you do",
+        "position": 10
+      },
+      {
+        "gloss": "justice",
+        "position": 11
+      },
+      {
+        "gloss": "between",
+        "position": 12
+      },
+      {
+        "gloss": "a man",
+        "position": 13
+      },
+      {
+        "gloss": "and between",
+        "position": 14
+      },
+      {
+        "gloss": "his neighbor",
+        "position": 15
+      }
+    ],
+    "translation": "[For|0] [if|1] [making good|2], [you make good|3] {([object|4])} [your ways|5] [and|6] [your deeds|7], [if|8] [doing|9], [you do|10] [justice|11] [between|12] [a man|13] [and between|14] [his neighbor|15],"
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "that if: except",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +95,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if: except",
+        "gloss": "if",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -42,7 +111,7 @@
           "existing": "6wb",
           "word": 5
         },
-        "gloss": "be good",
+        "gloss": "making good",
         "language": "he",
         "lemma": "יָטַב",
         "morph": "HVha",
@@ -58,7 +127,7 @@
           "existing": "6wb",
           "word": 5
         },
-        "gloss": "be good",
+        "gloss": "you make good",
         "language": "he",
         "lemma": "יָטַב",
         "morph": "HVhi2mp",
@@ -74,7 +143,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +159,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "way: conduct",
+        "gloss": "your ways",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HNcbpc/Sp2mp",
@@ -106,7 +175,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -122,7 +191,7 @@
           "existing": "3ll",
           "word": 0
         },
-        "gloss": "deed",
+        "gloss": "your deeds",
         "language": "he",
         "lemma": "מַעֲלָל",
         "morph": "HNcmpc/Sp2mp",
@@ -154,7 +223,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to make: do",
+        "gloss": "doing",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqa",
@@ -170,7 +239,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to make: do",
+        "gloss": "you do",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqi2mp",
@@ -218,7 +287,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "man: anyone",
+        "gloss": "a man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -234,7 +303,7 @@
           "existing": "byn",
           "word": 0
         },
-        "gloss": "between",
+        "gloss": "and between",
         "language": "he",
         "lemma": "בַּיִן",
         "morph": "HC/R",
@@ -250,7 +319,7 @@
           "existing": "r3h",
           "word": 1
         },
-        "gloss": "neighbor",
+        "gloss": "his neighbor",
         "language": "he",
         "lemma": "רֵעַ",
         "morph": "HNcmsc/Sp3ms",

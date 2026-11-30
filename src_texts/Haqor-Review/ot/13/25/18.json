@@ -1,6 +1,79 @@
 {
   "book": 13,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "object",
+        "position": 0
+      },
+      {
+        "gloss": "Jerusalem",
+        "position": 1
+      },
+      {
+        "gloss": "and",
+        "position": 2
+      },
+      {
+        "gloss": "the cities of",
+        "position": 3
+      },
+      {
+        "gloss": "Judah",
+        "position": 4
+      },
+      {
+        "gloss": "and",
+        "position": 5
+      },
+      {
+        "gloss": "its kings",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "and its officials",
+        "position": 8
+      },
+      {
+        "gloss": "to make",
+        "position": 9
+      },
+      {
+        "gloss": "them",
+        "position": 10
+      },
+      {
+        "gloss": "a ruin",
+        "position": 11
+      },
+      {
+        "gloss": "a desolation",
+        "position": 12
+      },
+      {
+        "gloss": "a hissing",
+        "position": 13
+      },
+      {
+        "gloss": "and a curse",
+        "position": 14
+      },
+      {
+        "gloss": "as on day",
+        "position": 15
+      },
+      {
+        "gloss": "this",
+        "position": 16
+      }
+    ],
+    "translation": "{([object|0])} [Jerusalem|1] [and|2] [the cities of|3] [Judah|4] [and|5] [its kings|6] {([object|7])} {[and|8]} [its officials|8], [to make|9] [them|10] [a ruin|11], [a desolation|12], [a hissing|13], [and a curse|14], [as|15] {[on|15]} [this|16] [day|15];"
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +115,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -58,7 +131,7 @@
           "existing": "3yr",
           "word": 0
         },
-        "gloss": "city",
+        "gloss": "the cities of",
         "language": "he",
         "lemma": "עִיר",
         "morph": "HNcfpc",
@@ -90,7 +163,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -106,7 +179,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "its kings",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HNcmpc/Sp3fs",
@@ -122,7 +195,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +211,7 @@
           "existing": "crh",
           "word": 0
         },
-        "gloss": "ruler",
+        "gloss": "and its officials",
         "language": "he",
         "lemma": "שַׂר",
         "morph": "HNcmpc/Sp3fs",
@@ -154,7 +227,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "to give: make",
+        "gloss": "to make",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HR/Vqc",
@@ -170,7 +243,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",
@@ -186,7 +259,7 @@
           "existing": "7rb",
           "word": 2
         },
-        "gloss": "desolation",
+        "gloss": "a ruin",
         "language": "he",
         "lemma": "חָרְבָּה",
         "morph": "HR/Ncfsa",
@@ -202,7 +275,7 @@
           "existing": "xmm",
           "word": 2
         },
-        "gloss": "horror: destroyed",
+        "gloss": "a desolation",
         "language": "he",
         "lemma": "שַׁמָּה",
         "morph": "HR/Ncfsa",
@@ -218,7 +291,7 @@
           "existing": "xrq",
           "word": 2
         },
-        "gloss": "hissing",
+        "gloss": "a hissing",
         "language": "he",
         "lemma": "שְׁרֵקָה",
         "morph": "HR/Ncfsa",
@@ -234,7 +307,7 @@
           "existing": "qll",
           "word": 1
         },
-        "gloss": "curse",
+        "gloss": "and a curse",
         "language": "he",
         "lemma": "קְלָלָה",
         "morph": "HC/R/Ncfsa",
@@ -250,7 +323,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "day: today",
+        "gloss": "as on day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HRd/Ncmsa",

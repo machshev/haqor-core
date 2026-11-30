@@ -1,6 +1,103 @@
 {
   "book": 13,
   "chapter": 51,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The word",
+        "position": 0
+      },
+      {
+        "gloss": "that",
+        "position": 1
+      },
+      {
+        "gloss": "commanded",
+        "position": 2
+      },
+      {
+        "gloss": "Jeremiah",
+        "position": 3
+      },
+      {
+        "gloss": "the prophet",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "Seraiah",
+        "position": 6
+      },
+      {
+        "gloss": "son of",
+        "position": 7
+      },
+      {
+        "gloss": "Neriah",
+        "position": 8
+      },
+      {
+        "gloss": "son of",
+        "position": 9
+      },
+      {
+        "gloss": "Mahseiah",
+        "position": 10
+      },
+      {
+        "gloss": "when he went",
+        "position": 11
+      },
+      {
+        "gloss": "with",
+        "position": 12
+      },
+      {
+        "gloss": "Zedekiah",
+        "position": 13
+      },
+      {
+        "gloss": "king of",
+        "position": 14
+      },
+      {
+        "gloss": "Judah",
+        "position": 15
+      },
+      {
+        "gloss": "to Babylon",
+        "position": 16
+      },
+      {
+        "gloss": "in the year",
+        "position": 17
+      },
+      {
+        "gloss": "fourth",
+        "position": 18
+      },
+      {
+        "gloss": "of his reign",
+        "position": 19
+      },
+      {
+        "gloss": "Now Seraiah",
+        "position": 20
+      },
+      {
+        "gloss": "was the officer of",
+        "position": 21
+      },
+      {
+        "gloss": "the resting place",
+        "position": 22
+      }
+    ],
+    "translation": "[The word|0] [that|1] [Jeremiah|3] [the prophet|4] [commanded|2] {([object|5])} [Seraiah|6] [son of|7] [Neriah|8], [son of|9] [Mahseiah|10], [when he went|11] [with|12] [Zedekiah|13] [king of|14] [Judah|15] {[to|16]} [Babylon|16] [in the|17] [fourth|18] [year|17] [of his reign|19]. [Now Seraiah|20] [was the officer of|21] [the resting place|22]."
+  },
   "source": "ot",
   "verse": 59,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "word",
+        "gloss": "The word",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HTd/Ncmsa",
@@ -26,7 +123,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -42,7 +139,7 @@
           "existing": "9wh",
           "word": 0
         },
-        "gloss": "to command",
+        "gloss": "commanded",
         "language": "he",
         "lemma": "צִוָּה",
         "morph": "HVpp3ms",
@@ -74,7 +171,7 @@
           "existing": "nb2",
           "word": 0
         },
-        "gloss": "prophet",
+        "gloss": "the prophet",
         "language": "he",
         "lemma": "נָבִיא",
         "morph": "HTd/Ncmsa",
@@ -90,7 +187,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +219,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: child",
+        "gloss": "son of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -154,7 +251,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: child",
+        "gloss": "son of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -170,7 +267,7 @@
           "existing": "ma7eseeyaah",
           "word": 0
         },
-        "gloss": "Maaseiah",
+        "gloss": "Mahseiah",
         "language": "he",
         "lemma": "מַחְסֵיָה",
         "morph": "HNp",
@@ -186,7 +283,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "to go: went",
+        "gloss": "when he went",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HR/Vqc/Sp3ms",
@@ -234,7 +331,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "king of",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HNcmsc",
@@ -266,7 +363,7 @@
           "existing": "bbaabael",
           "word": 0
         },
-        "gloss": "Babel",
+        "gloss": "to Babylon",
         "language": "he",
         "lemma": "בָּבֶל",
         "morph": "HNp",
@@ -283,7 +380,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "year",
+        "gloss": "in the year",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HR/Ncfsc",
@@ -315,7 +412,7 @@
           "existing": "mlk",
           "word": 1
         },
-        "gloss": "to reign",
+        "gloss": "of his reign",
         "language": "he",
         "lemma": "מָלַךְ",
         "morph": "HR/Vqc/Sp3ms",
@@ -331,7 +428,7 @@
           "existing": "ceraayaahww",
           "word": 0
         },
-        "gloss": "Seraiah",
+        "gloss": "Now Seraiah",
         "language": "he",
         "lemma": "שְׂרָיָהוּ",
         "morph": "HC/Np",
@@ -347,7 +444,7 @@
           "existing": "crh",
           "word": 0
         },
-        "gloss": "ruler",
+        "gloss": "was the officer of",
         "language": "he",
         "lemma": "שַׂר",
         "morph": "HNcmsc",
@@ -363,7 +460,7 @@
           "existing": "nw7",
           "word": 1
         },
-        "gloss": "resting",
+        "gloss": "the resting place",
         "language": "he",
         "lemma": "מְנוּחָה",
         "morph": "HNcbsa",

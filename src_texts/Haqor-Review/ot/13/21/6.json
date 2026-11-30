@@ -1,6 +1,59 @@
 {
   "book": 13,
   "chapter": 21,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I will strike",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the dwellers of",
+        "position": 2
+      },
+      {
+        "gloss": "city",
+        "position": 3
+      },
+      {
+        "gloss": "this",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "both man",
+        "position": 6
+      },
+      {
+        "gloss": "and",
+        "position": 7
+      },
+      {
+        "gloss": "beast",
+        "position": 8
+      },
+      {
+        "gloss": "by a plague",
+        "position": 9
+      },
+      {
+        "gloss": "great",
+        "position": 10
+      },
+      {
+        "gloss": "They will die",
+        "position": 11
+      }
+    ],
+    "translation": "[And I will strike|0] {([object|1])} [the dwellers of|2] [this|4] [city|3], {([object|5])} [both man|6] [and|7] [beast|8]. [They will die|11] [by a|9] [great|10] [plague|9]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "to smite",
+        "gloss": "And I will strike",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HC/Vhq1cs",
@@ -26,7 +79,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +95,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "to dwell",
+        "gloss": "the dwellers of",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HVqrmpc",
@@ -90,7 +143,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -106,7 +159,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "man",
+        "gloss": "both man",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HTd/Ncmsa",
@@ -122,7 +175,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -138,7 +191,7 @@
           "existing": "bhm",
           "word": 0
         },
-        "gloss": "animal",
+        "gloss": "beast",
         "language": "he",
         "lemma": "בְּהֵמָה",
         "morph": "HTd/Ncfsa",
@@ -154,7 +207,7 @@
           "existing": "dbr",
           "word": 3
         },
-        "gloss": "pestilence",
+        "gloss": "by a plague",
         "language": "he",
         "lemma": "דֶּבֶר",
         "morph": "HR/Ncmsa",
@@ -170,7 +223,7 @@
           "existing": "gdl",
           "word": 0
         },
-        "gloss": "great: large",
+        "gloss": "great",
         "language": "he",
         "lemma": "גָּדוֹל",
         "morph": "HAamsa",
@@ -186,7 +239,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "to die",
+        "gloss": "They will die",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HVqi3mp",
