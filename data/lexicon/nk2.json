@@ -3,7 +3,7 @@
   "root": "נכא",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "gloss": "aromatic gum, spice",
   "summary": "An aromatic commodity carried to Egypt. It appears among the caravan’s goods and the gifts Jacob sends with his sons.",
   "words": [
@@ -31,6 +31,33 @@
       ],
       "bdb": [
         "n.di.ad"
+      ]
+    },
+    {
+      "lemma": "נָכָא",
+      "pos": "verb",
+      "gloss": "be scourged",
+      "bdb": [
+        "n.di.aa"
+      ],
+      "stems": [
+        {
+          "stem": "niphal",
+          "gloss": "be scourged",
+          "senses": [
+            {
+              "id": "be-scourged",
+              "gloss": "be scourged",
+              "definition": "To be beaten and driven away. Job describes people forced from the land.",
+              "evidence": [
+                {
+                  "ref": "Job.30.8",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
       ]
     }
   ],

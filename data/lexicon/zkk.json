@@ -3,7 +3,7 @@
   "root": "זככ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "gloss": "pure",
   "summary": "Free of admixture or impurity, as required of the oil for the lamp and the sacred incense.",
   "words": [
@@ -27,6 +27,76 @@
             {
               "ref": "Exo.30.34",
               "role": "example"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "זָכַךְ",
+      "pos": "verb",
+      "gloss": "be clear, cleanse",
+      "bdb": [
+        "g.bg.aa"
+      ],
+      "stems": [
+        {
+          "stem": "hiphil",
+          "gloss": "cleanse",
+          "senses": [
+            {
+              "id": "cleanse",
+              "gloss": "cleanse",
+              "definition": "Job imagines washing with snow and making his hands clean with lye.",
+              "evidence": [
+                {
+                  "ref": "Job.9.30",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "qal",
+          "gloss": "be clear",
+          "senses": [
+            {
+              "id": "be-clear",
+              "gloss": "be clear",
+              "definition": "The sky clears when wind has swept through it.",
+              "evidence": [
+                {
+                  "ref": "Job.15.15",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Job.25.5",
+                  "role": "example"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "זְכוּכִית",
+      "pos": "noun",
+      "gloss": "glass, crystal",
+      "bdb": [
+        "g.bg.ac"
+      ],
+      "gender": "f",
+      "senses": [
+        {
+          "id": "glass-crystal",
+          "gloss": "glass, crystal",
+          "definition": "A valuable transparent material set beside gold among the things that cannot equal wisdom.",
+          "evidence": [
+            {
+              "ref": "Job.28.17",
+              "role": "defining"
             }
           ]
         }

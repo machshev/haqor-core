@@ -3,7 +3,7 @@
   "root": "עופ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-21",
+  "updated": "2026-11-30",
   "tags": [
     "movement",
     "birds",
@@ -205,6 +205,49 @@
       "gender": "m",
       "cognate_ids": [
         "uga-eyelid"
+      ]
+    },
+    {
+      "lemma": "עֵיפָה",
+      "pos": "noun",
+      "gloss": "obscurity",
+      "bdb": [
+        "p.bl.ab"
+      ],
+      "gender": "f",
+      "senses": [
+        {
+          "id": "obscurity",
+          "gloss": "obscurity",
+          "definition": "Job describes the land of death as so dark that even its light resembles gloom.",
+          "evidence": [
+            {
+              "ref": "Job.10.22",
+              "role": "defining"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "תְּעֻפָה",
+      "pos": "noun",
+      "gloss": "darkness",
+      "bdb": [
+        "p.bl.af"
+      ],
+      "senses": [
+        {
+          "id": "darkness",
+          "gloss": "darkness",
+          "definition": "In Zophar’s promise, the darkest time will become as bright as morning. The form can also be read verbally, “though you grow dark.”",
+          "evidence": [
+            {
+              "ref": "Job.11.17",
+              "role": "defining"
+            }
+          ]
+        }
       ]
     }
   ],
