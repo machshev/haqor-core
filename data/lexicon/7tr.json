@@ -4,8 +4,8 @@
   "status": "draft",
   "created": "2026-11-29",
   "updated": "2026-11-30",
-  "gloss": "break-in",
-  "summary": "A breach made by a thief to gain entry. The law describes the thief being struck in the course of entry.",
+  "gloss": "dig through, row hard",
+  "summary": "A thief digs through a house to gain entry. At sea the same verb describes the sailors rowing hard to reach land.",
   "words": [
     {
       "lemma": "מַחְתֶּרֶת",
@@ -32,14 +32,14 @@
     {
       "lemma": "חָתַר",
       "pos": "verb",
-      "gloss": "dig through",
+      "gloss": "dig through, row hard",
       "bdb": [
         "h.he.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "dig through",
+          "gloss": "dig through, row hard",
           "senses": [
             {
               "id": "dig-through",
@@ -48,6 +48,17 @@
               "evidence": [
                 {
                   "ref": "Job.24.16",
+                  "role": "defining"
+                }
+              ]
+            },
+            {
+              "id": "row-hard",
+              "gloss": "row hard",
+              "definition": "To drive a boat forward by rowing. The sailors strain to bring the ship back to dry land as the sea rises against them.",
+              "evidence": [
+                {
+                  "ref": "Jon.1.13",
                   "role": "defining"
                 }
               ]
