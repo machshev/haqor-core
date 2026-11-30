@@ -1930,6 +1930,24 @@ mod tests {
             ),
             0
         );
+        // Solomon's officials and officers (1 Kings 4), the wise men he
+        // surpassed (4:31) and Agur (Proverbs 30:1) are described by hand;
+        // the mother TIPNR inferred for his daughters is gone.
+        assert_eq!(
+            count(
+                "SELECT count(*) FROM name_entity e WHERE kind <> 'place' \
+                 AND description LIKE '%living at the time of United Monarchy%' \
+                 AND EXISTS (SELECT 1 FROM word_name w WHERE w.entity_id = e.entity_id \
+                   AND (w.ref >> 8 = (10 << 8) + 4 \
+                     OR w.ref BETWEEN (10 << 16) + (5 << 8) + 9 AND (10 << 16) + (5 << 8) + 14 \
+                     OR w.ref = (28 << 16) + (30 << 8) + 1))"
+            ),
+            0
+        );
+        assert_eq!(
+            count("SELECT count(*) FROM name_entity WHERE name = 'a wife of Solomon'"),
+            0
+        );
         // Jeshua the son of Jozadak (Ezra 10:18) is the high priest of the
         // return, not the head of the ninth course under David.
         let jeshua = links("Jeshua", "Head of the ninth of the twenty-four courses%");

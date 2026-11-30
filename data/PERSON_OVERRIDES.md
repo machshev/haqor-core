@@ -541,3 +541,16 @@ among the people (Ezra 10:21, 31); Zechariah the son of Meshelemiah keeps
 the Zechariah of the singers and the priest of the trumpets (1 Chronicles
 15:18, 24); and Jehiel the Gershonite keeps Jahath the son of Libni (6:20,
 43) as a name he perhaps bore.
+
+Solomon's officials and his twelve officers over Israel (1 Kings 4), the
+wise men he surpassed (4:31), Agur the son of Jakeh (Proverbs 30:1), and
+the name some read in Song of Songs 6:12.
+
+- **Solomon's daughters** Taphath and Basemath had a mother TIPNR inferred;
+  the text names their father alone (1 Kings 4:11, 15). She is dropped.
+- **Fathers of Solomon's officers** taken for other men of the name are
+  marked uncertain on both sides (see above): Geber son of Uri as the father
+  of Ben-geber (4:13, 19), and Mahol as the father of Ethan the Ezrahite,
+  where "the sons of Mahol" are Heman, Calcol and Darda (4:31).
+- **Azariah "the son of Zadok"** (4:2) keeps Azariah the son of Ahimaaz,
+  Zadok's son (1 Chronicles 6:9), as TIPNR has him.

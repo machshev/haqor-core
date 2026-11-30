@@ -45,7 +45,8 @@
     { "key": "father-of-mamre@Gen.14.13", "name": "father of Mamre", "note": "A father TIPNR inferred for Mamre, Eshcol and Aner. Genesis 14:13 calls them brothers and names no father." },
     { "key": "husband-of-zeruiah@1Sa.26.6", "name": "husband of Zeruiah", "note": "A husband TIPNR inferred for Zeruiah, as father of Joab, Abishai and Asahel. The text names their mother alone; of their father it says only that Asahel was buried in his tomb at Bethlehem (2 Samuel 2:32)." },
     { "key": "son-of-jashen@2Sa.23.32", "name": "son of Jashen", "note": "A son TIPNR made from \"the sons of Jashen\" (2 Samuel 23:32; \"the sons of Hashem the Gizonite\", 1 Chronicles 11:34). The text names none of them, unless it is Jonathan, who follows." },
-    { "key": "father-of-nathan@1Ch.11.38", "name": "father of Nathan", "note": "A father TIPNR inferred to make Joel and Nathan brothers. 1 Chronicles 11:38 calls Joel \"the brother of Nathan\", and that link is kept; no father is named." }
+    { "key": "father-of-nathan@1Ch.11.38", "name": "father of Nathan", "note": "A father TIPNR inferred to make Joel and Nathan brothers. 1 Chronicles 11:38 calls Joel \"the brother of Nathan\", and that link is kept; no father is named." },
+    { "key": "a-wife-of-solomon@1Ki.4.11", "name": "a wife of Solomon", "note": "A wife TIPNR inferred for Solomon, as mother of Taphath and Basemath. The text names their father alone (1 Kings 4:11, 15)." }
   ],
   "people": [
     {
@@ -1078,7 +1079,8 @@
         "He loved many foreign women, seven hundred wives and three hundred concubines, and when he was old they turned his heart after other gods; so the kingdom was to be torn from his son, all but one tribe (1 Kings 11:1-13).",
         "Husband of Pharaoh's daughter (1 Kings 3:1) and of Naamah the Ammonitess, the mother of Rehoboam (1 Kings 14:21). His daughters Taphath and Basemath married two of his officers (1 Kings 4:11, 15).",
         "Proverbs and the Song of Songs bear his name, and Psalms 72 and 127 (Proverbs 1:1; Song of Songs 1:1). \"Something greater than Solomon is here\" (Matthew 12:42)."
-      ]
+      ],
+      "unlink": [["partner", "a-wife-of-solomon@1Ki.4.11"]]
     },
     {
       "key": "yehwoxww3a@Exo.17.9",
@@ -2105,8 +2107,8 @@
     { "key": "jerusalem-wives@2Sa.5.13", "name": "Jerusalem wives", "note": "The wives David took in Jerusalem (2 Samuel 5:13), whom TIPNR classes as one woman.", "category": "Group", "description": "The wives and concubines David took in Jerusalem, mothers of his sons born there", "unlink": [["child", "yereemwot@2Ch.11.18"]] },
     { "key": "ttaamaar@2Sa.14.27", "name": "Tamar", "note": "TIPNR made her the wife of Uriel of Gibeah and mother of Rehoboam's wife Maacah, to join 'Maacah the daughter of Absalom' (2 Chronicles 11:20) with 'Micaiah the daughter of Uriel' (13:2). No verse says so; both links are marked uncertain.", "description": "Absalom's only daughter, a woman fair to look on", "unlink": [["partner", "2wwriy2eel@2Ch.13.2"], ["child", "ma3eakaah@1Ki.15.2"]], "link": [["partner", "2wwriy2eel@2Ch.13.2", "?"], ["child", "ma3eakaah@1Ki.15.2", "?"]] },
     { "key": "2wwriy2eel@2Ch.13.2", "name": "Uriel", "description": "Man of Gibeah; father of Micaiah (Maacah), the mother of King Abijah", "unlink": [["partner", "ttaamaar@2Sa.14.27"]], "link": [["partner", "ttaamaar@2Sa.14.27", "?"]] },
-    { "key": "6aapat@1Ki.4.11", "name": "Taphath", "description": "Daughter of Solomon; wife of Ben-abinadab, his officer over Naphoth-dor" },
-    { "key": "bbaacemat@1Ki.4.15", "name": "Basemath", "description": "Daughter of Solomon; wife of Ahimaaz, his officer in Naphtali" },
+    { "key": "6aapat@1Ki.4.11", "name": "Taphath", "description": "Daughter of Solomon; wife of Ben-abinadab, his officer over Naphoth-dor", "unlink": [["mother", "a-wife-of-solomon@1Ki.4.11"]] },
+    { "key": "bbaacemat@1Ki.4.15", "name": "Basemath", "description": "Daughter of Solomon; wife of Ahimaaz, his officer in Naphtali", "unlink": [["mother", "a-wife-of-solomon@1Ki.4.11"]] },
     { "key": "daughter-of-pharaoh@1Ki.3.1", "name": "daughter of Pharaoh", "note": "TIPNR gave her Tahpenes for a mother. Tahpenes is the queen of the Pharaoh who sheltered Hadad the Edomite (1 Kings 11:19-20); nothing says she was the mother of Solomon's wife.", "description": "Daughter of Pharaoh king of Egypt; wife of Solomon, who built her a house", "unlink": [["mother", "tta7eppeneeys@1Ki.11.19"]] },
     {
       "key": "tta7eppeneeys@1Ki.11.19",
@@ -9494,6 +9496,315 @@
       "description": "Head of the twenty-fourth of the twenty-four courses of the priests under David",
       "summary": [
         "When David divided the sons of Aaron by lot into twenty-four courses, with Zadok of Eleazar and Ahimelech of Ithamar, the twenty-fourth lot fell to Maaziah (1 Chronicles 24:18; 24:1-6, 19)."
+      ]
+    },
+    {
+      "key": "3eazareyaahww@1Ki.4.2",
+      "name": "Azariah",
+      "description": "\"The son of Zadok\", the priest, first of Solomon's officials",
+      "summary": [
+        "\"Azariah the son of Zadok, the priest\", first of the officials of King Solomon (1 Kings 4:2).",
+        "In the line of the priests he is the son of Ahimaaz, Zadok's son, and the father of Johanan (1 Chronicles 6:8-9); TIPNR takes \"son of Zadok\" to mean grandson, and keeps one record for the two."
+      ]
+    },
+    {
+      "key": "2eaeliy7oraep@1Ki.4.3",
+      "name": "Elihoreph",
+      "description": "Son of Shisha, one of Solomon's secretaries",
+      "summary": [
+        "Elihoreph and Ahijah, the sons of Shisha, were secretaries under Solomon (1 Kings 4:3). TIPNR takes Shisha to be Seraiah, David's secretary (2 Samuel 8:17); the text does not say so."
+      ],
+      "links": [
+        ["father", "ceraayaahww@2Sa.8.17", "?"],
+        ["sibling", "2ea7iyyaahww@1Ki.4.3", ""]
+      ]
+    },
+    {
+      "key": "2ea7iyyaahww@1Ki.4.3",
+      "name": "Ahijah",
+      "description": "Son of Shisha, one of Solomon's secretaries",
+      "summary": [
+        "Elihoreph and Ahijah, the sons of Shisha, were secretaries under Solomon (1 Kings 4:3). TIPNR takes Shisha to be Seraiah, David's secretary (2 Samuel 8:17); the text does not say so."
+      ],
+      "links": [
+        ["father", "ceraayaahww@2Sa.8.17", "?"],
+        ["sibling", "2eaeliy7oraep@1Ki.4.3", ""]
+      ]
+    },
+    {
+      "key": "2ea7iyxaar@1Ki.4.6",
+      "name": "Ahishar",
+      "description": "Over Solomon's household",
+      "summary": [
+        "\"Ahishar was over the household\" of King Solomon (1 Kings 4:6)."
+      ]
+    },
+    {
+      "key": "3abeddaa2@1Ki.4.6",
+      "name": "Abda",
+      "description": "Father of Adoniram, over the forced labour",
+      "summary": [
+        "Father of Adoniram, who was over the forced labour under Solomon (1 Kings 4:6)."
+      ]
+    },
+    {
+      "key": "bbaen--7wwr@1Ki.4.8a",
+      "name": "Ben-hur",
+      "description": "Solomon's officer over the hill country of Ephraim",
+      "summary": [
+        "First of the twelve officers over all Israel who provided food for the king and his household, each for a month of the year: \"Ben-hur, in the hill country of Ephraim\" (1 Kings 4:7-8). The text names him only as the son of Hur."
+      ]
+    },
+    {
+      "key": "bbaen--7wwr@1Ki.4.8b",
+      "name": "Hur",
+      "description": "Father of Ben-hur, Solomon's officer in Ephraim",
+      "summary": [
+        "Named only in his son's name, Ben-hur, Solomon's officer in the hill country of Ephraim (1 Kings 4:8)."
+      ]
+    },
+    {
+      "key": "bbaen--ddaeqaer@1Ki.4.9",
+      "name": "Ben-deker",
+      "description": "Solomon's officer in Makaz, Shaalbim and Beth-shemesh",
+      "summary": [
+        "One of Solomon's twelve officers: \"Ben-deker, in Makaz, Shaalbim, Beth-shemesh and Elon-beth-hanan\" (1 Kings 4:9)."
+      ]
+    },
+    {
+      "key": "ddaeqaer@1Ki.4.9",
+      "name": "Deker",
+      "description": "Father of Ben-deker, Solomon's officer",
+      "summary": [
+        "Named only in his son's name, Ben-deker, Solomon's officer in Makaz and Beth-shemesh (1 Kings 4:9)."
+      ]
+    },
+    {
+      "key": "bbaen--7aesaed@1Ki.4.10",
+      "name": "Ben-hesed",
+      "description": "Solomon's officer in Arubboth, Socoh and the land of Hepher",
+      "summary": [
+        "One of Solomon's twelve officers: \"Ben-hesed, in Arubboth; to him belonged Socoh and all the land of Hepher\" (1 Kings 4:10)."
+      ]
+    },
+    {
+      "key": "7aesaed@1Ki.4.10",
+      "name": "Hesed",
+      "description": "Father of Ben-hesed, Solomon's officer",
+      "summary": [
+        "Named only in his son's name, Ben-hesed, Solomon's officer in Arubboth (1 Kings 4:10)."
+      ]
+    },
+    {
+      "key": "bbaen--2eabiynaadaab@1Ki.4.11",
+      "name": "Ben-abinadab",
+      "description": "Solomon's officer over Naphoth-dor, husband of Taphath, Solomon's daughter",
+      "summary": [
+        "One of Solomon's twelve officers: \"Ben-abinadab, in all Naphoth-dor; he had Taphath the daughter of Solomon as his wife\" (1 Kings 4:11)."
+      ]
+    },
+    {
+      "key": "2eabiynaadaab@1Ki.4.11",
+      "name": "Abinadab",
+      "description": "Father of Ben-abinadab, Solomon's officer over Naphoth-dor",
+      "summary": [
+        "Named only in his son's name, Ben-abinadab, Solomon's officer over Naphoth-dor and his son-in-law (1 Kings 4:11). The text does not say whether he is Abinadab the son of Jesse."
+      ]
+    },
+    {
+      "key": "bba3eanaa2@1Ki.4.12",
+      "name": "Baana",
+      "description": "Son of Ahilud, Solomon's officer over Taanach, Megiddo and Beth-shean",
+      "summary": [
+        "One of Solomon's twelve officers: \"Baana the son of Ahilud, in Taanach, Megiddo, and all Beth-shean\", from Beth-shean to Abel-meholah (1 Kings 4:12). TIPNR takes his father to be Ahilud the father of Jehoshaphat the recorder (4:3); the text does not say so."
+      ],
+      "links": [
+        ["father", "2ea7iylwwd@2Sa.8.16", "?"],
+        ["sibling", "yehwoxaapaa6@2Sa.8.16", "?"]
+      ]
+    },
+    {
+      "key": "bbaen--ggaebaer@1Ki.4.13",
+      "name": "Ben-Geber",
+      "description": "Solomon's officer in Ramoth-gilead, over the villages of Jair and Argob",
+      "summary": [
+        "One of Solomon's twelve officers: \"Ben-geber, in Ramoth-gilead\"; his were the villages of Jair son of Manasseh in Gilead, and the region of Argob in Bashan, sixty great cities with walls and bronze bars (1 Kings 4:13).",
+        "TIPNR takes his father to be Geber son of Uri, the officer in the land of Gilead (4:19); the text does not say so."
+      ],
+      "links": [
+        ["father", "ggaebaer@1Ki.4.19", "?"]
+      ]
+    },
+    {
+      "key": "2ea7iynaadaab@1Ki.4.14",
+      "name": "Ahinadab",
+      "description": "Son of Iddo, Solomon's officer in Mahanaim",
+      "summary": [
+        "One of Solomon's twelve officers: \"Ahinadab the son of Iddo, in Mahanaim\" (1 Kings 4:14)."
+      ]
+    },
+    {
+      "key": "3iddwo@1Ki.4.14",
+      "name": "Iddo",
+      "description": "Father of Ahinadab, Solomon's officer in Mahanaim",
+      "summary": [
+        "Father of Ahinadab, Solomon's officer in Mahanaim (1 Kings 4:14)."
+      ]
+    },
+    {
+      "key": "2ea7iyma3a9@1Ki.4.15",
+      "name": "Ahimaaz",
+      "description": "Solomon's officer in Naphtali, husband of Basemath, Solomon's daughter",
+      "summary": [
+        "One of Solomon's twelve officers: \"Ahimaaz, in Naphtali; he also had taken Basemath the daughter of Solomon as his wife\" (1 Kings 4:15). The text does not say whether he is Ahimaaz the son of Zadok."
+      ]
+    },
+    {
+      "key": "bba3eanaa2@1Ki.4.16",
+      "name": "Baana",
+      "description": "Son of Hushai, Solomon's officer in Asher and Bealoth",
+      "summary": [
+        "One of Solomon's twelve officers: \"Baana the son of Hushai, in Asher and Bealoth\" (1 Kings 4:16). TIPNR takes his father to be Hushai the Archite, David's friend; the text does not say so."
+      ],
+      "links": [
+        ["father", "7wwxay@2Sa.15.32", "?"]
+      ]
+    },
+    {
+      "key": "yehwoxaapaa6@1Ki.4.17",
+      "name": "Jehoshaphat",
+      "description": "Son of Paruah, Solomon's officer in Issachar",
+      "summary": [
+        "One of Solomon's twelve officers: \"Jehoshaphat the son of Paruah, in Issachar\" (1 Kings 4:17)."
+      ]
+    },
+    {
+      "key": "ppaarww7a@1Ki.4.17",
+      "name": "Paruah",
+      "description": "Father of Jehoshaphat, Solomon's officer in Issachar",
+      "summary": [
+        "Father of Jehoshaphat, Solomon's officer in Issachar (1 Kings 4:17)."
+      ]
+    },
+    {
+      "key": "2eelaa2@1Ki.4.18",
+      "name": "Ela",
+      "description": "Father of Shimei, Solomon's officer in Benjamin",
+      "summary": [
+        "Father of Shimei, Solomon's officer in Benjamin (1 Kings 4:18). TIPNR takes his son to be the Shimei who was not with Adonijah (1:8); the text does not say so."
+      ],
+      "links": [
+        ["child", "xime3iy@1Ki.1.8", "?"]
+      ]
+    },
+    {
+      "key": "ggaebaer@1Ki.4.19",
+      "name": "Geber",
+      "description": "Son of Uri, Solomon's officer in the land of Gilead",
+      "summary": [
+        "Last of Solomon's officers: \"Geber the son of Uri, in the land of Gilead, the country of Sihon king of the Amorites and of Og king of Bashan; and there was one officer who was in the land\" (1 Kings 4:19). TIPNR takes him to be the father of Ben-geber of Ramoth-gilead (4:13)."
+      ],
+      "links": [
+        ["father", "2wwriy@1Ki.4.19", ""],
+        ["child", "bbaen--ggaebaer@1Ki.4.13", "?"]
+      ]
+    },
+    {
+      "key": "2wwriy@1Ki.4.19",
+      "name": "Uri",
+      "description": "Father of Geber, Solomon's officer in Gilead",
+      "summary": [
+        "Father of Geber, Solomon's officer in the land of Gilead (1 Kings 4:19). He is not Uri the father of Bezalel."
+      ]
+    },
+    {
+      "key": "2eeytaan@1Ki.4.31",
+      "name": "Ethan",
+      "description": "The Ezrahite, a wise man whom Solomon surpassed in wisdom",
+      "summary": [
+        "\"He was wiser than all men, than Ethan the Ezrahite, and Heman, Calcol and Darda, the sons of Mahol\" (1 Kings 4:31). Psalm 89 is headed \"a maskil of Ethan the Ezrahite\".",
+        "Zerah son of Judah had sons Zimri, Ethan, Heman, Calcol and Dara (1 Chronicles 2:6), and \"Ezrahite\" may name his line. TIPNR keeps a record apart for that Ethan."
+      ],
+      "links": [
+        ["father", "maa7wol@1Ki.4.31", "?"],
+        ["sibling", "heeymaan@1Ki.4.31", "?"],
+        ["sibling", "kkalekkol@1Ki.4.31", "?"],
+        ["sibling", "ddaredda3@1Ki.4.31", "?"]
+      ]
+    },
+    {
+      "key": "heeymaan@1Ki.4.31",
+      "name": "Heman",
+      "description": "A wise man whom Solomon surpassed in wisdom",
+      "summary": [
+        "One of the wise men whom Solomon surpassed: Heman, with Calcol and Darda \"the sons of Mahol\" (1 Kings 4:31). Psalm 88 is headed \"a maskil of Heman the Ezrahite\".",
+        "Zerah son of Judah had a son Heman (1 Chronicles 2:6), whom TIPNR keeps apart; nor does the text join him to Heman the singer, Samuel's grandson (6:33)."
+      ]
+    },
+    {
+      "key": "kkalekkol@1Ki.4.31",
+      "name": "Calcol",
+      "description": "A wise man whom Solomon surpassed in wisdom",
+      "summary": [
+        "One of the wise men whom Solomon surpassed, \"the sons of Mahol\" (1 Kings 4:31). A Calcol is also among the sons of Zerah son of Judah (1 Chronicles 2:6); TIPNR keeps one record for the two."
+      ]
+    },
+    {
+      "key": "ddaredda3@1Ki.4.31",
+      "name": "Darda",
+      "description": "A wise man whom Solomon surpassed in wisdom",
+      "summary": [
+        "One of the wise men whom Solomon surpassed, \"the sons of Mahol\" (1 Kings 4:31). Dara is among the sons of Zerah son of Judah (1 Chronicles 2:6)."
+      ]
+    },
+    {
+      "key": "maa7wol@1Ki.4.31",
+      "name": "Mahol",
+      "description": "Father of Heman, Calcol and Darda, wise men of Solomon's day",
+      "summary": [
+        "\"Heman, Calcol and Darda, the sons of Mahol\" (1 Kings 4:31). TIPNR makes him a descendant of Zerah son of Judah, whose sons bear the same names (1 Chronicles 2:6), and makes Ethan his son as well."
+      ],
+      "unlink": [["child", "2eeytaan@1Ki.4.31"]],
+      "link": [["child", "2eeytaan@1Ki.4.31", "?"]]
+    },
+    {
+      "key": "2aagwwr@Pro.30.1",
+      "name": "Agur",
+      "description": "Son of Jakeh, whose words are Proverbs 30",
+      "summary": [
+        "\"The words of Agur the son of Jakeh, the oracle\" (Proverbs 30:1): the sayings of Proverbs 30, beginning \"Surely I am too stupid to be a man\" and asking \"Who has ascended to heaven and come down? ... What is his name, and what is his son's name? Surely you know!\" (30:2-4)."
+      ]
+    },
+    {
+      "key": "yaaqaeh@Pro.30.1",
+      "name": "Jakeh",
+      "description": "Father of Agur, whose words are Proverbs 30",
+      "summary": [
+        "Father of Agur, whose words are Proverbs 30 (Proverbs 30:1)."
+      ]
+    },
+    {
+      "key": "2iytiy2eel@Pro.30.1",
+      "name": "Ithiel",
+      "description": "To whom Agur spoke, as Proverbs 30:1 is read",
+      "summary": [
+        "\"The man declares to Ithiel, to Ithiel and Ucal\" (Proverbs 30:1). The same letters may be read \"I have wearied myself, O God, I have wearied myself, O God, and am consumed\"."
+      ]
+    },
+    {
+      "key": "2ukaal@Pro.30.1",
+      "name": "Ucal",
+      "description": "To whom Agur spoke, as Proverbs 30:1 is read",
+      "summary": [
+        "\"The man declares to Ithiel, to Ithiel and Ucal\" (Proverbs 30:1). The same letters may be read \"... and am consumed\"."
+      ]
+    },
+    {
+      "key": "3ammiy-naadiyb@Sng.6.12",
+      "name": "Amminadib",
+      "description": "A name some read in Song of Songs 6:12, \"the chariots of Amminadib\"",
+      "summary": [
+        "\"Before I knew it, my soul set me among the chariots of my noble people\" (Song of Songs 6:12). The words ammi nadib, \"my noble people\", are read by some translations as a name, \"the chariots of Amminadib\"."
       ]
     }
   ]
