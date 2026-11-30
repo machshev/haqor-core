@@ -2018,6 +2018,19 @@ mod tests {
             ),
             0
         );
+        // And in Nehemiah, chapter by chapter.
+        for chapter in 1..=7 {
+            assert_eq!(
+                count(&format!(
+                    "SELECT count(*) FROM name_entity e WHERE kind <> 'place' \
+                     AND description LIKE '%living at the time%' \
+                     AND EXISTS (SELECT 1 FROM word_name w WHERE w.entity_id = e.entity_id \
+                       AND w.ref >> 8 = (37 << 8) + {chapter})"
+                )),
+                0,
+                "Nehemiah {chapter}"
+            );
+        }
         // The wife TIPNR inferred for Hezron is gone; the sons of Jahdai are
         // not said to be Caleb's.
         assert_eq!(

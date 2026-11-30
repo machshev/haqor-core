@@ -727,3 +727,14 @@ Those who had married foreign wives (Ezra 10): Shecaniah who first confessed
 it, Jehohanan to whose chamber Ezra withdrew, the four who stood against the
 putting away, and the priests, Levites, singers, gatekeepers and men of
 Israel named in the list. With them every record named in Ezra is described.
+
+Nehemiah and the builders of the wall (Nehemiah 1-7): Nehemiah, his brother
+Hanani and father Hacaliah, Asaph the keeper of the king's forest, Eliashib
+the high priest and those who repaired the wall and its gates, Shemaiah the
+hired prophet and Noadiah the prophetess, Tobiah's kin by marriage, and
+Hananiah the governor of the castle.
+
+Still as TIPNR has them: three records for Eliashib, the high priest who
+built the Sheep Gate (3:1), the son of Joiakim (12:10) and the priest who
+gave Tobiah a chamber (13:4), and two for Henadad, the father of Bavvai and
+of Binnui (3:18, 24).
