@@ -2781,6 +2781,27 @@ mod tests {
     }
 
     #[test]
+    fn alternate_title_spelling_must_belong_to_the_linked_record() -> Result<()> {
+        let key = "another@Gen.25.15";
+        let mut name: NameEntry = serde_json::from_str(NAME)?;
+        name.people = vec![key.into()];
+        let id = name.id.clone();
+        let lexicon = Lexicon {
+            sources: sources(),
+            entries: vec![serde_json::from_str(ENTRY)?],
+            names: vec![name],
+        };
+        let records = HashMap::from([(key.into(), (1, "other".into(), "Title".into()))]);
+        for (entity_id, valid) in [(1, true), (2, false)] {
+            let forms = HashSet::from([(entity_id, id.clone())]);
+            let result =
+                check_lexicon_with_title_forms(&lexicon, &verses(), None, Some(&records), &forms);
+            assert_eq!(result.is_ok(), valid, "{result:?}");
+        }
+        Ok(())
+    }
+
+    #[test]
     fn one_article_per_bearer_and_name() {
         let names = |second: &str| -> Result<LexiconSummary> {
             let lexicon = Lexicon {
