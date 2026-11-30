@@ -177,6 +177,15 @@ verb at `2rk#10` describes a long life in 6:3. Other examples include kindness i
 2:7 (`bsm#3`), diligence in 4:3 (`7p6#1`), grieving someone in 4:30
 (`3q#0`) and covetousness in 5:5 (`3lb#1`).
 
+Philippians has 104 verse reviews. Its 1,418 English spans each select one
+Aramaic word and together cover all 1,326 source positions. The report
+lists 25 occurrences that need 24 lexicon targets. Nineteen need a lexeme
+in an existing article. Four personal names and one common noun need new
+articles. The reviews give the intended article and word index for each.
+The four new personal names use provisional filing roots.
+[Philippians verse reviews](../Haqor-Review/peshitta/50) ·
+[Philippians missing-entry report](../../doc/lexicon/philippians-missing-entries.tsv)
+
 Current coverage: Matthew 1-28, Mark 1-16, Luke 1-24, John 1-21, Acts 1-28, Romans 1-16, 1 Corinthians 1-16, 2 Corinthians 1-13, Galatians 1-6, Ephesians 1-6, Philippians 1-4, Colossians 1-4, 1 Thessalonians 1-5, 2 Thessalonians 1-3, 1 Timothy 1-6, 2 Timothy 1-4, Titus 1-3, Philemon, Hebrews 1-13, James 1-5, 1 Peter 1-5, 2 Peter 1-3, 1 John 1-5, 2 John, 3 John, Jude, and Revelation 1-22
 (7,958 of 7,958 Peshitta verses; 0 remain). All Peshitta verses are translated and linked.
 All Peshitta verses use the reviewed, linked source; none requires the
@@ -7642,6 +7651,29 @@ Source checks for Ephesians 6:
 
 </details>
 
+Philippians chapter review notes
+
+- In 1:7 and 1:16 the two words for a spoken defense have separate
+  selections. In 1:23 “better” translates a feminine participle of
+  פקח. The report reserves a slot for the verb alongside the adjective
+  already at `pq7#3`.
+- In 2:4 “alone” makes explicit the contrast with “also” in the next
+  clause. In 2:17 the passive verb means “am poured out as a drink
+  offering.” In 2:28 “I eagerly sent him” retains the completed action.
+- In 3:11 “from among the dead” links “from” and “among” separately.
+  In 3:12 both instances of “by now” give each Aramaic word its own
+  selection. The noun at `qr2#9` means “call” in 3:14, and the one at
+  `pl7#7` means “service” in 3:20.
+- In 4:3 “partner in the yoke” represents the two words in the address.
+  In 4:10 the passive participle at `spq#3` expresses having an
+  opportunity. In 4:13 “have strength” has a separate selection for
+  the strength noun. In 4:21–22 “ask after” and “welfare” distinguish
+  the two words of each greeting. The noun at `7x7#4` means “need”
+  in both 2:25 and 4:16.
+
+<details>
+<summary>Earlier Philippians translation notes, before the single-word alignment review</summary>
+
 Source checks for Philippians 1:
 
 - Verses 1–2 separate both names, servants, Jesus Messiah, all holy
@@ -7907,6 +7939,8 @@ Source checks for Philippians 4:
   "you." The household suffix anticipates Caesar, and the grace suffix
   anticipates our Lord; neither adds another "his." The grace is with
   all of the recipients, and both closing Amen forms remain singly linked.
+
+</details>
 
 Source checks for Colossians 1:
 
