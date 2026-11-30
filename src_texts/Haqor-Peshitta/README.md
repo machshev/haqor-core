@@ -86,6 +86,20 @@ describes the day of the Lord as fearsome. In 27:29 the sailors
 themselves feel afraid. The lot in `ps#1` also means an allotted
 share in 1:17, 1:25 and 8:21.
 
+Romans has 433 verse reviews across 16 chapters. Each English span selects
+one Aramaic word. All 5,768 source positions carry the surface form,
+contextual English, root, lexeme, article ID and zero-based word index.
+The missing-entry report lists each proposed target and every position
+that uses it. A name marked `filing key` has a provisional root.
+[Romans verse reviews](../Haqor-Review/peshitta/45) ·
+[Romans missing-entry report](../../doc/lexicon/romans-missing-entries.tsv)
+
+In Romans 2:15 the thoughts “accuse” (Pael כַּוֵנ). SEDRA groups this
+verb with forms meaning “upright” in 2:13, 3:4 and 7:12. The report
+reserves a separate slot for the verb. In 10:4 `sk#0` means “end,” and
+in 11:29 `qr2#9` means “calling.” Both existing lexemes would benefit
+from definitions illustrating those senses.
+
 Current coverage: Matthew 1-28, Mark 1-16, Luke 1-24, John 1-21, Acts 1-28, Romans 1-16, 1 Corinthians 1-16, 2 Corinthians 1-13, Galatians 1-6, Ephesians 1-6, Philippians 1-4, Colossians 1-4, 1 Thessalonians 1-5, 2 Thessalonians 1-3, 1 Timothy 1-6, 2 Timothy 1-4, Titus 1-3, Philemon, Hebrews 1-13, James 1-5, 1 Peter 1-5, 2 Peter 1-3, 1 John 1-5, 2 John, 3 John, Jude, and Revelation 1-22
 (7,958 of 7,958 Peshitta verses; 0 remain). All Peshitta verses are translated and linked.
 All Peshitta verses use the reviewed, linked source; none requires the
@@ -3224,6 +3238,10 @@ Source checks for Acts 28:
 The chapter retains the island's name, the foreigners' kindness, the viper and the change from expecting Paul's death to calling him a god. Publius, his father's fever and bowel pain, the healing, the island's other sick people, honors and provisions remain explicit. The route preserves the three months, Alexandrian ship, sign of the Twins, Syracuse, Rhegium, the south wind, Puteoli, the seven-day stay and Rome, followed by the Appian Forum, Three Taverns, centurion, and soldier guarding Paul.
 
 Paul's account to the Jewish leaders keeps the absence of an accusation worthy of death, his appeal to Caesar, the hope of Israel, the lack of letters or evil reports from Judea and Jerusalem, and the invitation to explain the teaching. The day-long explanation preserves the kingdom of God, Jesus, Moses, the prophets, and the responses of persuasion and refusal. The Isaiah quotation retains the continuous negative purpose concerning seeing, hearing, understanding, returning and forgiveness. The final statement keeps God's redemption being sent to the Gentiles: the source form is plural and its people/nation/Gentiles sense is resolved by the immediate contrast and Murdock context. Paul's two-year rented-house ministry preserves his own expense, reception of visitors, proclamation of God's kingdom, teaching about our Lord Jesus Messiah, openness and lack of hindrance. Quotation boundaries run continuously from Paul's speech in 28:17 through 28:20 and through the nested Isaiah quotation in 28:25-28.
+
+The following Romans chapter notes document the earlier shared-span review.
+The current verse reviews and chapter ledger supersede those alignment
+decisions throughout Romans.
 
 Source checks for Romans 1:
 
