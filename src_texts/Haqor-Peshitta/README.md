@@ -89,14 +89,14 @@ share in 1:17, 1:25 and 8:21.
 Romans has 433 verse reviews across 16 chapters. Each English span selects
 one Aramaic word. All 5,768 source positions carry the surface form,
 contextual English, root, lexeme, article ID and zero-based word index.
-The missing-entry report lists each proposed target and every position
-that uses it. A name marked `filing key` has a provisional root.
+The missing-entry report records the 72 lexemes and 29 name articles added
+for Romans and lists the source positions for each. A name marked `filing key` has a provisional root.
 [Romans verse reviews](../Haqor-Review/peshitta/45) ·
 [Romans missing-entry report](../../doc/lexicon/romans-missing-entries.tsv)
 
 In Romans 2:15 the thoughts “accuse” (Pael כַּוֵנ). SEDRA groups this
 verb with forms meaning “upright” in 2:13, 3:4 and 7:12. The report
-reserves a separate slot for the verb. In 10:4 `sk#0` means “end,” and
+identifies the verb at `kwn#15`. In 10:4 `sk#0` means “end,” and
 in 11:29 `qr2#9` means “calling.” The olive-tree passage in
 11:17–24 uses `63m#5` for grafting. These existing lexemes would benefit
 from definitions illustrating those senses. [Comprehensive Aramaic Lexicon,
