@@ -1,0 +1,171 @@
+{
+  "id": "pxr",
+  "root": "פשר",
+  "status": "draft",
+  "created": "2026-11-30",
+  "updated": "2026-11-30",
+  "gloss": "interpretation",
+  "summary": "The wise person knows the meaning of a matter. Daniel uses the corresponding Aramaic word for the explanation of a dream or a mysterious inscription.",
+  "words": [
+    {
+      "lemma": "פֵּשֶׁר",
+      "pos": "noun",
+      "gloss": "interpretation, meaning",
+      "bdb": [
+        "q.dy.ac"
+      ],
+      "gender": "m",
+      "senses": [
+        {
+          "id": "meaning-of-a-matter",
+          "gloss": "interpretation",
+          "definition": "The explanation that makes a matter intelligible. Qoheleth asks who is wise and who knows the meaning of a matter.",
+          "evidence": [
+            {
+              "ref": "Ecc.8.1",
+              "role": "defining"
+            }
+          ],
+          "kin": [
+            "interpretation-in-daniel"
+          ]
+        }
+      ],
+      "cognate_ids": [
+        "akkadian-interpretation"
+      ]
+    },
+    {
+      "lemma": "פְּשַׁר",
+      "pos": "noun",
+      "gloss": "interpretation",
+      "bdb": [
+        "xq.ah.ab"
+      ],
+      "lang": "arc",
+      "gender": "m",
+      "senses": [
+        {
+          "id": "interpretation-in-daniel",
+          "gloss": "interpretation",
+          "definition": "An explanation of a dream or inscription. The king asks to hear his dream and its interpretation, and later Daniel explains the writing at Belshazzar’s feast.",
+          "evidence": [
+            {
+              "ref": "Dan.2.9",
+              "role": "defining"
+            },
+            {
+              "ref": "Dan.2.30",
+              "role": "example"
+            },
+            {
+              "ref": "Dan.5.15",
+              "role": "example"
+            },
+            {
+              "ref": "Dan.5.26",
+              "role": "example"
+            }
+          ],
+          "kin": [
+            "meaning-of-a-matter"
+          ]
+        }
+      ],
+      "cognate_ids": [
+        "akkadian-interpretation"
+      ]
+    },
+    {
+      "lemma": "פְּשַׁר",
+      "pos": "verb",
+      "gloss": "interpret",
+      "bdb": [
+        "xq.ah.aa"
+      ],
+      "lang": "arc",
+      "stems": [
+        {
+          "stem": "peal",
+          "gloss": "interpret",
+          "senses": [
+            {
+              "id": "explain-writing",
+              "gloss": "interpret",
+              "definition": "To give the meaning of something puzzling. Belshazzar calls on Daniel to read the writing and explain it to him.",
+              "evidence": [
+                {
+                  "ref": "Dan.5.16",
+                  "role": "defining"
+                }
+              ],
+              "kin": [
+                "interpretation-in-daniel"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "pael",
+          "gloss": "interpret dreams",
+          "senses": [
+            {
+              "id": "interpret-dreams",
+              "gloss": "interpret dreams",
+              "definition": "To explain what a dream signifies, one of the abilities for which Daniel is summoned.",
+              "evidence": [
+                {
+                  "ref": "Dan.5.12",
+                  "role": "defining"
+                }
+              ],
+              "kin": [
+                "interpretation-in-daniel"
+              ]
+            }
+          ]
+        }
+      ],
+      "cognate_ids": [
+        "akkadian-interpretation"
+      ]
+    },
+    {
+      "lemma": "פָּשׁוּרָא",
+      "pos": "adjective",
+      "gloss": "lukewarm",
+      "lang": "syc",
+      "summary": "The link between this temperature word and the interpretation words is uncertain.",
+      "senses": [
+        {
+          "id": "lukewarm",
+          "gloss": "lukewarm",
+          "definition": "At a temperature between hot and cold. The message to Laodicea uses the taste of something lukewarm to describe its condition.",
+          "evidence": [
+            {
+              "ref": "Rev.3.16",
+              "role": "defining"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cognates": [
+    {
+      "id": "akkadian-interpretation",
+      "lang": "akk",
+      "form": "pišru",
+      "translit": "pišru",
+      "gloss": "interpretation",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000141010, pišru [interpretation] N"
+        }
+      ]
+    }
+  ],
+  "doctrine": []
+}

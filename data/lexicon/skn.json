@@ -3,9 +3,9 @@
   "root": "סכנ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
-  "gloss": "storage, be accustomed",
-  "summary": "Describes the cities built for Pharaoh to hold supplies. In Balaam’s account the verb describes habitual behavior. Its relation to the storage noun is uncertain.",
+  "updated": "2026-11-30",
+  "gloss": "storage, be accustomed, be endangered",
+  "summary": "Describes the cities built for Pharaoh to hold supplies. In Balaam’s account the verb describes habitual behavior. Its relation to the storage noun is uncertain. The woodcutter in Ecclesiastes faces the danger of injury.",
   "words": [
     {
       "lemma": "מִסְכְּנוֹת",
@@ -48,6 +48,34 @@
               "evidence": [
                 {
                   "ref": "Num.22.30",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "סָכַן",
+      "pos": "verb",
+      "gloss": "be endangered",
+      "bdb": [
+        "o.be.aa"
+      ],
+      "summary": "The link between danger here and the verb of habitual action is uncertain.",
+      "stems": [
+        {
+          "stem": "niphal",
+          "gloss": "be endangered",
+          "senses": [
+            {
+              "id": "be-endangered",
+              "gloss": "be endangered",
+              "definition": "To be exposed to injury. The person splitting wood faces danger just as the person quarrying stones may be hurt by them.",
+              "evidence": [
+                {
+                  "ref": "Ecc.10.9",
                   "role": "defining"
                 }
               ]

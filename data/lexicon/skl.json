@@ -3,9 +3,9 @@
   "root": "סכל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "gloss": "act foolishly",
-  "summary": "To do what someone judges to be foolish. Laban rebukes Jacob for slipping away without letting him bid his family farewell.",
+  "summary": "To do what someone judges to be foolish. Laban rebukes Jacob for slipping away without letting him bid his family farewell. Ecclesiastes sets folly opposite wisdom and calls the person who lacks judgment a fool.",
   "words": [
     {
       "lemma": "סָכַל",
@@ -32,6 +32,122 @@
       ],
       "bdb": [
         "o.bc.aa"
+      ]
+    },
+    {
+      "lemma": "סִכְלוּת",
+      "pos": "noun",
+      "gloss": "folly",
+      "bdb": [
+        "o.bc.ad"
+      ],
+      "gender": "f",
+      "summary": "The spelling שִׂכְלוּת occurs in Ecclesiastes 1:17.",
+      "senses": [
+        {
+          "id": "folly",
+          "gloss": "folly",
+          "definition": "A lack of sound judgment in speech or conduct. Wisdom excels it as light excels darkness, yet a little of it can outweigh wisdom and honor.",
+          "evidence": [
+            {
+              "ref": "Ecc.2.13",
+              "role": "defining"
+            },
+            {
+              "ref": "Ecc.10.1",
+              "role": "example"
+            },
+            {
+              "ref": "Ecc.10.13",
+              "role": "example"
+            },
+            {
+              "ref": "Ecc.1.17",
+              "role": "example"
+            },
+            {
+              "ref": "Ecc.2.3",
+              "role": "example"
+            },
+            {
+              "ref": "Ecc.2.12",
+              "role": "example"
+            },
+            {
+              "ref": "Ecc.7.25",
+              "role": "example"
+            }
+          ],
+          "kin": [
+            "act-foolishly"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "סָכָל",
+      "pos": "noun",
+      "gloss": "fool",
+      "bdb": [
+        "o.bc.ab"
+      ],
+      "gender": "m",
+      "senses": [
+        {
+          "id": "fool",
+          "gloss": "fool",
+          "definition": "Someone who lacks good judgment. Qoheleth wonders whether his successor will be wise or foolish and describes the fool as multiplying words.",
+          "evidence": [
+            {
+              "ref": "Ecc.2.19",
+              "role": "defining"
+            },
+            {
+              "ref": "Ecc.7.17",
+              "role": "example"
+            },
+            {
+              "ref": "Ecc.10.3",
+              "role": "example"
+            },
+            {
+              "ref": "Ecc.10.14",
+              "role": "example"
+            },
+            {
+              "ref": "Jer.4.22",
+              "role": "example"
+            }
+          ],
+          "kin": [
+            "act-foolishly"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "סֶכֶל",
+      "pos": "noun",
+      "gloss": "folly in high office",
+      "bdb": [
+        "o.bc.ac"
+      ],
+      "gender": "m",
+      "senses": [
+        {
+          "id": "folly-in-office",
+          "gloss": "folly",
+          "definition": "Foolishness, personified as someone given high rank. Qoheleth sees folly elevated while the rich sit in low places.",
+          "evidence": [
+            {
+              "ref": "Ecc.10.6",
+              "role": "defining"
+            }
+          ],
+          "kin": [
+            "folly"
+          ]
+        }
       ]
     }
   ],

@@ -3,8 +3,8 @@
   "root": "רתק",
   "status": "draft",
   "created": "2026-11-30",
-  "gloss": "chain",
-  "summary": "A length of linked metal. Solomon stretches gold chains across the front of the inner sanctuary.",
+  "gloss": "chain, be bound, snap",
+  "summary": "Solomon stretches gold chains across the front of the inner sanctuary, and Nahum pictures captives bound in chains. In Ecclesiastes the silver cord gives way as life ends.",
   "words": [
     {
       "lemma": "רַתִּיקָה",
@@ -23,6 +23,51 @@
             {
               "ref": "1Ki.6.21",
               "role": "defining"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "רָתַק",
+      "pos": "verb",
+      "gloss": "be bound, snap",
+      "bdb": [
+        "t.ey.aa"
+      ],
+      "summary": "Ecclesiastes reads יֵרָתֵק for the written ירחק. The broken bowl, jar and wheel suggest what happens to the cord. The connection with binding in chains is uncertain.",
+      "stems": [
+        {
+          "stem": "pual",
+          "gloss": "be bound",
+          "senses": [
+            {
+              "id": "bound-in-chains",
+              "gloss": "be bound",
+              "definition": "To be fastened with chains, as the nobles are when taken captive.",
+              "evidence": [
+                {
+                  "ref": "Nam.3.10",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "niphal",
+          "gloss": "snap, come apart",
+          "senses": [
+            {
+              "id": "cord-comes-apart",
+              "gloss": "snap, come apart",
+              "definition": "The silver cord gives way in a series of images of things breaking as life ends.",
+              "evidence": [
+                {
+                  "ref": "Ecc.12.6",
+                  "role": "defining"
+                }
+              ]
             }
           ]
         }
