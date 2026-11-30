@@ -1,6 +1,43 @@
 {
   "book": 33,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Whoever digs",
+        "position": 0
+      },
+      {
+        "gloss": "a pit",
+        "position": 1
+      },
+      {
+        "gloss": "into it",
+        "position": 2
+      },
+      {
+        "gloss": "may fall",
+        "position": 3
+      },
+      {
+        "gloss": "and whoever breaks through",
+        "position": 4
+      },
+      {
+        "gloss": "a wall",
+        "position": 5
+      },
+      {
+        "gloss": "may be bitten",
+        "position": 6
+      },
+      {
+        "gloss": "by a snake",
+        "position": 7
+      }
+    ],
+    "translation": "[Whoever digs|0] [a pit|1] [may fall|3] [into it|2], [and whoever breaks through|4] [a wall|5] [may be bitten|6] [by a snake|7]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "7pr",
           "word": 0
         },
-        "gloss": "to search",
+        "gloss": "Whoever digs",
         "language": "he",
         "lemma": "חָפַר",
         "morph": "HVqrmsa",
@@ -28,7 +65,7 @@
           },
           "word": 0
         },
-        "gloss": "pit",
+        "gloss": "a pit",
         "language": "he",
         "lemma": "גּוּמָּץ",
         "morph": "HNcmsa",
@@ -44,7 +81,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "him",
+        "gloss": "into it",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3ms",
@@ -60,7 +97,7 @@
           "existing": "npl",
           "word": 0
         },
-        "gloss": "to fall: fall",
+        "gloss": "may fall",
         "language": "he",
         "lemma": "נָפַל",
         "morph": "HVqi3ms",
@@ -76,7 +113,7 @@
           "existing": "pr9",
           "word": 0
         },
-        "gloss": "to break through",
+        "gloss": "and whoever breaks through",
         "language": "he",
         "lemma": "פָּרַץ",
         "morph": "HC/Vqrmsa",
@@ -92,7 +129,7 @@
           "existing": "gdr",
           "word": 0
         },
-        "gloss": "wall",
+        "gloss": "a wall",
         "language": "he",
         "lemma": "גָּדֵר",
         "morph": "HNcmsa",
@@ -108,7 +145,7 @@
           "existing": "nxk",
           "word": 0
         },
-        "gloss": "to bite",
+        "gloss": "may be bitten",
         "language": "he",
         "lemma": "נָשַׁךְ",
         "morph": "HVqi3ms/Sp3ms",
@@ -124,7 +161,7 @@
           "existing": "n7x",
           "word": 1
         },
-        "gloss": "serpent",
+        "gloss": "by a snake",
         "language": "he",
         "lemma": "נָחָשׁ",
         "morph": "HNcmsa",

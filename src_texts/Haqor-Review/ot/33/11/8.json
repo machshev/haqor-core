@@ -1,6 +1,83 @@
 {
   "book": 33,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "if",
+        "position": 1
+      },
+      {
+        "gloss": "years",
+        "position": 2
+      },
+      {
+        "gloss": "many",
+        "position": 3
+      },
+      {
+        "gloss": "lives",
+        "position": 4
+      },
+      {
+        "gloss": "a person",
+        "position": 5
+      },
+      {
+        "gloss": "in them all",
+        "position": 6
+      },
+      {
+        "gloss": "let them rejoice",
+        "position": 7
+      },
+      {
+        "gloss": "But let them remember",
+        "position": 8
+      },
+      {
+        "gloss": "the",
+        "position": 9
+      },
+      {
+        "gloss": "days of",
+        "position": 10
+      },
+      {
+        "gloss": "darkness",
+        "position": 11
+      },
+      {
+        "gloss": "for",
+        "position": 12
+      },
+      {
+        "gloss": "many",
+        "position": 13
+      },
+      {
+        "gloss": "they will be",
+        "position": 14
+      },
+      {
+        "gloss": "Everything",
+        "position": 15
+      },
+      {
+        "gloss": "that is to come",
+        "position": 16
+      },
+      {
+        "gloss": "is vapor",
+        "position": 17
+      }
+    ],
+    "translation": "[For|0] [if|1] [a person|5] [lives|4] [many|3] [years|2], [let them rejoice|7] [in them all|6]. [But let them remember|8] [the|9] [days of|10] [darkness|11], [for|12] [they will be|14] [many|13]. [Everything|15] [that is to come|16] [is vapor|17]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "that if: except",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +103,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if: except",
+        "gloss": "if",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -42,7 +119,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "year",
+        "gloss": "years",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HNcfpa",
@@ -58,7 +135,7 @@
           "existing": "rbh",
           "word": 0
         },
-        "gloss": "to multiply",
+        "gloss": "many",
         "language": "he",
         "lemma": "רָבָה",
         "morph": "HVha",
@@ -74,7 +151,7 @@
           "existing": "7yh",
           "word": 1
         },
-        "gloss": "to live",
+        "gloss": "lives",
         "language": "he",
         "lemma": "חָיָה",
         "morph": "HVqi3ms",
@@ -90,7 +167,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "man",
+        "gloss": "a person",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HTd/Ncmsa",
@@ -106,7 +183,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "in them all",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc/Sp3mp",
@@ -122,7 +199,7 @@
           "existing": "cm7",
           "word": 0
         },
-        "gloss": "to rejoice",
+        "gloss": "let them rejoice",
         "language": "he",
         "lemma": "שָׂמַח",
         "morph": "HVqj3ms",
@@ -138,7 +215,7 @@
           "existing": "zkr",
           "word": 0
         },
-        "gloss": "to remember",
+        "gloss": "But let them remember",
         "language": "he",
         "lemma": "זָכַר",
         "morph": "HC/Vqj3ms",
@@ -154,7 +231,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "the",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -170,7 +247,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "day",
+        "gloss": "days of",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HNcmpc",
@@ -218,7 +295,7 @@
           "existing": "rbh",
           "word": 0
         },
-        "gloss": "to multiply",
+        "gloss": "many",
         "language": "he",
         "lemma": "רָבָה",
         "morph": "HVha",
@@ -234,7 +311,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "to be",
+        "gloss": "they will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3mp",
@@ -250,7 +327,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "Everything",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsa",
@@ -266,7 +343,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "to come (in): come",
+        "gloss": "that is to come",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HTr/Vqp3ms",
@@ -282,7 +359,7 @@
           "existing": "hbl",
           "word": 0
         },
-        "gloss": "vanity",
+        "gloss": "is vapor",
         "language": "he",
         "lemma": "הֶבֶל",
         "morph": "HNcmsa",

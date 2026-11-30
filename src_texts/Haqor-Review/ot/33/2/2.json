@@ -1,6 +1,39 @@
 {
   "book": 33,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "of laughter",
+        "position": 0
+      },
+      {
+        "gloss": "I said",
+        "position": 1
+      },
+      {
+        "gloss": "It is madness",
+        "position": 2
+      },
+      {
+        "gloss": "and of pleasure",
+        "position": 3
+      },
+      {
+        "gloss": "What",
+        "position": 4
+      },
+      {
+        "gloss": "it",
+        "position": 5
+      },
+      {
+        "gloss": "does accomplish",
+        "position": 6
+      }
+    ],
+    "translation": "[I said|1] [of laughter|0], “[It is madness|2],” [and of pleasure|3], “[What|4] [does|6] [it|5] [accomplish|6]?”"
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "c7q",
           "word": 1
         },
-        "gloss": "laughter",
+        "gloss": "of laughter",
         "language": "he",
         "lemma": "שְׂחֹק",
         "morph": "HR/Ncmsa",
@@ -26,7 +59,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "I said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp1cs",
@@ -42,7 +75,7 @@
           "existing": "hll",
           "word": 0
         },
-        "gloss": "to boast: rave madly",
+        "gloss": "It is madness",
         "language": "he",
         "lemma": "הָלַל",
         "morph": "HVMsmsa",
@@ -58,7 +91,7 @@
           "existing": "cm7",
           "word": 1
         },
-        "gloss": "joy",
+        "gloss": "and of pleasure",
         "language": "he",
         "lemma": "שִׂמְחָה",
         "morph": "HC/R/Ncfsa",
@@ -74,7 +107,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "what?",
+        "gloss": "What",
         "language": "he",
         "lemma": "מָה",
         "morph": "HTi",
@@ -90,7 +123,7 @@
           "existing": "zh",
           "word": 1
         },
-        "gloss": "this",
+        "gloss": "it",
         "language": "he",
         "lemma": "זֹה",
         "morph": "HPdxfs",
@@ -106,7 +139,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to make: do",
+        "gloss": "does accomplish",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqrfsa",

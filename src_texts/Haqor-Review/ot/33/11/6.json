@@ -1,6 +1,95 @@
 {
   "book": 33,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In the morning",
+        "position": 0
+      },
+      {
+        "gloss": "sow",
+        "position": 1
+      },
+      {
+        "gloss": "the",
+        "position": 2
+      },
+      {
+        "gloss": "seed you have",
+        "position": 3
+      },
+      {
+        "gloss": "and in the evening",
+        "position": 4
+      },
+      {
+        "gloss": "not",
+        "position": 5
+      },
+      {
+        "gloss": "do let rest",
+        "position": 6
+      },
+      {
+        "gloss": "your hand",
+        "position": 7
+      },
+      {
+        "gloss": "for",
+        "position": 8
+      },
+      {
+        "gloss": "you do not",
+        "position": 9
+      },
+      {
+        "gloss": "know",
+        "position": 10
+      },
+      {
+        "gloss": "which",
+        "position": 11
+      },
+      {
+        "gloss": "one",
+        "position": 12
+      },
+      {
+        "gloss": "will succeed",
+        "position": 13
+      },
+      {
+        "gloss": "this one",
+        "position": 14
+      },
+      {
+        "gloss": "or",
+        "position": 15
+      },
+      {
+        "gloss": "that one",
+        "position": 16
+      },
+      {
+        "gloss": "or whether",
+        "position": 17
+      },
+      {
+        "gloss": "both",
+        "position": 18
+      },
+      {
+        "gloss": "alike",
+        "position": 19
+      },
+      {
+        "gloss": "will do well",
+        "position": 20
+      }
+    ],
+    "translation": "[In the morning|0] [sow|1] [the|2] [seed you have|3], [and in the evening|4] [do|6] [not|5] [let|6] [your hand|7] [rest|6], [for|8] [you do not|9] [know|10] [which|11] [one|12] [will succeed|13], [this one|14] [or|15] [that one|16], [or whether|17] [both|18] [alike|19] [will do well|20]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "bqr",
           "word": 0
         },
-        "gloss": "morning",
+        "gloss": "In the morning",
         "language": "he",
         "lemma": "בֹּקֶר",
         "morph": "HRd/Ncmsa",
@@ -26,7 +115,7 @@
           "existing": "zr3",
           "word": 1
         },
-        "gloss": "to sow",
+        "gloss": "sow",
         "language": "he",
         "lemma": "זָרַע",
         "morph": "HVqv2ms",
@@ -42,7 +131,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "the",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +147,7 @@
           "existing": "zr3",
           "word": 0
         },
-        "gloss": "seed",
+        "gloss": "seed you have",
         "language": "he",
         "lemma": "זֶרַע",
         "morph": "HNcmsc/Sp2ms",
@@ -74,7 +163,7 @@
           "existing": "3rb",
           "word": 0
         },
-        "gloss": "evening",
+        "gloss": "and in the evening",
         "language": "he",
         "lemma": "עֶרֶב",
         "morph": "HC/Rd/Ncmsa",
@@ -106,7 +195,7 @@
           "existing": "nw7",
           "word": 0
         },
-        "gloss": "to rest",
+        "gloss": "do let rest",
         "language": "he",
         "lemma": "נוּחַ",
         "morph": "HVhj2ms",
@@ -122,7 +211,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand",
+        "gloss": "your hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp2ms",
@@ -154,7 +243,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "nothing",
+        "gloss": "you do not",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HTn/Sp2ms",
@@ -170,7 +259,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "to know",
+        "gloss": "know",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVqrmsa",
@@ -186,7 +275,7 @@
           "existing": "2y",
           "word": 2
         },
-        "gloss": "where?",
+        "gloss": "which",
         "language": "he",
         "lemma": "אַי",
         "morph": "HTi",
@@ -202,7 +291,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "one",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HPdxms",
@@ -218,7 +307,7 @@
           "existing": "kxr",
           "word": 2
         },
-        "gloss": "to succeed",
+        "gloss": "will succeed",
         "language": "he",
         "lemma": "כָּשֵׁר",
         "morph": "HVqi3ms",
@@ -234,7 +323,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "this one",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HTi/Pdxms",
@@ -266,7 +355,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "that one",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HPdxms",
@@ -282,7 +371,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "or whether",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC/C",
@@ -298,7 +387,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "two",
+        "gloss": "both",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HAcmdc/Sp3mp",
@@ -314,7 +403,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "one",
+        "gloss": "alike",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HR/Acmsa",
@@ -330,7 +419,7 @@
           "existing": "6wb",
           "word": 0
         },
-        "gloss": "pleasant",
+        "gloss": "will do well",
         "language": "he",
         "lemma": "טוֹב",
         "morph": "HAampa",

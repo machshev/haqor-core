@@ -1,6 +1,83 @@
 {
   "book": 33,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "If",
+        "position": 0
+      },
+      {
+        "gloss": "are full of",
+        "position": 1
+      },
+      {
+        "gloss": "the clouds",
+        "position": 2
+      },
+      {
+        "gloss": "rain",
+        "position": 3
+      },
+      {
+        "gloss": "on",
+        "position": 4
+      },
+      {
+        "gloss": "the earth",
+        "position": 5
+      },
+      {
+        "gloss": "they pour it out",
+        "position": 6
+      },
+      {
+        "gloss": "And whether",
+        "position": 7
+      },
+      {
+        "gloss": "falls",
+        "position": 8
+      },
+      {
+        "gloss": "a tree",
+        "position": 9
+      },
+      {
+        "gloss": "to the south",
+        "position": 10
+      },
+      {
+        "gloss": "or",
+        "position": 11
+      },
+      {
+        "gloss": "to the north",
+        "position": 12
+      },
+      {
+        "gloss": "the place",
+        "position": 13
+      },
+      {
+        "gloss": "where falls",
+        "position": 14
+      },
+      {
+        "gloss": "the tree",
+        "position": 15
+      },
+      {
+        "gloss": "is where",
+        "position": 16
+      },
+      {
+        "gloss": "it stays",
+        "position": 17
+      }
+    ],
+    "translation": "[If|0] [the clouds|2] [are full of|1] [rain|3], [they pour it out|6] [on|4] [the earth|5]. [And whether|7] [a tree|9] [falls|8] [to the south|10] [or|11] [to the north|12], [the place|13] [where|14] [the tree|15] [falls|14] [is where|16] [it stays|17]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "If",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -26,7 +103,7 @@
           "existing": "ml2",
           "word": 0
         },
-        "gloss": "to fill",
+        "gloss": "are full of",
         "language": "he",
         "lemma": "מָלֵא",
         "morph": "HVNi3mp",
@@ -42,7 +119,7 @@
           "existing": "3wb",
           "word": 0
         },
-        "gloss": "cloud",
+        "gloss": "the clouds",
         "language": "he",
         "lemma": "עָב",
         "morph": "HTd/Ncbpa",
@@ -74,7 +151,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "on",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -90,7 +167,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land: country/planet",
+        "gloss": "the earth",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HTd/Ncbsa",
@@ -106,7 +183,7 @@
           "existing": "ryq",
           "word": 0
         },
-        "gloss": "to empty",
+        "gloss": "they pour it out",
         "language": "he",
         "lemma": "רִיק",
         "morph": "HVhi3mp",
@@ -122,7 +199,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "And whether",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC/C",
@@ -138,7 +215,7 @@
           "existing": "npl",
           "word": 0
         },
-        "gloss": "to fall: fall",
+        "gloss": "falls",
         "language": "he",
         "lemma": "נָפַל",
         "morph": "HVqi3ms",
@@ -154,7 +231,7 @@
           "existing": "39h",
           "word": 0
         },
-        "gloss": "tree",
+        "gloss": "a tree",
         "language": "he",
         "lemma": "עֵץ",
         "morph": "HNcmsa",
@@ -170,7 +247,7 @@
           "existing": "drr",
           "word": 2
         },
-        "gloss": "south",
+        "gloss": "to the south",
         "language": "he",
         "lemma": "דָּרוֹם",
         "morph": "HRd/Ncmsa",
@@ -186,7 +263,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "or",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC/C",
@@ -202,7 +279,7 @@
           "existing": "9pn",
           "word": 0
         },
-        "gloss": "north",
+        "gloss": "to the north",
         "language": "he",
         "lemma": "צָפוֹן",
         "morph": "HRd/Ncfsa",
@@ -218,7 +295,7 @@
           "existing": "qwm",
           "word": 1
         },
-        "gloss": "place",
+        "gloss": "the place",
         "language": "he",
         "lemma": "מָקוֹם",
         "morph": "HNcmsc",
@@ -234,7 +311,7 @@
           "existing": "npl",
           "word": 0
         },
-        "gloss": "fall",
+        "gloss": "where falls",
         "language": "he",
         "lemma": "נָפַל",
         "morph": "HTr/Vqi3ms",
@@ -250,7 +327,7 @@
           "existing": "39h",
           "word": 0
         },
-        "gloss": "tree",
+        "gloss": "the tree",
         "language": "he",
         "lemma": "עֵץ",
         "morph": "HTd/Ncmsa",
@@ -266,7 +343,7 @@
           "existing": "xm",
           "word": 1
         },
-        "gloss": "there",
+        "gloss": "is where",
         "language": "he",
         "lemma": "שָׁם",
         "morph": "HD",
@@ -282,7 +359,7 @@
           "existing": "hyh",
           "word": 1
         },
-        "gloss": "to be",
+        "gloss": "it stays",
         "language": "he",
         "lemma": "הָוָה",
         "morph": "HVqi3ms",

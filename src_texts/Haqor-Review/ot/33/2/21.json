@@ -1,6 +1,83 @@
 {
   "book": 33,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "there is",
+        "position": 1
+      },
+      {
+        "gloss": "a person",
+        "position": 2
+      },
+      {
+        "gloss": "whose labor",
+        "position": 3
+      },
+      {
+        "gloss": "is done with wisdom",
+        "position": 4
+      },
+      {
+        "gloss": "and knowledge",
+        "position": 5
+      },
+      {
+        "gloss": "and skill",
+        "position": 6
+      },
+      {
+        "gloss": "yet to someone",
+        "position": 7
+      },
+      {
+        "gloss": "who never",
+        "position": 8
+      },
+      {
+        "gloss": "worked",
+        "position": 9
+      },
+      {
+        "gloss": "for it",
+        "position": 10
+      },
+      {
+        "gloss": "he must give it",
+        "position": 11
+      },
+      {
+        "gloss": "as a share",
+        "position": 12
+      },
+      {
+        "gloss": "too",
+        "position": 13
+      },
+      {
+        "gloss": "This",
+        "position": 14
+      },
+      {
+        "gloss": "is vapor",
+        "position": 15
+      },
+      {
+        "gloss": "and a evil",
+        "position": 16
+      },
+      {
+        "gloss": "great",
+        "position": 17
+      }
+    ],
+    "translation": "[For|0] [there is|1] [a person|2] [whose labor|3] [is done with wisdom|4] [and knowledge|5] [and skill|6], [yet to someone|7] [who never|8] [worked|9] [for it|10] [he must give it|11] [as a share|12]. [This|14] [too|13] [is vapor|15] [and a|16] [great|17] [evil|16]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +103,7 @@
           "existing": "yx",
           "word": 0
         },
-        "gloss": "there",
+        "gloss": "there is",
         "language": "he",
         "lemma": "יֵשׁ",
         "morph": "HTm",
@@ -42,7 +119,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "man",
+        "gloss": "a person",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HNcmsa",
@@ -58,7 +135,7 @@
           "existing": "3ml",
           "word": 0
         },
-        "gloss": "trouble",
+        "gloss": "whose labor",
         "language": "he",
         "lemma": "עָמָל",
         "morph": "HTr/Ncbsc/Sp3ms",
@@ -74,7 +151,7 @@
           "existing": "7km",
           "word": 0
         },
-        "gloss": "wisdom",
+        "gloss": "is done with wisdom",
         "language": "he",
         "lemma": "חָכְמָה",
         "morph": "HR/Ncfsa",
@@ -90,7 +167,7 @@
           "existing": "yd3",
           "word": 1
         },
-        "gloss": "knowledge",
+        "gloss": "and knowledge",
         "language": "he",
         "lemma": "דַּעַת",
         "morph": "HC/R/Ncfsa",
@@ -106,7 +183,7 @@
           "existing": "kxr",
           "word": 1
         },
-        "gloss": "skill",
+        "gloss": "and skill",
         "language": "he",
         "lemma": "כִּשְׁרוֹן",
         "morph": "HC/R/Ncmsa",
@@ -122,7 +199,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "man",
+        "gloss": "yet to someone",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HC/R/Ncmsa",
@@ -138,7 +215,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "who never",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTr/Tn",
@@ -154,7 +231,7 @@
           "existing": "3ml",
           "word": 1
         },
-        "gloss": "to toil",
+        "gloss": "worked",
         "language": "he",
         "lemma": "עָמַל",
         "morph": "HVqp3ms",
@@ -170,7 +247,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "him",
+        "gloss": "for it",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3ms",
@@ -186,7 +263,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "to give: put",
+        "gloss": "he must give it",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqi3ms/Sp3ms",
@@ -202,7 +279,7 @@
           "existing": "7lq",
           "word": 1
         },
-        "gloss": "portion",
+        "gloss": "as a share",
         "language": "he",
         "lemma": "חֵלֶק",
         "morph": "HNcmsc/Sp3ms",
@@ -218,7 +295,7 @@
           "existing": "gmm",
           "word": 0
         },
-        "gloss": "also",
+        "gloss": "too",
         "language": "he",
         "lemma": "גַּם",
         "morph": "HTa",
@@ -234,7 +311,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "This",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HPdxms",
@@ -250,7 +327,7 @@
           "existing": "hbl",
           "word": 0
         },
-        "gloss": "vanity",
+        "gloss": "is vapor",
         "language": "he",
         "lemma": "הֶבֶל",
         "morph": "HNcmsa",
@@ -266,7 +343,7 @@
           "existing": "r33",
           "word": 2
         },
-        "gloss": "distress: evil",
+        "gloss": "and a evil",
         "language": "he",
         "lemma": "רָעָה",
         "morph": "HC/Ncfsa",
@@ -282,7 +359,7 @@
           "existing": "rbb",
           "word": 0
         },
-        "gloss": "many",
+        "gloss": "great",
         "language": "he",
         "lemma": "רַב",
         "morph": "HAafsa",

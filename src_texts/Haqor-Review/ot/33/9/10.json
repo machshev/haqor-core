@@ -1,6 +1,83 @@
 {
   "book": 33,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Everything",
+        "position": 0
+      },
+      {
+        "gloss": "that",
+        "position": 1
+      },
+      {
+        "gloss": "finds",
+        "position": 2
+      },
+      {
+        "gloss": "your hand",
+        "position": 3
+      },
+      {
+        "gloss": "to do",
+        "position": 4
+      },
+      {
+        "gloss": "with all your strength",
+        "position": 5
+      },
+      {
+        "gloss": "do it",
+        "position": 6
+      },
+      {
+        "gloss": "for",
+        "position": 7
+      },
+      {
+        "gloss": "there is no",
+        "position": 8
+      },
+      {
+        "gloss": "work",
+        "position": 9
+      },
+      {
+        "gloss": "or planning",
+        "position": 10
+      },
+      {
+        "gloss": "or knowledge",
+        "position": 11
+      },
+      {
+        "gloss": "or wisdom",
+        "position": 12
+      },
+      {
+        "gloss": "in Sheol",
+        "position": 13
+      },
+      {
+        "gloss": "the place",
+        "position": 14
+      },
+      {
+        "gloss": "you",
+        "position": 15
+      },
+      {
+        "gloss": "are headed",
+        "position": 16
+      },
+      {
+        "gloss": "for",
+        "position": 17
+      }
+    ],
+    "translation": "[Everything|0] [that|1] [your hand|3] [finds|2] [to do|4], [do it|6] [with all your strength|5], [for|7] [there is no|8] [work|9] [or planning|10] [or knowledge|11] [or wisdom|12] [in Sheol|13], [the place|14] [you|15] [are headed|16] [for|17]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "Everything",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsa",
@@ -26,7 +103,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -42,7 +119,7 @@
           "existing": "m92",
           "word": 0
         },
-        "gloss": "to find",
+        "gloss": "finds",
         "language": "he",
         "lemma": "מָצָא",
         "morph": "HVqi3fs",
@@ -58,7 +135,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand",
+        "gloss": "your hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp2ms",
@@ -74,7 +151,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to make: do",
+        "gloss": "to do",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HR/Vqc",
@@ -90,7 +167,7 @@
           "existing": "kw7",
           "word": 0
         },
-        "gloss": "strength",
+        "gloss": "with all your strength",
         "language": "he",
         "lemma": "כֹּחַ",
         "morph": "HR/Ncmsc/Sp2ms",
@@ -106,7 +183,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to make: do",
+        "gloss": "do it",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqv2ms",
@@ -138,7 +215,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "nothing",
+        "gloss": "there is no",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HTn",
@@ -154,7 +231,7 @@
           "existing": "3ch",
           "word": 1
         },
-        "gloss": "deed: work",
+        "gloss": "work",
         "language": "he",
         "lemma": "מַעֲשֶׂה",
         "morph": "HNcmsa",
@@ -170,7 +247,7 @@
           "existing": "7xb",
           "word": 2
         },
-        "gloss": "explanation",
+        "gloss": "or planning",
         "language": "he",
         "lemma": "חֶשְׁבּוֹן",
         "morph": "HC/Ncmsa",
@@ -186,7 +263,7 @@
           "existing": "yd3",
           "word": 1
         },
-        "gloss": "knowledge",
+        "gloss": "or knowledge",
         "language": "he",
         "lemma": "דַּעַת",
         "morph": "HC/Ncfsa",
@@ -202,7 +279,7 @@
           "existing": "7km",
           "word": 0
         },
-        "gloss": "wisdom",
+        "gloss": "or wisdom",
         "language": "he",
         "lemma": "חָכְמָה",
         "morph": "HC/Ncfsa",
@@ -218,7 +295,7 @@
           "existing": "x2l",
           "word": 1
         },
-        "gloss": "Shᵉ’ōl",
+        "gloss": "in Sheol",
         "language": "he",
         "lemma": "שְׁאוֹל",
         "morph": "HR/Np",
@@ -234,7 +311,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "the place",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -250,7 +327,7 @@
           "existing": "2nt",
           "word": 0
         },
-        "gloss": "you(m.s.)",
+        "gloss": "you",
         "language": "he",
         "lemma": "אַתָּה",
         "morph": "HPp2ms",
@@ -266,7 +343,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "to go: went",
+        "gloss": "are headed",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqrmsa",
@@ -282,7 +359,7 @@
           "existing": "xm",
           "word": 1
         },
-        "gloss": "there",
+        "gloss": "for",
         "language": "he",
         "lemma": "שָׁם",
         "morph": "HD/Sd",

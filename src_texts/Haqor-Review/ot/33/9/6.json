@@ -1,6 +1,83 @@
 {
   "book": 33,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "too",
+        "position": 0
+      },
+      {
+        "gloss": "Their love",
+        "position": 1
+      },
+      {
+        "gloss": "and",
+        "position": 2
+      },
+      {
+        "gloss": "their hatred",
+        "position": 3
+      },
+      {
+        "gloss": "and",
+        "position": 4
+      },
+      {
+        "gloss": "their envy",
+        "position": 5
+      },
+      {
+        "gloss": "already",
+        "position": 6
+      },
+      {
+        "gloss": "have perished",
+        "position": 7
+      },
+      {
+        "gloss": "And share",
+        "position": 8
+      },
+      {
+        "gloss": "no",
+        "position": 9
+      },
+      {
+        "gloss": "they have",
+        "position": 10
+      },
+      {
+        "gloss": "further",
+        "position": 11
+      },
+      {
+        "gloss": "ever again",
+        "position": 12
+      },
+      {
+        "gloss": "in anything",
+        "position": 13
+      },
+      {
+        "gloss": "that",
+        "position": 14
+      },
+      {
+        "gloss": "is done",
+        "position": 15
+      },
+      {
+        "gloss": "under",
+        "position": 16
+      },
+      {
+        "gloss": "the sun",
+        "position": 17
+      }
+    ],
+    "translation": "[Their love|1] [and|2] [their hatred|3] [and|4] [their envy|5] [too|0] [have|7] [already|6] [perished|7]. [And|8] [they have|10] [no|9] [further|11] [share|8], [ever again|12], [in anything|13] [that|14] [is done|15] [under|16] [the sun|17]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "gmm",
           "word": 0
         },
-        "gloss": "also",
+        "gloss": "too",
         "language": "he",
         "lemma": "גַּם",
         "morph": "HTa",
@@ -26,7 +103,7 @@
           "existing": "2hb",
           "word": 1
         },
-        "gloss": "love",
+        "gloss": "Their love",
         "language": "he",
         "lemma": "אַהֲבָה",
         "morph": "HNcfsc/Sp3mp",
@@ -42,7 +119,7 @@
           "existing": "gmm",
           "word": 0
         },
-        "gloss": "also",
+        "gloss": "and",
         "language": "he",
         "lemma": "גַּם",
         "morph": "HTa",
@@ -58,7 +135,7 @@
           "existing": "cn2",
           "word": 1
         },
-        "gloss": "hating",
+        "gloss": "their hatred",
         "language": "he",
         "lemma": "שִׂנְאָה",
         "morph": "HNcfsc/Sp3mp",
@@ -74,7 +151,7 @@
           "existing": "gmm",
           "word": 0
         },
-        "gloss": "also",
+        "gloss": "and",
         "language": "he",
         "lemma": "גַּם",
         "morph": "HTa",
@@ -90,7 +167,7 @@
           "existing": "qn2",
           "word": 0
         },
-        "gloss": "jealousy",
+        "gloss": "their envy",
         "language": "he",
         "lemma": "קִנְאָה",
         "morph": "HNcfsc/Sp3mp",
@@ -124,7 +201,7 @@
           "existing": "2bd",
           "word": 0
         },
-        "gloss": "to perish",
+        "gloss": "have perished",
         "language": "he",
         "lemma": "אָבַד",
         "morph": "HVqp3fs",
@@ -140,7 +217,7 @@
           "existing": "7lq",
           "word": 1
         },
-        "gloss": "portion",
+        "gloss": "And share",
         "language": "he",
         "lemma": "חֵלֶק",
         "morph": "HC/Ncmsa",
@@ -156,7 +233,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "nothing",
+        "gloss": "no",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HTn",
@@ -172,7 +249,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "them",
+        "gloss": "they have",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3mp",
@@ -188,7 +265,7 @@
           "existing": "3wd",
           "word": 0
         },
-        "gloss": "still",
+        "gloss": "further",
         "language": "he",
         "lemma": "עוֹד",
         "morph": "HD",
@@ -204,7 +281,7 @@
           "existing": "3lm",
           "word": 0
         },
-        "gloss": "forever: enduring",
+        "gloss": "ever again",
         "language": "he",
         "lemma": "עוֹלָם",
         "morph": "HR/Ncmsa",
@@ -220,7 +297,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "in anything",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsa",
@@ -236,7 +313,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -252,7 +329,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to make: do",
+        "gloss": "is done",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVNp3ms",
@@ -268,7 +345,7 @@
           "existing": "t7t",
           "word": 0
         },
-        "gloss": "underneath: under",
+        "gloss": "under",
         "language": "he",
         "lemma": "תַּחַת",
         "morph": "HR",
@@ -284,7 +361,7 @@
           "existing": "xmx",
           "word": 0
         },
-        "gloss": "sun",
+        "gloss": "the sun",
         "language": "he",
         "lemma": "שֶׁמֶשׁ",
         "morph": "HTd/Ncbsa",

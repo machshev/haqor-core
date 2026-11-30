@@ -1,6 +1,83 @@
 {
   "book": 33,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "I bought",
+        "position": 0
+      },
+      {
+        "gloss": "male slaves",
+        "position": 1
+      },
+      {
+        "gloss": "and female slaves",
+        "position": 2
+      },
+      {
+        "gloss": "Others born",
+        "position": 3
+      },
+      {
+        "gloss": "in my household",
+        "position": 4
+      },
+      {
+        "gloss": "belonged",
+        "position": 5
+      },
+      {
+        "gloss": "to me",
+        "position": 6
+      },
+      {
+        "gloss": "also",
+        "position": 7
+      },
+      {
+        "gloss": "livestock",
+        "position": 8
+      },
+      {
+        "gloss": "both cattle",
+        "position": 9
+      },
+      {
+        "gloss": "and sheep",
+        "position": 10
+      },
+      {
+        "gloss": "large numbers of",
+        "position": 11
+      },
+      {
+        "gloss": "owned",
+        "position": 12
+      },
+      {
+        "gloss": "I",
+        "position": 13
+      },
+      {
+        "gloss": "more than anyone",
+        "position": 14
+      },
+      {
+        "gloss": "who had been",
+        "position": 15
+      },
+      {
+        "gloss": "before me",
+        "position": 16
+      },
+      {
+        "gloss": "in Jerusalem",
+        "position": 17
+      }
+    ],
+    "translation": "[I bought|0] [male slaves|1] [and female slaves|2]. [Others born|3] [in my household|4] [belonged|5] [to me|6]. [I|13] [also|7] [owned|12] [large numbers of|11] [livestock|8], [both cattle|9] [and sheep|10], [more than anyone|14] [who had been|15] [in Jerusalem|17] [before me|16]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "qnh",
           "word": 0
         },
-        "gloss": "to buy",
+        "gloss": "I bought",
         "language": "he",
         "lemma": "קָנָה",
         "morph": "HVqp1cs",
@@ -26,7 +103,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "servant/slave",
+        "gloss": "male slaves",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmpa",
@@ -42,7 +119,7 @@
           "existing": "xp7",
           "word": 1
         },
-        "gloss": "maidservant",
+        "gloss": "and female slaves",
         "language": "he",
         "lemma": "שִׁפְחָה",
         "morph": "HC/Ncfpa",
@@ -58,7 +135,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: child",
+        "gloss": "Others born",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HC/Ncmpc",
@@ -74,7 +151,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "house: home",
+        "gloss": "in my household",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsa",
@@ -90,7 +167,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "to be",
+        "gloss": "belonged",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3ms",
@@ -106,7 +183,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "me",
+        "gloss": "to me",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp1cs",
@@ -154,7 +231,7 @@
           "existing": "bqr",
           "word": 1
         },
-        "gloss": "cattle",
+        "gloss": "both cattle",
         "language": "he",
         "lemma": "בָּקָר",
         "morph": "HNcbsa",
@@ -170,7 +247,7 @@
           "existing": "92n",
           "word": 0
         },
-        "gloss": "flock",
+        "gloss": "and sheep",
         "language": "he",
         "lemma": "צֹאן",
         "morph": "HC/Ncbsa",
@@ -186,7 +263,7 @@
           "existing": "rbh",
           "word": 0
         },
-        "gloss": "to multiply",
+        "gloss": "large numbers of",
         "language": "he",
         "lemma": "רָבָה",
         "morph": "HVha",
@@ -202,7 +279,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "to be",
+        "gloss": "owned",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3ms",
@@ -218,7 +295,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "me",
+        "gloss": "I",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp1cs",
@@ -234,7 +311,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "more than anyone",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -250,7 +327,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "to be",
+        "gloss": "who had been",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HTr/Vqp3cp",
@@ -266,7 +343,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "face: before",
+        "gloss": "before me",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc/Sp1cs",
@@ -282,7 +359,7 @@
           "existing": "yrh",
           "word": 0
         },
-        "gloss": "Jerusalem",
+        "gloss": "in Jerusalem",
         "language": "he",
         "lemma": "יְרוּשָׁלַ͏ִם",
         "morph": "HR/Np",

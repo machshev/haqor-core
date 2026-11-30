@@ -1,6 +1,43 @@
 {
   "book": 33,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Woe",
+        "position": 0
+      },
+      {
+        "gloss": "to you",
+        "position": 1
+      },
+      {
+        "gloss": "O land",
+        "position": 2
+      },
+      {
+        "gloss": "when your king",
+        "position": 3
+      },
+      {
+        "gloss": "is a boy",
+        "position": 4
+      },
+      {
+        "gloss": "and your princes",
+        "position": 5
+      },
+      {
+        "gloss": "in the morning",
+        "position": 6
+      },
+      {
+        "gloss": "feast",
+        "position": 7
+      }
+    ],
+    "translation": "[Woe|0] [to you|1], [O land|2], [when your king|3] [is a boy|4] [and your princes|5] [feast|7] [in the morning|6]!"
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -12,7 +49,7 @@
           },
           "word": 4
         },
-        "gloss": "woe!",
+        "gloss": "Woe",
         "language": "he",
         "lemma": "אִי",
         "morph": "HTj",
@@ -28,7 +65,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "you",
+        "gloss": "to you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2fs",
@@ -44,7 +81,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land: country/planet",
+        "gloss": "O land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HNcbsa",
@@ -60,7 +97,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "when your king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTr/Ncmsc/Sp2fs",
@@ -76,7 +113,7 @@
           "existing": "n3r",
           "word": 0
         },
-        "gloss": "youth",
+        "gloss": "is a boy",
         "language": "he",
         "lemma": "נַעַר",
         "morph": "HNcmsa",
@@ -92,7 +129,7 @@
           "existing": "crh",
           "word": 0
         },
-        "gloss": "ruler",
+        "gloss": "and your princes",
         "language": "he",
         "lemma": "שַׂר",
         "morph": "HC/Ncmpc/Sp2fs",
@@ -108,7 +145,7 @@
           "existing": "bqr",
           "word": 0
         },
-        "gloss": "morning",
+        "gloss": "in the morning",
         "language": "he",
         "lemma": "בֹּקֶר",
         "morph": "HRd/Ncmsa",
@@ -124,7 +161,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "to eat",
+        "gloss": "feast",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi3mp",

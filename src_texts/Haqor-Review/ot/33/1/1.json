@@ -1,6 +1,35 @@
 {
   "book": 33,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The words of",
+        "position": 0
+      },
+      {
+        "gloss": "Qoheleth",
+        "position": 1
+      },
+      {
+        "gloss": "son of",
+        "position": 2
+      },
+      {
+        "gloss": "David",
+        "position": 3
+      },
+      {
+        "gloss": "king",
+        "position": 4
+      },
+      {
+        "gloss": "in Jerusalem",
+        "position": 5
+      }
+    ],
+    "translation": "[The words of|0] [Qoheleth|1], [son of|2] [David|3], [king|4] [in Jerusalem|5]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "word",
+        "gloss": "The words of",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmpc",
@@ -26,7 +55,7 @@
           "existing": "qhl",
           "word": 3
         },
-        "gloss": "preacher",
+        "gloss": "Qoheleth",
         "language": "he",
         "lemma": "קֹהֶלֶת",
         "morph": "HNcmsa",
@@ -42,7 +71,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: child",
+        "gloss": "son of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -90,7 +119,7 @@
           "existing": "yrh",
           "word": 0
         },
-        "gloss": "Jerusalem",
+        "gloss": "in Jerusalem",
         "language": "he",
         "lemma": "יְרוּשָׁלַ͏ִם",
         "morph": "HR/Np",
