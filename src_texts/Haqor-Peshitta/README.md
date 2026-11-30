@@ -128,6 +128,22 @@ or “be subjected” in 15:27–28 (`3bd#11`). The Syriac name in 15:7
 refers to James. Its article, `ya3quwb1`, currently describes the patriarch
 Jacob. [Payne Smith](../PayneSmith/lexicon.txt)
 
+The 257 verse reviews for 2 Corinthians cover all 3,737 Aramaic word
+positions. Every English span selects one word. Each review records the
+surface, contextual English, root, dictionary form, article ID and lexeme
+index. The report lists 64 proposed targets across 84 occurrences. Each
+row gives the intended slot and every verse and position that uses it.
+The proposed name articles for Aretas and Silvanus use provisional filing
+roots. [2 Corinthians verse reviews](../Haqor-Review/peshitta/47) ·
+[2 Corinthians missing-entry report](../../doc/lexicon/2-corinthians-missing-entries.tsv)
+
+In 6:11 the heart is “wide open.” The review links the form to
+`rw7#10`, whose definition cites this verse. In 6:18 the title
+“who holds sway over all” links the holder to `27z#4` and “all” to
+its own word. Existing lexemes also need fuller definitions for being
+disciplined in 6:9 (`rd2#0`), being concerned in 8:17 (`b6l#3`),
+and being a burden in 11:9 (`yqr#9`).
+
 Current coverage: Matthew 1-28, Mark 1-16, Luke 1-24, John 1-21, Acts 1-28, Romans 1-16, 1 Corinthians 1-16, 2 Corinthians 1-13, Galatians 1-6, Ephesians 1-6, Philippians 1-4, Colossians 1-4, 1 Thessalonians 1-5, 2 Thessalonians 1-3, 1 Timothy 1-6, 2 Timothy 1-4, Titus 1-3, Philemon, Hebrews 1-13, James 1-5, 1 Peter 1-5, 2 Peter 1-3, 1 John 1-5, 2 John, 3 John, Jude, and Revelation 1-22
 (7,958 of 7,958 Peshitta verses; 0 remain). All Peshitta verses are translated and linked.
 All Peshitta verses use the reviewed, linked source; none requires the
@@ -5710,6 +5726,11 @@ the previously reviewed baseline including 275 singles, all 292 final
 mappings including 275 singles and repeated links, and each exact exception
 reason beside decoded morphology. Each reviewer then read all 24 English verses
 separately. Shared spans fell from 73 to 17.
+
+The following notes for 2 Corinthians 1–13 document the earlier alignment
+review. Their shared-span counts and quoted wording describe that edition.
+The current verse text, word owners and lexicon targets are in the
+[2 Corinthians verse reviews](../Haqor-Review/peshitta/47).
 
 Source checks for 2 Corinthians 1:
 
