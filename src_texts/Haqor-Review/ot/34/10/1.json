@@ -1,6 +1,43 @@
 {
   "book": 34,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "imposed",
+        "position": 0
+      },
+      {
+        "gloss": "King",
+        "position": 1
+      },
+      {
+        "gloss": "Ahasuerus",
+        "position": 2
+      },
+      {
+        "gloss": "tribute",
+        "position": 3
+      },
+      {
+        "gloss": "on",
+        "position": 4
+      },
+      {
+        "gloss": "the mainland",
+        "position": 5
+      },
+      {
+        "gloss": "and the islands of",
+        "position": 6
+      },
+      {
+        "gloss": "the sea",
+        "position": 7
+      }
+    ],
+    "translation": "[King|1] [Ahasuerus|2] [imposed|0] [tribute|3] [on|4] [the mainland|5] [and the islands of|6] [the sea|7]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "cwm",
           "word": 0
         },
-        "gloss": "to set: put",
+        "gloss": "imposed",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HC/Vqw3ms",
@@ -26,7 +63,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "King",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -59,7 +96,7 @@
           "existing": "ms",
           "word": 0
         },
-        "gloss": "taskworker",
+        "gloss": "tribute",
         "language": "he",
         "lemma": "מַס",
         "morph": "HNcmsa",
@@ -75,7 +112,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "on",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -91,7 +128,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land: country/planet",
+        "gloss": "the mainland",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HTd/Ncbsa",
@@ -107,7 +144,7 @@
           "existing": "2y",
           "word": 0
         },
-        "gloss": "coastland",
+        "gloss": "and the islands of",
         "language": "he",
         "lemma": "אִי",
         "morph": "HC/Ncmpc",
@@ -123,7 +160,7 @@
           "existing": "ymm",
           "word": 0
         },
-        "gloss": "sea",
+        "gloss": "the sea",
         "language": "he",
         "lemma": "יָם",
         "morph": "HTd/Ncmsa",

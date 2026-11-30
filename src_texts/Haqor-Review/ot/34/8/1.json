@@ -1,6 +1,99 @@
 {
   "book": 34,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "On day",
+        "position": 0
+      },
+      {
+        "gloss": "that",
+        "position": 1
+      },
+      {
+        "gloss": "gave",
+        "position": 2
+      },
+      {
+        "gloss": "King",
+        "position": 3
+      },
+      {
+        "gloss": "Ahasuerus",
+        "position": 4
+      },
+      {
+        "gloss": "Esther",
+        "position": 5
+      },
+      {
+        "gloss": "Queen",
+        "position": 6
+      },
+      {
+        "gloss": "the",
+        "position": 7
+      },
+      {
+        "gloss": "estate of",
+        "position": 8
+      },
+      {
+        "gloss": "Haman",
+        "position": 9
+      },
+      {
+        "gloss": "the enemy of",
+        "position": 10
+      },
+      {
+        "gloss": "the Jews",
+        "position": 11
+      },
+      {
+        "gloss": "Mordecai",
+        "position": 12
+      },
+      {
+        "gloss": "came",
+        "position": 13
+      },
+      {
+        "gloss": "before",
+        "position": 14
+      },
+      {
+        "gloss": "the king",
+        "position": 15
+      },
+      {
+        "gloss": "because",
+        "position": 16
+      },
+      {
+        "gloss": "had explained",
+        "position": 17
+      },
+      {
+        "gloss": "Esther",
+        "position": 18
+      },
+      {
+        "gloss": "how",
+        "position": 19
+      },
+      {
+        "gloss": "he was related",
+        "position": 20
+      },
+      {
+        "gloss": "to her",
+        "position": 21
+      }
+    ],
+    "translation": "[On|0] [that|1] [day|0] [King|3] [Ahasuerus|4] [gave|2] [Queen|6] [Esther|5] [the|7] [estate of|8] [Haman|9], [the enemy of|10] [the Jews|11]. [Mordecai|12] [came|13] [before|14] [the king|15] [because|16] [Esther|18] [had explained|17] [how|19] [he was related|20] [to her|21]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "day",
+        "gloss": "On day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HRd/Ncmsa",
@@ -26,7 +119,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he/she/it",
+        "gloss": "that",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HTd/Pp3ms",
@@ -42,7 +135,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "to give: give",
+        "gloss": "gave",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqp3ms",
@@ -58,7 +151,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "King",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -110,7 +203,7 @@
           "existing": "mlk",
           "word": 4
         },
-        "gloss": "queen",
+        "gloss": "Queen",
         "language": "he",
         "lemma": "מַלְכָּה",
         "morph": "HTd/Ncfsa",
@@ -126,7 +219,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "the",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -142,7 +235,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "house: home",
+        "gloss": "estate of",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc",
@@ -177,7 +270,7 @@
           "existing": "9rr",
           "word": 4
         },
-        "gloss": "to vex",
+        "gloss": "the enemy of",
         "language": "he",
         "lemma": "צָרַר",
         "morph": "HVqrmsc",
@@ -193,7 +286,7 @@
           "existing": "ydh",
           "word": 7
         },
-        "gloss": "Jew",
+        "gloss": "the Jews",
         "language": "he",
         "lemma": "יְהוּדִי",
         "morph": "HTd/Ngmpa",
@@ -226,7 +319,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "to come (in): come",
+        "gloss": "came",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqp3ms",
@@ -242,7 +335,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "face: before",
+        "gloss": "before",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc",
@@ -258,7 +351,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "the king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -274,7 +367,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "because",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -290,7 +383,7 @@
           "existing": "ngd",
           "word": 0
         },
-        "gloss": "to tell",
+        "gloss": "had explained",
         "language": "he",
         "lemma": "נָגַד",
         "morph": "HVhp3fs",
@@ -325,7 +418,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "what?",
+        "gloss": "how",
         "language": "he",
         "lemma": "מָה",
         "morph": "HTi",
@@ -341,7 +434,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he/she/it",
+        "gloss": "he was related",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -357,7 +450,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "her",
+        "gloss": "to her",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3fs",

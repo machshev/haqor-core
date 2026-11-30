@@ -1,6 +1,79 @@
 {
   "book": 34,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "very day",
+        "position": 0
+      },
+      {
+        "gloss": "This",
+        "position": 1
+      },
+      {
+        "gloss": "will say the same",
+        "position": 2
+      },
+      {
+        "gloss": "the noblewomen of",
+        "position": 3
+      },
+      {
+        "gloss": "Persia",
+        "position": 4
+      },
+      {
+        "gloss": "and Media",
+        "position": 5
+      },
+      {
+        "gloss": "who",
+        "position": 6
+      },
+      {
+        "gloss": "have heard",
+        "position": 7
+      },
+      {
+        "gloss": "the",
+        "position": 8
+      },
+      {
+        "gloss": "news about",
+        "position": 9
+      },
+      {
+        "gloss": "the queen",
+        "position": 10
+      },
+      {
+        "gloss": "to all",
+        "position": 11
+      },
+      {
+        "gloss": "officials",
+        "position": 12
+      },
+      {
+        "gloss": "the king’s",
+        "position": 13
+      },
+      {
+        "gloss": "There will be more than enough",
+        "position": 14
+      },
+      {
+        "gloss": "contempt",
+        "position": 15
+      },
+      {
+        "gloss": "and anger",
+        "position": 16
+      }
+    ],
+    "translation": "[This|1] [very day|0], [the noblewomen of|3] [Persia|4] [and Media|5] [who|6] [have heard|7] [the|8] [news about|9] [the queen|10] [will say the same|2] [to all|11] [the king’s|13] [officials|12]. [There will be more than enough|14] [contempt|15] [and anger|16]!"
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "day: today",
+        "gloss": "very day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HC/Td/Ncmsa",
@@ -26,7 +99,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "This",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HTd/Pdxms",
@@ -42,7 +115,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "will say the same",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqi3fp",
@@ -58,7 +131,7 @@
           "existing": "crh",
           "word": 1
         },
-        "gloss": "princess",
+        "gloss": "the noblewomen of",
         "language": "he",
         "lemma": "שָׂרָה",
         "morph": "HNcfpc",
@@ -91,7 +164,7 @@
           "existing": "maaday",
           "word": 0
         },
-        "gloss": "Madai",
+        "gloss": "and Media",
         "language": "he",
         "lemma": "מָדַי",
         "morph": "HC/Np",
@@ -108,7 +181,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "who",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -124,7 +197,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "to hear: hear",
+        "gloss": "have heard",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HVqp3cp",
@@ -140,7 +213,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "the",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -156,7 +229,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "word: deed",
+        "gloss": "news about",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmsc",
@@ -172,7 +245,7 @@
           "existing": "mlk",
           "word": 4
         },
-        "gloss": "queen",
+        "gloss": "the queen",
         "language": "he",
         "lemma": "מַלְכָּה",
         "morph": "HTd/Ncfsa",
@@ -188,7 +261,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "to all",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -204,7 +277,7 @@
           "existing": "crh",
           "word": 0
         },
-        "gloss": "ruler",
+        "gloss": "officials",
         "language": "he",
         "lemma": "שַׂר",
         "morph": "HNcmpc",
@@ -220,7 +293,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "the king’s",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -236,7 +309,7 @@
           "existing": "dy",
           "word": 0
         },
-        "gloss": "sufficiency",
+        "gloss": "There will be more than enough",
         "language": "he",
         "lemma": "דַּי",
         "morph": "HC/R/Ncmsc",
@@ -268,7 +341,7 @@
           "existing": "q9p",
           "word": 1
         },
-        "gloss": "wrath",
+        "gloss": "and anger",
         "language": "he",
         "lemma": "קֶ֫צֶף",
         "morph": "HC/Ncmsa",

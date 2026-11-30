@@ -1,6 +1,79 @@
 {
   "book": 34,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He wrote the letters",
+        "position": 0
+      },
+      {
+        "gloss": "in the name of",
+        "position": 1
+      },
+      {
+        "gloss": "King",
+        "position": 2
+      },
+      {
+        "gloss": "Ahasuerus",
+        "position": 3
+      },
+      {
+        "gloss": "sealed them",
+        "position": 4
+      },
+      {
+        "gloss": "signet ring",
+        "position": 5
+      },
+      {
+        "gloss": "with the king’s",
+        "position": 6
+      },
+      {
+        "gloss": "and sent",
+        "position": 7
+      },
+      {
+        "gloss": "the documents",
+        "position": 8
+      },
+      {
+        "gloss": "by",
+        "position": 9
+      },
+      {
+        "gloss": "couriers",
+        "position": 10
+      },
+      {
+        "gloss": "on horseback",
+        "position": 11
+      },
+      {
+        "gloss": "riding",
+        "position": 12
+      },
+      {
+        "gloss": "steeds",
+        "position": 13
+      },
+      {
+        "gloss": "royal",
+        "position": 14
+      },
+      {
+        "gloss": "bred from",
+        "position": 15
+      },
+      {
+        "gloss": "broodmares",
+        "position": 16
+      }
+    ],
+    "translation": "[He wrote the letters|0] [in the name of|1] [King|2] [Ahasuerus|3], [sealed them|4] [with the king’s|6] [signet ring|5], [and sent|7] [the documents|8] [by|9] [couriers|10] [on horseback|11], [riding|12] [royal|14] [steeds|13] [bred from|15] [broodmares|16]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "ktb",
           "word": 0
         },
-        "gloss": "to write",
+        "gloss": "He wrote the letters",
         "language": "he",
         "lemma": "כָּתַב",
         "morph": "HC/Vqw3ms",
@@ -26,7 +99,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "name",
+        "gloss": "in the name of",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HR/Ncmsc",
@@ -42,7 +115,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "King",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -75,7 +148,7 @@
           "existing": "7tm",
           "word": 2
         },
-        "gloss": "to seal",
+        "gloss": "sealed them",
         "language": "he",
         "lemma": "חָתַם",
         "morph": "HC/Vqw3ms",
@@ -91,7 +164,7 @@
           "existing": "6b3",
           "word": 1
         },
-        "gloss": "ring",
+        "gloss": "signet ring",
         "language": "he",
         "lemma": "טַבַּעַת",
         "morph": "HR/Ncfsc",
@@ -107,7 +180,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "with the king’s",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -123,7 +196,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "to send: depart",
+        "gloss": "and sent",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HC/Vqw3ms",
@@ -139,7 +212,7 @@
           "existing": "spr",
           "word": 0
         },
-        "gloss": "scroll: document",
+        "gloss": "the documents",
         "language": "he",
         "lemma": "סֵפֶר",
         "morph": "HNcmpa",
@@ -155,7 +228,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand: by",
+        "gloss": "by",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc",
@@ -171,7 +244,7 @@
           "existing": "rw9",
           "word": 0
         },
-        "gloss": "to run: run",
+        "gloss": "couriers",
         "language": "he",
         "lemma": "רוּץ",
         "morph": "HTd/Vqrmpa",
@@ -187,7 +260,7 @@
           "existing": "sws",
           "word": 0
         },
-        "gloss": "horse",
+        "gloss": "on horseback",
         "language": "he",
         "lemma": "סוּס",
         "morph": "HRd/Ncmpa",
@@ -203,7 +276,7 @@
           "existing": "rkb",
           "word": 1
         },
-        "gloss": "to ride",
+        "gloss": "riding",
         "language": "he",
         "lemma": "רָכַב",
         "morph": "HVqrmpc",
@@ -219,7 +292,7 @@
           "existing": "rkx",
           "word": 2
         },
-        "gloss": "steed",
+        "gloss": "steeds",
         "language": "he",
         "lemma": "רֶכֶשׁ",
         "morph": "HTd/Ncmsa",
@@ -237,7 +310,7 @@
           },
           "word": 0
         },
-        "gloss": "steed",
+        "gloss": "royal",
         "language": "he",
         "lemma": "אֲחַשְׁתְּרָן",
         "morph": "HTd/Aampa",
@@ -254,7 +327,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: young animal",
+        "gloss": "bred from",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -272,7 +345,7 @@
           },
           "word": 0
         },
-        "gloss": "mare",
+        "gloss": "broodmares",
         "language": "he",
         "lemma": "רַמָּךְ",
         "morph": "HTd/Ncmpa",

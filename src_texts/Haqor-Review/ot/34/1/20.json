@@ -1,6 +1,83 @@
 {
   "book": 34,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "When is heard",
+        "position": 0
+      },
+      {
+        "gloss": "decree",
+        "position": 1
+      },
+      {
+        "gloss": "the king’s",
+        "position": 2
+      },
+      {
+        "gloss": "which",
+        "position": 3
+      },
+      {
+        "gloss": "he will issue",
+        "position": 4
+      },
+      {
+        "gloss": "throughout",
+        "position": 5
+      },
+      {
+        "gloss": "his kingdom",
+        "position": 6
+      },
+      {
+        "gloss": "for",
+        "position": 7
+      },
+      {
+        "gloss": "vast",
+        "position": 8
+      },
+      {
+        "gloss": "it is",
+        "position": 9
+      },
+      {
+        "gloss": "all",
+        "position": 10
+      },
+      {
+        "gloss": "the women",
+        "position": 11
+      },
+      {
+        "gloss": "will show",
+        "position": 12
+      },
+      {
+        "gloss": "honor",
+        "position": 13
+      },
+      {
+        "gloss": "to their husbands",
+        "position": 14
+      },
+      {
+        "gloss": "from the greatest",
+        "position": 15
+      },
+      {
+        "gloss": "to",
+        "position": 16
+      },
+      {
+        "gloss": "the least",
+        "position": 17
+      }
+    ],
+    "translation": "[When|0] [the king’s|2] [decree|1], [which|3] [he will issue|4], [is heard|0] [throughout|5] [his kingdom|6] ([for|7] [it is|9] [vast|8]), [all|10] [the women|11] [will show|12] [honor|13] [to their husbands|14], [from the greatest|15] [to|16] [the least|17].”"
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "to hear: proclaim",
+        "gloss": "When is heard",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HC/VNq3ms",
@@ -28,7 +105,7 @@
           },
           "word": 1
         },
-        "gloss": "edict",
+        "gloss": "decree",
         "language": "he",
         "lemma": "פִּתְגָּם",
         "morph": "HNcmsc",
@@ -44,7 +121,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "the king’s",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -76,7 +153,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to make",
+        "gloss": "he will issue",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqi3ms",
@@ -92,7 +169,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "throughout",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -108,7 +185,7 @@
           "existing": "mlk",
           "word": 3
         },
-        "gloss": "royalty",
+        "gloss": "his kingdom",
         "language": "he",
         "lemma": "מַלְכוּת",
         "morph": "HNcfsc/Sp3ms",
@@ -140,7 +217,7 @@
           "existing": "rbb",
           "word": 0
         },
-        "gloss": "many",
+        "gloss": "vast",
         "language": "he",
         "lemma": "רַב",
         "morph": "HAafsa",
@@ -156,7 +233,7 @@
           "existing": "hw2",
           "word": 1
         },
-        "gloss": "he/she/it",
+        "gloss": "it is",
         "language": "he",
         "lemma": "הִיא",
         "morph": "HPp3fs",
@@ -188,7 +265,7 @@
           "existing": "2nx",
           "word": 1
         },
-        "gloss": "woman",
+        "gloss": "the women",
         "language": "he",
         "lemma": "נָשִׁים",
         "morph": "HTd/Ncfpa",
@@ -204,7 +281,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "to give: give",
+        "gloss": "will show",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqi3mp",
@@ -220,7 +297,7 @@
           "existing": "yqr",
           "word": 1
         },
-        "gloss": "preciousness",
+        "gloss": "honor",
         "language": "he",
         "lemma": "יְקָר",
         "morph": "HNcmsa",
@@ -236,7 +313,7 @@
           "existing": "b3l",
           "word": 0
         },
-        "gloss": "master: husband",
+        "gloss": "to their husbands",
         "language": "he",
         "lemma": "בַּעַל",
         "morph": "HR/Ncmpc/Sp3fp",
@@ -252,7 +329,7 @@
           "existing": "gdl",
           "word": 0
         },
-        "gloss": "great: large",
+        "gloss": "from the greatest",
         "language": "he",
         "lemma": "גָּדוֹל",
         "morph": "HR/R/Aamsa",
@@ -268,7 +345,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "till",
+        "gloss": "to",
         "language": "he",
         "lemma": "עַד",
         "morph": "HC/R",
@@ -284,7 +361,7 @@
           "existing": "q6n",
           "word": 0
         },
-        "gloss": "small",
+        "gloss": "the least",
         "language": "he",
         "lemma": "קָטֹן",
         "morph": "HAamsa",

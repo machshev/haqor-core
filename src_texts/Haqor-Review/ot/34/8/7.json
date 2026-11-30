@@ -1,6 +1,95 @@
 {
   "book": 34,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "said",
+        "position": 0
+      },
+      {
+        "gloss": "King",
+        "position": 1
+      },
+      {
+        "gloss": "Ahasuerus",
+        "position": 2
+      },
+      {
+        "gloss": "to Esther",
+        "position": 3
+      },
+      {
+        "gloss": "Queen",
+        "position": 4
+      },
+      {
+        "gloss": "and to Mordecai",
+        "position": 5
+      },
+      {
+        "gloss": "the Jew",
+        "position": 6
+      },
+      {
+        "gloss": "Look",
+        "position": 7
+      },
+      {
+        "gloss": "estate",
+        "position": 8
+      },
+      {
+        "gloss": "Haman’s",
+        "position": 9
+      },
+      {
+        "gloss": "I have given",
+        "position": 10
+      },
+      {
+        "gloss": "to Esther",
+        "position": 11
+      },
+      {
+        "gloss": "and him",
+        "position": 12
+      },
+      {
+        "gloss": "they hanged",
+        "position": 13
+      },
+      {
+        "gloss": "on",
+        "position": 14
+      },
+      {
+        "gloss": "the pole",
+        "position": 15
+      },
+      {
+        "gloss": "for",
+        "position": 16
+      },
+      {
+        "gloss": "the way",
+        "position": 17
+      },
+      {
+        "gloss": "he had raised",
+        "position": 18
+      },
+      {
+        "gloss": "his hand",
+        "position": 19
+      },
+      {
+        "gloss": "against the Jews",
+        "position": 20
+      }
+    ],
+    "translation": "[King|1] [Ahasuerus|2] [said|0] [to|3] [Queen|4] [Esther|3] [and to Mordecai|5] [the Jew|6], “[Look|7], [I have given|10] [Haman’s|9] [estate|8] [to Esther|11], [and|12] [they hanged|13] [him|12] [on|14] [the pole|15] [for|16] [the way|17] [he had raised|18] [his hand|19] [against the Jews|20]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -26,7 +115,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "King",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -61,7 +150,7 @@
           },
           "word": 0
         },
-        "gloss": "Esther",
+        "gloss": "to Esther",
         "language": "he",
         "lemma": "אֶסְתֵּר",
         "morph": "HR/Np",
@@ -78,7 +167,7 @@
           "existing": "mlk",
           "word": 4
         },
-        "gloss": "queen",
+        "gloss": "Queen",
         "language": "he",
         "lemma": "מַלְכָּה",
         "morph": "HTd/Ncfsa",
@@ -94,7 +183,7 @@
           "existing": "maoreddeaokay",
           "word": 0
         },
-        "gloss": "Mordecai",
+        "gloss": "and to Mordecai",
         "language": "he",
         "lemma": "מׇרְדֳּכַי",
         "morph": "HC/R/Np",
@@ -111,7 +200,7 @@
           "existing": "ydh",
           "word": 7
         },
-        "gloss": "Jew",
+        "gloss": "the Jew",
         "language": "he",
         "lemma": "יְהוּדִי",
         "morph": "HTd/Ngmsa",
@@ -127,7 +216,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "behold",
+        "gloss": "Look",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HTm",
@@ -143,7 +232,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "house: household",
+        "gloss": "estate",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc",
@@ -161,7 +250,7 @@
           },
           "word": 0
         },
-        "gloss": "Haman",
+        "gloss": "Haman’s",
         "language": "he",
         "lemma": "הָמָן",
         "morph": "HNp",
@@ -178,7 +267,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "to give: give",
+        "gloss": "I have given",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqp1cs",
@@ -196,7 +285,7 @@
           },
           "word": 0
         },
-        "gloss": "Esther",
+        "gloss": "to Esther",
         "language": "he",
         "lemma": "אֶסְתֵּר",
         "morph": "HR/Np",
@@ -213,7 +302,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "and him",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To/Sp3ms",
@@ -229,7 +318,7 @@
           "existing": "tlh",
           "word": 1
         },
-        "gloss": "to hang",
+        "gloss": "they hanged",
         "language": "he",
         "lemma": "תָּלָה",
         "morph": "HVqp3cp",
@@ -245,7 +334,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "on",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -261,7 +350,7 @@
           "existing": "39h",
           "word": 0
         },
-        "gloss": "tree: stake",
+        "gloss": "the pole",
         "language": "he",
         "lemma": "עֵץ",
         "morph": "HTd/Ncmsa",
@@ -277,7 +366,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "for",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -293,7 +382,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "the way",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -309,7 +398,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "to send: reach",
+        "gloss": "he had raised",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HVqp3ms",
@@ -325,7 +414,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand",
+        "gloss": "his hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp3ms",
@@ -341,7 +430,7 @@
           "existing": "ydh",
           "word": 7
         },
-        "gloss": "Jew",
+        "gloss": "against the Jews",
         "language": "he",
         "lemma": "יְהוּדִי",
         "morph": "HRd/Ngmpa",

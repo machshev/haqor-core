@@ -1,6 +1,55 @@
 {
   "book": 34,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "became known",
+        "position": 0
+      },
+      {
+        "gloss": "The plot",
+        "position": 1
+      },
+      {
+        "gloss": "to Mordecai",
+        "position": 2
+      },
+      {
+        "gloss": "who reported it",
+        "position": 3
+      },
+      {
+        "gloss": "to Esther",
+        "position": 4
+      },
+      {
+        "gloss": "Queen",
+        "position": 5
+      },
+      {
+        "gloss": "then told",
+        "position": 6
+      },
+      {
+        "gloss": "Esther",
+        "position": 7
+      },
+      {
+        "gloss": "the king",
+        "position": 8
+      },
+      {
+        "gloss": "in name",
+        "position": 9
+      },
+      {
+        "gloss": "Mordecai’s",
+        "position": 10
+      }
+    ],
+    "translation": "[The plot|1] [became known|0] [to Mordecai|2], [who reported it|3] [to|4] [Queen|5] [Esther|4]. [Esther|7] [then told|6] [the king|8] [in|9] [Mordecai’s|10] [name|9]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "to know",
+        "gloss": "became known",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HC/VNw3ms",
@@ -26,7 +75,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "word: thing",
+        "gloss": "The plot",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HTd/Ncmsa",
@@ -42,7 +91,7 @@
           "existing": "maoreddeaokay",
           "word": 0
         },
-        "gloss": "Mordecai",
+        "gloss": "to Mordecai",
         "language": "he",
         "lemma": "מׇרְדֳּכַי",
         "morph": "HR/Np",
@@ -59,7 +108,7 @@
           "existing": "ngd",
           "word": 0
         },
-        "gloss": "to tell",
+        "gloss": "who reported it",
         "language": "he",
         "lemma": "נָגַד",
         "morph": "HC/Vhw3ms",
@@ -77,7 +126,7 @@
           },
           "word": 0
         },
-        "gloss": "Esther",
+        "gloss": "to Esther",
         "language": "he",
         "lemma": "אֶסְתֵּר",
         "morph": "HR/Np",
@@ -94,7 +143,7 @@
           "existing": "mlk",
           "word": 4
         },
-        "gloss": "queen",
+        "gloss": "Queen",
         "language": "he",
         "lemma": "מַלְכָּה",
         "morph": "HTd/Ncfsa",
@@ -110,7 +159,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "then told",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3fs",
@@ -145,7 +194,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "the king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HRd/Ncmsa",
@@ -161,7 +210,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "name",
+        "gloss": "in name",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HR/Ncmsc",
@@ -177,7 +226,7 @@
           "existing": "maoreddeaokay",
           "word": 0
         },
-        "gloss": "Mordecai",
+        "gloss": "Mordecai’s",
         "language": "he",
         "lemma": "מׇרְדֳּכַי",
         "morph": "HNp",

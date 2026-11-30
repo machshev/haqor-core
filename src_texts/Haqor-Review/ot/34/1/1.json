@@ -1,6 +1,63 @@
 {
   "book": 34,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "This happened",
+        "position": 0
+      },
+      {
+        "gloss": "in the days of",
+        "position": 1
+      },
+      {
+        "gloss": "Ahasuerus",
+        "position": 2
+      },
+      {
+        "gloss": "the same",
+        "position": 3
+      },
+      {
+        "gloss": "Ahasuerus",
+        "position": 4
+      },
+      {
+        "gloss": "who ruled",
+        "position": 5
+      },
+      {
+        "gloss": "from India",
+        "position": 6
+      },
+      {
+        "gloss": "to",
+        "position": 7
+      },
+      {
+        "gloss": "Cush",
+        "position": 8
+      },
+      {
+        "gloss": "seven",
+        "position": 9
+      },
+      {
+        "gloss": "and twenty",
+        "position": 10
+      },
+      {
+        "gloss": "a hundred",
+        "position": 11
+      },
+      {
+        "gloss": "provinces",
+        "position": 12
+      }
+    ],
+    "translation": "[This happened|0] [in the days of|1] [Ahasuerus|2], [the same|3] [Ahasuerus|4] [who ruled|5] [a hundred|11] [and twenty|10]-[seven|9] [provinces|12] [from India|6] [to|7] [Cush|8]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "to be",
+        "gloss": "This happened",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -26,7 +83,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "day",
+        "gloss": "in the days of",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HR/Ncmpc",
@@ -59,7 +116,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he/she/it",
+        "gloss": "the same",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -92,7 +149,7 @@
           "existing": "mlk",
           "word": 1
         },
-        "gloss": "to reign",
+        "gloss": "who ruled",
         "language": "he",
         "lemma": "מָלַךְ",
         "morph": "HTd/Vqrmsa",
@@ -110,7 +167,7 @@
           },
           "word": 0
         },
-        "gloss": "India",
+        "gloss": "from India",
         "language": "he",
         "lemma": "הֹדּוּ",
         "morph": "HR/Np",
@@ -127,7 +184,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "till",
+        "gloss": "to",
         "language": "he",
         "lemma": "עַד",
         "morph": "HC/R",
@@ -175,7 +232,7 @@
           "existing": "3cr",
           "word": 1
         },
-        "gloss": "twenty",
+        "gloss": "and twenty",
         "language": "he",
         "lemma": "עֶשְׂרִים",
         "morph": "HC/Acbpa",
@@ -191,7 +248,7 @@
           "existing": "m2h",
           "word": 0
         },
-        "gloss": "hundred",
+        "gloss": "a hundred",
         "language": "he",
         "lemma": "מֵאָה",
         "morph": "HC/Acbsa",
@@ -207,7 +264,7 @@
           "existing": "dyn",
           "word": 2
         },
-        "gloss": "province",
+        "gloss": "provinces",
         "language": "he",
         "lemma": "מְדִינָה",
         "morph": "HNcfsa",

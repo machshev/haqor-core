@@ -1,6 +1,111 @@
 {
   "book": 34,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In the month",
+        "position": 0
+      },
+      {
+        "gloss": "first",
+        "position": 1
+      },
+      {
+        "gloss": "that is",
+        "position": 2
+      },
+      {
+        "gloss": "the month of",
+        "position": 3
+      },
+      {
+        "gloss": "Nisan",
+        "position": 4
+      },
+      {
+        "gloss": "years",
+        "position": 5
+      },
+      {
+        "gloss": "two",
+        "position": 6
+      },
+      {
+        "gloss": "after the tenth year",
+        "position": 7
+      },
+      {
+        "gloss": "of King",
+        "position": 8
+      },
+      {
+        "gloss": "Ahasuerus’s reign",
+        "position": 9
+      },
+      {
+        "gloss": "was cast",
+        "position": 10
+      },
+      {
+        "gloss": "Pur",
+        "position": 11
+      },
+      {
+        "gloss": "that is",
+        "position": 12
+      },
+      {
+        "gloss": "the lot",
+        "position": 13
+      },
+      {
+        "gloss": "before",
+        "position": 14
+      },
+      {
+        "gloss": "Haman",
+        "position": 15
+      },
+      {
+        "gloss": "for one day",
+        "position": 16
+      },
+      {
+        "gloss": "after another",
+        "position": 17
+      },
+      {
+        "gloss": "and one month",
+        "position": 18
+      },
+      {
+        "gloss": "after another The month chosen was",
+        "position": 19
+      },
+      {
+        "gloss": "the second",
+        "position": 20
+      },
+      {
+        "gloss": "after the tenth",
+        "position": 21
+      },
+      {
+        "gloss": "that is",
+        "position": 22
+      },
+      {
+        "gloss": "the month of",
+        "position": 23
+      },
+      {
+        "gloss": "Adar",
+        "position": 24
+      }
+    ],
+    "translation": "[In the|0] [first|1] [month|0], [that is|2], [the month of|3] [Nisan|4], [two|6] [years|5] [after the tenth year|7] [of King|8] [Ahasuerus’s reign|9], [Pur|11], [that is|12], [the lot|13], [was cast|10] [before|14] [Haman|15] [for one day|16] [after another|17] [and one month|18] [after another|19]. [The month chosen was|19] [the second|20] [after the tenth|21], [that is|22], [the month of|23] [Adar|24]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +115,7 @@
           "existing": "7dx",
           "word": 0
         },
-        "gloss": "month",
+        "gloss": "In the month",
         "language": "he",
         "lemma": "חֹדֶשׁ",
         "morph": "HRd/Ncmsa",
@@ -42,7 +147,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he/she/it",
+        "gloss": "that is",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -58,7 +163,7 @@
           "existing": "7dx",
           "word": 0
         },
-        "gloss": "month",
+        "gloss": "the month of",
         "language": "he",
         "lemma": "חֹדֶשׁ",
         "morph": "HNcmsc",
@@ -91,7 +196,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "year",
+        "gloss": "years",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HR/Ncfsc",
@@ -123,7 +228,7 @@
           "existing": "3cr",
           "word": 0
         },
-        "gloss": "ten",
+        "gloss": "after the tenth year",
         "language": "he",
         "lemma": "עָשָׂר",
         "morph": "HAcfsa",
@@ -139,7 +244,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "of King",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HRd/Ncmsa",
@@ -155,7 +260,7 @@
           "existing": "2ea7axeweerwox",
           "word": 0
         },
-        "gloss": "Ahasuerus",
+        "gloss": "Ahasuerus’s reign",
         "language": "he",
         "lemma": "אֲחַשְׁוֵרוֹשׁ",
         "morph": "HNp",
@@ -172,7 +277,7 @@
           "existing": "npl",
           "word": 0
         },
-        "gloss": "to fall: allot",
+        "gloss": "was cast",
         "language": "he",
         "lemma": "נָפַל",
         "morph": "HVhp3ms",
@@ -190,7 +295,7 @@
           },
           "word": 1
         },
-        "gloss": "lot",
+        "gloss": "Pur",
         "language": "he",
         "lemma": "פּוּר",
         "morph": "HNcmsa",
@@ -207,7 +312,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he/she/it",
+        "gloss": "that is",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -223,7 +328,7 @@
           "existing": "grl",
           "word": 0
         },
-        "gloss": "allotted",
+        "gloss": "the lot",
         "language": "he",
         "lemma": "גּוֹרָל",
         "morph": "HTd/Ncmsa",
@@ -239,7 +344,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "face: before",
+        "gloss": "before",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc",
@@ -274,7 +379,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "day",
+        "gloss": "for one day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HR/Ncmsa",
@@ -290,7 +395,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "day",
+        "gloss": "after another",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HR/Ncmsa",
@@ -306,7 +411,7 @@
           "existing": "7dx",
           "word": 0
         },
-        "gloss": "month",
+        "gloss": "and one month",
         "language": "he",
         "lemma": "חֹדֶשׁ",
         "morph": "HC/R/Ncmsa",
@@ -322,7 +427,7 @@
           "existing": "7dx",
           "word": 0
         },
-        "gloss": "month",
+        "gloss": "after another The month chosen was",
         "language": "he",
         "lemma": "חֹדֶשׁ",
         "morph": "HR/Ncmsa",
@@ -338,7 +443,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "two",
+        "gloss": "the second",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HAcmda",
@@ -354,7 +459,7 @@
           "existing": "3cr",
           "word": 0
         },
-        "gloss": "ten",
+        "gloss": "after the tenth",
         "language": "he",
         "lemma": "עָשָׂר",
         "morph": "HAcmsa",
@@ -370,7 +475,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he/she/it",
+        "gloss": "that is",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -386,7 +491,7 @@
           "existing": "7dx",
           "word": 0
         },
-        "gloss": "month",
+        "gloss": "the month of",
         "language": "he",
         "lemma": "חֹדֶשׁ",
         "morph": "HNcmsc",

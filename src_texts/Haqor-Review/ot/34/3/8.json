@@ -1,6 +1,119 @@
 {
   "book": 34,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "said",
+        "position": 0
+      },
+      {
+        "gloss": "Haman",
+        "position": 1
+      },
+      {
+        "gloss": "to King",
+        "position": 2
+      },
+      {
+        "gloss": "Ahasuerus",
+        "position": 3
+      },
+      {
+        "gloss": "There is",
+        "position": 4
+      },
+      {
+        "gloss": "people",
+        "position": 5
+      },
+      {
+        "gloss": "a certain",
+        "position": 6
+      },
+      {
+        "gloss": "scattered",
+        "position": 7
+      },
+      {
+        "gloss": "and dispersed",
+        "position": 8
+      },
+      {
+        "gloss": "among",
+        "position": 9
+      },
+      {
+        "gloss": "the peoples",
+        "position": 10
+      },
+      {
+        "gloss": "of all",
+        "position": 11
+      },
+      {
+        "gloss": "the provinces of",
+        "position": 12
+      },
+      {
+        "gloss": "your kingdom",
+        "position": 13
+      },
+      {
+        "gloss": "Their laws",
+        "position": 14
+      },
+      {
+        "gloss": "differ",
+        "position": 15
+      },
+      {
+        "gloss": "from those of every other",
+        "position": 16
+      },
+      {
+        "gloss": "people",
+        "position": 17
+      },
+      {
+        "gloss": "the",
+        "position": 18
+      },
+      {
+        "gloss": "laws",
+        "position": 19
+      },
+      {
+        "gloss": "of the king",
+        "position": 20
+      },
+      {
+        "gloss": "and they do not",
+        "position": 21
+      },
+      {
+        "gloss": "obey",
+        "position": 22
+      },
+      {
+        "gloss": "to the king",
+        "position": 23
+      },
+      {
+        "gloss": "There is no",
+        "position": 24
+      },
+      {
+        "gloss": "benefit",
+        "position": 25
+      },
+      {
+        "gloss": "in letting them be",
+        "position": 26
+      }
+    ],
+    "translation": "[Haman|1] [said|0] [to King|2] [Ahasuerus|3], “[There is|4] [a certain|6] [people|5] [scattered|7] [and dispersed|8] [among|9] [the peoples|10] [of all|11] [the provinces of|12] [your kingdom|13]. [Their laws|14] [differ|15] [from those of every other|16] [people|17], [and they do not|21] [obey|22] [the|18] [laws|19] [of the king|20]. [There is no|24] [benefit|25] [to the king|23] [in letting them be|26]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +123,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "to say",
+        "gloss": "said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -45,7 +158,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "to King",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HRd/Ncmsa",
@@ -78,7 +191,7 @@
           "existing": "yx",
           "word": 0
         },
-        "gloss": "there",
+        "gloss": "There is",
         "language": "he",
         "lemma": "יֵשׁ",
         "morph": "HTm/Sp3ms",
@@ -110,7 +223,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "one",
+        "gloss": "a certain",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HAcmsa",
@@ -126,7 +239,7 @@
           "existing": "pzr",
           "word": 0
         },
-        "gloss": "to scatter",
+        "gloss": "scattered",
         "language": "he",
         "lemma": "פָּזַר",
         "morph": "HVPsmsa",
@@ -142,7 +255,7 @@
           "existing": "prd",
           "word": 0
         },
-        "gloss": "to separate",
+        "gloss": "and dispersed",
         "language": "he",
         "lemma": "פָּרַד",
         "morph": "HC/VPsmsa",
@@ -158,7 +271,7 @@
           "existing": "byn",
           "word": 0
         },
-        "gloss": "between: among",
+        "gloss": "among",
         "language": "he",
         "lemma": "בַּיִן",
         "morph": "HR",
@@ -174,7 +287,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people",
+        "gloss": "the peoples",
         "language": "he",
         "lemma": "עַם",
         "morph": "HTd/Ncmpa",
@@ -190,7 +303,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "of all",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -206,7 +319,7 @@
           "existing": "dyn",
           "word": 2
         },
-        "gloss": "province",
+        "gloss": "the provinces of",
         "language": "he",
         "lemma": "מְדִינָה",
         "morph": "HNcfpc",
@@ -222,7 +335,7 @@
           "existing": "mlk",
           "word": 3
         },
-        "gloss": "royalty",
+        "gloss": "your kingdom",
         "language": "he",
         "lemma": "מַלְכוּת",
         "morph": "HNcfsc/Sp2ms",
@@ -238,7 +351,7 @@
           "existing": "dt",
           "word": 0
         },
-        "gloss": "law",
+        "gloss": "Their laws",
         "language": "he",
         "lemma": "דָּת",
         "morph": "HC/Ncfpc/Sp3mp",
@@ -254,7 +367,7 @@
           "existing": "xnh",
           "word": 2
         },
-        "gloss": "to change",
+        "gloss": "differ",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HVqrfpa",
@@ -270,7 +383,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "from those of every other",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -302,7 +415,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "the",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -318,7 +431,7 @@
           "existing": "dt",
           "word": 0
         },
-        "gloss": "law",
+        "gloss": "laws",
         "language": "he",
         "lemma": "דָּת",
         "morph": "HNcfpc",
@@ -334,7 +447,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "of the king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -350,7 +463,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "nothing",
+        "gloss": "and they do not",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HTn/Sp3mp",
@@ -366,7 +479,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to make: do",
+        "gloss": "obey",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqrmpa",
@@ -382,7 +495,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "to the king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HC/Rd/Ncmsa",
@@ -398,7 +511,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "nothing",
+        "gloss": "There is no",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HTn",
@@ -414,7 +527,7 @@
           "existing": "xwh",
           "word": 0
         },
-        "gloss": "be like",
+        "gloss": "benefit",
         "language": "he",
         "lemma": "שָׁוָה",
         "morph": "HVqrmsa",
@@ -430,7 +543,7 @@
           "existing": "nw7",
           "word": 0
         },
-        "gloss": "to rest",
+        "gloss": "in letting them be",
         "language": "he",
         "lemma": "נוּחַ",
         "morph": "HR/Vhc/Sp3mp",
