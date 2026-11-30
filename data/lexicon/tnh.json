@@ -3,13 +3,13 @@
   "created": "2026-11-28",
   "root": "תנה",
   "status": "draft",
-  "updated": "2026-11-28",
+  "updated": "2026-11-30",
   "tags": [
     "speech",
     "song"
   ],
-  "gloss": "recount, rehearse",
-  "summary": "A verb found twice, in Judges, in the piel: to tell over again, in song or lament, what was done (Jdg 5:11; 11:40). Its ת is the Aramaic spelling of the older ṯ, and Aramaic tənē and Akkadian šanû join “repeat” with “recount”, so it is most likely the Aramaising form of שָׁנָה “do again”; that tie rests on the cognates alone.",
+  "gloss": "recount, hire, payment",
+  "summary": "Judges uses the piel for recounting deeds in song or lament. In Hosea a verb of the same spelling describes Ephraim hiring allies, and a noun denotes a lover’s payment. The relationship between recounting and hiring is uncertain.",
   "words": [
     {
       "lemma": "תָּנָה",
@@ -57,6 +57,72 @@
             {
               "source": "macula-lxx",
               "locator": "Jdg.11.40, תַנּוֹת → θρηνεῖν; Jdg.5.11, יְתַנּוּ → δώσουσιν"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "אֶתְנָה",
+      "pos": "noun",
+      "gloss": "payment from a lover",
+      "bdb": [
+        "w.bb.ab"
+      ],
+      "gender": "f",
+      "senses": [
+        {
+          "id": "payment-from-a-lover",
+          "gloss": "payment from a lover",
+          "definition": "A payment received from a lover. Israel speaks of her vines and fig trees as the payment her lovers gave her.",
+          "evidence": [
+            {
+              "ref": "Hos.2.14",
+              "role": "defining"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "תָּנָה",
+      "pos": "verb",
+      "gloss": "hire",
+      "bdb": [
+        "w.bb.aa"
+      ],
+      "stems": [
+        {
+          "stem": "hiphil",
+          "gloss": "hire lovers",
+          "senses": [
+            {
+              "id": "hire-lovers",
+              "gloss": "hire lovers",
+              "definition": "To secure someone’s favor by paying for it. Ephraim goes to Assyria and is pictured hiring lovers.",
+              "evidence": [
+                {
+                  "ref": "Hos.8.9",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "qal",
+          "gloss": "hire allies",
+          "senses": [
+            {
+              "id": "hire-allies",
+              "gloss": "hire allies",
+              "definition": "To pay for support. Ephraim seeks allies among the nations.",
+              "evidence": [
+                {
+                  "ref": "Hos.8.10",
+                  "role": "defining"
+                }
+              ]
             }
           ]
         }

@@ -3,18 +3,18 @@
   "root": "חבש",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
-  "gloss": "saddle",
-  "summary": "To fit an animal for riding. Abraham rises early and saddles his donkey for the journey with Isaac.",
+  "updated": "2026-11-30",
+  "gloss": "saddle, bind up",
+  "summary": "Abraham saddles his donkey for a journey. In Hosea, binding up an injury parallels healing those who have been torn.",
   "words": [
     {
       "lemma": "חָבַשׁ",
       "pos": "verb",
-      "gloss": "saddle",
+      "gloss": "saddle, bind up",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "saddle",
+          "gloss": "saddle, bind up",
           "senses": [
             {
               "id": "saddle",
@@ -23,6 +23,21 @@
               "evidence": [
                 {
                   "ref": "Gen.22.3",
+                  "role": "defining"
+                }
+              ]
+            },
+            {
+              "id": "bind-up-a-wound",
+              "gloss": "bind up a wound",
+              "definition": "To dress an injury. Those whom Yahweh struck expect him to bind up their wounds when they return to him.",
+              "evidence": [
+                {
+                  "ref": "Hos.6.1",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Isa.30.26",
                   "role": "defining"
                 }
               ]
