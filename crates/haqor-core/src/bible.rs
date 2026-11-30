@@ -11469,15 +11469,31 @@ mod tests {
         assert_eq!(acts.roots, ["תמן", "סבר", "הוא"]);
         assert_eq!(bible.verse_glosses(44, 14, 7).unwrap(), acts.glosses);
 
-        // Romans 3:16 still uses the first SEDRA gloss for each source word.
-        let romans = bible
-            .chapter_reader_metadata(45, 3, true, false, true, true)
+        // In 1 Corinthians 2:10 the SEDRA homograph is a wave. The reader
+        // follows the reviewed occurrence to the verb "reveal".
+        let (article, _, lexeme) = bible
+            .haqor_lexicon_entry_at(46, 2, 10, 2)
             .unwrap()
-            .remove(&16)
-            .expect("Romans 3:16 metadata");
-        assert_eq!(romans.glosses, ["harassment", "misery", "way"]);
-        assert_eq!(romans.roots, ["שחק", "דוא", "ארח"]);
-        assert_eq!(bible.verse_glosses(45, 3, 16).unwrap(), romans.glosses);
+            .unwrap();
+        assert_eq!(article, "glh");
+        assert_eq!(lexeme, Some(6));
+        assert_eq!(
+            bible.verse_glosses(46, 2, 10).unwrap()[2],
+            "has revealed it"
+        );
+
+        // 2 Corinthians 13:13 uses the first SEDRA gloss for each source word.
+        let corinthians = bible
+            .chapter_reader_metadata(47, 13, true, false, true, true)
+            .unwrap()
+            .remove(&13)
+            .expect("2 Corinthians 13:13 metadata");
+        assert_eq!(corinthians.glosses, ["ask", "peace", "all", "holy"]);
+        assert_eq!(corinthians.roots, ["שאל", "שלם", "כל", "קדש"]);
+        assert_eq!(
+            bible.verse_glosses(47, 13, 13).unwrap(),
+            corinthians.glosses
+        );
 
         // Mark's verse packets carry the contextual gloss on each word.
         let mark = bible
