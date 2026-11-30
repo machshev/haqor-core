@@ -1889,7 +1889,7 @@ mod tests {
                 "SELECT count(*) FROM name_entity e WHERE kind <> 'place' \
                  AND (description LIKE '%living at the time of United Monarchy%' \
                    OR description LIKE '%living at the time of Divided Monarchy%') \
-                 AND name NOT IN ('Ahithophel', 'Hushai', 'Jonadab', 'Zadok', 'Abiathar') \
+                 AND name NOT IN ('Zadok', 'Abiathar') \
                  AND EXISTS (SELECT 1 FROM word_name w WHERE w.entity_id = e.entity_id \
                    AND (w.ref >> 8 IN ((38 << 8) + 12, (38 << 8) + 27) \
                      OR w.ref BETWEEN (9 << 16) + (23 << 8) + 8 AND (9 << 16) + (23 << 8) + 39 \
@@ -1908,6 +1908,15 @@ mod tests {
         let joab = links("Joab", "Son of Zeruiah, David's nephew%");
         assert_eq!(joab.len(), 3, "{joab:?}");
         assert!(joab.contains(&("mother".into(), "Zeruiah".into(), String::new())));
+        // Jonathan "David's uncle" (1 Chronicles 27:32) is not Jonadab, his
+        // nephew.
+        assert_eq!(
+            count(
+                "SELECT count(*) FROM word_name w JOIN name_entity e USING(entity_id) \
+                 WHERE e.name = 'Jonadab' AND w.ref = (38 << 16) + (27 << 8) + 32"
+            ),
+            0
+        );
         // The Hagrites are a people; Mibhar is "the son of the Hagrite".
         assert_eq!(
             count("SELECT count(*) FROM name_entity WHERE name = 'Hagri' AND category = 'Group'"),

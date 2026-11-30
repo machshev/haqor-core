@@ -477,6 +477,21 @@ TIPNR dated most of the Chronicler's names to the divided monarchy.
   captains of the months are men of the thirty, but the text does not say
   it of him.
 
+David's court is described by hand too: Ahithophel and Hushai, Ziba,
+Machir and Barzillai, Shimei son of Gera, Sheba son of Bichri, Jonadab, the
+recorder and secretaries, Ish-bosheth's murderers, Abishag, Nabal, Palti,
+and the house of Abinadab that kept the ark.
+
+- **Jonathan, "David's uncle"** (1 Chronicles 27:32), was tagged as Jonadab,
+  who is David's nephew, the son of his brother Shimeah (2 Samuel 13:3).
+  The verse is retagged to no one. TIPNR's joining of Jonadab to Jonathan
+  son of Shimeah, the giant-killer (2 Samuel 21:21), is kept as "perhaps".
+- **Fathers of Solomon's officers** were taken for David's men of the same
+  name: Hushai the Archite for Baana's father (1 Kings 4:16), Seraiah the
+  secretary for Shisha, father of Elihoreph and Ahijah (4:3), Ahilud for
+  both Jehoshaphat's and Baana's father (4:12), and Shimei of 1 Kings 1:8
+  for the son of Ela (4:18). The links are marked uncertain.
+
 Where the two lists of mighty men have different men in one place (Paarai
 and Naarai, Eliphelet and Eliphal, Bani and Mibhar, Igal and Joel), TIPNR's
 two records are kept, and each summary names the other.
