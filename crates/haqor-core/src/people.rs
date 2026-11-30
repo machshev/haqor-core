@@ -52,6 +52,9 @@ pub struct PersonEntry {
     pub other_names: Vec<String>,
     /// How many parents, partners, siblings and children their record links.
     pub family: u32,
+    /// How many New Testament verses name them: its words are not tagged
+    /// one by one, so [`NameSummary::occurrences`] counts the Hebrew alone.
+    pub new_testament_verses: u32,
 }
 
 /// The verse a record's key (`no7a@Gen.5.29`, `maria@Mat.27.56a`) names.
@@ -90,6 +93,7 @@ impl Bible {
                     sort: PersonSort::parse(&row.get::<_, String>(3)?),
                     other_names: Vec::new(),
                     family: 0,
+                    new_testament_verses: 0,
                 })
             })?
             .collect::<rusqlite::Result<Vec<_>>>()?;
@@ -127,6 +131,18 @@ impl Bible {
         while let Some(row) = rows.next()? {
             if let Some(&i) = index.get(&row.get::<_, u32>(0)?) {
                 people[i].family = row.get(1)?;
+            }
+        }
+        // The New Testament from book 40, packed as `book << 16 | chapter << 8 | verse`.
+        if self.has_table("name_verse")? {
+            let mut verses = conn.prepare(
+                "SELECT entity_id, COUNT(*) FROM data.name_verse WHERE ref >= ?1 GROUP BY entity_id",
+            )?;
+            let mut rows = verses.query([40_i64 << 16])?;
+            while let Some(row) = rows.next()? {
+                if let Some(&i) = index.get(&row.get::<_, u32>(0)?) {
+                    people[i].new_testament_verses = row.get(1)?;
+                }
             }
         }
         Ok(people)
@@ -177,6 +193,9 @@ mod tests {
         let paul = people.iter().find(|p| p.person.name == "Paul").unwrap();
         assert_eq!(paul.sort, PersonSort::Man);
         assert!(paul.first.unwrap().0 >= 40, "{paul:?}");
+        assert_eq!(paul.person.occurrences, 0);
+        assert!(paul.new_testament_verses > 100, "{paul:?}");
+        assert_eq!(ruth.new_testament_verses, 1, "{ruth:?}");
         assert!(people.iter().filter(|p| p.first.is_some()).count() * 100 > people.len() * 99);
     }
 }
