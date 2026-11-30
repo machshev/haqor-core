@@ -11573,7 +11573,7 @@ mod tests {
         assert_eq!(article, "rw7");
         assert_eq!(lexeme, Some(10));
 
-        // Galatians 5:9 still uses the first SEDRA gloss at each position.
+        // The leaven saying in Galatians keeps the reviewed glosses in Syriac order.
         let galatians = bible
             .chapter_reader_metadata(48, 5, true, false, true, true)
             .unwrap()
@@ -11581,9 +11581,25 @@ mod tests {
             .expect("Galatians 5:9 metadata");
         assert_eq!(
             galatians.glosses,
-            ["leaven", "little", "all", "lump (of dough)", "leaven"]
+            ["leaven", "A little", "the whole", "mass", "leavens"]
         );
         assert_eq!(bible.verse_glosses(48, 5, 9).unwrap(), galatians.glosses);
+
+        // The preposition in "from among the dead" belongs to "among".
+        let (article, _, lexeme) = bible.haqor_lexicon_entry_at(48, 1, 1, 17).unwrap().unwrap();
+        assert_eq!((article.as_str(), lexeme), ("byn", Some(10)));
+
+        // Ephesians 4:5 still uses the first SEDRA gloss at each position.
+        let ephesians = bible
+            .chapter_reader_metadata(49, 4, true, false, true, true)
+            .unwrap()
+            .remove(&5)
+            .expect("Ephesians 4:5 metadata");
+        assert_eq!(
+            ephesians.glosses,
+            ["one", "he", "for", "lord", "one", "faith", "one", "baptism"]
+        );
+        assert_eq!(bible.verse_glosses(49, 4, 5).unwrap(), ephesians.glosses);
 
         // Mark's verse packets carry the contextual gloss on each word.
         let mark = bible
