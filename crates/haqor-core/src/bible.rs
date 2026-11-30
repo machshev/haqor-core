@@ -11430,7 +11430,7 @@ mod tests {
         }
         let bible = Bible::open(&data).unwrap();
 
-        // Luke 1:37 has five distinct SEDRA glosses, in source-token order.
+        // Luke 1:37 puts "task" last in Syriac and earlier in the English.
         let text = bible.get(42, 1, 37).unwrap();
         let verse = bible
             .chapter_reader_metadata(42, 1, true, false, true, true)
@@ -11440,11 +11440,21 @@ mod tests {
         assert_eq!(verse.glosses.len(), text.split_whitespace().count());
         assert_eq!(
             verse.glosses,
-            ["because", "no", "stubborn", "God", "something"]
+            ["For", "no", "is difficult", "for God", "task"]
         );
         assert_eq!(verse.roots.len(), verse.glosses.len());
         assert_eq!(&verse.roots[2..4], ["עטל", "אלה"]);
         assert_eq!(bible.verse_glosses(42, 1, 37).unwrap(), verse.glosses);
+
+        // John 11:35 still reads the first SEDRA gloss for each source word.
+        let john = bible
+            .chapter_reader_metadata(43, 11, true, false, true, true)
+            .unwrap()
+            .remove(&35)
+            .expect("John 11:35 metadata");
+        assert_eq!(john.glosses, ["come", "be", "tear", "Jesus"]);
+        assert_eq!(john.roots, ["אתא", "הוא", "דמע", "ישוע"]);
+        assert_eq!(bible.verse_glosses(43, 11, 35).unwrap(), john.glosses);
 
         // Mark's verse packets carry the contextual gloss on each word.
         let mark = bible
