@@ -14,7 +14,9 @@
     { "from": "3eadiynwo@2Sa.23.8", "name": "Adino", "to": "yaaxaobe3aam@2Sa.23.8", "refs": ["2Sa.23.8"], "note": "\"Josheb-basshebeth a Tahchemonite, chief of the captains: he was Adino the Eznite\" (2 Samuel 23:8). The verse says Adino is the man it has just named, Jashobeam of 1 Chronicles 11:11." },
     { "from": "ywonaadaab@2Sa.13.3", "name": "Jonadab", "refs": ["1Ch.27.32"], "note": "Jonathan, \"David's uncle\", a counsellor, a man of understanding and a scribe. Jonadab is David's nephew, the son of his brother Shimeah (2 Samuel 13:3); no record is kept of the uncle." },
     { "from": "yeexww3a@1Ch.24.11", "name": "Jeshua", "to": "yehwoxww3a@Ezr.2.2", "refs": ["Ezr.10.18"], "note": "\"The sons of Jeshua the son of Jozadak\" are the house of the high priest of the return (Ezra 3:2; Haggai 1:1, Joshua the son of Jehozadak), not of the ninth course of priests under David." },
-    { "from": "ywo9aadaaq@Ezr.10.18", "name": "Jozadak", "to": "yehwo9aadaaq@1Ch.6.14", "refs": ["Ezr.10.18"], "note": "Jozadak the father of Jeshua is Jehozadak the father of the high priest (Ezra 3:2; Haggai 1:1), who went into exile (1 Chronicles 6:15)." }
+    { "from": "ywo9aadaaq@Ezr.10.18", "name": "Jozadak", "to": "yehwo9aadaaq@1Ch.6.14", "refs": ["Ezr.10.18"], "note": "Jozadak the father of Jeshua is Jehozadak the father of the high priest (Ezra 3:2; Haggai 1:1), who went into exile (1 Chronicles 6:15)." },
+    { "from": "zaera7@Gen.46.10", "name": "Zerah", "to": "zaera7@Gen.38.30", "refs": ["Num.26.20", "Jos.7.17", "1Ch.27.11", "1Ch.27.13"], "note": "The Zerahite clan of Judah, of Achan and of David's captains Sibbecai and Maharai, is named from Zerah the son of Judah, not Zerah the son of Simeon." },
+    { "from": "cwokowo@1Ch.4.18", "name": "Soco", "to": "cwokoh@Jos.15.35", "refs": ["2Ch.11.7", "2Ch.28.18"], "note": "The town Socoh of the lowland, which Rehoboam fortified and the Philistines took under Ahaz, not the son of Heber." }
   ],
   "drops": [
     { "key": "father-of-hilkiah@Jer.32.7", "name": "father of Hilkiah", "note": "A father TIPNR inferred for Hilkiah and Shallum, to make them brothers. Shallum is Jeremiah's uncle (Jeremiah 32:7); his father and Hilkiah's is not named." },
@@ -49,7 +51,8 @@
     { "key": "a-wife-of-solomon@1Ki.4.11", "name": "a wife of Solomon", "note": "A wife TIPNR inferred for Solomon, as mother of Taphath and Basemath. The text names their father alone (1 Kings 4:11, 15)." },
     { "key": "a-wife-of-jerahmeel@1Ch.2.26", "name": "a wife of Jerahmeel", "note": "A wife TIPNR inferred for Jerahmeel, as mother of Ram, Bunah, Oren, Ozem and Ahijah, from \"Jerahmeel had another wife\" (1 Chronicles 2:26). The first is not named, unless Ahijah, last named in 2:25, is she." },
     { "key": "father-of-hodiah@1Ch.4.19", "name": "father of Hodiah", "note": "A father TIPNR inferred to make Hodiah and Naham siblings, from \"the wife of Hodiah, the sister of Naham\" (1 Chronicles 4:19). The verse does not name a father, nor settle whether Hodiah is the wife or her husband." },
-    { "key": "a-wife-of-hezron@1Ch.2.9", "name": "a wife of Hezron", "note": "A wife TIPNR inferred for Hezron as mother of Jerahmeel and Caleb. The text names none; his named wives are the daughter of Machir and Abijah (1 Chronicles 2:21, 24)." }
+    { "key": "a-wife-of-hezron@1Ch.2.9", "name": "a wife of Hezron", "note": "A wife TIPNR inferred for Hezron as mother of Jerahmeel and Caleb. The text names none; his named wives are the daughter of Machir and Abijah (1 Chronicles 2:21, 24)." },
+    { "key": "a-wife-of-simeon@Gen.46.10", "name": "a wife of Simeon", "note": "A wife TIPNR inferred for Simeon as mother of all his sons but Shaul. The text names only Shaul's mother, \"the Canaanite woman\" (Genesis 46:10)." }
   ],
   "people": [
     {
@@ -1032,7 +1035,7 @@
     { "key": "bbilehaah@Gen.29.29", "name": "Bilhah", "description": "Rachel's maid, given to Jacob; mother of Dan and Naphtali" },
     { "key": "zileppaah@Gen.29.24", "name": "Zilpah", "description": "Leah's maid, given to Jacob; mother of Gad and Asher" },
     { "key": "re2wwbeen@Gen.29.32", "name": "Reuben", "description": "Firstborn of Jacob, by Leah; father of the tribe of Reuben" },
-    { "key": "xime3won@Gen.29.33", "name": "Simeon", "description": "Second son of Jacob, by Leah; father of the tribe of Simeon" },
+    { "key": "xime3won@Gen.29.33", "name": "Simeon", "description": "Second son of Jacob, by Leah; father of the tribe of Simeon", "unlink": [["partner", "a-wife-of-simeon@Gen.46.10"]] },
     { "key": "leewiy@Gen.29.34", "name": "Levi", "description": "Third son of Jacob, by Leah; father of the Levites, ancestor of Moses and Aaron" },
     { "key": "ddaan@Gen.30.6", "name": "Dan", "description": "Fifth son of Jacob, by Bilhah; father of the tribe of Dan" },
     { "key": "napettaaliy@Gen.30.8", "name": "Naphtali", "description": "Sixth son of Jacob, by Bilhah; father of the tribe of Naphtali" },
@@ -1558,7 +1561,6 @@
       ]
     },
     { "key": "yiteraan@1Ch.7.37", "name": "Ithran", "names": [{"name": "Jether", "kind": "perhaps", "note": "1 Chronicles 7:38, \"the sons of Jether\", following a list of Zophah's sons that has Ithran but no Jether (7:37)"}] },
-    { "key": "yaakiyn@Gen.46.10", "name": "Jachin", "names": [{"name": "Jarib", "kind": "also", "note": "1 Chronicles 4:24, among Simeon's sons, where Genesis 46:10 and Numbers 26:12 have Jachin"}] },
     { "key": "ya7e9e2eel@Gen.46.24", "name": "Jahzeel", "names": [{"name": "Jahziel", "kind": "spelling", "note": "1 Chronicles 7:13"}] },
     { "key": "yaaxwwb@Gen.46.13", "name": "Jashub", "names": [{"name": "Yob", "kind": "spelling", "note": "Genesis 46:13, Issachar's third son (Iob, or Job, in some translations); Jashub in Numbers 26:24 and 1 Chronicles 7:1"}] },
     { "key": "ye2aateray@1Ch.6.21", "name": "Jeatherai", "names": [{"name": "Ethni", "kind": "also", "note": "1 Chronicles 6:41, in Asaph's line: \"Ethni, the son of Zerah\"; the line of Gershom in 6:21 has \"Zerah his son, Jeatherai his son\""}] },
@@ -1632,7 +1634,6 @@
     },
     { "key": "yehwo9aadaaq@1Ch.6.14", "name": "Jehozadak", "names": [{"name": "Jozadak", "kind": "spelling", "note": "the short form, in Ezra and Nehemiah (Ezra 3:2; Nehemiah 12:26)"}] },
     { "key": "yehwwkal@Jer.37.3", "name": "Jehucal", "names": [{"name": "Jucal", "kind": "spelling", "note": "the short form: Jeremiah 38:1, \"Jucal the son of Shelemiah\", as Jehucal is in 37:3"}] },
-    { "key": "yemww2eel@Gen.46.10", "name": "Jemuel", "names": [{"name": "Nemuel", "kind": "spelling", "note": "Numbers 26:12 and 1 Chronicles 4:24, where Genesis 46:10 and Exodus 6:15 have Jemuel, Simeon's first son"}] },
     { "key": "yeriymwot@1Ch.23.23", "name": "Jerimoth", "names": [{"name": "Jeremoth", "kind": "spelling", "note": "1 Chronicles 23:23, where 24:30 has Jerimoth, the son of Mushi"}] },
     { "key": "yerwwxaa2@2Ki.15.33", "name": "Jerusha", "names": [{"name": "Jerushah", "kind": "spelling", "note": "2 Chronicles 27:1, where 2 Kings 15:33 has Jerusha"}], "description": "Daughter of Zadok; wife of Uzziah, mother of King Jotham" },
     {
@@ -2028,7 +2029,6 @@
     { "key": "2wwriy2eel@1Ch.6.24", "name": "Uriel", "names": [{"name": "Zephaniah", "kind": "also", "note": "1 Chronicles 6:36, in Heman's line: \"Azariah, the son of Zephaniah, the son of Tahath\"; the line of Kohath in 6:24 has \"Tahath his son, Uriel his son, Uzziah his son\""}] },
     { "key": "3uzziyyaahww@1Ch.6.24", "name": "Uzziah", "names": [{"name": "Azariah", "kind": "also", "note": "1 Chronicles 6:36, in Heman's line, where the line of Kohath in 6:24 has Uzziah; King Uzziah bears the same two names"}] },
     { "key": "zabeddiy@Jos.7.1", "name": "Zabdi", "names": [{"name": "Zimri", "kind": "also", "note": "1 Chronicles 2:6, the first of Zerah's sons, where Joshua 7:1 has Zabdi the son of Zerah, grandfather of Achan"}] },
-    { "key": "zaera7@Gen.46.10", "name": "Zerah", "names": [{"name": "Zohar", "kind": "also", "note": "Genesis 46:10 and Exodus 6:15, of Simeon's son; Zerah in Numbers 26:13 and 1 Chronicles 4:24. Both names speak of shining"}] },
     { "key": "zera7eyaah@1Ch.6.6", "name": "Zerahiah", "names": [{"name": "Ahitub", "kind": "perhaps", "note": "1 Chronicles 9:11 and Nehemiah 11:11 have \"Zadok, the son of Meraioth, the son of Ahitub\". In 1 Chronicles 6:6-8 Meraioth is Zerahiah's son, and Ahitub is Zadok's father, two generations after Meraioth. TIPNR takes this Ahitub for Zerahiah; he may be Zadok's father, the order differing"}] },
     {
       "key": "zerubbaabael@1Ch.3.19",
@@ -10728,6 +10728,860 @@
       "description": "Son of Shobal, of Judah; father of Jahath",
       "summary": [
         "\"The sons of Shobal, the father of Kiriath-jearim: Haroeh, half of the Menuhoth\" (1 Chronicles 2:52). Haroeh is read as Reaiah, \"Reaiah the son of Shobal fathered Jahath\" (4:2)."
+      ]
+    },
+    {
+      "key": "yemww2eel@Gen.46.10",
+      "name": "Jemuel",
+      "note": "TIPNR gave him and his brothers a mother it inferred, who is dropped.",
+      "names": [{"name": "Nemuel", "kind": "spelling", "note": "Numbers 26:12 and 1 Chronicles 4:24, where Genesis 46:10 and Exodus 6:15 have Jemuel, Simeon's first son"}],
+      "description": "First son of Simeon; father of the Nemuelite clan",
+      "summary": [
+        "First named of the sons of Simeon who went down to Egypt (Genesis 46:10; Exodus 6:15). Numbers 26:12 and 1 Chronicles 4:24 write him Nemuel, from whom the Nemuelite clan is named."
+      ],
+      "unlink": [["mother", "a-wife-of-simeon@Gen.46.10"]]
+    },
+    {
+      "key": "yaamiyn@Gen.46.10",
+      "name": "Jamin",
+      "note": "TIPNR gave him and his brothers a mother it inferred, who is dropped.",
+      "description": "Son of Simeon; father of the Jaminite clan",
+      "summary": [
+        "Son of Simeon who went down to Egypt, father of the Jaminite clan (Genesis 46:10; Exodus 6:15; Numbers 26:12; 1 Chronicles 4:24)."
+      ],
+      "unlink": [["mother", "a-wife-of-simeon@Gen.46.10"]]
+    },
+    {
+      "key": "2ohad@Gen.46.10",
+      "name": "Ohad",
+      "note": "TIPNR gave him and his brothers a mother it inferred, who is dropped.",
+      "description": "Son of Simeon",
+      "summary": [
+        "Son of Simeon who went down to Egypt (Genesis 46:10; Exodus 6:15). He is not in the clans of Simeon in Numbers 26:12-14, nor in 1 Chronicles 4:24."
+      ],
+      "unlink": [["mother", "a-wife-of-simeon@Gen.46.10"]]
+    },
+    {
+      "key": "yaakiyn@Gen.46.10",
+      "name": "Jachin",
+      "note": "TIPNR gave him and his brothers a mother it inferred, who is dropped.",
+      "names": [{"name": "Jarib", "kind": "also", "note": "1 Chronicles 4:24, among Simeon's sons, where Genesis 46:10 and Numbers 26:12 have Jachin"}],
+      "description": "Son of Simeon; father of the Jachinite clan",
+      "summary": [
+        "Son of Simeon who went down to Egypt, father of the Jachinite clan (Genesis 46:10; Exodus 6:15; Numbers 26:12). 1 Chronicles 4:24 names Jarib in his place."
+      ],
+      "unlink": [["mother", "a-wife-of-simeon@Gen.46.10"]]
+    },
+    {
+      "key": "zaera7@Gen.46.10",
+      "name": "Zerah",
+      "note": "TIPNR gave him and his brothers a mother it inferred, who is dropped. The Zerahites of Judah (Numbers 26:20; Joshua 7:17; 1 Chronicles 27:11, 13) were tagged as his and are retagged to Zerah the son of Judah.",
+      "names": [{"name": "Zohar", "kind": "also", "note": "Genesis 46:10 and Exodus 6:15, of Simeon's son; Zerah in Numbers 26:13 and 1 Chronicles 4:24. Both names speak of shining"}],
+      "description": "Son of Simeon; father of the Zerahite clan of Simeon",
+      "summary": [
+        "Son of Simeon, called Zohar in Genesis 46:10 and Exodus 6:15, and Zerah, father of the Zerahite clan of Simeon, in Numbers 26:13 and 1 Chronicles 4:24.",
+        "He is not Zerah the son of Judah, from whom come the Zerahites of Achan and of David's captains Sibbecai and Maharai (Joshua 7:17; 1 Chronicles 27:11, 13)."
+      ],
+      "unlink": [["mother", "a-wife-of-simeon@Gen.46.10"]]
+    },
+    {
+      "key": "xaa2wwl@Gen.46.10",
+      "name": "Shaul",
+      "description": "Son of Simeon by a Canaanite woman; father of the Shaulite clan",
+      "summary": [
+        "\"Shaul the son of the Canaanite woman\", last named of the sons of Simeon who went down to Egypt, father of the Shaulite clan (Genesis 46:10; Exodus 6:15; Numbers 26:13).",
+        "His line runs Shallum, Mibsam, Mishma, Hammuel, Zaccur and Shimei, who had sixteen sons and six daughters (1 Chronicles 4:24-27)."
+      ]
+    },
+    {
+      "key": "xallwwm@1Ch.4.25",
+      "name": "Shallum",
+      "description": "Son of Shaul son of Simeon; father of Mibsam",
+      "summary": [
+        "\"Shaul; Shallum his son, Mibsam his son, Mishma his son\" (1 Chronicles 4:24-25)."
+      ]
+    },
+    {
+      "key": "mibecaam@1Ch.4.25",
+      "name": "Mibsam",
+      "description": "Of Simeon, son of Shallum; father of Mishma",
+      "summary": [
+        "Son of Shallum and father of Mishma, in the line of Shaul son of Simeon (1 Chronicles 4:25). Mibsam and Mishma are also names of sons of Ishmael (Genesis 25:13-14)."
+      ]
+    },
+    {
+      "key": "mixemaa3@1Ch.4.25",
+      "name": "Mishma",
+      "description": "Of Simeon, son of Mibsam; father of Hammuel",
+      "summary": [
+        "Son of Mibsam; \"the sons of Mishma: Hammuel his son, Zaccur his son, Shimei his son\" (1 Chronicles 4:25-26)."
+      ]
+    },
+    {
+      "key": "7ammww2eel@1Ch.4.26",
+      "name": "Hammuel",
+      "description": "Of Simeon, son of Mishma; father of Zaccur",
+      "summary": [
+        "Son of Mishma and father of Zaccur, in the line of Shaul son of Simeon (1 Chronicles 4:26)."
+      ]
+    },
+    {
+      "key": "zakkwwr@1Ch.4.26",
+      "name": "Zaccur",
+      "description": "Of Simeon, son of Hammuel; father of Shimei",
+      "summary": [
+        "Son of Hammuel and father of Shimei, in the line of Shaul son of Simeon (1 Chronicles 4:26)."
+      ]
+    },
+    {
+      "key": "xime3iy@1Ch.4.26",
+      "name": "Shimei",
+      "description": "Of Simeon, son of Zaccur, who had sixteen sons and six daughters",
+      "summary": [
+        "Son of Zaccur. \"Shimei had sixteen sons and six daughters, but his brothers had not many children, nor did all their clan multiply like the sons of Judah\" (1 Chronicles 4:26-27)."
+      ]
+    },
+    {
+      "key": "ya7at@1Ch.4.2",
+      "name": "Jahath",
+      "description": "Of Judah, son of Reaiah son of Shobal; father of Ahumai and Lahad",
+      "summary": [
+        "\"Reaiah the son of Shobal fathered Jahath, and Jahath fathered Ahumai and Lahad. These are the clans of the Zorathites\" (1 Chronicles 4:2)."
+      ]
+    },
+    {
+      "key": "2ea7wwmay@1Ch.4.2",
+      "name": "Ahumai",
+      "description": "Of Judah, son of Jahath; of the clans of the Zorathites",
+      "summary": [
+        "Son of Jahath, named with Lahad as the clans of the Zorathites (1 Chronicles 4:2)."
+      ]
+    },
+    {
+      "key": "laahad@1Ch.4.2",
+      "name": "Lahad",
+      "description": "Of Judah, son of Jahath; of the clans of the Zorathites",
+      "summary": [
+        "Son of Jahath, named with Ahumai as the clans of the Zorathites (1 Chronicles 4:2)."
+      ]
+    },
+    {
+      "key": "yizere3ae2l@1Ch.4.3",
+      "name": "Jezreel",
+      "description": "Of Judah, of \"the father of Etam\", named among the sons of Hur",
+      "summary": [
+        "\"These were the father of Etam: Jezreel, Ishma and Idbash; and the name of their sister was Hazzelelponi\" (1 Chronicles 4:3). The next verse closes \"these were the sons of Hur\"; whether they are reckoned to him is not plain."
+      ]
+    },
+    {
+      "key": "yixemaa2@1Ch.4.3",
+      "name": "Ishma",
+      "description": "Of Judah, of \"the father of Etam\", named among the sons of Hur",
+      "summary": [
+        "Named with Jezreel and Idbash as \"the father of Etam\" (1 Chronicles 4:3)."
+      ]
+    },
+    {
+      "key": "yidebbaax@1Ch.4.3",
+      "name": "Idbash",
+      "description": "Of Judah, of \"the father of Etam\", named among the sons of Hur",
+      "summary": [
+        "Named with Jezreel and Ishma as \"the father of Etam\" (1 Chronicles 4:3)."
+      ]
+    },
+    {
+      "key": "ha99elaeleppwoniy@1Ch.4.3",
+      "name": "Hazzelelponi",
+      "description": "Sister of Jezreel, Ishma and Idbash, of Judah",
+      "summary": [
+        "\"The name of their sister was Hazzelelponi\" (1 Chronicles 4:3)."
+      ]
+    },
+    {
+      "key": "ppenww2eel@1Ch.4.4",
+      "name": "Penuel",
+      "description": "Of Judah, son of Hur; father of Gedor",
+      "summary": [
+        "\"Penuel the father of Gedor, and Ezer the father of Hushah: these were the sons of Hur, the firstborn of Ephrathah, the father of Bethlehem\" (1 Chronicles 4:4). He is not Penuel of Benjamin (8:25)."
+      ]
+    },
+    {
+      "key": "3eezaer@1Ch.4.4",
+      "name": "Ezer",
+      "description": "Of Judah, son of Hur; father of Hushah",
+      "summary": [
+        "\"Ezer the father of Hushah\", named among the sons of Hur (1 Chronicles 4:4). Sibbecai \"the Hushathite\", of David's mighty men, is named from Hushah (2 Samuel 21:18)."
+      ]
+    },
+    {
+      "key": "7wwxaah@1Ch.4.4",
+      "name": "Hushah",
+      "description": "Of Judah, son of Ezer; or the town he founded",
+      "summary": [
+        "\"Ezer the father of Hushah\" (1 Chronicles 4:4): a son, or the town, home of Sibbecai and Mebunnai \"the Hushathite\" (2 Samuel 21:18; 23:27)."
+      ]
+    },
+    {
+      "key": "7aele2aah@1Ch.4.5",
+      "name": "Helah",
+      "description": "Wife of Ashhur the father of Tekoa; mother of Zereth, Izhar and Ethnan",
+      "summary": [
+        "\"Ashhur the father of Tekoa had two wives, Helah and Naarah\"; \"the sons of Helah: Zereth, Izhar and Ethnan\", and Koz is named next (1 Chronicles 4:5, 7-8)."
+      ]
+    },
+    {
+      "key": "na3earaah@1Ch.4.5",
+      "name": "Naarah",
+      "description": "Wife of Ashhur the father of Tekoa; mother of Ahuzzam, Hepher, Temeni and Haahashtari",
+      "summary": [
+        "One of the two wives of Ashhur the father of Tekoa; \"Naarah bore him Ahuzzam, Hepher, Temeni and Haahashtari. These were the sons of Naarah\" (1 Chronicles 4:5-6)."
+      ]
+    },
+    {
+      "key": "2ea7uzzaam@1Ch.4.6",
+      "name": "Ahuzzam",
+      "description": "Son of Ashhur the father of Tekoa, by Naarah",
+      "summary": [
+        "Son of Ashhur by Naarah (1 Chronicles 4:6)."
+      ]
+    },
+    {
+      "key": "7eepaer@1Ch.4.6",
+      "name": "Hepher",
+      "description": "Son of Ashhur the father of Tekoa, by Naarah",
+      "summary": [
+        "Son of Ashhur by Naarah (1 Chronicles 4:6). He is not Hepher the son of Gilead, nor Hepher the Mecherathite of David's mighty men."
+      ]
+    },
+    {
+      "key": "tteeymeniy@1Ch.4.6",
+      "name": "Temeni",
+      "description": "Son of Ashhur the father of Tekoa, by Naarah",
+      "summary": [
+        "Son of Ashhur by Naarah (1 Chronicles 4:6)."
+      ]
+    },
+    {
+      "key": "2ea7axettaariy@1Ch.4.6",
+      "name": "Haahashtari",
+      "description": "Son of Ashhur the father of Tekoa, by Naarah",
+      "summary": [
+        "Son of Ashhur by Naarah (1 Chronicles 4:6). The name reads \"the Ahashtarite\"."
+      ]
+    },
+    {
+      "key": "9aeraet@1Ch.4.7",
+      "name": "Zereth",
+      "description": "Son of Ashhur the father of Tekoa, by Helah",
+      "summary": [
+        "First named of the sons of Helah, Ashhur's wife (1 Chronicles 4:7)."
+      ]
+    },
+    {
+      "key": "2aetenan@1Ch.4.7",
+      "name": "Ethnan",
+      "description": "Son of Ashhur the father of Tekoa, by Helah",
+      "summary": [
+        "Son of Ashhur by Helah (1 Chronicles 4:7)."
+      ]
+    },
+    {
+      "key": "qwo9@1Ch.4.8",
+      "name": "Koz",
+      "note": "TIPNR made Harum his son. The verse names \"the clans of Aharhel the son of Harum\" after Koz's sons; the link is marked uncertain on both sides.",
+      "description": "Of Judah, named after the sons of Helah; father of Anub and Zobebah",
+      "summary": [
+        "\"Koz fathered Anub and Zobebah, and the clans of Aharhel the son of Harum\" (1 Chronicles 4:8). He is named after the sons of Helah, Ashhur's wife, and taken for one of them.",
+        "TIPNR takes Jabez, whose story follows (4:9-10), for his son, marked uncertain. He is not Hakkoz of the priests (24:10)."
+      ],
+      "unlink": [["child", "haarum@1Ch.4.8"]],
+      "link": [["child", "haarum@1Ch.4.8", "?"]]
+    },
+    {
+      "key": "3aanwwb@1Ch.4.8",
+      "name": "Anub",
+      "description": "Of Judah, son of Koz",
+      "summary": [
+        "\"Koz fathered Anub and Zobebah\" (1 Chronicles 4:8)."
+      ]
+    },
+    {
+      "key": "9obeebaah@1Ch.4.8",
+      "name": "Zobebah",
+      "description": "Of Judah, child of Koz",
+      "summary": [
+        "\"Koz fathered Anub and Zobebah\" (1 Chronicles 4:8); the name is written with the article, Hazzobebah."
+      ]
+    },
+    {
+      "key": "haarum@1Ch.4.8",
+      "name": "Harum",
+      "note": "TIPNR made him a son of Koz; the verse does not say so, and the link is marked uncertain.",
+      "description": "Of Judah, father of Aharhel",
+      "summary": [
+        "\"The clans of Aharhel the son of Harum\" are named after the sons of Koz (1 Chronicles 4:8)."
+      ],
+      "unlink": [["father", "qwo9@1Ch.4.8"]],
+      "link": [["father", "qwo9@1Ch.4.8", "?"]]
+    },
+    {
+      "key": "2ea7are7eel@1Ch.4.8",
+      "name": "Aharhel",
+      "description": "Of Judah, son of Harum; father of clans",
+      "summary": [
+        "\"The clans of Aharhel the son of Harum\" (1 Chronicles 4:8)."
+      ]
+    },
+    {
+      "key": "ya3ebbee9@1Ch.4.9",
+      "name": "Jabez",
+      "description": "Of Judah, more honoured than his brothers, whose prayer God granted",
+      "summary": [
+        "\"Jabez was more honoured than his brothers\"; his mother named him Jabez, \"because I bore him in pain\" (1 Chronicles 4:9).",
+        "\"Jabez called on the God of Israel, saying, Oh that you would bless me indeed, and enlarge my border, and that your hand might be with me, and that you would keep me from evil, that it may not pain me! And God granted what he asked\" (1 Chronicles 4:10).",
+        "His father is not named; TIPNR takes him for a son of Koz, marked uncertain. Jabez is also a place where the clans of the scribes lived (2:55)."
+      ]
+    },
+    {
+      "key": "kkelwwb@1Ch.4.11",
+      "name": "Chelub",
+      "description": "Of Judah, brother of Shuhah; father of Mehir",
+      "summary": [
+        "\"Chelub the brother of Shuhah fathered Mehir, who was the father of Eshton\"; his line are \"the men of Recah\" (1 Chronicles 4:11-12). He is not Chelub the father of Ezri, David's steward (27:26)."
+      ]
+    },
+    {
+      "key": "xww7aah@1Ch.4.11",
+      "name": "Shuhah",
+      "description": "Of Judah, brother of Chelub",
+      "summary": [
+        "\"Chelub the brother of Shuhah\" (1 Chronicles 4:11)."
+      ]
+    },
+    {
+      "key": "me7iyr@1Ch.4.11",
+      "name": "Mehir",
+      "description": "Of Judah, son of Chelub; father of Eshton",
+      "summary": [
+        "\"Chelub the brother of Shuhah fathered Mehir, who was the father of Eshton\" (1 Chronicles 4:11)."
+      ]
+    },
+    {
+      "key": "2aexettwon@1Ch.4.11",
+      "name": "Eshton",
+      "description": "Of Judah, son of Mehir; father of Beth-rapha, Paseah and Tehinnah",
+      "summary": [
+        "\"Eshton fathered Beth-rapha, Paseah, and Tehinnah the father of Ir-nahash. These are the men of Recah\" (1 Chronicles 4:12)."
+      ]
+    },
+    {
+      "key": "bbeeyt-raapaa2@1Ch.4.12",
+      "name": "Beth-rapha",
+      "description": "Of Judah, son of Eshton, of the men of Recah",
+      "summary": [
+        "Son of Eshton, of \"the men of Recah\" (1 Chronicles 4:12). The name, \"house of Rapha\", may be a clan's or a place's."
+      ]
+    },
+    {
+      "key": "ppaasee7a@1Ch.4.12",
+      "name": "Paseah",
+      "description": "Of Judah, son of Eshton, of the men of Recah",
+      "summary": [
+        "Son of Eshton, of \"the men of Recah\" (1 Chronicles 4:12). He is not the forebear of the temple servants of that name (Ezra 2:49)."
+      ]
+    },
+    {
+      "key": "tte7innaah@1Ch.4.12",
+      "name": "Tehinnah",
+      "description": "Of Judah, son of Eshton; father of Ir-nahash",
+      "summary": [
+        "\"Tehinnah the father of Ir-nahash\", son of Eshton, of \"the men of Recah\" (1 Chronicles 4:12)."
+      ]
+    },
+    {
+      "key": "ywo2aab@1Ch.4.14",
+      "name": "Joab",
+      "description": "Of Judah, son of Seraiah son of Kenaz; father of Ge-harashim",
+      "summary": [
+        "\"Seraiah fathered Joab, the father of Ge-harashim, for they were craftsmen\" (1 Chronicles 4:14): the valley of craftsmen, where the craftsmen lived after the exile (Nehemiah 11:35). He is not Joab the son of Zeruiah."
+      ]
+    },
+    {
+      "key": "3aoperaah@1Ch.4.14",
+      "name": "Ophrah",
+      "description": "Of Judah, son of Meonothai",
+      "summary": [
+        "\"Meonothai fathered Ophrah\" (1 Chronicles 4:14). Ophrah is also the name of towns of Benjamin and of Abiezer (Joshua 18:23; Judges 6:11)."
+      ]
+    },
+    {
+      "key": "qenaz@1Ch.4.15",
+      "name": "Kenaz",
+      "description": "Son of Elah son of Caleb son of Jephunneh",
+      "summary": [
+        "\"The sons of Caleb the son of Jephunneh: Iru, Elah and Naam; and the sons of Elah: Kenaz\" (1 Chronicles 4:15). He is not Kenaz the father of Othniel (4:13), nor Kenaz of Edom."
+      ]
+    },
+    {
+      "key": "yehallaele2eel@1Ch.4.16",
+      "name": "Jehallelel",
+      "description": "Of Judah, father of Ziph, Ziphah, Tiria and Asarel",
+      "summary": [
+        "\"The sons of Jehallelel: Ziph, Ziphah, Tiria and Asarel\" (1 Chronicles 4:16), named after the line of Caleb son of Jephunneh; TIPNR takes him for a son of Elah, marked uncertain. He is not Jehallelel the Levite (2 Chronicles 29:12)."
+      ]
+    },
+    {
+      "key": "ziyp@1Ch.4.16",
+      "name": "Ziph",
+      "description": "Of Judah, son of Jehallelel",
+      "summary": [
+        "First named of the sons of Jehallelel (1 Chronicles 4:16). Ziph is also a town of Judah (Joshua 15:24, 55)."
+      ]
+    },
+    {
+      "key": "ziypaah@1Ch.4.16",
+      "name": "Ziphah",
+      "description": "Of Judah, son of Jehallelel",
+      "summary": [
+        "Son of Jehallelel (1 Chronicles 4:16)."
+      ]
+    },
+    {
+      "key": "ttiyreyaa2@1Ch.4.16",
+      "name": "Tiria",
+      "description": "Of Judah, son of Jehallelel",
+      "summary": [
+        "Son of Jehallelel (1 Chronicles 4:16)."
+      ]
+    },
+    {
+      "key": "2eacare2eel@1Ch.4.16",
+      "name": "Asarel",
+      "description": "Of Judah, son of Jehallelel",
+      "summary": [
+        "Last named of the sons of Jehallelel (1 Chronicles 4:16)."
+      ]
+    },
+    {
+      "key": "3aezeraah@1Ch.4.17",
+      "name": "Ezrah",
+      "description": "Of Judah, father of Jether, Mered, Epher and Jalon",
+      "summary": [
+        "\"The sons of Ezrah: Jether, Mered, Epher and Jalon\" (1 Chronicles 4:17). Mered took Bithiah the daughter of Pharaoh (4:18)."
+      ]
+    },
+    {
+      "key": "yaetaer@1Ch.4.17",
+      "name": "Jether",
+      "description": "Of Judah, son of Ezrah",
+      "summary": [
+        "First named of the sons of Ezrah (1 Chronicles 4:17)."
+      ]
+    },
+    {
+      "key": "maeraed@1Ch.4.17",
+      "name": "Mered",
+      "description": "Of Judah, son of Ezrah, who took Bithiah the daughter of Pharaoh",
+      "summary": [
+        "Son of Ezrah (1 Chronicles 4:17). \"These are the sons of Bithiah the daughter of Pharaoh, whom Mered took\" (4:18).",
+        "The verses are out of order in the Hebrew: \"she conceived Miriam, Shammai and Ishbah the father of Eshtemoa\" (4:17) and \"his Judahite wife bore Jered the father of Gedor, Heber the father of Soco, and Jekuthiel the father of Zanoah\" (4:18). The text does not say plainly whose \"she\" is, nor whose \"his\"; TIPNR makes the first three Bithiah's, the second his Judahite wife's, all marked uncertain."
+      ]
+    },
+    {
+      "key": "3eepaer@1Ch.4.17",
+      "name": "Epher",
+      "description": "Of Judah, son of Ezrah",
+      "summary": [
+        "Son of Ezrah (1 Chronicles 4:17). He is not Epher the son of Midian, nor Epher of Manasseh (5:24)."
+      ]
+    },
+    {
+      "key": "yaalwon@1Ch.4.17",
+      "name": "Jalon",
+      "description": "Of Judah, son of Ezrah",
+      "summary": [
+        "Last named of the sons of Ezrah (1 Chronicles 4:17)."
+      ]
+    },
+    {
+      "key": "mireyaam@1Ch.4.17",
+      "name": "Miriam",
+      "description": "Of Judah, perhaps a child of Mered by Bithiah the daughter of Pharaoh",
+      "summary": [
+        "\"She conceived Miriam, Shammai and Ishbah the father of Eshtemoa\" (1 Chronicles 4:17). The \"she\" is perhaps Bithiah, Mered's wife (4:18). Miriam may be a son's name here. Not Miriam the sister of Moses."
+      ]
+    },
+    {
+      "key": "yixebba7@1Ch.4.17",
+      "name": "Ishbah",
+      "note": "TIPNR makes him Mered's and Bithiah's son outright, though his brother and sister Miriam and Shammai are marked uncertain; his links to them are marked uncertain too.",
+      "description": "Of Judah, father of Eshtemoa; perhaps a son of Mered by Bithiah",
+      "summary": [
+        "\"She conceived Miriam, Shammai and Ishbah the father of Eshtemoa\" (1 Chronicles 4:17), perhaps of Mered by Bithiah (4:18). Eshtemoa is a town of the hill country of Judah (Joshua 21:14).",
+        "TIPNR takes him for the husband of Hodiah, whose sons were \"the father of Keilah the Garmite and Eshtemoa the Maacathite\" (4:19), marked uncertain."
+      ],
+      "unlink": [["father", "maeraed@1Ch.4.17"], ["mother", "bbiteyaah@1Ch.4.18"]],
+      "link": [["father", "maeraed@1Ch.4.17", "?"], ["mother", "bbiteyaah@1Ch.4.18", "?"]]
+    },
+    {
+      "key": "yaeraed@1Ch.4.18",
+      "name": "Jered",
+      "description": "Of Judah, son of Mered's Judahite wife; father of Gedor",
+      "summary": [
+        "\"His Judahite wife bore Jered the father of Gedor, Heber the father of Soco, and Jekuthiel the father of Zanoah\" (1 Chronicles 4:18), of the house of Mered. He is not Jared before the Flood."
+      ]
+    },
+    {
+      "key": "7aebaer@1Ch.4.18",
+      "name": "Heber",
+      "description": "Of Judah, son of Mered's Judahite wife; father of Soco",
+      "summary": [
+        "\"Heber the father of Soco\", son of the Judahite wife of the house of Mered (1 Chronicles 4:18). He is not Heber the son of Beriah of Asher, nor Heber the Kenite."
+      ]
+    },
+    {
+      "key": "yeqwwtiy2eel@1Ch.4.18",
+      "name": "Jekuthiel",
+      "description": "Of Judah, son of Mered's Judahite wife; father of Zanoah",
+      "summary": [
+        "\"Jekuthiel the father of Zanoah\", son of the Judahite wife of the house of Mered (1 Chronicles 4:18). Zanoah is a town of Judah (Joshua 15:34, 56)."
+      ]
+    },
+    {
+      "key": "cwokowo@1Ch.4.18",
+      "name": "Soco",
+      "note": "TIPNR tagged the town Soco of 2 Chronicles 11:7 and 28:18 to him; those words are retagged to the town, Socoh of the lowland.",
+      "description": "Of Judah, son of Heber; or the town he founded",
+      "summary": [
+        "\"Heber the father of Soco\" (1 Chronicles 4:18): a son, or the town Socoh of Judah (Joshua 15:35, 48)."
+      ]
+    },
+    {
+      "key": "xiymwon@1Ch.4.20",
+      "name": "Shimon",
+      "description": "Of Judah, father of Amnon, Rinnah, Ben-hanan and Tilon",
+      "summary": [
+        "\"The sons of Shimon: Amnon, Rinnah, Ben-hanan and Tilon\" (1 Chronicles 4:20)."
+      ]
+    },
+    {
+      "key": "2amenwon@1Ch.4.20",
+      "name": "Amnon",
+      "description": "Of Judah, son of Shimon",
+      "summary": [
+        "First named of the sons of Shimon (1 Chronicles 4:20). He is not Amnon the son of David."
+      ]
+    },
+    {
+      "key": "rinnaah@1Ch.4.20",
+      "name": "Rinnah",
+      "description": "Of Judah, son of Shimon",
+      "summary": [
+        "Son of Shimon (1 Chronicles 4:20)."
+      ]
+    },
+    {
+      "key": "bbaen--7aanaan@1Ch.4.20",
+      "name": "Ben-hanan",
+      "description": "Of Judah, son of Shimon",
+      "summary": [
+        "Son of Shimon (1 Chronicles 4:20)."
+      ]
+    },
+    {
+      "key": "ttiylwon@1Ch.4.20",
+      "name": "Tilon",
+      "description": "Of Judah, son of Shimon",
+      "summary": [
+        "Last named of the sons of Shimon (1 Chronicles 4:20)."
+      ]
+    },
+    {
+      "key": "yixe3iy@1Ch.4.20",
+      "name": "Ishi",
+      "description": "Of Judah, father of Zoheth and Ben-zoheth",
+      "summary": [
+        "\"The sons of Ishi: Zoheth and Ben-zoheth\" (1 Chronicles 4:20). He is not Ishi of Jerahmeel's line (2:31), nor Ishi of Simeon (4:42)."
+      ]
+    },
+    {
+      "key": "zwo7eet@1Ch.4.20",
+      "name": "Zoheth",
+      "description": "Of Judah, son of Ishi",
+      "summary": [
+        "Son of Ishi (1 Chronicles 4:20)."
+      ]
+    },
+    {
+      "key": "bbaen--zwo7eet@1Ch.4.20",
+      "name": "Ben-zoheth",
+      "description": "Of Judah, son of Ishi",
+      "summary": [
+        "Son of Ishi, named after Zoheth: \"son of Zoheth\" (1 Chronicles 4:20)."
+      ]
+    },
+    {
+      "key": "3eer@1Ch.4.21",
+      "name": "Er",
+      "description": "Son of Shelah son of Judah; father of Lecah",
+      "summary": [
+        "\"The sons of Shelah the son of Judah: Er the father of Lecah\" (1 Chronicles 4:21), named for his uncle Er, Judah's firstborn."
+      ]
+    },
+    {
+      "key": "la3eddaah@1Ch.4.21",
+      "name": "Laadah",
+      "description": "Son of Shelah son of Judah; father of Mareshah",
+      "summary": [
+        "\"Laadah the father of Mareshah\", son of Shelah; the clans of the house of linen workers at Beth-ashbea are named after him (1 Chronicles 4:21)."
+      ]
+    },
+    {
+      "key": "ywoqiym@1Ch.4.22",
+      "name": "Jokim",
+      "description": "Of the sons of Shelah son of Judah",
+      "summary": [
+        "Named among the sons of Shelah, with the men of Cozeba, Joash and Saraph, \"who ruled in Moab\"; \"these were the potters\", who dwelt with the king for his work, \"and the records are ancient\" (1 Chronicles 4:22-23)."
+      ]
+    },
+    {
+      "key": "ywo2aax@1Ch.4.22",
+      "name": "Joash",
+      "description": "Of the sons of Shelah son of Judah, who ruled in Moab",
+      "summary": [
+        "\"Joash and Saraph, who ruled in Moab\", named among the sons of Shelah (1 Chronicles 4:22). He is not Joash the king, nor Joash the father of Gideon."
+      ]
+    },
+    {
+      "key": "caaraap@1Ch.4.22",
+      "name": "Saraph",
+      "description": "Of the sons of Shelah son of Judah, who ruled in Moab",
+      "summary": [
+        "\"Joash and Saraph, who ruled in Moab\", named among the sons of Shelah (1 Chronicles 4:22)."
+      ]
+    },
+    {
+      "key": "mexwobaab@1Ch.4.34",
+      "name": "Meshobab",
+      "description": "Of Simeon, a chief of his clan in Hezekiah's day",
+      "summary": [
+        "First named of the chiefs of Simeon whose houses increased greatly; in the days of Hezekiah they went to the entrance of Gedor for pasture, struck the tents and the Meunites found there, and lived in their place (1 Chronicles 4:34-41)."
+      ]
+    },
+    {
+      "key": "yameleeke@1Ch.4.34",
+      "name": "Jamlech",
+      "description": "Of Simeon, a chief of his clan in Hezekiah's day",
+      "summary": [
+        "Named among the chiefs of Simeon who took the pasture of Gedor in the days of Hezekiah (1 Chronicles 4:34, 38-41)."
+      ]
+    },
+    {
+      "key": "ywoxaah@1Ch.4.34",
+      "name": "Joshah",
+      "description": "Of Simeon, son of Amaziah; a chief of his clan in Hezekiah's day",
+      "summary": [
+        "\"Joshah the son of Amaziah\", named among the chiefs of Simeon who took the pasture of Gedor in the days of Hezekiah (1 Chronicles 4:34, 38-41)."
+      ]
+    },
+    {
+      "key": "2eama9eyaahww@1Ch.4.34",
+      "name": "Amaziah",
+      "description": "Of Simeon, father of Joshah",
+      "summary": [
+        "Father of Joshah, a chief of Simeon in Hezekiah's day (1 Chronicles 4:34). He is not Amaziah the king of Judah."
+      ]
+    },
+    {
+      "key": "ywo2eel@1Ch.4.35",
+      "name": "Joel",
+      "description": "Of Simeon, a chief of his clan in Hezekiah's day",
+      "summary": [
+        "Named among the chiefs of Simeon who took the pasture of Gedor in the days of Hezekiah (1 Chronicles 4:35, 38-41)."
+      ]
+    },
+    {
+      "key": "yeehww2@1Ch.4.35",
+      "name": "Jehu",
+      "description": "Of Simeon, son of Joshibiah; a chief of his clan in Hezekiah's day",
+      "summary": [
+        "\"Jehu the son of Joshibiah, the son of Seraiah, the son of Asiel\", named among the chiefs of Simeon who took the pasture of Gedor in the days of Hezekiah (1 Chronicles 4:35, 38-41)."
+      ]
+    },
+    {
+      "key": "ywoxibeyaah@1Ch.4.35",
+      "name": "Joshibiah",
+      "description": "Of Simeon, son of Seraiah; father of Jehu",
+      "summary": [
+        "Son of Seraiah and father of Jehu, a chief of Simeon in Hezekiah's day (1 Chronicles 4:35)."
+      ]
+    },
+    {
+      "key": "ceraayaahww@1Ch.4.35",
+      "name": "Seraiah",
+      "description": "Of Simeon, son of Asiel; grandfather of Jehu",
+      "summary": [
+        "Son of Asiel and father of Joshibiah, in the line of Jehu, a chief of Simeon (1 Chronicles 4:35)."
+      ]
+    },
+    {
+      "key": "3eaciy2eel@1Ch.4.35",
+      "name": "Asiel",
+      "description": "Of Simeon, forefather of Jehu son of Joshibiah",
+      "summary": [
+        "Father of Seraiah, in the line of Jehu, a chief of Simeon (1 Chronicles 4:35)."
+      ]
+    },
+    {
+      "key": "2aeleywo3eeynay@1Ch.4.36",
+      "name": "Elioenai",
+      "description": "Of Simeon, a chief of his clan in Hezekiah's day",
+      "summary": [
+        "Named among the chiefs of Simeon who took the pasture of Gedor in the days of Hezekiah (1 Chronicles 4:36, 38-41)."
+      ]
+    },
+    {
+      "key": "ya3eaqobaah@1Ch.4.36",
+      "name": "Jaakobah",
+      "description": "Of Simeon, a chief of his clan in Hezekiah's day",
+      "summary": [
+        "Named among the chiefs of Simeon who took the pasture of Gedor in the days of Hezekiah (1 Chronicles 4:36, 38-41)."
+      ]
+    },
+    {
+      "key": "yexwo7aayaah@1Ch.4.36",
+      "name": "Jeshohaiah",
+      "description": "Of Simeon, a chief of his clan in Hezekiah's day",
+      "summary": [
+        "Named among the chiefs of Simeon who took the pasture of Gedor in the days of Hezekiah (1 Chronicles 4:36, 38-41)."
+      ]
+    },
+    {
+      "key": "3eacaayaah@1Ch.4.36",
+      "name": "Asaiah",
+      "description": "Of Simeon, a chief of his clan in Hezekiah's day",
+      "summary": [
+        "Named among the chiefs of Simeon who took the pasture of Gedor in the days of Hezekiah (1 Chronicles 4:36, 38-41)."
+      ]
+    },
+    {
+      "key": "3eadiy2eel@1Ch.4.36",
+      "name": "Adiel",
+      "description": "Of Simeon, a chief of his clan in Hezekiah's day",
+      "summary": [
+        "Named among the chiefs of Simeon who took the pasture of Gedor in the days of Hezekiah (1 Chronicles 4:36, 38-41)."
+      ]
+    },
+    {
+      "key": "yexiymi2eel@1Ch.4.36",
+      "name": "Jesimiel",
+      "description": "Of Simeon, a chief of his clan in Hezekiah's day",
+      "summary": [
+        "Named among the chiefs of Simeon who took the pasture of Gedor in the days of Hezekiah (1 Chronicles 4:36, 38-41)."
+      ]
+    },
+    {
+      "key": "bbenaayaahww@1Ch.4.36",
+      "name": "Benaiah",
+      "description": "Of Simeon, a chief of his clan in Hezekiah's day",
+      "summary": [
+        "Named among the chiefs of Simeon who took the pasture of Gedor in the days of Hezekiah (1 Chronicles 4:36, 38-41)."
+      ]
+    },
+    {
+      "key": "ziyzaa2@1Ch.4.37",
+      "name": "Ziza",
+      "description": "Of Simeon, son of Shiphi; a chief of his clan in Hezekiah's day",
+      "summary": [
+        "\"Ziza the son of Shiphi, the son of Allon, the son of Jedaiah, the son of Shimri, the son of Shemaiah\", last named of the chiefs of Simeon who took the pasture of Gedor in the days of Hezekiah (1 Chronicles 4:37-41)."
+      ]
+    },
+    {
+      "key": "xipe3iy@1Ch.4.37",
+      "name": "Shiphi",
+      "description": "Of Simeon, son of Allon; father of Ziza",
+      "summary": [
+        "Son of Allon and father of Ziza, a chief of Simeon in Hezekiah's day (1 Chronicles 4:37)."
+      ]
+    },
+    {
+      "key": "2allwon@1Ch.4.37",
+      "name": "Allon",
+      "description": "Of Simeon, son of Jedaiah; grandfather of Ziza",
+      "summary": [
+        "Son of Jedaiah and father of Shiphi, in the line of Ziza, a chief of Simeon (1 Chronicles 4:37)."
+      ]
+    },
+    {
+      "key": "yedaayaah@1Ch.4.37",
+      "name": "Jedaiah",
+      "description": "Of Simeon, son of Shimri; forefather of Ziza",
+      "summary": [
+        "Son of Shimri and father of Allon, in the line of Ziza, a chief of Simeon (1 Chronicles 4:37)."
+      ]
+    },
+    {
+      "key": "ximeriy@1Ch.4.37",
+      "name": "Shimri",
+      "description": "Of Simeon, son of Shemaiah; forefather of Ziza",
+      "summary": [
+        "Son of Shemaiah and father of Jedaiah, in the line of Ziza, a chief of Simeon (1 Chronicles 4:37)."
+      ]
+    },
+    {
+      "key": "xema3eyaahww@1Ch.4.37",
+      "name": "Shemaiah",
+      "description": "Of Simeon, forefather of Ziza",
+      "summary": [
+        "The first of the line of Ziza, a chief of Simeon in Hezekiah's day (1 Chronicles 4:37)."
+      ]
+    },
+    {
+      "key": "yixe3iy@1Ch.4.42",
+      "name": "Ishi",
+      "description": "Of Simeon, father of the four who led five hundred men to Mount Seir",
+      "summary": [
+        "Five hundred men of Simeon went to Mount Seir, with \"Pelatiah, Neariah, Rephaiah and Uzziel, the sons of Ishi\" at their head; they struck the remnant of Amalek that had escaped, and lived there (1 Chronicles 4:42-43)."
+      ]
+    },
+    {
+      "key": "ppela6eyaahww@1Ch.4.42",
+      "name": "Pelatiah",
+      "description": "Of Simeon, son of Ishi; a leader of the five hundred who went to Mount Seir",
+      "summary": [
+        "With his brothers Neariah, Rephaiah and Uzziel, the sons of Ishi, he led five hundred men of Simeon to Mount Seir, where they struck the remnant of Amalek (1 Chronicles 4:42-43)."
+      ]
+    },
+    {
+      "key": "ne3areyaah@1Ch.4.42",
+      "name": "Neariah",
+      "description": "Of Simeon, son of Ishi; a leader of the five hundred who went to Mount Seir",
+      "summary": [
+        "With his brothers, the sons of Ishi, he led five hundred men of Simeon to Mount Seir, where they struck the remnant of Amalek (1 Chronicles 4:42-43). He is not Neariah of David's line (3:22)."
+      ]
+    },
+    {
+      "key": "repaayaah@1Ch.4.42",
+      "name": "Rephaiah",
+      "description": "Of Simeon, son of Ishi; a leader of the five hundred who went to Mount Seir",
+      "summary": [
+        "With his brothers, the sons of Ishi, he led five hundred men of Simeon to Mount Seir, where they struck the remnant of Amalek (1 Chronicles 4:42-43)."
+      ]
+    },
+    {
+      "key": "3uzziy2eel@1Ch.4.42",
+      "name": "Uzziel",
+      "description": "Of Simeon, son of Ishi; a leader of the five hundred who went to Mount Seir",
+      "summary": [
+        "With his brothers, the sons of Ishi, he led five hundred men of Simeon to Mount Seir, where they struck the remnant of Amalek (1 Chronicles 4:42-43). He is not Uzziel the son of Kohath."
+      ]
+    },
+    {
+      "key": "yi9e7ar@1Ch.4.7",
+      "name": "Izhar",
+      "description": "Son of Ashhur the father of Tekoa, by Helah",
+      "summary": [
+        "Son of Ashhur by Helah, named between Zereth and Ethnan (1 Chronicles 4:7). The name is written Izhar and read Zohar. He is not Izhar the son of Kohath."
       ]
     }
   ]

@@ -1991,7 +1991,7 @@ mod tests {
         );
         // The tribal genealogies of 1 Chronicles are described by hand,
         // chapter by chapter, whatever age TIPNR gives their people.
-        for chapter in [2] {
+        for chapter in [2, 4] {
             assert_eq!(
                 count(&format!(
                     "SELECT count(*) FROM name_entity e WHERE kind <> 'place' \
@@ -2011,6 +2011,19 @@ mod tests {
         );
         let regem = links("Regem", "Son of Jahdai%");
         assert!(regem.contains(&("father".into(), "Caleb".into(), "?".into())), "{regem:?}");
+        // Simeon's sons have no mother named but Shaul's; the Zerahites of
+        // Judah are named from Judah's son, not Simeon's.
+        assert_eq!(
+            count("SELECT count(*) FROM name_entity WHERE name = 'a wife of Simeon'"),
+            0
+        );
+        assert_eq!(
+            count(
+                "SELECT count(*) FROM word_name w JOIN name_entity e USING(entity_id) \
+                 WHERE e.key = 'zaera7@Gen.46.10' AND w.ref = (6 << 16) + (7 << 8) + 17"
+            ),
+            0
+        );
 
         // Bethlehem of Judah is on the map, south of Jerusalem.
         let (latitude, longitude): (f64, f64) = db

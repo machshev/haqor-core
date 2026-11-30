@@ -597,3 +597,27 @@ Still as TIPNR has them: one Hur for the man who held up Moses's hands and
 for Bezalel's grandfather, the son of Caleb and Ephrath; and Achsah the
 daughter of Caleb (2:49) kept apart from Achsah the daughter of Caleb the son
 of Jephunneh (Joshua 15:16).
+
+The rest of Judah and Simeon in 1 Chronicles 4: the clans of the Zorathites,
+the sons of Ashhur the father of Tekoa by Helah and Naarah, Jabez and his
+prayer, the men of Recah, the house of Mered and Bithiah the daughter of
+Pharaoh, the sons of Shelah, the line of Shaul son of Simeon, the chiefs of
+Simeon who took the pasture of Gedor in Hezekiah's day, and the sons of Ishi
+who went to Mount Seir. With them, the sons of Simeon who went down to Egypt
+(Genesis 46:10).
+
+- **A wife of Simeon**, whom TIPNR inferred as the mother of all his sons
+  but Shaul, is dropped. Shaul's mother, "the Canaanite woman", is the only
+  one named (Genesis 46:10).
+- **The Zerahites of Judah** (Numbers 26:20; Joshua 7:17; 1 Chronicles
+  27:11, 13), Achan's clan and David's captains Sibbecai's and Maharai's,
+  were tagged to Zerah the son of Simeon, and are retagged to Zerah the son
+  of Judah.
+- **Soco** (2 Chronicles 11:7; 28:18), the town Rehoboam fortified and the
+  Philistines took, was tagged to Soco the son of Heber (1 Chronicles 4:18);
+  the words are retagged to Socoh of the lowland.
+- **Harum**, father of Aharhel (4:8), was made a son of Koz; the link is
+  marked uncertain.
+- **Ishbah** (4:17) keeps Mered and Bithiah for his parents, marked
+  uncertain as his brother and sister Shammai's and Miriam's already were:
+  the verses do not say whose "she" and "his" are.
