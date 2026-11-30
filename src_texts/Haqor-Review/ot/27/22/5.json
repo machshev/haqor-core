@@ -1,6 +1,31 @@
 {
   "book": 27,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In you",
+        "position": 0
+      },
+      {
+        "gloss": "trusted",
+        "position": 1
+      },
+      {
+        "gloss": "our fathers",
+        "position": 2
+      },
+      {
+        "gloss": "they trusted",
+        "position": 3
+      },
+      {
+        "gloss": "and you delivered them",
+        "position": 4
+      }
+    ],
+    "translation": "[In you|0] [our fathers|2] [trusted|1]; [they trusted|3], [and you delivered them|4]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +35,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "you",
+        "gloss": "In you",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp2ms",
@@ -26,7 +51,7 @@
           "existing": "b67",
           "word": 0
         },
-        "gloss": "to trust",
+        "gloss": "trusted",
         "language": "he",
         "lemma": "בָּטַח",
         "morph": "HVqp3cp",
@@ -42,7 +67,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "father",
+        "gloss": "our fathers",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmpc/Sp1cp",
@@ -58,7 +83,7 @@
           "existing": "b67",
           "word": 0
         },
-        "gloss": "to trust",
+        "gloss": "they trusted",
         "language": "he",
         "lemma": "בָּטַח",
         "morph": "HVqp3cp",
@@ -74,7 +99,7 @@
           "existing": "pl6",
           "word": 0
         },
-        "gloss": "to escape",
+        "gloss": "and you delivered them",
         "language": "he",
         "lemma": "פָּלַט",
         "morph": "HC/Vpw2ms/Sp3mp",

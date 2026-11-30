@@ -1,6 +1,31 @@
 {
   "book": 27,
   "chapter": 30,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Yahweh",
+        "position": 0
+      },
+      {
+        "gloss": "my God",
+        "position": 1
+      },
+      {
+        "gloss": "I cried out for help",
+        "position": 2
+      },
+      {
+        "gloss": "to you",
+        "position": 3
+      },
+      {
+        "gloss": "and you healed me",
+        "position": 4
+      }
+    ],
+    "translation": "[Yahweh|0] [my God|1], [I cried out|2] [to you|3] [for help|2], [and you healed me|4]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +35,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -26,7 +51,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "gods",
+        "gloss": "my God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp1cs",
@@ -42,7 +67,7 @@
           "existing": "xw3",
           "word": 0
         },
-        "gloss": "to cry",
+        "gloss": "I cried out for help",
         "language": "he",
         "lemma": "שָׁוַע",
         "morph": "HVpp1cs",
@@ -58,7 +83,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to(wards)",
+        "gloss": "to you",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR/Sp2ms",
@@ -74,7 +99,7 @@
           "existing": "rp2",
           "word": 0
         },
-        "gloss": "to heal",
+        "gloss": "and you healed me",
         "language": "he",
         "lemma": "רָפָא",
         "morph": "HC/Vqw2ms/Sp1cs",

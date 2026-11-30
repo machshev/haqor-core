@@ -1,6 +1,35 @@
 {
   "book": 27,
   "chapter": 50,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For you",
+        "position": 0
+      },
+      {
+        "gloss": "you hate",
+        "position": 1
+      },
+      {
+        "gloss": "instruction",
+        "position": 2
+      },
+      {
+        "gloss": "and you cast",
+        "position": 3
+      },
+      {
+        "gloss": "my words",
+        "position": 4
+      },
+      {
+        "gloss": "behind you",
+        "position": 5
+      }
+    ],
+    "translation": "[For you|0], [you hate|1] [instruction|2], [and you cast|3] [my words|4] [behind you|5]."
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "2nt",
           "word": 0
         },
-        "gloss": "you(m.s.)",
+        "gloss": "For you",
         "language": "he",
         "lemma": "אַתָּה",
         "morph": "HC/Pp2ms",
@@ -26,7 +55,7 @@
           "existing": "cn2",
           "word": 0
         },
-        "gloss": "to hate",
+        "gloss": "you hate",
         "language": "he",
         "lemma": "שָׂנֵא",
         "morph": "HVqp2ms",
@@ -42,7 +71,7 @@
           "existing": "ysr",
           "word": 0
         },
-        "gloss": "discipline",
+        "gloss": "instruction",
         "language": "he",
         "lemma": "מוּסָר",
         "morph": "HNcmsa",
@@ -58,7 +87,7 @@
           "existing": "xlk",
           "word": 0
         },
-        "gloss": "to throw",
+        "gloss": "and you cast",
         "language": "he",
         "lemma": "שָׁלַךְ",
         "morph": "HC/Vhw2ms",
@@ -74,7 +103,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "word",
+        "gloss": "my words",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmpc/Sp1cs",
@@ -90,7 +119,7 @@
           "existing": "27r",
           "word": 0
         },
-        "gloss": "after",
+        "gloss": "behind you",
         "language": "he",
         "lemma": "אַחַר",
         "morph": "HR/Sp2ms",

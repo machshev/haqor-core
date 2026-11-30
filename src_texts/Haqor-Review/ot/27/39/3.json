@@ -1,6 +1,35 @@
 {
   "book": 27,
   "chapter": 39,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "I was mute",
+        "position": 0
+      },
+      {
+        "gloss": "with silence",
+        "position": 1
+      },
+      {
+        "gloss": "I was silent",
+        "position": 2
+      },
+      {
+        "gloss": "from good",
+        "position": 3
+      },
+      {
+        "gloss": "and my pain",
+        "position": 4
+      },
+      {
+        "gloss": "was stirred up",
+        "position": 5
+      }
+    ],
+    "translation": "[I was mute|0] [with silence|1]; [I was silent|2] [from good|3], [and my pain|4] [was stirred up|5]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "2lm",
           "word": 0
         },
-        "gloss": "be dumb",
+        "gloss": "I was mute",
         "language": "he",
         "lemma": "אָלַם",
         "morph": "HVNp1cs",
@@ -26,7 +55,7 @@
           "existing": "dwm",
           "word": 0
         },
-        "gloss": "silence",
+        "gloss": "with silence",
         "language": "he",
         "lemma": "דּוּמִיָּה",
         "morph": "HNcfsa",
@@ -42,7 +71,7 @@
           "existing": "7xh",
           "word": 0
         },
-        "gloss": "be silent",
+        "gloss": "I was silent",
         "language": "he",
         "lemma": "חָשָׁה",
         "morph": "HVhp1cs",
@@ -58,7 +87,7 @@
           "existing": "6wb",
           "word": 1
         },
-        "gloss": "good",
+        "gloss": "from good",
         "language": "he",
         "lemma": "טוֹב",
         "morph": "HR/Aamsa",
@@ -74,7 +103,7 @@
           "existing": "k2b",
           "word": 2
         },
-        "gloss": "pain",
+        "gloss": "and my pain",
         "language": "he",
         "lemma": "כְּאֵב",
         "morph": "HC/Ncmsc/Sp1cs",
@@ -90,7 +119,7 @@
           "existing": "3kr",
           "word": 0
         },
-        "gloss": "to trouble",
+        "gloss": "was stirred up",
         "language": "he",
         "lemma": "עָכַר",
         "morph": "HVNp3ms",

@@ -1,6 +1,31 @@
 {
   "book": 27,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The counsel of",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "belongs to those who fear him",
+        "position": 2
+      },
+      {
+        "gloss": "and his covenant",
+        "position": 3
+      },
+      {
+        "gloss": "he makes known to them",
+        "position": 4
+      }
+    ],
+    "translation": "[The counsel of|0] [Yahweh|1] [belongs to those who fear him|2], [and his covenant|3] [he makes known to them|4]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +35,7 @@
           "existing": "swd",
           "word": 0
         },
-        "gloss": "counsel",
+        "gloss": "The counsel of",
         "language": "he",
         "lemma": "סוֹד",
         "morph": "HNcmsc",
@@ -26,7 +51,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -42,7 +67,7 @@
           "existing": "yr2",
           "word": 1
         },
-        "gloss": "afraid",
+        "gloss": "belongs to those who fear him",
         "language": "he",
         "lemma": "יָרֵא",
         "morph": "HR/Aampc/Sp3ms",
@@ -58,7 +83,7 @@
           "existing": "brh",
           "word": 0
         },
-        "gloss": "covenant",
+        "gloss": "and his covenant",
         "language": "he",
         "lemma": "בְּרִית",
         "morph": "HC/Ncfsc/Sp3ms",
@@ -74,7 +99,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "to know",
+        "gloss": "he makes known to them",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HR/Vhc/Sp3mp",

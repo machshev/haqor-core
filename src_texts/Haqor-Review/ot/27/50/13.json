@@ -1,6 +1,35 @@
 {
   "book": 27,
   "chapter": 50,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Do I eat",
+        "position": 0
+      },
+      {
+        "gloss": "the flesh of",
+        "position": 1
+      },
+      {
+        "gloss": "bulls",
+        "position": 2
+      },
+      {
+        "gloss": "or the blood of",
+        "position": 3
+      },
+      {
+        "gloss": "goats",
+        "position": 4
+      },
+      {
+        "gloss": "do I drink",
+        "position": 5
+      }
+    ],
+    "translation": "[Do I eat|0] [the flesh of|1] [bulls|2], [or|3] [do I drink|5] [the blood of|3] [goats|4]?"
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "to eat",
+        "gloss": "Do I eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HTi/Vqi1cs",
@@ -26,7 +55,7 @@
           "existing": "bcr",
           "word": 0
         },
-        "gloss": "flesh",
+        "gloss": "the flesh of",
         "language": "he",
         "lemma": "בָּשָׂר",
         "morph": "HNcmsc",
@@ -42,7 +71,7 @@
           "existing": "2br",
           "word": 0
         },
-        "gloss": "mighty: ox",
+        "gloss": "bulls",
         "language": "he",
         "lemma": "אַבִּיר",
         "morph": "HAampa",
@@ -58,7 +87,7 @@
           "existing": "dm",
           "word": 0
         },
-        "gloss": "blood",
+        "gloss": "or the blood of",
         "language": "he",
         "lemma": "דָּם",
         "morph": "HC/Ncmsc",
@@ -74,7 +103,7 @@
           "existing": "3td",
           "word": 0
         },
-        "gloss": "goat",
+        "gloss": "goats",
         "language": "he",
         "lemma": "עַתּוּד",
         "morph": "HNcmpa",
@@ -90,7 +119,7 @@
           "existing": "xth",
           "word": 0
         },
-        "gloss": "to drink",
+        "gloss": "do I drink",
         "language": "he",
         "lemma": "שָׁתָה",
         "morph": "HVqi1cs",

@@ -1,6 +1,35 @@
 {
   "book": 27,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "I will declare",
+        "position": 0
+      },
+      {
+        "gloss": "your name",
+        "position": 1
+      },
+      {
+        "gloss": "to my brothers",
+        "position": 2
+      },
+      {
+        "gloss": "in the midst of",
+        "position": 3
+      },
+      {
+        "gloss": "the assembly",
+        "position": 4
+      },
+      {
+        "gloss": "I will praise you",
+        "position": 5
+      }
+    ],
+    "translation": "[I will declare|0] [your name|1] [to my brothers|2]; [in the midst of|3] [the assembly|4] [I will praise you|5]."
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "spr",
           "word": 1
         },
-        "gloss": "to recount",
+        "gloss": "I will declare",
         "language": "he",
         "lemma": "סָפַר",
         "morph": "HVph1cs",
@@ -26,7 +55,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "name",
+        "gloss": "your name",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HNcmsc/Sp2ms",
@@ -42,7 +71,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "brother: male-sibling",
+        "gloss": "to my brothers",
         "language": "he",
         "lemma": "אָח",
         "morph": "HR/Ncmpc/Sp1cs",
@@ -58,7 +87,7 @@
           "existing": "twk",
           "word": 0
         },
-        "gloss": "midst",
+        "gloss": "in the midst of",
         "language": "he",
         "lemma": "תָּוֶךְ",
         "morph": "HR/Ncmsc",
@@ -74,7 +103,7 @@
           "existing": "qhl",
           "word": 0
         },
-        "gloss": "assembly",
+        "gloss": "the assembly",
         "language": "he",
         "lemma": "קָהָל",
         "morph": "HNcmsa",
@@ -90,7 +119,7 @@
           "existing": "hll",
           "word": 0
         },
-        "gloss": "to boast: praise",
+        "gloss": "I will praise you",
         "language": "he",
         "lemma": "הָלַל",
         "morph": "HVph1cs/Sp2ms",

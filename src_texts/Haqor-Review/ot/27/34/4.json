@@ -1,6 +1,35 @@
 {
   "book": 27,
   "chapter": 34,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Magnify",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "with me",
+        "position": 2
+      },
+      {
+        "gloss": "and let us exalt",
+        "position": 3
+      },
+      {
+        "gloss": "his name",
+        "position": 4
+      },
+      {
+        "gloss": "together",
+        "position": 5
+      }
+    ],
+    "translation": "[Magnify|0] [Yahweh|1] [with me|2], [and let us exalt|3] [his name|4] [together|5]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "gdl",
           "word": 1
         },
-        "gloss": "to magnify",
+        "gloss": "Magnify",
         "language": "he",
         "lemma": "גָּדַל",
         "morph": "HVpv2mp",
@@ -26,7 +55,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HR/Np",
@@ -42,7 +71,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "with",
+        "gloss": "with me",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR/Sp1cs",
@@ -58,7 +87,7 @@
           "existing": "rwm",
           "word": 0
         },
-        "gloss": "to exalt",
+        "gloss": "and let us exalt",
         "language": "he",
         "lemma": "רוּם",
         "morph": "HC/Voh1cp",
@@ -74,7 +103,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "name",
+        "gloss": "his name",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HNcmsc/Sp3ms",

@@ -1,6 +1,39 @@
 {
   "book": 27,
   "chapter": 37,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "like the grass",
+        "position": 1
+      },
+      {
+        "gloss": "quickly",
+        "position": 2
+      },
+      {
+        "gloss": "they will wither",
+        "position": 3
+      },
+      {
+        "gloss": "and like green",
+        "position": 4
+      },
+      {
+        "gloss": "a plant",
+        "position": 5
+      },
+      {
+        "gloss": "they will fade",
+        "position": 6
+      }
+    ],
+    "translation": "[For|0] [like the grass|1] [they will|3] [quickly|2] [wither|3], [and like|4] [a|5] [green|4] [plant|5] [they will fade|6]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +59,7 @@
           "existing": "79r",
           "word": 2
         },
-        "gloss": "grass",
+        "gloss": "like the grass",
         "language": "he",
         "lemma": "חָצִיר",
         "morph": "HRd/Ncmsa",
@@ -42,7 +75,7 @@
           "existing": "mhr",
           "word": 5
         },
-        "gloss": "haste",
+        "gloss": "quickly",
         "language": "he",
         "lemma": "מְהֵרָה",
         "morph": "HNcfsa",
@@ -58,7 +91,7 @@
           "existing": "mll",
           "word": 4
         },
-        "gloss": "to languish",
+        "gloss": "they will wither",
         "language": "he",
         "lemma": "מָלַל",
         "morph": "HVqi3mp",
@@ -74,7 +107,7 @@
           "existing": "yrq",
           "word": 0
         },
-        "gloss": "green",
+        "gloss": "and like green",
         "language": "he",
         "lemma": "יֶ֫רֶק",
         "morph": "HC/R/Ncmsc",
@@ -90,7 +123,7 @@
           "existing": "dx2",
           "word": 0
         },
-        "gloss": "grass",
+        "gloss": "a plant",
         "language": "he",
         "lemma": "דֶּשֶׁא",
         "morph": "HNcmsa",
@@ -106,7 +139,7 @@
           "existing": "nbl",
           "word": 0
         },
-        "gloss": "to wither",
+        "gloss": "they will fade",
         "language": "he",
         "lemma": "נָבֵל",
         "morph": "HVqi3mp/Sn",

@@ -1,6 +1,39 @@
 {
   "book": 27,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "my soul",
+        "position": 0
+      },
+      {
+        "gloss": "He restores",
+        "position": 1
+      },
+      {
+        "gloss": "He leads me",
+        "position": 2
+      },
+      {
+        "gloss": "in paths",
+        "position": 3
+      },
+      {
+        "gloss": "right",
+        "position": 4
+      },
+      {
+        "gloss": "for the sake of",
+        "position": 5
+      },
+      {
+        "gloss": "his name",
+        "position": 6
+      }
+    ],
+    "translation": "[He restores|1] [my soul|0]. [He leads me|2] [in|3] [right|4] [paths|3] [for the sake of|5] [his name|6]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "soul",
+        "gloss": "my soul",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsc/Sp1cs",
@@ -26,7 +59,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "to return: rescue",
+        "gloss": "He restores",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HVoi3ms",
@@ -42,7 +75,7 @@
           "existing": "n7h",
           "word": 0
         },
-        "gloss": "to lead",
+        "gloss": "He leads me",
         "language": "he",
         "lemma": "נָחָה",
         "morph": "HVhi3ms/Sp1cs",
@@ -58,7 +91,7 @@
           "existing": "3gl",
           "word": 0
         },
-        "gloss": "track",
+        "gloss": "in paths",
         "language": "he",
         "lemma": "מַעְגָּל",
         "morph": "HR/Ncmpc",
@@ -74,7 +107,7 @@
           "existing": "9dq",
           "word": 2
         },
-        "gloss": "righteousness",
+        "gloss": "right",
         "language": "he",
         "lemma": "צֶדֶק",
         "morph": "HNcmsa",
@@ -90,7 +123,7 @@
           "existing": "3nh",
           "word": 2
         },
-        "gloss": "because",
+        "gloss": "for the sake of",
         "language": "he",
         "lemma": "מַעַן",
         "morph": "HR",
@@ -106,7 +139,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "name",
+        "gloss": "his name",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HNcmsc/Sp3ms",

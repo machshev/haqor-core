@@ -1,6 +1,39 @@
 {
   "book": 27,
   "chapter": 50,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "I know",
+        "position": 0
+      },
+      {
+        "gloss": "all",
+        "position": 1
+      },
+      {
+        "gloss": "the birds of",
+        "position": 2
+      },
+      {
+        "gloss": "the mountains",
+        "position": 3
+      },
+      {
+        "gloss": "and the creature of",
+        "position": 4
+      },
+      {
+        "gloss": "the field",
+        "position": 5
+      },
+      {
+        "gloss": "is with me",
+        "position": 6
+      }
+    ],
+    "translation": "[I know|0] [all|1] [the birds of|2] [the mountains|3], [and the creature of|4] [the field|5] [is with me|6]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "to know",
+        "gloss": "I know",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVqp1cs",
@@ -42,7 +75,7 @@
           "existing": "3wp",
           "word": 1
         },
-        "gloss": "bird",
+        "gloss": "the birds of",
         "language": "he",
         "lemma": "עוֹף",
         "morph": "HNcmsc",
@@ -58,7 +91,7 @@
           "existing": "hrr",
           "word": 0
         },
-        "gloss": "mountain: mount",
+        "gloss": "the mountains",
         "language": "he",
         "lemma": "הַר",
         "morph": "HNcmpa",
@@ -74,7 +107,7 @@
           "existing": "zwz",
           "word": 0
         },
-        "gloss": "creature",
+        "gloss": "and the creature of",
         "language": "he",
         "lemma": "זִיז",
         "morph": "HC/Ncmsc",
@@ -90,7 +123,7 @@
           "existing": "cdh",
           "word": 1
         },
-        "gloss": "field",
+        "gloss": "the field",
         "language": "he",
         "lemma": "שָׂדַי",
         "morph": "HNcmsa",
@@ -106,7 +139,7 @@
           "existing": "3mm",
           "word": 1
         },
-        "gloss": "with me",
+        "gloss": "is with me",
         "language": "he",
         "lemma": "עִם",
         "morph": "HR/Sp1cs",

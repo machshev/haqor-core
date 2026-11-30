@@ -1,6 +1,39 @@
 {
   "book": 27,
   "chapter": 50,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "You sit",
+        "position": 0
+      },
+      {
+        "gloss": "against your brother",
+        "position": 1
+      },
+      {
+        "gloss": "you speak",
+        "position": 2
+      },
+      {
+        "gloss": "against the son of",
+        "position": 3
+      },
+      {
+        "gloss": "your mother",
+        "position": 4
+      },
+      {
+        "gloss": "you impute",
+        "position": 5
+      },
+      {
+        "gloss": "slander",
+        "position": 6
+      }
+    ],
+    "translation": "[You sit|0], [you speak|2] [against your brother|1]; [you impute|5] [slander|6] [against the son of|3] [your mother|4]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "to dwell",
+        "gloss": "You sit",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HVqi2ms",
@@ -26,7 +59,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "brother: male-sibling",
+        "gloss": "against your brother",
         "language": "he",
         "lemma": "אָח",
         "morph": "HR/Ncmsc/Sp2ms",
@@ -42,7 +75,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "to speak: speak",
+        "gloss": "you speak",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpi2ms",
@@ -58,7 +91,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: child",
+        "gloss": "against the son of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HR/Ncmsc",
@@ -74,7 +107,7 @@
           "existing": "2mm",
           "word": 1
         },
-        "gloss": "mother",
+        "gloss": "your mother",
         "language": "he",
         "lemma": "אֵם",
         "morph": "HNcfsc/Sp2ms",
@@ -90,7 +123,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "to give: do",
+        "gloss": "you impute",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqi2ms",

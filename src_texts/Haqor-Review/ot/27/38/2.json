@@ -1,6 +1,35 @@
 {
   "book": 27,
   "chapter": 38,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Yahweh",
+        "position": 0
+      },
+      {
+        "gloss": "not",
+        "position": 1
+      },
+      {
+        "gloss": "in your anger",
+        "position": 2
+      },
+      {
+        "gloss": "do rebuke me",
+        "position": 3
+      },
+      {
+        "gloss": "nor in your wrath",
+        "position": 4
+      },
+      {
+        "gloss": "discipline me",
+        "position": 5
+      }
+    ],
+    "translation": "[Yahweh|0], [do|3] [not|1] [rebuke me|3] [in your anger|2], [nor|4] [discipline me|5] [in your wrath|4]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -42,7 +71,7 @@
           "existing": "q9p",
           "word": 1
         },
-        "gloss": "wrath",
+        "gloss": "in your anger",
         "language": "he",
         "lemma": "קֶ֫צֶף",
         "morph": "HR/Ncmsc/Sp2ms",
@@ -58,7 +87,7 @@
           "existing": "yk7",
           "word": 1
         },
-        "gloss": "to rebuke",
+        "gloss": "do rebuke me",
         "language": "he",
         "lemma": "יָכַח",
         "morph": "HVhi2ms/Sp1cs",
@@ -74,7 +103,7 @@
           "existing": "y7m",
           "word": 0
         },
-        "gloss": "rage",
+        "gloss": "nor in your wrath",
         "language": "he",
         "lemma": "חֵמָה",
         "morph": "HC/R/Ncfsc/Sp2ms",
@@ -90,7 +119,7 @@
           "existing": "ysr",
           "word": 1
         },
-        "gloss": "to discipline",
+        "gloss": "discipline me",
         "language": "he",
         "lemma": "יָסַר",
         "morph": "HVpi2ms/Sp1cs",

@@ -1,6 +1,47 @@
 {
   "book": 27,
   "chapter": 49,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "both",
+        "position": 0
+      },
+      {
+        "gloss": "sons of",
+        "position": 1
+      },
+      {
+        "gloss": "a human",
+        "position": 2
+      },
+      {
+        "gloss": "and",
+        "position": 3
+      },
+      {
+        "gloss": "sons of",
+        "position": 4
+      },
+      {
+        "gloss": "a man",
+        "position": 5
+      },
+      {
+        "gloss": "together",
+        "position": 6
+      },
+      {
+        "gloss": "the rich",
+        "position": 7
+      },
+      {
+        "gloss": "and the poor",
+        "position": 8
+      }
+    ],
+    "translation": "[both|0] [sons of|1] [a human|2] [and|3] [sons of|4] [a man|5], [the rich|7] [and the poor|8] [together|6]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "gmm",
           "word": 0
         },
-        "gloss": "also",
+        "gloss": "both",
         "language": "he",
         "lemma": "גַּם",
         "morph": "HTa",
@@ -26,7 +67,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: descendant/people",
+        "gloss": "sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -42,7 +83,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "man",
+        "gloss": "a human",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HNcmsa",
@@ -58,7 +99,7 @@
           "existing": "gmm",
           "word": 0
         },
-        "gloss": "also",
+        "gloss": "and",
         "language": "he",
         "lemma": "גַּם",
         "morph": "HTa",
@@ -74,7 +115,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: descendant/people",
+        "gloss": "sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -90,7 +131,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "man",
+        "gloss": "a man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -106,7 +147,7 @@
           "existing": "y7d",
           "word": 1
         },
-        "gloss": "unitedness",
+        "gloss": "together",
         "language": "he",
         "lemma": "יַחַד",
         "morph": "HD",
@@ -122,7 +163,7 @@
           "existing": "3xr",
           "word": 1
         },
-        "gloss": "rich",
+        "gloss": "the rich",
         "language": "he",
         "lemma": "עָשִׁיר",
         "morph": "HAamsa",
@@ -138,7 +179,7 @@
           "existing": "2bh",
           "word": 1
         },
-        "gloss": "needy",
+        "gloss": "and the poor",
         "language": "he",
         "lemma": "אֶבְיוֹן",
         "morph": "HC/Aamsa",

@@ -1,6 +1,35 @@
 {
   "book": 27,
   "chapter": 33,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Our soul",
+        "position": 0
+      },
+      {
+        "gloss": "waits",
+        "position": 1
+      },
+      {
+        "gloss": "for Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "is our help",
+        "position": 3
+      },
+      {
+        "gloss": "and our shield",
+        "position": 4
+      },
+      {
+        "gloss": "he",
+        "position": 5
+      }
+    ],
+    "translation": "[Our soul|0] [waits|1] [for Yahweh|2]; [he|5] [is our help|3] [and our shield|4]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "soul",
+        "gloss": "Our soul",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsc/Sp1cp",
@@ -26,7 +55,7 @@
           "existing": "7kh",
           "word": 0
         },
-        "gloss": "to wait",
+        "gloss": "waits",
         "language": "he",
         "lemma": "חָכָה",
         "morph": "HVpp3fs",
@@ -42,7 +71,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "for Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HR/Np",
@@ -58,7 +87,7 @@
           "existing": "3zr",
           "word": 2
         },
-        "gloss": "helper",
+        "gloss": "is our help",
         "language": "he",
         "lemma": "עֵזֶר",
         "morph": "HNcmsc/Sp1cp",
@@ -74,7 +103,7 @@
           "existing": "gnn",
           "word": 1
         },
-        "gloss": "shield",
+        "gloss": "and our shield",
         "language": "he",
         "lemma": "מָגֵן",
         "morph": "HC/Ncbsc/Sp1cp",
@@ -90,7 +119,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he/she/it",
+        "gloss": "he",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",

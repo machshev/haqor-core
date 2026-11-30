@@ -1,6 +1,35 @@
 {
   "book": 27,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "has heard",
+        "position": 0
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 1
+      },
+      {
+        "gloss": "my appeal for mercy",
+        "position": 2
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 3
+      },
+      {
+        "gloss": "my prayer",
+        "position": 4
+      },
+      {
+        "gloss": "accepts",
+        "position": 5
+      }
+    ],
+    "translation": "[Yahweh|1] [has heard|0] [my appeal for mercy|2], [Yahweh|3] [accepts|5] [my prayer|4]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "to hear: hear",
+        "gloss": "has heard",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HVqp3ms",
@@ -26,7 +55,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -42,7 +71,7 @@
           "existing": "7nn",
           "word": 3
         },
-        "gloss": "supplication",
+        "gloss": "my appeal for mercy",
         "language": "he",
         "lemma": "תְּחִנָּה",
         "morph": "HNcfsc/Sp1cs",
@@ -58,7 +87,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -74,7 +103,7 @@
           "existing": "pll",
           "word": 1
         },
-        "gloss": "prayer",
+        "gloss": "my prayer",
         "language": "he",
         "lemma": "תְּפִלָּה",
         "morph": "HNcfsc/Sp1cs",
@@ -90,7 +119,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "to take: recieve",
+        "gloss": "accepts",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVqi3ms",

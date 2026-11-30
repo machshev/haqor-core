@@ -1,6 +1,59 @@
 {
   "book": 27,
   "chapter": 36,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "evil",
+        "position": 0
+      },
+      {
+        "gloss": "He devises",
+        "position": 1
+      },
+      {
+        "gloss": "on",
+        "position": 2
+      },
+      {
+        "gloss": "his bed",
+        "position": 3
+      },
+      {
+        "gloss": "He sets himself",
+        "position": 4
+      },
+      {
+        "gloss": "on",
+        "position": 5
+      },
+      {
+        "gloss": "a road",
+        "position": 6
+      },
+      {
+        "gloss": "that is not",
+        "position": 7
+      },
+      {
+        "gloss": "good",
+        "position": 8
+      },
+      {
+        "gloss": "evil",
+        "position": 9
+      },
+      {
+        "gloss": "not",
+        "position": 10
+      },
+      {
+        "gloss": "He does reject",
+        "position": 11
+      }
+    ],
+    "translation": "[He devises|1] [evil|0] [on|2] [his bed|3]. [He sets himself|4] [on|5] [a road|6] [that is not|7] [good|8]. [He does|11] [not|10] [reject|11] [evil|9]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "2wn",
           "word": 0
         },
-        "gloss": "evil: wickedness",
+        "gloss": "evil",
         "language": "he",
         "lemma": "אָוֶן",
         "morph": "HNcmsa",
@@ -26,7 +79,7 @@
           "existing": "7xb",
           "word": 0
         },
-        "gloss": "to devise: devise",
+        "gloss": "He devises",
         "language": "he",
         "lemma": "חָשַׁב",
         "morph": "HVqi3ms",
@@ -42,7 +95,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "on",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -58,7 +111,7 @@
           "existing": "xkb",
           "word": 1
         },
-        "gloss": "bed",
+        "gloss": "his bed",
         "language": "he",
         "lemma": "מִשְׁכָּב",
         "morph": "HNcmsc/Sp3ms",
@@ -74,7 +127,7 @@
           "existing": "y9b",
           "word": 0
         },
-        "gloss": "to stand",
+        "gloss": "He sets himself",
         "language": "he",
         "lemma": "יָצַב",
         "morph": "HVti3ms",
@@ -90,7 +143,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "on",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -106,7 +159,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "way: conduct",
+        "gloss": "a road",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HNcbsa",
@@ -122,7 +175,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "that is not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -138,7 +191,7 @@
           "existing": "6wb",
           "word": 0
         },
-        "gloss": "pleasant",
+        "gloss": "good",
         "language": "he",
         "lemma": "טוֹב",
         "morph": "HAamsa",
@@ -154,7 +207,7 @@
           "existing": "r33",
           "word": 1
         },
-        "gloss": "bad: evil",
+        "gloss": "evil",
         "language": "he",
         "lemma": "רַע",
         "morph": "HAamsa",
@@ -186,7 +239,7 @@
           "existing": "m2s",
           "word": 0
         },
-        "gloss": "to reject",
+        "gloss": "He does reject",
         "language": "he",
         "lemma": "מָאַס",
         "morph": "HVqi3ms",

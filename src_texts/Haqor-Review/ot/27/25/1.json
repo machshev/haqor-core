@@ -1,6 +1,31 @@
 {
   "book": 27,
   "chapter": 25,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Of David",
+        "position": 0
+      },
+      {
+        "gloss": "To you",
+        "position": 1
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "my soul",
+        "position": 3
+      },
+      {
+        "gloss": "I lift up",
+        "position": 4
+      }
+    ],
+    "translation": "[Of David|0]. [To you|1], [Yahweh|2], [I lift up|4] [my soul|3]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +35,7 @@
           "existing": "ddaawid",
           "word": 0
         },
-        "gloss": "David",
+        "gloss": "Of David",
         "language": "he",
         "lemma": "דָּוִד",
         "morph": "HR/Np",
@@ -26,7 +51,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to(wards)",
+        "gloss": "To you",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR/Sp2ms",
@@ -42,7 +67,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -58,7 +83,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "soul",
+        "gloss": "my soul",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsc/Sp1cs",
@@ -74,7 +99,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "to lift: trust",
+        "gloss": "I lift up",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqi1cs",

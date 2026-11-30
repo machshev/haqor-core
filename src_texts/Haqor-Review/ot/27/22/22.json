@@ -1,6 +1,35 @@
 {
   "book": 27,
   "chapter": 22,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Save me",
+        "position": 0
+      },
+      {
+        "gloss": "from the mouth of",
+        "position": 1
+      },
+      {
+        "gloss": "the lion",
+        "position": 2
+      },
+      {
+        "gloss": "and from the horns of",
+        "position": 3
+      },
+      {
+        "gloss": "wild oxen",
+        "position": 4
+      },
+      {
+        "gloss": "answer me",
+        "position": 5
+      }
+    ],
+    "translation": "[Save me|0] [from the mouth of|1] [the lion|2], [and from the horns of|3] [wild oxen|4], [answer me|5]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "yx3",
           "word": 0
         },
-        "gloss": "to save",
+        "gloss": "Save me",
         "language": "he",
         "lemma": "יָשַׁע",
         "morph": "HVhv2ms/Sp1cs",
@@ -26,7 +55,7 @@
           "existing": "ph",
           "word": 0
         },
-        "gloss": "lip",
+        "gloss": "from the mouth of",
         "language": "he",
         "lemma": "פֶּה",
         "morph": "HR/Ncmsc",
@@ -42,7 +71,7 @@
           "existing": "2rh",
           "word": 0
         },
-        "gloss": "lion",
+        "gloss": "the lion",
         "language": "he",
         "lemma": "אַרְיֵה",
         "morph": "HNcmsa",
@@ -58,7 +87,7 @@
           "existing": "qrn",
           "word": 0
         },
-        "gloss": "horn",
+        "gloss": "and from the horns of",
         "language": "he",
         "lemma": "קֶרֶן",
         "morph": "HC/R/Ncbdc",
@@ -74,7 +103,7 @@
           "existing": "r2m",
           "word": 0
         },
-        "gloss": "wild ox",
+        "gloss": "wild oxen",
         "language": "he",
         "lemma": "רְאֵם",
         "morph": "HNcmpa",
@@ -90,7 +119,7 @@
           "existing": "3nh",
           "word": 4
         },
-        "gloss": "to answer",
+        "gloss": "answer me",
         "language": "he",
         "lemma": "עָנָה",
         "morph": "HVqp2ms/Sp1cs",

@@ -1,6 +1,35 @@
 {
   "book": 27,
   "chapter": 37,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "those blessed by him",
+        "position": 1
+      },
+      {
+        "gloss": "will inherit",
+        "position": 2
+      },
+      {
+        "gloss": "the land",
+        "position": 3
+      },
+      {
+        "gloss": "but those cursed by him",
+        "position": 4
+      },
+      {
+        "gloss": "will be cut off",
+        "position": 5
+      }
+    ],
+    "translation": "[For|0] [those blessed by him|1] [will inherit|2] [the land|3], [but those cursed by him|4] [will be cut off|5]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +55,7 @@
           "existing": "brk",
           "word": 0
         },
-        "gloss": "to bless",
+        "gloss": "those blessed by him",
         "language": "he",
         "lemma": "בָּרַךְ",
         "morph": "HVPsmpc/Sp3ms",
@@ -42,7 +71,7 @@
           "existing": "yrx",
           "word": 0
         },
-        "gloss": "to possess: possess",
+        "gloss": "will inherit",
         "language": "he",
         "lemma": "יָרַשׁ",
         "morph": "HVqi3mp",
@@ -58,7 +87,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land: country/planet",
+        "gloss": "the land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HNcbsa",
@@ -74,7 +103,7 @@
           "existing": "qll",
           "word": 0
         },
-        "gloss": "to lighten",
+        "gloss": "but those cursed by him",
         "language": "he",
         "lemma": "קָלַל",
         "morph": "HC/VPsmpc/Sp3ms",
@@ -90,7 +119,7 @@
           "existing": "krt",
           "word": 0
         },
-        "gloss": "to cut: eliminate",
+        "gloss": "will be cut off",
         "language": "he",
         "lemma": "כָּרַת",
         "morph": "HVNi3mp",

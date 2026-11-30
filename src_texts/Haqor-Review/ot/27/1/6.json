@@ -1,6 +1,43 @@
 {
   "book": 27,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "knows",
+        "position": 1
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "the way of",
+        "position": 3
+      },
+      {
+        "gloss": "the righteous",
+        "position": 4
+      },
+      {
+        "gloss": "but the way of",
+        "position": 5
+      },
+      {
+        "gloss": "the wicked",
+        "position": 6
+      },
+      {
+        "gloss": "will perish",
+        "position": 7
+      }
+    ],
+    "translation": "[For|0] [Yahweh|2] [knows|1] [the way of|3] [the righteous|4], [but the way of|5] [the wicked|6] [will perish|7]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +63,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "to know",
+        "gloss": "knows",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVqrmsa",
@@ -42,7 +79,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -58,7 +95,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "way: journey",
+        "gloss": "the way of",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HNcbsc",
@@ -74,7 +111,7 @@
           "existing": "9dq",
           "word": 0
         },
-        "gloss": "righteous",
+        "gloss": "the righteous",
         "language": "he",
         "lemma": "צַדִּיק",
         "morph": "HAampa",
@@ -90,7 +127,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "way: journey",
+        "gloss": "but the way of",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HC/Ncbsc",
@@ -106,7 +143,7 @@
           "existing": "rx3",
           "word": 0
         },
-        "gloss": "wicked",
+        "gloss": "the wicked",
         "language": "he",
         "lemma": "רָשָׁע",
         "morph": "HAampa",
@@ -122,7 +159,7 @@
           "existing": "2bd",
           "word": 0
         },
-        "gloss": "to perish",
+        "gloss": "will perish",
         "language": "he",
         "lemma": "אָבַד",
         "morph": "HVqi3fs",

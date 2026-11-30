@@ -1,6 +1,39 @@
 {
   "book": 27,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "in pastures",
+        "position": 0
+      },
+      {
+        "gloss": "green",
+        "position": 1
+      },
+      {
+        "gloss": "He makes me lie down",
+        "position": 2
+      },
+      {
+        "gloss": "to",
+        "position": 3
+      },
+      {
+        "gloss": "waters of",
+        "position": 4
+      },
+      {
+        "gloss": "rest",
+        "position": 5
+      },
+      {
+        "gloss": "he leads me",
+        "position": 6
+      }
+    ],
+    "translation": "[He makes me lie down|2] [in|0] [green|1] [pastures|0]; [he leads me|6] [to|3] [waters of|4] [rest|5]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "nwh",
           "word": 1
         },
-        "gloss": "habitation",
+        "gloss": "in pastures",
         "language": "he",
         "lemma": "נָוָה",
         "morph": "HR/Ncfpc",
@@ -26,7 +59,7 @@
           "existing": "dx2",
           "word": 0
         },
-        "gloss": "grass",
+        "gloss": "green",
         "language": "he",
         "lemma": "דֶּשֶׁא",
         "morph": "HNcmsa",
@@ -42,7 +75,7 @@
           "existing": "rb9",
           "word": 0
         },
-        "gloss": "to stretch",
+        "gloss": "He makes me lie down",
         "language": "he",
         "lemma": "רָבַץ",
         "morph": "HVhi3ms/Sp1cs",
@@ -58,7 +91,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "upon",
+        "gloss": "to",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -74,7 +107,7 @@
           "existing": "mym",
           "word": 0
         },
-        "gloss": "water",
+        "gloss": "waters of",
         "language": "he",
         "lemma": "מַיִם",
         "morph": "HNcmpc",
@@ -90,7 +123,7 @@
           "existing": "nw7",
           "word": 1
         },
-        "gloss": "resting",
+        "gloss": "rest",
         "language": "he",
         "lemma": "מְנוּחָה",
         "morph": "HNcbpa",
@@ -106,7 +139,7 @@
           "existing": "nhl",
           "word": 0
         },
-        "gloss": "to guide",
+        "gloss": "he leads me",
         "language": "he",
         "lemma": "נָהַל",
         "morph": "HVpi3ms/Sp1cs",

@@ -1,6 +1,35 @@
 {
   "book": 27,
   "chapter": 23,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "A psalm",
+        "position": 0
+      },
+      {
+        "gloss": "of David",
+        "position": 1
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "is my shepherd",
+        "position": 3
+      },
+      {
+        "gloss": "nothing",
+        "position": 4
+      },
+      {
+        "gloss": "I will lack",
+        "position": 5
+      }
+    ],
+    "translation": "[A psalm|0] [of David|1]. [Yahweh|2] [is my shepherd|3]. [I will lack|5] [nothing|4]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "zmr",
           "word": 0
         },
-        "gloss": "melody",
+        "gloss": "A psalm",
         "language": "he",
         "lemma": "מִזְמוֹר",
         "morph": "HNcmsa",
@@ -26,7 +55,7 @@
           "existing": "ddaawid",
           "word": 0
         },
-        "gloss": "David",
+        "gloss": "of David",
         "language": "he",
         "lemma": "דָּוִד",
         "morph": "HR/Np",
@@ -42,7 +71,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "Jehovah",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -58,7 +87,7 @@
           "existing": "r3h",
           "word": 0
         },
-        "gloss": "to pasture",
+        "gloss": "is my shepherd",
         "language": "he",
         "lemma": "רָעָה",
         "morph": "HVqrmsc/Sp1cs",
@@ -74,7 +103,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "nothing",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -90,7 +119,7 @@
           "existing": "7sr",
           "word": 0
         },
-        "gloss": "to lack",
+        "gloss": "I will lack",
         "language": "he",
         "lemma": "חָסֵר",
         "morph": "HVqi1cs",

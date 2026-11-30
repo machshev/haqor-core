@@ -1,6 +1,31 @@
 {
   "book": 27,
   "chapter": 30,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "A psalm",
+        "position": 0
+      },
+      {
+        "gloss": "a song",
+        "position": 1
+      },
+      {
+        "gloss": "at the dedication of",
+        "position": 2
+      },
+      {
+        "gloss": "the house",
+        "position": 3
+      },
+      {
+        "gloss": "of David",
+        "position": 4
+      }
+    ],
+    "translation": "[A psalm|0] [a song|1] [at the dedication of|2] [the house|3]; [of David|4]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +35,7 @@
           "existing": "zmr",
           "word": 0
         },
-        "gloss": "melody",
+        "gloss": "A psalm",
         "language": "he",
         "lemma": "מִזְמוֹר",
         "morph": "HNcmsa",
@@ -26,7 +51,7 @@
           "existing": "xyr",
           "word": 1
         },
-        "gloss": "song",
+        "gloss": "a song",
         "language": "he",
         "lemma": "שִׁיר",
         "morph": "HNcbsc",
@@ -42,7 +67,7 @@
           "existing": "7nk",
           "word": 0
         },
-        "gloss": "dedication",
+        "gloss": "at the dedication of",
         "language": "he",
         "lemma": "חֲנֻכָּה",
         "morph": "HNcfsc",
@@ -58,7 +83,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "house: home",
+        "gloss": "the house",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HTd/Ncmsa",
@@ -74,7 +99,7 @@
           "existing": "ddaawid",
           "word": 0
         },
-        "gloss": "David",
+        "gloss": "of David",
         "language": "he",
         "lemma": "דָּוִד",
         "morph": "HR/Np",

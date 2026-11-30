@@ -1,6 +1,35 @@
 {
   "book": 27,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "a pit",
+        "position": 0
+      },
+      {
+        "gloss": "He digs",
+        "position": 1
+      },
+      {
+        "gloss": "and hollows it out",
+        "position": 2
+      },
+      {
+        "gloss": "and falls",
+        "position": 3
+      },
+      {
+        "gloss": "into the hole",
+        "position": 4
+      },
+      {
+        "gloss": "he has made",
+        "position": 5
+      }
+    ],
+    "translation": "[He digs|1] [a pit|0] [and hollows it out|2] [and falls|3] [into the hole|4] [he has made|5]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "b2r",
           "word": 0
         },
-        "gloss": "pit",
+        "gloss": "a pit",
         "language": "he",
         "lemma": "בּוֹר",
         "morph": "HNcmsa",
@@ -26,7 +55,7 @@
           "existing": "krh",
           "word": 0
         },
-        "gloss": "to pierce",
+        "gloss": "He digs",
         "language": "he",
         "lemma": "כָּרָה",
         "morph": "HVqp3ms",
@@ -42,7 +71,7 @@
           "existing": "7pr",
           "word": 0
         },
-        "gloss": "to search",
+        "gloss": "and hollows it out",
         "language": "he",
         "lemma": "חָפַר",
         "morph": "HC/Vqw3ms/Sp3ms",
@@ -58,7 +87,7 @@
           "existing": "npl",
           "word": 0
         },
-        "gloss": "to fall: fall",
+        "gloss": "and falls",
         "language": "he",
         "lemma": "נָפַל",
         "morph": "HC/Vqw3ms",
@@ -74,7 +103,7 @@
           "existing": "x7t",
           "word": 2
         },
-        "gloss": "pit: grave",
+        "gloss": "into the hole",
         "language": "he",
         "lemma": "שַׁחַת",
         "morph": "HR/Ncfsa",
@@ -90,7 +119,7 @@
           "existing": "p3l",
           "word": 0
         },
-        "gloss": "to work",
+        "gloss": "he has made",
         "language": "he",
         "lemma": "פָּעַל",
         "morph": "HVqi3ms",

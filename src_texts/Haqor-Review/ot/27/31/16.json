@@ -1,6 +1,35 @@
 {
   "book": 27,
   "chapter": 31,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "are in your hand",
+        "position": 0
+      },
+      {
+        "gloss": "My times",
+        "position": 1
+      },
+      {
+        "gloss": "rescue me",
+        "position": 2
+      },
+      {
+        "gloss": "from the hand of",
+        "position": 3
+      },
+      {
+        "gloss": "the ones being hostile to me",
+        "position": 4
+      },
+      {
+        "gloss": "and from the ones pursuing me",
+        "position": 5
+      }
+    ],
+    "translation": "[My times|1] [are in your hand|0]; [rescue me|2] [from the hand of|3] [the ones being hostile to me|4] [and from the ones pursuing me|5]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand",
+        "gloss": "are in your hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc/Sp2ms",
@@ -26,7 +55,7 @@
           "existing": "3nh",
           "word": 1
         },
-        "gloss": "time",
+        "gloss": "My times",
         "language": "he",
         "lemma": "עֵת",
         "morph": "HNcbpc/Sp1cs",
@@ -42,7 +71,7 @@
           "existing": "n9l",
           "word": 0
         },
-        "gloss": "to rescue",
+        "gloss": "rescue me",
         "language": "he",
         "lemma": "נָצַל",
         "morph": "HVhv2ms/Sp1cs",
@@ -58,7 +87,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand",
+        "gloss": "from the hand of",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc",
@@ -74,7 +103,7 @@
           "existing": "2yb",
           "word": 0
         },
-        "gloss": "enemy",
+        "gloss": "the ones being hostile to me",
         "language": "he",
         "lemma": "אָיַב",
         "morph": "HVqrmpc/Sp1cs",
@@ -90,7 +119,7 @@
           "existing": "rdp",
           "word": 0
         },
-        "gloss": "to pursue",
+        "gloss": "and from the ones pursuing me",
         "language": "he",
         "lemma": "רָדַף",
         "morph": "HC/R/Vqrmpc/Sp1cs",

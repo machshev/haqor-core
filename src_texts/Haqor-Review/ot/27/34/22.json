@@ -1,6 +1,35 @@
 {
   "book": 27,
   "chapter": 34,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "will put to death",
+        "position": 0
+      },
+      {
+        "gloss": "the wicked",
+        "position": 1
+      },
+      {
+        "gloss": "Evil",
+        "position": 2
+      },
+      {
+        "gloss": "and the haters of",
+        "position": 3
+      },
+      {
+        "gloss": "the righteous",
+        "position": 4
+      },
+      {
+        "gloss": "will be guilty",
+        "position": 5
+      }
+    ],
+    "translation": "[Evil|2] [will put to death|0] [the wicked|1], [and the haters of|3] [the righteous|4] [will be guilty|5]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "to die",
+        "gloss": "will put to death",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HVoi3fs",
@@ -26,7 +55,7 @@
           "existing": "rx3",
           "word": 0
         },
-        "gloss": "wicked",
+        "gloss": "the wicked",
         "language": "he",
         "lemma": "רָשָׁע",
         "morph": "HAamsa",
@@ -42,7 +71,7 @@
           "existing": "r33",
           "word": 2
         },
-        "gloss": "distress: harm",
+        "gloss": "Evil",
         "language": "he",
         "lemma": "רָעָה",
         "morph": "HNcfsa",
@@ -58,7 +87,7 @@
           "existing": "cn2",
           "word": 0
         },
-        "gloss": "to hate",
+        "gloss": "and the haters of",
         "language": "he",
         "lemma": "שָׂנֵא",
         "morph": "HC/Vqrmpc",
@@ -74,7 +103,7 @@
           "existing": "9dq",
           "word": 0
         },
-        "gloss": "righteous",
+        "gloss": "the righteous",
         "language": "he",
         "lemma": "צַדִּיק",
         "morph": "HAamsa",
@@ -90,7 +119,7 @@
           "existing": "2xm",
           "word": 0
         },
-        "gloss": "be guilty",
+        "gloss": "will be guilty",
         "language": "he",
         "lemma": "אָשַׁם",
         "morph": "HVqi3mp",

@@ -1,6 +1,35 @@
 {
   "book": 27,
   "chapter": 17,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "hold firmly",
+        "position": 0
+      },
+      {
+        "gloss": "My steps",
+        "position": 1
+      },
+      {
+        "gloss": "to your tracks",
+        "position": 2
+      },
+      {
+        "gloss": "not",
+        "position": 3
+      },
+      {
+        "gloss": "have slipped",
+        "position": 4
+      },
+      {
+        "gloss": "my footsteps",
+        "position": 5
+      }
+    ],
+    "translation": "[My steps|1] [hold firmly|0] [to your tracks|2]; [my footsteps|5] [have|4] [not|3] [slipped|4]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "tmk",
           "word": 0
         },
-        "gloss": "to grasp",
+        "gloss": "hold firmly",
         "language": "he",
         "lemma": "תָּמַךְ",
         "morph": "HVqa",
@@ -26,7 +55,7 @@
           "existing": "2xr",
           "word": 3
         },
-        "gloss": "step",
+        "gloss": "My steps",
         "language": "he",
         "lemma": "אֲשֻׁר",
         "morph": "HNcfpc/Sp1cs",
@@ -42,7 +71,7 @@
           "existing": "3gl",
           "word": 0
         },
-        "gloss": "track",
+        "gloss": "to your tracks",
         "language": "he",
         "lemma": "מַעְגָּל",
         "morph": "HR/Ncmpc/Sp2ms",
@@ -74,7 +103,7 @@
           "existing": "mw6",
           "word": 0
         },
-        "gloss": "to shake",
+        "gloss": "have slipped",
         "language": "he",
         "lemma": "מוֹט",
         "morph": "HVNp3cp",
@@ -90,7 +119,7 @@
           "existing": "p3m",
           "word": 0
         },
-        "gloss": "beat",
+        "gloss": "my footsteps",
         "language": "he",
         "lemma": "פַּעַם",
         "morph": "HNcfpc/Sp1cs",

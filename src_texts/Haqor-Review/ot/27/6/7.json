@@ -1,6 +1,47 @@
 {
   "book": 27,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "I am weary",
+        "position": 0
+      },
+      {
+        "gloss": "with my groaning",
+        "position": 1
+      },
+      {
+        "gloss": "I flood",
+        "position": 2
+      },
+      {
+        "gloss": "Every",
+        "position": 3
+      },
+      {
+        "gloss": "night",
+        "position": 4
+      },
+      {
+        "gloss": "my bed",
+        "position": 5
+      },
+      {
+        "gloss": "With my tears",
+        "position": 6
+      },
+      {
+        "gloss": "my couch",
+        "position": 7
+      },
+      {
+        "gloss": "I drench",
+        "position": 8
+      }
+    ],
+    "translation": "[I am weary|0] [with my groaning|1]. [Every|3] [night|4] [I flood|2] [my bed|5]. [With my tears|6] [I drench|8] [my couch|7]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "yg3",
           "word": 0
         },
-        "gloss": "be weary/toil",
+        "gloss": "I am weary",
         "language": "he",
         "lemma": "יָגֵעַ",
         "morph": "HVqp1cs",
@@ -26,7 +67,7 @@
           "existing": "2n7",
           "word": 1
         },
-        "gloss": "sighing",
+        "gloss": "with my groaning",
         "language": "he",
         "lemma": "אֲנָחָה",
         "morph": "HR/Ncfsc/Sp1cs",
@@ -42,7 +83,7 @@
           "existing": "c7h",
           "word": 0
         },
-        "gloss": "to swim",
+        "gloss": "I flood",
         "language": "he",
         "lemma": "שָׂחָה",
         "morph": "HVhi1cs",
@@ -58,7 +99,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "Every",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -90,7 +131,7 @@
           "existing": "n6h",
           "word": 2
         },
-        "gloss": "bed",
+        "gloss": "my bed",
         "language": "he",
         "lemma": "מִטָּה",
         "morph": "HNcfsc/Sp1cs",
@@ -106,7 +147,7 @@
           "existing": "dm3",
           "word": 0
         },
-        "gloss": "tears",
+        "gloss": "With my tears",
         "language": "he",
         "lemma": "דִּמְעָה",
         "morph": "HR/Ncfsc/Sp1cs",
@@ -122,7 +163,7 @@
           "existing": "3rc",
           "word": 0
         },
-        "gloss": "bed",
+        "gloss": "my couch",
         "language": "he",
         "lemma": "עֶרֶשׂ",
         "morph": "HNcfsc/Sp1cs",
@@ -138,7 +179,7 @@
           "existing": "msh",
           "word": 0
         },
-        "gloss": "to liquefy",
+        "gloss": "I drench",
         "language": "he",
         "lemma": "מָסָה",
         "morph": "HVhi1cs",
