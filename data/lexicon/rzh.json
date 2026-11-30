@@ -3,7 +3,7 @@
   "root": "רזה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "gloss": "lean, poor",
   "summary": "Of land, lacking fertility. Moses asks the scouts to distinguish rich land from poor land.",
   "words": [
@@ -22,6 +22,55 @@
           "evidence": [
             {
               "ref": "Num.13.20",
+              "role": "defining"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "רָזָה",
+      "pos": "verb",
+      "gloss": "grow lean",
+      "bdb": [
+        "t.bs.aa"
+      ],
+      "stems": [
+        {
+          "stem": "niphal",
+          "gloss": "grow lean",
+          "senses": [
+            {
+              "id": "grow-lean",
+              "gloss": "grow lean",
+              "definition": "To become thin or waste away. The loss of Jacob's glory is pictured as fat flesh turning lean.",
+              "evidence": [
+                {
+                  "ref": "Isa.17.4",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "רָזִי",
+      "pos": "noun",
+      "gloss": "wasting away",
+      "bdb": [
+        "t.bs.ac"
+      ],
+      "gender": "m",
+      "senses": [
+        {
+          "id": "wasting-away",
+          "gloss": "wasting away",
+          "definition": "A loss of strength voiced as a lament. The speaker repeats the cry at the treachery around him.",
+          "evidence": [
+            {
+              "ref": "Isa.24.16",
               "role": "defining"
             }
           ]

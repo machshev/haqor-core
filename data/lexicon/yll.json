@@ -3,7 +3,7 @@
   "root": "ילל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "gloss": "howling",
   "summary": "A cry or wail. The song evokes the sound of a desolate wilderness in which Yahweh found and cared for Israel.",
   "words": [
@@ -23,6 +23,91 @@
           "evidence": [
             {
               "ref": "Deu.32.10",
+              "role": "defining"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "יָלַל",
+      "pos": "verb",
+      "gloss": "wail",
+      "bdb": [
+        "j.bo.aa"
+      ],
+      "stems": [
+        {
+          "stem": "hiphil",
+          "gloss": "wail",
+          "senses": [
+            {
+              "id": "wail",
+              "gloss": "wail",
+              "definition": "To cry out in grief or alarm. Isaiah calls for wailing as judgment approaches and cities lose their security.",
+              "evidence": [
+                {
+                  "ref": "Isa.13.6",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Isa.14.31",
+                  "role": "example"
+                },
+                {
+                  "ref": "Isa.15.2",
+                  "role": "example"
+                },
+                {
+                  "ref": "Isa.15.3",
+                  "role": "example"
+                },
+                {
+                  "ref": "Isa.16.7",
+                  "role": "example"
+                },
+                {
+                  "ref": "Isa.23.1",
+                  "role": "example"
+                },
+                {
+                  "ref": "Isa.23.6",
+                  "role": "example"
+                },
+                {
+                  "ref": "Isa.23.14",
+                  "role": "example"
+                },
+                {
+                  "ref": "Isa.52.5",
+                  "role": "example"
+                },
+                {
+                  "ref": "Isa.65.14",
+                  "role": "example"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "יְלָלָה",
+      "pos": "noun",
+      "gloss": "wailing",
+      "bdb": [
+        "j.bo.ac"
+      ],
+      "gender": "f",
+      "senses": [
+        {
+          "id": "wailing",
+          "gloss": "wailing",
+          "definition": "An audible lament. Moab's wailing carries across its borders as far as Eglaim and Beer Elim.",
+          "evidence": [
+            {
+              "ref": "Isa.15.8",
               "role": "defining"
             }
           ]
