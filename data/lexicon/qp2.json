@@ -3,21 +3,21 @@
   "root": "קפא",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
-  "gloss": "congeal",
-  "summary": "To become firm or thick. The song depicts the depths of the sea setting in place.",
+  "updated": "2026-11-30",
+  "gloss": "congeal, settle",
+  "summary": "To become firm or thick. The song depicts the depths of the sea setting in place. Zephaniah compares complacent men to wine that has settled on its lees.",
   "words": [
     {
       "lemma": "קָפָא",
       "pos": "verb",
-      "gloss": "congeal",
+      "gloss": "congeal, settle, grow complacent",
       "bdb": [
         "s.cj.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "congeal",
+          "gloss": "congeal, settle, grow complacent",
           "senses": [
             {
               "id": "congeal",
@@ -26,6 +26,17 @@
               "evidence": [
                 {
                   "ref": "Exo.15.8",
+                  "role": "defining"
+                }
+              ]
+            },
+            {
+              "id": "settle-on-the-lees",
+              "gloss": "settle, grow complacent",
+              "definition": "To settle like wine left on its lees. The image describes men content to assume that Yahweh will do neither good nor harm.",
+              "evidence": [
+                {
+                  "ref": "Zep.1.12",
                   "role": "defining"
                 }
               ]
