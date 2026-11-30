@@ -7,6 +7,17 @@ All 7,958 Peshitta verses have reviewed English and complete word links.
 Every source word is linked, and every Peshitta verse supports
 word selection in the English reader.
 
+Matthew’s 1,071 verses have one Aramaic owner per English span. The
+[verse reviews](../Haqor-Review/peshitta/40) give the surface, root, dictionary
+form and zero-based Haqor lexeme index at each source position.
+The [missing-entry report](../../doc/lexicon/matthew-missing-entries.tsv)
+lists the intended article and index, the SEDRA lexeme IDs and every affected
+occurrence. Within an existing article, new lexemes take the listed slots
+after its current words. A missing name takes slot zero of its own name
+article. A name marked `filing key` uses a provisional root. Four existing
+name articles leave the derivation open. The reviews use מרימ for Mary, בבל
+for Babylon, בעז for Boaz and אסא for Asa as filing keys.
+
 Current coverage: Matthew 1-28, Mark 1-16, Luke 1-24, John 1-21, Acts 1-28, Romans 1-16, 1 Corinthians 1-16, 2 Corinthians 1-13, Galatians 1-6, Ephesians 1-6, Philippians 1-4, Colossians 1-4, 1 Thessalonians 1-5, 2 Thessalonians 1-3, 1 Timothy 1-6, 2 Timothy 1-4, Titus 1-3, Philemon, Hebrews 1-13, James 1-5, 1 Peter 1-5, 2 Peter 1-3, 1 John 1-5, 2 John, 3 John, Jude, and Revelation 1-22
 (7,958 of 7,958 Peshitta verses; 0 remain). All Peshitta verses are translated and linked.
 All Peshitta verses use the reviewed, linked source; none requires the
@@ -123,8 +134,8 @@ Source checks for Matthew 13-16:
 
 Source checks for Matthew 17-20:
 
-- Matthew 17:15 positions 8-9 form the idiom bar egara, rendered "epilepsy"
-  as a linked phrase. Brock and Kiraz record the expression under
+- Matthew 17:15 positions 8-9 form the idiom bar egara, rendered with separate
+  links for “the affliction” and “of epilepsy”. Brock and Kiraz record the expression under
   [egara in SEDRA](https://sedra.bethmardutho.org/lexeme/get/27).
 - Matthew 17:24-25 has kesef risha, rendered "head tax" with the head
   modifier and tax noun linked separately. Compare
@@ -145,8 +156,8 @@ Source checks for Matthew 21:
 
 - The praise quotation divided across Murdock 21:16-17 is entirely in
   Peshitta 21:16 and is linked there.
-- Matthew 21:41 has the reduplicated adverb bish bish, rendered "in the
-  worst way", with its complement prefix linked separately. CAL explicitly
+- Matthew 21:41 has the reduplicated adverb bish bish, rendered "in a very
+  cruel way", with its complement prefix linked separately. CAL explicitly
   cites this verse under the adverbial sense of
   [bish](https://cal.huc.edu/oneentry.php?cits=all&lemma=by%24+A).
 
@@ -164,8 +175,8 @@ Source checks for Matthew 22:
 
 Source checks for Matthew 23:
 
-- The two-word face-taking expression is rendered as the single linked idiom
-  "hypocrites", rather than adding a separate appearance phrase.
+- The two-word expression for hypocrisy is rendered “you who put on a false
+  face”, linking the action and the face to their respective words.
 - Matthew 23:17 retains the separate anticipatory object pronoun and its
   explicit noun as "sanctifies it (the gold)". The apposition preserves each
   source owner.
@@ -180,7 +191,7 @@ Source checks for Matthew 23:
 
 Source checks for Matthew 24:
 
-- Matthew 24:3 renders baynayhon w-leh as "privately". CAL records the
+- Matthew 24:3 renders baynayhon w-leh as “privately with him”. CAL records the
   different-suffix byn plus l construction as a private exchange; see
   [byn in CAL](https://cal.huc.edu/oneentry.php?cits=all&lemma=byn+p).
 - Matthew 24:5 has Peal neṭ'un, "many will go astray", whereas 24:11 has
@@ -189,7 +200,7 @@ Source checks for Matthew 24:
   [ṭʿy in CAL](https://cal.huc.edu/oneentry.php?cits=all&lemma=%2B%28y+V).
 - Matthew 24:6 retains distinct wars and reports of wars, and the explicit
   obligation "must". Matthew 24:7 retains the distributive repeated-place
-  construction as "in various places".
+  construction as “in one place and another”.
 - Matthew 24:31 renders the repeated rishhon endpoints as "one end" and
   "the other end" with separate links. CAL records the spatial end sense
   and the rish-to-rish merism under
@@ -211,9 +222,8 @@ Source checks for Matthew 25:
   rather than a question asking why. See [CAL's lmh entry, sense 2](https://cal.huc.edu/oneentry.php?cits=all&lemma=lmh+c).
   The negative and the two recipient phrases remain separately linked.
 - In 25:15 the repeated anash anash is distributive, "each person". The
-  institution compound beth asire is retained as "in prison" in 25:36,
-  25:39, 25:43 and 25:44; its two nouns do not separately mean "in" and
-  "prison".
+  institution compound beth asire supplies “a prisoner in jail” in 25:36,
+  25:39, 25:43 and 25:44.
 - The differently pointed past auxiliary is first person in 25:24 ("I knew")
   and second person in 25:26 ("you knew"). It is linked with the knowing
   predicate, rather than with the following description or reaping predicate.
@@ -259,8 +269,8 @@ Source checks for Matthew 27:
   an imperfect. Neither is described as a morphological imperative.
 - In 27:6 the putting verb is first-person plural, "for us to put it".
   The house of offering retains separate constituent links. The lexical
-  beth qvura/qvure burial compounds in 27:7, 27:52 and 27:60 remain minimal
-  shared spans; [CAL's house entry](https://cal.huc.edu/cal_entry_web.php?lemma=by+N)
+  beth qvura/qvure compounds in 27:7, 27:52 and 27:60 give “a place
+  of burial” and “burial chamber(s)”. [CAL's house entry](https://cal.huc.edu/cal_entry_web.php?lemma=by+N)
   lists these compounds as burial place, tomb or cemetery.
 - In 27:12 akhl qarso is the accusation idiom, with its auxiliary and
   object suffix separately linked. In 27:19 the negative paired-dative
