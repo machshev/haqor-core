@@ -1,6 +1,31 @@
 {
   "book": 15,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Say",
+        "position": 0
+      },
+      {
+        "gloss": "to your brothers",
+        "position": 1
+      },
+      {
+        "gloss": "My people",
+        "position": 2
+      },
+      {
+        "gloss": "and to your sisters",
+        "position": 3
+      },
+      {
+        "gloss": "Shown compassion",
+        "position": 4
+      }
+    ],
+    "translation": "[Say|0] [to your brothers|1], “[My people|2],” [and to your sisters|3], “[Shown compassion|4].”"
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +35,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "say",
+        "gloss": "Say",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqv2mp",
@@ -26,7 +51,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "to brothers your",
+        "gloss": "to your brothers",
         "language": "he",
         "lemma": "אָח",
         "morph": "HR/Ncmpc/Sp2mp",
@@ -42,7 +67,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people my",
+        "gloss": "My people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsc/Sp1cs",
@@ -58,7 +83,7 @@
           "existing": "27h",
           "word": 1
         },
-        "gloss": "and to sisters your",
+        "gloss": "and to your sisters",
         "language": "he",
         "lemma": "אָחוֹת",
         "morph": "HC/R/Ncfpc/Sp2mp",
@@ -72,9 +97,10 @@
       "analysis": {
         "entry": {
           "existing": "r7m",
+          "sense": "be-shown-compassion",
           "word": 2
         },
-        "gloss": "she is Shown Compassion",
+        "gloss": "Shown compassion",
         "language": "he",
         "lemma": "רָחַם",
         "morph": "HVPp3fs",

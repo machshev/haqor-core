@@ -1,6 +1,35 @@
 {
   "book": 15,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "A merchant",
+        "position": 0
+      },
+      {
+        "gloss": "has in his hand",
+        "position": 1
+      },
+      {
+        "gloss": "scales",
+        "position": 2
+      },
+      {
+        "gloss": "of deceit",
+        "position": 3
+      },
+      {
+        "gloss": "to oppress",
+        "position": 4
+      },
+      {
+        "gloss": "he loves",
+        "position": 5
+      }
+    ],
+    "translation": "[A merchant|0] [has|1] [scales|2] [of deceit|3] [in his hand|1]; [he loves|5] [to oppress|4]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -8,9 +37,10 @@
       "analysis": {
         "entry": {
           "existing": "kn3",
+          "sense": "merchants",
           "word": 1
         },
-        "gloss": "Canaan",
+        "gloss": "A merchant",
         "language": "he",
         "lemma": "כְּנַעַן",
         "morph": "HNp",
@@ -26,7 +56,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "who are in hand his",
+        "gloss": "has in his hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc/Sp3ms",
@@ -42,7 +72,7 @@
           "existing": "2zn",
           "word": 2
         },
-        "gloss": "scales of",
+        "gloss": "scales",
         "language": "he",
         "lemma": "מֹאזְנַיִם",
         "morph": "HNcmdc",
@@ -58,7 +88,7 @@
           "existing": "rmh",
           "word": 1
         },
-        "gloss": "deceit",
+        "gloss": "of deceit",
         "language": "he",
         "lemma": "מִרְמָה",
         "morph": "HNcfsa",
@@ -74,7 +104,7 @@
           "existing": "3xq",
           "word": 3
         },
-        "gloss": "to defraud",
+        "gloss": "to oppress",
         "language": "he",
         "lemma": "עָשַׁק",
         "morph": "HR/Vqc",

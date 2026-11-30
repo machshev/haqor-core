@@ -1,6 +1,31 @@
 {
   "book": 15,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "By their evil",
+        "position": 0
+      },
+      {
+        "gloss": "they make glad",
+        "position": 1
+      },
+      {
+        "gloss": "the king",
+        "position": 2
+      },
+      {
+        "gloss": "and by their lies",
+        "position": 3
+      },
+      {
+        "gloss": "the princes",
+        "position": 4
+      }
+    ],
+    "translation": "[By their evil|0] [they make|1] {[the|2]} [king|2] [glad|1], [and by their lies|3], {[the|4]} [princes|4]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +35,7 @@
           "existing": "r33",
           "word": 2
         },
-        "gloss": "by evil their",
+        "gloss": "By their evil",
         "language": "he",
         "lemma": "רָעָה",
         "morph": "HR/Ncfsc/Sp3mp",
@@ -58,7 +83,7 @@
           "existing": "k7x",
           "word": 1
         },
-        "gloss": "and by lies their",
+        "gloss": "and by their lies",
         "language": "he",
         "lemma": "כַּחַשׁ",
         "morph": "HC/R/Ncmpc/Sp3mp",
@@ -74,7 +99,7 @@
           "existing": "crh",
           "word": 0
         },
-        "gloss": "princes",
+        "gloss": "the princes",
         "language": "he",
         "lemma": "שַׂר",
         "morph": "HNcmpa",

@@ -1,6 +1,107 @@
 {
   "book": 15,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "saw",
+        "position": 0
+      },
+      {
+        "gloss": "Ephraim",
+        "position": 1
+      },
+      {
+        "gloss": "(object)",
+        "position": 2
+      },
+      {
+        "gloss": "his sickness",
+        "position": 3
+      },
+      {
+        "gloss": "and Judah",
+        "position": 4
+      },
+      {
+        "gloss": "(object)",
+        "position": 5
+      },
+      {
+        "gloss": "his wound",
+        "position": 6
+      },
+      {
+        "gloss": "went",
+        "position": 7
+      },
+      {
+        "gloss": "Ephraim",
+        "position": 8
+      },
+      {
+        "gloss": "to",
+        "position": 9
+      },
+      {
+        "gloss": "Assyria",
+        "position": 10
+      },
+      {
+        "gloss": "and sent word",
+        "position": 11
+      },
+      {
+        "gloss": "to",
+        "position": 12
+      },
+      {
+        "gloss": "King",
+        "position": 13
+      },
+      {
+        "gloss": "Jareb",
+        "position": 14
+      },
+      {
+        "gloss": "But he",
+        "position": 15
+      },
+      {
+        "gloss": "not",
+        "position": 16
+      },
+      {
+        "gloss": "could",
+        "position": 17
+      },
+      {
+        "gloss": "heal",
+        "position": 18
+      },
+      {
+        "gloss": "you",
+        "position": 19
+      },
+      {
+        "gloss": "nor",
+        "position": 20
+      },
+      {
+        "gloss": "could he remove",
+        "position": 21
+      },
+      {
+        "gloss": "from you",
+        "position": 22
+      },
+      {
+        "gloss": "the wound",
+        "position": 23
+      }
+    ],
+    "translation": "[Ephraim|1] [saw|0] {[(object)|2]} [his sickness|3], [and Judah|4] {[(object)|5]} [his wound|6]. [Ephraim|8] [went|7] [to|9] [Assyria|10] [and sent word|11] [to|12] [King|13] [Jareb|14]. [But he|15] [could|17] [not|16] [heal|18] [you|19], [nor|20] [could he remove|21] [the wound|23] [from you|22]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +111,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "and he saw",
+        "gloss": "saw",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/Vqw3ms",
@@ -42,7 +143,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "(object)",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +159,7 @@
           "existing": "7lh",
           "word": 1
         },
-        "gloss": "sickness his",
+        "gloss": "his sickness",
         "language": "he",
         "lemma": "חֳלִי",
         "morph": "HNcmsc/Sp3ms",
@@ -90,7 +191,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "(object)",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +207,7 @@
           "existing": "zwr",
           "word": 4
         },
-        "gloss": "wound his",
+        "gloss": "his wound",
         "language": "he",
         "lemma": "מָזוֹר",
         "morph": "HNcmsc/Sp3ms",
@@ -122,7 +223,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "and he went",
+        "gloss": "went",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HC/Vqw3ms",
@@ -187,7 +288,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "and he sent",
+        "gloss": "and sent word",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HC/Vqw3ms",
@@ -219,7 +320,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "King",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HNcmsa",
@@ -251,7 +352,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "and he",
+        "gloss": "But he",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HC/Pp3ms",
@@ -283,7 +384,7 @@
           "existing": "ykl",
           "word": 0
         },
-        "gloss": "he is able",
+        "gloss": "could",
         "language": "he",
         "lemma": "יָכֹל",
         "morph": "HVqi3ms",
@@ -299,7 +400,7 @@
           "existing": "rp2",
           "word": 0
         },
-        "gloss": "to heal",
+        "gloss": "heal",
         "language": "he",
         "lemma": "רָפָא",
         "morph": "HR/Vqc",
@@ -331,7 +432,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "nor",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -349,7 +450,7 @@
           },
           "word": 1
         },
-        "gloss": "it will depart",
+        "gloss": "could he remove",
         "language": "he",
         "lemma": "גָּהָה",
         "morph": "HVqi3ms",

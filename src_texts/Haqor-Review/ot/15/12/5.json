@@ -1,6 +1,63 @@
 {
   "book": 15,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he struggled",
+        "position": 0
+      },
+      {
+        "gloss": "against",
+        "position": 1
+      },
+      {
+        "gloss": "an angel",
+        "position": 2
+      },
+      {
+        "gloss": "and prevailed",
+        "position": 3
+      },
+      {
+        "gloss": "He wept",
+        "position": 4
+      },
+      {
+        "gloss": "and begged favor",
+        "position": 5
+      },
+      {
+        "gloss": "of him",
+        "position": 6
+      },
+      {
+        "gloss": "At Beth",
+        "position": 7
+      },
+      {
+        "gloss": "el",
+        "position": 8
+      },
+      {
+        "gloss": "he found him",
+        "position": 9
+      },
+      {
+        "gloss": "and there",
+        "position": 10
+      },
+      {
+        "gloss": "he spoke",
+        "position": 11
+      },
+      {
+        "gloss": "with us",
+        "position": 12
+      }
+    ],
+    "translation": "[And he struggled|0] [against|1] [an angel|2] [and prevailed|3]. [He wept|4] [and begged favor|5] [of him|6]. [At Beth|7]-[el|8] [he found him|9], [and there|10] [he spoke|11] [with us|12]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -8,9 +65,10 @@
       "analysis": {
         "entry": {
           "existing": "crh",
+          "sense": "sarar-prevail",
           "word": 2
         },
-        "gloss": "and he struggled",
+        "gloss": "And he struggled",
         "language": "he",
         "lemma": "שָׂרַר",
         "morph": "HC/Vqw3ms",
@@ -58,7 +116,7 @@
           "existing": "ykl",
           "word": 0
         },
-        "gloss": "and he prevailed",
+        "gloss": "and prevailed",
         "language": "he",
         "lemma": "יָכֹל",
         "morph": "HC/Vqw3ms",
@@ -74,7 +132,7 @@
           "existing": "bkh",
           "word": 0
         },
-        "gloss": "he wept",
+        "gloss": "He wept",
         "language": "he",
         "lemma": "בָּכָה",
         "morph": "HVqp3ms",
@@ -90,7 +148,7 @@
           "existing": "7nn",
           "word": 0
         },
-        "gloss": "and he sought favor",
+        "gloss": "and begged favor",
         "language": "he",
         "lemma": "חָנַן",
         "morph": "HC/Vtw3ms",
@@ -106,7 +164,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to him",
+        "gloss": "of him",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -122,7 +180,7 @@
           "existing": "bbeeyt-2eel",
           "word": 0
         },
-        "gloss": "Beth-",
+        "gloss": "At Beth",
         "language": "he",
         "lemma": "בֵּית אֵל",
         "morph": "HNp",
@@ -138,7 +196,7 @@
           "existing": "bbeeyt-2eel",
           "word": 0
         },
-        "gloss": "-el",
+        "gloss": "el",
         "language": "he",
         "lemma": "בֵּית אֵל",
         "morph": "HNp",

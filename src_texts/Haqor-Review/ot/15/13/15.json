@@ -1,6 +1,95 @@
 {
   "book": 15,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Though",
+        "position": 0
+      },
+      {
+        "gloss": "he",
+        "position": 1
+      },
+      {
+        "gloss": "among",
+        "position": 2
+      },
+      {
+        "gloss": "his brothers",
+        "position": 3
+      },
+      {
+        "gloss": "flourishes",
+        "position": 4
+      },
+      {
+        "gloss": "will come",
+        "position": 5
+      },
+      {
+        "gloss": "an east wind",
+        "position": 6
+      },
+      {
+        "gloss": "the wind of",
+        "position": 7
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 8
+      },
+      {
+        "gloss": "from the wilderness",
+        "position": 9
+      },
+      {
+        "gloss": "rising",
+        "position": 10
+      },
+      {
+        "gloss": "will dry up",
+        "position": 11
+      },
+      {
+        "gloss": "His spring",
+        "position": 12
+      },
+      {
+        "gloss": "will run dry",
+        "position": 13
+      },
+      {
+        "gloss": "his fountain",
+        "position": 14
+      },
+      {
+        "gloss": "It",
+        "position": 15
+      },
+      {
+        "gloss": "will plunder",
+        "position": 16
+      },
+      {
+        "gloss": "the treasury of",
+        "position": 17
+      },
+      {
+        "gloss": "every",
+        "position": 18
+      },
+      {
+        "gloss": "vessel",
+        "position": 19
+      },
+      {
+        "gloss": "precious",
+        "position": 20
+      }
+    ],
+    "translation": "[Though|0] [he|1] [flourishes|4] [among|2] [his brothers|3], [an east wind|6] [will come|5], [the wind of|7] [Yahweh|8], [rising|10] [from the wilderness|9]. [His spring|12] [will dry up|11], [his fountain|14] [will run dry|13]. [It|15] [will plunder|16] [the treasury of|17] [every|18] [precious|20] [vessel|19]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "Though",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -42,10 +131,11 @@
           "existing": "byn",
           "word": 0
         },
-        "gloss": "a son",
+        "evidence": "Read בֵּן as a poetic form of בֵּין, “among,” following the OSHB lexical key 996. The OSHB noun tag and the STEP reading “son” preserve another interpretation.",
+        "gloss": "among",
         "language": "he",
         "lemma": "בַּיִן",
-        "morph": "HNcmsc",
+        "morph": "HR",
         "root": "בינ",
         "segments": "בֵּן"
       },
@@ -58,7 +148,7 @@
           "existing": "27h",
           "word": 0
         },
-        "gloss": "brothers",
+        "gloss": "his brothers",
         "language": "he",
         "lemma": "אָח",
         "morph": "HNcmpa",
@@ -72,9 +162,10 @@
       "analysis": {
         "entry": {
           "existing": "prh",
+          "sense": "be-fruitful-flourish",
           "word": 1
         },
-        "gloss": "he flourishes",
+        "gloss": "flourishes",
         "language": "he",
         "lemma": "פָּרָה",
         "morph": "HVhi3ms",
@@ -90,7 +181,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "it will come",
+        "gloss": "will come",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqi3ms",
@@ -170,7 +261,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "is about to come up",
+        "gloss": "rising",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HVqrmsa",
@@ -186,7 +277,8 @@
           "existing": "ybx",
           "word": 0
         },
-        "gloss": "and it may be withered",
+        "evidence": "Read the spring drying up in parallel with the fountain running dry. STEP gives יָבֵשׁ here. The OSHB lexical code points to בּוֹשׁ.",
+        "gloss": "will dry up",
         "language": "he",
         "lemma": "יָבֵשׁ",
         "morph": "HC/Vqi3ms",
@@ -202,7 +294,7 @@
           "existing": "qwr",
           "word": 0
         },
-        "gloss": "spring his",
+        "gloss": "His spring",
         "language": "he",
         "lemma": "מָקוֹר",
         "morph": "HNcmsc/Sp3ms",
@@ -218,7 +310,7 @@
           "existing": "7rb",
           "word": 1
         },
-        "gloss": "so it may be dried up",
+        "gloss": "will run dry",
         "language": "he",
         "lemma": "חָרֵב",
         "morph": "HC/Vqi3ms",
@@ -234,7 +326,7 @@
           "existing": "3yn",
           "word": 1
         },
-        "gloss": "spring his",
+        "gloss": "his fountain",
         "language": "he",
         "lemma": "מַעְיָן",
         "morph": "HNcmsc/Sp3ms",
@@ -250,7 +342,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "it",
+        "gloss": "It",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -266,7 +358,7 @@
           "existing": "xsh",
           "word": 0
         },
-        "gloss": "it will plunder",
+        "gloss": "will plunder",
         "language": "he",
         "lemma": "שָׁסָה",
         "morph": "HVqi3ms",
@@ -314,7 +406,7 @@
           "existing": "klh",
           "word": 0
         },
-        "gloss": "article of",
+        "gloss": "vessel",
         "language": "he",
         "lemma": "כְּלִי",
         "morph": "HNcmsc",
@@ -330,7 +422,7 @@
           "existing": "7md",
           "word": 2
         },
-        "gloss": "preciousness",
+        "gloss": "precious",
         "language": "he",
         "lemma": "חֶמְדָּה",
         "morph": "HNcfsa",

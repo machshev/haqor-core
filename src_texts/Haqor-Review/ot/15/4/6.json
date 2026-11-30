@@ -1,6 +1,83 @@
 {
   "book": 15,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "perish",
+        "position": 0
+      },
+      {
+        "gloss": "My people",
+        "position": 1
+      },
+      {
+        "gloss": "for lack of",
+        "position": 2
+      },
+      {
+        "gloss": "knowledge",
+        "position": 3
+      },
+      {
+        "gloss": "Because",
+        "position": 4
+      },
+      {
+        "gloss": "you",
+        "position": 5
+      },
+      {
+        "gloss": "knowledge",
+        "position": 6
+      },
+      {
+        "gloss": "have rejected",
+        "position": 7
+      },
+      {
+        "gloss": "I reject you",
+        "position": 8
+      },
+      {
+        "gloss": "as priest",
+        "position": 9
+      },
+      {
+        "gloss": "to me",
+        "position": 10
+      },
+      {
+        "gloss": "You forgot",
+        "position": 11
+      },
+      {
+        "gloss": "the instruction of",
+        "position": 12
+      },
+      {
+        "gloss": "your God",
+        "position": 13
+      },
+      {
+        "gloss": "will forget",
+        "position": 14
+      },
+      {
+        "gloss": "your children",
+        "position": 15
+      },
+      {
+        "gloss": "in turn",
+        "position": 16
+      },
+      {
+        "gloss": "and I",
+        "position": 17
+      }
+    ],
+    "translation": "[My people|1] [perish|0] [for lack of|2] [knowledge|3]. [Because|4] [you|5] [have rejected|7] [knowledge|6], [I reject you|8] [as priest|9] [to me|10]. [You forgot|11] [the instruction of|12] [your God|13], [and I|17] [in turn|16] [will forget|14] [your children|15]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "dmh",
           "word": 4
         },
-        "gloss": "they have been destroyed",
+        "gloss": "perish",
         "language": "he",
         "lemma": "דָּמָה",
         "morph": "HVNp3cp",
@@ -26,7 +103,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people my",
+        "gloss": "My people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsc/Sp1cs",
@@ -42,7 +119,7 @@
           "existing": "blh",
           "word": 1
         },
-        "gloss": "because not",
+        "gloss": "for lack of",
         "language": "he",
         "lemma": "בְּלִי",
         "morph": "HR/Ncmsc",
@@ -74,7 +151,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "Because",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -122,7 +199,7 @@
           "existing": "m2s",
           "word": 0
         },
-        "gloss": "you have rejected",
+        "gloss": "have rejected",
         "language": "he",
         "lemma": "מָאַס",
         "morph": "HVqp2ms",
@@ -138,7 +215,7 @@
           "existing": "m2s",
           "word": 0
         },
-        "gloss": "and I will reject you",
+        "gloss": "I reject you",
         "language": "he",
         "lemma": "מָאַס",
         "morph": "HC/Vqi1cs/Sp2ms",
@@ -154,7 +231,7 @@
           "existing": "khn",
           "word": 1
         },
-        "gloss": "from serving as a priest",
+        "gloss": "as priest",
         "language": "he",
         "lemma": "כָּהַן",
         "morph": "HR/Vpc",
@@ -170,7 +247,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "me",
+        "gloss": "to me",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp1cs",
@@ -186,7 +263,7 @@
           "existing": "xk7",
           "word": 0
         },
-        "gloss": "and you have forgotten",
+        "gloss": "You forgot",
         "language": "he",
         "lemma": "שָׁכַח",
         "morph": "HC/Vqw2ms",
@@ -202,7 +279,7 @@
           "existing": "yrh",
           "word": 1
         },
-        "gloss": "the law of",
+        "gloss": "the instruction of",
         "language": "he",
         "lemma": "תּוֹרָה",
         "morph": "HNcfsc",
@@ -218,7 +295,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2ms",
@@ -234,7 +311,7 @@
           "existing": "xk7",
           "word": 0
         },
-        "gloss": "I will forget",
+        "gloss": "will forget",
         "language": "he",
         "lemma": "שָׁכַח",
         "morph": "HVqi1cs",
@@ -250,7 +327,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "children your",
+        "gloss": "your children",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc/Sp2ms",
@@ -266,7 +343,7 @@
           "existing": "gmm",
           "word": 0
         },
-        "gloss": "also",
+        "gloss": "in turn",
         "language": "he",
         "lemma": "גַּם",
         "morph": "HTa",
@@ -282,7 +359,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "I",
+        "gloss": "and I",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HPp1cs",

@@ -1,6 +1,47 @@
 {
   "book": 15,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In the house of",
+        "position": 0
+      },
+      {
+        "gloss": "Israel",
+        "position": 1
+      },
+      {
+        "gloss": "I have seen",
+        "position": 2
+      },
+      {
+        "gloss": "a horrible thing",
+        "position": 3
+      },
+      {
+        "gloss": "There",
+        "position": 4
+      },
+      {
+        "gloss": "is the prostitution",
+        "position": 5
+      },
+      {
+        "gloss": "of Ephraim",
+        "position": 6
+      },
+      {
+        "gloss": "has defiled itself",
+        "position": 7
+      },
+      {
+        "gloss": "Israel",
+        "position": 8
+      }
+    ],
+    "translation": "[In the house of|0] [Israel|1] [I have seen|2] [a horrible thing|3]. [There|4] [is the prostitution|5] [of Ephraim|6]. [Israel|8] [has defiled itself|7]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "in the house of",
+        "gloss": "In the house of",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HR/Ncmsc",
@@ -56,6 +97,7 @@
       "analysis": {
         "entry": {
           "existing": "x3r",
+          "sense": "horror",
           "word": 4
         },
         "gloss": "a horrible thing",
@@ -74,7 +116,7 @@
           "existing": "xm",
           "word": 1
         },
-        "gloss": "is there",
+        "gloss": "There",
         "language": "he",
         "lemma": "שָׁם",
         "morph": "HD",
@@ -90,7 +132,7 @@
           "existing": "znh",
           "word": 3
         },
-        "gloss": "prostitution",
+        "gloss": "is the prostitution",
         "language": "he",
         "lemma": "זְנוּת",
         "morph": "HNcfsa",
@@ -106,7 +148,7 @@
           "existing": "2aeperayim",
           "word": 0
         },
-        "gloss": "belongs to Ephraim",
+        "gloss": "of Ephraim",
         "language": "he",
         "lemma": "אֶפְרַיִם",
         "morph": "HR/Np",
@@ -122,7 +164,7 @@
           "existing": "6m2",
           "word": 0
         },
-        "gloss": "it has made itself unclean",
+        "gloss": "has defiled itself",
         "language": "he",
         "lemma": "טָמֵא",
         "morph": "HVNp3ms",

@@ -1,6 +1,39 @@
 {
   "book": 15,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "the sin of",
+        "position": 0
+      },
+      {
+        "gloss": "my people",
+        "position": 1
+      },
+      {
+        "gloss": "They feed on",
+        "position": 2
+      },
+      {
+        "gloss": "on",
+        "position": 3
+      },
+      {
+        "gloss": "their iniquity",
+        "position": 4
+      },
+      {
+        "gloss": "Each sets",
+        "position": 5
+      },
+      {
+        "gloss": "his appetite",
+        "position": 6
+      }
+    ],
+    "translation": "[They feed on|2] [the sin of|0] [my people|1]. [Each sets|5] [his appetite|6] [on|3] [their iniquity|4]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -26,7 +59,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people my",
+        "gloss": "my people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsc/Sp1cs",
@@ -42,7 +75,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "they eat",
+        "gloss": "They feed on",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi3mp",
@@ -58,7 +91,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "and to",
+        "gloss": "on",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HC/R",
@@ -74,7 +107,7 @@
           "existing": "3wh",
           "word": 0
         },
-        "gloss": "iniquity their",
+        "gloss": "their iniquity",
         "language": "he",
         "lemma": "עָוֺן",
         "morph": "HNcbsc/Sp3mp",
@@ -90,7 +123,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "they lift up",
+        "gloss": "Each sets",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqi3mp",
@@ -106,7 +139,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "desire its",
+        "gloss": "his appetite",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsc/Sp3ms",

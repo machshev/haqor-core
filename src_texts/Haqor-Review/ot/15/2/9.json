@@ -1,6 +1,91 @@
 {
   "book": 15,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And she will pursue",
+        "position": 0
+      },
+      {
+        "gloss": "(object)",
+        "position": 1
+      },
+      {
+        "gloss": "her lovers",
+        "position": 2
+      },
+      {
+        "gloss": "but not",
+        "position": 3
+      },
+      {
+        "gloss": "she will overtake",
+        "position": 4
+      },
+      {
+        "gloss": "them",
+        "position": 5
+      },
+      {
+        "gloss": "and she will seek them",
+        "position": 6
+      },
+      {
+        "gloss": "but not",
+        "position": 7
+      },
+      {
+        "gloss": "she will find them",
+        "position": 8
+      },
+      {
+        "gloss": "And she will say",
+        "position": 9
+      },
+      {
+        "gloss": "Let me go",
+        "position": 10
+      },
+      {
+        "gloss": "and return",
+        "position": 11
+      },
+      {
+        "gloss": "to",
+        "position": 12
+      },
+      {
+        "gloss": "my husband",
+        "position": 13
+      },
+      {
+        "gloss": "first",
+        "position": 14
+      },
+      {
+        "gloss": "for",
+        "position": 15
+      },
+      {
+        "gloss": "it was better",
+        "position": 16
+      },
+      {
+        "gloss": "for me",
+        "position": 17
+      },
+      {
+        "gloss": "then",
+        "position": 18
+      },
+      {
+        "gloss": "than now",
+        "position": 19
+      }
+    ],
+    "translation": "[And she will pursue|0] {[(object)|1]} [her lovers|2], [but|3] [she will|4] [not|3] [overtake|4] [them|5], [and she will seek them|6], [but|7] [she will|8] [not|7] [find|8] {[them|8]}. [And she will say|9], “[Let me go|10] [and return|11] [to|12] [my|13] [first|14] [husband|13], [for|15] {[it was|16]} [better|16] [for me|17] [then|18] [than now|19].”"
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "rdp",
           "word": 0
         },
-        "gloss": "and she will pursue",
+        "gloss": "And she will pursue",
         "language": "he",
         "lemma": "רָדַף",
         "morph": "HC/Vpq3fs",
@@ -26,7 +111,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "(object)",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +127,7 @@
           "existing": "2hb",
           "word": 0
         },
-        "gloss": "lovers her",
+        "gloss": "her lovers",
         "language": "he",
         "lemma": "אָהֵב",
         "morph": "HVprmpc/Sp3fs",
@@ -58,7 +143,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "but not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -90,7 +175,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← them",
+        "gloss": "them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",
@@ -122,7 +207,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "but not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -154,7 +239,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and she will say",
+        "gloss": "And she will say",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqq3fs",
@@ -170,7 +255,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "I will go",
+        "gloss": "Let me go",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqi1cs",
@@ -186,7 +271,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "and I will return",
+        "gloss": "and return",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HC/Vqi1cs",
@@ -218,7 +303,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "husband my",
+        "gloss": "my husband",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsc/Sp1cs",
@@ -234,7 +319,7 @@
           "existing": "r2x",
           "word": 1
         },
-        "gloss": "former",
+        "gloss": "first",
         "language": "he",
         "lemma": "רִאשׁוֹן",
         "morph": "HTd/Aomsa",
@@ -266,7 +351,7 @@
           "existing": "6wb",
           "word": 0
         },
-        "gloss": "it was good",
+        "gloss": "it was better",
         "language": "he",
         "lemma": "טוֹב",
         "morph": "HAamsa",
@@ -314,7 +399,7 @@
           "existing": "3nh",
           "word": 0
         },
-        "gloss": "more than now",
+        "gloss": "than now",
         "language": "he",
         "lemma": "עַתָּה",
         "morph": "HR/D",

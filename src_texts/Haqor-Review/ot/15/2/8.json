@@ -1,6 +1,59 @@
 {
   "book": 15,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Therefore",
+        "position": 0
+      },
+      {
+        "gloss": "look, I am",
+        "position": 1
+      },
+      {
+        "gloss": "hedging in",
+        "position": 2
+      },
+      {
+        "gloss": "(object)",
+        "position": 3
+      },
+      {
+        "gloss": "your way",
+        "position": 4
+      },
+      {
+        "gloss": "with thorns",
+        "position": 5
+      },
+      {
+        "gloss": "I will build",
+        "position": 6
+      },
+      {
+        "gloss": "(object)",
+        "position": 7
+      },
+      {
+        "gloss": "a wall around her",
+        "position": 8
+      },
+      {
+        "gloss": "and her paths",
+        "position": 9
+      },
+      {
+        "gloss": "not",
+        "position": 10
+      },
+      {
+        "gloss": "she will find",
+        "position": 11
+      }
+    ],
+    "translation": "[Therefore|0], [look, I am|1] [hedging in|2] {[(object)|3]} [your way|4] [with thorns|5]. [I will build|6] {[(object)|7]} [a wall around her|8], [and her paths|9] [she will|11] [not|10] [find|11]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "kwn",
           "word": 0
         },
-        "gloss": "therefore",
+        "gloss": "Therefore",
         "language": "he",
         "lemma": "כֵּן",
         "morph": "HR/D",
@@ -26,7 +79,7 @@
           "existing": "hnh",
           "word": 1
         },
-        "gloss": "here I",
+        "gloss": "look, I am",
         "language": "he",
         "lemma": "הֵן",
         "morph": "HTm/Sp1cs",
@@ -40,9 +93,10 @@
       "analysis": {
         "entry": {
           "existing": "skk",
+          "sense": "shut-off",
           "word": 2
         },
-        "gloss": "am about to fence up",
+        "gloss": "hedging in",
         "language": "he",
         "lemma": "סָכַךְ",
         "morph": "HVqrmsa",
@@ -58,7 +112,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "(object)",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +128,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "way your",
+        "gloss": "your way",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HNcbsc/Sp2fs",
@@ -106,7 +160,7 @@
           "existing": "gdr",
           "word": 2
         },
-        "gloss": "and I will wall up",
+        "gloss": "I will build",
         "language": "he",
         "lemma": "גָּדַר",
         "morph": "HC/Vqq1cs",
@@ -122,7 +176,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "(object)",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +192,7 @@
           "existing": "gdr",
           "word": 1
         },
-        "gloss": "wall her",
+        "gloss": "a wall around her",
         "language": "he",
         "lemma": "גְּדֵרָה",
         "morph": "HNcfsc/Sp3fs",
@@ -154,7 +208,7 @@
           "existing": "ntb",
           "word": 1
         },
-        "gloss": "and paths her",
+        "gloss": "and her paths",
         "language": "he",
         "lemma": "נְתִיבָה",
         "morph": "HC/Ncbpc/Sp3fs",

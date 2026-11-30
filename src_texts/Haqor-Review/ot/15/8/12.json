@@ -1,6 +1,39 @@
 {
   "book": 15,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Were I to write",
+        "position": 0
+      },
+      {
+        "gloss": "for him",
+        "position": 1
+      },
+      {
+        "gloss": "myriads of",
+        "position": 2
+      },
+      {
+        "gloss": "my law",
+        "position": 3
+      },
+      {
+        "gloss": "as something",
+        "position": 4
+      },
+      {
+        "gloss": "strange",
+        "position": 5
+      },
+      {
+        "gloss": "they would be regarded",
+        "position": 6
+      }
+    ],
+    "translation": "[Were I to write|0] [for him|1] [myriads of|2] [my law|3], [they would be regarded|6] [as something|4] [strange|5]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "ktb",
           "word": 0
         },
-        "gloss": "I wrote",
+        "gloss": "Were I to write",
         "language": "he",
         "lemma": "כָּתַב",
         "morph": "HVqi1cs",
@@ -26,6 +59,7 @@
           "existing": "l",
           "word": 0
         },
+        "evidence": "OSHB carries the lexical code for “write” over to לוֹ. Its segmentation and morphology identify the preposition with a third-person suffix.",
         "gloss": "for him",
         "language": "he",
         "lemma": "לְ",
@@ -42,7 +76,7 @@
           "existing": "rbb",
           "word": 2
         },
-        "gloss": "the numerous things of",
+        "gloss": "myriads of",
         "language": "he",
         "lemma": "רֹב",
         "morph": "HNcbsc",
@@ -58,7 +92,7 @@
           "existing": "yrh",
           "word": 1
         },
-        "gloss": "law my",
+        "gloss": "my law",
         "language": "he",
         "lemma": "תּוֹרָה",
         "morph": "HNcfsc/Sp1cs",
@@ -74,7 +108,7 @@
           "existing": "k",
           "word": 1
         },
-        "gloss": "like",
+        "gloss": "as something",
         "language": "he",
         "lemma": "כְּמוֹ",
         "morph": "HR",
@@ -90,7 +124,7 @@
           "existing": "zwr",
           "word": 0
         },
-        "gloss": "a strange thing",
+        "gloss": "strange",
         "language": "he",
         "lemma": "זוּר",
         "morph": "HAamsa",
@@ -106,7 +140,7 @@
           "existing": "7xb",
           "word": 0
         },
-        "gloss": "they are regarded",
+        "gloss": "they would be regarded",
         "language": "he",
         "lemma": "חָשַׁב",
         "morph": "HVNp3cp",

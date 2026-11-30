@@ -1,6 +1,39 @@
 {
   "book": 15,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "After she weaned",
+        "position": 0
+      },
+      {
+        "gloss": "(object)",
+        "position": 1
+      },
+      {
+        "gloss": "Lo",
+        "position": 2
+      },
+      {
+        "gloss": "ruhamah",
+        "position": 3
+      },
+      {
+        "gloss": "she conceived",
+        "position": 4
+      },
+      {
+        "gloss": "and bore",
+        "position": 5
+      },
+      {
+        "gloss": "a son",
+        "position": 6
+      }
+    ],
+    "translation": "[After she weaned|0] {[(object)|1]} [Lo|2]-[ruhamah|3], [she conceived|4] [and bore|5] [a son|6]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "gml",
           "word": 2
         },
-        "gloss": "and she weaned",
+        "gloss": "After she weaned",
         "language": "he",
         "lemma": "גָּמַל",
         "morph": "HC/Vqw3fs",
@@ -26,7 +59,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "(object)",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +75,7 @@
           "existing": "lo2-ru7aamaah",
           "word": 0
         },
-        "gloss": "Lo-",
+        "gloss": "Lo",
         "language": "he",
         "lemma": "לֹא רֻחָמָה",
         "morph": "HTn",
@@ -58,7 +91,7 @@
           "existing": "lo2-ru7aamaah",
           "word": 0
         },
-        "gloss": "Ruhamah",
+        "gloss": "ruhamah",
         "language": "he",
         "lemma": "לֹא רֻחָמָה",
         "morph": "HNp",
@@ -74,7 +107,7 @@
           "existing": "hrh",
           "word": 0
         },
-        "gloss": "and she conceived",
+        "gloss": "she conceived",
         "language": "he",
         "lemma": "הָרָה",
         "morph": "HC/Vqw3fs",
@@ -90,7 +123,7 @@
           "existing": "yld",
           "word": 0
         },
-        "gloss": "and she bore",
+        "gloss": "and bore",
         "language": "he",
         "lemma": "יָלַד",
         "morph": "HC/Vqw3fs",

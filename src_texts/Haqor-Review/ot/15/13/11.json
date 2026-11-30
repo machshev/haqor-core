@@ -1,6 +1,35 @@
 {
   "book": 15,
   "chapter": 13,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "I gave",
+        "position": 0
+      },
+      {
+        "gloss": "you",
+        "position": 1
+      },
+      {
+        "gloss": "a king",
+        "position": 2
+      },
+      {
+        "gloss": "in my anger",
+        "position": 3
+      },
+      {
+        "gloss": "and I took him away",
+        "position": 4
+      },
+      {
+        "gloss": "in my wrath",
+        "position": 5
+      }
+    ],
+    "translation": "[I gave|0] [you|1] [a king|2] [in my anger|3], [and I took him away|4] [in my wrath|5]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -26,7 +55,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to you",
+        "gloss": "you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2ms",
@@ -58,7 +87,7 @@
           "existing": "2np",
           "word": 0
         },
-        "gloss": "in anger my",
+        "gloss": "in my anger",
         "language": "he",
         "lemma": "אַף",
         "morph": "HR/Ncmsc/Sp1cs",
@@ -74,7 +103,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "so I may take him away",
+        "gloss": "and I took him away",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqi1cs",
@@ -90,7 +119,7 @@
           "existing": "3br",
           "word": 5
         },
-        "gloss": "in wrath my",
+        "gloss": "in my wrath",
         "language": "he",
         "lemma": "עֶבְרָה",
         "morph": "HR/Ncfsc/Sp1cs",

@@ -1,6 +1,51 @@
 {
   "book": 15,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "they they",
+        "position": 1
+      },
+      {
+        "gloss": "have gone up",
+        "position": 2
+      },
+      {
+        "gloss": "to Assyria",
+        "position": 3
+      },
+      {
+        "gloss": "a wild donkey",
+        "position": 4
+      },
+      {
+        "gloss": "alone",
+        "position": 5
+      },
+      {
+        "gloss": "by itself",
+        "position": 6
+      },
+      {
+        "gloss": "Ephraim",
+        "position": 7
+      },
+      {
+        "gloss": "has hired",
+        "position": 8
+      },
+      {
+        "gloss": "lovers",
+        "position": 9
+      }
+    ],
+    "translation": "[For|0] [they|1], [they|1] [have gone up|2] [to Assyria|3], [a wild donkey|4] [alone|5] [by itself|6]. [Ephraim|7] [has hired|8] [lovers|9]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +71,7 @@
           "existing": "hw2",
           "word": 2
         },
-        "gloss": "they",
+        "gloss": "they they",
         "language": "he",
         "lemma": "הֵם",
         "morph": "HPp3mp",
@@ -42,7 +87,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "they have gone up",
+        "gloss": "have gone up",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HVqp3cp",
@@ -58,7 +103,7 @@
           "existing": "2axxwwr",
           "word": 0
         },
-        "gloss": "Assyria",
+        "gloss": "to Assyria",
         "language": "he",
         "lemma": "אַשּׁוּר",
         "morph": "HNp",
@@ -91,7 +136,7 @@
           "existing": "bdd",
           "word": 2
         },
-        "gloss": "isolated",
+        "gloss": "alone",
         "language": "he",
         "lemma": "בָּדַד",
         "morph": "HVqrmsa",
@@ -107,7 +152,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to itself",
+        "gloss": "by itself",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -136,10 +181,12 @@
     {
       "analysis": {
         "entry": {
-          "existing": "tnh",
-          "word": 0
+          "draft": {
+            "article_id": "tnh"
+          },
+          "word": 2
         },
-        "gloss": "they have hired",
+        "gloss": "has hired",
         "language": "he",
         "lemma": "תָּנָה",
         "morph": "HVhp3cp",

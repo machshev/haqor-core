@@ -1,6 +1,67 @@
 {
   "book": 15,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "is a vine",
+        "position": 0
+      },
+      {
+        "gloss": "growing luxuriantly",
+        "position": 1
+      },
+      {
+        "gloss": "Israel",
+        "position": 2
+      },
+      {
+        "gloss": "fruit",
+        "position": 3
+      },
+      {
+        "gloss": "bearing",
+        "position": 4
+      },
+      {
+        "gloss": "for itself",
+        "position": 5
+      },
+      {
+        "gloss": "As increased",
+        "position": 6
+      },
+      {
+        "gloss": "its fruit",
+        "position": 7
+      },
+      {
+        "gloss": "it multiplied",
+        "position": 8
+      },
+      {
+        "gloss": "its altars",
+        "position": 9
+      },
+      {
+        "gloss": "As prospered",
+        "position": 10
+      },
+      {
+        "gloss": "its land",
+        "position": 11
+      },
+      {
+        "gloss": "they adorned",
+        "position": 12
+      },
+      {
+        "gloss": "their sacred pillars",
+        "position": 13
+      }
+    ],
+    "translation": "[Israel|2] [is a vine|0] [growing luxuriantly|1], [bearing|4] [fruit|3] [for itself|5]. [As|6] [its fruit|7] [increased|6], [it multiplied|8] [its altars|9]. [As|10] [its land|11] [prospered|10], [they adorned|12] [their sacred pillars|13]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "gpn",
           "word": 0
         },
-        "gloss": "was a vine",
+        "gloss": "is a vine",
         "language": "he",
         "lemma": "גֶּפֶן",
         "morph": "HNcbsa",
@@ -23,10 +84,12 @@
     {
       "analysis": {
         "entry": {
-          "existing": "bqq",
-          "word": 1
+          "draft": {
+            "article_id": "bqq"
+          },
+          "word": 2
         },
-        "gloss": "luxuriant",
+        "gloss": "growing luxuriantly",
         "language": "he",
         "lemma": "בָּקַק",
         "morph": "HVqrmsa",
@@ -74,7 +137,7 @@
           "existing": "xwh",
           "word": 1
         },
-        "gloss": "he made",
+        "gloss": "bearing",
         "language": "he",
         "lemma": "שָׁוָה",
         "morph": "HVpi3ms",
@@ -90,7 +153,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "for himself",
+        "gloss": "for itself",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -106,7 +169,7 @@
           "existing": "rbb",
           "word": 2
         },
-        "gloss": "when it became numerous",
+        "gloss": "As increased",
         "language": "he",
         "lemma": "רֹב",
         "morph": "HR/Ncbsa",
@@ -122,7 +185,7 @@
           "existing": "prh",
           "word": 0
         },
-        "gloss": "to fruit his",
+        "gloss": "its fruit",
         "language": "he",
         "lemma": "פְּרִי",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -138,7 +201,7 @@
           "existing": "rbh",
           "word": 0
         },
-        "gloss": "he multiplied",
+        "gloss": "it multiplied",
         "language": "he",
         "lemma": "רָבָה",
         "morph": "HVhp3ms",
@@ -154,7 +217,7 @@
           "existing": "zb7",
           "word": 0
         },
-        "gloss": "the altars",
+        "gloss": "its altars",
         "language": "he",
         "lemma": "מִזְבֵּחַ",
         "morph": "HRd/Ncmpa",
@@ -170,7 +233,7 @@
           "existing": "6wb",
           "word": 1
         },
-        "gloss": "according to the good",
+        "gloss": "As prospered",
         "language": "he",
         "lemma": "טוֹב",
         "morph": "HR/Aamsa",
@@ -186,7 +249,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "of land his",
+        "gloss": "its land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HR/Ncbsc/Sp3ms",
@@ -202,7 +265,7 @@
           "existing": "6wb",
           "word": 5
         },
-        "gloss": "they made good",
+        "gloss": "they adorned",
         "language": "he",
         "lemma": "יָטַב",
         "morph": "HVhp3cp",
@@ -218,7 +281,7 @@
           "existing": "n9b",
           "word": 1
         },
-        "gloss": "sacred pillars",
+        "gloss": "their sacred pillars",
         "language": "he",
         "lemma": "מַצֵּבָה",
         "morph": "HNcfpa",

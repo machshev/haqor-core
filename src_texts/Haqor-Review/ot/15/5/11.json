@@ -1,6 +1,47 @@
 {
   "book": 15,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "is oppressed",
+        "position": 0
+      },
+      {
+        "gloss": "Ephraim",
+        "position": 1
+      },
+      {
+        "gloss": "crushed",
+        "position": 2
+      },
+      {
+        "gloss": "in judgment",
+        "position": 3
+      },
+      {
+        "gloss": "because",
+        "position": 4
+      },
+      {
+        "gloss": "he was determined",
+        "position": 5
+      },
+      {
+        "gloss": "to walk",
+        "position": 6
+      },
+      {
+        "gloss": "after",
+        "position": 7
+      },
+      {
+        "gloss": "a human command",
+        "position": 8
+      }
+    ],
+    "translation": "[Ephraim|1] [is oppressed|0], [crushed|2] [in judgment|3], [because|4] [he was determined|5] [to walk|6] [after|7] [a human command|8]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -42,7 +83,7 @@
           "existing": "r99",
           "word": 0
         },
-        "gloss": "is crushed of",
+        "gloss": "crushed",
         "language": "he",
         "lemma": "רָצַץ",
         "morph": "HVqsmsc",
@@ -58,7 +99,7 @@
           "existing": "xp6",
           "word": 0
         },
-        "gloss": "judgment",
+        "gloss": "in judgment",
         "language": "he",
         "lemma": "מִשְׁפָּט",
         "morph": "HNcmsa",
@@ -74,7 +115,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "because",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -106,7 +147,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "he walked",
+        "gloss": "to walk",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqp3ms",
@@ -136,9 +177,10 @@
       "analysis": {
         "entry": {
           "existing": "9wh",
+          "sense": "precept",
           "word": 2
         },
-        "gloss": "a command",
+        "gloss": "a human command",
         "language": "he",
         "lemma": "צַו",
         "morph": "HNcmsa",

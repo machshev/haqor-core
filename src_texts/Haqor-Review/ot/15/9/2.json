@@ -1,6 +1,39 @@
 {
   "book": 15,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The threshing floor",
+        "position": 0
+      },
+      {
+        "gloss": "and the winepress",
+        "position": 1
+      },
+      {
+        "gloss": "will not",
+        "position": 2
+      },
+      {
+        "gloss": "feed them",
+        "position": 3
+      },
+      {
+        "gloss": "and the new wine",
+        "position": 4
+      },
+      {
+        "gloss": "will fail",
+        "position": 5
+      },
+      {
+        "gloss": "her",
+        "position": 6
+      }
+    ],
+    "translation": "[The threshing floor|0] [and the winepress|1] [will not|2] [feed them|3], [and the new wine|4] [will fail|5] [her|6]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "grn",
           "word": 0
         },
-        "gloss": "threshing floor",
+        "gloss": "The threshing floor",
         "language": "he",
         "lemma": "גֹּרֶן",
         "morph": "HNcbsa",
@@ -26,7 +59,7 @@
           "existing": "yqb",
           "word": 0
         },
-        "gloss": "and wine-press",
+        "gloss": "and the winepress",
         "language": "he",
         "lemma": "יֶקֶב",
         "morph": "HC/Ncmsa",
@@ -42,7 +75,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "will not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -58,7 +91,7 @@
           "existing": "r3h",
           "word": 0
         },
-        "gloss": "it will feed them",
+        "gloss": "feed them",
         "language": "he",
         "lemma": "רָעָה",
         "morph": "HVqi3ms/Sp3mp",
@@ -74,7 +107,7 @@
           "existing": "yrx",
           "word": 1
         },
-        "gloss": "and new wine",
+        "gloss": "and the new wine",
         "language": "he",
         "lemma": "תִּירוֹשׁ",
         "morph": "HC/Ncmsa",
@@ -90,7 +123,7 @@
           "existing": "k7x",
           "word": 0
         },
-        "gloss": "it will fail",
+        "gloss": "will fail",
         "language": "he",
         "lemma": "כָּחַשׁ",
         "morph": "HVpi3ms",
@@ -106,7 +139,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "it",
+        "gloss": "her",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3fs",

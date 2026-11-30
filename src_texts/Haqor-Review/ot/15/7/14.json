@@ -1,6 +1,67 @@
 {
   "book": 15,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And not",
+        "position": 0
+      },
+      {
+        "gloss": "they have cried out",
+        "position": 1
+      },
+      {
+        "gloss": "to me",
+        "position": 2
+      },
+      {
+        "gloss": "in their heart",
+        "position": 3
+      },
+      {
+        "gloss": "but",
+        "position": 4
+      },
+      {
+        "gloss": "they wail",
+        "position": 5
+      },
+      {
+        "gloss": "on",
+        "position": 6
+      },
+      {
+        "gloss": "their beds",
+        "position": 7
+      },
+      {
+        "gloss": "For",
+        "position": 8
+      },
+      {
+        "gloss": "grain",
+        "position": 9
+      },
+      {
+        "gloss": "and new wine",
+        "position": 10
+      },
+      {
+        "gloss": "they gather",
+        "position": 11
+      },
+      {
+        "gloss": "they turn away",
+        "position": 12
+      },
+      {
+        "gloss": "from me",
+        "position": 13
+      }
+    ],
+    "translation": "[And|0] [they have|1] [not|0] [cried out|1] [to me|2] [in their heart|3], [but|4] [they wail|5] [on|6] [their beds|7]. [For|8] [grain|9] [and new wine|10] [they gather|11]; [they turn away|12] [from me|13]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "And not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -58,7 +119,7 @@
           "existing": "lbb",
           "word": 0
         },
-        "gloss": "with heart their",
+        "gloss": "in their heart",
         "language": "he",
         "lemma": "לֵב",
         "morph": "HR/Ncmsc/Sp3mp",
@@ -74,7 +135,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "but",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -122,7 +183,7 @@
           "existing": "xkb",
           "word": 1
         },
-        "gloss": "beds their",
+        "gloss": "their beds",
         "language": "he",
         "lemma": "מִשְׁכָּב",
         "morph": "HNcmpc/Sp3mp",
@@ -138,7 +199,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "For",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -184,9 +245,10 @@
       "analysis": {
         "entry": {
           "existing": "gwr",
+          "sense": "gather-themselves-stir-themselves",
           "word": 0
         },
-        "gloss": "they assemble themselves",
+        "gloss": "they gather",
         "language": "he",
         "lemma": "גּוּר",
         "morph": "HVri3mp",
@@ -202,7 +264,7 @@
           "existing": "swr",
           "word": 0
         },
-        "gloss": "they turn aside",
+        "gloss": "they turn away",
         "language": "he",
         "lemma": "סוּר",
         "morph": "HVqi3mp",
@@ -218,7 +280,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "against me",
+        "gloss": "from me",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp1cs",

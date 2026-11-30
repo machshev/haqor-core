@@ -1,6 +1,39 @@
 {
   "book": 15,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "When",
+        "position": 0
+      },
+      {
+        "gloss": "was a child",
+        "position": 1
+      },
+      {
+        "gloss": "Israel",
+        "position": 2
+      },
+      {
+        "gloss": "I loved him",
+        "position": 3
+      },
+      {
+        "gloss": "and out of Egypt",
+        "position": 4
+      },
+      {
+        "gloss": "I called",
+        "position": 5
+      },
+      {
+        "gloss": "my son",
+        "position": 6
+      }
+    ],
+    "translation": "[When|0] [Israel|2] [was a child|1] [I loved him|3], [and out of Egypt|4] [I called|5] [my son|6]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "When",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +59,7 @@
           "existing": "n3r",
           "word": 0
         },
-        "gloss": "was a youth",
+        "gloss": "was a child",
         "language": "he",
         "lemma": "נַעַר",
         "morph": "HNcmsa",
@@ -58,7 +91,7 @@
           "existing": "2hb",
           "word": 0
         },
-        "gloss": "and I loved him",
+        "gloss": "I loved him",
         "language": "he",
         "lemma": "אָהֵב",
         "morph": "HC/Vqw1cs/Sp3ms",
@@ -74,7 +107,7 @@
           "existing": "m9r",
           "word": 0
         },
-        "gloss": "and from Egypt",
+        "gloss": "and out of Egypt",
         "language": "he",
         "lemma": "מִצְרַיִם",
         "morph": "HC/R/Np",
@@ -90,7 +123,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "I summoned",
+        "gloss": "I called",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HVqp1cs",
@@ -106,7 +139,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son my",
+        "gloss": "my son",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HR/Ncmsc/Sp1cs",

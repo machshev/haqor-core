@@ -1,6 +1,95 @@
 {
   "book": 15,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "They will not",
+        "position": 0
+      },
+      {
+        "gloss": "pour out",
+        "position": 1
+      },
+      {
+        "gloss": "to Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "wine",
+        "position": 3
+      },
+      {
+        "gloss": "and not",
+        "position": 4
+      },
+      {
+        "gloss": "will be pleasing",
+        "position": 5
+      },
+      {
+        "gloss": "to him",
+        "position": 6
+      },
+      {
+        "gloss": "their sacrifices",
+        "position": 7
+      },
+      {
+        "gloss": "like bread of",
+        "position": 8
+      },
+      {
+        "gloss": "mourning",
+        "position": 9
+      },
+      {
+        "gloss": "they will be to them",
+        "position": 10
+      },
+      {
+        "gloss": "all",
+        "position": 11
+      },
+      {
+        "gloss": "the eaters of it",
+        "position": 12
+      },
+      {
+        "gloss": "will be defiled",
+        "position": 13
+      },
+      {
+        "gloss": "For",
+        "position": 14
+      },
+      {
+        "gloss": "their bread",
+        "position": 15
+      },
+      {
+        "gloss": "will be for their appetite",
+        "position": 16
+      },
+      {
+        "gloss": "not",
+        "position": 17
+      },
+      {
+        "gloss": "it will enter",
+        "position": 18
+      },
+      {
+        "gloss": "the house of",
+        "position": 19
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 20
+      }
+    ],
+    "translation": "[They will not|0] [pour out|1] [wine|3] [to Yahweh|2], [and|4] [their sacrifices|7] [will|5] [not|4] [be pleasing|5] [to him|6]; [like bread of|8] [mourning|9] {[they will be|10]} [to them|10]; [all|11] [the eaters of it|12] [will be defiled|13]. [For|14] [their bread|15] {[will|16]} [be for their appetite|16]; [it will|18] [not|17] [enter|18] [the house of|19] [Yahweh|20]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "They will not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -26,7 +115,7 @@
           "existing": "nsk",
           "word": 2
         },
-        "gloss": "they will pour out",
+        "gloss": "pour out",
         "language": "he",
         "lemma": "נָסַךְ",
         "morph": "HVqi3mp",
@@ -88,9 +177,10 @@
       "analysis": {
         "entry": {
           "existing": "3rb",
+          "sense": "arav-pleasing",
           "word": 9
         },
-        "gloss": "they will be pleasing",
+        "gloss": "will be pleasing",
         "language": "he",
         "lemma": "עָרַב",
         "morph": "HVqi3mp",
@@ -122,7 +212,7 @@
           "existing": "zb7",
           "word": 1
         },
-        "gloss": "sacrifices their",
+        "gloss": "their sacrifices",
         "language": "he",
         "lemma": "זֶבַח",
         "morph": "HNcmpc/Sp3mp",
@@ -138,7 +228,7 @@
           "existing": "l7m",
           "word": 0
         },
-        "gloss": "will be like bread of",
+        "gloss": "like bread of",
         "language": "he",
         "lemma": "לֶחֶם",
         "morph": "HR/Ncbsc",
@@ -170,7 +260,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to them",
+        "gloss": "they will be to them",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3mp",
@@ -202,7 +292,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "those who eat it",
+        "gloss": "the eaters of it",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqrmpc/Sp3ms",
@@ -218,7 +308,7 @@
           "existing": "6m2",
           "word": 0
         },
-        "gloss": "they will make themselves unclean",
+        "gloss": "will be defiled",
         "language": "he",
         "lemma": "טָמֵא",
         "morph": "HVti3mp",
@@ -234,7 +324,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -250,7 +340,7 @@
           "existing": "l7m",
           "word": 0
         },
-        "gloss": "bread their",
+        "gloss": "their bread",
         "language": "he",
         "lemma": "לֶחֶם",
         "morph": "HNcbsc/Sp3mp",
@@ -266,7 +356,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "will be for self their",
+        "gloss": "will be for their appetite",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HR/Ncbsc/Sp3mp",
@@ -298,7 +388,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "it will go",
+        "gloss": "it will enter",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqi3ms",

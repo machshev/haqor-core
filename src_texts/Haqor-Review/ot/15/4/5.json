@@ -1,6 +1,47 @@
 {
   "book": 15,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you will stumble",
+        "position": 0
+      },
+      {
+        "gloss": "by day",
+        "position": 1
+      },
+      {
+        "gloss": "and will stumble",
+        "position": 2
+      },
+      {
+        "gloss": "also",
+        "position": 3
+      },
+      {
+        "gloss": "the prophet",
+        "position": 4
+      },
+      {
+        "gloss": "with you",
+        "position": 5
+      },
+      {
+        "gloss": "by night",
+        "position": 6
+      },
+      {
+        "gloss": "and I will destroy",
+        "position": 7
+      },
+      {
+        "gloss": "your mother",
+        "position": 8
+      }
+    ],
+    "translation": "[And you will stumble|0] [by day|1], [and|2] [also|3] [the prophet|4] [will stumble|2] [with you|5] [by night|6], [and I will destroy|7] [your mother|8]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "kxl",
           "word": 0
         },
-        "gloss": "and you will stumble",
+        "gloss": "And you will stumble",
         "language": "he",
         "lemma": "כָּשַׁל",
         "morph": "HC/Vqq2ms",
@@ -26,7 +67,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "the day",
+        "gloss": "by day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmsa",
@@ -42,7 +83,7 @@
           "existing": "kxl",
           "word": 0
         },
-        "gloss": "and he will stumble",
+        "gloss": "and will stumble",
         "language": "he",
         "lemma": "כָּשַׁל",
         "morph": "HC/Vqq3ms",
@@ -74,7 +115,7 @@
           "existing": "nb2",
           "word": 0
         },
-        "gloss": "a prophet",
+        "gloss": "the prophet",
         "language": "he",
         "lemma": "נָבִיא",
         "morph": "HNcmsa",
@@ -106,7 +147,7 @@
           "existing": "lyl",
           "word": 0
         },
-        "gloss": "night",
+        "gloss": "by night",
         "language": "he",
         "lemma": "לַיְלָה",
         "morph": "HNcmsa",
@@ -138,7 +179,7 @@
           "existing": "2mm",
           "word": 1
         },
-        "gloss": "mother your",
+        "gloss": "your mother",
         "language": "he",
         "lemma": "אֵם",
         "morph": "HNcfsc/Sp2ms",
