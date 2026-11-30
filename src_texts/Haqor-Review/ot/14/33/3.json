@@ -1,6 +1,55 @@
 {
   "book": 14,
   "chapter": 33,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and he sees",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the sword",
+        "position": 2
+      },
+      {
+        "gloss": "coming",
+        "position": 3
+      },
+      {
+        "gloss": "against",
+        "position": 4
+      },
+      {
+        "gloss": "the land",
+        "position": 5
+      },
+      {
+        "gloss": "and blows",
+        "position": 6
+      },
+      {
+        "gloss": "on the shofar",
+        "position": 7
+      },
+      {
+        "gloss": "and warns",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "the people",
+        "position": 10
+      }
+    ],
+    "translation": "[and he sees|0] {([object|1])} [the sword|2] [coming|3] [against|4] [the land|5] [and blows|6] [on the shofar|7] [and warns|8] {([object|9])} [the people|10],"
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "and he will see",
+        "gloss": "and he sees",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/Vqq3ms",
@@ -26,7 +75,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +123,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "against",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -106,7 +155,7 @@
           "existing": "tq3",
           "word": 0
         },
-        "gloss": "and he will give a blast",
+        "gloss": "and blows",
         "language": "he",
         "lemma": "תָּקַע",
         "morph": "HC/Vqq3ms",
@@ -120,9 +169,10 @@
       "analysis": {
         "entry": {
           "existing": "xpr",
+          "sense": "shofar-alarm",
           "word": 0
         },
-        "gloss": "on the trumpet",
+        "gloss": "on the shofar",
         "language": "he",
         "lemma": "שׁוֹפָר",
         "morph": "HRd/Ncmsa",
@@ -138,7 +188,7 @@
           "existing": "zhr",
           "word": 0
         },
-        "gloss": "and he will warn",
+        "gloss": "and warns",
         "language": "he",
         "lemma": "זָהַר",
         "morph": "HC/Vhq3ms",
@@ -154,7 +204,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",

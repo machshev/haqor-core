@@ -1,6 +1,43 @@
 {
   "book": 14,
   "chapter": 34,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "I",
+        "position": 0
+      },
+      {
+        "gloss": "will shepherd",
+        "position": 1
+      },
+      {
+        "gloss": "my flock",
+        "position": 2
+      },
+      {
+        "gloss": "and I",
+        "position": 3
+      },
+      {
+        "gloss": "will make them lie down",
+        "position": 4
+      },
+      {
+        "gloss": "the declaration of",
+        "position": 5
+      },
+      {
+        "gloss": "the Lord",
+        "position": 6
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 7
+      }
+    ],
+    "translation": "[I|0] [will shepherd|1] [my flock|2], [and I|3] [will make them lie down|4]—[the declaration of|5] [the Lord|6] [Yahweh|7]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -24,9 +61,10 @@
       "analysis": {
         "entry": {
           "existing": "r3h",
+          "sense": "shepherd-people",
           "word": 0
         },
-        "gloss": "I will shepherd",
+        "gloss": "will shepherd",
         "language": "he",
         "lemma": "רָעָה",
         "morph": "HVqi1cs",
@@ -42,7 +80,7 @@
           "existing": "92n",
           "word": 0
         },
-        "gloss": "flock my",
+        "gloss": "my flock",
         "language": "he",
         "lemma": "צֹאן",
         "morph": "HNcbsc/Sp1cs",
@@ -72,9 +110,10 @@
       "analysis": {
         "entry": {
           "existing": "rb9",
+          "sense": "make-lie-down",
           "word": 0
         },
-        "gloss": "I will make lie down them",
+        "gloss": "will make them lie down",
         "language": "he",
         "lemma": "רָבַץ",
         "morph": "HVhi1cs/Sp3mp",
@@ -90,7 +129,7 @@
           "existing": "n2m",
           "word": 0
         },
-        "gloss": "the utterance of",
+        "gloss": "the declaration of",
         "language": "he",
         "lemma": "נְאֻם",
         "morph": "HNcmsc",

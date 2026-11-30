@@ -1,6 +1,43 @@
 {
   "book": 14,
   "chapter": 35,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you magnified yourselves",
+        "position": 0
+      },
+      {
+        "gloss": "against me",
+        "position": 1
+      },
+      {
+        "gloss": "with your mouth",
+        "position": 2
+      },
+      {
+        "gloss": "and you multiplied",
+        "position": 3
+      },
+      {
+        "gloss": "against me",
+        "position": 4
+      },
+      {
+        "gloss": "your words",
+        "position": 5
+      },
+      {
+        "gloss": "I",
+        "position": 6
+      },
+      {
+        "gloss": "have heard",
+        "position": 7
+      }
+    ],
+    "translation": "[And you magnified|0] {[yourselves|0]} [against me|1] [with your mouth|2], [and you multiplied|3] [your words|5] [against me|4]. [I|6] [have heard|7]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -8,9 +45,10 @@
       "analysis": {
         "entry": {
           "existing": "gdl",
+          "sense": "magnify-against",
           "word": 1
         },
-        "gloss": "and you have magnified yourselves",
+        "gloss": "And you magnified yourselves",
         "language": "he",
         "lemma": "גָּדַל",
         "morph": "HC/Vhw2mp",
@@ -26,7 +64,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on me",
+        "gloss": "against me",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp1cs",
@@ -42,7 +80,7 @@
           "existing": "ph",
           "word": 0
         },
-        "gloss": "with mouth your",
+        "gloss": "with your mouth",
         "language": "he",
         "lemma": "פֶּה",
         "morph": "HR/Ncmsc/Sp2mp",
@@ -58,7 +96,7 @@
           "existing": "3tr",
           "word": 1
         },
-        "gloss": "and you have multiplied",
+        "gloss": "and you multiplied",
         "language": "he",
         "lemma": "עָתַר",
         "morph": "HC/Vhq2mp",
@@ -74,7 +112,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on me",
+        "gloss": "against me",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp1cs",
@@ -90,7 +128,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "words your",
+        "gloss": "your words",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmpc/Sp2mp",
@@ -122,7 +160,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "I have heard",
+        "gloss": "have heard",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HVqp1cs",

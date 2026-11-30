@@ -1,6 +1,91 @@
 {
   "book": 14,
   "chapter": 39,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And",
+        "position": 0
+      },
+      {
+        "gloss": "name",
+        "position": 1
+      },
+      {
+        "gloss": "my holy",
+        "position": 2
+      },
+      {
+        "gloss": "I will make known",
+        "position": 3
+      },
+      {
+        "gloss": "in the midst of",
+        "position": 4
+      },
+      {
+        "gloss": "my people",
+        "position": 5
+      },
+      {
+        "gloss": "Israel",
+        "position": 6
+      },
+      {
+        "gloss": "and not",
+        "position": 7
+      },
+      {
+        "gloss": "I will allow to be profaned",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "name",
+        "position": 10
+      },
+      {
+        "gloss": "my holy",
+        "position": 11
+      },
+      {
+        "gloss": "again",
+        "position": 12
+      },
+      {
+        "gloss": "And will know",
+        "position": 13
+      },
+      {
+        "gloss": "the nations",
+        "position": 14
+      },
+      {
+        "gloss": "that",
+        "position": 15
+      },
+      {
+        "gloss": "I am",
+        "position": 16
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 17
+      },
+      {
+        "gloss": "holy",
+        "position": 18
+      },
+      {
+        "gloss": "in Israel",
+        "position": 19
+      }
+    ],
+    "translation": "[And|0] [my holy|2] [name|1] [I will make known|3] [in the midst of|4] [my people|5] [Israel|6], [and|7] [I will|8] [not|7] [allow|8] {([object|9])} [my holy|11] [name|10] [to be profaned|8] [again|12]. [And|13] [the nations|14] [will know|13] [that|15] [I am|16] [Yahweh|17], [holy|18] [in Israel|19]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "And",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -26,7 +111,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "the name of",
+        "gloss": "name",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HNcmsc",
@@ -42,7 +127,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "holiness my",
+        "gloss": "my holy",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HNcmsc/Sp1cs",
@@ -74,7 +159,7 @@
           "existing": "twk",
           "word": 0
         },
-        "gloss": "in among",
+        "gloss": "in the midst of",
         "language": "he",
         "lemma": "תָּוֶךְ",
         "morph": "HR/Ncmsc",
@@ -90,7 +175,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people my",
+        "gloss": "my people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsc/Sp1cs",
@@ -136,9 +221,10 @@
       "analysis": {
         "entry": {
           "existing": "7ll",
+          "sense": "hiphil-profane-word",
           "word": 0
         },
-        "gloss": "I will let be profaned",
+        "gloss": "I will allow to be profaned",
         "language": "he",
         "lemma": "חָלַל",
         "morph": "HVhi1cs",
@@ -154,7 +240,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -170,7 +256,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "the name of",
+        "gloss": "name",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HNcmsc",
@@ -186,7 +272,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "holiness my",
+        "gloss": "my holy",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HNcmsc/Sp1cs",
@@ -218,7 +304,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "and they will know",
+        "gloss": "And will know",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HC/Vqq3cp",
@@ -266,7 +352,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "I",
+        "gloss": "I am",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HPp1cs",
@@ -298,7 +384,7 @@
           "existing": "qdx",
           "word": 2
         },
-        "gloss": "am holy",
+        "gloss": "holy",
         "language": "he",
         "lemma": "קָדוֹשׁ",
         "morph": "HAamsa",

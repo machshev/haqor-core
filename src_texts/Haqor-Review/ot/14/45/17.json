@@ -1,6 +1,119 @@
 {
   "book": 14,
   "chapter": 45,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And on",
+        "position": 0
+      },
+      {
+        "gloss": "the prince",
+        "position": 1
+      },
+      {
+        "gloss": "shall be",
+        "position": 2
+      },
+      {
+        "gloss": "the burnt offerings",
+        "position": 3
+      },
+      {
+        "gloss": "and the grain offering",
+        "position": 4
+      },
+      {
+        "gloss": "and the drink offering",
+        "position": 5
+      },
+      {
+        "gloss": "at the festivals",
+        "position": 6
+      },
+      {
+        "gloss": "and at the new moons",
+        "position": 7
+      },
+      {
+        "gloss": "and on the Sabbaths",
+        "position": 8
+      },
+      {
+        "gloss": "at all",
+        "position": 9
+      },
+      {
+        "gloss": "the appointed times of",
+        "position": 10
+      },
+      {
+        "gloss": "the house of",
+        "position": 11
+      },
+      {
+        "gloss": "Israel",
+        "position": 12
+      },
+      {
+        "gloss": "He",
+        "position": 13
+      },
+      {
+        "gloss": "will make",
+        "position": 14
+      },
+      {
+        "gloss": "object",
+        "position": 15
+      },
+      {
+        "gloss": "the sin offering",
+        "position": 16
+      },
+      {
+        "gloss": "and",
+        "position": 17
+      },
+      {
+        "gloss": "the grain offering",
+        "position": 18
+      },
+      {
+        "gloss": "and",
+        "position": 19
+      },
+      {
+        "gloss": "the burnt offering",
+        "position": 20
+      },
+      {
+        "gloss": "and",
+        "position": 21
+      },
+      {
+        "gloss": "the peace offerings",
+        "position": 22
+      },
+      {
+        "gloss": "to make atonement",
+        "position": 23
+      },
+      {
+        "gloss": "on behalf of",
+        "position": 24
+      },
+      {
+        "gloss": "the house of",
+        "position": 25
+      },
+      {
+        "gloss": "Israel",
+        "position": 26
+      }
+    ],
+    "translation": "[And on|0] [the prince|1] [shall be|2] [the burnt offerings|3] [and the grain offering|4] [and the drink offering|5] [at the festivals|6] [and at the new moons|7] [and on the Sabbaths|8], [at all|9] [the appointed times of|10] [the house of|11] [Israel|12]. [He|13] [will make|14] {([object|15])} [the sin offering|16] [and|17] [the grain offering|18] [and|19] [the burnt offering|20] [and|21] [the peace offerings|22], [to make atonement|23] [on behalf of|24] [the house of|25] [Israel|26].”"
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +123,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "and on",
+        "gloss": "And on",
         "language": "he",
         "lemma": "עַל",
         "morph": "HC/R",
@@ -24,6 +137,7 @@
       "analysis": {
         "entry": {
           "existing": "nc2",
+          "sense": "prince-david",
           "word": 1
         },
         "gloss": "the prince",
@@ -42,7 +156,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will be",
+        "gloss": "shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -88,6 +202,7 @@
       "analysis": {
         "entry": {
           "existing": "nsk",
+          "sense": "nesek-libation",
           "word": 0
         },
         "gloss": "and the drink offering",
@@ -138,7 +253,7 @@
           "existing": "xbt",
           "word": 0
         },
-        "gloss": "and on the sabbaths",
+        "gloss": "and on the Sabbaths",
         "language": "he",
         "lemma": "שַׁבָּת",
         "morph": "HC/Rd/Ncbpa",
@@ -218,7 +333,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he",
+        "gloss": "He",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -234,7 +349,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "he will provide",
+        "gloss": "will make",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqi3ms",
@@ -250,7 +365,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -282,7 +397,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -314,7 +429,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -346,7 +461,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -394,7 +509,7 @@
           "existing": "b3d",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "on behalf of",
         "language": "he",
         "lemma": "בַּעַד",
         "morph": "HR",

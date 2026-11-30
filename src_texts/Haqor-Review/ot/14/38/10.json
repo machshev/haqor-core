@@ -1,6 +1,67 @@
 {
   "book": 14,
   "chapter": 38,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Thus",
+        "position": 0
+      },
+      {
+        "gloss": "says",
+        "position": 1
+      },
+      {
+        "gloss": "the Lord",
+        "position": 2
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 3
+      },
+      {
+        "gloss": "And it will happen",
+        "position": 4
+      },
+      {
+        "gloss": "on day",
+        "position": 5
+      },
+      {
+        "gloss": "that",
+        "position": 6
+      },
+      {
+        "gloss": "will come up",
+        "position": 7
+      },
+      {
+        "gloss": "thoughts",
+        "position": 8
+      },
+      {
+        "gloss": "in",
+        "position": 9
+      },
+      {
+        "gloss": "your mind",
+        "position": 10
+      },
+      {
+        "gloss": "and you will scheme",
+        "position": 11
+      },
+      {
+        "gloss": "an scheme",
+        "position": 12
+      },
+      {
+        "gloss": "evil",
+        "position": 13
+      }
+    ],
+    "translation": "[Thus|0] [says|1] [the Lord|2] [Yahweh|3]: [And it will happen|4] [on|5] [that|6] [day|5], [thoughts|8] [will come up|7] [in|9] [your mind|10], [and you will scheme|11] [an|12] [evil|13] [scheme|12]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "kh",
           "word": 0
         },
-        "gloss": "thus",
+        "gloss": "Thus",
         "language": "he",
         "lemma": "כֹּה",
         "morph": "HD",
@@ -26,7 +87,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "he says",
+        "gloss": "says",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -74,7 +135,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it will be",
+        "gloss": "And it will happen",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqq3ms",
@@ -90,7 +151,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "on the day",
+        "gloss": "on day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HRd/Ncmsa",
@@ -122,7 +183,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "they will come up",
+        "gloss": "will come up",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HVqi3mp",
@@ -136,9 +197,10 @@
       "analysis": {
         "entry": {
           "existing": "dbr",
+          "sense": "word",
           "word": 0
         },
-        "gloss": "words",
+        "gloss": "thoughts",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmpa",
@@ -154,7 +216,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "in",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -168,9 +230,10 @@
       "analysis": {
         "entry": {
           "existing": "lbb",
+          "sense": "levav-thought",
           "word": 1
         },
-        "gloss": "heart your",
+        "gloss": "your mind",
         "language": "he",
         "lemma": "לֵבָב",
         "morph": "HNcmsc/Sp2ms",
@@ -184,9 +247,10 @@
       "analysis": {
         "entry": {
           "existing": "7xb",
+          "sense": "plan-devise",
           "word": 0
         },
-        "gloss": "and you will plan",
+        "gloss": "and you will scheme",
         "language": "he",
         "lemma": "חָשַׁב",
         "morph": "HC/Vqq2ms",
@@ -202,7 +266,7 @@
           "existing": "7xb",
           "word": 1
         },
-        "gloss": "a plan",
+        "gloss": "an scheme",
         "language": "he",
         "lemma": "מַחֲשָׁבָה",
         "morph": "HNcfsc",

@@ -1,6 +1,55 @@
 {
   "book": 14,
   "chapter": 34,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you are",
+        "position": 0
+      },
+      {
+        "gloss": "my flock",
+        "position": 1
+      },
+      {
+        "gloss": "the flock of",
+        "position": 2
+      },
+      {
+        "gloss": "my pasture",
+        "position": 3
+      },
+      {
+        "gloss": "man",
+        "position": 4
+      },
+      {
+        "gloss": "You are",
+        "position": 5
+      },
+      {
+        "gloss": "I am",
+        "position": 6
+      },
+      {
+        "gloss": "your God",
+        "position": 7
+      },
+      {
+        "gloss": "the declaration of",
+        "position": 8
+      },
+      {
+        "gloss": "the Lord",
+        "position": 9
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 10
+      }
+    ],
+    "translation": "[And you|0] {[are|0]} [my flock|1], [the flock of|2] [my pasture|3]. [You|5] {[are|5]} [man|4]. [I|6] {[am|6]} [your God|7]—[the declaration of|8] [the Lord|9] [Yahweh|10].’”"
+  },
   "source": "ot",
   "verse": 31,
   "words": [
@@ -8,9 +57,10 @@
       "analysis": {
         "entry": {
           "existing": "2nt",
+          "sense": "you-women-or-feminine",
           "word": 3
         },
-        "gloss": "and you",
+        "gloss": "And you are",
         "language": "he",
         "lemma": "אַתֵּן",
         "morph": "HC/Pp2fp",
@@ -26,7 +76,7 @@
           "existing": "92n",
           "word": 0
         },
-        "gloss": "are flock my",
+        "gloss": "my flock",
         "language": "he",
         "lemma": "צֹאן",
         "morph": "HNcbsc/Sp1cs",
@@ -56,9 +106,10 @@
       "analysis": {
         "entry": {
           "existing": "r3h",
+          "sense": "flock-of-pasture",
           "word": 4
         },
-        "gloss": "pasture my",
+        "gloss": "my pasture",
         "language": "he",
         "lemma": "מַרְעִית",
         "morph": "HNcfsc/Sp1cs",
@@ -74,7 +125,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "humans",
+        "gloss": "man",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HNcmsa",
@@ -90,7 +141,7 @@
           "existing": "2nt",
           "word": 1
         },
-        "gloss": "you",
+        "gloss": "You are",
         "language": "he",
         "lemma": "אַתֶּם",
         "morph": "HPp2mp",
@@ -106,7 +157,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "I",
+        "gloss": "I am",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HPp1cs",
@@ -122,7 +173,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "am God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2mp",
@@ -138,7 +189,7 @@
           "existing": "n2m",
           "word": 0
         },
-        "gloss": "the utterance of",
+        "gloss": "the declaration of",
         "language": "he",
         "lemma": "נְאֻם",
         "morph": "HNcmsc",

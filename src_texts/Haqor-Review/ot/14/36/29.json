@@ -1,6 +1,63 @@
 {
   "book": 14,
   "chapter": 36,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I will save",
+        "position": 0
+      },
+      {
+        "gloss": "you",
+        "position": 1
+      },
+      {
+        "gloss": "from all",
+        "position": 2
+      },
+      {
+        "gloss": "your uncleannesses",
+        "position": 3
+      },
+      {
+        "gloss": "and I will call",
+        "position": 4
+      },
+      {
+        "gloss": "to",
+        "position": 5
+      },
+      {
+        "gloss": "the grain",
+        "position": 6
+      },
+      {
+        "gloss": "and I will multiply",
+        "position": 7
+      },
+      {
+        "gloss": "it",
+        "position": 8
+      },
+      {
+        "gloss": "and not",
+        "position": 9
+      },
+      {
+        "gloss": "I will put",
+        "position": 10
+      },
+      {
+        "gloss": "on you",
+        "position": 11
+      },
+      {
+        "gloss": "famine",
+        "position": 12
+      }
+    ],
+    "translation": "[And I will save|0] [you|1] [from all|2] [your uncleannesses|3], [and I will call|4] [to|5] [the grain|6] [and I will multiply|7] [it|8], [and|9] [I will|10] [not|9] [put|10] [famine|12] [on you|11]."
+  },
   "source": "ot",
   "verse": 29,
   "words": [
@@ -8,9 +65,10 @@
       "analysis": {
         "entry": {
           "existing": "yx3",
+          "sense": "save-from-sin",
           "word": 0
         },
-        "gloss": "and I will save",
+        "gloss": "And I will save",
         "language": "he",
         "lemma": "יָשַׁע",
         "morph": "HC/Vhq1cs",
@@ -26,7 +84,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2mp",
@@ -56,9 +114,10 @@
       "analysis": {
         "entry": {
           "existing": "6m2",
+          "sense": "moral-uncleanness",
           "word": 2
         },
-        "gloss": "uncleanness your",
+        "gloss": "your uncleannesses",
         "language": "he",
         "lemma": "טֻמְאָה",
         "morph": "HNcfpc/Sp2mp",
@@ -74,7 +133,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "and I will summon",
+        "gloss": "and I will call",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HC/Vqq1cs",
@@ -90,7 +149,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to(wards)",
+        "gloss": "to",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -122,7 +181,7 @@
           "existing": "rbh",
           "word": 0
         },
-        "gloss": "and I will increase",
+        "gloss": "and I will multiply",
         "language": "he",
         "lemma": "רָבָה",
         "morph": "HC/Vhq1cs",
@@ -138,7 +197,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← it",
+        "gloss": "it",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3ms",
@@ -170,7 +229,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "I will give",
+        "gloss": "I will put",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqi1cs",
@@ -186,7 +245,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "to you",
+        "gloss": "on you",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp2mp",

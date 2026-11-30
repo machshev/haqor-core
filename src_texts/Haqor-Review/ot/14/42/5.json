@@ -1,6 +1,51 @@
 {
   "book": 14,
   "chapter": 42,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The chambers",
+        "position": 0
+      },
+      {
+        "gloss": "upper",
+        "position": 1
+      },
+      {
+        "gloss": "were narrower",
+        "position": 2
+      },
+      {
+        "gloss": "because",
+        "position": 3
+      },
+      {
+        "gloss": "took up",
+        "position": 4
+      },
+      {
+        "gloss": "the galleries",
+        "position": 5
+      },
+      {
+        "gloss": "more of their space",
+        "position": 6
+      },
+      {
+        "gloss": "than on the lower",
+        "position": 7
+      },
+      {
+        "gloss": "and middle levels of",
+        "position": 8
+      },
+      {
+        "gloss": "the building",
+        "position": 9
+      }
+    ],
+    "translation": "[The|0] [upper|1] [chambers|0] [were narrower|2], [because|3] [the galleries|5] [took up|4] [more of their space|6] [than on the lower|7] [and middle levels of|8] [the building|9]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "lxk",
           "word": 0
         },
-        "gloss": "and the rooms",
+        "gloss": "The chambers",
         "language": "he",
         "lemma": "לִשְׁכָּה",
         "morph": "HC/Td/Ncfpa",
@@ -40,9 +85,10 @@
       "analysis": {
         "entry": {
           "existing": "q9r",
+          "sense": "short-length",
           "word": 2
         },
-        "gloss": "were short",
+        "gloss": "were narrower",
         "language": "he",
         "lemma": "קָצֵר",
         "morph": "HVqsfpa",
@@ -58,7 +104,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "because",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -74,7 +120,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "they consumed",
+        "gloss": "took up",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi3mp",
@@ -92,7 +138,7 @@
           },
           "word": 0
         },
-        "gloss": "galleries",
+        "gloss": "the galleries",
         "language": "he",
         "lemma": "אַתִּיק",
         "morph": "HNcmpa",
@@ -109,7 +155,7 @@
           "existing": "hw2",
           "word": 3
         },
-        "gloss": "from them",
+        "gloss": "more of their space",
         "language": "he",
         "lemma": "הֵן",
         "morph": "HR/Pp3fp",
@@ -123,9 +169,10 @@
       "analysis": {
         "entry": {
           "existing": "t7t",
+          "sense": "tachton-lower",
           "word": 2
         },
-        "gloss": "more than the lower rooms",
+        "gloss": "than on the lower",
         "language": "he",
         "lemma": "תַּחְתּוֹן",
         "morph": "HR/Td/Aafpa",
@@ -139,9 +186,10 @@
       "analysis": {
         "entry": {
           "existing": "twk",
+          "sense": "middle-the-middle-one",
           "word": 1
         },
-        "gloss": "and more than the middle rooms",
+        "gloss": "and middle levels of",
         "language": "he",
         "lemma": "תִּיכוֹן",
         "morph": "HC/R/Td/Aafpa",
@@ -157,7 +205,7 @@
           "existing": "bnh",
           "word": 6
         },
-        "gloss": "the structure",
+        "gloss": "the building",
         "language": "he",
         "lemma": "בִּנְיָן",
         "morph": "HNcmsa",

@@ -1,6 +1,63 @@
 {
   "book": 14,
   "chapter": 40,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he measured",
+        "position": 0
+      },
+      {
+        "gloss": "the width",
+        "position": 1
+      },
+      {
+        "gloss": "from the face of",
+        "position": 2
+      },
+      {
+        "gloss": "gate",
+        "position": 3
+      },
+      {
+        "gloss": "the lower",
+        "position": 4
+      },
+      {
+        "gloss": "to the face of",
+        "position": 5
+      },
+      {
+        "gloss": "courtyard",
+        "position": 6
+      },
+      {
+        "gloss": "the inner",
+        "position": 7
+      },
+      {
+        "gloss": "from outside",
+        "position": 8
+      },
+      {
+        "gloss": "100",
+        "position": 9
+      },
+      {
+        "gloss": "cubits",
+        "position": 10
+      },
+      {
+        "gloss": "the east",
+        "position": 11
+      },
+      {
+        "gloss": "and the north",
+        "position": 12
+      }
+    ],
+    "translation": "[And he measured|0] [the width|1] [from the face of|2] [the lower|4] [gate|3] [to the face of|5] [the inner|7] [courtyard|6] [from outside|8], [100|9] [cubits|10], [the east|11] [and the north|12]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "mdd",
           "word": 1
         },
-        "gloss": "and he measured",
+        "gloss": "And he measured",
         "language": "he",
         "lemma": "מָדַד",
         "morph": "HC/Vqw3ms",
@@ -26,7 +83,7 @@
           "existing": "r7b",
           "word": 0
         },
-        "gloss": "the breadth",
+        "gloss": "the width",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HNcmsa",
@@ -42,7 +99,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "from to before",
+        "gloss": "from the face of",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/R/Ncbpc",
@@ -58,7 +115,7 @@
           "existing": "x3r",
           "word": 0
         },
-        "gloss": "the gate",
+        "gloss": "gate",
         "language": "he",
         "lemma": "שַׁעַר",
         "morph": "HTd/Ncmsa",
@@ -74,7 +131,7 @@
           "existing": "t7t",
           "word": 2
         },
-        "gloss": "lower",
+        "gloss": "the lower",
         "language": "he",
         "lemma": "תַּחְתּוֹן",
         "morph": "HTd/Aamsa/Sh",
@@ -90,7 +147,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "to the front of",
+        "gloss": "to the face of",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc",
@@ -106,7 +163,7 @@
           "existing": "79r",
           "word": 0
         },
-        "gloss": "the courtyard",
+        "gloss": "courtyard",
         "language": "he",
         "lemma": "חָצֵר",
         "morph": "HTd/Ncbsa",
@@ -122,7 +179,7 @@
           "existing": "pnh",
           "word": 4
         },
-        "gloss": "inner",
+        "gloss": "the inner",
         "language": "he",
         "lemma": "פְּנִימִי",
         "morph": "HTd/Aamsa",
@@ -152,9 +209,10 @@
       "analysis": {
         "entry": {
           "existing": "m2h",
+          "sense": "hundred",
           "word": 0
         },
-        "gloss": "a hundred",
+        "gloss": "100",
         "language": "he",
         "lemma": "מֵאָה",
         "morph": "HAcbsa",

@@ -1,6 +1,135 @@
 {
   "book": 14,
   "chapter": 43,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he said",
+        "position": 0
+      },
+      {
+        "gloss": "to me",
+        "position": 1
+      },
+      {
+        "gloss": "Son of",
+        "position": 2
+      },
+      {
+        "gloss": "man",
+        "position": 3
+      },
+      {
+        "gloss": "this is",
+        "position": 4
+      },
+      {
+        "gloss": "the place of",
+        "position": 5
+      },
+      {
+        "gloss": "my throne",
+        "position": 6
+      },
+      {
+        "gloss": "and",
+        "position": 7
+      },
+      {
+        "gloss": "the place of",
+        "position": 8
+      },
+      {
+        "gloss": "the soles of",
+        "position": 9
+      },
+      {
+        "gloss": "my feet",
+        "position": 10
+      },
+      {
+        "gloss": "that",
+        "position": 11
+      },
+      {
+        "gloss": "I will dwell",
+        "position": 12
+      },
+      {
+        "gloss": "It is there",
+        "position": 13
+      },
+      {
+        "gloss": "in the midst of",
+        "position": 14
+      },
+      {
+        "gloss": "the sons of",
+        "position": 15
+      },
+      {
+        "gloss": "Israel",
+        "position": 16
+      },
+      {
+        "gloss": "forever",
+        "position": 17
+      },
+      {
+        "gloss": "And not",
+        "position": 18
+      },
+      {
+        "gloss": "will make unclean",
+        "position": 19
+      },
+      {
+        "gloss": "again",
+        "position": 20
+      },
+      {
+        "gloss": "the house of",
+        "position": 21
+      },
+      {
+        "gloss": "Israel",
+        "position": 22
+      },
+      {
+        "gloss": "name",
+        "position": 23
+      },
+      {
+        "gloss": "my holy",
+        "position": 24
+      },
+      {
+        "gloss": "they",
+        "position": 25
+      },
+      {
+        "gloss": "and their kings",
+        "position": 26
+      },
+      {
+        "gloss": "with their prostitution",
+        "position": 27
+      },
+      {
+        "gloss": "and with the corpses of",
+        "position": 28
+      },
+      {
+        "gloss": "their kings",
+        "position": 29
+      },
+      {
+        "gloss": "at their high places",
+        "position": 30
+      }
+    ],
+    "translation": "[And he said|0] [to me|1], “[Son of|2] [man|3], {[this is|4]} [the place of|5] [my throne|6] [and|7] [the place of|8] [the soles of|9] [my feet|10]. [It is there|13] [that|11] [I will dwell|12] [in the midst of|14] [the sons of|15] [Israel|16] [forever|17]. [And|18] [the house of|21] [Israel|22] [will|19] [not|18] [make|19] [my holy|24] [name|23] [unclean|19] [again|20], [they|25] [and their kings|26], [with their prostitution|27] [and with the corpses of|28] [their kings|29] {[at|30]} [their high places|30],"
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +139,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -42,7 +171,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "O son of",
+        "gloss": "Son of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -58,7 +187,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "humankind",
+        "gloss": "man",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HNcmsa",
@@ -74,7 +203,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "this is",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +235,7 @@
           "existing": "ks2",
           "word": 0
         },
-        "gloss": "throne my",
+        "gloss": "my throne",
         "language": "he",
         "lemma": "כִּסֵּא",
         "morph": "HNcmsc/Sp1cs",
@@ -122,7 +251,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -152,6 +281,7 @@
       "analysis": {
         "entry": {
           "existing": "kpp",
+          "sense": "sole-of-foot",
           "word": 0
         },
         "gloss": "the soles of",
@@ -168,9 +298,10 @@
       "analysis": {
         "entry": {
           "existing": "rgl",
+          "sense": "feet-of-god",
           "word": 0
         },
-        "gloss": "feet my",
+        "gloss": "my feet",
         "language": "he",
         "lemma": "רֶגֶל",
         "morph": "HNcfdc/Sp1cs",
@@ -186,7 +317,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "where",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -200,6 +331,7 @@
       "analysis": {
         "entry": {
           "existing": "xkn",
+          "sense": "yahweh-dwells",
           "word": 0
         },
         "gloss": "I will dwell",
@@ -218,7 +350,7 @@
           "existing": "xm",
           "word": 1
         },
-        "gloss": "there",
+        "gloss": "It is there",
         "language": "he",
         "lemma": "שָׁם",
         "morph": "HD",
@@ -234,7 +366,7 @@
           "existing": "twk",
           "word": 0
         },
-        "gloss": "in among",
+        "gloss": "in the midst of",
         "language": "he",
         "lemma": "תָּוֶךְ",
         "morph": "HR/Ncmsc",
@@ -250,7 +382,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -282,7 +414,7 @@
           "existing": "3lm",
           "word": 0
         },
-        "gloss": "for ever",
+        "gloss": "forever",
         "language": "he",
         "lemma": "עוֹלָם",
         "morph": "HR/Ncmsa",
@@ -298,7 +430,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "And not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -312,9 +444,10 @@
       "analysis": {
         "entry": {
           "existing": "6m2",
+          "sense": "defile",
           "word": 0
         },
-        "gloss": "they will defile",
+        "gloss": "will make unclean",
         "language": "he",
         "lemma": "טָמֵא",
         "morph": "HVpi3mp",
@@ -378,7 +511,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "the name of",
+        "gloss": "name",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HNcmsc",
@@ -394,7 +527,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "holiness my",
+        "gloss": "my holy",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HNcmsc/Sp1cs",
@@ -426,7 +559,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "and kings their",
+        "gloss": "and their kings",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HC/Ncmpc/Sp3mp",
@@ -440,9 +573,10 @@
       "analysis": {
         "entry": {
           "existing": "znh",
+          "sense": "zenut-unfaithfulness",
           "word": 3
         },
-        "gloss": "by prostitution their",
+        "gloss": "with their prostitution",
         "language": "he",
         "lemma": "זְנוּת",
         "morph": "HR/Ncfsc/Sp3mp",
@@ -458,7 +592,7 @@
           "existing": "pgr",
           "word": 0
         },
-        "gloss": "and by the corpses of",
+        "gloss": "and with the corpses of",
         "language": "he",
         "lemma": "פֶּגֶר",
         "morph": "HC/R/Ncmpc",
@@ -474,7 +608,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "kings their",
+        "gloss": "their kings",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HNcmpc/Sp3mp",
@@ -490,7 +624,7 @@
           "existing": "bmh",
           "word": 0
         },
-        "gloss": "high places their",
+        "gloss": "at their high places",
         "language": "he",
         "lemma": "בָּמָה",
         "morph": "HNcfpc/Sp3mp",

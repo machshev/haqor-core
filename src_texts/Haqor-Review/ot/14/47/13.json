@@ -1,6 +1,75 @@
 {
   "book": 14,
   "chapter": 47,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Thus",
+        "position": 0
+      },
+      {
+        "gloss": "says",
+        "position": 1
+      },
+      {
+        "gloss": "the Lord",
+        "position": 2
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 3
+      },
+      {
+        "gloss": "This is",
+        "position": 4
+      },
+      {
+        "gloss": "the border",
+        "position": 5
+      },
+      {
+        "gloss": "by which",
+        "position": 6
+      },
+      {
+        "gloss": "you shall inherit",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "the land",
+        "position": 9
+      },
+      {
+        "gloss": "for the and two",
+        "position": 10
+      },
+      {
+        "gloss": "ten",
+        "position": 11
+      },
+      {
+        "gloss": "tribes of",
+        "position": 12
+      },
+      {
+        "gloss": "Israel",
+        "position": 13
+      },
+      {
+        "gloss": "Joseph",
+        "position": 14
+      },
+      {
+        "gloss": "shall have two portions",
+        "position": 15
+      }
+    ],
+    "translation": "[Thus|0] [says|1] [the Lord|2] [Yahweh|3], “[This|4] {[is|4]} [the border|5] {[by|6]} [which|6] [you shall inherit|7] {([object|8])} [the land|9] [for the|10] [ten|11] [and two|10] [tribes of|12] [Israel|13]. [Joseph|14] {[shall have|15]} [two portions|15]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "kh",
           "word": 0
         },
-        "gloss": "thus",
+        "gloss": "Thus",
         "language": "he",
         "lemma": "כֹּה",
         "morph": "HD",
@@ -26,7 +95,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "he says",
+        "gloss": "says",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -76,7 +145,7 @@
           },
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "This is",
         "language": "he",
         "lemma": "גֵּה",
         "morph": "HPdxms",
@@ -91,9 +160,10 @@
       "analysis": {
         "entry": {
           "existing": "gbl",
+          "sense": "border-line",
           "word": 0
         },
-        "gloss": "is the boundary",
+        "gloss": "the border",
         "language": "he",
         "lemma": "גְּבוּל",
         "morph": "HNcmsa",
@@ -109,7 +179,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "by which",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -123,9 +193,10 @@
       "analysis": {
         "entry": {
           "existing": "n7l",
+          "sense": "take-for-oneself-as",
           "word": 2
         },
-        "gloss": "you will give as possession",
+        "gloss": "you shall inherit",
         "language": "he",
         "lemma": "נָחַל",
         "morph": "HVti2mp",
@@ -141,7 +212,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -173,7 +244,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "to two plus",
+        "gloss": "for the and two",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HR/Acmdc",
@@ -203,9 +274,10 @@
       "analysis": {
         "entry": {
           "existing": "xb6",
+          "sense": "tribe",
           "word": 0
         },
-        "gloss": "the tribes of",
+        "gloss": "tribes of",
         "language": "he",
         "lemma": "שֵׁבֶט",
         "morph": "HNcmpc",
@@ -253,7 +325,7 @@
           "existing": "7bl",
           "word": 2
         },
-        "gloss": "measured portions",
+        "gloss": "shall have two portions",
         "language": "he",
         "lemma": "חֶבֶל",
         "morph": "HNcbpa",

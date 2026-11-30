@@ -1,6 +1,51 @@
 {
   "book": 14,
   "chapter": 35,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I will make",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "Mount",
+        "position": 2
+      },
+      {
+        "gloss": "Seir",
+        "position": 3
+      },
+      {
+        "gloss": "a desolation",
+        "position": 4
+      },
+      {
+        "gloss": "and a desolation",
+        "position": 5
+      },
+      {
+        "gloss": "and I will cut off",
+        "position": 6
+      },
+      {
+        "gloss": "from it",
+        "position": 7
+      },
+      {
+        "gloss": "the one crossing over",
+        "position": 8
+      },
+      {
+        "gloss": "and the one returning",
+        "position": 9
+      }
+    ],
+    "translation": "[And I will make|0] {([object|1])} [Mount|2] [Seir|3] [a desolation|4] [and a desolation|5], [and I will cut off|6] [from it|7] [the one crossing over|8] [and the one returning|9]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and I will make",
+        "gloss": "And I will make",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqq1cs",
@@ -26,7 +71,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +87,7 @@
           "existing": "hrr",
           "word": 0
         },
-        "gloss": "the mountain of",
+        "gloss": "Mount",
         "language": "he",
         "lemma": "הַר",
         "morph": "HNcmsc",
@@ -72,14 +117,12 @@
     {
       "analysis": {
         "entry": {
-          "draft": {
-            "article_id": "xmm"
-          },
-          "word": 7
+          "existing": "xmm",
+          "word": 1
         },
-        "gloss": "into a desolation",
+        "gloss": "a desolation",
         "language": "he",
-        "lemma": "שִׁמָמָה",
+        "lemma": "שְׁמָמָה",
         "morph": "HR/Ncfsa",
         "root": "שממ",
         "segments": "לְ/שִׁמְמָה"
@@ -141,7 +184,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "one who passes through",
+        "gloss": "the one crossing over",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVqrmsa",
@@ -157,7 +200,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "and one who returns",
+        "gloss": "and the one returning",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HC/Vqrmsa",

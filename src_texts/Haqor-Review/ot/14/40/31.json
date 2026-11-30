@@ -1,6 +1,51 @@
 {
   "book": 14,
   "chapter": 40,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And its porches",
+        "position": 0
+      },
+      {
+        "gloss": "were to",
+        "position": 1
+      },
+      {
+        "gloss": "the courtyard",
+        "position": 2
+      },
+      {
+        "gloss": "outer",
+        "position": 3
+      },
+      {
+        "gloss": "and palm trees",
+        "position": 4
+      },
+      {
+        "gloss": "were to",
+        "position": 5
+      },
+      {
+        "gloss": "its jambs",
+        "position": 6
+      },
+      {
+        "gloss": "and steps",
+        "position": 7
+      },
+      {
+        "gloss": "eight",
+        "position": 8
+      },
+      {
+        "gloss": "were its ascent",
+        "position": 9
+      }
+    ],
+    "translation": "[And its porches|0] {[were|1]} [to|1] [the|2] [outer|3] [courtyard|2], [and palm trees|4] {[were|5]} [to|5] [its jambs|6], [and|7] [eight|8] [steps|7] {[were|9]} [its ascent|9]."
+  },
   "source": "ot",
   "verse": 31,
   "words": [
@@ -8,9 +53,10 @@
       "analysis": {
         "entry": {
           "existing": "2wl",
+          "sense": "porch-vestibule-of-a",
           "word": 8
         },
-        "gloss": "porch",
+        "gloss": "And its porches",
         "language": "he",
         "lemma": "אֵילָם",
         "morph": "HC/Ncmpc/Sp3ms",
@@ -26,7 +72,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "was to",
+        "gloss": "were to",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -42,7 +88,7 @@
           "existing": "79r",
           "word": 0
         },
-        "gloss": "a courtyard",
+        "gloss": "the courtyard",
         "language": "he",
         "lemma": "חָצֵר",
         "morph": "HNcbsa",
@@ -56,6 +102,7 @@
       "analysis": {
         "entry": {
           "existing": "7w9",
+          "sense": "outer",
           "word": 1
         },
         "gloss": "outer",
@@ -72,6 +119,7 @@
       "analysis": {
         "entry": {
           "existing": "tmr",
+          "sense": "palm-figure",
           "word": 1
         },
         "gloss": "and palm trees",
@@ -106,7 +154,7 @@
           "existing": "2wl",
           "word": 0
         },
-        "gloss": "pillars its",
+        "gloss": "its jambs",
         "language": "he",
         "lemma": "אַיִל",
         "morph": "HNcmpc/Sp3ms",
@@ -122,7 +170,7 @@
           "existing": "3lh",
           "word": 5
         },
-        "gloss": "and was steps",
+        "gloss": "and steps",
         "language": "he",
         "lemma": "מַעֲלָה",
         "morph": "HC/Ncfpa",
@@ -136,6 +184,7 @@
       "analysis": {
         "entry": {
           "existing": "xmn",
+          "sense": "eight",
           "word": 7
         },
         "gloss": "eight",
@@ -154,7 +203,7 @@
           "existing": "3lh",
           "word": 7
         },
-        "gloss": "ascents its",
+        "gloss": "were its ascent",
         "language": "he",
         "lemma": "מַעֲלֶה",
         "morph": "HNcmpc/Sp3ms",

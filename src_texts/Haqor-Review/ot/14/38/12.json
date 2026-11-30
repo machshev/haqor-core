@@ -1,6 +1,91 @@
 {
   "book": 14,
   "chapter": 38,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "to seize",
+        "position": 0
+      },
+      {
+        "gloss": "spoil",
+        "position": 1
+      },
+      {
+        "gloss": "and carry off",
+        "position": 2
+      },
+      {
+        "gloss": "plunder",
+        "position": 3
+      },
+      {
+        "gloss": "to turn back",
+        "position": 4
+      },
+      {
+        "gloss": "your hand",
+        "position": 5
+      },
+      {
+        "gloss": "against",
+        "position": 6
+      },
+      {
+        "gloss": "the ruins",
+        "position": 7
+      },
+      {
+        "gloss": "inhabited",
+        "position": 8
+      },
+      {
+        "gloss": "and against",
+        "position": 9
+      },
+      {
+        "gloss": "a people",
+        "position": 10
+      },
+      {
+        "gloss": "gathered",
+        "position": 11
+      },
+      {
+        "gloss": "from the nations",
+        "position": 12
+      },
+      {
+        "gloss": "acquiring",
+        "position": 13
+      },
+      {
+        "gloss": "livestock",
+        "position": 14
+      },
+      {
+        "gloss": "and property",
+        "position": 15
+      },
+      {
+        "gloss": "the dwellers",
+        "position": 16
+      },
+      {
+        "gloss": "upon",
+        "position": 17
+      },
+      {
+        "gloss": "the center of",
+        "position": 18
+      },
+      {
+        "gloss": "the earth",
+        "position": 19
+      }
+    ],
+    "translation": "[to seize|0] [spoil|1] [and carry off|2] [plunder|3], [to turn back|4] [your hand|5] [against|6] [the|7] [inhabited|8] [ruins|7] [and against|9] [a people|10] [gathered|11] [from the nations|12], [acquiring|13] [livestock|14] [and property|15], [the dwellers|16] [upon|17] [the center of|18] [the earth|19].”"
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -8,9 +93,10 @@
       "analysis": {
         "entry": {
           "existing": "xll",
+          "sense": "plunder",
           "word": 1
         },
-        "gloss": "to plunder",
+        "gloss": "to seize",
         "language": "he",
         "lemma": "שָׁלַל",
         "morph": "HR/Vqc",
@@ -26,7 +112,7 @@
           "existing": "xll",
           "word": 0
         },
-        "gloss": "plunder",
+        "gloss": "spoil",
         "language": "he",
         "lemma": "שָׁלָל",
         "morph": "HNcmsa",
@@ -42,7 +128,7 @@
           "existing": "bzz",
           "word": 0
         },
-        "gloss": "and to take as spoil",
+        "gloss": "and carry off",
         "language": "he",
         "lemma": "בָּזַז",
         "morph": "HC/R/Vqc",
@@ -58,7 +144,7 @@
           "existing": "bzz",
           "word": 1
         },
-        "gloss": "spoil",
+        "gloss": "plunder",
         "language": "he",
         "lemma": "בַּז",
         "morph": "HNcmsa",
@@ -74,7 +160,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "to turn",
+        "gloss": "to turn back",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HR/Vhc",
@@ -90,7 +176,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand your",
+        "gloss": "your hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp2ms",
@@ -106,7 +192,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "against",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -120,9 +206,10 @@
       "analysis": {
         "entry": {
           "existing": "7rb",
+          "sense": "chorbah-ruin",
           "word": 2
         },
-        "gloss": "waste places",
+        "gloss": "the ruins",
         "language": "he",
         "lemma": "חָרְבָּה",
         "morph": "HNcfpa",
@@ -184,6 +271,7 @@
       "analysis": {
         "entry": {
           "existing": "2sp",
+          "sense": "be-gathered-together",
           "word": 0
         },
         "gloss": "gathered",
@@ -202,7 +290,7 @@
           "existing": "gwh",
           "word": 0
         },
-        "gloss": "from nations",
+        "gloss": "from the nations",
         "language": "he",
         "lemma": "גּוֹי",
         "morph": "HR/Ncmpa",
@@ -218,7 +306,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "who have acquired",
+        "gloss": "acquiring",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqrmsa",
@@ -232,6 +320,7 @@
       "analysis": {
         "entry": {
           "existing": "qnh",
+          "sense": "livestock",
           "word": 1
         },
         "gloss": "livestock",
@@ -248,9 +337,10 @@
       "analysis": {
         "entry": {
           "existing": "qnh",
+          "sense": "property",
           "word": 4
         },
-        "gloss": "and possessions",
+        "gloss": "and property",
         "language": "he",
         "lemma": "קִנְיָן",
         "morph": "HC/Ncmsa",
@@ -266,7 +356,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "who dwell",
+        "gloss": "the dwellers",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HVqrmpc",
@@ -282,7 +372,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "at",
+        "gloss": "upon",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",

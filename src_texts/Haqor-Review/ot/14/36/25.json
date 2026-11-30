@@ -1,6 +1,55 @@
 {
   "book": 14,
   "chapter": 36,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I will sprinkle",
+        "position": 0
+      },
+      {
+        "gloss": "on you",
+        "position": 1
+      },
+      {
+        "gloss": "water",
+        "position": 2
+      },
+      {
+        "gloss": "clean",
+        "position": 3
+      },
+      {
+        "gloss": "and you will be clean",
+        "position": 4
+      },
+      {
+        "gloss": "from all",
+        "position": 5
+      },
+      {
+        "gloss": "your uncleannesses",
+        "position": 6
+      },
+      {
+        "gloss": "and from all",
+        "position": 7
+      },
+      {
+        "gloss": "your idols",
+        "position": 8
+      },
+      {
+        "gloss": "I will cleanse",
+        "position": 9
+      },
+      {
+        "gloss": "you",
+        "position": 10
+      }
+    ],
+    "translation": "[And I will sprinkle|0] [on you|1] [clean|3] [water|2], [and you will be clean|4] [from all|5] [your uncleannesses|6], [and from all|7] [your idols|8] [I will cleanse|9] [you|10]."
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "zrq",
           "word": 0
         },
-        "gloss": "and I will sprinkle",
+        "gloss": "And I will sprinkle",
         "language": "he",
         "lemma": "זָרַק",
         "morph": "HC/Vqq1cs",
@@ -56,9 +105,10 @@
       "analysis": {
         "entry": {
           "existing": "6hr",
+          "sense": "clean-by-law",
           "word": 1
         },
-        "gloss": "pure",
+        "gloss": "clean",
         "language": "he",
         "lemma": "טָהוֹר",
         "morph": "HAampa",
@@ -74,7 +124,7 @@
           "existing": "6hr",
           "word": 0
         },
-        "gloss": "and you will be pure",
+        "gloss": "and you will be clean",
         "language": "he",
         "lemma": "טָהֵר",
         "morph": "HC/Vqq2mp",
@@ -104,9 +154,10 @@
       "analysis": {
         "entry": {
           "existing": "6m2",
+          "sense": "moral-uncleanness",
           "word": 2
         },
-        "gloss": "uncleanness your",
+        "gloss": "your uncleannesses",
         "language": "he",
         "lemma": "טֻמְאָה",
         "morph": "HNcfpc/Sp2mp",
@@ -136,9 +187,10 @@
       "analysis": {
         "entry": {
           "existing": "gll",
+          "sense": "idols",
           "word": 0
         },
-        "gloss": "idols your",
+        "gloss": "your idols",
         "language": "he",
         "lemma": "גִּלּוּל",
         "morph": "HNcmpc/Sp2mp",
@@ -154,7 +206,7 @@
           "existing": "6hr",
           "word": 0
         },
-        "gloss": "I will purify",
+        "gloss": "I will cleanse",
         "language": "he",
         "lemma": "טָהֵר",
         "morph": "HVpi1cs",
@@ -170,7 +222,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2mp",

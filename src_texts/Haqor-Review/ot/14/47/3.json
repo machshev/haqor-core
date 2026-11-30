@@ -1,6 +1,59 @@
 {
   "book": 14,
   "chapter": 47,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In the going out of",
+        "position": 0
+      },
+      {
+        "gloss": "the man",
+        "position": 1
+      },
+      {
+        "gloss": "eastward",
+        "position": 2
+      },
+      {
+        "gloss": "a line",
+        "position": 3
+      },
+      {
+        "gloss": "was in his hand",
+        "position": 4
+      },
+      {
+        "gloss": "And he measured",
+        "position": 5
+      },
+      {
+        "gloss": "1,000",
+        "position": 6
+      },
+      {
+        "gloss": "by the cubit",
+        "position": 7
+      },
+      {
+        "gloss": "and he made me pass over",
+        "position": 8
+      },
+      {
+        "gloss": "in the waters",
+        "position": 9
+      },
+      {
+        "gloss": "water",
+        "position": 10
+      },
+      {
+        "gloss": "up to my ankles",
+        "position": 11
+      }
+    ],
+    "translation": "[In the going out of|0] [the man|1] [eastward|2], [a line|3] {[was|4]} [in his hand|4]. [And he measured|5] [1,000|6] [by the cubit|7], [and he made me pass over|8] [in the waters|9], [water|10] [up to my ankles|11]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "when went out",
+        "gloss": "In the going out of",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HR/Vqc",
@@ -42,7 +95,7 @@
           "existing": "qdm",
           "word": 1
         },
-        "gloss": "east",
+        "gloss": "eastward",
         "language": "he",
         "lemma": "קָדִים",
         "morph": "HNcmsa",
@@ -58,7 +111,7 @@
           "existing": "qwh",
           "word": 4
         },
-        "gloss": "and a measuring-line",
+        "gloss": "a line",
         "language": "he",
         "lemma": "קַו",
         "morph": "HC/Ncmsa",
@@ -74,7 +127,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "was in hand his",
+        "gloss": "was in his hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc/Sp3ms",
@@ -90,7 +143,7 @@
           "existing": "mdd",
           "word": 1
         },
-        "gloss": "and he measured out",
+        "gloss": "And he measured",
         "language": "he",
         "lemma": "מָדַד",
         "morph": "HC/Vqw3ms",
@@ -104,9 +157,10 @@
       "analysis": {
         "entry": {
           "existing": "2lp",
+          "sense": "thousand-count",
           "word": 0
         },
-        "gloss": "a thousand",
+        "gloss": "1,000",
         "language": "he",
         "lemma": "אֶלֶף",
         "morph": "HAcbsa",
@@ -120,6 +174,7 @@
       "analysis": {
         "entry": {
           "existing": "2mm",
+          "sense": "cubit",
           "word": 0
         },
         "gloss": "by the cubit",
@@ -138,7 +193,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "and he made pass me",
+        "gloss": "and he made me pass over",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HC/Vhw3ms/Sp1cs",
@@ -170,7 +225,7 @@
           "existing": "mym",
           "word": 0
         },
-        "gloss": "waters of",
+        "gloss": "water",
         "language": "he",
         "lemma": "מַיִם",
         "morph": "HNcmpc",
@@ -184,9 +239,10 @@
       "analysis": {
         "entry": {
           "existing": "2ps",
+          "sense": "ankle-or-foot",
           "word": 2
         },
-        "gloss": "ankles",
+        "gloss": "up to my ankles",
         "language": "he",
         "lemma": "אֹפֶס",
         "morph": "HNcmda",

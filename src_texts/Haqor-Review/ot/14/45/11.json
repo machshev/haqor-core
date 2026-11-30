@@ -1,6 +1,75 @@
 {
   "book": 14,
   "chapter": 45,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The ephah",
+        "position": 0
+      },
+      {
+        "gloss": "and the bath",
+        "position": 1
+      },
+      {
+        "gloss": "quantity",
+        "position": 2
+      },
+      {
+        "gloss": "one",
+        "position": 3
+      },
+      {
+        "gloss": "shall be",
+        "position": 4
+      },
+      {
+        "gloss": "to carry",
+        "position": 5
+      },
+      {
+        "gloss": "the tenth part of",
+        "position": 6
+      },
+      {
+        "gloss": "the homer",
+        "position": 7
+      },
+      {
+        "gloss": "the bath",
+        "position": 8
+      },
+      {
+        "gloss": "and the tenth of",
+        "position": 9
+      },
+      {
+        "gloss": "the homer",
+        "position": 10
+      },
+      {
+        "gloss": "the ephah",
+        "position": 11
+      },
+      {
+        "gloss": "To",
+        "position": 12
+      },
+      {
+        "gloss": "the homer",
+        "position": 13
+      },
+      {
+        "gloss": "shall be",
+        "position": 14
+      },
+      {
+        "gloss": "its proportion",
+        "position": 15
+      }
+    ],
+    "translation": "[The ephah|0] [and the bath|1] [shall be|4] [one|3] [quantity|2], [to carry|5] [the tenth part of|6] [the homer|7], [the bath|8], [and the tenth of|9] [the homer|10], [the ephah|11]. [To|12] [the homer|13] [shall be|14] [its proportion|15]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "2yph",
           "word": 1
         },
-        "gloss": "the ephah",
+        "gloss": "The ephah",
         "language": "he",
         "lemma": "אֵיפָה",
         "morph": "HTd/Ncfsa",
@@ -42,7 +111,7 @@
           "existing": "tkn",
           "word": 2
         },
-        "gloss": "measurement",
+        "gloss": "quantity",
         "language": "he",
         "lemma": "תֹּ֫כֶן",
         "morph": "HNcmsa",
@@ -74,7 +143,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will be",
+        "gloss": "shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -90,7 +159,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "is to carry",
+        "gloss": "to carry",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HR/Vqc",
@@ -104,6 +173,7 @@
       "analysis": {
         "entry": {
           "existing": "3cr",
+          "sense": "tenth-part",
           "word": 4
         },
         "gloss": "the tenth part of",
@@ -120,6 +190,7 @@
       "analysis": {
         "entry": {
           "existing": "7mr",
+          "sense": "homer-a-dry-measure",
           "word": 2
         },
         "gloss": "the homer",
@@ -154,7 +225,7 @@
           "existing": "3cr",
           "word": 5
         },
-        "gloss": "and the tenth part of",
+        "gloss": "and the tenth of",
         "language": "he",
         "lemma": "עֲשִׂירִי",
         "morph": "HC/Aofsc",
@@ -168,6 +239,7 @@
       "analysis": {
         "entry": {
           "existing": "7mr",
+          "sense": "homer-a-dry-measure",
           "word": 2
         },
         "gloss": "the homer",
@@ -202,7 +274,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "To",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -216,6 +288,7 @@
       "analysis": {
         "entry": {
           "existing": "7mr",
+          "sense": "homer-a-dry-measure",
           "word": 2
         },
         "gloss": "the homer",
@@ -234,7 +307,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will be",
+        "gloss": "shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -250,7 +323,7 @@
           "existing": "tkn",
           "word": 1
         },
-        "gloss": "measurement its",
+        "gloss": "its proportion",
         "language": "he",
         "lemma": "מַתְכֹ֫נֶת",
         "morph": "HNcfsc/Sp3ms",

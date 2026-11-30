@@ -1,6 +1,67 @@
 {
   "book": 14,
   "chapter": 33,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And behold you are",
+        "position": 0
+      },
+      {
+        "gloss": "to them",
+        "position": 1
+      },
+      {
+        "gloss": "like a song of",
+        "position": 2
+      },
+      {
+        "gloss": "lusts",
+        "position": 3
+      },
+      {
+        "gloss": "beautiful of",
+        "position": 4
+      },
+      {
+        "gloss": "voice",
+        "position": 5
+      },
+      {
+        "gloss": "and doing well",
+        "position": 6
+      },
+      {
+        "gloss": "at playing",
+        "position": 7
+      },
+      {
+        "gloss": "And they hear",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "your words",
+        "position": 10
+      },
+      {
+        "gloss": "but doing",
+        "position": 11
+      },
+      {
+        "gloss": "they are not",
+        "position": 12
+      },
+      {
+        "gloss": "them",
+        "position": 13
+      }
+    ],
+    "translation": "[And behold|0], [you are|0] [to them|1] [like a song of|2] [lusts|3], [beautiful of|4] [voice|5] [and doing well|6] {[at|7]} [playing|7]. [And they hear|8] {([object|9])} [your words|10], [but|11] [they are not|12] [doing|11] [them|13]."
+  },
   "source": "ot",
   "verse": 32,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "hnh",
           "word": 1
         },
-        "gloss": "and there you",
+        "gloss": "And behold you are",
         "language": "he",
         "lemma": "הֵן",
         "morph": "HC/Tj/Sp2ms",
@@ -40,9 +101,10 @@
       "analysis": {
         "entry": {
           "existing": "xyr",
+          "sense": "song-feast",
           "word": 1
         },
-        "gloss": "are like a song of",
+        "gloss": "like a song of",
         "language": "he",
         "lemma": "שִׁיר",
         "morph": "HR/Ncbsc",
@@ -56,9 +118,10 @@
       "analysis": {
         "entry": {
           "existing": "3gb",
+          "sense": "passionate-love-lust",
           "word": 2
         },
-        "gloss": "lustful desires",
+        "gloss": "lusts",
         "language": "he",
         "lemma": "עֲגָבִים",
         "morph": "HNcmpa",
@@ -74,7 +137,7 @@
           "existing": "yph",
           "word": 0
         },
-        "gloss": "one beautiful of",
+        "gloss": "beautiful of",
         "language": "he",
         "lemma": "יָפֶה",
         "morph": "HAamsc",
@@ -104,9 +167,10 @@
       "analysis": {
         "entry": {
           "existing": "6wb",
+          "sense": "tov-hiphil-do-well",
           "word": 3
         },
-        "gloss": "and one who does well",
+        "gloss": "and doing well",
         "language": "he",
         "lemma": "טוֹב",
         "morph": "HC/Vhrmsa",
@@ -122,7 +186,7 @@
           "existing": "ngn",
           "word": 0
         },
-        "gloss": "to play",
+        "gloss": "at playing",
         "language": "he",
         "lemma": "נָגַן",
         "morph": "HVpc",
@@ -138,7 +202,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "and they hear",
+        "gloss": "And they hear",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HC/Vqq3cp",
@@ -154,7 +218,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -170,7 +234,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "words your",
+        "gloss": "your words",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmpc/Sp2ms",
@@ -186,7 +250,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and are doing",
+        "gloss": "but doing",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqrmpa",
@@ -202,7 +266,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "not they",
+        "gloss": "they are not",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HTn/Sp3mp",
@@ -218,7 +282,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← them",
+        "gloss": "them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",

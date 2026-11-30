@@ -1,6 +1,95 @@
 {
   "book": 14,
   "chapter": 35,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Like your rejoicing",
+        "position": 0
+      },
+      {
+        "gloss": "over the inheritance of",
+        "position": 1
+      },
+      {
+        "gloss": "the house of",
+        "position": 2
+      },
+      {
+        "gloss": "Israel",
+        "position": 3
+      },
+      {
+        "gloss": "over the fact",
+        "position": 4
+      },
+      {
+        "gloss": "that",
+        "position": 5
+      },
+      {
+        "gloss": "it was desolate",
+        "position": 6
+      },
+      {
+        "gloss": "thus",
+        "position": 7
+      },
+      {
+        "gloss": "I will do",
+        "position": 8
+      },
+      {
+        "gloss": "to you",
+        "position": 9
+      },
+      {
+        "gloss": "A desolation",
+        "position": 10
+      },
+      {
+        "gloss": "you will be",
+        "position": 11
+      },
+      {
+        "gloss": "Mount",
+        "position": 12
+      },
+      {
+        "gloss": "Seir",
+        "position": 13
+      },
+      {
+        "gloss": "and all",
+        "position": 14
+      },
+      {
+        "gloss": "Edom",
+        "position": 15
+      },
+      {
+        "gloss": "all of it",
+        "position": 16
+      },
+      {
+        "gloss": "And they will know",
+        "position": 17
+      },
+      {
+        "gloss": "that",
+        "position": 18
+      },
+      {
+        "gloss": "I am",
+        "position": 19
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 20
+      }
+    ],
+    "translation": "[Like your rejoicing|0] [over the inheritance of|1] [the house of|2] [Israel|3] [over the fact|4] [that|5] [it was desolate|6], [thus|7] [I will do|8] [to you|9]. [A desolation|10] [you will be|11], [Mount|12] [Seir|13], [and all|14] [Edom|15], [all of it|16]. [And they will know|17] [that|18] [I|19] {[am|19]} [Yahweh|20].’”"
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -8,9 +97,10 @@
       "analysis": {
         "entry": {
           "existing": "cm7",
+          "sense": "simchah-gloating",
           "word": 1
         },
-        "gloss": "according to rejoicing your",
+        "gloss": "Like your rejoicing",
         "language": "he",
         "lemma": "שִׂמְחָה",
         "morph": "HR/Ncfsc/Sp2ms",
@@ -26,7 +116,7 @@
           "existing": "n7l",
           "word": 0
         },
-        "gloss": "to the inheritance of",
+        "gloss": "over the inheritance of",
         "language": "he",
         "lemma": "נַחֲלָה",
         "morph": "HR/Ncfsc",
@@ -74,7 +164,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "over the fact",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -104,9 +194,10 @@
       "analysis": {
         "entry": {
           "existing": "xmm",
+          "sense": "q-desolate",
           "word": 0
         },
-        "gloss": "it had been desolated",
+        "gloss": "it was desolate",
         "language": "he",
         "lemma": "שָׁמֵם",
         "morph": "HVqp3fs",
@@ -122,7 +213,7 @@
           "existing": "kwn",
           "word": 0
         },
-        "gloss": "so",
+        "gloss": "thus",
         "language": "he",
         "lemma": "כֵּן",
         "morph": "HTm",
@@ -170,7 +261,7 @@
           "existing": "xmm",
           "word": 1
         },
-        "gloss": "a desolation",
+        "gloss": "A desolation",
         "language": "he",
         "lemma": "שְׁמָמָה",
         "morph": "HNcfsa",
@@ -202,7 +293,7 @@
           "existing": "hrr",
           "word": 0
         },
-        "gloss": "O mountain of",
+        "gloss": "Mount",
         "language": "he",
         "lemma": "הַר",
         "morph": "HNcmsc",
@@ -283,7 +374,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "and they will know",
+        "gloss": "And they will know",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HC/Vqq3cp",
@@ -315,7 +406,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "I",
+        "gloss": "I am",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HPp1cs",
@@ -331,7 +422,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "am Yahweh",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",

@@ -1,6 +1,75 @@
 {
   "book": 14,
   "chapter": 34,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I will raise up",
+        "position": 0
+      },
+      {
+        "gloss": "over them",
+        "position": 1
+      },
+      {
+        "gloss": "shepherd",
+        "position": 2
+      },
+      {
+        "gloss": "one",
+        "position": 3
+      },
+      {
+        "gloss": "and he will shepherd",
+        "position": 4
+      },
+      {
+        "gloss": "them",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "my servant",
+        "position": 7
+      },
+      {
+        "gloss": "David",
+        "position": 8
+      },
+      {
+        "gloss": "He",
+        "position": 9
+      },
+      {
+        "gloss": "will shepherd",
+        "position": 10
+      },
+      {
+        "gloss": "them",
+        "position": 11
+      },
+      {
+        "gloss": "and he",
+        "position": 12
+      },
+      {
+        "gloss": "will be",
+        "position": 13
+      },
+      {
+        "gloss": "to them",
+        "position": 14
+      },
+      {
+        "gloss": "the shepherd",
+        "position": 15
+      }
+    ],
+    "translation": "[And I will raise up|0] [over them|1] [one|3] [shepherd|2]—[and he will shepherd|4] [them|5]—{([object|6])} [my servant|7] [David|8]. [He|9] [will shepherd|10] [them|11], [and he|12] [will be|13] [the shepherd|15] [to them|14]."
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -8,9 +77,10 @@
       "analysis": {
         "entry": {
           "existing": "qwm",
+          "sense": "raise-up-person",
           "word": 0
         },
-        "gloss": "and I will raise up",
+        "gloss": "And I will raise up",
         "language": "he",
         "lemma": "קוּם",
         "morph": "HC/Vhq1cs",
@@ -42,7 +112,7 @@
           "existing": "r3h",
           "word": 0
         },
-        "gloss": "a shepherd",
+        "gloss": "shepherd",
         "language": "he",
         "lemma": "רָעָה",
         "morph": "HVqrmsa",
@@ -90,7 +160,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← them",
+        "gloss": "them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3fp",
@@ -106,7 +176,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +192,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "servant my",
+        "gloss": "my servant",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmsc/Sp1cs",
@@ -154,7 +224,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "he",
+        "gloss": "He",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -170,7 +240,7 @@
           "existing": "r3h",
           "word": 0
         },
-        "gloss": "he will shepherd",
+        "gloss": "will shepherd",
         "language": "he",
         "lemma": "רָעָה",
         "morph": "HVqi3ms",
@@ -186,7 +256,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← them",
+        "gloss": "them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",
@@ -218,7 +288,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "he will become",
+        "gloss": "will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -234,7 +304,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "for them",
+        "gloss": "to them",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3fp",
@@ -250,7 +320,7 @@
           "existing": "r3h",
           "word": 0
         },
-        "gloss": "a shepherd",
+        "gloss": "the shepherd",
         "language": "he",
         "lemma": "רָעָה",
         "morph": "HR/Vqrmsa",

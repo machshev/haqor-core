@@ -1,6 +1,95 @@
 {
   "book": 14,
   "chapter": 38,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Thus",
+        "position": 0
+      },
+      {
+        "gloss": "says",
+        "position": 1
+      },
+      {
+        "gloss": "the Lord",
+        "position": 2
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 3
+      },
+      {
+        "gloss": "Are you",
+        "position": 4
+      },
+      {
+        "gloss": "he",
+        "position": 5
+      },
+      {
+        "gloss": "about whom",
+        "position": 6
+      },
+      {
+        "gloss": "I spoke",
+        "position": 7
+      },
+      {
+        "gloss": "in days",
+        "position": 8
+      },
+      {
+        "gloss": "former",
+        "position": 9
+      },
+      {
+        "gloss": "by the hand of",
+        "position": 10
+      },
+      {
+        "gloss": "my servants",
+        "position": 11
+      },
+      {
+        "gloss": "the prophets of",
+        "position": 12
+      },
+      {
+        "gloss": "Israel",
+        "position": 13
+      },
+      {
+        "gloss": "the ones prophesying",
+        "position": 14
+      },
+      {
+        "gloss": "in days",
+        "position": 15
+      },
+      {
+        "gloss": "those",
+        "position": 16
+      },
+      {
+        "gloss": "for years",
+        "position": 17
+      },
+      {
+        "gloss": "to bring",
+        "position": 18
+      },
+      {
+        "gloss": "you",
+        "position": 19
+      },
+      {
+        "gloss": "against them",
+        "position": 20
+      }
+    ],
+    "translation": "[Thus|0] [says|1] [the Lord|2] [Yahweh|3]: [Are you|4] [he|5] {[about|6]} [whom|6] [I spoke|7] [in|8] [former|9] [days|8] [by the hand of|10] [my servants|11] [the prophets of|12] [Israel|13], [the ones prophesying|14] [in|15] [those|16] [days|15] {[for|17]} [years|17], [to bring|18] [you|19] [against them|20]?"
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "kh",
           "word": 0
         },
-        "gloss": "thus",
+        "gloss": "Thus",
         "language": "he",
         "lemma": "כֹּה",
         "morph": "HD",
@@ -26,7 +115,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "he says",
+        "gloss": "says",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -74,7 +163,7 @@
           "existing": "2nt",
           "word": 0
         },
-        "gloss": "¿ are you",
+        "gloss": "Are you",
         "language": "he",
         "lemma": "אַתָּה",
         "morph": "HTi/Pp2ms",
@@ -106,7 +195,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "whom",
+        "gloss": "about whom",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -152,6 +241,7 @@
       "analysis": {
         "entry": {
           "existing": "qdm",
+          "sense": "former-ancient",
           "word": 4
         },
         "gloss": "former",
@@ -186,7 +276,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "servants my",
+        "gloss": "my servants",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmpc/Sp1cs",
@@ -234,7 +324,7 @@
           "existing": "nb2",
           "word": 1
         },
-        "gloss": "who prophesied",
+        "gloss": "the ones prophesying",
         "language": "he",
         "lemma": "נָבָא",
         "morph": "HTd/VNrmpa",
@@ -250,7 +340,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "in the days",
+        "gloss": "in days",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HRd/Ncmpa",
@@ -282,7 +372,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "years",
+        "gloss": "for years",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HNcfpa",
@@ -314,7 +404,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2ms",
@@ -330,7 +420,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on them",
+        "gloss": "against them",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp3mp",

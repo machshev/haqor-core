@@ -1,6 +1,99 @@
 {
   "book": 14,
   "chapter": 43,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And the ledge",
+        "position": 0
+      },
+      {
+        "gloss": "cubits and four more",
+        "position": 1
+      },
+      {
+        "gloss": "is ten",
+        "position": 2
+      },
+      {
+        "gloss": "long",
+        "position": 3
+      },
+      {
+        "gloss": "by cubits and four more",
+        "position": 4
+      },
+      {
+        "gloss": "ten",
+        "position": 5
+      },
+      {
+        "gloss": "wide",
+        "position": 6
+      },
+      {
+        "gloss": "on",
+        "position": 7
+      },
+      {
+        "gloss": "all four",
+        "position": 8
+      },
+      {
+        "gloss": "sides",
+        "position": 9
+      },
+      {
+        "gloss": "and the border",
+        "position": 10
+      },
+      {
+        "gloss": "around",
+        "position": 11
+      },
+      {
+        "gloss": "it",
+        "position": 12
+      },
+      {
+        "gloss": "is the half of",
+        "position": 13
+      },
+      {
+        "gloss": "the cubit",
+        "position": 14
+      },
+      {
+        "gloss": "and the gutter",
+        "position": 15
+      },
+      {
+        "gloss": "for it",
+        "position": 16
+      },
+      {
+        "gloss": "is a cubit",
+        "position": 17
+      },
+      {
+        "gloss": "around",
+        "position": 18
+      },
+      {
+        "gloss": "And its steps",
+        "position": 19
+      },
+      {
+        "gloss": "face",
+        "position": 20
+      },
+      {
+        "gloss": "east",
+        "position": 21
+      }
+    ],
+    "translation": "[And the ledge|0] [is ten|2] [cubits and four more|1] [long|3] [by|4] [ten|5] [cubits and four more|4] [wide|6] [on|7] [all four|8] [sides|9], [and the border|10] [around|11] [it|12] {[is|13]} [the half of|13] [the cubit|14], [and the gutter|15] [for it|16] {[is|17]} [a cubit|17] [around|18]. [And its steps|19] [face|20] [east|21].”"
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -8,9 +101,10 @@
       "analysis": {
         "entry": {
           "existing": "3zr",
+          "sense": "ledge-stage-of-the",
           "word": 3
         },
-        "gloss": "and the ledge",
+        "gloss": "And the ledge",
         "language": "he",
         "lemma": "עֲזָרָה",
         "morph": "HC/Td/Ncfsa",
@@ -26,7 +120,7 @@
           "existing": "rb3",
           "word": 0
         },
-        "gloss": "is four-",
+        "gloss": "cubits and four more",
         "language": "he",
         "lemma": "אַרְבַּע",
         "morph": "HAcfsa",
@@ -42,7 +136,7 @@
           "existing": "3cr",
           "word": 0
         },
-        "gloss": "teen cubits",
+        "gloss": "is ten",
         "language": "he",
         "lemma": "עָשָׂר",
         "morph": "HAcfsa",
@@ -58,7 +152,7 @@
           "existing": "2rk",
           "word": 0
         },
-        "gloss": "the length",
+        "gloss": "long",
         "language": "he",
         "lemma": "אֹרֶךְ",
         "morph": "HNcmsa",
@@ -74,7 +168,7 @@
           "existing": "rb3",
           "word": 0
         },
-        "gloss": "by four-",
+        "gloss": "by cubits and four more",
         "language": "he",
         "lemma": "אַרְבַּע",
         "morph": "HR/Acfsa",
@@ -90,7 +184,7 @@
           "existing": "3cr",
           "word": 0
         },
-        "gloss": "teen cubits",
+        "gloss": "ten",
         "language": "he",
         "lemma": "עָשָׂר",
         "morph": "HAcfsa",
@@ -106,7 +200,7 @@
           "existing": "r7b",
           "word": 0
         },
-        "gloss": "the breadth",
+        "gloss": "wide",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HNcmsa",
@@ -122,7 +216,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "on",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -138,7 +232,7 @@
           "existing": "rb3",
           "word": 0
         },
-        "gloss": "the four",
+        "gloss": "all four",
         "language": "he",
         "lemma": "אַרְבַּע",
         "morph": "HAcmsc",
@@ -152,9 +246,10 @@
       "analysis": {
         "entry": {
           "existing": "rb3",
+          "sense": "sides",
           "word": 4
         },
-        "gloss": "sides its",
+        "gloss": "sides",
         "language": "he",
         "lemma": "רֶבַע",
         "morph": "HNcmpc/Sp3fs",
@@ -168,6 +263,7 @@
       "analysis": {
         "entry": {
           "existing": "gbl",
+          "sense": "rim",
           "word": 0
         },
         "gloss": "and the border",
@@ -202,7 +298,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← it",
+        "gloss": "it",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3fs",
@@ -234,7 +330,7 @@
           "existing": "2mm",
           "word": 0
         },
-        "gloss": "cubit",
+        "gloss": "the cubit",
         "language": "he",
         "lemma": "אַמָּה",
         "morph": "HTd/Ncfsa",
@@ -266,7 +362,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "of it",
+        "gloss": "for it",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3fs",
@@ -298,7 +394,7 @@
           "existing": "sbb",
           "word": 0
         },
-        "gloss": "all around",
+        "gloss": "around",
         "language": "he",
         "lemma": "סָבִיב",
         "morph": "HNcbsa",
@@ -314,7 +410,7 @@
           "existing": "3lh",
           "word": 5
         },
-        "gloss": "and steps its",
+        "gloss": "And its steps",
         "language": "he",
         "lemma": "מַעֲלָה",
         "morph": "HC/Ncfpc/Sp3ms",
@@ -330,7 +426,7 @@
           "existing": "pnh",
           "word": 3
         },
-        "gloss": "to face",
+        "gloss": "face",
         "language": "he",
         "lemma": "פָּנָה",
         "morph": "HVqc",

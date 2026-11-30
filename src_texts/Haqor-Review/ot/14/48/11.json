@@ -1,6 +1,75 @@
 {
   "book": 14,
   "chapter": 48,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For the priests",
+        "position": 0
+      },
+      {
+        "gloss": "consecrated",
+        "position": 1
+      },
+      {
+        "gloss": "from the sons of",
+        "position": 2
+      },
+      {
+        "gloss": "Zadok",
+        "position": 3
+      },
+      {
+        "gloss": "who",
+        "position": 4
+      },
+      {
+        "gloss": "kept",
+        "position": 5
+      },
+      {
+        "gloss": "my charge",
+        "position": 6
+      },
+      {
+        "gloss": "who",
+        "position": 7
+      },
+      {
+        "gloss": "did not",
+        "position": 8
+      },
+      {
+        "gloss": "go astray",
+        "position": 9
+      },
+      {
+        "gloss": "in the going astray of",
+        "position": 10
+      },
+      {
+        "gloss": "the sons of",
+        "position": 11
+      },
+      {
+        "gloss": "Israel",
+        "position": 12
+      },
+      {
+        "gloss": "just as",
+        "position": 13
+      },
+      {
+        "gloss": "went astray",
+        "position": 14
+      },
+      {
+        "gloss": "the Levites",
+        "position": 15
+      }
+    ],
+    "translation": "[For the|0] [consecrated|1] [priests|0] [from the sons of|2] [Zadok|3], [who|4] [kept|5] [my charge|6], [who|7] [did not|8] [go astray|9] [in the going astray of|10] [the sons of|11] [Israel|12], [just as|13] [the Levites|15] [went astray|14]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "khn",
           "word": 0
         },
-        "gloss": "to the priests",
+        "gloss": "For the priests",
         "language": "he",
         "lemma": "כֹּהֵן",
         "morph": "HRd/Ncmpa",
@@ -24,9 +93,10 @@
       "analysis": {
         "entry": {
           "existing": "qdx",
+          "sense": "be-consecrated",
           "word": 1
         },
-        "gloss": "the consecrated one",
+        "gloss": "consecrated",
         "language": "he",
         "lemma": "קָדַשׁ",
         "morph": "HTd/VPsmsa",
@@ -90,7 +160,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "they kept",
+        "gloss": "kept",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HVqp3cp",
@@ -106,7 +176,7 @@
           "existing": "xmr",
           "word": 1
         },
-        "gloss": "charge my",
+        "gloss": "my charge",
         "language": "he",
         "lemma": "מִשְׁמֶרֶת",
         "morph": "HNcfsc/Sp1cs",
@@ -138,7 +208,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "did not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -154,7 +224,7 @@
           "existing": "t3h",
           "word": 0
         },
-        "gloss": "they went astray",
+        "gloss": "go astray",
         "language": "he",
         "lemma": "תָּעָה",
         "morph": "HVqp3cp",
@@ -170,7 +240,7 @@
           "existing": "t3h",
           "word": 0
         },
-        "gloss": "when went astray",
+        "gloss": "in the going astray of",
         "language": "he",
         "lemma": "תָּעָה",
         "morph": "HR/Vqc",
@@ -186,7 +256,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -234,7 +304,7 @@
           "existing": "t3h",
           "word": 0
         },
-        "gloss": "they went astray",
+        "gloss": "went astray",
         "language": "he",
         "lemma": "תָּעָה",
         "morph": "HVqp3cp",

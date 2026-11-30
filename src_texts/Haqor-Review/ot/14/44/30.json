@@ -1,6 +1,87 @@
 {
   "book": 14,
   "chapter": 44,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And the first of",
+        "position": 0
+      },
+      {
+        "gloss": "all of",
+        "position": 1
+      },
+      {
+        "gloss": "the firstfruits of",
+        "position": 2
+      },
+      {
+        "gloss": "everything",
+        "position": 3
+      },
+      {
+        "gloss": "and every",
+        "position": 4
+      },
+      {
+        "gloss": "contribution of",
+        "position": 5
+      },
+      {
+        "gloss": "everything",
+        "position": 6
+      },
+      {
+        "gloss": "from all of",
+        "position": 7
+      },
+      {
+        "gloss": "your contributions",
+        "position": 8
+      },
+      {
+        "gloss": "for the priests",
+        "position": 9
+      },
+      {
+        "gloss": "shall be",
+        "position": 10
+      },
+      {
+        "gloss": "And the first of",
+        "position": 11
+      },
+      {
+        "gloss": "your dough",
+        "position": 12
+      },
+      {
+        "gloss": "you shall give",
+        "position": 13
+      },
+      {
+        "gloss": "to the priest",
+        "position": 14
+      },
+      {
+        "gloss": "to make rest",
+        "position": 15
+      },
+      {
+        "gloss": "a blessing",
+        "position": 16
+      },
+      {
+        "gloss": "on",
+        "position": 17
+      },
+      {
+        "gloss": "your house",
+        "position": 18
+      }
+    ],
+    "translation": "[And the first of|0] [all of|1] [the firstfruits of|2] [everything|3] [and every|4] [contribution of|5] [everything|6], [from all of|7] [your contributions|8], [shall be|10] [for the priests|9]. [And|11] [you shall give|13] [the first of|11] [your dough|12] [to the priest|14], [to make|15] [a blessing|16] [rest|15] [on|17] [your house|18]."
+  },
   "source": "ot",
   "verse": 30,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "r2x",
           "word": 2
         },
-        "gloss": "and the best of",
+        "gloss": "And the first of",
         "language": "he",
         "lemma": "רֵאשִׁית",
         "morph": "HC/Ncfsc",
@@ -26,7 +107,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -40,9 +121,10 @@
       "analysis": {
         "entry": {
           "existing": "bkr",
+          "sense": "first-ripe",
           "word": 1
         },
-        "gloss": "the first-fruits of",
+        "gloss": "the firstfruits of",
         "language": "he",
         "lemma": "בִּכּוּרִים",
         "morph": "HNcbpc",
@@ -122,7 +204,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "from all",
+        "gloss": "from all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -138,7 +220,7 @@
           "existing": "rwm",
           "word": 1
         },
-        "gloss": "contributions your",
+        "gloss": "your contributions",
         "language": "he",
         "lemma": "תְּרוּמָה",
         "morph": "HNcfpc/Sp2mp",
@@ -154,7 +236,7 @@
           "existing": "khn",
           "word": 0
         },
-        "gloss": "to the priests",
+        "gloss": "for the priests",
         "language": "he",
         "lemma": "כֹּהֵן",
         "morph": "HRd/Ncmpa",
@@ -170,7 +252,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will belong",
+        "gloss": "shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -186,7 +268,7 @@
           "existing": "r2x",
           "word": 2
         },
-        "gloss": "and the best of",
+        "gloss": "And the first of",
         "language": "he",
         "lemma": "רֵאשִׁית",
         "morph": "HC/Ncfsc",
@@ -202,7 +284,7 @@
           "existing": "3rs",
           "word": 0
         },
-        "gloss": "dough your",
+        "gloss": "your dough",
         "language": "he",
         "lemma": "עֲרִיסָה",
         "morph": "HNcfpc/Sp2mp",
@@ -218,7 +300,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "you will give",
+        "gloss": "you shall give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqi2mp",
@@ -248,9 +330,10 @@
       "analysis": {
         "entry": {
           "existing": "nw7",
+          "sense": "make-rest-upon",
           "word": 0
         },
-        "gloss": "to cause to rest",
+        "gloss": "to make rest",
         "language": "he",
         "lemma": "נוּחַ",
         "morph": "HR/Vhc",
@@ -266,7 +349,7 @@
           "existing": "brk",
           "word": 1
         },
-        "gloss": "blessing",
+        "gloss": "a blessing",
         "language": "he",
         "lemma": "בְּרָכָה",
         "morph": "HNcfsa",
@@ -282,7 +365,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "on",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -298,7 +381,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "house your",
+        "gloss": "your house",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc/Sp2ms",

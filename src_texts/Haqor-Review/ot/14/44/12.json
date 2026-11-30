@@ -1,6 +1,95 @@
 {
   "book": 14,
   "chapter": 44,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Given the fact",
+        "position": 0
+      },
+      {
+        "gloss": "that",
+        "position": 1
+      },
+      {
+        "gloss": "they served",
+        "position": 2
+      },
+      {
+        "gloss": "them",
+        "position": 3
+      },
+      {
+        "gloss": "to the face of",
+        "position": 4
+      },
+      {
+        "gloss": "their idols",
+        "position": 5
+      },
+      {
+        "gloss": "and they were",
+        "position": 6
+      },
+      {
+        "gloss": "for the house of",
+        "position": 7
+      },
+      {
+        "gloss": "Israel",
+        "position": 8
+      },
+      {
+        "gloss": "for an obstacle of",
+        "position": 9
+      },
+      {
+        "gloss": "iniquity",
+        "position": 10
+      },
+      {
+        "gloss": "for",
+        "position": 11
+      },
+      {
+        "gloss": "that reason",
+        "position": 12
+      },
+      {
+        "gloss": "I have lifted up",
+        "position": 13
+      },
+      {
+        "gloss": "my hand",
+        "position": 14
+      },
+      {
+        "gloss": "against them",
+        "position": 15
+      },
+      {
+        "gloss": "the declaration of",
+        "position": 16
+      },
+      {
+        "gloss": "the Lord",
+        "position": 17
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 18
+      },
+      {
+        "gloss": "and they shall bear",
+        "position": 19
+      },
+      {
+        "gloss": "their iniquity",
+        "position": 20
+      }
+    ],
+    "translation": "[Given the fact|0] [that|1] [they served|2] [them|3] [to the face of|4] [their idols|5], [and they were|6] [for the house of|7] [Israel|8] [for an obstacle of|9] [iniquity|10], [for|11] [that reason|12] [I have lifted up|13] [my hand|14] [against them|15]”—[the declaration of|16] [the Lord|17] [Yahweh|18]—“[and they shall bear|19] [their iniquity|20]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "3nh",
           "word": 3
         },
-        "gloss": "because",
+        "gloss": "Given the fact",
         "language": "he",
         "lemma": "יַעַן",
         "morph": "HC",
@@ -40,6 +129,7 @@
       "analysis": {
         "entry": {
           "existing": "xrt",
+          "sense": "serve-idols",
           "word": 0
         },
         "gloss": "they served",
@@ -58,7 +148,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← them",
+        "gloss": "them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",
@@ -74,7 +164,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "before",
+        "gloss": "to the face of",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc",
@@ -90,7 +180,7 @@
           "existing": "gll",
           "word": 0
         },
-        "gloss": "idols their",
+        "gloss": "their idols",
         "language": "he",
         "lemma": "גִּלּוּל",
         "morph": "HNcmpc/Sp3mp",
@@ -106,7 +196,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and they became",
+        "gloss": "and they were",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqq3cp",
@@ -154,7 +244,7 @@
           "existing": "kxl",
           "word": 1
         },
-        "gloss": "a stumbling block of",
+        "gloss": "for an obstacle of",
         "language": "he",
         "lemma": "מִכְשׁוֹל",
         "morph": "HR/Ncmsc",
@@ -186,7 +276,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "there-",
+        "gloss": "for",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -202,7 +292,7 @@
           "existing": "kwn",
           "word": 0
         },
-        "gloss": "-fore",
+        "gloss": "that reason",
         "language": "he",
         "lemma": "כֵּן",
         "morph": "HTm",
@@ -218,7 +308,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "I lift up",
+        "gloss": "I have lifted up",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HVqp1cs",
@@ -234,7 +324,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand my",
+        "gloss": "my hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp1cs",
@@ -250,7 +340,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on them",
+        "gloss": "against them",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp3mp",
@@ -266,7 +356,7 @@
           "existing": "n2m",
           "word": 0
         },
-        "gloss": "the utterance of",
+        "gloss": "the declaration of",
         "language": "he",
         "lemma": "נְאֻם",
         "morph": "HNcmsc",
@@ -314,7 +404,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "and they will bear",
+        "gloss": "and they shall bear",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HC/Vqq3cp",
@@ -330,7 +420,7 @@
           "existing": "3wh",
           "word": 0
         },
-        "gloss": "iniquity their",
+        "gloss": "their iniquity",
         "language": "he",
         "lemma": "עָוֺן",
         "morph": "HNcbsc/Sp3mp",

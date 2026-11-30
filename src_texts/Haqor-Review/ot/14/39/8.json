@@ -1,6 +1,51 @@
 {
   "book": 14,
   "chapter": 39,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Behold",
+        "position": 0
+      },
+      {
+        "gloss": "it is coming",
+        "position": 1
+      },
+      {
+        "gloss": "and it will be done",
+        "position": 2
+      },
+      {
+        "gloss": "the declaration of",
+        "position": 3
+      },
+      {
+        "gloss": "the Lord",
+        "position": 4
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 5
+      },
+      {
+        "gloss": "It is",
+        "position": 6
+      },
+      {
+        "gloss": "the day",
+        "position": 7
+      },
+      {
+        "gloss": "which",
+        "position": 8
+      },
+      {
+        "gloss": "I have promised",
+        "position": 9
+      }
+    ],
+    "translation": "[Behold|0], [it is coming|1] [and it will be done|2]—[the declaration of|3] [the Lord|4] [Yahweh|5]. [It is|6] [the day|7] [which|8] [I have promised|9]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "there!",
+        "gloss": "Behold",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HTm",
@@ -40,9 +85,10 @@
       "analysis": {
         "entry": {
           "existing": "hyh",
+          "sense": "be-done-fulfilled",
           "word": 0
         },
-        "gloss": "and it will occur",
+        "gloss": "and it will be done",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/VNq3fs",
@@ -58,7 +104,7 @@
           "existing": "n2m",
           "word": 0
         },
-        "gloss": "the utterance of",
+        "gloss": "the declaration of",
         "language": "he",
         "lemma": "נְאֻם",
         "morph": "HNcmsc",
@@ -106,7 +152,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "it",
+        "gloss": "It is",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -122,7 +168,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "is the day",
+        "gloss": "the day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmsa",
@@ -154,7 +200,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "I have spoken",
+        "gloss": "I have promised",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpp1cs",

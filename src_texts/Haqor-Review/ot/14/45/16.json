@@ -1,6 +1,47 @@
 {
   "book": 14,
   "chapter": 45,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "All of",
+        "position": 0
+      },
+      {
+        "gloss": "the people of",
+        "position": 1
+      },
+      {
+        "gloss": "the land",
+        "position": 2
+      },
+      {
+        "gloss": "shall be",
+        "position": 3
+      },
+      {
+        "gloss": "for",
+        "position": 4
+      },
+      {
+        "gloss": "contribution",
+        "position": 5
+      },
+      {
+        "gloss": "this",
+        "position": 6
+      },
+      {
+        "gloss": "for the prince",
+        "position": 7
+      },
+      {
+        "gloss": "in Israel",
+        "position": 8
+      }
+    ],
+    "translation": "[All of|0] [the people of|1] [the land|2] [shall be|3] [for|4] [this|6] [contribution|5] [for the prince|7] [in Israel|8]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "All of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -58,7 +99,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "they will be",
+        "gloss": "shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3mp",
@@ -74,7 +115,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "for",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -90,7 +131,7 @@
           "existing": "rwm",
           "word": 1
         },
-        "gloss": "the contribution",
+        "gloss": "contribution",
         "language": "he",
         "lemma": "תְּרוּמָה",
         "morph": "HTd/Ncfsa",
@@ -120,6 +161,7 @@
       "analysis": {
         "entry": {
           "existing": "nc2",
+          "sense": "prince-david",
           "word": 1
         },
         "gloss": "for the prince",

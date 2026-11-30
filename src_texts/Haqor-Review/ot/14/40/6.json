@@ -1,6 +1,99 @@
 {
   "book": 14,
   "chapter": 40,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he went",
+        "position": 0
+      },
+      {
+        "gloss": "to",
+        "position": 1
+      },
+      {
+        "gloss": "a gate",
+        "position": 2
+      },
+      {
+        "gloss": "whose",
+        "position": 3
+      },
+      {
+        "gloss": "face",
+        "position": 4
+      },
+      {
+        "gloss": "was the way",
+        "position": 5
+      },
+      {
+        "gloss": "to the east",
+        "position": 6
+      },
+      {
+        "gloss": "and he went up",
+        "position": 7
+      },
+      {
+        "gloss": "its steps",
+        "position": 8
+      },
+      {
+        "gloss": "And he measured",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "the sill of",
+        "position": 11
+      },
+      {
+        "gloss": "the gate",
+        "position": 12
+      },
+      {
+        "gloss": "reed",
+        "position": 13
+      },
+      {
+        "gloss": "one",
+        "position": 14
+      },
+      {
+        "gloss": "in width",
+        "position": 15
+      },
+      {
+        "gloss": "and",
+        "position": 16
+      },
+      {
+        "gloss": "sill",
+        "position": 17
+      },
+      {
+        "gloss": "one",
+        "position": 18
+      },
+      {
+        "gloss": "reed",
+        "position": 19
+      },
+      {
+        "gloss": "one",
+        "position": 20
+      },
+      {
+        "gloss": "in width",
+        "position": 21
+      }
+    ],
+    "translation": "[And he went|0] [to|1] [a gate|2] [whose|3] [face|4] {[was|5]} [the way|5] [to the east|6], [and he went up|7] [its steps|8]. [And he measured|9] {([object|10])} [the sill of|11] [the gate|12], [one|14] [reed|13] {[in|15]} [width|15], [and|16] [one|18] [sill|17], [one|20] [reed|19] {[in|21]} [width|21]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he went",
+        "gloss": "And he went",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqw3ms",
@@ -42,7 +135,7 @@
           "existing": "x3r",
           "word": 0
         },
-        "gloss": "the gate",
+        "gloss": "a gate",
         "language": "he",
         "lemma": "שַׁעַר",
         "morph": "HNcmsa",
@@ -58,7 +151,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "whose",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -74,7 +167,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "face its",
+        "gloss": "face",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HNcbpc/Sp3ms",
@@ -90,7 +183,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "was the direction",
+        "gloss": "was the way",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HNcbsc",
@@ -104,9 +197,10 @@
       "analysis": {
         "entry": {
           "existing": "qdm",
+          "sense": "qadim-east",
           "word": 1
         },
-        "gloss": "the east towards",
+        "gloss": "to the east",
         "language": "he",
         "lemma": "קָדִים",
         "morph": "HTd/Ncmsa/Sd",
@@ -138,7 +232,7 @@
           "existing": "3lh",
           "word": 5
         },
-        "gloss": "on steps its",
+        "gloss": "its steps",
         "language": "he",
         "lemma": "מַעֲלָה",
         "morph": "HR/Ncfpc/Sp3ms",
@@ -154,7 +248,7 @@
           "existing": "mdd",
           "word": 1
         },
-        "gloss": "and he measured",
+        "gloss": "And he measured",
         "language": "he",
         "lemma": "מָדַד",
         "morph": "HC/Vqw3ms",
@@ -170,7 +264,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -186,7 +280,7 @@
           "existing": "spp",
           "word": 1
         },
-        "gloss": "the threshold of",
+        "gloss": "the sill of",
         "language": "he",
         "lemma": "סַף",
         "morph": "HNcmsc",
@@ -218,7 +312,7 @@
           "existing": "qnh",
           "word": 2
         },
-        "gloss": "a reed",
+        "gloss": "reed",
         "language": "he",
         "lemma": "קָנֶה",
         "morph": "HNcmsa",
@@ -250,7 +344,7 @@
           "existing": "r7b",
           "word": 0
         },
-        "gloss": "breadth",
+        "gloss": "in width",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HNcmsa",
@@ -266,7 +360,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -282,7 +376,7 @@
           "existing": "spp",
           "word": 1
         },
-        "gloss": "the threshold",
+        "gloss": "sill",
         "language": "he",
         "lemma": "סַף",
         "morph": "HNcmsa",
@@ -314,7 +408,7 @@
           "existing": "qnh",
           "word": 2
         },
-        "gloss": "a reed",
+        "gloss": "reed",
         "language": "he",
         "lemma": "קָנֶה",
         "morph": "HNcmsa",
@@ -346,7 +440,7 @@
           "existing": "r7b",
           "word": 0
         },
-        "gloss": "breadth",
+        "gloss": "in width",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HNcmsa",

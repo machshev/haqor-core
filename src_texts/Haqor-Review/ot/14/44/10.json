@@ -1,6 +1,71 @@
 {
   "book": 14,
   "chapter": 44,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But",
+        "position": 0
+      },
+      {
+        "gloss": "as for",
+        "position": 1
+      },
+      {
+        "gloss": "the Levites",
+        "position": 2
+      },
+      {
+        "gloss": "who",
+        "position": 3
+      },
+      {
+        "gloss": "went far away",
+        "position": 4
+      },
+      {
+        "gloss": "from me",
+        "position": 5
+      },
+      {
+        "gloss": "in the going astray of",
+        "position": 6
+      },
+      {
+        "gloss": "Israel",
+        "position": 7
+      },
+      {
+        "gloss": "who",
+        "position": 8
+      },
+      {
+        "gloss": "went astray",
+        "position": 9
+      },
+      {
+        "gloss": "from me",
+        "position": 10
+      },
+      {
+        "gloss": "after",
+        "position": 11
+      },
+      {
+        "gloss": "their idols",
+        "position": 12
+      },
+      {
+        "gloss": "they shall bear",
+        "position": 13
+      },
+      {
+        "gloss": "their iniquity",
+        "position": 14
+      }
+    ],
+    "translation": "[But|0] [as for|1] [the Levites|2], [who|3] [went far away|4] [from me|5] [in the going astray of|6] [Israel|7], [who|8] [went astray|9] [from me|10] [after|11] [their idols|12], [they shall bear|13] [their iniquity|14]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "But",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +91,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "except",
+        "gloss": "as for",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -72,9 +137,10 @@
       "analysis": {
         "entry": {
           "existing": "r7q",
+          "sense": "qal-turn-away",
           "word": 1
         },
-        "gloss": "they became distant",
+        "gloss": "went far away",
         "language": "he",
         "lemma": "רָחַק",
         "morph": "HVqp3cp",
@@ -90,7 +156,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "from with me",
+        "gloss": "from me",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/R/Sp1cs",
@@ -106,7 +172,7 @@
           "existing": "t3h",
           "word": 0
         },
-        "gloss": "when went astray",
+        "gloss": "in the going astray of",
         "language": "he",
         "lemma": "תָּעָה",
         "morph": "HR/Vqc",
@@ -154,7 +220,7 @@
           "existing": "t3h",
           "word": 0
         },
-        "gloss": "they went astray",
+        "gloss": "went astray",
         "language": "he",
         "lemma": "תָּעָה",
         "morph": "HVqp3cp",
@@ -170,7 +236,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "from with me",
+        "gloss": "from me",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/R/Sp1cs",
@@ -202,7 +268,7 @@
           "existing": "gll",
           "word": 0
         },
-        "gloss": "idols their",
+        "gloss": "their idols",
         "language": "he",
         "lemma": "גִּלּוּל",
         "morph": "HNcmpc/Sp3mp",
@@ -218,7 +284,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "and they will bear",
+        "gloss": "they shall bear",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HC/Vqq3cp",
@@ -234,7 +300,7 @@
           "existing": "3wh",
           "word": 0
         },
-        "gloss": "iniquity their",
+        "gloss": "their iniquity",
         "language": "he",
         "lemma": "עָוֺן",
         "morph": "HNcbsc/Sp3mp",

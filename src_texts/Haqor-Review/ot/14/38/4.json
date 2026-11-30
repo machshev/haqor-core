@@ -1,6 +1,95 @@
 {
   "book": 14,
   "chapter": 38,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I will turn you back",
+        "position": 0
+      },
+      {
+        "gloss": "and put",
+        "position": 1
+      },
+      {
+        "gloss": "hooks",
+        "position": 2
+      },
+      {
+        "gloss": "in your jaws",
+        "position": 3
+      },
+      {
+        "gloss": "and I will bring out",
+        "position": 4
+      },
+      {
+        "gloss": "you",
+        "position": 5
+      },
+      {
+        "gloss": "and",
+        "position": 6
+      },
+      {
+        "gloss": "all",
+        "position": 7
+      },
+      {
+        "gloss": "your army",
+        "position": 8
+      },
+      {
+        "gloss": "horses",
+        "position": 9
+      },
+      {
+        "gloss": "and horsemen",
+        "position": 10
+      },
+      {
+        "gloss": "clothed in",
+        "position": 11
+      },
+      {
+        "gloss": "perfection",
+        "position": 12
+      },
+      {
+        "gloss": "all of them",
+        "position": 13
+      },
+      {
+        "gloss": "a assembly",
+        "position": 14
+      },
+      {
+        "gloss": "large",
+        "position": 15
+      },
+      {
+        "gloss": "with body shield",
+        "position": 16
+      },
+      {
+        "gloss": "and arm shield",
+        "position": 17
+      },
+      {
+        "gloss": "wielding",
+        "position": 18
+      },
+      {
+        "gloss": "swords",
+        "position": 19
+      },
+      {
+        "gloss": "all of them",
+        "position": 20
+      }
+    ],
+    "translation": "[And I will turn you back|0] [and put|1] [hooks|2] [in your jaws|3], [and I will bring|4] [you|5] [out|4] [and|6] [all|7] [your army|8], [horses|9] [and horsemen|10], [all of them|13] [clothed in|11] [perfection|12], [a|14] [large|15] [assembly|14] {[with|16]} [body shield|16] [and arm shield|17], [all of them|20] [wielding|18] [swords|19]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -8,9 +97,10 @@
       "analysis": {
         "entry": {
           "existing": "xwb",
+          "sense": "polel-turn-about",
           "word": 0
         },
-        "gloss": "and I will turn around you",
+        "gloss": "And I will turn you back",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HC/Voq1cs/Sp2ms",
@@ -26,7 +116,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and I will put",
+        "gloss": "and put",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqq1cs",
@@ -58,7 +148,7 @@
           "existing": "l7h",
           "word": 0
         },
-        "gloss": "in jaws your",
+        "gloss": "in your jaws",
         "language": "he",
         "lemma": "לְחִי",
         "morph": "HR/Ncbdc/Sp2ms",
@@ -90,7 +180,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2ms",
@@ -106,7 +196,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -138,7 +228,7 @@
           "existing": "7wl",
           "word": 0
         },
-        "gloss": "army your",
+        "gloss": "your army",
         "language": "he",
         "lemma": "חַיִל",
         "morph": "HNcmsc/Sp2ms",
@@ -184,9 +274,10 @@
       "analysis": {
         "entry": {
           "existing": "lbx",
+          "sense": "clothed-in",
           "word": 0
         },
-        "gloss": "clothed of",
+        "gloss": "clothed in",
         "language": "he",
         "lemma": "לָבֵשׁ",
         "morph": "HAampc",
@@ -200,6 +291,7 @@
       "analysis": {
         "entry": {
           "existing": "kll",
+          "sense": "full-array-splendid-attire",
           "word": 4
         },
         "gloss": "perfection",
@@ -232,9 +324,10 @@
       "analysis": {
         "entry": {
           "existing": "qhl",
+          "sense": "company-host",
           "word": 0
         },
-        "gloss": "a company",
+        "gloss": "a assembly",
         "language": "he",
         "lemma": "קָהָל",
         "morph": "HNcmsa",
@@ -250,7 +343,7 @@
           "existing": "rbb",
           "word": 0
         },
-        "gloss": "great",
+        "gloss": "large",
         "language": "he",
         "lemma": "רַב",
         "morph": "HAamsa",
@@ -266,7 +359,7 @@
           "existing": "9nn",
           "word": 0
         },
-        "gloss": "body shield",
+        "gloss": "with body shield",
         "language": "he",
         "lemma": "צִנָּה",
         "morph": "HNcfsa",
@@ -282,7 +375,7 @@
           "existing": "gnn",
           "word": 1
         },
-        "gloss": "and shield",
+        "gloss": "and arm shield",
         "language": "he",
         "lemma": "מָגֵן",
         "morph": "HC/Ncbsa",
@@ -298,7 +391,7 @@
           "existing": "tpc",
           "word": 0
         },
-        "gloss": "wielders of",
+        "gloss": "wielding",
         "language": "he",
         "lemma": "תָּפַשׂ",
         "morph": "HVqrmpc",

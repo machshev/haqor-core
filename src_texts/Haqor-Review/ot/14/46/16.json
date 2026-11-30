@@ -1,6 +1,79 @@
 {
   "book": 14,
   "chapter": 46,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Thus",
+        "position": 0
+      },
+      {
+        "gloss": "says",
+        "position": 1
+      },
+      {
+        "gloss": "the Lord",
+        "position": 2
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 3
+      },
+      {
+        "gloss": "When",
+        "position": 4
+      },
+      {
+        "gloss": "gives",
+        "position": 5
+      },
+      {
+        "gloss": "the prince",
+        "position": 6
+      },
+      {
+        "gloss": "a gift",
+        "position": 7
+      },
+      {
+        "gloss": "to a man",
+        "position": 8
+      },
+      {
+        "gloss": "from his sons",
+        "position": 9
+      },
+      {
+        "gloss": "his inheritance",
+        "position": 10
+      },
+      {
+        "gloss": "it is",
+        "position": 11
+      },
+      {
+        "gloss": "for his sons",
+        "position": 12
+      },
+      {
+        "gloss": "It shall be",
+        "position": 13
+      },
+      {
+        "gloss": "their possession",
+        "position": 14
+      },
+      {
+        "gloss": "it is",
+        "position": 15
+      },
+      {
+        "gloss": "by inheritance",
+        "position": 16
+      }
+    ],
+    "translation": "[Thus|0] [says|1] [the Lord|2] [Yahweh|3]: “[When|4] [the prince|6] [gives|5] [a gift|7] [to a man|8] [from his sons|9], [it|11] {[is|11]} [his inheritance|10]. [It shall be|13] [for his sons|12]; [it is|15] [their possession|14] [by inheritance|16]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "kh",
           "word": 0
         },
-        "gloss": "thus",
+        "gloss": "Thus",
         "language": "he",
         "lemma": "כֹּה",
         "morph": "HD",
@@ -26,7 +99,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "he says",
+        "gloss": "says",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -74,7 +147,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "When",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -88,9 +161,10 @@
       "analysis": {
         "entry": {
           "existing": "ntn",
+          "sense": "give-land",
           "word": 0
         },
-        "gloss": "he will give",
+        "gloss": "gives",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqi3ms",
@@ -104,6 +178,7 @@
       "analysis": {
         "entry": {
           "existing": "nc2",
+          "sense": "prince-david",
           "word": 1
         },
         "gloss": "the prince",
@@ -120,6 +195,7 @@
       "analysis": {
         "entry": {
           "existing": "ntn",
+          "sense": "gift-present",
           "word": 1
         },
         "gloss": "a gift",
@@ -138,7 +214,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "to anyone",
+        "gloss": "to a man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HR/Ncmsa",
@@ -154,7 +230,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "from sons his",
+        "gloss": "from his sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HR/Ncmpc/Sp3ms",
@@ -170,7 +246,7 @@
           "existing": "n7l",
           "word": 0
         },
-        "gloss": "will be inheritance his",
+        "gloss": "his inheritance",
         "language": "he",
         "lemma": "נַחֲלָה",
         "morph": "HNcfsc/Sp3ms",
@@ -186,7 +262,7 @@
           "existing": "hw2",
           "word": 1
         },
-        "gloss": "it",
+        "gloss": "it is",
         "language": "he",
         "lemma": "הִיא",
         "morph": "HPp3fs",
@@ -202,7 +278,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "to sons his",
+        "gloss": "for his sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HR/Ncmpc/Sp3ms",
@@ -218,7 +294,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will belong",
+        "gloss": "It shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3fs",
@@ -232,9 +308,10 @@
       "analysis": {
         "entry": {
           "existing": "27z",
+          "sense": "ezekiel-allotment",
           "word": 1
         },
-        "gloss": "will be possession their",
+        "gloss": "their possession",
         "language": "he",
         "lemma": "אֲחֻזָּה",
         "morph": "HNcfsc/Sp3mp",
@@ -250,7 +327,7 @@
           "existing": "hw2",
           "word": 1
         },
-        "gloss": "it",
+        "gloss": "it is",
         "language": "he",
         "lemma": "הִיא",
         "morph": "HPp3fs",
@@ -266,7 +343,7 @@
           "existing": "n7l",
           "word": 0
         },
-        "gloss": "an inheritance",
+        "gloss": "by inheritance",
         "language": "he",
         "lemma": "נַחֲלָה",
         "morph": "HR/Ncfsa",

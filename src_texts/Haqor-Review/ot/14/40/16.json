@@ -1,6 +1,87 @@
 {
   "book": 14,
   "chapter": 40,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And windows",
+        "position": 0
+      },
+      {
+        "gloss": "recessed",
+        "position": 1
+      },
+      {
+        "gloss": "were to",
+        "position": 2
+      },
+      {
+        "gloss": "the recesses",
+        "position": 3
+      },
+      {
+        "gloss": "and to",
+        "position": 4
+      },
+      {
+        "gloss": "their jambs",
+        "position": 5
+      },
+      {
+        "gloss": "to the inside",
+        "position": 6
+      },
+      {
+        "gloss": "to the gate",
+        "position": 7
+      },
+      {
+        "gloss": "all",
+        "position": 8
+      },
+      {
+        "gloss": "around",
+        "position": 9
+      },
+      {
+        "gloss": "and thus",
+        "position": 10
+      },
+      {
+        "gloss": "for the porches",
+        "position": 11
+      },
+      {
+        "gloss": "And windows",
+        "position": 12
+      },
+      {
+        "gloss": "were all",
+        "position": 13
+      },
+      {
+        "gloss": "around",
+        "position": 14
+      },
+      {
+        "gloss": "to the inside",
+        "position": 15
+      },
+      {
+        "gloss": "and to",
+        "position": 16
+      },
+      {
+        "gloss": "each jamb",
+        "position": 17
+      },
+      {
+        "gloss": "were palm trees",
+        "position": 18
+      }
+    ],
+    "translation": "[And|0] [recessed|1] [windows|0] {[were|2]} [to|2] [the recesses|3] [and to|4] [their jambs|5], [to the inside|6] [to the gate|7] [all|8] [around|9], [and thus|10] [for the porches|11]. [And windows|12] {[were|13]} [all|13] [around|14] [to the inside|15], [and to|16] [each jamb|17] {[were|18]} [palm trees|18]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -8,9 +89,10 @@
       "analysis": {
         "entry": {
           "existing": "7ll",
+          "sense": "window",
           "word": 2
         },
-        "gloss": "and windows",
+        "gloss": "And windows",
         "language": "he",
         "lemma": "חַלּוֹן",
         "morph": "HC/Ncbpa",
@@ -24,9 +106,10 @@
       "analysis": {
         "entry": {
           "existing": "26m",
+          "sense": "close-an-opening",
           "word": 0
         },
-        "gloss": "closed",
+        "gloss": "recessed",
         "language": "he",
         "lemma": "אָטַם",
         "morph": "HVqsfpa",
@@ -58,7 +141,7 @@
           "existing": "t2",
           "word": 0
         },
-        "gloss": "the chambers",
+        "gloss": "the recesses",
         "language": "he",
         "lemma": "תָּא",
         "morph": "HTd/Ncmpa",
@@ -90,7 +173,7 @@
           "existing": "2wl",
           "word": 0
         },
-        "gloss": "pillars their",
+        "gloss": "their jambs",
         "language": "he",
         "lemma": "אַיִל",
         "morph": "HNcmpc/Sp3mp",
@@ -106,7 +189,7 @@
           "existing": "pnh",
           "word": 5
         },
-        "gloss": "to within",
+        "gloss": "to the inside",
         "language": "he",
         "lemma": "פְּנִימָה",
         "morph": "HR/D",
@@ -138,7 +221,7 @@
           "existing": "sbb",
           "word": 0
         },
-        "gloss": "all around",
+        "gloss": "all",
         "language": "he",
         "lemma": "סָבִיב",
         "morph": "HNcbsa",
@@ -154,7 +237,7 @@
           "existing": "sbb",
           "word": 0
         },
-        "gloss": "all around",
+        "gloss": "around",
         "language": "he",
         "lemma": "סָבִיב",
         "morph": "HNcbsa",
@@ -184,9 +267,10 @@
       "analysis": {
         "entry": {
           "existing": "2wl",
+          "sense": "porch-vestibule-of-a",
           "word": 8
         },
-        "gloss": "to the porches",
+        "gloss": "for the porches",
         "language": "he",
         "lemma": "אֵילָם",
         "morph": "HRd/Ncmpa",
@@ -200,9 +284,10 @@
       "analysis": {
         "entry": {
           "existing": "7ll",
+          "sense": "window",
           "word": 2
         },
-        "gloss": "and windows",
+        "gloss": "And windows",
         "language": "he",
         "lemma": "חַלּוֹן",
         "morph": "HC/Ncbpa",
@@ -218,7 +303,7 @@
           "existing": "sbb",
           "word": 0
         },
-        "gloss": "were all around",
+        "gloss": "were all",
         "language": "he",
         "lemma": "סָבִיב",
         "morph": "HNcbsa",
@@ -234,7 +319,7 @@
           "existing": "sbb",
           "word": 0
         },
-        "gloss": "all around",
+        "gloss": "around",
         "language": "he",
         "lemma": "סָבִיב",
         "morph": "HNcbsa",
@@ -250,7 +335,7 @@
           "existing": "pnh",
           "word": 5
         },
-        "gloss": "to within",
+        "gloss": "to the inside",
         "language": "he",
         "lemma": "פְּנִימָה",
         "morph": "HR/D",
@@ -266,7 +351,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "and were to",
+        "gloss": "and to",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HC/R",
@@ -282,7 +367,7 @@
           "existing": "2wl",
           "word": 0
         },
-        "gloss": "a pillar",
+        "gloss": "each jamb",
         "language": "he",
         "lemma": "אַיִל",
         "morph": "HNcmsa",
@@ -296,9 +381,10 @@
       "analysis": {
         "entry": {
           "existing": "tmr",
+          "sense": "palm-figure",
           "word": 1
         },
-        "gloss": "palm trees",
+        "gloss": "were palm trees",
         "language": "he",
         "lemma": "תִּמֹרָה",
         "morph": "HNcfpa",

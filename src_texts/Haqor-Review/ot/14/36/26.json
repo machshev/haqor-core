@@ -1,6 +1,79 @@
 {
   "book": 14,
   "chapter": 36,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I will give",
+        "position": 0
+      },
+      {
+        "gloss": "to you",
+        "position": 1
+      },
+      {
+        "gloss": "a heart",
+        "position": 2
+      },
+      {
+        "gloss": "new",
+        "position": 3
+      },
+      {
+        "gloss": "and a spirit",
+        "position": 4
+      },
+      {
+        "gloss": "new",
+        "position": 5
+      },
+      {
+        "gloss": "I will put",
+        "position": 6
+      },
+      {
+        "gloss": "within you",
+        "position": 7
+      },
+      {
+        "gloss": "And I will remove",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "the heart of",
+        "position": 10
+      },
+      {
+        "gloss": "stone",
+        "position": 11
+      },
+      {
+        "gloss": "from your flesh",
+        "position": 12
+      },
+      {
+        "gloss": "and I will give",
+        "position": 13
+      },
+      {
+        "gloss": "to you",
+        "position": 14
+      },
+      {
+        "gloss": "a heart of",
+        "position": 15
+      },
+      {
+        "gloss": "flesh",
+        "position": 16
+      }
+    ],
+    "translation": "[And I will give|0] [to you|1] [a|2] [new|3] [heart|2], [and a|4] [new|5] [spirit|4] [I will put|6] [within you|7]. [And I will remove|8] {([object|9])} [the heart of|10] [stone|11] [from your flesh|12], [and I will give|13] [to you|14] [a heart of|15] [flesh|16]."
+  },
   "source": "ot",
   "verse": 26,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and I will give",
+        "gloss": "And I will give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqq1cs",
@@ -72,6 +145,7 @@
       "analysis": {
         "entry": {
           "existing": "rw7",
+          "sense": "spirit-of-man",
           "word": 0
         },
         "gloss": "and a spirit",
@@ -120,9 +194,10 @@
       "analysis": {
         "entry": {
           "existing": "qrb",
+          "sense": "inner-self",
           "word": 1
         },
-        "gloss": "in inner being your",
+        "gloss": "within you",
         "language": "he",
         "lemma": "קֶרֶב",
         "morph": "HR/Ncmsc/Sp2mp",
@@ -136,9 +211,10 @@
       "analysis": {
         "entry": {
           "existing": "swr",
+          "sense": "take-away-sin",
           "word": 0
         },
-        "gloss": "and I will remove",
+        "gloss": "And I will remove",
         "language": "he",
         "lemma": "סוּר",
         "morph": "HC/Vhq1cs",
@@ -154,7 +230,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -184,6 +260,7 @@
       "analysis": {
         "entry": {
           "existing": "2bn",
+          "sense": "like-stone",
           "word": 0
         },
         "gloss": "stone",
@@ -202,7 +279,7 @@
           "existing": "bcr",
           "word": 0
         },
-        "gloss": "from flesh your",
+        "gloss": "from your flesh",
         "language": "he",
         "lemma": "בָּשָׂר",
         "morph": "HR/Ncmsc/Sp2mp",

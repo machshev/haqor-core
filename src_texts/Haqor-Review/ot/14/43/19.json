@@ -1,6 +1,83 @@
 {
   "book": 14,
   "chapter": 43,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you shall give",
+        "position": 0
+      },
+      {
+        "gloss": "to",
+        "position": 1
+      },
+      {
+        "gloss": "the priests",
+        "position": 2
+      },
+      {
+        "gloss": "the Levites",
+        "position": 3
+      },
+      {
+        "gloss": "who",
+        "position": 4
+      },
+      {
+        "gloss": "themselves",
+        "position": 5
+      },
+      {
+        "gloss": "are from the seed of",
+        "position": 6
+      },
+      {
+        "gloss": "Zadok",
+        "position": 7
+      },
+      {
+        "gloss": "the ones near",
+        "position": 8
+      },
+      {
+        "gloss": "to me",
+        "position": 9
+      },
+      {
+        "gloss": "the declaration of",
+        "position": 10
+      },
+      {
+        "gloss": "the Lord",
+        "position": 11
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 12
+      },
+      {
+        "gloss": "to minister to me",
+        "position": 13
+      },
+      {
+        "gloss": "a bull",
+        "position": 14
+      },
+      {
+        "gloss": "a son of",
+        "position": 15
+      },
+      {
+        "gloss": "cattle",
+        "position": 16
+      },
+      {
+        "gloss": "for a sin offering",
+        "position": 17
+      }
+    ],
+    "translation": "[And you shall give|0] [to|1] [the priests|2], [the Levites|3] [who|4] [themselves|5] {[are|6]} [from the seed of|6] [Zadok|7], [the ones near|8] [to me|9]’—[the declaration of|10] [the Lord|11] [Yahweh|12]—‘[to minister to me|13], [a bull|14], [a son of|15] [cattle|16], [for a sin offering|17]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and you will give",
+        "gloss": "And you shall give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqq2ms",
@@ -90,7 +167,7 @@
           "existing": "hw2",
           "word": 2
         },
-        "gloss": "they",
+        "gloss": "themselves",
         "language": "he",
         "lemma": "הֵם",
         "morph": "HPp3mp",
@@ -106,7 +183,7 @@
           "existing": "zr3",
           "word": 0
         },
-        "gloss": "are of the offspring of",
+        "gloss": "are from the seed of",
         "language": "he",
         "lemma": "זֶרַע",
         "morph": "HR/Ncmsc",
@@ -138,7 +215,7 @@
           "existing": "qrb",
           "word": 3
         },
-        "gloss": "near",
+        "gloss": "the ones near",
         "language": "he",
         "lemma": "קָרוֹב",
         "morph": "HTd/Aampa",
@@ -170,7 +247,7 @@
           "existing": "n2m",
           "word": 0
         },
-        "gloss": "the utterance of",
+        "gloss": "the declaration of",
         "language": "he",
         "lemma": "נְאֻם",
         "morph": "HNcmsc",
@@ -216,9 +293,10 @@
       "analysis": {
         "entry": {
           "existing": "xrt",
+          "sense": "minister-yahweh",
           "word": 0
         },
-        "gloss": "to serve me",
+        "gloss": "to minister to me",
         "language": "he",
         "lemma": "שָׁרַת",
         "morph": "HR/Vpc/Sp1cs",
@@ -234,7 +312,7 @@
           "existing": "prr",
           "word": 0
         },
-        "gloss": "a young bull",
+        "gloss": "a bull",
         "language": "he",
         "lemma": "פַּר",
         "morph": "HNcmsa",
@@ -250,7 +328,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "a young one of",
+        "gloss": "a son of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -282,7 +360,7 @@
           "existing": "762",
           "word": 0
         },
-        "gloss": "to a sin offering",
+        "gloss": "for a sin offering",
         "language": "he",
         "lemma": "חַטָּאת",
         "morph": "HR/Ncfsa",

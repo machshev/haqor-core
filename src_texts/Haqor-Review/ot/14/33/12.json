@@ -1,6 +1,123 @@
 {
   "book": 14,
   "chapter": 33,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you",
+        "position": 0
+      },
+      {
+        "gloss": "son of",
+        "position": 1
+      },
+      {
+        "gloss": "man",
+        "position": 2
+      },
+      {
+        "gloss": "say",
+        "position": 3
+      },
+      {
+        "gloss": "to",
+        "position": 4
+      },
+      {
+        "gloss": "the sons of",
+        "position": 5
+      },
+      {
+        "gloss": "your people",
+        "position": 6
+      },
+      {
+        "gloss": "The righteousness of",
+        "position": 7
+      },
+      {
+        "gloss": "the righteous",
+        "position": 8
+      },
+      {
+        "gloss": "not",
+        "position": 9
+      },
+      {
+        "gloss": "will deliver him",
+        "position": 10
+      },
+      {
+        "gloss": "in the day of",
+        "position": 11
+      },
+      {
+        "gloss": "his transgression",
+        "position": 12
+      },
+      {
+        "gloss": "and the wickedness of",
+        "position": 13
+      },
+      {
+        "gloss": "the wicked",
+        "position": 14
+      },
+      {
+        "gloss": "not",
+        "position": 15
+      },
+      {
+        "gloss": "he will stumble",
+        "position": 16
+      },
+      {
+        "gloss": "by it",
+        "position": 17
+      },
+      {
+        "gloss": "in the day of",
+        "position": 18
+      },
+      {
+        "gloss": "his turning back",
+        "position": 19
+      },
+      {
+        "gloss": "from his wickedness",
+        "position": 20
+      },
+      {
+        "gloss": "And a righteous one",
+        "position": 21
+      },
+      {
+        "gloss": "not",
+        "position": 22
+      },
+      {
+        "gloss": "will be able",
+        "position": 23
+      },
+      {
+        "gloss": "to live",
+        "position": 24
+      },
+      {
+        "gloss": "by it",
+        "position": 25
+      },
+      {
+        "gloss": "in the day of",
+        "position": 26
+      },
+      {
+        "gloss": "his sinning",
+        "position": 27
+      }
+    ],
+    "translation": "[And you|0], [son of|1] [man|2], [say|3] [to|4] [the sons of|5] [your people|6], ‘[The righteousness of|7] [the righteous|8] [will|10] [not|9] [deliver him|10] [in the day of|11] [his transgression|12], [and the wickedness of|13] [the wicked|14]—[he will|16] [not|15] [stumble|16] [by it|17] [in the day of|18] [his turning back|19] [from his wickedness|20]. [And a righteous one|21] [will|23] [not|22] [be able|23] [to live|24] [by it|25] [in the day of|26] [his sinning|27]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +127,7 @@
           "existing": "2nt",
           "word": 0
         },
-        "gloss": "and you",
+        "gloss": "And you",
         "language": "he",
         "lemma": "אַתָּה",
         "morph": "HC/Pp2ms",
@@ -26,7 +143,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "O son of",
+        "gloss": "son of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -42,7 +159,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "humankind",
+        "gloss": "man",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HNcmsa",
@@ -90,7 +207,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the children of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -106,7 +223,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people your",
+        "gloss": "your people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsc/Sp2ms",
@@ -120,9 +237,10 @@
       "analysis": {
         "entry": {
           "existing": "9dq",
+          "sense": "not-by-own-righteousness",
           "word": 1
         },
-        "gloss": "the righteousness of",
+        "gloss": "The righteousness of",
         "language": "he",
         "lemma": "צְדָקָה",
         "morph": "HNcfsc",
@@ -138,7 +256,7 @@
           "existing": "9dq",
           "word": 0
         },
-        "gloss": "the righteous person",
+        "gloss": "the righteous",
         "language": "he",
         "lemma": "צַדִּיק",
         "morph": "HTd/Aamsa",
@@ -170,7 +288,7 @@
           "existing": "n9l",
           "word": 0
         },
-        "gloss": "it will deliver him",
+        "gloss": "will deliver him",
         "language": "he",
         "lemma": "נָצַל",
         "morph": "HVhi3fs/Sp3ms",
@@ -186,7 +304,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "on the day of",
+        "gloss": "in the day of",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HR/Ncmsc",
@@ -202,7 +320,7 @@
           "existing": "px3",
           "word": 0
         },
-        "gloss": "transgression his",
+        "gloss": "his transgression",
         "language": "he",
         "lemma": "פֶּשַׁע",
         "morph": "HNcmsc/Sp3ms",
@@ -234,7 +352,7 @@
           "existing": "rx3",
           "word": 0
         },
-        "gloss": "the wicked person",
+        "gloss": "the wicked",
         "language": "he",
         "lemma": "רָשָׁע",
         "morph": "HTd/Aamsa",
@@ -282,7 +400,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "in it",
+        "gloss": "by it",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3fs",
@@ -298,7 +416,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "on the day",
+        "gloss": "in the day of",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HR/Ncmsc",
@@ -314,7 +432,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "turns back he",
+        "gloss": "his turning back",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HVqc/Sp3ms",
@@ -330,7 +448,7 @@
           "existing": "rx3",
           "word": 2
         },
-        "gloss": "from wickedness his",
+        "gloss": "from his wickedness",
         "language": "he",
         "lemma": "רֶשַׁע",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -346,7 +464,7 @@
           "existing": "9dq",
           "word": 0
         },
-        "gloss": "and a righteous person",
+        "gloss": "And a righteous one",
         "language": "he",
         "lemma": "צַדִּיק",
         "morph": "HC/Aamsa",
@@ -378,7 +496,7 @@
           "existing": "ykl",
           "word": 0
         },
-        "gloss": "he will be able",
+        "gloss": "will be able",
         "language": "he",
         "lemma": "יָכֹל",
         "morph": "HVqi3ms",
@@ -410,7 +528,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "in it",
+        "gloss": "by it",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3fs",
@@ -426,7 +544,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "on the day",
+        "gloss": "in the day of",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HR/Ncmsc",
@@ -442,7 +560,7 @@
           "existing": "762",
           "word": 1
         },
-        "gloss": "sins he",
+        "gloss": "his sinning",
         "language": "he",
         "lemma": "חָטָא",
         "morph": "HVqc/Sp3ms",

@@ -1,6 +1,59 @@
 {
   "book": 14,
   "chapter": 41,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And two",
+        "position": 0
+      },
+      {
+        "gloss": "doors",
+        "position": 1
+      },
+      {
+        "gloss": "were for the doors",
+        "position": 2
+      },
+      {
+        "gloss": "two",
+        "position": 3
+      },
+      {
+        "gloss": "turning",
+        "position": 4
+      },
+      {
+        "gloss": "doors",
+        "position": 5
+      },
+      {
+        "gloss": "two",
+        "position": 6
+      },
+      {
+        "gloss": "for door",
+        "position": 7
+      },
+      {
+        "gloss": "one",
+        "position": 8
+      },
+      {
+        "gloss": "and two",
+        "position": 9
+      },
+      {
+        "gloss": "doors",
+        "position": 10
+      },
+      {
+        "gloss": "for the other",
+        "position": 11
+      }
+    ],
+    "translation": "[And two|0] [doors|1] {[were|2]} [for the doors|2], [two|3] [turning|4] [doors|5]: [two|6] [for|7] [one|8] [door|7] [and two|9] [doors|10] [for the other|11]."
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "and two",
+        "gloss": "And two",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HC/Acfda",
@@ -26,7 +79,7 @@
           "existing": "dlh",
           "word": 3
         },
-        "gloss": "leaves",
+        "gloss": "doors",
         "language": "he",
         "lemma": "דֶּלֶת",
         "morph": "HNcfpa",
@@ -42,7 +95,7 @@
           "existing": "dlh",
           "word": 3
         },
-        "gloss": "belonged to the doors",
+        "gloss": "were for the doors",
         "language": "he",
         "lemma": "דֶּלֶת",
         "morph": "HRd/Ncfpa",
@@ -72,6 +125,7 @@
       "analysis": {
         "entry": {
           "existing": "sbb",
+          "sense": "be-turned-be-rolled",
           "word": 1
         },
         "gloss": "turning",
@@ -90,7 +144,7 @@
           "existing": "dlh",
           "word": 3
         },
-        "gloss": "leaves",
+        "gloss": "doors",
         "language": "he",
         "lemma": "דֶּלֶת",
         "morph": "HNcfpa",
@@ -106,7 +160,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "two leaves",
+        "gloss": "two",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HAcfda",
@@ -122,7 +176,7 @@
           "existing": "dlh",
           "word": 3
         },
-        "gloss": "belonged to a door",
+        "gloss": "for door",
         "language": "he",
         "lemma": "דֶּלֶת",
         "morph": "HR/Ncfsa",
@@ -170,7 +224,7 @@
           "existing": "dlh",
           "word": 3
         },
-        "gloss": "leaves",
+        "gloss": "doors",
         "language": "he",
         "lemma": "דֶּלֶת",
         "morph": "HNcfpa",
@@ -186,7 +240,7 @@
           "existing": "27r",
           "word": 1
         },
-        "gloss": "belonged to the other door",
+        "gloss": "for the other",
         "language": "he",
         "lemma": "אַחֵר",
         "morph": "HRd/Aafsa",

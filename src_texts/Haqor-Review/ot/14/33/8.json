@@ -1,6 +1,79 @@
 {
   "book": 14,
   "chapter": 33,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "When I say",
+        "position": 0
+      },
+      {
+        "gloss": "to the wicked one",
+        "position": 1
+      },
+      {
+        "gloss": "Wicked one",
+        "position": 2
+      },
+      {
+        "gloss": "surely",
+        "position": 3
+      },
+      {
+        "gloss": "you will die",
+        "position": 4
+      },
+      {
+        "gloss": "and not",
+        "position": 5
+      },
+      {
+        "gloss": "you do speak",
+        "position": 6
+      },
+      {
+        "gloss": "to warn",
+        "position": 7
+      },
+      {
+        "gloss": "the wicked one",
+        "position": 8
+      },
+      {
+        "gloss": "from his way",
+        "position": 9
+      },
+      {
+        "gloss": "he",
+        "position": 10
+      },
+      {
+        "gloss": "the wicked one",
+        "position": 11
+      },
+      {
+        "gloss": "in his iniquity",
+        "position": 12
+      },
+      {
+        "gloss": "will die",
+        "position": 13
+      },
+      {
+        "gloss": "but his blood",
+        "position": 14
+      },
+      {
+        "gloss": "from your hand",
+        "position": 15
+      },
+      {
+        "gloss": "I will seek",
+        "position": 16
+      }
+    ],
+    "translation": "[When I say|0] [to the wicked one|1], ‘[Wicked one|2], [surely|3] [you will die|4],’ [and|5] [you do|6] [not|5] [speak|6] [to warn|7] [the wicked one|8] [from his way|9]—[he|10], [the wicked one|11], [will die|13] [in his iniquity|12], [but his blood|14] [I will seek|16] [from your hand|15]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "when say I",
+        "gloss": "When I say",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HR/Vqc/Sp1cs",
@@ -26,7 +99,7 @@
           "existing": "rx3",
           "word": 0
         },
-        "gloss": "to the wicked person",
+        "gloss": "to the wicked one",
         "language": "he",
         "lemma": "רָשָׁע",
         "morph": "HRd/Aamsa",
@@ -42,7 +115,7 @@
           "existing": "rx3",
           "word": 0
         },
-        "gloss": "O wicked person",
+        "gloss": "Wicked one",
         "language": "he",
         "lemma": "רָשָׁע",
         "morph": "HAamsa",
@@ -106,7 +179,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "you have spoken",
+        "gloss": "you do speak",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVpp2ms",
@@ -138,7 +211,7 @@
           "existing": "rx3",
           "word": 0
         },
-        "gloss": "the wicked person",
+        "gloss": "the wicked one",
         "language": "he",
         "lemma": "רָשָׁע",
         "morph": "HAamsa",
@@ -154,7 +227,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "from way his",
+        "gloss": "from his way",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HR/Ncbsc/Sp3ms",
@@ -170,7 +243,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "he",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -186,7 +259,7 @@
           "existing": "rx3",
           "word": 0
         },
-        "gloss": "wicked person",
+        "gloss": "the wicked one",
         "language": "he",
         "lemma": "רָשָׁע",
         "morph": "HAamsa",
@@ -202,7 +275,7 @@
           "existing": "3wh",
           "word": 0
         },
-        "gloss": "in iniquity his",
+        "gloss": "in his iniquity",
         "language": "he",
         "lemma": "עָוֺן",
         "morph": "HR/Ncbsc/Sp3ms",
@@ -218,7 +291,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "he will die",
+        "gloss": "will die",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HVqi3ms",
@@ -234,7 +307,7 @@
           "existing": "dm",
           "word": 0
         },
-        "gloss": "and blood his",
+        "gloss": "but his blood",
         "language": "he",
         "lemma": "דָּם",
         "morph": "HC/Ncmsc/Sp3ms",
@@ -250,7 +323,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "from hand your",
+        "gloss": "from your hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc/Sp2ms",
@@ -264,9 +337,10 @@
       "analysis": {
         "entry": {
           "existing": "bqx",
+          "sense": "require",
           "word": 0
         },
-        "gloss": "I will require",
+        "gloss": "I will seek",
         "language": "he",
         "lemma": "בָּקַשׁ",
         "morph": "HVpi1cs",

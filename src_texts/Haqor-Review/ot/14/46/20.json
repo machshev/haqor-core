@@ -1,6 +1,107 @@
 {
   "book": 14,
   "chapter": 46,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he said",
+        "position": 0
+      },
+      {
+        "gloss": "to me",
+        "position": 1
+      },
+      {
+        "gloss": "This is",
+        "position": 2
+      },
+      {
+        "gloss": "the place",
+        "position": 3
+      },
+      {
+        "gloss": "where",
+        "position": 4
+      },
+      {
+        "gloss": "shall boil",
+        "position": 5
+      },
+      {
+        "gloss": "there",
+        "position": 6
+      },
+      {
+        "gloss": "the priests",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "the guilt offering",
+        "position": 9
+      },
+      {
+        "gloss": "and",
+        "position": 10
+      },
+      {
+        "gloss": "the sin offering",
+        "position": 11
+      },
+      {
+        "gloss": "where",
+        "position": 12
+      },
+      {
+        "gloss": "they shall bake",
+        "position": 13
+      },
+      {
+        "gloss": "object",
+        "position": 14
+      },
+      {
+        "gloss": "the grain offering",
+        "position": 15
+      },
+      {
+        "gloss": "so as not",
+        "position": 16
+      },
+      {
+        "gloss": "to bring them out",
+        "position": 17
+      },
+      {
+        "gloss": "to",
+        "position": 18
+      },
+      {
+        "gloss": "the courtyard",
+        "position": 19
+      },
+      {
+        "gloss": "outer",
+        "position": 20
+      },
+      {
+        "gloss": "to make holy",
+        "position": 21
+      },
+      {
+        "gloss": "object",
+        "position": 22
+      },
+      {
+        "gloss": "the people",
+        "position": 23
+      }
+    ],
+    "translation": "[And he said|0] [to me|1], “[This is|2] [the place|3] [where|4] [the priests|7] [shall boil|5] [there|6] {([object|8])} [the guilt offering|9] [and|10] [the sin offering|11], [where|12] [they shall bake|13] {([object|14])} [the grain offering|15], [so as not|16] [to bring|17] {[them|17]} [out|17] [to|18] [the|19] [outer|20] [courtyard|19], [to make|21] {([object|22])} [the people|23] [holy|21].”"
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +111,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -42,7 +143,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "This is",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HPdxms",
@@ -58,7 +159,7 @@
           "existing": "qwm",
           "word": 1
         },
-        "gloss": "is the place",
+        "gloss": "the place",
         "language": "he",
         "lemma": "מָקוֹם",
         "morph": "HTd/Ncmsa",
@@ -90,7 +191,7 @@
           "existing": "bxl",
           "word": 0
         },
-        "gloss": "they will boil",
+        "gloss": "shall boil",
         "language": "he",
         "lemma": "בָּשַׁל",
         "morph": "HVpi3mp",
@@ -138,7 +239,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -170,7 +271,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -216,9 +317,10 @@
       "analysis": {
         "entry": {
           "existing": "2ph",
+          "sense": "bake",
           "word": 0
         },
-        "gloss": "they will bake",
+        "gloss": "they shall bake",
         "language": "he",
         "lemma": "אָפָה",
         "morph": "HVqi3mp",
@@ -234,7 +336,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -266,7 +368,7 @@
           "existing": "blh",
           "word": 3
         },
-        "gloss": "to not",
+        "gloss": "so as not",
         "language": "he",
         "lemma": "בִּלְתִּי",
         "morph": "HR/C",
@@ -282,7 +384,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "to take them out",
+        "gloss": "to bring them out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HVhc",
@@ -298,7 +400,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "into",
+        "gloss": "to",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -328,6 +430,7 @@
       "analysis": {
         "entry": {
           "existing": "7w9",
+          "sense": "outer",
           "word": 1
         },
         "gloss": "outer",
@@ -362,7 +465,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",

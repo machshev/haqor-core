@@ -1,6 +1,47 @@
 {
   "book": 14,
   "chapter": 39,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I will turn you back",
+        "position": 0
+      },
+      {
+        "gloss": "and lead you on",
+        "position": 1
+      },
+      {
+        "gloss": "and I will bring you up",
+        "position": 2
+      },
+      {
+        "gloss": "from the recesses of",
+        "position": 3
+      },
+      {
+        "gloss": "the north",
+        "position": 4
+      },
+      {
+        "gloss": "and I will bring you",
+        "position": 5
+      },
+      {
+        "gloss": "onto",
+        "position": 6
+      },
+      {
+        "gloss": "the mountains of",
+        "position": 7
+      },
+      {
+        "gloss": "Israel",
+        "position": 8
+      }
+    ],
+    "translation": "[And I will turn you back|0] [and lead you on|1], [and I will bring you up|2] [from the recesses of|3] [the north|4], [and I will bring you|5] [onto|6] [the mountains of|7] [Israel|8]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -8,9 +49,10 @@
       "analysis": {
         "entry": {
           "existing": "xwb",
+          "sense": "polel-turn-about",
           "word": 0
         },
-        "gloss": "and I will turn around you",
+        "gloss": "And I will turn you back",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HC/Voq1cs/Sp2ms",
@@ -28,7 +70,7 @@
           },
           "word": 0
         },
-        "gloss": "and I will lead on you",
+        "gloss": "and lead you on",
         "language": "he",
         "lemma": "שִׁשֵּׁא",
         "morph": "HC/Vpq1cs/Sp2ms",
@@ -44,7 +86,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "and I will bring up you",
+        "gloss": "and I will bring you up",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HC/Vhq1cs/Sp2ms",
@@ -60,7 +102,7 @@
           "existing": "yrk",
           "word": 1
         },
-        "gloss": "from the remotest parts of",
+        "gloss": "from the recesses of",
         "language": "he",
         "lemma": "יַרְכָה",
         "morph": "HR/Ncfdc",
@@ -74,6 +116,7 @@
       "analysis": {
         "entry": {
           "existing": "9pn",
+          "sense": "north-region",
           "word": 0
         },
         "gloss": "the north",
@@ -108,7 +151,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "onto",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",

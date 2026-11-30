@@ -1,6 +1,79 @@
 {
   "book": 14,
   "chapter": 41,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "the sills",
+        "position": 0
+      },
+      {
+        "gloss": "and the windows",
+        "position": 1
+      },
+      {
+        "gloss": "recessed",
+        "position": 2
+      },
+      {
+        "gloss": "and the galleries",
+        "position": 3
+      },
+      {
+        "gloss": "around",
+        "position": 4
+      },
+      {
+        "gloss": "for the three of them",
+        "position": 5
+      },
+      {
+        "gloss": "in front of",
+        "position": 6
+      },
+      {
+        "gloss": "the sill",
+        "position": 7
+      },
+      {
+        "gloss": "were paneled of",
+        "position": 8
+      },
+      {
+        "gloss": "wood",
+        "position": 9
+      },
+      {
+        "gloss": "all",
+        "position": 10
+      },
+      {
+        "gloss": "around",
+        "position": 11
+      },
+      {
+        "gloss": "and from the ground",
+        "position": 12
+      },
+      {
+        "gloss": "up to",
+        "position": 13
+      },
+      {
+        "gloss": "the windows",
+        "position": 14
+      },
+      {
+        "gloss": "and the windows",
+        "position": 15
+      },
+      {
+        "gloss": "were being covered",
+        "position": 16
+      }
+    ],
+    "translation": "[the sills|0] [and the|1] [recessed|2] [windows|1] [and the galleries|3] [around|4] [for the three of them|5], [in front of|6] [the sill|7], {[were|8]} [paneled of|8] [wood|9] [all|10] [around|11], [and from the ground|12] [up to|13] [the windows|14] ([and the windows|15] {[were|16]} [being covered|16]),"
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "spp",
           "word": 1
         },
-        "gloss": "the thresholds",
+        "gloss": "the sills",
         "language": "he",
         "lemma": "סַף",
         "morph": "HTd/Ncmpa",
@@ -24,6 +97,7 @@
       "analysis": {
         "entry": {
           "existing": "7ll",
+          "sense": "window",
           "word": 2
         },
         "gloss": "and the windows",
@@ -42,7 +116,7 @@
           "existing": "26m",
           "word": 0
         },
-        "gloss": "closed",
+        "gloss": "recessed",
         "language": "he",
         "lemma": "אָטַם",
         "morph": "HTd/Vqsfpa",
@@ -77,7 +151,7 @@
           "existing": "sbb",
           "word": 0
         },
-        "gloss": "were all around",
+        "gloss": "around",
         "language": "he",
         "lemma": "סָבִיב",
         "morph": "HNcbsa",
@@ -93,7 +167,7 @@
           "existing": "xlx",
           "word": 0
         },
-        "gloss": "the three of them",
+        "gloss": "for the three of them",
         "language": "he",
         "lemma": "שָׁלֹשׁ",
         "morph": "HR/Acmsc/Sp3mp",
@@ -109,7 +183,7 @@
           "existing": "ngd",
           "word": 1
         },
-        "gloss": "before",
+        "gloss": "in front of",
         "language": "he",
         "lemma": "נֶגֶד",
         "morph": "HR",
@@ -125,7 +199,7 @@
           "existing": "spp",
           "word": 1
         },
-        "gloss": "the threshold",
+        "gloss": "the sill",
         "language": "he",
         "lemma": "סַף",
         "morph": "HTd/Ncmsa",
@@ -143,7 +217,7 @@
           },
           "word": 0
         },
-        "gloss": "paneled of",
+        "gloss": "were paneled of",
         "language": "he",
         "lemma": "שָׁחִיף",
         "morph": "HAamsc",
@@ -176,7 +250,7 @@
           "existing": "sbb",
           "word": 0
         },
-        "gloss": "all around",
+        "gloss": "all",
         "language": "he",
         "lemma": "סָבִיב",
         "morph": "HNcbsa",
@@ -192,7 +266,7 @@
           "existing": "sbb",
           "word": 0
         },
-        "gloss": "all around",
+        "gloss": "around",
         "language": "he",
         "lemma": "סָבִיב",
         "morph": "HNcbsa",
@@ -208,7 +282,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "and the ground",
+        "gloss": "and from the ground",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HC/Td/Ncbsa",
@@ -224,7 +298,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "up to",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -238,6 +312,7 @@
       "analysis": {
         "entry": {
           "existing": "7ll",
+          "sense": "window",
           "word": 2
         },
         "gloss": "the windows",
@@ -254,6 +329,7 @@
       "analysis": {
         "entry": {
           "existing": "7ll",
+          "sense": "window",
           "word": 2
         },
         "gloss": "and the windows",
@@ -270,9 +346,10 @@
       "analysis": {
         "entry": {
           "existing": "ksh",
+          "sense": "pual-covered",
           "word": 0
         },
-        "gloss": "were covered",
+        "gloss": "were being covered",
         "language": "he",
         "lemma": "כָּסָה",
         "morph": "HVPsfpa",

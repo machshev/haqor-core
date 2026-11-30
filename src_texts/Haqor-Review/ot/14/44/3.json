@@ -1,6 +1,75 @@
 {
   "book": 14,
   "chapter": 44,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "object",
+        "position": 0
+      },
+      {
+        "gloss": "The prince",
+        "position": 1
+      },
+      {
+        "gloss": "is a prince",
+        "position": 2
+      },
+      {
+        "gloss": "he",
+        "position": 3
+      },
+      {
+        "gloss": "He shall dwell",
+        "position": 4
+      },
+      {
+        "gloss": "in it",
+        "position": 5
+      },
+      {
+        "gloss": "to eat",
+        "position": 6
+      },
+      {
+        "gloss": "bread",
+        "position": 7
+      },
+      {
+        "gloss": "to the face of",
+        "position": 8
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 9
+      },
+      {
+        "gloss": "From the way of",
+        "position": 10
+      },
+      {
+        "gloss": "the porch of",
+        "position": 11
+      },
+      {
+        "gloss": "the gate",
+        "position": 12
+      },
+      {
+        "gloss": "he shall come",
+        "position": 13
+      },
+      {
+        "gloss": "and from its way",
+        "position": 14
+      },
+      {
+        "gloss": "he shall go out",
+        "position": 15
+      }
+    ],
+    "translation": "{([object|0])} [The prince|1], [he|3] {[is|2]} [a prince|2]. [He shall dwell|4] [in it|5] [to eat|6] [bread|7] [to the face of|8] [Yahweh|9]. [From the way of|10] [the porch of|11] [the gate|12] [he shall come|13], [and from its way|14] [he shall go out|15].”"
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -8,9 +77,10 @@
       "analysis": {
         "entry": {
           "existing": "2t",
+          "sense": "the-very-as-for",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -26,7 +96,7 @@
           "existing": "nc2",
           "word": 1
         },
-        "gloss": "the prince",
+        "gloss": "The prince",
         "language": "he",
         "lemma": "נָשִׂיא",
         "morph": "HTd/Ncmsa",
@@ -42,7 +112,7 @@
           "existing": "nc2",
           "word": 1
         },
-        "gloss": "prince",
+        "gloss": "is a prince",
         "language": "he",
         "lemma": "נָשִׂיא",
         "morph": "HNcmsa",
@@ -74,7 +144,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "he will sit",
+        "gloss": "He shall dwell",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HVqi3ms",
@@ -106,7 +176,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "eat",
+        "gloss": "to eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HR/Vqc",
@@ -138,7 +208,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "before",
+        "gloss": "to the face of",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc",
@@ -170,7 +240,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "from the way of",
+        "gloss": "From the way of",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HR/Ncbsc",
@@ -184,6 +254,7 @@
       "analysis": {
         "entry": {
           "existing": "2wl",
+          "sense": "porch",
           "word": 1
         },
         "gloss": "the porch of",
@@ -218,7 +289,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "he will come",
+        "gloss": "he shall come",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqi3ms",
@@ -234,7 +305,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "and from way its",
+        "gloss": "and from its way",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HC/R/Ncbsc/Sp3ms",
@@ -250,7 +321,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "he will go out",
+        "gloss": "he shall go out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HVqi3ms",

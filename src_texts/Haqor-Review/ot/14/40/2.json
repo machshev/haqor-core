@@ -1,6 +1,71 @@
 {
   "book": 14,
   "chapter": 40,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In visions of",
+        "position": 0
+      },
+      {
+        "gloss": "God",
+        "position": 1
+      },
+      {
+        "gloss": "he brought me",
+        "position": 2
+      },
+      {
+        "gloss": "to",
+        "position": 3
+      },
+      {
+        "gloss": "the land",
+        "position": 4
+      },
+      {
+        "gloss": "of Israel",
+        "position": 5
+      },
+      {
+        "gloss": "and he made me rest",
+        "position": 6
+      },
+      {
+        "gloss": "to",
+        "position": 7
+      },
+      {
+        "gloss": "a mountain",
+        "position": 8
+      },
+      {
+        "gloss": "high",
+        "position": 9
+      },
+      {
+        "gloss": "very",
+        "position": 10
+      },
+      {
+        "gloss": "and upon it",
+        "position": 11
+      },
+      {
+        "gloss": "was like a structure",
+        "position": 12
+      },
+      {
+        "gloss": "of a city",
+        "position": 13
+      },
+      {
+        "gloss": "from the south",
+        "position": 14
+      }
+    ],
+    "translation": "[In visions of|0] [God|1], [he brought me|2] [to|3] [the land|4] [of Israel|5], [and he made me rest|6] [to|7] [a|8] [very|10] [high|9] [mountain|8], [and upon it|11] [from the south|14] {[was|12]} [like a structure|12] [of a city|13]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -8,9 +73,10 @@
       "analysis": {
         "entry": {
           "existing": "r2h",
+          "sense": "marah-vision",
           "word": 2
         },
-        "gloss": "in visions of",
+        "gloss": "In visions of",
         "language": "he",
         "lemma": "מַרְאָה",
         "morph": "HR/Ncfpc",
@@ -74,7 +140,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "the land of",
+        "gloss": "the land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HNcbsc",
@@ -90,7 +156,7 @@
           "existing": "yiceraa2eel",
           "word": 0
         },
-        "gloss": "Israel",
+        "gloss": "of Israel",
         "language": "he",
         "lemma": "יִשְׂרָאֵל",
         "morph": "HNp",
@@ -104,9 +170,10 @@
       "analysis": {
         "entry": {
           "existing": "nw7",
+          "sense": "set-down",
           "word": 0
         },
-        "gloss": "and he set down me",
+        "gloss": "and he made me rest",
         "language": "he",
         "lemma": "נוּחַ",
         "morph": "HC/Vhw3ms/Sp1cs",
@@ -186,7 +253,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "and was on it",
+        "gloss": "and upon it",
         "language": "he",
         "lemma": "עַל",
         "morph": "HC/R/Sp3ms",
@@ -200,9 +267,10 @@
       "analysis": {
         "entry": {
           "existing": "bnh",
+          "sense": "structure-frame-of-a",
           "word": 9
         },
-        "gloss": "like the structure of",
+        "gloss": "was like a structure",
         "language": "he",
         "lemma": "מִבְנֶה",
         "morph": "HR/Ncmsc",
@@ -218,7 +286,7 @@
           "existing": "3yr",
           "word": 0
         },
-        "gloss": "a city",
+        "gloss": "of a city",
         "language": "he",
         "lemma": "עִיר",
         "morph": "HNcfsa",

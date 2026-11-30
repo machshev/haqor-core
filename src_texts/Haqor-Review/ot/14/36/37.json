@@ -1,6 +1,71 @@
 {
   "book": 14,
   "chapter": 36,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Thus",
+        "position": 0
+      },
+      {
+        "gloss": "says",
+        "position": 1
+      },
+      {
+        "gloss": "the Lord",
+        "position": 2
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 3
+      },
+      {
+        "gloss": "Again",
+        "position": 4
+      },
+      {
+        "gloss": "for this",
+        "position": 5
+      },
+      {
+        "gloss": "I will be inquired of",
+        "position": 6
+      },
+      {
+        "gloss": "by the house of",
+        "position": 7
+      },
+      {
+        "gloss": "Israel",
+        "position": 8
+      },
+      {
+        "gloss": "to do",
+        "position": 9
+      },
+      {
+        "gloss": "for them",
+        "position": 10
+      },
+      {
+        "gloss": "I will multiply",
+        "position": 11
+      },
+      {
+        "gloss": "them",
+        "position": 12
+      },
+      {
+        "gloss": "like a flock of",
+        "position": 13
+      },
+      {
+        "gloss": "people",
+        "position": 14
+      }
+    ],
+    "translation": "[Thus|0] [says|1] [the Lord|2] [Yahweh|3]: [Again|4] [for this|5] [I will be inquired of|6] [by the house of|7] [Israel|8], [to do|9] [for them|10]: [I will multiply|11] [them|12] [like a flock of|13] [people|14]."
+  },
   "source": "ot",
   "verse": 37,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "kh",
           "word": 0
         },
-        "gloss": "thus",
+        "gloss": "Thus",
         "language": "he",
         "lemma": "כֹּה",
         "morph": "HD",
@@ -26,7 +91,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "he says",
+        "gloss": "says",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -74,7 +139,7 @@
           "existing": "3wd",
           "word": 0
         },
-        "gloss": "again",
+        "gloss": "Again",
         "language": "he",
         "lemma": "עוֹד",
         "morph": "HD",
@@ -90,7 +155,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "for this",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HPdxfs",
@@ -104,9 +169,10 @@
       "analysis": {
         "entry": {
           "existing": "drx",
+          "sense": "be-inquired-of",
           "word": 0
         },
-        "gloss": "I will let myself be sought",
+        "gloss": "I will be inquired of",
         "language": "he",
         "lemma": "דָּרַשׁ",
         "morph": "HVNi1cs",
@@ -154,7 +220,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to act",
+        "gloss": "to do",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HR/Vqc",
@@ -186,7 +252,7 @@
           "existing": "rbh",
           "word": 0
         },
-        "gloss": "I will increase",
+        "gloss": "I will multiply",
         "language": "he",
         "lemma": "רָבָה",
         "morph": "HVhi1cs",
@@ -202,7 +268,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← them",
+        "gloss": "them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",
@@ -216,9 +282,10 @@
       "analysis": {
         "entry": {
           "existing": "92n",
+          "sense": "flock-people",
           "word": 0
         },
-        "gloss": "like flock",
+        "gloss": "like a flock of",
         "language": "he",
         "lemma": "צֹאן",
         "morph": "HRd/Ncbsa",
@@ -234,7 +301,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "humans",
+        "gloss": "people",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HNcmsa",

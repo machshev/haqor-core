@@ -1,6 +1,51 @@
 {
   "book": 14,
   "chapter": 42,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He turned",
+        "position": 0
+      },
+      {
+        "gloss": "to",
+        "position": 1
+      },
+      {
+        "gloss": "the side of",
+        "position": 2
+      },
+      {
+        "gloss": "the west",
+        "position": 3
+      },
+      {
+        "gloss": "He measured",
+        "position": 4
+      },
+      {
+        "gloss": "five",
+        "position": 5
+      },
+      {
+        "gloss": "hundred",
+        "position": 6
+      },
+      {
+        "gloss": "reeds",
+        "position": 7
+      },
+      {
+        "gloss": "with the reed",
+        "position": 8
+      },
+      {
+        "gloss": "measuring",
+        "position": 9
+      }
+    ],
+    "translation": "[He turned|0] [to|1] [the side of|2] [the west|3]. [He measured|4] [five|5] [hundred|6] [reeds|7], [with the|8] [measuring|9] [reed|8]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "sbb",
           "word": 1
         },
-        "gloss": "he turned",
+        "gloss": "He turned",
         "language": "he",
         "lemma": "סָבַב",
         "morph": "HVqp3ms",
@@ -56,9 +101,10 @@
       "analysis": {
         "entry": {
           "existing": "ymm",
+          "sense": "west",
           "word": 0
         },
-        "gloss": "the sea",
+        "gloss": "the west",
         "language": "he",
         "lemma": "יָם",
         "morph": "HTd/Ncmsa",
@@ -74,7 +120,7 @@
           "existing": "mdd",
           "word": 1
         },
-        "gloss": "he measured it",
+        "gloss": "He measured",
         "language": "he",
         "lemma": "מָדַד",
         "morph": "HVqp3ms",
@@ -138,7 +184,7 @@
           "existing": "qnh",
           "word": 2
         },
-        "gloss": "by the reed of",
+        "gloss": "with the reed",
         "language": "he",
         "lemma": "קָנֶה",
         "morph": "HR/Ncmsc",
@@ -154,7 +200,7 @@
           "existing": "mdd",
           "word": 0
         },
-        "gloss": "measurement",
+        "gloss": "measuring",
         "language": "he",
         "lemma": "מִדָּה",
         "morph": "HTd/Ncfsa",

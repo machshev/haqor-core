@@ -1,6 +1,51 @@
 {
   "book": 14,
   "chapter": 46,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And a grain offering",
+        "position": 0
+      },
+      {
+        "gloss": "an ephah",
+        "position": 1
+      },
+      {
+        "gloss": "for the ram",
+        "position": 2
+      },
+      {
+        "gloss": "and for the lambs",
+        "position": 3
+      },
+      {
+        "gloss": "a grain offering",
+        "position": 4
+      },
+      {
+        "gloss": "the gift of",
+        "position": 5
+      },
+      {
+        "gloss": "his hand",
+        "position": 6
+      },
+      {
+        "gloss": "and oil",
+        "position": 7
+      },
+      {
+        "gloss": "a hin",
+        "position": 8
+      },
+      {
+        "gloss": "for the ephah",
+        "position": 9
+      }
+    ],
+    "translation": "[And a grain offering|0]: [an ephah|1] [for the ram|2]; [and for the lambs|3], [a grain offering|4], [the gift of|5] [his hand|6]; [and oil|7], [a hin|8] [for the ephah|9]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "mn7",
           "word": 0
         },
-        "gloss": "and a grain offering",
+        "gloss": "And a grain offering",
         "language": "he",
         "lemma": "מִנְחָה",
         "morph": "HC/Ncfsa",
@@ -26,7 +71,7 @@
           "existing": "2yph",
           "word": 1
         },
-        "gloss": "will be an ephah",
+        "gloss": "an ephah",
         "language": "he",
         "lemma": "אֵיפָה",
         "morph": "HNcfsa",
@@ -88,9 +133,10 @@
       "analysis": {
         "entry": {
           "existing": "ntn",
+          "sense": "gift",
           "word": 5
         },
-        "gloss": "will be the gift of",
+        "gloss": "the gift of",
         "language": "he",
         "lemma": "מַתַּת",
         "morph": "HNcfsc",
@@ -106,7 +152,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand his",
+        "gloss": "his hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp3ms",
@@ -136,6 +182,7 @@
       "analysis": {
         "entry": {
           "existing": "hyn",
+          "sense": "hin-quantity",
           "word": 0
         },
         "gloss": "a hin",
@@ -154,7 +201,7 @@
           "existing": "2yph",
           "word": 1
         },
-        "gloss": "to the ephah",
+        "gloss": "for the ephah",
         "language": "he",
         "lemma": "אֵיפָה",
         "morph": "HRd/Ncfsa",

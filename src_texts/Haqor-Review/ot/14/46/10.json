@@ -1,6 +1,35 @@
 {
   "book": 14,
   "chapter": 46,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The prince",
+        "position": 0
+      },
+      {
+        "gloss": "shall be among them",
+        "position": 1
+      },
+      {
+        "gloss": "When they enter",
+        "position": 2
+      },
+      {
+        "gloss": "he shall enter",
+        "position": 3
+      },
+      {
+        "gloss": "and when they leave",
+        "position": 4
+      },
+      {
+        "gloss": "they shall go out together",
+        "position": 5
+      }
+    ],
+    "translation": "[The prince|0] [shall be among them|1]. [When they enter|2], [he shall enter|3], [and when they leave|4], [they shall go out together|5]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -8,9 +37,10 @@
       "analysis": {
         "entry": {
           "existing": "nc2",
+          "sense": "prince-david",
           "word": 1
         },
-        "gloss": "and the prince",
+        "gloss": "The prince",
         "language": "he",
         "lemma": "נָשִׂיא",
         "morph": "HC/Td/Ncmsa",
@@ -26,7 +56,7 @@
           "existing": "twk",
           "word": 0
         },
-        "gloss": "will be in midst of them",
+        "gloss": "shall be among them",
         "language": "he",
         "lemma": "תָּוֶךְ",
         "morph": "HR/Ncmsc/Sp3mp",
@@ -42,7 +72,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "when come they",
+        "gloss": "When they enter",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HR/Vqc/Sp3mp",
@@ -58,7 +88,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "he will come",
+        "gloss": "he shall enter",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqi3ms",
@@ -74,7 +104,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "and when go out they",
+        "gloss": "and when they leave",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HC/R/Vqc/Sp3mp",
@@ -90,7 +120,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "they will go out",
+        "gloss": "they shall go out together",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HVqi3mp",

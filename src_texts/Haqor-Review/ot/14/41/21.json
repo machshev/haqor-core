@@ -1,6 +1,39 @@
 {
   "book": 14,
   "chapter": 41,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The nave",
+        "position": 0
+      },
+      {
+        "gloss": "the doorpost",
+        "position": 1
+      },
+      {
+        "gloss": "was square",
+        "position": 2
+      },
+      {
+        "gloss": "And the face of",
+        "position": 3
+      },
+      {
+        "gloss": "the holy place",
+        "position": 4
+      },
+      {
+        "gloss": "the appearance",
+        "position": 5
+      },
+      {
+        "gloss": "was according to the appearance",
+        "position": 6
+      }
+    ],
+    "translation": "[The nave|0], [the doorpost|1] {[was|2]} [square|2]. [And the face of|3] [the holy place|4], [the appearance|5] {[was|6]} [according to the appearance|6]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "hykl",
           "word": 0
         },
-        "gloss": "the temple",
+        "gloss": "The nave",
         "language": "he",
         "lemma": "הֵיכָל",
         "morph": "HTd/Ncmsa",
@@ -26,7 +59,7 @@
           "existing": "zwz",
           "word": 2
         },
-        "gloss": "a doorpost of",
+        "gloss": "the doorpost",
         "language": "he",
         "lemma": "מְזוּזָה",
         "morph": "HNcfsc",
@@ -40,9 +73,10 @@
       "analysis": {
         "entry": {
           "existing": "rb3",
+          "sense": "square",
           "word": 6
         },
-        "gloss": "a square",
+        "gloss": "was square",
         "language": "he",
         "lemma": "רָבַע",
         "morph": "HVqsfsa",
@@ -58,7 +92,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "and the face of",
+        "gloss": "And the face of",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HC/Ncbpc",
@@ -106,7 +140,7 @@
           "existing": "r2h",
           "word": 1
         },
-        "gloss": "was like the appearance",
+        "gloss": "was according to the appearance",
         "language": "he",
         "lemma": "מַרְאֶה",
         "morph": "HRd/Ncmsa",

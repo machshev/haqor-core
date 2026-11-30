@@ -1,6 +1,71 @@
 {
   "book": 14,
   "chapter": 33,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "a pledge",
+        "position": 0
+      },
+      {
+        "gloss": "returns",
+        "position": 1
+      },
+      {
+        "gloss": "the wicked",
+        "position": 2
+      },
+      {
+        "gloss": "robbery",
+        "position": 3
+      },
+      {
+        "gloss": "he repays",
+        "position": 4
+      },
+      {
+        "gloss": "in the statutes of",
+        "position": 5
+      },
+      {
+        "gloss": "life",
+        "position": 6
+      },
+      {
+        "gloss": "he walks",
+        "position": 7
+      },
+      {
+        "gloss": "so as not",
+        "position": 8
+      },
+      {
+        "gloss": "to do",
+        "position": 9
+      },
+      {
+        "gloss": "injustice",
+        "position": 10
+      },
+      {
+        "gloss": "surely",
+        "position": 11
+      },
+      {
+        "gloss": "he will live",
+        "position": 12
+      },
+      {
+        "gloss": "not",
+        "position": 13
+      },
+      {
+        "gloss": "he will die",
+        "position": 14
+      }
+    ],
+    "translation": "[the wicked|2] [returns|1] [a pledge|0], [he repays|4] [robbery|3], [he walks|7] [in the statutes of|5] [life|6], [so as not|8] [to do|9] [injustice|10]—[surely|11] [he will live|12]; [he will|14] [not|13] [die|14]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -8,6 +73,7 @@
       "analysis": {
         "entry": {
           "existing": "7bl",
+          "sense": "pledge-2",
           "word": 6
         },
         "gloss": "a pledge",
@@ -24,9 +90,10 @@
       "analysis": {
         "entry": {
           "existing": "xwb",
+          "sense": "give-back",
           "word": 0
         },
-        "gloss": "he will return",
+        "gloss": "returns",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HVhi3ms",
@@ -42,7 +109,7 @@
           "existing": "rx3",
           "word": 0
         },
-        "gloss": "a wicked person",
+        "gloss": "the wicked",
         "language": "he",
         "lemma": "רָשָׁע",
         "morph": "HAamsa",
@@ -72,9 +139,10 @@
       "analysis": {
         "entry": {
           "existing": "xlm",
+          "sense": "restore",
           "word": 1
         },
-        "gloss": "he will repay",
+        "gloss": "he repays",
         "language": "he",
         "lemma": "שָׁלֵם",
         "morph": "HVpi3ms",
@@ -138,7 +206,7 @@
           "existing": "blh",
           "word": 3
         },
-        "gloss": "to not",
+        "gloss": "so as not",
         "language": "he",
         "lemma": "בִּלְתִּי",
         "morph": "HR/C",
@@ -168,9 +236,10 @@
       "analysis": {
         "entry": {
           "existing": "3wl",
+          "sense": "wrongdoing",
           "word": 1
         },
-        "gloss": "unrighteousness",
+        "gloss": "injustice",
         "language": "he",
         "lemma": "עָוֶל",
         "morph": "HNcbsa",
@@ -186,7 +255,7 @@
           "existing": "7yh",
           "word": 1
         },
-        "gloss": "certainly",
+        "gloss": "surely",
         "language": "he",
         "lemma": "חָיָה",
         "morph": "HVqa",

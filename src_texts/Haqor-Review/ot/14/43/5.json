@@ -1,6 +1,55 @@
 {
   "book": 14,
   "chapter": 43,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And lifted me",
+        "position": 0
+      },
+      {
+        "gloss": "a wind",
+        "position": 1
+      },
+      {
+        "gloss": "and brought me",
+        "position": 2
+      },
+      {
+        "gloss": "to",
+        "position": 3
+      },
+      {
+        "gloss": "the courtyard",
+        "position": 4
+      },
+      {
+        "gloss": "inner",
+        "position": 5
+      },
+      {
+        "gloss": "and behold",
+        "position": 6
+      },
+      {
+        "gloss": "filled",
+        "position": 7
+      },
+      {
+        "gloss": "the glory of",
+        "position": 8
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 9
+      },
+      {
+        "gloss": "the house",
+        "position": 10
+      }
+    ],
+    "translation": "[And|0] [a wind|1] [lifted me|0] [and brought me|2] [to|3] [the|4] [inner|5] [courtyard|4], [and behold|6], [the glory of|8] [Yahweh|9] [filled|7] [the house|10]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "and it lifted up me",
+        "gloss": "And lifted me",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HC/Vqw3fs/Sp1cs",
@@ -26,7 +75,7 @@
           "existing": "rw7",
           "word": 0
         },
-        "gloss": "a spirit",
+        "gloss": "a wind",
         "language": "he",
         "lemma": "רוּחַ",
         "morph": "HNcbsa",
@@ -42,7 +91,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and it brought me",
+        "gloss": "and brought me",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vhw3fs/Sp1cs",
@@ -58,7 +107,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "into",
+        "gloss": "to",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -106,7 +155,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "and there!",
+        "gloss": "and behold",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HC/Tm",
@@ -120,9 +169,10 @@
       "analysis": {
         "entry": {
           "existing": "ml2",
+          "sense": "qal-fill",
           "word": 0
         },
-        "gloss": "it filled",
+        "gloss": "filled",
         "language": "he",
         "lemma": "מָלֵא",
         "morph": "HVqp3ms",

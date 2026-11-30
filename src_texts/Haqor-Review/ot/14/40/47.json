@@ -1,6 +1,63 @@
 {
   "book": 14,
   "chapter": 40,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he measured",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the courtyard",
+        "position": 2
+      },
+      {
+        "gloss": "in length",
+        "position": 3
+      },
+      {
+        "gloss": "100",
+        "position": 4
+      },
+      {
+        "gloss": "cubits",
+        "position": 5
+      },
+      {
+        "gloss": "and in width",
+        "position": 6
+      },
+      {
+        "gloss": "100",
+        "position": 7
+      },
+      {
+        "gloss": "cubits",
+        "position": 8
+      },
+      {
+        "gloss": "square",
+        "position": 9
+      },
+      {
+        "gloss": "And the altar",
+        "position": 10
+      },
+      {
+        "gloss": "was to the face of",
+        "position": 11
+      },
+      {
+        "gloss": "the house",
+        "position": 12
+      }
+    ],
+    "translation": "[And he measured|0] {([object|1])} [the courtyard|2], {[in|3]} [length|3] [100|4] [cubits|5], [and|6] {[in|6]} [width|6] [100|7] [cubits|8], [square|9]. [And the altar|10] {[was|11]} [to the face of|11] [the house|12]."
+  },
   "source": "ot",
   "verse": 47,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "mdd",
           "word": 1
         },
-        "gloss": "and he measured",
+        "gloss": "And he measured",
         "language": "he",
         "lemma": "מָדַד",
         "morph": "HC/Vqw3ms",
@@ -26,7 +83,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -56,9 +113,10 @@
       "analysis": {
         "entry": {
           "existing": "2rk",
+          "sense": "length-measure",
           "word": 0
         },
-        "gloss": "the length",
+        "gloss": "in length",
         "language": "he",
         "lemma": "אֹרֶךְ",
         "morph": "HNcmsa",
@@ -74,7 +132,7 @@
           "existing": "m2h",
           "word": 0
         },
-        "gloss": "was a hundred",
+        "gloss": "100",
         "language": "he",
         "lemma": "מֵאָה",
         "morph": "HAcbsa",
@@ -106,7 +164,7 @@
           "existing": "r7b",
           "word": 0
         },
-        "gloss": "and the breadth",
+        "gloss": "and in width",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HC/Ncmsa",
@@ -122,7 +180,7 @@
           "existing": "m2h",
           "word": 0
         },
-        "gloss": "was a hundred",
+        "gloss": "100",
         "language": "he",
         "lemma": "מֵאָה",
         "morph": "HAcbsa",
@@ -152,9 +210,10 @@
       "analysis": {
         "entry": {
           "existing": "rb3",
+          "sense": "squared",
           "word": 6
         },
-        "gloss": "a square",
+        "gloss": "square",
         "language": "he",
         "lemma": "רָבַע",
         "morph": "HVPsfsa",
@@ -170,7 +229,7 @@
           "existing": "zb7",
           "word": 0
         },
-        "gloss": "and the altar",
+        "gloss": "And the altar",
         "language": "he",
         "lemma": "מִזְבֵּחַ",
         "morph": "HC/Td/Ncmsa",
@@ -186,7 +245,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "was before",
+        "gloss": "was to the face of",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc",

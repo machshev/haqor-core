@@ -1,6 +1,43 @@
 {
   "book": 14,
   "chapter": 40,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And a chamber",
+        "position": 0
+      },
+      {
+        "gloss": "and its opening",
+        "position": 1
+      },
+      {
+        "gloss": "were by the jambs of",
+        "position": 2
+      },
+      {
+        "gloss": "the gates",
+        "position": 3
+      },
+      {
+        "gloss": "there",
+        "position": 4
+      },
+      {
+        "gloss": "they rinse",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "the burnt offering",
+        "position": 7
+      }
+    ],
+    "translation": "[And a chamber|0] [and its opening|1] {[were|2]} [by the jambs of|2] [the gates|3]; [there|4] [they rinse|5] {([object|6])} [the burnt offering|7]."
+  },
   "source": "ot",
   "verse": 38,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "lxk",
           "word": 0
         },
-        "gloss": "and a room",
+        "gloss": "And a chamber",
         "language": "he",
         "lemma": "לִשְׁכָּה",
         "morph": "HC/Ncfsa",
@@ -26,7 +63,7 @@
           "existing": "pt7",
           "word": 1
         },
-        "gloss": "and entrance its",
+        "gloss": "and its opening",
         "language": "he",
         "lemma": "פֶּתַח",
         "morph": "HC/Ncmsc/Sp3fs",
@@ -42,7 +79,7 @@
           "existing": "2wl",
           "word": 0
         },
-        "gloss": "was at pillars",
+        "gloss": "were by the jambs of",
         "language": "he",
         "lemma": "אַיִל",
         "morph": "HR/Ncmpa",
@@ -88,9 +125,10 @@
       "analysis": {
         "entry": {
           "existing": "dw7",
+          "sense": "rinse",
           "word": 0
         },
-        "gloss": "people rinse",
+        "gloss": "they rinse",
         "language": "he",
         "lemma": "דּוּחַ",
         "morph": "HVhi3mp",
@@ -106,7 +144,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",

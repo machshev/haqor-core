@@ -1,6 +1,47 @@
 {
   "book": 14,
   "chapter": 42,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And from under",
+        "position": 0
+      },
+      {
+        "gloss": "chambers",
+        "position": 1
+      },
+      {
+        "gloss": "these",
+        "position": 2
+      },
+      {
+        "gloss": "was the entrance",
+        "position": 3
+      },
+      {
+        "gloss": "from the east",
+        "position": 4
+      },
+      {
+        "gloss": "in his going",
+        "position": 5
+      },
+      {
+        "gloss": "to them",
+        "position": 6
+      },
+      {
+        "gloss": "from the courtyard",
+        "position": 7
+      },
+      {
+        "gloss": "outer",
+        "position": 8
+      }
+    ],
+    "translation": "[And from under|0] [these|2] [chambers|1] {[was|3]} [the entrance|3] [from the east|4], [in his going|5] [to them|6] [from the|7] [outer|8] [courtyard|7],"
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "t7t",
           "word": 0
         },
-        "gloss": "and was from under",
+        "gloss": "And from under",
         "language": "he",
         "lemma": "תַּחַת",
         "morph": "HC/R/R",
@@ -26,7 +67,7 @@
           "existing": "lxk",
           "word": 0
         },
-        "gloss": "the rooms",
+        "gloss": "chambers",
         "language": "he",
         "lemma": "לִשְׁכָּה",
         "morph": "HTd/Ncfpa",
@@ -58,7 +99,7 @@
           "existing": "bw2",
           "word": 4
         },
-        "gloss": "the one bringing",
+        "gloss": "was the entrance",
         "language": "he",
         "lemma": "מוֹבָא",
         "morph": "HTd/Ncmsa",
@@ -88,11 +129,11 @@
       "analysis": {
         "entry": {
           "existing": "bw2",
-          "word": 4
+          "word": 0
         },
-        "gloss": "when comes he",
+        "gloss": "in his going",
         "language": "he",
-        "lemma": "מוֹבָא",
+        "lemma": "בּוֹא",
         "morph": "HR/Vqc/Sp3ms",
         "root": "בוא",
         "segments": "בְּ/בֹא/וֹ"

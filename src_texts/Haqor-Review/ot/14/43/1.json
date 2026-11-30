@@ -1,6 +1,43 @@
 {
   "book": 14,
   "chapter": 43,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he led me",
+        "position": 0
+      },
+      {
+        "gloss": "to",
+        "position": 1
+      },
+      {
+        "gloss": "the gate",
+        "position": 2
+      },
+      {
+        "gloss": "a gate",
+        "position": 3
+      },
+      {
+        "gloss": "that",
+        "position": 4
+      },
+      {
+        "gloss": "is facing",
+        "position": 5
+      },
+      {
+        "gloss": "the way of",
+        "position": 6
+      },
+      {
+        "gloss": "the east",
+        "position": 7
+      }
+    ],
+    "translation": "[And he led me|0] [to|1] [the gate|2], [a gate|3] [that|4] [is facing|5] [the way of|6] [the east|7]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "and he led me",
+        "gloss": "And he led me",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HC/Vhw3ms/Sp1cs",
@@ -58,7 +95,7 @@
           "existing": "x3r",
           "word": 0
         },
-        "gloss": "the gate",
+        "gloss": "a gate",
         "language": "he",
         "lemma": "שַׁעַר",
         "morph": "HNcmsa",
@@ -74,7 +111,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -88,9 +125,10 @@
       "analysis": {
         "entry": {
           "existing": "pnh",
+          "sense": "panah-facing",
           "word": 3
         },
-        "gloss": "was facing",
+        "gloss": "is facing",
         "language": "he",
         "lemma": "פָּנָה",
         "morph": "HVqrmsa",
@@ -104,9 +142,10 @@
       "analysis": {
         "entry": {
           "existing": "drk",
+          "sense": "way-direction",
           "word": 0
         },
-        "gloss": "the direction of",
+        "gloss": "the way of",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HNcbsc",
@@ -120,6 +159,7 @@
       "analysis": {
         "entry": {
           "existing": "qdm",
+          "sense": "qadim-east",
           "word": 1
         },
         "gloss": "the east",

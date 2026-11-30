@@ -1,6 +1,67 @@
 {
   "book": 14,
   "chapter": 42,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And a way",
+        "position": 0
+      },
+      {
+        "gloss": "was to their faces",
+        "position": 1
+      },
+      {
+        "gloss": "according to the appearance of",
+        "position": 2
+      },
+      {
+        "gloss": "the chambers",
+        "position": 3
+      },
+      {
+        "gloss": "that",
+        "position": 4
+      },
+      {
+        "gloss": "were the way of",
+        "position": 5
+      },
+      {
+        "gloss": "the north",
+        "position": 6
+      },
+      {
+        "gloss": "According to their length",
+        "position": 7
+      },
+      {
+        "gloss": "thus",
+        "position": 8
+      },
+      {
+        "gloss": "their width",
+        "position": 9
+      },
+      {
+        "gloss": "and all of",
+        "position": 10
+      },
+      {
+        "gloss": "their goings out",
+        "position": 11
+      },
+      {
+        "gloss": "and according to their ordinances",
+        "position": 12
+      },
+      {
+        "gloss": "and according to their openings",
+        "position": 13
+      }
+    ],
+    "translation": "[And a way|0] {[was|1]} [to their faces|1], [according to the appearance of|2] [the chambers|3] [that|4] {[were|5]} [the way of|5] [the north|6]. [According to their length|7], [thus|8] [their width|9]; [and all of|10] [their goings out|11], [and according to their ordinances|12] [and according to their openings|13]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "and a way",
+        "gloss": "And a way",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HC/Ncbsa",
@@ -26,7 +87,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "was before them",
+        "gloss": "was to their faces",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc/Sp3mp",
@@ -42,7 +103,7 @@
           "existing": "r2h",
           "word": 1
         },
-        "gloss": "like the appearance of",
+        "gloss": "according to the appearance of",
         "language": "he",
         "lemma": "מַרְאֶה",
         "morph": "HR/Ncmsc",
@@ -58,7 +119,7 @@
           "existing": "lxk",
           "word": 0
         },
-        "gloss": "the rooms",
+        "gloss": "the chambers",
         "language": "he",
         "lemma": "לִשְׁכָּה",
         "morph": "HTd/Ncfpa",
@@ -74,7 +135,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -90,7 +151,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "were the direction of",
+        "gloss": "were the way of",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HNcbsc",
@@ -122,7 +183,7 @@
           "existing": "2rk",
           "word": 0
         },
-        "gloss": "like length their",
+        "gloss": "According to their length",
         "language": "he",
         "lemma": "אֹרֶךְ",
         "morph": "HR/Ncmsc/Sp3fp",
@@ -138,7 +199,7 @@
           "existing": "kwn",
           "word": 0
         },
-        "gloss": "was so",
+        "gloss": "thus",
         "language": "he",
         "lemma": "כֵּן",
         "morph": "HTm",
@@ -154,7 +215,7 @@
           "existing": "r7b",
           "word": 0
         },
-        "gloss": "breadth their",
+        "gloss": "their width",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HNcmsc/Sp3fp",
@@ -170,7 +231,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "and all",
+        "gloss": "and all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/Ncmsc",
@@ -184,9 +245,10 @@
       "analysis": {
         "entry": {
           "existing": "y92",
+          "sense": "going-out",
           "word": 1
         },
-        "gloss": "exits their",
+        "gloss": "their goings out",
         "language": "he",
         "lemma": "מוֹצָא",
         "morph": "HNcmpc/Sp3fp",
@@ -202,7 +264,7 @@
           "existing": "xp6",
           "word": 0
         },
-        "gloss": "and like plans their",
+        "gloss": "and according to their ordinances",
         "language": "he",
         "lemma": "מִשְׁפָּט",
         "morph": "HC/R/Ncmpc/Sp3fp",
@@ -218,7 +280,7 @@
           "existing": "pt7",
           "word": 1
         },
-        "gloss": "and like entrances their",
+        "gloss": "and according to their openings",
         "language": "he",
         "lemma": "פֶּתַח",
         "morph": "HC/R/Ncmpc/Sp3fp",

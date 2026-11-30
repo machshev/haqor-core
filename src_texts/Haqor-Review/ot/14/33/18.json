@@ -1,6 +1,39 @@
 {
   "book": 14,
   "chapter": 33,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In the turning back of",
+        "position": 0
+      },
+      {
+        "gloss": "a righteous one",
+        "position": 1
+      },
+      {
+        "gloss": "from his righteousness",
+        "position": 2
+      },
+      {
+        "gloss": "and he does",
+        "position": 3
+      },
+      {
+        "gloss": "injustice",
+        "position": 4
+      },
+      {
+        "gloss": "then he will die",
+        "position": 5
+      },
+      {
+        "gloss": "in them",
+        "position": 6
+      }
+    ],
+    "translation": "[In the turning back of|0] [a righteous one|1] [from his righteousness|2], [and he does|3] [injustice|4]—[then he will die|5] [in them|6]."
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -8,9 +41,10 @@
       "analysis": {
         "entry": {
           "existing": "xwb",
+          "sense": "turn-away",
           "word": 0
         },
-        "gloss": "when turns back",
+        "gloss": "In the turning back of",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HR/Vqc",
@@ -26,7 +60,7 @@
           "existing": "9dq",
           "word": 0
         },
-        "gloss": "a righteous person",
+        "gloss": "a righteous one",
         "language": "he",
         "lemma": "צַדִּיק",
         "morph": "HAamsa",
@@ -42,7 +76,7 @@
           "existing": "9dq",
           "word": 1
         },
-        "gloss": "from righteousness his",
+        "gloss": "from his righteousness",
         "language": "he",
         "lemma": "צְדָקָה",
         "morph": "HR/Ncfsc/Sp3ms",
@@ -58,7 +92,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and he will do",
+        "gloss": "and he does",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqq3ms",
@@ -72,9 +106,10 @@
       "analysis": {
         "entry": {
           "existing": "3wl",
+          "sense": "wrongdoing",
           "word": 1
         },
-        "gloss": "unrighteousness",
+        "gloss": "injustice",
         "language": "he",
         "lemma": "עָוֶל",
         "morph": "HNcbsa",
@@ -90,7 +125,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "and he will die",
+        "gloss": "then he will die",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HC/Vqq3ms",

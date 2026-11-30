@@ -1,6 +1,51 @@
 {
   "book": 14,
   "chapter": 39,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you will eat",
+        "position": 0
+      },
+      {
+        "gloss": "fat",
+        "position": 1
+      },
+      {
+        "gloss": "to satiety",
+        "position": 2
+      },
+      {
+        "gloss": "and you will drink",
+        "position": 3
+      },
+      {
+        "gloss": "blood",
+        "position": 4
+      },
+      {
+        "gloss": "to drunkenness",
+        "position": 5
+      },
+      {
+        "gloss": "from my sacrifice",
+        "position": 6
+      },
+      {
+        "gloss": "that",
+        "position": 7
+      },
+      {
+        "gloss": "I will have sacrificed",
+        "position": 8
+      },
+      {
+        "gloss": "for you",
+        "position": 9
+      }
+    ],
+    "translation": "[And you will eat|0] [fat|1] [to satiety|2], [and you will drink|3] [blood|4] [to drunkenness|5], [from my sacrifice|6] [that|7] [I will have sacrificed|8] [for you|9]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "and you will eat",
+        "gloss": "And you will eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HC/Vqq2mp",
@@ -104,9 +149,10 @@
       "analysis": {
         "entry": {
           "existing": "zb7",
+          "sense": "yahwehs-sacrifice",
           "word": 1
         },
-        "gloss": "from sacrifice my",
+        "gloss": "from my sacrifice",
         "language": "he",
         "lemma": "זֶבַח",
         "morph": "HR/Ncmsc/Sp1cs",
@@ -122,7 +168,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -136,9 +182,10 @@
       "analysis": {
         "entry": {
           "existing": "zb7",
+          "sense": "slaughter-in-judgment",
           "word": 2
         },
-        "gloss": "I have sacrificed",
+        "gloss": "I will have sacrificed",
         "language": "he",
         "lemma": "זָבַח",
         "morph": "HVqp1cs",

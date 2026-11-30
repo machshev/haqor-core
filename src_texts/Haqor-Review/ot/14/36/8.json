@@ -1,6 +1,59 @@
 {
   "book": 14,
   "chapter": 36,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But you",
+        "position": 0
+      },
+      {
+        "gloss": "mountains of",
+        "position": 1
+      },
+      {
+        "gloss": "Israel",
+        "position": 2
+      },
+      {
+        "gloss": "your branch",
+        "position": 3
+      },
+      {
+        "gloss": "you will give",
+        "position": 4
+      },
+      {
+        "gloss": "and your fruit",
+        "position": 5
+      },
+      {
+        "gloss": "you will bear",
+        "position": 6
+      },
+      {
+        "gloss": "for my people",
+        "position": 7
+      },
+      {
+        "gloss": "Israel",
+        "position": 8
+      },
+      {
+        "gloss": "for",
+        "position": 9
+      },
+      {
+        "gloss": "they have drawn near",
+        "position": 10
+      },
+      {
+        "gloss": "to come",
+        "position": 11
+      }
+    ],
+    "translation": "[But you|0], [mountains of|1] [Israel|2], [you will give|4] [your branch|3], [and|5] [you will bear|6] [your fruit|5] [for my people|7] [Israel|8], [for|9] [they have drawn near|10] [to come|11]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "2nt",
           "word": 1
         },
-        "gloss": "and you",
+        "gloss": "But you",
         "language": "he",
         "lemma": "אַתֶּם",
         "morph": "HC/Pp2mp",
@@ -26,7 +79,7 @@
           "existing": "hrr",
           "word": 0
         },
-        "gloss": "O mountains of",
+        "gloss": "mountains of",
         "language": "he",
         "lemma": "הַר",
         "morph": "HNcmpc",
@@ -56,9 +109,10 @@
       "analysis": {
         "entry": {
           "existing": "3np",
+          "sense": "branching-growth",
           "word": 0
         },
-        "gloss": "branches your",
+        "gloss": "your branch",
         "language": "he",
         "lemma": "עָנָף",
         "morph": "HNcmsc/Sp2mp",
@@ -74,7 +128,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "you will extend",
+        "gloss": "you will give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqi2mp",
@@ -90,7 +144,7 @@
           "existing": "prh",
           "word": 0
         },
-        "gloss": "and fruit your",
+        "gloss": "and your fruit",
         "language": "he",
         "lemma": "פְּרִי",
         "morph": "HC/Ncmsc/Sp2mp",
@@ -122,7 +176,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "for people my",
+        "gloss": "for my people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HR/Ncmsc/Sp1cs",
@@ -170,7 +224,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "they have brought near",
+        "gloss": "they have drawn near",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HVpp3cp",

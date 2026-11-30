@@ -1,6 +1,59 @@
 {
   "book": 14,
   "chapter": 33,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "You rely",
+        "position": 0
+      },
+      {
+        "gloss": "on",
+        "position": 1
+      },
+      {
+        "gloss": "your sword",
+        "position": 2
+      },
+      {
+        "gloss": "you have done",
+        "position": 3
+      },
+      {
+        "gloss": "an abomination",
+        "position": 4
+      },
+      {
+        "gloss": "and each of you",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "the wife of",
+        "position": 7
+      },
+      {
+        "gloss": "his neighbor",
+        "position": 8
+      },
+      {
+        "gloss": "has defiled",
+        "position": 9
+      },
+      {
+        "gloss": "and the land",
+        "position": 10
+      },
+      {
+        "gloss": "will you possess",
+        "position": 11
+      }
+    ],
+    "translation": "[You rely|0] [on|1] [your sword|2]; [you have done|3] [an abomination|4]; [and each of you|5] [has defiled|9] {([object|6])} [the wife of|7] [his neighbor|8]—[and|10] [will you possess|11] [the land|10]?’"
+  },
   "source": "ot",
   "verse": 26,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "3md",
           "word": 0
         },
-        "gloss": "you have stood",
+        "gloss": "You rely",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HVqp2mp",
@@ -42,7 +95,7 @@
           "existing": "7rb",
           "word": 0
         },
-        "gloss": "sword your",
+        "gloss": "your sword",
         "language": "he",
         "lemma": "חֶרֶב",
         "morph": "HNcfsc/Sp2mp",
@@ -72,9 +125,10 @@
       "analysis": {
         "entry": {
           "existing": "t3b",
+          "sense": "abominable-deed",
           "word": 0
         },
-        "gloss": "abomination",
+        "gloss": "an abomination",
         "language": "he",
         "lemma": "תּוֹעֵבָה",
         "morph": "HNcfsa",
@@ -90,7 +144,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "and everyone",
+        "gloss": "and each of you",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HC/Ncmsa",
@@ -106,7 +160,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +192,7 @@
           "existing": "r3h",
           "word": 1
         },
-        "gloss": "neighbor his",
+        "gloss": "his neighbor",
         "language": "he",
         "lemma": "רֵעַ",
         "morph": "HNcmsc/Sp3ms",
@@ -154,7 +208,7 @@
           "existing": "6m2",
           "word": 0
         },
-        "gloss": "you have defiled",
+        "gloss": "has defiled",
         "language": "he",
         "lemma": "טָמֵא",
         "morph": "HVpp2mp",
@@ -186,7 +240,7 @@
           "existing": "yrx",
           "word": 0
         },
-        "gloss": "will you possess?",
+        "gloss": "will you possess",
         "language": "he",
         "lemma": "יָרַשׁ",
         "morph": "HVqi2mp",

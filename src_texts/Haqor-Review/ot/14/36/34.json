@@ -1,6 +1,51 @@
 {
   "book": 14,
   "chapter": 36,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And the land",
+        "position": 0
+      },
+      {
+        "gloss": "desolated",
+        "position": 1
+      },
+      {
+        "gloss": "will be worked",
+        "position": 2
+      },
+      {
+        "gloss": "in place of",
+        "position": 3
+      },
+      {
+        "gloss": "which",
+        "position": 4
+      },
+      {
+        "gloss": "it was",
+        "position": 5
+      },
+      {
+        "gloss": "a desolation",
+        "position": 6
+      },
+      {
+        "gloss": "to the eyes of",
+        "position": 7
+      },
+      {
+        "gloss": "everyone",
+        "position": 8
+      },
+      {
+        "gloss": "passing by",
+        "position": 9
+      }
+    ],
+    "translation": "[And the|0] [desolated|1] [land|0] [will be worked|2], [in place of|3] [which|4] [it was|5] [a desolation|6] [to the eyes of|7] [everyone|8] [passing by|9]."
+  },
   "source": "ot",
   "verse": 34,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "and the land",
+        "gloss": "And the land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HC/Td/Ncbsa",
@@ -24,6 +69,7 @@
       "analysis": {
         "entry": {
           "existing": "xmm",
+          "sense": "n-desolated",
           "word": 0
         },
         "gloss": "desolated",
@@ -40,9 +86,10 @@
       "analysis": {
         "entry": {
           "existing": "3bd",
+          "sense": "be-worked-tilled",
           "word": 1
         },
-        "gloss": "it will be tilled",
+        "gloss": "will be worked",
         "language": "he",
         "lemma": "עָבַד",
         "morph": "HVNi3fs",
@@ -74,7 +121,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "which",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -104,6 +151,7 @@
       "analysis": {
         "entry": {
           "existing": "xmm",
+          "sense": "shemamah-waste",
           "word": 1
         },
         "gloss": "a desolation",
@@ -138,7 +186,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "every",
+        "gloss": "everyone",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -154,7 +202,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "one who passes by",
+        "gloss": "passing by",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVqrmsa",

@@ -1,6 +1,55 @@
 {
   "book": 14,
   "chapter": 36,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I will multiply",
+        "position": 0
+      },
+      {
+        "gloss": "on you",
+        "position": 1
+      },
+      {
+        "gloss": "man",
+        "position": 2
+      },
+      {
+        "gloss": "all",
+        "position": 3
+      },
+      {
+        "gloss": "the house of",
+        "position": 4
+      },
+      {
+        "gloss": "Israel",
+        "position": 5
+      },
+      {
+        "gloss": "all of it",
+        "position": 6
+      },
+      {
+        "gloss": "And will be inhabited",
+        "position": 7
+      },
+      {
+        "gloss": "the cities",
+        "position": 8
+      },
+      {
+        "gloss": "and the ruins",
+        "position": 9
+      },
+      {
+        "gloss": "will be built",
+        "position": 10
+      }
+    ],
+    "translation": "[And I will multiply|0] [man|2] [on you|1], [all|3] [the house of|4] [Israel|5], [all of it|6]. [And|7] [the cities|8] [will be inhabited|7], [and the ruins|9] [will be built|10]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -8,9 +57,10 @@
       "analysis": {
         "entry": {
           "existing": "rbh",
+          "sense": "make-many",
           "word": 0
         },
-        "gloss": "and I will multiply",
+        "gloss": "And I will multiply",
         "language": "he",
         "lemma": "רָבָה",
         "morph": "HC/Vhq1cs",
@@ -42,7 +92,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "humans",
+        "gloss": "man",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HNcmsa",
@@ -120,9 +170,10 @@
       "analysis": {
         "entry": {
           "existing": "yxb",
+          "sense": "inhabited-niphal",
           "word": 0
         },
-        "gloss": "and they will be inhabited",
+        "gloss": "And will be inhabited",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HC/VNq3cp",
@@ -152,9 +203,10 @@
       "analysis": {
         "entry": {
           "existing": "7rb",
+          "sense": "chorbah-ruin",
           "word": 2
         },
-        "gloss": "and the waste places",
+        "gloss": "and the ruins",
         "language": "he",
         "lemma": "חָרְבָּה",
         "morph": "HC/Td/Ncfpa",
@@ -170,7 +222,7 @@
           "existing": "bnh",
           "word": 2
         },
-        "gloss": "they will be rebuilt",
+        "gloss": "will be built",
         "language": "he",
         "lemma": "בָּנָה",
         "morph": "HVNi3fp",

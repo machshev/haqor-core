@@ -1,6 +1,83 @@
 {
   "book": 14,
   "chapter": 44,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And a widow",
+        "position": 0
+      },
+      {
+        "gloss": "or a divorced woman",
+        "position": 1
+      },
+      {
+        "gloss": "not",
+        "position": 2
+      },
+      {
+        "gloss": "they shall take",
+        "position": 3
+      },
+      {
+        "gloss": "for themselves",
+        "position": 4
+      },
+      {
+        "gloss": "as wives",
+        "position": 5
+      },
+      {
+        "gloss": "but",
+        "position": 6
+      },
+      {
+        "gloss": "rather",
+        "position": 7
+      },
+      {
+        "gloss": "virgins",
+        "position": 8
+      },
+      {
+        "gloss": "from the seed of",
+        "position": 9
+      },
+      {
+        "gloss": "the house of",
+        "position": 10
+      },
+      {
+        "gloss": "Israel",
+        "position": 11
+      },
+      {
+        "gloss": "But the widow",
+        "position": 12
+      },
+      {
+        "gloss": "who",
+        "position": 13
+      },
+      {
+        "gloss": "is",
+        "position": 14
+      },
+      {
+        "gloss": "a widow",
+        "position": 15
+      },
+      {
+        "gloss": "from a priest",
+        "position": 16
+      },
+      {
+        "gloss": "they may take",
+        "position": 17
+      }
+    ],
+    "translation": "[And a widow|0] [or a divorced|1] {[woman|1]} [they shall|3] [not|2] [take|3] [for themselves|4] [as wives|5], [but|6] [rather|7] [virgins|8] [from the seed of|9] [the house of|10] [Israel|11]. [But the widow|12] [who|13] [is|14] [a widow|15] [from a priest|16] [they may take|17]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "2lmn",
           "word": 0
         },
-        "gloss": "and a widow",
+        "gloss": "And a widow",
         "language": "he",
         "lemma": "אַלְמָנָה",
         "morph": "HC/Ncfsa",
@@ -24,9 +101,10 @@
       "analysis": {
         "entry": {
           "existing": "grx",
+          "sense": "garash-divorced",
           "word": 1
         },
-        "gloss": "and a divorced woman",
+        "gloss": "or a divorced woman",
         "language": "he",
         "lemma": "גָּרַשׁ",
         "morph": "HC/Vqsfsa",
@@ -58,7 +136,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "they will take",
+        "gloss": "they shall take",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVqi3mp",
@@ -90,7 +168,7 @@
           "existing": "2nx",
           "word": 1
         },
-        "gloss": "to wives",
+        "gloss": "as wives",
         "language": "he",
         "lemma": "נָשִׁים",
         "morph": "HR/Ncfpa",
@@ -106,7 +184,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "but",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -122,7 +200,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "except",
+        "gloss": "rather",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -154,7 +232,7 @@
           "existing": "zr3",
           "word": 0
         },
-        "gloss": "from the offspring of",
+        "gloss": "from the seed of",
         "language": "he",
         "lemma": "זֶרַע",
         "morph": "HR/Ncmsc",
@@ -202,7 +280,7 @@
           "existing": "2lmn",
           "word": 0
         },
-        "gloss": "and the widow",
+        "gloss": "But the widow",
         "language": "he",
         "lemma": "אַלְמָנָה",
         "morph": "HC/Td/Ncfsa",
@@ -234,7 +312,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "she will be",
+        "gloss": "is",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3fs",
@@ -282,7 +360,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "they will take",
+        "gloss": "they may take",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVqi3mp",

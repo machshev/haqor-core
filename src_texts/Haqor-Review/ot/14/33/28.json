@@ -1,6 +1,63 @@
 {
   "book": 14,
   "chapter": 33,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I will make",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the land",
+        "position": 2
+      },
+      {
+        "gloss": "a desolation",
+        "position": 3
+      },
+      {
+        "gloss": "and a waste",
+        "position": 4
+      },
+      {
+        "gloss": "and will cease",
+        "position": 5
+      },
+      {
+        "gloss": "the pride of",
+        "position": 6
+      },
+      {
+        "gloss": "her strength",
+        "position": 7
+      },
+      {
+        "gloss": "and will be desolate",
+        "position": 8
+      },
+      {
+        "gloss": "the mountains of",
+        "position": 9
+      },
+      {
+        "gloss": "Israel",
+        "position": 10
+      },
+      {
+        "gloss": "from there being no one",
+        "position": 11
+      },
+      {
+        "gloss": "passing over",
+        "position": 12
+      }
+    ],
+    "translation": "[And I will make|0] {([object|1])} [the land|2] [a desolation|3] [and a waste|4], [and|5] [the pride of|6] [her strength|7] [will cease|5], [and|8] [the mountains of|9] [Israel|10] [will be desolate|8], [from there being no one|11] [passing over|12]."
+  },
   "source": "ot",
   "verse": 28,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and I will make",
+        "gloss": "And I will make",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqq1cs",
@@ -26,7 +83,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -56,6 +113,7 @@
       "analysis": {
         "entry": {
           "existing": "xmm",
+          "sense": "shemamah-waste",
           "word": 1
         },
         "gloss": "a desolation",
@@ -72,6 +130,7 @@
       "analysis": {
         "entry": {
           "existing": "xmm",
+          "sense": "meshammah-waste",
           "word": 4
         },
         "gloss": "and a waste",
@@ -88,9 +147,10 @@
       "analysis": {
         "entry": {
           "existing": "xbt",
+          "sense": "be-brought-to-an",
           "word": 1
         },
-        "gloss": "and it will cease",
+        "gloss": "and will cease",
         "language": "he",
         "lemma": "שָׁבַת",
         "morph": "HC/VNq3ms",
@@ -120,9 +180,10 @@
       "analysis": {
         "entry": {
           "existing": "3zz",
+          "sense": "oz-strength",
           "word": 0
         },
-        "gloss": "strength its",
+        "gloss": "her strength",
         "language": "he",
         "lemma": "עֹז",
         "morph": "HNcmsc/Sp3fs",
@@ -136,9 +197,10 @@
       "analysis": {
         "entry": {
           "existing": "xmm",
+          "sense": "q-desolate",
           "word": 0
         },
-        "gloss": "and they will be desolate",
+        "gloss": "and will be desolate",
         "language": "he",
         "lemma": "שָׁמֵם",
         "morph": "HC/Vqq3cp",
@@ -186,7 +248,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "from not",
+        "gloss": "from there being no one",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HR/Tn",
@@ -202,7 +264,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "one who passes by",
+        "gloss": "passing over",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HVqrmsa",

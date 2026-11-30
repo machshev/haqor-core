@@ -1,6 +1,95 @@
 {
   "book": 14,
   "chapter": 45,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Thus",
+        "position": 0
+      },
+      {
+        "gloss": "says",
+        "position": 1
+      },
+      {
+        "gloss": "the Lord",
+        "position": 2
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 3
+      },
+      {
+        "gloss": "Enough",
+        "position": 4
+      },
+      {
+        "gloss": "for you",
+        "position": 5
+      },
+      {
+        "gloss": "princes of",
+        "position": 6
+      },
+      {
+        "gloss": "Israel",
+        "position": 7
+      },
+      {
+        "gloss": "violence",
+        "position": 8
+      },
+      {
+        "gloss": "and destruction",
+        "position": 9
+      },
+      {
+        "gloss": "Remove",
+        "position": 10
+      },
+      {
+        "gloss": "and justice",
+        "position": 11
+      },
+      {
+        "gloss": "and righteousness",
+        "position": 12
+      },
+      {
+        "gloss": "do",
+        "position": 13
+      },
+      {
+        "gloss": "Lift up",
+        "position": 14
+      },
+      {
+        "gloss": "your evictions",
+        "position": 15
+      },
+      {
+        "gloss": "from upon",
+        "position": 16
+      },
+      {
+        "gloss": "my people",
+        "position": 17
+      },
+      {
+        "gloss": "the declaration of",
+        "position": 18
+      },
+      {
+        "gloss": "the Lord",
+        "position": 19
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 20
+      }
+    ],
+    "translation": "[Thus|0] [says|1] [the Lord|2] [Yahweh|3], “[Enough|4] [for you|5], [princes of|6] [Israel|7]! [Remove|10] [violence|8] [and destruction|9], [and|11] [do|13] [justice|11] [and righteousness|12]. [Lift up|14] [your evictions|15] [from upon|16] [my people|17]”—[the declaration of|18] [the Lord|19] [Yahweh|20]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "kh",
           "word": 0
         },
-        "gloss": "thus",
+        "gloss": "Thus",
         "language": "he",
         "lemma": "כֹּה",
         "morph": "HD",
@@ -26,7 +115,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "he says",
+        "gloss": "says",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -72,9 +161,10 @@
       "analysis": {
         "entry": {
           "existing": "rbb",
+          "sense": "enough",
           "word": 0
         },
-        "gloss": "enough",
+        "gloss": "Enough",
         "language": "he",
         "lemma": "רַב",
         "morph": "HAamsa",
@@ -104,9 +194,10 @@
       "analysis": {
         "entry": {
           "existing": "nc2",
+          "sense": "prince-david",
           "word": 1
         },
-        "gloss": "O princes of",
+        "gloss": "princes of",
         "language": "he",
         "lemma": "נָשִׂיא",
         "morph": "HNcmpc",
@@ -138,7 +229,7 @@
           "existing": "7ms",
           "word": 0
         },
-        "gloss": "injustice",
+        "gloss": "violence",
         "language": "he",
         "lemma": "חָמָס",
         "morph": "HNcmsa",
@@ -152,9 +243,10 @@
       "analysis": {
         "entry": {
           "existing": "xdd",
+          "sense": "shod-violence",
           "word": 1
         },
-        "gloss": "and violence",
+        "gloss": "and destruction",
         "language": "he",
         "lemma": "שֹׁד",
         "morph": "HC/Ncmsa",
@@ -170,7 +262,7 @@
           "existing": "swr",
           "word": 0
         },
-        "gloss": "remove",
+        "gloss": "Remove",
         "language": "he",
         "lemma": "סוּר",
         "morph": "HVhv2mp",
@@ -216,6 +308,7 @@
       "analysis": {
         "entry": {
           "existing": "3ch",
+          "sense": "do-carry-out",
           "word": 0
         },
         "gloss": "do",
@@ -232,9 +325,10 @@
       "analysis": {
         "entry": {
           "existing": "rwm",
+          "sense": "take-off",
           "word": 0
         },
-        "gloss": "remove",
+        "gloss": "Lift up",
         "language": "he",
         "lemma": "רוּם",
         "morph": "HVhv2mp",
@@ -248,9 +342,10 @@
       "analysis": {
         "entry": {
           "existing": "grx",
+          "sense": "eviction",
           "word": 3
         },
-        "gloss": "eviction your",
+        "gloss": "your evictions",
         "language": "he",
         "lemma": "גְּרֻשָׁה",
         "morph": "HNcfpc/Sp2mp",
@@ -266,7 +361,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "from on",
+        "gloss": "from upon",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/R",
@@ -282,7 +377,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people my",
+        "gloss": "my people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsc/Sp1cs",
@@ -298,7 +393,7 @@
           "existing": "n2m",
           "word": 0
         },
-        "gloss": "the utterance of",
+        "gloss": "the declaration of",
         "language": "he",
         "lemma": "נְאֻם",
         "morph": "HNcmsc",

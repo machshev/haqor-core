@@ -1,6 +1,63 @@
 {
   "book": 14,
   "chapter": 33,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "object",
+        "position": 0
+      },
+      {
+        "gloss": "the sound of",
+        "position": 1
+      },
+      {
+        "gloss": "the shofar",
+        "position": 2
+      },
+      {
+        "gloss": "He heard",
+        "position": 3
+      },
+      {
+        "gloss": "but no",
+        "position": 4
+      },
+      {
+        "gloss": "took warning",
+        "position": 5
+      },
+      {
+        "gloss": "His blood",
+        "position": 6
+      },
+      {
+        "gloss": "on him",
+        "position": 7
+      },
+      {
+        "gloss": "will be",
+        "position": 8
+      },
+      {
+        "gloss": "But if he",
+        "position": 9
+      },
+      {
+        "gloss": "had taken warning",
+        "position": 10
+      },
+      {
+        "gloss": "his life",
+        "position": 11
+      },
+      {
+        "gloss": "he would have saved",
+        "position": 12
+      }
+    ],
+    "translation": "[He heard|3] {([object|0])} [the sound of|1] [the shofar|2] [but|4] [took|5] [no|4] [warning|5]. [His blood|6] [will be|8] [on him|7]. [But if he|9] [had taken warning|10], [he would have saved|12] [his life|11]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +99,7 @@
           "existing": "xpr",
           "word": 0
         },
-        "gloss": "the trumpet",
+        "gloss": "the shofar",
         "language": "he",
         "lemma": "שׁוֹפָר",
         "morph": "HTd/Ncmsa",
@@ -58,7 +115,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "he heard",
+        "gloss": "He heard",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HVqp3ms",
@@ -74,7 +131,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "but no",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -90,7 +147,7 @@
           "existing": "zhr",
           "word": 0
         },
-        "gloss": "he took warning",
+        "gloss": "took warning",
         "language": "he",
         "lemma": "זָהַר",
         "morph": "HVNp3ms",
@@ -106,7 +163,7 @@
           "existing": "dm",
           "word": 0
         },
-        "gloss": "blood his",
+        "gloss": "His blood",
         "language": "he",
         "lemma": "דָּם",
         "morph": "HNcmsc/Sp3ms",
@@ -138,7 +195,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will be",
+        "gloss": "will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -154,7 +211,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "and he",
+        "gloss": "But if he",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HC/Pp3ms",
@@ -170,7 +227,7 @@
           "existing": "zhr",
           "word": 0
         },
-        "gloss": "he had taken warning",
+        "gloss": "had taken warning",
         "language": "he",
         "lemma": "זָהַר",
         "morph": "HVNrmsa",
@@ -186,7 +243,7 @@
           "existing": "npx",
           "word": 0
         },
-        "gloss": "life his",
+        "gloss": "his life",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsc/Sp3ms",
@@ -202,7 +259,7 @@
           "existing": "ml6",
           "word": 0
         },
-        "gloss": "he delivered",
+        "gloss": "he would have saved",
         "language": "he",
         "lemma": "מָלַט",
         "morph": "HVpp3ms",

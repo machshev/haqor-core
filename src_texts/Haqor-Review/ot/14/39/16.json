@@ -1,6 +1,35 @@
 {
   "book": 14,
   "chapter": 39,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And also",
+        "position": 0
+      },
+      {
+        "gloss": "the name of",
+        "position": 1
+      },
+      {
+        "gloss": "a city",
+        "position": 2
+      },
+      {
+        "gloss": "Hamonah is",
+        "position": 3
+      },
+      {
+        "gloss": "And they will cleanse",
+        "position": 4
+      },
+      {
+        "gloss": "the land",
+        "position": 5
+      }
+    ],
+    "translation": "([And also|0] [Hamonah|3] {[is|3]} [the name of|1] [a city|2].) ‘[And they will cleanse|4] [the land|5].’"
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +39,7 @@
           "existing": "gmm",
           "word": 0
         },
-        "gloss": "and also",
+        "gloss": "And also",
         "language": "he",
         "lemma": "גַּם",
         "morph": "HC/Ta",
@@ -60,7 +89,7 @@
           },
           "word": 0
         },
-        "gloss": "is Hamonah",
+        "gloss": "Hamonah is",
         "language": "he",
         "lemma": "הֲמוֹנָהֿ",
         "morph": "HNp",
@@ -75,9 +104,10 @@
       "analysis": {
         "entry": {
           "existing": "6hr",
+          "sense": "cleanse",
           "word": 0
         },
-        "gloss": "and they will cleanse",
+        "gloss": "And they will cleanse",
         "language": "he",
         "lemma": "טָהֵר",
         "morph": "HC/Vpq3cp",

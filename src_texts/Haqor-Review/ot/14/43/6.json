@@ -1,6 +1,43 @@
 {
   "book": 14,
   "chapter": 43,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I heard",
+        "position": 0
+      },
+      {
+        "gloss": "one speaking",
+        "position": 1
+      },
+      {
+        "gloss": "to me",
+        "position": 2
+      },
+      {
+        "gloss": "from the house",
+        "position": 3
+      },
+      {
+        "gloss": "and a man",
+        "position": 4
+      },
+      {
+        "gloss": "was",
+        "position": 5
+      },
+      {
+        "gloss": "standing",
+        "position": 6
+      },
+      {
+        "gloss": "beside me",
+        "position": 7
+      }
+    ],
+    "translation": "[And I heard|0] [one speaking|1] [to me|2] [from the house|3], [and a man|4] [was|5] [standing|6] [beside me|7]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "and I heard",
+        "gloss": "And I heard",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HC/Vqw1cs",
@@ -24,9 +61,10 @@
       "analysis": {
         "entry": {
           "existing": "dbr",
+          "sense": "voice-speaking",
           "word": 1
         },
-        "gloss": "one who spoke",
+        "gloss": "one speaking",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVtrmsa",
@@ -90,7 +128,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "he was",
+        "gloss": "was",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3ms",

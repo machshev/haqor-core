@@ -1,6 +1,59 @@
 {
   "book": 14,
   "chapter": 40,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he spoke",
+        "position": 0
+      },
+      {
+        "gloss": "to me",
+        "position": 1
+      },
+      {
+        "gloss": "This",
+        "position": 2
+      },
+      {
+        "gloss": "is the chamber",
+        "position": 3
+      },
+      {
+        "gloss": "whose",
+        "position": 4
+      },
+      {
+        "gloss": "face",
+        "position": 5
+      },
+      {
+        "gloss": "is the way of",
+        "position": 6
+      },
+      {
+        "gloss": "the south",
+        "position": 7
+      },
+      {
+        "gloss": "for the priests",
+        "position": 8
+      },
+      {
+        "gloss": "the ones keeping",
+        "position": 9
+      },
+      {
+        "gloss": "the charge of",
+        "position": 10
+      },
+      {
+        "gloss": "the house",
+        "position": 11
+      }
+    ],
+    "translation": "[And he spoke|0] [to me|1], “[This|2] {[is|3]} [the chamber|3], [whose|4] [face|5] {[is|6]} [the way of|6] [the south|7], [for the priests|8], [the ones keeping|9] [the charge of|10] [the house|11]."
+  },
   "source": "ot",
   "verse": 45,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "and he spoke",
+        "gloss": "And he spoke",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HC/Vpw3ms",
@@ -40,9 +93,10 @@
       "analysis": {
         "entry": {
           "existing": "zh",
+          "sense": "this-feminine",
           "word": 1
         },
-        "gloss": "this",
+        "gloss": "This",
         "language": "he",
         "lemma": "זֹה",
         "morph": "HPdxms",
@@ -58,7 +112,7 @@
           "existing": "lxk",
           "word": 0
         },
-        "gloss": "the room",
+        "gloss": "is the chamber",
         "language": "he",
         "lemma": "לִשְׁכָּה",
         "morph": "HTd/Ncfsa",
@@ -74,7 +128,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "whose",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -90,7 +144,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "face its",
+        "gloss": "face",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HNcbpc/Sp3fs",
@@ -106,7 +160,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "is the direction",
+        "gloss": "is the way of",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HNcbsc",
@@ -138,7 +192,7 @@
           "existing": "khn",
           "word": 0
         },
-        "gloss": "is for the priests",
+        "gloss": "for the priests",
         "language": "he",
         "lemma": "כֹּהֵן",
         "morph": "HRd/Ncmpa",
@@ -154,7 +208,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "who keep",
+        "gloss": "the ones keeping",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HVqrmpc",

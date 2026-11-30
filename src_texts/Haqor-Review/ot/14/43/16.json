@@ -1,6 +1,55 @@
 {
   "book": 14,
   "chapter": 43,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The altar hearth",
+        "position": 0
+      },
+      {
+        "gloss": "cubits and two more",
+        "position": 1
+      },
+      {
+        "gloss": "is ten",
+        "position": 2
+      },
+      {
+        "gloss": "long",
+        "position": 3
+      },
+      {
+        "gloss": "by cubits and two more",
+        "position": 4
+      },
+      {
+        "gloss": "ten",
+        "position": 5
+      },
+      {
+        "gloss": "wide",
+        "position": 6
+      },
+      {
+        "gloss": "square",
+        "position": 7
+      },
+      {
+        "gloss": "on",
+        "position": 8
+      },
+      {
+        "gloss": "all four",
+        "position": 9
+      },
+      {
+        "gloss": "sides",
+        "position": 10
+      }
+    ],
+    "translation": "[The altar hearth|0] [is ten|2] [cubits and two more|1] [long|3] [by|4] [ten|5] [cubits and two more|4] [wide|6], [square|7] [on|8] [all four|9] [sides|10]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "2rh",
           "word": 5
         },
-        "gloss": "and the altar hearth",
+        "gloss": "The altar hearth",
         "language": "he",
         "lemma": "אֲרִאֵיל",
         "morph": "HC/Td/Ncmsa",
@@ -26,7 +75,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "is two plus",
+        "gloss": "cubits and two more",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HAcfda",
@@ -42,7 +91,7 @@
           "existing": "3cr",
           "word": 0
         },
-        "gloss": "ten cubits",
+        "gloss": "is ten",
         "language": "he",
         "lemma": "עָשָׂר",
         "morph": "HAcfsa",
@@ -58,7 +107,7 @@
           "existing": "2rk",
           "word": 0
         },
-        "gloss": "the length",
+        "gloss": "long",
         "language": "he",
         "lemma": "אֹרֶךְ",
         "morph": "HNcmsa",
@@ -74,7 +123,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "by two plus",
+        "gloss": "by cubits and two more",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HR/Acfda",
@@ -90,7 +139,7 @@
           "existing": "3cr",
           "word": 0
         },
-        "gloss": "ten cubits",
+        "gloss": "ten",
         "language": "he",
         "lemma": "עָשָׂר",
         "morph": "HAcfsa",
@@ -106,7 +155,7 @@
           "existing": "r7b",
           "word": 0
         },
-        "gloss": "the breadth",
+        "gloss": "wide",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HNcmsa",
@@ -120,6 +169,7 @@
       "analysis": {
         "entry": {
           "existing": "rb3",
+          "sense": "square",
           "word": 6
         },
         "gloss": "square",
@@ -138,7 +188,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "on",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -154,7 +204,7 @@
           "existing": "rb3",
           "word": 0
         },
-        "gloss": "the four",
+        "gloss": "all four",
         "language": "he",
         "lemma": "אַרְבַּע",
         "morph": "HAcmsc",
@@ -168,9 +218,10 @@
       "analysis": {
         "entry": {
           "existing": "rb3",
+          "sense": "sides",
           "word": 4
         },
-        "gloss": "sides its",
+        "gloss": "sides",
         "language": "he",
         "lemma": "רֶבַע",
         "morph": "HNcmpc/Sp3ms",

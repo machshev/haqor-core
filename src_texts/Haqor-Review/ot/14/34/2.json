@@ -1,6 +1,111 @@
 {
   "book": 14,
   "chapter": 34,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Son of",
+        "position": 0
+      },
+      {
+        "gloss": "man",
+        "position": 1
+      },
+      {
+        "gloss": "prophesy",
+        "position": 2
+      },
+      {
+        "gloss": "against",
+        "position": 3
+      },
+      {
+        "gloss": "the shepherds of",
+        "position": 4
+      },
+      {
+        "gloss": "Israel",
+        "position": 5
+      },
+      {
+        "gloss": "Prophesy",
+        "position": 6
+      },
+      {
+        "gloss": "and you shall say",
+        "position": 7
+      },
+      {
+        "gloss": "to them",
+        "position": 8
+      },
+      {
+        "gloss": "to the shepherds",
+        "position": 9
+      },
+      {
+        "gloss": "Thus",
+        "position": 10
+      },
+      {
+        "gloss": "says",
+        "position": 11
+      },
+      {
+        "gloss": "the Lord",
+        "position": 12
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 13
+      },
+      {
+        "gloss": "Woe",
+        "position": 14
+      },
+      {
+        "gloss": "shepherds of",
+        "position": 15
+      },
+      {
+        "gloss": "Israel",
+        "position": 16
+      },
+      {
+        "gloss": "who",
+        "position": 17
+      },
+      {
+        "gloss": "have been",
+        "position": 18
+      },
+      {
+        "gloss": "shepherding",
+        "position": 19
+      },
+      {
+        "gloss": "themselves",
+        "position": 20
+      },
+      {
+        "gloss": "Should not",
+        "position": 21
+      },
+      {
+        "gloss": "the flock",
+        "position": 22
+      },
+      {
+        "gloss": "shepherd",
+        "position": 23
+      },
+      {
+        "gloss": "the shepherds",
+        "position": 24
+      }
+    ],
+    "translation": "“[Son of|0] [man|1], [prophesy|2] [against|3] [the shepherds of|4] [Israel|5]. [Prophesy|6] [and you shall say|7] [to them|8], [to the shepherds|9], ‘[Thus|10] [says|11] [the Lord|12] [Yahweh|13]: [Woe|14], [shepherds of|15] [Israel|16] [who|17] [have been|18] [shepherding|19] [themselves|20]! [Should not|21] [the shepherds|24] [shepherd|23] [the flock|22]?"
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +115,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "O son of",
+        "gloss": "Son of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -26,7 +131,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "humankind",
+        "gloss": "man",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HNcmsa",
@@ -58,7 +163,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "against",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -106,7 +211,7 @@
           "existing": "nb2",
           "word": 1
         },
-        "gloss": "prophesy",
+        "gloss": "Prophesy",
         "language": "he",
         "lemma": "נָבָא",
         "morph": "HVNv2ms",
@@ -122,7 +227,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and you will say",
+        "gloss": "and you shall say",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqq2ms",
@@ -170,7 +275,7 @@
           "existing": "kh",
           "word": 0
         },
-        "gloss": "thus",
+        "gloss": "Thus",
         "language": "he",
         "lemma": "כֹּה",
         "morph": "HD",
@@ -186,7 +291,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "he says",
+        "gloss": "says",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -234,7 +339,7 @@
           "existing": "hwy",
           "word": 0
         },
-        "gloss": "woe to!",
+        "gloss": "Woe",
         "language": "he",
         "lemma": "הוֹי",
         "morph": "HTj",
@@ -250,7 +355,7 @@
           "existing": "r3h",
           "word": 0
         },
-        "gloss": "the shepherds of",
+        "gloss": "shepherds of",
         "language": "he",
         "lemma": "רָעָה",
         "morph": "HVqrmpc",
@@ -298,7 +403,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "they have been",
+        "gloss": "have been",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3cp",
@@ -330,7 +435,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← themselves",
+        "gloss": "themselves",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",
@@ -346,7 +451,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "¿ not",
+        "gloss": "Should not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTi/Tn",
@@ -360,6 +465,7 @@
       "analysis": {
         "entry": {
           "existing": "92n",
+          "sense": "flock-people",
           "word": 0
         },
         "gloss": "the flock",
@@ -378,7 +484,7 @@
           "existing": "r3h",
           "word": 0
         },
-        "gloss": "will they shepherd",
+        "gloss": "shepherd",
         "language": "he",
         "lemma": "רָעָה",
         "morph": "HVqi3mp",

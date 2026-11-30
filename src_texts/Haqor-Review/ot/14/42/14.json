@@ -1,6 +1,107 @@
 {
   "book": 14,
   "chapter": 42,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In their going",
+        "position": 0
+      },
+      {
+        "gloss": "the priests",
+        "position": 1
+      },
+      {
+        "gloss": "not",
+        "position": 2
+      },
+      {
+        "gloss": "they do go out",
+        "position": 3
+      },
+      {
+        "gloss": "from the holy place",
+        "position": 4
+      },
+      {
+        "gloss": "to",
+        "position": 5
+      },
+      {
+        "gloss": "the courtyard",
+        "position": 6
+      },
+      {
+        "gloss": "outer",
+        "position": 7
+      },
+      {
+        "gloss": "and there",
+        "position": 8
+      },
+      {
+        "gloss": "they shall leave",
+        "position": 9
+      },
+      {
+        "gloss": "their clothes",
+        "position": 10
+      },
+      {
+        "gloss": "which",
+        "position": 11
+      },
+      {
+        "gloss": "they minister",
+        "position": 12
+      },
+      {
+        "gloss": "in",
+        "position": 13
+      },
+      {
+        "gloss": "for",
+        "position": 14
+      },
+      {
+        "gloss": "are holy",
+        "position": 15
+      },
+      {
+        "gloss": "they",
+        "position": 16
+      },
+      {
+        "gloss": "They put on",
+        "position": 17
+      },
+      {
+        "gloss": "clothes",
+        "position": 18
+      },
+      {
+        "gloss": "other",
+        "position": 19
+      },
+      {
+        "gloss": "and they come near",
+        "position": 20
+      },
+      {
+        "gloss": "to",
+        "position": 21
+      },
+      {
+        "gloss": "what is",
+        "position": 22
+      },
+      {
+        "gloss": "for the people",
+        "position": 23
+      }
+    ],
+    "translation": "[In their going|0], [the priests|1], [they do|3] [not|2] [go out|3] [from the holy place|4] [to|5] [the|6] [outer|7] [courtyard|6], [and there|8] [they shall leave|9] [their clothes|10] [in|13] [which|11] [they minister|12], [for|14] [they|16] {[are|15]} [holy|15]. [They put on|17] [other|19] [clothes|18], [and they come near|20] [to|21] [what|22] {[is|22]} [for the people|23].”"
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +111,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "when go they",
+        "gloss": "In their going",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HR/Vqc/Sp3mp",
@@ -42,7 +143,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -58,7 +159,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "they will go out",
+        "gloss": "they do go out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HVqi3mp",
@@ -90,7 +191,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "into",
+        "gloss": "to",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -120,6 +221,7 @@
       "analysis": {
         "entry": {
           "existing": "7w9",
+          "sense": "outer",
           "word": 1
         },
         "gloss": "outer",
@@ -154,7 +256,7 @@
           "existing": "nw7",
           "word": 0
         },
-        "gloss": "they will set down",
+        "gloss": "they shall leave",
         "language": "he",
         "lemma": "נוּחַ",
         "morph": "HVhi3mp",
@@ -170,7 +272,7 @@
           "existing": "bgd",
           "word": 0
         },
-        "gloss": "clothes their",
+        "gloss": "their clothes",
         "language": "he",
         "lemma": "בֶּגֶד",
         "morph": "HNcmpc/Sp3mp",
@@ -200,9 +302,10 @@
       "analysis": {
         "entry": {
           "existing": "xrt",
+          "sense": "minister-garments-vessels",
           "word": 0
         },
-        "gloss": "they will serve",
+        "gloss": "they minister",
         "language": "he",
         "lemma": "שָׁרַת",
         "morph": "HVpi3mp",
@@ -218,7 +321,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "in them",
+        "gloss": "in",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3fp",
@@ -250,7 +353,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "are a holy thing",
+        "gloss": "are holy",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HNcmsa",
@@ -280,9 +383,10 @@
       "analysis": {
         "entry": {
           "existing": "lbx",
+          "sense": "put-on-wear",
           "word": 0
         },
-        "gloss": "and they will put on",
+        "gloss": "They put on",
         "language": "he",
         "lemma": "לָבֵשׁ",
         "morph": "HC/Vqq3cp",
@@ -330,7 +434,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "and they will draw near",
+        "gloss": "and they come near",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HC/Vqq3cp",
@@ -362,7 +466,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that which",
+        "gloss": "what is",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -378,7 +482,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "is for the people",
+        "gloss": "for the people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HRd/Ncmsa",

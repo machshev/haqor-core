@@ -1,6 +1,63 @@
 {
   "book": 14,
   "chapter": 46,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In the four",
+        "position": 0
+      },
+      {
+        "gloss": "corners of",
+        "position": 1
+      },
+      {
+        "gloss": "the courtyard",
+        "position": 2
+      },
+      {
+        "gloss": "were courtyards",
+        "position": 3
+      },
+      {
+        "gloss": "enclosed",
+        "position": 4
+      },
+      {
+        "gloss": "40",
+        "position": 5
+      },
+      {
+        "gloss": "in length",
+        "position": 6
+      },
+      {
+        "gloss": "and 30",
+        "position": 7
+      },
+      {
+        "gloss": "in width",
+        "position": 8
+      },
+      {
+        "gloss": "measurement was",
+        "position": 9
+      },
+      {
+        "gloss": "One",
+        "position": 10
+      },
+      {
+        "gloss": "for the four of them",
+        "position": 11
+      },
+      {
+        "gloss": "cornered",
+        "position": 12
+      }
+    ],
+    "translation": "[In the four|0] [corners of|1] [the courtyard|2] {[were|3]} [enclosed|4] [courtyards|3], [40|5] [in length|6] [and 30|7] [in width|8]. [One|10] [measurement|9] {[was|9]} [for the four of them|11], [cornered|12]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "rb3",
           "word": 0
         },
-        "gloss": "were in the four",
+        "gloss": "In the four",
         "language": "he",
         "lemma": "אַרְבַּע",
         "morph": "HR/Acmsc",
@@ -26,7 +83,7 @@
           "existing": "q93",
           "word": 3
         },
-        "gloss": "the corners of",
+        "gloss": "corners of",
         "language": "he",
         "lemma": "מִקְצֹעַ",
         "morph": "HNcmpc",
@@ -58,7 +115,7 @@
           "existing": "79r",
           "word": 0
         },
-        "gloss": "courtyards",
+        "gloss": "were courtyards",
         "language": "he",
         "lemma": "חָצֵר",
         "morph": "HNcbpa",
@@ -72,6 +129,7 @@
       "analysis": {
         "entry": {
           "existing": "q6r",
+          "sense": "enclosed",
           "word": 10
         },
         "gloss": "enclosed",
@@ -90,7 +148,7 @@
           "existing": "rb3",
           "word": 1
         },
-        "gloss": "was forty cubits",
+        "gloss": "40",
         "language": "he",
         "lemma": "אַרְבָּעִים",
         "morph": "HAcbpa",
@@ -106,7 +164,7 @@
           "existing": "2rk",
           "word": 0
         },
-        "gloss": "the length",
+        "gloss": "in length",
         "language": "he",
         "lemma": "אֹרֶךְ",
         "morph": "HNcmsa",
@@ -122,7 +180,7 @@
           "existing": "xlx",
           "word": 1
         },
-        "gloss": "and was thirty cubits",
+        "gloss": "and 30",
         "language": "he",
         "lemma": "שְׁלֹשִׁים",
         "morph": "HC/Acbpa",
@@ -138,7 +196,7 @@
           "existing": "r7b",
           "word": 0
         },
-        "gloss": "the breadth",
+        "gloss": "in width",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HNcmsa",
@@ -154,7 +212,7 @@
           "existing": "mdd",
           "word": 0
         },
-        "gloss": "measurement",
+        "gloss": "measurement was",
         "language": "he",
         "lemma": "מִדָּה",
         "morph": "HNcfsa",
@@ -170,7 +228,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "one",
+        "gloss": "One",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HAcfsa",
@@ -186,7 +244,7 @@
           "existing": "rb3",
           "word": 0
         },
-        "gloss": "belonged to the four of them",
+        "gloss": "for the four of them",
         "language": "he",
         "lemma": "אַרְבַּע",
         "morph": "HR/Acmsc/Sp3mp",
@@ -200,9 +258,10 @@
       "analysis": {
         "entry": {
           "existing": "q93",
+          "sense": "cornered",
           "word": 0
         },
-        "gloss": "set in corners",
+        "gloss": "cornered",
         "language": "he",
         "lemma": "קָצַע",
         "morph": "HVHsfpa",

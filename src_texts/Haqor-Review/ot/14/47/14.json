@@ -1,6 +1,71 @@
 {
   "book": 14,
   "chapter": 47,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you shall inherit",
+        "position": 0
+      },
+      {
+        "gloss": "it",
+        "position": 1
+      },
+      {
+        "gloss": "each",
+        "position": 2
+      },
+      {
+        "gloss": "equally with his brother",
+        "position": 3
+      },
+      {
+        "gloss": "which",
+        "position": 4
+      },
+      {
+        "gloss": "I lifted up",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "my hand",
+        "position": 7
+      },
+      {
+        "gloss": "to give it",
+        "position": 8
+      },
+      {
+        "gloss": "to your fathers",
+        "position": 9
+      },
+      {
+        "gloss": "And will fall",
+        "position": 10
+      },
+      {
+        "gloss": "land",
+        "position": 11
+      },
+      {
+        "gloss": "this",
+        "position": 12
+      },
+      {
+        "gloss": "to you",
+        "position": 13
+      },
+      {
+        "gloss": "as an inheritance",
+        "position": 14
+      }
+    ],
+    "translation": "[And you shall inherit|0] [it|1], [each|2] [equally with his brother|3], [which|4] [I lifted up|5] {([object|6])} [my hand|7] [to give it|8] [to your fathers|9]. [And|10] [this|12] [land|11] [will fall|10] [to you|13] [as an inheritance|14]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -8,9 +73,10 @@
       "analysis": {
         "entry": {
           "existing": "n7l",
+          "sense": "receive-a-holding-inherit",
           "word": 2
         },
-        "gloss": "and you will divide as possession",
+        "gloss": "And you shall inherit",
         "language": "he",
         "lemma": "נָחַל",
         "morph": "HC/Vqq2mp",
@@ -26,7 +92,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← it",
+        "gloss": "it",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3fs",
@@ -56,9 +122,10 @@
       "analysis": {
         "entry": {
           "existing": "27h",
+          "sense": "one-another",
           "word": 0
         },
-        "gloss": "like brother his",
+        "gloss": "equally with his brother",
         "language": "he",
         "lemma": "אָח",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -106,7 +173,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +189,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hand my",
+        "gloss": "my hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp1cs",
@@ -154,7 +221,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "to ancestors your",
+        "gloss": "to your fathers",
         "language": "he",
         "lemma": "אָב",
         "morph": "HR/Ncmpc/Sp2mp",
@@ -168,9 +235,10 @@
       "analysis": {
         "entry": {
           "existing": "npl",
+          "sense": "fall-to-lot",
           "word": 0
         },
-        "gloss": "and it will fall",
+        "gloss": "And will fall",
         "language": "he",
         "lemma": "נָפַל",
         "morph": "HC/Vqq3fs",
@@ -186,7 +254,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "the land",
+        "gloss": "land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HTd/Ncbsa",
@@ -234,7 +302,7 @@
           "existing": "n7l",
           "word": 0
         },
-        "gloss": "an inheritance",
+        "gloss": "as an inheritance",
         "language": "he",
         "lemma": "נַחֲלָה",
         "morph": "HR/Ncfsa",

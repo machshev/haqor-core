@@ -1,6 +1,75 @@
 {
   "book": 14,
   "chapter": 41,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And the face of",
+        "position": 0
+      },
+      {
+        "gloss": "a man",
+        "position": 1
+      },
+      {
+        "gloss": "was to",
+        "position": 2
+      },
+      {
+        "gloss": "the palm tree",
+        "position": 3
+      },
+      {
+        "gloss": "on one side",
+        "position": 4
+      },
+      {
+        "gloss": "and the face of",
+        "position": 5
+      },
+      {
+        "gloss": "a young lion",
+        "position": 6
+      },
+      {
+        "gloss": "was to",
+        "position": 7
+      },
+      {
+        "gloss": "the palm tree",
+        "position": 8
+      },
+      {
+        "gloss": "on the other",
+        "position": 9
+      },
+      {
+        "gloss": "It was made",
+        "position": 10
+      },
+      {
+        "gloss": "to",
+        "position": 11
+      },
+      {
+        "gloss": "all",
+        "position": 12
+      },
+      {
+        "gloss": "the house",
+        "position": 13
+      },
+      {
+        "gloss": "all",
+        "position": 14
+      },
+      {
+        "gloss": "around",
+        "position": 15
+      }
+    ],
+    "translation": "[And the face of|0] [a man|1] {[was|2]} [to|2] [the palm tree|3] [on one side|4], [and the face of|5] [a young lion|6] {[was|7]} [to|7] [the palm tree|8] [on the other|9]. {[It was|10]} [made|10] [to|11] [all|12] [the house|13] [all|14] [around|15]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "and the face of",
+        "gloss": "And the face of",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HC/Ncbpc",
@@ -26,7 +95,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "a human",
+        "gloss": "a man",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HNcmsa",
@@ -56,6 +125,7 @@
       "analysis": {
         "entry": {
           "existing": "tmr",
+          "sense": "palm-figure",
           "word": 1
         },
         "gloss": "the palm tree",
@@ -74,7 +144,7 @@
           "existing": "ph",
           "word": 5
         },
-        "gloss": "from here",
+        "gloss": "on one side",
         "language": "he",
         "lemma": "פֹּה",
         "morph": "HR/D",
@@ -136,6 +206,7 @@
       "analysis": {
         "entry": {
           "existing": "tmr",
+          "sense": "palm-figure",
           "word": 1
         },
         "gloss": "the palm tree",
@@ -154,7 +225,7 @@
           "existing": "ph",
           "word": 5
         },
-        "gloss": "from here",
+        "gloss": "on the other",
         "language": "he",
         "lemma": "פֹּה",
         "morph": "HR/D",
@@ -170,7 +241,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "it was done",
+        "gloss": "It was made",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqsmsa",
@@ -234,7 +305,7 @@
           "existing": "sbb",
           "word": 0
         },
-        "gloss": "all around",
+        "gloss": "all",
         "language": "he",
         "lemma": "סָבִיב",
         "morph": "HNcbsa",
@@ -250,7 +321,7 @@
           "existing": "sbb",
           "word": 0
         },
-        "gloss": "all around",
+        "gloss": "around",
         "language": "he",
         "lemma": "סָבִיב",
         "morph": "HNcbsa",

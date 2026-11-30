@@ -1,6 +1,75 @@
 {
   "book": 14,
   "chapter": 34,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Is it too little",
+        "position": 0
+      },
+      {
+        "gloss": "for you",
+        "position": 1
+      },
+      {
+        "gloss": "the pasture",
+        "position": 2
+      },
+      {
+        "gloss": "good",
+        "position": 3
+      },
+      {
+        "gloss": "that you graze",
+        "position": 4
+      },
+      {
+        "gloss": "and the rest of",
+        "position": 5
+      },
+      {
+        "gloss": "your pastures",
+        "position": 6
+      },
+      {
+        "gloss": "you trample",
+        "position": 7
+      },
+      {
+        "gloss": "with your feet",
+        "position": 8
+      },
+      {
+        "gloss": "and the clear",
+        "position": 9
+      },
+      {
+        "gloss": "water",
+        "position": 10
+      },
+      {
+        "gloss": "you drink",
+        "position": 11
+      },
+      {
+        "gloss": "and",
+        "position": 12
+      },
+      {
+        "gloss": "the remaining ones",
+        "position": 13
+      },
+      {
+        "gloss": "with your feet",
+        "position": 14
+      },
+      {
+        "gloss": "you muddy",
+        "position": 15
+      }
+    ],
+    "translation": "{[Is it|0]} [too little|0] [for you|1] {[that|4]} [you graze|4] [the|2] [good|3] [pasture|2], [and the rest of|5] [your pastures|6] [you trample|7] [with your feet|8], [and|9] [you drink|11] [the clear|9] [water|10], [and|12] [the remaining ones|13] [with your feet|14] [you muddy|15]?"
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "m36",
           "word": 0
         },
-        "gloss": "¿ too little",
+        "gloss": "Is it too little",
         "language": "he",
         "lemma": "מְעַט",
         "morph": "HTi/Ncmsa",
@@ -40,9 +109,10 @@
       "analysis": {
         "entry": {
           "existing": "r3h",
+          "sense": "pasture-grazing-ground",
           "word": 2
         },
-        "gloss": "is the pasture",
+        "gloss": "the pasture",
         "language": "he",
         "lemma": "מִרְעֶה",
         "morph": "HTd/Ncmsa",
@@ -74,7 +144,7 @@
           "existing": "r3h",
           "word": 0
         },
-        "gloss": "which you are grazing",
+        "gloss": "that you graze",
         "language": "he",
         "lemma": "רָעָה",
         "morph": "HVqi2mp",
@@ -104,9 +174,10 @@
       "analysis": {
         "entry": {
           "existing": "r3h",
+          "sense": "pasture-grazing-ground",
           "word": 2
         },
-        "gloss": "pasture your",
+        "gloss": "your pastures",
         "language": "he",
         "lemma": "מִרְעֶה",
         "morph": "HNcmpc/Sp2mp",
@@ -120,9 +191,10 @@
       "analysis": {
         "entry": {
           "existing": "rms",
+          "sense": "tread",
           "word": 0
         },
-        "gloss": "you are trampling",
+        "gloss": "you trample",
         "language": "he",
         "lemma": "רָמַס",
         "morph": "HVqi2mp",
@@ -138,7 +210,7 @@
           "existing": "rgl",
           "word": 0
         },
-        "gloss": "with feet your",
+        "gloss": "with your feet",
         "language": "he",
         "lemma": "רֶגֶל",
         "morph": "HR/Ncfdc/Sp2mp",
@@ -156,7 +228,7 @@
           },
           "word": 1
         },
-        "gloss": "and clearness of",
+        "gloss": "and the clear",
         "language": "he",
         "lemma": "מִשְׁקָע",
         "morph": "HC/Ncmsc",
@@ -172,7 +244,7 @@
           "existing": "mym",
           "word": 0
         },
-        "gloss": "waters",
+        "gloss": "water",
         "language": "he",
         "lemma": "מַיִם",
         "morph": "HNcmpa",
@@ -186,9 +258,10 @@
       "analysis": {
         "entry": {
           "existing": "xth",
+          "sense": "drink-water",
           "word": 0
         },
-        "gloss": "which you are drinking",
+        "gloss": "you drink",
         "language": "he",
         "lemma": "שָׁתָה",
         "morph": "HVqi2mp",
@@ -204,7 +277,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -220,7 +293,7 @@
           "existing": "ytr",
           "word": 0
         },
-        "gloss": "those which are left",
+        "gloss": "the remaining ones",
         "language": "he",
         "lemma": "יָתַר",
         "morph": "HTd/VNrmpa",
@@ -236,7 +309,7 @@
           "existing": "rgl",
           "word": 0
         },
-        "gloss": "with feet your",
+        "gloss": "with your feet",
         "language": "he",
         "lemma": "רֶגֶל",
         "morph": "HR/Ncfdc/Sp2mp",
@@ -249,16 +322,15 @@
     {
       "analysis": {
         "entry": {
-          "draft": {
-            "article_id": "rpc"
-          },
+          "existing": "rps",
+          "sense": "trample-muddy",
           "word": 0
         },
-        "gloss": "you are fouling !",
+        "gloss": "you muddy",
         "language": "he",
-        "lemma": "רָפַשׂ",
+        "lemma": "רָפַס",
         "morph": "HVqi2mp/Sn",
-        "root": "רפשׂ",
+        "root": "רפס",
         "segments": "תִּרְפֹּשׂוּ/ן"
       },
       "position": 15,

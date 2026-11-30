@@ -1,6 +1,43 @@
 {
   "book": 14,
   "chapter": 39,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I will strike",
+        "position": 0
+      },
+      {
+        "gloss": "your bow",
+        "position": 1
+      },
+      {
+        "gloss": "from hand",
+        "position": 2
+      },
+      {
+        "gloss": "your left",
+        "position": 3
+      },
+      {
+        "gloss": "and your arrows",
+        "position": 4
+      },
+      {
+        "gloss": "from hand",
+        "position": 5
+      },
+      {
+        "gloss": "your right",
+        "position": 6
+      },
+      {
+        "gloss": "I will make fall",
+        "position": 7
+      }
+    ],
+    "translation": "[And I will strike|0] [your bow|1] [from|2] [your left|3] [hand|2], [and|4] [I will make|7] [your arrows|4] [fall|7] [from|5] [your right|6] [hand|5]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "nkh",
           "word": 0
         },
-        "gloss": "and I will strike",
+        "gloss": "And I will strike",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HC/Vhq1cs",
@@ -26,7 +63,7 @@
           "existing": "qxt",
           "word": 0
         },
-        "gloss": "bow your",
+        "gloss": "your bow",
         "language": "he",
         "lemma": "קֶשֶׁת",
         "morph": "HNcfsc/Sp2ms",
@@ -42,7 +79,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "from the hand of",
+        "gloss": "from hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc",
@@ -58,7 +95,7 @@
           "existing": "cm2l",
           "word": 0
         },
-        "gloss": "left your",
+        "gloss": "your left",
         "language": "he",
         "lemma": "שְׂמֹאל",
         "morph": "HNcmsc/Sp2ms",
@@ -74,7 +111,7 @@
           "existing": "799",
           "word": 0
         },
-        "gloss": "and arrows your",
+        "gloss": "and your arrows",
         "language": "he",
         "lemma": "חֵץ",
         "morph": "HC/Ncmpc/Sp2ms",
@@ -90,7 +127,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "from the hand of",
+        "gloss": "from hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc",
@@ -104,9 +141,10 @@
       "analysis": {
         "entry": {
           "existing": "ymn",
+          "sense": "right-hand",
           "word": 0
         },
-        "gloss": "right your",
+        "gloss": "your right",
         "language": "he",
         "lemma": "יָמִין",
         "morph": "HNcfsc/Sp2ms",
@@ -120,6 +158,7 @@
       "analysis": {
         "entry": {
           "existing": "npl",
+          "sense": "cause-fall",
           "word": 0
         },
         "gloss": "I will make fall",

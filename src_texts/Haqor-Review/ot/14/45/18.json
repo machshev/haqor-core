@@ -1,6 +1,71 @@
 {
   "book": 14,
   "chapter": 45,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Thus",
+        "position": 0
+      },
+      {
+        "gloss": "says",
+        "position": 1
+      },
+      {
+        "gloss": "the Lord",
+        "position": 2
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 3
+      },
+      {
+        "gloss": "In the first month",
+        "position": 4
+      },
+      {
+        "gloss": "on the first",
+        "position": 5
+      },
+      {
+        "gloss": "of the month",
+        "position": 6
+      },
+      {
+        "gloss": "you shall take",
+        "position": 7
+      },
+      {
+        "gloss": "a bull",
+        "position": 8
+      },
+      {
+        "gloss": "a son of",
+        "position": 9
+      },
+      {
+        "gloss": "the cattle",
+        "position": 10
+      },
+      {
+        "gloss": "perfect",
+        "position": 11
+      },
+      {
+        "gloss": "and you shall purify",
+        "position": 12
+      },
+      {
+        "gloss": "object",
+        "position": 13
+      },
+      {
+        "gloss": "the sanctuary",
+        "position": 14
+      }
+    ],
+    "translation": "[Thus|0] [says|1] [the Lord|2] [Yahweh|3], “[In the first|4] {[month|4]}, [on the first|5] [of the month|6], [you shall take|7] [a bull|8], [a son of|9] [the cattle|10], [perfect|11], [and you shall purify|12] {([object|13])} [the sanctuary|14]."
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "kh",
           "word": 0
         },
-        "gloss": "thus",
+        "gloss": "Thus",
         "language": "he",
         "lemma": "כֹּה",
         "morph": "HD",
@@ -26,7 +91,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "he says",
+        "gloss": "says",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -74,7 +139,7 @@
           "existing": "r2x",
           "word": 1
         },
-        "gloss": "in the first month",
+        "gloss": "In the first month",
         "language": "he",
         "lemma": "רִאשׁוֹן",
         "morph": "HRd/Aamsa",
@@ -90,7 +155,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "on day one",
+        "gloss": "on the first",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HR/Acmsa",
@@ -122,7 +187,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "you will take",
+        "gloss": "you shall take",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVqi2ms",
@@ -138,7 +203,7 @@
           "existing": "prr",
           "word": 0
         },
-        "gloss": "a young bull",
+        "gloss": "a bull",
         "language": "he",
         "lemma": "פַּר",
         "morph": "HNcmsa",
@@ -154,7 +219,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "a young one of",
+        "gloss": "a son of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -170,7 +235,7 @@
           "existing": "bqr",
           "word": 1
         },
-        "gloss": "cattle",
+        "gloss": "the cattle",
         "language": "he",
         "lemma": "בָּקָר",
         "morph": "HNcbsa",
@@ -186,7 +251,7 @@
           "existing": "tmm",
           "word": 0
         },
-        "gloss": "unblemished",
+        "gloss": "perfect",
         "language": "he",
         "lemma": "תָּמִים",
         "morph": "HAamsa",
@@ -200,9 +265,10 @@
       "analysis": {
         "entry": {
           "existing": "762",
+          "sense": "piel-purify",
           "word": 1
         },
-        "gloss": "and you will cleanse from sin",
+        "gloss": "and you shall purify",
         "language": "he",
         "lemma": "חָטָא",
         "morph": "HC/Vpq2ms",
@@ -218,7 +284,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",

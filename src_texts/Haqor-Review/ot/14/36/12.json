@@ -1,6 +1,67 @@
 {
   "book": 14,
   "chapter": 36,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I will cause to walk",
+        "position": 0
+      },
+      {
+        "gloss": "on you",
+        "position": 1
+      },
+      {
+        "gloss": "man",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "my people",
+        "position": 4
+      },
+      {
+        "gloss": "Israel",
+        "position": 5
+      },
+      {
+        "gloss": "and they will possess you",
+        "position": 6
+      },
+      {
+        "gloss": "and you will be",
+        "position": 7
+      },
+      {
+        "gloss": "to them",
+        "position": 8
+      },
+      {
+        "gloss": "as an inheritance",
+        "position": 9
+      },
+      {
+        "gloss": "and no",
+        "position": 10
+      },
+      {
+        "gloss": "you will longer",
+        "position": 11
+      },
+      {
+        "gloss": "again",
+        "position": 12
+      },
+      {
+        "gloss": "bereave them",
+        "position": 13
+      }
+    ],
+    "translation": "[And I will cause|0] [man|2] [to walk|0] [on you|1], {([object|3])} [my people|4] [Israel|5], [and they will possess you|6], [and you will be|7] [to them|8] [as an inheritance|9], [and|10] [you will|11] [no|10] [longer|11] [bereave them|13] [again|12]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "hlk",
           "word": 0
         },
-        "gloss": "and I will cause to walk",
+        "gloss": "And I will cause to walk",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HC/Vhq1cs",
@@ -42,7 +103,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "humans",
+        "gloss": "man",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HNcmsa",
@@ -58,7 +119,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +135,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people my",
+        "gloss": "my people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsc/Sp1cs",
@@ -104,9 +165,10 @@
       "analysis": {
         "entry": {
           "existing": "yrx",
+          "sense": "inherit-the-land",
           "word": 0
         },
-        "gloss": "and they will dispossess you",
+        "gloss": "and they will possess you",
         "language": "he",
         "lemma": "יָרַשׁ",
         "morph": "HC/Vqq3cp/Sp2ms",
@@ -122,7 +184,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and you will become",
+        "gloss": "and you will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqq2ms",
@@ -138,7 +200,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "of them",
+        "gloss": "to them",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3mp",
@@ -154,7 +216,7 @@
           "existing": "n7l",
           "word": 0
         },
-        "gloss": "an inheritance",
+        "gloss": "as an inheritance",
         "language": "he",
         "lemma": "נַחֲלָה",
         "morph": "HR/Ncfsa",
@@ -170,7 +232,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "and no",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -186,7 +248,7 @@
           "existing": "ysp",
           "word": 0
         },
-        "gloss": "you will repeat",
+        "gloss": "you will longer",
         "language": "he",
         "lemma": "יָסַף",
         "morph": "HVhi2ms",
@@ -218,7 +280,7 @@
           "existing": "xkl",
           "word": 0
         },
-        "gloss": "to bereave them",
+        "gloss": "bereave them",
         "language": "he",
         "lemma": "שָׁכֹל",
         "morph": "HR/Vpc/Sp3mp",

@@ -1,6 +1,55 @@
 {
   "book": 14,
   "chapter": 42,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He measured",
+        "position": 0
+      },
+      {
+        "gloss": "the side of",
+        "position": 1
+      },
+      {
+        "gloss": "the east",
+        "position": 2
+      },
+      {
+        "gloss": "with the reed",
+        "position": 3
+      },
+      {
+        "gloss": "measuring",
+        "position": 4
+      },
+      {
+        "gloss": "five",
+        "position": 5
+      },
+      {
+        "gloss": "hundred",
+        "position": 6
+      },
+      {
+        "gloss": "reeds",
+        "position": 7
+      },
+      {
+        "gloss": "with the reed",
+        "position": 8
+      },
+      {
+        "gloss": "measuring",
+        "position": 9
+      },
+      {
+        "gloss": "around",
+        "position": 10
+      }
+    ],
+    "translation": "[He measured|0] [the side of|1] [the east|2] [with the|3] [measuring|4] [reed|3]: [five|5] [hundred|6] [reeds|7], [with the|8] [measuring|9] [reed|8] [around|10]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "mdd",
           "word": 1
         },
-        "gloss": "he measured",
+        "gloss": "He measured",
         "language": "he",
         "lemma": "מָדַד",
         "morph": "HVqp3ms",
@@ -40,6 +89,7 @@
       "analysis": {
         "entry": {
           "existing": "qdm",
+          "sense": "qadim-east",
           "word": 1
         },
         "gloss": "the east",
@@ -58,7 +108,7 @@
           "existing": "qnh",
           "word": 2
         },
-        "gloss": "with the reed of",
+        "gloss": "with the reed",
         "language": "he",
         "lemma": "קָנֶה",
         "morph": "HR/Ncmsc",
@@ -74,7 +124,7 @@
           "existing": "mdd",
           "word": 0
         },
-        "gloss": "measurement",
+        "gloss": "measuring",
         "language": "he",
         "lemma": "מִדָּה",
         "morph": "HTd/Ncfsa",
@@ -138,7 +188,7 @@
           "existing": "qnh",
           "word": 2
         },
-        "gloss": "by the reed of",
+        "gloss": "with the reed",
         "language": "he",
         "lemma": "קָנֶה",
         "morph": "HR/Ncmsc",
@@ -154,7 +204,7 @@
           "existing": "mdd",
           "word": 0
         },
-        "gloss": "measurement",
+        "gloss": "measuring",
         "language": "he",
         "lemma": "מִדָּה",
         "morph": "HTd/Ncfsa",
@@ -170,7 +220,7 @@
           "existing": "sbb",
           "word": 0
         },
-        "gloss": "all around",
+        "gloss": "around",
         "language": "he",
         "lemma": "סָבִיב",
         "morph": "HNcbsa",

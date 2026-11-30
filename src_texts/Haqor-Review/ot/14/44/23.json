@@ -1,6 +1,51 @@
 {
   "book": 14,
   "chapter": 44,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And",
+        "position": 0
+      },
+      {
+        "gloss": "my people",
+        "position": 1
+      },
+      {
+        "gloss": "they shall teach",
+        "position": 2
+      },
+      {
+        "gloss": "between",
+        "position": 3
+      },
+      {
+        "gloss": "the holy",
+        "position": 4
+      },
+      {
+        "gloss": "and the common",
+        "position": 5
+      },
+      {
+        "gloss": "and between",
+        "position": 6
+      },
+      {
+        "gloss": "the unclean",
+        "position": 7
+      },
+      {
+        "gloss": "and the clean",
+        "position": 8
+      },
+      {
+        "gloss": "they shall make them know",
+        "position": 9
+      }
+    ],
+    "translation": "[And|0] [they shall teach|2] [my people|1] [between|3] [the holy|4] [and the common|5], [and between|6] [the unclean|7] [and the clean|8] [they shall make them know|9]."
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "And",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -26,7 +71,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people my",
+        "gloss": "my people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsc/Sp1cs",
@@ -40,9 +85,10 @@
       "analysis": {
         "entry": {
           "existing": "yrh",
+          "sense": "teach",
           "word": 2
         },
-        "gloss": "they will instruct",
+        "gloss": "they shall teach",
         "language": "he",
         "lemma": "יָרָה",
         "morph": "HVhi3mp",
@@ -74,7 +120,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "a holy thing",
+        "gloss": "the holy",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HNcmsa",
@@ -88,9 +134,10 @@
       "analysis": {
         "entry": {
           "existing": "7ll",
+          "sense": "common",
           "word": 6
         },
-        "gloss": "and a profane thing",
+        "gloss": "and the common",
         "language": "he",
         "lemma": "חֹל",
         "morph": "HR/Ncmsa",
@@ -122,7 +169,7 @@
           "existing": "6m2",
           "word": 1
         },
-        "gloss": "an unclean thing",
+        "gloss": "the unclean",
         "language": "he",
         "lemma": "טָמֵא",
         "morph": "HAamsa",
@@ -136,9 +183,10 @@
       "analysis": {
         "entry": {
           "existing": "6hr",
+          "sense": "clean-by-law",
           "word": 1
         },
-        "gloss": "and a clean thing",
+        "gloss": "and the clean",
         "language": "he",
         "lemma": "טָהוֹר",
         "morph": "HR/Aamsa",
@@ -152,9 +200,10 @@
       "analysis": {
         "entry": {
           "existing": "yd3",
+          "sense": "teach",
           "word": 0
         },
-        "gloss": "they will make known to them",
+        "gloss": "they shall make them know",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVhi3mp/Sp3mp",

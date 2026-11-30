@@ -1,6 +1,51 @@
 {
   "book": 14,
   "chapter": 44,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he returned",
+        "position": 0
+      },
+      {
+        "gloss": "me",
+        "position": 1
+      },
+      {
+        "gloss": "the way of",
+        "position": 2
+      },
+      {
+        "gloss": "the gate of",
+        "position": 3
+      },
+      {
+        "gloss": "the holy place",
+        "position": 4
+      },
+      {
+        "gloss": "outer",
+        "position": 5
+      },
+      {
+        "gloss": "the one facing",
+        "position": 6
+      },
+      {
+        "gloss": "east",
+        "position": 7
+      },
+      {
+        "gloss": "and it",
+        "position": 8
+      },
+      {
+        "gloss": "was being shut",
+        "position": 9
+      }
+    ],
+    "translation": "[And he returned|0] [me|1] [the way of|2] [the gate of|3] [the|4] [outer|5] [holy place|4], [the one facing|6] [east|7], [and it|8] [was being shut|9]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "and he brought back",
+        "gloss": "And he returned",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HC/Vhw3ms",
@@ -26,7 +71,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← me",
+        "gloss": "me",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp1cs",
@@ -74,7 +119,7 @@
           "existing": "qdx",
           "word": 3
         },
-        "gloss": "the sanctuary",
+        "gloss": "the holy place",
         "language": "he",
         "lemma": "מִקְדָּשׁ",
         "morph": "HTd/Ncmsa",
@@ -88,6 +133,7 @@
       "analysis": {
         "entry": {
           "existing": "7w9",
+          "sense": "outer",
           "word": 1
         },
         "gloss": "outer",
@@ -104,9 +150,10 @@
       "analysis": {
         "entry": {
           "existing": "pnh",
+          "sense": "panah-facing",
           "word": 3
         },
-        "gloss": "which faces",
+        "gloss": "the one facing",
         "language": "he",
         "lemma": "פָּנָה",
         "morph": "HTd/Vqrmsa",
@@ -120,6 +167,7 @@
       "analysis": {
         "entry": {
           "existing": "qdm",
+          "sense": "qadim-east",
           "word": 1
         },
         "gloss": "east",
@@ -154,7 +202,7 @@
           "existing": "sgr",
           "word": 0
         },
-        "gloss": "was shut",
+        "gloss": "was being shut",
         "language": "he",
         "lemma": "סָגַר",
         "morph": "HVqsmsa",

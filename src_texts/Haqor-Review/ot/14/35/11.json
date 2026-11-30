@@ -1,6 +1,79 @@
 {
   "book": 14,
   "chapter": 35,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "therefore",
+        "position": 0
+      },
+      {
+        "gloss": "by life",
+        "position": 1
+      },
+      {
+        "gloss": "my",
+        "position": 2
+      },
+      {
+        "gloss": "the declaration of",
+        "position": 3
+      },
+      {
+        "gloss": "the Lord",
+        "position": 4
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 5
+      },
+      {
+        "gloss": "I will act",
+        "position": 6
+      },
+      {
+        "gloss": "according to your anger",
+        "position": 7
+      },
+      {
+        "gloss": "and according to your jealousy",
+        "position": 8
+      },
+      {
+        "gloss": "that",
+        "position": 9
+      },
+      {
+        "gloss": "you did",
+        "position": 10
+      },
+      {
+        "gloss": "out of your hatreds",
+        "position": 11
+      },
+      {
+        "gloss": "against them",
+        "position": 12
+      },
+      {
+        "gloss": "And I will make myself known",
+        "position": 13
+      },
+      {
+        "gloss": "among them",
+        "position": 14
+      },
+      {
+        "gloss": "just as",
+        "position": 15
+      },
+      {
+        "gloss": "I judge you",
+        "position": 16
+      }
+    ],
+    "translation": "[therefore|0], {[by|1]} [my|2] [life|1]—[the declaration of|3] [the Lord|4] [Yahweh|5]—[I will act|6] [according to your anger|7] [and according to your jealousy|8] [that|9] [you did|10] [out of your hatreds|11] [against them|12]. [And I will make myself known|13] [among them|14] [just as|15] [I judge you|16]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -26,7 +99,7 @@
           "existing": "7yh",
           "word": 0
         },
-        "gloss": "by the life",
+        "gloss": "by life",
         "language": "he",
         "lemma": "חַי",
         "morph": "HAamsa",
@@ -42,7 +115,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "of me",
+        "gloss": "my",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HPp1cs",
@@ -58,7 +131,7 @@
           "existing": "n2m",
           "word": 0
         },
-        "gloss": "the utterance of",
+        "gloss": "the declaration of",
         "language": "he",
         "lemma": "נְאֻם",
         "morph": "HNcmsc",
@@ -106,7 +179,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and I will act",
+        "gloss": "I will act",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqq1cs",
@@ -122,7 +195,7 @@
           "existing": "2np",
           "word": 0
         },
-        "gloss": "according to anger your",
+        "gloss": "according to your anger",
         "language": "he",
         "lemma": "אַף",
         "morph": "HR/Ncmsc/Sp2ms",
@@ -138,7 +211,7 @@
           "existing": "qn2",
           "word": 0
         },
-        "gloss": "and according to jealousy your",
+        "gloss": "and according to your jealousy",
         "language": "he",
         "lemma": "קִנְאָה",
         "morph": "HC/R/Ncfsc/Sp2ms",
@@ -154,7 +227,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -184,9 +257,10 @@
       "analysis": {
         "entry": {
           "existing": "cn2",
+          "sense": "hatred-between-persons",
           "word": 1
         },
-        "gloss": "from hatred your",
+        "gloss": "out of your hatreds",
         "language": "he",
         "lemma": "שִׂנְאָה",
         "morph": "HR/Ncfpc/Sp2ms",
@@ -202,7 +276,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "with them",
+        "gloss": "against them",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3mp",
@@ -216,9 +290,10 @@
       "analysis": {
         "entry": {
           "existing": "yd3",
+          "sense": "make-oneself-known-of",
           "word": 0
         },
-        "gloss": "and I will make myself known",
+        "gloss": "And I will make myself known",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HC/VNq1cs",
@@ -250,7 +325,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "when",
+        "gloss": "just as",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HR/Tr",
@@ -266,7 +341,7 @@
           "existing": "xp6",
           "word": 1
         },
-        "gloss": "I will judge you",
+        "gloss": "I judge you",
         "language": "he",
         "lemma": "שָׁפַט",
         "morph": "HVqi1cs/Sp2ms",

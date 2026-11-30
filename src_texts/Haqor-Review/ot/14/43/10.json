@@ -1,6 +1,67 @@
 {
   "book": 14,
   "chapter": 43,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "You",
+        "position": 0
+      },
+      {
+        "gloss": "son of",
+        "position": 1
+      },
+      {
+        "gloss": "man",
+        "position": 2
+      },
+      {
+        "gloss": "describe",
+        "position": 3
+      },
+      {
+        "gloss": "to",
+        "position": 4
+      },
+      {
+        "gloss": "the house of",
+        "position": 5
+      },
+      {
+        "gloss": "Israel",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "the temple",
+        "position": 8
+      },
+      {
+        "gloss": "and let them be humiliated",
+        "position": 9
+      },
+      {
+        "gloss": "from their iniquities",
+        "position": 10
+      },
+      {
+        "gloss": "and let them measure",
+        "position": 11
+      },
+      {
+        "gloss": "object",
+        "position": 12
+      },
+      {
+        "gloss": "the pattern",
+        "position": 13
+      }
+    ],
+    "translation": "[You|0], [son of|1] [man|2], [describe|3] {([object|7])} [the temple|8] [to|4] [the house of|5] [Israel|6], [and let them be humiliated|9] [from their iniquities|10], [and let them measure|11] {([object|12])} [the pattern|13]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "2nt",
           "word": 0
         },
-        "gloss": "you",
+        "gloss": "You",
         "language": "he",
         "lemma": "אַתָּה",
         "morph": "HPp2ms",
@@ -26,7 +87,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "O son of",
+        "gloss": "son of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -42,7 +103,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "humankind",
+        "gloss": "man",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HNcmsa",
@@ -58,7 +119,7 @@
           "existing": "ngd",
           "word": 0
         },
-        "gloss": "declare",
+        "gloss": "describe",
         "language": "he",
         "lemma": "נָגַד",
         "morph": "HVhv2ms",
@@ -74,7 +135,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "to",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +183,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -138,7 +199,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "the house",
+        "gloss": "the temple",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HTd/Ncmsa",
@@ -154,7 +215,7 @@
           "existing": "klm",
           "word": 0
         },
-        "gloss": "so they may be ashamed",
+        "gloss": "and let them be humiliated",
         "language": "he",
         "lemma": "כָּלַם",
         "morph": "HC/VNj3mp",
@@ -170,7 +231,7 @@
           "existing": "3wh",
           "word": 0
         },
-        "gloss": "from iniquities their",
+        "gloss": "from their iniquities",
         "language": "he",
         "lemma": "עָוֺן",
         "morph": "HR/Ncbpc/Sp3mp",
@@ -186,7 +247,7 @@
           "existing": "mdd",
           "word": 1
         },
-        "gloss": "and they will measure",
+        "gloss": "and let them measure",
         "language": "he",
         "lemma": "מָדַד",
         "morph": "HC/Vqq3cp",
@@ -202,7 +263,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -216,9 +277,10 @@
       "analysis": {
         "entry": {
           "existing": "tkn",
+          "sense": "pattern",
           "word": 3
         },
-        "gloss": "a pattern",
+        "gloss": "the pattern",
         "language": "he",
         "lemma": "תׇכְנִית",
         "morph": "HNcfsa",

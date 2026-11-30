@@ -1,23 +1,54 @@
 {
   "book": 14,
   "chapter": 43,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And the hearth",
+        "position": 0
+      },
+      {
+        "gloss": "is four",
+        "position": 1
+      },
+      {
+        "gloss": "cubits",
+        "position": 2
+      },
+      {
+        "gloss": "and from the hearth",
+        "position": 3
+      },
+      {
+        "gloss": "and upward",
+        "position": 4
+      },
+      {
+        "gloss": "the horns",
+        "position": 5
+      },
+      {
+        "gloss": "are four",
+        "position": 6
+      }
+    ],
+    "translation": "[And the hearth|0] {[is|1]} [four|1] [cubits|2], [and from the hearth|3] [and upward|4], [the horns|5] {[are|6]} [four|6]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
     {
       "analysis": {
         "entry": {
-          "draft": {
-            "article_id": "hr2l"
-          },
-          "word": 0
+          "existing": "2rh",
+          "sense": "altar-hearth",
+          "word": 5
         },
-        "gloss": "and the altar hearth",
+        "gloss": "And the hearth",
         "language": "he",
-        "lemma": "הַרְאֵל",
+        "lemma": "אֲרִאֵיל",
         "morph": "HC/Td/Ncmsa",
-        "root": "הראל",
-        "root_status": "compound filing key; derivation unestablished",
+        "root": "ארה",
         "segments": "וְ/הַ/הַרְאֵל"
       },
       "position": 0,
@@ -59,9 +90,10 @@
       "analysis": {
         "entry": {
           "existing": "2rh",
+          "sense": "altar-hearth",
           "word": 5
         },
-        "gloss": "hearth",
+        "gloss": "and from the hearth",
         "language": "he",
         "lemma": "אֲרִאֵיל",
         "morph": "HC/R/Td/Ncmsa",
@@ -77,7 +109,7 @@
           "existing": "3lh",
           "word": 3
         },
-        "gloss": "and upwards",
+        "gloss": "and upward",
         "language": "he",
         "lemma": "מַעַל",
         "morph": "HC/R/D/Sd",
@@ -109,7 +141,7 @@
           "existing": "rb3",
           "word": 0
         },
-        "gloss": "four",
+        "gloss": "are four",
         "language": "he",
         "lemma": "אַרְבַּע",
         "morph": "HAcfsa",

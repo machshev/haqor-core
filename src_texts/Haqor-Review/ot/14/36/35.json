@@ -1,6 +1,63 @@
 {
   "book": 14,
   "chapter": 36,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And they will say",
+        "position": 0
+      },
+      {
+        "gloss": "land",
+        "position": 1
+      },
+      {
+        "gloss": "This here",
+        "position": 2
+      },
+      {
+        "gloss": "desolated",
+        "position": 3
+      },
+      {
+        "gloss": "has become",
+        "position": 4
+      },
+      {
+        "gloss": "like the garden of",
+        "position": 5
+      },
+      {
+        "gloss": "Eden",
+        "position": 6
+      },
+      {
+        "gloss": "and cities",
+        "position": 7
+      },
+      {
+        "gloss": "the ruined",
+        "position": 8
+      },
+      {
+        "gloss": "and the desolated",
+        "position": 9
+      },
+      {
+        "gloss": "and the torn-down",
+        "position": 10
+      },
+      {
+        "gloss": "are fortified",
+        "position": 11
+      },
+      {
+        "gloss": "they are inhabited",
+        "position": 12
+      }
+    ],
+    "translation": "[And they will say|0], “[This here|2] [desolated|3] [land|1] [has become|4] [like the garden of|5] [Eden|6], [and|7] [the ruined|8] [and the desolated|9] [and the torn-down|10] [cities|7] {[are|11]} [fortified|11]; [they are inhabited|12].”"
+  },
   "source": "ot",
   "verse": 35,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and people will say",
+        "gloss": "And they will say",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqq3cp",
@@ -26,7 +83,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "the land",
+        "gloss": "land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HTd/Ncbsa",
@@ -40,9 +97,10 @@
       "analysis": {
         "entry": {
           "existing": "zh",
+          "sense": "this-land",
           "word": 5
         },
-        "gloss": "this",
+        "gloss": "This here",
         "language": "he",
         "lemma": "הַלֵּזוּ",
         "morph": "HPdxfs",
@@ -74,7 +132,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it has become",
+        "gloss": "has become",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3fs",
@@ -103,7 +161,7 @@
     {
       "analysis": {
         "entry": {
-          "existing": "3eedaen",
+          "existing": "3dn",
           "word": 0
         },
         "gloss": "Eden",
@@ -122,7 +180,7 @@
           "existing": "3yr",
           "word": 0
         },
-        "gloss": "and the cities",
+        "gloss": "and cities",
         "language": "he",
         "lemma": "עִיר",
         "morph": "HC/Td/Ncfpa",
@@ -136,9 +194,10 @@
       "analysis": {
         "entry": {
           "existing": "7rb",
+          "sense": "charev-adj-waste",
           "word": 4
         },
-        "gloss": "wasted",
+        "gloss": "the ruined",
         "language": "he",
         "lemma": "חָרֵב",
         "morph": "HTd/Aafpa",
@@ -154,7 +213,7 @@
           "existing": "xmm",
           "word": 0
         },
-        "gloss": "and desolated",
+        "gloss": "and the desolated",
         "language": "he",
         "lemma": "שָׁמֵם",
         "morph": "HC/Td/VNsfpa",
@@ -170,7 +229,7 @@
           "existing": "hrs",
           "word": 0
         },
-        "gloss": "and broken down",
+        "gloss": "and the torn-down",
         "language": "he",
         "lemma": "הָרַס",
         "morph": "HC/Td/VNsfpa",
@@ -202,7 +261,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "they have remained",
+        "gloss": "they are inhabited",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HVqp3cp",

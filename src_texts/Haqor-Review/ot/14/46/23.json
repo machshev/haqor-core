@@ -1,6 +1,51 @@
 {
   "book": 14,
   "chapter": 46,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And a row",
+        "position": 0
+      },
+      {
+        "gloss": "all",
+        "position": 1
+      },
+      {
+        "gloss": "was in them",
+        "position": 2
+      },
+      {
+        "gloss": "around",
+        "position": 3
+      },
+      {
+        "gloss": "for the four of them",
+        "position": 4
+      },
+      {
+        "gloss": "and cooking places",
+        "position": 5
+      },
+      {
+        "gloss": "were made",
+        "position": 6
+      },
+      {
+        "gloss": "under",
+        "position": 7
+      },
+      {
+        "gloss": "the rows",
+        "position": 8
+      },
+      {
+        "gloss": "all around",
+        "position": 9
+      }
+    ],
+    "translation": "[And a row|0] [was in them|2] [all|1] [around|3] [for the four of them|4]; [and cooking places|5] [were made|6] [under|7] [the rows|8] [all around|9]."
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "6wr",
           "word": 0
         },
-        "gloss": "and a row of stones",
+        "gloss": "And a row",
         "language": "he",
         "lemma": "טוּר",
         "morph": "HC/Ncmsc",
@@ -26,7 +71,7 @@
           "existing": "sbb",
           "word": 0
         },
-        "gloss": "was all around",
+        "gloss": "all",
         "language": "he",
         "lemma": "סָבִיב",
         "morph": "HNcbsa",
@@ -42,7 +87,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "in them",
+        "gloss": "was in them",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3mp",
@@ -74,7 +119,7 @@
           "existing": "rb3",
           "word": 0
         },
-        "gloss": "to the four of them",
+        "gloss": "for the four of them",
         "language": "he",
         "lemma": "אַרְבַּע",
         "morph": "HR/Acmsc/Sp3mp",
@@ -92,7 +137,7 @@
           },
           "word": 2
         },
-        "gloss": "and boiling places",
+        "gloss": "and cooking places",
         "language": "he",
         "lemma": "מְבַשְּׁלוֹת",
         "morph": "HC/Ncfpa",
@@ -108,7 +153,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "was made",
+        "gloss": "were made",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqsmsa",
@@ -138,9 +183,10 @@
       "analysis": {
         "entry": {
           "existing": "6wr",
+          "sense": "battlement-or-course",
           "word": 1
         },
-        "gloss": "the rows of stones",
+        "gloss": "the rows",
         "language": "he",
         "lemma": "טִירָה",
         "morph": "HTd/Ncfpa",

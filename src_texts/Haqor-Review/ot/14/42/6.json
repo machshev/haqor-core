@@ -1,6 +1,67 @@
 {
   "book": 14,
   "chapter": 42,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "were in three tiers",
+        "position": 1
+      },
+      {
+        "gloss": "they",
+        "position": 2
+      },
+      {
+        "gloss": "and had no",
+        "position": 3
+      },
+      {
+        "gloss": "they",
+        "position": 4
+      },
+      {
+        "gloss": "pillars",
+        "position": 5
+      },
+      {
+        "gloss": "like the pillars of",
+        "position": 6
+      },
+      {
+        "gloss": "the courtyards",
+        "position": 7
+      },
+      {
+        "gloss": "For",
+        "position": 8
+      },
+      {
+        "gloss": "that reason",
+        "position": 9
+      },
+      {
+        "gloss": "the upper level was set back",
+        "position": 10
+      },
+      {
+        "gloss": "from the lower",
+        "position": 11
+      },
+      {
+        "gloss": "and middle levels",
+        "position": 12
+      },
+      {
+        "gloss": "above the ground",
+        "position": 13
+      }
+    ],
+    "translation": "[For|0] [they|2] [were in three tiers|1], [and|3] [they|4] [had no|3] [pillars|5] [like the pillars of|6] [the courtyards|7]. [For|8] [that reason|9] [the upper level was set back|10] [from the lower|11] [and middle levels|12] [above the ground|13]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -24,9 +85,10 @@
       "analysis": {
         "entry": {
           "existing": "xlx",
+          "sense": "threefold",
           "word": 7
         },
-        "gloss": "were divided into three parts",
+        "gloss": "were in three tiers",
         "language": "he",
         "lemma": "שִׁלֵּשׁ",
         "morph": "HVPsfpa",
@@ -58,7 +120,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "and had no",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HC/Tn",
@@ -74,7 +136,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "belonged to them",
+        "gloss": "they",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3fp",
@@ -90,7 +152,7 @@
           "existing": "3md",
           "word": 1
         },
-        "gloss": "columns",
+        "gloss": "pillars",
         "language": "he",
         "lemma": "עַמּוּד",
         "morph": "HNcmpa",
@@ -106,7 +168,7 @@
           "existing": "3md",
           "word": 1
         },
-        "gloss": "like the columns of",
+        "gloss": "like the pillars of",
         "language": "he",
         "lemma": "עַמּוּד",
         "morph": "HR/Ncmpc",
@@ -138,7 +200,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "there-",
+        "gloss": "For",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -154,7 +216,7 @@
           "existing": "kwn",
           "word": 0
         },
-        "gloss": "-fore",
+        "gloss": "that reason",
         "language": "he",
         "lemma": "כֵּן",
         "morph": "HTm",
@@ -170,7 +232,7 @@
           "existing": "29l",
           "word": 1
         },
-        "gloss": "it was shortened",
+        "gloss": "the upper level was set back",
         "language": "he",
         "lemma": "אָצַל",
         "morph": "HVNp3ms",
@@ -186,7 +248,7 @@
           "existing": "t7t",
           "word": 2
         },
-        "gloss": "more than the lower rooms",
+        "gloss": "from the lower",
         "language": "he",
         "lemma": "תַּחְתּוֹן",
         "morph": "HR/Td/Aafpa",
@@ -200,9 +262,10 @@
       "analysis": {
         "entry": {
           "existing": "twk",
+          "sense": "middle-the-middle-one",
           "word": 1
         },
-        "gloss": "and more than the middle rooms",
+        "gloss": "and middle levels",
         "language": "he",
         "lemma": "תִּיכוֹן",
         "morph": "HC/R/Td/Aafpa",
@@ -218,7 +281,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "from the ground",
+        "gloss": "above the ground",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HR/Td/Ncbsa",

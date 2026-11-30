@@ -1,6 +1,127 @@
 {
   "book": 14,
   "chapter": 47,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it will be",
+        "position": 0
+      },
+      {
+        "gloss": "every",
+        "position": 1
+      },
+      {
+        "gloss": "soul",
+        "position": 2
+      },
+      {
+        "gloss": "living",
+        "position": 3
+      },
+      {
+        "gloss": "that",
+        "position": 4
+      },
+      {
+        "gloss": "swarms",
+        "position": 5
+      },
+      {
+        "gloss": "to",
+        "position": 6
+      },
+      {
+        "gloss": "every",
+        "position": 7
+      },
+      {
+        "gloss": "place",
+        "position": 8
+      },
+      {
+        "gloss": "come",
+        "position": 9
+      },
+      {
+        "gloss": "there",
+        "position": 10
+      },
+      {
+        "gloss": "the two streams",
+        "position": 11
+      },
+      {
+        "gloss": "will live",
+        "position": 12
+      },
+      {
+        "gloss": "And will be",
+        "position": 13
+      },
+      {
+        "gloss": "the fish",
+        "position": 14
+      },
+      {
+        "gloss": "many",
+        "position": 15
+      },
+      {
+        "gloss": "very",
+        "position": 16
+      },
+      {
+        "gloss": "for",
+        "position": 17
+      },
+      {
+        "gloss": "will have come",
+        "position": 18
+      },
+      {
+        "gloss": "there",
+        "position": 19
+      },
+      {
+        "gloss": "waters",
+        "position": 20
+      },
+      {
+        "gloss": "these",
+        "position": 21
+      },
+      {
+        "gloss": "and they will be healed",
+        "position": 22
+      },
+      {
+        "gloss": "and will live",
+        "position": 23
+      },
+      {
+        "gloss": "everything",
+        "position": 24
+      },
+      {
+        "gloss": "where",
+        "position": 25
+      },
+      {
+        "gloss": "comes",
+        "position": 26
+      },
+      {
+        "gloss": "there",
+        "position": 27
+      },
+      {
+        "gloss": "the stream",
+        "position": 28
+      }
+    ],
+    "translation": "[And it will be|0], [every|1] [living|3] [soul|2] [that|4] [swarms|5], [to|6] [every|7] [place|8] [the two streams|11] [come|9] [there|10], [will live|12]. [And|13] [the fish|14] [will be|13] [very|16] [many|15], [for|17] [these|21] [waters|20] [will have come|18] [there|19], [and they will be healed|22]; [and|23] [everything|24] [will live|23] [where|25] [the stream|28] [comes|26] [there|27]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +131,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it will be",
+        "gloss": "And it will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqq3ms",
@@ -40,9 +161,10 @@
       "analysis": {
         "entry": {
           "existing": "npx",
+          "sense": "living-soul",
           "word": 0
         },
-        "gloss": "creature",
+        "gloss": "soul",
         "language": "he",
         "lemma": "נֶפֶשׁ",
         "morph": "HNcbsa",
@@ -56,6 +178,7 @@
       "analysis": {
         "entry": {
           "existing": "7yh",
+          "sense": "living-soul",
           "word": 0
         },
         "gloss": "living",
@@ -74,7 +197,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -90,7 +213,7 @@
           "existing": "xr9",
           "word": 1
         },
-        "gloss": "it swarms",
+        "gloss": "swarms",
         "language": "he",
         "lemma": "שָׁרַץ",
         "morph": "HVqi3ms",
@@ -138,7 +261,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "where",
+        "gloss": "place",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -154,7 +277,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "it will go",
+        "gloss": "come",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqi3ms",
@@ -186,7 +309,7 @@
           "existing": "n7l",
           "word": 1
         },
-        "gloss": "two rivers",
+        "gloss": "the two streams",
         "language": "he",
         "lemma": "נַחַל",
         "morph": "HNcmda",
@@ -202,7 +325,7 @@
           "existing": "7yh",
           "word": 1
         },
-        "gloss": "it will live",
+        "gloss": "will live",
         "language": "he",
         "lemma": "חָיָה",
         "morph": "HVqi3ms",
@@ -218,7 +341,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it will be",
+        "gloss": "And will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqq3ms",
@@ -232,6 +355,7 @@
       "analysis": {
         "entry": {
           "existing": "dgh",
+          "sense": "fish-collectively-or-singly",
           "word": 1
         },
         "gloss": "the fish",
@@ -298,7 +422,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "they have gone",
+        "gloss": "will have come",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqp3cp",
@@ -314,7 +438,7 @@
           "existing": "xm",
           "word": 1
         },
-        "gloss": "there towards",
+        "gloss": "there",
         "language": "he",
         "lemma": "שָׁם",
         "morph": "HD/Sd",
@@ -330,7 +454,7 @@
           "existing": "mym",
           "word": 0
         },
-        "gloss": "the waters",
+        "gloss": "waters",
         "language": "he",
         "lemma": "מַיִם",
         "morph": "HTd/Ncmpa",
@@ -360,9 +484,10 @@
       "analysis": {
         "entry": {
           "existing": "rp2",
+          "sense": "be-restored-to-health",
           "word": 0
         },
-        "gloss": "so they may be healed",
+        "gloss": "and they will be healed",
         "language": "he",
         "lemma": "רָפָא",
         "morph": "HC/VNi3mp",
@@ -378,7 +503,7 @@
           "existing": "7yh",
           "word": 1
         },
-        "gloss": "and it will live",
+        "gloss": "and will live",
         "language": "he",
         "lemma": "חָיָה",
         "morph": "HC/Vqq3ms",
@@ -394,7 +519,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "every",
+        "gloss": "everything",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsa",
@@ -426,7 +551,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "it will go",
+        "gloss": "comes",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqi3ms",
@@ -442,7 +567,7 @@
           "existing": "xm",
           "word": 1
         },
-        "gloss": "there towards",
+        "gloss": "there",
         "language": "he",
         "lemma": "שָׁם",
         "morph": "HD/Sd",
@@ -458,7 +583,7 @@
           "existing": "n7l",
           "word": 1
         },
-        "gloss": "the river",
+        "gloss": "the stream",
         "language": "he",
         "lemma": "נַחַל",
         "morph": "HTd/Ncmsa",

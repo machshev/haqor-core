@@ -1,6 +1,83 @@
 {
   "book": 14,
   "chapter": 39,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "On",
+        "position": 0
+      },
+      {
+        "gloss": "the mountains of",
+        "position": 1
+      },
+      {
+        "gloss": "Israel",
+        "position": 2
+      },
+      {
+        "gloss": "you will fall",
+        "position": 3
+      },
+      {
+        "gloss": "you",
+        "position": 4
+      },
+      {
+        "gloss": "and all of",
+        "position": 5
+      },
+      {
+        "gloss": "your troops",
+        "position": 6
+      },
+      {
+        "gloss": "and the peoples",
+        "position": 7
+      },
+      {
+        "gloss": "who",
+        "position": 8
+      },
+      {
+        "gloss": "are with you",
+        "position": 9
+      },
+      {
+        "gloss": "To the raptor",
+        "position": 10
+      },
+      {
+        "gloss": "the bird of",
+        "position": 11
+      },
+      {
+        "gloss": "every",
+        "position": 12
+      },
+      {
+        "gloss": "wing",
+        "position": 13
+      },
+      {
+        "gloss": "and to the living thing of",
+        "position": 14
+      },
+      {
+        "gloss": "the field",
+        "position": 15
+      },
+      {
+        "gloss": "I have given you",
+        "position": 16
+      },
+      {
+        "gloss": "as food",
+        "position": 17
+      }
+    ],
+    "translation": "[On|0] [the mountains of|1] [Israel|2] [you will fall|3], [you|4] [and all of|5] [your troops|6] [and the peoples|7] [who|8] [are with you|9]. [To the raptor|10], [the bird of|11] [every|12] [wing|13], [and to the living thing of|14] [the field|15] [I have given you|16] [as food|17]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "On",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -90,7 +167,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "and all",
+        "gloss": "and all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/Ncmsc",
@@ -108,7 +185,7 @@
           },
           "word": 0
         },
-        "gloss": "troops your",
+        "gloss": "your troops",
         "language": "he",
         "lemma": "אֲגַף",
         "morph": "HNcmpc/Sp2ms",
@@ -124,7 +201,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "and peoples",
+        "gloss": "and the peoples",
         "language": "he",
         "lemma": "עַם",
         "morph": "HC/Ncmpa",
@@ -140,7 +217,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "who",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -172,7 +249,7 @@
           "existing": "3y6",
           "word": 0
         },
-        "gloss": "to birds of prey of",
+        "gloss": "To the raptor",
         "language": "he",
         "lemma": "עַיִט",
         "morph": "HR/Ncmsc",
@@ -188,7 +265,7 @@
           "existing": "9pr",
           "word": 0
         },
-        "gloss": "birds",
+        "gloss": "the bird of",
         "language": "he",
         "lemma": "צִפּוֹר",
         "morph": "HNcbsa",
@@ -236,7 +313,7 @@
           "existing": "7yh",
           "word": 3
         },
-        "gloss": "and the animals of",
+        "gloss": "and to the living thing of",
         "language": "he",
         "lemma": "חַיָּה",
         "morph": "HC/Ncfsc",
@@ -268,7 +345,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "I will give you",
+        "gloss": "I have given you",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqp1cs/Sp2ms",
@@ -282,9 +359,10 @@
       "analysis": {
         "entry": {
           "existing": "2kl",
+          "sense": "devoured-food",
           "word": 3
         },
-        "gloss": "for food",
+        "gloss": "as food",
         "language": "he",
         "lemma": "אָכְלָה",
         "morph": "HR/Ncfsa",

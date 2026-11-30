@@ -1,6 +1,79 @@
 {
   "book": 14,
   "chapter": 48,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And the five",
+        "position": 0
+      },
+      {
+        "gloss": "thousand",
+        "position": 1
+      },
+      {
+        "gloss": "the remainder",
+        "position": 2
+      },
+      {
+        "gloss": "in the width",
+        "position": 3
+      },
+      {
+        "gloss": "on",
+        "position": 4
+      },
+      {
+        "gloss": "the face of",
+        "position": 5
+      },
+      {
+        "gloss": "five",
+        "position": 6
+      },
+      {
+        "gloss": "the twenty",
+        "position": 7
+      },
+      {
+        "gloss": "thousand",
+        "position": 8
+      },
+      {
+        "gloss": "common",
+        "position": 9
+      },
+      {
+        "gloss": "it is",
+        "position": 10
+      },
+      {
+        "gloss": "for the city",
+        "position": 11
+      },
+      {
+        "gloss": "for a dwelling",
+        "position": 12
+      },
+      {
+        "gloss": "and for pastureland",
+        "position": 13
+      },
+      {
+        "gloss": "And will be",
+        "position": 14
+      },
+      {
+        "gloss": "the city",
+        "position": 15
+      },
+      {
+        "gloss": "in its midst",
+        "position": 16
+      }
+    ],
+    "translation": "[And the five|0] [thousand|1], [the remainder|2] [in the width|3], [on|4] [the face of|5] [the twenty|7]-[five|6] [thousand|8]: [it is|10] [common|9], [for the city|11], [for a dwelling|12] [and for pastureland|13]. [And|14] [the city|15] [will be|14] [in its midst|16]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "7mx",
           "word": 0
         },
-        "gloss": "and five",
+        "gloss": "And the five",
         "language": "he",
         "lemma": "חָמֵשׁ",
         "morph": "HC/Acmsc",
@@ -26,7 +99,7 @@
           "existing": "2lp",
           "word": 0
         },
-        "gloss": "thousand cubits",
+        "gloss": "thousand",
         "language": "he",
         "lemma": "אֶלֶף",
         "morph": "HAcbpa",
@@ -40,9 +113,10 @@
       "analysis": {
         "entry": {
           "existing": "ytr",
+          "sense": "the-rest",
           "word": 0
         },
-        "gloss": "which remain",
+        "gloss": "the remainder",
         "language": "he",
         "lemma": "יָתַר",
         "morph": "HTd/VNrmsa",
@@ -58,7 +132,7 @@
           "existing": "r7b",
           "word": 0
         },
-        "gloss": "in the breadth",
+        "gloss": "in the width",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HRd/Ncmsa",
@@ -122,7 +196,7 @@
           "existing": "3cr",
           "word": 1
         },
-        "gloss": "and twenty",
+        "gloss": "the twenty",
         "language": "he",
         "lemma": "עֶשְׂרִים",
         "morph": "HC/Acbpa",
@@ -138,7 +212,7 @@
           "existing": "2lp",
           "word": 0
         },
-        "gloss": "thousand cubits",
+        "gloss": "thousand",
         "language": "he",
         "lemma": "אֶלֶף",
         "morph": "HAcbsa",
@@ -152,9 +226,10 @@
       "analysis": {
         "entry": {
           "existing": "7ll",
+          "sense": "common",
           "word": 6
         },
-        "gloss": "will be a profane area",
+        "gloss": "common",
         "language": "he",
         "lemma": "חֹל",
         "morph": "HNcmsa",
@@ -170,7 +245,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "it",
+        "gloss": "it is",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -200,9 +275,10 @@
       "analysis": {
         "entry": {
           "existing": "yxb",
+          "sense": "dwelling-place",
           "word": 1
         },
-        "gloss": "for dwelling place",
+        "gloss": "for a dwelling",
         "language": "he",
         "lemma": "מוֹשָׁב",
         "morph": "HR/Ncmsa",
@@ -216,9 +292,10 @@
       "analysis": {
         "entry": {
           "existing": "grx",
+          "sense": "open-land-round-a",
           "word": 0
         },
-        "gloss": "and for open land",
+        "gloss": "and for pastureland",
         "language": "he",
         "lemma": "מִגְרָשׁ",
         "morph": "HC/R/Ncmsa",
@@ -234,7 +311,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it will be",
+        "gloss": "And will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqq3fs",
@@ -264,9 +341,10 @@
       "analysis": {
         "entry": {
           "existing": "twk",
+          "sense": "tavek-middle",
           "word": 0
         },
-        "gloss": "in the middle of it",
+        "gloss": "in its midst",
         "language": "he",
         "lemma": "תָּוֶךְ",
         "morph": "HR/Ncmsc/Sp3ms",

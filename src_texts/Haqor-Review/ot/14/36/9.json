@@ -1,6 +1,39 @@
 {
   "book": 14,
   "chapter": 36,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "behold me",
+        "position": 1
+      },
+      {
+        "gloss": "for you",
+        "position": 2
+      },
+      {
+        "gloss": "and I will turn",
+        "position": 3
+      },
+      {
+        "gloss": "to you",
+        "position": 4
+      },
+      {
+        "gloss": "and you will be worked",
+        "position": 5
+      },
+      {
+        "gloss": "and you will be sown",
+        "position": 6
+      }
+    ],
+    "translation": "[For|0] [behold me|1] [for you|2], [and I will turn|3] [to you|4], [and you will be worked|5] [and you will be sown|6]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -26,7 +59,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "here I",
+        "gloss": "behold me",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HTm/Sp1cs",
@@ -42,7 +75,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "am with you",
+        "gloss": "for you",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR/Sp2mp",
@@ -56,6 +89,7 @@
       "analysis": {
         "entry": {
           "existing": "pnh",
+          "sense": "panah-regard",
           "word": 3
         },
         "gloss": "and I will turn",
@@ -88,9 +122,10 @@
       "analysis": {
         "entry": {
           "existing": "3bd",
+          "sense": "be-worked-tilled",
           "word": 1
         },
-        "gloss": "and you will be tilled",
+        "gloss": "and you will be worked",
         "language": "he",
         "lemma": "עָבַד",
         "morph": "HC/VNq2mp",
@@ -104,6 +139,7 @@
       "analysis": {
         "entry": {
           "existing": "zr3",
+          "sense": "be-sown",
           "word": 1
         },
         "gloss": "and you will be sown",

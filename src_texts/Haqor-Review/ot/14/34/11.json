@@ -1,6 +1,55 @@
 {
   "book": 14,
   "chapter": 34,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "thus",
+        "position": 1
+      },
+      {
+        "gloss": "says",
+        "position": 2
+      },
+      {
+        "gloss": "the Lord",
+        "position": 3
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 4
+      },
+      {
+        "gloss": "Behold me",
+        "position": 5
+      },
+      {
+        "gloss": "me",
+        "position": 6
+      },
+      {
+        "gloss": "I will seek",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "my flock",
+        "position": 9
+      },
+      {
+        "gloss": "and I will attend to them",
+        "position": 10
+      }
+    ],
+    "translation": "[For|0] [thus|1] [says|2] [the Lord|3] [Yahweh|4]: [Behold me|5], [me|6], [I will seek|7] {([object|8])} [my flock|9], [and I will attend to them|10]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "for",
+        "gloss": "For",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -42,7 +91,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "he says",
+        "gloss": "says",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -90,7 +139,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "here am I",
+        "gloss": "Behold me",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HTm/Sp1cs",
@@ -106,7 +155,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "I",
+        "gloss": "me",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HPp1cs",
@@ -120,9 +169,10 @@
       "analysis": {
         "entry": {
           "existing": "drx",
+          "sense": "care-for",
           "word": 0
         },
-        "gloss": "and I will search for",
+        "gloss": "I will seek",
         "language": "he",
         "lemma": "דָּרַשׁ",
         "morph": "HC/Vqq1cs",
@@ -138,7 +188,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -152,9 +202,10 @@
       "analysis": {
         "entry": {
           "existing": "92n",
+          "sense": "flock-people",
           "word": 0
         },
-        "gloss": "flock my",
+        "gloss": "my flock",
         "language": "he",
         "lemma": "צֹאן",
         "morph": "HNcbsc/Sp1cs",
@@ -168,9 +219,10 @@
       "analysis": {
         "entry": {
           "existing": "bqr",
+          "sense": "search-out",
           "word": 2
         },
-        "gloss": "and I will seek them",
+        "gloss": "and I will attend to them",
         "language": "he",
         "lemma": "בָּקַר",
         "morph": "HC/Vpq1cs/Sp3mp",

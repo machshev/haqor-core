@@ -1,6 +1,51 @@
 {
   "book": 14,
   "chapter": 40,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And porches",
+        "position": 0
+      },
+      {
+        "gloss": "were all",
+        "position": 1
+      },
+      {
+        "gloss": "around",
+        "position": 2
+      },
+      {
+        "gloss": "in length",
+        "position": 3
+      },
+      {
+        "gloss": "five",
+        "position": 4
+      },
+      {
+        "gloss": "twenty",
+        "position": 5
+      },
+      {
+        "gloss": "cubits",
+        "position": 6
+      },
+      {
+        "gloss": "and in width",
+        "position": 7
+      },
+      {
+        "gloss": "five",
+        "position": 8
+      },
+      {
+        "gloss": "cubits",
+        "position": 9
+      }
+    ],
+    "translation": "[And porches|0] {[were|1]} [all|1] [around|2], {[in|3]} [length|3] [twenty|5]-[five|4] [cubits|6] [and|7] {[in|7]} [width|7] [five|8] [cubits|9]."
+  },
   "source": "ot",
   "verse": 30,
   "words": [
@@ -8,9 +53,10 @@
       "analysis": {
         "entry": {
           "existing": "2wl",
+          "sense": "porch-vestibule-of-a",
           "word": 8
         },
-        "gloss": "and porches",
+        "gloss": "And porches",
         "language": "he",
         "lemma": "אֵילָם",
         "morph": "HC/Ncmpa",
@@ -26,7 +72,7 @@
           "existing": "sbb",
           "word": 0
         },
-        "gloss": "were all around",
+        "gloss": "were all",
         "language": "he",
         "lemma": "סָבִיב",
         "morph": "HNcbsa",
@@ -42,7 +88,7 @@
           "existing": "sbb",
           "word": 0
         },
-        "gloss": "all around",
+        "gloss": "around",
         "language": "he",
         "lemma": "סָבִיב",
         "morph": "HNcbsa",
@@ -58,7 +104,7 @@
           "existing": "2rk",
           "word": 0
         },
-        "gloss": "the length",
+        "gloss": "in length",
         "language": "he",
         "lemma": "אֹרֶךְ",
         "morph": "HNcmsa",
@@ -74,7 +120,7 @@
           "existing": "7mx",
           "word": 0
         },
-        "gloss": "was five",
+        "gloss": "five",
         "language": "he",
         "lemma": "חָמֵשׁ",
         "morph": "HAcfsa",
@@ -90,7 +136,7 @@
           "existing": "3cr",
           "word": 1
         },
-        "gloss": "and twenty",
+        "gloss": "twenty",
         "language": "he",
         "lemma": "עֶשְׂרִים",
         "morph": "HC/Acbpa",
@@ -122,7 +168,7 @@
           "existing": "r7b",
           "word": 0
         },
-        "gloss": "and the breadth",
+        "gloss": "and in width",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HC/Ncmsa",
@@ -138,7 +184,7 @@
           "existing": "7mx",
           "word": 0
         },
-        "gloss": "was five",
+        "gloss": "five",
         "language": "he",
         "lemma": "חָמֵשׁ",
         "morph": "HAcfsa",

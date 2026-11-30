@@ -1,6 +1,83 @@
 {
   "book": 14,
   "chapter": 46,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But when",
+        "position": 0
+      },
+      {
+        "gloss": "he gives",
+        "position": 1
+      },
+      {
+        "gloss": "a gift",
+        "position": 2
+      },
+      {
+        "gloss": "from his inheritance",
+        "position": 3
+      },
+      {
+        "gloss": "to one",
+        "position": 4
+      },
+      {
+        "gloss": "from his servants",
+        "position": 5
+      },
+      {
+        "gloss": "then it shall be",
+        "position": 6
+      },
+      {
+        "gloss": "for him",
+        "position": 7
+      },
+      {
+        "gloss": "until",
+        "position": 8
+      },
+      {
+        "gloss": "the year of",
+        "position": 9
+      },
+      {
+        "gloss": "the liberty",
+        "position": 10
+      },
+      {
+        "gloss": "and it shall return",
+        "position": 11
+      },
+      {
+        "gloss": "to the prince",
+        "position": 12
+      },
+      {
+        "gloss": "Only",
+        "position": 13
+      },
+      {
+        "gloss": "his inheritance",
+        "position": 14
+      },
+      {
+        "gloss": "his sons",
+        "position": 15
+      },
+      {
+        "gloss": "for them",
+        "position": 16
+      },
+      {
+        "gloss": "it shall be",
+        "position": 17
+      }
+    ],
+    "translation": "[But when|0] [he gives|1] [a gift|2] [from his inheritance|3] [to one|4] [from his servants|5], [then it shall be|6] [for him|7] [until|8] [the year of|9] [the liberty|10], [and it shall return|11] [to the prince|12]. [Only|13] [his inheritance|14]—[his sons|15]—[for them|16] [it shall be|17]."
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "and if",
+        "gloss": "But when",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC/C",
@@ -26,7 +103,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "he will give",
+        "gloss": "he gives",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqi3ms",
@@ -40,6 +117,7 @@
       "analysis": {
         "entry": {
           "existing": "ntn",
+          "sense": "gift-present",
           "word": 1
         },
         "gloss": "a gift",
@@ -58,7 +136,7 @@
           "existing": "n7l",
           "word": 0
         },
-        "gloss": "from inheritance his",
+        "gloss": "from his inheritance",
         "language": "he",
         "lemma": "נַחֲלָה",
         "morph": "HR/Ncfsc/Sp3ms",
@@ -90,7 +168,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "of servants his",
+        "gloss": "from his servants",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HR/Ncmpc/Sp3ms",
@@ -106,7 +184,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it will belong",
+        "gloss": "then it shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqq3fs",
@@ -122,7 +200,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to him",
+        "gloss": "for him",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -170,7 +248,7 @@
           "existing": "drr",
           "word": 1
         },
-        "gloss": "liberty",
+        "gloss": "the liberty",
         "language": "he",
         "lemma": "דְּרוֹר",
         "morph": "HTd/Ncmsa",
@@ -186,7 +264,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "and it will return",
+        "gloss": "and it shall return",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HC/Vqq3fs",
@@ -216,9 +294,10 @@
       "analysis": {
         "entry": {
           "existing": "2k",
+          "sense": "ak-limit",
           "word": 0
         },
-        "gloss": "surely",
+        "gloss": "Only",
         "language": "he",
         "lemma": "אַךְ",
         "morph": "HTa",
@@ -234,7 +313,7 @@
           "existing": "n7l",
           "word": 0
         },
-        "gloss": "inheritance his",
+        "gloss": "his inheritance",
         "language": "he",
         "lemma": "נַחֲלָה",
         "morph": "HNcfsc/Sp3ms",
@@ -250,7 +329,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "sons his",
+        "gloss": "his sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc/Sp3ms",
@@ -266,7 +345,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to them",
+        "gloss": "for them",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3mp",
@@ -282,7 +361,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will belong",
+        "gloss": "it shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3fs",

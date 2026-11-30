@@ -1,6 +1,59 @@
 {
   "book": 14,
   "chapter": 39,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you will be satisfied",
+        "position": 0
+      },
+      {
+        "gloss": "at",
+        "position": 1
+      },
+      {
+        "gloss": "my table",
+        "position": 2
+      },
+      {
+        "gloss": "with horse",
+        "position": 3
+      },
+      {
+        "gloss": "and rider",
+        "position": 4
+      },
+      {
+        "gloss": "warrior",
+        "position": 5
+      },
+      {
+        "gloss": "and every",
+        "position": 6
+      },
+      {
+        "gloss": "man of",
+        "position": 7
+      },
+      {
+        "gloss": "war",
+        "position": 8
+      },
+      {
+        "gloss": "the declaration of",
+        "position": 9
+      },
+      {
+        "gloss": "the Lord",
+        "position": 10
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 11
+      }
+    ],
+    "translation": "[And you will be satisfied|0] [at|1] [my table|2] {[with|3]} [horse|3] [and rider|4], [warrior|5] [and every|6] [man of|7] [war|8]—[the declaration of|9] [the Lord|10] [Yahweh|11].’"
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "cb3",
           "word": 0
         },
-        "gloss": "and you will be satisfied",
+        "gloss": "And you will be satisfied",
         "language": "he",
         "lemma": "שָׂבַע",
         "morph": "HC/Vqq2mp",
@@ -40,9 +93,10 @@
       "analysis": {
         "entry": {
           "existing": "xl7",
+          "sense": "table-of-yahweh",
           "word": 1
         },
-        "gloss": "table my",
+        "gloss": "my table",
         "language": "he",
         "lemma": "שֻׁלְחָן",
         "morph": "HNcmsc/Sp1cs",
@@ -58,7 +112,7 @@
           "existing": "sws",
           "word": 0
         },
-        "gloss": "horse",
+        "gloss": "with horse",
         "language": "he",
         "lemma": "סוּס",
         "morph": "HNcmsa",
@@ -72,9 +126,10 @@
       "analysis": {
         "entry": {
           "existing": "rkb",
+          "sense": "rekhev-riders",
           "word": 0
         },
-        "gloss": "and charioteer",
+        "gloss": "and rider",
         "language": "he",
         "lemma": "רֶכֶב",
         "morph": "HC/Ncmsa",
@@ -154,7 +209,7 @@
           "existing": "n2m",
           "word": 0
         },
-        "gloss": "the utterance of",
+        "gloss": "the declaration of",
         "language": "he",
         "lemma": "נְאֻם",
         "morph": "HNcmsc",

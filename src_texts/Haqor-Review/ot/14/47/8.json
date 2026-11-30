@@ -1,6 +1,83 @@
 {
   "book": 14,
   "chapter": 47,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he said",
+        "position": 0
+      },
+      {
+        "gloss": "to me",
+        "position": 1
+      },
+      {
+        "gloss": "waters",
+        "position": 2
+      },
+      {
+        "gloss": "These",
+        "position": 3
+      },
+      {
+        "gloss": "are going out",
+        "position": 4
+      },
+      {
+        "gloss": "to",
+        "position": 5
+      },
+      {
+        "gloss": "the region",
+        "position": 6
+      },
+      {
+        "gloss": "eastern",
+        "position": 7
+      },
+      {
+        "gloss": "and will go down",
+        "position": 8
+      },
+      {
+        "gloss": "onto",
+        "position": 9
+      },
+      {
+        "gloss": "the Arabah",
+        "position": 10
+      },
+      {
+        "gloss": "and they will enter",
+        "position": 11
+      },
+      {
+        "gloss": "to the sea",
+        "position": 12
+      },
+      {
+        "gloss": "To",
+        "position": 13
+      },
+      {
+        "gloss": "the sea",
+        "position": 14
+      },
+      {
+        "gloss": "having gone forth",
+        "position": 15
+      },
+      {
+        "gloss": "then will be healed",
+        "position": 16
+      },
+      {
+        "gloss": "the waters",
+        "position": 17
+      }
+    ],
+    "translation": "[And he said|0] [to me|1], “[These|3] [waters|2] [are going out|4] [to|5] [the|6] [eastern|7] [region|6] [and will go down|8] [onto|9] [the Arabah|10], [and they will enter|11] [to the sea|12]. [To|13] [the sea|14] [having gone forth|15], [then|16] [the waters|17] [will be healed|16]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -42,7 +119,7 @@
           "existing": "mym",
           "word": 0
         },
-        "gloss": "the waters",
+        "gloss": "waters",
         "language": "he",
         "lemma": "מַיִם",
         "morph": "HTd/Ncmpa",
@@ -58,7 +135,7 @@
           "existing": "2lh",
           "word": 2
         },
-        "gloss": "these",
+        "gloss": "These",
         "language": "he",
         "lemma": "אֵלֶּה",
         "morph": "HTd/Pdxcp",
@@ -104,9 +181,10 @@
       "analysis": {
         "entry": {
           "existing": "gll",
+          "sense": "region",
           "word": 10
         },
-        "gloss": "the territory",
+        "gloss": "the region",
         "language": "he",
         "lemma": "גְּלִילָה",
         "morph": "HTd/Ncfsa",
@@ -120,6 +198,7 @@
       "analysis": {
         "entry": {
           "existing": "qdm",
+          "sense": "eastern",
           "word": 10
         },
         "gloss": "eastern",
@@ -136,9 +215,10 @@
       "analysis": {
         "entry": {
           "existing": "yrd",
+          "sense": "yarad-flow",
           "word": 0
         },
-        "gloss": "and they will go down",
+        "gloss": "and will go down",
         "language": "he",
         "lemma": "יָרַד",
         "morph": "HC/Vqq3cp",
@@ -154,7 +234,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "onto",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -168,6 +248,7 @@
       "analysis": {
         "entry": {
           "existing": "3rb",
+          "sense": "the-arabah-the-jordan",
           "word": 1
         },
         "gloss": "the Arabah",
@@ -186,7 +267,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and they will go",
+        "gloss": "and they will enter",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqq3cp",
@@ -202,7 +283,7 @@
           "existing": "ymm",
           "word": 0
         },
-        "gloss": "the sea towards",
+        "gloss": "to the sea",
         "language": "he",
         "lemma": "יָם",
         "morph": "HTd/Ncmsa/Sd",
@@ -218,7 +299,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "To",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -250,7 +331,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "those which were brought out",
+        "gloss": "having gone forth",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HTd/VHsmpa",
@@ -266,7 +347,7 @@
           "existing": "rp2",
           "word": 0
         },
-        "gloss": "and they will be healed",
+        "gloss": "then will be healed",
         "language": "he",
         "lemma": "רָפָא",
         "morph": "HC/VNq3cp",

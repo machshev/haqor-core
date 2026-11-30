@@ -1,6 +1,63 @@
 {
   "book": 14,
   "chapter": 34,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you",
+        "position": 0
+      },
+      {
+        "gloss": "my flock",
+        "position": 1
+      },
+      {
+        "gloss": "thus",
+        "position": 2
+      },
+      {
+        "gloss": "says",
+        "position": 3
+      },
+      {
+        "gloss": "the Lord",
+        "position": 4
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 5
+      },
+      {
+        "gloss": "Behold me",
+        "position": 6
+      },
+      {
+        "gloss": "judging",
+        "position": 7
+      },
+      {
+        "gloss": "between",
+        "position": 8
+      },
+      {
+        "gloss": "a sheep",
+        "position": 9
+      },
+      {
+        "gloss": "and a sheep",
+        "position": 10
+      },
+      {
+        "gloss": "between the rams",
+        "position": 11
+      },
+      {
+        "gloss": "and the male goats",
+        "position": 12
+      }
+    ],
+    "translation": "[And you|0], [my flock|1], [thus|2] [says|3] [the Lord|4] [Yahweh|5]: [Behold me|6], [judging|7] [between|8] [a sheep|9] [and a sheep|10], {[between|11]} [the rams|11] [and the male goats|12]."
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -8,9 +65,10 @@
       "analysis": {
         "entry": {
           "existing": "2nt",
+          "sense": "you-women-or-feminine",
           "word": 3
         },
-        "gloss": "and you",
+        "gloss": "And you",
         "language": "he",
         "lemma": "אַתֵּן",
         "morph": "HC/Pp2fp",
@@ -24,9 +82,10 @@
       "analysis": {
         "entry": {
           "existing": "92n",
+          "sense": "flock-people",
           "word": 0
         },
-        "gloss": "O flock my",
+        "gloss": "my flock",
         "language": "he",
         "lemma": "צֹאן",
         "morph": "HNcbsc/Sp1cs",
@@ -58,7 +117,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "he says",
+        "gloss": "says",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -106,7 +165,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "here I",
+        "gloss": "Behold me",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HTm/Sp1cs",
@@ -120,9 +179,10 @@
       "analysis": {
         "entry": {
           "existing": "xp6",
+          "sense": "shaphat-decide",
           "word": 1
         },
-        "gloss": "am about to judge",
+        "gloss": "judging",
         "language": "he",
         "lemma": "שָׁפַט",
         "morph": "HVqrmsa",
@@ -136,6 +196,7 @@
       "analysis": {
         "entry": {
           "existing": "byn",
+          "sense": "bein-distinguish",
           "word": 0
         },
         "gloss": "between",
@@ -184,9 +245,10 @@
       "analysis": {
         "entry": {
           "existing": "2wl",
+          "sense": "ram",
           "word": 0
         },
-        "gloss": "and rams",
+        "gloss": "between the rams",
         "language": "he",
         "lemma": "אַיִל",
         "morph": "HRd/Ncmpa",
@@ -202,7 +264,7 @@
           "existing": "3td",
           "word": 0
         },
-        "gloss": "and male goats",
+        "gloss": "and the male goats",
         "language": "he",
         "lemma": "עַתּוּד",
         "morph": "HC/Rd/Ncmpa",

@@ -1,6 +1,83 @@
 {
   "book": 14,
   "chapter": 40,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And its guardrooms",
+        "position": 0
+      },
+      {
+        "gloss": "three",
+        "position": 1
+      },
+      {
+        "gloss": "on one side",
+        "position": 2
+      },
+      {
+        "gloss": "and three",
+        "position": 3
+      },
+      {
+        "gloss": "on the other",
+        "position": 4
+      },
+      {
+        "gloss": "and its jambs",
+        "position": 5
+      },
+      {
+        "gloss": "and its porches",
+        "position": 6
+      },
+      {
+        "gloss": "were",
+        "position": 7
+      },
+      {
+        "gloss": "according to the measurement of",
+        "position": 8
+      },
+      {
+        "gloss": "the gate",
+        "position": 9
+      },
+      {
+        "gloss": "first",
+        "position": 10
+      },
+      {
+        "gloss": "50",
+        "position": 11
+      },
+      {
+        "gloss": "cubits",
+        "position": 12
+      },
+      {
+        "gloss": "its length",
+        "position": 13
+      },
+      {
+        "gloss": "and width",
+        "position": 14
+      },
+      {
+        "gloss": "five",
+        "position": 15
+      },
+      {
+        "gloss": "twenty",
+        "position": 16
+      },
+      {
+        "gloss": "cubits",
+        "position": 17
+      }
+    ],
+    "translation": "[And its guardrooms|0], [three|1] [on one side|2] [and three|3] [on the other|4], [and its jambs|5] [and its porches|6] [were|7] [according to the measurement of|8] [the|9] [first|10] [gate|9]: [50|11] [cubits|12] [its length|13], [and width|14] [twenty|16]-[five|15] [cubits|17]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "t2",
           "word": 0
         },
-        "gloss": "and chambers its",
+        "gloss": "And its guardrooms",
         "language": "he",
         "lemma": "תָּא",
         "morph": "HC/Ncmpc/Sp3ms",
@@ -42,7 +119,7 @@
           "existing": "ph",
           "word": 5
         },
-        "gloss": "from here",
+        "gloss": "on one side",
         "language": "he",
         "lemma": "פֹּה",
         "morph": "HR/D",
@@ -74,7 +151,7 @@
           "existing": "ph",
           "word": 5
         },
-        "gloss": "from here",
+        "gloss": "on the other",
         "language": "he",
         "lemma": "פֹּה",
         "morph": "HR/D",
@@ -90,7 +167,7 @@
           "existing": "2wl",
           "word": 0
         },
-        "gloss": "and pillars its",
+        "gloss": "and its jambs",
         "language": "he",
         "lemma": "אַיִל",
         "morph": "HC/Ncmpc/Sp3ms",
@@ -104,9 +181,10 @@
       "analysis": {
         "entry": {
           "existing": "2wl",
+          "sense": "porch-vestibule-of-a",
           "word": 8
         },
-        "gloss": "and porches its",
+        "gloss": "and its porches",
         "language": "he",
         "lemma": "אֵילָם",
         "morph": "HC/Ncmpc/Sp3ms",
@@ -122,7 +200,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it was",
+        "gloss": "were",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3ms",
@@ -138,7 +216,7 @@
           "existing": "mdd",
           "word": 0
         },
-        "gloss": "like the measurement of",
+        "gloss": "according to the measurement of",
         "language": "he",
         "lemma": "מִדָּה",
         "morph": "HR/Ncfsc",
@@ -186,7 +264,7 @@
           "existing": "7mx",
           "word": 1
         },
-        "gloss": "was fifty",
+        "gloss": "50",
         "language": "he",
         "lemma": "חֲמִשִּׁים",
         "morph": "HAcbpa",
@@ -218,7 +296,7 @@
           "existing": "2rk",
           "word": 0
         },
-        "gloss": "length its",
+        "gloss": "its length",
         "language": "he",
         "lemma": "אֹרֶךְ",
         "morph": "HNcmsc/Sp3ms",
@@ -234,7 +312,7 @@
           "existing": "r7b",
           "word": 0
         },
-        "gloss": "and the breadth",
+        "gloss": "and width",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HC/Ncmsa",
@@ -250,7 +328,7 @@
           "existing": "7mx",
           "word": 0
         },
-        "gloss": "was five",
+        "gloss": "five",
         "language": "he",
         "lemma": "חָמֵשׁ",
         "morph": "HAcfsa",
@@ -266,7 +344,7 @@
           "existing": "3cr",
           "word": 1
         },
-        "gloss": "and twenty",
+        "gloss": "twenty",
         "language": "he",
         "lemma": "עֶשְׂרִים",
         "morph": "HC/Acbpa",
@@ -282,7 +360,7 @@
           "existing": "2mm",
           "word": 0
         },
-        "gloss": "by the cubit",
+        "gloss": "cubits",
         "language": "he",
         "lemma": "אַמָּה",
         "morph": "HRd/Ncfsa",

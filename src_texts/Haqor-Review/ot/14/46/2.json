@@ -1,6 +1,115 @@
 {
   "book": 14,
   "chapter": 46,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And shall come in",
+        "position": 0
+      },
+      {
+        "gloss": "the prince",
+        "position": 1
+      },
+      {
+        "gloss": "by the way of",
+        "position": 2
+      },
+      {
+        "gloss": "the porch of",
+        "position": 3
+      },
+      {
+        "gloss": "the gate",
+        "position": 4
+      },
+      {
+        "gloss": "from outside",
+        "position": 5
+      },
+      {
+        "gloss": "and he shall stand",
+        "position": 6
+      },
+      {
+        "gloss": "at",
+        "position": 7
+      },
+      {
+        "gloss": "the doorpost of",
+        "position": 8
+      },
+      {
+        "gloss": "the gate",
+        "position": 9
+      },
+      {
+        "gloss": "And shall offer",
+        "position": 10
+      },
+      {
+        "gloss": "the priests",
+        "position": 11
+      },
+      {
+        "gloss": "object",
+        "position": 12
+      },
+      {
+        "gloss": "his burnt offering",
+        "position": 13
+      },
+      {
+        "gloss": "and",
+        "position": 14
+      },
+      {
+        "gloss": "his peace offerings",
+        "position": 15
+      },
+      {
+        "gloss": "and he shall bow down",
+        "position": 16
+      },
+      {
+        "gloss": "at",
+        "position": 17
+      },
+      {
+        "gloss": "the threshold of",
+        "position": 18
+      },
+      {
+        "gloss": "the gate",
+        "position": 19
+      },
+      {
+        "gloss": "And he shall go out",
+        "position": 20
+      },
+      {
+        "gloss": "and the gate",
+        "position": 21
+      },
+      {
+        "gloss": "not",
+        "position": 22
+      },
+      {
+        "gloss": "shall be shut",
+        "position": 23
+      },
+      {
+        "gloss": "until",
+        "position": 24
+      },
+      {
+        "gloss": "the evening",
+        "position": 25
+      }
+    ],
+    "translation": "[And|0] [the prince|1] [shall come in|0] {[by|2]} [the way of|2] [the porch of|3] [the gate|4] [from outside|5], [and he shall stand|6] [at|7] [the doorpost of|8] [the gate|9]. [And|10] [the priests|11] [shall offer|10] {([object|12])} [his burnt offering|13] [and|14] [his peace offerings|15], [and he shall bow down|16] [at|17] [the threshold of|18] [the gate|19]. [And he shall go out|20], [and the gate|21] [shall|23] [not|22] [be shut|23] [until|24] [the evening|25]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +119,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he will go",
+        "gloss": "And shall come in",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqq3ms",
@@ -24,6 +133,7 @@
       "analysis": {
         "entry": {
           "existing": "nc2",
+          "sense": "prince-david",
           "word": 1
         },
         "gloss": "the prince",
@@ -42,7 +152,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "the way of",
+        "gloss": "by the way of",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HNcbsc",
@@ -56,6 +166,7 @@
       "analysis": {
         "entry": {
           "existing": "2wl",
+          "sense": "porch",
           "word": 1
         },
         "gloss": "the porch of",
@@ -106,7 +217,7 @@
           "existing": "3md",
           "word": 0
         },
-        "gloss": "and he will stand",
+        "gloss": "and he shall stand",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HC/Vqq3ms",
@@ -170,7 +281,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and they will offer",
+        "gloss": "And shall offer",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqq3cp",
@@ -202,7 +313,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -218,7 +329,7 @@
           "existing": "3lh",
           "word": 2
         },
-        "gloss": "burnt offering his",
+        "gloss": "his burnt offering",
         "language": "he",
         "lemma": "עֹלָה",
         "morph": "HNcfsc/Sp3ms",
@@ -234,7 +345,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -250,7 +361,7 @@
           "existing": "xlm",
           "word": 2
         },
-        "gloss": "peace offerings his",
+        "gloss": "his peace offerings",
         "language": "he",
         "lemma": "שֶׁלֶם",
         "morph": "HNcmpc/Sp3ms",
@@ -264,9 +375,10 @@
       "analysis": {
         "entry": {
           "existing": "x7h",
+          "sense": "worship-yahweh",
           "word": 0
         },
-        "gloss": "and he will bow down",
+        "gloss": "and he shall bow down",
         "language": "he",
         "lemma": "שָׁחָה",
         "morph": "HC/Vvq3ms",
@@ -330,7 +442,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "and he will go out",
+        "gloss": "And he shall go out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HC/Vqq3ms",
@@ -378,7 +490,7 @@
           "existing": "sgr",
           "word": 0
         },
-        "gloss": "it will be shut",
+        "gloss": "shall be shut",
         "language": "he",
         "lemma": "סָגַר",
         "morph": "HVNi3ms",

@@ -1,6 +1,83 @@
 {
   "book": 14,
   "chapter": 42,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he brought me out",
+        "position": 0
+      },
+      {
+        "gloss": "to",
+        "position": 1
+      },
+      {
+        "gloss": "the courtyard",
+        "position": 2
+      },
+      {
+        "gloss": "outer",
+        "position": 3
+      },
+      {
+        "gloss": "the way",
+        "position": 4
+      },
+      {
+        "gloss": "the way of",
+        "position": 5
+      },
+      {
+        "gloss": "the north",
+        "position": 6
+      },
+      {
+        "gloss": "And he brought me",
+        "position": 7
+      },
+      {
+        "gloss": "to",
+        "position": 8
+      },
+      {
+        "gloss": "the chamber",
+        "position": 9
+      },
+      {
+        "gloss": "that",
+        "position": 10
+      },
+      {
+        "gloss": "was in front of",
+        "position": 11
+      },
+      {
+        "gloss": "the separate area",
+        "position": 12
+      },
+      {
+        "gloss": "and that",
+        "position": 13
+      },
+      {
+        "gloss": "was in front of",
+        "position": 14
+      },
+      {
+        "gloss": "the structure",
+        "position": 15
+      },
+      {
+        "gloss": "to",
+        "position": 16
+      },
+      {
+        "gloss": "the north",
+        "position": 17
+      }
+    ],
+    "translation": "[And he brought me out|0] [to|1] [the|2] [outer|3] [courtyard|2], [the way|4], [the way of|5] [the north|6]. [And he brought me|7] [to|8] [the chamber|9] [that|10] {[was|11]} [in front of|11] [the separate area|12] [and that|13] {[was|14]} [in front of|14] [the structure|15] [to|16] [the north|17]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "and he brought out me",
+        "gloss": "And he brought me out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HC/Vhw3ms/Sp1cs",
@@ -56,6 +133,7 @@
       "analysis": {
         "entry": {
           "existing": "7w9",
+          "sense": "outer",
           "word": 1
         },
         "gloss": "outer",
@@ -90,7 +168,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "the direction of",
+        "gloss": "the way of",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HNcbsc",
@@ -122,7 +200,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he brought me",
+        "gloss": "And he brought me",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vhw3ms/Sp1cs",
@@ -154,7 +232,7 @@
           "existing": "lxk",
           "word": 0
         },
-        "gloss": "the room",
+        "gloss": "the chamber",
         "language": "he",
         "lemma": "לִשְׁכָּה",
         "morph": "HTd/Ncfsa",
@@ -170,7 +248,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -186,7 +264,7 @@
           "existing": "ngd",
           "word": 1
         },
-        "gloss": "was before",
+        "gloss": "was in front of",
         "language": "he",
         "lemma": "נֶגֶד",
         "morph": "HR",
@@ -202,7 +280,7 @@
           "existing": "gzr",
           "word": 5
         },
-        "gloss": "the separate place",
+        "gloss": "the separate area",
         "language": "he",
         "lemma": "גִּזְרָה",
         "morph": "HTd/Ncfsa",
@@ -218,7 +296,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "and which",
+        "gloss": "and that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HC/Tr",
@@ -234,7 +312,7 @@
           "existing": "ngd",
           "word": 1
         },
-        "gloss": "was before",
+        "gloss": "was in front of",
         "language": "he",
         "lemma": "נֶגֶד",
         "morph": "HR",
@@ -248,6 +326,7 @@
       "analysis": {
         "entry": {
           "existing": "bnh",
+          "sense": "binyan-structure",
           "word": 6
         },
         "gloss": "the structure",

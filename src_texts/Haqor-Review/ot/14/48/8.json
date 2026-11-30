@@ -1,6 +1,119 @@
 {
   "book": 14,
   "chapter": 48,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And on",
+        "position": 0
+      },
+      {
+        "gloss": "the border of",
+        "position": 1
+      },
+      {
+        "gloss": "Judah",
+        "position": 2
+      },
+      {
+        "gloss": "from the side of",
+        "position": 3
+      },
+      {
+        "gloss": "the east",
+        "position": 4
+      },
+      {
+        "gloss": "to",
+        "position": 5
+      },
+      {
+        "gloss": "the side",
+        "position": 6
+      },
+      {
+        "gloss": "western",
+        "position": 7
+      },
+      {
+        "gloss": "will be",
+        "position": 8
+      },
+      {
+        "gloss": "the contribution",
+        "position": 9
+      },
+      {
+        "gloss": "that",
+        "position": 10
+      },
+      {
+        "gloss": "you will lift up",
+        "position": 11
+      },
+      {
+        "gloss": "five",
+        "position": 12
+      },
+      {
+        "gloss": "twenty",
+        "position": 13
+      },
+      {
+        "gloss": "thousand",
+        "position": 14
+      },
+      {
+        "gloss": "in width",
+        "position": 15
+      },
+      {
+        "gloss": "and the length",
+        "position": 16
+      },
+      {
+        "gloss": "like one of",
+        "position": 17
+      },
+      {
+        "gloss": "the portions",
+        "position": 18
+      },
+      {
+        "gloss": "from the side",
+        "position": 19
+      },
+      {
+        "gloss": "eastward",
+        "position": 20
+      },
+      {
+        "gloss": "to",
+        "position": 21
+      },
+      {
+        "gloss": "the side",
+        "position": 22
+      },
+      {
+        "gloss": "western",
+        "position": 23
+      },
+      {
+        "gloss": "And will be",
+        "position": 24
+      },
+      {
+        "gloss": "the sanctuary",
+        "position": 25
+      },
+      {
+        "gloss": "in its midst",
+        "position": 26
+      }
+    ],
+    "translation": "[And on|0] [the border of|1] [Judah|2], [from the side of|3] [the east|4] [to|5] [the|6] [western|7] [side|6], [will be|8] [the contribution|9] [that|10] [you will lift up|11]: [twenty|13]-[five|12] [thousand|14] [in width|15], [and the length|16] [like one of|17] [the portions|18], [from the side|19] [eastward|20] [to|21] [the|22] [western|23] [side|22]. [And|24] [the sanctuary|25] [will be|24] [in its midst|26]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +123,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "and at",
+        "gloss": "And on",
         "language": "he",
         "lemma": "עַל",
         "morph": "HC/R",
@@ -106,7 +219,7 @@
           "existing": "p2h",
           "word": 0
         },
-        "gloss": "the side of",
+        "gloss": "the side",
         "language": "he",
         "lemma": "פֵּאָה",
         "morph": "HNcfsc",
@@ -122,7 +235,7 @@
           "existing": "ymm",
           "word": 0
         },
-        "gloss": "west -ward",
+        "gloss": "western",
         "language": "he",
         "lemma": "יָם",
         "morph": "HNcmsa/Sd",
@@ -138,7 +251,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will be",
+        "gloss": "will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3fs",
@@ -152,6 +265,7 @@
       "analysis": {
         "entry": {
           "existing": "rwm",
+          "sense": "holy-contribution",
           "word": 1
         },
         "gloss": "the contribution",
@@ -170,7 +284,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -184,9 +298,10 @@
       "analysis": {
         "entry": {
           "existing": "rwm",
+          "sense": "contribute",
           "word": 0
         },
-        "gloss": "you will offer up",
+        "gloss": "you will lift up",
         "language": "he",
         "lemma": "רוּם",
         "morph": "HVhi2mp",
@@ -202,7 +317,7 @@
           "existing": "7mx",
           "word": 0
         },
-        "gloss": "will be five",
+        "gloss": "five",
         "language": "he",
         "lemma": "חָמֵשׁ",
         "morph": "HAcmsa",
@@ -218,7 +333,7 @@
           "existing": "3cr",
           "word": 1
         },
-        "gloss": "and twenty",
+        "gloss": "twenty",
         "language": "he",
         "lemma": "עֶשְׂרִים",
         "morph": "HC/Acbpa",
@@ -234,7 +349,7 @@
           "existing": "2lp",
           "word": 0
         },
-        "gloss": "thousand cubits",
+        "gloss": "thousand",
         "language": "he",
         "lemma": "אֶלֶף",
         "morph": "HAcbsa",
@@ -248,9 +363,10 @@
       "analysis": {
         "entry": {
           "existing": "r7b",
+          "sense": "width-measure",
           "word": 0
         },
-        "gloss": "the breadth",
+        "gloss": "in width",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HNcmsa",
@@ -264,6 +380,7 @@
       "analysis": {
         "entry": {
           "existing": "2rk",
+          "sense": "length-measure",
           "word": 0
         },
         "gloss": "and the length",
@@ -282,7 +399,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "will be like one of",
+        "gloss": "like one of",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HR/Acmsc",
@@ -296,6 +413,7 @@
       "analysis": {
         "entry": {
           "existing": "7lq",
+          "sense": "portion-land",
           "word": 1
         },
         "gloss": "the portions",
@@ -314,7 +432,7 @@
           "existing": "p2h",
           "word": 0
         },
-        "gloss": "from the side of",
+        "gloss": "from the side",
         "language": "he",
         "lemma": "פֵּאָה",
         "morph": "HR/Ncfsc",
@@ -330,7 +448,7 @@
           "existing": "qdm",
           "word": 1
         },
-        "gloss": "east -ward",
+        "gloss": "eastward",
         "language": "he",
         "lemma": "קָדִים",
         "morph": "HNcmsa/Sd",
@@ -362,7 +480,7 @@
           "existing": "p2h",
           "word": 0
         },
-        "gloss": "the side of",
+        "gloss": "the side",
         "language": "he",
         "lemma": "פֵּאָה",
         "morph": "HNcfsc",
@@ -378,7 +496,7 @@
           "existing": "ymm",
           "word": 0
         },
-        "gloss": "west -ward",
+        "gloss": "western",
         "language": "he",
         "lemma": "יָם",
         "morph": "HNcmsa/Sd",
@@ -394,7 +512,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it will be",
+        "gloss": "And will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqq3ms",
@@ -424,9 +542,10 @@
       "analysis": {
         "entry": {
           "existing": "twk",
+          "sense": "tavek-middle",
           "word": 0
         },
-        "gloss": "in the middle of it",
+        "gloss": "in its midst",
         "language": "he",
         "lemma": "תָּוֶךְ",
         "morph": "HR/Ncmsc/Sp3ms",

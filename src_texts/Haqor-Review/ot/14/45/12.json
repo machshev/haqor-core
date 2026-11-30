@@ -1,6 +1,67 @@
 {
   "book": 14,
   "chapter": 45,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And the shekel is",
+        "position": 0
+      },
+      {
+        "gloss": "20",
+        "position": 1
+      },
+      {
+        "gloss": "gerahs",
+        "position": 2
+      },
+      {
+        "gloss": "Twenty",
+        "position": 3
+      },
+      {
+        "gloss": "shekels",
+        "position": 4
+      },
+      {
+        "gloss": "five",
+        "position": 5
+      },
+      {
+        "gloss": "twenty",
+        "position": 6
+      },
+      {
+        "gloss": "shekels",
+        "position": 7
+      },
+      {
+        "gloss": "ten",
+        "position": 8
+      },
+      {
+        "gloss": "and five",
+        "position": 9
+      },
+      {
+        "gloss": "shekels",
+        "position": 10
+      },
+      {
+        "gloss": "mina",
+        "position": 11
+      },
+      {
+        "gloss": "together shall make",
+        "position": 12
+      },
+      {
+        "gloss": "your",
+        "position": 13
+      }
+    ],
+    "translation": "[And the shekel|0] {[is|0]} [20|1] [gerahs|2]. [Twenty|3] [shekels|4], [twenty|6]-[five|5] [shekels|7], [ten|8] [and five|9] [shekels|10] [together shall make|12] [your|13] [mina|11]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "xql",
           "word": 0
         },
-        "gloss": "and the shekel",
+        "gloss": "And the shekel is",
         "language": "he",
         "lemma": "שֶׁקֶל",
         "morph": "HC/Td/Ncmsa",
@@ -26,7 +87,7 @@
           "existing": "3cr",
           "word": 1
         },
-        "gloss": "will be twenty",
+        "gloss": "20",
         "language": "he",
         "lemma": "עֶשְׂרִים",
         "morph": "HAcbpa",
@@ -40,6 +101,7 @@
       "analysis": {
         "entry": {
           "existing": "grh",
+          "sense": "weight",
           "word": 0
         },
         "gloss": "gerahs",
@@ -58,7 +120,7 @@
           "existing": "3cr",
           "word": 1
         },
-        "gloss": "twenty",
+        "gloss": "Twenty",
         "language": "he",
         "lemma": "עֶשְׂרִים",
         "morph": "HAcbpa",
@@ -106,7 +168,7 @@
           "existing": "3cr",
           "word": 1
         },
-        "gloss": "and twenty",
+        "gloss": "twenty",
         "language": "he",
         "lemma": "עֶשְׂרִים",
         "morph": "HC/Acbpa",
@@ -184,9 +246,10 @@
       "analysis": {
         "entry": {
           "existing": "mnh",
+          "sense": "mina-a-unit-of",
           "word": 3
         },
-        "gloss": "the mina",
+        "gloss": "mina",
         "language": "he",
         "lemma": "מָנֶה",
         "morph": "HTd/Ncmsa",
@@ -202,7 +265,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will be",
+        "gloss": "together shall make",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -218,7 +281,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "for you",
+        "gloss": "your",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2mp",

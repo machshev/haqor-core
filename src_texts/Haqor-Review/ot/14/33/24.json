@@ -1,6 +1,99 @@
 {
   "book": 14,
   "chapter": 33,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Son of",
+        "position": 0
+      },
+      {
+        "gloss": "man",
+        "position": 1
+      },
+      {
+        "gloss": "the dwellers of",
+        "position": 2
+      },
+      {
+        "gloss": "ruins",
+        "position": 3
+      },
+      {
+        "gloss": "these",
+        "position": 4
+      },
+      {
+        "gloss": "on",
+        "position": 5
+      },
+      {
+        "gloss": "the land of",
+        "position": 6
+      },
+      {
+        "gloss": "Israel",
+        "position": 7
+      },
+      {
+        "gloss": "are saying",
+        "position": 8
+      },
+      {
+        "gloss": "saying",
+        "position": 9
+      },
+      {
+        "gloss": "one",
+        "position": 10
+      },
+      {
+        "gloss": "was",
+        "position": 11
+      },
+      {
+        "gloss": "Abraham",
+        "position": 12
+      },
+      {
+        "gloss": "and he possessed",
+        "position": 13
+      },
+      {
+        "gloss": "object",
+        "position": 14
+      },
+      {
+        "gloss": "the land",
+        "position": 15
+      },
+      {
+        "gloss": "but we",
+        "position": 16
+      },
+      {
+        "gloss": "are many",
+        "position": 17
+      },
+      {
+        "gloss": "to us",
+        "position": 18
+      },
+      {
+        "gloss": "has been given",
+        "position": 19
+      },
+      {
+        "gloss": "the land",
+        "position": 20
+      },
+      {
+        "gloss": "as a possession",
+        "position": 21
+      }
+    ],
+    "translation": "“[Son of|0] [man|1], [the dwellers of|2] [these|4] [ruins|3] [on|5] [the land of|6] [Israel|7] [are saying|8], [saying|9], ‘[Abraham|12] [was|11] [one|10], [and he possessed|13] {([object|14])} [the land|15], [but we|16] [are many|17]; [to us|18] [the land|20] [has been given|19] [as a possession|21].’"
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "O son of",
+        "gloss": "Son of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -26,7 +119,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "humankind",
+        "gloss": "man",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HNcmsa",
@@ -42,7 +135,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "the inhabitants of",
+        "gloss": "the dwellers of",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HVqrmpc",
@@ -56,9 +149,10 @@
       "analysis": {
         "entry": {
           "existing": "7rb",
+          "sense": "chorbah-ruin",
           "word": 2
         },
-        "gloss": "the waste places",
+        "gloss": "ruins",
         "language": "he",
         "lemma": "חָרְבָּה",
         "morph": "HTd/Ncfpa",
@@ -168,6 +262,7 @@
       "analysis": {
         "entry": {
           "existing": "27d",
+          "sense": "alone",
           "word": 0
         },
         "gloss": "one",
@@ -186,7 +281,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "he was",
+        "gloss": "was",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3ms",
@@ -234,7 +329,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -266,7 +361,7 @@
           "existing": "2ny",
           "word": 2
         },
-        "gloss": "and we",
+        "gloss": "but we",
         "language": "he",
         "lemma": "אֲנַחְנוּ",
         "morph": "HC/Pp1cp",
@@ -312,9 +407,10 @@
       "analysis": {
         "entry": {
           "existing": "ntn",
+          "sense": "be-given",
           "word": 0
         },
-        "gloss": "it has been given",
+        "gloss": "has been given",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVNp3fs",
@@ -344,9 +440,10 @@
       "analysis": {
         "entry": {
           "existing": "yrx",
+          "sense": "possession-moreshah",
           "word": 4
         },
-        "gloss": "to a possession",
+        "gloss": "as a possession",
         "language": "he",
         "lemma": "מוֹרָשָׁה",
         "morph": "HR/Ncfsa",

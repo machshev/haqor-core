@@ -1,6 +1,83 @@
 {
   "book": 14,
   "chapter": 46,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And a grain offering",
+        "position": 0
+      },
+      {
+        "gloss": "you shall make",
+        "position": 1
+      },
+      {
+        "gloss": "on it",
+        "position": 2
+      },
+      {
+        "gloss": "morning",
+        "position": 3
+      },
+      {
+        "gloss": "by morning",
+        "position": 4
+      },
+      {
+        "gloss": "a sixth of",
+        "position": 5
+      },
+      {
+        "gloss": "the ephah",
+        "position": 6
+      },
+      {
+        "gloss": "and oil",
+        "position": 7
+      },
+      {
+        "gloss": "a third of",
+        "position": 8
+      },
+      {
+        "gloss": "the hin",
+        "position": 9
+      },
+      {
+        "gloss": "to moisten",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "the fine flour",
+        "position": 12
+      },
+      {
+        "gloss": "a grain offering",
+        "position": 13
+      },
+      {
+        "gloss": "to Yahweh",
+        "position": 14
+      },
+      {
+        "gloss": "as statutes",
+        "position": 15
+      },
+      {
+        "gloss": "enduring",
+        "position": 16
+      },
+      {
+        "gloss": "continually",
+        "position": 17
+      }
+    ],
+    "translation": "[And a grain offering|0] [you shall make|1] [on it|2] [morning|3] [by morning|4]: [a sixth of|5] [the ephah|6], [and oil|7], [a third of|8] [the hin|9], [to moisten|10] {([object|11])} [the fine flour|12]—[a grain offering|13] [to Yahweh|14], {[as|15]} [enduring|16] [statutes|15], [continually|17]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "mn7",
           "word": 0
         },
-        "gloss": "and a grain offering",
+        "gloss": "And a grain offering",
         "language": "he",
         "lemma": "מִנְחָה",
         "morph": "HC/Ncfsa",
@@ -26,7 +103,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "you will offer",
+        "gloss": "you shall make",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqi2ms",
@@ -42,7 +119,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "with it",
+        "gloss": "on it",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp3ms",
@@ -58,7 +135,7 @@
           "existing": "bqr",
           "word": 0
         },
-        "gloss": "in the morning",
+        "gloss": "morning",
         "language": "he",
         "lemma": "בֹּקֶר",
         "morph": "HRd/Ncmsa",
@@ -74,7 +151,7 @@
           "existing": "bqr",
           "word": 0
         },
-        "gloss": "in the morning",
+        "gloss": "by morning",
         "language": "he",
         "lemma": "בֹּקֶר",
         "morph": "HRd/Ncmsa",
@@ -88,9 +165,10 @@
       "analysis": {
         "entry": {
           "existing": "xx",
+          "sense": "sixth-part",
           "word": 2
         },
-        "gloss": "sixth of",
+        "gloss": "a sixth of",
         "language": "he",
         "lemma": "שִׁשִּׁי",
         "morph": "HAofsc",
@@ -106,7 +184,7 @@
           "existing": "2yph",
           "word": 1
         },
-        "gloss": "ephah",
+        "gloss": "the ephah",
         "language": "he",
         "lemma": "אֵיפָה",
         "morph": "HTd/Ncfsa",
@@ -120,6 +198,7 @@
       "analysis": {
         "entry": {
           "existing": "xmn",
+          "sense": "offering-oil",
           "word": 0
         },
         "gloss": "and oil",
@@ -138,7 +217,7 @@
           "existing": "xlx",
           "word": 2
         },
-        "gloss": "third of",
+        "gloss": "a third of",
         "language": "he",
         "lemma": "שְׁלִישִׁי",
         "morph": "HNcfsc",
@@ -152,9 +231,10 @@
       "analysis": {
         "entry": {
           "existing": "hyn",
+          "sense": "hin-quantity",
           "word": 0
         },
-        "gloss": "hin",
+        "gloss": "the hin",
         "language": "he",
         "lemma": "הִין",
         "morph": "HTd/Ncmsa",
@@ -168,6 +248,7 @@
       "analysis": {
         "entry": {
           "existing": "rss",
+          "sense": "moisten",
           "word": 1
         },
         "gloss": "to moisten",
@@ -186,7 +267,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -200,6 +281,7 @@
       "analysis": {
         "entry": {
           "existing": "slt",
+          "sense": "offering-flour",
           "word": 0
         },
         "gloss": "the fine flour",
@@ -248,9 +330,10 @@
       "analysis": {
         "entry": {
           "existing": "7qq",
+          "sense": "huqqah-rite",
           "word": 1
         },
-        "gloss": "statutes of",
+        "gloss": "as statutes",
         "language": "he",
         "lemma": "חֻקָּה",
         "morph": "HNcbpc",
@@ -266,7 +349,7 @@
           "existing": "3lm",
           "word": 0
         },
-        "gloss": "perpetuity",
+        "gloss": "enduring",
         "language": "he",
         "lemma": "עוֹלָם",
         "morph": "HNcmsa",

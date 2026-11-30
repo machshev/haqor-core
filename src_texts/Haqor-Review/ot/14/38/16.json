@@ -1,6 +1,95 @@
 {
   "book": 14,
   "chapter": 38,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you will go up",
+        "position": 0
+      },
+      {
+        "gloss": "against",
+        "position": 1
+      },
+      {
+        "gloss": "my people",
+        "position": 2
+      },
+      {
+        "gloss": "Israel",
+        "position": 3
+      },
+      {
+        "gloss": "like a cloud",
+        "position": 4
+      },
+      {
+        "gloss": "to cover",
+        "position": 5
+      },
+      {
+        "gloss": "the land",
+        "position": 6
+      },
+      {
+        "gloss": "In the end of",
+        "position": 7
+      },
+      {
+        "gloss": "the days",
+        "position": 8
+      },
+      {
+        "gloss": "it will be",
+        "position": 9
+      },
+      {
+        "gloss": "and I will bring you",
+        "position": 10
+      },
+      {
+        "gloss": "against",
+        "position": 11
+      },
+      {
+        "gloss": "my land",
+        "position": 12
+      },
+      {
+        "gloss": "in order for",
+        "position": 13
+      },
+      {
+        "gloss": "to know",
+        "position": 14
+      },
+      {
+        "gloss": "the nations",
+        "position": 15
+      },
+      {
+        "gloss": "me",
+        "position": 16
+      },
+      {
+        "gloss": "when I am sanctified",
+        "position": 17
+      },
+      {
+        "gloss": "through you",
+        "position": 18
+      },
+      {
+        "gloss": "to their eyes",
+        "position": 19
+      },
+      {
+        "gloss": "Gog",
+        "position": 20
+      }
+    ],
+    "translation": "[And you will go up|0] [against|1] [my people|2] [Israel|3] [like a cloud|4] [to cover|5] [the land|6]. [In the end of|7] [the days|8] [it will be|9], [and I will bring you|10] [against|11] [my land|12], [in order for|13] [the nations|15] [to know|14] [me|16] [when I am sanctified|17] [through you|18] [to their eyes|19], [Gog|20]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "and you will go up",
+        "gloss": "And you will go up",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HC/Vqq2ms",
@@ -26,7 +115,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "against",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -42,7 +131,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people my",
+        "gloss": "my people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsc/Sp1cs",
@@ -74,7 +163,7 @@
           "existing": "3nn",
           "word": 0
         },
-        "gloss": "like cloud",
+        "gloss": "like a cloud",
         "language": "he",
         "lemma": "עָנָן",
         "morph": "HRd/Ncmsa",
@@ -88,6 +177,7 @@
       "analysis": {
         "entry": {
           "existing": "ksh",
+          "sense": "cover-over",
           "word": 0
         },
         "gloss": "to cover",
@@ -122,7 +212,7 @@
           "existing": "27r",
           "word": 2
         },
-        "gloss": "at the end of",
+        "gloss": "In the end of",
         "language": "he",
         "lemma": "אַחֲרִית",
         "morph": "HR/Ncfsc",
@@ -154,7 +244,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will happen",
+        "gloss": "it will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3fs",
@@ -186,7 +276,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "against",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -202,7 +292,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "land my",
+        "gloss": "my land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HNcbsc/Sp1cs",
@@ -218,7 +308,7 @@
           "existing": "3nh",
           "word": 2
         },
-        "gloss": "so as",
+        "gloss": "in order for",
         "language": "he",
         "lemma": "מַעַן",
         "morph": "HR",
@@ -266,7 +356,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← me",
+        "gloss": "me",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp1cs",
@@ -282,7 +372,7 @@
           "existing": "qdx",
           "word": 1
         },
-        "gloss": "when I show holy myself",
+        "gloss": "when I am sanctified",
         "language": "he",
         "lemma": "קָדַשׁ",
         "morph": "HR/VNc/Sp1cs",
@@ -298,7 +388,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "by you",
+        "gloss": "through you",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp2ms",
@@ -314,7 +404,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "to eyes their",
+        "gloss": "to their eyes",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HR/Ncbdc/Sp3mp",
@@ -330,7 +420,7 @@
           "existing": "ggwog",
           "word": 0
         },
-        "gloss": "O Gog",
+        "gloss": "Gog",
         "language": "he",
         "lemma": "גּוֹג",
         "morph": "HNp",

@@ -1,6 +1,115 @@
 {
   "book": 14,
   "chapter": 48,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And these",
+        "position": 0
+      },
+      {
+        "gloss": "are the names of",
+        "position": 1
+      },
+      {
+        "gloss": "the tribes",
+        "position": 2
+      },
+      {
+        "gloss": "from the end",
+        "position": 3
+      },
+      {
+        "gloss": "northward",
+        "position": 4
+      },
+      {
+        "gloss": "to",
+        "position": 5
+      },
+      {
+        "gloss": "the hand of",
+        "position": 6
+      },
+      {
+        "gloss": "the way of",
+        "position": 7
+      },
+      {
+        "gloss": "Hethlon",
+        "position": 8
+      },
+      {
+        "gloss": "Lebo",
+        "position": 9
+      },
+      {
+        "gloss": "Hamath",
+        "position": 10
+      },
+      {
+        "gloss": "Hazar",
+        "position": 11
+      },
+      {
+        "gloss": "Enan",
+        "position": 12
+      },
+      {
+        "gloss": "the border of",
+        "position": 13
+      },
+      {
+        "gloss": "Damascus",
+        "position": 14
+      },
+      {
+        "gloss": "northward",
+        "position": 15
+      },
+      {
+        "gloss": "to",
+        "position": 16
+      },
+      {
+        "gloss": "the hand of",
+        "position": 17
+      },
+      {
+        "gloss": "Hamath",
+        "position": 18
+      },
+      {
+        "gloss": "and they will be",
+        "position": 19
+      },
+      {
+        "gloss": "for him",
+        "position": 20
+      },
+      {
+        "gloss": "the side of",
+        "position": 21
+      },
+      {
+        "gloss": "the east",
+        "position": 22
+      },
+      {
+        "gloss": "and the sea",
+        "position": 23
+      },
+      {
+        "gloss": "Dan",
+        "position": 24
+      },
+      {
+        "gloss": "one portion",
+        "position": 25
+      }
+    ],
+    "translation": "[And these|0] [are the names of|1] [the tribes|2]: [from the end|3] [northward|4], [to|5] [the hand of|6] [the way of|7] [Hethlon|8], [Lebo|9] [Hamath|10], [Hazar|11] [Enan|12], [the border of|13] [Damascus|14] [northward|15], [to|16] [the hand of|17] [Hamath|18]; [and they will be|19] [for him|20]: [the side of|21] [the east|22] {[and|23]} [the sea|23]. [Dan|24], [one|25] {[portion|25]}."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +119,7 @@
           "existing": "2lh",
           "word": 2
         },
-        "gloss": "and these",
+        "gloss": "And these",
         "language": "he",
         "lemma": "אֵלֶּה",
         "morph": "HC/Pdxcp",
@@ -58,7 +167,7 @@
           "existing": "q9h",
           "word": 0
         },
-        "gloss": "from the end of",
+        "gloss": "from the end",
         "language": "he",
         "lemma": "קָצֶה",
         "morph": "HR/Ncbsc",
@@ -74,7 +183,7 @@
           "existing": "9pn",
           "word": 0
         },
-        "gloss": "north -ward",
+        "gloss": "northward",
         "language": "he",
         "lemma": "צָפוֹן",
         "morph": "HNcfsa/Sd",
@@ -122,7 +231,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "the road of",
+        "gloss": "the way of",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HNcbsc",
@@ -220,6 +329,7 @@
       "analysis": {
         "entry": {
           "existing": "gbl",
+          "sense": "border-line",
           "word": 0
         },
         "gloss": "the border of",
@@ -255,7 +365,7 @@
           "existing": "9pn",
           "word": 0
         },
-        "gloss": "north -ward",
+        "gloss": "northward",
         "language": "he",
         "lemma": "צָפוֹן",
         "morph": "HNcfsa/Sd",
@@ -320,7 +430,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and they will belong",
+        "gloss": "and they will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqq3cp",
@@ -336,7 +446,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to him",
+        "gloss": "for him",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -350,6 +460,7 @@
       "analysis": {
         "entry": {
           "existing": "p2h",
+          "sense": "peah-side",
           "word": 0
         },
         "gloss": "the side of",
@@ -366,6 +477,7 @@
       "analysis": {
         "entry": {
           "existing": "qdm",
+          "sense": "qadim-east",
           "word": 1
         },
         "gloss": "the east",
@@ -384,7 +496,7 @@
           "existing": "ymm",
           "word": 0
         },
-        "gloss": "the sea",
+        "gloss": "and the sea",
         "language": "he",
         "lemma": "יָם",
         "morph": "HTd/Ncmsa",

@@ -1,6 +1,71 @@
 {
   "book": 14,
   "chapter": 33,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Now it happened",
+        "position": 0
+      },
+      {
+        "gloss": "two",
+        "position": 1
+      },
+      {
+        "gloss": "after the tenth",
+        "position": 2
+      },
+      {
+        "gloss": "years",
+        "position": 3
+      },
+      {
+        "gloss": "in the tenth month",
+        "position": 4
+      },
+      {
+        "gloss": "on the fifth",
+        "position": 5
+      },
+      {
+        "gloss": "of the month",
+        "position": 6
+      },
+      {
+        "gloss": "of our exile",
+        "position": 7
+      },
+      {
+        "gloss": "came",
+        "position": 8
+      },
+      {
+        "gloss": "to me",
+        "position": 9
+      },
+      {
+        "gloss": "the fugitive",
+        "position": 10
+      },
+      {
+        "gloss": "from Jerusalem",
+        "position": 11
+      },
+      {
+        "gloss": "saying",
+        "position": 12
+      },
+      {
+        "gloss": "has been struck",
+        "position": 13
+      },
+      {
+        "gloss": "The city",
+        "position": 14
+      }
+    ],
+    "translation": "[Now it happened|0] [two|1] [years|3] [after the tenth|2] [of our exile|7], [in the tenth|4] {[month|4]}, [on the fifth|5] [of the month|6], [the fugitive|10] [came|8] [to me|9] [from Jerusalem|11], [saying|12], “[The city|14] [has been struck|13].”"
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it was",
+        "gloss": "Now it happened",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -26,7 +91,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "in two plus",
+        "gloss": "two",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HR/Acfdc",
@@ -42,7 +107,7 @@
           "existing": "3cr",
           "word": 0
         },
-        "gloss": "ten",
+        "gloss": "after the tenth",
         "language": "he",
         "lemma": "עָשָׂר",
         "morph": "HAcfsa",
@@ -58,7 +123,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "year",
+        "gloss": "years",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HNcfsa",
@@ -90,7 +155,7 @@
           "existing": "7mx",
           "word": 0
         },
-        "gloss": "on day five",
+        "gloss": "on the fifth",
         "language": "he",
         "lemma": "חָמֵשׁ",
         "morph": "HR/Acmsa",
@@ -120,9 +185,10 @@
       "analysis": {
         "entry": {
           "existing": "glh",
+          "sense": "exile-captivity",
           "word": 2
         },
-        "gloss": "of exile our",
+        "gloss": "of our exile",
         "language": "he",
         "lemma": "גָּלוּת",
         "morph": "HR/Ncfsc/Sp1cp",
@@ -138,7 +204,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "he came",
+        "gloss": "came",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqp3ms",
@@ -168,9 +234,10 @@
       "analysis": {
         "entry": {
           "existing": "pl6",
+          "sense": "fugitive-survivor",
           "word": 2
         },
-        "gloss": "the escapee",
+        "gloss": "the fugitive",
         "language": "he",
         "lemma": "פָּלִיט",
         "morph": "HTd/Ncmsa",
@@ -216,9 +283,10 @@
       "analysis": {
         "entry": {
           "existing": "nkh",
+          "sense": "city-struck",
           "word": 0
         },
-        "gloss": "it has been struck",
+        "gloss": "has been struck",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HVHp3fs",
@@ -234,7 +302,7 @@
           "existing": "3yr",
           "word": 0
         },
-        "gloss": "the city",
+        "gloss": "The city",
         "language": "he",
         "lemma": "עִיר",
         "morph": "HTd/Ncfsa",

@@ -1,6 +1,115 @@
 {
   "book": 14,
   "chapter": 44,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But the priests",
+        "position": 0
+      },
+      {
+        "gloss": "the Levites",
+        "position": 1
+      },
+      {
+        "gloss": "the sons of",
+        "position": 2
+      },
+      {
+        "gloss": "Zadok",
+        "position": 3
+      },
+      {
+        "gloss": "who",
+        "position": 4
+      },
+      {
+        "gloss": "kept",
+        "position": 5
+      },
+      {
+        "gloss": "object",
+        "position": 6
+      },
+      {
+        "gloss": "the charge of",
+        "position": 7
+      },
+      {
+        "gloss": "my sanctuary",
+        "position": 8
+      },
+      {
+        "gloss": "in the going astray of",
+        "position": 9
+      },
+      {
+        "gloss": "the sons of",
+        "position": 10
+      },
+      {
+        "gloss": "Israel",
+        "position": 11
+      },
+      {
+        "gloss": "from me",
+        "position": 12
+      },
+      {
+        "gloss": "they",
+        "position": 13
+      },
+      {
+        "gloss": "shall draw near",
+        "position": 14
+      },
+      {
+        "gloss": "to me",
+        "position": 15
+      },
+      {
+        "gloss": "to serve me",
+        "position": 16
+      },
+      {
+        "gloss": "And they shall stand",
+        "position": 17
+      },
+      {
+        "gloss": "to my face",
+        "position": 18
+      },
+      {
+        "gloss": "to present",
+        "position": 19
+      },
+      {
+        "gloss": "to me",
+        "position": 20
+      },
+      {
+        "gloss": "fat",
+        "position": 21
+      },
+      {
+        "gloss": "and blood",
+        "position": 22
+      },
+      {
+        "gloss": "the declaration of",
+        "position": 23
+      },
+      {
+        "gloss": "the Lord",
+        "position": 24
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 25
+      }
+    ],
+    "translation": "[But the priests|0], [the Levites|1], [the sons of|2] [Zadok|3], [who|4] [kept|5] {([object|6])} [the charge of|7] [my sanctuary|8] [in the going astray of|9] [the sons of|10] [Israel|11] [from me|12], [they|13] [shall draw near|14] [to me|15] [to serve me|16]. [And they shall stand|17] [to my face|18] [to present|19] [to me|20] [fat|21] [and blood|22]—[the declaration of|23] [the Lord|24] [Yahweh|25]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -8,9 +117,10 @@
       "analysis": {
         "entry": {
           "existing": "khn",
+          "sense": "kohen-yahweh",
           "word": 0
         },
-        "gloss": "and the priests",
+        "gloss": "But the priests",
         "language": "he",
         "lemma": "כֹּהֵן",
         "morph": "HC/Td/Ncmpa",
@@ -90,7 +200,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "they kept",
+        "gloss": "kept",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HVqp3cp",
@@ -106,7 +216,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -120,6 +230,7 @@
       "analysis": {
         "entry": {
           "existing": "xmr",
+          "sense": "charge-duty",
           "word": 1
         },
         "gloss": "the charge of",
@@ -138,7 +249,7 @@
           "existing": "qdx",
           "word": 3
         },
-        "gloss": "sanctuary my",
+        "gloss": "my sanctuary",
         "language": "he",
         "lemma": "מִקְדָּשׁ",
         "morph": "HNcmsc/Sp1cs",
@@ -154,7 +265,7 @@
           "existing": "t3h",
           "word": 0
         },
-        "gloss": "when went astray",
+        "gloss": "in the going astray of",
         "language": "he",
         "lemma": "תָּעָה",
         "morph": "HR/Vqc",
@@ -170,7 +281,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -202,7 +313,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "from with me",
+        "gloss": "from me",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/R/Sp1cs",
@@ -234,7 +345,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "they will draw near",
+        "gloss": "shall draw near",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HVqi3mp",
@@ -264,6 +375,7 @@
       "analysis": {
         "entry": {
           "existing": "xrt",
+          "sense": "minister-yahweh",
           "word": 0
         },
         "gloss": "to serve me",
@@ -282,7 +394,7 @@
           "existing": "3md",
           "word": 0
         },
-        "gloss": "and they will stand",
+        "gloss": "And they shall stand",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HC/Vqq3cp",
@@ -298,7 +410,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "before me",
+        "gloss": "to my face",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc/Sp1cs",
@@ -314,7 +426,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "to bring near",
+        "gloss": "to present",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HR/Vhc",
@@ -378,7 +490,7 @@
           "existing": "n2m",
           "word": 0
         },
-        "gloss": "the utterance of",
+        "gloss": "the declaration of",
         "language": "he",
         "lemma": "נְאֻם",
         "morph": "HNcmsc",

@@ -1,6 +1,103 @@
 {
   "book": 14,
   "chapter": 40,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And behold",
+        "position": 0
+      },
+      {
+        "gloss": "a wall",
+        "position": 1
+      },
+      {
+        "gloss": "outside",
+        "position": 2
+      },
+      {
+        "gloss": "the temple",
+        "position": 3
+      },
+      {
+        "gloss": "all",
+        "position": 4
+      },
+      {
+        "gloss": "around",
+        "position": 5
+      },
+      {
+        "gloss": "And in the hand of",
+        "position": 6
+      },
+      {
+        "gloss": "the man",
+        "position": 7
+      },
+      {
+        "gloss": "the reed",
+        "position": 8
+      },
+      {
+        "gloss": "measuring",
+        "position": 9
+      },
+      {
+        "gloss": "was six",
+        "position": 10
+      },
+      {
+        "gloss": "cubits",
+        "position": 11
+      },
+      {
+        "gloss": "each a standard cubit",
+        "position": 12
+      },
+      {
+        "gloss": "and a handbreadth",
+        "position": 13
+      },
+      {
+        "gloss": "And he measured",
+        "position": 14
+      },
+      {
+        "gloss": "object",
+        "position": 15
+      },
+      {
+        "gloss": "the width of",
+        "position": 16
+      },
+      {
+        "gloss": "the structure",
+        "position": 17
+      },
+      {
+        "gloss": "reed",
+        "position": 18
+      },
+      {
+        "gloss": "one",
+        "position": 19
+      },
+      {
+        "gloss": "and the height",
+        "position": 20
+      },
+      {
+        "gloss": "reed",
+        "position": 21
+      },
+      {
+        "gloss": "one",
+        "position": 22
+      }
+    ],
+    "translation": "[And behold|0], [a wall|1] [outside|2] [the temple|3] [all|4] [around|5]. [And in the hand of|6] [the man|7] [the|8] [measuring|9] [reed|8] {[was|10]} [six|10] [cubits|11], [each a standard cubit|12] [and a handbreadth|13]. [And he measured|14] {([object|15])} [the width of|16] [the structure|17], [one|19] [reed|18], [and the height|20], [one|22] [reed|21]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "and there!",
+        "gloss": "And behold",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HC/Tm",
@@ -40,9 +137,10 @@
       "analysis": {
         "entry": {
           "existing": "7w9",
+          "sense": "outside-side",
           "word": 0
         },
-        "gloss": "was from the outside",
+        "gloss": "outside",
         "language": "he",
         "lemma": "חוּץ",
         "morph": "HR/Ncmsa",
@@ -58,7 +156,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "of the house",
+        "gloss": "the temple",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HRd/Ncmsa",
@@ -74,7 +172,7 @@
           "existing": "sbb",
           "word": 0
         },
-        "gloss": "all around",
+        "gloss": "all",
         "language": "he",
         "lemma": "סָבִיב",
         "morph": "HNcbsa",
@@ -90,7 +188,7 @@
           "existing": "sbb",
           "word": 0
         },
-        "gloss": "all around",
+        "gloss": "around",
         "language": "he",
         "lemma": "סָבִיב",
         "morph": "HNcbsa",
@@ -106,7 +204,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "and in the hand of",
+        "gloss": "And in the hand of",
         "language": "he",
         "lemma": "יָד",
         "morph": "HC/R/Ncbsc",
@@ -138,7 +236,7 @@
           "existing": "qnh",
           "word": 2
         },
-        "gloss": "the reed of",
+        "gloss": "the reed",
         "language": "he",
         "lemma": "קָנֶה",
         "morph": "HNcmsc",
@@ -154,7 +252,7 @@
           "existing": "mdd",
           "word": 0
         },
-        "gloss": "the measurement",
+        "gloss": "measuring",
         "language": "he",
         "lemma": "מִדָּה",
         "morph": "HTd/Ncfsa",
@@ -168,6 +266,7 @@
       "analysis": {
         "entry": {
           "existing": "xx",
+          "sense": "six",
           "word": 0
         },
         "gloss": "was six",
@@ -202,7 +301,7 @@
           "existing": "2mm",
           "word": 0
         },
-        "gloss": "by the cubit",
+        "gloss": "each a standard cubit",
         "language": "he",
         "lemma": "אַמָּה",
         "morph": "HRd/Ncfsa",
@@ -216,9 +315,10 @@
       "analysis": {
         "entry": {
           "existing": "6p7",
+          "sense": "handbreadth",
           "word": 0
         },
-        "gloss": "and a hand breadth",
+        "gloss": "and a handbreadth",
         "language": "he",
         "lemma": "טֹפַח",
         "morph": "HC/Ncmsa",
@@ -234,7 +334,7 @@
           "existing": "mdd",
           "word": 1
         },
-        "gloss": "and he measured",
+        "gloss": "And he measured",
         "language": "he",
         "lemma": "מָדַד",
         "morph": "HC/Vqw3ms",
@@ -250,7 +350,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -264,9 +364,10 @@
       "analysis": {
         "entry": {
           "existing": "r7b",
+          "sense": "width-measure",
           "word": 0
         },
-        "gloss": "the breadth of",
+        "gloss": "the width of",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HNcmsc",
@@ -280,6 +381,7 @@
       "analysis": {
         "entry": {
           "existing": "bnh",
+          "sense": "binyan-structure",
           "word": 6
         },
         "gloss": "the structure",
@@ -298,7 +400,7 @@
           "existing": "qnh",
           "word": 2
         },
-        "gloss": "a reed",
+        "gloss": "reed",
         "language": "he",
         "lemma": "קָנֶה",
         "morph": "HNcmsa",
@@ -328,6 +430,7 @@
       "analysis": {
         "entry": {
           "existing": "qwm",
+          "sense": "height-of-a-structure",
           "word": 2
         },
         "gloss": "and the height",
@@ -346,7 +449,7 @@
           "existing": "qnh",
           "word": 2
         },
-        "gloss": "a reed",
+        "gloss": "reed",
         "language": "he",
         "lemma": "קָנֶה",
         "morph": "HNcmsa",

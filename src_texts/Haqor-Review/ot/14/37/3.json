@@ -1,6 +1,59 @@
 {
   "book": 14,
   "chapter": 37,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he said",
+        "position": 0
+      },
+      {
+        "gloss": "to me",
+        "position": 1
+      },
+      {
+        "gloss": "Son of",
+        "position": 2
+      },
+      {
+        "gloss": "man",
+        "position": 3
+      },
+      {
+        "gloss": "can live",
+        "position": 4
+      },
+      {
+        "gloss": "bones",
+        "position": 5
+      },
+      {
+        "gloss": "these",
+        "position": 6
+      },
+      {
+        "gloss": "And I said",
+        "position": 7
+      },
+      {
+        "gloss": "Lord",
+        "position": 8
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 9
+      },
+      {
+        "gloss": "you",
+        "position": 10
+      },
+      {
+        "gloss": "know",
+        "position": 11
+      }
+    ],
+    "translation": "[And he said|0] [to me|1], “[Son of|2] [man|3], [can|4] [these|6] [bones|5] [live|4]?” [And I said|7], “[Lord|8] [Yahweh|9], [you|10] [know|11].”"
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -42,7 +95,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "O son of",
+        "gloss": "Son of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -58,7 +111,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "humankind",
+        "gloss": "man",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HNcmsa",
@@ -72,9 +125,10 @@
       "analysis": {
         "entry": {
           "existing": "7yh",
+          "sense": "live-again",
           "word": 1
         },
-        "gloss": "¿ will they live",
+        "gloss": "can live",
         "language": "he",
         "lemma": "חָיָה",
         "morph": "HTi/Vqi3fp",
@@ -90,7 +144,7 @@
           "existing": "39m",
           "word": 0
         },
-        "gloss": "the bones",
+        "gloss": "bones",
         "language": "he",
         "lemma": "עֶצֶם",
         "morph": "HTd/Ncfpa",
@@ -122,7 +176,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and I said",
+        "gloss": "And I said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw1cs",
@@ -138,7 +192,7 @@
           "existing": "2dn",
           "word": 0
         },
-        "gloss": "O Lord",
+        "gloss": "Lord",
         "language": "he",
         "lemma": "אָדוֹן",
         "morph": "HNcmpc/Sp1cs",
@@ -168,6 +222,7 @@
       "analysis": {
         "entry": {
           "existing": "2nt",
+          "sense": "atah-god",
           "word": 0
         },
         "gloss": "you",
@@ -186,7 +241,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "you know",
+        "gloss": "know",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVqp2ms",

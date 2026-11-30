@@ -1,6 +1,75 @@
 {
   "book": 14,
   "chapter": 41,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he brought me",
+        "position": 0
+      },
+      {
+        "gloss": "to",
+        "position": 1
+      },
+      {
+        "gloss": "the nave",
+        "position": 2
+      },
+      {
+        "gloss": "and he measured",
+        "position": 3
+      },
+      {
+        "gloss": "object",
+        "position": 4
+      },
+      {
+        "gloss": "the jambs",
+        "position": 5
+      },
+      {
+        "gloss": "six",
+        "position": 6
+      },
+      {
+        "gloss": "cubits",
+        "position": 7
+      },
+      {
+        "gloss": "in width",
+        "position": 8
+      },
+      {
+        "gloss": "on one side",
+        "position": 9
+      },
+      {
+        "gloss": "and six",
+        "position": 10
+      },
+      {
+        "gloss": "cubits",
+        "position": 11
+      },
+      {
+        "gloss": "in width",
+        "position": 12
+      },
+      {
+        "gloss": "on the other",
+        "position": 13
+      },
+      {
+        "gloss": "the width of",
+        "position": 14
+      },
+      {
+        "gloss": "the tent",
+        "position": 15
+      }
+    ],
+    "translation": "[And he brought me|0] [to|1] [the nave|2], [and he measured|3] {([object|4])} [the jambs|5], [six|6] [cubits|7] {[in|8]} [width|8] [on one side|9] [and six|10] [cubits|11] {[in|12]} [width|12] [on the other|13], [the width of|14] [the tent|15]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he brought me",
+        "gloss": "And he brought me",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vhw3ms/Sp1cs",
@@ -42,7 +111,7 @@
           "existing": "hykl",
           "word": 0
         },
-        "gloss": "the temple",
+        "gloss": "the nave",
         "language": "he",
         "lemma": "הֵיכָל",
         "morph": "HTd/Ncmsa",
@@ -74,7 +143,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -88,9 +157,10 @@
       "analysis": {
         "entry": {
           "existing": "2wl",
+          "sense": "jamb",
           "word": 0
         },
-        "gloss": "the pillars",
+        "gloss": "the jambs",
         "language": "he",
         "lemma": "אַיִל",
         "morph": "HTd/Ncmpa",
@@ -106,7 +176,7 @@
           "existing": "xx",
           "word": 0
         },
-        "gloss": "was six",
+        "gloss": "six",
         "language": "he",
         "lemma": "שֵׁשׁ",
         "morph": "HAcfsa",
@@ -138,7 +208,7 @@
           "existing": "r7b",
           "word": 0
         },
-        "gloss": "the breadth",
+        "gloss": "in width",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HNcmsa",
@@ -154,7 +224,7 @@
           "existing": "ph",
           "word": 5
         },
-        "gloss": "from here",
+        "gloss": "on one side",
         "language": "he",
         "lemma": "פֹּה",
         "morph": "HR/D",
@@ -170,7 +240,7 @@
           "existing": "xx",
           "word": 0
         },
-        "gloss": "and was six",
+        "gloss": "and six",
         "language": "he",
         "lemma": "שֵׁשׁ",
         "morph": "HC/Acfsa",
@@ -202,7 +272,7 @@
           "existing": "r7b",
           "word": 0
         },
-        "gloss": "the breadth",
+        "gloss": "in width",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HNcmsa",
@@ -218,7 +288,7 @@
           "existing": "ph",
           "word": 5
         },
-        "gloss": "from here",
+        "gloss": "on the other",
         "language": "he",
         "lemma": "פֹּה",
         "morph": "HR/D",
@@ -234,7 +304,7 @@
           "existing": "r7b",
           "word": 0
         },
-        "gloss": "the breadth of",
+        "gloss": "the width of",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HNcmsc",
@@ -248,6 +318,7 @@
       "analysis": {
         "entry": {
           "existing": "2hl",
+          "sense": "ohel-yahweh",
           "word": 0
         },
         "gloss": "the tent",

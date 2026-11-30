@@ -1,6 +1,51 @@
 {
   "book": 14,
   "chapter": 44,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Any",
+        "position": 0
+      },
+      {
+        "gloss": "carcass",
+        "position": 1
+      },
+      {
+        "gloss": "or torn animal",
+        "position": 2
+      },
+      {
+        "gloss": "from",
+        "position": 3
+      },
+      {
+        "gloss": "the bird",
+        "position": 4
+      },
+      {
+        "gloss": "or from",
+        "position": 5
+      },
+      {
+        "gloss": "the beast",
+        "position": 6
+      },
+      {
+        "gloss": "not",
+        "position": 7
+      },
+      {
+        "gloss": "shall eat",
+        "position": 8
+      },
+      {
+        "gloss": "the priests",
+        "position": 9
+      }
+    ],
+    "translation": "[Any|0] [carcass|1] [or torn|2] {[animal|2]}, [from|3] [the bird|4] [or from|5] [the beast|6], [the priests|9] [shall|8] [not|7] [eat|8].’”"
+  },
   "source": "ot",
   "verse": 31,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "any",
+        "gloss": "Any",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -24,6 +69,7 @@
       "analysis": {
         "entry": {
           "existing": "nbl",
+          "sense": "carcass-unclean",
           "word": 1
         },
         "gloss": "carcass",
@@ -42,7 +88,7 @@
           "existing": "6rp",
           "word": 2
         },
-        "gloss": "and torn flesh",
+        "gloss": "or torn animal",
         "language": "he",
         "lemma": "טְרֵפָה",
         "morph": "HC/Ncfsa",
@@ -74,7 +120,7 @@
           "existing": "3wp",
           "word": 1
         },
-        "gloss": "the birds",
+        "gloss": "the bird",
         "language": "he",
         "lemma": "עוֹף",
         "morph": "HTd/Ncmsa",
@@ -90,7 +136,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "and from",
+        "gloss": "or from",
         "language": "he",
         "lemma": "מִן",
         "morph": "HC/R",
@@ -106,7 +152,7 @@
           "existing": "bhm",
           "word": 0
         },
-        "gloss": "the animals",
+        "gloss": "the beast",
         "language": "he",
         "lemma": "בְּהֵמָה",
         "morph": "HTd/Ncfsa",
@@ -138,7 +184,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "they will eat",
+        "gloss": "shall eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVqi3mp",

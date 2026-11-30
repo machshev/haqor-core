@@ -1,6 +1,75 @@
 {
   "book": 14,
   "chapter": 37,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I will put",
+        "position": 0
+      },
+      {
+        "gloss": "my Spirit",
+        "position": 1
+      },
+      {
+        "gloss": "in you",
+        "position": 2
+      },
+      {
+        "gloss": "and you will live",
+        "position": 3
+      },
+      {
+        "gloss": "and I will set",
+        "position": 4
+      },
+      {
+        "gloss": "you",
+        "position": 5
+      },
+      {
+        "gloss": "upon",
+        "position": 6
+      },
+      {
+        "gloss": "your soil",
+        "position": 7
+      },
+      {
+        "gloss": "And you will know",
+        "position": 8
+      },
+      {
+        "gloss": "that",
+        "position": 9
+      },
+      {
+        "gloss": "I",
+        "position": 10
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 11
+      },
+      {
+        "gloss": "I have spoken",
+        "position": 12
+      },
+      {
+        "gloss": "and I have done it",
+        "position": 13
+      },
+      {
+        "gloss": "the declaration of",
+        "position": 14
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 15
+      }
+    ],
+    "translation": "[And I will put|0] [my Spirit|1] [in you|2], [and you will live|3], [and I will set|4] [you|5] [upon|6] [your soil|7]. [And you will know|8] [that|9] [I|10], [Yahweh|11], [I have spoken|12] [and I have done|13] {[it|13]}”’”—[the declaration of|14] [Yahweh|15]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and I will put",
+        "gloss": "And I will put",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqq1cs",
@@ -24,9 +93,10 @@
       "analysis": {
         "entry": {
           "existing": "rw7",
+          "sense": "spirit-of-yahweh",
           "word": 0
         },
-        "gloss": "spirit my",
+        "gloss": "my Spirit",
         "language": "he",
         "lemma": "רוּחַ",
         "morph": "HNcbsc/Sp1cs",
@@ -56,6 +126,7 @@
       "analysis": {
         "entry": {
           "existing": "7yh",
+          "sense": "live-again",
           "word": 1
         },
         "gloss": "and you will live",
@@ -72,9 +143,10 @@
       "analysis": {
         "entry": {
           "existing": "nw7",
+          "sense": "set-down",
           "word": 0
         },
-        "gloss": "and I will set down",
+        "gloss": "and I will set",
         "language": "he",
         "lemma": "נוּחַ",
         "morph": "HC/Vhq1cs",
@@ -90,7 +162,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2mp",
@@ -106,7 +178,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "upon",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -122,7 +194,7 @@
           "existing": "2dm",
           "word": 1
         },
-        "gloss": "own land your",
+        "gloss": "your soil",
         "language": "he",
         "lemma": "אֲדָמָה",
         "morph": "HNcfsc/Sp2mp",
@@ -138,7 +210,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "and you will know",
+        "gloss": "And you will know",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HC/Vqq2mp",
@@ -218,7 +290,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and I will act",
+        "gloss": "and I have done it",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqp1cs",
@@ -234,7 +306,7 @@
           "existing": "n2m",
           "word": 0
         },
-        "gloss": "the utterance of",
+        "gloss": "the declaration of",
         "language": "he",
         "lemma": "נְאֻם",
         "morph": "HNcmsc",

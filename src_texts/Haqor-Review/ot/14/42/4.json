@@ -1,6 +1,63 @@
 {
   "book": 14,
   "chapter": 42,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And to the face of",
+        "position": 0
+      },
+      {
+        "gloss": "the chambers",
+        "position": 1
+      },
+      {
+        "gloss": "was a passage of",
+        "position": 2
+      },
+      {
+        "gloss": "ten",
+        "position": 3
+      },
+      {
+        "gloss": "cubits",
+        "position": 4
+      },
+      {
+        "gloss": "in width",
+        "position": 5
+      },
+      {
+        "gloss": "to",
+        "position": 6
+      },
+      {
+        "gloss": "the inner",
+        "position": 7
+      },
+      {
+        "gloss": "a way of",
+        "position": 8
+      },
+      {
+        "gloss": "cubit",
+        "position": 9
+      },
+      {
+        "gloss": "one",
+        "position": 10
+      },
+      {
+        "gloss": "and their openings",
+        "position": 11
+      },
+      {
+        "gloss": "were to the north",
+        "position": 12
+      }
+    ],
+    "translation": "[And to the face of|0] [the chambers|1] {[was|2]} [a passage of|2] [ten|3] [cubits|4] {[in|5]} [width|5] [to|6] [the inner|7], [a way of|8] [one|10] [cubit|9]; [and their openings|11] {[were|12]} [to the north|12]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "and was before",
+        "gloss": "And to the face of",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HC/R/Ncbpc",
@@ -26,7 +83,7 @@
           "existing": "lxk",
           "word": 0
         },
-        "gloss": "the rooms",
+        "gloss": "the chambers",
         "language": "he",
         "lemma": "לִשְׁכָּה",
         "morph": "HTd/Ncfpa",
@@ -40,9 +97,10 @@
       "analysis": {
         "entry": {
           "existing": "hlk",
+          "sense": "walkway-passage",
           "word": 3
         },
-        "gloss": "a passage of",
+        "gloss": "was a passage of",
         "language": "he",
         "lemma": "מַהֲלָךְ",
         "morph": "HNcmsc",
@@ -90,7 +148,7 @@
           "existing": "r7b",
           "word": 0
         },
-        "gloss": "breadth",
+        "gloss": "in width",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HNcmsa",
@@ -122,7 +180,7 @@
           "existing": "pnh",
           "word": 4
         },
-        "gloss": "the inner court",
+        "gloss": "the inner",
         "language": "he",
         "lemma": "פְּנִימִי",
         "morph": "HTd/Aafsa",
@@ -154,7 +212,7 @@
           "existing": "2mm",
           "word": 0
         },
-        "gloss": "a cubit",
+        "gloss": "cubit",
         "language": "he",
         "lemma": "אַמָּה",
         "morph": "HNcfsa",
@@ -184,9 +242,10 @@
       "analysis": {
         "entry": {
           "existing": "pt7",
+          "sense": "gate-entrance-of-a",
           "word": 1
         },
-        "gloss": "and entrances their",
+        "gloss": "and their openings",
         "language": "he",
         "lemma": "פֶּתַח",
         "morph": "HC/Ncmpc/Sp3mp",

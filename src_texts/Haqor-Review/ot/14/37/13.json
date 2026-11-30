@@ -1,6 +1,55 @@
 {
   "book": 14,
   "chapter": 37,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you will know",
+        "position": 0
+      },
+      {
+        "gloss": "that",
+        "position": 1
+      },
+      {
+        "gloss": "I am",
+        "position": 2
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 3
+      },
+      {
+        "gloss": "when I open",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "your graves",
+        "position": 6
+      },
+      {
+        "gloss": "and when I bring up",
+        "position": 7
+      },
+      {
+        "gloss": "you",
+        "position": 8
+      },
+      {
+        "gloss": "from your graves",
+        "position": 9
+      },
+      {
+        "gloss": "my people",
+        "position": 10
+      }
+    ],
+    "translation": "[And you will know|0] [that|1] [I am|2] [Yahweh|3] [when I open|4] {([object|5])} [your graves|6] [and when I bring|7] [you|8] [up|7] [from your graves|9], [my people|10]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -8,9 +57,10 @@
       "analysis": {
         "entry": {
           "existing": "yd3",
+          "sense": "know-yahweh-acts",
           "word": 0
         },
-        "gloss": "and you will know",
+        "gloss": "And you will know",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HC/Vqq2mp",
@@ -42,7 +92,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "I",
+        "gloss": "I am",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HPp1cs",
@@ -58,7 +108,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "am Yahweh",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -72,9 +122,10 @@
       "analysis": {
         "entry": {
           "existing": "pt7",
+          "sense": "open-graves",
           "word": 0
         },
-        "gloss": "when open I",
+        "gloss": "when I open",
         "language": "he",
         "lemma": "פָּתַח",
         "morph": "HR/Vqc/Sp1cs",
@@ -90,7 +141,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +157,7 @@
           "existing": "qbr",
           "word": 1
         },
-        "gloss": "graves your",
+        "gloss": "your graves",
         "language": "he",
         "lemma": "קֶבֶר",
         "morph": "HNcmpc/Sp2mp",
@@ -122,7 +173,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "and when bring up I",
+        "gloss": "and when I bring up",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HC/R/Vhc/Sp1cs",
@@ -138,7 +189,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2mp",
@@ -154,7 +205,7 @@
           "existing": "qbr",
           "word": 1
         },
-        "gloss": "from graves your",
+        "gloss": "from your graves",
         "language": "he",
         "lemma": "קֶבֶר",
         "morph": "HR/Ncmpc/Sp2mp",
@@ -170,7 +221,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "O people my",
+        "gloss": "my people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsc/Sp1cs",

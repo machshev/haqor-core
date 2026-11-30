@@ -1,6 +1,95 @@
 {
   "book": 14,
   "chapter": 41,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And the structure",
+        "position": 0
+      },
+      {
+        "gloss": "that",
+        "position": 1
+      },
+      {
+        "gloss": "was to",
+        "position": 2
+      },
+      {
+        "gloss": "the face of",
+        "position": 3
+      },
+      {
+        "gloss": "the separate area",
+        "position": 4
+      },
+      {
+        "gloss": "the side of",
+        "position": 5
+      },
+      {
+        "gloss": "the way of",
+        "position": 6
+      },
+      {
+        "gloss": "the sea",
+        "position": 7
+      },
+      {
+        "gloss": "was a width of",
+        "position": 8
+      },
+      {
+        "gloss": "70",
+        "position": 9
+      },
+      {
+        "gloss": "cubits",
+        "position": 10
+      },
+      {
+        "gloss": "And the wall of",
+        "position": 11
+      },
+      {
+        "gloss": "the structure",
+        "position": 12
+      },
+      {
+        "gloss": "was five",
+        "position": 13
+      },
+      {
+        "gloss": "cubits",
+        "position": 14
+      },
+      {
+        "gloss": "in width",
+        "position": 15
+      },
+      {
+        "gloss": "all",
+        "position": 16
+      },
+      {
+        "gloss": "around",
+        "position": 17
+      },
+      {
+        "gloss": "and its length",
+        "position": 18
+      },
+      {
+        "gloss": "was 90",
+        "position": 19
+      },
+      {
+        "gloss": "cubits",
+        "position": 20
+      }
+    ],
+    "translation": "[And the structure|0] [that|1] {[was|2]} [to|2] [the face of|3] [the separate area|4], [the side of|5] [the way of|6] [the sea|7], {[was|8]} [a width of|8] [70|9] [cubits|10]. [And the wall of|11] [the structure|12] {[was|13]} [five|13] [cubits|14] {[in|15]} [width|15] [all|16] [around|17], [and its length|18] {[was|19]} [90|19] [cubits|20]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -8,9 +97,10 @@
       "analysis": {
         "entry": {
           "existing": "bnh",
+          "sense": "binyan-structure",
           "word": 6
         },
-        "gloss": "and the structure",
+        "gloss": "And the structure",
         "language": "he",
         "lemma": "בִּנְיָן",
         "morph": "HC/Td/Ncmsa",
@@ -26,7 +116,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -72,9 +162,10 @@
       "analysis": {
         "entry": {
           "existing": "gzr",
+          "sense": "separate-area",
           "word": 5
         },
-        "gloss": "the separate place",
+        "gloss": "the separate area",
         "language": "he",
         "lemma": "גִּזְרָה",
         "morph": "HTd/Ncfsa",
@@ -88,6 +179,7 @@
       "analysis": {
         "entry": {
           "existing": "p2h",
+          "sense": "peah-side",
           "word": 0
         },
         "gloss": "the side of",
@@ -106,7 +198,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "the direction of",
+        "gloss": "the way of",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HNcbsc",
@@ -138,7 +230,7 @@
           "existing": "r7b",
           "word": 0
         },
-        "gloss": "the breadth",
+        "gloss": "was a width of",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HNcmsc",
@@ -154,7 +246,7 @@
           "existing": "xb3",
           "word": 3
         },
-        "gloss": "was seventy",
+        "gloss": "70",
         "language": "he",
         "lemma": "שִׁבְעִים",
         "morph": "HAcbpa",
@@ -186,7 +278,7 @@
           "existing": "qyr",
           "word": 0
         },
-        "gloss": "and the wall of",
+        "gloss": "And the wall of",
         "language": "he",
         "lemma": "קִיר",
         "morph": "HC/Ncmsc",
@@ -200,6 +292,7 @@
       "analysis": {
         "entry": {
           "existing": "bnh",
+          "sense": "binyan-structure",
           "word": 6
         },
         "gloss": "the structure",
@@ -250,7 +343,7 @@
           "existing": "r7b",
           "word": 0
         },
-        "gloss": "breadth",
+        "gloss": "in width",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HNcmsa",
@@ -266,7 +359,7 @@
           "existing": "sbb",
           "word": 0
         },
-        "gloss": "all around",
+        "gloss": "all",
         "language": "he",
         "lemma": "סָבִיב",
         "morph": "HNcbsa",
@@ -282,7 +375,7 @@
           "existing": "sbb",
           "word": 0
         },
-        "gloss": "all around",
+        "gloss": "around",
         "language": "he",
         "lemma": "סָבִיב",
         "morph": "HNcbsa",
@@ -298,7 +391,7 @@
           "existing": "2rk",
           "word": 0
         },
-        "gloss": "and length its",
+        "gloss": "and its length",
         "language": "he",
         "lemma": "אֹרֶךְ",
         "morph": "HC/Ncmsc/Sp3ms",
@@ -312,9 +405,10 @@
       "analysis": {
         "entry": {
           "existing": "tx3",
+          "sense": "ninety",
           "word": 1
         },
-        "gloss": "was ninety",
+        "gloss": "was 90",
         "language": "he",
         "lemma": "תִּשְׁעִים",
         "morph": "HAcbpa",

@@ -1,6 +1,51 @@
 {
   "book": 14,
   "chapter": 43,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Now",
+        "position": 0
+      },
+      {
+        "gloss": "let them put far away",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "their prostitution",
+        "position": 3
+      },
+      {
+        "gloss": "and the corpses of",
+        "position": 4
+      },
+      {
+        "gloss": "their kings",
+        "position": 5
+      },
+      {
+        "gloss": "from me",
+        "position": 6
+      },
+      {
+        "gloss": "and I will dwell",
+        "position": 7
+      },
+      {
+        "gloss": "in their midst",
+        "position": 8
+      },
+      {
+        "gloss": "forever",
+        "position": 9
+      }
+    ],
+    "translation": "[Now|0] [let them put far away|1] {([object|2])} [their prostitution|3] [and the corpses of|4] [their kings|5] [from me|6], [and I will dwell|7] [in their midst|8] [forever|9]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "3nh",
           "word": 0
         },
-        "gloss": "now",
+        "gloss": "Now",
         "language": "he",
         "lemma": "עַתָּה",
         "morph": "HD",
@@ -24,6 +69,7 @@
       "analysis": {
         "entry": {
           "existing": "r7q",
+          "sense": "piel-remove",
           "word": 1
         },
         "gloss": "let them put far away",
@@ -42,7 +88,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -56,9 +102,10 @@
       "analysis": {
         "entry": {
           "existing": "znh",
+          "sense": "zenut-unfaithfulness",
           "word": 3
         },
-        "gloss": "prostitution their",
+        "gloss": "their prostitution",
         "language": "he",
         "lemma": "זְנוּת",
         "morph": "HNcfsc/Sp3mp",
@@ -90,7 +137,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "kings their",
+        "gloss": "their kings",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HNcmpc/Sp3mp",
@@ -138,7 +185,7 @@
           "existing": "twk",
           "word": 0
         },
-        "gloss": "in midst of them",
+        "gloss": "in their midst",
         "language": "he",
         "lemma": "תָּוֶךְ",
         "morph": "HR/Ncmsc/Sp3mp",
@@ -154,7 +201,7 @@
           "existing": "3lm",
           "word": 0
         },
-        "gloss": "for ever",
+        "gloss": "forever",
         "language": "he",
         "lemma": "עוֹלָם",
         "morph": "HR/Ncmsa",

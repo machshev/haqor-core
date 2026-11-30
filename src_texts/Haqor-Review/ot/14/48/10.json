@@ -1,6 +1,115 @@
 {
   "book": 14,
   "chapter": 48,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And to these",
+        "position": 0
+      },
+      {
+        "gloss": "will be",
+        "position": 1
+      },
+      {
+        "gloss": "the contribution of",
+        "position": 2
+      },
+      {
+        "gloss": "the holiness",
+        "position": 3
+      },
+      {
+        "gloss": "for the priests",
+        "position": 4
+      },
+      {
+        "gloss": "northward",
+        "position": 5
+      },
+      {
+        "gloss": "five",
+        "position": 6
+      },
+      {
+        "gloss": "twenty",
+        "position": 7
+      },
+      {
+        "gloss": "thousand",
+        "position": 8
+      },
+      {
+        "gloss": "and seaward",
+        "position": 9
+      },
+      {
+        "gloss": "a width of",
+        "position": 10
+      },
+      {
+        "gloss": "ten",
+        "position": 11
+      },
+      {
+        "gloss": "thousand",
+        "position": 12
+      },
+      {
+        "gloss": "and eastward",
+        "position": 13
+      },
+      {
+        "gloss": "a width of",
+        "position": 14
+      },
+      {
+        "gloss": "ten",
+        "position": 15
+      },
+      {
+        "gloss": "thousand",
+        "position": 16
+      },
+      {
+        "gloss": "and southward",
+        "position": 17
+      },
+      {
+        "gloss": "a length of",
+        "position": 18
+      },
+      {
+        "gloss": "five",
+        "position": 19
+      },
+      {
+        "gloss": "twenty",
+        "position": 20
+      },
+      {
+        "gloss": "thousand",
+        "position": 21
+      },
+      {
+        "gloss": "And will be",
+        "position": 22
+      },
+      {
+        "gloss": "the sanctuary of",
+        "position": 23
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 24
+      },
+      {
+        "gloss": "in its midst",
+        "position": 25
+      }
+    ],
+    "translation": "[And to these|0] [will be|1] [the contribution of|2] [the holiness|3]: [for the priests|4], [northward|5] [twenty|7]-[five|6] [thousand|8], [and seaward|9] [a width of|10] [ten|11] [thousand|12], [and eastward|13] [a width of|14] [ten|15] [thousand|16], [and southward|17] [a length of|18] [twenty|20]-[five|19] [thousand|21]. [And|22] [the sanctuary of|23] [Yahweh|24] [will be|22] [in its midst|25]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +119,7 @@
           "existing": "2lh",
           "word": 2
         },
-        "gloss": "and to these",
+        "gloss": "And to these",
         "language": "he",
         "lemma": "אֵלֶּה",
         "morph": "HC/R/Pdxcp",
@@ -26,7 +135,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will belong",
+        "gloss": "will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3fs",
@@ -40,6 +149,7 @@
       "analysis": {
         "entry": {
           "existing": "rwm",
+          "sense": "holy-contribution",
           "word": 1
         },
         "gloss": "the contribution of",
@@ -58,7 +168,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "holiness",
+        "gloss": "the holiness",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HTd/Ncmsa",
@@ -74,7 +184,7 @@
           "existing": "khn",
           "word": 0
         },
-        "gloss": "to the priests",
+        "gloss": "for the priests",
         "language": "he",
         "lemma": "כֹּהֵן",
         "morph": "HRd/Ncmpa",
@@ -90,7 +200,7 @@
           "existing": "9pn",
           "word": 0
         },
-        "gloss": "north -ward",
+        "gloss": "northward",
         "language": "he",
         "lemma": "צָפוֹן",
         "morph": "HNcfsa/Sd",
@@ -122,7 +232,7 @@
           "existing": "3cr",
           "word": 1
         },
-        "gloss": "and twenty",
+        "gloss": "twenty",
         "language": "he",
         "lemma": "עֶשְׂרִים",
         "morph": "HC/Acbpa",
@@ -138,7 +248,7 @@
           "existing": "2lp",
           "word": 0
         },
-        "gloss": "thousand cubits",
+        "gloss": "thousand",
         "language": "he",
         "lemma": "אֶלֶף",
         "morph": "HAcbsa",
@@ -154,7 +264,7 @@
           "existing": "ymm",
           "word": 0
         },
-        "gloss": "and west -ward",
+        "gloss": "and seaward",
         "language": "he",
         "lemma": "יָם",
         "morph": "HC/Ncmsa/Sd",
@@ -170,7 +280,7 @@
           "existing": "r7b",
           "word": 0
         },
-        "gloss": "the breadth",
+        "gloss": "a width of",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HNcmsa",
@@ -186,7 +296,7 @@
           "existing": "3cr",
           "word": 2
         },
-        "gloss": "will be ten",
+        "gloss": "ten",
         "language": "he",
         "lemma": "עֶשֶׂר",
         "morph": "HAcmsc",
@@ -202,7 +312,7 @@
           "existing": "2lp",
           "word": 0
         },
-        "gloss": "thousand cubits",
+        "gloss": "thousand",
         "language": "he",
         "lemma": "אֶלֶף",
         "morph": "HAcbpa",
@@ -218,7 +328,7 @@
           "existing": "qdm",
           "word": 1
         },
-        "gloss": "and east -ward",
+        "gloss": "and eastward",
         "language": "he",
         "lemma": "קָדִים",
         "morph": "HC/Ncmsa/Sd",
@@ -234,7 +344,7 @@
           "existing": "r7b",
           "word": 0
         },
-        "gloss": "the breadth",
+        "gloss": "a width of",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HNcmsa",
@@ -250,7 +360,7 @@
           "existing": "3cr",
           "word": 2
         },
-        "gloss": "will be ten",
+        "gloss": "ten",
         "language": "he",
         "lemma": "עֶשֶׂר",
         "morph": "HAcmsc",
@@ -266,7 +376,7 @@
           "existing": "2lp",
           "word": 0
         },
-        "gloss": "thousand cubits",
+        "gloss": "thousand",
         "language": "he",
         "lemma": "אֶלֶף",
         "morph": "HAcbpa",
@@ -282,7 +392,7 @@
           "existing": "ngb",
           "word": 0
         },
-        "gloss": "and south -ward",
+        "gloss": "and southward",
         "language": "he",
         "lemma": "נֶגֶב",
         "morph": "HC/Ncmsa/Sd",
@@ -298,7 +408,7 @@
           "existing": "2rk",
           "word": 0
         },
-        "gloss": "the length",
+        "gloss": "a length of",
         "language": "he",
         "lemma": "אֹרֶךְ",
         "morph": "HNcmsc",
@@ -314,7 +424,7 @@
           "existing": "7mx",
           "word": 0
         },
-        "gloss": "will be five",
+        "gloss": "five",
         "language": "he",
         "lemma": "חָמֵשׁ",
         "morph": "HAcmsa",
@@ -330,7 +440,7 @@
           "existing": "3cr",
           "word": 1
         },
-        "gloss": "and twenty",
+        "gloss": "twenty",
         "language": "he",
         "lemma": "עֶשְׂרִים",
         "morph": "HC/Acbpa",
@@ -346,7 +456,7 @@
           "existing": "2lp",
           "word": 0
         },
-        "gloss": "thousand cubits",
+        "gloss": "thousand",
         "language": "he",
         "lemma": "אֶלֶף",
         "morph": "HAcbsa",
@@ -362,7 +472,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it will be",
+        "gloss": "And will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqq3ms",
@@ -410,7 +520,7 @@
           "existing": "twk",
           "word": 0
         },
-        "gloss": "in the middle of it",
+        "gloss": "in its midst",
         "language": "he",
         "lemma": "תָּוֶךְ",
         "morph": "HR/Ncmsc/Sp3ms",

@@ -1,6 +1,87 @@
 {
   "book": 14,
   "chapter": 47,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he brought me out",
+        "position": 0
+      },
+      {
+        "gloss": "by the way of",
+        "position": 1
+      },
+      {
+        "gloss": "the gate",
+        "position": 2
+      },
+      {
+        "gloss": "northward",
+        "position": 3
+      },
+      {
+        "gloss": "and he led me around",
+        "position": 4
+      },
+      {
+        "gloss": "by the way",
+        "position": 5
+      },
+      {
+        "gloss": "outside",
+        "position": 6
+      },
+      {
+        "gloss": "to",
+        "position": 7
+      },
+      {
+        "gloss": "gate",
+        "position": 8
+      },
+      {
+        "gloss": "the outer",
+        "position": 9
+      },
+      {
+        "gloss": "by the way",
+        "position": 10
+      },
+      {
+        "gloss": "facing",
+        "position": 11
+      },
+      {
+        "gloss": "east",
+        "position": 12
+      },
+      {
+        "gloss": "And behold",
+        "position": 13
+      },
+      {
+        "gloss": "waters",
+        "position": 14
+      },
+      {
+        "gloss": "were trickling",
+        "position": 15
+      },
+      {
+        "gloss": "from",
+        "position": 16
+      },
+      {
+        "gloss": "shoulder",
+        "position": 17
+      },
+      {
+        "gloss": "the right",
+        "position": 18
+      }
+    ],
+    "translation": "[And he brought me out|0] {[by|1]} [the way of|1] [the gate|2] [northward|3], [and he led me around|4] {[by|5]} [the way|5] [outside|6] [to|7] [the outer|9] [gate|8], {[by|10]} [the way|10] [facing|11] [east|12]. [And behold|13], [waters|14] [were trickling|15] [from|16] [the right|18] [shoulder|17]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "and he brought out me",
+        "gloss": "And he brought me out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HC/Vhw3ms/Sp1cs",
@@ -26,7 +107,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "the way of",
+        "gloss": "by the way of",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HNcbsc",
@@ -58,7 +139,7 @@
           "existing": "9pn",
           "word": 0
         },
-        "gloss": "north -ward",
+        "gloss": "northward",
         "language": "he",
         "lemma": "צָפוֹן",
         "morph": "HNcfsa/Sd",
@@ -72,9 +153,10 @@
       "analysis": {
         "entry": {
           "existing": "sbb",
+          "sense": "bring-round-lead-round",
           "word": 1
         },
-        "gloss": "and he brought round me",
+        "gloss": "and he led me around",
         "language": "he",
         "lemma": "סָבַב",
         "morph": "HC/Vhw3ms/Sp1cs",
@@ -90,7 +172,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "the way of",
+        "gloss": "by the way",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HNcbsc",
@@ -106,7 +188,7 @@
           "existing": "7w9",
           "word": 0
         },
-        "gloss": "the outside",
+        "gloss": "outside",
         "language": "he",
         "lemma": "חוּץ",
         "morph": "HNcmsa",
@@ -138,7 +220,7 @@
           "existing": "x3r",
           "word": 0
         },
-        "gloss": "the gate of",
+        "gloss": "gate",
         "language": "he",
         "lemma": "שַׁעַר",
         "morph": "HNcmsc",
@@ -154,7 +236,7 @@
           "existing": "7w9",
           "word": 0
         },
-        "gloss": "the outside",
+        "gloss": "the outer",
         "language": "he",
         "lemma": "חוּץ",
         "morph": "HTd/Ncmsa",
@@ -170,7 +252,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "the way",
+        "gloss": "by the way",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HNcbsa",
@@ -184,9 +266,10 @@
       "analysis": {
         "entry": {
           "existing": "pnh",
+          "sense": "panah-facing",
           "word": 3
         },
-        "gloss": "which faces",
+        "gloss": "facing",
         "language": "he",
         "lemma": "פָּנָה",
         "morph": "HTd/Vqrmsa",
@@ -218,7 +301,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "and there!",
+        "gloss": "And behold",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HC/Tm",
@@ -284,7 +367,7 @@
           "existing": "ktp",
           "word": 0
         },
-        "gloss": "the side",
+        "gloss": "shoulder",
         "language": "he",
         "lemma": "כָּתֵף",
         "morph": "HTd/Ncfsa",
@@ -298,9 +381,10 @@
       "analysis": {
         "entry": {
           "existing": "ymn",
+          "sense": "right-of-house",
           "word": 1
         },
-        "gloss": "south",
+        "gloss": "the right",
         "language": "he",
         "lemma": "יְמָנִי",
         "morph": "HTd/Aafsa",

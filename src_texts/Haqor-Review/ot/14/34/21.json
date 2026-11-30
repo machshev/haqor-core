@@ -1,6 +1,67 @@
 {
   "book": 14,
   "chapter": 34,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "because",
+        "position": 0
+      },
+      {
+        "gloss": "with side",
+        "position": 1
+      },
+      {
+        "gloss": "and with shoulder",
+        "position": 2
+      },
+      {
+        "gloss": "you push",
+        "position": 3
+      },
+      {
+        "gloss": "and with your horns",
+        "position": 4
+      },
+      {
+        "gloss": "you gore",
+        "position": 5
+      },
+      {
+        "gloss": "all of",
+        "position": 6
+      },
+      {
+        "gloss": "the weak ones",
+        "position": 7
+      },
+      {
+        "gloss": "to the point",
+        "position": 8
+      },
+      {
+        "gloss": "that",
+        "position": 9
+      },
+      {
+        "gloss": "you have scattered",
+        "position": 10
+      },
+      {
+        "gloss": "them",
+        "position": 11
+      },
+      {
+        "gloss": "to",
+        "position": 12
+      },
+      {
+        "gloss": "the outside",
+        "position": 13
+      }
+    ],
+    "translation": "[because|0] [with side|1] [and with shoulder|2] [you push|3], [and with your horns|4] [you gore|5] [all of|6] [the weak ones|7], [to the point|8] [that|9] [you have scattered|10] [them|11] [to|12] [the outside|13]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -40,6 +101,7 @@
       "analysis": {
         "entry": {
           "existing": "ktp",
+          "sense": "shoulder",
           "word": 0
         },
         "gloss": "and with shoulder",
@@ -74,7 +136,7 @@
           "existing": "qrn",
           "word": 0
         },
-        "gloss": "and with horns your",
+        "gloss": "and with your horns",
         "language": "he",
         "lemma": "קֶרֶן",
         "morph": "HC/R/Ncbdc/Sp2mp",
@@ -90,7 +152,7 @@
           "existing": "ng7",
           "word": 0
         },
-        "gloss": "you thrust at",
+        "gloss": "you gore",
         "language": "he",
         "lemma": "נָגַח",
         "morph": "HVpi2mp",
@@ -106,7 +168,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -138,7 +200,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "until",
+        "gloss": "to the point",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -168,6 +230,7 @@
       "analysis": {
         "entry": {
           "existing": "pw9",
+          "sense": "shepherds-scatter",
           "word": 0
         },
         "gloss": "you have scattered",
@@ -186,7 +249,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← them",
+        "gloss": "them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3fp",

@@ -1,6 +1,67 @@
 {
   "book": 14,
   "chapter": 36,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you will remember",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "your ways",
+        "position": 2
+      },
+      {
+        "gloss": "evil",
+        "position": 3
+      },
+      {
+        "gloss": "and your actions",
+        "position": 4
+      },
+      {
+        "gloss": "that were",
+        "position": 5
+      },
+      {
+        "gloss": "not",
+        "position": 6
+      },
+      {
+        "gloss": "good",
+        "position": 7
+      },
+      {
+        "gloss": "and you will loathe yourselves",
+        "position": 8
+      },
+      {
+        "gloss": "in your own sight",
+        "position": 9
+      },
+      {
+        "gloss": "because of",
+        "position": 10
+      },
+      {
+        "gloss": "your iniquities",
+        "position": 11
+      },
+      {
+        "gloss": "and because of",
+        "position": 12
+      },
+      {
+        "gloss": "your abominations",
+        "position": 13
+      }
+    ],
+    "translation": "[And you will remember|0] {([object|1])} [your|2] [evil|3] [ways|2] [and your actions|4] [that|5] {[were|5]} [not|6] [good|7], [and you will loathe yourselves|8] [in your own sight|9] [because of|10] [your iniquities|11] [and because of|12] [your abominations|13]."
+  },
   "source": "ot",
   "verse": 31,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "zkr",
           "word": 0
         },
-        "gloss": "and you will remember",
+        "gloss": "And you will remember",
         "language": "he",
         "lemma": "זָכַר",
         "morph": "HC/Vqq2mp",
@@ -26,7 +87,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +103,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "ways your",
+        "gloss": "your ways",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HNcbpc/Sp2mp",
@@ -74,7 +135,7 @@
           "existing": "3ll",
           "word": 0
         },
-        "gloss": "and deeds your",
+        "gloss": "and your actions",
         "language": "he",
         "lemma": "מַעֲלָל",
         "morph": "HC/Ncmpc/Sp2mp",
@@ -90,7 +151,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that were",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -122,7 +183,7 @@
           "existing": "6wb",
           "word": 0
         },
-        "gloss": "were good",
+        "gloss": "good",
         "language": "he",
         "lemma": "טוֹב",
         "morph": "HAampa",
@@ -138,7 +199,7 @@
           "existing": "qw6",
           "word": 1
         },
-        "gloss": "and you will loathe",
+        "gloss": "and you will loathe yourselves",
         "language": "he",
         "lemma": "נָקַט",
         "morph": "HC/VNq2mp",
@@ -154,7 +215,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "faces your",
+        "gloss": "in your own sight",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HR/Ncbpc/Sp2mp",
@@ -170,7 +231,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "because of",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -186,7 +247,7 @@
           "existing": "3wh",
           "word": 0
         },
-        "gloss": "iniquities your",
+        "gloss": "your iniquities",
         "language": "he",
         "lemma": "עָוֺן",
         "morph": "HNcbpc/Sp2mp",
@@ -202,7 +263,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "and on",
+        "gloss": "and because of",
         "language": "he",
         "lemma": "עַל",
         "morph": "HC/R",
@@ -216,9 +277,10 @@
       "analysis": {
         "entry": {
           "existing": "t3b",
+          "sense": "abominable-deed",
           "word": 0
         },
-        "gloss": "abominations your",
+        "gloss": "your abominations",
         "language": "he",
         "lemma": "תּוֹעֵבָה",
         "morph": "HNcfpc/Sp2mp",

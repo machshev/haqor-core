@@ -1,6 +1,95 @@
 {
   "book": 14,
   "chapter": 44,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And said",
+        "position": 0
+      },
+      {
+        "gloss": "to me",
+        "position": 1
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 2
+      },
+      {
+        "gloss": "gate",
+        "position": 3
+      },
+      {
+        "gloss": "This",
+        "position": 4
+      },
+      {
+        "gloss": "shut",
+        "position": 5
+      },
+      {
+        "gloss": "shall be",
+        "position": 6
+      },
+      {
+        "gloss": "not",
+        "position": 7
+      },
+      {
+        "gloss": "it shall be opened",
+        "position": 8
+      },
+      {
+        "gloss": "and a man",
+        "position": 9
+      },
+      {
+        "gloss": "not",
+        "position": 10
+      },
+      {
+        "gloss": "shall come",
+        "position": 11
+      },
+      {
+        "gloss": "in it",
+        "position": 12
+      },
+      {
+        "gloss": "for",
+        "position": 13
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 14
+      },
+      {
+        "gloss": "the God of",
+        "position": 15
+      },
+      {
+        "gloss": "Israel",
+        "position": 16
+      },
+      {
+        "gloss": "came",
+        "position": 17
+      },
+      {
+        "gloss": "in it",
+        "position": 18
+      },
+      {
+        "gloss": "And it shall be",
+        "position": 19
+      },
+      {
+        "gloss": "shut",
+        "position": 20
+      }
+    ],
+    "translation": "[And|0] [Yahweh|2] [said|0] [to me|1], “[This|4] [gate|3] [shall be|6] [shut|5]; [it shall|8] [not|7] [be opened|8], [and a man|9] [shall|11] [not|10] [come|11] [in it|12], [for|13] [Yahweh|14], [the God of|15] [Israel|16], [came|17] [in it|18]. [And it shall be|19] [shut|20]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -56,9 +145,10 @@
       "analysis": {
         "entry": {
           "existing": "x3r",
+          "sense": "sanctuary-gate",
           "word": 0
         },
-        "gloss": "the gate",
+        "gloss": "gate",
         "language": "he",
         "lemma": "שַׁעַר",
         "morph": "HTd/Ncmsa",
@@ -74,7 +164,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "This",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HTd/Pdxms",
@@ -106,7 +196,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will be",
+        "gloss": "shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -136,9 +226,10 @@
       "analysis": {
         "entry": {
           "existing": "pt7",
+          "sense": "be-opened",
           "word": 0
         },
-        "gloss": "it will be opened",
+        "gloss": "it shall be opened",
         "language": "he",
         "lemma": "פָּתַח",
         "morph": "HVNi3ms",
@@ -154,7 +245,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "and anyone",
+        "gloss": "and a man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HC/Ncmsa",
@@ -186,7 +277,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "he will go",
+        "gloss": "shall come",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqi3ms",
@@ -282,7 +373,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "he has gone",
+        "gloss": "came",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqp3ms",
@@ -314,7 +405,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it will be",
+        "gloss": "And it shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqq3ms",

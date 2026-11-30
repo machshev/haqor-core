@@ -1,6 +1,111 @@
 {
   "book": 14,
   "chapter": 33,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Say",
+        "position": 0
+      },
+      {
+        "gloss": "to them",
+        "position": 1
+      },
+      {
+        "gloss": "As live",
+        "position": 2
+      },
+      {
+        "gloss": "I",
+        "position": 3
+      },
+      {
+        "gloss": "the declaration of",
+        "position": 4
+      },
+      {
+        "gloss": "the Lord",
+        "position": 5
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 6
+      },
+      {
+        "gloss": "no",
+        "position": 7
+      },
+      {
+        "gloss": "I take pleasure",
+        "position": 8
+      },
+      {
+        "gloss": "in the death of",
+        "position": 9
+      },
+      {
+        "gloss": "the wicked one",
+        "position": 10
+      },
+      {
+        "gloss": "but",
+        "position": 11
+      },
+      {
+        "gloss": "rather",
+        "position": 12
+      },
+      {
+        "gloss": "in the turning back of",
+        "position": 13
+      },
+      {
+        "gloss": "a wicked one",
+        "position": 14
+      },
+      {
+        "gloss": "from his way",
+        "position": 15
+      },
+      {
+        "gloss": "so that he lives",
+        "position": 16
+      },
+      {
+        "gloss": "Turn back",
+        "position": 17
+      },
+      {
+        "gloss": "turn back",
+        "position": 18
+      },
+      {
+        "gloss": "from your ways",
+        "position": 19
+      },
+      {
+        "gloss": "evil",
+        "position": 20
+      },
+      {
+        "gloss": "And why",
+        "position": 21
+      },
+      {
+        "gloss": "should you die",
+        "position": 22
+      },
+      {
+        "gloss": "house of",
+        "position": 23
+      },
+      {
+        "gloss": "Israel",
+        "position": 24
+      }
+    ],
+    "translation": "[Say|0] [to them|1], ‘[As|2] [I|3] [live|2]’—[the declaration of|4] [the Lord|5] [Yahweh|6]—‘[I take|8] [no|7] [pleasure|8] [in the death of|9] [the wicked one|10], [but|11] [rather|12] [in the turning back of|13] [a wicked one|14] [from his way|15], [so that he lives|16]. [Turn back|17], [turn back|18] [from your|19] [evil|20] [ways|19]! [And why|21] [should you die|22], [house of|23] [Israel|24]?’"
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +115,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "say",
+        "gloss": "Say",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqv2ms",
@@ -40,9 +145,10 @@
       "analysis": {
         "entry": {
           "existing": "7yh",
+          "sense": "oath-by-life",
           "word": 0
         },
-        "gloss": "by the life",
+        "gloss": "As live",
         "language": "he",
         "lemma": "חַי",
         "morph": "HAamsa",
@@ -58,7 +164,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "of me",
+        "gloss": "I",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HPp1cs",
@@ -74,7 +180,7 @@
           "existing": "n2m",
           "word": 0
         },
-        "gloss": "the utterance of",
+        "gloss": "the declaration of",
         "language": "he",
         "lemma": "נְאֻם",
         "morph": "HNcmsc",
@@ -122,7 +228,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "no",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -170,7 +276,7 @@
           "existing": "rx3",
           "word": 0
         },
-        "gloss": "the wicked person",
+        "gloss": "the wicked one",
         "language": "he",
         "lemma": "רָשָׁע",
         "morph": "HTd/Aamsa",
@@ -186,7 +292,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "but",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -202,7 +308,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "except",
+        "gloss": "rather",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -218,7 +324,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "when turns back",
+        "gloss": "in the turning back of",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HR/Vqc",
@@ -234,7 +340,7 @@
           "existing": "rx3",
           "word": 0
         },
-        "gloss": "a wicked person",
+        "gloss": "a wicked one",
         "language": "he",
         "lemma": "רָשָׁע",
         "morph": "HAamsa",
@@ -250,7 +356,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "from way his",
+        "gloss": "from his way",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HR/Ncbsc/Sp3ms",
@@ -266,7 +372,7 @@
           "existing": "7yh",
           "word": 1
         },
-        "gloss": "and he will live",
+        "gloss": "so that he lives",
         "language": "he",
         "lemma": "חָיָה",
         "morph": "HC/Vqq3ms",
@@ -282,7 +388,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "turn back",
+        "gloss": "Turn back",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HVqv2mp",
@@ -314,7 +420,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "from ways your",
+        "gloss": "from your ways",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HR/Ncbpc/Sp2mp",
@@ -346,7 +452,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "and why?",
+        "gloss": "And why",
         "language": "he",
         "lemma": "מָה",
         "morph": "HC/R/Ti",
@@ -362,7 +468,7 @@
           "existing": "mwt",
           "word": 0
         },
-        "gloss": "will you die",
+        "gloss": "should you die",
         "language": "he",
         "lemma": "מוּת",
         "morph": "HVqi2mp",
@@ -378,7 +484,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "O house of",
+        "gloss": "house of",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc",

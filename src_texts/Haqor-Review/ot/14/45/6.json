@@ -1,6 +1,79 @@
 {
   "book": 14,
   "chapter": 45,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And the possession of",
+        "position": 0
+      },
+      {
+        "gloss": "the city",
+        "position": 1
+      },
+      {
+        "gloss": "you shall give",
+        "position": 2
+      },
+      {
+        "gloss": "five",
+        "position": 3
+      },
+      {
+        "gloss": "thousand",
+        "position": 4
+      },
+      {
+        "gloss": "in width",
+        "position": 5
+      },
+      {
+        "gloss": "and in length",
+        "position": 6
+      },
+      {
+        "gloss": "five",
+        "position": 7
+      },
+      {
+        "gloss": "twenty",
+        "position": 8
+      },
+      {
+        "gloss": "thousand",
+        "position": 9
+      },
+      {
+        "gloss": "corresponding to",
+        "position": 10
+      },
+      {
+        "gloss": "the contribution of",
+        "position": 11
+      },
+      {
+        "gloss": "the holiness",
+        "position": 12
+      },
+      {
+        "gloss": "for all",
+        "position": 13
+      },
+      {
+        "gloss": "the house of",
+        "position": 14
+      },
+      {
+        "gloss": "Israel",
+        "position": 15
+      },
+      {
+        "gloss": "It shall be",
+        "position": 16
+      }
+    ],
+    "translation": "[And|0] [you shall give|2] [the possession of|0] [the city|1], [five|3] [thousand|4] [in width|5] [and|6] [twenty|8]-[five|7] [thousand|9] [in length|6], [corresponding to|10] [the contribution of|11] [the holiness|12]. [It shall be|16] [for all|13] [the house of|14] [Israel|15]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -8,9 +81,10 @@
       "analysis": {
         "entry": {
           "existing": "27z",
+          "sense": "ezekiel-allotment",
           "word": 1
         },
-        "gloss": "and the possession of",
+        "gloss": "And the possession of",
         "language": "he",
         "lemma": "אֲחֻזָּה",
         "morph": "HC/Ncfsc",
@@ -42,7 +116,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "you will give",
+        "gloss": "you shall give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqi2mp",
@@ -74,7 +148,7 @@
           "existing": "2lp",
           "word": 0
         },
-        "gloss": "thousand cubits",
+        "gloss": "thousand",
         "language": "he",
         "lemma": "אֶלֶף",
         "morph": "HAcbpa",
@@ -90,7 +164,7 @@
           "existing": "r7b",
           "word": 0
         },
-        "gloss": "breadth",
+        "gloss": "in width",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HNcmsa",
@@ -106,7 +180,7 @@
           "existing": "2rk",
           "word": 0
         },
-        "gloss": "and length",
+        "gloss": "and in length",
         "language": "he",
         "lemma": "אֹרֶךְ",
         "morph": "HC/Ncmsc",
@@ -138,7 +212,7 @@
           "existing": "3cr",
           "word": 1
         },
-        "gloss": "and twenty",
+        "gloss": "twenty",
         "language": "he",
         "lemma": "עֶשְׂרִים",
         "morph": "HC/Acbpa",
@@ -154,7 +228,7 @@
           "existing": "2lp",
           "word": 0
         },
-        "gloss": "thousand cubits",
+        "gloss": "thousand",
         "language": "he",
         "lemma": "אֶלֶף",
         "morph": "HAcbsa",
@@ -170,7 +244,7 @@
           "existing": "3mh",
           "word": 0
         },
-        "gloss": "close to",
+        "gloss": "corresponding to",
         "language": "he",
         "lemma": "עֻמָּה",
         "morph": "HR/Ncfsc",
@@ -184,6 +258,7 @@
       "analysis": {
         "entry": {
           "existing": "rwm",
+          "sense": "holy-contribution",
           "word": 1
         },
         "gloss": "the contribution of",
@@ -202,7 +277,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "holiness",
+        "gloss": "the holiness",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HTd/Ncmsa",
@@ -218,7 +293,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "to all",
+        "gloss": "for all",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -266,7 +341,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will belong",
+        "gloss": "It shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",

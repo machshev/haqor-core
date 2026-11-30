@@ -1,6 +1,79 @@
 {
   "book": 14,
   "chapter": 42,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "On all four",
+        "position": 0
+      },
+      {
+        "gloss": "sides",
+        "position": 1
+      },
+      {
+        "gloss": "he measured it",
+        "position": 2
+      },
+      {
+        "gloss": "A wall",
+        "position": 3
+      },
+      {
+        "gloss": "was for it",
+        "position": 4
+      },
+      {
+        "gloss": "all",
+        "position": 5
+      },
+      {
+        "gloss": "around",
+        "position": 6
+      },
+      {
+        "gloss": "in length",
+        "position": 7
+      },
+      {
+        "gloss": "five",
+        "position": 8
+      },
+      {
+        "gloss": "hundred",
+        "position": 9
+      },
+      {
+        "gloss": "and in width",
+        "position": 10
+      },
+      {
+        "gloss": "five",
+        "position": 11
+      },
+      {
+        "gloss": "hundred",
+        "position": 12
+      },
+      {
+        "gloss": "to distinguish",
+        "position": 13
+      },
+      {
+        "gloss": "between",
+        "position": 14
+      },
+      {
+        "gloss": "the holy",
+        "position": 15
+      },
+      {
+        "gloss": "and the common",
+        "position": 16
+      }
+    ],
+    "translation": "[On all four|0] [sides|1] [he measured it|2]. [A wall|3] {[was|4]} [for it|4] [all|5] [around|6], {[in|7]} [length|7] [five|8] [hundred|9] [and|10] {[in|10]} [width|10] [five|11] [hundred|12], [to distinguish|13] [between|14] [the holy|15] [and the common|16]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "rb3",
           "word": 0
         },
-        "gloss": "to four",
+        "gloss": "On all four",
         "language": "he",
         "lemma": "אַרְבַּע",
         "morph": "HR/Acfsa",
@@ -58,7 +131,7 @@
           "existing": "7mh",
           "word": 0
         },
-        "gloss": "a wall",
+        "gloss": "A wall",
         "language": "he",
         "lemma": "חוֹמָה",
         "morph": "HNcfsa",
@@ -74,7 +147,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "belonged to it",
+        "gloss": "was for it",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -90,7 +163,7 @@
           "existing": "sbb",
           "word": 0
         },
-        "gloss": "all around",
+        "gloss": "all",
         "language": "he",
         "lemma": "סָבִיב",
         "morph": "HNcbsa",
@@ -106,7 +179,7 @@
           "existing": "sbb",
           "word": 0
         },
-        "gloss": "all around",
+        "gloss": "around",
         "language": "he",
         "lemma": "סָבִיב",
         "morph": "HNcbsa",
@@ -122,7 +195,7 @@
           "existing": "2rk",
           "word": 0
         },
-        "gloss": "the length",
+        "gloss": "in length",
         "language": "he",
         "lemma": "אֹרֶךְ",
         "morph": "HNcmsa",
@@ -138,7 +211,7 @@
           "existing": "7mx",
           "word": 0
         },
-        "gloss": "was five",
+        "gloss": "five",
         "language": "he",
         "lemma": "חָמֵשׁ",
         "morph": "HAcfsa",
@@ -154,7 +227,7 @@
           "existing": "m2h",
           "word": 0
         },
-        "gloss": "hundred cubits",
+        "gloss": "hundred",
         "language": "he",
         "lemma": "מֵאָה",
         "morph": "HAcbpa",
@@ -170,7 +243,7 @@
           "existing": "r7b",
           "word": 0
         },
-        "gloss": "and the breadth",
+        "gloss": "and in width",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HC/Ncmsa",
@@ -186,7 +259,7 @@
           "existing": "7mx",
           "word": 0
         },
-        "gloss": "was five",
+        "gloss": "five",
         "language": "he",
         "lemma": "חָמֵשׁ",
         "morph": "HAcfsa",
@@ -202,7 +275,7 @@
           "existing": "m2h",
           "word": 0
         },
-        "gloss": "hundred cubits",
+        "gloss": "hundred",
         "language": "he",
         "lemma": "מֵאָה",
         "morph": "HAcbpa",
@@ -218,7 +291,7 @@
           "existing": "bdl",
           "word": 0
         },
-        "gloss": "to make a distinction",
+        "gloss": "to distinguish",
         "language": "he",
         "lemma": "בָּדַל",
         "morph": "HR/Vhc",
@@ -250,7 +323,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "holy thing",
+        "gloss": "the holy",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HTd/Ncmsa",
@@ -264,9 +337,10 @@
       "analysis": {
         "entry": {
           "existing": "7ll",
+          "sense": "common",
           "word": 6
         },
-        "gloss": "and a profane thing",
+        "gloss": "and the common",
         "language": "he",
         "lemma": "חֹל",
         "morph": "HR/Ncmsa",

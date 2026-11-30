@@ -1,6 +1,47 @@
 {
   "book": 14,
   "chapter": 42,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "object",
+        "position": 0
+      },
+      {
+        "gloss": "The side of",
+        "position": 1
+      },
+      {
+        "gloss": "the south",
+        "position": 2
+      },
+      {
+        "gloss": "he measured",
+        "position": 3
+      },
+      {
+        "gloss": "five",
+        "position": 4
+      },
+      {
+        "gloss": "hundred",
+        "position": 5
+      },
+      {
+        "gloss": "reeds",
+        "position": 6
+      },
+      {
+        "gloss": "with the reed",
+        "position": 7
+      },
+      {
+        "gloss": "measuring",
+        "position": 8
+      }
+    ],
+    "translation": "{([object|0])} [The side of|1] [the south|2] [he measured|3]: [five|4] [hundred|5] [reeds|6], [with the|7] [measuring|8] [reed|7]."
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -26,7 +67,7 @@
           "existing": "rw7",
           "word": 0
         },
-        "gloss": "the side of",
+        "gloss": "The side of",
         "language": "he",
         "lemma": "רוּחַ",
         "morph": "HNcbsc",
@@ -122,7 +163,7 @@
           "existing": "qnh",
           "word": 2
         },
-        "gloss": "by the reed of",
+        "gloss": "with the reed",
         "language": "he",
         "lemma": "קָנֶה",
         "morph": "HR/Ncmsc",
@@ -138,7 +179,7 @@
           "existing": "mdd",
           "word": 0
         },
-        "gloss": "measurement",
+        "gloss": "measuring",
         "language": "he",
         "lemma": "מִדָּה",
         "morph": "HTd/Ncfsa",

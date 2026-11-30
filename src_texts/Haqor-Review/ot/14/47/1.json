@@ -1,6 +1,103 @@
 {
   "book": 14,
   "chapter": 47,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he returned me",
+        "position": 0
+      },
+      {
+        "gloss": "to",
+        "position": 1
+      },
+      {
+        "gloss": "the entrance of",
+        "position": 2
+      },
+      {
+        "gloss": "the house",
+        "position": 3
+      },
+      {
+        "gloss": "and behold",
+        "position": 4
+      },
+      {
+        "gloss": "waters",
+        "position": 5
+      },
+      {
+        "gloss": "were going out",
+        "position": 6
+      },
+      {
+        "gloss": "from under",
+        "position": 7
+      },
+      {
+        "gloss": "the threshold of",
+        "position": 8
+      },
+      {
+        "gloss": "the house",
+        "position": 9
+      },
+      {
+        "gloss": "eastward",
+        "position": 10
+      },
+      {
+        "gloss": "for",
+        "position": 11
+      },
+      {
+        "gloss": "the face of",
+        "position": 12
+      },
+      {
+        "gloss": "the house",
+        "position": 13
+      },
+      {
+        "gloss": "was east",
+        "position": 14
+      },
+      {
+        "gloss": "And the waters",
+        "position": 15
+      },
+      {
+        "gloss": "were going down",
+        "position": 16
+      },
+      {
+        "gloss": "from under",
+        "position": 17
+      },
+      {
+        "gloss": "shoulder of",
+        "position": 18
+      },
+      {
+        "gloss": "the house",
+        "position": 19
+      },
+      {
+        "gloss": "the right",
+        "position": 20
+      },
+      {
+        "gloss": "from the south",
+        "position": 21
+      },
+      {
+        "gloss": "of the altar",
+        "position": 22
+      }
+    ],
+    "translation": "[And he returned me|0] [to|1] [the entrance of|2] [the house|3], [and behold|4], [waters|5] [were going out|6] [from under|7] [the threshold of|8] [the house|9] [eastward|10], [for|11] [the face of|12] [the house|13] {[was|14]} [east|14]. [And the waters|15] [were going down|16] [from under|17] [the right|20] [shoulder of|18] [the house|19], [from the south|21] [of the altar|22]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "and he brought back me",
+        "gloss": "And he returned me",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HC/Vhw3ms/Sp1cs",
@@ -40,6 +137,7 @@
       "analysis": {
         "entry": {
           "existing": "pt7",
+          "sense": "gate-entrance-of-a",
           "word": 1
         },
         "gloss": "the entrance of",
@@ -74,7 +172,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "and there!",
+        "gloss": "and behold",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HC/Tm",
@@ -104,6 +202,7 @@
       "analysis": {
         "entry": {
           "existing": "y92",
+          "sense": "issue-flow",
           "word": 0
         },
         "gloss": "were going out",
@@ -136,6 +235,7 @@
       "analysis": {
         "entry": {
           "existing": "ptn",
+          "sense": "threshold",
           "word": 1
         },
         "gloss": "the threshold of",
@@ -170,7 +270,7 @@
           "existing": "qdm",
           "word": 1
         },
-        "gloss": "east -ward",
+        "gloss": "eastward",
         "language": "he",
         "lemma": "קָדִים",
         "morph": "HNcmsa/Sd",
@@ -250,7 +350,7 @@
           "existing": "mym",
           "word": 0
         },
-        "gloss": "and the waters",
+        "gloss": "And the waters",
         "language": "he",
         "lemma": "מַיִם",
         "morph": "HC/Td/Ncmpa",
@@ -264,6 +364,7 @@
       "analysis": {
         "entry": {
           "existing": "yrd",
+          "sense": "yarad-flow",
           "word": 0
         },
         "gloss": "were going down",
@@ -298,7 +399,7 @@
           "existing": "ktp",
           "word": 0
         },
-        "gloss": "from the side of",
+        "gloss": "shoulder of",
         "language": "he",
         "lemma": "כָּתֵף",
         "morph": "HR/Ncfsc",
@@ -328,9 +429,10 @@
       "analysis": {
         "entry": {
           "existing": "ymn",
+          "sense": "right-of-house",
           "word": 1
         },
-        "gloss": "south",
+        "gloss": "the right",
         "language": "he",
         "lemma": "יְמָנִי",
         "morph": "HTd/Aafsa",

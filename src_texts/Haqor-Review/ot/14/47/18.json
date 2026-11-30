@@ -1,6 +1,91 @@
 {
   "book": 14,
   "chapter": 47,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And the side of",
+        "position": 0
+      },
+      {
+        "gloss": "the east",
+        "position": 1
+      },
+      {
+        "gloss": "from between",
+        "position": 2
+      },
+      {
+        "gloss": "Hauran",
+        "position": 3
+      },
+      {
+        "gloss": "and from between",
+        "position": 4
+      },
+      {
+        "gloss": "Damascus",
+        "position": 5
+      },
+      {
+        "gloss": "and from between",
+        "position": 6
+      },
+      {
+        "gloss": "the Gilead",
+        "position": 7
+      },
+      {
+        "gloss": "and from between",
+        "position": 8
+      },
+      {
+        "gloss": "the land of",
+        "position": 9
+      },
+      {
+        "gloss": "Israel",
+        "position": 10
+      },
+      {
+        "gloss": "the Jordan",
+        "position": 11
+      },
+      {
+        "gloss": "from the border",
+        "position": 12
+      },
+      {
+        "gloss": "to",
+        "position": 13
+      },
+      {
+        "gloss": "the sea",
+        "position": 14
+      },
+      {
+        "gloss": "eastern",
+        "position": 15
+      },
+      {
+        "gloss": "you shall measure",
+        "position": 16
+      },
+      {
+        "gloss": "And this is",
+        "position": 17
+      },
+      {
+        "gloss": "the side",
+        "position": 18
+      },
+      {
+        "gloss": "eastern",
+        "position": 19
+      }
+    ],
+    "translation": "[And the side of|0] [the east|1]: [from between|2] [Hauran|3] [and from between|4] [Damascus|5] [and from between|6] [the Gilead|7] [and from between|8] [the land of|9] [Israel|10], [the Jordan|11]; [from the border|12] [to|13] [the|14] [eastern|15] [sea|14] [you shall measure|16]. [And|17] {[this is|17]} [the|18] [eastern|19] [side|18]."
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "p2h",
           "word": 0
         },
-        "gloss": "and will be the side of",
+        "gloss": "And the side of",
         "language": "he",
         "lemma": "פֵּאָה",
         "morph": "HC/Ncfsc",
@@ -123,10 +208,10 @@
     {
       "analysis": {
         "entry": {
-          "existing": "ggile3aad",
+          "existing": "gl3d",
           "word": 0
         },
-        "gloss": "Gilead",
+        "gloss": "the Gilead",
         "language": "he",
         "lemma": "גִּלְעָד",
         "morph": "HTd/Np",
@@ -252,6 +337,7 @@
       "analysis": {
         "entry": {
           "existing": "qdm",
+          "sense": "qadmoni-eastern",
           "word": 4
         },
         "gloss": "eastern",
@@ -270,7 +356,7 @@
           "existing": "mdd",
           "word": 1
         },
-        "gloss": "Tamar",
+        "gloss": "you shall measure",
         "language": "he",
         "lemma": "מָדַד",
         "morph": "HVqi2mp",
@@ -286,7 +372,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "And this is",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -318,7 +404,7 @@
           "existing": "qdm",
           "word": 1
         },
-        "gloss": "east -ward",
+        "gloss": "eastern",
         "language": "he",
         "lemma": "קָדִים",
         "morph": "HNcmsa/Sd",

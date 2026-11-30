@@ -1,6 +1,75 @@
 {
   "book": 14,
   "chapter": 46,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he brought me out",
+        "position": 0
+      },
+      {
+        "gloss": "to",
+        "position": 1
+      },
+      {
+        "gloss": "the courtyard",
+        "position": 2
+      },
+      {
+        "gloss": "outer",
+        "position": 3
+      },
+      {
+        "gloss": "and made me pass over",
+        "position": 4
+      },
+      {
+        "gloss": "to",
+        "position": 5
+      },
+      {
+        "gloss": "the four",
+        "position": 6
+      },
+      {
+        "gloss": "corners of",
+        "position": 7
+      },
+      {
+        "gloss": "the courtyard",
+        "position": 8
+      },
+      {
+        "gloss": "And behold",
+        "position": 9
+      },
+      {
+        "gloss": "a courtyard was",
+        "position": 10
+      },
+      {
+        "gloss": "in a corner of",
+        "position": 11
+      },
+      {
+        "gloss": "the courtyard",
+        "position": 12
+      },
+      {
+        "gloss": "a courtyard",
+        "position": 13
+      },
+      {
+        "gloss": "in a corner of",
+        "position": 14
+      },
+      {
+        "gloss": "the courtyard",
+        "position": 15
+      }
+    ],
+    "translation": "[And he brought me out|0] [to|1] [the|2] [outer|3] [courtyard|2] [and made me pass over|4] [to|5] [the four|6] [corners of|7] [the courtyard|8]. [And behold|9], [a courtyard|10] {[was|10]} [in a corner of|11] [the courtyard|12], [a courtyard|13] [in a corner of|14] [the courtyard|15]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "and he brought out me",
+        "gloss": "And he brought me out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HC/Vhw3ms/Sp1cs",
@@ -26,7 +95,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "into",
+        "gloss": "to",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -56,6 +125,7 @@
       "analysis": {
         "entry": {
           "existing": "7w9",
+          "sense": "outer",
           "word": 1
         },
         "gloss": "outer",
@@ -74,7 +144,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "and he made pass me",
+        "gloss": "and made me pass over",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HC/Vhw3ms/Sp1cs",
@@ -120,9 +190,10 @@
       "analysis": {
         "entry": {
           "existing": "q93",
+          "sense": "angle",
           "word": 3
         },
-        "gloss": "the corners of",
+        "gloss": "corners of",
         "language": "he",
         "lemma": "מִקְצֹעַ",
         "morph": "HNcmpc",
@@ -154,7 +225,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "and there!",
+        "gloss": "And behold",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HC/Tm",
@@ -170,7 +241,7 @@
           "existing": "79r",
           "word": 0
         },
-        "gloss": "a courtyard",
+        "gloss": "a courtyard was",
         "language": "he",
         "lemma": "חָצֵר",
         "morph": "HNcbsa",
@@ -184,9 +255,10 @@
       "analysis": {
         "entry": {
           "existing": "q93",
+          "sense": "angle",
           "word": 3
         },
-        "gloss": "was in the corner of",
+        "gloss": "in a corner of",
         "language": "he",
         "lemma": "מִקְצֹעַ",
         "morph": "HR/Ncmsc",
@@ -232,9 +304,10 @@
       "analysis": {
         "entry": {
           "existing": "q93",
+          "sense": "angle",
           "word": 3
         },
-        "gloss": "was in the corner of",
+        "gloss": "in a corner of",
         "language": "he",
         "lemma": "מִקְצֹעַ",
         "morph": "HR/Ncmsc",

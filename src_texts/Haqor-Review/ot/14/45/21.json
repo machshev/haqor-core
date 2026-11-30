@@ -1,6 +1,63 @@
 {
   "book": 14,
   "chapter": 45,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In the first month",
+        "position": 0
+      },
+      {
+        "gloss": "four",
+        "position": 1
+      },
+      {
+        "gloss": "after the tenth",
+        "position": 2
+      },
+      {
+        "gloss": "days",
+        "position": 3
+      },
+      {
+        "gloss": "of the month",
+        "position": 4
+      },
+      {
+        "gloss": "shall be",
+        "position": 5
+      },
+      {
+        "gloss": "for you",
+        "position": 6
+      },
+      {
+        "gloss": "the Passover",
+        "position": 7
+      },
+      {
+        "gloss": "a festival",
+        "position": 8
+      },
+      {
+        "gloss": "of seven",
+        "position": 9
+      },
+      {
+        "gloss": "days",
+        "position": 10
+      },
+      {
+        "gloss": "unleavened bread",
+        "position": 11
+      },
+      {
+        "gloss": "will be eaten",
+        "position": 12
+      }
+    ],
+    "translation": "[In the first|0] {[month|0]}, [four|1] [days|3] [after the tenth|2] [of the month|4], [the Passover|7] [shall be|5] [for you|6], [a festival|8] [of seven|9] [days|10]; [unleavened bread|11] [will be eaten|12]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "r2x",
           "word": 1
         },
-        "gloss": "in the first month",
+        "gloss": "In the first month",
         "language": "he",
         "lemma": "רִאשׁוֹן",
         "morph": "HRd/Aamsa",
@@ -26,7 +83,7 @@
           "existing": "rb3",
           "word": 0
         },
-        "gloss": "on four-",
+        "gloss": "four",
         "language": "he",
         "lemma": "אַרְבַּע",
         "morph": "HR/Acmsa",
@@ -42,7 +99,7 @@
           "existing": "3cr",
           "word": 0
         },
-        "gloss": "teen",
+        "gloss": "after the tenth",
         "language": "he",
         "lemma": "עָשָׂר",
         "morph": "HAcmsa",
@@ -58,7 +115,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "day",
+        "gloss": "days",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HNcmsa",
@@ -90,7 +147,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will be",
+        "gloss": "shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -120,9 +177,10 @@
       "analysis": {
         "entry": {
           "existing": "ps7",
+          "sense": "pesach-feast",
           "word": 0
         },
-        "gloss": "the passover",
+        "gloss": "the Passover",
         "language": "he",
         "lemma": "פֶּסַח",
         "morph": "HTd/Ncmsa",
@@ -154,7 +212,7 @@
           "existing": "xb3",
           "word": 5
         },
-        "gloss": "weeks",
+        "gloss": "of seven",
         "language": "he",
         "lemma": "שָׁבוּעַ",
         "morph": "HNcmpc",
@@ -184,6 +242,7 @@
       "analysis": {
         "entry": {
           "existing": "m99",
+          "sense": "matsah-passover",
           "word": 0
         },
         "gloss": "unleavened bread",
@@ -202,7 +261,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "it will be eaten",
+        "gloss": "will be eaten",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HVNi3ms",

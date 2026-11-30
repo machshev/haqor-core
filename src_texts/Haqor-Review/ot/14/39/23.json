@@ -1,6 +1,91 @@
 {
   "book": 14,
   "chapter": 39,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And will know",
+        "position": 0
+      },
+      {
+        "gloss": "the nations",
+        "position": 1
+      },
+      {
+        "gloss": "that",
+        "position": 2
+      },
+      {
+        "gloss": "for their iniquity",
+        "position": 3
+      },
+      {
+        "gloss": "went into exile",
+        "position": 4
+      },
+      {
+        "gloss": "the house of",
+        "position": 5
+      },
+      {
+        "gloss": "Israel",
+        "position": 6
+      },
+      {
+        "gloss": "over the fact",
+        "position": 7
+      },
+      {
+        "gloss": "that",
+        "position": 8
+      },
+      {
+        "gloss": "they acted unfaithfully",
+        "position": 9
+      },
+      {
+        "gloss": "against me",
+        "position": 10
+      },
+      {
+        "gloss": "And I hid",
+        "position": 11
+      },
+      {
+        "gloss": "my face",
+        "position": 12
+      },
+      {
+        "gloss": "from them",
+        "position": 13
+      },
+      {
+        "gloss": "and gave them",
+        "position": 14
+      },
+      {
+        "gloss": "into the hand of",
+        "position": 15
+      },
+      {
+        "gloss": "their adversaries",
+        "position": 16
+      },
+      {
+        "gloss": "and fell",
+        "position": 17
+      },
+      {
+        "gloss": "by the sword",
+        "position": 18
+      },
+      {
+        "gloss": "all of them",
+        "position": 19
+      }
+    ],
+    "translation": "[And|0] [the nations|1] [will know|0] [that|2] [the house of|5] [Israel|6] [went into exile|4] [for their iniquity|3], [over the fact|7] [that|8] [they acted unfaithfully|9] [against me|10]. [And I hid|11] [my face|12] [from them|13] [and gave them|14] [into the hand of|15] [their adversaries|16], [and|17] [all of them|19] [fell|17] [by the sword|18]."
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "and they will know",
+        "gloss": "And will know",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HC/Vqq3cp",
@@ -58,7 +143,7 @@
           "existing": "3wh",
           "word": 0
         },
-        "gloss": "for iniquity their",
+        "gloss": "for their iniquity",
         "language": "he",
         "lemma": "עָוֺן",
         "morph": "HR/Ncbsc/Sp3mp",
@@ -72,9 +157,10 @@
       "analysis": {
         "entry": {
           "existing": "glh",
+          "sense": "go-into-exile",
           "word": 0
         },
-        "gloss": "they went into exile",
+        "gloss": "went into exile",
         "language": "he",
         "lemma": "גָּלָה",
         "morph": "HVqp3cp",
@@ -122,7 +208,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "over the fact",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -154,7 +240,7 @@
           "existing": "m3l",
           "word": 2
         },
-        "gloss": "they had acted unfaithfully",
+        "gloss": "they acted unfaithfully",
         "language": "he",
         "lemma": "מָעַל",
         "morph": "HVqp3cp",
@@ -186,7 +272,7 @@
           "existing": "str",
           "word": 0
         },
-        "gloss": "and I hid",
+        "gloss": "And I hid",
         "language": "he",
         "lemma": "סָתַר",
         "morph": "HC/Vhw1cs",
@@ -202,7 +288,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "face my",
+        "gloss": "my face",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HNcbpc/Sp1cs",
@@ -234,7 +320,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and I gave them",
+        "gloss": "and gave them",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqw1cs/Sp3mp",
@@ -250,7 +336,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "in the hand of",
+        "gloss": "into the hand of",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc",
@@ -264,9 +350,10 @@
       "analysis": {
         "entry": {
           "existing": "9rr",
+          "sense": "tsar-adversary",
           "word": 0
         },
-        "gloss": "opponents their",
+        "gloss": "their adversaries",
         "language": "he",
         "lemma": "צַר",
         "morph": "HNcmpc/Sp3mp",
@@ -282,7 +369,7 @@
           "existing": "npl",
           "word": 0
         },
-        "gloss": "and they fell",
+        "gloss": "and fell",
         "language": "he",
         "lemma": "נָפַל",
         "morph": "HC/Vqw3mp",

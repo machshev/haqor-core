@@ -1,6 +1,63 @@
 {
   "book": 14,
   "chapter": 38,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you shall go up",
+        "position": 0
+      },
+      {
+        "gloss": "like the storm",
+        "position": 1
+      },
+      {
+        "gloss": "you shall come",
+        "position": 2
+      },
+      {
+        "gloss": "Like a cloud",
+        "position": 3
+      },
+      {
+        "gloss": "to cover",
+        "position": 4
+      },
+      {
+        "gloss": "the land",
+        "position": 5
+      },
+      {
+        "gloss": "you shall be",
+        "position": 6
+      },
+      {
+        "gloss": "you",
+        "position": 7
+      },
+      {
+        "gloss": "and all of",
+        "position": 8
+      },
+      {
+        "gloss": "your troops",
+        "position": 9
+      },
+      {
+        "gloss": "and peoples",
+        "position": 10
+      },
+      {
+        "gloss": "many",
+        "position": 11
+      },
+      {
+        "gloss": "with you",
+        "position": 12
+      }
+    ],
+    "translation": "[And you shall go up|0]; [like the storm|1] [you shall come|2]. [Like a cloud|3] [to cover|4] [the land|5] [you shall be|6], [you|7] [and all of|8] [your troops|9] [and|10] [many|11] [peoples|10] [with you|12]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "and you will go up",
+        "gloss": "And you shall go up",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HC/Vqq2ms",
@@ -26,7 +83,7 @@
           "existing": "xw2",
           "word": 2
         },
-        "gloss": "like storm",
+        "gloss": "like the storm",
         "language": "he",
         "lemma": "שׁוֹאָה",
         "morph": "HRd/Ncfsa",
@@ -42,7 +99,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "you will go",
+        "gloss": "you shall come",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqi2ms",
@@ -58,7 +115,7 @@
           "existing": "3nn",
           "word": 0
         },
-        "gloss": "like cloud",
+        "gloss": "Like a cloud",
         "language": "he",
         "lemma": "עָנָן",
         "morph": "HRd/Ncmsa",
@@ -72,9 +129,10 @@
       "analysis": {
         "entry": {
           "existing": "ksh",
+          "sense": "cover-over",
           "word": 0
         },
-        "gloss": "about to cover",
+        "gloss": "to cover",
         "language": "he",
         "lemma": "כָּסָה",
         "morph": "HR/Vpc",
@@ -106,7 +164,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "you are",
+        "gloss": "you shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi2ms",
@@ -138,7 +196,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "and all",
+        "gloss": "and all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/Ncmsc",
@@ -156,7 +214,7 @@
           },
           "word": 0
         },
-        "gloss": "troops your",
+        "gloss": "your troops",
         "language": "he",
         "lemma": "אֲגַף",
         "morph": "HNcmpc/Sp2ms",

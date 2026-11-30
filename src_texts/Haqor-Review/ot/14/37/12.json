@@ -1,6 +1,99 @@
 {
   "book": 14,
   "chapter": 37,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Therefore",
+        "position": 0
+      },
+      {
+        "gloss": "prophesy",
+        "position": 1
+      },
+      {
+        "gloss": "and say",
+        "position": 2
+      },
+      {
+        "gloss": "to them",
+        "position": 3
+      },
+      {
+        "gloss": "Thus",
+        "position": 4
+      },
+      {
+        "gloss": "says",
+        "position": 5
+      },
+      {
+        "gloss": "the Lord",
+        "position": 6
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 7
+      },
+      {
+        "gloss": "Behold",
+        "position": 8
+      },
+      {
+        "gloss": "I",
+        "position": 9
+      },
+      {
+        "gloss": "am opening",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "your graves",
+        "position": 12
+      },
+      {
+        "gloss": "and I will bring up",
+        "position": 13
+      },
+      {
+        "gloss": "you",
+        "position": 14
+      },
+      {
+        "gloss": "from your graves",
+        "position": 15
+      },
+      {
+        "gloss": "my people",
+        "position": 16
+      },
+      {
+        "gloss": "and I will bring",
+        "position": 17
+      },
+      {
+        "gloss": "you",
+        "position": 18
+      },
+      {
+        "gloss": "to",
+        "position": 19
+      },
+      {
+        "gloss": "the soil of",
+        "position": 20
+      },
+      {
+        "gloss": "Israel",
+        "position": 21
+      }
+    ],
+    "translation": "[Therefore|0] [prophesy|1] [and say|2] [to them|3], ‘[Thus|4] [says|5] [the Lord|6] [Yahweh|7], “[Behold|8], [I|9] {[am|10]} [opening|10] {([object|11])} [your graves|12], [and I will bring|13] [you|14] [up|13] [from your graves|15], [my people|16], [and I will bring|17] [you|18] [to|19] [the soil of|20] [Israel|21]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "kwn",
           "word": 0
         },
-        "gloss": "therefore",
+        "gloss": "Therefore",
         "language": "he",
         "lemma": "כֵּן",
         "morph": "HR/D",
@@ -42,7 +135,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and you will say",
+        "gloss": "and say",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqq2ms",
@@ -74,7 +167,7 @@
           "existing": "kh",
           "word": 0
         },
-        "gloss": "thus",
+        "gloss": "Thus",
         "language": "he",
         "lemma": "כֹּה",
         "morph": "HD",
@@ -90,7 +183,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "he says",
+        "gloss": "says",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -136,9 +229,10 @@
       "analysis": {
         "entry": {
           "existing": "hnh",
+          "sense": "hinneh-about-to",
           "word": 0
         },
-        "gloss": "here!",
+        "gloss": "Behold",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HTm",
@@ -168,9 +262,10 @@
       "analysis": {
         "entry": {
           "existing": "pt7",
+          "sense": "open-graves",
           "word": 0
         },
-        "gloss": "am about to open",
+        "gloss": "am opening",
         "language": "he",
         "lemma": "פָּתַח",
         "morph": "HVqrmsa",
@@ -186,7 +281,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -202,7 +297,7 @@
           "existing": "qbr",
           "word": 1
         },
-        "gloss": "graves your",
+        "gloss": "your graves",
         "language": "he",
         "lemma": "קֶבֶר",
         "morph": "HNcmpc/Sp2mp",
@@ -234,7 +329,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2mp",
@@ -250,7 +345,7 @@
           "existing": "qbr",
           "word": 1
         },
-        "gloss": "from graves your",
+        "gloss": "from your graves",
         "language": "he",
         "lemma": "קֶבֶר",
         "morph": "HR/Ncmpc/Sp2mp",
@@ -266,7 +361,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "O people my",
+        "gloss": "my people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsc/Sp1cs",
@@ -298,7 +393,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2mp",
@@ -314,7 +409,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "into",
+        "gloss": "to",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -328,9 +423,10 @@
       "analysis": {
         "entry": {
           "existing": "2dm",
+          "sense": "adamah-land",
           "word": 1
         },
-        "gloss": "the land of",
+        "gloss": "the soil of",
         "language": "he",
         "lemma": "אֲדָמָה",
         "morph": "HNcfsc",

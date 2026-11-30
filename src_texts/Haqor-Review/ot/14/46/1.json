@@ -1,6 +1,91 @@
 {
   "book": 14,
   "chapter": 46,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Thus",
+        "position": 0
+      },
+      {
+        "gloss": "says",
+        "position": 1
+      },
+      {
+        "gloss": "the Lord",
+        "position": 2
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 3
+      },
+      {
+        "gloss": "The gate of",
+        "position": 4
+      },
+      {
+        "gloss": "the courtyard",
+        "position": 5
+      },
+      {
+        "gloss": "inner",
+        "position": 6
+      },
+      {
+        "gloss": "which faces",
+        "position": 7
+      },
+      {
+        "gloss": "east",
+        "position": 8
+      },
+      {
+        "gloss": "shall be",
+        "position": 9
+      },
+      {
+        "gloss": "shut",
+        "position": 10
+      },
+      {
+        "gloss": "the six",
+        "position": 11
+      },
+      {
+        "gloss": "days of",
+        "position": 12
+      },
+      {
+        "gloss": "the work",
+        "position": 13
+      },
+      {
+        "gloss": "and on the day of",
+        "position": 14
+      },
+      {
+        "gloss": "the Sabbath",
+        "position": 15
+      },
+      {
+        "gloss": "it shall be opened",
+        "position": 16
+      },
+      {
+        "gloss": "and on the day of",
+        "position": 17
+      },
+      {
+        "gloss": "the new moon",
+        "position": 18
+      },
+      {
+        "gloss": "it shall be opened",
+        "position": 19
+      }
+    ],
+    "translation": "[Thus|0] [says|1] [the Lord|2] [Yahweh|3]: “[The gate of|4] [the|5] [inner|6] [courtyard|5], [which faces|7] [east|8], [shall be|9] [shut|10] [the six|11] [days of|12] [the work|13], [and on the day of|14] [the Sabbath|15] [it shall be opened|16], [and on the day of|17] [the new moon|18] [it shall be opened|19]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "kh",
           "word": 0
         },
-        "gloss": "thus",
+        "gloss": "Thus",
         "language": "he",
         "lemma": "כֹּה",
         "morph": "HD",
@@ -26,7 +111,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "he says",
+        "gloss": "says",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -72,9 +157,10 @@
       "analysis": {
         "entry": {
           "existing": "x3r",
+          "sense": "sanctuary-gate",
           "word": 0
         },
-        "gloss": "the gate of",
+        "gloss": "The gate of",
         "language": "he",
         "lemma": "שַׁעַר",
         "morph": "HNcmsc",
@@ -104,6 +190,7 @@
       "analysis": {
         "entry": {
           "existing": "pnh",
+          "sense": "inner",
           "word": 4
         },
         "gloss": "inner",
@@ -120,6 +207,7 @@
       "analysis": {
         "entry": {
           "existing": "pnh",
+          "sense": "panah-facing",
           "word": 3
         },
         "gloss": "which faces",
@@ -136,6 +224,7 @@
       "analysis": {
         "entry": {
           "existing": "qdm",
+          "sense": "qadim-east",
           "word": 1
         },
         "gloss": "east",
@@ -154,7 +243,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will be",
+        "gloss": "shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -202,7 +291,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "the days of",
+        "gloss": "days of",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HNcmpc",
@@ -218,7 +307,7 @@
           "existing": "3ch",
           "word": 1
         },
-        "gloss": "work",
+        "gloss": "the work",
         "language": "he",
         "lemma": "מַעֲשֶׂה",
         "morph": "HTd/Ncmsa",
@@ -250,7 +339,7 @@
           "existing": "xbt",
           "word": 0
         },
-        "gloss": "the sabbath",
+        "gloss": "the Sabbath",
         "language": "he",
         "lemma": "שַׁבָּת",
         "morph": "HTd/Ncbsa",
@@ -266,7 +355,7 @@
           "existing": "pt7",
           "word": 0
         },
-        "gloss": "it will be opened",
+        "gloss": "it shall be opened",
         "language": "he",
         "lemma": "פָּתַח",
         "morph": "HVNi3ms",
@@ -296,6 +385,7 @@
       "analysis": {
         "entry": {
           "existing": "7dx",
+          "sense": "new-moon",
           "word": 0
         },
         "gloss": "the new moon",
@@ -314,7 +404,7 @@
           "existing": "pt7",
           "word": 0
         },
-        "gloss": "it will be opened",
+        "gloss": "it shall be opened",
         "language": "he",
         "lemma": "פָּתַח",
         "morph": "HVNi3ms",

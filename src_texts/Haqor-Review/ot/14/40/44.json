@@ -1,6 +1,103 @@
 {
   "book": 14,
   "chapter": 40,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And outside",
+        "position": 0
+      },
+      {
+        "gloss": "the gate",
+        "position": 1
+      },
+      {
+        "gloss": "inner",
+        "position": 2
+      },
+      {
+        "gloss": "were chambers of",
+        "position": 3
+      },
+      {
+        "gloss": "singers",
+        "position": 4
+      },
+      {
+        "gloss": "in the courtyard",
+        "position": 5
+      },
+      {
+        "gloss": "inner",
+        "position": 6
+      },
+      {
+        "gloss": "which",
+        "position": 7
+      },
+      {
+        "gloss": "were to",
+        "position": 8
+      },
+      {
+        "gloss": "side of",
+        "position": 9
+      },
+      {
+        "gloss": "the gate of",
+        "position": 10
+      },
+      {
+        "gloss": "the north",
+        "position": 11
+      },
+      {
+        "gloss": "and their faces",
+        "position": 12
+      },
+      {
+        "gloss": "were the way of",
+        "position": 13
+      },
+      {
+        "gloss": "the south",
+        "position": 14
+      },
+      {
+        "gloss": "One",
+        "position": 15
+      },
+      {
+        "gloss": "was to",
+        "position": 16
+      },
+      {
+        "gloss": "side of",
+        "position": 17
+      },
+      {
+        "gloss": "the gate of",
+        "position": 18
+      },
+      {
+        "gloss": "the east",
+        "position": 19
+      },
+      {
+        "gloss": "the face of",
+        "position": 20
+      },
+      {
+        "gloss": "the way of",
+        "position": 21
+      },
+      {
+        "gloss": "the north",
+        "position": 22
+      }
+    ],
+    "translation": "[And outside|0] [the|1] [inner|2] [gate|1] {[were|3]} [chambers of|3] [singers|4] [in the|5] [inner|6] [courtyard|5], [which|7] {[were|8]} [to|8] [side of|9] [the gate of|10] [the north|11], [and their faces|12] {[were|13]} [the way of|13] [the south|14]. [One|15] {[was|16]} [to|16] [side of|17] [the gate of|18] [the east|19], [the face of|20] [the way of|21] [the north|22]."
+  },
   "source": "ot",
   "verse": 44,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "7w9",
           "word": 0
         },
-        "gloss": "and from the outside",
+        "gloss": "And outside",
         "language": "he",
         "lemma": "חוּץ",
         "morph": "HC/R/Ncmsa/Sd",
@@ -26,7 +123,7 @@
           "existing": "x3r",
           "word": 0
         },
-        "gloss": "of the gate",
+        "gloss": "the gate",
         "language": "he",
         "lemma": "שַׁעַר",
         "morph": "HRd/Ncmsa",
@@ -58,7 +155,7 @@
           "existing": "lxk",
           "word": 0
         },
-        "gloss": "rooms of",
+        "gloss": "were chambers of",
         "language": "he",
         "lemma": "לִשְׁכָּה",
         "morph": "HNcfpc",
@@ -72,6 +169,7 @@
       "analysis": {
         "entry": {
           "existing": "xyr",
+          "sense": "singer",
           "word": 0
         },
         "gloss": "singers",
@@ -90,7 +188,7 @@
           "existing": "79r",
           "word": 0
         },
-        "gloss": "were in the courtyard",
+        "gloss": "in the courtyard",
         "language": "he",
         "lemma": "חָצֵר",
         "morph": "HRd/Ncbsa",
@@ -138,7 +236,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "was to",
+        "gloss": "were to",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -154,7 +252,7 @@
           "existing": "ktp",
           "word": 0
         },
-        "gloss": "the side of",
+        "gloss": "side of",
         "language": "he",
         "lemma": "כָּתֵף",
         "morph": "HNcfsc",
@@ -202,7 +300,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "and faces their",
+        "gloss": "and their faces",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HC/Ncbpc/Sp3mp",
@@ -218,7 +316,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "was the direction of",
+        "gloss": "were the way of",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HNcbsc",
@@ -250,7 +348,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "one",
+        "gloss": "One",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HAcmsa",
@@ -282,7 +380,7 @@
           "existing": "ktp",
           "word": 0
         },
-        "gloss": "the side of",
+        "gloss": "side of",
         "language": "he",
         "lemma": "כָּתֵף",
         "morph": "HNcfsc",
@@ -330,7 +428,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "the faces of",
+        "gloss": "the face of",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HNcbpc",
@@ -346,7 +444,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "the direction of",
+        "gloss": "the way of",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HNcbsc",

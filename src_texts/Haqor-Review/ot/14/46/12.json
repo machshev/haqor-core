@@ -1,6 +1,131 @@
 {
   "book": 14,
   "chapter": 46,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And when",
+        "position": 0
+      },
+      {
+        "gloss": "makes",
+        "position": 1
+      },
+      {
+        "gloss": "the prince",
+        "position": 2
+      },
+      {
+        "gloss": "a freewill offering",
+        "position": 3
+      },
+      {
+        "gloss": "a burnt offering",
+        "position": 4
+      },
+      {
+        "gloss": "or",
+        "position": 5
+      },
+      {
+        "gloss": "peace offerings",
+        "position": 6
+      },
+      {
+        "gloss": "a freewill offering",
+        "position": 7
+      },
+      {
+        "gloss": "to Yahweh",
+        "position": 8
+      },
+      {
+        "gloss": "then someone shall open",
+        "position": 9
+      },
+      {
+        "gloss": "for him",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "the gate",
+        "position": 12
+      },
+      {
+        "gloss": "facing",
+        "position": 13
+      },
+      {
+        "gloss": "east",
+        "position": 14
+      },
+      {
+        "gloss": "and he shall make",
+        "position": 15
+      },
+      {
+        "gloss": "object",
+        "position": 16
+      },
+      {
+        "gloss": "his burnt offering",
+        "position": 17
+      },
+      {
+        "gloss": "and",
+        "position": 18
+      },
+      {
+        "gloss": "his peace offerings",
+        "position": 19
+      },
+      {
+        "gloss": "just as",
+        "position": 20
+      },
+      {
+        "gloss": "he does",
+        "position": 21
+      },
+      {
+        "gloss": "on the day of",
+        "position": 22
+      },
+      {
+        "gloss": "the Sabbath",
+        "position": 23
+      },
+      {
+        "gloss": "Then he shall go out",
+        "position": 24
+      },
+      {
+        "gloss": "and someone shall shut",
+        "position": 25
+      },
+      {
+        "gloss": "object",
+        "position": 26
+      },
+      {
+        "gloss": "the gate",
+        "position": 27
+      },
+      {
+        "gloss": "after",
+        "position": 28
+      },
+      {
+        "gloss": "his going out",
+        "position": 29
+      }
+    ],
+    "translation": "[And when|0] [the prince|2] [makes|1] [a freewill offering|3], [a burnt offering|4] [or|5] [peace offerings|6], [a freewill offering|7] [to Yahweh|8], [then|9] {[someone|9]} [shall open|9] [for him|10] {([object|11])} [the gate|12] [facing|13] [east|14], [and he shall make|15] {([object|16])} [his burnt offering|17] [and|18] [his peace offerings|19] [just as|20] [he does|21] [on the day of|22] [the Sabbath|23]. [Then he shall go out|24], [and|25] {[someone|25]} [shall shut|25] {([object|26])} [the gate|27] [after|28] [his going out|29]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +135,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "and if",
+        "gloss": "And when",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC/C",
@@ -26,7 +151,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "he will provide",
+        "gloss": "makes",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqi3ms",
@@ -104,6 +229,7 @@
       "analysis": {
         "entry": {
           "existing": "xlm",
+          "sense": "peace-offering",
           "word": 2
         },
         "gloss": "peace offerings",
@@ -152,9 +278,10 @@
       "analysis": {
         "entry": {
           "existing": "pt7",
+          "sense": "open-door",
           "word": 0
         },
-        "gloss": "and someone will open",
+        "gloss": "then someone shall open",
         "language": "he",
         "lemma": "פָּתַח",
         "morph": "HC/Vqq3ms",
@@ -186,7 +313,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -216,9 +343,10 @@
       "analysis": {
         "entry": {
           "existing": "pnh",
+          "sense": "panah-facing",
           "word": 3
         },
-        "gloss": "which faces",
+        "gloss": "facing",
         "language": "he",
         "lemma": "פָּנָה",
         "morph": "HTd/Vqrmsa",
@@ -232,6 +360,7 @@
       "analysis": {
         "entry": {
           "existing": "qdm",
+          "sense": "qadim-east",
           "word": 1
         },
         "gloss": "east",
@@ -250,7 +379,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and he will offer",
+        "gloss": "and he shall make",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqq3ms",
@@ -266,7 +395,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -282,7 +411,7 @@
           "existing": "3lh",
           "word": 2
         },
-        "gloss": "burnt offering his",
+        "gloss": "his burnt offering",
         "language": "he",
         "lemma": "עֹלָה",
         "morph": "HNcfsc/Sp3ms",
@@ -298,7 +427,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -312,9 +441,10 @@
       "analysis": {
         "entry": {
           "existing": "xlm",
+          "sense": "peace-offering",
           "word": 2
         },
-        "gloss": "peace offerings his",
+        "gloss": "his peace offerings",
         "language": "he",
         "lemma": "שֶׁלֶם",
         "morph": "HNcmpc/Sp3ms",
@@ -346,7 +476,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "he will offer",
+        "gloss": "he does",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqi3ms",
@@ -378,7 +508,7 @@
           "existing": "xbt",
           "word": 0
         },
-        "gloss": "the sabbath",
+        "gloss": "the Sabbath",
         "language": "he",
         "lemma": "שַׁבָּת",
         "morph": "HTd/Ncbsa",
@@ -394,7 +524,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "and he will go out",
+        "gloss": "Then he shall go out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HC/Vqq3ms",
@@ -410,7 +540,7 @@
           "existing": "sgr",
           "word": 0
         },
-        "gloss": "and someone will shut",
+        "gloss": "and someone shall shut",
         "language": "he",
         "lemma": "סָגַר",
         "morph": "HC/Vqq3ms",
@@ -426,7 +556,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -474,7 +604,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "has gone out he",
+        "gloss": "his going out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HVqc/Sp3ms",

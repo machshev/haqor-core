@@ -1,6 +1,71 @@
 {
   "book": 14,
   "chapter": 45,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "there will be",
+        "position": 0
+      },
+      {
+        "gloss": "From this",
+        "position": 1
+      },
+      {
+        "gloss": "for",
+        "position": 2
+      },
+      {
+        "gloss": "the Holy Place",
+        "position": 3
+      },
+      {
+        "gloss": "five",
+        "position": 4
+      },
+      {
+        "gloss": "hundred",
+        "position": 5
+      },
+      {
+        "gloss": "by five",
+        "position": 6
+      },
+      {
+        "gloss": "hundred",
+        "position": 7
+      },
+      {
+        "gloss": "squared",
+        "position": 8
+      },
+      {
+        "gloss": "all around",
+        "position": 9
+      },
+      {
+        "gloss": "and 50",
+        "position": 10
+      },
+      {
+        "gloss": "cubits of",
+        "position": 11
+      },
+      {
+        "gloss": "pastureland",
+        "position": 12
+      },
+      {
+        "gloss": "for it",
+        "position": 13
+      },
+      {
+        "gloss": "all around",
+        "position": 14
+      }
+    ],
+    "translation": "[From this|1] [there will be|0] [for|2] [the Holy Place|3] [five|4] [hundred|5] [by five|6] [hundred|7], [squared|8] [all around|9], [and 50|10] [cubits of|11] [pastureland|12] [for it|13] [all around|14]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will be",
+        "gloss": "there will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -26,7 +91,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "some of this",
+        "gloss": "From this",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HR/Pdxms",
@@ -42,7 +107,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "for",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -58,7 +123,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "the holy place",
+        "gloss": "the Holy Place",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HTd/Ncmsa",
@@ -90,7 +155,7 @@
           "existing": "m2h",
           "word": 0
         },
-        "gloss": "hundred cubits",
+        "gloss": "hundred",
         "language": "he",
         "lemma": "מֵאָה",
         "morph": "HAcbpa",
@@ -122,7 +187,7 @@
           "existing": "m2h",
           "word": 0
         },
-        "gloss": "hundred cubits",
+        "gloss": "hundred",
         "language": "he",
         "lemma": "מֵאָה",
         "morph": "HAcbpa",
@@ -136,9 +201,10 @@
       "analysis": {
         "entry": {
           "existing": "rb3",
+          "sense": "squared",
           "word": 6
         },
-        "gloss": "square",
+        "gloss": "squared",
         "language": "he",
         "lemma": "רָבַע",
         "morph": "HVPsmsa",
@@ -170,7 +236,7 @@
           "existing": "7mx",
           "word": 1
         },
-        "gloss": "and fifty",
+        "gloss": "and 50",
         "language": "he",
         "lemma": "חֲמִשִּׁים",
         "morph": "HC/Acbpa",
@@ -186,7 +252,7 @@
           "existing": "2mm",
           "word": 0
         },
-        "gloss": "cubits",
+        "gloss": "cubits of",
         "language": "he",
         "lemma": "אַמָּה",
         "morph": "HNcfsa",
@@ -200,9 +266,10 @@
       "analysis": {
         "entry": {
           "existing": "grx",
+          "sense": "open-land-round-a",
           "word": 0
         },
-        "gloss": "open land",
+        "gloss": "pastureland",
         "language": "he",
         "lemma": "מִגְרָשׁ",
         "morph": "HNcmsa",
@@ -218,7 +285,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "will belong to it",
+        "gloss": "for it",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",

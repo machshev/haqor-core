@@ -1,6 +1,63 @@
 {
   "book": 14,
   "chapter": 37,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "was",
+        "position": 0
+      },
+      {
+        "gloss": "upon me",
+        "position": 1
+      },
+      {
+        "gloss": "The hand of",
+        "position": 2
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 3
+      },
+      {
+        "gloss": "and he brought me out",
+        "position": 4
+      },
+      {
+        "gloss": "by the Spirit of",
+        "position": 5
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 6
+      },
+      {
+        "gloss": "and placed me",
+        "position": 7
+      },
+      {
+        "gloss": "in the midst of",
+        "position": 8
+      },
+      {
+        "gloss": "the valley",
+        "position": 9
+      },
+      {
+        "gloss": "and it",
+        "position": 10
+      },
+      {
+        "gloss": "was full of",
+        "position": 11
+      },
+      {
+        "gloss": "bones",
+        "position": 12
+      }
+    ],
+    "translation": "[The hand of|2] [Yahweh|3] [was|0] [upon me|1], [and he brought me out|4] [by the Spirit of|5] [Yahweh|6] [and placed me|7] [in the midst of|8] [the valley|9], [and it|10] {[was|11]} [full of|11] [bones|12]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it was",
+        "gloss": "was",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3fs",
@@ -26,7 +83,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on me",
+        "gloss": "upon me",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp1cs",
@@ -40,9 +97,10 @@
       "analysis": {
         "entry": {
           "existing": "yd",
+          "sense": "hand-of-yahweh",
           "word": 0
         },
-        "gloss": "the hand of",
+        "gloss": "The hand of",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc",
@@ -74,7 +132,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "and he brought out me",
+        "gloss": "and he brought me out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HC/Vhw3ms/Sp1cs",
@@ -90,7 +148,7 @@
           "existing": "rw7",
           "word": 0
         },
-        "gloss": "by the spirit of",
+        "gloss": "by the Spirit of",
         "language": "he",
         "lemma": "רוּחַ",
         "morph": "HR/Ncbsc",
@@ -120,9 +178,10 @@
       "analysis": {
         "entry": {
           "existing": "nw7",
+          "sense": "set-down",
           "word": 0
         },
-        "gloss": "and he set down me",
+        "gloss": "and placed me",
         "language": "he",
         "lemma": "נוּחַ",
         "morph": "HC/Vhw3ms/Sp1cs",
@@ -138,7 +197,7 @@
           "existing": "twk",
           "word": 0
         },
-        "gloss": "in the middle of",
+        "gloss": "in the midst of",
         "language": "he",
         "lemma": "תָּוֶךְ",
         "morph": "HR/Ncmsc",
@@ -152,6 +211,7 @@
       "analysis": {
         "entry": {
           "existing": "bq3",
+          "sense": "plain",
           "word": 3
         },
         "gloss": "the valley",
@@ -184,9 +244,10 @@
       "analysis": {
         "entry": {
           "existing": "ml2",
+          "sense": "adj-full",
           "word": 1
         },
-        "gloss": "was full",
+        "gloss": "was full of",
         "language": "he",
         "lemma": "מָלֵא",
         "morph": "HAafsa",
@@ -200,6 +261,7 @@
       "analysis": {
         "entry": {
           "existing": "39m",
+          "sense": "bone",
           "word": 0
         },
         "gloss": "bones",

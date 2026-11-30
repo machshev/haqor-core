@@ -1,6 +1,59 @@
 {
   "book": 14,
   "chapter": 36,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And",
+        "position": 0
+      },
+      {
+        "gloss": "my Spirit",
+        "position": 1
+      },
+      {
+        "gloss": "I will put",
+        "position": 2
+      },
+      {
+        "gloss": "within you",
+        "position": 3
+      },
+      {
+        "gloss": "and I will bring it about",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "that",
+        "position": 6
+      },
+      {
+        "gloss": "in my statutes",
+        "position": 7
+      },
+      {
+        "gloss": "you will walk",
+        "position": 8
+      },
+      {
+        "gloss": "and my judgments",
+        "position": 9
+      },
+      {
+        "gloss": "you will keep",
+        "position": 10
+      },
+      {
+        "gloss": "and do",
+        "position": 11
+      }
+    ],
+    "translation": "[And|0] [my Spirit|1] [I will put|2] [within you|3], [and I will bring it about|4] {([object|5])} [that|6] [you will walk|8] [in my statutes|7], [and my judgments|9] [you will keep|10] [and do|11]."
+  },
   "source": "ot",
   "verse": 27,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "And",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -26,7 +79,7 @@
           "existing": "rw7",
           "word": 0
         },
-        "gloss": "spirit my",
+        "gloss": "my Spirit",
         "language": "he",
         "lemma": "רוּחַ",
         "morph": "HNcbsc/Sp1cs",
@@ -40,6 +93,7 @@
       "analysis": {
         "entry": {
           "existing": "ntn",
+          "sense": "god-gives",
           "word": 0
         },
         "gloss": "I will put",
@@ -58,7 +112,7 @@
           "existing": "qrb",
           "word": 1
         },
-        "gloss": "in inner being your",
+        "gloss": "within you",
         "language": "he",
         "lemma": "קֶרֶב",
         "morph": "HR/Ncmsc/Sp2mp",
@@ -74,7 +128,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and I will bring about",
+        "gloss": "and I will bring it about",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqq1cs",
@@ -90,7 +144,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -106,7 +160,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "this:",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -120,9 +174,10 @@
       "analysis": {
         "entry": {
           "existing": "7qq",
+          "sense": "hoq-statutes",
           "word": 0
         },
-        "gloss": "in statutes my",
+        "gloss": "in my statutes",
         "language": "he",
         "lemma": "חֹק",
         "morph": "HR/Ncmpc/Sp1cs",
@@ -136,6 +191,7 @@
       "analysis": {
         "entry": {
           "existing": "hlk",
+          "sense": "walk-conduct",
           "word": 0
         },
         "gloss": "you will walk",
@@ -154,7 +210,7 @@
           "existing": "xp6",
           "word": 0
         },
-        "gloss": "and judgments my",
+        "gloss": "and my judgments",
         "language": "he",
         "lemma": "מִשְׁפָּט",
         "morph": "HC/Ncmpc/Sp1cs",
@@ -168,6 +224,7 @@
       "analysis": {
         "entry": {
           "existing": "xmr",
+          "sense": "keep-observe",
           "word": 0
         },
         "gloss": "you will keep",
@@ -186,7 +243,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and you will do them",
+        "gloss": "and do",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqq2mp",

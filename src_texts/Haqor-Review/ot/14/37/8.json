@@ -1,6 +1,63 @@
 {
   "book": 14,
   "chapter": 37,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I looked",
+        "position": 0
+      },
+      {
+        "gloss": "and behold",
+        "position": 1
+      },
+      {
+        "gloss": "upon them",
+        "position": 2
+      },
+      {
+        "gloss": "sinews were",
+        "position": 3
+      },
+      {
+        "gloss": "and flesh",
+        "position": 4
+      },
+      {
+        "gloss": "came up",
+        "position": 5
+      },
+      {
+        "gloss": "and spread",
+        "position": 6
+      },
+      {
+        "gloss": "over them",
+        "position": 7
+      },
+      {
+        "gloss": "skin",
+        "position": 8
+      },
+      {
+        "gloss": "from above",
+        "position": 9
+      },
+      {
+        "gloss": "but breath",
+        "position": 10
+      },
+      {
+        "gloss": "there was no",
+        "position": 11
+      },
+      {
+        "gloss": "in them",
+        "position": 12
+      }
+    ],
+    "translation": "[And I looked|0], [and behold|1], [sinews|3] {[were|3]} [upon them|2], [and flesh|4] [came up|5], [and|6] [skin|8] [spread|6] [over them|7] [from above|9], [but|10] [there was no|11] [breath|10] [in them|12]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "and I saw",
+        "gloss": "And I looked",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/Vqp1cs",
@@ -26,7 +83,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "and there!",
+        "gloss": "and behold",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HC/Tm",
@@ -42,7 +99,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "were on them",
+        "gloss": "upon them",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp3mp",
@@ -58,7 +115,7 @@
           "existing": "gyd",
           "word": 0
         },
-        "gloss": "sinews",
+        "gloss": "sinews were",
         "language": "he",
         "lemma": "גִּיד",
         "morph": "HNcmpa",
@@ -72,6 +129,7 @@
       "analysis": {
         "entry": {
           "existing": "bcr",
+          "sense": "flesh-of-body",
           "word": 0
         },
         "gloss": "and flesh",
@@ -90,7 +148,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "it came up",
+        "gloss": "came up",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HVqp3ms",
@@ -108,7 +166,7 @@
           },
           "word": 0
         },
-        "gloss": "and it covered",
+        "gloss": "and spread",
         "language": "he",
         "lemma": "קָרַם",
         "morph": "HC/Vqw3ms",
@@ -138,6 +196,7 @@
       "analysis": {
         "entry": {
           "existing": "3wr",
+          "sense": "skin",
           "word": 1
         },
         "gloss": "skin",
@@ -156,7 +215,7 @@
           "existing": "3lh",
           "word": 3
         },
-        "gloss": "from to above",
+        "gloss": "from above",
         "language": "he",
         "lemma": "מַעַל",
         "morph": "HR/R/D/Sd",
@@ -172,7 +231,7 @@
           "existing": "rw7",
           "word": 0
         },
-        "gloss": "and was breath",
+        "gloss": "but breath",
         "language": "he",
         "lemma": "רוּחַ",
         "morph": "HC/Ncbsa",
@@ -188,7 +247,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "there not",
+        "gloss": "there was no",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HTn",

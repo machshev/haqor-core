@@ -1,6 +1,71 @@
 {
   "book": 14,
   "chapter": 40,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And its windows",
+        "position": 0
+      },
+      {
+        "gloss": "and its porches",
+        "position": 1
+      },
+      {
+        "gloss": "and its palm carvings",
+        "position": 2
+      },
+      {
+        "gloss": "were according to the measurement of",
+        "position": 3
+      },
+      {
+        "gloss": "the gate",
+        "position": 4
+      },
+      {
+        "gloss": "whose",
+        "position": 5
+      },
+      {
+        "gloss": "face",
+        "position": 6
+      },
+      {
+        "gloss": "was the way of",
+        "position": 7
+      },
+      {
+        "gloss": "the east",
+        "position": 8
+      },
+      {
+        "gloss": "And by steps",
+        "position": 9
+      },
+      {
+        "gloss": "seven",
+        "position": 10
+      },
+      {
+        "gloss": "they would go up",
+        "position": 11
+      },
+      {
+        "gloss": "on it",
+        "position": 12
+      },
+      {
+        "gloss": "and its porches",
+        "position": 13
+      },
+      {
+        "gloss": "were to their face",
+        "position": 14
+      }
+    ],
+    "translation": "[And its windows|0] [and its porches|1] [and its palm carvings|2] {[were|3]} [according to the measurement of|3] [the gate|4] [whose|5] [face|6] {[was|7]} [the way of|7] [the east|8]. [And by|9] [seven|10] [steps|9] [they would go up|11] [on it|12], [and its porches|13] {[were|14]} [to their face|14]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "7ll",
           "word": 2
         },
-        "gloss": "and windows its",
+        "gloss": "And its windows",
         "language": "he",
         "lemma": "חַלּוֹן",
         "morph": "HC/Ncbpc/Sp3ms",
@@ -24,9 +89,10 @@
       "analysis": {
         "entry": {
           "existing": "2wl",
+          "sense": "porch-vestibule-of-a",
           "word": 8
         },
-        "gloss": "and porches its",
+        "gloss": "and its porches",
         "language": "he",
         "lemma": "אֵילָם",
         "morph": "HC/Ncmpc/Sp3ms",
@@ -40,9 +106,10 @@
       "analysis": {
         "entry": {
           "existing": "tmr",
+          "sense": "palm-figure",
           "word": 1
         },
-        "gloss": "and palm trees its",
+        "gloss": "and its palm carvings",
         "language": "he",
         "lemma": "תִּמֹרָה",
         "morph": "HC/Ncfpc/Sp3ms",
@@ -58,7 +125,7 @@
           "existing": "mdd",
           "word": 0
         },
-        "gloss": "were like the measurement of",
+        "gloss": "were according to the measurement of",
         "language": "he",
         "lemma": "מִדָּה",
         "morph": "HR/Ncfsc",
@@ -90,7 +157,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "whose",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -106,7 +173,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "face its",
+        "gloss": "face",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HNcbpc/Sp3ms",
@@ -122,7 +189,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "was the direction of",
+        "gloss": "was the way of",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HNcbsc",
@@ -154,7 +221,7 @@
           "existing": "3lh",
           "word": 5
         },
-        "gloss": "and by steps",
+        "gloss": "And by steps",
         "language": "he",
         "lemma": "מַעֲלָה",
         "morph": "HC/R/Ncfpa",
@@ -186,7 +253,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "people go up",
+        "gloss": "they would go up",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HVqi3mp",
@@ -202,7 +269,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "in it",
+        "gloss": "on it",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3ms",
@@ -216,9 +283,10 @@
       "analysis": {
         "entry": {
           "existing": "2wl",
+          "sense": "porch-vestibule-of-a",
           "word": 8
         },
-        "gloss": "and porches its",
+        "gloss": "and its porches",
         "language": "he",
         "lemma": "אֵילָם",
         "morph": "HC/Ncmpc/Sp3ms",
@@ -234,7 +302,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "were before them",
+        "gloss": "were to their face",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc/Sp3mp",

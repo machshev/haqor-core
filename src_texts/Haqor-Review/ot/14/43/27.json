@@ -1,6 +1,91 @@
 {
   "book": 14,
   "chapter": 43,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And they shall finish",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the days",
+        "position": 2
+      },
+      {
+        "gloss": "And it will be",
+        "position": 3
+      },
+      {
+        "gloss": "on the day",
+        "position": 4
+      },
+      {
+        "gloss": "eighth",
+        "position": 5
+      },
+      {
+        "gloss": "and beyond",
+        "position": 6
+      },
+      {
+        "gloss": "shall offer",
+        "position": 7
+      },
+      {
+        "gloss": "the priests",
+        "position": 8
+      },
+      {
+        "gloss": "upon",
+        "position": 9
+      },
+      {
+        "gloss": "the altar",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "your burnt offerings",
+        "position": 12
+      },
+      {
+        "gloss": "and",
+        "position": 13
+      },
+      {
+        "gloss": "your peace offerings",
+        "position": 14
+      },
+      {
+        "gloss": "and I will accept",
+        "position": 15
+      },
+      {
+        "gloss": "you",
+        "position": 16
+      },
+      {
+        "gloss": "the declaration of",
+        "position": 17
+      },
+      {
+        "gloss": "the Lord",
+        "position": 18
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 19
+      }
+    ],
+    "translation": "[And they shall finish|0] {([object|1])} [the days|2]. [And it will be|3] [on the|4] [eighth|5] [day|4] [and beyond|6], [the priests|8] [shall offer|7] [upon|9] [the altar|10] {([object|11])} [your burnt offerings|12] [and|13] [your peace offerings|14], [and I will accept|15] [you|16]’—[the declaration of|17] [the Lord|18] [Yahweh|19].”"
+  },
   "source": "ot",
   "verse": 27,
   "words": [
@@ -8,9 +93,10 @@
       "analysis": {
         "entry": {
           "existing": "klh",
+          "sense": "finish-doing",
           "word": 1
         },
-        "gloss": "so they may complete",
+        "gloss": "And they shall finish",
         "language": "he",
         "lemma": "כָּלָה",
         "morph": "HC/Vpi3mp",
@@ -26,7 +112,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +144,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it will be",
+        "gloss": "And it will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqq3ms",
@@ -88,6 +174,7 @@
       "analysis": {
         "entry": {
           "existing": "xmn",
+          "sense": "eighth-day",
           "word": 9
         },
         "gloss": "eighth",
@@ -106,7 +193,7 @@
           "existing": "hl2",
           "word": 0
         },
-        "gloss": "and onwards",
+        "gloss": "and beyond",
         "language": "he",
         "lemma": "הָלְאָה",
         "morph": "HC/D",
@@ -122,7 +209,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "they will offer",
+        "gloss": "shall offer",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqi3mp",
@@ -154,7 +241,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "upon",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -186,7 +273,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -202,7 +289,7 @@
           "existing": "3lh",
           "word": 2
         },
-        "gloss": "burnt offerings your",
+        "gloss": "your burnt offerings",
         "language": "he",
         "lemma": "עֹלָה",
         "morph": "HNcfpc/Sp2mp",
@@ -218,7 +305,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -234,7 +321,7 @@
           "existing": "xlm",
           "word": 2
         },
-        "gloss": "peace offerings your",
+        "gloss": "your peace offerings",
         "language": "he",
         "lemma": "שֶׁלֶם",
         "morph": "HNcmpc/Sp2mp",
@@ -248,6 +335,7 @@
       "analysis": {
         "entry": {
           "existing": "r9h",
+          "sense": "accept-offering",
           "word": 0
         },
         "gloss": "and I will accept",
@@ -266,7 +354,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2mp",
@@ -282,7 +370,7 @@
           "existing": "n2m",
           "word": 0
         },
-        "gloss": "the utterance of",
+        "gloss": "the declaration of",
         "language": "he",
         "lemma": "נְאֻם",
         "morph": "HNcmsc",

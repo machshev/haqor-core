@@ -1,6 +1,135 @@
 {
   "book": 14,
   "chapter": 34,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "By life",
+        "position": 0
+      },
+      {
+        "gloss": "my",
+        "position": 1
+      },
+      {
+        "gloss": "the declaration of",
+        "position": 2
+      },
+      {
+        "gloss": "the Lord",
+        "position": 3
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 4
+      },
+      {
+        "gloss": "beyond",
+        "position": 5
+      },
+      {
+        "gloss": "doubt",
+        "position": 6
+      },
+      {
+        "gloss": "because",
+        "position": 7
+      },
+      {
+        "gloss": "has become",
+        "position": 8
+      },
+      {
+        "gloss": "my flock",
+        "position": 9
+      },
+      {
+        "gloss": "prey",
+        "position": 10
+      },
+      {
+        "gloss": "and has become",
+        "position": 11
+      },
+      {
+        "gloss": "my flock",
+        "position": 12
+      },
+      {
+        "gloss": "food",
+        "position": 13
+      },
+      {
+        "gloss": "for every",
+        "position": 14
+      },
+      {
+        "gloss": "living thing of",
+        "position": 15
+      },
+      {
+        "gloss": "the field",
+        "position": 16
+      },
+      {
+        "gloss": "from there being no",
+        "position": 17
+      },
+      {
+        "gloss": "shepherd",
+        "position": 18
+      },
+      {
+        "gloss": "and not",
+        "position": 19
+      },
+      {
+        "gloss": "did seek",
+        "position": 20
+      },
+      {
+        "gloss": "my shepherds",
+        "position": 21
+      },
+      {
+        "gloss": "object",
+        "position": 22
+      },
+      {
+        "gloss": "my flock",
+        "position": 23
+      },
+      {
+        "gloss": "and shepherded",
+        "position": 24
+      },
+      {
+        "gloss": "the shepherds",
+        "position": 25
+      },
+      {
+        "gloss": "themselves",
+        "position": 26
+      },
+      {
+        "gloss": "and",
+        "position": 27
+      },
+      {
+        "gloss": "my flock",
+        "position": 28
+      },
+      {
+        "gloss": "not",
+        "position": 29
+      },
+      {
+        "gloss": "they did shepherd",
+        "position": 30
+      }
+    ],
+    "translation": "{[By|0]} [my|1] [life|0]—[the declaration of|2] [the Lord|3] [Yahweh|4]—[beyond|5] [doubt|6], [because|7] [my flock|9] [has become|8] [prey|10], [and|11] [my flock|12] [has become|11] [food|13] [for every|14] [living thing of|15] [the field|16] [from there being no|17] [shepherd|18], [and|19] [my shepherds|21] [did|20] [not|19] [seek|20] {([object|22])} [my flock|23], [and|24] [the shepherds|25] [shepherded|24] [themselves|26] [and|27] [they did|30] [not|29] [shepherd|30] [my flock|28]—"
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +139,7 @@
           "existing": "7yh",
           "word": 0
         },
-        "gloss": "by the life",
+        "gloss": "By life",
         "language": "he",
         "lemma": "חַי",
         "morph": "HAamsa",
@@ -26,7 +155,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "of me",
+        "gloss": "my",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HPp1cs",
@@ -42,7 +171,7 @@
           "existing": "n2m",
           "word": 0
         },
-        "gloss": "the utterance of",
+        "gloss": "the declaration of",
         "language": "he",
         "lemma": "נְאֻם",
         "morph": "HNcmsc",
@@ -90,7 +219,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "if",
+        "gloss": "beyond",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -106,7 +235,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "doubt",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -154,7 +283,7 @@
           "existing": "92n",
           "word": 0
         },
-        "gloss": "flock my",
+        "gloss": "my flock",
         "language": "he",
         "lemma": "צֹאן",
         "morph": "HNcbsc/Sp1cs",
@@ -186,7 +315,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and they have become",
+        "gloss": "and has become",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3fp",
@@ -202,7 +331,7 @@
           "existing": "92n",
           "word": 0
         },
-        "gloss": "flock my",
+        "gloss": "my flock",
         "language": "he",
         "lemma": "צֹאן",
         "morph": "HNcbsc/Sp1cs",
@@ -216,6 +345,7 @@
       "analysis": {
         "entry": {
           "existing": "2kl",
+          "sense": "devoured-food",
           "word": 3
         },
         "gloss": "food",
@@ -250,7 +380,7 @@
           "existing": "7yh",
           "word": 3
         },
-        "gloss": "animal of",
+        "gloss": "living thing of",
         "language": "he",
         "lemma": "חַיָּה",
         "morph": "HNcfsc",
@@ -282,7 +412,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "from not",
+        "gloss": "from there being no",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HR/Tn",
@@ -330,7 +460,7 @@
           "existing": "drx",
           "word": 0
         },
-        "gloss": "they have searched for",
+        "gloss": "did seek",
         "language": "he",
         "lemma": "דָּרַשׁ",
         "morph": "HVqp3cp",
@@ -346,7 +476,7 @@
           "existing": "r3h",
           "word": 0
         },
-        "gloss": "shepherds my",
+        "gloss": "my shepherds",
         "language": "he",
         "lemma": "רָעָה",
         "morph": "HVqrmpc/Sp1cs",
@@ -362,7 +492,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -378,7 +508,7 @@
           "existing": "92n",
           "word": 0
         },
-        "gloss": "flock my",
+        "gloss": "my flock",
         "language": "he",
         "lemma": "צֹאן",
         "morph": "HNcbsc/Sp1cs",
@@ -394,7 +524,7 @@
           "existing": "r3h",
           "word": 0
         },
-        "gloss": "and they have shepherded",
+        "gloss": "and shepherded",
         "language": "he",
         "lemma": "רָעָה",
         "morph": "HC/Vqw3mp",
@@ -426,7 +556,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← themselves",
+        "gloss": "themselves",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",
@@ -442,7 +572,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -458,7 +588,7 @@
           "existing": "92n",
           "word": 0
         },
-        "gloss": "flock my",
+        "gloss": "my flock",
         "language": "he",
         "lemma": "צֹאן",
         "morph": "HNcbsc/Sp1cs",
@@ -490,7 +620,7 @@
           "existing": "r3h",
           "word": 0
         },
-        "gloss": "they have shepherded",
+        "gloss": "they did shepherd",
         "language": "he",
         "lemma": "רָעָה",
         "morph": "HVqp3cp",

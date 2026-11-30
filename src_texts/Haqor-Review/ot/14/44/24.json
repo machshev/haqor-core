@@ -1,6 +1,79 @@
 {
   "book": 14,
   "chapter": 44,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And over",
+        "position": 0
+      },
+      {
+        "gloss": "a dispute",
+        "position": 1
+      },
+      {
+        "gloss": "they",
+        "position": 2
+      },
+      {
+        "gloss": "shall stand",
+        "position": 3
+      },
+      {
+        "gloss": "to judge it",
+        "position": 4
+      },
+      {
+        "gloss": "with my judgments",
+        "position": 5
+      },
+      {
+        "gloss": "they shall judge it",
+        "position": 6
+      },
+      {
+        "gloss": "And",
+        "position": 7
+      },
+      {
+        "gloss": "my laws",
+        "position": 8
+      },
+      {
+        "gloss": "and",
+        "position": 9
+      },
+      {
+        "gloss": "my statutes",
+        "position": 10
+      },
+      {
+        "gloss": "in all",
+        "position": 11
+      },
+      {
+        "gloss": "my appointed times",
+        "position": 12
+      },
+      {
+        "gloss": "they shall keep",
+        "position": 13
+      },
+      {
+        "gloss": "and",
+        "position": 14
+      },
+      {
+        "gloss": "my Sabbaths",
+        "position": 15
+      },
+      {
+        "gloss": "they shall make holy",
+        "position": 16
+      }
+    ],
+    "translation": "[And over|0] [a dispute|1] [they|2] [shall stand|3] [to judge|4] {[it|4]}; [with my judgments|5] [they shall judge it|6]. [And|7] [they shall keep|13] [my laws|8] [and|9] [my statutes|10] [in all|11] [my appointed times|12], [and|14] [they shall make|16] [my Sabbaths|15] [holy|16]."
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "and on",
+        "gloss": "And over",
         "language": "he",
         "lemma": "עַל",
         "morph": "HC/R",
@@ -24,6 +97,7 @@
       "analysis": {
         "entry": {
           "existing": "ryb",
+          "sense": "case",
           "word": 1
         },
         "gloss": "a dispute",
@@ -58,7 +132,7 @@
           "existing": "3md",
           "word": 0
         },
-        "gloss": "they will stand",
+        "gloss": "shall stand",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HVqi3mp",
@@ -74,7 +148,7 @@
           "existing": "xp6",
           "word": 0
         },
-        "gloss": "for judgment",
+        "gloss": "to judge it",
         "language": "he",
         "lemma": "מִשְׁפָּט",
         "morph": "HR/Ncmsa",
@@ -90,7 +164,7 @@
           "existing": "xp6",
           "word": 0
         },
-        "gloss": "by judgments my",
+        "gloss": "with my judgments",
         "language": "he",
         "lemma": "מִשְׁפָּט",
         "morph": "HR/Ncmpc/Sp1cs",
@@ -104,9 +178,10 @@
       "analysis": {
         "entry": {
           "existing": "xp6",
+          "sense": "shaphat-decide",
           "word": 1
         },
-        "gloss": "they will judge it",
+        "gloss": "they shall judge it",
         "language": "he",
         "lemma": "שָׁפַט",
         "morph": "HVqi3mp/Sp3ms",
@@ -122,7 +197,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "And",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -138,7 +213,7 @@
           "existing": "yrh",
           "word": 1
         },
-        "gloss": "laws my",
+        "gloss": "my laws",
         "language": "he",
         "lemma": "תּוֹרָה",
         "morph": "HNcfpc/Sp1cs",
@@ -154,7 +229,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -170,7 +245,7 @@
           "existing": "7qq",
           "word": 1
         },
-        "gloss": "statutes my",
+        "gloss": "my statutes",
         "language": "he",
         "lemma": "חֻקָּה",
         "morph": "HNcbpc/Sp1cs",
@@ -202,7 +277,7 @@
           "existing": "y3d",
           "word": 0
         },
-        "gloss": "appointed times my",
+        "gloss": "my appointed times",
         "language": "he",
         "lemma": "מוֹעֵד",
         "morph": "HNcmpc/Sp1cs",
@@ -218,7 +293,7 @@
           "existing": "xmr",
           "word": 0
         },
-        "gloss": "they will observe",
+        "gloss": "they shall keep",
         "language": "he",
         "lemma": "שָׁמַר",
         "morph": "HVqi3mp",
@@ -234,7 +309,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -250,7 +325,7 @@
           "existing": "xbt",
           "word": 0
         },
-        "gloss": "sabbaths my",
+        "gloss": "my Sabbaths",
         "language": "he",
         "lemma": "שַׁבָּת",
         "morph": "HNcbpc/Sp1cs",
@@ -266,7 +341,7 @@
           "existing": "qdx",
           "word": 1
         },
-        "gloss": "they will sanctify",
+        "gloss": "they shall make holy",
         "language": "he",
         "lemma": "קָדַשׁ",
         "morph": "HVpi3mp",

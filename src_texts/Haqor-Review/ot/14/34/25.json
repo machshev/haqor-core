@@ -1,6 +1,67 @@
 {
   "book": 14,
   "chapter": 34,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I will cut",
+        "position": 0
+      },
+      {
+        "gloss": "for them",
+        "position": 1
+      },
+      {
+        "gloss": "a covenant of",
+        "position": 2
+      },
+      {
+        "gloss": "peace",
+        "position": 3
+      },
+      {
+        "gloss": "and I will cause to cease",
+        "position": 4
+      },
+      {
+        "gloss": "the living thing",
+        "position": 5
+      },
+      {
+        "gloss": "harmful",
+        "position": 6
+      },
+      {
+        "gloss": "from",
+        "position": 7
+      },
+      {
+        "gloss": "the land",
+        "position": 8
+      },
+      {
+        "gloss": "And they will dwell",
+        "position": 9
+      },
+      {
+        "gloss": "in the wilderness",
+        "position": 10
+      },
+      {
+        "gloss": "in security",
+        "position": 11
+      },
+      {
+        "gloss": "and they will sleep",
+        "position": 12
+      },
+      {
+        "gloss": "in the forests",
+        "position": 13
+      }
+    ],
+    "translation": "[And I will cut|0] [for them|1] [a covenant of|2] [peace|3], [and I will cause|4] [the|5] [harmful|6] [living thing|5] [to cease|4] [from|7] [the land|8]. [And they will dwell|9] [in the wilderness|10] [in security|11], [and they will sleep|12] [in the forests|13]."
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "krt",
           "word": 0
         },
-        "gloss": "and I will make",
+        "gloss": "And I will cut",
         "language": "he",
         "lemma": "כָּרַת",
         "morph": "HC/Vqq1cs",
@@ -26,7 +87,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to them",
+        "gloss": "for them",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3mp",
@@ -72,6 +133,7 @@
       "analysis": {
         "entry": {
           "existing": "xbt",
+          "sense": "put-away-remove",
           "word": 1
         },
         "gloss": "and I will cause to cease",
@@ -88,9 +150,10 @@
       "analysis": {
         "entry": {
           "existing": "7yh",
+          "sense": "wild-beast",
           "word": 3
         },
-        "gloss": "animals",
+        "gloss": "the living thing",
         "language": "he",
         "lemma": "חַיָּה",
         "morph": "HNcfsa",
@@ -106,7 +169,7 @@
           "existing": "r33",
           "word": 0
         },
-        "gloss": "wild",
+        "gloss": "harmful",
         "language": "he",
         "lemma": "רַע",
         "morph": "HAafsa",
@@ -154,7 +217,7 @@
           "existing": "yxb",
           "word": 0
         },
-        "gloss": "and they will dwell",
+        "gloss": "And they will dwell",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HC/Vqq3cp",
@@ -184,9 +247,10 @@
       "analysis": {
         "entry": {
           "existing": "b67",
+          "sense": "security",
           "word": 1
         },
-        "gloss": "to security",
+        "gloss": "in security",
         "language": "he",
         "lemma": "בֶּטַח",
         "morph": "HR/Ncmsa",

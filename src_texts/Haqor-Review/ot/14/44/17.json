@@ -1,6 +1,83 @@
 {
   "book": 14,
   "chapter": 44,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it will be",
+        "position": 0
+      },
+      {
+        "gloss": "in their coming",
+        "position": 1
+      },
+      {
+        "gloss": "into",
+        "position": 2
+      },
+      {
+        "gloss": "the gates of",
+        "position": 3
+      },
+      {
+        "gloss": "the courtyard",
+        "position": 4
+      },
+      {
+        "gloss": "inner",
+        "position": 5
+      },
+      {
+        "gloss": "garments of",
+        "position": 6
+      },
+      {
+        "gloss": "linen",
+        "position": 7
+      },
+      {
+        "gloss": "they shall put on",
+        "position": 8
+      },
+      {
+        "gloss": "and not",
+        "position": 9
+      },
+      {
+        "gloss": "shall come up",
+        "position": 10
+      },
+      {
+        "gloss": "on them",
+        "position": 11
+      },
+      {
+        "gloss": "wool",
+        "position": 12
+      },
+      {
+        "gloss": "in their serving",
+        "position": 13
+      },
+      {
+        "gloss": "in the gates of",
+        "position": 14
+      },
+      {
+        "gloss": "the courtyard",
+        "position": 15
+      },
+      {
+        "gloss": "inner",
+        "position": 16
+      },
+      {
+        "gloss": "and toward the house",
+        "position": 17
+      }
+    ],
+    "translation": "[And it will be|0], [in their coming|1] [into|2] [the gates of|3] [the|4] [inner|5] [courtyard|4], [they shall put on|8] [garments of|6] [linen|7]; [and|9] [wool|12] [shall|10] [not|9] [come up|10] [on them|11] [in their serving|13] [in the gates of|14] [the|15] [inner|16] [courtyard|15] [and toward the house|17]."
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it will be",
+        "gloss": "And it will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqq3ms",
@@ -26,7 +103,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "when come they",
+        "gloss": "in their coming",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HR/Vqc/Sp3mp",
@@ -88,6 +165,7 @@
       "analysis": {
         "entry": {
           "existing": "pnh",
+          "sense": "inner",
           "word": 4
         },
         "gloss": "inner",
@@ -106,7 +184,7 @@
           "existing": "bgd",
           "word": 0
         },
-        "gloss": "clothes of",
+        "gloss": "garments of",
         "language": "he",
         "lemma": "בֶּגֶד",
         "morph": "HNcmpc",
@@ -136,9 +214,10 @@
       "analysis": {
         "entry": {
           "existing": "lbx",
+          "sense": "put-on-wear",
           "word": 0
         },
-        "gloss": "they will be clothed",
+        "gloss": "they shall put on",
         "language": "he",
         "lemma": "לָבֵשׁ",
         "morph": "HVqi3mp",
@@ -170,7 +249,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "it will go up",
+        "gloss": "shall come up",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HVqi3ms",
@@ -216,9 +295,10 @@
       "analysis": {
         "entry": {
           "existing": "xrt",
+          "sense": "minister-garments-vessels",
           "word": 0
         },
-        "gloss": "when serve they",
+        "gloss": "in their serving",
         "language": "he",
         "lemma": "שָׁרַת",
         "morph": "HR/Vpc/Sp3mp",
@@ -234,7 +314,7 @@
           "existing": "x3r",
           "word": 0
         },
-        "gloss": "at the gates of",
+        "gloss": "in the gates of",
         "language": "he",
         "lemma": "שַׁעַר",
         "morph": "HR/Ncmpc",
@@ -264,6 +344,7 @@
       "analysis": {
         "entry": {
           "existing": "pnh",
+          "sense": "inner",
           "word": 4
         },
         "gloss": "inner",
@@ -282,7 +363,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "and the inside towards",
+        "gloss": "and toward the house",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HC/Ncmsa/Sd",

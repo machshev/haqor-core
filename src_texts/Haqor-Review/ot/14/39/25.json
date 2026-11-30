@@ -1,6 +1,79 @@
 {
   "book": 14,
   "chapter": 39,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Therefore",
+        "position": 0
+      },
+      {
+        "gloss": "thus",
+        "position": 1
+      },
+      {
+        "gloss": "says",
+        "position": 2
+      },
+      {
+        "gloss": "the Lord",
+        "position": 3
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 4
+      },
+      {
+        "gloss": "Now",
+        "position": 5
+      },
+      {
+        "gloss": "I will restore",
+        "position": 6
+      },
+      {
+        "gloss": "object",
+        "position": 7
+      },
+      {
+        "gloss": "the fortunes of",
+        "position": 8
+      },
+      {
+        "gloss": "Jacob",
+        "position": 9
+      },
+      {
+        "gloss": "and I will have compassion on",
+        "position": 10
+      },
+      {
+        "gloss": "all of",
+        "position": 11
+      },
+      {
+        "gloss": "the house of",
+        "position": 12
+      },
+      {
+        "gloss": "Israel",
+        "position": 13
+      },
+      {
+        "gloss": "and I will be jealous",
+        "position": 14
+      },
+      {
+        "gloss": "for name",
+        "position": 15
+      },
+      {
+        "gloss": "my holy",
+        "position": 16
+      }
+    ],
+    "translation": "[Therefore|0] [thus|1] [says|2] [the Lord|3] [Yahweh|4]: [Now|5] [I will restore|6] {([object|7])} [the fortunes of|8] [Jacob|9], [and I will have compassion on|10] [all of|11] [the house of|12] [Israel|13], [and I will be jealous|14] [for|15] [my holy|16] [name|15]."
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "kwn",
           "word": 0
         },
-        "gloss": "therefore",
+        "gloss": "Therefore",
         "language": "he",
         "lemma": "כֵּן",
         "morph": "HR/D",
@@ -42,7 +115,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "he says",
+        "gloss": "says",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -90,7 +163,7 @@
           "existing": "3nh",
           "word": 0
         },
-        "gloss": "now",
+        "gloss": "Now",
         "language": "he",
         "lemma": "עַתָּה",
         "morph": "HD",
@@ -104,9 +177,10 @@
       "analysis": {
         "entry": {
           "existing": "xwb",
+          "sense": "bring-back",
           "word": 0
         },
-        "gloss": "I will turn back",
+        "gloss": "I will restore",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HVhi1cs",
@@ -122,7 +196,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -136,9 +210,10 @@
       "analysis": {
         "entry": {
           "existing": "xbh",
+          "sense": "turn-captivity",
           "word": 2
         },
-        "gloss": "the captivity of",
+        "gloss": "the fortunes of",
         "language": "he",
         "lemma": "שְׁבִית",
         "morph": "HNcfsc",
@@ -168,6 +243,7 @@
       "analysis": {
         "entry": {
           "existing": "r7m",
+          "sense": "have-compassion",
           "word": 2
         },
         "gloss": "and I will have compassion on",
@@ -186,7 +262,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -234,7 +310,7 @@
           "existing": "qn2",
           "word": 1
         },
-        "gloss": "and I will be zealous",
+        "gloss": "and I will be jealous",
         "language": "he",
         "lemma": "קָנָא",
         "morph": "HC/Vpq1cs",
@@ -250,7 +326,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "for the name of",
+        "gloss": "for name",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HR/Ncmsc",
@@ -266,7 +342,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "holiness my",
+        "gloss": "my holy",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HNcmsc/Sp1cs",

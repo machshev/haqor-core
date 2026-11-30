@@ -1,6 +1,83 @@
 {
   "book": 14,
   "chapter": 35,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you will know",
+        "position": 0
+      },
+      {
+        "gloss": "that",
+        "position": 1
+      },
+      {
+        "gloss": "I am",
+        "position": 2
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 3
+      },
+      {
+        "gloss": "I have heard",
+        "position": 4
+      },
+      {
+        "gloss": "object",
+        "position": 5
+      },
+      {
+        "gloss": "all",
+        "position": 6
+      },
+      {
+        "gloss": "your blasphemies",
+        "position": 7
+      },
+      {
+        "gloss": "that",
+        "position": 8
+      },
+      {
+        "gloss": "you said",
+        "position": 9
+      },
+      {
+        "gloss": "against",
+        "position": 10
+      },
+      {
+        "gloss": "the mountains of",
+        "position": 11
+      },
+      {
+        "gloss": "Israel",
+        "position": 12
+      },
+      {
+        "gloss": "saying",
+        "position": 13
+      },
+      {
+        "gloss": "They are desolate",
+        "position": 14
+      },
+      {
+        "gloss": "to us",
+        "position": 15
+      },
+      {
+        "gloss": "they have been given",
+        "position": 16
+      },
+      {
+        "gloss": "for food",
+        "position": 17
+      }
+    ],
+    "translation": "[And you will know|0] [that|1] [I|2] {[am|2]} [Yahweh|3]. [I have heard|4] {([object|5])} [all|6] [your blasphemies|7] [that|8] [you said|9] [against|10] [the mountains of|11] [Israel|12], [saying|13], “[They are desolate|14]; [to us|15] [they have been given|16] [for food|17].”"
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "and you will know",
+        "gloss": "And you will know",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HC/Vqq2ms",
@@ -42,7 +119,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "I",
+        "gloss": "I am",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HPp1cs",
@@ -90,7 +167,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -122,7 +199,7 @@
           "existing": "n29",
           "word": 1
         },
-        "gloss": "insults your",
+        "gloss": "your blasphemies",
         "language": "he",
         "lemma": "נְאָצָה",
         "morph": "HNcfpc/Sp2ms",
@@ -138,7 +215,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -154,7 +231,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "you have said",
+        "gloss": "you said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp2ms",
@@ -170,7 +247,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "against",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -234,7 +311,7 @@
           "existing": "xmm",
           "word": 0
         },
-        "gloss": "they have been desolated",
+        "gloss": "They are desolate",
         "language": "he",
         "lemma": "שָׁמֵם",
         "morph": "HVqp3cp",
@@ -280,9 +357,10 @@
       "analysis": {
         "entry": {
           "existing": "2kl",
+          "sense": "devoured-food",
           "word": 3
         },
-        "gloss": "for devouring",
+        "gloss": "for food",
         "language": "he",
         "lemma": "אָכְלָה",
         "morph": "HR/Ncfsa",

@@ -1,6 +1,79 @@
 {
   "book": 14,
   "chapter": 34,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I will bring them out",
+        "position": 0
+      },
+      {
+        "gloss": "from",
+        "position": 1
+      },
+      {
+        "gloss": "the peoples",
+        "position": 2
+      },
+      {
+        "gloss": "and I will gather them",
+        "position": 3
+      },
+      {
+        "gloss": "from",
+        "position": 4
+      },
+      {
+        "gloss": "the lands",
+        "position": 5
+      },
+      {
+        "gloss": "and I will bring them",
+        "position": 6
+      },
+      {
+        "gloss": "to",
+        "position": 7
+      },
+      {
+        "gloss": "their land",
+        "position": 8
+      },
+      {
+        "gloss": "And I will shepherd them",
+        "position": 9
+      },
+      {
+        "gloss": "on",
+        "position": 10
+      },
+      {
+        "gloss": "the mountains of",
+        "position": 11
+      },
+      {
+        "gloss": "Israel",
+        "position": 12
+      },
+      {
+        "gloss": "by the streams",
+        "position": 13
+      },
+      {
+        "gloss": "and in all of",
+        "position": 14
+      },
+      {
+        "gloss": "the dwelling places of",
+        "position": 15
+      },
+      {
+        "gloss": "the land",
+        "position": 16
+      }
+    ],
+    "translation": "[And I will bring them out|0] [from|1] [the peoples|2], [and I will gather them|3] [from|4] [the lands|5], [and I will bring them|6] [to|7] [their land|8]. [And I will shepherd them|9] [on|10] [the mountains of|11] [Israel|12], [by the streams|13] [and in all of|14] [the dwelling places of|15] [the land|16]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "and I will bring out them",
+        "gloss": "And I will bring them out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HC/Vhq1cs/Sp3mp",
@@ -138,7 +211,7 @@
           "existing": "2dm",
           "word": 1
         },
-        "gloss": "own land their",
+        "gloss": "their land",
         "language": "he",
         "lemma": "אֲדָמָה",
         "morph": "HNcfsc/Sp3mp",
@@ -154,7 +227,7 @@
           "existing": "r3h",
           "word": 0
         },
-        "gloss": "and I will shepherd them",
+        "gloss": "And I will shepherd them",
         "language": "he",
         "lemma": "רָעָה",
         "morph": "HC/Vqq1cs/Sp3mp",
@@ -170,7 +243,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "on",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -218,7 +291,7 @@
           "existing": "2pq",
           "word": 0
         },
-        "gloss": "in the ravines",
+        "gloss": "by the streams",
         "language": "he",
         "lemma": "אָפִיק",
         "morph": "HRd/Ncmpa",
@@ -234,7 +307,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "and in all",
+        "gloss": "and in all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/R/Ncmsc",
@@ -248,9 +321,10 @@
       "analysis": {
         "entry": {
           "existing": "yxb",
+          "sense": "dwelling-place",
           "word": 1
         },
-        "gloss": "the habitable places of",
+        "gloss": "the dwelling places of",
         "language": "he",
         "lemma": "מוֹשָׁב",
         "morph": "HNcmpc",

@@ -1,6 +1,115 @@
 {
   "book": 14,
   "chapter": 34,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Thus",
+        "position": 0
+      },
+      {
+        "gloss": "says",
+        "position": 1
+      },
+      {
+        "gloss": "the Lord",
+        "position": 2
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 3
+      },
+      {
+        "gloss": "Behold me",
+        "position": 4
+      },
+      {
+        "gloss": "against",
+        "position": 5
+      },
+      {
+        "gloss": "the shepherds",
+        "position": 6
+      },
+      {
+        "gloss": "And I will seek",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "my flock",
+        "position": 9
+      },
+      {
+        "gloss": "from their hand",
+        "position": 10
+      },
+      {
+        "gloss": "and I will cause them to cease",
+        "position": 11
+      },
+      {
+        "gloss": "from shepherding",
+        "position": 12
+      },
+      {
+        "gloss": "the flock",
+        "position": 13
+      },
+      {
+        "gloss": "and no",
+        "position": 14
+      },
+      {
+        "gloss": "will shepherd",
+        "position": 15
+      },
+      {
+        "gloss": "longer",
+        "position": 16
+      },
+      {
+        "gloss": "the shepherds",
+        "position": 17
+      },
+      {
+        "gloss": "themselves",
+        "position": 18
+      },
+      {
+        "gloss": "And I will deliver",
+        "position": 19
+      },
+      {
+        "gloss": "my flock",
+        "position": 20
+      },
+      {
+        "gloss": "from their mouth",
+        "position": 21
+      },
+      {
+        "gloss": "and not",
+        "position": 22
+      },
+      {
+        "gloss": "they will be",
+        "position": 23
+      },
+      {
+        "gloss": "for them",
+        "position": 24
+      },
+      {
+        "gloss": "food",
+        "position": 25
+      }
+    ],
+    "translation": "[Thus|0] [says|1] [the Lord|2] [Yahweh|3]: [Behold me|4], [against|5] [the shepherds|6]! [And I will seek|7] {([object|8])} [my flock|9] [from their hand|10], [and I will cause them to cease|11] [from shepherding|12] [the flock|13], [and|14] [the shepherds|17] [will|15] [no|14] [longer|16] [shepherd|15] [themselves|18]. [And I will deliver|19] [my flock|20] [from their mouth|21], [and|22] [they will|23] [not|22] [be|23] [food|25] [for them|24]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +119,7 @@
           "existing": "kh",
           "word": 0
         },
-        "gloss": "thus",
+        "gloss": "Thus",
         "language": "he",
         "lemma": "כֹּה",
         "morph": "HD",
@@ -26,7 +135,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "he says",
+        "gloss": "says",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HVqp3ms",
@@ -74,7 +183,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "here I",
+        "gloss": "Behold me",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HTm/Sp1cs",
@@ -90,7 +199,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "am against",
+        "gloss": "against",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -120,9 +229,10 @@
       "analysis": {
         "entry": {
           "existing": "drx",
+          "sense": "require",
           "word": 0
         },
-        "gloss": "and I will seek",
+        "gloss": "And I will seek",
         "language": "he",
         "lemma": "דָּרַשׁ",
         "morph": "HC/Vqq1cs",
@@ -138,7 +248,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +264,7 @@
           "existing": "92n",
           "word": 0
         },
-        "gloss": "flock my",
+        "gloss": "my flock",
         "language": "he",
         "lemma": "צֹאן",
         "morph": "HNcbsc/Sp1cs",
@@ -170,7 +280,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "from hand their",
+        "gloss": "from their hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc/Sp3mp",
@@ -186,7 +296,7 @@
           "existing": "xbt",
           "word": 1
         },
-        "gloss": "and I will cause to cease them",
+        "gloss": "and I will cause them to cease",
         "language": "he",
         "lemma": "שָׁבַת",
         "morph": "HC/Vhq1cs/Sp3mp",
@@ -218,7 +328,7 @@
           "existing": "92n",
           "word": 0
         },
-        "gloss": "a flock",
+        "gloss": "the flock",
         "language": "he",
         "lemma": "צֹאן",
         "morph": "HNcbsa",
@@ -234,7 +344,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "and no",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -250,7 +360,7 @@
           "existing": "r3h",
           "word": 0
         },
-        "gloss": "they will shepherd",
+        "gloss": "will shepherd",
         "language": "he",
         "lemma": "רָעָה",
         "morph": "HVqi3mp",
@@ -266,7 +376,7 @@
           "existing": "3wd",
           "word": 0
         },
-        "gloss": "again",
+        "gloss": "longer",
         "language": "he",
         "lemma": "עוֹד",
         "morph": "HD",
@@ -298,7 +408,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← themselves",
+        "gloss": "themselves",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",
@@ -312,9 +422,10 @@
       "analysis": {
         "entry": {
           "existing": "n9l",
+          "sense": "rescue-from",
           "word": 0
         },
-        "gloss": "and I will deliver",
+        "gloss": "And I will deliver",
         "language": "he",
         "lemma": "נָצַל",
         "morph": "HC/Vhq1cs",
@@ -330,7 +441,7 @@
           "existing": "92n",
           "word": 0
         },
-        "gloss": "flock my",
+        "gloss": "my flock",
         "language": "he",
         "lemma": "צֹאן",
         "morph": "HNcbsc/Sp1cs",
@@ -346,7 +457,7 @@
           "existing": "ph",
           "word": 0
         },
-        "gloss": "from mouth their",
+        "gloss": "from their mouth",
         "language": "he",
         "lemma": "פֶּה",
         "morph": "HR/Ncmsc/Sp3mp",
@@ -378,7 +489,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "they will become",
+        "gloss": "they will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3fp",
@@ -408,6 +519,7 @@
       "analysis": {
         "entry": {
           "existing": "2kl",
+          "sense": "devoured-food",
           "word": 3
         },
         "gloss": "food",

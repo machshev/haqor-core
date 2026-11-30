@@ -1,6 +1,83 @@
 {
   "book": 14,
   "chapter": 46,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And not",
+        "position": 0
+      },
+      {
+        "gloss": "shall take",
+        "position": 1
+      },
+      {
+        "gloss": "the prince",
+        "position": 2
+      },
+      {
+        "gloss": "from the inheritance of",
+        "position": 3
+      },
+      {
+        "gloss": "the people",
+        "position": 4
+      },
+      {
+        "gloss": "dispossessing them",
+        "position": 5
+      },
+      {
+        "gloss": "of their property",
+        "position": 6
+      },
+      {
+        "gloss": "From his possession",
+        "position": 7
+      },
+      {
+        "gloss": "he shall cause to inherit",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "his sons",
+        "position": 10
+      },
+      {
+        "gloss": "so",
+        "position": 11
+      },
+      {
+        "gloss": "that",
+        "position": 12
+      },
+      {
+        "gloss": "not",
+        "position": 13
+      },
+      {
+        "gloss": "shall be scattered",
+        "position": 14
+      },
+      {
+        "gloss": "my people",
+        "position": 15
+      },
+      {
+        "gloss": "a man",
+        "position": 16
+      },
+      {
+        "gloss": "from his possession",
+        "position": 17
+      }
+    ],
+    "translation": "[And|0] [the prince|2] [shall|1] [not|0] [take|1] [from the inheritance of|3] [the people|4], [dispossessing them|5] [of their property|6]. [From his possession|7] [he shall cause|8] {([object|9])} [his sons|10] [to inherit|8], [so|11] [that|12] [my people|15] [shall|14] [not|13] [be scattered|14], [a man|16] [from his possession|17].”"
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "And not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -26,7 +103,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "he will take away",
+        "gloss": "shall take",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HVqi3ms",
@@ -58,7 +135,7 @@
           "existing": "n7l",
           "word": 0
         },
-        "gloss": "any of the inheritance of",
+        "gloss": "from the inheritance of",
         "language": "he",
         "lemma": "נַחֲלָה",
         "morph": "HR/Ncfsc",
@@ -90,7 +167,7 @@
           "existing": "ynh",
           "word": 0
         },
-        "gloss": "to oppress them",
+        "gloss": "dispossessing them",
         "language": "he",
         "lemma": "יָנָה",
         "morph": "HR/Vhc/Sp3mp",
@@ -106,7 +183,7 @@
           "existing": "27z",
           "word": 1
         },
-        "gloss": "from possession their",
+        "gloss": "of their property",
         "language": "he",
         "lemma": "אֲחֻזָּה",
         "morph": "HR/Ncfsc/Sp3mp",
@@ -122,7 +199,7 @@
           "existing": "27z",
           "word": 1
         },
-        "gloss": "some of own possession his",
+        "gloss": "From his possession",
         "language": "he",
         "lemma": "אֲחֻזָּה",
         "morph": "HR/Ncfsc/Sp3ms",
@@ -136,9 +213,10 @@
       "analysis": {
         "entry": {
           "existing": "n7l",
+          "sense": "bequeath-give-as-an",
           "word": 2
         },
-        "gloss": "he will cause to inherit",
+        "gloss": "he shall cause to inherit",
         "language": "he",
         "lemma": "נָחַל",
         "morph": "HVhi3ms",
@@ -154,7 +232,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -170,7 +248,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "sons his",
+        "gloss": "his sons",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc/Sp3ms",
@@ -186,7 +264,7 @@
           "existing": "3nh",
           "word": 2
         },
-        "gloss": "so that",
+        "gloss": "so",
         "language": "he",
         "lemma": "מַעַן",
         "morph": "HR",
@@ -232,9 +310,10 @@
       "analysis": {
         "entry": {
           "existing": "pw9",
+          "sense": "flock-scatters",
           "word": 0
         },
-        "gloss": "they will be scattered",
+        "gloss": "shall be scattered",
         "language": "he",
         "lemma": "פּוּץ",
         "morph": "HVqi3mp",
@@ -250,7 +329,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people my",
+        "gloss": "my people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsc/Sp1cs",
@@ -266,7 +345,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "anyone",
+        "gloss": "a man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -282,7 +361,7 @@
           "existing": "27z",
           "word": 1
         },
-        "gloss": "from possession his",
+        "gloss": "from his possession",
         "language": "he",
         "lemma": "אֲחֻזָּה",
         "morph": "HR/Ncfsc/Sp3ms",

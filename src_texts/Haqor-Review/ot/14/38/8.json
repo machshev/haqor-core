@@ -1,6 +1,115 @@
 {
   "book": 14,
   "chapter": 38,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "After days",
+        "position": 0
+      },
+      {
+        "gloss": "many",
+        "position": 1
+      },
+      {
+        "gloss": "you will be mustered",
+        "position": 2
+      },
+      {
+        "gloss": "In the end of",
+        "position": 3
+      },
+      {
+        "gloss": "the years",
+        "position": 4
+      },
+      {
+        "gloss": "you will come",
+        "position": 5
+      },
+      {
+        "gloss": "to",
+        "position": 6
+      },
+      {
+        "gloss": "a land",
+        "position": 7
+      },
+      {
+        "gloss": "brought back",
+        "position": 8
+      },
+      {
+        "gloss": "from the sword",
+        "position": 9
+      },
+      {
+        "gloss": "gathered",
+        "position": 10
+      },
+      {
+        "gloss": "from peoples",
+        "position": 11
+      },
+      {
+        "gloss": "many",
+        "position": 12
+      },
+      {
+        "gloss": "upon",
+        "position": 13
+      },
+      {
+        "gloss": "the mountains of",
+        "position": 14
+      },
+      {
+        "gloss": "Israel",
+        "position": 15
+      },
+      {
+        "gloss": "which",
+        "position": 16
+      },
+      {
+        "gloss": "had been",
+        "position": 17
+      },
+      {
+        "gloss": "for a ruin",
+        "position": 18
+      },
+      {
+        "gloss": "continually",
+        "position": 19
+      },
+      {
+        "gloss": "But it",
+        "position": 20
+      },
+      {
+        "gloss": "from the peoples",
+        "position": 21
+      },
+      {
+        "gloss": "it will have been brought out",
+        "position": 22
+      },
+      {
+        "gloss": "and they will be dwelling",
+        "position": 23
+      },
+      {
+        "gloss": "in security",
+        "position": 24
+      },
+      {
+        "gloss": "all of them",
+        "position": 25
+      }
+    ],
+    "translation": "[After|0] [many|1] [days|0] [you will be mustered|2]. [In the end of|3] [the years|4] [you will come|5] [to|6] [a land|7] [brought back|8] [from the sword|9], [gathered|10] [from|11] [many|12] [peoples|11], [upon|13] [the mountains of|14] [Israel|15], [which|16] [had been|17] [for a ruin|18] [continually|19]. [But it|20], [it will have been brought out|22] [from the peoples|21], [and they will be dwelling|23] [in security|24], [all of them|25]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +119,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "from days",
+        "gloss": "After days",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HR/Ncmpa",
@@ -40,6 +149,7 @@
       "analysis": {
         "entry": {
           "existing": "pqd",
+          "sense": "be-visited",
           "word": 0
         },
         "gloss": "you will be mustered",
@@ -58,7 +168,7 @@
           "existing": "27r",
           "word": 2
         },
-        "gloss": "at the end of",
+        "gloss": "In the end of",
         "language": "he",
         "lemma": "אַחֲרִית",
         "morph": "HR/Ncfsc",
@@ -90,7 +200,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "you will go",
+        "gloss": "you will come",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqi2ms",
@@ -106,7 +216,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "into",
+        "gloss": "to",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -136,9 +246,10 @@
       "analysis": {
         "entry": {
           "existing": "xwb",
+          "sense": "be-brought-back-of",
           "word": 0
         },
-        "gloss": "restored",
+        "gloss": "brought back",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HVosfsa",
@@ -170,7 +281,7 @@
           "existing": "qb9",
           "word": 0
         },
-        "gloss": "gathered together",
+        "gloss": "gathered",
         "language": "he",
         "lemma": "קָבַץ",
         "morph": "HVPsfsa",
@@ -218,7 +329,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "upon",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -282,7 +393,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "they had become",
+        "gloss": "had been",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3cp",
@@ -296,9 +407,10 @@
       "analysis": {
         "entry": {
           "existing": "7rb",
+          "sense": "chorbah-ruin",
           "word": 2
         },
-        "gloss": "a desolation",
+        "gloss": "for a ruin",
         "language": "he",
         "lemma": "חָרְבָּה",
         "morph": "HR/Ncfsa",
@@ -330,7 +442,7 @@
           "existing": "hw2",
           "word": 1
         },
-        "gloss": "and it",
+        "gloss": "But it",
         "language": "he",
         "lemma": "הִיא",
         "morph": "HC/Pp3fs",
@@ -346,7 +458,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "from peoples",
+        "gloss": "from the peoples",
         "language": "he",
         "lemma": "עַם",
         "morph": "HR/Ncmpa",
@@ -360,9 +472,10 @@
       "analysis": {
         "entry": {
           "existing": "y92",
+          "sense": "be-brought-out",
           "word": 0
         },
-        "gloss": "it had been brought out",
+        "gloss": "it will have been brought out",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HVHp3fs",
@@ -392,9 +505,10 @@
       "analysis": {
         "entry": {
           "existing": "b67",
+          "sense": "unsuspecting",
           "word": 1
         },
-        "gloss": "to security",
+        "gloss": "in security",
         "language": "he",
         "lemma": "בֶּטַח",
         "morph": "HR/Ncmsa",

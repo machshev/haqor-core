@@ -1,6 +1,83 @@
 {
   "book": 14,
   "chapter": 34,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "stray",
+        "position": 0
+      },
+      {
+        "gloss": "My flock",
+        "position": 1
+      },
+      {
+        "gloss": "on all of",
+        "position": 2
+      },
+      {
+        "gloss": "the mountains",
+        "position": 3
+      },
+      {
+        "gloss": "and on",
+        "position": 4
+      },
+      {
+        "gloss": "every",
+        "position": 5
+      },
+      {
+        "gloss": "hill",
+        "position": 6
+      },
+      {
+        "gloss": "high",
+        "position": 7
+      },
+      {
+        "gloss": "and over",
+        "position": 8
+      },
+      {
+        "gloss": "all of",
+        "position": 9
+      },
+      {
+        "gloss": "the face of",
+        "position": 10
+      },
+      {
+        "gloss": "the land",
+        "position": 11
+      },
+      {
+        "gloss": "were scattered",
+        "position": 12
+      },
+      {
+        "gloss": "my flock",
+        "position": 13
+      },
+      {
+        "gloss": "and there is no one",
+        "position": 14
+      },
+      {
+        "gloss": "seeking",
+        "position": 15
+      },
+      {
+        "gloss": "and there is no one",
+        "position": 16
+      },
+      {
+        "gloss": "searching",
+        "position": 17
+      }
+    ],
+    "translation": "[My flock|1] [stray|0] [on all of|2] [the mountains|3] [and on|4] [every|5] [high|7] [hill|6], [and over|8] [all of|9] [the face of|10] [the land|11] [my flock|13] [were scattered|12], [and there is no one|14] [seeking|15], [and there is no one|16] [searching|17]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "xgh",
           "word": 0
         },
-        "gloss": "they wander",
+        "gloss": "stray",
         "language": "he",
         "lemma": "שָׁגָה",
         "morph": "HVqi3mp",
@@ -26,7 +103,7 @@
           "existing": "92n",
           "word": 0
         },
-        "gloss": "flock my",
+        "gloss": "My flock",
         "language": "he",
         "lemma": "צֹאן",
         "morph": "HNcbsc/Sp1cs",
@@ -42,7 +119,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "on all",
+        "gloss": "on all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -154,7 +231,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -170,7 +247,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "the surface of",
+        "gloss": "the face of",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HNcbpc",
@@ -186,7 +263,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "the earth",
+        "gloss": "the land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HTd/Ncbsa",
@@ -200,9 +277,10 @@
       "analysis": {
         "entry": {
           "existing": "pw9",
+          "sense": "flock-scattered",
           "word": 0
         },
-        "gloss": "they have been scattered",
+        "gloss": "were scattered",
         "language": "he",
         "lemma": "פּוּץ",
         "morph": "HVNp3cp",
@@ -218,7 +296,7 @@
           "existing": "92n",
           "word": 0
         },
-        "gloss": "flock my",
+        "gloss": "my flock",
         "language": "he",
         "lemma": "צֹאן",
         "morph": "HNcbsc/Sp1cs",
@@ -234,7 +312,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "and there not",
+        "gloss": "and there is no one",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HC/Tn",
@@ -248,9 +326,10 @@
       "analysis": {
         "entry": {
           "existing": "drx",
+          "sense": "care-for",
           "word": 0
         },
-        "gloss": "is one who searches",
+        "gloss": "seeking",
         "language": "he",
         "lemma": "דָּרַשׁ",
         "morph": "HVqrmsa",
@@ -266,7 +345,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "and there not",
+        "gloss": "and there is no one",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HC/Tn",
@@ -282,7 +361,7 @@
           "existing": "bqx",
           "word": 0
         },
-        "gloss": "is one who seeks",
+        "gloss": "searching",
         "language": "he",
         "lemma": "בָּקַשׁ",
         "morph": "HVprmsa",

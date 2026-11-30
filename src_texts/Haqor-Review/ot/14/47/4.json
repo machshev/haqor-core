@@ -1,6 +1,55 @@
 {
   "book": 14,
   "chapter": 47,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he measured",
+        "position": 0
+      },
+      {
+        "gloss": "1,000",
+        "position": 1
+      },
+      {
+        "gloss": "and he made me pass over",
+        "position": 2
+      },
+      {
+        "gloss": "in the waters",
+        "position": 3
+      },
+      {
+        "gloss": "water",
+        "position": 4
+      },
+      {
+        "gloss": "up to my knees",
+        "position": 5
+      },
+      {
+        "gloss": "And he measured",
+        "position": 6
+      },
+      {
+        "gloss": "1,000",
+        "position": 7
+      },
+      {
+        "gloss": "and made me pass over",
+        "position": 8
+      },
+      {
+        "gloss": "water",
+        "position": 9
+      },
+      {
+        "gloss": "up to my waist",
+        "position": 10
+      }
+    ],
+    "translation": "[And he measured|0] [1,000|1], [and he made me pass over|2] [in the waters|3], [water|4] [up to my knees|5]. [And he measured|6] [1,000|7] [and made me pass over|8], [water|9] [up to my waist|10]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "mdd",
           "word": 1
         },
-        "gloss": "and he measured out",
+        "gloss": "And he measured",
         "language": "he",
         "lemma": "מָדַד",
         "morph": "HC/Vqw3ms",
@@ -26,7 +75,7 @@
           "existing": "2lp",
           "word": 0
         },
-        "gloss": "a thousand cubits",
+        "gloss": "1,000",
         "language": "he",
         "lemma": "אֶלֶף",
         "morph": "HAcbsa",
@@ -42,7 +91,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "and he made pass me",
+        "gloss": "and he made me pass over",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HC/Vhw3ms/Sp1cs",
@@ -74,7 +123,7 @@
           "existing": "mym",
           "word": 0
         },
-        "gloss": "waters",
+        "gloss": "water",
         "language": "he",
         "lemma": "מַיִם",
         "morph": "HNcmpa",
@@ -88,9 +137,10 @@
       "analysis": {
         "entry": {
           "existing": "brk",
+          "sense": "knee-joint",
           "word": 2
         },
-        "gloss": "knees",
+        "gloss": "up to my knees",
         "language": "he",
         "lemma": "בֶּרֶךְ",
         "morph": "HNcfda",
@@ -106,7 +156,7 @@
           "existing": "mdd",
           "word": 1
         },
-        "gloss": "and he measured out",
+        "gloss": "And he measured",
         "language": "he",
         "lemma": "מָדַד",
         "morph": "HC/Vqw3ms",
@@ -122,7 +172,7 @@
           "existing": "2lp",
           "word": 0
         },
-        "gloss": "a thousand cubits",
+        "gloss": "1,000",
         "language": "he",
         "lemma": "אֶלֶף",
         "morph": "HAcbsa",
@@ -138,7 +188,7 @@
           "existing": "3br",
           "word": 0
         },
-        "gloss": "and he made pass through me",
+        "gloss": "and made me pass over",
         "language": "he",
         "lemma": "עָבַר",
         "morph": "HC/Vhw3ms/Sp1cs",
@@ -154,7 +204,7 @@
           "existing": "mym",
           "word": 0
         },
-        "gloss": "waters of",
+        "gloss": "water",
         "language": "he",
         "lemma": "מַיִם",
         "morph": "HNcmpc",
@@ -170,7 +220,7 @@
           "existing": "mtn",
           "word": 0
         },
-        "gloss": "loins",
+        "gloss": "up to my waist",
         "language": "he",
         "lemma": "מַתְנַיִם",
         "morph": "HNcmda",

@@ -1,6 +1,47 @@
 {
   "book": 14,
   "chapter": 48,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And the rest of",
+        "position": 0
+      },
+      {
+        "gloss": "the tribes",
+        "position": 1
+      },
+      {
+        "gloss": "from the side",
+        "position": 2
+      },
+      {
+        "gloss": "eastward",
+        "position": 3
+      },
+      {
+        "gloss": "to",
+        "position": 4
+      },
+      {
+        "gloss": "the side",
+        "position": 5
+      },
+      {
+        "gloss": "western",
+        "position": 6
+      },
+      {
+        "gloss": "Benjamin",
+        "position": 7
+      },
+      {
+        "gloss": "one portion",
+        "position": 8
+      }
+    ],
+    "translation": "[And the rest of|0] [the tribes|1], [from the side|2] [eastward|3] [to|4] [the|5] [western|6] [side|5]: [Benjamin|7], [one|8] {[portion|8]}."
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -8,9 +49,10 @@
       "analysis": {
         "entry": {
           "existing": "ytr",
+          "sense": "remainder",
           "word": 1
         },
-        "gloss": "and the remainder of",
+        "gloss": "And the rest of",
         "language": "he",
         "lemma": "יֶתֶר",
         "morph": "HC/Ncmsc",
@@ -42,7 +84,7 @@
           "existing": "p2h",
           "word": 0
         },
-        "gloss": "from the side of",
+        "gloss": "from the side",
         "language": "he",
         "lemma": "פֵּאָה",
         "morph": "HR/Ncfsc",
@@ -58,7 +100,7 @@
           "existing": "qdm",
           "word": 1
         },
-        "gloss": "east -ward",
+        "gloss": "eastward",
         "language": "he",
         "lemma": "קָדִים",
         "morph": "HNcmsa/Sd",
@@ -90,7 +132,7 @@
           "existing": "p2h",
           "word": 0
         },
-        "gloss": "the side of",
+        "gloss": "the side",
         "language": "he",
         "lemma": "פֵּאָה",
         "morph": "HNcfsc",
@@ -106,7 +148,7 @@
           "existing": "ymm",
           "word": 0
         },
-        "gloss": "west -ward",
+        "gloss": "western",
         "language": "he",
         "lemma": "יָם",
         "morph": "HNcmsa/Sd",

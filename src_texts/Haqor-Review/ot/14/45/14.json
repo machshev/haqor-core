@@ -1,6 +1,71 @@
 {
   "book": 14,
   "chapter": 45,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And the statute of",
+        "position": 0
+      },
+      {
+        "gloss": "the oil",
+        "position": 1
+      },
+      {
+        "gloss": "the bath of",
+        "position": 2
+      },
+      {
+        "gloss": "the oil",
+        "position": 3
+      },
+      {
+        "gloss": "the tenth part of",
+        "position": 4
+      },
+      {
+        "gloss": "the bath",
+        "position": 5
+      },
+      {
+        "gloss": "from",
+        "position": 6
+      },
+      {
+        "gloss": "the cor",
+        "position": 7
+      },
+      {
+        "gloss": "ten",
+        "position": 8
+      },
+      {
+        "gloss": "baths",
+        "position": 9
+      },
+      {
+        "gloss": "that is a homer",
+        "position": 10
+      },
+      {
+        "gloss": "for",
+        "position": 11
+      },
+      {
+        "gloss": "ten",
+        "position": 12
+      },
+      {
+        "gloss": "baths",
+        "position": 13
+      },
+      {
+        "gloss": "are a homer",
+        "position": 14
+      }
+    ],
+    "translation": "[And the statute of|0] [the oil|1], [the bath of|2] [the oil|3]: [the tenth part of|4] [the bath|5] [from|6] [the cor|7]—[ten|8] [baths|9], {[that is|10]}, [a homer|10], [for|11] [ten|12] [baths|13] {[are|14]} [a homer|14]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "7qq",
           "word": 0
         },
-        "gloss": "and the prescribed portion of",
+        "gloss": "And the statute of",
         "language": "he",
         "lemma": "חֹק",
         "morph": "HC/Ncmsc",
@@ -42,7 +107,7 @@
           "existing": "bt",
           "word": 0
         },
-        "gloss": "the bath",
+        "gloss": "the bath of",
         "language": "he",
         "lemma": "בַּת",
         "morph": "HTd/Ncbsa",
@@ -72,9 +137,10 @@
       "analysis": {
         "entry": {
           "existing": "3cr",
+          "sense": "tenth-part",
           "word": 4
         },
-        "gloss": "will be the tenth part of",
+        "gloss": "the tenth part of",
         "language": "he",
         "lemma": "מַעֲשֵׂר",
         "morph": "HNcmsc",
@@ -138,7 +204,7 @@
           "existing": "3cr",
           "word": 2
         },
-        "gloss": "the ten",
+        "gloss": "ten",
         "language": "he",
         "lemma": "עֶשֶׂר",
         "morph": "HAcmsc",
@@ -154,7 +220,7 @@
           "existing": "bt",
           "word": 0
         },
-        "gloss": "the baths",
+        "gloss": "baths",
         "language": "he",
         "lemma": "בַּת",
         "morph": "HTd/Ncbpa",
@@ -170,7 +236,7 @@
           "existing": "7mr",
           "word": 2
         },
-        "gloss": "are a homer",
+        "gloss": "that is a homer",
         "language": "he",
         "lemma": "חֹמֶר",
         "morph": "HNcmsa",
@@ -218,7 +284,7 @@
           "existing": "bt",
           "word": 0
         },
-        "gloss": "the baths",
+        "gloss": "baths",
         "language": "he",
         "lemma": "בַּת",
         "morph": "HTd/Ncbpa",

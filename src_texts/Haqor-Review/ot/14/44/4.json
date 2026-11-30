@@ -1,6 +1,83 @@
 {
   "book": 14,
   "chapter": 44,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he brought me",
+        "position": 0
+      },
+      {
+        "gloss": "the way of",
+        "position": 1
+      },
+      {
+        "gloss": "the gate of",
+        "position": 2
+      },
+      {
+        "gloss": "the north",
+        "position": 3
+      },
+      {
+        "gloss": "to",
+        "position": 4
+      },
+      {
+        "gloss": "the face of",
+        "position": 5
+      },
+      {
+        "gloss": "the house",
+        "position": 6
+      },
+      {
+        "gloss": "And I saw",
+        "position": 7
+      },
+      {
+        "gloss": "and behold",
+        "position": 8
+      },
+      {
+        "gloss": "filled",
+        "position": 9
+      },
+      {
+        "gloss": "the glory of",
+        "position": 10
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 11
+      },
+      {
+        "gloss": "object",
+        "position": 12
+      },
+      {
+        "gloss": "the house of",
+        "position": 13
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 14
+      },
+      {
+        "gloss": "and I fell",
+        "position": 15
+      },
+      {
+        "gloss": "to",
+        "position": 16
+      },
+      {
+        "gloss": "my face",
+        "position": 17
+      }
+    ],
+    "translation": "[And he brought me|0] [the way of|1] [the gate of|2] [the north|3] [to|4] [the face of|5] [the house|6]. [And I saw|7], [and behold|8], [the glory of|10] [Yahweh|11] [filled|9] {([object|12])} [the house of|13] [Yahweh|14], [and I fell|15] [to|16] [my face|17]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he brought me",
+        "gloss": "And he brought me",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vhw3ms/Sp1cs",
@@ -122,7 +199,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "and I saw",
+        "gloss": "And I saw",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/Vqw1cs",
@@ -138,7 +215,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "and there!",
+        "gloss": "and behold",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HC/Tm",
@@ -152,9 +229,10 @@
       "analysis": {
         "entry": {
           "existing": "ml2",
+          "sense": "qal-fill",
           "word": 0
         },
-        "gloss": "it filled",
+        "gloss": "filled",
         "language": "he",
         "lemma": "מָלֵא",
         "morph": "HVqp3ms",
@@ -202,7 +280,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -282,7 +360,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "face my",
+        "gloss": "my face",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HNcbpc/Sp1cs",

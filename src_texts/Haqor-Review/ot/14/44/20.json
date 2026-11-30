@@ -1,6 +1,51 @@
 {
   "book": 14,
   "chapter": 44,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And their head",
+        "position": 0
+      },
+      {
+        "gloss": "not",
+        "position": 1
+      },
+      {
+        "gloss": "they shall shave",
+        "position": 2
+      },
+      {
+        "gloss": "and their locks",
+        "position": 3
+      },
+      {
+        "gloss": "not",
+        "position": 4
+      },
+      {
+        "gloss": "they shall let hang loose",
+        "position": 5
+      },
+      {
+        "gloss": "trimmed",
+        "position": 6
+      },
+      {
+        "gloss": "They shall keep",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "the hair of their heads",
+        "position": 9
+      }
+    ],
+    "translation": "[And|0] [they shall|2] [not|1] [shave|2] [their head|0], [and|3] [they shall|5] [not|4] [let|5] {[their|3]} [locks|3] [hang loose|5]. [They shall keep|7] {([object|8])} [the hair of their heads|9] [trimmed|6]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "and head their",
+        "gloss": "And their head",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HC/Ncmsc/Sp3mp",
@@ -42,7 +87,7 @@
           "existing": "gl7",
           "word": 0
         },
-        "gloss": "they will shave",
+        "gloss": "they shall shave",
         "language": "he",
         "lemma": "גָּלַח",
         "morph": "HVpi3mp",
@@ -58,7 +103,7 @@
           "existing": "pr3",
           "word": 1
         },
-        "gloss": "and hair",
+        "gloss": "and their locks",
         "language": "he",
         "lemma": "פֶּרַע",
         "morph": "HC/Ncmsa",
@@ -90,7 +135,7 @@
           "existing": "xl7",
           "word": 0
         },
-        "gloss": "they will let loose",
+        "gloss": "they shall let hang loose",
         "language": "he",
         "lemma": "שָׁלַח",
         "morph": "HVpi3mp",
@@ -104,9 +149,10 @@
       "analysis": {
         "entry": {
           "existing": "ksm",
+          "sense": "trim",
           "word": 0
         },
-        "gloss": "surely",
+        "gloss": "trimmed",
         "language": "he",
         "lemma": "כָּסַם",
         "morph": "HVqa",
@@ -120,9 +166,10 @@
       "analysis": {
         "entry": {
           "existing": "ksm",
+          "sense": "trim",
           "word": 0
         },
-        "gloss": "they will trim",
+        "gloss": "They shall keep",
         "language": "he",
         "lemma": "כָּסַם",
         "morph": "HVqi3mp",
@@ -138,7 +185,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -154,7 +201,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "heads their",
+        "gloss": "the hair of their heads",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HNcmpc/Sp3mp",

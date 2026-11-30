@@ -1,6 +1,103 @@
 {
   "book": 14,
   "chapter": 45,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "When you allot",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the land",
+        "position": 2
+      },
+      {
+        "gloss": "as an inheritance",
+        "position": 3
+      },
+      {
+        "gloss": "you shall offer up",
+        "position": 4
+      },
+      {
+        "gloss": "an offering",
+        "position": 5
+      },
+      {
+        "gloss": "to Yahweh",
+        "position": 6
+      },
+      {
+        "gloss": "a holy portion",
+        "position": 7
+      },
+      {
+        "gloss": "from",
+        "position": 8
+      },
+      {
+        "gloss": "the land",
+        "position": 9
+      },
+      {
+        "gloss": "a length of",
+        "position": 10
+      },
+      {
+        "gloss": "five",
+        "position": 11
+      },
+      {
+        "gloss": "twenty",
+        "position": 12
+      },
+      {
+        "gloss": "thousand",
+        "position": 13
+      },
+      {
+        "gloss": "in length",
+        "position": 14
+      },
+      {
+        "gloss": "and a width",
+        "position": 15
+      },
+      {
+        "gloss": "of ten",
+        "position": 16
+      },
+      {
+        "gloss": "thousand",
+        "position": 17
+      },
+      {
+        "gloss": "holy",
+        "position": 18
+      },
+      {
+        "gloss": "It is",
+        "position": 19
+      },
+      {
+        "gloss": "in all",
+        "position": 20
+      },
+      {
+        "gloss": "its border",
+        "position": 21
+      },
+      {
+        "gloss": "all around",
+        "position": 22
+      }
+    ],
+    "translation": "[When you allot|0] {([object|1])} [the land|2] [as an inheritance|3], [you shall offer up|4] [an offering|5] [to Yahweh|6], [a holy portion|7] [from|8] [the land|9]: [a length of|10] [twenty|12]-[five|11] [thousand|13] [in length|14], [and a width|15] [of ten|16] [thousand|17]. [It|19] {[is|19]} [holy|18] [in all|20] [its border|21] [all around|22]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -8,9 +105,10 @@
       "analysis": {
         "entry": {
           "existing": "npl",
+          "sense": "allot",
           "word": 0
         },
-        "gloss": "and when make fall you",
+        "gloss": "When you allot",
         "language": "he",
         "lemma": "נָפַל",
         "morph": "HC/R/Vhc/Sp2mp",
@@ -26,7 +124,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +156,7 @@
           "existing": "n7l",
           "word": 0
         },
-        "gloss": "an inheritance",
+        "gloss": "as an inheritance",
         "language": "he",
         "lemma": "נַחֲלָה",
         "morph": "HR/Ncfsa",
@@ -72,9 +170,10 @@
       "analysis": {
         "entry": {
           "existing": "rwm",
+          "sense": "contribute",
           "word": 0
         },
-        "gloss": "you will offer up",
+        "gloss": "you shall offer up",
         "language": "he",
         "lemma": "רוּם",
         "morph": "HVhi2mp",
@@ -88,9 +187,10 @@
       "analysis": {
         "entry": {
           "existing": "rwm",
+          "sense": "holy-contribution",
           "word": 1
         },
-        "gloss": "a contribution",
+        "gloss": "an offering",
         "language": "he",
         "lemma": "תְּרוּמָה",
         "morph": "HNcfsa",
@@ -170,7 +270,7 @@
           "existing": "2rk",
           "word": 0
         },
-        "gloss": "the length",
+        "gloss": "a length of",
         "language": "he",
         "lemma": "אֹרֶךְ",
         "morph": "HNcmsa",
@@ -186,7 +286,7 @@
           "existing": "7mx",
           "word": 0
         },
-        "gloss": "will be five",
+        "gloss": "five",
         "language": "he",
         "lemma": "חָמֵשׁ",
         "morph": "HAcmsa",
@@ -202,7 +302,7 @@
           "existing": "3cr",
           "word": 1
         },
-        "gloss": "and twenty",
+        "gloss": "twenty",
         "language": "he",
         "lemma": "עֶשְׂרִים",
         "morph": "HC/Acbpa",
@@ -218,7 +318,7 @@
           "existing": "2lp",
           "word": 0
         },
-        "gloss": "thousand cubits",
+        "gloss": "thousand",
         "language": "he",
         "lemma": "אֶלֶף",
         "morph": "HAcbsa",
@@ -234,7 +334,7 @@
           "existing": "2rk",
           "word": 0
         },
-        "gloss": "the length",
+        "gloss": "in length",
         "language": "he",
         "lemma": "אֹרֶךְ",
         "morph": "HNcmsa",
@@ -248,9 +348,10 @@
       "analysis": {
         "entry": {
           "existing": "r7b",
+          "sense": "width-measure",
           "word": 0
         },
-        "gloss": "and the breadth",
+        "gloss": "and a width",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HC/Ncmsa",
@@ -266,7 +367,7 @@
           "existing": "3cr",
           "word": 2
         },
-        "gloss": "will be ten",
+        "gloss": "of ten",
         "language": "he",
         "lemma": "עֶשֶׂר",
         "morph": "HAcmsa",
@@ -282,7 +383,7 @@
           "existing": "2lp",
           "word": 0
         },
-        "gloss": "thousand cubits",
+        "gloss": "thousand",
         "language": "he",
         "lemma": "אֶלֶף",
         "morph": "HAcbsa",
@@ -298,7 +399,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "will be a holy place",
+        "gloss": "holy",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HNcmsa",
@@ -314,7 +415,7 @@
           "existing": "hw2",
           "word": 0
         },
-        "gloss": "it",
+        "gloss": "It is",
         "language": "he",
         "lemma": "הוּא",
         "morph": "HPp3ms",
@@ -346,7 +447,7 @@
           "existing": "gbl",
           "word": 0
         },
-        "gloss": "territory its",
+        "gloss": "its border",
         "language": "he",
         "lemma": "גְּבוּל",
         "morph": "HNcmsc/Sp3fs",

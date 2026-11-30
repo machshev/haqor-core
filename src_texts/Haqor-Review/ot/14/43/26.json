@@ -1,6 +1,47 @@
 {
   "book": 14,
   "chapter": 43,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Seven",
+        "position": 0
+      },
+      {
+        "gloss": "days",
+        "position": 1
+      },
+      {
+        "gloss": "they shall make atonement for",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "the altar",
+        "position": 4
+      },
+      {
+        "gloss": "and they shall cleanse",
+        "position": 5
+      },
+      {
+        "gloss": "it",
+        "position": 6
+      },
+      {
+        "gloss": "and they shall complete",
+        "position": 7
+      },
+      {
+        "gloss": "its dedication",
+        "position": 8
+      }
+    ],
+    "translation": "[Seven|0] [days|1] [they shall make atonement for|2] {([object|3])} [the altar|4], [and they shall cleanse|5] [it|6], [and they shall complete|7] [its dedication|8]."
+  },
   "source": "ot",
   "verse": 26,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "xb3",
           "word": 0
         },
-        "gloss": "seven",
+        "gloss": "Seven",
         "language": "he",
         "lemma": "שֶׁבַע",
         "morph": "HAcmsc",
@@ -40,9 +81,10 @@
       "analysis": {
         "entry": {
           "existing": "kpr",
+          "sense": "cover-sin",
           "word": 0
         },
-        "gloss": "they will make atonement for",
+        "gloss": "they shall make atonement for",
         "language": "he",
         "lemma": "כִּפֶּר",
         "morph": "HVpi3mp",
@@ -58,7 +100,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -88,9 +130,10 @@
       "analysis": {
         "entry": {
           "existing": "6hr",
+          "sense": "cleanse",
           "word": 0
         },
-        "gloss": "and they will purify",
+        "gloss": "and they shall cleanse",
         "language": "he",
         "lemma": "טָהֵר",
         "morph": "HC/Vpq3cp",
@@ -106,7 +149,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← it",
+        "gloss": "it",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3ms",
@@ -120,9 +163,10 @@
       "analysis": {
         "entry": {
           "existing": "ml2",
+          "sense": "fill-hand",
           "word": 0
         },
-        "gloss": "and they will fill",
+        "gloss": "and they shall complete",
         "language": "he",
         "lemma": "מָלֵא",
         "morph": "HC/Vpq3cp",
@@ -138,7 +182,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "hands its",
+        "gloss": "its dedication",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsc/Sp3ms",

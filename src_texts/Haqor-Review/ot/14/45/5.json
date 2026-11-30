@@ -1,6 +1,71 @@
 {
   "book": 14,
   "chapter": 45,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And five",
+        "position": 0
+      },
+      {
+        "gloss": "twenty",
+        "position": 1
+      },
+      {
+        "gloss": "thousand",
+        "position": 2
+      },
+      {
+        "gloss": "in length",
+        "position": 3
+      },
+      {
+        "gloss": "and ten",
+        "position": 4
+      },
+      {
+        "gloss": "thousand",
+        "position": 5
+      },
+      {
+        "gloss": "in width",
+        "position": 6
+      },
+      {
+        "gloss": "shall be",
+        "position": 7
+      },
+      {
+        "gloss": "for the Levites",
+        "position": 8
+      },
+      {
+        "gloss": "the ones serving",
+        "position": 9
+      },
+      {
+        "gloss": "the house",
+        "position": 10
+      },
+      {
+        "gloss": "for them",
+        "position": 11
+      },
+      {
+        "gloss": "as a possession",
+        "position": 12
+      },
+      {
+        "gloss": "20",
+        "position": 13
+      },
+      {
+        "gloss": "chambers",
+        "position": 14
+      }
+    ],
+    "translation": "[And|0] [twenty|1]-[five|0] [thousand|2] [in length|3] [and ten|4] [thousand|5] [in width|6] [shall be|7] [for the Levites|8], [the ones serving|9] [the house|10], [for them|11] [as a possession|12]: [20|13] [chambers|14]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "7mx",
           "word": 0
         },
-        "gloss": "and five",
+        "gloss": "And five",
         "language": "he",
         "lemma": "חָמֵשׁ",
         "morph": "HC/Acmsa",
@@ -26,7 +91,7 @@
           "existing": "3cr",
           "word": 1
         },
-        "gloss": "and twenty",
+        "gloss": "twenty",
         "language": "he",
         "lemma": "עֶשְׂרִים",
         "morph": "HC/Acbpa",
@@ -42,7 +107,7 @@
           "existing": "2lp",
           "word": 0
         },
-        "gloss": "thousand cubits",
+        "gloss": "thousand",
         "language": "he",
         "lemma": "אֶלֶף",
         "morph": "HAcbsa",
@@ -58,7 +123,7 @@
           "existing": "2rk",
           "word": 0
         },
-        "gloss": "length",
+        "gloss": "in length",
         "language": "he",
         "lemma": "אֹרֶךְ",
         "morph": "HNcmsa",
@@ -90,7 +155,7 @@
           "existing": "2lp",
           "word": 0
         },
-        "gloss": "thousand cubits",
+        "gloss": "thousand",
         "language": "he",
         "lemma": "אֶלֶף",
         "morph": "HAcbpa",
@@ -106,7 +171,7 @@
           "existing": "r7b",
           "word": 0
         },
-        "gloss": "breadth",
+        "gloss": "in width",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HNcmsa",
@@ -122,7 +187,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it will belong",
+        "gloss": "shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqq3ms",
@@ -138,7 +203,7 @@
           "existing": "lwh",
           "word": 5
         },
-        "gloss": "to the Levites",
+        "gloss": "for the Levites",
         "language": "he",
         "lemma": "לֵוִי",
         "morph": "HRd/Ngmpa",
@@ -152,9 +217,10 @@
       "analysis": {
         "entry": {
           "existing": "xrt",
+          "sense": "levites-serve",
           "word": 0
         },
-        "gloss": "who serve",
+        "gloss": "the ones serving",
         "language": "he",
         "lemma": "שָׁרַת",
         "morph": "HVprmpc",
@@ -186,7 +252,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "of them",
+        "gloss": "for them",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3mp",
@@ -200,9 +266,10 @@
       "analysis": {
         "entry": {
           "existing": "27z",
+          "sense": "ezekiel-allotment",
           "word": 1
         },
-        "gloss": "to a possession",
+        "gloss": "as a possession",
         "language": "he",
         "lemma": "אֲחֻזָּה",
         "morph": "HR/Ncfsa",
@@ -218,7 +285,7 @@
           "existing": "3cr",
           "word": 1
         },
-        "gloss": "twenty",
+        "gloss": "20",
         "language": "he",
         "lemma": "עֶשְׂרִים",
         "morph": "HAcbpa",
@@ -234,7 +301,7 @@
           "existing": "lxk",
           "word": 0
         },
-        "gloss": "rooms",
+        "gloss": "chambers",
         "language": "he",
         "lemma": "לִשְׁכָּה",
         "morph": "HNcfpa",

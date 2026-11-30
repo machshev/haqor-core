@@ -1,6 +1,59 @@
 {
   "book": 14,
   "chapter": 46,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And the burnt offering",
+        "position": 0
+      },
+      {
+        "gloss": "that",
+        "position": 1
+      },
+      {
+        "gloss": "shall present",
+        "position": 2
+      },
+      {
+        "gloss": "the prince",
+        "position": 3
+      },
+      {
+        "gloss": "to Yahweh",
+        "position": 4
+      },
+      {
+        "gloss": "on the day of",
+        "position": 5
+      },
+      {
+        "gloss": "the Sabbath",
+        "position": 6
+      },
+      {
+        "gloss": "six",
+        "position": 7
+      },
+      {
+        "gloss": "lambs",
+        "position": 8
+      },
+      {
+        "gloss": "perfect",
+        "position": 9
+      },
+      {
+        "gloss": "and a ram",
+        "position": 10
+      },
+      {
+        "gloss": "perfect",
+        "position": 11
+      }
+    ],
+    "translation": "[And the burnt offering|0] [that|1] [the prince|3] [shall present|2] [to Yahweh|4] [on the day of|5] [the Sabbath|6]: [six|7] [lambs|8], [perfect|9], [and a ram|10], [perfect|11]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "3lh",
           "word": 2
         },
-        "gloss": "and the burnt offering",
+        "gloss": "And the burnt offering",
         "language": "he",
         "lemma": "עֹלָה",
         "morph": "HC/Td/Ncfsa",
@@ -26,7 +79,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -42,7 +95,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "he will bring near",
+        "gloss": "shall present",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HVhi3ms",
@@ -106,7 +159,7 @@
           "existing": "xbt",
           "word": 0
         },
-        "gloss": "the sabbath",
+        "gloss": "the Sabbath",
         "language": "he",
         "lemma": "שַׁבָּת",
         "morph": "HTd/Ncbsa",
@@ -120,9 +173,10 @@
       "analysis": {
         "entry": {
           "existing": "xx",
+          "sense": "six",
           "word": 0
         },
-        "gloss": "will be six",
+        "gloss": "six",
         "language": "he",
         "lemma": "שֵׁשׁ",
         "morph": "HAcmsa",
@@ -136,6 +190,7 @@
       "analysis": {
         "entry": {
           "existing": "kbc",
+          "sense": "kevesh-offering",
           "word": 0
         },
         "gloss": "lambs",
@@ -154,7 +209,7 @@
           "existing": "tmm",
           "word": 0
         },
-        "gloss": "unblemished",
+        "gloss": "perfect",
         "language": "he",
         "lemma": "תָּמִים",
         "morph": "HAampa",
@@ -186,7 +241,7 @@
           "existing": "tmm",
           "word": 0
         },
-        "gloss": "unblemished",
+        "gloss": "perfect",
         "language": "he",
         "lemma": "תָּמִים",
         "morph": "HAamsa",

@@ -1,6 +1,55 @@
 {
   "book": 14,
   "chapter": 40,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And its porches",
+        "position": 0
+      },
+      {
+        "gloss": "were to the courtyard",
+        "position": 1
+      },
+      {
+        "gloss": "outer",
+        "position": 2
+      },
+      {
+        "gloss": "and palm trees were",
+        "position": 3
+      },
+      {
+        "gloss": "to",
+        "position": 4
+      },
+      {
+        "gloss": "its jambs",
+        "position": 5
+      },
+      {
+        "gloss": "on one side",
+        "position": 6
+      },
+      {
+        "gloss": "and on the other",
+        "position": 7
+      },
+      {
+        "gloss": "and eight",
+        "position": 8
+      },
+      {
+        "gloss": "steps",
+        "position": 9
+      },
+      {
+        "gloss": "were its ascent",
+        "position": 10
+      }
+    ],
+    "translation": "[And its porches|0] {[were|1]} [to the|1] [outer|2] [courtyard|1], [and palm trees|3] {[were|3]} [to|4] [its jambs|5] [on one side|6] [and on the other|7], [and eight|8] [steps|9] {[were|10]} [its ascent|10]."
+  },
   "source": "ot",
   "verse": 34,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "2wl",
           "word": 8
         },
-        "gloss": "and porches its",
+        "gloss": "And its porches",
         "language": "he",
         "lemma": "אֵילָם",
         "morph": "HC/Ncmpc/Sp3ms",
@@ -56,9 +105,10 @@
       "analysis": {
         "entry": {
           "existing": "tmr",
+          "sense": "palm-figure",
           "word": 1
         },
-        "gloss": "and palm trees",
+        "gloss": "and palm trees were",
         "language": "he",
         "lemma": "תִּמֹרָה",
         "morph": "HC/Ncfpa",
@@ -74,7 +124,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "were to",
+        "gloss": "to",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -90,7 +140,7 @@
           "existing": "2wl",
           "word": 0
         },
-        "gloss": "pillars its",
+        "gloss": "its jambs",
         "language": "he",
         "lemma": "אַיִל",
         "morph": "HNcmpc/Sp3ms",
@@ -106,7 +156,7 @@
           "existing": "ph",
           "word": 5
         },
-        "gloss": "from here",
+        "gloss": "on one side",
         "language": "he",
         "lemma": "פֹּה",
         "morph": "HR/D",
@@ -122,7 +172,7 @@
           "existing": "ph",
           "word": 5
         },
-        "gloss": "and from here",
+        "gloss": "and on the other",
         "language": "he",
         "lemma": "פֹּה",
         "morph": "HC/R/D",
@@ -138,7 +188,7 @@
           "existing": "xmn",
           "word": 7
         },
-        "gloss": "and was eight",
+        "gloss": "and eight",
         "language": "he",
         "lemma": "שְׁמֹנֶה",
         "morph": "HC/Acfsa",
@@ -170,7 +220,7 @@
           "existing": "3lh",
           "word": 7
         },
-        "gloss": "ascents its",
+        "gloss": "were its ascent",
         "language": "he",
         "lemma": "מַעֲלֶה",
         "morph": "HNcmpc/Sp3ms",

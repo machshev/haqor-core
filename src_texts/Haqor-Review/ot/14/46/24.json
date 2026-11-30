@@ -1,6 +1,63 @@
 {
   "book": 14,
   "chapter": 46,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he said",
+        "position": 0
+      },
+      {
+        "gloss": "to me",
+        "position": 1
+      },
+      {
+        "gloss": "These are",
+        "position": 2
+      },
+      {
+        "gloss": "the places",
+        "position": 3
+      },
+      {
+        "gloss": "for cooking",
+        "position": 4
+      },
+      {
+        "gloss": "that",
+        "position": 5
+      },
+      {
+        "gloss": "shall boil",
+        "position": 6
+      },
+      {
+        "gloss": "It is there",
+        "position": 7
+      },
+      {
+        "gloss": "the ministers of",
+        "position": 8
+      },
+      {
+        "gloss": "the temple",
+        "position": 9
+      },
+      {
+        "gloss": "object",
+        "position": 10
+      },
+      {
+        "gloss": "the sacrifices of",
+        "position": 11
+      },
+      {
+        "gloss": "the people",
+        "position": 12
+      }
+    ],
+    "translation": "[And he said|0] [to me|1], “[These are|2] [the places|3] [for cooking|4]. [It is there|7] [that|5] [the ministers of|8] [the temple|9] [shall boil|6] {([object|10])} [the sacrifices of|11] [the people|12].”"
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -42,7 +99,7 @@
           "existing": "2lh",
           "word": 2
         },
-        "gloss": "these",
+        "gloss": "These are",
         "language": "he",
         "lemma": "אֵלֶּה",
         "morph": "HPdxcp",
@@ -58,7 +115,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "are the house of",
+        "gloss": "the places",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc",
@@ -74,7 +131,7 @@
           "existing": "bxl",
           "word": 0
         },
-        "gloss": "those who boil",
+        "gloss": "for cooking",
         "language": "he",
         "lemma": "בָּשַׁל",
         "morph": "HTd/Vprmpa",
@@ -90,7 +147,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "where",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -106,7 +163,7 @@
           "existing": "bxl",
           "word": 0
         },
-        "gloss": "they will boil",
+        "gloss": "shall boil",
         "language": "he",
         "lemma": "בָּשַׁל",
         "morph": "HVpi3mp",
@@ -122,7 +179,7 @@
           "existing": "xm",
           "word": 1
         },
-        "gloss": "there",
+        "gloss": "It is there",
         "language": "he",
         "lemma": "שָׁם",
         "morph": "HD",
@@ -136,9 +193,10 @@
       "analysis": {
         "entry": {
           "existing": "xrt",
+          "sense": "levites-serve",
           "word": 0
         },
-        "gloss": "those who serve",
+        "gloss": "the ministers of",
         "language": "he",
         "lemma": "שָׁרַת",
         "morph": "HVprmpc",
@@ -154,7 +212,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "the house",
+        "gloss": "the temple",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HTd/Ncmsa",
@@ -170,7 +228,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -184,9 +242,10 @@
       "analysis": {
         "entry": {
           "existing": "zb7",
+          "sense": "slain-offering",
           "word": 1
         },
-        "gloss": "the sacrifice of",
+        "gloss": "the sacrifices of",
         "language": "he",
         "lemma": "זֶבַח",
         "morph": "HNcmsc",

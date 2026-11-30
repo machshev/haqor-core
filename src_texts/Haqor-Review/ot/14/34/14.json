@@ -1,6 +1,87 @@
 {
   "book": 14,
   "chapter": 34,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In a pasture",
+        "position": 0
+      },
+      {
+        "gloss": "good",
+        "position": 1
+      },
+      {
+        "gloss": "I will shepherd",
+        "position": 2
+      },
+      {
+        "gloss": "them",
+        "position": 3
+      },
+      {
+        "gloss": "and on the mountains of",
+        "position": 4
+      },
+      {
+        "gloss": "the height of",
+        "position": 5
+      },
+      {
+        "gloss": "Israel",
+        "position": 6
+      },
+      {
+        "gloss": "will be",
+        "position": 7
+      },
+      {
+        "gloss": "their habitation",
+        "position": 8
+      },
+      {
+        "gloss": "There",
+        "position": 9
+      },
+      {
+        "gloss": "they will lie down",
+        "position": 10
+      },
+      {
+        "gloss": "in a habitation",
+        "position": 11
+      },
+      {
+        "gloss": "good",
+        "position": 12
+      },
+      {
+        "gloss": "and a pasture",
+        "position": 13
+      },
+      {
+        "gloss": "fat",
+        "position": 14
+      },
+      {
+        "gloss": "they will graze",
+        "position": 15
+      },
+      {
+        "gloss": "among",
+        "position": 16
+      },
+      {
+        "gloss": "the mountains of",
+        "position": 17
+      },
+      {
+        "gloss": "Israel",
+        "position": 18
+      }
+    ],
+    "translation": "[In a|0] [good|1] [pasture|0] [I will shepherd|2] [them|3], [and on the mountains of|4] [the height of|5] [Israel|6] [their habitation|8] [will be|7]. [There|9] [they will lie down|10] [in a|11] [good|12] [habitation|11], [and a|13] [fat|14] [pasture|13] [they will graze|15] [among|16] [the mountains of|17] [Israel|18]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -8,9 +89,10 @@
       "analysis": {
         "entry": {
           "existing": "r3h",
+          "sense": "pasture-grazing-ground",
           "word": 2
         },
-        "gloss": "in pasture",
+        "gloss": "In a pasture",
         "language": "he",
         "lemma": "מִרְעֶה",
         "morph": "HR/Ncmsa",
@@ -58,7 +140,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← them",
+        "gloss": "them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",
@@ -88,6 +170,7 @@
       "analysis": {
         "entry": {
           "existing": "rwm",
+          "sense": "height-place",
           "word": 2
         },
         "gloss": "the height of",
@@ -122,7 +205,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will be",
+        "gloss": "will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -138,7 +221,7 @@
           "existing": "nwh",
           "word": 0
         },
-        "gloss": "pastureland their",
+        "gloss": "their habitation",
         "language": "he",
         "lemma": "נָוֶה",
         "morph": "HNcbsc/Sp3mp",
@@ -154,7 +237,7 @@
           "existing": "xm",
           "word": 1
         },
-        "gloss": "there",
+        "gloss": "There",
         "language": "he",
         "lemma": "שָׁם",
         "morph": "HD",
@@ -168,6 +251,7 @@
       "analysis": {
         "entry": {
           "existing": "rb9",
+          "sense": "lie-or-crouch",
           "word": 0
         },
         "gloss": "they will lie down",
@@ -186,7 +270,7 @@
           "existing": "nwh",
           "word": 0
         },
-        "gloss": "in pastureland",
+        "gloss": "in a habitation",
         "language": "he",
         "lemma": "נָוֶה",
         "morph": "HR/Ncbsa",
@@ -216,9 +300,10 @@
       "analysis": {
         "entry": {
           "existing": "r3h",
+          "sense": "pasture-grazing-ground",
           "word": 2
         },
-        "gloss": "and pasture",
+        "gloss": "and a pasture",
         "language": "he",
         "lemma": "מִרְעֶה",
         "morph": "HC/Ncmsa",
@@ -232,9 +317,10 @@
       "analysis": {
         "entry": {
           "existing": "xmn",
+          "sense": "fat-rich",
           "word": 1
         },
-        "gloss": "rich",
+        "gloss": "fat",
         "language": "he",
         "lemma": "שָׁמֵן",
         "morph": "HAamsa",
@@ -266,7 +352,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "among",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",

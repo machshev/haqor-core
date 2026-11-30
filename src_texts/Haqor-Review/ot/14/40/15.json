@@ -1,6 +1,55 @@
 {
   "book": 14,
   "chapter": 40,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And",
+        "position": 0
+      },
+      {
+        "gloss": "on the face of",
+        "position": 1
+      },
+      {
+        "gloss": "the gate of",
+        "position": 2
+      },
+      {
+        "gloss": "the entrance",
+        "position": 3
+      },
+      {
+        "gloss": "on",
+        "position": 4
+      },
+      {
+        "gloss": "to the face of",
+        "position": 5
+      },
+      {
+        "gloss": "the porch of",
+        "position": 6
+      },
+      {
+        "gloss": "the gate",
+        "position": 7
+      },
+      {
+        "gloss": "inner",
+        "position": 8
+      },
+      {
+        "gloss": "50",
+        "position": 9
+      },
+      {
+        "gloss": "cubits",
+        "position": 10
+      }
+    ],
+    "translation": "[And|0] [on the face of|1] [the gate of|2] [the entrance|3] [on|4] [to the face of|5] [the porch of|6] [the|7] [inner|8] [gate|7], [50|9] [cubits|10]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "and on",
+        "gloss": "And",
         "language": "he",
         "lemma": "עַל",
         "morph": "HC/R",
@@ -24,9 +73,10 @@
       "analysis": {
         "entry": {
           "existing": "pnh",
+          "sense": "panim-front",
           "word": 0
         },
-        "gloss": "the face of",
+        "gloss": "on the face of",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HNcbpc",
@@ -42,7 +92,7 @@
           "existing": "x3r",
           "word": 0
         },
-        "gloss": "the gate",
+        "gloss": "the gate of",
         "language": "he",
         "lemma": "שַׁעַר",
         "morph": "HTd/Ncmsa",
@@ -56,6 +106,7 @@
       "analysis": {
         "entry": {
           "existing": "2th",
+          "sense": "entrance",
           "word": 2
         },
         "gloss": "the entrance",
@@ -90,7 +141,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "before",
+        "gloss": "to the face of",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc",
@@ -154,7 +205,7 @@
           "existing": "7mx",
           "word": 1
         },
-        "gloss": "fifty",
+        "gloss": "50",
         "language": "he",
         "lemma": "חֲמִשִּׁים",
         "morph": "HAcbpa",

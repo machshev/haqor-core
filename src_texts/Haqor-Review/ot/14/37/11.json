@@ -1,6 +1,83 @@
 {
   "book": 14,
   "chapter": 37,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he said",
+        "position": 0
+      },
+      {
+        "gloss": "to me",
+        "position": 1
+      },
+      {
+        "gloss": "Son of",
+        "position": 2
+      },
+      {
+        "gloss": "man",
+        "position": 3
+      },
+      {
+        "gloss": "bones",
+        "position": 4
+      },
+      {
+        "gloss": "these",
+        "position": 5
+      },
+      {
+        "gloss": "all",
+        "position": 6
+      },
+      {
+        "gloss": "the house of",
+        "position": 7
+      },
+      {
+        "gloss": "Israel",
+        "position": 8
+      },
+      {
+        "gloss": "they are",
+        "position": 9
+      },
+      {
+        "gloss": "Behold",
+        "position": 10
+      },
+      {
+        "gloss": "they are saying",
+        "position": 11
+      },
+      {
+        "gloss": "have dried up",
+        "position": 12
+      },
+      {
+        "gloss": "Our bones",
+        "position": 13
+      },
+      {
+        "gloss": "and has perished",
+        "position": 14
+      },
+      {
+        "gloss": "our hope",
+        "position": 15
+      },
+      {
+        "gloss": "We are cut off",
+        "position": 16
+      },
+      {
+        "gloss": "to ourselves",
+        "position": 17
+      }
+    ],
+    "translation": "[And he said|0] [to me|1], “[Son of|2] [man|3], [these|5] [bones|4], [they|9] {[are|9]} [all|6] [the house of|7] [Israel|8]. [Behold|10], [they are saying|11], ‘[Our bones|13] [have dried up|12], [and|14] [our hope|15] [has perished|14]. [We are cut off|16] [to ourselves|17].’"
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -42,7 +119,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "O son of",
+        "gloss": "Son of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -58,7 +135,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "humankind",
+        "gloss": "man",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HNcmsa",
@@ -74,7 +151,7 @@
           "existing": "39m",
           "word": 0
         },
-        "gloss": "the bones",
+        "gloss": "bones",
         "language": "he",
         "lemma": "עֶצֶם",
         "morph": "HTd/Ncfpa",
@@ -106,7 +183,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "are all",
+        "gloss": "all",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -120,6 +197,7 @@
       "analysis": {
         "entry": {
           "existing": "byt",
+          "sense": "fathers-house",
           "word": 0
         },
         "gloss": "the house of",
@@ -154,7 +232,7 @@
           "existing": "hw2",
           "word": 2
         },
-        "gloss": "they",
+        "gloss": "they are",
         "language": "he",
         "lemma": "הֵם",
         "morph": "HPp3mp",
@@ -170,7 +248,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "there!",
+        "gloss": "Behold",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HTm",
@@ -202,7 +280,7 @@
           "existing": "ybx",
           "word": 0
         },
-        "gloss": "they have dried up",
+        "gloss": "have dried up",
         "language": "he",
         "lemma": "יָבֵשׁ",
         "morph": "HVqp3cp",
@@ -218,7 +296,7 @@
           "existing": "39m",
           "word": 0
         },
-        "gloss": "bones our",
+        "gloss": "Our bones",
         "language": "he",
         "lemma": "עֶצֶם",
         "morph": "HNcfpc/Sp1cp",
@@ -232,9 +310,10 @@
       "analysis": {
         "entry": {
           "existing": "2bd",
+          "sense": "perish-things",
           "word": 0
         },
-        "gloss": "and it has been lost",
+        "gloss": "and has perished",
         "language": "he",
         "lemma": "אָבַד",
         "morph": "HC/Vqp3fs",
@@ -250,7 +329,7 @@
           "existing": "qwh",
           "word": 2
         },
-        "gloss": "hope our",
+        "gloss": "our hope",
         "language": "he",
         "lemma": "תִּקְוָה",
         "morph": "HNcfsc/Sp1cp",
@@ -266,7 +345,7 @@
           "existing": "gzr",
           "word": 4
         },
-        "gloss": "we have been cut off",
+        "gloss": "We are cut off",
         "language": "he",
         "lemma": "גָּזַר",
         "morph": "HVNp1cp",
@@ -282,7 +361,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "ourselves",
+        "gloss": "to ourselves",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp1cp",

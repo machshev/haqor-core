@@ -1,6 +1,51 @@
 {
   "book": 14,
   "chapter": 40,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And the gate",
+        "position": 0
+      },
+      {
+        "gloss": "whose",
+        "position": 1
+      },
+      {
+        "gloss": "face",
+        "position": 2
+      },
+      {
+        "gloss": "was the way of",
+        "position": 3
+      },
+      {
+        "gloss": "the north",
+        "position": 4
+      },
+      {
+        "gloss": "to the courtyard",
+        "position": 5
+      },
+      {
+        "gloss": "outer",
+        "position": 6
+      },
+      {
+        "gloss": "he measured",
+        "position": 7
+      },
+      {
+        "gloss": "its length",
+        "position": 8
+      },
+      {
+        "gloss": "and its width",
+        "position": 9
+      }
+    ],
+    "translation": "[And the gate|0] [whose|1] [face|2] {[was|3]} [the way of|3] [the north|4], [to the|5] [outer|6] [courtyard|5], [he measured|7] [its length|8] [and its width|9]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "x3r",
           "word": 0
         },
-        "gloss": "and the gate",
+        "gloss": "And the gate",
         "language": "he",
         "lemma": "שַׁעַר",
         "morph": "HC/Td/Ncmsa",
@@ -26,7 +71,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "whose",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -42,7 +87,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "face its",
+        "gloss": "face",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HNcbpc/Sp3ms",
@@ -58,7 +103,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "was the direction of",
+        "gloss": "was the way of",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HNcbsc",
@@ -90,7 +135,7 @@
           "existing": "79r",
           "word": 0
         },
-        "gloss": "of the courtyard",
+        "gloss": "to the courtyard",
         "language": "he",
         "lemma": "חָצֵר",
         "morph": "HRd/Ncbsa",
@@ -104,6 +149,7 @@
       "analysis": {
         "entry": {
           "existing": "7w9",
+          "sense": "outer",
           "word": 1
         },
         "gloss": "outer",
@@ -138,7 +184,7 @@
           "existing": "2rk",
           "word": 0
         },
-        "gloss": "length its",
+        "gloss": "its length",
         "language": "he",
         "lemma": "אֹרֶךְ",
         "morph": "HNcmsc/Sp3ms",
@@ -154,7 +200,7 @@
           "existing": "r7b",
           "word": 0
         },
-        "gloss": "and breadth its",
+        "gloss": "and its width",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HC/Ncmsc/Sp3ms",

@@ -1,6 +1,75 @@
 {
   "book": 14,
   "chapter": 37,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I will cut",
+        "position": 0
+      },
+      {
+        "gloss": "for them",
+        "position": 1
+      },
+      {
+        "gloss": "a covenant of",
+        "position": 2
+      },
+      {
+        "gloss": "peace",
+        "position": 3
+      },
+      {
+        "gloss": "an covenant",
+        "position": 4
+      },
+      {
+        "gloss": "everlasting",
+        "position": 5
+      },
+      {
+        "gloss": "it will be",
+        "position": 6
+      },
+      {
+        "gloss": "with them",
+        "position": 7
+      },
+      {
+        "gloss": "And I will place them",
+        "position": 8
+      },
+      {
+        "gloss": "and I will multiply",
+        "position": 9
+      },
+      {
+        "gloss": "them",
+        "position": 10
+      },
+      {
+        "gloss": "and I will put",
+        "position": 11
+      },
+      {
+        "gloss": "object",
+        "position": 12
+      },
+      {
+        "gloss": "my sanctuary",
+        "position": 13
+      },
+      {
+        "gloss": "in their midst",
+        "position": 14
+      },
+      {
+        "gloss": "forever",
+        "position": 15
+      }
+    ],
+    "translation": "[And I will cut|0] [for them|1] [a covenant of|2] [peace|3]; [it will be|6] [an|4] [everlasting|5] [covenant|4] [with them|7]. [And I will place them|8] [and I will multiply|9] [them|10], [and I will put|11] {([object|12])} [my sanctuary|13] [in their midst|14] [forever|15]."
+  },
   "source": "ot",
   "verse": 26,
   "words": [
@@ -8,9 +77,10 @@
       "analysis": {
         "entry": {
           "existing": "krt",
+          "sense": "cut-covenant",
           "word": 0
         },
-        "gloss": "and I will make",
+        "gloss": "And I will cut",
         "language": "he",
         "lemma": "כָּרַת",
         "morph": "HC/Vqq1cs",
@@ -26,7 +96,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to them",
+        "gloss": "for them",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3mp",
@@ -56,6 +126,7 @@
       "analysis": {
         "entry": {
           "existing": "xlm",
+          "sense": "peace-with-god",
           "word": 0
         },
         "gloss": "peace",
@@ -74,7 +145,7 @@
           "existing": "brh",
           "word": 0
         },
-        "gloss": "a covenant of",
+        "gloss": "an covenant",
         "language": "he",
         "lemma": "בְּרִית",
         "morph": "HNcfsc",
@@ -90,7 +161,7 @@
           "existing": "3lm",
           "word": 0
         },
-        "gloss": "perpetuity",
+        "gloss": "everlasting",
         "language": "he",
         "lemma": "עוֹלָם",
         "morph": "HNcmsa",
@@ -138,7 +209,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and I will give them",
+        "gloss": "And I will place them",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqq1cs/Sp3mp",
@@ -152,9 +223,10 @@
       "analysis": {
         "entry": {
           "existing": "rbh",
+          "sense": "make-many",
           "word": 0
         },
-        "gloss": "and I will increase",
+        "gloss": "and I will multiply",
         "language": "he",
         "lemma": "רָבָה",
         "morph": "HC/Vhq1cs",
@@ -170,7 +242,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← them",
+        "gloss": "them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",
@@ -202,7 +274,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -216,9 +288,10 @@
       "analysis": {
         "entry": {
           "existing": "qdx",
+          "sense": "yahweh-s-sanctuary",
           "word": 3
         },
-        "gloss": "sanctuary my",
+        "gloss": "my sanctuary",
         "language": "he",
         "lemma": "מִקְדָּשׁ",
         "morph": "HNcmsc/Sp1cs",
@@ -234,7 +307,7 @@
           "existing": "twk",
           "word": 0
         },
-        "gloss": "in midst of them",
+        "gloss": "in their midst",
         "language": "he",
         "lemma": "תָּוֶךְ",
         "morph": "HR/Ncmsc/Sp3mp",
@@ -250,7 +323,7 @@
           "existing": "3lm",
           "word": 0
         },
-        "gloss": "for ever",
+        "gloss": "forever",
         "language": "he",
         "lemma": "עוֹלָם",
         "morph": "HR/Ncmsa",

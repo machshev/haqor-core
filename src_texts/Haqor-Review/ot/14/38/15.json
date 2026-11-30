@@ -1,6 +1,71 @@
 {
   "book": 14,
   "chapter": 38,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you will come",
+        "position": 0
+      },
+      {
+        "gloss": "from your place",
+        "position": 1
+      },
+      {
+        "gloss": "from the recesses of",
+        "position": 2
+      },
+      {
+        "gloss": "the north",
+        "position": 3
+      },
+      {
+        "gloss": "you",
+        "position": 4
+      },
+      {
+        "gloss": "and peoples",
+        "position": 5
+      },
+      {
+        "gloss": "many",
+        "position": 6
+      },
+      {
+        "gloss": "with you",
+        "position": 7
+      },
+      {
+        "gloss": "riders of",
+        "position": 8
+      },
+      {
+        "gloss": "horses",
+        "position": 9
+      },
+      {
+        "gloss": "all of them",
+        "position": 10
+      },
+      {
+        "gloss": "a assembly",
+        "position": 11
+      },
+      {
+        "gloss": "great",
+        "position": 12
+      },
+      {
+        "gloss": "and a army",
+        "position": 13
+      },
+      {
+        "gloss": "large",
+        "position": 14
+      }
+    ],
+    "translation": "[And you will come|0] [from your place|1], [from the recesses of|2] [the north|3], [you|4] [and|5] [many|6] [peoples|5] [with you|7], [all of them|10] [riders of|8] [horses|9], [a|11] [great|12] [assembly|11] [and a|13] [large|14] [army|13]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and you will come",
+        "gloss": "And you will come",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqq2ms",
@@ -26,7 +91,7 @@
           "existing": "qwm",
           "word": 1
         },
-        "gloss": "from place your",
+        "gloss": "from your place",
         "language": "he",
         "lemma": "מָקוֹם",
         "morph": "HR/Ncmsc/Sp2ms",
@@ -42,7 +107,7 @@
           "existing": "yrk",
           "word": 1
         },
-        "gloss": "from the remotest parts of",
+        "gloss": "from the recesses of",
         "language": "he",
         "lemma": "יַרְכָה",
         "morph": "HR/Ncfdc",
@@ -56,6 +121,7 @@
       "analysis": {
         "entry": {
           "existing": "9pn",
+          "sense": "north-region",
           "word": 0
         },
         "gloss": "the north",
@@ -136,6 +202,7 @@
       "analysis": {
         "entry": {
           "existing": "rkb",
+          "sense": "qal-rider",
           "word": 1
         },
         "gloss": "riders of",
@@ -184,9 +251,10 @@
       "analysis": {
         "entry": {
           "existing": "qhl",
+          "sense": "company-host",
           "word": 0
         },
-        "gloss": "a company",
+        "gloss": "a assembly",
         "language": "he",
         "lemma": "קָהָל",
         "morph": "HNcmsa",
@@ -216,9 +284,10 @@
       "analysis": {
         "entry": {
           "existing": "7wl",
+          "sense": "chayil-army",
           "word": 0
         },
-        "gloss": "and an army",
+        "gloss": "and a army",
         "language": "he",
         "lemma": "חַיִל",
         "morph": "HC/Ncmsa",
@@ -234,7 +303,7 @@
           "existing": "rbb",
           "word": 0
         },
-        "gloss": "great",
+        "gloss": "large",
         "language": "he",
         "lemma": "רַב",
         "morph": "HAamsa",

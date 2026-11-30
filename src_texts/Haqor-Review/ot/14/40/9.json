@@ -1,6 +1,59 @@
 {
   "book": 14,
   "chapter": 40,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he measured",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the porch of",
+        "position": 2
+      },
+      {
+        "gloss": "the gate",
+        "position": 3
+      },
+      {
+        "gloss": "eight",
+        "position": 4
+      },
+      {
+        "gloss": "cubits",
+        "position": 5
+      },
+      {
+        "gloss": "and its jambs",
+        "position": 6
+      },
+      {
+        "gloss": "cubits",
+        "position": 7
+      },
+      {
+        "gloss": "were two",
+        "position": 8
+      },
+      {
+        "gloss": "and the porch of",
+        "position": 9
+      },
+      {
+        "gloss": "the gate",
+        "position": 10
+      },
+      {
+        "gloss": "toward the temple toward the temple",
+        "position": 11
+      }
+    ],
+    "translation": "[And he measured|0] {([object|1])} [the porch of|2] [the gate|3], [eight|4] [cubits|5], [and its jambs|6] {[were|8]} [two|8] [cubits|7], [and the porch of|9] [the gate|10] {[toward the temple|11]} [toward the temple|11]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "mdd",
           "word": 1
         },
-        "gloss": "and he measured",
+        "gloss": "And he measured",
         "language": "he",
         "lemma": "מָדַד",
         "morph": "HC/Vqw3ms",
@@ -26,7 +79,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -104,9 +157,10 @@
       "analysis": {
         "entry": {
           "existing": "2wl",
+          "sense": "jamb",
           "word": 0
         },
-        "gloss": "and pillars its",
+        "gloss": "and its jambs",
         "language": "he",
         "lemma": "אַיִל",
         "morph": "HC/Ncmpc/Sp3ms",
@@ -122,7 +176,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "two",
+        "gloss": "cubits",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HAcfda",
@@ -138,7 +192,7 @@
           "existing": "2mm",
           "word": 0
         },
-        "gloss": "cubits",
+        "gloss": "were two",
         "language": "he",
         "lemma": "אַמָּה",
         "morph": "HNcfpa",
@@ -186,7 +240,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "was from the inside",
+        "gloss": "toward the temple toward the temple",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HR/Td/Ncmsa",

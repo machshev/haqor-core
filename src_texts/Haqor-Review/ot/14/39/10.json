@@ -1,6 +1,99 @@
 {
   "book": 14,
   "chapter": 39,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And not",
+        "position": 0
+      },
+      {
+        "gloss": "they will carry",
+        "position": 1
+      },
+      {
+        "gloss": "woods",
+        "position": 2
+      },
+      {
+        "gloss": "from",
+        "position": 3
+      },
+      {
+        "gloss": "the field",
+        "position": 4
+      },
+      {
+        "gloss": "and not",
+        "position": 5
+      },
+      {
+        "gloss": "they will chop wood",
+        "position": 6
+      },
+      {
+        "gloss": "from",
+        "position": 7
+      },
+      {
+        "gloss": "the forests",
+        "position": 8
+      },
+      {
+        "gloss": "for",
+        "position": 9
+      },
+      {
+        "gloss": "with the weaponry",
+        "position": 10
+      },
+      {
+        "gloss": "they will kindle",
+        "position": 11
+      },
+      {
+        "gloss": "fire",
+        "position": 12
+      },
+      {
+        "gloss": "And they will spoil",
+        "position": 13
+      },
+      {
+        "gloss": "object",
+        "position": 14
+      },
+      {
+        "gloss": "their spoilers",
+        "position": 15
+      },
+      {
+        "gloss": "and plunder",
+        "position": 16
+      },
+      {
+        "gloss": "object",
+        "position": 17
+      },
+      {
+        "gloss": "their plunderers",
+        "position": 18
+      },
+      {
+        "gloss": "the declaration of",
+        "position": 19
+      },
+      {
+        "gloss": "the Lord",
+        "position": 20
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 21
+      }
+    ],
+    "translation": "[And|0] [they will|1] [not|0] [carry|1] [woods|2] [from|3] [the field|4], [and|5] [they will|6] [not|5] [chop|6] {[wood|6]} [from|7] [the forests|8], [for|9] [with the weaponry|10] [they will kindle|11] [fire|12]. [And they will spoil|13] {([object|14])} [their spoilers|15] [and plunder|16] {([object|17])} [their plunderers|18]—[the declaration of|19] [the Lord|20] [Yahweh|21]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "And not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -40,9 +133,10 @@
       "analysis": {
         "entry": {
           "existing": "39h",
+          "sense": "firewood",
           "word": 0
         },
-        "gloss": "wood",
+        "gloss": "woods",
         "language": "he",
         "lemma": "עֵץ",
         "morph": "HNcmpa",
@@ -106,7 +200,7 @@
           "existing": "76b",
           "word": 0
         },
-        "gloss": "they will cut it",
+        "gloss": "they will chop wood",
         "language": "he",
         "lemma": "חָטַב",
         "morph": "HVqi3mp",
@@ -170,7 +264,7 @@
           "existing": "nxq",
           "word": 1
         },
-        "gloss": "with the weapon",
+        "gloss": "with the weaponry",
         "language": "he",
         "lemma": "נֶשֶׁק",
         "morph": "HRd/Ncmsa",
@@ -218,7 +312,7 @@
           "existing": "xll",
           "word": 1
         },
-        "gloss": "and they will plunder",
+        "gloss": "And they will spoil",
         "language": "he",
         "lemma": "שָׁלַל",
         "morph": "HC/Vqq3cp",
@@ -234,7 +328,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -250,7 +344,7 @@
           "existing": "xll",
           "word": 1
         },
-        "gloss": "those who plundered them",
+        "gloss": "their spoilers",
         "language": "he",
         "lemma": "שָׁלַל",
         "morph": "HVqrmpc/Sp3mp",
@@ -266,7 +360,7 @@
           "existing": "bzz",
           "word": 0
         },
-        "gloss": "and they will take as spoil",
+        "gloss": "and plunder",
         "language": "he",
         "lemma": "בָּזַז",
         "morph": "HC/Vqq3cp",
@@ -282,7 +376,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -298,7 +392,7 @@
           "existing": "bzz",
           "word": 0
         },
-        "gloss": "those who took as spoil them",
+        "gloss": "their plunderers",
         "language": "he",
         "lemma": "בָּזַז",
         "morph": "HVqrmpc/Sp3mp",
@@ -314,7 +408,7 @@
           "existing": "n2m",
           "word": 0
         },
-        "gloss": "the utterance of",
+        "gloss": "the declaration of",
         "language": "he",
         "lemma": "נְאֻם",
         "morph": "HNcmsc",

@@ -1,6 +1,47 @@
 {
   "book": 14,
   "chapter": 45,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And a grain offering",
+        "position": 0
+      },
+      {
+        "gloss": "an ephah",
+        "position": 1
+      },
+      {
+        "gloss": "for the bull",
+        "position": 2
+      },
+      {
+        "gloss": "and an ephah",
+        "position": 3
+      },
+      {
+        "gloss": "for the ram",
+        "position": 4
+      },
+      {
+        "gloss": "he shall make",
+        "position": 5
+      },
+      {
+        "gloss": "and oil",
+        "position": 6
+      },
+      {
+        "gloss": "a hin",
+        "position": 7
+      },
+      {
+        "gloss": "for the ephah",
+        "position": 8
+      }
+    ],
+    "translation": "[And|0] [he shall make|5] [a grain offering|0], [an ephah|1] [for the bull|2] [and an ephah|3] [for the ram|4], [and oil|6], [a hin|7] [for the ephah|8]."
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "mn7",
           "word": 0
         },
-        "gloss": "and a grain offering",
+        "gloss": "And a grain offering",
         "language": "he",
         "lemma": "מִנְחָה",
         "morph": "HC/Ncfsa",
@@ -42,7 +83,7 @@
           "existing": "prr",
           "word": 0
         },
-        "gloss": "to the young bull",
+        "gloss": "for the bull",
         "language": "he",
         "lemma": "פַּר",
         "morph": "HRd/Ncmsa",
@@ -74,7 +115,7 @@
           "existing": "2wl",
           "word": 0
         },
-        "gloss": "to the ram",
+        "gloss": "for the ram",
         "language": "he",
         "lemma": "אַיִל",
         "morph": "HRd/Ncmsa",
@@ -90,7 +131,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "he will provide",
+        "gloss": "he shall make",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqi3ms",
@@ -104,6 +145,7 @@
       "analysis": {
         "entry": {
           "existing": "xmn",
+          "sense": "offering-oil",
           "word": 0
         },
         "gloss": "and oil",
@@ -120,6 +162,7 @@
       "analysis": {
         "entry": {
           "existing": "hyn",
+          "sense": "hin-quantity",
           "word": 0
         },
         "gloss": "a hin",
@@ -138,7 +181,7 @@
           "existing": "2yph",
           "word": 1
         },
-        "gloss": "to the ephah",
+        "gloss": "for the ephah",
         "language": "he",
         "lemma": "אֵיפָה",
         "morph": "HRd/Ncfsa",

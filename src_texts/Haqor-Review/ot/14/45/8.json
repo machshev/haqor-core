@@ -1,6 +1,75 @@
 {
   "book": 14,
   "chapter": 45,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "As for the land",
+        "position": 0
+      },
+      {
+        "gloss": "it shall be",
+        "position": 1
+      },
+      {
+        "gloss": "for him",
+        "position": 2
+      },
+      {
+        "gloss": "as a possession",
+        "position": 3
+      },
+      {
+        "gloss": "in Israel",
+        "position": 4
+      },
+      {
+        "gloss": "And no",
+        "position": 5
+      },
+      {
+        "gloss": "shall mistreat",
+        "position": 6
+      },
+      {
+        "gloss": "longer",
+        "position": 7
+      },
+      {
+        "gloss": "my princes",
+        "position": 8
+      },
+      {
+        "gloss": "object",
+        "position": 9
+      },
+      {
+        "gloss": "my people",
+        "position": 10
+      },
+      {
+        "gloss": "and the land",
+        "position": 11
+      },
+      {
+        "gloss": "they shall give",
+        "position": 12
+      },
+      {
+        "gloss": "to the house of",
+        "position": 13
+      },
+      {
+        "gloss": "Israel",
+        "position": 14
+      },
+      {
+        "gloss": "for their tribes",
+        "position": 15
+      }
+    ],
+    "translation": "[As for the land|0], [it shall be|1] [for him|2] [as a possession|3] [in Israel|4]. [And|5] [my princes|8] [shall|6] [no|5] [longer|7] [mistreat|6] {([object|9])} [my people|10], [and|11] [they shall give|12] [the land|11] [to the house of|13] [Israel|14] [for their tribes|15]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "to the land",
+        "gloss": "As for the land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HRd/Ncbsa",
@@ -26,7 +95,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will belong",
+        "gloss": "it shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -42,7 +111,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to him",
+        "gloss": "for him",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -56,9 +125,10 @@
       "analysis": {
         "entry": {
           "existing": "27z",
+          "sense": "ezekiel-allotment",
           "word": 1
         },
-        "gloss": "to a possession",
+        "gloss": "as a possession",
         "language": "he",
         "lemma": "אֲחֻזָּה",
         "morph": "HR/Ncfsa",
@@ -90,7 +160,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "And no",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -106,7 +176,7 @@
           "existing": "ynh",
           "word": 0
         },
-        "gloss": "they will oppress",
+        "gloss": "shall mistreat",
         "language": "he",
         "lemma": "יָנָה",
         "morph": "HVhi3mp",
@@ -122,7 +192,7 @@
           "existing": "3wd",
           "word": 0
         },
-        "gloss": "again",
+        "gloss": "longer",
         "language": "he",
         "lemma": "עוֹד",
         "morph": "HD",
@@ -136,9 +206,10 @@
       "analysis": {
         "entry": {
           "existing": "nc2",
+          "sense": "prince-david",
           "word": 1
         },
-        "gloss": "princes my",
+        "gloss": "my princes",
         "language": "he",
         "lemma": "נָשִׂיא",
         "morph": "HNcmpc/Sp1cs",
@@ -154,7 +225,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -170,7 +241,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people my",
+        "gloss": "my people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsc/Sp1cs",
@@ -202,7 +273,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "they will give",
+        "gloss": "they shall give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqi3mp",
@@ -250,7 +321,7 @@
           "existing": "xb6",
           "word": 0
         },
-        "gloss": "to tribes their",
+        "gloss": "for their tribes",
         "language": "he",
         "lemma": "שֵׁבֶט",
         "morph": "HR/Ncmpc/Sp3mp",

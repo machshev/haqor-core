@@ -1,6 +1,39 @@
 {
   "book": 14,
   "chapter": 47,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you shall divide",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "land",
+        "position": 2
+      },
+      {
+        "gloss": "this",
+        "position": 3
+      },
+      {
+        "gloss": "for yourselves",
+        "position": 4
+      },
+      {
+        "gloss": "according to the tribes of",
+        "position": 5
+      },
+      {
+        "gloss": "Israel",
+        "position": 6
+      }
+    ],
+    "translation": "[And you shall divide|0] {([object|1])} [this|3] [land|2] [for yourselves|4] [according to the tribes of|5] [Israel|6]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -8,9 +41,10 @@
       "analysis": {
         "entry": {
           "existing": "7lq",
+          "sense": "apportion-land",
           "word": 0
         },
-        "gloss": "and you will divide",
+        "gloss": "And you shall divide",
         "language": "he",
         "lemma": "חָלַק",
         "morph": "HC/Vpq2mp",
@@ -26,7 +60,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +76,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "the land",
+        "gloss": "land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HTd/Ncbsa",
@@ -90,7 +124,7 @@
           "existing": "xb6",
           "word": 0
         },
-        "gloss": "to the tribes of",
+        "gloss": "according to the tribes of",
         "language": "he",
         "lemma": "שֵׁבֶט",
         "morph": "HR/Ncmpc",

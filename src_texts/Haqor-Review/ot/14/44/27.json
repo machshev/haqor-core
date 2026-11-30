@@ -1,6 +1,67 @@
 {
   "book": 14,
   "chapter": 44,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And on the day of",
+        "position": 0
+      },
+      {
+        "gloss": "his coming",
+        "position": 1
+      },
+      {
+        "gloss": "to",
+        "position": 2
+      },
+      {
+        "gloss": "the Holy Place",
+        "position": 3
+      },
+      {
+        "gloss": "to",
+        "position": 4
+      },
+      {
+        "gloss": "the courtyard",
+        "position": 5
+      },
+      {
+        "gloss": "inner",
+        "position": 6
+      },
+      {
+        "gloss": "to serve",
+        "position": 7
+      },
+      {
+        "gloss": "in the Holy Place",
+        "position": 8
+      },
+      {
+        "gloss": "he shall present",
+        "position": 9
+      },
+      {
+        "gloss": "his sin offering",
+        "position": 10
+      },
+      {
+        "gloss": "the declaration of",
+        "position": 11
+      },
+      {
+        "gloss": "the Lord",
+        "position": 12
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 13
+      }
+    ],
+    "translation": "[And on the day of|0] [his coming|1] [to|2] [the Holy Place|3], [to|4] [the|5] [inner|6] [courtyard|5], [to serve|7] [in the Holy Place|8], [he shall present|9] [his sin offering|10]—[the declaration of|11] [the Lord|12] [Yahweh|13]."
+  },
   "source": "ot",
   "verse": 27,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "and on the day",
+        "gloss": "And on the day of",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HC/R/Ncmsc",
@@ -26,7 +87,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "goes he",
+        "gloss": "his coming",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqc/Sp3ms",
@@ -42,7 +103,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "into",
+        "gloss": "to",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -58,7 +119,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "the holy place",
+        "gloss": "the Holy Place",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HTd/Ncmsa",
@@ -74,7 +135,7 @@
           "existing": "2lh",
           "word": 0
         },
-        "gloss": "into",
+        "gloss": "to",
         "language": "he",
         "lemma": "אֶל",
         "morph": "HR",
@@ -104,6 +165,7 @@
       "analysis": {
         "entry": {
           "existing": "pnh",
+          "sense": "inner",
           "word": 4
         },
         "gloss": "inner",
@@ -120,6 +182,7 @@
       "analysis": {
         "entry": {
           "existing": "xrt",
+          "sense": "minister-yahweh",
           "word": 0
         },
         "gloss": "to serve",
@@ -138,7 +201,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "in the holy place",
+        "gloss": "in the Holy Place",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HRd/Ncmsa",
@@ -154,7 +217,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "he will bring near",
+        "gloss": "he shall present",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HVhi3ms",
@@ -170,7 +233,7 @@
           "existing": "762",
           "word": 0
         },
-        "gloss": "sin offering his",
+        "gloss": "his sin offering",
         "language": "he",
         "lemma": "חַטָּאת",
         "morph": "HNcfsc/Sp3ms",
@@ -186,7 +249,7 @@
           "existing": "n2m",
           "word": 0
         },
-        "gloss": "the utterance of",
+        "gloss": "the declaration of",
         "language": "he",
         "lemma": "נְאֻם",
         "morph": "HNcmsc",

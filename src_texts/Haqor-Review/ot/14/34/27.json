@@ -1,6 +1,107 @@
 {
   "book": 14,
   "chapter": 34,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And will give",
+        "position": 0
+      },
+      {
+        "gloss": "the tree of",
+        "position": 1
+      },
+      {
+        "gloss": "the field",
+        "position": 2
+      },
+      {
+        "gloss": "object",
+        "position": 3
+      },
+      {
+        "gloss": "its fruit",
+        "position": 4
+      },
+      {
+        "gloss": "and the land",
+        "position": 5
+      },
+      {
+        "gloss": "will give",
+        "position": 6
+      },
+      {
+        "gloss": "its produce",
+        "position": 7
+      },
+      {
+        "gloss": "and they will be",
+        "position": 8
+      },
+      {
+        "gloss": "on",
+        "position": 9
+      },
+      {
+        "gloss": "their land",
+        "position": 10
+      },
+      {
+        "gloss": "in security",
+        "position": 11
+      },
+      {
+        "gloss": "And they will know",
+        "position": 12
+      },
+      {
+        "gloss": "that",
+        "position": 13
+      },
+      {
+        "gloss": "I am",
+        "position": 14
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 15
+      },
+      {
+        "gloss": "in my breaking of",
+        "position": 16
+      },
+      {
+        "gloss": "object",
+        "position": 17
+      },
+      {
+        "gloss": "the bars of",
+        "position": 18
+      },
+      {
+        "gloss": "their yoke",
+        "position": 19
+      },
+      {
+        "gloss": "and I will deliver them",
+        "position": 20
+      },
+      {
+        "gloss": "from the hand of",
+        "position": 21
+      },
+      {
+        "gloss": "the ones enslaving",
+        "position": 22
+      },
+      {
+        "gloss": "on them",
+        "position": 23
+      }
+    ],
+    "translation": "[And|0] [the tree of|1] [the field|2] [will give|0] {([object|3])} [its fruit|4], [and the land|5] [will give|6] [its produce|7], [and they will be|8] [on|9] [their land|10] [in security|11]. [And they will know|12] [that|13] [I|14] {[am|14]} [Yahweh|15] [in my breaking of|16] {([object|17])} [the bars of|18] [their yoke|19] [and I will deliver them|20] [from the hand of|21] [the ones enslaving|22] [on them|23]."
+  },
   "source": "ot",
   "verse": 27,
   "words": [
@@ -10,7 +111,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and it will give",
+        "gloss": "And will give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqq3ms",
@@ -26,7 +127,7 @@
           "existing": "39h",
           "word": 0
         },
-        "gloss": "the trees of",
+        "gloss": "the tree of",
         "language": "he",
         "lemma": "עֵץ",
         "morph": "HNcmsc",
@@ -58,7 +159,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +175,7 @@
           "existing": "prh",
           "word": 0
         },
-        "gloss": "fruit its",
+        "gloss": "its fruit",
         "language": "he",
         "lemma": "פְּרִי",
         "morph": "HNcmsc/Sp3ms",
@@ -106,7 +207,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "it will give",
+        "gloss": "will give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqi3fs",
@@ -122,7 +223,7 @@
           "existing": "ybl",
           "word": 2
         },
-        "gloss": "produce its",
+        "gloss": "its produce",
         "language": "he",
         "lemma": "יְבוּל",
         "morph": "HNcmsc/Sp3fs",
@@ -170,7 +271,7 @@
           "existing": "2dm",
           "word": 1
         },
-        "gloss": "own land their",
+        "gloss": "their land",
         "language": "he",
         "lemma": "אֲדָמָה",
         "morph": "HNcfsc/Sp3mp",
@@ -186,7 +287,7 @@
           "existing": "b67",
           "word": 1
         },
-        "gloss": "to security",
+        "gloss": "in security",
         "language": "he",
         "lemma": "בֶּטַח",
         "morph": "HR/Ncmsa",
@@ -202,7 +303,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "and they will know",
+        "gloss": "And they will know",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HC/Vqq3cp",
@@ -234,7 +335,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "I",
+        "gloss": "I am",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HPp1cs",
@@ -250,7 +351,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "am Yahweh",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -264,9 +365,10 @@
       "analysis": {
         "entry": {
           "existing": "xbr",
+          "sense": "break-yoke",
           "word": 0
         },
-        "gloss": "when break I",
+        "gloss": "in my breaking of",
         "language": "he",
         "lemma": "שָׁבַר",
         "morph": "HR/Vqc/Sp1cs",
@@ -282,7 +384,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -314,7 +416,7 @@
           "existing": "3ll",
           "word": 1
         },
-        "gloss": "yoke their",
+        "gloss": "their yoke",
         "language": "he",
         "lemma": "עֹל",
         "morph": "HNcmsc/Sp3mp",
@@ -362,7 +464,7 @@
           "existing": "3bd",
           "word": 1
         },
-        "gloss": "those who labored",
+        "gloss": "the ones enslaving",
         "language": "he",
         "lemma": "עָבַד",
         "morph": "HTd/Vqrmpa",
@@ -378,7 +480,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "by them",
+        "gloss": "on them",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3mp",

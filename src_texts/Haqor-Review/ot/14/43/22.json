@@ -1,6 +1,63 @@
 {
   "book": 14,
   "chapter": 43,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And on the day",
+        "position": 0
+      },
+      {
+        "gloss": "second",
+        "position": 1
+      },
+      {
+        "gloss": "you shall present",
+        "position": 2
+      },
+      {
+        "gloss": "a male",
+        "position": 3
+      },
+      {
+        "gloss": "goat",
+        "position": 4
+      },
+      {
+        "gloss": "perfect",
+        "position": 5
+      },
+      {
+        "gloss": "for a sin offering",
+        "position": 6
+      },
+      {
+        "gloss": "and they shall purify",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "the altar",
+        "position": 9
+      },
+      {
+        "gloss": "just as",
+        "position": 10
+      },
+      {
+        "gloss": "they purified",
+        "position": 11
+      },
+      {
+        "gloss": "with the bull",
+        "position": 12
+      }
+    ],
+    "translation": "[And on the|0] [second|1] [day|0] [you shall present|2] [a male|3] [goat|4], [perfect|5], [for a sin offering|6]; [and they shall purify|7] {([object|8])} [the altar|9], [just as|10] [they purified|11] [with the bull|12]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "and on the day",
+        "gloss": "And on the day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HC/Rd/Ncmsa",
@@ -42,7 +99,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "you will bring near",
+        "gloss": "you shall present",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HVhi2ms",
@@ -56,9 +113,10 @@
       "analysis": {
         "entry": {
           "existing": "c3r",
+          "sense": "goat-sin-offering",
           "word": 0
         },
-        "gloss": "a male goat of",
+        "gloss": "a male",
         "language": "he",
         "lemma": "שָׂעִיר",
         "morph": "HNcmsc",
@@ -74,7 +132,7 @@
           "existing": "3nz",
           "word": 0
         },
-        "gloss": "goats",
+        "gloss": "goat",
         "language": "he",
         "lemma": "עֵז",
         "morph": "HNcfpa",
@@ -88,9 +146,10 @@
       "analysis": {
         "entry": {
           "existing": "tmm",
+          "sense": "without-blemish",
           "word": 0
         },
-        "gloss": "unblemished",
+        "gloss": "perfect",
         "language": "he",
         "lemma": "תָּמִים",
         "morph": "HAamsa",
@@ -106,7 +165,7 @@
           "existing": "762",
           "word": 0
         },
-        "gloss": "to a sin offering",
+        "gloss": "for a sin offering",
         "language": "he",
         "lemma": "חַטָּאת",
         "morph": "HR/Ncfsa",
@@ -122,7 +181,7 @@
           "existing": "762",
           "word": 1
         },
-        "gloss": "and they will cleanse from sin",
+        "gloss": "and they shall purify",
         "language": "he",
         "lemma": "חָטָא",
         "morph": "HC/Vpq3cp",
@@ -138,7 +197,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -186,7 +245,7 @@
           "existing": "762",
           "word": 1
         },
-        "gloss": "they cleansed it from sin",
+        "gloss": "they purified",
         "language": "he",
         "lemma": "חָטָא",
         "morph": "HVpp3cp",
@@ -202,7 +261,7 @@
           "existing": "prr",
           "word": 0
         },
-        "gloss": "by the young bull",
+        "gloss": "with the bull",
         "language": "he",
         "lemma": "פַּר",
         "morph": "HRd/Ncmsa",

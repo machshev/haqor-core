@@ -1,6 +1,59 @@
 {
   "book": 14,
   "chapter": 47,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it shall be",
+        "position": 0
+      },
+      {
+        "gloss": "in the tribe",
+        "position": 1
+      },
+      {
+        "gloss": "that",
+        "position": 2
+      },
+      {
+        "gloss": "has sojourned",
+        "position": 3
+      },
+      {
+        "gloss": "the sojourner",
+        "position": 4
+      },
+      {
+        "gloss": "with it",
+        "position": 5
+      },
+      {
+        "gloss": "there",
+        "position": 6
+      },
+      {
+        "gloss": "you shall give",
+        "position": 7
+      },
+      {
+        "gloss": "his inheritance",
+        "position": 8
+      },
+      {
+        "gloss": "the declaration of",
+        "position": 9
+      },
+      {
+        "gloss": "the Lord",
+        "position": 10
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 11
+      }
+    ],
+    "translation": "[And it shall be|0] [in the tribe|1] [that|2] [the sojourner|4] [has sojourned|3] [with it|5], [there|6] [you shall give|7] [his inheritance|8]—[the declaration of|9] [the Lord|10] [Yahweh|11].”"
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it will be",
+        "gloss": "And it shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqq3ms",
@@ -42,7 +95,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -58,7 +111,7 @@
           "existing": "gwr",
           "word": 0
         },
-        "gloss": "he has sojourned",
+        "gloss": "has sojourned",
         "language": "he",
         "lemma": "גּוּר",
         "morph": "HVqp3ms",
@@ -72,6 +125,7 @@
       "analysis": {
         "entry": {
           "existing": "gwr",
+          "sense": "sojourner-joined",
           "word": 1
         },
         "gloss": "the sojourner",
@@ -122,7 +176,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "you will give him",
+        "gloss": "you shall give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqi2mp",
@@ -138,7 +192,7 @@
           "existing": "n7l",
           "word": 0
         },
-        "gloss": "inheritance his",
+        "gloss": "his inheritance",
         "language": "he",
         "lemma": "נַחֲלָה",
         "morph": "HNcfsc/Sp3ms",
@@ -154,7 +208,7 @@
           "existing": "n2m",
           "word": 0
         },
-        "gloss": "the utterance of",
+        "gloss": "the declaration of",
         "language": "he",
         "lemma": "נְאֻם",
         "morph": "HNcmsc",

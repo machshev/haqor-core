@@ -1,6 +1,103 @@
 {
   "book": 14,
   "chapter": 37,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I will make",
+        "position": 0
+      },
+      {
+        "gloss": "them",
+        "position": 1
+      },
+      {
+        "gloss": "into nation",
+        "position": 2
+      },
+      {
+        "gloss": "one",
+        "position": 3
+      },
+      {
+        "gloss": "in the land",
+        "position": 4
+      },
+      {
+        "gloss": "on the mountains of",
+        "position": 5
+      },
+      {
+        "gloss": "Israel",
+        "position": 6
+      },
+      {
+        "gloss": "and king",
+        "position": 7
+      },
+      {
+        "gloss": "one",
+        "position": 8
+      },
+      {
+        "gloss": "will be",
+        "position": 9
+      },
+      {
+        "gloss": "for all of them",
+        "position": 10
+      },
+      {
+        "gloss": "as king",
+        "position": 11
+      },
+      {
+        "gloss": "And no",
+        "position": 12
+      },
+      {
+        "gloss": "they will be",
+        "position": 13
+      },
+      {
+        "gloss": "longer",
+        "position": 14
+      },
+      {
+        "gloss": "two",
+        "position": 15
+      },
+      {
+        "gloss": "nations",
+        "position": 16
+      },
+      {
+        "gloss": "and no",
+        "position": 17
+      },
+      {
+        "gloss": "they will be divided",
+        "position": 18
+      },
+      {
+        "gloss": "longer",
+        "position": 19
+      },
+      {
+        "gloss": "into two",
+        "position": 20
+      },
+      {
+        "gloss": "kingdoms",
+        "position": 21
+      },
+      {
+        "gloss": "again",
+        "position": 22
+      }
+    ],
+    "translation": "[And I will make|0] [them|1] [into|2] [one|3] [nation|2] [in the land|4], [on the mountains of|5] [Israel|6], [and|7] [one|8] [king|7] [will be|9] [for all of them|10] [as king|11]. [And|12] [they will|13] [no|12] [longer|14] [be|13] [two|15] [nations|16], [and|17] [they will|18] [no|17] [longer|19] [be divided|18] [into two|20] [kingdoms|21] [again|22]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and I will make",
+        "gloss": "And I will make",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqq1cs",
@@ -26,7 +123,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← them",
+        "gloss": "them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",
@@ -42,7 +139,7 @@
           "existing": "gwh",
           "word": 0
         },
-        "gloss": "into a nation",
+        "gloss": "into nation",
         "language": "he",
         "lemma": "גּוֹי",
         "morph": "HR/Ncmsa",
@@ -122,7 +219,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "and a king",
+        "gloss": "and king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HC/Ncmsa",
@@ -154,7 +251,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "he will become",
+        "gloss": "will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -170,7 +267,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "of all of them",
+        "gloss": "for all of them",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc/Sp3mp",
@@ -186,7 +283,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "as king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HR/Ncmsa",
@@ -202,7 +299,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "And no",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -218,7 +315,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "they will become",
+        "gloss": "they will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3mp",
@@ -234,7 +331,7 @@
           "existing": "3wd",
           "word": 0
         },
-        "gloss": "again",
+        "gloss": "longer",
         "language": "he",
         "lemma": "עוֹד",
         "morph": "HD",
@@ -282,7 +379,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "and no",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -296,6 +393,7 @@
       "analysis": {
         "entry": {
           "existing": "79h",
+          "sense": "divided-kingdom",
           "word": 1
         },
         "gloss": "they will be divided",
@@ -314,7 +412,7 @@
           "existing": "3wd",
           "word": 0
         },
-        "gloss": "again",
+        "gloss": "longer",
         "language": "he",
         "lemma": "עוֹד",
         "morph": "HD",

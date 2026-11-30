@@ -1,6 +1,59 @@
 {
   "book": 14,
   "chapter": 45,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "This is",
+        "position": 0
+      },
+      {
+        "gloss": "the offering",
+        "position": 1
+      },
+      {
+        "gloss": "that",
+        "position": 2
+      },
+      {
+        "gloss": "you shall offer up",
+        "position": 3
+      },
+      {
+        "gloss": "a sixth of",
+        "position": 4
+      },
+      {
+        "gloss": "the ephah",
+        "position": 5
+      },
+      {
+        "gloss": "from a homer of",
+        "position": 6
+      },
+      {
+        "gloss": "the wheat",
+        "position": 7
+      },
+      {
+        "gloss": "and you shall give a sixth of",
+        "position": 8
+      },
+      {
+        "gloss": "the ephah",
+        "position": 9
+      },
+      {
+        "gloss": "from a homer of",
+        "position": 10
+      },
+      {
+        "gloss": "the barley",
+        "position": 11
+      }
+    ],
+    "translation": "[This is|0] [the offering|1] [that|2] [you shall offer up|3]: [a sixth of|4] [the ephah|5] [from a homer of|6] [the wheat|7], [and you shall give a sixth of|8] [the ephah|9] [from a homer of|10] [the barley|11]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "This is",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HPdxfs",
@@ -24,9 +77,10 @@
       "analysis": {
         "entry": {
           "existing": "rwm",
+          "sense": "exaction-levy-for-oneself",
           "word": 1
         },
-        "gloss": "will be the contribution",
+        "gloss": "the offering",
         "language": "he",
         "lemma": "תְּרוּמָה",
         "morph": "HTd/Ncfsa",
@@ -42,7 +96,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -58,7 +112,7 @@
           "existing": "rwm",
           "word": 0
         },
-        "gloss": "you will offer up",
+        "gloss": "you shall offer up",
         "language": "he",
         "lemma": "רוּם",
         "morph": "HVhi2mp",
@@ -72,9 +126,10 @@
       "analysis": {
         "entry": {
           "existing": "xx",
+          "sense": "sixth-part",
           "word": 2
         },
-        "gloss": "the sixth part of",
+        "gloss": "a sixth of",
         "language": "he",
         "lemma": "שִׁשִּׁי",
         "morph": "HAofsc",
@@ -104,9 +159,10 @@
       "analysis": {
         "entry": {
           "existing": "7mr",
+          "sense": "homer-a-dry-measure",
           "word": 2
         },
-        "gloss": "from the homer of",
+        "gloss": "from a homer of",
         "language": "he",
         "lemma": "חֹמֶר",
         "morph": "HR/Ncmsc",
@@ -136,9 +192,10 @@
       "analysis": {
         "entry": {
           "existing": "xx",
+          "sense": "give-a-sixth-part",
           "word": 3
         },
-        "gloss": "and you will give a sixth part of",
+        "gloss": "and you shall give a sixth of",
         "language": "he",
         "lemma": "שִׁשָּׁה",
         "morph": "HC/Vpq2mp",
@@ -168,9 +225,10 @@
       "analysis": {
         "entry": {
           "existing": "7mr",
+          "sense": "homer-a-dry-measure",
           "word": 2
         },
-        "gloss": "from the homer of",
+        "gloss": "from a homer of",
         "language": "he",
         "lemma": "חֹמֶר",
         "morph": "HR/Ncmsc",
@@ -184,6 +242,7 @@
       "analysis": {
         "entry": {
           "existing": "c3r",
+          "sense": "barley-as-a-measure",
           "word": 1
         },
         "gloss": "the barley",

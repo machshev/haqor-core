@@ -1,6 +1,51 @@
 {
   "book": 14,
   "chapter": 41,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it was made",
+        "position": 0
+      },
+      {
+        "gloss": "with cherubs",
+        "position": 1
+      },
+      {
+        "gloss": "and palm trees",
+        "position": 2
+      },
+      {
+        "gloss": "and a palm tree",
+        "position": 3
+      },
+      {
+        "gloss": "between",
+        "position": 4
+      },
+      {
+        "gloss": "cherub",
+        "position": 5
+      },
+      {
+        "gloss": "to cherub",
+        "position": 6
+      },
+      {
+        "gloss": "and two",
+        "position": 7
+      },
+      {
+        "gloss": "faces",
+        "position": 8
+      },
+      {
+        "gloss": "were to the cherub",
+        "position": 9
+      }
+    ],
+    "translation": "[And|0] {[it was|0]} [made|0] {[with|1]} [cherubs|1] [and palm trees|2], [and a palm tree|3] [between|4] [cherub|5] [to cherub|6], [and two|7] [faces|8] {[were|9]} [to the cherub|9]."
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and was made",
+        "gloss": "And it was made",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqsmsa",
@@ -26,7 +71,7 @@
           "existing": "krb",
           "word": 0
         },
-        "gloss": "cherubim",
+        "gloss": "with cherubs",
         "language": "he",
         "lemma": "כְּרוּב",
         "morph": "HNcmpa",
@@ -40,6 +85,7 @@
       "analysis": {
         "entry": {
           "existing": "tmr",
+          "sense": "palm-figure",
           "word": 1
         },
         "gloss": "and palm trees",
@@ -56,6 +102,7 @@
       "analysis": {
         "entry": {
           "existing": "tmr",
+          "sense": "palm-figure",
           "word": 1
         },
         "gloss": "and a palm tree",
@@ -74,7 +121,7 @@
           "existing": "byn",
           "word": 0
         },
-        "gloss": "was between",
+        "gloss": "between",
         "language": "he",
         "lemma": "בַּיִן",
         "morph": "HR",
@@ -90,7 +137,7 @@
           "existing": "krb",
           "word": 0
         },
-        "gloss": "a cherub",
+        "gloss": "cherub",
         "language": "he",
         "lemma": "כְּרוּב",
         "morph": "HNcmsa",
@@ -106,7 +153,7 @@
           "existing": "krb",
           "word": 0
         },
-        "gloss": "and a cherub",
+        "gloss": "to cherub",
         "language": "he",
         "lemma": "כְּרוּב",
         "morph": "HR/Ncmsa",
@@ -154,7 +201,7 @@
           "existing": "krb",
           "word": 0
         },
-        "gloss": "belonged to the cherub",
+        "gloss": "were to the cherub",
         "language": "he",
         "lemma": "כְּרוּב",
         "morph": "HRd/Ncmsa",

@@ -1,6 +1,67 @@
 {
   "book": 14,
   "chapter": 37,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And my servant",
+        "position": 0
+      },
+      {
+        "gloss": "David",
+        "position": 1
+      },
+      {
+        "gloss": "will be king",
+        "position": 2
+      },
+      {
+        "gloss": "over them",
+        "position": 3
+      },
+      {
+        "gloss": "and shepherd",
+        "position": 4
+      },
+      {
+        "gloss": "one",
+        "position": 5
+      },
+      {
+        "gloss": "will be",
+        "position": 6
+      },
+      {
+        "gloss": "for all of them",
+        "position": 7
+      },
+      {
+        "gloss": "And in my judgments",
+        "position": 8
+      },
+      {
+        "gloss": "they will walk",
+        "position": 9
+      },
+      {
+        "gloss": "and my statutes",
+        "position": 10
+      },
+      {
+        "gloss": "they will keep",
+        "position": 11
+      },
+      {
+        "gloss": "and do",
+        "position": 12
+      },
+      {
+        "gloss": "them",
+        "position": 13
+      }
+    ],
+    "translation": "[And my servant|0] [David|1] {[will be|2]} [king|2] [over them|3], [and|4] [one|5] [shepherd|4] [will be|6] [for all of them|7]. [And|8] [they will walk|9] [in my judgments|8], [and my statutes|10] [they will keep|11] [and do|12] [them|13]."
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "and servant my",
+        "gloss": "And my servant",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HC/Ncmsc/Sp1cs",
@@ -72,9 +133,10 @@
       "analysis": {
         "entry": {
           "existing": "r3h",
+          "sense": "shepherd-people",
           "word": 0
         },
-        "gloss": "and a shepherd",
+        "gloss": "and shepherd",
         "language": "he",
         "lemma": "רָעָה",
         "morph": "HC/Vqrmsa",
@@ -106,7 +168,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "he will belong",
+        "gloss": "will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3ms",
@@ -122,7 +184,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "to all of them",
+        "gloss": "for all of them",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc/Sp3mp",
@@ -138,7 +200,7 @@
           "existing": "xp6",
           "word": 0
         },
-        "gloss": "and in judgments my",
+        "gloss": "And in my judgments",
         "language": "he",
         "lemma": "מִשְׁפָּט",
         "morph": "HC/R/Ncmpc/Sp1cs",
@@ -168,9 +230,10 @@
       "analysis": {
         "entry": {
           "existing": "7qq",
+          "sense": "huqqah-walk",
           "word": 1
         },
-        "gloss": "and statutes my",
+        "gloss": "and my statutes",
         "language": "he",
         "lemma": "חֻקָּה",
         "morph": "HC/Ncbpc/Sp1cs",
@@ -202,7 +265,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and they will do",
+        "gloss": "and do",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqq3cp",
@@ -218,7 +281,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← them",
+        "gloss": "them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",

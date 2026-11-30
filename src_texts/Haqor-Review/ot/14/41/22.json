@@ -1,6 +1,91 @@
 {
   "book": 14,
   "chapter": 41,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The altar",
+        "position": 0
+      },
+      {
+        "gloss": "wood",
+        "position": 1
+      },
+      {
+        "gloss": "was three",
+        "position": 2
+      },
+      {
+        "gloss": "cubits",
+        "position": 3
+      },
+      {
+        "gloss": "high",
+        "position": 4
+      },
+      {
+        "gloss": "and its length",
+        "position": 5
+      },
+      {
+        "gloss": "was two",
+        "position": 6
+      },
+      {
+        "gloss": "cubits",
+        "position": 7
+      },
+      {
+        "gloss": "And its corners",
+        "position": 8
+      },
+      {
+        "gloss": "belonged to it",
+        "position": 9
+      },
+      {
+        "gloss": "and its length",
+        "position": 10
+      },
+      {
+        "gloss": "and its walls",
+        "position": 11
+      },
+      {
+        "gloss": "were wood",
+        "position": 12
+      },
+      {
+        "gloss": "And he spoke",
+        "position": 13
+      },
+      {
+        "gloss": "to me",
+        "position": 14
+      },
+      {
+        "gloss": "This",
+        "position": 15
+      },
+      {
+        "gloss": "is the table",
+        "position": 16
+      },
+      {
+        "gloss": "that",
+        "position": 17
+      },
+      {
+        "gloss": "is to the face of",
+        "position": 18
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 19
+      }
+    ],
+    "translation": "[The altar|0], [wood|1], {[was|2]} [three|2] [cubits|3] [high|4], [and its length|5] {[was|6]} [two|6] [cubits|7]. [And its corners|8] [belonged to it|9] [and its length|10] [and its walls|11] {[were|12]} [wood|12]. [And he spoke|13] [to me|14], “[This|15] {[is|16]} [the table|16] [that|17] {[is|18]} [to the face of|18] [Yahweh|19].”"
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "zb7",
           "word": 0
         },
-        "gloss": "the altar",
+        "gloss": "The altar",
         "language": "he",
         "lemma": "מִזְבֵּחַ",
         "morph": "HTd/Ncmsa",
@@ -26,7 +111,7 @@
           "existing": "39h",
           "word": 0
         },
-        "gloss": "was wood",
+        "gloss": "wood",
         "language": "he",
         "lemma": "עֵץ",
         "morph": "HNcmsa",
@@ -42,7 +127,7 @@
           "existing": "xlx",
           "word": 0
         },
-        "gloss": "three",
+        "gloss": "was three",
         "language": "he",
         "lemma": "שָׁלֹשׁ",
         "morph": "HAcfsa",
@@ -90,7 +175,7 @@
           "existing": "2rk",
           "word": 0
         },
-        "gloss": "and length its",
+        "gloss": "and its length",
         "language": "he",
         "lemma": "אֹרֶךְ",
         "morph": "HC/Ncmsc/Sp3ms",
@@ -138,7 +223,7 @@
           "existing": "q93",
           "word": 3
         },
-        "gloss": "and corners its",
+        "gloss": "And its corners",
         "language": "he",
         "lemma": "מִקְצֹעַ",
         "morph": "HC/Ncmpc/Sp3ms",
@@ -170,7 +255,7 @@
           "existing": "2rk",
           "word": 0
         },
-        "gloss": "and length its",
+        "gloss": "and its length",
         "language": "he",
         "lemma": "אֹרֶךְ",
         "morph": "HC/Ncmsc/Sp3ms",
@@ -186,7 +271,7 @@
           "existing": "qyr",
           "word": 0
         },
-        "gloss": "and sides its",
+        "gloss": "and its walls",
         "language": "he",
         "lemma": "קִיר",
         "morph": "HC/Ncmpc/Sp3ms",
@@ -218,7 +303,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "and he spoke",
+        "gloss": "And he spoke",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HC/Vpw3ms",
@@ -250,7 +335,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "This",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HPdxms",
@@ -264,6 +349,7 @@
       "analysis": {
         "entry": {
           "existing": "xl7",
+          "sense": "table-of-yahweh",
           "word": 1
         },
         "gloss": "is the table",
@@ -282,7 +368,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -298,7 +384,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "is before",
+        "gloss": "is to the face of",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc",

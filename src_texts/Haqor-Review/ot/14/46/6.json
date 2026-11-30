@@ -1,6 +1,55 @@
 {
   "book": 14,
   "chapter": 46,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And on the day of",
+        "position": 0
+      },
+      {
+        "gloss": "the new moon",
+        "position": 1
+      },
+      {
+        "gloss": "bull",
+        "position": 2
+      },
+      {
+        "gloss": "young",
+        "position": 3
+      },
+      {
+        "gloss": "from the herd",
+        "position": 4
+      },
+      {
+        "gloss": "an unblemished",
+        "position": 5
+      },
+      {
+        "gloss": "and six",
+        "position": 6
+      },
+      {
+        "gloss": "lambs",
+        "position": 7
+      },
+      {
+        "gloss": "and a ram",
+        "position": 8
+      },
+      {
+        "gloss": "perfect",
+        "position": 9
+      },
+      {
+        "gloss": "they shall be",
+        "position": 10
+      }
+    ],
+    "translation": "[And on the day of|0] [the new moon|1]: [an unblemished|5] [young|3] [bull|2] [from the herd|4], [and six|6] [lambs|7] [and a ram|8]; [they shall be|10] [perfect|9]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "and on the day of",
+        "gloss": "And on the day of",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HC/R/Ncmsc",
@@ -24,6 +73,7 @@
       "analysis": {
         "entry": {
           "existing": "7dx",
+          "sense": "new-moon",
           "word": 0
         },
         "gloss": "the new moon",
@@ -42,7 +92,7 @@
           "existing": "prr",
           "word": 0
         },
-        "gloss": "a young bull",
+        "gloss": "bull",
         "language": "he",
         "lemma": "פַּר",
         "morph": "HNcmsa",
@@ -58,7 +108,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "a young one of",
+        "gloss": "young",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -74,7 +124,7 @@
           "existing": "bqr",
           "word": 1
         },
-        "gloss": "cattle",
+        "gloss": "from the herd",
         "language": "he",
         "lemma": "בָּקָר",
         "morph": "HNcbsa",
@@ -90,7 +140,7 @@
           "existing": "tmm",
           "word": 0
         },
-        "gloss": "unblemished",
+        "gloss": "an unblemished",
         "language": "he",
         "lemma": "תָּמִים",
         "morph": "HAampa",
@@ -154,7 +204,7 @@
           "existing": "tmm",
           "word": 0
         },
-        "gloss": "unblemished",
+        "gloss": "perfect",
         "language": "he",
         "lemma": "תָּמִים",
         "morph": "HAampa",
@@ -170,7 +220,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "they will be",
+        "gloss": "they shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3mp",

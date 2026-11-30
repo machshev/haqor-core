@@ -1,6 +1,63 @@
 {
   "book": 14,
   "chapter": 37,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I prophesied",
+        "position": 0
+      },
+      {
+        "gloss": "just as",
+        "position": 1
+      },
+      {
+        "gloss": "I was commanded",
+        "position": 2
+      },
+      {
+        "gloss": "And there was",
+        "position": 3
+      },
+      {
+        "gloss": "a sound",
+        "position": 4
+      },
+      {
+        "gloss": "as I prophesied",
+        "position": 5
+      },
+      {
+        "gloss": "and behold",
+        "position": 6
+      },
+      {
+        "gloss": "a rattling",
+        "position": 7
+      },
+      {
+        "gloss": "And drew near",
+        "position": 8
+      },
+      {
+        "gloss": "the bones",
+        "position": 9
+      },
+      {
+        "gloss": "bone",
+        "position": 10
+      },
+      {
+        "gloss": "to",
+        "position": 11
+      },
+      {
+        "gloss": "its bone",
+        "position": 12
+      }
+    ],
+    "translation": "[And I prophesied|0] [just as|1] [I was commanded|2]. [And there was|3] [a sound|4] [as I prophesied|5], [and behold|6], [a rattling|7]! [And|8] [the bones|9] [drew near|8], [bone|10] [to|11] [its bone|12]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "nb2",
           "word": 1
         },
-        "gloss": "and I prophesied",
+        "gloss": "And I prophesied",
         "language": "he",
         "lemma": "נָבָא",
         "morph": "HC/VNp1cs",
@@ -40,6 +97,7 @@
       "analysis": {
         "entry": {
           "existing": "9wh",
+          "sense": "be-commanded",
           "word": 0
         },
         "gloss": "I was commanded",
@@ -58,7 +116,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it came",
+        "gloss": "And there was",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -90,7 +148,7 @@
           "existing": "nb2",
           "word": 1
         },
-        "gloss": "when prophesied I",
+        "gloss": "as I prophesied",
         "language": "he",
         "lemma": "נָבָא",
         "morph": "HR/VNc/Sp1cs",
@@ -106,7 +164,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "and there!",
+        "gloss": "and behold",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HC/Tm",
@@ -120,6 +178,7 @@
       "analysis": {
         "entry": {
           "existing": "r3x",
+          "sense": "rattling-or-rumbling",
           "word": 1
         },
         "gloss": "a rattling",
@@ -138,7 +197,7 @@
           "existing": "qrb",
           "word": 0
         },
-        "gloss": "and they drew near",
+        "gloss": "And drew near",
         "language": "he",
         "lemma": "קָרַב",
         "morph": "HC/Vqw3fp",
@@ -202,7 +261,7 @@
           "existing": "39m",
           "word": 0
         },
-        "gloss": "bone its",
+        "gloss": "its bone",
         "language": "he",
         "lemma": "עֶצֶם",
         "morph": "HNcfsc/Sp3ms",

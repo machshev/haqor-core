@@ -1,6 +1,67 @@
 {
   "book": 14,
   "chapter": 36,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Not",
+        "position": 0
+      },
+      {
+        "gloss": "for your sake",
+        "position": 1
+      },
+      {
+        "gloss": "I",
+        "position": 2
+      },
+      {
+        "gloss": "am acting",
+        "position": 3
+      },
+      {
+        "gloss": "the declaration of",
+        "position": 4
+      },
+      {
+        "gloss": "the Lord",
+        "position": 5
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 6
+      },
+      {
+        "gloss": "may it be known",
+        "position": 7
+      },
+      {
+        "gloss": "to you",
+        "position": 8
+      },
+      {
+        "gloss": "Be ashamed",
+        "position": 9
+      },
+      {
+        "gloss": "and be humiliated",
+        "position": 10
+      },
+      {
+        "gloss": "because of your ways",
+        "position": 11
+      },
+      {
+        "gloss": "house of",
+        "position": 12
+      },
+      {
+        "gloss": "Israel",
+        "position": 13
+      }
+    ],
+    "translation": "[Not|0] [for your sake|1] [am|3] [I|2] [acting|3]—[the declaration of|4] [the Lord|5] [Yahweh|6]—[may it be known|7] [to you|8]. [Be ashamed|9] [and be humiliated|10] [because of your ways|11], [house of|12] [Israel|13]!"
+  },
   "source": "ot",
   "verse": 32,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "Not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -26,7 +87,7 @@
           "existing": "3nh",
           "word": 2
         },
-        "gloss": "for sake your",
+        "gloss": "for your sake",
         "language": "he",
         "lemma": "מַעַן",
         "morph": "HR/Sp2mp",
@@ -58,7 +119,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "am about to act",
+        "gloss": "am acting",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HVqrmsa",
@@ -74,7 +135,7 @@
           "existing": "n2m",
           "word": 0
         },
-        "gloss": "the utterance of",
+        "gloss": "the declaration of",
         "language": "he",
         "lemma": "נְאֻם",
         "morph": "HNcmsc",
@@ -122,7 +183,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "let it be known",
+        "gloss": "may it be known",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVNi3ms",
@@ -152,9 +213,10 @@
       "analysis": {
         "entry": {
           "existing": "bwx",
+          "sense": "feel-ashamed",
           "word": 0
         },
-        "gloss": "be ashamed",
+        "gloss": "Be ashamed",
         "language": "he",
         "lemma": "בּוֹשׁ",
         "morph": "HVqv2mp",
@@ -186,7 +248,7 @@
           "existing": "drk",
           "word": 0
         },
-        "gloss": "from ways your",
+        "gloss": "because of your ways",
         "language": "he",
         "lemma": "דֶּרֶךְ",
         "morph": "HR/Ncbpc/Sp2mp",
@@ -202,7 +264,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "O house of",
+        "gloss": "house of",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsc",

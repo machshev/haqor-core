@@ -1,6 +1,71 @@
 {
   "book": 14,
   "chapter": 41,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "from the area",
+        "position": 0
+      },
+      {
+        "gloss": "above",
+        "position": 1
+      },
+      {
+        "gloss": "the opening",
+        "position": 2
+      },
+      {
+        "gloss": "and up to",
+        "position": 3
+      },
+      {
+        "gloss": "the house",
+        "position": 4
+      },
+      {
+        "gloss": "inner",
+        "position": 5
+      },
+      {
+        "gloss": "and to the outside",
+        "position": 6
+      },
+      {
+        "gloss": "and to",
+        "position": 7
+      },
+      {
+        "gloss": "all",
+        "position": 8
+      },
+      {
+        "gloss": "the wall",
+        "position": 9
+      },
+      {
+        "gloss": "all",
+        "position": 10
+      },
+      {
+        "gloss": "around",
+        "position": 11
+      },
+      {
+        "gloss": "on the inner",
+        "position": 12
+      },
+      {
+        "gloss": "and on the outer",
+        "position": 13
+      },
+      {
+        "gloss": "all was measured",
+        "position": 14
+      }
+    ],
+    "translation": "[from the area|0] [above|1] [the opening|2] [and up to|3] [the|4] [inner|5] [house|4] [and to the outside|6] [and to|7] [all|8] [the wall|9] [all|10] [around|11], [on the inner|12] [and on the outer|13], [all was measured|14]."
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "over",
+        "gloss": "from the area",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -26,7 +91,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "from above",
+        "gloss": "above",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/R",
@@ -42,7 +107,7 @@
           "existing": "pt7",
           "word": 1
         },
-        "gloss": "the entrance",
+        "gloss": "the opening",
         "language": "he",
         "lemma": "פֶּתַח",
         "morph": "HTd/Ncmsa",
@@ -58,7 +123,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "and to",
+        "gloss": "and up to",
         "language": "he",
         "lemma": "עַד",
         "morph": "HC/R",
@@ -104,6 +169,7 @@
       "analysis": {
         "entry": {
           "existing": "7w9",
+          "sense": "outside-side",
           "word": 0
         },
         "gloss": "and to the outside",
@@ -138,7 +204,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "every",
+        "gloss": "all",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -154,7 +220,7 @@
           "existing": "qyr",
           "word": 0
         },
-        "gloss": "wall",
+        "gloss": "the wall",
         "language": "he",
         "lemma": "קִיר",
         "morph": "HTd/Ncmsa",
@@ -170,7 +236,7 @@
           "existing": "sbb",
           "word": 0
         },
-        "gloss": "all around",
+        "gloss": "all",
         "language": "he",
         "lemma": "סָבִיב",
         "morph": "HNcbsa",
@@ -186,7 +252,7 @@
           "existing": "sbb",
           "word": 0
         },
-        "gloss": "all around",
+        "gloss": "around",
         "language": "he",
         "lemma": "סָבִיב",
         "morph": "HNcbsa",
@@ -202,7 +268,7 @@
           "existing": "pnh",
           "word": 4
         },
-        "gloss": "in the inner part",
+        "gloss": "on the inner",
         "language": "he",
         "lemma": "פְּנִימִי",
         "morph": "HRd/Aamsa",
@@ -218,7 +284,7 @@
           "existing": "7w9",
           "word": 1
         },
-        "gloss": "and in the outer part",
+        "gloss": "and on the outer",
         "language": "he",
         "lemma": "חִיצוֹן",
         "morph": "HC/Rd/Aamsa",
@@ -234,7 +300,7 @@
           "existing": "mdd",
           "word": 0
         },
-        "gloss": "measurements",
+        "gloss": "all was measured",
         "language": "he",
         "lemma": "מִדָּה",
         "morph": "HNcfpa",

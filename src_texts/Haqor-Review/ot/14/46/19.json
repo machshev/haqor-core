@@ -1,6 +1,83 @@
 {
   "book": 14,
   "chapter": 46,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he brought me",
+        "position": 0
+      },
+      {
+        "gloss": "in the entrance",
+        "position": 1
+      },
+      {
+        "gloss": "that was",
+        "position": 2
+      },
+      {
+        "gloss": "at",
+        "position": 3
+      },
+      {
+        "gloss": "the shoulder of",
+        "position": 4
+      },
+      {
+        "gloss": "the gate",
+        "position": 5
+      },
+      {
+        "gloss": "to",
+        "position": 6
+      },
+      {
+        "gloss": "the chambers of",
+        "position": 7
+      },
+      {
+        "gloss": "the holiness",
+        "position": 8
+      },
+      {
+        "gloss": "to",
+        "position": 9
+      },
+      {
+        "gloss": "the priests",
+        "position": 10
+      },
+      {
+        "gloss": "the ones facing",
+        "position": 11
+      },
+      {
+        "gloss": "northward",
+        "position": 12
+      },
+      {
+        "gloss": "And behold",
+        "position": 13
+      },
+      {
+        "gloss": "there",
+        "position": 14
+      },
+      {
+        "gloss": "a place was",
+        "position": 15
+      },
+      {
+        "gloss": "in their recesses",
+        "position": 16
+      },
+      {
+        "gloss": "westward",
+        "position": 17
+      }
+    ],
+    "translation": "[And he brought me|0] [in the entrance|1] [that|2] {[was|2]} [at|3] [the shoulder of|4] [the gate|5], [to|6] [the chambers of|7] [the holiness|8], [to|9] [the priests|10], [the ones facing|11] [northward|12]. [And behold|13], [a place was|15] [there|14] [in their recesses|16] [westward|17]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he brought me",
+        "gloss": "And he brought me",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vhw3ms/Sp1cs",
@@ -42,7 +119,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that was",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -58,7 +135,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "was at",
+        "gloss": "at",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -74,7 +151,7 @@
           "existing": "ktp",
           "word": 0
         },
-        "gloss": "the side of",
+        "gloss": "the shoulder of",
         "language": "he",
         "lemma": "כָּתֵף",
         "morph": "HNcfsc",
@@ -122,7 +199,7 @@
           "existing": "lxk",
           "word": 0
         },
-        "gloss": "the rooms of",
+        "gloss": "the chambers of",
         "language": "he",
         "lemma": "לִשְׁכָּה",
         "morph": "HTd/Ncfpc",
@@ -138,7 +215,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "holiness",
+        "gloss": "the holiness",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HTd/Ncmsa",
@@ -184,9 +261,10 @@
       "analysis": {
         "entry": {
           "existing": "pnh",
+          "sense": "panah-facing",
           "word": 3
         },
-        "gloss": "which were facing",
+        "gloss": "the ones facing",
         "language": "he",
         "lemma": "פָּנָה",
         "morph": "HTd/Vqrfpa",
@@ -202,7 +280,7 @@
           "existing": "9pn",
           "word": 0
         },
-        "gloss": "north -ward",
+        "gloss": "northward",
         "language": "he",
         "lemma": "צָפוֹן",
         "morph": "HNcfsa/Sd",
@@ -218,7 +296,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "and there!",
+        "gloss": "And behold",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HC/Tm",
@@ -234,7 +312,7 @@
           "existing": "xm",
           "word": 1
         },
-        "gloss": "was there",
+        "gloss": "there",
         "language": "he",
         "lemma": "שָׁם",
         "morph": "HD",
@@ -250,7 +328,7 @@
           "existing": "qwm",
           "word": 1
         },
-        "gloss": "a place",
+        "gloss": "a place was",
         "language": "he",
         "lemma": "מָקוֹם",
         "morph": "HNcmsa",
@@ -266,7 +344,7 @@
           "existing": "yrk",
           "word": 1
         },
-        "gloss": "in the remotest parts",
+        "gloss": "in their recesses",
         "language": "he",
         "lemma": "יַרְכָה",
         "morph": "HRd/Ncfda",
@@ -282,7 +360,7 @@
           "existing": "ymm",
           "word": 0
         },
-        "gloss": "west -ward",
+        "gloss": "westward",
         "language": "he",
         "lemma": "יָם",
         "morph": "HNcmsa/Sd",

@@ -1,6 +1,91 @@
 {
   "book": 14,
   "chapter": 47,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it will be",
+        "position": 0
+      },
+      {
+        "gloss": "will stand",
+        "position": 1
+      },
+      {
+        "gloss": "beside it",
+        "position": 2
+      },
+      {
+        "gloss": "fishermen",
+        "position": 3
+      },
+      {
+        "gloss": "from En",
+        "position": 4
+      },
+      {
+        "gloss": "Gedi",
+        "position": 5
+      },
+      {
+        "gloss": "and to",
+        "position": 6
+      },
+      {
+        "gloss": "En",
+        "position": 7
+      },
+      {
+        "gloss": "Eglaim",
+        "position": 8
+      },
+      {
+        "gloss": "a spreading place",
+        "position": 9
+      },
+      {
+        "gloss": "for nets",
+        "position": 10
+      },
+      {
+        "gloss": "they will be",
+        "position": 11
+      },
+      {
+        "gloss": "According to its kind",
+        "position": 12
+      },
+      {
+        "gloss": "will be",
+        "position": 13
+      },
+      {
+        "gloss": "their fish",
+        "position": 14
+      },
+      {
+        "gloss": "like the fish of",
+        "position": 15
+      },
+      {
+        "gloss": "the Sea",
+        "position": 16
+      },
+      {
+        "gloss": "Great",
+        "position": 17
+      },
+      {
+        "gloss": "many",
+        "position": 18
+      },
+      {
+        "gloss": "very",
+        "position": 19
+      }
+    ],
+    "translation": "[And it will be|0], [fishermen|3] [will stand|1] [beside it|2]; [from En|4] [Gedi|5] [and to|6] [En|7] [Eglaim|8] [they will be|11] [a spreading place|9] [for nets|10]. [According to its kind|12] [their fish|14] [will be|13], [like the fish of|15] [the|16] [Great|17] [Sea|16], [very|19] [many|18]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it will be",
+        "gloss": "And it will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqq3ms",
@@ -26,7 +111,7 @@
           "existing": "3md",
           "word": 0
         },
-        "gloss": "they have stood",
+        "gloss": "will stand",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HVqp3cp",
@@ -42,7 +127,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "at it",
+        "gloss": "beside it",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp3ms",
@@ -56,6 +141,7 @@
       "analysis": {
         "entry": {
           "existing": "dgh",
+          "sense": "fisherman",
           "word": 4
         },
         "gloss": "fishermen",
@@ -124,7 +210,7 @@
           },
           "word": 0
         },
-        "gloss": "En-",
+        "gloss": "En",
         "language": "he",
         "lemma": "עֵין עֶגְלַיִם",
         "morph": "HNp",
@@ -143,7 +229,7 @@
           },
           "word": 0
         },
-        "gloss": "eglaim",
+        "gloss": "Eglaim",
         "language": "he",
         "lemma": "עֵין עֶגְלַיִם",
         "morph": "HNp",
@@ -208,9 +294,10 @@
       "analysis": {
         "entry": {
           "existing": "myn",
+          "sense": "kind-variety",
           "word": 0
         },
-        "gloss": "to kind its",
+        "gloss": "According to its kind",
         "language": "he",
         "lemma": "מִין",
         "morph": "HR/Ncmsc/Sp3fs",
@@ -226,7 +313,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will be",
+        "gloss": "will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3fs",
@@ -242,7 +329,7 @@
           "existing": "dgh",
           "word": 1
         },
-        "gloss": "fish their",
+        "gloss": "their fish",
         "language": "he",
         "lemma": "דָּגָה",
         "morph": "HNcfsc/Sp3mp",
@@ -274,7 +361,7 @@
           "existing": "ymm",
           "word": 0
         },
-        "gloss": "the sea",
+        "gloss": "the Sea",
         "language": "he",
         "lemma": "יָם",
         "morph": "HTd/Ncmsa",
@@ -290,7 +377,7 @@
           "existing": "gdl",
           "word": 0
         },
-        "gloss": "great",
+        "gloss": "Great",
         "language": "he",
         "lemma": "גָּדוֹל",
         "morph": "HTd/Aamsa",

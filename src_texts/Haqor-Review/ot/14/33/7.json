@@ -1,6 +1,63 @@
 {
   "book": 14,
   "chapter": 33,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you",
+        "position": 0
+      },
+      {
+        "gloss": "son of",
+        "position": 1
+      },
+      {
+        "gloss": "man",
+        "position": 2
+      },
+      {
+        "gloss": "a watchman",
+        "position": 3
+      },
+      {
+        "gloss": "I have appointed you",
+        "position": 4
+      },
+      {
+        "gloss": "for the house of",
+        "position": 5
+      },
+      {
+        "gloss": "Israel",
+        "position": 6
+      },
+      {
+        "gloss": "And you will hear",
+        "position": 7
+      },
+      {
+        "gloss": "from my mouth",
+        "position": 8
+      },
+      {
+        "gloss": "a word",
+        "position": 9
+      },
+      {
+        "gloss": "and you will warn",
+        "position": 10
+      },
+      {
+        "gloss": "them",
+        "position": 11
+      },
+      {
+        "gloss": "from me",
+        "position": 12
+      }
+    ],
+    "translation": "[And you|0], [son of|1] [man|2]—[I have appointed you|4] [a watchman|3] [for the house of|5] [Israel|6]. [And you will hear|7] [a word|9] [from my mouth|8], [and you will warn|10] [them|11] [from me|12]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "2nt",
           "word": 0
         },
-        "gloss": "and you",
+        "gloss": "And you",
         "language": "he",
         "lemma": "אַתָּה",
         "morph": "HC/Pp2ms",
@@ -26,7 +83,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "O son of",
+        "gloss": "son of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -42,7 +99,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "humankind",
+        "gloss": "man",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HNcmsa",
@@ -122,7 +179,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "and you will hear",
+        "gloss": "And you will hear",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HC/Vqq2ms",
@@ -138,7 +195,7 @@
           "existing": "ph",
           "word": 0
         },
-        "gloss": "from mouth my",
+        "gloss": "from my mouth",
         "language": "he",
         "lemma": "פֶּה",
         "morph": "HR/Ncmsc/Sp1cs",
@@ -168,6 +225,7 @@
       "analysis": {
         "entry": {
           "existing": "zhr",
+          "sense": "warn-instruct",
           "word": 0
         },
         "gloss": "and you will warn",
@@ -186,7 +244,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← them",
+        "gloss": "them",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3mp",

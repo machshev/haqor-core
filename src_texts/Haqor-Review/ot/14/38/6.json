@@ -1,6 +1,63 @@
 {
   "book": 14,
   "chapter": 38,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Gomer",
+        "position": 0
+      },
+      {
+        "gloss": "and all of",
+        "position": 1
+      },
+      {
+        "gloss": "its troops",
+        "position": 2
+      },
+      {
+        "gloss": "Beth",
+        "position": 3
+      },
+      {
+        "gloss": "Togarmah",
+        "position": 4
+      },
+      {
+        "gloss": "from the recesses of",
+        "position": 5
+      },
+      {
+        "gloss": "the north",
+        "position": 6
+      },
+      {
+        "gloss": "and",
+        "position": 7
+      },
+      {
+        "gloss": "all of",
+        "position": 8
+      },
+      {
+        "gloss": "its troops",
+        "position": 9
+      },
+      {
+        "gloss": "peoples",
+        "position": 10
+      },
+      {
+        "gloss": "many",
+        "position": 11
+      },
+      {
+        "gloss": "are with you",
+        "position": 12
+      }
+    ],
+    "translation": "[Gomer|0] [and all of|1] [its troops|2], [Beth|3] [Togarmah|4] {[from|5]} [the recesses of|5] [the north|6] [and|7] [all of|8] [its troops|9]—[many|11] [peoples|10] {[are|12]} [with you|12]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -26,7 +83,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "and all",
+        "gloss": "and all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/Ncmsc",
@@ -44,7 +101,7 @@
           },
           "word": 0
         },
-        "gloss": "troops its",
+        "gloss": "its troops",
         "language": "he",
         "lemma": "אֲגַף",
         "morph": "HNcmpc/Sp3fs",
@@ -93,7 +150,7 @@
           "existing": "yrk",
           "word": 1
         },
-        "gloss": "the remotest parts of",
+        "gloss": "from the recesses of",
         "language": "he",
         "lemma": "יַרְכָה",
         "morph": "HNcfdc",
@@ -107,6 +164,7 @@
       "analysis": {
         "entry": {
           "existing": "9pn",
+          "sense": "north-region",
           "word": 0
         },
         "gloss": "the north",
@@ -125,7 +183,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -141,7 +199,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -159,7 +217,7 @@
           },
           "word": 0
         },
-        "gloss": "troops its",
+        "gloss": "its troops",
         "language": "he",
         "lemma": "אֲגַף",
         "morph": "HNcmpc/Sp3ms",
@@ -207,7 +265,7 @@
           "existing": "2t",
           "word": 1
         },
-        "gloss": "will be with you",
+        "gloss": "are with you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HR/Sp2fs",

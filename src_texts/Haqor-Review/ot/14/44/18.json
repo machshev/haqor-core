@@ -1,6 +1,63 @@
 {
   "book": 14,
   "chapter": 44,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Headdresses of",
+        "position": 0
+      },
+      {
+        "gloss": "linen",
+        "position": 1
+      },
+      {
+        "gloss": "shall be",
+        "position": 2
+      },
+      {
+        "gloss": "on",
+        "position": 3
+      },
+      {
+        "gloss": "their head",
+        "position": 4
+      },
+      {
+        "gloss": "and undergarments of",
+        "position": 5
+      },
+      {
+        "gloss": "linen",
+        "position": 6
+      },
+      {
+        "gloss": "shall be",
+        "position": 7
+      },
+      {
+        "gloss": "on",
+        "position": 8
+      },
+      {
+        "gloss": "their loins",
+        "position": 9
+      },
+      {
+        "gloss": "not",
+        "position": 10
+      },
+      {
+        "gloss": "They shall gird themselves",
+        "position": 11
+      },
+      {
+        "gloss": "with sweat",
+        "position": 12
+      }
+    ],
+    "translation": "[Headdresses of|0] [linen|1] [shall be|2] [on|3] [their head|4], [and undergarments of|5] [linen|6] [shall be|7] [on|8] [their loins|9]. [They shall|11] [not|10] [gird themselves|11] [with sweat|12]."
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -8,9 +65,10 @@
       "analysis": {
         "entry": {
           "existing": "p2r",
+          "sense": "headdress",
           "word": 2
         },
-        "gloss": "head-dresses of",
+        "gloss": "Headdresses of",
         "language": "he",
         "lemma": "פְּאֵר",
         "morph": "HNcmpc",
@@ -42,7 +100,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "they will be",
+        "gloss": "shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3mp",
@@ -74,7 +132,7 @@
           "existing": "r2x",
           "word": 0
         },
-        "gloss": "head their",
+        "gloss": "their head",
         "language": "he",
         "lemma": "רֹאשׁ",
         "morph": "HNcmsc/Sp3mp",
@@ -88,6 +146,7 @@
       "analysis": {
         "entry": {
           "existing": "kns",
+          "sense": "drawers",
           "word": 1
         },
         "gloss": "and undergarments of",
@@ -122,7 +181,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "they will be",
+        "gloss": "shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3mp",
@@ -154,7 +213,7 @@
           "existing": "mtn",
           "word": 0
         },
-        "gloss": "loins their",
+        "gloss": "their loins",
         "language": "he",
         "lemma": "מַתְנַיִם",
         "morph": "HNcmdc/Sp3mp",
@@ -186,7 +245,7 @@
           "existing": "7gr",
           "word": 0
         },
-        "gloss": "they will gird themselves",
+        "gloss": "They shall gird themselves",
         "language": "he",
         "lemma": "חָגַר",
         "morph": "HVqi3mp",

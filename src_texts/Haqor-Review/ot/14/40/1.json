@@ -1,6 +1,111 @@
 {
   "book": 14,
   "chapter": 40,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In twenty",
+        "position": 0
+      },
+      {
+        "gloss": "five",
+        "position": 1
+      },
+      {
+        "gloss": "year",
+        "position": 2
+      },
+      {
+        "gloss": "of our exile",
+        "position": 3
+      },
+      {
+        "gloss": "at the beginning of",
+        "position": 4
+      },
+      {
+        "gloss": "the year",
+        "position": 5
+      },
+      {
+        "gloss": "on the tenth of",
+        "position": 6
+      },
+      {
+        "gloss": "the month",
+        "position": 7
+      },
+      {
+        "gloss": "and four more",
+        "position": 8
+      },
+      {
+        "gloss": "ten",
+        "position": 9
+      },
+      {
+        "gloss": "years",
+        "position": 10
+      },
+      {
+        "gloss": "after",
+        "position": 11
+      },
+      {
+        "gloss": "the time when",
+        "position": 12
+      },
+      {
+        "gloss": "was struck",
+        "position": 13
+      },
+      {
+        "gloss": "the city",
+        "position": 14
+      },
+      {
+        "gloss": "on same",
+        "position": 15
+      },
+      {
+        "gloss": "day",
+        "position": 16
+      },
+      {
+        "gloss": "this",
+        "position": 17
+      },
+      {
+        "gloss": "was",
+        "position": 18
+      },
+      {
+        "gloss": "upon me",
+        "position": 19
+      },
+      {
+        "gloss": "the hand of",
+        "position": 20
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 21
+      },
+      {
+        "gloss": "and he brought",
+        "position": 22
+      },
+      {
+        "gloss": "me",
+        "position": 23
+      },
+      {
+        "gloss": "there",
+        "position": 24
+      }
+    ],
+    "translation": "[In|0] [year|2] [twenty|0]-[five|1] [of our exile|3] [at the beginning of|4] [the year|5] [on the tenth of|6] [the month|7], [ten|9] [years|10] [and four more|8] [after|11] [the time when|12] [the city|14] [was struck|13], [on|15] [this|17] [same|15] [day|16], [the hand of|20] [Yahweh|21] [was|18] [upon me|19] [and he brought|22] [me|23] [there|24]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +115,7 @@
           "existing": "3cr",
           "word": 1
         },
-        "gloss": "in twenty",
+        "gloss": "In twenty",
         "language": "he",
         "lemma": "עֶשְׂרִים",
         "morph": "HR/Acbpa",
@@ -26,7 +131,7 @@
           "existing": "7mx",
           "word": 0
         },
-        "gloss": "and five",
+        "gloss": "five",
         "language": "he",
         "lemma": "חָמֵשׁ",
         "morph": "HC/Acfsa",
@@ -56,9 +161,10 @@
       "analysis": {
         "entry": {
           "existing": "glh",
+          "sense": "exile-captivity",
           "word": 2
         },
-        "gloss": "of exile our",
+        "gloss": "of our exile",
         "language": "he",
         "lemma": "גָּלוּת",
         "morph": "HR/Ncfsc/Sp1cp",
@@ -104,9 +210,10 @@
       "analysis": {
         "entry": {
           "existing": "3cr",
+          "sense": "tenth-day",
           "word": 6
         },
-        "gloss": "on the ten",
+        "gloss": "on the tenth of",
         "language": "he",
         "lemma": "עָשׂוֹר",
         "morph": "HRd/Ncmsa",
@@ -122,7 +229,7 @@
           "existing": "7dx",
           "word": 0
         },
-        "gloss": "of the month",
+        "gloss": "the month",
         "language": "he",
         "lemma": "חֹדֶשׁ",
         "morph": "HRd/Ncmsa",
@@ -138,7 +245,7 @@
           "existing": "rb3",
           "word": 0
         },
-        "gloss": "in four-",
+        "gloss": "and four more",
         "language": "he",
         "lemma": "אַרְבַּע",
         "morph": "HR/Acfsa",
@@ -154,7 +261,7 @@
           "existing": "3cr",
           "word": 0
         },
-        "gloss": "teen",
+        "gloss": "ten",
         "language": "he",
         "lemma": "עָשָׂר",
         "morph": "HAcfsa",
@@ -170,7 +277,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "year",
+        "gloss": "years",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HNcfsa",
@@ -202,7 +309,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "the time when",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -216,9 +323,10 @@
       "analysis": {
         "entry": {
           "existing": "nkh",
+          "sense": "city-struck",
           "word": 0
         },
-        "gloss": "it was struck down",
+        "gloss": "was struck",
         "language": "he",
         "lemma": "נָכָה",
         "morph": "HVHp3fs",
@@ -248,9 +356,10 @@
       "analysis": {
         "entry": {
           "existing": "39m",
+          "sense": "very-self",
           "word": 0
         },
-        "gloss": "on the substance of",
+        "gloss": "on same",
         "language": "he",
         "lemma": "עֶצֶם",
         "morph": "HR/Ncfsc",
@@ -266,7 +375,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "the day",
+        "gloss": "day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HTd/Ncmsa",
@@ -298,7 +407,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it was",
+        "gloss": "was",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3fs",
@@ -314,7 +423,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on me",
+        "gloss": "upon me",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp1cs",
@@ -378,7 +487,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← me",
+        "gloss": "me",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp1cs",
@@ -394,7 +503,7 @@
           "existing": "xm",
           "word": 1
         },
-        "gloss": "there towards",
+        "gloss": "there",
         "language": "he",
         "lemma": "שָׁם",
         "morph": "HD/Sd",

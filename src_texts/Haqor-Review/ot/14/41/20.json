@@ -1,6 +1,47 @@
 {
   "book": 14,
   "chapter": 41,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "From the ground",
+        "position": 0
+      },
+      {
+        "gloss": "up to",
+        "position": 1
+      },
+      {
+        "gloss": "above",
+        "position": 2
+      },
+      {
+        "gloss": "the opening",
+        "position": 3
+      },
+      {
+        "gloss": "the cherubs",
+        "position": 4
+      },
+      {
+        "gloss": "and the palm trees",
+        "position": 5
+      },
+      {
+        "gloss": "were made",
+        "position": 6
+      },
+      {
+        "gloss": "including the wall of",
+        "position": 7
+      },
+      {
+        "gloss": "the nave",
+        "position": 8
+      }
+    ],
+    "translation": "[From the ground|0] [up to|1] [above|2] [the opening|3] [the cherubs|4] [and the palm trees|5] [were made|6], [including the wall of|7] [the nave|8]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "from the ground",
+        "gloss": "From the ground",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HR/Td/Ncbsa",
@@ -26,7 +67,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "up to",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -42,7 +83,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "from above",
+        "gloss": "above",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/R",
@@ -58,7 +99,7 @@
           "existing": "pt7",
           "word": 1
         },
-        "gloss": "the entrance",
+        "gloss": "the opening",
         "language": "he",
         "lemma": "פֶּתַח",
         "morph": "HTd/Ncmsa",
@@ -74,7 +115,7 @@
           "existing": "krb",
           "word": 0
         },
-        "gloss": "the cherubim",
+        "gloss": "the cherubs",
         "language": "he",
         "lemma": "כְּרוּב",
         "morph": "HTd/Ncmpa",
@@ -88,6 +129,7 @@
       "analysis": {
         "entry": {
           "existing": "tmr",
+          "sense": "palm-figure",
           "word": 1
         },
         "gloss": "and the palm trees",
@@ -122,7 +164,7 @@
           "existing": "qyr",
           "word": 0
         },
-        "gloss": "and the wall of",
+        "gloss": "including the wall of",
         "language": "he",
         "lemma": "קִיר",
         "morph": "HC/Ncmsc",
@@ -138,7 +180,7 @@
           "existing": "hykl",
           "word": 0
         },
-        "gloss": "the temple of",
+        "gloss": "the nave",
         "language": "he",
         "lemma": "הֵיכָל",
         "morph": "HTd/Ncmsa",

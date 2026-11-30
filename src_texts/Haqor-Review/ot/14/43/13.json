@@ -1,6 +1,91 @@
 {
   "book": 14,
   "chapter": 43,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And these",
+        "position": 0
+      },
+      {
+        "gloss": "are the measurements of",
+        "position": 1
+      },
+      {
+        "gloss": "the altar",
+        "position": 2
+      },
+      {
+        "gloss": "in cubits",
+        "position": 3
+      },
+      {
+        "gloss": "a cubit",
+        "position": 4
+      },
+      {
+        "gloss": "is a cubit",
+        "position": 5
+      },
+      {
+        "gloss": "and a handbreadth",
+        "position": 6
+      },
+      {
+        "gloss": "and a bosom",
+        "position": 7
+      },
+      {
+        "gloss": "is the cubit",
+        "position": 8
+      },
+      {
+        "gloss": "and a cubit",
+        "position": 9
+      },
+      {
+        "gloss": "in width",
+        "position": 10
+      },
+      {
+        "gloss": "and its border",
+        "position": 11
+      },
+      {
+        "gloss": "to",
+        "position": 12
+      },
+      {
+        "gloss": "its lip",
+        "position": 13
+      },
+      {
+        "gloss": "around",
+        "position": 14
+      },
+      {
+        "gloss": "is span",
+        "position": 15
+      },
+      {
+        "gloss": "one",
+        "position": 16
+      },
+      {
+        "gloss": "And this",
+        "position": 17
+      },
+      {
+        "gloss": "is the base of",
+        "position": 18
+      },
+      {
+        "gloss": "the altar",
+        "position": 19
+      }
+    ],
+    "translation": "[And these|0] {[are|1]} [the measurements of|1] [the altar|2] [in cubits|3] ([a cubit|4] {[is|5]} [a cubit|5] [and a handbreadth|6]): [and a bosom|7] {[is|8]} [the cubit|8], [and a cubit|9] {[in|10]} [width|10], [and its border|11] [to|12] [its lip|13] [around|14] {[is|15]} [one|16] [span|15]. [And this|17] {[is|18]} [the base of|18] [the altar|19]:"
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "2lh",
           "word": 2
         },
-        "gloss": "and these",
+        "gloss": "And these",
         "language": "he",
         "lemma": "אֵלֶּה",
         "morph": "HC/Pdxcp",
@@ -58,7 +143,7 @@
           "existing": "2mm",
           "word": 0
         },
-        "gloss": "by cubits",
+        "gloss": "in cubits",
         "language": "he",
         "lemma": "אַמָּה",
         "morph": "HRd/Ncfpa",
@@ -106,7 +191,7 @@
           "existing": "6p7",
           "word": 0
         },
-        "gloss": "and a hand breadth",
+        "gloss": "and a handbreadth",
         "language": "he",
         "lemma": "טֹפַח",
         "morph": "HC/Ncmsa",
@@ -122,7 +207,7 @@
           "existing": "7wq",
           "word": 0
         },
-        "gloss": "and a gutter",
+        "gloss": "and a bosom",
         "language": "he",
         "lemma": "חֵיק",
         "morph": "HC/Ncmsc",
@@ -154,7 +239,7 @@
           "existing": "2mm",
           "word": 0
         },
-        "gloss": "and is a cubit",
+        "gloss": "and a cubit",
         "language": "he",
         "lemma": "אַמָּה",
         "morph": "HC/Ncfsa",
@@ -170,7 +255,7 @@
           "existing": "r7b",
           "word": 0
         },
-        "gloss": "the breadth",
+        "gloss": "in width",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HNcmsa",
@@ -184,9 +269,10 @@
       "analysis": {
         "entry": {
           "existing": "gbl",
+          "sense": "rim",
           "word": 0
         },
-        "gloss": "and border its",
+        "gloss": "and its border",
         "language": "he",
         "lemma": "גְּבוּל",
         "morph": "HC/Ncmsc/Sp3fs",
@@ -216,9 +302,10 @@
       "analysis": {
         "entry": {
           "existing": "cph",
+          "sense": "edge-shore",
           "word": 0
         },
-        "gloss": "edge its",
+        "gloss": "its lip",
         "language": "he",
         "lemma": "שָׂפָה",
         "morph": "HNcfsc/Sp3fs",
@@ -248,9 +335,10 @@
       "analysis": {
         "entry": {
           "existing": "zrh",
+          "sense": "span",
           "word": 2
         },
-        "gloss": "a span",
+        "gloss": "is span",
         "language": "he",
         "lemma": "זֶרֶת",
         "morph": "HNcfsc",
@@ -282,7 +370,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "and this",
+        "gloss": "And this",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HC/Pdxms",
@@ -296,9 +384,10 @@
       "analysis": {
         "entry": {
           "existing": "gbb",
+          "sense": "structure",
           "word": 0
         },
-        "gloss": "is the mound of",
+        "gloss": "is the base of",
         "language": "he",
         "lemma": "גַּב",
         "morph": "HNcbsc",

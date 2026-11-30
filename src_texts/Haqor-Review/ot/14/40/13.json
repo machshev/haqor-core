@@ -1,6 +1,63 @@
 {
   "book": 14,
   "chapter": 40,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he measured",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the gate",
+        "position": 2
+      },
+      {
+        "gloss": "from the roof of",
+        "position": 3
+      },
+      {
+        "gloss": "the recess",
+        "position": 4
+      },
+      {
+        "gloss": "to its roof",
+        "position": 5
+      },
+      {
+        "gloss": "in width",
+        "position": 6
+      },
+      {
+        "gloss": "twenty",
+        "position": 7
+      },
+      {
+        "gloss": "five",
+        "position": 8
+      },
+      {
+        "gloss": "cubits",
+        "position": 9
+      },
+      {
+        "gloss": "an opening",
+        "position": 10
+      },
+      {
+        "gloss": "in front of",
+        "position": 11
+      },
+      {
+        "gloss": "an opening",
+        "position": 12
+      }
+    ],
+    "translation": "[And he measured|0] {([object|1])} [the gate|2] [from the roof of|3] [the recess|4] [to its roof|5], {[in|6]} [width|6] [twenty|7]-[five|8] [cubits|9], [an opening|10] [in front of|11] [an opening|12]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "mdd",
           "word": 1
         },
-        "gloss": "and he measured",
+        "gloss": "And he measured",
         "language": "he",
         "lemma": "מָדַד",
         "morph": "HC/Vqw3ms",
@@ -26,7 +83,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -74,7 +131,7 @@
           "existing": "t2",
           "word": 0
         },
-        "gloss": "the chamber",
+        "gloss": "the recess",
         "language": "he",
         "lemma": "תָּא",
         "morph": "HTd/Ncmsa",
@@ -90,7 +147,7 @@
           "existing": "gg",
           "word": 0
         },
-        "gloss": "to roof its",
+        "gloss": "to its roof",
         "language": "he",
         "lemma": "גָּג",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -106,7 +163,7 @@
           "existing": "r7b",
           "word": 0
         },
-        "gloss": "breadth",
+        "gloss": "in width",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HNcmsa",
@@ -138,7 +195,7 @@
           "existing": "7mx",
           "word": 0
         },
-        "gloss": "and five",
+        "gloss": "five",
         "language": "he",
         "lemma": "חָמֵשׁ",
         "morph": "HC/Acfsa",
@@ -170,7 +227,7 @@
           "existing": "pt7",
           "word": 1
         },
-        "gloss": "entrance",
+        "gloss": "an opening",
         "language": "he",
         "lemma": "פֶּתַח",
         "morph": "HNcmsa",
@@ -184,9 +241,10 @@
       "analysis": {
         "entry": {
           "existing": "ngd",
+          "sense": "opposite",
           "word": 1
         },
-        "gloss": "before",
+        "gloss": "in front of",
         "language": "he",
         "lemma": "נֶגֶד",
         "morph": "HR",
@@ -202,7 +260,7 @@
           "existing": "pt7",
           "word": 1
         },
-        "gloss": "entrance",
+        "gloss": "an opening",
         "language": "he",
         "lemma": "פֶּתַח",
         "morph": "HNcmsa",

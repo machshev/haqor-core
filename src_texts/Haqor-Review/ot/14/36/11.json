@@ -1,6 +1,71 @@
 {
   "book": 14,
   "chapter": 36,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I will multiply",
+        "position": 0
+      },
+      {
+        "gloss": "on you",
+        "position": 1
+      },
+      {
+        "gloss": "man",
+        "position": 2
+      },
+      {
+        "gloss": "and beast",
+        "position": 3
+      },
+      {
+        "gloss": "and they will multiply",
+        "position": 4
+      },
+      {
+        "gloss": "and be fruitful",
+        "position": 5
+      },
+      {
+        "gloss": "And I will cause to dwell",
+        "position": 6
+      },
+      {
+        "gloss": "you",
+        "position": 7
+      },
+      {
+        "gloss": "as in your former times",
+        "position": 8
+      },
+      {
+        "gloss": "and I will do good",
+        "position": 9
+      },
+      {
+        "gloss": "more than in your beginnings",
+        "position": 10
+      },
+      {
+        "gloss": "And you will know",
+        "position": 11
+      },
+      {
+        "gloss": "that",
+        "position": 12
+      },
+      {
+        "gloss": "I am",
+        "position": 13
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 14
+      }
+    ],
+    "translation": "[And I will multiply|0] [on you|1] [man|2] [and beast|3], [and they will multiply|4] [and be fruitful|5]. [And I will cause|6] [you|7] [to dwell|6] [as in your former times|8], [and I will do good|9] [more than in your beginnings|10]. [And you will know|11] [that|12] [I am|13] [Yahweh|14]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "rbh",
           "word": 0
         },
-        "gloss": "and I will multiply",
+        "gloss": "And I will multiply",
         "language": "he",
         "lemma": "רָבָה",
         "morph": "HC/Vhq1cs",
@@ -42,7 +107,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "humans",
+        "gloss": "man",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HNcmsa",
@@ -58,7 +123,7 @@
           "existing": "bhm",
           "word": 0
         },
-        "gloss": "and animals",
+        "gloss": "and beast",
         "language": "he",
         "lemma": "בְּהֵמָה",
         "morph": "HC/Ncfsa",
@@ -74,7 +139,7 @@
           "existing": "rbh",
           "word": 0
         },
-        "gloss": "and they will increase",
+        "gloss": "and they will multiply",
         "language": "he",
         "lemma": "רָבָה",
         "morph": "HC/Vqq3cp",
@@ -88,9 +153,10 @@
       "analysis": {
         "entry": {
           "existing": "prh",
+          "sense": "be-fruitful",
           "word": 1
         },
-        "gloss": "and they will be fruitful",
+        "gloss": "and be fruitful",
         "language": "he",
         "lemma": "פָּרָה",
         "morph": "HC/Vqq3cp",
@@ -104,9 +170,10 @@
       "analysis": {
         "entry": {
           "existing": "yxb",
+          "sense": "settle",
           "word": 0
         },
-        "gloss": "and I will cause to dwell",
+        "gloss": "And I will cause to dwell",
         "language": "he",
         "lemma": "יָשַׁב",
         "morph": "HC/Vhq1cs",
@@ -122,7 +189,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2mp",
@@ -136,9 +203,10 @@
       "analysis": {
         "entry": {
           "existing": "qdm",
+          "sense": "qadmah-former",
           "word": 5
         },
-        "gloss": "like former state your",
+        "gloss": "as in your former times",
         "language": "he",
         "lemma": "קַדְמָה",
         "morph": "HR/Ncfpc/Sp2mp",
@@ -152,6 +220,7 @@
       "analysis": {
         "entry": {
           "existing": "6wb",
+          "sense": "do-good-to-someone",
           "word": 3
         },
         "gloss": "and I will do good",
@@ -168,9 +237,10 @@
       "analysis": {
         "entry": {
           "existing": "r2x",
+          "sense": "beginnings-former-time",
           "word": 6
         },
-        "gloss": "more than beginnings your",
+        "gloss": "more than in your beginnings",
         "language": "he",
         "lemma": "רִאשָׁה",
         "morph": "HR/Ncfpc/Sp2mp",
@@ -186,7 +256,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "and you will know",
+        "gloss": "And you will know",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HC/Vqq2mp",
@@ -218,7 +288,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "I",
+        "gloss": "I am",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HPp1cs",
@@ -234,7 +304,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "am Yahweh",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",

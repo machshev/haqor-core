@@ -1,6 +1,95 @@
 {
   "book": 14,
   "chapter": 44,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And they shall be",
+        "position": 0
+      },
+      {
+        "gloss": "in my holy place",
+        "position": 1
+      },
+      {
+        "gloss": "ones ministering",
+        "position": 2
+      },
+      {
+        "gloss": "overseers",
+        "position": 3
+      },
+      {
+        "gloss": "to",
+        "position": 4
+      },
+      {
+        "gloss": "the gates of",
+        "position": 5
+      },
+      {
+        "gloss": "the house",
+        "position": 6
+      },
+      {
+        "gloss": "and ones ministering to",
+        "position": 7
+      },
+      {
+        "gloss": "object",
+        "position": 8
+      },
+      {
+        "gloss": "the house",
+        "position": 9
+      },
+      {
+        "gloss": "They",
+        "position": 10
+      },
+      {
+        "gloss": "shall slaughter",
+        "position": 11
+      },
+      {
+        "gloss": "object",
+        "position": 12
+      },
+      {
+        "gloss": "the burnt offering",
+        "position": 13
+      },
+      {
+        "gloss": "and",
+        "position": 14
+      },
+      {
+        "gloss": "the sacrifice",
+        "position": 15
+      },
+      {
+        "gloss": "for the people",
+        "position": 16
+      },
+      {
+        "gloss": "and they",
+        "position": 17
+      },
+      {
+        "gloss": "shall stand",
+        "position": 18
+      },
+      {
+        "gloss": "to their face",
+        "position": 19
+      },
+      {
+        "gloss": "to minister to them",
+        "position": 20
+      }
+    ],
+    "translation": "[And they shall be|0] [ones ministering|2] [in my holy place|1], [overseers|3] [to|4] [the gates of|5] [the house|6], [and ones ministering to|7] {([object|8])} [the house|9]. [They|10] [shall slaughter|11] {([object|12])} [the burnt offering|13] [and|14] [the sacrifice|15] [for the people|16], [and they|17] [shall stand|18] [to their face|19] [to minister to them|20]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and they will be",
+        "gloss": "And they shall be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqq3cp",
@@ -26,7 +115,7 @@
           "existing": "qdx",
           "word": 3
         },
-        "gloss": "in sanctuary my",
+        "gloss": "in my holy place",
         "language": "he",
         "lemma": "מִקְדָּשׁ",
         "morph": "HR/Ncmsc/Sp1cs",
@@ -42,7 +131,7 @@
           "existing": "xrt",
           "word": 0
         },
-        "gloss": "serving",
+        "gloss": "ones ministering",
         "language": "he",
         "lemma": "שָׁרַת",
         "morph": "HVprmpa",
@@ -56,6 +145,7 @@
       "analysis": {
         "entry": {
           "existing": "pqd",
+          "sense": "oversight-charge",
           "word": 1
         },
         "gloss": "overseers",
@@ -122,7 +212,7 @@
           "existing": "xrt",
           "word": 0
         },
-        "gloss": "and serving",
+        "gloss": "and ones ministering to",
         "language": "he",
         "lemma": "שָׁרַת",
         "morph": "HC/Vprmpa",
@@ -138,7 +228,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -170,7 +260,7 @@
           "existing": "hw2",
           "word": 2
         },
-        "gloss": "they",
+        "gloss": "They",
         "language": "he",
         "lemma": "הֵם",
         "morph": "HPp3mp",
@@ -186,7 +276,7 @@
           "existing": "x76",
           "word": 0
         },
-        "gloss": "they will slaughter",
+        "gloss": "shall slaughter",
         "language": "he",
         "lemma": "שָׁחַט",
         "morph": "HVqi3mp",
@@ -202,7 +292,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -234,7 +324,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -298,7 +388,7 @@
           "existing": "3md",
           "word": 0
         },
-        "gloss": "they will stand",
+        "gloss": "shall stand",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HVqi3mp",
@@ -314,7 +404,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "before them",
+        "gloss": "to their face",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc/Sp3mp",
@@ -330,7 +420,7 @@
           "existing": "xrt",
           "word": 0
         },
-        "gloss": "to serve them",
+        "gloss": "to minister to them",
         "language": "he",
         "lemma": "שָׁרַת",
         "morph": "HR/Vpc/Sp3mp",

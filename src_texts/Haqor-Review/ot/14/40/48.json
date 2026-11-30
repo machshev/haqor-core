@@ -1,6 +1,95 @@
 {
   "book": 14,
   "chapter": 40,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he brought me",
+        "position": 0
+      },
+      {
+        "gloss": "to",
+        "position": 1
+      },
+      {
+        "gloss": "the porch of",
+        "position": 2
+      },
+      {
+        "gloss": "the house",
+        "position": 3
+      },
+      {
+        "gloss": "and he measured",
+        "position": 4
+      },
+      {
+        "gloss": "a jamb of",
+        "position": 5
+      },
+      {
+        "gloss": "a porch",
+        "position": 6
+      },
+      {
+        "gloss": "five",
+        "position": 7
+      },
+      {
+        "gloss": "cubits",
+        "position": 8
+      },
+      {
+        "gloss": "on one side",
+        "position": 9
+      },
+      {
+        "gloss": "and five",
+        "position": 10
+      },
+      {
+        "gloss": "cubits",
+        "position": 11
+      },
+      {
+        "gloss": "on the other",
+        "position": 12
+      },
+      {
+        "gloss": "And the width of",
+        "position": 13
+      },
+      {
+        "gloss": "the gate was",
+        "position": 14
+      },
+      {
+        "gloss": "three",
+        "position": 15
+      },
+      {
+        "gloss": "cubits",
+        "position": 16
+      },
+      {
+        "gloss": "on one side",
+        "position": 17
+      },
+      {
+        "gloss": "and three",
+        "position": 18
+      },
+      {
+        "gloss": "cubits",
+        "position": 19
+      },
+      {
+        "gloss": "on the other",
+        "position": 20
+      }
+    ],
+    "translation": "[And he brought me|0] [to|1] [the porch of|2] [the house|3], [and he measured|4] [a jamb of|5] [a porch|6], [five|7] [cubits|8] [on one side|9] [and five|10] [cubits|11] [on the other|12]. [And the width of|13] [the gate|14] {[was|14]} [three|15] [cubits|16] [on one side|17] [and three|18] [cubits|19] [on the other|20]."
+  },
   "source": "ot",
   "verse": 48,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he brought me",
+        "gloss": "And he brought me",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vhw3ms/Sp1cs",
@@ -40,6 +129,7 @@
       "analysis": {
         "entry": {
           "existing": "2wl",
+          "sense": "porch",
           "word": 1
         },
         "gloss": "the porch of",
@@ -88,9 +178,10 @@
       "analysis": {
         "entry": {
           "existing": "2wl",
+          "sense": "jamb",
           "word": 0
         },
-        "gloss": "a pillar of",
+        "gloss": "a jamb of",
         "language": "he",
         "lemma": "אַיִל",
         "morph": "HNcmsc",
@@ -104,6 +195,7 @@
       "analysis": {
         "entry": {
           "existing": "2wl",
+          "sense": "porch",
           "word": 1
         },
         "gloss": "a porch",
@@ -154,7 +246,7 @@
           "existing": "ph",
           "word": 5
         },
-        "gloss": "from here",
+        "gloss": "on one side",
         "language": "he",
         "lemma": "פֹּה",
         "morph": "HR/D",
@@ -202,7 +294,7 @@
           "existing": "ph",
           "word": 5
         },
-        "gloss": "from here",
+        "gloss": "on the other",
         "language": "he",
         "lemma": "פֹּה",
         "morph": "HR/D",
@@ -218,7 +310,7 @@
           "existing": "r7b",
           "word": 0
         },
-        "gloss": "and the breadth of",
+        "gloss": "And the width of",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HC/Ncmsc",
@@ -234,7 +326,7 @@
           "existing": "x3r",
           "word": 0
         },
-        "gloss": "the gate",
+        "gloss": "the gate was",
         "language": "he",
         "lemma": "שַׁעַר",
         "morph": "HTd/Ncmsa",
@@ -250,7 +342,7 @@
           "existing": "xlx",
           "word": 0
         },
-        "gloss": "was three",
+        "gloss": "three",
         "language": "he",
         "lemma": "שָׁלֹשׁ",
         "morph": "HAcfsa",
@@ -282,7 +374,7 @@
           "existing": "ph",
           "word": 5
         },
-        "gloss": "from here",
+        "gloss": "on one side",
         "language": "he",
         "lemma": "פֹּה",
         "morph": "HR/D",
@@ -330,7 +422,7 @@
           "existing": "ph",
           "word": 5
         },
-        "gloss": "from here",
+        "gloss": "on the other",
         "language": "he",
         "lemma": "פֹּה",
         "morph": "HR/D",

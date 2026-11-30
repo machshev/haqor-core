@@ -1,6 +1,75 @@
 {
   "book": 14,
   "chapter": 43,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And you shall take",
+        "position": 0
+      },
+      {
+        "gloss": "from its blood",
+        "position": 1
+      },
+      {
+        "gloss": "and put",
+        "position": 2
+      },
+      {
+        "gloss": "on",
+        "position": 3
+      },
+      {
+        "gloss": "four",
+        "position": 4
+      },
+      {
+        "gloss": "its horns",
+        "position": 5
+      },
+      {
+        "gloss": "and to",
+        "position": 6
+      },
+      {
+        "gloss": "four",
+        "position": 7
+      },
+      {
+        "gloss": "the corners of",
+        "position": 8
+      },
+      {
+        "gloss": "the setback",
+        "position": 9
+      },
+      {
+        "gloss": "and to",
+        "position": 10
+      },
+      {
+        "gloss": "the border",
+        "position": 11
+      },
+      {
+        "gloss": "around",
+        "position": 12
+      },
+      {
+        "gloss": "and you shall purify",
+        "position": 13
+      },
+      {
+        "gloss": "it",
+        "position": 14
+      },
+      {
+        "gloss": "and make a covering for it",
+        "position": 15
+      }
+    ],
+    "translation": "[And you shall take|0] [from its blood|1] [and put|2] [on|3] [its|5] [four|4] [horns|5] [and to|6] [the|8] [four|7] [corners of|8] [the setback|9] [and to|10] [the border|11] [around|12], [and you shall purify|13] [it|14] [and make a covering for it|15]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "lq7",
           "word": 0
         },
-        "gloss": "and you will take",
+        "gloss": "And you shall take",
         "language": "he",
         "lemma": "לָקַח",
         "morph": "HC/Vqq2ms",
@@ -26,7 +95,7 @@
           "existing": "dm",
           "word": 0
         },
-        "gloss": "some of blood its",
+        "gloss": "from its blood",
         "language": "he",
         "lemma": "דָּם",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -42,7 +111,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "and you will put it",
+        "gloss": "and put",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqq2ms",
@@ -74,7 +143,7 @@
           "existing": "rb3",
           "word": 0
         },
-        "gloss": "the four",
+        "gloss": "four",
         "language": "he",
         "lemma": "אַרְבַּע",
         "morph": "HAcfsa",
@@ -90,7 +159,7 @@
           "existing": "qrn",
           "word": 0
         },
-        "gloss": "horns its",
+        "gloss": "its horns",
         "language": "he",
         "lemma": "קֶרֶן",
         "morph": "HNcbpc/Sp3ms",
@@ -122,7 +191,7 @@
           "existing": "rb3",
           "word": 0
         },
-        "gloss": "the four",
+        "gloss": "four",
         "language": "he",
         "lemma": "אַרְבַּע",
         "morph": "HAcfsa",
@@ -152,9 +221,10 @@
       "analysis": {
         "entry": {
           "existing": "3zr",
+          "sense": "ledge-stage-of-the",
           "word": 3
         },
-        "gloss": "the ledge",
+        "gloss": "the setback",
         "language": "he",
         "lemma": "עֲזָרָה",
         "morph": "HTd/Ncfsa",
@@ -184,6 +254,7 @@
       "analysis": {
         "entry": {
           "existing": "gbl",
+          "sense": "rim",
           "word": 0
         },
         "gloss": "the border",
@@ -202,7 +273,7 @@
           "existing": "sbb",
           "word": 0
         },
-        "gloss": "all around",
+        "gloss": "around",
         "language": "he",
         "lemma": "סָבִיב",
         "morph": "HNcbsa",
@@ -216,9 +287,10 @@
       "analysis": {
         "entry": {
           "existing": "762",
+          "sense": "piel-purify",
           "word": 1
         },
-        "gloss": "and you will cleanse from sin",
+        "gloss": "and you shall purify",
         "language": "he",
         "lemma": "חָטָא",
         "morph": "HC/Vpq2ms",
@@ -234,7 +306,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← it",
+        "gloss": "it",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp3ms",
@@ -248,9 +320,10 @@
       "analysis": {
         "entry": {
           "existing": "kpr",
+          "sense": "cover-sin",
           "word": 0
         },
-        "gloss": "and you will make atonement for it",
+        "gloss": "and make a covering for it",
         "language": "he",
         "lemma": "כִּפֶּר",
         "morph": "HC/Vpq2ms/Sp3ms",

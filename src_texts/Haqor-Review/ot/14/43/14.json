@@ -1,6 +1,87 @@
 {
   "book": 14,
   "chapter": 43,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And from the bosom of",
+        "position": 0
+      },
+      {
+        "gloss": "the ground",
+        "position": 1
+      },
+      {
+        "gloss": "up to",
+        "position": 2
+      },
+      {
+        "gloss": "the ledge",
+        "position": 3
+      },
+      {
+        "gloss": "lower",
+        "position": 4
+      },
+      {
+        "gloss": "is two",
+        "position": 5
+      },
+      {
+        "gloss": "cubits",
+        "position": 6
+      },
+      {
+        "gloss": "and in width",
+        "position": 7
+      },
+      {
+        "gloss": "cubit",
+        "position": 8
+      },
+      {
+        "gloss": "one",
+        "position": 9
+      },
+      {
+        "gloss": "And from the ledge",
+        "position": 10
+      },
+      {
+        "gloss": "small",
+        "position": 11
+      },
+      {
+        "gloss": "up to",
+        "position": 12
+      },
+      {
+        "gloss": "the ledge",
+        "position": 13
+      },
+      {
+        "gloss": "great",
+        "position": 14
+      },
+      {
+        "gloss": "is four",
+        "position": 15
+      },
+      {
+        "gloss": "cubits",
+        "position": 16
+      },
+      {
+        "gloss": "and in width",
+        "position": 17
+      },
+      {
+        "gloss": "the cubit",
+        "position": 18
+      }
+    ],
+    "translation": "[And from the bosom of|0] [the ground|1] [up to|2] [the|3] [lower|4] [ledge|3] {[is|5]} [two|5] [cubits|6], [and|7] {[in|7]} [width|7] [one|9] [cubit|8]. [And from the|10] [small|11] [ledge|10] [up to|12] [the|13] [great|14] [ledge|13] {[is|15]} [four|15] [cubits|16], [and|17] {[in|17]} [width|17] [the cubit|18]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "7wq",
           "word": 0
         },
-        "gloss": "and from the gutter of",
+        "gloss": "And from the bosom of",
         "language": "he",
         "lemma": "חֵיק",
         "morph": "HC/R/Ncmsc",
@@ -42,7 +123,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "up to",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -72,6 +153,7 @@
       "analysis": {
         "entry": {
           "existing": "t7t",
+          "sense": "tachton-lower",
           "word": 2
         },
         "gloss": "lower",
@@ -122,7 +204,7 @@
           "existing": "r7b",
           "word": 0
         },
-        "gloss": "and the breadth",
+        "gloss": "and in width",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HC/Ncmsa",
@@ -138,7 +220,7 @@
           "existing": "2mm",
           "word": 0
         },
-        "gloss": "is a cubit",
+        "gloss": "cubit",
         "language": "he",
         "lemma": "אַמָּה",
         "morph": "HNcfsa",
@@ -170,7 +252,7 @@
           "existing": "3zr",
           "word": 3
         },
-        "gloss": "and from the ledge",
+        "gloss": "And from the ledge",
         "language": "he",
         "lemma": "עֲזָרָה",
         "morph": "HC/R/Td/Ncfsa",
@@ -202,7 +284,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "to",
+        "gloss": "up to",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -234,7 +316,7 @@
           "existing": "gdl",
           "word": 0
         },
-        "gloss": "large",
+        "gloss": "great",
         "language": "he",
         "lemma": "גָּדוֹל",
         "morph": "HTd/Aafsa",
@@ -282,7 +364,7 @@
           "existing": "r7b",
           "word": 0
         },
-        "gloss": "and the breadth",
+        "gloss": "and in width",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HC/Ncmsa",
@@ -298,7 +380,7 @@
           "existing": "2mm",
           "word": 0
         },
-        "gloss": "is the cubit",
+        "gloss": "the cubit",
         "language": "he",
         "lemma": "אַמָּה",
         "morph": "HTd/Ncfsa",
