@@ -1,6 +1,39 @@
 {
   "book": 39,
   "chapter": 35,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And they slaughtered",
+        "position": 0
+      },
+      {
+        "gloss": "the Passover",
+        "position": 1
+      },
+      {
+        "gloss": "and sprinkled the blood they received",
+        "position": 2
+      },
+      {
+        "gloss": "the priests",
+        "position": 3
+      },
+      {
+        "gloss": "from their hand",
+        "position": 4
+      },
+      {
+        "gloss": "and the Levites",
+        "position": 5
+      },
+      {
+        "gloss": "skinned the animals",
+        "position": 6
+      }
+    ],
+    "translation": "[And they slaughtered|0] [the Passover|1], [and|2] [the priests|3] [sprinkled|2] {[the blood they received|2]} [from their hand|4], [and the Levites|5] [skinned|6] {[the animals|6]}."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "x76",
           "word": 0
         },
-        "gloss": "and they slaughtered",
+        "gloss": "And they slaughtered",
         "language": "he",
         "lemma": "שָׁחַט",
         "morph": "HC/Vqw3mp",
@@ -26,7 +59,7 @@
           "existing": "ps7",
           "word": 0
         },
-        "gloss": "the passover",
+        "gloss": "the Passover",
         "language": "he",
         "lemma": "פֶּסַח",
         "morph": "HTd/Ncmsa",
@@ -42,7 +75,7 @@
           "existing": "zrq",
           "word": 0
         },
-        "gloss": "and they sprinkled",
+        "gloss": "and sprinkled the blood they received",
         "language": "he",
         "lemma": "זָרַק",
         "morph": "HC/Vqw3mp",
@@ -74,7 +107,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "from hand their",
+        "gloss": "from their hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc/Sp3mp",
@@ -106,7 +139,7 @@
           "existing": "px6",
           "word": 0
         },
-        "gloss": "were skinning them",
+        "gloss": "skinned the animals",
         "language": "he",
         "lemma": "פָּשַׁט",
         "morph": "HVhrmpa",

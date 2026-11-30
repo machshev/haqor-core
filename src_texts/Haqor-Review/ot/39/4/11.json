@@ -1,6 +1,87 @@
 {
   "book": 39,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And made",
+        "position": 0
+      },
+      {
+        "gloss": "Huram",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "pots",
+        "position": 3
+      },
+      {
+        "gloss": "and",
+        "position": 4
+      },
+      {
+        "gloss": "shovels",
+        "position": 5
+      },
+      {
+        "gloss": "and",
+        "position": 6
+      },
+      {
+        "gloss": "bowls",
+        "position": 7
+      },
+      {
+        "gloss": "And finished",
+        "position": 8
+      },
+      {
+        "gloss": "Huram",
+        "position": 9
+      },
+      {
+        "gloss": "doing",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "the work",
+        "position": 12
+      },
+      {
+        "gloss": "that",
+        "position": 13
+      },
+      {
+        "gloss": "he did",
+        "position": 14
+      },
+      {
+        "gloss": "King for",
+        "position": 15
+      },
+      {
+        "gloss": "Solomon",
+        "position": 16
+      },
+      {
+        "gloss": "for the house of",
+        "position": 17
+      },
+      {
+        "gloss": "God",
+        "position": 18
+      }
+    ],
+    "translation": "[And|0] [Huram|1] [made|0] {([object|2])} [pots|3] [and|4] [shovels|5] [and|6] [bowls|7]. [And|8] [Huram|9] [finished|8] [doing|10] {([object|11])} [the work|12] [that|13] [he did|14] [for|17] [King|15] [Solomon|16] [for|15] [the house of|17] [God|18]:"
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and he made",
+        "gloss": "And made",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqw3ms",
@@ -43,7 +124,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -59,7 +140,7 @@
           "existing": "syr",
           "word": 0
         },
-        "gloss": "the pots",
+        "gloss": "pots",
         "language": "he",
         "lemma": "סִיר",
         "morph": "HTd/Ncbpa",
@@ -75,7 +156,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -91,7 +172,7 @@
           "existing": "y3h",
           "word": 0
         },
-        "gloss": "the shovels",
+        "gloss": "shovels",
         "language": "he",
         "lemma": "יָע",
         "morph": "HTd/Ncmpa",
@@ -107,7 +188,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -123,7 +204,7 @@
           "existing": "zrq",
           "word": 1
         },
-        "gloss": "the bowls",
+        "gloss": "bowls",
         "language": "he",
         "lemma": "מִזְרָק",
         "morph": "HTd/Ncmpa",
@@ -139,7 +220,7 @@
           "existing": "klh",
           "word": 1
         },
-        "gloss": "and he finished",
+        "gloss": "And finished",
         "language": "he",
         "lemma": "כָּלָה",
         "morph": "HC/Vpw3ms",
@@ -172,7 +253,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to do",
+        "gloss": "doing",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HR/Vqc",
@@ -188,7 +269,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -220,7 +301,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -252,7 +333,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "for the king",
+        "gloss": "King for",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HRd/Ncmsa",
@@ -284,7 +365,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "on the house of",
+        "gloss": "for the house of",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HR/Ncmsc",

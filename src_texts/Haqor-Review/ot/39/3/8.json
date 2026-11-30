@@ -1,6 +1,95 @@
 {
   "book": 39,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he made",
+        "position": 0
+      },
+      {
+        "gloss": "object",
+        "position": 1
+      },
+      {
+        "gloss": "the house of",
+        "position": 2
+      },
+      {
+        "gloss": "the Holy of",
+        "position": 3
+      },
+      {
+        "gloss": "Holies",
+        "position": 4
+      },
+      {
+        "gloss": "Its length",
+        "position": 5
+      },
+      {
+        "gloss": "on",
+        "position": 6
+      },
+      {
+        "gloss": "the face of",
+        "position": 7
+      },
+      {
+        "gloss": "the width of",
+        "position": 8
+      },
+      {
+        "gloss": "the house",
+        "position": 9
+      },
+      {
+        "gloss": "was cubits",
+        "position": 10
+      },
+      {
+        "gloss": "20",
+        "position": 11
+      },
+      {
+        "gloss": "and its width",
+        "position": 12
+      },
+      {
+        "gloss": "was cubits",
+        "position": 13
+      },
+      {
+        "gloss": "20",
+        "position": 14
+      },
+      {
+        "gloss": "And he covered it",
+        "position": 15
+      },
+      {
+        "gloss": "with gold",
+        "position": 16
+      },
+      {
+        "gloss": "pure",
+        "position": 17
+      },
+      {
+        "gloss": "to kikkars",
+        "position": 18
+      },
+      {
+        "gloss": "six",
+        "position": 19
+      },
+      {
+        "gloss": "hundred",
+        "position": 20
+      }
+    ],
+    "translation": "[And he made|0] {([object|1])} [the house of|2] [the Holy of|3] [Holies|4]. [Its length|5] [on|6] [the face of|7] [the width of|8] [the house|9] {[was|10]} [20|11] [cubits|10], [and its width|12] {[was|13]} [20|14] [cubits|13]. [And he covered it|15] {[with|16]} [pure|17] [gold|16], [to|18] [six|19] [hundred|20] [kikkars|18]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "and he made",
+        "gloss": "And he made",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HC/Vqw3ms",
@@ -26,7 +115,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +147,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "the holy place of",
+        "gloss": "the Holy of",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HNcmsc",
@@ -74,7 +163,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "the holy places",
+        "gloss": "Holies",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HTd/Ncmpa",
@@ -90,7 +179,7 @@
           "existing": "2rk",
           "word": 0
         },
-        "gloss": "length its",
+        "gloss": "Its length",
         "language": "he",
         "lemma": "אֹרֶךְ",
         "morph": "HNcmsc/Sp3ms",
@@ -138,7 +227,7 @@
           "existing": "r7b",
           "word": 0
         },
-        "gloss": "the breadth of",
+        "gloss": "the width of",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HNcmsc",
@@ -186,7 +275,7 @@
           "existing": "3cr",
           "word": 1
         },
-        "gloss": "twenty",
+        "gloss": "20",
         "language": "he",
         "lemma": "עֶשְׂרִים",
         "morph": "HAcbpa",
@@ -202,7 +291,7 @@
           "existing": "r7b",
           "word": 0
         },
-        "gloss": "and breadth its",
+        "gloss": "and its width",
         "language": "he",
         "lemma": "רֹחַב",
         "morph": "HC/Ncmsc/Sp3ms",
@@ -234,7 +323,7 @@
           "existing": "3cr",
           "word": 1
         },
-        "gloss": "twenty",
+        "gloss": "20",
         "language": "he",
         "lemma": "עֶשְׂרִים",
         "morph": "HAcbpa",
@@ -250,7 +339,7 @@
           "existing": "7ph",
           "word": 0
         },
-        "gloss": "and he overlaid it",
+        "gloss": "And he covered it",
         "language": "he",
         "lemma": "חָפָה",
         "morph": "HC/Vpw3ms/Sp3ms",
@@ -266,7 +355,7 @@
           "existing": "zhb",
           "word": 0
         },
-        "gloss": "gold",
+        "gloss": "with gold",
         "language": "he",
         "lemma": "זָהָב",
         "morph": "HNcmsa",
@@ -282,7 +371,7 @@
           "existing": "6wb",
           "word": 0
         },
-        "gloss": "fine",
+        "gloss": "pure",
         "language": "he",
         "lemma": "טוֹב",
         "morph": "HAamsa",
@@ -298,7 +387,7 @@
           "existing": "krr",
           "word": 1
         },
-        "gloss": "to talents",
+        "gloss": "to kikkars",
         "language": "he",
         "lemma": "כִּכָּר",
         "morph": "HR/Ncbpa",

@@ -1,6 +1,43 @@
 {
   "book": 39,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "object",
+        "position": 0
+      },
+      {
+        "gloss": "sea",
+        "position": 1
+      },
+      {
+        "gloss": "one",
+        "position": 2
+      },
+      {
+        "gloss": "and",
+        "position": 3
+      },
+      {
+        "gloss": "oxen",
+        "position": 4
+      },
+      {
+        "gloss": "and two",
+        "position": 5
+      },
+      {
+        "gloss": "ten",
+        "position": 6
+      },
+      {
+        "gloss": "beneath it",
+        "position": 7
+      }
+    ],
+    "translation": "[one|2] {([object|0])} [sea|1] [and|3] [ten|6] [and two|5] [oxen|4] [beneath it|7],"
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -26,7 +63,7 @@
           "existing": "ymm",
           "word": 0
         },
-        "gloss": "the sea",
+        "gloss": "sea",
         "language": "he",
         "lemma": "יָם",
         "morph": "HTd/Ncmsa",
@@ -58,7 +95,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "and ←",
+        "gloss": "and",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -74,7 +111,7 @@
           "existing": "bqr",
           "word": 1
         },
-        "gloss": "the cattle",
+        "gloss": "oxen",
         "language": "he",
         "lemma": "בָּקָר",
         "morph": "HTd/Ncbsa",
@@ -90,7 +127,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "two plus",
+        "gloss": "and two",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HAcmda",
@@ -122,7 +159,7 @@
           "existing": "t7t",
           "word": 0
         },
-        "gloss": "under it",
+        "gloss": "beneath it",
         "language": "he",
         "lemma": "תַּחַת",
         "morph": "HR/Sp3ms",

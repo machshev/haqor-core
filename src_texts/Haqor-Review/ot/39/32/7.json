@@ -1,6 +1,83 @@
 {
   "book": 39,
   "chapter": 32,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Be strong",
+        "position": 0
+      },
+      {
+        "gloss": "and be courageous",
+        "position": 1
+      },
+      {
+        "gloss": "not",
+        "position": 2
+      },
+      {
+        "gloss": "May you fear",
+        "position": 3
+      },
+      {
+        "gloss": "and not",
+        "position": 4
+      },
+      {
+        "gloss": "may you be dismayed",
+        "position": 5
+      },
+      {
+        "gloss": "before",
+        "position": 6
+      },
+      {
+        "gloss": "the king of",
+        "position": 7
+      },
+      {
+        "gloss": "Assyria",
+        "position": 8
+      },
+      {
+        "gloss": "and before",
+        "position": 9
+      },
+      {
+        "gloss": "all of",
+        "position": 10
+      },
+      {
+        "gloss": "the multitude",
+        "position": 11
+      },
+      {
+        "gloss": "that is",
+        "position": 12
+      },
+      {
+        "gloss": "with him",
+        "position": 13
+      },
+      {
+        "gloss": "for",
+        "position": 14
+      },
+      {
+        "gloss": "with us",
+        "position": 15
+      },
+      {
+        "gloss": "is one greater",
+        "position": 16
+      },
+      {
+        "gloss": "than with him",
+        "position": 17
+      }
+    ],
+    "translation": "“[Be strong|0] [and be courageous|1]. [May you|3] [not|2] [fear|3], [and|4] [may you|5] [not|4] [be dismayed|5] [before|6] [the king of|7] [Assyria|8] [and before|9] [all of|10] [the multitude|11] [that|12] {[is|12]} [with him|13], [for|14] [with us|15] {[is one|16]} [greater|16] [than with him|17]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "7zq",
           "word": 0
         },
-        "gloss": "be strong",
+        "gloss": "Be strong",
         "language": "he",
         "lemma": "חָזַק",
         "morph": "HVqv2mp",
@@ -42,7 +119,7 @@
           "existing": "2ll",
           "word": 0
         },
-        "gloss": "may not",
+        "gloss": "not",
         "language": "he",
         "lemma": "אַל",
         "morph": "HTn",
@@ -58,7 +135,7 @@
           "existing": "yr2",
           "word": 0
         },
-        "gloss": "you be afraid",
+        "gloss": "May you fear",
         "language": "he",
         "lemma": "יָרֵא",
         "morph": "HVqj2mp",
@@ -74,7 +151,7 @@
           "existing": "2ll",
           "word": 0
         },
-        "gloss": "and may not",
+        "gloss": "and not",
         "language": "he",
         "lemma": "אַל",
         "morph": "HC/Tn",
@@ -90,7 +167,7 @@
           "existing": "7tt",
           "word": 2
         },
-        "gloss": "you be dismayed",
+        "gloss": "may you be dismayed",
         "language": "he",
         "lemma": "חָתַת",
         "morph": "HVNj2mp",
@@ -106,7 +183,7 @@
           "existing": "pnh",
           "word": 2
         },
-        "gloss": "because of",
+        "gloss": "before",
         "language": "he",
         "lemma": "מִפְּנֵי",
         "morph": "HR/Ncbpc",
@@ -155,7 +232,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "and from before",
+        "gloss": "and before",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HC/R/R/Ncbpc",
@@ -171,7 +248,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -203,7 +280,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that is",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -219,7 +296,7 @@
           "existing": "3mm",
           "word": 1
         },
-        "gloss": "is with him",
+        "gloss": "with him",
         "language": "he",
         "lemma": "עִם",
         "morph": "HR/Sp3ms",
@@ -251,7 +328,7 @@
           "existing": "3mm",
           "word": 1
         },
-        "gloss": "is with us",
+        "gloss": "with us",
         "language": "he",
         "lemma": "עִם",
         "morph": "HR/Sp1cp",
@@ -267,7 +344,7 @@
           "existing": "rbb",
           "word": 0
         },
-        "gloss": "one great",
+        "gloss": "is one greater",
         "language": "he",
         "lemma": "רַב",
         "morph": "HAamsa",
@@ -283,7 +360,7 @@
           "existing": "3mm",
           "word": 2
         },
-        "gloss": "more than with him",
+        "gloss": "than with him",
         "language": "he",
         "lemma": "מֵעִם",
         "morph": "HR/R/Sp3ms",

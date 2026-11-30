@@ -1,6 +1,103 @@
 {
   "book": 39,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "It was standing",
+        "position": 0
+      },
+      {
+        "gloss": "on",
+        "position": 1
+      },
+      {
+        "gloss": "and two",
+        "position": 2
+      },
+      {
+        "gloss": "ten",
+        "position": 3
+      },
+      {
+        "gloss": "oxen",
+        "position": 4
+      },
+      {
+        "gloss": "three",
+        "position": 5
+      },
+      {
+        "gloss": "facing",
+        "position": 6
+      },
+      {
+        "gloss": "north",
+        "position": 7
+      },
+      {
+        "gloss": "and three",
+        "position": 8
+      },
+      {
+        "gloss": "facing",
+        "position": 9
+      },
+      {
+        "gloss": "west",
+        "position": 10
+      },
+      {
+        "gloss": "and three",
+        "position": 11
+      },
+      {
+        "gloss": "facing",
+        "position": 12
+      },
+      {
+        "gloss": "south",
+        "position": 13
+      },
+      {
+        "gloss": "and three",
+        "position": 14
+      },
+      {
+        "gloss": "facing",
+        "position": 15
+      },
+      {
+        "gloss": "east",
+        "position": 16
+      },
+      {
+        "gloss": "and the sea",
+        "position": 17
+      },
+      {
+        "gloss": "was upon them",
+        "position": 18
+      },
+      {
+        "gloss": "from above",
+        "position": 19
+      },
+      {
+        "gloss": "And all of",
+        "position": 20
+      },
+      {
+        "gloss": "their hindquarters",
+        "position": 21
+      },
+      {
+        "gloss": "were inward",
+        "position": 22
+      }
+    ],
+    "translation": "[It was standing|0] [on|1] [ten|3] [and two|2] [oxen|4], [three|5] [facing|6] [north|7] [and three|8] [facing|9] [west|10] [and three|11] [facing|12] [south|13] [and three|14] [facing|15] [east|16], [and the sea|17] {[was|18]} [upon them|18] [from above|19]. [And all of|20] [their hindquarters|21] {[were|22]} [inward|22]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "3md",
           "word": 0
         },
-        "gloss": "it was standing",
+        "gloss": "It was standing",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HVqrmsa",
@@ -42,7 +139,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "two plus",
+        "gloss": "and two",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HAcmda",
@@ -74,7 +171,7 @@
           "existing": "bqr",
           "word": 1
         },
-        "gloss": "cattle",
+        "gloss": "oxen",
         "language": "he",
         "lemma": "בָּקָר",
         "morph": "HNcbsa",
@@ -106,7 +203,7 @@
           "existing": "pnh",
           "word": 3
         },
-        "gloss": "were turning",
+        "gloss": "facing",
         "language": "he",
         "lemma": "פָּנָה",
         "morph": "HVqrmpa",
@@ -122,7 +219,7 @@
           "existing": "9pn",
           "word": 0
         },
-        "gloss": "north -ward",
+        "gloss": "north",
         "language": "he",
         "lemma": "צָפוֹן",
         "morph": "HNcfsa/Sd",
@@ -154,7 +251,7 @@
           "existing": "pnh",
           "word": 3
         },
-        "gloss": "were turning",
+        "gloss": "facing",
         "language": "he",
         "lemma": "פָּנָה",
         "morph": "HVqrmpa",
@@ -170,7 +267,7 @@
           "existing": "ymm",
           "word": 0
         },
-        "gloss": "west -ward",
+        "gloss": "west",
         "language": "he",
         "lemma": "יָם",
         "morph": "HNcmsa/Sd",
@@ -202,7 +299,7 @@
           "existing": "pnh",
           "word": 3
         },
-        "gloss": "were turning",
+        "gloss": "facing",
         "language": "he",
         "lemma": "פָּנָה",
         "morph": "HVqrmpa",
@@ -218,7 +315,7 @@
           "existing": "ngb",
           "word": 0
         },
-        "gloss": "south -ward",
+        "gloss": "south",
         "language": "he",
         "lemma": "נֶגֶב",
         "morph": "HNcmsa/Sd",
@@ -250,7 +347,7 @@
           "existing": "pnh",
           "word": 3
         },
-        "gloss": "were turning",
+        "gloss": "facing",
         "language": "he",
         "lemma": "פָּנָה",
         "morph": "HVqrmpa",
@@ -266,7 +363,7 @@
           "existing": "zr7",
           "word": 0
         },
-        "gloss": "east -ward",
+        "gloss": "east",
         "language": "he",
         "lemma": "מִזְרָח",
         "morph": "HNcmsa/Sd",
@@ -298,7 +395,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "was on them",
+        "gloss": "was upon them",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp3mp",
@@ -314,7 +411,7 @@
           "existing": "3lh",
           "word": 3
         },
-        "gloss": "from to above",
+        "gloss": "from above",
         "language": "he",
         "lemma": "מַעַל",
         "morph": "HR/R/D/Sd",
@@ -330,7 +427,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "and all",
+        "gloss": "And all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HC/Ncmsc",
@@ -346,7 +443,7 @@
           "existing": "27r",
           "word": 4
         },
-        "gloss": "hindquarters their",
+        "gloss": "their hindquarters",
         "language": "he",
         "lemma": "אָחוֹר",
         "morph": "HNcmpc/Sp3mp",
@@ -362,7 +459,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "were inside towards",
+        "gloss": "were inward",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HNcmsa/Sd",

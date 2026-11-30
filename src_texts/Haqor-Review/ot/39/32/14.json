@@ -1,6 +1,91 @@
 {
   "book": 39,
   "chapter": 32,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Who is it",
+        "position": 0
+      },
+      {
+        "gloss": "among all of",
+        "position": 1
+      },
+      {
+        "gloss": "the gods of",
+        "position": 2
+      },
+      {
+        "gloss": "nations",
+        "position": 3
+      },
+      {
+        "gloss": "these",
+        "position": 4
+      },
+      {
+        "gloss": "that",
+        "position": 5
+      },
+      {
+        "gloss": "have devoted to destruction",
+        "position": 6
+      },
+      {
+        "gloss": "my fathers",
+        "position": 7
+      },
+      {
+        "gloss": "that",
+        "position": 8
+      },
+      {
+        "gloss": "has been able",
+        "position": 9
+      },
+      {
+        "gloss": "to deliver",
+        "position": 10
+      },
+      {
+        "gloss": "object",
+        "position": 11
+      },
+      {
+        "gloss": "its people",
+        "position": 12
+      },
+      {
+        "gloss": "from my hand",
+        "position": 13
+      },
+      {
+        "gloss": "that",
+        "position": 14
+      },
+      {
+        "gloss": "should be able",
+        "position": 15
+      },
+      {
+        "gloss": "your God",
+        "position": 16
+      },
+      {
+        "gloss": "to deliver",
+        "position": 17
+      },
+      {
+        "gloss": "you",
+        "position": 18
+      },
+      {
+        "gloss": "from my hand",
+        "position": 19
+      }
+    ],
+    "translation": "[Who|0] {[is it|0]} [among all of|1] [the gods of|2] [these|4] [nations|3] [that|5] [my fathers|7] [have devoted to destruction|6] [that|8] [has been able|9] [to deliver|10] {([object|11])} [its people|12] [from my hand|13], [that|14] [your God|16] [should be able|15] [to deliver|17] [you|18] [from my hand|19]?"
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "my",
           "word": 0
         },
-        "gloss": "who?",
+        "gloss": "Who is it",
         "language": "he",
         "lemma": "מִי",
         "morph": "HTi",
@@ -26,7 +111,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "among all",
+        "gloss": "among all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -58,7 +143,7 @@
           "existing": "gwh",
           "word": 0
         },
-        "gloss": "the nations",
+        "gloss": "nations",
         "language": "he",
         "lemma": "גּוֹי",
         "morph": "HTd/Ncmpa",
@@ -90,7 +175,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -106,7 +191,7 @@
           "existing": "7rm",
           "word": 1
         },
-        "gloss": "they totally destroyed",
+        "gloss": "have devoted to destruction",
         "language": "he",
         "lemma": "חָרַם",
         "morph": "HVhp3cp",
@@ -122,7 +207,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "fathers my",
+        "gloss": "my fathers",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmpc/Sp1cs",
@@ -138,7 +223,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "is one which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -154,7 +239,7 @@
           "existing": "ykl",
           "word": 0
         },
-        "gloss": "it was able",
+        "gloss": "has been able",
         "language": "he",
         "lemma": "יָכֹל",
         "morph": "HVqp3ms",
@@ -186,7 +271,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -202,7 +287,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people its",
+        "gloss": "its people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsc/Sp3ms",
@@ -218,7 +303,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "from hand my",
+        "gloss": "from my hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc/Sp1cs",
@@ -250,7 +335,7 @@
           "existing": "ykl",
           "word": 0
         },
-        "gloss": "he will be able",
+        "gloss": "should be able",
         "language": "he",
         "lemma": "יָכֹל",
         "morph": "HVqi3ms",
@@ -266,7 +351,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp2mp",
@@ -298,7 +383,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "← you",
+        "gloss": "you",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo/Sp2mp",
@@ -314,7 +399,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "from hand my",
+        "gloss": "from my hand",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc/Sp1cs",
