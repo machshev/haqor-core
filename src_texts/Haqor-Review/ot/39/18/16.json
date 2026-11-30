@@ -1,6 +1,99 @@
 {
   "book": 39,
   "chapter": 18,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And he said",
+        "position": 0
+      },
+      {
+        "gloss": "I saw",
+        "position": 1
+      },
+      {
+        "gloss": "object",
+        "position": 2
+      },
+      {
+        "gloss": "all of",
+        "position": 3
+      },
+      {
+        "gloss": "Israel",
+        "position": 4
+      },
+      {
+        "gloss": "scattered",
+        "position": 5
+      },
+      {
+        "gloss": "on",
+        "position": 6
+      },
+      {
+        "gloss": "the hills",
+        "position": 7
+      },
+      {
+        "gloss": "like a flock",
+        "position": 8
+      },
+      {
+        "gloss": "that",
+        "position": 9
+      },
+      {
+        "gloss": "no",
+        "position": 10
+      },
+      {
+        "gloss": "has",
+        "position": 11
+      },
+      {
+        "gloss": "shepherd",
+        "position": 12
+      },
+      {
+        "gloss": "And said",
+        "position": 13
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 14
+      },
+      {
+        "gloss": "no",
+        "position": 15
+      },
+      {
+        "gloss": "master",
+        "position": 16
+      },
+      {
+        "gloss": "These people have",
+        "position": 17
+      },
+      {
+        "gloss": "Let them return",
+        "position": 18
+      },
+      {
+        "gloss": "each",
+        "position": 19
+      },
+      {
+        "gloss": "to his own home",
+        "position": 20
+      },
+      {
+        "gloss": "in peace",
+        "position": 21
+      }
+    ],
+    "translation": "[And he said|0], “[I saw|1] {([object|2])} [all of|3] [Israel|4] [scattered|5] [on|6] [the hills|7] [like a flock|8] [that|9] [has|11] [no|10] [shepherd|12]. [And|13] [Yahweh|14] [said|13], ‘[These people have|17] [no|15] [master|16]. [Let them return|18], [each|19] [to his own home|20], [in peace|21].’”"
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And he said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -42,7 +135,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "object",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +151,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "all of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -122,7 +215,7 @@
           "existing": "hrr",
           "word": 0
         },
-        "gloss": "the mountains",
+        "gloss": "the hills",
         "language": "he",
         "lemma": "הַר",
         "morph": "HTd/Ncmpa",
@@ -138,7 +231,7 @@
           "existing": "92n",
           "word": 0
         },
-        "gloss": "like flock",
+        "gloss": "like a flock",
         "language": "he",
         "lemma": "צֹאן",
         "morph": "HRd/Ncbsa",
@@ -154,7 +247,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -170,7 +263,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "no",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HTn",
@@ -186,7 +279,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "belongs to them",
+        "gloss": "has",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3fp",
@@ -202,7 +295,7 @@
           "existing": "r3h",
           "word": 0
         },
-        "gloss": "a shepherd",
+        "gloss": "shepherd",
         "language": "he",
         "lemma": "רָעָה",
         "morph": "HVqrmsa",
@@ -218,7 +311,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "And said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -250,7 +343,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "no",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -266,7 +359,7 @@
           "existing": "2dn",
           "word": 0
         },
-        "gloss": "masters",
+        "gloss": "master",
         "language": "he",
         "lemma": "אָדוֹן",
         "morph": "HNcmpa",
@@ -282,7 +375,7 @@
           "existing": "2lh",
           "word": 2
         },
-        "gloss": "belong to these",
+        "gloss": "These people have",
         "language": "he",
         "lemma": "אֵלֶּה",
         "morph": "HR/Pdxcp",
@@ -298,7 +391,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "let them return",
+        "gloss": "Let them return",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HVqi3mp",
@@ -330,7 +423,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "to own house his",
+        "gloss": "to his own home",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HR/Ncmsc/Sp3ms",
