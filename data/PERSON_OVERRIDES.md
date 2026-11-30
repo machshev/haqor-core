@@ -738,3 +738,11 @@ Still as TIPNR has them: three records for Eliashib, the high priest who
 built the Sheep Gate (3:1), the son of Joiakim (12:10) and the priest who
 gave Tobiah a chamber (13:4), and two for Henadad, the father of Bavvai and
 of Binnui (3:18, 24).
+
+The reading of the law, the confession and the covenant (Nehemiah 8-10):
+those who stood beside Ezra on the platform, the Levites who helped the
+people understand and led the confession, and the priests, Levites and
+heads of the people who set their seal to the covenant (10:1-27, Hebrew
+10:2-28). Many of the sealers bear the names of houses of the return or of
+heads of the priests who came up with Zerubbabel; each summary says so, and
+where TIPNR keeps the sealer and the head of the house in one record.
