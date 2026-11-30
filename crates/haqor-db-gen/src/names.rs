@@ -1939,6 +1939,15 @@ mod tests {
             ),
             0
         );
+        // Nor any of its other formulas: "living before Israel's Monarchy",
+        // "Man or town at the time of", "People living in".
+        assert_eq!(
+            count(
+                "SELECT count(*) FROM name_entity WHERE kind <> 'place' \
+                 AND (description LIKE '%living %' OR description LIKE '%or town%')"
+            ),
+            0
+        );
         // Every record TIPNR dates to the united monarchy is described by
         // hand, and the wife of Jerahmeel and father of Hodiah it inferred
         // are gone.

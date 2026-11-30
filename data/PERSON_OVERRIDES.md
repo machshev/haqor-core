@@ -819,3 +819,15 @@ daughters.
 - **Baal-zebub**, the god of Ekron (2 Kings 1:2), is classed a deity, and
   **Oholah and Oholibah**, Samaria and Jerusalem in Ezekiel's parable
   (Ezekiel 23:4), as other named things.
+
+The records TIPNR described in its other formulas, "living before Israel's
+Monarchy", "Man or town at the time of" and "People living in": Achan and
+his fathers, the sons of Zerah, the kings Joshua defeated, the oppressors
+and enemies of the days of the judges (Cushan-rishathaim, Eglon, Jabin,
+Sisera, Oreb and Zeeb, Zebah and Zalmunna), Heber and Jael, Gaal and Zebul,
+Micah of Ephraim and Jonathan the Levite, the house of Heber of Asher, the
+names in Chronicles that may be towns, the Parthians and the Scythians.
+With them no record keeps a TIPNR formula for its description.
+
+- **Jashar** (Joshua 10:13; 2 Samuel 1:18) is a book, not a man, and is
+  classed as another named thing.
