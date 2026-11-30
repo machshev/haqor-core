@@ -3,8 +3,8 @@
   "root": "אצל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
-  "gloss": "beside, reserve, noble",
+  "updated": "2026-11-30",
+  "gloss": "beside, reserve, noble, armpit, arm joint",
   "summary": "Joseph’s garment lies beside Potiphar’s wife. The verb of the same spelling appears when Esau asks whether Isaac has held a blessing in reserve. The connection between the two uses is uncertain. At Sinai the plural names the leaders of Israel who eat and drink on the mountain.",
   "words": [
     {
@@ -88,6 +88,45 @@
           "evidence": [
             {
               "ref": "Exo.24.11",
+              "role": "defining"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "אַצִּיל",
+      "pos": "noun",
+      "gloss": "armpit, arm joint",
+      "bdb": [
+        "a.fj.ah"
+      ],
+      "gender": "f",
+      "summary": "How this word relates to the other senses filed under this root is uncertain.",
+      "senses": [
+        {
+          "id": "armpit-arm-joint",
+          "gloss": "armpit, arm joint",
+          "definition": "The hollow beneath the arm. Ebed-melech tells Jeremiah to pad this spot with rags before the ropes take his weight.",
+          "evidence": [
+            {
+              "ref": "Jer.38.12",
+              "role": "defining"
+            },
+            {
+              "ref": "Ezk.13.18",
+              "role": "example",
+              "note": "Bands are sewn over the joints of the arms."
+            }
+          ]
+        },
+        {
+          "id": "joint-unit-of-measure",
+          "gloss": "joint, unit of measure",
+          "definition": "A term modifying the measurement in cubits of the temple foundations. Its precise value is uncertain.",
+          "evidence": [
+            {
+              "ref": "Ezk.41.8",
               "role": "defining"
             }
           ]
