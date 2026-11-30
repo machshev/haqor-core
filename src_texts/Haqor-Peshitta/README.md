@@ -97,8 +97,10 @@ that uses it. A name marked `filing key` has a provisional root.
 In Romans 2:15 the thoughts “accuse” (Pael כַּוֵנ). SEDRA groups this
 verb with forms meaning “upright” in 2:13, 3:4 and 7:12. The report
 reserves a separate slot for the verb. In 10:4 `sk#0` means “end,” and
-in 11:29 `qr2#9` means “calling.” Both existing lexemes would benefit
-from definitions illustrating those senses.
+in 11:29 `qr2#9` means “calling.” The olive-tree passage in
+11:17–24 uses `63m#5` for grafting. These existing lexemes would benefit
+from definitions illustrating those senses. [Comprehensive Aramaic Lexicon,
+Romans 11:23](https://cal.huc.edu/getlex.php?coord=620451123&word=8)
 
 Current coverage: Matthew 1-28, Mark 1-16, Luke 1-24, John 1-21, Acts 1-28, Romans 1-16, 1 Corinthians 1-16, 2 Corinthians 1-13, Galatians 1-6, Ephesians 1-6, Philippians 1-4, Colossians 1-4, 1 Thessalonians 1-5, 2 Thessalonians 1-3, 1 Timothy 1-6, 2 Timothy 1-4, Titus 1-3, Philemon, Hebrews 1-13, James 1-5, 1 Peter 1-5, 2 Peter 1-3, 1 John 1-5, 2 John, 3 John, Jude, and Revelation 1-22
 (7,958 of 7,958 Peshitta verses; 0 remain). All Peshitta verses are translated and linked.
