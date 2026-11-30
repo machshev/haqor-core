@@ -1,0 +1,59 @@
+{
+  "id": "6x",
+  "root": "טש",
+  "status": "draft",
+  "created": "2026-11-30",
+  "updated": "2026-11-30",
+  "gloss": "smear, become defiled",
+  "summary": "Jesus spreads clay on a man’s eyes. In the reflexive stem the verb describes incurring ritual impurity before Passover.",
+  "words": [
+    {
+      "lemma": "טָש",
+      "lang": "syc",
+      "pos": "verb",
+      "gloss": "smear, become defiled",
+      "stems": [
+        {
+          "stem": "peal",
+          "gloss": "smear, spread",
+          "senses": [
+            {
+              "id": "syriac-smear-spread",
+              "gloss": "smear, spread",
+              "definition": "To spread a substance over a surface, as Jesus spreads clay on the blind man’s eyes.",
+              "evidence": [
+                {
+                  "ref": "Jhn.9.6",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Jhn.9.11",
+                  "role": "example"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "ethpaal",
+          "gloss": "become defiled",
+          "senses": [
+            {
+              "id": "syriac-become-defiled",
+              "gloss": "become defiled",
+              "definition": "To incur ritual impurity. Those bringing Jesus to Pilate avoid entering the praetorium so they can eat the Passover.",
+              "evidence": [
+                {
+                  "ref": "Jhn.18.28",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cognates": [],
+  "doctrine": []
+}
