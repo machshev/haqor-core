@@ -1,6 +1,31 @@
 {
   "book": 37,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and in Hazar",
+        "position": 0
+      },
+      {
+        "gloss": "Shual",
+        "position": 1
+      },
+      {
+        "gloss": "and in Beer",
+        "position": 2
+      },
+      {
+        "gloss": "sheba",
+        "position": 3
+      },
+      {
+        "gloss": "and its dependent villages",
+        "position": 4
+      }
+    ],
+    "translation": "[and in Hazar|0]-[Shual|1]; [and in Beer|2]-[sheba|3] [and its dependent villages|4];"
+  },
   "source": "ot",
   "verse": 27,
   "words": [
@@ -10,7 +35,7 @@
           "existing": "7ea9ar-xww3aal",
           "word": 0
         },
-        "gloss": "Hazar-shual",
+        "gloss": "and in Hazar",
         "language": "he",
         "lemma": "חֲצַר שׁוּעָל",
         "morph": "HC/R/Np",
@@ -26,7 +51,7 @@
           "existing": "7ea9ar-xww3aal",
           "word": 0
         },
-        "gloss": "Hazar-shual",
+        "gloss": "Shual",
         "language": "he",
         "lemma": "חֲצַר שׁוּעָל",
         "morph": "HNp",
@@ -42,7 +67,7 @@
           "existing": "b2r",
           "word": 4
         },
-        "gloss": "Beer-shebah",
+        "gloss": "and in Beer",
         "language": "he",
         "lemma": "בְּאֵר שֶׁבַע",
         "morph": "HC/R/Np",
@@ -58,7 +83,7 @@
           "existing": "b2r",
           "word": 4
         },
-        "gloss": "Beer-shebah",
+        "gloss": "sheba",
         "language": "he",
         "lemma": "בְּאֵר שֶׁבַע",
         "morph": "HAcfsa",
@@ -74,7 +99,7 @@
           "existing": "bnh",
           "word": 1
         },
-        "gloss": "daughter: village",
+        "gloss": "and its dependent villages",
         "language": "he",
         "lemma": "בַּת",
         "morph": "HC/Ncfpc/Sp3fs",

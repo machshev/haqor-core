@@ -1,6 +1,79 @@
 {
   "book": 37,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "return",
+        "position": 0
+      },
+      {
+        "gloss": "Please",
+        "position": 1
+      },
+      {
+        "gloss": "to them",
+        "position": 2
+      },
+      {
+        "gloss": "even today",
+        "position": 3
+      },
+      {
+        "gloss": "their fields",
+        "position": 4
+      },
+      {
+        "gloss": "their vineyards",
+        "position": 5
+      },
+      {
+        "gloss": "their olive orchards",
+        "position": 6
+      },
+      {
+        "gloss": "and their houses",
+        "position": 7
+      },
+      {
+        "gloss": "and the hundredth part of",
+        "position": 8
+      },
+      {
+        "gloss": "the silver",
+        "position": 9
+      },
+      {
+        "gloss": "and the grain",
+        "position": 10
+      },
+      {
+        "gloss": "the new wine",
+        "position": 11
+      },
+      {
+        "gloss": "and the oil",
+        "position": 12
+      },
+      {
+        "gloss": "that",
+        "position": 13
+      },
+      {
+        "gloss": "you",
+        "position": 14
+      },
+      {
+        "gloss": "are lending",
+        "position": 15
+      },
+      {
+        "gloss": "against them",
+        "position": 16
+      }
+    ],
+    "translation": "[Please|1], [even today|3], [return|0] [to them|2] [their fields|4], [their vineyards|5], [their olive orchards|6], [and their houses|7], [and the hundredth part of|8] [the silver|9] [and the grain|10], [the new wine|11], [and the oil|12] [that|13] [you|14] [are lending|15] [against them|16].”"
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "to return: return",
+        "gloss": "return",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HVhv2mp",
@@ -26,7 +99,7 @@
           "existing": "n2",
           "word": 0
         },
-        "gloss": "please",
+        "gloss": "Please",
         "language": "he",
         "lemma": "נָא",
         "morph": "HTe",
@@ -42,7 +115,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "them",
+        "gloss": "to them",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3mp",
@@ -58,7 +131,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "day",
+        "gloss": "even today",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HR/Td/Ncmsa",
@@ -74,7 +147,7 @@
           "existing": "cdh",
           "word": 0
         },
-        "gloss": "land: country",
+        "gloss": "their fields",
         "language": "he",
         "lemma": "שָׂדֶה",
         "morph": "HNcmpc/Sp3mp",
@@ -90,7 +163,7 @@
           "existing": "krm",
           "word": 0
         },
-        "gloss": "vineyard",
+        "gloss": "their vineyards",
         "language": "he",
         "lemma": "כֶּרֶם",
         "morph": "HNcbpc/Sp3mp",
@@ -106,7 +179,7 @@
           "existing": "zyt",
           "word": 0
         },
-        "gloss": "olive",
+        "gloss": "their olive orchards",
         "language": "he",
         "lemma": "זַיִת",
         "morph": "HNcmpc/Sp3mp",
@@ -122,7 +195,7 @@
           "existing": "byt",
           "word": 0
         },
-        "gloss": "house: home",
+        "gloss": "and their houses",
         "language": "he",
         "lemma": "בַּיִת",
         "morph": "HC/Ncmpc/Sp3mp",
@@ -138,7 +211,7 @@
           "existing": "m2h",
           "word": 0
         },
-        "gloss": "hundred",
+        "gloss": "and the hundredth part of",
         "language": "he",
         "lemma": "מֵאָה",
         "morph": "HC/Acbsc",
@@ -154,7 +227,7 @@
           "existing": "ksp",
           "word": 0
         },
-        "gloss": "silver: money",
+        "gloss": "the silver",
         "language": "he",
         "lemma": "כֶּסֶף",
         "morph": "HTd/Ncmsa",
@@ -170,7 +243,7 @@
           "existing": "dgn",
           "word": 0
         },
-        "gloss": "grain",
+        "gloss": "and the grain",
         "language": "he",
         "lemma": "דָּגָן",
         "morph": "HC/Td/Ncmsa",
@@ -186,7 +259,7 @@
           "existing": "yrx",
           "word": 1
         },
-        "gloss": "new wine",
+        "gloss": "the new wine",
         "language": "he",
         "lemma": "תִּירוֹשׁ",
         "morph": "HTd/Ncmsa",
@@ -202,7 +275,7 @@
           "existing": "9hr",
           "word": 2
         },
-        "gloss": "oil",
+        "gloss": "and the oil",
         "language": "he",
         "lemma": "יִצְהָר",
         "morph": "HC/Td/Ncmsa",
@@ -218,7 +291,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -234,7 +307,7 @@
           "existing": "2nt",
           "word": 1
         },
-        "gloss": "you(m.p.)",
+        "gloss": "you",
         "language": "he",
         "lemma": "אַתֶּם",
         "morph": "HPp2mp",
@@ -250,7 +323,7 @@
           "existing": "nxh",
           "word": 0
         },
-        "gloss": "to lend",
+        "gloss": "are lending",
         "language": "he",
         "lemma": "נָשָׁה",
         "morph": "HVqrmpa",
@@ -266,7 +339,7 @@
           "existing": "b",
           "word": 0
         },
-        "gloss": "them",
+        "gloss": "against them",
         "language": "he",
         "lemma": "בְּ",
         "morph": "HR/Sp3mp",

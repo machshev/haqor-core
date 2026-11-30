@@ -1,6 +1,83 @@
 {
   "book": 37,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And it happened that",
+        "position": 0
+      },
+      {
+        "gloss": "in the month of",
+        "position": 1
+      },
+      {
+        "gloss": "Nisan",
+        "position": 2
+      },
+      {
+        "gloss": "in year",
+        "position": 3
+      },
+      {
+        "gloss": "20",
+        "position": 4
+      },
+      {
+        "gloss": "of Artaxerxes",
+        "position": 5
+      },
+      {
+        "gloss": "the king",
+        "position": 6
+      },
+      {
+        "gloss": "wine",
+        "position": 7
+      },
+      {
+        "gloss": "was before his face",
+        "position": 8
+      },
+      {
+        "gloss": "And I lifted",
+        "position": 9
+      },
+      {
+        "gloss": "the",
+        "position": 10
+      },
+      {
+        "gloss": "wine",
+        "position": 11
+      },
+      {
+        "gloss": "and I gave it",
+        "position": 12
+      },
+      {
+        "gloss": "to the king",
+        "position": 13
+      },
+      {
+        "gloss": "and never",
+        "position": 14
+      },
+      {
+        "gloss": "I had",
+        "position": 15
+      },
+      {
+        "gloss": "looked sad",
+        "position": 16
+      },
+      {
+        "gloss": "before his face",
+        "position": 17
+      }
+    ],
+    "translation": "[And it happened that|0], [in the month of|1] [Nisan|2], [in year|3] [20|4] [of Artaxerxes|5] [the king|6], [wine|7] [was before his face|8]. [And I lifted|9] [the|10] [wine|11], [and I gave it|12] [to the king|13], [and|14] [I had|15] [never|14] [looked sad|16] [before his face|17]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "to be",
+        "gloss": "And it happened that",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -26,7 +103,7 @@
           "existing": "7dx",
           "word": 0
         },
-        "gloss": "month",
+        "gloss": "in the month of",
         "language": "he",
         "lemma": "חֹדֶשׁ",
         "morph": "HR/Ncmsc",
@@ -61,7 +138,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "year",
+        "gloss": "in year",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HNcfsc",
@@ -77,7 +154,7 @@
           "existing": "3cr",
           "word": 1
         },
-        "gloss": "twenty",
+        "gloss": "20",
         "language": "he",
         "lemma": "עֶשְׂרִים",
         "morph": "HAcbpa",
@@ -93,7 +170,7 @@
           "existing": "2aretta7exacettaa2",
           "word": 0
         },
-        "gloss": "Artaxerxes",
+        "gloss": "of Artaxerxes",
         "language": "he",
         "lemma": "אַרְתַּחְשַׁשְׂתָּא",
         "morph": "HR/Np",
@@ -110,7 +187,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "the king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HTd/Ncmsa",
@@ -142,7 +219,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "face: before",
+        "gloss": "was before his face",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc/Sp3ms",
@@ -158,7 +235,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "to lift: raise",
+        "gloss": "And I lifted",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HC/Vqw1cs",
@@ -174,7 +251,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "the",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -206,7 +283,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "to give: give",
+        "gloss": "and I gave it",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqw1cs/Sh",
@@ -222,7 +299,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "king",
+        "gloss": "to the king",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HRd/Ncmsa",
@@ -238,7 +315,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "and never",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -254,7 +331,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "to be",
+        "gloss": "I had",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp1cs",
@@ -270,7 +347,7 @@
           "existing": "r33",
           "word": 0
         },
-        "gloss": "bad: harmful",
+        "gloss": "looked sad",
         "language": "he",
         "lemma": "רַע",
         "morph": "HAamsa",
@@ -286,7 +363,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "face: before",
+        "gloss": "before his face",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc/Sp3ms",

@@ -1,6 +1,83 @@
 {
   "book": 37,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And at the dedication of",
+        "position": 0
+      },
+      {
+        "gloss": "the wall of",
+        "position": 1
+      },
+      {
+        "gloss": "Jerusalem",
+        "position": 2
+      },
+      {
+        "gloss": "they sought out",
+        "position": 3
+      },
+      {
+        "gloss": "the",
+        "position": 4
+      },
+      {
+        "gloss": "Levites",
+        "position": 5
+      },
+      {
+        "gloss": "from all",
+        "position": 6
+      },
+      {
+        "gloss": "their places",
+        "position": 7
+      },
+      {
+        "gloss": "to bring them",
+        "position": 8
+      },
+      {
+        "gloss": "to Jerusalem",
+        "position": 9
+      },
+      {
+        "gloss": "to perform",
+        "position": 10
+      },
+      {
+        "gloss": "the dedication",
+        "position": 11
+      },
+      {
+        "gloss": "with rejoicing",
+        "position": 12
+      },
+      {
+        "gloss": "and with thanksgivings",
+        "position": 13
+      },
+      {
+        "gloss": "and with song",
+        "position": 14
+      },
+      {
+        "gloss": "cymbals",
+        "position": 15
+      },
+      {
+        "gloss": "lyres",
+        "position": 16
+      },
+      {
+        "gloss": "and harps",
+        "position": 17
+      }
+    ],
+    "translation": "[And at the dedication of|0] [the wall of|1] [Jerusalem|2], [they sought out|3] [the|4] [Levites|5] [from all|6] [their places|7], [to bring them|8] [to Jerusalem|9] [to perform|10] [the dedication|11] [with rejoicing|12], [and with thanksgivings|13], [and with song|14], [cymbals|15], [lyres|16], [and harps|17]."
+  },
   "source": "ot",
   "verse": 27,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "7nk",
           "word": 0
         },
-        "gloss": "dedication",
+        "gloss": "And at the dedication of",
         "language": "he",
         "lemma": "חֲנֻכָּה",
         "morph": "HC/R/Ncfsc",
@@ -26,7 +103,7 @@
           "existing": "7mh",
           "word": 0
         },
-        "gloss": "wall",
+        "gloss": "the wall of",
         "language": "he",
         "lemma": "חוֹמָה",
         "morph": "HNcfsc",
@@ -58,7 +135,7 @@
           "existing": "bqx",
           "word": 0
         },
-        "gloss": "to seek",
+        "gloss": "they sought out",
         "language": "he",
         "lemma": "בָּקַשׁ",
         "morph": "HVpp3cp",
@@ -74,7 +151,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "the",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -90,7 +167,7 @@
           "existing": "lwh",
           "word": 5
         },
-        "gloss": "Levite",
+        "gloss": "Levites",
         "language": "he",
         "lemma": "לֵוִי",
         "morph": "HTd/Ngmpa",
@@ -106,7 +183,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "from all",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsc",
@@ -122,7 +199,7 @@
           "existing": "qwm",
           "word": 1
         },
-        "gloss": "place",
+        "gloss": "their places",
         "language": "he",
         "lemma": "מָקוֹם",
         "morph": "HNcmpc/Sp3mp",
@@ -138,7 +215,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "to come (in): bring",
+        "gloss": "to bring them",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HR/Vhc/Sp3mp",
@@ -154,7 +231,7 @@
           "existing": "yrh",
           "word": 0
         },
-        "gloss": "Jerusalem",
+        "gloss": "to Jerusalem",
         "language": "he",
         "lemma": "יְרוּשָׁלַ͏ִם",
         "morph": "HR/Np",
@@ -170,7 +247,7 @@
           "existing": "3ch",
           "word": 0
         },
-        "gloss": "to make: do",
+        "gloss": "to perform",
         "language": "he",
         "lemma": "עָשָׂה",
         "morph": "HR/Vqc",
@@ -186,7 +263,7 @@
           "existing": "7nk",
           "word": 0
         },
-        "gloss": "dedication",
+        "gloss": "the dedication",
         "language": "he",
         "lemma": "חֲנֻכָּה",
         "morph": "HNcfsa",
@@ -202,7 +279,7 @@
           "existing": "cm7",
           "word": 1
         },
-        "gloss": "joy",
+        "gloss": "with rejoicing",
         "language": "he",
         "lemma": "שִׂמְחָה",
         "morph": "HC/Ncfsa",
@@ -218,7 +295,7 @@
           "existing": "ydh",
           "word": 1
         },
-        "gloss": "thanksgiving",
+        "gloss": "and with thanksgivings",
         "language": "he",
         "lemma": "תּוֹדָה",
         "morph": "HC/R/Ncfpa",
@@ -234,7 +311,7 @@
           "existing": "xyr",
           "word": 1
         },
-        "gloss": "song",
+        "gloss": "and with song",
         "language": "he",
         "lemma": "שִׁיר",
         "morph": "HC/R/Ncbsa",
@@ -250,7 +327,7 @@
           "existing": "9ll",
           "word": 8
         },
-        "gloss": "cymbal",
+        "gloss": "cymbals",
         "language": "he",
         "lemma": "מְצִלְתַּיִם",
         "morph": "HNcfda",
@@ -266,7 +343,7 @@
           "existing": "nbl",
           "word": 2
         },
-        "gloss": "harp",
+        "gloss": "lyres",
         "language": "he",
         "lemma": "נֵבֶל",
         "morph": "HNcmpa",
@@ -282,7 +359,7 @@
           "existing": "knr",
           "word": 0
         },
-        "gloss": "lyre",
+        "gloss": "and harps",
         "language": "he",
         "lemma": "כִּנּוֹר",
         "morph": "HC/R/Ncmpa",

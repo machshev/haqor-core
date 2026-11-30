@@ -1,6 +1,59 @@
 {
   "book": 37,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And",
+        "position": 0
+      },
+      {
+        "gloss": "the gate of",
+        "position": 1
+      },
+      {
+        "gloss": "fish",
+        "position": 2
+      },
+      {
+        "gloss": "built",
+        "position": 3
+      },
+      {
+        "gloss": "the sons of",
+        "position": 4
+      },
+      {
+        "gloss": "Hassenaah",
+        "position": 5
+      },
+      {
+        "gloss": "themselves",
+        "position": 6
+      },
+      {
+        "gloss": "They laid its beams",
+        "position": 7
+      },
+      {
+        "gloss": "and erected",
+        "position": 8
+      },
+      {
+        "gloss": "its doors",
+        "position": 9
+      },
+      {
+        "gloss": "its bolts",
+        "position": 10
+      },
+      {
+        "gloss": "and its bars",
+        "position": 11
+      }
+    ],
+    "translation": "[And|0] [the sons of|4] [Hassenaah|5] [built|3] [the gate of|1] [fish|2]. [They|7] [themselves|6] [laid its beams|7] [and erected|8] [its doors|9], [its bolts|10], [and its bars|11]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "[Obj.]",
+        "gloss": "And",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HC/To",
@@ -26,7 +79,7 @@
           "existing": "x3r",
           "word": 0
         },
-        "gloss": "gate",
+        "gloss": "the gate of",
         "language": "he",
         "lemma": "שַׁעַר",
         "morph": "HNcmsc",
@@ -58,7 +111,7 @@
           "existing": "bnh",
           "word": 2
         },
-        "gloss": "to build",
+        "gloss": "built",
         "language": "he",
         "lemma": "בָּנָה",
         "morph": "HVqp3cp",
@@ -74,7 +127,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "son: child",
+        "gloss": "the sons of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",
@@ -90,7 +143,7 @@
           "existing": "senaa2aah",
           "word": 0
         },
-        "gloss": "Senaah",
+        "gloss": "Hassenaah",
         "language": "he",
         "lemma": "סְנָאָה",
         "morph": "HTd/Np",
@@ -107,7 +160,7 @@
           "existing": "hw2",
           "word": 2
         },
-        "gloss": "they(masc.)",
+        "gloss": "themselves",
         "language": "he",
         "lemma": "הֵם",
         "morph": "HPp3mp",
@@ -125,7 +178,7 @@
           },
           "word": 7
         },
-        "gloss": "to lay beams",
+        "gloss": "They laid its beams",
         "language": "he",
         "lemma": "קָרָה",
         "morph": "HVpp3cp/Sp3ms",
@@ -141,7 +194,7 @@
           "existing": "3md",
           "word": 0
         },
-        "gloss": "to stand: stand",
+        "gloss": "and erected",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HC/Vhw3mp",
@@ -157,7 +210,7 @@
           "existing": "dlh",
           "word": 3
         },
-        "gloss": "door",
+        "gloss": "its doors",
         "language": "he",
         "lemma": "דֶּלֶת",
         "morph": "HNcfpc/Sp3ms",
@@ -173,7 +226,7 @@
           "existing": "n3l",
           "word": 3
         },
-        "gloss": "bolt",
+        "gloss": "its bolts",
         "language": "he",
         "lemma": "מַנְעוּל",
         "morph": "HNcmpc/Sp3ms",
@@ -189,7 +242,7 @@
           "existing": "br7",
           "word": 1
         },
-        "gloss": "bar",
+        "gloss": "and its bars",
         "language": "he",
         "lemma": "בְּרִיחַ",
         "morph": "HC/Ncmpc/Sp3ms",
