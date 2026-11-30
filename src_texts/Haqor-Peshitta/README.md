@@ -18,6 +18,21 @@ article. A name marked `filing key` uses a provisional root. Four existing
 name articles leave the derivation open. The reviews use מרימ for Mary, בבל
 for Babylon, בעז for Boaz and אסא for Asa as filing keys.
 
+The [Mark verse reviews](../Haqor-Review/peshitta/41) cover all 678
+verses. Each English span selects one Aramaic word. At every source
+position the review records the surface, contextual English, root, lemma,
+article ID and zero-based lexeme index. The
+[Mark missing-entry report](../../doc/lexicon/mark-missing-entries.tsv)
+lists the intended targets and every occurrence that needs them. A new
+lexeme takes the indicated slot in its article. A new name article starts
+at slot zero. A name marked `filing key` has a provisional root.
+
+Some existing Syriac lexemes also need fuller definitions. Mark uses
+`dk2#4` for purification (1:44), `gb2#1` for choosing (3:14, 13:20),
+`b6l#3` for caring (4:38), and the Pael of `bsm#0` for anointing (14:8).
+The garments in 11:7, 15:20 and 15:24 belong to `m2n#4`. The contextual
+gloss for `mnh#9` in 12:42 is “coins.”
+
 Current coverage: Matthew 1-28, Mark 1-16, Luke 1-24, John 1-21, Acts 1-28, Romans 1-16, 1 Corinthians 1-16, 2 Corinthians 1-13, Galatians 1-6, Ephesians 1-6, Philippians 1-4, Colossians 1-4, 1 Thessalonians 1-5, 2 Thessalonians 1-3, 1 Timothy 1-6, 2 Timothy 1-4, Titus 1-3, Philemon, Hebrews 1-13, James 1-5, 1 Peter 1-5, 2 Peter 1-3, 1 John 1-5, 2 John, 3 John, Jude, and Revelation 1-22
 (7,958 of 7,958 Peshitta verses; 0 remain). All Peshitta verses are translated and linked.
 All Peshitta verses use the reviewed, linked source; none requires the
@@ -328,6 +343,10 @@ Source checks for Matthew 28:
 - The distinct verbs in 28:19 and 28:20 are rendered "instruct" and "teach",
   respectively. Holy and Spirit, I and am, and all and the days have
   separate links; the final Amen follows the closing speech.
+
+The following Mark notes document the earlier shared-span review.
+The current verse reviews and chapter hashes supersede the historical
+wording and counts of shared spans below.
 
 Source checks for Mark 1:
 
