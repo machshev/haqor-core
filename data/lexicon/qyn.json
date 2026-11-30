@@ -3,9 +3,9 @@
   "root": "קינ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
-  "gloss": "Kain",
-  "summary": "A collective designation for the Kenites, whom Balaam addresses in his oracle.",
+  "updated": "2026-11-30",
+  "gloss": "Kain, lament, spear",
+  "summary": "Balaam addresses the Kenites as Kain. David sings a lament over the dead. In the account of Ishbi-benob the same consonants designate his spear. The relationship among these uses is uncertain.",
   "words": [
     {
       "lemma": "קַיִן",
@@ -22,6 +22,81 @@
           "evidence": [
             {
               "ref": "Num.24.22",
+              "role": "defining"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "קִינֵן",
+      "pos": "verb",
+      "gloss": "sing a lament",
+      "bdb": [
+        "s.bk.ai"
+      ],
+      "stems": [
+        {
+          "stem": "polel",
+          "gloss": "sing a lament",
+          "senses": [
+            {
+              "id": "sing-a-lament",
+              "gloss": "sing a lament",
+              "definition": "To voice grief for the dead in a formal lament. David does this for Saul and Jonathan and again for Abner.",
+              "evidence": [
+                {
+                  "ref": "2Sa.1.17",
+                  "role": "defining"
+                },
+                {
+                  "ref": "2Sa.3.33",
+                  "role": "example"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "קִינָה",
+      "pos": "noun",
+      "gloss": "lament",
+      "bdb": [
+        "s.bk.ah"
+      ],
+      "gender": "f",
+      "senses": [
+        {
+          "id": "lament",
+          "gloss": "lament",
+          "definition": "A song of mourning for the dead, such as David’s song for Saul and Jonathan.",
+          "evidence": [
+            {
+              "ref": "2Sa.1.17",
+              "role": "defining"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "קַיִן",
+      "pos": "noun",
+      "gloss": "spear",
+      "bdb": [
+        "s.bk.ab"
+      ],
+      "gender": "m",
+      "senses": [
+        {
+          "id": "spear",
+          "gloss": "spear",
+          "definition": "A weapon whose bronze weight is given when Ishbi-benob threatens David.",
+          "evidence": [
+            {
+              "ref": "2Sa.21.16",
               "role": "defining"
             }
           ]
