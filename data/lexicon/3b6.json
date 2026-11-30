@@ -3,9 +3,9 @@
   "root": "עבט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
-  "gloss": "pledge, borrow, lend",
-  "summary": "A borrower gives a pledge as security. The verb describes borrowing on security and extending a loan.",
+  "updated": "2026-11-30",
+  "gloss": "pledge, borrow, lend, swerve",
+  "summary": "A borrower gives a pledge as security. The verb describes borrowing on security and extending a loan. In Joel the Piel describes turning aside from a path.",
   "words": [
     {
       "lemma": "עֲבוֹט",
@@ -44,7 +44,7 @@
     {
       "lemma": "עָבַט",
       "pos": "verb",
-      "gloss": "borrow or lend on pledge",
+      "gloss": "borrow or lend on pledge, swerve from",
       "bdb": [
         "p.ae.ad"
       ],
@@ -90,8 +90,31 @@
               ]
             }
           ]
+        },
+        {
+          "stem": "piel",
+          "gloss": "swerve from",
+          "senses": [
+            {
+              "id": "swerve-from",
+              "gloss": "swerve from",
+              "definition": "To turn aside from one’s path. Each marcher keeps to his own way, and the following verse describes them advancing without jostling one another.",
+              "evidence": [
+                {
+                  "ref": "Jol.2.7",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Jol.2.8",
+                  "role": "example",
+                  "note": "The following verse continues the description of the ordered advance."
+                }
+              ]
+            }
+          ]
         }
-      ]
+      ],
+      "summary": "Joel uses the Piel of marchers keeping to their paths. Its relation to the lending senses is unclear."
     }
   ],
   "cognates": [],
