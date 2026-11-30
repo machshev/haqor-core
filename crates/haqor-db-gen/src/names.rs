@@ -2006,6 +2006,17 @@ mod tests {
                 "1 Chronicles {chapter}"
             );
         }
+        // So is every record named in the list of those who came up from the
+        // exile (Ezra 2).
+        assert_eq!(
+            count(
+                "SELECT count(*) FROM name_entity e WHERE kind <> 'place' \
+                 AND description LIKE '%living at the time%' \
+                 AND EXISTS (SELECT 1 FROM word_name w WHERE w.entity_id = e.entity_id \
+                   AND w.ref >> 8 = (36 << 8) + 2)"
+            ),
+            0
+        );
         // The wife TIPNR inferred for Hezron is gone; the sons of Jahdai are
         // not said to be Caleb's.
         assert_eq!(

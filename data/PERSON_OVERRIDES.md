@@ -696,3 +696,15 @@ threshing floor. With them every record named in 1 Chronicles is described.
 - **Shebuel "the son of Gershom, the son of Moses"** was over the treasuries
   under David (1 Chronicles 26:24); his link to Gershom is marked as to an
   ancestor.
+
+Those who came up from the exile with Zerubbabel (Ezra 2; Nehemiah 7): the
+leaders, Joshua the high priest among them, and the forefathers of the
+families of the people, the priests, Levites, gatekeepers, temple servants
+and sons of Solomon's servants, and of those who could not prove their
+descent. Each family's summary names where the text meets its sons again,
+in Ezra 8 and 10 and in Nehemiah.
+
+Still as TIPNR has them: Rehum of the leaders (Ezra 2:2) keeps the priest
+Rehum and Harim of Nehemiah 12:3, 15 and 10:5; Seraiah of the leaders keeps
+the priest Seraiah of Nehemiah 12:1, 12 and 10:2; and Elam keeps "the other
+Elam" (Ezra 2:31).
