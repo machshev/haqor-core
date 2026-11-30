@@ -3,7 +3,7 @@
   "root": "דכא",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-11-30",
   "tags": [
     "brokenness"
   ],
@@ -83,6 +83,108 @@
         }
       ],
       "gender": "m"
+    },
+    {
+      "lemma": "דכא",
+      "lang": "syc",
+      "pos": "verb",
+      "gloss": "be clean, cleanse",
+      "stems": [
+        {
+          "stem": "pael",
+          "gloss": "cleanse",
+          "senses": [
+            {
+              "id": "syriac-cleanse",
+              "gloss": "cleanse",
+              "definition": "To remove an impurity or make someone clean.",
+              "evidence": [
+                {
+                  "ref": "Mat.3.12",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Mat.8.2",
+                  "role": "example"
+                },
+                {
+                  "ref": "Mat.10.8",
+                  "role": "example"
+                },
+                {
+                  "ref": "Mat.23.25",
+                  "role": "example"
+                },
+                {
+                  "ref": "Mat.23.26",
+                  "role": "example"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "peal",
+          "gloss": "be clean",
+          "senses": [
+            {
+              "id": "syriac-be-clean",
+              "gloss": "be clean",
+              "definition": "To be in a state of purity.",
+              "evidence": [
+                {
+                  "ref": "Mat.5.8",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Mat.23.26",
+                  "role": "example"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "ethpaal",
+          "gloss": "be cleansed",
+          "senses": [
+            {
+              "id": "syriac-be-cleansed",
+              "gloss": "be cleansed",
+              "definition": "To receive cleansing, as a leper does when healed.",
+              "evidence": [
+                {
+                  "ref": "Mat.8.3",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Mat.11.5",
+                  "role": "example"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "תַּדֿכִּיתָֿא",
+      "lang": "syc",
+      "pos": "noun",
+      "gloss": "waste",
+      "senses": [
+        {
+          "id": "syriac-waste",
+          "gloss": "waste",
+          "definition": "What leaves the body after food passes through it.",
+          "evidence": [
+            {
+              "ref": "Mat.15.17",
+              "role": "defining"
+            }
+          ]
+        }
+      ]
     }
   ],
   "cognates": [],

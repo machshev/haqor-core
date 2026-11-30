@@ -1,0 +1,129 @@
+{
+  "id": "shd",
+  "root": "סהד",
+  "status": "draft",
+  "created": "2026-11-30",
+  "updated": "2026-11-30",
+  "gloss": "testify, witness",
+  "summary": "A witness bears testimony about a matter. A statement or an act can serve as evidence for those who hear or see it.",
+  "words": [
+    {
+      "lemma": "סהֵדֿ",
+      "lang": "syc",
+      "pos": "verb",
+      "gloss": "testify",
+      "stems": [
+        {
+          "stem": "peal",
+          "gloss": "be a witness",
+          "senses": [
+            {
+              "id": "syriac-be-a-witness",
+              "gloss": "be a witness",
+              "definition": "To stand as a witness or give evidence.",
+              "evidence": [
+                {
+                  "ref": "Mat.18.16",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Mat.19.18",
+                  "role": "example"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "aphel",
+          "gloss": "testify",
+          "senses": [
+            {
+              "id": "syriac-testify",
+              "gloss": "testify",
+              "definition": "To attest a matter by one's words.",
+              "evidence": [
+                {
+                  "ref": "Mat.23.31",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Mat.26.62",
+                  "role": "example"
+                },
+                {
+                  "ref": "Mat.27.13",
+                  "role": "example"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "סָהדָּא",
+      "lang": "syc",
+      "pos": "noun",
+      "gloss": "witness",
+      "senses": [
+        {
+          "id": "syriac-witness",
+          "gloss": "witness",
+          "definition": "A person called to give evidence concerning someone.",
+          "evidence": [
+            {
+              "ref": "Mat.26.59",
+              "role": "defining"
+            },
+            {
+              "ref": "Mat.26.60",
+              "role": "example"
+            },
+            {
+              "ref": "Mat.26.65",
+              "role": "example"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "סָהדֻּותָֿא",
+      "lang": "syc",
+      "pos": "noun",
+      "gloss": "testimony",
+      "senses": [
+        {
+          "id": "syriac-testimony",
+          "gloss": "testimony",
+          "definition": "Evidence or a declaration presented to others.",
+          "evidence": [
+            {
+              "ref": "Mat.8.4",
+              "role": "defining"
+            },
+            {
+              "ref": "Mat.10.18",
+              "role": "example"
+            },
+            {
+              "ref": "Mat.15.19",
+              "role": "example"
+            },
+            {
+              "ref": "Mat.19.18",
+              "role": "example"
+            },
+            {
+              "ref": "Mat.24.14",
+              "role": "example"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cognates": [],
+  "doctrine": []
+}

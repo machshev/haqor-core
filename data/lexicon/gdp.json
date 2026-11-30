@@ -3,7 +3,7 @@
   "root": "גדפ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-11-30",
   "gloss": "blaspheme",
   "summary": "The root is associated with blaspheme.",
   "words": [
@@ -79,6 +79,66 @@
             },
             {
               "ref": "Zep.2.8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "גדפ",
+      "lang": "syc",
+      "pos": "verb",
+      "gloss": "blaspheme",
+      "stems": [
+        {
+          "stem": "pael",
+          "gloss": "blaspheme",
+          "senses": [
+            {
+              "id": "syriac-blaspheme",
+              "gloss": "blaspheme",
+              "definition": "To speak abusively of someone or utter words treated as an affront to God.",
+              "evidence": [
+                {
+                  "ref": "Mat.9.3",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Mat.26.65",
+                  "role": "example"
+                },
+                {
+                  "ref": "Mat.27.39",
+                  "role": "example"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "גֻּודָּפָֿא",
+      "lang": "syc",
+      "pos": "noun",
+      "gloss": "blasphemy",
+      "senses": [
+        {
+          "id": "syriac-blasphemy",
+          "gloss": "blasphemy",
+          "definition": "Speech that reviles or dishonors.",
+          "evidence": [
+            {
+              "ref": "Mat.12.31",
+              "role": "defining"
+            },
+            {
+              "ref": "Mat.15.19",
+              "role": "example"
+            },
+            {
+              "ref": "Mat.26.65",
+              "role": "example"
             }
           ]
         }

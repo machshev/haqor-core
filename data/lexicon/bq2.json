@@ -1,0 +1,74 @@
+{
+  "id": "bq2",
+  "root": "בקא",
+  "status": "draft",
+  "created": "2026-11-30",
+  "updated": "2026-11-30",
+  "gloss": "gnat, examine",
+  "summary": "Jesus speaks both of straining out a gnat and of examining the signs of the sky. The link between the noun and verb is unclear.",
+  "words": [
+    {
+      "lemma": "בָּקָא",
+      "lang": "syc",
+      "pos": "noun",
+      "gloss": "gnat",
+      "senses": [
+        {
+          "id": "syriac-gnat",
+          "gloss": "gnat",
+          "definition": "A tiny insect that the hearers picture being strained out.",
+          "evidence": [
+            {
+              "ref": "Mat.23.24",
+              "role": "defining"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "בּקָא",
+      "lang": "syc",
+      "pos": "verb",
+      "gloss": "examine, consider",
+      "stems": [
+        {
+          "stem": "ethpaal",
+          "gloss": "consider",
+          "senses": [
+            {
+              "id": "syriac-consider",
+              "gloss": "consider",
+              "definition": "To attend closely to an example, as Jesus asks his hearers to consider the lilies.",
+              "evidence": [
+                {
+                  "ref": "Mat.6.28",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "peal",
+          "gloss": "examine",
+          "senses": [
+            {
+              "id": "syriac-examine",
+              "gloss": "examine",
+              "definition": "To inspect signs in order to interpret them.",
+              "evidence": [
+                {
+                  "ref": "Mat.16.3",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cognates": [],
+  "doctrine": []
+}

@@ -1,0 +1,90 @@
+{
+  "id": "6x2",
+  "root": "טשא",
+  "status": "draft",
+  "created": "2026-11-30",
+  "updated": "2026-11-30",
+  "gloss": "hide, conceal",
+  "summary": "Something can escape notice or be deliberately hidden. Acting secretly keeps an action out of public view.",
+  "words": [
+    {
+      "lemma": "טשָא",
+      "lang": "syc",
+      "pos": "verb",
+      "gloss": "hide",
+      "stems": [
+        {
+          "stem": "peal",
+          "gloss": "be hidden",
+          "senses": [
+            {
+              "id": "syriac-be-hidden",
+              "gloss": "be hidden",
+              "definition": "To be out of sight, as a city on a hill cannot be.",
+              "evidence": [
+                {
+                  "ref": "Mat.5.14",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "pael",
+          "gloss": "conceal",
+          "senses": [
+            {
+              "id": "syriac-conceal",
+              "gloss": "conceal",
+              "definition": "To keep something from view.",
+              "evidence": [
+                {
+                  "ref": "Mat.10.26",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Mat.13.44",
+                  "role": "example"
+                },
+                {
+                  "ref": "Mat.25.18",
+                  "role": "example"
+                },
+                {
+                  "ref": "Mat.25.25",
+                  "role": "example"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "מַטשיָאיִתֿ",
+      "lang": "syc",
+      "pos": "adverb",
+      "gloss": "secretly",
+      "senses": [
+        {
+          "id": "syriac-secretly",
+          "gloss": "secretly",
+          "definition": "Away from public notice.",
+          "evidence": [
+            {
+              "ref": "Mat.1.19",
+              "role": "defining"
+            },
+            {
+              "ref": "Mat.2.7",
+              "role": "example"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cognates": [],
+  "doctrine": []
+}

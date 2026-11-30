@@ -2,7 +2,7 @@
   "id": "7rx",
   "root": "חרש",
   "status": "draft",
-  "updated": "2026-11-19",
+  "updated": "2026-11-30",
   "gloss": "be silent; deaf",
   "summary": "חרש denotes silence and the condition of being deaf or unresponsive.",
   "words": [
@@ -356,6 +356,52 @@
           "evidence": [
             {
               "ref": "Jon.4.8",
+              "role": "defining"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "חַרשָא",
+      "lang": "syc",
+      "pos": "adjective",
+      "gloss": "mute, deaf",
+      "senses": [
+        {
+          "id": "syriac-mute",
+          "gloss": "mute",
+          "definition": "Unable to speak, as the sufferer is before healing.",
+          "evidence": [
+            {
+              "ref": "Mat.9.32",
+              "role": "defining"
+            },
+            {
+              "ref": "Mat.9.33",
+              "role": "example"
+            },
+            {
+              "ref": "Mat.12.22",
+              "role": "example"
+            },
+            {
+              "ref": "Mat.15.30",
+              "role": "example"
+            },
+            {
+              "ref": "Mat.15.31",
+              "role": "example"
+            }
+          ]
+        },
+        {
+          "id": "syriac-deaf",
+          "gloss": "deaf",
+          "definition": "Unable to hear, as in the list of impairments healed.",
+          "evidence": [
+            {
+              "ref": "Mat.11.5",
               "role": "defining"
             }
           ]
