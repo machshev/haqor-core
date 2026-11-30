@@ -3,9 +3,9 @@
   "root": "מזר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
-  "gloss": "person of excluded parentage",
-  "summary": "A person whose birth places them under a restriction on entry to the assembly. The verse extends the restriction to descendants but leaves the precise circumstances of birth unspecified.",
+  "updated": "2026-11-30",
+  "gloss": "person of excluded parentage, trap",
+  "summary": "Deuteronomy uses מַמְזֵר for a person whose birth restricts entry to the assembly. In Obadiah, מָזוֹר is a trap laid by trusted companions. The connection between the two words is uncertain.",
   "words": [
     {
       "lemma": "מַמְזֵר",
@@ -24,6 +24,29 @@
             {
               "ref": "Deu.23.3",
               "role": "defining"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "מָזוֹר",
+      "pos": "noun",
+      "gender": "m",
+      "bdb": [
+        "m.bj.ab"
+      ],
+      "gloss": "trap",
+      "senses": [
+        {
+          "id": "trap",
+          "gloss": "trap",
+          "definition": "Something laid beneath a person to catch them unawares. The context suggests a trap but leaves its form uncertain.",
+          "evidence": [
+            {
+              "ref": "Oba.1.7",
+              "role": "defining",
+              "note": "Those who share Edom’s bread lay it beneath Edom, just as its allies deceive it."
             }
           ]
         }
