@@ -1,6 +1,75 @@
 {
   "book": 36,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "by my authority",
+        "position": 0
+      },
+      {
+        "gloss": "is issued",
+        "position": 1
+      },
+      {
+        "gloss": "a decree",
+        "position": 2
+      },
+      {
+        "gloss": "that",
+        "position": 3
+      },
+      {
+        "gloss": "anyone",
+        "position": 4
+      },
+      {
+        "gloss": "who volunteers",
+        "position": 5
+      },
+      {
+        "gloss": "in my kingdom",
+        "position": 6
+      },
+      {
+        "gloss": "from among",
+        "position": 7
+      },
+      {
+        "gloss": "the people of",
+        "position": 8
+      },
+      {
+        "gloss": "Israel",
+        "position": 9
+      },
+      {
+        "gloss": "its priests",
+        "position": 10
+      },
+      {
+        "gloss": "or the Levites",
+        "position": 11
+      },
+      {
+        "gloss": "to go",
+        "position": 12
+      },
+      {
+        "gloss": "to Jerusalem",
+        "position": 13
+      },
+      {
+        "gloss": "with you",
+        "position": 14
+      },
+      {
+        "gloss": "may go",
+        "position": 15
+      }
+    ],
+    "translation": "[by my authority|0] [a decree|2] [is issued|1] [that|3] [anyone|4] [in my kingdom|6] [from among|7] [the people of|8] [Israel|9], [its priests|10] [or the Levites|11], [who volunteers|5] [to go|12] [to Jerusalem|13] [with you|14] [may go|15]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "from",
+        "gloss": "by my authority",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AR/Sp1cs",
@@ -26,7 +95,7 @@
           "existing": "cwm",
           "word": 1
         },
-        "gloss": "to set: make",
+        "gloss": "is issued",
         "language": "arc",
         "lemma": "שִׂים",
         "morph": "AVQp3ms",
@@ -40,12 +109,13 @@
       "analysis": {
         "entry": {
           "existing": "63m",
-          "word": 4
+          "word": 2
         },
-        "gloss": "command",
+        "gloss": "a decree",
         "language": "arc",
         "lemma": "טְעֵם",
         "morph": "ANcmsa",
+        "qualifier": "noun",
         "root": "טעמ",
         "segments": "טְעֵם"
       },
@@ -74,7 +144,7 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "all",
+        "gloss": "anyone",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "ANcmsc",
@@ -90,7 +160,7 @@
           "existing": "ndb",
           "word": 3
         },
-        "gloss": "be willing",
+        "gloss": "who volunteers",
         "language": "arc",
         "lemma": "נְדַב",
         "morph": "AVMrmsa",
@@ -106,7 +176,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "kingdom",
+        "gloss": "in my kingdom",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "AR/Ncfsc/Sp1cs",
@@ -122,7 +192,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "from",
+        "gloss": "from among",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AR",
@@ -138,7 +208,7 @@
           "existing": "3mm",
           "word": 4
         },
-        "gloss": "people",
+        "gloss": "the people of",
         "language": "arc",
         "lemma": "עַם",
         "morph": "ANcmsd/Td",
@@ -170,7 +240,7 @@
           "existing": "khn",
           "word": 3
         },
-        "gloss": "priest",
+        "gloss": "its priests",
         "language": "arc",
         "lemma": "כָּהֵן",
         "morph": "AC/Ncmpc/Sp3ms",
@@ -188,7 +258,7 @@
           },
           "word": 7
         },
-        "gloss": "Levite",
+        "gloss": "or the Levites",
         "language": "arc",
         "lemma": "לֵוָי",
         "morph": "AC/Ngmpd/Td",
@@ -222,7 +292,7 @@
           },
           "word": 7
         },
-        "gloss": "Jerusalem",
+        "gloss": "to Jerusalem",
         "language": "arc",
         "lemma": "יְרוּשְׁלֵם",
         "morph": "AR/Np",
@@ -238,7 +308,7 @@
           "existing": "3mm",
           "word": 5
         },
-        "gloss": "with",
+        "gloss": "with you",
         "language": "arc",
         "lemma": "עִם",
         "morph": "AR/Sp2ms",
@@ -254,7 +324,7 @@
           "existing": "hlk",
           "word": 1
         },
-        "gloss": "to go",
+        "gloss": "may go",
         "language": "arc",
         "lemma": "הֲלַךְ",
         "morph": "AVqi3ms",

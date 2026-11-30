@@ -1,6 +1,67 @@
 {
   "book": 36,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Now",
+        "position": 0
+      },
+      {
+        "gloss": "issue",
+        "position": 1
+      },
+      {
+        "gloss": "an order",
+        "position": 2
+      },
+      {
+        "gloss": "to stop",
+        "position": 3
+      },
+      {
+        "gloss": "men",
+        "position": 4
+      },
+      {
+        "gloss": "these",
+        "position": 5
+      },
+      {
+        "gloss": "so that city",
+        "position": 6
+      },
+      {
+        "gloss": "this",
+        "position": 7
+      },
+      {
+        "gloss": "not",
+        "position": 8
+      },
+      {
+        "gloss": "may be rebuilt",
+        "position": 9
+      },
+      {
+        "gloss": "until",
+        "position": 10
+      },
+      {
+        "gloss": "by me",
+        "position": 11
+      },
+      {
+        "gloss": "a decree",
+        "position": 12
+      },
+      {
+        "gloss": "is issued",
+        "position": 13
+      }
+    ],
+    "translation": "[Now|0] [issue|1] [an order|2] [to stop|3] [these|5] [men|4], [so that|6] [this|7] [city|6] [may|9] [not|8] [be rebuilt|9] [until|10] [a decree|12] [is issued|13] [by me|11]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "3nh",
           "word": 20
         },
-        "gloss": "now",
+        "gloss": "Now",
         "language": "arc",
         "lemma": "כְּעַן",
         "morph": "AD",
@@ -26,7 +87,7 @@
           "existing": "cwm",
           "word": 1
         },
-        "gloss": "to set: make",
+        "gloss": "issue",
         "language": "arc",
         "lemma": "שִׂים",
         "morph": "AVqv2mp",
@@ -40,12 +101,13 @@
       "analysis": {
         "entry": {
           "existing": "63m",
-          "word": 4
+          "word": 2
         },
-        "gloss": "command",
+        "gloss": "an order",
         "language": "arc",
         "lemma": "טְעֵם",
         "morph": "ANcmsa",
+        "qualifier": "noun",
         "root": "טעמ",
         "segments": "טְּעֵם"
       },
@@ -60,7 +122,7 @@
           },
           "word": 0
         },
-        "gloss": "to cease",
+        "gloss": "to stop",
         "language": "arc",
         "lemma": "בְּטֵל",
         "morph": "AR/Vpc",
@@ -76,7 +138,7 @@
           "existing": "gbr",
           "word": 7
         },
-        "gloss": "man",
+        "gloss": "men",
         "language": "arc",
         "lemma": "גְּבַר",
         "morph": "ANcmpd/Td",
@@ -112,7 +174,7 @@
           },
           "word": 6
         },
-        "gloss": "town",
+        "gloss": "so that city",
         "language": "arc",
         "lemma": "קִרְיָה",
         "morph": "AC/Ncfsd/Td",
@@ -160,7 +222,7 @@
           "existing": "bnh",
           "word": 4
         },
-        "gloss": "to build",
+        "gloss": "may be rebuilt",
         "language": "arc",
         "lemma": "בְּנָה",
         "morph": "AVui3fs",
@@ -176,7 +238,7 @@
           "existing": "3dh",
           "word": 5
         },
-        "gloss": "till",
+        "gloss": "until",
         "language": "arc",
         "lemma": "עַד",
         "morph": "AR",
@@ -192,7 +254,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "from",
+        "gloss": "by me",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AR/Sp1cs",
@@ -206,12 +268,13 @@
       "analysis": {
         "entry": {
           "existing": "63m",
-          "word": 4
+          "word": 2
         },
-        "gloss": "command",
+        "gloss": "a decree",
         "language": "arc",
         "lemma": "טְעֵם",
         "morph": "ANcmsd/Td",
+        "qualifier": "noun",
         "root": "טעמ",
         "segments": "טַעְמָ/א"
       },
@@ -224,7 +287,7 @@
           "existing": "cwm",
           "word": 1
         },
-        "gloss": "to set: make",
+        "gloss": "is issued",
         "language": "arc",
         "lemma": "שִׂים",
         "morph": "AVui3ms",

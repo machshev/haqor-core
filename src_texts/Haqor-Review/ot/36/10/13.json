@@ -1,6 +1,91 @@
 {
   "book": 36,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But",
+        "position": 0
+      },
+      {
+        "gloss": "the people",
+        "position": 1
+      },
+      {
+        "gloss": "are many",
+        "position": 2
+      },
+      {
+        "gloss": "and it is the season of",
+        "position": 3
+      },
+      {
+        "gloss": "heavy rains",
+        "position": 4
+      },
+      {
+        "gloss": "We do not have",
+        "position": 5
+      },
+      {
+        "gloss": "the strength",
+        "position": 6
+      },
+      {
+        "gloss": "to stand",
+        "position": 7
+      },
+      {
+        "gloss": "outside",
+        "position": 8
+      },
+      {
+        "gloss": "This work",
+        "position": 9
+      },
+      {
+        "gloss": "cannot be done",
+        "position": 10
+      },
+      {
+        "gloss": "in day",
+        "position": 11
+      },
+      {
+        "gloss": "one",
+        "position": 12
+      },
+      {
+        "gloss": "or",
+        "position": 13
+      },
+      {
+        "gloss": "in two",
+        "position": 14
+      },
+      {
+        "gloss": "for",
+        "position": 15
+      },
+      {
+        "gloss": "we have greatly",
+        "position": 16
+      },
+      {
+        "gloss": "transgressed",
+        "position": 17
+      },
+      {
+        "gloss": "in matter",
+        "position": 18
+      },
+      {
+        "gloss": "this",
+        "position": 19
+      }
+    ],
+    "translation": "[But|0] [the people|1] [are many|2], [and it is the season of|3] [heavy rains|4]. [We do not have|5] [the strength|6] [to stand|7] [outside|8]. [This work|9] [cannot be done|10] [in|11] [one|12] [day|11] [or|13] [in two|14], [for|15] [we have greatly|16] [transgressed|17] [in|18] [this|19] [matter|18]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "2bl",
           "word": 3
         },
-        "gloss": "truly",
+        "gloss": "But",
         "language": "he",
         "lemma": "אֲבָל",
         "morph": "HD",
@@ -26,7 +111,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people",
+        "gloss": "the people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HTd/Ncmsa",
@@ -42,7 +127,7 @@
           "existing": "rbb",
           "word": 0
         },
-        "gloss": "many",
+        "gloss": "are many",
         "language": "he",
         "lemma": "רַב",
         "morph": "HAamsa",
@@ -58,7 +143,7 @@
           "existing": "3nh",
           "word": 1
         },
-        "gloss": "time",
+        "gloss": "and it is the season of",
         "language": "he",
         "lemma": "עֵת",
         "morph": "HC/Td/Ncbsa",
@@ -74,7 +159,7 @@
           "existing": "gxm",
           "word": 0
         },
-        "gloss": "rain",
+        "gloss": "heavy rains",
         "language": "he",
         "lemma": "גֶּשֶׁם",
         "morph": "HNcmpa",
@@ -90,7 +175,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "nothing",
+        "gloss": "We do not have",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HC/Tn",
@@ -106,7 +191,7 @@
           "existing": "kw7",
           "word": 0
         },
-        "gloss": "strength",
+        "gloss": "the strength",
         "language": "he",
         "lemma": "כֹּחַ",
         "morph": "HNcmsa",
@@ -122,7 +207,7 @@
           "existing": "3md",
           "word": 0
         },
-        "gloss": "to stand: stand",
+        "gloss": "to stand",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HR/Vqc",
@@ -154,7 +239,7 @@
           "existing": "l2k",
           "word": 1
         },
-        "gloss": "work",
+        "gloss": "This work",
         "language": "he",
         "lemma": "מְלָאכָה",
         "morph": "HC/Td/Ncfsa",
@@ -170,7 +255,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "cannot be done",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -186,7 +271,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "day",
+        "gloss": "in day",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HR/Ncmsa",
@@ -218,7 +303,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "or",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -234,7 +319,7 @@
           "existing": "xnh",
           "word": 1
         },
-        "gloss": "two",
+        "gloss": "in two",
         "language": "he",
         "lemma": "שְׁנַיִם",
         "morph": "HR/Acmda",
@@ -266,7 +351,7 @@
           "existing": "rbh",
           "word": 0
         },
-        "gloss": "to multiply",
+        "gloss": "we have greatly",
         "language": "he",
         "lemma": "רָבָה",
         "morph": "HVhp1cp",
@@ -282,7 +367,7 @@
           "existing": "px3",
           "word": 1
         },
-        "gloss": "to transgress",
+        "gloss": "transgressed",
         "language": "he",
         "lemma": "פָּשַׁע",
         "morph": "HR/Vqc",
@@ -298,7 +383,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "word: thing",
+        "gloss": "in matter",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HRd/Ncmsa",

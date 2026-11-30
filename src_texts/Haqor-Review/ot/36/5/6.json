@@ -1,6 +1,83 @@
 {
   "book": 36,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "This is a copy of",
+        "position": 0
+      },
+      {
+        "gloss": "the letter",
+        "position": 1
+      },
+      {
+        "gloss": "that",
+        "position": 2
+      },
+      {
+        "gloss": "sent",
+        "position": 3
+      },
+      {
+        "gloss": "Tattenai",
+        "position": 4
+      },
+      {
+        "gloss": "governor of",
+        "position": 5
+      },
+      {
+        "gloss": "Beyond",
+        "position": 6
+      },
+      {
+        "gloss": "the River",
+        "position": 7
+      },
+      {
+        "gloss": "Shethar",
+        "position": 8
+      },
+      {
+        "gloss": "bozenai",
+        "position": 9
+      },
+      {
+        "gloss": "and his associates",
+        "position": 10
+      },
+      {
+        "gloss": "the officials",
+        "position": 11
+      },
+      {
+        "gloss": "who",
+        "position": 12
+      },
+      {
+        "gloss": "were in the province Beyond",
+        "position": 13
+      },
+      {
+        "gloss": "the River",
+        "position": 14
+      },
+      {
+        "gloss": "to",
+        "position": 15
+      },
+      {
+        "gloss": "Darius",
+        "position": 16
+      },
+      {
+        "gloss": "King",
+        "position": 17
+      }
+    ],
+    "translation": "[This is a copy of|0] [the letter|1] [that|2] [Tattenai|4], [governor of|5] [Beyond|6] [the River|7], [Shethar|8]-[bozenai|9] [and his associates|10], [the officials|11] [who|12] [were in the province Beyond|13] [the River|14], [sent|3] [to|15] [King|17] [Darius|16]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -12,7 +89,7 @@
           },
           "word": 0
         },
-        "gloss": "copy",
+        "gloss": "This is a copy of",
         "language": "arc",
         "lemma": "פַּרְשֶׁגֶן",
         "morph": "ANcmsc",
@@ -29,7 +106,7 @@
           "existing": "2grt",
           "word": 1
         },
-        "gloss": "letter",
+        "gloss": "the letter",
         "language": "arc",
         "lemma": "אִגְּרָא",
         "morph": "ANcfsd/Td",
@@ -61,7 +138,7 @@
           "existing": "xl7",
           "word": 2
         },
-        "gloss": "to send",
+        "gloss": "sent",
         "language": "arc",
         "lemma": "שְׁלַח",
         "morph": "AVqp3ms",
@@ -79,7 +156,7 @@
           },
           "word": 0
         },
-        "gloss": "Tatnai",
+        "gloss": "Tattenai",
         "language": "arc",
         "lemma": "תַּתְּנַי",
         "morph": "ANp",
@@ -98,7 +175,7 @@
           },
           "word": 1
         },
-        "gloss": "governor",
+        "gloss": "governor of",
         "language": "arc",
         "lemma": "פֶּחָה",
         "morph": "ANcmsc",
@@ -114,7 +191,7 @@
           "existing": "3br",
           "word": 2
         },
-        "gloss": "beyond",
+        "gloss": "Beyond",
         "language": "arc",
         "lemma": "עֲבַר",
         "morph": "ANp",
@@ -130,7 +207,7 @@
           "existing": "nhr",
           "word": 1
         },
-        "gloss": "river",
+        "gloss": "the River",
         "language": "arc",
         "lemma": "נְהַר",
         "morph": "ANp/Td",
@@ -148,7 +225,7 @@
           },
           "word": 0
         },
-        "gloss": "Shetharboznai",
+        "gloss": "Shethar",
         "language": "arc",
         "lemma": "שְׁתַר בּוֹזְנַי",
         "morph": "AC/Np",
@@ -167,7 +244,7 @@
           },
           "word": 0
         },
-        "gloss": "Shetharboznai",
+        "gloss": "bozenai",
         "language": "arc",
         "lemma": "שְׁתַר בּוֹזְנַי",
         "morph": "ANp",
@@ -186,7 +263,7 @@
           },
           "word": 1
         },
-        "gloss": "associate",
+        "gloss": "and his associates",
         "language": "arc",
         "lemma": "כְּנָת",
         "morph": "AC/Ncmpc/Sp3ms",
@@ -205,7 +282,7 @@
           },
           "word": 0
         },
-        "gloss": "Apharsachites",
+        "gloss": "the officials",
         "language": "arc",
         "lemma": "אֲפָרְסְכָיֵא",
         "morph": "ANcmpd/Td",
@@ -222,7 +299,7 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "who",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
@@ -238,7 +315,7 @@
           "existing": "3br",
           "word": 2
         },
-        "gloss": "beyond",
+        "gloss": "were in the province Beyond",
         "language": "arc",
         "lemma": "עֲבַר",
         "morph": "AR/Np",
@@ -254,7 +331,7 @@
           "existing": "nhr",
           "word": 1
         },
-        "gloss": "river",
+        "gloss": "the River",
         "language": "arc",
         "lemma": "נְהַר",
         "morph": "ANp/Td",
@@ -270,7 +347,7 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "since",
+        "gloss": "to",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
@@ -305,7 +382,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king",
+        "gloss": "King",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",

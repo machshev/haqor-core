@@ -1,6 +1,111 @@
 {
   "book": 36,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Whatever",
+        "position": 0
+      },
+      {
+        "gloss": "is needed",
+        "position": 1
+      },
+      {
+        "gloss": "young",
+        "position": 2
+      },
+      {
+        "gloss": "bulls",
+        "position": 3
+      },
+      {
+        "gloss": "rams",
+        "position": 4
+      },
+      {
+        "gloss": "and lambs",
+        "position": 5
+      },
+      {
+        "gloss": "for burnt offerings",
+        "position": 6
+      },
+      {
+        "gloss": "to the God of",
+        "position": 7
+      },
+      {
+        "gloss": "heaven",
+        "position": 8
+      },
+      {
+        "gloss": "wheat",
+        "position": 9
+      },
+      {
+        "gloss": "salt",
+        "position": 10
+      },
+      {
+        "gloss": "wine",
+        "position": 11
+      },
+      {
+        "gloss": "and oil",
+        "position": 12
+      },
+      {
+        "gloss": "as directed by",
+        "position": 13
+      },
+      {
+        "gloss": "the priests",
+        "position": 14
+      },
+      {
+        "gloss": "who",
+        "position": 15
+      },
+      {
+        "gloss": "are in Jerusalem",
+        "position": 16
+      },
+      {
+        "gloss": "is to be",
+        "position": 17
+      },
+      {
+        "gloss": "given",
+        "position": 18
+      },
+      {
+        "gloss": "to them",
+        "position": 19
+      },
+      {
+        "gloss": "day",
+        "position": 20
+      },
+      {
+        "gloss": "by day",
+        "position": 21
+      },
+      {
+        "gloss": "so that",
+        "position": 22
+      },
+      {
+        "gloss": "nothing",
+        "position": 23
+      },
+      {
+        "gloss": "is neglected",
+        "position": 24
+      }
+    ],
+    "translation": "[Whatever|0] [is needed|1]—[young|2] [bulls|3], [rams|4] [and lambs|5] [for burnt offerings|6] [to the God of|7] [heaven|8], [wheat|9], [salt|10], [wine|11] [and oil|12]—[is to be|17] [given|18] [to them|19] [day|20] [by day|21], [as directed by|13] [the priests|14] [who|15] [are in Jerusalem|16], [so that|22] [nothing|23] [is neglected|24]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +115,7 @@
           "existing": "mh",
           "word": 1
         },
-        "gloss": "what?",
+        "gloss": "Whatever",
         "language": "arc",
         "lemma": "מָה",
         "morph": "AC/Pfxcs",
@@ -28,7 +133,7 @@
           },
           "word": 0
         },
-        "gloss": "necessity",
+        "gloss": "is needed",
         "language": "arc",
         "lemma": "חֲשַׁח",
         "morph": "ANcfpa",
@@ -44,7 +149,7 @@
           "existing": "bnh",
           "word": 3
         },
-        "gloss": "son",
+        "gloss": "young",
         "language": "arc",
         "lemma": "בַּר",
         "morph": "AC/Ncmpc",
@@ -58,15 +163,15 @@
       "analysis": {
         "entry": {
           "draft": {
-            "article_id": "twr"
+            "article_id": "xwr"
           },
-          "word": 4
+          "word": 12
         },
-        "gloss": "bullock",
+        "gloss": "bulls",
         "language": "arc",
         "lemma": "תּוֹר",
         "morph": "ANcmpa",
-        "root": "תור",
+        "root": "שור",
         "segments": "תוֹרִין"
       },
       "position": 3,
@@ -78,7 +183,7 @@
           "existing": "zkr",
           "word": 6
         },
-        "gloss": "ram",
+        "gloss": "rams",
         "language": "arc",
         "lemma": "דְּכַר",
         "morph": "AC/Ncmpa",
@@ -96,7 +201,7 @@
           },
           "word": 7
         },
-        "gloss": "lamb",
+        "gloss": "and lambs",
         "language": "arc",
         "lemma": "אִמַּר",
         "morph": "AC/Ncmpa",
@@ -112,7 +217,7 @@
           "existing": "3lh",
           "word": 14
         },
-        "gloss": "burnt offering",
+        "gloss": "for burnt offerings",
         "language": "arc",
         "lemma": "עֲלָת",
         "morph": "AR/Ncfpa",
@@ -128,7 +233,7 @@
           "existing": "2lh",
           "word": 12
         },
-        "gloss": "god",
+        "gloss": "to the God of",
         "language": "arc",
         "lemma": "אֱלָהּ",
         "morph": "AR/Ncmsc",
@@ -210,7 +315,7 @@
           "existing": "mx7",
           "word": 4
         },
-        "gloss": "oil",
+        "gloss": "and oil",
         "language": "arc",
         "lemma": "מְשַׁח",
         "morph": "AC/Ncmsa",
@@ -228,7 +333,7 @@
           },
           "word": 8
         },
-        "gloss": "command",
+        "gloss": "as directed by",
         "language": "arc",
         "lemma": "מֵאמַר",
         "morph": "AR/Ncmsc",
@@ -244,7 +349,7 @@
           "existing": "khn",
           "word": 3
         },
-        "gloss": "priest",
+        "gloss": "the priests",
         "language": "arc",
         "lemma": "כָּהֵן",
         "morph": "ANcmpd/Td",
@@ -260,7 +365,7 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "who",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
@@ -278,7 +383,7 @@
           },
           "word": 7
         },
-        "gloss": "Jerusalem",
+        "gloss": "are in Jerusalem",
         "language": "arc",
         "lemma": "יְרוּשְׁלֵם",
         "morph": "AR/Np",
@@ -294,7 +399,7 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "to be",
+        "gloss": "is to be",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqi3ms",
@@ -310,7 +415,7 @@
           "existing": "yhb",
           "word": 1
         },
-        "gloss": "to give",
+        "gloss": "given",
         "language": "arc",
         "lemma": "יְהַב",
         "morph": "AVusmsa",
@@ -326,7 +431,7 @@
           "existing": "l",
           "word": 2
         },
-        "gloss": "them",
+        "gloss": "to them",
         "language": "arc",
         "lemma": "לְ",
         "morph": "AR/Sp3mp",
@@ -358,7 +463,7 @@
           "existing": "ywm",
           "word": 2
         },
-        "gloss": "day",
+        "gloss": "by day",
         "language": "arc",
         "lemma": "יוֹם",
         "morph": "AR/Np",
@@ -374,7 +479,7 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "so that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC",
@@ -390,7 +495,7 @@
           "existing": "l2",
           "word": 3
         },
-        "gloss": "not",
+        "gloss": "nothing",
         "language": "arc",
         "lemma": "לָא",
         "morph": "ATn",
@@ -408,7 +513,7 @@
           },
           "word": 10
         },
-        "gloss": "neglect",
+        "gloss": "is neglected",
         "language": "arc",
         "lemma": "שָׁלוּ",
         "morph": "ANcfsa",

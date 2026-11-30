@@ -1,6 +1,107 @@
 {
   "book": 36,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And I",
+        "position": 0
+      },
+      {
+        "gloss": "myself",
+        "position": 1
+      },
+      {
+        "gloss": "Artaxerxes",
+        "position": 2
+      },
+      {
+        "gloss": "the king",
+        "position": 3
+      },
+      {
+        "gloss": "issue",
+        "position": 4
+      },
+      {
+        "gloss": "a decree",
+        "position": 5
+      },
+      {
+        "gloss": "to all",
+        "position": 6
+      },
+      {
+        "gloss": "the treasurers",
+        "position": 7
+      },
+      {
+        "gloss": "who",
+        "position": 8
+      },
+      {
+        "gloss": "are beyond",
+        "position": 9
+      },
+      {
+        "gloss": "the River",
+        "position": 10
+      },
+      {
+        "gloss": "that",
+        "position": 11
+      },
+      {
+        "gloss": "everything",
+        "position": 12
+      },
+      {
+        "gloss": "that",
+        "position": 13
+      },
+      {
+        "gloss": "asks of you",
+        "position": 14
+      },
+      {
+        "gloss": "Ezra",
+        "position": 15
+      },
+      {
+        "gloss": "the priest",
+        "position": 16
+      },
+      {
+        "gloss": "the scribe of",
+        "position": 17
+      },
+      {
+        "gloss": "the law",
+        "position": 18
+      },
+      {
+        "gloss": "of",
+        "position": 19
+      },
+      {
+        "gloss": "the God of",
+        "position": 20
+      },
+      {
+        "gloss": "heaven",
+        "position": 21
+      },
+      {
+        "gloss": "promptly",
+        "position": 22
+      },
+      {
+        "gloss": "shall be done",
+        "position": 23
+      }
+    ],
+    "translation": "[And I|0] [myself|1], [Artaxerxes|2] [the king|3], [issue|4] [a decree|5] [to all|6] [the treasurers|7] [who|8] [are beyond|9] [the River|10], [that|11] [everything|12] [that|13] [Ezra|15] [the priest|16], [the scribe of|17] [the law|18] [of|19] [the God of|20] [heaven|21], [asks of you|14] [shall be done|23] [promptly|22]:"
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,7 +111,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "from",
+        "gloss": "And I",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AC/R/Sp1cs",
@@ -26,7 +127,7 @@
           "existing": "2ny",
           "word": 5
         },
-        "gloss": "me",
+        "gloss": "myself",
         "language": "arc",
         "lemma": "אֲנָה",
         "morph": "APp1cs",
@@ -40,13 +141,13 @@
       "analysis": {
         "entry": {
           "draft": {
-            "article_id": "2aretta7exacette2"
+            "article_id": "2aretta7exacettaa2"
           },
           "word": 0
         },
         "gloss": "Artaxerxes",
         "language": "arc",
-        "lemma": "אַרְתַּחְשַׁשְׂתְּא",
+        "lemma": "אַרְתַּחְשַׁשְׂתָּא",
         "morph": "ANp",
         "root": "ארתחששׂתא",
         "root_status": "filing key; derivation unestablished",
@@ -61,7 +162,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -77,7 +178,7 @@
           "existing": "cwm",
           "word": 1
         },
-        "gloss": "to set: make",
+        "gloss": "issue",
         "language": "arc",
         "lemma": "שִׂים",
         "morph": "AVQp3ms",
@@ -91,12 +192,13 @@
       "analysis": {
         "entry": {
           "existing": "63m",
-          "word": 4
+          "word": 2
         },
-        "gloss": "command",
+        "gloss": "a decree",
         "language": "arc",
         "lemma": "טְעֵם",
         "morph": "ANcmsa",
+        "qualifier": "noun",
         "root": "טעמ",
         "segments": "טְעֵם"
       },
@@ -109,7 +211,7 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "all",
+        "gloss": "to all",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AR/Ncmsc",
@@ -127,7 +229,7 @@
           },
           "word": 1
         },
-        "gloss": "treasurer",
+        "gloss": "the treasurers",
         "language": "arc",
         "lemma": "גִּזְבָּר",
         "morph": "ANcmpd/Td",
@@ -144,7 +246,7 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "who",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
@@ -160,7 +262,7 @@
           "existing": "3br",
           "word": 2
         },
-        "gloss": "beyond",
+        "gloss": "are beyond",
         "language": "arc",
         "lemma": "עֲבַר",
         "morph": "AR/Np",
@@ -176,7 +278,7 @@
           "existing": "nhr",
           "word": 1
         },
-        "gloss": "river",
+        "gloss": "the River",
         "language": "arc",
         "lemma": "נְהַר",
         "morph": "ANp/Td",
@@ -208,7 +310,7 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "all",
+        "gloss": "everything",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "ANcmsc",
@@ -240,7 +342,7 @@
           "existing": "x2l",
           "word": 4
         },
-        "gloss": "to ask",
+        "gloss": "asks of you",
         "language": "arc",
         "lemma": "שְׁאֵל",
         "morph": "AVqi3ms/Sp2mp",
@@ -274,7 +376,7 @@
           "existing": "khn",
           "word": 3
         },
-        "gloss": "priest",
+        "gloss": "the priest",
         "language": "arc",
         "lemma": "כָּהֵן",
         "morph": "ANcmsd/Td",
@@ -290,7 +392,7 @@
           "existing": "spr",
           "word": 5
         },
-        "gloss": "scribe",
+        "gloss": "the scribe of",
         "language": "arc",
         "lemma": "סָפַר",
         "morph": "ANcmsc",
@@ -308,7 +410,7 @@
           },
           "word": 1
         },
-        "gloss": "law",
+        "gloss": "the law",
         "language": "arc",
         "lemma": "דָּת",
         "morph": "ANcfsd/Td",
@@ -324,7 +426,7 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "of",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
@@ -340,7 +442,7 @@
           "existing": "2lh",
           "word": 12
         },
-        "gloss": "god",
+        "gloss": "the God of",
         "language": "arc",
         "lemma": "אֱלָהּ",
         "morph": "ANcmsc",
@@ -374,7 +476,7 @@
           },
           "word": 0
         },
-        "gloss": "diligently",
+        "gloss": "promptly",
         "language": "arc",
         "lemma": "אׇסְפַּרְנָא",
         "morph": "AD",
@@ -391,7 +493,7 @@
           "existing": "3bd",
           "word": 7
         },
-        "gloss": "to make",
+        "gloss": "shall be done",
         "language": "arc",
         "lemma": "עֲבַד",
         "morph": "AVui3ms",

@@ -1,6 +1,103 @@
 {
   "book": 36,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "as soon",
+        "position": 1
+      },
+      {
+        "gloss": "as",
+        "position": 2
+      },
+      {
+        "gloss": "a copy of",
+        "position": 3
+      },
+      {
+        "gloss": "the letter",
+        "position": 4
+      },
+      {
+        "gloss": "from",
+        "position": 5
+      },
+      {
+        "gloss": "Artaxerxes",
+        "position": 6
+      },
+      {
+        "gloss": "King",
+        "position": 7
+      },
+      {
+        "gloss": "was read",
+        "position": 8
+      },
+      {
+        "gloss": "before",
+        "position": 9
+      },
+      {
+        "gloss": "Rehum",
+        "position": 10
+      },
+      {
+        "gloss": "Shimshai",
+        "position": 11
+      },
+      {
+        "gloss": "the scribe",
+        "position": 12
+      },
+      {
+        "gloss": "and their associates",
+        "position": 13
+      },
+      {
+        "gloss": "they went",
+        "position": 14
+      },
+      {
+        "gloss": "in haste",
+        "position": 15
+      },
+      {
+        "gloss": "to Jerusalem",
+        "position": 16
+      },
+      {
+        "gloss": "against",
+        "position": 17
+      },
+      {
+        "gloss": "the Jews",
+        "position": 18
+      },
+      {
+        "gloss": "and stopped",
+        "position": 19
+      },
+      {
+        "gloss": "them",
+        "position": 20
+      },
+      {
+        "gloss": "by force",
+        "position": 21
+      },
+      {
+        "gloss": "of arms",
+        "position": 22
+      }
+    ],
+    "translation": "[Then|0], [as soon|1] [as|2] [a copy of|3] [the letter|4] [from|5] [King|7] [Artaxerxes|6] [was read|8] [before|9] [Rehum|10], [Shimshai|11] [the scribe|12] [and their associates|13], [they went|14] [in haste|15] [to Jerusalem|16] [against|17] [the Jews|18] [and stopped|19] [them|20] [by force|21] [of arms|22]."
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AD",
@@ -26,7 +123,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "from",
+        "gloss": "as soon",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AR",
@@ -42,7 +139,7 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "as",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
@@ -60,7 +157,7 @@
           },
           "word": 0
         },
-        "gloss": "copy",
+        "gloss": "a copy of",
         "language": "arc",
         "lemma": "פַּרְשֶׁגֶן",
         "morph": "ANcmsc",
@@ -79,7 +176,7 @@
           },
           "word": 1
         },
-        "gloss": "document",
+        "gloss": "the letter",
         "language": "arc",
         "lemma": "נִשְׁתְּוָן",
         "morph": "ANcmsd/Td",
@@ -96,7 +193,7 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "from",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
@@ -110,13 +207,13 @@
       "analysis": {
         "entry": {
           "draft": {
-            "article_id": "2aretta7exacette2"
+            "article_id": "2aretta7exacettaa2"
           },
           "word": 0
         },
         "gloss": "Artaxerxes",
         "language": "arc",
-        "lemma": "אַרְתַּחְשַׁשְׂתְּא",
+        "lemma": "אַרְתַּחְשַׁשְׂתָּא",
         "morph": "ANp",
         "root": "ארתחששׂתא",
         "root_status": "filing key; derivation unestablished",
@@ -131,7 +228,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king",
+        "gloss": "King",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -147,7 +244,7 @@
           "existing": "qr2",
           "word": 6
         },
-        "gloss": "to read",
+        "gloss": "was read",
         "language": "arc",
         "lemma": "קְרָא",
         "morph": "AVQp3ms",
@@ -211,7 +308,7 @@
           "existing": "spr",
           "word": 5
         },
-        "gloss": "scribe",
+        "gloss": "the scribe",
         "language": "arc",
         "lemma": "סָפַר",
         "morph": "ANcmsd/Td",
@@ -229,7 +326,7 @@
           },
           "word": 1
         },
-        "gloss": "associate",
+        "gloss": "and their associates",
         "language": "arc",
         "lemma": "כְּנָת",
         "morph": "AC/Ncmpc/Sp3mp",
@@ -248,7 +345,7 @@
           },
           "word": 1
         },
-        "gloss": "to go",
+        "gloss": "they went",
         "language": "arc",
         "lemma": "אֲזַל",
         "morph": "AVqp3mp",
@@ -266,7 +363,7 @@
           },
           "word": 4
         },
-        "gloss": "hastely",
+        "gloss": "in haste",
         "language": "arc",
         "lemma": "בְּהִילוּ",
         "morph": "AR/Ncfsa",
@@ -284,7 +381,7 @@
           },
           "word": 7
         },
-        "gloss": "Jerusalem",
+        "gloss": "to Jerusalem",
         "language": "arc",
         "lemma": "יְרוּשְׁלֵם",
         "morph": "AR/Np",
@@ -300,7 +397,7 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "since",
+        "gloss": "against",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
@@ -318,7 +415,7 @@
           },
           "word": 10
         },
-        "gloss": "Jew",
+        "gloss": "the Jews",
         "language": "arc",
         "lemma": "יְהוּדַי",
         "morph": "ANgmpd/Td",
@@ -336,7 +433,7 @@
           },
           "word": 0
         },
-        "gloss": "to cease",
+        "gloss": "and stopped",
         "language": "arc",
         "lemma": "בְּטֵל",
         "morph": "AC/Vpp3mp",
@@ -352,7 +449,7 @@
           "existing": "hw2",
           "word": 5
         },
-        "gloss": "they",
+        "gloss": "them",
         "language": "arc",
         "lemma": "הִמּוֹ",
         "morph": "APp3mp",
@@ -368,7 +465,7 @@
           "existing": "zr3",
           "word": 10
         },
-        "gloss": "force",
+        "gloss": "by force",
         "language": "arc",
         "lemma": "אֶדְרָע",
         "morph": "AR/Ncfsa",
@@ -384,7 +481,7 @@
           "existing": "7wl",
           "word": 1
         },
-        "gloss": "strength",
+        "gloss": "of arms",
         "language": "arc",
         "lemma": "חַיִל",
         "morph": "AC/Ncmsa",

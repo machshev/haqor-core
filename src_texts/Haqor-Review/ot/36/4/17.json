@@ -1,6 +1,87 @@
 {
   "book": 36,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "this reply",
+        "position": 0
+      },
+      {
+        "gloss": "sent",
+        "position": 1
+      },
+      {
+        "gloss": "The king",
+        "position": 2
+      },
+      {
+        "gloss": "To",
+        "position": 3
+      },
+      {
+        "gloss": "Rehum",
+        "position": 4
+      },
+      {
+        "gloss": "officer",
+        "position": 5
+      },
+      {
+        "gloss": "the commanding",
+        "position": 6
+      },
+      {
+        "gloss": "Shimshai",
+        "position": 7
+      },
+      {
+        "gloss": "the scribe",
+        "position": 8
+      },
+      {
+        "gloss": "and the rest of",
+        "position": 9
+      },
+      {
+        "gloss": "their associates",
+        "position": 10
+      },
+      {
+        "gloss": "who",
+        "position": 11
+      },
+      {
+        "gloss": "live",
+        "position": 12
+      },
+      {
+        "gloss": "in Samaria",
+        "position": 13
+      },
+      {
+        "gloss": "and elsewhere in the province",
+        "position": 14
+      },
+      {
+        "gloss": "Beyond",
+        "position": 15
+      },
+      {
+        "gloss": "the River",
+        "position": 16
+      },
+      {
+        "gloss": "Peace",
+        "position": 17
+      },
+      {
+        "gloss": "And now",
+        "position": 18
+      }
+    ],
+    "translation": "[The king|2] [sent|1] [this reply|0]: “[To|3] [Rehum|4] [the commanding|6] [officer|5], [Shimshai|7] [the scribe|8] [and the rest of|9] [their associates|10] [who|11] [live|12] [in Samaria|13] [and elsewhere in the province|14] [Beyond|15] [the River|16]. [Peace|17]. [And now|18]—"
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -12,7 +93,7 @@
           },
           "word": 0
         },
-        "gloss": "edict",
+        "gloss": "this reply",
         "language": "arc",
         "lemma": "פִּתְגָם",
         "morph": "ANcmsd/Td",
@@ -29,7 +110,7 @@
           "existing": "xl7",
           "word": 2
         },
-        "gloss": "to send",
+        "gloss": "sent",
         "language": "arc",
         "lemma": "שְׁלַח",
         "morph": "AVqp3ms",
@@ -45,7 +126,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king",
+        "gloss": "The king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -61,7 +142,7 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "since",
+        "gloss": "To",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
@@ -93,7 +174,7 @@
           "existing": "b3l",
           "word": 3
         },
-        "gloss": "commander",
+        "gloss": "officer",
         "language": "arc",
         "lemma": "בְּעֵל",
         "morph": "ANcmsc",
@@ -107,12 +188,13 @@
       "analysis": {
         "entry": {
           "existing": "63m",
-          "word": 4
+          "word": 2
         },
-        "gloss": "command",
+        "gloss": "the commanding",
         "language": "arc",
         "lemma": "טְעֵם",
         "morph": "ANcmsa",
+        "qualifier": "noun",
         "root": "טעמ",
         "segments": "טְעֵם"
       },
@@ -141,7 +223,7 @@
           "existing": "spr",
           "word": 5
         },
-        "gloss": "scribe",
+        "gloss": "the scribe",
         "language": "arc",
         "lemma": "סָפַר",
         "morph": "ANcmsd/Td",
@@ -157,7 +239,7 @@
           "existing": "x2r",
           "word": 3
         },
-        "gloss": "remainder",
+        "gloss": "and the rest of",
         "language": "arc",
         "lemma": "שְׁאָר",
         "morph": "AC/Ncmsc",
@@ -175,7 +257,7 @@
           },
           "word": 1
         },
-        "gloss": "associate",
+        "gloss": "their associates",
         "language": "arc",
         "lemma": "כְּנָת",
         "morph": "ANcmpc/Sp3ms",
@@ -192,7 +274,7 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "who",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
@@ -208,7 +290,7 @@
           "existing": "yxb",
           "word": 5
         },
-        "gloss": "to dwell",
+        "gloss": "live",
         "language": "arc",
         "lemma": "יְתִב",
         "morph": "AVqrmpa",
@@ -224,7 +306,7 @@
           "existing": "xomerwon",
           "word": 0
         },
-        "gloss": "Samaria",
+        "gloss": "in Samaria",
         "language": "arc",
         "lemma": "שֹׁמְרוֹן",
         "morph": "AR/Np",
@@ -240,7 +322,7 @@
           "existing": "x2r",
           "word": 3
         },
-        "gloss": "remainder",
+        "gloss": "and elsewhere in the province",
         "language": "arc",
         "lemma": "שְׁאָר",
         "morph": "AC/Ncmsc",
@@ -256,7 +338,7 @@
           "existing": "3br",
           "word": 2
         },
-        "gloss": "beyond",
+        "gloss": "Beyond",
         "language": "arc",
         "lemma": "עֲבַר",
         "morph": "ANp",
@@ -272,7 +354,7 @@
           "existing": "nhr",
           "word": 1
         },
-        "gloss": "river",
+        "gloss": "the River",
         "language": "arc",
         "lemma": "נְהַר",
         "morph": "ANp/Td",
@@ -288,7 +370,7 @@
           "existing": "xlm",
           "word": 5
         },
-        "gloss": "peace",
+        "gloss": "Peace",
         "language": "arc",
         "lemma": "שְׁלָם",
         "morph": "ANcmsa",
@@ -304,7 +386,7 @@
           "existing": "3nh",
           "word": 21
         },
-        "gloss": "now",
+        "gloss": "And now",
         "language": "arc",
         "lemma": "כְּעֶנֶת",
         "morph": "AC/D",

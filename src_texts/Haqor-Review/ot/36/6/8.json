@@ -1,6 +1,127 @@
 {
   "book": 36,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "I myself",
+        "position": 0
+      },
+      {
+        "gloss": "issue",
+        "position": 1
+      },
+      {
+        "gloss": "a decree",
+        "position": 2
+      },
+      {
+        "gloss": "concerning",
+        "position": 3
+      },
+      {
+        "gloss": "what",
+        "position": 4
+      },
+      {
+        "gloss": "you are to do",
+        "position": 5
+      },
+      {
+        "gloss": "for",
+        "position": 6
+      },
+      {
+        "gloss": "elders of",
+        "position": 7
+      },
+      {
+        "gloss": "the Jews",
+        "position": 8
+      },
+      {
+        "gloss": "these",
+        "position": 9
+      },
+      {
+        "gloss": "to rebuild",
+        "position": 10
+      },
+      {
+        "gloss": "house of",
+        "position": 11
+      },
+      {
+        "gloss": "God",
+        "position": 12
+      },
+      {
+        "gloss": "this",
+        "position": 13
+      },
+      {
+        "gloss": "From the treasury of",
+        "position": 14
+      },
+      {
+        "gloss": "the king",
+        "position": 15
+      },
+      {
+        "gloss": "specifically from",
+        "position": 16
+      },
+      {
+        "gloss": "the tribute of",
+        "position": 17
+      },
+      {
+        "gloss": "Beyond",
+        "position": 18
+      },
+      {
+        "gloss": "the River",
+        "position": 19
+      },
+      {
+        "gloss": "promptly",
+        "position": 20
+      },
+      {
+        "gloss": "the cost",
+        "position": 21
+      },
+      {
+        "gloss": "let be",
+        "position": 22
+      },
+      {
+        "gloss": "paid",
+        "position": 23
+      },
+      {
+        "gloss": "to men",
+        "position": 24
+      },
+      {
+        "gloss": "these",
+        "position": 25
+      },
+      {
+        "gloss": "so that",
+        "position": 26
+      },
+      {
+        "gloss": "not",
+        "position": 27
+      },
+      {
+        "gloss": "the work may stop",
+        "position": 28
+      }
+    ],
+    "translation": "[I myself|0] [issue|1] [a decree|2] [concerning|3] [what|4] [you are to do|5] [for|6] [these|9] [elders of|7] [the Jews|8] [to rebuild|10] [this|13] [house of|11] [God|12]. [From the treasury of|14] [the king|15], [specifically from|16] [the tribute of|17] [Beyond|18] [the River|19], [let|22] [the cost|21] [be|22] [paid|23] [promptly|20] [to|24] [these|25] [men|24], [so that|26] [the work may|28] [not|27] [stop|28]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +131,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "from",
+        "gloss": "I myself",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AC/R/Sp1cs",
@@ -26,7 +147,7 @@
           "existing": "cwm",
           "word": 1
         },
-        "gloss": "to set: make",
+        "gloss": "issue",
         "language": "arc",
         "lemma": "שִׂים",
         "morph": "AVQp3ms",
@@ -40,12 +161,13 @@
       "analysis": {
         "entry": {
           "existing": "63m",
-          "word": 4
+          "word": 2
         },
-        "gloss": "command",
+        "gloss": "a decree",
         "language": "arc",
         "lemma": "טְעֵם",
         "morph": "ANcmsa",
+        "qualifier": "noun",
         "root": "טעמ",
         "segments": "טְעֵם"
       },
@@ -58,7 +180,7 @@
           "existing": "mh",
           "word": 1
         },
-        "gloss": "what",
+        "gloss": "concerning",
         "language": "arc",
         "lemma": "מָה",
         "morph": "AR/Pfxcs",
@@ -74,7 +196,7 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "what",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
@@ -90,7 +212,7 @@
           "existing": "3bd",
           "word": 7
         },
-        "gloss": "to make",
+        "gloss": "you are to do",
         "language": "arc",
         "lemma": "עֲבַד",
         "morph": "AVqi2mp",
@@ -106,7 +228,7 @@
           "existing": "3mm",
           "word": 5
         },
-        "gloss": "with",
+        "gloss": "for",
         "language": "arc",
         "lemma": "עִם",
         "morph": "AR",
@@ -122,7 +244,7 @@
           "existing": "cyb",
           "word": 1
         },
-        "gloss": "be gray",
+        "gloss": "elders of",
         "language": "arc",
         "lemma": "שִׂיב",
         "morph": "ANcmpc",
@@ -140,7 +262,7 @@
           },
           "word": 10
         },
-        "gloss": "Jew",
+        "gloss": "the Jews",
         "language": "arc",
         "lemma": "יְהוּדַי",
         "morph": "ANgmpd/Td",
@@ -174,7 +296,7 @@
           "existing": "bnh",
           "word": 4
         },
-        "gloss": "to build",
+        "gloss": "to rebuild",
         "language": "arc",
         "lemma": "בְּנָה",
         "morph": "AR/Vqc",
@@ -190,7 +312,7 @@
           "existing": "byt",
           "word": 2
         },
-        "gloss": "house",
+        "gloss": "house of",
         "language": "arc",
         "lemma": "בַּיִת",
         "morph": "ANcmsc",
@@ -206,7 +328,7 @@
           "existing": "2lh",
           "word": 12
         },
-        "gloss": "god",
+        "gloss": "God",
         "language": "arc",
         "lemma": "אֱלָהּ",
         "morph": "ANcmsd/Td",
@@ -240,7 +362,7 @@
           },
           "word": 1
         },
-        "gloss": "wealth",
+        "gloss": "From the treasury of",
         "language": "arc",
         "lemma": "נְכַס",
         "morph": "AC/R/Ncmpc",
@@ -256,7 +378,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -272,7 +394,7 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "specifically from",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
@@ -290,7 +412,7 @@
           },
           "word": 6
         },
-        "gloss": "tribute",
+        "gloss": "the tribute of",
         "language": "arc",
         "lemma": "מִנְדָּה",
         "morph": "ANcfsc",
@@ -306,7 +428,7 @@
           "existing": "3br",
           "word": 2
         },
-        "gloss": "beyond",
+        "gloss": "Beyond",
         "language": "arc",
         "lemma": "עֲבַר",
         "morph": "ANp",
@@ -322,7 +444,7 @@
           "existing": "nhr",
           "word": 1
         },
-        "gloss": "river",
+        "gloss": "the River",
         "language": "arc",
         "lemma": "נְהַר",
         "morph": "ANp/Td",
@@ -340,7 +462,7 @@
           },
           "word": 0
         },
-        "gloss": "diligently",
+        "gloss": "promptly",
         "language": "arc",
         "lemma": "אׇסְפַּרְנָא",
         "morph": "AD",
@@ -359,7 +481,7 @@
           },
           "word": 1
         },
-        "gloss": "cost",
+        "gloss": "the cost",
         "language": "arc",
         "lemma": "נִפְקָא",
         "morph": "ANcfsd/Td",
@@ -375,7 +497,7 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "to be",
+        "gloss": "let be",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqi3fs",
@@ -391,7 +513,7 @@
           "existing": "yhb",
           "word": 1
         },
-        "gloss": "to give",
+        "gloss": "paid",
         "language": "arc",
         "lemma": "יְהַב",
         "morph": "AVusfsa",
@@ -407,7 +529,7 @@
           "existing": "gbr",
           "word": 7
         },
-        "gloss": "man",
+        "gloss": "to men",
         "language": "arc",
         "lemma": "גְּבַר",
         "morph": "AR/Ncmpd/Td",
@@ -441,7 +563,7 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "so that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC",
@@ -475,7 +597,7 @@
           },
           "word": 0
         },
-        "gloss": "to cease",
+        "gloss": "the work may stop",
         "language": "arc",
         "lemma": "בְּטֵל",
         "morph": "AR/Vpc",

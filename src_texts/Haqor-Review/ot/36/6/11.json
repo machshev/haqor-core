@@ -1,6 +1,99 @@
 {
   "book": 36,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "I myself",
+        "position": 0
+      },
+      {
+        "gloss": "issue",
+        "position": 1
+      },
+      {
+        "gloss": "a decree",
+        "position": 2
+      },
+      {
+        "gloss": "that",
+        "position": 3
+      },
+      {
+        "gloss": "any",
+        "position": 4
+      },
+      {
+        "gloss": "person",
+        "position": 5
+      },
+      {
+        "gloss": "who",
+        "position": 6
+      },
+      {
+        "gloss": "alters",
+        "position": 7
+      },
+      {
+        "gloss": "edict",
+        "position": 8
+      },
+      {
+        "gloss": "this",
+        "position": 9
+      },
+      {
+        "gloss": "shall have pulled",
+        "position": 10
+      },
+      {
+        "gloss": "a beam",
+        "position": 11
+      },
+      {
+        "gloss": "from",
+        "position": 12
+      },
+      {
+        "gloss": "his house",
+        "position": 13
+      },
+      {
+        "gloss": "and shall be lifted up",
+        "position": 14
+      },
+      {
+        "gloss": "and impaled",
+        "position": 15
+      },
+      {
+        "gloss": "on it",
+        "position": 16
+      },
+      {
+        "gloss": "His house",
+        "position": 17
+      },
+      {
+        "gloss": "a rubbish heap",
+        "position": 18
+      },
+      {
+        "gloss": "shall be made",
+        "position": 19
+      },
+      {
+        "gloss": "for",
+        "position": 20
+      },
+      {
+        "gloss": "this offense",
+        "position": 21
+      }
+    ],
+    "translation": "[I myself|0] [issue|1] [a decree|2] [that|3] [any|4] [person|5] [who|6] [alters|7] [this|9] [edict|8] [shall have|10] [a beam|11] [pulled|10] [from|12] [his house|13] [and shall be lifted up|14] [and impaled|15] [on it|16]. [His house|17] [shall be made|19] [a rubbish heap|18] [for|20] [this offense|21]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "from",
+        "gloss": "I myself",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AC/Ncmpc/Sp3ms",
@@ -26,7 +119,7 @@
           "existing": "cwm",
           "word": 1
         },
-        "gloss": "to set: make",
+        "gloss": "issue",
         "language": "arc",
         "lemma": "שִׂים",
         "morph": "AVQp3ms",
@@ -40,12 +133,13 @@
       "analysis": {
         "entry": {
           "existing": "63m",
-          "word": 4
+          "word": 2
         },
-        "gloss": "command",
+        "gloss": "a decree",
         "language": "arc",
         "lemma": "טְעֵם",
         "morph": "ANcmsa",
+        "qualifier": "noun",
         "root": "טעמ",
         "segments": "טְעֵם"
       },
@@ -74,7 +168,7 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "all",
+        "gloss": "any",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "ANcmsc",
@@ -90,7 +184,7 @@
           "existing": "2nx",
           "word": 3
         },
-        "gloss": "man",
+        "gloss": "person",
         "language": "arc",
         "lemma": "אֱנָשׁ",
         "morph": "ANcmsa",
@@ -106,7 +200,7 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "who",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
@@ -122,7 +216,7 @@
           "existing": "xnh",
           "word": 8
         },
-        "gloss": "to change",
+        "gloss": "alters",
         "language": "arc",
         "lemma": "שְׁנָא",
         "morph": "AVhi3ms",
@@ -173,7 +267,7 @@
           "existing": "ns7",
           "word": 1
         },
-        "gloss": "to pull away",
+        "gloss": "shall have pulled",
         "language": "arc",
         "lemma": "נְסַח",
         "morph": "AVui3ms",
@@ -189,7 +283,7 @@
           "existing": "39h",
           "word": 1
         },
-        "gloss": "wood",
+        "gloss": "a beam",
         "language": "arc",
         "lemma": "אָע",
         "morph": "ANcmsa",
@@ -221,7 +315,7 @@
           "existing": "byt",
           "word": 2
         },
-        "gloss": "house",
+        "gloss": "his house",
         "language": "arc",
         "lemma": "בַּיִת",
         "morph": "ANcmsc/Sp3ms",
@@ -239,7 +333,7 @@
           },
           "word": 0
         },
-        "gloss": "to raise",
+        "gloss": "and shall be lifted up",
         "language": "arc",
         "lemma": "זְקַף",
         "morph": "AC/VQsmsa",
@@ -255,7 +349,7 @@
           "existing": "m7h",
           "word": 4
         },
-        "gloss": "to smite",
+        "gloss": "and impaled",
         "language": "arc",
         "lemma": "מְחָא",
         "morph": "AVui3ms",
@@ -271,7 +365,7 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "since",
+        "gloss": "on it",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR/Sp3ms",
@@ -287,7 +381,7 @@
           "existing": "byt",
           "word": 2
         },
-        "gloss": "house",
+        "gloss": "His house",
         "language": "arc",
         "lemma": "בַּיִת",
         "morph": "AC/Ncmsc/Sp3ms",
@@ -305,7 +399,7 @@
           },
           "word": 0
         },
-        "gloss": "dunghill",
+        "gloss": "a rubbish heap",
         "language": "arc",
         "lemma": "נְוָלוּ",
         "morph": "ANcfsa",
@@ -322,7 +416,7 @@
           "existing": "3bd",
           "word": 7
         },
-        "gloss": "to make",
+        "gloss": "shall be made",
         "language": "arc",
         "lemma": "עֲבַד",
         "morph": "AVui3ms",
@@ -338,7 +432,7 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "since",
+        "gloss": "for",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
@@ -354,7 +448,7 @@
           "existing": "zh",
           "word": 6
         },
-        "gloss": "this",
+        "gloss": "this offense",
         "language": "arc",
         "lemma": "דְּנָה",
         "morph": "APdxcs",

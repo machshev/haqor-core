@@ -1,6 +1,79 @@
 {
   "book": 36,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then were listed",
+        "position": 0
+      },
+      {
+        "gloss": "Rehum",
+        "position": 1
+      },
+      {
+        "gloss": "officer",
+        "position": 2
+      },
+      {
+        "gloss": "the commanding",
+        "position": 3
+      },
+      {
+        "gloss": "Shimshai",
+        "position": 4
+      },
+      {
+        "gloss": "the scribe",
+        "position": 5
+      },
+      {
+        "gloss": "and the rest of",
+        "position": 6
+      },
+      {
+        "gloss": "their associates",
+        "position": 7
+      },
+      {
+        "gloss": "the Dinaites",
+        "position": 8
+      },
+      {
+        "gloss": "the Apharsathchites",
+        "position": 9
+      },
+      {
+        "gloss": "the Tarpelites",
+        "position": 10
+      },
+      {
+        "gloss": "the Apharsites",
+        "position": 11
+      },
+      {
+        "gloss": "the Erechites",
+        "position": 12
+      },
+      {
+        "gloss": "the Babylonians",
+        "position": 13
+      },
+      {
+        "gloss": "the people of Susa",
+        "position": 14
+      },
+      {
+        "gloss": "the Dehavites",
+        "position": 15
+      },
+      {
+        "gloss": "the Elamites",
+        "position": 16
+      }
+    ],
+    "translation": "[Then|0] [Rehum|1] [the commanding|3] [officer|2], [Shimshai|4] [the scribe|5] [and the rest of|6] [their associates|7] [were listed|0]— [the Dinaites|8], [the Apharsathchites|9], [the Tarpelites|10], [the Apharsites|11], [the Erechites|12], [the Babylonians|13], [the people of Susa|14], [the Dehavites|15], [the Elamites|16],"
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then were listed",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AD",
@@ -42,7 +115,7 @@
           "existing": "b3l",
           "word": 3
         },
-        "gloss": "commander",
+        "gloss": "officer",
         "language": "arc",
         "lemma": "בְּעֵל",
         "morph": "ANcmsc",
@@ -56,12 +129,13 @@
       "analysis": {
         "entry": {
           "existing": "63m",
-          "word": 4
+          "word": 2
         },
-        "gloss": "command",
+        "gloss": "the commanding",
         "language": "arc",
         "lemma": "טְעֵם",
         "morph": "ANcmsa",
+        "qualifier": "noun",
         "root": "טעמ",
         "segments": "טְעֵם"
       },
@@ -90,7 +164,7 @@
           "existing": "spr",
           "word": 5
         },
-        "gloss": "scribe",
+        "gloss": "the scribe",
         "language": "arc",
         "lemma": "סָפַר",
         "morph": "ANcmsd/Td",
@@ -106,7 +180,7 @@
           "existing": "x2r",
           "word": 3
         },
-        "gloss": "remainder",
+        "gloss": "and the rest of",
         "language": "arc",
         "lemma": "שְׁאָר",
         "morph": "AC/Ncmsc",
@@ -124,7 +198,7 @@
           },
           "word": 1
         },
-        "gloss": "associate",
+        "gloss": "their associates",
         "language": "arc",
         "lemma": "כְּנָת",
         "morph": "ANcmpc/Sp3mp",
@@ -141,7 +215,7 @@
           "existing": "dyn",
           "word": 9
         },
-        "gloss": "Dinaite",
+        "gloss": "the Dinaites",
         "language": "arc",
         "lemma": "דִּינָיֵא",
         "morph": "ANcmpd/Td",
@@ -159,7 +233,7 @@
           },
           "word": 0
         },
-        "gloss": "Apharsachites",
+        "gloss": "the Apharsathchites",
         "language": "arc",
         "lemma": "אֲפָרְסַתְּכָיֵא",
         "morph": "AC/Ncmpd/Td",
@@ -178,7 +252,7 @@
           },
           "word": 0
         },
-        "gloss": "Tarpelites",
+        "gloss": "the Tarpelites",
         "language": "arc",
         "lemma": "טַרְפְּלָיֵא",
         "morph": "ANcmpd/Td",
@@ -197,7 +271,7 @@
           },
           "word": 0
         },
-        "gloss": "Apharsite",
+        "gloss": "the Apharsites",
         "language": "arc",
         "lemma": "אֲפָרְסָיֵא",
         "morph": "ANgmpd/Td",
@@ -216,11 +290,12 @@
           },
           "word": 0
         },
-        "gloss": "Archevite",
+        "gloss": "the Erechites",
         "language": "arc",
         "lemma": "אַרְכְּוָיֵא",
         "morph": "ANgmpd/Td",
         "root": "ארכ",
+        "root_status": "place-name filing key; derivation unestablished",
         "segments": "אַרְכְּוָיֵ/א"
       },
       "position": 12,
@@ -239,6 +314,7 @@
         "lemma": "בָּבְלַי",
         "morph": "ANgmpd/Td",
         "root": "בבל",
+        "root_status": "place-name filing key; derivation unestablished",
         "segments": "בָבְלָיֵ/א"
       },
       "position": 13,
@@ -252,7 +328,7 @@
           },
           "word": 0
         },
-        "gloss": "Susanchites",
+        "gloss": "the people of Susa",
         "language": "arc",
         "lemma": "שׁוּשַׁנְכָיֵא",
         "morph": "ANgmpd/Td",
@@ -271,7 +347,7 @@
           },
           "word": 0
         },
-        "gloss": "Dehavites",
+        "gloss": "the Dehavites",
         "language": "arc",
         "lemma": "דֵּהָיֵא",
         "morph": "ANgmpd/Td",
@@ -286,15 +362,16 @@
       "analysis": {
         "entry": {
           "draft": {
-            "article_id": "3lm"
+            "article_id": "3eelemaayee2"
           },
-          "word": 13
+          "word": 0
         },
-        "gloss": "Elamites",
+        "gloss": "the Elamites",
         "language": "arc",
         "lemma": "עֵלְמָיֵא",
         "morph": "ANgmpd/Td",
-        "root": "עלמ",
+        "root": "עילמ",
+        "root_status": "place-name filing key; derivation unestablished",
         "segments": "עֵלְמָיֵ/א"
       },
       "position": 16,

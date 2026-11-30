@@ -1,6 +1,87 @@
 {
   "book": 36,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Everything",
+        "position": 0
+      },
+      {
+        "gloss": "that",
+        "position": 1
+      },
+      {
+        "gloss": "is from",
+        "position": 2
+      },
+      {
+        "gloss": "the decree of",
+        "position": 3
+      },
+      {
+        "gloss": "the God of",
+        "position": 4
+      },
+      {
+        "gloss": "heaven",
+        "position": 5
+      },
+      {
+        "gloss": "shall be done",
+        "position": 6
+      },
+      {
+        "gloss": "exactly",
+        "position": 7
+      },
+      {
+        "gloss": "for the house of",
+        "position": 8
+      },
+      {
+        "gloss": "the God of",
+        "position": 9
+      },
+      {
+        "gloss": "heaven",
+        "position": 10
+      },
+      {
+        "gloss": "For",
+        "position": 11
+      },
+      {
+        "gloss": "why",
+        "position": 12
+      },
+      {
+        "gloss": "should there be",
+        "position": 13
+      },
+      {
+        "gloss": "wrath",
+        "position": 14
+      },
+      {
+        "gloss": "against",
+        "position": 15
+      },
+      {
+        "gloss": "the kingdom of",
+        "position": 16
+      },
+      {
+        "gloss": "the king",
+        "position": 17
+      },
+      {
+        "gloss": "and his sons",
+        "position": 18
+      }
+    ],
+    "translation": "[Everything|0] [that|1] [is from|2] [the decree of|3] [the God of|4] [heaven|5] [shall be done|6] [exactly|7] [for the house of|8] [the God of|9] [heaven|10]. [For|11] [why|12] [should there be|13] [wrath|14] [against|15] [the kingdom of|16] [the king|17] [and his sons|18]?"
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "all",
+        "gloss": "Everything",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "ANcmsa",
@@ -42,7 +123,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "from",
+        "gloss": "is from",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AR",
@@ -56,12 +137,13 @@
       "analysis": {
         "entry": {
           "existing": "63m",
-          "word": 4
+          "word": 2
         },
-        "gloss": "command",
+        "gloss": "the decree of",
         "language": "arc",
         "lemma": "טְעֵם",
         "morph": "ANcmsc",
+        "qualifier": "noun",
         "root": "טעמ",
         "segments": "טַעַם"
       },
@@ -74,7 +156,7 @@
           "existing": "2lh",
           "word": 12
         },
-        "gloss": "god",
+        "gloss": "the God of",
         "language": "arc",
         "lemma": "אֱלָהּ",
         "morph": "ANcmsc",
@@ -106,7 +188,7 @@
           "existing": "3bd",
           "word": 7
         },
-        "gloss": "to make",
+        "gloss": "shall be done",
         "language": "arc",
         "lemma": "עֲבַד",
         "morph": "AVui3ms",
@@ -124,7 +206,7 @@
           },
           "word": 0
         },
-        "gloss": "diligently",
+        "gloss": "exactly",
         "language": "arc",
         "lemma": "אַדְרַזְדָּא",
         "morph": "AD",
@@ -141,7 +223,7 @@
           "existing": "byt",
           "word": 2
         },
-        "gloss": "house",
+        "gloss": "for the house of",
         "language": "arc",
         "lemma": "בַּיִת",
         "morph": "AR/Ncmsc",
@@ -157,7 +239,7 @@
           "existing": "2lh",
           "word": 12
         },
-        "gloss": "god",
+        "gloss": "the God of",
         "language": "arc",
         "lemma": "אֱלָהּ",
         "morph": "ANcmsc",
@@ -189,7 +271,7 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "For",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC",
@@ -205,7 +287,7 @@
           "existing": "mh",
           "word": 1
         },
-        "gloss": "what?",
+        "gloss": "why",
         "language": "arc",
         "lemma": "מָה",
         "morph": "AR/Pixcs",
@@ -221,7 +303,7 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "to be",
+        "gloss": "should there be",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqi3ms",
@@ -253,7 +335,7 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "since",
+        "gloss": "against",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
@@ -269,7 +351,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "kingdom",
+        "gloss": "the kingdom of",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "ANcfsc",
@@ -285,7 +367,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -301,7 +383,7 @@
           "existing": "bnh",
           "word": 3
         },
-        "gloss": "son",
+        "gloss": "and his sons",
         "language": "arc",
         "lemma": "בַּר",
         "morph": "AC/Ncmpc/Sp3ms",

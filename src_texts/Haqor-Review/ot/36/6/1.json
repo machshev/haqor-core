@@ -1,6 +1,63 @@
 {
   "book": 36,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "Darius",
+        "position": 1
+      },
+      {
+        "gloss": "King",
+        "position": 2
+      },
+      {
+        "gloss": "issued",
+        "position": 3
+      },
+      {
+        "gloss": "a decree",
+        "position": 4
+      },
+      {
+        "gloss": "and a search was made",
+        "position": 5
+      },
+      {
+        "gloss": "in the house of",
+        "position": 6
+      },
+      {
+        "gloss": "records",
+        "position": 7
+      },
+      {
+        "gloss": "where",
+        "position": 8
+      },
+      {
+        "gloss": "the treasures",
+        "position": 9
+      },
+      {
+        "gloss": "were stored",
+        "position": 10
+      },
+      {
+        "gloss": "there",
+        "position": 11
+      },
+      {
+        "gloss": "in Babylon",
+        "position": 12
+      }
+    ],
+    "translation": "[Then|0] [King|2] [Darius|1] [issued|3] [a decree|4], [and a search was made|5] [in the house of|6] [records|7] [there|11] [in Babylon|12], [where|8] [the treasures|9] [were stored|10]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AR/D",
@@ -45,7 +102,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king",
+        "gloss": "King",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -61,7 +118,7 @@
           "existing": "cwm",
           "word": 1
         },
-        "gloss": "to set: make",
+        "gloss": "issued",
         "language": "arc",
         "lemma": "שִׂים",
         "morph": "AVqp3ms",
@@ -75,12 +132,13 @@
       "analysis": {
         "entry": {
           "existing": "63m",
-          "word": 4
+          "word": 2
         },
-        "gloss": "command",
+        "gloss": "a decree",
         "language": "arc",
         "lemma": "טְעֵם",
         "morph": "ANcmsa",
+        "qualifier": "noun",
         "root": "טעמ",
         "segments": "טְעֵם"
       },
@@ -93,7 +151,7 @@
           "existing": "bqr",
           "word": 3
         },
-        "gloss": "to enquire",
+        "gloss": "and a search was made",
         "language": "arc",
         "lemma": "בְּקַר",
         "morph": "AC/Vpp3mp",
@@ -109,7 +167,7 @@
           "existing": "byt",
           "word": 2
         },
-        "gloss": "house",
+        "gloss": "in the house of",
         "language": "arc",
         "lemma": "בַּיִת",
         "morph": "AR/Ncmsc",
@@ -125,7 +183,7 @@
           "existing": "spr",
           "word": 4
         },
-        "gloss": "scroll",
+        "gloss": "records",
         "language": "arc",
         "lemma": "סְפַר",
         "morph": "ANcmpd/Td",
@@ -141,7 +199,7 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "where",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
@@ -159,7 +217,7 @@
           },
           "word": 1
         },
-        "gloss": "treasure",
+        "gloss": "the treasures",
         "language": "arc",
         "lemma": "גְּנַז",
         "morph": "ANcmpd/Td",
@@ -175,7 +233,7 @@
           "existing": "n7t",
           "word": 3
         },
-        "gloss": "to descend",
+        "gloss": "were stored",
         "language": "arc",
         "lemma": "נְחֵת",
         "morph": "AVhsmpa",
@@ -189,15 +247,15 @@
       "analysis": {
         "entry": {
           "draft": {
-            "article_id": "tmh"
+            "article_id": "xm"
           },
-          "word": 3
+          "word": 7
         },
         "gloss": "there",
         "language": "arc",
         "lemma": "תַּמָּה",
         "morph": "AD",
-        "root": "תמה",
+        "root": "שמ",
         "segments": "תַּמָּה"
       },
       "position": 11,
@@ -209,7 +267,7 @@
           "existing": "bbaabael",
           "word": 0
         },
-        "gloss": "Babylon",
+        "gloss": "in Babylon",
         "language": "arc",
         "lemma": "בָּבֶל",
         "morph": "AR/Np",

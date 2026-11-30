@@ -1,6 +1,43 @@
 {
   "book": 36,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "by number",
+        "position": 0
+      },
+      {
+        "gloss": "and by weight",
+        "position": 1
+      },
+      {
+        "gloss": "Everything was checked",
+        "position": 2
+      },
+      {
+        "gloss": "and they recorded",
+        "position": 3
+      },
+      {
+        "gloss": "the entire",
+        "position": 4
+      },
+      {
+        "gloss": "weight",
+        "position": 5
+      },
+      {
+        "gloss": "at time",
+        "position": 6
+      },
+      {
+        "gloss": "that",
+        "position": 7
+      }
+    ],
+    "translation": "[Everything was checked|2] [by number|0] [and by weight|1], [and they recorded|3] [the entire|4] [weight|5] [at|6] [that|7] [time|6]."
+  },
   "source": "ot",
   "verse": 34,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "spr",
           "word": 2
         },
-        "gloss": "number",
+        "gloss": "by number",
         "language": "he",
         "lemma": "מִסְפָּר",
         "morph": "HR/Ncmsa",
@@ -26,7 +63,7 @@
           "existing": "xql",
           "word": 1
         },
-        "gloss": "weight",
+        "gloss": "and by weight",
         "language": "he",
         "lemma": "מִשְׁקָל",
         "morph": "HR/Ncmsa",
@@ -42,7 +79,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "Everything was checked",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HRd/Ncmsa",
@@ -58,7 +95,7 @@
           "existing": "ktb",
           "word": 0
         },
-        "gloss": "to write",
+        "gloss": "and they recorded",
         "language": "he",
         "lemma": "כָּתַב",
         "morph": "HC/VNw3ms",
@@ -74,7 +111,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "all",
+        "gloss": "the entire",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -106,7 +143,7 @@
           "existing": "3nh",
           "word": 1
         },
-        "gloss": "time",
+        "gloss": "at time",
         "language": "he",
         "lemma": "עֵת",
         "morph": "HRd/Ncbsa",
@@ -122,7 +159,7 @@
           "existing": "hw2",
           "word": 1
         },
-        "gloss": "he/she/it",
+        "gloss": "that",
         "language": "he",
         "lemma": "הִיא",
         "morph": "HTd/Pp3fs",
