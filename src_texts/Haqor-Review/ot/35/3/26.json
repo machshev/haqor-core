@@ -1,6 +1,123 @@
 {
   "book": 35,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "approached",
+        "position": 1
+      },
+      {
+        "gloss": "Nebuchadnezzar",
+        "position": 2
+      },
+      {
+        "gloss": "the door of",
+        "position": 3
+      },
+      {
+        "gloss": "the furnace",
+        "position": 4
+      },
+      {
+        "gloss": "of fire",
+        "position": 5
+      },
+      {
+        "gloss": "blazing",
+        "position": 6
+      },
+      {
+        "gloss": "He called out",
+        "position": 7
+      },
+      {
+        "gloss": "and said",
+        "position": 8
+      },
+      {
+        "gloss": "Shadrach",
+        "position": 9
+      },
+      {
+        "gloss": "Meshach",
+        "position": 10
+      },
+      {
+        "gloss": "and Abed",
+        "position": 11
+      },
+      {
+        "gloss": "nego",
+        "position": 12
+      },
+      {
+        "gloss": "servants",
+        "position": 13
+      },
+      {
+        "gloss": "of",
+        "position": 14
+      },
+      {
+        "gloss": "God",
+        "position": 15
+      },
+      {
+        "gloss": "the Most High",
+        "position": 16
+      },
+      {
+        "gloss": "come out",
+        "position": 17
+      },
+      {
+        "gloss": "and come here",
+        "position": 18
+      },
+      {
+        "gloss": "Then",
+        "position": 19
+      },
+      {
+        "gloss": "came out",
+        "position": 20
+      },
+      {
+        "gloss": "Shadrach",
+        "position": 21
+      },
+      {
+        "gloss": "Meshach",
+        "position": 22
+      },
+      {
+        "gloss": "and Abed",
+        "position": 23
+      },
+      {
+        "gloss": "nego",
+        "position": 24
+      },
+      {
+        "gloss": "from",
+        "position": 25
+      },
+      {
+        "gloss": "the midst of",
+        "position": 26
+      },
+      {
+        "gloss": "the fire",
+        "position": 27
+      }
+    ],
+    "translation": "[Then|0] [Nebuchadnezzar|2] [approached|1] [the door of|3] [the furnace|4] [of|5] [blazing|6] [fire|5]. [He called out|7] [and said|8], “[Shadrach|9], [Meshach|10], [and Abed|11]-[nego|12], [servants|13] [of|14] [the Most High|16] [God|15], [come out|17] [and come here|18]!” [Then|19] [Shadrach|21], [Meshach|22], [and Abed|23]-[nego|24] [came out|20] [from|25] [the midst of|26] [the fire|27]."
+  },
   "source": "ot",
   "verse": 26,
   "words": [
@@ -10,11 +127,11 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AR/D",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "בֵּ/אדַיִן"
       },
       "position": 0,
@@ -27,7 +144,7 @@
           "sense": "come-near-2",
           "word": 7
         },
-        "gloss": "he approached",
+        "gloss": "approached",
         "language": "arc",
         "lemma": "קְרֵב",
         "morph": "AVqp3ms",
@@ -61,11 +178,11 @@
           "sense": "door-opening",
           "word": 6
         },
-        "gloss": "to the door of",
+        "gloss": "the door of",
         "language": "arc",
         "lemma": "תְּרַע",
         "morph": "AR/Ncmsc",
-        "root": "שער",
+        "root": "תרע",
         "segments": "לִ/תְרַע"
       },
       "position": 3,
@@ -79,7 +196,7 @@
           },
           "word": 0
         },
-        "gloss": "the furnace of",
+        "gloss": "the furnace",
         "language": "arc",
         "lemma": "אַתּוּן",
         "morph": "ANcmsc",
@@ -96,7 +213,7 @@
           "existing": "nwr",
           "word": 2
         },
-        "gloss": "fire the",
+        "gloss": "of fire",
         "language": "arc",
         "lemma": "נוּר",
         "morph": "ANcbsd/Td",
@@ -114,7 +231,7 @@
           },
           "word": 4
         },
-        "gloss": "burning",
+        "gloss": "blazing",
         "language": "arc",
         "lemma": "יְקַד",
         "morph": "AVqrfsd/Td",
@@ -130,7 +247,7 @@
           "existing": "3nh",
           "word": 8
         },
-        "gloss": "he was replying",
+        "gloss": "He called out",
         "language": "arc",
         "lemma": "עֲנָה",
         "morph": "AVqrmsa",
@@ -146,7 +263,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "and he was saying",
+        "gloss": "and said",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AC/Vqrmsa",
@@ -164,7 +281,7 @@
           },
           "word": 0
         },
-        "gloss": "O Shadrach",
+        "gloss": "Shadrach",
         "language": "arc",
         "lemma": "שַׁדְרַךְ",
         "morph": "ANp",
@@ -202,7 +319,7 @@
           },
           "word": 0
         },
-        "gloss": "and Abed-",
+        "gloss": "and Abed",
         "language": "arc",
         "lemma": "עֲבֵד נְגוֹ",
         "morph": "AC/Np",
@@ -220,7 +337,7 @@
           },
           "word": 0
         },
-        "gloss": "-nego",
+        "gloss": "nego",
         "language": "arc",
         "lemma": "עֲבֵד נְגוֹ",
         "morph": "ANp",
@@ -237,7 +354,7 @@
           "sense": "servant-of-a-king",
           "word": 8
         },
-        "gloss": "servants his",
+        "gloss": "servants",
         "language": "arc",
         "lemma": "עֲבֵד",
         "morph": "ANcmpc/Sp3ms",
@@ -257,7 +374,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 14,
@@ -285,11 +402,11 @@
           "existing": "3lh",
           "word": 18
         },
-        "gloss": "Most High the",
+        "gloss": "the Most High",
         "language": "arc",
         "lemma": "עִלָּא",
         "morph": "AAamsd/Td",
-        "root": "עלה",
+        "root": "עלא",
         "segments": "עִלָּאָ/ה"
       },
       "position": 16,
@@ -301,7 +418,7 @@
           "existing": "npq",
           "word": 0
         },
-        "gloss": "come out!",
+        "gloss": "come out",
         "language": "arc",
         "lemma": "נְפַק",
         "morph": "AVqv2mp",
@@ -317,7 +434,7 @@
           "existing": "2th",
           "word": 1
         },
-        "gloss": "and come!",
+        "gloss": "and come here",
         "language": "arc",
         "lemma": "אֲתָה",
         "morph": "AC/Vqv2mp",
@@ -333,11 +450,11 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AR/D",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "בֵּ/אדַיִן"
       },
       "position": 19,
@@ -349,7 +466,7 @@
           "existing": "npq",
           "word": 0
         },
-        "gloss": "were coming out",
+        "gloss": "came out",
         "language": "arc",
         "lemma": "נְפַק",
         "morph": "AVqrmpa",
@@ -405,7 +522,7 @@
           },
           "word": 0
         },
-        "gloss": "and Abed-",
+        "gloss": "and Abed",
         "language": "arc",
         "lemma": "עֲבֵד נְגוֹ",
         "morph": "AC/Np",
@@ -423,7 +540,7 @@
           },
           "word": 0
         },
-        "gloss": "-nego",
+        "gloss": "nego",
         "language": "arc",
         "lemma": "עֲבֵד נְגוֹ",
         "morph": "ANp",
@@ -459,7 +576,7 @@
         "language": "arc",
         "lemma": "גַּו",
         "morph": "ANcmsc",
-        "root": "גוה",
+        "root": "גו",
         "segments": "גּוֹא"
       },
       "position": 26,
@@ -471,7 +588,7 @@
           "existing": "nwr",
           "word": 2
         },
-        "gloss": "fire the",
+        "gloss": "the fire",
         "language": "arc",
         "lemma": "נוּר",
         "morph": "ANcbsd/Td",

@@ -1,6 +1,87 @@
 {
   "book": 35,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Its foliage",
+        "position": 0
+      },
+      {
+        "gloss": "was beautiful",
+        "position": 1
+      },
+      {
+        "gloss": "its fruit",
+        "position": 2
+      },
+      {
+        "gloss": "abundant",
+        "position": 3
+      },
+      {
+        "gloss": "food",
+        "position": 4
+      },
+      {
+        "gloss": "for all",
+        "position": 5
+      },
+      {
+        "gloss": "and on it was",
+        "position": 6
+      },
+      {
+        "gloss": "beneath it",
+        "position": 7
+      },
+      {
+        "gloss": "found shade",
+        "position": 8
+      },
+      {
+        "gloss": "The beasts of",
+        "position": 9
+      },
+      {
+        "gloss": "the field",
+        "position": 10
+      },
+      {
+        "gloss": "in its branches",
+        "position": 11
+      },
+      {
+        "gloss": "nested",
+        "position": 12
+      },
+      {
+        "gloss": "the birds of",
+        "position": 13
+      },
+      {
+        "gloss": "the heavens",
+        "position": 14
+      },
+      {
+        "gloss": "and from it",
+        "position": 15
+      },
+      {
+        "gloss": "was fed",
+        "position": 16
+      },
+      {
+        "gloss": "all",
+        "position": 17
+      },
+      {
+        "gloss": "flesh",
+        "position": 18
+      }
+    ],
+    "translation": "[Its foliage|0] [was beautiful|1], [its fruit|2] [abundant|3], [and on it was|6] [food|4] [for all|5]. [The beasts of|9] [the field|10] [found shade|8] [beneath it|7], [the birds of|13] [the heavens|14] [nested|12] [in its branches|11], [and from it|15] [all|17] [flesh|18] [was fed|16]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -12,7 +93,7 @@
           },
           "word": 0
         },
-        "gloss": "foliage its",
+        "gloss": "Its foliage",
         "language": "arc",
         "lemma": "עֳפִי",
         "morph": "ANcmsc/Sp3ms",
@@ -48,7 +129,7 @@
           },
           "word": 2
         },
-        "gloss": "and fruit its",
+        "gloss": "its fruit",
         "language": "arc",
         "lemma": "אֵב",
         "morph": "AC/Ncmsc/Sp3ms",
@@ -64,11 +145,11 @@
           "existing": "cgh",
           "word": 4
         },
-        "gloss": "was plentiful",
+        "gloss": "abundant",
         "language": "arc",
         "lemma": "שַׂגִּיא",
         "morph": "AAamsa",
-        "root": "שׂגה",
+        "root": "שׂגיא",
         "segments": "שַׂגִּיא"
       },
       "position": 3,
@@ -82,7 +163,7 @@
           },
           "word": 4
         },
-        "gloss": "and food",
+        "gloss": "food",
         "language": "arc",
         "lemma": "מָזוֹן",
         "morph": "AC/Ncmsa",
@@ -102,7 +183,7 @@
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AR/Ncmsd/Td",
-        "root": "כלל",
+        "root": "כל",
         "segments": "לְ/כֹלָּ/א"
       },
       "position": 5,
@@ -114,7 +195,7 @@
           "existing": "b",
           "word": 2
         },
-        "gloss": "was on it",
+        "gloss": "and on it was",
         "language": "arc",
         "lemma": "בְּ",
         "morph": "AR/Sp3ms",
@@ -131,11 +212,11 @@
           "sense": "arc-tehot-under",
           "word": 3
         },
-        "gloss": "under it",
+        "gloss": "beneath it",
         "language": "arc",
         "lemma": "תְּחוֹת",
         "morph": "AR/Sp3ms",
-        "root": "תחת",
+        "root": "תחות",
         "segments": "תְּחֹתוֹ/הִי"
       },
       "position": 7,
@@ -149,7 +230,7 @@
           },
           "word": 2
         },
-        "gloss": "it had shade",
+        "gloss": "found shade",
         "language": "arc",
         "lemma": "טְלַל",
         "morph": "AVai3fs",
@@ -166,11 +247,11 @@
           "sense": "arc-beast",
           "word": 11
         },
-        "gloss": "the animals of",
+        "gloss": "The beasts of",
         "language": "arc",
         "lemma": "חֵיוָא",
         "morph": "ANcfsc",
-        "root": "חיה",
+        "root": "חיוא",
         "segments": "חֵיוַת"
       },
       "position": 9,
@@ -179,14 +260,16 @@
     {
       "analysis": {
         "entry": {
-          "existing": "bnh",
-          "word": 3
+          "draft": {
+            "article_id": "brr"
+          },
+          "word": 8
         },
-        "gloss": "field the",
+        "gloss": "the field",
         "language": "arc",
         "lemma": "בַּר",
         "morph": "ANcmsd/Td",
-        "root": "בנה",
+        "root": "ברר",
         "segments": "בָּרָ/א"
       },
       "position": 10,
@@ -199,7 +282,7 @@
           "sense": "aramaic-bough",
           "word": 1
         },
-        "gloss": "and in branches its",
+        "gloss": "in its branches",
         "language": "arc",
         "lemma": "עֲנַף",
         "morph": "AC/R/Ncmpc/Sp3ms",
@@ -216,7 +299,7 @@
           "sense": "dwell-live-in-a",
           "word": 4
         },
-        "gloss": "they nested",
+        "gloss": "nested",
         "language": "arc",
         "lemma": "דּוּר",
         "morph": "AVqi3mp",
@@ -249,11 +332,11 @@
           "existing": "xmh",
           "word": 1
         },
-        "gloss": "heavens the",
+        "gloss": "the heavens",
         "language": "arc",
         "lemma": "שְׁמַיִן",
         "morph": "ANcmpd/Td",
-        "root": "שמה",
+        "root": "שמינ",
         "segments": "שְׁמַיָּ/א"
       },
       "position": 14,
@@ -283,7 +366,7 @@
           },
           "word": 5
         },
-        "gloss": "it fed",
+        "gloss": "was fed",
         "language": "arc",
         "lemma": "זוּן",
         "morph": "AVui3ms",
@@ -303,7 +386,7 @@
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "ANcmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּל"
       },
       "position": 17,
@@ -320,7 +403,7 @@
         "language": "arc",
         "lemma": "בְּשַׂר",
         "morph": "ANcmsd/Td",
-        "root": "בשׂר",
+        "root": "בשר",
         "segments": "בִּשְׂרָ/א"
       },
       "position": 18,

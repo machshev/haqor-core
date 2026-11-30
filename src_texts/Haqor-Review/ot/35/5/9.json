@@ -1,6 +1,51 @@
 {
   "book": 35,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "King",
+        "position": 1
+      },
+      {
+        "gloss": "Belshazzar",
+        "position": 2
+      },
+      {
+        "gloss": "greatly",
+        "position": 3
+      },
+      {
+        "gloss": "became alarmed",
+        "position": 4
+      },
+      {
+        "gloss": "and the color",
+        "position": 5
+      },
+      {
+        "gloss": "drained",
+        "position": 6
+      },
+      {
+        "gloss": "from his face",
+        "position": 7
+      },
+      {
+        "gloss": "His nobles",
+        "position": 8
+      },
+      {
+        "gloss": "were bewildered",
+        "position": 9
+      }
+    ],
+    "translation": "[Then|0] [King|1] [Belshazzar|2] [became|4] [greatly|3] [alarmed|4], [and the color|5] [drained|6] [from his face|7]. [His nobles|8] [were bewildered|9]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,11 +55,11 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AD",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "אֱדַיִן"
       },
       "position": 0,
@@ -26,7 +71,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "King",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -58,11 +103,11 @@
           "existing": "cgh",
           "word": 4
         },
-        "gloss": "exceedingly",
+        "gloss": "greatly",
         "language": "arc",
         "lemma": "שַׂגִּיא",
         "morph": "AAamsa",
-        "root": "שׂגה",
+        "root": "שׂגיא",
         "segments": "שַׂגִּיא"
       },
       "position": 3,
@@ -75,7 +120,7 @@
           "sense": "become-alarmed",
           "word": 1
         },
-        "gloss": "was alarmed",
+        "gloss": "became alarmed",
         "language": "arc",
         "lemma": "בְּהַל",
         "morph": "AVMrmsa",
@@ -93,7 +138,7 @@
           },
           "word": 0
         },
-        "gloss": "and brightness his",
+        "gloss": "and the color",
         "language": "arc",
         "lemma": "זִיו",
         "morph": "AC/Ncmpc/Sp3ms",
@@ -110,11 +155,11 @@
           "existing": "xnh",
           "word": 8
         },
-        "gloss": "were changing",
+        "gloss": "drained",
         "language": "arc",
         "lemma": "שְׁנָא",
         "morph": "AVqrmpa",
-        "root": "שנה",
+        "root": "שנא",
         "segments": "שָׁנַיִן"
       },
       "position": 6,
@@ -126,11 +171,11 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "on him",
+        "gloss": "from his face",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR/Sp3ms",
-        "root": "עלה",
+        "root": "על",
         "segments": "עֲלוֹ/הִי"
       },
       "position": 7,
@@ -143,11 +188,11 @@
           "sense": "lords-nobles-of-a",
           "word": 10
         },
-        "gloss": "and nobles his",
+        "gloss": "His nobles",
         "language": "arc",
         "lemma": "רַבְרְבָן",
         "morph": "AC/Ncmpc/Sp3ms",
-        "root": "רבב",
+        "root": "רברבנ",
         "segments": "וְ/רַבְרְבָנוֹ/הִי"
       },
       "position": 8,
@@ -161,7 +206,7 @@
           },
           "word": 0
         },
-        "gloss": "were dumbfounded",
+        "gloss": "were bewildered",
         "language": "arc",
         "lemma": "שְׁבַשׁ",
         "morph": "AVMrmpa",

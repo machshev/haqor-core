@@ -1,6 +1,55 @@
 {
   "book": 35,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "As for you",
+        "position": 0
+      },
+      {
+        "gloss": "O king",
+        "position": 1
+      },
+      {
+        "gloss": "God",
+        "position": 2
+      },
+      {
+        "gloss": "the Most High",
+        "position": 3
+      },
+      {
+        "gloss": "kingship",
+        "position": 4
+      },
+      {
+        "gloss": "greatness",
+        "position": 5
+      },
+      {
+        "gloss": "honor",
+        "position": 6
+      },
+      {
+        "gloss": "and majesty",
+        "position": 7
+      },
+      {
+        "gloss": "gave",
+        "position": 8
+      },
+      {
+        "gloss": "to Nebuchadnezzar",
+        "position": 9
+      },
+      {
+        "gloss": "your father",
+        "position": 10
+      }
+    ],
+    "translation": "[As for you|0], [O king|1], [the Most High|3] [God|2] [gave|8] [kingship|4], [greatness|5], [honor|6] [and majesty|7] [to Nebuchadnezzar|9] [your father|10]."
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,11 +59,11 @@
           "existing": "2nt",
           "word": 4
         },
-        "gloss": "you",
+        "gloss": "As for you",
         "language": "arc",
         "lemma": "אַנְתְּ",
         "morph": "APp2ms",
-        "root": "אנת",
+        "root": "אנתה",
         "segments": "אַנְתְּ"
       },
       "position": 0,
@@ -26,7 +75,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king O",
+        "gloss": "O king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -58,11 +107,11 @@
           "existing": "3lh",
           "word": 18
         },
-        "gloss": "Most High the",
+        "gloss": "the Most High",
         "language": "arc",
         "lemma": "עִלָּא",
         "morph": "AAamsd/Td",
-        "root": "עלה",
+        "root": "עלא",
         "segments": "עִלָּאָ/ה"
       },
       "position": 3,
@@ -74,7 +123,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "kingdom the",
+        "gloss": "kingship",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "ANcfsd/Td",
@@ -91,11 +140,11 @@
           "sense": "greatness",
           "word": 9
         },
-        "gloss": "and greatness the",
+        "gloss": "greatness",
         "language": "arc",
         "lemma": "רְבוּ",
         "morph": "AC/Ncfsd/Td",
-        "root": "רבה",
+        "root": "רבו",
         "segments": "וּ/רְבוּתָ/א"
       },
       "position": 5,
@@ -107,7 +156,7 @@
           "existing": "yqr",
           "word": 3
         },
-        "gloss": "and honor the",
+        "gloss": "honor",
         "language": "arc",
         "lemma": "יְקָר",
         "morph": "AC/Ncmsd/Td",
@@ -124,7 +173,7 @@
           "sense": "majesty-of-a-king",
           "word": 5
         },
-        "gloss": "and majesty the",
+        "gloss": "and majesty",
         "language": "arc",
         "lemma": "הֲדַר",
         "morph": "AC/Ncmsd/Td",
@@ -141,7 +190,7 @@
           "sense": "give-2",
           "word": 1
         },
-        "gloss": "he gave",
+        "gloss": "gave",
         "language": "arc",
         "lemma": "יְהַב",
         "morph": "AVqi3ms",
@@ -175,11 +224,11 @@
           "sense": "father-forefathers",
           "word": 3
         },
-        "gloss": "father your",
+        "gloss": "your father",
         "language": "arc",
         "lemma": "אַב",
         "morph": "ANcmsc/Sp2ms",
-        "root": "אבה",
+        "root": "אב",
         "segments": "אֲב/וּךְ"
       },
       "position": 10,

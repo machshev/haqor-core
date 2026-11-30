@@ -1,6 +1,43 @@
 {
   "book": 35,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "Daniel",
+        "position": 1
+      },
+      {
+        "gloss": "to",
+        "position": 2
+      },
+      {
+        "gloss": "the king",
+        "position": 3
+      },
+      {
+        "gloss": "spoke",
+        "position": 4
+      },
+      {
+        "gloss": "O king",
+        "position": 5
+      },
+      {
+        "gloss": "forever",
+        "position": 6
+      },
+      {
+        "gloss": "live",
+        "position": 7
+      }
+    ],
+    "translation": "[Then|0] [Daniel|1] [spoke|4] [to|2] [the king|3]. “[O king|5], [live|7] [forever|6]!"
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,11 +47,11 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AD",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "אֱדַיִן"
       },
       "position": 0,
@@ -42,11 +79,11 @@
           "existing": "3mm",
           "word": 5
         },
-        "gloss": "with",
+        "gloss": "to",
         "language": "arc",
         "lemma": "עִם",
         "morph": "AR",
-        "root": "עממ",
+        "root": "עמ",
         "segments": "עִם"
       },
       "position": 2,
@@ -58,7 +95,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -75,7 +112,7 @@
           "sense": "speak",
           "word": 2
         },
-        "gloss": "he spoke",
+        "gloss": "spoke",
         "language": "arc",
         "lemma": "מְלַל",
         "morph": "AVpp3ms",
@@ -91,7 +128,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king O",
+        "gloss": "O king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -107,7 +144,7 @@
           "existing": "3lm",
           "word": 2
         },
-        "gloss": "for ever",
+        "gloss": "forever",
         "language": "arc",
         "lemma": "עָלַם",
         "morph": "AR/Ncmpa",
@@ -124,11 +161,11 @@
           "sense": "arc-live",
           "word": 9
         },
-        "gloss": "live!",
+        "gloss": "live",
         "language": "arc",
         "lemma": "חֲיָא",
         "morph": "AVqv2ms",
-        "root": "חיה",
+        "root": "חיא",
         "segments": "חֱיִי"
       },
       "position": 7,

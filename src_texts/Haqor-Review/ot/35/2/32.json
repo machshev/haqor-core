@@ -1,6 +1,67 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "As for that",
+        "position": 0
+      },
+      {
+        "gloss": "statue",
+        "position": 1
+      },
+      {
+        "gloss": "its head",
+        "position": 2
+      },
+      {
+        "gloss": "was of",
+        "position": 3
+      },
+      {
+        "gloss": "gold",
+        "position": 4
+      },
+      {
+        "gloss": "fine",
+        "position": 5
+      },
+      {
+        "gloss": "its chest",
+        "position": 6
+      },
+      {
+        "gloss": "and arms",
+        "position": 7
+      },
+      {
+        "gloss": "of",
+        "position": 8
+      },
+      {
+        "gloss": "silver",
+        "position": 9
+      },
+      {
+        "gloss": "its belly",
+        "position": 10
+      },
+      {
+        "gloss": "and thighs",
+        "position": 11
+      },
+      {
+        "gloss": "of",
+        "position": 12
+      },
+      {
+        "gloss": "bronze",
+        "position": 13
+      }
+    ],
+    "translation": "[As for that|0] [statue|1], [its head|2] [was of|3] [fine|5] [gold|4], [its chest|6] [and arms|7] [of|8] [silver|9], [its belly|10] [and thighs|11] [of|12] [bronze|13],"
+  },
   "source": "ot",
   "verse": 32,
   "words": [
@@ -11,7 +72,7 @@
           "sense": "that",
           "word": 4
         },
-        "gloss": "it",
+        "gloss": "As for that",
         "language": "arc",
         "lemma": "הוּא",
         "morph": "APd3ms",
@@ -27,7 +88,7 @@
           "existing": "9lm",
           "word": 1
         },
-        "gloss": "image the",
+        "gloss": "statue",
         "language": "arc",
         "lemma": "צְלֵם",
         "morph": "ANcmsd/Td",
@@ -44,7 +105,7 @@
           "sense": "head",
           "word": 8
         },
-        "gloss": "head its",
+        "gloss": "its head",
         "language": "arc",
         "lemma": "רֵאשׁ",
         "morph": "ANcmsc/Sp3ms",
@@ -60,11 +121,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "of",
+        "gloss": "was of",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 3,
@@ -81,7 +142,7 @@
         "language": "arc",
         "lemma": "דְּהַב",
         "morph": "ANcmsa",
-        "root": "זהב",
+        "root": "דהב",
         "segments": "דְהַב"
       },
       "position": 4,
@@ -94,11 +155,11 @@
           "sense": "good-fine-of-gold",
           "word": 8
         },
-        "gloss": "good",
+        "gloss": "fine",
         "language": "arc",
         "lemma": "טָב",
         "morph": "AAamsa",
-        "root": "טוב",
+        "root": "טב",
         "segments": "טָב"
       },
       "position": 5,
@@ -111,11 +172,11 @@
           "sense": "aramaic-chest",
           "word": 12
         },
-        "gloss": "breast its",
+        "gloss": "its chest",
         "language": "arc",
         "lemma": "חֲדִי",
         "morph": "ANcmsc/Sp3ms",
-        "root": "חזה",
+        "root": "חדי",
         "segments": "חֲדוֹ/הִי"
       },
       "position": 6,
@@ -128,11 +189,11 @@
           "sense": "arc-dera-arm-body",
           "word": 9
         },
-        "gloss": "and arms its",
+        "gloss": "and arms",
         "language": "arc",
         "lemma": "דְּרָע",
         "morph": "AC/Ncfpc/Sp3ms",
-        "root": "זרע",
+        "root": "דרע",
         "segments": "וּ/דְרָעוֹ/הִי"
       },
       "position": 7,
@@ -148,7 +209,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 8,
@@ -179,7 +240,7 @@
           },
           "word": 2
         },
-        "gloss": "belli its",
+        "gloss": "its belly",
         "language": "arc",
         "lemma": "מְעָא",
         "morph": "ANcmpc/Sp3ms",
@@ -196,7 +257,7 @@
           "sense": "aramaic-thigh",
           "word": 2
         },
-        "gloss": "and loins its",
+        "gloss": "and thighs",
         "language": "arc",
         "lemma": "יַרְכָא",
         "morph": "AC/Ncfpc/Sp3ms",
@@ -216,7 +277,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 12,

@@ -1,6 +1,79 @@
 {
   "book": 35,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "spoke",
+        "position": 0
+      },
+      {
+        "gloss": "The king",
+        "position": 1
+      },
+      {
+        "gloss": "and said",
+        "position": 2
+      },
+      {
+        "gloss": "not",
+        "position": 3
+      },
+      {
+        "gloss": "this",
+        "position": 4
+      },
+      {
+        "gloss": "Is",
+        "position": 5
+      },
+      {
+        "gloss": "Babylon",
+        "position": 6
+      },
+      {
+        "gloss": "great",
+        "position": 7
+      },
+      {
+        "gloss": "which",
+        "position": 8
+      },
+      {
+        "gloss": "I",
+        "position": 9
+      },
+      {
+        "gloss": "built",
+        "position": 10
+      },
+      {
+        "gloss": "as a residence for",
+        "position": 11
+      },
+      {
+        "gloss": "royalty",
+        "position": 12
+      },
+      {
+        "gloss": "by the strength of",
+        "position": 13
+      },
+      {
+        "gloss": "my might",
+        "position": 14
+      },
+      {
+        "gloss": "and for the glory of",
+        "position": 15
+      },
+      {
+        "gloss": "my majesty",
+        "position": 16
+      }
+    ],
+    "translation": "[The king|1] [spoke|0] [and said|2], “[Is|5] [this|4] [not|3] [great|7] [Babylon|6], [which|8] [I|9] [built|10] [as a residence for|11] [royalty|12] [by the strength of|13] [my might|14] [and for the glory of|15] [my majesty|16]?”"
+  },
   "source": "ot",
   "verse": 27,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "3nh",
           "word": 8
         },
-        "gloss": "was replying",
+        "gloss": "spoke",
         "language": "arc",
         "lemma": "עֲנָה",
         "morph": "AVqrmsa",
@@ -26,7 +99,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "The king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -42,7 +115,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "and was saying",
+        "gloss": "and said",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AC/Vqrmsa",
@@ -59,7 +132,7 @@
           "sense": "is-it-not-2",
           "word": 3
         },
-        "gloss": "¿ not",
+        "gloss": "not",
         "language": "arc",
         "lemma": "לָא",
         "morph": "ATi/Tn",
@@ -76,11 +149,11 @@
           "sense": "this-feminine-2",
           "word": 7
         },
-        "gloss": "is this",
+        "gloss": "this",
         "language": "arc",
         "lemma": "דָּא",
         "morph": "APdxfs",
-        "root": "זה",
+        "root": "דא",
         "segments": "דָא"
       },
       "position": 4,
@@ -92,7 +165,7 @@
           "existing": "hw2",
           "word": 4
         },
-        "gloss": "it",
+        "gloss": "Is",
         "language": "arc",
         "lemma": "הוּא",
         "morph": "APp3fs",
@@ -147,7 +220,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 8,
@@ -163,7 +236,7 @@
         "language": "arc",
         "lemma": "אֲנָה",
         "morph": "APp1cs",
-        "root": "אני",
+        "root": "אנה",
         "segments": "אֲנָה"
       },
       "position": 9,
@@ -176,7 +249,7 @@
           "sense": "arc-build",
           "word": 4
         },
-        "gloss": "I built it",
+        "gloss": "built",
         "language": "arc",
         "lemma": "בְּנָה",
         "morph": "AVqp1cs/Sp3fs",
@@ -193,7 +266,7 @@
           "sense": "house-dwelling-king-s",
           "word": 2
         },
-        "gloss": "to a house of",
+        "gloss": "as a residence for",
         "language": "arc",
         "lemma": "בַּיִת",
         "morph": "AR/Ncmsc",
@@ -209,7 +282,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "a kingdom",
+        "gloss": "royalty",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "ANcfsa",
@@ -245,7 +318,7 @@
           },
           "word": 4
         },
-        "gloss": "power my",
+        "gloss": "my might",
         "language": "arc",
         "lemma": "חֵסֶן",
         "morph": "ANcmsc/Sp1cs",
@@ -261,7 +334,7 @@
           "existing": "yqr",
           "word": 3
         },
-        "gloss": "and for the honor of",
+        "gloss": "and for the glory of",
         "language": "arc",
         "lemma": "יְקָר",
         "morph": "AC/R/Ncmsc",
@@ -278,7 +351,7 @@
           "sense": "majesty-of-a-king",
           "word": 5
         },
-        "gloss": "majesty my",
+        "gloss": "my majesty",
         "language": "arc",
         "lemma": "הֲדַר",
         "morph": "ANcmsc/Sp1ms",

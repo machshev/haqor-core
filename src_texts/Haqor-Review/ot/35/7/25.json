@@ -1,6 +1,83 @@
 {
   "book": 35,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "words",
+        "position": 0
+      },
+      {
+        "gloss": "against",
+        "position": 1
+      },
+      {
+        "gloss": "the Most High",
+        "position": 2
+      },
+      {
+        "gloss": "He will speak",
+        "position": 3
+      },
+      {
+        "gloss": "and the holy ones of",
+        "position": 4
+      },
+      {
+        "gloss": "the Most High",
+        "position": 5
+      },
+      {
+        "gloss": "wear out",
+        "position": 6
+      },
+      {
+        "gloss": "He will intend",
+        "position": 7
+      },
+      {
+        "gloss": "to change",
+        "position": 8
+      },
+      {
+        "gloss": "the appointed times",
+        "position": 9
+      },
+      {
+        "gloss": "and the law",
+        "position": 10
+      },
+      {
+        "gloss": "They will be given",
+        "position": 11
+      },
+      {
+        "gloss": "into his hand",
+        "position": 12
+      },
+      {
+        "gloss": "for",
+        "position": 13
+      },
+      {
+        "gloss": "a time",
+        "position": 14
+      },
+      {
+        "gloss": "times",
+        "position": 15
+      },
+      {
+        "gloss": "and half",
+        "position": 16
+      },
+      {
+        "gloss": "a time",
+        "position": 17
+      }
+    ],
+    "translation": "[He will speak|3] [words|0] [against|1] [the Most High|2] [and|4] [wear out|6] [the holy ones of|4] [the Most High|5]. [He will intend|7] [to change|8] [the appointed times|9] [and the law|10]. [They will be given|11] [into his hand|12] [for|13] [a time|14], [times|15] [and half|16] [a time|17]."
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "mll",
           "word": 3
         },
-        "gloss": "and words",
+        "gloss": "words",
         "language": "arc",
         "lemma": "מִלָּה",
         "morph": "AC/Ncfpa",
@@ -28,7 +105,7 @@
           },
           "word": 1
         },
-        "gloss": "to the side of",
+        "gloss": "against",
         "language": "arc",
         "lemma": "צַד",
         "morph": "AR/Ncmsc",
@@ -45,11 +122,11 @@
           "sense": "most-high-4",
           "word": 18
         },
-        "gloss": "Most High the",
+        "gloss": "the Most High",
         "language": "arc",
         "lemma": "עִלָּא",
         "morph": "AAamsd/Td",
-        "root": "עלה",
+        "root": "עלא",
         "segments": "עִלָּאָ/ה"
       },
       "position": 2,
@@ -61,7 +138,7 @@
           "existing": "mll",
           "word": 2
         },
-        "gloss": "he will speak",
+        "gloss": "He will speak",
         "language": "arc",
         "lemma": "מְלַל",
         "morph": "AVpi3ms",
@@ -78,11 +155,11 @@
           "sense": "the-holy-ones-of",
           "word": 5
         },
-        "gloss": "and ← the holy ones of",
+        "gloss": "and the holy ones of",
         "language": "arc",
         "lemma": "קַדִּישׁ",
         "morph": "AC/R/Aampc",
-        "root": "קדש",
+        "root": "קדיש",
         "segments": "וּ/לְ/קַדִּישֵׁי"
       },
       "position": 4,
@@ -99,7 +176,7 @@
         "language": "arc",
         "lemma": "עֶלְיוֹן",
         "morph": "AAampa",
-        "root": "עלה",
+        "root": "עליונ",
         "segments": "עֶלְיוֹנִּין"
       },
       "position": 5,
@@ -113,7 +190,7 @@
           },
           "word": 12
         },
-        "gloss": "he will wear out",
+        "gloss": "wear out",
         "language": "arc",
         "lemma": "בְּלָא",
         "morph": "AVpi3ms",
@@ -131,7 +208,7 @@
           },
           "word": 0
         },
-        "gloss": "so he may think",
+        "gloss": "He will intend",
         "language": "arc",
         "lemma": "סְבַר",
         "morph": "AC/Vqi3ms",
@@ -152,7 +229,7 @@
         "language": "arc",
         "lemma": "שְׁנָא",
         "morph": "AR/Vhc",
-        "root": "שנה",
+        "root": "שנא",
         "segments": "לְ/הַשְׁנָיָה"
       },
       "position": 8,
@@ -164,7 +241,7 @@
           "existing": "zmn",
           "word": 0
         },
-        "gloss": "appointed times",
+        "gloss": "the appointed times",
         "language": "arc",
         "lemma": "זְמַן",
         "morph": "ANcmpa",
@@ -180,7 +257,7 @@
           "existing": "dt",
           "word": 1
         },
-        "gloss": "and law",
+        "gloss": "and the law",
         "language": "arc",
         "lemma": "דָּת",
         "morph": "AC/Ncfsa",
@@ -196,7 +273,7 @@
           "existing": "yhb",
           "word": 1
         },
-        "gloss": "so they may be given",
+        "gloss": "They will be given",
         "language": "arc",
         "lemma": "יְהַב",
         "morph": "AC/Vui3mp",
@@ -213,7 +290,7 @@
           "sense": "power-control-keeping",
           "word": 1
         },
-        "gloss": "in hand his",
+        "gloss": "into his hand",
         "language": "arc",
         "lemma": "יַד",
         "morph": "AR/Ncfsc/Sp3ms",
@@ -229,11 +306,11 @@
           "existing": "3dh",
           "word": 5
         },
-        "gloss": "until",
+        "gloss": "for",
         "language": "arc",
         "lemma": "עַד",
         "morph": "AR",
-        "root": "עדה",
+        "root": "עד",
         "segments": "עַד"
       },
       "position": 13,
@@ -261,7 +338,7 @@
           "existing": "3dn",
           "word": 6
         },
-        "gloss": "and times",
+        "gloss": "times",
         "language": "arc",
         "lemma": "עִדָּן",
         "morph": "AC/Ncmpa",
@@ -278,7 +355,7 @@
           "sense": "half",
           "word": 6
         },
-        "gloss": "and half of",
+        "gloss": "and half",
         "language": "arc",
         "lemma": "פְּלַג",
         "morph": "AC/Ncmsc",

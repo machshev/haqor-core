@@ -1,6 +1,91 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "you",
+        "position": 0
+      },
+      {
+        "gloss": "O God of",
+        "position": 1
+      },
+      {
+        "gloss": "my ancestors",
+        "position": 2
+      },
+      {
+        "gloss": "thank",
+        "position": 3
+      },
+      {
+        "gloss": "and praise",
+        "position": 4
+      },
+      {
+        "gloss": "I",
+        "position": 5
+      },
+      {
+        "gloss": "for",
+        "position": 6
+      },
+      {
+        "gloss": "wisdom",
+        "position": 7
+      },
+      {
+        "gloss": "and power",
+        "position": 8
+      },
+      {
+        "gloss": "you have given",
+        "position": 9
+      },
+      {
+        "gloss": "me",
+        "position": 10
+      },
+      {
+        "gloss": "and now",
+        "position": 11
+      },
+      {
+        "gloss": "you have made known to me",
+        "position": 12
+      },
+      {
+        "gloss": "what",
+        "position": 13
+      },
+      {
+        "gloss": "we asked",
+        "position": 14
+      },
+      {
+        "gloss": "of you",
+        "position": 15
+      },
+      {
+        "gloss": "for",
+        "position": 16
+      },
+      {
+        "gloss": "the matter concerning",
+        "position": 17
+      },
+      {
+        "gloss": "the king",
+        "position": 18
+      },
+      {
+        "gloss": "you have made known to us",
+        "position": 19
+      }
+    ],
+    "translation": "[O God of|1] [my ancestors|2], [I|5] [thank|3] [and praise|4] [you|0], [for|6] [you have given|9] [me|10] [wisdom|7] [and power|8], [and now|11] [you have made known to me|12] [what|13] [we asked|14] [of you|15], [for|16] [you have made known to us|19] [the matter concerning|17] [the king|18].”"
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -8,10 +93,9 @@
       "analysis": {
         "entry": {
           "existing": "l",
-          "sense": "to-for-one-spoken",
           "word": 2
         },
-        "gloss": "← you",
+        "gloss": "you",
         "language": "arc",
         "lemma": "לְ",
         "morph": "AR/Sp2ms",
@@ -44,11 +128,11 @@
           "sense": "father-forefathers",
           "word": 3
         },
-        "gloss": "fathers my",
+        "gloss": "my ancestors",
         "language": "arc",
         "lemma": "אַב",
         "morph": "ANcmpc/Sp1cs",
-        "root": "אבה",
+        "root": "אב",
         "segments": "אֲבָהָתִ/י"
       },
       "position": 2,
@@ -61,11 +145,11 @@
           "sense": "give-thanks-to-god",
           "word": 3
         },
-        "gloss": "am praising",
+        "gloss": "thank",
         "language": "arc",
         "lemma": "יְדָא",
         "morph": "AVhrmsa",
-        "root": "ידה",
+        "root": "ידא",
         "segments": "מְהוֹדֵא"
       },
       "position": 3,
@@ -79,7 +163,7 @@
           },
           "word": 1
         },
-        "gloss": "and am praising",
+        "gloss": "and praise",
         "language": "arc",
         "lemma": "שְׁבַח",
         "morph": "AC/Vprmsa",
@@ -100,7 +184,7 @@
         "language": "arc",
         "lemma": "אֲנָה",
         "morph": "APp1cs",
-        "root": "אני",
+        "root": "אנה",
         "segments": "אֲנָה"
       },
       "position": 5,
@@ -110,14 +194,13 @@
       "analysis": {
         "entry": {
           "existing": "zh",
-          "sense": "because-since",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "for",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 6,
@@ -134,7 +217,7 @@
         "language": "arc",
         "lemma": "חׇכְמָה",
         "morph": "ANcfsd/Td",
-        "root": "חכמ",
+        "root": "חכמה",
         "segments": "חָכְמְתָ/א"
       },
       "position": 7,
@@ -178,10 +261,9 @@
       "analysis": {
         "entry": {
           "existing": "l",
-          "sense": "to-for-one-spoken",
           "word": 2
         },
-        "gloss": "to me",
+        "gloss": "me",
         "language": "arc",
         "lemma": "לְ",
         "morph": "AR/Sp1cs",
@@ -212,7 +294,6 @@
       "analysis": {
         "entry": {
           "existing": "yd3",
-          "sense": "make-known-declare",
           "word": 9
         },
         "gloss": "you have made known to me",
@@ -229,14 +310,13 @@
       "analysis": {
         "entry": {
           "existing": "zh",
-          "sense": "because-since",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "what",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 13,
@@ -266,7 +346,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "from you",
+        "gloss": "of you",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AR/Sp2ms",
@@ -280,14 +360,13 @@
       "analysis": {
         "entry": {
           "existing": "zh",
-          "sense": "because-since",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "for",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 16,
@@ -299,7 +378,7 @@
           "existing": "mll",
           "word": 3
         },
-        "gloss": "the matter of",
+        "gloss": "the matter concerning",
         "language": "arc",
         "lemma": "מִלָּה",
         "morph": "ANcfsc",
@@ -315,7 +394,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -329,10 +408,9 @@
       "analysis": {
         "entry": {
           "existing": "yd3",
-          "sense": "make-known-declare",
           "word": 9
         },
-        "gloss": "you made known to us",
+        "gloss": "you have made known to us",
         "language": "arc",
         "lemma": "יְדַע",
         "morph": "AVhp2ms/Sp1cp",

@@ -1,6 +1,71 @@
 {
   "book": 35,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "answered",
+        "position": 0
+      },
+      {
+        "gloss": "Shadrach",
+        "position": 1
+      },
+      {
+        "gloss": "Meshach",
+        "position": 2
+      },
+      {
+        "gloss": "and Abed",
+        "position": 3
+      },
+      {
+        "gloss": "nego",
+        "position": 4
+      },
+      {
+        "gloss": "and said",
+        "position": 5
+      },
+      {
+        "gloss": "the king",
+        "position": 6
+      },
+      {
+        "gloss": "Nebuchadnezzar",
+        "position": 7
+      },
+      {
+        "gloss": "no",
+        "position": 8
+      },
+      {
+        "gloss": "have need",
+        "position": 9
+      },
+      {
+        "gloss": "we",
+        "position": 10
+      },
+      {
+        "gloss": "about",
+        "position": 11
+      },
+      {
+        "gloss": "this",
+        "position": 12
+      },
+      {
+        "gloss": "matter",
+        "position": 13
+      },
+      {
+        "gloss": "to answer you",
+        "position": 14
+      }
+    ],
+    "translation": "[Shadrach|1], [Meshach|2], [and Abed|3]-[nego|4] [answered|0] [the king|6] [and said|5], “[Nebuchadnezzar|7], [we|10] [have|9] [no|8] [need|9] [to answer you|14] [about|11] [this|12] [matter|13]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -11,7 +76,7 @@
           "sense": "answer-speak-in-response",
           "word": 8
         },
-        "gloss": "they replied",
+        "gloss": "answered",
         "language": "arc",
         "lemma": "עֲנָה",
         "morph": "AVqp3mp",
@@ -67,7 +132,7 @@
           },
           "word": 0
         },
-        "gloss": "and Abed-",
+        "gloss": "and Abed",
         "language": "arc",
         "lemma": "עֲבֵד נְגוֹ",
         "morph": "AC/Np",
@@ -85,7 +150,7 @@
           },
           "word": 0
         },
-        "gloss": "-nego",
+        "gloss": "nego",
         "language": "arc",
         "lemma": "עֲבֵד נְגוֹ",
         "morph": "ANp",
@@ -101,7 +166,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "and they were saying",
+        "gloss": "and said",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AC/Vqrmpa",
@@ -117,7 +182,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "to king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "AR/Ncmsd/Td",
@@ -150,7 +215,7 @@
           "existing": "l2",
           "word": 3
         },
-        "gloss": "not",
+        "gloss": "no",
         "language": "arc",
         "lemma": "לָא",
         "morph": "ATn",
@@ -168,7 +233,7 @@
           },
           "word": 2
         },
-        "gloss": "are needing",
+        "gloss": "have need",
         "language": "arc",
         "lemma": "חֲשַׁח",
         "morph": "AVqrmpa",
@@ -189,7 +254,7 @@
         "language": "arc",
         "lemma": "אֲנַחְנָא",
         "morph": "APp1cp",
-        "root": "אני",
+        "root": "אנחנא",
         "segments": "אֲנַחְנָה"
       },
       "position": 10,
@@ -201,11 +266,11 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "concerning",
+        "gloss": "about",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 11,
@@ -222,7 +287,7 @@
         "language": "arc",
         "lemma": "דְּנָה",
         "morph": "APdxms",
-        "root": "זה",
+        "root": "דנה",
         "segments": "דְּנָה"
       },
       "position": 12,
@@ -234,7 +299,7 @@
           "existing": "ptgm",
           "word": 0
         },
-        "gloss": "affair",
+        "gloss": "matter",
         "language": "arc",
         "lemma": "פִּתְגָם",
         "morph": "ANcmsa",
@@ -251,11 +316,11 @@
           "sense": "return-a-word-answer",
           "word": 7
         },
-        "gloss": "to send back to you",
+        "gloss": "to answer you",
         "language": "arc",
         "lemma": "תּוּב",
         "morph": "AR/Vhc/Sp2ms",
-        "root": "שוב",
+        "root": "תוב",
         "segments": "לַ/הֲתָבוּתָ/ךְ"
       },
       "position": 14,

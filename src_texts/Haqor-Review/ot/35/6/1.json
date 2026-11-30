@@ -1,6 +1,43 @@
 {
   "book": 35,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Darius",
+        "position": 0
+      },
+      {
+        "gloss": "the Mede",
+        "position": 1
+      },
+      {
+        "gloss": "received",
+        "position": 2
+      },
+      {
+        "gloss": "the kingdom",
+        "position": 3
+      },
+      {
+        "gloss": "when he was about",
+        "position": 4
+      },
+      {
+        "gloss": "years old",
+        "position": 5
+      },
+      {
+        "gloss": "sixty",
+        "position": 6
+      },
+      {
+        "gloss": "two",
+        "position": 7
+      }
+    ],
+    "translation": "[Darius|0] [the Mede|1] [received|2] [the kingdom|3] [when he was about|4] [sixty|6]-[two|7] [years old|5]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "ddaareyaawaex",
           "word": 0
         },
-        "gloss": "and Darius",
+        "gloss": "Darius",
         "language": "arc",
         "lemma": "דָּרְיָוֶשׁ",
         "morph": "AC/Np",
@@ -29,7 +66,7 @@
           },
           "word": 0
         },
-        "gloss": "Mede",
+        "gloss": "the Mede",
         "language": "arc",
         "lemma": "מָדָאָה",
         "morph": "ANgmsd/Td",
@@ -47,7 +84,7 @@
           },
           "word": 3
         },
-        "gloss": "he received",
+        "gloss": "received",
         "language": "arc",
         "lemma": "קַבֵּל",
         "morph": "AVpp3ms",
@@ -63,7 +100,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "kingdom the",
+        "gloss": "the kingdom",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "ANcfsd/Td",
@@ -80,11 +117,11 @@
           "sense": "bar-kind",
           "word": 3
         },
-        "gloss": "about a son of",
+        "gloss": "when he was about",
         "language": "arc",
         "lemma": "בַּר",
         "morph": "AR/Ncmsc",
-        "root": "בנה",
+        "root": "בר",
         "segments": "כְּ/בַר"
       },
       "position": 4,
@@ -97,7 +134,7 @@
           "sense": "year-of-age-of",
           "word": 7
         },
-        "gloss": "years",
+        "gloss": "years old",
         "language": "arc",
         "lemma": "שְׁנָה",
         "morph": "ANcfpa",
@@ -118,7 +155,7 @@
         "language": "arc",
         "lemma": "שִׁתִּין",
         "morph": "AAcbpa",
-        "root": "שש",
+        "root": "שתינ",
         "segments": "שִׁתִּין"
       },
       "position": 6,
@@ -131,11 +168,11 @@
           "sense": "two-with-twelve",
           "word": 11
         },
-        "gloss": "and two",
+        "gloss": "two",
         "language": "arc",
         "lemma": "תְּרֵין",
         "morph": "AC/Acbpa",
-        "root": "שנה",
+        "root": "תרינ",
         "segments": "וְ/תַרְתֵּין"
       },
       "position": 7,

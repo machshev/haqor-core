@@ -1,6 +1,83 @@
 {
   "book": 35,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Lord",
+        "position": 0
+      },
+      {
+        "gloss": "hear",
+        "position": 1
+      },
+      {
+        "gloss": "Lord",
+        "position": 2
+      },
+      {
+        "gloss": "forgive",
+        "position": 3
+      },
+      {
+        "gloss": "Lord",
+        "position": 4
+      },
+      {
+        "gloss": "listen",
+        "position": 5
+      },
+      {
+        "gloss": "and act",
+        "position": 6
+      },
+      {
+        "gloss": "do not",
+        "position": 7
+      },
+      {
+        "gloss": "delay",
+        "position": 8
+      },
+      {
+        "gloss": "For your own sake",
+        "position": 9
+      },
+      {
+        "gloss": "my God",
+        "position": 10
+      },
+      {
+        "gloss": "for",
+        "position": 11
+      },
+      {
+        "gloss": "your name",
+        "position": 12
+      },
+      {
+        "gloss": "is proclaimed",
+        "position": 13
+      },
+      {
+        "gloss": "over",
+        "position": 14
+      },
+      {
+        "gloss": "your city",
+        "position": 15
+      },
+      {
+        "gloss": "and over",
+        "position": 16
+      },
+      {
+        "gloss": "your people",
+        "position": 17
+      }
+    ],
+    "translation": "[Lord|0], [hear|1]! [Lord|2], [forgive|3]! [Lord|4], [listen|5] [and act|6]! [For your own sake|9], [my God|10], [do not|7] [delay|8], [for|11] [your name|12] [is proclaimed|13] [over|14] [your city|15] [and over|16] [your people|17].”"
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -8,10 +85,9 @@
       "analysis": {
         "entry": {
           "existing": "2dn",
-          "sense": "adonai",
           "word": 0
         },
-        "gloss": "O Lord",
+        "gloss": "Lord",
         "language": "he",
         "lemma": "אָדוֹן",
         "morph": "HNcmpc/Sp1cs",
@@ -27,7 +103,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "hear !",
+        "gloss": "hear",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HVqv2ms/Sh",
@@ -41,10 +117,9 @@
       "analysis": {
         "entry": {
           "existing": "2dn",
-          "sense": "adonai",
           "word": 0
         },
-        "gloss": "O Lord",
+        "gloss": "Lord",
         "language": "he",
         "lemma": "אָדוֹן",
         "morph": "HNcmpc/Sp1cs",
@@ -61,7 +136,7 @@
           "sense": "forgive-iniquity",
           "word": 0
         },
-        "gloss": "forgive !",
+        "gloss": "forgive",
         "language": "he",
         "lemma": "סָלַח",
         "morph": "HVqv2ms/Sh",
@@ -75,10 +150,9 @@
       "analysis": {
         "entry": {
           "existing": "2dn",
-          "sense": "adonai",
           "word": 0
         },
-        "gloss": "O Lord",
+        "gloss": "Lord",
         "language": "he",
         "lemma": "אָדוֹן",
         "morph": "HNcmpc/Sp1cs",
@@ -94,7 +168,7 @@
           "existing": "qxb",
           "word": 0
         },
-        "gloss": "be attentive !",
+        "gloss": "listen",
         "language": "he",
         "lemma": "קָשַׁב",
         "morph": "HVhv2ms/Sh",
@@ -126,7 +200,7 @@
           "existing": "2ll",
           "word": 0
         },
-        "gloss": "may not",
+        "gloss": "do not",
         "language": "he",
         "lemma": "אַל",
         "morph": "HTn",
@@ -143,7 +217,7 @@
           "sense": "achar-delay",
           "word": 5
         },
-        "gloss": "you delay",
+        "gloss": "delay",
         "language": "he",
         "lemma": "אָחַר",
         "morph": "HVpj2ms",
@@ -159,7 +233,7 @@
           "existing": "3nh",
           "word": 2
         },
-        "gloss": "for own sake your",
+        "gloss": "For your own sake",
         "language": "he",
         "lemma": "מַעַן",
         "morph": "HR/Sp2ms",
@@ -175,7 +249,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "O God my",
+        "gloss": "my God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp1cs",
@@ -207,7 +281,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "name your",
+        "gloss": "your name",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HNcmsc/Sp2ms",
@@ -223,7 +297,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "it is called",
+        "gloss": "is proclaimed",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HVNp3ms",
@@ -239,7 +313,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "over",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -255,7 +329,7 @@
           "existing": "3yr",
           "word": 0
         },
-        "gloss": "city your",
+        "gloss": "your city",
         "language": "he",
         "lemma": "עִיר",
         "morph": "HNcfsc/Sp2ms",
@@ -271,7 +345,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "and on",
+        "gloss": "and over",
         "language": "he",
         "lemma": "עַל",
         "morph": "HC/R",
@@ -287,7 +361,7 @@
           "existing": "3mm",
           "word": 0
         },
-        "gloss": "people your",
+        "gloss": "your people",
         "language": "he",
         "lemma": "עַם",
         "morph": "HNcmsc/Sp2ms",

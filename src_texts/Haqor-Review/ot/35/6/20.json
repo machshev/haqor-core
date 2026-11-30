@@ -1,6 +1,51 @@
 {
   "book": 35,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "the king",
+        "position": 1
+      },
+      {
+        "gloss": "at daybreak",
+        "position": 2
+      },
+      {
+        "gloss": "arose",
+        "position": 3
+      },
+      {
+        "gloss": "at first light",
+        "position": 4
+      },
+      {
+        "gloss": "and in haste",
+        "position": 5
+      },
+      {
+        "gloss": "to the den",
+        "position": 6
+      },
+      {
+        "gloss": "of",
+        "position": 7
+      },
+      {
+        "gloss": "lions",
+        "position": 8
+      },
+      {
+        "gloss": "went",
+        "position": 9
+      }
+    ],
+    "translation": "[Then|0] [the king|1] [arose|3] [at daybreak|2], [at first light|4], [and in haste|5] [went|9] [to the den|6] [of|7] [lions|8]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,11 +55,11 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AR/D",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "בֵּ/אדַיִן"
       },
       "position": 0,
@@ -26,7 +71,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -43,7 +88,7 @@
           "sense": "arc-dawn",
           "word": 6
         },
-        "gloss": "at dawn",
+        "gloss": "at daybreak",
         "language": "arc",
         "lemma": "שְׁפַרְפָּר",
         "morph": "AR/Ncmsd/Td",
@@ -60,7 +105,7 @@
           "sense": "arise-rise-up",
           "word": 10
         },
-        "gloss": "he arose",
+        "gloss": "arose",
         "language": "arc",
         "lemma": "קוּם",
         "morph": "AVqi3ms",
@@ -77,7 +122,7 @@
           "sense": "first-light",
           "word": 3
         },
-        "gloss": "at daylight the",
+        "gloss": "at first light",
         "language": "arc",
         "lemma": "נֹגַהּ",
         "morph": "AR/Ncmsd/Td",
@@ -110,7 +155,7 @@
           "existing": "gbb",
           "word": 2
         },
-        "gloss": "to den the",
+        "gloss": "to the den",
         "language": "arc",
         "lemma": "גֹּב",
         "morph": "AR/Ncmsd/Td",
@@ -130,7 +175,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִי"
       },
       "position": 7,
@@ -142,7 +187,7 @@
           "existing": "2rh",
           "word": 1
         },
-        "gloss": "lions the",
+        "gloss": "lions",
         "language": "arc",
         "lemma": "אַרְיֵה",
         "morph": "ANcmpd/Td",
@@ -158,7 +203,7 @@
           "existing": "2zl",
           "word": 1
         },
-        "gloss": "he went",
+        "gloss": "went",
         "language": "arc",
         "lemma": "אֲזַל",
         "morph": "AVqp3ms",

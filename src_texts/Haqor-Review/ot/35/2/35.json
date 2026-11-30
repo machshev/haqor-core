@@ -1,6 +1,135 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "were crushed",
+        "position": 1
+      },
+      {
+        "gloss": "together",
+        "position": 2
+      },
+      {
+        "gloss": "the iron",
+        "position": 3
+      },
+      {
+        "gloss": "clay",
+        "position": 4
+      },
+      {
+        "gloss": "bronze",
+        "position": 5
+      },
+      {
+        "gloss": "silver",
+        "position": 6
+      },
+      {
+        "gloss": "and gold",
+        "position": 7
+      },
+      {
+        "gloss": "and became",
+        "position": 8
+      },
+      {
+        "gloss": "like chaff",
+        "position": 9
+      },
+      {
+        "gloss": "from",
+        "position": 10
+      },
+      {
+        "gloss": "threshing floors",
+        "position": 11
+      },
+      {
+        "gloss": "summer",
+        "position": 12
+      },
+      {
+        "gloss": "carried away",
+        "position": 13
+      },
+      {
+        "gloss": "them",
+        "position": 14
+      },
+      {
+        "gloss": "The wind",
+        "position": 15
+      },
+      {
+        "gloss": "and a single",
+        "position": 16
+      },
+      {
+        "gloss": "place",
+        "position": 17
+      },
+      {
+        "gloss": "not",
+        "position": 18
+      },
+      {
+        "gloss": "could be found",
+        "position": 19
+      },
+      {
+        "gloss": "for them",
+        "position": 20
+      },
+      {
+        "gloss": "But the stone",
+        "position": 21
+      },
+      {
+        "gloss": "that",
+        "position": 22
+      },
+      {
+        "gloss": "struck",
+        "position": 23
+      },
+      {
+        "gloss": "the statue",
+        "position": 24
+      },
+      {
+        "gloss": "became",
+        "position": 25
+      },
+      {
+        "gloss": "a mountain",
+        "position": 26
+      },
+      {
+        "gloss": "great",
+        "position": 27
+      },
+      {
+        "gloss": "and filled",
+        "position": 28
+      },
+      {
+        "gloss": "the whole",
+        "position": 29
+      },
+      {
+        "gloss": "earth",
+        "position": 30
+      }
+    ],
+    "translation": "[Then|0] [the iron|3], [clay|4], [bronze|5], [silver|6], [and gold|7] [were crushed|1] [together|2] [and became|8] [like chaff|9] [from|10] [summer|12] [threshing floors|11]. [The wind|15] [carried|13] [them|14] [away|13], [and|16] [not|18] [a single|16] [place|17] [could be found|19] [for them|20]. [But the stone|21] [that|22] [struck|23] [the statue|24] [became|25] [a|26] [great|27] [mountain|26] [and filled|28] [the whole|29] [earth|30]."
+  },
   "source": "ot",
   "verse": 35,
   "words": [
@@ -10,11 +139,11 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AR/D",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "בֵּ/אדַיִן"
       },
       "position": 0,
@@ -28,7 +157,7 @@
           },
           "word": 3
         },
-        "gloss": "they were shattered",
+        "gloss": "were crushed",
         "language": "arc",
         "lemma": "דְּקַק",
         "morph": "AVqp3mp",
@@ -45,11 +174,11 @@
           "sense": "aramaic-together",
           "word": 2
         },
-        "gloss": "as one",
+        "gloss": "together",
         "language": "arc",
         "lemma": "חַד",
         "morph": "AR/Acfsa",
-        "root": "אחד",
+        "root": "חד",
         "segments": "כַ/חֲדָה"
       },
       "position": 2,
@@ -61,11 +190,11 @@
           "existing": "brzl",
           "word": 1
         },
-        "gloss": "iron the",
+        "gloss": "the iron",
         "language": "arc",
         "lemma": "פַּרְזֶל",
         "morph": "ANcmsd/Td",
-        "root": "ברזל",
+        "root": "פרזל",
         "segments": "פַּרְזְלָ/א"
       },
       "position": 3,
@@ -79,7 +208,7 @@
           },
           "word": 1
         },
-        "gloss": "clay the",
+        "gloss": "clay",
         "language": "arc",
         "lemma": "חֲסַף",
         "morph": "ANcmsd/Td",
@@ -96,7 +225,7 @@
           "sense": "bronze",
           "word": 4
         },
-        "gloss": "bronze the",
+        "gloss": "bronze",
         "language": "arc",
         "lemma": "נְחָשׁ",
         "morph": "ANcmsd/Td",
@@ -113,7 +242,7 @@
           "sense": "silver-the-metal",
           "word": 1
         },
-        "gloss": "silver the",
+        "gloss": "silver",
         "language": "arc",
         "lemma": "כְּסַף",
         "morph": "ANcmsd/Td",
@@ -129,11 +258,11 @@
           "existing": "zhb",
           "word": 1
         },
-        "gloss": "and gold the",
+        "gloss": "and gold",
         "language": "arc",
         "lemma": "דְּהַב",
         "morph": "AC/Ncmsd/Td",
-        "root": "זהב",
+        "root": "דהב",
         "segments": "וְ/דַהֲבָ/א"
       },
       "position": 7,
@@ -143,14 +272,13 @@
       "analysis": {
         "entry": {
           "existing": "hyh",
-          "sense": "be-become-2",
           "word": 2
         },
-        "gloss": "and they were",
+        "gloss": "and became",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AC/Vqp3mp",
-        "root": "היה",
+        "root": "הוא",
         "segments": "וַ/הֲווֹ"
       },
       "position": 8,
@@ -196,7 +324,7 @@
           "sense": "threshing-floor",
           "word": 6
         },
-        "gloss": "threshing floors of",
+        "gloss": "threshing floors",
         "language": "arc",
         "lemma": "אִדַּר",
         "morph": "ANcmpc",
@@ -231,7 +359,7 @@
           "sense": "carry-away-take",
           "word": 7
         },
-        "gloss": "and it carried away",
+        "gloss": "carried away",
         "language": "arc",
         "lemma": "נְשָׂא",
         "morph": "AC/Vqp3ms",
@@ -252,7 +380,7 @@
         "language": "arc",
         "lemma": "הִמּוֹ",
         "morph": "APp3mp",
-        "root": "הוא",
+        "root": "המו",
         "segments": "הִמּוֹן"
       },
       "position": 14,
@@ -265,7 +393,7 @@
           "sense": "wind-2",
           "word": 2
         },
-        "gloss": "wind the",
+        "gloss": "The wind",
         "language": "arc",
         "lemma": "רוּחַ",
         "morph": "ANcfsd/Td",
@@ -281,11 +409,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "and any",
+        "gloss": "and a single",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AC/Ncmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "וְ/כָל"
       },
       "position": 16,
@@ -302,7 +430,7 @@
         "language": "arc",
         "lemma": "אֲתַר",
         "morph": "ANcmsa",
-        "root": "אשר",
+        "root": "אתר",
         "segments": "אֲתַר"
       },
       "position": 17,
@@ -330,7 +458,7 @@
           "existing": "xk7",
           "word": 2
         },
-        "gloss": "it was found",
+        "gloss": "could be found",
         "language": "arc",
         "lemma": "שְׁכַח",
         "morph": "AVup3ms",
@@ -363,7 +491,7 @@
           "sense": "arc-stone",
           "word": 1
         },
-        "gloss": "and stone the",
+        "gloss": "But the stone",
         "language": "arc",
         "lemma": "אֶבֶן",
         "morph": "AC/Ncfsd/Td",
@@ -379,11 +507,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 22,
@@ -395,7 +523,7 @@
           "existing": "m7h",
           "word": 4
         },
-        "gloss": "it struck",
+        "gloss": "struck",
         "language": "arc",
         "lemma": "מְחָא",
         "morph": "AVqp3fs",
@@ -411,7 +539,7 @@
           "existing": "9lm",
           "word": 1
         },
-        "gloss": "← image the",
+        "gloss": "the statue",
         "language": "arc",
         "lemma": "צְלֵם",
         "morph": "AR/Ncmsd/Td",
@@ -425,14 +553,13 @@
       "analysis": {
         "entry": {
           "existing": "hyh",
-          "sense": "be-become-2",
           "word": 2
         },
-        "gloss": "it became",
+        "gloss": "became",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqp3fs",
-        "root": "היה",
+        "root": "הוא",
         "segments": "הֲוָת"
       },
       "position": 25,
@@ -449,7 +576,7 @@
         "language": "arc",
         "lemma": "טוּר",
         "morph": "AR/Ncmsa",
-        "root": "צור",
+        "root": "טור",
         "segments": "לְ/טוּר"
       },
       "position": 26,
@@ -479,7 +606,7 @@
           "sense": "fill-the-earth",
           "word": 7
         },
-        "gloss": "and it filled",
+        "gloss": "and filled",
         "language": "arc",
         "lemma": "מְלָא",
         "morph": "AC/Vqp3fs",
@@ -495,11 +622,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "all",
+        "gloss": "the whole",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "ANcmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּל"
       },
       "position": 29,
@@ -512,11 +639,11 @@
           "sense": "earth-land",
           "word": 1
         },
-        "gloss": "earth the",
+        "gloss": "earth",
         "language": "arc",
         "lemma": "אֲרַע",
         "morph": "ANcfsd/Td",
-        "root": "ארצ",
+        "root": "ארע",
         "segments": "אַרְעָ/א"
       },
       "position": 30,

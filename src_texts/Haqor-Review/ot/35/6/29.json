@@ -1,6 +1,43 @@
 {
   "book": 35,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Daniel",
+        "position": 0
+      },
+      {
+        "gloss": "This",
+        "position": 1
+      },
+      {
+        "gloss": "prospered",
+        "position": 2
+      },
+      {
+        "gloss": "in the reign of",
+        "position": 3
+      },
+      {
+        "gloss": "Darius",
+        "position": 4
+      },
+      {
+        "gloss": "and in the reign of",
+        "position": 5
+      },
+      {
+        "gloss": "Cyrus",
+        "position": 6
+      },
+      {
+        "gloss": "the Persian",
+        "position": 7
+      }
+    ],
+    "translation": "[This|1] [Daniel|0] [prospered|2] [in the reign of|3] [Darius|4] [and in the reign of|5] [Cyrus|6] [the Persian|7]."
+  },
   "source": "ot",
   "verse": 29,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "ddaani2eel",
           "word": 0
         },
-        "gloss": "and Daniel",
+        "gloss": "Daniel",
         "language": "arc",
         "lemma": "דָּנִאֵל",
         "morph": "AC/Np",
@@ -26,11 +63,11 @@
           "existing": "zh",
           "word": 6
         },
-        "gloss": "this",
+        "gloss": "This",
         "language": "arc",
         "lemma": "דְּנָה",
         "morph": "APdxms",
-        "root": "זה",
+        "root": "דנה",
         "segments": "דְּנָה"
       },
       "position": 1,
@@ -43,7 +80,7 @@
           "sense": "advance-or-cause-someone",
           "word": 1
         },
-        "gloss": "he prospered",
+        "gloss": "prospered",
         "language": "arc",
         "lemma": "צְלַח",
         "morph": "AVhp3ms",
@@ -125,7 +162,7 @@
           "existing": "pparesiy",
           "word": 0
         },
-        "gloss": "Persian the",
+        "gloss": "the Persian",
         "language": "arc",
         "lemma": "פַּרְסִי",
         "morph": "ANgmsd/Td",

@@ -1,6 +1,95 @@
 {
   "book": 35,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "saw",
+        "position": 0
+      },
+      {
+        "gloss": "I",
+        "position": 1
+      },
+      {
+        "gloss": "Daniel",
+        "position": 2
+      },
+      {
+        "gloss": "alone",
+        "position": 3
+      },
+      {
+        "gloss": "the",
+        "position": 4
+      },
+      {
+        "gloss": "vision",
+        "position": 5
+      },
+      {
+        "gloss": "The men",
+        "position": 6
+      },
+      {
+        "gloss": "who",
+        "position": 7
+      },
+      {
+        "gloss": "were",
+        "position": 8
+      },
+      {
+        "gloss": "with me",
+        "position": 9
+      },
+      {
+        "gloss": "not",
+        "position": 10
+      },
+      {
+        "gloss": "did see",
+        "position": 11
+      },
+      {
+        "gloss": "the",
+        "position": 12
+      },
+      {
+        "gloss": "vision",
+        "position": 13
+      },
+      {
+        "gloss": "but",
+        "position": 14
+      },
+      {
+        "gloss": "a terror",
+        "position": 15
+      },
+      {
+        "gloss": "great",
+        "position": 16
+      },
+      {
+        "gloss": "fell",
+        "position": 17
+      },
+      {
+        "gloss": "upon them",
+        "position": 18
+      },
+      {
+        "gloss": "and they fled",
+        "position": 19
+      },
+      {
+        "gloss": "to hide",
+        "position": 20
+      }
+    ],
+    "translation": "[I|1], [Daniel|2], [alone|3] [saw|0] [the|4] [vision|5]. [The men|6] [who|7] [were|8] [with me|9] [did|11] [not|10] [see|11] [the|12] [vision|13], [but|14] [a|15] [great|16] [terror|15] [fell|17] [upon them|18], [and they fled|19] [to hide|20]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "and I saw",
+        "gloss": "saw",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/Vqp1cs",
@@ -59,7 +148,7 @@
           "sense": "alone",
           "word": 0
         },
-        "gloss": "to alone me",
+        "gloss": "alone",
         "language": "he",
         "lemma": "בַּד",
         "morph": "HR/Ncmsc/Sp1cs",
@@ -75,7 +164,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "the",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -89,10 +178,9 @@
       "analysis": {
         "entry": {
           "existing": "r2h",
-          "sense": "marah-vision",
           "word": 2
         },
-        "gloss": "the vision",
+        "gloss": "vision",
         "language": "he",
         "lemma": "מַרְאָה",
         "morph": "HTd/Ncfsa",
@@ -108,7 +196,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "and the men",
+        "gloss": "The men",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HC/Td/Ncmpa",
@@ -140,7 +228,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "they were",
+        "gloss": "were",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp3cp",
@@ -188,7 +276,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "they saw",
+        "gloss": "did see",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HVqp3cp",
@@ -204,7 +292,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "the",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -218,10 +306,9 @@
       "analysis": {
         "entry": {
           "existing": "r2h",
-          "sense": "marah-vision",
           "word": 2
         },
-        "gloss": "the vision",
+        "gloss": "vision",
         "language": "he",
         "lemma": "מַרְאָה",
         "morph": "HTd/Ncfsa",
@@ -254,7 +341,7 @@
           "existing": "7rd",
           "word": 0
         },
-        "gloss": "terror",
+        "gloss": "a terror",
         "language": "he",
         "lemma": "חֲרָדָה",
         "morph": "HNcfsa",
@@ -287,7 +374,7 @@
           "sense": "fall-upon-come",
           "word": 0
         },
-        "gloss": "it fell",
+        "gloss": "fell",
         "language": "he",
         "lemma": "נָפַל",
         "morph": "HVqp3fs",
@@ -303,7 +390,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on them",
+        "gloss": "upon them",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp3mp",
@@ -335,7 +422,7 @@
           "existing": "7b2",
           "word": 0
         },
-        "gloss": "in hiding themselves",
+        "gloss": "to hide",
         "language": "he",
         "lemma": "חָבָא",
         "morph": "HR/VNc",

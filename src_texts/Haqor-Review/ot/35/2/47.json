@@ -1,6 +1,91 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "answered",
+        "position": 0
+      },
+      {
+        "gloss": "The king",
+        "position": 1
+      },
+      {
+        "gloss": "Daniel",
+        "position": 2
+      },
+      {
+        "gloss": "and said",
+        "position": 3
+      },
+      {
+        "gloss": "In",
+        "position": 4
+      },
+      {
+        "gloss": "truth",
+        "position": 5
+      },
+      {
+        "gloss": "it is certain that",
+        "position": 6
+      },
+      {
+        "gloss": "your God",
+        "position": 7
+      },
+      {
+        "gloss": "is",
+        "position": 8
+      },
+      {
+        "gloss": "God of",
+        "position": 9
+      },
+      {
+        "gloss": "gods",
+        "position": 10
+      },
+      {
+        "gloss": "Lord of",
+        "position": 11
+      },
+      {
+        "gloss": "kings",
+        "position": 12
+      },
+      {
+        "gloss": "and a revealer of",
+        "position": 13
+      },
+      {
+        "gloss": "mysteries",
+        "position": 14
+      },
+      {
+        "gloss": "for",
+        "position": 15
+      },
+      {
+        "gloss": "you were able",
+        "position": 16
+      },
+      {
+        "gloss": "to reveal",
+        "position": 17
+      },
+      {
+        "gloss": "mystery",
+        "position": 18
+      },
+      {
+        "gloss": "this",
+        "position": 19
+      }
+    ],
+    "translation": "[The king|1] [answered|0] [Daniel|2] [and said|3], “[In|4] [truth|5], [it is certain that|6] [your God|7] [is|8] [God of|9] [gods|10], [Lord of|11] [kings|12], [and a revealer of|13] [mysteries|14], [for|15] [you were able|16] [to reveal|17] [this|19] [mystery|18].”"
+  },
   "source": "ot",
   "verse": 47,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "3nh",
           "word": 8
         },
-        "gloss": "was replying",
+        "gloss": "answered",
         "language": "arc",
         "lemma": "עֲנָה",
         "morph": "AVqrmsa",
@@ -26,7 +111,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "The king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -42,7 +127,7 @@
           "existing": "ddaani2eel",
           "word": 0
         },
-        "gloss": "to Daniel",
+        "gloss": "Daniel",
         "language": "arc",
         "lemma": "דָּנִאֵל",
         "morph": "AR/Np",
@@ -58,7 +143,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "and was saying",
+        "gloss": "and said",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AC/Vqrmsa",
@@ -75,7 +160,7 @@
           "sense": "adverbs-truly-certainly",
           "word": 1
         },
-        "gloss": "from",
+        "gloss": "In",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AR",
@@ -106,14 +191,13 @@
       "analysis": {
         "entry": {
           "existing": "zh",
-          "sense": "because-since",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "it is certain that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 6,
@@ -125,7 +209,7 @@
           "existing": "2lh",
           "word": 12
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "arc",
         "lemma": "אֱלָהּ",
         "morph": "ANcmsc/Sp2mp",
@@ -142,7 +226,7 @@
           "sense": "is",
           "word": 4
         },
-        "gloss": "he",
+        "gloss": "is",
         "language": "arc",
         "lemma": "הוּא",
         "morph": "ATa",
@@ -158,7 +242,7 @@
           "existing": "2lh",
           "word": 12
         },
-        "gloss": "is the God of",
+        "gloss": "God of",
         "language": "arc",
         "lemma": "אֱלָהּ",
         "morph": "ANcmsc",
@@ -192,7 +276,7 @@
           },
           "word": 3
         },
-        "gloss": "and the lord of",
+        "gloss": "Lord of",
         "language": "arc",
         "lemma": "מָרֵא",
         "morph": "AC/Ncmsc",
@@ -222,14 +306,13 @@
       "analysis": {
         "entry": {
           "existing": "glh",
-          "sense": "arc-reveal",
           "word": 4
         },
-        "gloss": "and one who reveals",
+        "gloss": "and a revealer of",
         "language": "arc",
         "lemma": "גְּלָא",
         "morph": "AC/Vqrmsc",
-        "root": "גלה",
+        "root": "גלא",
         "segments": "וְ/גָלֵה"
       },
       "position": 13,
@@ -243,7 +326,7 @@
           },
           "word": 0
         },
-        "gloss": "secrets",
+        "gloss": "mysteries",
         "language": "arc",
         "lemma": "רָז",
         "morph": "ANcmpa",
@@ -258,14 +341,13 @@
       "analysis": {
         "entry": {
           "existing": "zh",
-          "sense": "because-since",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "for",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 15,
@@ -278,7 +360,7 @@
           "sense": "arc-be-able",
           "word": 1
         },
-        "gloss": "you have been able",
+        "gloss": "you were able",
         "language": "arc",
         "lemma": "יְכִל",
         "morph": "AVqp2ms",
@@ -292,14 +374,13 @@
       "analysis": {
         "entry": {
           "existing": "glh",
-          "sense": "arc-reveal",
           "word": 4
         },
         "gloss": "to reveal",
         "language": "arc",
         "lemma": "גְּלָא",
         "morph": "AR/Vqc",
-        "root": "גלה",
+        "root": "גלא",
         "segments": "לְ/מִגְלֵא"
       },
       "position": 17,
@@ -313,7 +394,7 @@
           },
           "word": 0
         },
-        "gloss": "secret the",
+        "gloss": "mystery",
         "language": "arc",
         "lemma": "רָז",
         "morph": "ANcmsd/Td",
@@ -335,7 +416,7 @@
         "language": "arc",
         "lemma": "דְּנָה",
         "morph": "APdxms",
-        "root": "זה",
+        "root": "דנה",
         "segments": "דְנָה"
       },
       "position": 19,

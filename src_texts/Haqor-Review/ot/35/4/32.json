@@ -1,6 +1,91 @@
 {
   "book": 35,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "All",
+        "position": 0
+      },
+      {
+        "gloss": "the inhabitants of",
+        "position": 1
+      },
+      {
+        "gloss": "the earth",
+        "position": 2
+      },
+      {
+        "gloss": "as nothing",
+        "position": 3
+      },
+      {
+        "gloss": "are counted",
+        "position": 4
+      },
+      {
+        "gloss": "as he pleases",
+        "position": 5
+      },
+      {
+        "gloss": "He acts",
+        "position": 6
+      },
+      {
+        "gloss": "among the host of",
+        "position": 7
+      },
+      {
+        "gloss": "heaven",
+        "position": 8
+      },
+      {
+        "gloss": "and the inhabitants of",
+        "position": 9
+      },
+      {
+        "gloss": "the earth",
+        "position": 10
+      },
+      {
+        "gloss": "no one",
+        "position": 11
+      },
+      {
+        "gloss": "There is",
+        "position": 12
+      },
+      {
+        "gloss": "who",
+        "position": 13
+      },
+      {
+        "gloss": "can restrain",
+        "position": 14
+      },
+      {
+        "gloss": "his hand",
+        "position": 15
+      },
+      {
+        "gloss": "or say",
+        "position": 16
+      },
+      {
+        "gloss": "to him",
+        "position": 17
+      },
+      {
+        "gloss": "What",
+        "position": 18
+      },
+      {
+        "gloss": "have you done",
+        "position": 19
+      }
+    ],
+    "translation": "[All|0] [the inhabitants of|1] [the earth|2] [are counted|4] [as nothing|3]. [He acts|6] [as he pleases|5] [among the host of|7] [heaven|8] [and the inhabitants of|9] [the earth|10]. [There is|12] [no one|11] [who|13] [can restrain|14] [his hand|15] [or say|16] [to him|17], ‘[What|18] [have you done|19]?’"
+  },
   "source": "ot",
   "verse": 32,
   "words": [
@@ -10,11 +95,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "and all",
+        "gloss": "All",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AC/Ncmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "וְ/כָל"
       },
       "position": 0,
@@ -24,7 +109,6 @@
       "analysis": {
         "entry": {
           "existing": "dwr",
-          "sense": "dwell-live-in-a",
           "word": 4
         },
         "gloss": "the inhabitants of",
@@ -43,11 +127,11 @@
           "existing": "2r9",
           "word": 1
         },
-        "gloss": "earth the",
+        "gloss": "the earth",
         "language": "arc",
         "lemma": "אֲרַע",
         "morph": "ANcfsd/Td",
-        "root": "ארצ",
+        "root": "ארע",
         "segments": "אַרְעָ/א"
       },
       "position": 2,
@@ -57,10 +141,9 @@
       "analysis": {
         "entry": {
           "existing": "l2",
-          "sense": "as-nothing",
           "word": 3
         },
-        "gloss": "are as not",
+        "gloss": "as nothing",
         "language": "arc",
         "lemma": "לָא",
         "morph": "AR/Tn",
@@ -77,7 +160,7 @@
           "sense": "arc-regarded",
           "word": 5
         },
-        "gloss": "considered",
+        "gloss": "are counted",
         "language": "arc",
         "lemma": "חֲשַׁב",
         "morph": "AVQsmpa",
@@ -94,7 +177,7 @@
           "sense": "most-high-wills",
           "word": 2
         },
-        "gloss": "and as pleases he",
+        "gloss": "as he pleases",
         "language": "arc",
         "lemma": "צְבָא",
         "morph": "AC/R/Vqc/Sp3ms",
@@ -108,10 +191,9 @@
       "analysis": {
         "entry": {
           "existing": "3bd",
-          "sense": "make-do",
           "word": 7
         },
-        "gloss": "he is doing",
+        "gloss": "He acts",
         "language": "arc",
         "lemma": "עֲבַד",
         "morph": "AVqrmsa",
@@ -128,11 +210,11 @@
           "sense": "army-host",
           "word": 1
         },
-        "gloss": "with the army of",
+        "gloss": "among the host of",
         "language": "arc",
         "lemma": "חַיִל",
         "morph": "AR/Ncmsc",
-        "root": "חול",
+        "root": "חיל",
         "segments": "בְּ/חֵיל"
       },
       "position": 7,
@@ -144,11 +226,11 @@
           "existing": "xmh",
           "word": 1
         },
-        "gloss": "heavens the",
+        "gloss": "heaven",
         "language": "arc",
         "lemma": "שְׁמַיִן",
         "morph": "ANcmpd/Td",
-        "root": "שמה",
+        "root": "שמינ",
         "segments": "שְׁמַיָּ/א"
       },
       "position": 8,
@@ -158,7 +240,6 @@
       "analysis": {
         "entry": {
           "existing": "dwr",
-          "sense": "dwell-live-in-a",
           "word": 4
         },
         "gloss": "and the inhabitants of",
@@ -177,11 +258,11 @@
           "existing": "2r9",
           "word": 1
         },
-        "gloss": "earth the",
+        "gloss": "the earth",
         "language": "arc",
         "lemma": "אֲרַע",
         "morph": "ANcfsd/Td",
-        "root": "ארצ",
+        "root": "ארע",
         "segments": "אַרְעָ/א"
       },
       "position": 10,
@@ -191,10 +272,9 @@
       "analysis": {
         "entry": {
           "existing": "l2",
-          "sense": "as-nothing",
           "word": 3
         },
-        "gloss": "and not",
+        "gloss": "no one",
         "language": "arc",
         "lemma": "לָא",
         "morph": "AC/Tn",
@@ -210,11 +290,11 @@
           "existing": "yx",
           "word": 1
         },
-        "gloss": "there",
+        "gloss": "There is",
         "language": "arc",
         "lemma": "אִיתַי",
         "morph": "ATa",
-        "root": "יש",
+        "root": "איתי",
         "segments": "אִיתַי"
       },
       "position": 12,
@@ -226,11 +306,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "is who",
+        "gloss": "who",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 13,
@@ -243,7 +323,7 @@
           "sense": "strike-a-blow",
           "word": 4
         },
-        "gloss": "he will strike",
+        "gloss": "can restrain",
         "language": "arc",
         "lemma": "מְחָא",
         "morph": "AVpi3ms",
@@ -260,7 +340,7 @@
           "sense": "power-control-keeping",
           "word": 1
         },
-        "gloss": "on hand his",
+        "gloss": "his hand",
         "language": "arc",
         "lemma": "יַד",
         "morph": "AR/Ncfsc/Sp3ms",
@@ -276,7 +356,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "so he may say",
+        "gloss": "or say",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AC/Vqi3ms",
@@ -309,7 +389,7 @@
           "sense": "what-that-which",
           "word": 1
         },
-        "gloss": "what?",
+        "gloss": "What",
         "language": "arc",
         "lemma": "מָה",
         "morph": "APixbs",
@@ -323,7 +403,6 @@
       "analysis": {
         "entry": {
           "existing": "3bd",
-          "sense": "make-do",
           "word": 7
         },
         "gloss": "have you done",

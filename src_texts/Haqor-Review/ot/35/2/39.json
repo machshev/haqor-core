@@ -1,6 +1,71 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "After you",
+        "position": 0
+      },
+      {
+        "gloss": "will arise",
+        "position": 1
+      },
+      {
+        "gloss": "kingdom",
+        "position": 2
+      },
+      {
+        "gloss": "another",
+        "position": 3
+      },
+      {
+        "gloss": "inferior",
+        "position": 4
+      },
+      {
+        "gloss": "to yours",
+        "position": 5
+      },
+      {
+        "gloss": "and kingdom",
+        "position": 6
+      },
+      {
+        "gloss": "a third",
+        "position": 7
+      },
+      {
+        "gloss": "another",
+        "position": 8
+      },
+      {
+        "gloss": "of",
+        "position": 9
+      },
+      {
+        "gloss": "bronze",
+        "position": 10
+      },
+      {
+        "gloss": "which",
+        "position": 11
+      },
+      {
+        "gloss": "will rule",
+        "position": 12
+      },
+      {
+        "gloss": "over all",
+        "position": 13
+      },
+      {
+        "gloss": "the earth",
+        "position": 14
+      }
+    ],
+    "translation": "[After you|0] [another|3] [kingdom|2] [will arise|1], [inferior|4] [to yours|5], [and|6] [another|8], [a third|7] [kingdom|6] [of|9] [bronze|10], [which|11] [will rule|12] [over all|13] [the earth|14]."
+  },
   "source": "ot",
   "verse": 39,
   "words": [
@@ -10,11 +75,11 @@
           "existing": "2xr",
           "word": 6
         },
-        "gloss": "and after you",
+        "gloss": "After you",
         "language": "arc",
         "lemma": "אֲתַר",
         "morph": "AC/Ncmsc/Sp2ms",
-        "root": "אשר",
+        "root": "אתר",
         "segments": "וּ/בָתְרָ/ךְ"
       },
       "position": 0,
@@ -27,7 +92,7 @@
           "sense": "arise-rise-up",
           "word": 10
         },
-        "gloss": "it will arise",
+        "gloss": "will arise",
         "language": "arc",
         "lemma": "קוּם",
         "morph": "AVqi3fs",
@@ -41,10 +106,9 @@
       "analysis": {
         "entry": {
           "existing": "mlk",
-          "sense": "kingdom-royal-authority",
           "word": 9
         },
-        "gloss": "a kingdom",
+        "gloss": "kingdom",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "ANcfsa",
@@ -58,7 +122,6 @@
       "analysis": {
         "entry": {
           "existing": "27r",
-          "sense": "arc-ochoran-other",
           "word": 7
         },
         "gloss": "another",
@@ -77,11 +140,11 @@
           "existing": "2r9",
           "word": 1
         },
-        "gloss": "earth",
+        "gloss": "inferior",
         "language": "arc",
         "lemma": "אֲרַע",
         "morph": "ANcfsd",
-        "root": "ארצ",
+        "root": "ארע",
         "segments": "אֲרַע"
       },
       "position": 4,
@@ -93,7 +156,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "more than you",
+        "gloss": "to yours",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AR/Sp2ms",
@@ -107,10 +170,9 @@
       "analysis": {
         "entry": {
           "existing": "mlk",
-          "sense": "kingdom-royal-authority",
           "word": 9
         },
-        "gloss": "and a kingdom",
+        "gloss": "and kingdom",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "AC/Ncfsa",
@@ -127,11 +189,11 @@
           "sense": "third-2",
           "word": 11
         },
-        "gloss": "third",
+        "gloss": "a third",
         "language": "arc",
         "lemma": "תְּלִיתָי",
         "morph": "AAofsa",
-        "root": "שלש",
+        "root": "תלת",
         "segments": "תְלִיתָאָה"
       },
       "position": 7,
@@ -141,7 +203,6 @@
       "analysis": {
         "entry": {
           "existing": "27r",
-          "sense": "arc-ochoran-other",
           "word": 7
         },
         "gloss": "another",
@@ -164,7 +225,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 9,
@@ -177,7 +238,7 @@
           "sense": "bronze",
           "word": 4
         },
-        "gloss": "bronze the",
+        "gloss": "bronze",
         "language": "arc",
         "lemma": "נְחָשׁ",
         "morph": "ANcmsd/Td",
@@ -197,7 +258,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 11,
@@ -211,7 +272,7 @@
           },
           "word": 5
         },
-        "gloss": "it will rule",
+        "gloss": "will rule",
         "language": "arc",
         "lemma": "שְׁלֵט",
         "morph": "AVqi3fs",
@@ -231,7 +292,7 @@
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AR/Ncmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "בְּ/כָל"
       },
       "position": 13,
@@ -243,11 +304,11 @@
           "existing": "2r9",
           "word": 1
         },
-        "gloss": "earth the",
+        "gloss": "the earth",
         "language": "arc",
         "lemma": "אֲרַע",
         "morph": "ANcfsd/Td",
-        "root": "ארצ",
+        "root": "ארע",
         "segments": "אַרְעָ/א"
       },
       "position": 14,

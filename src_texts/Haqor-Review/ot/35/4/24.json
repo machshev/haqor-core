@@ -1,6 +1,71 @@
 {
   "book": 35,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Therefore",
+        "position": 0
+      },
+      {
+        "gloss": "O king",
+        "position": 1
+      },
+      {
+        "gloss": "my advice",
+        "position": 2
+      },
+      {
+        "gloss": "may be acceptable",
+        "position": 3
+      },
+      {
+        "gloss": "to you",
+        "position": 4
+      },
+      {
+        "gloss": "your sins",
+        "position": 5
+      },
+      {
+        "gloss": "by doing what is right",
+        "position": 6
+      },
+      {
+        "gloss": "Break with",
+        "position": 7
+      },
+      {
+        "gloss": "and with your iniquities",
+        "position": 8
+      },
+      {
+        "gloss": "by showing mercy to",
+        "position": 9
+      },
+      {
+        "gloss": "the poor",
+        "position": 10
+      },
+      {
+        "gloss": "Perhaps",
+        "position": 11
+      },
+      {
+        "gloss": "there will be",
+        "position": 12
+      },
+      {
+        "gloss": "an extension of",
+        "position": 13
+      },
+      {
+        "gloss": "your prosperity",
+        "position": 14
+      }
+    ],
+    "translation": "[Therefore|0], [O king|1], [may|3] [my advice|2] [be acceptable|3] [to you|4]. [Break with|7] [your sins|5] [by doing what is right|6], [and with your iniquities|8] [by showing mercy to|9] [the poor|10]. [Perhaps|11] [there will be|12] [an extension of|13] [your prosperity|14].”"
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -8,10 +73,9 @@
       "analysis": {
         "entry": {
           "existing": "lhn",
-          "sense": "therefore",
           "word": 1
         },
-        "gloss": "therefore",
+        "gloss": "Therefore",
         "language": "arc",
         "lemma": "לָהֵן",
         "morph": "AC",
@@ -27,7 +91,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king O",
+        "gloss": "O king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -44,7 +108,7 @@
           "sense": "arc-counsel",
           "word": 11
         },
-        "gloss": "advice my",
+        "gloss": "my advice",
         "language": "arc",
         "lemma": "מְלֵךְ",
         "morph": "ANcmsc/Sp1cs",
@@ -61,7 +125,7 @@
           "sense": "arc-shephar-pleasing",
           "word": 5
         },
-        "gloss": "let it be acceptable",
+        "gloss": "may be acceptable",
         "language": "arc",
         "lemma": "שְׁפַר",
         "morph": "AVqi3ms",
@@ -81,7 +145,7 @@
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR/Sp2ms",
-        "root": "עלה",
+        "root": "על",
         "segments": "עֲלָ/ךְ"
       },
       "position": 4,
@@ -94,11 +158,11 @@
           "sense": "sin-2",
           "word": 6
         },
-        "gloss": "and sin your",
+        "gloss": "your sins",
         "language": "arc",
         "lemma": "חֲטָי",
         "morph": "AC/Ncmsc/Sp2ms",
-        "root": "חטא",
+        "root": "חטי",
         "segments": "וַ/חֲטָאָ/ךְ"
       },
       "position": 5,
@@ -111,7 +175,7 @@
           "sense": "arc-right-doing",
           "word": 4
         },
-        "gloss": "by right doing",
+        "gloss": "by doing what is right",
         "language": "arc",
         "lemma": "צִדְקָה",
         "morph": "AR/Ncfsa",
@@ -128,7 +192,7 @@
           "sense": "break-off-renounce",
           "word": 4
         },
-        "gloss": "break off!",
+        "gloss": "Break with",
         "language": "arc",
         "lemma": "פְּרַק",
         "morph": "AVqv2ms",
@@ -146,7 +210,7 @@
           },
           "word": 6
         },
-        "gloss": "and iniquities your",
+        "gloss": "and with your iniquities",
         "language": "arc",
         "lemma": "עֲוָיָה",
         "morph": "AC/Ncfpc/Sp2ms",
@@ -180,7 +244,7 @@
           "sense": "poor-oppressed",
           "word": 22
         },
-        "gloss": "poor people",
+        "gloss": "the poor",
         "language": "arc",
         "lemma": "עֲנֵה",
         "morph": "ANcmpa",
@@ -194,10 +258,9 @@
       "analysis": {
         "entry": {
           "existing": "lhn",
-          "sense": "therefore",
           "word": 1
         },
-        "gloss": "whether",
+        "gloss": "Perhaps",
         "language": "arc",
         "lemma": "לָהֵן",
         "morph": "AC",
@@ -213,11 +276,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "it will be",
+        "gloss": "there will be",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqi3fs",
-        "root": "היה",
+        "root": "הוא",
         "segments": "תֶּהֱוֵא"
       },
       "position": 12,
@@ -230,7 +293,7 @@
           "sense": "arc-arkah-prolonging",
           "word": 5
         },
-        "gloss": "a prolonging",
+        "gloss": "an extension of",
         "language": "arc",
         "lemma": "אַרְכָה",
         "morph": "ANcfsa",
@@ -248,7 +311,7 @@
           },
           "word": 12
         },
-        "gloss": "of prosperity your",
+        "gloss": "your prosperity",
         "language": "arc",
         "lemma": "שְׁלֵוָה",
         "morph": "AR/Ncfsc/Sp2ms",

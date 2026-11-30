@@ -1,6 +1,59 @@
 {
   "book": 35,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Anyone",
+        "position": 0
+      },
+      {
+        "gloss": "who",
+        "position": 1
+      },
+      {
+        "gloss": "not",
+        "position": 2
+      },
+      {
+        "gloss": "does fall down",
+        "position": 3
+      },
+      {
+        "gloss": "and worship",
+        "position": 4
+      },
+      {
+        "gloss": "at that very",
+        "position": 5
+      },
+      {
+        "gloss": "moment",
+        "position": 6
+      },
+      {
+        "gloss": "will be thrown",
+        "position": 7
+      },
+      {
+        "gloss": "into the midst of",
+        "position": 8
+      },
+      {
+        "gloss": "a furnace",
+        "position": 9
+      },
+      {
+        "gloss": "of fire",
+        "position": 10
+      },
+      {
+        "gloss": "blazing",
+        "position": 11
+      }
+    ],
+    "translation": "[Anyone|0] [who|1] [does|3] [not|2] [fall down|3] [and worship|4] [will be thrown|7] [at that very|5] [moment|6] [into the midst of|8] [a furnace|9] [of|10] [blazing|11] [fire|10].”"
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -11,7 +64,7 @@
           "sense": "whoever",
           "word": 1
         },
-        "gloss": "and whoever",
+        "gloss": "Anyone",
         "language": "arc",
         "lemma": "מַן",
         "morph": "AC/Pf3bs",
@@ -27,11 +80,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "who",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "APf3bs",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 1,
@@ -60,7 +113,7 @@
           "sense": "aram-fall-prostrate",
           "word": 6
         },
-        "gloss": "he will fall down",
+        "gloss": "does fall down",
         "language": "arc",
         "lemma": "נְפַל",
         "morph": "AVqi3ms",
@@ -77,7 +130,7 @@
           "sense": "arc-worship-god",
           "word": 1
         },
-        "gloss": "so he may pay homage",
+        "gloss": "and worship",
         "language": "arc",
         "lemma": "סְגִד",
         "morph": "AC/Vqi3ms",
@@ -94,7 +147,7 @@
           "sense": "in-at-place-time",
           "word": 2
         },
-        "gloss": "at it",
+        "gloss": "at that very",
         "language": "arc",
         "lemma": "בְּ",
         "morph": "AR/Sp3ms",
@@ -111,7 +164,7 @@
           "sense": "moment-short-interval",
           "word": 1
         },
-        "gloss": "moment the",
+        "gloss": "moment",
         "language": "arc",
         "lemma": "שָׁעָה",
         "morph": "ANcfsd/Td",
@@ -128,7 +181,7 @@
           "sense": "be-thrown",
           "word": 5
         },
-        "gloss": "he will be thrown",
+        "gloss": "will be thrown",
         "language": "arc",
         "lemma": "רְמָא",
         "morph": "AVui3ms",
@@ -144,11 +197,11 @@
           "existing": "gwh",
           "word": 6
         },
-        "gloss": "to the midst of",
+        "gloss": "into the midst of",
         "language": "arc",
         "lemma": "גַּו",
         "morph": "AR/Ncmsc",
-        "root": "גוה",
+        "root": "גו",
         "segments": "לְ/גוֹא"
       },
       "position": 8,
@@ -162,7 +215,7 @@
           },
           "word": 0
         },
-        "gloss": "the furnace of",
+        "gloss": "a furnace",
         "language": "arc",
         "lemma": "אַתּוּן",
         "morph": "ANcmsc",
@@ -180,7 +233,7 @@
           "sense": "fire",
           "word": 2
         },
-        "gloss": "fire the",
+        "gloss": "of fire",
         "language": "arc",
         "lemma": "נוּר",
         "morph": "ANcbsd/Td",
@@ -198,7 +251,7 @@
           },
           "word": 4
         },
-        "gloss": "burning",
+        "gloss": "blazing",
         "language": "arc",
         "lemma": "יְקַד",
         "morph": "AVqrfsd/Td",

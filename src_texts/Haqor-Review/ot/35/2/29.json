@@ -1,6 +1,79 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "As for you",
+        "position": 0
+      },
+      {
+        "gloss": "O king",
+        "position": 1
+      },
+      {
+        "gloss": "your thoughts",
+        "position": 2
+      },
+      {
+        "gloss": "on",
+        "position": 3
+      },
+      {
+        "gloss": "your bed",
+        "position": 4
+      },
+      {
+        "gloss": "turned",
+        "position": 5
+      },
+      {
+        "gloss": "to the things",
+        "position": 6
+      },
+      {
+        "gloss": "that",
+        "position": 7
+      },
+      {
+        "gloss": "would happen",
+        "position": 8
+      },
+      {
+        "gloss": "after",
+        "position": 9
+      },
+      {
+        "gloss": "this",
+        "position": 10
+      },
+      {
+        "gloss": "and he who reveals",
+        "position": 11
+      },
+      {
+        "gloss": "mysteries",
+        "position": 12
+      },
+      {
+        "gloss": "has made known to you",
+        "position": 13
+      },
+      {
+        "gloss": "the things",
+        "position": 14
+      },
+      {
+        "gloss": "that",
+        "position": 15
+      },
+      {
+        "gloss": "will happen",
+        "position": 16
+      }
+    ],
+    "translation": "[As for you|0], [O king|1], [your thoughts|2] [turned|5], [on|3] [your bed|4], [to the things|6] [that|7] [would happen|8] [after|9] [this|10], [and he who reveals|11] [mysteries|12] [has made known to you|13] [the things|14] [that|15] [will happen|16]."
+  },
   "source": "ot",
   "verse": 29,
   "words": [
@@ -10,11 +83,11 @@
           "existing": "2nt",
           "word": 4
         },
-        "gloss": "thou",
+        "gloss": "As for you",
         "language": "arc",
         "lemma": "אַנְתְּ",
         "morph": "APp2ms",
-        "root": "אנת",
+        "root": "אנתה",
         "segments": "אַנְתְּה"
       },
       "position": 0,
@@ -26,7 +99,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king O",
+        "gloss": "O king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -43,11 +116,11 @@
           "sense": "thoughts-of-heart",
           "word": 13
         },
-        "gloss": "thoughts your",
+        "gloss": "your thoughts",
         "language": "arc",
         "lemma": "רַעְיוֹן",
         "morph": "ANcmpc/Sp2ms",
-        "root": "רעה",
+        "root": "רעיונ",
         "segments": "רַעְיוֹנָ/ךְ"
       },
       "position": 2,
@@ -63,7 +136,7 @@
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 3,
@@ -76,11 +149,11 @@
           "sense": "bed-where-the-king",
           "word": 4
         },
-        "gloss": "bed your",
+        "gloss": "your bed",
         "language": "arc",
         "lemma": "מִשְׁכַּב",
         "morph": "ANcmsc/Sp2ms",
-        "root": "שכב",
+        "root": "משכב",
         "segments": "מִשְׁכְּבָ/ךְ"
       },
       "position": 4,
@@ -92,7 +165,7 @@
           "existing": "slq",
           "word": 0
         },
-        "gloss": "they came up",
+        "gloss": "turned",
         "language": "arc",
         "lemma": "סְלֵק",
         "morph": "AVqp3mp",
@@ -108,7 +181,7 @@
           "existing": "mh",
           "word": 1
         },
-        "gloss": "what",
+        "gloss": "to the things",
         "language": "arc",
         "lemma": "מָה",
         "morph": "APfxbs",
@@ -128,7 +201,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 7,
@@ -140,11 +213,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "it will be",
+        "gloss": "would happen",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqi3ms",
-        "root": "היה",
+        "root": "הוא",
         "segments": "לֶהֱוֵא"
       },
       "position": 8,
@@ -177,7 +250,7 @@
         "language": "arc",
         "lemma": "דְּנָה",
         "morph": "APdxms",
-        "root": "זה",
+        "root": "דנה",
         "segments": "דְנָה"
       },
       "position": 10,
@@ -190,11 +263,11 @@
           "sense": "arc-reveal",
           "word": 4
         },
-        "gloss": "and one who reveals",
+        "gloss": "and he who reveals",
         "language": "arc",
         "lemma": "גְּלָא",
         "morph": "AC/Vqrmsc",
-        "root": "גלה",
+        "root": "גלא",
         "segments": "וְ/גָלֵא"
       },
       "position": 11,
@@ -208,7 +281,7 @@
           },
           "word": 0
         },
-        "gloss": "secrets",
+        "gloss": "mysteries",
         "language": "arc",
         "lemma": "רָז",
         "morph": "ANcmpd/Td",
@@ -225,7 +298,7 @@
           "existing": "yd3",
           "word": 9
         },
-        "gloss": "he has made known to you",
+        "gloss": "has made known to you",
         "language": "arc",
         "lemma": "יְדַע",
         "morph": "AVhp3ms/Sp2ms",
@@ -241,7 +314,7 @@
           "existing": "mh",
           "word": 1
         },
-        "gloss": "what",
+        "gloss": "the things",
         "language": "arc",
         "lemma": "מָה",
         "morph": "APfxbs",
@@ -261,7 +334,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִי"
       },
       "position": 15,
@@ -273,11 +346,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "it will be",
+        "gloss": "will happen",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqi3ms",
-        "root": "היה",
+        "root": "הוא",
         "segments": "לֶהֱוֵא"
       },
       "position": 16,

@@ -1,6 +1,87 @@
 {
   "book": 35,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "addressed",
+        "position": 0
+      },
+      {
+        "gloss": "Nebuchadnezzar",
+        "position": 1
+      },
+      {
+        "gloss": "and said",
+        "position": 2
+      },
+      {
+        "gloss": "them",
+        "position": 3
+      },
+      {
+        "gloss": "Is it deliberate that",
+        "position": 4
+      },
+      {
+        "gloss": "Shadrach",
+        "position": 5
+      },
+      {
+        "gloss": "Meshach",
+        "position": 6
+      },
+      {
+        "gloss": "and Abed",
+        "position": 7
+      },
+      {
+        "gloss": "nego",
+        "position": 8
+      },
+      {
+        "gloss": "my gods",
+        "position": 9
+      },
+      {
+        "gloss": "not",
+        "position": 10
+      },
+      {
+        "gloss": "you do",
+        "position": 11
+      },
+      {
+        "gloss": "serve",
+        "position": 12
+      },
+      {
+        "gloss": "and the statue of",
+        "position": 13
+      },
+      {
+        "gloss": "gold",
+        "position": 14
+      },
+      {
+        "gloss": "that",
+        "position": 15
+      },
+      {
+        "gloss": "I set up",
+        "position": 16
+      },
+      {
+        "gloss": "not",
+        "position": 17
+      },
+      {
+        "gloss": "do worship",
+        "position": 18
+      }
+    ],
+    "translation": "[Nebuchadnezzar|1] [addressed|0] [them|3] [and said|2], “[Is it deliberate|4], [Shadrach|5], [Meshach|6], [and Abed|7]-[nego|8], [that|4] [you do|11] [not|10] [serve|12] [my gods|9] [and|13] [do|18] [not|17] [worship|18] [the statue of|13] [gold|14] [that|15] [I set up|16]?"
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "3nh",
           "word": 8
         },
-        "gloss": "was replying",
+        "gloss": "addressed",
         "language": "arc",
         "lemma": "עֲנָה",
         "morph": "AVqrmsa",
@@ -43,7 +124,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "and was saying",
+        "gloss": "and said",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AC/Vqrmsa",
@@ -59,7 +140,7 @@
           "existing": "l",
           "word": 2
         },
-        "gloss": "to them",
+        "gloss": "them",
         "language": "arc",
         "lemma": "לְ",
         "morph": "AR/Sp3mp",
@@ -77,7 +158,7 @@
           },
           "word": 0
         },
-        "gloss": "¿ purpose",
+        "gloss": "Is it deliberate that",
         "language": "arc",
         "lemma": "צְדָא",
         "morph": "ATi/Ncmsa",
@@ -96,7 +177,7 @@
           },
           "word": 0
         },
-        "gloss": "O Shadrach",
+        "gloss": "Shadrach",
         "language": "arc",
         "lemma": "שַׁדְרַךְ",
         "morph": "ANp",
@@ -134,7 +215,7 @@
           },
           "word": 0
         },
-        "gloss": "and Abed-",
+        "gloss": "and Abed",
         "language": "arc",
         "lemma": "עֲבֵד נְגוֹ",
         "morph": "AC/Np",
@@ -152,7 +233,7 @@
           },
           "word": 0
         },
-        "gloss": "-nego",
+        "gloss": "nego",
         "language": "arc",
         "lemma": "עֲבֵד נְגוֹ",
         "morph": "ANp",
@@ -168,7 +249,7 @@
           "existing": "2lh",
           "word": 12
         },
-        "gloss": "to gods my",
+        "gloss": "my gods",
         "language": "arc",
         "lemma": "אֱלָהּ",
         "morph": "AR/Ncmsc/Sp1cs",
@@ -200,11 +281,11 @@
           "existing": "yx",
           "word": 1
         },
-        "gloss": "are you",
+        "gloss": "you do",
         "language": "arc",
         "lemma": "אִיתַי",
         "morph": "ATa/Sp2mp",
-        "root": "יש",
+        "root": "איתי",
         "segments": "אִיתֵי/כוֹן"
       },
       "position": 11,
@@ -216,7 +297,7 @@
           "existing": "pl7",
           "word": 3
         },
-        "gloss": "are paying reverence",
+        "gloss": "serve",
         "language": "arc",
         "lemma": "פְּלַח",
         "morph": "AVqrmpa",
@@ -232,7 +313,7 @@
           "existing": "9lm",
           "word": 1
         },
-        "gloss": "and to the image of",
+        "gloss": "and the statue of",
         "language": "arc",
         "lemma": "צְלֵם",
         "morph": "AC/R/Ncmsc",
@@ -252,7 +333,7 @@
         "language": "arc",
         "lemma": "דְּהַב",
         "morph": "ANcmsd/Td",
-        "root": "זהב",
+        "root": "דהב",
         "segments": "דַּהֲבָ/א"
       },
       "position": 14,
@@ -264,11 +345,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 15,
@@ -281,7 +362,7 @@
           "sense": "set-up-appoint",
           "word": 10
         },
-        "gloss": "I have set up",
+        "gloss": "I set up",
         "language": "arc",
         "lemma": "קוּם",
         "morph": "AVhp1cs",
@@ -314,7 +395,7 @@
           "sense": "arc-worship-god",
           "word": 1
         },
-        "gloss": "you are paying homage",
+        "gloss": "do worship",
         "language": "arc",
         "lemma": "סְגִד",
         "morph": "AVqrmpa",

@@ -1,6 +1,63 @@
 {
   "book": 35,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "men",
+        "position": 0
+      },
+      {
+        "gloss": "These",
+        "position": 1
+      },
+      {
+        "gloss": "all three of them",
+        "position": 2
+      },
+      {
+        "gloss": "Shadrach",
+        "position": 3
+      },
+      {
+        "gloss": "Meshach",
+        "position": 4
+      },
+      {
+        "gloss": "and Abed",
+        "position": 5
+      },
+      {
+        "gloss": "nego",
+        "position": 6
+      },
+      {
+        "gloss": "fell",
+        "position": 7
+      },
+      {
+        "gloss": "into the midst of",
+        "position": 8
+      },
+      {
+        "gloss": "the furnace",
+        "position": 9
+      },
+      {
+        "gloss": "of fire",
+        "position": 10
+      },
+      {
+        "gloss": "blazing",
+        "position": 11
+      },
+      {
+        "gloss": "bound",
+        "position": 12
+      }
+    ],
+    "translation": "[These|1] [men|0], [all three of them|2]— [Shadrach|3], [Meshach|4], [and Abed|5]-[nego|6]— [fell|7], [bound|12], [into the midst of|8] [the furnace|9] [of|10] [blazing|11] [fire|10]."
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -11,7 +68,7 @@
           "sense": "man-men",
           "word": 7
         },
-        "gloss": "and men the",
+        "gloss": "men",
         "language": "arc",
         "lemma": "גְּבַר",
         "morph": "AC/Ncmpd/Td",
@@ -27,7 +84,7 @@
           "existing": "2lh",
           "word": 19
         },
-        "gloss": "these",
+        "gloss": "These",
         "language": "arc",
         "lemma": "אִלֵּךְ",
         "morph": "APdxcp",
@@ -44,11 +101,11 @@
           "sense": "three-2",
           "word": 9
         },
-        "gloss": "three of them",
+        "gloss": "all three of them",
         "language": "arc",
         "lemma": "תְּלָת",
         "morph": "AAcmsc/Sp3mp",
-        "root": "שלש",
+        "root": "תלת",
         "segments": "תְּלָתֵּ/הוֹן"
       },
       "position": 2,
@@ -100,7 +157,7 @@
           },
           "word": 0
         },
-        "gloss": "and Abed-",
+        "gloss": "and Abed",
         "language": "arc",
         "lemma": "עֲבֵד נְגוֹ",
         "morph": "AC/Np",
@@ -118,7 +175,7 @@
           },
           "word": 0
         },
-        "gloss": "-nego",
+        "gloss": "nego",
         "language": "arc",
         "lemma": "עֲבֵד נְגוֹ",
         "morph": "ANp",
@@ -135,7 +192,7 @@
           "sense": "fall-into-from",
           "word": 6
         },
-        "gloss": "they fell",
+        "gloss": "fell",
         "language": "arc",
         "lemma": "נְפַל",
         "morph": "AVqp3mp",
@@ -151,11 +208,11 @@
           "existing": "gwh",
           "word": 6
         },
-        "gloss": "to the midst of",
+        "gloss": "into the midst of",
         "language": "arc",
         "lemma": "גַּו",
         "morph": "AR/Ncmsc",
-        "root": "גוה",
+        "root": "גו",
         "segments": "לְ/גוֹא"
       },
       "position": 8,
@@ -169,7 +226,7 @@
           },
           "word": 0
         },
-        "gloss": "the furnace of",
+        "gloss": "the furnace",
         "language": "arc",
         "lemma": "אַתּוּן",
         "morph": "ANcmsc",
@@ -186,7 +243,7 @@
           "existing": "nwr",
           "word": 2
         },
-        "gloss": "fire the",
+        "gloss": "of fire",
         "language": "arc",
         "lemma": "נוּר",
         "morph": "ANcbsd/Td",
@@ -204,7 +261,7 @@
           },
           "word": 4
         },
-        "gloss": "burning",
+        "gloss": "blazing",
         "language": "arc",
         "lemma": "יְקַד",
         "morph": "AVqrfsd/Td",

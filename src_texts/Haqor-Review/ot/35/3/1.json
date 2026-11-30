@@ -1,6 +1,79 @@
 {
   "book": 35,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Nebuchadnezzar",
+        "position": 0
+      },
+      {
+        "gloss": "King",
+        "position": 1
+      },
+      {
+        "gloss": "made",
+        "position": 2
+      },
+      {
+        "gloss": "a statue",
+        "position": 3
+      },
+      {
+        "gloss": "of",
+        "position": 4
+      },
+      {
+        "gloss": "gold",
+        "position": 5
+      },
+      {
+        "gloss": "Its height was",
+        "position": 6
+      },
+      {
+        "gloss": "cubits",
+        "position": 7
+      },
+      {
+        "gloss": "sixty",
+        "position": 8
+      },
+      {
+        "gloss": "its width",
+        "position": 9
+      },
+      {
+        "gloss": "cubits",
+        "position": 10
+      },
+      {
+        "gloss": "six",
+        "position": 11
+      },
+      {
+        "gloss": "He set it up",
+        "position": 12
+      },
+      {
+        "gloss": "on the plain of",
+        "position": 13
+      },
+      {
+        "gloss": "Dura",
+        "position": 14
+      },
+      {
+        "gloss": "in the province of",
+        "position": 15
+      },
+      {
+        "gloss": "Babylon",
+        "position": 16
+      }
+    ],
+    "translation": "[King|1] [Nebuchadnezzar|0] [made|2] [a statue|3] [of|4] [gold|5]. [Its height was|6] [sixty|8] [cubits|7], [its width|9] [six|11] [cubits|10]. [He set it up|12] [on the plain of|13] [Dura|14] [in the province of|15] [Babylon|16]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -27,7 +100,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "King",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -44,7 +117,7 @@
           "sense": "make-do",
           "word": 7
         },
-        "gloss": "he made",
+        "gloss": "made",
         "language": "arc",
         "lemma": "עֲבַד",
         "morph": "AVqp3ms",
@@ -61,7 +134,7 @@
           "sense": "statue-image",
           "word": 1
         },
-        "gloss": "an image",
+        "gloss": "a statue",
         "language": "arc",
         "lemma": "צְלֵם",
         "morph": "ANcmsa",
@@ -81,7 +154,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 4,
@@ -98,7 +171,7 @@
         "language": "arc",
         "lemma": "דְּהַב",
         "morph": "ANcmsa",
-        "root": "זהב",
+        "root": "דהב",
         "segments": "דְהַב"
       },
       "position": 5,
@@ -111,7 +184,7 @@
           "sense": "arc-height",
           "word": 12
         },
-        "gloss": "height its",
+        "gloss": "Its height was",
         "language": "arc",
         "lemma": "רוּם",
         "morph": "ANcmsc/Sp3ms",
@@ -125,14 +198,13 @@
       "analysis": {
         "entry": {
           "existing": "2mm",
-          "sense": "cubit-2",
           "word": 5
         },
-        "gloss": "was cubits",
+        "gloss": "cubits",
         "language": "arc",
         "lemma": "אַמָּה",
         "morph": "ANcfsa",
-        "root": "אממ",
+        "root": "אמה",
         "segments": "אַמִּין"
       },
       "position": 7,
@@ -149,7 +221,7 @@
         "language": "arc",
         "lemma": "שִׁתִּין",
         "morph": "AAcfpa",
-        "root": "שש",
+        "root": "שתינ",
         "segments": "שִׁתִּין"
       },
       "position": 8,
@@ -161,7 +233,7 @@
           "existing": "pt2",
           "word": 0
         },
-        "gloss": "width its",
+        "gloss": "its width",
         "language": "arc",
         "lemma": "פְּתָי",
         "morph": "ANcmsc/Sp3ms",
@@ -175,14 +247,13 @@
       "analysis": {
         "entry": {
           "existing": "2mm",
-          "sense": "cubit-2",
           "word": 5
         },
-        "gloss": "was cubits",
+        "gloss": "cubits",
         "language": "arc",
         "lemma": "אַמָּה",
         "morph": "ANcfsa",
-        "root": "אממ",
+        "root": "אמה",
         "segments": "אַמִּין"
       },
       "position": 10,
@@ -199,7 +270,7 @@
         "language": "arc",
         "lemma": "שֵׁת",
         "morph": "AAcfsa",
-        "root": "שש",
+        "root": "שת",
         "segments": "שִׁת"
       },
       "position": 11,
@@ -212,7 +283,7 @@
           "sense": "set-up-establish",
           "word": 10
         },
-        "gloss": "he set up it",
+        "gloss": "He set it up",
         "language": "arc",
         "lemma": "קוּם",
         "morph": "AVap3ms/Sp3ms",
@@ -269,7 +340,7 @@
         "language": "arc",
         "lemma": "מְדִינָה",
         "morph": "AR/Ncfsc",
-        "root": "דינ",
+        "root": "מדינה",
         "segments": "בִּ/מְדִינַת"
       },
       "position": 15,

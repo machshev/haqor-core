@@ -1,6 +1,67 @@
 {
   "book": 35,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "Darius",
+        "position": 1
+      },
+      {
+        "gloss": "King",
+        "position": 2
+      },
+      {
+        "gloss": "wrote",
+        "position": 3
+      },
+      {
+        "gloss": "to all",
+        "position": 4
+      },
+      {
+        "gloss": "peoples",
+        "position": 5
+      },
+      {
+        "gloss": "nations",
+        "position": 6
+      },
+      {
+        "gloss": "and language groups",
+        "position": 7
+      },
+      {
+        "gloss": "who",
+        "position": 8
+      },
+      {
+        "gloss": "dwell",
+        "position": 9
+      },
+      {
+        "gloss": "throughout",
+        "position": 10
+      },
+      {
+        "gloss": "the earth",
+        "position": 11
+      },
+      {
+        "gloss": "your peace",
+        "position": 12
+      },
+      {
+        "gloss": "May abound",
+        "position": 13
+      }
+    ],
+    "translation": "[Then|0] [King|2] [Darius|1] [wrote|3] [to all|4] [peoples|5], [nations|6] [and language groups|7] [who|8] [dwell|9] [throughout|10] [the earth|11]: “[May|13] [your peace|12] [abound|13]!"
+  },
   "source": "ot",
   "verse": 26,
   "words": [
@@ -10,11 +71,11 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AR/D",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "בֵּ/אדַיִן"
       },
       "position": 0,
@@ -43,7 +104,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "King",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -60,7 +121,7 @@
           "sense": "write-write-down",
           "word": 4
         },
-        "gloss": "he wrote",
+        "gloss": "wrote",
         "language": "arc",
         "lemma": "כְּתַב",
         "morph": "AVqp3ms",
@@ -80,7 +141,7 @@
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AR/Ncmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "לְ/כָל"
       },
       "position": 4,
@@ -93,11 +154,11 @@
           "sense": "people-nation",
           "word": 4
         },
-        "gloss": "peoples the",
+        "gloss": "peoples",
         "language": "arc",
         "lemma": "עַם",
         "morph": "ANcmpd/Td",
-        "root": "עממ",
+        "root": "עמ",
         "segments": "עַמְמַיָּ/א"
       },
       "position": 5,
@@ -110,11 +171,11 @@
           "sense": "nation-people",
           "word": 4
         },
-        "gloss": "nations the",
+        "gloss": "nations",
         "language": "arc",
         "lemma": "אֻמָּה",
         "morph": "ANcfpd/Td",
-        "root": "אממ",
+        "root": "אמה",
         "segments": "אֻמַיָּ/א"
       },
       "position": 6,
@@ -126,7 +187,7 @@
           "existing": "lxn",
           "word": 2
         },
-        "gloss": "and languages the",
+        "gloss": "and language groups",
         "language": "arc",
         "lemma": "לִשָּׁן",
         "morph": "AC/Ncmpd/Td",
@@ -142,11 +203,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "who",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 8,
@@ -159,7 +220,7 @@
           "sense": "dwell-live-in-a",
           "word": 4
         },
-        "gloss": "were dwelling",
+        "gloss": "dwell",
         "language": "arc",
         "lemma": "דּוּר",
         "morph": "AVqrmpa",
@@ -175,11 +236,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "in all",
+        "gloss": "throughout",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AR/Ncmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "בְּ/כָל"
       },
       "position": 10,
@@ -191,11 +252,11 @@
           "existing": "2r9",
           "word": 1
         },
-        "gloss": "earth the",
+        "gloss": "the earth",
         "language": "arc",
         "lemma": "אֲרַע",
         "morph": "ANcfsd/Td",
-        "root": "ארצ",
+        "root": "ארע",
         "segments": "אַרְעָ/א"
       },
       "position": 11,
@@ -208,7 +269,7 @@
           "sense": "peace-greeting-of-a",
           "word": 5
         },
-        "gloss": "peace your",
+        "gloss": "your peace",
         "language": "arc",
         "lemma": "שְׁלָם",
         "morph": "ANcmsc/Sp2mp",
@@ -224,11 +285,11 @@
           "existing": "cgh",
           "word": 3
         },
-        "gloss": "may it increase",
+        "gloss": "May abound",
         "language": "arc",
         "lemma": "שְׂגָא",
         "morph": "AVqi3ms",
-        "root": "שׂגה",
+        "root": "שׂגא",
         "segments": "יִשְׂגֵּא"
       },
       "position": 13,

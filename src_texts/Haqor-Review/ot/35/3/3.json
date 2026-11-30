@@ -1,6 +1,107 @@
 {
   "book": 35,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "assembled",
+        "position": 1
+      },
+      {
+        "gloss": "the satraps",
+        "position": 2
+      },
+      {
+        "gloss": "prefects",
+        "position": 3
+      },
+      {
+        "gloss": "governors",
+        "position": 4
+      },
+      {
+        "gloss": "counselors",
+        "position": 5
+      },
+      {
+        "gloss": "treasurers",
+        "position": 6
+      },
+      {
+        "gloss": "judges",
+        "position": 7
+      },
+      {
+        "gloss": "magistrates",
+        "position": 8
+      },
+      {
+        "gloss": "and all",
+        "position": 9
+      },
+      {
+        "gloss": "the authorities of",
+        "position": 10
+      },
+      {
+        "gloss": "the provinces",
+        "position": 11
+      },
+      {
+        "gloss": "for the dedication of",
+        "position": 12
+      },
+      {
+        "gloss": "the statue",
+        "position": 13
+      },
+      {
+        "gloss": "that",
+        "position": 14
+      },
+      {
+        "gloss": "had set up",
+        "position": 15
+      },
+      {
+        "gloss": "Nebuchadnezzar",
+        "position": 16
+      },
+      {
+        "gloss": "King",
+        "position": 17
+      },
+      {
+        "gloss": "They stood",
+        "position": 18
+      },
+      {
+        "gloss": "before",
+        "position": 19
+      },
+      {
+        "gloss": "the statue",
+        "position": 20
+      },
+      {
+        "gloss": "that",
+        "position": 21
+      },
+      {
+        "gloss": "had set up",
+        "position": 22
+      },
+      {
+        "gloss": "Nebuchadnezzar",
+        "position": 23
+      }
+    ],
+    "translation": "[Then|0] [the satraps|2], [prefects|3], [governors|4], [counselors|5], [treasurers|6], [judges|7], [magistrates|8], [and all|9] [the authorities of|10] [the provinces|11] [assembled|1] [for the dedication of|12] [the statue|13] [that|14] [King|17] [Nebuchadnezzar|16] [had set up|15]. [They stood|18] [before|19] [the statue|20] [that|21] [Nebuchadnezzar|23] [had set up|22]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,11 +111,11 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AR/D",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "בֵּ/אדַיִן"
       },
       "position": 0,
@@ -28,7 +129,7 @@
           },
           "word": 0
         },
-        "gloss": "were gathered",
+        "gloss": "assembled",
         "language": "arc",
         "lemma": "כְּנַשׁ",
         "morph": "AVMrmpa",
@@ -46,7 +147,7 @@
           },
           "word": 1
         },
-        "gloss": "satraps the",
+        "gloss": "the satraps",
         "language": "arc",
         "lemma": "אֲחַשְׁדַּרְפְּנִין",
         "morph": "ANcmpd/Td",
@@ -64,7 +165,7 @@
           },
           "word": 1
         },
-        "gloss": "prefects the",
+        "gloss": "prefects",
         "language": "arc",
         "lemma": "סְגַן",
         "morph": "ANcmpd/Td",
@@ -80,7 +181,7 @@
           "existing": "p7h",
           "word": 1
         },
-        "gloss": "and governors the",
+        "gloss": "governors",
         "language": "arc",
         "lemma": "פֶּחָה",
         "morph": "AC/Ncmpd/Td",
@@ -98,7 +199,7 @@
           },
           "word": 0
         },
-        "gloss": "counselors the",
+        "gloss": "counselors",
         "language": "arc",
         "lemma": "אֲדַרְגָּזֵר",
         "morph": "ANcmpd/Td",
@@ -117,7 +218,7 @@
           },
           "word": 2
         },
-        "gloss": "ministers the",
+        "gloss": "treasurers",
         "language": "arc",
         "lemma": "גְּדָבְרַיָּא",
         "morph": "ANcmpd/Td",
@@ -135,7 +236,7 @@
           },
           "word": 0
         },
-        "gloss": "judges the",
+        "gloss": "judges",
         "language": "arc",
         "lemma": "דְּתָבָר",
         "morph": "ANcmpd/Td",
@@ -154,7 +255,7 @@
           },
           "word": 0
         },
-        "gloss": "magistrates the",
+        "gloss": "magistrates",
         "language": "arc",
         "lemma": "תִּפְתָּיֵא",
         "morph": "ANcmpd/Td",
@@ -175,7 +276,7 @@
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AC/Ncmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "וְ/כֹל"
       },
       "position": 9,
@@ -205,11 +306,11 @@
           "existing": "dyn",
           "word": 8
         },
-        "gloss": "provinces the",
+        "gloss": "the provinces",
         "language": "arc",
         "lemma": "מְדִינָה",
         "morph": "ANcfsd/Td",
-        "root": "דינ",
+        "root": "מדינה",
         "segments": "מְדִינָתָ/א"
       },
       "position": 11,
@@ -237,7 +338,7 @@
           "existing": "9lm",
           "word": 1
         },
-        "gloss": "image the",
+        "gloss": "the statue",
         "language": "arc",
         "lemma": "צְלֵם",
         "morph": "ANcmsd/Td",
@@ -253,11 +354,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 14,
@@ -269,7 +370,7 @@
           "existing": "qwm",
           "word": 10
         },
-        "gloss": "he had set up",
+        "gloss": "had set up",
         "language": "arc",
         "lemma": "קוּם",
         "morph": "AVhp3ms",
@@ -302,7 +403,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "King",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -318,7 +419,7 @@
           "existing": "qwm",
           "word": 10
         },
-        "gloss": "and they were standing",
+        "gloss": "They stood",
         "language": "arc",
         "lemma": "קוּם",
         "morph": "AC/Vqrmpa",
@@ -350,7 +451,7 @@
           "existing": "9lm",
           "word": 1
         },
-        "gloss": "image the",
+        "gloss": "the statue",
         "language": "arc",
         "lemma": "צְלֵם",
         "morph": "ANcmsd/Td",
@@ -366,11 +467,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 21,
@@ -382,7 +483,7 @@
           "existing": "qwm",
           "word": 10
         },
-        "gloss": "he had set up",
+        "gloss": "had set up",
         "language": "arc",
         "lemma": "קוּם",
         "morph": "AVhp3ms",

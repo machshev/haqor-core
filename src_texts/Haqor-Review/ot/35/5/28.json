@@ -1,6 +1,35 @@
 {
   "book": 35,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "PERES",
+        "position": 0
+      },
+      {
+        "gloss": "has been divided",
+        "position": 1
+      },
+      {
+        "gloss": "your kingdom",
+        "position": 2
+      },
+      {
+        "gloss": "and given",
+        "position": 3
+      },
+      {
+        "gloss": "to the Medes",
+        "position": 4
+      },
+      {
+        "gloss": "and Persians",
+        "position": 5
+      }
+    ],
+    "translation": "[PERES|0]: [your kingdom|2] [has been divided|1] [and given|3] [to the Medes|4] [and Persians|5].”"
+  },
   "source": "ot",
   "verse": 28,
   "words": [
@@ -11,7 +40,7 @@
           "sense": "division-portion",
           "word": 4
         },
-        "gloss": "peres",
+        "gloss": "PERES",
         "language": "arc",
         "lemma": "פְּרֵס",
         "morph": "ANxxxa",
@@ -28,7 +57,7 @@
           "sense": "be-divided",
           "word": 3
         },
-        "gloss": "it has been broken in two",
+        "gloss": "has been divided",
         "language": "arc",
         "lemma": "פְּרַס",
         "morph": "AVQp3fs",
@@ -44,7 +73,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "kingdom your",
+        "gloss": "your kingdom",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "ANcfsc/Sp2ms",
@@ -60,7 +89,7 @@
           "existing": "yhb",
           "word": 1
         },
-        "gloss": "and it has been given",
+        "gloss": "and given",
         "language": "arc",
         "lemma": "יְהַב",
         "morph": "AC/VQp3fs",
@@ -76,7 +105,7 @@
           "existing": "maaday",
           "word": 0
         },
-        "gloss": "to Medes",
+        "gloss": "to the Medes",
         "language": "arc",
         "lemma": "מָדַי",
         "morph": "AR/Ngmsd",

@@ -1,6 +1,63 @@
 {
   "book": 35,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He delivers",
+        "position": 0
+      },
+      {
+        "gloss": "and rescues",
+        "position": 1
+      },
+      {
+        "gloss": "and performs",
+        "position": 2
+      },
+      {
+        "gloss": "signs",
+        "position": 3
+      },
+      {
+        "gloss": "and wonders",
+        "position": 4
+      },
+      {
+        "gloss": "in heaven",
+        "position": 5
+      },
+      {
+        "gloss": "and on earth",
+        "position": 6
+      },
+      {
+        "gloss": "He is the one who",
+        "position": 7
+      },
+      {
+        "gloss": "delivered",
+        "position": 8
+      },
+      {
+        "gloss": "Daniel",
+        "position": 9
+      },
+      {
+        "gloss": "from",
+        "position": 10
+      },
+      {
+        "gloss": "the power of",
+        "position": 11
+      },
+      {
+        "gloss": "the lions",
+        "position": 12
+      }
+    ],
+    "translation": "[He delivers|0] [and rescues|1] [and performs|2] [signs|3] [and wonders|4] [in heaven|5] [and on earth|6]. [He is the one who|7] [delivered|8] [Daniel|9] [from|10] [the power of|11] [the lions|12].”"
+  },
   "source": "ot",
   "verse": 28,
   "words": [
@@ -8,14 +65,13 @@
       "analysis": {
         "entry": {
           "existing": "3zb",
-          "sense": "deliver",
           "word": 4
         },
-        "gloss": "he is delivering",
+        "gloss": "He delivers",
         "language": "arc",
         "lemma": "שֵׁיזִב",
         "morph": "AVermsa",
-        "root": "עזב",
+        "root": "שיזב",
         "segments": "מְשֵׁיזִב"
       },
       "position": 0,
@@ -28,7 +84,7 @@
           "sense": "arc-rescues",
           "word": 2
         },
-        "gloss": "and he is rescuing",
+        "gloss": "and rescues",
         "language": "arc",
         "lemma": "נְצַל",
         "morph": "AC/Varmsa",
@@ -45,7 +101,7 @@
           "sense": "make-do",
           "word": 7
         },
-        "gloss": "and he is doing",
+        "gloss": "and performs",
         "language": "arc",
         "lemma": "עֲבַד",
         "morph": "AC/Vqrmsa",
@@ -97,11 +153,11 @@
           "sense": "arc-creation",
           "word": 1
         },
-        "gloss": "in heavens the",
+        "gloss": "in heaven",
         "language": "arc",
         "lemma": "שְׁמַיִן",
         "morph": "AR/Ncmpd/Td",
-        "root": "שמה",
+        "root": "שמינ",
         "segments": "בִּ/שְׁמַיָּ/א"
       },
       "position": 5,
@@ -113,11 +169,11 @@
           "existing": "2r9",
           "word": 1
         },
-        "gloss": "and on earth the",
+        "gloss": "and on earth",
         "language": "arc",
         "lemma": "אֲרַע",
         "morph": "AC/R/Ncfsd/Td",
-        "root": "ארצ",
+        "root": "ארע",
         "segments": "וּ/בְ/אַרְעָ/א"
       },
       "position": 6,
@@ -129,11 +185,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "who",
+        "gloss": "He is the one who",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 7,
@@ -143,14 +199,13 @@
       "analysis": {
         "entry": {
           "existing": "3zb",
-          "sense": "deliver",
           "word": 4
         },
-        "gloss": "he has delivered",
+        "gloss": "delivered",
         "language": "arc",
         "lemma": "שֵׁיזִב",
         "morph": "AVep3ms",
-        "root": "עזב",
+        "root": "שיזב",
         "segments": "שֵׁיזִיב"
       },
       "position": 8,
@@ -162,7 +217,7 @@
           "existing": "ddaani2eel",
           "word": 0
         },
-        "gloss": "← Daniel",
+        "gloss": "Daniel",
         "language": "arc",
         "lemma": "דָּנִאֵל",
         "morph": "ATo/Np",
@@ -195,7 +250,7 @@
           "sense": "power-control-keeping",
           "word": 1
         },
-        "gloss": "the hand of",
+        "gloss": "the power of",
         "language": "arc",
         "lemma": "יַד",
         "morph": "ANcfsc",
@@ -211,7 +266,7 @@
           "existing": "2rh",
           "word": 1
         },
-        "gloss": "lions the",
+        "gloss": "the lions",
         "language": "arc",
         "lemma": "אַרְיֵה",
         "morph": "ANcmpd/Td",

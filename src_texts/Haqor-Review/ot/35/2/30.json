@@ -1,6 +1,103 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "As for me",
+        "position": 0
+      },
+      {
+        "gloss": "not",
+        "position": 1
+      },
+      {
+        "gloss": "by wisdom",
+        "position": 2
+      },
+      {
+        "gloss": "that",
+        "position": 3
+      },
+      {
+        "gloss": "exists",
+        "position": 4
+      },
+      {
+        "gloss": "in me",
+        "position": 5
+      },
+      {
+        "gloss": "more than in",
+        "position": 6
+      },
+      {
+        "gloss": "anyone else",
+        "position": 7
+      },
+      {
+        "gloss": "alive",
+        "position": 8
+      },
+      {
+        "gloss": "mystery",
+        "position": 9
+      },
+      {
+        "gloss": "this",
+        "position": 10
+      },
+      {
+        "gloss": "was revealed",
+        "position": 11
+      },
+      {
+        "gloss": "to me",
+        "position": 12
+      },
+      {
+        "gloss": "but",
+        "position": 13
+      },
+      {
+        "gloss": "for",
+        "position": 14
+      },
+      {
+        "gloss": "the purpose",
+        "position": 15
+      },
+      {
+        "gloss": "that",
+        "position": 16
+      },
+      {
+        "gloss": "the interpretation",
+        "position": 17
+      },
+      {
+        "gloss": "to the king",
+        "position": 18
+      },
+      {
+        "gloss": "might be made known",
+        "position": 19
+      },
+      {
+        "gloss": "and the thoughts of",
+        "position": 20
+      },
+      {
+        "gloss": "your heart",
+        "position": 21
+      },
+      {
+        "gloss": "you might know",
+        "position": 22
+      }
+    ],
+    "translation": "[As for me|0], [this|10] [mystery|9] [was revealed|11] [to me|12], [not|1] [by wisdom|2] [that|3] [exists|4] [in me|5] [more than in|6] [anyone else|7] [alive|8], [but|13] [for|14] [the purpose|15] [that|16] [the interpretation|17] [might be made known|19] [to the king|18] [and|20] [you might know|22] [the thoughts of|20] [your heart|21]."
+  },
   "source": "ot",
   "verse": 30,
   "words": [
@@ -11,11 +108,11 @@
           "sense": "i-with-a-participle",
           "word": 5
         },
-        "gloss": "and I",
+        "gloss": "As for me",
         "language": "arc",
         "lemma": "אֲנָה",
         "morph": "AC/Pp1cs",
-        "root": "אני",
+        "root": "אנה",
         "segments": "וַ/אֲנָה"
       },
       "position": 0,
@@ -48,7 +145,7 @@
         "language": "arc",
         "lemma": "חׇכְמָה",
         "morph": "AR/Ncfsa",
-        "root": "חכמ",
+        "root": "חכמה",
         "segments": "בְ/חָכְמָה"
       },
       "position": 2,
@@ -60,11 +157,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 3,
@@ -76,11 +173,11 @@
           "existing": "yx",
           "word": 1
         },
-        "gloss": "there",
+        "gloss": "exists",
         "language": "arc",
         "lemma": "אִיתַי",
         "morph": "ATa",
-        "root": "יש",
+        "root": "איתי",
         "segments": "אִיתַי"
       },
       "position": 4,
@@ -92,7 +189,7 @@
           "existing": "b",
           "word": 2
         },
-        "gloss": "is in me",
+        "gloss": "in me",
         "language": "arc",
         "lemma": "בְּ",
         "morph": "AR/Sp1cs",
@@ -108,7 +205,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "more than",
+        "gloss": "more than in",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AR",
@@ -124,11 +221,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "all",
+        "gloss": "anyone else",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "ANcmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּל"
       },
       "position": 7,
@@ -141,11 +238,11 @@
           "sense": "arc-the-living",
           "word": 10
         },
-        "gloss": "living people the",
+        "gloss": "alive",
         "language": "arc",
         "lemma": "חַי",
         "morph": "AAampd/Td",
-        "root": "חיה",
+        "root": "חי",
         "segments": "חַיַּיָּ/א"
       },
       "position": 8,
@@ -159,7 +256,7 @@
           },
           "word": 0
         },
-        "gloss": "secret the",
+        "gloss": "mystery",
         "language": "arc",
         "lemma": "רָז",
         "morph": "ANcmsd/Td",
@@ -180,7 +277,7 @@
         "language": "arc",
         "lemma": "דְּנָה",
         "morph": "APdxms",
-        "root": "זה",
+        "root": "דנה",
         "segments": "דְנָה"
       },
       "position": 10,
@@ -193,11 +290,11 @@
           "sense": "arc-be-revealed",
           "word": 4
         },
-        "gloss": "it has been revealed",
+        "gloss": "was revealed",
         "language": "arc",
         "lemma": "גְּלָא",
         "morph": "AVQp3ms",
-        "root": "גלה",
+        "root": "גלא",
         "segments": "גֱּלִי"
       },
       "position": 11,
@@ -241,11 +338,11 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "on",
+        "gloss": "for",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 14,
@@ -258,11 +355,11 @@
           "sense": "reason-purpose-2",
           "word": 11
         },
-        "gloss": "the cause",
+        "gloss": "the purpose",
         "language": "arc",
         "lemma": "דִּבְרָה",
         "morph": "ANcfsc",
-        "root": "דבר",
+        "root": "דברה",
         "segments": "דִּבְרַת"
       },
       "position": 15,
@@ -278,7 +375,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 16,
@@ -291,7 +388,7 @@
           "sense": "interpretation-in-daniel",
           "word": 1
         },
-        "gloss": "interpretation the",
+        "gloss": "the interpretation",
         "language": "arc",
         "lemma": "פְּשַׁר",
         "morph": "ANcmsd/Td",
@@ -307,7 +404,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "to king the",
+        "gloss": "to the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "AR/Ncmsd/Td",
@@ -323,7 +420,7 @@
           "existing": "yd3",
           "word": 9
         },
-        "gloss": "they will make known",
+        "gloss": "might be made known",
         "language": "arc",
         "lemma": "יְדַע",
         "morph": "AVhi3mp",
@@ -344,7 +441,7 @@
         "language": "arc",
         "lemma": "רַעְיוֹן",
         "morph": "AC/Ncmpc",
-        "root": "רעה",
+        "root": "רעיונ",
         "segments": "וְ/רַעְיוֹנֵי"
       },
       "position": 20,
@@ -357,7 +454,7 @@
           "sense": "arc-heart-thoughts",
           "word": 2
         },
-        "gloss": "heart your",
+        "gloss": "your heart",
         "language": "arc",
         "lemma": "לְבַב",
         "morph": "ANcmsc/Sp2ms",
@@ -373,7 +470,7 @@
           "existing": "yd3",
           "word": 9
         },
-        "gloss": "you will know",
+        "gloss": "you might know",
         "language": "arc",
         "lemma": "יְדַע",
         "morph": "AVqi2ms",

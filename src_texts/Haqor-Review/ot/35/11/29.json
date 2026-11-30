@@ -1,6 +1,43 @@
 {
   "book": 35,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "At the appointed time",
+        "position": 0
+      },
+      {
+        "gloss": "he will return",
+        "position": 1
+      },
+      {
+        "gloss": "and enter",
+        "position": 2
+      },
+      {
+        "gloss": "the south",
+        "position": 3
+      },
+      {
+        "gloss": "but not",
+        "position": 4
+      },
+      {
+        "gloss": "will be",
+        "position": 5
+      },
+      {
+        "gloss": "like the first",
+        "position": 6
+      },
+      {
+        "gloss": "this latter expedition",
+        "position": 7
+      }
+    ],
+    "translation": "[At the appointed time|0] [he will return|1] [and enter|2] [the south|3], [but|4] [this latter expedition|7] [will|5] [not|4] [be|5] [like the first|6]."
+  },
   "source": "ot",
   "verse": 29,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "y3d",
           "word": 0
         },
-        "gloss": "to the appointed time",
+        "gloss": "At the appointed time",
         "language": "he",
         "lemma": "מוֹעֵד",
         "morph": "HRd/Ncmsa",
@@ -42,7 +79,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he will come",
+        "gloss": "and enter",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqq3ms",
@@ -58,7 +95,7 @@
           "existing": "ngb",
           "word": 0
         },
-        "gloss": "in the south",
+        "gloss": "the south",
         "language": "he",
         "lemma": "נֶגֶב",
         "morph": "HRd/Ncmsa",
@@ -74,7 +111,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "but not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -90,7 +127,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "it will be",
+        "gloss": "will be",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqi3fs",
@@ -106,7 +143,7 @@
           "existing": "r2x",
           "word": 1
         },
-        "gloss": "as the former time",
+        "gloss": "like the first",
         "language": "he",
         "lemma": "רִאשׁוֹן",
         "morph": "HRd/Aofsa",
@@ -123,7 +160,7 @@
           "sense": "acharon-latter",
           "word": 3
         },
-        "gloss": "and as the latter time",
+        "gloss": "this latter expedition",
         "language": "he",
         "lemma": "אַחֲרוֹן",
         "morph": "HC/Rd/Aafsa",

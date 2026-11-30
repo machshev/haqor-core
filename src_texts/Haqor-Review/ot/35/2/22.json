@@ -1,6 +1,51 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He",
+        "position": 0
+      },
+      {
+        "gloss": "reveals",
+        "position": 1
+      },
+      {
+        "gloss": "deep",
+        "position": 2
+      },
+      {
+        "gloss": "and hidden things",
+        "position": 3
+      },
+      {
+        "gloss": "He knows",
+        "position": 4
+      },
+      {
+        "gloss": "what",
+        "position": 5
+      },
+      {
+        "gloss": "is in the darkness",
+        "position": 6
+      },
+      {
+        "gloss": "and light",
+        "position": 7
+      },
+      {
+        "gloss": "with him",
+        "position": 8
+      },
+      {
+        "gloss": "dwells",
+        "position": 9
+      }
+    ],
+    "translation": "[He|0] [reveals|1] [deep|2] [and hidden things|3]. [He knows|4] [what|5] [is in the darkness|6], [and light|7] [dwells|9] [with him|8]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -11,7 +56,7 @@
           "sense": "he-she-it",
           "word": 4
         },
-        "gloss": "he",
+        "gloss": "He",
         "language": "arc",
         "lemma": "הוּא",
         "morph": "APp3ms",
@@ -28,11 +73,11 @@
           "sense": "arc-reveal",
           "word": 4
         },
-        "gloss": "is revealing",
+        "gloss": "reveals",
         "language": "arc",
         "lemma": "גְּלָא",
         "morph": "AVqrmsa",
-        "root": "גלה",
+        "root": "גלא",
         "segments": "גָּלֵא"
       },
       "position": 1,
@@ -45,11 +90,11 @@
           "sense": "deep-things",
           "word": 6
         },
-        "gloss": "deep things",
+        "gloss": "deep",
         "language": "arc",
         "lemma": "עַמִּיק",
         "morph": "AAafpd/Td",
-        "root": "עמק",
+        "root": "עמיק",
         "segments": "עַמִּיקָתָ/א"
       },
       "position": 2,
@@ -79,7 +124,7 @@
           "sense": "know-learn",
           "word": 9
         },
-        "gloss": "he is knowing",
+        "gloss": "He knows",
         "language": "arc",
         "lemma": "יְדַע",
         "morph": "AVqrmsa",
@@ -95,7 +140,7 @@
           "existing": "mh",
           "word": 1
         },
-        "gloss": "what?",
+        "gloss": "what",
         "language": "arc",
         "lemma": "מָה",
         "morph": "APfxbs",
@@ -112,7 +157,7 @@
           "sense": "darkness",
           "word": 5
         },
-        "gloss": "is in darkness the",
+        "gloss": "is in the darkness",
         "language": "arc",
         "lemma": "חֲשׁוֹךְ",
         "morph": "AR/Ncmsd/Td",
@@ -129,11 +174,11 @@
           "sense": "arc-light",
           "word": 6
         },
-        "gloss": "and light the",
+        "gloss": "and light",
         "language": "arc",
         "lemma": "נְהִיר",
         "morph": "AC/Ncmsd/Td",
-        "root": "נהר",
+        "root": "נהיר",
         "segments": "וּ/נְהוֹרָ/א"
       },
       "position": 7,
@@ -150,7 +195,7 @@
         "language": "arc",
         "lemma": "עִם",
         "morph": "AR/Sp3ms",
-        "root": "עממ",
+        "root": "עמ",
         "segments": "עִמֵּ/הּ"
       },
       "position": 8,
@@ -162,7 +207,7 @@
           "existing": "xrh",
           "word": 2
         },
-        "gloss": "is dwelling",
+        "gloss": "dwells",
         "language": "arc",
         "lemma": "שְׁרָא",
         "morph": "AVqsmsa",

@@ -1,6 +1,55 @@
 {
   "book": 35,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "As he spoke",
+        "position": 0
+      },
+      {
+        "gloss": "with me",
+        "position": 1
+      },
+      {
+        "gloss": "I fell into a deep sleep",
+        "position": 2
+      },
+      {
+        "gloss": "with",
+        "position": 3
+      },
+      {
+        "gloss": "my face",
+        "position": 4
+      },
+      {
+        "gloss": "to the ground",
+        "position": 5
+      },
+      {
+        "gloss": "He touched",
+        "position": 6
+      },
+      {
+        "gloss": "me",
+        "position": 7
+      },
+      {
+        "gloss": "and set me",
+        "position": 8
+      },
+      {
+        "gloss": "on",
+        "position": 9
+      },
+      {
+        "gloss": "my feet",
+        "position": 10
+      }
+    ],
+    "translation": "[As he spoke|0] [with me|1], [I fell into a deep sleep|2] [with|3] [my face|4] [to the ground|5]. [He touched|6] [me|7] [and set me|8] [on|9] [my feet|10]."
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,7 +59,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "and when spoke he",
+        "gloss": "As he spoke",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HC/R/Vpc/Sp3ms",
@@ -42,7 +91,7 @@
           "existing": "rdm",
           "word": 0
         },
-        "gloss": "I was dazed",
+        "gloss": "I fell into a deep sleep",
         "language": "he",
         "lemma": "רָדַם",
         "morph": "HVNp1cs",
@@ -58,7 +107,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "with",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -74,7 +123,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "face my",
+        "gloss": "my face",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HNcbpc/Sp1cs",
@@ -90,7 +139,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "the ground towards",
+        "gloss": "to the ground",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HNcbsa/Sd",
@@ -107,7 +156,7 @@
           "sense": "divine-touch",
           "word": 0
         },
-        "gloss": "and he touched",
+        "gloss": "He touched",
         "language": "he",
         "lemma": "נָגַע",
         "morph": "HC/Vqw3ms",
@@ -140,7 +189,7 @@
           "sense": "make-stand",
           "word": 0
         },
-        "gloss": "and he made stand me",
+        "gloss": "and set me",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HC/Vhw3ms/Sp1cs",
@@ -170,12 +219,12 @@
       "analysis": {
         "entry": {
           "existing": "3md",
-          "sense": "make-stand",
-          "word": 0
+          "sense": "standing-place",
+          "word": 2
         },
-        "gloss": "standing place my",
+        "gloss": "my feet",
         "language": "he",
-        "lemma": "עָמַד",
+        "lemma": "עֹמֶד",
         "morph": "HNcmsc/Sp1cs",
         "root": "עמד",
         "segments": "עָמְדִ/י"

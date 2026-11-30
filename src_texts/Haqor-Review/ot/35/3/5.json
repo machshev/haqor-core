@@ -1,6 +1,95 @@
 {
   "book": 35,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The moment",
+        "position": 0
+      },
+      {
+        "gloss": "that",
+        "position": 1
+      },
+      {
+        "gloss": "you hear",
+        "position": 2
+      },
+      {
+        "gloss": "the sound of",
+        "position": 3
+      },
+      {
+        "gloss": "the horn",
+        "position": 4
+      },
+      {
+        "gloss": "flute",
+        "position": 5
+      },
+      {
+        "gloss": "lyre",
+        "position": 6
+      },
+      {
+        "gloss": "trigon",
+        "position": 7
+      },
+      {
+        "gloss": "harp",
+        "position": 8
+      },
+      {
+        "gloss": "pipes",
+        "position": 9
+      },
+      {
+        "gloss": "and all",
+        "position": 10
+      },
+      {
+        "gloss": "kinds of",
+        "position": 11
+      },
+      {
+        "gloss": "music",
+        "position": 12
+      },
+      {
+        "gloss": "you must fall down",
+        "position": 13
+      },
+      {
+        "gloss": "and worship",
+        "position": 14
+      },
+      {
+        "gloss": "the statue of",
+        "position": 15
+      },
+      {
+        "gloss": "gold",
+        "position": 16
+      },
+      {
+        "gloss": "that",
+        "position": 17
+      },
+      {
+        "gloss": "has set up",
+        "position": 18
+      },
+      {
+        "gloss": "Nebuchadnezzar",
+        "position": 19
+      },
+      {
+        "gloss": "King",
+        "position": 20
+      }
+    ],
+    "translation": "[The moment|0] [that|1] [you hear|2] [the sound of|3] [the horn|4], [flute|5], [lyre|6], [trigon|7], [harp|8], [pipes|9], [and all|10] [kinds of|11] [music|12], [you must fall down|13] [and worship|14] [the statue of|15] [gold|16] [that|17] [King|20] [Nebuchadnezzar|19] [has set up|18]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "3dn",
           "word": 6
         },
-        "gloss": "at time the",
+        "gloss": "The moment",
         "language": "arc",
         "lemma": "עִדָּן",
         "morph": "AR/Ncmsd/Td",
@@ -26,11 +115,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 1,
@@ -43,7 +132,7 @@
           "sense": "hear",
           "word": 8
         },
-        "gloss": "you will hear",
+        "gloss": "you hear",
         "language": "arc",
         "lemma": "שְׁמַע",
         "morph": "AVqi2mp",
@@ -64,7 +153,7 @@
         "language": "arc",
         "lemma": "קָל",
         "morph": "ANcmsc",
-        "root": "קול",
+        "root": "קל",
         "segments": "קָל"
       },
       "position": 3,
@@ -77,7 +166,7 @@
           "sense": "musical-horn",
           "word": 2
         },
-        "gloss": "horn the",
+        "gloss": "the horn",
         "language": "arc",
         "lemma": "קֶרֶן",
         "morph": "ANcfsd/Td",
@@ -95,7 +184,7 @@
           },
           "word": 3
         },
-        "gloss": "flute the",
+        "gloss": "flute",
         "language": "arc",
         "lemma": "מַשְׁרוֹקִי",
         "morph": "ANcfsd/Td",
@@ -113,7 +202,7 @@
           },
           "word": 0
         },
-        "gloss": "zither",
+        "gloss": "lyre",
         "language": "arc",
         "lemma": "קַתָרֹס",
         "morph": "ANcmsa",
@@ -169,7 +258,7 @@
           },
           "word": 0
         },
-        "gloss": "pipe",
+        "gloss": "pipes",
         "language": "arc",
         "lemma": "סוּמְפּוֹנְיָה",
         "morph": "ANcfsa",
@@ -190,7 +279,7 @@
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AC/Ncmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "וְ/כֹל"
       },
       "position": 10,
@@ -238,7 +327,7 @@
           "sense": "aram-fall-prostrate",
           "word": 6
         },
-        "gloss": "you will fall down",
+        "gloss": "you must fall down",
         "language": "arc",
         "lemma": "נְפַל",
         "morph": "AVqi2mp",
@@ -255,7 +344,7 @@
           "sense": "arc-worship-god",
           "word": 1
         },
-        "gloss": "so you may pay homage",
+        "gloss": "and worship",
         "language": "arc",
         "lemma": "סְגִד",
         "morph": "AC/Vqi2mp",
@@ -271,7 +360,7 @@
           "existing": "9lm",
           "word": 1
         },
-        "gloss": "to the image of",
+        "gloss": "the statue of",
         "language": "arc",
         "lemma": "צְלֵם",
         "morph": "AR/Ncmsc",
@@ -291,7 +380,7 @@
         "language": "arc",
         "lemma": "דְּהַב",
         "morph": "ANcmsd/Td",
-        "root": "זהב",
+        "root": "דהב",
         "segments": "דַּהֲבָ/א"
       },
       "position": 16,
@@ -303,11 +392,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 17,
@@ -319,7 +408,7 @@
           "existing": "qwm",
           "word": 10
         },
-        "gloss": "he has set up",
+        "gloss": "has set up",
         "language": "arc",
         "lemma": "קוּם",
         "morph": "AVhp3ms",
@@ -352,7 +441,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "King",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",

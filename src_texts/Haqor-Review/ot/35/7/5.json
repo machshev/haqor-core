@@ -1,6 +1,95 @@
 {
   "book": 35,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And look",
+        "position": 0
+      },
+      {
+        "gloss": "beast",
+        "position": 1
+      },
+      {
+        "gloss": "Another",
+        "position": 2
+      },
+      {
+        "gloss": "a second",
+        "position": 3
+      },
+      {
+        "gloss": "looked",
+        "position": 4
+      },
+      {
+        "gloss": "like a bear",
+        "position": 5
+      },
+      {
+        "gloss": "on side",
+        "position": 6
+      },
+      {
+        "gloss": "one",
+        "position": 7
+      },
+      {
+        "gloss": "It was raised up",
+        "position": 8
+      },
+      {
+        "gloss": "and three",
+        "position": 9
+      },
+      {
+        "gloss": "ribs",
+        "position": 10
+      },
+      {
+        "gloss": "were in its mouth",
+        "position": 11
+      },
+      {
+        "gloss": "between",
+        "position": 12
+      },
+      {
+        "gloss": "its teeth",
+        "position": 13
+      },
+      {
+        "gloss": "This is what",
+        "position": 14
+      },
+      {
+        "gloss": "was said",
+        "position": 15
+      },
+      {
+        "gloss": "to it",
+        "position": 16
+      },
+      {
+        "gloss": "Get up",
+        "position": 17
+      },
+      {
+        "gloss": "Devour",
+        "position": 18
+      },
+      {
+        "gloss": "flesh",
+        "position": 19
+      },
+      {
+        "gloss": "much",
+        "position": 20
+      }
+    ],
+    "translation": "[And look|0]! [Another|2] [beast|1], [a second|3], [looked|4] [like a bear|5]. [It was raised up|8] [on|6] [one|7] [side|6], [and three|9] [ribs|10] [were in its mouth|11] [between|12] [its teeth|13]. [This is what|14] [was said|15] [to it|16]: ‘[Get up|17]! [Devour|18] [much|20] [flesh|19]!’"
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -12,7 +101,7 @@
           },
           "word": 0
         },
-        "gloss": "and lo!",
+        "gloss": "And look",
         "language": "arc",
         "lemma": "אֲרוּ",
         "morph": "AC/Tm",
@@ -29,11 +118,11 @@
           "existing": "7yh",
           "word": 11
         },
-        "gloss": "a beast",
+        "gloss": "beast",
         "language": "arc",
         "lemma": "חֵיוָא",
         "morph": "ANcfsa",
-        "root": "חיה",
+        "root": "חיוא",
         "segments": "חֵיוָה"
       },
       "position": 1,
@@ -46,7 +135,7 @@
           "sense": "arc-ochoran-other",
           "word": 7
         },
-        "gloss": "another",
+        "gloss": "Another",
         "language": "arc",
         "lemma": "אָחֳרָן",
         "morph": "AAafsa",
@@ -67,7 +156,7 @@
         "language": "arc",
         "lemma": "תִּנְיָן",
         "morph": "AAofsa",
-        "root": "שנה",
+        "root": "תנא",
         "segments": "תִנְיָנָה"
       },
       "position": 3,
@@ -80,7 +169,7 @@
           "sense": "be-like-2",
           "word": 3
         },
-        "gloss": "was like",
+        "gloss": "looked",
         "language": "arc",
         "lemma": "דְּמָה",
         "morph": "AVqrfsa",
@@ -97,11 +186,11 @@
           "sense": "bear-2",
           "word": 4
         },
-        "gloss": "← a bear",
+        "gloss": "like a bear",
         "language": "arc",
         "lemma": "דֹּב",
         "morph": "AR/Ncmsa",
-        "root": "דבב",
+        "root": "דב",
         "segments": "לְ/דֹב"
       },
       "position": 5,
@@ -115,7 +204,7 @@
           },
           "word": 0
         },
-        "gloss": "and to a side",
+        "gloss": "on side",
         "language": "arc",
         "lemma": "שְׂטַר",
         "morph": "AC/R/Ncmsa",
@@ -137,7 +226,7 @@
         "language": "arc",
         "lemma": "חַד",
         "morph": "AAcmsa",
-        "root": "אחד",
+        "root": "חד",
         "segments": "חַד"
       },
       "position": 7,
@@ -149,7 +238,7 @@
           "existing": "qwm",
           "word": 10
         },
-        "gloss": "it was raised",
+        "gloss": "It was raised up",
         "language": "arc",
         "lemma": "קוּם",
         "morph": "AVHp3fs",
@@ -170,7 +259,7 @@
         "language": "arc",
         "lemma": "תְּלָת",
         "morph": "AC/Acbsa",
-        "root": "שלש",
+        "root": "תלת",
         "segments": "וּ/תְלָת"
       },
       "position": 9,
@@ -187,7 +276,7 @@
         "language": "arc",
         "lemma": "עֲלַע",
         "morph": "ANcfpa",
-        "root": "צלע",
+        "root": "עלע",
         "segments": "עִלְעִין"
       },
       "position": 10,
@@ -200,11 +289,11 @@
           "sense": "mouth",
           "word": 3
         },
-        "gloss": "were in mouth its",
+        "gloss": "were in its mouth",
         "language": "arc",
         "lemma": "פֻּם",
         "morph": "AR/Ncmsc/Sp3fs",
-        "root": "פה",
+        "root": "פמ",
         "segments": "בְּ/פֻמַּ/הּ"
       },
       "position": 11,
@@ -233,7 +322,7 @@
           "existing": "xnn",
           "word": 5
         },
-        "gloss": "tooth its",
+        "gloss": "its teeth",
         "language": "arc",
         "lemma": "שֵׁן",
         "morph": "ANcfsc/Sp3fs",
@@ -250,7 +339,7 @@
           "sense": "thus-introducing-speech-or",
           "word": 8
         },
-        "gloss": "and as follows",
+        "gloss": "This is what",
         "language": "arc",
         "lemma": "כֵּן",
         "morph": "AC/D",
@@ -266,7 +355,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "they were saying",
+        "gloss": "was said",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AVqrmpa",
@@ -298,7 +387,7 @@
           "existing": "qwm",
           "word": 10
         },
-        "gloss": "arise",
+        "gloss": "Get up",
         "language": "arc",
         "lemma": "קוּם",
         "morph": "AVqv2fs",
@@ -315,7 +404,7 @@
           "sense": "devour-of-beasts-of",
           "word": 8
         },
-        "gloss": "devour!",
+        "gloss": "Devour",
         "language": "arc",
         "lemma": "אֲכַל",
         "morph": "AVqv2fs",
@@ -336,7 +425,7 @@
         "language": "arc",
         "lemma": "בְּשַׂר",
         "morph": "ANcmsa",
-        "root": "בשׂר",
+        "root": "בשר",
         "segments": "בְּשַׂר"
       },
       "position": 19,
@@ -352,7 +441,7 @@
         "language": "arc",
         "lemma": "שַׂגִּיא",
         "morph": "AAamsa",
-        "root": "שׂגה",
+        "root": "שׂגיא",
         "segments": "שַׂגִּיא"
       },
       "position": 20,

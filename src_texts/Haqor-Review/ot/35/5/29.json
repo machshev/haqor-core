@@ -1,6 +1,83 @@
 {
   "book": 35,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "gave the order",
+        "position": 1
+      },
+      {
+        "gloss": "Belshazzar",
+        "position": 2
+      },
+      {
+        "gloss": "and they clothed",
+        "position": 3
+      },
+      {
+        "gloss": "Daniel",
+        "position": 4
+      },
+      {
+        "gloss": "in purple",
+        "position": 5
+      },
+      {
+        "gloss": "put a chain",
+        "position": 6
+      },
+      {
+        "gloss": "of",
+        "position": 7
+      },
+      {
+        "gloss": "gold",
+        "position": 8
+      },
+      {
+        "gloss": "around",
+        "position": 9
+      },
+      {
+        "gloss": "his neck",
+        "position": 10
+      },
+      {
+        "gloss": "and proclaimed",
+        "position": 11
+      },
+      {
+        "gloss": "concerning him",
+        "position": 12
+      },
+      {
+        "gloss": "that",
+        "position": 13
+      },
+      {
+        "gloss": "he was to be",
+        "position": 14
+      },
+      {
+        "gloss": "ruler",
+        "position": 15
+      },
+      {
+        "gloss": "third",
+        "position": 16
+      },
+      {
+        "gloss": "in the kingdom",
+        "position": 17
+      }
+    ],
+    "translation": "[Then|0] [Belshazzar|2] [gave the order|1], [and they clothed|3] [Daniel|4] [in purple|5], [put a chain|6] [of|7] [gold|8] [around|9] [his neck|10] [and proclaimed|11] [concerning him|12] [that|13] [he was to be|14] [third|16] [ruler|15] [in the kingdom|17]."
+  },
   "source": "ot",
   "verse": 29,
   "words": [
@@ -10,11 +87,11 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AR/D",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "בֵּ/אדַיִן"
       },
       "position": 0,
@@ -26,7 +103,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "he said",
+        "gloss": "gave the order",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AVqp3ms",
@@ -75,7 +152,7 @@
           "existing": "ddaani2eel",
           "word": 0
         },
-        "gloss": "← Daniel",
+        "gloss": "Daniel",
         "language": "arc",
         "lemma": "דָּנִאֵל",
         "morph": "ATo/Np",
@@ -93,7 +170,7 @@
           },
           "word": 2
         },
-        "gloss": "purple",
+        "gloss": "in purple",
         "language": "arc",
         "lemma": "אַרְגְּוָן",
         "morph": "ANcmsd/Td",
@@ -111,7 +188,7 @@
           },
           "word": 0
         },
-        "gloss": "and necklace the",
+        "gloss": "put a chain",
         "language": "arc",
         "lemma": "הַמְנִיכָא",
         "morph": "AC/Ncmsd/Td",
@@ -132,7 +209,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִי"
       },
       "position": 7,
@@ -149,7 +226,7 @@
         "language": "arc",
         "lemma": "דְּהַב",
         "morph": "ANcmsd/Td",
-        "root": "זהב",
+        "root": "דהב",
         "segments": "דַהֲבָ/א"
       },
       "position": 8,
@@ -161,11 +238,11 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "was on",
+        "gloss": "around",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 9,
@@ -178,11 +255,11 @@
           "sense": "tsawwar-arc-neck",
           "word": 11
         },
-        "gloss": "neck his",
+        "gloss": "his neck",
         "language": "arc",
         "lemma": "צַוַּאר",
         "morph": "ANcmsc/Sp3ms",
-        "root": "צור",
+        "root": "צואר",
         "segments": "צַוְּארֵ/הּ"
       },
       "position": 10,
@@ -196,7 +273,7 @@
           },
           "word": 1
         },
-        "gloss": "and they made proclamation",
+        "gloss": "and proclaimed",
         "language": "arc",
         "lemma": "כְּרַז",
         "morph": "AC/Vhp3mp",
@@ -217,7 +294,7 @@
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR/Sp3ms",
-        "root": "עלה",
+        "root": "על",
         "segments": "עֲלוֹ/הִי"
       },
       "position": 12,
@@ -233,7 +310,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 13,
@@ -245,11 +322,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "he will be",
+        "gloss": "he was to be",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqi3ms",
-        "root": "היה",
+        "root": "הוא",
         "segments": "לֶהֱוֵא"
       },
       "position": 14,
@@ -261,7 +338,7 @@
           "existing": "xl6",
           "word": 2
         },
-        "gloss": "having mastery",
+        "gloss": "ruler",
         "language": "arc",
         "lemma": "שַׁלִּיט",
         "morph": "AAamsa",
@@ -278,11 +355,11 @@
           "sense": "third-ruler-in-the",
           "word": 12
         },
-        "gloss": "third the",
+        "gloss": "third",
         "language": "arc",
         "lemma": "תַּלְתִּי",
         "morph": "AAobsa",
-        "root": "שלש",
+        "root": "תלת",
         "segments": "תַּלְתָּא"
       },
       "position": 16,
@@ -294,7 +371,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "in kingdom the",
+        "gloss": "in the kingdom",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "AR/Ncfsd/Td",

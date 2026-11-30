@@ -1,6 +1,59 @@
 {
   "book": 35,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "I have heard",
+        "position": 0
+      },
+      {
+        "gloss": "about you",
+        "position": 1
+      },
+      {
+        "gloss": "that",
+        "position": 2
+      },
+      {
+        "gloss": "the spirit of",
+        "position": 3
+      },
+      {
+        "gloss": "the gods",
+        "position": 4
+      },
+      {
+        "gloss": "is in you",
+        "position": 5
+      },
+      {
+        "gloss": "and that insight",
+        "position": 6
+      },
+      {
+        "gloss": "understanding",
+        "position": 7
+      },
+      {
+        "gloss": "and wisdom",
+        "position": 8
+      },
+      {
+        "gloss": "exceptional",
+        "position": 9
+      },
+      {
+        "gloss": "are found",
+        "position": 10
+      },
+      {
+        "gloss": "in you",
+        "position": 11
+      }
+    ],
+    "translation": "[I have heard|0] [about you|1] [that|2] [the spirit of|3] [the gods|4] [is in you|5], [and that insight|6], [understanding|7] [and|8] [exceptional|9] [wisdom|8] [are found|10] [in you|11]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -11,7 +64,7 @@
           "sense": "hear",
           "word": 8
         },
-        "gloss": "and I have heard",
+        "gloss": "I have heard",
         "language": "arc",
         "lemma": "שְׁמַע",
         "morph": "AC/Vqp1cs",
@@ -27,11 +80,11 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "concerning you",
+        "gloss": "about you",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR/Sp2ms",
-        "root": "עלה",
+        "root": "על",
         "segments": "עֲלָ/ךְ"
       },
       "position": 1,
@@ -47,7 +100,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 2,
@@ -60,7 +113,7 @@
           "sense": "spirit-of-god-gods",
           "word": 2
         },
-        "gloss": "a spirit of",
+        "gloss": "the spirit of",
         "language": "arc",
         "lemma": "רוּחַ",
         "morph": "ANcfsc",
@@ -76,7 +129,7 @@
           "existing": "2lh",
           "word": 12
         },
-        "gloss": "gods",
+        "gloss": "the gods",
         "language": "arc",
         "lemma": "אֱלָהּ",
         "morph": "ANcmpa",
@@ -109,11 +162,11 @@
           "sense": "illumination-insight",
           "word": 7
         },
-        "gloss": "and illumination",
+        "gloss": "and that insight",
         "language": "arc",
         "lemma": "נַהִירוּ",
         "morph": "AC/Ncfsa",
-        "root": "נהר",
+        "root": "נהירו",
         "segments": "וְ/נַהִירוּ"
       },
       "position": 6,
@@ -126,7 +179,7 @@
           "sense": "understanding",
           "word": 3
         },
-        "gloss": "and insight",
+        "gloss": "understanding",
         "language": "arc",
         "lemma": "שָׂכְלְתָנוּ",
         "morph": "AC/Ncfsa",
@@ -147,7 +200,7 @@
         "language": "arc",
         "lemma": "חׇכְמָה",
         "morph": "AC/Ncfsa",
-        "root": "חכמ",
+        "root": "חכמה",
         "segments": "וְ/חָכְמָה"
       },
       "position": 8,
@@ -160,11 +213,11 @@
           "sense": "excellent",
           "word": 9
         },
-        "gloss": "extraordinary",
+        "gloss": "exceptional",
         "language": "arc",
         "lemma": "יַתִּיר",
         "morph": "AAafsa",
-        "root": "יתר",
+        "root": "יתיר",
         "segments": "יַתִּירָה"
       },
       "position": 9,
@@ -176,7 +229,7 @@
           "existing": "xk7",
           "word": 2
         },
-        "gloss": "it was found",
+        "gloss": "are found",
         "language": "arc",
         "lemma": "שְׁכַח",
         "morph": "AVup3fs",

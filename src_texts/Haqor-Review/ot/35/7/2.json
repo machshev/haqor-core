@@ -1,6 +1,71 @@
 {
   "book": 35,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "spoke",
+        "position": 0
+      },
+      {
+        "gloss": "Daniel",
+        "position": 1
+      },
+      {
+        "gloss": "and said",
+        "position": 2
+      },
+      {
+        "gloss": "watching",
+        "position": 3
+      },
+      {
+        "gloss": "I was",
+        "position": 4
+      },
+      {
+        "gloss": "in my vision",
+        "position": 5
+      },
+      {
+        "gloss": "during",
+        "position": 6
+      },
+      {
+        "gloss": "the night",
+        "position": 7
+      },
+      {
+        "gloss": "and there were",
+        "position": 8
+      },
+      {
+        "gloss": "the four",
+        "position": 9
+      },
+      {
+        "gloss": "winds of",
+        "position": 10
+      },
+      {
+        "gloss": "heaven",
+        "position": 11
+      },
+      {
+        "gloss": "churning up",
+        "position": 12
+      },
+      {
+        "gloss": "sea",
+        "position": 13
+      },
+      {
+        "gloss": "the great",
+        "position": 14
+      }
+    ],
+    "translation": "[Daniel|1] [spoke|0] [and said|2], “[I was|4] [watching|3] [in my vision|5] [during|6] [the night|7], [and there were|8] [the four|9] [winds of|10] [heaven|11] [churning up|12] [the great|14] [sea|13]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "3nh",
           "word": 8
         },
-        "gloss": "was replying",
+        "gloss": "spoke",
         "language": "arc",
         "lemma": "עֲנָה",
         "morph": "AVqrmsa",
@@ -42,7 +107,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "and was saying",
+        "gloss": "and said",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AC/Vqrmsa",
@@ -59,7 +124,7 @@
           "sense": "aramaic-see-vision",
           "word": 1
         },
-        "gloss": "seeing",
+        "gloss": "watching",
         "language": "arc",
         "lemma": "חֲזָה",
         "morph": "AVqrmsa",
@@ -79,7 +144,7 @@
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqp1cs",
-        "root": "היה",
+        "root": "הוא",
         "segments": "הֲוֵית"
       },
       "position": 4,
@@ -92,11 +157,11 @@
           "sense": "aramaic-vision",
           "word": 5
         },
-        "gloss": "in vision my",
+        "gloss": "in my vision",
         "language": "arc",
         "lemma": "חֵזוּ",
         "morph": "AR/Ncmsc/Sp1cs",
-        "root": "חזה",
+        "root": "חזו",
         "segments": "בְּ/חֶזְוִ/י"
       },
       "position": 5,
@@ -108,11 +173,11 @@
           "existing": "3mm",
           "word": 5
         },
-        "gloss": "with",
+        "gloss": "during",
         "language": "arc",
         "lemma": "עִם",
         "morph": "AR",
-        "root": "עממ",
+        "root": "עמ",
         "segments": "עִם"
       },
       "position": 6,
@@ -125,11 +190,11 @@
           "sense": "night",
           "word": 1
         },
-        "gloss": "night the",
+        "gloss": "the night",
         "language": "arc",
         "lemma": "לֵילְיָא",
         "morph": "ANcmsd/Td",
-        "root": "ליל",
+        "root": "לילא",
         "segments": "לֵילְיָ/א"
       },
       "position": 7,
@@ -143,7 +208,7 @@
           },
           "word": 0
         },
-        "gloss": "and lo!",
+        "gloss": "and there were",
         "language": "arc",
         "lemma": "אֲרוּ",
         "morph": "AC/Tm",
@@ -178,7 +243,7 @@
           "sense": "wind-2",
           "word": 2
         },
-        "gloss": "the winds of",
+        "gloss": "winds of",
         "language": "arc",
         "lemma": "רוּחַ",
         "morph": "ANcfpc",
@@ -195,11 +260,11 @@
           "sense": "arc-sky",
           "word": 1
         },
-        "gloss": "heavens the",
+        "gloss": "heaven",
         "language": "arc",
         "lemma": "שְׁמַיִן",
         "morph": "ANcmpd/Td",
-        "root": "שמה",
+        "root": "שמינ",
         "segments": "שְׁמַיָּ/א"
       },
       "position": 11,
@@ -213,7 +278,7 @@
           },
           "word": 3
         },
-        "gloss": "were stirring up",
+        "gloss": "churning up",
         "language": "arc",
         "lemma": "גִּיחַ",
         "morph": "AVarfpa",
@@ -230,11 +295,11 @@
           "sense": "arc-sea",
           "word": 1
         },
-        "gloss": "← sea the",
+        "gloss": "sea",
         "language": "arc",
         "lemma": "יַם",
         "morph": "ATo/Ncmsd/Td",
-        "root": "יממ",
+        "root": "ימ",
         "segments": "לְ/יַמָּ/א"
       },
       "position": 13,
@@ -246,7 +311,7 @@
           "existing": "rbb",
           "word": 9
         },
-        "gloss": "great",
+        "gloss": "the great",
         "language": "arc",
         "lemma": "רַב",
         "morph": "AAamsd/Td",

@@ -1,6 +1,31 @@
 {
   "book": 35,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "All this",
+        "position": 0
+      },
+      {
+        "gloss": "came",
+        "position": 1
+      },
+      {
+        "gloss": "upon",
+        "position": 2
+      },
+      {
+        "gloss": "Nebuchadnezzar",
+        "position": 3
+      },
+      {
+        "gloss": "King",
+        "position": 4
+      }
+    ],
+    "translation": "[All this|0] [came|1] [upon|2] [King|4] [Nebuchadnezzar|3]."
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -10,11 +35,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "everything",
+        "gloss": "All this",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "ANcmsd/Td",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כֹּלָּ/א"
       },
       "position": 0,
@@ -27,11 +52,11 @@
           "sense": "arc-come-upon",
           "word": 1
         },
-        "gloss": "it came",
+        "gloss": "came",
         "language": "arc",
         "lemma": "מְטָא",
         "morph": "AVqp3ms",
-        "root": "מצא",
+        "root": "מטא",
         "segments": "מְּטָא"
       },
       "position": 1,
@@ -43,11 +68,11 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "on",
+        "gloss": "upon",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 2,
@@ -76,7 +101,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "King",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",

@@ -1,6 +1,95 @@
 {
   "book": 35,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "My God",
+        "position": 0
+      },
+      {
+        "gloss": "sent",
+        "position": 1
+      },
+      {
+        "gloss": "his angel",
+        "position": 2
+      },
+      {
+        "gloss": "and shut",
+        "position": 3
+      },
+      {
+        "gloss": "the mouths of",
+        "position": 4
+      },
+      {
+        "gloss": "the lions",
+        "position": 5
+      },
+      {
+        "gloss": "not",
+        "position": 6
+      },
+      {
+        "gloss": "They have harmed me",
+        "position": 7
+      },
+      {
+        "gloss": "for the very",
+        "position": 8
+      },
+      {
+        "gloss": "reason",
+        "position": 9
+      },
+      {
+        "gloss": "that",
+        "position": 10
+      },
+      {
+        "gloss": "before him",
+        "position": 11
+      },
+      {
+        "gloss": "innocence",
+        "position": 12
+      },
+      {
+        "gloss": "was found",
+        "position": 13
+      },
+      {
+        "gloss": "in me",
+        "position": 14
+      },
+      {
+        "gloss": "And before",
+        "position": 15
+      },
+      {
+        "gloss": "you too",
+        "position": 16
+      },
+      {
+        "gloss": "O king",
+        "position": 17
+      },
+      {
+        "gloss": "harm",
+        "position": 18
+      },
+      {
+        "gloss": "no",
+        "position": 19
+      },
+      {
+        "gloss": "I have done",
+        "position": 20
+      }
+    ],
+    "translation": "[My God|0] [sent|1] [his angel|2] [and shut|3] [the mouths of|4] [the lions|5]. [They have|7] [not|6] [harmed me|7], [for the very|8] [reason|9] [that|10] [innocence|12] [was found|13] [in me|14] [before him|11]. [And before|15] [you too|16], [O king|17], [I have done|20] [no|19] [harm|18].”"
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "2lh",
           "word": 12
         },
-        "gloss": "God my",
+        "gloss": "My God",
         "language": "arc",
         "lemma": "אֱלָהּ",
         "morph": "ANcmsc/Sp1cs",
@@ -27,7 +116,7 @@
           "sense": "of-god-send-his",
           "word": 2
         },
-        "gloss": "he sent",
+        "gloss": "sent",
         "language": "arc",
         "lemma": "שְׁלַח",
         "morph": "AVqp3ms",
@@ -44,11 +133,11 @@
           "sense": "god-s-messenger-sent",
           "word": 3
         },
-        "gloss": "angel his",
+        "gloss": "his angel",
         "language": "arc",
         "lemma": "מַלְאַךְ",
         "morph": "ANcmsc/Sp3ms",
-        "root": "לאכ",
+        "root": "מלאכ",
         "segments": "מַלְאֲכֵ/הּ"
       },
       "position": 2,
@@ -61,7 +150,7 @@
           "sense": "shut",
           "word": 1
         },
-        "gloss": "and he closed",
+        "gloss": "and shut",
         "language": "arc",
         "lemma": "סְגַר",
         "morph": "AC/Vqp3ms",
@@ -78,11 +167,11 @@
           "sense": "mouth",
           "word": 3
         },
-        "gloss": "the mouth of",
+        "gloss": "the mouths of",
         "language": "arc",
         "lemma": "פֻּם",
         "morph": "ANcmsc",
-        "root": "פה",
+        "root": "פמ",
         "segments": "פֻּם"
       },
       "position": 4,
@@ -95,7 +184,7 @@
           "sense": "lion-2",
           "word": 1
         },
-        "gloss": "lions the",
+        "gloss": "the lions",
         "language": "arc",
         "lemma": "אַרְיֵה",
         "morph": "ANcmpd/Td",
@@ -111,7 +200,7 @@
           "existing": "l2",
           "word": 3
         },
-        "gloss": "and not",
+        "gloss": "not",
         "language": "arc",
         "lemma": "לָא",
         "morph": "AC/Tn",
@@ -128,7 +217,7 @@
           "sense": "inflict-harm",
           "word": 11
         },
-        "gloss": "they harmed me",
+        "gloss": "They have harmed me",
         "language": "arc",
         "lemma": "חֲבַל",
         "morph": "AVpp3mp/Sp1cs",
@@ -144,11 +233,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "as to",
+        "gloss": "for the very",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AC/C",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּ/ל"
       },
       "position": 8,
@@ -160,7 +249,7 @@
           "existing": "qbl",
           "word": 2
         },
-        "gloss": "because",
+        "gloss": "reason",
         "language": "arc",
         "lemma": "קֳבֵל",
         "morph": "AC",
@@ -180,7 +269,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 10,
@@ -226,7 +315,7 @@
           "existing": "xk7",
           "word": 2
         },
-        "gloss": "it was found",
+        "gloss": "was found",
         "language": "arc",
         "lemma": "שְׁכַח",
         "morph": "AVup3fs",
@@ -242,7 +331,7 @@
           "existing": "l",
           "word": 2
         },
-        "gloss": "to me",
+        "gloss": "in me",
         "language": "arc",
         "lemma": "לְ",
         "morph": "AR/Sp1cs",
@@ -259,7 +348,7 @@
           "sense": "also-2",
           "word": 1
         },
-        "gloss": "and also",
+        "gloss": "And before",
         "language": "arc",
         "lemma": "אַף",
         "morph": "AC/Ta",
@@ -275,7 +364,7 @@
           "existing": "qdm",
           "word": 2
         },
-        "gloss": "before you",
+        "gloss": "you too",
         "language": "arc",
         "lemma": "קֳדָם",
         "morph": "AR/Sp2ms",
@@ -291,7 +380,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king O",
+        "gloss": "O king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -309,7 +398,7 @@
           },
           "word": 21
         },
-        "gloss": "a hurtful act",
+        "gloss": "harm",
         "language": "arc",
         "lemma": "חֲבוּלָא",
         "morph": "ANcfsa",
@@ -325,7 +414,7 @@
           "existing": "l2",
           "word": 3
         },
-        "gloss": "not",
+        "gloss": "no",
         "language": "arc",
         "lemma": "לָא",
         "morph": "ATn",

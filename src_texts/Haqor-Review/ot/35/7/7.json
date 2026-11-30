@@ -1,6 +1,143 @@
 {
   "book": 35,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "After",
+        "position": 0
+      },
+      {
+        "gloss": "this",
+        "position": 1
+      },
+      {
+        "gloss": "watching",
+        "position": 2
+      },
+      {
+        "gloss": "I was",
+        "position": 3
+      },
+      {
+        "gloss": "in the visions of",
+        "position": 4
+      },
+      {
+        "gloss": "the night",
+        "position": 5
+      },
+      {
+        "gloss": "and there was",
+        "position": 6
+      },
+      {
+        "gloss": "beast",
+        "position": 7
+      },
+      {
+        "gloss": "a fourth",
+        "position": 8
+      },
+      {
+        "gloss": "terrifying",
+        "position": 9
+      },
+      {
+        "gloss": "dreadful",
+        "position": 10
+      },
+      {
+        "gloss": "and strong",
+        "position": 11
+      },
+      {
+        "gloss": "exceptionally",
+        "position": 12
+      },
+      {
+        "gloss": "teeth",
+        "position": 13
+      },
+      {
+        "gloss": "of",
+        "position": 14
+      },
+      {
+        "gloss": "iron",
+        "position": 15
+      },
+      {
+        "gloss": "It had",
+        "position": 16
+      },
+      {
+        "gloss": "huge",
+        "position": 17
+      },
+      {
+        "gloss": "It devoured",
+        "position": 18
+      },
+      {
+        "gloss": "and crushed",
+        "position": 19
+      },
+      {
+        "gloss": "then what remained",
+        "position": 20
+      },
+      {
+        "gloss": "with its feet",
+        "position": 21
+      },
+      {
+        "gloss": "trampled",
+        "position": 22
+      },
+      {
+        "gloss": "It was",
+        "position": 23
+      },
+      {
+        "gloss": "different",
+        "position": 24
+      },
+      {
+        "gloss": "from",
+        "position": 25
+      },
+      {
+        "gloss": "all",
+        "position": 26
+      },
+      {
+        "gloss": "the beasts",
+        "position": 27
+      },
+      {
+        "gloss": "that",
+        "position": 28
+      },
+      {
+        "gloss": "came before it",
+        "position": 29
+      },
+      {
+        "gloss": "horns",
+        "position": 30
+      },
+      {
+        "gloss": "ten",
+        "position": 31
+      },
+      {
+        "gloss": "and it had",
+        "position": 32
+      }
+    ],
+    "translation": "[After|0] [this|1] [I was|3] [watching|2] [in the visions of|4] [the night|5], [and there was|6] [a fourth|8] [beast|7], [terrifying|9], [dreadful|10] [and|11] [exceptionally|12] [strong|11]. [It had|16] [huge|17] [teeth|13] [of|14] [iron|15]. [It devoured|18] [and crushed|19], [then|20] [trampled|22] [what remained|20] [with its feet|21]. [It was|23] [different|24] [from|25] [all|26] [the beasts|27] [that|28] [came before it|29], [and it had|32] [ten|31] [horns|30]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,11 +147,11 @@
           "existing": "2xr",
           "word": 6
         },
-        "gloss": "after",
+        "gloss": "After",
         "language": "arc",
         "lemma": "אֲתַר",
         "morph": "AR",
-        "root": "אשר",
+        "root": "אתר",
         "segments": "בָּאתַר"
       },
       "position": 0,
@@ -30,7 +167,7 @@
         "language": "arc",
         "lemma": "דְּנָה",
         "morph": "APdxms",
-        "root": "זה",
+        "root": "דנה",
         "segments": "דְּנָה"
       },
       "position": 1,
@@ -42,7 +179,7 @@
           "existing": "7zh",
           "word": 1
         },
-        "gloss": "seeing",
+        "gloss": "watching",
         "language": "arc",
         "lemma": "חֲזָה",
         "morph": "AVqrmsa",
@@ -62,7 +199,7 @@
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqp1cs",
-        "root": "היה",
+        "root": "הוא",
         "segments": "הֲוֵית"
       },
       "position": 3,
@@ -79,7 +216,7 @@
         "language": "arc",
         "lemma": "חֵזוּ",
         "morph": "AR/Ncmpc",
-        "root": "חזה",
+        "root": "חזו",
         "segments": "בְּ/חֶזְוֵי"
       },
       "position": 4,
@@ -92,11 +229,11 @@
           "sense": "night",
           "word": 1
         },
-        "gloss": "night the",
+        "gloss": "the night",
         "language": "arc",
         "lemma": "לֵילְיָא",
         "morph": "ANcmsd/Td",
-        "root": "ליל",
+        "root": "לילא",
         "segments": "לֵילְיָ/א"
       },
       "position": 5,
@@ -110,7 +247,7 @@
           },
           "word": 0
         },
-        "gloss": "and lo!",
+        "gloss": "and there was",
         "language": "arc",
         "lemma": "אֲרוּ",
         "morph": "AC/Tm",
@@ -125,14 +262,13 @@
       "analysis": {
         "entry": {
           "existing": "7yh",
-          "sense": "arc-beast-kingdom",
           "word": 11
         },
-        "gloss": "a beast",
+        "gloss": "beast",
         "language": "arc",
         "lemma": "חֵיוָא",
         "morph": "ANcfsa",
-        "root": "חיה",
+        "root": "חיוא",
         "segments": "חֵיוָה"
       },
       "position": 7,
@@ -145,7 +281,7 @@
           "sense": "aramaic-fourth",
           "word": 9
         },
-        "gloss": "fourth",
+        "gloss": "a fourth",
         "language": "arc",
         "lemma": "רְבִיעָי",
         "morph": "AAofsa",
@@ -163,7 +299,7 @@
           },
           "word": 0
         },
-        "gloss": "was fearful",
+        "gloss": "terrifying",
         "language": "arc",
         "lemma": "דְּחַל",
         "morph": "AVQsfsa",
@@ -181,7 +317,7 @@
           },
           "word": 3
         },
-        "gloss": "and terrible",
+        "gloss": "dreadful",
         "language": "arc",
         "lemma": "אֵימְתָן",
         "morph": "AC/Aafsa",
@@ -214,11 +350,11 @@
           "sense": "exceedingly",
           "word": 9
         },
-        "gloss": "exceedingly",
+        "gloss": "exceptionally",
         "language": "arc",
         "lemma": "יַתִּיר",
         "morph": "AAafsa",
-        "root": "יתר",
+        "root": "יתיר",
         "segments": "יַתִּירָא"
       },
       "position": 12,
@@ -231,7 +367,7 @@
           "sense": "tooth-2",
           "word": 5
         },
-        "gloss": "and teeth",
+        "gloss": "teeth",
         "language": "arc",
         "lemma": "שֵׁן",
         "morph": "AC/Ncfda",
@@ -251,7 +387,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 14,
@@ -268,7 +404,7 @@
         "language": "arc",
         "lemma": "פַּרְזֶל",
         "morph": "ANcmsa",
-        "root": "ברזל",
+        "root": "פרזל",
         "segments": "פַרְזֶל"
       },
       "position": 15,
@@ -280,7 +416,7 @@
           "existing": "l",
           "word": 2
         },
-        "gloss": "were to it",
+        "gloss": "It had",
         "language": "arc",
         "lemma": "לְ",
         "morph": "AR/Sp3fs",
@@ -296,7 +432,7 @@
           "existing": "rbb",
           "word": 9
         },
-        "gloss": "great",
+        "gloss": "huge",
         "language": "arc",
         "lemma": "רַב",
         "morph": "AAafpa",
@@ -313,7 +449,7 @@
           "sense": "devour-of-beasts-of",
           "word": 8
         },
-        "gloss": "it was devouring",
+        "gloss": "It devoured",
         "language": "arc",
         "lemma": "אֲכַל",
         "morph": "AVqrfsa",
@@ -331,7 +467,7 @@
           },
           "word": 3
         },
-        "gloss": "and it was shattering",
+        "gloss": "and crushed",
         "language": "arc",
         "lemma": "דְּקַק",
         "morph": "AC/Varfsa",
@@ -348,7 +484,7 @@
           "sense": "the-rest-remainder",
           "word": 3
         },
-        "gloss": "and rest the",
+        "gloss": "then what remained",
         "language": "arc",
         "lemma": "שְׁאָר",
         "morph": "AC/Ncmsd/Td",
@@ -365,7 +501,7 @@
           "sense": "arc-foot",
           "word": 3
         },
-        "gloss": "with foot its",
+        "gloss": "with its feet",
         "language": "arc",
         "lemma": "רְגַל",
         "morph": "AR/Ncfsc/Sp3fs",
@@ -382,7 +518,7 @@
           "sense": "trample",
           "word": 1
         },
-        "gloss": "it was trampling",
+        "gloss": "trampled",
         "language": "arc",
         "lemma": "רְפַס",
         "morph": "AVqrfsa",
@@ -398,7 +534,7 @@
           "existing": "hw2",
           "word": 4
         },
-        "gloss": "and it",
+        "gloss": "It was",
         "language": "arc",
         "lemma": "הוּא",
         "morph": "AC/Pp3fs",
@@ -415,11 +551,11 @@
           "sense": "change-alter-set-aside",
           "word": 8
         },
-        "gloss": "was different",
+        "gloss": "different",
         "language": "arc",
         "lemma": "שְׁנָא",
         "morph": "AVpsfsa",
-        "root": "שנה",
+        "root": "שנא",
         "segments": "מְשַׁנְּיָה"
       },
       "position": 24,
@@ -452,7 +588,7 @@
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "ANcmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּל"
       },
       "position": 26,
@@ -462,14 +598,13 @@
       "analysis": {
         "entry": {
           "existing": "7yh",
-          "sense": "arc-beast-kingdom",
           "word": 11
         },
-        "gloss": "beasts the",
+        "gloss": "the beasts",
         "language": "arc",
         "lemma": "חֵיוָא",
         "morph": "ANcfsd/Td",
-        "root": "חיה",
+        "root": "חיוא",
         "segments": "חֵיוָתָ/א"
       },
       "position": 27,
@@ -481,11 +616,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 28,
@@ -498,7 +633,7 @@
           "sense": "qodam-before",
           "word": 2
         },
-        "gloss": "was before it",
+        "gloss": "came before it",
         "language": "arc",
         "lemma": "קֳדָם",
         "morph": "ANcfsd/Td",
@@ -515,7 +650,7 @@
           "sense": "horn-representing-a-king",
           "word": 2
         },
-        "gloss": "and horns",
+        "gloss": "horns",
         "language": "arc",
         "lemma": "קֶרֶן",
         "morph": "AC/Ncfda",
@@ -548,7 +683,7 @@
           "existing": "l",
           "word": 2
         },
-        "gloss": "were to it",
+        "gloss": "and it had",
         "language": "arc",
         "lemma": "לְ",
         "morph": "AR/Sp3fs",

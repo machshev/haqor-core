@@ -1,6 +1,35 @@
 {
   "book": 35,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "That very",
+        "position": 0
+      },
+      {
+        "gloss": "night",
+        "position": 1
+      },
+      {
+        "gloss": "was killed",
+        "position": 2
+      },
+      {
+        "gloss": "Belshazzar",
+        "position": 3
+      },
+      {
+        "gloss": "the king",
+        "position": 4
+      },
+      {
+        "gloss": "Chaldean",
+        "position": 5
+      }
+    ],
+    "translation": "[That very|0] [night|1] [Belshazzar|3], [the|4] [Chaldean|5] [king|4], [was killed|2]."
+  },
   "source": "ot",
   "verse": 30,
   "words": [
@@ -11,7 +40,7 @@
           "sense": "in-at-place-time",
           "word": 2
         },
-        "gloss": "on it",
+        "gloss": "That very",
         "language": "arc",
         "lemma": "בְּ",
         "morph": "AR/Sp3ms",
@@ -28,11 +57,11 @@
           "sense": "night",
           "word": 1
         },
-        "gloss": "on night the",
+        "gloss": "night",
         "language": "arc",
         "lemma": "לֵילְיָא",
         "morph": "AR/Ncmsd/Td",
-        "root": "ליל",
+        "root": "לילא",
         "segments": "בְּ/לֵילְיָ/א"
       },
       "position": 1,
@@ -46,7 +75,7 @@
           },
           "word": 1
         },
-        "gloss": "he was killed",
+        "gloss": "was killed",
         "language": "arc",
         "lemma": "קְטַל",
         "morph": "AVQp3ms",
@@ -78,7 +107,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -94,7 +123,7 @@
           "existing": "kkaceddiy",
           "word": 0
         },
-        "gloss": "Chaldeans the",
+        "gloss": "Chaldean",
         "language": "arc",
         "lemma": "כַּשְׂדִּי",
         "morph": "ANgmsd/Td",

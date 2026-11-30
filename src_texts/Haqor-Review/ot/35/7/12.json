@@ -1,6 +1,55 @@
 {
   "book": 35,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "As for the rest of",
+        "position": 0
+      },
+      {
+        "gloss": "the beasts",
+        "position": 1
+      },
+      {
+        "gloss": "was taken away",
+        "position": 2
+      },
+      {
+        "gloss": "their dominion",
+        "position": 3
+      },
+      {
+        "gloss": "but an extension",
+        "position": 4
+      },
+      {
+        "gloss": "of life",
+        "position": 5
+      },
+      {
+        "gloss": "was granted",
+        "position": 6
+      },
+      {
+        "gloss": "to them",
+        "position": 7
+      },
+      {
+        "gloss": "for",
+        "position": 8
+      },
+      {
+        "gloss": "a season",
+        "position": 9
+      },
+      {
+        "gloss": "and a time",
+        "position": 10
+      }
+    ],
+    "translation": "[As for the rest of|0] [the beasts|1], [their dominion|3] [was taken away|2], [but an extension|4] [of life|5] [was granted|6] [to them|7] [for|8] [a season|9] [and a time|10]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -11,7 +60,7 @@
           "sense": "the-rest-remainder",
           "word": 3
         },
-        "gloss": "and the rest of",
+        "gloss": "As for the rest of",
         "language": "arc",
         "lemma": "שְׁאָר",
         "morph": "AC/Ncmsc",
@@ -27,11 +76,11 @@
           "existing": "7yh",
           "word": 11
         },
-        "gloss": "beasts the",
+        "gloss": "the beasts",
         "language": "arc",
         "lemma": "חֵיוָא",
         "morph": "ANcfpd/Td",
-        "root": "חיה",
+        "root": "חיוא",
         "segments": "חֵיוָתָ/א"
       },
       "position": 1,
@@ -44,7 +93,7 @@
           "sense": "arc-adah-remove",
           "word": 6
         },
-        "gloss": "they removed",
+        "gloss": "was taken away",
         "language": "arc",
         "lemma": "עֲדָה",
         "morph": "AVhp3mp",
@@ -62,7 +111,7 @@
           },
           "word": 7
         },
-        "gloss": "dominion their",
+        "gloss": "their dominion",
         "language": "arc",
         "lemma": "שׇׁלְטָן",
         "morph": "ANcmsc/Sp3mp",
@@ -79,7 +128,7 @@
           "sense": "arc-arkah-prolonging",
           "word": 5
         },
-        "gloss": "and a prolonging",
+        "gloss": "but an extension",
         "language": "arc",
         "lemma": "אַרְכָה",
         "morph": "AC/Ncfsa",
@@ -96,11 +145,11 @@
           "sense": "arc-life",
           "word": 10
         },
-        "gloss": "in life",
+        "gloss": "of life",
         "language": "arc",
         "lemma": "חַי",
         "morph": "AR/Ncmpa",
-        "root": "חיה",
+        "root": "חי",
         "segments": "בְ/חַיִּין"
       },
       "position": 5,
@@ -112,7 +161,7 @@
           "existing": "yhb",
           "word": 1
         },
-        "gloss": "it was given",
+        "gloss": "was granted",
         "language": "arc",
         "lemma": "יְהַב",
         "morph": "AVQp3fs",
@@ -144,11 +193,11 @@
           "existing": "3dh",
           "word": 5
         },
-        "gloss": "until",
+        "gloss": "for",
         "language": "arc",
         "lemma": "עַד",
         "morph": "AR",
-        "root": "עדה",
+        "root": "עד",
         "segments": "עַד"
       },
       "position": 8,
@@ -160,7 +209,7 @@
           "existing": "zmn",
           "word": 0
         },
-        "gloss": "a time",
+        "gloss": "a season",
         "language": "arc",
         "lemma": "זְמַן",
         "morph": "ANcmsa",

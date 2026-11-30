@@ -1,6 +1,59 @@
 {
   "book": 35,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "this very",
+        "position": 0
+      },
+      {
+        "gloss": "For",
+        "position": 1
+      },
+      {
+        "gloss": "reason",
+        "position": 2
+      },
+      {
+        "gloss": "at that",
+        "position": 3
+      },
+      {
+        "gloss": "time",
+        "position": 4
+      },
+      {
+        "gloss": "came forward",
+        "position": 5
+      },
+      {
+        "gloss": "men",
+        "position": 6
+      },
+      {
+        "gloss": "some Chaldean",
+        "position": 7
+      },
+      {
+        "gloss": "and brought",
+        "position": 8
+      },
+      {
+        "gloss": "an accusation",
+        "position": 9
+      },
+      {
+        "gloss": "against",
+        "position": 10
+      },
+      {
+        "gloss": "the Jews",
+        "position": 11
+      }
+    ],
+    "translation": "[For|1] [this very|0] [reason|2], [at that|3] [time|4], [some Chaldean|7] [men|6] [came forward|5] [and brought|8] [an accusation|9] [against|10] [the Jews|11]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,11 +63,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "as to",
+        "gloss": "this very",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AC/C",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּ/ל"
       },
       "position": 0,
@@ -26,7 +79,7 @@
           "existing": "qbl",
           "word": 2
         },
-        "gloss": "because",
+        "gloss": "For",
         "language": "arc",
         "lemma": "קֳבֵל",
         "morph": "AC",
@@ -42,11 +95,11 @@
           "existing": "zh",
           "word": 6
         },
-        "gloss": "this",
+        "gloss": "reason",
         "language": "arc",
         "lemma": "דְּנָה",
         "morph": "AC",
-        "root": "זה",
+        "root": "דנה",
         "segments": "דְּנָה"
       },
       "position": 2,
@@ -58,7 +111,7 @@
           "existing": "b",
           "word": 2
         },
-        "gloss": "at it",
+        "gloss": "at that",
         "language": "arc",
         "lemma": "בְּ",
         "morph": "AR/Sp3ms",
@@ -74,7 +127,7 @@
           "existing": "zmn",
           "word": 0
         },
-        "gloss": "time the",
+        "gloss": "time",
         "language": "arc",
         "lemma": "זְמַן",
         "morph": "ANcmsd/Td",
@@ -91,7 +144,7 @@
           "sense": "come-near-2",
           "word": 7
         },
-        "gloss": "they approached",
+        "gloss": "came forward",
         "language": "arc",
         "lemma": "קְרֵב",
         "morph": "AVqp3mp",
@@ -123,7 +176,7 @@
           "existing": "kkaceddiy",
           "word": 0
         },
-        "gloss": "Chaldean",
+        "gloss": "some Chaldean",
         "language": "arc",
         "lemma": "כַּשְׂדִּי",
         "morph": "ANgmpa",
@@ -141,7 +194,7 @@
           "sense": "accuse-arc",
           "word": 8
         },
-        "gloss": "and they ate",
+        "gloss": "and brought",
         "language": "arc",
         "lemma": "אֲכַל",
         "morph": "AC/Vqp3mp",
@@ -158,7 +211,7 @@
           "sense": "accusation",
           "word": 2
         },
-        "gloss": "pieces their",
+        "gloss": "an accusation",
         "language": "arc",
         "lemma": "קְרַץ",
         "morph": "ANcmpc/Sp3mp",
@@ -174,11 +227,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "of",
+        "gloss": "against",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 10,
@@ -190,7 +243,7 @@
           "existing": "ydh",
           "word": 10
         },
-        "gloss": "Jews the",
+        "gloss": "the Jews",
         "language": "arc",
         "lemma": "יְהוּדַי",
         "morph": "ANgmpd/Td",

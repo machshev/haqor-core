@@ -1,6 +1,71 @@
 {
   "book": 35,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "whose foliage",
+        "position": 0
+      },
+      {
+        "gloss": "was beautiful",
+        "position": 1
+      },
+      {
+        "gloss": "and whose fruit",
+        "position": 2
+      },
+      {
+        "gloss": "was abundant",
+        "position": 3
+      },
+      {
+        "gloss": "food",
+        "position": 4
+      },
+      {
+        "gloss": "for all",
+        "position": 5
+      },
+      {
+        "gloss": "which bore",
+        "position": 6
+      },
+      {
+        "gloss": "beneath which",
+        "position": 7
+      },
+      {
+        "gloss": "dwelt",
+        "position": 8
+      },
+      {
+        "gloss": "the beasts of",
+        "position": 9
+      },
+      {
+        "gloss": "the field",
+        "position": 10
+      },
+      {
+        "gloss": "and in whose branches",
+        "position": 11
+      },
+      {
+        "gloss": "nested",
+        "position": 12
+      },
+      {
+        "gloss": "the birds of",
+        "position": 13
+      },
+      {
+        "gloss": "the heavens",
+        "position": 14
+      }
+    ],
+    "translation": "[whose foliage|0] [was beautiful|1] [and whose fruit|2] [was abundant|3], [which bore|6] [food|4] [for all|5], [beneath which|7] [the beasts of|9] [the field|10] [dwelt|8], [and in whose branches|11] [the birds of|13] [the heavens|14] [nested|12]—"
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -12,7 +77,7 @@
           },
           "word": 0
         },
-        "gloss": "and foliage its",
+        "gloss": "whose foliage",
         "language": "arc",
         "lemma": "עֳפִי",
         "morph": "AC/Ncmsc/Sp3ms",
@@ -48,7 +113,7 @@
           },
           "word": 2
         },
-        "gloss": "and fruit its",
+        "gloss": "and whose fruit",
         "language": "arc",
         "lemma": "אֵב",
         "morph": "AC/Ncmsc/Sp3ms",
@@ -64,11 +129,11 @@
           "existing": "cgh",
           "word": 4
         },
-        "gloss": "was plentiful",
+        "gloss": "was abundant",
         "language": "arc",
         "lemma": "שַׂגִּיא",
         "morph": "AAamsa",
-        "root": "שׂגה",
+        "root": "שׂגיא",
         "segments": "שַׂגִּיא"
       },
       "position": 3,
@@ -82,7 +147,7 @@
           },
           "word": 4
         },
-        "gloss": "and food",
+        "gloss": "food",
         "language": "arc",
         "lemma": "מָזוֹן",
         "morph": "AC/Ncmsa",
@@ -102,7 +167,7 @@
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AR/Ncmsd/Td",
-        "root": "כלל",
+        "root": "כל",
         "segments": "לְ/כֹלָּ/א"
       },
       "position": 5,
@@ -114,7 +179,7 @@
           "existing": "b",
           "word": 2
         },
-        "gloss": "was on it",
+        "gloss": "which bore",
         "language": "arc",
         "lemma": "בְּ",
         "morph": "AR/Sp3ms",
@@ -131,11 +196,11 @@
           "sense": "arc-tehot-under",
           "word": 3
         },
-        "gloss": "under it",
+        "gloss": "beneath which",
         "language": "arc",
         "lemma": "תְּחוֹת",
         "morph": "AR/Sp3ms",
-        "root": "תחת",
+        "root": "תחות",
         "segments": "תְּחֹתוֹ/הִי"
       },
       "position": 7,
@@ -148,7 +213,7 @@
           "sense": "dwell-live-in-a",
           "word": 4
         },
-        "gloss": "it dwelt",
+        "gloss": "dwelt",
         "language": "arc",
         "lemma": "דּוּר",
         "morph": "AVqi3fs",
@@ -164,11 +229,11 @@
           "existing": "7yh",
           "word": 11
         },
-        "gloss": "the animals of",
+        "gloss": "the beasts of",
         "language": "arc",
         "lemma": "חֵיוָא",
         "morph": "ANcfsc",
-        "root": "חיה",
+        "root": "חיוא",
         "segments": "חֵיוַת"
       },
       "position": 9,
@@ -177,14 +242,16 @@
     {
       "analysis": {
         "entry": {
-          "existing": "bnh",
-          "word": 3
+          "draft": {
+            "article_id": "brr"
+          },
+          "word": 8
         },
-        "gloss": "field the",
+        "gloss": "the field",
         "language": "arc",
         "lemma": "בַּר",
         "morph": "ANcmsd/Td",
-        "root": "בנה",
+        "root": "ברר",
         "segments": "בָּרָ/א"
       },
       "position": 10,
@@ -197,7 +264,7 @@
           "sense": "aramaic-bough",
           "word": 1
         },
-        "gloss": "and in branches its",
+        "gloss": "and in whose branches",
         "language": "arc",
         "lemma": "עֲנַף",
         "morph": "AC/R/Ncmpc/Sp3ms",
@@ -214,7 +281,7 @@
           "sense": "arc-birds-lodge",
           "word": 4
         },
-        "gloss": "they dwelt",
+        "gloss": "nested",
         "language": "arc",
         "lemma": "שְׁכֵן",
         "morph": "AVqi3ms",
@@ -247,11 +314,11 @@
           "existing": "xmh",
           "word": 1
         },
-        "gloss": "heavens the",
+        "gloss": "the heavens",
         "language": "arc",
         "lemma": "שְׁמַיִן",
         "morph": "ANcmpd/Td",
-        "root": "שמה",
+        "root": "שמינ",
         "segments": "שְׁמַיָּ/א"
       },
       "position": 14,

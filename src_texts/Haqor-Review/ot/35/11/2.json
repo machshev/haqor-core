@@ -1,6 +1,99 @@
 {
   "book": 35,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Now",
+        "position": 0
+      },
+      {
+        "gloss": "the truth",
+        "position": 1
+      },
+      {
+        "gloss": "I will tell",
+        "position": 2
+      },
+      {
+        "gloss": "you",
+        "position": 3
+      },
+      {
+        "gloss": "Look",
+        "position": 4
+      },
+      {
+        "gloss": "more",
+        "position": 5
+      },
+      {
+        "gloss": "three",
+        "position": 6
+      },
+      {
+        "gloss": "kings",
+        "position": 7
+      },
+      {
+        "gloss": "will arise",
+        "position": 8
+      },
+      {
+        "gloss": "in Persia",
+        "position": 9
+      },
+      {
+        "gloss": "and the fourth",
+        "position": 10
+      },
+      {
+        "gloss": "will amass",
+        "position": 11
+      },
+      {
+        "gloss": "wealth",
+        "position": 12
+      },
+      {
+        "gloss": "far greater",
+        "position": 13
+      },
+      {
+        "gloss": "than all the others",
+        "position": 14
+      },
+      {
+        "gloss": "When he has grown strong",
+        "position": 15
+      },
+      {
+        "gloss": "through his riches",
+        "position": 16
+      },
+      {
+        "gloss": "he will stir up",
+        "position": 17
+      },
+      {
+        "gloss": "everyone",
+        "position": 18
+      },
+      {
+        "gloss": "against",
+        "position": 19
+      },
+      {
+        "gloss": "the kingdom of",
+        "position": 20
+      },
+      {
+        "gloss": "Greece",
+        "position": 21
+      }
+    ],
+    "translation": "[Now|0] [I will tell|2] [you|3] [the truth|1]. [Look|4], [three|6] [more|5] [kings|7] [will arise|8] [in Persia|9], [and the fourth|10] [will amass|11] [wealth|12] [far greater|13] [than all the others|14]. [When he has grown strong|15] [through his riches|16], [he will stir up|17] [everyone|18] [against|19] [the kingdom of|20] [Greece|21]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "3nh",
           "word": 0
         },
-        "gloss": "and now",
+        "gloss": "Now",
         "language": "he",
         "lemma": "עַתָּה",
         "morph": "HC/D",
@@ -27,7 +120,7 @@
           "sense": "emet-truth",
           "word": 1
         },
-        "gloss": "truth",
+        "gloss": "the truth",
         "language": "he",
         "lemma": "אֱמֶת",
         "morph": "HNcfsa",
@@ -60,7 +153,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to you",
+        "gloss": "you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2fs",
@@ -76,7 +169,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "there!",
+        "gloss": "Look",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HTm",
@@ -92,7 +185,7 @@
           "existing": "3wd",
           "word": 0
         },
-        "gloss": "yet",
+        "gloss": "more",
         "language": "he",
         "lemma": "עוֹד",
         "morph": "HD",
@@ -141,7 +234,7 @@
           "sense": "arise",
           "word": 0
         },
-        "gloss": "are about to arise",
+        "gloss": "will arise",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HVqrmpa",
@@ -157,7 +250,7 @@
           "existing": "ppaaras",
           "word": 0
         },
-        "gloss": "for Persia",
+        "gloss": "in Persia",
         "language": "he",
         "lemma": "פָּרַס",
         "morph": "HR/Np",
@@ -175,7 +268,7 @@
           "sense": "fourth",
           "word": 2
         },
-        "gloss": "and the fourth king",
+        "gloss": "and the fourth",
         "language": "he",
         "lemma": "רְבִיעִי",
         "morph": "HC/Td/Aomsa",
@@ -191,7 +284,7 @@
           "existing": "3xr",
           "word": 2
         },
-        "gloss": "he will gain wealth",
+        "gloss": "will amass",
         "language": "he",
         "lemma": "עָשַׁר",
         "morph": "HVhi3ms",
@@ -223,7 +316,7 @@
           "existing": "gdl",
           "word": 0
         },
-        "gloss": "great",
+        "gloss": "far greater",
         "language": "he",
         "lemma": "גָּדוֹל",
         "morph": "HAamsa",
@@ -239,7 +332,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "more than everyone",
+        "gloss": "than all the others",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HR/Ncmsa",
@@ -256,7 +349,7 @@
           "sense": "hezqah-strength",
           "word": 4
         },
-        "gloss": "and according to strength his",
+        "gloss": "When he has grown strong",
         "language": "he",
         "lemma": "חֶזְקָה",
         "morph": "HC/R/Ncfsc/Sp3ms",
@@ -272,7 +365,7 @@
           "existing": "3xr",
           "word": 0
         },
-        "gloss": "by wealth his",
+        "gloss": "through his riches",
         "language": "he",
         "lemma": "עֹשֶׁר",
         "morph": "HR/Ncmsc/Sp3ms",
@@ -318,12 +411,12 @@
       "analysis": {
         "entry": {
           "existing": "2t",
-          "word": 0
+          "word": 1
         },
-        "gloss": "←",
+        "gloss": "against",
         "language": "he",
         "lemma": "אֵת",
-        "morph": "HTo",
+        "morph": "HR",
         "root": "את",
         "segments": "אֵת"
       },

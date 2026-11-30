@@ -1,6 +1,71 @@
 {
   "book": 35,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "gave",
+        "position": 0
+      },
+      {
+        "gloss": "them",
+        "position": 1
+      },
+      {
+        "gloss": "The chief of",
+        "position": 2
+      },
+      {
+        "gloss": "the eunuchs",
+        "position": 3
+      },
+      {
+        "gloss": "names",
+        "position": 4
+      },
+      {
+        "gloss": "He named",
+        "position": 5
+      },
+      {
+        "gloss": "Daniel",
+        "position": 6
+      },
+      {
+        "gloss": "Belteshazzar",
+        "position": 7
+      },
+      {
+        "gloss": "Hananiah",
+        "position": 8
+      },
+      {
+        "gloss": "Shadrach",
+        "position": 9
+      },
+      {
+        "gloss": "Mishael",
+        "position": 10
+      },
+      {
+        "gloss": "Meshach",
+        "position": 11
+      },
+      {
+        "gloss": "and Azariah",
+        "position": 12
+      },
+      {
+        "gloss": "Abed",
+        "position": 13
+      },
+      {
+        "gloss": "nego",
+        "position": 14
+      }
+    ],
+    "translation": "[The chief of|2] [the eunuchs|3] [gave|0] [them|1] [names|4]. [He named|5] [Daniel|6] [Belteshazzar|7], [Hananiah|8] [Shadrach|9], [Mishael|10] [Meshach|11], [and Azariah|12] [Abed|13]-[nego|14]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -8,10 +73,9 @@
       "analysis": {
         "entry": {
           "existing": "cwm",
-          "sense": "set-name",
           "word": 0
         },
-        "gloss": "and he assigned",
+        "gloss": "gave",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HC/Vqw3ms",
@@ -27,7 +91,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to them",
+        "gloss": "them",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3mp",
@@ -44,11 +108,11 @@
           "sense": "sar-chief",
           "word": 0
         },
-        "gloss": "the chief of",
+        "gloss": "The chief of",
         "language": "he",
         "lemma": "שַׂר",
         "morph": "HNcmsc",
-        "root": "שׂרה",
+        "root": "שׂרר",
         "segments": "שַׂר"
       },
       "position": 2,
@@ -60,7 +124,7 @@
           "existing": "srys",
           "word": 0
         },
-        "gloss": "the officials",
+        "gloss": "the eunuchs",
         "language": "he",
         "lemma": "סָרִיס",
         "morph": "HTd/Ncmpa",
@@ -90,10 +154,9 @@
       "analysis": {
         "entry": {
           "existing": "cwm",
-          "sense": "set-name",
           "word": 0
         },
-        "gloss": "and he assigned",
+        "gloss": "He named",
         "language": "he",
         "lemma": "שִׂים",
         "morph": "HC/Vqw3ms",
@@ -109,7 +172,7 @@
           "existing": "ddaani2eel",
           "word": 0
         },
-        "gloss": "to Daniel",
+        "gloss": "Daniel",
         "language": "he",
         "lemma": "דָּנִאֵל",
         "morph": "HR/Np",
@@ -144,7 +207,7 @@
           "existing": "7eananeyaahww",
           "word": 0
         },
-        "gloss": "and to Hananiah",
+        "gloss": "Hananiah",
         "language": "he",
         "lemma": "חֲנַנְיָהוּ",
         "morph": "HC/R/Np",
@@ -179,7 +242,7 @@
           "existing": "miyxaa2eel",
           "word": 0
         },
-        "gloss": "and to Mishael",
+        "gloss": "Mishael",
         "language": "he",
         "lemma": "מִישָׁאֵל",
         "morph": "HC/R/Np",
@@ -214,7 +277,7 @@
           "existing": "3eazareyaahww",
           "word": 0
         },
-        "gloss": "and to Azariah",
+        "gloss": "and Azariah",
         "language": "he",
         "lemma": "עֲזַרְיָהוּ",
         "morph": "HC/R/Np",
@@ -232,7 +295,7 @@
           },
           "word": 0
         },
-        "gloss": "Abed-",
+        "gloss": "Abed",
         "language": "he",
         "lemma": "עֲבֵד נְגוֹ",
         "morph": "HNp",
@@ -250,7 +313,7 @@
           },
           "word": 0
         },
-        "gloss": "-nego",
+        "gloss": "nego",
         "language": "he",
         "lemma": "עֲבֵד נְגוֹ",
         "morph": "HNp",

@@ -1,6 +1,131 @@
 {
   "book": 35,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "There are",
+        "position": 0
+      },
+      {
+        "gloss": "men",
+        "position": 1
+      },
+      {
+        "gloss": "Jewish",
+        "position": 2
+      },
+      {
+        "gloss": "whom",
+        "position": 3
+      },
+      {
+        "gloss": "you appointed",
+        "position": 4
+      },
+      {
+        "gloss": "these very men",
+        "position": 5
+      },
+      {
+        "gloss": "over",
+        "position": 6
+      },
+      {
+        "gloss": "the affairs of",
+        "position": 7
+      },
+      {
+        "gloss": "the province of",
+        "position": 8
+      },
+      {
+        "gloss": "Babylon",
+        "position": 9
+      },
+      {
+        "gloss": "Shadrach",
+        "position": 10
+      },
+      {
+        "gloss": "Meshach",
+        "position": 11
+      },
+      {
+        "gloss": "and Abed",
+        "position": 12
+      },
+      {
+        "gloss": "nego",
+        "position": 13
+      },
+      {
+        "gloss": "men",
+        "position": 14
+      },
+      {
+        "gloss": "These",
+        "position": 15
+      },
+      {
+        "gloss": "no",
+        "position": 16
+      },
+      {
+        "gloss": "pay",
+        "position": 17
+      },
+      {
+        "gloss": "to you",
+        "position": 18
+      },
+      {
+        "gloss": "O king",
+        "position": 19
+      },
+      {
+        "gloss": "heed",
+        "position": 20
+      },
+      {
+        "gloss": "your god",
+        "position": 21
+      },
+      {
+        "gloss": "not",
+        "position": 22
+      },
+      {
+        "gloss": "They do serve",
+        "position": 23
+      },
+      {
+        "gloss": "and the statue of",
+        "position": 24
+      },
+      {
+        "gloss": "gold",
+        "position": 25
+      },
+      {
+        "gloss": "that",
+        "position": 26
+      },
+      {
+        "gloss": "you set up",
+        "position": 27
+      },
+      {
+        "gloss": "not",
+        "position": 28
+      },
+      {
+        "gloss": "they do worship",
+        "position": 29
+      }
+    ],
+    "translation": "[There are|0] [Jewish|2] [men|1] [whom|3] [you appointed|4], [these very men|5], [over|6] [the affairs of|7] [the province of|8] [Babylon|9]: [Shadrach|10], [Meshach|11], [and Abed|12]-[nego|13]. [These|15] [men|14], [O king|19], [pay|17] [no|16] [heed|20] [to you|18]. [They do|23] [not|22] [serve|23] [your god|21], [and|24] [they do|29] [not|28] [worship|29] [the statue of|24] [gold|25] [that|26] [you set up|27].”"
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -11,11 +136,11 @@
           "sense": "exist-or-be-present",
           "word": 1
         },
-        "gloss": "there",
+        "gloss": "There are",
         "language": "arc",
         "lemma": "אִיתַי",
         "morph": "ATa",
-        "root": "יש",
+        "root": "איתי",
         "segments": "אִיתַי"
       },
       "position": 0,
@@ -25,10 +150,9 @@
       "analysis": {
         "entry": {
           "existing": "gbr",
-          "sense": "man-men",
           "word": 7
         },
-        "gloss": "are men",
+        "gloss": "men",
         "language": "arc",
         "lemma": "גְּבַר",
         "morph": "ANcmpa",
@@ -64,7 +188,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 3,
@@ -77,7 +201,7 @@
           "sense": "appoint",
           "word": 5
         },
-        "gloss": "you have appointed",
+        "gloss": "you appointed",
         "language": "arc",
         "lemma": "מְנָה",
         "morph": "AVpp2ms",
@@ -94,11 +218,11 @@
           "sense": "them-object-pronoun",
           "word": 2
         },
-        "gloss": "← them",
+        "gloss": "these very men",
         "language": "arc",
         "lemma": "יָת",
         "morph": "ATo/Sp3mp",
-        "root": "את",
+        "root": "ית",
         "segments": "יָתְ/הוֹן"
       },
       "position": 5,
@@ -114,7 +238,7 @@
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 6,
@@ -126,11 +250,11 @@
           "existing": "3bd",
           "word": 9
         },
-        "gloss": "the administration of",
+        "gloss": "the affairs of",
         "language": "arc",
         "lemma": "עֲבִידָה",
         "morph": "ANcfsc",
-        "root": "עבד",
+        "root": "עבידה",
         "segments": "עֲבִידַת"
       },
       "position": 7,
@@ -147,7 +271,7 @@
         "language": "arc",
         "lemma": "מְדִינָה",
         "morph": "ANcfsc",
-        "root": "דינ",
+        "root": "מדינה",
         "segments": "מְדִינַת"
       },
       "position": 8,
@@ -216,7 +340,7 @@
           },
           "word": 0
         },
-        "gloss": "and Abed-",
+        "gloss": "and Abed",
         "language": "arc",
         "lemma": "עֲבֵד נְגוֹ",
         "morph": "AC/Np",
@@ -234,7 +358,7 @@
           },
           "word": 0
         },
-        "gloss": "-nego",
+        "gloss": "nego",
         "language": "arc",
         "lemma": "עֲבֵד נְגוֹ",
         "morph": "ANp",
@@ -248,10 +372,9 @@
       "analysis": {
         "entry": {
           "existing": "gbr",
-          "sense": "man-men",
           "word": 7
         },
-        "gloss": "men the",
+        "gloss": "men",
         "language": "arc",
         "lemma": "גְּבַר",
         "morph": "ANcmpd/Td",
@@ -267,7 +390,7 @@
           "existing": "2lh",
           "word": 19
         },
-        "gloss": "these",
+        "gloss": "These",
         "language": "arc",
         "lemma": "אִלֵּךְ",
         "morph": "APdxcp",
@@ -283,7 +406,7 @@
           "existing": "l2",
           "word": 3
         },
-        "gloss": "not",
+        "gloss": "no",
         "language": "arc",
         "lemma": "לָא",
         "morph": "ATn",
@@ -300,7 +423,7 @@
           "sense": "arc-regard",
           "word": 1
         },
-        "gloss": "they have set",
+        "gloss": "pay",
         "language": "arc",
         "lemma": "שִׂים",
         "morph": "AVqp3mp",
@@ -320,7 +443,7 @@
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR/Sp2ms",
-        "root": "עלה",
+        "root": "על",
         "segments": "עֲלָ/ךְ"
       },
       "position": 18,
@@ -332,7 +455,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king O",
+        "gloss": "O king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -348,10 +471,11 @@
           "existing": "63m",
           "word": 2
         },
-        "gloss": "discretion",
+        "gloss": "heed",
         "language": "arc",
         "lemma": "טְעֵם",
         "morph": "ANcmsa",
+        "qualifier": "noun",
         "root": "טעמ",
         "segments": "טְעֵם"
       },
@@ -364,7 +488,7 @@
           "existing": "2lh",
           "word": 12
         },
-        "gloss": "to god your",
+        "gloss": "your god",
         "language": "arc",
         "lemma": "אֱלָהּ",
         "morph": "AR/Ncmsc/Sp2ms",
@@ -396,7 +520,7 @@
           "existing": "pl7",
           "word": 3
         },
-        "gloss": "they are paying reverence",
+        "gloss": "They do serve",
         "language": "arc",
         "lemma": "פְּלַח",
         "morph": "AVqrmpa",
@@ -412,7 +536,7 @@
           "existing": "9lm",
           "word": 1
         },
-        "gloss": "and to the image of",
+        "gloss": "and the statue of",
         "language": "arc",
         "lemma": "צְלֵם",
         "morph": "AC/R/Ncmsc",
@@ -432,7 +556,7 @@
         "language": "arc",
         "lemma": "דְּהַב",
         "morph": "ANcmsd/Td",
-        "root": "זהב",
+        "root": "דהב",
         "segments": "דַּהֲבָ/א"
       },
       "position": 25,
@@ -444,11 +568,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 26,
@@ -460,7 +584,7 @@
           "existing": "qwm",
           "word": 10
         },
-        "gloss": "you have set up",
+        "gloss": "you set up",
         "language": "arc",
         "lemma": "קוּם",
         "morph": "AVhp2ms",
@@ -493,7 +617,7 @@
           "sense": "arc-worship-god",
           "word": 1
         },
-        "gloss": "they are paying homage",
+        "gloss": "they do worship",
         "language": "arc",
         "lemma": "סְגִד",
         "morph": "AVqrmpa",

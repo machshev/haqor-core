@@ -1,6 +1,91 @@
 {
   "book": 35,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But",
+        "position": 0
+      },
+      {
+        "gloss": "the stump",
+        "position": 1
+      },
+      {
+        "gloss": "with its roots",
+        "position": 2
+      },
+      {
+        "gloss": "in the ground",
+        "position": 3
+      },
+      {
+        "gloss": "leave",
+        "position": 4
+      },
+      {
+        "gloss": "bound with a band",
+        "position": 5
+      },
+      {
+        "gloss": "of",
+        "position": 6
+      },
+      {
+        "gloss": "iron",
+        "position": 7
+      },
+      {
+        "gloss": "and bronze",
+        "position": 8
+      },
+      {
+        "gloss": "in the grass",
+        "position": 9
+      },
+      {
+        "gloss": "of",
+        "position": 10
+      },
+      {
+        "gloss": "the field",
+        "position": 11
+      },
+      {
+        "gloss": "with the dew of",
+        "position": 12
+      },
+      {
+        "gloss": "heaven",
+        "position": 13
+      },
+      {
+        "gloss": "Let him be drenched",
+        "position": 14
+      },
+      {
+        "gloss": "and with",
+        "position": 15
+      },
+      {
+        "gloss": "the beasts",
+        "position": 16
+      },
+      {
+        "gloss": "let his portion be",
+        "position": 17
+      },
+      {
+        "gloss": "in the grass of",
+        "position": 18
+      },
+      {
+        "gloss": "the earth",
+        "position": 19
+      }
+    ],
+    "translation": "[But|0] [leave|4] [the stump|1] [with its roots|2] [in the ground|3], [bound with a band|5] [of|6] [iron|7] [and bronze|8] [in the grass|9] [of|10] [the field|11]. [Let him be drenched|14] [with the dew of|12] [heaven|13], [and with|15] [the beasts|16] [let his portion be|17] [in the grass of|18] [the earth|19]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "brm",
           "word": 0
         },
-        "gloss": "nevertheless",
+        "gloss": "But",
         "language": "arc",
         "lemma": "בְּרַם",
         "morph": "AC",
@@ -28,7 +113,7 @@
           },
           "word": 4
         },
-        "gloss": "the stump of",
+        "gloss": "the stump",
         "language": "arc",
         "lemma": "עִקַּר",
         "morph": "ANcmsc",
@@ -45,7 +130,7 @@
           "sense": "root-2",
           "word": 2
         },
-        "gloss": "roots its",
+        "gloss": "with its roots",
         "language": "arc",
         "lemma": "שֹׁרֶשׁ",
         "morph": "ANcmpc/Sp3ms",
@@ -61,11 +146,11 @@
           "existing": "2r9",
           "word": 1
         },
-        "gloss": "in ground the",
+        "gloss": "in the ground",
         "language": "arc",
         "lemma": "אֲרַע",
         "morph": "AR/Ncfsd/Td",
-        "root": "ארצ",
+        "root": "ארע",
         "segments": "בְּ/אַרְעָ/א"
       },
       "position": 3,
@@ -77,7 +162,7 @@
           "existing": "xbq",
           "word": 0
         },
-        "gloss": "leave!",
+        "gloss": "leave",
         "language": "arc",
         "lemma": "שְׁבַק",
         "morph": "AVqv2mp",
@@ -94,11 +179,11 @@
           "sense": "band-imprisonment",
           "word": 8
         },
-        "gloss": "and with a fetter",
+        "gloss": "bound with a band",
         "language": "arc",
         "lemma": "אֱסוּר",
         "morph": "AC/R/Ncmsa",
-        "root": "אסר",
+        "root": "אסור",
         "segments": "וּ/בֶ/אֱסוּר"
       },
       "position": 5,
@@ -114,7 +199,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 6,
@@ -130,7 +215,7 @@
         "language": "arc",
         "lemma": "פַּרְזֶל",
         "morph": "ANcmsa",
-        "root": "ברזל",
+        "root": "פרזל",
         "segments": "פַרְזֶל"
       },
       "position": 7,
@@ -161,7 +246,7 @@
           },
           "word": 2
         },
-        "gloss": "in grass the",
+        "gloss": "in the grass",
         "language": "arc",
         "lemma": "דֶּתֶא",
         "morph": "AR/Ncmsd/Td",
@@ -181,7 +266,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AT",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 10,
@@ -190,14 +275,16 @@
     {
       "analysis": {
         "entry": {
-          "existing": "bnh",
-          "word": 3
+          "draft": {
+            "article_id": "brr"
+          },
+          "word": 8
         },
-        "gloss": "field the",
+        "gloss": "the field",
         "language": "arc",
         "lemma": "בַּר",
         "morph": "ANcmsd/Td",
-        "root": "בנה",
+        "root": "ברר",
         "segments": "בָרָ/א"
       },
       "position": 11,
@@ -211,7 +298,7 @@
           },
           "word": 3
         },
-        "gloss": "and with the dew of",
+        "gloss": "with the dew of",
         "language": "arc",
         "lemma": "טַל",
         "morph": "AC/R/Ncmsc",
@@ -228,11 +315,11 @@
           "sense": "arc-sky",
           "word": 1
         },
-        "gloss": "heavens the",
+        "gloss": "heaven",
         "language": "arc",
         "lemma": "שְׁמַיִן",
         "morph": "ANcmpd/Td",
-        "root": "שמה",
+        "root": "שמינ",
         "segments": "שְׁמַיָּ/א"
       },
       "position": 13,
@@ -245,7 +332,7 @@
           "sense": "become-wet",
           "word": 4
         },
-        "gloss": "let it become wet",
+        "gloss": "Let him be drenched",
         "language": "arc",
         "lemma": "צְבַע",
         "morph": "AVMi3ms",
@@ -261,11 +348,11 @@
           "existing": "3mm",
           "word": 5
         },
-        "gloss": "and be with",
+        "gloss": "and with",
         "language": "arc",
         "lemma": "עִם",
         "morph": "AC/R",
-        "root": "עממ",
+        "root": "עמ",
         "segments": "וְ/עִם"
       },
       "position": 15,
@@ -277,11 +364,11 @@
           "existing": "7yh",
           "word": 11
         },
-        "gloss": "animals the",
+        "gloss": "the beasts",
         "language": "arc",
         "lemma": "חֵיוָא",
         "morph": "ANcfsd/Td",
-        "root": "חיה",
+        "root": "חיוא",
         "segments": "חֵיוְתָ/א"
       },
       "position": 16,
@@ -294,7 +381,7 @@
           "sense": "portion-share-2",
           "word": 6
         },
-        "gloss": "portion its",
+        "gloss": "let his portion be",
         "language": "arc",
         "lemma": "חֲלָק",
         "morph": "ANcmsc/Sp3ms",
@@ -328,11 +415,11 @@
           "existing": "2r9",
           "word": 1
         },
-        "gloss": "earth the",
+        "gloss": "the earth",
         "language": "arc",
         "lemma": "אֲרַע",
         "morph": "ANcfsd/Td",
-        "root": "ארצ",
+        "root": "ארע",
         "segments": "אַרְעָ/א"
       },
       "position": 19,

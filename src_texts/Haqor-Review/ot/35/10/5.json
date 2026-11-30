@@ -1,6 +1,63 @@
 {
   "book": 35,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "I lifted",
+        "position": 0
+      },
+      {
+        "gloss": "(object)",
+        "position": 1
+      },
+      {
+        "gloss": "my eyes",
+        "position": 2
+      },
+      {
+        "gloss": "and looked",
+        "position": 3
+      },
+      {
+        "gloss": "and there before me",
+        "position": 4
+      },
+      {
+        "gloss": "man",
+        "position": 5
+      },
+      {
+        "gloss": "was one",
+        "position": 6
+      },
+      {
+        "gloss": "dressed",
+        "position": 7
+      },
+      {
+        "gloss": "in linen",
+        "position": 8
+      },
+      {
+        "gloss": "his waist",
+        "position": 9
+      },
+      {
+        "gloss": "girded",
+        "position": 10
+      },
+      {
+        "gloss": "with gold from",
+        "position": 11
+      },
+      {
+        "gloss": "Uphaz",
+        "position": 12
+      }
+    ],
+    "translation": "[I lifted|0] {[(object)|1]} [my eyes|2] [and looked|3], [and there before me|4] [was one|6] [man|5] [dressed|7] [in linen|8], [his waist|9] [girded|10] [with gold from|11] [Uphaz|12]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "and I lifted up",
+        "gloss": "I lifted",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HC/Vqw1cs",
@@ -26,7 +83,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "(object)",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -42,7 +99,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "eyes my",
+        "gloss": "my eyes",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HNcbdc/Sp1cs",
@@ -58,7 +115,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "and I saw",
+        "gloss": "and looked",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/Vqw1cs",
@@ -74,7 +131,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "and there!",
+        "gloss": "and there before me",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HC/Tm",
@@ -90,7 +147,7 @@
           "existing": "2yx",
           "word": 0
         },
-        "gloss": "a man",
+        "gloss": "man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsa",
@@ -106,7 +163,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "one",
+        "gloss": "was one",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HAcmsa",
@@ -123,7 +180,7 @@
           "sense": "clothed-in",
           "word": 0
         },
-        "gloss": "clothed",
+        "gloss": "dressed",
         "language": "he",
         "lemma": "לָבֵשׁ",
         "morph": "HVqsmsa",
@@ -140,7 +197,7 @@
           "sense": "clothed-in-linen-of",
           "word": 3
         },
-        "gloss": "linen",
+        "gloss": "in linen",
         "language": "he",
         "lemma": "בַּד",
         "morph": "HNcmpa",
@@ -156,7 +213,7 @@
           "existing": "mtn",
           "word": 0
         },
-        "gloss": "and loins his",
+        "gloss": "his waist",
         "language": "he",
         "lemma": "מַתְנַיִם",
         "morph": "HC/Ncmdc/Sp3ms",
@@ -172,7 +229,7 @@
           "existing": "7gr",
           "word": 0
         },
-        "gloss": "were girded",
+        "gloss": "girded",
         "language": "he",
         "lemma": "חָגַר",
         "morph": "HVqsmpa",
@@ -188,7 +245,7 @@
           "existing": "ktm",
           "word": 1
         },
-        "gloss": "with the gold of",
+        "gloss": "with gold from",
         "language": "he",
         "lemma": "כֶּתֶם",
         "morph": "HR/Ncmsc",

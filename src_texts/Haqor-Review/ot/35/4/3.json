@@ -1,6 +1,59 @@
 {
   "book": 35,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "I",
+        "position": 0
+      },
+      {
+        "gloss": "issued",
+        "position": 1
+      },
+      {
+        "gloss": "a decree",
+        "position": 2
+      },
+      {
+        "gloss": "to bring",
+        "position": 3
+      },
+      {
+        "gloss": "before me",
+        "position": 4
+      },
+      {
+        "gloss": "all",
+        "position": 5
+      },
+      {
+        "gloss": "the wise men of",
+        "position": 6
+      },
+      {
+        "gloss": "Babylon",
+        "position": 7
+      },
+      {
+        "gloss": "so that",
+        "position": 8
+      },
+      {
+        "gloss": "the interpretation of",
+        "position": 9
+      },
+      {
+        "gloss": "the dream",
+        "position": 10
+      },
+      {
+        "gloss": "they might make known to me",
+        "position": 11
+      }
+    ],
+    "translation": "[I|0] [issued|1] [a decree|2] [to bring|3] [all|5] [the wise men of|6] [Babylon|7] [before me|4] [so that|8] [they might make known to me|11] [the interpretation of|9] [the dream|10]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "and from me",
+        "gloss": "I",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AC/R/Sp1cs",
@@ -27,7 +80,7 @@
           "sense": "arc-be-set",
           "word": 1
         },
-        "gloss": "it was made",
+        "gloss": "issued",
         "language": "arc",
         "lemma": "שִׂים",
         "morph": "AVQp3ms",
@@ -47,6 +100,7 @@
         "language": "arc",
         "lemma": "טְעֵם",
         "morph": "ANcmsa",
+        "qualifier": "noun",
         "root": "טעמ",
         "segments": "טְעֵם"
       },
@@ -59,7 +113,7 @@
           "existing": "3ll",
           "word": 9
         },
-        "gloss": "to bring in",
+        "gloss": "to bring",
         "language": "arc",
         "lemma": "עֲלַל",
         "morph": "AR/Vhc",
@@ -91,11 +145,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "← all",
+        "gloss": "all",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "ATo/Ncmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "לְ/כֹל"
       },
       "position": 5,
@@ -112,7 +166,7 @@
         "language": "arc",
         "lemma": "חַכִּים",
         "morph": "ANcmpc",
-        "root": "חכמ",
+        "root": "חכימ",
         "segments": "חַכִּימֵי"
       },
       "position": 6,
@@ -141,11 +195,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "so that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 8,
@@ -173,7 +227,7 @@
           "existing": "7lm",
           "word": 2
         },
-        "gloss": "dream the",
+        "gloss": "the dream",
         "language": "arc",
         "lemma": "חֵלֶם",
         "morph": "ANcmsd/Td",
@@ -189,7 +243,7 @@
           "existing": "yd3",
           "word": 9
         },
-        "gloss": "they will make known to me",
+        "gloss": "they might make known to me",
         "language": "arc",
         "lemma": "יְדַע",
         "morph": "AVhi3mp/Sp1cs",

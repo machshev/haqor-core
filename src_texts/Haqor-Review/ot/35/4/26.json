@@ -1,6 +1,55 @@
 {
   "book": 35,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "At the end of",
+        "position": 0
+      },
+      {
+        "gloss": "months",
+        "position": 1
+      },
+      {
+        "gloss": "and two",
+        "position": 2
+      },
+      {
+        "gloss": "ten",
+        "position": 3
+      },
+      {
+        "gloss": "on the roof of",
+        "position": 4
+      },
+      {
+        "gloss": "palace",
+        "position": 5
+      },
+      {
+        "gloss": "the royal",
+        "position": 6
+      },
+      {
+        "gloss": "of",
+        "position": 7
+      },
+      {
+        "gloss": "Babylon",
+        "position": 8
+      },
+      {
+        "gloss": "walking",
+        "position": 9
+      },
+      {
+        "gloss": "he was",
+        "position": 10
+      }
+    ],
+    "translation": "[At the end of|0] [ten|3] [and two|2] [months|1] [he was|10] [walking|9] [on the roof of|4] [the royal|6] [palace|5] [of|7] [Babylon|8]."
+  },
   "source": "ot",
   "verse": 26,
   "words": [
@@ -11,11 +60,11 @@
           "sense": "end-of-time-arc",
           "word": 3
         },
-        "gloss": "to the end of",
+        "gloss": "At the end of",
         "language": "arc",
         "lemma": "קְצָת",
         "morph": "AR/Ncfsc",
-        "root": "קצה",
+        "root": "קצת",
         "segments": "לִ/קְצָת"
       },
       "position": 0,
@@ -45,11 +94,11 @@
           "sense": "two-with-twelve",
           "word": 11
         },
-        "gloss": "two plus",
+        "gloss": "and two",
         "language": "arc",
         "lemma": "תְּרֵין",
         "morph": "AAcmsc",
-        "root": "שנה",
+        "root": "תרינ",
         "segments": "תְּרֵי"
       },
       "position": 2,
@@ -78,11 +127,11 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "on",
+        "gloss": "on the roof of",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 4,
@@ -95,7 +144,7 @@
           "sense": "royal-palace",
           "word": 1
         },
-        "gloss": "the palace of",
+        "gloss": "palace",
         "language": "arc",
         "lemma": "הֵיכַל",
         "morph": "ANcmsc",
@@ -111,7 +160,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "kingdom the",
+        "gloss": "the royal",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "ANcfsd/Td",
@@ -131,7 +180,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AT",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 7,
@@ -161,7 +210,7 @@
           "sense": "walk",
           "word": 1
         },
-        "gloss": "walking about",
+        "gloss": "walking",
         "language": "arc",
         "lemma": "הֲלַךְ",
         "morph": "AVprmsa",
@@ -181,7 +230,7 @@
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqp3ms",
-        "root": "היה",
+        "root": "הוא",
         "segments": "הֲוָה"
       },
       "position": 10,

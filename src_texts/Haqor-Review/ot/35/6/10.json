@@ -1,6 +1,43 @@
 {
   "book": 35,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "very",
+        "position": 0
+      },
+      {
+        "gloss": "For reason",
+        "position": 1
+      },
+      {
+        "gloss": "this",
+        "position": 2
+      },
+      {
+        "gloss": "King",
+        "position": 3
+      },
+      {
+        "gloss": "Darius",
+        "position": 4
+      },
+      {
+        "gloss": "signed",
+        "position": 5
+      },
+      {
+        "gloss": "the document",
+        "position": 6
+      },
+      {
+        "gloss": "and the ban",
+        "position": 7
+      }
+    ],
+    "translation": "[For|1] [this|2] [very|0] [reason|1], [King|3] [Darius|4] [signed|5] [the document|6] [and the ban|7]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,11 +47,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "as to",
+        "gloss": "very",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AC/C",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּ/ל"
       },
       "position": 0,
@@ -26,7 +63,7 @@
           "existing": "qbl",
           "word": 2
         },
-        "gloss": "because",
+        "gloss": "For reason",
         "language": "arc",
         "lemma": "קֳבֵל",
         "morph": "AC",
@@ -46,7 +83,7 @@
         "language": "arc",
         "lemma": "דְּנָה",
         "morph": "AC",
-        "root": "זה",
+        "root": "דנה",
         "segments": "דְּנָה"
       },
       "position": 2,
@@ -58,7 +95,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "King",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -93,7 +130,7 @@
           },
           "word": 0
         },
-        "gloss": "he signed",
+        "gloss": "signed",
         "language": "arc",
         "lemma": "רְשַׁם",
         "morph": "AVqp3ms",
@@ -110,7 +147,7 @@
           "sense": "arc-written-decree",
           "word": 2
         },
-        "gloss": "writing the",
+        "gloss": "the document",
         "language": "arc",
         "lemma": "כְּתָב",
         "morph": "ANcmsd/Td",
@@ -126,7 +163,7 @@
           "existing": "2sr",
           "word": 7
         },
-        "gloss": "and prohibition the",
+        "gloss": "and the ban",
         "language": "arc",
         "lemma": "אֱסָר",
         "morph": "AC/Ncmsd/Td",

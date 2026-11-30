@@ -1,6 +1,75 @@
 {
   "book": 35,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "Nebuchadnezzar",
+        "position": 1
+      },
+      {
+        "gloss": "in rage",
+        "position": 2
+      },
+      {
+        "gloss": "and fury",
+        "position": 3
+      },
+      {
+        "gloss": "ordered",
+        "position": 4
+      },
+      {
+        "gloss": "to be brought in",
+        "position": 5
+      },
+      {
+        "gloss": "Shadrach",
+        "position": 6
+      },
+      {
+        "gloss": "Meshach",
+        "position": 7
+      },
+      {
+        "gloss": "and Abed",
+        "position": 8
+      },
+      {
+        "gloss": "nego",
+        "position": 9
+      },
+      {
+        "gloss": "Then",
+        "position": 10
+      },
+      {
+        "gloss": "men",
+        "position": 11
+      },
+      {
+        "gloss": "these",
+        "position": 12
+      },
+      {
+        "gloss": "were brought",
+        "position": 13
+      },
+      {
+        "gloss": "before",
+        "position": 14
+      },
+      {
+        "gloss": "the king",
+        "position": 15
+      }
+    ],
+    "translation": "[Then|0] [Nebuchadnezzar|1], [in rage|2] [and fury|3], [ordered|4] [Shadrach|6], [Meshach|7], [and Abed|8]-[nego|9] [to be brought in|5]. [Then|10] [these|12] [men|11] [were brought|13] [before|14] [the king|15]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -8,14 +77,13 @@
       "analysis": {
         "entry": {
           "existing": "2z",
-          "sense": "then-thereupon",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AR/D",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "בֵּ/אדַיִן"
       },
       "position": 0,
@@ -62,11 +130,11 @@
           "sense": "fury",
           "word": 2
         },
-        "gloss": "and anger",
+        "gloss": "and fury",
         "language": "arc",
         "lemma": "חֱמָא",
         "morph": "AC/Ncfsa",
-        "root": "יחמ",
+        "root": "חמא",
         "segments": "וַ/חֲמָה"
       },
       "position": 3,
@@ -78,7 +146,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "he said",
+        "gloss": "ordered",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AVqp3ms",
@@ -92,10 +160,9 @@
       "analysis": {
         "entry": {
           "existing": "2th",
-          "sense": "bring-2",
           "word": 1
         },
-        "gloss": "to bring",
+        "gloss": "to be brought in",
         "language": "arc",
         "lemma": "אֲתָה",
         "morph": "AR/Vhc",
@@ -113,7 +180,7 @@
           },
           "word": 0
         },
-        "gloss": "← Shadrach",
+        "gloss": "Shadrach",
         "language": "arc",
         "lemma": "שַׁדְרַךְ",
         "morph": "ATo/Np",
@@ -151,7 +218,7 @@
           },
           "word": 0
         },
-        "gloss": "and Abed-",
+        "gloss": "and Abed",
         "language": "arc",
         "lemma": "עֲבֵד נְגוֹ",
         "morph": "AC/Np",
@@ -169,7 +236,7 @@
           },
           "word": 0
         },
-        "gloss": "-nego",
+        "gloss": "nego",
         "language": "arc",
         "lemma": "עֲבֵד נְגוֹ",
         "morph": "ANp",
@@ -183,14 +250,13 @@
       "analysis": {
         "entry": {
           "existing": "2z",
-          "sense": "then-thereupon",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AR/D",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "בֵּ/אדַיִן"
       },
       "position": 10,
@@ -202,7 +268,7 @@
           "existing": "gbr",
           "word": 7
         },
-        "gloss": "men the",
+        "gloss": "men",
         "language": "arc",
         "lemma": "גְּבַר",
         "morph": "ANcmpd/Td",
@@ -232,10 +298,9 @@
       "analysis": {
         "entry": {
           "existing": "2th",
-          "sense": "bring-2",
           "word": 1
         },
-        "gloss": "they were brought",
+        "gloss": "were brought",
         "language": "arc",
         "lemma": "אֲתָה",
         "morph": "AVHp3mp",
@@ -267,7 +332,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",

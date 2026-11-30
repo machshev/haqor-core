@@ -1,6 +1,107 @@
 {
   "book": 35,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "I wanted",
+        "position": 1
+      },
+      {
+        "gloss": "to know the truth",
+        "position": 2
+      },
+      {
+        "gloss": "about",
+        "position": 3
+      },
+      {
+        "gloss": "beast",
+        "position": 4
+      },
+      {
+        "gloss": "the fourth",
+        "position": 5
+      },
+      {
+        "gloss": "which",
+        "position": 6
+      },
+      {
+        "gloss": "was",
+        "position": 7
+      },
+      {
+        "gloss": "different",
+        "position": 8
+      },
+      {
+        "gloss": "from",
+        "position": 9
+      },
+      {
+        "gloss": "all the others",
+        "position": 10
+      },
+      {
+        "gloss": "terrifying",
+        "position": 11
+      },
+      {
+        "gloss": "and exceedingly",
+        "position": 12
+      },
+      {
+        "gloss": "Its teeth were",
+        "position": 13
+      },
+      {
+        "gloss": "of",
+        "position": 14
+      },
+      {
+        "gloss": "iron",
+        "position": 15
+      },
+      {
+        "gloss": "and its claws",
+        "position": 16
+      },
+      {
+        "gloss": "of",
+        "position": 17
+      },
+      {
+        "gloss": "bronze",
+        "position": 18
+      },
+      {
+        "gloss": "It devoured",
+        "position": 19
+      },
+      {
+        "gloss": "crushed",
+        "position": 20
+      },
+      {
+        "gloss": "and what remained",
+        "position": 21
+      },
+      {
+        "gloss": "with its feet",
+        "position": 22
+      },
+      {
+        "gloss": "trampled",
+        "position": 23
+      }
+    ],
+    "translation": "[Then|0] [I wanted|1] [to know the truth|2] [about|3] [the fourth|5] [beast|4], [which|6] [was|7] [different|8] [from|9] [all the others|10] [and exceedingly|12] [terrifying|11]. [Its teeth were|13] [of|14] [iron|15] [and its claws|16] [of|17] [bronze|18]. [It devoured|19], [crushed|20] [and|21] [trampled|23] [what remained|21] [with its feet|22]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,11 +111,11 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AD",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "אֱדַיִן"
       },
       "position": 0,
@@ -27,7 +128,7 @@
           "sense": "wish-desire-to-do",
           "word": 2
         },
-        "gloss": "I desired",
+        "gloss": "I wanted",
         "language": "arc",
         "lemma": "צְבָא",
         "morph": "AVqp1cs",
@@ -44,7 +145,7 @@
           "sense": "learn-for-certain",
           "word": 2
         },
-        "gloss": "to make certain",
+        "gloss": "to know the truth",
         "language": "arc",
         "lemma": "יְצַב",
         "morph": "AR/Vpc",
@@ -60,11 +161,11 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "concerning",
+        "gloss": "about",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 3,
@@ -76,11 +177,11 @@
           "existing": "7yh",
           "word": 11
         },
-        "gloss": "beast the",
+        "gloss": "beast",
         "language": "arc",
         "lemma": "חֵיוָא",
         "morph": "ANcfsd/Td",
-        "root": "חיה",
+        "root": "חיוא",
         "segments": "חֵיוְתָ/א"
       },
       "position": 4,
@@ -93,7 +194,7 @@
           "sense": "aramaic-fourth",
           "word": 9
         },
-        "gloss": "fourth",
+        "gloss": "the fourth",
         "language": "arc",
         "lemma": "רְבִיעָי",
         "morph": "AAofsd/Td",
@@ -113,7 +214,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 6,
@@ -125,11 +226,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "it was",
+        "gloss": "was",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqp3fs",
-        "root": "היה",
+        "root": "הוא",
         "segments": "הֲוָת"
       },
       "position": 7,
@@ -146,7 +247,7 @@
         "language": "arc",
         "lemma": "שְׁנָא",
         "morph": "AVqrfsa",
-        "root": "שנה",
+        "root": "שנא",
         "segments": "שָׁנְיָה"
       },
       "position": 8,
@@ -174,11 +275,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "all of them",
+        "gloss": "all the others",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "ANcmsc/Sp3fs",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּלְּ/הֵין"
       },
       "position": 10,
@@ -192,7 +293,7 @@
           },
           "word": 0
         },
-        "gloss": "it was terrible",
+        "gloss": "terrifying",
         "language": "arc",
         "lemma": "דְּחַל",
         "morph": "AVQsfsa",
@@ -209,11 +310,11 @@
           "sense": "exceedingly",
           "word": 9
         },
-        "gloss": "exceedingly",
+        "gloss": "and exceedingly",
         "language": "arc",
         "lemma": "יַתִּיר",
         "morph": "AAafsa",
-        "root": "יתר",
+        "root": "יתיר",
         "segments": "יַתִּירָה"
       },
       "position": 12,
@@ -226,7 +327,7 @@
           "sense": "tooth-2",
           "word": 5
         },
-        "gloss": "tooth its",
+        "gloss": "Its teeth were",
         "language": "arc",
         "lemma": "שֵׁן",
         "morph": "ANcfsc/Sp3fs",
@@ -246,7 +347,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 14,
@@ -262,7 +363,7 @@
         "language": "arc",
         "lemma": "פַּרְזֶל",
         "morph": "ANcmsa",
-        "root": "ברזל",
+        "root": "פרזל",
         "segments": "פַרְזֶל"
       },
       "position": 15,
@@ -276,7 +377,7 @@
           },
           "word": 11
         },
-        "gloss": "and claws its",
+        "gloss": "and its claws",
         "language": "arc",
         "lemma": "טְפַר",
         "morph": "AC/Ncfpc/Sp3fs",
@@ -296,7 +397,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 17,
@@ -326,7 +427,7 @@
           "sense": "devour-of-beasts-of",
           "word": 8
         },
-        "gloss": "it was devouring",
+        "gloss": "It devoured",
         "language": "arc",
         "lemma": "אֲכַל",
         "morph": "AVqrfsa",
@@ -344,7 +445,7 @@
           },
           "word": 3
         },
-        "gloss": "it was shattering",
+        "gloss": "crushed",
         "language": "arc",
         "lemma": "דְּקַק",
         "morph": "AVarfsa",
@@ -361,7 +462,7 @@
           "sense": "the-rest-remainder",
           "word": 3
         },
-        "gloss": "and rest the",
+        "gloss": "and what remained",
         "language": "arc",
         "lemma": "שְׁאָר",
         "morph": "AC/Ncmsd/Td",
@@ -378,7 +479,7 @@
           "sense": "arc-foot",
           "word": 3
         },
-        "gloss": "with feet its",
+        "gloss": "with its feet",
         "language": "arc",
         "lemma": "רְגַל",
         "morph": "AR/Ncfpc/Sp3fs",
@@ -395,7 +496,7 @@
           "sense": "trample",
           "word": 1
         },
-        "gloss": "it was trampling",
+        "gloss": "trampled",
         "language": "arc",
         "lemma": "רְפַס",
         "morph": "AVqrfsa",

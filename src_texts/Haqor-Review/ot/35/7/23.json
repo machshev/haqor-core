@@ -1,6 +1,83 @@
 {
   "book": 35,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "This is what",
+        "position": 0
+      },
+      {
+        "gloss": "he said",
+        "position": 1
+      },
+      {
+        "gloss": "beast",
+        "position": 2
+      },
+      {
+        "gloss": "The fourth",
+        "position": 3
+      },
+      {
+        "gloss": "kingdom",
+        "position": 4
+      },
+      {
+        "gloss": "a fourth",
+        "position": 5
+      },
+      {
+        "gloss": "will be",
+        "position": 6
+      },
+      {
+        "gloss": "on earth",
+        "position": 7
+      },
+      {
+        "gloss": "which",
+        "position": 8
+      },
+      {
+        "gloss": "will differ",
+        "position": 9
+      },
+      {
+        "gloss": "from",
+        "position": 10
+      },
+      {
+        "gloss": "all",
+        "position": 11
+      },
+      {
+        "gloss": "other kingdoms",
+        "position": 12
+      },
+      {
+        "gloss": "It will devour",
+        "position": 13
+      },
+      {
+        "gloss": "the whole",
+        "position": 14
+      },
+      {
+        "gloss": "earth",
+        "position": 15
+      },
+      {
+        "gloss": "trample it",
+        "position": 16
+      },
+      {
+        "gloss": "and crush it",
+        "position": 17
+      }
+    ],
+    "translation": "[This is what|0] [he said|1]: ‘[The fourth|3] [beast|2] [will be|6] [a fourth|5] [kingdom|4] [on earth|7], [which|8] [will differ|9] [from|10] [all|11] [other kingdoms|12]. [It will devour|13] [the whole|14] [earth|15], [trample it|16] [and crush it|17]."
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -11,7 +88,7 @@
           "sense": "thus-introducing-speech-or",
           "word": 8
         },
-        "gloss": "as follows",
+        "gloss": "This is what",
         "language": "arc",
         "lemma": "כֵּן",
         "morph": "AAampa",
@@ -44,11 +121,11 @@
           "sense": "arc-beast-kingdom",
           "word": 11
         },
-        "gloss": "beast the",
+        "gloss": "beast",
         "language": "arc",
         "lemma": "חֵיוָא",
         "morph": "ANcfsd/Td",
-        "root": "חיה",
+        "root": "חיוא",
         "segments": "חֵיוְתָ/א"
       },
       "position": 2,
@@ -58,10 +135,9 @@
       "analysis": {
         "entry": {
           "existing": "rb3",
-          "sense": "aramaic-fourth",
           "word": 9
         },
-        "gloss": "fourth",
+        "gloss": "The fourth",
         "language": "arc",
         "lemma": "רְבִיעָי",
         "morph": "AAofsd/Td",
@@ -77,7 +153,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "a kingdom",
+        "gloss": "kingdom",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "ANcfsa",
@@ -91,10 +167,9 @@
       "analysis": {
         "entry": {
           "existing": "rb3",
-          "sense": "aramaic-fourth",
           "word": 9
         },
-        "gloss": "fourth the",
+        "gloss": "a fourth",
         "language": "arc",
         "lemma": "רְבִיעָי",
         "morph": "AAofsd/Td",
@@ -110,11 +185,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "it will be",
+        "gloss": "will be",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqi3fs",
-        "root": "היה",
+        "root": "הוא",
         "segments": "תֶּהֱוֵא"
       },
       "position": 6,
@@ -124,14 +199,13 @@
       "analysis": {
         "entry": {
           "existing": "2r9",
-          "sense": "earth-land",
           "word": 1
         },
-        "gloss": "on earth the",
+        "gloss": "on earth",
         "language": "arc",
         "lemma": "אֲרַע",
         "morph": "AR/Ncfsd/Td",
-        "root": "ארצ",
+        "root": "ארע",
         "segments": "בְ/אַרְעָ/א"
       },
       "position": 7,
@@ -147,7 +221,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 8,
@@ -160,11 +234,11 @@
           "sense": "be-changed-participle-different",
           "word": 8
         },
-        "gloss": "it will be different",
+        "gloss": "will differ",
         "language": "arc",
         "lemma": "שְׁנָא",
         "morph": "AVqi3fs",
-        "root": "שנה",
+        "root": "שנא",
         "segments": "תִשְׁנֵא"
       },
       "position": 9,
@@ -191,14 +265,13 @@
       "analysis": {
         "entry": {
           "existing": "kll",
-          "sense": "all-every",
           "word": 8
         },
         "gloss": "all",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AVqi3fs",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּל"
       },
       "position": 11,
@@ -210,7 +283,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "kingdoms the",
+        "gloss": "other kingdoms",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "ANcfpd/Td",
@@ -227,7 +300,7 @@
           "sense": "devour-of-beasts-of",
           "word": 8
         },
-        "gloss": "so it may devour",
+        "gloss": "It will devour",
         "language": "arc",
         "lemma": "אֲכַל",
         "morph": "AC/Vqi3fs",
@@ -241,14 +314,13 @@
       "analysis": {
         "entry": {
           "existing": "kll",
-          "sense": "all-every",
           "word": 8
         },
-        "gloss": "all",
+        "gloss": "the whole",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "ANcmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּל"
       },
       "position": 14,
@@ -258,14 +330,13 @@
       "analysis": {
         "entry": {
           "existing": "2r9",
-          "sense": "earth-land",
           "word": 1
         },
-        "gloss": "earth the",
+        "gloss": "earth",
         "language": "arc",
         "lemma": "אֲרַע",
         "morph": "ANcfsd/Td",
-        "root": "ארצ",
+        "root": "ארע",
         "segments": "אַרְעָ/א"
       },
       "position": 15,
@@ -279,7 +350,7 @@
           },
           "word": 4
         },
-        "gloss": "and it will tread down it",
+        "gloss": "trample it",
         "language": "arc",
         "lemma": "דּוּשׁ",
         "morph": "AC/Vqi3fs/Sp3fs",
@@ -297,7 +368,7 @@
           },
           "word": 3
         },
-        "gloss": "and it will shatter it",
+        "gloss": "and crush it",
         "language": "arc",
         "lemma": "דְּקַק",
         "morph": "AC/Vai3fs/Sp3fs",

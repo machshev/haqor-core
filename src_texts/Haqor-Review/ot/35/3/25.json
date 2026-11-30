@@ -1,6 +1,95 @@
 {
   "book": 35,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He replied",
+        "position": 0
+      },
+      {
+        "gloss": "and said",
+        "position": 1
+      },
+      {
+        "gloss": "Look",
+        "position": 2
+      },
+      {
+        "gloss": "I",
+        "position": 3
+      },
+      {
+        "gloss": "see",
+        "position": 4
+      },
+      {
+        "gloss": "men",
+        "position": 5
+      },
+      {
+        "gloss": "four",
+        "position": 6
+      },
+      {
+        "gloss": "unbound",
+        "position": 7
+      },
+      {
+        "gloss": "and walking about",
+        "position": 8
+      },
+      {
+        "gloss": "in the midst of",
+        "position": 9
+      },
+      {
+        "gloss": "the fire",
+        "position": 10
+      },
+      {
+        "gloss": "injury",
+        "position": 11
+      },
+      {
+        "gloss": "no",
+        "position": 12
+      },
+      {
+        "gloss": "There is",
+        "position": 13
+      },
+      {
+        "gloss": "on them",
+        "position": 14
+      },
+      {
+        "gloss": "and the appearance",
+        "position": 15
+      },
+      {
+        "gloss": "of",
+        "position": 16
+      },
+      {
+        "gloss": "the fourth",
+        "position": 17
+      },
+      {
+        "gloss": "is like",
+        "position": 18
+      },
+      {
+        "gloss": "a son of",
+        "position": 19
+      },
+      {
+        "gloss": "the gods",
+        "position": 20
+      }
+    ],
+    "translation": "[He replied|0] [and said|1], “[Look|2]! [I|3] [see|4] [four|6] [men|5] [unbound|7] [and walking about|8] [in the midst of|9] [the fire|10]. [There is|13] [no|12] [injury|11] [on them|14], [and the appearance|15] [of|16] [the fourth|17] [is like|18] [a son of|19] [the gods|20].”"
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "3nh",
           "word": 8
         },
-        "gloss": "he was replying",
+        "gloss": "He replied",
         "language": "arc",
         "lemma": "עֲנָה",
         "morph": "AVqrmsa",
@@ -26,7 +115,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "and he was saying",
+        "gloss": "and said",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AC/Vqrmsa",
@@ -44,7 +133,7 @@
           },
           "word": 2
         },
-        "gloss": "look!",
+        "gloss": "Look",
         "language": "arc",
         "lemma": "הָא",
         "morph": "ATm",
@@ -65,7 +154,7 @@
         "language": "arc",
         "lemma": "אֲנָה",
         "morph": "APp1cs",
-        "root": "אני",
+        "root": "אנה",
         "segments": "אֲנָה"
       },
       "position": 3,
@@ -78,7 +167,7 @@
           "sense": "aramaic-see",
           "word": 1
         },
-        "gloss": "am seeing",
+        "gloss": "see",
         "language": "arc",
         "lemma": "חֲזָה",
         "morph": "AVqrmsa",
@@ -128,7 +217,7 @@
           "existing": "xrh",
           "word": 2
         },
-        "gloss": "loosed",
+        "gloss": "unbound",
         "language": "arc",
         "lemma": "שְׁרָא",
         "morph": "AVQsmpa",
@@ -145,7 +234,7 @@
           "sense": "walk-about-2",
           "word": 1
         },
-        "gloss": "they are walking",
+        "gloss": "and walking about",
         "language": "arc",
         "lemma": "הֲלַךְ",
         "morph": "AVarmpa",
@@ -165,7 +254,7 @@
         "language": "arc",
         "lemma": "גַּו",
         "morph": "AR/Ncmsc",
-        "root": "גוה",
+        "root": "גו",
         "segments": "בְּ/גוֹא"
       },
       "position": 9,
@@ -177,7 +266,7 @@
           "existing": "nwr",
           "word": 2
         },
-        "gloss": "fire the",
+        "gloss": "the fire",
         "language": "arc",
         "lemma": "נוּר",
         "morph": "ANcbsd/Td",
@@ -194,7 +283,7 @@
           "sense": "injury",
           "word": 12
         },
-        "gloss": "and hurt",
+        "gloss": "injury",
         "language": "arc",
         "lemma": "חֲבָל",
         "morph": "AC/Ncmsa",
@@ -210,7 +299,7 @@
           "existing": "l2",
           "word": 3
         },
-        "gloss": "not",
+        "gloss": "no",
         "language": "arc",
         "lemma": "לָא",
         "morph": "ATn",
@@ -226,11 +315,11 @@
           "existing": "yx",
           "word": 1
         },
-        "gloss": "there",
+        "gloss": "There is",
         "language": "arc",
         "lemma": "אִיתַי",
         "morph": "ATa",
-        "root": "יש",
+        "root": "איתי",
         "segments": "אִיתַי"
       },
       "position": 13,
@@ -242,7 +331,7 @@
           "existing": "b",
           "word": 2
         },
-        "gloss": "is on them",
+        "gloss": "on them",
         "language": "arc",
         "lemma": "בְּ",
         "morph": "AR/Sp3mp",
@@ -259,11 +348,11 @@
           "sense": "appearance",
           "word": 9
         },
-        "gloss": "and appearance his",
+        "gloss": "and the appearance",
         "language": "arc",
         "lemma": "רֵו",
         "morph": "AC/Ncmsc/Sp3ms",
-        "root": "ראה",
+        "root": "רו",
         "segments": "וְ/רֵוֵ/הּ"
       },
       "position": 15,
@@ -279,7 +368,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 16,
@@ -292,7 +381,7 @@
           "sense": "aramaic-fourth",
           "word": 9
         },
-        "gloss": "fourth the",
+        "gloss": "the fourth",
         "language": "arc",
         "lemma": "רְבִיעָי",
         "morph": "AAomsd/Td",
@@ -326,11 +415,11 @@
           "sense": "bar-kind",
           "word": 3
         },
-        "gloss": "← a son of",
+        "gloss": "a son of",
         "language": "arc",
         "lemma": "בַּר",
         "morph": "AR/Ncmsc",
-        "root": "בנה",
+        "root": "בר",
         "segments": "לְ/בַר"
       },
       "position": 19,

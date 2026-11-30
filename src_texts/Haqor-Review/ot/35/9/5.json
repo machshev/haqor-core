@@ -1,6 +1,39 @@
 {
   "book": 35,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "we have sinned",
+        "position": 0
+      },
+      {
+        "gloss": "and done wrong",
+        "position": 1
+      },
+      {
+        "gloss": "We have acted wickedly",
+        "position": 2
+      },
+      {
+        "gloss": "and rebelled",
+        "position": 3
+      },
+      {
+        "gloss": "turning aside",
+        "position": 4
+      },
+      {
+        "gloss": "from your commandments",
+        "position": 5
+      },
+      {
+        "gloss": "and your judgments",
+        "position": 6
+      }
+    ],
+    "translation": "[we have sinned|0] [and done wrong|1]. [We have acted wickedly|2] [and rebelled|3], [turning aside|4] [from your commandments|5] [and your judgments|6]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -28,7 +61,7 @@
           "sense": "qal-do-wrong",
           "word": 1
         },
-        "gloss": "and we have committed iniquity",
+        "gloss": "and done wrong",
         "language": "he",
         "lemma": "עָוָה",
         "morph": "HC/Vqp1cp",
@@ -45,7 +78,7 @@
           "sense": "hiphil-act-wickedly",
           "word": 1
         },
-        "gloss": "we have acted wickedly",
+        "gloss": "We have acted wickedly",
         "language": "he",
         "lemma": "רָשַׁע",
         "morph": "HVhp1cp",
@@ -61,7 +94,7 @@
           "existing": "mrd",
           "word": 0
         },
-        "gloss": "and we have rebelled",
+        "gloss": "and rebelled",
         "language": "he",
         "lemma": "מָרַד",
         "morph": "HC/Vqp1cp",
@@ -78,7 +111,7 @@
           "sense": "turn-aside-from-way",
           "word": 0
         },
-        "gloss": "and we have turned aside",
+        "gloss": "turning aside",
         "language": "he",
         "lemma": "סוּר",
         "morph": "HC/Vqa",
@@ -94,7 +127,7 @@
           "existing": "9wh",
           "word": 1
         },
-        "gloss": "from commandments your",
+        "gloss": "from your commandments",
         "language": "he",
         "lemma": "מִצְוָה",
         "morph": "HR/Ncfpc/Sp2ms",
@@ -111,7 +144,7 @@
           "sense": "mishpat-ordinance",
           "word": 0
         },
-        "gloss": "and from judgments your",
+        "gloss": "and your judgments",
         "language": "he",
         "lemma": "מִשְׁפָּט",
         "morph": "HC/R/Ncmpc/Sp2ms",

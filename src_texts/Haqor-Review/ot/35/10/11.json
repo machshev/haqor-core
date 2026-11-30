@@ -1,6 +1,111 @@
 {
   "book": 35,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He said",
+        "position": 0
+      },
+      {
+        "gloss": "to me",
+        "position": 1
+      },
+      {
+        "gloss": "Daniel",
+        "position": 2
+      },
+      {
+        "gloss": "you man",
+        "position": 3
+      },
+      {
+        "gloss": "greatly beloved",
+        "position": 4
+      },
+      {
+        "gloss": "understand",
+        "position": 5
+      },
+      {
+        "gloss": "the words",
+        "position": 6
+      },
+      {
+        "gloss": "that",
+        "position": 7
+      },
+      {
+        "gloss": "I",
+        "position": 8
+      },
+      {
+        "gloss": "am speaking",
+        "position": 9
+      },
+      {
+        "gloss": "to you",
+        "position": 10
+      },
+      {
+        "gloss": "Stand",
+        "position": 11
+      },
+      {
+        "gloss": "in",
+        "position": 12
+      },
+      {
+        "gloss": "your place",
+        "position": 13
+      },
+      {
+        "gloss": "for",
+        "position": 14
+      },
+      {
+        "gloss": "now",
+        "position": 15
+      },
+      {
+        "gloss": "I have been sent",
+        "position": 16
+      },
+      {
+        "gloss": "to you",
+        "position": 17
+      },
+      {
+        "gloss": "When he spoke",
+        "position": 18
+      },
+      {
+        "gloss": "to me",
+        "position": 19
+      },
+      {
+        "gloss": "(object)",
+        "position": 20
+      },
+      {
+        "gloss": "words",
+        "position": 21
+      },
+      {
+        "gloss": "these",
+        "position": 22
+      },
+      {
+        "gloss": "I stood up",
+        "position": 23
+      },
+      {
+        "gloss": "trembling",
+        "position": 24
+      }
+    ],
+    "translation": "[He said|0] [to me|1], “[Daniel|2], [you|3] [greatly beloved|4] [man|3], [understand|5] [the words|6] [that|7] [I|8] [am speaking|9] [to you|10]. [Stand|11] [in|12] [your place|13], [for|14] [now|15] [I have been sent|16] [to you|17].” [When he spoke|18] {[(object)|20]} [these|22] [words|21] [to me|19], [I stood up|23] [trembling|24]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +115,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "He said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -42,7 +147,7 @@
           "existing": "ddaani2eel",
           "word": 0
         },
-        "gloss": "O Daniel",
+        "gloss": "Daniel",
         "language": "he",
         "lemma": "דָּנִאֵל",
         "morph": "HNp",
@@ -59,7 +164,7 @@
           "sense": "ish-of",
           "word": 0
         },
-        "gloss": "man of",
+        "gloss": "you man",
         "language": "he",
         "lemma": "אִישׁ",
         "morph": "HNcmsc",
@@ -76,7 +181,7 @@
           "sense": "preciousness",
           "word": 3
         },
-        "gloss": "preciousness",
+        "gloss": "greatly beloved",
         "language": "he",
         "lemma": "חֲמוּדָה",
         "morph": "HNcfpa",
@@ -124,7 +229,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -144,7 +249,7 @@
         "language": "he",
         "lemma": "אָנֹכִי",
         "morph": "HPp1cs",
-        "root": "אני",
+        "root": "אנכי",
         "segments": "אָנֹכִי"
       },
       "position": 8,
@@ -156,7 +261,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "am about to speak",
+        "gloss": "am speaking",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HVqrmsa",
@@ -186,10 +291,9 @@
       "analysis": {
         "entry": {
           "existing": "3md",
-          "sense": "stand-up",
           "word": 0
         },
-        "gloss": "and stand",
+        "gloss": "Stand",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HC/Vqv2ms",
@@ -205,7 +309,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "in",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -219,12 +323,12 @@
       "analysis": {
         "entry": {
           "existing": "3md",
-          "sense": "stand-up",
-          "word": 0
+          "sense": "standing-place",
+          "word": 2
         },
-        "gloss": "standing place your",
+        "gloss": "your place",
         "language": "he",
-        "lemma": "עָמַד",
+        "lemma": "עֹמֶד",
         "morph": "HNcmsc/Sp2ms",
         "root": "עמד",
         "segments": "עָמְדֶ/ךָ"
@@ -303,7 +407,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "and when spoke he",
+        "gloss": "When he spoke",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HC/R/Vpc/Sp3ms",
@@ -319,7 +423,7 @@
           "existing": "3mm",
           "word": 1
         },
-        "gloss": "with me",
+        "gloss": "to me",
         "language": "he",
         "lemma": "עִם",
         "morph": "HR/Sp1cs",
@@ -335,7 +439,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "(object)",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -351,7 +455,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "the word",
+        "gloss": "words",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HTd/Ncmsa",
@@ -367,7 +471,7 @@
           "existing": "zh",
           "word": 0
         },
-        "gloss": "this",
+        "gloss": "these",
         "language": "he",
         "lemma": "זֶה",
         "morph": "HTd/Pdxms",
@@ -381,7 +485,6 @@
       "analysis": {
         "entry": {
           "existing": "3md",
-          "sense": "stand-up",
           "word": 0
         },
         "gloss": "I stood up",

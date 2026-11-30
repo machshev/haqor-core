@@ -1,6 +1,71 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "Daniel",
+        "position": 1
+      },
+      {
+        "gloss": "replied",
+        "position": 2
+      },
+      {
+        "gloss": "with counsel",
+        "position": 3
+      },
+      {
+        "gloss": "and discretion",
+        "position": 4
+      },
+      {
+        "gloss": "to Arioch",
+        "position": 5
+      },
+      {
+        "gloss": "chief of",
+        "position": 6
+      },
+      {
+        "gloss": "the executioners",
+        "position": 7
+      },
+      {
+        "gloss": "of",
+        "position": 8
+      },
+      {
+        "gloss": "the king",
+        "position": 9
+      },
+      {
+        "gloss": "who",
+        "position": 10
+      },
+      {
+        "gloss": "had gone out",
+        "position": 11
+      },
+      {
+        "gloss": "to kill",
+        "position": 12
+      },
+      {
+        "gloss": "the wise men of",
+        "position": 13
+      },
+      {
+        "gloss": "Babylon",
+        "position": 14
+      }
+    ],
+    "translation": "[Then|0] [Daniel|1] [replied|2] [with counsel|3] [and discretion|4] [to Arioch|5], [chief of|6] [the executioners|7] [of|8] [the king|9], [who|10] [had gone out|11] [to kill|12] [the wise men of|13] [Babylon|14]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -11,11 +76,11 @@
           "sense": "then-thereupon",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AR/D",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "בֵּ/אדַיִן"
       },
       "position": 0,
@@ -44,11 +109,11 @@
           "sense": "return-a-word-answer",
           "word": 7
         },
-        "gloss": "he sent back",
+        "gloss": "replied",
         "language": "arc",
         "lemma": "תּוּב",
         "morph": "AVhp3ms",
-        "root": "שוב",
+        "root": "תוב",
         "segments": "הֲתִיב"
       },
       "position": 2,
@@ -61,11 +126,11 @@
           "sense": "arc-counsel-discretion",
           "word": 4
         },
-        "gloss": "counsel",
+        "gloss": "with counsel",
         "language": "arc",
         "lemma": "עֵטָא",
         "morph": "ANcfsa",
-        "root": "יעצ",
+        "root": "עטא",
         "segments": "עֵטָא"
       },
       "position": 3,
@@ -82,6 +147,7 @@
         "language": "arc",
         "lemma": "טְעֵם",
         "morph": "AC/Ncmsa",
+        "qualifier": "noun",
         "root": "טעמ",
         "segments": "וּ/טְעֵם"
       },
@@ -112,7 +178,7 @@
           "sense": "arc-chief",
           "word": 9
         },
-        "gloss": "the chief",
+        "gloss": "chief of",
         "language": "arc",
         "lemma": "רַב",
         "morph": "AAamsc",
@@ -129,7 +195,7 @@
           "sense": "royal-guard",
           "word": 6
         },
-        "gloss": "executioners the",
+        "gloss": "the executioners",
         "language": "arc",
         "lemma": "טַבָּח",
         "morph": "ANcmpd/Td",
@@ -149,7 +215,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 8,
@@ -161,7 +227,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -181,7 +247,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 10,
@@ -193,7 +259,7 @@
           "existing": "npq",
           "word": 0
         },
-        "gloss": "he went out",
+        "gloss": "had gone out",
         "language": "arc",
         "lemma": "נְפַק",
         "morph": "AVqp3ms",
@@ -227,11 +293,11 @@
           "existing": "7km",
           "word": 3
         },
-        "gloss": "← the wise men of",
+        "gloss": "the wise men of",
         "language": "arc",
         "lemma": "חַכִּים",
         "morph": "ATo/Ncmpc",
-        "root": "חכמ",
+        "root": "חכימ",
         "segments": "לְ/חַכִּימֵי"
       },
       "position": 13,

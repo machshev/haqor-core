@@ -1,6 +1,107 @@
 {
   "book": 35,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "Daniel",
+        "position": 1
+      },
+      {
+        "gloss": "was brought in",
+        "position": 2
+      },
+      {
+        "gloss": "before",
+        "position": 3
+      },
+      {
+        "gloss": "the king",
+        "position": 4
+      },
+      {
+        "gloss": "spoke",
+        "position": 5
+      },
+      {
+        "gloss": "The king",
+        "position": 6
+      },
+      {
+        "gloss": "and said",
+        "position": 7
+      },
+      {
+        "gloss": "to Daniel",
+        "position": 8
+      },
+      {
+        "gloss": "Are you",
+        "position": 9
+      },
+      {
+        "gloss": "the one",
+        "position": 10
+      },
+      {
+        "gloss": "called Daniel",
+        "position": 11
+      },
+      {
+        "gloss": "who is",
+        "position": 12
+      },
+      {
+        "gloss": "one of",
+        "position": 13
+      },
+      {
+        "gloss": "the people",
+        "position": 14
+      },
+      {
+        "gloss": "taken into exile",
+        "position": 15
+      },
+      {
+        "gloss": "from",
+        "position": 16
+      },
+      {
+        "gloss": "Judah",
+        "position": 17
+      },
+      {
+        "gloss": "whom",
+        "position": 18
+      },
+      {
+        "gloss": "brought",
+        "position": 19
+      },
+      {
+        "gloss": "the king",
+        "position": 20
+      },
+      {
+        "gloss": "my father",
+        "position": 21
+      },
+      {
+        "gloss": "from",
+        "position": 22
+      },
+      {
+        "gloss": "Judah",
+        "position": 23
+      }
+    ],
+    "translation": "[Then|0] [Daniel|1] [was brought in|2] [before|3] [the king|4]. [The king|6] [spoke|5] [and said|7] [to Daniel|8], “[Are you|9] [the one|10] [called Daniel|11], [who is|12] [one of|13] [the people|14] [taken into exile|15] [from|16] [Judah|17], [whom|18] [my father|21] [the king|20] [brought|19] [from|22] [Judah|23]?"
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,11 +111,11 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AR/D",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "בֵּ/אדַיִן"
       },
       "position": 0,
@@ -43,7 +144,7 @@
           "sense": "be-brought-in",
           "word": 9
         },
-        "gloss": "he was brought",
+        "gloss": "was brought in",
         "language": "arc",
         "lemma": "עֲלַל",
         "morph": "AVHp3ms",
@@ -75,7 +176,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -91,7 +192,7 @@
           "existing": "3nh",
           "word": 8
         },
-        "gloss": "was replying",
+        "gloss": "spoke",
         "language": "arc",
         "lemma": "עֲנָה",
         "morph": "AVqrmsa",
@@ -107,7 +208,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "The king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -123,7 +224,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "and was saying",
+        "gloss": "and said",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AC/Vqrmsa",
@@ -156,11 +257,11 @@
           "sense": "you-are-the-man",
           "word": 4
         },
-        "gloss": "you",
+        "gloss": "Are you",
         "language": "arc",
         "lemma": "אַנְתְּ",
         "morph": "APp2ms",
-        "root": "אנת",
+        "root": "אנתה",
         "segments": "אַנְתְּ"
       },
       "position": 9,
@@ -172,7 +273,7 @@
           "existing": "hw2",
           "word": 4
         },
-        "gloss": "he",
+        "gloss": "the one",
         "language": "arc",
         "lemma": "הוּא",
         "morph": "ATa",
@@ -188,7 +289,7 @@
           "existing": "ddaani2eel",
           "word": 0
         },
-        "gloss": "are Daniel",
+        "gloss": "called Daniel",
         "language": "arc",
         "lemma": "דָּנִאֵל",
         "morph": "ANp",
@@ -204,11 +305,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "who",
+        "gloss": "who is",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 12,
@@ -220,7 +321,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "is one of",
+        "gloss": "one of",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AR",
@@ -236,11 +337,11 @@
           "existing": "bnh",
           "word": 3
         },
-        "gloss": "the sons of",
+        "gloss": "the people",
         "language": "arc",
         "lemma": "בַּר",
         "morph": "ANcmpc",
-        "root": "בנה",
+        "root": "בר",
         "segments": "בְּנֵי"
       },
       "position": 14,
@@ -253,11 +354,11 @@
           "sense": "arc-exile",
           "word": 5
         },
-        "gloss": "exile the",
+        "gloss": "taken into exile",
         "language": "arc",
         "lemma": "גָּלוּ",
         "morph": "ANcfsd/Td",
-        "root": "גלה",
+        "root": "גלו",
         "segments": "גָלוּתָ/א"
       },
       "position": 15,
@@ -269,11 +370,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "of",
+        "gloss": "from",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 16,
@@ -305,7 +406,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 18,
@@ -317,7 +418,7 @@
           "existing": "2th",
           "word": 1
         },
-        "gloss": "he brought",
+        "gloss": "brought",
         "language": "arc",
         "lemma": "אֲתָה",
         "morph": "AVhp3ms",
@@ -333,7 +434,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -350,11 +451,11 @@
           "sense": "father-forefathers",
           "word": 3
         },
-        "gloss": "father my",
+        "gloss": "my father",
         "language": "arc",
         "lemma": "אַב",
         "morph": "ANcmsc/Sp1cs",
-        "root": "אבה",
+        "root": "אב",
         "segments": "אַבִ/י"
       },
       "position": 21,

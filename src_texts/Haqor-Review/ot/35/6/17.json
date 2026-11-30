@@ -1,6 +1,95 @@
 {
   "book": 35,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "the king",
+        "position": 1
+      },
+      {
+        "gloss": "gave the order",
+        "position": 2
+      },
+      {
+        "gloss": "and they brought",
+        "position": 3
+      },
+      {
+        "gloss": "Daniel",
+        "position": 4
+      },
+      {
+        "gloss": "and threw him",
+        "position": 5
+      },
+      {
+        "gloss": "into the den",
+        "position": 6
+      },
+      {
+        "gloss": "of",
+        "position": 7
+      },
+      {
+        "gloss": "lions",
+        "position": 8
+      },
+      {
+        "gloss": "spoke",
+        "position": 9
+      },
+      {
+        "gloss": "The king",
+        "position": 10
+      },
+      {
+        "gloss": "and said",
+        "position": 11
+      },
+      {
+        "gloss": "to Daniel",
+        "position": 12
+      },
+      {
+        "gloss": "Your God",
+        "position": 13
+      },
+      {
+        "gloss": "whom",
+        "position": 14
+      },
+      {
+        "gloss": "you",
+        "position": 15
+      },
+      {
+        "gloss": "render service",
+        "position": 16
+      },
+      {
+        "gloss": "to",
+        "position": 17
+      },
+      {
+        "gloss": "continually",
+        "position": 18
+      },
+      {
+        "gloss": "may he himself",
+        "position": 19
+      },
+      {
+        "gloss": "deliver you",
+        "position": 20
+      }
+    ],
+    "translation": "[Then|0] [the king|1] [gave the order|2], [and they brought|3] [Daniel|4] [and threw him|5] [into the den|6] [of|7] [lions|8]. [The king|10] [spoke|9] [and said|11] [to Daniel|12], “[Your God|13], [to|17] [whom|14] [you|15] [continually|18] [render service|16], [may he himself|19] [deliver you|20].”"
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,11 +99,11 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AR/D",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "בֵּ/אדַיִן"
       },
       "position": 0,
@@ -26,7 +115,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -42,7 +131,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "he said",
+        "gloss": "gave the order",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AVqp3ms",
@@ -74,7 +163,7 @@
           "existing": "ddaani2eel",
           "word": 0
         },
-        "gloss": "← Daniel",
+        "gloss": "Daniel",
         "language": "arc",
         "lemma": "דָּנִאֵל",
         "morph": "ATo/Np",
@@ -90,7 +179,7 @@
           "existing": "rmh",
           "word": 5
         },
-        "gloss": "and they threw him",
+        "gloss": "and threw him",
         "language": "arc",
         "lemma": "רְמָא",
         "morph": "AC/Vqp3mp",
@@ -107,7 +196,7 @@
           "sense": "den",
           "word": 2
         },
-        "gloss": "to den the",
+        "gloss": "into the den",
         "language": "arc",
         "lemma": "גֹּב",
         "morph": "AR/Ncmsd/Td",
@@ -127,7 +216,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 7,
@@ -139,7 +228,7 @@
           "existing": "2rh",
           "word": 1
         },
-        "gloss": "lions the",
+        "gloss": "lions",
         "language": "arc",
         "lemma": "אַרְיֵה",
         "morph": "ANcmpd/Td",
@@ -155,7 +244,7 @@
           "existing": "3nh",
           "word": 8
         },
-        "gloss": "was replying",
+        "gloss": "spoke",
         "language": "arc",
         "lemma": "עֲנָה",
         "morph": "AVqrmsa",
@@ -171,7 +260,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "The king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -187,7 +276,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "and was saying",
+        "gloss": "and said",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AC/Vqrmsa",
@@ -219,7 +308,7 @@
           "existing": "2lh",
           "word": 12
         },
-        "gloss": "God your",
+        "gloss": "Your God",
         "language": "arc",
         "lemma": "אֱלָהּ",
         "morph": "ANcmsc/Sp2ms",
@@ -239,7 +328,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 14,
@@ -256,7 +345,7 @@
         "language": "arc",
         "lemma": "אַנְתְּ",
         "morph": "APp2ms",
-        "root": "אנת",
+        "root": "אנתה",
         "segments": "אַנְתְּ"
       },
       "position": 15,
@@ -268,7 +357,7 @@
           "existing": "pl7",
           "word": 3
         },
-        "gloss": "are paying reverence",
+        "gloss": "render service",
         "language": "arc",
         "lemma": "פְּלַח",
         "morph": "AVqrmsa",
@@ -284,7 +373,7 @@
           "existing": "l",
           "word": 2
         },
-        "gloss": "to him",
+        "gloss": "to",
         "language": "arc",
         "lemma": "לְ",
         "morph": "ATo/Sp3ms",
@@ -301,11 +390,11 @@
           "sense": "continually-without-break",
           "word": 7
         },
-        "gloss": "in continuance",
+        "gloss": "continually",
         "language": "arc",
         "lemma": "תְּדִירָא",
         "morph": "AR/Ncfsd/Td",
-        "root": "דור",
+        "root": "תדירא",
         "segments": "בִּ/תְדִירָ/א"
       },
       "position": 18,
@@ -318,7 +407,7 @@
           "sense": "he-she-it",
           "word": 4
         },
-        "gloss": "he",
+        "gloss": "may he himself",
         "language": "arc",
         "lemma": "הוּא",
         "morph": "APp3ms",
@@ -335,11 +424,11 @@
           "sense": "deliver",
           "word": 4
         },
-        "gloss": "may he deliver you",
+        "gloss": "deliver you",
         "language": "arc",
         "lemma": "שֵׁיזִב",
         "morph": "AVei3ms/Sp2ms",
-        "root": "עזב",
+        "root": "שיזב",
         "segments": "יְשֵׁיזְבִנָּ/ךְ"
       },
       "position": 20,

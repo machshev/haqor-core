@@ -1,6 +1,51 @@
 {
   "book": 35,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "grew large",
+        "position": 0
+      },
+      {
+        "gloss": "The tree",
+        "position": 1
+      },
+      {
+        "gloss": "and strong",
+        "position": 2
+      },
+      {
+        "gloss": "Its height",
+        "position": 3
+      },
+      {
+        "gloss": "reached",
+        "position": 4
+      },
+      {
+        "gloss": "to heaven",
+        "position": 5
+      },
+      {
+        "gloss": "and it could be seen",
+        "position": 6
+      },
+      {
+        "gloss": "to the ends of",
+        "position": 7
+      },
+      {
+        "gloss": "the whole",
+        "position": 8
+      },
+      {
+        "gloss": "earth",
+        "position": 9
+      }
+    ],
+    "translation": "[The tree|1] [grew large|0] [and strong|2]. [Its height|3] [reached|4] [to heaven|5], [and it could be seen|6] [to the ends of|7] [the whole|8] [earth|9]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -11,7 +56,7 @@
           "sense": "grow-grow-great",
           "word": 8
         },
-        "gloss": "it grew great",
+        "gloss": "grew large",
         "language": "arc",
         "lemma": "רְבָה",
         "morph": "AVqp3ms",
@@ -28,11 +73,11 @@
           "sense": "tree",
           "word": 15
         },
-        "gloss": "tree the",
+        "gloss": "The tree",
         "language": "arc",
         "lemma": "אִילָן",
         "morph": "ANcmsd/Td",
-        "root": "אול",
+        "root": "אילנ",
         "segments": "אִילָנָ/א"
       },
       "position": 1,
@@ -46,7 +91,7 @@
           },
           "word": 5
         },
-        "gloss": "and it grew strong",
+        "gloss": "and strong",
         "language": "arc",
         "lemma": "תְּקֵף",
         "morph": "AC/Vqp3ms",
@@ -63,7 +108,7 @@
           "sense": "arc-height",
           "word": 12
         },
-        "gloss": "and height its",
+        "gloss": "Its height",
         "language": "arc",
         "lemma": "רוּם",
         "morph": "AC/Ncmsc/Sp3ms",
@@ -80,11 +125,11 @@
           "sense": "arc-reach",
           "word": 1
         },
-        "gloss": "it reached",
+        "gloss": "reached",
         "language": "arc",
         "lemma": "מְטָא",
         "morph": "AVqi3ms",
-        "root": "מצא",
+        "root": "מטא",
         "segments": "יִמְטֵא"
       },
       "position": 4,
@@ -97,11 +142,11 @@
           "sense": "arc-sky",
           "word": 1
         },
-        "gloss": "to heavens the",
+        "gloss": "to heaven",
         "language": "arc",
         "lemma": "שְׁמַיִן",
         "morph": "AR/Ncmpd/Td",
-        "root": "שמה",
+        "root": "שמינ",
         "segments": "לִ/שְׁמַיָּ/א"
       },
       "position": 5,
@@ -114,7 +159,7 @@
           "sense": "aramaic-sight",
           "word": 10
         },
-        "gloss": "and the sight of it",
+        "gloss": "and it could be seen",
         "language": "arc",
         "lemma": "חֲזוֹת",
         "morph": "AC/Ncfsc/Sp3ms",
@@ -131,7 +176,7 @@
           "sense": "end-limit-2",
           "word": 5
         },
-        "gloss": "was to the end of",
+        "gloss": "to the ends of",
         "language": "arc",
         "lemma": "סוֹף",
         "morph": "AR/Ncmsc",
@@ -147,11 +192,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "all",
+        "gloss": "the whole",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "ANcmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּל"
       },
       "position": 8,
@@ -163,11 +208,11 @@
           "existing": "2r9",
           "word": 1
         },
-        "gloss": "land the",
+        "gloss": "earth",
         "language": "arc",
         "lemma": "אֲרַע",
         "morph": "ANcfsd/Td",
-        "root": "ארצ",
+        "root": "ארע",
         "segments": "אַרְעָ/א"
       },
       "position": 9,

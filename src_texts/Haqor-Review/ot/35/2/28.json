@@ -1,6 +1,95 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But",
+        "position": 0
+      },
+      {
+        "gloss": "there is",
+        "position": 1
+      },
+      {
+        "gloss": "a God",
+        "position": 2
+      },
+      {
+        "gloss": "in heaven",
+        "position": 3
+      },
+      {
+        "gloss": "who reveals",
+        "position": 4
+      },
+      {
+        "gloss": "mysteries",
+        "position": 5
+      },
+      {
+        "gloss": "He has made known",
+        "position": 6
+      },
+      {
+        "gloss": "to King",
+        "position": 7
+      },
+      {
+        "gloss": "Nebuchadnezzar",
+        "position": 8
+      },
+      {
+        "gloss": "the things",
+        "position": 9
+      },
+      {
+        "gloss": "that",
+        "position": 10
+      },
+      {
+        "gloss": "will happen",
+        "position": 11
+      },
+      {
+        "gloss": "in the latter",
+        "position": 12
+      },
+      {
+        "gloss": "days",
+        "position": 13
+      },
+      {
+        "gloss": "Your dream",
+        "position": 14
+      },
+      {
+        "gloss": "and the visions",
+        "position": 15
+      },
+      {
+        "gloss": "in your head",
+        "position": 16
+      },
+      {
+        "gloss": "on",
+        "position": 17
+      },
+      {
+        "gloss": "your bed",
+        "position": 18
+      },
+      {
+        "gloss": "this",
+        "position": 19
+      },
+      {
+        "gloss": "was it",
+        "position": 20
+      }
+    ],
+    "translation": "[But|0] [there is|1] [a God|2] [in heaven|3] [who reveals|4] [mysteries|5]. [He has made known|6] [to King|7] [Nebuchadnezzar|8] [the things|9] [that|10] [will happen|11] [in the latter|12] [days|13]. [Your dream|14] [and the visions|15] [in your head|16] [on|17] [your bed|18]— [this|19] [was it|20]."
+  },
   "source": "ot",
   "verse": 28,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "brm",
           "word": 0
         },
-        "gloss": "nevertheless",
+        "gloss": "But",
         "language": "arc",
         "lemma": "בְּרַם",
         "morph": "AC",
@@ -26,11 +115,11 @@
           "existing": "yx",
           "word": 1
         },
-        "gloss": "there",
+        "gloss": "there is",
         "language": "arc",
         "lemma": "אִיתַי",
         "morph": "ATa",
-        "root": "יש",
+        "root": "איתי",
         "segments": "אִיתַי"
       },
       "position": 1,
@@ -42,7 +131,7 @@
           "existing": "2lh",
           "word": 12
         },
-        "gloss": "is a God",
+        "gloss": "a God",
         "language": "arc",
         "lemma": "אֱלָהּ",
         "morph": "ANcmsa",
@@ -59,11 +148,11 @@
           "sense": "arc-dwelling",
           "word": 1
         },
-        "gloss": "in heavens the",
+        "gloss": "in heaven",
         "language": "arc",
         "lemma": "שְׁמַיִן",
         "morph": "AR/Ncmpd/Td",
-        "root": "שמה",
+        "root": "שמינ",
         "segments": "בִּ/שְׁמַיָּ/א"
       },
       "position": 3,
@@ -80,7 +169,7 @@
         "language": "arc",
         "lemma": "גְּלָא",
         "morph": "AVqrmsa",
-        "root": "גלה",
+        "root": "גלא",
         "segments": "גָּלֵא"
       },
       "position": 4,
@@ -94,7 +183,7 @@
           },
           "word": 0
         },
-        "gloss": "secrets",
+        "gloss": "mysteries",
         "language": "arc",
         "lemma": "רָז",
         "morph": "ANcmpa",
@@ -112,7 +201,7 @@
           "sense": "make-known-declare",
           "word": 9
         },
-        "gloss": "and he has made known",
+        "gloss": "He has made known",
         "language": "arc",
         "lemma": "יְדַע",
         "morph": "AC/Vhp3ms",
@@ -128,7 +217,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "to king the",
+        "gloss": "to King",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "AR/Ncmsd/Td",
@@ -162,7 +251,7 @@
           "sense": "what-that-which",
           "word": 1
         },
-        "gloss": "what",
+        "gloss": "the things",
         "language": "arc",
         "lemma": "מָה",
         "morph": "APfxbs",
@@ -182,7 +271,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 10,
@@ -195,11 +284,11 @@
           "sense": "happen-2",
           "word": 2
         },
-        "gloss": "it will be",
+        "gloss": "will happen",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqi3ms",
-        "root": "היה",
+        "root": "הוא",
         "segments": "לֶהֱוֵא"
       },
       "position": 11,
@@ -212,7 +301,7 @@
           "sense": "arc-acharit-days",
           "word": 9
         },
-        "gloss": "at the end of",
+        "gloss": "in the latter",
         "language": "arc",
         "lemma": "אַחֲרִית",
         "morph": "AR/Ncfsc",
@@ -228,7 +317,7 @@
           "existing": "ywm",
           "word": 2
         },
-        "gloss": "days the",
+        "gloss": "days",
         "language": "arc",
         "lemma": "יוֹם",
         "morph": "ANcmpd/Td",
@@ -244,7 +333,7 @@
           "existing": "7lm",
           "word": 2
         },
-        "gloss": "dream your",
+        "gloss": "Your dream",
         "language": "arc",
         "lemma": "חֵלֶם",
         "morph": "ANcmsc/Sp2ms",
@@ -261,11 +350,11 @@
           "sense": "aramaic-vision",
           "word": 5
         },
-        "gloss": "and the visions of",
+        "gloss": "and the visions",
         "language": "arc",
         "lemma": "חֵזוּ",
         "morph": "AC/Ncmpc",
-        "root": "חזה",
+        "root": "חזו",
         "segments": "וְ/חֶזְוֵי"
       },
       "position": 15,
@@ -278,7 +367,7 @@
           "sense": "head",
           "word": 8
         },
-        "gloss": "head your",
+        "gloss": "in your head",
         "language": "arc",
         "lemma": "רֵאשׁ",
         "morph": "ANcmsc/Sp2ms",
@@ -298,7 +387,7 @@
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 17,
@@ -311,11 +400,11 @@
           "sense": "bed-where-the-king",
           "word": 4
         },
-        "gloss": "bed your",
+        "gloss": "your bed",
         "language": "arc",
         "lemma": "מִשְׁכַּב",
         "morph": "ANcmsc/Sp2ms",
-        "root": "שכב",
+        "root": "משכב",
         "segments": "מִשְׁכְּבָ/ךְ"
       },
       "position": 18,
@@ -328,11 +417,11 @@
           "sense": "this-thing-this-is",
           "word": 6
         },
-        "gloss": "is this",
+        "gloss": "this",
         "language": "arc",
         "lemma": "דְּנָה",
         "morph": "APdxms",
-        "root": "זה",
+        "root": "דנה",
         "segments": "דְּנָה"
       },
       "position": 19,
@@ -344,7 +433,7 @@
           "existing": "hw2",
           "word": 4
         },
-        "gloss": "it",
+        "gloss": "was it",
         "language": "arc",
         "lemma": "הוּא",
         "morph": "ATa",

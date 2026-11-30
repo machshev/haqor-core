@@ -1,6 +1,47 @@
 {
   "book": 35,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "was troubled",
+        "position": 0
+      },
+      {
+        "gloss": "my spirit",
+        "position": 1
+      },
+      {
+        "gloss": "As for me",
+        "position": 2
+      },
+      {
+        "gloss": "Daniel",
+        "position": 3
+      },
+      {
+        "gloss": "within",
+        "position": 4
+      },
+      {
+        "gloss": "my body",
+        "position": 5
+      },
+      {
+        "gloss": "and the visions",
+        "position": 6
+      },
+      {
+        "gloss": "in my mind",
+        "position": 7
+      },
+      {
+        "gloss": "terrified me",
+        "position": 8
+      }
+    ],
+    "translation": "[As for me|2], [Daniel|3], [my spirit|1] [was troubled|0] [within|4] [my body|5], [and the visions|6] [in my mind|7] [terrified me|8]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -12,7 +53,7 @@
           },
           "word": 0
         },
-        "gloss": "it was distressed",
+        "gloss": "was troubled",
         "language": "arc",
         "lemma": "כְּרָא",
         "morph": "AVip3fs",
@@ -30,7 +71,7 @@
           "sense": "spirit-mind",
           "word": 2
         },
-        "gloss": "spirit my",
+        "gloss": "my spirit",
         "language": "arc",
         "lemma": "רוּחַ",
         "morph": "ANcfsc/Sp1cs",
@@ -47,11 +88,11 @@
           "sense": "i-with-the-speaker",
           "word": 5
         },
-        "gloss": "I",
+        "gloss": "As for me",
         "language": "arc",
         "lemma": "אֲנָה",
         "morph": "APp1cs",
-        "root": "אני",
+        "root": "אנה",
         "segments": "אֲנָה"
       },
       "position": 2,
@@ -79,11 +120,11 @@
           "existing": "gwh",
           "word": 6
         },
-        "gloss": "in the midst of",
+        "gloss": "within",
         "language": "arc",
         "lemma": "גַּו",
         "morph": "AR/Ncmsc",
-        "root": "גוה",
+        "root": "גו",
         "segments": "בְּ/גוֹא"
       },
       "position": 4,
@@ -97,7 +138,7 @@
           },
           "word": 2
         },
-        "gloss": "the sheath",
+        "gloss": "my body",
         "language": "arc",
         "lemma": "נִדְנֵה",
         "morph": "ANcmsa",
@@ -114,11 +155,11 @@
           "sense": "aramaic-vision",
           "word": 5
         },
-        "gloss": "and the visions of",
+        "gloss": "and the visions",
         "language": "arc",
         "lemma": "חֵזוּ",
         "morph": "AC/Ncmpc",
-        "root": "חזה",
+        "root": "חזו",
         "segments": "וְ/חֶזְוֵי"
       },
       "position": 6,
@@ -131,7 +172,7 @@
           "sense": "head",
           "word": 8
         },
-        "gloss": "head my",
+        "gloss": "in my mind",
         "language": "arc",
         "lemma": "רֵאשׁ",
         "morph": "ANcmsc/Sp1cs",
@@ -147,7 +188,7 @@
           "existing": "bhl",
           "word": 1
         },
-        "gloss": "they alarmed me",
+        "gloss": "terrified me",
         "language": "arc",
         "lemma": "בְּהַל",
         "morph": "AVpi3mp/Sp1cs",

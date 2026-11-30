@@ -1,6 +1,147 @@
 {
   "book": 35,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "I therefore",
+        "position": 0
+      },
+      {
+        "gloss": "issue",
+        "position": 1
+      },
+      {
+        "gloss": "a decree",
+        "position": 2
+      },
+      {
+        "gloss": "that",
+        "position": 3
+      },
+      {
+        "gloss": "anyone of any",
+        "position": 4
+      },
+      {
+        "gloss": "people",
+        "position": 5
+      },
+      {
+        "gloss": "nation",
+        "position": 6
+      },
+      {
+        "gloss": "or language",
+        "position": 7
+      },
+      {
+        "gloss": "who",
+        "position": 8
+      },
+      {
+        "gloss": "speaks",
+        "position": 9
+      },
+      {
+        "gloss": "disrespectfully",
+        "position": 10
+      },
+      {
+        "gloss": "against",
+        "position": 11
+      },
+      {
+        "gloss": "the God",
+        "position": 12
+      },
+      {
+        "gloss": "of",
+        "position": 13
+      },
+      {
+        "gloss": "Shadrach",
+        "position": 14
+      },
+      {
+        "gloss": "Meshach",
+        "position": 15
+      },
+      {
+        "gloss": "and Abed",
+        "position": 16
+      },
+      {
+        "gloss": "nego",
+        "position": 17
+      },
+      {
+        "gloss": "limb from limb",
+        "position": 18
+      },
+      {
+        "gloss": "shall be torn",
+        "position": 19
+      },
+      {
+        "gloss": "and his house",
+        "position": 20
+      },
+      {
+        "gloss": "a rubbish heap",
+        "position": 21
+      },
+      {
+        "gloss": "shall be turned into",
+        "position": 22
+      },
+      {
+        "gloss": "very",
+        "position": 23
+      },
+      {
+        "gloss": "for the reason",
+        "position": 24
+      },
+      {
+        "gloss": "that",
+        "position": 25
+      },
+      {
+        "gloss": "no",
+        "position": 26
+      },
+      {
+        "gloss": "there is",
+        "position": 27
+      },
+      {
+        "gloss": "god",
+        "position": 28
+      },
+      {
+        "gloss": "other",
+        "position": 29
+      },
+      {
+        "gloss": "who",
+        "position": 30
+      },
+      {
+        "gloss": "can",
+        "position": 31
+      },
+      {
+        "gloss": "rescue",
+        "position": 32
+      },
+      {
+        "gloss": "like this",
+        "position": 33
+      }
+    ],
+    "translation": "[I therefore|0] [issue|1] [a decree|2] [that|3] [anyone of any|4] [people|5], [nation|6], [or language|7] [who|8] [speaks|9] [disrespectfully|10] [against|11] [the God|12] [of|13] [Shadrach|14], [Meshach|15], [and Abed|16]-[nego|17] [shall be torn|19] [limb from limb|18], [and his house|20] [shall be turned into|22] [a rubbish heap|21], [for the|24] [very|23] [reason|24] [that|25] [there is|27] [no|26] [other|29] [god|28] [who|30] [can|31] [rescue|32] [like this|33].”"
+  },
   "source": "ot",
   "verse": 29,
   "words": [
@@ -10,7 +151,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "and from me",
+        "gloss": "I therefore",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AC/R/Sp1cs",
@@ -27,7 +168,7 @@
           "sense": "arc-be-set",
           "word": 1
         },
-        "gloss": "it is made",
+        "gloss": "issue",
         "language": "arc",
         "lemma": "שִׂים",
         "morph": "AVQp3ms",
@@ -47,6 +188,7 @@
         "language": "arc",
         "lemma": "טְעֵם",
         "morph": "ANcmsa",
+        "qualifier": "noun",
         "root": "טעמ",
         "segments": "טְעֵם"
       },
@@ -57,14 +199,13 @@
       "analysis": {
         "entry": {
           "existing": "zh",
-          "sense": "that-what-is-known",
           "word": 10
         },
         "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 3,
@@ -76,11 +217,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "any",
+        "gloss": "anyone of any",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "ANcmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָל"
       },
       "position": 4,
@@ -97,7 +238,7 @@
         "language": "arc",
         "lemma": "עַם",
         "morph": "ANcmsa",
-        "root": "עממ",
+        "root": "עמ",
         "segments": "עַם"
       },
       "position": 5,
@@ -114,7 +255,7 @@
         "language": "arc",
         "lemma": "אֻמָּה",
         "morph": "ANcfsa",
-        "root": "אממ",
+        "root": "אמה",
         "segments": "אֻמָּה"
       },
       "position": 6,
@@ -126,7 +267,7 @@
           "existing": "lxn",
           "word": 2
         },
-        "gloss": "and language",
+        "gloss": "or language",
         "language": "arc",
         "lemma": "לִשָּׁן",
         "morph": "AC/Ncmsa",
@@ -140,14 +281,13 @@
       "analysis": {
         "entry": {
           "existing": "zh",
-          "sense": "that-what-is-known",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "who",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 8,
@@ -159,7 +299,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "it will say",
+        "gloss": "speaks",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AVqi3ms",
@@ -175,7 +315,7 @@
           "existing": "xlh",
           "word": 10
         },
-        "gloss": "negligence",
+        "gloss": "disrespectfully",
         "language": "arc",
         "lemma": "שָׁלוּ",
         "morph": "ANcfsa",
@@ -195,7 +335,7 @@
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 11,
@@ -207,7 +347,7 @@
           "existing": "2lh",
           "word": 12
         },
-        "gloss": "God their",
+        "gloss": "the God",
         "language": "arc",
         "lemma": "אֱלָהּ",
         "morph": "ANcmsc/Sp3mp",
@@ -221,14 +361,13 @@
       "analysis": {
         "entry": {
           "existing": "zh",
-          "sense": "that-what-is-known",
           "word": 10
         },
         "gloss": "of",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 13,
@@ -280,7 +419,7 @@
           },
           "word": 0
         },
-        "gloss": "and Abed-",
+        "gloss": "and Abed",
         "language": "arc",
         "lemma": "עֲבֵד נְגוֹ",
         "morph": "AC/Np",
@@ -298,7 +437,7 @@
           },
           "word": 0
         },
-        "gloss": "-nego",
+        "gloss": "nego",
         "language": "arc",
         "lemma": "עֲבֵד נְגוֹ",
         "morph": "ANp",
@@ -316,7 +455,7 @@
           },
           "word": 1
         },
-        "gloss": "members",
+        "gloss": "limb from limb",
         "language": "arc",
         "lemma": "הַדָּם",
         "morph": "ANcmpa",
@@ -333,7 +472,7 @@
           "sense": "be-done-be-made",
           "word": 7
         },
-        "gloss": "he will be made",
+        "gloss": "shall be torn",
         "language": "arc",
         "lemma": "עֲבַד",
         "morph": "AVui3ms",
@@ -349,7 +488,7 @@
           "existing": "byt",
           "word": 2
         },
-        "gloss": "and house his",
+        "gloss": "and his house",
         "language": "arc",
         "lemma": "בַּיִת",
         "morph": "AC/Ncmsc/Sp3ms",
@@ -365,7 +504,7 @@
           "existing": "nwlw",
           "word": 0
         },
-        "gloss": "a refuse-heap",
+        "gloss": "a rubbish heap",
         "language": "arc",
         "lemma": "נְוָלוּ",
         "morph": "ANcfsa",
@@ -382,7 +521,7 @@
           "sense": "be-made-into",
           "word": 2
         },
-        "gloss": "it will be made",
+        "gloss": "shall be turned into",
         "language": "arc",
         "lemma": "שְׁוָה",
         "morph": "AVMi3ms",
@@ -398,11 +537,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "as to",
+        "gloss": "very",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AC/C",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּ/ל"
       },
       "position": 23,
@@ -414,7 +553,7 @@
           "existing": "qbl",
           "word": 2
         },
-        "gloss": "because",
+        "gloss": "for the reason",
         "language": "arc",
         "lemma": "קֳבֵל",
         "morph": "AC",
@@ -428,14 +567,13 @@
       "analysis": {
         "entry": {
           "existing": "zh",
-          "sense": "that-what-is-known",
           "word": 10
         },
         "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 25,
@@ -447,7 +585,7 @@
           "existing": "l2",
           "word": 3
         },
-        "gloss": "not",
+        "gloss": "no",
         "language": "arc",
         "lemma": "לָא",
         "morph": "ATn",
@@ -463,11 +601,11 @@
           "existing": "yx",
           "word": 1
         },
-        "gloss": "there",
+        "gloss": "there is",
         "language": "arc",
         "lemma": "אִיתַי",
         "morph": "ATa",
-        "root": "יש",
+        "root": "איתי",
         "segments": "אִיתַי"
       },
       "position": 27,
@@ -479,7 +617,7 @@
           "existing": "2lh",
           "word": 12
         },
-        "gloss": "is a god",
+        "gloss": "god",
         "language": "arc",
         "lemma": "אֱלָהּ",
         "morph": "ANcmsa",
@@ -496,7 +634,7 @@
           "sense": "arc-ochoran-other",
           "word": 7
         },
-        "gloss": "another",
+        "gloss": "other",
         "language": "arc",
         "lemma": "אָחֳרָן",
         "morph": "AAamsa",
@@ -510,14 +648,13 @@
       "analysis": {
         "entry": {
           "existing": "zh",
-          "sense": "that-what-is-known",
           "word": 10
         },
         "gloss": "who",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 30,
@@ -530,7 +667,7 @@
           "sense": "arc-be-able",
           "word": 1
         },
-        "gloss": "he is able",
+        "gloss": "can",
         "language": "arc",
         "lemma": "יְכִל",
         "morph": "AVqi3ms",
@@ -547,7 +684,7 @@
           "sense": "arc-rescue",
           "word": 2
         },
-        "gloss": "to rescue",
+        "gloss": "rescue",
         "language": "arc",
         "lemma": "נְצַל",
         "morph": "AR/Vhc",
@@ -567,7 +704,7 @@
         "language": "arc",
         "lemma": "דְּנָה",
         "morph": "AR/Pdxms",
-        "root": "זה",
+        "root": "דנה",
         "segments": "כִּ/דְנָה"
       },
       "position": 33,

@@ -1,6 +1,71 @@
 {
   "book": 35,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "some men",
+        "position": 0
+      },
+      {
+        "gloss": "warriors",
+        "position": 1
+      },
+      {
+        "gloss": "of great strength",
+        "position": 2
+      },
+      {
+        "gloss": "who were",
+        "position": 3
+      },
+      {
+        "gloss": "in his army",
+        "position": 4
+      },
+      {
+        "gloss": "He ordered",
+        "position": 5
+      },
+      {
+        "gloss": "to bind",
+        "position": 6
+      },
+      {
+        "gloss": "Shadrach",
+        "position": 7
+      },
+      {
+        "gloss": "Meshach",
+        "position": 8
+      },
+      {
+        "gloss": "and Abed",
+        "position": 9
+      },
+      {
+        "gloss": "nego",
+        "position": 10
+      },
+      {
+        "gloss": "and throw them",
+        "position": 11
+      },
+      {
+        "gloss": "into the furnace",
+        "position": 12
+      },
+      {
+        "gloss": "of fire",
+        "position": 13
+      },
+      {
+        "gloss": "blazing",
+        "position": 14
+      }
+    ],
+    "translation": "[He ordered|5] [some men|0], [warriors|1] [of great strength|2] [who were|3] [in his army|4], [to bind|6] [Shadrach|7], [Meshach|8], [and Abed|9]-[nego|10] [and throw them|11] [into the furnace|12] [of|13] [blazing|14] [fire|13]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +75,7 @@
           "existing": "gbr",
           "word": 7
         },
-        "gloss": "and to men",
+        "gloss": "some men",
         "language": "arc",
         "lemma": "גְּבַר",
         "morph": "AC/R/Ncmpa",
@@ -27,7 +92,7 @@
           "sense": "mighty-man",
           "word": 8
         },
-        "gloss": "mighty men of",
+        "gloss": "warriors",
         "language": "arc",
         "lemma": "גִּבָּר",
         "morph": "ANcmpc",
@@ -41,14 +106,13 @@
       "analysis": {
         "entry": {
           "existing": "7wl",
-          "sense": "army-host",
           "word": 1
         },
-        "gloss": "power",
+        "gloss": "of great strength",
         "language": "arc",
         "lemma": "חַיִל",
         "morph": "ANcmsa",
-        "root": "חול",
+        "root": "חיל",
         "segments": "חַיִל"
       },
       "position": 2,
@@ -60,11 +124,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "who",
+        "gloss": "who were",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 3,
@@ -74,14 +138,13 @@
       "analysis": {
         "entry": {
           "existing": "7wl",
-          "sense": "army-host",
           "word": 1
         },
-        "gloss": "were in army his",
+        "gloss": "in his army",
         "language": "arc",
         "lemma": "חַיִל",
         "morph": "AR/Ncmsc/Sp3ms",
-        "root": "חול",
+        "root": "חיל",
         "segments": "בְ/חַיְלֵ/הּ"
       },
       "position": 4,
@@ -93,7 +156,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "he said",
+        "gloss": "He ordered",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AVqp3ms",
@@ -129,7 +192,7 @@
           },
           "word": 0
         },
-        "gloss": "← Shadrach",
+        "gloss": "Shadrach",
         "language": "arc",
         "lemma": "שַׁדְרַךְ",
         "morph": "ATo/Np",
@@ -167,7 +230,7 @@
           },
           "word": 0
         },
-        "gloss": "and Abed-",
+        "gloss": "and Abed",
         "language": "arc",
         "lemma": "עֲבֵד נְגוֹ",
         "morph": "AC/Np",
@@ -185,7 +248,7 @@
           },
           "word": 0
         },
-        "gloss": "-nego",
+        "gloss": "nego",
         "language": "arc",
         "lemma": "עֲבֵד נְגוֹ",
         "morph": "ANp",
@@ -201,7 +264,7 @@
           "existing": "rmh",
           "word": 5
         },
-        "gloss": "to throw",
+        "gloss": "and throw them",
         "language": "arc",
         "lemma": "רְמָא",
         "morph": "AR/Vqc",
@@ -219,7 +282,7 @@
           },
           "word": 0
         },
-        "gloss": "to the furnace of",
+        "gloss": "into the furnace",
         "language": "arc",
         "lemma": "אַתּוּן",
         "morph": "AR/Ncmsc",
@@ -236,7 +299,7 @@
           "existing": "nwr",
           "word": 2
         },
-        "gloss": "fire the",
+        "gloss": "of fire",
         "language": "arc",
         "lemma": "נוּר",
         "morph": "ANcbsd/Td",
@@ -254,7 +317,7 @@
           },
           "word": 4
         },
-        "gloss": "burning",
+        "gloss": "blazing",
         "language": "arc",
         "lemma": "יְקַד",
         "morph": "AVqrfsd/Td",

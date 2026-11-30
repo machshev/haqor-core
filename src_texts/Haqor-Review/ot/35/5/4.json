@@ -1,6 +1,51 @@
 {
   "book": 35,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "They drank",
+        "position": 0
+      },
+      {
+        "gloss": "wine",
+        "position": 1
+      },
+      {
+        "gloss": "and praised",
+        "position": 2
+      },
+      {
+        "gloss": "the gods of",
+        "position": 3
+      },
+      {
+        "gloss": "gold",
+        "position": 4
+      },
+      {
+        "gloss": "and silver",
+        "position": 5
+      },
+      {
+        "gloss": "bronze",
+        "position": 6
+      },
+      {
+        "gloss": "iron",
+        "position": 7
+      },
+      {
+        "gloss": "wood",
+        "position": 8
+      },
+      {
+        "gloss": "and stone",
+        "position": 9
+      }
+    ],
+    "translation": "[They drank|0] [wine|1] [and praised|2] [the gods of|3] [gold|4] [and silver|5], [bronze|6], [iron|7], [wood|8] [and stone|9]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "xth",
           "word": 2
         },
-        "gloss": "they drank",
+        "gloss": "They drank",
         "language": "arc",
         "lemma": "שְׁתָה",
         "morph": "AVqp3mp",
@@ -26,7 +71,7 @@
           "existing": "7mr",
           "word": 4
         },
-        "gloss": "wine the",
+        "gloss": "wine",
         "language": "arc",
         "lemma": "חֲמַר",
         "morph": "ANcmsd/Td",
@@ -44,7 +89,7 @@
           },
           "word": 1
         },
-        "gloss": "and they praised",
+        "gloss": "and praised",
         "language": "arc",
         "lemma": "שְׁבַח",
         "morph": "AC/Vpp3mp",
@@ -60,7 +105,7 @@
           "existing": "2lh",
           "word": 12
         },
-        "gloss": "← the gods of",
+        "gloss": "the gods of",
         "language": "arc",
         "lemma": "אֱלָהּ",
         "morph": "ATo/Ncmpc",
@@ -80,7 +125,7 @@
         "language": "arc",
         "lemma": "דְּהַב",
         "morph": "ANcmsd/Td",
-        "root": "זהב",
+        "root": "דהב",
         "segments": "דַּהֲבָ/א"
       },
       "position": 4,
@@ -130,7 +175,7 @@
         "language": "arc",
         "lemma": "פַּרְזֶל",
         "morph": "ANcmsd/Td",
-        "root": "ברזל",
+        "root": "פרזל",
         "segments": "פַרְזְלָ/א"
       },
       "position": 7,
@@ -147,7 +192,7 @@
         "language": "arc",
         "lemma": "אָע",
         "morph": "ANcmsd/Td",
-        "root": "עצה",
+        "root": "אע",
         "segments": "אָעָ/א"
       },
       "position": 8,

@@ -1,6 +1,107 @@
 {
   "book": 35,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "this very",
+        "position": 0
+      },
+      {
+        "gloss": "For",
+        "position": 1
+      },
+      {
+        "gloss": "reason",
+        "position": 2
+      },
+      {
+        "gloss": "owing to the fact",
+        "position": 3
+      },
+      {
+        "gloss": "that",
+        "position": 4
+      },
+      {
+        "gloss": "the command of",
+        "position": 5
+      },
+      {
+        "gloss": "the king",
+        "position": 6
+      },
+      {
+        "gloss": "was urgent",
+        "position": 7
+      },
+      {
+        "gloss": "and the furnace",
+        "position": 8
+      },
+      {
+        "gloss": "was heated",
+        "position": 9
+      },
+      {
+        "gloss": "so intensely",
+        "position": 10
+      },
+      {
+        "gloss": "men",
+        "position": 11
+      },
+      {
+        "gloss": "those",
+        "position": 12
+      },
+      {
+        "gloss": "who",
+        "position": 13
+      },
+      {
+        "gloss": "had carried up",
+        "position": 14
+      },
+      {
+        "gloss": "Shadrach",
+        "position": 15
+      },
+      {
+        "gloss": "Meshach",
+        "position": 16
+      },
+      {
+        "gloss": "and Abed",
+        "position": 17
+      },
+      {
+        "gloss": "nego",
+        "position": 18
+      },
+      {
+        "gloss": "killed",
+        "position": 19
+      },
+      {
+        "gloss": "them",
+        "position": 20
+      },
+      {
+        "gloss": "the flame",
+        "position": 21
+      },
+      {
+        "gloss": "of",
+        "position": 22
+      },
+      {
+        "gloss": "the fire",
+        "position": 23
+      }
+    ],
+    "translation": "[For|1] [this very|0] [reason|2], [owing to the fact|3] [that|4] [the command of|5] [the king|6] [was urgent|7] [and the furnace|8] [was heated|9] [so intensely|10], [those|12] [men|11] [who|13] [had carried up|14] [Shadrach|15], [Meshach|16], [and Abed|17]-[nego|18]— [the flame|21] [of|22] [the fire|23] [killed|19] [them|20]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,11 +111,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "as to",
+        "gloss": "this very",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AC/C",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּ/ל"
       },
       "position": 0,
@@ -26,7 +127,7 @@
           "existing": "qbl",
           "word": 2
         },
-        "gloss": "because",
+        "gloss": "For",
         "language": "arc",
         "lemma": "קֳבֵל",
         "morph": "AC",
@@ -42,11 +143,11 @@
           "existing": "zh",
           "word": 6
         },
-        "gloss": "this",
+        "gloss": "reason",
         "language": "arc",
         "lemma": "דְּנָה",
         "morph": "AC",
-        "root": "זה",
+        "root": "דנה",
         "segments": "דְּנָה"
       },
       "position": 2,
@@ -58,7 +159,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "from",
+        "gloss": "owing to the fact",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AC",
@@ -78,7 +179,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 4,
@@ -90,7 +191,7 @@
           "existing": "mll",
           "word": 3
         },
-        "gloss": "the word of",
+        "gloss": "the command of",
         "language": "arc",
         "lemma": "מִלָּה",
         "morph": "ANcfsc",
@@ -106,7 +207,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -124,7 +225,7 @@
           },
           "word": 0
         },
-        "gloss": "being harsh",
+        "gloss": "was urgent",
         "language": "arc",
         "lemma": "חֲצַף",
         "morph": "AVarfsa",
@@ -142,7 +243,7 @@
           },
           "word": 0
         },
-        "gloss": "and furnace the",
+        "gloss": "and the furnace",
         "language": "arc",
         "lemma": "אַתּוּן",
         "morph": "AC/Ncmsd/Td",
@@ -178,11 +279,11 @@
           "sense": "exceedingly",
           "word": 9
         },
-        "gloss": "exceedingly",
+        "gloss": "so intensely",
         "language": "arc",
         "lemma": "יַתִּיר",
         "morph": "AAafsa",
-        "root": "יתר",
+        "root": "יתיר",
         "segments": "יַתִּירָא"
       },
       "position": 10,
@@ -194,7 +295,7 @@
           "existing": "gbr",
           "word": 7
         },
-        "gloss": "men the",
+        "gloss": "men",
         "language": "arc",
         "lemma": "גְּבַר",
         "morph": "ANcmpd/Td",
@@ -210,7 +311,7 @@
           "existing": "2lh",
           "word": 19
         },
-        "gloss": "these",
+        "gloss": "those",
         "language": "arc",
         "lemma": "אִלֵּךְ",
         "morph": "APdxcp",
@@ -230,7 +331,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 13,
@@ -242,7 +343,7 @@
           "existing": "slq",
           "word": 0
         },
-        "gloss": "they took up",
+        "gloss": "had carried up",
         "language": "arc",
         "lemma": "סְלֵק",
         "morph": "AVhp3mp",
@@ -260,7 +361,7 @@
           },
           "word": 0
         },
-        "gloss": "← Shadrach",
+        "gloss": "Shadrach",
         "language": "arc",
         "lemma": "שַׁדְרַךְ",
         "morph": "ATo/Np",
@@ -298,7 +399,7 @@
           },
           "word": 0
         },
-        "gloss": "and Abed-",
+        "gloss": "and Abed",
         "language": "arc",
         "lemma": "עֲבֵד נְגוֹ",
         "morph": "AC/Np",
@@ -316,7 +417,7 @@
           },
           "word": 0
         },
-        "gloss": "-nego",
+        "gloss": "nego",
         "language": "arc",
         "lemma": "עֲבֵד נְגוֹ",
         "morph": "ANp",
@@ -334,7 +435,7 @@
           },
           "word": 1
         },
-        "gloss": "it killed",
+        "gloss": "killed",
         "language": "arc",
         "lemma": "קְטַל",
         "morph": "AVpp3ms",
@@ -355,7 +456,7 @@
         "language": "arc",
         "lemma": "הִמּוֹ",
         "morph": "APp3mp",
-        "root": "הוא",
+        "root": "המו",
         "segments": "הִמּוֹן"
       },
       "position": 20,
@@ -369,7 +470,7 @@
           },
           "word": 0
         },
-        "gloss": "flame the",
+        "gloss": "the flame",
         "language": "arc",
         "lemma": "שְׂבִיב",
         "morph": "ANcmsd/Td",
@@ -389,7 +490,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 22,
@@ -401,7 +502,7 @@
           "existing": "nwr",
           "word": 2
         },
-        "gloss": "fire the",
+        "gloss": "the fire",
         "language": "arc",
         "lemma": "נוּר",
         "morph": "ANcbsd/Td",

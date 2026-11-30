@@ -1,6 +1,171 @@
 {
   "book": 35,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "against",
+        "position": 0
+      },
+      {
+        "gloss": "the Lord of",
+        "position": 1
+      },
+      {
+        "gloss": "heaven",
+        "position": 2
+      },
+      {
+        "gloss": "You have exalted yourself",
+        "position": 3
+      },
+      {
+        "gloss": "the vessels",
+        "position": 4
+      },
+      {
+        "gloss": "of",
+        "position": 5
+      },
+      {
+        "gloss": "his house",
+        "position": 6
+      },
+      {
+        "gloss": "They brought",
+        "position": 7
+      },
+      {
+        "gloss": "before you",
+        "position": 8
+      },
+      {
+        "gloss": "and you",
+        "position": 9
+      },
+      {
+        "gloss": "and your nobles",
+        "position": 10
+      },
+      {
+        "gloss": "your wives",
+        "position": 11
+      },
+      {
+        "gloss": "and your concubines",
+        "position": 12
+      },
+      {
+        "gloss": "wine",
+        "position": 13
+      },
+      {
+        "gloss": "drank",
+        "position": 14
+      },
+      {
+        "gloss": "from them",
+        "position": 15
+      },
+      {
+        "gloss": "the gods of",
+        "position": 16
+      },
+      {
+        "gloss": "silver",
+        "position": 17
+      },
+      {
+        "gloss": "and gold",
+        "position": 18
+      },
+      {
+        "gloss": "bronze",
+        "position": 19
+      },
+      {
+        "gloss": "iron",
+        "position": 20
+      },
+      {
+        "gloss": "wood",
+        "position": 21
+      },
+      {
+        "gloss": "and stone",
+        "position": 22
+      },
+      {
+        "gloss": "which",
+        "position": 23
+      },
+      {
+        "gloss": "neither",
+        "position": 24
+      },
+      {
+        "gloss": "can see",
+        "position": 25
+      },
+      {
+        "gloss": "nor",
+        "position": 26
+      },
+      {
+        "gloss": "hear",
+        "position": 27
+      },
+      {
+        "gloss": "nor",
+        "position": 28
+      },
+      {
+        "gloss": "know",
+        "position": 29
+      },
+      {
+        "gloss": "You praised",
+        "position": 30
+      },
+      {
+        "gloss": "But the God",
+        "position": 31
+      },
+      {
+        "gloss": "who",
+        "position": 32
+      },
+      {
+        "gloss": "your breath",
+        "position": 33
+      },
+      {
+        "gloss": "holds in his hand",
+        "position": 34
+      },
+      {
+        "gloss": "and all",
+        "position": 35
+      },
+      {
+        "gloss": "your paths",
+        "position": 36
+      },
+      {
+        "gloss": "to whom belong",
+        "position": 37
+      },
+      {
+        "gloss": "not",
+        "position": 38
+      },
+      {
+        "gloss": "you have honored",
+        "position": 39
+      }
+    ],
+    "translation": "[You have exalted yourself|3] [against|0] [the Lord of|1] [heaven|2]. [They brought|7] [the vessels|4] [of|5] [his house|6] [before you|8], [and you|9] [and your nobles|10], [your wives|11] [and your concubines|12] [drank|14] [wine|13] [from them|15]. [You praised|30] [the gods of|16] [silver|17] [and gold|18], [bronze|19], [iron|20], [wood|21] [and stone|22], [which|23] [can|25] [neither|24] [see|25] [nor|26] [hear|27] [nor|28] [know|29]. [But the God|31] [who|32] [holds in his hand|34] [your breath|33], [and|35] [to whom|37] [all|35] [your paths|36] [belong|37], [you have|39] [not|38] [honored|39]."
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,11 +175,11 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "and against",
+        "gloss": "against",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AC/R",
-        "root": "עלה",
+        "root": "על",
         "segments": "וְ/עַל"
       },
       "position": 0,
@@ -28,7 +193,7 @@
           },
           "word": 3
         },
-        "gloss": "the lord of",
+        "gloss": "the Lord of",
         "language": "arc",
         "lemma": "מָרֵא",
         "morph": "ANcmsc",
@@ -45,11 +210,11 @@
           "sense": "arc-dwelling",
           "word": 1
         },
-        "gloss": "heavens the",
+        "gloss": "heaven",
         "language": "arc",
         "lemma": "שְׁמַיִן",
         "morph": "ANcmpd/Td",
-        "root": "שמה",
+        "root": "שמינ",
         "segments": "שְׁמַיָּ/א"
       },
       "position": 2,
@@ -62,7 +227,7 @@
           "sense": "arc-exalt-self",
           "word": 11
         },
-        "gloss": "you have lifted yourself up",
+        "gloss": "You have exalted yourself",
         "language": "arc",
         "lemma": "רוּם",
         "morph": "AVrp2ms",
@@ -78,7 +243,7 @@
           "existing": "m2n",
           "word": 3
         },
-        "gloss": "and ← vessels the",
+        "gloss": "the vessels",
         "language": "arc",
         "lemma": "מָאן",
         "morph": "AC/To/Ncmpd/Td",
@@ -98,7 +263,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִי"
       },
       "position": 5,
@@ -111,7 +276,7 @@
           "sense": "house-of-god-temple",
           "word": 2
         },
-        "gloss": "house his",
+        "gloss": "his house",
         "language": "arc",
         "lemma": "בַּיִת",
         "morph": "ANcmsc/Sp3ms",
@@ -127,7 +292,7 @@
           "existing": "2th",
           "word": 1
         },
-        "gloss": "they have brought",
+        "gloss": "They brought",
         "language": "arc",
         "lemma": "אֲתָה",
         "morph": "AVhp3mp",
@@ -164,7 +329,7 @@
         "language": "arc",
         "lemma": "אַנְתְּ",
         "morph": "AC/Pp2ms",
-        "root": "אנת",
+        "root": "אנתה",
         "segments": "וְ/אַנְתְּ"
       },
       "position": 9,
@@ -177,11 +342,11 @@
           "sense": "lords-nobles-of-a",
           "word": 10
         },
-        "gloss": "and nobles your",
+        "gloss": "and your nobles",
         "language": "arc",
         "lemma": "רַבְרְבָן",
         "morph": "AC/Ncmsc/Sp2ms",
-        "root": "רבב",
+        "root": "רברבנ",
         "segments": "וְ/רַבְרְבָנָ/ךְ"
       },
       "position": 10,
@@ -194,7 +359,7 @@
           "sense": "royal-wife",
           "word": 1
         },
-        "gloss": "wives your",
+        "gloss": "your wives",
         "language": "arc",
         "lemma": "שֵׁגָל",
         "morph": "ANcfpc/Sp2ms",
@@ -212,7 +377,7 @@
           },
           "word": 0
         },
-        "gloss": "and concubines your",
+        "gloss": "and your concubines",
         "language": "arc",
         "lemma": "לְחֵנָה",
         "morph": "AC/Ncfpc/Sp2ms",
@@ -246,7 +411,7 @@
           "sense": "drink-wine-2",
           "word": 2
         },
-        "gloss": "are drinking",
+        "gloss": "drank",
         "language": "arc",
         "lemma": "שְׁתָה",
         "morph": "AVqrmpa",
@@ -262,7 +427,7 @@
           "existing": "b",
           "word": 2
         },
-        "gloss": "with them",
+        "gloss": "from them",
         "language": "arc",
         "lemma": "בְּ",
         "morph": "AR/Sp3mp",
@@ -278,7 +443,7 @@
           "existing": "2lh",
           "word": 12
         },
-        "gloss": "and ← the gods of",
+        "gloss": "the gods of",
         "language": "arc",
         "lemma": "אֱלָהּ",
         "morph": "AC/R/Ncmpc",
@@ -316,7 +481,7 @@
         "language": "arc",
         "lemma": "דְּהַב",
         "morph": "AC/Ncmsd/Td",
-        "root": "זהב",
+        "root": "דהב",
         "segments": "וְ/דַהֲבָ/א"
       },
       "position": 18,
@@ -349,7 +514,7 @@
         "language": "arc",
         "lemma": "פַּרְזֶל",
         "morph": "ANcmsd/Td",
-        "root": "ברזל",
+        "root": "פרזל",
         "segments": "פַרְזְלָ/א"
       },
       "position": 20,
@@ -366,7 +531,7 @@
         "language": "arc",
         "lemma": "אָע",
         "morph": "ANcmsd/Td",
-        "root": "עצה",
+        "root": "אע",
         "segments": "אָעָ/א"
       },
       "position": 21,
@@ -395,11 +560,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "who",
+        "gloss": "which",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 23,
@@ -409,10 +574,9 @@
       "analysis": {
         "entry": {
           "existing": "l2",
-          "sense": "not-2",
           "word": 3
         },
-        "gloss": "not",
+        "gloss": "neither",
         "language": "arc",
         "lemma": "לָא",
         "morph": "ATn",
@@ -429,7 +593,7 @@
           "sense": "aramaic-see",
           "word": 1
         },
-        "gloss": "are seeing",
+        "gloss": "can see",
         "language": "arc",
         "lemma": "חֲזָה",
         "morph": "AVqrmpa",
@@ -443,10 +607,9 @@
       "analysis": {
         "entry": {
           "existing": "l2",
-          "sense": "not-2",
           "word": 3
         },
-        "gloss": "and not",
+        "gloss": "nor",
         "language": "arc",
         "lemma": "לָא",
         "morph": "AC/Tn",
@@ -463,7 +626,7 @@
           "sense": "hear",
           "word": 8
         },
-        "gloss": "are hearing",
+        "gloss": "hear",
         "language": "arc",
         "lemma": "שְׁמַע",
         "morph": "AVqrmpa",
@@ -477,10 +640,9 @@
       "analysis": {
         "entry": {
           "existing": "l2",
-          "sense": "not-2",
           "word": 3
         },
-        "gloss": "and not",
+        "gloss": "nor",
         "language": "arc",
         "lemma": "לָא",
         "morph": "AC/Tn",
@@ -497,7 +659,7 @@
           "sense": "know-learn",
           "word": 9
         },
-        "gloss": "are knowing",
+        "gloss": "know",
         "language": "arc",
         "lemma": "יְדַע",
         "morph": "AVqrmpa",
@@ -515,7 +677,7 @@
           },
           "word": 1
         },
-        "gloss": "you have praised",
+        "gloss": "You praised",
         "language": "arc",
         "lemma": "שְׁבַח",
         "morph": "AVpp2ms",
@@ -531,7 +693,7 @@
           "existing": "2lh",
           "word": 12
         },
-        "gloss": "and ← God the",
+        "gloss": "But the God",
         "language": "arc",
         "lemma": "אֱלָהּ",
         "morph": "AC/R/Ncmsd/Td",
@@ -551,7 +713,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 32,
@@ -565,7 +727,7 @@
           },
           "word": 3
         },
-        "gloss": "breath your",
+        "gloss": "your breath",
         "language": "arc",
         "lemma": "נִשְׁמָא",
         "morph": "ANcfsc/Sp2ms",
@@ -582,7 +744,7 @@
           "sense": "power-control-keeping",
           "word": 1
         },
-        "gloss": "is in hand his",
+        "gloss": "holds in his hand",
         "language": "arc",
         "lemma": "יַד",
         "morph": "AR/Ncfsc/Sp3ms",
@@ -602,7 +764,7 @@
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AC/Ncmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "וְ/כָל"
       },
       "position": 35,
@@ -615,7 +777,7 @@
           "sense": "way-course",
           "word": 4
         },
-        "gloss": "ways your",
+        "gloss": "your paths",
         "language": "arc",
         "lemma": "אֹרַח",
         "morph": "ANcfpc/Sp2ms",
@@ -631,7 +793,7 @@
           "existing": "l",
           "word": 2
         },
-        "gloss": "are to him",
+        "gloss": "to whom belong",
         "language": "arc",
         "lemma": "לְ",
         "morph": "AR/Sp3ms",
@@ -645,7 +807,6 @@
       "analysis": {
         "entry": {
           "existing": "l2",
-          "sense": "not-2",
           "word": 3
         },
         "gloss": "not",
@@ -665,7 +826,7 @@
           "sense": "glorify-honour",
           "word": 4
         },
-        "gloss": "you have glorified",
+        "gloss": "you have honored",
         "language": "arc",
         "lemma": "הֲדַר",
         "morph": "AVpp2ms",

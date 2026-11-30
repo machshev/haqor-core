@@ -1,6 +1,59 @@
 {
   "book": 35,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But you",
+        "position": 0
+      },
+      {
+        "gloss": "his son",
+        "position": 1
+      },
+      {
+        "gloss": "Belshazzar",
+        "position": 2
+      },
+      {
+        "gloss": "not",
+        "position": 3
+      },
+      {
+        "gloss": "have humbled",
+        "position": 4
+      },
+      {
+        "gloss": "your heart",
+        "position": 5
+      },
+      {
+        "gloss": "even",
+        "position": 6
+      },
+      {
+        "gloss": "though",
+        "position": 7
+      },
+      {
+        "gloss": "in fact",
+        "position": 8
+      },
+      {
+        "gloss": "all",
+        "position": 9
+      },
+      {
+        "gloss": "this",
+        "position": 10
+      },
+      {
+        "gloss": "you knew",
+        "position": 11
+      }
+    ],
+    "translation": "[But you|0], [his son|1] [Belshazzar|2], [have|4] [not|3] [humbled|4] [your heart|5], [even|6] [though|7] [in fact|8] [you knew|11] [all|9] [this|10]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -11,11 +64,11 @@
           "sense": "you-as-for-you-3",
           "word": 4
         },
-        "gloss": "and you",
+        "gloss": "But you",
         "language": "arc",
         "lemma": "אַנְתְּ",
         "morph": "AC/Pp2ms",
-        "root": "אנת",
+        "root": "אנתה",
         "segments": "וְ/אַנְתְּ"
       },
       "position": 0,
@@ -28,11 +81,11 @@
           "sense": "bar-son",
           "word": 3
         },
-        "gloss": "son his",
+        "gloss": "his son",
         "language": "arc",
         "lemma": "בַּר",
         "morph": "ANcmsc/Sp3ms",
-        "root": "בנה",
+        "root": "בר",
         "segments": "בְּרֵ/הּ"
       },
       "position": 1,
@@ -44,7 +97,7 @@
           "existing": "bbeelexa299ar",
           "word": 0
         },
-        "gloss": "O Belshazzar",
+        "gloss": "Belshazzar",
         "language": "arc",
         "lemma": "בֵּלְשַׁאצַּר",
         "morph": "ANp",
@@ -77,7 +130,7 @@
           "sense": "humble",
           "word": 6
         },
-        "gloss": "you have brought low",
+        "gloss": "have humbled",
         "language": "arc",
         "lemma": "שְׁפֵל",
         "morph": "AVhp2ms",
@@ -94,7 +147,7 @@
           "sense": "arc-heart-proud",
           "word": 2
         },
-        "gloss": "heart your",
+        "gloss": "your heart",
         "language": "arc",
         "lemma": "לְבַב",
         "morph": "ANcmsc/Sp2ms",
@@ -110,11 +163,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "as to",
+        "gloss": "even",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AC/C",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּ/ל"
       },
       "position": 6,
@@ -126,7 +179,7 @@
           "existing": "qbl",
           "word": 2
         },
-        "gloss": "because",
+        "gloss": "though",
         "language": "arc",
         "lemma": "קֳבֵל",
         "morph": "AC",
@@ -142,11 +195,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "in fact",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 8,
@@ -162,7 +215,7 @@
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "ANcmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָל"
       },
       "position": 9,
@@ -178,7 +231,7 @@
         "language": "arc",
         "lemma": "דְּנָה",
         "morph": "APdxms",
-        "root": "זה",
+        "root": "דנה",
         "segments": "דְּנָה"
       },
       "position": 10,

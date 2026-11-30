@@ -1,6 +1,131 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "precisely",
+        "position": 0
+      },
+      {
+        "gloss": "That is",
+        "position": 1
+      },
+      {
+        "gloss": "why",
+        "position": 2
+      },
+      {
+        "gloss": "you saw",
+        "position": 3
+      },
+      {
+        "gloss": "that",
+        "position": 4
+      },
+      {
+        "gloss": "of a mountain",
+        "position": 5
+      },
+      {
+        "gloss": "was cut out",
+        "position": 6
+      },
+      {
+        "gloss": "a stone",
+        "position": 7
+      },
+      {
+        "gloss": "though it was",
+        "position": 8
+      },
+      {
+        "gloss": "not",
+        "position": 9
+      },
+      {
+        "gloss": "by human hands",
+        "position": 10
+      },
+      {
+        "gloss": "and crushed",
+        "position": 11
+      },
+      {
+        "gloss": "the iron",
+        "position": 12
+      },
+      {
+        "gloss": "bronze",
+        "position": 13
+      },
+      {
+        "gloss": "clay",
+        "position": 14
+      },
+      {
+        "gloss": "silver",
+        "position": 15
+      },
+      {
+        "gloss": "and gold",
+        "position": 16
+      },
+      {
+        "gloss": "God",
+        "position": 17
+      },
+      {
+        "gloss": "A great",
+        "position": 18
+      },
+      {
+        "gloss": "has made known",
+        "position": 19
+      },
+      {
+        "gloss": "to the king",
+        "position": 20
+      },
+      {
+        "gloss": "the things",
+        "position": 21
+      },
+      {
+        "gloss": "that",
+        "position": 22
+      },
+      {
+        "gloss": "will happen",
+        "position": 23
+      },
+      {
+        "gloss": "after",
+        "position": 24
+      },
+      {
+        "gloss": "this",
+        "position": 25
+      },
+      {
+        "gloss": "is certain",
+        "position": 26
+      },
+      {
+        "gloss": "The dream",
+        "position": 27
+      },
+      {
+        "gloss": "is trustworthy",
+        "position": 28
+      },
+      {
+        "gloss": "and its interpretation",
+        "position": 29
+      }
+    ],
+    "translation": "[That is|1] [precisely|0] [why|2] [you saw|3] [that|4] [a stone|7] [was cut out|6] [of a mountain|5], [though it was|8] [not|9] [by human hands|10], [and crushed|11] [the iron|12], [bronze|13], [clay|14], [silver|15], [and gold|16]. [A great|18] [God|17] [has made known|19] [to the king|20] [the things|21] [that|22] [will happen|23] [after|24] [this|25]. [The dream|27] [is certain|26], [and its interpretation|29] [is trustworthy|28].”"
+  },
   "source": "ot",
   "verse": 45,
   "words": [
@@ -10,11 +135,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "as to",
+        "gloss": "precisely",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AC/C",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּ/ל"
       },
       "position": 0,
@@ -26,7 +151,7 @@
           "existing": "qbl",
           "word": 2
         },
-        "gloss": "because",
+        "gloss": "That is",
         "language": "arc",
         "lemma": "קֳבֵל",
         "morph": "AC",
@@ -42,11 +167,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "why",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 2,
@@ -79,7 +204,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 4,
@@ -92,11 +217,11 @@
           "sense": "tur-mountain",
           "word": 10
         },
-        "gloss": "from mountain",
+        "gloss": "of a mountain",
         "language": "arc",
         "lemma": "טוּר",
         "morph": "AR/Ncmsd/Td",
-        "root": "צור",
+        "root": "טור",
         "segments": "מִ/טּוּרָ/א"
       },
       "position": 5,
@@ -110,7 +235,7 @@
           },
           "word": 6
         },
-        "gloss": "it was cut out",
+        "gloss": "was cut out",
         "language": "arc",
         "lemma": "גְּזַר",
         "morph": "AVip3fs",
@@ -143,11 +268,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "though it was",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 8,
@@ -176,7 +301,7 @@
           "sense": "hand",
           "word": 1
         },
-        "gloss": "was by hands",
+        "gloss": "by human hands",
         "language": "arc",
         "lemma": "יַד",
         "morph": "AR/Ncfda",
@@ -194,7 +319,7 @@
           },
           "word": 3
         },
-        "gloss": "and it shattered",
+        "gloss": "and crushed",
         "language": "arc",
         "lemma": "דְּקַק",
         "morph": "AC/Vhp3fs",
@@ -210,11 +335,11 @@
           "existing": "brzl",
           "word": 1
         },
-        "gloss": "iron the",
+        "gloss": "the iron",
         "language": "arc",
         "lemma": "פַּרְזֶל",
         "morph": "ANcmsd/Td",
-        "root": "ברזל",
+        "root": "פרזל",
         "segments": "פַּרְזְלָ/א"
       },
       "position": 12,
@@ -227,7 +352,7 @@
           "sense": "bronze",
           "word": 4
         },
-        "gloss": "bronze the",
+        "gloss": "bronze",
         "language": "arc",
         "lemma": "נְחָשׁ",
         "morph": "ANcmsd/Td",
@@ -245,7 +370,7 @@
           },
           "word": 1
         },
-        "gloss": "clay the",
+        "gloss": "clay",
         "language": "arc",
         "lemma": "חֲסַף",
         "morph": "ANcmsd/Td",
@@ -262,7 +387,7 @@
           "sense": "silver-the-metal",
           "word": 1
         },
-        "gloss": "silver the",
+        "gloss": "silver",
         "language": "arc",
         "lemma": "כְּסַף",
         "morph": "ANcmsd/Td",
@@ -279,11 +404,11 @@
           "sense": "dehav-gold",
           "word": 1
         },
-        "gloss": "and gold the",
+        "gloss": "and gold",
         "language": "arc",
         "lemma": "דְּהַב",
         "morph": "AC/Ncmsd/Td",
-        "root": "זהב",
+        "root": "דהב",
         "segments": "וְ/דַהֲבָ/א"
       },
       "position": 16,
@@ -312,7 +437,7 @@
           "sense": "great-2",
           "word": 9
         },
-        "gloss": "great",
+        "gloss": "A great",
         "language": "arc",
         "lemma": "רַב",
         "morph": "AAamsa",
@@ -329,7 +454,7 @@
           "sense": "make-known-declare",
           "word": 9
         },
-        "gloss": "he has made known",
+        "gloss": "has made known",
         "language": "arc",
         "lemma": "יְדַע",
         "morph": "AVhp3ms",
@@ -345,7 +470,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "to king the",
+        "gloss": "to the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "AR/Ncmsd/Td",
@@ -361,7 +486,7 @@
           "existing": "mh",
           "word": 1
         },
-        "gloss": "what",
+        "gloss": "the things",
         "language": "arc",
         "lemma": "מָה",
         "morph": "APfxbs",
@@ -381,7 +506,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 22,
@@ -393,11 +518,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "it will be",
+        "gloss": "will happen",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqi3ms",
-        "root": "היה",
+        "root": "הוא",
         "segments": "לֶהֱוֵא"
       },
       "position": 23,
@@ -430,7 +555,7 @@
         "language": "arc",
         "lemma": "דְּנָה",
         "morph": "APdxms",
-        "root": "זה",
+        "root": "דנה",
         "segments": "דְנָה"
       },
       "position": 25,
@@ -443,11 +568,11 @@
           "sense": "certain",
           "word": 1
         },
-        "gloss": "and is certain",
+        "gloss": "is certain",
         "language": "arc",
         "lemma": "יַצִּיב",
         "morph": "AC/Aamsa",
-        "root": "יצב",
+        "root": "יציב",
         "segments": "וְ/יַצִּיב"
       },
       "position": 26,
@@ -459,7 +584,7 @@
           "existing": "7lm",
           "word": 2
         },
-        "gloss": "dream the",
+        "gloss": "The dream",
         "language": "arc",
         "lemma": "חֵלֶם",
         "morph": "ANcmsd/Td",
@@ -476,7 +601,7 @@
           "sense": "trustworthy-faithful-sure",
           "word": 14
         },
-        "gloss": "and is trustworthy",
+        "gloss": "is trustworthy",
         "language": "arc",
         "lemma": "אֲמַן",
         "morph": "AC/Vhsmsa",
@@ -492,7 +617,7 @@
           "existing": "pxr",
           "word": 1
         },
-        "gloss": "interpretation its",
+        "gloss": "and its interpretation",
         "language": "arc",
         "lemma": "פְּשַׁר",
         "morph": "ANcmsc/Sp3ms",

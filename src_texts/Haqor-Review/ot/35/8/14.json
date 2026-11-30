@@ -1,6 +1,51 @@
 {
   "book": 35,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He said",
+        "position": 0
+      },
+      {
+        "gloss": "to me",
+        "position": 1
+      },
+      {
+        "gloss": "For",
+        "position": 2
+      },
+      {
+        "gloss": "evenings",
+        "position": 3
+      },
+      {
+        "gloss": "and mornings",
+        "position": 4
+      },
+      {
+        "gloss": "two thousand",
+        "position": 5
+      },
+      {
+        "gloss": "three",
+        "position": 6
+      },
+      {
+        "gloss": "hundred",
+        "position": 7
+      },
+      {
+        "gloss": "Then will be restored to its rightful state",
+        "position": 8
+      },
+      {
+        "gloss": "the sanctuary",
+        "position": 9
+      }
+    ],
+    "translation": "[He said|0] [to me|1], “[For|2] [two thousand|5] [three|6] [hundred|7] [evenings|3] [and mornings|4]. [Then|8] [the sanctuary|9] [will be restored to its rightful state|8].”"
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "He said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -42,7 +87,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "until",
+        "gloss": "For",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -59,7 +104,7 @@
           "sense": "erev-day",
           "word": 0
         },
-        "gloss": "evening",
+        "gloss": "evenings",
         "language": "he",
         "lemma": "עֶרֶב",
         "morph": "HNcmsa",
@@ -75,7 +120,7 @@
           "existing": "bqr",
           "word": 0
         },
-        "gloss": "morning",
+        "gloss": "and mornings",
         "language": "he",
         "lemma": "בֹּקֶר",
         "morph": "HNcmsa",
@@ -107,7 +152,7 @@
           "existing": "xlx",
           "word": 0
         },
-        "gloss": "and three",
+        "gloss": "three",
         "language": "he",
         "lemma": "שָׁלֹשׁ",
         "morph": "HC/Acfsa",
@@ -124,7 +169,7 @@
           "sense": "hundreds-in-numbers",
           "word": 0
         },
-        "gloss": "hundreds",
+        "gloss": "hundred",
         "language": "he",
         "lemma": "מֵאָה",
         "morph": "HAcbpa",
@@ -141,7 +186,7 @@
           "sense": "be-put-right-restored",
           "word": 3
         },
-        "gloss": "and it will be put right",
+        "gloss": "Then will be restored to its rightful state",
         "language": "he",
         "lemma": "צָדֵק",
         "morph": "HC/VNq3ms",

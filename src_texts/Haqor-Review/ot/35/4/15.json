@@ -1,6 +1,119 @@
 {
   "book": 35,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "This is",
+        "position": 0
+      },
+      {
+        "gloss": "the dream",
+        "position": 1
+      },
+      {
+        "gloss": "saw",
+        "position": 2
+      },
+      {
+        "gloss": "I",
+        "position": 3
+      },
+      {
+        "gloss": "King",
+        "position": 4
+      },
+      {
+        "gloss": "Nebuchadnezzar",
+        "position": 5
+      },
+      {
+        "gloss": "As for you",
+        "position": 6
+      },
+      {
+        "gloss": "Belteshazzar",
+        "position": 7
+      },
+      {
+        "gloss": "its interpretation",
+        "position": 8
+      },
+      {
+        "gloss": "tell me",
+        "position": 9
+      },
+      {
+        "gloss": "very",
+        "position": 10
+      },
+      {
+        "gloss": "for the reason",
+        "position": 11
+      },
+      {
+        "gloss": "that",
+        "position": 12
+      },
+      {
+        "gloss": "one of all",
+        "position": 13
+      },
+      {
+        "gloss": "the wise men of",
+        "position": 14
+      },
+      {
+        "gloss": "my kingdom",
+        "position": 15
+      },
+      {
+        "gloss": "not",
+        "position": 16
+      },
+      {
+        "gloss": "is able",
+        "position": 17
+      },
+      {
+        "gloss": "the interpretation",
+        "position": 18
+      },
+      {
+        "gloss": "to make known to me",
+        "position": 19
+      },
+      {
+        "gloss": "But you",
+        "position": 20
+      },
+      {
+        "gloss": "can",
+        "position": 21
+      },
+      {
+        "gloss": "because",
+        "position": 22
+      },
+      {
+        "gloss": "the spirit of",
+        "position": 23
+      },
+      {
+        "gloss": "gods",
+        "position": 24
+      },
+      {
+        "gloss": "the holy",
+        "position": 25
+      },
+      {
+        "gloss": "is in you",
+        "position": 26
+      }
+    ],
+    "translation": "[This is|0] [the dream|1] [I|3], [King|4] [Nebuchadnezzar|5], [saw|2]. [As for you|6], [Belteshazzar|7], [tell me|9] [its interpretation|8], [for the|11] [very|10] [reason|11] [that|12] [not|16] [one of all|13] [the wise men of|14] [my kingdom|15] [is able|17] [to make known to me|19] [the interpretation|18]. [But you|20] [can|21], [because|22] [the spirit of|23] [the holy|25] [gods|24] [is in you|26].”"
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,11 +123,11 @@
           "existing": "zh",
           "word": 6
         },
-        "gloss": "this",
+        "gloss": "This is",
         "language": "arc",
         "lemma": "דְּנָה",
         "morph": "APdxms",
-        "root": "זה",
+        "root": "דנה",
         "segments": "דְּנָה"
       },
       "position": 0,
@@ -26,7 +139,7 @@
           "existing": "7lm",
           "word": 2
         },
-        "gloss": "dream the",
+        "gloss": "the dream",
         "language": "arc",
         "lemma": "חֵלֶם",
         "morph": "ANcmsd/Td",
@@ -43,7 +156,7 @@
           "sense": "aramaic-see-vision",
           "word": 1
         },
-        "gloss": "I saw",
+        "gloss": "saw",
         "language": "arc",
         "lemma": "חֲזָה",
         "morph": "AVqp1cs",
@@ -63,7 +176,7 @@
         "language": "arc",
         "lemma": "אֲנָה",
         "morph": "APp1cs",
-        "root": "אני",
+        "root": "אנה",
         "segments": "אֲנָה"
       },
       "position": 3,
@@ -75,7 +188,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "King",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -106,14 +219,13 @@
       "analysis": {
         "entry": {
           "existing": "2nt",
-          "sense": "you-as-for-you-3",
           "word": 4
         },
-        "gloss": "and you",
+        "gloss": "As for you",
         "language": "arc",
         "lemma": "אַנְתְּ",
         "morph": "AC/Pp2ms",
-        "root": "אנת",
+        "root": "אנתה",
         "segments": "וְ/אַנְתְּ"
       },
       "position": 6,
@@ -127,7 +239,7 @@
           },
           "word": 0
         },
-        "gloss": "O Belteshazzar",
+        "gloss": "Belteshazzar",
         "language": "arc",
         "lemma": "בֵּלְטְשַׁאצַּר",
         "morph": "ANp",
@@ -144,7 +256,7 @@
           "existing": "pxr",
           "word": 1
         },
-        "gloss": "interpretation its",
+        "gloss": "its interpretation",
         "language": "arc",
         "lemma": "פְּשַׁר",
         "morph": "ANcmsd/Td",
@@ -160,7 +272,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "tell!",
+        "gloss": "tell me",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AVqv2ms",
@@ -176,11 +288,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "as to",
+        "gloss": "very",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AC/C",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּ/ל"
       },
       "position": 10,
@@ -192,7 +304,7 @@
           "existing": "qbl",
           "word": 2
         },
-        "gloss": "because",
+        "gloss": "for the reason",
         "language": "arc",
         "lemma": "קֳבֵל",
         "morph": "AC",
@@ -212,7 +324,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 12,
@@ -224,11 +336,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "all",
+        "gloss": "one of all",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "ANcmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּל"
       },
       "position": 13,
@@ -245,7 +357,7 @@
         "language": "arc",
         "lemma": "חַכִּים",
         "morph": "ANcmpc",
-        "root": "חכמ",
+        "root": "חכימ",
         "segments": "חַכִּימֵי"
       },
       "position": 14,
@@ -257,7 +369,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "kingdom my",
+        "gloss": "my kingdom",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "ANcfsc/Sp1cs",
@@ -290,7 +402,7 @@
           "sense": "arc-be-able",
           "word": 1
         },
-        "gloss": "are able",
+        "gloss": "is able",
         "language": "arc",
         "lemma": "יְכִל",
         "morph": "AVqrmpa",
@@ -306,7 +418,7 @@
           "existing": "pxr",
           "word": 1
         },
-        "gloss": "interpretation the",
+        "gloss": "the interpretation",
         "language": "arc",
         "lemma": "פְּשַׁר",
         "morph": "ANcmsd/Td",
@@ -336,14 +448,13 @@
       "analysis": {
         "entry": {
           "existing": "2nt",
-          "sense": "you-as-for-you-3",
           "word": 4
         },
-        "gloss": "and you",
+        "gloss": "But you",
         "language": "arc",
         "lemma": "אַנְתְּ",
         "morph": "AC/Pp2ms",
-        "root": "אנת",
+        "root": "אנתה",
         "segments": "וְ/אַנְתְּ"
       },
       "position": 20,
@@ -357,7 +468,7 @@
           },
           "word": 0
         },
-        "gloss": "are able",
+        "gloss": "can",
         "language": "arc",
         "lemma": "כְּהַל",
         "morph": "AVqrmsa",
@@ -373,11 +484,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "who",
+        "gloss": "because",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 22,
@@ -390,7 +501,7 @@
           "sense": "spirit-of-god-gods",
           "word": 2
         },
-        "gloss": "a spirit of",
+        "gloss": "the spirit of",
         "language": "arc",
         "lemma": "רוּחַ",
         "morph": "ANcfsc",
@@ -423,11 +534,11 @@
           "sense": "holy-gods-in-the",
           "word": 5
         },
-        "gloss": "holy",
+        "gloss": "the holy",
         "language": "arc",
         "lemma": "קַדִּישׁ",
         "morph": "AAampa",
-        "root": "קדש",
+        "root": "קדיש",
         "segments": "קַדִּישִׁין"
       },
       "position": 25,

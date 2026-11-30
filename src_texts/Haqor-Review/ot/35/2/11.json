@@ -1,6 +1,91 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The thing",
+        "position": 0
+      },
+      {
+        "gloss": "that",
+        "position": 1
+      },
+      {
+        "gloss": "the king",
+        "position": 2
+      },
+      {
+        "gloss": "asks",
+        "position": 3
+      },
+      {
+        "gloss": "is difficult",
+        "position": 4
+      },
+      {
+        "gloss": "other",
+        "position": 5
+      },
+      {
+        "gloss": "no",
+        "position": 6
+      },
+      {
+        "gloss": "There is",
+        "position": 7
+      },
+      {
+        "gloss": "who",
+        "position": 8
+      },
+      {
+        "gloss": "can reveal it",
+        "position": 9
+      },
+      {
+        "gloss": "before",
+        "position": 10
+      },
+      {
+        "gloss": "the king",
+        "position": 11
+      },
+      {
+        "gloss": "except",
+        "position": 12
+      },
+      {
+        "gloss": "the gods",
+        "position": 13
+      },
+      {
+        "gloss": "whose",
+        "position": 14
+      },
+      {
+        "gloss": "dwelling",
+        "position": 15
+      },
+      {
+        "gloss": "with",
+        "position": 16
+      },
+      {
+        "gloss": "mortals",
+        "position": 17
+      },
+      {
+        "gloss": "not",
+        "position": 18
+      },
+      {
+        "gloss": "is",
+        "position": 19
+      }
+    ],
+    "translation": "[The thing|0] [that|1] [the king|2] [asks|3] [is difficult|4]. [There is|7] [no|6] [other|5] [who|8] [can reveal it|9] [before|10] [the king|11] [except|12] [the gods|13], [whose|14] [dwelling|15] [is|19] [not|18] [with|16] [mortals|17].”"
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "mll",
           "word": 3
         },
-        "gloss": "and matter the",
+        "gloss": "The thing",
         "language": "arc",
         "lemma": "מִלָּה",
         "morph": "AC/Ncfsd/Td",
@@ -24,14 +109,13 @@
       "analysis": {
         "entry": {
           "existing": "zh",
-          "sense": "di-relative",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִי"
       },
       "position": 1,
@@ -43,7 +127,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -60,7 +144,7 @@
           "sense": "aramaic-ask-require",
           "word": 4
         },
-        "gloss": "is asking",
+        "gloss": "asks",
         "language": "arc",
         "lemma": "שְׁאֵל",
         "morph": "AVqrmsa",
@@ -93,7 +177,7 @@
           "sense": "arc-ochoran-other",
           "word": 7
         },
-        "gloss": "and is another",
+        "gloss": "other",
         "language": "arc",
         "lemma": "אָחֳרָן",
         "morph": "AC/Aamsa",
@@ -107,10 +191,9 @@
       "analysis": {
         "entry": {
           "existing": "l2",
-          "sense": "not-2",
           "word": 3
         },
-        "gloss": "not",
+        "gloss": "no",
         "language": "arc",
         "lemma": "לָא",
         "morph": "ATn",
@@ -126,11 +209,11 @@
           "existing": "yx",
           "word": 1
         },
-        "gloss": "there",
+        "gloss": "There is",
         "language": "arc",
         "lemma": "אִיתַי",
         "morph": "ATa",
-        "root": "יש",
+        "root": "איתי",
         "segments": "אִיתַי"
       },
       "position": 7,
@@ -140,14 +223,13 @@
       "analysis": {
         "entry": {
           "existing": "zh",
-          "sense": "di-relative",
           "word": 10
         },
         "gloss": "who",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 8,
@@ -159,7 +241,7 @@
           "existing": "7wh",
           "word": 2
         },
-        "gloss": "he will declare it",
+        "gloss": "can reveal it",
         "language": "arc",
         "lemma": "חֲוָה",
         "morph": "AVpi3ms/Sp3fs",
@@ -192,7 +274,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -225,7 +307,7 @@
           "existing": "2lh",
           "word": 12
         },
-        "gloss": "gods",
+        "gloss": "the gods",
         "language": "arc",
         "lemma": "אֱלָהּ",
         "morph": "ANcmpa",
@@ -239,14 +321,13 @@
       "analysis": {
         "entry": {
           "existing": "zh",
-          "sense": "di-relative",
           "word": 10
         },
-        "gloss": "who",
+        "gloss": "whose",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 14,
@@ -259,11 +340,11 @@
           "sense": "medor-dwelling",
           "word": 6
         },
-        "gloss": "dwelling place their",
+        "gloss": "dwelling",
         "language": "arc",
         "lemma": "מְדוֹר",
         "morph": "ANcmsc/Sp3mp",
-        "root": "דור",
+        "root": "מדור",
         "segments": "מְדָרְ/הוֹן"
       },
       "position": 15,
@@ -275,11 +356,11 @@
           "existing": "3mm",
           "word": 5
         },
-        "gloss": "is with",
+        "gloss": "with",
         "language": "arc",
         "lemma": "עִם",
         "morph": "AR",
-        "root": "עממ",
+        "root": "עמ",
         "segments": "עִם"
       },
       "position": 16,
@@ -292,11 +373,11 @@
           "sense": "arc-flesh-not-gods",
           "word": 1
         },
-        "gloss": "flesh",
+        "gloss": "mortals",
         "language": "arc",
         "lemma": "בְּשַׂר",
         "morph": "ANcmsd/Td",
-        "root": "בשׂר",
+        "root": "בשר",
         "segments": "בִּשְׂרָ/א"
       },
       "position": 17,
@@ -306,7 +387,6 @@
       "analysis": {
         "entry": {
           "existing": "l2",
-          "sense": "not-2",
           "word": 3
         },
         "gloss": "not",
@@ -325,11 +405,11 @@
           "existing": "yx",
           "word": 1
         },
-        "gloss": "there it",
+        "gloss": "is",
         "language": "arc",
         "lemma": "אִיתַי",
         "morph": "ATa/Sp3ms",
-        "root": "יש",
+        "root": "איתי",
         "segments": "אִיתוֹ/הִי"
       },
       "position": 19,

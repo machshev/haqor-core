@@ -1,6 +1,59 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Daniel",
+        "position": 0
+      },
+      {
+        "gloss": "went in",
+        "position": 1
+      },
+      {
+        "gloss": "and asked",
+        "position": 2
+      },
+      {
+        "gloss": "of",
+        "position": 3
+      },
+      {
+        "gloss": "the king",
+        "position": 4
+      },
+      {
+        "gloss": "that",
+        "position": 5
+      },
+      {
+        "gloss": "time",
+        "position": 6
+      },
+      {
+        "gloss": "he give",
+        "position": 7
+      },
+      {
+        "gloss": "him",
+        "position": 8
+      },
+      {
+        "gloss": "the interpretation",
+        "position": 9
+      },
+      {
+        "gloss": "to reveal",
+        "position": 10
+      },
+      {
+        "gloss": "to the king",
+        "position": 11
+      }
+    ],
+    "translation": "[Daniel|0] [went in|1] [and asked|2] [of|3] [the king|4] [that|5] [he give|7] [him|8] [time|6] [to reveal|10] [the interpretation|9] [to the king|11]."
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "ddaani2eel",
           "word": 0
         },
-        "gloss": "and Daniel",
+        "gloss": "Daniel",
         "language": "arc",
         "lemma": "דָּנִאֵל",
         "morph": "AC/Np",
@@ -26,7 +79,7 @@
           "existing": "3ll",
           "word": 9
         },
-        "gloss": "he went in",
+        "gloss": "went in",
         "language": "arc",
         "lemma": "עֲלַל",
         "morph": "AVqp3ms",
@@ -44,7 +97,7 @@
           },
           "word": 1
         },
-        "gloss": "and he asked",
+        "gloss": "and asked",
         "language": "arc",
         "lemma": "בְּעָא",
         "morph": "AC/Vqp3ms",
@@ -60,7 +113,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "from",
+        "gloss": "of",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AR",
@@ -76,7 +129,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -96,7 +149,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 5,
@@ -125,7 +178,7 @@
           "sense": "give-grant",
           "word": 4
         },
-        "gloss": "he will give",
+        "gloss": "he give",
         "language": "arc",
         "lemma": "נְתַן",
         "morph": "AVqi3ms",
@@ -141,7 +194,7 @@
           "existing": "l",
           "word": 2
         },
-        "gloss": "to him",
+        "gloss": "him",
         "language": "arc",
         "lemma": "לְ",
         "morph": "AR/Sp3ms",
@@ -157,7 +210,7 @@
           "existing": "pxr",
           "word": 1
         },
-        "gloss": "and interpretation the",
+        "gloss": "the interpretation",
         "language": "arc",
         "lemma": "פְּשַׁר",
         "morph": "AC/Ncmsd/Td",
@@ -173,7 +226,7 @@
           "existing": "7wh",
           "word": 2
         },
-        "gloss": "to declare",
+        "gloss": "to reveal",
         "language": "arc",
         "lemma": "חֲוָה",
         "morph": "AR/Vhc",
@@ -189,7 +242,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "to king the",
+        "gloss": "to the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "AR/Ncmsd/Td",

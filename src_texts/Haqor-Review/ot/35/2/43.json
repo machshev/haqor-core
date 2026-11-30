@@ -1,6 +1,103 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And as",
+        "position": 0
+      },
+      {
+        "gloss": "you saw",
+        "position": 1
+      },
+      {
+        "gloss": "the iron",
+        "position": 2
+      },
+      {
+        "gloss": "mixed",
+        "position": 3
+      },
+      {
+        "gloss": "with clay",
+        "position": 4
+      },
+      {
+        "gloss": "earthen",
+        "position": 5
+      },
+      {
+        "gloss": "mingle",
+        "position": 6
+      },
+      {
+        "gloss": "they will",
+        "position": 7
+      },
+      {
+        "gloss": "through the offspring of",
+        "position": 8
+      },
+      {
+        "gloss": "humankind",
+        "position": 9
+      },
+      {
+        "gloss": "but not",
+        "position": 10
+      },
+      {
+        "gloss": "they will",
+        "position": 11
+      },
+      {
+        "gloss": "hold together",
+        "position": 12
+      },
+      {
+        "gloss": "one",
+        "position": 13
+      },
+      {
+        "gloss": "with",
+        "position": 14
+      },
+      {
+        "gloss": "another",
+        "position": 15
+      },
+      {
+        "gloss": "just",
+        "position": 16
+      },
+      {
+        "gloss": "as",
+        "position": 17
+      },
+      {
+        "gloss": "iron",
+        "position": 18
+      },
+      {
+        "gloss": "not",
+        "position": 19
+      },
+      {
+        "gloss": "does mix",
+        "position": 20
+      },
+      {
+        "gloss": "with",
+        "position": 21
+      },
+      {
+        "gloss": "clay",
+        "position": 22
+      }
+    ],
+    "translation": "[And as|0] [you saw|1] [the iron|2] [mixed|3] [with|4] [earthen|5] [clay|4], [they will|7] [mingle|6] [through the offspring of|8] [humankind|9], [but|10] [they will|11] [not|10] [hold together|12], [one|13] [with|14] [another|15], [just|16] [as|17] [iron|18] [does|20] [not|19] [mix|20] [with|21] [clay|22]."
+  },
   "source": "ot",
   "verse": 43,
   "words": [
@@ -10,11 +107,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "and that",
+        "gloss": "And as",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC/C",
-        "root": "זה",
+        "root": "די",
         "segments": "וְ/דִי"
       },
       "position": 0,
@@ -42,11 +139,11 @@
           "existing": "brzl",
           "word": 1
         },
-        "gloss": "iron the",
+        "gloss": "the iron",
         "language": "arc",
         "lemma": "פַּרְזֶל",
         "morph": "ANcmsd/Td",
-        "root": "ברזל",
+        "root": "פרזל",
         "segments": "פַּרְזְלָ/א"
       },
       "position": 2,
@@ -76,7 +173,7 @@
           },
           "word": 1
         },
-        "gloss": "with the clay of",
+        "gloss": "with clay",
         "language": "arc",
         "lemma": "חֲסַף",
         "morph": "AR/Ncmsc",
@@ -94,7 +191,7 @@
           },
           "word": 0
         },
-        "gloss": "clay the",
+        "gloss": "earthen",
         "language": "arc",
         "lemma": "טִין",
         "morph": "ANcmsd/Td",
@@ -111,7 +208,7 @@
           "existing": "3rb",
           "word": 12
         },
-        "gloss": "mixing",
+        "gloss": "mingle",
         "language": "arc",
         "lemma": "עֲרַב",
         "morph": "AVMsmpa",
@@ -127,11 +224,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "they will be",
+        "gloss": "they will",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqi3mp",
-        "root": "היה",
+        "root": "הוא",
         "segments": "לֶהֱון"
       },
       "position": 7,
@@ -144,7 +241,7 @@
           "sense": "arc-zera-offspring",
           "word": 8
         },
-        "gloss": "with the offspring of",
+        "gloss": "through the offspring of",
         "language": "arc",
         "lemma": "זְרַע",
         "morph": "AR/Ncmsc",
@@ -177,7 +274,7 @@
           "existing": "l2",
           "word": 3
         },
-        "gloss": "and not",
+        "gloss": "but not",
         "language": "arc",
         "lemma": "לָא",
         "morph": "AC/Tn",
@@ -193,11 +290,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "they will be",
+        "gloss": "they will",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqi3mp",
-        "root": "היה",
+        "root": "הוא",
         "segments": "לֶהֱון"
       },
       "position": 11,
@@ -210,7 +307,7 @@
           "sense": "adhere",
           "word": 3
         },
-        "gloss": "clinging",
+        "gloss": "hold together",
         "language": "arc",
         "lemma": "דְּבֵק",
         "morph": "AVqrmpa",
@@ -226,11 +323,11 @@
           "existing": "zh",
           "word": 6
         },
-        "gloss": "this",
+        "gloss": "one",
         "language": "arc",
         "lemma": "דְּנָה",
         "morph": "APdxms",
-        "root": "זה",
+        "root": "דנה",
         "segments": "דְּנָה"
       },
       "position": 13,
@@ -240,14 +337,13 @@
       "analysis": {
         "entry": {
           "existing": "3mm",
-          "sense": "with",
           "word": 5
         },
         "gloss": "with",
         "language": "arc",
         "lemma": "עִם",
         "morph": "AR",
-        "root": "עממ",
+        "root": "עמ",
         "segments": "עִם"
       },
       "position": 14,
@@ -259,11 +355,11 @@
           "existing": "zh",
           "word": 6
         },
-        "gloss": "this",
+        "gloss": "another",
         "language": "arc",
         "lemma": "דְּנָה",
         "morph": "APdxms",
-        "root": "זה",
+        "root": "דנה",
         "segments": "דְּנָה"
       },
       "position": 15,
@@ -277,7 +373,7 @@
           },
           "word": 1
         },
-        "gloss": "here!",
+        "gloss": "just",
         "language": "arc",
         "lemma": "הֵא",
         "morph": "ATm",
@@ -293,11 +389,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "like that",
+        "gloss": "as",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC/C",
-        "root": "זה",
+        "root": "די",
         "segments": "כְ/דִי"
       },
       "position": 17,
@@ -313,7 +409,7 @@
         "language": "arc",
         "lemma": "פַּרְזֶל",
         "morph": "ANcmsd/Td",
-        "root": "ברזל",
+        "root": "פרזל",
         "segments": "פַרְזְלָ/א"
       },
       "position": 18,
@@ -341,7 +437,7 @@
           "existing": "3rb",
           "word": 12
         },
-        "gloss": "is mixing",
+        "gloss": "does mix",
         "language": "arc",
         "lemma": "עֲרַב",
         "morph": "AVMrmsa",
@@ -355,14 +451,13 @@
       "analysis": {
         "entry": {
           "existing": "3mm",
-          "sense": "with",
           "word": 5
         },
         "gloss": "with",
         "language": "arc",
         "lemma": "עִם",
         "morph": "AR",
-        "root": "עממ",
+        "root": "עמ",
         "segments": "עִם"
       },
       "position": 21,

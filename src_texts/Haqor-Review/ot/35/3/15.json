@@ -1,6 +1,171 @@
 {
   "book": 35,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Now",
+        "position": 0
+      },
+      {
+        "gloss": "if",
+        "position": 1
+      },
+      {
+        "gloss": "you are",
+        "position": 2
+      },
+      {
+        "gloss": "ready",
+        "position": 3
+      },
+      {
+        "gloss": "so that",
+        "position": 4
+      },
+      {
+        "gloss": "the moment",
+        "position": 5
+      },
+      {
+        "gloss": "that",
+        "position": 6
+      },
+      {
+        "gloss": "you hear",
+        "position": 7
+      },
+      {
+        "gloss": "the sound of",
+        "position": 8
+      },
+      {
+        "gloss": "the horn",
+        "position": 9
+      },
+      {
+        "gloss": "flute",
+        "position": 10
+      },
+      {
+        "gloss": "lyre",
+        "position": 11
+      },
+      {
+        "gloss": "trigon",
+        "position": 12
+      },
+      {
+        "gloss": "harp",
+        "position": 13
+      },
+      {
+        "gloss": "pipes",
+        "position": 14
+      },
+      {
+        "gloss": "and all",
+        "position": 15
+      },
+      {
+        "gloss": "kinds of",
+        "position": 16
+      },
+      {
+        "gloss": "music",
+        "position": 17
+      },
+      {
+        "gloss": "you fall down",
+        "position": 18
+      },
+      {
+        "gloss": "and worship",
+        "position": 19
+      },
+      {
+        "gloss": "the statue",
+        "position": 20
+      },
+      {
+        "gloss": "that",
+        "position": 21
+      },
+      {
+        "gloss": "I made",
+        "position": 22
+      },
+      {
+        "gloss": "but if",
+        "position": 23
+      },
+      {
+        "gloss": "not",
+        "position": 24
+      },
+      {
+        "gloss": "you do worship",
+        "position": 25
+      },
+      {
+        "gloss": "at that very",
+        "position": 26
+      },
+      {
+        "gloss": "moment",
+        "position": 27
+      },
+      {
+        "gloss": "you will be thrown",
+        "position": 28
+      },
+      {
+        "gloss": "into the midst of",
+        "position": 29
+      },
+      {
+        "gloss": "a furnace",
+        "position": 30
+      },
+      {
+        "gloss": "of fire",
+        "position": 31
+      },
+      {
+        "gloss": "blazing",
+        "position": 32
+      },
+      {
+        "gloss": "And who",
+        "position": 33
+      },
+      {
+        "gloss": "is",
+        "position": 34
+      },
+      {
+        "gloss": "the god",
+        "position": 35
+      },
+      {
+        "gloss": "who",
+        "position": 36
+      },
+      {
+        "gloss": "will rescue you",
+        "position": 37
+      },
+      {
+        "gloss": "from",
+        "position": 38
+      },
+      {
+        "gloss": "my hands",
+        "position": 39
+      }
+    ],
+    "translation": "[Now|0], [if|1] [you are|2] [ready|3], [so that|4] [the moment|5] [that|6] [you hear|7] [the sound of|8] [the horn|9], [flute|10], [lyre|11], [trigon|12], [harp|13], [pipes|14], [and all|15] [kinds of|16] [music|17], [you fall down|18] [and worship|19] [the statue|20] [that|21] [I made|22]— [but if|23] [you do|25] [not|24] [worship|25], [you will be thrown|28] [at that very|26] [moment|27] [into the midst of|29] [a furnace|30] [of|31] [blazing|32] [fire|31]. [And who|33] [is|34] [the god|35] [who|36] [will rescue you|37] [from|38] [my hands|39]?”"
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -11,7 +176,7 @@
           "sense": "now-and-now",
           "word": 20
         },
-        "gloss": "now",
+        "gloss": "Now",
         "language": "arc",
         "lemma": "כְּעַן",
         "morph": "AD",
@@ -25,14 +190,13 @@
       "analysis": {
         "entry": {
           "existing": "hnh",
-          "sense": "arc-hen-if",
           "word": 3
         },
         "gloss": "if",
         "language": "arc",
         "lemma": "הֵן",
         "morph": "AC",
-        "root": "הנה",
+        "root": "הנ",
         "segments": "הֵן"
       },
       "position": 1,
@@ -44,11 +208,11 @@
           "existing": "yx",
           "word": 1
         },
-        "gloss": "are you",
+        "gloss": "you are",
         "language": "arc",
         "lemma": "אִיתַי",
         "morph": "ATa/Sp2mp",
-        "root": "יש",
+        "root": "איתי",
         "segments": "אִיתֵי/כוֹן"
       },
       "position": 2,
@@ -77,11 +241,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "so that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 4,
@@ -93,7 +257,7 @@
           "existing": "3dn",
           "word": 6
         },
-        "gloss": "at time the",
+        "gloss": "the moment",
         "language": "arc",
         "lemma": "עִדָּן",
         "morph": "AR/Ncmsd/Td",
@@ -109,11 +273,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 6,
@@ -126,7 +290,7 @@
           "sense": "hear",
           "word": 8
         },
-        "gloss": "you will hear",
+        "gloss": "you hear",
         "language": "arc",
         "lemma": "שְׁמַע",
         "morph": "AVqi2mp",
@@ -147,7 +311,7 @@
         "language": "arc",
         "lemma": "קָל",
         "morph": "ANcmsc",
-        "root": "קול",
+        "root": "קל",
         "segments": "קָל"
       },
       "position": 8,
@@ -159,7 +323,7 @@
           "existing": "qrn",
           "word": 2
         },
-        "gloss": "horn the",
+        "gloss": "the horn",
         "language": "arc",
         "lemma": "קֶרֶן",
         "morph": "ANcfsd/Td",
@@ -177,7 +341,7 @@
           },
           "word": 3
         },
-        "gloss": "flute the",
+        "gloss": "flute",
         "language": "arc",
         "lemma": "מַשְׁרוֹקִי",
         "morph": "ANcfsd/Td",
@@ -195,7 +359,7 @@
           },
           "word": 0
         },
-        "gloss": "zither",
+        "gloss": "lyre",
         "language": "arc",
         "lemma": "קַתָרֹס",
         "morph": "ANcmsa",
@@ -251,7 +415,7 @@
           },
           "word": 0
         },
-        "gloss": "and pipe",
+        "gloss": "pipes",
         "language": "arc",
         "lemma": "סוּמְפּוֹנְיָה",
         "morph": "AC/Ncfsa",
@@ -272,7 +436,7 @@
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AC/Ncmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "וְ/כֹל"
       },
       "position": 15,
@@ -320,7 +484,7 @@
           "sense": "aram-fall-prostrate",
           "word": 6
         },
-        "gloss": "you will fall down",
+        "gloss": "you fall down",
         "language": "arc",
         "lemma": "נְפַל",
         "morph": "AVqi2mp",
@@ -334,10 +498,9 @@
       "analysis": {
         "entry": {
           "existing": "sgd",
-          "sense": "arc-worship-god",
           "word": 1
         },
-        "gloss": "so you may pay homage",
+        "gloss": "and worship",
         "language": "arc",
         "lemma": "סְגִד",
         "morph": "AC/Vqi2mp",
@@ -353,7 +516,7 @@
           "existing": "9lm",
           "word": 1
         },
-        "gloss": "to image the",
+        "gloss": "the statue",
         "language": "arc",
         "lemma": "צְלֵם",
         "morph": "AR/Ncmsd/Td",
@@ -369,11 +532,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִי"
       },
       "position": 21,
@@ -385,7 +548,7 @@
           "existing": "3bd",
           "word": 7
         },
-        "gloss": "I have made",
+        "gloss": "I made",
         "language": "arc",
         "lemma": "עֲבַד",
         "morph": "AVqp1cs",
@@ -399,14 +562,13 @@
       "analysis": {
         "entry": {
           "existing": "hnh",
-          "sense": "arc-hen-if",
           "word": 3
         },
-        "gloss": "and if",
+        "gloss": "but if",
         "language": "arc",
         "lemma": "הֵן",
         "morph": "AC/C",
-        "root": "הנה",
+        "root": "הנ",
         "segments": "וְ/הֵן"
       },
       "position": 23,
@@ -432,10 +594,9 @@
       "analysis": {
         "entry": {
           "existing": "sgd",
-          "sense": "arc-worship-god",
           "word": 1
         },
-        "gloss": "you will pay homage",
+        "gloss": "you do worship",
         "language": "arc",
         "lemma": "סְגִד",
         "morph": "AVqi2mp",
@@ -451,7 +612,7 @@
           "existing": "b",
           "word": 2
         },
-        "gloss": "at it",
+        "gloss": "at that very",
         "language": "arc",
         "lemma": "בְּ",
         "morph": "AR/Sp3ms",
@@ -467,7 +628,7 @@
           "existing": "x3h",
           "word": 1
         },
-        "gloss": "moment the",
+        "gloss": "moment",
         "language": "arc",
         "lemma": "שָׁעָה",
         "morph": "ANcfsd/Td",
@@ -499,11 +660,11 @@
           "existing": "gwh",
           "word": 6
         },
-        "gloss": "to the midst of",
+        "gloss": "into the midst of",
         "language": "arc",
         "lemma": "גַּו",
         "morph": "AR/Ncmsc",
-        "root": "גוה",
+        "root": "גו",
         "segments": "לְ/גוֹא"
       },
       "position": 29,
@@ -517,7 +678,7 @@
           },
           "word": 0
         },
-        "gloss": "the furnace of",
+        "gloss": "a furnace",
         "language": "arc",
         "lemma": "אַתּוּן",
         "morph": "ANcmsc",
@@ -534,7 +695,7 @@
           "existing": "nwr",
           "word": 2
         },
-        "gloss": "fire the",
+        "gloss": "of fire",
         "language": "arc",
         "lemma": "נוּר",
         "morph": "ANcbsd/Td",
@@ -552,7 +713,7 @@
           },
           "word": 4
         },
-        "gloss": "burning",
+        "gloss": "blazing",
         "language": "arc",
         "lemma": "יְקַד",
         "morph": "AVqrfsd/Td",
@@ -569,7 +730,7 @@
           "sense": "who-2",
           "word": 1
         },
-        "gloss": "and who?",
+        "gloss": "And who",
         "language": "arc",
         "lemma": "מַן",
         "morph": "AC/Pi3cs",
@@ -585,7 +746,7 @@
           "existing": "hw2",
           "word": 4
         },
-        "gloss": "he",
+        "gloss": "is",
         "language": "arc",
         "lemma": "הוּא",
         "morph": "ATa",
@@ -601,7 +762,7 @@
           "existing": "2lh",
           "word": 12
         },
-        "gloss": "is the god",
+        "gloss": "the god",
         "language": "arc",
         "lemma": "אֱלָהּ",
         "morph": "ANcmsa",
@@ -621,7 +782,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דֵּי"
       },
       "position": 36,
@@ -634,11 +795,11 @@
           "sense": "deliver",
           "word": 4
         },
-        "gloss": "he will deliver you",
+        "gloss": "will rescue you",
         "language": "arc",
         "lemma": "שֵׁיזִב",
         "morph": "AVei3ms/Sp2mp",
-        "root": "עזב",
+        "root": "שיזב",
         "segments": "יְשֵׁיזְבִנְ/כוֹן"
       },
       "position": 37,
@@ -667,7 +828,7 @@
           "sense": "power-control-keeping",
           "word": 1
         },
-        "gloss": "hands my",
+        "gloss": "my hands",
         "language": "arc",
         "lemma": "יַד",
         "morph": "ANcfpc/Sp1cs",

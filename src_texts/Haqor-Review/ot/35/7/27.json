@@ -1,6 +1,91 @@
 {
   "book": 35,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then the kingship",
+        "position": 0
+      },
+      {
+        "gloss": "dominion",
+        "position": 1
+      },
+      {
+        "gloss": "and greatness",
+        "position": 2
+      },
+      {
+        "gloss": "of",
+        "position": 3
+      },
+      {
+        "gloss": "the kingdoms",
+        "position": 4
+      },
+      {
+        "gloss": "under",
+        "position": 5
+      },
+      {
+        "gloss": "the whole",
+        "position": 6
+      },
+      {
+        "gloss": "heaven",
+        "position": 7
+      },
+      {
+        "gloss": "will be given",
+        "position": 8
+      },
+      {
+        "gloss": "to the people of",
+        "position": 9
+      },
+      {
+        "gloss": "the holy ones of",
+        "position": 10
+      },
+      {
+        "gloss": "the Most High",
+        "position": 11
+      },
+      {
+        "gloss": "His kingdom",
+        "position": 12
+      },
+      {
+        "gloss": "is an kingdom",
+        "position": 13
+      },
+      {
+        "gloss": "everlasting",
+        "position": 14
+      },
+      {
+        "gloss": "and all",
+        "position": 15
+      },
+      {
+        "gloss": "ruling powers",
+        "position": 16
+      },
+      {
+        "gloss": "him",
+        "position": 17
+      },
+      {
+        "gloss": "will serve",
+        "position": 18
+      },
+      {
+        "gloss": "and obey",
+        "position": 19
+      }
+    ],
+    "translation": "[Then the kingship|0], [dominion|1] [and greatness|2] [of|3] [the kingdoms|4] [under|5] [the whole|6] [heaven|7] [will be given|8] [to the people of|9] [the holy ones of|10] [the Most High|11]. [His kingdom|12] [is an|13] [everlasting|14] [kingdom|13], [and all|15] [ruling powers|16] [will serve|18] [and obey|19] [him|17].’"
+  },
   "source": "ot",
   "verse": 27,
   "words": [
@@ -8,10 +93,9 @@
       "analysis": {
         "entry": {
           "existing": "mlk",
-          "sense": "kingdom-royal-authority",
           "word": 9
         },
-        "gloss": "and kingdom the",
+        "gloss": "Then the kingship",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "AC/Ncfsd/Td",
@@ -29,7 +113,7 @@
           },
           "word": 7
         },
-        "gloss": "and dominion the",
+        "gloss": "dominion",
         "language": "arc",
         "lemma": "שׇׁלְטָן",
         "morph": "AC/Ncmsd/Td",
@@ -46,11 +130,11 @@
           "sense": "greatness",
           "word": 9
         },
-        "gloss": "and greatness the",
+        "gloss": "and greatness",
         "language": "arc",
         "lemma": "רְבוּ",
         "morph": "AC/Ncfsd/Td",
-        "root": "רבה",
+        "root": "רבו",
         "segments": "וּ/רְבוּתָ/א"
       },
       "position": 2,
@@ -66,7 +150,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 3,
@@ -76,10 +160,9 @@
       "analysis": {
         "entry": {
           "existing": "mlk",
-          "sense": "kingdom-royal-authority",
           "word": 9
         },
-        "gloss": "kingdoms",
+        "gloss": "the kingdoms",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "ANcfpc",
@@ -100,7 +183,7 @@
         "language": "arc",
         "lemma": "תְּחוֹת",
         "morph": "AR",
-        "root": "תחת",
+        "root": "תחות",
         "segments": "תְּחוֹת"
       },
       "position": 5,
@@ -112,11 +195,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "all",
+        "gloss": "the whole",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "ANcmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּל"
       },
       "position": 6,
@@ -128,11 +211,11 @@
           "existing": "xmh",
           "word": 1
         },
-        "gloss": "heavens the",
+        "gloss": "heaven",
         "language": "arc",
         "lemma": "שְׁמַיִן",
         "morph": "ANcmpd/Td",
-        "root": "שמה",
+        "root": "שמינ",
         "segments": "שְׁמַיָּ/א"
       },
       "position": 7,
@@ -144,7 +227,7 @@
           "existing": "yhb",
           "word": 1
         },
-        "gloss": "it was given",
+        "gloss": "will be given",
         "language": "arc",
         "lemma": "יְהַב",
         "morph": "AVQp3fs",
@@ -161,11 +244,11 @@
           "sense": "people-nation",
           "word": 4
         },
-        "gloss": "to a people",
+        "gloss": "to the people of",
         "language": "arc",
         "lemma": "עַם",
         "morph": "AR/Ncmsc",
-        "root": "עממ",
+        "root": "עמ",
         "segments": "לְ/עַם"
       },
       "position": 9,
@@ -182,7 +265,7 @@
         "language": "arc",
         "lemma": "קַדִּישׁ",
         "morph": "AAampc",
-        "root": "קדש",
+        "root": "קדיש",
         "segments": "קַדִּישֵׁי"
       },
       "position": 10,
@@ -198,7 +281,7 @@
         "language": "arc",
         "lemma": "עֶלְיוֹן",
         "morph": "AAampa",
-        "root": "עלה",
+        "root": "עליונ",
         "segments": "עֶלְיוֹנִין"
       },
       "position": 11,
@@ -208,10 +291,9 @@
       "analysis": {
         "entry": {
           "existing": "mlk",
-          "sense": "kingdom-royal-authority",
           "word": 9
         },
-        "gloss": "kingdom his",
+        "gloss": "His kingdom",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "ANcfsc/Sp3ms",
@@ -225,10 +307,9 @@
       "analysis": {
         "entry": {
           "existing": "mlk",
-          "sense": "kingdom-royal-authority",
           "word": 9
         },
-        "gloss": "will be a kingdom of",
+        "gloss": "is an kingdom",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "ANcfsc",
@@ -245,7 +326,7 @@
           "sense": "for-ever-to-the",
           "word": 2
         },
-        "gloss": "perpetuity",
+        "gloss": "everlasting",
         "language": "arc",
         "lemma": "עָלַם",
         "morph": "ANcmsa",
@@ -265,7 +346,7 @@
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AC/Ncmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "וְ/כֹל"
       },
       "position": 15,
@@ -279,7 +360,7 @@
           },
           "word": 7
         },
-        "gloss": "empires the",
+        "gloss": "ruling powers",
         "language": "arc",
         "lemma": "שׇׁלְטָן",
         "morph": "ANcmpd/Td",
@@ -295,7 +376,7 @@
           "existing": "l",
           "word": 2
         },
-        "gloss": "to him",
+        "gloss": "him",
         "language": "arc",
         "lemma": "לְ",
         "morph": "AR/Sp3ms",
@@ -311,7 +392,7 @@
           "existing": "pl7",
           "word": 3
         },
-        "gloss": "they will pay reverence",
+        "gloss": "will serve",
         "language": "arc",
         "lemma": "פְּלַח",
         "morph": "AVqi3mp",
@@ -328,7 +409,7 @@
           "sense": "obey-arc",
           "word": 8
         },
-        "gloss": "so they may obey",
+        "gloss": "and obey",
         "language": "arc",
         "lemma": "שְׁמַע",
         "morph": "AC/VMi3mp",

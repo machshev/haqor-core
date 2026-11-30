@@ -1,6 +1,87 @@
 {
   "book": 35,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "the king",
+        "position": 1
+      },
+      {
+        "gloss": "when",
+        "position": 2
+      },
+      {
+        "gloss": "the matter",
+        "position": 3
+      },
+      {
+        "gloss": "heard",
+        "position": 4
+      },
+      {
+        "gloss": "great",
+        "position": 5
+      },
+      {
+        "gloss": "it caused distress",
+        "position": 6
+      },
+      {
+        "gloss": "him",
+        "position": 7
+      },
+      {
+        "gloss": "on",
+        "position": 8
+      },
+      {
+        "gloss": "Daniel",
+        "position": 9
+      },
+      {
+        "gloss": "He set",
+        "position": 10
+      },
+      {
+        "gloss": "his mind",
+        "position": 11
+      },
+      {
+        "gloss": "to deliver him",
+        "position": 12
+      },
+      {
+        "gloss": "and until",
+        "position": 13
+      },
+      {
+        "gloss": "the setting of",
+        "position": 14
+      },
+      {
+        "gloss": "the sun",
+        "position": 15
+      },
+      {
+        "gloss": "he kept",
+        "position": 16
+      },
+      {
+        "gloss": "striving",
+        "position": 17
+      },
+      {
+        "gloss": "to rescue him",
+        "position": 18
+      }
+    ],
+    "translation": "[Then|0] [when|2] [the king|1] [heard|4] [the matter|3], [it caused|6] [him|7] [great|5] [distress|6]. [He set|10] [his mind|11] [on|8] [Daniel|9], [to deliver him|12], [and until|13] [the setting of|14] [the sun|15] [he kept|16] [striving|17] [to rescue him|18]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,11 +91,11 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AD",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "אֱדַיִן"
       },
       "position": 0,
@@ -26,7 +107,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -42,11 +123,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "as that",
+        "gloss": "when",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC/C",
-        "root": "זה",
+        "root": "די",
         "segments": "כְּ/דִי"
       },
       "position": 2,
@@ -58,7 +139,7 @@
           "existing": "mll",
           "word": 3
         },
-        "gloss": "word the",
+        "gloss": "the matter",
         "language": "arc",
         "lemma": "מִלָּה",
         "morph": "ANcfsd/Td",
@@ -75,7 +156,7 @@
           "sense": "hear",
           "word": 8
         },
-        "gloss": "he heard",
+        "gloss": "heard",
         "language": "arc",
         "lemma": "שְׁמַע",
         "morph": "AVqp3ms",
@@ -91,11 +172,11 @@
           "existing": "cgh",
           "word": 4
         },
-        "gloss": "exceedingly",
+        "gloss": "great",
         "language": "arc",
         "lemma": "שַׂגִּיא",
         "morph": "AAamsa",
-        "root": "שׂגה",
+        "root": "שׂגיא",
         "segments": "שַׂגִּיא"
       },
       "position": 5,
@@ -108,7 +189,7 @@
           "sense": "be-displeasing",
           "word": 4
         },
-        "gloss": "it was displeasing",
+        "gloss": "it caused distress",
         "language": "arc",
         "lemma": "בְּאֵשׁ",
         "morph": "AVqrmsa",
@@ -124,11 +205,11 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "to him",
+        "gloss": "him",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR/Sp3ms",
-        "root": "עלה",
+        "root": "על",
         "segments": "עֲלוֹ/הִי"
       },
       "position": 7,
@@ -140,11 +221,11 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "and concerning",
+        "gloss": "on",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AC/R",
-        "root": "עלה",
+        "root": "על",
         "segments": "וְ/עַל"
       },
       "position": 8,
@@ -173,7 +254,7 @@
           "sense": "arc-regard",
           "word": 1
         },
-        "gloss": "he set",
+        "gloss": "He set",
         "language": "arc",
         "lemma": "שִׂים",
         "morph": "AVqp3ms",
@@ -191,7 +272,7 @@
           },
           "word": 0
         },
-        "gloss": "mind",
+        "gloss": "his mind",
         "language": "arc",
         "lemma": "בָּל",
         "morph": "ANcmsa",
@@ -212,7 +293,7 @@
         "language": "arc",
         "lemma": "שֵׁיזִב",
         "morph": "AR/Vec/Sp3ms",
-        "root": "עזב",
+        "root": "שיזב",
         "segments": "לְ/שֵׁיזָבוּתֵ/הּ"
       },
       "position": 12,
@@ -228,7 +309,7 @@
         "language": "arc",
         "lemma": "עַד",
         "morph": "AC/R",
-        "root": "עדה",
+        "root": "עד",
         "segments": "וְ/עַד"
       },
       "position": 13,
@@ -242,7 +323,7 @@
           },
           "word": 18
         },
-        "gloss": "the goings in of",
+        "gloss": "the setting of",
         "language": "arc",
         "lemma": "מֶעָל",
         "morph": "ANcmpc",
@@ -259,7 +340,7 @@
           "sense": "sun-2",
           "word": 1
         },
-        "gloss": "sun the",
+        "gloss": "the sun",
         "language": "arc",
         "lemma": "שְׁמַשׁ",
         "morph": "ANcbsd/Td",
@@ -275,11 +356,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "he was",
+        "gloss": "he kept",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqp3ms",
-        "root": "היה",
+        "root": "הוא",
         "segments": "הֲוָא"
       },
       "position": 16,

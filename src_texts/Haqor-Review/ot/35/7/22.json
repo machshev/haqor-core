@@ -1,6 +1,67 @@
 {
   "book": 35,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "until",
+        "position": 0
+      },
+      {
+        "gloss": "the moment when",
+        "position": 1
+      },
+      {
+        "gloss": "came",
+        "position": 2
+      },
+      {
+        "gloss": "the Ancient of",
+        "position": 3
+      },
+      {
+        "gloss": "Days",
+        "position": 4
+      },
+      {
+        "gloss": "and judgment",
+        "position": 5
+      },
+      {
+        "gloss": "was given",
+        "position": 6
+      },
+      {
+        "gloss": "in favor of the holy ones of",
+        "position": 7
+      },
+      {
+        "gloss": "the Most High",
+        "position": 8
+      },
+      {
+        "gloss": "The time",
+        "position": 9
+      },
+      {
+        "gloss": "came",
+        "position": 10
+      },
+      {
+        "gloss": "and the kingdom",
+        "position": 11
+      },
+      {
+        "gloss": "took possession of",
+        "position": 12
+      },
+      {
+        "gloss": "the holy ones",
+        "position": 13
+      }
+    ],
+    "translation": "[until|0] [the moment when|1] [the Ancient of|3] [Days|4] [came|2] [and judgment|5] [was given|6] [in favor of the holy ones of|7] [the Most High|8]. [The time|9] [came|10], [and|11] [the holy ones|13] [took possession of|12] [the kingdom|11]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -15,7 +76,7 @@
         "language": "arc",
         "lemma": "עַד",
         "morph": "AR",
-        "root": "עדה",
+        "root": "עד",
         "segments": "עַד"
       },
       "position": 0,
@@ -27,11 +88,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "the moment when",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 1,
@@ -43,7 +104,7 @@
           "existing": "2th",
           "word": 1
         },
-        "gloss": "he came",
+        "gloss": "came",
         "language": "arc",
         "lemma": "אֲתָה",
         "morph": "AVqp3ms",
@@ -60,11 +121,11 @@
           "sense": "ancient",
           "word": 5
         },
-        "gloss": "the one ancient of",
+        "gloss": "the Ancient of",
         "language": "arc",
         "lemma": "עַתִּיק",
         "morph": "ANp",
-        "root": "עתק",
+        "root": "עתיק",
         "segments": "עַתִּיק"
       },
       "position": 3,
@@ -77,7 +138,7 @@
           "sense": "arc-ancient-of-days",
           "word": 2
         },
-        "gloss": "days",
+        "gloss": "Days",
         "language": "arc",
         "lemma": "יוֹם",
         "morph": "ANp/Td",
@@ -110,7 +171,7 @@
           "existing": "yhb",
           "word": 1
         },
-        "gloss": "it was given",
+        "gloss": "was given",
         "language": "arc",
         "lemma": "יְהַב",
         "morph": "AVQp3ms",
@@ -124,14 +185,13 @@
       "analysis": {
         "entry": {
           "existing": "qdx",
-          "sense": "the-holy-ones-of",
           "word": 5
         },
-        "gloss": "for the holy ones of",
+        "gloss": "in favor of the holy ones of",
         "language": "arc",
         "lemma": "קַדִּישׁ",
         "morph": "AR/Aampc",
-        "root": "קדש",
+        "root": "קדיש",
         "segments": "לְ/קַדִּישֵׁי"
       },
       "position": 7,
@@ -147,7 +207,7 @@
         "language": "arc",
         "lemma": "עֶלְיוֹן",
         "morph": "AAamsa",
-        "root": "עלה",
+        "root": "עליונ",
         "segments": "עֶלְיוֹנִין"
       },
       "position": 8,
@@ -159,7 +219,7 @@
           "existing": "zmn",
           "word": 0
         },
-        "gloss": "and appointed time the",
+        "gloss": "The time",
         "language": "arc",
         "lemma": "זְמַן",
         "morph": "AC/Ncmsd/Td",
@@ -176,11 +236,11 @@
           "sense": "arc-time-came",
           "word": 1
         },
-        "gloss": "it arrived",
+        "gloss": "came",
         "language": "arc",
         "lemma": "מְטָא",
         "morph": "AVqp3ms",
-        "root": "מצא",
+        "root": "מטא",
         "segments": "מְטָה"
       },
       "position": 10,
@@ -192,7 +252,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "and kingdom the",
+        "gloss": "and the kingdom",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "AC/Ncfsd/Td",
@@ -210,7 +270,7 @@
           },
           "word": 5
         },
-        "gloss": "they took possession of",
+        "gloss": "took possession of",
         "language": "arc",
         "lemma": "חֲסַן",
         "morph": "AVhp3mp",
@@ -224,14 +284,13 @@
       "analysis": {
         "entry": {
           "existing": "qdx",
-          "sense": "the-holy-ones-of",
           "word": 5
         },
         "gloss": "the holy ones",
         "language": "arc",
         "lemma": "קַדִּישׁ",
         "morph": "AAampa",
-        "root": "קדש",
+        "root": "קדיש",
         "segments": "קַדִּישִׁין"
       },
       "position": 13,

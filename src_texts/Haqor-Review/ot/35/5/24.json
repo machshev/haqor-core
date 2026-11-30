@@ -1,6 +1,51 @@
 {
   "book": 35,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "That is when",
+        "position": 0
+      },
+      {
+        "gloss": "from",
+        "position": 1
+      },
+      {
+        "gloss": "his presence",
+        "position": 2
+      },
+      {
+        "gloss": "was sent",
+        "position": 3
+      },
+      {
+        "gloss": "the palm",
+        "position": 4
+      },
+      {
+        "gloss": "of",
+        "position": 5
+      },
+      {
+        "gloss": "a hand",
+        "position": 6
+      },
+      {
+        "gloss": "and writing",
+        "position": 7
+      },
+      {
+        "gloss": "this",
+        "position": 8
+      },
+      {
+        "gloss": "was inscribed",
+        "position": 9
+      }
+    ],
+    "translation": "[That is when|0] [the palm|4] [of|5] [a hand|6] [was sent|3] [from|1] [his presence|2], [and|7] [this|8] [writing|7] [was inscribed|9]."
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,11 +55,11 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "That is when",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AR/D",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "בֵּ/אדַיִן"
       },
       "position": 0,
@@ -42,7 +87,7 @@
           "existing": "qdm",
           "word": 2
         },
-        "gloss": "before him",
+        "gloss": "his presence",
         "language": "arc",
         "lemma": "קֳדָם",
         "morph": "AR/Sp3ms",
@@ -59,7 +104,7 @@
           "sense": "be-sent",
           "word": 2
         },
-        "gloss": "it was sent out",
+        "gloss": "was sent",
         "language": "arc",
         "lemma": "שְׁלַח",
         "morph": "AVQp3ms",
@@ -77,7 +122,7 @@
           },
           "word": 3
         },
-        "gloss": "palm the",
+        "gloss": "the palm",
         "language": "arc",
         "lemma": "פַּס",
         "morph": "ANcmsd/Td",
@@ -97,7 +142,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִי"
       },
       "position": 5,
@@ -110,7 +155,7 @@
           "sense": "hand",
           "word": 1
         },
-        "gloss": "hand the",
+        "gloss": "a hand",
         "language": "arc",
         "lemma": "יַד",
         "morph": "ANcfsd/Td",
@@ -127,7 +172,7 @@
           "sense": "arc-inscription",
           "word": 2
         },
-        "gloss": "and writing the",
+        "gloss": "and writing",
         "language": "arc",
         "lemma": "כְּתָב",
         "morph": "AC/Ncmsd/Td",
@@ -147,7 +192,7 @@
         "language": "arc",
         "lemma": "דְּנָה",
         "morph": "APdxms",
-        "root": "זה",
+        "root": "דנה",
         "segments": "דְנָה"
       },
       "position": 8,
@@ -161,7 +206,7 @@
           },
           "word": 0
         },
-        "gloss": "it was inscribed",
+        "gloss": "was inscribed",
         "language": "arc",
         "lemma": "רְשַׁם",
         "morph": "AVQp3ms",

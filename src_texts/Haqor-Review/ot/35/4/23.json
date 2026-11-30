@@ -1,6 +1,75 @@
 {
   "book": 35,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "As for the fact that",
+        "position": 0
+      },
+      {
+        "gloss": "they commanded",
+        "position": 1
+      },
+      {
+        "gloss": "that they leave",
+        "position": 2
+      },
+      {
+        "gloss": "the stump",
+        "position": 3
+      },
+      {
+        "gloss": "and roots",
+        "position": 4
+      },
+      {
+        "gloss": "of",
+        "position": 5
+      },
+      {
+        "gloss": "the tree",
+        "position": 6
+      },
+      {
+        "gloss": "your kingdom",
+        "position": 7
+      },
+      {
+        "gloss": "for you",
+        "position": 8
+      },
+      {
+        "gloss": "will stand",
+        "position": 9
+      },
+      {
+        "gloss": "from the time",
+        "position": 10
+      },
+      {
+        "gloss": "when",
+        "position": 11
+      },
+      {
+        "gloss": "you know",
+        "position": 12
+      },
+      {
+        "gloss": "that",
+        "position": 13
+      },
+      {
+        "gloss": "rules",
+        "position": 14
+      },
+      {
+        "gloss": "Heaven",
+        "position": 15
+      }
+    ],
+    "translation": "[As for the fact that|0] [they commanded|1] [that they leave|2] [the stump|3] [and roots|4] [of|5] [the tree|6], [your kingdom|7] [will stand|9] [for you|8] [from the time|10] [when|11] [you know|12] [that|13] [Heaven|15] [rules|14]."
+  },
   "source": "ot",
   "verse": 23,
   "words": [
@@ -10,11 +79,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "and that",
+        "gloss": "As for the fact that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC/Tr",
-        "root": "זה",
+        "root": "די",
         "segments": "וְ/דִי"
       },
       "position": 0,
@@ -26,7 +95,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "they said",
+        "gloss": "they commanded",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AVqp3mp",
@@ -42,7 +111,7 @@
           "existing": "xbq",
           "word": 0
         },
-        "gloss": "to leave",
+        "gloss": "that they leave",
         "language": "arc",
         "lemma": "שְׁבַק",
         "morph": "AR/Vqc",
@@ -60,7 +129,7 @@
           },
           "word": 4
         },
-        "gloss": "the stump of",
+        "gloss": "the stump",
         "language": "arc",
         "lemma": "עִקַּר",
         "morph": "ANcmsc",
@@ -76,7 +145,7 @@
           "existing": "xrx",
           "word": 2
         },
-        "gloss": "roots its",
+        "gloss": "and roots",
         "language": "arc",
         "lemma": "שֹׁרֶשׁ",
         "morph": "ANcmpc/Sp3ms",
@@ -96,7 +165,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 5,
@@ -109,11 +178,11 @@
           "sense": "tree",
           "word": 15
         },
-        "gloss": "tree the",
+        "gloss": "the tree",
         "language": "arc",
         "lemma": "אִילָן",
         "morph": "ANcmsd/Td",
-        "root": "אול",
+        "root": "אילנ",
         "segments": "אִילָנָ/א"
       },
       "position": 6,
@@ -125,7 +194,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "kingdom your",
+        "gloss": "your kingdom",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "ANcfsc/Sp2ms",
@@ -141,7 +210,7 @@
           "existing": "l",
           "word": 2
         },
-        "gloss": "to you",
+        "gloss": "for you",
         "language": "arc",
         "lemma": "לְ",
         "morph": "AR/Sp2ms",
@@ -158,11 +227,11 @@
           "sense": "enduring",
           "word": 12
         },
-        "gloss": "will be enduring",
+        "gloss": "will stand",
         "language": "arc",
         "lemma": "קַיָּם",
         "morph": "AAafsa",
-        "root": "קומ",
+        "root": "קימ",
         "segments": "קַיָּמָה"
       },
       "position": 9,
@@ -174,7 +243,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "from",
+        "gloss": "from the time",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AR",
@@ -190,11 +259,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "when",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AAafsa",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 11,
@@ -206,7 +275,7 @@
           "existing": "yd3",
           "word": 9
         },
-        "gloss": "you will know",
+        "gloss": "you know",
         "language": "arc",
         "lemma": "יְדַע",
         "morph": "AVqi2ms",
@@ -226,7 +295,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 13,
@@ -238,7 +307,7 @@
           "existing": "xl6",
           "word": 2
         },
-        "gloss": "are having mastery",
+        "gloss": "rules",
         "language": "arc",
         "lemma": "שַׁלִּיט",
         "morph": "AAampa",
@@ -255,11 +324,11 @@
           "sense": "arc-for-god",
           "word": 1
         },
-        "gloss": "heavens the",
+        "gloss": "Heaven",
         "language": "arc",
         "lemma": "שְׁמַיִן",
         "morph": "ANcmpd/Td",
-        "root": "שמה",
+        "root": "שמינ",
         "segments": "שְׁמַיָּ/א"
       },
       "position": 15,

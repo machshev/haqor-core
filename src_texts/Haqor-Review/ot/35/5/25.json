@@ -1,6 +1,43 @@
 {
   "book": 35,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "This is",
+        "position": 0
+      },
+      {
+        "gloss": "the writing",
+        "position": 1
+      },
+      {
+        "gloss": "that",
+        "position": 2
+      },
+      {
+        "gloss": "was inscribed",
+        "position": 3
+      },
+      {
+        "gloss": "MENE",
+        "position": 4
+      },
+      {
+        "gloss": "MENE",
+        "position": 5
+      },
+      {
+        "gloss": "TEKEL",
+        "position": 6
+      },
+      {
+        "gloss": "and PARSIN",
+        "position": 7
+      }
+    ],
+    "translation": "[This is|0] [the writing|1] [that|2] [was inscribed|3]: [MENE|4], [MENE|5], [TEKEL|6], [and PARSIN|7]."
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -10,11 +47,11 @@
           "existing": "zh",
           "word": 6
         },
-        "gloss": "and this",
+        "gloss": "This is",
         "language": "arc",
         "lemma": "דְּנָה",
         "morph": "AC/Pdxms",
-        "root": "זה",
+        "root": "דנה",
         "segments": "וּ/דְנָה"
       },
       "position": 0,
@@ -27,7 +64,7 @@
           "sense": "arc-inscription",
           "word": 2
         },
-        "gloss": "is writing the",
+        "gloss": "the writing",
         "language": "arc",
         "lemma": "כְּתָב",
         "morph": "ANcmsd/Td",
@@ -43,11 +80,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 2,
@@ -61,7 +98,7 @@
           },
           "word": 0
         },
-        "gloss": "it was inscribed",
+        "gloss": "was inscribed",
         "language": "arc",
         "lemma": "רְשַׁם",
         "morph": "AVQp3ms",
@@ -75,10 +112,9 @@
       "analysis": {
         "entry": {
           "existing": "mnh",
-          "sense": "mene-a-weight-name",
           "word": 7
         },
-        "gloss": "mene",
+        "gloss": "MENE",
         "language": "arc",
         "lemma": "מְנֵא",
         "morph": "ANxxxa",
@@ -92,10 +128,9 @@
       "analysis": {
         "entry": {
           "existing": "mnh",
-          "sense": "mene-a-weight-name",
           "word": 7
         },
-        "gloss": "mene",
+        "gloss": "MENE",
         "language": "arc",
         "lemma": "מְנֵא",
         "morph": "ANxxxa",
@@ -112,11 +147,11 @@
           "sense": "tekel",
           "word": 4
         },
-        "gloss": "teqel",
+        "gloss": "TEKEL",
         "language": "arc",
         "lemma": "תְּקֵל",
         "morph": "ANxxxa",
-        "root": "שקל",
+        "root": "תקל",
         "segments": "תְּקֵל"
       },
       "position": 6,
@@ -129,7 +164,7 @@
           "sense": "division-portion",
           "word": 4
         },
-        "gloss": "and pharsin",
+        "gloss": "and PARSIN",
         "language": "arc",
         "lemma": "פְּרֵס",
         "morph": "AC/Nxxxa",

@@ -1,6 +1,43 @@
 {
   "book": 35,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But you",
+        "position": 0
+      },
+      {
+        "gloss": "go your way",
+        "position": 1
+      },
+      {
+        "gloss": "until the end",
+        "position": 2
+      },
+      {
+        "gloss": "You will rest",
+        "position": 3
+      },
+      {
+        "gloss": "and will stand",
+        "position": 4
+      },
+      {
+        "gloss": "for your allotted portion",
+        "position": 5
+      },
+      {
+        "gloss": "at the end of",
+        "position": 6
+      },
+      {
+        "gloss": "the days",
+        "position": 7
+      }
+    ],
+    "translation": "[But you|0], [go your way|1] [until the end|2]. [You will rest|3] [and will stand|4] [for your allotted portion|5] [at the end of|6] [the days|7].”"
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -11,7 +48,7 @@
           "sense": "atah-stressed",
           "word": 0
         },
-        "gloss": "and you",
+        "gloss": "But you",
         "language": "he",
         "lemma": "אַתָּה",
         "morph": "HC/Pp2ms",
@@ -28,7 +65,7 @@
           "sense": "go-die",
           "word": 0
         },
-        "gloss": "go",
+        "gloss": "go your way",
         "language": "he",
         "lemma": "הָלַךְ",
         "morph": "HVqv2ms",
@@ -42,10 +79,9 @@
       "analysis": {
         "entry": {
           "existing": "q99",
-          "sense": "end-appointed-limit",
           "word": 0
         },
-        "gloss": "to the end",
+        "gloss": "until the end",
         "language": "he",
         "lemma": "קֵץ",
         "morph": "HRd/Ncmsa",
@@ -61,7 +97,7 @@
           "existing": "nw7",
           "word": 0
         },
-        "gloss": "so you may rest",
+        "gloss": "You will rest",
         "language": "he",
         "lemma": "נוּחַ",
         "morph": "HC/Vqi2ms",
@@ -78,7 +114,7 @@
           "sense": "stand-up",
           "word": 0
         },
-        "gloss": "and you may arise",
+        "gloss": "and will stand",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HC/Vqi2ms",
@@ -95,7 +131,7 @@
           "sense": "share-or-territory-allotted",
           "word": 0
         },
-        "gloss": "to allotted portion your",
+        "gloss": "for your allotted portion",
         "language": "he",
         "lemma": "גּוֹרָל",
         "morph": "HR/Ncmsc/Sp2ms",
@@ -109,10 +145,9 @@
       "analysis": {
         "entry": {
           "existing": "q99",
-          "sense": "end-appointed-limit",
           "word": 0
         },
-        "gloss": "to the end of",
+        "gloss": "at the end of",
         "language": "he",
         "lemma": "קֵץ",
         "morph": "HR/Ncmsc",

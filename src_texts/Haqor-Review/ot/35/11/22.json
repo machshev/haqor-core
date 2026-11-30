@@ -1,6 +1,43 @@
 {
   "book": 35,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The forces of",
+        "position": 0
+      },
+      {
+        "gloss": "the flood",
+        "position": 1
+      },
+      {
+        "gloss": "will be swept away",
+        "position": 2
+      },
+      {
+        "gloss": "before him",
+        "position": 3
+      },
+      {
+        "gloss": "and broken",
+        "position": 4
+      },
+      {
+        "gloss": "as will",
+        "position": 5
+      },
+      {
+        "gloss": "the prince of",
+        "position": 6
+      },
+      {
+        "gloss": "the covenant",
+        "position": 7
+      }
+    ],
+    "translation": "[The forces of|0] [the flood|1] [will be swept away|2] [before him|3] [and broken|4], [as will|5] [the prince of|6] [the covenant|7]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +47,7 @@
           "existing": "zr3",
           "word": 2
         },
-        "gloss": "and the forces of",
+        "gloss": "The forces of",
         "language": "he",
         "lemma": "זְרוֹעַ",
         "morph": "HC/Ncbpc",
@@ -43,7 +80,7 @@
           "sense": "be-rinsed-or-swept",
           "word": 0
         },
-        "gloss": "they will be swept away",
+        "gloss": "will be swept away",
         "language": "he",
         "lemma": "שָׁטַף",
         "morph": "HVNi3mp",
@@ -59,7 +96,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "from to before him",
+        "gloss": "before him",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/R/Ncbpc/Sp3ms",
@@ -76,7 +113,7 @@
           "sense": "kingdom-broken",
           "word": 0
         },
-        "gloss": "so they may be broken",
+        "gloss": "and broken",
         "language": "he",
         "lemma": "שָׁבַר",
         "morph": "HC/VNi3mp",
@@ -92,7 +129,7 @@
           "existing": "gmm",
           "word": 0
         },
-        "gloss": "and also",
+        "gloss": "as will",
         "language": "he",
         "lemma": "גַּם",
         "morph": "HC/Ta",
@@ -109,7 +146,7 @@
           "sense": "prince-noble",
           "word": 2
         },
-        "gloss": "a prince of",
+        "gloss": "the prince of",
         "language": "he",
         "lemma": "נָגִיד",
         "morph": "HNcmsc",
@@ -125,7 +162,7 @@
           "existing": "brh",
           "word": 0
         },
-        "gloss": "a covenant",
+        "gloss": "the covenant",
         "language": "he",
         "lemma": "בְּרִית",
         "morph": "HNcfsa",

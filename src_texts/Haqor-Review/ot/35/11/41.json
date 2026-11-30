@@ -1,6 +1,63 @@
 {
   "book": 35,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He will enter",
+        "position": 0
+      },
+      {
+        "gloss": "the land",
+        "position": 1
+      },
+      {
+        "gloss": "beautiful",
+        "position": 2
+      },
+      {
+        "gloss": "and many",
+        "position": 3
+      },
+      {
+        "gloss": "will fall",
+        "position": 4
+      },
+      {
+        "gloss": "But these",
+        "position": 5
+      },
+      {
+        "gloss": "will escape",
+        "position": 6
+      },
+      {
+        "gloss": "from his power",
+        "position": 7
+      },
+      {
+        "gloss": "Edom",
+        "position": 8
+      },
+      {
+        "gloss": "Moab",
+        "position": 9
+      },
+      {
+        "gloss": "and the foremost of",
+        "position": 10
+      },
+      {
+        "gloss": "the children of",
+        "position": 11
+      },
+      {
+        "gloss": "Ammon",
+        "position": 12
+      }
+    ],
+    "translation": "[He will enter|0] [the|1] [beautiful|2] [land|1], [and many|3] [will fall|4]. [But these|5] [will escape|6] [from his power|7]: [Edom|8], [Moab|9], [and the foremost of|10] [the children of|11] [Ammon|12]."
+  },
   "source": "ot",
   "verse": 41,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he will come",
+        "gloss": "He will enter",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqq3ms",
@@ -26,7 +83,7 @@
           "existing": "2r9",
           "word": 0
         },
-        "gloss": "in the land of",
+        "gloss": "the land",
         "language": "he",
         "lemma": "אֶרֶץ",
         "morph": "HR/Ncbsc",
@@ -42,7 +99,7 @@
           "existing": "9bh",
           "word": 3
         },
-        "gloss": "beauty",
+        "gloss": "beautiful",
         "language": "he",
         "lemma": "צְבִי",
         "morph": "HTd/Ncmsa",
@@ -58,7 +115,7 @@
           "existing": "rbb",
           "word": 0
         },
-        "gloss": "and many people",
+        "gloss": "and many",
         "language": "he",
         "lemma": "רַב",
         "morph": "HC/Aafpa",
@@ -74,7 +131,7 @@
           "existing": "kxl",
           "word": 0
         },
-        "gloss": "they will stumble",
+        "gloss": "will fall",
         "language": "he",
         "lemma": "כָּשַׁל",
         "morph": "HVNi3mp",
@@ -90,7 +147,7 @@
           "existing": "2lh",
           "word": 2
         },
-        "gloss": "and these",
+        "gloss": "But these",
         "language": "he",
         "lemma": "אֵלֶּה",
         "morph": "HC/Pdxcp",
@@ -106,7 +163,7 @@
           "existing": "ml6",
           "word": 0
         },
-        "gloss": "they will escape",
+        "gloss": "will escape",
         "language": "he",
         "lemma": "מָלַט",
         "morph": "HVNi3mp",
@@ -122,7 +179,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "from hand his",
+        "gloss": "from his power",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc/Sp3ms",
@@ -151,10 +208,10 @@
     {
       "analysis": {
         "entry": {
-          "existing": "mwo2aab",
+          "existing": "mw2b",
           "word": 0
         },
-        "gloss": "and Moab",
+        "gloss": "Moab",
         "language": "he",
         "lemma": "מוֹאָב",
         "morph": "HC/Np",
@@ -171,7 +228,7 @@
           "sense": "choicest-part",
           "word": 2
         },
-        "gloss": "and the first of",
+        "gloss": "and the foremost of",
         "language": "he",
         "lemma": "רֵאשִׁית",
         "morph": "HC/Ncfsc",
@@ -187,7 +244,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "the people of",
+        "gloss": "the children of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmpc",

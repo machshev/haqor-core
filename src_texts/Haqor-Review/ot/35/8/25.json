@@ -1,6 +1,79 @@
 {
   "book": 35,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Through",
+        "position": 0
+      },
+      {
+        "gloss": "his cunning",
+        "position": 1
+      },
+      {
+        "gloss": "he will make succeed",
+        "position": 2
+      },
+      {
+        "gloss": "deceit",
+        "position": 3
+      },
+      {
+        "gloss": "in his hands",
+        "position": 4
+      },
+      {
+        "gloss": "in his heart",
+        "position": 5
+      },
+      {
+        "gloss": "He will exalt himself",
+        "position": 6
+      },
+      {
+        "gloss": "and, while they feel secure",
+        "position": 7
+      },
+      {
+        "gloss": "destroy",
+        "position": 8
+      },
+      {
+        "gloss": "many",
+        "position": 9
+      },
+      {
+        "gloss": "against",
+        "position": 10
+      },
+      {
+        "gloss": "the Prince of",
+        "position": 11
+      },
+      {
+        "gloss": "princes",
+        "position": 12
+      },
+      {
+        "gloss": "He will rise",
+        "position": 13
+      },
+      {
+        "gloss": "but without",
+        "position": 14
+      },
+      {
+        "gloss": "human hands",
+        "position": 15
+      },
+      {
+        "gloss": "he will be broken",
+        "position": 16
+      }
+    ],
+    "translation": "[Through|0] [his cunning|1] [he will make|2] [deceit|3] [succeed|2] [in his hands|4]. [He will exalt himself|6] [in his heart|5] [and, while they feel secure|7], [destroy|8] [many|9]. [He will rise|13] [against|10] [the Prince of|11] [princes|12], [but|14] [he will be broken|16] [without|14] [human hands|15]."
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "and on",
+        "gloss": "Through",
         "language": "he",
         "lemma": "עַל",
         "morph": "HC/R",
@@ -27,7 +100,7 @@
           "sense": "insight-discretion",
           "word": 1
         },
-        "gloss": "insight his",
+        "gloss": "his cunning",
         "language": "he",
         "lemma": "שֵׂכֶל",
         "morph": "HNcmsc/Sp3ms",
@@ -43,7 +116,7 @@
           "existing": "9l7",
           "word": 0
         },
-        "gloss": "and he will make successful",
+        "gloss": "he will make succeed",
         "language": "he",
         "lemma": "צָלַח",
         "morph": "HC/Vhq3ms",
@@ -75,7 +148,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "by hand his",
+        "gloss": "in his hands",
         "language": "he",
         "lemma": "יָד",
         "morph": "HR/Ncbsc/Sp3ms",
@@ -92,7 +165,7 @@
           "sense": "levav-character",
           "word": 1
         },
-        "gloss": "and in heart his",
+        "gloss": "in his heart",
         "language": "he",
         "lemma": "לֵבָב",
         "morph": "HC/R/Ncmsc/Sp3ms",
@@ -109,7 +182,7 @@
           "sense": "magnify-against",
           "word": 1
         },
-        "gloss": "he will magnify himself",
+        "gloss": "He will exalt himself",
         "language": "he",
         "lemma": "גָּדַל",
         "morph": "HVhi3ms",
@@ -125,7 +198,7 @@
           "existing": "xlh",
           "word": 2
         },
-        "gloss": "and in prosperity",
+        "gloss": "and, while they feel secure",
         "language": "he",
         "lemma": "שַׁלְוָה",
         "morph": "HC/R/Ncfsa",
@@ -142,7 +215,7 @@
           "sense": "destroy-hiphil",
           "word": 0
         },
-        "gloss": "he will destroy",
+        "gloss": "destroy",
         "language": "he",
         "lemma": "שָׁחַת",
         "morph": "HVhi3ms",
@@ -158,7 +231,7 @@
           "existing": "rbb",
           "word": 0
         },
-        "gloss": "many people",
+        "gloss": "many",
         "language": "he",
         "lemma": "רַב",
         "morph": "HAampa",
@@ -174,7 +247,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "and on",
+        "gloss": "against",
         "language": "he",
         "lemma": "עַל",
         "morph": "HC/R",
@@ -188,14 +261,13 @@
       "analysis": {
         "entry": {
           "existing": "crh",
-          "sense": "sar-angel",
           "word": 0
         },
-        "gloss": "a prince of",
+        "gloss": "the Prince of",
         "language": "he",
         "lemma": "שַׂר",
         "morph": "HNcmsc",
-        "root": "שׂרה",
+        "root": "שׂרר",
         "segments": "שַׂר"
       },
       "position": 11,
@@ -205,14 +277,13 @@
       "analysis": {
         "entry": {
           "existing": "crh",
-          "sense": "sar-angel",
           "word": 0
         },
         "gloss": "princes",
         "language": "he",
         "lemma": "שַׂר",
         "morph": "HNcmpa",
-        "root": "שׂרה",
+        "root": "שׂרר",
         "segments": "שָׂרִים"
       },
       "position": 12,
@@ -225,7 +296,7 @@
           "sense": "stand-against",
           "word": 0
         },
-        "gloss": "he will stand",
+        "gloss": "He will rise",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HVqi3ms",
@@ -241,7 +312,7 @@
           "existing": "2ps",
           "word": 0
         },
-        "gloss": "and by not",
+        "gloss": "but without",
         "language": "he",
         "lemma": "אֶפֶס",
         "morph": "HC/R/Ncmsc",
@@ -257,7 +328,7 @@
           "existing": "yd",
           "word": 0
         },
-        "gloss": "a hand",
+        "gloss": "human hands",
         "language": "he",
         "lemma": "יָד",
         "morph": "HNcbsa",

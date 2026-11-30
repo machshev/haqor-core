@@ -1,6 +1,99 @@
 {
   "book": 35,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Belteshazzar",
+        "position": 0
+      },
+      {
+        "gloss": "chief of",
+        "position": 1
+      },
+      {
+        "gloss": "the magician-priests",
+        "position": 2
+      },
+      {
+        "gloss": "since",
+        "position": 3
+      },
+      {
+        "gloss": "I",
+        "position": 4
+      },
+      {
+        "gloss": "know",
+        "position": 5
+      },
+      {
+        "gloss": "that",
+        "position": 6
+      },
+      {
+        "gloss": "the spirit of",
+        "position": 7
+      },
+      {
+        "gloss": "gods",
+        "position": 8
+      },
+      {
+        "gloss": "the holy",
+        "position": 9
+      },
+      {
+        "gloss": "is in you",
+        "position": 10
+      },
+      {
+        "gloss": "and at all",
+        "position": 11
+      },
+      {
+        "gloss": "mystery",
+        "position": 12
+      },
+      {
+        "gloss": "no",
+        "position": 13
+      },
+      {
+        "gloss": "is too difficult",
+        "position": 14
+      },
+      {
+        "gloss": "for you",
+        "position": 15
+      },
+      {
+        "gloss": "the visions of",
+        "position": 16
+      },
+      {
+        "gloss": "my dream",
+        "position": 17
+      },
+      {
+        "gloss": "that",
+        "position": 18
+      },
+      {
+        "gloss": "I saw",
+        "position": 19
+      },
+      {
+        "gloss": "and its interpretation",
+        "position": 20
+      },
+      {
+        "gloss": "tell me",
+        "position": 21
+      }
+    ],
+    "translation": "“[Belteshazzar|0], [chief of|1] [the magician-priests|2], [since|3] [I|4] [know|5] [that|6] [the spirit of|7] [the holy|9] [gods|8] [is in you|10] [and|11] [no|13] [mystery|12] [at all|11] [is too difficult|14] [for you|15], [tell me|21] [the visions of|16] [my dream|17] [that|18] [I saw|19], [and its interpretation|20]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -12,7 +105,7 @@
           },
           "word": 0
         },
-        "gloss": "O Belteshazzar",
+        "gloss": "Belteshazzar",
         "language": "arc",
         "lemma": "בֵּלְטְשַׁאצַּר",
         "morph": "ANp",
@@ -30,7 +123,7 @@
           "sense": "arc-chief",
           "word": 9
         },
-        "gloss": "the chief of",
+        "gloss": "chief of",
         "language": "arc",
         "lemma": "רַב",
         "morph": "AAamsc",
@@ -48,7 +141,7 @@
           },
           "word": 3
         },
-        "gloss": "magicians the",
+        "gloss": "the magician-priests",
         "language": "arc",
         "lemma": "חַרְטֹם",
         "morph": "ANcmpd/Td",
@@ -64,11 +157,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "whom",
+        "gloss": "since",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 3,
@@ -84,7 +177,7 @@
         "language": "arc",
         "lemma": "אֲנָה",
         "morph": "APp1cs",
-        "root": "אני",
+        "root": "אנה",
         "segments": "אֲנָה"
       },
       "position": 4,
@@ -96,7 +189,7 @@
           "existing": "yd3",
           "word": 9
         },
-        "gloss": "I know",
+        "gloss": "know",
         "language": "arc",
         "lemma": "יְדַע",
         "morph": "AVqp1cs",
@@ -116,7 +209,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 6,
@@ -128,7 +221,7 @@
           "existing": "rw7",
           "word": 2
         },
-        "gloss": "a spirit of",
+        "gloss": "the spirit of",
         "language": "arc",
         "lemma": "רוּחַ",
         "morph": "ANcfsc",
@@ -161,11 +254,11 @@
           "sense": "holy-gods-in-the",
           "word": 5
         },
-        "gloss": "holy",
+        "gloss": "the holy",
         "language": "arc",
         "lemma": "קַדִּישׁ",
         "morph": "AAampa",
-        "root": "קדש",
+        "root": "קדיש",
         "segments": "קַדִּישִׁין"
       },
       "position": 9,
@@ -193,11 +286,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "and any",
+        "gloss": "and at all",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AC/Ncmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "וְ/כָל"
       },
       "position": 11,
@@ -211,7 +304,7 @@
           },
           "word": 0
         },
-        "gloss": "secret",
+        "gloss": "mystery",
         "language": "arc",
         "lemma": "רָז",
         "morph": "ANcmsa",
@@ -228,7 +321,7 @@
           "existing": "l2",
           "word": 3
         },
-        "gloss": "not",
+        "gloss": "no",
         "language": "arc",
         "lemma": "לָא",
         "morph": "ATn",
@@ -246,7 +339,7 @@
           },
           "word": 1
         },
-        "gloss": "is oppressing",
+        "gloss": "is too difficult",
         "language": "arc",
         "lemma": "אֲנַס",
         "morph": "AVqrmsa",
@@ -262,7 +355,7 @@
           "existing": "l",
           "word": 2
         },
-        "gloss": "← you",
+        "gloss": "for you",
         "language": "arc",
         "lemma": "לְ",
         "morph": "AR/Sp2ms",
@@ -283,7 +376,7 @@
         "language": "arc",
         "lemma": "חֵזוּ",
         "morph": "ANcmpc",
-        "root": "חזה",
+        "root": "חזו",
         "segments": "חֶזְוֵי"
       },
       "position": 16,
@@ -295,7 +388,7 @@
           "existing": "7lm",
           "word": 2
         },
-        "gloss": "dream my",
+        "gloss": "my dream",
         "language": "arc",
         "lemma": "חֵלֶם",
         "morph": "ANcmsc/Sp1cs",
@@ -311,11 +404,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִי"
       },
       "position": 18,
@@ -343,7 +436,7 @@
           "existing": "pxr",
           "word": 1
         },
-        "gloss": "and interpretation its",
+        "gloss": "and its interpretation",
         "language": "arc",
         "lemma": "פְּשַׁר",
         "morph": "AC/Ncmsc/Sp3ms",
@@ -359,7 +452,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "tell!",
+        "gloss": "tell me",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AVqv2ms",

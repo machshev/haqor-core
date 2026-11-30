@@ -1,6 +1,115 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "For",
+        "position": 0
+      },
+      {
+        "gloss": "if",
+        "position": 1
+      },
+      {
+        "gloss": "the dream",
+        "position": 2
+      },
+      {
+        "gloss": "not",
+        "position": 3
+      },
+      {
+        "gloss": "you do make known to me",
+        "position": 4
+      },
+      {
+        "gloss": "one and the same",
+        "position": 5
+      },
+      {
+        "gloss": "is",
+        "position": 6
+      },
+      {
+        "gloss": "your sentence",
+        "position": 7
+      },
+      {
+        "gloss": "words",
+        "position": 8
+      },
+      {
+        "gloss": "that are false",
+        "position": 9
+      },
+      {
+        "gloss": "and corrupt",
+        "position": 10
+      },
+      {
+        "gloss": "You have agreed together",
+        "position": 11
+      },
+      {
+        "gloss": "to speak",
+        "position": 12
+      },
+      {
+        "gloss": "before me",
+        "position": 13
+      },
+      {
+        "gloss": "until",
+        "position": 14
+      },
+      {
+        "gloss": "such time as",
+        "position": 15
+      },
+      {
+        "gloss": "the circumstances",
+        "position": 16
+      },
+      {
+        "gloss": "change",
+        "position": 17
+      },
+      {
+        "gloss": "Therefore",
+        "position": 18
+      },
+      {
+        "gloss": "the dream",
+        "position": 19
+      },
+      {
+        "gloss": "tell",
+        "position": 20
+      },
+      {
+        "gloss": "me",
+        "position": 21
+      },
+      {
+        "gloss": "and I will know",
+        "position": 22
+      },
+      {
+        "gloss": "that",
+        "position": 23
+      },
+      {
+        "gloss": "its interpretation",
+        "position": 24
+      },
+      {
+        "gloss": "you can reveal to me",
+        "position": 25
+      }
+    ],
+    "translation": "[For|0] [if|1] [you do|4] [not|3] [make known to me|4] [the dream|2], [your sentence|7] [is|6] [one and the same|5]. [You have agreed together|11] [to speak|12] [words|8] [that are false|9] [and corrupt|10] [before me|13] [until|14] [such time as|15] [the circumstances|16] [change|17]. [Therefore|18] [tell|20] [me|21] [the dream|19], [and I will know|22] [that|23] [you can reveal to me|25] [its interpretation|24].”"
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,11 +119,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "For",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 0,
@@ -30,7 +139,7 @@
         "language": "arc",
         "lemma": "הֵן",
         "morph": "AC",
-        "root": "הנה",
+        "root": "הנ",
         "segments": "הֵן"
       },
       "position": 1,
@@ -40,10 +149,9 @@
       "analysis": {
         "entry": {
           "existing": "7lm",
-          "sense": "dream-3",
           "word": 2
         },
-        "gloss": "dream the",
+        "gloss": "the dream",
         "language": "arc",
         "lemma": "חֵלֶם",
         "morph": "ANcmsd/Td",
@@ -75,7 +183,7 @@
           "existing": "yd3",
           "word": 9
         },
-        "gloss": "you will make known to me",
+        "gloss": "you do make known to me",
         "language": "arc",
         "lemma": "יְדַע",
         "morph": "AVhi2mp/Sp1cs",
@@ -92,11 +200,11 @@
           "sense": "aramaic-one-same",
           "word": 2
         },
-        "gloss": "is one",
+        "gloss": "one and the same",
         "language": "arc",
         "lemma": "חַד",
         "morph": "AAcfsa",
-        "root": "אחד",
+        "root": "חד",
         "segments": "חֲדָה"
       },
       "position": 5,
@@ -108,7 +216,7 @@
           "existing": "hw2",
           "word": 4
         },
-        "gloss": "it",
+        "gloss": "is",
         "language": "arc",
         "lemma": "הוּא",
         "morph": "APp3fs",
@@ -124,7 +232,7 @@
           "existing": "dt",
           "word": 1
         },
-        "gloss": "decree your",
+        "gloss": "your sentence",
         "language": "arc",
         "lemma": "דָּת",
         "morph": "ANcfsc/Sp2mp",
@@ -140,7 +248,7 @@
           "existing": "mll",
           "word": 3
         },
-        "gloss": "and a word",
+        "gloss": "words",
         "language": "arc",
         "lemma": "מִלָּה",
         "morph": "AC/Ncfsa",
@@ -158,7 +266,7 @@
           },
           "word": 6
         },
-        "gloss": "a lie",
+        "gloss": "that are false",
         "language": "arc",
         "lemma": "כְּדַב",
         "morph": "AAafsa",
@@ -193,7 +301,7 @@
           },
           "word": 3
         },
-        "gloss": "you have agreed together",
+        "gloss": "You have agreed together",
         "language": "arc",
         "lemma": "זְמַן",
         "morph": "AVMp3mp",
@@ -209,7 +317,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "to say",
+        "gloss": "to speak",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AR/Vqc",
@@ -246,7 +354,7 @@
         "language": "arc",
         "lemma": "עַד",
         "morph": "AR",
-        "root": "עדה",
+        "root": "עד",
         "segments": "עַד"
       },
       "position": 14,
@@ -258,11 +366,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "such time as",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 15,
@@ -274,7 +382,7 @@
           "existing": "3dn",
           "word": 6
         },
-        "gloss": "time the",
+        "gloss": "the circumstances",
         "language": "arc",
         "lemma": "עִדָּן",
         "morph": "ANcmsd/Td",
@@ -291,11 +399,11 @@
           "sense": "be-changed-2",
           "word": 8
         },
-        "gloss": "it will be changed",
+        "gloss": "change",
         "language": "arc",
         "lemma": "שְׁנָא",
         "morph": "AVMi3ms",
-        "root": "שנה",
+        "root": "שנא",
         "segments": "יִשְׁתַּנֵּא"
       },
       "position": 17,
@@ -307,7 +415,7 @@
           "existing": "lhn",
           "word": 1
         },
-        "gloss": "therefore",
+        "gloss": "Therefore",
         "language": "arc",
         "lemma": "לָהֵן",
         "morph": "AC",
@@ -321,10 +429,9 @@
       "analysis": {
         "entry": {
           "existing": "7lm",
-          "sense": "dream-3",
           "word": 2
         },
-        "gloss": "dream the",
+        "gloss": "the dream",
         "language": "arc",
         "lemma": "חֵלֶם",
         "morph": "ANcmsd/Td",
@@ -340,7 +447,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "tell!",
+        "gloss": "tell",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AVqv2mp",
@@ -356,7 +463,7 @@
           "existing": "l",
           "word": 2
         },
-        "gloss": "to me",
+        "gloss": "me",
         "language": "arc",
         "lemma": "לְ",
         "morph": "AR/Sp1cs",
@@ -372,7 +479,7 @@
           "existing": "yd3",
           "word": 9
         },
-        "gloss": "so I may know",
+        "gloss": "and I will know",
         "language": "arc",
         "lemma": "יְדַע",
         "morph": "AC/Vqi1cs",
@@ -392,7 +499,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 23,
@@ -405,7 +512,7 @@
           "sense": "interpretation-in-daniel",
           "word": 1
         },
-        "gloss": "interpretation its",
+        "gloss": "its interpretation",
         "language": "arc",
         "lemma": "פְּשַׁר",
         "morph": "ANcmsc/Sp3ms",
@@ -422,7 +529,7 @@
           "sense": "make-known-2",
           "word": 2
         },
-        "gloss": "you will declare to me",
+        "gloss": "you can reveal to me",
         "language": "arc",
         "lemma": "חֲוָה",
         "morph": "AVhi2mp/Sp1cs",

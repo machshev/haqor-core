@@ -1,6 +1,75 @@
 {
   "book": 35,
   "chapter": 11,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "a god of",
+        "position": 0
+      },
+      {
+        "gloss": "fortresses",
+        "position": 1
+      },
+      {
+        "gloss": "In",
+        "position": 2
+      },
+      {
+        "gloss": "their place",
+        "position": 3
+      },
+      {
+        "gloss": "he will honor",
+        "position": 4
+      },
+      {
+        "gloss": "A god",
+        "position": 5
+      },
+      {
+        "gloss": "whom",
+        "position": 6
+      },
+      {
+        "gloss": "not",
+        "position": 7
+      },
+      {
+        "gloss": "did know",
+        "position": 8
+      },
+      {
+        "gloss": "his fathers",
+        "position": 9
+      },
+      {
+        "gloss": "he will honor",
+        "position": 10
+      },
+      {
+        "gloss": "with gold",
+        "position": 11
+      },
+      {
+        "gloss": "and silver",
+        "position": 12
+      },
+      {
+        "gloss": "with stones",
+        "position": 13
+      },
+      {
+        "gloss": "precious",
+        "position": 14
+      },
+      {
+        "gloss": "and costly gifts",
+        "position": 15
+      }
+    ],
+    "translation": "[In|2] [their place|3] [he will honor|4] [a god of|0] [fortresses|1]. [A god|5] [whom|6] [his fathers|9] [did|8] [not|7] [know|8] [he will honor|10] [with gold|11] [and silver|12], [with|13] [precious|14] [stones|13] [and costly gifts|15]."
+  },
   "source": "ot",
   "verse": 38,
   "words": [
@@ -8,10 +77,9 @@
       "analysis": {
         "entry": {
           "existing": "2lh",
-          "sense": "the-mighty-one-god-2",
           "word": 4
         },
-        "gloss": "and a god of",
+        "gloss": "a god of",
         "language": "he",
         "lemma": "אֱלוֹהַּ",
         "morph": "HC/R/Ncmsc",
@@ -27,7 +95,7 @@
           "existing": "3wz",
           "word": 0
         },
-        "gloss": "strongholds",
+        "gloss": "fortresses",
         "language": "he",
         "lemma": "מָעוֹז",
         "morph": "HNcmpa",
@@ -43,7 +111,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "In",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -59,7 +127,7 @@
           "existing": "knn",
           "word": 1
         },
-        "gloss": "place its",
+        "gloss": "their place",
         "language": "he",
         "lemma": "כֵּן",
         "morph": "HNcmsc/Sp3ms",
@@ -73,7 +141,6 @@
       "analysis": {
         "entry": {
           "existing": "kbd",
-          "sense": "honour-men",
           "word": 1
         },
         "gloss": "he will honor",
@@ -90,10 +157,9 @@
       "analysis": {
         "entry": {
           "existing": "2lh",
-          "sense": "the-mighty-one-god-2",
           "word": 4
         },
-        "gloss": "and a god",
+        "gloss": "A god",
         "language": "he",
         "lemma": "אֱלוֹהַּ",
         "morph": "HC/R/Ncmsa",
@@ -109,7 +175,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "whom",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -141,7 +207,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "they knew it",
+        "gloss": "did know",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HVqp3cp/Sp3ms",
@@ -157,7 +223,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "ancestors his",
+        "gloss": "his fathers",
         "language": "he",
         "lemma": "אָב",
         "morph": "HNcmpc/Sp3ms",
@@ -171,7 +237,6 @@
       "analysis": {
         "entry": {
           "existing": "kbd",
-          "sense": "honour-men",
           "word": 1
         },
         "gloss": "he will honor",
@@ -206,7 +271,7 @@
           "existing": "ksp",
           "word": 0
         },
-        "gloss": "and with silver",
+        "gloss": "and silver",
         "language": "he",
         "lemma": "כֶּסֶף",
         "morph": "HC/R/Ncmsa",
@@ -222,7 +287,7 @@
           "existing": "2bn",
           "word": 0
         },
-        "gloss": "and with stone",
+        "gloss": "with stones",
         "language": "he",
         "lemma": "אֶבֶן",
         "morph": "HC/R/Ncfsa",
@@ -238,7 +303,7 @@
           "existing": "yqr",
           "word": 0
         },
-        "gloss": "costly",
+        "gloss": "precious",
         "language": "he",
         "lemma": "יָקָר",
         "morph": "HAafsa",
@@ -254,7 +319,7 @@
           "existing": "7md",
           "word": 3
         },
-        "gloss": "and with precious things",
+        "gloss": "and costly gifts",
         "language": "he",
         "lemma": "חֲמוּדָה",
         "morph": "HC/R/Ncfpa",

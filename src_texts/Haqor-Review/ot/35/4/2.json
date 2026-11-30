@@ -1,6 +1,47 @@
 {
   "book": 35,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "a dream",
+        "position": 0
+      },
+      {
+        "gloss": "I saw",
+        "position": 1
+      },
+      {
+        "gloss": "that frightened me",
+        "position": 2
+      },
+      {
+        "gloss": "The images that came to me",
+        "position": 3
+      },
+      {
+        "gloss": "on",
+        "position": 4
+      },
+      {
+        "gloss": "my bed",
+        "position": 5
+      },
+      {
+        "gloss": "and the visions",
+        "position": 6
+      },
+      {
+        "gloss": "in my head",
+        "position": 7
+      },
+      {
+        "gloss": "alarmed me",
+        "position": 8
+      }
+    ],
+    "translation": "[I saw|1] [a dream|0] [that frightened me|2]. [The images that came to me|3] [on|4] [my bed|5] [and the visions|6] [in my head|7] [alarmed me|8]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -45,7 +86,7 @@
           },
           "word": 0
         },
-        "gloss": "and it made afraid me",
+        "gloss": "that frightened me",
         "language": "arc",
         "lemma": "דְּחַל",
         "morph": "AC/Vpi3ms/Sp1cs",
@@ -63,7 +104,7 @@
           },
           "word": 0
         },
-        "gloss": "and imaginings",
+        "gloss": "The images that came to me",
         "language": "arc",
         "lemma": "הַרְהֹר",
         "morph": "AC/Ncmpa",
@@ -83,7 +124,7 @@
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 4,
@@ -96,11 +137,11 @@
           "sense": "bed-where-the-king",
           "word": 4
         },
-        "gloss": "bed my",
+        "gloss": "my bed",
         "language": "arc",
         "lemma": "מִשְׁכַּב",
         "morph": "ANcmsc/Sp1cs",
-        "root": "שכב",
+        "root": "משכב",
         "segments": "מִשְׁכְּבִ/י"
       },
       "position": 5,
@@ -113,11 +154,11 @@
           "sense": "aramaic-vision",
           "word": 5
         },
-        "gloss": "and the visions of",
+        "gloss": "and the visions",
         "language": "arc",
         "lemma": "חֵזוּ",
         "morph": "AC/Ncmpc",
-        "root": "חזה",
+        "root": "חזו",
         "segments": "וְ/חֶזְוֵי"
       },
       "position": 6,
@@ -130,7 +171,7 @@
           "sense": "head",
           "word": 8
         },
-        "gloss": "head my",
+        "gloss": "in my head",
         "language": "arc",
         "lemma": "רֵאשׁ",
         "morph": "ANcmsc/Sp1cs",
@@ -147,7 +188,7 @@
           "sense": "cause-alarm-2",
           "word": 1
         },
-        "gloss": "they alarmed me",
+        "gloss": "alarmed me",
         "language": "arc",
         "lemma": "בְּהַל",
         "morph": "AVpi3mp/Sp1cs",

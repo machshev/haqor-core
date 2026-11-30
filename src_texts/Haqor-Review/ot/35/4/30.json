@@ -1,6 +1,103 @@
 {
   "book": 35,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "At that very",
+        "position": 0
+      },
+      {
+        "gloss": "moment",
+        "position": 1
+      },
+      {
+        "gloss": "the word",
+        "position": 2
+      },
+      {
+        "gloss": "was fulfilled",
+        "position": 3
+      },
+      {
+        "gloss": "concerning",
+        "position": 4
+      },
+      {
+        "gloss": "Nebuchadnezzar",
+        "position": 5
+      },
+      {
+        "gloss": "away from",
+        "position": 6
+      },
+      {
+        "gloss": "humankind",
+        "position": 7
+      },
+      {
+        "gloss": "He was driven",
+        "position": 8
+      },
+      {
+        "gloss": "and grass",
+        "position": 9
+      },
+      {
+        "gloss": "like oxen",
+        "position": 10
+      },
+      {
+        "gloss": "ate",
+        "position": 11
+      },
+      {
+        "gloss": "with the dew of",
+        "position": 12
+      },
+      {
+        "gloss": "heaven",
+        "position": 13
+      },
+      {
+        "gloss": "His body",
+        "position": 14
+      },
+      {
+        "gloss": "was drenched",
+        "position": 15
+      },
+      {
+        "gloss": "until the time",
+        "position": 16
+      },
+      {
+        "gloss": "when",
+        "position": 17
+      },
+      {
+        "gloss": "his hair",
+        "position": 18
+      },
+      {
+        "gloss": "like eagles’ feathers",
+        "position": 19
+      },
+      {
+        "gloss": "grew long",
+        "position": 20
+      },
+      {
+        "gloss": "and his nails",
+        "position": 21
+      },
+      {
+        "gloss": "like birds’ claws",
+        "position": 22
+      }
+    ],
+    "translation": "[At that very|0] [moment|1] [the word|2] [was fulfilled|3] [concerning|4] [Nebuchadnezzar|5]. [He was driven|8] [away from|6] [humankind|7], [and|9] [ate|11] [grass|9] [like oxen|10]. [His body|14] [was drenched|15] [with the dew of|12] [heaven|13] [until the time|16] [when|17] [his hair|18] [grew long|20] [like eagles’ feathers|19], [and his nails|21] [like birds’ claws|22]."
+  },
   "source": "ot",
   "verse": 30,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "b",
           "word": 2
         },
-        "gloss": "at it",
+        "gloss": "At that very",
         "language": "arc",
         "lemma": "בְּ",
         "morph": "AR/Sp3fs",
@@ -26,7 +123,7 @@
           "existing": "x3h",
           "word": 1
         },
-        "gloss": "moment the",
+        "gloss": "moment",
         "language": "arc",
         "lemma": "שָׁעָה",
         "morph": "ANcfsd/Td",
@@ -42,7 +139,7 @@
           "existing": "mll",
           "word": 3
         },
-        "gloss": "word the",
+        "gloss": "the word",
         "language": "arc",
         "lemma": "מִלָּה",
         "morph": "ANcfsd/Td",
@@ -59,7 +156,7 @@
           "sense": "be-fulfilled",
           "word": 4
         },
-        "gloss": "it was fulfilled",
+        "gloss": "was fulfilled",
         "language": "arc",
         "lemma": "סוּף",
         "morph": "AVqp3fs",
@@ -75,11 +172,11 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "on",
+        "gloss": "concerning",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 4,
@@ -108,7 +205,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "and away from",
+        "gloss": "away from",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AC/R",
@@ -142,7 +239,7 @@
           },
           "word": 1
         },
-        "gloss": "he was chased",
+        "gloss": "He was driven",
         "language": "arc",
         "lemma": "טְרַד",
         "morph": "AVQp3ms",
@@ -193,7 +290,7 @@
           "sense": "eat",
           "word": 8
         },
-        "gloss": "he ate",
+        "gloss": "ate",
         "language": "arc",
         "lemma": "אֲכַל",
         "morph": "AVqi3ms",
@@ -211,7 +308,7 @@
           },
           "word": 3
         },
-        "gloss": "and from the dew of",
+        "gloss": "with the dew of",
         "language": "arc",
         "lemma": "טַל",
         "morph": "AC/R/Ncmsc",
@@ -227,11 +324,11 @@
           "existing": "xmh",
           "word": 1
         },
-        "gloss": "heavens the",
+        "gloss": "heaven",
         "language": "arc",
         "lemma": "שְׁמַיִן",
         "morph": "ANcmpd/Td",
-        "root": "שמה",
+        "root": "שמינ",
         "segments": "שְׁמַיָּ/א"
       },
       "position": 13,
@@ -243,7 +340,7 @@
           "existing": "gxm",
           "word": 1
         },
-        "gloss": "body his",
+        "gloss": "His body",
         "language": "arc",
         "lemma": "גְּשֵׁם",
         "morph": "ANcmsc/Sp3ms",
@@ -260,7 +357,7 @@
           "sense": "become-wet",
           "word": 4
         },
-        "gloss": "it became wet",
+        "gloss": "was drenched",
         "language": "arc",
         "lemma": "צְבַע",
         "morph": "AVMi3ms",
@@ -277,11 +374,11 @@
           "sense": "arc-ad-until",
           "word": 5
         },
-        "gloss": "until",
+        "gloss": "until the time",
         "language": "arc",
         "lemma": "עַד",
         "morph": "AR",
-        "root": "עדה",
+        "root": "עד",
         "segments": "עַד"
       },
       "position": 16,
@@ -293,11 +390,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "when",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 17,
@@ -310,7 +407,7 @@
           "sense": "arc-hair",
           "word": 5
         },
-        "gloss": "hair his",
+        "gloss": "his hair",
         "language": "arc",
         "lemma": "שְׂעַר",
         "morph": "ANcmsc/Sp3ms",
@@ -328,7 +425,7 @@
           },
           "word": 1
         },
-        "gloss": "like eagles",
+        "gloss": "like eagles’ feathers",
         "language": "arc",
         "lemma": "נְשַׁר",
         "morph": "AR/Ncmpa",
@@ -345,7 +442,7 @@
           "sense": "grow-grow-great",
           "word": 8
         },
-        "gloss": "it grew long",
+        "gloss": "grew long",
         "language": "arc",
         "lemma": "רְבָה",
         "morph": "AVqp3ms",
@@ -363,7 +460,7 @@
           },
           "word": 11
         },
-        "gloss": "and nails his",
+        "gloss": "and his nails",
         "language": "arc",
         "lemma": "טְפַר",
         "morph": "AC/Ncfpc/Sp3ms",
@@ -379,7 +476,7 @@
           "existing": "9pr",
           "word": 1
         },
-        "gloss": "were like birds",
+        "gloss": "like birds’ claws",
         "language": "arc",
         "lemma": "צְפַר",
         "morph": "AR/Ncfpa",

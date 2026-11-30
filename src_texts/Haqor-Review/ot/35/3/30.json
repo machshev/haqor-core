@@ -1,6 +1,47 @@
 {
   "book": 35,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "the king",
+        "position": 1
+      },
+      {
+        "gloss": "advanced",
+        "position": 2
+      },
+      {
+        "gloss": "Shadrach",
+        "position": 3
+      },
+      {
+        "gloss": "Meshach",
+        "position": 4
+      },
+      {
+        "gloss": "and Abed",
+        "position": 5
+      },
+      {
+        "gloss": "nego",
+        "position": 6
+      },
+      {
+        "gloss": "in the province of",
+        "position": 7
+      },
+      {
+        "gloss": "Babylon",
+        "position": 8
+      }
+    ],
+    "translation": "[Then|0] [the king|1] [advanced|2] [Shadrach|3], [Meshach|4], [and Abed|5]-[nego|6] [in the province of|7] [Babylon|8]."
+  },
   "source": "ot",
   "verse": 30,
   "words": [
@@ -10,11 +51,11 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AR/D",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "בֵּ/אדַיִן"
       },
       "position": 0,
@@ -26,7 +67,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -43,7 +84,7 @@
           "sense": "advance-or-cause-someone",
           "word": 1
         },
-        "gloss": "he caused to prosper",
+        "gloss": "advanced",
         "language": "arc",
         "lemma": "צְלַח",
         "morph": "AVhp3ms",
@@ -61,7 +102,7 @@
           },
           "word": 0
         },
-        "gloss": "← Shadrach",
+        "gloss": "Shadrach",
         "language": "arc",
         "lemma": "שַׁדְרַךְ",
         "morph": "AR/Np",
@@ -99,7 +140,7 @@
           },
           "word": 0
         },
-        "gloss": "and Abed-",
+        "gloss": "and Abed",
         "language": "arc",
         "lemma": "עֲבֵד נְגוֹ",
         "morph": "AC/Np",
@@ -117,7 +158,7 @@
           },
           "word": 0
         },
-        "gloss": "-nego",
+        "gloss": "nego",
         "language": "arc",
         "lemma": "עֲבֵד נְגוֹ",
         "morph": "ANp",
@@ -138,7 +179,7 @@
         "language": "arc",
         "lemma": "מְדִינָה",
         "morph": "AR/Ncfsc",
-        "root": "דינ",
+        "root": "מדינה",
         "segments": "בִּ/מְדִינַת"
       },
       "position": 7,

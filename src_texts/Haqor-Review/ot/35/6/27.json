@@ -1,6 +1,127 @@
 {
   "book": 35,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "By",
+        "position": 0
+      },
+      {
+        "gloss": "my authority",
+        "position": 1
+      },
+      {
+        "gloss": "has been issued",
+        "position": 2
+      },
+      {
+        "gloss": "a decree",
+        "position": 3
+      },
+      {
+        "gloss": "that",
+        "position": 4
+      },
+      {
+        "gloss": "throughout",
+        "position": 5
+      },
+      {
+        "gloss": "the dominion of",
+        "position": 6
+      },
+      {
+        "gloss": "my kingdom",
+        "position": 7
+      },
+      {
+        "gloss": "people shall",
+        "position": 8
+      },
+      {
+        "gloss": "tremble",
+        "position": 9
+      },
+      {
+        "gloss": "and quake",
+        "position": 10
+      },
+      {
+        "gloss": "in",
+        "position": 11
+      },
+      {
+        "gloss": "the presence of",
+        "position": 12
+      },
+      {
+        "gloss": "the God",
+        "position": 13
+      },
+      {
+        "gloss": "of",
+        "position": 14
+      },
+      {
+        "gloss": "Daniel",
+        "position": 15
+      },
+      {
+        "gloss": "For",
+        "position": 16
+      },
+      {
+        "gloss": "he is",
+        "position": 17
+      },
+      {
+        "gloss": "God",
+        "position": 18
+      },
+      {
+        "gloss": "the living",
+        "position": 19
+      },
+      {
+        "gloss": "and he endures",
+        "position": 20
+      },
+      {
+        "gloss": "forever",
+        "position": 21
+      },
+      {
+        "gloss": "His kingdom is one",
+        "position": 22
+      },
+      {
+        "gloss": "that",
+        "position": 23
+      },
+      {
+        "gloss": "never",
+        "position": 24
+      },
+      {
+        "gloss": "will be destroyed",
+        "position": 25
+      },
+      {
+        "gloss": "and his dominion lasts",
+        "position": 26
+      },
+      {
+        "gloss": "to",
+        "position": 27
+      },
+      {
+        "gloss": "the end",
+        "position": 28
+      }
+    ],
+    "translation": "[By|0] [my authority|1] [a decree|3] [has been issued|2] [that|4] [throughout|5] [the dominion of|6] [my kingdom|7] [people shall|8] [tremble|9] [and quake|10] [in|11] [the presence of|12] [the God|13] [of|14] [Daniel|15]. [For|16] [he is|17] [the living|19] [God|18], [and he endures|20] [forever|21]. [His kingdom is one|22] [that|23] [will|25] [never|24] [be destroyed|25], [and his dominion lasts|26] [to|27] [the end|28]."
+  },
   "source": "ot",
   "verse": 27,
   "words": [
@@ -10,7 +131,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "from",
+        "gloss": "By",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AR",
@@ -24,10 +145,9 @@
       "analysis": {
         "entry": {
           "existing": "qdm",
-          "sense": "qodam-before",
           "word": 2
         },
-        "gloss": "before me",
+        "gloss": "my authority",
         "language": "arc",
         "lemma": "קֳדָם",
         "morph": "AR/Sp1cs",
@@ -44,7 +164,7 @@
           "sense": "arc-be-set",
           "word": 1
         },
-        "gloss": "it is made",
+        "gloss": "has been issued",
         "language": "arc",
         "lemma": "שִׂים",
         "morph": "AVqp3ms",
@@ -64,6 +184,7 @@
         "language": "arc",
         "lemma": "טְעֵם",
         "morph": "ANcmsa",
+        "qualifier": "noun",
         "root": "טעמ",
         "segments": "טְעֵם"
       },
@@ -74,14 +195,13 @@
       "analysis": {
         "entry": {
           "existing": "zh",
-          "sense": "of-marking-the-owner",
           "word": 10
         },
         "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 4,
@@ -93,11 +213,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "in all",
+        "gloss": "throughout",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AR/Ncmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "בְּ/כָל"
       },
       "position": 5,
@@ -127,7 +247,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "kingdom my",
+        "gloss": "my kingdom",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "ANcfsc/Sp1cs",
@@ -143,11 +263,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "they will be",
+        "gloss": "people shall",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqi3mp",
-        "root": "היה",
+        "root": "הוא",
         "segments": "לֶהֱון"
       },
       "position": 8,
@@ -161,7 +281,7 @@
           },
           "word": 2
         },
-        "gloss": "trembling",
+        "gloss": "tremble",
         "language": "arc",
         "lemma": "זוּעַ",
         "morph": "AVqrmpa",
@@ -179,7 +299,7 @@
           },
           "word": 0
         },
-        "gloss": "and fearing",
+        "gloss": "and quake",
         "language": "arc",
         "lemma": "דְּחַל",
         "morph": "AC/Vqrmpa",
@@ -195,7 +315,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "from",
+        "gloss": "in",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AR",
@@ -209,10 +329,9 @@
       "analysis": {
         "entry": {
           "existing": "qdm",
-          "sense": "qodam-before",
           "word": 2
         },
-        "gloss": "before",
+        "gloss": "the presence of",
         "language": "arc",
         "lemma": "קֳדָם",
         "morph": "AR",
@@ -228,7 +347,7 @@
           "existing": "2lh",
           "word": 12
         },
-        "gloss": "God his",
+        "gloss": "the God",
         "language": "arc",
         "lemma": "אֱלָהּ",
         "morph": "ANcmsc/Sp3ms",
@@ -242,14 +361,13 @@
       "analysis": {
         "entry": {
           "existing": "zh",
-          "sense": "of-marking-the-owner",
           "word": 10
         },
         "gloss": "of",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 14,
@@ -275,14 +393,13 @@
       "analysis": {
         "entry": {
           "existing": "zh",
-          "sense": "of-marking-the-owner",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "For",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 16,
@@ -295,7 +412,7 @@
           "sense": "is",
           "word": 4
         },
-        "gloss": "he",
+        "gloss": "he is",
         "language": "arc",
         "lemma": "הוּא",
         "morph": "APp3ms",
@@ -311,7 +428,7 @@
           "existing": "2lh",
           "word": 12
         },
-        "gloss": "is God the",
+        "gloss": "God",
         "language": "arc",
         "lemma": "אֱלָהּ",
         "morph": "ANcmsd/Td",
@@ -328,11 +445,11 @@
           "sense": "arc-living-god",
           "word": 10
         },
-        "gloss": "living",
+        "gloss": "the living",
         "language": "arc",
         "lemma": "חַי",
         "morph": "AAamsd/Td",
-        "root": "חיה",
+        "root": "חי",
         "segments": "חַיָּ/א"
       },
       "position": 19,
@@ -345,11 +462,11 @@
           "sense": "enduring",
           "word": 12
         },
-        "gloss": "and enduring",
+        "gloss": "and he endures",
         "language": "arc",
         "lemma": "קַיָּם",
         "morph": "AC/Aamsa",
-        "root": "קומ",
+        "root": "קימ",
         "segments": "וְ/קַיָּם"
       },
       "position": 20,
@@ -362,7 +479,7 @@
           "sense": "for-ever-to-the",
           "word": 2
         },
-        "gloss": "for ever",
+        "gloss": "forever",
         "language": "arc",
         "lemma": "עָלַם",
         "morph": "AR/Ncmpa",
@@ -378,7 +495,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "and kingdom his",
+        "gloss": "His kingdom is one",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "AC/Ncfsc/Sp3ms",
@@ -392,14 +509,13 @@
       "analysis": {
         "entry": {
           "existing": "zh",
-          "sense": "of-marking-the-owner",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 23,
@@ -411,7 +527,7 @@
           "existing": "l2",
           "word": 3
         },
-        "gloss": "not",
+        "gloss": "never",
         "language": "arc",
         "lemma": "לָא",
         "morph": "ATn",
@@ -427,7 +543,7 @@
           "existing": "7bl",
           "word": 11
         },
-        "gloss": "it will be destroyed",
+        "gloss": "will be destroyed",
         "language": "arc",
         "lemma": "חֲבַל",
         "morph": "AVMi3fs",
@@ -445,7 +561,7 @@
           },
           "word": 7
         },
-        "gloss": "and dominion his",
+        "gloss": "and his dominion lasts",
         "language": "arc",
         "lemma": "שׇׁלְטָן",
         "morph": "AC/Ncmsc/Sp3ms",
@@ -462,11 +578,11 @@
           "sense": "arc-ad-to",
           "word": 5
         },
-        "gloss": "is to",
+        "gloss": "to",
         "language": "arc",
         "lemma": "עַד",
         "morph": "AR",
-        "root": "עדה",
+        "root": "עד",
         "segments": "עַד"
       },
       "position": 27,
@@ -478,7 +594,7 @@
           "existing": "swp",
           "word": 5
         },
-        "gloss": "end the",
+        "gloss": "the end",
         "language": "arc",
         "lemma": "סוֹף",
         "morph": "ANcmsd/Td",

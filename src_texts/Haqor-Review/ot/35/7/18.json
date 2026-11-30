@@ -1,6 +1,55 @@
 {
   "book": 35,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But will receive",
+        "position": 0
+      },
+      {
+        "gloss": "the kingdom",
+        "position": 1
+      },
+      {
+        "gloss": "the holy ones of",
+        "position": 2
+      },
+      {
+        "gloss": "the Most High",
+        "position": 3
+      },
+      {
+        "gloss": "and possess",
+        "position": 4
+      },
+      {
+        "gloss": "the kingdom",
+        "position": 5
+      },
+      {
+        "gloss": "for",
+        "position": 6
+      },
+      {
+        "gloss": "ever",
+        "position": 7
+      },
+      {
+        "gloss": "for",
+        "position": 8
+      },
+      {
+        "gloss": "ever",
+        "position": 9
+      },
+      {
+        "gloss": "and ever",
+        "position": 10
+      }
+    ],
+    "translation": "[But|0] [the holy ones of|2] [the Most High|3] [will receive|0] [the kingdom|1] [and possess|4] [the kingdom|5] [for|6] [ever|7], [for|8] [ever|9] [and ever|10].’"
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -12,7 +61,7 @@
           },
           "word": 3
         },
-        "gloss": "so they may receive",
+        "gloss": "But will receive",
         "language": "arc",
         "lemma": "קַבֵּל",
         "morph": "AC/Vpi3mp",
@@ -28,7 +77,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "kingdom the",
+        "gloss": "the kingdom",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "ANcfsd/Td",
@@ -49,7 +98,7 @@
         "language": "arc",
         "lemma": "קַדִּישׁ",
         "morph": "AAampc",
-        "root": "קדש",
+        "root": "קדיש",
         "segments": "קַדִּישֵׁי"
       },
       "position": 2,
@@ -66,7 +115,7 @@
         "language": "arc",
         "lemma": "עֶלְיוֹן",
         "morph": "AAampa",
-        "root": "עלה",
+        "root": "עליונ",
         "segments": "עֶלְיוֹנִין"
       },
       "position": 3,
@@ -80,7 +129,7 @@
           },
           "word": 5
         },
-        "gloss": "so they may take possession of",
+        "gloss": "and possess",
         "language": "arc",
         "lemma": "חֲסַן",
         "morph": "AC/Vai3mp",
@@ -96,7 +145,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "kingdom the",
+        "gloss": "the kingdom",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "ANcfsd/Td",
@@ -110,14 +159,13 @@
       "analysis": {
         "entry": {
           "existing": "3dh",
-          "sense": "arc-ad-forever",
           "word": 5
         },
-        "gloss": "until",
+        "gloss": "for",
         "language": "arc",
         "lemma": "עַד",
         "morph": "AR",
-        "root": "עדה",
+        "root": "עד",
         "segments": "עַד"
       },
       "position": 6,
@@ -127,10 +175,9 @@
       "analysis": {
         "entry": {
           "existing": "3lm",
-          "sense": "for-ever-to-the",
           "word": 2
         },
-        "gloss": "perpetuity",
+        "gloss": "ever",
         "language": "arc",
         "lemma": "עָלַם",
         "morph": "ANcmsd/Td",
@@ -144,14 +191,13 @@
       "analysis": {
         "entry": {
           "existing": "3dh",
-          "sense": "arc-ad-forever",
           "word": 5
         },
-        "gloss": "and until",
+        "gloss": "for",
         "language": "arc",
         "lemma": "עַד",
         "morph": "AC/R",
-        "root": "עדה",
+        "root": "עד",
         "segments": "וְ/עַד"
       },
       "position": 8,
@@ -161,10 +207,9 @@
       "analysis": {
         "entry": {
           "existing": "3lm",
-          "sense": "for-ever-to-the",
           "word": 2
         },
-        "gloss": "perpetuity of",
+        "gloss": "ever",
         "language": "arc",
         "lemma": "עָלַם",
         "morph": "ANcmsc",
@@ -178,10 +223,9 @@
       "analysis": {
         "entry": {
           "existing": "3lm",
-          "sense": "for-ever-to-the",
           "word": 2
         },
-        "gloss": "perpetuities",
+        "gloss": "and ever",
         "language": "arc",
         "lemma": "עָלַם",
         "morph": "ANcmpd/Td",

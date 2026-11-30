@@ -1,6 +1,111 @@
 {
   "book": 35,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "studying",
+        "position": 0
+      },
+      {
+        "gloss": "I was",
+        "position": 1
+      },
+      {
+        "gloss": "the horns",
+        "position": 2
+      },
+      {
+        "gloss": "and there was",
+        "position": 3
+      },
+      {
+        "gloss": "horn",
+        "position": 4
+      },
+      {
+        "gloss": "another",
+        "position": 5
+      },
+      {
+        "gloss": "a little one",
+        "position": 6
+      },
+      {
+        "gloss": "coming up",
+        "position": 7
+      },
+      {
+        "gloss": "among them",
+        "position": 8
+      },
+      {
+        "gloss": "Three",
+        "position": 9
+      },
+      {
+        "gloss": "of",
+        "position": 10
+      },
+      {
+        "gloss": "horns",
+        "position": 11
+      },
+      {
+        "gloss": "the original",
+        "position": 12
+      },
+      {
+        "gloss": "were uprooted",
+        "position": 13
+      },
+      {
+        "gloss": "from",
+        "position": 14
+      },
+      {
+        "gloss": "before it",
+        "position": 15
+      },
+      {
+        "gloss": "And look",
+        "position": 16
+      },
+      {
+        "gloss": "eyes",
+        "position": 17
+      },
+      {
+        "gloss": "like the eyes of",
+        "position": 18
+      },
+      {
+        "gloss": "a human being",
+        "position": 19
+      },
+      {
+        "gloss": "On horn were",
+        "position": 20
+      },
+      {
+        "gloss": "this",
+        "position": 21
+      },
+      {
+        "gloss": "and a mouth",
+        "position": 22
+      },
+      {
+        "gloss": "speaking",
+        "position": 23
+      },
+      {
+        "gloss": "boastful words",
+        "position": 24
+      }
+    ],
+    "translation": "[I was|1] [studying|0] [the horns|2], [and there was|3] [another|5] [horn|4], [a little one|6], [coming up|7] [among them|8]. [Three|9] [of|10] [the original|12] [horns|11] [were uprooted|13] [from|14] [before it|15]. [And look|16]! [On|20] [this|21] [horn were|20] [eyes|17] [like the eyes of|18] [a human being|19], [and a mouth|22] [speaking|23] [boastful words|24]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -11,7 +116,7 @@
           "sense": "consider-attentively",
           "word": 4
         },
-        "gloss": "considering",
+        "gloss": "studying",
         "language": "arc",
         "lemma": "שְׂכַל",
         "morph": "AVMrmsa",
@@ -31,7 +136,7 @@
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqp1cs",
-        "root": "היה",
+        "root": "הוא",
         "segments": "הֲוֵית"
       },
       "position": 1,
@@ -43,7 +148,7 @@
           "existing": "qrn",
           "word": 2
         },
-        "gloss": "horns the",
+        "gloss": "the horns",
         "language": "arc",
         "lemma": "קֶרֶן",
         "morph": "AR/Ncfpd/Td",
@@ -61,7 +166,7 @@
           },
           "word": 0
         },
-        "gloss": "and lo!",
+        "gloss": "and there was",
         "language": "arc",
         "lemma": "אֲלוּ",
         "morph": "AC/Tm",
@@ -78,7 +183,7 @@
           "existing": "qrn",
           "word": 2
         },
-        "gloss": "a horn",
+        "gloss": "horn",
         "language": "arc",
         "lemma": "קֶרֶן",
         "morph": "ANcfsa",
@@ -113,7 +218,7 @@
           },
           "word": 2
         },
-        "gloss": "small",
+        "gloss": "a little one",
         "language": "arc",
         "lemma": "זְעֵיר",
         "morph": "AAafsa",
@@ -129,7 +234,7 @@
           "existing": "slq",
           "word": 0
         },
-        "gloss": "it came up",
+        "gloss": "coming up",
         "language": "arc",
         "lemma": "סְלֵק",
         "morph": "AVqp3fs",
@@ -146,7 +251,7 @@
           "sense": "between-among",
           "word": 6
         },
-        "gloss": "between them",
+        "gloss": "among them",
         "language": "arc",
         "lemma": "בֵּין",
         "morph": "AR/Sp3fp",
@@ -163,11 +268,11 @@
           "sense": "three-2",
           "word": 9
         },
-        "gloss": "and three",
+        "gloss": "Three",
         "language": "arc",
         "lemma": "תְּלָת",
         "morph": "AC/Acbsa",
-        "root": "שלש",
+        "root": "תלת",
         "segments": "וּ/תְלָת"
       },
       "position": 9,
@@ -195,7 +300,7 @@
           "existing": "qrn",
           "word": 2
         },
-        "gloss": "horns the",
+        "gloss": "horns",
         "language": "arc",
         "lemma": "קֶרֶן",
         "morph": "ANcfpd/Td",
@@ -212,11 +317,11 @@
           "sense": "first-former",
           "word": 7
         },
-        "gloss": "former",
+        "gloss": "the original",
         "language": "arc",
         "lemma": "קַדְמָי",
         "morph": "AAafpd/Td",
-        "root": "קדמ",
+        "root": "קדמי",
         "segments": "קַדְמָיָתָ/א"
       },
       "position": 12,
@@ -230,7 +335,7 @@
           },
           "word": 5
         },
-        "gloss": "they were uprooted",
+        "gloss": "were uprooted",
         "language": "arc",
         "lemma": "עֲקַר",
         "morph": "AVip3mp",
@@ -280,7 +385,7 @@
           },
           "word": 0
         },
-        "gloss": "and lo!",
+        "gloss": "And look",
         "language": "arc",
         "lemma": "אֲלוּ",
         "morph": "AC/Tm",
@@ -295,7 +400,6 @@
       "analysis": {
         "entry": {
           "existing": "3yn",
-          "sense": "eye",
           "word": 3
         },
         "gloss": "eyes",
@@ -312,7 +416,6 @@
       "analysis": {
         "entry": {
           "existing": "3yn",
-          "sense": "eye",
           "word": 3
         },
         "gloss": "like the eyes of",
@@ -332,7 +435,7 @@
           "sense": "arc-mankind",
           "word": 3
         },
-        "gloss": "humankind",
+        "gloss": "a human being",
         "language": "arc",
         "lemma": "אֱנָשׁ",
         "morph": "ANcmsd/Td",
@@ -348,7 +451,7 @@
           "existing": "qrn",
           "word": 2
         },
-        "gloss": "were on horn the",
+        "gloss": "On horn were",
         "language": "arc",
         "lemma": "קֶרֶן",
         "morph": "AR/Ncfsd/Td",
@@ -369,7 +472,7 @@
         "language": "arc",
         "lemma": "דָּא",
         "morph": "APdxfs",
-        "root": "זה",
+        "root": "דא",
         "segments": "דָא"
       },
       "position": 21,
@@ -386,7 +489,7 @@
         "language": "arc",
         "lemma": "פֻּם",
         "morph": "AC/Ncmsa",
-        "root": "פה",
+        "root": "פמ",
         "segments": "וּ/פֻם"
       },
       "position": 22,
@@ -399,7 +502,7 @@
           "sense": "speak",
           "word": 2
         },
-        "gloss": "was speaking",
+        "gloss": "speaking",
         "language": "arc",
         "lemma": "מְלַל",
         "morph": "AVprmsa",
@@ -416,7 +519,7 @@
           "sense": "great-2",
           "word": 9
         },
-        "gloss": "great things",
+        "gloss": "boastful words",
         "language": "arc",
         "lemma": "רַב",
         "morph": "AAafpa",

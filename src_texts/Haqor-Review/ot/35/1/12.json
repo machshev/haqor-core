@@ -1,6 +1,63 @@
 {
   "book": 35,
   "chapter": 1,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "test",
+        "position": 0
+      },
+      {
+        "gloss": "Please",
+        "position": 1
+      },
+      {
+        "gloss": "(object)",
+        "position": 2
+      },
+      {
+        "gloss": "your servants",
+        "position": 3
+      },
+      {
+        "gloss": "days",
+        "position": 4
+      },
+      {
+        "gloss": "for ten",
+        "position": 5
+      },
+      {
+        "gloss": "Let them give",
+        "position": 6
+      },
+      {
+        "gloss": "us",
+        "position": 7
+      },
+      {
+        "gloss": "some",
+        "position": 8
+      },
+      {
+        "gloss": "vegetables",
+        "position": 9
+      },
+      {
+        "gloss": "to eat",
+        "position": 10
+      },
+      {
+        "gloss": "and water",
+        "position": 11
+      },
+      {
+        "gloss": "to drink",
+        "position": 12
+      }
+    ],
+    "translation": "“[Please|1] [test|0] {[(object)|2]} [your servants|3] [for ten|5] [days|4]. [Let them give|6] [us|7] [some|8] [vegetables|9] [to eat|10] [and water|11] [to drink|12]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,7 +67,7 @@
           "existing": "nsh",
           "word": 0
         },
-        "gloss": "put to the test",
+        "gloss": "test",
         "language": "he",
         "lemma": "נָסָה",
         "morph": "HVpv2ms",
@@ -26,7 +83,7 @@
           "existing": "n2",
           "word": 0
         },
-        "gloss": "please",
+        "gloss": "Please",
         "language": "he",
         "lemma": "נָא",
         "morph": "HTe",
@@ -42,7 +99,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "(object)",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -58,7 +115,7 @@
           "existing": "3bd",
           "word": 0
         },
-        "gloss": "servants your",
+        "gloss": "your servants",
         "language": "he",
         "lemma": "עֶבֶד",
         "morph": "HNcmpc/Sp2ms",
@@ -90,7 +147,7 @@
           "existing": "3cr",
           "word": 2
         },
-        "gloss": "ten",
+        "gloss": "for ten",
         "language": "he",
         "lemma": "עֶשֶׂר",
         "morph": "HAcmsa",
@@ -106,7 +163,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "so let people give",
+        "gloss": "Let them give",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HC/Vqj3mp",
@@ -122,7 +179,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to us",
+        "gloss": "us",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp1cp",
@@ -138,7 +195,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "some of",
+        "gloss": "some",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR",
@@ -155,7 +212,7 @@
           "sense": "zeroa-vegetables",
           "word": 5
         },
-        "gloss": "the vegetables",
+        "gloss": "vegetables",
         "language": "he",
         "lemma": "זֵרֹעַ",
         "morph": "HTd/Ncmpa",
@@ -171,7 +228,7 @@
           "existing": "2kl",
           "word": 0
         },
-        "gloss": "so we may eat",
+        "gloss": "to eat",
         "language": "he",
         "lemma": "אָכַל",
         "morph": "HC/Vqh1cp",
@@ -204,7 +261,7 @@
           "sense": "drink-wine",
           "word": 0
         },
-        "gloss": "so we may drink",
+        "gloss": "to drink",
         "language": "he",
         "lemma": "שָׁתָה",
         "morph": "HC/Vqh1cp",

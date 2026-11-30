@@ -1,6 +1,39 @@
 {
   "book": 35,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "They addressed",
+        "position": 0
+      },
+      {
+        "gloss": "and said",
+        "position": 1
+      },
+      {
+        "gloss": "Nebuchadnezzar",
+        "position": 2
+      },
+      {
+        "gloss": "King",
+        "position": 3
+      },
+      {
+        "gloss": "O king",
+        "position": 4
+      },
+      {
+        "gloss": "forever",
+        "position": 5
+      },
+      {
+        "gloss": "live",
+        "position": 6
+      }
+    ],
+    "translation": "[They addressed|0] [King|3] [Nebuchadnezzar|2] [and said|1], “[O king|4], [live|6] [forever|5]!"
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -10,7 +43,7 @@
           "existing": "3nh",
           "word": 8
         },
-        "gloss": "they replied",
+        "gloss": "They addressed",
         "language": "arc",
         "lemma": "עֲנָה",
         "morph": "AVqp3mp",
@@ -26,7 +59,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "and were saying",
+        "gloss": "and said",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AC/Vqrmpa",
@@ -42,7 +75,7 @@
           "existing": "nebwwkaderae299ar",
           "word": 0
         },
-        "gloss": "to Nebuchadnezzar",
+        "gloss": "Nebuchadnezzar",
         "language": "arc",
         "lemma": "נְבוּכַדְרֶאצַּר",
         "morph": "AR/Np",
@@ -59,7 +92,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "King",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -75,7 +108,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king O",
+        "gloss": "O king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -91,7 +124,7 @@
           "existing": "3lm",
           "word": 2
         },
-        "gloss": "for ever",
+        "gloss": "forever",
         "language": "arc",
         "lemma": "עָלַם",
         "morph": "AR/Ncmpa",
@@ -108,11 +141,11 @@
           "sense": "arc-live",
           "word": 9
         },
-        "gloss": "live!",
+        "gloss": "live",
         "language": "arc",
         "lemma": "חֲיָא",
         "morph": "AVqv2ms",
-        "root": "חיה",
+        "root": "חיא",
         "segments": "חֱיִי"
       },
       "position": 6,

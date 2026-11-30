@@ -1,6 +1,107 @@
 {
   "book": 35,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "As he approached",
+        "position": 0
+      },
+      {
+        "gloss": "the den",
+        "position": 1
+      },
+      {
+        "gloss": "to Daniel",
+        "position": 2
+      },
+      {
+        "gloss": "in an voice",
+        "position": 3
+      },
+      {
+        "gloss": "anguished",
+        "position": 4
+      },
+      {
+        "gloss": "he cried out",
+        "position": 5
+      },
+      {
+        "gloss": "spoke",
+        "position": 6
+      },
+      {
+        "gloss": "The king",
+        "position": 7
+      },
+      {
+        "gloss": "and said",
+        "position": 8
+      },
+      {
+        "gloss": "to Daniel",
+        "position": 9
+      },
+      {
+        "gloss": "Daniel",
+        "position": 10
+      },
+      {
+        "gloss": "servant of",
+        "position": 11
+      },
+      {
+        "gloss": "God",
+        "position": 12
+      },
+      {
+        "gloss": "the living",
+        "position": 13
+      },
+      {
+        "gloss": "your God",
+        "position": 14
+      },
+      {
+        "gloss": "whom",
+        "position": 15
+      },
+      {
+        "gloss": "you",
+        "position": 16
+      },
+      {
+        "gloss": "render service",
+        "position": 17
+      },
+      {
+        "gloss": "to",
+        "position": 18
+      },
+      {
+        "gloss": "continually",
+        "position": 19
+      },
+      {
+        "gloss": "has been able",
+        "position": 20
+      },
+      {
+        "gloss": "to deliver you",
+        "position": 21
+      },
+      {
+        "gloss": "from",
+        "position": 22
+      },
+      {
+        "gloss": "the lions",
+        "position": 23
+      }
+    ],
+    "translation": "[As he approached|0] [the den|1], [he cried out|5] [to Daniel|2] [in an|3] [anguished|4] [voice|3]. [The king|7] [spoke|6] [and said|8] [to Daniel|9], “[Daniel|10], [servant of|11] [the living|13] [God|12], [has|20] [your God|14], [to|18] [whom|15] [you|16] [continually|19] [render service|17], [been able|20] [to deliver you|21] [from|22] [the lions|23]?”"
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -11,7 +112,7 @@
           "sense": "come-near-2",
           "word": 7
         },
-        "gloss": "and just as approached he",
+        "gloss": "As he approached",
         "language": "arc",
         "lemma": "קְרֵב",
         "morph": "AC/R/Vqc/Sp3ms",
@@ -27,7 +128,7 @@
           "existing": "gbb",
           "word": 2
         },
-        "gloss": "to den the",
+        "gloss": "the den",
         "language": "arc",
         "lemma": "גֹּב",
         "morph": "AR/Ncmsd/Td",
@@ -60,11 +161,11 @@
           "sense": "arc-voice-from-heaven",
           "word": 1
         },
-        "gloss": "with a voice",
+        "gloss": "in an voice",
         "language": "arc",
         "lemma": "קָל",
         "morph": "AR/Ncmsa",
-        "root": "קול",
+        "root": "קל",
         "segments": "בְּ/קָל"
       },
       "position": 3,
@@ -77,7 +178,7 @@
           "sense": "be-pained",
           "word": 11
         },
-        "gloss": "pained",
+        "gloss": "anguished",
         "language": "arc",
         "lemma": "עֲצַב",
         "morph": "AAamsa",
@@ -111,7 +212,7 @@
           "existing": "3nh",
           "word": 8
         },
-        "gloss": "was replying",
+        "gloss": "spoke",
         "language": "arc",
         "lemma": "עֲנָה",
         "morph": "AVqrmsa",
@@ -127,7 +228,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "The king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -143,7 +244,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "and was saying",
+        "gloss": "and said",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AC/Vqrmsa",
@@ -175,7 +276,7 @@
           "existing": "ddaani2eel",
           "word": 0
         },
-        "gloss": "O Daniel",
+        "gloss": "Daniel",
         "language": "arc",
         "lemma": "דָּנִאֵל",
         "morph": "ANp",
@@ -192,7 +293,7 @@
           "sense": "servant-of-a-king",
           "word": 8
         },
-        "gloss": "the servant of",
+        "gloss": "servant of",
         "language": "arc",
         "lemma": "עֲבֵד",
         "morph": "ANcmsc",
@@ -208,7 +309,7 @@
           "existing": "2lh",
           "word": 12
         },
-        "gloss": "God the",
+        "gloss": "God",
         "language": "arc",
         "lemma": "אֱלָהּ",
         "morph": "ANcmsd/Td",
@@ -225,11 +326,11 @@
           "sense": "arc-living-god",
           "word": 10
         },
-        "gloss": "living",
+        "gloss": "the living",
         "language": "arc",
         "lemma": "חַי",
         "morph": "AAamsd/Td",
-        "root": "חיה",
+        "root": "חי",
         "segments": "חַיָּ/א"
       },
       "position": 13,
@@ -241,7 +342,7 @@
           "existing": "2lh",
           "word": 12
         },
-        "gloss": "God your",
+        "gloss": "your God",
         "language": "arc",
         "lemma": "אֱלָהּ",
         "morph": "ANcmsc/Sp2ms",
@@ -261,7 +362,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 15,
@@ -277,7 +378,7 @@
         "language": "arc",
         "lemma": "אַנְתְּ",
         "morph": "APp2ms",
-        "root": "אנת",
+        "root": "אנתה",
         "segments": "אַנְתְּ"
       },
       "position": 16,
@@ -289,7 +390,7 @@
           "existing": "pl7",
           "word": 3
         },
-        "gloss": "are paying reverence",
+        "gloss": "render service",
         "language": "arc",
         "lemma": "פְּלַח",
         "morph": "AVqrmsa",
@@ -305,7 +406,7 @@
           "existing": "l",
           "word": 2
         },
-        "gloss": "to him",
+        "gloss": "to",
         "language": "arc",
         "lemma": "לְ",
         "morph": "ATo/Sp3ms",
@@ -322,11 +423,11 @@
           "sense": "continually-without-break",
           "word": 7
         },
-        "gloss": "in continuance",
+        "gloss": "continually",
         "language": "arc",
         "lemma": "תְּדִירָא",
         "morph": "AR/Ncfsd/Td",
-        "root": "דור",
+        "root": "תדירא",
         "segments": "בִּ/תְדִירָ/א"
       },
       "position": 19,
@@ -339,7 +440,7 @@
           "sense": "arc-be-able",
           "word": 1
         },
-        "gloss": "¿ was he able",
+        "gloss": "has been able",
         "language": "arc",
         "lemma": "יְכִל",
         "morph": "ATi/Vqp3ms",
@@ -360,7 +461,7 @@
         "language": "arc",
         "lemma": "שֵׁיזִב",
         "morph": "AR/Vec/Sp2ms",
-        "root": "עזב",
+        "root": "שיזב",
         "segments": "לְ/שֵׁיזָבוּתָ/ךְ"
       },
       "position": 21,
@@ -388,7 +489,7 @@
           "existing": "2rh",
           "word": 1
         },
-        "gloss": "lions the",
+        "gloss": "the lions",
         "language": "arc",
         "lemma": "אַרְיֵה",
         "morph": "ANcmpd/Td",

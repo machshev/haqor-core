@@ -1,6 +1,99 @@
 {
   "book": 35,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "the king",
+        "position": 1
+      },
+      {
+        "gloss": "greatly",
+        "position": 2
+      },
+      {
+        "gloss": "rejoiced",
+        "position": 3
+      },
+      {
+        "gloss": "over him",
+        "position": 4
+      },
+      {
+        "gloss": "and Daniel",
+        "position": 5
+      },
+      {
+        "gloss": "ordered",
+        "position": 6
+      },
+      {
+        "gloss": "to be lifted",
+        "position": 7
+      },
+      {
+        "gloss": "out of",
+        "position": 8
+      },
+      {
+        "gloss": "the den",
+        "position": 9
+      },
+      {
+        "gloss": "was lifted",
+        "position": 10
+      },
+      {
+        "gloss": "Daniel",
+        "position": 11
+      },
+      {
+        "gloss": "out of",
+        "position": 12
+      },
+      {
+        "gloss": "the den",
+        "position": 13
+      },
+      {
+        "gloss": "and a single",
+        "position": 14
+      },
+      {
+        "gloss": "injury",
+        "position": 15
+      },
+      {
+        "gloss": "not",
+        "position": 16
+      },
+      {
+        "gloss": "was found",
+        "position": 17
+      },
+      {
+        "gloss": "on him",
+        "position": 18
+      },
+      {
+        "gloss": "because",
+        "position": 19
+      },
+      {
+        "gloss": "he had trusted",
+        "position": 20
+      },
+      {
+        "gloss": "in his God",
+        "position": 21
+      }
+    ],
+    "translation": "[Then|0] [the king|1] [rejoiced|3] [greatly|2] [over him|4] [and|5] [ordered|6] [Daniel|5] [to be lifted|7] [out of|8] [the den|9]. [Daniel|11] [was lifted|10] [out of|12] [the den|13], [and|14] [not|16] [a single|14] [injury|15] [was found|17] [on him|18], [because|19] [he had trusted|20] [in his God|21]."
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,11 +103,11 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AR/D",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "בֵּ/אדַיִן"
       },
       "position": 0,
@@ -26,7 +119,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -42,11 +135,11 @@
           "existing": "cgh",
           "word": 4
         },
-        "gloss": "exceedingly",
+        "gloss": "greatly",
         "language": "arc",
         "lemma": "שַׂגִּיא",
         "morph": "AAamsa",
-        "root": "שׂגה",
+        "root": "שׂגיא",
         "segments": "שַׂגִּיא"
       },
       "position": 2,
@@ -59,11 +152,11 @@
           "sense": "be-glad-with-over",
           "word": 7
         },
-        "gloss": "it was good",
+        "gloss": "rejoiced",
         "language": "arc",
         "lemma": "טְאֵב",
         "morph": "AVqp3ms",
-        "root": "טוב",
+        "root": "טאב",
         "segments": "טְאֵב"
       },
       "position": 3,
@@ -75,11 +168,11 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "to him",
+        "gloss": "over him",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR/Sp3ms",
-        "root": "עלה",
+        "root": "על",
         "segments": "עֲלוֹ/הִי"
       },
       "position": 4,
@@ -91,7 +184,7 @@
           "existing": "ddaani2eel",
           "word": 0
         },
-        "gloss": "and ← Daniel",
+        "gloss": "and Daniel",
         "language": "arc",
         "lemma": "דָּנִאֵל",
         "morph": "AC/To/Np",
@@ -107,7 +200,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "he said",
+        "gloss": "ordered",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AVqp3ms",
@@ -123,7 +216,7 @@
           "existing": "slq",
           "word": 0
         },
-        "gloss": "to take up",
+        "gloss": "to be lifted",
         "language": "arc",
         "lemma": "סְלֵק",
         "morph": "AR/Vhc",
@@ -139,7 +232,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "from",
+        "gloss": "out of",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AR",
@@ -153,10 +246,9 @@
       "analysis": {
         "entry": {
           "existing": "gbb",
-          "sense": "den",
           "word": 2
         },
-        "gloss": "den the",
+        "gloss": "the den",
         "language": "arc",
         "lemma": "גֹּב",
         "morph": "ANcmsd/Td",
@@ -172,7 +264,7 @@
           "existing": "slq",
           "word": 0
         },
-        "gloss": "and he was taken up",
+        "gloss": "was lifted",
         "language": "arc",
         "lemma": "סְלֵק",
         "morph": "AC/VHp3ms",
@@ -204,7 +296,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "from",
+        "gloss": "out of",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AR",
@@ -218,10 +310,9 @@
       "analysis": {
         "entry": {
           "existing": "gbb",
-          "sense": "den",
           "word": 2
         },
-        "gloss": "den the",
+        "gloss": "the den",
         "language": "arc",
         "lemma": "גֹּב",
         "morph": "ANcmsd/Td",
@@ -237,11 +328,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "and any",
+        "gloss": "and a single",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AC/Ncmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "וְ/כָל"
       },
       "position": 14,
@@ -254,7 +345,7 @@
           "sense": "injury",
           "word": 12
         },
-        "gloss": "hurt",
+        "gloss": "injury",
         "language": "arc",
         "lemma": "חֲבָל",
         "morph": "ANcmsa",
@@ -287,7 +378,7 @@
           "sense": "be-found",
           "word": 2
         },
-        "gloss": "it was found",
+        "gloss": "was found",
         "language": "arc",
         "lemma": "שְׁכַח",
         "morph": "AVup3ms",
@@ -320,11 +411,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "because",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 19,
@@ -353,7 +444,7 @@
           "existing": "2lh",
           "word": 12
         },
-        "gloss": "in God his",
+        "gloss": "in his God",
         "language": "arc",
         "lemma": "אֱלָהּ",
         "morph": "AR/Ncmsc/Sp3ms",

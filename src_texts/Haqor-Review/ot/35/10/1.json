@@ -1,6 +1,99 @@
 {
   "book": 35,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In the year",
+        "position": 0
+      },
+      {
+        "gloss": "third",
+        "position": 1
+      },
+      {
+        "gloss": "of Cyrus",
+        "position": 2
+      },
+      {
+        "gloss": "king of",
+        "position": 3
+      },
+      {
+        "gloss": "Persia",
+        "position": 4
+      },
+      {
+        "gloss": "a message",
+        "position": 5
+      },
+      {
+        "gloss": "was revealed",
+        "position": 6
+      },
+      {
+        "gloss": "to Daniel",
+        "position": 7
+      },
+      {
+        "gloss": "who",
+        "position": 8
+      },
+      {
+        "gloss": "bore",
+        "position": 9
+      },
+      {
+        "gloss": "the name",
+        "position": 10
+      },
+      {
+        "gloss": "Belteshazzar",
+        "position": 11
+      },
+      {
+        "gloss": "was true",
+        "position": 12
+      },
+      {
+        "gloss": "The message",
+        "position": 13
+      },
+      {
+        "gloss": "and concerned a conflict",
+        "position": 14
+      },
+      {
+        "gloss": "of great magnitude",
+        "position": 15
+      },
+      {
+        "gloss": "He understood",
+        "position": 16
+      },
+      {
+        "gloss": "the",
+        "position": 17
+      },
+      {
+        "gloss": "message",
+        "position": 18
+      },
+      {
+        "gloss": "and understanding",
+        "position": 19
+      },
+      {
+        "gloss": "he had",
+        "position": 20
+      },
+      {
+        "gloss": "of the vision",
+        "position": 21
+      }
+    ],
+    "translation": "[In the|0] [third|1] [year|0] [of Cyrus|2] [king of|3] [Persia|4], [a message|5] [was revealed|6] [to Daniel|7], [who|8] [bore|9] [the name|10] [Belteshazzar|11]. [The message|13] [was true|12] [and concerned a conflict|14] [of great magnitude|15]. [He understood|16] [the|17] [message|18], [and|19] [he had|20] [understanding|19] [of the vision|21]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "xnh",
           "word": 0
         },
-        "gloss": "in year",
+        "gloss": "In the year",
         "language": "he",
         "lemma": "שָׁנָה",
         "morph": "HR/Ncfsc",
@@ -26,7 +119,7 @@
           "existing": "xlx",
           "word": 0
         },
-        "gloss": "three",
+        "gloss": "third",
         "language": "he",
         "lemma": "שָׁלֹשׁ",
         "morph": "HAcfsa",
@@ -59,7 +152,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "the king of",
+        "gloss": "king of",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HNcmsc",
@@ -92,7 +185,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "a word",
+        "gloss": "a message",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HNcmsa",
@@ -109,7 +202,7 @@
           "sense": "be-revealed",
           "word": 0
         },
-        "gloss": "it was revealed",
+        "gloss": "was revealed",
         "language": "he",
         "lemma": "גָּלָה",
         "morph": "HVNp3ms",
@@ -141,7 +234,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "whom",
+        "gloss": "who",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -157,7 +250,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "it had been called",
+        "gloss": "bore",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HVNp3ms",
@@ -173,7 +266,7 @@
           "existing": "xm",
           "word": 0
         },
-        "gloss": "name his",
+        "gloss": "the name",
         "language": "he",
         "lemma": "שֵׁם",
         "morph": "HNcmsc/Sp3ms",
@@ -209,7 +302,7 @@
           "sense": "emet-truth",
           "word": 1
         },
-        "gloss": "and was truth",
+        "gloss": "was true",
         "language": "he",
         "lemma": "אֱמֶת",
         "morph": "HC/Ncfsa",
@@ -225,7 +318,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "the word",
+        "gloss": "The message",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HTd/Ncmsa",
@@ -242,7 +335,7 @@
           "sense": "hard-service",
           "word": 0
         },
-        "gloss": "and a war",
+        "gloss": "and concerned a conflict",
         "language": "he",
         "lemma": "צָבָא",
         "morph": "HC/Ncbsa",
@@ -258,7 +351,7 @@
           "existing": "gdl",
           "word": 0
         },
-        "gloss": "great",
+        "gloss": "of great magnitude",
         "language": "he",
         "lemma": "גָּדוֹל",
         "morph": "HAamsa",
@@ -274,7 +367,7 @@
           "existing": "byn",
           "word": 1
         },
-        "gloss": "and he understood",
+        "gloss": "He understood",
         "language": "he",
         "lemma": "בִּין",
         "morph": "HC/Vqp3ms",
@@ -290,7 +383,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "the",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -306,7 +399,7 @@
           "existing": "dbr",
           "word": 0
         },
-        "gloss": "the word",
+        "gloss": "message",
         "language": "he",
         "lemma": "דָּבָר",
         "morph": "HTd/Ncmsa",
@@ -339,7 +432,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "belonged to him",
+        "gloss": "he had",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp3ms",
@@ -356,7 +449,7 @@
           "sense": "mareh-vision",
           "word": 1
         },
-        "gloss": "by the vision",
+        "gloss": "of the vision",
         "language": "he",
         "lemma": "מַרְאֶה",
         "morph": "HRd/Ncmsa",

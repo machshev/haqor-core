@@ -1,6 +1,131 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "answered",
+        "position": 0
+      },
+      {
+        "gloss": "The Chaldeans",
+        "position": 1
+      },
+      {
+        "gloss": "before",
+        "position": 2
+      },
+      {
+        "gloss": "the king",
+        "position": 3
+      },
+      {
+        "gloss": "and said",
+        "position": 4
+      },
+      {
+        "gloss": "no",
+        "position": 5
+      },
+      {
+        "gloss": "There is",
+        "position": 6
+      },
+      {
+        "gloss": "one",
+        "position": 7
+      },
+      {
+        "gloss": "on",
+        "position": 8
+      },
+      {
+        "gloss": "earth",
+        "position": 9
+      },
+      {
+        "gloss": "who",
+        "position": 10
+      },
+      {
+        "gloss": "what asks",
+        "position": 11
+      },
+      {
+        "gloss": "the king",
+        "position": 12
+      },
+      {
+        "gloss": "can",
+        "position": 13
+      },
+      {
+        "gloss": "reveal",
+        "position": 14
+      },
+      {
+        "gloss": "precisely",
+        "position": 15
+      },
+      {
+        "gloss": "That is",
+        "position": 16
+      },
+      {
+        "gloss": "why",
+        "position": 17
+      },
+      {
+        "gloss": "however",
+        "position": 18
+      },
+      {
+        "gloss": "king",
+        "position": 19
+      },
+      {
+        "gloss": "great",
+        "position": 20
+      },
+      {
+        "gloss": "or powerful",
+        "position": 21
+      },
+      {
+        "gloss": "anything",
+        "position": 22
+      },
+      {
+        "gloss": "like this",
+        "position": 23
+      },
+      {
+        "gloss": "no",
+        "position": 24
+      },
+      {
+        "gloss": "has asked",
+        "position": 25
+      },
+      {
+        "gloss": "of any",
+        "position": 26
+      },
+      {
+        "gloss": "magician-priest",
+        "position": 27
+      },
+      {
+        "gloss": "enchanter",
+        "position": 28
+      },
+      {
+        "gloss": "or Chaldean",
+        "position": 29
+      }
+    ],
+    "translation": "[The Chaldeans|1] [answered|0] [before|2] [the king|3] [and said|4], “[There is|6] [no|5] [one|7] [on|8] [earth|9] [who|10] [can|13] [reveal|14] [what|11] [the king|12] [asks|11]. [That is|16] [precisely|15] [why|17] [no|24] [king|19], [however|18] [great|20] [or powerful|21], [has asked|25] [anything|22] [like this|23] [of any|26] [magician-priest|27], [enchanter|28], [or Chaldean|29]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +135,7 @@
           "existing": "3nh",
           "word": 8
         },
-        "gloss": "they replied",
+        "gloss": "answered",
         "language": "arc",
         "lemma": "עֲנָה",
         "morph": "AVqp3mp",
@@ -26,7 +151,7 @@
           "existing": "kkaceddiy",
           "word": 0
         },
-        "gloss": "Chaldeans the",
+        "gloss": "The Chaldeans",
         "language": "arc",
         "lemma": "כַּשְׂדִּי",
         "morph": "ANgmpc/Sp1cs",
@@ -59,7 +184,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -75,7 +200,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "and they were saying",
+        "gloss": "and said",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AC/Vqrmpa",
@@ -89,10 +214,9 @@
       "analysis": {
         "entry": {
           "existing": "l2",
-          "sense": "not-2",
           "word": 3
         },
-        "gloss": "not",
+        "gloss": "no",
         "language": "arc",
         "lemma": "לָא",
         "morph": "ATn",
@@ -109,11 +233,11 @@
           "sense": "exist-or-be-present",
           "word": 1
         },
-        "gloss": "there",
+        "gloss": "There is",
         "language": "arc",
         "lemma": "אִיתַי",
         "morph": "ATa",
-        "root": "יש",
+        "root": "איתי",
         "segments": "אִיתַי"
       },
       "position": 6,
@@ -126,7 +250,7 @@
           "sense": "arc-a-man",
           "word": 3
         },
-        "gloss": "is a person",
+        "gloss": "one",
         "language": "arc",
         "lemma": "אֱנָשׁ",
         "morph": "ANcmsa",
@@ -146,7 +270,7 @@
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 8,
@@ -159,7 +283,7 @@
           "sense": "dry-land-earth",
           "word": 4
         },
-        "gloss": "earth the",
+        "gloss": "earth",
         "language": "arc",
         "lemma": "יַבֶּשֶׁת",
         "morph": "ANcfsd/Td",
@@ -179,7 +303,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 10,
@@ -189,10 +313,9 @@
       "analysis": {
         "entry": {
           "existing": "mll",
-          "sense": "word-matter",
           "word": 3
         },
-        "gloss": "the matter of",
+        "gloss": "what asks",
         "language": "arc",
         "lemma": "מִלָּה",
         "morph": "ANcfsc",
@@ -208,7 +331,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -225,7 +348,7 @@
           "sense": "arc-be-able",
           "word": 1
         },
-        "gloss": "he will be able",
+        "gloss": "can",
         "language": "arc",
         "lemma": "יְכִל",
         "morph": "AVqi3ms",
@@ -241,7 +364,7 @@
           "existing": "7wh",
           "word": 2
         },
-        "gloss": "to declare",
+        "gloss": "reveal",
         "language": "arc",
         "lemma": "חֲוָה",
         "morph": "AR/Vhc",
@@ -257,11 +380,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "as to",
+        "gloss": "precisely",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AC/C",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּ/ל"
       },
       "position": 15,
@@ -273,7 +396,7 @@
           "existing": "qbl",
           "word": 2
         },
-        "gloss": "because",
+        "gloss": "That is",
         "language": "arc",
         "lemma": "קֳבֵל",
         "morph": "AC",
@@ -289,11 +412,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "why",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 17,
@@ -305,11 +428,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "any",
+        "gloss": "however",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "ANcmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּל"
       },
       "position": 18,
@@ -353,7 +476,7 @@
           "existing": "xl6",
           "word": 2
         },
-        "gloss": "and powerful",
+        "gloss": "or powerful",
         "language": "arc",
         "lemma": "שַׁלִּיט",
         "morph": "AC/Aamsa",
@@ -367,10 +490,9 @@
       "analysis": {
         "entry": {
           "existing": "mll",
-          "sense": "word-matter",
           "word": 3
         },
-        "gloss": "a matter",
+        "gloss": "anything",
         "language": "arc",
         "lemma": "מִלָּה",
         "morph": "ANcfsa",
@@ -390,7 +512,7 @@
         "language": "arc",
         "lemma": "דְּנָה",
         "morph": "AR/Pdxms",
-        "root": "זה",
+        "root": "דנה",
         "segments": "כִ/דְנָה"
       },
       "position": 23,
@@ -400,10 +522,9 @@
       "analysis": {
         "entry": {
           "existing": "l2",
-          "sense": "not-2",
           "word": 3
         },
-        "gloss": "not",
+        "gloss": "no",
         "language": "arc",
         "lemma": "לָא",
         "morph": "ATn",
@@ -420,7 +541,7 @@
           "sense": "aramaic-ask-require",
           "word": 4
         },
-        "gloss": "he has asked",
+        "gloss": "has asked",
         "language": "arc",
         "lemma": "שְׁאֵל",
         "morph": "AVqp3ms",
@@ -436,11 +557,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "to any",
+        "gloss": "of any",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AR/Ncmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "לְ/כָל"
       },
       "position": 26,
@@ -454,7 +575,7 @@
           },
           "word": 3
         },
-        "gloss": "magician",
+        "gloss": "magician-priest",
         "language": "arc",
         "lemma": "חַרְטֹם",
         "morph": "ANcmsa",
@@ -472,7 +593,7 @@
           },
           "word": 2
         },
-        "gloss": "and conjurer",
+        "gloss": "enchanter",
         "language": "arc",
         "lemma": "אָשַׁף",
         "morph": "AC/Ncmsa",
@@ -488,7 +609,7 @@
           "existing": "kkaceddiy",
           "word": 0
         },
-        "gloss": "and Chaldean",
+        "gloss": "or Chaldean",
         "language": "arc",
         "lemma": "כַּשְׂדִּי",
         "morph": "AC/Ngbsa",

@@ -1,6 +1,103 @@
 {
   "book": 35,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "At that very",
+        "position": 0
+      },
+      {
+        "gloss": "moment",
+        "position": 1
+      },
+      {
+        "gloss": "appeared",
+        "position": 2
+      },
+      {
+        "gloss": "the fingers",
+        "position": 3
+      },
+      {
+        "gloss": "of",
+        "position": 4
+      },
+      {
+        "gloss": "hand",
+        "position": 5
+      },
+      {
+        "gloss": "a human",
+        "position": 6
+      },
+      {
+        "gloss": "and began writing",
+        "position": 7
+      },
+      {
+        "gloss": "opposite",
+        "position": 8
+      },
+      {
+        "gloss": "the lampstand",
+        "position": 9
+      },
+      {
+        "gloss": "on",
+        "position": 10
+      },
+      {
+        "gloss": "the plaster",
+        "position": 11
+      },
+      {
+        "gloss": "of",
+        "position": 12
+      },
+      {
+        "gloss": "the wall of",
+        "position": 13
+      },
+      {
+        "gloss": "the palace",
+        "position": 14
+      },
+      {
+        "gloss": "of",
+        "position": 15
+      },
+      {
+        "gloss": "the king",
+        "position": 16
+      },
+      {
+        "gloss": "The king",
+        "position": 17
+      },
+      {
+        "gloss": "saw",
+        "position": 18
+      },
+      {
+        "gloss": "the palm",
+        "position": 19
+      },
+      {
+        "gloss": "of the hand",
+        "position": 20
+      },
+      {
+        "gloss": "that",
+        "position": 21
+      },
+      {
+        "gloss": "was writing",
+        "position": 22
+      }
+    ],
+    "translation": "[At that very|0] [moment|1] [the fingers|3] [of|4] [a human|6] [hand|5] [appeared|2] [and began writing|7] [opposite|8] [the lampstand|9] [on|10] [the plaster|11] [of|12] [the wall of|13] [the palace|14] [of|15] [the king|16]. [The king|17] [saw|18] [the palm|19] [of the hand|20] [that|21] [was writing|22]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,7 +107,7 @@
           "existing": "b",
           "word": 2
         },
-        "gloss": "at it",
+        "gloss": "At that very",
         "language": "arc",
         "lemma": "בְּ",
         "morph": "AR/Sp3fs",
@@ -26,7 +123,7 @@
           "existing": "x3h",
           "word": 1
         },
-        "gloss": "moment the",
+        "gloss": "moment",
         "language": "arc",
         "lemma": "שָׁעָה",
         "morph": "ANcfsd/Td",
@@ -42,7 +139,7 @@
           "existing": "npq",
           "word": 0
         },
-        "gloss": "they went forth",
+        "gloss": "appeared",
         "language": "arc",
         "lemma": "נְפַק",
         "morph": "AVqp3fp",
@@ -59,7 +156,7 @@
           "sense": "finger-2",
           "word": 1
         },
-        "gloss": "fingers",
+        "gloss": "the fingers",
         "language": "arc",
         "lemma": "אֶצְבַּע",
         "morph": "ANcfpa",
@@ -79,7 +176,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AT",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 4,
@@ -89,10 +186,9 @@
       "analysis": {
         "entry": {
           "existing": "yd",
-          "sense": "hand",
           "word": 1
         },
-        "gloss": "a hand of",
+        "gloss": "hand",
         "language": "arc",
         "lemma": "יַד",
         "morph": "ANcfsc",
@@ -123,10 +219,9 @@
       "analysis": {
         "entry": {
           "existing": "ktb",
-          "sense": "write-write-down",
           "word": 4
         },
-        "gloss": "and they were writing",
+        "gloss": "and began writing",
         "language": "arc",
         "lemma": "כְּתַב",
         "morph": "AC/Vqrfpa",
@@ -142,7 +237,7 @@
           "existing": "qbl",
           "word": 2
         },
-        "gloss": "before",
+        "gloss": "opposite",
         "language": "arc",
         "lemma": "קֳבֵל",
         "morph": "AR/R",
@@ -160,7 +255,7 @@
           },
           "word": 0
         },
-        "gloss": "candlestick the",
+        "gloss": "the lampstand",
         "language": "arc",
         "lemma": "נֶבְרַשְׁתָּא",
         "morph": "ANcfsd/Td",
@@ -181,7 +276,7 @@
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 10,
@@ -195,7 +290,7 @@
           },
           "word": 1
         },
-        "gloss": "plaster the",
+        "gloss": "the plaster",
         "language": "arc",
         "lemma": "גִּיר",
         "morph": "ANcmsd/Td",
@@ -215,7 +310,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AT",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 12,
@@ -243,7 +338,7 @@
           "existing": "hykl",
           "word": 1
         },
-        "gloss": "palace the",
+        "gloss": "the palace",
         "language": "arc",
         "lemma": "הֵיכַל",
         "morph": "ANcmsd/Td",
@@ -263,7 +358,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AT",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 15,
@@ -275,7 +370,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -291,7 +386,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "and king the",
+        "gloss": "The king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "AC/Ncmsd/Td",
@@ -308,7 +403,7 @@
           "sense": "aramaic-see",
           "word": 1
         },
-        "gloss": "was seeing",
+        "gloss": "saw",
         "language": "arc",
         "lemma": "חֲזָה",
         "morph": "AVqrmsa",
@@ -326,7 +421,7 @@
           },
           "word": 3
         },
-        "gloss": "the palm of",
+        "gloss": "the palm",
         "language": "arc",
         "lemma": "פַּס",
         "morph": "ANcmsc",
@@ -340,10 +435,9 @@
       "analysis": {
         "entry": {
           "existing": "yd",
-          "sense": "hand",
           "word": 1
         },
-        "gloss": "hand the",
+        "gloss": "of the hand",
         "language": "arc",
         "lemma": "יַד",
         "morph": "ANcfsd/Td",
@@ -359,11 +453,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 21,
@@ -373,7 +467,6 @@
       "analysis": {
         "entry": {
           "existing": "ktb",
-          "sense": "write-write-down",
           "word": 4
         },
         "gloss": "was writing",

@@ -1,6 +1,115 @@
 {
   "book": 35,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "Daniel",
+        "position": 1
+      },
+      {
+        "gloss": "whose",
+        "position": 2
+      },
+      {
+        "gloss": "name",
+        "position": 3
+      },
+      {
+        "gloss": "was Belteshazzar",
+        "position": 4
+      },
+      {
+        "gloss": "was stunned",
+        "position": 5
+      },
+      {
+        "gloss": "moment",
+        "position": 6
+      },
+      {
+        "gloss": "for one",
+        "position": 7
+      },
+      {
+        "gloss": "and his thoughts",
+        "position": 8
+      },
+      {
+        "gloss": "alarmed him",
+        "position": 9
+      },
+      {
+        "gloss": "spoke",
+        "position": 10
+      },
+      {
+        "gloss": "The king",
+        "position": 11
+      },
+      {
+        "gloss": "and said",
+        "position": 12
+      },
+      {
+        "gloss": "Belteshazzar",
+        "position": 13
+      },
+      {
+        "gloss": "the dream",
+        "position": 14
+      },
+      {
+        "gloss": "or its interpretation",
+        "position": 15
+      },
+      {
+        "gloss": "not",
+        "position": 16
+      },
+      {
+        "gloss": "do let alarm you",
+        "position": 17
+      },
+      {
+        "gloss": "answered",
+        "position": 18
+      },
+      {
+        "gloss": "Belteshazzar",
+        "position": 19
+      },
+      {
+        "gloss": "and said",
+        "position": 20
+      },
+      {
+        "gloss": "My lord",
+        "position": 21
+      },
+      {
+        "gloss": "may the dream",
+        "position": 22
+      },
+      {
+        "gloss": "be for your enemies",
+        "position": 23
+      },
+      {
+        "gloss": "and its interpretation",
+        "position": 24
+      },
+      {
+        "gloss": "for your adversaries",
+        "position": 25
+      }
+    ],
+    "translation": "[Then|0] [Daniel|1], [whose|2] [name|3] [was Belteshazzar|4], [was stunned|5] [for one|7] [moment|6], [and his thoughts|8] [alarmed him|9]. [The king|11] [spoke|10] [and said|12], “[Belteshazzar|13], [do|17] [not|16] [let|17] [the dream|14] [or its interpretation|15] [alarm you|17].” [Belteshazzar|19] [answered|18] [and said|20], “[My lord|21], [may the dream|22] [be for your enemies|23], [and its interpretation|24] [for your adversaries|25]!"
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,11 +119,11 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AD",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "אֱדַיִן"
       },
       "position": 0,
@@ -42,11 +151,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "who",
+        "gloss": "whose",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 2,
@@ -58,7 +167,7 @@
           "existing": "xm",
           "word": 2
         },
-        "gloss": "name his",
+        "gloss": "name",
         "language": "arc",
         "lemma": "שֻׁם",
         "morph": "ANcmsc/Sp3ms",
@@ -94,7 +203,7 @@
           "sense": "arc-appalled",
           "word": 6
         },
-        "gloss": "he was appalled",
+        "gloss": "was stunned",
         "language": "arc",
         "lemma": "שְׁמַם",
         "morph": "AVzp3ms",
@@ -111,7 +220,7 @@
           "sense": "moment-short-interval",
           "word": 1
         },
-        "gloss": "about a moment",
+        "gloss": "moment",
         "language": "arc",
         "lemma": "שָׁעָה",
         "morph": "AR/Ncfsa",
@@ -128,11 +237,11 @@
           "sense": "aramaic-one",
           "word": 2
         },
-        "gloss": "one",
+        "gloss": "for one",
         "language": "arc",
         "lemma": "חַד",
         "morph": "AAcfsa",
-        "root": "אחד",
+        "root": "חד",
         "segments": "חֲדָה"
       },
       "position": 7,
@@ -145,11 +254,11 @@
           "sense": "thoughts-of-heart",
           "word": 13
         },
-        "gloss": "and thoughts his",
+        "gloss": "and his thoughts",
         "language": "arc",
         "lemma": "רַעְיוֹן",
         "morph": "AC/Ncmpc/Sp3ms",
-        "root": "רעה",
+        "root": "רעיונ",
         "segments": "וְ/רַעְיֹנֹ/הִי"
       },
       "position": 8,
@@ -159,10 +268,9 @@
       "analysis": {
         "entry": {
           "existing": "bhl",
-          "sense": "cause-alarm-2",
           "word": 1
         },
-        "gloss": "they alarmed him",
+        "gloss": "alarmed him",
         "language": "arc",
         "lemma": "בְּהַל",
         "morph": "AVpi3mp/Sp3ms",
@@ -178,7 +286,7 @@
           "existing": "3nh",
           "word": 8
         },
-        "gloss": "was replying",
+        "gloss": "spoke",
         "language": "arc",
         "lemma": "עֲנָה",
         "morph": "AVqrmsa",
@@ -194,7 +302,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "The king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -210,7 +318,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "and was saying",
+        "gloss": "and said",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AC/Vqrmsa",
@@ -228,7 +336,7 @@
           },
           "word": 0
         },
-        "gloss": "O Belteshazzar",
+        "gloss": "Belteshazzar",
         "language": "arc",
         "lemma": "בֵּלְטְשַׁאצַּר",
         "morph": "ANp",
@@ -245,7 +353,7 @@
           "existing": "7lm",
           "word": 2
         },
-        "gloss": "dream the",
+        "gloss": "the dream",
         "language": "arc",
         "lemma": "חֵלֶם",
         "morph": "ANcmsd/Td",
@@ -261,7 +369,7 @@
           "existing": "pxr",
           "word": 1
         },
-        "gloss": "and interpretation its",
+        "gloss": "or its interpretation",
         "language": "arc",
         "lemma": "פְּשַׁר",
         "morph": "AC/Ncmsd/Td",
@@ -278,7 +386,7 @@
           "sense": "do-not-let-not",
           "word": 1
         },
-        "gloss": "may not",
+        "gloss": "not",
         "language": "arc",
         "lemma": "אַל",
         "morph": "ATn",
@@ -292,10 +400,9 @@
       "analysis": {
         "entry": {
           "existing": "bhl",
-          "sense": "cause-alarm-2",
           "word": 1
         },
-        "gloss": "it alarm you",
+        "gloss": "do let alarm you",
         "language": "arc",
         "lemma": "בְּהַל",
         "morph": "AVpi3ms/Sp2ms",
@@ -311,7 +418,7 @@
           "existing": "3nh",
           "word": 8
         },
-        "gloss": "was replying",
+        "gloss": "answered",
         "language": "arc",
         "lemma": "עֲנָה",
         "morph": "AVqrmsa",
@@ -346,7 +453,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "and was saying",
+        "gloss": "and said",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AC/Vqrmsa",
@@ -364,7 +471,7 @@
           },
           "word": 3
         },
-        "gloss": "O lord my",
+        "gloss": "My lord",
         "language": "arc",
         "lemma": "מָרֵא",
         "morph": "ANcmsc/Sp1cs",
@@ -380,7 +487,7 @@
           "existing": "7lm",
           "word": 2
         },
-        "gloss": "dream the",
+        "gloss": "may the dream",
         "language": "arc",
         "lemma": "חֵלֶם",
         "morph": "ANcmsd/Td",
@@ -397,7 +504,7 @@
           "sense": "one-who-hates-enemy-2",
           "word": 3
         },
-        "gloss": "be for enemy your",
+        "gloss": "be for your enemies",
         "language": "arc",
         "lemma": "שְׂנָא",
         "morph": "AR/Vqrmpc/Sp2ms",
@@ -413,7 +520,7 @@
           "existing": "pxr",
           "word": 1
         },
-        "gloss": "and interpretation its",
+        "gloss": "and its interpretation",
         "language": "arc",
         "lemma": "פְּשַׁר",
         "morph": "AC/Ncmsc/Sp3ms",
@@ -431,7 +538,7 @@
           },
           "word": 5
         },
-        "gloss": "be for adversaries your",
+        "gloss": "for your adversaries",
         "language": "arc",
         "lemma": "עָר",
         "morph": "AR/Ncmsc/Sp2ms",

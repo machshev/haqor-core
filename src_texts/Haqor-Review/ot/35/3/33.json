@@ -1,6 +1,63 @@
 {
   "book": 35,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "are his signs",
+        "position": 0
+      },
+      {
+        "gloss": "How",
+        "position": 1
+      },
+      {
+        "gloss": "great",
+        "position": 2
+      },
+      {
+        "gloss": "are his wonders",
+        "position": 3
+      },
+      {
+        "gloss": "How",
+        "position": 4
+      },
+      {
+        "gloss": "mighty",
+        "position": 5
+      },
+      {
+        "gloss": "His kingdom",
+        "position": 6
+      },
+      {
+        "gloss": "is a kingdom",
+        "position": 7
+      },
+      {
+        "gloss": "without end",
+        "position": 8
+      },
+      {
+        "gloss": "and his dominion",
+        "position": 9
+      },
+      {
+        "gloss": "endures through",
+        "position": 10
+      },
+      {
+        "gloss": "generation",
+        "position": 11
+      },
+      {
+        "gloss": "after generation",
+        "position": 12
+      }
+    ],
+    "translation": "[How|1] [great|2] [are his signs|0]! [How|4] [mighty|5] [are his wonders|3]! [His kingdom|6] [is a kingdom|7] [without end|8], [and his dominion|9] [endures through|10] [generation|11] [after generation|12]."
+  },
   "source": "ot",
   "verse": 33,
   "words": [
@@ -12,7 +69,7 @@
           },
           "word": 9
         },
-        "gloss": "are signs his",
+        "gloss": "are his signs",
         "language": "arc",
         "lemma": "אָת",
         "morph": "ANcmpc/Sp3ms",
@@ -26,10 +83,9 @@
       "analysis": {
         "entry": {
           "existing": "mh",
-          "sense": "how-great",
           "word": 1
         },
-        "gloss": "how much!",
+        "gloss": "How",
         "language": "arc",
         "lemma": "מָה",
         "morph": "AR/Pfxcs",
@@ -62,7 +118,7 @@
           "sense": "wonder",
           "word": 1
         },
-        "gloss": "and are wonders his",
+        "gloss": "are his wonders",
         "language": "arc",
         "lemma": "תְּמַהּ",
         "morph": "AC/Ncmpc/Sp3ms",
@@ -76,10 +132,9 @@
       "analysis": {
         "entry": {
           "existing": "mh",
-          "sense": "how-great",
           "word": 1
         },
-        "gloss": "how much!",
+        "gloss": "How",
         "language": "arc",
         "lemma": "מָה",
         "morph": "AR/Pfxcs",
@@ -95,7 +150,7 @@
           "existing": "tqp",
           "word": 0
         },
-        "gloss": "strong",
+        "gloss": "mighty",
         "language": "arc",
         "lemma": "תַּקִּיף",
         "morph": "AAampa",
@@ -111,7 +166,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "kingdom his",
+        "gloss": "His kingdom",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "ANcfsc/Sp3ms",
@@ -127,7 +182,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "is a kingdom of",
+        "gloss": "is a kingdom",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "ANcfsc",
@@ -144,7 +199,7 @@
           "sense": "for-ever-to-the",
           "word": 2
         },
-        "gloss": "perpetuity",
+        "gloss": "without end",
         "language": "arc",
         "lemma": "עָלַם",
         "morph": "ANcmsa",
@@ -162,7 +217,7 @@
           },
           "word": 7
         },
-        "gloss": "and dominion his",
+        "gloss": "and his dominion",
         "language": "arc",
         "lemma": "שׇׁלְטָן",
         "morph": "AC/Ncmsc/Sp3ms",
@@ -179,11 +234,11 @@
           "sense": "with",
           "word": 5
         },
-        "gloss": "is with",
+        "gloss": "endures through",
         "language": "arc",
         "lemma": "עִם",
         "morph": "AR",
-        "root": "עממ",
+        "root": "עמ",
         "segments": "עִם"
       },
       "position": 10,
@@ -193,14 +248,13 @@
       "analysis": {
         "entry": {
           "existing": "dwr",
-          "sense": "generation-with-all-generations",
           "word": 5
         },
         "gloss": "generation",
         "language": "arc",
         "lemma": "דָּר",
         "morph": "ANcmsa",
-        "root": "דור",
+        "root": "דר",
         "segments": "דָּר"
       },
       "position": 11,
@@ -210,14 +264,13 @@
       "analysis": {
         "entry": {
           "existing": "dwr",
-          "sense": "generation-with-all-generations",
           "word": 5
         },
-        "gloss": "and generation",
+        "gloss": "after generation",
         "language": "arc",
         "lemma": "דָּר",
         "morph": "AC/Ncmsa",
-        "root": "דור",
+        "root": "דר",
         "segments": "וְ/דָר"
       },
       "position": 12,

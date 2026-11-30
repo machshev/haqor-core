@@ -1,6 +1,79 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Daniel",
+        "position": 0
+      },
+      {
+        "gloss": "made a request",
+        "position": 1
+      },
+      {
+        "gloss": "of",
+        "position": 2
+      },
+      {
+        "gloss": "the king",
+        "position": 3
+      },
+      {
+        "gloss": "and he appointed",
+        "position": 4
+      },
+      {
+        "gloss": "over",
+        "position": 5
+      },
+      {
+        "gloss": "the affairs",
+        "position": 6
+      },
+      {
+        "gloss": "of",
+        "position": 7
+      },
+      {
+        "gloss": "the province of",
+        "position": 8
+      },
+      {
+        "gloss": "Babylon",
+        "position": 9
+      },
+      {
+        "gloss": "Shadrach",
+        "position": 10
+      },
+      {
+        "gloss": "Meshach",
+        "position": 11
+      },
+      {
+        "gloss": "and Abed",
+        "position": 12
+      },
+      {
+        "gloss": "nego",
+        "position": 13
+      },
+      {
+        "gloss": "while Daniel",
+        "position": 14
+      },
+      {
+        "gloss": "remained at the gate of",
+        "position": 15
+      },
+      {
+        "gloss": "the king",
+        "position": 16
+      }
+    ],
+    "translation": "[Daniel|0] [made a request|1] [of|2] [the king|3], [and he appointed|4] [Shadrach|10], [Meshach|11], [and Abed|12]-[nego|13] [over|5] [the affairs|6] [of|7] [the province of|8] [Babylon|9], [while Daniel|14] [remained at the gate of|15] [the king|16]."
+  },
   "source": "ot",
   "verse": 49,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "ddaani2eel",
           "word": 0
         },
-        "gloss": "and Daniel",
+        "gloss": "Daniel",
         "language": "arc",
         "lemma": "דָּנִאֵל",
         "morph": "AC/Np",
@@ -28,7 +101,7 @@
           },
           "word": 1
         },
-        "gloss": "he asked",
+        "gloss": "made a request",
         "language": "arc",
         "lemma": "בְּעָא",
         "morph": "AVqp3ms",
@@ -44,7 +117,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "from",
+        "gloss": "of",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AR",
@@ -60,7 +133,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -96,7 +169,7 @@
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 5,
@@ -109,11 +182,11 @@
           "sense": "work-service-administration",
           "word": 9
         },
-        "gloss": "administration the",
+        "gloss": "the affairs",
         "language": "arc",
         "lemma": "עֲבִידָה",
         "morph": "ANcfsd/Td",
-        "root": "עבד",
+        "root": "עבידה",
         "segments": "עֲבִידְתָּ/א"
       },
       "position": 6,
@@ -129,7 +202,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 7,
@@ -145,7 +218,7 @@
         "language": "arc",
         "lemma": "מְדִינָה",
         "morph": "ANcfsc",
-        "root": "דינ",
+        "root": "מדינה",
         "segments": "מְדִינַת"
       },
       "position": 8,
@@ -176,7 +249,7 @@
           },
           "word": 0
         },
-        "gloss": "← Shadrach",
+        "gloss": "Shadrach",
         "language": "arc",
         "lemma": "שַׁדְרַךְ",
         "morph": "ATo/Np",
@@ -214,7 +287,7 @@
           },
           "word": 0
         },
-        "gloss": "and Abed-",
+        "gloss": "and Abed",
         "language": "arc",
         "lemma": "עֲבֵד נְגוֹ",
         "morph": "AC/Np",
@@ -232,7 +305,7 @@
           },
           "word": 0
         },
-        "gloss": "-nego",
+        "gloss": "nego",
         "language": "arc",
         "lemma": "עֲבֵד נְגוֹ",
         "morph": "ANp",
@@ -248,7 +321,7 @@
           "existing": "ddaani2eel",
           "word": 0
         },
-        "gloss": "and Daniel",
+        "gloss": "while Daniel",
         "language": "arc",
         "lemma": "דָּנִאֵל",
         "morph": "AC/Np",
@@ -265,11 +338,11 @@
           "sense": "the-king-s-gate",
           "word": 6
         },
-        "gloss": "was in the gate",
+        "gloss": "remained at the gate of",
         "language": "arc",
         "lemma": "תְּרַע",
         "morph": "AR/Ncmsc",
-        "root": "שער",
+        "root": "תרע",
         "segments": "בִּ/תְרַע"
       },
       "position": 15,
@@ -281,7 +354,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",

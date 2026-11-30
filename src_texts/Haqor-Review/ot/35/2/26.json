@@ -1,6 +1,67 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "answered",
+        "position": 0
+      },
+      {
+        "gloss": "The king",
+        "position": 1
+      },
+      {
+        "gloss": "and said",
+        "position": 2
+      },
+      {
+        "gloss": "Daniel",
+        "position": 3
+      },
+      {
+        "gloss": "whose",
+        "position": 4
+      },
+      {
+        "gloss": "name",
+        "position": 5
+      },
+      {
+        "gloss": "was Belteshazzar",
+        "position": 6
+      },
+      {
+        "gloss": "Are you",
+        "position": 7
+      },
+      {
+        "gloss": "able",
+        "position": 8
+      },
+      {
+        "gloss": "to make known to me",
+        "position": 9
+      },
+      {
+        "gloss": "the dream",
+        "position": 10
+      },
+      {
+        "gloss": "that",
+        "position": 11
+      },
+      {
+        "gloss": "I saw",
+        "position": 12
+      },
+      {
+        "gloss": "and its interpretation",
+        "position": 13
+      }
+    ],
+    "translation": "[The king|1] [answered|0] [Daniel|3], [whose|4] [name|5] [was Belteshazzar|6], [and said|2], “[Are you|7] [able|8] [to make known to me|9] [the dream|10] [that|11] [I saw|12] [and its interpretation|13]?”"
+  },
   "source": "ot",
   "verse": 26,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "3nh",
           "word": 8
         },
-        "gloss": "was replying",
+        "gloss": "answered",
         "language": "arc",
         "lemma": "עֲנָה",
         "morph": "AVqrmsa",
@@ -26,7 +87,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "The king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -42,7 +103,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "and was saying",
+        "gloss": "and said",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AC/Vqrmsa",
@@ -58,7 +119,7 @@
           "existing": "ddaani2eel",
           "word": 0
         },
-        "gloss": "to Daniel",
+        "gloss": "Daniel",
         "language": "arc",
         "lemma": "דָּנִאֵל",
         "morph": "AR/Np",
@@ -74,11 +135,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "who",
+        "gloss": "whose",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 4,
@@ -91,7 +152,7 @@
           "sense": "personal-name",
           "word": 2
         },
-        "gloss": "name his",
+        "gloss": "name",
         "language": "arc",
         "lemma": "שֻׁם",
         "morph": "ANcmsc/Sp3ms",
@@ -126,11 +187,11 @@
           "existing": "yx",
           "word": 1
         },
-        "gloss": "¿ are you",
+        "gloss": "Are you",
         "language": "arc",
         "lemma": "אִיתַי",
         "morph": "ATi/Ta/Sp2ms",
-        "root": "יש",
+        "root": "איתי",
         "segments": "הַ/אִיתָ/ךְ"
       },
       "position": 7,
@@ -176,7 +237,7 @@
           "existing": "7lm",
           "word": 2
         },
-        "gloss": "dream the",
+        "gloss": "the dream",
         "language": "arc",
         "lemma": "חֵלֶם",
         "morph": "ANcmsd/Td",
@@ -192,11 +253,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִי"
       },
       "position": 11,
@@ -225,7 +286,7 @@
           "existing": "pxr",
           "word": 1
         },
-        "gloss": "and interpretation its",
+        "gloss": "and its interpretation",
         "language": "arc",
         "lemma": "פְּשַׁר",
         "morph": "AC/Ncmsc/Sp3ms",

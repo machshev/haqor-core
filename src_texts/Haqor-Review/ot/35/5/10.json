@@ -1,6 +1,91 @@
 {
   "book": 35,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The queen",
+        "position": 0
+      },
+      {
+        "gloss": "when she heard",
+        "position": 1
+      },
+      {
+        "gloss": "the words of",
+        "position": 2
+      },
+      {
+        "gloss": "the king",
+        "position": 3
+      },
+      {
+        "gloss": "and his nobles",
+        "position": 4
+      },
+      {
+        "gloss": "into the hall",
+        "position": 5
+      },
+      {
+        "gloss": "banquet",
+        "position": 6
+      },
+      {
+        "gloss": "went",
+        "position": 7
+      },
+      {
+        "gloss": "spoke up",
+        "position": 8
+      },
+      {
+        "gloss": "The queen",
+        "position": 9
+      },
+      {
+        "gloss": "and said",
+        "position": 10
+      },
+      {
+        "gloss": "O king",
+        "position": 11
+      },
+      {
+        "gloss": "forever",
+        "position": 12
+      },
+      {
+        "gloss": "live",
+        "position": 13
+      },
+      {
+        "gloss": "Do not let",
+        "position": 14
+      },
+      {
+        "gloss": "terrify you",
+        "position": 15
+      },
+      {
+        "gloss": "your thoughts",
+        "position": 16
+      },
+      {
+        "gloss": "and your color",
+        "position": 17
+      },
+      {
+        "gloss": "do not",
+        "position": 18
+      },
+      {
+        "gloss": "let change",
+        "position": 19
+      }
+    ],
+    "translation": "[The queen|0] [went|7] [into the|5] [banquet|6] [hall|5] [when she heard|1] [the words of|2] [the king|3] [and his nobles|4]. [The queen|9] [spoke up|8] [and said|10], “[O king|11], [live|13] [forever|12]! [Do not let|14] [your thoughts|16] [terrify you|15], [and|17] [do not|18] [let|19] [your color|17] [change|19]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -8,10 +93,9 @@
       "analysis": {
         "entry": {
           "existing": "mlk",
-          "sense": "queen-2",
           "word": 10
         },
-        "gloss": "queen the",
+        "gloss": "The queen",
         "language": "arc",
         "lemma": "מַלְכָּה",
         "morph": "ANcfsd/Td",
@@ -27,7 +111,7 @@
           "existing": "qbl",
           "word": 2
         },
-        "gloss": "before",
+        "gloss": "when she heard",
         "language": "arc",
         "lemma": "קֳבֵל",
         "morph": "AR/R",
@@ -59,7 +143,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -75,11 +159,11 @@
           "existing": "rbb",
           "word": 10
         },
-        "gloss": "and nobles his",
+        "gloss": "and his nobles",
         "language": "arc",
         "lemma": "רַבְרְבָן",
         "morph": "AC/Ncmpc/Sp3ms",
-        "root": "רבב",
+        "root": "רברבנ",
         "segments": "וְ/רַבְרְבָנוֹ/הִי"
       },
       "position": 4,
@@ -92,7 +176,7 @@
           "sense": "place-where-a-thing",
           "word": 2
         },
-        "gloss": "to the house of",
+        "gloss": "into the hall",
         "language": "arc",
         "lemma": "בַּיִת",
         "morph": "AR/Ncmsc",
@@ -109,11 +193,11 @@
           "sense": "feast-banquet",
           "word": 3
         },
-        "gloss": "feast the",
+        "gloss": "banquet",
         "language": "arc",
         "lemma": "מִשְׁתֵּה",
         "morph": "ANcmsd/Td",
-        "root": "שתה",
+        "root": "משתה",
         "segments": "מִשְׁתְּיָ/א"
       },
       "position": 6,
@@ -125,7 +209,7 @@
           "existing": "3ll",
           "word": 9
         },
-        "gloss": "she went in",
+        "gloss": "went",
         "language": "arc",
         "lemma": "עֲלַל",
         "morph": "AVqp3fs",
@@ -141,7 +225,7 @@
           "existing": "3nh",
           "word": 8
         },
-        "gloss": "she replied",
+        "gloss": "spoke up",
         "language": "arc",
         "lemma": "עֲנָה",
         "morph": "AVqp3fs",
@@ -155,10 +239,9 @@
       "analysis": {
         "entry": {
           "existing": "mlk",
-          "sense": "queen-2",
           "word": 10
         },
-        "gloss": "queen the",
+        "gloss": "The queen",
         "language": "arc",
         "lemma": "מַלְכָּה",
         "morph": "ANcfsd/Td",
@@ -174,7 +257,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "and she said",
+        "gloss": "and said",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AC/Vqp3fs",
@@ -190,7 +273,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king O",
+        "gloss": "O king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -206,7 +289,7 @@
           "existing": "3lm",
           "word": 2
         },
-        "gloss": "for ever",
+        "gloss": "forever",
         "language": "arc",
         "lemma": "עָלַם",
         "morph": "AR/Ncmpa",
@@ -223,11 +306,11 @@
           "sense": "arc-live",
           "word": 9
         },
-        "gloss": "live!",
+        "gloss": "live",
         "language": "arc",
         "lemma": "חֲיָא",
         "morph": "AVqv2ms",
-        "root": "חיה",
+        "root": "חיא",
         "segments": "חֱיִי"
       },
       "position": 13,
@@ -237,10 +320,9 @@
       "analysis": {
         "entry": {
           "existing": "2ll",
-          "sense": "do-not-let-not",
           "word": 1
         },
-        "gloss": "may not",
+        "gloss": "Do not let",
         "language": "arc",
         "lemma": "אַל",
         "morph": "ATn",
@@ -256,7 +338,7 @@
           "existing": "bhl",
           "word": 1
         },
-        "gloss": "they alarm you",
+        "gloss": "terrify you",
         "language": "arc",
         "lemma": "בְּהַל",
         "morph": "AVpi3mp/Sp2ms",
@@ -273,11 +355,11 @@
           "sense": "thoughts-of-heart",
           "word": 13
         },
-        "gloss": "thoughts your",
+        "gloss": "your thoughts",
         "language": "arc",
         "lemma": "רַעְיוֹן",
         "morph": "ANcmpc/Sp2ms",
-        "root": "רעה",
+        "root": "רעיונ",
         "segments": "רַעְיוֹנָ/ךְ"
       },
       "position": 16,
@@ -291,7 +373,7 @@
           },
           "word": 0
         },
-        "gloss": "and brightness your",
+        "gloss": "and your color",
         "language": "arc",
         "lemma": "זִיו",
         "morph": "AC/Ncmpc/Sp2ms",
@@ -306,10 +388,9 @@
       "analysis": {
         "entry": {
           "existing": "2ll",
-          "sense": "do-not-let-not",
           "word": 1
         },
-        "gloss": "may not",
+        "gloss": "do not",
         "language": "arc",
         "lemma": "אַל",
         "morph": "ATn",
@@ -326,11 +407,11 @@
           "sense": "be-changed-2",
           "word": 8
         },
-        "gloss": "they be changed",
+        "gloss": "let change",
         "language": "arc",
         "lemma": "שְׁנָא",
         "morph": "AVMi3mp",
-        "root": "שנה",
+        "root": "שנא",
         "segments": "יִשְׁתַּנּוֹ"
       },
       "position": 19,

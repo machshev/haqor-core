@@ -1,6 +1,95 @@
 {
   "book": 35,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "Nebuchadnezzar",
+        "position": 1
+      },
+      {
+        "gloss": "King",
+        "position": 2
+      },
+      {
+        "gloss": "was astonished",
+        "position": 3
+      },
+      {
+        "gloss": "and rose",
+        "position": 4
+      },
+      {
+        "gloss": "in haste",
+        "position": 5
+      },
+      {
+        "gloss": "He addressed",
+        "position": 6
+      },
+      {
+        "gloss": "and said",
+        "position": 7
+      },
+      {
+        "gloss": "his counselors",
+        "position": 8
+      },
+      {
+        "gloss": "Did we not",
+        "position": 9
+      },
+      {
+        "gloss": "men",
+        "position": 10
+      },
+      {
+        "gloss": "three",
+        "position": 11
+      },
+      {
+        "gloss": "throw",
+        "position": 12
+      },
+      {
+        "gloss": "into the midst of",
+        "position": 13
+      },
+      {
+        "gloss": "the fire",
+        "position": 14
+      },
+      {
+        "gloss": "bound",
+        "position": 15
+      },
+      {
+        "gloss": "They answered",
+        "position": 16
+      },
+      {
+        "gloss": "and said",
+        "position": 17
+      },
+      {
+        "gloss": "the king",
+        "position": 18
+      },
+      {
+        "gloss": "Certainly",
+        "position": 19
+      },
+      {
+        "gloss": "O king",
+        "position": 20
+      }
+    ],
+    "translation": "[Then|0] [King|2] [Nebuchadnezzar|1] [was astonished|3] [and rose|4] [in haste|5]. [He addressed|6] [his counselors|8] [and said|7], “[Did we not|9] [throw|12] [three|11] [men|10], [bound|15], [into the midst of|13] [the fire|14]?” [They answered|16] [the king|18] [and said|17], “[Certainly|19], [O king|20].”"
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,11 +99,11 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AD",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "אֱדַיִן"
       },
       "position": 0,
@@ -43,7 +132,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "King",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -60,7 +149,7 @@
           "sense": "be-astounded",
           "word": 4
         },
-        "gloss": "he was alarmed",
+        "gloss": "was astonished",
         "language": "arc",
         "lemma": "תְּוַהּ",
         "morph": "AVqp3ms",
@@ -77,7 +166,7 @@
           "sense": "arise-rise-up",
           "word": 10
         },
-        "gloss": "and he arose",
+        "gloss": "and rose",
         "language": "arc",
         "lemma": "קוּם",
         "morph": "AC/Vqp3ms",
@@ -108,10 +197,9 @@
       "analysis": {
         "entry": {
           "existing": "3nh",
-          "sense": "answer-speak-in-response",
           "word": 8
         },
-        "gloss": "he was replying",
+        "gloss": "He addressed",
         "language": "arc",
         "lemma": "עֲנָה",
         "morph": "AVqrmsa",
@@ -127,7 +215,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "and he was saying",
+        "gloss": "and said",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AC/Vqrmsa",
@@ -145,7 +233,7 @@
           },
           "word": 0
         },
-        "gloss": "to counselors his",
+        "gloss": "his counselors",
         "language": "arc",
         "lemma": "הַדָּבָר",
         "morph": "AR/Ncmpc/Sp3ms",
@@ -163,7 +251,7 @@
           "sense": "is-it-not-2",
           "word": 3
         },
-        "gloss": "¿ not",
+        "gloss": "Did we not",
         "language": "arc",
         "lemma": "לָא",
         "morph": "ATi/Tn",
@@ -200,7 +288,7 @@
         "language": "arc",
         "lemma": "תְּלָת",
         "morph": "AAcmsa",
-        "root": "שלש",
+        "root": "תלת",
         "segments": "תְּלָתָא"
       },
       "position": 11,
@@ -213,7 +301,7 @@
           "sense": "throw",
           "word": 5
         },
-        "gloss": "did we throw",
+        "gloss": "throw",
         "language": "arc",
         "lemma": "רְמָא",
         "morph": "AVqp1cp",
@@ -229,11 +317,11 @@
           "existing": "gwh",
           "word": 6
         },
-        "gloss": "to the midst of",
+        "gloss": "into the midst of",
         "language": "arc",
         "lemma": "גַּו",
         "morph": "AR/Ncmsc",
-        "root": "גוה",
+        "root": "גו",
         "segments": "לְ/גוֹא"
       },
       "position": 13,
@@ -245,7 +333,7 @@
           "existing": "nwr",
           "word": 2
         },
-        "gloss": "fire the",
+        "gloss": "the fire",
         "language": "arc",
         "lemma": "נוּר",
         "morph": "ANcbsd/Td",
@@ -277,10 +365,9 @@
       "analysis": {
         "entry": {
           "existing": "3nh",
-          "sense": "answer-speak-in-response",
           "word": 8
         },
-        "gloss": "they were replying",
+        "gloss": "They answered",
         "language": "arc",
         "lemma": "עֲנָה",
         "morph": "AVqrmpa",
@@ -296,7 +383,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "and they were saying",
+        "gloss": "and said",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AC/Vqrmpa",
@@ -312,7 +399,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "to king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "AR/Ncmsd/Td",
@@ -329,11 +416,11 @@
           "sense": "certain",
           "word": 1
         },
-        "gloss": "certain",
+        "gloss": "Certainly",
         "language": "arc",
         "lemma": "יַצִּיב",
         "morph": "AAafsa",
-        "root": "יצב",
+        "root": "יציב",
         "segments": "יַצִּיבָא"
       },
       "position": 19,
@@ -345,7 +432,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king O",
+        "gloss": "O king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",

@@ -1,6 +1,91 @@
 {
   "book": 35,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "I lifted",
+        "position": 0
+      },
+      {
+        "gloss": "my eyes",
+        "position": 1
+      },
+      {
+        "gloss": "and looked",
+        "position": 2
+      },
+      {
+        "gloss": "and there was",
+        "position": 3
+      },
+      {
+        "gloss": "ram",
+        "position": 4
+      },
+      {
+        "gloss": "a single",
+        "position": 5
+      },
+      {
+        "gloss": "standing",
+        "position": 6
+      },
+      {
+        "gloss": "in front of",
+        "position": 7
+      },
+      {
+        "gloss": "the canal",
+        "position": 8
+      },
+      {
+        "gloss": "It had",
+        "position": 9
+      },
+      {
+        "gloss": "two horns",
+        "position": 10
+      },
+      {
+        "gloss": "The horns",
+        "position": 11
+      },
+      {
+        "gloss": "were tall",
+        "position": 12
+      },
+      {
+        "gloss": "but one",
+        "position": 13
+      },
+      {
+        "gloss": "was taller",
+        "position": 14
+      },
+      {
+        "gloss": "than",
+        "position": 15
+      },
+      {
+        "gloss": "the other",
+        "position": 16
+      },
+      {
+        "gloss": "and the taller one",
+        "position": 17
+      },
+      {
+        "gloss": "grew up",
+        "position": 18
+      },
+      {
+        "gloss": "last",
+        "position": 19
+      }
+    ],
+    "translation": "[I lifted|0] [my eyes|1] [and looked|2], [and there was|3] [a single|5] [ram|4] [standing|6] [in front of|7] [the canal|8]. [It had|9] [two horns|10]. [The horns|11] [were tall|12], [but one|13] [was taller|14] [than|15] [the other|16], [and the taller one|17] [grew up|18] [last|19]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "nc2",
           "word": 0
         },
-        "gloss": "and I lifted up",
+        "gloss": "I lifted",
         "language": "he",
         "lemma": "נָשָׂא",
         "morph": "HC/Vqw1cs",
@@ -26,7 +111,7 @@
           "existing": "3yn",
           "word": 0
         },
-        "gloss": "eyes my",
+        "gloss": "my eyes",
         "language": "he",
         "lemma": "עַיִן",
         "morph": "HNcbdc/Sp1cs",
@@ -42,7 +127,7 @@
           "existing": "r2h",
           "word": 0
         },
-        "gloss": "and I saw",
+        "gloss": "and looked",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/Vqw1cs",
@@ -59,7 +144,7 @@
           "sense": "hinneh-and-there-was",
           "word": 0
         },
-        "gloss": "and there!",
+        "gloss": "and there was",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HC/Tm",
@@ -75,7 +160,7 @@
           "existing": "2wl",
           "word": 0
         },
-        "gloss": "a ram",
+        "gloss": "ram",
         "language": "he",
         "lemma": "אַיִל",
         "morph": "HNcmsa",
@@ -91,7 +176,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "one",
+        "gloss": "a single",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HAcmsa",
@@ -107,7 +192,7 @@
           "existing": "3md",
           "word": 0
         },
-        "gloss": "was standing",
+        "gloss": "standing",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HVqrmsa",
@@ -123,7 +208,7 @@
           "existing": "pnh",
           "word": 1
         },
-        "gloss": "before",
+        "gloss": "in front of",
         "language": "he",
         "lemma": "לִפְנֵי",
         "morph": "HR/Ncbpc",
@@ -155,7 +240,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "and belonged to it",
+        "gloss": "It had",
         "language": "he",
         "lemma": "לְ",
         "morph": "HC/R/Sp3ms",
@@ -187,7 +272,7 @@
           "existing": "qrn",
           "word": 0
         },
-        "gloss": "and the two horns",
+        "gloss": "The horns",
         "language": "he",
         "lemma": "קֶרֶן",
         "morph": "HC/Td/Ncbda",
@@ -203,7 +288,7 @@
           "existing": "gbh",
           "word": 1
         },
-        "gloss": "were high",
+        "gloss": "were tall",
         "language": "he",
         "lemma": "גָּבֹהַּ",
         "morph": "HAafpa",
@@ -219,7 +304,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "and the one",
+        "gloss": "but one",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HC/Td/Acfsa",
@@ -235,7 +320,7 @@
           "existing": "gbh",
           "word": 1
         },
-        "gloss": "was high",
+        "gloss": "was taller",
         "language": "he",
         "lemma": "גָּבֹהַּ",
         "morph": "HAafsa",
@@ -251,7 +336,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "more than",
+        "gloss": "than",
         "language": "he",
         "lemma": "מִן",
         "morph": "HR",
@@ -267,7 +352,7 @@
           "existing": "xnh",
           "word": 4
         },
-        "gloss": "the second",
+        "gloss": "the other",
         "language": "he",
         "lemma": "שֵׁנִי",
         "morph": "HTd/Aofsa",
@@ -283,7 +368,7 @@
           "existing": "gbh",
           "word": 1
         },
-        "gloss": "and the high one",
+        "gloss": "and the taller one",
         "language": "he",
         "lemma": "גָּבֹהַּ",
         "morph": "HC/Td/Aafsa",
@@ -299,7 +384,7 @@
           "existing": "3lh",
           "word": 1
         },
-        "gloss": "was growing up",
+        "gloss": "grew up",
         "language": "he",
         "lemma": "עָלָה",
         "morph": "HVqrfsa",
@@ -315,7 +400,7 @@
           "existing": "27r",
           "word": 3
         },
-        "gloss": "at the last",
+        "gloss": "last",
         "language": "he",
         "lemma": "אַחֲרוֹן",
         "morph": "HRd/Aafsa",

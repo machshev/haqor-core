@@ -1,6 +1,99 @@
 {
   "book": 35,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "Nebuchadnezzar",
+        "position": 1
+      },
+      {
+        "gloss": "was filled",
+        "position": 2
+      },
+      {
+        "gloss": "with fury",
+        "position": 3
+      },
+      {
+        "gloss": "and the expression on",
+        "position": 4
+      },
+      {
+        "gloss": "his face",
+        "position": 5
+      },
+      {
+        "gloss": "changed",
+        "position": 6
+      },
+      {
+        "gloss": "toward",
+        "position": 7
+      },
+      {
+        "gloss": "Shadrach",
+        "position": 8
+      },
+      {
+        "gloss": "Meshach",
+        "position": 9
+      },
+      {
+        "gloss": "and Abed",
+        "position": 10
+      },
+      {
+        "gloss": "nego",
+        "position": 11
+      },
+      {
+        "gloss": "He spoke",
+        "position": 12
+      },
+      {
+        "gloss": "and ordered",
+        "position": 13
+      },
+      {
+        "gloss": "to be heated",
+        "position": 14
+      },
+      {
+        "gloss": "the furnace",
+        "position": 15
+      },
+      {
+        "gloss": "times",
+        "position": 16
+      },
+      {
+        "gloss": "seven",
+        "position": 17
+      },
+      {
+        "gloss": "beyond",
+        "position": 18
+      },
+      {
+        "gloss": "what",
+        "position": 19
+      },
+      {
+        "gloss": "was usual",
+        "position": 20
+      },
+      {
+        "gloss": "for heating it",
+        "position": 21
+      }
+    ],
+    "translation": "[Then|0] [Nebuchadnezzar|1] [was filled|2] [with fury|3], [and the expression on|4] [his face|5] [changed|6] [toward|7] [Shadrach|8], [Meshach|9], [and Abed|10]-[nego|11]. [He spoke|12] [and ordered|13] [the furnace|15] [to be heated|14] [seven|17] [times|16] [beyond|18] [what|19] [was usual|20] [for heating it|21]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,11 +103,11 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AR/D",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "בֵּ/אדַיִן"
       },
       "position": 0,
@@ -44,7 +137,7 @@
           "sense": "be-filled-with-fury",
           "word": 7
         },
-        "gloss": "he was filled",
+        "gloss": "was filled",
         "language": "arc",
         "lemma": "מְלָא",
         "morph": "AVup3ms",
@@ -61,11 +154,11 @@
           "sense": "fury",
           "word": 2
         },
-        "gloss": "anger",
+        "gloss": "with fury",
         "language": "arc",
         "lemma": "חֱמָא",
         "morph": "ANcfsa",
-        "root": "יחמ",
+        "root": "חמא",
         "segments": "חֱמָא"
       },
       "position": 3,
@@ -77,7 +170,7 @@
           "existing": "9lm",
           "word": 1
         },
-        "gloss": "and the image of",
+        "gloss": "and the expression on",
         "language": "arc",
         "lemma": "צְלֵם",
         "morph": "AC/Ncmsc",
@@ -94,7 +187,7 @@
           "sense": "face-2",
           "word": 2
         },
-        "gloss": "face his",
+        "gloss": "his face",
         "language": "arc",
         "lemma": "אֲנַף",
         "morph": "ANcmdc/Sp3ms",
@@ -111,11 +204,11 @@
           "sense": "be-changed-2",
           "word": 8
         },
-        "gloss": "it was changed",
+        "gloss": "changed",
         "language": "arc",
         "lemma": "שְׁנָא",
         "morph": "AVPp3ms",
-        "root": "שנה",
+        "root": "שנא",
         "segments": "אֶשְׁתַּנִּי"
       },
       "position": 6,
@@ -127,11 +220,11 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "against",
+        "gloss": "toward",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 7,
@@ -183,7 +276,7 @@
           },
           "word": 0
         },
-        "gloss": "and Abed-",
+        "gloss": "and Abed",
         "language": "arc",
         "lemma": "עֲבֵד נְגוֹ",
         "morph": "AC/Np",
@@ -201,7 +294,7 @@
           },
           "word": 0
         },
-        "gloss": "-nego",
+        "gloss": "nego",
         "language": "arc",
         "lemma": "עֲבֵד נְגוֹ",
         "morph": "ANp",
@@ -217,7 +310,7 @@
           "existing": "3nh",
           "word": 8
         },
-        "gloss": "he was replying",
+        "gloss": "He spoke",
         "language": "arc",
         "lemma": "עֲנָה",
         "morph": "AVqrmsa",
@@ -234,7 +327,7 @@
           "sense": "aramaic-command",
           "word": 4
         },
-        "gloss": "and he was saying",
+        "gloss": "and ordered",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AC/Vqrmsa",
@@ -252,7 +345,7 @@
           },
           "word": 0
         },
-        "gloss": "to heat",
+        "gloss": "to be heated",
         "language": "arc",
         "lemma": "אֲזָא",
         "morph": "AR/Vqc",
@@ -270,7 +363,7 @@
           },
           "word": 0
         },
-        "gloss": "← furnace the",
+        "gloss": "the furnace",
         "language": "arc",
         "lemma": "אַתּוּן",
         "morph": "ATo/Ncmsd/Td",
@@ -288,11 +381,11 @@
           "sense": "sevenfold",
           "word": 2
         },
-        "gloss": "one",
+        "gloss": "times",
         "language": "arc",
         "lemma": "חַד",
         "morph": "AAcmsa",
-        "root": "אחד",
+        "root": "חד",
         "segments": "חַד"
       },
       "position": 16,
@@ -321,11 +414,11 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "over",
+        "gloss": "beyond",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 18,
@@ -337,11 +430,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "what",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 19,
@@ -354,7 +447,7 @@
           "sense": "aramaic-seemly",
           "word": 1
         },
-        "gloss": "was proper",
+        "gloss": "was usual",
         "language": "arc",
         "lemma": "חֲזָה",
         "morph": "AVqsmsa",
@@ -372,7 +465,7 @@
           },
           "word": 0
         },
-        "gloss": "to heat it",
+        "gloss": "for heating it",
         "language": "arc",
         "lemma": "אֲזָא",
         "morph": "AR/Vqc/Sp3ms",

@@ -1,6 +1,55 @@
 {
   "book": 35,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "These",
+        "position": 0
+      },
+      {
+        "gloss": "beasts",
+        "position": 1
+      },
+      {
+        "gloss": "great",
+        "position": 2
+      },
+      {
+        "gloss": "of which",
+        "position": 3
+      },
+      {
+        "gloss": "there are",
+        "position": 4
+      },
+      {
+        "gloss": "four",
+        "position": 5
+      },
+      {
+        "gloss": "are four",
+        "position": 6
+      },
+      {
+        "gloss": "kings",
+        "position": 7
+      },
+      {
+        "gloss": "who will arise",
+        "position": 8
+      },
+      {
+        "gloss": "from",
+        "position": 9
+      },
+      {
+        "gloss": "the earth",
+        "position": 10
+      }
+    ],
+    "translation": "‘[These|0] [great|2] [beasts|1], [of which|3] [there are|4] [four|5], [are four|6] [kings|7] [who will arise|8] [from|9] [the earth|10]."
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -11,11 +60,11 @@
           "sense": "these-4",
           "word": 14
         },
-        "gloss": "these",
+        "gloss": "These",
         "language": "arc",
         "lemma": "אִלֵּין",
         "morph": "APdxbp",
-        "root": "אלה",
+        "root": "אלינ",
         "segments": "אִלֵּין"
       },
       "position": 0,
@@ -28,11 +77,11 @@
           "sense": "arc-beast-kingdom",
           "word": 11
         },
-        "gloss": "beasts the",
+        "gloss": "beasts",
         "language": "arc",
         "lemma": "חֵיוָא",
         "morph": "ANcfpd/Td",
-        "root": "חיה",
+        "root": "חיוא",
         "segments": "חֵיוָתָ/א"
       },
       "position": 1,
@@ -61,11 +110,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "of which",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 3,
@@ -74,16 +123,15 @@
     {
       "analysis": {
         "entry": {
-          "draft": {
-            "article_id": "hw2"
-          },
-          "word": 10
+          "existing": "hw2",
+          "sense": "they-are-2",
+          "word": 6
         },
-        "gloss": "they",
+        "gloss": "there are",
         "language": "arc",
-        "lemma": "אִנִּין",
+        "lemma": "אִנּוּן",
         "morph": "APp3fp",
-        "root": "הוא",
+        "root": "אנונ",
         "segments": "אִנִּין"
       },
       "position": 4,
@@ -93,10 +141,9 @@
       "analysis": {
         "entry": {
           "existing": "rb3",
-          "sense": "aramaic-four",
           "word": 8
         },
-        "gloss": "are four",
+        "gloss": "four",
         "language": "arc",
         "lemma": "אַרְבַּע",
         "morph": "AAcbsa",
@@ -110,10 +157,9 @@
       "analysis": {
         "entry": {
           "existing": "rb3",
-          "sense": "aramaic-four",
           "word": 8
         },
-        "gloss": "four",
+        "gloss": "are four",
         "language": "arc",
         "lemma": "אַרְבַּע",
         "morph": "AAabsa",
@@ -146,7 +192,7 @@
           "sense": "arise-rise-up",
           "word": 10
         },
-        "gloss": "they will arise",
+        "gloss": "who will arise",
         "language": "arc",
         "lemma": "קוּם",
         "morph": "AVqi3mp",
@@ -179,11 +225,11 @@
           "existing": "2r9",
           "word": 1
         },
-        "gloss": "earth the",
+        "gloss": "the earth",
         "language": "arc",
         "lemma": "אֲרַע",
         "morph": "ANcfsd/Td",
-        "root": "ארצ",
+        "root": "ארע",
         "segments": "אַרְעָ/א"
       },
       "position": 10,

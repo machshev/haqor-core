@@ -1,6 +1,63 @@
 {
   "book": 35,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "the king",
+        "position": 1
+      },
+      {
+        "gloss": "his color",
+        "position": 2
+      },
+      {
+        "gloss": "lost",
+        "position": 3
+      },
+      {
+        "gloss": "His thoughts",
+        "position": 4
+      },
+      {
+        "gloss": "terrified him",
+        "position": 5
+      },
+      {
+        "gloss": "the joints of",
+        "position": 6
+      },
+      {
+        "gloss": "his hips",
+        "position": 7
+      },
+      {
+        "gloss": "gave way",
+        "position": 8
+      },
+      {
+        "gloss": "and his knees",
+        "position": 9
+      },
+      {
+        "gloss": "one",
+        "position": 10
+      },
+      {
+        "gloss": "against the other",
+        "position": 11
+      },
+      {
+        "gloss": "knocked",
+        "position": 12
+      }
+    ],
+    "translation": "[Then|0] [the king|1] [lost|3] [his color|2]. [His thoughts|4] [terrified him|5], [the joints of|6] [his hips|7] [gave way|8], [and his knees|9] [knocked|12] [one|10] [against the other|11]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,11 +67,11 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AD",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "אֱדַיִן"
       },
       "position": 0,
@@ -26,7 +83,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -44,7 +101,7 @@
           },
           "word": 0
         },
-        "gloss": "brightness his",
+        "gloss": "his color",
         "language": "arc",
         "lemma": "זִיו",
         "morph": "ANcmpc/Sp3ms",
@@ -62,11 +119,11 @@
           "sense": "be-changed-participle-different",
           "word": 8
         },
-        "gloss": "they changed him",
+        "gloss": "lost",
         "language": "arc",
         "lemma": "שְׁנָא",
         "morph": "AVqp3mp/Sp3ms",
-        "root": "שנה",
+        "root": "שנא",
         "segments": "שְׁנוֹ/הִי"
       },
       "position": 3,
@@ -79,11 +136,11 @@
           "sense": "thoughts-of-heart",
           "word": 13
         },
-        "gloss": "and thoughts his",
+        "gloss": "His thoughts",
         "language": "arc",
         "lemma": "רַעְיוֹן",
         "morph": "AC/Ncmpc/Sp3ms",
-        "root": "רעה",
+        "root": "רעיונ",
         "segments": "וְ/רַעיֹנֹ/הִי"
       },
       "position": 4,
@@ -95,7 +152,7 @@
           "existing": "bhl",
           "word": 1
         },
-        "gloss": "they alarmed him",
+        "gloss": "terrified him",
         "language": "arc",
         "lemma": "בְּהַל",
         "morph": "AVpi3mp/Sp3ms",
@@ -112,7 +169,7 @@
           "sense": "joint",
           "word": 9
         },
-        "gloss": "and the joints of",
+        "gloss": "the joints of",
         "language": "arc",
         "lemma": "קְטַר",
         "morph": "AC/Ncmpc",
@@ -129,7 +186,7 @@
           "sense": "loin",
           "word": 6
         },
-        "gloss": "loins his",
+        "gloss": "his hips",
         "language": "arc",
         "lemma": "חֲרַץ",
         "morph": "ANcmsc/Sp3ms",
@@ -145,7 +202,7 @@
           "existing": "xrh",
           "word": 2
         },
-        "gloss": "were loosened",
+        "gloss": "gave way",
         "language": "arc",
         "lemma": "שְׁרָא",
         "morph": "AVMsmpa",
@@ -162,11 +219,11 @@
           "sense": "arc-knees-knock",
           "word": 6
         },
-        "gloss": "and knees his",
+        "gloss": "and his knees",
         "language": "arc",
         "lemma": "אַרְכֻבָּה",
         "morph": "AC/Ncfpc/Sp3ms",
-        "root": "ברכ",
+        "root": "ארכבה",
         "segments": "וְ/אַרְכֻבָּתֵ/הּ"
       },
       "position": 9,
@@ -176,14 +233,13 @@
       "analysis": {
         "entry": {
           "existing": "zh",
-          "sense": "one-another-2",
           "word": 7
         },
-        "gloss": "this one",
+        "gloss": "one",
         "language": "arc",
         "lemma": "דָּא",
         "morph": "APdxfs",
-        "root": "זה",
+        "root": "דא",
         "segments": "דָּא"
       },
       "position": 10,
@@ -193,14 +249,13 @@
       "analysis": {
         "entry": {
           "existing": "zh",
-          "sense": "one-another-2",
           "word": 7
         },
-        "gloss": "to this one",
+        "gloss": "against the other",
         "language": "arc",
         "lemma": "דָּא",
         "morph": "AR/Pdxfs",
-        "root": "זה",
+        "root": "דא",
         "segments": "לְ/דָא"
       },
       "position": 11,
@@ -213,7 +268,7 @@
           "sense": "knock-together",
           "word": 1
         },
-        "gloss": "were knocking",
+        "gloss": "knocked",
         "language": "arc",
         "lemma": "נְקַשׁ",
         "morph": "AVqrfpa",

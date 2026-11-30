@@ -1,6 +1,87 @@
 {
   "book": 35,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Now",
+        "position": 0
+      },
+      {
+        "gloss": "I",
+        "position": 1
+      },
+      {
+        "gloss": "Nebuchadnezzar",
+        "position": 2
+      },
+      {
+        "gloss": "praise",
+        "position": 3
+      },
+      {
+        "gloss": "exalt",
+        "position": 4
+      },
+      {
+        "gloss": "and honor",
+        "position": 5
+      },
+      {
+        "gloss": "the King of",
+        "position": 6
+      },
+      {
+        "gloss": "heaven",
+        "position": 7
+      },
+      {
+        "gloss": "for",
+        "position": 8
+      },
+      {
+        "gloss": "all",
+        "position": 9
+      },
+      {
+        "gloss": "his deeds",
+        "position": 10
+      },
+      {
+        "gloss": "are true",
+        "position": 11
+      },
+      {
+        "gloss": "and his ways",
+        "position": 12
+      },
+      {
+        "gloss": "just",
+        "position": 13
+      },
+      {
+        "gloss": "Those who",
+        "position": 14
+      },
+      {
+        "gloss": "walk",
+        "position": 15
+      },
+      {
+        "gloss": "in pride",
+        "position": 16
+      },
+      {
+        "gloss": "he is able",
+        "position": 17
+      },
+      {
+        "gloss": "to bring low",
+        "position": 18
+      }
+    ],
+    "translation": "[Now|0] [I|1], [Nebuchadnezzar|2], [praise|3], [exalt|4], [and honor|5] [the King of|6] [heaven|7], [for|8] [all|9] [his deeds|10] [are true|11] [and his ways|12] [just|13]. [Those who|14] [walk|15] [in pride|16] [he is able|17] [to bring low|18]."
+  },
   "source": "ot",
   "verse": 34,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "3nh",
           "word": 20
         },
-        "gloss": "now",
+        "gloss": "Now",
         "language": "arc",
         "lemma": "כְּעַן",
         "morph": "AD",
@@ -31,7 +112,7 @@
         "language": "arc",
         "lemma": "אֲנָה",
         "morph": "APp1cs",
-        "root": "אני",
+        "root": "אנה",
         "segments": "אֲנָה"
       },
       "position": 1,
@@ -62,7 +143,7 @@
           },
           "word": 1
         },
-        "gloss": "am praising",
+        "gloss": "praise",
         "language": "arc",
         "lemma": "שְׁבַח",
         "morph": "AVprmsa",
@@ -79,7 +160,7 @@
           "sense": "arc-extol",
           "word": 11
         },
-        "gloss": "and am lifting up",
+        "gloss": "exalt",
         "language": "arc",
         "lemma": "רוּם",
         "morph": "AC/Vormsa",
@@ -96,7 +177,7 @@
           "sense": "glorify-honour",
           "word": 4
         },
-        "gloss": "and am glorifying",
+        "gloss": "and honor",
         "language": "arc",
         "lemma": "הֲדַר",
         "morph": "AC/Vprmsa",
@@ -112,7 +193,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "← the king of",
+        "gloss": "the King of",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "AR/Ncmsc",
@@ -129,11 +210,11 @@
           "sense": "arc-dwelling",
           "word": 1
         },
-        "gloss": "heavens the",
+        "gloss": "heaven",
         "language": "arc",
         "lemma": "שְׁמַיִן",
         "morph": "ANcmpd/Td",
-        "root": "שמה",
+        "root": "שמינ",
         "segments": "שְׁמַיָּ/א"
       },
       "position": 7,
@@ -145,11 +226,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "who",
+        "gloss": "for",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 8,
@@ -165,7 +246,7 @@
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "ANcmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָל"
       },
       "position": 9,
@@ -178,11 +259,11 @@
           "sense": "work-deed",
           "word": 10
         },
-        "gloss": "deeds his",
+        "gloss": "his deeds",
         "language": "arc",
         "lemma": "מַעֲבַד",
         "morph": "ANcmpc/Sp3ms",
-        "root": "עבד",
+        "root": "מעבד",
         "segments": "מַעֲבָדוֹ/הִי"
       },
       "position": 10,
@@ -195,7 +276,7 @@
           "sense": "truth-2",
           "word": 2
         },
-        "gloss": "are truth",
+        "gloss": "are true",
         "language": "arc",
         "lemma": "קְשֹׁט",
         "morph": "ANcmsa",
@@ -212,7 +293,7 @@
           "sense": "way-course",
           "word": 4
         },
-        "gloss": "and ways his",
+        "gloss": "and his ways",
         "language": "arc",
         "lemma": "אֹרַח",
         "morph": "AC/Ncfpc/Sp3ms",
@@ -229,7 +310,7 @@
           "sense": "arc-din-justice",
           "word": 5
         },
-        "gloss": "are justice",
+        "gloss": "just",
         "language": "arc",
         "lemma": "דִּין",
         "morph": "ANcmsa",
@@ -245,11 +326,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "and those who",
+        "gloss": "Those who",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC/Tr",
-        "root": "זה",
+        "root": "די",
         "segments": "וְ/דִי"
       },
       "position": 14,
@@ -262,7 +343,7 @@
           "sense": "walk-live-in-a",
           "word": 1
         },
-        "gloss": "are walking",
+        "gloss": "walk",
         "language": "arc",
         "lemma": "הֲלַךְ",
         "morph": "AVarmpa",

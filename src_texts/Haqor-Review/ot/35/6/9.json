@@ -1,6 +1,71 @@
 {
   "book": 35,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Now",
+        "position": 0
+      },
+      {
+        "gloss": "O king",
+        "position": 1
+      },
+      {
+        "gloss": "establish",
+        "position": 2
+      },
+      {
+        "gloss": "the ban",
+        "position": 3
+      },
+      {
+        "gloss": "and sign",
+        "position": 4
+      },
+      {
+        "gloss": "the document",
+        "position": 5
+      },
+      {
+        "gloss": "so that",
+        "position": 6
+      },
+      {
+        "gloss": "at all",
+        "position": 7
+      },
+      {
+        "gloss": "it cannot be altered",
+        "position": 8
+      },
+      {
+        "gloss": "according to the law of",
+        "position": 9
+      },
+      {
+        "gloss": "the Medes",
+        "position": 10
+      },
+      {
+        "gloss": "and Persians",
+        "position": 11
+      },
+      {
+        "gloss": "which",
+        "position": 12
+      },
+      {
+        "gloss": "never",
+        "position": 13
+      },
+      {
+        "gloss": "can be repealed",
+        "position": 14
+      }
+    ],
+    "translation": "[Now|0], [O king|1], [establish|2] [the ban|3] [and sign|4] [the document|5], [so that|6] [it cannot be altered|8] [at all|7], [according to the law of|9] [the Medes|10] [and Persians|11], [which|12] [can|14] [never|13] [be repealed|14].”"
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -11,7 +76,7 @@
           "sense": "now-and-now",
           "word": 20
         },
-        "gloss": "now",
+        "gloss": "Now",
         "language": "arc",
         "lemma": "כְּעַן",
         "morph": "AD",
@@ -27,7 +92,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king O",
+        "gloss": "O king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -44,7 +109,7 @@
           "sense": "set-up-establish",
           "word": 10
         },
-        "gloss": "you will establish",
+        "gloss": "establish",
         "language": "arc",
         "lemma": "קוּם",
         "morph": "AVai2ms",
@@ -60,7 +125,7 @@
           "existing": "2sr",
           "word": 7
         },
-        "gloss": "prohibition the",
+        "gloss": "the ban",
         "language": "arc",
         "lemma": "אֱסָר",
         "morph": "ANcmsd/Td",
@@ -78,7 +143,7 @@
           },
           "word": 0
         },
-        "gloss": "so you may sign",
+        "gloss": "and sign",
         "language": "arc",
         "lemma": "רְשַׁם",
         "morph": "AC/Vqi2ms",
@@ -95,7 +160,7 @@
           "sense": "arc-written-decree",
           "word": 2
         },
-        "gloss": "writing the",
+        "gloss": "the document",
         "language": "arc",
         "lemma": "כְּתָב",
         "morph": "ANcmsd/Td",
@@ -111,11 +176,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "so that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 6,
@@ -127,7 +192,7 @@
           "existing": "l2",
           "word": 3
         },
-        "gloss": "not",
+        "gloss": "at all",
         "language": "arc",
         "lemma": "לָא",
         "morph": "ATn",
@@ -144,11 +209,11 @@
           "sense": "change-times",
           "word": 8
         },
-        "gloss": "to change",
+        "gloss": "it cannot be altered",
         "language": "arc",
         "lemma": "שְׁנָא",
         "morph": "AR/Vhc",
-        "root": "שנה",
+        "root": "שנא",
         "segments": "לְ/הַשְׁנָיָה"
       },
       "position": 8,
@@ -193,7 +258,7 @@
           "existing": "ppaaras",
           "word": 0
         },
-        "gloss": "and the Persians",
+        "gloss": "and Persians",
         "language": "arc",
         "lemma": "פָּרַס",
         "morph": "AC/Np",
@@ -214,7 +279,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 12,
@@ -226,7 +291,7 @@
           "existing": "l2",
           "word": 3
         },
-        "gloss": "not",
+        "gloss": "never",
         "language": "arc",
         "lemma": "לָא",
         "morph": "ATn",
@@ -243,7 +308,7 @@
           "sense": "arc-adah-pass-away",
           "word": 6
         },
-        "gloss": "it will pass away",
+        "gloss": "can be repealed",
         "language": "arc",
         "lemma": "עֲדָה",
         "morph": "AVqi3fs",

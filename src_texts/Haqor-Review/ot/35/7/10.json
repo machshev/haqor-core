@@ -1,6 +1,83 @@
 {
   "book": 35,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "A river",
+        "position": 0
+      },
+      {
+        "gloss": "of",
+        "position": 1
+      },
+      {
+        "gloss": "fire",
+        "position": 2
+      },
+      {
+        "gloss": "flowed",
+        "position": 3
+      },
+      {
+        "gloss": "and poured out",
+        "position": 4
+      },
+      {
+        "gloss": "from",
+        "position": 5
+      },
+      {
+        "gloss": "his presence",
+        "position": 6
+      },
+      {
+        "gloss": "A thousand",
+        "position": 7
+      },
+      {
+        "gloss": "thousands",
+        "position": 8
+      },
+      {
+        "gloss": "served him",
+        "position": 9
+      },
+      {
+        "gloss": "and ten thousand",
+        "position": 10
+      },
+      {
+        "gloss": "times ten thousand",
+        "position": 11
+      },
+      {
+        "gloss": "before him",
+        "position": 12
+      },
+      {
+        "gloss": "stood",
+        "position": 13
+      },
+      {
+        "gloss": "The court",
+        "position": 14
+      },
+      {
+        "gloss": "sat",
+        "position": 15
+      },
+      {
+        "gloss": "and the books",
+        "position": 16
+      },
+      {
+        "gloss": "were opened",
+        "position": 17
+      }
+    ],
+    "translation": "[A river|0] [of|1] [fire|2] [flowed|3] [and poured out|4] [from|5] [his presence|6]. [A thousand|7] [thousands|8] [served him|9], [and ten thousand|10] [times ten thousand|11] [stood|13] [before him|12]. [The court|14] [sat|15] [and the books|16] [were opened|17]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -11,7 +88,7 @@
           "sense": "arc-river",
           "word": 1
         },
-        "gloss": "a river",
+        "gloss": "A river",
         "language": "arc",
         "lemma": "נְהַר",
         "morph": "ANcmsa",
@@ -31,7 +108,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 1,
@@ -60,7 +137,7 @@
           "sense": "flow-arc",
           "word": 4
         },
-        "gloss": "was flowing",
+        "gloss": "flowed",
         "language": "arc",
         "lemma": "נְגַד",
         "morph": "AVqrmsa",
@@ -76,7 +153,7 @@
           "existing": "npq",
           "word": 0
         },
-        "gloss": "and was coming out",
+        "gloss": "and poured out",
         "language": "arc",
         "lemma": "נְפַק",
         "morph": "AC/Vqrmsa",
@@ -106,10 +183,9 @@
       "analysis": {
         "entry": {
           "existing": "qdm",
-          "sense": "qodam-before",
           "word": 2
         },
-        "gloss": "before him",
+        "gloss": "his presence",
         "language": "arc",
         "lemma": "קֳדָם",
         "morph": "AR/Sp3ms",
@@ -123,10 +199,9 @@
       "analysis": {
         "entry": {
           "existing": "2lp",
-          "sense": "a-thousand",
           "word": 1
         },
-        "gloss": "a thousand of",
+        "gloss": "A thousand",
         "language": "arc",
         "lemma": "אֲלַף",
         "morph": "AAcmsc",
@@ -140,7 +215,6 @@
       "analysis": {
         "entry": {
           "existing": "2lp",
-          "sense": "a-thousand",
           "word": 1
         },
         "gloss": "thousands",
@@ -161,7 +235,7 @@
           },
           "word": 3
         },
-        "gloss": "they were ministering to him",
+        "gloss": "served him",
         "language": "arc",
         "lemma": "שְׁמַשׁ",
         "morph": "AVpi3mp/Sp3ms",
@@ -175,10 +249,9 @@
       "analysis": {
         "entry": {
           "existing": "rbb",
-          "sense": "ten-thousand-myriad",
           "word": 11
         },
-        "gloss": "and a myriad of",
+        "gloss": "and ten thousand",
         "language": "arc",
         "lemma": "רִבּוֹ",
         "morph": "AC/Acfsc",
@@ -192,10 +265,9 @@
       "analysis": {
         "entry": {
           "existing": "rbb",
-          "sense": "ten-thousand-myriad",
           "word": 11
         },
-        "gloss": "myriads",
+        "gloss": "times ten thousand",
         "language": "arc",
         "lemma": "רִבּוֹ",
         "morph": "AAcfpa",
@@ -209,7 +281,6 @@
       "analysis": {
         "entry": {
           "existing": "qdm",
-          "sense": "qodam-before",
           "word": 2
         },
         "gloss": "before him",
@@ -229,7 +300,7 @@
           "sense": "stand-stand-forever",
           "word": 10
         },
-        "gloss": "they were standing",
+        "gloss": "stood",
         "language": "arc",
         "lemma": "קוּם",
         "morph": "AVqi3mp",
@@ -246,7 +317,7 @@
           "sense": "arc-din-court",
           "word": 5
         },
-        "gloss": "court the",
+        "gloss": "The court",
         "language": "arc",
         "lemma": "דִּין",
         "morph": "ANcmsd/Td",
@@ -263,11 +334,11 @@
           "sense": "arc-sit",
           "word": 5
         },
-        "gloss": "it sat",
+        "gloss": "sat",
         "language": "arc",
         "lemma": "יְתִב",
         "morph": "AVqp3ms",
-        "root": "ישב",
+        "root": "יתב",
         "segments": "יְתִב"
       },
       "position": 15,
@@ -280,7 +351,7 @@
           "sense": "book-record",
           "word": 4
         },
-        "gloss": "and books",
+        "gloss": "and the books",
         "language": "arc",
         "lemma": "סְפַר",
         "morph": "AC/Ncmpa",
@@ -297,7 +368,7 @@
           "sense": "be-opened-2",
           "word": 9
         },
-        "gloss": "they were opened",
+        "gloss": "were opened",
         "language": "arc",
         "lemma": "פְּתַח",
         "morph": "AVQp3mp",

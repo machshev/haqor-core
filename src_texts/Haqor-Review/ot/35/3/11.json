@@ -1,6 +1,51 @@
 {
   "book": 35,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and anyone",
+        "position": 0
+      },
+      {
+        "gloss": "who",
+        "position": 1
+      },
+      {
+        "gloss": "not",
+        "position": 2
+      },
+      {
+        "gloss": "does fall down",
+        "position": 3
+      },
+      {
+        "gloss": "and worship",
+        "position": 4
+      },
+      {
+        "gloss": "will be thrown",
+        "position": 5
+      },
+      {
+        "gloss": "into the midst of",
+        "position": 6
+      },
+      {
+        "gloss": "a furnace",
+        "position": 7
+      },
+      {
+        "gloss": "of fire",
+        "position": 8
+      },
+      {
+        "gloss": "blazing",
+        "position": 9
+      }
+    ],
+    "translation": "[and anyone|0] [who|1] [does|3] [not|2] [fall down|3] [and worship|4] [will be thrown|5] [into the midst of|6] [a furnace|7] [of|8] [blazing|9] [fire|8]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "my",
           "word": 1
         },
-        "gloss": "and whoever",
+        "gloss": "and anyone",
         "language": "arc",
         "lemma": "מַן",
         "morph": "AC/Pf3cs",
@@ -26,11 +71,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "who",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "APf3cs",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 1,
@@ -59,7 +104,7 @@
           "sense": "aram-fall-prostrate",
           "word": 6
         },
-        "gloss": "he will fall down",
+        "gloss": "does fall down",
         "language": "arc",
         "lemma": "נְפַל",
         "morph": "AVqi3ms",
@@ -76,7 +121,7 @@
           "sense": "arc-worship-god",
           "word": 1
         },
-        "gloss": "so he may pay homage",
+        "gloss": "and worship",
         "language": "arc",
         "lemma": "סְגִד",
         "morph": "AC/Vqi3ms",
@@ -93,7 +138,7 @@
           "sense": "be-thrown",
           "word": 5
         },
-        "gloss": "he will be thrown",
+        "gloss": "will be thrown",
         "language": "arc",
         "lemma": "רְמָא",
         "morph": "AVui3ms",
@@ -109,11 +154,11 @@
           "existing": "gwh",
           "word": 6
         },
-        "gloss": "to the midst of",
+        "gloss": "into the midst of",
         "language": "arc",
         "lemma": "גַּו",
         "morph": "AR/Ncmsc",
-        "root": "גוה",
+        "root": "גו",
         "segments": "לְ/גוֹא"
       },
       "position": 6,
@@ -127,7 +172,7 @@
           },
           "word": 0
         },
-        "gloss": "the furnace of",
+        "gloss": "a furnace",
         "language": "arc",
         "lemma": "אַתּוּן",
         "morph": "ANcmsc",
@@ -144,7 +189,7 @@
           "existing": "nwr",
           "word": 2
         },
-        "gloss": "fire the",
+        "gloss": "of fire",
         "language": "arc",
         "lemma": "נוּר",
         "morph": "ANcbsd/Td",
@@ -162,7 +207,7 @@
           },
           "word": 4
         },
-        "gloss": "burning",
+        "gloss": "blazing",
         "language": "arc",
         "lemma": "יְקַד",
         "morph": "AVqrfsd/Td",

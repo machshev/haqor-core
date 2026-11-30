@@ -1,6 +1,51 @@
 {
   "book": 35,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "even as high as",
+        "position": 0
+      },
+      {
+        "gloss": "the commander of",
+        "position": 1
+      },
+      {
+        "gloss": "the host",
+        "position": 2
+      },
+      {
+        "gloss": "It exalted itself",
+        "position": 3
+      },
+      {
+        "gloss": "from him",
+        "position": 4
+      },
+      {
+        "gloss": "was taken away",
+        "position": 5
+      },
+      {
+        "gloss": "The regular offering",
+        "position": 6
+      },
+      {
+        "gloss": "and was thrown down",
+        "position": 7
+      },
+      {
+        "gloss": "the site of",
+        "position": 8
+      },
+      {
+        "gloss": "his sanctuary",
+        "position": 9
+      }
+    ],
+    "translation": "[It exalted itself|3] [even as high as|0] [the commander of|1] [the host|2]. [The regular offering|6] [was taken away|5] [from him|4], [and|7] [the site of|8] [his sanctuary|9] [was thrown down|7]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "and to",
+        "gloss": "even as high as",
         "language": "he",
         "lemma": "עַד",
         "morph": "HC/R",
@@ -31,7 +76,7 @@
         "language": "he",
         "lemma": "שַׂר",
         "morph": "HNcmsc",
-        "root": "שׂרה",
+        "root": "שׂרר",
         "segments": "שַׂר"
       },
       "position": 1,
@@ -60,7 +105,7 @@
           "sense": "magnify-against",
           "word": 1
         },
-        "gloss": "it magnified itself",
+        "gloss": "It exalted itself",
         "language": "he",
         "lemma": "גָּדַל",
         "morph": "HVhp3ms",
@@ -76,7 +121,7 @@
           "existing": "mn",
           "word": 0
         },
-        "gloss": "and from him",
+        "gloss": "from him",
         "language": "he",
         "lemma": "מִן",
         "morph": "HC/R/Sp3ms",
@@ -93,7 +138,7 @@
           "sense": "be-taken-off",
           "word": 0
         },
-        "gloss": "it was removed",
+        "gloss": "was taken away",
         "language": "he",
         "lemma": "רוּם",
         "morph": "HVHp3ms",
@@ -110,7 +155,7 @@
           "sense": "the-regular-offering",
           "word": 0
         },
-        "gloss": "the perpetual offering",
+        "gloss": "The regular offering",
         "language": "he",
         "lemma": "תָּמִיד",
         "morph": "HTd/Ncmsa",
@@ -126,7 +171,7 @@
           "existing": "xlk",
           "word": 0
         },
-        "gloss": "and it was thrown down",
+        "gloss": "and was thrown down",
         "language": "he",
         "lemma": "שָׁלַךְ",
         "morph": "HC/VHp3ms",
@@ -143,7 +188,7 @@
           "sense": "fixed-place",
           "word": 3
         },
-        "gloss": "the place of",
+        "gloss": "the site of",
         "language": "he",
         "lemma": "מָכוֹן",
         "morph": "HNcmsc",
@@ -159,7 +204,7 @@
           "existing": "qdx",
           "word": 3
         },
-        "gloss": "sanctuary his",
+        "gloss": "his sanctuary",
         "language": "he",
         "lemma": "מִקְדָּשׁ",
         "morph": "HNcmsc/Sp3ms",

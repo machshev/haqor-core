@@ -1,6 +1,83 @@
 {
   "book": 35,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "last of all",
+        "position": 1
+      },
+      {
+        "gloss": "came in",
+        "position": 2
+      },
+      {
+        "gloss": "before me",
+        "position": 3
+      },
+      {
+        "gloss": "Daniel",
+        "position": 4
+      },
+      {
+        "gloss": "He is the one whose",
+        "position": 5
+      },
+      {
+        "gloss": "name",
+        "position": 6
+      },
+      {
+        "gloss": "is Belteshazzar",
+        "position": 7
+      },
+      {
+        "gloss": "after the name of",
+        "position": 8
+      },
+      {
+        "gloss": "my god",
+        "position": 9
+      },
+      {
+        "gloss": "and",
+        "position": 10
+      },
+      {
+        "gloss": "the spirit of",
+        "position": 11
+      },
+      {
+        "gloss": "gods",
+        "position": 12
+      },
+      {
+        "gloss": "the holy",
+        "position": 13
+      },
+      {
+        "gloss": "is in him",
+        "position": 14
+      },
+      {
+        "gloss": "the dream",
+        "position": 15
+      },
+      {
+        "gloss": "before him",
+        "position": 16
+      },
+      {
+        "gloss": "I recounted",
+        "position": 17
+      }
+    ],
+    "translation": "[Then|0], [last of all|1], [Daniel|4] [came in|2] [before me|3]. [He is the one whose|5] [name|6] [is Belteshazzar|7], [after the name of|8] [my god|9], [and|10] [the spirit of|11] [the holy|13] [gods|12] [is in him|14]. [I recounted|17] [the dream|15] [before him|16]."
+  },
   "source": "ot",
   "verse": 5,
   "words": [
@@ -10,11 +87,11 @@
           "existing": "3dh",
           "word": 5
         },
-        "gloss": "and until",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "עַד",
         "morph": "AC/R",
-        "root": "עדה",
+        "root": "עד",
         "segments": "וְ/עַד"
       },
       "position": 0,
@@ -27,7 +104,7 @@
           "sense": "arc-ochoren-last",
           "word": 10
         },
-        "gloss": "at last",
+        "gloss": "last of all",
         "language": "arc",
         "lemma": "אָחֳרֵין",
         "morph": "AD",
@@ -43,7 +120,7 @@
           "existing": "3ll",
           "word": 9
         },
-        "gloss": "he came in",
+        "gloss": "came in",
         "language": "arc",
         "lemma": "עֲלַל",
         "morph": "AVqp3ms",
@@ -91,11 +168,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "who",
+        "gloss": "He is the one whose",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 5,
@@ -107,7 +184,7 @@
           "existing": "xm",
           "word": 2
         },
-        "gloss": "name his",
+        "gloss": "name",
         "language": "arc",
         "lemma": "שֻׁם",
         "morph": "ANcmsc/Sp3ms",
@@ -142,7 +219,7 @@
           "existing": "xm",
           "word": 2
         },
-        "gloss": "like the name of",
+        "gloss": "after the name of",
         "language": "arc",
         "lemma": "שֻׁם",
         "morph": "AR/Ncmsc",
@@ -158,7 +235,7 @@
           "existing": "2lh",
           "word": 12
         },
-        "gloss": "god my",
+        "gloss": "my god",
         "language": "arc",
         "lemma": "אֱלָהּ",
         "morph": "ANcmsc/Sp1cs",
@@ -174,11 +251,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "and who",
+        "gloss": "and",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC/Tr",
-        "root": "זה",
+        "root": "די",
         "segments": "וְ/דִי"
       },
       "position": 10,
@@ -191,7 +268,7 @@
           "sense": "spirit-of-god-gods",
           "word": 2
         },
-        "gloss": "a spirit of",
+        "gloss": "the spirit of",
         "language": "arc",
         "lemma": "רוּחַ",
         "morph": "ANcfsc",
@@ -224,11 +301,11 @@
           "sense": "holy-gods-in-the",
           "word": 5
         },
-        "gloss": "holy",
+        "gloss": "the holy",
         "language": "arc",
         "lemma": "קַדִּישׁ",
         "morph": "AAampa",
-        "root": "קדש",
+        "root": "קדיש",
         "segments": "קַדִּישִׁין"
       },
       "position": 13,
@@ -256,7 +333,7 @@
           "existing": "7lm",
           "word": 2
         },
-        "gloss": "and dream the",
+        "gloss": "the dream",
         "language": "arc",
         "lemma": "חֵלֶם",
         "morph": "AC/Ncmsd/Td",
@@ -288,7 +365,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "I said",
+        "gloss": "I recounted",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AVqp1cs",

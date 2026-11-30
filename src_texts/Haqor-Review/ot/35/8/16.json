@@ -1,6 +1,59 @@
 {
   "book": 35,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "I heard",
+        "position": 0
+      },
+      {
+        "gloss": "a voice",
+        "position": 1
+      },
+      {
+        "gloss": "human",
+        "position": 2
+      },
+      {
+        "gloss": "between the banks of",
+        "position": 3
+      },
+      {
+        "gloss": "the Ulai",
+        "position": 4
+      },
+      {
+        "gloss": "It called out",
+        "position": 5
+      },
+      {
+        "gloss": "and said",
+        "position": 6
+      },
+      {
+        "gloss": "Gabriel",
+        "position": 7
+      },
+      {
+        "gloss": "make understand",
+        "position": 8
+      },
+      {
+        "gloss": "this man",
+        "position": 9
+      },
+      {
+        "gloss": "the",
+        "position": 10
+      },
+      {
+        "gloss": "vision",
+        "position": 11
+      }
+    ],
+    "translation": "[I heard|0] [a|1] [human|2] [voice|1] [between the banks of|3] [the Ulai|4]. [It called out|5] [and said|6], “[Gabriel|7], [make|8] [this man|9] [understand|8] [the|10] [vision|11].”"
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "and I heard",
+        "gloss": "I heard",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HC/Vqw1cs",
@@ -26,7 +79,7 @@
           "existing": "qwl",
           "word": 0
         },
-        "gloss": "the voice of",
+        "gloss": "a voice",
         "language": "he",
         "lemma": "קוֹל",
         "morph": "HNcmsc",
@@ -42,7 +95,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "a person",
+        "gloss": "human",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HNcmsa",
@@ -58,7 +111,7 @@
           "existing": "byn",
           "word": 0
         },
-        "gloss": "between",
+        "gloss": "between the banks of",
         "language": "he",
         "lemma": "בַּיִן",
         "morph": "HR",
@@ -76,7 +129,7 @@
           },
           "word": 0
         },
-        "gloss": "Ulai",
+        "gloss": "the Ulai",
         "language": "he",
         "lemma": "אוּלַי",
         "morph": "HNp",
@@ -93,7 +146,7 @@
           "existing": "qr2",
           "word": 0
         },
-        "gloss": "and he called",
+        "gloss": "It called out",
         "language": "he",
         "lemma": "קָרָא",
         "morph": "HC/Vqw3ms",
@@ -109,7 +162,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "and said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -125,7 +178,7 @@
           "existing": "ggaberiy2eel",
           "word": 0
         },
-        "gloss": "O Gabriel",
+        "gloss": "Gabriel",
         "language": "he",
         "lemma": "גַּבְרִיאֵל",
         "morph": "HNp",
@@ -142,7 +195,7 @@
           "sense": "bin-teach",
           "word": 1
         },
-        "gloss": "explain",
+        "gloss": "make understand",
         "language": "he",
         "lemma": "בִּין",
         "morph": "HVhv2ms",
@@ -159,11 +212,11 @@
           "sense": "this-that-one-in",
           "word": 3
         },
-        "gloss": "to this one",
+        "gloss": "this man",
         "language": "he",
         "lemma": "הַלָּז",
         "morph": "HR/Pdxcs",
-        "root": "זה",
+        "root": "הלז",
         "segments": "לְ/הַלָּז"
       },
       "position": 9,
@@ -175,7 +228,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "the",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -192,7 +245,7 @@
           "sense": "mareh-vision",
           "word": 1
         },
-        "gloss": "the vision",
+        "gloss": "vision",
         "language": "he",
         "lemma": "מַרְאֶה",
         "morph": "HTd/Ncmsa",

@@ -1,6 +1,143 @@
 {
   "book": 35,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "you",
+        "position": 0
+      },
+      {
+        "gloss": "They will drive",
+        "position": 1
+      },
+      {
+        "gloss": "away from",
+        "position": 2
+      },
+      {
+        "gloss": "humankind",
+        "position": 3
+      },
+      {
+        "gloss": "with",
+        "position": 4
+      },
+      {
+        "gloss": "the beasts of",
+        "position": 5
+      },
+      {
+        "gloss": "the field",
+        "position": 6
+      },
+      {
+        "gloss": "will be",
+        "position": 7
+      },
+      {
+        "gloss": "Your dwelling",
+        "position": 8
+      },
+      {
+        "gloss": "grass",
+        "position": 9
+      },
+      {
+        "gloss": "like oxen",
+        "position": 10
+      },
+      {
+        "gloss": "you",
+        "position": 11
+      },
+      {
+        "gloss": "They will feed",
+        "position": 12
+      },
+      {
+        "gloss": "and with the dew of",
+        "position": 13
+      },
+      {
+        "gloss": "heaven",
+        "position": 14
+      },
+      {
+        "gloss": "you",
+        "position": 15
+      },
+      {
+        "gloss": "drench",
+        "position": 16
+      },
+      {
+        "gloss": "Seven",
+        "position": 17
+      },
+      {
+        "gloss": "times",
+        "position": 18
+      },
+      {
+        "gloss": "will pass",
+        "position": 19
+      },
+      {
+        "gloss": "over you",
+        "position": 20
+      },
+      {
+        "gloss": "until the time",
+        "position": 21
+      },
+      {
+        "gloss": "when",
+        "position": 22
+      },
+      {
+        "gloss": "you know",
+        "position": 23
+      },
+      {
+        "gloss": "that",
+        "position": 24
+      },
+      {
+        "gloss": "rules",
+        "position": 25
+      },
+      {
+        "gloss": "the Most High",
+        "position": 26
+      },
+      {
+        "gloss": "over the kingdom of",
+        "position": 27
+      },
+      {
+        "gloss": "humankind",
+        "position": 28
+      },
+      {
+        "gloss": "and to anyone",
+        "position": 29
+      },
+      {
+        "gloss": "whom",
+        "position": 30
+      },
+      {
+        "gloss": "he chooses",
+        "position": 31
+      },
+      {
+        "gloss": "gives it",
+        "position": 32
+      }
+    ],
+    "translation": "[They will drive|1] [you|0] [away from|2] [humankind|3]. [Your dwelling|8] [will be|7] [with|4] [the beasts of|5] [the field|6]. [They will feed|12] [you|11] [grass|9] [like oxen|10] [and|13] [drench|16] [you|15] [with the dew of|13] [heaven|14]. [Seven|17] [times|18] [will pass|19] [over you|20] [until the time|21] [when|22] [you know|23] [that|24] [the Most High|26] [rules|25] [over the kingdom of|27] [humankind|28] [and|29] [gives it|32] [to anyone|29] [whom|30] [he chooses|31]."
+  },
   "source": "ot",
   "verse": 22,
   "words": [
@@ -10,7 +147,7 @@
           "existing": "l",
           "word": 2
         },
-        "gloss": "and ← you",
+        "gloss": "you",
         "language": "arc",
         "lemma": "לְ",
         "morph": "AC/To/Sp2ms",
@@ -28,7 +165,7 @@
           },
           "word": 1
         },
-        "gloss": "they will be chasing",
+        "gloss": "They will drive",
         "language": "arc",
         "lemma": "טְרַד",
         "morph": "AVqrmpa",
@@ -77,11 +214,11 @@
           "existing": "3mm",
           "word": 5
         },
-        "gloss": "and with",
+        "gloss": "with",
         "language": "arc",
         "lemma": "עִם",
         "morph": "AC/R",
-        "root": "עממ",
+        "root": "עמ",
         "segments": "וְ/עִם"
       },
       "position": 4,
@@ -93,11 +230,11 @@
           "existing": "7yh",
           "word": 11
         },
-        "gloss": "the animals of",
+        "gloss": "the beasts of",
         "language": "arc",
         "lemma": "חֵיוָא",
         "morph": "ANcfsc",
-        "root": "חיה",
+        "root": "חיוא",
         "segments": "חֵיוַת"
       },
       "position": 5,
@@ -106,14 +243,16 @@
     {
       "analysis": {
         "entry": {
-          "existing": "bnh",
-          "word": 3
+          "draft": {
+            "article_id": "brr"
+          },
+          "word": 8
         },
-        "gloss": "field the",
+        "gloss": "the field",
         "language": "arc",
         "lemma": "בַּר",
         "morph": "ANcmsd/Td",
-        "root": "בנה",
+        "root": "ברר",
         "segments": "בָּרָ/א"
       },
       "position": 6,
@@ -126,11 +265,11 @@
           "sense": "be-become-2",
           "word": 2
         },
-        "gloss": "it will be",
+        "gloss": "will be",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqi3ms",
-        "root": "היה",
+        "root": "הוא",
         "segments": "לֶהֱוֵה"
       },
       "position": 7,
@@ -143,11 +282,11 @@
           "sense": "medor-dwelling",
           "word": 6
         },
-        "gloss": "dwelling place your",
+        "gloss": "Your dwelling",
         "language": "arc",
         "lemma": "מְדוֹר",
         "morph": "ANcmsc/Sp2ms",
-        "root": "דור",
+        "root": "מדור",
         "segments": "מְדֹרָ/ךְ"
       },
       "position": 8,
@@ -161,7 +300,7 @@
           },
           "word": 1
         },
-        "gloss": "and grass",
+        "gloss": "grass",
         "language": "arc",
         "lemma": "עֲשַׂב",
         "morph": "AC/Ncmsd/Td",
@@ -193,7 +332,7 @@
           "existing": "l",
           "word": 2
         },
-        "gloss": "to you",
+        "gloss": "you",
         "language": "arc",
         "lemma": "לְ",
         "morph": "AR/Sp2ms",
@@ -210,7 +349,7 @@
           "sense": "feed",
           "word": 4
         },
-        "gloss": "they will feed",
+        "gloss": "They will feed",
         "language": "arc",
         "lemma": "טְעֵם",
         "morph": "AVpi3mp",
@@ -228,7 +367,7 @@
           },
           "word": 3
         },
-        "gloss": "and from the dew of",
+        "gloss": "and with the dew of",
         "language": "arc",
         "lemma": "טַל",
         "morph": "AC/R/Ncmsc",
@@ -245,11 +384,11 @@
           "sense": "arc-for-god",
           "word": 1
         },
-        "gloss": "heavens the",
+        "gloss": "heaven",
         "language": "arc",
         "lemma": "שְׁמַיִן",
         "morph": "ANcmpd/Td",
-        "root": "שמה",
+        "root": "שמינ",
         "segments": "שְׁמַיָּ/א"
       },
       "position": 14,
@@ -261,7 +400,7 @@
           "existing": "l",
           "word": 2
         },
-        "gloss": "← you",
+        "gloss": "you",
         "language": "arc",
         "lemma": "לְ",
         "morph": "AR/To",
@@ -278,7 +417,7 @@
           "sense": "drench",
           "word": 4
         },
-        "gloss": "they will be making wet",
+        "gloss": "drench",
         "language": "arc",
         "lemma": "צְבַע",
         "morph": "AVprmpa",
@@ -295,7 +434,7 @@
           "sense": "seven",
           "word": 7
         },
-        "gloss": "and seven",
+        "gloss": "Seven",
         "language": "arc",
         "lemma": "שְׁבַע",
         "morph": "AC/Acbsa",
@@ -329,7 +468,7 @@
           },
           "word": 6
         },
-        "gloss": "they will pass",
+        "gloss": "will pass",
         "language": "arc",
         "lemma": "חֲלַף",
         "morph": "AVqi3mp",
@@ -345,11 +484,11 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "upon",
+        "gloss": "over you",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR/Sp2ms",
-        "root": "עלה",
+        "root": "על",
         "segments": "עֲלָ/יךְ"
       },
       "position": 20,
@@ -361,11 +500,11 @@
           "existing": "3dh",
           "word": 5
         },
-        "gloss": "until",
+        "gloss": "until the time",
         "language": "arc",
         "lemma": "עַד",
         "morph": "AR",
-        "root": "עדה",
+        "root": "עד",
         "segments": "עַד"
       },
       "position": 21,
@@ -377,11 +516,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "when",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 22,
@@ -393,7 +532,7 @@
           "existing": "yd3",
           "word": 9
         },
-        "gloss": "you will know",
+        "gloss": "you know",
         "language": "arc",
         "lemma": "יְדַע",
         "morph": "AVqi2ms",
@@ -413,7 +552,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 24,
@@ -425,7 +564,7 @@
           "existing": "xl6",
           "word": 2
         },
-        "gloss": "is having mastery",
+        "gloss": "rules",
         "language": "arc",
         "lemma": "שַׁלִּיט",
         "morph": "AAamsa",
@@ -442,11 +581,11 @@
           "sense": "most-high-2",
           "word": 15
         },
-        "gloss": "highest",
+        "gloss": "the Most High",
         "language": "arc",
         "lemma": "עִלַּי",
         "morph": "AAamsd/Td",
-        "root": "עלה",
+        "root": "עלי",
         "segments": "עִלָּיָ/א"
       },
       "position": 26,
@@ -490,7 +629,7 @@
           "existing": "my",
           "word": 1
         },
-        "gloss": "and to whomever",
+        "gloss": "and to anyone",
         "language": "arc",
         "lemma": "מַן",
         "morph": "AC/R/Prxcs",
@@ -510,7 +649,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "APrxcs",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 30,
@@ -523,7 +662,7 @@
           "sense": "most-high-wills",
           "word": 2
         },
-        "gloss": "he will be pleased",
+        "gloss": "he chooses",
         "language": "arc",
         "lemma": "צְבָא",
         "morph": "AVqi3ms",
@@ -540,7 +679,7 @@
           "sense": "give-grant",
           "word": 4
         },
-        "gloss": "he will give it",
+        "gloss": "gives it",
         "language": "arc",
         "lemma": "נְתַן",
         "morph": "AVqi3ms/Sp3fs",

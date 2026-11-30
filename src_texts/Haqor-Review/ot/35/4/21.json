@@ -1,6 +1,55 @@
 {
   "book": 35,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "this",
+        "position": 0
+      },
+      {
+        "gloss": "is the interpretation",
+        "position": 1
+      },
+      {
+        "gloss": "O king",
+        "position": 2
+      },
+      {
+        "gloss": "and the decree of",
+        "position": 3
+      },
+      {
+        "gloss": "the Most High",
+        "position": 4
+      },
+      {
+        "gloss": "it is",
+        "position": 5
+      },
+      {
+        "gloss": "that",
+        "position": 6
+      },
+      {
+        "gloss": "has come",
+        "position": 7
+      },
+      {
+        "gloss": "upon",
+        "position": 8
+      },
+      {
+        "gloss": "my lord",
+        "position": 9
+      },
+      {
+        "gloss": "the king",
+        "position": 10
+      }
+    ],
+    "translation": "[this|0] [is the interpretation|1], [O king|2], [and|3] [it is|5] [the decree of|3] [the Most High|4] [that|6] [has come|7] [upon|8] [my lord|9] [the king|10]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -14,7 +63,7 @@
         "language": "arc",
         "lemma": "דְּנָה",
         "morph": "APdxms",
-        "root": "זה",
+        "root": "דנה",
         "segments": "דְּנָה"
       },
       "position": 0,
@@ -26,7 +75,7 @@
           "existing": "pxr",
           "word": 1
         },
-        "gloss": "is interpretation the",
+        "gloss": "is the interpretation",
         "language": "arc",
         "lemma": "פְּשַׁר",
         "morph": "ANcmsd/Td",
@@ -42,7 +91,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king O",
+        "gloss": "O king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -60,7 +109,7 @@
           },
           "word": 7
         },
-        "gloss": "and is the decree of",
+        "gloss": "and the decree of",
         "language": "arc",
         "lemma": "גְּזֵרָה",
         "morph": "AC/Ncfsc",
@@ -76,11 +125,11 @@
           "existing": "3lh",
           "word": 18
         },
-        "gloss": "Most High the",
+        "gloss": "the Most High",
         "language": "arc",
         "lemma": "עִלָּא",
         "morph": "AAamsd/Td",
-        "root": "עלה",
+        "root": "עלא",
         "segments": "עִלָּאָ/ה"
       },
       "position": 4,
@@ -93,7 +142,7 @@
           "sense": "is",
           "word": 4
         },
-        "gloss": "it",
+        "gloss": "it is",
         "language": "arc",
         "lemma": "הוּא",
         "morph": "APp3fs",
@@ -109,11 +158,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 6,
@@ -126,11 +175,11 @@
           "sense": "arc-come-upon",
           "word": 1
         },
-        "gloss": "it has reached",
+        "gloss": "has come",
         "language": "arc",
         "lemma": "מְטָא",
         "morph": "AVqp3fs",
-        "root": "מצא",
+        "root": "מטא",
         "segments": "מְטָת"
       },
       "position": 7,
@@ -142,11 +191,11 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "to",
+        "gloss": "upon",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 8,
@@ -160,7 +209,7 @@
           },
           "word": 3
         },
-        "gloss": "lord my",
+        "gloss": "my lord",
         "language": "arc",
         "lemma": "מָרֵא",
         "morph": "ANcmsc/Sp1cs",
@@ -176,7 +225,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsc/Sp1cs",

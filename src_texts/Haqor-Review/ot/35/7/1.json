@@ -1,6 +1,83 @@
 {
   "book": 35,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In the year of",
+        "position": 0
+      },
+      {
+        "gloss": "first",
+        "position": 1
+      },
+      {
+        "gloss": "Belshazzar",
+        "position": 2
+      },
+      {
+        "gloss": "king of",
+        "position": 3
+      },
+      {
+        "gloss": "Babylon",
+        "position": 4
+      },
+      {
+        "gloss": "Daniel",
+        "position": 5
+      },
+      {
+        "gloss": "a dream",
+        "position": 6
+      },
+      {
+        "gloss": "saw",
+        "position": 7
+      },
+      {
+        "gloss": "and visions",
+        "position": 8
+      },
+      {
+        "gloss": "in his mind",
+        "position": 9
+      },
+      {
+        "gloss": "as he lay on",
+        "position": 10
+      },
+      {
+        "gloss": "his bed",
+        "position": 11
+      },
+      {
+        "gloss": "Then",
+        "position": 12
+      },
+      {
+        "gloss": "the dream",
+        "position": 13
+      },
+      {
+        "gloss": "he wrote down",
+        "position": 14
+      },
+      {
+        "gloss": "the substance of",
+        "position": 15
+      },
+      {
+        "gloss": "the matter",
+        "position": 16
+      },
+      {
+        "gloss": "and related",
+        "position": 17
+      }
+    ],
+    "translation": "[In the|0] [first|1] [year of|0] [Belshazzar|2] [king of|3] [Babylon|4], [Daniel|5] [saw|7] [a dream|6] [and visions|8] [in his mind|9] [as he lay on|10] [his bed|11]. [Then|12] [he wrote down|14] [the dream|13] [and related|17] [the substance of|15] [the matter|16]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -11,7 +88,7 @@
           "sense": "year-of-age-of",
           "word": 7
         },
-        "gloss": "in year",
+        "gloss": "In the year of",
         "language": "arc",
         "lemma": "שְׁנָה",
         "morph": "AR/Ncfsc",
@@ -28,11 +105,11 @@
           "sense": "aramaic-first",
           "word": 2
         },
-        "gloss": "one",
+        "gloss": "first",
         "language": "arc",
         "lemma": "חַד",
         "morph": "AAcfsa",
-        "root": "אחד",
+        "root": "חד",
         "segments": "חֲדָה"
       },
       "position": 1,
@@ -44,7 +121,7 @@
           "existing": "bbeelexa299ar",
           "word": 0
         },
-        "gloss": "of Belshazzar",
+        "gloss": "Belshazzar",
         "language": "arc",
         "lemma": "בֵּלְשַׁאצַּר",
         "morph": "AR/Np",
@@ -60,7 +137,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "the king of",
+        "gloss": "king of",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsc",
@@ -126,7 +203,7 @@
           "sense": "aramaic-see-vision",
           "word": 1
         },
-        "gloss": "he saw",
+        "gloss": "saw",
         "language": "arc",
         "lemma": "חֲזָה",
         "morph": "AVqp3ms",
@@ -143,11 +220,11 @@
           "sense": "aramaic-vision",
           "word": 5
         },
-        "gloss": "and the visions of",
+        "gloss": "and visions",
         "language": "arc",
         "lemma": "חֵזוּ",
         "morph": "AC/Ncmpc",
-        "root": "חזה",
+        "root": "חזו",
         "segments": "וְ/חֶזְוֵי"
       },
       "position": 8,
@@ -157,10 +234,9 @@
       "analysis": {
         "entry": {
           "existing": "r2x",
-          "sense": "sum-chief",
           "word": 8
         },
-        "gloss": "head his",
+        "gloss": "in his mind",
         "language": "arc",
         "lemma": "רֵאשׁ",
         "morph": "ANcmsc/Sp3ms",
@@ -176,11 +252,11 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "on",
+        "gloss": "as he lay on",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 10,
@@ -193,11 +269,11 @@
           "sense": "bed-where-the-king",
           "word": 4
         },
-        "gloss": "bed his",
+        "gloss": "his bed",
         "language": "arc",
         "lemma": "מִשְׁכַּב",
         "morph": "ANcmsc/Sp3ms",
-        "root": "שכב",
+        "root": "משכב",
         "segments": "מִשְׁכְּבֵ/הּ"
       },
       "position": 11,
@@ -209,11 +285,11 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AR/D",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "בֵּ/אדַיִן"
       },
       "position": 12,
@@ -225,7 +301,7 @@
           "existing": "7lm",
           "word": 2
         },
-        "gloss": "dream the",
+        "gloss": "the dream",
         "language": "arc",
         "lemma": "חֵלֶם",
         "morph": "ANcmsd/Td",
@@ -242,7 +318,7 @@
           "sense": "write-write-down",
           "word": 4
         },
-        "gloss": "he wrote",
+        "gloss": "he wrote down",
         "language": "arc",
         "lemma": "כְּתַב",
         "morph": "AVqp3ms",
@@ -256,10 +332,9 @@
       "analysis": {
         "entry": {
           "existing": "r2x",
-          "sense": "sum-chief",
           "word": 8
         },
-        "gloss": "the head of",
+        "gloss": "the substance of",
         "language": "arc",
         "lemma": "רֵאשׁ",
         "morph": "ANcmsc",
@@ -275,7 +350,7 @@
           "existing": "mll",
           "word": 3
         },
-        "gloss": "matters",
+        "gloss": "the matter",
         "language": "arc",
         "lemma": "מִלָּה",
         "morph": "ANcfpa",
@@ -291,7 +366,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "he said",
+        "gloss": "and related",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AVqp3ms",

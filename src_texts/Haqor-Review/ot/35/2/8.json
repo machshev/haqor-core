@@ -1,6 +1,87 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "answered",
+        "position": 0
+      },
+      {
+        "gloss": "The king",
+        "position": 1
+      },
+      {
+        "gloss": "and said",
+        "position": 2
+      },
+      {
+        "gloss": "for",
+        "position": 3
+      },
+      {
+        "gloss": "certain",
+        "position": 4
+      },
+      {
+        "gloss": "know",
+        "position": 5
+      },
+      {
+        "gloss": "I",
+        "position": 6
+      },
+      {
+        "gloss": "that",
+        "position": 7
+      },
+      {
+        "gloss": "time",
+        "position": 8
+      },
+      {
+        "gloss": "you",
+        "position": 9
+      },
+      {
+        "gloss": "are buying",
+        "position": 10
+      },
+      {
+        "gloss": "very",
+        "position": 11
+      },
+      {
+        "gloss": "for the reason",
+        "position": 12
+      },
+      {
+        "gloss": "that",
+        "position": 13
+      },
+      {
+        "gloss": "you see",
+        "position": 14
+      },
+      {
+        "gloss": "that",
+        "position": 15
+      },
+      {
+        "gloss": "is firm",
+        "position": 16
+      },
+      {
+        "gloss": "from me",
+        "position": 17
+      },
+      {
+        "gloss": "the command",
+        "position": 18
+      }
+    ],
+    "translation": "[The king|1] [answered|0] [and said|2], “[I|6] [know|5] [for|3] [certain|4] [that|7] [you|9] [are buying|10] [time|8], [for the|12] [very|11] [reason|12] [that|13] [you see|14] [that|15] [the command|18] [from me|17] [is firm|16]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "3nh",
           "word": 8
         },
-        "gloss": "was replying",
+        "gloss": "answered",
         "language": "arc",
         "lemma": "עֲנָה",
         "morph": "AVqrmsa",
@@ -26,7 +107,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "The king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -42,7 +123,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "and was saying",
+        "gloss": "and said",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AC/Vqrmsa",
@@ -56,10 +137,9 @@
       "analysis": {
         "entry": {
           "existing": "mn",
-          "sense": "adverbs-truly-certainly",
           "word": 1
         },
-        "gloss": "according to",
+        "gloss": "for",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AR",
@@ -79,7 +159,7 @@
         "language": "arc",
         "lemma": "יַצִּיב",
         "morph": "AAamsa",
-        "root": "יצב",
+        "root": "יציב",
         "segments": "יַצִּיב"
       },
       "position": 4,
@@ -92,7 +172,7 @@
           "sense": "know-learn",
           "word": 9
         },
-        "gloss": "am knowing",
+        "gloss": "know",
         "language": "arc",
         "lemma": "יְדַע",
         "morph": "AVqrmsa",
@@ -113,7 +193,7 @@
         "language": "arc",
         "lemma": "אֲנָה",
         "morph": "APp1cs",
-        "root": "אני",
+        "root": "אנה",
         "segments": "אֲנָה"
       },
       "position": 6,
@@ -123,14 +203,13 @@
       "analysis": {
         "entry": {
           "existing": "zh",
-          "sense": "that-what-is-known",
           "word": 10
         },
         "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 7,
@@ -164,7 +243,7 @@
         "language": "arc",
         "lemma": "אַנְתּוּן",
         "morph": "APp2mp",
-        "root": "אנת",
+        "root": "אנתונ",
         "segments": "אַנְתּוּן"
       },
       "position": 9,
@@ -178,7 +257,7 @@
           },
           "word": 0
         },
-        "gloss": "are gaining",
+        "gloss": "are buying",
         "language": "arc",
         "lemma": "זְבַן",
         "morph": "AVqrmpa",
@@ -194,11 +273,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "as to",
+        "gloss": "very",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AC/C",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּ/ל"
       },
       "position": 11,
@@ -210,7 +289,7 @@
           "existing": "qbl",
           "word": 2
         },
-        "gloss": "because",
+        "gloss": "for the reason",
         "language": "arc",
         "lemma": "קֳבֵל",
         "morph": "AC",
@@ -224,14 +303,13 @@
       "analysis": {
         "entry": {
           "existing": "zh",
-          "sense": "that-what-is-known",
           "word": 10
         },
         "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 13,
@@ -244,7 +322,7 @@
           "sense": "aramaic-see",
           "word": 1
         },
-        "gloss": "you have seen",
+        "gloss": "you see",
         "language": "arc",
         "lemma": "חֲזָה",
         "morph": "AVqp2mp",
@@ -258,14 +336,13 @@
       "analysis": {
         "entry": {
           "existing": "zh",
-          "sense": "that-what-is-known",
           "word": 10
         },
         "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 15,
@@ -279,7 +356,7 @@
           },
           "word": 0
         },
-        "gloss": "is assured",
+        "gloss": "is firm",
         "language": "arc",
         "lemma": "אַזְדָּא",
         "morph": "AAafsa",
@@ -294,7 +371,6 @@
       "analysis": {
         "entry": {
           "existing": "mn",
-          "sense": "adverbs-truly-certainly",
           "word": 1
         },
         "gloss": "from me",
@@ -313,7 +389,7 @@
           "existing": "mll",
           "word": 3
         },
-        "gloss": "word the",
+        "gloss": "the command",
         "language": "arc",
         "lemma": "מִלָּה",
         "morph": "ANcfsd/Td",

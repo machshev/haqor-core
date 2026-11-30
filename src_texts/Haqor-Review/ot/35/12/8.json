@@ -1,6 +1,47 @@
 {
   "book": 35,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "I",
+        "position": 0
+      },
+      {
+        "gloss": "heard",
+        "position": 1
+      },
+      {
+        "gloss": "but not",
+        "position": 2
+      },
+      {
+        "gloss": "I did understand",
+        "position": 3
+      },
+      {
+        "gloss": "So I asked",
+        "position": 4
+      },
+      {
+        "gloss": "My lord",
+        "position": 5
+      },
+      {
+        "gloss": "what",
+        "position": 6
+      },
+      {
+        "gloss": "will be the outcome of",
+        "position": 7
+      },
+      {
+        "gloss": "these things",
+        "position": 8
+      }
+    ],
+    "translation": "[I|0] [heard|1], [but|2] [I did|3] [not|2] [understand|3]. [So I asked|4], “[My lord|5], [what|6] [will be the outcome of|7] [these things|8]?”"
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +51,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "and I",
+        "gloss": "I",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HC/Pp1cs",
@@ -26,7 +67,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "I heard",
+        "gloss": "heard",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HVqp1cs",
@@ -42,7 +83,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "but not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -59,7 +100,7 @@
           "sense": "bin-understand",
           "word": 1
         },
-        "gloss": "I understood",
+        "gloss": "I did understand",
         "language": "he",
         "lemma": "בִּין",
         "morph": "HVqi1cs",
@@ -75,7 +116,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and I said !",
+        "gloss": "So I asked",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw1cs/Sh",
@@ -91,7 +132,7 @@
           "existing": "2dn",
           "word": 0
         },
-        "gloss": "O lord my",
+        "gloss": "My lord",
         "language": "he",
         "lemma": "אָדוֹן",
         "morph": "HNcmsc/Sp1cs",
@@ -107,7 +148,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "what?",
+        "gloss": "what",
         "language": "he",
         "lemma": "מָה",
         "morph": "HTi",
@@ -123,7 +164,7 @@
           "existing": "27r",
           "word": 2
         },
-        "gloss": "will be the latter part of",
+        "gloss": "will be the outcome of",
         "language": "he",
         "lemma": "אַחֲרִית",
         "morph": "HNcfsa",

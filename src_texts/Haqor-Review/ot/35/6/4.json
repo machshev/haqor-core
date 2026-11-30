@@ -1,6 +1,91 @@
 {
   "book": 35,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "Daniel",
+        "position": 1
+      },
+      {
+        "gloss": "this",
+        "position": 2
+      },
+      {
+        "gloss": "was",
+        "position": 3
+      },
+      {
+        "gloss": "distinguishing himself",
+        "position": 4
+      },
+      {
+        "gloss": "above",
+        "position": 5
+      },
+      {
+        "gloss": "the administrators",
+        "position": 6
+      },
+      {
+        "gloss": "and satraps",
+        "position": 7
+      },
+      {
+        "gloss": "precisely",
+        "position": 8
+      },
+      {
+        "gloss": "because",
+        "position": 9
+      },
+      {
+        "gloss": "an",
+        "position": 10
+      },
+      {
+        "gloss": "spirit",
+        "position": 11
+      },
+      {
+        "gloss": "exceptional",
+        "position": 12
+      },
+      {
+        "gloss": "was in him",
+        "position": 13
+      },
+      {
+        "gloss": "The king",
+        "position": 14
+      },
+      {
+        "gloss": "planned",
+        "position": 15
+      },
+      {
+        "gloss": "to appoint him",
+        "position": 16
+      },
+      {
+        "gloss": "over",
+        "position": 17
+      },
+      {
+        "gloss": "the whole",
+        "position": 18
+      },
+      {
+        "gloss": "kingdom",
+        "position": 19
+      }
+    ],
+    "translation": "[Then|0] [this|2] [Daniel|1] [was|3] [distinguishing himself|4] [above|5] [the administrators|6] [and satraps|7] [precisely|8] [because|9] [an|10] [exceptional|12] [spirit|11] [was in him|13]. [The king|14] [planned|15] [to appoint him|16] [over|17] [the whole|18] [kingdom|19]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,11 +95,11 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AD",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "אֱדַיִן"
       },
       "position": 0,
@@ -46,7 +131,7 @@
         "language": "arc",
         "lemma": "דְּנָה",
         "morph": "APdxms",
-        "root": "זה",
+        "root": "דנה",
         "segments": "דְּנָה"
       },
       "position": 2,
@@ -58,11 +143,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "he was",
+        "gloss": "was",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqp3ms",
-        "root": "היה",
+        "root": "הוא",
         "segments": "הֲוָא"
       },
       "position": 3,
@@ -91,11 +176,11 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "over",
+        "gloss": "above",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 5,
@@ -109,7 +194,7 @@
           },
           "word": 0
         },
-        "gloss": "overseers the",
+        "gloss": "the administrators",
         "language": "arc",
         "lemma": "סָרֵךְ",
         "morph": "ANcmpd/Td",
@@ -128,7 +213,7 @@
           },
           "word": 1
         },
-        "gloss": "and satraps the",
+        "gloss": "and satraps",
         "language": "arc",
         "lemma": "אֲחַשְׁדַּרְפְּנִין",
         "morph": "AC/Ncmsd/Td",
@@ -144,11 +229,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "as to",
+        "gloss": "precisely",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AC/C",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּ/ל"
       },
       "position": 8,
@@ -176,11 +261,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "an",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 10,
@@ -193,7 +278,7 @@
           "sense": "spirit-mind",
           "word": 2
         },
-        "gloss": "a spirit",
+        "gloss": "spirit",
         "language": "arc",
         "lemma": "רוּחַ",
         "morph": "ANcfsa",
@@ -210,11 +295,11 @@
           "sense": "excellent",
           "word": 9
         },
-        "gloss": "extraordinary",
+        "gloss": "exceptional",
         "language": "arc",
         "lemma": "יַתִּיר",
         "morph": "AAafsa",
-        "root": "יתר",
+        "root": "יתיר",
         "segments": "יַתִּירָא"
       },
       "position": 12,
@@ -242,7 +327,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "and king the",
+        "gloss": "The king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "AC/Ncmsd/Td",
@@ -260,7 +345,7 @@
           },
           "word": 6
         },
-        "gloss": "was planning",
+        "gloss": "planned",
         "language": "arc",
         "lemma": "עֲשִׁת",
         "morph": "AVQsmsa",
@@ -297,7 +382,7 @@
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 17,
@@ -309,11 +394,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "all",
+        "gloss": "the whole",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "ANcmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּל"
       },
       "position": 18,
@@ -325,7 +410,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "kingdom the",
+        "gloss": "kingdom",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "ANcfsd/Td",

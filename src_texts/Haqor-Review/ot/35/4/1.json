@@ -1,6 +1,39 @@
 {
   "book": 35,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "I",
+        "position": 0
+      },
+      {
+        "gloss": "Nebuchadnezzar",
+        "position": 1
+      },
+      {
+        "gloss": "at ease",
+        "position": 2
+      },
+      {
+        "gloss": "was",
+        "position": 3
+      },
+      {
+        "gloss": "in my house",
+        "position": 4
+      },
+      {
+        "gloss": "and flourishing",
+        "position": 5
+      },
+      {
+        "gloss": "in my palace",
+        "position": 6
+      }
+    ],
+    "translation": "[I|0], [Nebuchadnezzar|1], [was|3] [at ease|2] [in my house|4] [and flourishing|5] [in my palace|6]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -15,7 +48,7 @@
         "language": "arc",
         "lemma": "אֲנָה",
         "morph": "APp1cs",
-        "root": "אני",
+        "root": "אנה",
         "segments": "אֲנָה"
       },
       "position": 0,
@@ -62,11 +95,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "I was",
+        "gloss": "was",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqp1cs",
-        "root": "היה",
+        "root": "הוא",
         "segments": "הֲוֵית"
       },
       "position": 3,
@@ -79,7 +112,7 @@
           "sense": "house-dwelling-king-s",
           "word": 2
         },
-        "gloss": "in house my",
+        "gloss": "in my house",
         "language": "arc",
         "lemma": "בַּיִת",
         "morph": "AR/Ncmsc/Sp1cs",
@@ -113,7 +146,7 @@
           "existing": "hykl",
           "word": 1
         },
-        "gloss": "in palace my",
+        "gloss": "in my palace",
         "language": "arc",
         "lemma": "הֵיכַל",
         "morph": "AR/Ncmsc/Sp1cs",

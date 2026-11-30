@@ -1,6 +1,59 @@
 {
   "book": 35,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "looking",
+        "position": 0
+      },
+      {
+        "gloss": "I was",
+        "position": 1
+      },
+      {
+        "gloss": "in the visions",
+        "position": 2
+      },
+      {
+        "gloss": "in my head",
+        "position": 3
+      },
+      {
+        "gloss": "on",
+        "position": 4
+      },
+      {
+        "gloss": "my bed",
+        "position": 5
+      },
+      {
+        "gloss": "and there was",
+        "position": 6
+      },
+      {
+        "gloss": "a watcher",
+        "position": 7
+      },
+      {
+        "gloss": "a holy one",
+        "position": 8
+      },
+      {
+        "gloss": "from",
+        "position": 9
+      },
+      {
+        "gloss": "heaven",
+        "position": 10
+      },
+      {
+        "gloss": "coming down",
+        "position": 11
+      }
+    ],
+    "translation": "[I was|1] [looking|0] [in the visions|2] [in my head|3], [on|4] [my bed|5], [and there was|6] [a watcher|7], [a holy one|8], [coming down|11] [from|9] [heaven|10]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "7zh",
           "word": 1
         },
-        "gloss": "seeing",
+        "gloss": "looking",
         "language": "arc",
         "lemma": "חֲזָה",
         "morph": "AVqrmsa",
@@ -30,7 +83,7 @@
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqp1cs",
-        "root": "היה",
+        "root": "הוא",
         "segments": "הֲוֵית"
       },
       "position": 1,
@@ -43,11 +96,11 @@
           "sense": "aramaic-vision",
           "word": 5
         },
-        "gloss": "in the visions of",
+        "gloss": "in the visions",
         "language": "arc",
         "lemma": "חֵזוּ",
         "morph": "AR/Ncmpc",
-        "root": "חזה",
+        "root": "חזו",
         "segments": "בְּ/חֶזְוֵי"
       },
       "position": 2,
@@ -59,7 +112,7 @@
           "existing": "r2x",
           "word": 8
         },
-        "gloss": "head my",
+        "gloss": "in my head",
         "language": "arc",
         "lemma": "רֵאשׁ",
         "morph": "ANcmsc/Sp1cs",
@@ -79,7 +132,7 @@
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 4,
@@ -92,11 +145,11 @@
           "sense": "bed-where-the-king",
           "word": 4
         },
-        "gloss": "bed my",
+        "gloss": "my bed",
         "language": "arc",
         "lemma": "מִשְׁכַּב",
         "morph": "ANcmsc/Sp1cs",
-        "root": "שכב",
+        "root": "משכב",
         "segments": "מִשְׁכְּבִ/י"
       },
       "position": 5,
@@ -110,7 +163,7 @@
           },
           "word": 0
         },
-        "gloss": "and lo!",
+        "gloss": "and there was",
         "language": "arc",
         "lemma": "אֲלוּ",
         "morph": "AC/Tm",
@@ -132,7 +185,7 @@
         "language": "arc",
         "lemma": "עִיר",
         "morph": "ANcmsa",
-        "root": "עור",
+        "root": "עיר",
         "segments": "עִיר"
       },
       "position": 7,
@@ -145,11 +198,11 @@
           "sense": "holy-one-of-heaven",
           "word": 5
         },
-        "gloss": "and a holy one",
+        "gloss": "a holy one",
         "language": "arc",
         "lemma": "קַדִּישׁ",
         "morph": "AC/Aamsa",
-        "root": "קדש",
+        "root": "קדיש",
         "segments": "וְ/קַדִּישׁ"
       },
       "position": 8,
@@ -178,11 +231,11 @@
           "sense": "arc-dwelling",
           "word": 1
         },
-        "gloss": "heavens the",
+        "gloss": "heaven",
         "language": "arc",
         "lemma": "שְׁמַיִן",
         "morph": "ANcmpd/Td",
-        "root": "שמה",
+        "root": "שמינ",
         "segments": "שְׁמַיָּ/א"
       },
       "position": 10,
@@ -195,7 +248,7 @@
           "sense": "come-down-2",
           "word": 3
         },
-        "gloss": "was coming down",
+        "gloss": "coming down",
         "language": "arc",
         "lemma": "נְחֵת",
         "morph": "AVqrmsa",

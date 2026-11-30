@@ -1,6 +1,67 @@
 {
   "book": 35,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "came in",
+        "position": 1
+      },
+      {
+        "gloss": "the magician-priests",
+        "position": 2
+      },
+      {
+        "gloss": "enchanters",
+        "position": 3
+      },
+      {
+        "gloss": "Chaldeans",
+        "position": 4
+      },
+      {
+        "gloss": "and diviners",
+        "position": 5
+      },
+      {
+        "gloss": "the dream",
+        "position": 6
+      },
+      {
+        "gloss": "recounted",
+        "position": 7
+      },
+      {
+        "gloss": "I",
+        "position": 8
+      },
+      {
+        "gloss": "before them",
+        "position": 9
+      },
+      {
+        "gloss": "but its interpretation",
+        "position": 10
+      },
+      {
+        "gloss": "not",
+        "position": 11
+      },
+      {
+        "gloss": "they did make known",
+        "position": 12
+      },
+      {
+        "gloss": "to me",
+        "position": 13
+      }
+    ],
+    "translation": "[Then|0] [the magician-priests|2], [enchanters|3], [Chaldeans|4], [and diviners|5] [came in|1]. [I|8] [recounted|7] [the dream|6] [before them|9], [but|10] [they did|12] [not|11] [make known|12] [its interpretation|10] [to me|13]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,11 +71,11 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AR/D",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "בֵּ/אדַיִן"
       },
       "position": 0,
@@ -26,7 +87,7 @@
           "existing": "3ll",
           "word": 9
         },
-        "gloss": "were going in",
+        "gloss": "came in",
         "language": "arc",
         "lemma": "עֲלַל",
         "morph": "AVqrmpa",
@@ -44,7 +105,7 @@
           },
           "word": 3
         },
-        "gloss": "magicians the",
+        "gloss": "the magician-priests",
         "language": "arc",
         "lemma": "חַרְטֹם",
         "morph": "ANcmpd/Td",
@@ -62,7 +123,7 @@
           },
           "word": 2
         },
-        "gloss": "conjurers the",
+        "gloss": "enchanters",
         "language": "arc",
         "lemma": "אָשַׁף",
         "morph": "ANcmpd/Td",
@@ -78,7 +139,7 @@
           "existing": "kkaceddiy",
           "word": 0
         },
-        "gloss": "Chaldeans the",
+        "gloss": "Chaldeans",
         "language": "arc",
         "lemma": "כַּשְׂדִּי",
         "morph": "ANgmsc/Sp1cs",
@@ -97,7 +158,7 @@
           },
           "word": 6
         },
-        "gloss": "and astrologers the",
+        "gloss": "and diviners",
         "language": "arc",
         "lemma": "גְּזַר",
         "morph": "AC/Vqrmpd/Td",
@@ -113,7 +174,7 @@
           "existing": "7lm",
           "word": 2
         },
-        "gloss": "and dream the",
+        "gloss": "the dream",
         "language": "arc",
         "lemma": "חֵלֶם",
         "morph": "AC/Ncmsd/Td",
@@ -129,7 +190,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "was saying",
+        "gloss": "recounted",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AVqrmsa",
@@ -149,7 +210,7 @@
         "language": "arc",
         "lemma": "אֲנָה",
         "morph": "APp1cs",
-        "root": "אני",
+        "root": "אנה",
         "segments": "אֲנָה"
       },
       "position": 8,
@@ -177,7 +238,7 @@
           "existing": "pxr",
           "word": 1
         },
-        "gloss": "and interpretation its",
+        "gloss": "but its interpretation",
         "language": "arc",
         "lemma": "פְּשַׁר",
         "morph": "AC/Ncmsc/Sp3ms",
@@ -209,7 +270,7 @@
           "existing": "yd3",
           "word": 9
         },
-        "gloss": "they were making known",
+        "gloss": "they did make known",
         "language": "arc",
         "lemma": "יְדַע",
         "morph": "AVhrmpa",

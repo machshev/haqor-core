@@ -1,6 +1,59 @@
 {
   "book": 35,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "his mind",
+        "position": 0
+      },
+      {
+        "gloss": "from that of",
+        "position": 1
+      },
+      {
+        "gloss": "a human",
+        "position": 2
+      },
+      {
+        "gloss": "Let be changed",
+        "position": 3
+      },
+      {
+        "gloss": "and let the mind of",
+        "position": 4
+      },
+      {
+        "gloss": "a beast",
+        "position": 5
+      },
+      {
+        "gloss": "be given",
+        "position": 6
+      },
+      {
+        "gloss": "to him",
+        "position": 7
+      },
+      {
+        "gloss": "Let seven",
+        "position": 8
+      },
+      {
+        "gloss": "times",
+        "position": 9
+      },
+      {
+        "gloss": "pass",
+        "position": 10
+      },
+      {
+        "gloss": "over him",
+        "position": 11
+      }
+    ],
+    "translation": "[Let|3] [his mind|0] [be changed|3] [from that of|1] [a human|2], [and let the mind of|4] [a beast|5] [be given|6] [to him|7]. [Let seven|8] [times|9] [pass|10] [over him|11]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -8,10 +61,9 @@
       "analysis": {
         "entry": {
           "existing": "lbb",
-          "sense": "arc-heart-nature",
           "word": 2
         },
-        "gloss": "heart its",
+        "gloss": "his mind",
         "language": "arc",
         "lemma": "לְבַב",
         "morph": "ANcmsc/Sp3ms",
@@ -27,7 +79,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "away from",
+        "gloss": "from that of",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AR",
@@ -44,7 +96,7 @@
           "sense": "arc-mankind",
           "word": 3
         },
-        "gloss": "human the",
+        "gloss": "a human",
         "language": "arc",
         "lemma": "אֱנָשׁ",
         "morph": "ANcmsd/Td",
@@ -61,11 +113,11 @@
           "sense": "change-alter-set-aside",
           "word": 8
         },
-        "gloss": "let it be changed",
+        "gloss": "Let be changed",
         "language": "arc",
         "lemma": "שְׁנָא",
         "morph": "AVpi3mp",
-        "root": "שנה",
+        "root": "שנא",
         "segments": "יְשַׁנּוֹן"
       },
       "position": 3,
@@ -75,10 +127,9 @@
       "analysis": {
         "entry": {
           "existing": "lbb",
-          "sense": "arc-heart-nature",
           "word": 2
         },
-        "gloss": "and the heart of",
+        "gloss": "and let the mind of",
         "language": "arc",
         "lemma": "לְבַב",
         "morph": "AC/Ncmsc",
@@ -95,11 +146,11 @@
           "sense": "arc-beast",
           "word": 11
         },
-        "gloss": "an animal",
+        "gloss": "a beast",
         "language": "arc",
         "lemma": "חֵיוָא",
         "morph": "ANcfsa",
-        "root": "חיה",
+        "root": "חיוא",
         "segments": "חֵיוָה"
       },
       "position": 5,
@@ -111,7 +162,7 @@
           "existing": "yhb",
           "word": 1
         },
-        "gloss": "let it be given",
+        "gloss": "be given",
         "language": "arc",
         "lemma": "יְהַב",
         "morph": "AVui3ms",
@@ -127,7 +178,7 @@
           "existing": "l",
           "word": 2
         },
-        "gloss": "to it",
+        "gloss": "to him",
         "language": "arc",
         "lemma": "לְ",
         "morph": "AR/Sp3ms",
@@ -144,7 +195,7 @@
           "sense": "seven",
           "word": 7
         },
-        "gloss": "and seven",
+        "gloss": "Let seven",
         "language": "arc",
         "lemma": "שְׁבַע",
         "morph": "AC/Acbsa",
@@ -178,7 +229,7 @@
           },
           "word": 6
         },
-        "gloss": "let them pass",
+        "gloss": "pass",
         "language": "arc",
         "lemma": "חֲלַף",
         "morph": "AVqi3mp",
@@ -194,11 +245,11 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "over it",
+        "gloss": "over him",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR/Sp3ms",
-        "root": "עלה",
+        "root": "על",
         "segments": "עֲלוֹ/הִי"
       },
       "position": 11,

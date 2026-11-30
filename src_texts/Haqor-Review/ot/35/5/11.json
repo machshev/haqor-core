@@ -1,6 +1,123 @@
 {
   "book": 35,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "There is",
+        "position": 0
+      },
+      {
+        "gloss": "a man",
+        "position": 1
+      },
+      {
+        "gloss": "in your kingdom",
+        "position": 2
+      },
+      {
+        "gloss": "who",
+        "position": 3
+      },
+      {
+        "gloss": "the spirit of",
+        "position": 4
+      },
+      {
+        "gloss": "gods",
+        "position": 5
+      },
+      {
+        "gloss": "the holy",
+        "position": 6
+      },
+      {
+        "gloss": "has within him",
+        "position": 7
+      },
+      {
+        "gloss": "In the days of",
+        "position": 8
+      },
+      {
+        "gloss": "your father",
+        "position": 9
+      },
+      {
+        "gloss": "insight",
+        "position": 10
+      },
+      {
+        "gloss": "understanding",
+        "position": 11
+      },
+      {
+        "gloss": "and wisdom",
+        "position": 12
+      },
+      {
+        "gloss": "like the wisdom of",
+        "position": 13
+      },
+      {
+        "gloss": "the gods",
+        "position": 14
+      },
+      {
+        "gloss": "were found",
+        "position": 15
+      },
+      {
+        "gloss": "in him",
+        "position": 16
+      },
+      {
+        "gloss": "King",
+        "position": 17
+      },
+      {
+        "gloss": "Nebuchadnezzar",
+        "position": 18
+      },
+      {
+        "gloss": "your father",
+        "position": 19
+      },
+      {
+        "gloss": "chief of",
+        "position": 20
+      },
+      {
+        "gloss": "the magicians",
+        "position": 21
+      },
+      {
+        "gloss": "enchanters",
+        "position": 22
+      },
+      {
+        "gloss": "Chaldeans",
+        "position": 23
+      },
+      {
+        "gloss": "and diviners",
+        "position": 24
+      },
+      {
+        "gloss": "appointed him did this",
+        "position": 25
+      },
+      {
+        "gloss": "Your father",
+        "position": 26
+      },
+      {
+        "gloss": "the king",
+        "position": 27
+      }
+    ],
+    "translation": "[There is|0] [a man|1] [in your kingdom|2] [who|3] [has within him|7] [the spirit of|4] [the holy|6] [gods|5]. [In the days of|8] [your father|9], [insight|10], [understanding|11] [and wisdom|12] [like the wisdom of|13] [the gods|14] [were found|15] [in him|16]. [King|17] [Nebuchadnezzar|18], [your father|19], [appointed him|25] [chief of|20] [the magicians|21], [enchanters|22], [Chaldeans|23] [and diviners|24]. [Your father|26] [the king|27] [did this|25]"
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,11 +127,11 @@
           "existing": "yx",
           "word": 1
         },
-        "gloss": "there",
+        "gloss": "There is",
         "language": "arc",
         "lemma": "אִיתַי",
         "morph": "ATa",
-        "root": "יש",
+        "root": "איתי",
         "segments": "אִיתַי"
       },
       "position": 0,
@@ -27,7 +144,7 @@
           "sense": "man-men",
           "word": 7
         },
-        "gloss": "is a man",
+        "gloss": "a man",
         "language": "arc",
         "lemma": "גְּבַר",
         "morph": "ANcmsa",
@@ -43,7 +160,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "in kingdom your",
+        "gloss": "in your kingdom",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "AR/Ncfsc/Sp2ms",
@@ -63,7 +180,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 3,
@@ -76,7 +193,7 @@
           "sense": "spirit-of-god-gods",
           "word": 2
         },
-        "gloss": "a spirit of",
+        "gloss": "the spirit of",
         "language": "arc",
         "lemma": "רוּחַ",
         "morph": "ANcfsc",
@@ -90,7 +207,6 @@
       "analysis": {
         "entry": {
           "existing": "2lh",
-          "sense": "god-god-gods",
           "word": 12
         },
         "gloss": "gods",
@@ -110,11 +226,11 @@
           "sense": "holy-gods-in-the",
           "word": 5
         },
-        "gloss": "holy",
+        "gloss": "the holy",
         "language": "arc",
         "lemma": "קַדִּישׁ",
         "morph": "AAampa",
-        "root": "קדש",
+        "root": "קדיש",
         "segments": "קַדִּישִׁין"
       },
       "position": 6,
@@ -126,7 +242,7 @@
           "existing": "b",
           "word": 2
         },
-        "gloss": "is in him",
+        "gloss": "has within him",
         "language": "arc",
         "lemma": "בְּ",
         "morph": "AR/Sp3ms",
@@ -142,7 +258,7 @@
           "existing": "ywm",
           "word": 2
         },
-        "gloss": "and in the days of",
+        "gloss": "In the days of",
         "language": "arc",
         "lemma": "יוֹם",
         "morph": "AC/R/Ncmpc",
@@ -156,14 +272,13 @@
       "analysis": {
         "entry": {
           "existing": "2bh",
-          "sense": "father-forefathers",
           "word": 3
         },
-        "gloss": "father your",
+        "gloss": "your father",
         "language": "arc",
         "lemma": "אַב",
         "morph": "ANcmsc/Sp2ms",
-        "root": "אבה",
+        "root": "אב",
         "segments": "אֲב/וּךְ"
       },
       "position": 9,
@@ -176,11 +291,11 @@
           "sense": "illumination-insight",
           "word": 7
         },
-        "gloss": "illumination",
+        "gloss": "insight",
         "language": "arc",
         "lemma": "נַהִירוּ",
         "morph": "ANcfsa",
-        "root": "נהר",
+        "root": "נהירו",
         "segments": "נַהִירוּ"
       },
       "position": 10,
@@ -193,7 +308,7 @@
           "sense": "understanding",
           "word": 3
         },
-        "gloss": "and insight",
+        "gloss": "understanding",
         "language": "arc",
         "lemma": "שָׂכְלְתָנוּ",
         "morph": "AC/Ncfsa",
@@ -207,14 +322,13 @@
       "analysis": {
         "entry": {
           "existing": "7km",
-          "sense": "wisdom",
           "word": 4
         },
         "gloss": "and wisdom",
         "language": "arc",
         "lemma": "חׇכְמָה",
         "morph": "AC/Ncfsa",
-        "root": "חכמ",
+        "root": "חכמה",
         "segments": "וְ/חָכְמָה"
       },
       "position": 12,
@@ -224,14 +338,13 @@
       "analysis": {
         "entry": {
           "existing": "7km",
-          "sense": "wisdom",
           "word": 4
         },
         "gloss": "like the wisdom of",
         "language": "arc",
         "lemma": "חׇכְמָה",
         "morph": "AR/Ncfsc",
-        "root": "חכמ",
+        "root": "חכמה",
         "segments": "כְּ/חָכְמַת"
       },
       "position": 13,
@@ -241,10 +354,9 @@
       "analysis": {
         "entry": {
           "existing": "2lh",
-          "sense": "god-god-gods",
           "word": 12
         },
-        "gloss": "gods",
+        "gloss": "the gods",
         "language": "arc",
         "lemma": "אֱלָהּ",
         "morph": "ANcmpa",
@@ -260,7 +372,7 @@
           "existing": "xk7",
           "word": 2
         },
-        "gloss": "it was found",
+        "gloss": "were found",
         "language": "arc",
         "lemma": "שְׁכַח",
         "morph": "AVup3fs",
@@ -292,7 +404,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "and king the",
+        "gloss": "King",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "AC/Ncmsd/Td",
@@ -323,14 +435,13 @@
       "analysis": {
         "entry": {
           "existing": "2bh",
-          "sense": "father-forefathers",
           "word": 3
         },
-        "gloss": "father your",
+        "gloss": "your father",
         "language": "arc",
         "lemma": "אַב",
         "morph": "ANcmsc/Sp2ms",
-        "root": "אבה",
+        "root": "אב",
         "segments": "אֲב/וּךְ"
       },
       "position": 19,
@@ -379,7 +490,7 @@
           },
           "word": 2
         },
-        "gloss": "conjurers",
+        "gloss": "enchanters",
         "language": "arc",
         "lemma": "אָשַׁף",
         "morph": "ANcmpa",
@@ -414,7 +525,7 @@
           },
           "word": 6
         },
-        "gloss": "astrologers",
+        "gloss": "and diviners",
         "language": "arc",
         "lemma": "גְּזַר",
         "morph": "AVqrmpa",
@@ -430,7 +541,7 @@
           "existing": "qwm",
           "word": 10
         },
-        "gloss": "he appointed him",
+        "gloss": "appointed him did this",
         "language": "arc",
         "lemma": "קוּם",
         "morph": "AVhp3ms/Sp3ms",
@@ -444,14 +555,13 @@
       "analysis": {
         "entry": {
           "existing": "2bh",
-          "sense": "father-forefathers",
           "word": 3
         },
-        "gloss": "father your",
+        "gloss": "Your father",
         "language": "arc",
         "lemma": "אַב",
         "morph": "ANcmsc/Sp2ms",
-        "root": "אבה",
+        "root": "אב",
         "segments": "אֲב/וּךְ"
       },
       "position": 26,
@@ -463,7 +573,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",

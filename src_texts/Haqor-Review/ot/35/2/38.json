@@ -1,6 +1,83 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In every place",
+        "position": 0
+      },
+      {
+        "gloss": "where",
+        "position": 1
+      },
+      {
+        "gloss": "live",
+        "position": 2
+      },
+      {
+        "gloss": "the children of",
+        "position": 3
+      },
+      {
+        "gloss": "humankind",
+        "position": 4
+      },
+      {
+        "gloss": "the beasts of",
+        "position": 5
+      },
+      {
+        "gloss": "the field",
+        "position": 6
+      },
+      {
+        "gloss": "and the birds of",
+        "position": 7
+      },
+      {
+        "gloss": "the heavens",
+        "position": 8
+      },
+      {
+        "gloss": "he has given",
+        "position": 9
+      },
+      {
+        "gloss": "into your hand",
+        "position": 10
+      },
+      {
+        "gloss": "and made you ruler",
+        "position": 11
+      },
+      {
+        "gloss": "over them all",
+        "position": 12
+      },
+      {
+        "gloss": "You",
+        "position": 13
+      },
+      {
+        "gloss": "are",
+        "position": 14
+      },
+      {
+        "gloss": "the head",
+        "position": 15
+      },
+      {
+        "gloss": "of",
+        "position": 16
+      },
+      {
+        "gloss": "gold",
+        "position": 17
+      }
+    ],
+    "translation": "[In every place|0] [where|1] [the children of|3] [humankind|4] [live|2], [he has given|9] [the beasts of|5] [the field|6] [and the birds of|7] [the heavens|8] [into your hand|10] [and made you ruler|11] [over them all|12]. [You|13] [are|14] [the head|15] [of|16] [gold|17]."
+  },
   "source": "ot",
   "verse": 38,
   "words": [
@@ -8,14 +85,13 @@
       "analysis": {
         "entry": {
           "existing": "kll",
-          "sense": "all-every",
           "word": 8
         },
-        "gloss": "and over all",
+        "gloss": "In every place",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AC/R/Ncmsa",
-        "root": "כלל",
+        "root": "כל",
         "segments": "וּ/בְ/כָל"
       },
       "position": 0,
@@ -27,11 +103,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "where",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 1,
@@ -44,7 +120,7 @@
           "sense": "dwell-live-in-a",
           "word": 4
         },
-        "gloss": "are dwelling",
+        "gloss": "live",
         "language": "arc",
         "lemma": "דּוּר",
         "morph": "AVqrmpa",
@@ -61,11 +137,11 @@
           "sense": "bar-kind",
           "word": 3
         },
-        "gloss": "the sons of",
+        "gloss": "the children of",
         "language": "arc",
         "lemma": "בַּר",
         "morph": "ANcmpc",
-        "root": "בנה",
+        "root": "בר",
         "segments": "בְּנֵי"
       },
       "position": 3,
@@ -95,11 +171,11 @@
           "sense": "arc-beast",
           "word": 11
         },
-        "gloss": "the animals of",
+        "gloss": "the beasts of",
         "language": "arc",
         "lemma": "חֵיוָא",
         "morph": "ANcfsc",
-        "root": "חיה",
+        "root": "חיוא",
         "segments": "חֵיוַת"
       },
       "position": 5,
@@ -108,15 +184,16 @@
     {
       "analysis": {
         "entry": {
-          "existing": "bnh",
-          "sense": "bar-kind",
-          "word": 3
+          "draft": {
+            "article_id": "brr"
+          },
+          "word": 8
         },
-        "gloss": "field the",
+        "gloss": "the field",
         "language": "arc",
         "lemma": "בַּר",
         "morph": "ANcmsd/Td",
-        "root": "בנה",
+        "root": "ברר",
         "segments": "בָּרָ/א"
       },
       "position": 6,
@@ -145,11 +222,11 @@
           "sense": "arc-sky",
           "word": 1
         },
-        "gloss": "heavens the",
+        "gloss": "the heavens",
         "language": "arc",
         "lemma": "שְׁמַיִן",
         "morph": "ANcmpd/Td",
-        "root": "שמה",
+        "root": "שמינ",
         "segments": "שְׁמַיָּ/א"
       },
       "position": 8,
@@ -178,7 +255,7 @@
           "sense": "power-control-keeping",
           "word": 1
         },
-        "gloss": "in hand your",
+        "gloss": "into your hand",
         "language": "arc",
         "lemma": "יַד",
         "morph": "AR/Ncfsc/Sp2ms",
@@ -196,7 +273,7 @@
           },
           "word": 5
         },
-        "gloss": "and he has made ruler you",
+        "gloss": "and made you ruler",
         "language": "arc",
         "lemma": "שְׁלֵט",
         "morph": "AC/Vhp3ms/Sp2ms",
@@ -210,14 +287,13 @@
       "analysis": {
         "entry": {
           "existing": "kll",
-          "sense": "all-every",
           "word": 8
         },
-        "gloss": "over all of them",
+        "gloss": "over them all",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AR/Ncmsc/Sp3mp",
-        "root": "כלל",
+        "root": "כל",
         "segments": "בְּ/כָלְּ/הוֹן"
       },
       "position": 12,
@@ -230,11 +306,11 @@
           "sense": "you-are-the-man",
           "word": 4
         },
-        "gloss": "thou",
+        "gloss": "You",
         "language": "arc",
         "lemma": "אַנְתְּ",
         "morph": "APp2ms",
-        "root": "אנת",
+        "root": "אנתה",
         "segments": "אַנְתְּה"
       },
       "position": 13,
@@ -247,7 +323,7 @@
           "sense": "is",
           "word": 4
         },
-        "gloss": "are it",
+        "gloss": "are",
         "language": "arc",
         "lemma": "הוּא",
         "morph": "ATa",
@@ -264,7 +340,7 @@
           "sense": "head",
           "word": 8
         },
-        "gloss": "head the",
+        "gloss": "the head",
         "language": "arc",
         "lemma": "רֵאשׁ",
         "morph": "ANcmsd/Td",
@@ -284,7 +360,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 16,
@@ -301,7 +377,7 @@
         "language": "arc",
         "lemma": "דְּהַב",
         "morph": "ANcmsd/Td",
-        "root": "זהב",
+        "root": "דהב",
         "segments": "דַהֲבָ/א"
       },
       "position": 17,

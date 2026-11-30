@@ -1,6 +1,123 @@
 {
   "book": 35,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "gave the order",
+        "position": 0
+      },
+      {
+        "gloss": "The king",
+        "position": 1
+      },
+      {
+        "gloss": "and they brought",
+        "position": 2
+      },
+      {
+        "gloss": "men",
+        "position": 3
+      },
+      {
+        "gloss": "those",
+        "position": 4
+      },
+      {
+        "gloss": "who",
+        "position": 5
+      },
+      {
+        "gloss": "had made",
+        "position": 6
+      },
+      {
+        "gloss": "malicious accusations",
+        "position": 7
+      },
+      {
+        "gloss": "against",
+        "position": 8
+      },
+      {
+        "gloss": "Daniel",
+        "position": 9
+      },
+      {
+        "gloss": "into the den of",
+        "position": 10
+      },
+      {
+        "gloss": "lions",
+        "position": 11
+      },
+      {
+        "gloss": "They threw",
+        "position": 12
+      },
+      {
+        "gloss": "them",
+        "position": 13
+      },
+      {
+        "gloss": "their children",
+        "position": 14
+      },
+      {
+        "gloss": "and their wives",
+        "position": 15
+      },
+      {
+        "gloss": "not",
+        "position": 16
+      },
+      {
+        "gloss": "They had reached",
+        "position": 17
+      },
+      {
+        "gloss": "the bottom of",
+        "position": 18
+      },
+      {
+        "gloss": "the den",
+        "position": 19
+      },
+      {
+        "gloss": "by the time",
+        "position": 20
+      },
+      {
+        "gloss": "that",
+        "position": 21
+      },
+      {
+        "gloss": "overpowered",
+        "position": 22
+      },
+      {
+        "gloss": "them",
+        "position": 23
+      },
+      {
+        "gloss": "the lions",
+        "position": 24
+      },
+      {
+        "gloss": "and all",
+        "position": 25
+      },
+      {
+        "gloss": "their bones",
+        "position": 26
+      },
+      {
+        "gloss": "crushed",
+        "position": 27
+      }
+    ],
+    "translation": "[The king|1] [gave the order|0], [and they brought|2] [those|4] [men|3] [who|5] [had made|6] [malicious accusations|7] [against|8] [Daniel|9]. [They threw|12] [them|13], [their children|14] [and their wives|15] [into the den of|10] [lions|11]. [They had|17] [not|16] [reached|17] [the bottom of|18] [the den|19] [by the time|20] [that|21] [the lions|24] [overpowered|22] [them|23] [and|25] [crushed|27] [all|25] [their bones|26]."
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -10,7 +127,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "and he said",
+        "gloss": "gave the order",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AC/Vqp3ms",
@@ -26,7 +143,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "The king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -59,7 +176,7 @@
           "existing": "gbr",
           "word": 7
         },
-        "gloss": "men the",
+        "gloss": "men",
         "language": "arc",
         "lemma": "גְּבַר",
         "morph": "ANcmpd/Td",
@@ -75,7 +192,7 @@
           "existing": "2lh",
           "word": 19
         },
-        "gloss": "these",
+        "gloss": "those",
         "language": "arc",
         "lemma": "אִלֵּךְ",
         "morph": "APdxmp",
@@ -95,7 +212,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 5,
@@ -108,7 +225,7 @@
           "sense": "accuse-arc",
           "word": 8
         },
-        "gloss": "they had eaten",
+        "gloss": "had made",
         "language": "arc",
         "lemma": "אֲכַל",
         "morph": "AVqp3mp",
@@ -125,7 +242,7 @@
           "sense": "accusation",
           "word": 2
         },
-        "gloss": "pieces his",
+        "gloss": "malicious accusations",
         "language": "arc",
         "lemma": "קְרַץ",
         "morph": "ANcmpc/Sp3ms",
@@ -141,11 +258,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "of",
+        "gloss": "against",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 8,
@@ -171,10 +288,9 @@
       "analysis": {
         "entry": {
           "existing": "gbb",
-          "sense": "den",
           "word": 2
         },
-        "gloss": "and to the den of",
+        "gloss": "into the den of",
         "language": "arc",
         "lemma": "גֹּב",
         "morph": "AC/R/Ncmsc",
@@ -190,7 +306,7 @@
           "existing": "2rh",
           "word": 1
         },
-        "gloss": "lions the",
+        "gloss": "lions",
         "language": "arc",
         "lemma": "אַרְיֵה",
         "morph": "ANcmpd/Td",
@@ -206,7 +322,7 @@
           "existing": "rmh",
           "word": 5
         },
-        "gloss": "they threw",
+        "gloss": "They threw",
         "language": "arc",
         "lemma": "רְמָא",
         "morph": "AVqp3mp",
@@ -223,11 +339,11 @@
           "sense": "them",
           "word": 6
         },
-        "gloss": "they",
+        "gloss": "them",
         "language": "arc",
         "lemma": "אִנּוּן",
         "morph": "APp3mp",
-        "root": "הוא",
+        "root": "אנונ",
         "segments": "אִנּוּן"
       },
       "position": 13,
@@ -240,11 +356,11 @@
           "sense": "bar-son",
           "word": 3
         },
-        "gloss": "sons their",
+        "gloss": "their children",
         "language": "arc",
         "lemma": "בַּר",
         "morph": "ANcmpc/Sp3mp",
-        "root": "בנה",
+        "root": "בר",
         "segments": "בְּנֵי/הוֹן"
       },
       "position": 14,
@@ -257,11 +373,11 @@
           "sense": "wives-2",
           "word": 5
         },
-        "gloss": "and wives their",
+        "gloss": "and their wives",
         "language": "arc",
         "lemma": "נְשִׁין",
         "morph": "AC/Ncfpc/Sp3mp",
-        "root": "אנש",
+        "root": "נשינ",
         "segments": "וּ/נְשֵׁי/הוֹן"
       },
       "position": 15,
@@ -273,7 +389,7 @@
           "existing": "l2",
           "word": 3
         },
-        "gloss": "and not",
+        "gloss": "not",
         "language": "arc",
         "lemma": "לָא",
         "morph": "AC/Tn",
@@ -290,11 +406,11 @@
           "sense": "arc-reach",
           "word": 1
         },
-        "gloss": "they reached",
+        "gloss": "They had reached",
         "language": "arc",
         "lemma": "מְטָא",
         "morph": "AVqp3mp",
-        "root": "מצא",
+        "root": "מטא",
         "segments": "מְטוֹ"
       },
       "position": 17,
@@ -308,7 +424,7 @@
           },
           "word": 0
         },
-        "gloss": "to the bottom of",
+        "gloss": "the bottom of",
         "language": "arc",
         "lemma": "אַרְעִי",
         "morph": "AR/Ncfsc",
@@ -322,10 +438,9 @@
       "analysis": {
         "entry": {
           "existing": "gbb",
-          "sense": "den",
           "word": 2
         },
-        "gloss": "den the",
+        "gloss": "the den",
         "language": "arc",
         "lemma": "גֹּב",
         "morph": "ANcmsd/Td",
@@ -341,11 +456,11 @@
           "existing": "3dh",
           "word": 5
         },
-        "gloss": "until",
+        "gloss": "by the time",
         "language": "arc",
         "lemma": "עַד",
         "morph": "AR",
-        "root": "עדה",
+        "root": "עד",
         "segments": "עַד"
       },
       "position": 20,
@@ -361,7 +476,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 21,
@@ -375,7 +490,7 @@
           },
           "word": 5
         },
-        "gloss": "they assaulted",
+        "gloss": "overpowered",
         "language": "arc",
         "lemma": "שְׁלֵט",
         "morph": "AVqp3mp",
@@ -407,7 +522,7 @@
           "existing": "2rh",
           "word": 1
         },
-        "gloss": "lions the",
+        "gloss": "the lions",
         "language": "arc",
         "lemma": "אַרְיֵה",
         "morph": "ANcmpd/Td",
@@ -427,7 +542,7 @@
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AC/Ncmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "וְ/כָל"
       },
       "position": 25,
@@ -441,7 +556,7 @@
           },
           "word": 3
         },
-        "gloss": "bones their",
+        "gloss": "their bones",
         "language": "arc",
         "lemma": "גְּרַם",
         "morph": "ANcmpc/Sp3mp",
@@ -459,7 +574,7 @@
           },
           "word": 3
         },
-        "gloss": "they shattered",
+        "gloss": "crushed",
         "language": "arc",
         "lemma": "דְּקַק",
         "morph": "AVhp3mp",

@@ -1,6 +1,43 @@
 {
   "book": 35,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But the court",
+        "position": 0
+      },
+      {
+        "gloss": "will sit",
+        "position": 1
+      },
+      {
+        "gloss": "and his dominion",
+        "position": 2
+      },
+      {
+        "gloss": "they will take away",
+        "position": 3
+      },
+      {
+        "gloss": "to put an end to it",
+        "position": 4
+      },
+      {
+        "gloss": "and destroy it",
+        "position": 5
+      },
+      {
+        "gloss": "to",
+        "position": 6
+      },
+      {
+        "gloss": "the very end",
+        "position": 7
+      }
+    ],
+    "translation": "[But the court|0] [will sit|1], [and|2] [they will take away|3] [his dominion|2], [to put an end to it|4] [and destroy it|5] [to|6] [the very end|7]."
+  },
   "source": "ot",
   "verse": 26,
   "words": [
@@ -11,7 +48,7 @@
           "sense": "arc-din-court",
           "word": 5
         },
-        "gloss": "and court the",
+        "gloss": "But the court",
         "language": "arc",
         "lemma": "דִּין",
         "morph": "AC/Ncmsd/Td",
@@ -28,11 +65,11 @@
           "sense": "arc-sit",
           "word": 5
         },
-        "gloss": "it will sit",
+        "gloss": "will sit",
         "language": "arc",
         "lemma": "יְתִב",
         "morph": "AVqi3ms",
-        "root": "ישב",
+        "root": "יתב",
         "segments": "יִתִּב"
       },
       "position": 1,
@@ -46,7 +83,7 @@
           },
           "word": 7
         },
-        "gloss": "and dominion his",
+        "gloss": "and his dominion",
         "language": "arc",
         "lemma": "שׇׁלְטָן",
         "morph": "AC/Ncmsc/Sp3ms",
@@ -63,7 +100,7 @@
           "sense": "arc-adah-remove",
           "word": 6
         },
-        "gloss": "they will remove",
+        "gloss": "they will take away",
         "language": "arc",
         "lemma": "עֲדָה",
         "morph": "AVhi3mp",
@@ -80,7 +117,7 @@
           "sense": "destroy",
           "word": 1
         },
-        "gloss": "to annihilate",
+        "gloss": "to put an end to it",
         "language": "arc",
         "lemma": "שְׁמַד",
         "morph": "AR/Vhc",
@@ -97,7 +134,7 @@
           "sense": "destroy-put-to-death",
           "word": 5
         },
-        "gloss": "and to destroy",
+        "gloss": "and destroy it",
         "language": "arc",
         "lemma": "אֲבַד",
         "morph": "AC/R/Vhc",
@@ -114,11 +151,11 @@
           "sense": "arc-ad-to",
           "word": 5
         },
-        "gloss": "until",
+        "gloss": "to",
         "language": "arc",
         "lemma": "עַד",
         "morph": "AR",
-        "root": "עדה",
+        "root": "עד",
         "segments": "עַד"
       },
       "position": 6,
@@ -130,7 +167,7 @@
           "existing": "swp",
           "word": 5
         },
-        "gloss": "end the",
+        "gloss": "the very end",
         "language": "arc",
         "lemma": "סוֹף",
         "morph": "ANcmsd/Td",

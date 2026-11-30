@@ -1,6 +1,107 @@
 {
   "book": 35,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "At the end of",
+        "position": 0
+      },
+      {
+        "gloss": "those days",
+        "position": 1
+      },
+      {
+        "gloss": "I",
+        "position": 2
+      },
+      {
+        "gloss": "Nebuchadnezzar",
+        "position": 3
+      },
+      {
+        "gloss": "my eyes",
+        "position": 4
+      },
+      {
+        "gloss": "to heaven",
+        "position": 5
+      },
+      {
+        "gloss": "lifted",
+        "position": 6
+      },
+      {
+        "gloss": "and my understanding",
+        "position": 7
+      },
+      {
+        "gloss": "to me",
+        "position": 8
+      },
+      {
+        "gloss": "returned",
+        "position": 9
+      },
+      {
+        "gloss": "the Most High",
+        "position": 10
+      },
+      {
+        "gloss": "I blessed",
+        "position": 11
+      },
+      {
+        "gloss": "and the one who lives",
+        "position": 12
+      },
+      {
+        "gloss": "forever",
+        "position": 13
+      },
+      {
+        "gloss": "praised",
+        "position": 14
+      },
+      {
+        "gloss": "and honored",
+        "position": 15
+      },
+      {
+        "gloss": "for",
+        "position": 16
+      },
+      {
+        "gloss": "his dominion",
+        "position": 17
+      },
+      {
+        "gloss": "is a dominion",
+        "position": 18
+      },
+      {
+        "gloss": "without end",
+        "position": 19
+      },
+      {
+        "gloss": "and his kingdom",
+        "position": 20
+      },
+      {
+        "gloss": "endures through",
+        "position": 21
+      },
+      {
+        "gloss": "generation",
+        "position": 22
+      },
+      {
+        "gloss": "after generation",
+        "position": 23
+      }
+    ],
+    "translation": "[At the end of|0] [those days|1], [I|2], [Nebuchadnezzar|3], [lifted|6] [my eyes|4] [to heaven|5], [and my understanding|7] [returned|9] [to me|8]. [I blessed|11] [the Most High|10] [and|12] [praised|14] [and honored|15] [the one who lives|12] [forever|13], [for|16] [his dominion|17] [is a dominion|18] [without end|19], [and his kingdom|20] [endures through|21] [generation|22] [after generation|23]."
+  },
   "source": "ot",
   "verse": 31,
   "words": [
@@ -11,11 +112,11 @@
           "sense": "end-of-time-arc",
           "word": 3
         },
-        "gloss": "and to the end of",
+        "gloss": "At the end of",
         "language": "arc",
         "lemma": "קְצָת",
         "morph": "AC/R/Ncfsc",
-        "root": "קצה",
+        "root": "קצת",
         "segments": "וְ/לִ/קְצָת"
       },
       "position": 0,
@@ -27,7 +128,7 @@
           "existing": "ywm",
           "word": 2
         },
-        "gloss": "days the",
+        "gloss": "those days",
         "language": "arc",
         "lemma": "יוֹם",
         "morph": "ANcmpd/Td",
@@ -48,7 +149,7 @@
         "language": "arc",
         "lemma": "אֲנָה",
         "morph": "APp1cs",
-        "root": "אני",
+        "root": "אנה",
         "segments": "אֲנָה"
       },
       "position": 2,
@@ -78,7 +179,7 @@
           "sense": "eye",
           "word": 3
         },
-        "gloss": "eye my",
+        "gloss": "my eyes",
         "language": "arc",
         "lemma": "עַיִן",
         "morph": "ANcfsc/Sp1cs",
@@ -94,11 +195,11 @@
           "existing": "xmh",
           "word": 1
         },
-        "gloss": "to heavens the",
+        "gloss": "to heaven",
         "language": "arc",
         "lemma": "שְׁמַיִן",
         "morph": "AR/Ncmpd/Td",
-        "root": "שמה",
+        "root": "שמינ",
         "segments": "לִ/שְׁמַיָּ/א"
       },
       "position": 5,
@@ -112,7 +213,7 @@
           },
           "word": 2
         },
-        "gloss": "I lifted",
+        "gloss": "lifted",
         "language": "arc",
         "lemma": "נְטַל",
         "morph": "AVqp1cs",
@@ -129,11 +230,11 @@
           "sense": "manda-knowledge",
           "word": 10
         },
-        "gloss": "and understanding my",
+        "gloss": "and my understanding",
         "language": "arc",
         "lemma": "מַנְדַּע",
         "morph": "AC/Ncmsc/Sp1cs",
-        "root": "ידע",
+        "root": "מנדע",
         "segments": "וּ/מַנְדְּעִ/י"
       },
       "position": 7,
@@ -145,11 +246,11 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "on me",
+        "gloss": "to me",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR/Sp1cs",
-        "root": "עלה",
+        "root": "על",
         "segments": "עֲלַ/י"
       },
       "position": 8,
@@ -162,11 +263,11 @@
           "sense": "return-come-back",
           "word": 7
         },
-        "gloss": "it returned",
+        "gloss": "returned",
         "language": "arc",
         "lemma": "תּוּב",
         "morph": "AVqi3ms",
-        "root": "שוב",
+        "root": "תוב",
         "segments": "יְתוּב"
       },
       "position": 9,
@@ -178,11 +279,11 @@
           "existing": "3lh",
           "word": 18
         },
-        "gloss": "and ← Most High the",
+        "gloss": "the Most High",
         "language": "arc",
         "lemma": "עִלָּא",
         "morph": "AC/To/Aamsd/Td",
-        "root": "עלה",
+        "root": "עלא",
         "segments": "וּ/לְ/עִלָּאָ/ה"
       },
       "position": 10,
@@ -212,11 +313,11 @@
           "sense": "arc-living-god",
           "word": 10
         },
-        "gloss": "and ← the one living of",
+        "gloss": "and the one who lives",
         "language": "arc",
         "lemma": "חַי",
         "morph": "AC/To/Aamsc",
-        "root": "חיה",
+        "root": "חי",
         "segments": "וּ/לְ/חַי"
       },
       "position": 12,
@@ -226,10 +327,9 @@
       "analysis": {
         "entry": {
           "existing": "3lm",
-          "sense": "for-ever-to-the",
           "word": 2
         },
-        "gloss": "perpetuity",
+        "gloss": "forever",
         "language": "arc",
         "lemma": "עָלַם",
         "morph": "ANcmsd/Td",
@@ -247,7 +347,7 @@
           },
           "word": 1
         },
-        "gloss": "I praised",
+        "gloss": "praised",
         "language": "arc",
         "lemma": "שְׁבַח",
         "morph": "AVpp1cs",
@@ -264,7 +364,7 @@
           "sense": "glorify-honour",
           "word": 4
         },
-        "gloss": "and I glorified",
+        "gloss": "and honored",
         "language": "arc",
         "lemma": "הֲדַר",
         "morph": "AC/Vpp1cs",
@@ -280,11 +380,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "for",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 16,
@@ -298,7 +398,7 @@
           },
           "word": 7
         },
-        "gloss": "dominion his",
+        "gloss": "his dominion",
         "language": "arc",
         "lemma": "שׇׁלְטָן",
         "morph": "ANcmsc/Sp3ms",
@@ -316,7 +416,7 @@
           },
           "word": 7
         },
-        "gloss": "is a dominion of",
+        "gloss": "is a dominion",
         "language": "arc",
         "lemma": "שׇׁלְטָן",
         "morph": "ANcmsc",
@@ -330,10 +430,9 @@
       "analysis": {
         "entry": {
           "existing": "3lm",
-          "sense": "for-ever-to-the",
           "word": 2
         },
-        "gloss": "perpetuity",
+        "gloss": "without end",
         "language": "arc",
         "lemma": "עָלַם",
         "morph": "ANcmsa",
@@ -349,7 +448,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "and kingdom his",
+        "gloss": "and his kingdom",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "AC/Ncfsc/Sp3ms",
@@ -365,11 +464,11 @@
           "existing": "3mm",
           "word": 5
         },
-        "gloss": "is with",
+        "gloss": "endures through",
         "language": "arc",
         "lemma": "עִם",
         "morph": "AR",
-        "root": "עממ",
+        "root": "עמ",
         "segments": "עִם"
       },
       "position": 21,
@@ -379,14 +478,13 @@
       "analysis": {
         "entry": {
           "existing": "dwr",
-          "sense": "generation-with-all-generations",
           "word": 5
         },
         "gloss": "generation",
         "language": "arc",
         "lemma": "דָּר",
         "morph": "ANcmsa",
-        "root": "דור",
+        "root": "דר",
         "segments": "דָּר"
       },
       "position": 22,
@@ -396,14 +494,13 @@
       "analysis": {
         "entry": {
           "existing": "dwr",
-          "sense": "generation-with-all-generations",
           "word": 5
         },
-        "gloss": "and generation",
+        "gloss": "after generation",
         "language": "arc",
         "lemma": "דָּר",
         "morph": "AC/Ncmsa",
-        "root": "דור",
+        "root": "דר",
         "segments": "וְ/דָר"
       },
       "position": 23,

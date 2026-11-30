@@ -1,6 +1,83 @@
 {
   "book": 35,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "replied",
+        "position": 1
+      },
+      {
+        "gloss": "Daniel",
+        "position": 2
+      },
+      {
+        "gloss": "and said",
+        "position": 3
+      },
+      {
+        "gloss": "before",
+        "position": 4
+      },
+      {
+        "gloss": "the king",
+        "position": 5
+      },
+      {
+        "gloss": "your gifts",
+        "position": 6
+      },
+      {
+        "gloss": "yours",
+        "position": 7
+      },
+      {
+        "gloss": "Let remain",
+        "position": 8
+      },
+      {
+        "gloss": "and your rewards",
+        "position": 9
+      },
+      {
+        "gloss": "to someone else",
+        "position": 10
+      },
+      {
+        "gloss": "give",
+        "position": 11
+      },
+      {
+        "gloss": "Nevertheless",
+        "position": 12
+      },
+      {
+        "gloss": "the writing",
+        "position": 13
+      },
+      {
+        "gloss": "I will read",
+        "position": 14
+      },
+      {
+        "gloss": "to the king",
+        "position": 15
+      },
+      {
+        "gloss": "and the meaning",
+        "position": 16
+      },
+      {
+        "gloss": "tell him",
+        "position": 17
+      }
+    ],
+    "translation": "[Then|0] [Daniel|2] [replied|1] [and said|3] [before|4] [the king|5], “[Let|8] [your gifts|6] [remain|8] [yours|7], [and|9] [give|11] [your rewards|9] [to someone else|10]. [Nevertheless|12], [I will read|14] [the writing|13] [to the king|15] [and|16] [tell him|17] [the meaning|16]."
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,11 +87,11 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AR/D",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "בֵּ/אדַיִן"
       },
       "position": 0,
@@ -26,7 +103,7 @@
           "existing": "3nh",
           "word": 8
         },
-        "gloss": "was replying",
+        "gloss": "replied",
         "language": "arc",
         "lemma": "עֲנָה",
         "morph": "AVqrmsa",
@@ -58,7 +135,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "and say saying",
+        "gloss": "and said",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AC/Vqrmsa",
@@ -90,7 +167,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -107,11 +184,11 @@
           "sense": "gift-reward",
           "word": 6
         },
-        "gloss": "gifts your",
+        "gloss": "your gifts",
         "language": "arc",
         "lemma": "מַתְּנָא",
         "morph": "ANcfpc/Sp2ms",
-        "root": "נתנ",
+        "root": "מתנא",
         "segments": "מַתְּנָתָ/ךְ"
       },
       "position": 6,
@@ -123,7 +200,7 @@
           "existing": "l",
           "word": 2
         },
-        "gloss": "for yourself",
+        "gloss": "yours",
         "language": "arc",
         "lemma": "לְ",
         "morph": "AR/Sp2ms",
@@ -139,11 +216,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "let them be",
+        "gloss": "Let remain",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqi3fp",
-        "root": "היה",
+        "root": "הוא",
         "segments": "לֶהֶוְיָן"
       },
       "position": 8,
@@ -157,7 +234,7 @@
           },
           "word": 0
         },
-        "gloss": "and rewards your",
+        "gloss": "and your rewards",
         "language": "arc",
         "lemma": "נְבִזְבָּה",
         "morph": "AC/Ncfpc/Sp2ms",
@@ -175,7 +252,7 @@
           "sense": "arc-ochoran-other",
           "word": 7
         },
-        "gloss": "to another",
+        "gloss": "to someone else",
         "language": "arc",
         "lemma": "אָחֳרָן",
         "morph": "AR/Aamsa",
@@ -191,7 +268,7 @@
           "existing": "yhb",
           "word": 1
         },
-        "gloss": "give!",
+        "gloss": "give",
         "language": "arc",
         "lemma": "יְהַב",
         "morph": "AVqv2ms",
@@ -207,7 +284,7 @@
           "existing": "brm",
           "word": 0
         },
-        "gloss": "nevertheless",
+        "gloss": "Nevertheless",
         "language": "arc",
         "lemma": "בְּרַם",
         "morph": "AD",
@@ -224,7 +301,7 @@
           "sense": "arc-inscription",
           "word": 2
         },
-        "gloss": "writing the",
+        "gloss": "the writing",
         "language": "arc",
         "lemma": "כְּתָב",
         "morph": "ANcmsd/Td",
@@ -241,7 +318,7 @@
           "sense": "read",
           "word": 6
         },
-        "gloss": "I will read aloud",
+        "gloss": "I will read",
         "language": "arc",
         "lemma": "קְרָא",
         "morph": "AVqi1cs",
@@ -257,7 +334,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "to king the",
+        "gloss": "to the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "AR/Ncmsd/Td",
@@ -273,7 +350,7 @@
           "existing": "pxr",
           "word": 1
         },
-        "gloss": "and interpretation the",
+        "gloss": "and the meaning",
         "language": "arc",
         "lemma": "פְּשַׁר",
         "morph": "AC/Ncmsd/Td",
@@ -290,7 +367,7 @@
           "sense": "make-known-declare",
           "word": 9
         },
-        "gloss": "I will make known to him",
+        "gloss": "tell him",
         "language": "arc",
         "lemma": "יְדַע",
         "morph": "AVhi1cs/Sp3ms",

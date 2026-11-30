@@ -1,6 +1,79 @@
 {
   "book": 35,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "As for the horns",
+        "position": 0
+      },
+      {
+        "gloss": "ten",
+        "position": 1
+      },
+      {
+        "gloss": "from this",
+        "position": 2
+      },
+      {
+        "gloss": "kingdom",
+        "position": 3
+      },
+      {
+        "gloss": "ten",
+        "position": 4
+      },
+      {
+        "gloss": "kings",
+        "position": 5
+      },
+      {
+        "gloss": "will arise",
+        "position": 6
+      },
+      {
+        "gloss": "and another",
+        "position": 7
+      },
+      {
+        "gloss": "will arise",
+        "position": 8
+      },
+      {
+        "gloss": "after them",
+        "position": 9
+      },
+      {
+        "gloss": "He",
+        "position": 10
+      },
+      {
+        "gloss": "will differ",
+        "position": 11
+      },
+      {
+        "gloss": "from",
+        "position": 12
+      },
+      {
+        "gloss": "the earlier ones",
+        "position": 13
+      },
+      {
+        "gloss": "and three",
+        "position": 14
+      },
+      {
+        "gloss": "kings",
+        "position": 15
+      },
+      {
+        "gloss": "he will bring down",
+        "position": 16
+      }
+    ],
+    "translation": "[As for the|0] [ten|1] [horns|0], [ten|4] [kings|5] [will arise|6] [from this|2] [kingdom|3], [and another|7] [will arise|8] [after them|9]. [He|10] [will differ|11] [from|12] [the earlier ones|13], [and|14] [he will bring down|16] [three|14] [kings|15]."
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -11,7 +84,7 @@
           "sense": "horn-representing-a-king",
           "word": 2
         },
-        "gloss": "and horns the",
+        "gloss": "As for the horns",
         "language": "arc",
         "lemma": "קֶרֶן",
         "morph": "AC/Ncfpd/Td",
@@ -25,7 +98,6 @@
       "analysis": {
         "entry": {
           "existing": "3cr",
-          "sense": "ten-2",
           "word": 8
         },
         "gloss": "ten",
@@ -44,7 +116,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "from it",
+        "gloss": "from this",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AR/Sp3fs",
@@ -60,7 +132,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "kingdom the",
+        "gloss": "kingdom",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "ANcfsd/Td",
@@ -74,7 +146,6 @@
       "analysis": {
         "entry": {
           "existing": "3cr",
-          "sense": "ten-2",
           "word": 8
         },
         "gloss": "ten",
@@ -107,10 +178,9 @@
       "analysis": {
         "entry": {
           "existing": "qwm",
-          "sense": "arise-rise-up",
           "word": 10
         },
-        "gloss": "they will arise",
+        "gloss": "will arise",
         "language": "arc",
         "lemma": "קוּם",
         "morph": "AVqi3mp",
@@ -141,10 +211,9 @@
       "analysis": {
         "entry": {
           "existing": "qwm",
-          "sense": "arise-rise-up",
           "word": 10
         },
-        "gloss": "he will arise",
+        "gloss": "will arise",
         "language": "arc",
         "lemma": "קוּם",
         "morph": "AVqi3ms",
@@ -178,7 +247,7 @@
           "sense": "he-she-it",
           "word": 4
         },
-        "gloss": "and he",
+        "gloss": "He",
         "language": "arc",
         "lemma": "הוּא",
         "morph": "AC/Pp3ms",
@@ -195,11 +264,11 @@
           "sense": "be-changed-participle-different",
           "word": 8
         },
-        "gloss": "he will be different",
+        "gloss": "will differ",
         "language": "arc",
         "lemma": "שְׁנָא",
         "morph": "AVqi3ms",
-        "root": "שנה",
+        "root": "שנא",
         "segments": "יִשְׁנֵא"
       },
       "position": 11,
@@ -228,11 +297,11 @@
           "sense": "first-former",
           "word": 7
         },
-        "gloss": "former kings the",
+        "gloss": "the earlier ones",
         "language": "arc",
         "lemma": "קַדְמָי",
         "morph": "AAampd/Td",
-        "root": "קדמ",
+        "root": "קדמי",
         "segments": "קַדְמָיֵ/א"
       },
       "position": 13,
@@ -249,7 +318,7 @@
         "language": "arc",
         "lemma": "תְּלָת",
         "morph": "AC/Acbsa",
-        "root": "שלש",
+        "root": "תלת",
         "segments": "וּ/תְלָתָה"
       },
       "position": 14,
@@ -277,7 +346,7 @@
           "existing": "xpl",
           "word": 6
         },
-        "gloss": "he will bring low",
+        "gloss": "he will bring down",
         "language": "arc",
         "lemma": "שְׁפֵל",
         "morph": "AVhi3ms",

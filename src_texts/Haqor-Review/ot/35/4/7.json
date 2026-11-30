@@ -1,6 +1,59 @@
 {
   "book": 35,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In the visions",
+        "position": 0
+      },
+      {
+        "gloss": "in my head",
+        "position": 1
+      },
+      {
+        "gloss": "on",
+        "position": 2
+      },
+      {
+        "gloss": "my bed",
+        "position": 3
+      },
+      {
+        "gloss": "looking",
+        "position": 4
+      },
+      {
+        "gloss": "I was",
+        "position": 5
+      },
+      {
+        "gloss": "and there was",
+        "position": 6
+      },
+      {
+        "gloss": "a tree",
+        "position": 7
+      },
+      {
+        "gloss": "in the middle of",
+        "position": 8
+      },
+      {
+        "gloss": "the earth",
+        "position": 9
+      },
+      {
+        "gloss": "Its height",
+        "position": 10
+      },
+      {
+        "gloss": "was great",
+        "position": 11
+      }
+    ],
+    "translation": "[In the visions|0] [in my head|1], [on|2] [my bed|3], [I was|5] [looking|4], [and there was|6] [a tree|7] [in the middle of|8] [the earth|9]. [Its height|10] [was great|11]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -11,11 +64,11 @@
           "sense": "aramaic-vision",
           "word": 5
         },
-        "gloss": "and the visions of",
+        "gloss": "In the visions",
         "language": "arc",
         "lemma": "חֵזוּ",
         "morph": "AC/Ncmpc",
-        "root": "חזה",
+        "root": "חזו",
         "segments": "וְ/חֶזְוֵי"
       },
       "position": 0,
@@ -27,7 +80,7 @@
           "existing": "r2x",
           "word": 8
         },
-        "gloss": "head my",
+        "gloss": "in my head",
         "language": "arc",
         "lemma": "רֵאשׁ",
         "morph": "ANcmsc/Sp1cs",
@@ -47,7 +100,7 @@
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 2,
@@ -60,11 +113,11 @@
           "sense": "bed-where-the-king",
           "word": 4
         },
-        "gloss": "bed my",
+        "gloss": "my bed",
         "language": "arc",
         "lemma": "מִשְׁכַּב",
         "morph": "ANcmsc/Sp1cs",
-        "root": "שכב",
+        "root": "משכב",
         "segments": "מִשְׁכְּבִ/י"
       },
       "position": 3,
@@ -76,7 +129,7 @@
           "existing": "7zh",
           "word": 1
         },
-        "gloss": "seeing",
+        "gloss": "looking",
         "language": "arc",
         "lemma": "חֲזָה",
         "morph": "AVqrmsa",
@@ -96,7 +149,7 @@
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqp1cs",
-        "root": "היה",
+        "root": "הוא",
         "segments": "הֲוֵית"
       },
       "position": 5,
@@ -110,7 +163,7 @@
           },
           "word": 0
         },
-        "gloss": "and lo!",
+        "gloss": "and there was",
         "language": "arc",
         "lemma": "אֲלוּ",
         "morph": "AC/Tm",
@@ -132,7 +185,7 @@
         "language": "arc",
         "lemma": "אִילָן",
         "morph": "ANcmsa",
-        "root": "אול",
+        "root": "אילנ",
         "segments": "אִילָן"
       },
       "position": 7,
@@ -144,11 +197,11 @@
           "existing": "gwh",
           "word": 6
         },
-        "gloss": "in the midst of",
+        "gloss": "in the middle of",
         "language": "arc",
         "lemma": "גַּו",
         "morph": "AR/Ncmsc",
-        "root": "גוה",
+        "root": "גו",
         "segments": "בְּ/גוֹא"
       },
       "position": 8,
@@ -160,11 +213,11 @@
           "existing": "2r9",
           "word": 1
         },
-        "gloss": "land the",
+        "gloss": "the earth",
         "language": "arc",
         "lemma": "אֲרַע",
         "morph": "ANcfsd/Td",
-        "root": "ארצ",
+        "root": "ארע",
         "segments": "אַרְעָ/א"
       },
       "position": 9,
@@ -177,7 +230,7 @@
           "sense": "arc-height",
           "word": 12
         },
-        "gloss": "and height its",
+        "gloss": "Its height",
         "language": "arc",
         "lemma": "רוּם",
         "morph": "AC/Ncmsc/Sp3ms",
@@ -197,7 +250,7 @@
         "language": "arc",
         "lemma": "שַׂגִּיא",
         "morph": "AAamsa",
-        "root": "שׂגה",
+        "root": "שׂגיא",
         "segments": "שַׂגִּיא"
       },
       "position": 11,

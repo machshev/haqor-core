@@ -1,6 +1,83 @@
 {
   "book": 35,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "food",
+        "position": 0
+      },
+      {
+        "gloss": "rich",
+        "position": 1
+      },
+      {
+        "gloss": "no",
+        "position": 2
+      },
+      {
+        "gloss": "I ate",
+        "position": 3
+      },
+      {
+        "gloss": "meat",
+        "position": 4
+      },
+      {
+        "gloss": "nor wine",
+        "position": 5
+      },
+      {
+        "gloss": "Neither",
+        "position": 6
+      },
+      {
+        "gloss": "passed",
+        "position": 7
+      },
+      {
+        "gloss": "into",
+        "position": 8
+      },
+      {
+        "gloss": "my mouth",
+        "position": 9
+      },
+      {
+        "gloss": "and as for ointment",
+        "position": 10
+      },
+      {
+        "gloss": "none",
+        "position": 11
+      },
+      {
+        "gloss": "I used",
+        "position": 12
+      },
+      {
+        "gloss": "until",
+        "position": 13
+      },
+      {
+        "gloss": "were over",
+        "position": 14
+      },
+      {
+        "gloss": "three",
+        "position": 15
+      },
+      {
+        "gloss": "the weeks",
+        "position": 16
+      },
+      {
+        "gloss": "full",
+        "position": 17
+      }
+    ],
+    "translation": "[I ate|3] [no|2] [rich|1] [food|0]. [Neither|6] [meat|4] [nor wine|5] [passed|7] [into|8] [my mouth|9], [and as for ointment|10], [I used|12] [none|11] [until|13] [the|16] [three|15] [full|17] [weeks|16] [were over|14]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "l7m",
           "word": 0
         },
-        "gloss": "food of",
+        "gloss": "food",
         "language": "he",
         "lemma": "לֶחֶם",
         "morph": "HNcbsc",
@@ -26,7 +103,7 @@
           "existing": "7md",
           "word": 3
         },
-        "gloss": "desirableness",
+        "gloss": "rich",
         "language": "he",
         "lemma": "חֲמוּדָה",
         "morph": "HNcfpa",
@@ -42,7 +119,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "no",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -75,7 +152,7 @@
           "sense": "meat",
           "word": 0
         },
-        "gloss": "and meat",
+        "gloss": "meat",
         "language": "he",
         "lemma": "בָּשָׂר",
         "morph": "HC/Ncmsa",
@@ -91,7 +168,7 @@
           "existing": "yyn",
           "word": 0
         },
-        "gloss": "and wine",
+        "gloss": "nor wine",
         "language": "he",
         "lemma": "יַיִן",
         "morph": "HC/Ncmsa",
@@ -107,7 +184,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "Neither",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -123,7 +200,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "it came",
+        "gloss": "passed",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqp3ms",
@@ -156,7 +233,7 @@
           "sense": "mouth-body",
           "word": 0
         },
-        "gloss": "mouth my",
+        "gloss": "my mouth",
         "language": "he",
         "lemma": "פֶּה",
         "morph": "HNcmsc/Sp1cs",
@@ -172,7 +249,7 @@
           "existing": "swk",
           "word": 0
         },
-        "gloss": "and indeed",
+        "gloss": "and as for ointment",
         "language": "he",
         "lemma": "יָסַךְ",
         "morph": "HC/Vqa",
@@ -188,7 +265,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "not",
+        "gloss": "none",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HTn",
@@ -204,7 +281,7 @@
           "existing": "swk",
           "word": 0
         },
-        "gloss": "I anointed myself",
+        "gloss": "I used",
         "language": "he",
         "lemma": "יָסַךְ",
         "morph": "HVqp1cs",
@@ -237,7 +314,7 @@
           "sense": "days-full",
           "word": 0
         },
-        "gloss": "were completed",
+        "gloss": "were over",
         "language": "he",
         "lemma": "מָלֵא",
         "morph": "HVqc",
@@ -270,7 +347,7 @@
           "sense": "week-days",
           "word": 5
         },
-        "gloss": "sevens",
+        "gloss": "the weeks",
         "language": "he",
         "lemma": "שָׁבוּעַ",
         "morph": "HNcmpa",
@@ -286,7 +363,7 @@
           "existing": "ywm",
           "word": 0
         },
-        "gloss": "days",
+        "gloss": "full",
         "language": "he",
         "lemma": "יוֹם",
         "morph": "HNcmpa",

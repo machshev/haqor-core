@@ -1,6 +1,87 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "And a kingdom",
+        "position": 0
+      },
+      {
+        "gloss": "fourth",
+        "position": 1
+      },
+      {
+        "gloss": "will be",
+        "position": 2
+      },
+      {
+        "gloss": "strong",
+        "position": 3
+      },
+      {
+        "gloss": "as iron",
+        "position": 4
+      },
+      {
+        "gloss": "very",
+        "position": 5
+      },
+      {
+        "gloss": "for the reason",
+        "position": 6
+      },
+      {
+        "gloss": "that",
+        "position": 7
+      },
+      {
+        "gloss": "iron",
+        "position": 8
+      },
+      {
+        "gloss": "crushes",
+        "position": 9
+      },
+      {
+        "gloss": "and shatters",
+        "position": 10
+      },
+      {
+        "gloss": "everything",
+        "position": 11
+      },
+      {
+        "gloss": "Like iron",
+        "position": 12
+      },
+      {
+        "gloss": "that",
+        "position": 13
+      },
+      {
+        "gloss": "breaks things apart",
+        "position": 14
+      },
+      {
+        "gloss": "all",
+        "position": 15
+      },
+      {
+        "gloss": "these kingdoms",
+        "position": 16
+      },
+      {
+        "gloss": "it will crush",
+        "position": 17
+      },
+      {
+        "gloss": "and break apart",
+        "position": 18
+      }
+    ],
+    "translation": "[And a|0] [fourth|1] [kingdom|0] [will be|2] [strong|3] [as iron|4], [for the|6] [very|5] [reason|6] [that|7] [iron|8] [crushes|9] [and shatters|10] [everything|11]. [Like iron|12] [that|13] [breaks things apart|14], [it will crush|17] [and break apart|18] [all|15] [these kingdoms|16]."
+  },
   "source": "ot",
   "verse": 40,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "and a kingdom",
+        "gloss": "And a kingdom",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "AC/Ncfsa",
@@ -43,11 +124,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "it will be",
+        "gloss": "will be",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqi3fs",
-        "root": "היה",
+        "root": "הוא",
         "segments": "תֶּהֱוֵא"
       },
       "position": 2,
@@ -73,14 +154,13 @@
       "analysis": {
         "entry": {
           "existing": "brzl",
-          "sense": "iron",
           "word": 1
         },
-        "gloss": "like iron",
+        "gloss": "as iron",
         "language": "arc",
         "lemma": "פַּרְזֶל",
         "morph": "AR/Ncmsd/Td",
-        "root": "ברזל",
+        "root": "פרזל",
         "segments": "כְּ/פַרְזְלָ/א"
       },
       "position": 4,
@@ -92,11 +172,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "as to",
+        "gloss": "very",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AC/C",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּ/ל"
       },
       "position": 5,
@@ -108,7 +188,7 @@
           "existing": "qbl",
           "word": 2
         },
-        "gloss": "because",
+        "gloss": "for the reason",
         "language": "arc",
         "lemma": "קֳבֵל",
         "morph": "AC",
@@ -128,7 +208,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 7,
@@ -138,14 +218,13 @@
       "analysis": {
         "entry": {
           "existing": "brzl",
-          "sense": "iron",
           "word": 1
         },
-        "gloss": "iron the",
+        "gloss": "iron",
         "language": "arc",
         "lemma": "פַּרְזֶל",
         "morph": "ANcmsd/Td",
-        "root": "ברזל",
+        "root": "פרזל",
         "segments": "פַרְזְלָ/א"
       },
       "position": 8,
@@ -159,7 +238,7 @@
           },
           "word": 3
         },
-        "gloss": "is shattering",
+        "gloss": "crushes",
         "language": "arc",
         "lemma": "דְּקַק",
         "morph": "AVhrmsa",
@@ -177,7 +256,7 @@
           },
           "word": 1
         },
-        "gloss": "and is crushing",
+        "gloss": "and shatters",
         "language": "arc",
         "lemma": "חֲשַׁל",
         "morph": "AC/Vqrmsa",
@@ -197,7 +276,7 @@
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "ANcmsd/Td",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כֹּלָּ/א"
       },
       "position": 11,
@@ -207,14 +286,13 @@
       "analysis": {
         "entry": {
           "existing": "brzl",
-          "sense": "iron",
           "word": 1
         },
-        "gloss": "and like iron",
+        "gloss": "Like iron",
         "language": "arc",
         "lemma": "פַּרְזֶל",
         "morph": "AC/R/Ncmsd/Td",
-        "root": "ברזל",
+        "root": "פרזל",
         "segments": "וּ/כְ/פַרְזְלָ/א"
       },
       "position": 12,
@@ -226,11 +304,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 13,
@@ -242,7 +320,7 @@
           "existing": "r33",
           "word": 6
         },
-        "gloss": "is crushing",
+        "gloss": "breaks things apart",
         "language": "arc",
         "lemma": "רְעַע",
         "morph": "AVqrmsa",
@@ -262,7 +340,7 @@
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "ANcmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּל"
       },
       "position": 15,
@@ -275,11 +353,11 @@
           "sense": "these-4",
           "word": 14
         },
-        "gloss": "these",
+        "gloss": "these kingdoms",
         "language": "arc",
         "lemma": "אִלֵּין",
         "morph": "APdxbp",
-        "root": "אלה",
+        "root": "אלינ",
         "segments": "אִלֵּין"
       },
       "position": 16,
@@ -293,7 +371,7 @@
           },
           "word": 3
         },
-        "gloss": "it will shatter",
+        "gloss": "it will crush",
         "language": "arc",
         "lemma": "דְּקַק",
         "morph": "AVhi3fs",
@@ -309,7 +387,7 @@
           "existing": "r33",
           "word": 6
         },
-        "gloss": "so it may crush",
+        "gloss": "and break apart",
         "language": "arc",
         "lemma": "רְעַע",
         "morph": "AC/Vqi3fs",

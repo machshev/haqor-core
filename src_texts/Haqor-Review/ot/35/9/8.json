@@ -1,6 +1,51 @@
 {
   "book": 35,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Yahweh",
+        "position": 0
+      },
+      {
+        "gloss": "to us",
+        "position": 1
+      },
+      {
+        "gloss": "belongs shame",
+        "position": 2
+      },
+      {
+        "gloss": "of face",
+        "position": 3
+      },
+      {
+        "gloss": "to our kings",
+        "position": 4
+      },
+      {
+        "gloss": "our princes",
+        "position": 5
+      },
+      {
+        "gloss": "and our fathers",
+        "position": 6
+      },
+      {
+        "gloss": "because",
+        "position": 7
+      },
+      {
+        "gloss": "we have sinned",
+        "position": 8
+      },
+      {
+        "gloss": "against you",
+        "position": 9
+      }
+    ],
+    "translation": "[Yahweh|0], [to us|1] [belongs shame|2] [of face|3]—[to our kings|4], [our princes|5], [and our fathers|6]—[because|7] [we have sinned|8] [against you|9]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,7 +55,7 @@
           "existing": "yahewaeh",
           "word": 0
         },
-        "gloss": "O Yahweh",
+        "gloss": "Yahweh",
         "language": "he",
         "lemma": "יַהְוֶה",
         "morph": "HNp",
@@ -26,7 +71,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "belongs to us",
+        "gloss": "to us",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp1cp",
@@ -43,7 +88,7 @@
           "sense": "shame",
           "word": 1
         },
-        "gloss": "the shame of",
+        "gloss": "belongs shame",
         "language": "he",
         "lemma": "בֹּשֶׁת",
         "morph": "HNcfsc",
@@ -59,7 +104,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "the faces",
+        "gloss": "of face",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HTd/Ncbpa",
@@ -75,7 +120,7 @@
           "existing": "mlk",
           "word": 0
         },
-        "gloss": "to kings our",
+        "gloss": "to our kings",
         "language": "he",
         "lemma": "מֶלֶךְ",
         "morph": "HR/Ncmpc/Sp1cp",
@@ -91,11 +136,11 @@
           "existing": "crh",
           "word": 0
         },
-        "gloss": "to leaders our",
+        "gloss": "our princes",
         "language": "he",
         "lemma": "שַׂר",
         "morph": "HR/Ncmpc/Sp1cp",
-        "root": "שׂרה",
+        "root": "שׂרר",
         "segments": "לְ/שָׂרֵי/נוּ"
       },
       "position": 5,
@@ -107,7 +152,7 @@
           "existing": "2bh",
           "word": 0
         },
-        "gloss": "and to ancestors our",
+        "gloss": "and our fathers",
         "language": "he",
         "lemma": "אָב",
         "morph": "HC/R/Ncmpc/Sp1cp",
@@ -123,7 +168,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "because",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -155,7 +200,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to you",
+        "gloss": "against you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2fs",

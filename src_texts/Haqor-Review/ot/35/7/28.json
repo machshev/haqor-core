@@ -1,6 +1,75 @@
 {
   "book": 35,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "to",
+        "position": 0
+      },
+      {
+        "gloss": "This brings us",
+        "position": 1
+      },
+      {
+        "gloss": "the end",
+        "position": 2
+      },
+      {
+        "gloss": "of",
+        "position": 3
+      },
+      {
+        "gloss": "the account",
+        "position": 4
+      },
+      {
+        "gloss": "As for me",
+        "position": 5
+      },
+      {
+        "gloss": "Daniel",
+        "position": 6
+      },
+      {
+        "gloss": "greatly",
+        "position": 7
+      },
+      {
+        "gloss": "my thoughts",
+        "position": 8
+      },
+      {
+        "gloss": "terrified me",
+        "position": 9
+      },
+      {
+        "gloss": "and the color",
+        "position": 10
+      },
+      {
+        "gloss": "drained",
+        "position": 11
+      },
+      {
+        "gloss": "from my face",
+        "position": 12
+      },
+      {
+        "gloss": "But the matter",
+        "position": 13
+      },
+      {
+        "gloss": "in my heart",
+        "position": 14
+      },
+      {
+        "gloss": "I kept",
+        "position": 15
+      }
+    ],
+    "translation": "[This brings us|1] [to|0] [the end|2] [of|3] [the account|4]. [As for me|5], [Daniel|6], [my thoughts|8] [terrified me|9] [greatly|7], [and the color|10] [drained|11] [from my face|12]. [But|13] [I kept|15] [the matter|13] [in my heart|14].”"
+  },
   "source": "ot",
   "verse": 28,
   "words": [
@@ -15,7 +84,7 @@
         "language": "arc",
         "lemma": "עַד",
         "morph": "AR",
-        "root": "עדה",
+        "root": "עד",
         "segments": "עַד"
       },
       "position": 0,
@@ -29,7 +98,7 @@
           },
           "word": 1
         },
-        "gloss": "here",
+        "gloss": "This brings us",
         "language": "arc",
         "lemma": "כָּה",
         "morph": "AD",
@@ -46,7 +115,7 @@
           "sense": "end-limit-2",
           "word": 5
         },
-        "gloss": "end the",
+        "gloss": "the end",
         "language": "arc",
         "lemma": "סוֹף",
         "morph": "ANcmsd/Td",
@@ -66,7 +135,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִי"
       },
       "position": 3,
@@ -78,7 +147,7 @@
           "existing": "mll",
           "word": 3
         },
-        "gloss": "matter the",
+        "gloss": "the account",
         "language": "arc",
         "lemma": "מִלָּה",
         "morph": "ANcfsd/Td",
@@ -95,11 +164,11 @@
           "sense": "i-with-the-speaker",
           "word": 5
         },
-        "gloss": "I",
+        "gloss": "As for me",
         "language": "arc",
         "lemma": "אֲנָה",
         "morph": "APp1cs",
-        "root": "אני",
+        "root": "אנה",
         "segments": "אֲנָה"
       },
       "position": 5,
@@ -127,11 +196,11 @@
           "existing": "cgh",
           "word": 4
         },
-        "gloss": "exceedingly",
+        "gloss": "greatly",
         "language": "arc",
         "lemma": "שַׂגִּיא",
         "morph": "AAamsa",
-        "root": "שׂגה",
+        "root": "שׂגיא",
         "segments": "שַׂגִּיא"
       },
       "position": 7,
@@ -144,11 +213,11 @@
           "sense": "thoughts-of-heart",
           "word": 13
         },
-        "gloss": "thoughts my",
+        "gloss": "my thoughts",
         "language": "arc",
         "lemma": "רַעְיוֹן",
         "morph": "ANcmpc/Sp1cs",
-        "root": "רעה",
+        "root": "רעיונ",
         "segments": "רַעְיוֹנַ/י"
       },
       "position": 8,
@@ -160,7 +229,7 @@
           "existing": "bhl",
           "word": 1
         },
-        "gloss": "they alarmed me",
+        "gloss": "terrified me",
         "language": "arc",
         "lemma": "בְּהַל",
         "morph": "AVpi3mp/Sp1cs",
@@ -178,7 +247,7 @@
           },
           "word": 0
         },
-        "gloss": "and brightness my",
+        "gloss": "and the color",
         "language": "arc",
         "lemma": "זִיו",
         "morph": "AC/Ncmpc/Sp1cs",
@@ -196,11 +265,11 @@
           "sense": "be-changed-2",
           "word": 8
         },
-        "gloss": "they were changed",
+        "gloss": "drained",
         "language": "arc",
         "lemma": "שְׁנָא",
         "morph": "AVMi3mp",
-        "root": "שנה",
+        "root": "שנא",
         "segments": "יִשְׁתַּנּוֹן"
       },
       "position": 11,
@@ -212,11 +281,11 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "on me",
+        "gloss": "from my face",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR/Sp1cs",
-        "root": "עלה",
+        "root": "על",
         "segments": "עֲלַ/י"
       },
       "position": 12,
@@ -228,7 +297,7 @@
           "existing": "mll",
           "word": 3
         },
-        "gloss": "and matter the",
+        "gloss": "But the matter",
         "language": "arc",
         "lemma": "מִלָּה",
         "morph": "AC/Ncfsd/Td",
@@ -245,7 +314,7 @@
           "sense": "arc-heart-kept",
           "word": 3
         },
-        "gloss": "in heart my",
+        "gloss": "in my heart",
         "language": "arc",
         "lemma": "לֵב",
         "morph": "AR/Ncmsc/Sp1cs",
@@ -263,7 +332,7 @@
           },
           "word": 2
         },
-        "gloss": "I have kept",
+        "gloss": "I kept",
         "language": "arc",
         "lemma": "נְטַר",
         "morph": "AVqp1cs",

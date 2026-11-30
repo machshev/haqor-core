@@ -1,6 +1,63 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "You",
+        "position": 0
+      },
+      {
+        "gloss": "O king",
+        "position": 1
+      },
+      {
+        "gloss": "are king of",
+        "position": 2
+      },
+      {
+        "gloss": "kings",
+        "position": 3
+      },
+      {
+        "gloss": "for",
+        "position": 4
+      },
+      {
+        "gloss": "the God of",
+        "position": 5
+      },
+      {
+        "gloss": "heaven",
+        "position": 6
+      },
+      {
+        "gloss": "the kingdom",
+        "position": 7
+      },
+      {
+        "gloss": "the power",
+        "position": 8
+      },
+      {
+        "gloss": "the strength",
+        "position": 9
+      },
+      {
+        "gloss": "and the glory",
+        "position": 10
+      },
+      {
+        "gloss": "has given",
+        "position": 11
+      },
+      {
+        "gloss": "you",
+        "position": 12
+      }
+    ],
+    "translation": "[You|0], [O king|1], [are king of|2] [kings|3], [for|4] [the God of|5] [heaven|6] [has given|11] [you|12] [the kingdom|7], [the power|8], [the strength|9], [and the glory|10]."
+  },
   "source": "ot",
   "verse": 37,
   "words": [
@@ -11,11 +68,11 @@
           "sense": "you-are-the-man",
           "word": 4
         },
-        "gloss": "thou",
+        "gloss": "You",
         "language": "arc",
         "lemma": "אַנְתְּ",
         "morph": "APp2ms",
-        "root": "אנת",
+        "root": "אנתה",
         "segments": "אַנְתְּה"
       },
       "position": 0,
@@ -25,10 +82,9 @@
       "analysis": {
         "entry": {
           "existing": "mlk",
-          "sense": "king-2",
           "word": 8
         },
-        "gloss": "king O",
+        "gloss": "O king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -42,10 +98,9 @@
       "analysis": {
         "entry": {
           "existing": "mlk",
-          "sense": "king-2",
           "word": 8
         },
-        "gloss": "are the king of",
+        "gloss": "are king of",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsc",
@@ -59,10 +114,9 @@
       "analysis": {
         "entry": {
           "existing": "mlk",
-          "sense": "king-2",
           "word": 8
         },
-        "gloss": "kings the",
+        "gloss": "kings",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmpd/Td",
@@ -78,11 +132,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "whom",
+        "gloss": "for",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 4,
@@ -111,11 +165,11 @@
           "existing": "xmh",
           "word": 1
         },
-        "gloss": "heavens the",
+        "gloss": "heaven",
         "language": "arc",
         "lemma": "שְׁמַיִן",
         "morph": "ANcmpd/Td",
-        "root": "שמה",
+        "root": "שמינ",
         "segments": "שְׁמַיָּ/א"
       },
       "position": 6,
@@ -127,7 +181,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "kingdom the",
+        "gloss": "the kingdom",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "ANcfsd/Td",
@@ -145,7 +199,7 @@
           },
           "word": 4
         },
-        "gloss": "power the",
+        "gloss": "the power",
         "language": "arc",
         "lemma": "חֵסֶן",
         "morph": "ANcmsd/Td",
@@ -163,7 +217,7 @@
           },
           "word": 4
         },
-        "gloss": "and strength the",
+        "gloss": "the strength",
         "language": "arc",
         "lemma": "תְּקֹף",
         "morph": "AC/Ncmsd/Td",
@@ -180,7 +234,7 @@
           "sense": "honour",
           "word": 3
         },
-        "gloss": "and honor the",
+        "gloss": "and the glory",
         "language": "arc",
         "lemma": "יְקָר",
         "morph": "AC/Ncmsd/Td",
@@ -196,7 +250,7 @@
           "existing": "yhb",
           "word": 1
         },
-        "gloss": "he has given",
+        "gloss": "has given",
         "language": "arc",
         "lemma": "יְהַב",
         "morph": "AVqp3ms",
@@ -212,7 +266,7 @@
           "existing": "l",
           "word": 2
         },
-        "gloss": "to you",
+        "gloss": "you",
         "language": "arc",
         "lemma": "לְ",
         "morph": "AR/Sp2ms",

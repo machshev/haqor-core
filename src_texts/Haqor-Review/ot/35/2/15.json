@@ -1,6 +1,83 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He addressed",
+        "position": 0
+      },
+      {
+        "gloss": "and said",
+        "position": 1
+      },
+      {
+        "gloss": "Arioch",
+        "position": 2
+      },
+      {
+        "gloss": "the officer",
+        "position": 3
+      },
+      {
+        "gloss": "of",
+        "position": 4
+      },
+      {
+        "gloss": "the king",
+        "position": 5
+      },
+      {
+        "gloss": "For",
+        "position": 6
+      },
+      {
+        "gloss": "what reason",
+        "position": 7
+      },
+      {
+        "gloss": "is the decree",
+        "position": 8
+      },
+      {
+        "gloss": "so harsh",
+        "position": 9
+      },
+      {
+        "gloss": "from",
+        "position": 10
+      },
+      {
+        "gloss": "the presence of",
+        "position": 11
+      },
+      {
+        "gloss": "the king",
+        "position": 12
+      },
+      {
+        "gloss": "Then",
+        "position": 13
+      },
+      {
+        "gloss": "the matter",
+        "position": 14
+      },
+      {
+        "gloss": "made known",
+        "position": 15
+      },
+      {
+        "gloss": "Arioch",
+        "position": 16
+      },
+      {
+        "gloss": "to Daniel",
+        "position": 17
+      }
+    ],
+    "translation": "[He addressed|0] [Arioch|2], [the officer|3] [of|4] [the king|5], [and said|1], “[For|6] [what reason|7] [is the decree|8] [from|10] [the presence of|11] [the king|12] [so harsh|9]?” [Then|13] [Arioch|16] [made|15] [the matter|14] [known|15] [to Daniel|17]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +87,7 @@
           "existing": "3nh",
           "word": 8
         },
-        "gloss": "he was replying",
+        "gloss": "He addressed",
         "language": "arc",
         "lemma": "עֲנָה",
         "morph": "AVqrmsa",
@@ -26,7 +103,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "and he was saying",
+        "gloss": "and said",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AC/Vqrmsa",
@@ -42,7 +119,7 @@
           "existing": "2areywoke",
           "word": 0
         },
-        "gloss": "to Arioch",
+        "gloss": "Arioch",
         "language": "arc",
         "lemma": "אַרְיוֹךְ",
         "morph": "AR/Np",
@@ -59,7 +136,7 @@
           "existing": "xl6",
           "word": 2
         },
-        "gloss": "captain the",
+        "gloss": "the officer",
         "language": "arc",
         "lemma": "שַׁלִּיט",
         "morph": "AAamsd/Td",
@@ -79,7 +156,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִי"
       },
       "position": 4,
@@ -91,7 +168,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -107,11 +184,11 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "on",
+        "gloss": "For",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 6,
@@ -124,7 +201,7 @@
           "sense": "why",
           "word": 1
         },
-        "gloss": "what?",
+        "gloss": "what reason",
         "language": "arc",
         "lemma": "מָה",
         "morph": "ATi",
@@ -140,7 +217,7 @@
           "existing": "dt",
           "word": 1
         },
-        "gloss": "is decree the",
+        "gloss": "is the decree",
         "language": "arc",
         "lemma": "דָּת",
         "morph": "ANcfsd/Td",
@@ -158,7 +235,7 @@
           },
           "word": 0
         },
-        "gloss": "harsh",
+        "gloss": "so harsh",
         "language": "arc",
         "lemma": "חֲצַף",
         "morph": "AVhrfsa",
@@ -190,7 +267,7 @@
           "existing": "qdm",
           "word": 2
         },
-        "gloss": "before",
+        "gloss": "the presence of",
         "language": "arc",
         "lemma": "קֳדָם",
         "morph": "AR",
@@ -206,7 +283,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -222,11 +299,11 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AD",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "אֱדַיִן"
       },
       "position": 13,
@@ -238,7 +315,7 @@
           "existing": "mll",
           "word": 3
         },
-        "gloss": "matter the",
+        "gloss": "the matter",
         "language": "arc",
         "lemma": "מִלָּה",
         "morph": "ANcfsd/Td",
@@ -254,7 +331,7 @@
           "existing": "yd3",
           "word": 9
         },
-        "gloss": "he made known",
+        "gloss": "made known",
         "language": "arc",
         "lemma": "יְדַע",
         "morph": "AVhp3ms",

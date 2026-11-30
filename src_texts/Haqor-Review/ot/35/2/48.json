@@ -1,6 +1,91 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "the king",
+        "position": 1
+      },
+      {
+        "gloss": "Daniel",
+        "position": 2
+      },
+      {
+        "gloss": "promoted",
+        "position": 3
+      },
+      {
+        "gloss": "and gifts",
+        "position": 4
+      },
+      {
+        "gloss": "great",
+        "position": 5
+      },
+      {
+        "gloss": "many",
+        "position": 6
+      },
+      {
+        "gloss": "gave",
+        "position": 7
+      },
+      {
+        "gloss": "him",
+        "position": 8
+      },
+      {
+        "gloss": "He made him ruler",
+        "position": 9
+      },
+      {
+        "gloss": "over",
+        "position": 10
+      },
+      {
+        "gloss": "the whole",
+        "position": 11
+      },
+      {
+        "gloss": "province of",
+        "position": 12
+      },
+      {
+        "gloss": "Babylon",
+        "position": 13
+      },
+      {
+        "gloss": "and chief",
+        "position": 14
+      },
+      {
+        "gloss": "prefect",
+        "position": 15
+      },
+      {
+        "gloss": "over",
+        "position": 16
+      },
+      {
+        "gloss": "all",
+        "position": 17
+      },
+      {
+        "gloss": "the wise men of",
+        "position": 18
+      },
+      {
+        "gloss": "Babylon",
+        "position": 19
+      }
+    ],
+    "translation": "[Then|0] [the king|1] [promoted|3] [Daniel|2] [and|4] [gave|7] [him|8] [many|6] [great|5] [gifts|4]. [He made him ruler|9] [over|10] [the whole|11] [province of|12] [Babylon|13] [and chief|14] [prefect|15] [over|16] [all|17] [the wise men of|18] [Babylon|19]."
+  },
   "source": "ot",
   "verse": 48,
   "words": [
@@ -10,11 +95,11 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AD",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "אֱדַיִן"
       },
       "position": 0,
@@ -26,7 +111,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -42,7 +127,7 @@
           "existing": "ddaani2eel",
           "word": 0
         },
-        "gloss": "← Daniel",
+        "gloss": "Daniel",
         "language": "arc",
         "lemma": "דָּנִאֵל",
         "morph": "AR/Np",
@@ -59,7 +144,7 @@
           "sense": "make-great-promote",
           "word": 8
         },
-        "gloss": "he made great",
+        "gloss": "promoted",
         "language": "arc",
         "lemma": "רְבָה",
         "morph": "AVpp3ms",
@@ -80,7 +165,7 @@
         "language": "arc",
         "lemma": "מַתְּנָא",
         "morph": "AC/Ncfpa",
-        "root": "נתנ",
+        "root": "מתנא",
         "segments": "וּ/מַתְּנָן"
       },
       "position": 4,
@@ -90,7 +175,6 @@
       "analysis": {
         "entry": {
           "existing": "rbb",
-          "sense": "arc-chief",
           "word": 9
         },
         "gloss": "great",
@@ -113,7 +197,7 @@
         "language": "arc",
         "lemma": "שַׂגִּיא",
         "morph": "AAafpa",
-        "root": "שׂגה",
+        "root": "שׂגיא",
         "segments": "שַׂגִּיאָן"
       },
       "position": 6,
@@ -125,7 +209,7 @@
           "existing": "yhb",
           "word": 1
         },
-        "gloss": "he gave",
+        "gloss": "gave",
         "language": "arc",
         "lemma": "יְהַב",
         "morph": "AVqp3ms",
@@ -141,7 +225,7 @@
           "existing": "l",
           "word": 2
         },
-        "gloss": "to him",
+        "gloss": "him",
         "language": "arc",
         "lemma": "לְ",
         "morph": "AR/Sp3ms",
@@ -159,7 +243,7 @@
           },
           "word": 5
         },
-        "gloss": "and he made ruler him",
+        "gloss": "He made him ruler",
         "language": "arc",
         "lemma": "שְׁלֵט",
         "morph": "AC/Vhp3ms/Sp3ms",
@@ -173,14 +257,13 @@
       "analysis": {
         "entry": {
           "existing": "3lh",
-          "sense": "on-over",
           "word": 13
         },
         "gloss": "over",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 10,
@@ -192,11 +275,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "all",
+        "gloss": "the whole",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "ANcmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּל"
       },
       "position": 11,
@@ -209,11 +292,11 @@
           "sense": "arc-medinah-province",
           "word": 8
         },
-        "gloss": "the province of",
+        "gloss": "province of",
         "language": "arc",
         "lemma": "מְדִינָה",
         "morph": "ANcfsc",
-        "root": "דינ",
+        "root": "מדינה",
         "segments": "מְדִינַת"
       },
       "position": 12,
@@ -240,10 +323,9 @@
       "analysis": {
         "entry": {
           "existing": "rbb",
-          "sense": "arc-chief",
           "word": 9
         },
-        "gloss": "and chief of",
+        "gloss": "and chief",
         "language": "arc",
         "lemma": "רַב",
         "morph": "AC/Aamsc",
@@ -261,7 +343,7 @@
           },
           "word": 1
         },
-        "gloss": "prefects",
+        "gloss": "prefect",
         "language": "arc",
         "lemma": "סְגַן",
         "morph": "ANcmpa",
@@ -275,14 +357,13 @@
       "analysis": {
         "entry": {
           "existing": "3lh",
-          "sense": "on-over",
           "word": 13
         },
         "gloss": "over",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 16,
@@ -298,7 +379,7 @@
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "ANcmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּל"
       },
       "position": 17,
@@ -315,7 +396,7 @@
         "language": "arc",
         "lemma": "חַכִּים",
         "morph": "ANcmpc",
-        "root": "חכמ",
+        "root": "חכימ",
         "segments": "חַכִּימֵי"
       },
       "position": 18,

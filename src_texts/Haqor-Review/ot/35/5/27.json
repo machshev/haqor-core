@@ -1,6 +1,31 @@
 {
   "book": 35,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "TEKEL",
+        "position": 0
+      },
+      {
+        "gloss": "you have been weighed",
+        "position": 1
+      },
+      {
+        "gloss": "on the scales",
+        "position": 2
+      },
+      {
+        "gloss": "and found",
+        "position": 3
+      },
+      {
+        "gloss": "wanting",
+        "position": 4
+      }
+    ],
+    "translation": "[TEKEL|0]: [you have been weighed|1] [on the scales|2] [and found|3] [wanting|4]."
+  },
   "source": "ot",
   "verse": 27,
   "words": [
@@ -11,11 +36,11 @@
           "sense": "tekel",
           "word": 4
         },
-        "gloss": "teqel",
+        "gloss": "TEKEL",
         "language": "arc",
         "lemma": "תְּקֵל",
         "morph": "ANxxxa",
-        "root": "שקל",
+        "root": "תקל",
         "segments": "תְּקֵל"
       },
       "position": 0,
@@ -32,7 +57,7 @@
         "language": "arc",
         "lemma": "תְּקַל",
         "morph": "AVQi2ms",
-        "root": "שקל",
+        "root": "תקל",
         "segments": "תְּקִילְתָּה"
       },
       "position": 1,
@@ -45,11 +70,11 @@
           "sense": "weighed-wanting",
           "word": 3
         },
-        "gloss": "in scales the",
+        "gloss": "on the scales",
         "language": "arc",
         "lemma": "מֹאזַנְיָא",
         "morph": "AR/Ncmpd/Td",
-        "root": "אזנ",
+        "root": "מאזניא",
         "segments": "בְ/מֹאזַנְיָ/א"
       },
       "position": 2,
@@ -61,7 +86,7 @@
           "existing": "xk7",
           "word": 2
         },
-        "gloss": "and you have been found",
+        "gloss": "and found",
         "language": "arc",
         "lemma": "שְׁכַח",
         "morph": "AC/Vup2ms",
@@ -78,7 +103,7 @@
           "sense": "deficient",
           "word": 6
         },
-        "gloss": "lacking",
+        "gloss": "wanting",
         "language": "arc",
         "lemma": "חַסִּיר",
         "morph": "AAamsa",

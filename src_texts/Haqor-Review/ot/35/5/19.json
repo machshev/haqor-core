@@ -1,6 +1,147 @@
 {
   "book": 35,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Because of",
+        "position": 0
+      },
+      {
+        "gloss": "the greatness",
+        "position": 1
+      },
+      {
+        "gloss": "that",
+        "position": 2
+      },
+      {
+        "gloss": "he gave",
+        "position": 3
+      },
+      {
+        "gloss": "him",
+        "position": 4
+      },
+      {
+        "gloss": "all",
+        "position": 5
+      },
+      {
+        "gloss": "peoples",
+        "position": 6
+      },
+      {
+        "gloss": "nations",
+        "position": 7
+      },
+      {
+        "gloss": "and language groups",
+        "position": 8
+      },
+      {
+        "gloss": "were",
+        "position": 9
+      },
+      {
+        "gloss": "trembling",
+        "position": 10
+      },
+      {
+        "gloss": "and quaking",
+        "position": 11
+      },
+      {
+        "gloss": "in",
+        "position": 12
+      },
+      {
+        "gloss": "his presence",
+        "position": 13
+      },
+      {
+        "gloss": "Anyone",
+        "position": 14
+      },
+      {
+        "gloss": "he",
+        "position": 15
+      },
+      {
+        "gloss": "wished",
+        "position": 16
+      },
+      {
+        "gloss": "he would",
+        "position": 17
+      },
+      {
+        "gloss": "kill",
+        "position": 18
+      },
+      {
+        "gloss": "and anyone",
+        "position": 19
+      },
+      {
+        "gloss": "he",
+        "position": 20
+      },
+      {
+        "gloss": "wished",
+        "position": 21
+      },
+      {
+        "gloss": "he would",
+        "position": 22
+      },
+      {
+        "gloss": "keep alive",
+        "position": 23
+      },
+      {
+        "gloss": "Anyone",
+        "position": 24
+      },
+      {
+        "gloss": "he",
+        "position": 25
+      },
+      {
+        "gloss": "wished",
+        "position": 26
+      },
+      {
+        "gloss": "he would",
+        "position": 27
+      },
+      {
+        "gloss": "raise up",
+        "position": 28
+      },
+      {
+        "gloss": "and anyone",
+        "position": 29
+      },
+      {
+        "gloss": "he",
+        "position": 30
+      },
+      {
+        "gloss": "wished",
+        "position": 31
+      },
+      {
+        "gloss": "he would",
+        "position": 32
+      },
+      {
+        "gloss": "bring low",
+        "position": 33
+      }
+    ],
+    "translation": "[Because of|0] [the greatness|1] [that|2] [he gave|3] [him|4], [all|5] [peoples|6], [nations|7] [and language groups|8] [were|9] [trembling|10] [and quaking|11] [in|12] [his presence|13]. [Anyone|14] [he|15] [wished|16], [he would|17] [kill|18], [and anyone|19] [he|20] [wished|21], [he would|22] [keep alive|23]. [Anyone|24] [he|25] [wished|26], [he would|27] [raise up|28], [and anyone|29] [he|30] [wished|31], [he would|32] [bring low|33]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -8,10 +149,9 @@
       "analysis": {
         "entry": {
           "existing": "mn",
-          "sense": "because-of",
           "word": 1
         },
-        "gloss": "and from",
+        "gloss": "Because of",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AC/R",
@@ -28,11 +168,11 @@
           "sense": "greatness",
           "word": 9
         },
-        "gloss": "greatness the",
+        "gloss": "the greatness",
         "language": "arc",
         "lemma": "רְבוּ",
         "morph": "ANcfsd/Td",
-        "root": "רבה",
+        "root": "רבו",
         "segments": "רְבוּתָ/א"
       },
       "position": 1,
@@ -44,11 +184,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 2,
@@ -76,7 +216,7 @@
           "existing": "l",
           "word": 2
         },
-        "gloss": "to him",
+        "gloss": "him",
         "language": "arc",
         "lemma": "לְ",
         "morph": "AR/Sp3ms",
@@ -96,7 +236,7 @@
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "ANcmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כֹּל"
       },
       "position": 5,
@@ -108,11 +248,11 @@
           "existing": "3mm",
           "word": 4
         },
-        "gloss": "peoples the",
+        "gloss": "peoples",
         "language": "arc",
         "lemma": "עַם",
         "morph": "ANcmpd/Td",
-        "root": "עממ",
+        "root": "עמ",
         "segments": "עַמְמַיָּ/א"
       },
       "position": 6,
@@ -125,11 +265,11 @@
           "sense": "nation-people",
           "word": 4
         },
-        "gloss": "nations the",
+        "gloss": "nations",
         "language": "arc",
         "lemma": "אֻמָּה",
         "morph": "ANcfpd/Td",
-        "root": "אממ",
+        "root": "אמה",
         "segments": "אֻמַיָּ/א"
       },
       "position": 7,
@@ -141,7 +281,7 @@
           "existing": "lxn",
           "word": 2
         },
-        "gloss": "and languages the",
+        "gloss": "and language groups",
         "language": "arc",
         "lemma": "לִשָּׁן",
         "morph": "AC/Ncmpd/Td",
@@ -157,11 +297,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "they were",
+        "gloss": "were",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqp3mp",
-        "root": "היה",
+        "root": "הוא",
         "segments": "הֲווֹ"
       },
       "position": 9,
@@ -193,7 +333,7 @@
           },
           "word": 0
         },
-        "gloss": "and fearing",
+        "gloss": "and quaking",
         "language": "arc",
         "lemma": "דְּחַל",
         "morph": "AC/Vqrmpa",
@@ -207,10 +347,9 @@
       "analysis": {
         "entry": {
           "existing": "mn",
-          "sense": "because-of",
           "word": 1
         },
-        "gloss": "from",
+        "gloss": "in",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AR",
@@ -227,7 +366,7 @@
           "sense": "qodam-before",
           "word": 2
         },
-        "gloss": "before him",
+        "gloss": "his presence",
         "language": "arc",
         "lemma": "קֳדָם",
         "morph": "AR/Sp3ms",
@@ -243,11 +382,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "whom",
+        "gloss": "Anyone",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 14,
@@ -259,11 +398,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "he was",
+        "gloss": "he",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqp3ms",
-        "root": "היה",
+        "root": "הוא",
         "segments": "הֲוָה"
       },
       "position": 15,
@@ -273,10 +412,9 @@
       "analysis": {
         "entry": {
           "existing": "9b2",
-          "sense": "most-high-wills",
           "word": 2
         },
-        "gloss": "pleased",
+        "gloss": "wished",
         "language": "arc",
         "lemma": "צְבָא",
         "morph": "AVqrmsa",
@@ -292,11 +430,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "he was",
+        "gloss": "he would",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqp3ms",
-        "root": "היה",
+        "root": "הוא",
         "segments": "הֲוָא"
       },
       "position": 17,
@@ -310,7 +448,7 @@
           },
           "word": 1
         },
-        "gloss": "killing",
+        "gloss": "kill",
         "language": "arc",
         "lemma": "קְטַל",
         "morph": "AVqrmsa",
@@ -326,11 +464,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "and whom",
+        "gloss": "and anyone",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC/Tr",
-        "root": "זה",
+        "root": "די",
         "segments": "וְ/דִי"
       },
       "position": 19,
@@ -342,11 +480,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "he was",
+        "gloss": "he",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqp3ms",
-        "root": "היה",
+        "root": "הוא",
         "segments": "הֲוָה"
       },
       "position": 20,
@@ -356,10 +494,9 @@
       "analysis": {
         "entry": {
           "existing": "9b2",
-          "sense": "most-high-wills",
           "word": 2
         },
-        "gloss": "pleased",
+        "gloss": "wished",
         "language": "arc",
         "lemma": "צְבָא",
         "morph": "AVqrmsa",
@@ -375,11 +512,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "he was",
+        "gloss": "he would",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqp3ms",
-        "root": "היה",
+        "root": "הוא",
         "segments": "הֲוָה"
       },
       "position": 22,
@@ -392,11 +529,11 @@
           "sense": "arc-let-live",
           "word": 9
         },
-        "gloss": "letting live",
+        "gloss": "keep alive",
         "language": "arc",
         "lemma": "חֲיָא",
         "morph": "AVqrmsa",
-        "root": "חיה",
+        "root": "חיא",
         "segments": "מַחֵא"
       },
       "position": 23,
@@ -408,11 +545,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "and whom",
+        "gloss": "Anyone",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC/Tr",
-        "root": "זה",
+        "root": "די",
         "segments": "וְ/דִי"
       },
       "position": 24,
@@ -424,11 +561,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "he was",
+        "gloss": "he",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqp3ms",
-        "root": "היה",
+        "root": "הוא",
         "segments": "הֲוָה"
       },
       "position": 25,
@@ -438,10 +575,9 @@
       "analysis": {
         "entry": {
           "existing": "9b2",
-          "sense": "most-high-wills",
           "word": 2
         },
-        "gloss": "pleased",
+        "gloss": "wished",
         "language": "arc",
         "lemma": "צְבָא",
         "morph": "AVqrmsa",
@@ -457,11 +593,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "he was",
+        "gloss": "he would",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqp3ms",
-        "root": "היה",
+        "root": "הוא",
         "segments": "הֲוָה"
       },
       "position": 27,
@@ -474,7 +610,7 @@
           "sense": "arc-raise",
           "word": 11
         },
-        "gloss": "lifting up",
+        "gloss": "raise up",
         "language": "arc",
         "lemma": "רוּם",
         "morph": "AVarmsa",
@@ -490,11 +626,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "and whom",
+        "gloss": "and anyone",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC/Tr",
-        "root": "זה",
+        "root": "די",
         "segments": "וְ/דִי"
       },
       "position": 29,
@@ -506,11 +642,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "he was",
+        "gloss": "he",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqp3ms",
-        "root": "היה",
+        "root": "הוא",
         "segments": "הֲוָה"
       },
       "position": 30,
@@ -520,10 +656,9 @@
       "analysis": {
         "entry": {
           "existing": "9b2",
-          "sense": "most-high-wills",
           "word": 2
         },
-        "gloss": "pleased",
+        "gloss": "wished",
         "language": "arc",
         "lemma": "צְבָא",
         "morph": "AVqrmsa",
@@ -539,11 +674,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "he was",
+        "gloss": "he would",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqp3ms",
-        "root": "היה",
+        "root": "הוא",
         "segments": "הֲוָה"
       },
       "position": 32,
@@ -556,7 +691,7 @@
           "sense": "abase",
           "word": 6
         },
-        "gloss": "bringing low",
+        "gloss": "bring low",
         "language": "arc",
         "lemma": "שְׁפֵל",
         "morph": "AVarmsa",

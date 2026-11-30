@@ -1,6 +1,87 @@
 {
   "book": 35,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He called out",
+        "position": 0
+      },
+      {
+        "gloss": "loudly",
+        "position": 1
+      },
+      {
+        "gloss": "as follows",
+        "position": 2
+      },
+      {
+        "gloss": "and spoke",
+        "position": 3
+      },
+      {
+        "gloss": "Cut down",
+        "position": 4
+      },
+      {
+        "gloss": "the tree",
+        "position": 5
+      },
+      {
+        "gloss": "and lop off",
+        "position": 6
+      },
+      {
+        "gloss": "its branches",
+        "position": 7
+      },
+      {
+        "gloss": "Strip away",
+        "position": 8
+      },
+      {
+        "gloss": "its foliage",
+        "position": 9
+      },
+      {
+        "gloss": "and scatter",
+        "position": 10
+      },
+      {
+        "gloss": "its fruit",
+        "position": 11
+      },
+      {
+        "gloss": "Let flee",
+        "position": 12
+      },
+      {
+        "gloss": "the beasts",
+        "position": 13
+      },
+      {
+        "gloss": "from",
+        "position": 14
+      },
+      {
+        "gloss": "beneath it",
+        "position": 15
+      },
+      {
+        "gloss": "and the birds",
+        "position": 16
+      },
+      {
+        "gloss": "from",
+        "position": 17
+      },
+      {
+        "gloss": "its branches",
+        "position": 18
+      }
+    ],
+    "translation": "[He called out|0] [loudly|1] [and spoke|3] [as follows|2]. ‘[Cut down|4] [the tree|5] [and lop off|6] [its branches|7]. [Strip away|8] [its foliage|9] [and scatter|10] [its fruit|11]. [Let|12] [the beasts|13] [flee|12] [from|14] [beneath it|15], [and the birds|16] [from|17] [its branches|18]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -11,7 +92,7 @@
           "sense": "call-out-proclaim",
           "word": 6
         },
-        "gloss": "he was proclaiming",
+        "gloss": "He called out",
         "language": "arc",
         "lemma": "קְרָא",
         "morph": "AVqrmsa",
@@ -28,11 +109,11 @@
           "sense": "strength-force-with-loudly",
           "word": 1
         },
-        "gloss": "with power",
+        "gloss": "loudly",
         "language": "arc",
         "lemma": "חַיִל",
         "morph": "AR/Ncmsa",
-        "root": "חול",
+        "root": "חיל",
         "segments": "בְ/חַיִל"
       },
       "position": 1,
@@ -45,7 +126,7 @@
           "sense": "thus-introducing-speech-or",
           "word": 8
         },
-        "gloss": "and as follows",
+        "gloss": "as follows",
         "language": "arc",
         "lemma": "כֵּן",
         "morph": "AC/D",
@@ -61,7 +142,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "he was saying",
+        "gloss": "and spoke",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AVqrmsa",
@@ -78,7 +159,7 @@
           "sense": "gedad-hew-down",
           "word": 2
         },
-        "gloss": "cut down!",
+        "gloss": "Cut down",
         "language": "arc",
         "lemma": "גְּדַד",
         "morph": "AVqv2mp",
@@ -95,11 +176,11 @@
           "sense": "tree",
           "word": 15
         },
-        "gloss": "tree the",
+        "gloss": "the tree",
         "language": "arc",
         "lemma": "אִילָן",
         "morph": "ANcmsd/Td",
-        "root": "אול",
+        "root": "אילנ",
         "segments": "אִילָנָ/א"
       },
       "position": 5,
@@ -113,7 +194,7 @@
           },
           "word": 3
         },
-        "gloss": "and cut off!",
+        "gloss": "and lop off",
         "language": "arc",
         "lemma": "קְצַץ",
         "morph": "AC/Vpv2mp",
@@ -127,10 +208,9 @@
       "analysis": {
         "entry": {
           "existing": "3np",
-          "sense": "aramaic-bough",
           "word": 1
         },
-        "gloss": "branches its",
+        "gloss": "its branches",
         "language": "arc",
         "lemma": "עֲנַף",
         "morph": "ANcmpc/Sp3ms",
@@ -148,7 +228,7 @@
           },
           "word": 3
         },
-        "gloss": "strip off!",
+        "gloss": "Strip away",
         "language": "arc",
         "lemma": "נְתַר",
         "morph": "AVav2mp",
@@ -166,7 +246,7 @@
           },
           "word": 0
         },
-        "gloss": "foliage its",
+        "gloss": "its foliage",
         "language": "arc",
         "lemma": "עֳפִי",
         "morph": "ANcmsc/Sp3ms",
@@ -184,7 +264,7 @@
           },
           "word": 0
         },
-        "gloss": "and scatter!",
+        "gloss": "and scatter",
         "language": "arc",
         "lemma": "בְּדַר",
         "morph": "AC/Vpv2mp",
@@ -202,7 +282,7 @@
           },
           "word": 2
         },
-        "gloss": "fruit its",
+        "gloss": "its fruit",
         "language": "arc",
         "lemma": "אֵב",
         "morph": "ANcmsc/Sp3ms",
@@ -219,7 +299,7 @@
           "sense": "flee",
           "word": 1
         },
-        "gloss": "let it flee",
+        "gloss": "Let flee",
         "language": "arc",
         "lemma": "נוּד",
         "morph": "AVqi3fs",
@@ -235,11 +315,11 @@
           "existing": "7yh",
           "word": 11
         },
-        "gloss": "animals the",
+        "gloss": "the beasts",
         "language": "arc",
         "lemma": "חֵיוָא",
         "morph": "ANcfsd/Td",
-        "root": "חיה",
+        "root": "חיוא",
         "segments": "חֵיוְתָ/א"
       },
       "position": 13,
@@ -268,11 +348,11 @@
           "sense": "arc-tehot-under",
           "word": 3
         },
-        "gloss": "under it",
+        "gloss": "beneath it",
         "language": "arc",
         "lemma": "תְּחוֹת",
         "morph": "AR/Sp3ms",
-        "root": "תחת",
+        "root": "תחות",
         "segments": "תַּחְתּוֹ/הִי"
       },
       "position": 15,
@@ -284,7 +364,7 @@
           "existing": "9pr",
           "word": 1
         },
-        "gloss": "and birds the",
+        "gloss": "and the birds",
         "language": "arc",
         "lemma": "צְפַר",
         "morph": "AC/Ncfpd/Td",
@@ -314,10 +394,9 @@
       "analysis": {
         "entry": {
           "existing": "3np",
-          "sense": "aramaic-bough",
           "word": 1
         },
-        "gloss": "branches its",
+        "gloss": "its branches",
         "language": "arc",
         "lemma": "עֲנַף",
         "morph": "ANcmsc/Sp3ms",

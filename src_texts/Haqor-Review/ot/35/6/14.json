@@ -1,6 +1,119 @@
 {
   "book": 35,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "they replied",
+        "position": 1
+      },
+      {
+        "gloss": "and declared",
+        "position": 2
+      },
+      {
+        "gloss": "before",
+        "position": 3
+      },
+      {
+        "gloss": "the king",
+        "position": 4
+      },
+      {
+        "gloss": "that",
+        "position": 5
+      },
+      {
+        "gloss": "Daniel",
+        "position": 6
+      },
+      {
+        "gloss": "who was",
+        "position": 7
+      },
+      {
+        "gloss": "one of",
+        "position": 8
+      },
+      {
+        "gloss": "the people",
+        "position": 9
+      },
+      {
+        "gloss": "taken into exile",
+        "position": 10
+      },
+      {
+        "gloss": "from",
+        "position": 11
+      },
+      {
+        "gloss": "Judah",
+        "position": 12
+      },
+      {
+        "gloss": "no",
+        "position": 13
+      },
+      {
+        "gloss": "paid",
+        "position": 14
+      },
+      {
+        "gloss": "to him",
+        "position": 15
+      },
+      {
+        "gloss": "the king",
+        "position": 16
+      },
+      {
+        "gloss": "heed",
+        "position": 17
+      },
+      {
+        "gloss": "or to",
+        "position": 18
+      },
+      {
+        "gloss": "the ban",
+        "position": 19
+      },
+      {
+        "gloss": "that",
+        "position": 20
+      },
+      {
+        "gloss": "he had signed",
+        "position": 21
+      },
+      {
+        "gloss": "but times",
+        "position": 22
+      },
+      {
+        "gloss": "three",
+        "position": 23
+      },
+      {
+        "gloss": "a day",
+        "position": 24
+      },
+      {
+        "gloss": "still made",
+        "position": 25
+      },
+      {
+        "gloss": "his petition",
+        "position": 26
+      }
+    ],
+    "translation": "[Then|0] [they replied|1] [and declared|2] [before|3] [the king|4] [that|5] [Daniel|6], [who was|7] [one of|8] [the people|9] [taken into exile|10] [from|11] [Judah|12], [paid|14] [no|13] [heed|17] [to him|15], [the king|16], [or to|18] [the ban|19] [that|20] [he had signed|21], [but|22] [still made|25] [his petition|26] [three|23] [times|22] [a day|24]."
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -10,11 +123,11 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AR/D",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "בֵּ/אדַיִן"
       },
       "position": 0,
@@ -42,7 +155,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "and were saying",
+        "gloss": "and declared",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AC/Vqrmpa",
@@ -74,7 +187,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -94,7 +207,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 5,
@@ -122,11 +235,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "who",
+        "gloss": "who was",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 7,
@@ -138,7 +251,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "is one of",
+        "gloss": "one of",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AR",
@@ -154,11 +267,11 @@
           "existing": "bnh",
           "word": 3
         },
-        "gloss": "the sons of",
+        "gloss": "the people",
         "language": "arc",
         "lemma": "בַּר",
         "morph": "ANcmpc",
-        "root": "בנה",
+        "root": "בר",
         "segments": "בְּנֵי"
       },
       "position": 9,
@@ -171,11 +284,11 @@
           "sense": "arc-exile",
           "word": 5
         },
-        "gloss": "exile the",
+        "gloss": "taken into exile",
         "language": "arc",
         "lemma": "גָּלוּ",
         "morph": "ANcfsd/Td",
-        "root": "גלה",
+        "root": "גלו",
         "segments": "גָלוּתָ/א"
       },
       "position": 10,
@@ -187,11 +300,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "of",
+        "gloss": "from",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 11,
@@ -219,7 +332,7 @@
           "existing": "l2",
           "word": 3
         },
-        "gloss": "not",
+        "gloss": "no",
         "language": "arc",
         "lemma": "לָא",
         "morph": "ATn",
@@ -236,7 +349,7 @@
           "sense": "arc-regard",
           "word": 1
         },
-        "gloss": "he has set",
+        "gloss": "paid",
         "language": "arc",
         "lemma": "שִׂים",
         "morph": "AVqp3ms",
@@ -252,11 +365,11 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "to you",
+        "gloss": "to him",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR/Sp2ms",
-        "root": "עלה",
+        "root": "על",
         "segments": "עֲלָ/ךְ"
       },
       "position": 15,
@@ -268,7 +381,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king O",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -284,10 +397,11 @@
           "existing": "63m",
           "word": 2
         },
-        "gloss": "discretion",
+        "gloss": "heed",
         "language": "arc",
         "lemma": "טְעֵם",
         "morph": "ANcmsa",
+        "qualifier": "noun",
         "root": "טעמ",
         "segments": "טְעֵם"
       },
@@ -300,11 +414,11 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "and to",
+        "gloss": "or to",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AC/R",
-        "root": "עלה",
+        "root": "על",
         "segments": "וְ/עַל"
       },
       "position": 18,
@@ -316,7 +430,7 @@
           "existing": "2sr",
           "word": 7
         },
-        "gloss": "prohibition the",
+        "gloss": "the ban",
         "language": "arc",
         "lemma": "אֱסָר",
         "morph": "ANcmsd/Td",
@@ -332,11 +446,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 20,
@@ -350,7 +464,7 @@
           },
           "word": 0
         },
-        "gloss": "you signed",
+        "gloss": "he had signed",
         "language": "arc",
         "lemma": "רְשַׁם",
         "morph": "AVqp2ms",
@@ -366,7 +480,7 @@
           "existing": "zmn",
           "word": 0
         },
-        "gloss": "and times",
+        "gloss": "but times",
         "language": "arc",
         "lemma": "זְמַן",
         "morph": "AC/Ncmpa",
@@ -387,7 +501,7 @@
         "language": "arc",
         "lemma": "תְּלָת",
         "morph": "AAcbsa",
-        "root": "שלש",
+        "root": "תלת",
         "segments": "תְּלָתָה"
       },
       "position": 23,
@@ -399,7 +513,7 @@
           "existing": "ywm",
           "word": 2
         },
-        "gloss": "in day the",
+        "gloss": "a day",
         "language": "arc",
         "lemma": "יוֹם",
         "morph": "AR/Ncmsd/Td",
@@ -417,7 +531,7 @@
           },
           "word": 1
         },
-        "gloss": "he is asking",
+        "gloss": "still made",
         "language": "arc",
         "lemma": "בְּעָא",
         "morph": "AVqrmsa",
@@ -435,7 +549,7 @@
           },
           "word": 2
         },
-        "gloss": "petition his",
+        "gloss": "his petition",
         "language": "arc",
         "lemma": "בָּעוּ",
         "morph": "ANcfsc/Sp3ms",

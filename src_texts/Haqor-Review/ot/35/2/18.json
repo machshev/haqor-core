@@ -1,6 +1,83 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "mercy",
+        "position": 0
+      },
+      {
+        "gloss": "so that they might seek",
+        "position": 1
+      },
+      {
+        "gloss": "from",
+        "position": 2
+      },
+      {
+        "gloss": "the presence of",
+        "position": 3
+      },
+      {
+        "gloss": "the God of",
+        "position": 4
+      },
+      {
+        "gloss": "heaven",
+        "position": 5
+      },
+      {
+        "gloss": "concerning",
+        "position": 6
+      },
+      {
+        "gloss": "mystery",
+        "position": 7
+      },
+      {
+        "gloss": "this",
+        "position": 8
+      },
+      {
+        "gloss": "so that",
+        "position": 9
+      },
+      {
+        "gloss": "not",
+        "position": 10
+      },
+      {
+        "gloss": "would be destroyed",
+        "position": 11
+      },
+      {
+        "gloss": "Daniel",
+        "position": 12
+      },
+      {
+        "gloss": "and his companions",
+        "position": 13
+      },
+      {
+        "gloss": "with",
+        "position": 14
+      },
+      {
+        "gloss": "the rest of",
+        "position": 15
+      },
+      {
+        "gloss": "the wise men of",
+        "position": 16
+      },
+      {
+        "gloss": "Babylon",
+        "position": 17
+      }
+    ],
+    "translation": "[so that they might seek|1] [mercy|0] [from|2] [the presence of|3] [the God of|4] [heaven|5] [concerning|6] [this|8] [mystery|7], [so that|9] [Daniel|12] [and his companions|13] [would|11] [not|10] [be destroyed|11] [with|14] [the rest of|15] [the wise men of|16] [Babylon|17]."
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -11,11 +88,11 @@
           "sense": "arc-compassion",
           "word": 6
         },
-        "gloss": "and compassion",
+        "gloss": "mercy",
         "language": "arc",
         "lemma": "רַחֲמִין",
         "morph": "AC/Ncmpa",
-        "root": "רחמ",
+        "root": "רחמינ",
         "segments": "וְ/רַחֲמִין"
       },
       "position": 0,
@@ -29,7 +106,7 @@
           },
           "word": 1
         },
-        "gloss": "to ask",
+        "gloss": "so that they might seek",
         "language": "arc",
         "lemma": "בְּעָא",
         "morph": "AR/Vqc",
@@ -62,7 +139,7 @@
           "sense": "qodam-before",
           "word": 2
         },
-        "gloss": "before",
+        "gloss": "the presence of",
         "language": "arc",
         "lemma": "קֳדָם",
         "morph": "AR",
@@ -94,11 +171,11 @@
           "existing": "xmh",
           "word": 1
         },
-        "gloss": "heavens the",
+        "gloss": "heaven",
         "language": "arc",
         "lemma": "שְׁמַיִן",
         "morph": "ANcmpd/Td",
-        "root": "שמה",
+        "root": "שמינ",
         "segments": "שְׁמַיָּ/א"
       },
       "position": 5,
@@ -115,7 +192,7 @@
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 6,
@@ -129,7 +206,7 @@
           },
           "word": 0
         },
-        "gloss": "secret the",
+        "gloss": "mystery",
         "language": "arc",
         "lemma": "רָז",
         "morph": "ANcmsd/Td",
@@ -151,7 +228,7 @@
         "language": "arc",
         "lemma": "דְּנָה",
         "morph": "APdxms",
-        "root": "זה",
+        "root": "דנה",
         "segments": "דְּנָה"
       },
       "position": 8,
@@ -163,11 +240,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "so that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 9,
@@ -196,7 +273,7 @@
           "sense": "destroy-put-to-death",
           "word": 5
         },
-        "gloss": "they will destroy",
+        "gloss": "would be destroyed",
         "language": "arc",
         "lemma": "אֲבַד",
         "morph": "AVhi3mp",
@@ -229,7 +306,7 @@
           "sense": "companion-2",
           "word": 11
         },
-        "gloss": "and companions his",
+        "gloss": "and his companions",
         "language": "arc",
         "lemma": "חֲבַר",
         "morph": "AC/Ncmpc/Sp3ms",
@@ -250,7 +327,7 @@
         "language": "arc",
         "lemma": "עִם",
         "morph": "AR",
-        "root": "עממ",
+        "root": "עמ",
         "segments": "עִם"
       },
       "position": 14,
@@ -284,7 +361,7 @@
         "language": "arc",
         "lemma": "חַכִּים",
         "morph": "ANcmpc",
-        "root": "חכמ",
+        "root": "חכימ",
         "segments": "חַכִּימֵי"
       },
       "position": 16,

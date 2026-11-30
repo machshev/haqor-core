@@ -1,6 +1,59 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "spoke",
+        "position": 0
+      },
+      {
+        "gloss": "The Chaldeans",
+        "position": 1
+      },
+      {
+        "gloss": "to the king",
+        "position": 2
+      },
+      {
+        "gloss": "in Aramaic",
+        "position": 3
+      },
+      {
+        "gloss": "O king",
+        "position": 4
+      },
+      {
+        "gloss": "forever",
+        "position": 5
+      },
+      {
+        "gloss": "live",
+        "position": 6
+      },
+      {
+        "gloss": "Tell",
+        "position": 7
+      },
+      {
+        "gloss": "the dream",
+        "position": 8
+      },
+      {
+        "gloss": "your servant",
+        "position": 9
+      },
+      {
+        "gloss": "and the interpretation",
+        "position": 10
+      },
+      {
+        "gloss": "we will reveal",
+        "position": 11
+      }
+    ],
+    "translation": "[The Chaldeans|1] [spoke|0] [to the king|2] [in Aramaic|3]. “[O king|4], [live|6] [forever|5]! [Tell|7] [your servant|9] [the dream|8], [and|10] [we will reveal|11] [the interpretation|10].”"
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -10,7 +63,7 @@
           "existing": "dbr",
           "word": 1
         },
-        "gloss": "and they spoke",
+        "gloss": "spoke",
         "language": "he",
         "lemma": "דָּבַר",
         "morph": "HC/Vpw3mp",
@@ -26,7 +79,7 @@
           "existing": "kkaceddiy",
           "word": 0
         },
-        "gloss": "the Chaldeans",
+        "gloss": "The Chaldeans",
         "language": "he",
         "lemma": "כַּשְׂדִּי",
         "morph": "HTd/Ngmpa",
@@ -60,7 +113,7 @@
           "sense": "in-aramaic",
           "word": 3
         },
-        "gloss": "Aramaic",
+        "gloss": "in Aramaic",
         "language": "he",
         "lemma": "אֲרָמִית",
         "morph": "HNgfsa",
@@ -76,7 +129,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king O",
+        "gloss": "O king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -93,7 +146,7 @@
           "sense": "for-ever-to-the",
           "word": 2
         },
-        "gloss": "for ever",
+        "gloss": "forever",
         "language": "arc",
         "lemma": "עָלַם",
         "morph": "AR/Ncmpa",
@@ -110,11 +163,11 @@
           "sense": "arc-live",
           "word": 9
         },
-        "gloss": "live!",
+        "gloss": "live",
         "language": "arc",
         "lemma": "חֲיָא",
         "morph": "AVqv2ms",
-        "root": "חיה",
+        "root": "חיא",
         "segments": "חֱיִי"
       },
       "position": 6,
@@ -126,7 +179,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "tell!",
+        "gloss": "Tell",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AVqv2ms",
@@ -143,7 +196,7 @@
           "sense": "dream-3",
           "word": 2
         },
-        "gloss": "dream the",
+        "gloss": "the dream",
         "language": "arc",
         "lemma": "חֵלֶם",
         "morph": "ANcmsd/Td",
@@ -159,7 +212,7 @@
           "existing": "3bd",
           "word": 8
         },
-        "gloss": "to servant your",
+        "gloss": "your servant",
         "language": "arc",
         "lemma": "עֲבֵד",
         "morph": "AR/Ncmsc/Sp2ms",
@@ -175,7 +228,7 @@
           "existing": "pxr",
           "word": 1
         },
-        "gloss": "and interpretation the",
+        "gloss": "and the interpretation",
         "language": "arc",
         "lemma": "פְּשַׁר",
         "morph": "AC/Ncmsd/Td",
@@ -192,7 +245,7 @@
           "sense": "declare",
           "word": 2
         },
-        "gloss": "we will declare",
+        "gloss": "we will reveal",
         "language": "arc",
         "lemma": "חֲוָה",
         "morph": "AVpi1cp",

@@ -1,6 +1,51 @@
 {
   "book": 35,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "watching",
+        "position": 0
+      },
+      {
+        "gloss": "I was",
+        "position": 1
+      },
+      {
+        "gloss": "as horn",
+        "position": 2
+      },
+      {
+        "gloss": "that",
+        "position": 3
+      },
+      {
+        "gloss": "waged",
+        "position": 4
+      },
+      {
+        "gloss": "war",
+        "position": 5
+      },
+      {
+        "gloss": "against",
+        "position": 6
+      },
+      {
+        "gloss": "the holy ones",
+        "position": 7
+      },
+      {
+        "gloss": "and prevailed",
+        "position": 8
+      },
+      {
+        "gloss": "over them",
+        "position": 9
+      }
+    ],
+    "translation": "[I was|1] [watching|0] [as|2] [that|3] [horn|2] [waged|4] [war|5] [against|6] [the holy ones|7] [and prevailed|8] [over them|9],"
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -11,7 +56,7 @@
           "sense": "aramaic-see-vision",
           "word": 1
         },
-        "gloss": "seeing",
+        "gloss": "watching",
         "language": "arc",
         "lemma": "חֲזָה",
         "morph": "AVqrmsa",
@@ -31,7 +76,7 @@
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqp1cs",
-        "root": "היה",
+        "root": "הוא",
         "segments": "הֲוֵית"
       },
       "position": 1,
@@ -43,7 +88,7 @@
           "existing": "qrn",
           "word": 2
         },
-        "gloss": "and horn the",
+        "gloss": "as horn",
         "language": "arc",
         "lemma": "קֶרֶן",
         "morph": "AC/Ncfsd/Td",
@@ -60,11 +105,11 @@
           "sense": "that",
           "word": 9
         },
-        "gloss": "this",
+        "gloss": "that",
         "language": "arc",
         "lemma": "דִּכֵּן",
         "morph": "APdxcs",
-        "root": "זה",
+        "root": "דכנ",
         "segments": "דִכֵּן"
       },
       "position": 3,
@@ -77,7 +122,7 @@
           "sense": "make-do",
           "word": 7
         },
-        "gloss": "was making",
+        "gloss": "waged",
         "language": "arc",
         "lemma": "עֲבַד",
         "morph": "AVqrfsa",
@@ -111,11 +156,11 @@
           "sense": "with",
           "word": 5
         },
-        "gloss": "with",
+        "gloss": "against",
         "language": "arc",
         "lemma": "עִם",
         "morph": "AR",
-        "root": "עממ",
+        "root": "עמ",
         "segments": "עִם"
       },
       "position": 6,
@@ -132,7 +177,7 @@
         "language": "arc",
         "lemma": "קַדִּישׁ",
         "morph": "AAampa",
-        "root": "קדש",
+        "root": "קדיש",
         "segments": "קַדִּישִׁין"
       },
       "position": 7,
@@ -145,7 +190,7 @@
           "sense": "arc-prevail",
           "word": 1
         },
-        "gloss": "and it was prevailing",
+        "gloss": "and prevailed",
         "language": "arc",
         "lemma": "יְכִל",
         "morph": "AC/Vqrfsa",
@@ -161,7 +206,7 @@
           "existing": "l",
           "word": 2
         },
-        "gloss": "to them",
+        "gloss": "over them",
         "language": "arc",
         "lemma": "לְ",
         "morph": "AR/Sp3mp",

@@ -1,6 +1,83 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "responded",
+        "position": 0
+      },
+      {
+        "gloss": "Daniel",
+        "position": 1
+      },
+      {
+        "gloss": "and said",
+        "position": 2
+      },
+      {
+        "gloss": "May be",
+        "position": 3
+      },
+      {
+        "gloss": "the name",
+        "position": 4
+      },
+      {
+        "gloss": "of",
+        "position": 5
+      },
+      {
+        "gloss": "God",
+        "position": 6
+      },
+      {
+        "gloss": "blessed",
+        "position": 7
+      },
+      {
+        "gloss": "from",
+        "position": 8
+      },
+      {
+        "gloss": "age",
+        "position": 9
+      },
+      {
+        "gloss": "to",
+        "position": 10
+      },
+      {
+        "gloss": "age",
+        "position": 11
+      },
+      {
+        "gloss": "for",
+        "position": 12
+      },
+      {
+        "gloss": "wisdom",
+        "position": 13
+      },
+      {
+        "gloss": "and power",
+        "position": 14
+      },
+      {
+        "gloss": "that",
+        "position": 15
+      },
+      {
+        "gloss": "to him belong",
+        "position": 16
+      },
+      {
+        "gloss": "it is",
+        "position": 17
+      }
+    ],
+    "translation": "[Daniel|1] [responded|0] [and said|2], “[May|3] [the name|4] [of|5] [God|6] [be|3] [blessed|7] [from|8] [age|9] [to|10] [age|11], [for|12] [it is|17] [to him|16] [that|15] [wisdom|13] [and power|14] [belong|16]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -11,7 +88,7 @@
           "sense": "answer-speak-in-response",
           "word": 8
         },
-        "gloss": "was replying",
+        "gloss": "responded",
         "language": "arc",
         "lemma": "עֲנָה",
         "morph": "AVqrmsa",
@@ -43,7 +120,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "and was saying",
+        "gloss": "and said",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AC/Vqrmsa",
@@ -60,11 +137,11 @@
           "sense": "be-become-2",
           "word": 2
         },
-        "gloss": "let it be",
+        "gloss": "May be",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqi3ms",
-        "root": "היה",
+        "root": "הוא",
         "segments": "לֶהֱוֵא"
       },
       "position": 3,
@@ -77,7 +154,7 @@
           "sense": "name-invoked-or-blessed",
           "word": 2
         },
-        "gloss": "name his",
+        "gloss": "the name",
         "language": "arc",
         "lemma": "שֻׁם",
         "morph": "ANcmsc/Sp3ms",
@@ -91,14 +168,13 @@
       "analysis": {
         "entry": {
           "existing": "zh",
-          "sense": "of-marking-the-owner",
           "word": 10
         },
         "gloss": "of",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 5,
@@ -110,7 +186,7 @@
           "existing": "2lh",
           "word": 12
         },
-        "gloss": "true God the",
+        "gloss": "God",
         "language": "arc",
         "lemma": "אֱלָהּ",
         "morph": "ANcmsd/Td",
@@ -127,7 +203,7 @@
           "sense": "arc-bless-god",
           "word": 4
         },
-        "gloss": "be blessed",
+        "gloss": "blessed",
         "language": "arc",
         "lemma": "בְּרַךְ",
         "morph": "AVpsmsa",
@@ -158,10 +234,9 @@
       "analysis": {
         "entry": {
           "existing": "3lm",
-          "sense": "for-ever-to-the",
           "word": 2
         },
-        "gloss": "antiquity",
+        "gloss": "age",
         "language": "arc",
         "lemma": "עָלַם",
         "morph": "ANcmsd/Td",
@@ -178,11 +253,11 @@
           "sense": "arc-ad-forever",
           "word": 5
         },
-        "gloss": "and to",
+        "gloss": "to",
         "language": "arc",
         "lemma": "עַד",
         "morph": "AC/R",
-        "root": "עדה",
+        "root": "עד",
         "segments": "וְ/עַד"
       },
       "position": 10,
@@ -192,10 +267,9 @@
       "analysis": {
         "entry": {
           "existing": "3lm",
-          "sense": "for-ever-to-the",
           "word": 2
         },
-        "gloss": "perpetuity",
+        "gloss": "age",
         "language": "arc",
         "lemma": "עָלַם",
         "morph": "ANcmsd/Td",
@@ -209,14 +283,13 @@
       "analysis": {
         "entry": {
           "existing": "zh",
-          "sense": "of-marking-the-owner",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "for",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 12,
@@ -233,7 +306,7 @@
         "language": "arc",
         "lemma": "חׇכְמָה",
         "morph": "ANcfsd/Td",
-        "root": "חכמ",
+        "root": "חכמה",
         "segments": "חָכְמְתָ/א"
       },
       "position": 13,
@@ -261,14 +334,13 @@
       "analysis": {
         "entry": {
           "existing": "zh",
-          "sense": "of-marking-the-owner",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 15,
@@ -280,7 +352,7 @@
           "existing": "l",
           "word": 2
         },
-        "gloss": "is to him",
+        "gloss": "to him belong",
         "language": "arc",
         "lemma": "לְ",
         "morph": "AR/Sp3ms",
@@ -296,7 +368,7 @@
           "existing": "hw2",
           "word": 4
         },
-        "gloss": "it",
+        "gloss": "it is",
         "language": "arc",
         "lemma": "הוּא",
         "morph": "ATa",

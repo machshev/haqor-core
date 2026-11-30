@@ -1,6 +1,83 @@
 {
   "book": 35,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "watching",
+        "position": 0
+      },
+      {
+        "gloss": "I was",
+        "position": 1
+      },
+      {
+        "gloss": "in the visions of",
+        "position": 2
+      },
+      {
+        "gloss": "the night",
+        "position": 3
+      },
+      {
+        "gloss": "and there",
+        "position": 4
+      },
+      {
+        "gloss": "with",
+        "position": 5
+      },
+      {
+        "gloss": "the clouds of",
+        "position": 6
+      },
+      {
+        "gloss": "heaven",
+        "position": 7
+      },
+      {
+        "gloss": "one like a son of",
+        "position": 8
+      },
+      {
+        "gloss": "man",
+        "position": 9
+      },
+      {
+        "gloss": "coming",
+        "position": 10
+      },
+      {
+        "gloss": "was",
+        "position": 11
+      },
+      {
+        "gloss": "He up to",
+        "position": 12
+      },
+      {
+        "gloss": "the Ancient of",
+        "position": 13
+      },
+      {
+        "gloss": "Days",
+        "position": 14
+      },
+      {
+        "gloss": "came",
+        "position": 15
+      },
+      {
+        "gloss": "in his presence",
+        "position": 16
+      },
+      {
+        "gloss": "and they presented him",
+        "position": 17
+      }
+    ],
+    "translation": "[I was|1] [watching|0] [in the visions of|2] [the night|3], [and there|4] [was|11] [one like a son of|8] [man|9], [coming|10] [with|5] [the clouds of|6] [heaven|7]. [He|12] [came|15] [up to|12] [the Ancient of|13] [Days|14], [and they presented him|17] [in his presence|16]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -11,7 +88,7 @@
           "sense": "aramaic-see-vision",
           "word": 1
         },
-        "gloss": "seeing",
+        "gloss": "watching",
         "language": "arc",
         "lemma": "חֲזָה",
         "morph": "AVqrmsa",
@@ -31,7 +108,7 @@
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqp1cs",
-        "root": "היה",
+        "root": "הוא",
         "segments": "הֲוֵית"
       },
       "position": 1,
@@ -48,7 +125,7 @@
         "language": "arc",
         "lemma": "חֵזוּ",
         "morph": "AR/Ncmpc",
-        "root": "חזה",
+        "root": "חזו",
         "segments": "בְּ/חֶזְוֵי"
       },
       "position": 2,
@@ -61,11 +138,11 @@
           "sense": "night",
           "word": 1
         },
-        "gloss": "night the",
+        "gloss": "the night",
         "language": "arc",
         "lemma": "לֵילְיָא",
         "morph": "ANcmsd/Td",
-        "root": "ליל",
+        "root": "לילא",
         "segments": "לֵילְיָ/א"
       },
       "position": 3,
@@ -79,7 +156,7 @@
           },
           "word": 0
         },
-        "gloss": "and lo!",
+        "gloss": "and there",
         "language": "arc",
         "lemma": "אֲרוּ",
         "morph": "AC/Tm",
@@ -101,7 +178,7 @@
         "language": "arc",
         "lemma": "עִם",
         "morph": "AR",
-        "root": "עממ",
+        "root": "עמ",
         "segments": "עִם"
       },
       "position": 5,
@@ -131,11 +208,11 @@
           "sense": "arc-sky",
           "word": 1
         },
-        "gloss": "heavens the",
+        "gloss": "heaven",
         "language": "arc",
         "lemma": "שְׁמַיִן",
         "morph": "ANcmpd/Td",
-        "root": "שמה",
+        "root": "שמינ",
         "segments": "שְׁמַיָּ/א"
       },
       "position": 7,
@@ -148,11 +225,11 @@
           "sense": "bar-enash",
           "word": 3
         },
-        "gloss": "like a son of",
+        "gloss": "one like a son of",
         "language": "arc",
         "lemma": "בַּר",
         "morph": "AR/Ncmsc",
-        "root": "בנה",
+        "root": "בר",
         "segments": "כְּ/בַר"
       },
       "position": 8,
@@ -198,11 +275,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "he was",
+        "gloss": "was",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqp3ms",
-        "root": "היה",
+        "root": "הוא",
         "segments": "הֲוָה"
       },
       "position": 11,
@@ -215,11 +292,11 @@
           "sense": "arc-ad-to",
           "word": 5
         },
-        "gloss": "and to",
+        "gloss": "He up to",
         "language": "arc",
         "lemma": "עַד",
         "morph": "AC/R",
-        "root": "עדה",
+        "root": "עד",
         "segments": "וְ/עַד"
       },
       "position": 12,
@@ -232,11 +309,11 @@
           "sense": "ancient",
           "word": 5
         },
-        "gloss": "the one ancient of",
+        "gloss": "the Ancient of",
         "language": "arc",
         "lemma": "עַתִּיק",
         "morph": "AAamsc",
-        "root": "עתק",
+        "root": "עתיק",
         "segments": "עַתִּיק"
       },
       "position": 13,
@@ -248,7 +325,7 @@
           "existing": "ywm",
           "word": 2
         },
-        "gloss": "days",
+        "gloss": "Days",
         "language": "arc",
         "lemma": "יוֹם",
         "morph": "ANcmpd/Td",
@@ -265,11 +342,11 @@
           "sense": "arc-reach",
           "word": 1
         },
-        "gloss": "he reached",
+        "gloss": "came",
         "language": "arc",
         "lemma": "מְטָא",
         "morph": "AVqp3ms",
-        "root": "מצא",
+        "root": "מטא",
         "segments": "מְטָה"
       },
       "position": 15,
@@ -282,7 +359,7 @@
           "sense": "qodam-before",
           "word": 2
         },
-        "gloss": "and before him",
+        "gloss": "in his presence",
         "language": "arc",
         "lemma": "קֳדָם",
         "morph": "AC/R/Sp3ms",
@@ -299,7 +376,7 @@
           "sense": "bring-near-present",
           "word": 7
         },
-        "gloss": "they brought near him",
+        "gloss": "and they presented him",
         "language": "arc",
         "lemma": "קְרֵב",
         "morph": "AVhp3mp/Sp3ms",

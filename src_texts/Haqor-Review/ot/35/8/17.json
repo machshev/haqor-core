@@ -1,6 +1,79 @@
 {
   "book": 35,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He came",
+        "position": 0
+      },
+      {
+        "gloss": "near",
+        "position": 1
+      },
+      {
+        "gloss": "where I stood",
+        "position": 2
+      },
+      {
+        "gloss": "As he approached",
+        "position": 3
+      },
+      {
+        "gloss": "I was terrified",
+        "position": 4
+      },
+      {
+        "gloss": "and fell",
+        "position": 5
+      },
+      {
+        "gloss": "on",
+        "position": 6
+      },
+      {
+        "gloss": "my face",
+        "position": 7
+      },
+      {
+        "gloss": "He said",
+        "position": 8
+      },
+      {
+        "gloss": "to me",
+        "position": 9
+      },
+      {
+        "gloss": "Understand",
+        "position": 10
+      },
+      {
+        "gloss": "son of",
+        "position": 11
+      },
+      {
+        "gloss": "man",
+        "position": 12
+      },
+      {
+        "gloss": "that",
+        "position": 13
+      },
+      {
+        "gloss": "concerns the time of",
+        "position": 14
+      },
+      {
+        "gloss": "the end",
+        "position": 15
+      },
+      {
+        "gloss": "the vision",
+        "position": 16
+      }
+    ],
+    "translation": "[He came|0] [near|1] [where I stood|2]. [As he approached|3], [I was terrified|4] [and fell|5] [on|6] [my face|7]. [He said|8] [to me|9], “[Understand|10], [son of|11] [man|12], [that|13] [the vision|16] [concerns the time of|14] [the end|15].”"
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and he came",
+        "gloss": "He came",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/Vqw3ms",
@@ -26,7 +99,7 @@
           "existing": "29l",
           "word": 0
         },
-        "gloss": "beside",
+        "gloss": "near",
         "language": "he",
         "lemma": "אֵצֶל",
         "morph": "HR",
@@ -40,11 +113,12 @@
       "analysis": {
         "entry": {
           "existing": "3md",
-          "word": 0
+          "sense": "standing-place",
+          "word": 2
         },
-        "gloss": "standing place my",
+        "gloss": "where I stood",
         "language": "he",
-        "lemma": "עָמַד",
+        "lemma": "עֹמֶד",
         "morph": "HNcmsc/Sp1cs",
         "root": "עמד",
         "segments": "עָמְדִ/י"
@@ -58,7 +132,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "and when came he",
+        "gloss": "As he approached",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HC/R/Vqc/Sp3ms",
@@ -92,7 +166,7 @@
           "sense": "fall-prostrate",
           "word": 0
         },
-        "gloss": "and I fell !",
+        "gloss": "and fell",
         "language": "he",
         "lemma": "נָפַל",
         "morph": "HC/Vqw1cs/Sh",
@@ -124,7 +198,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "face my",
+        "gloss": "my face",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HNcbpc/Sp1cs",
@@ -140,7 +214,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "He said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -172,7 +246,7 @@
           "existing": "byn",
           "word": 1
         },
-        "gloss": "understand",
+        "gloss": "Understand",
         "language": "he",
         "lemma": "בִּין",
         "morph": "HVhv2ms",
@@ -188,7 +262,7 @@
           "existing": "bnh",
           "word": 0
         },
-        "gloss": "O son of",
+        "gloss": "son of",
         "language": "he",
         "lemma": "בֵּן",
         "morph": "HNcmsc",
@@ -204,7 +278,7 @@
           "existing": "2dm",
           "word": 0
         },
-        "gloss": "humankind",
+        "gloss": "man",
         "language": "he",
         "lemma": "אָדָם",
         "morph": "HNcmsa",
@@ -236,7 +310,7 @@
           "existing": "3nh",
           "word": 1
         },
-        "gloss": "is for the time of",
+        "gloss": "concerns the time of",
         "language": "he",
         "lemma": "עֵת",
         "morph": "HR/Ncbsc",

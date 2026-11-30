@@ -1,6 +1,79 @@
 {
   "book": 35,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But if",
+        "position": 0
+      },
+      {
+        "gloss": "not",
+        "position": 1
+      },
+      {
+        "gloss": "known",
+        "position": 2
+      },
+      {
+        "gloss": "let it be",
+        "position": 3
+      },
+      {
+        "gloss": "to you",
+        "position": 4
+      },
+      {
+        "gloss": "O king",
+        "position": 5
+      },
+      {
+        "gloss": "that",
+        "position": 6
+      },
+      {
+        "gloss": "your god",
+        "position": 7
+      },
+      {
+        "gloss": "not",
+        "position": 8
+      },
+      {
+        "gloss": "we do",
+        "position": 9
+      },
+      {
+        "gloss": "serve",
+        "position": 10
+      },
+      {
+        "gloss": "and the statue of",
+        "position": 11
+      },
+      {
+        "gloss": "gold",
+        "position": 12
+      },
+      {
+        "gloss": "that",
+        "position": 13
+      },
+      {
+        "gloss": "you set up",
+        "position": 14
+      },
+      {
+        "gloss": "not",
+        "position": 15
+      },
+      {
+        "gloss": "we will worship",
+        "position": 16
+      }
+    ],
+    "translation": "[But if|0] [not|1], [let it be|3] [known|2] [to you|4], [O king|5], [that|6] [we do|9] [not|8] [serve|10] [your god|7], [and|11] [we will|16] [not|15] [worship|16] [the statue of|11] [gold|12] [that|13] [you set up|14].”"
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -10,11 +83,11 @@
           "existing": "hnh",
           "word": 3
         },
-        "gloss": "and if",
+        "gloss": "But if",
         "language": "arc",
         "lemma": "הֵן",
         "morph": "AC/C",
-        "root": "הנה",
+        "root": "הנ",
         "segments": "וְ/הֵן"
       },
       "position": 0,
@@ -24,7 +97,6 @@
       "analysis": {
         "entry": {
           "existing": "l2",
-          "sense": "not-2",
           "word": 3
         },
         "gloss": "not",
@@ -64,7 +136,7 @@
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqi3ms",
-        "root": "היה",
+        "root": "הוא",
         "segments": "לֶהֱוֵא"
       },
       "position": 3,
@@ -92,7 +164,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king O",
+        "gloss": "O king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -112,7 +184,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 6,
@@ -124,7 +196,7 @@
           "existing": "2lh",
           "word": 12
         },
-        "gloss": "to god your",
+        "gloss": "your god",
         "language": "arc",
         "lemma": "אֱלָהּ",
         "morph": "AR/Ncmsc/Sp2ms",
@@ -138,7 +210,6 @@
       "analysis": {
         "entry": {
           "existing": "l2",
-          "sense": "not-2",
           "word": 3
         },
         "gloss": "not",
@@ -157,11 +228,11 @@
           "existing": "yx",
           "word": 1
         },
-        "gloss": "are we",
+        "gloss": "we do",
         "language": "arc",
         "lemma": "אִיתַי",
         "morph": "ATa/Sp1cp",
-        "root": "יש",
+        "root": "איתי",
         "segments": "אִיתַ/נָא"
       },
       "position": 9,
@@ -173,7 +244,7 @@
           "existing": "pl7",
           "word": 3
         },
-        "gloss": "paying reverence",
+        "gloss": "serve",
         "language": "arc",
         "lemma": "פְּלַח",
         "morph": "AVqrmpa",
@@ -189,7 +260,7 @@
           "existing": "9lm",
           "word": 1
         },
-        "gloss": "and to the image of",
+        "gloss": "and the statue of",
         "language": "arc",
         "lemma": "צְלֵם",
         "morph": "AC/R/Ncmsc",
@@ -210,7 +281,7 @@
         "language": "arc",
         "lemma": "דְּהַב",
         "morph": "ANcmsd/Td",
-        "root": "זהב",
+        "root": "דהב",
         "segments": "דַּהֲבָ/א"
       },
       "position": 12,
@@ -222,11 +293,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 13,
@@ -239,7 +310,7 @@
           "sense": "set-up-appoint",
           "word": 10
         },
-        "gloss": "you have set up",
+        "gloss": "you set up",
         "language": "arc",
         "lemma": "קוּם",
         "morph": "AVhp2ms",
@@ -253,7 +324,6 @@
       "analysis": {
         "entry": {
           "existing": "l2",
-          "sense": "not-2",
           "word": 3
         },
         "gloss": "not",
@@ -273,7 +343,7 @@
           "sense": "arc-worship-god",
           "word": 1
         },
-        "gloss": "we will pay homage",
+        "gloss": "we will worship",
         "language": "arc",
         "lemma": "סְגִד",
         "morph": "AVqi1cp",

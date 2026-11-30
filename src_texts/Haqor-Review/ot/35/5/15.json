@@ -1,6 +1,75 @@
 {
   "book": 35,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Just now",
+        "position": 0
+      },
+      {
+        "gloss": "were brought",
+        "position": 1
+      },
+      {
+        "gloss": "before me",
+        "position": 2
+      },
+      {
+        "gloss": "the wise men",
+        "position": 3
+      },
+      {
+        "gloss": "and enchanters",
+        "position": 4
+      },
+      {
+        "gloss": "so that",
+        "position": 5
+      },
+      {
+        "gloss": "writing",
+        "position": 6
+      },
+      {
+        "gloss": "this",
+        "position": 7
+      },
+      {
+        "gloss": "they could read",
+        "position": 8
+      },
+      {
+        "gloss": "and its meaning",
+        "position": 9
+      },
+      {
+        "gloss": "tell me",
+        "position": 10
+      },
+      {
+        "gloss": "But not",
+        "position": 11
+      },
+      {
+        "gloss": "they could",
+        "position": 12
+      },
+      {
+        "gloss": "the meaning of",
+        "position": 13
+      },
+      {
+        "gloss": "the matter",
+        "position": 14
+      },
+      {
+        "gloss": "explain",
+        "position": 15
+      }
+    ],
+    "translation": "[Just now|0] [the wise men|3] [and enchanters|4] [were brought|1] [before me|2] [so that|5] [they could read|8] [this|7] [writing|6] [and|9] [tell me|10] [its meaning|9]. [But|11] [they could|12] [not|11] [explain|15] [the meaning of|13] [the matter|14]."
+  },
   "source": "ot",
   "verse": 15,
   "words": [
@@ -10,7 +79,7 @@
           "existing": "3nh",
           "word": 20
         },
-        "gloss": "and now",
+        "gloss": "Just now",
         "language": "arc",
         "lemma": "כְּעַן",
         "morph": "AC/D",
@@ -26,7 +95,7 @@
           "existing": "3ll",
           "word": 9
         },
-        "gloss": "they have been brought",
+        "gloss": "were brought",
         "language": "arc",
         "lemma": "עֲלַל",
         "morph": "AVHp3mp",
@@ -59,11 +128,11 @@
           "sense": "wise-man-sage",
           "word": 3
         },
-        "gloss": "wise men the",
+        "gloss": "the wise men",
         "language": "arc",
         "lemma": "חַכִּים",
         "morph": "ANcmpd/Td",
-        "root": "חכמ",
+        "root": "חכימ",
         "segments": "חַכִּימַיָּ/א"
       },
       "position": 3,
@@ -77,7 +146,7 @@
           },
           "word": 2
         },
-        "gloss": "conjurers the",
+        "gloss": "and enchanters",
         "language": "arc",
         "lemma": "אָשַׁף",
         "morph": "ANcmpd/Td",
@@ -93,11 +162,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "so that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 5,
@@ -110,7 +179,7 @@
           "sense": "arc-inscription",
           "word": 2
         },
-        "gloss": "writing the",
+        "gloss": "writing",
         "language": "arc",
         "lemma": "כְּתָב",
         "morph": "ANcmsd/Td",
@@ -130,7 +199,7 @@
         "language": "arc",
         "lemma": "דְּנָה",
         "morph": "APdxms",
-        "root": "זה",
+        "root": "דנה",
         "segments": "דְנָה"
       },
       "position": 7,
@@ -143,7 +212,7 @@
           "sense": "read",
           "word": 6
         },
-        "gloss": "they will read aloud",
+        "gloss": "they could read",
         "language": "arc",
         "lemma": "קְרָא",
         "morph": "AVqi3mp",
@@ -157,10 +226,9 @@
       "analysis": {
         "entry": {
           "existing": "pxr",
-          "sense": "interpretation-in-daniel",
           "word": 1
         },
-        "gloss": "and interpretation its",
+        "gloss": "and its meaning",
         "language": "arc",
         "lemma": "פְּשַׁר",
         "morph": "AC/Ncmsc/Sp3ms",
@@ -176,7 +244,7 @@
           "existing": "yd3",
           "word": 9
         },
-        "gloss": "to make known to me",
+        "gloss": "tell me",
         "language": "arc",
         "lemma": "יְדַע",
         "morph": "AR/Vhc/Sp1cs",
@@ -192,7 +260,7 @@
           "existing": "l2",
           "word": 3
         },
-        "gloss": "and not",
+        "gloss": "But not",
         "language": "arc",
         "lemma": "לָא",
         "morph": "AC/Tn",
@@ -210,7 +278,7 @@
           },
           "word": 0
         },
-        "gloss": "they were able",
+        "gloss": "they could",
         "language": "arc",
         "lemma": "כְּהַל",
         "morph": "AVqrmpa",
@@ -224,10 +292,9 @@
       "analysis": {
         "entry": {
           "existing": "pxr",
-          "sense": "interpretation-in-daniel",
           "word": 1
         },
-        "gloss": "the interpretation of",
+        "gloss": "the meaning of",
         "language": "arc",
         "lemma": "פְּשַׁר",
         "morph": "ANcmsc",
@@ -243,7 +310,7 @@
           "existing": "mll",
           "word": 3
         },
-        "gloss": "matter the",
+        "gloss": "the matter",
         "language": "arc",
         "lemma": "מִלָּה",
         "morph": "ANcfsd/Td",
@@ -259,7 +326,7 @@
           "existing": "7wh",
           "word": 2
         },
-        "gloss": "to declare",
+        "gloss": "explain",
         "language": "arc",
         "lemma": "חֲוָה",
         "morph": "AR/Vhc",

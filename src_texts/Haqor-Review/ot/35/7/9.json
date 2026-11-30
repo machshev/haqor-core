@@ -1,6 +1,103 @@
 {
   "book": 35,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "watching",
+        "position": 0
+      },
+      {
+        "gloss": "I kept",
+        "position": 1
+      },
+      {
+        "gloss": "until",
+        "position": 2
+      },
+      {
+        "gloss": "the moment when",
+        "position": 3
+      },
+      {
+        "gloss": "thrones",
+        "position": 4
+      },
+      {
+        "gloss": "were set in place",
+        "position": 5
+      },
+      {
+        "gloss": "and the Ancient of",
+        "position": 6
+      },
+      {
+        "gloss": "Days",
+        "position": 7
+      },
+      {
+        "gloss": "took his seat",
+        "position": 8
+      },
+      {
+        "gloss": "His clothing",
+        "position": 9
+      },
+      {
+        "gloss": "as snow",
+        "position": 10
+      },
+      {
+        "gloss": "was white",
+        "position": 11
+      },
+      {
+        "gloss": "and the hair of",
+        "position": 12
+      },
+      {
+        "gloss": "his head",
+        "position": 13
+      },
+      {
+        "gloss": "was like wool",
+        "position": 14
+      },
+      {
+        "gloss": "pure",
+        "position": 15
+      },
+      {
+        "gloss": "His throne",
+        "position": 16
+      },
+      {
+        "gloss": "was flames",
+        "position": 17
+      },
+      {
+        "gloss": "of",
+        "position": 18
+      },
+      {
+        "gloss": "fire",
+        "position": 19
+      },
+      {
+        "gloss": "and its wheels",
+        "position": 20
+      },
+      {
+        "gloss": "fire",
+        "position": 21
+      },
+      {
+        "gloss": "were blazing",
+        "position": 22
+      }
+    ],
+    "translation": "[I kept|1] [watching|0] [until|2] [the moment when|3] [thrones|4] [were set in place|5] [and the Ancient of|6] [Days|7] [took his seat|8]. [His clothing|9] [was white|11] [as snow|10], [and the hair of|12] [his head|13] [was like|14] [pure|15] [wool|14]. [His throne|16] [was flames|17] [of|18] [fire|19], [and its wheels|20] [were blazing|22] [fire|21]."
+  },
   "source": "ot",
   "verse": 9,
   "words": [
@@ -11,7 +108,7 @@
           "sense": "aramaic-see-vision",
           "word": 1
         },
-        "gloss": "seeing",
+        "gloss": "watching",
         "language": "arc",
         "lemma": "חֲזָה",
         "morph": "AVqrmsa",
@@ -27,11 +124,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "I was",
+        "gloss": "I kept",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqp1cs",
-        "root": "היה",
+        "root": "הוא",
         "segments": "הֲוֵית"
       },
       "position": 1,
@@ -48,7 +145,7 @@
         "language": "arc",
         "lemma": "עַד",
         "morph": "AR",
-        "root": "עדה",
+        "root": "עד",
         "segments": "עַד"
       },
       "position": 2,
@@ -60,11 +157,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "the moment when",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 3,
@@ -74,7 +171,6 @@
       "analysis": {
         "entry": {
           "existing": "ks2",
-          "sense": "throne",
           "word": 1
         },
         "gloss": "thrones",
@@ -94,7 +190,7 @@
           "sense": "be-set-in-place",
           "word": 5
         },
-        "gloss": "they were placed",
+        "gloss": "were set in place",
         "language": "arc",
         "lemma": "רְמָא",
         "morph": "AVQp3mp",
@@ -111,11 +207,11 @@
           "sense": "ancient",
           "word": 5
         },
-        "gloss": "and one ancient of",
+        "gloss": "and the Ancient of",
         "language": "arc",
         "lemma": "עַתִּיק",
         "morph": "AC/Aamsc",
-        "root": "עתק",
+        "root": "עתיק",
         "segments": "וְ/עַתִּיק"
       },
       "position": 6,
@@ -128,7 +224,7 @@
           "sense": "arc-ancient-of-days",
           "word": 2
         },
-        "gloss": "days",
+        "gloss": "Days",
         "language": "arc",
         "lemma": "יוֹם",
         "morph": "ANcmpa",
@@ -145,11 +241,11 @@
           "sense": "arc-sit",
           "word": 5
         },
-        "gloss": "he sat",
+        "gloss": "took his seat",
         "language": "arc",
         "lemma": "יְתִב",
         "morph": "AVqp3ms",
-        "root": "ישב",
+        "root": "יתב",
         "segments": "יְתִב"
       },
       "position": 8,
@@ -162,7 +258,7 @@
           "sense": "arc-garment",
           "word": 5
         },
-        "gloss": "clothing his",
+        "gloss": "His clothing",
         "language": "arc",
         "lemma": "לְבוּשׁ",
         "morph": "ANcmsc/Sp3ms",
@@ -180,7 +276,7 @@
           },
           "word": 2
         },
-        "gloss": "like snow",
+        "gloss": "as snow",
         "language": "arc",
         "lemma": "תְּלַג",
         "morph": "AR/Ncmsa",
@@ -232,7 +328,7 @@
           "sense": "head",
           "word": 8
         },
-        "gloss": "head his",
+        "gloss": "his head",
         "language": "arc",
         "lemma": "רֵאשׁ",
         "morph": "ANcmsc/Sp3ms",
@@ -250,7 +346,7 @@
           },
           "word": 3
         },
-        "gloss": "like wool",
+        "gloss": "was like wool",
         "language": "arc",
         "lemma": "עֲמַר",
         "morph": "AR/Ncmsa",
@@ -268,7 +364,7 @@
           },
           "word": 4
         },
-        "gloss": "was pure",
+        "gloss": "pure",
         "language": "arc",
         "lemma": "נְקֵא",
         "morph": "AAamsa",
@@ -282,10 +378,9 @@
       "analysis": {
         "entry": {
           "existing": "ks2",
-          "sense": "throne",
           "word": 1
         },
-        "gloss": "throne his",
+        "gloss": "His throne",
         "language": "arc",
         "lemma": "כָּרְסֵא",
         "morph": "ANcmsc/Sp3ms",
@@ -323,7 +418,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 18,
@@ -333,7 +428,6 @@
       "analysis": {
         "entry": {
           "existing": "nwr",
-          "sense": "fire",
           "word": 2
         },
         "gloss": "fire",
@@ -353,11 +447,11 @@
           "sense": "arc-wheel",
           "word": 16
         },
-        "gloss": "wheels its",
+        "gloss": "and its wheels",
         "language": "arc",
         "lemma": "גַּלְגַּל",
         "morph": "ANcmpc/Sp3ms",
-        "root": "גלל",
+        "root": "גלגל",
         "segments": "גַּלְגִּלּוֹ/הִי"
       },
       "position": 20,
@@ -367,10 +461,9 @@
       "analysis": {
         "entry": {
           "existing": "nwr",
-          "sense": "fire",
           "word": 2
         },
-        "gloss": "were fire",
+        "gloss": "fire",
         "language": "arc",
         "lemma": "נוּר",
         "morph": "ANcbsa",
@@ -387,7 +480,7 @@
           "sense": "burn-2",
           "word": 2
         },
-        "gloss": "burning",
+        "gloss": "were blazing",
         "language": "arc",
         "lemma": "דְּלַק",
         "morph": "AVqrmsa",

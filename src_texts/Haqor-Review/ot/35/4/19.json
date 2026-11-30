@@ -1,6 +1,63 @@
 {
   "book": 35,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "you",
+        "position": 0
+      },
+      {
+        "gloss": "it is",
+        "position": 1
+      },
+      {
+        "gloss": "O king",
+        "position": 2
+      },
+      {
+        "gloss": "who",
+        "position": 3
+      },
+      {
+        "gloss": "have grown great",
+        "position": 4
+      },
+      {
+        "gloss": "and strong",
+        "position": 5
+      },
+      {
+        "gloss": "Your greatness",
+        "position": 6
+      },
+      {
+        "gloss": "has grown",
+        "position": 7
+      },
+      {
+        "gloss": "and reached",
+        "position": 8
+      },
+      {
+        "gloss": "to heaven",
+        "position": 9
+      },
+      {
+        "gloss": "and your dominion",
+        "position": 10
+      },
+      {
+        "gloss": "to the ends of",
+        "position": 11
+      },
+      {
+        "gloss": "the earth",
+        "position": 12
+      }
+    ],
+    "translation": "[it is|1] [you|0], [O king|2], [who|3] [have grown great|4] [and strong|5]. [Your greatness|6] [has grown|7] [and reached|8] [to heaven|9], [and your dominion|10] [to the ends of|11] [the earth|12]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -11,11 +68,11 @@
           "sense": "you-are-the-man",
           "word": 4
         },
-        "gloss": "is you",
+        "gloss": "you",
         "language": "arc",
         "lemma": "אַנְתְּ",
         "morph": "APp2ms",
-        "root": "אנת",
+        "root": "אנתה",
         "segments": "אַנְתְּ"
       },
       "position": 0,
@@ -27,7 +84,7 @@
           "existing": "hw2",
           "word": 4
         },
-        "gloss": "it",
+        "gloss": "it is",
         "language": "arc",
         "lemma": "הוּא",
         "morph": "APdxms",
@@ -43,7 +100,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king O",
+        "gloss": "O king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -63,7 +120,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 3,
@@ -73,10 +130,9 @@
       "analysis": {
         "entry": {
           "existing": "rbh",
-          "sense": "grow-grow-great",
           "word": 8
         },
-        "gloss": "you have grown great",
+        "gloss": "have grown great",
         "language": "arc",
         "lemma": "רְבָה",
         "morph": "AVqp2ms",
@@ -94,7 +150,7 @@
           },
           "word": 5
         },
-        "gloss": "and you have grown strong",
+        "gloss": "and strong",
         "language": "arc",
         "lemma": "תְּקֵף",
         "morph": "AC/Vqp2ms",
@@ -111,11 +167,11 @@
           "sense": "greatness",
           "word": 9
         },
-        "gloss": "and greatness your",
+        "gloss": "Your greatness",
         "language": "arc",
         "lemma": "רְבוּ",
         "morph": "AC/Ncfsc/Sp2ms",
-        "root": "רבה",
+        "root": "רבו",
         "segments": "וּ/רְבוּתָ/ךְ"
       },
       "position": 6,
@@ -125,10 +181,9 @@
       "analysis": {
         "entry": {
           "existing": "rbh",
-          "sense": "grow-grow-great",
           "word": 8
         },
-        "gloss": "it has grown great",
+        "gloss": "has grown",
         "language": "arc",
         "lemma": "רְבָה",
         "morph": "AVqp3fs",
@@ -145,11 +200,11 @@
           "sense": "arc-reach",
           "word": 1
         },
-        "gloss": "and it has reached",
+        "gloss": "and reached",
         "language": "arc",
         "lemma": "מְטָא",
         "morph": "AC/Vqp3fs",
-        "root": "מצא",
+        "root": "מטא",
         "segments": "וּ/מְטָת"
       },
       "position": 8,
@@ -161,11 +216,11 @@
           "existing": "xmh",
           "word": 1
         },
-        "gloss": "to heavens the",
+        "gloss": "to heaven",
         "language": "arc",
         "lemma": "שְׁמַיִן",
         "morph": "AR/Ncmpd/Td",
-        "root": "שמה",
+        "root": "שמינ",
         "segments": "לִ/שְׁמַיָּ/א"
       },
       "position": 9,
@@ -179,7 +234,7 @@
           },
           "word": 7
         },
-        "gloss": "and dominion your",
+        "gloss": "and your dominion",
         "language": "arc",
         "lemma": "שׇׁלְטָן",
         "morph": "AC/Ncmsc/Sp2ms",
@@ -195,7 +250,7 @@
           "existing": "swp",
           "word": 5
         },
-        "gloss": "is to the end",
+        "gloss": "to the ends of",
         "language": "arc",
         "lemma": "סוֹף",
         "morph": "AR/Ncmsc",
@@ -211,11 +266,11 @@
           "existing": "2r9",
           "word": 1
         },
-        "gloss": "earth the",
+        "gloss": "the earth",
         "language": "arc",
         "lemma": "אֲרַע",
         "morph": "ANcfsd/Td",
-        "root": "ארצ",
+        "root": "ארע",
         "segments": "אַרְעָ/א"
       },
       "position": 12,

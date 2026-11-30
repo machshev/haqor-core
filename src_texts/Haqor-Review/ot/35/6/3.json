@@ -1,6 +1,87 @@
 {
   "book": 35,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "and over",
+        "position": 0
+      },
+      {
+        "gloss": "them",
+        "position": 1
+      },
+      {
+        "gloss": "administrators",
+        "position": 2
+      },
+      {
+        "gloss": "three",
+        "position": 3
+      },
+      {
+        "gloss": "with",
+        "position": 4
+      },
+      {
+        "gloss": "Daniel",
+        "position": 5
+      },
+      {
+        "gloss": "as one",
+        "position": 6
+      },
+      {
+        "gloss": "of them",
+        "position": 7
+      },
+      {
+        "gloss": "In this way",
+        "position": 8
+      },
+      {
+        "gloss": "were to",
+        "position": 9
+      },
+      {
+        "gloss": "satraps",
+        "position": 10
+      },
+      {
+        "gloss": "these",
+        "position": 11
+      },
+      {
+        "gloss": "give",
+        "position": 12
+      },
+      {
+        "gloss": "them",
+        "position": 13
+      },
+      {
+        "gloss": "an account",
+        "position": 14
+      },
+      {
+        "gloss": "so the king",
+        "position": 15
+      },
+      {
+        "gloss": "not",
+        "position": 16
+      },
+      {
+        "gloss": "would",
+        "position": 17
+      },
+      {
+        "gloss": "suffer loss",
+        "position": 18
+      }
+    ],
+    "translation": "[and over|0] [them|1] [three|3] [administrators|2], [with|4] [Daniel|5] [as one|6] [of them|7]. [In this way|8] [these|11] [satraps|10] [were to|9] [give|12] [them|13] [an account|14], [so the king|15] [would|17] [not|16] [suffer loss|18]."
+  },
   "source": "ot",
   "verse": 3,
   "words": [
@@ -11,11 +92,11 @@
           "sense": "above-over",
           "word": 19
         },
-        "gloss": "and above",
+        "gloss": "and over",
         "language": "arc",
         "lemma": "עֵלָּא",
         "morph": "AC/D",
-        "root": "עלה",
+        "root": "עלא",
         "segments": "וְ/עֵלָּא"
       },
       "position": 0,
@@ -27,7 +108,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "more than them",
+        "gloss": "them",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AR/Sp3mp",
@@ -45,7 +126,7 @@
           },
           "word": 0
         },
-        "gloss": "overseers",
+        "gloss": "administrators",
         "language": "arc",
         "lemma": "סָרֵךְ",
         "morph": "ANcmpa",
@@ -67,7 +148,7 @@
         "language": "arc",
         "lemma": "תְּלָת",
         "morph": "AAcmsa",
-        "root": "שלש",
+        "root": "תלת",
         "segments": "תְּלָתָא"
       },
       "position": 3,
@@ -79,11 +160,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "whom",
+        "gloss": "with",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 4,
@@ -112,11 +193,11 @@
           "sense": "aramaic-one",
           "word": 2
         },
-        "gloss": "was one",
+        "gloss": "as one",
         "language": "arc",
         "lemma": "חַד",
         "morph": "AAcmsa",
-        "root": "אחד",
+        "root": "חד",
         "segments": "חַד"
       },
       "position": 6,
@@ -144,11 +225,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "whom",
+        "gloss": "In this way",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 8,
@@ -160,11 +241,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "they will be",
+        "gloss": "were to",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqi3mp",
-        "root": "היה",
+        "root": "הוא",
         "segments": "לֶהֱון"
       },
       "position": 9,
@@ -178,7 +259,7 @@
           },
           "word": 1
         },
-        "gloss": "satraps the",
+        "gloss": "satraps",
         "language": "arc",
         "lemma": "אֲחַשְׁדַּרְפְּנִין",
         "morph": "ANcmpd/Td",
@@ -198,7 +279,7 @@
         "language": "arc",
         "lemma": "אִלֵּין",
         "morph": "APdxmp",
-        "root": "אלה",
+        "root": "אלינ",
         "segments": "אִלֵּין"
       },
       "position": 11,
@@ -210,7 +291,7 @@
           "existing": "yhb",
           "word": 1
         },
-        "gloss": "giving",
+        "gloss": "give",
         "language": "arc",
         "lemma": "יְהַב",
         "morph": "AVqrmpa",
@@ -226,7 +307,7 @@
           "existing": "l",
           "word": 2
         },
-        "gloss": "to them",
+        "gloss": "them",
         "language": "arc",
         "lemma": "לְ",
         "morph": "AR/Sp3mp",
@@ -242,10 +323,11 @@
           "existing": "63m",
           "word": 2
         },
-        "gloss": "report the",
+        "gloss": "an account",
         "language": "arc",
         "lemma": "טְעֵם",
         "morph": "ANcmsd/Td",
+        "qualifier": "noun",
         "root": "טעמ",
         "segments": "טַעְמָ/א"
       },
@@ -258,7 +340,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "and king the",
+        "gloss": "so the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "AC/Ncmsd/Td",
@@ -290,11 +372,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "he will be",
+        "gloss": "would",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqi3ms",
-        "root": "היה",
+        "root": "הוא",
         "segments": "לֶהֱוֵא"
       },
       "position": 17,
@@ -306,7 +388,7 @@
           "existing": "nzq",
           "word": 0
         },
-        "gloss": "suffering injury",
+        "gloss": "suffer loss",
         "language": "arc",
         "lemma": "נְזַק",
         "morph": "AVqrmsa",

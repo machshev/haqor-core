@@ -1,6 +1,79 @@
 {
   "book": 35,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But",
+        "position": 0
+      },
+      {
+        "gloss": "I will tell",
+        "position": 1
+      },
+      {
+        "gloss": "you",
+        "position": 2
+      },
+      {
+        "gloss": "(object)",
+        "position": 3
+      },
+      {
+        "gloss": "what is inscribed",
+        "position": 4
+      },
+      {
+        "gloss": "in the book of",
+        "position": 5
+      },
+      {
+        "gloss": "truth",
+        "position": 6
+      },
+      {
+        "gloss": "No",
+        "position": 7
+      },
+      {
+        "gloss": "one",
+        "position": 8
+      },
+      {
+        "gloss": "stands firm",
+        "position": 9
+      },
+      {
+        "gloss": "with me",
+        "position": 10
+      },
+      {
+        "gloss": "against",
+        "position": 11
+      },
+      {
+        "gloss": "these princes",
+        "position": 12
+      },
+      {
+        "gloss": "except",
+        "position": 13
+      },
+      {
+        "gloss": "for",
+        "position": 14
+      },
+      {
+        "gloss": "Michael",
+        "position": 15
+      },
+      {
+        "gloss": "your prince",
+        "position": 16
+      }
+    ],
+    "translation": "[But|0] [I will tell|1] [you|2] {[(object)|3]} [what is inscribed|4] [in the book of|5] [truth|6]. [No|7] [one|8] [stands firm|9] [with me|10] [against|11] [these princes|12] [except|13] [for|14] [Michael|15], [your prince|16]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -11,7 +84,7 @@
           "sense": "but-however",
           "word": 3
         },
-        "gloss": "but",
+        "gloss": "But",
         "language": "he",
         "lemma": "אֲבָל",
         "morph": "HD",
@@ -44,7 +117,7 @@
           "existing": "l",
           "word": 0
         },
-        "gloss": "to you",
+        "gloss": "you",
         "language": "he",
         "lemma": "לְ",
         "morph": "HR/Sp2ms",
@@ -60,7 +133,7 @@
           "existing": "2t",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "(object)",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -78,7 +151,7 @@
           },
           "word": 1
         },
-        "gloss": "the thing inscribed",
+        "gloss": "what is inscribed",
         "language": "he",
         "lemma": "רָשַׁם",
         "morph": "HTd/Vqsmsa",
@@ -95,7 +168,7 @@
           "sense": "writing-from-god",
           "word": 1
         },
-        "gloss": "in writing of",
+        "gloss": "in the book of",
         "language": "he",
         "lemma": "כְּתָב",
         "morph": "HR/Ncmsc",
@@ -128,7 +201,7 @@
           "existing": "2yn",
           "word": 0
         },
-        "gloss": "and there not",
+        "gloss": "No",
         "language": "he",
         "lemma": "אַיִן",
         "morph": "HC/Tn",
@@ -144,7 +217,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "is one",
+        "gloss": "one",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HAcmsa",
@@ -161,7 +234,7 @@
           "sense": "hith-hold-with",
           "word": 0
         },
-        "gloss": "who shows himself strong",
+        "gloss": "stands firm",
         "language": "he",
         "lemma": "חָזַק",
         "morph": "HVtrmsa",
@@ -193,7 +266,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on",
+        "gloss": "against",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -209,7 +282,7 @@
           "existing": "2lh",
           "word": 2
         },
-        "gloss": "these",
+        "gloss": "these princes",
         "language": "he",
         "lemma": "אֵלֶּה",
         "morph": "HPdxcp",
@@ -225,7 +298,7 @@
           "existing": "ky",
           "word": 0
         },
-        "gloss": "that",
+        "gloss": "except",
         "language": "he",
         "lemma": "כִּי",
         "morph": "HC",
@@ -241,7 +314,7 @@
           "existing": "2m",
           "word": 0
         },
-        "gloss": "except",
+        "gloss": "for",
         "language": "he",
         "lemma": "אִם",
         "morph": "HC",
@@ -274,11 +347,11 @@
           "sense": "sar-angel",
           "word": 0
         },
-        "gloss": "prince your",
+        "gloss": "your prince",
         "language": "he",
         "lemma": "שַׂר",
         "morph": "HNcmsc/Sp2mp",
-        "root": "שׂרה",
+        "root": "שׂרר",
         "segments": "שַׂרְ/כֶם"
       },
       "position": 16,

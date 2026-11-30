@@ -1,6 +1,103 @@
 {
   "book": 35,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "men",
+        "position": 1
+      },
+      {
+        "gloss": "these",
+        "position": 2
+      },
+      {
+        "gloss": "went as a group",
+        "position": 3
+      },
+      {
+        "gloss": "to",
+        "position": 4
+      },
+      {
+        "gloss": "the king",
+        "position": 5
+      },
+      {
+        "gloss": "and said",
+        "position": 6
+      },
+      {
+        "gloss": "to him",
+        "position": 7
+      },
+      {
+        "gloss": "Know",
+        "position": 8
+      },
+      {
+        "gloss": "O king",
+        "position": 9
+      },
+      {
+        "gloss": "that",
+        "position": 10
+      },
+      {
+        "gloss": "it is the law of",
+        "position": 11
+      },
+      {
+        "gloss": "the Medes",
+        "position": 12
+      },
+      {
+        "gloss": "and Persians",
+        "position": 13
+      },
+      {
+        "gloss": "that",
+        "position": 14
+      },
+      {
+        "gloss": "any",
+        "position": 15
+      },
+      {
+        "gloss": "ban",
+        "position": 16
+      },
+      {
+        "gloss": "or statute",
+        "position": 17
+      },
+      {
+        "gloss": "that",
+        "position": 18
+      },
+      {
+        "gloss": "the king",
+        "position": 19
+      },
+      {
+        "gloss": "issues",
+        "position": 20
+      },
+      {
+        "gloss": "not",
+        "position": 21
+      },
+      {
+        "gloss": "may be changed",
+        "position": 22
+      }
+    ],
+    "translation": "[Then|0] [these|2] [men|1] [went as a group|3] [to|4] [the king|5] [and said|6] [to him|7], “[Know|8], [O king|9], [that|10] [it is the law of|11] [the Medes|12] [and Persians|13] [that|14] [any|15] [ban|16] [or statute|17] [that|18] [the king|19] [issues|20] [may|22] [not|21] [be changed|22].”"
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,11 +107,11 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AR/D",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "בֵּ/אדַיִן"
       },
       "position": 0,
@@ -26,7 +123,7 @@
           "existing": "gbr",
           "word": 7
         },
-        "gloss": "men the",
+        "gloss": "men",
         "language": "arc",
         "lemma": "גְּבַר",
         "morph": "ANcmpd/Td",
@@ -59,7 +156,7 @@
           "sense": "throng-together",
           "word": 0
         },
-        "gloss": "they came as a crowd",
+        "gloss": "went as a group",
         "language": "arc",
         "lemma": "רְגַשׁ",
         "morph": "AVhp3mp",
@@ -79,7 +176,7 @@
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 4,
@@ -91,7 +188,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -107,7 +204,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "and were saying",
+        "gloss": "and said",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AC/Vqrmpa",
@@ -123,7 +220,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "to king the",
+        "gloss": "to him",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "AR/Ncmsd/Td",
@@ -139,7 +236,7 @@
           "existing": "yd3",
           "word": 9
         },
-        "gloss": "know",
+        "gloss": "Know",
         "language": "arc",
         "lemma": "יְדַע",
         "morph": "AVqv2ms",
@@ -155,7 +252,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king O",
+        "gloss": "O king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -175,7 +272,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 10,
@@ -187,7 +284,7 @@
           "existing": "dt",
           "word": 1
         },
-        "gloss": "the law",
+        "gloss": "it is the law of",
         "language": "arc",
         "lemma": "דָּת",
         "morph": "ANcfsa",
@@ -203,7 +300,7 @@
           "existing": "maaday",
           "word": 0
         },
-        "gloss": "of the Medes",
+        "gloss": "the Medes",
         "language": "arc",
         "lemma": "מָדַי",
         "morph": "AR/Np",
@@ -220,7 +317,7 @@
           "existing": "ppaaras",
           "word": 0
         },
-        "gloss": "and the Persians",
+        "gloss": "and Persians",
         "language": "arc",
         "lemma": "פָּרַס",
         "morph": "AC/Np",
@@ -241,7 +338,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 14,
@@ -257,7 +354,7 @@
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "ANcmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָל"
       },
       "position": 15,
@@ -269,7 +366,7 @@
           "existing": "2sr",
           "word": 7
         },
-        "gloss": "prohibition",
+        "gloss": "ban",
         "language": "arc",
         "lemma": "אֱסָר",
         "morph": "ANcmsc",
@@ -286,11 +383,11 @@
           "sense": "statute",
           "word": 11
         },
-        "gloss": "and statute",
+        "gloss": "or statute",
         "language": "arc",
         "lemma": "קְיָם",
         "morph": "AC/Ncmsa",
-        "root": "קומ",
+        "root": "קימ",
         "segments": "וּ/קְיָם"
       },
       "position": 17,
@@ -302,11 +399,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 18,
@@ -318,7 +415,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -335,7 +432,7 @@
           "sense": "set-up-appoint",
           "word": 10
         },
-        "gloss": "he will establish",
+        "gloss": "issues",
         "language": "arc",
         "lemma": "קוּם",
         "morph": "AVhi3ms",
@@ -368,11 +465,11 @@
           "sense": "change-times",
           "word": 8
         },
-        "gloss": "to change",
+        "gloss": "may be changed",
         "language": "arc",
         "lemma": "שְׁנָא",
         "morph": "AR/Vhc",
-        "root": "שנה",
+        "root": "שנא",
         "segments": "לְ/הַשְׁנָיָה"
       },
       "position": 22,

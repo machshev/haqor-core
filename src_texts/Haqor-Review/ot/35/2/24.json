@@ -1,6 +1,119 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "this very",
+        "position": 0
+      },
+      {
+        "gloss": "For",
+        "position": 1
+      },
+      {
+        "gloss": "reason",
+        "position": 2
+      },
+      {
+        "gloss": "Daniel",
+        "position": 3
+      },
+      {
+        "gloss": "went in",
+        "position": 4
+      },
+      {
+        "gloss": "to",
+        "position": 5
+      },
+      {
+        "gloss": "Arioch",
+        "position": 6
+      },
+      {
+        "gloss": "whom",
+        "position": 7
+      },
+      {
+        "gloss": "had appointed",
+        "position": 8
+      },
+      {
+        "gloss": "the king",
+        "position": 9
+      },
+      {
+        "gloss": "to destroy",
+        "position": 10
+      },
+      {
+        "gloss": "the wise men of",
+        "position": 11
+      },
+      {
+        "gloss": "Babylon",
+        "position": 12
+      },
+      {
+        "gloss": "He went",
+        "position": 13
+      },
+      {
+        "gloss": "as follows",
+        "position": 14
+      },
+      {
+        "gloss": "and spoke",
+        "position": 15
+      },
+      {
+        "gloss": "to him",
+        "position": 16
+      },
+      {
+        "gloss": "the wise men of",
+        "position": 17
+      },
+      {
+        "gloss": "Babylon",
+        "position": 18
+      },
+      {
+        "gloss": "not",
+        "position": 19
+      },
+      {
+        "gloss": "Do destroy",
+        "position": 20
+      },
+      {
+        "gloss": "Bring me in",
+        "position": 21
+      },
+      {
+        "gloss": "before",
+        "position": 22
+      },
+      {
+        "gloss": "the king",
+        "position": 23
+      },
+      {
+        "gloss": "and the interpretation",
+        "position": 24
+      },
+      {
+        "gloss": "to the king",
+        "position": 25
+      },
+      {
+        "gloss": "I will reveal",
+        "position": 26
+      }
+    ],
+    "translation": "[For|1] [this very|0] [reason|2] [Daniel|3] [went in|4] [to|5] [Arioch|6], [whom|7] [the king|9] [had appointed|8] [to destroy|10] [the wise men of|11] [Babylon|12]. [He went|13] [and spoke|15] [to him|16] [as follows|14]. “[Do|20] [not|19] [destroy|20] [the wise men of|17] [Babylon|18]. [Bring me in|21] [before|22] [the king|23], [and|24] [I will reveal|26] [the interpretation|24] [to the king|25].”"
+  },
   "source": "ot",
   "verse": 24,
   "words": [
@@ -10,11 +123,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "as to",
+        "gloss": "this very",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AC/C",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּ/ל"
       },
       "position": 0,
@@ -26,7 +139,7 @@
           "existing": "qbl",
           "word": 2
         },
-        "gloss": "because",
+        "gloss": "For",
         "language": "arc",
         "lemma": "קֳבֵל",
         "morph": "AC",
@@ -42,11 +155,11 @@
           "existing": "zh",
           "word": 6
         },
-        "gloss": "this",
+        "gloss": "reason",
         "language": "arc",
         "lemma": "דְּנָה",
         "morph": "AC",
-        "root": "זה",
+        "root": "דנה",
         "segments": "דְּנָה"
       },
       "position": 2,
@@ -72,10 +185,9 @@
       "analysis": {
         "entry": {
           "existing": "3ll",
-          "sense": "enter",
           "word": 9
         },
-        "gloss": "he went in",
+        "gloss": "went in",
         "language": "arc",
         "lemma": "עֲלַל",
         "morph": "AVqp3ms",
@@ -95,7 +207,7 @@
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 5,
@@ -128,7 +240,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 7,
@@ -140,7 +252,7 @@
           "existing": "mnh",
           "word": 5
         },
-        "gloss": "he had appointed",
+        "gloss": "had appointed",
         "language": "arc",
         "lemma": "מְנָה",
         "morph": "AVpp3ms",
@@ -156,7 +268,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -170,7 +282,6 @@
       "analysis": {
         "entry": {
           "existing": "2bd",
-          "sense": "destroy-put-to-death",
           "word": 5
         },
         "gloss": "to destroy",
@@ -187,14 +298,13 @@
       "analysis": {
         "entry": {
           "existing": "7km",
-          "sense": "wise-man-sage",
           "word": 3
         },
-        "gloss": "← the wise men of",
+        "gloss": "the wise men of",
         "language": "arc",
         "lemma": "חַכִּים",
         "morph": "ATo/Ncmpc",
-        "root": "חכמ",
+        "root": "חכימ",
         "segments": "לְ/חַכִּימֵי"
       },
       "position": 11,
@@ -223,7 +333,7 @@
           "existing": "2zl",
           "word": 1
         },
-        "gloss": "he went",
+        "gloss": "He went",
         "language": "arc",
         "lemma": "אֲזַל",
         "morph": "AVqrmsa",
@@ -240,7 +350,7 @@
           "sense": "thus-introducing-speech-or",
           "word": 8
         },
-        "gloss": "and as follows",
+        "gloss": "as follows",
         "language": "arc",
         "lemma": "כֵּן",
         "morph": "AC/D",
@@ -256,7 +366,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "he said",
+        "gloss": "and spoke",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AVqrmsa",
@@ -286,14 +396,13 @@
       "analysis": {
         "entry": {
           "existing": "7km",
-          "sense": "wise-man-sage",
           "word": 3
         },
-        "gloss": "← the wise men of",
+        "gloss": "the wise men of",
         "language": "arc",
         "lemma": "חַכִּים",
         "morph": "ATo/Ncmpc",
-        "root": "חכמ",
+        "root": "חכימ",
         "segments": "לְ/חַכִּימֵי"
       },
       "position": 17,
@@ -323,7 +432,7 @@
           "sense": "do-not-let-not",
           "word": 1
         },
-        "gloss": "may not",
+        "gloss": "not",
         "language": "arc",
         "lemma": "אַל",
         "morph": "ATn",
@@ -337,10 +446,9 @@
       "analysis": {
         "entry": {
           "existing": "2bd",
-          "sense": "destroy-put-to-death",
           "word": 5
         },
-        "gloss": "you destroy",
+        "gloss": "Do destroy",
         "language": "arc",
         "lemma": "אֲבַד",
         "morph": "AVhi2ms",
@@ -354,10 +462,9 @@
       "analysis": {
         "entry": {
           "existing": "3ll",
-          "sense": "enter",
           "word": 9
         },
-        "gloss": "bring in me",
+        "gloss": "Bring me in",
         "language": "arc",
         "lemma": "עֲלַל",
         "morph": "AVhv2ms/Sp1cs",
@@ -389,7 +496,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -405,7 +512,7 @@
           "existing": "pxr",
           "word": 1
         },
-        "gloss": "and interpretation the",
+        "gloss": "and the interpretation",
         "language": "arc",
         "lemma": "פְּשַׁר",
         "morph": "AC/Ncmsd/Td",
@@ -421,7 +528,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "to king the",
+        "gloss": "to the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "AR/Ncmsd/Td",
@@ -437,7 +544,7 @@
           "existing": "7wh",
           "word": 2
         },
-        "gloss": "I will declare",
+        "gloss": "I will reveal",
         "language": "arc",
         "lemma": "חֲוָה",
         "morph": "AVpi1cs",

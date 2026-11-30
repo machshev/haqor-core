@@ -1,6 +1,75 @@
 {
   "book": 35,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "If",
+        "position": 0
+      },
+      {
+        "gloss": "this is so",
+        "position": 1
+      },
+      {
+        "gloss": "our God",
+        "position": 2
+      },
+      {
+        "gloss": "whom",
+        "position": 3
+      },
+      {
+        "gloss": "we",
+        "position": 4
+      },
+      {
+        "gloss": "serve",
+        "position": 5
+      },
+      {
+        "gloss": "is able",
+        "position": 6
+      },
+      {
+        "gloss": "to rescue us",
+        "position": 7
+      },
+      {
+        "gloss": "from",
+        "position": 8
+      },
+      {
+        "gloss": "the furnace",
+        "position": 9
+      },
+      {
+        "gloss": "of fire",
+        "position": 10
+      },
+      {
+        "gloss": "blazing",
+        "position": 11
+      },
+      {
+        "gloss": "and from",
+        "position": 12
+      },
+      {
+        "gloss": "your hand",
+        "position": 13
+      },
+      {
+        "gloss": "O king",
+        "position": 14
+      },
+      {
+        "gloss": "he will rescue us",
+        "position": 15
+      }
+    ],
+    "translation": "[If|0] [this is so|1], [our God|2], [whom|3] [we|4] [serve|5], [is able|6] [to rescue us|7] [from|8] [the furnace|9] [of|10] [blazing|11] [fire|10], [and|12] [he will rescue us|15] [from|12] [your hand|13], [O king|14]."
+  },
   "source": "ot",
   "verse": 17,
   "words": [
@@ -11,11 +80,11 @@
           "sense": "arc-hen-if",
           "word": 3
         },
-        "gloss": "if",
+        "gloss": "If",
         "language": "arc",
         "lemma": "הֵן",
         "morph": "AC",
-        "root": "הנה",
+        "root": "הנ",
         "segments": "הֵן"
       },
       "position": 0,
@@ -27,11 +96,11 @@
           "existing": "yx",
           "word": 1
         },
-        "gloss": "there",
+        "gloss": "this is so",
         "language": "arc",
         "lemma": "אִיתַי",
         "morph": "ATa",
-        "root": "יש",
+        "root": "איתי",
         "segments": "אִיתַי"
       },
       "position": 1,
@@ -43,7 +112,7 @@
           "existing": "2lh",
           "word": 12
         },
-        "gloss": "is God our",
+        "gloss": "our God",
         "language": "arc",
         "lemma": "אֱלָהּ",
         "morph": "ANcmsc/Sp1cp",
@@ -63,7 +132,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 3,
@@ -80,7 +149,7 @@
         "language": "arc",
         "lemma": "אֲנַחְנָא",
         "morph": "APp1cp",
-        "root": "אני",
+        "root": "אנחנא",
         "segments": "אֲנַחְנָא"
       },
       "position": 4,
@@ -92,7 +161,7 @@
           "existing": "pl7",
           "word": 3
         },
-        "gloss": "are paying reverence",
+        "gloss": "serve",
         "language": "arc",
         "lemma": "פְּלַח",
         "morph": "AVqrmpa",
@@ -109,7 +178,7 @@
           "sense": "arc-be-able",
           "word": 1
         },
-        "gloss": "is being able",
+        "gloss": "is able",
         "language": "arc",
         "lemma": "יְכִל",
         "morph": "AVqi3ms",
@@ -123,14 +192,13 @@
       "analysis": {
         "entry": {
           "existing": "3zb",
-          "sense": "deliver",
           "word": 4
         },
-        "gloss": "to deliver us",
+        "gloss": "to rescue us",
         "language": "arc",
         "lemma": "שֵׁיזִב",
         "morph": "AR/Vec/Sp1cp",
-        "root": "עזב",
+        "root": "שיזב",
         "segments": "לְ/שֵׁיזָבוּתַ/נָא"
       },
       "position": 7,
@@ -140,7 +208,6 @@
       "analysis": {
         "entry": {
           "existing": "mn",
-          "sense": "from-out-of-place",
           "word": 1
         },
         "gloss": "from",
@@ -161,7 +228,7 @@
           },
           "word": 0
         },
-        "gloss": "the furnace of",
+        "gloss": "the furnace",
         "language": "arc",
         "lemma": "אַתּוּן",
         "morph": "ANcmsc",
@@ -178,7 +245,7 @@
           "existing": "nwr",
           "word": 2
         },
-        "gloss": "fire the",
+        "gloss": "of fire",
         "language": "arc",
         "lemma": "נוּר",
         "morph": "ANcbsd/Td",
@@ -196,7 +263,7 @@
           },
           "word": 4
         },
-        "gloss": "burning",
+        "gloss": "blazing",
         "language": "arc",
         "lemma": "יְקַד",
         "morph": "AVqrfsd/Td",
@@ -210,7 +277,6 @@
       "analysis": {
         "entry": {
           "existing": "mn",
-          "sense": "from-out-of-place",
           "word": 1
         },
         "gloss": "and from",
@@ -230,7 +296,7 @@
           "sense": "power-control-keeping",
           "word": 1
         },
-        "gloss": "hand your",
+        "gloss": "your hand",
         "language": "arc",
         "lemma": "יַד",
         "morph": "ANcfpc/Sp2ms",
@@ -246,7 +312,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king O",
+        "gloss": "O king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -260,14 +326,13 @@
       "analysis": {
         "entry": {
           "existing": "3zb",
-          "sense": "deliver",
           "word": 4
         },
-        "gloss": "he will deliver",
+        "gloss": "he will rescue us",
         "language": "arc",
         "lemma": "שֵׁיזִב",
         "morph": "AVei3ms",
-        "root": "עזב",
+        "root": "שיזב",
         "segments": "יְשֵׁיזִב"
       },
       "position": 15,

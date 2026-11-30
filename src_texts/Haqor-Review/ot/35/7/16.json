@@ -1,6 +1,75 @@
 {
   "book": 35,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "I went up",
+        "position": 0
+      },
+      {
+        "gloss": "to",
+        "position": 1
+      },
+      {
+        "gloss": "one",
+        "position": 2
+      },
+      {
+        "gloss": "of",
+        "position": 3
+      },
+      {
+        "gloss": "those standing there",
+        "position": 4
+      },
+      {
+        "gloss": "the truth",
+        "position": 5
+      },
+      {
+        "gloss": "to ask",
+        "position": 6
+      },
+      {
+        "gloss": "him",
+        "position": 7
+      },
+      {
+        "gloss": "about",
+        "position": 8
+      },
+      {
+        "gloss": "all",
+        "position": 9
+      },
+      {
+        "gloss": "this",
+        "position": 10
+      },
+      {
+        "gloss": "He spoke",
+        "position": 11
+      },
+      {
+        "gloss": "to me",
+        "position": 12
+      },
+      {
+        "gloss": "and the meaning of",
+        "position": 13
+      },
+      {
+        "gloss": "these things",
+        "position": 14
+      },
+      {
+        "gloss": "made known to me",
+        "position": 15
+      }
+    ],
+    "translation": "[I went up|0] [to|1] [one|2] [of|3] [those standing there|4] [to ask|6] [him|7] [the truth|5] [about|8] [all|9] [this|10]. [He spoke|11] [to me|12] [and|13] [made known to me|15] [the meaning of|13] [these things|14]:"
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -11,7 +80,7 @@
           "sense": "come-near-2",
           "word": 7
         },
-        "gloss": "I approached",
+        "gloss": "I went up",
         "language": "arc",
         "lemma": "קְרֵב",
         "morph": "AVqp1cs",
@@ -31,7 +100,7 @@
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 1,
@@ -48,7 +117,7 @@
         "language": "arc",
         "lemma": "חַד",
         "morph": "AAomsa",
-        "root": "אחד",
+        "root": "חד",
         "segments": "חַד"
       },
       "position": 2,
@@ -77,7 +146,7 @@
           "sense": "stand-stand-forever",
           "word": 10
         },
-        "gloss": "ones standing the",
+        "gloss": "those standing there",
         "language": "arc",
         "lemma": "קוּם",
         "morph": "AVqrmpd/Td",
@@ -94,11 +163,11 @@
           "sense": "certain",
           "word": 1
         },
-        "gloss": "and truth the",
+        "gloss": "the truth",
         "language": "arc",
         "lemma": "יַצִּיב",
         "morph": "AC/Aafsa",
-        "root": "יצב",
+        "root": "יציב",
         "segments": "וְ/יַצִּיבָא"
       },
       "position": 5,
@@ -112,7 +181,7 @@
           },
           "word": 1
         },
-        "gloss": "I was asking",
+        "gloss": "to ask",
         "language": "arc",
         "lemma": "בְּעָא",
         "morph": "AVqi1cs",
@@ -128,7 +197,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "from him",
+        "gloss": "him",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AR/Sp3ms",
@@ -144,11 +213,11 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "concerning",
+        "gloss": "about",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 8,
@@ -164,7 +233,7 @@
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "ANcmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּל"
       },
       "position": 9,
@@ -180,7 +249,7 @@
         "language": "arc",
         "lemma": "דְּנָה",
         "morph": "APdxms",
-        "root": "זה",
+        "root": "דנה",
         "segments": "דְּנָה"
       },
       "position": 10,
@@ -192,7 +261,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "and he said",
+        "gloss": "He spoke",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AC/Vqp3ms",
@@ -224,7 +293,7 @@
           "existing": "pxr",
           "word": 1
         },
-        "gloss": "and the interpretation of",
+        "gloss": "and the meaning of",
         "language": "arc",
         "lemma": "פְּשַׁר",
         "morph": "AC/Ncmsc",
@@ -240,7 +309,7 @@
           "existing": "mll",
           "word": 3
         },
-        "gloss": "matters the",
+        "gloss": "these things",
         "language": "arc",
         "lemma": "מִלָּה",
         "morph": "ANcfpd/Td",
@@ -257,7 +326,7 @@
           "sense": "make-known-declare",
           "word": 9
         },
-        "gloss": "he made known to me",
+        "gloss": "made known to me",
         "language": "arc",
         "lemma": "יְדַע",
         "morph": "AVhi3ms/Sp1cs",

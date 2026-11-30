@@ -1,6 +1,91 @@
 {
   "book": 35,
   "chapter": 7,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "After",
+        "position": 0
+      },
+      {
+        "gloss": "this",
+        "position": 1
+      },
+      {
+        "gloss": "watching",
+        "position": 2
+      },
+      {
+        "gloss": "I kept",
+        "position": 3
+      },
+      {
+        "gloss": "and there was",
+        "position": 4
+      },
+      {
+        "gloss": "another beast",
+        "position": 5
+      },
+      {
+        "gloss": "like a leopard",
+        "position": 6
+      },
+      {
+        "gloss": "It had",
+        "position": 7
+      },
+      {
+        "gloss": "wings",
+        "position": 8
+      },
+      {
+        "gloss": "four",
+        "position": 9
+      },
+      {
+        "gloss": "like those of",
+        "position": 10
+      },
+      {
+        "gloss": "a bird",
+        "position": 11
+      },
+      {
+        "gloss": "on",
+        "position": 12
+      },
+      {
+        "gloss": "its back",
+        "position": 13
+      },
+      {
+        "gloss": "four",
+        "position": 14
+      },
+      {
+        "gloss": "heads",
+        "position": 15
+      },
+      {
+        "gloss": "The beast had",
+        "position": 16
+      },
+      {
+        "gloss": "and dominion",
+        "position": 17
+      },
+      {
+        "gloss": "was given",
+        "position": 18
+      },
+      {
+        "gloss": "to it",
+        "position": 19
+      }
+    ],
+    "translation": "[After|0] [this|1] [I kept|3] [watching|2], [and there was|4] [another beast|5] [like a leopard|6]. [It had|7] [four|9] [wings|8] [like those of|10] [a bird|11] [on|12] [its back|13]. [The beast had|16] [four|14] [heads|15], [and dominion|17] [was given|18] [to it|19]."
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,11 +95,11 @@
           "existing": "2xr",
           "word": 6
         },
-        "gloss": "after",
+        "gloss": "After",
         "language": "arc",
         "lemma": "אֲתַר",
         "morph": "AR",
-        "root": "אשר",
+        "root": "אתר",
         "segments": "בָּאתַר"
       },
       "position": 0,
@@ -30,7 +115,7 @@
         "language": "arc",
         "lemma": "דְּנָה",
         "morph": "APdxms",
-        "root": "זה",
+        "root": "דנה",
         "segments": "דְּנָה"
       },
       "position": 1,
@@ -42,7 +127,7 @@
           "existing": "7zh",
           "word": 1
         },
-        "gloss": "seeing",
+        "gloss": "watching",
         "language": "arc",
         "lemma": "חֲזָה",
         "morph": "AVqrmsa",
@@ -58,11 +143,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "I was",
+        "gloss": "I kept",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqp1cs",
-        "root": "היה",
+        "root": "הוא",
         "segments": "הֲוֵית"
       },
       "position": 3,
@@ -76,7 +161,7 @@
           },
           "word": 0
         },
-        "gloss": "and lo!",
+        "gloss": "and there was",
         "language": "arc",
         "lemma": "אֲרוּ",
         "morph": "AC/Tm",
@@ -94,7 +179,7 @@
           "sense": "arc-ochoran-other",
           "word": 7
         },
-        "gloss": "another",
+        "gloss": "another beast",
         "language": "arc",
         "lemma": "אָחֳרָן",
         "morph": "AAafsa",
@@ -127,7 +212,7 @@
           "existing": "l",
           "word": 2
         },
-        "gloss": "and to it",
+        "gloss": "It had",
         "language": "arc",
         "lemma": "לְ",
         "morph": "AC/R/Sp3fs",
@@ -159,7 +244,6 @@
       "analysis": {
         "entry": {
           "existing": "rb3",
-          "sense": "aramaic-four",
           "word": 8
         },
         "gloss": "four",
@@ -178,11 +262,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "of",
+        "gloss": "like those of",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 10,
@@ -210,11 +294,11 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "were on",
+        "gloss": "on",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 12,
@@ -227,11 +311,11 @@
           "sense": "side",
           "word": 1
         },
-        "gloss": "back its",
+        "gloss": "its back",
         "language": "arc",
         "lemma": "גַּב",
         "morph": "ANcmsc/Sp3fs",
-        "root": "גבב",
+        "root": "גב",
         "segments": "גַּבַּ/הּ"
       },
       "position": 13,
@@ -241,10 +325,9 @@
       "analysis": {
         "entry": {
           "existing": "rb3",
-          "sense": "aramaic-four",
           "word": 8
         },
-        "gloss": "and four",
+        "gloss": "four",
         "language": "arc",
         "lemma": "אַרְבַּע",
         "morph": "AC/Acbsa",
@@ -277,11 +360,11 @@
           "existing": "7yh",
           "word": 11
         },
-        "gloss": "were to beast the",
+        "gloss": "The beast had",
         "language": "arc",
         "lemma": "חֵיוָא",
         "morph": "AR/Ncfsd/Td",
-        "root": "חיה",
+        "root": "חיוא",
         "segments": "לְ/חֵיוְתָ/א"
       },
       "position": 16,
@@ -311,7 +394,7 @@
           "existing": "yhb",
           "word": 1
         },
-        "gloss": "it was given",
+        "gloss": "was given",
         "language": "arc",
         "lemma": "יְהַב",
         "morph": "AVQp3ms",

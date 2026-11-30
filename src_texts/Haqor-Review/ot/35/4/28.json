@@ -1,6 +1,71 @@
 {
   "book": 35,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "still",
+        "position": 0
+      },
+      {
+        "gloss": "The word",
+        "position": 1
+      },
+      {
+        "gloss": "was in the mouth of",
+        "position": 2
+      },
+      {
+        "gloss": "the king",
+        "position": 3
+      },
+      {
+        "gloss": "when a voice",
+        "position": 4
+      },
+      {
+        "gloss": "from",
+        "position": 5
+      },
+      {
+        "gloss": "heaven",
+        "position": 6
+      },
+      {
+        "gloss": "came down",
+        "position": 7
+      },
+      {
+        "gloss": "to you",
+        "position": 8
+      },
+      {
+        "gloss": "It is declared",
+        "position": 9
+      },
+      {
+        "gloss": "Nebuchadnezzar",
+        "position": 10
+      },
+      {
+        "gloss": "King",
+        "position": 11
+      },
+      {
+        "gloss": "the kingdom",
+        "position": 12
+      },
+      {
+        "gloss": "has passed",
+        "position": 13
+      },
+      {
+        "gloss": "from you",
+        "position": 14
+      }
+    ],
+    "translation": "[The word|1] [was|2] [still|0] [in the mouth of|2] [the king|3] [when a voice|4] [came down|7] [from|5] [heaven|6]. “[It is declared|9] [to you|8], [King|11] [Nebuchadnezzar|10]: [the kingdom|12] [has passed|13] [from you|14]."
+  },
   "source": "ot",
   "verse": 28,
   "words": [
@@ -27,7 +92,7 @@
           "existing": "mll",
           "word": 3
         },
-        "gloss": "word the",
+        "gloss": "The word",
         "language": "arc",
         "lemma": "מִלָּה",
         "morph": "ANcfsd/Td",
@@ -48,7 +113,7 @@
         "language": "arc",
         "lemma": "פֻּם",
         "morph": "AR/Ncmsc",
-        "root": "פה",
+        "root": "פמ",
         "segments": "בְּ/פֻם"
       },
       "position": 2,
@@ -60,7 +125,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -77,11 +142,11 @@
           "sense": "arc-voice-from-heaven",
           "word": 1
         },
-        "gloss": "a voice",
+        "gloss": "when a voice",
         "language": "arc",
         "lemma": "קָל",
         "morph": "ANcmsa",
-        "root": "קול",
+        "root": "קל",
         "segments": "קָל"
       },
       "position": 4,
@@ -109,11 +174,11 @@
           "existing": "xmh",
           "word": 1
         },
-        "gloss": "heavens the",
+        "gloss": "heaven",
         "language": "arc",
         "lemma": "שְׁמַיִן",
         "morph": "ANcmpd/Td",
-        "root": "שמה",
+        "root": "שמינ",
         "segments": "שְׁמַיָּ/א"
       },
       "position": 6,
@@ -126,7 +191,7 @@
           "sense": "fall-into-from",
           "word": 6
         },
-        "gloss": "it fell",
+        "gloss": "came down",
         "language": "arc",
         "lemma": "נְפַל",
         "morph": "AVqp3ms",
@@ -158,7 +223,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "they are saying",
+        "gloss": "It is declared",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AVqrmpa",
@@ -174,7 +239,7 @@
           "existing": "nebwwkaderae299ar",
           "word": 0
         },
-        "gloss": "O Nebuchadnezzar",
+        "gloss": "Nebuchadnezzar",
         "language": "arc",
         "lemma": "נְבוּכַדְרֶאצַּר",
         "morph": "ANp",
@@ -191,7 +256,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "King",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -207,7 +272,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "kingdom the",
+        "gloss": "the kingdom",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "ANcfsd/Td",
@@ -224,7 +289,7 @@
           "sense": "arc-adah-pass",
           "word": 6
         },
-        "gloss": "it has passed away",
+        "gloss": "has passed",
         "language": "arc",
         "lemma": "עֲדָה",
         "morph": "AVqp3fs",

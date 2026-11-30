@@ -1,6 +1,79 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "You",
+        "position": 0
+      },
+      {
+        "gloss": "O king",
+        "position": 1
+      },
+      {
+        "gloss": "looking",
+        "position": 2
+      },
+      {
+        "gloss": "were",
+        "position": 3
+      },
+      {
+        "gloss": "and there before you was",
+        "position": 4
+      },
+      {
+        "gloss": "statue",
+        "position": 5
+      },
+      {
+        "gloss": "one",
+        "position": 6
+      },
+      {
+        "gloss": "great",
+        "position": 7
+      },
+      {
+        "gloss": "statue",
+        "position": 8
+      },
+      {
+        "gloss": "This",
+        "position": 9
+      },
+      {
+        "gloss": "was immense",
+        "position": 10
+      },
+      {
+        "gloss": "and its splendor",
+        "position": 11
+      },
+      {
+        "gloss": "was extraordinary",
+        "position": 12
+      },
+      {
+        "gloss": "It stood",
+        "position": 13
+      },
+      {
+        "gloss": "before you",
+        "position": 14
+      },
+      {
+        "gloss": "and its appearance",
+        "position": 15
+      },
+      {
+        "gloss": "was terrifying",
+        "position": 16
+      }
+    ],
+    "translation": "[You|0], [O king|1], [were|3] [looking|2], [and there before you was|4] [one|6] [great|7] [statue|5]. [This|9] [statue|8] [was immense|10], [and its splendor|11] [was extraordinary|12]. [It stood|13] [before you|14], [and its appearance|15] [was terrifying|16]."
+  },
   "source": "ot",
   "verse": 31,
   "words": [
@@ -11,11 +84,11 @@
           "sense": "you-as-for-you-3",
           "word": 4
         },
-        "gloss": "thou",
+        "gloss": "You",
         "language": "arc",
         "lemma": "אַנְתְּ",
         "morph": "APp2ms",
-        "root": "אנת",
+        "root": "אנתה",
         "segments": "אַנְתְּה"
       },
       "position": 0,
@@ -27,7 +100,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king O",
+        "gloss": "O king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -44,7 +117,7 @@
           "sense": "aramaic-see-vision",
           "word": 1
         },
-        "gloss": "seeing",
+        "gloss": "looking",
         "language": "arc",
         "lemma": "חֲזָה",
         "morph": "AVhrmsa",
@@ -60,11 +133,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "you were",
+        "gloss": "were",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqp2ms",
-        "root": "היה",
+        "root": "הוא",
         "segments": "הֲוַיְתָ"
       },
       "position": 3,
@@ -78,7 +151,7 @@
           },
           "word": 0
         },
-        "gloss": "and lo!",
+        "gloss": "and there before you was",
         "language": "arc",
         "lemma": "אֲלוּ",
         "morph": "AC/Tm",
@@ -93,10 +166,9 @@
       "analysis": {
         "entry": {
           "existing": "9lm",
-          "sense": "statue-image",
           "word": 1
         },
-        "gloss": "an image",
+        "gloss": "statue",
         "language": "arc",
         "lemma": "צְלֵם",
         "morph": "ANcmsa",
@@ -117,7 +189,7 @@
         "language": "arc",
         "lemma": "חַד",
         "morph": "AAcmsa",
-        "root": "אחד",
+        "root": "חד",
         "segments": "חַד"
       },
       "position": 6,
@@ -134,7 +206,7 @@
         "language": "arc",
         "lemma": "שַׂגִּיא",
         "morph": "AAamsa",
-        "root": "שׂגה",
+        "root": "שׂגיא",
         "segments": "שַׂגִּיא"
       },
       "position": 7,
@@ -144,10 +216,9 @@
       "analysis": {
         "entry": {
           "existing": "9lm",
-          "sense": "statue-image",
           "word": 1
         },
-        "gloss": "image the",
+        "gloss": "statue",
         "language": "arc",
         "lemma": "צְלֵם",
         "morph": "ANcmsd/Td",
@@ -164,11 +235,11 @@
           "sense": "that",
           "word": 9
         },
-        "gloss": "this",
+        "gloss": "This",
         "language": "arc",
         "lemma": "דִּכֵּן",
         "morph": "APdxbs",
-        "root": "זה",
+        "root": "דכנ",
         "segments": "דִכֵּן"
       },
       "position": 9,
@@ -181,7 +252,7 @@
           "sense": "great-2",
           "word": 9
         },
-        "gloss": "was great",
+        "gloss": "was immense",
         "language": "arc",
         "lemma": "רַב",
         "morph": "AAamsa",
@@ -199,7 +270,7 @@
           },
           "word": 0
         },
-        "gloss": "and splendor its",
+        "gloss": "and its splendor",
         "language": "arc",
         "lemma": "זִיו",
         "morph": "AC/Ncmsc/Sp3ms",
@@ -217,11 +288,11 @@
           "sense": "exceedingly",
           "word": 9
         },
-        "gloss": "extraordinary",
+        "gloss": "was extraordinary",
         "language": "arc",
         "lemma": "יַתִּיר",
         "morph": "AAamsa",
-        "root": "יתר",
+        "root": "יתיר",
         "segments": "יַתִּיר"
       },
       "position": 12,
@@ -234,7 +305,7 @@
           "sense": "stand-stand-forever",
           "word": 10
         },
-        "gloss": "was standing",
+        "gloss": "It stood",
         "language": "arc",
         "lemma": "קוּם",
         "morph": "AVqrmsa",
@@ -267,11 +338,11 @@
           "sense": "appearance",
           "word": 9
         },
-        "gloss": "and appearance its",
+        "gloss": "and its appearance",
         "language": "arc",
         "lemma": "רֵו",
         "morph": "AC/Ncmsc/Sp3ms",
-        "root": "ראה",
+        "root": "רו",
         "segments": "וְ/רֵוֵ/הּ"
       },
       "position": 15,
@@ -285,7 +356,7 @@
           },
           "word": 0
         },
-        "gloss": "was terrible",
+        "gloss": "was terrifying",
         "language": "arc",
         "lemma": "דְּחַל",
         "morph": "AVQsmsa",

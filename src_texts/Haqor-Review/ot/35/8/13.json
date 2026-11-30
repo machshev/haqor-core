@@ -1,6 +1,87 @@
 {
   "book": 35,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "I heard",
+        "position": 0
+      },
+      {
+        "gloss": "one",
+        "position": 1
+      },
+      {
+        "gloss": "holy one",
+        "position": 2
+      },
+      {
+        "gloss": "speaking",
+        "position": 3
+      },
+      {
+        "gloss": "and said",
+        "position": 4
+      },
+      {
+        "gloss": "another",
+        "position": 5
+      },
+      {
+        "gloss": "holy one",
+        "position": 6
+      },
+      {
+        "gloss": "to the one",
+        "position": 7
+      },
+      {
+        "gloss": "who was speaking",
+        "position": 8
+      },
+      {
+        "gloss": "For",
+        "position": 9
+      },
+      {
+        "gloss": "how long will",
+        "position": 10
+      },
+      {
+        "gloss": "the vision last concerning",
+        "position": 11
+      },
+      {
+        "gloss": "the regular offering",
+        "position": 12
+      },
+      {
+        "gloss": "the rebellion",
+        "position": 13
+      },
+      {
+        "gloss": "that causes desolation",
+        "position": 14
+      },
+      {
+        "gloss": "and the handing over of",
+        "position": 15
+      },
+      {
+        "gloss": "both the sanctuary",
+        "position": 16
+      },
+      {
+        "gloss": "and the host",
+        "position": 17
+      },
+      {
+        "gloss": "to be trampled",
+        "position": 18
+      }
+    ],
+    "translation": "[I heard|0] [one|1] [holy one|2] [speaking|3], [and|4] [another|5] [holy one|6] [said|4] [to the one|7] [who was speaking|8], “[For|9] [how long will|10] [the vision last concerning|11] [the regular offering|12], [the rebellion|13] [that causes desolation|14], [and the handing over of|15] [both the sanctuary|16] [and the host|17] [to be trampled|18]?”"
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +91,7 @@
           "existing": "xm3",
           "word": 0
         },
-        "gloss": "and I heard !",
+        "gloss": "I heard",
         "language": "he",
         "lemma": "שָׁמַע",
         "morph": "HC/Vqw1cs/Sh",
@@ -40,7 +121,6 @@
       "analysis": {
         "entry": {
           "existing": "qdx",
-          "sense": "qadosh-heavenly",
           "word": 2
         },
         "gloss": "holy one",
@@ -75,7 +155,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "and said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -91,7 +171,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "one",
+        "gloss": "another",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HAcmsa",
@@ -105,7 +185,6 @@
       "analysis": {
         "entry": {
           "existing": "qdx",
-          "sense": "qadosh-heavenly",
           "word": 2
         },
         "gloss": "holy one",
@@ -125,7 +204,7 @@
           "sense": "a-certain-one",
           "word": 2
         },
-        "gloss": "to the certain one",
+        "gloss": "to the one",
         "language": "he",
         "lemma": "פַּלְמוֹנִי",
         "morph": "HRd/Pf",
@@ -157,7 +236,7 @@
           "existing": "3dh",
           "word": 0
         },
-        "gloss": "until",
+        "gloss": "For",
         "language": "he",
         "lemma": "עַד",
         "morph": "HR",
@@ -173,7 +252,7 @@
           "existing": "mty",
           "word": 0
         },
-        "gloss": "when?",
+        "gloss": "how long will",
         "language": "he",
         "lemma": "מָתַי",
         "morph": "HTi",
@@ -189,7 +268,7 @@
           "existing": "7zh",
           "word": 2
         },
-        "gloss": "will be the vision",
+        "gloss": "the vision last concerning",
         "language": "he",
         "lemma": "חָזוֹן",
         "morph": "HTd/Ncmsa",
@@ -205,7 +284,7 @@
           "existing": "mwd",
           "word": 0
         },
-        "gloss": "the perpetual offering",
+        "gloss": "the regular offering",
         "language": "he",
         "lemma": "תָּמִיד",
         "morph": "HTd/Ncmsa",
@@ -221,7 +300,7 @@
           "existing": "px3",
           "word": 0
         },
-        "gloss": "and the transgression",
+        "gloss": "the rebellion",
         "language": "he",
         "lemma": "פֶּשַׁע",
         "morph": "HC/Td/Ncmsa",
@@ -238,7 +317,7 @@
           "sense": "q-desolator",
           "word": 0
         },
-        "gloss": "desolate",
+        "gloss": "that causes desolation",
         "language": "he",
         "lemma": "שָׁמֵם",
         "morph": "HVqrmsa",
@@ -254,7 +333,7 @@
           "existing": "ntn",
           "word": 0
         },
-        "gloss": "to give over",
+        "gloss": "and the handing over of",
         "language": "he",
         "lemma": "נָתַן",
         "morph": "HVqc",
@@ -270,7 +349,7 @@
           "existing": "qdx",
           "word": 0
         },
-        "gloss": "and the sanctuary",
+        "gloss": "both the sanctuary",
         "language": "he",
         "lemma": "קֹדֶשׁ",
         "morph": "HC/Ncmsa",
@@ -286,7 +365,7 @@
           "existing": "9b2",
           "word": 0
         },
-        "gloss": "and an army",
+        "gloss": "and the host",
         "language": "he",
         "lemma": "צָבָא",
         "morph": "HC/Ncbsa",
@@ -302,7 +381,7 @@
           "existing": "rms",
           "word": 1
         },
-        "gloss": "trampling",
+        "gloss": "to be trampled",
         "language": "he",
         "lemma": "מִרְמָס",
         "morph": "HNcmsa",

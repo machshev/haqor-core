@@ -1,6 +1,63 @@
 {
   "book": 35,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "men",
+        "position": 1
+      },
+      {
+        "gloss": "these",
+        "position": 2
+      },
+      {
+        "gloss": "were bound",
+        "position": 3
+      },
+      {
+        "gloss": "in their cloaks",
+        "position": 4
+      },
+      {
+        "gloss": "trousers",
+        "position": 5
+      },
+      {
+        "gloss": "caps",
+        "position": 6
+      },
+      {
+        "gloss": "and other garments",
+        "position": 7
+      },
+      {
+        "gloss": "and thrown",
+        "position": 8
+      },
+      {
+        "gloss": "into the midst of",
+        "position": 9
+      },
+      {
+        "gloss": "the furnace",
+        "position": 10
+      },
+      {
+        "gloss": "of fire",
+        "position": 11
+      },
+      {
+        "gloss": "blazing",
+        "position": 12
+      }
+    ],
+    "translation": "[Then|0] [these|2] [men|1] [were bound|3] [in their cloaks|4], [trousers|5], [caps|6], [and other garments|7] [and thrown|8] [into the midst of|9] [the furnace|10] [of|11] [blazing|12] [fire|11]."
+  },
   "source": "ot",
   "verse": 21,
   "words": [
@@ -10,11 +67,11 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AR/D",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "בֵּ/אדַיִן"
       },
       "position": 0,
@@ -26,7 +83,7 @@
           "existing": "gbr",
           "word": 7
         },
-        "gloss": "men the",
+        "gloss": "men",
         "language": "arc",
         "lemma": "גְּבַר",
         "morph": "ANcmpd/Td",
@@ -60,7 +117,7 @@
           },
           "word": 0
         },
-        "gloss": "they were bound",
+        "gloss": "were bound",
         "language": "arc",
         "lemma": "כְּפַת",
         "morph": "AVQp3mp",
@@ -78,7 +135,7 @@
           },
           "word": 0
         },
-        "gloss": "in mantles their",
+        "gloss": "in their cloaks",
         "language": "arc",
         "lemma": "סַרְבָּל",
         "morph": "AR/Ncmpc/Sp3mp",
@@ -97,7 +154,7 @@
           },
           "word": 0
         },
-        "gloss": "trousers their",
+        "gloss": "trousers",
         "language": "arc",
         "lemma": "פְּטַשׁ",
         "morph": "ANcmpc/Sp3mp",
@@ -116,7 +173,7 @@
           },
           "word": 1
         },
-        "gloss": "and caps their",
+        "gloss": "caps",
         "language": "arc",
         "lemma": "כַּרְבְּלָא",
         "morph": "AC/Ncfpc/Sp3mp",
@@ -133,7 +190,7 @@
           "sense": "arc-garment",
           "word": 5
         },
-        "gloss": "and clothes their",
+        "gloss": "and other garments",
         "language": "arc",
         "lemma": "לְבוּשׁ",
         "morph": "AC/Ncmpc/Sp3mp",
@@ -149,7 +206,7 @@
           "existing": "rmh",
           "word": 5
         },
-        "gloss": "and they were thrown",
+        "gloss": "and thrown",
         "language": "arc",
         "lemma": "רְמָא",
         "morph": "AC/VQp3mp",
@@ -166,11 +223,11 @@
           "sense": "midst-inside",
           "word": 6
         },
-        "gloss": "to the midst of",
+        "gloss": "into the midst of",
         "language": "arc",
         "lemma": "גַּו",
         "morph": "AR/Ncmsc",
-        "root": "גוה",
+        "root": "גו",
         "segments": "לְ/גוֹא"
       },
       "position": 9,
@@ -184,7 +241,7 @@
           },
           "word": 0
         },
-        "gloss": "the furnace of",
+        "gloss": "the furnace",
         "language": "arc",
         "lemma": "אַתּוּן",
         "morph": "ANcmsc",
@@ -201,7 +258,7 @@
           "existing": "nwr",
           "word": 2
         },
-        "gloss": "fire the",
+        "gloss": "of fire",
         "language": "arc",
         "lemma": "נוּר",
         "morph": "ANcbsd/Td",
@@ -219,7 +276,7 @@
           },
           "word": 4
         },
-        "gloss": "burning",
+        "gloss": "blazing",
         "language": "arc",
         "lemma": "יְקַד",
         "morph": "AVqrfsd/Td",

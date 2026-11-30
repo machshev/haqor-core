@@ -1,6 +1,111 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "In the days",
+        "position": 0
+      },
+      {
+        "gloss": "of",
+        "position": 1
+      },
+      {
+        "gloss": "kings",
+        "position": 2
+      },
+      {
+        "gloss": "those",
+        "position": 3
+      },
+      {
+        "gloss": "will establish",
+        "position": 4
+      },
+      {
+        "gloss": "the God of",
+        "position": 5
+      },
+      {
+        "gloss": "heaven",
+        "position": 6
+      },
+      {
+        "gloss": "a kingdom",
+        "position": 7
+      },
+      {
+        "gloss": "that",
+        "position": 8
+      },
+      {
+        "gloss": "in all time",
+        "position": 9
+      },
+      {
+        "gloss": "never",
+        "position": 10
+      },
+      {
+        "gloss": "will be destroyed",
+        "position": 11
+      },
+      {
+        "gloss": "Its kingship",
+        "position": 12
+      },
+      {
+        "gloss": "to people",
+        "position": 13
+      },
+      {
+        "gloss": "another",
+        "position": 14
+      },
+      {
+        "gloss": "not",
+        "position": 15
+      },
+      {
+        "gloss": "will be left",
+        "position": 16
+      },
+      {
+        "gloss": "It will crush",
+        "position": 17
+      },
+      {
+        "gloss": "and put an end to",
+        "position": 18
+      },
+      {
+        "gloss": "all",
+        "position": 19
+      },
+      {
+        "gloss": "these",
+        "position": 20
+      },
+      {
+        "gloss": "kingdoms",
+        "position": 21
+      },
+      {
+        "gloss": "but it",
+        "position": 22
+      },
+      {
+        "gloss": "will stand",
+        "position": 23
+      },
+      {
+        "gloss": "forever",
+        "position": 24
+      }
+    ],
+    "translation": "[In the days|0] [of|1] [those|3] [kings|2], [the God of|5] [heaven|6] [will establish|4] [a kingdom|7] [that|8] [will|11] [never|10] [in all time|9] [be destroyed|11]. [Its kingship|12] [will|16] [not|15] [be left|16] [to|13] [another|14] [people|13]. [It will crush|17] [and put an end to|18] [all|19] [these|20] [kingdoms|21], [but it|22] [will stand|23] [forever|24]."
+  },
   "source": "ot",
   "verse": 44,
   "words": [
@@ -10,7 +115,7 @@
           "existing": "ywm",
           "word": 2
         },
-        "gloss": "and in days their",
+        "gloss": "In the days",
         "language": "arc",
         "lemma": "יוֹם",
         "morph": "AC/R/Ncmpc/Sp3mp",
@@ -30,7 +135,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 1,
@@ -42,7 +147,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "kings the",
+        "gloss": "kings",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmpd/Td",
@@ -63,7 +168,7 @@
         "language": "arc",
         "lemma": "אִנּוּן",
         "morph": "APdxmp",
-        "root": "הוא",
+        "root": "אנונ",
         "segments": "אִנּוּן"
       },
       "position": 3,
@@ -75,7 +180,7 @@
           "existing": "qwm",
           "word": 10
         },
-        "gloss": "he will set up",
+        "gloss": "will establish",
         "language": "arc",
         "lemma": "קוּם",
         "morph": "AVai3ms",
@@ -108,11 +213,11 @@
           "sense": "arc-dwelling",
           "word": 1
         },
-        "gloss": "heavens the",
+        "gloss": "heaven",
         "language": "arc",
         "lemma": "שְׁמַיִן",
         "morph": "ANcmpd/Td",
-        "root": "שמה",
+        "root": "שמינ",
         "segments": "שְׁמַיָּ/א"
       },
       "position": 6,
@@ -140,11 +245,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 8,
@@ -154,10 +259,9 @@
       "analysis": {
         "entry": {
           "existing": "3lm",
-          "sense": "for-ever-to-the",
           "word": 2
         },
-        "gloss": "for ever",
+        "gloss": "in all time",
         "language": "arc",
         "lemma": "עָלַם",
         "morph": "AR/Ncmpa",
@@ -171,10 +275,9 @@
       "analysis": {
         "entry": {
           "existing": "l2",
-          "sense": "not-2",
           "word": 3
         },
-        "gloss": "not",
+        "gloss": "never",
         "language": "arc",
         "lemma": "לָא",
         "morph": "ATn",
@@ -191,7 +294,7 @@
           "sense": "be-destroyed",
           "word": 11
         },
-        "gloss": "it will be destroyed",
+        "gloss": "will be destroyed",
         "language": "arc",
         "lemma": "חֲבַל",
         "morph": "AVMi3fs",
@@ -207,7 +310,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "and kingdom the",
+        "gloss": "Its kingship",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "AC/Ncfsd/Td",
@@ -224,11 +327,11 @@
           "sense": "people-nation",
           "word": 4
         },
-        "gloss": "to a people",
+        "gloss": "to people",
         "language": "arc",
         "lemma": "עַם",
         "morph": "AR/Ncmsa",
-        "root": "עממ",
+        "root": "עמ",
         "segments": "לְ/עַם"
       },
       "position": 13,
@@ -255,7 +358,6 @@
       "analysis": {
         "entry": {
           "existing": "l2",
-          "sense": "not-2",
           "word": 3
         },
         "gloss": "not",
@@ -274,7 +376,7 @@
           "existing": "xbq",
           "word": 0
         },
-        "gloss": "it will be left",
+        "gloss": "will be left",
         "language": "arc",
         "lemma": "שְׁבַק",
         "morph": "AVui3fs",
@@ -292,7 +394,7 @@
           },
           "word": 3
         },
-        "gloss": "it will shatter",
+        "gloss": "It will crush",
         "language": "arc",
         "lemma": "דְּקַק",
         "morph": "AVhi3fs",
@@ -309,7 +411,7 @@
           "sense": "bring-to-an-end",
           "word": 4
         },
-        "gloss": "so it may put an end to",
+        "gloss": "and put an end to",
         "language": "arc",
         "lemma": "סוּף",
         "morph": "AC/Vhi3fs",
@@ -329,7 +431,7 @@
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "ANcmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּל"
       },
       "position": 19,
@@ -345,7 +447,7 @@
         "language": "arc",
         "lemma": "אִלֵּין",
         "morph": "APdxbp",
-        "root": "אלה",
+        "root": "אלינ",
         "segments": "אִלֵּין"
       },
       "position": 20,
@@ -357,7 +459,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "kingdoms the",
+        "gloss": "kingdoms",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "ANcfsd/Td",
@@ -374,7 +476,7 @@
           "sense": "he-she-it",
           "word": 4
         },
-        "gloss": "and it",
+        "gloss": "but it",
         "language": "arc",
         "lemma": "הוּא",
         "morph": "AC/Pp3fs",
@@ -390,7 +492,7 @@
           "existing": "qwm",
           "word": 10
         },
-        "gloss": "it will endure",
+        "gloss": "will stand",
         "language": "arc",
         "lemma": "קוּם",
         "morph": "AVqi3fs",
@@ -404,10 +506,9 @@
       "analysis": {
         "entry": {
           "existing": "3lm",
-          "sense": "for-ever-to-the",
           "word": 2
         },
-        "gloss": "for ever",
+        "gloss": "forever",
         "language": "arc",
         "lemma": "עָלַם",
         "morph": "AR/Ncmpd/Td",

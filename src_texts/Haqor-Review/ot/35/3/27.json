@@ -1,6 +1,115 @@
 {
   "book": 35,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "gathered",
+        "position": 0
+      },
+      {
+        "gloss": "The satraps",
+        "position": 1
+      },
+      {
+        "gloss": "prefects",
+        "position": 2
+      },
+      {
+        "gloss": "governors",
+        "position": 3
+      },
+      {
+        "gloss": "and counselors of",
+        "position": 4
+      },
+      {
+        "gloss": "the king",
+        "position": 5
+      },
+      {
+        "gloss": "and looked at They saw",
+        "position": 6
+      },
+      {
+        "gloss": "men",
+        "position": 7
+      },
+      {
+        "gloss": "these",
+        "position": 8
+      },
+      {
+        "gloss": "that",
+        "position": 9
+      },
+      {
+        "gloss": "no",
+        "position": 10
+      },
+      {
+        "gloss": "had power",
+        "position": 11
+      },
+      {
+        "gloss": "the fire",
+        "position": 12
+      },
+      {
+        "gloss": "over their bodies",
+        "position": 13
+      },
+      {
+        "gloss": "The hair on",
+        "position": 14
+      },
+      {
+        "gloss": "their heads",
+        "position": 15
+      },
+      {
+        "gloss": "not",
+        "position": 16
+      },
+      {
+        "gloss": "was singed",
+        "position": 17
+      },
+      {
+        "gloss": "their cloaks",
+        "position": 18
+      },
+      {
+        "gloss": "not",
+        "position": 19
+      },
+      {
+        "gloss": "were changed",
+        "position": 20
+      },
+      {
+        "gloss": "and the smell of",
+        "position": 21
+      },
+      {
+        "gloss": "fire",
+        "position": 22
+      },
+      {
+        "gloss": "not",
+        "position": 23
+      },
+      {
+        "gloss": "had clung",
+        "position": 24
+      },
+      {
+        "gloss": "to them",
+        "position": 25
+      }
+    ],
+    "translation": "[The satraps|1], [prefects|2], [governors|3], [and counselors of|4] [the king|5] [gathered|0] [and looked at|6] [these|8] [men|7]. [They saw|6] [that|9] [the fire|12] [had|11] [no|10] [power|11] [over their bodies|13]. [The hair on|14] [their heads|15] [was|17] [not|16] [singed|17], [their cloaks|18] [were|20] [not|19] [changed|20], [and the smell of|21] [fire|22] [had|24] [not|23] [clung|24] [to them|25]."
+  },
   "source": "ot",
   "verse": 27,
   "words": [
@@ -12,7 +121,7 @@
           },
           "word": 0
         },
-        "gloss": "and were gathered",
+        "gloss": "gathered",
         "language": "arc",
         "lemma": "כְּנַשׁ",
         "morph": "AC/VMrmpa",
@@ -30,7 +139,7 @@
           },
           "word": 1
         },
-        "gloss": "satraps the",
+        "gloss": "The satraps",
         "language": "arc",
         "lemma": "אֲחַשְׁדַּרְפְּנִין",
         "morph": "ANcmpd/Td",
@@ -48,7 +157,7 @@
           },
           "word": 1
         },
-        "gloss": "prefects the",
+        "gloss": "prefects",
         "language": "arc",
         "lemma": "סְגַן",
         "morph": "ANcmpd/Td",
@@ -64,7 +173,7 @@
           "existing": "p7h",
           "word": 1
         },
-        "gloss": "and governors the",
+        "gloss": "governors",
         "language": "arc",
         "lemma": "פֶּחָה",
         "morph": "AC/Ncmpd/Td",
@@ -82,7 +191,7 @@
           },
           "word": 0
         },
-        "gloss": "and the counselors of",
+        "gloss": "and counselors of",
         "language": "arc",
         "lemma": "הַדָּבָר",
         "morph": "AC/Ncmpc",
@@ -99,7 +208,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -116,7 +225,7 @@
           "sense": "aramaic-see",
           "word": 1
         },
-        "gloss": "they were seeing",
+        "gloss": "and looked at They saw",
         "language": "arc",
         "lemma": "חֲזָה",
         "morph": "AVqrmpa",
@@ -133,7 +242,7 @@
           "sense": "man-men",
           "word": 7
         },
-        "gloss": "← men the",
+        "gloss": "men",
         "language": "arc",
         "lemma": "גְּבַר",
         "morph": "ATo/Ncmpd/Td",
@@ -169,7 +278,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 9,
@@ -181,7 +290,7 @@
           "existing": "l2",
           "word": 3
         },
-        "gloss": "not",
+        "gloss": "no",
         "language": "arc",
         "lemma": "לָא",
         "morph": "ATn",
@@ -199,7 +308,7 @@
           },
           "word": 5
         },
-        "gloss": "it had had power",
+        "gloss": "had power",
         "language": "arc",
         "lemma": "שְׁלֵט",
         "morph": "AVqp3ms",
@@ -215,7 +324,7 @@
           "existing": "nwr",
           "word": 2
         },
-        "gloss": "fire the",
+        "gloss": "the fire",
         "language": "arc",
         "lemma": "נוּר",
         "morph": "ANcbsd/Td",
@@ -232,7 +341,7 @@
           "sense": "body",
           "word": 1
         },
-        "gloss": "over body their",
+        "gloss": "over their bodies",
         "language": "arc",
         "lemma": "גְּשֵׁם",
         "morph": "AR/Ncmsc/Sp3mp",
@@ -249,7 +358,7 @@
           "sense": "arc-hair",
           "word": 5
         },
-        "gloss": "and the hair of",
+        "gloss": "The hair on",
         "language": "arc",
         "lemma": "שְׂעַר",
         "morph": "AC/Ncmsc",
@@ -266,7 +375,7 @@
           "sense": "head",
           "word": 8
         },
-        "gloss": "head their",
+        "gloss": "their heads",
         "language": "arc",
         "lemma": "רֵאשׁ",
         "morph": "ANcmsc/Sp3mp",
@@ -300,7 +409,7 @@
           },
           "word": 2
         },
-        "gloss": "it was singed",
+        "gloss": "was singed",
         "language": "arc",
         "lemma": "חֲרַךְ",
         "morph": "AVMp3ms",
@@ -318,7 +427,7 @@
           },
           "word": 0
         },
-        "gloss": "and mantles their",
+        "gloss": "their cloaks",
         "language": "arc",
         "lemma": "סַרְבָּל",
         "morph": "AC/Ncmpc/Sp3mp",
@@ -352,11 +461,11 @@
           "sense": "be-changed-participle-different",
           "word": 8
         },
-        "gloss": "they were changed",
+        "gloss": "were changed",
         "language": "arc",
         "lemma": "שְׁנָא",
         "morph": "AVqp3mp",
-        "root": "שנה",
+        "root": "שנא",
         "segments": "שְׁנוֹ"
       },
       "position": 20,
@@ -373,7 +482,7 @@
         "language": "arc",
         "lemma": "רֵיחַ",
         "morph": "AC/Ncfsc",
-        "root": "רוח",
+        "root": "ריח",
         "segments": "וְ/רֵיחַ"
       },
       "position": 21,
@@ -418,7 +527,7 @@
           "sense": "arc-adah-pass",
           "word": 6
         },
-        "gloss": "it had touched",
+        "gloss": "had clung",
         "language": "arc",
         "lemma": "עֲדָה",
         "morph": "AVqp3fs",
@@ -434,7 +543,7 @@
           "existing": "b",
           "word": 2
         },
-        "gloss": "on them",
+        "gloss": "to them",
         "language": "arc",
         "lemma": "בְּ",
         "morph": "AR/Sp3mp",

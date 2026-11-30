@@ -1,6 +1,79 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "answered",
+        "position": 0
+      },
+      {
+        "gloss": "Daniel",
+        "position": 1
+      },
+      {
+        "gloss": "before",
+        "position": 2
+      },
+      {
+        "gloss": "the king",
+        "position": 3
+      },
+      {
+        "gloss": "and said",
+        "position": 4
+      },
+      {
+        "gloss": "the mystery",
+        "position": 5
+      },
+      {
+        "gloss": "that",
+        "position": 6
+      },
+      {
+        "gloss": "the king",
+        "position": 7
+      },
+      {
+        "gloss": "asks about",
+        "position": 8
+      },
+      {
+        "gloss": "No",
+        "position": 9
+      },
+      {
+        "gloss": "wise men",
+        "position": 10
+      },
+      {
+        "gloss": "enchanters",
+        "position": 11
+      },
+      {
+        "gloss": "magician-priests",
+        "position": 12
+      },
+      {
+        "gloss": "or diviners",
+        "position": 13
+      },
+      {
+        "gloss": "are able",
+        "position": 14
+      },
+      {
+        "gloss": "to reveal",
+        "position": 15
+      },
+      {
+        "gloss": "to the king",
+        "position": 16
+      }
+    ],
+    "translation": "[Daniel|1] [answered|0] [before|2] [the king|3] [and said|4], “[No|9] [wise men|10], [enchanters|11], [magician-priests|12], [or diviners|13] [are able|14] [to reveal|15] [to the king|16] [the mystery|5] [that|6] [the king|7] [asks about|8]."
+  },
   "source": "ot",
   "verse": 27,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "3nh",
           "word": 8
         },
-        "gloss": "was replying",
+        "gloss": "answered",
         "language": "arc",
         "lemma": "עֲנָה",
         "morph": "AVqrmsa",
@@ -58,7 +131,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -74,7 +147,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "and was saying",
+        "gloss": "and said",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AC/Vqrmsa",
@@ -92,7 +165,7 @@
           },
           "word": 0
         },
-        "gloss": "secret the",
+        "gloss": "the mystery",
         "language": "arc",
         "lemma": "רָז",
         "morph": "ANcmsd/Td",
@@ -109,11 +182,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 6,
@@ -125,7 +198,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -142,7 +215,7 @@
           "sense": "aramaic-ask-require",
           "word": 4
         },
-        "gloss": "is asking",
+        "gloss": "asks about",
         "language": "arc",
         "lemma": "שְׁאֵל",
         "morph": "AVqrmsa",
@@ -158,7 +231,7 @@
           "existing": "l2",
           "word": 3
         },
-        "gloss": "not",
+        "gloss": "No",
         "language": "arc",
         "lemma": "לָא",
         "morph": "ATn",
@@ -179,7 +252,7 @@
         "language": "arc",
         "lemma": "חַכִּים",
         "morph": "ANcmpa",
-        "root": "חכמ",
+        "root": "חכימ",
         "segments": "חַכִּימִין"
       },
       "position": 10,
@@ -193,7 +266,7 @@
           },
           "word": 2
         },
-        "gloss": "conjurers",
+        "gloss": "enchanters",
         "language": "arc",
         "lemma": "אָשַׁף",
         "morph": "ANcmpa",
@@ -211,7 +284,7 @@
           },
           "word": 3
         },
-        "gloss": "magicians",
+        "gloss": "magician-priests",
         "language": "arc",
         "lemma": "חַרְטֹם",
         "morph": "ANcmpa",
@@ -229,7 +302,7 @@
           },
           "word": 6
         },
-        "gloss": "astrologers",
+        "gloss": "or diviners",
         "language": "arc",
         "lemma": "גְּזַר",
         "morph": "AVqrmpa",
@@ -246,7 +319,7 @@
           "sense": "arc-be-able",
           "word": 1
         },
-        "gloss": "are being able",
+        "gloss": "are able",
         "language": "arc",
         "lemma": "יְכִל",
         "morph": "AVqrmpa",
@@ -262,7 +335,7 @@
           "existing": "7wh",
           "word": 2
         },
-        "gloss": "to declare",
+        "gloss": "to reveal",
         "language": "arc",
         "lemma": "חֲוָה",
         "morph": "AR/Vhc",
@@ -278,7 +351,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "to king the",
+        "gloss": "to the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "AR/Ncmsd/Td",

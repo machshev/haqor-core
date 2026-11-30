@@ -1,6 +1,71 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But if",
+        "position": 0
+      },
+      {
+        "gloss": "the dream",
+        "position": 1
+      },
+      {
+        "gloss": "and its interpretation",
+        "position": 2
+      },
+      {
+        "gloss": "you reveal",
+        "position": 3
+      },
+      {
+        "gloss": "gifts",
+        "position": 4
+      },
+      {
+        "gloss": "rewards",
+        "position": 5
+      },
+      {
+        "gloss": "and honor",
+        "position": 6
+      },
+      {
+        "gloss": "great",
+        "position": 7
+      },
+      {
+        "gloss": "you will receive",
+        "position": 8
+      },
+      {
+        "gloss": "from",
+        "position": 9
+      },
+      {
+        "gloss": "my presence",
+        "position": 10
+      },
+      {
+        "gloss": "Therefore",
+        "position": 11
+      },
+      {
+        "gloss": "the dream",
+        "position": 12
+      },
+      {
+        "gloss": "and its interpretation",
+        "position": 13
+      },
+      {
+        "gloss": "declare to me",
+        "position": 14
+      }
+    ],
+    "translation": "[But if|0] [you reveal|3] [the dream|1] [and its interpretation|2], [you will receive|8] [gifts|4], [rewards|5], [and|6] [great|7] [honor|6] [from|9] [my presence|10]. [Therefore|11] [declare to me|14] [the dream|12] [and its interpretation|13].”"
+  },
   "source": "ot",
   "verse": 6,
   "words": [
@@ -10,11 +75,11 @@
           "existing": "hnh",
           "word": 3
         },
-        "gloss": "and if",
+        "gloss": "But if",
         "language": "arc",
         "lemma": "הֵן",
         "morph": "AC/Tm",
-        "root": "הנה",
+        "root": "הנ",
         "segments": "וְ/הֵן"
       },
       "position": 0,
@@ -26,7 +91,7 @@
           "existing": "7lm",
           "word": 2
         },
-        "gloss": "dream the",
+        "gloss": "the dream",
         "language": "arc",
         "lemma": "חֵלֶם",
         "morph": "ANcmsd/Td",
@@ -42,7 +107,7 @@
           "existing": "pxr",
           "word": 1
         },
-        "gloss": "and interpretation its",
+        "gloss": "and its interpretation",
         "language": "arc",
         "lemma": "פְּשַׁר",
         "morph": "AC/Ncmsc/Sp3ms",
@@ -56,10 +121,9 @@
       "analysis": {
         "entry": {
           "existing": "7wh",
-          "sense": "make-known-2",
           "word": 2
         },
-        "gloss": "you will declare",
+        "gloss": "you reveal",
         "language": "arc",
         "lemma": "חֲוָה",
         "morph": "AVhi2mp",
@@ -80,7 +144,7 @@
         "language": "arc",
         "lemma": "מַתְּנָא",
         "morph": "ANcfpa",
-        "root": "נתנ",
+        "root": "מתנא",
         "segments": "מַתְּנָן"
       },
       "position": 4,
@@ -94,7 +158,7 @@
           },
           "word": 0
         },
-        "gloss": "and a reward",
+        "gloss": "rewards",
         "language": "arc",
         "lemma": "נְבִזְבָּה",
         "morph": "AC/Ncfsa",
@@ -133,7 +197,7 @@
         "language": "arc",
         "lemma": "שַׂגִּיא",
         "morph": "AAamsa",
-        "root": "שׂגה",
+        "root": "שׂגיא",
         "segments": "שַׂגִּיא"
       },
       "position": 7,
@@ -179,7 +243,7 @@
           "existing": "qdm",
           "word": 2
         },
-        "gloss": "before me",
+        "gloss": "my presence",
         "language": "arc",
         "lemma": "קֳדָם",
         "morph": "AR/Sp1cs",
@@ -195,7 +259,7 @@
           "existing": "lhn",
           "word": 1
         },
-        "gloss": "therefore",
+        "gloss": "Therefore",
         "language": "arc",
         "lemma": "לָהֵן",
         "morph": "AC",
@@ -211,7 +275,7 @@
           "existing": "7lm",
           "word": 2
         },
-        "gloss": "dream the",
+        "gloss": "the dream",
         "language": "arc",
         "lemma": "חֵלֶם",
         "morph": "ANcmsd/Td",
@@ -227,7 +291,7 @@
           "existing": "pxr",
           "word": 1
         },
-        "gloss": "and interpretation its",
+        "gloss": "and its interpretation",
         "language": "arc",
         "lemma": "פְּשַׁר",
         "morph": "AC/Ncmsc/Sp3ms",
@@ -241,7 +305,6 @@
       "analysis": {
         "entry": {
           "existing": "7wh",
-          "sense": "make-known-2",
           "word": 2
         },
         "gloss": "declare to me",

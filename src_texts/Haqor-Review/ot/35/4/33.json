@@ -1,6 +1,99 @@
 {
   "book": 35,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "At that",
+        "position": 0
+      },
+      {
+        "gloss": "time",
+        "position": 1
+      },
+      {
+        "gloss": "my understanding",
+        "position": 2
+      },
+      {
+        "gloss": "returned",
+        "position": 3
+      },
+      {
+        "gloss": "to me",
+        "position": 4
+      },
+      {
+        "gloss": "and for the glory of",
+        "position": 5
+      },
+      {
+        "gloss": "my kingdom",
+        "position": 6
+      },
+      {
+        "gloss": "my majesty",
+        "position": 7
+      },
+      {
+        "gloss": "and splendor",
+        "position": 8
+      },
+      {
+        "gloss": "returned",
+        "position": 9
+      },
+      {
+        "gloss": "to me",
+        "position": 10
+      },
+      {
+        "gloss": "me out",
+        "position": 11
+      },
+      {
+        "gloss": "My counselors",
+        "position": 12
+      },
+      {
+        "gloss": "and nobles",
+        "position": 13
+      },
+      {
+        "gloss": "sought",
+        "position": 14
+      },
+      {
+        "gloss": "over",
+        "position": 15
+      },
+      {
+        "gloss": "my kingdom",
+        "position": 16
+      },
+      {
+        "gloss": "I was established",
+        "position": 17
+      },
+      {
+        "gloss": "and honor",
+        "position": 18
+      },
+      {
+        "gloss": "greater",
+        "position": 19
+      },
+      {
+        "gloss": "was granted",
+        "position": 20
+      },
+      {
+        "gloss": "to me",
+        "position": 21
+      }
+    ],
+    "translation": "[At that|0] [time|1] [my understanding|2] [returned|3] [to me|4], [and for the glory of|5] [my kingdom|6] [my majesty|7] [and splendor|8] [returned|9] [to me|10]. [My counselors|12] [and nobles|13] [sought|14] [me out|11]. [I was established|17] [over|15] [my kingdom|16], [and|18] [greater|19] [honor|18] [was granted|20] [to me|21]."
+  },
   "source": "ot",
   "verse": 33,
   "words": [
@@ -10,7 +103,7 @@
           "existing": "b",
           "word": 2
         },
-        "gloss": "at it",
+        "gloss": "At that",
         "language": "arc",
         "lemma": "בְּ",
         "morph": "AR/Sp3ms",
@@ -26,7 +119,7 @@
           "existing": "zmn",
           "word": 0
         },
-        "gloss": "time the",
+        "gloss": "time",
         "language": "arc",
         "lemma": "זְמַן",
         "morph": "ANcmsd/Td",
@@ -43,11 +136,11 @@
           "sense": "manda-knowledge",
           "word": 10
         },
-        "gloss": "understanding my",
+        "gloss": "my understanding",
         "language": "arc",
         "lemma": "מַנְדַּע",
         "morph": "ANcmsc/Sp1cs",
-        "root": "ידע",
+        "root": "מנדע",
         "segments": "מַנְדְּעִ/י"
       },
       "position": 2,
@@ -57,14 +150,13 @@
       "analysis": {
         "entry": {
           "existing": "xwb",
-          "sense": "return-come-back",
           "word": 7
         },
-        "gloss": "it returned",
+        "gloss": "returned",
         "language": "arc",
         "lemma": "תּוּב",
         "morph": "AVqi3ms",
-        "root": "שוב",
+        "root": "תוב",
         "segments": "יְתוּב"
       },
       "position": 3,
@@ -80,7 +172,7 @@
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR/Sp1cs",
-        "root": "עלה",
+        "root": "על",
         "segments": "עֲלַ/י"
       },
       "position": 4,
@@ -92,7 +184,7 @@
           "existing": "yqr",
           "word": 3
         },
-        "gloss": "and to the honor of",
+        "gloss": "and for the glory of",
         "language": "arc",
         "lemma": "יְקָר",
         "morph": "AC/To/Ncmsc",
@@ -108,7 +200,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "kingdom my",
+        "gloss": "my kingdom",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "ANcfsc/Sp1cs",
@@ -125,7 +217,7 @@
           "sense": "majesty-of-a-king",
           "word": 5
         },
-        "gloss": "majesty my",
+        "gloss": "my majesty",
         "language": "arc",
         "lemma": "הֲדַר",
         "morph": "ANcmsc/Sp1cs",
@@ -143,7 +235,7 @@
           },
           "word": 0
         },
-        "gloss": "and splendor my",
+        "gloss": "and splendor",
         "language": "arc",
         "lemma": "זִיו",
         "morph": "AC/Ncmsc/Sp1cs",
@@ -158,14 +250,13 @@
       "analysis": {
         "entry": {
           "existing": "xwb",
-          "sense": "return-come-back",
           "word": 7
         },
-        "gloss": "it returned",
+        "gloss": "returned",
         "language": "arc",
         "lemma": "תּוּב",
         "morph": "AVqi3ms",
-        "root": "שוב",
+        "root": "תוב",
         "segments": "יְתוּב"
       },
       "position": 9,
@@ -181,7 +272,7 @@
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR/Sp1cs",
-        "root": "עלה",
+        "root": "על",
         "segments": "עֲלַ/י"
       },
       "position": 10,
@@ -193,7 +284,7 @@
           "existing": "l",
           "word": 2
         },
-        "gloss": "and ← me",
+        "gloss": "me out",
         "language": "arc",
         "lemma": "לְ",
         "morph": "AC/R/Sp1cs",
@@ -211,7 +302,7 @@
           },
           "word": 0
         },
-        "gloss": "counselors my",
+        "gloss": "My counselors",
         "language": "arc",
         "lemma": "הַדָּבָר",
         "morph": "ANcmpc/Sp1cs",
@@ -229,11 +320,11 @@
           "sense": "lords-nobles-of-a",
           "word": 10
         },
-        "gloss": "and nobles my",
+        "gloss": "and nobles",
         "language": "arc",
         "lemma": "רַבְרְבָן",
         "morph": "AC/Ncmsc/Sp1cs",
-        "root": "רבב",
+        "root": "רברבנ",
         "segments": "וְ/רַבְרְבָנַ/י"
       },
       "position": 13,
@@ -247,7 +338,7 @@
           },
           "word": 1
         },
-        "gloss": "they sought",
+        "gloss": "sought",
         "language": "arc",
         "lemma": "בְּעָא",
         "morph": "AVpi3mp",
@@ -263,11 +354,11 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "and over",
+        "gloss": "over",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AC/R",
-        "root": "עלה",
+        "root": "על",
         "segments": "וְ/עַל"
       },
       "position": 15,
@@ -279,7 +370,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "kingdom my",
+        "gloss": "my kingdom",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "ANcfsc/Sp1cs",
@@ -296,7 +387,7 @@
           "sense": "kingdom-restored",
           "word": 1
         },
-        "gloss": "it was established",
+        "gloss": "I was established",
         "language": "arc",
         "lemma": "תְּקַן",
         "morph": "AVHp3fs",
@@ -313,11 +404,11 @@
           "sense": "greatness",
           "word": 9
         },
-        "gloss": "and greatness",
+        "gloss": "and honor",
         "language": "arc",
         "lemma": "רְבוּ",
         "morph": "AC/Ncfsa",
-        "root": "רבה",
+        "root": "רבו",
         "segments": "וּ/רְבוּ"
       },
       "position": 18,
@@ -330,11 +421,11 @@
           "sense": "excellent",
           "word": 9
         },
-        "gloss": "surpassing",
+        "gloss": "greater",
         "language": "arc",
         "lemma": "יַתִּיר",
         "morph": "AAafsa",
-        "root": "יתר",
+        "root": "יתיר",
         "segments": "יַתִּירָה"
       },
       "position": 19,
@@ -347,7 +438,7 @@
           "sense": "added-arc",
           "word": 1
         },
-        "gloss": "it was added",
+        "gloss": "was granted",
         "language": "arc",
         "lemma": "יְסַף",
         "morph": "AVHp3fs",

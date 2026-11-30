@@ -1,6 +1,63 @@
 {
   "book": 35,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "went",
+        "position": 1
+      },
+      {
+        "gloss": "the king",
+        "position": 2
+      },
+      {
+        "gloss": "to his palace",
+        "position": 3
+      },
+      {
+        "gloss": "and spent the night",
+        "position": 4
+      },
+      {
+        "gloss": "fasting",
+        "position": 5
+      },
+      {
+        "gloss": "entertainment",
+        "position": 6
+      },
+      {
+        "gloss": "no",
+        "position": 7
+      },
+      {
+        "gloss": "He had brought",
+        "position": 8
+      },
+      {
+        "gloss": "before him",
+        "position": 9
+      },
+      {
+        "gloss": "and sleep",
+        "position": 10
+      },
+      {
+        "gloss": "fled",
+        "position": 11
+      },
+      {
+        "gloss": "from him",
+        "position": 12
+      }
+    ],
+    "translation": "[Then|0] [the king|2] [went|1] [to his palace|3] [and spent the night|4] [fasting|5]. [He had|8] [no|7] [entertainment|6] [brought|8] [before him|9], [and sleep|10] [fled|11] [from him|12]."
+  },
   "source": "ot",
   "verse": 19,
   "words": [
@@ -10,11 +67,11 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AD",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "אֱדַיִן"
       },
       "position": 0,
@@ -26,7 +83,7 @@
           "existing": "2zl",
           "word": 1
         },
-        "gloss": "he went",
+        "gloss": "went",
         "language": "arc",
         "lemma": "אֲזַל",
         "morph": "AVqp3ms",
@@ -42,7 +99,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -58,7 +115,7 @@
           "existing": "hykl",
           "word": 1
         },
-        "gloss": "to palace his",
+        "gloss": "to his palace",
         "language": "arc",
         "lemma": "הֵיכַל",
         "morph": "AR/Ncmsc/Sp3ms",
@@ -75,7 +132,7 @@
           "sense": "lodge-arc",
           "word": 6
         },
-        "gloss": "and he passed the night",
+        "gloss": "and spent the night",
         "language": "arc",
         "lemma": "בִּית",
         "morph": "AC/Vqp3ms",
@@ -112,7 +169,7 @@
           },
           "word": 3
         },
-        "gloss": "and thrusting women",
+        "gloss": "entertainment",
         "language": "arc",
         "lemma": "דַּחֲוָה",
         "morph": "AC/Ncfpa",
@@ -128,7 +185,7 @@
           "existing": "l2",
           "word": 3
         },
-        "gloss": "not",
+        "gloss": "no",
         "language": "arc",
         "lemma": "לָא",
         "morph": "ATn",
@@ -144,7 +201,7 @@
           "existing": "3ll",
           "word": 9
         },
-        "gloss": "he brought in",
+        "gloss": "He had brought",
         "language": "arc",
         "lemma": "עֲלַל",
         "morph": "AVhp3ms",
@@ -173,14 +230,16 @@
     {
       "analysis": {
         "entry": {
-          "existing": "xnh",
-          "word": 7
+          "draft": {
+            "article_id": "yxn"
+          },
+          "word": 5
         },
-        "gloss": "and sleep his",
+        "gloss": "and sleep",
         "language": "arc",
         "lemma": "שְׁנָה",
         "morph": "AC/Ncfsc/Sp3ms",
-        "root": "שנה",
+        "root": "ישנ",
         "segments": "וְ/שִׁנְתֵּ/הּ"
       },
       "position": 10,
@@ -193,7 +252,7 @@
           "sense": "depart",
           "word": 5
         },
-        "gloss": "it fled",
+        "gloss": "fled",
         "language": "arc",
         "lemma": "נְדַד",
         "morph": "AVqp3fs",
@@ -209,11 +268,11 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "on him",
+        "gloss": "from him",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR/Sp3ms",
-        "root": "עלה",
+        "root": "על",
         "segments": "עֲלוֹ/הִי"
       },
       "position": 12,

@@ -1,6 +1,79 @@
 {
   "book": 35,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "He said",
+        "position": 0
+      },
+      {
+        "gloss": "Do you know",
+        "position": 1
+      },
+      {
+        "gloss": "why",
+        "position": 2
+      },
+      {
+        "gloss": "I have come",
+        "position": 3
+      },
+      {
+        "gloss": "to you",
+        "position": 4
+      },
+      {
+        "gloss": "Now",
+        "position": 5
+      },
+      {
+        "gloss": "I must return",
+        "position": 6
+      },
+      {
+        "gloss": "to fight",
+        "position": 7
+      },
+      {
+        "gloss": "against",
+        "position": 8
+      },
+      {
+        "gloss": "the prince of",
+        "position": 9
+      },
+      {
+        "gloss": "Persia",
+        "position": 10
+      },
+      {
+        "gloss": "When I",
+        "position": 11
+      },
+      {
+        "gloss": "leave",
+        "position": 12
+      },
+      {
+        "gloss": "look",
+        "position": 13
+      },
+      {
+        "gloss": "the prince of",
+        "position": 14
+      },
+      {
+        "gloss": "Greece",
+        "position": 15
+      },
+      {
+        "gloss": "will come",
+        "position": 16
+      }
+    ],
+    "translation": "[He said|0], “[Do you know|1] [why|2] [I have come|3] [to you|4]? [Now|5] [I must return|6] [to fight|7] [against|8] [the prince of|9] [Persia|10]. [When I|11] [leave|12], [look|13], [the prince of|14] [Greece|15] [will come|16]."
+  },
   "source": "ot",
   "verse": 20,
   "words": [
@@ -10,7 +83,7 @@
           "existing": "2mr",
           "word": 0
         },
-        "gloss": "and he said",
+        "gloss": "He said",
         "language": "he",
         "lemma": "אָמַר",
         "morph": "HC/Vqw3ms",
@@ -26,7 +99,7 @@
           "existing": "yd3",
           "word": 0
         },
-        "gloss": "¿ do you know",
+        "gloss": "Do you know",
         "language": "he",
         "lemma": "יָדַע",
         "morph": "HTi/Vqp2ms",
@@ -42,7 +115,7 @@
           "existing": "mh",
           "word": 0
         },
-        "gloss": "why?",
+        "gloss": "why",
         "language": "he",
         "lemma": "מָה",
         "morph": "HR/Ti",
@@ -58,7 +131,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "have I come",
+        "gloss": "I have come",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqp1cs",
@@ -90,7 +163,7 @@
           "existing": "3nh",
           "word": 0
         },
-        "gloss": "and now",
+        "gloss": "Now",
         "language": "he",
         "lemma": "עַתָּה",
         "morph": "HC/D",
@@ -106,7 +179,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "I will return",
+        "gloss": "I must return",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HVqi1cs",
@@ -122,7 +195,7 @@
           "existing": "l7m",
           "word": 2
         },
-        "gloss": "to engage in battle",
+        "gloss": "to fight",
         "language": "he",
         "lemma": "לָחַם",
         "morph": "HR/VNc",
@@ -138,7 +211,7 @@
           "existing": "3mm",
           "word": 1
         },
-        "gloss": "with",
+        "gloss": "against",
         "language": "he",
         "lemma": "עִם",
         "morph": "HR",
@@ -152,14 +225,13 @@
       "analysis": {
         "entry": {
           "existing": "crh",
-          "sense": "sar-angel",
           "word": 0
         },
         "gloss": "the prince of",
         "language": "he",
         "lemma": "שַׂר",
         "morph": "HNcmsc",
-        "root": "שׂרה",
+        "root": "שׂרר",
         "segments": "שַׂר"
       },
       "position": 9,
@@ -188,7 +260,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "and I",
+        "gloss": "When I",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HC/Pp1cs",
@@ -204,7 +276,7 @@
           "existing": "y92",
           "word": 0
         },
-        "gloss": "am about to go forth",
+        "gloss": "leave",
         "language": "he",
         "lemma": "יָצָא",
         "morph": "HVqrmsa",
@@ -220,7 +292,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "and there!",
+        "gloss": "look",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HC/Tm",
@@ -234,14 +306,13 @@
       "analysis": {
         "entry": {
           "existing": "crh",
-          "sense": "sar-angel",
           "word": 0
         },
         "gloss": "the prince of",
         "language": "he",
         "lemma": "שַׂר",
         "morph": "HNcmsc",
-        "root": "שׂרה",
+        "root": "שׂרר",
         "segments": "שַׂר"
       },
       "position": 14,
@@ -269,7 +340,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "he will come",
+        "gloss": "will come",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqrmsa",

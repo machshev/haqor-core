@@ -1,6 +1,79 @@
 {
   "book": 35,
   "chapter": 8,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "I saw this",
+        "position": 0
+      },
+      {
+        "gloss": "in a vision",
+        "position": 1
+      },
+      {
+        "gloss": "It happened",
+        "position": 2
+      },
+      {
+        "gloss": "as I watched",
+        "position": 3
+      },
+      {
+        "gloss": "that I was",
+        "position": 4
+      },
+      {
+        "gloss": "at Susa",
+        "position": 5
+      },
+      {
+        "gloss": "the citadel",
+        "position": 6
+      },
+      {
+        "gloss": "that is",
+        "position": 7
+      },
+      {
+        "gloss": "in Elam",
+        "position": 8
+      },
+      {
+        "gloss": "the province of",
+        "position": 9
+      },
+      {
+        "gloss": "I saw",
+        "position": 10
+      },
+      {
+        "gloss": "in the vision",
+        "position": 11
+      },
+      {
+        "gloss": "that I",
+        "position": 12
+      },
+      {
+        "gloss": "was",
+        "position": 13
+      },
+      {
+        "gloss": "beside",
+        "position": 14
+      },
+      {
+        "gloss": "Canal",
+        "position": 15
+      },
+      {
+        "gloss": "the Ulai",
+        "position": 16
+      }
+    ],
+    "translation": "[I saw this|0] [in a vision|1]. [It happened|2], [as I watched|3], [that I was|4] [at Susa|5], [the citadel|6] [that is|7] [in|8] [the province of|9] [Elam|8]. [I saw|10] [in the vision|11] [that I|12] [was|13] [beside|14] [the Ulai|16] [Canal|15]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -8,10 +81,9 @@
       "analysis": {
         "entry": {
           "existing": "r2h",
-          "sense": "raah-vision",
           "word": 0
         },
-        "gloss": "and I saw",
+        "gloss": "I saw this",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/Vqw1cs",
@@ -27,7 +99,7 @@
           "existing": "7zh",
           "word": 2
         },
-        "gloss": "in the vision",
+        "gloss": "in a vision",
         "language": "he",
         "lemma": "חָזוֹן",
         "morph": "HRd/Ncmsa",
@@ -43,7 +115,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "and it was",
+        "gloss": "It happened",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HC/Vqw3ms",
@@ -57,10 +129,9 @@
       "analysis": {
         "entry": {
           "existing": "r2h",
-          "sense": "raah-vision",
           "word": 0
         },
-        "gloss": "when saw I",
+        "gloss": "as I watched",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HR/Vqc/Sp1cs",
@@ -76,7 +147,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "and I",
+        "gloss": "that I was",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HC/Pp1cs",
@@ -92,7 +163,7 @@
           "existing": "xwwxan",
           "word": 0
         },
-        "gloss": "was in Susa",
+        "gloss": "at Susa",
         "language": "he",
         "lemma": "שׁוּשַׁן",
         "morph": "HR/Np",
@@ -126,7 +197,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "which",
+        "gloss": "that is",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HTr",
@@ -142,7 +213,7 @@
           "existing": "3eeylaam",
           "word": 0
         },
-        "gloss": "is in Elam",
+        "gloss": "in Elam",
         "language": "he",
         "lemma": "עֵילָם",
         "morph": "HR/Np",
@@ -160,7 +231,7 @@
           "sense": "province-district",
           "word": 2
         },
-        "gloss": "the province",
+        "gloss": "the province of",
         "language": "he",
         "lemma": "מְדִינָה",
         "morph": "HTd/Ncfsa",
@@ -174,10 +245,9 @@
       "analysis": {
         "entry": {
           "existing": "r2h",
-          "sense": "raah-vision",
           "word": 0
         },
-        "gloss": "and I saw",
+        "gloss": "I saw",
         "language": "he",
         "lemma": "רָאָה",
         "morph": "HC/Vqw1cs",
@@ -209,7 +279,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "and I",
+        "gloss": "that I",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HC/Pp1cs",
@@ -225,7 +295,7 @@
           "existing": "hyh",
           "word": 0
         },
-        "gloss": "I was",
+        "gloss": "was",
         "language": "he",
         "lemma": "הָיָה",
         "morph": "HVqp1cs",
@@ -241,7 +311,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "at",
+        "gloss": "beside",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR",
@@ -258,7 +328,7 @@
           "sense": "canal-waterway",
           "word": 6
         },
-        "gloss": "the canal of",
+        "gloss": "Canal",
         "language": "he",
         "lemma": "אוּבַל",
         "morph": "HNcmsc",
@@ -276,7 +346,7 @@
           },
           "word": 0
         },
-        "gloss": "Ulai",
+        "gloss": "the Ulai",
         "language": "he",
         "lemma": "אוּלַי",
         "morph": "HNp",

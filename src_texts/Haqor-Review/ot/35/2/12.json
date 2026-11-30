@@ -1,6 +1,59 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "this very",
+        "position": 0
+      },
+      {
+        "gloss": "For",
+        "position": 1
+      },
+      {
+        "gloss": "reason",
+        "position": 2
+      },
+      {
+        "gloss": "the king",
+        "position": 3
+      },
+      {
+        "gloss": "became angry",
+        "position": 4
+      },
+      {
+        "gloss": "and furious",
+        "position": 5
+      },
+      {
+        "gloss": "exceedingly",
+        "position": 6
+      },
+      {
+        "gloss": "and gave orders",
+        "position": 7
+      },
+      {
+        "gloss": "to destroy",
+        "position": 8
+      },
+      {
+        "gloss": "all",
+        "position": 9
+      },
+      {
+        "gloss": "the wise men of",
+        "position": 10
+      },
+      {
+        "gloss": "Babylon",
+        "position": 11
+      }
+    ],
+    "translation": "[For|1] [this very|0] [reason|2] [the king|3] [became angry|4] [and|5] [exceedingly|6] [furious|5] [and gave orders|7] [to destroy|8] [all|9] [the wise men of|10] [Babylon|11]."
+  },
   "source": "ot",
   "verse": 12,
   "words": [
@@ -10,11 +63,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "as to",
+        "gloss": "this very",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AC/C",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּ/ל"
       },
       "position": 0,
@@ -26,7 +79,7 @@
           "existing": "qbl",
           "word": 2
         },
-        "gloss": "because",
+        "gloss": "For",
         "language": "arc",
         "lemma": "קֳבֵל",
         "morph": "AC",
@@ -42,11 +95,11 @@
           "existing": "zh",
           "word": 6
         },
-        "gloss": "this",
+        "gloss": "reason",
         "language": "arc",
         "lemma": "דְּנָה",
         "morph": "AC",
-        "root": "זה",
+        "root": "דנה",
         "segments": "דְּנָה"
       },
       "position": 2,
@@ -58,7 +111,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -76,7 +129,7 @@
           },
           "word": 0
         },
-        "gloss": "he was angry",
+        "gloss": "became angry",
         "language": "arc",
         "lemma": "בְּנַס",
         "morph": "AVqp3ms",
@@ -93,7 +146,7 @@
           "sense": "be-angry-2",
           "word": 4
         },
-        "gloss": "and he was furious",
+        "gloss": "and furious",
         "language": "arc",
         "lemma": "קְצַף",
         "morph": "AC/Vqp3ms",
@@ -113,7 +166,7 @@
         "language": "arc",
         "lemma": "שַׂגִּיא",
         "morph": "AAamsa",
-        "root": "שׂגה",
+        "root": "שׂגיא",
         "segments": "שַׂגִּיא"
       },
       "position": 6,
@@ -125,7 +178,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "and he said",
+        "gloss": "and gave orders",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AC/Vqp3ms",
@@ -158,11 +211,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "← all",
+        "gloss": "all",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "ATo/Ncmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "לְ/כֹל"
       },
       "position": 9,
@@ -179,7 +232,7 @@
         "language": "arc",
         "lemma": "חַכִּים",
         "morph": "ANcmpc",
-        "root": "חכמ",
+        "root": "חכימ",
         "segments": "חַכִּימֵי"
       },
       "position": 10,

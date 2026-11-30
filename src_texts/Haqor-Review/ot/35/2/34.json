@@ -1,6 +1,83 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "watching",
+        "position": 0
+      },
+      {
+        "gloss": "You were",
+        "position": 1
+      },
+      {
+        "gloss": "until the moment",
+        "position": 2
+      },
+      {
+        "gloss": "when",
+        "position": 3
+      },
+      {
+        "gloss": "was cut out",
+        "position": 4
+      },
+      {
+        "gloss": "a stone",
+        "position": 5
+      },
+      {
+        "gloss": "though it was",
+        "position": 6
+      },
+      {
+        "gloss": "not",
+        "position": 7
+      },
+      {
+        "gloss": "by human hands",
+        "position": 8
+      },
+      {
+        "gloss": "It struck",
+        "position": 9
+      },
+      {
+        "gloss": "the statue",
+        "position": 10
+      },
+      {
+        "gloss": "on",
+        "position": 11
+      },
+      {
+        "gloss": "its feet",
+        "position": 12
+      },
+      {
+        "gloss": "of",
+        "position": 13
+      },
+      {
+        "gloss": "iron",
+        "position": 14
+      },
+      {
+        "gloss": "and clay",
+        "position": 15
+      },
+      {
+        "gloss": "and crushed",
+        "position": 16
+      },
+      {
+        "gloss": "them",
+        "position": 17
+      }
+    ],
+    "translation": "[You were|1] [watching|0] [until the moment|2] [when|3] [a stone|5] [was cut out|4], [though it was|6] [not|7] [by human hands|8]. [It struck|9] [the statue|10] [on|11] [its feet|12] [of|13] [iron|14] [and clay|15] [and crushed|16] [them|17]."
+  },
   "source": "ot",
   "verse": 34,
   "words": [
@@ -11,7 +88,7 @@
           "sense": "aramaic-see-vision",
           "word": 1
         },
-        "gloss": "seeing",
+        "gloss": "watching",
         "language": "arc",
         "lemma": "חֲזָה",
         "morph": "AVqrmsa",
@@ -27,11 +104,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "you were",
+        "gloss": "You were",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqp2ms",
-        "root": "היה",
+        "root": "הוא",
         "segments": "הֲוַיְתָ"
       },
       "position": 1,
@@ -44,11 +121,11 @@
           "sense": "arc-ad-until",
           "word": 5
         },
-        "gloss": "until",
+        "gloss": "until the moment",
         "language": "arc",
         "lemma": "עַד",
         "morph": "AR",
-        "root": "עדה",
+        "root": "עד",
         "segments": "עַד"
       },
       "position": 2,
@@ -60,11 +137,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "when",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 3,
@@ -78,7 +155,7 @@
           },
           "word": 6
         },
-        "gloss": "it was cut out",
+        "gloss": "was cut out",
         "language": "arc",
         "lemma": "גְּזַר",
         "morph": "AVup3fs",
@@ -111,11 +188,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "though it was",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 6,
@@ -145,7 +222,7 @@
           "sense": "hand",
           "word": 1
         },
-        "gloss": "was by hands",
+        "gloss": "by human hands",
         "language": "arc",
         "lemma": "יַד",
         "morph": "AR/Ncfda",
@@ -162,7 +239,7 @@
           "sense": "strike-a-blow",
           "word": 4
         },
-        "gloss": "and it struck",
+        "gloss": "It struck",
         "language": "arc",
         "lemma": "מְחָא",
         "morph": "AC/Vqp3fs",
@@ -178,7 +255,7 @@
           "existing": "9lm",
           "word": 1
         },
-        "gloss": "← image the",
+        "gloss": "the statue",
         "language": "arc",
         "lemma": "צְלֵם",
         "morph": "AR/Ncmsd/Td",
@@ -198,7 +275,7 @@
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 11,
@@ -211,7 +288,7 @@
           "sense": "arc-foot",
           "word": 3
         },
-        "gloss": "feet its",
+        "gloss": "its feet",
         "language": "arc",
         "lemma": "רְגַל",
         "morph": "ANcfpc/Sp3ms",
@@ -231,7 +308,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 13,
@@ -243,11 +320,11 @@
           "existing": "brzl",
           "word": 1
         },
-        "gloss": "iron the",
+        "gloss": "iron",
         "language": "arc",
         "lemma": "פַּרְזֶל",
         "morph": "ANcmsd/Td",
-        "root": "ברזל",
+        "root": "פרזל",
         "segments": "פַרְזְלָ/א"
       },
       "position": 14,
@@ -261,7 +338,7 @@
           },
           "word": 1
         },
-        "gloss": "and clay the",
+        "gloss": "and clay",
         "language": "arc",
         "lemma": "חֲסַף",
         "morph": "AC/Ncmsd/Td",
@@ -279,7 +356,7 @@
           },
           "word": 3
         },
-        "gloss": "and it shattered",
+        "gloss": "and crushed",
         "language": "arc",
         "lemma": "דְּקַק",
         "morph": "AC/Vhp3fs",
@@ -300,7 +377,7 @@
         "language": "arc",
         "lemma": "הִמּוֹ",
         "morph": "APp3mp",
-        "root": "הוא",
+        "root": "המו",
         "segments": "הִמּוֹן"
       },
       "position": 17,

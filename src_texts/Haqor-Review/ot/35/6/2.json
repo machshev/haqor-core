@@ -1,6 +1,63 @@
 {
   "book": 35,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "It seemed good",
+        "position": 0
+      },
+      {
+        "gloss": "to",
+        "position": 1
+      },
+      {
+        "gloss": "Darius",
+        "position": 2
+      },
+      {
+        "gloss": "to appoint",
+        "position": 3
+      },
+      {
+        "gloss": "over",
+        "position": 4
+      },
+      {
+        "gloss": "the kingdom",
+        "position": 5
+      },
+      {
+        "gloss": "satraps",
+        "position": 6
+      },
+      {
+        "gloss": "a hundred",
+        "position": 7
+      },
+      {
+        "gloss": "and twenty",
+        "position": 8
+      },
+      {
+        "gloss": "who",
+        "position": 9
+      },
+      {
+        "gloss": "would serve",
+        "position": 10
+      },
+      {
+        "gloss": "throughout",
+        "position": 11
+      },
+      {
+        "gloss": "the kingdom",
+        "position": 12
+      }
+    ],
+    "translation": "[It seemed good|0] [to|1] [Darius|2] [to appoint|3] [a hundred|7] [and twenty|8] [satraps|6] [over|4] [the kingdom|5], [who|9] [would serve|10] [throughout|11] [the kingdom|12],"
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -11,7 +68,7 @@
           "sense": "arc-shephar-pleasing",
           "word": 5
         },
-        "gloss": "it seemed good",
+        "gloss": "It seemed good",
         "language": "arc",
         "lemma": "שְׁפַר",
         "morph": "AVqp3ms",
@@ -27,7 +84,7 @@
           "existing": "qdm",
           "word": 2
         },
-        "gloss": "before",
+        "gloss": "to",
         "language": "arc",
         "lemma": "קֳדָם",
         "morph": "AR",
@@ -61,7 +118,7 @@
           "sense": "set-up-appoint",
           "word": 10
         },
-        "gloss": "and he appointed",
+        "gloss": "to appoint",
         "language": "arc",
         "lemma": "קוּם",
         "morph": "AC/Vhp3ms",
@@ -81,7 +138,7 @@
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 4,
@@ -93,7 +150,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "kingdom the",
+        "gloss": "the kingdom",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "ANcfsd/Td",
@@ -111,7 +168,7 @@
           },
           "word": 1
         },
-        "gloss": "← satraps the",
+        "gloss": "satraps",
         "language": "arc",
         "lemma": "אֲחַשְׁדַּרְפְּנִין",
         "morph": "ATo/Ncmpd/Td",
@@ -128,7 +185,7 @@
           "sense": "a-hundred",
           "word": 1
         },
-        "gloss": "one hundred",
+        "gloss": "a hundred",
         "language": "arc",
         "lemma": "מְאָה",
         "morph": "AAcbsa",
@@ -165,7 +222,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 9,
@@ -177,11 +234,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "they will be",
+        "gloss": "would serve",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqi3mp",
-        "root": "היה",
+        "root": "הוא",
         "segments": "לֶהֱון"
       },
       "position": 10,
@@ -193,11 +250,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "over all",
+        "gloss": "throughout",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AR/Ncmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "בְּ/כָל"
       },
       "position": 11,
@@ -209,7 +266,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "kingdom the",
+        "gloss": "the kingdom",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "ANcfsd/Td",

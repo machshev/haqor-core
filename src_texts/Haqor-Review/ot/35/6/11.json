@@ -1,6 +1,143 @@
 {
   "book": 35,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Daniel",
+        "position": 0
+      },
+      {
+        "gloss": "when",
+        "position": 1
+      },
+      {
+        "gloss": "he learned",
+        "position": 2
+      },
+      {
+        "gloss": "that",
+        "position": 3
+      },
+      {
+        "gloss": "had been signed",
+        "position": 4
+      },
+      {
+        "gloss": "the document",
+        "position": 5
+      },
+      {
+        "gloss": "went",
+        "position": 6
+      },
+      {
+        "gloss": "into his house",
+        "position": 7
+      },
+      {
+        "gloss": "windows",
+        "position": 8
+      },
+      {
+        "gloss": "open",
+        "position": 9
+      },
+      {
+        "gloss": "He had",
+        "position": 10
+      },
+      {
+        "gloss": "in his upper room",
+        "position": 11
+      },
+      {
+        "gloss": "toward",
+        "position": 12
+      },
+      {
+        "gloss": "Jerusalem",
+        "position": 13
+      },
+      {
+        "gloss": "And times",
+        "position": 14
+      },
+      {
+        "gloss": "three",
+        "position": 15
+      },
+      {
+        "gloss": "a day",
+        "position": 16
+      },
+      {
+        "gloss": "he",
+        "position": 17
+      },
+      {
+        "gloss": "knelt",
+        "position": 18
+      },
+      {
+        "gloss": "on",
+        "position": 19
+      },
+      {
+        "gloss": "his knees",
+        "position": 20
+      },
+      {
+        "gloss": "praying",
+        "position": 21
+      },
+      {
+        "gloss": "and giving thanks",
+        "position": 22
+      },
+      {
+        "gloss": "before",
+        "position": 23
+      },
+      {
+        "gloss": "his God",
+        "position": 24
+      },
+      {
+        "gloss": "exactly",
+        "position": 25
+      },
+      {
+        "gloss": "in keeping with",
+        "position": 26
+      },
+      {
+        "gloss": "what",
+        "position": 27
+      },
+      {
+        "gloss": "he had",
+        "position": 28
+      },
+      {
+        "gloss": "done",
+        "position": 29
+      },
+      {
+        "gloss": "since",
+        "position": 30
+      },
+      {
+        "gloss": "long before",
+        "position": 31
+      },
+      {
+        "gloss": "this time",
+        "position": 32
+      }
+    ],
+    "translation": "[Daniel|0], [when|1] [he learned|2] [that|3] [the document|5] [had been signed|4], [went|6] [into his house|7]. [He had|10] [windows|8] [open|9] [in his upper room|11] [toward|12] [Jerusalem|13]. [And|14] [three|15] [times|14] [a day|16] [he|17] [knelt|18] [on|19] [his knees|20], [praying|21] [and giving thanks|22] [before|23] [his God|24], [exactly|25] [in keeping with|26] [what|27] [he had|28] [done|29] [since|30] [long before|31] [this time|32]."
+  },
   "source": "ot",
   "verse": 11,
   "words": [
@@ -10,7 +147,7 @@
           "existing": "ddaani2eel",
           "word": 0
         },
-        "gloss": "and Daniel",
+        "gloss": "Daniel",
         "language": "arc",
         "lemma": "דָּנִאֵל",
         "morph": "AC/Np",
@@ -24,14 +161,13 @@
       "analysis": {
         "entry": {
           "existing": "zh",
-          "sense": "because-since",
           "word": 10
         },
-        "gloss": "as that",
+        "gloss": "when",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC/C",
-        "root": "זה",
+        "root": "די",
         "segments": "כְּ/דִי"
       },
       "position": 1,
@@ -44,7 +180,7 @@
           "sense": "know-learn",
           "word": 9
         },
-        "gloss": "he knew",
+        "gloss": "he learned",
         "language": "arc",
         "lemma": "יְדַע",
         "morph": "AVqp3ms",
@@ -58,14 +194,13 @@
       "analysis": {
         "entry": {
           "existing": "zh",
-          "sense": "because-since",
           "word": 10
         },
         "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 3,
@@ -79,7 +214,7 @@
           },
           "word": 0
         },
-        "gloss": "it was signed",
+        "gloss": "had been signed",
         "language": "arc",
         "lemma": "רְשַׁם",
         "morph": "AVQp3ms",
@@ -96,7 +231,7 @@
           "sense": "arc-written-decree",
           "word": 2
         },
-        "gloss": "writing the",
+        "gloss": "the document",
         "language": "arc",
         "lemma": "כְּתָב",
         "morph": "ANcmsd/Td",
@@ -113,7 +248,7 @@
           "sense": "enter",
           "word": 9
         },
-        "gloss": "he went in",
+        "gloss": "went",
         "language": "arc",
         "lemma": "עֲלַל",
         "morph": "AVqp3ms",
@@ -130,7 +265,7 @@
           "sense": "house-dwelling-king-s",
           "word": 2
         },
-        "gloss": "to house his",
+        "gloss": "into his house",
         "language": "arc",
         "lemma": "בַּיִת",
         "morph": "AR/Ncmsc/Sp3ms",
@@ -147,7 +282,7 @@
           "sense": "window",
           "word": 5
         },
-        "gloss": "and windows",
+        "gloss": "windows",
         "language": "arc",
         "lemma": "כַּוָּה",
         "morph": "AC/Ncfpa",
@@ -164,7 +299,7 @@
           "sense": "be-opened-2",
           "word": 9
         },
-        "gloss": "were opened",
+        "gloss": "open",
         "language": "arc",
         "lemma": "פְּתַח",
         "morph": "AVQsfpa",
@@ -180,7 +315,7 @@
           "existing": "l",
           "word": 2
         },
-        "gloss": "to it",
+        "gloss": "He had",
         "language": "arc",
         "lemma": "לְ",
         "morph": "AR/Sp3ms",
@@ -197,11 +332,11 @@
           "sense": "upper-room",
           "word": 17
         },
-        "gloss": "in upper room his",
+        "gloss": "in his upper room",
         "language": "arc",
         "lemma": "עֲלִי",
         "morph": "AR/Ncfsc/Sp3ms",
-        "root": "עלה",
+        "root": "עלי",
         "segments": "בְּ/עִלִּיתֵ/הּ"
       },
       "position": 11,
@@ -214,7 +349,7 @@
           "sense": "toward-arc",
           "word": 3
         },
-        "gloss": "facing",
+        "gloss": "toward",
         "language": "arc",
         "lemma": "נֶגֶד",
         "morph": "AR",
@@ -246,7 +381,7 @@
           "existing": "zmn",
           "word": 0
         },
-        "gloss": "and times",
+        "gloss": "And times",
         "language": "arc",
         "lemma": "זְמַן",
         "morph": "AC/Ncmpa",
@@ -267,7 +402,7 @@
         "language": "arc",
         "lemma": "תְּלָת",
         "morph": "AAcbsa",
-        "root": "שלש",
+        "root": "תלת",
         "segments": "תְּלָתָה"
       },
       "position": 15,
@@ -279,7 +414,7 @@
           "existing": "ywm",
           "word": 2
         },
-        "gloss": "in day the",
+        "gloss": "a day",
         "language": "arc",
         "lemma": "יוֹם",
         "morph": "AR/Ncmpd/Td",
@@ -312,7 +447,7 @@
           "sense": "arc-kneel",
           "word": 4
         },
-        "gloss": "was kneeling",
+        "gloss": "knelt",
         "language": "arc",
         "lemma": "בְּרַךְ",
         "morph": "AVqrmsa",
@@ -333,7 +468,7 @@
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 19,
@@ -346,7 +481,7 @@
           "sense": "arc-knee",
           "word": 5
         },
-        "gloss": "knees his",
+        "gloss": "his knees",
         "language": "arc",
         "lemma": "בְּרַךְ",
         "morph": "ANcfpc/Sp3ms",
@@ -362,7 +497,7 @@
           "existing": "9l2",
           "word": 0
         },
-        "gloss": "and was praying",
+        "gloss": "praying",
         "language": "arc",
         "lemma": "צְלָא",
         "morph": "AC/Vprmsa",
@@ -379,11 +514,11 @@
           "sense": "give-thanks-to-god-2",
           "word": 3
         },
-        "gloss": "and was praising",
+        "gloss": "and giving thanks",
         "language": "arc",
         "lemma": "יְדָא",
         "morph": "AC/Varmsa",
-        "root": "ידה",
+        "root": "ידא",
         "segments": "וּ/מוֹדֵא"
       },
       "position": 22,
@@ -412,7 +547,7 @@
           "existing": "2lh",
           "word": 12
         },
-        "gloss": "God his",
+        "gloss": "his God",
         "language": "arc",
         "lemma": "אֱלָהּ",
         "morph": "ANcmsc/Sp3ms",
@@ -428,11 +563,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "as to",
+        "gloss": "exactly",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AC/C",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּ/ל"
       },
       "position": 25,
@@ -444,7 +579,7 @@
           "existing": "qbl",
           "word": 2
         },
-        "gloss": "because",
+        "gloss": "in keeping with",
         "language": "arc",
         "lemma": "קֳבֵל",
         "morph": "AC",
@@ -458,14 +593,13 @@
       "analysis": {
         "entry": {
           "existing": "zh",
-          "sense": "because-since",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "what",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 27,
@@ -477,11 +611,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "he was",
+        "gloss": "he had",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqp3ms",
-        "root": "היה",
+        "root": "הוא",
         "segments": "הֲוָא"
       },
       "position": 28,
@@ -493,7 +627,7 @@
           "existing": "3bd",
           "word": 7
         },
-        "gloss": "doing",
+        "gloss": "done",
         "language": "arc",
         "lemma": "עֲבַד",
         "morph": "AVqrmsa",
@@ -509,7 +643,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "from",
+        "gloss": "since",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AR",
@@ -526,11 +660,11 @@
           "sense": "arc-qadmah-before",
           "word": 8
         },
-        "gloss": "the former time of",
+        "gloss": "long before",
         "language": "arc",
         "lemma": "קַדְמָה",
         "morph": "ANcfsc",
-        "root": "קדמ",
+        "root": "קדמה",
         "segments": "קַדְמַת"
       },
       "position": 31,
@@ -542,11 +676,11 @@
           "existing": "zh",
           "word": 6
         },
-        "gloss": "this",
+        "gloss": "this time",
         "language": "arc",
         "lemma": "דְּנָה",
         "morph": "APdxms",
-        "root": "זה",
+        "root": "דנה",
         "segments": "דְּנָהּ"
       },
       "position": 32,

@@ -1,6 +1,67 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "As the toes of",
+        "position": 0
+      },
+      {
+        "gloss": "the feet",
+        "position": 1
+      },
+      {
+        "gloss": "were partly",
+        "position": 2
+      },
+      {
+        "gloss": "iron",
+        "position": 3
+      },
+      {
+        "gloss": "and partly",
+        "position": 4
+      },
+      {
+        "gloss": "clay",
+        "position": 5
+      },
+      {
+        "gloss": "in",
+        "position": 6
+      },
+      {
+        "gloss": "part",
+        "position": 7
+      },
+      {
+        "gloss": "the kingdom",
+        "position": 8
+      },
+      {
+        "gloss": "will be",
+        "position": 9
+      },
+      {
+        "gloss": "strong",
+        "position": 10
+      },
+      {
+        "gloss": "and in part",
+        "position": 11
+      },
+      {
+        "gloss": "it will be",
+        "position": 12
+      },
+      {
+        "gloss": "brittle",
+        "position": 13
+      }
+    ],
+    "translation": "[As the toes of|0] [the feet|1] [were partly|2] [iron|3] [and partly|4] [clay|5], [the kingdom|8] [will be|9] [in|6] [part|7] [strong|10] [and in part|11] [it will be|12] [brittle|13]."
+  },
   "source": "ot",
   "verse": 42,
   "words": [
@@ -10,7 +71,7 @@
           "existing": "9b3",
           "word": 1
         },
-        "gloss": "and the toes of",
+        "gloss": "As the toes of",
         "language": "arc",
         "lemma": "אֶצְבַּע",
         "morph": "AC/Ncfpc",
@@ -27,7 +88,7 @@
           "sense": "arc-foot",
           "word": 3
         },
-        "gloss": "feet the",
+        "gloss": "the feet",
         "language": "arc",
         "lemma": "רְגַל",
         "morph": "ANcfpd/Td",
@@ -43,7 +104,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "some of them",
+        "gloss": "were partly",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AR/Sp3fp",
@@ -63,7 +124,7 @@
         "language": "arc",
         "lemma": "פַּרְזֶל",
         "morph": "ANcmsa",
-        "root": "ברזל",
+        "root": "פרזל",
         "segments": "פַּרְזֶל"
       },
       "position": 3,
@@ -75,7 +136,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "and some of them",
+        "gloss": "and partly",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AC/R/Sp3fp",
@@ -109,7 +170,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "from",
+        "gloss": "in",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AR",
@@ -126,11 +187,11 @@
           "sense": "part-of-arc",
           "word": 3
         },
-        "gloss": "the part of",
+        "gloss": "part",
         "language": "arc",
         "lemma": "קְצָת",
         "morph": "ANcfsc",
-        "root": "קצה",
+        "root": "קצת",
         "segments": "קְצָת"
       },
       "position": 7,
@@ -142,7 +203,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "kingdom the",
+        "gloss": "the kingdom",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "ANcfsd/Td",
@@ -158,11 +219,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "it will be",
+        "gloss": "will be",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqi3fs",
-        "root": "היה",
+        "root": "הוא",
         "segments": "תֶּהֱוֵה"
       },
       "position": 9,
@@ -190,7 +251,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "and from it",
+        "gloss": "and in part",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AC/R/Sp3fs",
@@ -210,7 +271,7 @@
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqi3fs",
-        "root": "היה",
+        "root": "הוא",
         "segments": "תֶּהֱוֵה"
       },
       "position": 12,
@@ -223,11 +284,11 @@
           "sense": "brittle",
           "word": 7
         },
-        "gloss": "breakable",
+        "gloss": "brittle",
         "language": "arc",
         "lemma": "תְּבַר",
         "morph": "AVQsfsa",
-        "root": "שבר",
+        "root": "תבר",
         "segments": "תְבִירָה"
       },
       "position": 13,

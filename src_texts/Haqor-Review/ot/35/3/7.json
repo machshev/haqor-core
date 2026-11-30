@@ -1,6 +1,131 @@
 {
   "book": 35,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "this very",
+        "position": 0
+      },
+      {
+        "gloss": "For",
+        "position": 1
+      },
+      {
+        "gloss": "reason",
+        "position": 2
+      },
+      {
+        "gloss": "at that",
+        "position": 3
+      },
+      {
+        "gloss": "time",
+        "position": 4
+      },
+      {
+        "gloss": "when",
+        "position": 5
+      },
+      {
+        "gloss": "heard",
+        "position": 6
+      },
+      {
+        "gloss": "all",
+        "position": 7
+      },
+      {
+        "gloss": "the peoples",
+        "position": 8
+      },
+      {
+        "gloss": "the sound of",
+        "position": 9
+      },
+      {
+        "gloss": "the horn",
+        "position": 10
+      },
+      {
+        "gloss": "flute",
+        "position": 11
+      },
+      {
+        "gloss": "lyre",
+        "position": 12
+      },
+      {
+        "gloss": "trigon",
+        "position": 13
+      },
+      {
+        "gloss": "harp",
+        "position": 14
+      },
+      {
+        "gloss": "and all",
+        "position": 15
+      },
+      {
+        "gloss": "kinds of",
+        "position": 16
+      },
+      {
+        "gloss": "music",
+        "position": 17
+      },
+      {
+        "gloss": "fell down",
+        "position": 18
+      },
+      {
+        "gloss": "all",
+        "position": 19
+      },
+      {
+        "gloss": "the peoples",
+        "position": 20
+      },
+      {
+        "gloss": "nations",
+        "position": 21
+      },
+      {
+        "gloss": "and speakers of every language",
+        "position": 22
+      },
+      {
+        "gloss": "and worshiped",
+        "position": 23
+      },
+      {
+        "gloss": "the statue of",
+        "position": 24
+      },
+      {
+        "gloss": "gold",
+        "position": 25
+      },
+      {
+        "gloss": "that",
+        "position": 26
+      },
+      {
+        "gloss": "had set up",
+        "position": 27
+      },
+      {
+        "gloss": "Nebuchadnezzar",
+        "position": 28
+      },
+      {
+        "gloss": "King",
+        "position": 29
+      }
+    ],
+    "translation": "[For|1] [this very|0] [reason|2], [at that|3] [time|4], [when|5] [all|7] [the peoples|8] [heard|6] [the sound of|9] [the horn|10], [flute|11], [lyre|12], [trigon|13], [harp|14], [and all|15] [kinds of|16] [music|17], [all|19] [the peoples|20], [nations|21], [and speakers of every language|22] [fell down|18] [and worshiped|23] [the statue of|24] [gold|25] [that|26] [King|29] [Nebuchadnezzar|28] [had set up|27]."
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,11 +135,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "as to",
+        "gloss": "this very",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AC/C",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּ/ל"
       },
       "position": 0,
@@ -26,7 +151,7 @@
           "existing": "qbl",
           "word": 2
         },
-        "gloss": "because",
+        "gloss": "For",
         "language": "arc",
         "lemma": "קֳבֵל",
         "morph": "AC",
@@ -42,11 +167,11 @@
           "existing": "zh",
           "word": 6
         },
-        "gloss": "this",
+        "gloss": "reason",
         "language": "arc",
         "lemma": "דְּנָה",
         "morph": "AC",
-        "root": "זה",
+        "root": "דנה",
         "segments": "דְּנָה"
       },
       "position": 2,
@@ -58,7 +183,7 @@
           "existing": "b",
           "word": 2
         },
-        "gloss": "at it",
+        "gloss": "at that",
         "language": "arc",
         "lemma": "בְּ",
         "morph": "AR/Sp3ms",
@@ -74,7 +199,7 @@
           "existing": "zmn",
           "word": 0
         },
-        "gloss": "time the",
+        "gloss": "time",
         "language": "arc",
         "lemma": "זְמַן",
         "morph": "ANcmsd/Td",
@@ -90,11 +215,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "as that",
+        "gloss": "when",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AR/Tr",
-        "root": "זה",
+        "root": "די",
         "segments": "כְּ/דִי"
       },
       "position": 5,
@@ -107,7 +232,7 @@
           "sense": "hear",
           "word": 8
         },
-        "gloss": "were hearing",
+        "gloss": "heard",
         "language": "arc",
         "lemma": "שְׁמַע",
         "morph": "AVqrmpa",
@@ -127,7 +252,7 @@
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "ANcmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּל"
       },
       "position": 7,
@@ -139,11 +264,11 @@
           "existing": "3mm",
           "word": 4
         },
-        "gloss": "peoples the",
+        "gloss": "the peoples",
         "language": "arc",
         "lemma": "עַם",
         "morph": "ANcmpd/Td",
-        "root": "עממ",
+        "root": "עמ",
         "segments": "עַמְמַיָּ/א"
       },
       "position": 8,
@@ -160,7 +285,7 @@
         "language": "arc",
         "lemma": "קָל",
         "morph": "ANcmsc",
-        "root": "קול",
+        "root": "קל",
         "segments": "קָל"
       },
       "position": 9,
@@ -172,7 +297,7 @@
           "existing": "qrn",
           "word": 2
         },
-        "gloss": "horn the",
+        "gloss": "the horn",
         "language": "arc",
         "lemma": "קֶרֶן",
         "morph": "ANcfsd/Td",
@@ -190,7 +315,7 @@
           },
           "word": 3
         },
-        "gloss": "flute the",
+        "gloss": "flute",
         "language": "arc",
         "lemma": "מַשְׁרוֹקִי",
         "morph": "ANcfsd/Td",
@@ -208,7 +333,7 @@
           },
           "word": 0
         },
-        "gloss": "zither",
+        "gloss": "lyre",
         "language": "arc",
         "lemma": "קַתָרֹס",
         "morph": "ANcmsa",
@@ -266,7 +391,7 @@
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AC/Ncmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "וְ/כֹל"
       },
       "position": 15,
@@ -314,7 +439,7 @@
           "sense": "aram-fall-prostrate",
           "word": 6
         },
-        "gloss": "were falling down",
+        "gloss": "fell down",
         "language": "arc",
         "lemma": "נְפַל",
         "morph": "AVqrmpa",
@@ -334,7 +459,7 @@
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "ANcmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּל"
       },
       "position": 19,
@@ -346,11 +471,11 @@
           "existing": "3mm",
           "word": 4
         },
-        "gloss": "peoples the",
+        "gloss": "the peoples",
         "language": "arc",
         "lemma": "עַם",
         "morph": "ANcmpd/Td",
-        "root": "עממ",
+        "root": "עמ",
         "segments": "עַמְמַיָּ/א"
       },
       "position": 20,
@@ -363,11 +488,11 @@
           "sense": "nation-people",
           "word": 4
         },
-        "gloss": "nations the",
+        "gloss": "nations",
         "language": "arc",
         "lemma": "אֻמָּה",
         "morph": "ANcfpd/Td",
-        "root": "אממ",
+        "root": "אמה",
         "segments": "אֻמַיָּ/א"
       },
       "position": 21,
@@ -379,7 +504,7 @@
           "existing": "lxn",
           "word": 2
         },
-        "gloss": "and languages the",
+        "gloss": "and speakers of every language",
         "language": "arc",
         "lemma": "לִשָּׁן",
         "morph": "AC/Ncmpd/Td",
@@ -396,7 +521,7 @@
           "sense": "arc-worship-god",
           "word": 1
         },
-        "gloss": "they were paying homage",
+        "gloss": "and worshiped",
         "language": "arc",
         "lemma": "סְגִד",
         "morph": "AVqrmpa",
@@ -412,7 +537,7 @@
           "existing": "9lm",
           "word": 1
         },
-        "gloss": "to the image of",
+        "gloss": "the statue of",
         "language": "arc",
         "lemma": "צְלֵם",
         "morph": "AR/Ncmsc",
@@ -432,7 +557,7 @@
         "language": "arc",
         "lemma": "דְּהַב",
         "morph": "ANcmsd/Td",
-        "root": "זהב",
+        "root": "דהב",
         "segments": "דַּהֲבָ/א"
       },
       "position": 25,
@@ -444,11 +569,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 26,
@@ -460,7 +585,7 @@
           "existing": "qwm",
           "word": 10
         },
-        "gloss": "he had set up",
+        "gloss": "had set up",
         "language": "arc",
         "lemma": "קוּם",
         "morph": "AVhp3ms",
@@ -493,7 +618,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "King",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",

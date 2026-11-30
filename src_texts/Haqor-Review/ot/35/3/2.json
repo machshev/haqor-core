@@ -1,6 +1,95 @@
 {
   "book": 35,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Nebuchadnezzar",
+        "position": 0
+      },
+      {
+        "gloss": "King",
+        "position": 1
+      },
+      {
+        "gloss": "sent word",
+        "position": 2
+      },
+      {
+        "gloss": "to assemble",
+        "position": 3
+      },
+      {
+        "gloss": "the satraps",
+        "position": 4
+      },
+      {
+        "gloss": "prefects",
+        "position": 5
+      },
+      {
+        "gloss": "governors",
+        "position": 6
+      },
+      {
+        "gloss": "counselors",
+        "position": 7
+      },
+      {
+        "gloss": "treasurers",
+        "position": 8
+      },
+      {
+        "gloss": "judges",
+        "position": 9
+      },
+      {
+        "gloss": "magistrates",
+        "position": 10
+      },
+      {
+        "gloss": "and all",
+        "position": 11
+      },
+      {
+        "gloss": "the authorities of",
+        "position": 12
+      },
+      {
+        "gloss": "the provinces",
+        "position": 13
+      },
+      {
+        "gloss": "to come",
+        "position": 14
+      },
+      {
+        "gloss": "to the dedication of",
+        "position": 15
+      },
+      {
+        "gloss": "the statue",
+        "position": 16
+      },
+      {
+        "gloss": "that",
+        "position": 17
+      },
+      {
+        "gloss": "had set up",
+        "position": 18
+      },
+      {
+        "gloss": "Nebuchadnezzar",
+        "position": 19
+      },
+      {
+        "gloss": "King",
+        "position": 20
+      }
+    ],
+    "translation": "[King|1] [Nebuchadnezzar|0] [sent word|2] [to assemble|3] [the satraps|4], [prefects|5], [governors|6], [counselors|7], [treasurers|8], [judges|9], [magistrates|10], [and all|11] [the authorities of|12] [the provinces|13] [to come|14] [to the dedication of|15] [the statue|16] [that|17] [King|20] [Nebuchadnezzar|19] [had set up|18]."
+  },
   "source": "ot",
   "verse": 2,
   "words": [
@@ -10,7 +99,7 @@
           "existing": "nebwwkaderae299ar",
           "word": 0
         },
-        "gloss": "and Nebuchadnezzar",
+        "gloss": "Nebuchadnezzar",
         "language": "arc",
         "lemma": "נְבוּכַדְרֶאצַּר",
         "morph": "AC/Np",
@@ -27,7 +116,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "King",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -44,7 +133,7 @@
           "sense": "send-word-a-letter",
           "word": 2
         },
-        "gloss": "he sent",
+        "gloss": "sent word",
         "language": "arc",
         "lemma": "שְׁלַח",
         "morph": "AVqp3ms",
@@ -62,7 +151,7 @@
           },
           "word": 0
         },
-        "gloss": "to gather",
+        "gloss": "to assemble",
         "language": "arc",
         "lemma": "כְּנַשׁ",
         "morph": "AR/Vqc",
@@ -80,7 +169,7 @@
           },
           "word": 1
         },
-        "gloss": "← satraps the",
+        "gloss": "the satraps",
         "language": "arc",
         "lemma": "אֲחַשְׁדַּרְפְּנִין",
         "morph": "ATo/Ncmpd/Td",
@@ -98,7 +187,7 @@
           },
           "word": 1
         },
-        "gloss": "prefects the",
+        "gloss": "prefects",
         "language": "arc",
         "lemma": "סְגַן",
         "morph": "ANcmpd/Td",
@@ -114,7 +203,7 @@
           "existing": "p7h",
           "word": 1
         },
-        "gloss": "and governors the",
+        "gloss": "governors",
         "language": "arc",
         "lemma": "פֶּחָה",
         "morph": "AC/Ncmpd/Td",
@@ -132,7 +221,7 @@
           },
           "word": 0
         },
-        "gloss": "counselors the",
+        "gloss": "counselors",
         "language": "arc",
         "lemma": "אֲדַרְגָּזֵר",
         "morph": "ANcmpd/Td",
@@ -151,7 +240,7 @@
           },
           "word": 2
         },
-        "gloss": "ministers the",
+        "gloss": "treasurers",
         "language": "arc",
         "lemma": "גְּדָבְרַיָּא",
         "morph": "ANcmpd/Td",
@@ -169,7 +258,7 @@
           },
           "word": 0
         },
-        "gloss": "judges the",
+        "gloss": "judges",
         "language": "arc",
         "lemma": "דְּתָבָר",
         "morph": "ANcmpd/Td",
@@ -188,7 +277,7 @@
           },
           "word": 0
         },
-        "gloss": "magistrates the",
+        "gloss": "magistrates",
         "language": "arc",
         "lemma": "תִּפְתָּיֵא",
         "morph": "ANcmpd/Td",
@@ -209,7 +298,7 @@
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AC/Ncmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "וְ/כֹל"
       },
       "position": 11,
@@ -240,11 +329,11 @@
           "sense": "arc-medinah-province",
           "word": 8
         },
-        "gloss": "provinces the",
+        "gloss": "the provinces",
         "language": "arc",
         "lemma": "מְדִינָה",
         "morph": "ANcfsd/Td",
-        "root": "דינ",
+        "root": "מדינה",
         "segments": "מְדִינָתָ/א"
       },
       "position": 13,
@@ -290,7 +379,7 @@
           "existing": "9lm",
           "word": 1
         },
-        "gloss": "image the",
+        "gloss": "the statue",
         "language": "arc",
         "lemma": "צְלֵם",
         "morph": "ANcmsd/Td",
@@ -306,11 +395,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 17,
@@ -323,7 +412,7 @@
           "sense": "set-up-appoint",
           "word": 10
         },
-        "gloss": "he had set up",
+        "gloss": "had set up",
         "language": "arc",
         "lemma": "קוּם",
         "morph": "AVhp3ms",
@@ -356,7 +445,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "King",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",

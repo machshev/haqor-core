@@ -1,6 +1,67 @@
 {
   "book": 35,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "administrators",
+        "position": 1
+      },
+      {
+        "gloss": "and satraps",
+        "position": 2
+      },
+      {
+        "gloss": "these",
+        "position": 3
+      },
+      {
+        "gloss": "went as a group",
+        "position": 4
+      },
+      {
+        "gloss": "to",
+        "position": 5
+      },
+      {
+        "gloss": "the king",
+        "position": 6
+      },
+      {
+        "gloss": "and as follows",
+        "position": 7
+      },
+      {
+        "gloss": "said",
+        "position": 8
+      },
+      {
+        "gloss": "to him",
+        "position": 9
+      },
+      {
+        "gloss": "Darius",
+        "position": 10
+      },
+      {
+        "gloss": "King",
+        "position": 11
+      },
+      {
+        "gloss": "forever",
+        "position": 12
+      },
+      {
+        "gloss": "live",
+        "position": 13
+      }
+    ],
+    "translation": "[Then|0] [these|3] [administrators|1] [and satraps|2] [went as a group|4] [to|5] [the king|6] [and|7] [said|8] [to him|9] [as follows|7]: “[King|11] [Darius|10], [live|13] [forever|12]!"
+  },
   "source": "ot",
   "verse": 7,
   "words": [
@@ -10,11 +71,11 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AD",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "אֱדַיִן"
       },
       "position": 0,
@@ -28,7 +89,7 @@
           },
           "word": 0
         },
-        "gloss": "overseers the",
+        "gloss": "administrators",
         "language": "arc",
         "lemma": "סָרֵךְ",
         "morph": "ANcmpd/Td",
@@ -47,7 +108,7 @@
           },
           "word": 1
         },
-        "gloss": "and satraps the",
+        "gloss": "and satraps",
         "language": "arc",
         "lemma": "אֲחַשְׁדַּרְפְּנִין",
         "morph": "AC/Ncmpd/Td",
@@ -67,7 +128,7 @@
         "language": "arc",
         "lemma": "אִלֵּין",
         "morph": "APdxmp",
-        "root": "אלה",
+        "root": "אלינ",
         "segments": "אִלֵּן"
       },
       "position": 3,
@@ -80,7 +141,7 @@
           "sense": "throng-together",
           "word": 0
         },
-        "gloss": "they came as a crowd",
+        "gloss": "went as a group",
         "language": "arc",
         "lemma": "רְגַשׁ",
         "morph": "AVhp3mp",
@@ -100,7 +161,7 @@
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 5,
@@ -112,7 +173,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -145,7 +206,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "they were saying",
+        "gloss": "said",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AVqrmpa",
@@ -177,7 +238,7 @@
           "existing": "ddaareyaawaex",
           "word": 0
         },
-        "gloss": "O Darius",
+        "gloss": "Darius",
         "language": "arc",
         "lemma": "דָּרְיָוֶשׁ",
         "morph": "ANp",
@@ -194,7 +255,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "King",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -211,7 +272,7 @@
           "sense": "for-ever-to-the",
           "word": 2
         },
-        "gloss": "for ever",
+        "gloss": "forever",
         "language": "arc",
         "lemma": "עָלַם",
         "morph": "AR/Ncmpa",
@@ -228,11 +289,11 @@
           "sense": "arc-live",
           "word": 9
         },
-        "gloss": "live!",
+        "gloss": "live",
         "language": "arc",
         "lemma": "חֲיָא",
         "morph": "AVqv2ms",
-        "root": "חיה",
+        "root": "חיא",
         "segments": "חֱיִי"
       },
       "position": 13,

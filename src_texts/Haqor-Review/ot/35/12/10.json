@@ -1,6 +1,59 @@
 {
   "book": 35,
   "chapter": 12,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "will be purified",
+        "position": 0
+      },
+      {
+        "gloss": "made white",
+        "position": 1
+      },
+      {
+        "gloss": "and refined",
+        "position": 2
+      },
+      {
+        "gloss": "Many",
+        "position": 3
+      },
+      {
+        "gloss": "but will act wickedly",
+        "position": 4
+      },
+      {
+        "gloss": "the wicked",
+        "position": 5
+      },
+      {
+        "gloss": "Not",
+        "position": 6
+      },
+      {
+        "gloss": "will understand",
+        "position": 7
+      },
+      {
+        "gloss": "one of",
+        "position": 8
+      },
+      {
+        "gloss": "the wicked",
+        "position": 9
+      },
+      {
+        "gloss": "but the wise",
+        "position": 10
+      },
+      {
+        "gloss": "will understand",
+        "position": 11
+      }
+    ],
+    "translation": "[Many|3] [will be purified|0], [made white|1], [and refined|2], [but|4] [the wicked|5] [will act wickedly|4]. [Not|6] [one of|8] [the wicked|9] [will understand|7], [but the wise|10] [will understand|11]."
+  },
   "source": "ot",
   "verse": 10,
   "words": [
@@ -11,7 +64,7 @@
           "sense": "show-oneself-pure",
           "word": 0
         },
-        "gloss": "they will purge themselves",
+        "gloss": "will be purified",
         "language": "he",
         "lemma": "בָּרַר",
         "morph": "HVti3mp",
@@ -28,7 +81,7 @@
           "sense": "be-made-white",
           "word": 2
         },
-        "gloss": "and they may purify themselves",
+        "gloss": "made white",
         "language": "he",
         "lemma": "לָבֵן",
         "morph": "HC/Vti3mp",
@@ -45,7 +98,7 @@
           "sense": "be-refined",
           "word": 0
         },
-        "gloss": "so they may be refined",
+        "gloss": "and refined",
         "language": "he",
         "lemma": "צָרַף",
         "morph": "HC/VNi3mp",
@@ -61,7 +114,7 @@
           "existing": "rbb",
           "word": 0
         },
-        "gloss": "many people",
+        "gloss": "Many",
         "language": "he",
         "lemma": "רַב",
         "morph": "HAampa",
@@ -78,7 +131,7 @@
           "sense": "hiphil-act-wickedly",
           "word": 1
         },
-        "gloss": "and they will act wickedly",
+        "gloss": "but will act wickedly",
         "language": "he",
         "lemma": "רָשַׁע",
         "morph": "HC/Vhq3cp",
@@ -94,7 +147,7 @@
           "existing": "rx3",
           "word": 0
         },
-        "gloss": "wicked people",
+        "gloss": "the wicked",
         "language": "he",
         "lemma": "רָשָׁע",
         "morph": "HAampa",
@@ -110,7 +163,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "Not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -124,10 +177,9 @@
       "analysis": {
         "entry": {
           "existing": "byn",
-          "sense": "bin-understand",
           "word": 1
         },
-        "gloss": "they will understand",
+        "gloss": "will understand",
         "language": "he",
         "lemma": "בִּין",
         "morph": "HVqi3mp",
@@ -143,7 +195,7 @@
           "existing": "kll",
           "word": 0
         },
-        "gloss": "any",
+        "gloss": "one of",
         "language": "he",
         "lemma": "כֹּל",
         "morph": "HNcmsc",
@@ -159,7 +211,7 @@
           "existing": "rx3",
           "word": 0
         },
-        "gloss": "wicked people",
+        "gloss": "the wicked",
         "language": "he",
         "lemma": "רָשָׁע",
         "morph": "HAampa",
@@ -175,7 +227,7 @@
           "existing": "ckl",
           "word": 0
         },
-        "gloss": "and those who have insight",
+        "gloss": "but the wise",
         "language": "he",
         "lemma": "שָׂכַל",
         "morph": "HC/Td/Vhrmpa",
@@ -189,10 +241,9 @@
       "analysis": {
         "entry": {
           "existing": "byn",
-          "sense": "bin-understand",
           "word": 1
         },
-        "gloss": "they will understand",
+        "gloss": "will understand",
         "language": "he",
         "lemma": "בִּין",
         "morph": "HVqi3mp",

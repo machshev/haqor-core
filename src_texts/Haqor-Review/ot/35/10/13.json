@@ -1,6 +1,95 @@
 {
   "book": 35,
   "chapter": 10,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The prince of",
+        "position": 0
+      },
+      {
+        "gloss": "the kingdom of",
+        "position": 1
+      },
+      {
+        "gloss": "Persia",
+        "position": 2
+      },
+      {
+        "gloss": "stood",
+        "position": 3
+      },
+      {
+        "gloss": "against me",
+        "position": 4
+      },
+      {
+        "gloss": "for twenty",
+        "position": 5
+      },
+      {
+        "gloss": "one",
+        "position": 6
+      },
+      {
+        "gloss": "days",
+        "position": 7
+      },
+      {
+        "gloss": "Then look",
+        "position": 8
+      },
+      {
+        "gloss": "Michael",
+        "position": 9
+      },
+      {
+        "gloss": "one of",
+        "position": 10
+      },
+      {
+        "gloss": "the princes",
+        "position": 11
+      },
+      {
+        "gloss": "chief",
+        "position": 12
+      },
+      {
+        "gloss": "came",
+        "position": 13
+      },
+      {
+        "gloss": "to help me",
+        "position": 14
+      },
+      {
+        "gloss": "for I",
+        "position": 15
+      },
+      {
+        "gloss": "had been left",
+        "position": 16
+      },
+      {
+        "gloss": "there",
+        "position": 17
+      },
+      {
+        "gloss": "with",
+        "position": 18
+      },
+      {
+        "gloss": "the kings of",
+        "position": 19
+      },
+      {
+        "gloss": "Persia",
+        "position": 20
+      }
+    ],
+    "translation": "[The prince of|0] [the kingdom of|1] [Persia|2] [stood|3] [against me|4] [for twenty|5]-[one|6] [days|7]. [Then look|8], [Michael|9], [one of|10] [the|11] [chief|12] [princes|11], [came|13] [to help me|14], [for I|15] [had been left|16] [there|17] [with|18] [the kings of|19] [Persia|20]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -8,14 +97,13 @@
       "analysis": {
         "entry": {
           "existing": "crh",
-          "sense": "sar-angel",
           "word": 0
         },
-        "gloss": "and the prince of",
+        "gloss": "The prince of",
         "language": "he",
         "lemma": "שַׂר",
         "morph": "HC/Ncmsc",
-        "root": "שׂרה",
+        "root": "שׂרר",
         "segments": "וְ/שַׂר"
       },
       "position": 0,
@@ -61,7 +149,7 @@
           "sense": "stand-against",
           "word": 0
         },
-        "gloss": "was standing",
+        "gloss": "stood",
         "language": "he",
         "lemma": "עָמַד",
         "morph": "HVqrmsa",
@@ -78,7 +166,7 @@
           "sense": "against",
           "word": 1
         },
-        "gloss": "to before me",
+        "gloss": "against me",
         "language": "he",
         "lemma": "נֶגֶד",
         "morph": "HR/R/Sp1cs",
@@ -94,7 +182,7 @@
           "existing": "3cr",
           "word": 1
         },
-        "gloss": "twenty",
+        "gloss": "for twenty",
         "language": "he",
         "lemma": "עֶשְׂרִים",
         "morph": "HAcbpa",
@@ -110,7 +198,7 @@
           "existing": "27d",
           "word": 0
         },
-        "gloss": "and one",
+        "gloss": "one",
         "language": "he",
         "lemma": "אֶחָד",
         "morph": "HC/Acmsa",
@@ -142,7 +230,7 @@
           "existing": "hnh",
           "word": 0
         },
-        "gloss": "and there!",
+        "gloss": "Then look",
         "language": "he",
         "lemma": "הִנֵּה",
         "morph": "HC/Tm",
@@ -188,14 +276,13 @@
       "analysis": {
         "entry": {
           "existing": "crh",
-          "sense": "sar-angel",
           "word": 0
         },
         "gloss": "the princes",
         "language": "he",
         "lemma": "שַׂר",
         "morph": "HTd/Ncmpa",
-        "root": "שׂרה",
+        "root": "שׂרר",
         "segments": "הַ/שָּׂרִים"
       },
       "position": 11,
@@ -224,7 +311,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "he came",
+        "gloss": "came",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqp3ms",
@@ -257,7 +344,7 @@
           "existing": "2ny",
           "word": 0
         },
-        "gloss": "and I",
+        "gloss": "for I",
         "language": "he",
         "lemma": "אֲנִי",
         "morph": "HC/Pp1cs",
@@ -274,7 +361,7 @@
           "sense": "be-left",
           "word": 0
         },
-        "gloss": "I remained behind",
+        "gloss": "had been left",
         "language": "he",
         "lemma": "יָתַר",
         "morph": "HVNp1cs",
@@ -306,7 +393,7 @@
           "existing": "29l",
           "word": 0
         },
-        "gloss": "beside",
+        "gloss": "with",
         "language": "he",
         "lemma": "אֵצֶל",
         "morph": "HR",

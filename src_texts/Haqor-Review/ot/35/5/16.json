@@ -1,6 +1,115 @@
 {
   "book": 35,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "But I",
+        "position": 0
+      },
+      {
+        "gloss": "have heard",
+        "position": 1
+      },
+      {
+        "gloss": "about you",
+        "position": 2
+      },
+      {
+        "gloss": "that",
+        "position": 3
+      },
+      {
+        "gloss": "you are able",
+        "position": 4
+      },
+      {
+        "gloss": "interpretations",
+        "position": 5
+      },
+      {
+        "gloss": "to give",
+        "position": 6
+      },
+      {
+        "gloss": "and difficult problems",
+        "position": 7
+      },
+      {
+        "gloss": "to untangle",
+        "position": 8
+      },
+      {
+        "gloss": "Now",
+        "position": 9
+      },
+      {
+        "gloss": "if",
+        "position": 10
+      },
+      {
+        "gloss": "you can",
+        "position": 11
+      },
+      {
+        "gloss": "the writing",
+        "position": 12
+      },
+      {
+        "gloss": "read",
+        "position": 13
+      },
+      {
+        "gloss": "and its meaning",
+        "position": 14
+      },
+      {
+        "gloss": "tell me",
+        "position": 15
+      },
+      {
+        "gloss": "purple",
+        "position": 16
+      },
+      {
+        "gloss": "you shall wear",
+        "position": 17
+      },
+      {
+        "gloss": "with a chain",
+        "position": 18
+      },
+      {
+        "gloss": "of",
+        "position": 19
+      },
+      {
+        "gloss": "gold",
+        "position": 20
+      },
+      {
+        "gloss": "around",
+        "position": 21
+      },
+      {
+        "gloss": "your neck",
+        "position": 22
+      },
+      {
+        "gloss": "and as third",
+        "position": 23
+      },
+      {
+        "gloss": "in the kingdom",
+        "position": 24
+      },
+      {
+        "gloss": "you shall rule",
+        "position": 25
+      }
+    ],
+    "translation": "[But I|0] [have heard|1] [about you|2] [that|3] [you are able|4] [to give|6] [interpretations|5] [and|7] [to untangle|8] [difficult problems|7]. [Now|9], [if|10] [you can|11] [read|13] [the writing|12] [and|14] [tell me|15] [its meaning|14], [you shall wear|17] [purple|16], [with a chain|18] [of|19] [gold|20] [around|21] [your neck|22], [and|23] [you shall rule|25] [as third|23] [in the kingdom|24].”"
+  },
   "source": "ot",
   "verse": 16,
   "words": [
@@ -10,11 +119,11 @@
           "existing": "2ny",
           "word": 5
         },
-        "gloss": "and I",
+        "gloss": "But I",
         "language": "arc",
         "lemma": "אֲנָה",
         "morph": "AC/Pp1cs",
-        "root": "אני",
+        "root": "אנה",
         "segments": "וַ/אֲנָה"
       },
       "position": 0,
@@ -27,7 +136,7 @@
           "sense": "hear",
           "word": 8
         },
-        "gloss": "I have heard",
+        "gloss": "have heard",
         "language": "arc",
         "lemma": "שְׁמַע",
         "morph": "AVqp1cs",
@@ -43,11 +152,11 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "concerning you",
+        "gloss": "about you",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR/Sp2ms",
-        "root": "עלה",
+        "root": "על",
         "segments": "עֲלָ/ךְ"
       },
       "position": 2,
@@ -63,7 +172,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 3,
@@ -108,7 +217,7 @@
           "sense": "explain-writing",
           "word": 2
         },
-        "gloss": "to interpret",
+        "gloss": "to give",
         "language": "arc",
         "lemma": "פְּשַׁר",
         "morph": "AR/Vqc",
@@ -125,7 +234,7 @@
           "sense": "knot-riddle",
           "word": 9
         },
-        "gloss": "and knots",
+        "gloss": "and difficult problems",
         "language": "arc",
         "lemma": "קְטַר",
         "morph": "AC/Ncmpa",
@@ -141,7 +250,7 @@
           "existing": "xrh",
           "word": 2
         },
-        "gloss": "to loosen",
+        "gloss": "to untangle",
         "language": "arc",
         "lemma": "שְׁרָא",
         "morph": "AR/Vqc",
@@ -157,7 +266,7 @@
           "existing": "3nh",
           "word": 20
         },
-        "gloss": "now",
+        "gloss": "Now",
         "language": "arc",
         "lemma": "כְּעַן",
         "morph": "AD",
@@ -178,7 +287,7 @@
         "language": "arc",
         "lemma": "הֵן",
         "morph": "AC",
-        "root": "הנה",
+        "root": "הנ",
         "segments": "הֵן"
       },
       "position": 10,
@@ -190,7 +299,7 @@
           "existing": "ykl",
           "word": 1
         },
-        "gloss": "you will be able",
+        "gloss": "you can",
         "language": "arc",
         "lemma": "יְכִל",
         "morph": "AVqi2ms",
@@ -207,7 +316,7 @@
           "sense": "arc-inscription",
           "word": 2
         },
-        "gloss": "writing the",
+        "gloss": "the writing",
         "language": "arc",
         "lemma": "כְּתָב",
         "morph": "ANcmsd/Td",
@@ -223,7 +332,7 @@
           "existing": "qr2",
           "word": 6
         },
-        "gloss": "to read aloud",
+        "gloss": "read",
         "language": "arc",
         "lemma": "קְרָא",
         "morph": "AR/Vqc",
@@ -239,7 +348,7 @@
           "existing": "pxr",
           "word": 1
         },
-        "gloss": "and interpretation its",
+        "gloss": "and its meaning",
         "language": "arc",
         "lemma": "פְּשַׁר",
         "morph": "AC/Ncmsc/Sp3ms",
@@ -255,7 +364,7 @@
           "existing": "yd3",
           "word": 9
         },
-        "gloss": "to make known to me",
+        "gloss": "tell me",
         "language": "arc",
         "lemma": "יְדַע",
         "morph": "AR/Vhc/Sp1cs",
@@ -290,7 +399,7 @@
           "sense": "arc-wear",
           "word": 4
         },
-        "gloss": "you will be clothed",
+        "gloss": "you shall wear",
         "language": "arc",
         "lemma": "לְבֵשׁ",
         "morph": "AVqi2ms",
@@ -308,7 +417,7 @@
           },
           "word": 0
         },
-        "gloss": "and necklace the",
+        "gloss": "with a chain",
         "language": "arc",
         "lemma": "הַמְנִיכָא",
         "morph": "AC/Ncmsd/Td",
@@ -329,7 +438,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִי"
       },
       "position": 19,
@@ -345,7 +454,7 @@
         "language": "arc",
         "lemma": "דְּהַב",
         "morph": "ANcmsd/Td",
-        "root": "זהב",
+        "root": "דהב",
         "segments": "דַהֲבָ/א"
       },
       "position": 20,
@@ -357,11 +466,11 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "will be on",
+        "gloss": "around",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 21,
@@ -374,11 +483,11 @@
           "sense": "tsawwar-arc-neck",
           "word": 11
         },
-        "gloss": "neck your",
+        "gloss": "your neck",
         "language": "arc",
         "lemma": "צַוַּאר",
         "morph": "ANcmsc/Sp2ms",
-        "root": "צור",
+        "root": "צואר",
         "segments": "צַוְּארָ/ךְ"
       },
       "position": 22,
@@ -391,11 +500,11 @@
           "sense": "third-ruler-in-the",
           "word": 12
         },
-        "gloss": "and third the",
+        "gloss": "and as third",
         "language": "arc",
         "lemma": "תַּלְתִּי",
         "morph": "AC/Aobsa",
-        "root": "שלש",
+        "root": "תלת",
         "segments": "וְ/תַלְתָּא"
       },
       "position": 23,
@@ -407,7 +516,7 @@
           "existing": "mlk",
           "word": 9
         },
-        "gloss": "in kingdom the",
+        "gloss": "in the kingdom",
         "language": "arc",
         "lemma": "מַלְכּוּ",
         "morph": "AR/Ncfsd/Td",
@@ -425,7 +534,7 @@
           },
           "word": 5
         },
-        "gloss": "you will rule",
+        "gloss": "you shall rule",
         "language": "arc",
         "lemma": "שְׁלֵט",
         "morph": "AVqi2ms",

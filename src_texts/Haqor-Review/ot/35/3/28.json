@@ -1,6 +1,139 @@
 {
   "book": 35,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "responded",
+        "position": 0
+      },
+      {
+        "gloss": "Nebuchadnezzar",
+        "position": 1
+      },
+      {
+        "gloss": "and said",
+        "position": 2
+      },
+      {
+        "gloss": "Blessed be",
+        "position": 3
+      },
+      {
+        "gloss": "the God",
+        "position": 4
+      },
+      {
+        "gloss": "of",
+        "position": 5
+      },
+      {
+        "gloss": "Shadrach",
+        "position": 6
+      },
+      {
+        "gloss": "Meshach",
+        "position": 7
+      },
+      {
+        "gloss": "and Abed",
+        "position": 8
+      },
+      {
+        "gloss": "nego",
+        "position": 9
+      },
+      {
+        "gloss": "who",
+        "position": 10
+      },
+      {
+        "gloss": "sent",
+        "position": 11
+      },
+      {
+        "gloss": "his angel",
+        "position": 12
+      },
+      {
+        "gloss": "and rescued",
+        "position": 13
+      },
+      {
+        "gloss": "his servants",
+        "position": 14
+      },
+      {
+        "gloss": "who",
+        "position": 15
+      },
+      {
+        "gloss": "trusted",
+        "position": 16
+      },
+      {
+        "gloss": "in him",
+        "position": 17
+      },
+      {
+        "gloss": "the command of",
+        "position": 18
+      },
+      {
+        "gloss": "the king",
+        "position": 19
+      },
+      {
+        "gloss": "They defied",
+        "position": 20
+      },
+      {
+        "gloss": "and surrendered",
+        "position": 21
+      },
+      {
+        "gloss": "their bodies",
+        "position": 22
+      },
+      {
+        "gloss": "so that",
+        "position": 23
+      },
+      {
+        "gloss": "not",
+        "position": 24
+      },
+      {
+        "gloss": "they would serve",
+        "position": 25
+      },
+      {
+        "gloss": "or",
+        "position": 26
+      },
+      {
+        "gloss": "worship",
+        "position": 27
+      },
+      {
+        "gloss": "any",
+        "position": 28
+      },
+      {
+        "gloss": "god",
+        "position": 29
+      },
+      {
+        "gloss": "except",
+        "position": 30
+      },
+      {
+        "gloss": "their own God",
+        "position": 31
+      }
+    ],
+    "translation": "[Nebuchadnezzar|1] [responded|0] [and said|2], “[Blessed be|3] [the God|4] [of|5] [Shadrach|6], [Meshach|7], [and Abed|8]-[nego|9], [who|10] [sent|11] [his angel|12] [and rescued|13] [his servants|14] [who|15] [trusted|16] [in him|17]. [They defied|20] [the command of|18] [the king|19] [and surrendered|21] [their bodies|22] [so that|23] [they would|25] [not|24] [serve|25] [or|26] [worship|27] [any|28] [god|29] [except|30] [their own God|31]."
+  },
   "source": "ot",
   "verse": 28,
   "words": [
@@ -10,7 +143,7 @@
           "existing": "3nh",
           "word": 8
         },
-        "gloss": "was replying",
+        "gloss": "responded",
         "language": "arc",
         "lemma": "עֲנָה",
         "morph": "AVqrmsa",
@@ -43,7 +176,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "and he was saying",
+        "gloss": "and said",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AC/Vqrmsa",
@@ -60,7 +193,7 @@
           "sense": "arc-blessed",
           "word": 4
         },
-        "gloss": "be blessed",
+        "gloss": "Blessed be",
         "language": "arc",
         "lemma": "בְּרַךְ",
         "morph": "AVQsmsa",
@@ -76,7 +209,7 @@
           "existing": "2lh",
           "word": 12
         },
-        "gloss": "God their",
+        "gloss": "the God",
         "language": "arc",
         "lemma": "אֱלָהּ",
         "morph": "ANcmsc/Sp3mp",
@@ -96,7 +229,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 5,
@@ -148,7 +281,7 @@
           },
           "word": 0
         },
-        "gloss": "and Abed-",
+        "gloss": "and Abed",
         "language": "arc",
         "lemma": "עֲבֵד נְגוֹ",
         "morph": "AC/Np",
@@ -166,7 +299,7 @@
           },
           "word": 0
         },
-        "gloss": "-nego",
+        "gloss": "nego",
         "language": "arc",
         "lemma": "עֲבֵד נְגוֹ",
         "morph": "ANp",
@@ -186,7 +319,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 10,
@@ -199,7 +332,7 @@
           "sense": "of-god-send-his",
           "word": 2
         },
-        "gloss": "he has sent",
+        "gloss": "sent",
         "language": "arc",
         "lemma": "שְׁלַח",
         "morph": "AVqp3ms",
@@ -216,11 +349,11 @@
           "sense": "god-s-messenger-sent",
           "word": 3
         },
-        "gloss": "angel his",
+        "gloss": "his angel",
         "language": "arc",
         "lemma": "מַלְאַךְ",
         "morph": "ANcmsc/Sp3ms",
-        "root": "לאכ",
+        "root": "מלאכ",
         "segments": "מַלְאֲכֵ/הּ"
       },
       "position": 12,
@@ -233,11 +366,11 @@
           "sense": "deliver",
           "word": 4
         },
-        "gloss": "and he has delivered",
+        "gloss": "and rescued",
         "language": "arc",
         "lemma": "שֵׁיזִב",
         "morph": "AC/Vep3ms",
-        "root": "עזב",
+        "root": "שיזב",
         "segments": "וְ/שֵׁיזִב"
       },
       "position": 13,
@@ -250,7 +383,7 @@
           "sense": "servant-of-a-king",
           "word": 8
         },
-        "gloss": "← servants his",
+        "gloss": "his servants",
         "language": "arc",
         "lemma": "עֲבֵד",
         "morph": "ATo/Ncmpc/Sp3ms",
@@ -270,7 +403,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 15,
@@ -283,7 +416,7 @@
           "sense": "put-one-s-trust",
           "word": 3
         },
-        "gloss": "they trusted",
+        "gloss": "trusted",
         "language": "arc",
         "lemma": "רְחַץ",
         "morph": "AVup3mp",
@@ -299,11 +432,11 @@
           "existing": "3lh",
           "word": 13
         },
-        "gloss": "on him",
+        "gloss": "in him",
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR/Sp3ms",
-        "root": "עלה",
+        "root": "על",
         "segments": "עֲלוֹ/הִי"
       },
       "position": 17,
@@ -315,7 +448,7 @@
           "existing": "mll",
           "word": 3
         },
-        "gloss": "and the word of",
+        "gloss": "the command of",
         "language": "arc",
         "lemma": "מִלָּה",
         "morph": "AC/Ncfsc",
@@ -331,7 +464,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -348,11 +481,11 @@
           "sense": "change-alter-set-aside",
           "word": 8
         },
-        "gloss": "they violated",
+        "gloss": "They defied",
         "language": "arc",
         "lemma": "שְׁנָא",
         "morph": "AVpp3mp",
-        "root": "שנה",
+        "root": "שנא",
         "segments": "שַׁנִּיו"
       },
       "position": 20,
@@ -364,7 +497,7 @@
           "existing": "yhb",
           "word": 1
         },
-        "gloss": "and they gave",
+        "gloss": "and surrendered",
         "language": "arc",
         "lemma": "יְהַב",
         "morph": "AC/Vqp3mp",
@@ -381,7 +514,7 @@
           "sense": "body",
           "word": 1
         },
-        "gloss": "body their",
+        "gloss": "their bodies",
         "language": "arc",
         "lemma": "גְּשֵׁם",
         "morph": "ANcmsc/Sp3mp",
@@ -397,11 +530,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "so that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 23,
@@ -429,7 +562,7 @@
           "existing": "pl7",
           "word": 3
         },
-        "gloss": "they will pay reverence",
+        "gloss": "they would serve",
         "language": "arc",
         "lemma": "פְּלַח",
         "morph": "AVqi3mp",
@@ -445,7 +578,7 @@
           "existing": "l2",
           "word": 3
         },
-        "gloss": "and not",
+        "gloss": "or",
         "language": "arc",
         "lemma": "לָא",
         "morph": "AC/Tn",
@@ -462,7 +595,7 @@
           "sense": "arc-worship-god",
           "word": 1
         },
-        "gloss": "they will pay homage",
+        "gloss": "worship",
         "language": "arc",
         "lemma": "סְגִד",
         "morph": "AVqi3mp",
@@ -478,11 +611,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "to any",
+        "gloss": "any",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "ATo/Ncmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "לְ/כָל"
       },
       "position": 28,
@@ -527,7 +660,7 @@
           "existing": "2lh",
           "word": 12
         },
-        "gloss": "to own God their",
+        "gloss": "their own God",
         "language": "arc",
         "lemma": "אֱלָהּ",
         "morph": "ATo/Ncmsc/Sp3mp",

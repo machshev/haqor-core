@@ -1,6 +1,119 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "As for the fact that",
+        "position": 0
+      },
+      {
+        "gloss": "you saw",
+        "position": 1
+      },
+      {
+        "gloss": "the feet",
+        "position": 2
+      },
+      {
+        "gloss": "and toes",
+        "position": 3
+      },
+      {
+        "gloss": "partly of",
+        "position": 4
+      },
+      {
+        "gloss": "clay",
+        "position": 5
+      },
+      {
+        "gloss": "from",
+        "position": 6
+      },
+      {
+        "gloss": "a potter",
+        "position": 7
+      },
+      {
+        "gloss": "and partly of",
+        "position": 8
+      },
+      {
+        "gloss": "iron",
+        "position": 9
+      },
+      {
+        "gloss": "a kingdom",
+        "position": 10
+      },
+      {
+        "gloss": "divided",
+        "position": 11
+      },
+      {
+        "gloss": "it will be",
+        "position": 12
+      },
+      {
+        "gloss": "Some of",
+        "position": 13
+      },
+      {
+        "gloss": "the strength",
+        "position": 14
+      },
+      {
+        "gloss": "of",
+        "position": 15
+      },
+      {
+        "gloss": "iron",
+        "position": 16
+      },
+      {
+        "gloss": "will be",
+        "position": 17
+      },
+      {
+        "gloss": "in it",
+        "position": 18
+      },
+      {
+        "gloss": "very",
+        "position": 19
+      },
+      {
+        "gloss": "for the reason",
+        "position": 20
+      },
+      {
+        "gloss": "that",
+        "position": 21
+      },
+      {
+        "gloss": "you saw",
+        "position": 22
+      },
+      {
+        "gloss": "iron",
+        "position": 23
+      },
+      {
+        "gloss": "mixed",
+        "position": 24
+      },
+      {
+        "gloss": "with clay",
+        "position": 25
+      },
+      {
+        "gloss": "earthen",
+        "position": 26
+      }
+    ],
+    "translation": "[As for the fact that|0] [you saw|1] [the feet|2] [and toes|3] [partly of|4] [clay|5] [from|6] [a potter|7] [and partly of|8] [iron|9], [it will be|12] [a|10] [divided|11] [kingdom|10]. [Some of|13] [the strength|14] [of|15] [iron|16] [will be|17] [in it|18], [for the|20] [very|19] [reason|20] [that|21] [you saw|22] [iron|23] [mixed|24] [with|25] [earthen|26] [clay|25]."
+  },
   "source": "ot",
   "verse": 41,
   "words": [
@@ -10,11 +123,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "and that",
+        "gloss": "As for the fact that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC/C",
-        "root": "זה",
+        "root": "די",
         "segments": "וְ/דִי"
       },
       "position": 0,
@@ -43,7 +156,7 @@
           "sense": "arc-foot",
           "word": 3
         },
-        "gloss": "feet the",
+        "gloss": "the feet",
         "language": "arc",
         "lemma": "רְגַל",
         "morph": "ANcfpd/Td",
@@ -60,7 +173,7 @@
           "sense": "toe",
           "word": 1
         },
-        "gloss": "and toes the",
+        "gloss": "and toes",
         "language": "arc",
         "lemma": "אֶצְבַּע",
         "morph": "AC/Ncfpd/Td",
@@ -74,10 +187,9 @@
       "analysis": {
         "entry": {
           "existing": "mn",
-          "sense": "some-of-any-of",
           "word": 1
         },
-        "gloss": "some of them",
+        "gloss": "partly of",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AR/Sp3fp",
@@ -111,11 +223,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "of",
+        "gloss": "from",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 6,
@@ -144,10 +256,9 @@
       "analysis": {
         "entry": {
           "existing": "mn",
-          "sense": "some-of-any-of",
           "word": 1
         },
-        "gloss": "and some of them",
+        "gloss": "and partly of",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AC/R/Sp3fp",
@@ -167,7 +278,7 @@
         "language": "arc",
         "lemma": "פַּרְזֶל",
         "morph": "ANcmsa",
-        "root": "ברזל",
+        "root": "פרזל",
         "segments": "פַּרְזֶל"
       },
       "position": 9,
@@ -216,7 +327,7 @@
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqi3fs",
-        "root": "היה",
+        "root": "הוא",
         "segments": "תֶּהֱוֵה"
       },
       "position": 12,
@@ -226,10 +337,9 @@
       "analysis": {
         "entry": {
           "existing": "mn",
-          "sense": "some-of-any-of",
           "word": 1
         },
-        "gloss": "and some of",
+        "gloss": "Some of",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AC/R",
@@ -246,11 +356,11 @@
           "sense": "firmness-hardness",
           "word": 8
         },
-        "gloss": "firmness the",
+        "gloss": "the strength",
         "language": "arc",
         "lemma": "נִצְבָּה",
         "morph": "ANcfsd/Td",
-        "root": "נצב",
+        "root": "נצבה",
         "segments": "נִצְבְּתָ/א"
       },
       "position": 14,
@@ -266,7 +376,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִי"
       },
       "position": 15,
@@ -278,11 +388,11 @@
           "existing": "brzl",
           "word": 1
         },
-        "gloss": "iron the",
+        "gloss": "iron",
         "language": "arc",
         "lemma": "פַּרְזֶל",
         "morph": "ANcmsd/Td",
-        "root": "ברזל",
+        "root": "פרזל",
         "segments": "פַרְזְלָ/א"
       },
       "position": 16,
@@ -294,11 +404,11 @@
           "existing": "hyh",
           "word": 2
         },
-        "gloss": "it will be",
+        "gloss": "will be",
         "language": "arc",
         "lemma": "הֲוָא",
         "morph": "AVqi3ms",
-        "root": "היה",
+        "root": "הוא",
         "segments": "לֶהֱוֵא"
       },
       "position": 17,
@@ -326,11 +436,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "as to",
+        "gloss": "very",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AC/C",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כָּ/ל"
       },
       "position": 19,
@@ -342,7 +452,7 @@
           "existing": "qbl",
           "word": 2
         },
-        "gloss": "because",
+        "gloss": "for the reason",
         "language": "arc",
         "lemma": "קֳבֵל",
         "morph": "AC",
@@ -362,7 +472,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 21,
@@ -390,11 +500,11 @@
           "existing": "brzl",
           "word": 1
         },
-        "gloss": "iron the",
+        "gloss": "iron",
         "language": "arc",
         "lemma": "פַּרְזֶל",
         "morph": "ANcmsd/Td",
-        "root": "ברזל",
+        "root": "פרזל",
         "segments": "פַּרְזְלָ/א"
       },
       "position": 23,
@@ -425,7 +535,7 @@
           },
           "word": 1
         },
-        "gloss": "with the clay of",
+        "gloss": "with clay",
         "language": "arc",
         "lemma": "חֲסַף",
         "morph": "AR/Ncmsc",
@@ -443,7 +553,7 @@
           },
           "word": 0
         },
-        "gloss": "clay the",
+        "gloss": "earthen",
         "language": "arc",
         "lemma": "טִין",
         "morph": "ANcmsd/Td",

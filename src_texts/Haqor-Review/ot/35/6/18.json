@@ -1,6 +1,79 @@
 {
   "book": 35,
   "chapter": 6,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "was brought",
+        "position": 0
+      },
+      {
+        "gloss": "stone",
+        "position": 1
+      },
+      {
+        "gloss": "A single",
+        "position": 2
+      },
+      {
+        "gloss": "and placed",
+        "position": 3
+      },
+      {
+        "gloss": "over",
+        "position": 4
+      },
+      {
+        "gloss": "the mouth of",
+        "position": 5
+      },
+      {
+        "gloss": "the den",
+        "position": 6
+      },
+      {
+        "gloss": "sealed it",
+        "position": 7
+      },
+      {
+        "gloss": "The king",
+        "position": 8
+      },
+      {
+        "gloss": "with his signet ring",
+        "position": 9
+      },
+      {
+        "gloss": "and with the signets of",
+        "position": 10
+      },
+      {
+        "gloss": "his nobles",
+        "position": 11
+      },
+      {
+        "gloss": "so that",
+        "position": 12
+      },
+      {
+        "gloss": "not",
+        "position": 13
+      },
+      {
+        "gloss": "could be changed",
+        "position": 14
+      },
+      {
+        "gloss": "the decision",
+        "position": 15
+      },
+      {
+        "gloss": "about Daniel",
+        "position": 16
+      }
+    ],
+    "translation": "[A single|2] [stone|1] [was brought|0] [and placed|3] [over|4] [the mouth of|5] [the den|6]. [The king|8] [sealed it|7] [with his signet ring|9] [and with the signets of|10] [his nobles|11], [so that|12] [the decision|15] [about Daniel|16] [could|14] [not|13] [be changed|14]."
+  },
   "source": "ot",
   "verse": 18,
   "words": [
@@ -11,7 +84,7 @@
           "sense": "be-brought",
           "word": 1
         },
-        "gloss": "and it was brought",
+        "gloss": "was brought",
         "language": "arc",
         "lemma": "אֲתָה",
         "morph": "AC/VHp3fs",
@@ -28,7 +101,7 @@
           "sense": "arc-stone",
           "word": 1
         },
-        "gloss": "a stone",
+        "gloss": "stone",
         "language": "arc",
         "lemma": "אֶבֶן",
         "morph": "ANcfsa",
@@ -45,11 +118,11 @@
           "sense": "aramaic-one",
           "word": 2
         },
-        "gloss": "one",
+        "gloss": "A single",
         "language": "arc",
         "lemma": "חַד",
         "morph": "ANcfsa",
-        "root": "אחד",
+        "root": "חד",
         "segments": "חֲדָה"
       },
       "position": 2,
@@ -62,7 +135,7 @@
           "sense": "arc-be-set",
           "word": 1
         },
-        "gloss": "and it was set",
+        "gloss": "and placed",
         "language": "arc",
         "lemma": "שִׂים",
         "morph": "AC/VQp3fs",
@@ -82,7 +155,7 @@
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR",
-        "root": "עלה",
+        "root": "על",
         "segments": "עַל"
       },
       "position": 4,
@@ -99,7 +172,7 @@
         "language": "arc",
         "lemma": "פֻּם",
         "morph": "ANcmsc",
-        "root": "פה",
+        "root": "פמ",
         "segments": "פֻּם"
       },
       "position": 5,
@@ -112,7 +185,7 @@
           "sense": "den",
           "word": 2
         },
-        "gloss": "den the",
+        "gloss": "the den",
         "language": "arc",
         "lemma": "גֹּב",
         "morph": "ANcmsd/Td",
@@ -130,7 +203,7 @@
           },
           "word": 3
         },
-        "gloss": "and he sealed it",
+        "gloss": "sealed it",
         "language": "arc",
         "lemma": "חֲתַם",
         "morph": "AC/Vqp3ms/Sp3fs",
@@ -146,7 +219,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "The king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -164,7 +237,7 @@
           },
           "word": 1
         },
-        "gloss": "with signet-ring his",
+        "gloss": "with his signet ring",
         "language": "arc",
         "lemma": "עִזְקָה",
         "morph": "AR/Ncfsc/Sp3ms",
@@ -182,7 +255,7 @@
           },
           "word": 1
         },
-        "gloss": "and with the signet-rings of",
+        "gloss": "and with the signets of",
         "language": "arc",
         "lemma": "עִזְקָה",
         "morph": "AC/R/Ncfsc",
@@ -199,11 +272,11 @@
           "sense": "lords-nobles-of-a",
           "word": 10
         },
-        "gloss": "nobles his",
+        "gloss": "his nobles",
         "language": "arc",
         "lemma": "רַבְרְבָן",
         "morph": "ANcmpc/Sp3ms",
-        "root": "רבב",
+        "root": "רברבנ",
         "segments": "רַבְרְבָנוֹ/הִי"
       },
       "position": 11,
@@ -215,11 +288,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "that",
+        "gloss": "so that",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "AC",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 12,
@@ -248,11 +321,11 @@
           "sense": "be-changed-participle-different",
           "word": 8
         },
-        "gloss": "it will change",
+        "gloss": "could be changed",
         "language": "arc",
         "lemma": "שְׁנָא",
         "morph": "AVqi3fs",
-        "root": "שנה",
+        "root": "שנא",
         "segments": "תִשְׁנֵא"
       },
       "position": 14,
@@ -265,11 +338,11 @@
           "sense": "purpose-matter-thing",
           "word": 3
         },
-        "gloss": "anything",
+        "gloss": "the decision",
         "language": "arc",
         "lemma": "צְבוּ",
         "morph": "ANcfsa",
-        "root": "צבא",
+        "root": "צבו",
         "segments": "צְבוּ"
       },
       "position": 15,
@@ -281,7 +354,7 @@
           "existing": "ddaani2eel",
           "word": 0
         },
-        "gloss": "with Daniel",
+        "gloss": "about Daniel",
         "language": "arc",
         "lemma": "דָּנִאֵל",
         "morph": "AR/Np",

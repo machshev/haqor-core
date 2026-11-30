@@ -1,6 +1,91 @@
 {
   "book": 35,
   "chapter": 9,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Just as",
+        "position": 0
+      },
+      {
+        "gloss": "it is written",
+        "position": 1
+      },
+      {
+        "gloss": "in the law of",
+        "position": 2
+      },
+      {
+        "gloss": "Moses",
+        "position": 3
+      },
+      {
+        "gloss": "(object)",
+        "position": 4
+      },
+      {
+        "gloss": "all",
+        "position": 5
+      },
+      {
+        "gloss": "disaster",
+        "position": 6
+      },
+      {
+        "gloss": "this",
+        "position": 7
+      },
+      {
+        "gloss": "has come",
+        "position": 8
+      },
+      {
+        "gloss": "upon us",
+        "position": 9
+      },
+      {
+        "gloss": "Yet not",
+        "position": 10
+      },
+      {
+        "gloss": "we have sought",
+        "position": 11
+      },
+      {
+        "gloss": "the",
+        "position": 12
+      },
+      {
+        "gloss": "favor of",
+        "position": 13
+      },
+      {
+        "gloss": "Yahweh",
+        "position": 14
+      },
+      {
+        "gloss": "our God",
+        "position": 15
+      },
+      {
+        "gloss": "by turning",
+        "position": 16
+      },
+      {
+        "gloss": "from our iniquity",
+        "position": 17
+      },
+      {
+        "gloss": "and giving heed",
+        "position": 18
+      },
+      {
+        "gloss": "to your truth",
+        "position": 19
+      }
+    ],
+    "translation": "[Just as|0] [it is written|1] [in the law of|2] [Moses|3], {[(object)|4]} [all|5] [this|7] [disaster|6] [has come|8] [upon us|9]. [Yet|10] [we have|11] [not|10] [sought|11] [the|12] [favor of|13] [Yahweh|14] [our God|15] [by turning|16] [from our iniquity|17] [and giving heed|18] [to your truth|19]."
+  },
   "source": "ot",
   "verse": 13,
   "words": [
@@ -10,7 +95,7 @@
           "existing": "2xr",
           "word": 0
         },
-        "gloss": "just as",
+        "gloss": "Just as",
         "language": "he",
         "lemma": "אֲשֶׁר",
         "morph": "HR/Tr",
@@ -73,10 +158,9 @@
       "analysis": {
         "entry": {
           "existing": "2t",
-          "sense": "the-very-as-for",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "(object)",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -108,7 +192,7 @@
           "existing": "r33",
           "word": 2
         },
-        "gloss": "the calamity",
+        "gloss": "disaster",
         "language": "he",
         "lemma": "רָעָה",
         "morph": "HTd/Ncfsa",
@@ -140,7 +224,7 @@
           "existing": "bw2",
           "word": 0
         },
-        "gloss": "it has come",
+        "gloss": "has come",
         "language": "he",
         "lemma": "בּוֹא",
         "morph": "HVqp3fs",
@@ -156,7 +240,7 @@
           "existing": "3lh",
           "word": 0
         },
-        "gloss": "on us",
+        "gloss": "upon us",
         "language": "he",
         "lemma": "עַל",
         "morph": "HR/Sp1cp",
@@ -172,7 +256,7 @@
           "existing": "l2",
           "word": 0
         },
-        "gloss": "and not",
+        "gloss": "Yet not",
         "language": "he",
         "lemma": "לֹא",
         "morph": "HC/Tn",
@@ -188,7 +272,7 @@
           "existing": "7lh",
           "word": 2
         },
-        "gloss": "we have entreated",
+        "gloss": "we have sought",
         "language": "he",
         "lemma": "חָלָה",
         "morph": "HVpp1cp",
@@ -202,10 +286,9 @@
       "analysis": {
         "entry": {
           "existing": "2t",
-          "sense": "the-very-as-for",
           "word": 0
         },
-        "gloss": "←",
+        "gloss": "the",
         "language": "he",
         "lemma": "אֵת",
         "morph": "HTo",
@@ -221,7 +304,7 @@
           "existing": "pnh",
           "word": 0
         },
-        "gloss": "the face of",
+        "gloss": "favor of",
         "language": "he",
         "lemma": "פָּנִים",
         "morph": "HNcbpc",
@@ -253,7 +336,7 @@
           "existing": "2lh",
           "word": 1
         },
-        "gloss": "God our",
+        "gloss": "our God",
         "language": "he",
         "lemma": "אֱלֹהִים",
         "morph": "HNcmpc/Sp1cp",
@@ -269,7 +352,7 @@
           "existing": "xwb",
           "word": 0
         },
-        "gloss": "by turning away",
+        "gloss": "by turning",
         "language": "he",
         "lemma": "שׁוּב",
         "morph": "HR/Vqc",
@@ -285,7 +368,7 @@
           "existing": "3wh",
           "word": 0
         },
-        "gloss": "from iniquity our",
+        "gloss": "from our iniquity",
         "language": "he",
         "lemma": "עָוֺן",
         "morph": "HR/Ncbsc/Sp1cp",
@@ -302,7 +385,7 @@
           "sense": "understand-and-act-wisely",
           "word": 0
         },
-        "gloss": "and by giving attention",
+        "gloss": "and giving heed",
         "language": "he",
         "lemma": "שָׂכַל",
         "morph": "HC/R/Vhc",
@@ -319,7 +402,7 @@
           "sense": "emet-truth",
           "word": 1
         },
-        "gloss": "to faithfulness your",
+        "gloss": "to your truth",
         "language": "he",
         "lemma": "אֱמֶת",
         "morph": "HR/Ncfsc/Sp2ms",

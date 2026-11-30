@@ -1,6 +1,59 @@
 {
   "book": 35,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Nebuchadnezzar",
+        "position": 0
+      },
+      {
+        "gloss": "King",
+        "position": 1
+      },
+      {
+        "gloss": "to all",
+        "position": 2
+      },
+      {
+        "gloss": "peoples",
+        "position": 3
+      },
+      {
+        "gloss": "nations",
+        "position": 4
+      },
+      {
+        "gloss": "and speakers of every language",
+        "position": 5
+      },
+      {
+        "gloss": "who",
+        "position": 6
+      },
+      {
+        "gloss": "dwell",
+        "position": 7
+      },
+      {
+        "gloss": "throughout",
+        "position": 8
+      },
+      {
+        "gloss": "the earth",
+        "position": 9
+      },
+      {
+        "gloss": "your peace",
+        "position": 10
+      },
+      {
+        "gloss": "May increase",
+        "position": 11
+      }
+    ],
+    "translation": "[King|1] [Nebuchadnezzar|0], [to all|2] [peoples|3], [nations|4], [and speakers of every language|5] [who|6] [dwell|7] [throughout|8] [the earth|9]: [May|11] [your peace|10] [increase|11]!"
+  },
   "source": "ot",
   "verse": 31,
   "words": [
@@ -27,7 +80,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "King",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -47,7 +100,7 @@
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AR/Ncmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "לְ/כָל"
       },
       "position": 2,
@@ -59,11 +112,11 @@
           "existing": "3mm",
           "word": 4
         },
-        "gloss": "peoples the",
+        "gloss": "peoples",
         "language": "arc",
         "lemma": "עַם",
         "morph": "ANcmpd/Td",
-        "root": "עממ",
+        "root": "עמ",
         "segments": "עַמְמַיָּ/א"
       },
       "position": 3,
@@ -76,11 +129,11 @@
           "sense": "nation-people",
           "word": 4
         },
-        "gloss": "nations the",
+        "gloss": "nations",
         "language": "arc",
         "lemma": "אֻמָּה",
         "morph": "ANcfpd/Td",
-        "root": "אממ",
+        "root": "אמה",
         "segments": "אֻמַיָּ/א"
       },
       "position": 4,
@@ -92,7 +145,7 @@
           "existing": "lxn",
           "word": 2
         },
-        "gloss": "and languages the",
+        "gloss": "and speakers of every language",
         "language": "arc",
         "lemma": "לִשָּׁן",
         "morph": "AC/Ncmpd/Td",
@@ -108,11 +161,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "which",
+        "gloss": "who",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 6,
@@ -125,7 +178,7 @@
           "sense": "dwell-live-in-a",
           "word": 4
         },
-        "gloss": "are dwelling",
+        "gloss": "dwell",
         "language": "arc",
         "lemma": "דּוּר",
         "morph": "AVqrmpa",
@@ -141,11 +194,11 @@
           "existing": "kll",
           "word": 8
         },
-        "gloss": "in all",
+        "gloss": "throughout",
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "AR/Ncmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "בְּ/כָל"
       },
       "position": 8,
@@ -157,11 +210,11 @@
           "existing": "2r9",
           "word": 1
         },
-        "gloss": "earth the",
+        "gloss": "the earth",
         "language": "arc",
         "lemma": "אֲרַע",
         "morph": "ANcfsd/Td",
-        "root": "ארצ",
+        "root": "ארע",
         "segments": "אַרְעָ/א"
       },
       "position": 9,
@@ -174,7 +227,7 @@
           "sense": "peace-greeting-of-a",
           "word": 5
         },
-        "gloss": "peace your",
+        "gloss": "your peace",
         "language": "arc",
         "lemma": "שְׁלָם",
         "morph": "ANcmsc/Sp2mp",
@@ -191,11 +244,11 @@
           "sense": "increase",
           "word": 3
         },
-        "gloss": "may it increase",
+        "gloss": "May increase",
         "language": "arc",
         "lemma": "שְׂגָא",
         "morph": "AVqi3ms",
-        "root": "שׂגה",
+        "root": "שׂגא",
         "segments": "יִשְׂגֵּא"
       },
       "position": 11,

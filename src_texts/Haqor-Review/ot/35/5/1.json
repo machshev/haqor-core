@@ -1,6 +1,55 @@
 {
   "book": 35,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Belshazzar",
+        "position": 0
+      },
+      {
+        "gloss": "King",
+        "position": 1
+      },
+      {
+        "gloss": "held",
+        "position": 2
+      },
+      {
+        "gloss": "a banquet",
+        "position": 3
+      },
+      {
+        "gloss": "great",
+        "position": 4
+      },
+      {
+        "gloss": "for of his nobles",
+        "position": 5
+      },
+      {
+        "gloss": "a thousand",
+        "position": 6
+      },
+      {
+        "gloss": "and in front of",
+        "position": 7
+      },
+      {
+        "gloss": "the thousand",
+        "position": 8
+      },
+      {
+        "gloss": "wine",
+        "position": 9
+      },
+      {
+        "gloss": "drank",
+        "position": 10
+      }
+    ],
+    "translation": "[King|1] [Belshazzar|0] [held|2] [a|3] [great|4] [banquet|3] [for|5] [a thousand|6] [of his nobles|5] [and|7] [drank|10] [wine|9] [in front of|7] [the thousand|8]."
+  },
   "source": "ot",
   "verse": 1,
   "words": [
@@ -26,7 +75,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "King",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -43,7 +92,7 @@
           "sense": "make-do",
           "word": 7
         },
-        "gloss": "he made",
+        "gloss": "held",
         "language": "arc",
         "lemma": "עֲבַד",
         "morph": "AVqp3ms",
@@ -60,7 +109,7 @@
           "sense": "feast",
           "word": 5
         },
-        "gloss": "a feast",
+        "gloss": "a banquet",
         "language": "arc",
         "lemma": "לְחֵם",
         "morph": "ANcmsa",
@@ -94,11 +143,11 @@
           "sense": "lords-nobles-of-a",
           "word": 10
         },
-        "gloss": "for nobles his",
+        "gloss": "for of his nobles",
         "language": "arc",
         "lemma": "רַבְרְבָן",
         "morph": "AR/Ncmpc/Sp3ms",
-        "root": "רבב",
+        "root": "רברבנ",
         "segments": "לְ/רַבְרְבָנוֹ/הִי"
       },
       "position": 5,
@@ -108,7 +157,6 @@
       "analysis": {
         "entry": {
           "existing": "2lp",
-          "sense": "a-thousand",
           "word": 1
         },
         "gloss": "a thousand",
@@ -127,7 +175,7 @@
           "existing": "qbl",
           "word": 2
         },
-        "gloss": "and before",
+        "gloss": "and in front of",
         "language": "arc",
         "lemma": "קֳבֵל",
         "morph": "AC/R/R",
@@ -141,10 +189,9 @@
       "analysis": {
         "entry": {
           "existing": "2lp",
-          "sense": "a-thousand",
           "word": 1
         },
-        "gloss": "thousand the",
+        "gloss": "the thousand",
         "language": "arc",
         "lemma": "אֲלַף",
         "morph": "AAcmsd/Td",
@@ -178,7 +225,7 @@
           "sense": "drink-wine-2",
           "word": 2
         },
-        "gloss": "he was drinking",
+        "gloss": "drank",
         "language": "arc",
         "lemma": "שְׁתָה",
         "morph": "AVqrmsa",

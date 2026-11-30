@@ -1,6 +1,43 @@
 {
   "book": 35,
   "chapter": 3,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "The herald",
+        "position": 0
+      },
+      {
+        "gloss": "proclaimed",
+        "position": 1
+      },
+      {
+        "gloss": "loudly",
+        "position": 2
+      },
+      {
+        "gloss": "to you",
+        "position": 3
+      },
+      {
+        "gloss": "The order is given",
+        "position": 4
+      },
+      {
+        "gloss": "peoples",
+        "position": 5
+      },
+      {
+        "gloss": "nations",
+        "position": 6
+      },
+      {
+        "gloss": "and speakers of every language",
+        "position": 7
+      }
+    ],
+    "translation": "[The herald|0] [proclaimed|1] [loudly|2], “[The order is given|4] [to you|3], [peoples|5], [nations|6], [and speakers of every language|7]."
+  },
   "source": "ot",
   "verse": 4,
   "words": [
@@ -12,7 +49,7 @@
           },
           "word": 0
         },
-        "gloss": "and herald the",
+        "gloss": "The herald",
         "language": "arc",
         "lemma": "כָּרוֹז",
         "morph": "AC/Ncmsd/Td",
@@ -29,7 +66,7 @@
           "sense": "call-out-proclaim",
           "word": 6
         },
-        "gloss": "was proclaiming",
+        "gloss": "proclaimed",
         "language": "arc",
         "lemma": "קְרָא",
         "morph": "AVqrmsa",
@@ -46,11 +83,11 @@
           "sense": "strength-force-with-loudly",
           "word": 1
         },
-        "gloss": "with power",
+        "gloss": "loudly",
         "language": "arc",
         "lemma": "חַיִל",
         "morph": "AR/Ncmsa",
-        "root": "חול",
+        "root": "חיל",
         "segments": "בְ/חָיִל"
       },
       "position": 2,
@@ -79,7 +116,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "they are saying",
+        "gloss": "The order is given",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AVqrmpa",
@@ -96,11 +133,11 @@
           "sense": "people-nation",
           "word": 4
         },
-        "gloss": "peoples O",
+        "gloss": "peoples",
         "language": "arc",
         "lemma": "עַם",
         "morph": "ANcmpd/Td",
-        "root": "עממ",
+        "root": "עמ",
         "segments": "עַמְמַיָּ/א"
       },
       "position": 5,
@@ -117,7 +154,7 @@
         "language": "arc",
         "lemma": "אֻמָּה",
         "morph": "ANcfpd/Td",
-        "root": "אממ",
+        "root": "אמה",
         "segments": "אֻמַּיָּ/א"
       },
       "position": 6,
@@ -130,7 +167,7 @@
           "sense": "language-people-speaking-a",
           "word": 2
         },
-        "gloss": "and languages",
+        "gloss": "and speakers of every language",
         "language": "arc",
         "lemma": "לִשָּׁן",
         "morph": "AC/Ncmpd/Td",

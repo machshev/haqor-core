@@ -1,6 +1,107 @@
 {
   "book": 35,
   "chapter": 4,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "is by decree of",
+        "position": 0
+      },
+      {
+        "gloss": "the watchers",
+        "position": 1
+      },
+      {
+        "gloss": "The sentence",
+        "position": 2
+      },
+      {
+        "gloss": "and by word of",
+        "position": 3
+      },
+      {
+        "gloss": "the holy ones",
+        "position": 4
+      },
+      {
+        "gloss": "the demand",
+        "position": 5
+      },
+      {
+        "gloss": "to",
+        "position": 6
+      },
+      {
+        "gloss": "the end",
+        "position": 7
+      },
+      {
+        "gloss": "that",
+        "position": 8
+      },
+      {
+        "gloss": "may know",
+        "position": 9
+      },
+      {
+        "gloss": "the living",
+        "position": 10
+      },
+      {
+        "gloss": "that",
+        "position": 11
+      },
+      {
+        "gloss": "rules",
+        "position": 12
+      },
+      {
+        "gloss": "the Most High",
+        "position": 13
+      },
+      {
+        "gloss": "over the kingdom of",
+        "position": 14
+      },
+      {
+        "gloss": "humankind",
+        "position": 15
+      },
+      {
+        "gloss": "to anyone",
+        "position": 16
+      },
+      {
+        "gloss": "whom",
+        "position": 17
+      },
+      {
+        "gloss": "he chooses",
+        "position": 18
+      },
+      {
+        "gloss": "gives it",
+        "position": 19
+      },
+      {
+        "gloss": "and the lowliest of",
+        "position": 20
+      },
+      {
+        "gloss": "people",
+        "position": 21
+      },
+      {
+        "gloss": "sets",
+        "position": 22
+      },
+      {
+        "gloss": "over it",
+        "position": 23
+      }
+    ],
+    "translation": "[The sentence|2] [is by decree of|0] [the watchers|1], [and|3] [the demand|5] [by word of|3] [the holy ones|4], [to|6] [the end|7] [that|8] [the living|10] [may know|9] [that|11] [the Most High|13] [rules|12] [over the kingdom of|14] [humankind|15], [gives it|19] [to anyone|16] [whom|17] [he chooses|18], [and|20] [sets|22] [the lowliest of|20] [people|21] [over it|23].’"
+  },
   "source": "ot",
   "verse": 14,
   "words": [
@@ -12,7 +113,7 @@
           },
           "word": 7
         },
-        "gloss": "is by the decree of",
+        "gloss": "is by decree of",
         "language": "arc",
         "lemma": "גְּזֵרָה",
         "morph": "AR/Ncfsc",
@@ -29,11 +130,11 @@
           "sense": "watcher",
           "word": 12
         },
-        "gloss": "watchers",
+        "gloss": "the watchers",
         "language": "arc",
         "lemma": "עִיר",
         "morph": "ANcmpa",
-        "root": "עור",
+        "root": "עיר",
         "segments": "עִירִין"
       },
       "position": 1,
@@ -45,7 +146,7 @@
           "existing": "ptgm",
           "word": 0
         },
-        "gloss": "command the",
+        "gloss": "The sentence",
         "language": "arc",
         "lemma": "פִּתְגָם",
         "morph": "ANcmsd/Td",
@@ -61,7 +162,7 @@
           "existing": "2mr",
           "word": 8
         },
-        "gloss": "and is by the word of",
+        "gloss": "and by word of",
         "language": "arc",
         "lemma": "מֵאמַר",
         "morph": "AC/Ncmsc",
@@ -78,11 +179,11 @@
           "sense": "holy-one-of-heaven",
           "word": 5
         },
-        "gloss": "holy ones",
+        "gloss": "the holy ones",
         "language": "arc",
         "lemma": "קַדִּישׁ",
         "morph": "AAampa",
-        "root": "קדש",
+        "root": "קדיש",
         "segments": "קַדִּישִׁין"
       },
       "position": 4,
@@ -95,7 +196,7 @@
           "sense": "aramaic-matter",
           "word": 5
         },
-        "gloss": "affair the",
+        "gloss": "the demand",
         "language": "arc",
         "lemma": "שְׁאֵלָא",
         "morph": "ANcfsd/Td",
@@ -116,7 +217,7 @@
         "language": "arc",
         "lemma": "עַד",
         "morph": "AR",
-        "root": "עדה",
+        "root": "עד",
         "segments": "עַד"
       },
       "position": 6,
@@ -129,11 +230,11 @@
           "sense": "reason-purpose-2",
           "word": 11
         },
-        "gloss": "the cause",
+        "gloss": "the end",
         "language": "arc",
         "lemma": "דִּבְרָה",
         "morph": "ANcfsc",
-        "root": "דבר",
+        "root": "דברה",
         "segments": "דִּבְרַת"
       },
       "position": 7,
@@ -149,7 +250,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 8,
@@ -162,7 +263,7 @@
           "sense": "know-learn",
           "word": 9
         },
-        "gloss": "they will know",
+        "gloss": "may know",
         "language": "arc",
         "lemma": "יְדַע",
         "morph": "AVqi3mp",
@@ -179,11 +280,11 @@
           "sense": "arc-the-living",
           "word": 10
         },
-        "gloss": "living people the",
+        "gloss": "the living",
         "language": "arc",
         "lemma": "חַי",
         "morph": "AAampd/Td",
-        "root": "חיה",
+        "root": "חי",
         "segments": "חַיַּיָּ/א"
       },
       "position": 10,
@@ -199,7 +300,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 11,
@@ -211,7 +312,7 @@
           "existing": "xl6",
           "word": 2
         },
-        "gloss": "is having mastery",
+        "gloss": "rules",
         "language": "arc",
         "lemma": "שַׁלִּיט",
         "morph": "AAamsa",
@@ -228,11 +329,11 @@
           "sense": "most-high-4",
           "word": 18
         },
-        "gloss": "Most High the",
+        "gloss": "the Most High",
         "language": "arc",
         "lemma": "עִלָּא",
         "morph": "ANcmsd/Td",
-        "root": "עלה",
+        "root": "עלא",
         "segments": "עִלָּאָ/ה"
       },
       "position": 13,
@@ -258,10 +359,9 @@
       "analysis": {
         "entry": {
           "existing": "2nx",
-          "sense": "arc-mankind",
           "word": 3
         },
-        "gloss": "human the",
+        "gloss": "humankind",
         "language": "arc",
         "lemma": "אֱנָשׁ",
         "morph": "ANcmsd/Td",
@@ -277,7 +377,7 @@
           "existing": "my",
           "word": 1
         },
-        "gloss": "and to whomever",
+        "gloss": "to anyone",
         "language": "arc",
         "lemma": "מַן",
         "morph": "AC/R/Pfxcs",
@@ -297,7 +397,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "APfxcs",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 17,
@@ -310,7 +410,7 @@
           "sense": "most-high-wills",
           "word": 2
         },
-        "gloss": "he will be pleased",
+        "gloss": "he chooses",
         "language": "arc",
         "lemma": "צְבָא",
         "morph": "AVqp3ms",
@@ -327,7 +427,7 @@
           "sense": "give-grant",
           "word": 4
         },
-        "gloss": "he will give it",
+        "gloss": "gives it",
         "language": "arc",
         "lemma": "נְתַן",
         "morph": "AVqi3ms/Sp3fs",
@@ -344,7 +444,7 @@
           "sense": "lowly",
           "word": 7
         },
-        "gloss": "and a lowly one of",
+        "gloss": "and the lowliest of",
         "language": "arc",
         "lemma": "שְׁפַל",
         "morph": "AC/Aamsc",
@@ -358,10 +458,9 @@
       "analysis": {
         "entry": {
           "existing": "2nx",
-          "sense": "arc-mankind",
           "word": 3
         },
-        "gloss": "humankind",
+        "gloss": "people",
         "language": "arc",
         "lemma": "אֱנָשׁ",
         "morph": "ANcmpa",
@@ -378,7 +477,7 @@
           "sense": "set-up-establish",
           "word": 10
         },
-        "gloss": "he will set up",
+        "gloss": "sets",
         "language": "arc",
         "lemma": "קוּם",
         "morph": "AVai3ms",
@@ -398,7 +497,7 @@
         "language": "arc",
         "lemma": "עַל",
         "morph": "AR/Sp3fs",
-        "root": "עלה",
+        "root": "על",
         "segments": "עֲלַ/הּ"
       },
       "position": 23,

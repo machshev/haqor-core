@@ -1,6 +1,35 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "This",
+        "position": 0
+      },
+      {
+        "gloss": "was the dream",
+        "position": 1
+      },
+      {
+        "gloss": "and its interpretation",
+        "position": 2
+      },
+      {
+        "gloss": "we will tell",
+        "position": 3
+      },
+      {
+        "gloss": "before",
+        "position": 4
+      },
+      {
+        "gloss": "the king",
+        "position": 5
+      }
+    ],
+    "translation": "[This|0] [was the dream|1], [and|2] [we will tell|3] [its interpretation|2] [before|4] [the king|5]."
+  },
   "source": "ot",
   "verse": 36,
   "words": [
@@ -10,11 +39,11 @@
           "existing": "zh",
           "word": 6
         },
-        "gloss": "this",
+        "gloss": "This",
         "language": "arc",
         "lemma": "דְּנָה",
         "morph": "APdxms",
-        "root": "זה",
+        "root": "דנה",
         "segments": "דְּנָה"
       },
       "position": 0,
@@ -26,7 +55,7 @@
           "existing": "7lm",
           "word": 2
         },
-        "gloss": "was dream the",
+        "gloss": "was the dream",
         "language": "arc",
         "lemma": "חֵלֶם",
         "morph": "ANcmsd/Td",
@@ -42,7 +71,7 @@
           "existing": "pxr",
           "word": 1
         },
-        "gloss": "and interpretation its",
+        "gloss": "and its interpretation",
         "language": "arc",
         "lemma": "פְּשַׁר",
         "morph": "AC/Ncmsc/Sp3ms",
@@ -90,7 +119,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",

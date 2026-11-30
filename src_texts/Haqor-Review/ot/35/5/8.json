@@ -1,6 +1,59 @@
 {
   "book": 35,
   "chapter": 5,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "came in",
+        "position": 1
+      },
+      {
+        "gloss": "all",
+        "position": 2
+      },
+      {
+        "gloss": "the wise men of",
+        "position": 3
+      },
+      {
+        "gloss": "the king",
+        "position": 4
+      },
+      {
+        "gloss": "but neither",
+        "position": 5
+      },
+      {
+        "gloss": "they could",
+        "position": 6
+      },
+      {
+        "gloss": "the writing",
+        "position": 7
+      },
+      {
+        "gloss": "read",
+        "position": 8
+      },
+      {
+        "gloss": "nor its meaning",
+        "position": 9
+      },
+      {
+        "gloss": "make known",
+        "position": 10
+      },
+      {
+        "gloss": "to the king",
+        "position": 11
+      }
+    ],
+    "translation": "[Then|0] [all|2] [the wise men of|3] [the king|4] [came in|1], [but|5] [they could|6] [neither|5] [read|8] [the writing|7] [nor|9] [make|10] [its meaning|9] [known|10] [to the king|11]."
+  },
   "source": "ot",
   "verse": 8,
   "words": [
@@ -10,11 +63,11 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AD",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "אֱדַיִן"
       },
       "position": 0,
@@ -26,7 +79,7 @@
           "existing": "3ll",
           "word": 9
         },
-        "gloss": "were going in",
+        "gloss": "came in",
         "language": "arc",
         "lemma": "עֲלַל",
         "morph": "AVqrmpa",
@@ -46,7 +99,7 @@
         "language": "arc",
         "lemma": "כֹּל",
         "morph": "ANcmsc",
-        "root": "כלל",
+        "root": "כל",
         "segments": "כֹּל"
       },
       "position": 2,
@@ -63,7 +116,7 @@
         "language": "arc",
         "lemma": "חַכִּים",
         "morph": "ANcmpc",
-        "root": "חכמ",
+        "root": "חכימ",
         "segments": "חַכִּימֵי"
       },
       "position": 3,
@@ -75,7 +128,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -91,7 +144,7 @@
           "existing": "l2",
           "word": 3
         },
-        "gloss": "and not",
+        "gloss": "but neither",
         "language": "arc",
         "lemma": "לָא",
         "morph": "AC/Tn",
@@ -109,7 +162,7 @@
           },
           "word": 0
         },
-        "gloss": "they were able",
+        "gloss": "they could",
         "language": "arc",
         "lemma": "כְּהַל",
         "morph": "AVqrmpa",
@@ -126,7 +179,7 @@
           "sense": "arc-inscription",
           "word": 2
         },
-        "gloss": "writing the",
+        "gloss": "the writing",
         "language": "arc",
         "lemma": "כְּתָב",
         "morph": "ANcmsd/Td",
@@ -143,7 +196,7 @@
           "sense": "read",
           "word": 6
         },
-        "gloss": "to read aloud",
+        "gloss": "read",
         "language": "arc",
         "lemma": "קְרָא",
         "morph": "AR/Vqc",
@@ -159,7 +212,7 @@
           "existing": "pxr",
           "word": 1
         },
-        "gloss": "and interpretation its",
+        "gloss": "nor its meaning",
         "language": "arc",
         "lemma": "פְּשַׁר",
         "morph": "AC/Ncmsd/Sp3ms",
@@ -175,7 +228,7 @@
           "existing": "yd3",
           "word": 9
         },
-        "gloss": "to make known",
+        "gloss": "make known",
         "language": "arc",
         "lemma": "יְדַע",
         "morph": "AR/Vhc",
@@ -191,7 +244,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "to king the",
+        "gloss": "to the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "AR/Ncmsd/Td",

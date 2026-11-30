@@ -1,6 +1,99 @@
 {
   "book": 35,
   "chapter": 2,
+  "review": {
+    "glosses": [
+      {
+        "gloss": "Then",
+        "position": 0
+      },
+      {
+        "gloss": "Arioch",
+        "position": 1
+      },
+      {
+        "gloss": "hurriedly",
+        "position": 2
+      },
+      {
+        "gloss": "brought",
+        "position": 3
+      },
+      {
+        "gloss": "Daniel",
+        "position": 4
+      },
+      {
+        "gloss": "before",
+        "position": 5
+      },
+      {
+        "gloss": "the king",
+        "position": 6
+      },
+      {
+        "gloss": "and in these words",
+        "position": 7
+      },
+      {
+        "gloss": "told",
+        "position": 8
+      },
+      {
+        "gloss": "him",
+        "position": 9
+      },
+      {
+        "gloss": "that",
+        "position": 10
+      },
+      {
+        "gloss": "he had found",
+        "position": 11
+      },
+      {
+        "gloss": "a man",
+        "position": 12
+      },
+      {
+        "gloss": "among",
+        "position": 13
+      },
+      {
+        "gloss": "the people",
+        "position": 14
+      },
+      {
+        "gloss": "in exile",
+        "position": 15
+      },
+      {
+        "gloss": "from",
+        "position": 16
+      },
+      {
+        "gloss": "Judah",
+        "position": 17
+      },
+      {
+        "gloss": "who",
+        "position": 18
+      },
+      {
+        "gloss": "the interpretation",
+        "position": 19
+      },
+      {
+        "gloss": "to the king",
+        "position": 20
+      },
+      {
+        "gloss": "could make known",
+        "position": 21
+      }
+    ],
+    "translation": "[Then|0] [Arioch|1] [hurriedly|2] [brought|3] [Daniel|4] [before|5] [the king|6] [and in these words|7] [told|8] [him|9] [that|10] [he had found|11] [a man|12] [among|13] [the people|14] [in exile|15] [from|16] [Judah|17] [who|18] [could make known|21] [the interpretation|19] [to the king|20]."
+  },
   "source": "ot",
   "verse": 25,
   "words": [
@@ -10,11 +103,11 @@
           "existing": "2z",
           "word": 3
         },
-        "gloss": "then",
+        "gloss": "Then",
         "language": "arc",
         "lemma": "אֱדַיִן",
         "morph": "AD",
-        "root": "אז",
+        "root": "אדינ",
         "segments": "אֱדַיִן"
       },
       "position": 0,
@@ -44,7 +137,7 @@
           "sense": "act-in-haste",
           "word": 1
         },
-        "gloss": "in haste",
+        "gloss": "hurriedly",
         "language": "arc",
         "lemma": "בְּהַל",
         "morph": "AR/Vuc",
@@ -61,7 +154,7 @@
           "sense": "bring-in",
           "word": 9
         },
-        "gloss": "he brought in",
+        "gloss": "brought",
         "language": "arc",
         "lemma": "עֲלַל",
         "morph": "AVhp3ms",
@@ -77,7 +170,7 @@
           "existing": "ddaani2eel",
           "word": 0
         },
-        "gloss": "← Daniel",
+        "gloss": "Daniel",
         "language": "arc",
         "lemma": "דָּנִאֵל",
         "morph": "ATo/Np",
@@ -110,7 +203,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "king the",
+        "gloss": "the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "ANcmsd/Td",
@@ -127,7 +220,7 @@
           "sense": "thus-introducing-speech-or",
           "word": 8
         },
-        "gloss": "and as follows",
+        "gloss": "and in these words",
         "language": "arc",
         "lemma": "כֵּן",
         "morph": "AC/D",
@@ -143,7 +236,7 @@
           "existing": "2mr",
           "word": 4
         },
-        "gloss": "he said",
+        "gloss": "told",
         "language": "arc",
         "lemma": "אֲמַר",
         "morph": "AVqp3ms",
@@ -159,7 +252,7 @@
           "existing": "l",
           "word": 2
         },
-        "gloss": "to him",
+        "gloss": "him",
         "language": "arc",
         "lemma": "לְ",
         "morph": "AR/Sp3ms",
@@ -179,7 +272,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 10,
@@ -192,7 +285,7 @@
           "sense": "find",
           "word": 2
         },
-        "gloss": "I have found",
+        "gloss": "he had found",
         "language": "arc",
         "lemma": "שְׁכַח",
         "morph": "AVhp1cs",
@@ -225,7 +318,7 @@
           "existing": "mn",
           "word": 1
         },
-        "gloss": "from",
+        "gloss": "among",
         "language": "arc",
         "lemma": "מִן",
         "morph": "AR",
@@ -242,11 +335,11 @@
           "sense": "bar-kind",
           "word": 3
         },
-        "gloss": "the sons of",
+        "gloss": "the people",
         "language": "arc",
         "lemma": "בַּר",
         "morph": "ANcmpc",
-        "root": "בנה",
+        "root": "בר",
         "segments": "בְּנֵי"
       },
       "position": 14,
@@ -259,11 +352,11 @@
           "sense": "arc-exile",
           "word": 5
         },
-        "gloss": "exile the",
+        "gloss": "in exile",
         "language": "arc",
         "lemma": "גָּלוּ",
         "morph": "ANcfsd/Td",
-        "root": "גלה",
+        "root": "גלו",
         "segments": "גָלוּתָ/א"
       },
       "position": 15,
@@ -275,11 +368,11 @@
           "existing": "zh",
           "word": 10
         },
-        "gloss": "of",
+        "gloss": "from",
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 16,
@@ -311,7 +404,7 @@
         "language": "arc",
         "lemma": "דִּי",
         "morph": "ATr",
-        "root": "זה",
+        "root": "די",
         "segments": "דִּי"
       },
       "position": 18,
@@ -323,7 +416,7 @@
           "existing": "pxr",
           "word": 1
         },
-        "gloss": "interpretation the",
+        "gloss": "the interpretation",
         "language": "arc",
         "lemma": "פְּשַׁר",
         "morph": "ANcmsd/Td",
@@ -339,7 +432,7 @@
           "existing": "mlk",
           "word": 8
         },
-        "gloss": "to king the",
+        "gloss": "to the king",
         "language": "arc",
         "lemma": "מֶלֶךְ",
         "morph": "AR/Ncmsd/Td",
@@ -355,7 +448,7 @@
           "existing": "yd3",
           "word": 9
         },
-        "gloss": "he will make known",
+        "gloss": "could make known",
         "language": "arc",
         "lemma": "יְדַע",
         "morph": "AVhi3ms",
