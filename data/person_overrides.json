@@ -46,7 +46,9 @@
     { "key": "husband-of-zeruiah@1Sa.26.6", "name": "husband of Zeruiah", "note": "A husband TIPNR inferred for Zeruiah, as father of Joab, Abishai and Asahel. The text names their mother alone; of their father it says only that Asahel was buried in his tomb at Bethlehem (2 Samuel 2:32)." },
     { "key": "son-of-jashen@2Sa.23.32", "name": "son of Jashen", "note": "A son TIPNR made from \"the sons of Jashen\" (2 Samuel 23:32; \"the sons of Hashem the Gizonite\", 1 Chronicles 11:34). The text names none of them, unless it is Jonathan, who follows." },
     { "key": "father-of-nathan@1Ch.11.38", "name": "father of Nathan", "note": "A father TIPNR inferred to make Joel and Nathan brothers. 1 Chronicles 11:38 calls Joel \"the brother of Nathan\", and that link is kept; no father is named." },
-    { "key": "a-wife-of-solomon@1Ki.4.11", "name": "a wife of Solomon", "note": "A wife TIPNR inferred for Solomon, as mother of Taphath and Basemath. The text names their father alone (1 Kings 4:11, 15)." }
+    { "key": "a-wife-of-solomon@1Ki.4.11", "name": "a wife of Solomon", "note": "A wife TIPNR inferred for Solomon, as mother of Taphath and Basemath. The text names their father alone (1 Kings 4:11, 15)." },
+    { "key": "a-wife-of-jerahmeel@1Ch.2.26", "name": "a wife of Jerahmeel", "note": "A wife TIPNR inferred for Jerahmeel, as mother of Ram, Bunah, Oren, Ozem and Ahijah, from \"Jerahmeel had another wife\" (1 Chronicles 2:26). The first is not named, unless Ahijah, last named in 2:25, is she." },
+    { "key": "father-of-hodiah@1Ch.4.19", "name": "father of Hodiah", "note": "A father TIPNR inferred to make Hodiah and Naham siblings, from \"the wife of Hodiah, the sister of Naham\" (1 Chronicles 4:19). The verse does not name a father, nor settle whether Hodiah is the wife or her husband." }
   ],
   "people": [
     {
@@ -1047,12 +1049,12 @@
     { "key": "zaera7@Gen.38.30", "name": "Zerah", "description": "Son of Judah and Tamar, twin of Perez" },
     { "key": "7aamwwl@Gen.46.12", "name": "Hamul", "description": "Son of Perez, grandson of Judah; brother of Hezron" },
     { "key": "7ae9erwon@Gen.46.9", "name": "Hezron", "description": "Son of Reuben, grandson of Jacob" },
-    { "key": "yera7eme2eel@1Sa.27.10", "name": "Jerahmeel", "description": "Firstborn of Hezron, of Judah; father of the Jerahmeelites" },
+    { "key": "yera7eme2eel@1Sa.27.10", "name": "Jerahmeel", "description": "Firstborn of Hezron, of Judah; father of the Jerahmeelites", "unlink": [["partner", "a-wife-of-jerahmeel@1Ch.2.26"]] },
     { "key": "kkaaleeb@1Ch.2.9", "name": "Caleb", "names": [{"name": "Chelubai", "kind": "spelling", "note": "1 Chronicles 2:9 names Hezron's sons Jerahmeel, Ram and Chelubai; 2:18 goes on with \"Caleb the son of Hezron\""}, {"name": "Carmi", "kind": "perhaps", "note": "1 Chronicles 4:1 lists Perez, Hezron, Carmi, Hur and Shobal, a line of descent in which Carmi stands where chapter 2 has Caleb, the father of Hur (2:19). Elsewhere Carmi is the father of Achan (Joshua 7:1)"}], "description": "Son of Hezron, brother of Ram; also called Chelubai" },
     { "key": "cegwwb@1Ch.2.21", "name": "Segub", "description": "Son of Hezron by the daughter of Machir; father of Jair" },
     { "key": "2axe7wwr@1Ch.2.24", "name": "Ashhur", "description": "Son of Hezron by Abijah, born after his father's death; father of Tekoa" },
     { "key": "2eabiyyaah@1Ch.2.24", "name": "Abiah", "names": [{"name": "Abijah", "kind": "spelling", "note": "1 Chronicles 2:24"}], "description": "Abijah, wife of Hezron; mother of Ashhur" },
-    { "key": "raam@1Ch.2.25", "name": "Ram", "description": "Firstborn of Jerahmeel, grandson of Hezron" },
+    { "key": "raam@1Ch.2.25", "name": "Ram", "description": "Firstborn of Jerahmeel, grandson of Hezron", "unlink": [["mother", "a-wife-of-jerahmeel@1Ch.2.26"]] },
     { "key": "2eaeliyxaeba3@Exo.6.23", "name": "Elisheba", "description": "Daughter of Amminadab, sister of Nahshon; wife of Aaron" },
     { "key": "calemaa2@1Ch.2.51", "name": "Salma", "description": "Of Caleb's line through Hur; called the father of Bethlehem", "unlink": [["child", "2eaeliymaelaeke@Rut.1.2"]] },
 
@@ -1263,7 +1265,6 @@
       ]
     },
     { "key": "2eabiy@2Ki.18.2", "name": "Abi", "names": [{"name": "Abijah", "kind": "spelling", "note": "the full form: 2 Chronicles 29:1, where 2 Kings 18:2 has Abi, both of Hezekiah's mother, the daughter of Zechariah"}], "description": "Daughter of Zechariah; wife of Ahaz, mother of King Hezekiah" },
-    { "key": "2eabiy2eel@1Sa.9.1", "name": "Abiel", "names": [{"name": "Jeiel", "kind": "perhaps", "note": "1 Chronicles 9:35-36 makes Jeiel of Gibeon the father of Kish and Ner, as 1 Samuel 14:51 makes Abiel; the text does not say they are one man"}, {"name": "Ner", "kind": "perhaps", "note": "1 Chronicles 8:33 and 9:39 say \"Ner fathered Kish\", where 1 Samuel 9:1 calls Kish the son of Abiel. TIPNR reads this Ner as Abiel; he may be the Ner of 1 Chronicles 9:36, or a generation the line of 1 Samuel passes over"}] },
     { "key": "2eabiy3aezaer@Num.26.30", "name": "Abiezer", "names": [{"name": "Iezer", "kind": "spelling", "note": "the short form: Numbers 26:30, of the clan of Gilead that Joshua 17:2 calls Abiezer"}] },
     { "key": "2eabiynaadaab@1Sa.14.49", "name": "Abinadab", "names": [{"name": "Ishvi", "kind": "perhaps", "note": "1 Samuel 14:49 names Saul's sons Jonathan, Ishvi and Malchi-shua; 31:2 names Jonathan, Abinadab and Malchi-shua. Ishvi stands where Abinadab does, but 1 Chronicles 8:33 gives Saul a fourth son, Eshbaal, and Ishvi may be he"}], "description": "Son of Saul, killed with his father on Mount Gilboa" },
     {
@@ -1863,7 +1864,6 @@
     { "key": "mexullaam@1Ch.9.12", "name": "Meshullam", "names": [] },
     { "key": "miykaa2@1Ch.9.15", "name": "Mica", "names": [{"name": "Micah", "kind": "spelling", "note": "Nehemiah 11:17 in the Hebrew, where 1 Chronicles 9:15 has Mica, the father of Mattaniah"}] },
     { "key": "miykaa2@Neh.11.22", "name": "Mica", "names": [{"name": "Micaiah", "kind": "spelling", "note": "the full form: Nehemiah 12:35, \"Mattaniah, the son of Micaiah, the son of Zaccur, the son of Asaph\"; 11:22 has \"Mattaniah, the son of Mica\""}] },
-    { "key": "miykaah@2Sa.9.12", "name": "Micah", "names": [{"name": "Mica", "kind": "spelling", "note": "2 Samuel 9:12, Mephibosheth's young son; Micah in 1 Chronicles 8:34-35"}] },
     { "key": "miykaayaah@2Ki.22.12", "name": "Micaiah", "names": [{"name": "Micah", "kind": "spelling", "note": "the short form: 2 Chronicles 34:20, \"Abdon the son of Micah\", where 2 Kings 22:12 has \"Achbor the son of Micaiah\""}] },
     { "key": "miyyaamin@Neh.10.7", "name": "Mijamin", "names": [{"name": "Miniamin", "kind": "spelling", "note": "Nehemiah 12:17, the priestly house named Mijamin in 12:5"}] },
     { "key": "miseppaar@Ezr.2.2", "name": "Mispar", "names": [{"name": "Mispereth", "kind": "spelling", "note": "Nehemiah 7:7, where the same list in Ezra 2:2 has Mispar"}] },
@@ -1994,7 +1994,6 @@
     { "key": "simwn@Mat.10.4", "name": "Simon", "names": [{"name": "Zealot", "kind": "also", "note": "\"Simon called the Zealot\" (Luke 6:15; Acts 1:13); \"the Cananaean\" in Matthew 10:4 and Mark 3:18 is the Aramaic word for the same"}], "description": "Simon the Zealot, one of the twelve apostles" },
     { "key": "swpatros@Act.20.4", "name": "Sopater", "names": [{"name": "Sosipater", "kind": "perhaps", "note": "Romans 16:21, one of Paul's kinsmen who send greetings with him; Sopater of Berea left Greece with Paul soon after (Acts 20:2-4). Sopater is a short form of the name; the text does not say they are one man"}], "description": "Of Berea, who went with Paul into Asia; perhaps Paul's kinsman Sosipater" },
     { "key": "tabiqa@Act.9.36", "name": "Tabitha", "names": [{"name": "Dorcas", "kind": "also", "note": "Acts 9:36: \"Tabitha, which translated is Dorcas\", gazelle, the one Aramaic and the other Greek"}], "description": "Disciple of Joppa, full of good works, whom Peter raised from the dead" },
-    { "key": "tta2earee3a@1Ch.8.35", "name": "Tarea", "names": [{"name": "Tahrea", "kind": "spelling", "note": "1 Chronicles 9:41, where the same line in 8:35 has Tarea, the son of Micah"}] },
     {
       "key": "qwmas@Mat.10.3",
       "name": "Thomas",
@@ -2029,7 +2028,6 @@
     { "key": "2wwriy2eel@1Ch.6.24", "name": "Uriel", "names": [{"name": "Zephaniah", "kind": "also", "note": "1 Chronicles 6:36, in Heman's line: \"Azariah, the son of Zephaniah, the son of Tahath\"; the line of Kohath in 6:24 has \"Tahath his son, Uriel his son, Uzziah his son\""}] },
     { "key": "3uzziyyaahww@1Ch.6.24", "name": "Uzziah", "names": [{"name": "Azariah", "kind": "also", "note": "1 Chronicles 6:36, in Heman's line, where the line of Kohath in 6:24 has Uzziah; King Uzziah bears the same two names"}] },
     { "key": "zabeddiy@Jos.7.1", "name": "Zabdi", "names": [{"name": "Zimri", "kind": "also", "note": "1 Chronicles 2:6, the first of Zerah's sons, where Joshua 7:1 has Zabdi the son of Zerah, grandfather of Achan"}] },
-    { "key": "zaekaer@1Ch.8.31", "name": "Zecher", "names": [{"name": "Zechariah", "kind": "spelling", "note": "the full form: 1 Chronicles 9:37, where the same list in 8:31 has Zecher"}] },
     { "key": "zaera7@Gen.46.10", "name": "Zerah", "names": [{"name": "Zohar", "kind": "also", "note": "Genesis 46:10 and Exodus 6:15, of Simeon's son; Zerah in Numbers 26:13 and 1 Chronicles 4:24. Both names speak of shining"}] },
     { "key": "zera7eyaah@1Ch.6.6", "name": "Zerahiah", "names": [{"name": "Ahitub", "kind": "perhaps", "note": "1 Chronicles 9:11 and Nehemiah 11:11 have \"Zadok, the son of Meraioth, the son of Ahitub\". In 1 Chronicles 6:6-8 Meraioth is Zerahiah's son, and Ahitub is Zadok's father, two generations after Meraioth. TIPNR takes this Ahitub for Zerahiah; he may be Zadok's father, the order differing"}] },
     {
@@ -9806,6 +9804,257 @@
       "summary": [
         "\"Before I knew it, my soul set me among the chariots of my noble people\" (Song of Songs 6:12). The words ammi nadib, \"my noble people\", are read by some translations as a name, \"the chariots of Amminadib\"."
       ]
+    },
+    {
+      "key": "2eabiy2eel@1Sa.9.1",
+      "name": "Abiel",
+      "names": [{"name": "Jeiel", "kind": "perhaps", "note": "1 Chronicles 9:35-36 makes Jeiel of Gibeon the father of Kish and Ner, as 1 Samuel 14:51 makes Abiel; the text does not say they are one man"}, {"name": "Ner", "kind": "perhaps", "note": "1 Chronicles 8:33 and 9:39 say \"Ner fathered Kish\", where 1 Samuel 9:1 calls Kish the son of Abiel. TIPNR reads this Ner as Abiel; he may be the Ner of 1 Chronicles 9:36, or a generation the line of 1 Samuel passes over"}],
+      "description": "Son of Zeror, a Benjaminite; grandfather of Saul and of Abner",
+      "summary": [
+        "\"Kish, the son of Abiel, the son of Zeror, the son of Becorath, the son of Aphiah, a Benjaminite, a man of valour\" (1 Samuel 9:1). \"Kish the father of Saul and Ner the father of Abner were sons of Abiel\" (14:51).",
+        "TIPNR keeps one record for him and for Jeiel, \"the father of Gibeon\", whose wife was Maacah and whose sons were Abdon, Zur, Kish, Baal, Ner, Nadab, Gedor, Ahio, Zecher and Mikloth (1 Chronicles 8:29-32; 9:35-38). The text does not say they are one man, and his links to Maacah and her sons are marked uncertain, as theirs are to him."
+      ],
+      "links": [
+        ["father", "9erwor@1Sa.9.1", ""],
+        ["partner", "ma3eakaah@1Ch.8.29", "?"],
+        ["child", "qiyx@1Sa.9.1", ""],
+        ["child", "neer@1Sa.14.50", ""],
+        ["child", "3abeddwon@1Ch.8.30", "?"],
+        ["child", "9wwr@1Ch.8.30", "?"],
+        ["child", "bba3al@1Ch.8.30", "?"],
+        ["child", "naadaab@1Ch.8.30", "?"],
+        ["child", "ggedwor@1Ch.8.31", "?"],
+        ["child", "2a7eywo@1Ch.8.31", "?"],
+        ["child", "zaekaer@1Ch.8.31", "?"],
+        ["child", "miqelwot@1Ch.8.32", "?"],
+        ["child", "ggibe3won@Jos.9.3", "f"]
+      ]
+    },
+    {
+      "key": "9erwor@1Sa.9.1",
+      "name": "Zeror",
+      "description": "Son of Becorath, great-grandfather of Saul",
+      "summary": [
+        "Father of Abiel, in the line of Kish, Saul's father (1 Samuel 9:1)."
+      ]
+    },
+    {
+      "key": "bbekworat@1Sa.9.1",
+      "name": "Becorath",
+      "description": "Son of Aphiah, forefather of Saul",
+      "summary": [
+        "Father of Zeror, in the line of Kish, Saul's father (1 Samuel 9:1)."
+      ]
+    },
+    {
+      "key": "2eapiy7a@1Sa.9.1",
+      "name": "Aphiah",
+      "description": "Forefather of Saul, the last named in Kish's line",
+      "summary": [
+        "\"The son of Aphiah, a Benjaminite\": the last named of the forefathers of Kish, Saul's father (1 Samuel 9:1)."
+      ]
+    },
+    {
+      "key": "3abeddwon@1Ch.8.30",
+      "name": "Abdon",
+      "description": "Firstborn of the father of Gibeon and Maacah, of Benjamin",
+      "summary": [
+        "Firstborn son of the father of Gibeon (Jeiel) and Maacah his wife, who lived in Gibeon (1 Chronicles 8:29-30; 9:35-36)."
+      ],
+      "unlink": [["father", "2eabiy2eel@1Sa.9.1"]],
+      "link": [["father", "2eabiy2eel@1Sa.9.1", "?"]]
+    },
+    {
+      "key": "9wwr@1Ch.8.30",
+      "name": "Zur",
+      "description": "Son of the father of Gibeon and Maacah, of Benjamin",
+      "summary": [
+        "Son of the father of Gibeon (Jeiel) and Maacah his wife, who lived in Gibeon (1 Chronicles 8:29-30; 9:35-36). He is not Zur the Midianite king."
+      ],
+      "unlink": [["father", "2eabiy2eel@1Sa.9.1"]],
+      "link": [["father", "2eabiy2eel@1Sa.9.1", "?"]]
+    },
+    {
+      "key": "bba3al@1Ch.8.30",
+      "name": "Baal",
+      "description": "Son of the father of Gibeon and Maacah, of Benjamin",
+      "summary": [
+        "Son of the father of Gibeon (Jeiel) and Maacah his wife, who lived in Gibeon (1 Chronicles 8:29-30; 9:35-36)."
+      ],
+      "unlink": [["father", "2eabiy2eel@1Sa.9.1"]],
+      "link": [["father", "2eabiy2eel@1Sa.9.1", "?"]]
+    },
+    {
+      "key": "naadaab@1Ch.8.30",
+      "name": "Nadab",
+      "description": "Son of the father of Gibeon and Maacah, of Benjamin",
+      "summary": [
+        "Son of the father of Gibeon (Jeiel) and Maacah his wife, who lived in Gibeon (1 Chronicles 8:29-30; 9:35-36)."
+      ],
+      "unlink": [["father", "2eabiy2eel@1Sa.9.1"]],
+      "link": [["father", "2eabiy2eel@1Sa.9.1", "?"]]
+    },
+    {
+      "key": "ggedwor@1Ch.8.31",
+      "name": "Gedor",
+      "description": "Son of the father of Gibeon and Maacah, of Benjamin",
+      "summary": [
+        "Son of the father of Gibeon (Jeiel) and Maacah his wife, who lived in Gibeon (1 Chronicles 8:29-31; 9:35-37)."
+      ],
+      "unlink": [["father", "2eabiy2eel@1Sa.9.1"]],
+      "link": [["father", "2eabiy2eel@1Sa.9.1", "?"]]
+    },
+    {
+      "key": "2a7eywo@1Ch.8.31",
+      "name": "Ahio",
+      "description": "Son of the father of Gibeon and Maacah, of Benjamin",
+      "summary": [
+        "Son of the father of Gibeon (Jeiel) and Maacah his wife, who lived in Gibeon (1 Chronicles 8:29-31; 9:35-37). He is not Ahio the son of Abinadab, who drove the cart of the ark."
+      ],
+      "unlink": [["father", "2eabiy2eel@1Sa.9.1"]],
+      "link": [["father", "2eabiy2eel@1Sa.9.1", "?"]]
+    },
+    {
+      "key": "zaekaer@1Ch.8.31",
+      "name": "Zecher",
+      "names": [{"name": "Zechariah", "kind": "spelling", "note": "the full form: 1 Chronicles 9:37, where the same list in 8:31 has Zecher"}],
+      "description": "Son of the father of Gibeon and Maacah, of Benjamin",
+      "summary": [
+        "Son of the father of Gibeon (Jeiel) and Maacah his wife, who lived in Gibeon (1 Chronicles 8:29-31); Zechariah in 9:37."
+      ],
+      "unlink": [["father", "2eabiy2eel@1Sa.9.1"]],
+      "link": [["father", "2eabiy2eel@1Sa.9.1", "?"]]
+    },
+    {
+      "key": "miqelwot@1Ch.8.32",
+      "name": "Mikloth",
+      "description": "Son of the father of Gibeon and Maacah, father of Shimeah; of Benjamin",
+      "summary": [
+        "Son of the father of Gibeon (Jeiel) and Maacah his wife. He fathered Shimeah (Shimeam), and they lived in Jerusalem opposite their kinsmen (1 Chronicles 8:29-32; 9:35-38)."
+      ],
+      "unlink": [["father", "2eabiy2eel@1Sa.9.1"]],
+      "link": [["father", "2eabiy2eel@1Sa.9.1", "?"]]
+    },
+    {
+      "key": "miykaah@2Sa.9.12",
+      "name": "Micah",
+      "names": [{"name": "Mica", "kind": "spelling", "note": "2 Samuel 9:12, Mephibosheth's young son; Micah in 1 Chronicles 8:34-35"}],
+      "description": "Son of Mephibosheth, grandson of Jonathan; through him Saul's line went on",
+      "summary": [
+        "\"Mephibosheth had a young son whose name was Mica\" when David took him to eat at his table (2 Samuel 9:12).",
+        "\"The son of Jonathan was Merib-baal, and Merib-baal fathered Micah. The sons of Micah: Pithon, Melech, Tarea and Ahaz\", whose line runs down to Ulam's sons, mighty men and archers, 150 in all (1 Chronicles 8:34-40; 9:40-44)."
+      ]
+    },
+    {
+      "key": "ppiytwon@1Ch.8.35",
+      "name": "Pithon",
+      "description": "Son of Micah, great-grandson of Jonathan son of Saul",
+      "summary": [
+        "First of the sons of Micah, the son of Merib-baal (Mephibosheth), Jonathan's son (1 Chronicles 8:34-35; 9:40-41)."
+      ]
+    },
+    {
+      "key": "maelaeke@1Ch.8.35",
+      "name": "Melech",
+      "description": "Son of Micah, great-grandson of Jonathan son of Saul",
+      "summary": [
+        "Son of Micah, the son of Merib-baal (Mephibosheth), Jonathan's son (1 Chronicles 8:34-35; 9:40-41)."
+      ]
+    },
+    {
+      "key": "tta2earee3a@1Ch.8.35",
+      "name": "Tarea",
+      "names": [{"name": "Tahrea", "kind": "spelling", "note": "1 Chronicles 9:41, where the same line in 8:35 has Tarea, the son of Micah"}],
+      "description": "Son of Micah, great-grandson of Jonathan son of Saul",
+      "summary": [
+        "Son of Micah, the son of Merib-baal (Mephibosheth), Jonathan's son (1 Chronicles 8:34-35); Tahrea in 9:41."
+      ]
+    },
+    {
+      "key": "2aa7aaz@1Ch.8.35",
+      "name": "Ahaz",
+      "description": "Son of Micah, of Jonathan's line, through whom Saul's house went on",
+      "summary": [
+        "Son of Micah, Mephibosheth's son. He fathered Jehoaddah (Jarah in 9:42), whose line runs down to the sons of Ulam (1 Chronicles 8:35-40; 9:41-44). 9:41 does not name him among Micah's sons, but goes on \"Ahaz fathered Jarah\" (9:42). He is not Ahaz king of Judah."
+      ]
+    },
+    {
+      "key": "2ea7iyyaahww@1Ch.2.25",
+      "name": "Ahijah",
+      "note": "TIPNR gave him and his brothers a mother it inferred, who is dropped.",
+      "description": "Son of Jerahmeel, of Judah",
+      "summary": [
+        "Last named of the sons of Jerahmeel, the firstborn of Hezron: \"Ram the firstborn, Bunah, Oren, Ozem and Ahijah\" (1 Chronicles 2:25). The next verse goes on \"Jerahmeel also had another wife\", and the name may be read as his first wife's."
+      ],
+      "unlink": [["mother", "a-wife-of-jerahmeel@1Ch.2.26"]]
+    },
+    {
+      "key": "bbwwnaah@1Ch.2.25",
+      "name": "Bunah",
+      "note": "TIPNR gave him and his brothers a mother it inferred, who is dropped.",
+      "description": "Son of Jerahmeel, of Judah",
+      "summary": [
+        "Son of Jerahmeel, the firstborn of Hezron (1 Chronicles 2:25)."
+      ],
+      "unlink": [["mother", "a-wife-of-jerahmeel@1Ch.2.26"]]
+    },
+    {
+      "key": "2oraen@1Ch.2.25",
+      "name": "Oren",
+      "note": "TIPNR gave him and his brothers a mother it inferred, who is dropped.",
+      "description": "Son of Jerahmeel, of Judah",
+      "summary": [
+        "Son of Jerahmeel, the firstborn of Hezron (1 Chronicles 2:25)."
+      ],
+      "unlink": [["mother", "a-wife-of-jerahmeel@1Ch.2.26"]]
+    },
+    {
+      "key": "2o9aem@1Ch.2.25",
+      "name": "Ozem",
+      "note": "TIPNR gave him and his brothers a mother it inferred, who is dropped.",
+      "description": "Son of Jerahmeel, of Judah",
+      "summary": [
+        "Son of Jerahmeel, the firstborn of Hezron (1 Chronicles 2:25). He is not Ozem the son of Jesse."
+      ],
+      "unlink": [["mother", "a-wife-of-jerahmeel@1Ch.2.26"]]
+    },
+    {
+      "key": "3ea6aaraah@1Ch.2.26",
+      "name": "Atarah",
+      "description": "Jerahmeel's other wife, mother of Onam",
+      "summary": [
+        "\"Jerahmeel also had another wife, whose name was Atarah; she was the mother of Onam\" (1 Chronicles 2:26)."
+      ]
+    },
+    {
+      "key": "2wonaam@1Ch.2.26",
+      "name": "Onam",
+      "description": "Son of Jerahmeel by Atarah; father of Shammai and Jada",
+      "summary": [
+        "Son of Jerahmeel by his other wife Atarah, and father of Shammai and Jada, whose line runs to Sheshan and his Egyptian servant Jarha (1 Chronicles 2:26, 28-35). He is not Onam the Horite (Genesis 36:23)."
+      ]
+    },
+    {
+      "key": "hwodiyyaah@1Ch.4.19",
+      "name": "Hodiah",
+      "note": "TIPNR gave Hodiah and Naham a father it inferred, who is dropped.",
+      "description": "Of Judah, named with \"the sister of Naham\" in 1 Chronicles 4:19",
+      "summary": [
+        "\"The sons of the wife of Hodiah, the sister of Naham, were the father of Keilah the Garmite and Eshtemoa the Maacathite\" (1 Chronicles 4:19). The verse may make Hodiah the wife, and Naham's sister, as TIPNR has it, or the husband of Naham's sister. TIPNR takes Hodiah's husband to be Ishbah (4:17)."
+      ],
+      "unlink": [["father", "father-of-hodiah@1Ch.4.19"], ["sibling", "na7am@1Ch.4.19"]],
+      "link": [["sibling", "na7am@1Ch.4.19", "?"]]
+    },
+    {
+      "key": "na7am@1Ch.4.19",
+      "name": "Naham",
+      "note": "TIPNR gave Naham and Hodiah a father it inferred, who is dropped.",
+      "description": "Of Judah, whose sister's sons are named in 1 Chronicles 4:19",
+      "summary": [
+        "\"The sons of the wife of Hodiah, the sister of Naham, were the father of Keilah the Garmite and Eshtemoa the Maacathite\" (1 Chronicles 4:19)."
+      ],
+      "unlink": [["father", "father-of-hodiah@1Ch.4.19"], ["sibling", "hwodiyyaah@1Ch.4.19"]],
+      "link": [["sibling", "hwodiyyaah@1Ch.4.19", "?"]]
     }
   ]
 }

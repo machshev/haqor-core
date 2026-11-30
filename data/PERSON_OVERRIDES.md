@@ -554,3 +554,21 @@ the name some read in Song of Songs 6:12.
   where "the sons of Mahol" are Heman, Calcol and Darda (4:31).
 - **Azariah "the son of Zadok"** (4:2) keeps Azariah the son of Ahimaaz,
   Zadok's son (1 Chronicles 6:9), as TIPNR has him.
+
+The rest of the records TIPNR dates to the united monarchy: Saul's
+forefathers (1 Samuel 9:1), the house of the father of Gibeon (1 Chronicles
+8:29-32; 9:35-38), Micah son of Mephibosheth and his sons, and the sons of
+Jerahmeel (2:25-26).
+
+- **Abiel** keeps Jeiel, "the father of Gibeon", as a name he perhaps bore
+  (see Moses to Saul); his links to Maacah and to the sons of the father of
+  Gibeon, and theirs to him, are marked uncertain, as Kish's and Ner's to
+  Maacah already were.
+- **Jerahmeel's first wife** is not named. TIPNR made one, as mother of
+  Ram, Bunah, Oren, Ozem and Ahijah, from "Jerahmeel also had another wife"
+  (1 Chronicles 2:26); she is dropped. Ahijah, the last named in 2:25, may be
+  read as the first wife.
+- **Hodiah and Naham** had a father TIPNR inferred to make them siblings,
+  from "the wife of Hodiah, the sister of Naham" (1 Chronicles 4:19), which
+  may make Hodiah the wife or her husband. The father is dropped and the
+  sibling link marked uncertain.

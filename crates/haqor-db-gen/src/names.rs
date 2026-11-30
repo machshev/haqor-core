@@ -1930,6 +1930,23 @@ mod tests {
             ),
             0
         );
+        // Every record TIPNR dates to the united monarchy is described by
+        // hand, and the wife of Jerahmeel and father of Hodiah it inferred
+        // are gone.
+        assert_eq!(
+            count(
+                "SELECT count(*) FROM name_entity WHERE kind <> 'place' \
+                 AND description LIKE '%living at the time of United Monarchy%'"
+            ),
+            0
+        );
+        assert_eq!(
+            count(
+                "SELECT count(*) FROM name_entity WHERE name IN ('a wife of Jerahmeel', \
+                 'father of Hodiah')"
+            ),
+            0
+        );
         // Solomon's officials and officers (1 Kings 4), the wise men he
         // surpassed (4:31) and Agur (Proverbs 30:1) are described by hand;
         // the mother TIPNR inferred for his daughters is gone.
