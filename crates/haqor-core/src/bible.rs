@@ -11651,10 +11651,7 @@ mod tests {
 
         // In 1 Corinthians 2:10 the SEDRA homograph is a wave. The reader
         // follows the reviewed occurrence to the verb "reveal".
-        let (article, _, lexeme) = bible
-            .haqor_lexicon_entry_at(46, 2, 10, 2)
-            .unwrap()
-            .unwrap();
+        let (article, _, lexeme) = bible.haqor_lexicon_entry_at(46, 2, 10, 2).unwrap().unwrap();
         assert_eq!(article, "glh");
         assert_eq!(lexeme, Some(6));
         assert_eq!(
