@@ -28,8 +28,15 @@ Each journey has a `name`, a `summary` of a sentence or two, and its `stops`:
 A journey gives its stops, not its way. The app draws a land leg along the
 highways of its own map data where the leg keeps to them (Itiner-e's Roman
 roads, and its own down the Euphrates and up the Balikh: see
-`tool/build_roads.dart` in the app), and straight where no road runs near or
-the road goes far round; a sea leg follows its `via`.
+`tool/build_roads.dart` in the app). Where no road runs near, the road goes
+far round, or the leg is short, it is drawn along a trail the app works out
+ahead of time over the lie of the land (`tool/build_trails.dart`): the way a
+traveller on foot would take by the heights of the ground, keeping to the
+valleys and level ground and onto a highway where one serves, round the sea
+and the lakes. Legs under two kilometres, and any whose straight line crosses
+the sea, stay straight. A sea leg follows its `via`. Changing a stop's place
+or position means rebuilding the app's trails (`tool/build-trails.sh`) after
+syncing the database.
 
 A build fails if a stop's key matches no place record, its name differs, the
 place has no position, or its `ref` cannot be read. An Old Testament stop's
