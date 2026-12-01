@@ -266,40 +266,6 @@
     {
       "evidence": [
         {
-          "locator": "s.v. בַּר II",
-          "note": "Targ. Gen. IV, 25.",
-          "source": "jastrow-1903"
-        },
-        {
-          "locator": "SEM000017 bn [son]; ARM004339 bn [son]",
-          "source": "anderson-moser-2024"
-        }
-      ],
-      "form": "בַּר, בְּרָא",
-      "gloss": "son, offspring",
-      "id": "arc-bar",
-      "lang": "arc",
-      "relation": "cognate",
-      "translit": "bar, bərā"
-    },
-    {
-      "evidence": [
-        {
-          "locator": "s.v. בְּרַת I",
-          "note": "Targ. Gen. XXX, 21.",
-          "source": "jastrow-1903"
-        }
-      ],
-      "form": "בְּרַת, בְּרַתָּא",
-      "gloss": "daughter, child, issue",
-      "id": "arc-berat",
-      "lang": "arc",
-      "relation": "cognate",
-      "translit": "bərat, bərattā"
-    },
-    {
-      "evidence": [
-        {
           "locator": "s.v. בִּנְיָנָא; s.v. בִּנְיָן",
           "note": "Targ. Koh. III, 3.",
           "source": "jastrow-1903"
@@ -540,11 +506,11 @@
   ],
   "gloss": "build, build up; son, daughter: the children who build a house",
   "id": "bnh",
-  "note": "The corpus keys the verb בנה (BDB b.cb.aa), and BDB files בֵּן (b.ca.aa) and בַּת (b.ca.at) under no root; they are kept here on scripture’s joining of son and house and on the cognates, which pair bn and bny in every branch (Anderson–Moser list them as separate roots SEM000015–17). Aramaic בַּר (xb.al.ab) is taken as the same word as בֵּן because its plural is built on bn (בְּנֵי, בְּנוֹהִי); Hebrew בַּר (b.cv.ac, Psa 2:12; Pro 31:2) likewise. Key counts are inflated by spelling: xb.al.ab is double-filed on about 1,800 Hebrew בְּנֵי tokens, b.cv.ac on בַּר “grain” (Amo 5:11; 8:6; Psa 72:16) and בְּרִי “moisture” (Job 37:11), b.cb.aa takes about 90 tokens of בְּנוֹת “daughters of” and בָּנוּ “us”, and b.ca.at takes infinitives לִבְנוֹת (Jer 1:10 is cited under the verb). Psa 2:12 נַשְּׁקוּ־בַר is read “kiss the son” from v. 7; the Septuagint has δράξασθε παιδείας and gives no Greek bridge. The Peshitta words are not keyed in BDB. Proper names of the root have no entries yet: Benaiah (b.cb.ag), Bani (b.cb.ad), Binnui (b.cb.ac), Bunni (b.cb.ae), Ibneiah and Ibnijah (b.cb.ak, b.cb.al), Mebunnai (b.cb.an), Ben-oni (b.ca.ad), Ben-hadad, Ben-ammi and the other בֶּן־ names (b.ca.ab–b.ca.as); Jabneel and Jabneh (b.cb.ai, b.cb.aj) are places. Benjamin is in names/benjamin.json. γέεννα, which Thayer derives through בְּנֵי הִנֹּם, is a loan of גֵּי הִנֹּם and belongs with גיא. The Gen 6 doctrine item and the reading of Psa 82:6 as Israel’s judges are judgment calls for review. Ge’ez has no bn “son” (it uses wald) and is not cited.",
+  "note": "The corpus keys the verb בנה (BDB b.cb.aa), and BDB files בֵּן (b.ca.aa) and בַּת (b.ca.at) under no root; they are kept here on scripture’s joining of son and house and on the cognates, which pair bn and bny in every branch (Anderson–Moser list them as separate roots SEM000015–17). Aramaic and Syriac בַּר “son” and ܒܪܬܐ “daughter”, and Hebrew בַּר (Psa 2:12; Pro 31:2), are in the entry בר: no older root is shown that joins r to n, and they meet בֵּן only in meaning. Their plurals are spelled with בנ (בְּנֵי, בְּנוֹהִי; ܒܢܝܐ, ܒܢܬܐ) and are kept here as words of their own; BDB keys the Aramaic plural with בַּר as xb.al.ab, which is held here on the plural. Key counts are inflated by spelling: xb.al.ab is double-filed on about 1,800 Hebrew בְּנֵי tokens, b.cb.aa takes about 90 tokens of בְּנוֹת “daughters of” and בָּנוּ “us”, and b.ca.at takes infinitives לִבְנוֹת (Jer 1:10 is cited under the verb). The Peshitta words are not keyed in BDB. Proper names of the root have no entries yet: Benaiah (b.cb.ag), Bani (b.cb.ad), Binnui (b.cb.ac), Bunni (b.cb.ae), Ibneiah and Ibnijah (b.cb.ak, b.cb.al), Mebunnai (b.cb.an), Ben-oni (b.ca.ad), Ben-hadad, Ben-ammi and the other בֶּן־ names (b.ca.ab–b.ca.as); Jabneel and Jabneh (b.cb.ai, b.cb.aj) are places. Benjamin is in names/benjamin.json. γέεννα, which Thayer derives through בְּנֵי הִנֹּם, is a loan of גֵּי הִנֹּם and belongs with גיא. The Gen 6 doctrine item and the reading of Psa 82:6 as Israel’s judges are judgment calls for review. Ge’ez has no bn “son” (it uses wald) and is not cited.",
   "root": "בנה",
   "status": "reviewed",
   "reviewed": "2026-11-21",
-  "summary": "בָּנָה is to build: an altar, a house, a city, Yahweh’s temple, and to build again what lies in ruins (Gen 8:20; 1Ki 6:1; Amo 9:11); since a house is also a family, to build a man’s house is to raise up his children (Deu 25:9; Rut 4:11), and to “be built” (niphal) is to gain children (Gen 16:2; 30:3). בֵּן, son, and בַּת, daughter, are those children: a son or descendant, the young of an animal, and by a Hebrew idiom anyone belonging to a people, a kind, an age or a fate (בְּנֵי יִשְׂרָאֵל, Num 10:28; בֶּן־שָׁנָה “a year old”, Lev 23:12); Aramaic has בַּר, plural בְּנֵי. Yahweh joins the two words in his promise to David, “Yahweh will make you a house … he shall build a house for my name … I will be to him a father and he shall be to me a son” (2Sa 7:11–14), which Hebrews applies to Jesus (Heb 1:5). Every branch of the Semitic languages has both b‑n‑y “build” and bn “son”, bnt “daughter”, and Arabic files ibn “son” under banā “build”; that scripture joins them is plain, but no text shows “son” being formed from “build”.",
+  "summary": "בָּנָה is to build: an altar, a house, a city, Yahweh’s temple, and to build again what lies in ruins (Gen 8:20; 1Ki 6:1; Amo 9:11); since a house is also a family, to build a man’s house is to raise up his children (Deu 25:9; Rut 4:11), and to “be built” (niphal) is to gain children (Gen 16:2; 30:3). בֵּן, son, and בַּת, daughter, are those children: a son or descendant, the young of an animal, and by a Hebrew idiom anyone belonging to a people, a kind, an age or a fate (בְּנֵי יִשְׂרָאֵל, Num 10:28; בֶּן־שָׁנָה “a year old”, Lev 23:12); Aramaic and Syriac say בַּר for a son (in the entry בר), but spell the plurals with בנ: בְּנֵי (Ezr 6:16), ܒܢܝܐ and ܒܢܬܐ (2Co 6:18), which are kept here. Yahweh joins the two words in his promise to David, “Yahweh will make you a house … he shall build a house for my name … I will be to him a father and he shall be to me a son” (2Sa 7:11–14), which Hebrews applies to Jesus (Heb 1:5). Every branch of the Semitic languages has both b‑n‑y “build” and bn “son”, bnt “daughter”, and Arabic files ibn “son” under banā “build”; that scripture joins them is plain, but no text shows “son” being formed from “build”.",
   "tags": [
     "family",
     "building",
@@ -564,8 +530,7 @@
         "akk-binu",
         "uga-bn",
         "phn-bn",
-        "sab-bn",
-        "arc-bar"
+        "sab-bn"
       ],
       "gender": "m",
       "gloss": "son; child, descendant; young of an animal; one belonging to a kind, an age or a fate",
@@ -1094,8 +1059,7 @@
         "akk-bintu",
         "uga-bt",
         "phn-bt",
-        "sab-bn",
-        "arc-berat"
+        "sab-bn"
       ],
       "gender": "f",
       "gloss": "daughter; woman of a people; a city and its people; a town’s village; one marked by an age or quality",
@@ -1714,7 +1678,6 @@
         "xb.al.ab"
       ],
       "cognate_ids": [
-        "arc-bar",
         "ar-ibn",
         "akk-binu",
         "uga-bn",
@@ -1722,44 +1685,14 @@
         "sab-bn"
       ],
       "gender": "m",
-      "gloss": "son; (pl. בְּנֵי) children; one of a kind or an age",
-      "greek": [
-        {
-          "evidence": [
-            {
-              "locator": "Dan.7.13, כְּבַר אֱנָשׁ → ὡς υἱὸς ἀνθρώπου (MACULA alignment)",
-              "source": "macula-lxx"
-            },
-            {
-              "note": "Dan 7:13: the Son of man coming on the clouds of heaven.",
-              "ref": "Mat.26.64"
-            },
-            {
-              "note": "On the cloud one sat like a son of man.",
-              "ref": "Rev.14.14"
-            }
-          ],
-          "gloss": "son",
-          "lemma": "υἱός"
-        }
-      ],
+      "gloss": "sons, children (the plural beside singular בַּר); those of a kind or company",
       "lang": "arc",
-      "lemma": "בַּר",
+      "lemma": "בְּנִין",
       "pos": "noun",
-      "root": "בר",
       "senses": [
         {
-          "definition": "A son of his father; in the plural, a man’s children.",
+          "definition": "The sons of a father, a man’s children: the plural Aramaic uses beside its singular בַּר.",
           "evidence": [
-            {
-              "note": "“And you, בְּרֵהּ, his son, Belshazzar, have not humbled your heart.”",
-              "ref": "Dan.5.22",
-              "role": "defining"
-            },
-            {
-              "note": "Zechariah בַר־עִדּוֹא, the son of Iddo.",
-              "ref": "Ezr.5.1"
-            },
             {
               "note": "To pray for the life of the king וּבְנוֹהִי, and of his sons: the plural from bn.",
               "ref": "Ezr.6.10",
@@ -1770,11 +1703,14 @@
               "ref": "Dan.6.25"
             }
           ],
-          "gloss": "son, children",
-          "id": "bar-son"
+          "gloss": "sons, children",
+          "id": "benin-sons",
+          "kin": [
+            "ben-children"
+          ]
         },
         {
-          "definition": "As in Hebrew, one belonging to a kind or company (sons of men, sons of the exile), the young of cattle, and one of a given age.",
+          "definition": "As in Hebrew, those belonging to a kind or company (sons of men, sons of the exile, the children of Israel), and the young of cattle.",
           "evidence": [
             {
               "note": "Wherever בְּנֵי־אֲנָשָׁא, men, dwell.",
@@ -1793,96 +1729,29 @@
               "note": "וּבְנֵי תוֹרִין, young bulls, for burnt offerings.",
               "ref": "Ezr.6.9",
               "role": "defining"
-            },
-            {
-              "note": "Darius received the kingdom כְּבַר שְׁנִין שִׁתִּין וְתַרְתֵּין, about sixty-two years old.",
-              "ref": "Dan.6.1",
-              "role": "defining"
-            },
-            {
-              "note": "The fourth is like בַר־אֱלָהִין, a son of the gods, in the king’s words.",
-              "ref": "Dan.3.25"
             }
           ],
-          "gloss": "one of a kind or company; the young of an animal; of an age",
-          "id": "bar-kind"
+          "gloss": "those of a kind or company; the young of cattle",
+          "id": "benin-kind",
+          "kin": [
+            "ben-member",
+            "ben-young"
+          ]
         },
         {
-          "definition": "In Daniel’s vision, one in human form, set against the beasts, who comes with the clouds of heaven to the Ancient of days and is given the kingdom; Jesus takes the title for himself.",
+          "definition": "The New Testament keeps the plural בְּנֵי in an Aramaic surname and translates it υἱοί.",
           "evidence": [
-            {
-              "note": "With the clouds of heaven came כְּבַר אֱנָשׁ, and he came to the Ancient of days, and there was given him dominion (v. 14).",
-              "ref": "Dan.7.13",
-              "role": "defining"
-            },
-            {
-              "note": "“You shall see the Son of man sitting at the right hand of power and coming on the clouds of heaven.”",
-              "ref": "Mat.26.64"
-            },
-            {
-              "note": "One like a son of man among the lampstands.",
-              "ref": "Rev.1.13"
-            }
-          ],
-          "gloss": "כְּבַר אֱנָשׁ, one like a son of man",
-          "id": "bar-enash"
-        },
-        {
-          "definition": "The New Testament keeps בַּר and its plural בְּנֵי in Aramaic surnames and translates them υἱός, υἱοί: scripture’s own gloss of the word.",
-          "evidence": [
-            {
-              "note": "Joseph, surnamed Barnabas, “which is, being interpreted, son (υἱός) of consolation”.",
-              "ref": "Act.4.36",
-              "role": "defining"
-            },
             {
               "note": "Boanerges, “which is, sons (υἱοί) of thunder”: the plural בְּנֵי; the Peshitta writes ܒܢܝ ܪܓܫܝ … ܒܢܝ ܪܥܡܐ.",
               "ref": "Mrk.3.17",
               "role": "defining"
-            },
-            {
-              "note": "Simon Βαριωνᾶ, son of Jonah.",
-              "ref": "Mat.16.17"
             }
           ],
-          "gloss": "בַּר in names, as the New Testament explains them",
-          "id": "bar-interpreted"
+          "gloss": "בְּנֵי in names, as the New Testament explains them",
+          "id": "benin-interpreted"
         }
       ],
-      "summary": "Scripture’s Aramaic for son. The singular is בַּר, but the plural is built on bn (בְּנֵי, בְּנוֹהִי), which shows it is the same word as Hebrew בֵּן. Used as בֵּן is: a son, the young of animals, men as “sons of man”, and age.",
-      "usage": {
-        "phrases": [
-          {
-            "evidence": [
-              {
-                "ref": "Dan.7.13",
-                "role": "defining"
-              },
-              {
-                "ref": "Dan.2.38"
-              },
-              {
-                "ref": "Dan.5.21"
-              }
-            ],
-            "gloss": "a son of man; men",
-            "phrase": "בַּר אֱנָשׁ, בְּנֵי אֲנָשָׁא"
-          },
-          {
-            "evidence": [
-              {
-                "ref": "Dan.2.25",
-                "role": "defining"
-              },
-              {
-                "ref": "Ezr.6.16"
-              }
-            ],
-            "gloss": "the sons of the exile, the returned exiles",
-            "phrase": "בְּנֵי גָלוּתָא"
-          }
-        ]
-      }
+      "summary": "Biblical Aramaic’s plural of son (בְּנֵי, בְּנוֹהִי, בְּנֵיהוֹן), spelled with בנ like Hebrew בָּנִים, while the singular is בַּר, in the entry בר. BDB keys singular and plural together as xb.al.ab, held here."
     },
     {
       "bdb": [
@@ -2145,42 +2014,6 @@
     },
     {
       "bdb": [
-        "b.cv.ac"
-      ],
-      "cognate_ids": [
-        "arc-bar"
-      ],
-      "gender": "m",
-      "gloss": "son (the Aramaic form, in Hebrew poetry)",
-      "lemma": "בַּר",
-      "pos": "noun",
-      "root": "בר",
-      "senses": [
-        {
-          "definition": "A son: the son of a mother’s womb and vows, and in Psalm 2 the king Yahweh calls his son, to whom the kings of the earth are to do homage.",
-          "evidence": [
-            {
-              "note": "“What, בְּרִי? and what, בַּר־בִּטְנִי, son of my womb? and what, בַּר־נְדָרָי, son of my vows?”",
-              "ref": "Pro.31.2",
-              "role": "defining"
-            },
-            {
-              "note": "נַשְּׁקוּ־בַר, kiss the son, lest he be angry; after “You are my son (בְּנִי)” in v. 7.",
-              "ref": "Psa.2.12"
-            }
-          ],
-          "gloss": "son",
-          "id": "son",
-          "kin": [
-            "ben-son",
-            "ben-god"
-          ]
-        }
-      ],
-      "summary": "Four times in Hebrew: three times in the words of king Lemuel’s mother (Pro 31:2) and in Psa 2:12. It is the Aramaic word for son used in Hebrew; in Psalm 2 it answers to “you are my son” (בְּנִי) of v. 7."
-    },
-    {
-      "bdb": [
         "b.cb.af"
       ],
       "cognate_ids": [
@@ -2293,7 +2126,6 @@
     },
     {
       "cognate_ids": [
-        "arc-bar",
         "ar-ibn",
         "akk-binu",
         "uga-bn",
@@ -2301,47 +2133,45 @@
         "sab-bn"
       ],
       "gender": "m",
-      "gloss": "son; (pl. ܒܢܝܐ) children; the young of an animal",
+      "gloss": "sons, children (the plural beside singular ܒܪܐ)",
       "lang": "syc",
-      "lemma": "בְּרָא",
+      "lemma": "בְּנַיָּא",
       "pos": "noun",
       "senses": [
         {
-          "definition": "A son of his father; Jesus as the beloved Son of God and as the son of man; in the plural, children; and the young of an animal.",
+          "definition": "Sons and children: those born of a father, and those who belong to God, to the kingdom or to a kind.",
           "evidence": [
             {
-              "note": "“This is ܒܪܝ ܚܒܝܒܐ, my beloved Son.”",
-              "ref": "Mat.3.17",
+              "note": "The peacemakers shall be called ܕܒܢܘܗܝ, his sons, God’s.",
+              "ref": "Mat.5.9",
               "role": "defining"
             },
             {
-              "note": "ܠܒܪܗ ܕܐܢܫܐ, the son of man, sitting at the right hand of power (Dan 7:13).",
-              "ref": "Mat.26.64",
-              "role": "defining"
+              "note": "ܒܢܝܗ, the sons of the kingdom, shall be cast into the outer darkness.",
+              "ref": "Mat.8.12"
             },
             {
-              "note": "Barnabas, interpreted ܒܪܐ ܕܒܘܝܐܐ, son of consolation.",
-              "ref": "Act.4.36"
+              "note": "“How often would I have gathered ܒܢܝܟܝ, your children.”",
+              "ref": "Mat.23.37"
+            },
+            {
+              "note": "“You shall be to me ܠܒܢܝܐ, sons, and daughters.”",
+              "ref": "2Co.6.18"
             },
             {
               "note": "ܒܢܝ ܪܥܡܐ, sons of thunder: the plural from bn.",
               "ref": "Mrk.3.17"
-            },
-            {
-              "note": "Zec 9:9: on a colt, ܒܪ ܐܬܢܐ, the young of an ass.",
-              "ref": "Mat.21.5"
             }
           ],
-          "gloss": "son; the Son of God; the son of man",
-          "id": "son-the-son-of",
+          "gloss": "sons, children",
+          "id": "syriac-sons",
           "kin": [
-            "ben-son",
-            "ben-young",
-            "bar-enash"
+            "ben-children",
+            "ben-member"
           ]
         }
       ],
-      "summary": "The Peshitta’s ܒܪܐ (brā), in about 660 verses, for υἱός and τέκνον; its plural ܒܢܝܐ (bnayyā) is built on bn, as Biblical Aramaic’s is."
+      "summary": "The Peshitta’s ܒܢܝܐ (bnayyā), for υἱοί and τέκνα: the plural of son beside singular ܒܪܐ, which is in the entry בר."
     },
     {
       "cognate_ids": [
@@ -2393,7 +2223,6 @@
     },
     {
       "cognate_ids": [
-        "arc-berat",
         "ar-bint",
         "akk-bintu",
         "uga-bt",
@@ -2401,37 +2230,37 @@
         "sab-bn"
       ],
       "gender": "f",
-      "gloss": "daughter",
+      "gloss": "daughters (the plural beside singular ܒܪܬܐ)",
       "lang": "syc",
-      "lemma": "בְּרַתָּא",
+      "lemma": "בְּנָתָא",
       "pos": "noun",
       "senses": [
         {
-          "definition": "A daughter, a woman of Abraham’s line, and Zion as a daughter.",
+          "definition": "Daughters: the women of a city or of a line, and those God receives as his own.",
           "evidence": [
             {
-              "note": "Zec 9:9: ܐܡܪܘ ܠܒܪܬ ܨܗܝܘܢ, say to the daughter of Zion.",
-              "ref": "Mat.21.5",
+              "note": "“You shall be to me sons and daughters.”",
+              "ref": "2Co.6.18",
               "role": "defining"
             },
             {
-              "note": "“This woman, a daughter of Abraham.”",
-              "ref": "Luk.13.16"
+              "note": "ܒܢܬ ܐܘܪܫܠܡ, daughters of Jerusalem: “weep not for me.”",
+              "ref": "Luk.23.28"
             },
             {
-              "note": "“You shall be to me sons and daughters.”",
-              "ref": "2Co.6.18"
+              "note": "Elizabeth was of ܒܢܬܗ, the daughters, of Aaron.",
+              "ref": "Luk.1.5"
             }
           ],
-          "gloss": "daughter; the daughter of Zion",
-          "id": "daughter-the-daughter-of",
+          "gloss": "daughters",
+          "id": "syriac-daughters",
           "kin": [
             "bat-daughter",
-            "bat-city"
+            "bat-woman"
           ]
         }
       ],
-      "summary": "The Peshitta’s ܒܪܬܐ (brattā), in about 39 verses, for θυγάτηρ."
+      "summary": "The Peshitta’s ܒܢܬܐ (bnātā), for θυγατέρες: the plural of daughter beside singular ܒܪܬܐ, which is in the entry בר."
     },
     {
       "cognate_ids": [
@@ -2510,48 +2339,6 @@
         }
       ],
       "summary": "The Peshitta’s ܒܢܝܐ (bannāyā), in 5 verses, the builders of Psa 118:22 and the builder of the house in Heb 3:3."
-    },
-    {
-      "lemma": "בַּרשָעתָֿא",
-      "lang": "syc",
-      "root": "בר",
-      "sedra_root": 314,
-      "pos": "adverb",
-      "gloss": "immediately",
-      "senses": [
-        {
-          "id": "syriac-immediately",
-          "gloss": "immediately",
-          "definition": "Without delay, as Jesus speaks when the disciples cry out.",
-          "evidence": [
-            {
-              "ref": "Mat.14.27",
-              "role": "defining"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "בַּר־חֵארֵא",
-      "lang": "syc",
-      "root": "בר",
-      "sedra_root": 314,
-      "pos": "noun",
-      "gloss": "free person",
-      "senses": [
-        {
-          "id": "syriac-free-person",
-          "gloss": "free person",
-          "definition": "A person who is free. Paul pairs the free person with the slave when he names those who share in the Messiah.",
-          "evidence": [
-            {
-              "ref": "Col.3.11",
-              "role": "defining"
-            }
-          ]
-        }
-      ]
     }
   ]
 }
