@@ -111,7 +111,7 @@ of the word says which form it takes; `5` after a letter marks one written
 in the other form. `0` parts a bare letter from the same letter after it,
 which would otherwise read as one letter with dagesh; `1` is rafe; `8` puts a
 second vowel on a letter after the grapheme joiner (`יְרוּשָׁלַ͏ִם` →
-`yerwwxaala8im`); a ש with no dot is `j`. A space is `-` and maqaf `--`.
+`yerwwxaala8im`); a ש with no dot is `j`. A space is `-` and maqaf `--`. A literal hyphen in a Syriac compound is `4`.
 Cantillation and meteg are not part of the word and are left out.
 
 ## An entry

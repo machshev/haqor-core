@@ -773,8 +773,8 @@ pub fn verses_of(db: &Connection) -> Result<HashSet<i64>> {
 // takes Maltese `x`; the vowels are runs of `a e i o u`, one run per
 // consonant. Dagesh doubles its consonant's letter; `0` parts two letters
 // that would otherwise read as one with dagesh; `1` is rafe; a space is `-`
-// and maqaf `--`. Cantillation, meteg and the grapheme joiner are not part of
-// the word and are left out. The table is in the README.
+// and maqaf `--`. A literal hyphen in a Syriac compound is `4`. Cantillation, meteg
+// and the grapheme joiner are left out. The table is in the README.
 // ---------------------------------------------------------------------------
 
 const SHIN_DOT: char = '\u{05C1}';
@@ -924,6 +924,7 @@ enum Piece {
     Letter(Letter),
     Space,
     Maqaf,
+    Hyphen,
 }
 
 /// The id of a pointed word (`נֶפֶשׁ` → `naepaex`): every consonant and point
@@ -940,6 +941,7 @@ pub fn word_id(word: &str) -> Result<String> {
         match c {
             ' ' => pieces.push(Piece::Space),
             MAQAF => pieces.push(Piece::Maqaf),
+            '-' => pieces.push(Piece::Hyphen),
             SHIN_DOT | SIN_DOT => match last {
                 Some(l) if l.base == 'ש' && l.dot.is_none() => l.dot = Some(c),
                 _ => bail!("`{word}`: a shin or sin dot off a ש"),
@@ -983,6 +985,7 @@ pub fn word_id(word: &str) -> Result<String> {
         match piece {
             Piece::Space => out.push('-'),
             Piece::Maqaf => out.push_str("--"),
+            Piece::Hyphen => out.push('4'),
             Piece::Letter(l) => {
                 let ends_word = !matches!(pieces.get(i + 1), Some(Piece::Letter(_)));
                 let has_final = FINAL_FORMS.iter().any(|(_, b)| *b == l.base);
@@ -1031,6 +1034,11 @@ pub fn word_of_id(id: &str) -> Result<String> {
     let mut i = 0;
     while i < chars.len() {
         let c = chars[i];
+        if c == '4' {
+            pieces.push(Piece::Hyphen);
+            i += 1;
+            continue;
+        }
         if c == '-' {
             let run = chars[i..].iter().take_while(|&&d| d == '-').count();
             pieces.push(match run {
@@ -1101,6 +1109,7 @@ pub fn word_of_id(id: &str) -> Result<String> {
         match piece {
             Piece::Space => out.push(' '),
             Piece::Maqaf => out.push(MAQAF),
+            Piece::Hyphen => out.push('-'),
             Piece::Letter(l) => {
                 let ends_word = !matches!(pieces.get(i + 1), Some(Piece::Letter(_)));
                 // `final_form` holds whether the id flipped the form its place calls for.
@@ -1872,8 +1881,8 @@ fn check_lexicon_with_registered_forms(
     // One article per person per name: two workers drafting the same bearer's
     // name split its occurrences between them. A person may bear two names
     // (Abram, Abraham), or two names of one spelling (Shomer שֹׁמֵר and Shemer
-    // שֶׁמֶר, 1Ch 7:32, 34), so the pointed name is part of the key.
-    let mut bearers: HashMap<(String, &str), &str> = HashMap::new();
+    // שֶׁמֶר, 1Ch 7:32, 34). Each language has its own pointed name articles.
+    let mut bearers = HashMap::new();
     let mut name_ids = HashSet::new();
     for name in &lexicon.names {
         if !name_ids.insert(name.id.as_str()) {
@@ -1881,7 +1890,8 @@ fn check_lexicon_with_registered_forms(
         }
         let pointed = crate::normalize_surface(&name.name);
         for key in &name.people {
-            if let Some(other) = bearers.insert((pointed.clone(), key), &name.id) {
+            let bearer = (name.lang.as_deref(), pointed.clone(), key);
+            if let Some(other) = bearers.insert(bearer, &name.id) {
                 checker.fault(
                     &format!("{NAMES_DIR}/{}.json", name.id),
                     format_args!("`{key}` already bears this name in `{other}`: merge the two"),
@@ -2864,6 +2874,12 @@ mod tests {
             .replace(r#""name": "נָפִישׁ""#, r#""name": "נֶפֶשׁ""#)
             .replace(r#""id": "naapiyx-2""#, r#""id": "naepaex""#);
         assert_eq!(names(&other).unwrap().names, 2);
+        // Rafe distinguishes the Syriac article ID but is dropped in lookup.
+        let syriac = NAME
+            .replace("נָפִישׁ", "נָפִֿישׁ")
+            .replace(r#""id": "naapiyx""#, r#""id": "naapi1yx", "lang": "syc""#);
+        assert_eq!(names(&syriac).unwrap().names, 2);
+        assert!(names(&syriac.replace(r#", "lang": "syc""#, "")).is_err());
     }
 
     #[test]
@@ -3489,6 +3505,7 @@ mod tests {
             ("חִנְנִי", "7ineniy"),
             ("בְּאֵר שֶׁבַע", "bbe2eer-xaeba3"),
             ("בְּלִי־מָה", "bbeliy--maah"),
+            ("רַבֿ-כֻומרָא", "rab14kuwmraa2"),
             ("יִשָּׂשכָר", "yiccaajkaar"),
             ("שלֵימָונ", "jleeymaawn5"),
             ("עַמּוּד", "3ammwwd"),
