@@ -292,9 +292,9 @@ Syriac name articles, for Balaam and Beor.
 1 John has 105 verse reviews across five chapters. Each of its 1,672
 English spans selects one Aramaic word, and all 1,547 source positions give
 the pointed surface, contextual English, root, lemma, article ID and
-zero-based word index. The report lists one missing target at one
-position: the noun error, מַטעיָנֻותָֿא (4:6), at slot 5 of the existing
-article for טעא.
+zero-based word index. The report lists the one target that was missing,
+at one position: the noun error, מַטעיָנֻותָֿא (4:6), now entered at slot 5
+of the article for טעא.
 [1 John verse reviews](../Haqor-Review/peshitta/62) ·
 [1 John missing-entry report](../../doc/lexicon/1-john-missing-entries.tsv)
 
@@ -13145,9 +13145,11 @@ Source checks for 2 Peter 3:
   is not from it — from the truth.
 - Four lexemes that had no corpus precedent link to existing articles:
   the anointing (2:20, 2:27) to mx7#8, the begetter (5:1) to yld#15 and
-  his walkings (2:6) to hlk#9. The noun error, מַטעיָנֻותָֿא (4:6, SEDRA
-  1263), is not yet entered; its link points to 632#5, after the five
-  Syriac words already in the article for טעא, and the report records it.
+  his walkings (2:6) to hlk#9. The noun error, מַטעיָנֻותָֿא (4:6, SEDRA
+  1263), was not yet in the lexicon; its link points to 632#5, after the
+  five Syriac words already in the article for טעא, where it is now
+  entered, and the report records it. Its lemma follows SEDRA's
+  lexeme form, with rafe before qamats on the taw.
 
 <details>
 <summary>Earlier 1 John translation notes, before the single-word alignment review</summary>
