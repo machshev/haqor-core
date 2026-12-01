@@ -289,6 +289,15 @@ Syriac name articles, for Balaam and Beor.
 [2 Peter verse reviews](../Haqor-Review/peshitta/61) ·
 [2 Peter missing-entry report](../../doc/lexicon/2-peter-missing-entries.tsv)
 
+1 John has 105 verse reviews across five chapters. Each of its 1,672
+English spans selects one Aramaic word, and all 1,547 source positions give
+the pointed surface, contextual English, root, lemma, article ID and
+zero-based word index. The report lists one missing target at one
+position: the noun error, מַטעיָנֻותָֿא (4:6), at slot 5 of the existing
+article for טעא.
+[1 John verse reviews](../Haqor-Review/peshitta/62) ·
+[1 John missing-entry report](../../doc/lexicon/1-john-missing-entries.tsv)
+
 Current coverage: Matthew 1-28, Mark 1-16, Luke 1-24, John 1-21, Acts 1-28, Romans 1-16, 1 Corinthians 1-16, 2 Corinthians 1-13, Galatians 1-6, Ephesians 1-6, Philippians 1-4, Colossians 1-4, 1 Thessalonians 1-5, 2 Thessalonians 1-3, 1 Timothy 1-6, 2 Timothy 1-4, Titus 1-3, Philemon, Hebrews 1-13, James 1-5, 1 Peter 1-5, 2 Peter 1-3, 1 John 1-5, 2 John, 3 John, Jude, and Revelation 1-22
 (7,958 of 7,958 Peshitta verses; 0 remain). All Peshitta verses are translated and linked.
 All Peshitta verses use the reviewed, linked source; none requires the
@@ -13100,6 +13109,49 @@ Source checks for 2 Peter 3:
 
 </details>
 
+1 John chapter review notes
+
+- Every English span in 1 John selects one Aramaic word; the 45 shared
+  spans and the ledger exceptions are gone. Where one source word yields
+  two separated English pieces, such as do … not or that … in him, both
+  pieces point to the same owner.
+- The pronominal existential ithawhi and its past auxiliary hwa are split:
+  which or who takes the existential and was the auxiliary (1:1, 1:2,
+  2:13, 3:12). In 2:7 d-ith hwa lkon is which you had, with you on the
+  dative. Possessives follow the earlier books: who … has for d-ith leh
+  (3:3, 3:17), he has for ith leh (5:10), and has no for layt leh (5:12);
+  which God has in 4:16 gives has to leh.
+- Anticipatory suffixes and resumed pronouns have their own English: has
+  blinded them, his eyes (2:11); you have known him — that one (2:13);
+  overcome him — the evil one (2:13, 2:14); in it — in the world and from
+  it they are — from the world (2:16); know it — the truth and from it —
+  from the truth (2:21); into it — into the world (4:1); by it, by this
+  (4:6); casts out fear itself (4:18); overcomes it — the world (5:4,
+  5:5); in him — in the True One (5:20). In 2:27 the copular hi is it
+  (it teaches you), and in 2:24 the second antun is the will of you will
+  remain.
+- Idioms that had shared a span now give each word its own English: al
+  appay is on … account of (2:2, 4:10) and on … behalf of (3:16, as in
+  John 17:20); kul kulleh is in any way at all (1:5); aykh medem is
+  according to … what (2:18, 3:2, as in Acts); ella en is except if
+  (2:22); had kma is how much greater still (5:9); men kaddu is by …
+  now (5:15) and by this time (4:3); la hwa is it was … not (5:6) and
+  is … not (5:17, where the following hu is one), following the it is …
+  not of the Gospels. The ethical datives are away in has passed away
+  (2:8, as in 2 Corinthians 5:17) and forth in have come forth (2:18).
+  In 3:16 hnan zadeq lan is as for us, it is right for us; in 5:19 hu
+  sim is is lying.
+- In 2:21 every falsehood is not from the truth now reads all falsehood
+  is not from it — from the truth.
+- Four lexemes that had no corpus precedent link to existing articles:
+  the anointing (2:20, 2:27) to mx7#8, the begetter (5:1) to yld#15 and
+  his walkings (2:6) to hlk#9. The noun error, מַטעיָנֻותָֿא (4:6, SEDRA
+  1263), is not yet entered; its link points to 632#5, after the five
+  Syriac words already in the article for טעא, and the report records it.
+
+<details>
+<summary>Earlier 1 John translation notes, before the single-word alignment review</summary>
+
 Source checks for 1 John 1:
 
 - All ten verses and 143 source words were checked against exact forms,
@@ -13598,6 +13650,8 @@ Source checks for 1 John 5:
   The worship noun is construct singular and idols is explicitly plural;
   both have individual links. The chapter's final verse remains unchanged
   and is included in the whole-chapter review.
+
+</details>
 
 Source checks for 2 John 1:
 
