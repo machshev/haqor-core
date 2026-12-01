@@ -1661,30 +1661,11 @@
       "exceptions": []
     },
     "64:1": {
-      "sha256": "4a9c35f7e783f49e544956bf064c7ac01623c57b1bb27c2ca683b2bd15ef15d4",
+      "sha256": "1b60ec7a65c16478b1a41cbe8a7130d6f122743bbf92c182d57f36ac2ae0d2b3",
       "original_shared_spans": 45,
       "independent_review": true,
-      "scope": "All original shared spans checked against exact source forms, morphology and context; final changed mappings and running English independently reviewed.",
-      "exceptions": [
-        {
-          "verse": 11,
-          "english": "God",
-          "positions": [
-            16,
-            17
-          ],
-          "reason": "The masculine singular object suffix on seen anticipates the explicit God object marked with Lamadh. One English God renders both object references; has and seen remain separately at 16, and not remains at 15."
-        },
-        {
-          "verse": 13,
-          "english": "had",
-          "positions": [
-            1,
-            2
-          ],
-          "reason": "Ith hwa is the past existential/copular compound in a possession construction. Had renders the single past predicate; I separately owns the first-person dative at 3, and many things remains at 0."
-        }
-      ]
+      "scope": "Chapter English reviewed against the Peshitta. Every English span has one Aramaic owner and every source position is represented.",
+      "exceptions": []
     },
     "65:1": {
       "sha256": "5ca426592ca1728b82dce836b63b98cc50184344de70f9521cd43151011e476e",

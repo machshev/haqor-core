@@ -307,6 +307,14 @@ positions, now entered: new root articles for the Greek loans antichrist
 [2 John verse reviews](../Haqor-Review/peshitta/63) ·
 [2 John missing-entry report](../../doc/lexicon/2-john-missing-entries.tsv)
 
+3 John has 15 verse reviews in one chapter. Each of its 228 English spans
+selects one Aramaic word, and all 211 source positions give the pointed
+surface, contextual English, root, lemma, article ID and zero-based word
+index. The report lists one missing target at one position: a Syriac name
+article for Diotrephes (1:9).
+[3 John verse reviews](../Haqor-Review/peshitta/64) ·
+[3 John missing-entry report](../../doc/lexicon/3-john-missing-entries.tsv)
+
 Current coverage: Matthew 1-28, Mark 1-16, Luke 1-24, John 1-21, Acts 1-28, Romans 1-16, 1 Corinthians 1-16, 2 Corinthians 1-13, Galatians 1-6, Ephesians 1-6, Philippians 1-4, Colossians 1-4, 1 Thessalonians 1-5, 2 Thessalonians 1-3, 1 Timothy 1-6, 2 Timothy 1-4, Titus 1-3, Philemon, Hebrews 1-13, James 1-5, 1 Peter 1-5, 2 Peter 1-3, 1 John 1-5, 2 John, 3 John, Jude, and Revelation 1-22
 (7,958 of 7,958 Peshitta verses; 0 remain). All Peshitta verses are translated and linked.
 All Peshitta verses use the reviewed, linked source; none requires the
@@ -13789,6 +13797,29 @@ Source checks for 2 John 1:
 
 </details>
 
+3 John chapter review notes
+
+- Every English span in 3 John selects one Aramaic word; the two shared
+  spans kept by the earlier review and their ledger exceptions are gone.
+  Where one source word yields separated English pieces, such as when …
+  came (1:3), in that … provide (1:6) or that with … words (1:10), the
+  pieces point to the same owner.
+- The object suffix on seen anticipating God has its own English, as in
+  1 John: he who does evil has not seen him—God (1:11).
+- In 1:13 ith hwa li is there were … for me, as in 2 John 1:12, in place
+  of a shared had.
+- The greetings of 1:15 follow 2 John 1:13 and 1 Peter 5:13: the friends
+  ask after your peace, and Gaius is to ask after the peace of the friends,
+  of each one by his name, the genitives now rendered of.
+- The verb prosper (1:2, the peal imperfect and the aphel participle,
+  SEDRA 2697) links to the Syriac word already in the article for
+  צלח, 9l7#2.
+- Diotrephes, דִּיָוטרֵפִֿיס (1:9, SEDRA 687), is not yet in the lexicon;
+  its link points to a new Syriac name article, and the report records it.
+
+<details>
+<summary>Earlier 3 John translation notes, before the single-word alignment review</summary>
+
 Source checks for 3 John 1:
 
 - All 15 verses, 211 ordered source words and 45 original shared spans
@@ -13892,6 +13923,8 @@ Source checks for 3 John 1:
   [CAL, shal](https://cal.huc.edu/oneentry.php?cits=all&lemma=%24%29l+V)
   and the greeting noun under
   [CAL, shlama](https://cal.huc.edu/oneentry.php?cits=all&lemma=%24lm+N).
+
+</details>
 
 Source checks for Jude 1:
 
