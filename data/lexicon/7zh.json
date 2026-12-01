@@ -15,10 +15,29 @@
     "body"
   ],
   "gloss": "see, behold, gaze; see in vision; (a second root) breast",
-  "summary": "To see and to look at, often with attention or delight: to gaze on Zion, on the beauty of Yahweh, on his face; and above all to see what Yahweh shows, so that the prophet's book is “the vision which he saw” and the prophet is a חֹזֶה “seer”. Its nouns are the vision itself (חָזוֹן, חִזָּיוֹן, מַחֲזֶה) and the false vision of prophets who “see out of their own heart”. Scripture's Aramaic uses the same verb and noun for the dreams and night visions of Daniel. The same spelling also gives חָזֶה “breast”, the priests' portion of the peace offering; its cognates (Aramaic and Syriac ḥadyā) show an older ḏ behind the ז, where those of “see” show z, so it is a second, older root in the same letters.",
+  "summary": "To see and to look at, often with attention or delight: to gaze on Zion, on the beauty of Yahweh, on his face; and above all to see what Yahweh shows, so that the prophet's book is “the vision which he saw” and the prophet is a חֹזֶה “seer”. Its nouns are the vision itself (חָזוֹן, חִזָּיוֹן, מַחֲזֶה) and the false vision of prophets who “speak a vision of their own heart” (Jer 23:16). Scripture's Aramaic uses the same verb and noun for the dreams and night visions of Daniel, and in the Peshitta חזָא is the plain verb “see” (and “appear”), with nouns for sight, appearance, vision, eyewitness and mirror. The same spelling also gives חָזֶה “breast”, the priests' portion of the peace offering, and Daniel's Aramaic חֲדִי “chest”; its cognates (Aramaic and Syriac ḥadyā) show an older ḏ behind the ז, where those of “see” show z, so it is a second, older root in the same letters.",
+  "origins": [
+    {
+      "id": "see",
+      "gloss": "see, behold; vision",
+      "sounds": {
+        "ז": "z"
+      },
+      "note": "Arabic ḥazā “divine”, Aramaic and Syriac ḥzā “see”, all with z: the verb of seeing, the seer and the visions."
+    },
+    {
+      "id": "breast",
+      "gloss": "breast",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "note": "Aramaic חֲדִי and ḥadyā, Syriac ḥadyā “breast”, with d for an older ḏ, and perhaps Arabic ḥāḏā “be opposite”: the breast of the peace offering."
+    }
+  ],
   "words": [
     {
       "lemma": "חָזָה",
+      "origin": "see",
       "pos": "verb",
       "gloss": "see, behold, gaze on; look out, select; see in vision",
       "bdb": [
@@ -413,6 +432,7 @@
     {
       "lemma": "חֲזָה",
       "lang": "arc",
+      "origin": "see",
       "pos": "verb",
       "gloss": "see, look; see a dream or vision; (passive participle) seemly",
       "bdb": [
@@ -565,6 +585,7 @@
     },
     {
       "lemma": "חָזוֹן",
+      "origin": "see",
       "pos": "noun",
       "gender": "m",
       "gloss": "vision, prophetic revelation",
@@ -814,6 +835,7 @@
     },
     {
       "lemma": "חֹזֶה",
+      "origin": "see",
       "pos": "noun",
       "gender": "m",
       "gloss": "seer, visionary; (Isa 28:15) agreement",
@@ -950,6 +972,7 @@
     },
     {
       "lemma": "חָזֶה",
+      "origin": "breast",
       "pos": "noun",
       "gender": "m",
       "gloss": "breast (of a sacrificial animal)",
@@ -1016,6 +1039,7 @@
       "lemma": "חֵזוּ",
       "lang": "arc",
       "root": "חזו",
+      "origin": "see",
       "pos": "noun",
       "gender": "m",
       "gloss": "vision; appearance",
@@ -1096,6 +1120,7 @@
     },
     {
       "lemma": "חִזָּיוֹן",
+      "origin": "see",
       "pos": "noun",
       "gender": "m",
       "gloss": "vision",
@@ -1161,6 +1186,7 @@
     },
     {
       "lemma": "חָזוּת",
+      "origin": "see",
       "pos": "noun",
       "gender": "f",
       "gloss": "vision; conspicuousness; (Isa 28:18) agreement",
@@ -1232,6 +1258,7 @@
     },
     {
       "lemma": "מַחֲזֶה",
+      "origin": "see",
       "pos": "noun",
       "gender": "m",
       "gloss": "vision",
@@ -1273,6 +1300,7 @@
     },
     {
       "lemma": "מֶחֱזָה",
+      "origin": "see",
       "pos": "noun",
       "gender": "f",
       "gloss": "window, opening",
@@ -1304,6 +1332,7 @@
     {
       "lemma": "חֲזוֹת",
       "lang": "arc",
+      "origin": "see",
       "pos": "noun",
       "gender": "f",
       "gloss": "sight, visibility",
@@ -1337,6 +1366,7 @@
     },
     {
       "lemma": "חָזוֹת",
+      "origin": "see",
       "pos": "noun",
       "gender": "f",
       "gloss": "visions (of Iddo)",
@@ -1368,6 +1398,7 @@
       "lemma": "חֲדִי",
       "lang": "arc",
       "root": "חדי",
+      "origin": "breast",
       "pos": "noun",
       "gender": "m",
       "gloss": "chest, breast",
@@ -1401,6 +1432,7 @@
       "lemma": "חזָא",
       "lang": "syc",
       "root": "חזא",
+      "origin": "see",
       "pos": "verb",
       "gloss": "see, appear",
       "stems": [
@@ -1860,6 +1892,7 @@
       "lemma": "חֵזוָא",
       "lang": "syc",
       "root": "חזא",
+      "origin": "see",
       "pos": "noun",
       "gloss": "appearance, vision",
       "senses": [
@@ -1895,6 +1928,7 @@
       "lemma": "חַזָיָא",
       "lang": "syc",
       "root": "חזא",
+      "origin": "see",
       "pos": "noun",
       "gloss": "eyewitness",
       "senses": [
@@ -1915,6 +1949,7 @@
       "lemma": "חזָיָא",
       "lang": "syc",
       "root": "חזא",
+      "origin": "see",
       "pos": "noun",
       "gloss": "sight",
       "senses": [
@@ -1935,6 +1970,7 @@
       "lemma": "חזָתָֿא",
       "lang": "syc",
       "root": "חזא",
+      "origin": "see",
       "pos": "noun",
       "gloss": "spectacle",
       "senses": [
@@ -1955,6 +1991,7 @@
       "lemma": "חֵזוָנָא",
       "lang": "syc",
       "root": "חזא",
+      "origin": "see",
       "pos": "noun",
       "gloss": "vision",
       "senses": [
@@ -1975,6 +2012,7 @@
       "lemma": "מַחזִיתָֿא",
       "lang": "syc",
       "root": "חזא",
+      "origin": "see",
       "pos": "noun",
       "gloss": "mirror",
       "senses": [
@@ -1995,6 +2033,7 @@
       "lemma": "מַחזֵא",
       "lang": "syc",
       "root": "חזא",
+      "origin": "see",
       "pos": "noun",
       "gender": "m",
       "gloss": "sight, watching",
@@ -2020,6 +2059,7 @@
   "cognates": [
     {
       "id": "ar-haza",
+      "origin": "see",
       "lang": "ar",
       "form": "حَزَا، حَزَى، حَازٍ",
       "translit": "ḥazā, ḥazā, ḥāzin",
@@ -2045,6 +2085,7 @@
     },
     {
       "id": "arc-chaza",
+      "origin": "see",
       "lang": "arc",
       "form": "חֲזָא، חֲזִי، חֶזְוָא",
       "translit": "ḥăzā, ḥăzī, ḥezwā",
@@ -2068,6 +2109,7 @@
     },
     {
       "id": "syc-hza",
+      "origin": "see",
       "lang": "syc",
       "form": "ܚܙܐ، ܚܙܘܐ، ܚܙܝܐ، ܡܚܙܐ، ܚܙܘܢܐ",
       "translit": "ḥzā, ḥezwā, ḥzāyā, maḥzā, ḥezwānā",
@@ -2087,6 +2129,7 @@
     },
     {
       "id": "phn-hzy",
+      "origin": "see",
       "lang": "phn",
       "form": "ḥzy",
       "translit": "ḥzy",
@@ -2102,6 +2145,7 @@
     },
     {
       "id": "uga-hdy",
+      "origin": "see",
       "lang": "uga",
       "form": "ḥdy",
       "translit": "ḥdy",
@@ -2120,6 +2164,7 @@
     },
     {
       "id": "arc-chadya",
+      "origin": "breast",
       "lang": "arc",
       "form": "חַדְיָא",
       "translit": "ḥadyā",
@@ -2139,6 +2184,7 @@
     },
     {
       "id": "syc-hadya",
+      "origin": "breast",
       "lang": "syc",
       "form": "ܚܕܝܐ",
       "translit": "ḥadyā",
@@ -2158,6 +2204,7 @@
     },
     {
       "id": "ar-hidha",
+      "origin": "breast",
       "lang": "ar",
       "form": "حَاذَى، حِذَآءٌ",
       "translit": "ḥāḏā, ḥiḏāʾ",
