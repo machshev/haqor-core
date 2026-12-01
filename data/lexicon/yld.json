@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "ילד",
   "status": "draft",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "tags": [
     "birth",
     "children",
@@ -14,7 +14,7 @@
     "new-birth"
   ],
   "gloss": "bear, give birth; beget; be born; child; generations, kindred",
-  "summary": "The verb is a mother's bearing of a child and a father's begetting of one: qal for both (Gen 4:1; Pro 23:22), the hiphil the begetting of the genealogies (Gen 5; 11; Rut 4:18–22), the niphal and pual being born, the piel the midwife's work (Exo 1:15–21). From it come יֶלֶד, the child born, from newborn to young man; תּוֹלֵדוֹת, a man's “generations”, the line of those born from him (Gen 5:1); מוֹלֶדֶת, birth, so one's kindred and native land (Gen 12:1; Num 10:30); and יָלִיד, one born in a house. Scripture uses it of God begetting his son (Psa 2:7), of “a child born to us” (Isa 9:5), of Zion bearing a nation (Isa 66:8), and of man “born of woman”, few of days (Job 14:1). Arabic walada, Akkadian walādu, Ugaritic and Phoenician yld and Sabaean wld have the same sense.",
+  "summary": "The verb is a mother's bearing of a child and a father's begetting of one: qal for both (Gen 4:1; Pro 23:22), the hiphil the begetting of the genealogies (Gen 5; 11; Rut 4:18–22), the niphal and pual being born, the piel the midwife's work (Exo 1:15–21). From it come יֶלֶד, the child born, from newborn to young man; תּוֹלֵדוֹת, a man's “generations”, the line of those born from him (Gen 5:1); מוֹלֶדֶת, birth, so one's kindred and native land (Gen 12:1; Num 10:30); and יָלִיד, one born in a house. Scripture uses it of God begetting his son (Psa 2:7), of “a child born to us” (Isa 9:5), of Zion bearing a nation (Isa 66:8), and of man “born of woman”, few of days (Job 14:1). The Peshitta's ܝܠܕ and its nouns carry the root into the New Testament: Jesus born of Mary (Mat 1:16), those born of women (Mat 11:11), and believers born anew of God by his word (Jhn 3:5; 1Pe 1:23); Arabic walada, Akkadian walādu, Ugaritic and Phoenician yld and Sabaean wld have the same sense.",
   "words": [
     {
       "lemma": "יָלַד",
@@ -1797,7 +1797,7 @@
             {
               "id": "peshitta-bear",
               "gloss": "bear; beget",
-              "definition": "A woman bearing a child, and once God's begetting of believers by his word.",
+              "definition": "A woman bearing a child; God's begetting of believers by his word; and Paul's “begetting” of Onesimus in his bonds.",
               "evidence": [
                 {
                   "ref": "Mat.1.21",
@@ -1922,7 +1922,7 @@
                 },
                 {
                   "ref": "Gal.4.29",
-                  "note": "“He who was born after the flesh persecuted him who was born after the spirit.”"
+                  "note": "The passive participle (יְלִיד), not the ethpeel: “he who was born after the flesh persecuted him who was born after the spirit.”"
                 }
               ],
               "kin": [
@@ -2146,6 +2146,7 @@
       "pos": "noun",
       "gloss": "childbirth",
       "gender": "f",
+      "summary": "The qal infinitive of יָלַד used as a noun, “bearing, childbirth”; its uses are also counted under the verb.",
       "senses": [
         {
           "id": "childbirth",
@@ -2154,7 +2155,15 @@
           "evidence": [
             {
               "ref": "2Ki.19.3",
-              "role": "defining"
+              "role": "defining",
+              "note": "“Sons have come to the opening of the womb, and there is no strength לְלֵדָה”; the same words in Isa 37:3."
+            },
+            {
+              "ref": "Isa.37.3"
+            },
+            {
+              "ref": "Hos.9.11",
+              "note": "“No birth (מִלֵּדָה), no womb, no conception.”"
             }
           ]
         }
@@ -2523,6 +2532,10 @@
           "ref": "Ecc.3.2"
         },
         {
+          "ref": "Gen.3.16",
+          "to": "Gen.3.19"
+        },
+        {
           "ref": "Gen.5.3"
         }
       ]
@@ -2538,7 +2551,8 @@
           "ref": "Isa.66.8"
         },
         {
-          "ref": "Psa.87.5"
+          "ref": "Psa.87.4",
+          "to": "Psa.87.6"
         },
         {
           "ref": "Gal.4.26"
