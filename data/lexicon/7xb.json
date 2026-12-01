@@ -14,8 +14,8 @@
     "tabernacle",
     "heart"
   ],
-  "gloss": "think, plan, devise; reckon, count, impute; regard, esteem; design (skilled work)",
-  "summary": "To work a thing out in the mind: to plan or devise, to count and calculate, to reckon a thing as something or to someone's account, to regard or esteem, and, of the tabernacle's craftsmen, to design skilled woven and metal work. Its noun מַחֲשָׁבָה is a thought or plan, of men's hearts, which Yahweh knows to be vapour, and of Yahweh's own heart, which stand for ever; חֶשְׁבּוֹן is a reckoning, of which there is none in the grave. The verb is the word of Gen 15:6, “he reckoned it to him as righteousness”, which Paul expounds in Romans 4 with the Peshitta's same verb. Arabic ḥasaba “count, reckon” and ḥasiba “think, suppose”, and the Aramaic and Syriac verb, cover the same ground.",
+  "gloss": "reckon in the mind: plan, count, impute, esteem; design",
+  "summary": "To work a thing out in the mind: to plan or devise, to count and calculate, to reckon a thing as something or to someone's account, to regard or esteem, and, of the tabernacle's craftsmen, to design skilled woven and metal work. Its nouns are מַחֲשָׁבָה, a thought or plan, whether of a man's heart, which Yahweh knows to be vapour, or of Yahweh's heart, which stand for ever; חֶשְׁבּוֹן, a reckoning, of which there is none in the grave; and חֵשֶׁב, the ephod's woven band. Daniel's Aramaic has the verb once, of earth's dwellers reckoned as nothing; the Peshitta's verb and its nouns for thought and account carry the same senses into the New Testament, where Romans 4 expounds Gen 15:6, “he reckoned it to him as righteousness”, in the same root.",
   "words": [
     {
       "lemma": "חָשַׁב",
@@ -1061,7 +1061,8 @@
               "note": "“The band (חֵשֶׁב) of its ephod which is on it shall be of the same work, of one piece with it”, and the ephod is “the work of a designer (מַעֲשֵׂה חֹשֵׁב)” (Exo 28:6)."
             },
             {
-              "ref": "Exo.28.6"
+              "ref": "Exo.28.6",
+              "note": "Context, without the word: the ephod itself is “the work of a designer (מַעֲשֵׂה חֹשֵׁב)”."
             },
             {
               "ref": "Exo.28.27"
@@ -1448,15 +1449,21 @@
       "pos": "noun",
       "gender": "m",
       "gloss": "thought, reckoning",
+      "cognate_ids": [
+        "syc-hshb",
+        "ar-hasaba"
+      ],
+      "summary": "Once in the Peshitta's New Testament, in the plural; the verb's noun of what the mind reckons.",
       "senses": [
         {
           "id": "syc-reckoning-thought",
           "gloss": "thought, reckoning",
-          "definition": "What the mind reckons or devises. The wisdom that is not from above comes from the thoughts of the soul and from demons.",
+          "definition": "What the mind reckons or devises: the wisdom that is not from above is earthly, “from the thoughts of the soul”.",
           "evidence": [
             {
               "ref": "Jas.3.15",
-              "role": "defining"
+              "role": "defining",
+              "note": "“This wisdom did not come down from above, but is earthly, from the thoughts (מֵנ חֻושָבֵֿא) of the soul.”"
             }
           ],
           "kin": [
@@ -1791,5 +1798,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-18. Root key חשב, the corpus's and BDB's; no existing entry used it. BDB keys: h.gr.aa verb, h.gr.ak מַחֲשָׁבָה, h.gr.ae חֶשְׁבּוֹן, h.gr.ab חֵשֶׁב, h.gr.ag חִשָּׁבוֹן, xh.ap.aa Aramaic חֲשַׁב; names in names/: h.gr.ah hashabiah, h.gr.ad hasshub, h.gr.ac hashubah, h.gr.aj hashabneiah, h.gr.ai hashabnah. Left unassigned: h.gr.af, the city Heshbon (41 tokens; a place name, not a personal name, so no name file; whether the city is named from the root, “reckoning”, is not shown by any verse); h.gr.al חַשְׁבַּדָּנָה Hashbaddanah (Neh 8:4), whose first element looks like חשב but whose second is not clear, so no name file yet; m.bq.ai, a zero-token cross-reference for מַחֲשֶׁבֶת. Shared tokens: the brief counts 24 of h.gr.ae's 27 tokens under both the noun and the city; only Ecc 7:25, 7:27 and 9:10 are the noun, so lexicon-support's use count for חֶשְׁבּוֹן is inflated. The Peshitta's words (verb חשַבֿ with peal, ethpeel and ethpaal; מַחשַבֿתָּא; חֻושבָּנָא) are entered with stems from SEDRA's form codes; no pael occurs. חֻושָבָֿא (Jas 3:15, lexeme 1170) is not entered. Greek: the brief's “loan” διαλογισμός is a false lead (Thayer says only that the Septuagint uses it for מַחֲשָׁבָה); recorded as a rendering. Leads not followed: Ge'ez ḥasaba “count, reckon” (Dillmann, Leslau; not checked by page); Ugaritic ḥšb/ḥtbn “account” (DULAT, not vendored; would show whether ש is š or ṯ there, though Arabic س and Syriac ܫ already show š); Old South Arabian (Biella has no ḤSB entry found by search); Akkadian hašābu in CAD; Egyptian ḥsb “count, reckon” (Wiktionary compares it; TLA's ḥsb entries in the brief are “break”, “fracture”, so the Egyptian “count” verb was not found in the vendored TLA; not Semitic and not a loan, so not recorded). Open questions: (1) whether the craft sense (חֹשֵׁב designer/weaver, חֵשֶׁב the woven band) is “devising” patterns or an older weaving root that fell together with “reckon”; Punic has both ḥšb “impute” and ḥšb “weaver”, and nothing shows two sounds behind any letter, so they are kept as one; (2) Psa 140:3, 140:5 and Ezk 38:10 are tagged qal plan; (3) the doctrine statements are reasoned conclusions to review. Akkadian hašābu is listed by Anderson and Moser under Proto-Semitic *ḥšb “compute”; it is not in Oracc's glossaries and was not checked in CAD."
+  "note": "Drafted 2026-11-18. Root key חשב, the corpus's and BDB's; no existing entry used it. BDB keys: h.gr.aa verb, h.gr.ak מַחֲשָׁבָה, h.gr.ae חֶשְׁבּוֹן, h.gr.ab חֵשֶׁב, h.gr.ag חִשָּׁבוֹן, xh.ap.aa Aramaic חֲשַׁב; names in names/: h.gr.ah hashabiah, h.gr.ad hasshub, h.gr.ac hashubah, h.gr.aj hashabneiah, h.gr.ai hashabnah. Left unassigned: h.gr.af, the city Heshbon (41 tokens; a place name, not a personal name, so no name file; whether the city is named from the root, “reckoning”, is not shown by any verse); h.gr.al חַשְׁבַּדָּנָה Hashbaddanah (Neh 8:4), whose first element looks like חשב but whose second is not clear, so no name file yet; m.bq.ai, a zero-token cross-reference for מַחֲשֶׁבֶת. Shared tokens: the brief counts 24 of h.gr.ae's 27 tokens under both the noun and the city; only Ecc 7:25, 7:27 and 9:10 are the noun, so lexicon-support's use count for חֶשְׁבּוֹן is inflated. The Peshitta's words (verb חשַבֿ with peal, ethpeel and ethpaal; מַחשַבֿתָּא; חֻושבָּנָא) are entered with stems from SEDRA's form codes; no pael occurs. חֻושָבָֿא (Jas 3:15, lexeme 1170) is entered with one verse; its definition (2026-12-01) quotes only “from the thoughts of the soul”, leaving out the verse's following “and from שִׁאדֵא (demons)”: review whether to quote it. Greek: the brief's “loan” διαλογισμός is a false lead (Thayer says only that the Septuagint uses it for מַחֲשָׁבָה); recorded as a rendering. Leads not followed: Ge'ez ḥasaba “count, reckon” (Dillmann, Leslau; not checked by page); Ugaritic ḥšb/ḥtbn “account” (DULAT, not vendored; would show whether ש is š or ṯ there, though Arabic س and Syriac ܫ already show š); Old South Arabian (Biella has no ḤSB entry found by search); Akkadian hašābu in CAD; Egyptian ḥsb “count, reckon” (Wiktionary compares it; TLA's ḥsb entries in the brief are “break”, “fracture”, so the Egyptian “count” verb was not found in the vendored TLA; not Semitic and not a loan, so not recorded). Open questions: (1) whether the craft sense (חֹשֵׁב designer/weaver, חֵשֶׁב the woven band) is “devising” patterns or an older weaving root that fell together with “reckon”; Punic has both ḥšb “impute” and ḥšb “weaver”, and nothing shows two sounds behind any letter, so they are kept as one; (2) Psa 140:3, 140:5 and Ezk 38:10 are tagged qal plan; (3) the doctrine statements are reasoned conclusions to review. Akkadian hašābu is listed by Anderson and Moser under Proto-Semitic *ḥšb “compute”; it is not in Oracc's glossaries and was not checked in CAD."
 }
