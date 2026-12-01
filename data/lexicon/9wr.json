@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "צור",
   "status": "draft",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "tags": [
     "rock",
     "god",
@@ -14,10 +14,50 @@
     "kingdom-of-god"
   ],
   "gloss": "rock; bind up, shut in, besiege; treat as foe; fashion, form; neck",
-  "summary": "צוּר is rock: crag, cliff and flint, the hard and lasting stone that water was struck from at Horeb, and above all a name for God, “the Rock, his work is perfect”, beside whom there is no other rock (Deu 32:4; Isa 44:8). The same letters are a verb “bind up, shut in”, used most of an army shutting a city in, with מָצוֹר “siege” and מְצוּרָה “siege-works, stronghold”; a verb “treat as a foe”; a verb “fashion”, with צוּרָה “form” and צִיר “image”; and the noun צַוָּאר “neck”, the neck that bears a yoke. The cognates show more than one older sound behind the צ: the rock has the ṯ̣ of Aramaic טוּר and Ugaritic ġr “mountain” (Daniel’s mountain, Dan 2:35), while “bind” and “form” have the plain ṣ of Aramaic צוּר and Arabic ṣawwara.",
+  "summary": "צוּר is rock: crag, cliff and flint, the hard and lasting stone that water was struck from at Horeb, and above all a name for God, “the Rock, his work is perfect”, beside whom there is no other rock (Deu 32:4; Isa 44:8). The same letters are a verb “bind up, shut in”, used most of an army shutting a city in, with מָצוֹר “siege” and מְצוּרָה “siege-works, stronghold”; a verb “treat as a foe”; a verb “fashion”, with צוּרָה “form” and צִיר “image”; and the noun צַוָּאר “neck”, the neck that bears a yoke. The cognates show more than one older sound behind the צ: the rock has the ṯ̣ of Ugaritic ġr and Aramaic טוּר “mountain” (Daniel’s mountain, Dan 2:35), while “bind” and “form” have the plain ṣ of Aramaic צוּר and Arabic ṣawwara. The Peshitta has the mountain (ṭūrā), the neck (ṣawrā), and “portray” and “image” (ṣār, ṣūrtā) for Christ set out before the eyes and formed in believers (Gal 3:1; 4:19).",
+  "origins": [
+    {
+      "id": "rock",
+      "gloss": "rock, mountain",
+      "sounds": {
+        "צ": "ṯ̣"
+      },
+      "note": "Arabic ẓirr “sharp stone”, Ugaritic ġr and Aramaic טוּר “mountain” (Aramaic writes ṭ for the older ṯ̣): the rock, Daniel’s mountain and the Peshitta’s ṭūrā. Akkadian ṣurru “flint” does not show the sound. The Peshitta’s “Tyrian” is set here by the city’s name צֹר, whose tie to “rock” no cognate shows."
+    },
+    {
+      "id": "bind",
+      "gloss": "bind up, shut in, besiege",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "Aramaic צוּר “tie around”, with ṣ: the verb and the siege nouns מָצוֹר and מְצוּרָה."
+    },
+    {
+      "id": "foe",
+      "gloss": "treat as a foe",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "note": "Only Arabic ḍāra “harm”, a possible cognate, shows the sound (ḍ for the older ṣ́). The verb may be no more than a by-form of the doubled צָרַר “be hostile”."
+    },
+    {
+      "id": "form",
+      "gloss": "fashion, form",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "Arabic ṣawwara “form” and Aramaic צוּר “draw, shape”, with ṣ: the verb, צוּרָה, צִיר and the Peshitta’s ṣār and ṣūrtā. “Bind” shows the same ṣ, so the sound does not part the two; they are set apart by meaning only."
+    },
+    {
+      "id": "neck",
+      "gloss": "neck",
+      "note": "צַוָּאר and צַוָּרוֹן, and the Aramaic and Syriac neck. No cognate shows the sound behind צ (Arabic ṣāra “incline the neck” is possible only); set apart by meaning."
+    }
+  ],
   "words": [
     {
       "lemma": "צוּר",
+      "origin": "rock",
       "pos": "noun",
       "gender": "m",
       "gloss": "rock, crag; flint; the Rock (God)",
@@ -158,8 +198,7 @@
             },
             {
               "ref": "1Co.10.4",
-              "role": "defining",
-              "note": "“They drank from the spiritual rock (πέτρα) that followed them, and the rock was Christ.”"
+              "note": "Without the word, expounding the rock of Exo 17:6: “They drank from the spiritual rock (πέτρα) that followed them, and the rock was Christ.”"
             }
           ]
         },
@@ -529,9 +568,10 @@
     },
     {
       "lemma": "צוּר",
+      "origin": "bind",
       "pos": "verb",
       "gloss": "bind up, shut in; besiege",
-      "summary": "A hollow verb, beside the doubled צָרַר “bind, be narrow, be hostile”, with which it shares forms and part of its meaning: what this verb’s cognate Aramaic צוּר means is “tie around”. Most often it is an army shutting a city in (צוּר עַל), the siege the nouns מָצוֹר and מְצוּרָה name.",
+      "summary": "A hollow verb that shares forms and part of its meaning with the doubled צָרַר “bind, be narrow, be hostile”; its Aramaic cognate צוּר means “tie around”. Most often it is an army shutting a city in (צוּר עַל), the siege the nouns מָצוֹר and מְצוּרָה name.",
       "bdb": [
         "r.bk.aa"
       ],
@@ -755,6 +795,7 @@
     },
     {
       "lemma": "צַוָּאר",
+      "origin": "neck",
       "pos": "noun",
       "gender": "m",
       "gloss": "neck",
@@ -986,6 +1027,7 @@
     },
     {
       "lemma": "מָצוֹר",
+      "origin": "bind",
       "pos": "noun",
       "gender": "m",
       "gloss": "siege; siege-works; stronghold",
@@ -1057,6 +1099,10 @@
             {
               "ref": "2Ch.32.10",
               "note": "Sennacherib: “On what do you trust, that you abide in the siege in Jerusalem?”"
+            },
+            {
+              "ref": "Deu.20.19",
+              "note": "“Is the tree of the field a man, to come before you in the siege (בַּמָּצוֹר)?”"
             }
           ],
           "kin": [
@@ -1072,10 +1118,6 @@
               "ref": "Deu.20.20",
               "role": "defining",
               "note": "Only trees not for food you may cut down “and build siege-works (מָצוֹר) against the city that makes war with you, until it falls”."
-            },
-            {
-              "ref": "Deu.20.19",
-              "note": "The tree of the field is not a man, to go before you into the siege."
             },
             {
               "ref": "Ezk.4.2",
@@ -1148,6 +1190,7 @@
     },
     {
       "lemma": "מְצוּרָה",
+      "origin": "bind",
       "pos": "noun",
       "gender": "f",
       "gloss": "siege-works; stronghold, fortified city",
@@ -1215,12 +1258,10 @@
     },
     {
       "lemma": "צוּר",
+      "origin": "foe",
       "pos": "verb",
       "gloss": "treat as a foe, harass",
       "summary": "A few times צוּר is “be an adversary to”, set beside אָיַב “be an enemy”. It means what the doubled צָרַר “be hostile” means (whose participle צֹרֵר is “adversary”, Num 10:9), and may be a by-form of it. Its tie to “bind, besiege” is not clear; Arabic ḍāra “harm” is a possible cognate, with another older sound behind the צ.",
-      "bdb": [
-        "r.bl.aa"
-      ],
       "cognate_ids": [
         "ar-dara"
       ],
@@ -1268,12 +1309,10 @@
     },
     {
       "lemma": "צוּר",
+      "origin": "form",
       "pos": "verb",
       "gloss": "fashion, form",
-      "summary": "A verb “fashion, give shape to”, seldom used in Hebrew but common in Aramaic (“draw, shape”) and Arabic (ṣawwara “form, picture”), from which come צוּרָה “form” and צִיר “image”. Its few uses are close to יָצַר “form”.",
-      "bdb": [
-        "r.bm.aa"
-      ],
+      "summary": "A verb “fashion, give shape to”, common in Aramaic (“draw, shape”) and Arabic (ṣawwara “form, picture”), from which come צוּרָה “form” and צִיר “image”. In Hebrew it rests on little: its two uses (1Ki 7:15; Exo 32:4) could equally be read as יָצַר “form”.",
       "cognate_ids": [
         "ar-sawwara",
         "arc-tsurta"
@@ -1295,7 +1334,7 @@
                 },
                 {
                   "ref": "Exo.32.4",
-                  "note": "Aaron “fashioned it (וַיָּצַר אֹתוֹ) with a graving tool and made it a molten calf”; the corpus reads the form as יָצַר “form”."
+                  "note": "Aaron “fashioned it (וַיָּצַר אֹתוֹ) with a graving tool and made it a molten calf”; the form may as well be יָצַר “form”."
                 }
               ],
               "kin": [
@@ -1309,6 +1348,7 @@
     },
     {
       "lemma": "צוּרָה",
+      "origin": "form",
       "pos": "noun",
       "gender": "f",
       "gloss": "form, design",
@@ -1342,6 +1382,7 @@
     },
     {
       "lemma": "צִיר",
+      "origin": "form",
       "pos": "noun",
       "gender": "m",
       "gloss": "image, idol; form",
@@ -1357,7 +1398,7 @@
         {
           "id": "image-idol",
           "gloss": "image, idol",
-          "definition": "A fashioned image of a god.",
+          "definition": "A fashioned image of a god; and, if the written text of Psa 49:15 is read, a body’s form.",
           "evidence": [
             {
               "ref": "Isa.45.16",
@@ -1366,7 +1407,7 @@
             },
             {
               "ref": "Psa.49.15",
-              "note": "“Their form is for the grave (שְׁאוֹל) to wear away”: the written text has וצירם, the read text וְצוּרָם."
+              "note": "“Their form is for the grave (שְׁאוֹל) to wear away”: the written text has וצירם, the read text וְצוּרָם. Not an idol here but the form of the dead."
             }
           ],
           "kin": [
@@ -1377,13 +1418,11 @@
     },
     {
       "lemma": "צַוָּרוֹן",
+      "origin": "neck",
       "pos": "noun",
       "gender": "m",
       "gloss": "necklace",
       "summary": "An ornament of the neck, from צַוָּאר; once, in the plural.",
-      "bdb": [
-        "r.bj.ac"
-      ],
       "cognate_ids": [
         "arc-tsawwar"
       ],
@@ -1407,6 +1446,7 @@
     },
     {
       "lemma": "טוּר",
+      "origin": "rock",
       "lang": "arc",
       "root": "טור",
       "pos": "noun",
@@ -1445,6 +1485,7 @@
     },
     {
       "lemma": "צַוַּאר",
+      "origin": "neck",
       "lang": "arc",
       "root": "צואר",
       "pos": "noun",
@@ -1484,6 +1525,7 @@
     },
     {
       "lemma": "צַוְרָא",
+      "origin": "neck",
       "lang": "syc",
       "pos": "noun",
       "gender": "m",
@@ -1531,6 +1573,7 @@
     },
     {
       "lemma": "צָר",
+      "origin": "form",
       "lang": "syc",
       "pos": "verb",
       "gloss": "portray; be formed",
@@ -1583,6 +1626,7 @@
     },
     {
       "lemma": "צוּרְתָא",
+      "origin": "form",
       "lang": "syc",
       "pos": "noun",
       "gender": "f",
@@ -1612,19 +1656,22 @@
     },
     {
       "lemma": "טֻורָא",
+      "origin": "rock",
       "lang": "syc",
       "root": "טורא",
       "pos": "noun",
       "gloss": "mountain",
+      "summary": "The Peshitta’s ܛܘܪܐ (ṭūrā), “mountain”, as Daniel’s טוּר: the mountain of the temptation, of the teaching, of the transfiguration, and the Mount of Olives. It answers to Hebrew הַר as much as to צוּר.",
       "senses": [
         {
           "id": "syriac-mountain",
           "gloss": "mountain",
-          "definition": "An elevation of land to which a person can climb.",
+          "definition": "A mountain, a height one goes up.",
           "evidence": [
             {
               "ref": "Mat.4.8",
-              "role": "defining"
+              "role": "defining",
+              "note": "The accuser took him “to a mountain (ܠܛܘܪܐ) that was very high”."
             },
             {
               "ref": "Mat.5.1",
@@ -1692,18 +1739,21 @@
     },
     {
       "lemma": "צֻורָיָא",
+      "origin": "rock",
       "lang": "syc",
       "pos": "noun",
       "gloss": "Tyrian",
+      "summary": "The Peshitta’s ܨܘܪܝܐ (ṣūrāyā), a man of Tyre (Hebrew צֹר), once. It is a word of this root only through the city’s name, whose tie to “rock” is not shown.",
       "senses": [
         {
           "id": "syriac-tyrian",
           "gloss": "Tyrian",
-          "definition": "An inhabitant of Tyre. The Tyrians join the Sidonians in seeking peace with Herod.",
+          "definition": "A man of Tyre.",
           "evidence": [
             {
               "ref": "Act.12.20",
-              "role": "defining"
+              "role": "defining",
+              "note": "Herod “was angry with the Tyrians (ܨܘܪܝܐ) and the Sidonians”, who came to him together asking for peace."
             }
           ]
         }
@@ -1713,6 +1763,7 @@
   "cognates": [
     {
       "id": "ar-zurar",
+      "origin": "rock",
       "lang": "ar",
       "form": "ظُرَرٌ، ظِرٌّ",
       "translit": "ẓurar, ẓirr",
@@ -1732,6 +1783,7 @@
     },
     {
       "id": "uga-gr",
+      "origin": "rock",
       "lang": "uga",
       "form": "𐎙𐎗",
       "translit": "ġr",
@@ -1750,6 +1802,7 @@
     },
     {
       "id": "arc-tura",
+      "origin": "rock",
       "lang": "arc",
       "form": "טוּרָא",
       "translit": "ṭūrā",
@@ -1769,6 +1822,7 @@
     },
     {
       "id": "akk-surru",
+      "origin": "rock",
       "lang": "akk",
       "form": "ṣurru",
       "translit": "ṣurru",
@@ -1785,6 +1839,7 @@
     },
     {
       "id": "arc-tsur",
+      "origin": "bind",
       "lang": "arc",
       "form": "צוּר",
       "translit": "ṣūr",
@@ -1804,6 +1859,7 @@
     },
     {
       "id": "arc-tsurta",
+      "origin": "form",
       "lang": "arc",
       "form": "צוּר، צוּרְתָא",
       "translit": "ṣūr, ṣūrtā",
@@ -1827,6 +1883,7 @@
     },
     {
       "id": "ar-sawwara",
+      "origin": "form",
       "lang": "ar",
       "form": "صَوَّرَ، صُورَةٌ",
       "translit": "ṣawwara, ṣūra",
@@ -1871,6 +1928,7 @@
     },
     {
       "id": "arc-tsawwar",
+      "origin": "neck",
       "lang": "arc",
       "form": "צַיַּאר، צַוְּרָא",
       "translit": "ṣawwar, ṣawwrā",
@@ -1910,6 +1968,7 @@
     },
     {
       "id": "ar-dara",
+      "origin": "foe",
       "lang": "ar",
       "form": "ضَارَ",
       "translit": "ḍāra",
@@ -1967,7 +2026,7 @@
     },
     {
       "topic": "christ-the-rock",
-      "statement": "At Horeb Yahweh stood on the rock and Moses struck it, and water came out of it for the people (Exo 17:6). Paul says of that rock, “the rock was Christ” (1Co 10:4): the son is the rock that was struck, through whom God gives the water of life, as Jesus himself offered it (Joh 7:37–39). Yahweh of armies says he will be “a rock of stumbling” to both houses of Israel (Isa 8:14), and Paul and Peter apply the words to Jesus, the stone God lays in Zion (Rom 9:33; 1Pe 2:6–8). The Rock remains the one God (Isa 44:8); Christ is the rock God provided and laid, and the son of David calls God “my father, my God, and the rock of my salvation” (Psa 89:27).",
+      "statement": "At Horeb Yahweh stood on the rock and Moses struck it, and water came out of it for the people (Exo 17:6). Paul says of that rock, “the rock was Christ” (1Co 10:4): the son is the rock that was struck, through whom God gives the water of life, as Jesus himself offered it (Jhn 7:37–39). Yahweh of armies says he will be “a rock of stumbling” to both houses of Israel (Isa 8:14), and Paul and Peter apply the words to Jesus, the stone God lays in Zion (Rom 9:33; 1Pe 2:6–8). The Rock remains the one God (Isa 44:8); Christ is the rock God provided and laid, and the son of David calls God “my father, my God, and the rock of my salvation” (Psa 89:27).",
       "evidence": [
         {
           "ref": "Exo.17.6"
@@ -2017,7 +2076,7 @@
     },
     {
       "topic": "judgment-on-jerusalem",
-      "statement": "Moses warned that if Israel would not obey, an enemy would besiege them in all their gates until their high walls came down, and in the siege they would eat their own children (Deu 28:52–57). It came on Samaria (2Ki 6:24–29) and on Jerusalem when Babylon besieged it from Zedekiah’s ninth year to his eleventh, until the famine prevailed (2Ki 25:1–3; Lam 4:10); Jeremiah repeats Moses’ words, “in the siege and in the distress” (Jer 19:9), and Ezekiel acts the siege out as a sign to the house of Israel (Ezk 4:1–3). Jesus foretold it once more: “your enemies will cast up a rampart around you and hem you in on every side” (Luk 19:43–44), and “when you see Jerusalem surrounded by armies, know that its desolation has come near” (Luk 21:20). That siege came when Rome took Jerusalem and destroyed the temple in AD 70, the second time the covenant’s curse of siege fell on the city.",
+      "statement": "Moses warned that if Israel would not obey, an enemy would besiege them in all their gates until their high walls came down, and in the siege they would eat their own children (Deu 28:52–57). It came on Samaria (2Ki 6:24–29) and on Jerusalem when Babylon besieged it from Zedekiah’s ninth year to his eleventh, until the famine prevailed (2Ki 25:1–3; Lam 4:10); Jeremiah repeats Moses’ words, “in the siege and in the distress” (Jer 19:9), and Ezekiel acts the siege out as a sign to the house of Israel (Ezk 4:1–3). Jesus foretold it once more: “your enemies will cast up a rampart around you and hem you in on every side” (Luk 19:43–44), and “when you see Jerusalem surrounded by armies, know that its desolation has come near” (Luk 21:20). That siege came when Rome took Jerusalem and destroyed the temple in AD 70: the covenant’s curse of siege fell on the city again.",
       "evidence": [
         {
           "ref": "Deu.28.52",
@@ -2070,5 +2129,5 @@
       ]
     }
   ],
-  "note": "Root key צור, as the corpus keys it. BDB files four verbs and the nouns under צור: r.bk.aa (bind, besiege) with r.bk.ab מָצוֹר and r.bk.ac מְצוּרָה; r.bl.aa (treat as foe); r.bm.aa (fashion) with r.bm.ab צוּרָה and r.bm.ac צִיר; r.bn.ab צוּר rock; r.bj.ab צַוָּאר and r.bj.ac צַוָּרוֹן. Cross-reference keys with no tokens are put on their words: m.dc.ak (מָצוֹר) on מָצוֹר, m.df.ae (מְצֻרָה) on מְצוּרָה, r.aw.ae and r.bn.ag (צַוָּר, Neh 3:5) on צַוָּאר. Left out: the proper names צוּר Zur (r.bn.ac: a Midianite prince, Num 25:15; 31:8; Jos 13:21; and a Benjamite, 1Ch 8:30; 9:36) and צוּרִיאֵל Zuriel (r.bn.ad, Num 3:35) have no name entries yet; צוּרִישַׁדָּי and אֱלִיצוּר have theirs, and פְּדָהצוּר is under פדה. Tyre צֹר (r.dr.an) and Beth-zur are places; מָצוֹר “Egypt” (m.df.ac, Mic 7:12 etc.) belongs to מצר though the corpus tags Mic 7:12 here. Flint צֹר (Exo 4:25; Ezk 3:9; r.eb.ac) BDB files under צרר; it is surely the same word as צוּר “flint” (Jos 5:2) and might be moved here when צרר is written. The corpus analyses many doubled צָרַר forms as this root (צֹרֵר “adversary”, צְרוּרָה, צַר־לִי “I am in distress”, the hiphil הֵצַר, מְצֵרָה “woman in labour”, Jos 9:4 מְצֹרָרִים, Isa 8:16 צוֹר “bind up the testimony”) and its surfaces carry r.bk.aa beside the צרר keys, so lexicon-support’s count of uses for r.bk.aa includes them. They are left to a צרר entry; Num 10:9 is cited under צוּר II only for its shared meaning. 1Ki 8:37 = 2Ch 6:28 יָצַר and 2Ch 28:20 וַיָּצַר are tagged hiphil by the corpus; the first is read here as qal “besiege”, the second (“distressed him and did not strengthen him”) is left to צרר. Exo 32:4 is read by the corpus as יָצַר. Psa 49:15 Kethiv וצירם / Qere וְצוּרָם carries no key. The Peshitta’s ܛܘܪܐ “mountain” (very common in the Gospels) is not added as a word; it answers to Hebrew הַר as much as to צוּר. Greek: Luk 19:43 χάραξ, the rampart of the siege, is near the Septuagint’s χαράκωσις for מָצוֹר (Deu 20:20) but not the same word. The ar-dara cognate is a lead only; צוּר II may be no more than a by-form of צרר. Lane p. 1744 also has صَارَةٌ “the top of a mountain” under صور (n25177), with ṣ: not followed, since the rock’s cognates show ṯ̣."
+  "note": "Root key צור, as the corpus keys it. BDB files four verbs and the nouns under צור: r.bk.aa (bind, besiege) with r.bk.ab מָצוֹר and r.bk.ac מְצוּרָה; r.bl.aa (treat as foe); r.bm.aa (fashion) with r.bm.ab צוּרָה and r.bm.ac צִיר; r.bn.ab צוּר rock; r.bj.ab צַוָּאר and r.bj.ac צַוָּרוֹן. Cross-reference keys with no tokens are put on their words: m.dc.ak (מָצוֹר) on מָצוֹר, m.df.ae (מְצֻרָה) on מְצוּרָה, r.aw.ae and r.bn.ag (צַוָּר, Neh 3:5) on צַוָּאר. Left out: the proper names צוּר Zur (r.bn.ac: a Midianite prince, Num 25:15; 31:8; Jos 13:21; and a Benjamite, 1Ch 8:30; 9:36) and צוּרִיאֵל Zuriel (r.bn.ad, Num 3:35) have no name entries yet; צוּרִישַׁדָּי and אֱלִיצוּר have theirs, and פְּדָהצוּר is under פדה. Tyre צֹר (r.dr.an) and Beth-zur are places; מָצוֹר “Egypt” (m.df.ac, Mic 7:12 etc.) belongs to מצר though the corpus tags Mic 7:12 here. Flint צֹר (Exo 4:25; Ezk 3:9; r.eb.ac) BDB files under צרר; it is surely the same word as צוּר “flint” (Jos 5:2) and might be moved here when צרר is written. The corpus analyses many doubled צָרַר forms as this root (צֹרֵר “adversary”, צְרוּרָה, צַר־לִי “I am in distress”, the hiphil הֵצַר, מְצֵרָה “woman in labour”, Jos 9:4 מְצֹרָרִים, Isa 8:16 צוֹר “bind up the testimony”) and its surfaces carry r.bk.aa beside the צרר keys, so lexicon-support’s count of uses for r.bk.aa includes them. They are left to a צרר entry; Num 10:9 is cited under צוּר II only for its shared meaning. 1Ki 8:37 = 2Ch 6:28 יָצַר and 2Ch 28:20 וַיָּצַר are tagged hiphil by the corpus; the first is read here as qal “besiege”, the second (“distressed him and did not strengthen him”) is left to צרר. Exo 32:4 is read by the corpus as יָצַר. Psa 49:15 Kethiv וצירם / Qere וְצוּרָם carries no key. The Peshitta’s ܛܘܪܐ “mountain” (very common in the Gospels) is a word here (טֻורָא, origin rock), though it answers to Hebrew הַר as much as to צוּר. ܨܘܪܝܐ “Tyrian” (Act 12:20) is a gentilic of Tyre's name; it may belong in names/ instead. Origins: rock (ṯ̣), bind (ṣ), foe (ṣ́, possible only), form (ṣ, parted from bind by meaning only), neck (sound not shown). Greek: Luk 19:43 χάραξ, the rampart of the siege, is near the Septuagint’s χαράκωσις for מָצוֹר (Deu 20:20) but not the same word. The ar-dara cognate is a lead only; צוּר II may be no more than a by-form of צרר. Lane p. 1744 also has صَارَةٌ “the top of a mountain” under صور (n25177), with ṣ: not followed, since the rock’s cognates show ṯ̣. The \"foe\" and \"fashion\" verbs and צַוָּרוֹן name no key: r.bl.aa and r.bm.aa each list the same 54 tokens, and r.bj.ac lists the 41 of צַוָּאר (r.bj.ab), far beyond these words' few uses."
 }
