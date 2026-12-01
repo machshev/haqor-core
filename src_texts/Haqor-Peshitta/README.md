@@ -186,6 +186,15 @@ The four new personal names use provisional filing roots.
 [Philippians verse reviews](../Haqor-Review/peshitta/50) ·
 [Philippians missing-entry report](../../doc/lexicon/philippians-missing-entries.tsv)
 
+Colossians has 95 verse reviews. All 1,212 English spans select one
+Aramaic word, and every one of the 1,133 source positions has a root,
+lemma, article ID and word index. The report lists 25 missing targets
+at 30 positions. Eleven need a lexeme in an existing article, five need
+a root article and lexeme, and nine need a name article. The proposed
+name articles use provisional filing roots.
+[Colossians verse reviews](../Haqor-Review/peshitta/51) ·
+[Colossians missing-entry report](../../doc/lexicon/colossians-missing-entries.tsv)
+
 Current coverage: Matthew 1-28, Mark 1-16, Luke 1-24, John 1-21, Acts 1-28, Romans 1-16, 1 Corinthians 1-16, 2 Corinthians 1-13, Galatians 1-6, Ephesians 1-6, Philippians 1-4, Colossians 1-4, 1 Thessalonians 1-5, 2 Thessalonians 1-3, 1 Timothy 1-6, 2 Timothy 1-4, Titus 1-3, Philemon, Hebrews 1-13, James 1-5, 1 Peter 1-5, 2 Peter 1-3, 1 John 1-5, 2 John, 3 John, Jude, and Revelation 1-22
 (7,958 of 7,958 Peshitta verses; 0 remain). All Peshitta verses are translated and linked.
 All Peshitta verses use the reviewed, linked source; none requires the
@@ -7942,6 +7951,30 @@ Source checks for Philippians 4:
 
 </details>
 
+Colossians chapter review notes
+
+- In 1:11 and 3:12 “patience of spirit” lets the reader select both
+  parts of the Aramaic idiom. In 1:18 and 2:12 the contracted preposition
+  in “from among the dead” selects `byn#10`. The house in 4:15 selects
+  `byt#1`.
+- In 2:16 “the beginnings of months” preserves both the calendar term
+  and its two source words. The noun in 2:19 means “joints.”
+  The report gives it a proposed article distinct from the similar
+  word for a breastplate at `xrh#10`.
+- In 3:22 “someone’s eye” selects the eye noun in the expression for
+  service performed while someone is watching. In 3:25 “favor shown”
+  and “on account of the person” give separate selections for the two
+  words expressing partiality.
+- In 4:10, 12, 14 and 15 “ask after” and “welfare” distinguish the
+  two words of the greeting. In 4:11 Jesus and Justus both name Paul’s
+  fellow worker. Their name articles currently illustrate other bearers.
+- Some existing lexemes need additional senses. In 2:18 `pl7#7` means
+  “worship.” In 2:22–23 `7x7#4` denotes necessities. In 3:16 `rd2#0`
+  describes instruction. In 4:5 `q2rs2#0` means “opportunity.”
+
+<details>
+<summary>Earlier Colossians translation notes, before the single-word alignment review</summary>
+
 Source checks for Colossians 1:
 
 - The complete chapter was checked against its exact forms, decoded
@@ -8305,6 +8338,8 @@ Source checks for Colossians 4:
   preposition/hand, possessive and identifying genitive name all keep
   separate owners. "Be remembering" retains the command auxiliary and
   remembering participle separately, followed by the speaker's bonds.
+
+</details>
 
 Source checks for 1 Thessalonians 1:
 
