@@ -2,17 +2,71 @@
   "id": "3wr",
   "root": "עור",
   "status": "draft",
+  "created": "2026-11-18",
   "updated": "2026-12-01",
   "tags": [
     "sleep",
     "sight",
     "clothing"
   ],
-  "gloss": "awake, stir; blind; bare; skin",
-  "summary": "A sleeper wakes, a people bestirs itself, and a bribe blinds even those who see clearly. Other words under this spelling name skin and the condition of being uncovered. Punic inscriptions independently attest both waking and animal hide, while Ugaritic and Arabic attest loss of sight. מְעָרָה is a cave or hollow in the rock where David hid from Saul.",
+  "gloss": "awake, rouse; blind; bare; skin; cave",
+  "summary": "Several older roots share this spelling. עוּר is to wake and rouse: a sleeper wakes, Yahweh stirs up a spirit or a nation, hatred stirs up strife; Daniel’s Aramaic עִיר is a wakeful “watcher” from heaven, and the Peshitta New Testament uses the root for waking and keeping watch (Mat 26:41). עִוֵּר is blind, in the eyes or in a judgment a bribe has blinded, as the Peshitta speaks of blindness of heart (Rom 11:25); with these go words for being bared and naked. עוֹר “skin, hide” and מְעָרָה “cave” go back to an older ġ, as Ugaritic ġr “skin” and Arabic ġār “cave” show, apart from the ʿ behind waking and blindness; Daniel’s Aramaic עוּר “chaff” is not yet tied to any of them.",
+  "origins": [
+    {
+      "id": "awake",
+      "gloss": "awake, rouse",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "Ugaritic ʿ-w-r “arouse”; Akkadian êru “become awake” and Punic ʿr “awake” do not show which sound stands behind the letter."
+    },
+    {
+      "id": "blind",
+      "gloss": "blind",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "Arabic ʿawira “lose the sight of one eye”, Ugaritic ʿwrt “blindness”, Ge’ez ʿəwwur “blind”."
+    },
+    {
+      "id": "bare",
+      "gloss": "bare, naked",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "Arabic ʿawra “the private parts”, in the same Arabic root as ʿawira “one-eyed”; Akkadian erû “be naked” and ūru “private parts”."
+    },
+    {
+      "id": "skin",
+      "gloss": "skin, hide",
+      "sounds": {
+        "ע": "ġ"
+      },
+      "note": "Ugaritic ġr “skin”; Punic ʿrt “hide” does not show the sound."
+    },
+    {
+      "id": "cave",
+      "gloss": "cave",
+      "sounds": {
+        "ע": "ġ"
+      },
+      "note": "Arabic ġār and maġāra “cave”, from ġāra “go down deep”."
+    },
+    {
+      "id": "chaff",
+      "gloss": "chaff",
+      "note": "Daniel’s Aramaic only, with later Aramaic ʿūr “husk, chaff”; no cognate shows the older sound."
+    },
+    {
+      "id": "adversary",
+      "gloss": "adversary",
+      "note": "Only 1Sa 28:16. Its tie to the other words of this spelling is unclear; it may be an Aramaic-type spelling of צַר “adversary”."
+    }
+  ],
   "words": [
     {
       "lemma": "עוּר",
+      "origin": "awake",
       "pos": "verb",
       "bdb": [
         "p.bp.aa"
@@ -42,7 +96,8 @@
               ],
               "cognate_ids": [
                 "akk-awake",
-                "pun-awake"
+                "pun-awake",
+                "ug-arouse"
               ]
             }
           ]
@@ -82,7 +137,7 @@
             {
               "id": "stir-up",
               "gloss": "stir up",
-              "definition": "Rouse love or strife, or raise something ready for use.",
+              "definition": "Rouse love or strife, or brandish a spear against a foe.",
               "evidence": [
                 {
                   "ref": "Pro.10.12",
@@ -93,11 +148,13 @@
                   "ref": "Sng.2.7"
                 },
                 {
-                  "ref": "2Sa.23.18"
+                  "ref": "2Sa.23.18",
+                  "note": "Abishai brandished (עוֹרֵר) his spear against three hundred slain."
                 }
               ],
               "cognate_ids": [
-                "akk-awake"
+                "akk-awake",
+                "ug-arouse"
               ]
             }
           ]
@@ -109,15 +166,16 @@
             {
               "id": "be-roused",
               "gloss": "be roused",
-              "definition": "Awake in response to another or be set in motion.",
+              "definition": "Be roused from sleep, or, of a nation, be stirred up to march.",
               "evidence": [
                 {
                   "ref": "Zec.4.1",
                   "role": "defining",
-                  "note": "The sleeper receives the action."
+                  "note": "“Like a man who is roused (יֵעוֹר) from his sleep.”"
                 },
                 {
-                  "ref": "Jer.6.22"
+                  "ref": "Jer.6.22",
+                  "note": "A great nation is stirred up (יֵעוֹר) from the farthest parts of the earth."
                 }
               ],
               "cognate_ids": [
@@ -156,6 +214,7 @@
     },
     {
       "lemma": "עוֹר",
+      "origin": "skin",
       "pos": "noun",
       "bdb": [
         "p.br.ab"
@@ -175,6 +234,9 @@
             {
               "ref": "Ezk.37.8"
             }
+          ],
+          "cognate_ids": [
+            "ug-skin"
           ]
         },
         {
@@ -203,6 +265,7 @@
     },
     {
       "lemma": "עִוֵּר",
+      "origin": "blind",
       "pos": "adjective",
       "bdb": [
         "p.bo.ab"
@@ -267,6 +330,7 @@
     },
     {
       "lemma": "עָוַר",
+      "origin": "blind",
       "pos": "verb",
       "bdb": [
         "p.bo.aa"
@@ -314,6 +378,7 @@
     },
     {
       "lemma": "עָרוֹם",
+      "origin": "bare",
       "pos": "adjective",
       "bdb": [
         "p.bq.ad"
@@ -345,6 +410,7 @@
     },
     {
       "lemma": "עֵירֹם",
+      "origin": "bare",
       "pos": "adjective",
       "bdb": [
         "p.bq.ac"
@@ -376,6 +442,7 @@
     },
     {
       "lemma": "עִוָּרוֹן",
+      "origin": "blind",
       "pos": "noun",
       "bdb": [
         "p.bo.ac"
@@ -406,6 +473,7 @@
     },
     {
       "lemma": "עַוֶּרֶת",
+      "origin": "blind",
       "pos": "noun",
       "gloss": "blindness in an animal",
       "senses": [
@@ -430,6 +498,7 @@
     },
     {
       "lemma": "עוּר",
+      "origin": "bare",
       "pos": "verb",
       "bdb": [
         "p.bq.aa"
@@ -443,12 +512,12 @@
             {
               "id": "be-uncovered",
               "gloss": "be uncovered",
-              "definition": "The bow is exposed and ready for action. This is the only Hebrew instance assigned to this verb.",
+              "definition": "Be laid bare: the bow is drawn out bare for use. It occurs only here.",
               "evidence": [
                 {
                   "ref": "Hab.3.9",
                   "role": "defining",
-                  "note": "The bow is the subject of the verb."
+                  "note": "עֶרְיָה תֵעוֹר קַשְׁתֶּךָ: “your bow is laid utterly bare”."
                 }
               ],
               "cognate_ids": [
@@ -457,10 +526,12 @@
             }
           ]
         }
-      ]
+      ],
+      "summary": "Only at Hab 3:9, where the bow is laid bare. The form could also be read as the bow being “roused”, from waking; the reading “bare” rests on עֶרְיָה “bare” beside it."
     },
     {
       "lemma": "מָעוֹר",
+      "origin": "bare",
       "pos": "noun",
       "bdb": [
         "p.bq.ab"
@@ -488,6 +559,7 @@
     },
     {
       "lemma": "מַעֲרֹם",
+      "origin": "bare",
       "pos": "noun",
       "bdb": [
         "p.bq.ae"
@@ -514,26 +586,29 @@
     },
     {
       "lemma": "עִיר",
+      "origin": "awake",
       "pos": "noun",
       "gloss": "alarm, agitation",
       "senses": [
         {
           "id": "alarm-agitation",
           "gloss": "alarm, agitation",
-          "definition": "A proposed reading for the sudden terror that falls upon a mother. Its spelling also permits the much more common reading “city” in other contexts.",
+          "definition": "Sudden alarm or anguish that falls on the mother of young men, set beside בֶּהָלוֹת “terrors”.",
           "evidence": [
             {
               "ref": "Jer.15.8",
               "role": "defining",
-              "note": "The following word denotes terrors. The sense is inferred from that pairing."
+              "note": "עִיר וּבֶהָלוֹת: alarm and terrors fall on her suddenly. The sense is read from the pairing."
             }
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "summary": "Only at Jer 15:8, read as the alarm of being roused. The same letters spell the common עִיר “city”, and the sense rests on this one verse."
     },
     {
       "lemma": "עִיר",
+      "origin": "awake",
       "pos": "noun",
       "bdb": [
         "xp.ad.ak"
@@ -561,10 +636,12 @@
       ],
       "lang": "arc",
       "root": "עיר",
-      "gender": "m"
+      "gender": "m",
+      "summary": "Daniel’s Aramaic name for a heavenly messenger, the wakeful one who keeps watch, from the root’s sense of waking."
     },
     {
       "lemma": "עוּר",
+      "origin": "chaff",
       "pos": "noun",
       "bdb": [
         "xp.ad.ad"
@@ -588,10 +665,12 @@
         }
       ],
       "lang": "arc",
-      "gender": "m"
+      "gender": "m",
+      "summary": "Daniel’s Aramaic word for chaff. Nothing yet ties it to the other words of this spelling."
     },
     {
       "lemma": "עָר",
+      "origin": "awake",
       "pos": "verb",
       "gloss": "keep awake; awaken",
       "stems": [
@@ -679,6 +758,7 @@
     },
     {
       "lemma": "עוִירָא",
+      "origin": "blind",
       "pos": "adjective",
       "gloss": "blind",
       "senses": [
@@ -710,6 +790,7 @@
     },
     {
       "lemma": "עוִירֻותָֿא",
+      "origin": "blind",
       "pos": "noun",
       "gloss": "blindness of understanding",
       "senses": [
@@ -734,6 +815,7 @@
     },
     {
       "lemma": "עַוַר",
+      "origin": "blind",
       "pos": "verb",
       "gloss": "blind",
       "stems": [
@@ -784,6 +866,7 @@
     },
     {
       "lemma": "מְעָרָה",
+      "origin": "cave",
       "pos": "noun",
       "gender": "f",
       "gloss": "cave",
@@ -805,12 +888,17 @@
               "ref": "1Sa.24.4",
               "note": "“There was a cave (מְעָרָה)” by the sheepfolds; Saul went in, and David and his men were in its recesses."
             }
+          ],
+          "cognate_ids": [
+            "ar-cave"
           ]
         }
-      ]
+      ],
+      "summary": "A cave. Arabic ġār and maġāra “cave”, from ġāra “go down deep”, show an older ġ behind its ע, so it comes from a root apart from waking and blindness."
     },
     {
       "lemma": "עָר",
+      "origin": "adversary",
       "pos": "noun",
       "gloss": "adversary",
       "gender": "m",
@@ -830,12 +918,13 @@
           ]
         }
       ],
-      "summary": "The noun for an adversary occurs when Samuel speaks of Yahweh’s opposition to Saul. Its connection with waking or rousing is uncertain."
+      "summary": "The noun for an adversary, only where Samuel speaks of Yahweh having become Saul’s adversary. Its tie to the other words of this spelling is unclear; it may be an Aramaic-type spelling of צַר “adversary”."
     }
   ],
   "cognates": [
     {
       "id": "akk-awake",
+      "origin": "awake",
       "lang": "akk",
       "form": "êru",
       "translit": "êru",
@@ -850,6 +939,7 @@
     },
     {
       "id": "pun-awake",
+      "origin": "awake",
       "lang": "phn",
       "form": "𐤏𐤓",
       "translit": "ʿr",
@@ -864,6 +954,7 @@
     },
     {
       "id": "pun-hide",
+      "origin": "skin",
       "lang": "phn",
       "form": "𐤏𐤓𐤕",
       "translit": "ʿrt",
@@ -878,6 +969,7 @@
     },
     {
       "id": "ug-blind",
+      "origin": "blind",
       "lang": "uga",
       "form": "𐎓𐎆𐎗𐎚",
       "translit": "ʿwrt",
@@ -895,6 +987,7 @@
     },
     {
       "id": "ar-blind",
+      "origin": "blind",
       "lang": "ar",
       "form": "عَوِرَ",
       "translit": "ʿawira",
@@ -912,6 +1005,7 @@
     },
     {
       "id": "ar-naked",
+      "origin": "bare",
       "lang": "ar",
       "form": "عَوْرَة",
       "translit": "ʿawra",
@@ -929,6 +1023,7 @@
     },
     {
       "id": "akk-naked",
+      "origin": "bare",
       "lang": "akk",
       "form": "erû",
       "translit": "erû",
@@ -943,6 +1038,7 @@
     },
     {
       "id": "akk-pudenda",
+      "origin": "bare",
       "lang": "akk",
       "form": "ūru",
       "translit": "ūru",
@@ -957,6 +1053,7 @@
     },
     {
       "id": "arc-chaff",
+      "origin": "chaff",
       "lang": "arc",
       "form": "עוּר",
       "translit": "ʿūr",
@@ -971,6 +1068,7 @@
     },
     {
       "id": "gez-blind",
+      "origin": "blind",
       "lang": "gez",
       "form": "ዕዉር",
       "translit": "ʿəwwur",
@@ -984,6 +1082,65 @@
           "source": "dillmann-1865",
           "locator": "col. 995, ዕዉር, also ዕውር; Lev 19:14, Isa 43:8 and John 9:1",
           "note": "The participle describes loss of sight and a failure of understanding."
+        }
+      ]
+    },
+    {
+      "id": "ug-arouse",
+      "origin": "awake",
+      "lang": "uga",
+      "form": "𐎓𐎆𐎗",
+      "translit": "ʿ-w-r",
+      "gloss": "arouse",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "§93 Glossary, p. 195, /ʿ-w-r/, KTU 1.4 IV:39 (text 85.2), “to arouse”"
+        }
+      ]
+    },
+    {
+      "id": "ug-skin",
+      "origin": "skin",
+      "lang": "uga",
+      "form": "𐎙𐎗",
+      "translit": "ġr",
+      "gloss": "skin",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ġ"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "§93 Glossary, p. 197, ġr, KTU 1.5 VI:17 (text 87.3), “skin”"
+        }
+      ]
+    },
+    {
+      "id": "ar-cave",
+      "origin": "cave",
+      "lang": "ar",
+      "form": "غَارٌ، مَغَارَةٌ",
+      "translit": "ġār, maġāra",
+      "gloss": "cave, cavern",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ġ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 2307, n32610, غَارٌ"
+        },
+        {
+          "source": "lane",
+          "locator": "Book I, p. 2306, n32605, غَارَ",
+          "note": "go down deep, sink"
         }
       ]
     }
@@ -1005,5 +1162,5 @@
       ]
     }
   ],
-  "note": "City is already in ir, which left the watcher and proposed noun of agitation here. No token key for agitation: p.bp.ab would assign it hundreds of cities. The skin count includes Beor by spelling. Both blindness nouns draw on the same three tokens: p.bo.ad is omitted. Hab 3:9 is disputed. The connection between chaff, hide, and nakedness is unclear; the cognates support individual meanings. Syriac lexeme 2285 and the wakeful adjective 2311 lack NT occurrences in SEDRA. Syriac verbal and adjectival uses are anchored to lexemes 2282–2284 and 2310. The Er, Eri, Eran and Jaur names are compared by form; none has an explicit naming explanation.\n\nAdded 2026-11-21: מְעָרָה, from its former one-word entry. Filed under the hollow root עור with the ma- prefix: Arabic مَغَارَةٌ and غَارٌ 'cave' (Lane p. 2307) come from غَارَ 'go down deep, sink' (Lane p. 2306), so the ע goes back to ġ, unlike עור 'awake' and עור 'skin' in the same entry.\n\nIts former note: Root corrected to מער. The earlier עֶרֶר assignment was a surface-key error."
+  "note": "City is already in ir, which left the watcher and proposed noun of agitation here. No token key for agitation: p.bp.ab would assign it hundreds of cities. The skin count includes Beor by spelling. Both blindness nouns draw on the same three tokens: p.bo.ad is omitted. Hab 3:9 is disputed. The connection between chaff, hide, and nakedness is unclear; the cognates support individual meanings. Syriac lexeme 2285 and the wakeful adjective 2311 lack NT occurrences in SEDRA. Syriac verbal and adjectival uses are anchored to lexemes 2282–2284 and 2310. The Er, Eri, Eran and Jaur names are compared by form; none has an explicit naming explanation.\n\nAdded 2026-11-21: מְעָרָה, from its former one-word entry. Filed under the hollow root עור with the ma- prefix: Arabic مَغَارَةٌ and غَارٌ 'cave' (Lane p. 2307) come from غَارَ 'go down deep, sink' (Lane p. 2306), so the ע goes back to ġ, unlike עור 'awake' and עור 'skin' in the same entry.\n\nIts former note: Root corrected to מער. The earlier עֶרֶר assignment was a surface-key error.\n\nAdded 2026-12-01: origins. Segert's glossary (local OCR, pages counted from the running heads; page images not viewed) gives Ugaritic /ʿ-w-r/ “to arouse” (p. 195) and ʿwrt “blindness” with ʿ, but ġr “skin” (p. 197) with ġ; Lane's غور gives the cave words with ġ; Lane's عور holds both ʿawira “one-eyed” and ʿawra “pudenda”, so blind and bare show the same ʿ and might be one older root (kept apart here by meaning). The awake origin's ʿ rests on Ugaritic alone. עָרוֹם and עֵירֹם may belong rather with ערם/ערה; kept here as before. 1Sa 28:16 עָרֶךָ as an Aramaic-type spelling of צָרֶךָ is a lead, not checked against cognates."
 }
