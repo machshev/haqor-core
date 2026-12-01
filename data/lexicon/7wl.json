@@ -16,10 +16,39 @@
     "promise"
   ],
   "gloss": "strength, ability, wealth, army; writhe, be in labour, tremble; whirl, dance; sand",
-  "summary": "One spelling covering two older roots. חַיִל is strength: the might God girds a man with, the worth of a capable man or woman, the wealth strength gains, and the army that is a nation’s strength (Zec 4:6; Rut 3:11; Deu 8:17–18; Exo 14:28); Arabic ḥawl, ḥayl “strength, power” shows ḥ behind its ח. The verb חוּל is to writhe as a woman in labour, to bring forth, and to tremble before Yahweh (Isa 66:7–8; Psa 114:7), with חִיל “labour pain”; Akkadian ḫiālu “be in labour” and Ugaritic ḫl show ḫ, another older sound. The same verb whirls like a storm and dances (Jer 23:19; Jdg 21:21), whence מָחוֹל, מְחוֹלָה “dance”; חוֹל “sand” is kept with the root, its tie not yet understood.",
+  "summary": "One spelling covering at least two older roots. חַיִל is strength: the might God girds a man with, the worth of a capable man or woman, the wealth strength gains, and the army that is a nation’s strength (Zec 4:6; Rut 3:11; Deu 8:17–18; Exo 14:28); Daniel’s Aramaic has it for an army and the host of heaven (Dan 4:32), the Peshitta’s ḥaylā is the power of God and of his spirit (Luk 1:35), and Arabic ḥawl, ḥayl “strength, power” shows ḥ behind its ח. The verb חוּל is to writhe as a woman in labour, to bring forth, and to tremble before Yahweh (Isa 66:7–8; Psa 114:7), with חִיל “labour pain”; Akkadian ḫiālu “be in labour” and Ugaritic ḫl show ḫ, another older sound. The same verb whirls like a storm and dances (Jer 23:19; Jdg 21:21), whence מָחוֹל, מְחוֹלָה “dance”; חוֹל “sand”, the Peshitta’s ḥālā, is kept with the root, its tie not yet understood, and neither the dance nor the sand has a cognate that shows its older sound.",
+  "origins": [
+    {
+      "id": "strength",
+      "gloss": "strength, wealth, army",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "Arabic ḥawl, ḥayl “strength, power, might”: חַיִל in all its senses, Daniel’s Aramaic חַיִל, and the Peshitta’s ḥaylā with its verb and adjective. The verb’s “be firm, endure” (Psa 10:5; Job 20:21) is of this root too, though it stands under the one verb חוּל; and חֵל “rampart” is placed here as a city’s strength, which is not certain."
+    },
+    {
+      "id": "labour",
+      "gloss": "writhe, be in labour; tremble",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "Akkadian ḫiālu “be in labour” and ḫīlū “labour pains”, Ugaritic ḫl “go into labour”: the verb חוּל “writhe, bring forth, tremble”, with חִיל, חִילָה and חַלְחָלָה “anguish”."
+    },
+    {
+      "id": "dance",
+      "gloss": "whirl, dance",
+      "note": "מָחוֹל and מְחוֹלָה “dance”, with the verb’s whirling and dancing (Jer 23:19; Jdg 21:21), which stand under the one verb חוּל. No cognate yet shows the older sound: Jewish Aramaic חוּל “dance” cannot, and Arabic ḥawla “around” (ḥ) is only possible."
+    },
+    {
+      "id": "sand",
+      "gloss": "sand",
+      "note": "חוֹל and the Peshitta’s ḥālā. The only cognate, Aramaic, cannot show which older sound stands behind ח."
+    }
+  ],
   "words": [
     {
       "lemma": "חַיִל",
+      "origin": "strength",
       "pos": "noun",
       "gender": "m",
       "gloss": "strength, might; ability, worth; wealth; army, force",
@@ -513,6 +542,7 @@
     },
     {
       "lemma": "חַיִל",
+      "origin": "strength",
       "lang": "arc",
       "root": "חיל",
       "pos": "noun",
@@ -579,6 +609,7 @@
     },
     {
       "lemma": "חֵל",
+      "origin": "strength",
       "pos": "noun",
       "gender": "m",
       "gloss": "rampart, outer wall",
@@ -632,6 +663,7 @@
     },
     {
       "lemma": "חוּל",
+      "origin": "labour",
       "pos": "verb",
       "gloss": "writhe, be in labour, bring forth; tremble; whirl; dance; wait; be firm",
       "summary": "Chiefly to writhe as a woman in labour, to bring forth, and to tremble in fear before Yahweh; Akkadian ḫiālu and Ugaritic ḫl show ḫ behind this ח. It is also used of a storm or sword whirling and of dancing, of waiting, and in two verses of ways and prosperity that stand firm, which goes with חַיִל “strength” (ḥ). How the waiting is tied to the rest is not clear.",
@@ -1254,6 +1286,7 @@
     },
     {
       "lemma": "חִיל",
+      "origin": "labour",
       "pos": "noun",
       "gender": "m",
       "gloss": "writhing, labour pain, anguish",
@@ -1381,6 +1414,7 @@
     },
     {
       "lemma": "חִילָה",
+      "origin": "labour",
       "pos": "noun",
       "gender": "f",
       "gloss": "anguish",
@@ -1411,6 +1445,7 @@
     },
     {
       "lemma": "חַלְחָלָה",
+      "origin": "labour",
       "pos": "noun",
       "gender": "f",
       "gloss": "anguish, trembling",
@@ -1454,6 +1489,7 @@
     },
     {
       "lemma": "מְחוֹלָה",
+      "origin": "dance",
       "pos": "noun",
       "gender": "f",
       "gloss": "dance, dancing",
@@ -1528,6 +1564,7 @@
     },
     {
       "lemma": "מָחוֹל",
+      "origin": "dance",
       "pos": "noun",
       "gender": "m",
       "gloss": "dance, dancing",
@@ -1631,6 +1668,7 @@
     },
     {
       "lemma": "חוֹל",
+      "origin": "sand",
       "pos": "noun",
       "gender": "m",
       "gloss": "sand",
@@ -1785,6 +1823,7 @@
     },
     {
       "lemma": "חַילָא",
+      "origin": "strength",
       "lang": "syc",
       "root": "חיל",
       "pos": "noun",
@@ -1870,12 +1909,12 @@
         {
           "id": "army-host-2",
           "gloss": "army, host",
-          "definition": "In the plural, armed forces: the king’s armies, the armies around Jerusalem, the armies of heaven following the Word of God.",
+          "definition": "An armed force, and in the plural armies: the army around Jerusalem, the king’s armies, the armies of heaven following the Word of God.",
           "evidence": [
             {
               "ref": "Luk.21.20",
               "role": "defining",
-              "note": "“When you see Jerusalem surrounded by armies (ܚܝܠܘܬܐ), know that its desolation has come near.”"
+              "note": "“When you see Jerusalem with an army (ܚܝܠܐ) surrounding it, know that its desolation has come near”: the singular, where the Greek has “armies”."
             },
             {
               "ref": "Mat.22.7",
@@ -1897,6 +1936,7 @@
     },
     {
       "lemma": "חַיֵּל",
+      "origin": "strength",
       "lang": "syc",
       "root": "חיל",
       "pos": "verb",
@@ -1987,6 +2027,7 @@
     },
     {
       "lemma": "חַילְתָנָא",
+      "origin": "strength",
       "lang": "syc",
       "root": "חיל",
       "pos": "adjective",
@@ -2036,6 +2077,7 @@
     },
     {
       "lemma": "חָלָא",
+      "origin": "sand",
       "lang": "syc",
       "root": "חלא",
       "pos": "noun",
@@ -2127,6 +2169,7 @@
     },
     {
       "id": "akk-hialu",
+      "origin": "labour",
       "lang": "akk",
       "form": "ḫiālu",
       "translit": "ḫiālu (ḫâlu)",
@@ -2149,6 +2192,7 @@
     },
     {
       "id": "akk-hilu",
+      "origin": "labour",
       "lang": "akk",
       "form": "ḫīlū",
       "translit": "ḫīlū",
@@ -2167,6 +2211,7 @@
     },
     {
       "id": "uga-hl",
+      "origin": "labour",
       "lang": "uga",
       "form": "𐎃𐎍",
       "translit": "ḫl",
@@ -2185,6 +2230,7 @@
     },
     {
       "id": "akk-hiealu",
+      "origin": "strength",
       "lang": "akk",
       "form": "ḫiʾālu",
       "translit": "ḫiʾālu, pl. ḫayālāni",
@@ -2200,6 +2246,7 @@
     },
     {
       "id": "arc-heil",
+      "origin": "strength",
       "lang": "arc",
       "form": "חֵילָא",
       "translit": "ḥêlāʾ",
@@ -2230,6 +2277,7 @@
     },
     {
       "id": "arc-hala",
+      "origin": "sand",
       "lang": "arc",
       "form": "חָלָא",
       "translit": "ḥālāʾ",
@@ -2404,7 +2452,7 @@
     },
     {
       "topic": "armies-around-jerusalem",
-      "statement": "Nebuchadnezzar and all his חַיִל fought against Jerusalem and its cities, besieged it, and broke it down (Jer 34:1, 7; 39:1; 52:4, 14). Jesus told his disciples, “When you see Jerusalem surrounded by armies (ܚܝܠܘܬܐ), then know that its desolation has come near … for these are days of vengeance, that all things written may be fulfilled” (Luk 21:20–22), and so it was when Rome’s armies besieged it in AD 70. Ezekiel sees Gog come from the far north in the latter years with a great company, a חַיִל רָב, against the land brought back from the sword, and Yahweh himself judges him there (Ezk 38:8, 15–16, 22). After the thousand years Gog and Magog, as many as the חוֹל of the sea, surround the camp of the saints and the beloved city, and fire from heaven devours them (Rev 20:7–9). From the verses: the army gathered about Jerusalem is a pattern that recurs — Babylon, Rome, Gog at Christ’s coming, and the last uprising — and each time Yahweh brings it to judgment.",
+      "statement": "Nebuchadnezzar and all his חַיִל fought against Jerusalem and its cities, besieged it, and broke it down (Jer 34:1, 7; 39:1; 52:4, 14). Jesus told his disciples, “When you see Jerusalem surrounded by an army (ܚܝܠܐ), then know that its desolation has come near … for these are days of vengeance, that all things written may be fulfilled” (Luk 21:20–22), and so it was when Rome’s armies besieged it in AD 70. Ezekiel sees Gog come from the far north in the latter years with a great company, a חַיִל רָב, against the land brought back from the sword, and Yahweh himself judges him there (Ezk 38:8, 15–16, 22). After the thousand years Gog and Magog, as many as the חוֹל of the sea, surround the camp of the saints and the beloved city, and fire from heaven devours them (Rev 20:7–9). From the verses: the army gathered about Jerusalem is a pattern that recurs — Babylon, Rome, Gog at Christ’s coming, and the last uprising — and each time Yahweh brings it to judgment.",
       "evidence": [
         {
           "ref": "Jer.34.1"
@@ -2472,5 +2520,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13. The database keys all of BDB’s חוּל and חַיִל words under חול; Biblical Aramaic חַיִל (xh.ah.ad) and the Peshitta’s words are keyed חיל, and the Peshitta’s “sand” חלא. Two older roots in one spelling: ḥ “strength” (Arabic ḥawl, ḥayl) behind חַיִל and the qal “be firm” (Psa 10:5; Job 20:21); ḫ “be in labour” (Akkadian ḫiālu, ḫīlū; Ugaritic ḫl) behind חוּל “writhe, bring forth, tremble”, חִיל, חִילָה, חַלְחָלָה. Not yet placed: whirl and dance (Arabic ḥawl “around” recorded as possible, ḥ), חֵל “rampart”, the sense “wait”, and חוֹל “sand” (Aramaic only, which cannot show ḥ/ḫ). Lead not followed: Ge’ez ḫayl “strength, power” (Anderson–Moser SEM000776 ḫyl “strong”), which would show ḫ against Arabic ḥ for strength; Dillmann and Leslau not checked. Fisher (p. 92) suggests Tigre ḥelā “be strong, overpower” may join the two senses; not followed. Keys: BDB lists the verb’s tokens under both h.bf.aa and h.bg.aa (“be firm”); this entry names h.bf.aa only. חִיל (h.bf.ac) and חִילָה (h.bf.ad) share one token list; h.bf.ac is named on חִיל and חִילָה (Job 6:10) has no key. h.bf.ae (חֵל) is BDB’s list of the construct חֵיל of חַיִל as well as the rampart, so its 63 uses overstate the rampart’s eight or so (2Sa 20:15; 1Ki 21:23; Isa 26:1; Lam 2:8; Nam 3:8; Psa 48:14; 122:7; Oba 1:20 is read as “host”); xh.ah.ad likewise carries Hebrew tokens of the same spelling, and h.bg.ab carries Dan 3:20; 4:11; 4:32; 5:7. Not claimed: h.bf.af חֵילָה (no tokens, cross-reference to חֵל, Psa 48:14), the cross-references h.cd.an, h.cd.ao, h.cg.af, h.ci.ae, h.cp.ag, h.cw.ac, m.bm.ah, m.bn.ak, m.bn.aw. Names: Helon (h.bf.aj) in names/helon.json; places left out: חֵילָם Helam (h.bf.ag, whose key also carries the noun חֵילָם “their wealth”), חֹלוֹן Holon (h.bf.ai), חִילֵן Hilen (h.bf.ah); the Aramaean Hul חוּל (h.bg.ac, Gen 10:23) is a person with no name entry yet. The Psa 10:10 ketiv חֵלְכָּאִים is filed by BDB under חַיִל/חֵל; not entered. Gen 8:10 וַיָּחֶל is entered as piel “wait” but may be יחל. Pro 26:10 is left uncertain. The window חַלּוֹן belongs to another root. חִילָה's one token is counted under חִיל (the two share one list of occurrences). Oracc writes Akkadian ḫ as h."
+  "note": "Drafted 2026-11-13. The database keys all of BDB’s חוּל and חַיִל words under חול; Biblical Aramaic חַיִל (xh.ah.ad) and the Peshitta’s words are keyed חיל, and the Peshitta’s “sand” חלא. Two older roots in one spelling: ḥ “strength” (Arabic ḥawl, ḥayl) behind חַיִל and the qal “be firm” (Psa 10:5; Job 20:21); ḫ “be in labour” (Akkadian ḫiālu, ḫīlū; Ugaritic ḫl) behind חוּל “writhe, bring forth, tremble”, חִיל, חִילָה, חַלְחָלָה. Origins recorded 2026-12-01: strength (ḥ), labour (ḫ), and two with no sound shown, dance and sand (as 3wr keeps chaff apart). Judgment calls in it: חֵל “rampart” is put under strength (BDB's II חול, and its summary's “a city's strength”), though Arabic ḥawl “around” is as possible; the dance nouns are kept apart from labour although BDB's I חול joins whirl, dance and writhe in one verb, because no cognate shows ḫ for dance and the only candidate (ḥawla “around”) shows ḥ; the one verb חוּל is under labour but also holds “be firm” (BDB's h.bg.aa, strength), “whirl”, “dance” and “wait”. So ar-hawl (named on the verb's “be firm”), ar-hawl-around and arc-hul-dance (both named on the verb) carry no origin, since a word may not name a cognate of another origin; splitting “be firm” out as its own verb would let ar-hawl take strength. The sense “wait” is not placed. Lead not followed: Ge’ez ḫayl “strength, power” (Anderson–Moser SEM000776 ḫyl “strong”), which would show ḫ against Arabic ḥ for strength; Dillmann and Leslau not checked. Fisher (p. 92) suggests Tigre ḥelā “be strong, overpower” may join the two senses; not followed. Keys: BDB lists the verb’s tokens under both h.bf.aa and h.bg.aa (“be firm”); this entry names h.bf.aa only. חִיל (h.bf.ac) and חִילָה (h.bf.ad) share one token list; h.bf.ac is named on חִיל and חִילָה (Job 6:10) has no key. h.bf.ae (חֵל) is BDB’s list of the construct חֵיל of חַיִל as well as the rampart, so its 63 uses overstate the rampart’s eight or so (2Sa 20:15; 1Ki 21:23; Isa 26:1; Lam 2:8; Nam 3:8; Psa 48:14; 122:7; Oba 1:20 is read as “host”); xh.ah.ad likewise carries Hebrew tokens of the same spelling, and h.bg.ab carries Dan 3:20; 4:11; 4:32; 5:7. Not claimed: h.bf.af חֵילָה (no tokens, cross-reference to חֵל, Psa 48:14), the cross-references h.cd.an, h.cd.ao, h.cg.af, h.ci.ae, h.cp.ag, h.cw.ac, m.bm.ah, m.bn.ak, m.bn.aw. Names: Helon (h.bf.aj) in names/helon.json; places left out: חֵילָם Helam (h.bf.ag, whose key also carries the noun חֵילָם “their wealth”), חֹלוֹן Holon (h.bf.ai), חִילֵן Hilen (h.bf.ah); the Aramaean Hul חוּל (h.bg.ac, Gen 10:23) is a person with no name entry yet. The Psa 10:10 ketiv חֵלְכָּאִים is filed by BDB under חַיִל/חֵל; not entered. Gen 8:10 וַיָּחֶל is entered as piel “wait” but may be יחל. Pro 26:10 is left uncertain. The window חַלּוֹן belongs to another root. חִילָה's one token is counted under חִיל (the two share one list of occurrences). Oracc writes Akkadian ḫ as h."
 }
