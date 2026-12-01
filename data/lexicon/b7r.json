@@ -14,8 +14,8 @@
     "life",
     "land-promise"
   ],
-  "gloss": "choose, select, prefer; (rarely) test, prove; the chosen; the choicest",
-  "summary": "To choose: to pick out one from many, as men for battle, stones from a stream or a bull for sacrifice, and to choose a way, preferring one thing to another, as life or death, Yahweh or other gods. Above all Yahweh chooses: Abraham and his seed, Israel to be his treasured people, Levi and Aaron for the priesthood, Saul, David and his son for king, and the place he will choose to put his name, Jerusalem and Zion, which he will choose again. In Isa 48:10 the choosing is a testing, “I have chosen you in the furnace of affliction”, beside “I have refined you”; the Aramaic and Syriac verb is to test and prove, and the Peshitta uses it for proving faith like gold in the fire. From the root come בָּחִיר “chosen one”, Yahweh's servant, Moses, David and Israel; מִבְחָר “the choicest”; and בָּחוּר, spelled as the participle “chosen”, the usual word for a young man in his strength, whose tie to the root's sense is not clear.",
+  "gloss": "choose, pick out; prefer; test, prove",
+  "summary": "To choose: to pick out one from many, as men for battle, stones from a stream or a bull for sacrifice, and to choose a way, preferring one thing to another, as life or death, Yahweh or other gods. Above all Yahweh chooses: Abraham and his seed, Israel to be his treasured people, Levi and Aaron for the priesthood, Saul, David and his son for king, and the place he will choose to put his name, Jerusalem and Zion, which he will choose again. In Isa 48:10 the choosing is a testing, “I have chosen you in the furnace of affliction”, beside “I have refined you”; in the Peshitta the verb is to examine, perceive and prove, and its noun is the proving of faith like gold in the fire. From the root come בָּחִיר “chosen one”, Yahweh's servant, Moses, David and Israel; מִבְחָר “the choicest”; and בָּחוּר, spelled as the participle “chosen”, the usual word for a young man in his strength, whose tie to the root's sense is not clear.",
   "words": [
     {
       "lemma": "בָּחַר",
@@ -820,7 +820,7 @@
       "bdb": [
         "b.bg.ab"
       ],
-      "summary": "About forty-five times: a young man in his strength, set beside the virgin and against the old man, and the young men of a people as its fighting men. It is spelled as the verb's passive participle “chosen”, and some verses can be read either way (Psa 89:20; 1Sa 9:2, Saul “a בָּחוּר and good”), but how “young man” comes from “choose” is not clear: no cognate yet found shares the meaning, so the root's other cognates count against it.",
+      "summary": "About forty-five times: a young man in his strength, set beside the virgin and against the old man, and the young men of a people as its fighting men. It is spelled as the verb's passive participle “chosen”, and some verses can be read either way (Psa 89:20; 1Sa 9:2, Saul “a בָּחוּר and good”), but how “young man” comes from “choose” is not clear: no cognate yet found shares the meaning.",
       "senses": [
         {
           "id": "bachur-young-man",
@@ -1308,7 +1308,7 @@
       ],
       "pos": "verb",
       "gloss": "examine, perceive; (ethpeel) be tested, proved",
-      "summary": "The Peshitta's verb, nine times: to look closely at and discern, and in the passive to be tried and proved, as gold in the fire. It is the sense of the Hebrew in Isa 48:10 and Job 34:4; the Peshitta's word for “choose” is another root (ܓܒܐ).",
+      "summary": "The Peshitta's verb, seven times: to look closely at and discern, and in the passive to be tried and proved, as gold in the fire. It is the sense of the Hebrew in Isa 48:10 and Job 34:4; the Peshitta's word for “choose” is another root (ܓܒܐ).",
       "stems": [
         {
           "stem": "peal",
@@ -1445,7 +1445,7 @@
             },
             {
               "ref": "Isa.28.16",
-              "note": "The Hebrew: “a stone, a tested stone (אֶבֶן בֹּחַן), a precious corner of a sure foundation.”"
+              "note": "Comparison, without the word: the Hebrew has “a stone, a tested stone (אֶבֶן בֹּחַן), a precious corner of a sure foundation.”"
             }
           ],
           "kin": [
@@ -1463,6 +1463,7 @@
         "b.bg.ah"
       ],
       "gender": "m",
+      "summary": "מִבְחָר as 2 Kings spells it, twice (2Ki 3:19; 19:23): the choicest of a class.",
       "senses": [
         {
           "id": "choice-select",
@@ -1471,8 +1472,16 @@
           "evidence": [
             {
               "ref": "2Ki.3.19",
-              "role": "defining"
+              "role": "defining",
+              "note": "“Every fortified city and every choice city (עִיר מִבְחוֹר).”"
+            },
+            {
+              "ref": "2Ki.19.23",
+              "note": "“The choicest of its cypresses (מִבְחוֹר בְּרֹשָׁיו)”; Isa 37:24 has מִבְחַר."
             }
+          ],
+          "kin": [
+            "mivchar-choicest"
           ]
         }
       ]
@@ -1679,5 +1688,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-18. Root key בחר as the brief keys it. NAMES: יִבְחָר Ibhar (b.bg.af, with the zero-token cross-reference j.ag.ad) is in names/ibhar.json; מִבְחָר Mibhar (b.bg.ai) is in names/mibhar.json. LEFT OUT: the place בַּחֻרִים Bahurim (b.bg.ae; TIPNR bba7uriym@2Sa.3.16 is a place) and the gentilic בַּחֲרוּמִי Baharumite (b.bg.aj, 1Ch 11:33; Barhumite at 2Sa 23:31, see names/azmaveth.json): places have no name entries and their keys are not claimed. b.bg.ah (מִבְחוֹר, 2Ki 3:19; 19:23) lists the same tokens as b.bg.ag and is not named; m.ai.am, its zero-token cross-reference, is put on מִבְחָר. The brief's verb tokens with no stem include בָּחֳרִי־אַף (Exo 11:8; 1Sa 20:34; Isa 7:4; Lam 2:3; 2Ch 25:10), which is חֳרִי (root חרה) with בְּ, filed here by spelling, and the noun בָּחוּר. PUAL: Ecc 9:4 ketiv יְבֻחַר, qere יְחֻבַּר (חבר), not entered; the text read follows the qere. OPEN QUESTIONS: (1) בָּחוּר “young man”: no cognate shares the meaning, and the link to “choose” is not shown. The verses where “chosen” and “young man” meet (1Sa 9:2; Psa 89:20; Jer 48:15 מִבְחַר בַּחוּרָיו; the picked men of war) could support “young men as the choice, fighting men”, but this is not argued in the entry. A lead: Neo-Assyrian bahūlātu “men, troops” (Oracc armep x000086970) has l for r and h (= ḫ) and is not a regular correspondence; not recorded. (2) The “test” sense rests on Isa 48:10 and Job 34:4 with the Aramaic and Syriac; 1QIsaᵃ reads בחנתיכה at Isa 48:10, and Hebrew בחן “test” is near in sound and sense; whether בחר “test” is a separate older root or the same choosing-by-examination is not decided (Akkadian bêru has both “choose” and “examine”, which argues one root). NOT RECORDED: Ge'ez ኀረየ ḫarya “choose” (Wiktionary links it to בָּחַר) has a different root ḫ-r-y and is not a cognate; Arabic بحر (Lane, “slit; sea”) does not share the meaning; a Bedouin Arabic baḥara “look around” is a lead from another lexicon, not followed to a dictionary. No Ugaritic or Phoenician form checked. The Peshitta's NT words are from SEDRA root 259 BKR (lexemes 366 BKR, 365 BOKRNA, 114 BK;RA); its word for “choose” is ܓܒܐ, and its Mat 12:18 has ܐܨܛܒܝܬ, so no Peshitta link to Isa 42:1's בְּחִירִי."
+  "note": "Drafted 2026-11-18. Root key בחר as the brief keys it. NAMES: יִבְחָר Ibhar (b.bg.af, with the zero-token cross-reference j.ag.ad) is in names/ibhar.json; מִבְחָר Mibhar (b.bg.ai) is in names/mibhar.json. LEFT OUT: the place בַּחֻרִים Bahurim (b.bg.ae; TIPNR bba7uriym@2Sa.3.16 is a place) and the gentilic בַּחֲרוּמִי Baharumite (b.bg.aj, 1Ch 11:33; Barhumite at 2Sa 23:31, see names/azmaveth.json): places have no name entries and their keys are not claimed. b.bg.ah (מִבְחוֹר, 2Ki 3:19; 19:23) was later given its own word מִבְחוֹר, but its 2 tokens are also among b.bg.ag's 14, so they count twice (open question: drop b.bg.ah from מִבְחוֹר, or merge the word into מִבְחָר); m.ai.am, its zero-token cross-reference, is put on מִבְחָר. The brief's verb tokens with no stem include בָּחֳרִי־אַף (Exo 11:8; 1Sa 20:34; Isa 7:4; Lam 2:3; 2Ch 25:10), which is חֳרִי (root חרה) with בְּ, filed here by spelling, and the noun בָּחוּר. b.bg.ab (בָּחוּר) counts 63 tokens, not about 45: it includes the participle “chosen” uses this entry puts under the qal's bachar-picked (Exo 14:7; Jdg 20:15–16, 34; 1Sa 24:3; 2Ch 13:3 etc.), so the noun's uses are overcounted. PUAL: Ecc 9:4 ketiv יְבֻחַר, qere יְחֻבַּר (חבר), not entered; the text read follows the qere. OPEN QUESTIONS: (1) בָּחוּר “young man”: no cognate shares the meaning, and the link to “choose” is not shown. The verses where “chosen” and “young man” meet (1Sa 9:2; Psa 89:20; Jer 48:15 מִבְחַר בַּחוּרָיו; the picked men of war) could support “young men as the choice, fighting men”, but this is not argued in the entry. A lead: Neo-Assyrian bahūlātu “men, troops” (Oracc armep x000086970) has l for r and h (= ḫ) and is not a regular correspondence; not recorded. (2) The “test” sense rests on Isa 48:10 and Job 34:4 with the Aramaic and Syriac; 1QIsaᵃ reads בחנתיכה at Isa 48:10, and Hebrew בחן “test” is near in sound and sense; whether בחר “test” is a separate older root or the same choosing-by-examination is not decided (Akkadian bêru has both “choose” and “examine”, which argues one root). NOT RECORDED: Ge'ez ኀረየ ḫarya “choose” (Wiktionary links it to בָּחַר) has a different root ḫ-r-y and is not a cognate; Arabic بحر (Lane, “slit; sea”) does not share the meaning; a Bedouin Arabic baḥara “look around” is a lead from another lexicon, not followed to a dictionary. No Ugaritic or Phoenician form checked. The Peshitta's NT words are from SEDRA root 259 BKR (lexemes 366 BKR, 365 BOKRNA, 114 BK;RA); its word for “choose” is ܓܒܐ, and its Mat 12:18 has ܐܨܛܒܝܬ, so no Peshitta link to Isa 42:1's בְּחִירִי."
 }
