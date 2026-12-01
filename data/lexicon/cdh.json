@@ -27,7 +27,7 @@
         "uga-shd",
         "phn-sd"
       ],
-      "summary": "The root's one word, about 330 times. Poetry also has an older form שָׂדַי (Deu 32:13; Psa 8:8; 50:11; 96:12; Jer 4:17; Jol 2:22); the plural is שָׂדוֹת (Jer 32:15; Neh 5:3).",
+      "summary": "The root's main word, about 330 times counting the older poetic form שָׂדַי (Deu 32:13; Psa 8:8; 50:11; 96:12; Jer 4:17; Jol 2:22), which is listed as its own word; the plural is שָׂדוֹת (Jer 32:15; Neh 5:3).",
       "senses": [
         {
           "id": "open-country",
@@ -633,19 +633,33 @@
       "lemma": "שָׂדַי",
       "pos": "noun",
       "gloss": "open field",
-      "bdb": [
-        "u.ak.ab"
-      ],
       "gender": "m",
       "senses": [
         {
           "id": "open-field",
           "gloss": "open field",
-          "definition": "A poetic form for the land that yields produce. In Moses’ song Israel eats what grows in the field.",
+          "definition": "The older, poetic form of שָׂדֶה, in the same sense: the open country with what grows and roams in it. In Moses’ song Israel eats its produce; the psalms and Joel speak of its beasts.",
           "evidence": [
             {
               "ref": "Deu.32.13",
-              "role": "defining"
+              "role": "defining",
+              "note": "“He ate the produce of the field (תְּנוּבֹת שָׂדָי)”, beside honey from the rock."
+            },
+            {
+              "ref": "Psa.8.8",
+              "note": "“The beasts of the field (בַּהֲמוֹת שָׂדָי)”, beside sheep and oxen."
+            },
+            {
+              "ref": "Psa.80.14",
+              "note": "“The creature of the field (זִיז שָׂדַי)” grazes on the vine, beside the boar from the forest."
+            },
+            {
+              "ref": "Psa.96.12",
+              "note": "“Let the field exult (יַעֲלֹז שָׂדַי) and all that is in it.”"
+            },
+            {
+              "ref": "Jer.4.17",
+              "note": "“As keepers of a field (כְּשֹׁמְרֵי שָׂדַי)” the besiegers surround Jerusalem."
             }
           ]
         }
@@ -744,7 +758,7 @@
     },
     {
       "topic": "care-for-the-poor",
-      "statement": "The owner of a field did not own all its harvest. He was not to reap its corner or gather its gleanings or go back for a forgotten sheaf, but leave them “for the poor and for the stranger” (Lev 19:9; 23:22; Deu 24:19), and in the seventh year the field's growth was left to the poor and the beasts of the field (Exo 23:11). Lev 23:22 sets this law between the feast of firstfruits and the feast of trumpets, inside the harvest feasts themselves, and ends it “I am Yahweh your God”. Ruth the Moabitess lived by it, gleaning in Boaz's field (Rut 2:2–3), and Boaz, redeeming the field of Elimelech, took her as wife (Rut 4:3–10); from them came David (Rut 4:17) and so Jesus (Mat 1:5–6). From the verses: the harvest is Yahweh's gift, and the field is held on the condition that its owner shares it with those who have no land.",
+      "statement": "The owner of a field did not own all its harvest. He was not to reap its corner or gather its gleanings or go back for a forgotten sheaf, but leave them “for the poor and for the stranger” (Lev 19:9; 23:22; Deu 24:19), and in the seventh year the field's growth was left to the poor and the beasts of the field (Exo 23:11). Lev 23:22 sets this law inside the calendar of the harvest feasts, straight after the day of the firstfruits, when the new grain is offered at שָׁבֻעוֹת, the feast of weeks (Lev 23:15–21; Num 28:26), and before זִכְרוֹן תְּרוּעָה, the memorial of shouting, in the seventh month (Lev 23:24), and ends it “I am Yahweh your God”. Ruth the Moabitess lived by it, gleaning in Boaz's field (Rut 2:2–3), and Boaz, redeeming the field of Elimelech, took her as wife (Rut 4:3–10); from them came David (Rut 4:17) and so Jesus (Mat 1:5–6). From the verses: the harvest is Yahweh's gift, and the field is held on the condition that its owner shares it with those who have no land.",
       "evidence": [
         {
           "ref": "Lev.19.9",
@@ -758,6 +772,16 @@
         },
         {
           "ref": "Exo.23.11"
+        },
+        {
+          "ref": "Lev.23.15",
+          "to": "Lev.23.21"
+        },
+        {
+          "ref": "Num.28.26"
+        },
+        {
+          "ref": "Lev.23.24"
         },
         {
           "ref": "Rut.2.2",
@@ -806,5 +830,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13 for Lev 23:22 (פְּאַת שָׂדְךָ). Root key שׂדה as the database keys it. BDB keys: u.ak.ac (שָׂדֶה) claimed; u.ak.ab (שָׂדַי) carries the same 333 tokens in the database, so per the one-key rule it is not named, and the poetic form is described in the word's summary. Left out, for entries of their own: שֶׂה “one of the flock” (u.ak.af, with the zero-token cross-reference שֵׂיוֹ u.ba.ad) and שָׂהֵד “witness” (u.ak.ag, Job 16:19), which the database files under this root key only by BDB's page order. Their cognates put them elsewhere: שֶׂה is a two-consonant noun with no ד (Arabic شاة šāh, Phoenician š “sheep”), and שָׂהֵד is the Aramaic-type participle of שׂהד “bear witness” (Gen 31:47 יְגַר שָׂהֲדוּתָא; Arabic شَهِدَ). Also not this root: שִׂדִּים Siddim (u.ak.ad, a place, root שׂדד) and the name שְׁדֵיאוּר Shedeur (Num 10:18), spelled with shin. No Arabic cognate found: Lane's شدو/شدي (drive camels; sing) and شده (be confounded) have nothing of field. Old South Arabian śdw is mentioned by Segert but not found in Biella's Sabaic dictionary; not cited. The Peshitta has no word of this root (field there is ḥaqlā). CAD Š/1 šadû A (“mountain, open country”) not consulted by page; the Akkadian rests on Oracc and Wiktionary. The Septuagint's παντοκράτωρ for שָׂדַי in the brief comes from aligning the divine name שַׁדַּי, pointed differently, and is not this word.\n\nRoot (2026-11-21): Kept under the third-weak root שׂדה, as the database keys it; the poetic form שָׂדַי shows the final weak consonant. No verb of it is attested."
+  "note": "Drafted 2026-11-13 for Lev 23:22 (פְּאַת שָׂדְךָ). Root key שׂדה as the database keys it. BDB keys: u.ak.ac (שָׂדֶה) claimed; u.ak.ab (שָׂדַי) carries the same 333 tokens in the database; the poetic form was nevertheless added as its own word with that key (22d27b71d), so the two keys may double-count the uses: check whether u.ak.ab should be dropped from the second word. Left out, for entries of their own: שֶׂה “one of the flock” (u.ak.af, with the zero-token cross-reference שֵׂיוֹ u.ba.ad) and שָׂהֵד “witness” (u.ak.ag, Job 16:19), which the database files under this root key only by BDB's page order. Their cognates put them elsewhere: שֶׂה is a two-consonant noun with no ד (Arabic شاة šāh, Phoenician š “sheep”), and שָׂהֵד is the Aramaic-type participle of שׂהד “bear witness” (Gen 31:47 יְגַר שָׂהֲדוּתָא; Arabic شَهِدَ). Also not this root: שִׂדִּים Siddim (u.ak.ad, a place, root שׂדד) and the name שְׁדֵיאוּר Shedeur (Num 10:18), spelled with shin. No Arabic cognate found: Lane's شدو/شدي (drive camels; sing) and شده (be confounded) have nothing of field. Old South Arabian śdw is mentioned by Segert but not found in Biella's Sabaic dictionary; not cited. The Peshitta has no word of this root (field there is ḥaqlā). CAD Š/1 šadû A (“mountain, open country”) not consulted by page; the Akkadian rests on Oracc and Wiktionary. The Septuagint's παντοκράτωρ for שָׂדַי in the brief comes from aligning the divine name שַׁדַּי, pointed differently, and is not this word.\n\nRoot (2026-11-21): Kept under the third-weak root שׂדה, as the database keys it; the poetic form שָׂדַי shows the final weak consonant. No verb of it is attested. The שָׂדַי word names no key: u.ak.ab lists the same 333 tokens as u.ak.ac, so naming it counted every use twice."
 }
