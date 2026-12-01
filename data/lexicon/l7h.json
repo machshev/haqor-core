@@ -2,12 +2,12 @@
   "id": "l7h",
   "root": "לחה",
   "status": "draft",
-  "updated": "2026-11-21",
+  "updated": "2026-12-01",
   "tags": [
     "body"
   ],
-  "gloss": "jaw, jawbone, cheek",
-  "summary": "Samson picks up a donkey’s jawbone. The same Hebrew word names the part of a living animal that takes a hook or bridle, and the side of a person’s face where tears run or a blow lands.",
+  "gloss": "jaw, jawbone, cheek; (Syriac) wipe away, blot out",
+  "summary": "Samson picks up a donkey’s jawbone. The same Hebrew word names the part of a living animal that takes a hook or bridle, and the side of a person’s face where tears run or a blow lands. In Syriac the verb לחָא wipes away tears and blots a name out of the book of life (Rev 3:5; 7:17; 21:4).",
   "words": [
     {
       "lemma": "לְחִי",
@@ -78,6 +78,64 @@
             "ar-cheek",
             "gez-jaw",
             "soq-cheek"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "לחָא",
+      "lang": "syc",
+      "root": "לחא",
+      "pos": "verb",
+      "gloss": "wipe away, blot out",
+      "summary": "A Syriac verb for rubbing off and blotting out: Payne Smith gives to rub off, wipe away, blot out, erase, efface, of a blot, tears, sin, a mistake, a name. Arabic keeps jaw and stripping in one spelling (Lane p. 3009: the jaw-bone; peeling the flesh off the bone; bark), so the verb may belong with the jaw or be a second origin in the same letters.",
+      "stems": [
+        {
+          "stem": "peal",
+          "gloss": "wipe away, blot out",
+          "senses": [
+            {
+              "id": "syriac-blot-out",
+              "gloss": "blot out (a name)",
+              "definition": "To erase what is written. The one who overcomes is clothed in white, and his name is not blotted out of the book of life.",
+              "evidence": [
+                {
+                  "ref": "Rev.3.5",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Exo.32.32",
+                  "role": "example",
+                  "note": "Moses: if not, blot me (מְחֵנִי) out of your book which you have written; 32:33: whoever has sinned, him I will blot out of my book."
+                }
+              ],
+              "cognate_ids": [
+                "ar-strip"
+              ]
+            },
+            {
+              "id": "syriac-wipe-away",
+              "gloss": "wipe away (tears)",
+              "definition": "To wipe off. God wipes away every tear from the eyes of his people.",
+              "evidence": [
+                {
+                  "ref": "Rev.7.17",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Rev.21.4",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Isa.25.8",
+                  "role": "example",
+                  "note": "He swallows up death for ever, and the Lord Yahweh wipes away (וּמָחָה) tears from all faces: the promise Rev 7:17 and 21:4 take up."
+                }
+              ],
+              "cognate_ids": [
+                "ar-strip"
+              ]
+            }
           ]
         }
       ]
@@ -274,8 +332,30 @@
           "locator": "p. 222 §6.2.3.2, SED I no. 178"
         }
       ]
+    },
+    {
+      "id": "ar-strip",
+      "lang": "ar",
+      "form": "اِلْتَحَى، لِحَاءٌ",
+      "translit": "iltaḥā, liḥāʾ",
+      "gloss": "peel off (the flesh from the bone); bark",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "Lane files these under لحى with لَحْىٌ the jaw-bone: “I peeled off the flesh from the bone”, and لِحَآءٌ bark, the skin of grapes, the flesh of the date round its stone. Stripping a surface away is near the Syriac rubbing off and blotting out; whether jaw and stripping are one root in Arabic is not settled, and Lane is thin in this part of the alphabet.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3009, اِلْتَحَيْتُ اللَّحْمَ عَنِ العَظْمِ (n43267)"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 3009, لِحَآءٌ (n43271)"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "Judges 15 plays on the shared sound of the place name and the common noun. The narrative already calls the site Lehi before Samson finds the bone and explicitly connects his act with the longer name Ramath-lehi. The ancient name of the settlement before this episode is uncertain. The place name Lehi (לְחִי, Jdg 15:9–19), formerly a second word here, is now names/le7iy.\n\nRoot (2026-11-21): Arabic لَحْىٌ laḥy “jawbone” (Lane p. 3009), Akkadian laḥû and Ugaritic lḥ “jaw” show a third-weak root l-ḥ-y, keyed with final ה like the lexicon’s other III-weak roots (עוה, אלה); no Hebrew verb survives."
+  "note": "Judges 15 plays on the shared sound of the place name and the common noun. The narrative already calls the site Lehi before Samson finds the bone and explicitly connects his act with the longer name Ramath-lehi. The ancient name of the settlement before this episode is uncertain. The place name Lehi (לְחִי, Jdg 15:9–19), formerly a second word here, is now names/le7iy.\n\nRoot (2026-11-21): Arabic لَحْىٌ laḥy “jawbone” (Lane p. 3009), Akkadian laḥû and Ugaritic lḥ “jaw” show a third-weak root l-ḥ-y, keyed with final ה like the lexicon’s other III-weak roots (עוה, אלה); no Hebrew verb survives.\n\nSyriac added 2026-12-01 for Revelation: לחָא “wipe away, blot out” (SEDRA lexeme 1659, root 982 לחא, keyed with final ה like the other III-weak roots; Rev 3:5, 7:17, 21:4, its only New Testament uses). Payne Smith (s.v. ܠܚܐ) gives to rub off, wipe away, blot out, erase, efface, with a blot, tears, sin, a mistake and a name as objects; ethpeel to be blotted out, wiped off, effaced; aphel to blot out. No Hebrew word of this spelling shares the sense; Hebrew uses מָחָה for both (Exo 32:32–33; Isa 25:8). Lane (p. 3009) has the jaw-bone and peeling the flesh off the bone under one Arabic root, the lead for joining the verb to לְחִי; it is recorded as a possible cognate."
 }

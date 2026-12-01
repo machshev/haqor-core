@@ -2,16 +2,16 @@
   "cognates": [],
   "created": "2026-11-20",
   "doctrine": [],
-  "gloss": "strike",
+  "gloss": "strike; (Syriac) rub, eye-salve",
   "id": "xwp",
-  "note": "",
+  "note": "Syriac added 2026-12-01 for Revelation: שיָפָֿא “eye-salve” (SEDRA lexeme 3151, root 1832 ܫܦ, hollow, keyed with ו as שָח is under שוח; Rev 3:18, its only New Testament use). Payne Smith gives the verb as to file, scrape; to rub, apply salve or massage; pael to rub, chafe, polish. SEDRA glosses the verb (lexeme 3150) anoint, daub, and the noun collyrium, eyesalve. The tie to Hebrew שׁוּף rests on the spelling: a rubbing or grinding stroke would join them, but no passage shows it.",
   "root": "שופ",
   "status": "draft",
-  "summary": "In Genesis 3:15, שׁוּף describes the blows exchanged by the woman's offspring and the serpent. Each clause names the part of the body struck.",
+  "summary": "In Genesis 3:15, שׁוּף describes the blows exchanged by the woman's offspring and the serpent. Each clause names the part of the body struck. The Syriac verb שָף is to rub, scrape or file and to rub on salve; its noun שיָפָֿא is the eye-salve of Rev 3:18. Whether the blow of Gen 3:15 is a grinding stroke of the same root is not shown.",
   "tags": [
     "conflict"
   ],
-  "updated": "2026-11-20",
+  "updated": "2026-12-01",
   "words": [
     {
       "gloss": "strike",
@@ -43,6 +43,33 @@
         "parallels": [],
         "phrases": []
       }
+    },
+    {
+      "lemma": "שיָפָֿא",
+      "lang": "syc",
+      "root": "שפ",
+      "pos": "noun",
+      "gender": "m",
+      "gloss": "eye-salve",
+      "summary": "A salve rubbed on the eyes, from the Syriac verb שָף, to rub, scrape, file, and to rub on salve (Payne Smith; SEDRA: anoint, daub). The Syriac root ܫܦ is hollow and keys as שופ.",
+      "senses": [
+        {
+          "id": "syriac-eye-salve",
+          "gloss": "eye-salve",
+          "definition": "Salve to rub on the eyes. The Lord counsels Laodicea to buy from him gold refined in the fire, white garments, and eye-salve to anoint its eyes, that it may see.",
+          "evidence": [
+            {
+              "ref": "Rev.3.18",
+              "role": "defining"
+            },
+            {
+              "ref": "Isa.6.10",
+              "role": "example",
+              "note": "Make the heart of this people fat and smear over (הָשַׁע) its eyes, lest it see with its eyes: the blindness the eye-salve answers."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
