@@ -14,7 +14,7 @@
     "sleep"
   ],
   "gloss": "die; kill, put to death; death; the dead",
-  "summary": "מוּת is to die: to come to the end of life, said alike of man, beast, fish and tree, by old age, sickness, sword, famine or the sentence of a judge. Its causative is to kill or put to death, and its participle מֵת is the dead man, the corpse. The noun מָוֶת is death, the opposite of life (Deu 30:19): the end to which all the living come, the sentence on sin (Gen 2:17; Ezk 18:4), a deadly plague, and, set beside Sheol, the silent state of the dead where there is no remembrance or praise of Yahweh (Psa 6:6). Scripture calls it a sleep from which the dead are to be woken (Psa 13:4; Dan 12:2), and promises that Yahweh will swallow it up for ever (Isa 25:8). Every Semitic language has the root with the same meaning.",
+  "summary": "מוּת is to die: to come to the end of life, said alike of man, beast, fish and tree, by old age, sickness, sword, famine or the sentence of a judge. Its causative is to kill or put to death, and its participle מֵת is the dead man, the corpse. The noun מָוֶת is death, the opposite of life (Deu 30:19): the end to which all the living come, the sentence on sin (Gen 2:17; Ezk 18:4), a deadly plague, and, set beside Sheol, the silent state of the dead where there is no remembrance or praise of Yahweh (Psa 6:6). Scripture calls it a sleep from which the dead are to be woken (Psa 13:4; Dan 12:2), and promises that Yahweh will swallow it up for ever (Isa 25:8). Scripture's Aramaic has the noun once, of the death sentence (Ezr 7:26), and the Peshitta's New Testament speaks of dying, death, the dead and mortality with words of the same root. Every Semitic language has the root with the same meaning.",
   "words": [
     {
       "lemma": "מוּת",
@@ -32,7 +32,7 @@
         "arc-mit",
         "gez-mota"
       ],
-      "summary": "About 830 times: some 620 in the qal, 137 in the hiphil, 68 in the hophal and 9 in the polel. The count under its key is higher by 36 tokens spelled מוֹת that are the construct of the noun מָוֶת (“the death of”), and the noun's count holds 50 of the verb's infinitive absolutes (מוֹת תָּמוּת). The perfect and the participle are both מֵת, so “he died”, “he is dead” and “a dead man” are one word.",
+      "summary": "About 830 times: some 620 in the qal, 137 in the hiphil, 68 in the hophal and 9 in the polel. The perfect and the participle are both מֵת, so “he died”, “he is dead” and “a dead man” are one word.",
       "stems": [
         {
           "stem": "qal",
@@ -868,7 +868,7 @@
         "arc-mota",
         "gez-mot"
       ],
-      "summary": "About 160 times (construct מוֹת; with the old ending הַמָּוְתָה, Psa 116:15; plural “deaths” in Ezk 28:10 and Isa 53:9). The count under its key is higher by 50 infinitive absolutes of the verb. The compound צַלְמָוֶת, “shadow of death”, is filed with צֵל and is not counted here.",
+      "summary": "About 160 times (construct מוֹת; with the old ending הַמָּוְתָה, Psa 116:15; plural “deaths” in Ezk 28:10 and Isa 53:9). The compound צַלְמָוֶת, “shadow of death”, belongs with צֵל, “shadow”.",
       "senses": [
         {
           "id": "death",
@@ -1042,7 +1042,7 @@
             {
               "ref": "Jer.26.11",
               "role": "defining",
-              "note": "The priests of Jeremiah: “a judgment of death for this man!”; the princes, v. 16: “there is no judgment of death for this man.”"
+              "note": "The priests and the prophets, of Jeremiah: “a judgment of death for this man!”; the princes, v. 16: “there is no judgment of death for this man.”"
             },
             {
               "ref": "Jer.26.16"
@@ -1651,7 +1651,7 @@
         {
           "id": "death-2",
           "gloss": "death",
-          "definition": "The end of life, which came in by sin and reigns over all men; set with Sheol as the Hebrew is, and to be brought to nothing.",
+          "definition": "The end of life, which came in by sin and passed to all men; set with Sheol as the Hebrew is, and to be brought to nothing.",
           "evidence": [
             {
               "ref": "Rom.5.12",
@@ -1825,7 +1825,7 @@
       "pos": "noun",
       "gender": "f",
       "gloss": "mortality (with לָא: immortality)",
-      "summary": "Twice, both with לָא “not”, for the Greek ἀθανασία: the Peshitta has no separate word for immortality, only “not-dying”.",
+      "summary": "Twice, both with לָא “not”, for the Greek ἀθανασία in 1Co 15:53–54: what the dead put on at the resurrection is named “not-mortality”, not-dying.",
       "senses": [
         {
           "id": "mortality-not-mortality-immortality",
@@ -1888,6 +1888,7 @@
       "sedra_root": 1036,
       "pos": "adjective",
       "gloss": "dead",
+      "summary": "Once, of Abel in Heb 11:4, where the Greek has ἀποθανών, “having died”: a form of the verb מִית, “die”, used of one who is dead. One verse is all that fixes it.",
       "senses": [
         {
           "id": "syriac-dead",
@@ -1896,7 +1897,8 @@
           "evidence": [
             {
               "ref": "Heb.11.4",
-              "role": "defining"
+              "role": "defining",
+              "note": "Of Abel: “and by it, even when dead (כַּד מַיִית), he speaks.”"
             }
           ],
           "kin": [
@@ -2564,5 +2566,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-15. ROOT: מות is the key the database files the words under (m.be.aa and following), and it is the root itself, so the brief's key is kept. COUNTS: the brief counts by spelling, so m.be.aa (870) includes 36 tokens of the noun's construct מוֹת (Gen 21:16; 25:11; Jos 1:1 and the rest), and m.be.ab (209) includes 50 infinitive absolutes מוֹת of the verb (Gen 2:17; Exo 21:12 and the rest); the summaries say so. Cross-reference keys with no tokens (m.ck.ai מְמוֹתִים, m.dz.ac מֵת, w.ax.af תְּמוּתָה) are left off. LEFT OUT: צַלְמָוֶת (r.cc.ae, filed under צלל) is a compound of צֵל and מָוֶת as pointed and belongs with צֵל's entry; it is named here only as a parallel (Job 38:17). The names אֲחִימוֹת (a.ck.an) and עַזְמָוֶת (p.bx.at) have name entries ahimoth and azmaveth; חֲצַרְמָוֶת already has hazarmaveth (under chatsotsrah). The place (בֵּית) עַזְמָוֶת (p.bx.au; Ezr 2:24; Neh 7:28; 12:29) is a place and has no entry. NOT ENTERED: the polal/hophal ketiv of 2Ki 11:2 (ממותתים, qere מוּמָתִים) is read with the qere under the hophal count. The final phrase עַל־מוּת in Psalm 48:15 is treated under usage. The similarly written heading of Psalm 9:1 is in mut-labben. Hab 1:12 לֹא נָמוּת (“we shall not die”, with an old scribal note that it stood “you do not die”) is not cited. Isa 53:9 בְּמֹתָיו is taken as the plural of מָוֶת (“in his deaths”), as Ezk 28:10 מוֹתֵי. Job 33:22 לַמְמִתִים (hiphil participle, “the slayers”) is not cited. SENSES: the “pestilence” sense of מָוֶת rests on Jer 15:2; 43:11; 18:21; Job 27:15 beside Ezk 14:21, on Sabaic mwt, Arabic مُوتَان and Aramaic מוֹתָנָא, and on the Septuagint's and Revelation's θάνατος for דֶּבֶר; a reviewer may prefer to fold it into “death”. PESHITTA: the brief found no Peshitta root because SEDRA keys it מת (root 1036): lexemes 1727 מות (verb, 171 NT tokens), 1728 מותא (125), 1732 מיתא (126), 1729 מותנא (2: Mat 24:7; Luk 21:11), 1730 מיותותא (2: 1Co 15:53, 54), 1733 מיתותא (2: 2Co 4:10; 5:4); lexeme 1731 מייתא (Heb 11:4, Abel “though dead”) is not entered as a word. The Syriac lemmas are written from SEDRA's vocalised forms; Payne Smith not consulted. The Peshitta at Act 2:24 has “the cords of Sheol” where the Greek has “the pangs of death”; at 1Ti 6:16 “who alone is incorruptible” where the Greek has “who alone has immortality” (the doctrine quotes the Greek); at Heb 2:14 it names the one having the power of death סָטָנָא where the Greek has τὸν διάβολον. DOCTRINE not written: Heb 2:14 (through death he brought to nothing the one having the power of death, the false accuser) and Rev 2:11; 20:6; 21:8 (the second death) bear on this root but need their own treatment (sin in the flesh; the judgment) and are left for review; Isa 65:20 (death still present in the age Isaiah describes) likewise. The reading of Gen 2:17 “in the day” follows the parallels in 1Ki 2:37 and Gen 20:3; review. COGNATES: Segert, Krahmalkov and Biella were read from the local text layers (OCR), pages taken from the printed running heads, PDFs not rendered; Segert's tmtt entry is printed “tmit” by the OCR. Ugaritic script forms are written from the transliteration. Ge'ez is cited from Wiktionary; Dillmann and Leslau not checked. Leads not followed: Egyptian mwt “die” (not Semitic, and TLA's lemma for the verb was not found in the vendored list: the brief's hits are mw.t “mother” and the goddess Mut); Old Aramaic and Deir ʿAlla attestations; DULAT for Ugaritic mt and the god Mot; CAD for mâtu, mūtu, mītu; the chess term (shah) mat. GREEK: θνήσκω (×43 for מוּת in the Septuagint) and ἀποκτείνω (×35) are not entered, having no New Testament quotation of a verse of this root found; no Greek loan from this root."
+  "note": "Drafted 2026-11-15. ROOT: מות is the key the database files the words under (m.be.aa and following), and it is the root itself, so the brief's key is kept. COUNTS: the brief counts by spelling, so m.be.aa (870) includes 36 tokens of the noun's construct מוֹת (Gen 21:16; 25:11; Jos 1:1 and the rest), and m.be.ab (209) includes 50 infinitive absolutes מוֹת of the verb (Gen 2:17; Exo 21:12 and the rest); recorded here only, not in the reader-facing summaries (moved out 2026-12-01). Cross-reference keys with no tokens (m.ck.ai מְמוֹתִים, m.dz.ac מֵת, w.ax.af תְּמוּתָה) are left off. LEFT OUT: צַלְמָוֶת (r.cc.ae, filed under צלל) is a compound of צֵל and מָוֶת as pointed and belongs with צֵל's entry; it is named here only as a parallel (Job 38:17). The names אֲחִימוֹת (a.ck.an) and עַזְמָוֶת (p.bx.at) have name entries ahimoth and azmaveth; חֲצַרְמָוֶת already has hazarmaveth (under chatsotsrah). The place (בֵּית) עַזְמָוֶת (p.bx.au; Ezr 2:24; Neh 7:28; 12:29) is a place and has no entry. NOT ENTERED: the polal/hophal ketiv of 2Ki 11:2 (ממותתים, qere מוּמָתִים) is read with the qere under the hophal count. The final phrase עַל־מוּת in Psalm 48:15 is treated under usage. The similarly written heading of Psalm 9:1 is in mut-labben. Hab 1:12 לֹא נָמוּת (“we shall not die”, with an old scribal note that it stood “you do not die”) is not cited. Isa 53:9 בְּמֹתָיו is taken as the plural of מָוֶת (“in his deaths”), as Ezk 28:10 מוֹתֵי. Job 33:22 לַמְמִתִים (hiphil participle, “the slayers”) is not cited. SENSES: the “pestilence” sense of מָוֶת rests on Jer 15:2; 43:11; 18:21; Job 27:15 beside Ezk 14:21, on Sabaic mwt, Arabic مُوتَان and Aramaic מוֹתָנָא, and on the Septuagint's and Revelation's θάνατος for דֶּבֶר; a reviewer may prefer to fold it into “death”. PESHITTA: the brief found no Peshitta root because SEDRA keys it מת (root 1036): lexemes 1727 מות (verb, 171 NT tokens), 1728 מותא (125), 1732 מיתא (126), 1729 מותנא (2: Mat 24:7; Luk 21:11), 1730 מיותותא (2: 1Co 15:53, 54), 1733 מיתותא (2: 2Co 4:10; 5:4); lexeme 1731 מייתא (Heb 11:4, Abel “though dead”) is now entered as the word מַיִיתָֿא; whether it should rather be folded into the participle of מִית is for review. The Syriac lemmas are written from SEDRA's vocalised forms; Payne Smith not consulted. The Peshitta at Act 2:24 has “the cords of Sheol” where the Greek has “the pangs of death”; at 1Ti 6:16 “who alone is incorruptible” where the Greek has “who alone has immortality” (the doctrine quotes the Greek); at Heb 2:14 it names the one having the power of death סָטָנָא where the Greek has τὸν διάβολον. DOCTRINE not written: Heb 2:14 (through death he brought to nothing the one having the power of death, the false accuser) and Rev 2:11; 20:6; 21:8 (the second death) bear on this root but need their own treatment (sin in the flesh; the judgment) and are left for review; Isa 65:20 (death still present in the age Isaiah describes) likewise. The reading of Gen 2:17 “in the day” follows the parallels in 1Ki 2:37 and Gen 20:3; review. COGNATES: Segert, Krahmalkov and Biella were read from the local text layers (OCR), pages taken from the printed running heads, PDFs not rendered; Segert's tmtt entry is printed “tmit” by the OCR. Ugaritic script forms are written from the transliteration. Ge'ez is cited from Wiktionary; Dillmann and Leslau not checked. Leads not followed: Egyptian mwt “die” (not Semitic, and TLA's lemma for the verb was not found in the vendored list: the brief's hits are mw.t “mother” and the goddess Mut); Old Aramaic and Deir ʿAlla attestations; DULAT for Ugaritic mt and the god Mot; CAD for mâtu, mūtu, mītu; the chess term (shah) mat. GREEK: θνήσκω (×43 for מוּת in the Septuagint) and ἀποκτείνω (×35) are not entered, having no New Testament quotation of a verse of this root found; no Greek loan from this root."
 }
