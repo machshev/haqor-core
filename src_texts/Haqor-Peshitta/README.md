@@ -12652,9 +12652,11 @@ Source checks for 1 Peter 5:
 - Simon (1:1) follows the corpus link to the Simeon name article with the
   Syriac lemma, and Lot (2:7) the Hebrew name article used in Luke.
   Sodom, Gomorrah, Noah and Paul link to their Syriac name articles.
-- Thirty targets at 35 positions are not yet in the lexicon: 24 lexemes in
-  existing articles, four new root articles (store up, mire, fitting and
-  melt) and Syriac name articles for Balaam and Beor (2:15). The verb
+- Thirty targets at 35 positions were not yet in the lexicon: 25 lexemes in
+  existing articles, three new root articles (store up, mire and fitting)
+  and Syriac name articles for Balaam and Beor (2:15). The verb melt
+  (3:12), first reported as a new root שח, joins the article for שוח
+  beside the aphel dare, as one Syriac verb. The verb
   shga, go astray (2:15), is placed in the Hebrew article for שגה, as
   Syriac sga sits in the article for שׂגה. The report gives article ID,
   lexeme index, root, dictionary form, SEDRA lexeme ID and occurrences

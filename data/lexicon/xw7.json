@@ -3,9 +3,9 @@
   "root": "שוח",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
-  "gloss": "bow down, sink",
-  "summary": "שׁוּחַ describes sinking or bowing down. Psalm 44 uses its form for the nation's soul bowed to the dust under oppression.",
+  "updated": "2026-12-01",
+  "gloss": "bow down, sink; (Syriac) melt",
+  "summary": "שׁוּחַ describes sinking or bowing down. Psalm 44 uses its form for the nation's soul bowed to the dust under oppression. The Syriac verb is also to melt: the elements will melt as they burn in the day of God.",
   "words": [
     {
       "lemma": "שׁוּחַ",
@@ -134,9 +134,46 @@
           ]
         }
       ]
+    },
+    {
+      "lemma": "שָח",
+      "lang": "syc",
+      "root": "שח",
+      "pos": "verb",
+      "gloss": "melt",
+      "summary": "SEDRA files it apart from אַשִיח “dare”; it is taken here as the same Syriac verb. Its link to the Hebrew sinking down is not clear.",
+      "stems": [
+        {
+          "stem": "peal",
+          "gloss": "melt",
+          "senses": [
+            {
+              "id": "syriac-melt",
+              "gloss": "melt",
+              "definition": "To dissolve in heat. In the day of God the heavens, tested by fire, will be loosed, and the elements will melt as they burn.",
+              "evidence": [
+                {
+                  "ref": "2Pe.3.12",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Mic.1.4",
+                  "role": "example",
+                  "note": "The mountains melt (וְנָמַסּוּ) under Yahweh like wax before the fire."
+                },
+                {
+                  "ref": "Isa.34.4",
+                  "role": "example",
+                  "note": "All the host of heaven rots away (וְנָמַקּוּ) and the heavens are rolled up like a scroll."
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "cognates": [],
   "doctrine": [],
-  "note": "The Psalm's שָׁחָה is kept under root שוח as keyed by the corpus."
+  "note": "The Psalm's שָׁחָה is kept under root שוח as keyed by the corpus. The Syriac שָח “melt” (2Pe 3:12, SEDRA lexeme 3145) was added 2026-12-01. SEDRA files it under a root of its own (1828 שח) apart from אַשִיח “dare” (1852 שוח), but Payne Smith (s.v. ܫܚ, ܫܘܚ) gives one verb: peal “melt, waste away”, aphel “melt, cause to waste” and “presume, defy”; so it is entered here beside אַשִיח, not as a root שח of its own. How melting joins the Hebrew sinking down is not established; Targumic שׁוּחַ “sink down” (Jastrow s.v. שׁוּחַ) is a lead."
 }

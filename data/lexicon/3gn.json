@@ -3,8 +3,8 @@
   "root": "עגנ",
   "status": "draft",
   "created": "2026-11-30",
-  "gloss": "hold oneself back",
-  "summary": "Naomi imagines her daughters-in-law remaining unmarried until sons of hers could grow up. Her second question names the marriage they would forgo while waiting.",
+  "gloss": "hold oneself back; (Syriac) cast down",
+  "summary": "Naomi imagines her daughters-in-law remaining unmarried until sons of hers could grow up. Her second question names the marriage they would forgo while waiting. The Syriac verb is to cast down: God cast the angels who sinned into the low places in chains of darkness.",
   "words": [
     {
       "lemma": "עָגַן",
@@ -32,7 +32,34 @@
           ]
         }
       ]
+    },
+    {
+      "lemma": "עגֵּנ",
+      "lang": "syc",
+      "pos": "verb",
+      "gloss": "cast down",
+      "summary": "The link to the Hebrew “hold oneself back” is not clear.",
+      "stems": [
+        {
+          "stem": "pael",
+          "gloss": "cast down",
+          "senses": [
+            {
+              "id": "syriac-cast-down",
+              "gloss": "cast down",
+              "definition": "To throw down into the depths. God did not spare the angels who sinned, but cast them in chains of darkness into the low places, kept for the judgment of torment.",
+              "evidence": [
+                {
+                  "ref": "2Pe.2.4",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
-  "updated": "2026-11-30"
+  "updated": "2026-12-01",
+  "note": "The Syriac עגֵּנ “cast down” (2Pe 2:4, SEDRA 2242) was added 2026-12-01; how it joins the Hebrew “hold oneself back” is not understood. Payne Smith (s.v. ܥܓܢ) also gives “lie prostrate” of the dead, in darkness and in the pit, which may be the link (shut away); not checked. The stem is read as pael from the form עַגֵּנ."
 }

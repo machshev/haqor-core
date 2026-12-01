@@ -3,9 +3,9 @@
   "root": "טפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
-  "gloss": "flood",
-  "summary": "The inundation in Noah’s day that overtook those outside the ark.",
+  "updated": "2026-12-01",
+  "gloss": "flood, overflow",
+  "summary": "The inundation in Noah’s day that overtook those outside the ark. The verb is to overflow or be flooded: through the waters the world of that time was flooded and perished.",
   "words": [
     {
       "lemma": "טַופָֿנָא",
@@ -29,8 +29,42 @@
           ]
         }
       ]
+    },
+    {
+      "lemma": "טָפֿ",
+      "lang": "syc",
+      "pos": "verb",
+      "gloss": "overflow; be flooded",
+      "stems": [
+        {
+          "stem": "peal",
+          "gloss": "overflow, be flooded",
+          "senses": [
+            {
+              "id": "syriac-be-flooded",
+              "gloss": "be flooded",
+              "definition": "To be covered by overflowing water. Through the waters the world of Noah’s time was flooded and perished.",
+              "evidence": [
+                {
+                  "ref": "2Pe.3.6",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Gen.7.19",
+                  "role": "example",
+                  "note": "The waters prevailed greatly over the earth, and all the high mountains under the heavens were covered."
+                }
+              ],
+              "kin": [
+                "syriac-flood"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "cognates": [],
-  "doctrine": []
+  "doctrine": [],
+  "note": "The verb (2Pe 3:6, SEDRA lexeme 1213, written טופ there) was added 2026-12-01 with the 2 Peter review’s lemma טָפֿ. Hebrew צוּף “flow over” (Deu 11:4; Lam 3:54) is a lead for the root; the letters do not correspond regularly and it is not checked."
 }

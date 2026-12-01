@@ -3,7 +3,7 @@
   "root": "שגה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-01",
   "tags": [
     "error",
     "conduct"
@@ -104,6 +104,40 @@
         }
       ],
       "gender": "m"
+    },
+    {
+      "lemma": "שגָֿא",
+      "lang": "syc",
+      "root": "שגא",
+      "pos": "verb",
+      "gloss": "go astray, wander",
+      "stems": [
+        {
+          "stem": "peal",
+          "gloss": "go astray",
+          "senses": [
+            {
+              "id": "syriac-go-astray",
+              "gloss": "go astray, wander",
+              "definition": "To leave the right road. Leaving the upright way, they went astray and went on the way of Balaam son of Beor.",
+              "evidence": [
+                {
+                  "ref": "2Pe.2.15",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Ezk.34.6",
+                  "role": "example",
+                  "note": "My sheep wandered (יִשְׁגּוּ) through all the mountains, with none to seek them."
+                }
+              ],
+              "kin": [
+                "go-astray-err"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "cognates": [
@@ -126,5 +160,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Genesis 43:12 allows for an ordinary mistake in returning payment. Psalm 19 places errors beside hidden faults and then speaks of presumption."
+  "note": "Genesis 43:12 allows for an ordinary mistake in returning payment. Psalm 19 places errors beside hidden faults and then speaks of presumption. The Syriac שגָֿא “go astray” (2Pe 2:15, SEDRA root 1814 שגא, lexeme 3116) was added 2026-12-01 with its own root שגא: a Syriac verb whose last root letter is weak is written with א where Hebrew has ה (as גלא under גלה), so it is this root."
 }

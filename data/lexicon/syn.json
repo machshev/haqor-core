@@ -1,0 +1,53 @@
+{
+  "id": "syn",
+  "root": "סינ",
+  "status": "draft",
+  "created": "2026-12-01",
+  "updated": "2026-12-01",
+  "gloss": "mire",
+  "summary": "Mud, mire. Peter applies the proverb of the washed sow that goes back to wallowing in mire to those who turn back from the holy commandment.",
+  "words": [
+    {
+      "lemma": "סיָנָא",
+      "lang": "syc",
+      "cognate_ids": [
+        "arc-seyan"
+      ],
+      "pos": "noun",
+      "gender": "m",
+      "gloss": "mire, mud",
+      "senses": [
+        {
+          "id": "syriac-mire",
+          "gloss": "mire, mud",
+          "definition": "Wet dirt to wallow in. The sow that was washed went back to wallowing in mire.",
+          "evidence": [
+            {
+              "ref": "2Pe.2.22",
+              "role": "defining"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cognates": [
+    {
+      "id": "arc-seyan",
+      "lang": "arc",
+      "form": "סְיָן",
+      "translit": "səyān",
+      "gloss": "clay, dirt, mire",
+      "relation": "cognate",
+      "note": "The Targums use it for Hebrew טִיט, the mire of the streets (Psa 18:43; 2Sa 22:43; Mic 7:10).",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. סְיָן (O00723), citing Targ. Ps. XVIII, 43; Targ. II Sam. XXII, 43; Targ. Mic. VII, 10"
+        }
+      ]
+    }
+  ],
+  "doctrine": [],
+  "note": "SEDRA root 1265 סינ, lexeme 2119 (2Pe 2:22 only). Targumic סְיָן “clay, dirt” renders Hebrew טִיט “mire” (Psa 18:43; Mic 7:10); Jastrow derives it from סאן “tread”, not checked. Whether it bears on Aramaic טִין “clay” (6yn) is not established. Gender m assumed; check against a Syriac source."
+}
