@@ -246,7 +246,7 @@ shorter spelling פילמונ after the preposition.
 [Philemon verse reviews](../Haqor-Review/peshitta/57) ·
 [Philemon missing-entry report](../../doc/lexicon/philemon-missing-entries.tsv)
 
-Hebrews has 303 verse reviews across 13 chapters. Each of its 4,687 English
+Hebrews has 303 verse reviews across 13 chapters. Each of its 4,686 English
 spans selects one Aramaic word. The reviews give the pointed surface,
 contextual English, root, lemma, article ID and zero-based word index for
 all 4,288 source positions. The report lists the 57 missing targets and all
