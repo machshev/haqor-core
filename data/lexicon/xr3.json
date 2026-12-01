@@ -3,9 +3,9 @@
   "root": "שרע",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
-  "gloss": "trespass",
-  "summary": "A wrong step or offense. The trespass of one person has brought death to many.",
+  "updated": "2026-12-01",
+  "gloss": "stumble; trespass",
+  "summary": "To stumble, to trip and fall short; the noun is the wrong step itself. James says all stumble in many ways, and the trespass of one person has brought death to many.",
   "words": [
     {
       "lemma": "שֻורַעתָֿא",
@@ -21,6 +21,62 @@
             {
               "ref": "Rom.5.15",
               "role": "defining"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "שרַע",
+      "lang": "syc",
+      "pos": "verb",
+      "gloss": "stumble",
+      "stems": [
+        {
+          "stem": "peal",
+          "gloss": "stumble",
+          "senses": [
+            {
+              "id": "syriac-stumble",
+              "gloss": "stumble",
+              "definition": "To trip and fail at a point. Whoever keeps the whole law yet stumbles at one point is guilty of all of it, and whoever does not stumble in speech is mature.",
+              "evidence": [
+                {
+                  "ref": "Jas.2.10",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Jas.3.2",
+                  "role": "example"
+                }
+              ],
+              "kin": [
+                "syriac-trespass"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "ethpeel",
+          "gloss": "stumble, slip",
+          "senses": [
+            {
+              "id": "syriac-slip",
+              "gloss": "stumble, slip",
+              "definition": "To be tripped up. We all stumble in many ways; those who make their calling firm will never stumble.",
+              "evidence": [
+                {
+                  "ref": "Jas.3.2",
+                  "role": "defining"
+                },
+                {
+                  "ref": "2Pe.1.10",
+                  "role": "example"
+                }
+              ],
+              "kin": [
+                "syriac-trespass"
+              ]
             }
           ]
         }
