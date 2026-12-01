@@ -325,6 +325,18 @@ article for פַּרפַּע, revel (1:12), and Syriac name articles for Michael
 [Jude verse reviews](../Haqor-Review/peshitta/65) ·
 [Jude missing-entry report](../../doc/lexicon/jude-missing-entries.tsv)
 
+Revelation has 404 verse reviews across 22 chapters. Each of its 6,862
+English spans selects one Aramaic word, and all 6,329 source positions give
+the pointed surface, contextual English, root, lemma, article ID and
+zero-based word index. The report lists 89 missing targets at 168
+positions: 48 Syriac words for existing articles, 26 new root articles
+(among them the gems of 21:19-20, wormwood, the censer, the diadem and
+blot out) and 15 Syriac name articles: Jezebel, the Nicolaitans,
+Abaddon, Gog and Magog, the tribes Reuben, Gad, Simeon and Issachar,
+Patmos, Smyrna, Pergamum, Sardis, Philadelphia and the Euphrates.
+[Revelation verse reviews](../Haqor-Review/peshitta/66) ·
+[Revelation missing-entry report](../../doc/lexicon/revelation-missing-entries.tsv)
+
 Current coverage: Matthew 1-28, Mark 1-16, Luke 1-24, John 1-21, Acts 1-28, Romans 1-16, 1 Corinthians 1-16, 2 Corinthians 1-13, Galatians 1-6, Ephesians 1-6, Philippians 1-4, Colossians 1-4, 1 Thessalonians 1-5, 2 Thessalonians 1-3, 1 Timothy 1-6, 2 Timothy 1-4, Titus 1-3, Philemon, Hebrews 1-13, James 1-5, 1 Peter 1-5, 2 Peter 1-3, 1 John 1-5, 2 John, 3 John, Jude, and Revelation 1-22
 (7,958 of 7,958 Peshitta verses; 0 remain). All Peshitta verses are translated and linked.
 All Peshitta verses use the reviewed, linked source; none requires the
@@ -14120,6 +14132,56 @@ Source checks for Jude 1:
 
 </details>
 
+Revelation chapter review notes
+
+- Every English span in Revelation selects one Aramaic word; the 114
+  shared spans kept by the earlier review and their ledger exceptions are
+  gone. Where one source word yields separated English pieces, such as
+  which … gave (1:1) or will … not … be heard (18:23), the pieces point to
+  the same owner.
+- Possession with אִיתֿ and a dative is split as in the earlier books: the
+  existential owns has, had, there is or the relative, and the dative owns
+  the possessor (he had a bow, 6:2; they had tails, 9:10; who do not have
+  this teaching, 2:24). The hearing formula keeps The one who has ears,
+  with who at דִּאיתֿ and has at לֵה (2:7, 3:22, 13:9). The past
+  existential gives was to ה_וָא: who is and who was (1:4, 1:8, 4:8,
+  11:17).
+- Compound particles give each word its own English: and after for
+  ומֵנ בָּתַֿר (7:1, 11:11, 15:5, 18:1, 19:1) and In the time after for the
+  bare form (4:1, as Acts 15:16); except for for אֵלָא אֵנ (9:4, 14:3,
+  19:12, 21:27); on the inside and on the outside (5:1); down beneath for
+  לתַֿחתּ מֵנ (5:3, 5:13, 6:9, as Philippians 2:10); on top of (15:2) and
+  above him (20:3, 20:11) for לעֵל מֵנ.
+- Forward-pointing object suffixes get their own English: worship it,
+  the image of the beast (13:15); to learn it, the hymn (14:3). Fronted
+  subjects resumed by a suffix read as for (4:7, 11:6, 17:13, 21:14).
+- Qubbal taybutha (4:9, 7:12) is acknowledgement of grace, not one shared
+  thanksgiving. Keph dahba (21:20) is gold-stone, the literal compound
+  behind chrysolite.
+- Corrections: 11:13 has names of men, seven thousand, for שמָהֵא
+  דּגַֿבֿרֵא, in place of persons counted by name. Abaddon's clause in 9:11
+  is whose name is, being verbless like his name is Destroyer. In 17:11
+  the eighth king is and it is the eighth: והָי has no אַפ, so too is gone.
+  The perfect of זכא in 21:7 is the one who has overcome, as in 2:26.
+- Consistency: 1:3 now opens Blessed is he who reads and those who hear,
+  the form of every other blessedness clause in Revelation and of Matthew
+  5. 4:1 repeats 1:1's what is appointed to happen. Mehda is immediately
+  in 22:12 as in its four other occurrences, and the Accuser is
+  capitalized in 2:10 as elsewhere in the book.
+- 22:9 keeps Look! No! for חזִי לָא: an imperative and an elliptical
+  refusal, not a prohibition. 19:10 has לָא alone and keeps No!.
+- Links: the prophetess in 2:20 is nb2#8, our blood in 6:10 is dm#1 and
+  just in 19:2 is kwn#10. Babylon, John and Balak keep their earlier name
+  articles; Magdu links to the Syriac name article mag1dduw and Manasseh to
+  mnajee2.
+- Open questions left as the earlier review had them: the syntax of 2:13;
+  whether ith bah in 21:21 belongs to the street or the glass; ועַמֵה in
+  22:16, which SEDRA reads as with him and could be his people; and
+  were indeed for the identity copula אִיתֿ ה_וַו in 18:23.
+
+<details>
+<summary>Earlier Revelation translation notes, before the single-word alignment review</summary>
+
 Source checks for Revelation 1:
 
 - Reviewed all 20 verses and 298 source positions against the exact forms,
@@ -16661,3 +16723,5 @@ https://cal.huc.edu/oneentry.php?cits=all&lemma=mhymn+A ;
 https://cal.huc.edu/oneentry.php?cits=all&lemma=yhb+V ;
 https://www.syriac-eschool.com/wp-content/uploads/2022/02/Coakley_Robinson_Syriac_Grammar.pdf
 (sections 10 and 13-14 on participles, negative commands, and infinitives).
+
+</details>
