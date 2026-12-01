@@ -195,6 +195,14 @@ name articles use provisional filing roots.
 [Colossians verse reviews](../Haqor-Review/peshitta/51) ·
 [Colossians missing-entry report](../../doc/lexicon/colossians-missing-entries.tsv)
 
+1 Thessalonians has 89 verse reviews. Each of its 1,198 English spans selects
+one Aramaic word. All 1,117 source positions record a contextual gloss, root,
+lemma, Haqor article ID and zero-based lexeme index. The report identifies
+five lexemes to add to existing articles and five lexemes that need new
+root articles, with all 11 affected positions.
+[1 Thessalonians verse reviews](../Haqor-Review/peshitta/52) ·
+[1 Thessalonians missing-entry report](../../doc/lexicon/1-thessalonians-missing-entries.tsv)
+
 Current coverage: Matthew 1-28, Mark 1-16, Luke 1-24, John 1-21, Acts 1-28, Romans 1-16, 1 Corinthians 1-16, 2 Corinthians 1-13, Galatians 1-6, Ephesians 1-6, Philippians 1-4, Colossians 1-4, 1 Thessalonians 1-5, 2 Thessalonians 1-3, 1 Timothy 1-6, 2 Timothy 1-4, Titus 1-3, Philemon, Hebrews 1-13, James 1-5, 1 Peter 1-5, 2 Peter 1-3, 1 John 1-5, 2 John, 3 John, Jude, and Revelation 1-22
 (7,958 of 7,958 Peshitta verses; 0 remain). All Peshitta verses are translated and linked.
 All Peshitta verses use the reviewed, linked source; none requires the
@@ -8341,6 +8349,28 @@ Source checks for Colossians 4:
 
 </details>
 
+1 Thessalonians chapter review notes
+
+- In 1:5, the noun for preaching has its own proposed lexeme at `sbr#8`.
+  The endurance noun in 1:3 already has a separate entry at `sbr#6`.
+  In 1:10 “among” links to the contracted preposition at `byn#10`.
+- In 2:10 “justly” has a proposed adverb slot at `kwn#16`. The existing
+  adjective at `kwn#10` already cites the adverb as a related form.
+  In 2:18 the verb for hindering carries the singular object “me.”
+- In 3:3 the discouragement verb and the dative identifying the person
+  affected have separate English spans. In 3:5 the tempter noun has its
+  own proposed slot at `nsh#6`, alongside the verb for tempting.
+- In 4:9 “taught” selects the passive adjective at `2lp#14`. In 4:13
+  the hope noun, negative existential and pronominal complement each
+  have their own English span.
+- In 5:26 “ask after” and “the welfare” give each word in the Syriac
+  greeting its own selection. Existing entries would benefit from
+  illustrating “nurse” in 2:7 (`rbh#13`), “direct” in 3:11 (`tr9#0`)
+  and “admonish” in 5:14 (`rd2#0`).
+
+<details>
+<summary>Earlier 1 Thessalonians translation notes, before the single-word alignment review</summary>
+
 Source checks for 1 Thessalonians 1:
 
 - The complete chapter was checked against exact forms, decoded morphology,
@@ -8754,6 +8784,8 @@ Source checks for 1 Thessalonians 5:
   The closing nominal blessing supplies English be with you without
   claiming an additional written hwa. Grace's suffix anticipates its
   explicit our-Lord owner; Jesus, Messiah and Amen remain separate.
+
+</details>
 
 Source checks for 2 Thessalonians 1:
 
