@@ -329,11 +329,19 @@ Revelation has 404 verse reviews across 22 chapters. Each of its 6,862
 English spans selects one Aramaic word, and all 6,329 source positions give
 the pointed surface, contextual English, root, lemma, article ID and
 zero-based word index. The report lists 89 missing targets at 168
-positions: 48 Syriac words for existing articles, 26 new root articles
+positions: 48 Syriac words for existing articles, 27 new root articles
 (among them the gems of 21:19-20, wormwood, the censer, the diadem and
-blot out) and 15 Syriac name articles: Jezebel, the Nicolaitans,
-Abaddon, Gog and Magog, the tribes Reuben, Gad, Simeon and Issachar,
-Patmos, Smyrna, Pergamum, Sardis, Philadelphia and the Euphrates.
+blot out) and 14 Syriac name articles: Jezebel, Abaddon, Gog and Magog,
+the tribes Reuben, Gad, Simeon and Issachar, Patmos, Smyrna, Pergamum,
+Sardis, Philadelphia and the Euphrates. The 14 name articles and 23 of
+the root articles are now entered as drafts. The Nicolaitans (2:6,
+2:15), reported as a name article, are entered as the root entry
+n2qwly62 like the other Syriac gentilics, since TIPNR's Group record
+can be tagged only by a name article of its own key. Abaddon (9:11)
+follows the Hebrew word אֲבַדּוֹן under אבד, and its link now carries
+that root. Frog (16:13), thigh (19:16), eye-salve (3:18) and blot out
+(3:5, 7:17, 21:4) have roots that already have entries (צפר, עצמ, שופ,
+לחה) and are still to be placed there.
 [Revelation verse reviews](../Haqor-Review/peshitta/66) ·
 [Revelation missing-entry report](../../doc/lexicon/revelation-missing-entries.tsv)
 
