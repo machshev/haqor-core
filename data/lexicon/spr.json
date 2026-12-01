@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "ספר",
   "status": "draft",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "tags": [
     "counting",
     "number",
@@ -15,7 +15,7 @@
     "judgment"
   ],
   "gloss": "count; recount, tell; writing, letter, book; scribe; number",
-  "summary": "The verb in the qal is to count, item by item: the stars, the days of cleansing, the fifty days from the עֹמֶר to the new grain offering (Gen 15:5; Lev 15:28; 23:15–16); in the piel it is to tell over, recount in order, above all Yahweh's works to the next generation (Psa 78:3–6). סֵפֶר is a writing: a letter, a deed or bill of divorce, a scroll or book, the book of the law, the book God keeps of the living, and the skill of writing itself (2Sa 11:14; Deu 24:1; 31:24–26; Exo 32:32–33; Isa 29:11–12). סֹפֵר is the one who counts and writes, the king's scribe, the muster officer, and Ezra the scribe of the law; מִסְפָּר is number, “without number” and “men of number”, few. Ugaritic and Phoenician use spr in the same senses, count, document, scribe and number.",
+  "summary": "The verb in the qal is to count, item by item: the stars, the days of cleansing, the fifty days from the עֹמֶר to the new grain offering (Gen 15:5; Lev 15:28; 23:15–16); in the piel it is to tell over, recount in order, above all Yahweh's works to the next generation (Psa 78:3–6). סֵפֶר is a writing: a letter, a deed or bill of divorce, a scroll or book, the book of the law, the book God keeps of the living, and the skill of writing itself (2Sa 11:14; Deu 24:1; 31:24–26; Exo 32:32–33; Isa 29:11–12). סֹפֵר is the one who counts and writes, the king's scribe, the muster officer, and Ezra the scribe of the law; מִסְפָּר is number, “without number” and “men of number”, few. The Aramaic of Ezra and Daniel and the Peshitta have the same nouns for book and scribe (סְפַר, סָפַר; סֶפְרָא, סָפְרָא), and Ugaritic and Phoenician use spr in the same senses, count, document, scribe and number.",
   "words": [
     {
       "lemma": "סֵפֶר",
@@ -219,6 +219,10 @@
             {
               "ref": "Rev.6.14",
               "note": "“The heaven departed as a scroll rolled up.”"
+            },
+            {
+              "ref": "Dan.12.4",
+              "note": "“Shut up the words and seal the סֵפֶר until the time of the end”: the scroll of Daniel's own prophecy."
             }
           ],
           "senses": [
@@ -341,10 +345,6 @@
                   "ref": "Dan.12.1",
                   "role": "defining",
                   "note": "“At that time your people shall be delivered, everyone who is found written בַּסֵּפֶר.”"
-                },
-                {
-                  "ref": "Dan.12.4",
-                  "note": "“Shut up the words and seal the סֵפֶר until the time of the end.”"
                 },
                 {
                   "ref": "Php.4.3",
@@ -709,7 +709,7 @@
         "arc-sefar",
         "phn-mspr"
       ],
-      "summary": "The qal and niphal count: going through things one by one to know how many, so that what “cannot be counted” is beyond number. The piel goes through words one by one: telling in order what happened, a dream, a journey, and above all Yahweh's works and praise. The database files the noun סֹפֵר under the same index as this verb, so its tokens are counted here.",
+      "summary": "The qal and niphal count: going through things one by one to know how many, so that what “cannot be counted” is beyond number. The piel goes through words one by one: telling in order what happened, a dream, a journey, and above all Yahweh's works and praise.",
       "stems": [
         {
           "stem": "qal",
@@ -761,10 +761,6 @@
                 {
                   "ref": "Psa.139.18",
                   "note": "God's thoughts: “If I would count them, they are more than the sand.”"
-                },
-                {
-                  "ref": "Job.38.37",
-                  "note": "Piel: “Who can number the clouds in wisdom?”"
                 }
               ],
               "senses": [
@@ -1153,7 +1149,8 @@
                 "ref": "Psa.40.6"
               },
               {
-                "ref": "Psa.30.10"
+                "ref": "Psa.30.10",
+                "note": "Comparison, without the word: “shall the dust praise you? shall it declare (הֲיַגִּיד) your truth?”, the question Psa 88:12 asks with the pual of סָפַר."
               }
             ]
           },
@@ -1600,7 +1597,7 @@
         "akk-sepiru",
         "ar-safir"
       ],
-      "summary": "The qal participle of the verb, “one who counts”, become a title: the man who counts and writes, the king's secretary, the officer who musters the army, and after the exile the scribe learned in the law. About fifty-six uses. Its tokens share the verb's index in the database and are counted under סָפַר (o.ck.ac); BDB's own key for it, o.ck.ad, holds the same tokens and is not named.",
+      "summary": "The qal participle of the verb, “one who counts”, become a title: the man who counts and writes, the king's secretary, the officer who musters the army, and after the exile the scribe learned in the law. About fifty-six uses.",
       "senses": [
         {
           "id": "royal-scribe",
@@ -1937,7 +1934,7 @@
       "pos": "noun",
       "gender": "f",
       "gloss": "book",
-      "summary": "Once, of God's book in which a sufferer's wanderings and tears are kept. BDB files it under its own key (o.ck.ab), but the database gives that key the same tokens as סֵפֶר (o.ck.aa), so it is not named here and its one use is counted under סֵפֶר.",
+      "summary": "Once, of God's book in which a sufferer's wanderings and tears are kept.",
       "senses": [
         {
           "id": "book-god-s-record",
@@ -2023,7 +2020,7 @@
       "cognate_ids": [
         "arc-sipra"
       ],
-      "summary": "The Peshitta's ܣܶܦܪܳܐ (sep̄rā), SEDRA lexeme 2187: book, scroll, and, as in Isaiah and Daniel, letters and learning.",
+      "summary": "The Peshitta's ܣܶܦܪܳܐ (sep̄rā): book, scroll, and, as in Isaiah and Daniel, letters and learning.",
       "senses": [
         {
           "id": "book-scroll",
@@ -2090,7 +2087,7 @@
       "cognate_ids": [
         "arc-sapar"
       ],
-      "summary": "The Peshitta's ܣܳܦܪܳܐ (sāp̄rā), SEDRA lexeme 2188, for the Gospels' γραμματεύς and once for νομικός: the scribe learned in the law, as Ezra.",
+      "summary": "The Peshitta's ܣܳܦܪܳܐ (sāp̄rā), for the Gospels' γραμματεύς and once for νομικός: the scribe learned in the law, as Ezra.",
       "senses": [
         {
           "id": "scribe-teacher-of-the",
@@ -2130,9 +2127,6 @@
       "pos": "noun",
       "gender": "m",
       "gloss": "scribe",
-      "bdb": [
-        "o.ck.ad"
-      ],
       "senses": [
         {
           "id": "scribe",
@@ -2152,6 +2146,7 @@
       "lang": "syc",
       "pos": "verb",
       "gloss": "shave",
+      "summary": "The Peshitta's verb “shave”, of Paul shaving his head at Cenchrea for a vow. It is spelled as this root, but its tie to “count, write” is not shown: no verse links the senses, and it may be another root that shares the spelling.",
       "stems": [
         {
           "stem": "pael",
@@ -2574,7 +2569,7 @@
     },
     {
       "topic": "the-dead-do-not-declare",
-      "statement": "The piel of this verb is what the living do with Yahweh's works: fathers recount them to children, generation to generation (Psa 78:3–6), and a people formed for him recounts his praise (Isa 43:21). The psalmist asks whether the dead can: “Will you work wonders for the dead? Shall the departed rise and praise you? Shall your lovingkindness be recounted (הַיְסֻפַּר) in the grave, your faithfulness in Abaddon?” (Psa 88:11–12); “in death there is no remembrance of you; in the grave who shall give you thanks?” (Psa 6:6); “shall the dust praise you? shall it declare your truth?” (Psa 30:10); “the dead do not praise Yah” (Psa 115:17). So the one delivered says, “I shall not die but live, and recount the works of Yah” (Psa 118:17). From the verses: the dead are silent and know nothing of God's works; declaring them belongs to the living, and to the dead again only when they are raised (Dan 12:2; Psa 22:23, 31, quoted of the risen Christ in Heb 2:12).",
+      "statement": "The piel of this verb is what the living do with Yahweh's works: fathers recount them to children, generation to generation (Psa 78:3–6), and a people formed for him recounts his praise (Isa 43:21). The psalmist asks whether the dead can: “Will you work wonders for the dead? Shall the departed rise and praise you? Shall your lovingkindness be recounted (הַיְסֻפַּר) in the grave, your faithfulness in Abaddon?” (Psa 88:11–12); “in death there is no remembrance of you; in the grave who shall give you thanks?” (Psa 6:6); “shall the dust praise you? shall it declare your truth?” (Psa 30:10); “the dead do not praise Yah” (Psa 115:17). So the one delivered says, “I shall not die but live, and recount the works of Yah” (Psa 118:17). From the verses: the dead are silent, with no remembrance of God and no praise of his works; declaring them belongs to the living, and to the dead again only when they are raised (Dan 12:2; Psa 22:23, 31, the first quoted of the risen Christ in Heb 2:12).",
       "evidence": [
         {
           "ref": "Psa.78.3",
@@ -2614,5 +2609,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13. Database keying: the corpus keys the root ספר, as given. Shared indexes: BDB's o.ck.ab (סִפְרָה) holds the same tokens as o.ck.aa (סֵפֶר), and o.ck.ad (סֹפֵר) the same as o.ck.ac (the verb), so per the README only o.ck.aa and o.ck.ac are named; סִפְרָה's one use (Psa 56:9) and סֹפֵר's ~56 are counted under them. The surface סָפַר is keyed to o.ck.ac, o.ck.ad and Aramaic xo.ag.ab together (Ezr 7:12, 21; 2Sa 24:10), so a few tokens count twice. o.ck.aj and m.cs.ak are cross-references with no tokens. Left out as proper names: מִסְפָּר / מִסְפֶּרֶת Mispar, Mispereth (o.ck.ai; Ezr 2:2; Neh 7:7; its key also shares the common noun's tokens) and סֹפֶרֶת Sophereth (o.ck.ak; Ezr 2:55; Neh 7:57), people, not drafted here; places סְפָר Sephar (o.ck.af, Gen 10:30), סְפָרַד Sepharad (o.ck.al, Oba 1:20), סְפַרְוַיִם Sepharvaim (o.ck.am) and the gentilic סְפַרְוִי (o.ck.an), which cannot be name entries; Sepharvaim is a foreign city name and its tie to this root is not shown. Not in scripture's Hebrew: post-biblical ספר “cut hair” (Syriac ܣܦܪ “shave”, SEDRA root 1305) and סְפָר “border, shore” (Syriac ܣܦܪܐ “shore”, SEDRA 2189), probably other roots. Open questions: (1) whether the count and the writing senses are one root: Ugaritic and Phoenician have both under one spelling with s, which the entry follows; Akkadian šipru/šapāru “message, send” is recorded only as possible because of the sibilant. (2) Isa 33:18 סֹפֵר is entered as the qal participle (“one who counts”) with kin to the muster scribe. (3) Doctrine “counting-to-the-fiftieth-day” states the omer-day resurrection and the leavened loaves as the user's reading would; check the reviewer wants the leaven point. (4) Psa 87:6 qal glossed “counts/records”. Leads not followed: Ge'ez ሰፈረ säfära “measure” (Wiktionary etymology for Hebrew ספר; Dillmann and Leslau not checked); Payne Smith for the Syriac verb; Old South Arabian not checked."
+  "note": "Drafted 2026-11-13. Database keying: the corpus keys the root ספר, as given. Shared indexes: BDB's o.ck.ab (סִפְרָה) holds the same tokens as o.ck.aa (סֵפֶר), and o.ck.ad (סֹפֵר) the same as o.ck.ac (the verb), so per the README only o.ck.aa and o.ck.ac are named; סִפְרָה's one use (Psa 56:9) and סֹפֵר's ~56 are counted under them. The surface סָפַר is keyed to o.ck.ac, o.ck.ad and Aramaic xo.ag.ab together (Ezr 7:12, 21; 2Sa 24:10), so a few tokens count twice. o.ck.aj and m.cs.ak are cross-references with no tokens. Left out as proper names: מִסְפָּר / מִסְפֶּרֶת Mispar, Mispereth (o.ck.ai; Ezr 2:2; Neh 7:7; its key also shares the common noun's tokens) and סֹפֶרֶת Sophereth (o.ck.ak; Ezr 2:55; Neh 7:57), people, not drafted here; places סְפָר Sephar (o.ck.af, Gen 10:30), סְפָרַד Sepharad (o.ck.al, Oba 1:20), סְפַרְוַיִם Sepharvaim (o.ck.am) and the gentilic סְפַרְוִי (o.ck.an), which cannot be name entries; Sepharvaim is a foreign city name and its tie to this root is not shown. Not in scripture's Hebrew: post-biblical ספר “cut hair” (Syriac ܣܦܪ “shave”, SEDRA root 1305) and סְפָר “border, shore” (Syriac ܣܦܪܐ “shore”, SEDRA 2189), probably other roots. Open questions: (1) whether the count and the writing senses are one root: Ugaritic and Phoenician have both under one spelling with s, which the entry follows; Akkadian šipru/šapāru “message, send” is recorded only as possible because of the sibilant. (2) Isa 33:18 סֹפֵר is entered as the qal participle (“one who counts”) with kin to the muster scribe. (3) Doctrine “counting-to-the-fiftieth-day” states the omer-day resurrection and the leavened loaves as the user's reading would; check the reviewer wants the leaven point. (4) Psa 87:6 qal glossed “counts/records”. Leads not followed: Ge'ez ሰፈረ säfära “measure” (Wiktionary etymology for Hebrew ספר; Dillmann and Leslau not checked); Payne Smith for the Syriac verb; Old South Arabian not checked. 2026-12-01 review: a second סֹפֵר word (sense id scribe, Psa 45:2 only, bdb o.ck.ad), left by the 2026-11-20 root merge, duplicates the main סֹפֵר word and names o.ck.ad, which this note says is deliberately not named; it is kept (words are not removed) for the reviewer to merge. The Syriac ספר “shave” (Act 18:18) was added with the Acts lexemes though this note calls Syriac “shave” probably another root; its summary now says the tie is not shown. Database bookkeeping (shared BDB keys, SEDRA lexemes 2187, 2188) moved out of the word summaries; Dan 12:4 moved from book-of-god to book; Job 38:37 (piel) dropped from the qal sense count, kept under count-over. The second סֹפֵר now names no key, so its one-verse sense no longer counts those tokens again."
 }
