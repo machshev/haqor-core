@@ -3,9 +3,9 @@
   "root": "אבב",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "gloss": "ear of grain, fruit",
-  "summary": "Grain at the stage when the ear has formed. The barley was in ear when the hail struck. Abib also names the month of Israel's departure. In Aramaic, אֵב denotes the fruit borne by the tree in the king’s dream.",
+  "summary": "Grain at the stage when the ear has formed. The barley was in ear when the hail struck. Abib also names the month of Israel's departure. In Aramaic, אֵב denotes the fruit borne by the tree in the king’s dream. The Syriac אֵבָּא is fruit: trees whose fruit has failed, and the fruit Babylon’s soul desired.",
   "words": [
     {
       "lemma": "אָבִיב",
@@ -93,8 +93,43 @@
           ]
         }
       ]
+    },
+    {
+      "lemma": "אֵבָּא",
+      "lang": "syc",
+      "root": "אבא",
+      "pos": "noun",
+      "gender": "m",
+      "gloss": "fruit",
+      "senses": [
+        {
+          "id": "syriac-fruit",
+          "gloss": "fruit",
+          "definition": "What a tree bears. The men Jude describes are trees whose fruit has failed, without fruit, twice dead and uprooted; Babylon’s fruit, the desire of her soul, departs from her.",
+          "evidence": [
+            {
+              "ref": "Jud.1.12",
+              "role": "defining"
+            },
+            {
+              "ref": "Rev.18.14",
+              "role": "example"
+            },
+            {
+              "ref": "Job.8.12",
+              "role": "example",
+              "note": "The papyrus עֹדֶנּוּ בְאִבּוֹ, while still in its greenness and not cut down, withers before any other plant."
+            }
+          ],
+          "kin": [
+            "fruit",
+            "fresh-growth"
+          ]
+        }
+      ]
     }
   ],
   "cognates": [],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Syriac אֵבָּא “fruit” (SEDRA lexeme 4, root 3 אבא; Jud 1:12, Rev 18:14) was added 2026-12-01 for Jude, with SEDRA’s root on the word. Payne Smith: the produce of the earth, especially fruit, and names the Aramaic אֵב as cognate. It is not the Syriac אַבָּא, father, whose word is in 2bh."
 }

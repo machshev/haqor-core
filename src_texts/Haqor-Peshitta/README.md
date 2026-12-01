@@ -318,9 +318,10 @@ now entered: a Syriac name article for Diotrephes (1:9).
 Jude has 25 verse reviews in one chapter. Each of its 454 English spans
 selects one Aramaic word, and all 415 source positions give the pointed
 surface, contextual English, root, lemma, article ID and zero-based word
-index. The report lists twelve missing targets at thirteen positions: nine
-Syriac words for existing articles, a new root article for פַּרפַּע, revel
-(1:12), and Syriac name articles for Michael (1:9) and Korah (1:11).
+index. The report lists the twelve targets that were missing, at thirteen
+positions, now entered: nine Syriac words for existing articles, a new root
+article for פַּרפַּע, revel (1:12), and Syriac name articles for Michael
+(1:9) and Korah (1:11).
 [Jude verse reviews](../Haqor-Review/peshitta/65) ·
 [Jude missing-entry report](../../doc/lexicon/jude-missing-entries.tsv)
 
@@ -13978,7 +13979,11 @@ Jude chapter review notes
 - Missing from the lexicon and reported: diligence (1:3), the particle
   מַנ indeed (1:8, 1:22), principality (1:6), indulge in fantasies (1:8),
   Michael (1:9), naturally (1:10), defiance and Korah (1:11), revel and
-  fruit (1:12), foam (1:13) and astonishing things (1:16).
+  fruit (1:12), foam (1:13) and astonishing things (1:16). All are now
+  entered as drafts. Michael and Korah have Syriac name articles tied to
+  their person records and filed under the roots of the Hebrew names, מי
+  and קרח, which their links now carry. The name article for Judah now
+  also names Jude among its bearers, and Enoch's cites his prophecy here.
 
 <details>
 <summary>Earlier Jude translation notes, before the single-word alignment review</summary>
