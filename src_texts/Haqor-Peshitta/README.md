@@ -203,6 +203,13 @@ root articles, with all 11 affected positions.
 [1 Thessalonians verse reviews](../Haqor-Review/peshitta/52) ·
 [1 Thessalonians missing-entry report](../../doc/lexicon/1-thessalonians-missing-entries.tsv)
 
+2 Thessalonians has 47 verse reviews covering all 609 Aramaic word positions.
+Each English span selects one word. The review gives its contextual English,
+root, dictionary form, Haqor article ID and zero-based lexeme index. Three
+Syriac lexemes need new slots in existing articles.
+[2 Thessalonians verse reviews](../Haqor-Review/peshitta/53) ·
+[2 Thessalonians missing-entry report](../../doc/lexicon/2-thessalonians-missing-entries.tsv)
+
 Current coverage: Matthew 1-28, Mark 1-16, Luke 1-24, John 1-21, Acts 1-28, Romans 1-16, 1 Corinthians 1-16, 2 Corinthians 1-13, Galatians 1-6, Ephesians 1-6, Philippians 1-4, Colossians 1-4, 1 Thessalonians 1-5, 2 Thessalonians 1-3, 1 Timothy 1-6, 2 Timothy 1-4, Titus 1-3, Philemon, Hebrews 1-13, James 1-5, 1 Peter 1-5, 2 Peter 1-3, 1 John 1-5, 2 John, 3 John, Jude, and Revelation 1-22
 (7,958 of 7,958 Peshitta verses; 0 remain). All Peshitta verses are translated and linked.
 All Peshitta verses use the reviewed, linked source; none requires the
@@ -8787,6 +8794,22 @@ Source checks for 1 Thessalonians 5:
 
 </details>
 
+2 Thessalonians chapter review notes
+
+- In 1:8 the flame noun links to the proposed lexeme `gzl#5`. In 1:11
+  the noun at `qr2#9` means “calling,” a sense its entry should include.
+- In 2:3 the noun for rebellion links to the proposed Syriac lexeme
+  `mrd#6`. The son of destruction in the same verse uses `br#6`.
+  “Claiming” in 2:2 introduces the quoted message. In 2:3 the opening
+  particle introduces a warning, “Let no one deceive you.”
+- In 3:2 the adjective “perverse” links to the proposed lexeme `3nt#1`.
+  In 3:5 the noun at `sbr#8` expresses expectation of the Messiah.
+  Payne Smith gives both preaching and expectation for this noun.
+  [Payne Smith, p. 284](../PayneSmith/lexicon.txt)
+
+<details>
+<summary>Earlier 2 Thessalonians translation notes, before the single-word alignment review</summary>
+
 Source checks for 2 Thessalonians 1:
 
 - All 12 verses were checked against all 156 exact forms, their full
@@ -9049,6 +9072,8 @@ Source checks for 2 Thessalonians 3:
   hands, I/Paul, perfect have written, the greeting, which is, a sign,
   in all/my letters and thus/I/write. Grace, of our Lord, Jesus, Messiah
   and Amen keep their individual source owners.
+
+</details>
 
 Source checks for 1 Timothy 1:
 
