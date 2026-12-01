@@ -14,10 +14,37 @@
     "stone"
   ],
   "gloss": "bind up, be narrow; straits, distress; be hostile, adversary; rival wife; flint",
-  "summary": "One spelling for three older roots. The first is to bind up and so to be narrow: dough bound in cloaks, money in a bundle (צְרוֹר), and, said of a man, “it is narrow for him”, he is hemmed in; from it come צַר and צָרָה “straits, distress”, which scripture sets against רָחַב “room” (“in the strait you made room for me”, Psa 4:2; 118:5). The second is to be hostile: the participle צֹרֵר and the noun צַר are the adversary who presses on a person or a people, set beside אֹיֵב “enemy” (Num 10:9; Est 7:6), and צָרָה is also a rival wife (1Sa 1:6); Arabic keeps this root apart, ḍarra “harm”, ḍarrah “fellow-wife”, against ṣarra “tie up”. The third is צֹר “flint”, Arabic ẓirr. In Num 10:9 Israel, pressed by “the adversary who presses you”, blows the trumpets and is remembered before Yahweh and saved.",
+  "summary": "One spelling for three older roots. The first is to bind up and so to be narrow: dough bound in cloaks, money in a bundle (צְרוֹר), and, said of a man, “it is narrow for him”, he is hemmed in; from it come צַר and צָרָה “straits, distress”, which scripture sets against רָחַב “room” (“in the strait you made room for me”, Psa 4:2; 118:5). The second is to be hostile: the participle צֹרֵר and the noun צַר are the adversary who presses on a person or a people, set beside אֹיֵב “enemy” (Num 10:9; Est 7:6), and צָרָה is also a rival wife (1Sa 1:6); Arabic keeps this root apart, ḍarra “harm”, ḍarrah “fellow-wife”, against ṣarra “tie up”. The third is צֹר “flint” and צְרוֹר “pebble”, Arabic ẓirr. In Num 10:9 Israel, pressed by “the adversary who presses you”, blows the trumpets and is remembered before Yahweh and saved.",
+  "origins": [
+    {
+      "id": "bind",
+      "gloss": "bind up, be narrow; straits",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "Arabic ṣarra “tie up (a purse)”, maṣrūr “contracted, narrow”, and Aramaic צְרַר “tie up”: binding and narrowness, and the straits and distress that scripture sets against “room”."
+    },
+    {
+      "id": "hostile",
+      "gloss": "be hostile; adversary; rival wife",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "note": "Arabic ḍarra “harm” and ḍarrah “fellow-wife”, one root for the adversary and the rival wife; Ugaritic ṣrt “enemies”, Akkadian ṣerretu and Phoenician ṣrt “co-wife” do not show the sound."
+    },
+    {
+      "id": "flint",
+      "gloss": "flint, pebble",
+      "sounds": {
+        "צ": "ṯ̣"
+      },
+      "note": "Arabic ẓurar “sharp-edged stone”, ẓarra “cut with such a stone”; Akkadian ṣurru “flint” does not show the sound."
+    }
+  ],
   "words": [
     {
       "lemma": "צַר",
+      "origin": "hostile",
       "bdb": [
         "r.ea.ab"
       ],
@@ -390,6 +417,7 @@
     },
     {
       "lemma": "צָרָה",
+      "origin": "bind",
       "bdb": [
         "r.dz.ad"
       ],
@@ -816,6 +844,7 @@
     },
     {
       "lemma": "צַר",
+      "origin": "bind",
       "bdb": [
         "r.dz.ac"
       ],
@@ -927,7 +956,7 @@
             },
             {
               "ref": "1Sa.2.32",
-              "note": "“You shall see a strait (or a rival) in the dwelling”: the sense here is disputed."
+              "note": "“You shall see a strait (or a rival) in the dwelling”: which sense is meant here is not clear."
             }
           ]
         }
@@ -1007,6 +1036,7 @@
     },
     {
       "lemma": "צָרַר",
+      "origin": "bind",
       "bdb": [
         "r.dz.aa",
         "r.dz.ae"
@@ -1320,6 +1350,7 @@
     },
     {
       "lemma": "צָרַר",
+      "origin": "hostile",
       "bdb": [
         "r.ea.aa",
         "r.ea.ad"
@@ -1512,6 +1543,7 @@
     },
     {
       "lemma": "צַר",
+      "origin": "bind",
       "bdb": [
         "r.dz.ab"
       ],
@@ -1563,7 +1595,7 @@
             },
             {
               "ref": "Isa.59.19",
-              "note": "“He shall come like a narrow (pent-up) river, which the wind of Yahweh drives”; some read “the adversary shall come like a river”."
+              "note": "“He shall come like a narrow (pent-up) river, which the wind of Yahweh drives”; or, with צַר as “adversary”, “the adversary shall come like a river”."
             }
           ]
         }
@@ -1590,6 +1622,7 @@
     },
     {
       "lemma": "צְרוֹר",
+      "origin": "bind",
       "bdb": [
         "r.dz.af"
       ],
@@ -1676,6 +1709,7 @@
     },
     {
       "lemma": "צֹר",
+      "origin": "flint",
       "bdb": [
         "r.eb.ac",
         "r.eb.ab"
@@ -1718,6 +1752,7 @@
     },
     {
       "lemma": "צְרוֹר",
+      "origin": "flint",
       "bdb": [
         "r.eb.ad"
       ],
@@ -1751,6 +1786,7 @@
     },
     {
       "lemma": "מֵצַר",
+      "origin": "bind",
       "bdb": [
         "r.dz.ag"
       ],
@@ -1804,6 +1840,7 @@
     },
     {
       "lemma": "צָרָה",
+      "origin": "hostile",
       "bdb": [
         "r.ea.ac"
       ],
@@ -1838,6 +1875,7 @@
   "cognates": [
     {
       "id": "ar-sarra-bind",
+      "origin": "bind",
       "lang": "ar",
       "form": "صَرَّ، صُرَّةٌ، مَصْرُورٌ",
       "translit": "ṣarra, ṣurrah, maṣrūr",
@@ -1867,6 +1905,7 @@
     },
     {
       "id": "arc-tserar-bind",
+      "origin": "bind",
       "lang": "arc",
       "form": "צְרַר",
       "translit": "ṣərar",
@@ -1886,6 +1925,7 @@
     },
     {
       "id": "ar-darra-harm",
+      "origin": "hostile",
       "lang": "ar",
       "form": "ضَرَّ، ضُرٌّ",
       "translit": "ḍarra, ḍurr",
@@ -1934,6 +1974,7 @@
     },
     {
       "id": "ar-darra-cowife",
+      "origin": "hostile",
       "lang": "ar",
       "form": "ضَرَّةٌ",
       "translit": "ḍarrah",
@@ -1958,6 +1999,7 @@
     },
     {
       "id": "akk-serretu-cowife",
+      "origin": "hostile",
       "lang": "akk",
       "form": "ṣerretu",
       "translit": "ṣerretu",
@@ -1974,6 +2016,7 @@
     },
     {
       "id": "phn-srt-cowife",
+      "origin": "hostile",
       "lang": "phn",
       "form": "𐤑𐤓𐤕",
       "translit": "ṣrt",
@@ -1990,6 +2033,7 @@
     },
     {
       "id": "uga-srt-enemy",
+      "origin": "hostile",
       "lang": "uga",
       "form": "𐎕𐎗𐎚",
       "translit": "ṣrt",
@@ -2011,6 +2055,7 @@
     },
     {
       "id": "ar-zurar-flint",
+      "origin": "flint",
       "lang": "ar",
       "form": "ظُرَرٌ، ظِرٌّ، ظَرَّ",
       "translit": "ẓurar, ẓirr, ẓarra",
@@ -2035,6 +2080,7 @@
     },
     {
       "id": "akk-surru-flint",
+      "origin": "flint",
       "lang": "akk",
       "form": "ṣurru",
       "translit": "ṣurru",
@@ -2057,7 +2103,7 @@
   "doctrine": [
     {
       "topic": "the-adversary",
-      "statement": "The צַר or צֹרֵר in scripture is whoever sets himself against another and presses on him: the nations that invade Israel’s land (Num 10:9), Haman “the adversary of the Jews” (Est 3:10; 7:6), the people of the land who opposed the rebuilding of the temple (Ezr 4:1, 4–5), Israel’s own leaders whom Yahweh calls “my adversaries” (Isa 1:23–24), and a rival brother tribe (Isa 11:13). Yahweh himself becomes one to his people when they rebel, “his right hand set like an adversary” (Lam 2:4; Isa 63:10), and promises to be “an adversary to your adversaries” when they obey (Exo 23:22). When the chief priests and scribes were indignant at the children’s praise in the temple, Jesus answered with Psa 8:3, whose praise is founded “because of your adversaries, to still the enemy” (Mat 21:15–16). From the verses: the adversary is not a name for one being but a role, filled by men who oppose God’s people or his purpose, and at times by God himself; the remedy is not a contest with an unseen power but turning to Yahweh, who delivers from the hand of the adversary (Psa 107:2).",
+      "statement": "The צַר or צֹרֵר in scripture is whoever sets himself against another and presses on him: the nations that invade Israel’s land (Num 10:9), Haman “the adversary of the Jews” (Est 3:10; 7:6), the people of the land who opposed the rebuilding of the temple (Ezr 4:1, 4–5), Israel’s own leaders whom Yahweh calls “my adversaries” (Isa 1:23–24), and a rival brother tribe (Isa 11:13). Yahweh himself becomes one to his people when they rebel, “his right hand set like an adversary” (Lam 2:4), and “he turned to be their enemy” (Isa 63:10), and promises to be “an adversary to your adversaries” when they obey (Exo 23:22). When the chief priests and scribes were indignant at the children’s praise in the temple, Jesus answered with Psa 8:3, whose praise is founded “because of your adversaries, to still the enemy” (Mat 21:15–16). From the verses: the adversary is not a name for one being but a role, filled by men who oppose God’s people or his purpose, and at times by God himself; the remedy is not a contest with an unseen power but turning to Yahweh, who delivers from the hand of the adversary (Psa 107:2).",
       "evidence": [
         {
           "ref": "Num.10.9"
@@ -2196,5 +2242,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13 for Numbers 10:9 (הַצַּר הַצֹּרֵר אֶתְכֶם). The database keys the root צרר (lexicon_entry), but the morphology analyses most finite and participle forms of both verbs as root צור (e.g. Num 10:9 הַצֹּרֵר, the Psalms' צֹרְרַי, Lev 18:18 לִצְרֹר) and the צָרָה tokens as root בצר; the word sheet joins by BDB key, so the entry keeps צרר. BDB keys are counted by spelling, not by word: r.dz.ab, r.dz.ac, r.ea.ab and r.eb.ab each count the same ~119 tokens of צַר/צָר (all three senses plus flint at Isa 5:28); r.dz.ad and r.ea.ac the same 74 of צָרָה (distress and rival); r.dz.aa, r.dz.ae, r.ea.aa and r.ea.ad the same verb forms, including tokens of צוּר “besiege” (Deu 20:12; 2Ki 6:24 etc.), יצר (Gen 6:5; Exo 32:4) and Tyre (צוֹר, Ezk 27:3); r.eb.ac's 31 are mostly Tyre (צֹר), with Exo 4:25 and Ezk 3:9 the only flint; r.dz.af and r.eb.ad share the ten צְרוֹר. Use counts in lexicon-support are therefore high and do not separate the words. Each verse was read and assigned by context. Not entered: the zero-token cross-references m.de.af, r.dr.al, r.ds.af, r.dv.ac (צֹרִי “Tyrian”, under Tyre) and r.ds.ae; the hollow forms of צוּר “bind, besiege” (Deu 14:25; 2Ki 5:23; Ezk 5:3 “bind up”), filed under r.bk.aa, which share the bind sense but are another key; Jos 5:2–3 צֻרִים (r.bn.ab, צוּר “rock”), cited only. Names left for names/ (not written in this task): צְרוֹר Zeror (1Sa 9:1, a person) and צֶרֶת Zereth (1Ch 4:7, a person); the places צֶרֶת הַשַּׁחַר, צָרְתָן and צְרֵרָה cannot be name entries. Sounds: ṣ (Arabic ṣarra; Aramaic צְרַר) behind bind/narrow; ṣ́ (Arabic ḍarra, ḍarrah) behind hostile/adversary/rival wife; ṯ̣ (Arabic ẓurar) behind flint and pebble. Distress (צַר, צָרָה) is placed with ṣ by scripture's own pairing with רָחַב and by the impersonal צַר לוֹ “it is narrow for him”; Arabic ḍarrāʾ (ṣ́) “distress” is entered as possible. Wiktionary gives Aramaic/Syriac ʿarrətā “co-wife” (ṣ́ > ʿ), which would confirm the sound; not cited, since no Aramaic or Syriac dictionary in sources.json was found to have it (Payne Smith and CAL not consulted). Segert read from OCR only (page 199 from the running head; ṣrt printed as “st”); Krahmalkov from the PDF text layer; page images unverified. No Peshitta root (the Peshitta renders θλῖψις by ܐܘܠܨܢܐ, another root). Open questions: (1) 1Sa 2:32 צַר מָעוֹן, “distress” or “a rival” in the dwelling; (2) Isa 59:19 “narrow river” or “adversary”; Jer 48:5 and Ezk 30:16 צָרֵי, “adversaries” or “distresses”; (3) Deu 28:52, 1Ki 8:37 and 2Ch 6:28 kept under the hiphil “press” though they may be צוּר “besiege”; (4) the time-of-distress doctrine applies Dan 12:1 through Mat 24 to AD 70, with the resurrection of Dan 12:2 carrying it forward to the return: a judgment call to review."
+  "note": "Drafted 2026-11-13 for Numbers 10:9 (הַצַּר הַצֹּרֵר אֶתְכֶם). The database keys the root צרר (lexicon_entry), but the morphology analyses most finite and participle forms of both verbs as root צור (e.g. Num 10:9 הַצֹּרֵר, the Psalms' צֹרְרַי, Lev 18:18 לִצְרֹר) and the צָרָה tokens as root בצר; the word sheet joins by BDB key, so the entry keeps צרר. BDB keys are counted by spelling, not by word: r.dz.ab, r.dz.ac, r.ea.ab and r.eb.ab each count the same ~157 tokens of צַר/צָר (all three senses plus flint at Isa 5:28); r.dz.ad and r.ea.ac the same 75 of צָרָה (distress and rival); r.dz.aa, r.dz.ae, r.ea.aa and r.ea.ad the same verb forms, including tokens of צוּר “besiege” (Deu 20:12; 2Ki 6:24 etc.), יצר (Gen 6:5; Exo 32:4) and Tyre (צוֹר, Ezk 27:3); r.eb.ac's 31 are mostly Tyre (צֹר), with Exo 4:25 and Ezk 3:9 the only flint; r.dz.af and r.eb.ad share the ten צְרוֹר. Use counts in lexicon-support are therefore high and do not separate the words. Each verse was read and assigned by context. Not entered: the zero-token cross-references m.de.af, r.dr.al, r.ds.af, r.dv.ac (צֹרִי “Tyrian”, under Tyre) and r.ds.ae; the hollow forms of צוּר “bind, besiege” (Deu 14:25; 2Ki 5:23; Ezk 5:3 “bind up”), filed under r.bk.aa, which share the bind sense but are another key; Jos 5:2–3 צֻרִים (r.bn.ab, צוּר “rock”), cited only. Names left for names/ (not written in this task): צְרוֹר Zeror (1Sa 9:1, a person) and צֶרֶת Zereth (1Ch 4:7, a person); the places צֶרֶת הַשַּׁחַר, צָרְתָן and צְרֵרָה cannot be name entries. Sounds: ṣ (Arabic ṣarra; Aramaic צְרַר) behind bind/narrow; ṣ́ (Arabic ḍarra, ḍarrah) behind hostile/adversary/rival wife; ṯ̣ (Arabic ẓurar) behind flint and pebble. Distress (צַר, צָרָה) is placed with ṣ by scripture's own pairing with רָחַב and by the impersonal צַר לוֹ “it is narrow for him”; Arabic ḍarrāʾ (ṣ́) “distress” is entered as possible. Wiktionary gives Aramaic/Syriac ʿarrətā “co-wife” (ṣ́ > ʿ), which would confirm the sound; not cited, since no Aramaic or Syriac dictionary in sources.json was found to have it (Payne Smith and CAL not consulted). Segert read from OCR only (page 199 from the running head; ṣrt printed as “st”); Krahmalkov from the PDF text layer; page images unverified. No Peshitta root (the Peshitta renders θλῖψις by ܐܘܠܨܢܐ, another root). Open questions: (1) 1Sa 2:32 צַר מָעוֹן, “distress” or “a rival” in the dwelling; (2) Isa 59:19 “narrow river” or “adversary”; Jer 48:5 and Ezk 30:16 צָרֵי, “adversaries” or “distresses”; (3) Deu 28:52, 1Ki 8:37 and 2Ch 6:28 kept under the hiphil “press” though they may be צוּר “besiege”; (4) the time-of-distress doctrine applies Dan 12:1 through Mat 24 to AD 70, with the resurrection of Dan 12:2 carrying it forward to the return: a judgment call to review. `origins` (bind ṣ, hostile ṣ́, flint ṯ̣) added 2026-12-01 from the split above; distress (צַר, צָרָה) is under bind, and ar-darra-distress (ṣ́, possible) is left without an origin since it is the open alternative."
 }
