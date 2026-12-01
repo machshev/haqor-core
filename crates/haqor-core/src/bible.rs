@@ -13,10 +13,6 @@ pub struct BdbEntry {
     pub headword: String,
     pub root: String,
     pub gloss: String,
-    /// The entry article as structured JSON. Stored in `lexicon_entry.body`;
-    /// the field keeps its original name so app code and the rinf signals it
-    /// feeds are untouched by the database rename.
-    pub content_json: String,
     /// BDB part-of-speech marker (e.g. `n.pr.m`, `n.[m.]`, `vb`), as stored.
     /// Empty when the source entry carried none; for a bare cross-reference the
     /// build inherits the target's marker so the redirect groups with it.
@@ -76,25 +72,17 @@ impl BdbEntry {
         }
     }
 
-    /// True when the entry carries something to display — a gloss or at least
-    /// one structured sense. BDB heads each section with a `type="root"` entry
-    /// that fixes the root for the lexemes that follow; some of those headers
-    /// (e.g. the Biblical Aramaic appendix opener `xa.ac.aa`, headword `אבה`)
-    /// have no definition of their own, so they reduce to an empty gloss and
-    /// `{"senses":[]}`. They serve only to set the section root, and would
-    /// otherwise surface as blank duplicate rows in a root tree (the Aramaic
-    /// `אבה` collides with the Hebrew root `אבה` "be willing"). The row stays in
-    /// the DB — cross-references still navigate to it by id — it is just hidden
+    /// True when the entry carries something to display: a gloss. BDB heads
+    /// each section with a `type="root"` entry that fixes the root for the
+    /// lexemes that follow; some of those headers (e.g. the Biblical Aramaic
+    /// appendix opener `xa.ac.aa`, headword `אבה`) have no definition of their
+    /// own. They serve only to set the section root, and would otherwise
+    /// surface as blank duplicate rows in a root tree (the Aramaic `אבה`
+    /// collides with the Hebrew root `אבה` "be willing"). The row stays in the
+    /// DB — cross-references still navigate to it by id — it is just hidden
     /// from the root-tree listing.
     fn has_content(&self) -> bool {
         !self.gloss.is_empty()
-            || serde_json::from_str::<serde_json::Value>(&self.content_json)
-                .ok()
-                .and_then(|v| {
-                    v.get("senses")
-                        .map(|s| s.as_array().is_some_and(|a| !a.is_empty()))
-                })
-                .unwrap_or(false)
     }
 }
 
@@ -103,10 +91,6 @@ impl BdbEntry {
 pub enum LexiconSource {
     /// Brown-Driver-Briggs, via the OSHB Hebrew Lexicon.
     Bdb,
-    /// Klein's etymological dictionary.
-    Klein,
-    /// Jastrow's dictionary of the Targumim, Talmud and Midrash.
-    Jastrow,
     /// SEDRA's lexicon of the Peshitta's Aramaic.
     Sedra,
 }
@@ -116,8 +100,6 @@ impl LexiconSource {
     pub fn as_str(self) -> &'static str {
         match self {
             LexiconSource::Bdb => "bdb",
-            LexiconSource::Klein => "klein",
-            LexiconSource::Jastrow => "jastrow",
             LexiconSource::Sedra => "sedra",
         }
     }
@@ -126,8 +108,6 @@ impl LexiconSource {
     pub fn parse(key: &str) -> Option<Self> {
         match key {
             "bdb" => Some(LexiconSource::Bdb),
-            "klein" => Some(LexiconSource::Klein),
-            "jastrow" => Some(LexiconSource::Jastrow),
             "sedra" => Some(LexiconSource::Sedra),
             _ => None,
         }
@@ -140,128 +120,15 @@ pub struct LexiconEntry {
     pub source: LexiconSource,
     pub headword: String,
     pub gloss: String,
-    /// The article as span JSON. Klein and Jastrow share BDB's `senses` shape
-    /// and add `etymology`, `derivatives`, `plural` and `alternatives`.
+    /// The article as span JSON: SEDRA's glosses. Empty for BDB, whose
+    /// articles the app no longer ships (Haqor's own lexicon replaces them).
     pub content_json: String,
     /// The same buckets as [`BdbEntry::pos_category`].
     pub pos_category: &'static str,
-    /// The period or language the source marks the entry with: Klein's `NH`,
-    /// `PBH`, `MH` or `FW`, Jastrow's `b. h.` (also biblical) or `ch.`
-    /// (Aramaic). Empty for BDB and for Klein's unmarked, biblical, entries.
-    pub lang: String,
-    /// The numeral Klein or Jastrow tells same-spelled entries apart by (`I`,
-    /// `II`, `²`), cut off [`Self::headword`]. It numbers one source's entries
-    /// only, so beside the others it labels the entry within its [`Lexeme`].
-    /// Empty when the source prints none, as BDB never does.
-    pub homograph: String,
     /// True for the lexeme of the word that was looked up, where the source
     /// files words under lexemes (SEDRA does); false for its siblings in the
-    /// family, and for every entry of the other lexicons.
+    /// family, and for every BDB entry.
     pub is_current: bool,
-}
-
-/// A `dictionary_entry` row as [`Bible::root_lexicon`] reads it.
-struct DictionaryRow {
-    word: String,
-    cons: String,
-    lang: String,
-    pos: String,
-    gloss: String,
-    body: Vec<u8>,
-}
-
-impl DictionaryRow {
-    /// Read `entry_id, source, key, word, cons, lang, pos, gloss, body`, in
-    /// that order, as `(entry_id, source, row)`.
-    fn read(row: &rusqlite::Row) -> rusqlite::Result<(i64, String, DictionaryRow)> {
-        Ok((
-            row.get(0)?,
-            row.get(1)?,
-            DictionaryRow {
-                word: row.get(3)?,
-                cons: row.get(4)?,
-                lang: row.get::<_, Option<String>>(5)?.unwrap_or_default(),
-                pos: row.get::<_, Option<String>>(6)?.unwrap_or_default(),
-                gloss: row.get::<_, Option<String>>(7)?.unwrap_or_default(),
-                body: row.get(8)?,
-            },
-        ))
-    }
-}
-
-/// The keys of the entries Klein lists as an entry's derivatives.
-fn derivative_keys(content_json: &str) -> Vec<String> {
-    serde_json::from_str::<serde_json::Value>(content_json)
-        .ok()
-        .and_then(|v| v.get("derivatives").and_then(|d| d.as_array()).cloned())
-        .into_iter()
-        .flatten()
-        .filter_map(|span| {
-            span.get("dref")
-                .and_then(|d| d.as_str())
-                .map(str::to_string)
-        })
-        .collect()
-}
-
-/// Klein's and Jastrow's part-of-speech markers in [`BdbEntry::pos_category`]'s
-/// buckets. Klein writes `m.n.`, `adj.`, `adv.`; Jastrow `m.`, `f. pl.`, `c.`
-/// (common gender), `pr. n. m.`. Only a few of Klein's verbs are marked
-/// (`intr. v.`); otherwise a verb is the entry whose senses are headed by a
-/// stem (`Qal`, `Pa.`), which is what `form` records.
-fn dictionary_pos_category(pos: &str, content_json: &str) -> &'static str {
-    let p: String = pos
-        .chars()
-        .filter(|c| !c.is_whitespace())
-        .collect::<String>()
-        .to_ascii_lowercase();
-    if p.starts_with("pr.n") || p.starts_with("pn") || p.contains("n.pr") {
-        "proper"
-    } else if p.starts_with("adj") {
-        "adjective"
-    } else if p.starts_with("adv") {
-        "adverb"
-    } else if p.ends_with("n.")
-        || p.starts_with("m.")
-        || p.starts_with("f.")
-        || p.starts_with("c.")
-        || p == "m"
-        || p == "f"
-    {
-        "noun"
-    } else if p.ends_with("tr.v.") || p.is_empty() && content_json.contains("\"form\":") {
-        "verb"
-    } else {
-        "other"
-    }
-}
-
-/// The class a Klein or Jastrow entry with no `pos` marker gives itself at the
-/// head of its definition: Jastrow prints `(b. h.) pr. n. f. Sarai` there, and
-/// both define a verb by its infinitive (`to rest`). `None` when the gloss
-/// opens with neither.
-fn gloss_pos_category(gloss: &str) -> Option<&'static str> {
-    // Past the period markers Jastrow brackets first: `(b. h.)`, `(ch.)`.
-    let mut rest = gloss.trim_start();
-    while let Some(inner) = rest.strip_prefix('(') {
-        rest = inner.split_once(')')?.1.trim_start();
-    }
-    if rest.starts_with("to ") || rest.starts_with("[to ") {
-        return Some("verb");
-    }
-    let marker: Vec<&str> = rest
-        .split_whitespace()
-        .map(|t| t.trim_end_matches([',', ';']))
-        .take_while(|t| {
-            t.strip_suffix('.').is_some_and(|w| {
-                (1..=3).contains(&w.len()) && w.chars().all(|c| c.is_ascii_lowercase())
-            }) && !matches!(*t, "v." | "ch." | "b." | "h.")
-        })
-        .collect();
-    match dictionary_pos_category(&marker.join(" "), "") {
-        "other" => None,
-        category => Some(category),
-    }
 }
 
 /// Seat each entry of `others` directly after the `primary` entry spelled the
@@ -288,45 +155,26 @@ fn interleave_lexicons(
     out
 }
 
-/// One word of a root family as every lexicon has it: BDB's, Klein's,
-/// Jastrow's and SEDRA's entries for the same pointed headword, together. See
+/// One word of a root family as every lexicon has it: BDB's and SEDRA's
+/// entries for the same pointed headword, together. See
 /// [`Bible::root_lexemes`].
 #[derive(Debug)]
 pub struct Lexeme {
     /// The headword without any homograph numeral, as its first entry spells it.
     pub headword: String,
     /// The class the entries mostly agree on, since the lexicons do not always
-    /// file a word alike (Jastrow leaves many unmarked); BDB's breaks a tie.
+    /// file a word alike; BDB's breaks a tie.
     pub pos_category: &'static str,
     /// True when one of the entries is the looked-up word's own lexeme; see
     /// [`LexiconEntry::is_current`].
     pub is_current: bool,
-    /// BDB's entries, then Klein's, Jastrow's and SEDRA's, each source's in
-    /// its own order. A source's homographs stay separate entries, told apart
-    /// by [`LexiconEntry::homograph`].
+    /// BDB's entries, then SEDRA's, each source's in its own order.
     pub entries: Vec<LexiconEntry>,
 }
 
-/// Split a headword into the word and the numeral its source tells homographs
-/// apart by: Klein's small capitals (`ᴵᴵ`, `ᴵⱽ`), Jastrow's Roman numerals and
-/// superscript digits (`II`, `²`, `I, II`).
-fn split_homograph(headword: &str) -> (String, String) {
-    let is_mark = |c: char| {
-        matches!(c, 'I' | 'V' | 'X' | 'ᴵ' | 'ⱽ' | '¹' | '²' | '³' | ',')
-            || ('⁰'..='⁹').contains(&c)
-            || c.is_whitespace()
-    };
-    let word = headword.trim_end_matches(is_mark);
-    let mark = headword[word.len()..].trim().trim_end_matches(',');
-    if word.is_empty() {
-        return (headword.to_string(), String::new());
-    }
-    (word.to_string(), mark.to_string())
-}
-
 /// Gather a root family's entries into [`Lexeme`]s by pointed headword,
-/// ignoring accents and homograph numerals, in the order each first appears.
-/// An unpointed entry (Klein prints roots bare) joins the pointed lexeme of
+/// ignoring accents, in the order each first appears.
+/// An unpointed entry (a bare root header) joins the pointed lexeme of
 /// the same letters and class, or a root header spelled so. A lexeme that is
 /// nothing but cross-references (`v. שָׁרִיתָא`, `see שִׁרְיוֹן`) joins the
 /// lexeme they point to, when the family has it.
@@ -433,7 +281,7 @@ fn shin_dot(word: &str) -> Option<char> {
     found
 }
 
-/// Whether a normalised headword carries vowels, which Klein's roots do not.
+/// Whether a normalised headword carries vowels, which bare roots do not.
 fn is_pointed(key: &str) -> bool {
     key.chars().any(|c| ('\u{05B0}'..='\u{05BB}').contains(&c))
 }
@@ -1083,8 +931,7 @@ pub struct SedraLexemeSummary {
     pub is_current: bool,
 }
 
-/// A SEDRA lexeme as an entry of the root family beside BDB's, Klein's and
-/// Jastrow's: its glosses as the numbered senses of an article.
+/// A SEDRA lexeme as an entry of the root family beside BDB's: its glosses as the numbered senses of an article.
 fn sedra_lexicon_entry(lexeme: SedraLexemeSummary) -> LexiconEntry {
     let senses: Vec<serde_json::Value> = lexeme
         .meanings
@@ -1104,8 +951,6 @@ fn sedra_lexicon_entry(lexeme: SedraLexemeSummary) -> LexiconEntry {
         gloss: lexeme.meanings.first().cloned().unwrap_or_default(),
         content_json: serde_json::json!({ "senses": senses }).to_string(),
         headword: lexeme.lexeme,
-        lang: String::new(),
-        homograph: String::new(),
         is_current: lexeme.is_current,
     }
 }
@@ -4272,12 +4117,6 @@ impl Bible {
         )
     }
 
-    /// A lexicon entry's article, decoded from however the build stored it.
-    /// Empty when the entry carries none.
-    fn entry_body(&self, stored: Option<Vec<u8>>) -> rusqlite::Result<String> {
-        stored.map_or_else(|| Ok(String::new()), |blob| self.blobs.decode(blob))
-    }
-
     /// Read one stored rendering and apply the device-local correction — the
     /// only part of word info that is not precomputed.
     fn stored_word_info(
@@ -4386,7 +4225,7 @@ impl Bible {
             return Ok(Vec::new());
         }
         let mut stmt = self.db.prepare(
-            "SELECT word, root, gloss, body, pos, kind, key FROM lexicon_entry \
+            "SELECT word, root, gloss, pos, kind, key FROM lexicon_entry \
              WHERE cons = ?1 ORDER BY key",
         )?;
         let rows = stmt
@@ -4395,10 +4234,9 @@ impl Bible {
                     row.get::<_, Option<String>>(0)?.unwrap_or_default(),
                     row.get::<_, String>(1)?,
                     row.get::<_, Option<String>>(2)?.unwrap_or_default(),
-                    self.entry_body(row.get::<_, Option<Vec<u8>>>(3)?)?,
-                    row.get::<_, Option<String>>(4)?.unwrap_or_default(),
-                    row.get::<_, Option<String>>(5)?.as_deref() == Some("root"),
-                    row.get::<_, String>(6)?,
+                    row.get::<_, Option<String>>(3)?.unwrap_or_default(),
+                    row.get::<_, Option<String>>(4)?.as_deref() == Some("root"),
+                    row.get::<_, String>(5)?,
                 ))
             })?
             .collect::<rusqlite::Result<Vec<_>>>()?;
@@ -4414,14 +4252,13 @@ impl Bible {
             .filter(|(w, ..)| {
                 !has_exact || normalize_hebrew_combining(&strip_accents(w)) == canonical
             })
-            .map(|(word, root, gloss, body, pos, is_root, key)| {
+            .map(|(word, root, gloss, pos, is_root, key)| {
                 display_bdb_entry(
                     &self.db,
                     BdbEntry {
                         headword: normalize_hebrew_combining(&word),
                         root,
                         gloss,
-                        content_json: body,
                         pos,
                         is_root,
                         key,
@@ -4993,7 +4830,7 @@ impl Bible {
             return Ok(Vec::new());
         }
         let mut stmt = self.db.prepare(
-            "SELECT b.word, b.root, b.gloss, b.body, b.pos, b.kind, b.key FROM lexicon_entry b \
+            "SELECT b.word, b.root, b.gloss, b.pos, b.kind, b.key FROM lexicon_entry b \
              JOIN entry_root er ON er.key = b.key \
              WHERE er.root = ?1 ORDER BY er.ord, b.key",
         )?;
@@ -5009,10 +4846,9 @@ impl Bible {
                         ),
                         root: row.get(1)?,
                         gloss: row.get::<_, Option<String>>(2)?.unwrap_or_default(),
-                        content_json: self.entry_body(row.get::<_, Option<Vec<u8>>>(3)?)?,
-                        pos: row.get::<_, Option<String>>(4)?.unwrap_or_default(),
-                        is_root: row.get::<_, Option<String>>(5)?.as_deref() == Some("root"),
-                        key: row.get(6)?,
+                        pos: row.get::<_, Option<String>>(3)?.unwrap_or_default(),
+                        is_root: row.get::<_, Option<String>>(4)?.as_deref() == Some("root"),
+                        key: row.get(5)?,
                     },
                 ))
             })?
@@ -5242,7 +5078,7 @@ impl Bible {
         }
         self.db
             .query_row(
-                "SELECT word, root, gloss, body, pos, kind FROM lexicon_entry \
+                "SELECT word, root, gloss, pos, kind FROM lexicon_entry \
                  WHERE key = ?1",
                 [key],
                 |row| {
@@ -5256,9 +5092,8 @@ impl Bible {
                             ),
                             root: row.get(1)?,
                             gloss: row.get::<_, Option<String>>(2)?.unwrap_or_default(),
-                            content_json: self.entry_body(row.get::<_, Option<Vec<u8>>>(3)?)?,
-                            pos: row.get::<_, Option<String>>(4)?.unwrap_or_default(),
-                            is_root: row.get::<_, Option<String>>(5)?.as_deref() == Some("root"),
+                            pos: row.get::<_, Option<String>>(3)?.unwrap_or_default(),
+                            is_root: row.get::<_, Option<String>>(4)?.as_deref() == Some("root"),
                             key: key.to_string(),
                         },
                     ))
@@ -5267,73 +5102,33 @@ impl Bible {
             .optional()
     }
 
-    /// Every lexicon's entries for a root family: the BDB entries given, the
-    /// SEDRA lexemes given, and the Klein and Jastrow articles spelled like
-    /// any of them, each seated after the entry of its lexicon's spelling.
-    ///
-    /// The family is found by spelling. Its skeletons are the root's own, each
-    /// BDB headword's, and each SEDRA lexeme's, whose one ש is tried as a
-    /// Hebrew shin and as a sin. A Klein entry spelled like the root itself is
-    /// the base Klein prints the family under, so the derivatives it lists are
-    /// added too. Matching by spelling over-includes homographs; the reader
-    /// sorts those out from the glosses and the source of each entry.
+    /// Every lexicon's entries for a root family: the BDB entries given and
+    /// the SEDRA lexemes given, each SEDRA lexeme seated after the BDB entry
+    /// spelled like it.
     ///
     /// SEDRA leads when one of its lexemes is the looked-up word's own (a
     /// Peshitta word, from [`Self::sedra_root_tree`]); BDB leads otherwise,
-    /// with SEDRA's Aramaic cognates seated among the other lexicons.
+    /// with SEDRA's Aramaic cognates seated among its entries.
     pub fn root_lexicon(
         &self,
-        root: &str,
         bdb: Vec<BdbEntry>,
         sedra: Vec<SedraLexemeSummary>,
-    ) -> rusqlite::Result<Vec<LexiconEntry>> {
-        let bdb_skeletons: Vec<String> = bdb.iter().map(|e| fold_consonants(&e.headword)).collect();
-        let root_skeleton = fold_consonants(root);
+    ) -> Vec<LexiconEntry> {
         let sedra_leads = sedra.iter().any(|l| l.is_current);
-        // SEDRA spellings, whose one ש may be a Hebrew shin or sin — the
-        // root's own too, when it is a Peshitta root.
-        let related: Vec<String> = sedra_leads
-            .then(|| hebrew_keys_for_syriac(root))
-            .into_iter()
-            .flatten()
-            .chain(sedra.iter().flat_map(|l| hebrew_keys_for_syriac(&l.lexeme)))
-            .collect();
-        // A BDB entry that only points back at this root — רִב and רוּב, "see
-        // ריב", spellings of the verb BDB treats in its own article — is no
-        // lexeme of its own to find in Klein or Jastrow, and its shorter
-        // spelling finds the wrong ones: רַב "much", רוֹב "multitude".
-        let refers_to_root = |e: &BdbEntry| {
-            xref_target(&e.gloss).is_some_and(|target| fold_consonants(target) == root_skeleton)
-        };
-        let searched: Vec<&String> = bdb
-            .iter()
-            .zip(&bdb_skeletons)
-            .filter(|(e, _)| !refers_to_root(e))
-            .map(|(_, skeleton)| skeleton)
-            .collect();
-        let mut skeletons: Vec<String> = Vec::new();
-        for s in std::iter::once(&root_skeleton)
-            .chain(searched)
-            .chain(&related)
-        {
-            if !s.is_empty() && !skeletons.contains(s) {
-                skeletons.push(s.clone());
-            }
-        }
-        let mut dictionary = self.dictionary_family(&skeletons, &root_skeleton)?;
         let bdb: Vec<(LexiconEntry, String)> = bdb
             .into_iter()
-            .map(|e| LexiconEntry {
-                source: LexiconSource::Bdb,
-                pos_category: e.pos_category(),
-                headword: strip_accents(&e.headword),
-                gloss: e.gloss,
-                content_json: e.content_json,
-                lang: String::new(),
-                homograph: String::new(),
-                is_current: false,
+            .map(|e| {
+                let skeleton = fold_consonants(&e.headword);
+                let entry = LexiconEntry {
+                    source: LexiconSource::Bdb,
+                    pos_category: e.pos_category(),
+                    headword: strip_accents(&e.headword),
+                    gloss: e.gloss,
+                    content_json: String::new(),
+                    is_current: false,
+                };
+                (entry, skeleton)
             })
-            .zip(bdb_skeletons)
             .collect();
         let sedra: Vec<(LexiconEntry, String)> = sedra
             .into_iter()
@@ -5347,109 +5142,23 @@ impl Bible {
                 (sedra_lexicon_entry(l), skeleton)
             })
             .collect();
-        Ok(if sedra_leads {
-            dictionary.extend(bdb.into_iter().map(|(e, skeleton)| (skeleton, e)));
-            interleave_lexicons(sedra, dictionary)
+        let others = |entries: Vec<(LexiconEntry, String)>| {
+            entries
+                .into_iter()
+                .map(|(e, skeleton)| (skeleton, e))
+                .collect()
+        };
+        if sedra_leads {
+            interleave_lexicons(sedra, others(bdb))
         } else {
-            dictionary.extend(sedra.into_iter().map(|(e, skeleton)| (skeleton, e)));
-            interleave_lexicons(bdb, dictionary)
-        })
+            interleave_lexicons(bdb, others(sedra))
+        }
     }
 
     /// [`Self::root_lexicon`] gathered into [`Lexeme`]s, so one word's entries
     /// from every lexicon read together under one headword and one class.
-    pub fn root_lexemes(
-        &self,
-        root: &str,
-        bdb: Vec<BdbEntry>,
-        sedra: Vec<SedraLexemeSummary>,
-    ) -> rusqlite::Result<Vec<Lexeme>> {
-        Ok(group_lexemes(self.root_lexicon(root, bdb, sedra)?))
-    }
-
-    /// Klein and Jastrow entries spelled like any of `skeletons`, plus the
-    /// derivatives Klein lists under the entry spelled like `root`. Each comes
-    /// with the skeleton it matched, which is how [`interleave_lexicons`]
-    /// seats it beside the BDB entry of the same spelling. Empty when the
-    /// database predates the dictionaries.
-    fn dictionary_family(
-        &self,
-        skeletons: &[String],
-        root: &str,
-    ) -> rusqlite::Result<Vec<(String, LexiconEntry)>> {
-        if !self.has_dictionaries()? || skeletons.is_empty() {
-            return Ok(Vec::new());
-        }
-        let mut by_form = self.db.prepare(
-            "SELECT e.entry_id, e.source, e.key, e.word, e.cons, e.lang, e.pos, e.gloss, e.body \
-             FROM data.dictionary_form f \
-             JOIN data.dictionary_entry e ON e.entry_id = f.entry_id \
-             WHERE f.cons = ?1 ORDER BY e.source DESC, e.entry_id",
-        )?;
-        let mut by_key = self.db.prepare(
-            "SELECT entry_id, source, key, word, cons, lang, pos, gloss, body \
-             FROM data.dictionary_entry WHERE source = 'klein' AND key = ?1",
-        )?;
-        let read = DictionaryRow::read;
-
-        let mut seen = HashSet::new();
-        let mut found: Vec<(String, String, DictionaryRow)> = Vec::new();
-        for skeleton in skeletons {
-            for row in by_form.query_map([skeleton], read)? {
-                let (id, source, row) = row?;
-                if seen.insert(id) {
-                    found.push((skeleton.clone(), source, row));
-                }
-            }
-        }
-        // Klein's base entry names its family outright.
-        let mut derivatives = Vec::new();
-        for (_, source, row) in &found {
-            if source == "klein" && row.cons == root {
-                derivatives.extend(derivative_keys(&self.blobs.decode(row.body.clone())?));
-            }
-        }
-        for key in derivatives {
-            for row in by_key.query_map([&key], read)? {
-                let (id, source, row) = row?;
-                if seen.insert(id) {
-                    found.push((row.cons.clone(), source, row));
-                }
-            }
-        }
-
-        found
-            .into_iter()
-            .map(|(skeleton, source, row)| {
-                Ok((skeleton, self.dictionary_lexicon_entry(&source, row)?))
-            })
-            .collect()
-    }
-
-    /// One Klein or Jastrow entry by its key, which is what a `dref` span in
-    /// another entry of the same source names. `None` when the key is unknown
-    /// (an entry the import filtered out is never linked, so this means stale
-    /// data), when the source is BDB, or when the database predates the
-    /// dictionaries.
-    pub fn dictionary_entry(
-        &self,
-        source: LexiconSource,
-        key: &str,
-    ) -> rusqlite::Result<Option<LexiconEntry>> {
-        if source == LexiconSource::Bdb || !self.has_dictionaries()? {
-            return Ok(None);
-        }
-        let row = self
-            .db
-            .query_row(
-                "SELECT entry_id, source, key, word, cons, lang, pos, gloss, body \
-                 FROM data.dictionary_entry WHERE source = ?1 AND key = ?2",
-                [source.as_str(), key],
-                DictionaryRow::read,
-            )
-            .optional()?;
-        row.map(|(_, source, row)| self.dictionary_lexicon_entry(&source, row))
-            .transpose()
+    pub fn root_lexemes(&self, bdb: Vec<BdbEntry>, sedra: Vec<SedraLexemeSummary>) -> Vec<Lexeme> {
+        group_lexemes(self.root_lexicon(bdb, sedra))
     }
 
     /// Every verse of the text, packed (`book << 16 | chapter << 8 | verse`):
@@ -5458,43 +5167,6 @@ impl Bible {
     pub fn verse_refs(&self) -> rusqlite::Result<std::collections::HashSet<i64>> {
         let mut stmt = self.db.prepare("SELECT ref FROM data.verse")?;
         stmt.query_map([], |row| row.get(0))?.collect()
-    }
-
-    /// Whether this `haqor.db` carries Klein and Jastrow at all.
-    fn has_dictionaries(&self) -> rusqlite::Result<bool> {
-        self.db.query_row(
-            "SELECT EXISTS(SELECT 1 FROM data.sqlite_master \
-             WHERE type = 'table' AND name = 'dictionary_entry')",
-            [],
-            |row| row.get(0),
-        )
-    }
-
-    /// A stored dictionary row as the app shows it.
-    fn dictionary_lexicon_entry(
-        &self,
-        source: &str,
-        row: DictionaryRow,
-    ) -> rusqlite::Result<LexiconEntry> {
-        let content_json = self.blobs.decode(row.body)?;
-        let (headword, homograph) =
-            split_homograph(&normalize_hebrew_combining(&strip_accents(&row.word)));
-        let pos_category = match dictionary_pos_category(&row.pos, &content_json) {
-            "other" if row.pos.trim().is_empty() => {
-                gloss_pos_category(&row.gloss).unwrap_or("other")
-            }
-            category => category,
-        };
-        Ok(LexiconEntry {
-            source: LexiconSource::parse(source).unwrap_or(LexiconSource::Jastrow),
-            pos_category,
-            headword,
-            gloss: row.gloss,
-            content_json,
-            lang: row.lang,
-            homograph,
-            is_current: false,
-        })
     }
 
     /// The learner vocabulary: distinct Hebrew (non-Aramaic) surface forms in
@@ -10065,42 +9737,24 @@ mod tests {
     }
 
     #[test]
-    fn dictionary_markers_fall_into_bdbs_buckets() {
-        let verb = r#"{"senses":[{"form":"Qal","senses":[]}]}"#;
-        let plain = r#"{"senses":[{"definition":[{"t":"father."}]}]}"#;
-        assert_eq!(dictionary_pos_category("m.n.", plain), "noun");
-        assert_eq!(dictionary_pos_category("f. pl.", plain), "noun");
-        assert_eq!(dictionary_pos_category("m.", plain), "noun");
-        assert_eq!(dictionary_pos_category("pr. n. m.", plain), "proper");
-        assert_eq!(dictionary_pos_category("adj.", plain), "adjective");
-        assert_eq!(dictionary_pos_category("adv.", plain), "adverb");
-        assert_eq!(dictionary_pos_category("", verb), "verb");
-        assert_eq!(dictionary_pos_category("", plain), "other");
-        assert_eq!(dictionary_pos_category("conj.", plain), "other");
-    }
-
-    #[test]
-    fn dictionary_entries_sit_beside_the_bdb_entry_spelled_alike() {
+    fn sedra_entries_sit_beside_the_bdb_entry_spelled_alike() {
         let entry = |source, headword: &str| LexiconEntry {
             source,
             headword: headword.to_string(),
             gloss: String::new(),
             content_json: String::new(),
             pos_category: "noun",
-            lang: String::new(),
-            homograph: String::new(),
             is_current: false,
         };
         let bdb = vec![
             (entry(LexiconSource::Bdb, "שָׁלֵם"), "שלמ".to_string()),
             (entry(LexiconSource::Bdb, "שָׁלוֹם"), "שלומ".to_string()),
         ];
-        let dictionary = vec![
-            ("שלומ".to_string(), entry(LexiconSource::Jastrow, "שָׁלוֹם")),
-            ("שלמנ".to_string(), entry(LexiconSource::Klein, "שַׁלְמָן")),
-            ("שלומ".to_string(), entry(LexiconSource::Klein, "שָׁלוֹם")),
+        let sedra = vec![
+            ("שלמנ".to_string(), entry(LexiconSource::Sedra, "שלמנא")),
+            ("שלומ".to_string(), entry(LexiconSource::Sedra, "שלומא")),
         ];
-        let order: Vec<(LexiconSource, String)> = interleave_lexicons(bdb, dictionary)
+        let order: Vec<(LexiconSource, String)> = interleave_lexicons(bdb, sedra)
             .into_iter()
             .map(|e| (e.source, e.headword))
             .collect();
@@ -10109,108 +9763,46 @@ mod tests {
             vec![
                 (LexiconSource::Bdb, "שָׁלֵם".to_string()),
                 (LexiconSource::Bdb, "שָׁלוֹם".to_string()),
-                (LexiconSource::Klein, "שָׁלוֹם".to_string()),
-                (LexiconSource::Jastrow, "שָׁלוֹם".to_string()),
-                (LexiconSource::Klein, "שַׁלְמָן".to_string()),
+                (LexiconSource::Sedra, "שלומא".to_string()),
+                (LexiconSource::Sedra, "שלמנא".to_string()),
             ]
         );
     }
 
     #[test]
-    fn homograph_numerals_come_off_the_headword() {
-        let split = split_homograph;
-        assert_eq!(split("שֶֽׁבֶת ᴵᴵ"), ("שֶֽׁבֶת".into(), "ᴵᴵ".into()));
-        assert_eq!(split("שֶׁבֶת I"), ("שֶׁבֶת".into(), "I".into()));
-        assert_eq!(split("אַבָּא ²"), ("אַבָּא".into(), "²".into()));
-        assert_eq!(split("אָב  I, II,"), ("אָב".into(), "I, II".into()));
-        assert_eq!(split("שׁבת"), ("שׁבת".into(), String::new()));
-        assert_eq!(split("◌ ᴵ"), ("◌".into(), "ᴵ".into()));
-    }
-
-    #[test]
-    fn one_words_entries_from_every_lexicon_form_one_lexeme() {
-        let entry = |source, headword: &str, pos_category| {
-            let (headword, homograph) = split_homograph(headword);
-            LexiconEntry {
-                source,
-                gloss: format!("{headword}{homograph}"),
-                headword,
-                content_json: String::new(),
-                pos_category,
-                lang: String::new(),
-                homograph,
-                is_current: false,
-            }
+    fn one_words_entries_form_one_lexeme() {
+        let entry = |source, headword: &str, pos_category| LexiconEntry {
+            source,
+            gloss: headword.to_string(),
+            headword: headword.to_string(),
+            content_json: String::new(),
+            pos_category,
+            is_current: false,
         };
-        use LexiconSource::{Bdb, Jastrow, Klein};
+        use LexiconSource::Bdb;
         let lexemes = group_lexemes(vec![
             entry(Bdb, "שָׁבַת", "verb"),
-            entry(Klein, "שׁבת", "verb"),
-            entry(Jastrow, "שָׁבַת", "verb"),
+            // Bare, as a stub of the verb.
+            entry(Bdb, "שׁבת", "verb"),
             entry(Bdb, "שֶׁ֫בֶת", "noun"),
-            entry(Klein, "שֶֽׁבֶת ᴵ", "noun"),
-            entry(Jastrow, "שֶׁבֶת I", "other"),
-            entry(Klein, "שֶֽׁבֶת ᴵᴵ", "noun"),
-            entry(Jastrow, "שֶׁבֶת II", "noun"),
             entry(Bdb, "שַׁבָּת", "noun"),
             entry(Bdb, "שָׁבַת", "verb"),
             entry(Bdb, "מִשְׁבָּת", "verb"),
-            entry(Klein, "מִשְׁבָּת", "noun"),
             entry(Bdb, "מִשְׁבָּת", "noun"),
         ]);
-        type Shape<'a> = (&'a str, &'a str, Vec<(LexiconSource, &'a str)>);
-        let shape: Vec<Shape> = lexemes
+        let shape: Vec<(&str, &str, usize)> = lexemes
             .iter()
-            .map(|l| {
-                let entries = l
-                    .entries
-                    .iter()
-                    .map(|e| (e.source, e.homograph.as_str()))
-                    .collect();
-                (l.headword.as_str(), l.pos_category, entries)
-            })
+            .map(|l| (l.headword.as_str(), l.pos_category, l.entries.len()))
             .collect();
         assert_eq!(
             shape,
             vec![
-                (
-                    "שָׁבַת",
-                    "verb",
-                    vec![(Bdb, ""), (Bdb, ""), (Klein, ""), (Jastrow, "")]
-                ),
-                (
-                    "שֶׁ֫בֶת",
-                    "noun",
-                    vec![
-                        (Bdb, ""),
-                        (Klein, "ᴵ"),
-                        (Klein, "ᴵᴵ"),
-                        (Jastrow, "I"),
-                        (Jastrow, "II")
-                    ]
-                ),
-                ("שַׁבָּת", "noun", vec![(Bdb, "")]),
-                ("מִשְׁבָּת", "noun", vec![(Bdb, ""), (Bdb, ""), (Klein, "")]),
+                ("שָׁבַת", "verb", 3),
+                ("שֶׁ֫בֶת", "noun", 1),
+                ("שַׁבָּת", "noun", 1),
+                ("מִשְׁבָּת", "verb", 2),
             ]
         );
-    }
-
-    #[test]
-    fn an_unmarked_entry_is_classed_by_the_head_of_its_gloss() {
-        let class = gloss_pos_category;
-        assert_eq!(
-            class("(b. h.) pr. n. f. Sarai, the original"),
-            Some("proper")
-        );
-        assert_eq!(class("pr. n. m., v. שַׁבְּתַאי"), Some("proper"));
-        assert_eq!(class("(b. h.) to be tired"), Some("verb"));
-        assert_eq!(class("(b. h.) [to cut off"), Some("verb"));
-        assert_eq!(class("c. (v. Löw Pfl., p. 373) dill."), Some("noun"));
-        assert_eq!(class("m. ch., v. שָׂרָא"), Some("noun"));
-        assert_eq!(class("v. שָׁרִיתָא"), None);
-        assert_eq!(class("(b. h.)"), None);
-        assert_eq!(class("Targ. O. Gen. XX, 3"), None);
-        assert_eq!(dictionary_pos_category("intr. v.", ""), "verb");
     }
 
     #[test]
@@ -10227,28 +9819,23 @@ mod tests {
 
     #[test]
     fn a_lexeme_of_cross_references_joins_the_one_they_name() {
-        let entry = |source, headword: &str, gloss: &str| LexiconEntry {
-            source,
+        let entry = |headword: &str, gloss: &str| LexiconEntry {
+            source: LexiconSource::Bdb,
             headword: headword.to_string(),
             gloss: gloss.to_string(),
             content_json: String::new(),
             pos_category: "other",
-            lang: String::new(),
-            homograph: String::new(),
             is_current: false,
         };
-        use LexiconSource::{Bdb, Jastrow, Klein};
         let lexemes = group_lexemes(vec![
-            entry(Bdb, "שִׁרְיוֹן", "body-armour"),
-            entry(Bdb, "שִׁרְיָן", "see שִׁרְיוֹן under שׁרה"),
-            entry(Klein, "שִׁרְיָן", "see שִׁרֽיוֹן"),
-            entry(Jastrow, "שִׁרְיָן", "v. שִׁרְיָינָא"),
+            entry("שִׁרְיוֹן", "body-armour"),
+            entry("שִׁרְיָן", "see שִׁרְיוֹן under שׁרה"),
             // Pointing nowhere in the family, it stays as it is.
-            entry(Jastrow, "שֶׂרַח", "v. סֶרַח"),
+            entry("שֶׂרַח", "see סֶרַח"),
             // A shin root does not take a sin root's forms.
-            entry(Bdb, "שָׂרָה", "persist"),
-            entry(Bdb, "שָׁרָה", "let loose"),
-            entry(Bdb, "שֵׁרִיתִךָ", "שָׁרָה see שׁרה"),
+            entry("שָׂרָה", "persist"),
+            entry("שָׁרָה", "let loose"),
+            entry("שֵׁרִיתִךָ", "שָׁרָה see שׁרה"),
         ]);
         let shape: Vec<(&str, usize)> = lexemes
             .iter()
@@ -10256,7 +9843,7 @@ mod tests {
             .collect();
         assert_eq!(
             shape,
-            vec![("שִׁרְיוֹן", 4), ("שֶׂרַח", 1), ("שָׂרָה", 1), ("שָׁרָה", 2)]
+            vec![("שִׁרְיוֹן", 2), ("שֶׂרַח", 1), ("שָׂרָה", 1), ("שָׁרָה", 2)]
         );
     }
 
@@ -10434,7 +10021,7 @@ mod tests {
         let bible = Bible::open(data_dir()).unwrap();
         let family = |root: &str| {
             let bdb = bible.hebrew_bdb_by_root(root).unwrap();
-            bible.root_lexemes(root, bdb, Vec::new()).unwrap()
+            bible.root_lexemes(bdb, Vec::new())
         };
         let has = |lexemes: &[Lexeme], word: &str| {
             let word = crate::normalize_surface(word);
@@ -10471,9 +10058,7 @@ mod tests {
 
     fn family_of_syriac(bible: &Bible, root: &str) -> Vec<Lexeme> {
         let bdb = bible.hebrew_bdb_by_syriac_root(root).unwrap();
-        bible
-            .root_lexemes(root, bdb, vec![sedra_lexeme(root)])
-            .unwrap()
+        bible.root_lexemes(bdb, vec![sedra_lexeme(root)])
     }
 
     #[test]
@@ -10482,23 +10067,16 @@ mod tests {
         let bible = Bible::open(data_dir()).unwrap();
         let family = |root: &str| {
             let bdb = bible.hebrew_bdb_by_root(root).unwrap();
-            bible.root_lexemes(root, bdb, Vec::new()).unwrap()
+            bible.root_lexemes(bdb, Vec::new())
         };
         let same = |a: &str, b: &str| crate::normalize_surface(a) == crate::normalize_surface(b);
-        // BDB files Sarai under שׂרר "rule", beside שַׂר "prince", and
-        // Jastrow's entry for her joins it there.
+        // BDB files Sarai under שׂרר "rule", beside שַׂר "prince".
         let rule = family("שׂרר");
         let sarai = rule
             .iter()
             .find(|l| same(&l.headword, "שָׂרַי"))
             .expect("שָׂרַי under שׂרר");
         assert_eq!(sarai.pos_category, "proper");
-        assert!(
-            sarai
-                .entries
-                .iter()
-                .any(|e| e.source == LexiconSource::Jastrow)
-        );
         let loose = family("שרה");
         let accented = |h: &str| h.chars().any(|c| ('\u{0591}'..='\u{05AF}').contains(&c));
         for l in rule.iter().chain(&loose) {
@@ -10515,25 +10093,11 @@ mod tests {
         require_data!();
         let bible = Bible::open(data_dir()).unwrap();
         let bdb = bible.hebrew_bdb_by_root("שבת").unwrap();
-        let lexemes = bible.root_lexemes("שבת", bdb, Vec::new()).unwrap();
+        let lexemes = bible.root_lexemes(bdb, Vec::new());
         let shevet = lexemes
             .iter()
             .find(|l| crate::normalize_surface(&l.headword) == "שֶׁבֶת")
             .expect("a שֶׁבֶת lexeme");
-        let marks: Vec<(LexiconSource, &str)> = shevet
-            .entries
-            .iter()
-            .filter(|e| e.source != LexiconSource::Bdb)
-            .map(|e| (e.source, e.homograph.as_str()))
-            .collect();
-        for mark in [
-            (LexiconSource::Klein, "ᴵ"),
-            (LexiconSource::Klein, "ᴵᴵ"),
-            (LexiconSource::Jastrow, "I"),
-            (LexiconSource::Jastrow, "II"),
-        ] {
-            assert!(marks.contains(&mark), "{mark:?} missing from {marks:?}");
-        }
         assert_eq!(shevet.entries[0].source, LexiconSource::Bdb);
         assert_eq!(shevet.pos_category, "noun");
         let headwords: HashSet<String> = lexemes
@@ -10544,48 +10108,6 @@ mod tests {
     }
 
     #[test]
-    fn klein_lists_the_derivatives_of_a_base() {
-        let body =
-            r#"{"derivatives":[{"t":" "},{"dref":"U01168","t":"שָׁלֵם"},{"t":", "},{"t":"x"}]}"#;
-        assert_eq!(derivative_keys(body), vec!["U01168".to_string()]);
-        assert!(derivative_keys(r#"{"senses":[]}"#).is_empty());
-    }
-
-    #[test]
-    fn a_klein_link_opens_the_entry_it_names() {
-        require_data!();
-        let bible = Bible::open(data_dir()).unwrap();
-        let base = bible
-            .root_lexicon("שלם", Vec::new(), Vec::new())
-            .unwrap()
-            .into_iter()
-            .find(|e| e.source == LexiconSource::Klein && e.headword == "שׁלם")
-            .expect("Klein's base שׁלם");
-        let links = derivative_keys(&base.content_json);
-        assert!(!links.is_empty(), "שׁלם lists its derivatives");
-        for key in &links {
-            let entry = bible
-                .dictionary_entry(LexiconSource::Klein, key)
-                .unwrap()
-                .unwrap_or_else(|| panic!("Klein {key} is linked but missing"));
-            assert_eq!(entry.source, LexiconSource::Klein);
-            assert!(!entry.content_json.is_empty());
-        }
-        assert!(
-            bible
-                .dictionary_entry(LexiconSource::Klein, "no-such-key")
-                .unwrap()
-                .is_none()
-        );
-        assert!(
-            bible
-                .dictionary_entry(LexiconSource::Bdb, &links[0])
-                .unwrap()
-                .is_none()
-        );
-    }
-
-    #[test]
     fn a_root_family_gathers_every_lexicon() {
         require_data!();
         let bible = Bible::open(data_dir()).unwrap();
@@ -10593,28 +10115,16 @@ mod tests {
         let bdb = bible.hebrew_bdb_by_root("שלם").unwrap();
         assert!(!bdb.is_empty(), "no BDB entries under שלם");
         let bdb_count = bdb.len();
-        let family = bible.root_lexicon("שלם", bdb, Vec::new()).unwrap();
+        let family = bible.root_lexicon(bdb, vec![sedra_lexeme("שלמא")]);
         let count = |source| family.iter().filter(|e| e.source == source).count();
         assert_eq!(count(LexiconSource::Bdb), bdb_count);
-        assert!(count(LexiconSource::Klein) > 0, "no Klein entries for שלם");
-        assert!(
-            count(LexiconSource::Jastrow) > 0,
-            "no Jastrow entries for שלם"
-        );
-        // Klein's base שׁלם carries the etymology the reader came for.
+        assert_eq!(count(LexiconSource::Sedra), 1);
+        // BDB is listed, not shipped: its rows carry no article.
         assert!(
             family
                 .iter()
-                .any(|e| e.source == LexiconSource::Klein && e.content_json.contains("etymology")),
-        );
-
-        // A Peshitta word reaches its Aramaic lexemes through `related`.
-        let family = bible
-            .root_lexicon("שלם", Vec::new(), vec![sedra_lexeme("שלמא")])
-            .unwrap();
-        assert!(
-            family.iter().any(|e| e.source == LexiconSource::Jastrow),
-            "no Jastrow entry reached from שלמא"
+                .filter(|e| e.source == LexiconSource::Bdb)
+                .all(|e| e.content_json.is_empty())
         );
     }
 
@@ -11362,11 +10872,10 @@ mod tests {
         assert_eq!(was.gender.as_deref(), Some("Feminine"));
         assert_eq!(inflected_gloss(&was), "she was");
 
-        // Root tree: glossed BDB lexemes of the root, with structured content.
+        // Root tree: glossed BDB lexemes of the root.
         let tree = bible.hebrew_bdb_by_root(&info.root).unwrap();
         assert!(!tree.is_empty());
         assert!(tree.iter().all(|e| e.root == "ברא"));
-        assert!(tree.iter().any(|e| !e.content_json.is_empty()));
 
         // Occurrences: this form is a subset of the whole root's occurrences.
         let form = bible.hebrew_surface_occurrences("בָּרָא").unwrap();
@@ -12152,13 +11661,16 @@ mod tests {
     fn test_hebrew_bdb_xref_navigation() {
         require_data!();
         let bible = Bible::open(data_dir()).unwrap();
-        // נַחְנוּ (id n.cr.am) is a cross-reference stub "see אֲנַחְנוּ": its content
-        // carries the target's entry id as an `xref` the app navigates to.
+        // נַחְנוּ (id n.cr.am) is a cross-reference stub "see אֲנַחְנוּ", and
+        // a link can name an entry by its id (`a.ef.ac`, אֲנַחְנוּ).
         let stub = bible
             .hebrew_bdb_by_id("n.cr.am")
             .unwrap()
             .expect("stub entry exists");
-        assert!(stub.content_json.contains("\"xref\":\"a.ef.ac\""));
+        assert_eq!(
+            xref_target(&stub.gloss).map(fold_consonants),
+            Some("אנחנו".into())
+        );
 
         // Following that id resolves to a real lexeme with a root, so the app
         // can land on the target's root tree.
@@ -12645,10 +12157,6 @@ mod tests {
         assert!(
             entries.iter().all(|e| !e.gloss.contains("waters")),
             "exact headword match must exclude מַי (waters)"
-        );
-        assert!(
-            entries.iter().any(|e| !e.content_json.is_empty()),
-            "the Lexicon tab needs definition content"
         );
     }
 }

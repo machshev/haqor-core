@@ -60,8 +60,10 @@ the intended low-resource path when only the interlinear source has changed.
 
 Klein's etymological dictionary and Jastrow's dictionary of the Targumim,
 Talmud and Midrash come from Sefaria's digitisations and sit beside BDB in
-`lexicon.db` (`dictionary`) and `haqor.db` (`dictionary_entry`). Sefaria
-publishes them only inside its nightly database dump, so the entries Haqor
+`lexicon.db` (`dictionary`), where `db lexicon-brief` reads them as leads for
+Haqor's own lexicon. The runtime `haqor.db` ships neither, nor BDB's article
+text: the app shows Haqor's entries, and BDB only as glossed rows. Sefaria
+publishes the two dictionaries only inside its nightly database dump, so the entries Haqor
 uses — Klein's biblical layer, Jastrow's biblical and Aramaic words, and any
 entry spelled like a BDB headword or a SEDRA lexeme — are checked in under
 `src_texts/Sefaria/`, and `gen-lexicon` reads them from there. Refreshing them

@@ -177,14 +177,10 @@ fn a_name_filed_under_another_names_article_keeps_its_own_roots() {
     // בוש (its element בֹּשֶׁת), so that root leads; BDB's ריב and פאה follow.
     assert_eq!(roots, vec!["בוש", "ריב", "פאה"]);
 
-    // The family BDB files it in holds ריב's lexemes, not the Klein and Jastrow
-    // articles that only share a short spelling with a stub of it (רִב "see
-    // ריב" meeting רַב "much") or with a truncated alternative (Jastrow's רִיבּ׳
-    // for רִיבּוֹא "myriad").
+    // The family BDB files it in holds ריב's lexemes, not words that only
+    // share a short spelling with a stub of it (רִב "see ריב" beside רַב "much").
     let tree = bible.hebrew_bdb_by_root("ריב").expect("root tree");
-    let lexemes = bible
-        .root_lexemes("ריב", tree, Vec::new())
-        .expect("root lexemes");
+    let lexemes = bible.root_lexemes(tree, Vec::new());
     let headwords: Vec<&str> = lexemes.iter().map(|l| l.headword.as_str()).collect();
     for stray in ["רַב", "רֹב", "רוֹב", "רִבּוֹא", "רִבּוּנָא"] {
         assert!(!headwords.contains(&stray), "{stray} in ריב: {headwords:?}");

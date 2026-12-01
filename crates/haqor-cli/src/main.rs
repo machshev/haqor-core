@@ -313,7 +313,7 @@ enum DbCommands {
         /// MACULA-Hebrew, the translation from unfoldingWord.
         #[arg(short, long, default_value = "src_texts")]
         src_texts: PathBuf,
-        /// How to store verse text and lexicon entry bodies. `zstd` is ~7 MiB
+        /// How to store verse text. `zstd` is several MiB
         /// smaller; `none` keeps the database readable with sqlite3, which is
         /// why it is the default for local builds.
         #[arg(long, default_value = "none")]
@@ -391,7 +391,7 @@ enum DbCommands {
     LexiconBrief {
         /// The root, as a root key (`נפש`, `מלכ`, `עשׂה`).
         root: String,
-        /// Directory holding the runtime haqor.db.
+        /// Directory holding the runtime haqor.db and the generation lexicon.db.
         #[arg(short, long, default_value = "data")]
         data_dir: PathBuf,
         /// Example verses per word and stem.

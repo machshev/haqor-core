@@ -701,16 +701,68 @@ pub fn lexicon_brief(
         "## Other lexicons\n\nLeads only: follow each claim to its evidence and \
          cite that, never the lexicon.\n"
     )?;
-    let bdb = bible.hebrew_bdb_by_root(&root)?;
-    for entry in bible.root_lexicon(&root, bdb, Vec::new())? {
+    for (source, headword, gloss, body) in other_lexicons(data_dir, &root)? {
         writeln!(
             out,
-            "### {} {}: {}\n\n{}\n",
-            entry.source.as_str(),
-            entry.headword,
-            entry.gloss,
-            plain_text(&entry.content_json)
+            "### {source} {headword}: {gloss}\n\n{}\n",
+            plain_text(&body)
         )?;
+    }
+    Ok(out)
+}
+
+/// The other lexicons' articles on `root`'s family, from the generation
+/// `lexicon.db` (the app does not ship them): BDB's entries filed under the
+/// root, then Klein's and Jastrow's spelled like the root or any of those
+/// entries. Each is `(source, headword, gloss, article JSON)`.
+fn other_lexicons(data_dir: &Path, root: &str) -> Result<Vec<(String, String, String, String)>> {
+    let path = data_dir.join("lexicon.db");
+    let db = Connection::open_with_flags(&path, rusqlite::OpenFlags::SQLITE_OPEN_READ_ONLY)
+        .with_context(|| format!("opening {}", path.display()))?;
+    let mut out = Vec::new();
+    let mut skeletons = vec![root.to_string()];
+    let mut bdb = db.prepare(
+        "SELECT b.word, b.cons, b.gloss, b.content_json FROM bdb b \
+         JOIN entry_root er ON er.bdb_id = b.bdb_id \
+         WHERE er.root = ?1 ORDER BY er.ord, b.bdb_id",
+    )?;
+    let rows = bdb.query_map([root], |r| {
+        Ok((
+            r.get::<_, Option<String>>(0)?.unwrap_or_default(),
+            r.get::<_, Option<String>>(1)?.unwrap_or_default(),
+            r.get::<_, Option<String>>(2)?.unwrap_or_default(),
+            r.get::<_, Option<String>>(3)?.unwrap_or_default(),
+        ))
+    })?;
+    for row in rows {
+        let (word, cons, gloss, body) = row?;
+        if !cons.is_empty() && !skeletons.contains(&cons) {
+            skeletons.push(cons);
+        }
+        out.push(("bdb".to_string(), word, gloss, body));
+    }
+    let mut dictionary = db.prepare(
+        "SELECT d.source, d.key, d.word, coalesce(d.gloss, ''), d.content_json \
+         FROM dictionary_form f JOIN dictionary d ON d.source = f.source AND d.key = f.key \
+         WHERE f.cons = ?1 ORDER BY d.source DESC, d.key",
+    )?;
+    let mut seen = std::collections::HashSet::new();
+    for skeleton in &skeletons {
+        let rows = dictionary.query_map([skeleton], |r| {
+            Ok((
+                r.get::<_, String>(0)?,
+                r.get::<_, String>(1)?,
+                r.get::<_, String>(2)?,
+                r.get::<_, String>(3)?,
+                r.get::<_, String>(4)?,
+            ))
+        })?;
+        for row in rows {
+            let (source, key, word, gloss, body) = row?;
+            if seen.insert((source.clone(), key)) {
+                out.push((source, word, gloss, body));
+            }
+        }
     }
     Ok(out)
 }

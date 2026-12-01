@@ -8,9 +8,13 @@ Accepted (2026-11-06): one entry per root, with the words it forms inside it,
 and doctrine written evidence-first. Amended (2026-11-07): one entry per root
 spelling, with the older sounds behind merged letters recorded per sense, and
 scripture's Aramaic in the same entries as the Hebrew (see "Hebrew and
-Aramaic, one spelling" below). Implemented so far: the schema and its
-validator, the evidence brief, and the cognate sources. Next: entries, then the
-app.
+Aramaic, one spelling" below). Amended (2026-12-01): with every Old Testament
+word and every Peshitta word reviewed to a Haqor article, the app stops
+shipping the other Hebrew lexicons' text. Klein and Jastrow leave `haqor.db`,
+and BDB stays only as glossed rows (it still links words to roots and
+entries). Their articles remain in `lexicon.db` for the evidence brief.
+Implemented so far: the schema and its validator, the evidence brief, and the
+cognate sources. Next: entries, then the app.
 
 ## Context
 

@@ -36,7 +36,7 @@ use serde_json::Value;
 /// change to keep understanding `haqor.db`.
 pub const SCHEMA_VERSION: u32 = 1;
 
-/// How `verse.words` and `lexicon_entry.body` are stored. Both are only ever
+/// How `verse.words` is stored. It is only ever
 /// fetched whole, never queried, so compressing them costs nothing at read
 /// time — but it does cost the ability to read the database with `sqlite3`,
 /// which is worth keeping in a debug build.
@@ -316,8 +316,7 @@ pub fn open_generation_dbs(data_dir: &Path) -> Result<Connection> {
 pub(crate) fn attach_lexicon_views(db: &Connection) -> Result<()> {
     db.execute_batch(
         "CREATE TEMP VIEW IF NOT EXISTS lexicon_entry AS
-           SELECT bdb_id AS key, root, word, cons, pos, gloss,
-                  content_json AS body, type AS kind
+           SELECT bdb_id AS key, root, word, cons, pos, gloss, type AS kind
            FROM lexdb.bdb;
          CREATE TEMP VIEW IF NOT EXISTS entry_root AS
            SELECT bdb_id AS key, root, ord, label FROM lexdb.entry_root;
@@ -375,9 +374,7 @@ pub fn generate_runtime(
         copy_surfaces(db)?;
         copy_roots(db)?;
         copy_verse_stats(db)?;
-        copy_lexicon(db, &mut encoder)?;
-        let dictionary = copy_dictionary(db, &mut encoder)?;
-        info!("  {dictionary} Klein and Jastrow entries");
+        copy_lexicon(db)?;
         let entries = build_surface_entries(db)?;
         info!("  {entries} (surface, lexicon entry) links from the OSHB lemmas");
         let proclitics = build_word_proclitics(db)?;
@@ -1028,7 +1025,6 @@ CREATE TABLE lexicon_entry(
     cons     TEXT,
     pos      TEXT,
     gloss    TEXT,
-    body     BLOB,
     kind     TEXT
 );
 
@@ -1065,32 +1061,6 @@ CREATE TABLE word_proclitic(
     ref      INTEGER NOT NULL,
     position INTEGER NOT NULL,
     PRIMARY KEY(key, ref, position)
-) WITHOUT ROWID;
-
--- Klein and Jastrow (`source`), keyed by their Sefaria entry id. `body` is the
--- same span JSON as `lexicon_entry.body`, with `etymology`, `derivatives`,
--- `plural` and `alternatives` beside the senses, and a `dref` span naming
--- another entry of the same source where BDB spans carry `xref`.
-CREATE TABLE dictionary_entry(
-    entry_id INTEGER PRIMARY KEY,
-    source   TEXT NOT NULL,
-    key      TEXT NOT NULL,
-    word     TEXT NOT NULL,
-    cons     TEXT NOT NULL,
-    lang     TEXT,
-    pos      TEXT,
-    gloss    TEXT,
-    body     BLOB NOT NULL
-);
-
--- Every consonant skeleton a dictionary entry is spelled with, headword and
--- alternatives. `lexicon_entry.cons` and `syriac_lexeme.lexeme` are skeletons
--- in the same form, so a BDB entry or a Peshitta lexeme finds its Klein and
--- Jastrow articles with one indexed lookup.
-CREATE TABLE dictionary_form(
-    cons     TEXT    NOT NULL,
-    entry_id INTEGER NOT NULL,
-    PRIMARY KEY(cons, entry_id)
 ) WITHOUT ROWID;
 
 CREATE TABLE word_gloss(
@@ -1169,7 +1139,6 @@ CREATE INDEX out.idx_lexicon_entry_norm ON lexicon_entry(norm);
 CREATE INDEX out.idx_lexicon_entry_cons ON lexicon_entry(cons);
 CREATE INDEX out.idx_entry_root_root ON entry_root(root);
 CREATE INDEX out.idx_surface_entry_key ON surface_entry(key);CREATE INDEX out.idx_surface_cons ON surface(cons);
-CREATE UNIQUE INDEX out.idx_dictionary_entry_key ON dictionary_entry(source, key);
 CREATE INDEX out.idx_syriac_lexeme_root ON syriac_lexeme(root_id);
 CREATE INDEX out.idx_syriac_word_lexeme ON syriac_word(lexeme_id);
 CREATE INDEX out.idx_syriac_word_vocalised ON syriac_word(vocalised);
@@ -1187,7 +1156,7 @@ const ZSTD_LEVEL: i32 = 12;
 /// what Hebrew text looks like.
 const ZSTD_DICT_BYTES: usize = 112_640;
 
-/// Writes `verse.words` and `lexicon_entry.body` in whichever form `meta`
+/// Writes `verse.words` in whichever form `meta`
 /// advertises.
 enum Encoder {
     Plain,
@@ -1205,15 +1174,9 @@ impl Encoder {
             return Ok(Encoder::Plain);
         }
         let mut samples: Vec<Vec<u8>> = Vec::new();
-        // Every 4th verse and every 4th entry body: enough to characterise each
-        // kind of blob without making training the slowest part of the build.
-        let mut stmt = db.prepare(
-            "SELECT words FROM bibledb.bible WHERE rowid % 4 = 0
-             UNION ALL
-             SELECT content_json FROM lexdb.bdb WHERE rowid % 4 = 0 AND content_json IS NOT NULL
-             UNION ALL
-             SELECT content_json FROM lexdb.dictionary WHERE rowid % 4 = 0",
-        )?;
+        // Every 4th verse: enough to characterise the text without making
+        // training the slowest part of the build.
+        let mut stmt = db.prepare("SELECT words FROM bibledb.bible WHERE rowid % 4 = 0")?;
         let mut rows = stmt.query([])?;
         while let Some(row) = rows.next()? {
             samples.push(row.get::<_, String>(0)?.into_bytes());
@@ -1397,18 +1360,15 @@ fn copy_verse_stats(db: &Connection) -> Result<()> {
 /// The lexicon and its curated overlay. `english` (Strong's) and
 /// `lexical_index` stay behind: they bridge a token's Strong's lemma to an
 /// entry, which is resolved here rather than at read time.
-fn copy_lexicon(db: &Connection, encoder: &mut Encoder) -> Result<()> {
-    let mut stmt = db.prepare(
-        "SELECT bdb_id, root, word, cons, pos, gloss, content_json, type FROM lexdb.bdb",
-    )?;
+fn copy_lexicon(db: &Connection) -> Result<()> {
+    let mut stmt =
+        db.prepare("SELECT bdb_id, root, word, cons, pos, gloss, type FROM lexdb.bdb")?;
     let mut insert = db.prepare(
-        "INSERT INTO out.lexicon_entry(key, root, word, norm, cons, pos, gloss, body, kind)
-         VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9)",
+        "INSERT INTO out.lexicon_entry(key, root, word, norm, cons, pos, gloss, kind)
+         VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8)",
     )?;
     let mut rows = stmt.query([])?;
     while let Some(row) = rows.next()? {
-        let body: Option<String> = row.get(6)?;
-        let body = body.map(|b| encoder.encode(&b)).transpose()?;
         let word: Option<String> = row.get(2)?;
         // The stem side of `root_surface` is normalised, so the headword is
         // stored in that form too and the join needs no runtime function.
@@ -1424,8 +1384,7 @@ fn copy_lexicon(db: &Connection, encoder: &mut Encoder) -> Result<()> {
             row.get::<_, Option<String>>(3)?,
             row.get::<_, Option<String>>(4)?,
             row.get::<_, Option<String>>(5)?,
-            body,
-            row.get::<_, Option<String>>(7)?,
+            row.get::<_, Option<String>>(6)?,
         ])?;
     }
 
@@ -1438,41 +1397,6 @@ fn copy_lexicon(db: &Connection, encoder: &mut Encoder) -> Result<()> {
            SELECT surface, root, gloss FROM lexdb.lexicon_overrides",
     )?;
     Ok(())
-}
-
-/// Klein and Jastrow, with their bodies encoded like `lexicon_entry.body`.
-fn copy_dictionary(db: &Connection, encoder: &mut Encoder) -> Result<usize> {
-    let mut stmt = db.prepare(
-        "SELECT source, key, word, cons, lang, pos, gloss, content_json
-         FROM lexdb.dictionary ORDER BY source, key",
-    )?;
-    let mut insert = db.prepare(
-        "INSERT INTO out.dictionary_entry(source, key, word, cons, lang, pos, gloss, body)
-         VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8)",
-    )?;
-    let mut rows = stmt.query([])?;
-    let mut copied = 0;
-    while let Some(row) = rows.next()? {
-        let body = encoder.encode(&row.get::<_, String>(7)?)?;
-        insert.execute(params![
-            row.get::<_, String>(0)?,
-            row.get::<_, String>(1)?,
-            row.get::<_, String>(2)?,
-            row.get::<_, String>(3)?,
-            row.get::<_, Option<String>>(4)?,
-            row.get::<_, Option<String>>(5)?,
-            row.get::<_, Option<String>>(6)?,
-            body,
-        ])?;
-        copied += 1;
-    }
-    db.execute_batch(
-        "INSERT INTO out.dictionary_form(cons, entry_id)
-           SELECT f.cons, e.entry_id
-           FROM lexdb.dictionary_form f
-           JOIN out.dictionary_entry e ON e.source = f.source AND e.key = f.key",
-    )?;
-    Ok(copied)
 }
 
 /// Link each surface to the lexicon entries its *tagging* names.
