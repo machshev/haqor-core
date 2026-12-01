@@ -210,6 +210,15 @@ Syriac lexemes need new slots in existing articles.
 [2 Thessalonians verse reviews](../Haqor-Review/peshitta/53) ·
 [2 Thessalonians missing-entry report](../../doc/lexicon/2-thessalonians-missing-entries.tsv)
 
+1 Timothy has 113 verse reviews. Each of its 1,688 English spans selects one
+Aramaic word, and the reviews supply a contextual gloss, root, lemma, article
+ID and word index for all 1,507 source positions. The missing-entry report
+records 21 intended targets at 23 positions. Seventeen need a lexeme in an
+existing article, three need a root article, and Hymenaeus needs a name
+article. His proposed root is a provisional filing key.
+[1 Timothy verse reviews](../Haqor-Review/peshitta/54) ·
+[1 Timothy missing-entry report](../../doc/lexicon/1-timothy-missing-entries.tsv)
+
 Current coverage: Matthew 1-28, Mark 1-16, Luke 1-24, John 1-21, Acts 1-28, Romans 1-16, 1 Corinthians 1-16, 2 Corinthians 1-13, Galatians 1-6, Ephesians 1-6, Philippians 1-4, Colossians 1-4, 1 Thessalonians 1-5, 2 Thessalonians 1-3, 1 Timothy 1-6, 2 Timothy 1-4, Titus 1-3, Philemon, Hebrews 1-13, James 1-5, 1 Peter 1-5, 2 Peter 1-3, 1 John 1-5, 2 John, 3 John, Jude, and Revelation 1-22
 (7,958 of 7,958 Peshitta verses; 0 remain). All Peshitta verses are translated and linked.
 All Peshitta verses use the reviewed, linked source; none requires the
@@ -9075,6 +9084,29 @@ Source checks for 2 Thessalonians 3:
 
 </details>
 
+1 Timothy chapter review notes
+
+- In 1:4 the negative existential and the following pronoun give “to which
+  there is no end.” In 1:16 the noun for patience and the following “his
+  spirit” each have their own English phrase. Both occurrences of the noun
+  for “end” or “aim” (1:4–5) need those senses added to `sk#0`.
+- The adjective describing a calm life in 2:2 has a different dictionary
+  form from the noun for quietness in 2:11–12. The adjective is listed
+  in the missing-entry report.
+- In 3:8 the Peal participle of `9l2#1` describes being inclined to wine.
+  In 2:8 the Pael of the same verb means to pray. The Peal sense needs
+  adding to the article. [Payne Smith](../PayneSmith/lexicon.txt)
+- In 4:7 the adjective translated “foolish” needs its own word in `pkh`.
+  SEDRA groups it with the name of the tree in Luke 19:4.
+- In 5:20 the command “rebuke” selects the verb at `kwn#15`.
+  The idiom in 5:21 forbids showing favor to particular people.
+- In 6:6 `7x7#4` needs its ordinary sense “use.” The plural “of lords”
+  in 6:15 selects `mr2#4`. In 6:20 the two words behind “words spoken
+  aloud” are the construct “daughters of” and the plural “voices.”
+
+<details>
+<summary>Earlier 1 Timothy translation notes, before the single-word alignment review</summary>
+
 Source checks for 1 Timothy 1:
 
 - All 20 verses, including every original single and shared span, were
@@ -9413,6 +9445,8 @@ Source checks for 1 Timothy 6:
   separate. The feminine object refers to knowledge. The straying verb
   and ethical dative form a minimal documented predicate; from, faith,
   grace, the final addressed you and Amen retain their own positions.
+
+</details>
 
 Source checks for 2 Timothy 1:
 
