@@ -3,7 +3,7 @@
   "root": "רסס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "gloss": "drops, moisten, fragments",
   "summary": "Dew settles in drops on the beloved's hair. Oil moistens flour for an offering. A noun of the same spelling describes pieces of a shattered house.",
   "words": [
@@ -78,6 +78,85 @@
         }
       ],
       "summary": "Its connection with the word for a drop is uncertain."
+    },
+    {
+      "lemma": "רַס",
+      "lang": "syc",
+      "sedra_root": 1771,
+      "pos": "verb",
+      "gloss": "sprinkle",
+      "stems": [
+        {
+          "stem": "peal",
+          "gloss": "sprinkle",
+          "senses": [
+            {
+              "id": "syriac-sprinkle",
+              "gloss": "sprinkle",
+              "definition": "To scatter drops of liquid over someone or something. Moses sprinkles blood on the people, the tent and its vessels.",
+              "evidence": [
+                {
+                  "ref": "Heb.9.19",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Heb.9.21",
+                  "role": "example"
+                },
+                {
+                  "ref": "Heb.10.22",
+                  "role": "example"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "ethpeel",
+          "gloss": "be sprinkled",
+          "senses": [
+            {
+              "id": "syriac-be-sprinkled",
+              "gloss": "be sprinkled",
+              "definition": "To receive a scattering of drops. Hebrews describes the application of blood and heifer ashes to those who are defiled.",
+              "evidence": [
+                {
+                  "ref": "Heb.9.13",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "רסָסָא",
+      "lang": "syc",
+      "sedra_root": 1771,
+      "pos": "noun",
+      "gender": "m",
+      "gloss": "sprinkling",
+      "senses": [
+        {
+          "id": "syriac-sprinkling",
+          "gloss": "sprinkling",
+          "definition": "The application of blood in drops. Hebrews recalls the sprinkling at Passover and later speaks of the blood of sprinkling.",
+          "evidence": [
+            {
+              "ref": "Heb.11.28",
+              "role": "defining"
+            },
+            {
+              "ref": "Heb.12.24",
+              "role": "example"
+            }
+          ],
+          "kin": [
+            "syriac-sprinkle"
+          ]
+        }
+      ]
     }
   ],
   "cognates": [],
