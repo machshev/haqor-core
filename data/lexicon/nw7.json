@@ -14,7 +14,7 @@
     "kingdom-of-god"
   ],
   "gloss": "come to rest, settle; be at rest; give rest, set down, leave; rest, resting place; soothing",
-  "summary": "To come down and stay: the ark settling on the mountains of Ararat, locusts on Egypt, the spirit on the seventy elders (Gen 8:4; Exo 10:14; Num 11:25); and so to be at rest from labour, trouble or enemies, as Yahweh rested on the seventh day (Exo 20:11; Est 9:22). The hiphil gives rest, above all the land with every enemy subdued (Deu 12:10; Jos 21:44), or sets a thing down and leaves it there (Gen 2:15; Exo 16:33). מְנוּחָה and מָנוֹחַ are rest and the place of it, from a camp-site and a wife’s home to the land and Zion, which Yahweh calls “my rest for ever” (Num 10:33; Rut 1:9; Deu 12:9; Psa 132:14); נִיחֹחַ is the “soothing” scent of an offering (Gen 8:21; Lev 23:18). Akkadian nâḫu, Ugaritic nḫ and Arabic anāḫa, “make a camel kneel”, share the sense.",
+  "summary": "To come down and stay: the ark settling on the mountains of Ararat, locusts on Egypt, the spirit on the seventy elders (Gen 8:4; Exo 10:14; Num 11:25); and so to be at rest from labour, trouble or enemies, as Yahweh rested on the seventh day (Exo 20:11; Est 9:22). The hiphil gives rest, above all the land with every enemy subdued (Deu 12:10; Jos 21:44), or sets a thing down and leaves it there (Gen 2:15; Exo 16:33). מְנוּחָה and מָנוֹחַ are rest and the place of it, from a camp-site and a wife’s home to the land and Zion, which Yahweh calls “my rest for ever” (Num 10:33; Rut 1:9; Deu 12:9; Psa 132:14); נִיחֹחַ is the “soothing” scent of an offering (Gen 8:21; Lev 23:18), and Ezra’s Aramaic נִיחוֹחִין the soothing offerings themselves (Ezr 6:10). The Peshitta’s נָח gives rest and puts off the old way of life (Mat 11:28; Eph 4:22), and its nouns name rest and the gentleness of one at rest (Mat 11:29; 2Co 10:1); Akkadian nâḫu, Ugaritic nḫ and Arabic anāḫa, “make a camel kneel”, share the sense.",
   "words": [
     {
       "lemma": "נוּחַ",
@@ -53,7 +53,7 @@
                 {
                   "ref": "Num.10.36",
                   "role": "defining",
-                  "note": "“And when it rested (וּבְנֻחֹה)” the ark, which had set out before the camp (Num 10:33–35), halted; Moses then said “Return, Yahweh”."
+                  "note": "“And when it rested (וּבְנֻחֹה), he said, Return, Yahweh”: the ark, which had gone before the camp (Num 10:33–35), halting."
                 },
                 {
                   "ref": "Jos.3.13",
@@ -441,6 +441,10 @@
                   "note": "The ashes of the heifer laid up outside the camp."
                 },
                 {
+                  "ref": "Deu.14.28",
+                  "note": "Lay up the tithe of the third year within your gates."
+                },
+                {
                   "ref": "2Ch.1.14",
                   "note": "Chariots stationed in the chariot cities."
                 },
@@ -515,10 +519,6 @@
                 {
                   "ref": "Num.32.15",
                   "note": "He will again leave them in the wilderness."
-                },
-                {
-                  "ref": "Deu.14.28",
-                  "note": "Lay up the tithe of the third year within your gates."
                 }
               ]
             },
@@ -1235,7 +1235,7 @@
         "akk-nahu",
         "arc-neyach"
       ],
-      "summary": "Quietness, the calm of the one who is at rest. Three uses (Isa 30:30; Job 17:16; 36:16) are of a coming or setting down, which may belong to this root’s hiphil “set down” or to the separate root נחת “go down”; their link to נוח is not clear. The count includes the name Nahath, which shares the spelling.",
+      "summary": "Quietness, the calm of the one who is at rest. Three uses (Isa 30:30; Job 17:16; 36:16) are of a coming or setting down, which may belong to this root’s hiphil “set down” or to the separate root נחת “go down”; their link to נוח is not clear.",
       "senses": [
         {
           "id": "quietness",
@@ -1674,7 +1674,7 @@
       "cognate_ids": [
         "arc-neyach"
       ],
-      "summary": "Rest and ease, and of a person quiet, gentle: the Peshitta has Christ say “I am נְיָחָא and lowly in heart” where the Greek has πραΰς.",
+      "summary": "Rest and ease, and of a person quiet, gentle: in Mat 11:29 the Peshitta has Christ say “I am gentle (נִיח, where the Greek has πραΰς) and lowly in heart, and you shall find rest (נְיָחָא) for your souls”, the one at rest giving rest.",
       "senses": [
         {
           "id": "rest-ease",
@@ -1711,7 +1711,7 @@
             {
               "ref": "Mat.11.29",
               "role": "defining",
-              "note": "“I am gentle (נְיָחָא) and lowly in heart, and you shall find rest for your souls.”"
+              "note": "“I am gentle (נִיח) and lowly in heart, and you shall find rest (נְיָחָא) for your souls.”"
             },
             {
               "ref": "1Ti.2.2",
@@ -1786,15 +1786,20 @@
       "bdb": [
         "xn.ai.ab"
       ],
+      "summary": "Once, in Darius’s decree: the Hebrew נִיחֹחַ “soothing” made the name of the offerings themselves.",
       "senses": [
         {
           "id": "pleasing-offering",
           "gloss": "pleasing offering",
           "definition": "An offering acceptable to God. The king supplies the priests so they can offer it and pray.",
+          "kin": [
+            "soothing"
+          ],
           "evidence": [
             {
               "ref": "Ezr.6.10",
-              "role": "defining"
+              "role": "defining",
+              "note": "“That they may offer soothing offerings (נִיחוֹחִין) to the God of heaven, and pray for the life of the king and his sons.”"
             }
           ]
         }
@@ -1942,7 +1947,7 @@
   "doctrine": [
     {
       "topic": "rest-that-remains",
-      "statement": "Yahweh promised Israel “the rest and the inheritance” across the Jordan, where he would “give you rest from all your enemies round about” (Deu 12:9–10). Joshua’s generation received it: “Yahweh gave them rest round about … not one word failed” (Jos 21:44–45; 23:1), and Solomon blessed Yahweh “who has given rest to his people Israel” (1Ki 8:56). Yet the generation that came out of Egypt did not enter (“I swore in my anger, they shall not enter into my rest”, Psa 95:11), and Micah told the covetous of his day, “this is not the rest” (Mic 2:10). Hebrews reasons from Psalm 95: “if Joshua had given them rest, he would not afterward have spoken of another day; there remains therefore a keeping of sabbath for the people of God”, and “we who have believed do enter into the rest” (Heb 4:3, 8–9, 11). Yahweh calls Zion “my rest for ever; here I will dwell” (Psa 132:13–14), and of the root of Jesse, to whom the nations will seek, “his resting place shall be glory” (Isa 11:10). From the verses: the rest is the land held as inheritance with every enemy subdued and Yahweh dwelling in Zion; Joshua and Solomon gave a foretaste of it; it remains to be entered when the son of David reigns, and believers enter it now by faith in the promise.",
+      "statement": "Yahweh promised Israel “the rest and the inheritance” across the Jordan, where he would “give you rest from all your enemies round about” (Deu 12:9–10). Joshua’s generation received it: “Yahweh gave them rest round about … not one word failed” (Jos 21:44–45; 23:1), and Solomon blessed Yahweh “who has given rest to his people Israel” (1Ki 8:56). Yet the generation that came out of Egypt did not enter (“I swore in my anger, they shall not enter into my rest”, Psa 95:11), and Micah told the covetous of his day, “this is not the rest” (Mic 2:10). Hebrews reasons from Psalm 95: “if Joshua had given them rest, he would not afterward have spoken of another day; there remains therefore a keeping of sabbath for the people of God”, and “we who have believed do enter into the rest” (Heb 4:3, 8–9, 11). Yahweh calls Zion “my rest for ever; here I will dwell” (Psa 132:13–14), and of the root of Jesse, to whom the nations will seek, “his resting place shall be glory” (Isa 11:10). From the verses: the rest is the land held as inheritance with every enemy subdued and Yahweh dwelling in Zion; Joshua and Solomon gave a foretaste of it; it remains to be entered when the root of Jesse reigns, and believers enter it now by faith in the promise.",
       "evidence": [
         {
           "ref": "Deu.12.9",
@@ -2006,7 +2011,7 @@
     },
     {
       "topic": "spirit-rests-upon",
-      "statement": "When Yahweh took of the spirit that was on Moses and put it on the seventy elders, “when the spirit rested on them, they prophesied” (Num 11:25–26); the sons of the prophets saw that “the spirit of Elijah rests on Elisha” when he divided the Jordan as Elijah had (2Ki 2:14–15). Of the shoot from the stump of Jesse it is promised that “the spirit of Yahweh shall rest on him, the spirit of wisdom and understanding, of counsel and might, of knowledge and of the fear of Yahweh” (Isa 11:1–2); John saw the spirit descend and remain on Jesus (Joh 1:32–33), to whom God gives the spirit not by measure (Joh 3:34). Peter tells believers who suffer for Christ’s name that “the spirit of glory and of God rests on you” (1Pe 4:14), in the Septuagint’s word for Isa 11:2. From the verses: the spirit is Yahweh’s power coming upon men and remaining on them to fit them for his work; it rested on the prophets in part, on the son of Jesse in full, and on his suffering brethren as the mark of his glory.",
+      "statement": "When Yahweh took of the spirit that was on Moses and put it on the seventy elders, “when the spirit rested on them, they prophesied” (Num 11:25–26); the sons of the prophets saw that “the spirit of Elijah rests on Elisha” when he divided the Jordan as Elijah had (2Ki 2:14–15). Of the shoot from the stump of Jesse it is promised that “the spirit of Yahweh shall rest on him, the spirit of wisdom and understanding, of counsel and might, of knowledge and of the fear of Yahweh” (Isa 11:1–2); John saw the spirit descend and remain on Jesus (Joh 1:32–33), to whom God gives the spirit not by measure (Joh 3:34). Peter tells believers who suffer for Christ’s name that “the spirit of glory and of God rests on you” (1Pe 4:14), in the Septuagint’s word for Isa 11:2. From the verses: the spirit is Yahweh’s power coming upon men and remaining on them to fit them for his work; it rested on the prophets in part, on the shoot of Jesse in full, and on his suffering brethren as the mark of his glory.",
       "evidence": [
         {
           "ref": "Num.11.25",
@@ -2034,7 +2039,7 @@
     },
     {
       "topic": "mortality",
-      "statement": "Job, wishing he had died at birth, says “I would have slept; then I would have had rest”, for in the grave “the wicked cease from troubling, and there the weary are at rest”, the small and great alike (Job 3:13, 17–19). The righteous man “enters into peace; they rest on their beds” (Isa 57:1–2); the one who strays from understanding “shall rest in the assembly of the dead” (Pro 21:16). Daniel, after hearing that “many of those who sleep in the dust of the earth shall awake” (Dan 12:2), is told “you shall rest, and stand in your lot at the end of the days” (Dan 12:13). The Peshitta and the Greek of Revelation use the same word of the faithful dead, who “rest from their labours” (Rev 14:13). From the verses: death is a rest from labour and trouble, a sleep in the dust shared by righteous and wicked, not a conscious life elsewhere; the righteous rest there until they stand up at the end of the days.",
+      "statement": "Job, wishing he had died at birth, says “I would have slept; then I would have had rest”, for in the grave “the wicked cease from troubling, and there the weary are at rest”, the small and great alike (Job 3:13, 17–19). The righteous man “enters into peace; they rest on their beds” (Isa 57:1–2); the one who strays from understanding “shall rest in the assembly of the dead” (Pro 21:16). Daniel, after hearing that “many of those who sleep in the dust of the earth shall awake” (Dan 12:2), is told “you shall rest, and stand in your lot at the end of the days” (Dan 12:13). The Peshitta uses the same root of the faithful dead, who “rest (נֵתּתּנִיחֻונ) from their labours” (Rev 14:13), where the Greek has ἀναπαύω, the Septuagint’s word for נוּחַ. From the verses: death is a rest from labour and trouble, a sleep in the dust shared by righteous and wicked, not a conscious life elsewhere; the righteous rest there until they stand up at the end of the days.",
       "evidence": [
         {
           "ref": "Job.3.13"
@@ -2099,5 +2104,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13. Root key נוח as the corpus keys it. Left out as proper names, for names/ entries: Noah נֹחַ (n.by.af; Gen 5:29 plays on נחם “comfort”, and Gen 8:4, 8:21 on this root), Manoah מָנוֹחַ (n.by.al), Nohah נוֹחָה (n.by.ad), Manahath מָנַחַת the Edomite (n.by.aq); and places, which cannot be name entries: Janoah יָנוֹחַ / יָנוֹחָה (n.by.ai, n.by.aj), Manahath (n.by.ao), the Manahathites / Menuhoth (n.by.ap, n.by.an, h.ex.ad). Cross-reference keys with no tokens left unclaimed: n.by.ab, n.cn.af, n.df.ag, e.bz.ae, j.bv.ab, m.cm.an, m.cn.ac, m.cn.ae. מִנְחָה “gift, offering” is left out: Arabic manaḥa “give” puts it under its own root מנח. Token notes: the brief files Exo 16:7–8 וְנַחְנוּ (“and we”, from אֲנַחְנוּ) here by spelling; they are not this root. Est 9:16–18 וְנוֹחַ (infinitive absolute) is counted under both the verb and מְנוּחָה. מָנוֹחַ (n.by.ak) and נַחַת (n.by.ae) share their surfaces with the names Manoah and Nahath, so lexicon-support overcounts their uses. Psa 116:7 לִמְנוּחָיְכִי is entered under מְנוּחָה as the corpus files it (it may be the plural of מָנוֹחַ). Open questions: (1) Jdg 20:43 מְנוּחָה “with ease” or a place Menuhah. (2) Isa 30:30, Job 17:16 and 36:16 נַחַת may belong to נחת “go down” rather than this root. (3) Peshitta book numbers in SEDRA were mapped by content (Mat=40 … Rev=66); the peal ניח of Mat 10:15 etc. (“more bearable”) should be checked against Payne Smith. (4) The doctrine “sabbath” draws the young-earth point from Exo 20:11; “acceptable-offering” reads נִיחֹחַ as acceptance of the offerer’s life — check the framing. Leads not followed: Krahmalkov for Punic nḥ (page not checked), Dillmann/Leslau for Ge’ez nōḫa, CAD N/1 for nâḫu. SEDRA lexemes of the Peshitta words: נָח 1925, נְיָחְתָּא 1930, נְיָחָא 1927 and 1928, נִיחוּתָא 1929, נַוְחָא 1926. The corpus counts the one token of 2Ch 6:41 under מְנוּחָה."
+  "note": "Drafted 2026-11-13. Root key נוח as the corpus keys it. Left out as proper names, for names/ entries: Noah נֹחַ (n.by.af; Gen 5:29 plays on נחם “comfort”, and Gen 8:4, 8:21 on this root), Manoah מָנוֹחַ (n.by.al), Nohah נוֹחָה (n.by.ad), Manahath מָנַחַת the Edomite (n.by.aq); and places, which cannot be name entries: Janoah יָנוֹחַ / יָנוֹחָה (n.by.ai, n.by.aj), Manahath (n.by.ao), the Manahathites / Menuhoth (n.by.ap, n.by.an, h.ex.ad). Cross-reference keys with no tokens left unclaimed: n.by.ab, n.cn.af, n.df.ag, e.bz.ae, j.bv.ab, m.cm.an, m.cn.ac, m.cn.ae. מִנְחָה “gift, offering” is left out: Arabic manaḥa “give” puts it under its own root מנח. Token notes: the brief files Exo 16:7–8 וְנַחְנוּ (“and we”, from אֲנַחְנוּ) here by spelling; they are not this root. Est 9:16–18 וְנוֹחַ (infinitive absolute) is counted under both the verb and מְנוּחָה. מָנוֹחַ (n.by.ak) and נַחַת (n.by.ae) share their surfaces with the names Manoah and Nahath, so lexicon-support overcounts their uses. Psa 116:7 לִמְנוּחָיְכִי is entered under מְנוּחָה as the corpus files it (it may be the plural of מָנוֹחַ). Open questions: (1) Jdg 20:43 מְנוּחָה “with ease” or a place Menuhah. (2) Isa 30:30, Job 17:16 and 36:16 נַחַת may belong to נחת “go down” rather than this root. (3) Peshitta book numbers in SEDRA were mapped by content (Mat=40 … Rev=66); the peal ניח of Mat 10:15 etc. (“more bearable”) should be checked against Payne Smith: the text there is נֵהוֵא נִיח, which reads as the adjective נִיח “at ease” with “be” rather than a peal form (likewise Mat 11:24; Luk 10:12). (4) The doctrine “sabbath” draws the young-earth point from Exo 20:11; “acceptable-offering” reads נִיחֹחַ as acceptance of the offerer’s life — check the framing. Leads not followed: Krahmalkov for Punic nḥ (page not checked), Dillmann/Leslau for Ge’ez nōḫa, CAD N/1 for nâḫu. SEDRA lexemes of the Peshitta words: נָח 1925, נְיָחְתָּא 1930, נְיָחָא 1927 and 1928, נִיחוּתָא 1929, נַוְחָא 1926. The corpus counts the one token of 2Ch 6:41 under מְנוּחָה."
 }
