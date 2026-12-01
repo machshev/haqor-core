@@ -10034,13 +10034,12 @@ Source checks for Philemon 1:
   Of you, the second I, Paul, who am, old, as you know, but, now, also
   and the imprisonment phrase retain their own words.
 - Verses 10–11 retain the renewed request, of you, concerning, my son,
-  whom I begot, in my bonds and Onesimus. In whom minimally joins the
-  relative prefix at 1 to its resumed in him at 5; formerly remains at
-  the temporal stem of 1. There, was, no, usefulness and for you remain
-  separate. The contrast retains but, now, very, useful, and the paired
+  whom I begot, in my bonds and Onesimus. In “in whom there was once no benefit for you,”
+  “in” belongs to the resumed preposition at 5. “Whom” and “once”
+  belong to the relative prefix and temporal stem at 1. The contrast retains but, now, very, useful, and the paired
   also expressions for you and for me.
 - Verse 12 separates to you from the next clause's explicit you, then
-  but, thus, receive him, as, my own and offspring. Verse 13 keeps the
+  but, this way, receive him, as, my own and child. Verse 13 keeps the
   past auxiliary, desiring, that I might keep him with me, so that he
   might be serving, me, instead of you, bonds and gospel. No unwritten
   these is added to bonds. Verse 14 retains without your counsel, the
@@ -10049,11 +10048,13 @@ Source checks for Philemon 1:
 - Verse 15 separates but, perhaps, also, because of, this, departure,
   for an hour, the purpose prefix, keeping him and forever. Verse 16
   keeps henceforth and not separate, then both servant nouns, more,
-  than, beloved, brother and each independent possessive. Had kma is
-  the minimal how much more idiom, documented by [CAL, had](https://cal.huc.edu/oneentry.php?cits=all&lemma=xd+b).
+  than, beloved, brother and each independent possessive. In the comparative idiom ḥad kmā,
+  kmā supplies “how much” and ḥad carries the intensifying “more so.”
+  The possessive that follows supplies “yours.” See [CAL, had](https://cal.huc.edu/oneentry.php?cits=all&lemma=xd+b).
   Flesh and our Lord retain their own prepositions and the Lord's our
-  suffix. Verse 17 renders ithayk li as you are a partner to me; the
-  subject is you. Receive him, as and me remain separate.
+  suffix. Verse 17 renders ithayk li as “you are my partner.”
+  The dative supplies “my.” The comparison in “receive him as you would
+  me” belongs to the word for “as.”
 - Verse 18 retains in anything and the suffixed he has wronged you,
   or is a debtor, then reckon this against me. The demonstrative is at 5
   and against me at 6; the first-person suffix is not you. Verse 19 keeps
@@ -10067,11 +10068,10 @@ Source checks for Philemon 1:
   I will be obeyed. Writing, to you, knowing, its I, that, more, than,
   what I say and the final you will do remain separately owned. The
   participles' prospective sense follows context; see Muraoka, section 83.
-- Verse 22 renders the single word bahda as at once; [CAL](https://cal.huc.edu/oneentry.php?cits=all&lemma=bxd%29+X)
-  records that adverbial sense. But and also remain separate. Lodging
-  and house are two members of one noun phrase, rather than two separate
-  objects. Prepare, for me, for, I hope, that through your prayers, the
-  passive I will be given and to you retain their own words and suffixes.
+- Verse 22 renders baḥdā as “at the same time.” In “a place for me to
+  lodge,” the house noun owns “a place,” the dative owns “for me” and the
+  lodging noun owns “to lodge.” The plural suffixes on “your prayers”
+  and “to you” include the other recipients.
 - Verses 23–25 keep Epaphras, captive, who is with me, in Jesus and
   Messiah separate. Asks after your welfare preserves the greeting verb
   and its welfare noun separately. The four names with their conjunctions
