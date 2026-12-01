@@ -3,7 +3,7 @@
   "root": "חרב",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-11-15",
+  "updated": "2026-12-01",
   "tags": [
     "weapons",
     "war",
@@ -18,17 +18,36 @@
     "restoration"
   ],
   "gloss": "sword; be dry; be waste, a ruin",
-  "summary": "One spelling covers two families of words. חֶרֶב is the sword, the weapon girded on the thigh and drawn from its sheath (Jdg 3:16; 1Sa 17:51), and so war and violent death, the first of Yahweh’s judgments beside famine and plague (Lev 26:25; Jer 14:12; Ezk 14:21), which the nations will beat into ploughshares when he judges between them (Isa 2:4). חָרֵב is to be dry, of waters that have gone (Gen 8:13; Psa 106:9), and to lie waste, of a city or land without inhabitant (Jer 26:9); with it go חָרָבָה “dry ground”, חֹרֶב “dryness, heat, drought” and חָרְבָּה “a waste, a ruin”, the word for Jerusalem’s seventy years (Jer 25:11; Dan 9:2) and for the ruins that are to be built again (Isa 61:4; Ezk 36:33). The cognates show two older roots behind ח: ḥ in Arabic ḥarb “war” and ḥarba “javelin” and Ugaritic ḥrb “sword, knife”; ḫ in Arabic ḫariba “be in ruins”, Akkadian ḫarābu “be deserted” and Ugaritic ḫrb “dry up”. Scripture plays the two on one another: “a sword (חֶרֶב) upon the Chaldeans … a drought (חֹרֶב) upon her waters” (Jer 50:35–38).",
+  "summary": "One spelling covers two families of words. חֶרֶב is the sword, the weapon girded on the thigh and drawn from its sheath (Jdg 3:16; 1Sa 17:51), and so war and violent death, the first of Yahweh’s judgments beside famine and plague (Lev 26:25; Jer 14:12; Ezk 14:21), which the nations will beat into ploughshares when he judges between them (Isa 2:4). חָרֵב is to be dry, of waters that have gone (Gen 8:13; Psa 106:9), and to lie waste, of a city or land without inhabitant (Jer 26:9); with it go חָרָבָה “dry ground”, חֹרֶב “dryness, heat, drought” and חָרְבָּה “a waste, a ruin”, the word for Jerusalem’s seventy years (Jer 25:11; Dan 9:2) and for the ruins that are to be built again (Isa 61:4; Ezk 36:33). Ezra’s Aramaic has the verb once, of Jerusalem laid waste (Ezr 4:15), and the Peshitta has both families: ḥarbā the sword (and a ploughshare), and ḥurbā the wilderness and the desolation of Jerusalem (Mat 3:1; Luk 21:20). The cognates show two older roots behind ח: ḥ in Arabic ḥarb “war” and Ugaritic ḥrb “sword, knife”; ḫ in Arabic ḫariba “be in ruins”, Akkadian ḫarābu “be deserted” and Ugaritic ḫrb “dry up”. Scripture plays the two on one another: “a sword (חֶרֶב) upon the Chaldeans … a drought (חֹרֶב) upon her waters” (Jer 50:35–38).",
+  "origins": [
+    {
+      "id": "sword",
+      "gloss": "sword, war",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "Arabic ḥarba “javelin” and ḥarb “war”, Ugaritic ḥrb “sword, knife”, Ge’ez ḥarb “war”: the sword, war and slaughter, and the verb “slay”."
+    },
+    {
+      "id": "dry",
+      "gloss": "dry up; lie waste",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "Ugaritic ḫrb “dry up”, Arabic ḫariba “be in ruins”, Akkadian ḫarābu “be deserted”: dryness, heat and drought, dry ground, and waste and ruins."
+    }
+  ],
   "words": [
     {
       "lemma": "חֶרֶב",
+      "origin": "sword",
       "bdb": [
         "h.fk.ab"
       ],
       "pos": "noun",
       "gender": "f",
       "gloss": "sword; a cutting blade; the sword as war and judgment",
-      "summary": "The common weapon of the Old Testament, over four hundred times: a blade with one “mouth” or two, worn in a sheath at the thigh, that “devours” flesh. The same word names other cutting blades (flint knives, a razor, a mason’s tool), and most often stands for war and slaughter themselves, above all as the judgment Yahweh sends. Its cognates show ḥ (Arabic ḥarba, ḥarb; Ugaritic ḥrb); the ḫ cognates of “be dry, be waste” count against it in the support table, being another older root in the same spelling.",
+      "summary": "The common weapon of the Old Testament, over four hundred times: a blade with one “mouth” or two, worn in a sheath at the thigh, that “devours” flesh. The same word names other cutting blades (flint knives, a razor, a mason’s tool), and most often stands for war and slaughter themselves, above all as the judgment Yahweh sends. Its cognates show ḥ (Arabic ḥarba, ḥarb; Ugaritic ḥrb), not the ḫ of “be dry, be waste”: another older root in the same spelling.",
       "cognate_ids": [
         "ar-harba",
         "uga-hrb",
@@ -584,12 +603,13 @@
     },
     {
       "lemma": "חָרֵב",
+      "origin": "dry",
       "bdb": [
         "h.fi.aa"
       ],
       "pos": "verb",
       "gloss": "be dry, dry up; be waste, lie in ruins; (hiphil) dry up, lay waste",
-      "summary": "Of waters: to be gone, leaving the ground bare (Gen 8:13). Of cities, lands and houses: to lie waste, without inhabitant (Jer 26:9). The two run together where rivers and springs are dried to make a land waste (Isa 42:15; Jer 51:36), and both show ḫ in the cognates (Ugaritic ḫrb “dry up”, Arabic ḫariba and Akkadian ḫarābu “be in ruins, deserted”), so they are one word; the ḥ cognates of the sword count against it in the support table, being another older root in the same spelling. The key’s 43 tokens include the four that belong to חָרַב “slay” (2Ki 3:23 twice; Jer 50:21, 27) and three of the adjective (Pro 17:1; Neh 2:3, 17).",
+      "summary": "Of waters: to be gone, leaving the ground bare (Gen 8:13). Of cities, lands and houses: to lie waste, without inhabitant (Jer 26:9). The two run together where rivers and springs are dried to make a land waste (Isa 42:15; Jer 51:36), and both show ḫ in the cognates (Ugaritic ḫrb “dry up”, Arabic ḫariba and Akkadian ḫarābu “be in ruins, deserted”), so they are one word, of another older root than the sword’s ḥ.",
       "stems": [
         {
           "stem": "qal",
@@ -968,13 +988,14 @@
     },
     {
       "lemma": "חָרְבָּה",
+      "origin": "dry",
       "bdb": [
         "h.fj.ae"
       ],
       "pos": "noun",
       "gender": "f",
       "gloss": "a waste, a ruin; (plural) ruins, waste places",
-      "summary": "What a city, house or land is when it has been laid waste: a place without inhabitant, its buildings down. It is the standing word for what Jerusalem, Judah’s cities and the house of Yahweh became under Babylon, and its plural for the ruins that are to be built and inhabited again. Its cognates show ḫ (Arabic ḫarāb, ḫirba “a ruin”; Akkadian ḫarbu, ḫuribtu “waste land, desert”); the sword’s ḥ cognates count against it in the support table.",
+      "summary": "What a city, house or land is when it has been laid waste: a place without inhabitant, its buildings down. It is the standing word for what Jerusalem, Judah’s cities and the house of Yahweh became under Babylon, and its plural for the ruins that are to be built and inhabited again. Its cognates show ḫ (Arabic ḫarāb, ḫirba “a ruin”; Akkadian ḫarbu, ḫuribtu “waste land, desert”), not the sword’s ḥ.",
       "cognate_ids": [
         "ar-kharab",
         "akk-harbu",
@@ -1234,13 +1255,14 @@
     },
     {
       "lemma": "חֹרֶב",
+      "origin": "dry",
       "bdb": [
         "h.fi.ac"
       ],
       "pos": "noun",
       "gender": "m",
       "gloss": "dryness; heat; drought; waste",
-      "summary": "The state of being חָרֵב: the dryness of ground without dew, the heat of the day that parches, drought on a land and its waters, and the waste of ruined cities. Its cognates show ḫ; the sword’s ḥ cognates count against it in the support table. For the sense “heat” only the Aramaic noun חוּרְבָּא “heat, dryness” was found, which does not show the older sound, so that sense rests chiefly on its verses.",
+      "summary": "The state of being חָרֵב: the dryness of ground without dew, the heat of the day that parches, drought on a land and its waters, and the waste of ruined cities. Its cognates show ḫ, not the sword’s ḥ. For the sense “heat” only the Aramaic noun חוּרְבָּא “heat, dryness” was found, which does not show the older sound, so that sense rests chiefly on its verses.",
       "senses": [
         {
           "id": "chorev-dryness",
@@ -1393,12 +1415,13 @@
     },
     {
       "lemma": "חָרֵב",
+      "origin": "dry",
       "bdb": [
         "h.fi.ab"
       ],
       "pos": "adjective",
       "gloss": "dry; waste, in ruins",
-      "summary": "The adjective of the verb, in both its senses: dry, of food with no oil or relish, and waste, of a place, city or house without man or beast. Its cognates show ḫ; the sword’s ḥ cognates count against it in the support table.",
+      "summary": "The adjective of the verb, in both its senses: dry, of food with no oil or relish, and waste, of a place, city or house without man or beast. Its cognates show ḫ, not the sword’s ḥ.",
       "senses": [
         {
           "id": "charev-adj-dry",
@@ -1504,13 +1527,14 @@
     },
     {
       "lemma": "חָרָבָה",
+      "origin": "dry",
       "bdb": [
         "h.fi.ad"
       ],
       "pos": "noun",
       "gender": "f",
       "gloss": "dry ground, dry land",
-      "summary": "Ground with no water on it, set against sea and river: the land on which every breathing thing died in the flood, and the bed of the Sea of Reeds and of the Jordan when their waters were parted. Its only cognates are those of “dry up” (ḫ); the sword’s ḥ cognates count against it in the support table.",
+      "summary": "Ground with no water on it, set against sea and river: the land on which every breathing thing died in the flood, and the bed of the Sea of Reeds and of the Jordan when their waters were parted. Its only cognates are those of “dry up” (ḫ), not the sword’s ḥ.",
       "cognate_ids": [
         "uga-khrb"
       ],
@@ -1609,12 +1633,13 @@
     },
     {
       "lemma": "חָרַב",
+      "origin": "sword",
       "bdb": [
         "h.fk.aa"
       ],
       "pos": "verb",
       "gloss": "put to the sword, slay; (niphal) fight one another",
-      "summary": "The verb of חֶרֶב, in four places only: the command to slay Babylon’s people and her bulls, and Moab’s guess that the three kings had turned their swords on each other. The key’s count of 43 is by spelling and belongs almost wholly to חָרֵב “be dry, be waste”; these four tokens are what scripture gives, so the sense rests on little. Arabic ḥāraba “wage war with” and taḥārabū “they warred with one another” (ḥ) share it; the ḫ cognates of “be waste” count against it in the support table, and the two passages could also be read as that verb (“lay waste”, “the kings are destroyed”).",
+      "summary": "The verb of חֶרֶב, in four places only: the command to slay Babylon’s people and her bulls, and Moab’s guess that the three kings had turned their swords on each other. Four uses are little to fix it by. Arabic ḥāraba “wage war with” and taḥārabū “they warred with one another” (ḥ) share its sense, but the two passages could also be read as חָרֵב “be waste” (“lay waste”, “the kings are destroyed”).",
       "cognate_ids": [
         "ar-haraba",
         "ar-harb",
@@ -1671,13 +1696,14 @@
     },
     {
       "lemma": "חֵרָבוֹן",
+      "origin": "dry",
       "bdb": [
         "h.fi.ae"
       ],
       "pos": "noun",
       "gender": "m",
       "gloss": "dry heat, drought (of summer)",
-      "summary": "Once only, in the plural: the dry heats of summer under which a man’s moisture is turned. One use is little to fix it by; the sense is that of חֹרֶב “dryness, heat”. The sword’s ḥ cognates count against it in the support table.",
+      "summary": "Once only, in the plural: the dry heats of summer under which a man’s moisture is turned. One use is little to fix it by; the sense is that of חֹרֶב “dryness, heat”.",
       "cognate_ids": [
         "uga-khrb",
         "arc-hurba"
@@ -1703,13 +1729,14 @@
     },
     {
       "lemma": "חֲרַב",
+      "origin": "dry",
       "lang": "arc",
       "bdb": [
         "xh.an.aa"
       ],
       "pos": "verb",
       "gloss": "(hophal) be laid waste",
-      "summary": "Ezra’s Aramaic, once, in the letter against the Jews: the reason Jerusalem lay in ruins. One use; the sense is that of the Hebrew hophal and of the Peshitta’s verb. The sword’s ḥ cognates count against it in the support table.",
+      "summary": "Ezra’s Aramaic, once, in the letter against the Jews: the reason Jerusalem lay in ruins. One use; the sense is that of the Hebrew hophal and of the Peshitta’s verb.",
       "cognate_ids": [
         "ar-khariba",
         "akk-harabu",
@@ -1742,6 +1769,7 @@
     },
     {
       "lemma": "חַרְבָּא",
+      "origin": "sword",
       "lang": "syc",
       "pos": "noun",
       "gender": "f",
@@ -1849,6 +1877,7 @@
     },
     {
       "lemma": "חוּרְבָּא",
+      "origin": "dry",
       "lang": "syc",
       "pos": "noun",
       "gender": "m",
@@ -1919,6 +1948,7 @@
     },
     {
       "lemma": "חֲרֵב",
+      "origin": "dry",
       "lang": "syc",
       "pos": "verb",
       "gloss": "be laid waste; lay waste",
@@ -1976,6 +2006,7 @@
     },
     {
       "lemma": "חַרְבָּא",
+      "origin": "dry",
       "lang": "syc",
       "pos": "adjective",
       "gloss": "waste, desolate",
@@ -2019,6 +2050,7 @@
   "cognates": [
     {
       "id": "ar-harba",
+      "origin": "sword",
       "lang": "ar",
       "form": "حَرْبَةٌ",
       "translit": "ḥarba",
@@ -2043,6 +2075,7 @@
     },
     {
       "id": "ar-harb",
+      "origin": "sword",
       "lang": "ar",
       "form": "حَرْبٌ",
       "translit": "ḥarb",
@@ -2062,6 +2095,7 @@
     },
     {
       "id": "ar-haraba",
+      "origin": "sword",
       "lang": "ar",
       "form": "حَارَبَ، تَحَارَبُوا",
       "translit": "ḥāraba, taḥārabū",
@@ -2091,6 +2125,7 @@
     },
     {
       "id": "uga-hrb",
+      "origin": "sword",
       "lang": "uga",
       "form": "𐎈𐎗𐎁",
       "translit": "ḥrb",
@@ -2113,6 +2148,7 @@
     },
     {
       "id": "gez-harb",
+      "origin": "sword",
       "lang": "gez",
       "form": "ḥarb",
       "translit": "ḥarb",
@@ -2131,6 +2167,7 @@
     },
     {
       "id": "arc-harba",
+      "origin": "sword",
       "lang": "arc",
       "form": "חַרְבָּא",
       "translit": "ḥarbā",
@@ -2162,6 +2199,7 @@
     },
     {
       "id": "ar-khariba",
+      "origin": "dry",
       "lang": "ar",
       "form": "خَرِبَ، أَخْرَبَ",
       "translit": "ḫariba, ʾaḫraba",
@@ -2186,6 +2224,7 @@
     },
     {
       "id": "ar-kharab",
+      "origin": "dry",
       "lang": "ar",
       "form": "خَرَابٌ، خِرْبَةٌ، خَرِبٌ",
       "translit": "ḫarāb, ḫirba, ḫarib",
@@ -2210,6 +2249,7 @@
     },
     {
       "id": "akk-harabu",
+      "origin": "dry",
       "lang": "akk",
       "form": "ḫarābu",
       "translit": "ḫarābu",
@@ -2229,6 +2269,7 @@
     },
     {
       "id": "akk-harbu",
+      "origin": "dry",
       "lang": "akk",
       "form": "ḫarbu, ḫuribtu",
       "translit": "ḫarbu, ḫuribtu",
@@ -2252,6 +2293,7 @@
     },
     {
       "id": "uga-khrb",
+      "origin": "dry",
       "lang": "uga",
       "form": "𐎃𐎗𐎁",
       "translit": "ḫrb",
@@ -2274,6 +2316,7 @@
     },
     {
       "id": "arc-harev",
+      "origin": "dry",
       "lang": "arc",
       "form": "חֲרֵב, חֲרוֹב",
       "translit": "ḥărēb, ḥărōb",
@@ -2290,6 +2333,7 @@
     },
     {
       "id": "arc-hurba",
+      "origin": "dry",
       "lang": "arc",
       "form": "חוּרְבָּא",
       "translit": "ḥurbā",
@@ -2335,7 +2379,7 @@
     },
     {
       "topic": "judgment",
-      "statement": "The sword is Yahweh’s to send. He names it first of “my four evil judgments, sword and famine and evil beast and plague” (Ezk 14:21), brings it “avenging the vengeance of the covenant” (Lev 26:25), calls for it “upon all the inhabitants of the earth” (Jer 25:29), and it is called “the sword of Yahweh” (Jer 47:6; Isa 34:6). The men who wield it are his instrument: “I will put my sword in the hand of the king of Babylon” (Ezk 30:24–25); the wicked are “your sword” (Psa 17:13). So Israel’s safety was never in its own sword, “for not by their sword did they possess the land” (Psa 44:4), and “Yahweh does not save by sword and by spear, for the battle is Yahweh’s” (1Sa 17:47). The Revelation takes up Ezekiel’s four: authority “to kill with sword and with famine and with death and by the beasts of the earth” is given (Rev 6:8). From the verses: war among the nations is not outside God’s rule; he sends the sword in judgment and sheathes it (1Ch 21:27).",
+      "statement": "The sword is Yahweh’s to send. He names it first of “my four evil judgments, sword and famine and evil beast and plague” (Ezk 14:21), brings it “avenging the vengeance of the covenant” (Lev 26:25), calls for it “upon all the inhabitants of the earth” (Jer 25:29), and it is called “the sword of Yahweh” (Jer 47:6; Isa 34:6). The men who wield it are his instrument: “I will put my sword in the hand of the king of Babylon” (Ezk 30:24–25); the psalmist may call the wicked “your sword” (Psa 17:13). So Israel’s safety was never in its own sword, “for not by their sword did they possess the land” (Psa 44:4), and “Yahweh does not save by sword and by spear, for the battle is Yahweh’s” (1Sa 17:47). The Revelation takes up Ezekiel’s four: authority “to kill with sword and with famine and with death and by the beasts of the earth” is given (Rev 6:8). From the verses: war among the nations is not outside God’s rule; he sends the sword in judgment and sheathes it (1Ch 21:27).",
       "evidence": [
         {
           "ref": "Ezk.14.21"
@@ -2477,5 +2521,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-15. Root חרב is the brief’s key; no other entry has it. One spelling, two older roots: ḥrb (sword, war) and ḫrb (dry, waste), each sense tied to its cognates by cognate_ids, so every word shows a negative balance in lexicon-support from the other family, said in each summary. Keys: BDB files the verb’s 43 tokens identically under h.fi.aa (be dry), h.fj.aa (be waste) and h.fk.aa (attack), the adjective’s 10 under h.fi.ab and h.fj.ab, and the noun חֹרֶב’s 16 under h.fi.ac and h.fj.ac; one key is named for each word (h.fi.aa, h.fi.ab, h.fi.ac), and h.fk.aa for חָרַב “slay”, whose own tokens are only 2Ki 3:23 (twice) and Jer 50:21, 27. h.fj.aa, h.fj.ab and h.fj.ac are left unnamed as duplicates. Left out: חֹרֵב Horeb (h.fj.ad), a place; the text nowhere explains the name, though the setting fits (“behind the wilderness”, Exo 3:1; the rock in Horeb where there was no water, Exo 17:1–6). חַרְבוֹנָא / חַרְבוֹנָה Harbona (h.fk.ac, h.fk.ad; 7arebwonaa2@Est.1.10, 7arebwonaa2@Est.7.9), a eunuch of Ahasuerus: a Persian court name filed here by its letters, with nothing in the text or in a cognate found to tie it to this root, so no name entry was written. Open questions: (1) Is חָרַב “slay” a separate verb? Jer 50:21, 27 and 2Ki 3:23 can be read as חָרֵב “lay waste / be destroyed”; it is kept apart on the strength of Arabic ḥāraba, taḥārabū and the sword passage that follows in Jer 50:35–37. (2) Deu 28:22 וּבַחֶרֶב stands among fever, blight and mildew, where חֹרֶב “drought” would fit; it is pointed “sword” and is not cited either way. (3) Job 40:19 (“his maker brings near his sword”) and 2Ch 34:6 (ketiv/qere) are not cited. (4) Whether “heat” (Gen 31:40) is the same ḫrb “dry” is shown only by Aramaic חוּרְבָּא, which does not distinguish the sounds. (5) Jer 2:12 (to the heavens) is entered under “be waste”; it could be “be dried up”. Leads not followed: Ge’ez ḥarb is from the Anderson and Moser list only (Dillmann, Leslau not checked; its Ethiopic spelling not verified, so the form is given in transliteration); Sabaean ḥrb “war, fight” (Biella, SabaWeb) and Imperial Aramaic ḥrb “sword” not looked up; Egyptian ḥrp “dagger, short sword” (Wiktionary ḥjrꜣpw) was not found in the TLA list; Greek ἅρπη “sickle” has been compared and is not a demonstrated loan; Akkadian ḫarbu “plough” is recorded as possible only, since Akkadian ḫ does not regularly answer to ḥ; CAD and DULAT pages not checked (Oracc and Wiktionary cited instead); Arabic ḫaraba “bore, pierce” and ḫurba “hole” (Lane p. 715–716) are in the same Arabic root and are not used; the carob (Arabic ḫarrūb, Aramaic חָרוּבָא) is not a word of scripture’s Hebrew. The Peshitta’s Old Testament use of the root was not searched (the database has its New Testament only). Syriac lemmas are pointed from SEDRA’s vocalised forms (lexemes 1138–1142, roots 680–681)."
+  "note": "Drafted 2026-11-15. Root חרב is the brief’s key; no other entry has it. One spelling, two older roots: ḥrb (sword, war) and ḫrb (dry, waste), each sense tied to its cognates by cognate_ids, so every word shows a negative balance in lexicon-support from the other family. Recorded in `origins` (2026-12-01): sword (ḥ) and dry (ḫ); akk-harbu-plough is left without an origin, since it is named on sword words but shows ḫ. The verb key h.fi.aa’s 43 tokens include the four of חָרַב “slay” (2Ki 3:23 twice; Jer 50:21, 27) and three of the adjective (Pro 17:1; Neh 2:3, 17). Keys: BDB files the verb’s 43 tokens identically under h.fi.aa (be dry), h.fj.aa (be waste) and h.fk.aa (attack), the adjective’s 10 under h.fi.ab and h.fj.ab, and the noun חֹרֶב’s 16 under h.fi.ac and h.fj.ac; one key is named for each word (h.fi.aa, h.fi.ab, h.fi.ac), and h.fk.aa for חָרַב “slay”, whose own tokens are only 2Ki 3:23 (twice) and Jer 50:21, 27. h.fj.aa, h.fj.ab and h.fj.ac are left unnamed as duplicates. Left out: חֹרֵב Horeb (h.fj.ad), a place; the text nowhere explains the name, though the setting fits (“behind the wilderness”, Exo 3:1; the rock in Horeb where there was no water, Exo 17:1–6). חַרְבוֹנָא / חַרְבוֹנָה Harbona (h.fk.ac, h.fk.ad; 7arebwonaa2@Est.1.10, 7arebwonaa2@Est.7.9), a eunuch of Ahasuerus: a Persian court name filed here by its letters, with nothing in the text or in a cognate found to tie it to this root, so no name entry was written. Open questions: (1) Is חָרַב “slay” a separate verb? Jer 50:21, 27 and 2Ki 3:23 can be read as חָרֵב “lay waste / be destroyed”; it is kept apart on the strength of Arabic ḥāraba, taḥārabū and the sword passage that follows in Jer 50:35–37. (2) Deu 28:22 וּבַחֶרֶב stands among fever, blight and mildew, where חֹרֶב “drought” would fit; it is pointed “sword” and is not cited either way. (3) Job 40:19 (“his maker brings near his sword”) and 2Ch 34:6 (ketiv/qere) are not cited. (4) Whether “heat” (Gen 31:40) is the same ḫrb “dry” is shown only by Aramaic חוּרְבָּא, which does not distinguish the sounds. (5) Jer 2:12 (to the heavens) is entered under “be waste”; it could be “be dried up”. Leads not followed: Ge’ez ḥarb is from the Anderson and Moser list only (Dillmann, Leslau not checked; its Ethiopic spelling not verified, so the form is given in transliteration); Sabaean ḥrb “war, fight” (Biella, SabaWeb) and Imperial Aramaic ḥrb “sword” not looked up; Egyptian ḥrp “dagger, short sword” (Wiktionary ḥjrꜣpw) was not found in the TLA list; Greek ἅρπη “sickle” has been compared and is not a demonstrated loan; Akkadian ḫarbu “plough” is recorded as possible only, since Akkadian ḫ does not regularly answer to ḥ; CAD and DULAT pages not checked (Oracc and Wiktionary cited instead); Arabic ḫaraba “bore, pierce” and ḫurba “hole” (Lane p. 715–716) are in the same Arabic root and are not used; the carob (Arabic ḫarrūb, Aramaic חָרוּבָא) is not a word of scripture’s Hebrew. The Peshitta’s Old Testament use of the root was not searched (the database has its New Testament only). Syriac lemmas are pointed from SEDRA’s vocalised forms (lexemes 1138–1142, roots 680–681)."
 }
