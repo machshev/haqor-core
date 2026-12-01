@@ -271,6 +271,15 @@ for Job.
 [James verse reviews](../Haqor-Review/peshitta/59) ·
 [James missing-entry report](../../doc/lexicon/james-missing-entries.tsv)
 
+1 Peter has 105 verse reviews across five chapters. Each of its 1,705
+English spans selects one Aramaic word, and all 1,535 source positions give
+the pointed surface, contextual English, root, lemma, article ID and
+zero-based word index. The report lists 18 missing targets at 19
+positions: 14 lexemes in existing articles, three new root articles and
+one Syriac name article, for Cappadocia.
+[1 Peter verse reviews](../Haqor-Review/peshitta/60) ·
+[1 Peter missing-entry report](../../doc/lexicon/1-peter-missing-entries.tsv)
+
 Current coverage: Matthew 1-28, Mark 1-16, Luke 1-24, John 1-21, Acts 1-28, Romans 1-16, 1 Corinthians 1-16, 2 Corinthians 1-13, Galatians 1-6, Ephesians 1-6, Philippians 1-4, Colossians 1-4, 1 Thessalonians 1-5, 2 Thessalonians 1-3, 1 Timothy 1-6, 2 Timothy 1-4, Titus 1-3, Philemon, Hebrews 1-13, James 1-5, 1 Peter 1-5, 2 Peter 1-3, 1 John 1-5, 2 John, 3 John, Jude, and Revelation 1-22
 (7,958 of 7,958 Peshitta verses; 0 remain). All Peshitta verses are translated and linked.
 All Peshitta verses use the reviewed, linked source; none requires the
@@ -11910,6 +11919,47 @@ Source checks for James 5:
 
 </details>
 
+1 Peter chapter review notes
+
+- Every English span in 1 Peter selects one Aramaic word; no shared spans
+  remain. Where one source word yields two separated English pieces, such
+  as does … not or the … grace, both pieces point to the same owner.
+- Idioms that had shared one span now give each word its own English:
+  men d-rish is over … again (1:3, 1:23, as in John 3:3); men qdim is
+  in … former times (2:10, 3:5, 3:20); d-men batharken is that follows
+  afterwards (1:11); mesab b-appe is favor shown … to persons (1:17,
+  1:22) and, in the vice list of 2:1, putting on … a false face (as in
+  Matthew 23:28); al appay is on … account of (3:14, 4:14); mappaq
+  b-ruha is a plea … in defense (3:15); l-alam almin is forever … and
+  ever (4:11, 5:11); and the greeting sha'la shlamkhon is asks after …
+  your peace (5:13), the feminine singular verb agreeing with the
+  ecclesia.
+- Anticipatory pronouns and resumed prepositions have their own spans:
+  for … the word (2:2); with … this mind (4:1); by … that type (3:21);
+  for … this name (4:16); these things … into which (1:12); which …
+  about (1:10); by … whom (2:16); whose daughters (3:6, the suffixed
+  dative); in … which (4:3, 5:12). In 2:19 and 3:16 the possessive
+  construction gives have to the existential and the possessor to the
+  suffixed preposition; in 4:1 and 4:7 the postverbal dative of the
+  cessation and arrival verbs is the resumptive he and it.
+- In 1:2 the l- nouns are kept as nouns: so that they may be for
+  obedience and for the sprinkling of the blood, not obedient and
+  sprinkled. In 3:20 the patience of the spirit of God renders the
+  suffixed ruheh with its noun. In 2:22 and 2:23 haw d- is the one who,
+  continuing the Messiah of 2:21, rather than two independent sentences.
+- Syriac Sarah (3:6) links to the Syriac name article; Babylon (5:13)
+  follows Matthew's link to the name article with a filing-key root, and
+  Silvanus (5:12) the Syriac name article used in 2 Corinthians and the
+  Thessalonian letters.
+- Eighteen targets at 19 positions are not yet in the lexicon: fourteen
+  lexemes in existing articles, three new root articles (stone, refined
+  and wound) and the Syriac name article for Cappadocia (1:1). The report
+  gives article ID, lexeme index, root, dictionary form, SEDRA lexeme ID
+  and occurrences for each.
+
+<details>
+<summary>Earlier 1 Peter translation notes, before the single-word alignment review</summary>
+
 Source checks for 1 Peter 1:
 
 - All 25 verses and 363 source positions were checked against their exact
@@ -12551,6 +12601,8 @@ Source checks for 1 Peter 5:
   yield "Peace with all those who are in the Messiah"; the plural copular
   pronoun owns "are" and the locative relative owns "who" and "in the
   Messiah". Amen remains separate.
+
+</details>
 
 Source checks for 2 Peter 1:
 
