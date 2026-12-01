@@ -4,8 +4,8 @@
   "status": "draft",
   "created": "2026-12-01",
   "updated": "2026-12-01",
-  "gloss": "sufficiency, enough",
-  "summary": "What suffices to meet a need. Paul speaks of using what is enough for us, then identifies food and clothing as sufficient.",
+  "gloss": "sufficiency, enough; balance",
+  "summary": "What suffices to meet a need. Paul speaks of using what is enough for us, then identifies food and clothing as sufficient. A Syriac noun of the same spelling is the balance held by the rider on the black horse (Rev 6:5).",
   "words": [
     {
       "lemma": "מֵסתָּא",
@@ -31,8 +31,36 @@
           ]
         }
       ]
+    },
+    {
+      "lemma": "מַסַתָֿא",
+      "lang": "syc",
+      "sedra_root": 1086,
+      "pos": "noun",
+      "gender": "f",
+      "gloss": "balance, scales",
+      "summary": "SEDRA files it under a root of its own, apart from מֵסתָּא, sufficiency; how the two go together is not shown.",
+      "senses": [
+        {
+          "id": "syriac-balance",
+          "gloss": "balance, scales",
+          "definition": "A pair of scales for weighing. The rider on the black horse holds a balance in his hand, and food is sold at famine prices, as Jerusalem was to eat bread by weight in the siege.",
+          "evidence": [
+            {
+              "ref": "Rev.6.5",
+              "role": "defining"
+            },
+            {
+              "ref": "Ezk.4.16",
+              "role": "example",
+              "note": "They shall eat bread by weight (בְּמִשְׁקָל) and with anxiety."
+            }
+          ]
+        }
+      ]
     }
   ],
   "cognates": [],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Syriac added 2026-12-01 for Revelation: מַסַתָֿא “balance, scales” (SEDRA lexeme 1815, root 1086 מסתא; Rev 6:5). SEDRA files the balance (lexeme 1815, root 1086) apart from sufficiency (root 1089), both spelled מסתא; one entry by spelling, the link not shown. Payne Smith refers ܡܐܣܬܐ to ܡܣܐܬܐ, a balance, so the word’s root is not settled."
 }

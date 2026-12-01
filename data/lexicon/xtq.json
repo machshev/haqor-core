@@ -3,9 +3,9 @@
   "root": "שתק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "gloss": "grow quiet, subside",
-  "summary": "To cease raging or stirring. When the waves are stilled the sailors rejoice, and Jonah's shipmates ask how the sea can be quieted.",
+  "summary": "To cease raging or stirring. When the waves are stilled the sailors rejoice, and Jonah's shipmates ask how the sea can be quieted. The Syriac noun שֵתֿקָא is the silence in heaven (Rev 8:1).",
   "words": [
     {
       "lemma": "שָׁתַק",
@@ -104,8 +104,37 @@
           ]
         }
       ]
+    },
+    {
+      "lemma": "שֵתֿקָא",
+      "lang": "syc",
+      "pos": "noun",
+      "gender": "m",
+      "gloss": "silence",
+      "senses": [
+        {
+          "id": "syriac-a-silence",
+          "gloss": "silence",
+          "definition": "The absence of sound. When the seventh seal is opened there is silence in heaven for about half an hour, as all the earth is to be silent before Yahweh in his holy temple.",
+          "evidence": [
+            {
+              "ref": "Rev.8.1",
+              "role": "defining"
+            },
+            {
+              "ref": "Hab.2.20",
+              "role": "example",
+              "note": "Yahweh is in his holy temple; hush (הַס) before him, all the earth."
+            }
+          ],
+          "kin": [
+            "syriac-be-silent"
+          ]
+        }
+      ]
     }
   ],
   "cognates": [],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Syriac added 2026-12-01 for Revelation: שֵתֿקָא “silence” (SEDRA lexeme 3340, root 1936 שתק; Rev 8:1)."
 }

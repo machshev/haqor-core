@@ -3,9 +3,9 @@
   "root": "נגל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "gloss": "sickle",
-  "summary": "A curved cutting tool held by a reaper. The one wielding it at harvest is paired with the sower in Babylon.",
+  "summary": "A curved cutting tool held by a reaper. The one wielding it at harvest is paired with the sower in Babylon. The Syriac מַגַּלתָֿא is the sickle of the harvest of the earth (Rev 14:14–19).",
   "words": [
     {
       "lemma": "מַגָּל",
@@ -54,8 +54,60 @@
           ]
         }
       ]
+    },
+    {
+      "lemma": "מַגַּלתָֿא",
+      "lang": "syc",
+      "root": "מגלא",
+      "sedra_root": 1018,
+      "pos": "noun",
+      "gender": "f",
+      "gloss": "sickle",
+      "senses": [
+        {
+          "id": "syriac-sickle-of-harvest",
+          "gloss": "sickle",
+          "definition": "The reaper’s sickle. The one like a son of man on the cloud holds a sharp sickle and is told to send it in, for the harvest of the earth is ripe; another angel gathers the vintage of the earth with his, as Joel’s call is to put in the sickle, for the harvest is ripe.",
+          "evidence": [
+            {
+              "ref": "Rev.14.14",
+              "role": "defining"
+            },
+            {
+              "ref": "Rev.14.15",
+              "role": "defining"
+            },
+            {
+              "ref": "Rev.14.16",
+              "role": "example"
+            },
+            {
+              "ref": "Rev.14.17",
+              "role": "example"
+            },
+            {
+              "ref": "Rev.14.18",
+              "role": "example"
+            },
+            {
+              "ref": "Rev.14.19",
+              "role": "example"
+            },
+            {
+              "ref": "Jol.4.13",
+              "role": "example",
+              "note": "Send in the sickle (מַגָּל), for the harvest is ripe."
+            }
+          ],
+          "kin": [
+            "syriac-sickle",
+            "sickle"
+          ]
+        }
+      ]
     }
   ],
   "cognates": [],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Syriac added 2026-12-01 for Revelation: מַגַּלתָֿא “sickle” (SEDRA lexeme 3537, root 1018 מגלא; Rev 14:14, 14:15, 14:16, 14:17, 14:18, 14:19). Two Syriac forms are entered: מַגּלָא (Gospels) and מַגַּלתָֿא (Revelation), SEDRA lexemes of their own."
 }

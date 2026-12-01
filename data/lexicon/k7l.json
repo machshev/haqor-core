@@ -3,9 +3,9 @@
   "root": "כחל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "gloss": "apply eye paint",
-  "summary": "To color the eyes as part of dressing for an encounter. The woman washes, paints her eyes and puts on ornaments to receive her visitors.",
+  "summary": "To color the eyes as part of dressing for an encounter. The woman washes, paints her eyes and puts on ornaments to receive her visitors. In Syriac Laodicea is told to apply eyesalve so that it may see (Rev 3:18).",
   "words": [
     {
       "lemma": "כָּחַל",
@@ -33,8 +33,42 @@
       "bdb": [
         "k.be.aa"
       ]
+    },
+    {
+      "lemma": "כּחַל",
+      "lang": "syc",
+      "pos": "verb",
+      "gloss": "paint the eyes; apply eyesalve",
+      "stems": [
+        {
+          "stem": "peal",
+          "gloss": "apply (to the eyes)",
+          "senses": [
+            {
+              "id": "syriac-apply-to-the-eyes",
+              "gloss": "apply to the eyes",
+              "definition": "To put salve or paint on the eyes. Laodicea is counselled to buy eyesalve and apply it, so that it may see; Ezekiel’s Oholibah paints her eyes for her lovers.",
+              "evidence": [
+                {
+                  "ref": "Rev.3.18",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Ezk.23.40",
+                  "role": "example",
+                  "note": "You painted (כָּחַלְתְּ) your eyes and decked yourself with ornaments."
+                }
+              ],
+              "kin": [
+                "apply-eye-paint"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "cognates": [],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Syriac added 2026-12-01 for Revelation: כּחַל “paint (eyes)” (SEDRA lexeme 1507, root 891 כחל; Rev 3:18)."
 }

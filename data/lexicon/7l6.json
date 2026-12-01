@@ -3,8 +3,8 @@
   "root": "חלט",
   "status": "draft",
   "created": "2026-11-30",
-  "gloss": "seize on a remark",
-  "summary": "To take up another person’s words at once. Ben-hadad’s envoys repeat Ahab’s word “brother” as grounds for bringing their king before him.",
+  "gloss": "seize on a remark; (Syriac) mix",
+  "summary": "To take up another person’s words at once. Ben-hadad’s envoys repeat Ahab’s word “brother” as grounds for bringing their king before him. The Syriac verb is to mix, and its noun חֵלטָא the admixture that God’s undiluted wrath lacks (Rev 14:10).",
   "words": [
     {
       "lemma": "חָלַט",
@@ -78,9 +78,38 @@
           ]
         }
       ]
+    },
+    {
+      "lemma": "חֵלטָא",
+      "lang": "syc",
+      "pos": "noun",
+      "gender": "m",
+      "gloss": "mixture, admixture",
+      "senses": [
+        {
+          "id": "syriac-admixture",
+          "gloss": "mixture, admixture",
+          "definition": "What is mixed in to dilute. The wine of God’s wrath is mixed “without admixture”, poured undiluted into the cup of his indignation, as the cup in Yahweh’s hand is full of mixed wine that the wicked of the earth drain.",
+          "evidence": [
+            {
+              "ref": "Rev.14.10",
+              "role": "defining"
+            },
+            {
+              "ref": "Psa.75.9",
+              "role": "example",
+              "note": "A cup in Yahweh’s hand, the wine foaming, full of mixture (מֶסֶךְ); all the wicked of the earth drink its dregs."
+            }
+          ],
+          "kin": [
+            "syriac-mix"
+          ]
+        }
+      ]
     }
   ],
   "cognates": [],
   "doctrine": [],
-  "updated": "2026-11-30"
+  "updated": "2026-12-01",
+  "note": "Syriac added 2026-12-01 for Revelation: חֵלטָא “mixture” (SEDRA lexeme 1042, root 629 חלט; Rev 14:10)."
 }

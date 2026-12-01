@@ -3,9 +3,9 @@
   "root": "שגר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
-  "gloss": "offspring",
-  "summary": "The young born to livestock, of which the first male belongs to Yahweh.",
+  "updated": "2026-12-01",
+  "gloss": "offspring; (Syriac) heat, kindle",
+  "summary": "The young born to livestock, of which the first male belongs to Yahweh. A Syriac verb of the same spelling is to heat a furnace (Rev 9:2).",
   "words": [
     {
       "lemma": "שֶׁגֶר",
@@ -28,8 +28,40 @@
           ]
         }
       ]
+    },
+    {
+      "lemma": "שגַֿר",
+      "lang": "syc",
+      "pos": "verb",
+      "gloss": "heat, kindle",
+      "summary": "Used of a furnace heated. It shares only its spelling with the Hebrew שֶׁגֶר, offspring; no link between them is shown.",
+      "stems": [
+        {
+          "stem": "ethpeel",
+          "gloss": "be heated, be kindled",
+          "senses": [
+            {
+              "id": "syriac-be-kindled",
+              "gloss": "be heated, be kindled",
+              "definition": "Of a furnace, to be heated. Smoke rises from the pit like the smoke of a great furnace that is kindled, as the smoke of the cities of the plain went up like the smoke of a furnace.",
+              "evidence": [
+                {
+                  "ref": "Rev.9.2",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Gen.19.28",
+                  "role": "example",
+                  "note": "The smoke of the land went up like the smoke of a furnace (הַכִּבְשָׁן)."
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "cognates": [],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Syriac added 2026-12-01 for Revelation: שגַֿר “kindled (be kindled)” (SEDRA lexeme 3119, root 1816 שגר; Rev 9:2). The Syriac שגַֿר “heat, kindle (a furnace)” shares only the spelling with the Hebrew שֶׁגֶר; no link is shown."
 }

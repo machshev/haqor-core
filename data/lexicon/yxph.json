@@ -3,9 +3,9 @@
   "root": "ישפה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "gloss": "jasper stone",
-  "summary": "The last stone of the breastpiece's fourth row, traditionally called jasper.",
+  "summary": "The last stone of the breastpiece's fourth row, traditionally called jasper. The Syriac יַשפֵּה is the jasper of the throne and of the new Jerusalem (Rev 4:3; 21:11, 18–19).",
   "words": [
     {
       "lemma": "יָשְׁפֶה",
@@ -32,8 +32,55 @@
           ]
         }
       ]
+    },
+    {
+      "lemma": "יַשפֵּה",
+      "lang": "syc",
+      "pos": "noun",
+      "gender": "m",
+      "gloss": "jasper",
+      "summary": "The Hebrew יָשְׁפֵה in Syriac.",
+      "senses": [
+        {
+          "id": "syriac-jasper",
+          "gloss": "jasper",
+          "definition": "A precious stone. The one on the throne is like jasper and sardius; the city’s light is like jasper, clear as crystal; its wall is built of jasper, and jasper is the first foundation, as it is the last stone of the high priest’s breastpiece and among the stones of Eden.",
+          "evidence": [
+            {
+              "ref": "Rev.4.3",
+              "role": "defining"
+            },
+            {
+              "ref": "Rev.21.11",
+              "role": "defining"
+            },
+            {
+              "ref": "Rev.21.18",
+              "role": "example"
+            },
+            {
+              "ref": "Rev.21.19",
+              "role": "example"
+            },
+            {
+              "ref": "Exo.28.20",
+              "role": "example",
+              "note": "The fourth row: tarshish, shoham and jasper (וְיָשְׁפֵה)."
+            },
+            {
+              "ref": "Ezk.28.13",
+              "role": "example",
+              "note": "Jasper (וְיָשְׁפֵה) among every precious stone that covered the king of Tyre in Eden."
+            }
+          ],
+          "kin": [
+            "jasper-stone"
+          ]
+        }
+      ]
     }
   ],
   "cognates": [],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Syriac added 2026-12-01 for Revelation: יַשפֵּה “jasper” (SEDRA lexeme 1435, root 855 ישפה; Rev 21:11, 21:18, 21:19, 4:3)."
 }

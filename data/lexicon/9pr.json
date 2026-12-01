@@ -3,13 +3,13 @@
   "root": "צפר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "tags": [
     "animals",
     "birds"
   ],
   "gloss": "bird, small bird",
-  "summary": "The Hebrew word can cover birds generally or a single small bird. Its size and swift flight make it an image for one seeking refuge. The Aramaic bird in Daniel’s tree and the Syriac sparrow in the Gospels show the same range. The Aramaic word טְפַר names a nail or claw in comparisons involving the king and the beasts.",
+  "summary": "The Hebrew word can cover birds generally or a single small bird. Its size and swift flight make it an image for one seeking refuge. The Aramaic bird in Daniel’s tree and the Syriac sparrow in the Gospels show the same range. The Aramaic word טְפַר names a nail or claw in comparisons involving the king and the beasts. The Syriac טֵפֿרָא is a claw (Rev 4:8) and the onyx stone (Rev 21:20).",
   "words": [
     {
       "lemma": "צִפּוֹר",
@@ -360,6 +360,48 @@
           ]
         }
       ]
+    },
+    {
+      "lemma": "טֵפֿרָא",
+      "lang": "syc",
+      "root": "טפרא",
+      "pos": "noun",
+      "gender": "m",
+      "gloss": "nail, claw; onyx",
+      "summary": "The Syriac of Aramaic טְפַר: a nail or claw, and as a stone the onyx, whose Greek name is also “nail”.",
+      "senses": [
+        {
+          "id": "syriac-claw",
+          "gloss": "nail, claw",
+          "definition": "The nail or claw of a foot. Each of the four living creatures has six wings from its claws upward, that is, over its whole body; Nebuchadnezzar’s nails grow like birds’ claws.",
+          "evidence": [
+            {
+              "ref": "Rev.4.8",
+              "role": "defining"
+            },
+            {
+              "ref": "Dan.4.30",
+              "role": "example",
+              "note": "His nails (טִפְרוֹהִי) like birds’ claws."
+            }
+          ],
+          "kin": [
+            "nail-claw",
+            "fingernail-engraving-point"
+          ]
+        },
+        {
+          "id": "syriac-onyx",
+          "gloss": "onyx",
+          "definition": "A precious stone of the new Jerusalem’s foundations: the fifth is sardius and onyx, where the Greek has sardonyx. Greek ὄνυξ is likewise a nail.",
+          "evidence": [
+            {
+              "ref": "Rev.21.20",
+              "role": "defining"
+            }
+          ]
+        }
+      ]
     }
   ],
   "cognates": [
@@ -382,5 +424,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The indexed words for a goat, a frog, a fingernail and a diadem have distinct meanings with uncertain historical relationships to bird. Tyre, its people, Ziklag and the other neighbouring place-names have different consonants. The prayer in Psalm 11 need not refer to a particular bird species."
+  "note": "The indexed words for a goat, a frog, a fingernail and a diadem have distinct meanings with uncertain historical relationships to bird. Tyre, its people, Ziklag and the other neighbouring place-names have different consonants. The prayer in Psalm 11 need not refer to a particular bird species.\n\nSyriac added 2026-12-01 for Revelation: טֵפֿרָא “claw, nail” (SEDRA lexeme 1269, root 747 טפרא; Rev 21:20, 4:8). Payne Smith (s.v. ܛܦܪܐ) gives finger-nail; hoof, claw, talon; a sharp instrument shaped like a finger-nail; onycha; and the onyx-stone. In Rev 21:20 it renders the second half of Greek σαρδόνυξ."
 }

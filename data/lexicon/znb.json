@@ -3,9 +3,9 @@
   "root": "זנב",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "gloss": "tail",
-  "summary": "The end of the serpent that Moses grasps before it becomes a staff again.",
+  "summary": "The end of the serpent that Moses grasps before it becomes a staff again. The Syriac דֻּונבָּא is the tail of the locusts and of the dragon (Rev 9:10; 12:4).",
   "words": [
     {
       "lemma": "זָנָב",
@@ -55,8 +55,52 @@
           ]
         }
       ]
+    },
+    {
+      "lemma": "דֻּונבָּא",
+      "lang": "syc",
+      "root": "דנב",
+      "pos": "noun",
+      "gender": "m",
+      "gloss": "tail",
+      "summary": "The Syriac of Hebrew זָנָב, with d for z.",
+      "senses": [
+        {
+          "id": "syriac-tail",
+          "gloss": "tail",
+          "definition": "The tail of a beast. The locusts from the pit have tails like scorpions, with stings in them; the horses’ power is in their mouths and their tails; the dragon’s tail drags a third of the stars of heaven and casts them to the earth, as Daniel’s horn casts some of the host and the stars to the ground.",
+          "evidence": [
+            {
+              "ref": "Rev.9.10",
+              "role": "defining"
+            },
+            {
+              "ref": "Rev.9.19",
+              "role": "example"
+            },
+            {
+              "ref": "Rev.12.4",
+              "role": "defining"
+            },
+            {
+              "ref": "Dan.8.10",
+              "role": "example",
+              "note": "It cast some of the host and of the stars to the ground."
+            },
+            {
+              "ref": "Exo.4.4",
+              "role": "example",
+              "note": "Moses takes the serpent by its tail (בִּזְנָבוֹ)."
+            }
+          ],
+          "kin": [
+            "tail"
+          ]
+        }
+      ]
     }
   ],
   "cognates": [],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Syriac added 2026-12-01 for Revelation: דֻּונבָּא “tail” (SEDRA lexeme 670, root 426 דנב; Rev 12:4, 9:10, 9:19)."
 }

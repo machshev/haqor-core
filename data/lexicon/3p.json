@@ -5,7 +5,7 @@
   "created": "2026-11-30",
   "updated": "2026-12-01",
   "gloss": "doubly, twice over",
-  "summary": "In double measure. Paul had planned his travel so that the Corinthians might receive a blessing twice over.",
+  "summary": "In double measure. Paul had planned his travel so that the Corinthians might receive a blessing twice over. The verb is to double: Babylon is to be repaid double (Rev 18:6).",
   "words": [
     {
       "lemma": "אַעִיפָֿאִיתֿ",
@@ -75,8 +75,49 @@
           ]
         }
       ]
+    },
+    {
+      "lemma": "עָפ",
+      "lang": "syc",
+      "sedra_root": 1356,
+      "pos": "verb",
+      "gloss": "double",
+      "stems": [
+        {
+          "stem": "peal",
+          "gloss": "double, repay twofold",
+          "senses": [
+            {
+              "id": "syriac-repay-double",
+              "gloss": "double, repay twofold",
+              "definition": "To make twofold. Babylon is to be repaid as she repaid, and doubled for her according to her deeds, a double measure mixed in the cup she mixed.",
+              "evidence": [
+                {
+                  "ref": "Rev.18.6",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Jer.16.18",
+                  "role": "example",
+                  "note": "Yahweh will repay double (מִשְׁנֵה) their iniquity and their sin."
+                },
+                {
+                  "ref": "Isa.40.2",
+                  "role": "example",
+                  "note": "Jerusalem has received from Yahweh’s hand double (כִּפְלַיִם) for all her sins."
+                }
+              ],
+              "kin": [
+                "syriac-double",
+                "doubly-twice-over"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "cognates": [],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Syriac added 2026-12-01 for Revelation: עָפ “double (verb)” (SEDRA lexeme 2277, root 1356 עפ; Rev 18:6)."
 }

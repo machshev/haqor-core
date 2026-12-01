@@ -3,9 +3,9 @@
   "root": "רשמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
-  "gloss": "inscribe, sign",
-  "summary": "To put words or an authorization in writing. A hand writes on the wall, and Darius signs the decree.",
+  "updated": "2026-12-01",
+  "gloss": "inscribe, sign; mark",
+  "summary": "To put words or an authorization in writing. A hand writes on the wall, and Darius signs the decree. The Syriac noun רֻושמָא is the mark of the beast (Rev 13:16–17).",
   "words": [
     {
       "lemma": "רְשַׁם",
@@ -123,8 +123,61 @@
           ]
         }
       ]
+    },
+    {
+      "lemma": "רֻושמָא",
+      "lang": "syc",
+      "pos": "noun",
+      "gender": "m",
+      "gloss": "mark",
+      "senses": [
+        {
+          "id": "syriac-mark",
+          "gloss": "mark",
+          "definition": "A mark set on a person to show whose he is. The second beast causes all to receive a mark on the right hand or between the eyes, the mark of the name of the beast, without which none may buy or sell; those who take it drink the wine of God’s wrath, and those who did not take it live and reign with Christ. Against it stand the servants of God sealed on their foreheads, as Ezekiel’s mourners are marked on theirs.",
+          "evidence": [
+            {
+              "ref": "Rev.13.16",
+              "role": "defining"
+            },
+            {
+              "ref": "Rev.13.17",
+              "role": "defining"
+            },
+            {
+              "ref": "Rev.14.9",
+              "role": "example"
+            },
+            {
+              "ref": "Rev.14.11",
+              "role": "example"
+            },
+            {
+              "ref": "Rev.16.2",
+              "role": "example"
+            },
+            {
+              "ref": "Rev.19.20",
+              "role": "example"
+            },
+            {
+              "ref": "Rev.20.4",
+              "role": "example"
+            },
+            {
+              "ref": "Ezk.9.4",
+              "role": "example",
+              "note": "A mark (תָּו) set on the foreheads of the men who sigh over Jerusalem’s abominations."
+            }
+          ],
+          "kin": [
+            "syriac-mark-out-beforehand"
+          ]
+        }
+      ]
     }
   ],
   "cognates": [],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Syriac added 2026-12-01 for Revelation: רֻושמָא “mark” (SEDRA lexeme 3078, root 1792 רשמ; Rev 13:16, 13:17, 14:11, 14:9, 16:2, 19:20, 20:4)."
 }

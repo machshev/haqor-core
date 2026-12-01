@@ -3,9 +3,9 @@
   "root": "אפד",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "gloss": "ephod and its fastening",
-  "summary": "The ephod is fitted to the priest with its woven band. The verb describes fastening it on Aaron.",
+  "summary": "The ephod is fitted to the priest with its woven band. The verb describes fastening it on Aaron. In the Syriac of Revelation the one like a son of man is clothed in an ephod.",
   "words": [
     {
       "lemma": "אֲפֻדָּה",
@@ -93,8 +93,39 @@
           ]
         }
       ]
+    },
+    {
+      "lemma": "אַפֻֿודָֿא",
+      "lang": "syc",
+      "root": "אפודא",
+      "pos": "noun",
+      "gender": "m",
+      "gloss": "ephod",
+      "summary": "The Hebrew ephod, taken into Syriac.",
+      "senses": [
+        {
+          "id": "syriac-ephod",
+          "gloss": "ephod",
+          "definition": "The priestly garment of the Hebrew ephod. The one like a son of man among the lampstands is clothed in an ephod and bound at his breasts with a belt of gold, in the dress of a priest; where the Greek has ποδήρης, the full-length robe, the Peshitta’s Revelation names the ephod.",
+          "evidence": [
+            {
+              "ref": "Rev.1.13",
+              "role": "defining"
+            },
+            {
+              "ref": "Exo.28.4",
+              "role": "example",
+              "note": "The ephod (אֵפוֹד) among the holy garments made for Aaron to serve as priest."
+            }
+          ],
+          "kin": [
+            "ephod"
+          ]
+        }
+      ]
     }
   ],
   "cognates": [],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Syriac added 2026-12-01 for Revelation: אַפֻֿודָֿא “ephod” (SEDRA lexeme 246, root 183 אפודא; Rev 1:13). The Greek of Rev 1:13 has ποδήρης, the full-length robe, which the Septuagint uses for אֵפוֹד in Exo 25:7 and 35:9 and for מְעִיל in Exo 28:4; the Syriac names the ephod."
 }

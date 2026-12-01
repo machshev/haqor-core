@@ -3,9 +3,9 @@
   "root": "ספיר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "gloss": "sapphire stone",
-  "summary": "A precious blue stone. The pavement under God's feet is compared to sapphire work and the clear sky.",
+  "summary": "A precious blue stone. The pavement under God's feet is compared to sapphire work and the clear sky. The Syriac סַפִּילָא is the second foundation stone of the new Jerusalem (Rev 21:19).",
   "words": [
     {
       "lemma": "סַפִּיר",
@@ -36,8 +36,39 @@
           ]
         }
       ]
+    },
+    {
+      "lemma": "סַפִּילָא",
+      "lang": "syc",
+      "root": "ספילא",
+      "pos": "noun",
+      "gender": "m",
+      "gloss": "sapphire",
+      "summary": "The Hebrew סַפִּיר, written with l for r.",
+      "senses": [
+        {
+          "id": "syriac-sapphire",
+          "gloss": "sapphire",
+          "definition": "A precious stone, the second foundation of the wall of the new Jerusalem, as Yahweh promises to lay Zion’s foundations with sapphires.",
+          "evidence": [
+            {
+              "ref": "Rev.21.19",
+              "role": "defining"
+            },
+            {
+              "ref": "Isa.54.11",
+              "role": "example",
+              "note": "I will lay your foundations with sapphires (בַּסַּפִּירִים)."
+            }
+          ],
+          "kin": [
+            "sapphire-stone"
+          ]
+        }
+      ]
     }
   ],
   "cognates": [],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Syriac added 2026-12-01 for Revelation: סַפִּילָא “sapphire” (SEDRA lexeme 2179, root 1301 ספילא; Rev 21:19)."
 }

@@ -3,9 +3,9 @@
   "root": "טירא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
-  "gloss": "sheepfold",
-  "summary": "An enclosure for a flock, entered through a door. Jesus also speaks of bringing sheep from outside this fold.",
+  "updated": "2026-12-01",
+  "gloss": "sheepfold; birds",
+  "summary": "An enclosure for a flock, entered through a door. Jesus also speaks of bringing sheep from outside this fold. The Syriac טַירָא of the same spelling is the birds, which gorge on the flesh of the slain (Rev 19:21).",
   "words": [
     {
       "lemma": "טיָרָא",
@@ -30,8 +30,36 @@
           ]
         }
       ]
+    },
+    {
+      "lemma": "טַירָא",
+      "lang": "syc",
+      "sedra_root": 729,
+      "pos": "noun",
+      "gender": "m",
+      "gloss": "birds, fowl",
+      "summary": "A collective, the birds. It shares only its spelling with the sheepfold; SEDRA files the two under separate roots, and no link between them is shown.",
+      "senses": [
+        {
+          "id": "syriac-birds",
+          "gloss": "birds, fowl",
+          "definition": "The birds, as a company. After the rider on the white horse has slain the rest with the sword of his mouth, all the birds are filled with their flesh, as Ezekiel’s birds are called to Yahweh’s sacrifice to eat flesh.",
+          "evidence": [
+            {
+              "ref": "Rev.19.21",
+              "role": "defining"
+            },
+            {
+              "ref": "Ezk.39.17",
+              "role": "example",
+              "note": "Every bird (צִפּוֹר) of every wing is called to the great sacrifice on the mountains of Israel to eat flesh and drink blood."
+            }
+          ]
+        }
+      ]
     }
   ],
   "cognates": [],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Syriac added 2026-12-01 for Revelation: טַירָא “bird, fowl” (SEDRA lexeme 1230, root 729 טירא; Rev 19:21). SEDRA files the sheepfold (root 728) and the birds (root 729) under two roots spelled טירא; they share an entry by spelling only, and no link is shown. Arabic ṭayr “birds” (ṭāra “fly”) is a lead for the birds, not checked in Lane."
 }

@@ -3,13 +3,13 @@
   "root": "זעק",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "tags": [
     "cry",
     "appeal"
   ],
   "gloss": "cry out, cry for help",
-  "summary": "A cry is an urgent appeal made in distress. The psalm recalls ancestors who cried and were rescued.",
+  "summary": "A cry is an urgent appeal made in distress. The psalm recalls ancestors who cried and were rescued. Its Syriac noun מַזעֻוקָא is the trumpeter (Rev 18:22).",
   "words": [
     {
       "lemma": "זָעַק",
@@ -153,9 +153,38 @@
           ]
         }
       ]
+    },
+    {
+      "lemma": "מַזעֻוקָא",
+      "lang": "syc",
+      "pos": "noun",
+      "gender": "m",
+      "gloss": "trumpeter",
+      "summary": "From the aphel of זעַק: one who sounds the trumpet.",
+      "senses": [
+        {
+          "id": "syriac-trumpeter",
+          "gloss": "trumpeter",
+          "definition": "One who sounds the trumpet. The sound of harp, trumpet, music and trumpeters will no more be heard in Babylon, as the sound of Tyre’s lyres is to be heard no more.",
+          "evidence": [
+            {
+              "ref": "Rev.18.22",
+              "role": "defining"
+            },
+            {
+              "ref": "Ezk.26.13",
+              "role": "example",
+              "note": "The sound of your lyres shall be heard no more."
+            }
+          ],
+          "kin": [
+            "syriac-aphel-cry-out"
+          ]
+        }
+      ]
     }
   ],
   "cognates": [],
   "doctrine": [],
-  "note": ""
+  "note": "Syriac added 2026-12-01 for Revelation: מַזעֻוקָא “trumpeter” (SEDRA lexeme 904, root 574 זעק; Rev 18:22)."
 }

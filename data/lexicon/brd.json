@@ -3,13 +3,13 @@
   "root": "ברד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-01",
   "tags": [
     "weather",
     "animals"
   ],
   "gloss": "hail, hail down; dappled",
-  "summary": "The hailstones in Psalm 18 are part of the storm in which Yahweh answers David. The related-looking adjective describes a pattern on animals’ coats.",
+  "summary": "The hailstones in Psalm 18 are part of the storm in which Yahweh answers David. The related-looking adjective describes a pattern on animals’ coats. The Syriac בַּרדָֿא is the hail of Revelation’s trumpets and bowls (Rev 8:7; 16:21).",
   "words": [
     {
       "lemma": "בָּרָד",
@@ -100,6 +100,43 @@
           ]
         }
       ]
+    },
+    {
+      "lemma": "בַּרדָֿא",
+      "lang": "syc",
+      "root": "ברדא",
+      "pos": "noun",
+      "gender": "m",
+      "gloss": "hail",
+      "senses": [
+        {
+          "id": "syriac-hail",
+          "gloss": "hail",
+          "definition": "Hail from heaven, a plague of God’s judgments. At the first trumpet hail and fire fall on the earth, as on Egypt; at the opening of the temple there is great hail; at the seventh bowl hailstones the weight of a talent fall, and men blaspheme God for the plague of the hail.",
+          "evidence": [
+            {
+              "ref": "Rev.8.7",
+              "role": "defining"
+            },
+            {
+              "ref": "Rev.11.19",
+              "role": "example"
+            },
+            {
+              "ref": "Rev.16.21",
+              "role": "defining"
+            },
+            {
+              "ref": "Exo.9.24",
+              "role": "example",
+              "note": "Hail (בָּרָד), with fire flashing in the midst of the hail, very heavy, such as Egypt had never seen."
+            }
+          ],
+          "kin": [
+            "hail"
+          ]
+        }
+      ]
     }
   ],
   "cognates": [
@@ -119,5 +156,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The origin of the coat-color term is uncertain. The index assigns a shared key to the place Bered and the Ephraimite of the same name; the personal-name entry carries the key."
+  "note": "The origin of the coat-color term is uncertain. The index assigns a shared key to the place Bered and the Ephraimite of the same name; the personal-name entry carries the key.\n\nSyriac added 2026-12-01 for Revelation: בַּרדָֿא “hail” (SEDRA lexeme 475, root 317 ברדא; Rev 11:19, 16:21, 8:7)."
 }

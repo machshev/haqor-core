@@ -3,9 +3,9 @@
   "root": "סיב",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
-  "gloss": "defile",
-  "summary": "To make someone unclean, as Jesus teaches concerning what proceeds from the heart.",
+  "updated": "2026-12-01",
+  "gloss": "defile; defilement",
+  "summary": "To make someone unclean, as Jesus teaches concerning what proceeds from the heart. Its nouns are defilement and abomination, and its participle the defiled (Rev 17:4–5; 21:8, 27).",
   "words": [
     {
       "lemma": "סיב",
@@ -57,8 +57,96 @@
           ]
         }
       ]
+    },
+    {
+      "lemma": "מסַיבֻֿותָֿא",
+      "lang": "syc",
+      "sedra_root": 1243,
+      "pos": "noun",
+      "gender": "f",
+      "gloss": "defilement, abomination",
+      "summary": "A noun of the pael סיב, defile.",
+      "senses": [
+        {
+          "id": "syriac-defilement",
+          "gloss": "defilement, abomination",
+          "definition": "What defiles. Nothing unclean will enter the new Jerusalem, nor anyone who does abomination and falsehood, as the unclean will no more come into the holy city.",
+          "evidence": [
+            {
+              "ref": "Rev.21.27",
+              "role": "defining"
+            },
+            {
+              "ref": "Isa.52.1",
+              "role": "example",
+              "note": "There will no more come into you the uncircumcised and the unclean (טָמֵא)."
+            }
+          ],
+          "kin": [
+            "syriac-defile"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "סֻויָבָֿא",
+      "lang": "syc",
+      "sedra_root": 1243,
+      "pos": "noun",
+      "gender": "m",
+      "gloss": "pollution, abomination",
+      "senses": [
+        {
+          "id": "syriac-pollution",
+          "gloss": "pollution, abomination",
+          "definition": "Uncleanness, and the abominable things that defile. The woman’s cup of gold is full of uncleanness and the pollution of her fornication, and she is named the mother of the harlots and of the abominations of the earth, as Babylon is a golden cup in Yahweh’s hand that made all the earth drunk.",
+          "evidence": [
+            {
+              "ref": "Rev.17.4",
+              "role": "defining"
+            },
+            {
+              "ref": "Rev.17.5",
+              "role": "defining"
+            },
+            {
+              "ref": "Jer.51.7",
+              "role": "example",
+              "note": "Babylon a golden cup in Yahweh’s hand, making all the earth drunk."
+            }
+          ],
+          "kin": [
+            "syriac-defile"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "מסַיבָֿא",
+      "lang": "syc",
+      "sedra_root": 1243,
+      "pos": "adjective",
+      "gloss": "defiled",
+      "summary": "The passive participle of the pael סיב.",
+      "senses": [
+        {
+          "id": "syriac-defiled",
+          "gloss": "defiled",
+          "definition": "Made unclean. The defiled stand with the fearful, the unbelieving and the murderers, whose part is in the lake of fire.",
+          "evidence": [
+            {
+              "ref": "Rev.21.8",
+              "role": "defining"
+            }
+          ],
+          "kin": [
+            "syriac-be-defiled"
+          ]
+        }
+      ]
     }
   ],
   "cognates": [],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Syriac added 2026-12-01 for Revelation: מסַיבֻֿותָֿא “abomination, pollution” (SEDRA lexeme 2082, root 1243 סיב; Rev 21:27); סֻויָבָֿא “abomination, pollution” (SEDRA lexeme 2084, root 1243 סיב; Rev 17:4, 17:5); מסַיבָֿא “defiled” (SEDRA lexeme 3512, root 1243 סיב; Rev 21:8)."
 }

@@ -3,9 +3,9 @@
   "root": "חדר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "gloss": "inner room, encircle",
-  "summary": "A private chamber inside a house. Joseph withdraws into the room to weep away from his brothers.",
+  "summary": "A private chamber inside a house. Joseph withdraws into the room to weep away from his brothers. The Syriac adverb חֻודֿרָנָאיִתֿ is “all around” (Rev 4:8).",
   "words": [
     {
       "lemma": "חֶדֶר",
@@ -139,8 +139,37 @@
           ]
         }
       ]
+    },
+    {
+      "lemma": "חֻודֿרָנָאיִתֿ",
+      "lang": "syc",
+      "pos": "adverb",
+      "gloss": "round about, all around",
+      "senses": [
+        {
+          "id": "syriac-all-around",
+          "gloss": "round about, all around",
+          "definition": "On every side. Each of the four living creatures has six wings all around, and is full of eyes within, as the rims of Ezekiel’s wheels are full of eyes round about.",
+          "evidence": [
+            {
+              "ref": "Rev.4.8",
+              "role": "defining"
+            },
+            {
+              "ref": "Ezk.1.18",
+              "role": "example",
+              "note": "Their rims are full of eyes round about (סָבִיב)."
+            }
+          ],
+          "kin": [
+            "syriac-surround",
+            "syriac-surrounding-area"
+          ]
+        }
+      ]
     }
   ],
   "cognates": [],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Syriac added 2026-12-01 for Revelation: חֻודֿרָנָאיִתֿ “round about” (SEDRA lexeme 963, root 598 חדר; Rev 4:8)."
 }

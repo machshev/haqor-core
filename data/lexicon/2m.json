@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "אמ",
   "status": "draft",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "tags": [
     "grammar",
     "condition",
@@ -12,7 +12,7 @@
     "covenant"
   ],
   "gloss": "if; whether, or; (in an oath) surely not; (after a negative) except",
-  "summary": "אִם is the Hebrew Bible's commonest \"if\". It sets a condition: in the law's cases (\"and if they blow with one trumpet\", Num 10:4), in Yahweh's covenant (\"if you will indeed obey my voice\", Exo 19:5), in a wish (\"if only you would listen to me\", Psa 81:9), or in a concession (\"though your sins be as scarlet\", Isa 1:18). It also asks: \"whether\", and \"or\" in the second half of a double question (Jos 5:13). In an oath it stands before the curse the speaker leaves unsaid, so \"as I live, if they see the land\" means \"they shall surely not see it\" and אִם לֹא means \"surely\" (Num 14:23, 28; Psa 95:11 with Heb 3:11); after a negative, כִּי אִם is \"but, except\" (Gen 32:27; Mic 6:8). It has no root: no Hebrew verb or noun with these letters gives its sense, and the related languages keep it apart from אֵם \"mother\". Its kin are other particles, Phoenician ʾm, Ugaritic hm and ʾim, Sabaean hm, Arabic ʾin, Syriac ʾen, which share its senses down to the oath, so the entry is keyed by its own consonants.",
+  "summary": "אִם is the Hebrew Bible's commonest \"if\". It sets a condition: in the law's cases (\"and if they blow with one trumpet\", Num 10:4), in Yahweh's covenant (\"if you will indeed obey my voice\", Exo 19:5), in a wish (\"if only you would listen to me\", Psa 81:9), or in a concession (\"though your sins be as scarlet\", Isa 1:18). It also asks: \"whether\", and \"or\" in the second half of a double question (Jos 5:13). In an oath it stands before the curse the speaker leaves unsaid, so \"as I live, if they see the land\" means \"they shall surely not see it\" and אִם לֹא means \"surely\" (Num 14:23, 28; Psa 95:11 with Heb 3:11); after a negative, כִּי אִם is \"but, except\" (Gen 32:27; Mic 6:8). It has no root: no Hebrew verb or noun with these letters gives its sense, and the related languages keep it apart from אֵם \"mother\". Its kin are other particles, Phoenician ʾm, Ugaritic hm and ʾim, Sabaean hm, Arabic ʾin, Syriac ʾen, which share its senses down to the oath, so the entry is keyed by its own consonants. The Syriac אֵנדֵּינ, “but if”, carries the warnings to the churches of Revelation.",
   "words": [
     {
       "lemma": "אִם",
@@ -943,6 +943,38 @@
           ]
         }
       ]
+    },
+    {
+      "lemma": "אֵנדֵּינ",
+      "lang": "syc",
+      "root": "אנ",
+      "pos": "conjunction",
+      "gloss": "but if; otherwise",
+      "summary": "אֶן “if” with דֵּין “but”, written as one word.",
+      "senses": [
+        {
+          "id": "syriac-but-if",
+          "gloss": "but if; (with לָא) otherwise",
+          "definition": "Sets the other case against what has just been urged. In the letters to the churches it brings in what follows refusal: “but if not”, that is, otherwise, “I am coming against you” (2:5, 2:16); “but if you do not wake up, I am coming upon you like a thief” (3:3).",
+          "evidence": [
+            {
+              "ref": "Rev.2.5",
+              "role": "defining"
+            },
+            {
+              "ref": "Rev.2.16",
+              "role": "example"
+            },
+            {
+              "ref": "Rev.3.3",
+              "role": "defining"
+            }
+          ],
+          "kin": [
+            "if"
+          ]
+        }
+      ]
     }
   ],
   "cognates": [
@@ -1185,5 +1217,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13 for Num 10:4 (וְאִם־בְּאַחַת). Root investigation, as asked: (1) No Hebrew verb or noun spelled אמ/אממ/אמה/אמנ gives a sense \"if\" could grow from, as עַל does from עלה. אֵם \"mother\" (a.dx.ab) is excluded because every language that has both keeps them apart: Arabic ʾumm against ʾin, Ugaritic um against hm/ʾim, Akkadian ummu against šumma, Syriac ʾemmā against ʾen; Phoenician spells both ʾm but Krahmalkov files them as separate words. (2) The cognates suggest a pointing particle *hi-m/*hi-n with ʾ~h and m~n alternating (Ugaritic hm beside ʾim; Arabic ʾin, Ṭayyiʾ hin; Sabaean hm and hn; Aramaic hēn), close to Hebrew הֵן \"lo; if\" and הִנֵּה. That is a particle's origin, not a root, so the entry is keyed by its own consonants. Anderson–Moser 2024 also set *ʾim apart from *umm (Hebrew ʾim, Ge'ez ʾemma, Punic ʾm, Ugaritic hm, Aramaic hn); not cited, as a reconstruction. DATABASE FAULT: lexicon_entry files a.du.af (all ~1066 אִם tokens) under root אלצ (BDB's page section, beside אָלַץ \"urge\"), so `lexicon-brief אמ` finds no words; the brief for אלצ has them. Left unclaimed: k.bg.ab (BDB's כִּי אִם sub-entry under כִּי), because the corpus marks every אִם token \"also k.bg.ab\" by spelling, so naming it would count them twice; it belongs with a כִּי entry. Left out: Biblical Aramaic הֵן \"if, whether\" (xe.ai.aa), the Aramaic word doing אִם's work (Dan 3:15; Ezr 5:17; 7:26), because its form answers Hebrew הֵן \"lo; if\" (e.bz.aa; Jer 3:1), and because the corpus's xe.ai.aa count (113) includes Hebrew הֵן \"behold\" tokens by spelling; it should go with a future הֵן entry. The Peshitta word ܐܢ is included as a word of this entry (SEDRA lexeme 176, root ܐܢ; word ids 1356 ܐܢ ×417, 1361 ܕܐܢ ×67, 1364 ܘܐܢ ×196 in the BFBS text), on the m~n correspondence; its verses were checked against SEDRA's BFBS text (Mat 4:3, 6, 9; 12:10; Mrk 10:2; Rom 9:27; Heb 3:7, 15; 4:7). Heb 3:11, 4:3, 4:5 and Mrk 8:12 have ܕܠܐ (word 10863), not ܐܢ, in the oath. Not consulted: Dillmann and Leslau for Ge'ez እመ (cited from Wiktionary only); DULAT for Ugaritic; CAD Š/3 for šumma; Payne Smith for ܐܢ. Segert's page numbers are from the OCR's running heads."
+  "note": "Drafted 2026-11-13 for Num 10:4 (וְאִם־בְּאַחַת). Root investigation, as asked: (1) No Hebrew verb or noun spelled אמ/אממ/אמה/אמנ gives a sense \"if\" could grow from, as עַל does from עלה. אֵם \"mother\" (a.dx.ab) is excluded because every language that has both keeps them apart: Arabic ʾumm against ʾin, Ugaritic um against hm/ʾim, Akkadian ummu against šumma, Syriac ʾemmā against ʾen; Phoenician spells both ʾm but Krahmalkov files them as separate words. (2) The cognates suggest a pointing particle *hi-m/*hi-n with ʾ~h and m~n alternating (Ugaritic hm beside ʾim; Arabic ʾin, Ṭayyiʾ hin; Sabaean hm and hn; Aramaic hēn), close to Hebrew הֵן \"lo; if\" and הִנֵּה. That is a particle's origin, not a root, so the entry is keyed by its own consonants. Anderson–Moser 2024 also set *ʾim apart from *umm (Hebrew ʾim, Ge'ez ʾemma, Punic ʾm, Ugaritic hm, Aramaic hn); not cited, as a reconstruction. DATABASE FAULT: lexicon_entry files a.du.af (all ~1066 אִם tokens) under root אלצ (BDB's page section, beside אָלַץ \"urge\"), so `lexicon-brief אמ` finds no words; the brief for אלצ has them. Left unclaimed: k.bg.ab (BDB's כִּי אִם sub-entry under כִּי), because the corpus marks every אִם token \"also k.bg.ab\" by spelling, so naming it would count them twice; it belongs with a כִּי entry. Left out: Biblical Aramaic הֵן \"if, whether\" (xe.ai.aa), the Aramaic word doing אִם's work (Dan 3:15; Ezr 5:17; 7:26), because its form answers Hebrew הֵן \"lo; if\" (e.bz.aa; Jer 3:1), and because the corpus's xe.ai.aa count (113) includes Hebrew הֵן \"behold\" tokens by spelling; it should go with a future הֵן entry. The Peshitta word ܐܢ is included as a word of this entry (SEDRA lexeme 176, root ܐܢ; word ids 1356 ܐܢ ×417, 1361 ܕܐܢ ×67, 1364 ܘܐܢ ×196 in the BFBS text), on the m~n correspondence; its verses were checked against SEDRA's BFBS text (Mat 4:3, 6, 9; 12:10; Mrk 10:2; Rom 9:27; Heb 3:7, 15; 4:7). Heb 3:11, 4:3, 4:5 and Mrk 8:12 have ܕܠܐ (word 10863), not ܐܢ, in the oath. Not consulted: Dillmann and Leslau for Ge'ez እመ (cited from Wiktionary only); DULAT for Ugaritic; CAD Š/3 for šumma; Payne Smith for ܐܢ. Segert's page numbers are from the OCR's running heads.\n\nSyriac added 2026-12-01 for Revelation: אֵנדֵּינ “but if” (SEDRA lexeme 177, root 130 אנ; Rev 2:16, 2:5, 3:3)."
 }

@@ -3,9 +3,9 @@
   "root": "קבל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "gloss": "correspond, accept",
-  "summary": "To stand in matching positions. Loops on one curtain edge face those on the other. In the Piel the verb means accepting a gift or undertaking an obligation.",
+  "summary": "To stand in matching positions. Loops on one curtain edge face those on the other. In the Piel the verb means accepting a gift or undertaking an obligation. With מֵן, the Syriac קֻובֿלָא is from afar (Rev 18:10, 15).",
   "words": [
     {
       "lemma": "קָבַל",
@@ -367,8 +367,36 @@
           ]
         }
       ]
+    },
+    {
+      "lemma": "קֻובֿלָא",
+      "lang": "syc",
+      "pos": "noun",
+      "gender": "m",
+      "gloss": "what is over against; (מֵן קבֻֿול) from afar",
+      "senses": [
+        {
+          "id": "syriac-from-afar",
+          "gloss": "(with מֵן) from afar, at a distance",
+          "definition": "With מֵן, from over against: at a distance. The kings and merchants who grew rich from Babylon stand at a distance for fear of her torment and lament her.",
+          "evidence": [
+            {
+              "ref": "Rev.18.10",
+              "role": "defining"
+            },
+            {
+              "ref": "Rev.18.15",
+              "role": "example"
+            }
+          ],
+          "kin": [
+            "syriac-opposite"
+          ]
+        }
+      ]
     }
   ],
   "cognates": [],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Syriac added 2026-12-01 for Revelation: קֻובֿלָא “far away, opposite” (SEDRA lexeme 2729, root 1615 קבל; Rev 18:10, 18:15)."
 }

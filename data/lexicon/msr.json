@@ -5,7 +5,7 @@
   "created": "2026-11-29",
   "updated": "2026-12-01",
   "gloss": "hand over",
-  "summary": "The passive verb describes soldiers supplied for service. The active verb describes leading Israel into a breach of faith at Peor.",
+  "summary": "The passive verb describes soldiers supplied for service. The active verb describes leading Israel into a breach of faith at Peor. In Syriac the verb is to accuse, and מָסֻורָא the accuser of the brothers (Rev 12:10).",
   "words": [
     {
       "lemma": "מָסַר",
@@ -93,8 +93,38 @@
         }
       ],
       "summary": "The connection between the Syriac senses and the Hebrew verb for handing over is uncertain."
+    },
+    {
+      "lemma": "מָסֻורָא",
+      "lang": "syc",
+      "pos": "noun",
+      "gender": "m",
+      "gloss": "accuser",
+      "summary": "An agent noun of the Syriac מסַר, accuse.",
+      "senses": [
+        {
+          "id": "syriac-accuser",
+          "gloss": "accuser",
+          "definition": "One who lays charges against another. The accuser of the brothers, who accused them day and night before God, is cast down, as the adversary stands at Joshua’s right hand to accuse him.",
+          "evidence": [
+            {
+              "ref": "Rev.12.10",
+              "role": "defining"
+            },
+            {
+              "ref": "Zec.3.1",
+              "role": "example",
+              "note": "The adversary (הַשָּׂטָן) stands at his right hand to accuse him (לְשִׂטְנוֹ)."
+            }
+          ],
+          "kin": [
+            "syriac-accuse"
+          ]
+        }
+      ]
     }
   ],
   "cognates": [],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Syriac added 2026-12-01 for Revelation: מָסֻורָא “accuser, informer” (SEDRA lexeme 1819, root 1088 מסר; Rev 12:10)."
 }

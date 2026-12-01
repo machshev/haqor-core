@@ -3,9 +3,9 @@
   "root": "חמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
-  "gloss": "heat, sweep",
-  "summary": "Matthew describes the heat borne by workers and the heat that withers a young plant. A verb of the same spelling describes a swept house. Its connection with heat is unclear.",
+  "updated": "2026-12-01",
+  "gloss": "heat, hot; sweep",
+  "summary": "Matthew describes the heat borne by workers and the heat that withers a young plant. A verb of the same spelling describes a swept house. Its connection with heat is unclear. The adjective חַמִימָא is hot, as Laodicea is not (Rev 3:15–16).",
   "words": [
     {
       "lemma": "חֻומָא",
@@ -78,8 +78,37 @@
           ]
         }
       ]
+    },
+    {
+      "lemma": "חַמִימָא",
+      "lang": "syc",
+      "sedra_root": 637,
+      "pos": "adjective",
+      "gloss": "hot",
+      "senses": [
+        {
+          "id": "syriac-hot",
+          "gloss": "hot",
+          "definition": "Hot, set against cold and lukewarm. Laodicea is neither cold nor hot, and it would be fitting that it be one or the other; being lukewarm, it is about to be vomited out.",
+          "evidence": [
+            {
+              "ref": "Rev.3.15",
+              "role": "defining"
+            },
+            {
+              "ref": "Rev.3.16",
+              "role": "defining"
+            }
+          ],
+          "kin": [
+            "syriac-heat",
+            "syriac-grow-hot"
+          ]
+        }
+      ]
     }
   ],
   "cognates": [],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Syriac added 2026-12-01 for Revelation: חַמִימָא “hot” (SEDRA lexeme 1061, root 637 חמ; Rev 3:15, 3:16)."
 }

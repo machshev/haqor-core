@@ -3,9 +3,9 @@
   "root": "נכס",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "gloss": "riches, possessions",
-  "summary": "Property of value. Joshua speaks of the returning tribes’ riches alongside their livestock, metals and clothing.",
+  "summary": "Property of value. Joshua speaks of the returning tribes’ riches alongside their livestock, metals and clothing. The Lamb is the one slaughtered, נכִֿיסָא (Rev 5:6, 12).",
   "words": [
     {
       "lemma": "נֶכֶס",
@@ -147,8 +147,41 @@
           ]
         }
       ]
+    },
+    {
+      "lemma": "נכִֿיסָא",
+      "lang": "syc",
+      "pos": "adjective",
+      "gloss": "slaughtered",
+      "summary": "The passive participle of נכַֿס, slaughter.",
+      "senses": [
+        {
+          "id": "syriac-slaughtered",
+          "gloss": "slaughtered",
+          "definition": "Killed as a sacrifice is killed. John sees a Lamb standing as though slaughtered, and the living creatures and elders call the Lamb that was slaughtered worthy, as Isaiah’s servant is led like a lamb to the slaughter.",
+          "evidence": [
+            {
+              "ref": "Rev.5.6",
+              "role": "defining"
+            },
+            {
+              "ref": "Rev.5.12",
+              "role": "defining"
+            },
+            {
+              "ref": "Isa.53.7",
+              "role": "example",
+              "note": "Like a lamb led to the slaughter (לַטֶּבַח)."
+            }
+          ],
+          "kin": [
+            "syriac-peal-slaughter"
+          ]
+        }
+      ]
     }
   ],
   "cognates": [],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Syriac added 2026-12-01 for Revelation: נכִֿיסָא “slaughtered” (SEDRA lexeme 3538, root 1177 נכס; Rev 5:12, 5:6)."
 }

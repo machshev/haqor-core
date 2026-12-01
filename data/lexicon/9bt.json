@@ -3,8 +3,8 @@
   "root": "צבת",
   "status": "draft",
   "created": "2026-11-30",
-  "gloss": "bundles of stalks",
-  "summary": "The reapers have gathered the cut stalks into bundles. Boaz wants Ruth to be able to glean even from grain his men have already collected.",
+  "gloss": "bundles of stalks; (Syriac) adorn",
+  "summary": "The reapers have gathered the cut stalks into bundles. Boaz wants Ruth to be able to glean even from grain his men have already collected. The Syriac verb is to adorn, and the new Jerusalem comes down adorned as a bride (Rev 21:2).",
   "words": [
     {
       "lemma": "צְבָתִים",
@@ -104,7 +104,36 @@
           ]
         }
       ]
+    },
+    {
+      "lemma": "מצַבֿתָּא",
+      "lang": "syc",
+      "pos": "adjective",
+      "gloss": "adorned",
+      "summary": "The passive participle of the pael צבת, adorn.",
+      "senses": [
+        {
+          "id": "syriac-adorned",
+          "gloss": "adorned",
+          "definition": "Made ready with ornament. The new Jerusalem comes down from God prepared like a bride adorned for her husband, as the bride of Isaiah adorns herself with her jewels.",
+          "evidence": [
+            {
+              "ref": "Rev.21.2",
+              "role": "defining"
+            },
+            {
+              "ref": "Isa.61.10",
+              "role": "example",
+              "note": "As a bride adorns herself (תַּעְדֶּה) with her jewels."
+            }
+          ],
+          "kin": [
+            "syriac-adorn"
+          ]
+        }
+      ]
     }
   ],
-  "updated": "2026-12-01"
+  "updated": "2026-12-01",
+  "note": "Syriac added 2026-12-01 for Revelation: מצַבֿתָּא “adorned” (SEDRA lexeme 3522, root 1575 צבת; Rev 21:2)."
 }

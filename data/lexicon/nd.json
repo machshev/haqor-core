@@ -3,9 +3,9 @@
   "root": "נד",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
-  "gloss": "shake",
-  "summary": "To move the head back and forth as a gesture of derision.",
+  "updated": "2026-12-01",
+  "gloss": "shake; earthquake",
+  "summary": "To move the head back and forth as a gesture of derision. Its noun נַודָּא is the earthquake of Revelation’s judgments (Rev 6:12; 16:18).",
   "words": [
     {
       "lemma": "נד",
@@ -58,8 +58,51 @@
           ]
         }
       ]
+    },
+    {
+      "lemma": "נַודָּא",
+      "lang": "syc",
+      "sedra_root": 1147,
+      "pos": "noun",
+      "gender": "m",
+      "gloss": "earthquake",
+      "summary": "A noun of the root’s shaking.",
+      "senses": [
+        {
+          "id": "syriac-earthquake",
+          "gloss": "earthquake",
+          "definition": "A shaking of the earth, with the thunder and lightning of God’s judgments. A great earthquake comes at the sixth seal; at the censer cast on the earth, at the opening of the temple and at the seventh bowl there are thunders, voices, lightnings and an earthquake, the greatest since men were on the earth, as Yahweh visits with thunder and earthquake.",
+          "evidence": [
+            {
+              "ref": "Rev.6.12",
+              "role": "defining"
+            },
+            {
+              "ref": "Rev.8.5",
+              "role": "example"
+            },
+            {
+              "ref": "Rev.11.19",
+              "role": "example"
+            },
+            {
+              "ref": "Rev.16.18",
+              "role": "defining"
+            },
+            {
+              "ref": "Isa.29.6",
+              "role": "example",
+              "note": "Visited by Yahweh of hosts with thunder and earthquake (רַעַשׁ) and great noise."
+            }
+          ],
+          "kin": [
+            "syriac-shake"
+          ]
+        }
+      ]
     }
   ],
   "cognates": [],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Syriac added 2026-12-01 for Revelation: נַודָּא “earthquake” (SEDRA lexeme 1923, root 1147 נד; Rev 11:19, 16:18, 6:12, 8:5)."
 }

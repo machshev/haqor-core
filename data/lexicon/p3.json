@@ -3,9 +3,9 @@
   "root": "פע",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "gloss": "wound",
-  "summary": "To injure in a physical attack. The sons of Sceva flee wounded after the man overpowers them.",
+  "summary": "To injure in a physical attack. The sons of Sceva flee wounded after the man overpowers them. The beast’s head is as though wounded to death (Rev 13:3).",
   "words": [
     {
       "lemma": "פַּע",
@@ -31,8 +31,32 @@
           ]
         }
       ]
+    },
+    {
+      "lemma": "פּעִיעָא",
+      "lang": "syc",
+      "pos": "adjective",
+      "gloss": "wounded, battered",
+      "summary": "The passive participle of פַּע, wound.",
+      "senses": [
+        {
+          "id": "syriac-wounded",
+          "gloss": "wounded, battered",
+          "definition": "Struck with a wound. One of the beast’s heads is as though battered to death, and its deadly wound is healed.",
+          "evidence": [
+            {
+              "ref": "Rev.13.3",
+              "role": "defining"
+            }
+          ],
+          "kin": [
+            "syriac-wound"
+          ]
+        }
+      ]
     }
   ],
   "cognates": [],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Syriac added 2026-12-01 for Revelation: פּעִיעָא “wounded” (SEDRA lexeme 3519, root 1514 פע; Rev 13:3)."
 }

@@ -3,9 +3,9 @@
   "root": "זככ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
-  "gloss": "pure",
-  "summary": "Free of admixture or impurity, as required of the oil for the lamp and the sacred incense.",
+  "updated": "2026-12-01",
+  "gloss": "pure; glass",
+  "summary": "Free of admixture or impurity, as required of the oil for the lamp and the sacred incense. The Syriac זגֻֿוגִֿיתָֿא is the glass of the sea before the throne and of the city’s gold (Rev 4:6; 21:18).",
   "words": [
     {
       "lemma": "זַךְ",
@@ -101,8 +101,51 @@
           ]
         }
       ]
+    },
+    {
+      "lemma": "זגֻֿוגִֿיתָֿא",
+      "lang": "syc",
+      "root": "זגוגא",
+      "pos": "noun",
+      "gender": "f",
+      "gloss": "glass",
+      "summary": "The Hebrew זְכוּכִית in Syriac, with g for k.",
+      "senses": [
+        {
+          "id": "syriac-glass",
+          "gloss": "glass",
+          "definition": "Glass, clear and bright. Before the throne is a sea of glass like crystal, mingled with fire, where the victors stand; the city is pure gold like pure glass, and its street gold like transparent glass. Job sets glass beside gold as what cannot equal wisdom.",
+          "evidence": [
+            {
+              "ref": "Rev.4.6",
+              "role": "defining"
+            },
+            {
+              "ref": "Rev.15.2",
+              "role": "example"
+            },
+            {
+              "ref": "Rev.21.18",
+              "role": "defining"
+            },
+            {
+              "ref": "Rev.21.21",
+              "role": "example"
+            },
+            {
+              "ref": "Job.28.17",
+              "role": "example",
+              "note": "Gold and glass (וּזְכוֹכִית) cannot equal it."
+            }
+          ],
+          "kin": [
+            "glass-crystal"
+          ]
+        }
+      ]
     }
   ],
   "cognates": [],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Syriac added 2026-12-01 for Revelation: זגֻֿוגִֿיתָֿא “glass” (SEDRA lexeme 841, root 539 זגוגא; Rev 15:2, 21:18, 21:21, 4:6)."
 }

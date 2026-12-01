@@ -3,9 +3,9 @@
   "root": "סמק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "gloss": "red",
-  "summary": "Having the color of the sky from which the observers forecast the weather.",
+  "summary": "Having the color of the sky from which the observers forecast the weather. The adjective סֻומָקָא is the red horse and the scarlet beast (Rev 6:4; 17:3).",
   "words": [
     {
       "lemma": "סמַק",
@@ -35,8 +35,40 @@
           ]
         }
       ]
+    },
+    {
+      "lemma": "סֻומָקָא",
+      "lang": "syc",
+      "pos": "adjective",
+      "gloss": "red, scarlet",
+      "senses": [
+        {
+          "id": "syriac-red-scarlet",
+          "gloss": "red, scarlet",
+          "definition": "Red in colour. A red horse goes out at the second seal to take peace from the earth, as Zechariah’s first chariot has red horses; the woman sits on a scarlet beast.",
+          "evidence": [
+            {
+              "ref": "Rev.6.4",
+              "role": "defining"
+            },
+            {
+              "ref": "Rev.17.3",
+              "role": "defining"
+            },
+            {
+              "ref": "Zec.6.2",
+              "role": "example",
+              "note": "In the first chariot red (אֲדֻמִּים) horses."
+            }
+          ],
+          "kin": [
+            "syriac-red"
+          ]
+        }
+      ]
     }
   ],
   "cognates": [],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Syriac added 2026-12-01 for Revelation: סֻומָקָא “red” (SEDRA lexeme 2158, root 1290 סמק; Rev 17:3, 6:4)."
 }

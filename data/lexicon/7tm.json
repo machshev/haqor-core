@@ -3,9 +3,9 @@
   "root": "חתמ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "gloss": "signet, seal",
-  "summary": "Both nouns designate Judah’s personal seal. Tamar requests it as a pledge and later presents it to establish its owner’s identity. The verb describes an opening sealed by a discharge.",
+  "summary": "Both nouns designate Judah’s personal seal. Tamar requests it as a pledge and later presents it to establish its owner’s identity. The verb describes an opening sealed by a discharge. The sealed of Israel are חתִֿימֵא (Rev 7:4, 8).",
   "words": [
     {
       "lemma": "חֹתֶמֶת",
@@ -149,8 +149,36 @@
           ]
         }
       ]
+    },
+    {
+      "lemma": "חתִֿימָא",
+      "lang": "syc",
+      "pos": "adjective",
+      "gloss": "sealed",
+      "summary": "The passive participle of חתַֿמ, used as a noun: those who are sealed.",
+      "senses": [
+        {
+          "id": "syriac-sealed",
+          "gloss": "sealed",
+          "definition": "Marked with a seal. John hears the number of the sealed, a hundred and forty-four thousand from all the tribes of Israel, twelve thousand sealed from each, after the servants of God are sealed on their foreheads.",
+          "evidence": [
+            {
+              "ref": "Rev.7.4",
+              "role": "defining"
+            },
+            {
+              "ref": "Rev.7.8",
+              "role": "example"
+            }
+          ],
+          "kin": [
+            "syriac-seal"
+          ]
+        }
+      ]
     }
   ],
   "cognates": [],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Syriac added 2026-12-01 for Revelation: חתִֿימָא “sealed” (SEDRA lexeme 3495, root 699 חתמ; Rev 7:4, 7:8)."
 }
