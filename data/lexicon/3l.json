@@ -3,31 +3,70 @@
   "root": "על",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
-  "gloss": "windstorm",
-  "summary": "A violent rush of wind. Waves break over the boat as the storm comes up.",
+  "updated": "2026-12-01",
+  "gloss": "windstorm, gust",
+  "summary": "A violent, sudden wind: the storm on the lake that sent the waves into the boat (Mrk 4:37; Luk 8:23), the storm-wind that drove Paul’s ship (Act 27:14), and the gust that drives clouds before it (2Pe 2:17). The word, the Peshitta’s עַלעָלָא, is formed by doubling ע־ל; Jewish Aramaic has the same word for a storm. Nothing in its verses ties it to עלה “go up” or to עלל “enter, glean”, which are spelled with the same letters, so its link to either is not established.",
   "words": [
     {
       "lemma": "עַלעָלָא",
       "lang": "syc",
       "pos": "noun",
       "sedra_root": 1384,
-      "gloss": "windstorm",
+      "gloss": "windstorm, gust",
       "senses": [
         {
           "id": "syriac-windstorm",
           "gloss": "windstorm",
-          "definition": "A violent rush of wind. Waves break over the boat as the storm comes up.",
+          "definition": "A violent, sudden wind that raises waves on the sea and drives ships and clouds before it.",
           "evidence": [
             {
               "ref": "Mrk.4.37",
-              "role": "defining"
+              "role": "defining",
+              "note": "עַלעָלָא רַבּתָא וְרוּחָא: a great storm and wind, the waves falling into the boat until it was near to filling."
+            },
+            {
+              "ref": "Luk.8.23",
+              "role": "defining",
+              "note": "עַלעָלָא דְּרוּחָא, “a storm of wind”, on the lake, and the boat near to sinking."
+            },
+            {
+              "ref": "Act.27.14",
+              "note": "מַשבָא דְּעַלעָלָא, “a blast of storm-wind”, called Euroclydon, strikes the ship."
+            },
+            {
+              "ref": "2Pe.2.17",
+              "note": "Of the false teachers: wells without water, clouds driven by a gust (מֵן עַלעָלָא)."
             }
           ]
+        }
+      ],
+      "summary": "Four uses, all in the Peshitta, all of a violent wind; its tie to the roots עלה and עלל is not clear.",
+      "cognate_ids": [
+        "arc-alala"
+      ]
+    }
+  ],
+  "cognates": [
+    {
+      "id": "arc-alala",
+      "lang": "arc",
+      "form": "עַלְעוֹלָא",
+      "translit": "ʿalʿōlā",
+      "gloss": "storm-wind, whirlwind; (figuratively) misfortune",
+      "relation": "cognate",
+      "note": "The Targums use it for storms (Targum Isaiah 29:6; Targum Jeremiah 4:13). The same doubled root gives a verb of the wind driving or hurling things about, as when it casts vines over standing grain.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עַלְעוֹל (ch.), P00832; verb עלְעִל, P00835"
         }
       ]
     }
   ],
-  "cognates": [],
-  "doctrine": []
+  "doctrine": [],
+  "tags": [
+    "wind",
+    "weather"
+  ],
+  "note": "The Peshitta’s storm-noun has its own SEDRA root (1384, ܥܠ, lexemes 2334 verb ܥܠܥܠ “toss, shake”, not found in the Peshitta NT, and 2335 ܥܠܥܠܐ), apart from root 1378 ܥܠ “enter” (in the עלל entry), so it stands in an entry of its own keyed על. Its four Peshitta tokens are Mrk 4:37, Luk 8:23, Act 27:14, 2Pe 2:17 (Mat 8:24 has זַועָא instead). Jastrow calls the Hebrew verb עִלְעֵל a reduplication of עָלַל; that would join this word to the עלל entry (whose Arabic ġalla “make enter” is not obviously “storm”), but no verse shows it, so the entry stays apart and says the link is not established. Arabic not found in Lane under علعل or غلغل. Payne Smith not checked."
 }
