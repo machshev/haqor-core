@@ -298,6 +298,15 @@ of the article for טעא.
 [1 John verse reviews](../Haqor-Review/peshitta/62) ·
 [1 John missing-entry report](../../doc/lexicon/1-john-missing-entries.tsv)
 
+2 John has 13 verse reviews in one chapter. Each of its 216 English spans
+selects one Aramaic word, and all 197 source positions give the pointed
+surface, contextual English, root, lemma, article ID and zero-based word
+index. The report lists three missing targets at four positions: new root
+articles for the Greek loans antichrist (1:7) and paper (1:12), and a
+Syriac name article for Kuria (1:1, 1:5).
+[2 John verse reviews](../Haqor-Review/peshitta/63) ·
+[2 John missing-entry report](../../doc/lexicon/2-john-missing-entries.tsv)
+
 Current coverage: Matthew 1-28, Mark 1-16, Luke 1-24, John 1-21, Acts 1-28, Romans 1-16, 1 Corinthians 1-16, 2 Corinthians 1-13, Galatians 1-6, Ephesians 1-6, Philippians 1-4, Colossians 1-4, 1 Thessalonians 1-5, 2 Thessalonians 1-3, 1 Timothy 1-6, 2 Timothy 1-4, Titus 1-3, Philemon, Hebrews 1-13, James 1-5, 1 Peter 1-5, 2 Peter 1-3, 1 John 1-5, 2 John, 3 John, Jude, and Revelation 1-22
 (7,958 of 7,958 Peshitta verses; 0 remain). All Peshitta verses are translated and linked.
 All Peshitta verses use the reviewed, linked source; none requires the
@@ -13655,6 +13664,35 @@ Source checks for 1 John 5:
 
 </details>
 
+2 John chapter review notes
+
+- Every English span in 2 John selects one Aramaic word; the seven shared
+  spans kept by the earlier review and their ledger exceptions are gone.
+  Where one source word yields separated English pieces, such as do … not,
+  that … in it or to write … to do so (1:12), both pieces point to the
+  same owner.
+- La hwa is it is … not, as in 1 John: and it is not I alone (1:1) and it
+  is not as a new commandment I write to you (1:5).
+- Anticipatory suffixes have their own English: who know it — the truth
+  (1:1) and into it — into the world (1:7), as in 1 John 2:21 and 4:1.
+- Possessives follow 1 John: d-ith hwa lan is which we had (1:5, as 1 John
+  2:7), with we on the dative and had on the auxiliary; ith leh is he has
+  (1:9, as 1 John 5:10). In 1:12 ith hwa li is there were … for me.
+- The greeting sh'el shlam in 1:13 is ask after your peace, as in 1 Peter
+  5:13, where it was send greetings to you.
+- Plural children (1:1, 1:4, 1:13) link to the plural lemma in bnh#10, as
+  in the other books; the singular Son (1:3, 1:9) links to br#6.
+- Three targets are not yet in the lexicon: the Greek loans antichrist,
+  אַנטִיכֿרִיסטָוס (1:7, SEDRA 188), and paper, כַּרטִיסָא (1:12, SEDRA
+  1590), each pointing to slot 0 of a new root article keyed by SEDRA's
+  root, and the name Kuria, קֻורִיַא (1:1, 1:5, SEDRA 2779), pointing to a
+  new Syriac name article. The Peshitta transliterates κυρία here, and
+  Murdock reads it as a name; SEDRA glosses it lady, so whether it is a
+  name or the title lady stays open. The report records all three.
+
+<details>
+<summary>Earlier 2 John translation notes, before the single-word alignment review</summary>
+
 Source checks for 2 John 1:
 
 - All 13 verses, 197 ordered source words and 25 original shared spans
@@ -13746,6 +13784,8 @@ Source checks for 2 John 1:
   adjective reordered into its noun phrase and individually linked.
   Murdock's extra grace sentence has no words in this export and is not
   supplied. Amen retains the final source word.
+
+</details>
 
 Source checks for 3 John 1:
 
