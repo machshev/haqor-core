@@ -236,6 +236,16 @@ Artemas, Nicopolis and Zenas use the names as provisional filing keys.
 [Titus verse reviews](../Haqor-Review/peshitta/56) ·
 [Titus missing-entry report](../../doc/lexicon/titus-missing-entries.tsv)
 
+Philemon’s 25 verse reviews link all 294 English spans to individual Aramaic
+words. All 277 source positions have a root, dictionary form, article ID
+and zero-based lexeme index. Two name articles still need to be written,
+one for Philemon (1:1) and one for Apphia (1:2). Each uses its Syriac
+name as a provisional filing key at index zero. The Philemon article
+follows SEDRA’s dictionary spelling פילימונ. The verse preserves the
+shorter spelling פילמונ after the preposition.
+[Philemon verse reviews](../Haqor-Review/peshitta/57) ·
+[Philemon missing-entry report](../../doc/lexicon/philemon-missing-entries.tsv)
+
 Current coverage: Matthew 1-28, Mark 1-16, Luke 1-24, John 1-21, Acts 1-28, Romans 1-16, 1 Corinthians 1-16, 2 Corinthians 1-13, Galatians 1-6, Ephesians 1-6, Philippians 1-4, Colossians 1-4, 1 Thessalonians 1-5, 2 Thessalonians 1-3, 1 Timothy 1-6, 2 Timothy 1-4, Titus 1-3, Philemon, Hebrews 1-13, James 1-5, 1 Peter 1-5, 2 Peter 1-3, 1 John 1-5, 2 John, 3 John, Jude, and Revelation 1-22
 (7,958 of 7,958 Peshitta verses; 0 remain). All Peshitta verses are translated and linked.
 All Peshitta verses use the reviewed, linked source; none requires the
