@@ -3,7 +3,7 @@
   "created": "2026-11-15",
   "root": "צוה",
   "status": "draft",
-  "updated": "2026-11-15",
+  "updated": "2026-12-01",
   "tags": [
     "command",
     "law",
@@ -13,7 +13,7 @@
     "creation"
   ],
   "gloss": "command, charge; appoint; commandment",
-  "summary": "צִוָּה is to lay a charge on someone: one who has the right to be obeyed tells another what he is to do or not to do, and the other is then bound to do it. Its first use is Yahweh God's charge to the man in the garden (Gen 2:16), and most of its uses are Yahweh's: what he commanded Moses, the covenant he commanded Israel, the creation that stood when he commanded (Psa 33:9), the ravens, the clouds and the blessing that go where he orders. A father charges his sons, a king his servants, a dying man his house; to charge a man over a people is to appoint him its ruler (1Sa 13:14). מִצְוָה is the thing commanded: a king's or a father's order, and above all the commandments of Yahweh, which Israel is to keep and do, set beside his statutes, judgments, testimonies and law. צַו is a single precept (Isa 28:10), and צִיּוּן is a marker of stones set up by a road or a grave, as Arabic ṣuwwa is; Arabic waṣṣā “enjoin, charge”, with the first two consonants in the other order, has the verb's sense.",
+  "summary": "צִוָּה is to lay a charge on someone: one who has the right to be obeyed (a father, a king, a dying man to his house) tells another what he is to do or not to do, and the other is then bound to do it; to charge a man over a people is to appoint him its ruler (1Sa 13:14). Its first use is Yahweh God's charge to the man in the garden (Gen 2:16), and most of its uses are Yahweh's: what he commanded Moses, the covenant he commanded Israel, the creation that stood when he commanded (Psa 33:9), the ravens, the clouds and the blessing that go where he orders. מִצְוָה is the thing commanded: a king's or a father's order, and above all the commandments of Yahweh, which Israel is to keep and do, set beside his statutes, judgments, testimonies and law. צַו is a single precept (Isa 28:13); צִיּוּן, a marker set up by a road or over a grave, as Arabic ṣuwwa is, has no clear tie to “command”; and Arabic waṣṣā “enjoin, charge”, with the first two consonants in the other order, has the verb's sense.",
   "words": [
     {
       "lemma": "צִוָּה",
@@ -26,7 +26,7 @@
         "ar-wassa",
         "ar-wasiyya"
       ],
-      "summary": "Close to five hundred times, only in the piel and its passive, the pual. The one charged is its object (“Yahweh commanded Moses”), or stands after עַל, אֶל or לְ; the thing charged follows as speech (“saying”), as an infinitive, or as a second object (“the covenant which he commanded you”). Four tokens counted with the verb are the noun צַו of Isa 28:10, 13, spelled like the imperative.",
+      "summary": "Close to five hundred times, only in the piel and its passive, the pual. The one charged is its object (“Yahweh commanded Moses”), or stands after עַל, אֶל or לְ; the thing charged follows as speech (“saying”), as an infinitive, or as a second object (“the covenant which he commanded you”).",
       "stems": [
         {
           "stem": "piel",
@@ -378,7 +378,7 @@
           "evidence": [
             {
               "source": "macula-lxx",
-              "locator": "Exo.39.1, כַּאֲשֶׁר צִוָּה יַהְוֶה → καθάπερ συνέταξεν κύριος; συντάσσω renders the verb ×85"
+              "locator": "Exo.39.1, כַּאֲשֶׁר צִוָּה יַהְוֶה → καθὰ συνέταξεν κύριος; συντάσσω renders the verb ×85"
             },
             {
               "ref": "Mat.27.10",
@@ -1113,7 +1113,7 @@
         "ar-wassa",
         "ar-wasiyya"
       ],
-      "summary": "Nine times in two places only: eight in the saying of Isa 28:10, repeated in verse 13, and once in Hos 5:11. Half the tokens counted under it are the verb's imperative צַו (“command!”, Lev 6:2), spelled alike. Its meaning rests on Isa 28:13, where it is a piece of “the word of Yahweh”; Hos 5:11 is too short to fix a sense by itself.",
+      "summary": "Nine times in two places only: eight in the saying of Isa 28:10, repeated in verse 13, and once in Hos 5:11. The verb's imperative צַו (“command!”, Lev 6:2) is spelled alike. Its meaning rests on Isa 28:13, where it is a piece of “the word of Yahweh”; Hos 5:11 is too short to fix a sense by itself.",
       "senses": [
         {
           "id": "precept",
@@ -1458,5 +1458,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-15. Root key צוה as the brief keys it; no other entry has it. BDB's zero-token cross-references m.dc.ag, r.av.ah and r.bt.af are left out. The verb's lemma is given as the piel צִוָּה, since it has no qal. Shared tokens: the eight צַו of Isa 28:10, 13 without the preposition are counted under both r.az.aa and r.az.ad (four each way in the brief), and nine imperatives צַו of the verb (Lev 6:2; 24:2; Num 5:2; 28:2; 34:2; 35:2; Deu 2:4; 2Ki 20:1; Isa 38:1) are counted under r.az.ad by spelling; the noun's own uses are nine (Isa 28:10, 13 eight times, Hos 5:11). Jdg 13:14 צִוִּיתִיהָ has no stem in the corpus; it is piel. No personal name is formed from the root in names.jsonl. צִיּוֹן (Zion) is left out: its derivation is not known, and it is a place. Cognates: Arabic waṣṣā is recorded as cognate although its first two consonants stand in the other order; the reviewer should decide whether that should be `possible` (the support balance of the verb, מִצְוָה and צַו rests on it). Leads not followed, no locator verified: Syriac ṣwāyā “heap of stones” (Payne Smith); Jewish Aramaic צַוָּאָה “will, testament” (not found as a headword in the vendored Jastrow); the Aramaic metathesis parallel חוה / Arabic waḥā; Sabaic wṣy (Biella, not found in the OCR); Ugaritic and Phoenician not properly searched: only a headword grep of Krahmalkov’s OCR, which found nothing; Segert and Fisher still to check. The Greek forms quoted from Mat 15:4, Mat 27:10, Jhn 14:31 and the Septuagint of Exo 39:1 were written from memory and need checking against the texts. The Peshitta has no word of this root (it uses pqd, ܦܘܩܕܢܐ). Open questions: (1) Hos 5:11 צָו: read here as a command of men, by context only; the Septuagint read another word (“vanities”); (2) whether Isa 28:10 is the scoffers' mockery or the prophet's own words does not change the sense given, which rests on verse 13; (3) the tie of צִיּוּן to “command” is unexplained; (4) the σημεῖον rendering cites Mat 24:30 only as an instance of the Greek word; (5) doctrine items son-of-god and commandments-of-men are reasoned conclusions to review."
+  "note": "Drafted 2026-11-15. Root key צוה as the brief keys it; no other entry has it. BDB's zero-token cross-references m.dc.ag, r.av.ah and r.bt.af are left out. The verb's lemma is given as the piel צִוָּה, since it has no qal. Shared tokens: the eight צַו of Isa 28:10, 13 without the preposition are counted under both r.az.aa and r.az.ad (four each way in the brief), and nine imperatives צַו of the verb (Lev 6:2; 24:2; Num 5:2; 28:2; 34:2; 35:2; Deu 2:4; 2Ki 20:1; Isa 38:1) are counted under r.az.ad by spelling; the noun's own uses are nine (Isa 28:10, 13 eight times, Hos 5:11). Jdg 13:14 צִוִּיתִיהָ has no stem in the corpus; it is piel. No personal name is formed from the root in names.jsonl. צִיּוֹן (Zion) is left out: its derivation is not known, and it is a place. Cognates: Arabic waṣṣā is recorded as cognate although its first two consonants stand in the other order; the reviewer should decide whether that should be `possible` (the support balance of the verb, מִצְוָה and צַו rests on it). Leads not followed, no locator verified: Syriac ṣwāyā “heap of stones” (Payne Smith); Jewish Aramaic צַוָּאָה “will, testament” (not found as a headword in the vendored Jastrow); the Aramaic metathesis parallel חוה / Arabic waḥā; Sabaic wṣy (Biella, not found in the OCR); Ugaritic and Phoenician not properly searched: only a headword grep of Krahmalkov’s OCR, which found nothing; Segert and Fisher still to check. The Greek forms quoted from Mat 15:4, Mat 27:10, Jhn 14:31 were checked against the app's Greek text (2026-12-01; Mat 15:4 ἐνετείλατο is that text's reading, where other editions have εἶπεν), and the Septuagint of Exo 39:1 against MACULA (καθὰ συνέταξεν, corrected from καθάπερ). The Peshitta has no word of this root (it uses pqd, ܦܘܩܕܢܐ). Open questions: (1) Hos 5:11 צָו: read here as a command of men, by context only; the Septuagint read another word (“vanities”); (2) whether Isa 28:10 is the scoffers' mockery or the prophet's own words does not change the sense given, which rests on verse 13; (3) the tie of צִיּוּן to “command” is unexplained; (4) the σημεῖον rendering cites Mat 24:30 only as an instance of the Greek word; (5) doctrine items son-of-god and commandments-of-men are reasoned conclusions to review."
 }
