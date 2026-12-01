@@ -999,6 +999,18 @@ pub struct LexiconGap {
     pub verse: u8,
 }
 
+/// One of the roots a Haqor name entry is formed from: a compound name has
+/// one per element (אֲחִירָם: אחה "brother" and רומ "be high").
+#[derive(Debug, Default, Clone, PartialEq, Eq)]
+pub struct NameRoot {
+    /// The root key.
+    pub root: String,
+    /// The id of the root entry it leads to; empty where it has none yet.
+    pub entry: String,
+    /// That entry's gloss; empty without one.
+    pub gloss: String,
+}
+
 /// One root a looked-up word can be read under, for the word-info sheet's root
 /// selector.
 ///
@@ -4824,16 +4836,90 @@ impl Bible {
     }
 
     /// The Haqor name entries formed from the root entry `id`, as id and
-    /// JSON, in id order.
+    /// JSON, in id order: those linked to it, and the compound names one of
+    /// whose other roots (`additional_roots`) leads to it.
     pub fn haqor_lexicon_names_of(&self, id: &str) -> rusqlite::Result<Vec<(String, String)>> {
         if !self.has_table("haqor_lexicon_name")? {
             return Ok(Vec::new());
+        }
+        if self.has_table("haqor_lexicon_name_root")? {
+            return self
+                .db
+                .prepare_cached(
+                    "SELECT n.id, n.json FROM data.haqor_lexicon_name n \
+                     WHERE n.entry = ?1 OR n.id IN \
+                       (SELECT id FROM data.haqor_lexicon_name_root WHERE entry = ?1) \
+                     ORDER BY n.id",
+                )?
+                .query_map([id], |row| Ok((row.get(0)?, row.get(1)?)))?
+                .collect();
         }
         self.db
             .prepare_cached(
                 "SELECT id, json FROM data.haqor_lexicon_name WHERE entry = ?1 ORDER BY id",
             )?
             .query_map([id], |row| Ok((row.get(0)?, row.get(1)?)))?
+            .collect()
+    }
+
+    /// The Haqor root entry a root key leads to, as a compound name's other
+    /// roots link to theirs: the entry whose own root it is, else the first
+    /// (by id) holding a word of that root. `None` where none does.
+    pub fn haqor_lexicon_entry_for_root(&self, root: &str) -> rusqlite::Result<Option<String>> {
+        if root.is_empty() || !self.has_table("haqor_lexicon_root")? {
+            return Ok(None);
+        }
+        self.db
+            .prepare_cached(
+                "SELECT r.id FROM data.haqor_lexicon_root r \
+                 JOIN data.haqor_lexicon h ON h.id = r.id \
+                 WHERE r.root = ?1 ORDER BY h.root <> ?1, r.id LIMIT 1",
+            )?
+            .query_row([root], |row| row.get(0))
+            .optional()
+    }
+
+    /// Every root the name entry written as `json` is formed from, in order:
+    /// its `root`, with the entry it links to, then its `additional_roots`,
+    /// each with the entry it leads to ([`Self::haqor_lexicon_entry_for_root`])
+    /// and that entry's gloss. A root without an entry has neither.
+    pub fn haqor_lexicon_name_roots(&self, json: &str) -> rusqlite::Result<Vec<NameRoot>> {
+        let Ok(name) = serde_json::from_str::<serde_json::Value>(json) else {
+            return Ok(Vec::new());
+        };
+        let text = |key: &str| name.get(key).and_then(|v| v.as_str()).unwrap_or("");
+        let root = text("root");
+        if root.is_empty() {
+            return Ok(Vec::new());
+        }
+        let entry = Some(text("entry").to_string()).filter(|e| !e.is_empty());
+        let mut roots = vec![(root.to_string(), entry)];
+        for other in name
+            .get("additional_roots")
+            .and_then(|v| v.as_array())
+            .into_iter()
+            .flatten()
+            .filter_map(|v| v.as_str())
+        {
+            roots.push((other.to_string(), self.haqor_lexicon_entry_for_root(other)?));
+        }
+        roots
+            .into_iter()
+            .map(|(root, entry)| {
+                let gloss = match &entry {
+                    Some(id) => self
+                        .haqor_lexicon_review_entry(id, false)?
+                        .and_then(|json| serde_json::from_str::<serde_json::Value>(&json).ok())
+                        .and_then(|e| e.get("gloss")?.as_str().map(str::to_string))
+                        .unwrap_or_default(),
+                    None => String::new(),
+                };
+                Ok(NameRoot {
+                    root,
+                    entry: entry.unwrap_or_default(),
+                    gloss,
+                })
+            })
             .collect()
     }
 
@@ -9407,6 +9493,62 @@ mod tests {
     }
 
     #[test]
+    fn compound_names_are_listed_and_linked_under_every_root() {
+        let db = Connection::open_in_memory().unwrap();
+        db.execute_batch(
+            r#"ATTACH DATABASE ':memory:' AS data;
+             CREATE TABLE data.haqor_lexicon(id TEXT, root TEXT, json TEXT);
+             CREATE TABLE data.haqor_lexicon_root(root TEXT, id TEXT);
+             CREATE TABLE data.haqor_lexicon_name(id TEXT, entry TEXT, json TEXT);
+             CREATE TABLE data.haqor_lexicon_name_root(
+                 id TEXT, ord INTEGER, root TEXT, entry TEXT);
+             INSERT INTO data.haqor_lexicon VALUES
+                 ('27h', 'אחה', '{"gloss": "brother"}'),
+                 ('rwm', 'רומ', '{"gloss": "be high"}'),
+                 ('brr', 'ברר', '{}'), ('br', 'בר', '{"gloss": "son"}');
+             INSERT INTO data.haqor_lexicon_root VALUES
+                 ('אחה', '27h'), ('רומ', 'rwm'), ('ברר', 'brr'),
+                 ('בר', 'brr'), ('בר', 'br');
+             INSERT INTO data.haqor_lexicon_name VALUES
+                 ('2ea7iyraam', 'rwm', '{"root": "רומ", "entry": "rwm", "additional_roots": ["אחה", "גלד"]}');
+             INSERT INTO data.haqor_lexicon_name_root VALUES
+                 ('2ea7iyraam', 0, 'רומ', 'rwm'), ('2ea7iyraam', 1, 'אחה', '27h'),
+                 ('2ea7iyraam', 2, 'גלד', NULL);"#,
+        )
+        .unwrap();
+        let bible = Bible {
+            db,
+            blobs: BlobReader::Plain,
+            runtime_lexicon_entries: RefCell::new(HashMap::new()),
+        };
+        // Listed under the linked root's entry and under its other root's.
+        for entry in ["rwm", "27h"] {
+            let names = bible.haqor_lexicon_names_of(entry).unwrap();
+            assert_eq!(names.len(), 1, "{entry}");
+            assert_eq!(names[0].0, "2ea7iyraam");
+        }
+        // The entry whose own root a key is wins over one holding a word of it.
+        assert_eq!(
+            bible.haqor_lexicon_entry_for_root("בר").unwrap().as_deref(),
+            Some("br")
+        );
+        let json = &bible.haqor_lexicon_names_of("rwm").unwrap()[0].1;
+        let roots = bible.haqor_lexicon_name_roots(json).unwrap();
+        let shown: Vec<_> = roots
+            .iter()
+            .map(|r| (r.root.as_str(), r.entry.as_str(), r.gloss.as_str()))
+            .collect();
+        assert_eq!(
+            shown,
+            [
+                ("רומ", "rwm", "be high"),
+                ("אחה", "27h", "brother"),
+                ("גלד", "", "")
+            ]
+        );
+    }
+
+    #[test]
     fn haqor_lexicon_lookup_distinguishes_homographs_and_longer_words() {
         let db = Connection::open_in_memory().unwrap();
         db.execute_batch(
@@ -11723,7 +11865,14 @@ mod tests {
             .expect("Philippians 1:3 metadata");
         assert_eq!(
             philippians.glosses,
-            ["thank", "I", "my God", "at", "my remembrance of you", "constant"]
+            [
+                "thank",
+                "I",
+                "my God",
+                "at",
+                "my remembrance of you",
+                "constant"
+            ]
         );
         assert_eq!(bible.verse_glosses(50, 1, 3).unwrap(), philippians.glosses);
 

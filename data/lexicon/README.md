@@ -200,7 +200,7 @@ cites what ties the name to it.
 | `english` | The name in English (`Shiphrah`). |
 | `lang` | `syc` for a name as the Peshitta spells it (its Syriac name articles), `arc` for Biblical Aramaic; left out for Hebrew. The word sheet shows a Syriac name only on the Peshitta's words, and a Hebrew one on the Hebrew text's. |
 | `root` | The root key it is formed from: the root entry's own, or one of its words' `root`s. A draft whose etymology is unknown leaves this and `entry` empty. |
-| `additional_roots` | Other root keys in a compound name, in name order. These need not have entries yet; `root` and `entry` identify the linked root entry. |
+| `additional_roots` | The root keys of a compound name's other elements, in name order: every element the entry explains has its root here or in `root` (אֲחִירָם is `root` רומ with `additional_roots` `["אחה"]`). These need not have entries yet; `root` and `entry` identify the linked root entry. Each one that leads to an entry (that entry's own root, else a word's) links to it, and the name is listed under it too (`haqor_lexicon_name_root`). |
 | `entry` | The `id` of that root's entry, which must exist. An unassigned draft leaves it empty and also omits `word`, `additional_roots` and `cognate_ids`. |
 | `word` | Optional: the `lemma` of the root entry's word the name is, where it is one (Shiphrah is the noun שִׁפְרָה, "fairness"). |
 | `status`, `reviewed`, `updated` | As for an entry. |

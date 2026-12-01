@@ -6,9 +6,10 @@
 //! and JSON as written), `haqor_lexicon_root` (every root an entry answers to:
 //! its own and its words', so Aramaic אֲתַר finds the entry of אשר) and
 //! `haqor_lexicon_bdb` (the BDB keys of its words, so a rootless particle
-//! finds it too). Two for the name entries: `haqor_lexicon_name` (each with
-//! the root entry it links back to) and `haqor_lexicon_person` (the people
-//! each names, by `name_entity` id).
+//! finds it too). Three for the name entries: `haqor_lexicon_name` (each with
+//! the root entry it links back to), `haqor_lexicon_name_root` (each of its
+//! roots, a compound name's every element, with the entry each leads to) and
+//! `haqor_lexicon_person` (the people each names, by `name_entity` id).
 
 use std::collections::{HashMap, HashSet};
 use std::path::Path;
@@ -27,6 +28,7 @@ DROP TABLE IF EXISTS haqor_lexicon_sedra_root;
 DROP TABLE IF EXISTS haqor_lexicon_bdb;
 DROP TABLE IF EXISTS haqor_lexicon_name;
 DROP TABLE IF EXISTS haqor_lexicon_person;
+DROP TABLE IF EXISTS haqor_lexicon_name_root;
 CREATE TABLE haqor_lexicon (
     id TEXT PRIMARY KEY,
     root TEXT NOT NULL,
@@ -57,6 +59,17 @@ CREATE TABLE haqor_lexicon_name (
     json TEXT NOT NULL
 );
 CREATE INDEX idx_haqor_lexicon_name_entry ON haqor_lexicon_name(entry);
+-- Every root a name entry is formed from (`root` at ord 0, then its
+-- `additional_roots`), with the root entry each resolves to, if any: so a
+-- compound name is listed under each of its roots.
+CREATE TABLE haqor_lexicon_name_root (
+    id TEXT NOT NULL,
+    ord INTEGER NOT NULL,
+    root TEXT NOT NULL,
+    entry TEXT,
+    PRIMARY KEY (id, ord)
+) WITHOUT ROWID;
+CREATE INDEX idx_haqor_lexicon_name_root_entry ON haqor_lexicon_name_root(entry);
 -- The people (name_entity) each name entry names.
 CREATE TABLE haqor_lexicon_person (
     entity_id INTEGER NOT NULL,
@@ -129,12 +142,23 @@ pub fn build_haqor_lexicon(db: &Connection, dir: &Path, src_texts: &Path) -> Res
             tx.prepare("INSERT INTO haqor_lexicon_name (id, entry, json) VALUES (?1, ?2, ?3)")?;
         let mut person_row =
             tx.prepare("INSERT INTO haqor_lexicon_person (entity_id, id) VALUES (?1, ?2)")?;
+        let mut name_root_row = tx.prepare(
+            "INSERT INTO haqor_lexicon_name_root (id, ord, root, entry) VALUES (?1, ?2, ?3, ?4)",
+        )?;
+        let root_entries = root_entries(&lexicon);
         for name in &lexicon.names {
             let (_, json) = names
                 .iter()
                 .find(|(id, _)| *id == name.id)
                 .with_context(|| format!("no text for name entry `{}`", name.id))?;
             name_row.execute(params![name.id, name.entry, json])?;
+            if !name.root.is_empty() {
+                name_root_row.execute(params![name.id, 0, name.root, name.entry])?;
+                for (ord, root) in name.additional_roots.iter().enumerate() {
+                    let entry = root_entries.get(root.as_str()).copied();
+                    name_root_row.execute(params![name.id, ord as i64 + 1, root, entry])?;
+                }
+            }
             for key in &name.people {
                 let (entity_id, ..) = people
                     .get(key)
@@ -151,6 +175,27 @@ pub fn build_haqor_lexicon(db: &Connection, dir: &Path, src_texts: &Path) -> Res
         lexicon.names.len()
     );
     Ok(lexicon.entries.len())
+}
+
+/// The entry each root key leads to, as a compound name's other roots link
+/// to theirs: the entry whose own root it is, else the first (by id) holding
+/// a word of that root. [`haqor_core::bible::Bible::haqor_lexicon_entry_for_root`]
+/// resolves a key the same way at run time.
+fn root_entries(lexicon: &Lexicon) -> HashMap<&str, &str> {
+    let mut out: HashMap<&str, &str> = HashMap::new();
+    let mut entries: Vec<&Entry> = lexicon.entries.iter().collect();
+    entries.sort_by(|a, b| a.id.cmp(&b.id));
+    for entry in &entries {
+        for word in &entry.words {
+            if let Some(root) = word.root.as_deref().filter(|_| word.sedra_root.is_none()) {
+                out.entry(root).or_insert(&entry.id);
+            }
+        }
+    }
+    for entry in &entries {
+        out.insert(&entry.root, &entry.id);
+    }
+    out
 }
 
 /// Reviewed occurrences address a lexeme by its index in the article's
