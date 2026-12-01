@@ -280,6 +280,15 @@ one Syriac name article, for Cappadocia.
 [1 Peter verse reviews](../Haqor-Review/peshitta/60) ·
 [1 Peter missing-entry report](../../doc/lexicon/1-peter-missing-entries.tsv)
 
+2 Peter has 61 verse reviews across three chapters. Each of its 1,124
+English spans selects one Aramaic word, and all 1,028 source positions give
+the pointed surface, contextual English, root, lemma, article ID and
+zero-based word index. The report lists 30 missing targets at 35
+positions: 24 lexemes in existing articles, four new root articles and two
+Syriac name articles, for Balaam and Beor.
+[2 Peter verse reviews](../Haqor-Review/peshitta/61) ·
+[2 Peter missing-entry report](../../doc/lexicon/2-peter-missing-entries.tsv)
+
 Current coverage: Matthew 1-28, Mark 1-16, Luke 1-24, John 1-21, Acts 1-28, Romans 1-16, 1 Corinthians 1-16, 2 Corinthians 1-13, Galatians 1-6, Ephesians 1-6, Philippians 1-4, Colossians 1-4, 1 Thessalonians 1-5, 2 Thessalonians 1-3, 1 Timothy 1-6, 2 Timothy 1-4, Titus 1-3, Philemon, Hebrews 1-13, James 1-5, 1 Peter 1-5, 2 Peter 1-3, 1 John 1-5, 2 John, 3 John, Jude, and Revelation 1-22
 (7,958 of 7,958 Peshitta verses; 0 remain). All Peshitta verses are translated and linked.
 All Peshitta verses use the reviewed, linked source; none requires the
@@ -12604,6 +12613,56 @@ Source checks for 1 Peter 5:
 
 </details>
 
+2 Peter chapter review notes
+
+- Every English span in 2 Peter selects one Aramaic word; no shared spans
+  remain. Where one source word yields two separated English pieces, such
+  as who … not or the … glory, both pieces point to the same owner.
+- Idioms that had shared one span now give each word its own English,
+  following the earlier books: men bathar is in … the time after (1:15,
+  as in Luke 1:24); men methom is at … any time (1:21, as in Matthew
+  21:16); yom men yom is day … by … day (2:8, as in 2 Corinthians 4:16);
+  men kaddu is by … now (3:1, as in John); men kad is from … the time when
+  (3:4); men shelya is all of … a sudden (3:10, as in Mark 9:8); and
+  ba-mle qalil is by … a little (2:18).
+- Relatives and anticipatory pronouns have their own spans: haw d-beh is
+  the one … in whom (1:17) and that day … in which (3:10, 3:12); hallen
+  d-bhen is these … in which (3:1, 3:13); hallen d-b-idayhon is through …
+  these (3:6); hay d-shappir … bah is the one … that … well … to it
+  (1:19); leh l-hana qala is this very voice (1:18); hallen d-metolathon
+  is as for these, because of them (2:2); l-haw medem … leh l-hana is
+  that thing by which … to this (2:19); and bhen b-hallen is in them — in
+  these things (2:20), where the postverbal lah of hwat is the resumptive
+  it. In 1:9 d-la shkihan leh hallen is who does not have these present;
+  in 2:7 ithayhon hwaw is were living; in 2:13 d-hawe bhon is among whom …
+  is; in 3:16 the resumed bhen is there, and aylen d-ith bhen is those that
+  have in them. In 1:12 the repeated ana is my (from my reminding you). In
+  3:9 and 3:15 maggar ruheh and magrat ruheh are he is patient in his
+  spirit and the patience of the spirit of the Lord, as in 1 Peter 3:20.
+- Corrections from the source reading: in 1:12 mamen is grow weary of, not
+  refrain from; in 2:3 bedya are words of fabrication (compare the
+  fashioned fables of 1:16), not of folly; in 2:10 zayin is do not tremble
+  at glory; in 2:12 the clause reads who like mute creatures were by
+  nature for slaughter; in 2:13 the last participle has its subject, they
+  luxuriate. Two links were corrected: dkina (1:13) is the adjective just,
+  right, not the verb accuse, and maruta (2:10) is dominion, not lord.
+- In 3:10 the earth and its works will be found, as the Peshitta reads;
+  there is no negation in the source, and Murdock's will not be found is
+  not followed.
+- Simon (1:1) follows the corpus link to the Simeon name article with the
+  Syriac lemma, and Lot (2:7) the Hebrew name article used in Luke.
+  Sodom, Gomorrah, Noah and Paul link to their Syriac name articles.
+- Thirty targets at 35 positions are not yet in the lexicon: 24 lexemes in
+  existing articles, four new root articles (store up, mire, fitting and
+  melt) and Syriac name articles for Balaam and Beor (2:15). The verb
+  shga, go astray (2:15), is placed in the Hebrew article for שגה, as
+  Syriac sga sits in the article for שׂגה. The report gives article ID,
+  lexeme index, root, dictionary form, SEDRA lexeme ID and occurrences
+  for each.
+
+<details>
+<summary>Earlier 2 Peter translation notes, before the single-word alignment review</summary>
+
 Source checks for 2 Peter 1:
 
 - All 21 verses and 349 source words were checked against exact forms,
@@ -13036,6 +13095,8 @@ Source checks for 2 Peter 3:
   the Father are explicit source words, retained rather than omitted to
   match another text. To whom and the glory doxology, also, now, always,
   days, eternity and Amen are split. No personified Spirit pronoun is added.
+
+</details>
 
 Source checks for 1 John 1:
 
