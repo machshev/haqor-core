@@ -3,7 +3,7 @@
   "root": "חלד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-01",
   "tags": [
     "time",
     "animals"
@@ -79,6 +79,53 @@
       "gender": "m",
       "cognate_ids": [
         "ar-khuld"
+      ]
+    },
+    {
+      "lemma": "חַלֵדֿ",
+      "lang": "syc",
+      "pos": "verb",
+      "gloss": "creep in, penetrate",
+      "summary": "How the Syriac verb relates to the Hebrew lifetime and animal terms is uncertain.",
+      "stems": [
+        {
+          "stem": "pael",
+          "gloss": "creep in, penetrate",
+          "senses": [
+            {
+              "id": "syriac-creep-in",
+              "gloss": "creep in, penetrate",
+              "definition": "To gain entry by stealth. The people Paul describes creep into households and take captive women who live there.",
+              "evidence": [
+                {
+                  "ref": "2Ti.3.6",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "חַלָדִֿיתָֿא",
+      "lang": "syc",
+      "pos": "noun",
+      "gender": "f",
+      "gloss": "gangrene",
+      "summary": "The spread of the disease recalls the Syriac verb for penetrating. Its relationship to the Hebrew words of this spelling is uncertain.",
+      "senses": [
+        {
+          "id": "syriac-gangrene",
+          "gloss": "gangrene",
+          "definition": "A disease that spreads through living tissue. Paul compares the teaching of Hymenaeus and Philetus to gangrene as it takes hold of one person after another.",
+          "evidence": [
+            {
+              "ref": "2Ti.2.17",
+              "role": "defining"
+            }
+          ]
+        }
       ]
     }
   ],
