@@ -262,6 +262,15 @@ Salem (7:1–2) has a proposed Syriac slot under שלמ alongside the article’
 Hebrew entry for Melchizedek’s city. Salim in John 3:23 has the same Syriac
 spelling and its own place entry.
 
+James has 108 verse reviews across five chapters. Each of its 1,573 English
+spans selects one Aramaic word, and all 1,444 source positions give the
+pointed surface, contextual English, root, lemma, article ID and zero-based
+word index. The report lists 24 missing targets at 30 positions: 16 lexemes
+in existing articles, seven new root articles and one Syriac name article,
+for Job.
+[James verse reviews](../Haqor-Review/peshitta/59) ·
+[James missing-entry report](../../doc/lexicon/james-missing-entries.tsv)
+
 Current coverage: Matthew 1-28, Mark 1-16, Luke 1-24, John 1-21, Acts 1-28, Romans 1-16, 1 Corinthians 1-16, 2 Corinthians 1-13, Galatians 1-6, Ephesians 1-6, Philippians 1-4, Colossians 1-4, 1 Thessalonians 1-5, 2 Thessalonians 1-3, 1 Timothy 1-6, 2 Timothy 1-4, Titus 1-3, Philemon, Hebrews 1-13, James 1-5, 1 Peter 1-5, 2 Peter 1-3, 1 John 1-5, 2 John, 3 John, Jude, and Revelation 1-22
 (7,958 of 7,958 Peshitta verses; 0 remain). All Peshitta verses are translated and linked.
 All Peshitta verses use the reviewed, linked source; none requires the
@@ -11460,6 +11469,32 @@ Source checks for Hebrews 13:
   from with peace within its one suffixed source word. Grace be
   expresses the nominal blessing, with, all of you and Amen separate.
 
+James chapter review notes
+
+- Every English span in James selects one Aramaic word; no shared spans
+  remain. Where one source word yields two separated English pieces, such
+  as do … not or let … be, both pieces point to the same owner. In 2:6
+  the single la ha governs both questions, so each English not points to
+  it.
+- In 1:4, 1:11 and 1:21 the anticipatory suffixes and independent pronoun
+  have their own English spans (as for endurance … its; from the grass;
+  as for your souls … them) instead of sharing a span with the noun they
+  anticipate. In 1:14 the repeated person noun is split into each and
+  person. In 1:17, there is no and with whom have separate owners.
+- The partiality idiom in 2:1 and 2:9 (taking faces) gives the verb and
+  the face noun their own spans: showing favor … to particular people,
+  and favor … certain people. In 2:14 and 2:18 the possessive
+  construction gives have to the existential and the possessor to the
+  suffixed preposition.
+- In 1:2, all joy keeps the plain sense of kul.
+- Twenty-four targets at 30 positions are not yet in the lexicon: sixteen
+  lexemes in existing articles, seven new root articles and the Syriac
+  name article for Job (5:11). The report gives article ID, lexeme index,
+  root, dictionary form, SEDRA lexeme ID and occurrences for each.
+
+<details>
+<summary>Earlier James translation notes, before the single-word alignment review</summary>
+
 Source checks for James 1:
 
 - All 27 verses and 326 source positions were reviewed against the exact
@@ -11872,6 +11907,8 @@ Source checks for James 5:
   root: [CAL, hyy, Aphel](https://cal.huc.edu/oneentry.php?cits=all&lemma=xyy+V)
   includes save and sustain alongside giving or preserving life. His
   soul, death, a multitude, and his sins retain their own source words.
+
+</details>
 
 Source checks for 1 Peter 1:
 
