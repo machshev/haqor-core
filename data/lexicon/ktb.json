@@ -15,7 +15,7 @@
     "heart"
   ],
   "gloss": "write; record, enrol; a writing, what is written",
-  "summary": "The verb is to write: to set words down on a tablet, a scroll, a stone, a doorpost or a wall, so that they stay and can be read. From that it is to write a letter or a deed, to record a matter or enrol a name in a register, and to lay down in writing what is to be done. Scripture's first writer is God, whose finger wrote the ten words on the tablets of stone; Moses, Joshua, the prophets and the kings' scribes write after him, and “as it is written” (כַּכָּתוּב) becomes the way scripture appeals to scripture, taken up in the New Testament as γέγραπται and in the Peshitta as כּתִיב. The nouns כְּתָב, מִכְתָּב and כְּתֹבֶת are what is written: a writing, a script, a register, a written edict, a mark written in the flesh. Phoenician ktb, the Aramaic of Daniel and Ezra and Arabic كتب give the same sense.",
+  "summary": "The verb is to write: to set words down on a tablet, a scroll, a stone, a doorpost or a wall, so that they stay and can be read. From that it is to write a letter or a deed, to record a matter or enrol a name in a register, and to lay down in writing what is to be done. Scripture's first writer is God, whose finger wrote the ten words on the tablets of stone; Moses, Joshua, the prophets and the kings' scribes write after him, and “as it is written” (כַּכָּתוּב) becomes the way scripture appeals to scripture, taken up in the New Testament as γέγραπται and in the Peshitta as כּתִיב. The nouns כְּתָב, מִכְתָּב and כְּתֹבֶת are what is written: a writing, a script, a register, a written edict, a mark written in the flesh. The Aramaic of Daniel and Ezra has the same verb and noun, כְּתַב and כְּתָב; in the Peshitta כְּתָבָא is scripture itself and a book, as “the book of life”, and smaller words name an enrolment, an inscription, a person's own handwriting and a little book. Phoenician ktb and Arabic كتب give the same sense.",
   "words": [
     {
       "lemma": "כָּתַב",
@@ -468,7 +468,7 @@
                 },
                 {
                   "ref": "Isa.44.5",
-                  "note": "“This one shall say, I am Yahweh's … and this one יִכְתֹּב יָדוֹ לַיהוָה”: shall write on his hand, Yahweh's."
+                  "note": "“This one shall say, I am Yahweh's … and this one יִכְתֹּב יָדוֹ לַיַהְוֶה”: shall write on his hand, Yahweh's."
                 }
               ]
             },
@@ -1416,7 +1416,7 @@
         "ar-kataba",
         "phn-ktb"
       ],
-      "summary": "The Peshitta's verb for writing (SEDRA lexeme 1600), 231 times, where the Greek has γράφω. Its passive participle כּתִיב, “it is written”, is the New Testament's formula for citing scripture, as כְּתִיב is in Ezra's Aramaic.",
+      "summary": "The Peshitta's verb for writing, 231 times, where the Greek has γράφω. Its passive participle כּתִיב, “it is written”, is the New Testament's formula for citing scripture, as כְּתִיב is in Ezra's Aramaic.",
       "stems": [
         {
           "stem": "peal",
@@ -1570,7 +1570,7 @@
         "ar-kitab",
         "phn-ktbt"
       ],
-      "summary": "The Peshitta's כּתָבָא (SEDRA lexeme 1601), about a hundred times: the word for scripture (Greek γραφή), and also for a book (βιβλίον, as “the book of life”), a written bill, and “the letter” set against the spirit (γράμμα). It is the emphatic form of the כְּתָב of Daniel and Ezra.",
+      "summary": "The Peshitta's כּתָבָא, about a hundred times: the word for scripture (Greek γραφή), and also for a book (βιβλίον, as “the book of life”), a written bill, and “the letter” set against the spirit (γράμμα). It is the emphatic form of the כְּתָב of Daniel and Ezra.",
       "senses": [
         {
           "id": "scripture-the-writings",
@@ -1704,17 +1704,23 @@
       "lemma": "מַכֿתּבָֿנֻותָֿא",
       "lang": "syc",
       "pos": "noun",
-      "gloss": "enrollment",
+      "gloss": "enrolment",
+      "summary": "Once, of the census in Luke: the act of writing people's names into the register, the Peshitta's word formed from the verb's “write down, enrol”.",
       "senses": [
         {
           "id": "syriac-enrollment",
-          "gloss": "enrollment",
-          "definition": "An official registration of the population. Luke dates the first enrollment by the governorship of Quirinius.",
+          "gloss": "enrolment",
+          "definition": "An official registration of the people, names written into the register. Luke dates the first enrolment by the governorship of Quirinius.",
           "evidence": [
             {
               "ref": "Luk.2.2",
-              "role": "defining"
+              "role": "defining",
+              "note": "“הָדֵא מַכתּבָנֻותָא קַדמָיתָּא”: this first enrolment, under Quirinius in Syria."
             }
+          ],
+          "kin": [
+            "record-enrol",
+            "register"
           ]
         }
       ]
@@ -1724,16 +1730,22 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "inscription",
+      "summary": "Once, of the writing stamped on a coin.",
       "senses": [
         {
           "id": "syriac-inscription",
           "gloss": "inscription",
-          "definition": "Writing on an object. Jesus asks whose image and inscriptions the coin bears.",
+          "definition": "Writing on an object. Jesus asks whose image and inscription the denarius bears.",
           "evidence": [
             {
               "ref": "Luk.20.24",
-              "role": "defining"
+              "role": "defining",
+              "note": "“דּמַנ אִית בֵּה צַלמָא וַכתִיבָתָא”: whose image and inscription are on it?"
             }
+          ],
+          "kin": [
+            "arc-inscription",
+            "miktav-writing"
           ]
         }
       ]
@@ -1743,16 +1755,25 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "handwriting",
+      "summary": "A writer's own hand as it shows on the page, by which Paul marks a letter as his.",
       "senses": [
         {
           "id": "handwriting",
           "gloss": "handwriting",
-          "definition": "Writing done by someone’s own hand. Paul identifies the closing greeting as his own handwriting.",
+          "definition": "Writing done by someone's own hand. Paul writes the closing greeting in his own hand.",
           "evidence": [
             {
               "ref": "1Co.16.21",
-              "role": "defining"
+              "role": "defining",
+              "note": "“שלָמָא בַּכתָבַת אִידָא דִּילי דּפַּולָוס”: the greeting in the handwriting of my own hand, Paul's."
+            },
+            {
+              "ref": "2Th.3.17",
+              "note": "“שלָמָא בַּכתָבַת אִידַי”: the greeting in the handwriting of my own hands, “a sign in all my letters”."
             }
+          ],
+          "kin": [
+            "miktav-writing"
           ]
         }
       ]
@@ -1789,7 +1810,7 @@
             {
               "ref": "Ezk.3.3",
               "role": "example",
-              "note": "Ezekiel eats the scroll (הַמְּגִלָּה), and it is in his mouth like honey for sweetness."
+              "note": "Comparison, without the word: Ezekiel eats the scroll (הַמְּגִלָּה), and it is in his mouth like honey for sweetness."
             }
           ],
           "kin": [
@@ -2123,5 +2144,5 @@
       ]
     }
   ],
-  "note": "Root: כתב, the brief's key, which is the words' own root; no other entry has it. Counts: BDB's k.dn.aa gathers 1261 tokens, but 1040 of them are the word לוֹ, filed there by spelling (the brief's “(no stem)” group); the verb itself is 202 qal, 17 niphal and 2 piel tokens. Hos 8:12 (אֶכְתָּב־) is not in the brief's qal list but is the verb. Est 8:8 כְתָב and Ezr 7:22 כְתָב are counted under both k.dn.ab and xk.aj.ab: the first is Hebrew, the second Aramaic. Exo 34:27, Jer 30:2 and Ezk 24:2 (כְּתָב־ imperative) are counted under the noun k.dn.ab by spelling but are the verb. Left out: כִּתִּי / כִּתִּים (k.dn.ae), a people (Gen 10:4), filed under כתב by alphabet only and no word of this root (Phoenician kt, kty, Kition); m.by.am is a zero-token cross-reference. No personal name is formed from the root. Peshitta words entered after the first draft: כתבונא “little book” (SEDRA 1602; Rev 10:2 and following, added 2026-12-01), כתבתא “handwriting” (1603; 1Co 16:21; 2Th 3:17), מכתבנותא “enrolment” (1604; Luk 2:2) and כתיבתא “inscription, letters” (3491; Luk 20:24; Heb 5:12; Rev 21:12). Leads not followed: Ugaritic ktb (“write”; listed in Anderson and Moser SEM000193 as UGC002391, but not in Segert's glossary, and DULAT not seen); Geʿez kätäbä / kǝtab (Leslau 1987 and Dillmann not seen; kǝtab may be a loan from Arabic); Sabaic (Biella's scan not searchable for the root); Old and Imperial Aramaic ktb in inscriptions (DEAPS, CAL not consulted); Oracc gives no Akkadian ktb. Krahmalkov's pages were read from the scan's extracted text only: check pp. 244–245 and 281 against the PDF. Open question: whether “write” goes back to pricking or stitching (ar-kutba, recorded as possible and named on no word).\n\nSyriac added 2026-12-01 for Revelation: כּתָֿבֻֿונָא “little book” (SEDRA lexeme 1602, root 938 כתב; Rev 10:10, 10:2, 10:8, 10:9)."
+  "note": "Root: כתב, the brief's key, which is the words' own root; no other entry has it. Counts: BDB's k.dn.aa gathers 1261 tokens, but 1040 of them are the word לוֹ, filed there by spelling (the brief's “(no stem)” group); the verb itself is 202 qal, 17 niphal and 2 piel tokens. Hos 8:12 (אֶכְתָּב־) is not in the brief's qal list but is the verb. Est 8:8 כְתָב and Ezr 7:22 כְתָב are counted under both k.dn.ab and xk.aj.ab: the first is Hebrew, the second Aramaic. Exo 34:27, Jer 30:2 and Ezk 24:2 (כְּתָב־ imperative) are counted under the noun k.dn.ab by spelling but are the verb. Left out: כִּתִּי / כִּתִּים (k.dn.ae), a people (Gen 10:4), filed under כתב by alphabet only and no word of this root (Phoenician kt, kty, Kition); m.by.am is a zero-token cross-reference. No personal name is formed from the root. Peshitta words entered after the first draft: כתבונא “little book” (SEDRA 1602; Rev 10:2 and following, added 2026-12-01), כתבתא “handwriting” (1603; 1Co 16:21; 2Th 3:17), מכתבנותא “enrolment” (1604; Luk 2:2) and כתיבתא “inscription, letters” (3491; Luk 20:24; Heb 5:12; Rev 21:12). Leads not followed: Ugaritic ktb (“write”; listed in Anderson and Moser SEM000193 as UGC002391, but not in Segert's glossary, and DULAT not seen); Geʿez kätäbä / kǝtab (Leslau 1987 and Dillmann not seen; kǝtab may be a loan from Arabic); Sabaic (Biella's scan not searchable for the root); Old and Imperial Aramaic ktb in inscriptions (DEAPS, CAL not consulted); Oracc gives no Akkadian ktb. Krahmalkov's pages were read from the scan's extracted text only: check pp. 244–245 and 281 against the PDF. Open question: whether “write” goes back to pricking or stitching (ar-kutba, recorded as possible and named on no word).\n\nSyriac added 2026-12-01 for Revelation: כּתָֿבֻֿונָא “little book” (SEDRA lexeme 1602, root 938 כתב; Rev 10:10, 10:2, 10:8, 10:9).\n\nReview 2026-12-01: SEDRA lexeme ids moved here from the summaries: the verb כְּתַב is 1600, כְּתָבָא 1601. Open: the lemma כּתִֿיבָֿא (3491) is spelled without the ת of the form in Luk 20:24 (כּתִֿיבָֿתָֿא) and of the note's own spelling כתיבתא; check SEDRA's lemma before changing it. The four small Syriac nouns were given kin senses (enrolment → record-enrol, register; inscription → arc-inscription, miktav-writing; handwriting → miktav-writing), so the root's cognates no longer count against them."
 }

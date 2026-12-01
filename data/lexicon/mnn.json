@@ -2,27 +2,25 @@
   "id": "mnn",
   "root": "מננ",
   "status": "draft",
-  "updated": "2026-11-21",
+  "updated": "2026-12-01",
   "gloss": "share, portion",
-  "summary": "The dogs receive a share from the defeated enemies. This reading of the psalm’s last word is uncertain.",
+  "summary": "A noun “share, portion”, read in one verse only: the last word of Psalm 68:24, where the dogs’ tongues have their share of the enemies. Scripture has no verb of this root: the root מננ is reconstructed from that one word, which keeps its doubled נ (מִנֵּהוּ). The reading is uncertain, since the same letters can be the preposition מִן with a suffix, “from it”.",
   "words": [
     {
       "lemma": "מֵן",
       "pos": "noun",
       "gloss": "share, portion",
       "gender": "m",
-      "bdb": [
-        "m.co.ab"
-      ],
       "senses": [
         {
           "id": "share-portion",
           "gloss": "share, portion",
-          "definition": "Blood is on the foot of the victor. The dog’s tongue receives its share from the enemies. This is the sole occurrence parsed as this noun.",
+          "definition": "The share that falls to someone. In the one verse read this way, the victor’s foot smashes in blood and his dogs’ tongues have their share of the enemies.",
           "evidence": [
             {
               "ref": "Psa.68.24",
-              "role": "defining"
+              "role": "defining",
+              "note": "לְשׁוֹן כְּלָבֶיךָ מֵאֹיְבִים מִנֵּהוּ: “the tongue of your dogs, from the enemies its share.” Read as the preposition, “from the enemies, from it”."
             }
           ]
         }
@@ -30,7 +28,7 @@
     }
   ],
   "cognates": [],
-  "note": "OSHB parses מִנֵּהוּ as a noun with a possessive suffix. Reading the preposition מִן with a suffix gives “from him” or “from it.” The musical term in men-strings and the common preposition in min have other keys. Broad spelling matches in the brief overcount this rare noun.\n\nRoot (2026-11-21): Filed under the geminate root מננ: מִנֵּהוּ (Psa 68:24) keeps the doubled נ. If the word is read as the preposition 'from it', it belongs in mn.json (מנ), where מֵן 'strings' already sits.",
+  "note": "OSHB parses מִנֵּהוּ as a noun with a possessive suffix. Reading the preposition מִן with a suffix gives “from him” or “from it.” The musical term in men-strings and the common preposition in min have other keys. Broad spelling matches in the brief overcount this rare noun.\n\nRoot (2026-11-21): Filed under the geminate root מננ: מִנֵּהוּ (Psa 68:24) keeps the doubled נ. If the word is read as the preposition 'from it', it belongs in mn.json (מנ), where מֵן 'strings' already sits.\n\nReview 2026-12-01: `db lexicon-support` counts 1,404 uses for this word. That is an artifact: m.co.ab shares Strong's 4480 with the preposition (m.cl.aa), and the lexical index keys by the number alone, so every מִן token is counted. OSHB marks only Psa 68:24 as 4480 b (the noun); the true count is 1. mn.json leaves m.co.ab unnamed for the same reason. The key is therefore dropped from the word.",
   "created": "2026-11-19",
   "doctrine": []
 }
