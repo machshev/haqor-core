@@ -2,6 +2,7 @@
   "id": "3br",
   "root": "עבר",
   "status": "draft",
+  "created": "2026-11-18",
   "updated": "2026-12-01",
   "tags": [
     "crossing",
@@ -15,7 +16,7 @@
     "time"
   ],
   "gloss": "pass over, cross; pass by, pass away; transgress; the side beyond",
-  "summary": "The verb is to pass over or across: to cross a river, a border or the sea from one side to the other, and so to pass through a land, to pass by someone, to go on ahead, and of waters to sweep over. Time and things pass and are gone; a man who passes over a command or covenant transgresses it, and God who passes over transgression, or causes sin to pass from a man, forgives it. The hiphil makes something pass: Israel through the sea and the Jordan, a proclamation through the land, sons through the fire to Molech, iniquity away. The noun עֵבֶר is the side across, the region beyond (the Jordan, the River), and עֶבְרָה is wrath as an overflowing; the people of Abraham are the עִבְרִים, the Hebrews. Arabic ʿabara “cross a river”, Akkadian ebēru “cross over”, Sabaean ʿbr “cross” and the Aramaic of Ezra and the Peshitta give the same sense.",
+  "summary": "The verb is to pass over or across: to cross a river, a border or the sea from one side to the other, and so to pass through a land, to pass by someone, to go on ahead, and of waters to sweep over; its hiphil makes something pass, Israel through the sea, sons through the fire to Molech, iniquity away. Time and things pass and are gone; a man who passes over a command or covenant transgresses it, and God who passes over transgression, or makes sin pass from a man, forgives it. The noun עֵבֶר is the side across, the region beyond (the Jordan, the River), as is Ezra’s Aramaic עֲבַר; עֶבְרָה is wrath as an overflowing; בַּעֲבוּר “for the sake of” and עָבוּר “grain of the land” are of the root, though how they come from “pass over” is not clear; and the people of Abraham are the עִבְרִים, the Hebrews. The Peshitta uses the root as the Hebrew does, for crossing, passing away and transgressing, with its words for “the other side”, “grain” and “Hebrew”; Arabic ʿabara “cross a river”, Akkadian ebēru “cross over” and Sabaean ʿbr “cross” share the sense.",
   "words": [
     {
       "lemma": "עָבַר",
@@ -30,7 +31,7 @@
         "sab-abr-v",
         "arc-avar"
       ],
-      "summary": "About 560 times, nearly all qal and hiphil. Its core is movement across or past something: a river, a border, a land, a person. The object and the preposition show which (אֶת “cross”, בְּ “pass through”, עַל “pass over”, לִפְנֵי “pass on before”). The same movement, made against a word or covenant, is transgression. BDB also files these tokens under a second key (p.ah.ah, the hithpael “be furious”), so only p.ah.aa is named here; the brief's five unstemmed tokens are עִבְרִי “Hebrew” filed here by spelling.",
+      "summary": "About 560 times, nearly all qal and hiphil. Its core is movement across or past something: a river, a border, a land, a person. The object and the preposition show which (אֶת “cross”, בְּ “pass through”, עַל “pass over”, לִפְנֵי “pass on before”). The same movement, made against a word or covenant, is transgression.",
       "stems": [
         {
           "stem": "qal",
@@ -462,11 +463,13 @@
               "evidence": [
                 {
                   "ref": "Sng.5.5",
-                  "role": "defining"
+                  "role": "defining",
+                  "note": "“My hands dripped with myrrh, and my fingers with מוֹר עֹבֵר, on the handles of the bolt.”"
                 },
                 {
                   "ref": "Sng.5.13",
-                  "role": "example"
+                  "role": "example",
+                  "note": "“His lips are lilies, dripping מוֹר עֹבֵר.”"
                 }
               ]
             }
@@ -1099,7 +1102,7 @@
         "sab-abr-n",
         "arc-eibar"
       ],
-      "summary": "The land or place on the other side of a river, sea or valley, where one would arrive by crossing (עָבַר): commonly with בְּ or מִן, “beyond, across” the Jordan or the River (Euphrates). Then any side of a thing, and with פָּנִים the direction straight before one. About ninety uses; the brief's total also takes in the man Eber, filed here by spelling (see the name entry).",
+      "summary": "The land or place on the other side of a river, sea or valley, where one would arrive by crossing (עָבַר): commonly with בְּ or מִן, “beyond, across” the Jordan or the River (Euphrates). Then any side of a thing, and with פָּנִים the direction straight before one. About ninety uses.",
       "senses": [
         {
           "id": "beyond-the-river",
@@ -1673,7 +1676,7 @@
         "akk-neberu",
         "arc-mabarta"
       ],
-      "summary": "A place of crossing: the fords of the Jordan or the Arnon, and a pass through the hills. The brief counts eleven tokens for it and for מַעֲבָר together, by spelling; the plural fords and passes and Isa 10:29 are this word.",
+      "summary": "A place of crossing: the fords of the Jordan or the Arnon, and a pass through the hills.",
       "senses": [
         {
           "id": "ford",
@@ -1728,7 +1731,7 @@
         "arc-mabarta",
         "phn-mabr"
       ],
-      "summary": "The masculine of the same pattern: the ford of the Jabbok, the pass of Michmash, and once the passing (stroke) of a rod. Only three of the eleven tokens the brief counts for it are this word; the rest are מַעְבָּרָה.",
+      "summary": "The masculine of the same pattern: the ford of the Jabbok, the pass of Michmash, and once the passing (stroke) of a rod.",
       "senses": [
         {
           "id": "ford-pass",
@@ -1811,12 +1814,12 @@
         {
           "id": "produce-grain-of-the",
           "gloss": "produce, grain of the land",
-          "definition": "The grain of the land of Canaan, eaten by Israel after the Passover at Gilgal.",
+          "definition": "The grain of the land of Canaan, eaten by Israel after the פֶּסַח (Passover) at Gilgal.",
           "evidence": [
             {
               "ref": "Jos.5.11",
               "role": "defining",
-              "note": "“They ate of the produce of the land (מֵעֲבוּר הָאָרֶץ) on the morrow after the Passover, unleavened cakes and parched grain.”"
+              "note": "“They ate of the produce of the land (מֵעֲבוּר הָאָרֶץ) on the morrow after the פֶּסַח, unleavened cakes and parched grain.”"
             },
             {
               "ref": "Jos.5.12",
@@ -2177,6 +2180,7 @@
       "pos": "noun",
       "gender": "f",
       "gloss": "transgression",
+      "summary": "A noun of the root: transgression, “a passing over” of what one was told. Once, of Balaam in 2Pe 2:16, so it rests on that verse alone.",
       "senses": [
         {
           "id": "syriac-transgression-balaam",
@@ -2185,12 +2189,13 @@
           "evidence": [
             {
               "ref": "2Pe.2.16",
-              "role": "defining"
+              "role": "defining",
+              "note": "“He had a reproof for his מֵתֿעַבֿרָנֻותָֿא: a dumb she-ass, speaking with a man’s voice, restrained the prophet’s folly.”"
             },
             {
               "ref": "Num.22.32",
               "role": "example",
-              "note": "The angel of Yahweh asks Balaam why he struck his ass, for his way was headlong against him."
+              "note": "The event Peter recalls, without the word: the angel of Yahweh asks Balaam why he struck his ass, for his way was headlong against him."
             }
           ],
           "kin": [
@@ -2514,7 +2519,7 @@
   "doctrine": [
     {
       "topic": "transgression-and-death",
-      "statement": "To transgress is to pass over (עָבַר) what God has commanded: Israel “transgressed my covenant which I commanded them” (Jos 7:11); Saul “transgressed the mouth of Yahweh” (1Sa 15:24). Hosea says Israel transgressed the covenant “like Adam” (Hos 6:7), and Paul speaks of “the transgression of Adam” (Rom 5:14), through whom “sin entered into the world, and death through sin, and so death passed through to all men, because all sinned” (Rom 5:12). From the verses: death is the consequence of transgression, passed to all Adam's race; it is the end of life, not a passing into another life.",
+      "statement": "To transgress is to pass over (עָבַר) what God has commanded: Israel “transgressed my covenant which I commanded them” (Jos 7:11); Saul “transgressed the mouth of Yahweh” (1Sa 15:24). Hosea says Israel transgressed the covenant “like Adam” (Hos 6:7), and Paul speaks of “the transgression of Adam” (Rom 5:14), through whom “sin entered into the world, and death through sin, and so death passed through to all men, because all sinned” (Rom 5:12). The sentence on the first transgression was a return to the ground: “dust you are, and to dust you shall return” (Gen 3:19). From the verses: death is the consequence of transgression, passed to all Adam's race; it is the end of life, not a passing into another life.",
       "evidence": [
         {
           "ref": "Jos.7.11"
@@ -2538,7 +2543,7 @@
     },
     {
       "topic": "forgiveness",
-      "statement": "When David confessed, “I have sinned against Yahweh”, Nathan answered, “Yahweh also has put away (הֶעֱבִיר, made to pass) your sin; you shall not die” (2Sa 12:13). To Joshua the high priest, standing in filthy garments, Yahweh said, “I have made your iniquity pass from you, and will clothe you with rich robes” (Zec 3:4); Micah asks, “Who is a God like you, lifting iniquity and passing over transgression?” (Mic 7:18), and Yahweh proclaimed himself to Moses as “lifting iniquity and transgression and sin” as he passed by (Exo 34:6–7). From the verses: forgiveness is God's own act, taking away the sin that would bring death, and he does it for those who confess it.",
+      "statement": "When David confessed, “I have sinned against Yahweh”, Nathan answered, “Yahweh also has put away (הֶעֱבִיר, made to pass) your sin; you shall not die” (2Sa 12:13). To Joshua the high priest, standing in filthy garments, Yahweh said, “I have made your iniquity pass from you, and will clothe you with rich robes” (Zec 3:4); Micah asks, “Who is a God like you, lifting iniquity and passing over transgression?” (Mic 7:18), and Yahweh proclaimed himself to Moses as “lifting iniquity and transgression and sin” as he passed by (Exo 34:6–7). Job too asks God to “take away (תַעֲבִיר) my iniquity” (Job 7:21). From the verses: forgiveness is God's own act, taking away the sin that would bring death, as he did for David when he confessed it.",
       "evidence": [
         {
           "ref": "2Sa.12.13"
@@ -2716,5 +2721,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-15. Root key עבר as BDB keys it (p.ah). Word keys: verb p.ah.aa only (p.ah.ah, BDB's “denominative” hithpael “be furious”, lists the same tokens and is left unnamed; its sense is the hithpael stem here); עֵבֶר p.ah.ab; עֲבוּר (בַּעֲבוּר) p.ah.am; עִבְרִי p.ah.ad; עֶבְרָה p.ah.ag; Aramaic עֲבַר xp.aa.af; מַעֲבָר p.ah.an and מַעְבָּרָה p.ah.ao (the brief counts the same eleven tokens under both, by spelling: really three and eight); עֲבָרָה p.ah.af; עָבוּר “produce” p.ah.al. עִבְרִי “Hebrew” is a people's name, which takes no name entry, so it is kept as a word of the entry (as מִצְרִי is in mitsrayim), with its Targum cognate. Names: Eber (p.ah.ac) and Ibri (p.ah.ae) have their own entries in names/. Left out as places: Abarim (p.ah.ai), Abronah (p.ah.ak), Ebron (p.ah.aj). The cross-reference keys יַעְבֵּץ (j.ca.af) and m.ct.ah have no tokens. The Peshitta's מֵתֿעַבֿרָנֻותָֿא “transgression” (2Pe 2:16, SEDRA lexeme 2231), used once, was added 2026-12-01 for 2 Peter. Sounds: Arabic and Sabaean show ʿ behind ע in every word; Arabic غبر “remain; pass away; dust” (ġ) means something else and is not a cognate; no sense of the root needs it. Leads not followed: Ugaritic ʿbr “pass” (not in Segert's glossary; DULAT not vendored); Ge'ez ʿadawa/ʿabara (Dillmann, Leslau, not vendored); Arabic عِبْرِيٌّ “Hebrew” (Lane p. 1938) is a loan from Hebrew into Arabic, not a cognate. The Krahmalkov pages (300, 359) are from the text layer's page footers, not checked against the PDF image. The link of the piel “breed” (Job 21:10), of בַּעֲבוּר and of עָבוּר “produce” to “pass over” is not shown by scripture; the Sabaean preposition ʿbr is named as בַּעֲבוּר's cognate on the strength of its being the same root used as a preposition of purpose. The Septuagint renders Abram הָעִבְרִי at Gen 14:13 by τῷ περάτῃ “the one from across”, which is a translation, not evidence."
+  "note": "Drafted 2026-11-15. Root key עבר as BDB keys it (p.ah). Word keys: verb p.ah.aa only (p.ah.ah, BDB's “denominative” hithpael “be furious”, lists the same tokens and is left unnamed; its sense is the hithpael stem here); עֵבֶר p.ah.ab; עֲבוּר (בַּעֲבוּר) p.ah.am; עֶבְרָה p.ah.ag; Aramaic עֲבַר xp.aa.af; מַעֲבָר p.ah.an and מַעְבָּרָה p.ah.ao (the brief counts the same eleven tokens under both, by spelling: really three and eight); עֲבָרָה p.ah.af; עָבוּר “produce” p.ah.al. עִבְרִי “Hebrew” (p.ah.ad) is now the name entry names/3iberiy.json; its Targum cognate arc-ivray stays here for the Peshitta's עֵבְרָיָא and עֵבְרָאִית. The brief's five unstemmed verb tokens are עִבְרִי filed under the verb by spelling. Names: Eber (p.ah.ac) and Ibri (p.ah.ae) have their own entries in names/. Left out as places: Abarim (p.ah.ai), Abronah (p.ah.ak), Ebron (p.ah.aj). The cross-reference keys יַעְבֵּץ (j.ca.af) and m.ct.ah have no tokens. The Peshitta's מֵתֿעַבֿרָנֻותָֿא “transgression” (2Pe 2:16, SEDRA lexeme 2231), used once, was added 2026-12-01 for 2 Peter. Sounds: Arabic and Sabaean show ʿ behind ע in every word; Arabic غبر “remain; pass away; dust” (ġ) means something else and is not a cognate; no sense of the root needs it. Leads not followed: Ugaritic ʿbr “pass” (not in Segert's glossary; DULAT not vendored); Ge'ez ʿadawa/ʿabara (Dillmann, Leslau, not vendored); Arabic عِبْرِيٌّ “Hebrew” (Lane p. 1938) is a loan from Hebrew into Arabic, not a cognate. The Krahmalkov pages (300, 359) are from the text layer's page footers, not checked against the PDF image. The link of the piel “breed” (Job 21:10), of בַּעֲבוּר and of עָבוּר “produce” to “pass over” is not shown by scripture; the Sabaean preposition ʿbr is named as בַּעֲבוּר's cognate on the strength of its being the same root used as a preposition of purpose. The Septuagint renders Abram הָעִבְרִי at Gen 14:13 by τῷ περάτῃ “the one from across”, which is a translation, not evidence."
 }
