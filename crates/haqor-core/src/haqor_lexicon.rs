@@ -127,6 +127,7 @@ pub const ARAMAIC_STEMS: &[&str] = &[
     "palpel",
     "ethpalpal",
     "paiel",
+    "pamel",
     "parel",
     "ethpali",
     "taphel",
