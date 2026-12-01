@@ -219,6 +219,15 @@ article. His proposed root is a provisional filing key.
 [1 Timothy verse reviews](../Haqor-Review/peshitta/54) ·
 [1 Timothy missing-entry report](../../doc/lexicon/1-timothy-missing-entries.tsv)
 
+2 Timothy has 83 verse reviews covering all 1,040 Aramaic words. Each of the
+1,131 English spans selects one source word. The reviews give the contextual
+English, root, lemma, article ID and zero-based lexeme index for every position.
+The missing-entry report lists 33 targets at 35 positions. Sixteen need lexemes
+in existing articles, two need new root articles, and fifteen need name articles.
+The proposed names use filing keys until their derivations are established.
+[2 Timothy verse reviews](../Haqor-Review/peshitta/55) ·
+[2 Timothy missing-entry report](../../doc/lexicon/2-timothy-missing-entries.tsv)
+
 Current coverage: Matthew 1-28, Mark 1-16, Luke 1-24, John 1-21, Acts 1-28, Romans 1-16, 1 Corinthians 1-16, 2 Corinthians 1-13, Galatians 1-6, Ephesians 1-6, Philippians 1-4, Colossians 1-4, 1 Thessalonians 1-5, 2 Thessalonians 1-3, 1 Timothy 1-6, 2 Timothy 1-4, Titus 1-3, Philemon, Hebrews 1-13, James 1-5, 1 Peter 1-5, 2 Peter 1-3, 1 John 1-5, 2 John, 3 John, Jude, and Revelation 1-22
 (7,958 of 7,958 Peshitta verses; 0 remain). All Peshitta verses are translated and linked.
 All Peshitta verses use the reviewed, linked source; none requires the
@@ -9448,6 +9457,25 @@ Source checks for 1 Timothy 6:
 
 </details>
 
+2 Timothy chapter review notes
+
+- In 1:10, the negative and the noun for decay each have an English span in
+  “freedom from decay.” In 1:12 and 2:2, the hand stands for a person's power
+  to do something. The verb for reaching and the phrase with “hand” each
+  retain their own span.
+- In 2:8, “from among the dead” gives separate spans to the preposition,
+  the contracted form meaning “among,” and the dead. In 3:3 the idiom
+  “people who spread slander” follows the rendering in 1 Timothy 3:11.
+- In 4:1, “the living” selects the adjective at `7yh#14`. In 4:13, the
+  case and its books have separate links, as do the scrolls and their
+  parchment. In 4:14, “repaid” selects the repayment verb at `pr3#4`.
+- Several existing articles need fuller senses. The contextual glosses
+  include being fed at `sbr#2` (2:6), instructing at `rd2#0` (2:25),
+  and standing in opposition at `zqp#3` (4:15).
+
+<details>
+<summary>Earlier 2 Timothy translation notes, before the single-word alignment review</summary>
+
 Source checks for 2 Timothy 1:
 
 - The shared-span review checks all 18 verses and 236 source words,
@@ -9738,6 +9766,8 @@ Source checks for 2 Timothy 4:
   every following name, all and the brothers stay separate. Verse 22
   retains our Lord Jesus Messiah, with, your spirit, grace, with you
   and Amen; the English blessing copulas are grammatical supplies.
+
+</details>
 
 Source checks for Titus 1:
 

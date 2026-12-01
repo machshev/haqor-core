@@ -764,15 +764,21 @@ fn reviewed_translation_packets_round_trip_through_reader() {
             let reader = &chapter_data[&verse];
             for w in packet["words"].as_array().unwrap() {
                 let pos = w["position"].as_u64().unwrap() as usize;
+                let analysis = &w["analysis"];
                 let contextual = packet["review"]["glosses"]
                     .as_array()
-                    .unwrap()
-                    .iter()
+                    .into_iter()
+                    .flatten()
                     .find(|g| g["position"] == w["position"])
-                    .unwrap();
-                assert_eq!(reader.glosses[pos], contextual["gloss"].as_str().unwrap());
+                    .and_then(|g| g["gloss"].as_str())
+                    .filter(|s| !s.is_empty())
+                    .or_else(|| analysis["gloss"].as_str())
+                    .expect("reviewed word gloss");
+                assert_eq!(
+                    reader.glosses[pos], contextual,
+                    "{book}:{chapter}:{verse}.{pos}"
+                );
                 // The word's analysis is the reviewed OSHB reading.
-                let analysis = &w["analysis"];
                 if let (Some(code), Some(parts)) =
                     (analysis["morph"].as_str(), analysis["segments"].as_str())
                 {
