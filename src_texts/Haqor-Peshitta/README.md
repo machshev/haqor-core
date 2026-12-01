@@ -315,6 +315,15 @@ now entered: a Syriac name article for Diotrephes (1:9).
 [3 John verse reviews](../Haqor-Review/peshitta/64) ·
 [3 John missing-entry report](../../doc/lexicon/3-john-missing-entries.tsv)
 
+Jude has 25 verse reviews in one chapter. Each of its 454 English spans
+selects one Aramaic word, and all 415 source positions give the pointed
+surface, contextual English, root, lemma, article ID and zero-based word
+index. The report lists twelve missing targets at thirteen positions: nine
+Syriac words for existing articles, a new root article for פַּרפַּע, revel
+(1:12), and Syriac name articles for Michael (1:9) and Korah (1:11).
+[Jude verse reviews](../Haqor-Review/peshitta/65) ·
+[Jude missing-entry report](../../doc/lexicon/jude-missing-entries.tsv)
+
 Current coverage: Matthew 1-28, Mark 1-16, Luke 1-24, John 1-21, Acts 1-28, Romans 1-16, 1 Corinthians 1-16, 2 Corinthians 1-13, Galatians 1-6, Ephesians 1-6, Philippians 1-4, Colossians 1-4, 1 Thessalonians 1-5, 2 Thessalonians 1-3, 1 Timothy 1-6, 2 Timothy 1-4, Titus 1-3, Philemon, Hebrews 1-13, James 1-5, 1 Peter 1-5, 2 Peter 1-3, 1 John 1-5, 2 John, 3 John, Jude, and Revelation 1-22
 (7,958 of 7,958 Peshitta verses; 0 remain). All Peshitta verses are translated and linked.
 All Peshitta verses use the reviewed, linked source; none requires the
@@ -13928,6 +13937,52 @@ Source checks for 3 John 1:
 
 </details>
 
+Jude chapter review notes
+
+- Every English span in Jude selects one Aramaic word; the three shared
+  spans kept by the earlier review and their ledger exceptions are gone.
+  Where one source word yields separated English pieces, such as who … in
+  God (1:1), who … is (1:4) or may … rebuke (1:9), the pieces point to the
+  same owner.
+- The anticipatory in it before in the likeness is the same, as in Hebrews
+  2:14: which in the same way as these (1:7) and in the same way (1:8),
+  with in at the likeness noun and the same at בָּה.
+- In 1:19 layt lehon is have no: have at the dative להֻונ and no at
+  לַיתּ, as possession is expressed elsewhere.
+- Where Jude's Syriac matches 2 Peter 2, the English now matches: dominion
+  for מָרֻותָֿא (1:8, 2Pe 2:10), blaspheme and a judgment of blasphemy for
+  גדף and גֻּודָּפָֿא (1:8-10, 2Pe 2:10-12), mute creatures (1:10, 2Pe 2:12),
+  at their ease for נְיָחְתָּא (1:12, 2Pe 2:13), the gloom of darkness is
+  reserved for them, after as for these (1:13, 2Pe 2:17), ungodly for
+  רַשִיעֵא (1:4, 2Pe 2:5-6), and a reward for אַגֿרָא, which Balaam loved
+  (1:11, 2Pe 2:15), in place of gain, which 1:16 keeps for יֻותֿרָנָא.
+  Jude's גּנִיחָתָֿא (1:16) is a different noun of the root of 2 Peter
+  2:18's גֻּונחָא; both render the same Greek, and both are now astonishing
+  things. Our Saviour for פָּרֻוקַנ (1:25) follows 2 Peter 2:20.
+- 1:1 has to the peoples who are called: לעַמ_מֵא is plural. The particle
+  דֵּינ after the servant phrase joins a second title, and is rendered and.
+- 1:4 reads him who alone is the Lord God, the relative copula owning who
+  and is.
+- 1:11 keeps each clause's verb with its own complement in English order:
+  they went in the way of Cain; for a reward they lusted after the error
+  of Balaam; they perished in the defiance of Korah. עֵציָיֻותָֿא is a
+  noun of עצא, be obstinate, and the English follows the root.
+- 1:12 puts the feeding predicate before without fear.
+- 1:24 has one us, at the object לַנ; the establishing infinitive owns its
+  understood object in and to establish us.
+- Existing lexemes, not missing entries: entrance (1:4) is 3ll#14, twice
+  (1:12) is xnh#15, act wickedly (1:15) is rx3#7, Jude (1:1) the name
+  article yihuwdaa12 and Enoch (1:14) the Syriac name article 7nuwk51.
+  Adam (1:14) links to the name article 2aadaam, as in the seven earlier
+  Peshitta verses that name him.
+- Missing from the lexicon and reported: diligence (1:3), the particle
+  מַנ indeed (1:8, 1:22), principality (1:6), indulge in fantasies (1:8),
+  Michael (1:9), naturally (1:10), defiance and Korah (1:11), revel and
+  fruit (1:12), foam (1:13) and astonishing things (1:16).
+
+<details>
+<summary>Earlier Jude translation notes, before the single-word alignment review</summary>
+
 Source checks for Jude 1:
 
 - All 25 verses, 415 ordered source words and 72 original shared spans
@@ -14057,6 +14112,8 @@ Source checks for Jude 1:
   The only God, our Deliverer, through Jesus the Messiah our Lord,
   to him, praise, dominion, honor and majesty remain source-visible.
   Both, now, and in all and ages are separately linked, followed by Amen.
+
+</details>
 
 Source checks for Revelation 1:
 
