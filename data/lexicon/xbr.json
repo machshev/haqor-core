@@ -15,10 +15,34 @@
     "birth"
   ],
   "gloss": "break, shatter; be broken; breaking, ruin; (also) grain, buy grain",
-  "summary": "To break what was whole, so that it cannot be used or mended: a bone, a potter's vessel, a bow, a yoke, the tablets of the covenant, the pillars of idols; and in the passive a neck, a ship, a kingdom or a heart that is broken. The noun שֶׁבֶר is a fracture, and the breaking or ruin of a people, a wound that only Yahweh can heal; a broken heart is the sacrifice he does not despise, and his anointed is sent to bind it up (Isa 61:1; Luk 4:18). The same spelling names grain, שֶׁבֶר, and the verb “buy grain”, above all in Joseph's famine; how grain comes from “break” is not shown by the text or the cognates. Arabic ṯabara “destroy”, Ugaritic ṯbr, Aramaic and Syriac təḇar and Akkadian šebēru “break” show an older ṯ behind the ש.",
+  "summary": "To break what was whole, so that it cannot be used or mended: a bone, a potter's vessel, a bow, a yoke, the tablets of the covenant, the pillars of idols; and in the passive a neck, a ship, a kingdom or a heart that is broken. The noun שֶׁבֶר is a fracture, and the breaking or ruin of a people, a wound that only Yahweh can heal; a broken heart is the sacrifice he does not despise, and his anointed is sent to bind it up (Isa 61:1; Luk 4:18). Daniel's Aramaic and the Peshitta write the same verb תְּבַר, with ת where Hebrew has ש: with Arabic ṯabara “destroy” and Ugaritic ṯbr “break”, they show an older ṯ behind the ש. The same spelling also names grain, שֶׁבֶר, and the verb “buy grain”, above all in Joseph's famine, and in the Peshitta שַׁבְרָא “infant”; nothing in the text or the cognates ties either to “break”, so each is kept apart as its own older root.",
+  "origins": [
+    {
+      "id": "break",
+      "gloss": "break, breaking",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "note": "Arabic ṯabara “destroy”, Ugaritic ṯbr “break”, and Aramaic and Syriac təḇar (ת for ṯ): the verb, the breaking or ruin, the breakers of the sea, the opening of the womb."
+    },
+    {
+      "id": "grain",
+      "gloss": "grain, buy grain",
+      "note": "Grain, and the verb “buy grain” formed from it. No cognate found, so the older sound behind ש is not shown; set apart by its meaning, which nothing in the text ties to breaking."
+    },
+    {
+      "id": "child",
+      "gloss": "infant",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "The Peshitta's שַׁבְרָא “infant” only. Its ש, where Syriac writes the older ṯ of “break” as ת, shows another older root."
+    }
+  ],
   "words": [
     {
       "lemma": "שָׁבַר",
+      "origin": "break",
       "pos": "verb",
       "gloss": "break, break in pieces, shatter; be broken",
       "bdb": [
@@ -200,7 +224,7 @@
                 },
                 {
                   "ref": "Jer.2.20",
-                  "note": "Israel itself: “long ago you broke your yoke and burst your bonds; you said, I will not serve.”"
+                  "note": "Israel itself: “long ago you broke (שָׁבַרְתִּי) your yoke and burst your bonds; you said, I will not serve.” The form can also be read “I broke”, of Yahweh freeing Israel."
                 },
                 {
                   "ref": "Jer.5.5",
@@ -908,6 +932,7 @@
     },
     {
       "lemma": "שֶׁבֶר",
+      "origin": "break",
       "pos": "noun",
       "gender": "m",
       "gloss": "breaking, fracture; ruin, disaster; wound (of a people); (once) interpretation of a dream",
@@ -1171,6 +1196,7 @@
     },
     {
       "lemma": "שֶׁבֶר",
+      "origin": "grain",
       "pos": "noun",
       "gender": "m",
       "gloss": "grain (as food bought and sold)",
@@ -1254,6 +1280,7 @@
     },
     {
       "lemma": "שָׁבַר",
+      "origin": "grain",
       "pos": "verb",
       "gloss": "buy grain; (hiphil) sell grain",
       "bdb": [
@@ -1391,6 +1418,7 @@
     },
     {
       "lemma": "מִשְׁבָּר",
+      "origin": "break",
       "pos": "noun",
       "gender": "m",
       "gloss": "breaker, wave of the sea",
@@ -1436,6 +1464,7 @@
     },
     {
       "lemma": "מַשְׁבֵּר",
+      "origin": "break",
       "pos": "noun",
       "gender": "m",
       "gloss": "place of breaking open: the mouth of the womb",
@@ -1488,6 +1517,7 @@
     },
     {
       "lemma": "שִׁבָּרוֹן",
+      "origin": "break",
       "pos": "noun",
       "gender": "m",
       "gloss": "breaking, ruin",
@@ -1521,6 +1551,7 @@
     },
     {
       "lemma": "תְּבַר",
+      "origin": "break",
       "lang": "arc",
       "root": "תבר",
       "pos": "verb",
@@ -1560,6 +1591,7 @@
     },
     {
       "lemma": "תְּבַר",
+      "origin": "break",
       "lang": "syc",
       "root": "תבר",
       "pos": "verb",
@@ -1586,7 +1618,7 @@
                 {
                   "ref": "Luk.4.18",
                   "role": "defining",
-                  "note": "“To heal the broken of heart (לִתְבִירַי לֵבָּא)” from Isa 61:1, and “to set the broken (לִתְבִירֵא) at liberty” from Isa 58:6."
+                  "note": "“To heal the broken of heart (לִתְבִירַי לֵבָּא)” from Isa 61:1, and “to strengthen the broken (לִתְבִירֵא) with release” from Isa 58:6."
                 }
               ],
               "kin": [
@@ -1654,6 +1686,7 @@
     },
     {
       "lemma": "שַבֿרָא",
+      "origin": "child",
       "lang": "syc",
       "sedra_root": 1810,
       "pos": "noun",
@@ -1672,12 +1705,13 @@
           ]
         }
       ],
-      "summary": "The relationship of this noun to the Hebrew senses of breaking and grain is uncertain."
+      "summary": "A child still at the breast, once in the New Testament (Heb 5:13). It is not the root of “break”: Syriac writes that verb תְּבַר, with ת for the older ṯ, while this word has ש. Its tie to the Hebrew grain is not shown either, so its link to the rest of the entry is not known."
     }
   ],
   "cognates": [
     {
       "id": "ar-thabara",
+      "origin": "break",
       "lang": "ar",
       "form": "ثَبَرَ، ثُبُورٌ",
       "translit": "ṯabara, ṯubūr",
@@ -1706,6 +1740,7 @@
     },
     {
       "id": "akk-sheberu",
+      "origin": "break",
       "lang": "akk",
       "form": "šebēru, šebru",
       "translit": "šebēru, šebru",
@@ -1729,6 +1764,7 @@
     },
     {
       "id": "uga-tbr",
+      "origin": "break",
       "lang": "uga",
       "form": "𐎘𐎁𐎗",
       "translit": "ṯbr",
@@ -1751,6 +1787,7 @@
     },
     {
       "id": "arc-tevar",
+      "origin": "break",
       "lang": "arc",
       "form": "תְּבַר، תְּבִיר، תַּבְרָא",
       "translit": "təḇar, təḇīr, taḇrā",
@@ -1777,6 +1814,7 @@
     },
     {
       "id": "syc-tevar",
+      "origin": "break",
       "lang": "syc",
       "form": "ܬܒܪ، ܬܒܝܪܐ",
       "translit": "tḇar, tḇīrā",
@@ -1795,6 +1833,7 @@
     },
     {
       "id": "gez-sabara",
+      "origin": "break",
       "lang": "gez",
       "form": "ሰበረ",
       "translit": "sabara",
@@ -1814,6 +1853,7 @@
     },
     {
       "id": "phn-sbr",
+      "origin": "break",
       "lang": "phn",
       "form": "𐤔𐤁𐤓",
       "translit": "šbr",
@@ -1922,5 +1962,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-18. Root key שבר; no existing entry used it. BDB keys: v.ay.aa and v.ay.ad (שָׁבוּר, a zero-token cross-reference to the verb) the verb “break”; v.ay.ab שֶׁבֶר “breaking”; v.ay.ah שֶׁבֶר “grain”; v.ay.ai the denominative verb “buy grain”; v.ay.ag מִשְׁבָּר; v.ay.af and m.dr.bl (a zero-token cross-reference) מַשְׁבֵּר; v.ay.ae שִׁבָּרוֹן; v.ay.ac the name Sheber in names/sheber.json. Biblical Aramaic תְּבַר is xw.aa.aa (Dan 2:42). Shared tokens: BDB's three שֶׁבֶר keys list overlapping tokens by spelling (the name key lists Gen 42, Lev 21, Jer 4…; only 1Ch 2:48 is the name; the grain is Gen 42:1, 2, 19, 26; 43:2; 44:2; 47:14; Amo 8:5; Neh 10:32); the “break” and “buy” verbs share Gen 19:9; 41:57; 42:3, 5; Isa 14:25; Lam 1:15 (the first, fifth and sixth break, the others buy); Lev 22:22 שָׁבוּר has no stem in the corpus and is the qal passive participle. Open questions: (1) grain and “buy grain”: no cognate found ties grain to this root; the root's ṯbr cognates all mean break or destroy and so count against both words; “broken, threshed grain” or “rations broken off” are guesses. Leads not followed: Ugaritic or South Arabian for grain; Old Aramaic. (2) Jdg 7:15 שִׁבְרוֹ “its interpretation”: the link to break is not clear; Akkadian šabrû “interpreter of dreams” (Oracc armep x000077740) is usually taken from barû “see”, not this root, and is not recorded. (3) Gen 41:56 וַיִּשְׁבֹּר is a qal with the sense “sell”; the corpus has no hiphil there. (4) Leads not checked in their own dictionaries: Ugaritic ṯbr in DULAT, Ge'ez sabara in Leslau or Dillmann, Punic šbr in Krahmalkov (each cited here only through the Proto-Semitic list and Wiktionary). (5) The Peshitta's תְּבִירֵא at Luk 4:18 renders Isa 58:6 רְצוּצִים; the stem of Mat 12:20 נֶתְבַּר is read as peal. (6) The doctrine statements are reasoned conclusions to review."
+  "note": "Drafted 2026-11-18. Root key שבר; no existing entry used it. BDB keys: v.ay.aa and v.ay.ad (שָׁבוּר, a zero-token cross-reference to the verb) the verb “break”; v.ay.ab שֶׁבֶר “breaking”; v.ay.ah שֶׁבֶר “grain”; v.ay.ai the denominative verb “buy grain”; v.ay.ag מִשְׁבָּר; v.ay.af and m.dr.bl (a zero-token cross-reference) מַשְׁבֵּר; v.ay.ae שִׁבָּרוֹן; v.ay.ac the name Sheber in names/sheber.json. Biblical Aramaic תְּבַר is xw.aa.aa (Dan 2:42). Shared tokens: BDB's three שֶׁבֶר keys list overlapping tokens by spelling (the name key lists Gen 42, Lev 21, Jer 4…; only 1Ch 2:48 is the name; the grain is Gen 42:1, 2, 19, 26; 43:2; 44:2; 47:14; Amo 8:5; Neh 10:32); the “break” and “buy” verbs share Gen 19:9; 41:57; 42:3, 5; Isa 14:25; Lam 1:15 (the first, fifth and sixth break, the others buy); Lev 22:22 שָׁבוּר has no stem in the corpus and is the qal passive participle. Open questions: (1) grain and “buy grain”: no cognate found ties grain to this root; the root's ṯbr cognates all mean break or destroy and so count against both words; “broken, threshed grain” or “rations broken off” are guesses. Leads not followed: Ugaritic or South Arabian for grain; Old Aramaic. (2) Jdg 7:15 שִׁבְרוֹ “its interpretation”: the link to break is not clear; Akkadian šabrû “interpreter of dreams” (Oracc armep x000077740) is usually taken from barû “see”, not this root, and is not recorded. (3) Gen 41:56 וַיִּשְׁבֹּר is a qal with the sense “sell”; the corpus has no hiphil there. (4) Leads not checked in their own dictionaries: Ugaritic ṯbr in DULAT, Ge'ez sabara in Leslau or Dillmann, Punic šbr in Krahmalkov (each cited here only through the Proto-Semitic list and Wiktionary). (5) The Peshitta's תְּבִירֵא at Luk 4:18 renders Isa 58:6 רְצוּצִים; the stem of Mat 12:20 נֶתְבַּר is read as peal. (6) The doctrine statements are reasoned conclusions to review. (7) 2026-12-01: `origins` added: break (ṯ), grain (no sound shown; meaning only, and BDB's separate root) and child (the Peshitta's שַבֿרָא, whose š cannot be the ṯ of ܬܒܪ). If grain should stay with break, merge the two origins."
 }
