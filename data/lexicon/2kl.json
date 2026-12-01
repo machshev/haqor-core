@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "אכל",
   "status": "reviewed",
-  "reviewed": "2026-11-15",
+  "reviewed": "2026-12-01",
   "updated": "2026-11-30",
   "tags": [
     "food",
@@ -1435,7 +1435,8 @@
       ],
       "cognate_ids": [
         "arc-akal",
-        "akk-akalu"
+        "akk-akalu",
+        "akk-karsa-akalu"
       ],
       "summary": "Daniel’s Aramaic: to eat (grass, like oxen), to devour (of the beasts of the visions), and in the phrase “eat the pieces of” someone, to accuse him, an idiom Akkadian has too (karṣī akālu).",
       "stems": [
@@ -1536,9 +1537,11 @@
       "lang": "syc",
       "pos": "verb",
       "gloss": "eat, devour; (aphel) feed; (ethpeel, with ܩܪܨܐ) be accused",
-      "summary": "The Peshitta’s ܐܟܠ (ʾḵal), its ordinary verb for eating where the Greek has ἐσθίω, φαγεῖν or τρώγω; it also keeps the Aramaic idiom of accusing.",
+      "summary": "The Peshitta’s ܐܟܠ (ʾḵal), its ordinary verb for eating where the Greek has ἐσθίω, φαγεῖν or τρώγω; it also keeps the Aramaic idiom of accusing, “eat the pieces of” someone, and makes from it its word for διάβολος, ܐܟܠ ܩܪܨܐ (ʾāḵel qarṣā), “eater of pieces”: a false accuser, of men (2Ti 3:3) and of the false accuser of the gospels and Revelation.",
       "cognate_ids": [
-        "arc-akal"
+        "arc-akal",
+        "akk-karsa-akalu",
+        "ar-akkala"
       ],
       "stems": [
         {
@@ -1676,111 +1679,74 @@
                 "note": "The passive (ethpeel): the steward “was accused” to his master."
               }
             ]
+          },
+          {
+            "phrase": "אָכֶל קַרְצָא",
+            "gloss": "eater of pieces: false accuser, slanderer (for διάβολος)",
+            "evidence": [
+              {
+                "ref": "2Ti.3.3",
+                "role": "defining",
+                "note": "Among the men of the last days, “false accusers (διάβολοι)”: of people."
+              },
+              {
+                "ref": "Jhn.8.44",
+                "role": "defining",
+                "note": "To men who sought to kill him: “You are of your father the false accuser … he was a man-killer from the beginning … a liar.”"
+              },
+              {
+                "ref": "Mat.4.1",
+                "note": "Jesus led into the wilderness “to be tested by the false accuser”. Also Mat 4:5, 8, 11; Luk 4:2–13."
+              },
+              {
+                "ref": "Luk.4.2"
+              },
+              {
+                "ref": "Rev.2.10",
+                "role": "defining",
+                "note": "“The false accuser is about to cast some of you into prison”: the ruling power that imprisons the ecclesia."
+              },
+              {
+                "ref": "Rev.12.9",
+                "note": "The great dragon, the ancient serpent, called false accuser and adversary. Also Rev 20:2, 10."
+              },
+              {
+                "ref": "Eph.4.27",
+                "note": "“Do not give place to the false accuser.”"
+              },
+              {
+                "ref": "Mat.25.41"
+              },
+              {
+                "ref": "Jud.1.9"
+              }
+            ]
+          },
+          {
+            "phrase": "מֵאכַל קַרְצָא",
+            "gloss": "accusation; slander",
+            "evidence": [
+              {
+                "ref": "Jhn.18.29",
+                "role": "defining",
+                "note": "Pilate: “What accusation (κατηγορία) do you bring against this man?”"
+              },
+              {
+                "ref": "1Pe.2.1",
+                "role": "defining",
+                "note": "“Put away … all evil-speakings (καταλαλιάς).”"
+              },
+              {
+                "ref": "2Co.12.20"
+              },
+              {
+                "ref": "Rom.1.30",
+                "note": "“Slanderers (καταλάλους).”"
+              }
+            ]
           }
         ]
       }
-    },
-    {
-      "lemma": "אָכֶל־קַרְצָא",
-      "lang": "syc",
-      "pos": "noun",
-      "gender": "m",
-      "gloss": "false accuser (for διάβολος)",
-      "summary": "The Peshitta’s ܐܟܠ ܩܪܨܐ (ʾāḵel qarṣā), “eater of pieces”, from the Aramaic idiom of Dan 3:8 and 6:25: an accuser, a slanderer. It renders διάβολος, of men (2Ti 3:3) and of the false accuser of the gospels and Revelation.",
-      "cognate_ids": [
-        "akk-karsa-akalu",
-        "ar-akkala"
-      ],
-      "senses": [
-        {
-          "id": "false-accuser",
-          "gloss": "false accuser, slanderer",
-          "definition": "One who accuses another, falsely, to his harm; the Peshitta’s word for διάβολος.",
-          "evidence": [
-            {
-              "ref": "2Ti.3.3",
-              "role": "defining",
-              "note": "Among the men of the last days, “false accusers (διάβολοι)”: of people."
-            },
-            {
-              "ref": "Jhn.8.44",
-              "role": "defining",
-              "note": "To men who sought to kill him: “You are of your father the false accuser … he was a man-killer from the beginning … a liar.”"
-            },
-            {
-              "ref": "Mat.4.1",
-              "note": "Jesus led into the wilderness “to be tested by the false accuser”. Also Mat 4:5, 8, 11; Luk 4:2–13."
-            },
-            {
-              "ref": "Luk.4.2"
-            },
-            {
-              "ref": "Rev.2.10",
-              "role": "defining",
-              "note": "“The false accuser is about to cast some of you into prison”: the ruling power that imprisons the ecclesia."
-            },
-            {
-              "ref": "Rev.12.9",
-              "note": "The great dragon, the ancient serpent, called false accuser and adversary. Also Rev 20:2, 10."
-            },
-            {
-              "ref": "Eph.4.27",
-              "note": "“Do not give place to the false accuser.”"
-            },
-            {
-              "ref": "Mat.25.41"
-            },
-            {
-              "ref": "Jud.1.9"
-            }
-          ],
-          "kin": [
-            "accuse-arc"
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "מֵאכַל־קַרְצָא",
-      "lang": "syc",
-      "pos": "noun",
-      "gender": "m",
-      "gloss": "accusation, slander",
-      "summary": "The Peshitta’s ܡܐܟܠ ܩܪܨܐ, the act of the ʾāḵel qarṣā: an accusation, slander.",
-      "cognate_ids": [
-        "akk-karsa-akalu",
-        "ar-akkala"
-      ],
-      "senses": [
-        {
-          "id": "accusation-slander",
-          "gloss": "accusation; slander",
-          "definition": "A charge brought against someone; evil-speaking.",
-          "evidence": [
-            {
-              "ref": "Jhn.18.29",
-              "role": "defining",
-              "note": "Pilate: “What accusation (κατηγορία) do you bring against this man?”"
-            },
-            {
-              "ref": "1Pe.2.1",
-              "role": "defining",
-              "note": "“Put away … all evil-speakings (καταλαλιάς).”"
-            },
-            {
-              "ref": "2Co.12.20"
-            },
-            {
-              "ref": "Rom.1.30",
-              "note": "“Slanderers (καταλάλους).”"
-            }
-          ],
-          "kin": [
-            "false-accuser",
-            "accuse-arc"
-          ]
-        }
-      ]
     },
     {
       "lemma": "מֵאכוּלְתָּא",
@@ -2276,5 +2242,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13 for Leviticus 23 (תֹּאכֵלוּ, Lev 23:6; תֹאכְלוּ, 23:14). Root key אכל as the database has it. Every BDB word under the root is kept. BDB key a.dc.aa also counts 2Sa 22:39 וָאֲכַלֵּם and Ezk 43:8 וָאֲכַל (piel), which are forms of כלה “finish, consume” (piel), not this root, so no piel stem is entered; and Ezk 21:33 לְהָכִיל (counted under the hiphil, “polished to consume”), which may be הֵכִיל “contain” (כול); BDB’s note on Pro 30:1 וְאֻכָל (read וָאֵכֶל, see כלה) is left out. Its ‘no stem’ tokens (Exo 12:4; 16:16, 18, 21; Mal 1:12, אָכְלוֹ) are also counted under אֹכֶל (a.dc.ab), where they are cited. The forms אֻכַּל (Exo 3:2; Isa 1:20; Nam 1:10; Neh 2:3, 13) are entered as pual; they may be a qal passive. The Aramaic key xa.al.aa counts seventeen Hebrew qal forms spelled אָכְלָה (Num 21:28; Jol 1:19 etc.) besides its seven tokens in Daniel (3:8; 4:30; 6:25; 7:5, 7, 19, 23), so its use count is high. m.ad.ah and m.bx.ae are zero-token cross-references, put on מַאֲכָל and מַכֹּלֶת. Klein’s אוֹכִיל (Hos 11:4) is the hiphil of the verb and is cited there. Peshitta: SEDRA root 89 ܐܟܠ, lexemes 112 ܐܟܠ (eat; accuse; feed), 113 ܐܟܠ ܩܪܨܐ (accuser, for διάβολος ×17), 116 ܡܐܟܘܠܬܐ (food), 117 ܡܐܟܠ ܩܪܨܐ (accusation), found in the BFBS word list; verse lists taken from it. Not entered: 111 ܐܟܘܠܐ glutton (Mat 11:19; Luk 7:34, for φάγος), 115 ܐܟܠܐ eater, moth (Mat 6:19–20; Heb 12:29 ‘devouring fire’), 118 ܡܐܟܠܐ food (Rom 14:17; Col 2:16; Heb 9:10); the Hebrew-script pointings of the Syriac lemmas are approximate and should be checked against Payne Smith. Not consulted: Geʿez (Dillmann, Leslau) for ʾəkl “grain, food”, known here only from Biella’s comparison; Payne Smith for the Syriac. No merged letters in the root. Judgment calls for review: (1) the doctrine ‘false-accuser’ states the wilderness reading of Mat 4 / Luk 4 and of Rev 2:10 as the ruling powers; (2) the ‘creation’ doctrine reads Gen 1:29–30 and 9:3 as no flesh-eating before the flood; (3) the ‘consuming-fire’ doctrine’s conclusion that judgment consumes rather than torments."
+  "note": "Drafted 2026-11-13 for Leviticus 23 (תֹּאכֵלוּ, Lev 23:6; תֹאכְלוּ, 23:14). Root key אכל as the database has it. Every BDB word under the root is kept. BDB key a.dc.aa also counts 2Sa 22:39 וָאֲכַלֵּם and Ezk 43:8 וָאֲכַל (piel), which are forms of כלה “finish, consume” (piel), not this root, so no piel stem is entered; and Ezk 21:33 לְהָכִיל (counted under the hiphil, “polished to consume”), which may be הֵכִיל “contain” (כול); BDB’s note on Pro 30:1 וְאֻכָל (read וָאֵכֶל, see כלה) is left out. Its ‘no stem’ tokens (Exo 12:4; 16:16, 18, 21; Mal 1:12, אָכְלוֹ) are also counted under אֹכֶל (a.dc.ab), where they are cited. The forms אֻכַּל (Exo 3:2; Isa 1:20; Nam 1:10; Neh 2:3, 13) are entered as pual; they may be a qal passive. The Aramaic key xa.al.aa counts seventeen Hebrew qal forms spelled אָכְלָה (Num 21:28; Jol 1:19 etc.) besides its seven tokens in Daniel (3:8; 4:30; 6:25; 7:5, 7, 19, 23), so its use count is high. m.ad.ah and m.bx.ae are zero-token cross-references, put on מַאֲכָל and מַכֹּלֶת. Klein’s אוֹכִיל (Hos 11:4) is the hiphil of the verb and is cited there. Peshitta: SEDRA root 89 ܐܟܠ, lexemes 112 ܐܟܠ (eat; accuse; feed), 113 ܐܟܠ ܩܪܨܐ (accuser, for διάβολος ×17), 116 ܡܐܟܘܠܬܐ (food), 117 ܡܐܟܠ ܩܪܨܐ (accusation), found in the BFBS word list; verse lists taken from it. 113 and 117 are entered as phrases of the Syriac verb, not as words, and their reviewed occurrences name the verb. Not entered: 111 ܐܟܘܠܐ glutton (Mat 11:19; Luk 7:34, for φάγος), 115 ܐܟܠܐ eater, moth (Mat 6:19–20; Heb 12:29 ‘devouring fire’), 118 ܡܐܟܠܐ food (Rom 14:17; Col 2:16; Heb 9:10); the Hebrew-script pointings of the Syriac lemmas are approximate and should be checked against Payne Smith. Not consulted: Geʿez (Dillmann, Leslau) for ʾəkl “grain, food”, known here only from Biella’s comparison; Payne Smith for the Syriac. No merged letters in the root. Judgment calls for review: (1) the doctrine ‘false-accuser’ states the wilderness reading of Mat 4 / Luk 4 and of Rev 2:10 as the ruling powers; (2) the ‘creation’ doctrine reads Gen 1:29–30 and 9:3 as no flesh-eating before the flood; (3) the ‘consuming-fire’ doctrine’s conclusion that judgment consumes rather than torments."
 }
