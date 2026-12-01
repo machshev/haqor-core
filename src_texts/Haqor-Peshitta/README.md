@@ -310,8 +310,8 @@ positions, now entered: new root articles for the Greek loans antichrist
 3 John has 15 verse reviews in one chapter. Each of its 228 English spans
 selects one Aramaic word, and all 211 source positions give the pointed
 surface, contextual English, root, lemma, article ID and zero-based word
-index. The report lists one missing target at one position: a Syriac name
-article for Diotrephes (1:9).
+index. The report lists the one target that was missing, at one position,
+now entered: a Syriac name article for Diotrephes (1:9).
 [3 John verse reviews](../Haqor-Review/peshitta/64) ·
 [3 John missing-entry report](../../doc/lexicon/3-john-missing-entries.tsv)
 
@@ -13814,8 +13814,10 @@ Source checks for 2 John 1:
 - The verb prosper (1:2, the peal imperfect and the aphel participle,
   SEDRA 2697) links to the Syriac word already in the article for
   צלח, 9l7#2.
-- Diotrephes, דִּיָוטרֵפִֿיס (1:9, SEDRA 687), is not yet in the lexicon;
-  its link points to a new Syriac name article, and the report records it.
+- Diotrephes, דִּיָוטרֵפִֿיס (1:9, SEDRA 687), was not yet in the lexicon;
+  its link points to a new Syriac name article, now entered as a draft
+  and tied to his person record, and the report records it. The name
+  article for Gaius now also names the Gaius of 3 John among its bearers.
 
 <details>
 <summary>Earlier 3 John translation notes, before the single-word alignment review</summary>
