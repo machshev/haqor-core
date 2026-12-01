@@ -246,6 +246,22 @@ shorter spelling פילמונ after the preposition.
 [Philemon verse reviews](../Haqor-Review/peshitta/57) ·
 [Philemon missing-entry report](../../doc/lexicon/philemon-missing-entries.tsv)
 
+Hebrews has 303 verse reviews across 13 chapters. Each of its 4,687 English
+spans selects one Aramaic word. The reviews give the pointed surface,
+contextual English, root, lemma, article ID and zero-based word index for
+all 4,288 source positions. The report lists the 57 missing targets and all
+97 occurrences that use them. These include 39 lexemes in existing articles,
+three new root articles and 15 Syriac name articles.
+[Hebrews verse reviews](../Haqor-Review/peshitta/58) ·
+[Hebrews missing-entry report](../../doc/lexicon/hebrews-missing-entries.tsv)
+
+Barak (11:32) and Levi (7:5, 9) use existing name articles with the same
+pointed spelling. Joshua (4:8) links to the name article for the son of Nun.
+The review records his Syriac name יֵשֻוע, which Hebrews also uses for Jesus.
+Salem (7:1–2) has a proposed Syriac slot under שלמ alongside the article’s
+Hebrew entry for Melchizedek’s city. Salim in John 3:23 has the same Syriac
+spelling and its own place entry.
+
 Current coverage: Matthew 1-28, Mark 1-16, Luke 1-24, John 1-21, Acts 1-28, Romans 1-16, 1 Corinthians 1-16, 2 Corinthians 1-13, Galatians 1-6, Ephesians 1-6, Philippians 1-4, Colossians 1-4, 1 Thessalonians 1-5, 2 Thessalonians 1-3, 1 Timothy 1-6, 2 Timothy 1-4, Titus 1-3, Philemon, Hebrews 1-13, James 1-5, 1 Peter 1-5, 2 Peter 1-3, 1 John 1-5, 2 John, 3 John, Jude, and Revelation 1-22
 (7,958 of 7,958 Peshitta verses; 0 remain). All Peshitta verses are translated and linked.
 All Peshitta verses use the reviewed, linked source; none requires the
@@ -10089,6 +10105,9 @@ Source checks for Philemon 1:
   with fellow workers. The final grace, of our Lord, Jesus, Messiah,
   with, your spirit and Amen are separately linked. No unwritten
   brethren is added to the closing blessing.
+
+The chapter notes for Hebrews below record the earlier alignment pass. The
+current verse reviews and chapter ledger supersede their shared-span decisions.
 
 Source checks for Hebrews 1:
 
