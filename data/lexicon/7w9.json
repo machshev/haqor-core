@@ -14,7 +14,7 @@
     "exclusion"
   ],
   "gloss": "outside; the street; outer; a partition wall",
-  "summary": "What lies outside: outside a house, a tent, an ark, a city or the camp. The noun חוּץ is the outside of a thing and, with its prepositions, “outside, out of doors”; in the plural חוּצוֹת it is the streets of a city, set beside its open squares, and the open country beyond, set beside the earth. Outside the camp the law put the unclean, the condemned and the body of the sin offering, and there Jesus suffered (Heb 13:11–13). The adjective חִיצוֹן is “outer”, above all the outer court of the house of Yahweh, and the one חַיִץ is a wall of loose stones the false prophets plaster over (Ezk 13:10). The Aramaic and Syriac verb “be tight, form a partition” and Arabic ḥāṣa “sew up” suggest a root sense of closing off, from which the wall and what lies beyond it would follow, but no verse shows that link.",
+  "summary": "What lies outside: outside a house, a tent, an ark, a city or the camp. The noun חוּץ is the outside of a thing and, with its prepositions, “outside, out of doors”; in the plural חוּצוֹת it is the streets of a city, set beside its open squares, and the open country beyond, set beside the earth. Outside the camp the law put the unclean, the condemned and the body of the sin offering, and there Jesus suffered (Heb 13:11–13). The adjective חִיצוֹן is “outer”, above all the outer court of the house of Yahweh, and the noun חַיִץ, found once, is a wall of loose stones the false prophets plaster over (Ezk 13:10). The Peshitta's verb חָץ binds a ship fast (Act 27:17); it, the Aramaic verb “be tight, form a partition” and Arabic ḥāṣa “sew up” suggest a root sense of closing off, from which the wall and what lies beyond it would follow, but no verse shows that link.",
   "words": [
     {
       "lemma": "חוּץ",
@@ -566,7 +566,8 @@
                 "ref": "Psa.18.43"
               },
               {
-                "ref": "Isa.10.6"
+                "ref": "Isa.10.6",
+                "note": "With חֹמֶר for טִיט: “to make them a trampling like the clay of the streets”."
               },
               {
                 "ref": "Mic.7.10"
@@ -783,12 +784,11 @@
             },
             {
               "ref": "Ezk.13.12",
-              "role": "defining",
-              "note": "“Behold, the wall (הַקִּיר) has fallen”: the same wall called קִיר."
+              "note": "Context, without the word: “Behold, the wall (הַקִּיר) has fallen”: the same wall called קִיר."
             },
             {
               "ref": "Ezk.13.14",
-              "note": "“I will break down the wall that you plastered … and its foundation will be laid bare.”"
+              "note": "Context, without the word: “I will break down the wall (הַקִּיר) that you plastered … and its foundation will be laid bare.”"
             },
             {
               "ref": "Act.23.3",
@@ -820,6 +820,11 @@
       "root": "חצ",
       "pos": "verb",
       "gloss": "bind fast",
+      "cognate_ids": [
+        "syc-has",
+        "ar-hasa"
+      ],
+      "summary": "Once in the Peshitta, of binding a ship tight in a storm: the root's sense of binding close, as Syriac “tighten” and Arabic ḥāṣa “sew up”. No Hebrew word of the root shows it.",
       "stems": [
         {
           "stem": "pael",
@@ -828,11 +833,12 @@
             {
               "id": "syriac-bind-fast",
               "gloss": "bind fast",
-              "definition": "To secure something tightly. The sailors use ropes to hold the ship together.",
+              "definition": "To bind something tight: in the storm the sailors bound the ship fast to hold it together.",
               "evidence": [
                 {
                   "ref": "Act.27.17",
-                  "role": "defining"
+                  "role": "defining",
+                  "note": "“When we had taken it up, we were binding (מחַיצִינ) and securing her”: the ship bound fast in the storm."
                 }
               ]
             }
@@ -873,7 +879,7 @@
       "translit": "ḥāṣ, ḥeṣā",
       "gloss": "tighten, strengthen; bond, shroud; (adverb) strongly",
       "relation": "cognate",
-      "note": "Syriac: the binding sense of the root, as Jewish Aramaic “be tight, tie closely” and Arabic ḥāṣa “sew up”. No Hebrew word of the root shows it, so it is named on none; it is evidence of what the root meant before the sense “partition, outside”, if the two are one.",
+      "note": "Syriac: the binding sense of the root, as Jewish Aramaic “be tight, tie closely” and Arabic ḥāṣa “sew up”. No Hebrew word of the root shows it, but the Peshitta's verb does (Act 27:17); it is evidence of what the root meant before the sense “partition, outside”, if the two are one.",
       "sounds": {
         "צ": "ṣ"
       },

@@ -15,7 +15,7 @@
     "binding"
   ],
   "gloss": "make smoke, send up in smoke; burn incense; (Aramaic) knot, joint",
-  "summary": "To make an offering go up as smoke: the fat, the whole burnt offering and the memorial of the grain offering turned to smoke on the altar as “a scent of rest to Yahweh”, and the sweet incense burned morning and evening before him. The noun קְטֹרֶת is that incense, compounded by Yahweh's own recipe and burned only by Aaron's seed (Num 17:5), whose cloud covered the mercy seat (Lev 16:13) and which David asked to be the likeness of his prayer (Psa 141:2); the piel is almost always the incense of the high places and of other gods. Akkadian qatāru “smoke”, qutru “smoke” and qutrēnu “incense offering”, Ugaritic qṭr “smoke” and Sabaic mqṭr “incense altar” show the same sense. The same spelling also covers “tie, knot” (Daniel's Aramaic קְטַר, the Syriac and Jewish Aramaic verb “tie”, and perhaps Ezk 46:22 “enclosed”), and how that joins the smoke is not clear.",
+  "summary": "To make an offering go up as smoke: the fat, the whole burnt offering and the memorial of the grain offering turned to smoke on the altar as “a scent of rest to Yahweh”, and the sweet incense burned morning and evening before him. The noun קְטֹרֶת is that incense, compounded by Yahweh's own recipe and burned only by Aaron's seed (Num 17:5), whose cloud covered the mercy seat (Lev 16:13) and which David asked to be the likeness of his prayer (Psa 141:2); the piel is almost always the incense of the high places and of other gods. Akkadian qatāru “smoke”, qutru “smoke” and qutrēnu “incense offering”, Ugaritic qṭr “smoke” and Sabaic mqṭr “incense altar” show the same sense. The same spelling also covers “tie, knot”: Daniel's Aramaic קְטַר, the joints of the loins and the knots of hard problems; the Peshitta's verb “be joined together”, its קֵטרָא “bond” and קטִירָא “force”; and perhaps Ezk 46:22 “enclosed”. How that joins the smoke is not clear.",
   "words": [
     {
       "lemma": "קָטַר",
@@ -409,7 +409,7 @@
         {
           "id": "incense",
           "gloss": "incense",
-          "definition": "The fragrant compound burned before Yahweh: stacte, onycha, galbanum and pure frankincense, salted, pure and holy, made by his recipe and for no other use; burned on its own golden altar, morning and evening, and in the censers. “Strange” incense, and incense offered by those he had not chosen, brought death.",
+          "definition": "The fragrant compound burned before Yahweh: stacte, onycha, galbanum and pure frankincense, salted, pure and holy, made by his recipe and for no other use; burned on its own golden altar, morning and evening, and in the censers. “Strange” incense was forbidden, and incense offered with strange fire or by those he had not chosen brought death.",
           "evidence": [
             {
               "ref": "Exo.30.34",
@@ -904,7 +904,7 @@
             },
             {
               "ref": "2Ch.28.24",
-              "note": "Ahaz “made himself altars in every corner of Jerusalem”."
+              "note": "Context, without the word: Ahaz “made himself altars in every corner of Jerusalem”."
             }
           ],
           "kin": [
@@ -989,7 +989,7 @@
                 },
                 {
                   "ref": "Ezk.46.24",
-                  "note": "“These are the houses of those who boil, where the ministers of the house boil the people's sacrifice.”"
+                  "note": "Context, without the word: “These are the houses of those who boil, where the ministers of the house boil the people's sacrifice.”"
                 }
               ],
               "kin": [
@@ -1005,6 +1005,7 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "force",
+      "summary": "Force, constraint: those who lead the disciples away “by force” (Mat 5:44) and the kingdom “assailed by force” (Mat 11:12). From the Syriac verb “tie, bind”, as compulsion that binds; the verses do not show the step from binding to force.",
       "senses": [
         {
           "id": "syriac-force",
@@ -1013,11 +1014,13 @@
           "evidence": [
             {
               "ref": "Mat.5.44",
-              "role": "defining"
+              "role": "defining",
+              "note": "“Pray for those who lead you away בַּקטִירָא, by force, and persecute you.”"
             },
             {
               "ref": "Mat.11.12",
-              "role": "example"
+              "role": "example",
+              "note": "“The kingdom of heaven בַּקטִירָא מֵתּדַּבֿרָא, is assailed by force, and the violent (קטִירָנֵא) seize it.”"
             }
           ]
         }
@@ -1028,6 +1031,7 @@
       "lang": "syc",
       "pos": "adjective",
       "gloss": "violent",
+      "summary": "Formed from קטִירָא “force”: those who use force.",
       "senses": [
         {
           "id": "syriac-violent",
@@ -1036,7 +1040,8 @@
           "evidence": [
             {
               "ref": "Mat.11.12",
-              "role": "defining"
+              "role": "defining",
+              "note": "“The violent (קטִירָנֵא) seize it.”"
             }
           ]
         }
@@ -1047,15 +1052,20 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "bond",
+      "cognate_ids": [
+        "syc-qtr"
+      ],
+      "summary": "A bond: the root's sense “tie, bind”, as the Syriac noun “tie, knot, bond”.",
       "senses": [
         {
           "id": "syriac-bond",
           "gloss": "bond",
-          "definition": "Something that holds a person captive. Peter describes Simon as bound by unrighteousness.",
+          "definition": "Something that holds a person captive: Peter sees Simon “in bonds of iniquity”.",
           "evidence": [
             {
               "ref": "Act.8.23",
-              "role": "defining"
+              "role": "defining",
+              "note": "“In the gall of bitterness וַבֿקֵטרֵא דּעַולָא, and bonds of iniquity, I see you are.”"
             }
           ]
         }
@@ -1066,6 +1076,9 @@
       "lang": "syc",
       "pos": "verb",
       "gloss": "tie, join together",
+      "cognate_ids": [
+        "syc-qtr"
+      ],
       "stems": [
         {
           "stem": "ethpaal",
@@ -1078,7 +1091,8 @@
               "evidence": [
                 {
                   "ref": "Eph.4.16",
-                  "role": "defining"
+                  "role": "defining",
+                  "note": "“The whole body is fitted together ומֵתֿקַטַר, and held together, by every joint.”"
                 }
               ]
             }

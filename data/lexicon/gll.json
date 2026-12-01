@@ -15,7 +15,7 @@
     "place-names"
   ],
   "gloss": "roll, roll away; what is rolled or round: heap, wave, scroll, wheel, skull, bowl",
-  "summary": "To roll: a stone from the mouth of a well or to the mouth of a cave, the heavens rolled up like a scroll, justice rolling on like waters, a garment rolled in blood, and in a figure to roll one's way or works onto Yahweh, committing them to him. Its nouns are things rolled or round: גַּל a heap of stones or a wave of the sea, מְגִלָּה a scroll, גַּלְגַּל a wheel or whirl, גֻּלְגֹּלֶת a skull (Golgotha), גֻּלָּה a bowl or basin, and the place names Gilgal, where Yahweh “rolled away” the reproach of Egypt, and Galilee, “the circuit”. בִּגְלַל is “on account of”. The Aramaic and Syriac roll, wave, wheel and skull, Akkadian galālu “roll”, gulgullu “skull” and gullu “bowl”, and Arabic jallah “a lump of dung” and min jalalika “for your sake” match its words.",
+  "summary": "To roll: a stone from the mouth of a well or to the mouth of a cave, the heavens rolled up like a scroll, justice rolling on like waters, a garment rolled in blood, and in a figure to roll one's way or works onto Yahweh, committing them to him. Its nouns are things rolled or round: גַּל a heap of stones or a wave of the sea, מְגִלָּה a scroll, גַּלְגַּל a wheel or whirl, גֻּלְגֹּלֶת a skull (Golgotha), גֻּלָּה a bowl or basin, גָּלִיל a ring and the district of Galilee, and גֵּל dung, in lumps burned as fuel; the place Gilgal is where Yahweh “rolled away” the reproach of Egypt. Its commonest word, גִּלּוּלִים, is the name for Israel's idols, above all in Ezekiel, and בִּגְלַל is “on account of”; how either comes from rolling is not clear. Scripture's Aramaic has the rolled stones of the second house, the wheels of the throne in Daniel and Cyrus' scroll, and the Peshitta a wheel, a parchment roll and “Galilean”; Akkadian galālu “roll”, gulgullu “skull” and gullu “bowl”, Aramaic and Syriac roll, wave and wheel, and Arabic jallah “a lump of dung” and min jalalika “for your sake” match its words.",
   "words": [
     {
       "lemma": "גִּלּוּל",
@@ -1500,6 +1500,7 @@
       "root": "גלילא",
       "pos": "noun",
       "gloss": "Galilean",
+      "summary": "A man of Galilee, the district called גָּלִיל.",
       "senses": [
         {
           "id": "syriac-galilean",
@@ -1508,7 +1509,8 @@
           "evidence": [
             {
               "ref": "Mrk.14.70",
-              "role": "defining"
+              "role": "defining",
+              "note": "“You are also a Galilean (גּלִילָיָא), and your speech is like theirs.”"
             }
           ]
         }
@@ -1517,10 +1519,14 @@
     {
       "lemma": "מגַֿלְתָּא",
       "lang": "syc",
-      "sedra_root": 372,
       "pos": "noun",
-      "gender": "f",
       "gloss": "scroll, parchment",
+      "cognate_ids": [
+        "syc-megalta"
+      ],
+      "summary": "A roll of parchment, as Hebrew and Aramaic מְגִלָּה “scroll”.",
+      "sedra_root": 372,
+      "gender": "f",
       "senses": [
         {
           "id": "syriac-parchment",
@@ -1529,7 +1535,8 @@
           "evidence": [
             {
               "ref": "2Ti.4.13",
-              "role": "defining"
+              "role": "defining",
+              "note": "“The books, and especially כֵּרכֵּא דַּמגַֿלֵא, the rolls of parchment.”"
             }
           ],
           "kin": [
@@ -1542,10 +1549,11 @@
     {
       "lemma": "גִּיגֿלָא",
       "lang": "syc",
-      "sedra_root": 367,
       "pos": "noun",
-      "gender": "m",
       "gloss": "wheel",
+      "summary": "The Syriac form of the doubled word גַּלְגַּל “wheel”: a thing that rolls round and round.",
+      "sedra_root": 367,
+      "gender": "m",
       "senses": [
         {
           "id": "syriac-wheel",
@@ -1554,7 +1562,8 @@
           "evidence": [
             {
               "ref": "Jas.3.6",
-              "role": "defining"
+              "role": "defining",
+              "note": "“Sets ablaze the course of our generations, which run like wheels (גִּיגֿלֵא).”"
             }
           ],
           "kin": [
