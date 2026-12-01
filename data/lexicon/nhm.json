@@ -2,7 +2,7 @@
   "id": "nhm",
   "root": "נהמ",
   "status": "draft",
-  "updated": "2026-11-19",
+  "updated": "2026-12-01",
   "gloss": "groan",
   "summary": "A groan or roaring complaint.",
   "words": [
@@ -87,6 +87,44 @@
         }
       ],
       "gender": "m"
+    },
+    {
+      "lemma": "נהַמ",
+      "lang": "syc",
+      "pos": "verb",
+      "gloss": "roar",
+      "stems": [
+        {
+          "stem": "peal",
+          "gloss": "roar",
+          "senses": [
+            {
+              "id": "syriac-roar",
+              "gloss": "roar",
+              "definition": "The sound of a lion on the prowl. The adversary, Satan, goes about like a roaring lion seeking whom he may devour.",
+              "evidence": [
+                {
+                  "ref": "1Pe.5.8",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Pro.28.15",
+                  "role": "example",
+                  "note": "A wicked ruler over a poor people is a roaring (נֹהֵם) lion."
+                },
+                {
+                  "ref": "Isa.5.29",
+                  "role": "example",
+                  "note": "The nation Yahweh brings roars (יִנְהֹם) like young lions and seizes its prey."
+                }
+              ],
+              "kin": [
+                "roar-groan"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "note": "Drafted for Psalm 38 coverage.",
