@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "שלש",
   "status": "draft",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "tags": [
     "number",
     "time",
@@ -12,8 +12,8 @@
     "war",
     "resurrection"
   ],
-  "gloss": "three; thirty; third, a third part; (שָׁלִישׁ) officer, the third man, choice sayings",
-  "summary": "שלש is the number three: שָׁלֹשׁ “three”, its plural שְׁלֹשִׁים “thirty”, the ordinal שְׁלִישִׁי “third”, whose feminine is also “a third part”, the adverb שִׁלְשֹׁם “the day before yesterday” (literally the third day back), שִׁלֵּשִׁים “the third generation”, and a verb “do a third time, make three”. Scripture counts by it the three days of a journey (Num 10:33), the three feasts at which every male appears before Yahweh (Exo 23:14, 17), and the two or three witnesses on whose word a matter stands (Deu 19:15); “on the third day” Yahweh comes down on Sinai (Exo 19:11) and “raises us up” (Hos 6:2), the day on which Christ was raised “according to the scriptures” (1Co 15:4). The שָׁלִישׁ of the chariots and of the king’s side (Exo 14:7; 2Ki 7:2) is the third man, as Akkadian tašlīšu shows. Arabic ṯalāṯ, Ugaritic ṯlṯ, Sabaean ṯlṯ, Akkadian šalāš, Phoenician šlš and Aramaic תְּלָת all mean “three”; the older sound behind both shins is ṯ, so the Aramaic of Daniel and Ezra writes the root תלת. The plural in Proverbs 22:20 describes what the teacher has written.",
+  "gloss": "three; thirty; third, a third part; (שָׁלִישׁ) officer, the third man",
+  "summary": "שלש is the number three: שָׁלֹשׁ “three”, its plural שְׁלֹשִׁים “thirty”, the ordinal שְׁלִישִׁי “third”, whose feminine is also “a third part”, the adverb שִׁלְשֹׁם “the day before yesterday” (literally the third day back), שִׁלֵּשִׁים “the third generation”, and a verb “do a third time, make three”. Scripture counts by it the three days of a journey (Num 10:33), the three feasts at which every male appears before Yahweh (Exo 23:14, 17), and the two or three witnesses on whose word a matter stands (Deu 19:15); “on the third day” Yahweh comes down on Sinai (Exo 19:11) and “raises us up” (Hos 6:2), the day on which Christ was raised “according to the scriptures” (1Co 15:4). The שָׁלִישׁ of the chariots and of the king’s side (Exo 14:7; 2Ki 7:2) is the third man, as Akkadian tašlīšu shows; how a measure (Isa 40:12), an instrument (1Sa 18:6) and the שָׁלִישִׁים the teacher has written (Pro 22:20) come from three is not shown. Arabic ṯalāṯ, Ugaritic ṯlṯ, Sabaean ṯlṯ, Akkadian šalāš, Phoenician šlš and Aramaic תְּלָת all mean “three”; the older sound behind both shins is ṯ, so the Aramaic of Daniel and Ezra and the Peshitta write the root תלת: three, thirty and third, Belshazzar’s “third” ruler in the kingdom (Dan 5:7), and the Peshitta’s “third day” of the resurrection (Mat 16:21).",
   "words": [
     {
       "lemma": "שָׁלֹשׁ",
@@ -767,6 +767,10 @@
                 {
                   "ref": "Jos.9.17",
                   "note": "Israel came to the Gibeonites’ cities on the third day."
+                },
+                {
+                  "ref": "1Sa.20.5",
+                  "note": "“I will hide in the field until the third evening (הָעֶרֶב הַשְּׁלִשִׁית).”"
                 }
               ]
             },
@@ -841,10 +845,6 @@
                 {
                   "ref": "1Sa.19.21",
                   "note": "Saul sent messengers a third time."
-                },
-                {
-                  "ref": "1Sa.20.5",
-                  "note": "“I will hide in the field until the third evening.”"
                 }
               ]
             }
@@ -1121,7 +1121,7 @@
             },
             {
               "ref": "2Sa.23.8",
-              "note": "“Chief of the שָּׁלִשִׁי”: of David’s captains, or (as the parallel 1Ch 11:11 and 2Sa 23:18 read) of the Three."
+              "note": "“Chief of the הַשָּׁלִשִׁי”: of David’s captains, or of the Three, as Abishai is “chief of the Three” (2Sa 23:18); the parallel 1Ch 11:11 has the Thirty (written השלושים)."
             }
           ]
         }
@@ -1139,7 +1139,7 @@
         "ar-thulth",
         "arc-tilta"
       ],
-      "summary": "A measure, twice. The name suggests a third part of some larger measure, as Arabic ṯulṯ and the Targum’s תִּלְתָּא at Psa 80:6 take it, but which measure is not shown. The corpus files the same sixteen spelled tokens under this word, the officer and the instrument alike; only Isa 40:12 and Psa 80:6 are this word.",
+      "summary": "A measure, twice. The name suggests a third part of some larger measure, as Arabic ṯulṯ and the Targum’s תִּלְתָּא at Psa 80:6 take it, but which measure is not shown.",
       "senses": [
         {
           "id": "third-measure",
@@ -1501,7 +1501,7 @@
         "ar-thalith",
         "akk-salsu"
       ],
-      "summary": "The Aramaic ordinal, once (feminine, written תליתיא and read תְלִיתָאָה). The corpus does not tag Dan 2:39 with this word; it files the one token of תַּלְתִּי (Dan 5:7) here as well.",
+      "summary": "The Aramaic ordinal, once (feminine, written תליתיא and read תְלִיתָאָה).",
       "senses": [
         {
           "id": "third-2",
@@ -1569,7 +1569,7 @@
       "root": "תלת",
       "pos": "numeral",
       "gloss": "three; (with דְּ) third; (in compounds) three hundred",
-      "summary": "The Peshitta’s three: feminine תְּלָת, masculine תְּלָתָא. With דְּ it gives the ordinal, “the third day” (Mat 16:21). SEDRA files תְּלָתְמָאא “three hundred” (Mrk 14:5) as a lexeme of its own.",
+      "summary": "The Peshitta’s three: feminine תְּלָת, masculine תְּלָתָא. With דְּ it gives the ordinal, “the third day” (Mat 16:21). “Three hundred” is written as one word, תְּלָתְמָאא (Mrk 14:5).",
       "cognate_ids": [
         "arc-telat",
         "ar-thalath",
@@ -1648,7 +1648,7 @@
             {
               "ref": "1Co.15.4",
               "role": "defining",
-              "note": "“He was raised on the third day, as it is written.”"
+              "note": "“He rose on the third (לַתְלָתָא) day, as it is written.”"
             },
             {
               "ref": "Luk.24.46"
@@ -1761,16 +1761,18 @@
     {
       "lemma": "שָׁלִישׁ",
       "pos": "adjective",
-      "gloss": "choice sayings",
+      "gloss": "choice sayings (uncertain)",
+      "summary": "Once, read שָׁלִישִׁים where the letters written are שלשום, the spelling of the adverb “formerly” (Pro 22:20). The verse says only that the teacher has written them “with counsel and knowledge”: whether they are noble things, as the שָׁלִישׁ is a high officer, thirty sayings, the plural of three, or the adverb, the text does not settle, so the word’s tie to the root’s sense is unclear.",
       "senses": [
         {
           "id": "choice-sayings",
           "gloss": "choice sayings",
-          "definition": "In this reading, distinguished or weighty things written to impart counsel and knowledge. The form has also been understood numerically as thirty sayings.",
+          "definition": "Things the teacher has written for the hearer, full of counsel and knowledge; what kind of things the word names is not shown.",
           "evidence": [
             {
               "ref": "Pro.22.20",
-              "role": "defining"
+              "role": "defining",
+              "note": "“Have I not written for you שָׁלִישִׁים, with counsel and knowledge?” (written שלשום)."
             }
           ]
         }
