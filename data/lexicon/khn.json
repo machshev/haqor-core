@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "כהנ",
   "status": "draft",
-  "updated": "2026-11-13",
+  "updated": "2026-12-01",
   "tags": [
     "priesthood",
     "worship",
@@ -14,7 +14,7 @@
     "kingdom"
   ],
   "gloss": "priest; act as priest; priesthood",
-  "summary": "כֹּהֵן is the priest: the man Yahweh sets apart to draw near to him at his altar for the people, offering, making covering, waving the firstfruits before him, blowing the trumpets, and keeping and teaching his law (Exo 28:1; Num 18:7; Lev 23:10–11; Num 10:8; Mal 2:7). The office belonged by Yahweh’s gift to Aaron and his sons, and the stranger who came near died (Num 3:10; 18:7); the same word names Melchizedek, priest of God Most High, priests of Egypt, Midian and Baal, and the priests Jeroboam made from outside Levi. The verb (piel) is “serve as priest”, and כְּהֻנָּה is the priesthood, the office itself. The noun is the root’s first word; the same noun, priest, stands in Phoenician, Ugaritic, Aramaic and Ge’ez, and Arabic kāhin is the diviner.",
+  "summary": "כֹּהֵן is the priest: the man Yahweh sets apart to draw near to him at his altar for the people, offering, making covering, waving the firstfruits before him, blowing the trumpets, and keeping and teaching his law (Exo 28:1; Num 18:7; Lev 23:10–11; Num 10:8; Mal 2:7). The office belonged by Yahweh’s gift to Aaron and his sons, and the stranger who came near died (Num 3:10; 18:7); the same word names Melchizedek, priest of God Most High, priests of Egypt, Midian and Baal, and the priests Jeroboam made from outside Levi. The verb (piel) is “serve as priest” and כְּהֻנָּה the priesthood, the office itself; the Aramaic of Ezra names the priests at Jerusalem with the same noun, and the Peshitta has it for the priests of the Gospels, with its own verb, “priesthood” and “priestly”. The noun is the root’s base: priest in Phoenician, Ugaritic, Aramaic and Ge’ez, while Arabic kāhin is the diviner.",
   "words": [
     {
       "lemma": "כֹּהֵן",
@@ -38,8 +38,7 @@
           "evidence": [
             {
               "ref": "Num.18.7",
-              "role": "defining",
-              "note": "Aaron and his sons keep their priesthood “for every matter of the altar and for inside the veil”; the stranger who comes near is put to death."
+              "note": "Without כֹּהֵן, of the office (כְּהֻנָּה): Aaron and his sons keep their priesthood “for every matter of the altar and for inside the veil”; the stranger who comes near is put to death."
             },
             {
               "ref": "2Ch.26.18",
@@ -198,8 +197,7 @@
                 },
                 {
                   "ref": "Ezk.44.23",
-                  "role": "defining",
-                  "note": "The priests teach Yahweh’s people the difference between holy and common, unclean and clean (Ezk 44:21 names them priests)."
+                  "note": "Without the word, which stands in Ezk 44:21: the priests teach Yahweh’s people the difference between holy and common, unclean and clean."
                 },
                 {
                   "ref": "Ezk.22.26",
@@ -666,14 +664,16 @@
             "note": "The stranger, anyone not of Aaron’s seed, who may not come near.",
             "evidence": [
               {
-                "ref": "Num.3.10",
+                "ref": "Lev.22.10",
                 "role": "defining"
               },
               {
-                "ref": "Num.18.7"
+                "ref": "Num.3.10",
+                "note": "With כְּהֻנָּה, the priesthood, not כֹּהֵן."
               },
               {
-                "ref": "Lev.22.10"
+                "ref": "Num.18.7",
+                "note": "With כְּהֻנָּה, the priesthood, not כֹּהֵן."
               }
             ]
           }
@@ -839,7 +839,7 @@
       "lemma": "כָּהַן",
       "pos": "verb",
       "gloss": "serve as priest",
-      "summary": "Only in the piel, and formed from the noun: to be or act as כֹּהֵן. Where cognates have it, the noun is what they share; the verb’s tie to them is through the noun (kin).",
+      "summary": "Only in the piel, and formed from the noun: to be or act as כֹּהֵן. The cognate languages share the noun, and the verb follows from it.",
       "bdb": [
         "k.as.ac"
       ],
@@ -945,15 +945,15 @@
                 },
                 {
                   "ref": "Exo.39.28",
-                  "note": "The priests’ פַּאֲרֵי הַמִּגְבָּעֹת, headdresses of fine linen."
+                  "note": "Comparison, without the verb: the priests’ פַּאֲרֵי הַמִּגְבָּעֹת, headdresses of fine linen."
                 },
                 {
                   "ref": "Ezk.44.18",
-                  "note": "The priests’ linen פַּאֲרֵי on their heads."
+                  "note": "Comparison, without the verb: the priests’ linen פַּאֲרֵי on their heads."
                 },
                 {
                   "ref": "Isa.61.6",
-                  "note": "“You will be called priests of Yahweh.”"
+                  "note": "Context, with the noun, not the verb: “You will be called priests of Yahweh.”"
                 }
               ]
             }
@@ -1182,8 +1182,8 @@
               "note": "In the days of Abiathar the chief priest; the bread which only the priests may eat."
             },
             {
-              "ref": "Act.6.7",
-              "note": "Many of the priests obey the faith."
+              "ref": "Act.4.1",
+              "note": "“The priests (כָּהנֵא), the Sadducees and the rulers of the temple” rise up against Peter and John."
             },
             {
               "ref": "Mat.26.3",
@@ -1191,11 +1191,11 @@
             },
             {
               "ref": "1Pe.2.5",
-              "note": "“A spiritual temple and holy priests.”"
+              "note": "“Spiritual temples and holy priests.”"
             },
             {
               "ref": "Rev.5.10",
-              "note": "“A kingdom and priests, and they will reign on the earth.”"
+              "note": "“A kingdom and priests and kings, and they will reign on the earth.”"
             },
             {
               "ref": "Rev.20.6"
@@ -1364,7 +1364,7 @@
       "translit": "kāhən",
       "gloss": "priest, presbyter; pl. the body of priests",
       "relation": "cognate",
-      "note": "Ge’ez and Tigrinya; the Ethiopian church’s word for its priests. Whether it is inherited or came in with Aramaic-speaking Christianity is not shown by the sources consulted.",
+      "note": "Ge’ez and Tigrinya; the Ethiopian church’s word for its priests. It may be inherited, or may have come in with Aramaic-speaking Christianity.",
       "evidence": [
         {
           "source": "fisher-1969",
@@ -1384,7 +1384,7 @@
       "translit": "kāhin, kahana",
       "gloss": "diviner, soothsayer; to foretell",
       "relation": "cognate",
-      "note": "The same participle, kāhin, but in Arabic the one consulted for hidden things and the future, not a sacrificing priest. It meets the Hebrew where the priest asks of God for others and gives the answer (Num 27:21; Jdg 18:5–6), and is named only on that sense. Lane’s lexicon does not reach this root (p. 2635 refers it to the unpublished supplement).",
+      "note": "The same participle, kāhin, but in Arabic the one consulted for hidden things and the future, not a sacrificing priest. It meets the Hebrew where the priest asks of God for others and gives the answer (Num 27:21; Jdg 18:5–6), and is named only on that sense.",
       "evidence": [
         {
           "source": "wiktionary",
@@ -1569,5 +1569,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13 for Leviticus 23 (Lev 23:10, 11, 20) and Numbers 10 (Num 10:8). Root key כהנ is the corpus’s own. Left out, keys not claimed: כּוֹבַע “helmet” (k.as.af, 1Sa 17:5 etc.), filed under this root by alphabetical position only: it has no ה or נ, its by-form קוֹבַע (s.ap.am, 1Sa 17:38; Ezk 23:24) and the Aramaic, Syriac and Arabic qubbaʿa words point to a root qbʿ/kbʿ or a foreign word; and כּוּב (k.as.ae, Ezk 30:5), a gentilic people or land name, not a person, so no name entry. The verb is formed from the noun (piel only) and names no cognate of its own; it counts the noun’s through kin. Peshitta words: from SEDRA root CHN (lexemes 1474–1477); NT uses of the noun are 121, of which the passages cited are a sample; Hebrews uses ܟܘܡܪܐ (lexeme 1484) throughout instead. Greek: ἱερεύς is listed by the brief as a loan from Thayer’s “Hebr. כֹּהֵן”, which is an equivalent, not an etymology (ἱερεύς is from ἱερός), so it is recorded as a rendering. Open questions: (1) the sense “chief officer at the king’s side” rests on 2Sa 8:18 beside 1Ch 18:17 and on 1Ki 4:5; it could instead be read as David’s sons serving at the altar outside the law, which the text does not say. (2) The doctrine “high-priest-from-among-men” states the reading of Heb 7:27 in which Christ’s offering was for himself (his nature, not personal sin) as well as for the people: a judgment call for review. (3) “covenant-of-priesthood” leaves the form of the priests’ service in Ezekiel’s house unstated. (4) Ge’ez ካህን may be an Aramaic loan with Christianity; Dillmann and Leslau not consulted. Not consulted: CAL and DEAPS for Old and Imperial Aramaic khn (e.g. the Elephantine priests); Payne Smith for Syriac; DULAT for Ugaritic; the Arabic in Lane’s supplement; Mandaic kahna (Wiktionary only). No Akkadian cognate: Akkadian priests are šangû, ērib bīti and others; kânu “be firm” is kn, not khn, and is not followed."
+  "note": "Drafted 2026-11-13 for Leviticus 23 (Lev 23:10, 11, 20) and Numbers 10 (Num 10:8). Root key כהנ is the corpus’s own. Left out, keys not claimed: כּוֹבַע “helmet” (k.as.af, 1Sa 17:5 etc.), filed under this root by alphabetical position only: it has no ה or נ, its by-form קוֹבַע (s.ap.am, 1Sa 17:38; Ezk 23:24) and the Aramaic, Syriac and Arabic qubbaʿa words point to a root qbʿ/kbʿ or a foreign word; and כּוּב (k.as.ae, Ezk 30:5), a gentilic people or land name, not a person, so no name entry. The verb is formed from the noun (piel only) and names no cognate of its own; it counts the noun’s through kin. Peshitta words: from SEDRA root CHN (lexemes 1474–1477); NT uses of the noun are 121, of which the passages cited are a sample; Hebrews uses ܟܘܡܪܐ (lexeme 1484) throughout instead. Greek: ἱερεύς is listed by the brief as a loan from Thayer’s “Hebr. כֹּהֵן”, which is an equivalent, not an etymology (ἱερεύς is from ἱερός), so it is recorded as a rendering. Open questions: (1) the sense “chief officer at the king’s side” rests on 2Sa 8:18 beside 1Ch 18:17 and on 1Ki 4:5; it could instead be read as David’s sons serving at the altar outside the law, which the text does not say. (2) The doctrine “high-priest-from-among-men” states the reading of Heb 7:27 in which Christ’s offering was for himself (his nature, not personal sin) as well as for the people: a judgment call for review. (3) “covenant-of-priesthood” leaves the form of the priests’ service in Ezekiel’s house unstated. (4) Ge’ez ካህን may be an Aramaic loan with Christianity; Dillmann and Leslau not consulted. Not consulted: CAL and DEAPS for Old and Imperial Aramaic khn (e.g. the Elephantine priests); Payne Smith for Syriac; DULAT for Ugaritic; the Arabic in Lane’s supplement (Lane’s lexicon does not reach this root: p. 2635 refers it to the unpublished supplement); Mandaic kahna (Wiktionary only). No Akkadian cognate: Akkadian priests are šangû, ērib bīti and others; kânu “be firm” is kn, not khn, and is not followed. Review 2026-12-01: Act 6:7 replaced by Act 4:1 for כָּהְנָא (the Peshitta of Act 6:7 reads “many people from the Jews”, not priests); defining role taken off Num 18:7 and Ezk 44:23 under כֹּהֵן, which lack the word."
 }
