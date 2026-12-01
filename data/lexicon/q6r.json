@@ -3,7 +3,7 @@
   "root": "קטר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "tags": [
     "worship",
     "sacrifice",
@@ -31,7 +31,7 @@
         "ar-qutr",
         "arc-aqtar"
       ],
-      "summary": "About 115 times, never in the qal: hiphil (70), piel (42), and once each hophal and pual. The hiphil is the priest's word in the law, turning fat, flesh and grain into smoke on the altar and burning the sanctuary's incense; the piel, with a few hiphils, is the word of the prophets and Kings for the incense and offerings of the high places, Baal, the queen of the heavens and the host of heaven. The database files the spelling under three BDB keys (s.bg.af, s.bg.ai, s.bg.ak), so the 116 tokens are also counted under מֻקְטָר and מְקַטְּרָה.",
+      "summary": "About 115 times, never in the qal: hiphil (70), piel (42), and once each hophal and pual. The hiphil is the priest's word in the law, turning fat, flesh and grain into smoke on the altar and burning the sanctuary's incense; the piel, with a few hiphils, is the word of the prophets and Kings for the incense and offerings of the high places, Baal, the queen of the heavens and the host of heaven.",
       "stems": [
         {
           "stem": "hiphil",
@@ -752,7 +752,7 @@
       "cognate_ids": [
         "akk-qataru"
       ],
-      "summary": "Once only, in Moses' blessing of Levi; BDB calls it masculine, but the form is feminine.",
+      "summary": "Once only, in Moses' blessing of Levi; the form is feminine.",
       "senses": [
         {
           "id": "incense-set-before-yahweh",
@@ -782,7 +782,7 @@
       "cognate_ids": [
         "akk-qataru"
       ],
-      "summary": "Once, as the object of the piel in the same verse; it may be the piel's verbal noun, “the burning of incense”. BDB calls it feminine; nothing in the verse shows the gender.",
+      "summary": "Once, as the object of the piel in the same verse; it may be the piel's verbal noun, “the burning of incense”. Nothing in the verse shows its gender.",
       "senses": [
         {
           "id": "incense-burned-to-other",
@@ -843,7 +843,7 @@
       "cognate_ids": [
         "akk-qataru"
       ],
-      "summary": "Once. In form it is the hophal participle, “what is made to smoke”, and may be read as the verb (“incense is offered”); BDB files it as a noun. Its token count is shared with the verb's spelling (see the verb).",
+      "summary": "Once. In form it is the hophal participle, “what is made to smoke”, and it may be read as the verb (“incense is offered”) rather than as a noun.",
       "senses": [
         {
           "id": "incense-offered-to-yahweh",
@@ -890,7 +890,7 @@
         "akk-qataru",
         "sem-mqtr"
       ],
-      "summary": "Once, plural, of the altars of Ahaz's Jerusalem. In form the feminine piel participle; its token count is shared with the verb's spelling (see the verb).",
+      "summary": "Once, plural, of the altars of Ahaz's Jerusalem. In form the feminine piel participle.",
       "senses": [
         {
           "id": "altar-for-burning-incense",
@@ -1339,5 +1339,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-18. Root key קטר; no existing entry used it, and no BDB key under it was assigned. Assigned: s.bg.af verb; s.bg.ae קְטֹרֶת; s.bg.ab קִיטוֹר; s.bg.aj מִקְטֶרֶת; s.bg.ac קְטוֹרָה; s.bg.ag קִטֵּר; s.bg.ah מִקְטָר (BDB [מִקְטָר], the brief's lemma מַקְטֵר); s.bg.ai מֻקְטָר (Mal 1:11 only); s.bg.ak מְקַטְּרָה (2Ch 30:14 only); xs.af.ab Aramaic קְטַר; s.bh.aa קָטַר “enclose” (Ezk 46:22); names/keturah.json takes s.bg.ad. The database files the verb's 116 tokens under s.bg.af, s.bg.ai and s.bg.ak alike (spelling), so lexicon-support overstates the uses of מֻקְטָר and מְקַטְּרָה. Left unassigned: s.bh.ab Kitron and s.bh.ac Kattath (places in Zebulun, Jdg 1:30; Jos 19:15; TIPNR counts them as one place, qi6erwon@Jos.19.15, with Kartah; name entries are for people; קַטָּת is spelled with ת and may not be of this root at all); m.df.aq and s.bj.ab (zero-token cross-references to מִקְטֶרֶת and קִיטוֹר); xs.ak.ag קַתְרֹס (Dan 3, the Greek κίθαρις, another root). Two senses in one spelling: smoke/incense (Akkadian, Ugaritic, Arabic, Sabaic, Targumic aphel) and tie/knot (Daniel's Aramaic, Jewish Aramaic, Syriac, Ezk 46:22). ט is not a merged letter, so no sounds separate them; Jastrow's lead (rising in circles) for joining them is not followed to evidence. Ezk 46:22 קְטֻרוֹת: the Targum's מְקַטְּרָן “fenced in” supports the reading; others emend to קְטַנּוֹת “small” (not adopted; the text stands). The Arabic قتر has t where ṭ is expected; kept as cognate for its close sense, with the regular قُطْر “aloes-wood for fumigating”. Leads not followed: Ugaritic qṭr in DULAT (cited only from Wiktionary; KTU 1.17 I 27–28 “his smoke from the earth”); Sabaic mqṭr in Sabaweb (cited from Wiktionary); Ge'ez/Amharic qaṭara “bind” (Dillmann OCR unusable here, Leslau not vendored); Jewish Aramaic קוּטְרָא “smoke”; CAD Q for qatāru and qutrēnu; an Egyptian loan of קְטֹרֶת (k-d-r-t?) not checked in TLA. Peshitta: SEDRA's ܩܛܪ is included as a verb from Ephesians. The Syriac cognate also records ܩܛܪܐ and ܩܛܝܪܐ. Open questions: (1) whether “tie, knot” and “smoke” are one root or two that fell together; (2) whether Mal 1:11 מֻקְטָר is a noun or the hophal participle; (3) the doctrine statements are reasoned conclusions to review."
+  "note": "Drafted 2026-11-18. Root key קטר; no existing entry used it, and no BDB key under it was assigned. Assigned: s.bg.af verb; s.bg.ae קְטֹרֶת; s.bg.ab קִיטוֹר; s.bg.aj מִקְטֶרֶת; s.bg.ac קְטוֹרָה; s.bg.ag קִטֵּר; s.bg.ah מִקְטָר (BDB [מִקְטָר], the brief's lemma מַקְטֵר); s.bg.ai מֻקְטָר (Mal 1:11 only); s.bg.ak מְקַטְּרָה (2Ch 30:14 only); xs.af.ab Aramaic קְטַר; s.bh.aa קָטַר “enclose” (Ezk 46:22); names/keturah.json takes s.bg.ad. The database files the verb's 116 tokens under s.bg.af, s.bg.ai and s.bg.ak alike (spelling), so lexicon-support overstates the uses of מֻקְטָר and מְקַטְּרָה. Left unassigned: s.bh.ab Kitron and s.bh.ac Kattath (places in Zebulun, Jdg 1:30; Jos 19:15; TIPNR counts them as one place, qi6erwon@Jos.19.15, with Kartah; name entries are for people; קַטָּת is spelled with ת and may not be of this root at all); m.df.aq and s.bj.ab (zero-token cross-references to מִקְטֶרֶת and קִיטוֹר); xs.ak.ag קַתְרֹס (Dan 3, the Greek κίθαρις, another root). Two senses in one spelling: smoke/incense (Akkadian, Ugaritic, Arabic, Sabaic, Targumic aphel) and tie/knot (Daniel's Aramaic, Jewish Aramaic, Syriac, Ezk 46:22). ט is not a merged letter, so no sounds separate them; Jastrow's lead (rising in circles) for joining them is not followed to evidence. Ezk 46:22 קְטֻרוֹת: the Targum's מְקַטְּרָן “fenced in” supports the reading; others emend to קְטַנּוֹת “small” (not adopted; the text stands). The Arabic قتر has t where ṭ is expected; kept as cognate for its close sense, with the regular قُطْر “aloes-wood for fumigating”. Leads not followed: Ugaritic qṭr in DULAT (cited only from Wiktionary; KTU 1.17 I 27–28 “his smoke from the earth”); Sabaic mqṭr in Sabaweb (cited from Wiktionary); Ge'ez/Amharic qaṭara “bind” (Dillmann OCR unusable here, Leslau not vendored); Jewish Aramaic קוּטְרָא “smoke”; CAD Q for qatāru and qutrēnu; an Egyptian loan of קְטֹרֶת (k-d-r-t?) not checked in TLA. Peshitta: SEDRA's ܩܛܪ is included as a verb from Ephesians. The Syriac cognate also records ܩܛܪܐ and ܩܛܝܪܐ. Open questions: (1) whether “tie, knot” and “smoke” are one root or two that fell together; (2) whether Mal 1:11 מֻקְטָר is a noun or the hophal participle; (3) the doctrine statements are reasoned conclusions to review. BDB calls קְטוֹרָה masculine and קִטֵּר feminine, and files מֻקְטָר as a noun; the entry follows the forms."
 }
