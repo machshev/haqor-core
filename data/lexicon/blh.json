@@ -3,13 +3,13 @@
   "root": "בלה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "tags": [
     "negation",
     "clothing"
   ],
-  "gloss": "not, without, wear out",
-  "summary": "Psalm 10 uses the poetic negative בַּל to expose the oppressor’s claims that he is secure and that his actions go unseen. A series of related negatives expresses absence or exception. The similarly spelled wear verb has concrete examples in clothing and ageing.",
+  "gloss": "not, without; wear out",
+  "summary": "Two groups of words share these letters. One is the negative: poetic בַּל “not”, בְּלִי “without”, בִּלְתִּי “except, so as not to”, בִּלְעֲדֵי “apart from”, and בְּלִי־מָה “nothing”, on which God hangs the earth (Job 26:7). The other is wearing out: the verb בָּלָה, of clothes that did not wear out in the wilderness (Deu 8:4) and of Sarah worn with age (Gen 18:12), with worn sacks and rags and תַּבְלִית “end, destruction”; Daniel’s Aramaic uses the verb of the horn that wears out the holy ones (Dan 7:25), and the Peshitta of purses that do not grow old (Luk 12:33). בְּלִיַּעַל “worthlessness”, בַּלָּהָה “terror” and Aramaic בְּלוֹ “tax” stand here by spelling; how they tie to either group is not clear.",
   "words": [
     {
       "lemma": "בַּל",
@@ -23,20 +23,29 @@
         {
           "id": "negate-a-statement-or",
           "gloss": "negate a statement or prediction",
-          "definition": "The wicked man says that he will never be shaken and that God will never see. Psalm 16 uses the same negative with a profession of trust. The rest of each clause supplies what the speaker denies.",
+          "definition": "The wicked man does not seek God, and says that he will never be shaken and that God will never see. Psalm 16 uses the same negative with a profession of trust. The rest of each clause supplies what the speaker denies.",
           "evidence": [
             {
               "ref": "Psa.10.4",
-              "role": "defining"
+              "role": "defining",
+              "note": "The wicked man בַּל־יִדְרֹשׁ, “does not seek”."
             },
             {
-              "ref": "Psa.10.6"
+              "ref": "Psa.10.6",
+              "role": "defining",
+              "note": "He says in his heart, בַּל־אֶמּוֹט, “I will not be shaken”."
             },
             {
-              "ref": "Psa.10.11"
+              "ref": "Psa.10.11",
+              "note": "“He has hidden his face, בַּל־רָאָה, he will never see.”"
             },
             {
-              "ref": "Psa.16.8"
+              "ref": "Psa.16.8",
+              "note": "Yahweh at my right hand, בַּל־אֶמּוֹט: the wicked man’s boast of Psa 10:6 made rightly, in trust."
+            },
+            {
+              "ref": "Psa.17.5",
+              "note": "בַּל־נָמוֹטּוּ פְעָמָי, “my footsteps have not slipped”."
             }
           ]
         },
@@ -46,18 +55,22 @@
           "definition": "The petitioner asks that mortal man may no longer terrify the oppressed. Psalm 16 uses the negative twice in refusing offerings and refusing to take other gods’ names on the lips.",
           "evidence": [
             {
+              "ref": "Psa.10.18",
+              "role": "defining",
+              "note": "בַּל־יוֹסִיף עוֹד, “that mortal man of the earth may never again” terrify."
+            },
+            {
+              "ref": "Psa.16.4",
+              "role": "defining",
+              "note": "בַּל־אַסִּיךְ … וּבַל־אֶשָּׂא, “I will not pour out their drink offerings of blood, and I will not take their names on my lips”."
+            },
+            {
               "ref": "Psa.10.15",
-              "role": "defining"
-            },
-            {
-              "ref": "Psa.10.18"
-            },
-            {
-              "ref": "Psa.16.4"
+              "note": "“Seek out his wickedness בַל־תִּמְצָא”, till you find none."
             },
             {
               "ref": "Psa.17.3",
-              "to": "Psa.17.5"
+              "note": "“You tested me, בַל־תִּמְצָא, you find nothing; I have purposed בַּל־יַעֲבָר־פִּי, my mouth shall not transgress.”"
             }
           ]
         }
@@ -82,21 +95,24 @@
           "evidence": [
             {
               "ref": "Deu.4.42",
-              "role": "defining"
+              "role": "defining",
+              "note": "The manslayer who killed his neighbour בִּבְלִי־דַעַת, “without knowing”, and did not hate him before."
             },
             {
-              "ref": "2Sa.1.21"
+              "ref": "2Sa.1.21",
+              "note": "“The shield of Saul, בְּלִי מָשִׁיחַ בַּשָּׁמֶן, not anointed with oil.”"
             }
           ]
         },
         {
           "id": "destruction",
-          "gloss": "destruction",
-          "definition": "The end awaiting a life that goes down to the pit. Hezekiah thanks God for drawing his life back from it.",
+          "gloss": "wasting away, destruction",
+          "definition": "Used as a noun: the wasting away that awaits a life going down to the pit. Hezekiah thanks God for drawing his life back from it.",
           "evidence": [
             {
               "ref": "Isa.38.17",
-              "role": "defining"
+              "role": "defining",
+              "note": "“You have loved my life out of מִשַּׁחַת בְּלִי, the pit of wasting away.”"
             }
           ]
         }
@@ -107,20 +123,18 @@
     },
     {
       "lemma": "בְּלִי־מָה",
-      "bdb": [
-        "b.bt.ag"
-      ],
       "pos": "noun",
       "gloss": "nothing",
       "senses": [
         {
           "id": "nothing",
           "gloss": "nothing",
-          "definition": "Job describes God suspending the earth over nothing. The two parts combine the negative and the word for what.",
+          "definition": "Not anything at all: the negative בְּלִי joined to מָה, “what”. Job says God hangs the earth on it.",
           "evidence": [
             {
               "ref": "Job.26.7",
-              "role": "defining"
+              "role": "defining",
+              "note": "“He stretches out the north over תֹּהוּ, and hangs the earth עַל־בְּלִי־מָה.”"
             }
           ]
         }
@@ -141,17 +155,25 @@
         {
           "id": "except-without-so-as",
           "gloss": "except, without, so as not to",
-          "definition": "With a following infinitive, the word can express a prohibition or purpose. With a limited exception it singles out what remains. The bare form בִּלְתִּי also introduces the exception for what the men have eaten.",
+          "definition": "With לְ and an infinitive, “so as not to”: what is commanded or sworn not to be done. On its own after a negative, “except, unless”: the one thing left out of the denial.",
           "evidence": [
             {
               "ref": "Gen.3.11",
-              "role": "defining"
+              "role": "defining",
+              "note": "“The tree that I commanded you לְבִלְתִּי אֲכָל־מִמֶּנּוּ, not to eat from it.”"
             },
             {
-              "ref": "Gen.14.24"
+              "ref": "Deu.4.21",
+              "note": "Yahweh swore לְבִלְתִּי עָבְרִי, that I would not cross the Jordan."
             },
             {
-              "ref": "Deu.4.21"
+              "ref": "Gen.43.3",
+              "role": "defining",
+              "note": "“You shall not see my face בִּלְתִּי אֲחִיכֶם אִתְּכֶם, unless your brother is with you.”"
+            },
+            {
+              "ref": "Num.11.6",
+              "note": "“There is nothing at all בִּלְתִּי אֶל־הַמָּן, except the manna, before our eyes.”"
             }
           ]
         }
@@ -172,14 +194,21 @@
         {
           "id": "apart-from-without-except",
           "gloss": "apart from, without, except",
-          "definition": "Joseph answers Pharaoh that the interpretation lies beyond him and that God will answer. Pharaoh later says that no one may act in Egypt without Joseph.",
+          "definition": "Joseph answers Pharaoh that the interpretation lies beyond him and that God will answer. Pharaoh later says that no one may act in Egypt without Joseph, and Abram will take nothing from the king of Sodom apart from what his men have eaten.",
           "evidence": [
             {
               "ref": "Gen.41.16",
-              "role": "defining"
+              "role": "defining",
+              "note": "בִּלְעָדָי, “not in me”: God will give Pharaoh an answer."
             },
             {
-              "ref": "Gen.41.44"
+              "ref": "Gen.41.44",
+              "role": "defining",
+              "note": "“וּבִלְעָדֶיךָ, without you, no man shall lift his hand or his foot in all the land of Egypt.”"
+            },
+            {
+              "ref": "Gen.14.24",
+              "note": "בִּלְעָדַי, “nothing for me”, only what the young men have eaten and the share of the men who went with me."
             }
           ]
         }
@@ -195,6 +224,7 @@
       ],
       "pos": "noun",
       "gloss": "worthlessness, destructiveness",
+      "summary": "Mostly in “sons” or “daughter” of בְּלִיַּעַל, a worthless, lawless person; in the psalm of David, a destroying flood beside death. It begins like the negative בְּלִי, but how the word is formed, and so its tie to the root, is not clear.",
       "senses": [
         {
           "id": "worthless-or-lawless-conduct",
@@ -203,10 +233,12 @@
           "evidence": [
             {
               "ref": "Deu.13.14",
-              "role": "defining"
+              "role": "defining",
+              "note": "אֲנָשִׁים בְּנֵי־בְלִיַּעַל lead their city astray: “let us go and serve other gods”."
             },
             {
-              "ref": "1Sa.1.16"
+              "ref": "1Sa.1.16",
+              "note": "“Do not count your servant as בַּת־בְּלִיָּעַל.”"
             }
           ]
         },
@@ -217,10 +249,12 @@
           "evidence": [
             {
               "ref": "Psa.18.5",
-              "role": "defining"
+              "role": "defining",
+              "note": "“The cords of death encompassed me, and נַחֲלֵי בְלִיַּעַל terrified me.”"
             },
             {
-              "ref": "2Sa.22.5"
+              "ref": "2Sa.22.5",
+              "note": "The same line, with “the breakers of death”."
             }
           ]
         }
@@ -244,10 +278,12 @@
               "evidence": [
                 {
                   "ref": "Deu.8.4",
-                  "role": "defining"
+                  "role": "defining",
+                  "note": "“Your garment לֹא בָלְתָה, did not wear out on you, these forty years.”"
                 },
                 {
-                  "ref": "Gen.18.12"
+                  "ref": "Gen.18.12",
+                  "note": "“After בְלֹתִי, I am worn out, shall I have pleasure, my lord being old?”"
                 }
               ],
               "id": "wear"
@@ -261,14 +297,16 @@
             {
               "id": "consume-or-use-up",
               "gloss": "consume or use up",
-              "definition": "Lamentations pictures flesh and skin worn away. Isaiah speaks of people enjoying the work of their hands through their allotted days.",
+              "definition": "To make worn out, or to use until worn out. Lamentations pictures flesh and skin worn away; in Isaiah the chosen live as long as a tree and use the work of their hands to the end.",
               "evidence": [
                 {
                   "ref": "Lam.3.4",
-                  "role": "defining"
+                  "role": "defining",
+                  "note": "בִּלָּה, “he wore out my flesh and my skin; he broke my bones”."
                 },
                 {
-                  "ref": "Isa.65.22"
+                  "ref": "Isa.65.22",
+                  "note": "“As the days of the tree are the days of my people, and my chosen יְבַלּוּ, shall wear out, the work of their hands.”"
                 }
               ]
             }
@@ -295,7 +333,8 @@
             {
               "ref": "Jos.9.4",
               "to": "Jos.9.5",
-              "role": "defining"
+              "role": "defining",
+              "note": "שַׂקִּים בָּלִים, worn sacks, and wineskins בָּלִים; sandals and garments בָּלוֹת."
             }
           ]
         }
@@ -316,12 +355,13 @@
         {
           "id": "worn-cloth-rag",
           "gloss": "worn cloth, rag",
-          "definition": "Ebed-melech lowers rags to Jeremiah to protect his armpits as the men pull him up with ropes.",
+          "definition": "Ebed-melech lowers rags to Jeremiah to put under his armpits, beneath the ropes that pull him up.",
           "evidence": [
             {
               "ref": "Jer.38.11",
-              "to": "Jer.38.13",
-              "role": "defining"
+              "to": "Jer.38.12",
+              "role": "defining",
+              "note": "בְּלוֹיֵ סְחָבוֹת and בְּלוֹיֵ מְלָחִים, worn clothes and rags, “under your armpits, beneath the ropes”."
             }
           ]
         }
@@ -346,7 +386,8 @@
           "evidence": [
             {
               "ref": "Isa.10.25",
-              "role": "defining"
+              "role": "defining",
+              "note": "“The indignation will be finished, and my anger עַל־תַּבְלִיתָם, to their destruction.”"
             }
           ]
         }
@@ -360,6 +401,7 @@
       ],
       "pos": "noun",
       "gloss": "terror, dreadful fate",
+      "summary": "Mostly plural, the terrors that overtake the wicked, in Job, the Psalms, Isaiah and Ezekiel. Its tie to the root is not clear: nothing in its use shows it formed from “wear out” or from the negative.",
       "senses": [
         {
           "id": "terror-dreadful-fate",
@@ -368,10 +410,12 @@
           "evidence": [
             {
               "ref": "Job.18.11",
-              "role": "defining"
+              "role": "defining",
+              "note": "“בַלָּהוֹת frighten him on every side, and chase him at his heels.”"
             },
             {
-              "ref": "Job.18.14"
+              "ref": "Job.18.14",
+              "note": "Torn from his tent, he is marched “to the king of בַּלָּהוֹת”."
             }
           ]
         }
@@ -387,6 +431,7 @@
       "bdb": [
         "xb.ah.ab"
       ],
+      "summary": "Three times in Ezra, always in the list מִנְדָּה בְלוֹ וַהֲלָךְ, “tribute, tax and toll”. Nothing in its use ties it to the root’s senses, so its link to the root is not clear.",
       "senses": [
         {
           "id": "tax",
@@ -395,15 +440,18 @@
           "evidence": [
             {
               "ref": "Ezr.4.13",
-              "role": "defining"
+              "role": "defining",
+              "note": "If the city is rebuilt, “מִנְדָּה־בְלוֹ וַהֲלָךְ they will not pay”."
             },
             {
               "ref": "Ezr.4.20",
-              "role": "example"
+              "role": "example",
+              "note": "Tribute, tax and toll were paid to the kings over Jerusalem."
             },
             {
               "ref": "Ezr.7.24",
-              "role": "example"
+              "role": "example",
+              "note": "None may lay tribute, tax or toll on the priests, Levites and servants of the house of God."
             }
           ]
         }
@@ -429,7 +477,8 @@
               "evidence": [
                 {
                   "ref": "Dan.7.25",
-                  "role": "defining"
+                  "role": "defining",
+                  "note": "“He shall speak words against the Most High, וּלְקַדִּישֵׁי עֶלְיוֹנִין יְבַלֵּא, and wear out the holy ones of the Most High.”"
                 }
               ]
             }
@@ -455,7 +504,8 @@
               "evidence": [
                 {
                   "ref": "Luk.12.33",
-                  "role": "defining"
+                  "role": "defining",
+                  "note": "“Make for yourselves purses דְּלָא בָּלֵין, that do not wear out, a treasure that does not fail in heaven.”"
                 }
               ]
             }
@@ -495,5 +545,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The comparison with Phoenician supports the negative, and Arabic supports wearing out. The uncertain origin of worthlessness and the names Bilhah and Bilhan prevents a single etymology for the group. Daniel’s Babylonian name Belteshazzar is a separate compound."
+  "note": "The comparison with Phoenician supports the negative, and Arabic supports wearing out. The uncertain origin of worthlessness and the names Bilhah and Bilhan prevents a single etymology for the group. Daniel’s Babylonian name Belteshazzar is a separate compound. בְּלִי־מָה names no key: b.bt.ag lists all 154 tokens of מָה, not this one-verse compound."
 }
