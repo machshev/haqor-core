@@ -228,6 +228,14 @@ The proposed names use filing keys until their derivations are established.
 [2 Timothy verse reviews](../Haqor-Review/peshitta/55) ·
 [2 Timothy missing-entry report](../../doc/lexicon/2-timothy-missing-entries.tsv)
 
+The Titus reviews cover all 46 verses and 644 Aramaic word positions. Each of
+the 705 English spans selects one source word. Six positions point to proposed
+entries. The report gives the article ID, lexeme index, root, dictionary form,
+SEDRA lexeme ID and occurrence for each. The proposed name articles for
+Artemas, Nicopolis and Zenas use the names as provisional filing keys.
+[Titus verse reviews](../Haqor-Review/peshitta/56) ·
+[Titus missing-entry report](../../doc/lexicon/titus-missing-entries.tsv)
+
 Current coverage: Matthew 1-28, Mark 1-16, Luke 1-24, John 1-21, Acts 1-28, Romans 1-16, 1 Corinthians 1-16, 2 Corinthians 1-13, Galatians 1-6, Ephesians 1-6, Philippians 1-4, Colossians 1-4, 1 Thessalonians 1-5, 2 Thessalonians 1-3, 1 Timothy 1-6, 2 Timothy 1-4, Titus 1-3, Philemon, Hebrews 1-13, James 1-5, 1 Peter 1-5, 2 Peter 1-3, 1 John 1-5, 2 John, 3 John, Jude, and Revelation 1-22
 (7,958 of 7,958 Peshitta verses; 0 remain). All Peshitta verses are translated and linked.
 All Peshitta verses use the reviewed, linked source; none requires the
@@ -9769,6 +9777,24 @@ Source checks for 2 Timothy 4:
 
 </details>
 
+Titus chapter review notes
+
+- In 1:5, “in city after city” preserves the distributive sense and lets the
+  reader select either occurrence of the Aramaic word for city. In 1:8 the
+  verb for restraining oneself points to the proposed article `lbk#0`.
+- In 2:3, spreading slander uses two Aramaic words. Each has its own English
+  span, as in 1 Timothy 3:11. The noun for instruction in 2:7 points to a
+  proposed lexeme in the existing article `2lp`.
+- In 3:12, “make it your concern” distinguishes the expression of concern
+  from the pronoun identifying whose concern it is. “I have made up my mind”
+  likewise gives the verb and the noun separate spans.
+- Two existing lexemes need fuller definitions for their use in Titus.
+  The noun at `bsm#3` expresses kindness in 3:2 and 3:4. The verb at
+  `b6l#3` expresses taking care in 1:9, 3:8, 3:12 and 3:13.
+
+<details>
+<summary>Earlier Titus translation notes, before the single-word alignment review</summary>
+
 Source checks for Titus 1:
 
 - The shared-span review checks all 16 verses and 245 source words,
@@ -9975,6 +10001,8 @@ Source checks for Titus 3:
   with, all of you and Amen remain separately linked. The greeting idiom
   is rendered ask after welfare so that its verb and welfare noun can
   each retain their source word.
+
+</details>
 
 Source checks for Philemon 1:
 
