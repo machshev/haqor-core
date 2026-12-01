@@ -2573,28 +2573,39 @@
     },
     {
       "topic": "genealogy-chronology",
-      "statement": "The hiphil's genealogies give each father's age when he begot the next (Gen 5:3–32; 11:10–26), so they leave no gap in the years: Noah was born 1,056 years after Adam was created, the flood came in Noah's six hundredth year (Gen 7:6, 11), 1,656 years from creation, and the count runs on from Shem to Abram. Scripture's own record of births therefore dates man's history from a creation a few thousand years ago, and the New Testament follows the same line of begetting from Adam to Jesus (Luk 3:23–38; Mat 1:1–17).",
+      "statement": "The hiphil's genealogies give each father's age when he begot the next (Gen 5:3–32; 11:10–26), so they leave no gap in the years: Noah was born 1,056 years after Adam was created, the flood came in Noah's six hundredth year (Gen 7:6, 11), 1,656 years from creation, and the count runs on from Shem to Abram. Adam was made on the sixth day (Gen 1:26–31), within the six days in which “Yahweh made the heavens and the earth, the sea, and all that is in them” (Exo 20:11), and Jesus puts the making of male and female “from the beginning” (Mrk 10:6). From the verses: scripture's own record of births dates man's history, and with it the creation, a few thousand years ago; and the New Testament follows the same line of begetting from Adam to Jesus (Luk 3:23–38; Mat 1:1–17).",
       "evidence": [
         {
-          "ref": "Gen.5.3"
+          "ref": "Gen.5.3",
+          "to": "Gen.5.32"
         },
         {
-          "ref": "Gen.5.32"
+          "ref": "Gen.11.10",
+          "to": "Gen.11.26"
         },
         {
           "ref": "Gen.7.6"
         },
         {
-          "ref": "Gen.11.10"
+          "ref": "Gen.7.11"
         },
         {
-          "ref": "Gen.11.26"
+          "ref": "Gen.1.26",
+          "to": "Gen.1.31"
         },
         {
-          "ref": "Luk.3.38"
+          "ref": "Exo.20.11"
         },
         {
-          "ref": "Mat.1.17"
+          "ref": "Mrk.10.6"
+        },
+        {
+          "ref": "Luk.3.23",
+          "to": "Luk.3.38"
+        },
+        {
+          "ref": "Mat.1.1",
+          "to": "Mat.1.17"
         }
       ]
     }
