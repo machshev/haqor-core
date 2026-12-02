@@ -3,13 +3,13 @@
   "root": "עקב",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-02",
   "tags": [
     "body",
     "succession"
   ],
   "gloss": "heel, follow at the heel, supplant",
-  "summary": "The heel leaves a track for another to follow. The story of Jacob links his grasp on his brother’s heel at birth with Esau’s later accusation of being supplanted.",
+  "summary": "The heel, and what is done at someone’s heel: following, tripping, supplanting. Jacob came out holding his brother’s heel and was named יַעֲקֹב, “he takes by the heel” (Gen 25:26), and Esau heard in it “he has supplanted me” (Gen 27:36); the adjective עָקֹב is the deceitful heart (Jer 17:9). The heel is where the serpent strikes the seed of the woman (Gen 3:15), and a friend’s lifted heel is betrayal (Psa 41:10; Jhn 13:18). עֵקֶב, what comes at the heel of an act, is its consequence: “because (עֵקֶב) you obeyed my voice” (Gen 22:18).",
   "words": [
     {
       "lemma": "עָקֵב",
@@ -21,8 +21,13 @@
       "senses": [
         {
           "gloss": "heel",
-          "definition": "Jacob emerges holding Esau’s heel. A snare catches a man by the heel, and lifting one’s heel against a companion becomes an image of betrayal.",
+          "definition": "The back of the foot. The serpent strikes the heel of the woman’s seed, Jacob emerges holding Esau’s heel, a snare catches a man by the heel, and lifting one’s heel against a companion becomes an image of betrayal.",
           "evidence": [
+            {
+              "ref": "Gen.3.15",
+              "role": "defining",
+              "note": "וְאַתָּה תְּשׁוּפֶנּוּ עָקֵב: “and you shall bruise his heel”."
+            },
             {
               "ref": "Gen.25.26",
               "role": "defining"
@@ -389,6 +394,44 @@
       }
     }
   ],
-  "doctrine": [],
-  "note": "Genesis provides two explicit wordplays on Jacob’s name. The original historical formation of the name and the relationship of the uneven ground in Isaiah to the adjective for deceit remain uncertain. Israel, the other name given to Jacob, has its own entry under yisrael."
+  "doctrine": [
+    {
+      "topic": "grasping-for-the-promise",
+      "statement": "Before the twins were born Yahweh told Rebekah, “the elder shall serve the younger” (Gen 25:23), and Paul says this was “not of works but of him who calls” (Rom 9:11–12). Yet Jacob came out holding his brother’s heel and was named for it (Gen 25:26), bought the birthright for a meal (Gen 25:31–33), and took the blessing by deceit, so that Esau said “he has supplanted me these two times” (Gen 27:35–36). Hosea sets the grasping in the womb beside the striving at Peniel, where he wept and sought favour (Hos 12:4–5), and Jeremiah uses the name’s own form for brother deceiving brother (Jer 9:3). Yahweh calls the same man “Jacob my servant, and Jeshurun”, upright one, “whom I have chosen”, the God who formed him from the womb (Isa 44:2), and of the way prepared for him says “the crooked (הֶעָקֹב) shall be made level” (Isa 40:4). From the verses: what Jacob grasped at with his own hand had been promised to him by God’s calling before he was born, and the name that records his grasping was answered by names that record what God would make of him.",
+      "evidence": [
+        {
+          "ref": "Gen.25.23"
+        },
+        {
+          "ref": "Rom.9.11",
+          "to": "Rom.9.12"
+        },
+        {
+          "ref": "Gen.25.26"
+        },
+        {
+          "ref": "Gen.25.31",
+          "to": "Gen.25.33"
+        },
+        {
+          "ref": "Gen.27.35",
+          "to": "Gen.27.36"
+        },
+        {
+          "ref": "Hos.12.4",
+          "to": "Hos.12.5"
+        },
+        {
+          "ref": "Jer.9.3"
+        },
+        {
+          "ref": "Isa.44.2"
+        },
+        {
+          "ref": "Isa.40.4"
+        }
+      ]
+    }
+  ],
+  "note": "Genesis gives two wordplays on Jacob’s name, the heel (Gen 25:26) and supplanting (Gen 27:36), both with Jacob the subject of the verb. Whether the uneven ground of Isa 40:4 and the deceitful heart of Jer 17:9 are one adjective is not certain; the doctrine uses only the shared spelling. Israel, the other name given to Jacob, has its own entry (names/yiceraa2eel.json)."
 }
