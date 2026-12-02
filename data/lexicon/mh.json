@@ -20,15 +20,15 @@
   "doctrine": [],
   "gloss": "what, why, how",
   "id": "mh",
-  "note": "The Hebrew interrogative is a rootless key in the corpus index. Many Aramaic-key surface matches occur in Hebrew contexts. SEDRA lexeme 1696 is the short Syriac form, while the longer interrogative מָנָא is filed under מנ.",
+  "note": "The Hebrew interrogative is a rootless key in the corpus index. Many Aramaic-key surface matches occur in Hebrew contexts. SEDRA lexeme 1696 is the short Syriac form, while the longer interrogative מָנָא is filed under מנ.\n\nAdded 2026-12-02 from mn.json, where they had been filed for their spelling: Hebrew מָן \"what?\" (Exo 16:15), מָן \"manna\" (BDB m.ck.au; m.ck.av lists the same 14 tokens and is left unnamed) and the Peshitta's מַננָא \"manna\". The Hebrew words carry the root מנ, the stem with נ that the Peshitta's מָנָא \"what?\" (filed here under מנ) and Aramaic מַן \"who?\" (my.json) also show.",
   "root": "מה",
   "status": "draft",
-  "summary": "מָה asks what something is, and with לְ it asks why. With בְּ it can ask by what means. It can also express wonder, as when Psalm 8 celebrates the majesty of Yahweh’s name.",
+  "summary": "מָה asks what something is, and with לְ it asks why. With בְּ it can ask by what means. It can also express wonder, as when Psalm 8 celebrates the majesty of Yahweh’s name. A form with נ, מָן, asks once in the wilderness, מָן הוּא \"what is it?\", and the verse explains it by מַה; from that question the manna was named (Exo 16:15, 31).",
   "tags": [
     "questions",
     "speech"
   ],
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "words": [
     {
       "bdb": [
@@ -591,6 +591,84 @@
             },
             {
               "ref": "Mat.12.7",
+              "role": "example"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "מָן",
+      "pos": "pronoun",
+      "gloss": "what?",
+      "summary": "Only in the Israelites' question at the manna, מָן הוּא, which the verse itself explains: \"for they did not know what (מַה) it was\" (Exo 16:15). A form of the question word with נ, like the Peshitta's מָנָא \"what?\"; it gives the manna its name (Exo 16:31).",
+      "senses": [
+        {
+          "id": "what-is-it",
+          "gloss": "what?",
+          "definition": "The question the Israelites ask on seeing the unfamiliar food on the ground.",
+          "evidence": [
+            {
+              "note": "מָן הוּא כִּי לֹא יָדְעוּ מַה־הוּא: \"'What is it?', for they did not know what it was.\"",
+              "ref": "Exo.16.15",
+              "role": "defining"
+            }
+          ]
+        }
+      ],
+      "root": "מנ"
+    },
+    {
+      "bdb": [
+        "m.ck.au"
+      ],
+      "gender": "m",
+      "gloss": "manna",
+      "lemma": "מָן",
+      "pos": "noun",
+      "summary": "The bread from heaven of the wilderness years, named from the people's question מָן הוּא \"what is it?\" (Exo 16:15, 31).",
+      "senses": [
+        {
+          "definition": "Yahweh rained down manna for Israel to eat, food from heaven.",
+          "evidence": [
+            {
+              "ref": "Psa.78.24",
+              "role": "defining"
+            },
+            {
+              "note": "וַיִּקְרְאוּ בֵית־יִשְׂרָאֵל אֶת־שְׁמוֹ מָן: \"the house of Israel called its name manna\"; like coriander seed, white, tasting like wafers with honey.",
+              "ref": "Exo.16.31",
+              "role": "defining"
+            }
+          ],
+          "gloss": "manna",
+          "id": "manna"
+        }
+      ],
+      "root": "מנ"
+    },
+    {
+      "lemma": "מַננָא",
+      "lang": "syc",
+      "root": "מננא",
+      "pos": "noun",
+      "gloss": "manna",
+      "senses": [
+        {
+          "id": "syriac-manna",
+          "gloss": "manna",
+          "definition": "The food the fathers ate in the wilderness, called bread from heaven in the crowd’s appeal to Jesus.",
+          "evidence": [
+            {
+              "ref": "Jhn.6.31",
+              "role": "defining"
+            },
+            {
+              "ref": "Jhn.6.49",
+              "role": "example"
+            },
+            {
+              "ref": "Jhn.6.58",
               "role": "example"
             }
           ]
