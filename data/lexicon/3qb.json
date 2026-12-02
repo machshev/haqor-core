@@ -8,8 +8,8 @@
     "body",
     "succession"
   ],
-  "gloss": "heel, follow at the heel, supplant",
-  "summary": "The heel, and what is done at someone’s heel: following, tripping, supplanting. Jacob came out holding his brother’s heel and was named יַעֲקֹב, “he takes by the heel” (Gen 25:26), and Esau heard in it “he has supplanted me” (Gen 27:36); the adjective עָקֹב is the deceitful heart (Jer 17:9). The heel is where the serpent strikes the seed of the woman (Gen 3:15), and a friend’s lifted heel is betrayal (Psa 41:10; Jhn 13:18). עֵקֶב, what comes at the heel of an act, is its consequence: “because (עֵקֶב) you obeyed my voice” (Gen 22:18).",
+  "gloss": "heel; follow at the heel, come after, take the place of",
+  "summary": "The heel, and what comes at the heel: a track to follow, one who comes after and takes another’s place, and what follows an act. Arabic ʿaqaba is “he came after him, followed him, succeeded him, took his place”, said of a son who succeeds his father. Jacob came out holding his brother’s heel and was named יַעֲקֹב, “he follows at the heel” (Gen 25:26); Esau made the name a grievance, “he has supplanted me these two times” (Gen 27:36), and the verb is found only in that reading of Jacob (Hos 12:4; Jer 9:3). Coming up behind turns to overreaching: the adjective עָקֹב is the deceitful heart (Jer 17:9), and עָקְבָה is cunning (2Ki 10:19). The heel is where the serpent strikes the seed of the woman (Gen 3:15), and a friend’s lifted heel is betrayal (Psa 41:10; Jhn 13:18). עֵקֶב, what follows an act, is its reward or its cause: “in keeping them there is great reward” (Psa 19:12), “because (עֵקֶב) you obeyed my voice” (Gen 22:18).",
   "words": [
     {
       "lemma": "עָקֵב",
@@ -54,6 +54,10 @@
             },
             {
               "ref": "Psa.89.52"
+            },
+            {
+              "ref": "Sng.1.8",
+              "note": "צְאִי־לָךְ בְּעִקְבֵי הַצֹּאן: go out by the footsteps of the flock, following behind."
             }
           ],
           "id": "track"
@@ -71,11 +75,15 @@
         "p.eu.ac"
       ],
       "pos": "verb",
-      "gloss": "take by the heel, outwit, restrain",
+      "gloss": "follow at the heel, come after, take the place of; overreach",
+      "cognate_ids": [
+        "ar-aqaba",
+        "gez-aqaba"
+      ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "seize the heel or supplant",
+          "gloss": "take by the heel; come in after, take the place of",
           "senses": [
             {
               "id": "take-by-the-heel",
@@ -95,8 +103,8 @@
               ]
             },
             {
-              "gloss": "supplant or outwit",
-              "definition": "Esau plays on Jacob’s name when he accuses his brother of taking his place twice. Jeremiah warns that a brother may deceive a brother.",
+              "gloss": "take the place of; (as a grievance) supplant, overreach",
+              "definition": "To come in after someone and take his place. Esau plays on Jacob’s name and makes it a grievance: Jacob has taken his place twice, in the birthright and the blessing. Jeremiah, on the same name, uses it of brother deceiving brother. All the qal uses look back to Jacob.",
               "evidence": [
                 {
                   "ref": "Gen.27.36",
@@ -360,6 +368,52 @@
   ],
   "cognates": [
     {
+      "id": "ar-aqaba",
+      "lang": "ar",
+      "form": "عَقَبَ",
+      "translit": "ʿaqaba",
+      "gloss": "come after, follow, succeed, take the place of",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2097, عَقَبَهُ",
+          "note": "“He came after him; [as though at his heel…] followed him; succeeded him; came in, or took, his place”; “his son succeeded him, or took his place”. A later sense: “he sought to do evil to him”."
+        },
+        {
+          "source": "lane",
+          "locator": "p. 2102, عُقْبَى; p. 2103, عَاقِبٌ",
+          "note": "عُقْبَى “the requital, or recompence, of an action”; عَاقِبٌ “any person or thing that comes after, or succeeds, or comes in the place of”."
+        }
+      ],
+      "sounds": {
+        "ע": "ʿ"
+      }
+    },
+    {
+      "id": "gez-aqaba",
+      "lang": "gez",
+      "form": "ዐቀበ",
+      "translit": "ʿaqaba",
+      "gloss": "guard, keep, protect",
+      "relation": "possible",
+      "note": "May be a separate root from “heel”; kept as a lead for the name יַעֲקֹב.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "cols. 977–978, ዐቀበ (read from the OCR)",
+          "note": "custodire: a flock (Luk 2:8), a garden (Gen 2:15), a city (Psa 127:1); tueri, incolumem servare, defendere: Gen 28:15, 20; Exo 23:20; Mat 4:6; Jhn 17:12."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000654 ʿqb [guard], GEZ000799 ʿaqaba [guard], HEB003047 yaʿaqob [PN]"
+        }
+      ],
+      "sounds": {
+        "ע": "ʿ"
+      }
+    },
+    {
       "id": "ar-aqib",
       "lang": "ar",
       "form": "عَقِبٌ",
@@ -397,7 +451,7 @@
   "doctrine": [
     {
       "topic": "grasping-for-the-promise",
-      "statement": "Before the twins were born Yahweh told Rebekah, “the elder shall serve the younger” (Gen 25:23), and Paul says this was “not of works but of him who calls” (Rom 9:11–12). Yet Jacob came out holding his brother’s heel and was named for it (Gen 25:26), bought the birthright for a meal (Gen 25:31–33), and took the blessing by deceit, so that Esau said “he has supplanted me these two times” (Gen 27:35–36). Hosea sets the grasping in the womb beside the striving at Peniel, where he wept and sought favour (Hos 12:4–5), and Jeremiah uses the name’s own form for brother deceiving brother (Jer 9:3). Yahweh calls the same man “Jacob my servant, and Jeshurun”, upright one, “whom I have chosen”, the God who formed him from the womb (Isa 44:2), and of the way prepared for him says “the crooked (הֶעָקֹב) shall be made level” (Isa 40:4). From the verses: what Jacob grasped at with his own hand had been promised to him by God’s calling before he was born, and the name that records his grasping was answered by names that record what God would make of him.",
+      "statement": "Before the twins were born Yahweh told Rebekah, “the elder shall serve the younger” (Gen 25:23), and Paul says this was “not of works but of him who calls” (Rom 9:11–12). Yet Jacob came out holding his brother’s heel and was named for it (Gen 25:26), bought the birthright for a meal (Gen 25:31–33), and took the blessing by deceit, so that Esau said “he has supplanted me these two times” (Gen 27:35–36). Hosea sets the grasping in the womb beside the striving at Peniel, where he wept and sought favour (Hos 12:4–5), and Jeremiah uses the name’s own form for brother deceiving brother (Jer 9:3). Yahweh calls the same man “Jacob my servant, and Jeshurun”, upright one, “whom I have chosen”, the God who formed him from the womb (Isa 44:2), and of the way prepared for him says “the crooked (הֶעָקֹב) shall be made level” (Isa 40:4). From the verses: what Jacob grasped at with his own hand had been promised to him by God’s calling before he was born, and the names God gave him, Israel and Jeshurun, say what God would make of him.",
       "evidence": [
         {
           "ref": "Gen.25.23"
@@ -431,7 +485,42 @@
           "ref": "Isa.40.4"
         }
       ]
+    },
+    {
+      "topic": "the-heel-of-the-seed",
+      "statement": "Yahweh put enmity (אֵיבָה) between the serpent and the woman, and between his seed and her seed, and told the serpent “you shall bruise his heel (עָקֵב)” (Gen 3:15). In Rebekah the two sons struggled together, and she was told that two nations were in her womb and the elder would serve the younger (Gen 25:22–23); the younger came out at his brother’s heel and was named for it (Gen 25:26). Esau despised his birthright (Gen 25:34), and Hebrews calls him profane, one who sold it for a meal (Heb 12:16–17). When the blessing went to Jacob, Esau bore him a grudge (וַיִּשְׂטֹם) and resolved to kill him (Gen 27:41), as Cain, “of the evil one”, killed his brother (1Jn 3:12). Edom kept it up: he pursued his brother with the sword and kept his wrath for ever (Amo 1:11), and Yahweh charges Mount Seir with “perpetual enmity” (אֵיבַת עוֹלָם), the word of Gen 3:15 (Eze 35:5). From the verses: the struggle of Jacob and Esau is the enmity of Gen 3:15 carried on between brothers; the seed of promise is the one who comes after, struck at the heel by the brother of the serpent’s mind, and the promise holds him through it.",
+      "evidence": [
+        {
+          "ref": "Gen.3.15"
+        },
+        {
+          "ref": "Gen.25.22",
+          "to": "Gen.25.23"
+        },
+        {
+          "ref": "Gen.25.26"
+        },
+        {
+          "ref": "Gen.25.34"
+        },
+        {
+          "ref": "Heb.12.16",
+          "to": "Heb.12.17"
+        },
+        {
+          "ref": "Gen.27.41"
+        },
+        {
+          "ref": "1Jn.3.12"
+        },
+        {
+          "ref": "Amo.1.11"
+        },
+        {
+          "ref": "Ezk.35.5"
+        }
+      ]
     }
   ],
-  "note": "Genesis gives two wordplays on Jacob’s name, the heel (Gen 25:26) and supplanting (Gen 27:36), both with Jacob the subject of the verb. Whether the uneven ground of Isa 40:4 and the deceitful heart of Jer 17:9 are one adjective is not certain; the doctrine uses only the shared spelling. Israel, the other name given to Jacob, has its own entry (names/yiceraa2eel.json)."
+  "note": "Genesis gives two wordplays on Jacob’s name, the heel (Gen 25:26) and supplanting (Gen 27:36), both with Jacob the subject of the verb. The qal verb occurs only in those and in Hos 12:4 and Jer 9:3, which look back to Jacob, so “supplant” rests on Esau’s reading; Arabic ʿaqaba “come after, succeed, take the place of” gives the plain sense, of which supplanting is the grievance. Ge’ez ʿaqaba “guard, keep” may be a separate root (anderson-moser-2024 lists ʿqb “guard” apart from ʿqb “heel” and files Jacob under it); in the Ge’ez Bible it renders Yahweh’s “I will keep you” to Jacob at Bethel (Gen 28:15, 20, cited by Dillmann). No Hebrew verse uses עקב for “guard”, so that reading is left as a lead. Whether the uneven ground of Isa 40:4 and the deceitful heart of Jer 17:9 are one adjective is not certain; the doctrine uses only the shared spelling. Israel, the other name given to Jacob, has its own entry (names/yiceraa2eel.json)."
 }
