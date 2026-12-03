@@ -3,7 +3,7 @@
   "root": "שוא",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "speech",
     "futility"
@@ -51,6 +51,9 @@
             {
               "ref": "Jon.2.9"
             }
+          ],
+          "cognate_ids": [
+            "ar-saw"
           ]
         },
         {
@@ -88,6 +91,9 @@
               "ref": "Psa.35.17",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-su"
           ]
         }
       ],
@@ -116,7 +122,10 @@
               "ref": "Psa.35.8"
             }
           ],
-          "id": "devastation"
+          "id": "devastation",
+          "cognate_ids": [
+            "ar-su"
+          ]
         },
         {
           "id": "wasteland",
@@ -128,6 +137,9 @@
               "to": "Job.38.27",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-su"
           ]
         }
       ],
@@ -159,6 +171,9 @@
           ],
           "kin": [
             "devastation"
+          ],
+          "cognate_ids": [
+            "ar-su"
           ]
         }
       ],
@@ -205,14 +220,38 @@
         {
           "source": "lane",
           "locator": "p. 1457, سَوْءٌ, of a bad man or deed"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 1457, n21124, سَوْءٌ",
+          "note": "“سَعْفُ سَوْءٍ a bad commodity”."
         }
       ],
       "sounds": {
         "ש": "š"
       },
       "note": "The consonants correspond to Hebrew שָׁוְא, but the Arabic denotes what is bad more broadly."
+    },
+    {
+      "id": "ar-su",
+      "lang": "ar",
+      "form": "سُوءٌ",
+      "translit": "sūʾ",
+      "gloss": "harm, injury, mischief, damage; destructive thing, calamity",
+      "relation": "possible",
+      "note": "The substantive of the same Arabic root as سَوْءٌ. Its harm, damage and calamity answer to the devastation nouns שׁוֹא, שׁוֹאָה and מְשׁוֹאָה rather than to שָׁוְא.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1458, n21125, سُوْءٌ",
+          "note": "“evilness of state or condition: harm, injury, hurt, mischief, or damage: (IB, TA:) … any evil, evil affection, cause of mischief or harm or injury, noxious or destructive thing, calamity, disease, or malady”."
+        }
+      ],
+      "sounds": {
+        "ש": "š"
+      }
     }
   ],
   "doctrine": [],
-  "note": "The neighbouring words for devastation and uproar have separate uses. The Hebrew of Psalm 12 specifically concerns deceitful speech. The similar Syriac words for equality and worthiness do not support that sense."
+  "note": "The neighbouring words for devastation and uproar have separate uses. The Hebrew of Psalm 12 specifically concerns deceitful speech. The similar Syriac words for equality and worthiness do not support that sense.\n\nCognates (2026-12-03): added Arabic سُوءٌ “harm, damage, destructive thing, calamity” (Lane p. 1458) on שׁוֹא, שׁוֹאָה and מְשׁוֹאָה; named the existing سَوْءٌ (Lane: “a bad commodity”) on the “worthless” sense of שָׁוְא only. Both stay possible. Not taken: Syriac ܫܘܐ “be equal, worthy” (SEDRA) and Arabic سَوَاءٌ “equally”, which belong with Hebrew שׁוה; no Akkadian, Ugaritic or Mandaic form was found. תְּשֻׁאָה “din” has no cognate here."
 }

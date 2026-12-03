@@ -3,7 +3,7 @@
   "root": "יגע",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "work",
     "strength"
@@ -41,6 +41,9 @@
               "id": "labour",
               "kin": [
                 "work"
+              ],
+              "cognate_ids": [
+                "amh-guat"
               ]
             },
             {
@@ -67,7 +70,8 @@
                 "exhausted"
               ],
               "cognate_ids": [
-                "ar-wajia"
+                "ar-wajia",
+                "amh-guat"
               ]
             }
           ]
@@ -88,6 +92,9 @@
                 {
                   "ref": "Ecc.10.15"
                 }
+              ],
+              "cognate_ids": [
+                "amh-guat"
               ]
             }
           ]
@@ -109,6 +116,9 @@
                   "ref": "Isa.43.23",
                   "to": "Isa.43.24"
                 }
+              ],
+              "cognate_ids": [
+                "amh-guat"
               ]
             }
           ]
@@ -153,6 +163,9 @@
           "id": "work",
           "kin": [
             "labour"
+          ],
+          "cognate_ids": [
+            "amh-guat"
           ]
         },
         {
@@ -198,6 +211,9 @@
           "id": "exhausted",
           "kin": [
             "tired"
+          ],
+          "cognate_ids": [
+            "amh-guat"
           ]
         },
         {
@@ -209,6 +225,9 @@
               "ref": "Ecc.1.8",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "amh-guat"
           ]
         }
       ]
@@ -259,6 +278,9 @@
           "kin": [
             "tired",
             "exhausted"
+          ],
+          "cognate_ids": [
+            "amh-guat"
           ]
         }
       ],
@@ -285,6 +307,9 @@
           "kin": [
             "tired",
             "exhausted"
+          ],
+          "cognate_ids": [
+            "amh-guat"
           ]
         }
       ]
@@ -308,8 +333,24 @@
         "ע": "ʿ"
       },
       "note": "The sounds correspond and both can describe bodily distress, though the Arabic specifically denotes pain."
+    },
+    {
+      "id": "amh-guat",
+      "lang": "sem",
+      "form": "guʾat",
+      "translit": "guʾat",
+      "gloss": "labour, fatigue",
+      "relation": "possible",
+      "note": "Amharic. Wajnberg compared it with יגע; Leslau derives it from the root of Amharic wagga “pierce”, tä-wagga “feel pain”, Geʿez wagʾa, wagʿa “pierce”, that is w-g-ʿ, the root of יגע with w for y. The derivation is Leslau’s “probably”, so it is possible only.",
+      "evidence": [
+        {
+          "source": "leslau-1958",
+          "locator": "p. 23, under Hebrew יגע “grow weary” (KB 361) (read from the OCR)",
+          "note": "“Wajnberg, RO 13 (1937). 29, compares Amh. guʾat “labor, fatigue.” The Amharic noun is probably to be derived from wagga “pierce,” tä-wagga “feel pain,” G. wagʾa, wagʿa “pierce.”” (read from the OCR; the OCR prints the Amharic noun as “gu?at”)"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The three less frequent derivatives occur once apiece. Arabic pain is a possible comparison. Oracc egû usually concerns negligence, which does not establish the Hebrew sense of exhaustion."
+  "note": "The three less frequent derivatives occur once apiece. Arabic pain is a possible comparison. Oracc egû usually concerns negligence, which does not establish the Hebrew sense of exhaustion.\n\nCognates (2026-12-03): added Amharic guʾat “labour, fatigue” (Leslau 1958 p. 23, read from the OCR), which Leslau derives from w-g-ʿ “pierce, feel pain”, on the labour and weariness senses but not on the yield nouns. Not taken: Geʿez ወግአ wagʾa itself, which Dillmann gives as “gore, pierce, strike” (ferire cornu, pungere), not weariness; Akkadian egû “be negligent”. No Aramaic, Ugaritic, Phoenician or Mandaic form was found."
 }

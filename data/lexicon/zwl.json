@@ -3,7 +3,7 @@
   "root": "זול",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "exception",
     "value"
@@ -39,6 +39,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-zala"
       ]
     },
     {
@@ -64,6 +67,9 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-zwl"
           ]
         },
         {
@@ -81,8 +87,14 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-zwl"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-zwl"
       ]
     }
   ],
@@ -92,19 +104,41 @@
       "lang": "ar",
       "form": "زَالَ",
       "translit": "zāla",
-      "gloss": "depart, cease",
+      "gloss": "depart, cease; put apart, separate",
       "relation": "possible",
       "evidence": [
         {
           "source": "lane",
           "locator": "Book I p. 1270, n18419, زَالَ"
+        },
+        {
+          "source": "lane",
+          "locator": "Book I p. 1278, n18524, زَالَهُ (art. زيل)",
+          "note": "“زِلْتُهُ … signifies also I put it, or set it, apart, away, or aside; removed it; or separated it; (S, K, TA;) namely, a thing, (S, TA,) from another thing”."
         }
       ],
       "sounds": {
         "ז": "z"
-      }
+      },
+      "note": "Lane gives زَالَ in two hollow roots: under زول “it went away … was, or became, remote, or absent”, under زيل “I put it apart … separated it … from another thing”. It is named on זוּלָה “apart from”, not on the verb."
+    },
+    {
+      "id": "arc-zwl",
+      "lang": "arc",
+      "form": "זוּל",
+      "translit": "zûl",
+      "gloss": "be worthless, cheap; disregard; (af.) sell cheap",
+      "relation": "cognate",
+      "note": "Jewish Aramaic, in the Targum and the Talmud. Its “cheap, worthless” and “disregard” answer to the hiphil “treat as worthless” and to the qal of lavishing gold as a thing of little value.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. זוּל (ch.), G00174; Targ. Y. II Gen. XVI, 5; Targ. Y. Deut. XXVIII, 68",
+          "note": "“to disregard. Targ. Y. II, Gen. XVI, 5”; “to be worthless, cheap. Targ. Y. Deut. XXVIII, 68 בדמין זוֹלִין for a low price.—B. Mets. 77ᵃ זל עבידתא … labor has become cheaper”; Af. “to sell cheap, make easy terms”."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The Arabic departure verb offers a possible comparison for separation. The historical connection between the exclusion expression and the Hebrew verb for lavishing or treating cheaply remains uncertain."
+  "note": "The Arabic departure verb offers a possible comparison for separation. The historical connection between the exclusion expression and the Hebrew verb for lavishing or treating cheaply remains uncertain.\n\nCognates (2026-12-03): added Jewish Aramaic זוּל “be worthless, cheap; disregard” (Jastrow, Targ. Y. II Gen 16:5, Targ. Y. Deut 28:68) on the verb; named Arabic زَالَ on זוּלָה, with Lane’s زيل “put apart, separate (from another thing)” (p. 1278) added beside its زول “depart”. Arabic زَوْل “person, figure” (Wiktionary) was not taken."
 }
