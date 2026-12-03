@@ -3,7 +3,7 @@
   "root": "למד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "tags": [
     "learning",
     "instruction"
@@ -111,7 +111,8 @@
         }
       ],
       "cognate_ids": [
-        "akk-lamadu"
+        "akk-lamadu",
+        "gez-lamada"
       ]
     },
     {
@@ -158,7 +159,8 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "akk-lamadu"
+        "akk-lamadu",
+        "uga-lmd"
       ]
     },
     {
@@ -179,7 +181,10 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "uga-lmd"
+      ]
     },
     {
       "lemma": "תּוּלְמָדָא",
@@ -198,7 +203,10 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "uga-lmd"
+      ]
     },
     {
       "lemma": "תַּלמֵדֿ",
@@ -244,6 +252,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-lmd"
       ]
     }
   ],
@@ -261,8 +272,46 @@
           "locator": "lamādu [learn] V, armep x000024930; lamādu [know] V, armep x000100780"
         }
       ]
+    },
+    {
+      "id": "uga-lmd",
+      "lang": "uga",
+      "form": "𐎍𐎎𐎄",
+      "translit": "lmd, pl. lmdm",
+      "gloss": "apprentice, pupil",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000001000, lmd, pupil (N), forms lmd, lmdm; sense apprentice"
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000207 lmd [learn] V, UGC002499 lmd"
+        }
+      ]
+    },
+    {
+      "id": "gez-lamada",
+      "lang": "gez",
+      "form": "ለመደ",
+      "translit": "lamada",
+      "gloss": "be accustomed to, be wont to do; (reciprocal) grow used to one another",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "cols. 34–35, ለመደ (read from the OCR; the headword line is garbled)",
+          "url": "https://archive.org/details/lexiconlinguaeae00dilluoft",
+          "note": "“2) consuetudinem exercere … in usu vel consuetudine habere aliquid, facere solitum esse … Num. 24, 1 … Marc. 10, 1; Luc. 2, 42”; III, 3 “sibi invicem se assuescere”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000207 lmd [learn] V, GEZ003124 lamada [familiar] V"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "SEDRA lexemes 1679–1681 illustrate the verb for making disciples (Matthew 28:19) and related Syriac vocabulary for instruction and discipleship. The similarly spelled Syriac verb meaning join is distinct."
+  "note": "SEDRA lexemes 1679–1681 illustrate the verb for making disciples (Matthew 28:19) and related Syriac vocabulary for instruction and discipleship. The similarly spelled Syriac verb meaning join is distinct.\n\nCognates (2026-12-03): Ugaritic lmd “apprentice” (Oracc) goes with the pupil and disciple words; Ge’ez lamada “be accustomed” (Dillmann) with לִמּוּד “accustomed” (Jer 2:24; 13:23), which with the Akkadian “learn” suggests “grow used to” and “learn” are one sense. Sabaean lmd “coat with plaster” (Biella p. 260) is left out: its meaning differs. Nothing found for מַלְמֵד “oxgoad”. Dillmann’s column is inferred from the OCR’s running heads."
 }

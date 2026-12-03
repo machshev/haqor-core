@@ -2,7 +2,7 @@
   "id": "7rm",
   "root": "חרמ",
   "status": "draft",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "devote, ban",
   "summary": "חרם concerns something set apart under a ban or devoted status.",
   "words": [
@@ -67,7 +67,9 @@
         }
       ],
       "cognate_ids": [
-        "ar-haruma"
+        "ar-haruma",
+        "sab-hrm",
+        "gez-harama"
       ]
     },
     {
@@ -103,7 +105,10 @@
         }
       ],
       "cognate_ids": [
-        "ar-haruma"
+        "ar-haruma",
+        "sab-hrm",
+        "gez-harama",
+        "arc-herma"
       ]
     },
     {
@@ -125,9 +130,6 @@
             }
           ]
         }
-      ],
-      "cognate_ids": [
-        "ar-haruma"
       ]
     },
     {
@@ -155,6 +157,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-kharama",
+        "arc-harim",
+        "akk-haramu"
       ]
     },
     {
@@ -180,6 +187,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-harama"
       ]
     },
     {
@@ -199,11 +209,14 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-harama"
       ]
     }
   ],
   "doctrine": [],
-  "note": "Drafted for Psalms 41–43 coverage.",
+  "note": "Drafted for Psalms 41–43 coverage.\n\nCognates (2026-12-03): two older roots in one spelling. “Devote, ban” shows ḥ: Arabic ḥaruma (now cited from Lane), Sabaean ḥrm “be sacred, taboo; incur interdict” (Biella), Ge’ez ḥarama “consecrate to God, anathematize” (Dillmann) and Aramaic חֶרְמָא (Jastrow). “Slit, mutilate” (Lev 21:18) shows ḫ: Arabic ḫarama “slit the nasal septum” (Lane), Targumic חֲרִים “flat-nosed” at that verse, and possibly Akkadian ḫarāmu “cut off”. The Arabic ḥaruma is no longer named on חֶרְמֵשׁ “sickle”, which shares neither meaning; nothing yet ties the sickle to either root, though “cut” would suit ḫrm. The “net” (Mic 7:2; Hab 1:15) has Aramaic חֶרְמָא “net” beside it but no sense of its own here. Dillmann’s columns are read from the OCR.",
   "cognates": [
     {
       "id": "ar-haruma",
@@ -219,6 +232,136 @@
         {
           "source": "wiktionary",
           "locator": "Arabic حرم (ḥaruma), etymology compares Hebrew חֵרֶם"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 553, root حرم, حَرُمَ (n7753)",
+          "note": "“It (a thing) was, or became, forbidden, prohibited, or unlawful”."
+        },
+        {
+          "source": "lane",
+          "locator": "p. 554, root حرم, حرّمهُ (n7754)",
+          "note": "“He forbade it, prohibited it, or made it unlawful”, said of God and of a man."
+        }
+      ]
+    },
+    {
+      "id": "sab-hrm",
+      "lang": "sem",
+      "form": "𐩢𐩧𐩣",
+      "translit": "ḥrm; h-stem hḥrm",
+      "gloss": "be sacred, taboo; incur an interdict; (causative) prevent, interdict",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 189, ḤRM",
+          "url": "https://archive.org/details/DOOSA",
+          "note": "“(1) BE SACRED, TABOO [Ar ḥarama ‘be forbidden,’ ḥaram ‘sacred, taboo’]”, R4176/6 “for they are sacred”; “(2) INCUR INTERDICT, BE ‘BANNED’”, J723/4 “from the interdict he had incurred”; h-stem “PREVENT, INTERDICT [Eth ʾaḥrama ‘prevent’]” (OCR read; dots lost)."
+        }
+      ]
+    },
+    {
+      "id": "gez-harama",
+      "lang": "gez",
+      "form": "ሐረመ، አሕረመ",
+      "translit": "ḥarama, ʾaḥrama",
+      "gloss": "set apart from common use, consecrate to God; devote to God, anathematize; forbid",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "Dillmann cites the Ge’ez of Mic 4:13 and Lev 27:28, verses where the Hebrew has חרם.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "cols. 82–83, ሐረመ (read from the OCR)",
+          "url": "https://archive.org/details/lexiconlinguaeae00dilluoft",
+          "note": "“1) prohibere a communi usu, sacrare vel dicare Deo … Mich. 4, 13 … Lev. 27, 28”; II, 1 አሕረመ “1) Deo sacrare, dicare … 2) Deo devovere, prohibere rem velut Deo devotam, anathematisare Num. 18, 14 … 3) illicitum dicere, vetare, prohibere”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000136 ḫrm [sacred] V, GEZ002467 ḥarama [forbid] V"
+        }
+      ]
+    },
+    {
+      "id": "arc-herma",
+      "lang": "arc",
+      "form": "חֶרְמָא",
+      "translit": "ḥermā",
+      "gloss": "devoted thing (= Hebrew חֵרֶם); net",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. חֶרְמָא (H01718)",
+          "note": "“net. Targ. Hab. I, 15. | = חֵרֶם 3) [property set apart … doomed to destruction]. Targ. O. Lev. XXVII, 21 … Targ. Josh. VI, 17, sq.”."
+        }
+      ]
+    },
+    {
+      "id": "ar-kharama",
+      "lang": "ar",
+      "form": "خَرَمَ، أَخْرَمُ",
+      "translit": "ḫarama, ʾaḫram",
+      "gloss": "pierce, cut; slit the partition between the nostrils; (ʾaḫram) having the nose mutilated",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 730, root خرم, خَرَمَهُ (n10455)",
+          "note": "“He perforated, or pierced, it … He cut it, or cut it off … He slit the partition between the nostrils of such a one: or خَرْمٌ signifies the mutilating of the nose”."
+        },
+        {
+          "source": "lane",
+          "locator": "p. 730, root خرم, أَخْرَمُ (n10469)",
+          "note": "“Having the nose mutilated in any of the manners explained in the first paragraph”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM001072 ḫrm [pierce] V, ARB007263 xaram"
+        }
+      ]
+    },
+    {
+      "id": "arc-harim",
+      "lang": "arc",
+      "form": "חֲרַם، חֲרִים",
+      "translit": "ḥăram; ḥărîm",
+      "gloss": "perforate; (passive participle) flat-nosed",
+      "relation": "cognate",
+      "note": "Targum Onkelos renders חָרֻם at Lev 21:18 by this word.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. חֲרַם (H01715)",
+          "note": "“to perforate. Part. pass. חֲרִים, חָרִים flat-nosed … Targ. O. Lev. XXI, 18”."
+        }
+      ]
+    },
+    {
+      "id": "akk-haramu",
+      "lang": "akk",
+      "form": "ḫarāmu",
+      "translit": "ḫarāmu",
+      "gloss": "separate, cut off",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000094390, harāmu [separate] V",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000094390.html",
+          "note": "×4; sense “cutting off”."
         }
       ]
     }

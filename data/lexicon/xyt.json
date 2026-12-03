@@ -3,7 +3,7 @@
   "root": "שית",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "position",
     "appointment",
@@ -42,7 +42,8 @@
                 }
               ],
               "cognate_ids": [
-                "phn-sht"
+                "phn-sht",
+                "uga-sht"
               ]
             },
             {
@@ -59,7 +60,8 @@
                 }
               ],
               "cognate_ids": [
-                "phn-sht"
+                "phn-sht",
+                "uga-sht"
               ]
             },
             {
@@ -88,6 +90,9 @@
                 {
                   "ref": "Pro.27.23"
                 }
+              ],
+              "cognate_ids": [
+                "uga-sht"
               ]
             }
           ]
@@ -107,7 +112,8 @@
                 }
               ],
               "cognate_ids": [
-                "phn-sht"
+                "phn-sht",
+                "uga-sht"
               ]
             }
           ]
@@ -205,8 +211,36 @@
       "sounds": {
         "ש": "š"
       }
+    },
+    {
+      "id": "uga-sht",
+      "lang": "uga",
+      "form": "𐎌𐎚",
+      "translit": "št (/š-y-t/)",
+      "gloss": "put, set; (Gp) be put",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "Ugaritic keeps š apart from ṯ, so the š here shows older š behind ש.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 202, §93 Glossary, /š-y-t/",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984",
+          "note": "“/š-y-t/: št, ašt, tštnn … ‘to put, set’; Gp št 4.338:3 = 82.4 ‘to be put’ (H. š-y-t, Phoen. št)”; p. 102, §67, 2.30:22–24 “and do not put anything into your heart” (OCR read)."
+        },
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000002870, št, place (V), forms ʾašt, št, štnn, štt, štthm; senses place, put in writing"
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000459 šyt [set] V, UGC004161 št [place] V"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The garment and thornbush are attested nouns whose connection to placing is uncertain. Proverbs 27:23 has an imperative, although the spelling also matches the garment noun."
+  "note": "The garment and thornbush are attested nouns whose connection to placing is uncertain. Proverbs 27:23 has an imperative, although the spelling also matches the garment noun.\n\nCognates (2026-12-03): Ugaritic št “put, set” (Segert, Oracc) joins the Phoenician; a Ugaritic letter’s “do not put anything into your heart” matches the sense “set one’s mind on”. Akkadian šêtu “be left over, remain” (Anderson–Moser’s set) is left out: its meaning differs. Nothing found for שָׁת “foundation”, the garment or the thornbushes. Segert’s pages are read from the OCR’s running heads."
 }

@@ -3,7 +3,7 @@
   "root": "נקה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "tags": [
     "justice",
     "purity"
@@ -55,7 +55,10 @@
                   "ref": "Num.5.28"
                 }
               ],
-              "id": "clear"
+              "id": "clear",
+              "cognate_ids": [
+                "pun-nqt"
+              ]
             },
             {
               "id": "be-emptied",
@@ -96,7 +99,9 @@
         }
       ],
       "cognate_ids": [
-        "ar-naqqa"
+        "ar-naqqa",
+        "uga-nqy",
+        "sab-nqy"
       ]
     },
     {
@@ -143,6 +148,9 @@
           ],
           "kin": [
             "clear"
+          ],
+          "cognate_ids": [
+            "pun-nqt"
           ]
         },
         {
@@ -158,7 +166,9 @@
         }
       ],
       "cognate_ids": [
-        "ar-naqqa"
+        "ar-naqqa",
+        "uga-nqy",
+        "sab-nqy"
       ]
     },
     {
@@ -203,7 +213,9 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "ar-naqqa"
+        "ar-naqqa",
+        "uga-nqy",
+        "sab-nqy"
       ]
     },
     {
@@ -232,7 +244,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "akk-naqu"
+      ]
     },
     {
       "lemma": "נְקֵא",
@@ -271,8 +286,79 @@
           "locator": "p. 3037, نَقَّاهُ, form II"
         }
       ]
+    },
+    {
+      "id": "akk-naqu",
+      "lang": "akk",
+      "form": "naqû",
+      "translit": "naqû",
+      "gloss": "pour (a libation), make an offering",
+      "relation": "cognate",
+      "note": "Shares the libation of מְנַקִּיָּה, the vessel the drink offerings were poured from (Exod 25:29; Num 4:7), not the sense “be clear”.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000025000, naqû [pour (a libation)] V",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000025000.html",
+          "note": "×2137; senses “pour”, “pour (a libation)”, “make (an offering)”, “sacrifice”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000273 nqy [clean] V, AKK008100 naqû [pour (a libation)] V"
+        }
+      ]
+    },
+    {
+      "id": "uga-nqy",
+      "lang": "uga",
+      "form": "𐎐𐎖𐎊",
+      "translit": "nqy",
+      "gloss": "be(come) pure",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000003970, nqy, be(come) pure (V), form ʾaqy"
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000273 nqy [clean] V, UGC003155 nqy"
+        }
+      ]
+    },
+    {
+      "id": "sab-nqy",
+      "lang": "sem",
+      "form": "𐩬𐩤𐩺",
+      "translit": "nqy (t-stem)",
+      "gloss": "purify oneself",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 316, NQY (t-stem)",
+          "url": "https://archive.org/details/DOOSA",
+          "note": "“PURIFY ONE’S SELF [Ar naqiya ‘be pure,’ D ‘purify.’]”, R4784/5 “they shall purify themselves for (the goddess)” (OCR read)."
+        }
+      ]
+    },
+    {
+      "id": "pun-nqt",
+      "lang": "phn",
+      "form": "𐤍𐤒𐤕",
+      "translit": "nqt",
+      "gloss": "quittance, release from a debt (from context)",
+      "relation": "possible",
+      "note": "Krahmalkov compares Hebrew נָקִי “free from financial obligation”; the sense rests on one letter’s context.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 335, NQT",
+          "note": "“[cf. Heb. naqî, free from financial obligation] n.f. QUITTANCE (from context)”, KAI 50.3/6 (Pu) “when I shall have paid back the loa[n …], you shall send me the quittance” (OCR read)."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The sanctuary vessel is identified by its use. Its relationship to the verb for clearing remains uncertain. The final aleph of the adjective in Joel does not change its sense."
+  "note": "The sanctuary vessel is identified by its use. Its relationship to the verb for clearing remains uncertain. The final aleph of the adjective in Joel does not change its sense.\n\nCognates (2026-12-03): Ugaritic nqy (Oracc) and Sabaean nqy “purify oneself” (Biella) join the Arabic for “clean, pure”. Akkadian naqû “pour a libation” goes with מְנַקִּיָּה alone: it ties the libation vessel to this root by the pouring, not by “clear”, and suggests the vessel’s name is from pouring out. Punic nqt “quittance” is possible for “released from liability”. Still open: how “pour out” and “be clean, empty” relate (the niphal “be emptied”, Isa 3:26, may bridge them)."
 }

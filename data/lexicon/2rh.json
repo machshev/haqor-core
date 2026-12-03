@@ -3,7 +3,7 @@
   "root": "ארה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "animals"
   ],
@@ -53,7 +53,8 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "arc-ari"
+        "arc-ari",
+        "phn-rw"
       ],
       "greek": [
         {
@@ -97,7 +98,8 @@
       "gender": "m",
       "lang": "arc",
       "cognate_ids": [
-        "arc-ari"
+        "arc-ari",
+        "phn-rw"
       ]
     },
     {
@@ -126,7 +128,8 @@
       "gender": "m",
       "lang": "syc",
       "cognate_ids": [
-        "arc-ari"
+        "arc-ari",
+        "phn-rw"
       ]
     },
     {
@@ -157,6 +160,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-arara"
       ]
     },
     {
@@ -185,7 +191,11 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "ar-ariyy",
+        "akk-uru"
+      ]
     },
     {
       "lemma": "אֲרִאֵיל",
@@ -249,8 +259,80 @@
           "locator": "אֲרִי, Targum Numbers 24:9 and Bava Metzia 101b"
         }
       ]
+    },
+    {
+      "id": "phn-rw",
+      "lang": "phn",
+      "form": "𐤀𐤓𐤅",
+      "translit": "ʾrw, pl. ʾrwm",
+      "gloss": "lion (a lion statue)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 70, ʾRW",
+          "note": "“[Heb. ʾarye] n.m. LION statue”, KAI 32.2/4 (Ph) “This altar and <these> two 2 lions (i.e., statues of lions) are what Bodo … presented to Rasap-of-the-Arrow” (OCR read)."
+        }
+      ]
+    },
+    {
+      "id": "ar-ariyy",
+      "lang": "ar",
+      "form": "آرِيٌّ",
+      "translit": "āriyy, pl. awāriyy",
+      "gloss": "place where a beast is tethered or confined; tether-loop; (loosely) manger",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 51, root ارى, آرِىٌّ (n643)",
+          "note": "“the place of confinement of a beast … a rope to which a beast is tied in its place of confinement … applied to a manger”; verb تأرّى بالمكان “he remained, stayed, abode in the place” (n639)."
+        }
+      ]
+    },
+    {
+      "id": "akk-uru",
+      "lang": "akk",
+      "form": "urû",
+      "translit": "urû",
+      "gloss": "stable, stall; team (of equids)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000032410, urû [stable] N",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000032410.html",
+          "note": "×23; senses “stable”, “stall”."
+        },
+        {
+          "source": "oracc",
+          "locator": "tsae x000005660, urû [team] N",
+          "note": "“team (of equids)”, ×526: the horses of a stall, as אֻרְוֹת סוּסִים are stalls for horses (1 Kgs 5:6)."
+        }
+      ]
+    },
+    {
+      "id": "gez-arara",
+      "lang": "gez",
+      "form": "አረረ",
+      "translit": "ʾarara",
+      "gloss": "pluck, reap, gather (fruit, harvest)",
+      "relation": "possible",
+      "note": "Dillmann cites the Ge’ez of Song 5:1, the verse where Hebrew has אָרִיתִי מוֹרִי “I gathered my myrrh”. The OCR has lost the headword, which Anderson–Moser give as ʾaraya; if it is ʾarara the root is a by-form.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "cols. 741–742 (read from the OCR; headword garbled)",
+          "url": "https://archive.org/details/lexiconlinguaeae00dilluoft",
+          "note": "“decerpere, metere, demetere, colligere … Cant. 5, 1; plerumque fruges … Matth. 6, 26 … Jes. 37, 30 …”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000642 ʾry [gather] V, GEZ000504 ʾaraya [gather] V"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "Gathering produce and keeping animals in stalls are distinct uses indexed alongside the animal name. Their historical relationship is uncertain. The similar names Araunah and Arumah lack a demonstrated connection to the lion."
+  "note": "Gathering produce and keeping animals in stalls are distinct uses indexed alongside the animal name. Their historical relationship is uncertain. The similar names Araunah and Arumah lack a demonstrated connection to the lion.\n\nCognates (2026-12-03): Phoenician ʾrw “lion” (Krahmalkov) joins the Aramaic. The stall has its own cognates, Arabic āriyy “tethering place” (Lane) and Akkadian urû “stable” (Oracc); whether it is a loan from Akkadian is open. A Ge’ez verb for gathering (Dillmann, headword lost in the OCR) is possible for אָרָה. Nothing found for the altar hearth or the hero (אֲרִאֵיל, אֶרְאֵל). Not found: lion in Ugaritic, Arabic or Akkadian (whose words for lion are other roots)."
 }

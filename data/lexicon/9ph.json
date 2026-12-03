@@ -3,7 +3,7 @@
   "root": "צפה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "watching",
     "waiting",
@@ -38,7 +38,8 @@
                 }
               ],
               "cognate_ids": [
-                "arc-tsefe"
+                "arc-tsefe",
+                "phn-spy"
               ]
             }
           ]
@@ -142,6 +143,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-spy"
       ]
     },
     {
@@ -167,7 +171,10 @@
           "id": "overlay"
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "uga-spy"
+      ]
     },
     {
       "lemma": "מִצְפֶּה",
@@ -194,7 +201,8 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "arc-tsefe"
+        "arc-tsefe",
+        "phn-spy"
       ]
     },
     {
@@ -219,7 +227,8 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "arc-tsefe"
+        "arc-tsefe",
+        "phn-spy"
       ]
     },
     {
@@ -284,8 +293,50 @@
       "sounds": {
         "צ": "ṣ"
       }
+    },
+    {
+      "id": "phn-spy",
+      "lang": "phn",
+      "form": "𐤑𐤐𐤉، 𐤑𐤐",
+      "translit": "ṣ-p-y; ṣp",
+      "gloss": "watch over, keep, guard; (participle as noun) watch-priest",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 418, Ṣ-P-Y",
+          "note": "“[Heb. ṣ-p-y] v. qal WATCH OVER (KEEP, GUARD, PROTECT)”, in the Punic names ṣpnbʿl “May Baal watch over me!” and ṣpnṣdq (OCR read)."
+        },
+        {
+          "source": "krahmalkov-2000",
+          "locator": "pp. 417–418, ṢP",
+          "note": "“[Heb. ṣōpe, watchman] n.m. WATCH-PRIEST”, KAI 159.6 (NPu) (OCR read)."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000438 ṣpy [look] V, PUN001757 ṣpy [watch] V"
+        }
+      ]
+    },
+    {
+      "id": "uga-spy",
+      "lang": "uga",
+      "form": "𐎕𐎔𐎊",
+      "translit": "ṣpy; ṣpym, ṣpyt",
+      "gloss": "plate, overlay (with metal); plated",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000005110, ṣpy, plate (V), form ṣpy"
+        },
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000005120, ṣpy, plated (AJ), forms ṣpym, ṣpyt"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "Genesis supplies a wordplay for Mizpah. The two readings of Isaiah 21:5 involve either laying a covering or setting a watch. That verse alone does not decide the relationship of watching to overlaying."
+  "note": "Genesis supplies a wordplay for Mizpah. The two readings of Isaiah 21:5 involve either laying a covering or setting a watch. That verse alone does not decide the relationship of watching to overlaying.\n\nCognates (2026-12-03): Phoenician ṣ-p-y “watch over” and ṣp “watch-priest” (Krahmalkov) go with watching; Ugaritic ṣpy “plate, plated” (Oracc) with overlaying. Each sense has a cognate of its own, so the two meanings may be two roots in one spelling; the cognates do not show which older sound stands behind צ. Nothing found for the table covering (צָפִית) or the capital (צֶפֶת)."
 }

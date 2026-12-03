@@ -3,7 +3,7 @@
   "root": "יבש",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "psalms-21-30"
   ],
@@ -75,6 +75,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-yabisa",
+        "sab-ybs",
+        "arc-yevesh",
+        "gez-yabsa"
       ]
     },
     {
@@ -101,7 +107,11 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "ar-yabisa",
+        "sab-ybs"
+      ]
     },
     {
       "lemma": "יָבֵשׁ",
@@ -125,6 +135,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-yabisa",
+        "arc-yevesh",
+        "gez-yabsa"
       ]
     },
     {
@@ -147,7 +162,11 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "ar-yabisa",
+        "sab-ybs"
+      ]
     },
     {
       "lemma": "יַבֶּשֶׁת",
@@ -170,7 +189,11 @@
         }
       ],
       "gender": "f",
-      "lang": "arc"
+      "lang": "arc",
+      "cognate_ids": [
+        "ar-yabisa",
+        "sab-ybs"
+      ]
     },
     {
       "lemma": "יבש",
@@ -195,7 +218,12 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "ar-yabisa",
+        "arc-yevesh",
+        "gez-yabsa"
+      ]
     },
     {
       "lemma": "יבישא",
@@ -214,7 +242,11 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "ar-yabisa",
+        "arc-yevesh"
+      ]
     },
     {
       "lemma": "יבשא",
@@ -233,10 +265,92 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "ar-yabisa",
+        "sab-ybs"
+      ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-yabisa",
+      "lang": "ar",
+      "form": "يَبِسَ، يَبَسٌ",
+      "translit": "yabisa, yabas",
+      "gloss": "be or become dry, dry up; (yabas) a place dry after having been wet",
+      "relation": "cognate",
+      "note": "Lane: يَبَسٌ “a place dry after having been moist”, the word the Qur’an (20:77, Lane’s numbering 79) uses of the path Moses was shown through the sea, as יַבָּשָׁה is used at the Red Sea (Exod 14:16, 22, 29).",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2974, root يبس, يَبِسَ (n42434); يبّسهُ “he dried it” (n42435)"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 2975, root يبس, يَابِسٌ (n42446), under which يَبْسٌ and يَبَسٌ “a place that is dry … land of which the water and pasturage have dried up”"
+        }
+      ]
+    },
+    {
+      "id": "sab-ybs",
+      "lang": "sem",
+      "form": "𐩺𐩨𐩪",
+      "translit": "ybs, ybs-m",
+      "gloss": "dry up (of wells, rain-watered fields); (noun) dry land, opposed to sea",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 229, YBS (verb; noun ybsm)",
+          "url": "https://archive.org/details/DOOSA",
+          "note": "“DRY UP [Ar yabisa id.]”, J735/7 ybs “some of the wells dried up (in the drought)”; noun “(DRY) LAND (always opposed to bhrm ‘sea’) [Ar yabs id.]”, J577/18 “north and south and sea and land” (OCR read)."
+        }
+      ]
+    },
+    {
+      "id": "arc-yevesh",
+      "lang": "arc",
+      "form": "יְבֵשׁ، יָבֵשׁ",
+      "translit": "yəḇēš; yāḇēš",
+      "gloss": "be dry, wither; (adj.) dry",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. יְבֵשׁ (J00072)",
+          "note": "Targ. O. Gen. VIII, 14 יְבֵישַׁת (the earth was dry); Y. Taan. III, 66ᵈ “his hand withered”."
+        },
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. יָבֵשׁ (J00070)",
+          "note": "adj. dry, Targ. Josh. IX, 5; 12 (dry bread); pl. Targ. Ez. XXXVII, 2; 4 (dry bones)."
+        }
+      ]
+    },
+    {
+      "id": "gez-yabsa",
+      "lang": "gez",
+      "form": "የብሰ",
+      "translit": "yabsa",
+      "gloss": "be or become dry, wither; (of a hand) wither, grow stiff",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "cols. 1071–1072, የብሰ (read from the OCR; the headword line is garbled)",
+          "url": "https://archive.org/details/lexiconlinguaeae00dilluoft",
+          "note": "“siccum vel aridum esse vel fieri, siccescere, exarescere … de terra Gen. 8, 14; … pane Jos. 9, 10; plantis … Jes. 15, 6; … de ossibus … Hes. 37, 11 … b) torpere, torpescere, de manu: 3 Reg. 13, 4 [OCR “18, 4”]; Matth. 12, 10”."
+        }
+      ]
+    }
+  ],
   "doctrine": [],
-  "note": "Jabesh can name a person or the town in Gilead. Those uses share a key distinct from the verb and its adjective. In Isaiah 19:5 the root appears at the end as וְיָבֵשׁ; the verse’s first verb has different consonants."
+  "note": "Jabesh can name a person or the town in Gilead. Those uses share a key distinct from the verb and its adjective. In Isaiah 19:5 the root appears at the end as וְיָבֵשׁ; the verse’s first verb has different consonants.\n\nCognates (2026-12-03): Arabic (Lane), Sabaean (Biella), Jewish Aramaic (Jastrow) and Ge’ez (Dillmann) share both the verb “be dry” and the noun “dry land”; Arabic and Sabaean s show older š behind ש. Not yet found: Ugaritic, Phoenician or Akkadian (Akkadian abālu “dry up” answers to אבל, not this root). Dillmann’s column is read from the OCR’s running heads (1071, 1073) and should be checked against the scan."
 }
