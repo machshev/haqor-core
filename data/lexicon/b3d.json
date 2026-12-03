@@ -3,7 +3,7 @@
   "root": "בעד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "tags": [
     "space",
     "prayer",
@@ -34,7 +34,9 @@
             }
           ],
           "cognate_ids": [
-            "ar-bauda"
+            "ar-bauda",
+            "uga-bad",
+            "sab-bad"
           ]
         },
         {
@@ -116,7 +118,8 @@
                 }
               ],
               "cognate_ids": [
-                "ar-bauda"
+                "ar-bauda",
+                "sab-bad"
               ]
             }
           ]
@@ -142,8 +145,56 @@
       "sounds": {
         "ע": "ʿ"
       }
+    },
+    {
+      "id": "uga-bad",
+      "lang": "uga",
+      "form": "𐎁𐎓𐎄",
+      "translit": "bʿd; /baʿd-/",
+      "gloss": "behind",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "Used of what lies behind a person: bʿdh bhtm mnt, bʿdh bhtm sgrt “behind him the houses of incantation, behind him the closed houses” (KTU 1.100:70), close to Hebrew “shut behind” (Gen 7:16).",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 181, §93 Glossary, bʿd (read from the OCR)",
+          "note": "“/baʿd-/ ‘behind’ (H. báʿad, Arab. baʿdu)”."
+        },
+        {
+          "source": "segert-1984",
+          "locator": "§66.1 (KTU 1.100:70) and §66.3 (read from the OCR)",
+          "note": "Local preposition “behind”; bʿdh bhtm mnt “behind him (are) the houses of incantation”."
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Ugaritic 𐎁𐎓𐎄 (bʿd), preposition",
+          "note": "“behind”."
+        }
+      ]
+    },
+    {
+      "id": "sab-bad",
+      "lang": "sem",
+      "form": "bʿd",
+      "translit": "bʿd",
+      "gloss": "(prep.) after; (verb) remove, repel; (adj. bʿdn) far",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "Sabaic. The preposition “after (+ noun)” matches the Hebrew sense “behind”; the verb “remove, repel” and the adjective “far” match the Syriac “go away”.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 49, BʿD (read from the OCR)",
+          "note": "v. “REMOVE, REPEL”: bʿdw whbʿln whrg “they repelled, defeated and killed” (J631/8); prep. “AFTER (+ noun)”: wbʿd ṯnym ywmm “and after the second day” (J631/34), wʿdww bʿdhmw “they launched an attack after them” (C407/23); adj. bʿdn “FAR”: bʿlmn bʿdn wqrbm “in the world, far and near” (C539/2)."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "Arabic and Syriac attest distance or departure. Their bearing on the Hebrew preposition is clearest with a separating barrier. They do not explain all its uses."
+  "note": "Arabic and Syriac attest distance or departure. Their bearing on the Hebrew preposition is clearest with a separating barrier. They do not explain all its uses. Cognates (2026-12-03): Ugaritic bʿd “behind” (Segert p. 181; KTU 1.100:70) and Sabaic bʿd “after; remove; far” (Biella p. 49) added, named on “behind, enclosing” and (Sabaic) on the Syriac “go away”. Krahmalkov has Phoenician bʿbr “for the sake of” but no bʿd; no Mandaic form was found."
 }

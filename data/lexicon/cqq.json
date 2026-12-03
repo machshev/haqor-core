@@ -3,7 +3,7 @@
   "root": "שׂקק",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-21",
+  "updated": "2026-12-03",
   "tags": [
     "psalms"
   ],
@@ -58,7 +58,11 @@
         }
       ],
       "cognate_ids": [
-        "grc-sakkos"
+        "grc-sakkos",
+        "akk-saqqu",
+        "syc-saqqa",
+        "mand-saqa",
+        "gez-saqq"
       ]
     }
   ],
@@ -77,8 +81,75 @@
           "note": "Greek loan from Hebrew שַׂק."
         }
       ]
+    },
+    {
+      "id": "akk-saqqu",
+      "lang": "akk",
+      "form": "saqqu",
+      "translit": "saqqu",
+      "gloss": "sack(cloth)",
+      "relation": "cognate",
+      "note": "A widespread culture word: the same noun appears in Aramaic, Geʿez and, by loan, Greek σάκκος.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000114290, saqqu [sack(cloth)] N",
+          "note": "Neo-Assyrian and Neo-Babylonian; norms saqqu, saqqumma, sāgu."
+        }
+      ]
+    },
+    {
+      "id": "syc-saqqa",
+      "lang": "syc",
+      "form": "ܣܩܐ",
+      "translit": "saqqā",
+      "gloss": "sackcloth; sack, bag",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "sedra",
+          "locator": "root 1309 SQʾ; lexeme 2191 SQʾ (sackcloth)"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Syriac ܣܩܐ, noun",
+          "note": "“sackcloth, haircloth; sack, bag; wallet”."
+        }
+      ]
+    },
+    {
+      "id": "mand-saqa",
+      "lang": "arc",
+      "form": "ࡎࡀࡒࡀ",
+      "translit": "saqa",
+      "gloss": "sack(cloth)",
+      "relation": "cognate",
+      "note": "Mandaic. Jb 130:3, 7 has a piece of sackcloth.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 314, saqa (read from the OCR)",
+          "note": "“saqa (… H. & mod. H. …, Eth. …, Akk. saqqu …, Gr. σάκκος …) sack(cloth). Var. sarua 2. … Jb 130:3, 7 (var. sarua D) a piece of sackcloth”."
+        }
+      ]
+    },
+    {
+      "id": "gez-saqq",
+      "lang": "gez",
+      "form": "ሠቅ",
+      "translit": "śaqq",
+      "gloss": "haircloth; covering of goat’s hair; sackcloth worn by mourners and penitents; grain sack",
+      "relation": "cognate",
+      "note": "Geʿez keeps ś (ሠ) apart, as Hebrew שׂ does.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "col. 247, ሠቅ (column read from the OCR)",
+          "note": "“cilicium, pannus hirtus e pilis textus … vestis species, qua induuntur lugentes, poenitentes, ascetae: Ps. 29,14; … Jes. 58,5; … ለብሰ፡ ሠቀ፡ Esth. 4,1 … saccus (frumentarius)”."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The Greek loan σάκκος is represented both as a grc loan cognate and as the Greek word used in New Testament sackcloth passages; the Greek language placement is intentional.\n\nRoot (2026-11-21): Filed under the geminate שׂקק: the plural שַׂקִּים (Gen 42:25) shows the doubled ק, and Akkadian šaqqu has the same consonants."
+  "note": "The Greek loan σάκκος is represented both as a grc loan cognate and as the Greek word used in New Testament sackcloth passages; the Greek language placement is intentional.\n\nRoot (2026-11-21): Filed under the geminate שׂקק: the plural שַׂקִּים (Gen 42:25) shows the doubled ק, and Akkadian šaqqu has the same consonants. Cognates (2026-12-03): Akkadian saqqu (Oracc), Syriac saqqā (SEDRA 2191), Mandaic saqa (Drower–Macuch p. 314) and Geʿez śaqq (Dillmann col. 247) added, all meaning sack or sackcloth; Geʿez, like Hebrew, keeps ś. No Phoenician, Ugaritic or Sabaic form was found."
 }

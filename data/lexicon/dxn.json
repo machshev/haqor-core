@@ -3,7 +3,7 @@
   "root": "דשנ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "food",
     "sacrifice"
@@ -32,6 +32,10 @@
                   "ref": "Deu.31.20",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-dasim",
+                "mand-dhn"
               ]
             }
           ]
@@ -52,6 +56,9 @@
                 {
                   "ref": "Psa.20.4"
                 }
+              ],
+              "cognate_ids": [
+                "ar-dasim"
               ]
             },
             {
@@ -83,6 +90,10 @@
                 {
                   "ref": "Pro.13.4"
                 }
+              ],
+              "cognate_ids": [
+                "ar-dasim",
+                "mand-dhn"
               ]
             }
           ]
@@ -100,6 +111,9 @@
                   "ref": "Isa.34.6",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-dasim"
               ]
             }
           ]
@@ -126,6 +140,10 @@
             {
               "ref": "Psa.63.6"
             }
+          ],
+          "cognate_ids": [
+            "ar-dasim",
+            "mand-dhn"
           ]
         },
         {
@@ -163,6 +181,10 @@
               "ref": "Psa.92.15",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-dasim",
+            "mand-dhn"
           ]
         }
       ],
@@ -188,8 +210,45 @@
       "sounds": {
         "ש": "š"
       }
+    },
+    {
+      "id": "ar-dasim",
+      "lang": "ar",
+      "form": "دَسِمَ",
+      "translit": "dasima; dasam",
+      "gloss": "be greasy; (dasam) grease, the dripping of meat and fat; (tadsīm) smearing with grease",
+      "relation": "possible",
+      "note": "Meaning matches, but the final m against Hebrew n is irregular, and Arabic s does not answer to the ṯ that Ugaritic dṯn (Anderson–Moser) would imply.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "pp. 879–880, دَسِمَ n12545, دَسَمٌ n12548, تَدْسِيمٌ n12546, art. دسم",
+          "note": "“It (a thing, or food) was, or became, greasy; or had in it, or upon it, grease, or gravy, or dripping of flesh-meat or of fat”; دَسَمٌ “Grease, or gravy; i. e. the dripping that exudes from flesh-meat and from fat”; تدسيم “The smearing a thing, or a morsel… with دَسَم”."
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Arabic دسم (dasima), verb; دسم (dasim), adj.",
+          "note": "“to have much fat, to be greasy”; “fatty, greasy… rich, succulent, substantial”."
+        }
+      ]
+    },
+    {
+      "id": "mand-dhn",
+      "lang": "arc",
+      "form": "ࡃࡄࡍ",
+      "translit": "dhn",
+      "gloss": "grow fat, be fat, be fruitful, prosperous",
+      "relation": "possible",
+      "note": "Mandaic. The meaning matches the Hebrew qal and adjective, but its middle h does not answer to Hebrew ש; it belongs with the dhn root of “oil”, so the link is at best a crossing of two roots.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 103, DHN II (read from the OCR)",
+          "note": "“DHN II … to grow fat, be fat, be fruitful, prosperous. PA. Impf. umatuata harubata nidahnan”."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The relation of Akkadian “mighty” to Hebrew “fat, flourishing” is possible but indirect. Psalm 20 expresses a wish for favorable acceptance; its verb by itself does not describe a fire consuming the offering."
+  "note": "The relation of Akkadian “mighty” to Hebrew “fat, flourishing” is possible but indirect. Psalm 20 expresses a wish for favorable acceptance; its verb by itself does not describe a fire consuming the offering. Cognates (2026-12-03): Arabic دَسِمَ “be greasy” (Lane pp. 879–880) and Mandaic DHN “grow fat, prosper” (Drower–Macuch p. 103) added as possible (irregular m and h). Jewish Aramaic dšn “remove ashes” (CAL, TN Ex 27:3; TgJ Ez 21:3 var.) renders the Hebrew altar-ash verb and, with ש where Aramaic would show t, is a borrowing from Hebrew: no independent evidence, so not recorded as a cognate. Ugaritic dṯn “fat” appears only in the Anderson–Moser list; no text or dictionary attesting it was found, so it was not added."
 }

@@ -3,7 +3,7 @@
   "root": "חרה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "anger",
     "competition"
@@ -39,7 +39,8 @@
                 }
               ],
               "cognate_ids": [
-                "ar-harir"
+                "ar-harir",
+                "ar-harwa"
               ]
             }
           ]
@@ -59,7 +60,8 @@
                 }
               ],
               "cognate_ids": [
-                "ar-harir"
+                "ar-harir",
+                "ar-harwa"
               ]
             }
           ]
@@ -80,6 +82,10 @@
                 {
                   "ref": "Neh.3.20"
                 }
+              ],
+              "cognate_ids": [
+                "ar-harir",
+                "ar-harwa"
               ]
             }
           ]
@@ -101,6 +107,10 @@
                   "ref": "Psa.37.7",
                   "to": "Psa.37.8"
                 }
+              ],
+              "cognate_ids": [
+                "ar-harir",
+                "ar-harwa"
               ]
             }
           ]
@@ -121,6 +131,9 @@
                 {
                   "ref": "Jer.22.15"
                 }
+              ],
+              "cognate_ids": [
+                "syc-hra"
               ]
             }
           ]
@@ -155,7 +168,8 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "ar-harir"
+        "ar-harir",
+        "ar-harwa"
       ]
     },
     {
@@ -183,7 +197,8 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "ar-harir"
+        "ar-harir",
+        "ar-harwa"
       ]
     }
   ],
@@ -204,8 +219,48 @@
           "locator": "Book I, p. 539, n7513, art. حر"
         }
       ]
+    },
+    {
+      "id": "ar-harwa",
+      "lang": "ar",
+      "form": "حَرْوَةٌ",
+      "translit": "ḥarwa",
+      "gloss": "a burning felt in the throat, chest and head from anger or pain",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "Arabic root ḥrw/ḥry, with the weak third radical that Hebrew חרה has; the comparison ar-harir has a doubled r instead.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 557, حَرْوَةٌ n7794, art. حرو",
+          "note": "“A burning (M, K) which a man experiences (M) in the fauces and the chest and the head, by reason of anger, wrath, or rage, and of pain.”"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Arabic حرى (ḥarā), verb, root ح ر ي",
+          "url": "https://en.wiktionary.org/wiki/%D8%AD%D8%B1%D9%89",
+          "note": "Glossed “to be or become angry” among its senses."
+        }
+      ]
+    },
+    {
+      "id": "syc-hra",
+      "lang": "syc",
+      "form": "ܚܪܐ",
+      "translit": "ḥrā; ḥeryānā",
+      "gloss": "strive, argue, contend; (ḥeryānā) contention, strife, dispute",
+      "relation": "cognate",
+      "note": "Shares the sense of rivalry in the Hebrew tiphil (Jer 12:5; 22:15), not the burning of anger.",
+      "evidence": [
+        {
+          "source": "sedra",
+          "locator": "root 679 ḤRʾ; lexeme 1136 ḤRʾ (hold on to, affirm, strive, argue, contend); lexeme 1137 ḤRYNʾ (contention, strife, dispute, altercation, contradiction)"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The comparison with Arabic ḥrr illustrates the image but uses a different final radical. The rare competitive stem may express rivalry stirred by anger. Harumaph contains the longer form חרומ, also compared with חָרוּם in Leviticus 21:18, so his name cannot securely be derived from חרה."
+  "note": "The comparison with Arabic ḥrr illustrates the image but uses a different final radical. The rare competitive stem may express rivalry stirred by anger. Harumaph contains the longer form חרומ, also compared with חָרוּם in Leviticus 21:18, so his name cannot securely be derived from חרה. Cognates (2026-12-03): Arabic حَرْوَةٌ “burning from anger” (Lane p. 557), with the weak third radical, and Syriac ḥrā “strive, contend” (SEDRA root 679) on the tiphil added; ar-harir is now also named on the hiphil and hithpael. Mandaic HRA (Drower–Macuch p. 152) means “excrete” (חרא), not anger, and was rejected."
 }

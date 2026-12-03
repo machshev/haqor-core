@@ -3,7 +3,7 @@
   "root": "בצע",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "wealth",
     "justice",
@@ -56,6 +56,10 @@
                   "ref": "Isa.38.12",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "sab-bda",
+                "arc-bsa"
               ]
             },
             {
@@ -140,8 +144,44 @@
         "צ": "ṣ́",
         "ע": "ʿ"
       }
+    },
+    {
+      "id": "sab-bda",
+      "lang": "sem",
+      "form": "bḍʿ",
+      "translit": "bḍʿ",
+      "gloss": "slay (and strip) an enemy; (bḍʿm) killed and stripped; (bḍʿ) territory dependent on a town",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ́",
+        "ע": "ʿ"
+      },
+      "note": "Sabaic. Biella connects the senses “slay” and “territory” (a portion cut off) with Arabic baḍaʿa “cut”; they share the Hebrew piel “cut off” (of life, Job 6:9; Isa 38:12). Her first sense, “enact legislation, impose tribute”, is left unnamed.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 52, BḌʿ (read from the OCR)",
+          "note": "v. “(2) SLAY (AND STRIP) an enemy in battle [Ar baḍaʿa ‘cut, slash; take away part of s.th.’]”: bḍʿw (85) ʾsdm “they slew eighty-five men” (Ir13/9); bḍʿm “(killed and) stripped on the battlefield” (C407/25); n. bḍʿ “territory, countryside… [cf Ar baḍaʿa ‘cut’]” (J555/3)."
+        }
+      ]
+    },
+    {
+      "id": "arc-bsa",
+      "lang": "arc",
+      "form": "בְּצַע",
+      "translit": "bəṣaʿ",
+      "gloss": "break, break apart",
+      "relation": "possible",
+      "note": "Jewish Aramaic. The pael renders the breaking of the grain offering into pieces (Targum Onqelos Lev 2:6). Its ṣ is irregular beside the ḍ of Arabic and Sabaic, which Aramaic would show as ʿ, so the word may be borrowed from Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. בְּצַע (B01100), citing Targ. O. Lev. II, 6; B. Bath. 91ᵇ",
+          "note": "“to break. B. Bath. 91ᵇ כד הוה ב׳ ינוקא when a child broke apart a piece of St. John’s bread… *2) Pa. to break. Targ. O. Lev. II, 6.”"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The Arabic comparison bears on cutting. The biblical uses establish the gain sense independently. Psalm 10:3 leaves room for disagreement about who blesses or repudiates whom, but the participle identifies the person taking gain."
+  "note": "The Arabic comparison bears on cutting. The biblical uses establish the gain sense independently. Psalm 10:3 leaves room for disagreement about who blesses or repudiates whom, but the participle identifies the person taking gain. Cognates (2026-12-03): Sabaic bḍʿ “slay (and strip)” (Biella p. 52) and Jewish Aramaic בְּצַע “break apart” (Jastrow, Targ. O. Lev 2:6; possible, its ṣ being irregular for Aramaic) added on the piel “cut off”. No cognate found that shares the sense “gain” or “complete”; Biella’s bḍʿ “impose tribute” was left unnamed. No Syriac (SEDRA), Mandaic or Phoenician form was found."
 }
