@@ -3,7 +3,7 @@
   "root": "כמס",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "gloss": "store away",
   "summary": "To put something out of sight for safekeeping. The passive participle stands alongside being sealed up among treasures.",
   "words": [
@@ -28,6 +28,9 @@
                   "ref": "Deu.32.34",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "mand-kms"
               ]
             }
           ]
@@ -35,6 +38,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mand-kms",
+      "lang": "arc",
+      "form": "ࡊࡌࡎ",
+      "translit": "KMS",
+      "gloss": "conceal or store away",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "s.v. KMS"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

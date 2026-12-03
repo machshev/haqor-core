@@ -3,7 +3,7 @@
   "root": "כבל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "shackle, fetter",
   "summary": "A restraint fastened to a prisoner. Joseph's foot is put in a fetter, and captive nobles are bound with iron shackles.",
   "words": [
@@ -29,6 +29,9 @@
               "ref": "Psa.149.8",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "mand-kbl"
           ]
         }
       ]
@@ -48,11 +51,30 @@
               "ref": "Luk.8.29",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mand-kbl"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mand-kbl",
+      "lang": "arc",
+      "form": "ࡊࡁࡋ",
+      "translit": "KBL",
+      "gloss": "fetter or chain",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "s.v. KBL"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

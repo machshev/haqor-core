@@ -3,7 +3,7 @@
   "root": "נכל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "scheme against",
   "summary": "To devise a deceitful plan against another. Joseph’s brothers plot against him as they see him approaching.",
   "words": [
@@ -159,6 +159,9 @@
               "ref": "Rom.3.13",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mand-nkila"
           ]
         }
       ]
@@ -178,6 +181,9 @@
               "ref": "2Co.11.13",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mand-nkila"
           ]
         }
       ]
@@ -198,11 +204,45 @@
               "ref": "2Co.11.3",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mand-nikla"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mand-nikla",
+      "lang": "arc",
+      "form": "ࡍࡉࡊࡋࡀ",
+      "translit": "nikla",
+      "gloss": "guile or deceit",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "s.v. nikla"
+        }
+      ]
+    },
+    {
+      "id": "mand-nkila",
+      "lang": "arc",
+      "form": "ࡍࡊࡉࡋࡀ",
+      "translit": "nkila",
+      "gloss": "deceitful",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "s.v. nkila"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

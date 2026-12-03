@@ -3,7 +3,7 @@
   "root": "פכר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "bind",
   "summary": "To put someone in restraints. The commander fears the consequences of having bound a Roman citizen.",
   "words": [
@@ -26,6 +26,9 @@
                   "ref": "Act.22.29",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "mand-pkr"
               ]
             }
           ]
@@ -33,6 +36,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mand-pkr",
+      "lang": "arc",
+      "form": "ࡐࡊࡓ",
+      "translit": "PKR",
+      "gloss": "bind or tie up",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "s.v. PKR"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

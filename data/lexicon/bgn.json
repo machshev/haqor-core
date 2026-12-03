@@ -3,7 +3,7 @@
   "root": "בגנ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "cry out",
   "summary": "To shout aloud. The crowd calls for help against Paul and later shouts while tossing dust into the air.",
   "words": [
@@ -30,6 +30,9 @@
                   "ref": "Act.22.23",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "mand-bgn"
               ]
             }
           ]
@@ -68,6 +71,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mand-bgn",
+      "lang": "arc",
+      "form": "ࡁࡂࡍ",
+      "translit": "BGN",
+      "gloss": "cry out",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "s.v. BGN"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

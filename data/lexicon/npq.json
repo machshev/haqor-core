@@ -68,7 +68,8 @@
                 }
               ],
               "cognate_ids": [
-                "arc-npaq"
+                "arc-npaq",
+                "mand-npq"
               ]
             }
           ]
@@ -342,7 +343,8 @@
                 }
               ],
               "cognate_ids": [
-                "arc-npaq"
+                "arc-npaq",
+                "mand-npq"
               ]
             }
           ]
@@ -503,6 +505,9 @@
           ],
           "kin": [
             "syriac-go-out"
+          ],
+          "cognate_ids": [
+            "mand-nipqa"
           ]
         }
       ]
@@ -520,6 +525,36 @@
         {
           "source": "ids-aramaic",
           "locator": "215-10-474-1 (go out)"
+        }
+      ]
+    },
+    {
+      "id": "mand-nipqa",
+      "lang": "arc",
+      "form": "ࡍࡉࡐࡒࡀ",
+      "translit": "nipqa",
+      "gloss": "departure",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "s.v. nipqa"
+        }
+      ]
+    },
+    {
+      "id": "mand-npq",
+      "lang": "arc",
+      "form": "ࡍࡐࡒ",
+      "translit": "NPQ",
+      "gloss": "go out or depart",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "s.v. NPQ"
         }
       ]
     }

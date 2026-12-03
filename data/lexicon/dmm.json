@@ -3,7 +3,7 @@
   "root": "דממ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "silence",
     "stillness"
@@ -52,6 +52,9 @@
                 {
                   "ref": "Jos.10.13"
                 }
+              ],
+              "cognate_ids": [
+                "mand-dmm"
               ]
             }
           ]
@@ -167,7 +170,23 @@
       "gender": "f"
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mand-dmm",
+      "lang": "arc",
+      "form": "ࡃࡌࡌ",
+      "translit": "DMM",
+      "gloss": "come to a stop",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "s.v. DMM"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The two verb keys return the same occurrences. Ezekiel 24:17 commands a groan in silence. Akkadian damāmu means wail and does not substantiate the sense of silence in Psalm 4."
 }

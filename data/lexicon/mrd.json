@@ -14,6 +14,36 @@
         }
       ],
       "note": "Maltese."
+    },
+    {
+      "id": "mand-mrd",
+      "lang": "arc",
+      "form": "ࡌࡓࡃ",
+      "translit": "MRD",
+      "gloss": "rebel",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "s.v. MRD"
+        }
+      ]
+    },
+    {
+      "id": "mand-mrida",
+      "lang": "arc",
+      "form": "ࡌࡓࡉࡃࡀ",
+      "translit": "mrida",
+      "gloss": "rebellious",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "s.v. mrida"
+        }
+      ]
     }
   ],
   "created": "2026-11-21",
@@ -50,7 +80,8 @@
               "gloss": "rebel against a ruler",
               "id": "rebel-against-a-ruler",
               "cognate_ids": [
-                "mt-tmarrad"
+                "mt-tmarrad",
+                "mand-mrd"
               ]
             }
           ],
@@ -171,6 +202,9 @@
               "ref": "2Co.10.4",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mand-mrida"
           ]
         }
       ]
@@ -210,6 +244,9 @@
               "ref": "1Ti.1.9",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mand-mrida"
           ]
         }
       ]

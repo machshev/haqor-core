@@ -25,6 +25,9 @@
               "ref": "Ezr.4.20",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mand-taqip"
           ]
         }
       ]
@@ -50,6 +53,9 @@
               "ref": "Est.10.2",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "mand-tuqpa"
           ]
         }
       ],
@@ -173,6 +179,9 @@
                   "ref": "Dan.5.20",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "mand-tqp"
               ]
             }
           ]
@@ -215,6 +224,9 @@
               "ref": "Dan.4.27",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mand-tuqpa"
           ]
         }
       ]
@@ -283,6 +295,9 @@
                   "ref": "Act.19.20",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "mand-tqp"
               ]
             }
           ]
@@ -311,7 +326,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-v00267"
+            "arc-v00267",
+            "mand-tuqpa"
           ]
         }
       ]
@@ -357,6 +373,51 @@
         {
           "source": "jastrow-1903",
           "locator": "תּוּקְפָא (V00267), Targum Jonathan on Haggai 2:22"
+        }
+      ]
+    },
+    {
+      "id": "mand-taqip",
+      "lang": "arc",
+      "form": "ࡕࡀࡒࡉࡐ",
+      "translit": "taqip",
+      "gloss": "strong",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "s.v. taqip"
+        }
+      ]
+    },
+    {
+      "id": "mand-tuqpa",
+      "lang": "arc",
+      "form": "ࡕࡅࡒࡐࡀ",
+      "translit": "tuqpa",
+      "gloss": "might or strength",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "s.v. tuqpa"
+        }
+      ]
+    },
+    {
+      "id": "mand-tqp",
+      "lang": "arc",
+      "form": "ࡕࡒࡐ",
+      "translit": "TQP",
+      "gloss": "be strong or prevail",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "s.v. TQP"
         }
       ]
     }

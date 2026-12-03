@@ -3,7 +3,7 @@
   "root": "אמל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "weakness",
     "plants"
@@ -38,7 +38,10 @@
                   "ref": "Nam.1.4"
                 }
               ],
-              "id": "wither"
+              "id": "wither",
+              "cognate_ids": [
+                "phn-2ml"
+              ]
             },
             {
               "gloss": "languish",
@@ -76,6 +79,9 @@
                   "ref": "Ezk.16.30",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "phn-2ml"
               ]
             }
           ]
@@ -148,7 +154,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "phn-2ml",
+      "lang": "phn",
+      "form": "𐤀𐤌𐤋",
+      "translit": "ʾml",
+      "gloss": "wither or grow weak",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 60, s.v. ʾml, CIS I 5510.2–3"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The corpus calls the reduplicated passive Pulal, represented by polal here. Joel 1:10 and Nahum 1:4 are also indexed under the adjective because their spelling coincides. Lane p. 99 أَمَلَهُ means to hope. Oracc’s ummulu entries describe something stifled or faintly shining. Neither establishes a cognate for the Hebrew sense."
 }

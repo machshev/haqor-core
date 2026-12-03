@@ -3,7 +3,7 @@
   "root": "זינ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "arm, armour",
   "summary": "An armed man guards his property. When a stronger man defeats him, he takes the armour on which the guard relied.",
   "words": [
@@ -27,6 +27,9 @@
                   "ref": "Luk.11.21",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "mand-zyn"
               ]
             }
           ]
@@ -54,6 +57,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mand-zyn",
+      "lang": "arc",
+      "form": "ࡆࡉࡍ",
+      "translit": "ZYN",
+      "gloss": "arm oneself",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "s.v. ZYN"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

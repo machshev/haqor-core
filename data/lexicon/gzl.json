@@ -33,7 +33,8 @@
                 }
               ],
               "cognate_ids": [
-                "arc-c00559"
+                "arc-c00559",
+                "mand-gzl"
               ]
             },
             {
@@ -47,7 +48,9 @@
                 }
               ],
               "cognate_ids": [
-                "arc-c00559"
+                "arc-c00559",
+                "phn-gzl",
+                "mand-gzl"
               ]
             }
           ]
@@ -187,6 +190,35 @@
         {
           "source": "jastrow-1903",
           "locator": "גְּזַל I (C00559), Onkelos Leviticus 5:23"
+        }
+      ]
+    },
+    {
+      "id": "phn-gzl",
+      "lang": "phn",
+      "form": "𐤂𐤆𐤋",
+      "translit": "gzl",
+      "gloss": "snatch someone away",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 138, s.v. gzl, KAI 14.2–3"
+        }
+      ]
+    },
+    {
+      "id": "mand-gzl",
+      "lang": "arc",
+      "form": "ࡂࡆࡋ",
+      "translit": "GZL",
+      "gloss": "rob or tear away",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "s.v. GZL"
         }
       ]
     }

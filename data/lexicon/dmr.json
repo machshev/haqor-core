@@ -3,7 +3,7 @@
   "root": "דמר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "wonder",
   "summary": "A remarkable deed arouses astonishment. The verb describes the response and the noun the thing that evokes it.",
   "words": [
@@ -50,6 +50,9 @@
                   "ref": "Mat.27.14",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "mand-dmr"
               ]
             }
           ]
@@ -99,6 +102,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mand-dmr",
+      "lang": "arc",
+      "form": "ࡃࡌࡓ",
+      "translit": "DMR",
+      "gloss": "marvel",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "s.v. DMR I"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

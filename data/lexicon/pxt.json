@@ -3,7 +3,7 @@
   "root": "פשת",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "gloss": "linen, flax fiber",
   "summary": "Flax used as a textile. The priestly regulations apply to linen cloth and to threads used in weaving it.",
   "words": [
@@ -37,11 +37,29 @@
               "ref": "Lev.13.59",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "phn-pxt"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "phn-pxt",
+      "lang": "phn",
+      "form": "𐤐𐤔𐤕",
+      "translit": "pšt",
+      "gloss": "flax, linen",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 408, s.v. pšt, CIS I 4874"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

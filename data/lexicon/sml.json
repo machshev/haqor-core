@@ -3,7 +3,7 @@
   "root": "סמל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "gloss": "image",
   "summary": "A figure representing a living being. Moses warns against making an idol in the likeness of male or female.",
   "words": [
@@ -25,12 +25,30 @@
               "ref": "Deu.4.16",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "phn-sml"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "phn-sml",
+      "lang": "phn",
+      "form": "𐤎𐤌𐤋",
+      "translit": "sml",
+      "gloss": "image or statue of a person",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 345, s.v. sml, KAI 43.1–2"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The consonants serve as a filing key. The derivation is uncertain."
 }
