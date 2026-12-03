@@ -3,7 +3,7 @@
   "root": "בער",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "tags": [
     "fire",
     "livestock",
@@ -38,7 +38,9 @@
                 }
               ],
               "cognate_ids": [
-                "arc-bear"
+                "arc-bear",
+                "uga-bar",
+                "pun-bar"
               ]
             },
             {
@@ -81,7 +83,9 @@
                 }
               ],
               "cognate_ids": [
-                "arc-bear"
+                "arc-bear",
+                "uga-bar",
+                "pun-bar"
               ]
             },
             {
@@ -129,7 +133,9 @@
                 }
               ],
               "cognate_ids": [
-                "arc-bear"
+                "arc-bear",
+                "uga-bar",
+                "pun-bar"
               ]
             },
             {
@@ -160,7 +166,8 @@
                 }
               ],
               "cognate_ids": [
-                "arc-bear"
+                "arc-bear",
+                "uga-bar"
               ]
             }
           ]
@@ -244,6 +251,9 @@
             {
               "ref": "Num.20.11"
             }
+          ],
+          "cognate_ids": [
+            "ar-bair"
           ]
         }
       ],
@@ -297,6 +307,9 @@
               "ref": "Exo.22.5",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "uga-bar"
           ]
         }
       ],
@@ -320,6 +333,9 @@
               "ref": "Act.23.24",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-bair"
           ]
         }
       ]
@@ -378,8 +394,73 @@
       "sounds": {
         "ע": "ʿ"
       }
+    },
+    {
+      "id": "uga-bar",
+      "lang": "uga",
+      "form": "𐎁𐎓𐎗",
+      "translit": "bʿr",
+      "gloss": "ignite, burn",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000000180, bʿr [ignite] V, forms bʿr, ybʿr"
+        },
+        {
+          "source": "segert-1984",
+          "locator": "p. 181, §93 Glossary, b-ʿ-r",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984",
+          "note": "“bʿr D? 2.61:9 inf? ‘to burn’(?), ‘to plunder(?)’ (cf. H. b-ʿ-r I …)”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000037 bʿr [burn] V, UGC001139 bʿr [D] V"
+        }
+      ]
+    },
+    {
+      "id": "pun-bar",
+      "lang": "phn",
+      "form": "𐤁𐤏𐤓",
+      "translit": "bʿr",
+      "gloss": "(piel?) set on fire, burn down",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 120, B-ʿ-R (reading problematic)",
+          "note": "“[Heb. b-ʿ-r] v. piʿʿel? SET ON FIRE, BURN DOWN”, IFPCO pp. 133–134 no. 8.5 (NPu), “the sanctuary of the holy place [= temple] was set on fire (or burnt down)” (context unclear; translation problematic, per Krahmalkov)."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000037 bʿr [burn] V, PUN000417 bʿr [burn] V"
+        }
+      ],
+      "note": "Possible only because Krahmalkov marks the reading and translation problematic."
+    },
+    {
+      "id": "ar-bair",
+      "lang": "ar",
+      "form": "بَعِيرٌ",
+      "translit": "baʿīr",
+      "gloss": "camel (male or female), the beast as such",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 226, root بعر, بَعِيرٌ (n2885)",
+          "note": "“A camel, male or female; … as applied to a camel, like إِنْسَانٌ applied to a human being”; the root’s verb بَعَرَ is said of a camel, sheep or goat dropping its dung (n2879)."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The shared spelling leaves the historical relationship between fire, grazing and ignorance open. Psalm 73:22 explicitly compares a senseless person to a beast. The names Beor and Baara have uncertain meanings. Baasha and Baaseiah contain another consonant."
+  "note": "The shared spelling leaves the historical relationship between fire, grazing and ignorance open. Psalm 73:22 explicitly compares a senseless person to a beast. The names Beor and Baara have uncertain meanings. Baasha and Baaseiah contain another consonant.\n\nCognates (2026-12-03): burning is shared by Ugaritic bʿr “ignite” and, possibly, Punic bʿr “set on fire” (a problematic reading); Arabic بَعِيرٌ “camel” goes with בְּעִיר and the Peshitta’s beast of burden. All show ʿ. Open: “be senseless” (בַּעַר, niphal) and “consume by grazing / clear away” have no cognate outside Aramaic. Anderson–Moser (SEM000666) sets a separate root bʿr “stupid” with Aramaic and Ge'ez baʿara; the Ge'ez is not yet checked in Dillmann. Segert p. 181–182 also lists a doubtful Ugaritic bʿrm “to remove(?)” compared with Hebrew “clear away”, left out as too uncertain."
 }

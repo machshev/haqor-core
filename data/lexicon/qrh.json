@@ -3,7 +3,7 @@
   "created": "2026-11-19",
   "root": "קרה",
   "status": "draft",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "city, happen, roof beam, opposition",
   "summary": "קִרְיָה names a settled city. The verb קָרָה describes what happens to someone, while קוֹרָה names a roof timber. Their relationship is uncertain. קְרִי names the hostility expressed in refusing to heed Yahweh. The noun מִקְרֶה names what happens to someone, including a chance encounter or a fate shared by all.",
   "words": [
@@ -25,6 +25,12 @@
               "ref": "Psa.48.3",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "uga-qrt",
+            "phn-qrt",
+            "ar-qarya",
+            "arc-qarya"
           ]
         }
       ]
@@ -51,6 +57,9 @@
                   "ref": "Gen.27.20",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "uga-qry"
               ]
             }
           ]
@@ -72,6 +81,9 @@
                   "ref": "Gen.44.29",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "uga-qry"
               ]
             }
           ]
@@ -96,6 +108,9 @@
               "ref": "Gen.19.8",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-qora"
           ]
         }
       ],
@@ -193,6 +208,9 @@
               "ref": "1Sa.6.9",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "uga-qry"
           ]
         },
         {
@@ -247,6 +265,12 @@
               "ref": "Ezr.4.15",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "uga-qrt",
+            "phn-qrt",
+            "ar-qarya",
+            "arc-qarya"
           ]
         }
       ]
@@ -288,6 +312,9 @@
                   "ref": "Psa.104.3",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-qora"
               ]
             }
           ]
@@ -312,6 +339,12 @@
               "ref": "Job.29.7",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "uga-qrt",
+            "phn-qrt",
+            "ar-qarya",
+            "arc-qarya"
           ]
         }
       ]
@@ -337,6 +370,9 @@
           ],
           "kin": [
             "roof-beam"
+          ],
+          "cognate_ids": [
+            "arc-qora"
           ]
         }
       ]
@@ -378,6 +414,12 @@
               "ref": "Mat.21.2",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "uga-qrt",
+            "phn-qrt",
+            "ar-qarya",
+            "arc-qarya"
           ]
         },
         {
@@ -444,7 +486,104 @@
           "locator": "ܩܪܝܐ, city"
         }
       ]
+    },
+    {
+      "id": "uga-qrt",
+      "lang": "uga",
+      "form": "𐎖𐎗𐎚",
+      "translit": "qrt, qryt",
+      "gloss": "city",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 200, §93 Glossary, qrt; qryt",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984",
+          "note": "“qrt 2.61:7 … with suff. qrth, qrtn ‘city’; ynt.qr[t] 1.109:6 ‘a city pigeon’; cf. also qryt 1.14:I:28 (cf. Phoen. qrt …, H. qæræt, qiryā, Aram. qiryā, Syr. qrita; Arab. qaryat)”."
+        },
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000002360, qrt [city] N, forms qrht, qrt, qrtln"
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000332 qryt [city] N, UGC003535 qryt [city] N"
+        }
+      ]
+    },
+    {
+      "id": "phn-qrt",
+      "lang": "phn",
+      "form": "𐤒𐤓𐤕",
+      "translit": "qrt, pl. qrht",
+      "gloss": "city",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 432, QRT I, pl. QRHT",
+          "note": "“[Heb. qeret, qirya] n.f. CITY”, KAI 26 A II 9/10 (Ph) wbn ʾnk hqrt z wšt ʾnk šm ʾztwdy, “And I built this city, and I named it Aztwaddiya”; KAI 26 A III 5 kl ʾln qrt, “all the gods of the city”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000332 qryt [city] N, PUN001825 qrt [city] N"
+        }
+      ]
+    },
+    {
+      "id": "ar-qarya",
+      "lang": "ar",
+      "form": "قَرْيَةٌ",
+      "translit": "qaryah",
+      "gloss": "town, village",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2988, root قرى, قَرْيَةٌ (n42653)",
+          "note": "“A town, or village; a small بَلَد, smaller than a مَدِينَة”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000332 qryt [city] N, ARB028993 qaroyap"
+        }
+      ]
+    },
+    {
+      "id": "uga-qry",
+      "lang": "uga",
+      "form": "𐎖𐎗𐎊",
+      "translit": "qry",
+      "gloss": "meet",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 200, §93 Glossary, q-r-y",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984",
+          "note": "“/q-r-y/: tqryk 1.17:VI:43 = 88.63 ‘to meet’; qryy imper. sing. fem. 1.3:III:14 = 87.8 ‘to offer’” (headword forms rebuilt from garbled OCR)."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000333 qry [happen] V, UGC003533 qry [meet] V"
+        }
+      ]
+    },
+    {
+      "id": "arc-qora",
+      "lang": "arc",
+      "form": "קוֹרָא",
+      "translit": "qôrā",
+      "gloss": "beam",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. קוֹרָא IV, S00564",
+          "note": "“= h. קוֹרָה, beam. Tam. 30ᵃ ק׳ עבדא וכ׳ it will produce a (trunk fit for a) beam, but no fruits” (Babylonian Talmud, Aramaic)."
+        }
+      ]
     }
   ],
-  "note": "The noun קריה is kept separate from the unrelated verb קרה. Syriac ܩܪܝܐ supplies the city cognate.\n\nRoot (2026-11-21): Filed under the third-weak root קרה: קִרְיָה is qiry- with the feminine ־ָה, the same as Arabic قَرْيَةٌ 'town, village' under q-r-y (Lane p. 2988), and קֶרֶת (Pro 8:3, 9:3) is a shorter form. One spelling, one entry: the verbs קָרָה 'meet, befall' and 'lay beams' (Neh 2:8) share the key, though they mean something unrelated."
+  "note": "The noun קריה is kept separate from the unrelated verb קרה. Syriac ܩܪܝܐ supplies the city cognate.\n\nRoot (2026-11-21): Filed under the third-weak root קרה: קִרְיָה is qiry- with the feminine ־ָה, the same as Arabic قَرْيَةٌ 'town, village' under q-r-y (Lane p. 2988), and קֶרֶת (Pro 8:3, 9:3) is a shorter form. One spelling, one entry: the verbs קָרָה 'meet, befall' and 'lay beams' (Neh 2:8) share the key, though they mean something unrelated.\n\nCognates (2026-12-03): the city words share Ugaritic qrt / qryt, Phoenician qrt and Arabic قَرْيَةٌ (and the Syriac already listed, now named on them); “happen, meet” shares Ugaritic qry “meet”; the beam words share Jewish Babylonian Aramaic קוֹרָא “beam”. No cognate ties city, meeting and beam together. Open: קְרִי “hostility”, קָרֶה “nocturnal emission”, “common fate” and the Peshitta’s “field” have none. The existing arc-qarya is written in Syriac script under lang arc; its language may want correcting to syc."
 }

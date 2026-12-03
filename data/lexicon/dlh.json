@@ -3,7 +3,7 @@
   "root": "דלה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "tags": [
     "psalms"
   ],
@@ -37,6 +37,10 @@
                 {
                   "ref": "Pro.20.5"
                 }
+              ],
+              "cognate_ids": [
+                "ar-dala",
+                "arc-dela"
               ]
             }
           ]
@@ -57,6 +61,10 @@
                 {
                   "ref": "Psa.30.4"
                 }
+              ],
+              "cognate_ids": [
+                "ar-dala",
+                "arc-dela"
               ]
             }
           ]
@@ -80,6 +88,11 @@
               "ref": "Gen.19.6",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-daltu",
+            "uga-dlt",
+            "phn-dlt"
           ]
         }
       ]
@@ -101,6 +114,11 @@
               "ref": "Jdg.19.27",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-daltu",
+            "uga-dlt",
+            "phn-dlt"
           ]
         }
       ]
@@ -122,6 +140,11 @@
               "ref": "Gen.19.6",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-daltu",
+            "uga-dlt",
+            "phn-dlt"
           ]
         }
       ]
@@ -164,6 +187,10 @@
               "ref": "Isa.40.15",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-dalw",
+            "akk-dalu"
           ]
         }
       ]
@@ -188,6 +215,10 @@
                   "ref": "Luk.14.5",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-dala",
+                "arc-dela"
               ]
             }
           ]
@@ -210,12 +241,139 @@
               "ref": "Jhn.4.11",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-dalw",
+            "akk-dalu"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-dala",
+      "lang": "ar",
+      "form": "دَلَا",
+      "translit": "dalā (dalawtu)",
+      "gloss": "let down and draw up the bucket; draw water",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 908, root دلو, دَلَا الدَّلْوَ (n13009)",
+          "note": "Lane: he drew out the bucket from the well; with أَدْلَى (form IV, n13012) he let down the bucket into the well."
+        },
+        {
+          "source": "lane",
+          "locator": "p. 909, root دلو, دَالٍ (n13020)",
+          "note": "“Pulling up, or out, a دَلْو [or bucket] from a well”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000693 dlw [weigh] V, ARB009146 dalaA [Pulled]"
+        }
+      ]
+    },
+    {
+      "id": "ar-dalw",
+      "lang": "ar",
+      "form": "دَلْوٌ",
+      "translit": "dalw",
+      "gloss": "bucket for drawing water",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 909, root دلو, دَلْوٌ (n13016)",
+          "note": "“[A bucket, generally of leather;] a certain thing with which one draws water; … a vessel with which one draws water from a well”."
+        }
+      ]
+    },
+    {
+      "id": "akk-dalu",
+      "lang": "akk",
+      "form": "dalû",
+      "translit": "dalû",
+      "gloss": "bucket; land irrigated by bucket",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "tsae x000013940, dalû [bucket] N",
+          "url": "https://oracc.museum.upenn.edu/tsae/cbd/akk/x000013940.html"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000004210, dalû [(land irrigated by bucket)] N, senses “(land irrigated by bucket); bucket”"
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000693 dlw [weigh] V, AKK001797 dalû [draw] V"
+        }
+      ]
+    },
+    {
+      "id": "arc-dela",
+      "lang": "arc",
+      "form": "דְּלֵי",
+      "translit": "dəlē",
+      "gloss": "draw (water), raise; be suspended",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. דְּלֵי, D00828",
+          "note": "“to be suspended … | to draw, raise. Targ. Ex. II, 19”, the Targum of the verse where Moses drew water for Jethro’s daughters (Hebrew דָּלָה דָלָה); “Targ. II Esth. I, 2 buckets דדלו אבנא which draw stone”."
+        }
+      ]
+    },
+    {
+      "id": "akk-daltu",
+      "lang": "akk",
+      "form": "daltu",
+      "translit": "daltu",
+      "gloss": "door; leaf of a writing board",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000005280, daltu [door] N",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000005280.html",
+          "note": "Senses “door”, “leaf (of a writing board)”, “writing board”; 1,543 instances."
+        }
+      ]
+    },
+    {
+      "id": "uga-dlt",
+      "lang": "uga",
+      "form": "𐎄𐎍𐎚",
+      "translit": "dlt",
+      "gloss": "door",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000000220, dlt [door] N, form dlt (3 instances)"
+        }
+      ]
+    },
+    {
+      "id": "phn-dlt",
+      "lang": "phn",
+      "form": "𐤃𐤋𐤕",
+      "translit": "dlt, pl. dlht",
+      "gloss": "door, panel of a gate; plaque",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 148, DLT, pl. DLHT",
+          "note": "“[Heb. delet] n.f. 1. DOOR, PANEL of a gate”, KAI 18.3/4 (Ph) ʾyt hšʿr z whdlht, “this gate and its panels”; KAI 122.2 (NPu) hdlht nḥšt, “the door panels of bronze”; “2. PLAQUE”, KAI 43.12."
+        }
+      ]
+    }
+  ],
   "doctrine": [],
-  "note": "Proper name Delaiah is included as a name-form. The door and draw-up senses are homographic in the word sheet."
+  "note": "Proper name Delaiah is included as a name-form. The door and draw-up senses are homographic in the word sheet.\n\nCognates (2026-12-03): drawing water is shared by Arabic دَلَا / دَلْو, Akkadian dalû “bucket” and Jewish Aramaic דְּלֵי (Targum of Exod 2:19); the door words by Akkadian daltu, Ugaritic dlt and Phoenician dlt. No cognate yet ties the door to drawing or hanging, so the two groups are tagged apart. Open: דָּלִיּוֹת “branches” has no cognate (Jastrow’s דָּלִית “trained vine branches” is Mishnaic Hebrew, not a cognate); Ge'ez dalawa “weigh” (Anderson–Moser GEZ001420) is not yet checked in Dillmann. The Akkadian verb dalû that Anderson–Moser glosses “draw” is listed by Oracc only as “(meaning unknown)”, so it is not cited."
 }

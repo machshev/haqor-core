@@ -3,7 +3,7 @@
   "root": "לונ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "shelter",
     "travel",
@@ -36,6 +36,9 @@
                 {
                   "ref": "Rut.1.16"
                 }
+              ],
+              "cognate_ids": [
+                "pun-lyn"
               ]
             },
             {
@@ -73,6 +76,9 @@
                 {
                   "ref": "Psa.91.1"
                 }
+              ],
+              "cognate_ids": [
+                "pun-lyn"
               ]
             }
           ]
@@ -149,6 +155,9 @@
             {
               "ref": "Exo.4.24"
             }
+          ],
+          "cognate_ids": [
+            "pun-lyn"
           ]
         }
       ],
@@ -174,6 +183,9 @@
             {
               "ref": "Isa.24.20"
             }
+          ],
+          "cognate_ids": [
+            "pun-lyn"
           ]
         }
       ],
@@ -206,7 +218,27 @@
       "gender": "f"
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "pun-lyn",
+      "lang": "phn",
+      "form": "𐤋𐤉𐤍",
+      "translit": "lyn",
+      "gloss": "innkeeper, one who provides lodging for the night",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 254, LYN",
+          "note": "“[cf. Heb. l-n, ‘spend the night;’ malon, ‘lodging’] n.m. ?INNKEEPER, lit., one who provides lodging for the night”, CIS i 5090.3 (Pu) bdʿštrt hlyn, “Bostar the innkeeper”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000214 lwn [lodge] V, PUN000995 lyn [innkeeper] N"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
-  "note": "The two verbs share consonants. Lodging and complaining are distinguished by syntax and subject. No secure common development is apparent."
+  "note": "The two verbs share consonants. Lodging and complaining are distinguished by syntax and subject. No secure common development is apparent.\n\nCognates (2026-12-03): Punic lyn “innkeeper” (Krahmalkov, marked with a query) is the one cognate found for lodging. Open: Anderson–Moser lists Ugaritic ln “sleep” (UGC002503), not found in Segert or the Oracc Ugarit glossary, so not cited; remain/abide has none of its own; the “complain” verb (niphal, hiphil) and תְּלֻנָּה have no cognate (Jastrow’s לוּן II “murmur, rebel” is Mishnaic Hebrew), so whether they belong to this root is still open."
 }

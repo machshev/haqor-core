@@ -3,7 +3,7 @@
   "root": "רוצ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "movement",
     "messages"
@@ -38,6 +38,11 @@
                 {
                   "ref": "Psa.19.6"
                 }
+              ],
+              "cognate_ids": [
+                "gez-rawasa",
+                "akk-rasu",
+                "uga-rz"
               ]
             },
             {
@@ -52,6 +57,9 @@
                 {
                   "ref": "Est.3.13"
                 }
+              ],
+              "cognate_ids": [
+                "gez-rawasa"
               ]
             }
           ]
@@ -72,6 +80,9 @@
                 {
                   "ref": "1Sa.17.17"
                 }
+              ],
+              "cognate_ids": [
+                "gez-rawasa"
               ]
             }
           ]
@@ -89,6 +100,9 @@
                   "ref": "Nam.2.5",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "gez-rawasa"
               ]
             }
           ]
@@ -112,6 +126,9 @@
               "ref": "Ecc.9.11",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "gez-rawasa"
           ]
         }
       ],
@@ -137,13 +154,86 @@
             {
               "ref": "Jer.23.10"
             }
+          ],
+          "cognate_ids": [
+            "gez-rawasa"
           ]
         }
       ],
       "gender": "f"
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "gez-rawasa",
+      "lang": "gez",
+      "form": "ረውጸ",
+      "translit": "rawaṣa",
+      "gloss": "run, hasten",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "col. 308, ረውጸ (read from the OCR; column marks uncertain)",
+          "url": "https://archive.org/details/lexiconlinguaeae00dilluoft",
+          "note": "“currere (viam celerare, volare): Prov. 4, 12; 2 Reg. 18, 19–25; Num. 11, 27 …; ረዊጽ Koh. 9, 11; Job 9, 25”, of men, horses, birds, wind, fire and the sun; “a) currendo discedere … b) praetercurrere … c) circumcurrere, discurrere”."
+        },
+        {
+          "source": "fisher-1969",
+          "locator": "p. 186 (read from the OCR)",
+          "note": "Ge'ez roṣa “run, run before, proceed”, Tigre “walk, travel (on foot)”, Amharic “run”, set against a Ugaritic word for “run”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000374 rwḍ [run] V, GEZ004761 rwṣ [run] V"
+        }
+      ]
+    },
+    {
+      "id": "akk-rasu",
+      "lang": "akk",
+      "form": "râṣu",
+      "translit": "râṣu; rēṣu, rēṣūtu",
+      "gloss": "rush (to help); helper, help",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro x000016040, râṣu [rush (to help)] V",
+          "url": "https://oracc.museum.upenn.edu/cmawro/cbd/akk/x000016040.html"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000015610, rēṣu [helper] N; armep x000072400, rēṣūtu [help] N"
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000374 rwḍ [run] V, AKK009882 râṣu [rush (to help)] V"
+        }
+      ],
+      "note": "Shares the rushing, but Akkadian uses it of running to someone’s aid."
+    },
+    {
+      "id": "uga-rz",
+      "lang": "uga",
+      "form": "𐎗𐎑",
+      "translit": "rẓ (?)",
+      "gloss": "run, vie",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "fisher-1969",
+          "locator": "p. 186 (read from the OCR)",
+          "note": "Ugaritic “run, vie with”, marked (?) by Fisher; the OCR garbles the headword."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000374 rwḍ [run] V, UGC003700 rẓ [run] V"
+        }
+      ],
+      "note": "Not in Segert’s glossary or the Oracc Ugarit glossary; not yet checked in DULAT."
+    }
+  ],
   "doctrine": [],
-  "note": "The Hebrew race noun and the narrative accounts already give direct evidence for the senses. The ordinary Akkadian verb lasāmu belongs to a different root."
+  "note": "The Hebrew race noun and the narrative accounts already give direct evidence for the senses. The ordinary Akkadian verb lasāmu belongs to a different root.\n\nCognates (2026-12-03): Ge'ez ረውጸ “run” is the firm cognate (Dillmann, Fisher); Akkadian râṣu “rush (to help)” and a Ugaritic word for “run” (Fisher, Anderson–Moser) are possible. No sound is recorded for צ: Ge'ez ṣ and Akkadian ṣ do not separate the older sounds, and the Ugaritic form is uncertain. Open: no Arabic cognate found (Lane has nothing under رضّ, روض or رصّ meaning “run”); check the Ugaritic in DULAT."
 }
