@@ -66,7 +66,10 @@
       "gender": "m",
       "cognate_ids": [
         "ar-aqib",
-        "syc-eqba"
+        "syc-eqba",
+        "arc-iqba",
+        "akk-eqbu",
+        "uga-aqb"
       ]
     },
     {
@@ -148,7 +151,8 @@
       "pos": "noun",
       "gloss": "consequence, reward, because of",
       "cognate_ids": [
-        "ar-uqba"
+        "ar-uqba",
+        "arc-iqba"
       ],
       "senses": [
         {
@@ -308,6 +312,7 @@
       "pos": "verb",
       "gloss": "investigate or inquire",
       "cognate_ids": [
+        "arc-aqqeb",
         "ar-taaqqaba",
         "ar-aqaba"
       ],
@@ -360,6 +365,7 @@
       "pos": "noun",
       "gloss": "inquiry",
       "cognate_ids": [
+        "arc-aqqeb",
         "ar-taaqqaba"
       ],
       "senses": [
@@ -522,6 +528,94 @@
           "source": "lane",
           "locator": "p. 2102, عَقَبَةٌ",
           "note": "“A road in a mountain … a difficult place of ascent of the mountains … a long mountain that lies across the way, and over which the way therefore leads”."
+        }
+      ],
+      "sounds": {
+        "ע": "ʿ"
+      }
+    },
+    {
+      "id": "akk-eqbu",
+      "lang": "akk",
+      "form": "eqbu",
+      "translit": "eqbu",
+      "gloss": "heel",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000067010, eqbu [heel] N",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000067010.html",
+          "note": "Forms eqbu, eqbum, eqbi, eqbīšu."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000611 ʿqb [heel], AKK002431 eqbu [heel]"
+        }
+      ],
+      "sounds": {
+        "ע": "ʿ"
+      }
+    },
+    {
+      "id": "uga-aqb",
+      "lang": "uga",
+      "form": "𐎓𐎖𐎁",
+      "translit": "ʿqb",
+      "gloss": "hock, heel",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000611 ʿqb [heel], Ugaritic UGC000995 ʿqb [hock]"
+        }
+      ],
+      "sounds": {
+        "ע": "ʿ"
+      }
+    },
+    {
+      "id": "arc-iqba",
+      "lang": "arc",
+      "form": "עִקְבָא",
+      "translit": "ʿiqbāʾ",
+      "gloss": "heel; curve; end",
+      "relation": "cognate",
+      "note": "The Targums use it for the heel of Gen 3:15 and Gen 49:17, and also for “the end”, the days to come, at Gen 3:15: what comes last, as the heel does.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. עִקְבָא (ch.), P01148, Targum Jonathan on Genesis 49:17",
+          "note": "“= h. עָקֵב, heel; curve … end, future. Targ. Y. I Gen. [III, 15]”."
+        },
+        {
+          "source": "ids-aramaic",
+          "locator": "215-4-372-1, heel",
+          "note": "Neo-Aramaic ʁeḳbā “heel”."
+        }
+      ],
+      "sounds": {
+        "ע": "ʿ"
+      }
+    },
+    {
+      "id": "arc-aqqeb",
+      "lang": "arc",
+      "form": "עַקֵּב",
+      "translit": "ʿaqqēb",
+      "gloss": "trace, espy",
+      "relation": "cognate",
+      "note": "The same pael as the Syriac. Mishnaic Hebrew עָקַב likewise means “trace, follow”, and the Talmud reads Hos 6:8 with it: “they followed up (their victims) to commit murder” (Mak. 10a, Jastrow P01143).",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. עֲקַב (ch.), P01144, Targum to Proverbs 23:30",
+          "note": "“Pa. עַקֵּב to trace, espy”."
+        },
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. עָקַב, P01143, Makkot 10a",
+          "note": "“to trace, follow … they followed up (their victims) to commit murder”, on עקבה in Hos 6:8."
         }
       ],
       "sounds": {
