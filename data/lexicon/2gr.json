@@ -81,7 +81,8 @@
                 }
               ],
               "cognate_ids": [
-                "arc-aegar"
+                "arc-aegar",
+                "akk-x000023330"
               ]
             }
           ]
@@ -144,7 +145,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-aagra"
+            "arc-aagra",
+            "ar-n273"
           ]
         }
       ]
@@ -197,6 +199,36 @@
           "locator": "215-11-780-1 (wages)"
         }
       ]
+    },
+    {
+      "id": "ar-n273",
+      "lang": "ar",
+      "form": "أَجْرٌ",
+      "translit": "ʾajr",
+      "gloss": "pay or wages",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 24, أَجْرٌ under اجر (n273)"
+        }
+      ]
+    },
+    {
+      "id": "akk-x000023330",
+      "lang": "akk",
+      "form": "agāru",
+      "translit": "agāru",
+      "gloss": "hire",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, agāru [hire], x000023330",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000023330.html"
+        }
+      ],
+      "note": "Akkadian may have supplied the Aramaic verb for hiring."
     }
   ],
   "doctrine": []

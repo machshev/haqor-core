@@ -1,5 +1,22 @@
 {
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-x000039200",
+      "lang": "akk",
+      "form": "budulhu",
+      "translit": "budulhu",
+      "gloss": "(resin from) bdellium tree",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "asbp, budulhu [(resin from) bdellium tree], x000039200",
+          "url": "https://oracc.museum.upenn.edu/asbp/cbd/akk/x000039200.html"
+        }
+      ],
+      "note": "Both forms name the aromatic resin. The route by which its name spread is uncertain."
+    }
+  ],
   "created": "2026-11-20",
   "doctrine": [],
   "gloss": "bdellium",
@@ -11,7 +28,7 @@
   "tags": [
     "materials"
   ],
-  "updated": "2026-11-21",
+  "updated": "2026-12-03",
   "words": [
     {
       "gender": "m",
@@ -35,7 +52,10 @@
               "role": "example"
             }
           ],
-          "gloss": "bdellium"
+          "gloss": "bdellium",
+          "cognate_ids": [
+            "akk-x000039200"
+          ]
         }
       ],
       "usage": {

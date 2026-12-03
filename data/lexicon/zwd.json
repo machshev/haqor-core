@@ -3,7 +3,7 @@
   "root": "זוד",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "supply provisions",
   "summary": "To furnish what travelers need. The islanders supply Paul and his companions when they depart.",
   "words": [
@@ -26,6 +26,10 @@
                   "ref": "Act.28.10",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-n18369",
+                "ar-n18372"
               ]
             }
           ]
@@ -33,6 +37,41 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-n18369",
+      "lang": "ar",
+      "form": "زَادَ",
+      "translit": "zāda",
+      "gloss": "lay in provisions",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 1267, زَادَ under زود (n18369)"
+        }
+      ],
+      "sounds": {
+        "ז": "z"
+      }
+    },
+    {
+      "id": "ar-n18372",
+      "lang": "ar",
+      "form": "زَادٌ",
+      "translit": "zād",
+      "gloss": "provisions for a journey",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 1267, زَادٌ under زود (n18372)"
+        }
+      ],
+      "sounds": {
+        "ז": "z"
+      }
+    }
+  ],
   "doctrine": []
 }

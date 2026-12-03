@@ -3,7 +3,7 @@
   "root": "חפה",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-03",
   "gloss": "cover",
   "summary": "חפה means to be covered or overlaid.",
   "words": [
@@ -65,6 +65,9 @@
                   "ref": "Psa.68.14",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-n11144"
               ]
             }
           ]
@@ -72,5 +75,24 @@
       ]
     }
   ],
-  "note": "Drafted for Psalm 68 coverage."
+  "note": "Drafted for Psalm 68 coverage.",
+  "cognates": [
+    {
+      "id": "ar-n11144",
+      "lang": "ar",
+      "form": "خَفِىَ",
+      "translit": "ḫafiya",
+      "gloss": "be hidden",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 776, خَفِىَ under خفى (n11144)"
+        }
+      ],
+      "sounds": {
+        "ח": "ḫ"
+      }
+    }
+  ]
 }

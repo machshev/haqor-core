@@ -3,7 +3,7 @@
   "root": "קרש",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "frame",
   "summary": "An upright structural board of acacia wood fitted into bases to form the dwelling.",
   "words": [
@@ -60,6 +60,9 @@
                   "ref": "Jhn.18.18",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-n35483"
               ]
             }
           ]
@@ -81,11 +84,29 @@
               "ref": "Act.28.2",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-n35483"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-n35483",
+      "lang": "ar",
+      "form": "قَرْسٌ",
+      "translit": "qars",
+      "gloss": "intense cold",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 2513, قَرْسٌ under قرس (n35483)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

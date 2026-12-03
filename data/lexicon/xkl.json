@@ -3,7 +3,7 @@
   "root": "שכל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "tags": [
     "psalm-35"
   ],
@@ -35,6 +35,9 @@
                   "ref": "1Sa.15.33",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-n4583"
               ]
             }
           ]
@@ -106,6 +109,9 @@
               "role": "defining",
               "note": "They repay David evil for good, to the bereaving of his soul."
             }
+          ],
+          "cognate_ids": [
+            "ar-n4583"
           ]
         }
       ]
@@ -153,6 +159,9 @@
               "ref": "2Ki.2.21",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-n4583"
           ]
         }
       ]
@@ -178,6 +187,9 @@
               "ref": "Hos.13.8",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-n4583"
           ]
         }
       ]
@@ -200,12 +212,33 @@
               "ref": "Isa.49.20",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-n4583"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-n4583",
+      "lang": "ar",
+      "form": "ثُكْلٌ",
+      "translit": "ṯukl",
+      "gloss": "bereavement by loss of a child",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 345, ثُكْلٌ under ثكل (n4583)"
+        }
+      ],
+      "sounds": {
+        "ש": "ṯ"
+      }
+    }
+  ],
   "doctrine": [],
   "note": "Drafted for Psalm 35 coverage."
 }

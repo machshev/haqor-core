@@ -3,7 +3,7 @@
   "root": "נאד",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-21",
+  "updated": "2026-12-03",
   "gloss": "skin bottle",
   "summary": "נֹאד is a skin vessel. David asks Yahweh to keep his tears in the divine skin bottle.",
   "words": [
@@ -28,10 +28,30 @@
             {
               "ref": "Jdg.4.19"
             }
+          ],
+          "cognate_ids": [
+            "akk-x000013490"
           ]
         }
       ]
     }
   ],
-  "note": "Drafted for Psalm 56 coverage.\n\nRoot (2026-11-21): Filed under its own consonants נאד, a root unused as a verb in scripture; the word has no prefix or ending to strip, and no other Hebrew word of these letters is attested."
+  "note": "Drafted for Psalm 56 coverage.\n\nRoot (2026-11-21): Filed under its own consonants נאד, a root unused as a verb in scripture; the word has no prefix or ending to strip, and no other Hebrew word of these letters is attested.",
+  "cognates": [
+    {
+      "id": "akk-x000013490",
+      "lang": "akk",
+      "form": "nādu",
+      "translit": "nādu",
+      "gloss": "(water-)skin",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, nādu [(water-)skin], x000013490",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000013490.html"
+        }
+      ]
+    }
+  ]
 }

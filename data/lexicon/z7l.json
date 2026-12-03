@@ -3,7 +3,7 @@
   "root": "זחל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "crawl",
   "summary": "To move along the ground. The song speaks of venom from creatures that crawl in the dust.",
   "words": [
@@ -55,6 +55,9 @@
                   "ref": "Job.32.6",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-n17543"
               ]
             }
           ]
@@ -62,6 +65,25 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-n17543",
+      "lang": "ar",
+      "form": "زَحَلَ",
+      "translit": "zaḥala",
+      "gloss": "draw back or retreat",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 1220, زَحَلَ under زحل (n17543)"
+        }
+      ],
+      "sounds": {
+        "ח": "ḥ",
+        "ז": "z"
+      }
+    }
+  ],
   "doctrine": []
 }

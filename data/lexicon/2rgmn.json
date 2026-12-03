@@ -3,7 +3,7 @@
   "root": "ארגמנ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "purple yarn",
   "summary": "Purple material offered with blue and scarlet for weaving the curtains and garments.",
   "words": [
@@ -37,6 +37,9 @@
               "ref": "Exo.39.29",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "akk-x000009180"
           ]
         }
       ]
@@ -63,6 +66,9 @@
               "ref": "2Ch.2.13",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "akk-x000009180"
           ]
         }
       ]
@@ -94,6 +100,9 @@
               "ref": "Dan.5.29",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "akk-x000009180"
           ]
         }
       ]
@@ -118,11 +127,31 @@
               "ref": "Mrk.15.20",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "akk-x000009180"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-x000009180",
+      "lang": "akk",
+      "form": "argamannu",
+      "translit": "argamannu",
+      "gloss": "purple wool",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "atae, argamannu [purple wool], x000009180",
+          "url": "https://oracc.museum.upenn.edu/atae/cbd/akk/x000009180.html"
+        }
+      ],
+      "note": "The Akkadian term for dyed wool may be the source of the Hebrew word."
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "בוצ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "egg, fine linen",
   "summary": "An egg in a bird’s nest, distinguished from a hatched nestling. The law describes the mother brooding over either. The same spelling also covers fine linen. Its relationship to the word for an egg is uncertain.",
   "words": [
@@ -51,6 +51,9 @@
               "ref": "1Ch.15.27",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "akk-x000023000"
           ]
         }
       ]
@@ -71,11 +74,31 @@
               "ref": "Luk.16.19",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-x000023000"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-x000023000",
+      "lang": "akk",
+      "form": "būṣu",
+      "translit": "būṣu",
+      "gloss": "fine linen",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, būṣu [fine linen], x000023000",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000023000.html"
+        }
+      ],
+      "note": "The name of the textile may have reached Hebrew and Aramaic through Akkadian."
+    }
+  ],
   "doctrine": []
 }

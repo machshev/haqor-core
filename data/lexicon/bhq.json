@@ -3,7 +3,7 @@
   "root": "בהק",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "gloss": "pale skin eruption",
   "summary": "A patch of dull white spots on the skin. The priest recognizes this condition and declares the person clean.",
   "words": [
@@ -25,11 +25,29 @@
               "ref": "Lev.13.39",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-n3434"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-n3434",
+      "lang": "ar",
+      "form": "بَهَقٌ",
+      "translit": "bahaq",
+      "gloss": "white discoloration of the skin",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 267, بَهَقٌ under بهق (n3434)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

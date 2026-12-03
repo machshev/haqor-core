@@ -3,7 +3,7 @@
   "root": "טרה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "fresh",
   "summary": "Recently taken and still fresh. The word describes the donkey’s jawbone Samson finds.",
   "words": [
@@ -21,6 +21,9 @@
               "ref": "Jdg.15.15",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-n26702"
           ]
         }
       ],
@@ -29,6 +32,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-n26702",
+      "lang": "ar",
+      "form": "طَرِىٌّ",
+      "translit": "ṭariyy",
+      "gloss": "fresh or moist",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 1852, طَرِىٌّ under طرو (n26702)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "אבר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-20",
+  "updated": "2026-12-03",
   "tags": [
     "strength",
     "bull"
@@ -103,6 +103,9 @@
               "ref": "Psa.68.14",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-x000006900"
           ]
         }
       ],
@@ -136,7 +139,23 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-x000006900",
+      "lang": "akk",
+      "form": "abru",
+      "translit": "abru",
+      "gloss": "wing",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, abru [wing], x000006900",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000006900.html"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": " Added every ordinary word in the brief; the divine title and wing senses remain distinct."
 }

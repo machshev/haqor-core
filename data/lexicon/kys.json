@@ -3,7 +3,7 @@
   "root": "כיס",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "bag",
   "summary": "A pouch in which a trader carries weights. The law forbids keeping unequal weights in the same bag.",
   "words": [
@@ -25,6 +25,9 @@
               "ref": "Deu.25.13",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-x000026430"
           ]
         }
       ]
@@ -44,12 +47,31 @@
               "ref": "Mat.10.9",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-x000026430"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-x000026430",
+      "lang": "akk",
+      "form": "kīsu",
+      "translit": "kīsu",
+      "gloss": "money-bag",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, kīsu [money-bag], x000026430",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000026430.html"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The consonants serve as a filing key. The derivation is uncertain."
 }

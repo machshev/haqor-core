@@ -3,7 +3,7 @@
   "root": "גרב",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "scab, skin ailment",
   "summary": "A skin condition listed among bodily blemishes. The word applies both to a priest and to an animal examined for sacrifice.",
   "words": [
@@ -29,6 +29,10 @@
               "ref": "Lev.22.22",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "ar-n5424",
+            "ar-n5430"
           ]
         }
       ]
@@ -84,6 +88,35 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-n5424",
+      "lang": "ar",
+      "form": "جَرِبَ",
+      "translit": "jariba",
+      "gloss": "suffer from mange",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 402, جَرِبَ under جرب (n5424)"
+        }
+      ]
+    },
+    {
+      "id": "ar-n5430",
+      "lang": "ar",
+      "form": "جَرَبٌ",
+      "translit": "jarab",
+      "gloss": "mange or scab",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 403, جَرَبٌ under جرب (n5430)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

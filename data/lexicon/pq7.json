@@ -13,6 +13,23 @@
           "locator": "פְּקַח I (Q01475), Aramaic Targum to Job 14:3"
         }
       ]
+    },
+    {
+      "id": "ar-n34273",
+      "lang": "ar",
+      "form": "فقّح",
+      "translit": "faqqaḥa",
+      "gloss": "open the eyes for the first time",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 2424, فقّح under فقح (n34273)"
+        }
+      ],
+      "sounds": {
+        "ח": "ḥ"
+      }
     }
   ],
   "created": "2026-11-20",
@@ -48,7 +65,10 @@
                   "role": "defining"
                 }
               ],
-              "gloss": "be opened to perceive"
+              "gloss": "be opened to perceive",
+              "cognate_ids": [
+                "ar-n34273"
+              ]
             }
           ],
           "stem": "niphal"
@@ -68,7 +88,8 @@
                 }
               ],
               "cognate_ids": [
-                "arc-q01475"
+                "arc-q01475",
+                "ar-n34273"
               ]
             }
           ]

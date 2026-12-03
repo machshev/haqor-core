@@ -3,7 +3,7 @@
   "root": "זפת",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "gloss": "pitch",
   "summary": "A waterproofing material spread on the basket before it is placed among the reeds.",
   "words": [
@@ -25,11 +25,32 @@
               "ref": "Exo.2.3",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-n17862"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-n17862",
+      "lang": "ar",
+      "form": "زِفْتٌ",
+      "translit": "zift",
+      "gloss": "pitch or tar",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 1236, زِفْتٌ under زفت (n17862)"
+        }
+      ],
+      "sounds": {
+        "ז": "z"
+      }
+    }
+  ],
   "doctrine": []
 }

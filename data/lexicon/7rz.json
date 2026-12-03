@@ -3,7 +3,7 @@
   "root": "חרז",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "string of beads",
   "summary": "An ornament of beads strung together. The woman's neck is adorned with them as her cheeks are adorned with jewelry.",
   "words": [
@@ -25,11 +25,33 @@
               "ref": "Sng.1.10",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-n10313"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-n10313",
+      "lang": "ar",
+      "form": "خَرَزٌ",
+      "translit": "ḫaraz",
+      "gloss": "beads",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 721, خَرَزٌ under خرز (n10313)"
+        }
+      ],
+      "sounds": {
+        "ח": "ḫ",
+        "ז": "z"
+      }
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "זנב",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "tail",
   "summary": "The end of the serpent that Moses grasps before it becomes a staff again. The Syriac דֻּונבָּא is the tail of the locusts and of the dragon (Rev 9:10; 12:4).",
   "words": [
@@ -25,6 +25,9 @@
               "ref": "Exo.4.4",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-n14086"
           ]
         }
       ]
@@ -95,12 +98,33 @@
           ],
           "kin": [
             "tail"
+          ],
+          "cognate_ids": [
+            "ar-n14086"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-n14086",
+      "lang": "ar",
+      "form": "ذَنَبٌ",
+      "translit": "ḏanab",
+      "gloss": "tail",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 980, ذَنَبٌ under ذنب (n14086)"
+        }
+      ],
+      "sounds": {
+        "ז": "ḏ"
+      }
+    }
+  ],
   "doctrine": [],
   "note": "Syriac added 2026-12-01 for Revelation: דֻּונבָּא “tail” (SEDRA lexeme 670, root 426 דנב; Rev 12:4, 9:10, 9:19)."
 }

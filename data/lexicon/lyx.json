@@ -3,7 +3,7 @@
   "root": "ליש",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "lion",
   "summary": "A predatory lion that dies when prey fails, leaving the lioness’s cubs scattered.",
   "words": [
@@ -25,11 +25,32 @@
               "ref": "Job.4.11",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-n38158"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-n38158",
+      "lang": "ar",
+      "form": "لَيْثٌ",
+      "translit": "layṯ",
+      "gloss": "lion",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 2684, لَيْثٌ under ليث (n38158)"
+        }
+      ],
+      "sounds": {
+        "ש": "ṯ"
+      }
+    }
+  ],
   "doctrine": []
 }

@@ -41,7 +41,9 @@
           ],
           "cognate_ids": [
             "uga-gdy",
-            "arc-gadya"
+            "arc-gadya",
+            "ar-n5277",
+            "akk-x000091130"
           ]
         }
       ],
@@ -93,6 +95,9 @@
               "ref": "Sng.1.8",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-x000091130"
           ]
         }
       ]
@@ -124,6 +129,35 @@
         {
           "source": "ids-aramaic",
           "locator": "215-3-380-1 (kid)"
+        }
+      ]
+    },
+    {
+      "id": "ar-n5277",
+      "lang": "ar",
+      "form": "جَدْىٌ",
+      "translit": "jady",
+      "gloss": "young goat",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 393, جَدْىٌ under جدى (n5277)"
+        }
+      ]
+    },
+    {
+      "id": "akk-x000091130",
+      "lang": "akk",
+      "form": "gadû",
+      "translit": "gadû",
+      "gloss": "young goat",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, gadû [young goat], x000091130",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000091130.html"
         }
       ]
     }

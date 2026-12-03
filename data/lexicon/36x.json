@@ -3,7 +3,7 @@
   "root": "עטש",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "snorting, sneezing",
   "summary": "A sharp expulsion of breath. Flashes of light accompany Leviathan’s snorts.",
   "words": [
@@ -25,11 +25,33 @@
               "ref": "Job.41.10",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-n29549"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-n29549",
+      "lang": "ar",
+      "form": "عَطَسَ",
+      "translit": "ʿaṭasa",
+      "gloss": "sneeze",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 2078, عَطَسَ under عطس (n29549)"
+        }
+      ],
+      "note": "The similar verbs imitate the sound of sneezing, which makes common descent harder to establish.",
+      "sounds": {
+        "ע": "ʿ"
+      }
+    }
+  ],
   "doctrine": []
 }

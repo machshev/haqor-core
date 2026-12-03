@@ -1,5 +1,21 @@
 {
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-x000145770",
+      "lang": "akk",
+      "form": "tittu",
+      "translit": "tittu",
+      "gloss": "fig tree",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, tittu [fig tree], x000145770",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000145770.html"
+        }
+      ]
+    }
+  ],
   "created": "2026-11-20",
   "doctrine": [],
   "gloss": "fig tree, fig",
@@ -12,7 +28,7 @@
     "tree",
     "fruit"
   ],
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "words": [
     {
       "gender": "f",
@@ -35,7 +51,10 @@
               "role": "defining"
             }
           ],
-          "gloss": "fig tree"
+          "gloss": "fig tree",
+          "cognate_ids": [
+            "akk-x000145770"
+          ]
         },
         {
           "id": "fig",
@@ -90,6 +109,9 @@
               "ref": "Mat.24.32",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "akk-x000145770"
           ]
         }
       ]

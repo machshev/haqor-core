@@ -3,7 +3,7 @@
   "root": "נהל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "psalms-21-30"
   ],
@@ -77,13 +77,31 @@
               "ref": "Isa.7.19",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-n44168"
           ]
         }
       ],
       "gender": "m"
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-n44168",
+      "lang": "ar",
+      "form": "مَنْهَلٌ",
+      "translit": "manhal",
+      "gloss": "watering place",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 3039, مَنْهَلٌ under نهل (n44168)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The Psalm 23 verb is piel. Nahalal resembles the noun for a watered place; Joshua does not explain its name."
 }

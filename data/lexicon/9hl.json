@@ -3,7 +3,7 @@
   "root": "צהל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "cheer, cry aloud, neighing",
   "summary": "To raise a cry of joy. Susa cheers and rejoices when Mordecai comes out dressed in royal garments.",
   "words": [
@@ -66,6 +66,9 @@
           ],
           "kin": [
             "neigh"
+          ],
+          "cognate_ids": [
+            "ar-n25094"
           ]
         },
         {
@@ -80,11 +83,32 @@
           ],
           "kin": [
             "neigh"
+          ],
+          "cognate_ids": [
+            "ar-n25094"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-n25094",
+      "lang": "ar",
+      "form": "صَهَّالٌ",
+      "translit": "ṣahhāl",
+      "gloss": "frequently neighing",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 1738, صَهَّالٌ under صهل (n25094)"
+        }
+      ],
+      "sounds": {
+        "צ": "ṣ"
+      }
+    }
+  ],
   "doctrine": []
 }

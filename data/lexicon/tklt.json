@@ -3,7 +3,7 @@
   "root": "תכלת",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "gloss": "blue yarn",
   "summary": "Blue material used in the woven furnishings and the priestly garments.",
   "words": [
@@ -37,11 +37,31 @@
               "ref": "Exo.39.31",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "akk-x000143330"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-x000143330",
+      "lang": "akk",
+      "form": "takiltu",
+      "translit": "takiltu",
+      "gloss": "(a precious blue-purple wool)",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, takiltu [(a precious blue-purple wool)], x000143330",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000143330.html"
+        }
+      ],
+      "note": "Akkadian may have supplied the Hebrew textile term."
+    }
+  ],
   "doctrine": []
 }

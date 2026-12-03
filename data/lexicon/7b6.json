@@ -3,7 +3,7 @@
   "root": "חבט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "beat down",
   "summary": "To strike a tree to dislodge its crop. Olive harvesters must leave what remains for others to gather.",
   "words": [
@@ -28,6 +28,9 @@
                   "ref": "Deu.24.20",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-n9930"
               ]
             }
           ]
@@ -64,6 +67,24 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-n9930",
+      "lang": "ar",
+      "form": "خَبَطَ",
+      "translit": "ḫabaṭa",
+      "gloss": "strike or beat",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 697, خَبَطَ under خبط (n9930)"
+        }
+      ],
+      "sounds": {
+        "ח": "ḫ"
+      }
+    }
+  ],
   "doctrine": []
 }

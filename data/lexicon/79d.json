@@ -36,7 +36,8 @@
                 }
               ],
               "cognate_ids": [
-                "arc-hsad"
+                "arc-hsad",
+                "akk-x000008830"
               ]
             }
           ]
@@ -96,6 +97,9 @@
               "ref": "Mat.13.39",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "ar-n8202"
           ]
         }
       ]
@@ -127,6 +131,39 @@
         {
           "source": "ids-aramaic",
           "locator": "215-8-410-2 (crop, harvest)"
+        }
+      ]
+    },
+    {
+      "id": "ar-n8202",
+      "lang": "ar",
+      "form": "حَاصِدٌ",
+      "translit": "ḥāṣid",
+      "gloss": "reaper",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 582, حَاصِدٌ under حصد (n8202)"
+        }
+      ],
+      "sounds": {
+        "ח": "ḥ",
+        "צ": "ṣ"
+      }
+    },
+    {
+      "id": "akk-x000008830",
+      "lang": "akk",
+      "form": "eṣēdu",
+      "translit": "eṣēdu",
+      "gloss": "harvest",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, eṣēdu [harvest], x000008830",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000008830.html"
         }
       ]
     }

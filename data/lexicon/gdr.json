@@ -3,7 +3,7 @@
   "root": "גדר",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "wall",
   "summary": "גדר denotes a wall or fence.",
   "words": [
@@ -24,6 +24,9 @@
               "ref": "Psa.62.4",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-n5213"
           ]
         }
       ]
@@ -49,6 +52,9 @@
             {
               "ref": "Psa.62.4"
             }
+          ],
+          "cognate_ids": [
+            "ar-n5213"
           ]
         }
       ]
@@ -77,6 +83,9 @@
                 {
                   "ref": "Amo.9.11"
                 }
+              ],
+              "cognate_ids": [
+                "ar-n5213"
               ]
             }
           ]
@@ -85,5 +94,21 @@
     }
   ],
   "doctrine": [],
-  "note": "Drafted for Psalm 62 coverage."
+  "note": "Drafted for Psalm 62 coverage.",
+  "cognates": [
+    {
+      "id": "ar-n5213",
+      "lang": "ar",
+      "form": "جَدْرٌ",
+      "translit": "jadr",
+      "gloss": "enclosure wall",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 389, جَدْرٌ under جدر (n5213)"
+        }
+      ]
+    }
+  ]
 }
