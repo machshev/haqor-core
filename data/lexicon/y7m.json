@@ -3,7 +3,7 @@
   "root": "יחמ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "heat",
     "anger"
@@ -62,7 +62,10 @@
             }
           ],
           "cognate_ids": [
-            "syc-hemta"
+            "syc-hemta",
+            "akk-imtu",
+            "uga-hmt",
+            "ar-huma"
           ]
         }
       ],
@@ -112,7 +115,8 @@
                 }
               ],
               "cognate_ids": [
-                "arc-yecham"
+                "arc-yecham",
+                "akk-ememu"
               ]
             },
             {
@@ -127,6 +131,9 @@
               "id": "heated",
               "kin": [
                 "wrath"
+              ],
+              "cognate_ids": [
+                "akk-ememu"
               ]
             },
             {
@@ -139,6 +146,9 @@
                   "to": "Gen.30.39",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "uga-hmhmt"
               ]
             }
           ]
@@ -162,6 +172,9 @@
                 {
                   "ref": "Psa.51.7"
                 }
+              ],
+              "cognate_ids": [
+                "uga-hmhmt"
               ]
             }
           ]
@@ -274,6 +287,11 @@
             {
               "ref": "Psa.140.4"
             }
+          ],
+          "cognate_ids": [
+            "akk-imtu",
+            "uga-hmt",
+            "ar-huma"
           ]
         }
       ],
@@ -336,8 +354,100 @@
           "locator": "Classical Syriac ܚܡܬܐ, noun, etymology 2"
         }
       ]
+    },
+    {
+      "id": "akk-imtu",
+      "lang": "akk",
+      "form": "imtu",
+      "translit": "imtu",
+      "gloss": "venom, poison; poisonous spittle",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000010560, imtu [poison] N",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000010560.html",
+          "note": "“(poisonous) spittle; poison; venom”."
+        }
+      ]
+    },
+    {
+      "id": "uga-hmt",
+      "lang": "uga",
+      "form": "𐎈𐎎𐎚",
+      "translit": "ḥmt",
+      "gloss": "venom",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 186, §93 Glossary, ḥmt “venom”",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984",
+          "note": "1.100:6 “venom” (H. ḥēmā, Syr. ḥemtā, Akkad. imtu)."
+        }
+      ]
+    },
+    {
+      "id": "ar-huma",
+      "lang": "ar",
+      "form": "حُمَةٌ",
+      "translit": "ḥumah",
+      "gloss": "venom of a scorpion or anything that stings or bites; sting",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 651, root حمى, حُمَةٌ (n9222)",
+          "note": "“The venom, or poison, and hurt, of a scorpion, and of anything that stings or bites … And The sting of the hornet, and of the scorpion … and of the serpent”."
+        }
+      ]
+    },
+    {
+      "id": "uga-hmhmt",
+      "lang": "uga",
+      "form": "𐎈𐎎𐎈𐎎𐎚",
+      "translit": "ḥmḥmt",
+      "gloss": "ardour; impregnation(?)",
+      "relation": "possible",
+      "note": "Segert queries the sense and sets it beside Hebrew y-ḥ-m and Syriac ḥ-m-m (Gen 30:39); the form is reduplicated from ḥm, not from a root with y.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 186, §93 Glossary, ḥmḥmt",
+          "note": "1.23:51 “ardor; orgasm(?); impregnation”(?) (cf. H. ḥ-m-m Ni. Isa 57:5; Syr. ḥ-m-m Gen 30:39; cf. H. y-ḥ-m, Arab. waḥam “sexual desire”)."
+        }
+      ]
+    },
+    {
+      "id": "akk-ememu",
+      "lang": "akk",
+      "form": "emēmu",
+      "translit": "emēmu",
+      "gloss": "be(come) hot, feverish",
+      "relation": "possible",
+      "note": "From the root without y (Hebrew חמם); whether יחם and חמם are one root is open.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro x000004220, emēmu [be(come) hot] V",
+          "url": "https://oracc.museum.upenn.edu/cmawro/cbd/akk/x000004220.html"
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000123 ḥmm [hot] V, AKK002313 emēmu [be(come)-hot] V"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The identically indexed curds in Genesis 18:8 are חֶמְאָה, a dairy food. The name Jahmai is filed under חמה and its single occurrence in 1 Chronicles 7:2 gives no derivation. The relationship between יחם and חמם merits further comparison. SEDRA indexes the Syriac anger family under חמת."
+  "note": "The identically indexed curds in Genesis 18:8 are חֶמְאָה, a dairy food. The name Jahmai is filed under חמה and its single occurrence in 1 Chronicles 7:2 gives no derivation. The relationship between יחם and חמם merits further comparison. SEDRA indexes the Syriac anger family under חמת.\n\nCognates (2026-12-03): the venom sense of חֵמָה has the clearest cognates (Akkadian imtu, Ugaritic ḥmt, Arabic ḥumah); none found yet for “wrath” outside Aramaic and Syriac. Lane's وحم gives only “she was incompliant to the male”, so Arabic waḥam “craving, desire” (cited by Segert) is not yet confirmed from Lane."
 }

@@ -3,7 +3,7 @@
   "root": "חלב",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "body",
     "food",
@@ -33,6 +33,9 @@
             {
               "ref": "Gen.4.4"
             }
+          ],
+          "cognate_ids": [
+            "phn-heleb"
           ]
         },
         {
@@ -50,6 +53,9 @@
             {
               "ref": "Psa.147.14"
             }
+          ],
+          "cognate_ids": [
+            "phn-heleb"
           ]
         },
         {
@@ -64,6 +70,9 @@
             {
               "ref": "Psa.119.70"
             }
+          ],
+          "cognate_ids": [
+            "phn-heleb"
           ]
         }
       ],
@@ -112,7 +121,9 @@
       "gender": "m",
       "cognate_ids": [
         "ar-halaba",
-        "syc-halba"
+        "syc-halba",
+        "uga-hlb",
+        "phn-halab"
       ]
     },
     {
@@ -173,7 +184,11 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "uga-hlb",
+        "phn-halab"
+      ]
     }
   ],
   "cognates": [
@@ -210,8 +225,69 @@
       "sounds": {
         "ח": "ḥ"
       }
+    },
+    {
+      "id": "uga-hlb",
+      "lang": "uga",
+      "form": "𐎈𐎍𐎁",
+      "translit": "ḥlb",
+      "gloss": "milk",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000004720, ḥlb [milk] N"
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000113 ḥlb [fat] N, UGC001841 ḥlb [milk] N"
+        }
+      ]
+    },
+    {
+      "id": "phn-halab",
+      "lang": "phn",
+      "form": "𐤇𐤋𐤁",
+      "translit": "ḥlb",
+      "gloss": "milk",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 183, ḤLB I [Heb. ḥālāb] MILK",
+          "note": "KAI 69.14 (Pu), the Marseilles tariff: “for bll and for milk and for fat and for any sacrifice”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000113 ḥlb [fat] N, PUN000666 ḥlb [milk] N"
+        }
+      ]
+    },
+    {
+      "id": "phn-heleb",
+      "lang": "phn",
+      "form": "𐤇𐤋𐤁",
+      "translit": "ḥlb",
+      "gloss": "fat (of a sacrifice)",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 183, ḤLB II [Heb. ḥēleb] FAT",
+          "note": "KAI 69.14 (Pu): “for milk and for fat and for any sacrifice that a person shall sacrifice”."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The image of closed fat in Psalm 17:10 is compressed. The derivation of the place names and the gum name is uncertain. The warrior Heleb appears in the Heled name entry under the spelling in Chronicles."
+  "note": "The image of closed fat in Psalm 17:10 is compressed. The derivation of the place names and the gum name is uncertain. The warrior Heleb appears in the Heled name entry under the spelling in Chronicles.\n\nCognates (2026-12-03): the Punic sacrificial tariff (KAI 69.14) names milk and fat side by side under one spelling ḥlb, as Hebrew does. No cognate found for galbanum."
 }

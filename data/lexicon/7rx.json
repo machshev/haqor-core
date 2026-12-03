@@ -2,7 +2,7 @@
   "id": "7rx",
   "root": "חרש",
   "status": "draft",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "be silent; deaf",
   "summary": "חרש denotes silence and the condition of being deaf or unresponsive.",
   "words": [
@@ -73,6 +73,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-kharisa"
       ]
     },
     {
@@ -96,7 +99,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-h01785"
+        "arc-h01785",
+        "ar-kharisa"
       ]
     },
     {
@@ -118,6 +122,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-kharisa"
       ]
     },
     {
@@ -149,8 +156,14 @@
                   "ref": "Pro.3.29",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "phn-haresh"
               ]
             }
+          ],
+          "cognate_ids": [
+            "phn-harish"
           ]
         },
         {
@@ -172,6 +185,9 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "phn-harish"
           ]
         },
         {
@@ -191,6 +207,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-haratha",
+        "uga-hrth",
+        "akk-eresu",
+        "gez-harasa"
       ]
     },
     {
@@ -217,7 +239,11 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "phn-haresh",
+        "uga-harrash"
+      ]
     },
     {
       "lemma": "חֲרֹשֶׁת",
@@ -243,7 +269,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "phn-haresh"
+      ]
     },
     {
       "lemma": "חָרִישׁ",
@@ -265,7 +294,14 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "ar-haratha",
+        "uga-hrth",
+        "akk-eresu",
+        "gez-harasa",
+        "phn-harish"
+      ]
     },
     {
       "lemma": "מַחֲרֵשָׁה",
@@ -291,7 +327,12 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "ar-haratha",
+        "uga-hrth",
+        "gez-harasa"
+      ]
     },
     {
       "lemma": "חֹרֶשׁ",
@@ -339,7 +380,11 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "uga-hrsh-magic",
+        "arc-h01786"
+      ]
     },
     {
       "lemma": "חֲרִישִׁי",
@@ -406,6 +451,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-kharisa"
       ]
     },
     {
@@ -434,6 +482,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-hrsh-magic",
+        "arc-h01786"
       ]
     },
     {
@@ -458,6 +510,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-hrsh-magic",
+        "arc-h01786"
       ]
     },
     {
@@ -481,11 +537,15 @@
             "syriac-sorcery"
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-hrsh-magic",
+        "arc-h01786"
       ]
     }
   ],
   "doctrine": [],
-  "note": "Drafted from Psalms 32–33 audit.",
+  "note": "Drafted from Psalms 32–33 audit.\n\nCognates (2026-12-03): the cognates show at least two older roots behind ש. Ploughing (חָרַשׁ, חָרִישׁ, מַחֲרֵשָׁה) has ṯ (Arabic ḥaraṯa, Ugaritic ḥrṯ); the craftsman (חָרָשׁ, חֲרֹשֶׁת) has š in Ugaritic ḥrš “craftsman”, so “plough” and “work a material” may be two roots that Hebrew, Phoenician and Ge'ez merged; Ge'ez ḥarasa (Dillmann: “incidit, insculpsit … aravit”) cannot tell ṯ from š. Silence and deafness (חָרֵשׁ, חֵרֵשׁ, חֶרֶשׁ) go with Arabic ḫarisa “be dumb”, with ḫ, a third root. The magic art goes with Aramaic חָרָשָׁא “sorcerer” and perhaps Ugaritic ḥrš. Not yet found: an Akkadian cognate of “be silent” (CAD ḫ volume not consulted), and a cognate for חֹרֶשׁ “woodland”. Origins could be split out once reviewed.",
   "cognates": [
     {
       "id": "arc-h01785",
@@ -498,6 +558,223 @@
         {
           "source": "jastrow-1903",
           "locator": "חַרְשָׁא, H01785, Targum Exodus 4:11"
+        }
+      ]
+    },
+    {
+      "id": "ar-haratha",
+      "lang": "ar",
+      "form": "حَرَثَ",
+      "translit": "ḥaraṯa",
+      "gloss": "till, cultivate land; sow; (ḥarrāṯ) ploughman",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ",
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 541, root حرث, حَرَثَ (n7552)",
+          "note": "“He sowed; he cast seed upon the ground … he tilled, or cultivated, land”."
+        },
+        {
+          "source": "lane",
+          "locator": "p. 542, root حرث, حَرَّاثٌ (n7555)",
+          "note": "“A sower, plougher, tiller, or cultivator, of land … a plougher of land for sowing”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000141 ḥrṯ [plow] V, ARB005303"
+        }
+      ]
+    },
+    {
+      "id": "uga-hrth",
+      "lang": "uga",
+      "form": "𐎈𐎗𐎘",
+      "translit": "ḥrṯ",
+      "gloss": "plough; (ḥrṯ) ploughman; (alp ḥrṯ) plough oxen",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ",
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 186, §93 Glossary, /ḥ-r-ṯ/ “to plow”; ḥrṯ “plowman”",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984",
+          "note": "yḥrṯ “to plow”; alp ḥrṯ 1.14:III:18 “plow oxen” (cf. H. ḥ-r-š ḥāraš, yaḥrōš, Arab. ḥaraṯa); ḥrṯm 4.630:6 “plowman” (cf. Arab. ḥarrāṯ, H. ḥōrēš)."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000141 ḥrṯ [plow] V, UGC001902 ḥrṯ [plough] V"
+        }
+      ]
+    },
+    {
+      "id": "akk-eresu",
+      "lang": "akk",
+      "form": "erēšu",
+      "translit": "erēšu",
+      "gloss": "cultivate, plant, sow",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000008670, erēšu [sow] V",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000008670.html",
+          "note": "“be cultivated; cultivate; plant; sow; sowing”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000141 ḥrṯ [plow] V, AKK002459 erēšu [cultivate] V"
+        }
+      ]
+    },
+    {
+      "id": "gez-harasa",
+      "lang": "gez",
+      "form": "ሐረሰ",
+      "translit": "ḥarasa",
+      "gloss": "plough; (ḥarāsi) ploughman",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "cols. 86–87, ሐረሰ (read from the OCR)",
+          "note": "“[radix per omnes linguas semiticas diffusa 1) incidit, insculpsit 2) aravit] … arare: Luc. 9, 62 … ሐራሲ arator, agricola: Joel 1, 11”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000141 ḥrṯ [plow] V, GEZ002477 ḥarasa [plow] V"
+        }
+      ]
+    },
+    {
+      "id": "phn-harish",
+      "lang": "phn",
+      "form": "𐤇𐤓𐤔",
+      "translit": "ḥrš",
+      "gloss": "ploughing (season)",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 197, ḤRŠ II [Heb. ḥārîš] PLOUGHING",
+          "note": "KAI 26 A II 18–III 2 (Ph): “a sheep in the time of ploughing and a sheep in the time of harvesting”."
+        }
+      ]
+    },
+    {
+      "id": "phn-haresh",
+      "lang": "phn",
+      "form": "𐤇𐤓𐤔",
+      "translit": "ḥrš",
+      "gloss": "artisan, craftsman, engraver; craftsmanship",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "pp. 197–198, ḤRŠ III ARTISANSHIP, CRAFTSMANSHIP; ḤRŠ IV ARTISAN, CRAFTSMAN; ENGRAVER",
+          "note": "KAI 37 A 14 (Ph) “the craftsmen who made the female statues”; RES 1582 (Pu) “crafter of boxes”; KAI 81.9 (Pu) bʿl ḥrš “master craftsman”."
+        }
+      ]
+    },
+    {
+      "id": "uga-harrash",
+      "lang": "uga",
+      "form": "𐎈𐎗𐎌",
+      "translit": "ḥrš",
+      "gloss": "craftsman",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ",
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 186, §93 Glossary, ḥrš /ḥarraš-/(?) “craftsman”",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984",
+          "note": "1.17:V:24 “craftsman” (cf. H. ḥārāš)."
+        }
+      ]
+    },
+    {
+      "id": "uga-hrsh-magic",
+      "lang": "uga",
+      "form": "𐎈𐎗𐎌",
+      "translit": "ḥrš",
+      "gloss": "magic, divination(?)",
+      "relation": "possible",
+      "note": "Segert queries the sense; read from the OCR of the glossary.",
+      "sounds": {
+        "ח": "ḥ",
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 186, §93 Glossary, ḥrš 1.12:II:61 “magic, divination”(?)",
+          "note": "cf. ḥršm 1.19:IV:60; cf. Syr. pl. ḥeršē and ḥaršē “magic”, “enchantments”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000140 ḥrš [magic] V, UGC001897 ḥrš [Gt] V"
+        }
+      ]
+    },
+    {
+      "id": "arc-h01786",
+      "lang": "arc",
+      "form": "חָרָשָׁא",
+      "translit": "ḥārāšā",
+      "gloss": "charmer, sorcerer",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חָרָשָׁא, H01786, Targum Onkelos Deuteronomy 18:10",
+          "note": "“fascinator, charmer, sorcerer”; Ber. 62a “no charm of a sorcerer or of a sorceress”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000140 ḥrš [magic] V, ARM028962 ḤRŠ [practice] V"
+        }
+      ]
+    },
+    {
+      "id": "ar-kharisa",
+      "lang": "ar",
+      "form": "خَرِسَ",
+      "translit": "ḫarisa",
+      "gloss": "be dumb, speechless; (ʾaḫras) dumb, mute",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ",
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 721, root خرس, خَرِسَ (n10323)",
+          "note": "“He (a man) was dumb; was naturally, by conformation, prevented from speaking … or he was, or became, tonguetied”; “the assembly was, or became, mute”."
+        },
+        {
+          "source": "lane",
+          "locator": "p. 722, root خرس, أَخْرَسُ (n10335)",
+          "note": "“Dumb; prevented from speaking by natural conformation”."
         }
       ]
     }

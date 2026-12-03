@@ -3,7 +3,7 @@
   "root": "רממ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "breed worms, rise away",
   "summary": "Manna kept against Moses’ instructions becomes infested overnight. The noun names the worms themselves. A command of the same spelling tells Moses and Aaron to rise away from the people. Its relation to worms is unclear.",
   "words": [
@@ -27,6 +27,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-rimma"
       ]
     },
     {
@@ -51,6 +54,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-rimma"
       ]
     },
     {
@@ -81,7 +87,29 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-rimma",
+      "lang": "ar",
+      "form": "رِمَّةٌ",
+      "translit": "rimma; ramīm",
+      "gloss": "old and decayed bones; (ramīm) a bone old and decayed",
+      "relation": "possible",
+      "note": "Arabic rmm has decay, not worms; the tie is the rotting that breeds the maggot (Exodus 16:20).",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1151, root رم, رِمَّةٌ (n16569)",
+          "note": "“Old and decayed bones”."
+        },
+        {
+          "source": "lane",
+          "locator": "p. 1151, root رم, رَمِيمٌ (n16573)",
+          "note": "“A bone old and decayed”."
+        }
+      ]
+    }
+  ],
   "doctrine": [],
-  "note": " רָמַם \"breed worms\" names no key: t.da.ac lists the same 279 tokens as רוּם (t.bm.aa in rwm), for a verb read once (Exo 16:20)."
+  "note": " רָמַם \"breed worms\" names no key: t.da.ac lists the same 279 tokens as רוּם (t.bm.aa in rwm), for a verb read once (Exo 16:20).\n\nCognates (2026-12-03): no Akkadian, Ugaritic, Phoenician or Aramaic word for the maggot found in Oracc, Segert, Krahmalkov or Jastrow (Jastrow's רִמָּה is Mishnaic Hebrew). The niphal “rise away” belongs with רום, not here."
 }

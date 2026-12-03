@@ -3,7 +3,7 @@
   "root": "עונ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "tags": [
     "home",
     "shelter"
@@ -51,7 +51,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "ar-maan"
+      ]
     },
     {
       "lemma": "מְעֹנָה",
@@ -79,7 +82,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "ar-maan"
+      ]
     },
     {
       "lemma": "עוּן",
@@ -110,7 +116,27 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-maan",
+      "lang": "ar",
+      "form": "مَعَانٌ",
+      "translit": "maʿān",
+      "gloss": "a place of alighting or abode",
+      "relation": "possible",
+      "note": "Lane files it under عين “see”, as “a place in which one is seen”; it could as well be a noun of place from a hollow root ʿwn, the shape of מָעוֹן.",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2218, root عين, مَعَانٌ (n31300)",
+          "note": "“A place of alighting or abode, and one in which one is known to be. So in the saying, El-Koofeh is a place of our alighting or abode”."
+        }
+      ]
+    }
+  ],
   "doctrine": [],
-  "note": "The verb “dwell” is inferred. Forms such as וַיַּעַן in Genesis 18:27 are from ענה, “answer”. Maon also names a town and surrounding wilderness (Joshua 15:55; 1 Samuel 23:24). The shared index key is assigned to the personal name. The reading at Isaiah 11:15 supplies no clear dwelling term."
+  "note": "The verb “dwell” is inferred. Forms such as וַיַּעַן in Genesis 18:27 are from ענה, “answer”. Maon also names a town and surrounding wilderness (Joshua 15:55; 1 Samuel 23:24). The shared index key is assigned to the personal name. The reading at Isaiah 11:15 supplies no clear dwelling term.\n\nCognates (2026-12-03): searched Lane (عون, عين, غين), Oracc, Segert, Krahmalkov and Biella for a dwelling or den noun of ʿwn and found only Arabic maʿān, entered as possible. No cognate found for the verb “cry out, answer”."
 }

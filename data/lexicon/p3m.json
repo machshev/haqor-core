@@ -3,7 +3,7 @@
   "root": "פעמ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "movement",
     "time",
@@ -32,7 +32,10 @@
               "ref": "Psa.85.14"
             }
           ],
-          "id": "step"
+          "id": "step",
+          "cognate_ids": [
+            "uga-pn"
+          ]
         },
         {
           "id": "occasion-or-repetition",
@@ -169,19 +172,48 @@
       "lang": "phn",
       "form": "𐤐𐤏𐤌",
       "translit": "pʿm",
-      "gloss": "foot, step",
+      "gloss": "foot, step; time (in multiplicatives)",
       "relation": "cognate",
       "evidence": [
         {
           "source": "krahmalkov-2000",
           "locator": "PʿM, senses 1 and 2; KAI 26 A I 16–17, under my feet"
+        },
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 403, PʿM, sense 4, TIME (in multiplicatives), pl. PʿMT",
+          "note": "KAI 120.1 (NPu) “consul eleven times”; KAI 68.5 (Pu) “for he heard his voice many times”."
         }
       ],
       "sounds": {
         "ע": "ʿ"
       }
+    },
+    {
+      "id": "uga-pn",
+      "lang": "uga",
+      "form": "𐎔𐎓𐎐",
+      "translit": "pʿn",
+      "gloss": "foot",
+      "relation": "possible",
+      "note": "Ugaritic has n where Hebrew and Phoenician have m; Segert sets it beside both.",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 198, §93 Glossary, pʿn “foot”",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984",
+          "note": "“foot” (cf. H. paʿam, Phoen. pʿm)."
+        },
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000002250, pʿn [foot] N"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The anvil and bell occur in contexts of striking or sound. The relationship of those uses to the noun for a step is more inferential than the direct Phoenician parallel for foot."
+  "note": "The anvil and bell occur in contexts of striking or sound. The relationship of those uses to the noun for a step is more inferential than the direct Phoenician parallel for foot.\n\nCognates (2026-12-03): Krahmalkov's PʿM (p. 403) has, beside “foot” and “step(s)”, sense 4 “time (in multiplicatives)”, pl. pʿmt (KAI 120.1 “eleven times”; KAI 68.5 “many times”), which matches the occasion sense; that evidence is added to the existing Phoenician cognate. No cognate found for the verb “impel, trouble” or for the bell."
 }

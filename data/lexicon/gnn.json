@@ -3,7 +3,7 @@
   "root": "גננ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "tags": [
     "protection",
     "gardening"
@@ -45,6 +45,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "phn-gnn",
+        "akk-gananu"
       ]
     },
     {
@@ -96,7 +100,10 @@
           ]
         }
       ],
-      "gender": "mf"
+      "gender": "mf",
+      "cognate_ids": [
+        "phn-mgn-shield"
+      ]
     },
     {
       "lemma": "גַּן",
@@ -126,7 +133,9 @@
       ],
       "gender": "mf",
       "cognate_ids": [
-        "ar-janna"
+        "ar-janna",
+        "uga-gn",
+        "sab-gnn"
       ]
     },
     {
@@ -157,7 +166,9 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "ar-janna"
+        "ar-janna",
+        "uga-gn",
+        "sab-gnn"
       ]
     },
     {
@@ -180,7 +191,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "phn-gnn"
+      ]
     },
     {
       "lemma": "מָגַן",
@@ -210,6 +224,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "phn-mgn-give"
       ]
     },
     {
@@ -239,7 +256,8 @@
       "gender": "f",
       "lang": "syc",
       "cognate_ids": [
-        "ar-janna"
+        "ar-janna",
+        "uga-gn"
       ]
     },
     {
@@ -260,6 +278,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-gn"
       ]
     }
   ],
@@ -291,8 +312,118 @@
           "locator": "p. 464, جن, n6401"
         }
       ]
+    },
+    {
+      "id": "uga-gn",
+      "lang": "uga",
+      "form": "𐎂𐎐",
+      "translit": "gn",
+      "gloss": "garden",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 182, §93 Glossary, gn /gann-/ “garden”",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984",
+          "note": "“garden” (H. gan(n-))."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000087 gnn [garden] N, UGC001570 gn [garden] N"
+        }
+      ]
+    },
+    {
+      "id": "phn-gnn",
+      "lang": "phn",
+      "form": "𐤂𐤍𐤍",
+      "translit": "gnn (yiphil)",
+      "gloss": "cover; roof a building",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 140, G-N-N I [Heb. g-n-n, “protect”], yiphʿil 1. COVER, 2. ROOF a building",
+          "note": "Byb 13.4 (Ph) “I shall cover it with a lid of lapis lazuli”; KAI 124.1–2 (NPu) “he … roofed the building”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM001328 gnn [enclose] V, PUN000517 gnn [cover] V"
+        }
+      ]
+    },
+    {
+      "id": "phn-mgn-shield",
+      "lang": "phn",
+      "form": "𐤌𐤂𐤍",
+      "translit": "mgn",
+      "gloss": "shield",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 269, MGN II [Heb. magen] SHIELD",
+          "note": "KAI 26 A I 6–8 (Ph) “I acquired horse upon horse and shield upon shield and army upon army”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM001013 mgn [shield] N, PUN001042 mgn [shield] N"
+        }
+      ]
+    },
+    {
+      "id": "phn-mgn-give",
+      "lang": "phn",
+      "form": "𐤌𐤂𐤍",
+      "translit": "mgn (piʿel)",
+      "gloss": "give, present, hand over",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 269, M-G-N I [Heb. m-g-n] piʿel GIVE, PRESENT, HAND OVER",
+          "note": "KAI 29.1–2 (Ph) “Amotbaal presented <this> ivory box to her Lady Astarte”; the names mgnbʿl, Magon, “Baal grant!”."
+        }
+      ]
+    },
+    {
+      "id": "akk-gananu",
+      "lang": "akk",
+      "form": "ganānu",
+      "translit": "ganānu",
+      "gloss": "encircle, enclose",
+      "relation": "possible",
+      "note": "Rare (11 attestations in Oracc); “enclose” is the sense that would join the garden and the protecting.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000068680, ganānu [encircle] V",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000068680.html"
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM001328 gnn [enclose] V, AKK002779 ganānu [encircle] V"
+        }
+      ]
+    },
+    {
+      "id": "sab-gnn",
+      "lang": "sem",
+      "form": "𐩴𐩬𐩬",
+      "translit": "gnn (t-stem)",
+      "gloss": "gather garden crops, harvest",
+      "relation": "possible",
+      "note": "Biella also lists gnyn “garden crops” and ʾgnw “gardens (?)”, comparing Arabic janna; the Sabaean words are rare.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "pp. 73–74, GNW (ʾgnw “gardens (?)”), GNY (gnyn “garden crops”), GNN t-stem “gather garden crops; harvest”",
+          "url": "https://archive.org/details/DOOSA",
+          "note": "C74/13 gtnnn ṯmt ʾsrrn “let (them) gather the garden crops of those valleys”; J650/6 bn qyẓn wgnyn “from the summer harvest and the garden crops”."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The verb with initial mem means handing over in Genesis and Hosea. Its relationship to the shield noun is uncertain. The covering of the heart occurs only in Lamentations 3:65."
+  "note": "The verb with initial mem means handing over in Genesis and Hosea. Its relationship to the shield noun is uncertain. The covering of the heart occurs only in Lamentations 3:65.\n\nCognates (2026-12-03): Phoenician keeps the two מגן words apart as MGN I “give, hand over” and MGN II “shield”, both under their own spellings beside G-N-N “cover, roof”. That is evidence that מָגַן “hand over” is a verb of its own, not a denominative of the shield."
 }
