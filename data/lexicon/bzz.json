@@ -3,7 +3,7 @@
   "root": "בזז",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "plunder, spoil",
   "summary": "To seize the possessions of others as spoil. Jacob’s sons take the wealth of the city of Shechem. The noun בִּזָּה names the goods taken from the plundered cities.",
   "words": [
@@ -36,6 +36,11 @@
       ],
       "bdb": [
         "b.ba.aa"
+      ],
+      "cognate_ids": [
+        "ar-bazza",
+        "arc-bezaz",
+        "uga-bz"
       ]
     },
     {
@@ -71,6 +76,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-bazza",
+        "arc-bezaz",
+        "uga-bz"
       ]
     },
     {
@@ -101,6 +111,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-bazza",
+        "arc-bezaz",
+        "uga-bz"
       ]
     },
     {
@@ -121,9 +136,74 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-bazza",
+        "arc-bezaz"
       ]
     }
   ],
-  "cognates": [],
-  "doctrine": []
+  "cognates": [
+    {
+      "id": "ar-bazza",
+      "lang": "ar",
+      "form": "بَزَّ",
+      "translit": "bazza",
+      "gloss": "take away by force, despoil; spoliation",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 198, root بز, بَزَّهُ (n2444)",
+          "note": "“He took it away; or seized it, or carried it away, by force … he took it away unjustly, injuriously, and forcibly”."
+        },
+        {
+          "source": "lane",
+          "locator": "p. 199, root بز, بِزِّيزَى (n2451)",
+          "note": "“The act of taking away; or spoliation; or the act of seizing, or carrying away, by force”."
+        }
+      ]
+    },
+    {
+      "id": "arc-bezaz",
+      "lang": "arc",
+      "form": "בְּזַז، בִּיזָּא",
+      "translit": "bəzaz, bīzzā",
+      "gloss": "plunder; (af.) cause to be plundered; spoil, plunder",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בְּזַז I, B00430, Targum Hosea 7:9; 10:2; Af. Targum Isaiah 24:1"
+        },
+        {
+          "source": "jastrow-1903",
+          "locator": "בִּיזָּא, B00561, Targum Onkelos Exodus 15:9",
+          "note": "“= h. בִּזָּה dividing; plunder, spoil”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM001306 bzz [spoil] V, ARM003608 BZZ [despoil] V"
+        }
+      ]
+    },
+    {
+      "id": "uga-bz",
+      "lang": "uga",
+      "form": "𐎁𐎇",
+      "translit": "bz",
+      "gloss": "plunder(?)",
+      "relation": "possible",
+      "note": "Segert queries both the meaning and the link to Hebrew baz; one occurrence (KTU 1.80:4).",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 181, §93 Glossary, bz",
+          "note": "“bz 1.80:4 … ‘plunder’(?) (cf. H. baz?)”."
+        }
+      ]
+    }
+  ],
+  "doctrine": [],
+  "note": "Cognates (2026-12-03): Arabic بَزَّ \"take by force, despoil\" (Lane) and Jewish Aramaic בְּזַז, בִּיזָּא (Jastrow) share the meaning; Ugaritic bz \"plunder\" is only queried by Segert, so possible. Nothing found in Akkadian (Oracc), Phoenician (Krahmalkov), Sabaean (Biella) or Ge'ez (Dillmann)."
 }

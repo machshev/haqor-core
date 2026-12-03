@@ -3,7 +3,7 @@
   "root": "כשל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "movement",
     "conduct"
@@ -38,7 +38,10 @@
                   "ref": "Jer.46.6"
                 }
               ],
-              "id": "stumble"
+              "id": "stumble",
+              "cognate_ids": [
+                "ar-kasila"
+              ]
             }
           ]
         },
@@ -171,7 +174,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "arc-keshal"
+      ]
     },
     {
       "lemma": "כִּשָּׁלוֹן",
@@ -339,8 +345,36 @@
       "sounds": {
         "ש": "š"
       }
+    },
+    {
+      "id": "ar-kasila",
+      "lang": "ar",
+      "form": "كَسِلَ، كَسْلَانُ",
+      "translit": "kasila, kaslān",
+      "gloss": "be heavy, sluggish; heavy, sluggish, lazy",
+      "relation": "possible",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "Shares the failing of strength in the qal (knees and strength that give way), not the stumbling.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3000, root كسل, كَسَّلَهُ (n43031)",
+          "note": "Form II “said of satiety, It rendered him heavy, sluggish, lazy, indolent, or torpid”."
+        },
+        {
+          "source": "lane",
+          "locator": "p. 3000, root كسل, كَسْلَانٌ (n43033)",
+          "note": "“Heavy, sluggish, lazy, indolent, torpid”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM001194 kšl [stumble] V, ARB032596 kasila [lazy]"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "Psalm 9 uses the passive or middle stem as the enemies fall back. The rare word for hatchet has similar consonants but no secure historical connection to stumbling."
+  "note": "Psalm 9 uses the passive or middle stem as the enemies fall back. The rare word for hatchet has similar consonants but no secure historical connection to stumbling.\n\nCognates (2026-12-03): Arabic كَسِلَ \"be heavy, sluggish\" (Lane) is a possible cognate of the qal's failing strength. Still open: nothing outside Aramaic shares the stumbling itself (Oracc, Segert, Krahmalkov and Biella have no kšl; Segert's ksl is \"loins\", Hebrew כֶּסֶל), and the hatchet כַּשִּׁיל has no cognate."
 }

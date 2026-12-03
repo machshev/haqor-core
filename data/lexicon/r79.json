@@ -3,7 +3,7 @@
   "root": "רחצ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "water",
     "cleansing"
@@ -35,6 +35,11 @@
                 {
                   "ref": "2Ki.5.10"
                 }
+              ],
+              "cognate_ids": [
+                "ar-rahada",
+                "gez-rehda",
+                "akk-rahasu-wash"
               ]
             },
             {
@@ -49,6 +54,11 @@
                 {
                   "ref": "Psa.73.13"
                 }
+              ],
+              "cognate_ids": [
+                "ar-rahada",
+                "gez-rehda",
+                "akk-rahasu-wash"
               ]
             }
           ]
@@ -66,6 +76,11 @@
                   "ref": "Ezk.16.4",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-rahada",
+                "gez-rehda",
+                "akk-rahasu-wash"
               ]
             }
           ]
@@ -83,6 +98,11 @@
                   "ref": "Job.9.30",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-rahada",
+                "gez-rehda",
+                "akk-rahasu-wash"
               ]
             }
           ]
@@ -109,6 +129,11 @@
             {
               "ref": "Psa.108.10"
             }
+          ],
+          "cognate_ids": [
+            "ar-rahada",
+            "gez-rehda",
+            "akk-rahasu-wash"
           ]
         }
       ],
@@ -134,6 +159,11 @@
             {
               "ref": "Sng.6.6"
             }
+          ],
+          "cognate_ids": [
+            "ar-rahada",
+            "gez-rehda",
+            "akk-rahasu-wash"
           ]
         }
       ],
@@ -160,6 +190,9 @@
                   "ref": "Dan.3.28",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "akk-rahasu-trust"
               ]
             }
           ]
@@ -189,8 +222,109 @@
         "ח": "ḥ",
         "צ": "ṣ"
       }
+    },
+    {
+      "id": "ar-rahada",
+      "lang": "ar",
+      "form": "رَحَضَ",
+      "translit": "raḥaḍa",
+      "gloss": "wash (a garment, the limbs); (رُحَضَاء) sweat; (مِرْحَضَة) place or vessel for ablution",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ",
+        "צ": "ṣ́"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1052, root رحض, رَحَضَ (n15032)",
+          "note": "“He washed a thing, or garment”."
+        },
+        {
+          "source": "lane",
+          "locator": "p. 1052, root رحض, رُحَضَاءُ (n15035)",
+          "note": "“Sweat … or sweat that washed the skin by reason of its abundance”."
+        },
+        {
+          "source": "lane",
+          "locator": "p. 1052, root رحض, مِرْحَضَةٌ (n15040)",
+          "note": "“A place [or tank] in which one washes his limbs, performing the ablution termed وضوء”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000355 rḥḍ [wash] V, ARB010463 raHaDa [Washed]"
+        }
+      ]
+    },
+    {
+      "id": "gez-rehda",
+      "lang": "gez",
+      "form": "ርሕፀ",
+      "translit": "rəḥḍa",
+      "gloss": "sweat, drip with sweat",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḥ",
+        "צ": "ṣ́"
+      },
+      "note": "Ge'ez has the sweat that Arabic رُحَضَاء names, not the washing; Dillmann himself compares Arabic “lavit; pass. sudavit”.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ርሕፀ, between the OCR's column marks 212 and 216 (read from the OCR)",
+          "note": "“sudore manare, sudare … (arab. lavit; pass. sudavit)”; ርሑፅ part. “sudore manans”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000355 rḥḍ [wash] V, GEZ004672 rEḥḍa [sweat] V"
+        }
+      ]
+    },
+    {
+      "id": "akk-rahasu-wash",
+      "lang": "akk",
+      "form": "raḫāṣu",
+      "translit": "raḫāṣu",
+      "gloss": "flood, wash, cleanse; trample",
+      "relation": "possible",
+      "note": "Akkadian ḫ does not match the ḥ that Arabic and Ge'ez show, and the verb's main sense is flooding or trampling.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000038410, rahāṣu [flood] V",
+          "note": "Senses include “cleanse”, “flood”, “wash”."
+        },
+        {
+          "source": "oracc",
+          "locator": "cmawro x000027110, raḫāṣu [flood] V",
+          "note": "“wash; wash repeatedly”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000355 rḥḍ [wash] V, AKK009780 rahāṣu [trample] V"
+        }
+      ]
+    },
+    {
+      "id": "akk-rahasu-trust",
+      "lang": "akk",
+      "form": "raḫāṣu",
+      "translit": "raḫāṣu",
+      "gloss": "trust, be confident; (D) encourage, make confident",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000044910, rahāṣu [trust] V",
+          "note": "“be(come) confident; encourage; make confident; trust”."
+        },
+        {
+          "source": "oracc",
+          "locator": "tsae x000019760, rahāṣu [trust] V"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The Aramaic verb of trust has support in the Targums. Whether it is historically related to Hebrew washing is uncertain."
+  "note": "The Aramaic verb of trust has support in the Targums. Whether it is historically related to Hebrew washing is uncertain.\n\nCognates (2026-12-03): two older roots stand behind the one spelling. \"Wash\" is Arabic رَحَضَ (ḥ, ṣ́; Lane), with Ge'ez ርሕፀ \"sweat\" (Dillmann) and Akkadian raḫāṣu \"flood, wash\" as possibles. \"Trust\", the Aramaic word of Daniel 3:28, has its own Akkadian cognate, raḫāṣu \"trust, be confident\" (Oracc), a homonym of the flooding verb; nothing outside Aramaic and Akkadian shares it, and Akkadian raḫāṣu cannot show which older ḥ or ḫ and ṣ or ṣ́ it had. The Dillmann column is inferred from the OCR's column marks; check it against the scan."
 }

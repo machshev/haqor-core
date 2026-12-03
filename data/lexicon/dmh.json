@@ -3,7 +3,7 @@
   "root": "דמה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "tags": [
     "appearance",
     "thought"
@@ -253,6 +253,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-demei-dumb"
       ]
     },
     {
@@ -281,6 +284,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-demei-dumb"
       ]
     },
     {
@@ -401,6 +407,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-dema"
       ]
     },
     {
@@ -421,6 +430,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-dema"
       ]
     },
     {
@@ -441,6 +453,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-dema"
       ]
     }
   ],
@@ -456,6 +471,15 @@
         {
           "source": "jastrow-1903",
           "locator": "דְּמָא, cross-reference to דְּמֵי, to resemble"
+        },
+        {
+          "source": "jastrow-1903",
+          "locator": "דְּמֵי I, D00892, sense 2, Targum 1 Kings 8:27",
+          "note": "“to imagine, suspect, consider … Part. act. a. pass. דָּמֵי … resembling, like”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM001341 dmy [resemble] V, ARM007345 DMY [like] V"
         }
       ]
     },
@@ -472,8 +496,24 @@
           "locator": "דְּמוּת II, Targum Onkelos Exodus 20:4 and Targum Deuteronomy 4:15"
         }
       ]
+    },
+    {
+      "id": "arc-demei-dumb",
+      "lang": "arc",
+      "form": "דְּמֵי",
+      "translit": "dəmē",
+      "gloss": "be dumb",
+      "relation": "cognate",
+      "note": "Jastrow files it under the same headword as “imagine, resemble”: Aramaic, like Hebrew, has both meanings in one spelling.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דְּמֵי I, D00892, sense 1, Targum Habakkuk 2:19",
+          "note": "“to be dumb”; Targum Habakkuk 2:19 דַּמְיָא, of the dumb idol."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The identically spelled verb for ceasing or being destroyed has a distinct meaning. The animal comparison in Psalm 17 directly supports the sense of resemblance."
+  "note": "The identically spelled verb for ceasing or being destroyed has a distinct meaning. The animal comparison in Psalm 17 directly supports the sense of resemblance.\n\nCognates (2026-12-03): Jewish Aramaic דְּמֵי has both meanings, \"be dumb\" (Targum Habakkuk 2:19) and \"consider, resemble\" (Jastrow D00892), so the \"be silenced\" verb and דֳּמִי now have a cognate of their own. Still open: no cognate outside Aramaic turned up for either. Lane's articles for the weak roots دمي and دمو are missing from the vendored Lane, and Oracc, Segert, Krahmalkov and Biella have nothing for dmy."
 }

@@ -3,7 +3,7 @@
   "root": "שפל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "height",
     "humility",
@@ -60,7 +60,9 @@
         }
       ],
       "cognate_ids": [
-        "akk-shapalu"
+        "akk-shapalu",
+        "ar-safala",
+        "arc-shefal"
       ]
     },
     {
@@ -87,7 +89,9 @@
         }
       ],
       "cognate_ids": [
-        "akk-shapalu"
+        "akk-shapalu",
+        "ar-safala",
+        "arc-shefal"
       ]
     },
     {
@@ -115,7 +119,9 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "akk-shapalu"
+        "akk-shapalu",
+        "ar-safala",
+        "sab-sfl"
       ]
     },
     {
@@ -141,7 +147,11 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "ar-safala",
+        "akk-shapalu"
+      ]
     },
     {
       "lemma": "שִׁפְלָה",
@@ -163,7 +173,11 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "ar-safala",
+        "akk-shapalu"
+      ]
     },
     {
       "lemma": "שִׁפְלוּת",
@@ -185,7 +199,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "akk-shapalu"
+      ]
     },
     {
       "lemma": "שְׁפֵל",
@@ -235,7 +252,9 @@
       ],
       "lang": "arc",
       "cognate_ids": [
-        "akk-shapalu"
+        "akk-shapalu",
+        "ar-safala",
+        "arc-shefal"
       ]
     },
     {
@@ -258,7 +277,11 @@
           ]
         }
       ],
-      "lang": "arc"
+      "lang": "arc",
+      "cognate_ids": [
+        "ar-safala",
+        "arc-shefal"
+      ]
     },
     {
       "lemma": "שפל",
@@ -283,7 +306,10 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "arc-shefal"
+      ]
     }
   ],
   "cognates": [
@@ -303,8 +329,81 @@
       "sounds": {
         "ש": "š"
       }
+    },
+    {
+      "id": "ar-safala",
+      "lang": "ar",
+      "form": "سَفَلَ، سُفْلٌ، سَفِلٌ",
+      "translit": "safala, sufl, safil",
+      "gloss": "be low; lowest part; (of a man) low, base",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1374, root سفل, سَفَلَ (n19996)"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 1374, root سفل, سُفْلٌ (n20000)",
+          "note": "“The lowest, or lower, part [of a thing]; contr. of عُلْوٌ”."
+        },
+        {
+          "source": "lane",
+          "locator": "p. 1374, root سفل, سَفِلٌ (n20002)",
+          "note": "“A low, base, vile, ignoble, mean, or sordid, man … low [in condition], deficient in lot”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000431 špl [low] V, ARB013843 safaula [low]"
+        }
+      ]
+    },
+    {
+      "id": "sab-sfl",
+      "lang": "sem",
+      "form": "𐩪𐩰𐩡",
+      "translit": "s¹fl",
+      "gloss": "bedrock; low-lying land, lower part of a tract",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 342, S¹FL I (noun)",
+          "note": "“(1) BEDROCK … (2) LOW-LYING LAND (contrasted with [the] highlands), LOWER PART of a tract of land”, J616/26 “fought them in the lowland of the wadis”; Biella compares Ar ʾasāfil “lower or lowest parts of valleys” and Heb šəpēlāh “lowland”."
+        }
+      ]
+    },
+    {
+      "id": "arc-shefal",
+      "lang": "arc",
+      "form": "שְׁפַל",
+      "translit": "šəpal, af. ʾašpēl",
+      "gloss": "go down; (af.) lower; (adj.) lowly",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁפַל, U01772, Af. אַשְׁפֵּל Targum Proverbs 25:7; 29:23",
+          "note": "“to fall down, go down … Af. … to lower”."
+        },
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁפַל II, U01774, Targum Proverbs 16:19",
+          "note": "“lowly”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000431 špl [low] V, ARM030486 ŠPL [low] V"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The Syriac causative sense is attested under SEDRA lexeme 3290. Shepham and the similar personal names end in a different consonant."
+  "note": "The Syriac causative sense is attested under SEDRA lexeme 3290. Shepham and the similar personal names end in a different consonant.\n\nCognates (2026-12-03): Arabic سَفَلَ \"be low\" (Lane), Sabaean s¹fl \"low-lying land\" (Biella, on the lowland) and Jewish Aramaic שְׁפַל (Jastrow) join the Akkadian; šapālu's \"abasement, humiliate\" is now also named on שֵׁפֶל, שִׁפְלָה and שִׁפְלוּת. Still open: Ugaritic and Phoenician (nothing in Segert or Krahmalkov), and the Peshitta's \"overpower\" (Acts 19:16), named only with the Aramaic for its \"bring low\"."
 }
