@@ -3,7 +3,7 @@
   "root": "נדח",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "exile",
     "movement",
@@ -41,7 +41,9 @@
                 }
               ],
               "cognate_ids": [
-                "arc-nedah"
+                "arc-nedah",
+                "gez-nadha",
+                "mand-nda"
               ]
             },
             {
@@ -59,6 +61,10 @@
               ],
               "kin": [
                 "enticement"
+              ],
+              "cognate_ids": [
+                "arc-nedah",
+                "gez-nadha"
               ]
             }
           ]
@@ -80,6 +86,12 @@
                   "ref": "2Sa.14.13",
                   "to": "2Sa.14.14"
                 }
+              ],
+              "cognate_ids": [
+                "arc-nedah",
+                "ar-nadaha",
+                "mand-nda",
+                "gez-nadha"
               ]
             },
             {
@@ -91,6 +103,10 @@
                   "ref": "Deu.4.19",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-nedah",
+                "gez-nadha"
               ]
             },
             {
@@ -102,6 +118,9 @@
                   "ref": "Deu.19.5",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "gez-nadha"
               ]
             }
           ]
@@ -119,6 +138,9 @@
                   "ref": "Deu.20.19",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "gez-nadha"
               ]
             }
           ]
@@ -136,6 +158,11 @@
                   "ref": "Isa.13.14",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-nadaha",
+                "mand-nda",
+                "gez-nadha"
               ]
             }
           ]
@@ -153,6 +180,11 @@
                   "ref": "Isa.8.22",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-nedah",
+                "mand-nda",
+                "gez-nadha"
               ]
             }
           ]
@@ -176,7 +208,10 @@
               "role": "defining"
             }
           ],
-          "id": "enticement"
+          "id": "enticement",
+          "kin": [
+            "lead-someone-astray"
+          ]
         }
       ],
       "gender": "m"
@@ -188,19 +223,80 @@
       "lang": "arc",
       "form": "נְדַח",
       "translit": "nədaḥ",
-      "gloss": "make slip, dislodge",
+      "gloss": "make slip, mislead; (Dt, variant) be driven away",
       "relation": "possible",
       "evidence": [
         {
           "source": "jastrow-1903",
           "locator": "נְדַח, Targum on Psalm 62:5, variant reading"
+        },
+        {
+          "source": "cal",
+          "locator": "ndḥ vb.: G “to mislead”, Targum Psalms 62:5; Dt “to be driven away”, Targum Job 6:13 (variant ʾytndḥt for ʾtbrḥt)",
+          "url": "https://cal.huc.edu/oneentry.php?lemma=ndx%20V&cits=all",
+          "note": "Tg Ps 62:5 “but when they swear to do good they are plotting to mislead” (for Hebrew יָעֲצוּ לְהַדִּיחַ); Tg Job 6:13 “wisdom fled (var.: was driven away) from me”."
         }
       ],
       "sounds": {
         "ח": "ḥ"
       }
+    },
+    {
+      "id": "gez-nadha",
+      "lang": "gez",
+      "form": "ነድሐ",
+      "translit": "nadḥa",
+      "gloss": "thrust, strike, push",
+      "relation": "cognate",
+      "note": "Dillmann sets נָדַח beside it. The one passage, 2 Sam 6:6, has the ox striking or pushing; one manuscript has Uzzah pushing the ox. Striking matches the axe swung against a tree in Deuteronomy; pushing matches the driving away, and Deuteronomy's thrusting a person off the way after other gods (Deu 13:6, 11).",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "cols. 679–680, ነድሐ (read from the OCR; column inferred from the numbered columns either side)",
+          "url": "https://archive.org/details/lexiconlinguaeae00dilluoft",
+          "note": "“ነድሐ I,1 [דָּחָה דּוּחַ נָדַח; vicinum ነድአ፡ q.v.] trudere, ferire, impellere: ወነድሖ፡ ላህም፡ bos eum feriit 2 Reg. 6,6; lectiones aliae sunt: … trusit vel impulit bovem (in Cod. S), vel … bos eam (arcam) impulit sc. ad lapsum.” (text as in the TraCES DillmannData edition)"
+        }
+      ]
+    },
+    {
+      "id": "ar-nadaha",
+      "lang": "ar",
+      "form": "تَنَدَّحَ",
+      "translit": "tanaddaḥa (root ندح)",
+      "gloss": "(of sheep or goats) become dispersed from their resting places",
+      "relation": "possible",
+      "note": "Only stem V of the Arabic root comes near the Hebrew: a flock scattering from its night-folds, as Israel is a scattered flock in Jeremiah and Isaiah. The base sense of ندح is “make spacious, widen”, so the tie is uncertain.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 2780, art. ندح, تنّدحت الغَنَمُ مِن مَّرَابِضِهَا (n39597)",
+          "note": "“The sheep, or goats, became dispersed from, or in, their nightly restingplaces”; also (n39595) the proverb “he … enlarged his mode of life, and scattered his property”."
+        }
+      ]
+    },
+    {
+      "id": "mand-nda",
+      "lang": "arc",
+      "form": "ࡍࡃࡀ",
+      "translit": "nda",
+      "gloss": "shake (off), get rid of, banish, toss (off)",
+      "relation": "possible",
+      "note": "Mandaic. Drower and Macuch compare Hebrew נדה “push out, exclude” rather than נָדַח; Mandaic writes a weakened final laryngeal with a, so the verb may answer either. The banishing sense matches the driving out of the rebels and the exile.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 289, NDA I (read from the OCR; page checked in the scan)",
+          "note": "“NDA I, (NNDA) (Jew.-Aram. … to throw, excommunicate, Syr. … to cause to break out or forth, H. … to push out, exclude, Akk. nadû to throw out, Sab. … to drive away; rel. to NDD, NUD, NZZ) to shake (off), get rid of, banish, toss (off)”; af. impt. andai urahiq razia DC 40 “banish (fem.) and remove to a distance the mysteries”."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The Aramaic comparison rests on a variant reading. The indexed nouns for a gift and a sheath end in nun rather than heth and are separate words."
+  "note": "The Aramaic comparison rests on a variant reading. The indexed nouns for a gift and a sheath end in nun rather than heth and are separate words. Cognates (2026-12-03): Ge'ez nadḥa “thrust, strike” (Dillmann) added on every sense of the verb (thrusting away, off the way, and the swung axe); Arabic tanaddaḥa “(a flock) dispersed” and Mandaic NDA “banish” as possible; CAL evidence added to the Aramaic (“mislead”, Targum Psalms 62:5; “be driven away”, Targum Job 6:13 variant). מַדּוּחַ now names “lead someone astray” as kin. Rejected: Sabaic nḏh “drive livestock” (Biella p. 294), which has h, not ḥ, and goes with Arabic nadaha; Akkadian nadû “throw” has no ḥ."
 }

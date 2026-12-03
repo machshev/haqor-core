@@ -3,7 +3,7 @@
   "root": "נדפ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "wind",
     "judgment"
@@ -28,7 +28,8 @@
               "gloss": "drive away",
               "definition": "Force something from its place, as wind carries off the chaff. The same verb asks God to scatter his enemies.",
               "cognate_ids": [
-                "arc-nedaph"
+                "arc-nedaph",
+                "gez-nadafa"
               ],
               "evidence": [
                 {
@@ -65,7 +66,8 @@
               "gloss": "be driven or scattered",
               "definition": "Be carried along like a loose leaf, dry straw or smoke. The sound of a leaf driven past is enough to frighten those who expect pursuit.",
               "cognate_ids": [
-                "arc-nedaph"
+                "arc-nedaph",
+                "sab-ndf"
               ],
               "evidence": [
                 {
@@ -101,17 +103,57 @@
       "lang": "arc",
       "form": "נְדַף",
       "translit": "nədap̄",
-      "gloss": "blow, of wind",
-      "relation": "possible",
-      "note": "Jastrow records an impersonal use of wind blowing. The Aramaic describes the wind itself, while the Hebrew names what the wind does to something.",
+      "gloss": "(wind, scent) blow, waft; (Gt) be windy",
+      "relation": "cognate",
+      "note": "Jewish Aramaic. Jastrow records an impersonal use of wind blowing; the Targum of the Song of Songs has scent wafted, driven by the wind. The Hebrew names what the wind does to chaff, smoke or a leaf, the same act seen from what is carried off.",
       "evidence": [
         {
           "source": "jastrow-1903",
           "locator": "s.v. נְדַף, Avodah Zarah 55a, manuscript reading"
+        },
+        {
+          "source": "cal",
+          "locator": "ndp vb.: G “(wind, odor) to blow, waft”, Targum Song of Songs 1:12 and 7:9; Gt “to be windy”, b. Avodah Zarah 55a (variant)",
+          "url": "https://cal.huc.edu/oneentry.php?lemma=ndp%20V&cits=all",
+          "note": "Tg Song 1:12 “for previously their aroma would waft driven by the wind throughout the world”; Tg Song 7:9 “their aroma will be wafted like the small [sic] of the apples of the Garden of Eden”."
+        }
+      ]
+    },
+    {
+      "id": "gez-nadafa",
+      "lang": "gez",
+      "form": "ነደፈ",
+      "translit": "nadafa",
+      "gloss": "shoot (arrows), hurl; strike with a missile; sting",
+      "relation": "possible",
+      "note": "Dillmann takes the first sense to be “propel” and sets the Hebrew “drive apart, put to flight” beside it, but the Ge'ez itself is used of shooting missiles and of stinging, so only the propelling away is shared.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "col. 684, ነደፈ (read from the OCR)",
+          "url": "https://archive.org/details/lexiconlinguaeae00dilluoft",
+          "note": "“ነደፈ I,1 [amh. id.; primitus: propulit (نَدَفَ propulit jumentum; נָדַף dispulit, fugavit) …] jaculari, emittere tela: Jes. 37,33 … 2) jaculari aliquem, telo ferire … 3) pungere, de insectis: Deut. 1,44”. (text as in the TraCES DillmannData edition)"
+        }
+      ]
+    },
+    {
+      "id": "sab-ndf",
+      "lang": "sem",
+      "form": "𐩬𐩵𐩰",
+      "translit": "ndf; noun ndf",
+      "gloss": "flee (?); (noun) light cavalry",
+      "relation": "possible",
+      "note": "Sabaic. Biella queries the sense: those who fled from a slaughter. Fleeing in rout is what the driven leaf of Lev 26:36 sets going; the meaning rests on one context.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 294, NDF (verb and noun) (read from the OCR; checked in the scan)",
+          "url": "https://archive.org/details/DOOSA",
+          "note": "“pf ndfw Ir13/9* FLEE (?) [Ar nadafa ‘gallop.’] Ir13/9: they slew them ġyr…dndfw … ‘except for those who fled (?) to the … of (the town) Š.’”; noun ndf J631/33 “LIGHT CAVALRY”."
         }
       ]
     }
   ],
   "doctrine": [],
-  "note": "Job 32:13 is the sole example in debate. Lane, art. ندف p. 3030, describes beating cotton loose with a bow, and Dillmann, art. ነደፈ, describes launching a missile. Neither establishes the specific sense of dispersal by wind."
+  "note": "Job 32:13 is the sole example in debate. Lane, art. ندف p. 3030, describes beating cotton loose with a bow, and Dillmann, art. ነደፈ, describes launching a missile. Neither establishes the specific sense of dispersal by wind. Cognates (2026-12-03): the Aramaic is now taken as a cognate on CAL's evidence of scent “wafted, driven by the wind” (Targum Song of Songs 1:12); Ge'ez nadafa “shoot, propel” (Dillmann) and Sabaic ndf “flee (?)” (Biella p. 294) added as possible. Mandaic has no NDP in Drower–Macuch, and Arabic ندف is used of carding cotton."
 }

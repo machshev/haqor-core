@@ -3,7 +3,7 @@
   "root": "פנ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-21",
+  "updated": "2026-12-03",
   "tags": [
     "speech",
     "purpose"
@@ -39,6 +39,9 @@
               "ref": "Deu.8.11",
               "to": "Deu.8.12"
             }
+          ],
+          "cognate_ids": [
+            "uga-pn"
           ]
         },
         {
@@ -72,8 +75,24 @@
           "locator": "s.v. פּוֹן, Onkelos Genesis 26:10"
         }
       ]
+    },
+    {
+      "id": "uga-pn",
+      "lang": "uga",
+      "form": "𐎔𐎐",
+      "translit": "pn",
+      "gloss": "lest; you may not!",
+      "relation": "possible",
+      "note": "One passage, KTU 1.114:12, where Segert also allows the reading hn “behold”.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 198, §93 Glossary, pn (KTU 1.114:12)",
+          "note": "“pn 1.114:12 = 88.3(?) expression of preventing, ‘lest; you may not!’ (cf. H. pæn- Isa 36:18, Job 32:13) or read hn(?) ‘behold!’ (?)”."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The corpus files the conjunction near פלש. The short form does not establish a connection with that verb. Aramaic פּוֹן similarly marks a possibility but has a wider use than the Hebrew conjunction.\n\nRoot (2026-11-21): Kept under its own consonants פן as a particle with no root shown anywhere. A derivation from פנה 'turn' (pnh.json) is sometimes proposed but neither the form nor any cognate shows it, and Aramaic פּוֹן is a different particle."
+  "note": "The corpus files the conjunction near פלש. The short form does not establish a connection with that verb. Aramaic פּוֹן similarly marks a possibility but has a wider use than the Hebrew conjunction.\n\nRoot (2026-11-21): Kept under its own consonants פן as a particle with no root shown anywhere. A derivation from פנה 'turn' (pnh.json) is sometimes proposed but neither the form nor any cognate shows it, and Aramaic פּוֹן is a different particle. Cognates (2026-12-03): Ugaritic pn “lest” (Segert p. 198, KTU 1.114:12) added as possible, the reading being uncertain. Phoenician-Punic says “lest” with lm (Krahmalkov) and shows no pn."
 }
