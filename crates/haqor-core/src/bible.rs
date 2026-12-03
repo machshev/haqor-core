@@ -4558,6 +4558,114 @@ impl Bible {
             .optional()
     }
 
+    /// Every Haqor name entry of the person `entity_id` that is one of their
+    /// names, as id and JSON: Israel is also Jacob and Jeshurun. The name
+    /// the record goes by comes first, then its other names in the record's
+    /// order, then the rest in the order the text's spellings of the person
+    /// are listed. A gentilic tagged to its ancestor (Israelite on Israel)
+    /// is not one of their names, nor the Peshitta's spelling of a name with
+    /// a Hebrew entry. Where that leaves none, the one entry
+    /// [`Self::haqor_lexicon_name_for_entity`] gives.
+    pub fn haqor_lexicon_names_for_entity(
+        &self,
+        entity_id: i64,
+    ) -> rusqlite::Result<Vec<(String, String)>> {
+        let mut names = Vec::new();
+        for (id, name) in self.haqor_lexicon_names_of_person(entity_id)? {
+            if name_lang(&name) != Some("syc") && !self.name_is_gentilic(&name)? {
+                names.push((id, name));
+            }
+        }
+        if names.is_empty() {
+            return Ok(self
+                .haqor_lexicon_name_for_entity(entity_id)?
+                .into_iter()
+                .collect());
+        }
+        // The record's English names, the one it goes by first.
+        let mut english: Vec<String> = Vec::new();
+        if self.has_table("name_entity")? {
+            english.extend(
+                self.db
+                    .query_row(
+                        "SELECT name FROM data.name_entity WHERE entity_id = ?1",
+                        [entity_id],
+                        |row| row.get::<_, String>(0),
+                    )
+                    .optional()?,
+            );
+        }
+        if self.has_table("name_other")? {
+            english.extend(
+                self.db
+                    .prepare_cached(
+                        "SELECT name FROM data.name_other WHERE entity_id = ?1 ORDER BY ord",
+                    )?
+                    .query_map([entity_id], |row| row.get::<_, String>(0))?
+                    .collect::<rusqlite::Result<Vec<_>>>()?,
+            );
+        }
+        // The record's Hebrew spellings, by their letters, in its order.
+        let spellings: Vec<String> = if self.has_table("name_form")? {
+            self.db
+                .prepare_cached(
+                    "SELECT hebrew FROM data.name_form WHERE entity_id = ?1 ORDER BY ord",
+                )?
+                .query_map([entity_id], |row| row.get::<_, String>(0))?
+                .map(|h| h.map(|h| bare_letters(&h)))
+                .collect::<rusqlite::Result<_>>()?
+        } else {
+            Vec::new()
+        };
+        let rank = |name: &serde_json::Value| {
+            let field = |key: &str| name.get(key).and_then(|v| v.as_str()).unwrap_or("");
+            let by_english = english.iter().position(|e| e == field("english"));
+            let letters = bare_letters(field("name"));
+            let by_spelling = spellings.iter().position(|s| *s == letters);
+            (
+                by_english.unwrap_or(usize::MAX),
+                by_spelling.unwrap_or(usize::MAX),
+            )
+        };
+        // Stable, so equal ranks keep id order.
+        names.sort_by_key(|(_, name)| rank(name));
+        Ok(names
+            .into_iter()
+            .map(|(id, name)| (id, name.to_string()))
+            .collect())
+    }
+
+    /// Whether a Haqor name entry is a gentilic (Israelite, Levite): every
+    /// BDB entry it lists is an adjective of a people, or, listing none, its
+    /// English is one.
+    fn name_is_gentilic(&self, name: &serde_json::Value) -> rusqlite::Result<bool> {
+        let keys: Vec<String> = name
+            .get("bdb")
+            .cloned()
+            .and_then(|v| serde_json::from_value(v).ok())
+            .unwrap_or_default();
+        if keys.is_empty() || !self.has_table("lexicon_entry")? {
+            let english = name.get("english").and_then(|v| v.as_str()).unwrap_or("");
+            return Ok(["ite", "ites", "itess"]
+                .iter()
+                .any(|end| english.ends_with(end)));
+        }
+        let mut stmt = self
+            .db
+            .prepare_cached("SELECT pos FROM data.lexicon_entry WHERE key = ?1")?;
+        for key in &keys {
+            let pos: Option<String> = stmt
+                .query_row([key], |row| row.get(0))
+                .optional()?
+                .flatten();
+            let pos = pos.unwrap_or_default().replace(' ', "");
+            if !(pos.starts_with("adj") && pos.contains("gent")) {
+                return Ok(false);
+            }
+        }
+        Ok(true)
+    }
+
     /// The Haqor name entry for the word `surface` of the Hebrew text, which
     /// names the person `entity_id`: [`Self::haqor_lexicon_name_for_entity`],
     /// but only a name entry of the Hebrew text (not the Peshitta's: see
@@ -9362,6 +9470,34 @@ mod tests {
         // BDB's entries carry their keys, to tell the covered ones apart.
         let tree = bible.hebrew_bdb_by_root("אמר").unwrap();
         assert!(tree.iter().any(|e| e.key == "a.ea.aa"));
+    }
+
+    /// Israel's page gives each of his names, the one his record goes by
+    /// first, but not the gentilic Israelite nor the Peshitta's spellings.
+    #[test]
+    fn haqor_lexicon_names_of_israel() {
+        require_data!();
+        let bible = Bible::open(data_dir()).unwrap();
+        if !bible.has_table("haqor_lexicon_person").unwrap() {
+            eprintln!("skipping: data/haqor.db has no Haqor lexicon tables");
+            return;
+        }
+        let Some(israel) = bible
+            .haqor_lexicon_name_people("yexurwwn")
+            .unwrap()
+            .first()
+            .copied()
+        else {
+            eprintln!("skipping: data/haqor.db has no Jeshurun name entry");
+            return;
+        };
+        let ids: Vec<String> = bible
+            .haqor_lexicon_names_for_entity(israel)
+            .unwrap()
+            .into_iter()
+            .map(|(id, _)| id)
+            .collect();
+        assert_eq!(ids, ["yiceraa2eel", "ya3eaqob", "yexurwwn"]);
     }
 
     /// TIPNR tags one Deity on יהוה, אֱלֹהִים, אֲדֹנָי and more; the Yahweh
