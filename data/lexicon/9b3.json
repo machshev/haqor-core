@@ -3,7 +3,7 @@
   "root": "צבע",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "body",
     "clothing"
@@ -54,7 +54,9 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "ar-isba"
+        "ar-isba",
+        "uga-usba",
+        "gez-asbat"
       ],
       "greek": [
         {
@@ -107,7 +109,9 @@
       ],
       "lang": "arc",
       "cognate_ids": [
-        "ar-isba"
+        "ar-isba",
+        "uga-usba",
+        "gez-asbat"
       ]
     },
     {
@@ -132,7 +136,10 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "ar-sabagha"
+        "ar-sabagha",
+        "gez-sabha",
+        "mand-sba-dip",
+        "akk-sapu"
       ]
     },
     {
@@ -156,7 +163,10 @@
         }
       ],
       "cognate_ids": [
-        "ar-sabagha"
+        "ar-sabagha",
+        "gez-sabha",
+        "mand-sba-dip",
+        "akk-sapu"
       ]
     },
     {
@@ -210,7 +220,10 @@
       ],
       "lang": "arc",
       "cognate_ids": [
-        "ar-sabagha"
+        "ar-sabagha",
+        "gez-sabha",
+        "mand-sba-dip",
+        "akk-sapu"
       ]
     },
     {
@@ -238,7 +251,9 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "ar-isba"
+        "ar-isba",
+        "uga-usba",
+        "gez-asbat"
       ]
     },
     {
@@ -289,7 +304,10 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "ar-sabagha"
+        "ar-sabagha",
+        "gez-sabha",
+        "mand-sba-dip",
+        "akk-sapu"
       ]
     }
   ],
@@ -329,6 +347,121 @@
         "צ": "ṣ",
         "ע": "ġ"
       }
+    },
+    {
+      "id": "uga-usba",
+      "lang": "uga",
+      "form": "𐎜𐎕𐎁𐎓𐎚",
+      "translit": "uṣbʿt",
+      "gloss": "fingers",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ",
+        "ע": "ʿ"
+      },
+      "note": "Ugaritic keeps ʿ apart from ġ, and the finger has ʿ, as Arabic ʾiṣbaʿ does: the older sound is not the ġ of the dyeing words.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 180, §93 Glossary, uṣbʿt (read from the OCR)",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984",
+          "note": "“uṣbʿt /ʾuṣbaʿāt-/ or /-buʿ-/ (?) pl. ‘fingers’ (H. ʾeṣbaʿ, pl. ʾeṣbāʿōt, Syr. ṣebʿā, Arab. ʾiṣbaʿ, ʾuṣbaʿ)”; in the texts, KTU 1.4:IV:29–30 wykrkr uṣbʿth “and he twiddles his fingers”."
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Ugaritic 𐎜𐎕𐎁𐎓 (ủṣbʿ), noun: finger",
+          "url": "https://en.wiktionary.org/wiki/%F0%90%8E%9C%F0%90%8E%95%F0%90%8E%81%F0%90%8E%93"
+        }
+      ]
+    },
+    {
+      "id": "gez-asbat",
+      "lang": "gez",
+      "form": "አጽባዕት",
+      "translit": "ʾaṣbāʿt",
+      "gloss": "finger; toe; finger as a measure",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "Like the Biblical Aramaic word in Dan 2:41–42, Ge'ez uses it for the toes as well as the fingers.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "cols. 1283–1284, አጽባዕት (read from the OCR)",
+          "note": "“subst., f. et m., Pl. አጻብዕ … digitus, a) manus, Ex. 8, 15. 29, 12 … Dan. 5, 5; Matth. 23, 4; Luc. 11, 20 … b) pedis: Ex. 29, 20; Lev. 8, 23; 2 Reg. 21, 20 … Dan. 2, 41. 42 … c) quatenus usurpatur pro mensura: 3 Reg. 7, 9; Jer. 52, 21”."
+        }
+      ]
+    },
+    {
+      "id": "gez-sabha",
+      "lang": "gez",
+      "form": "ጸብኀ",
+      "translit": "ṣabḫa",
+      "gloss": "dip, immerse; dye",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "Ge'ez writes ḫ, not ʿ, as the last letter, so the dipping word stands apart from the finger (አጽባዕት, with ʿ), as Arabic ṣabaġa (ġ) stands apart from ʾiṣbaʿ.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "cols. 1281–1282, ጸብኀ (read from the OCR)",
+          "note": "“1) intingere, immergere, tingere, c. Acc. rei et በ vel ውስተ: Ruth 2, 14; Joh. 13, 26 … Matth. 26, 23; Marc. 14, 20; tingere alqd alqa re … Ex. 12, 22”; derivative ጸብኀ “embamma, jus, jusculum”, a sauce to dip in."
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Hebrew צבע, etymology",
+          "note": "Compares Geʿez ጸብኀ (ṣäbḫä, “to dip”)."
+        }
+      ]
+    },
+    {
+      "id": "mand-sba-dip",
+      "lang": "arc",
+      "form": "ࡑࡁࡀ",
+      "translit": "ṣba",
+      "gloss": "immerse, dip in; baptize; dye",
+      "relation": "cognate",
+      "note": "The Mandaic word for baptism (maṣbuta) is from this verb. It joins the two sides the Hebrew and Aramaic words have, dipping into liquid and dyeing.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 388, ṢBA II (read from the OCR)",
+          "note": "“to baptize, immerse, dip in; to dye”: PE uṣba lpihta DC 41. 262 “and he dipped the sacramental bread”; ṣibb DC 41:347 “he dipped it”; ṣiban Gy 153:4 “he baptized me”; DER. maṣbana, maṣbuta. Among its comparisons, Akkadian ṣibu, ṣibutum “to dye”."
+        }
+      ]
+    },
+    {
+      "id": "akk-sapu",
+      "lang": "akk",
+      "form": "ṣapû",
+      "translit": "ṣapû (ittaṣbi)",
+      "gloss": "soak; (adj.) soaked, drenched, dyed",
+      "relation": "possible",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "The sense fits the dipping and dyeing words, and the form ittaṣbi shows b, but the lemma is normally written with p, and Akkadian has lost the final guttural: possible, not sure.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000027100, ṣapû [soak] V",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000027100.html",
+          "note": "21 instances; meanings “soak”, “soaking”; forms ṣapû, ṣuppû, iṣappu, liṣpû, ittaṣbi."
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000035420, ṣapû [soaked] AJ",
+          "note": "“drenched; dyed; soaked”."
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Hebrew צבע, etymology",
+          "note": "Compares Akkadian ṣabû “to soak, to bathe”."
+        }
+      ]
     }
   ],
   "doctrine": [],

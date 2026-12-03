@@ -3,7 +3,7 @@
   "root": "שׂבע",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "food",
     "abundance"
@@ -102,7 +102,11 @@
         }
       ],
       "cognate_ids": [
-        "syc-sba"
+        "syc-sba",
+        "ar-shabia",
+        "akk-sebu",
+        "uga-sbc",
+        "mand-sba"
       ]
     },
     {
@@ -135,7 +139,11 @@
         }
       ],
       "cognate_ids": [
-        "syc-sba"
+        "syc-sba",
+        "ar-shabia",
+        "akk-sebu",
+        "uga-sbc",
+        "mand-sba"
       ]
     },
     {
@@ -168,7 +176,12 @@
         }
       ],
       "cognate_ids": [
-        "syc-sba"
+        "syc-sba",
+        "ar-shabia",
+        "akk-sebu",
+        "uga-sbc",
+        "mand-sba",
+        "phn-sba"
       ],
       "gender": "m"
     },
@@ -202,7 +215,11 @@
         }
       ],
       "cognate_ids": [
-        "syc-sba"
+        "syc-sba",
+        "ar-shabia",
+        "akk-sebu",
+        "uga-sbc",
+        "mand-sba"
       ],
       "gender": "f"
     },
@@ -234,7 +251,12 @@
         }
       ],
       "cognate_ids": [
-        "syc-sba"
+        "syc-sba",
+        "ar-shabia",
+        "akk-sebu",
+        "uga-sbc",
+        "mand-sba",
+        "phn-sba"
       ],
       "gender": "m"
     },
@@ -286,7 +308,11 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "syc-sba"
+        "syc-sba",
+        "ar-shabia",
+        "akk-sebu",
+        "uga-sbc",
+        "mand-sba"
       ]
     },
     {
@@ -310,7 +336,11 @@
         }
       ],
       "cognate_ids": [
-        "syc-sba"
+        "syc-sba",
+        "ar-shabia",
+        "akk-sebu",
+        "uga-sbc",
+        "mand-sba"
       ],
       "lang": "syc"
     },
@@ -335,7 +365,12 @@
         }
       ],
       "cognate_ids": [
-        "syc-sba"
+        "syc-sba",
+        "ar-shabia",
+        "akk-sebu",
+        "uga-sbc",
+        "mand-sba",
+        "phn-sba"
       ],
       "lang": "syc"
     }
@@ -358,6 +393,97 @@
         "ע": "ʿ"
       },
       "note": "Syriac samekh corresponds to Hebrew sin in this root."
+    },
+    {
+      "id": "ar-shabia",
+      "lang": "ar",
+      "form": "شَبِعَ",
+      "translit": "šabiʿa; ʾašbaʿa; šibʿ",
+      "gloss": "be satiated, have one's fill; (form IV) satisfy, fill; (šibʿ) what satisfies, plenty",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "Arabic š answers to Hebrew sin here. Lane gives the whole range of the Hebrew: the full stomach, feeding someone till he is full, and a land with plenty of herbage.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1496, شَبِعَ n21584, اشبعهُ n21586; p. 1497, شِبْعٌ n21588, شِبَعٌ n21589, شَبْعَانُ n21592",
+          "note": "“He was, or became, satiated, sated, or satisfied in stomach; شِبَعٌ being the contr. of جُوعٌ [hunger]”; form 4 “I fed him so that he became satiated”; شِبْعٌ “A thing that satiates one”; أَرْضٌ ذَاتُ شِبَعٍ “A land having abundance of herbage, and plenty”; شَبْعَانُ “Satiated, sated, or satisfied in stomach”."
+        }
+      ]
+    },
+    {
+      "id": "akk-sebu",
+      "lang": "akk",
+      "form": "šebû",
+      "translit": "šebû",
+      "gloss": "be(come) full, be sated, be satisfied; (D) satisfy, give one's fill; (adj.) sated",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000031780, šebû [be(come) full] V",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000031780.html",
+          "note": "729 instances; senses “be satisfied”, “be(come) sated with”, “fill with (food)”, “give (animals) their fill (to eat, drink)”, “satisfaction”; forms lušbi, ušabbû."
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000058250, šebû [satisfied] AJ",
+          "note": "“sated; satisfied”."
+        }
+      ]
+    },
+    {
+      "id": "uga-sbc",
+      "lang": "uga",
+      "form": "𐎌𐎁𐎓",
+      "translit": "šbʿ",
+      "gloss": "be sated (with wine); (noun) satiety",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 201, §93 Glossary, /š-b-ʿ/ and šbʿ (read from the OCR)",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984",
+          "note": "“/š-b-ʿ/: šbʿ perf. 1.17:I:31 ‘to be satiated (with wine), drunk’ (cf. H. śābaʿ, tiśbaʿ, Syr. sbaʿ, Arab. šabiʿa, Akkad. šebû)”; “šbʿ 1.114:3, 16 ‘satiety’ (H. śōbaʿ, cf. lāśōbaʿ Exod 16:3)”."
+        }
+      ]
+    },
+    {
+      "id": "phn-sba",
+      "lang": "phn",
+      "form": "𐤔𐤁𐤏",
+      "translit": "šbʿ",
+      "gloss": "plenty, abundance",
+      "relation": "cognate",
+      "note": "Azatiwada of Karatepe boasts that in his days the Danunians had plenty and never knew famine: the noun of fullness set against hunger, as with שָׂבָע in Gen 41.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 453, ŠBʿ I (read from the OCR)",
+          "note": "“ŠBʿ I [Heb. śābāʿ] n.m. PLENTY, ABUNDANCE”: KAI 26 A II 7/9 (Ph) wkn bkl ymty šbʿ wmnʿm, “Throughout my time the Danunians and the entire Vale of Adana enjoyed plenty, prosperity …”; A II 15/17 šbʿ wmnʿm wbl kn mtm ldnnym, “plenty and prosperity, yea, the Danunians never knew famine in my time”; A III 7 bʿlt šbʿ wtrš, “possessor of plenty and wine”."
+        }
+      ]
+    },
+    {
+      "id": "mand-sba",
+      "lang": "arc",
+      "form": "ࡎࡁࡀ",
+      "translit": "sba",
+      "gloss": "have enough, be satiated, surfeited; (pael) satiate",
+      "relation": "cognate",
+      "note": "Mandaic, like Syriac, writes samekh for the Hebrew sin.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 316, SBA (read from the OCR)",
+          "note": "“to have enough, be satiated, surfeited”: mn kupna sba DC 34 “its hunger was sated”; nisimta mlat usbat DC 48 “the soul was filled and satisfied”; pael sabath Gy 218:1 “thou didst satiate him”; derivative saba 2 “full, satisfying”."
+        }
+      ]
     }
   ],
   "doctrine": [],

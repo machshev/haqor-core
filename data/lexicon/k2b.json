@@ -2,7 +2,7 @@
   "id": "k2b",
   "root": "כאב",
   "status": "draft",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "gloss": "ache, cause pain",
   "summary": "Flesh aches after injury and the heart aches in sorrow. The verb can also describe what causes that hurt, from a thorn to words that break a person’s spirit.",
   "words": [
@@ -40,7 +40,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-pain"
+        "arc-pain",
+        "ar-kaiba"
       ]
     },
     {
@@ -75,6 +76,9 @@
                   "ref": "Pro.14.13",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-kaiba"
               ]
             }
           ]
@@ -107,7 +111,8 @@
       "pos": "noun",
       "gloss": "pain, grief",
       "cognate_ids": [
-        "arc-pain"
+        "arc-pain",
+        "ar-kaiba"
       ],
       "bdb": [
         "k.ac.ab"
@@ -136,7 +141,8 @@
       "gloss": "suffer",
       "lang": "syc",
       "cognate_ids": [
-        "arc-pain"
+        "arc-pain",
+        "ar-kaiba"
       ],
       "stems": [
         {
@@ -243,6 +249,26 @@
         {
           "source": "jastrow-1903",
           "locator": "K00007, Targums of Isaiah 65:14 and Psalm 69:30"
+        }
+      ]
+    },
+    {
+      "id": "ar-kaiba",
+      "lang": "ar",
+      "form": "كَئِبَ",
+      "translit": "kaʾiba; ʾakʾaba; kaʾīb",
+      "gloss": "be broken in spirit by grief, be sorrowful; (form IV) cause to grieve",
+      "relation": "cognate",
+      "note": "Arabic keeps the inward side only, grief that breaks the spirit; it has no bodily ache. It goes with the heart that aches even in laughter (Pro 14:13) and the aching heart of Isa 65:14, not with the pain of a wound or a thorn.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2581, كَئِبَ n36495, اكأبهُ n36496, كَئِيبٌ n36501",
+          "note": "“He was in an evil state, and broken [in spirit] by grief, or mourning; … he was in grief, unhappy, sorrowful, or sad”; form 4 “He caused him to grieve, or mourn, or to be unhappy, sorrowful, or sad”; كَئِيبٌ “A man in an evil state, and broken [in spirit] by grief”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM001190 kʾb [grieve] V, ARB031457 kay^iba [sad]"
         }
       ]
     }
