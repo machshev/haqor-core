@@ -3,7 +3,7 @@
   "root": "רחל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "gloss": "ewe",
   "summary": "An adult female sheep. Jacob distinguishes his ewes from the rams sent to Esau.",
   "words": [
@@ -26,6 +26,9 @@
               "ref": "Gen.32.15",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-t00515"
           ]
         }
       ],
@@ -34,6 +37,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-t00515",
+      "lang": "arc",
+      "form": "רְחֵלָא",
+      "translit": "rḥlʾ",
+      "gloss": "ewe, sheep",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רְחֵלָא (T00515), Targum Jonathan on Isaiah 53:7"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

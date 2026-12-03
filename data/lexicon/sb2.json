@@ -3,7 +3,7 @@
   "root": "סבא",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "drink to excess, drunkards",
   "summary": "To indulge in drink. The participle names the rebellious son a drunkard alongside the charge of gluttony.",
   "words": [
@@ -28,6 +28,9 @@
                   "ref": "Deu.21.20",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-o00029"
               ]
             }
           ]
@@ -80,6 +83,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-o00029",
+      "lang": "arc",
+      "form": "סְבָא",
+      "translit": "sbʾ",
+      "gloss": "to drink freely",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְבָא (O00029), Onkelos Deuteronomy 21:20"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

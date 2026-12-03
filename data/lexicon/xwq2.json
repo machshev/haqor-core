@@ -3,7 +3,7 @@
   "root": "שוקא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "street, marketplace",
   "summary": "A public space for travel or trade where others can see what a person does.",
   "words": [
@@ -42,11 +42,29 @@
               "ref": "Mat.23.7",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-u00525"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-u00525",
+      "lang": "arc",
+      "form": "שׁוּקָא",
+      "translit": "šwqʾ",
+      "gloss": "market, open place, street",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שׁוּקָא II (U00525), Aramaic Targum to Proverbs 1:20"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

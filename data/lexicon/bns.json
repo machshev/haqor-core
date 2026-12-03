@@ -3,7 +3,7 @@
   "root": "בנס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "become angry",
   "summary": "To be stirred to anger. The king reacts furiously when the court specialists cannot tell him his dream.",
   "words": [
@@ -29,6 +29,9 @@
                   "ref": "Dan.2.12",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-b00962"
               ]
             }
           ]
@@ -36,6 +39,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-b00962",
+      "lang": "arc",
+      "form": "בְּנַס",
+      "translit": "bns",
+      "gloss": "to be angry, agitated",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בְּנַס (B00962), Targum Jonathan on Genesis 40:2"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "תיש",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "gloss": "he-goat",
   "summary": "An adult male goat. Jacob distinguishes the he-goats from the she-goats he sends to Esau.",
   "words": [
@@ -26,6 +26,9 @@
               "ref": "Gen.32.15",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-v00516"
           ]
         }
       ],
@@ -34,6 +37,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-v00516",
+      "lang": "arc",
+      "form": "תְּיָשָׁא",
+      "translit": "tyšʾ",
+      "gloss": "he-goat; wether",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תְּיָשָׁא (V00516), Aramaic Targum to Proverbs 30:31"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

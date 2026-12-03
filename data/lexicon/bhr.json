@@ -3,7 +3,7 @@
   "root": "בהר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "bright spot",
   "summary": "A conspicuous light patch of skin. The priest examines its color, its depth and the hair within it when deciding how to classify it.",
   "words": [
@@ -65,6 +65,9 @@
               "ref": "Lev.14.56",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-b00195"
           ]
         }
       ]
@@ -181,6 +184,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-b00195",
+      "lang": "arc",
+      "form": "בַּהַרְתָּא",
+      "translit": "bhrtʾ",
+      "gloss": "bright white spot on the skin",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בַּהַרְתָּא (B00195), Onkelos Leviticus 13:2"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "נהק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "bray",
   "summary": "The cry of a wild donkey, also used of people calling out from the bushes.",
   "words": [
@@ -32,6 +32,9 @@
                   "ref": "Job.30.7",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-n00278"
               ]
             }
           ]
@@ -39,6 +42,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-n00278",
+      "lang": "arc",
+      "form": "נְהַק",
+      "translit": "nhq",
+      "gloss": "to bray",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְהַק (N00278), Aramaic Targum to Job 24:12"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

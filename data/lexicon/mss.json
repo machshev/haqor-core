@@ -3,7 +3,7 @@
   "root": "מסס",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "psalms-21-30"
   ],
@@ -71,6 +71,9 @@
                   "ref": "Isa.10.18",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-m01979"
               ]
             }
           ]
@@ -138,12 +141,44 @@
               "ref": "Psa.58.9",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-m01825"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-m01825",
+      "lang": "arc",
+      "form": "מַסָּא",
+      "translit": "msʾ",
+      "gloss": "melting",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מַסָּא I (M01825)"
+        }
+      ]
+    },
+    {
+      "id": "arc-m01979",
+      "lang": "arc",
+      "form": "מְסַס",
+      "translit": "mss",
+      "gloss": "to melt, dissolve",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מְסַס (M01979), Targum Jonathan on II Samuel 17:10"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Physical melting supplies the image of failing courage. The similar noun for testing has separate evidence under nasah."
 }

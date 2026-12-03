@@ -1,5 +1,20 @@
 {
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-v00855",
+      "lang": "arc",
+      "form": "תְּפַר",
+      "translit": "tpr",
+      "gloss": "to join; to sew, mend",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תְּפַר (V00855)"
+        }
+      ]
+    }
+  ],
   "created": "2026-11-20",
   "doctrine": [],
   "gloss": "sew, stitch together",
@@ -11,7 +26,7 @@
   "tags": [
     "clothing"
   ],
-  "updated": "2026-11-20",
+  "updated": "2026-12-03",
   "words": [
     {
       "gloss": "sew",
@@ -32,7 +47,10 @@
                   "role": "defining"
                 }
               ],
-              "gloss": "sew together"
+              "gloss": "sew together",
+              "cognate_ids": [
+                "arc-v00855"
+              ]
             }
           ],
           "stem": "qal"

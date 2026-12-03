@@ -3,7 +3,7 @@
   "root": "נכס",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "riches, possessions",
   "summary": "Property of value. Joshua speaks of the returning tribes’ riches alongside their livestock, metals and clothing. The Lamb is the one slaughtered, נכִֿיסָא (Rev 5:6, 12).",
   "words": [
@@ -102,6 +102,9 @@
                   "ref": "Luk.15.30",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-n00838"
               ]
             }
           ]
@@ -144,6 +147,9 @@
               "ref": "Act.8.32",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-n00838"
           ]
         }
       ]
@@ -181,7 +187,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-n00838",
+      "lang": "arc",
+      "form": "נִכְסָא",
+      "translit": "nksʾ",
+      "gloss": "slaughter; slaughtering",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נִכְסָא (N00838), Targum Jonathan on Isaiah 34:6"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Syriac added 2026-12-01 for Revelation: נכִֿיסָא “slaughtered” (SEDRA lexeme 3538, root 1177 נכס; Rev 5:12, 5:6)."
 }

@@ -3,7 +3,7 @@
   "root": "דיתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "ink",
   "summary": "The writing fluid used to put words on a surface. Paul likens the Corinthians to a letter written on hearts by the Spirit of God and invokes ink as the ordinary means of writing.",
   "words": [
@@ -23,11 +23,29 @@
               "ref": "2Co.3.3",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-d00545"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-d00545",
+      "lang": "arc",
+      "form": "דְּיוּתָא",
+      "translit": "dywtʾ",
+      "gloss": "ink",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דְּיוּתָא (D00545), Targum Jonathan on Jeremiah 36:18"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "חדד",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-03",
   "gloss": "sharp",
   "summary": "חַדָּה is sharp or pointed, describing the tongue of violent enemies.",
   "words": [
@@ -27,6 +27,9 @@
             {
               "ref": "Pro.5.4"
             }
+          ],
+          "cognate_ids": [
+            "arc-h00176"
           ]
         }
       ]
@@ -55,6 +58,9 @@
                 {
                   "ref": "Ezk.21.15"
                 }
+              ],
+              "cognate_ids": [
+                "arc-h00176"
               ]
             }
           ]
@@ -83,5 +89,21 @@
       ]
     }
   ],
-  "note": "Drafted for Psalm 57 coverage."
+  "note": "Drafted for Psalm 57 coverage.",
+  "cognates": [
+    {
+      "id": "arc-h00176",
+      "lang": "arc",
+      "form": "חֲדַד",
+      "translit": "ḥdd",
+      "gloss": "to be sharp, pointed",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲדַד (H00176), Aramaic Targum to Job 41:22"
+        }
+      ]
+    }
+  ]
 }

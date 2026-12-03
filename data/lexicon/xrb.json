@@ -3,7 +3,7 @@
   "root": "שרב",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "scorching heat, parched ground",
   "summary": "The heat that afflicts travelers or the heated ground itself. In the promise of restoration the parched ground becomes a pool.",
   "words": [
@@ -29,6 +29,9 @@
               "ref": "Isa.49.10",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-u01914"
           ]
         }
       ]
@@ -100,6 +103,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-u01914",
+      "lang": "arc",
+      "form": "שְׁרַב",
+      "translit": "šrb",
+      "gloss": "heat of the sun, dry heat",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁרַב (U01914), Targum Jonathan on Isaiah 4:6"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

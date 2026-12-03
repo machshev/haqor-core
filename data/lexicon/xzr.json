@@ -3,7 +3,7 @@
   "root": "שזר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "gloss": "twist together",
   "summary": "To twist strands into yarn, as in the fine linen used for the dwelling.",
   "words": [
@@ -40,6 +40,9 @@
                   "ref": "Exo.39.29",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-u00606"
               ]
             }
           ]
@@ -47,6 +50,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-u00606",
+      "lang": "arc",
+      "form": "שְׁזַר",
+      "translit": "šzr",
+      "gloss": "to twist",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁזַר (U00606), Onkelos Exodus 26:1"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

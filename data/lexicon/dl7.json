@@ -3,7 +3,7 @@
   "root": "דלח",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "stir up water",
   "summary": "To churn water and make it muddy. Pharaoh is likened to a creature that disturbs the rivers with its feet.",
   "words": [
@@ -29,6 +29,9 @@
                   "ref": "Ezk.32.13",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-d00825"
               ]
             }
           ]
@@ -120,6 +123,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-d00825",
+      "lang": "arc",
+      "form": "דְּלַח",
+      "translit": "dlḥ",
+      "gloss": "to stir up, make turbid",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דְּלַח (D00825), Targum Jonathan on Isaiah 30:14"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "קרצ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "tags": [
     "psalm-35"
   ],
@@ -39,6 +39,9 @@
                   "ref": "Job.33.6",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-s02142"
               ]
             }
           ]
@@ -118,7 +121,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-s02142",
+      "lang": "arc",
+      "form": "קְרַץ",
+      "translit": "qrṣ",
+      "gloss": "to bite, pinch, sting",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קְרַץ I (S02142)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Drafted for Psalm 35 coverage."
 }

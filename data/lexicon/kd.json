@@ -3,7 +3,7 @@
   "root": "כד",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "when, while",
   "summary": "Locates the action of one clause in relation to the time or circumstances of another.",
   "words": [
@@ -582,11 +582,29 @@
               "ref": "Mat.28.17",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-k00098"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-k00098",
+      "lang": "arc",
+      "form": "כַּד",
+      "translit": "kd",
+      "gloss": "when, as, as though",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כַּד I (K00098), Onkelos Exodus 17:11"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

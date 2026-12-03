@@ -3,7 +3,7 @@
   "root": "טבל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "dip, turban",
   "summary": "To immerse something in a liquid. Joseph’s brothers dip his tunic in the blood of a goat. Ezekiel also describes the hanging turbans worn by Babylonian officers.",
   "words": [
@@ -25,6 +25,9 @@
                   "ref": "Gen.37.31",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-i00063"
               ]
             }
           ]
@@ -58,6 +61,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-i00063",
+      "lang": "arc",
+      "form": "טְבַל",
+      "translit": "ṭbl",
+      "gloss": "to dip",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "טְבַל (I00063), Onkelos Leviticus 9:9"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

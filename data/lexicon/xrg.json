@@ -3,7 +3,7 @@
   "root": "שרג",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "lamp; (ethpalpal) be carried away by fancies",
   "summary": "A light set where it can illuminate a house, or an image for the eye giving light to the body. The doubled verb is to be carried away by fancies: the men who in dreams indulge in fantasies and defile the flesh.",
   "words": [
@@ -30,6 +30,9 @@
               "ref": "Mat.12.20",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-u01926"
           ]
         }
       ]
@@ -66,7 +69,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-u01926",
+      "lang": "arc",
+      "form": "שְׁרָגָא",
+      "translit": "šrgʾ",
+      "gloss": "light, lamp, lantern",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁרָגָא (U01926), Aramaic Targum to Psalms 119:105"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The verb שרגרג (Jud 1:8, SEDRA lexeme 3320, used once) was added 2026-12-01 for Jude; SEDRA files it under this root and glosses it imagine. Payne Smith gives the root as to be dim, of the eyes, and to give light, the aphel to dazzle, and the ethpalpal to have the sight dim or confused, to imagine, dream; so the fancies may be sight dazzled as by a light. The link to the lamp is marked unclear and the word is kept here, as SEDRA has it. The lemma is SEDRA’s unpointed form."
 }

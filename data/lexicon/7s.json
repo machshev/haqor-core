@@ -3,7 +3,7 @@
   "root": "חס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "far be it",
   "summary": "An exclamation rejecting an outcome, as Peter protests the prediction of Jesus’ death.",
   "words": [
@@ -22,11 +22,29 @@
               "ref": "Mat.16.22",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-h01329"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-h01329",
+      "lang": "arc",
+      "form": "חַס",
+      "translit": "ḥs",
+      "gloss": "far from him!",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חַס ² (H01329), Onkelos Genesis 44:7"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "שרק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "whistle, hiss",
   "summary": "A high-pitched call heard among the flocks. Deborah’s song asks why Reuben stayed to listen at the sheepfolds. Hezekiah uses שְׁרֵקָה for a hiss of derision at Judah and Jerusalem.",
   "words": [
@@ -50,6 +50,9 @@
                   "ref": "1Ki.9.8",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-u02021"
               ]
             }
           ]
@@ -114,6 +117,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-u02021",
+      "lang": "arc",
+      "form": "שְׁרַק",
+      "translit": "šrq",
+      "gloss": "to hiss, whistle; to quack",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁרַק (U02021), Aramaic Targum to Lamentations 2:15"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

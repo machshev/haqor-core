@@ -3,7 +3,7 @@
   "root": "טינ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "clay",
   "summary": "Earth used to make pottery. The iron mixed with clay in the statue's feet illustrates a divided kingdom.",
   "words": [
@@ -30,6 +30,9 @@
               "ref": "Dan.2.43",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-i00389"
           ]
         }
       ]
@@ -61,11 +64,29 @@
               "ref": "Jhn.9.15",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-i00389"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-i00389",
+      "lang": "arc",
+      "form": "טִין",
+      "translit": "ṭyn",
+      "gloss": "mud, clay",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "טִין ² (I00389), Targum Jonathan on Ezekiel 13:11"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

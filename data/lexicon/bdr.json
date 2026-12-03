@@ -3,7 +3,7 @@
   "root": "בדר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "scatter",
   "summary": "To disperse in different directions. The order to fell the great tree includes scattering its fruit.",
   "words": [
@@ -29,6 +29,9 @@
                   "ref": "Dan.4.11",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-b00160"
               ]
             }
           ]
@@ -62,6 +65,9 @@
                   "ref": "Mat.25.26",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-b00160"
               ]
             }
           ]
@@ -86,6 +92,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-b00160",
+      "lang": "arc",
+      "form": "בְּדַר",
+      "translit": "bdr",
+      "gloss": "to scatter, strew",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בְּדַר (B00160), Aramaic Targum to Psalms 68:31"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

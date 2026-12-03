@@ -3,7 +3,7 @@
   "root": "בסר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "unripe grape",
   "summary": "Fruit the vine loses before it ripens. The image stands beside the olive dropping its blossom.",
   "words": [
@@ -45,6 +45,9 @@
               "ref": "Act.13.41",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-m00092"
           ]
         }
       ]
@@ -108,6 +111,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-m00092",
+      "lang": "arc",
+      "form": "מְבַסְרָנָא",
+      "translit": "mbsrnʾ",
+      "gloss": "despiser; haughty",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מְבַסְרָנָא (M00092), Aramaic Targum to Psalms 68:17"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

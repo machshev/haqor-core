@@ -3,7 +3,7 @@
   "root": "ענש",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "impose a fine",
   "summary": "To exact a payment for harm. In the case described the judges oversee the amount due.",
   "words": [
@@ -28,6 +28,9 @@
                   "ref": "Exo.21.22",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-p01017"
               ]
             }
           ]
@@ -97,6 +100,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-p01017",
+      "lang": "arc",
+      "form": "עֲנַשׁ",
+      "translit": "ʿnš",
+      "gloss": "to punish, fine",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עֲנַשׁ (P01017)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

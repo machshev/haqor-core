@@ -3,7 +3,7 @@
   "root": "סער",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "storm",
   "summary": "סַעַר is a storm or tempest that sweeps violently.",
   "words": [
@@ -159,6 +159,9 @@
                   "ref": "Mat.25.43",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-o01294"
               ]
             }
           ]
@@ -192,6 +195,9 @@
               "ref": "Luk.19.44",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-o01287"
           ]
         },
         {
@@ -237,5 +243,35 @@
       ]
     }
   ],
-  "note": "Drafted for Psalm 55 coverage."
+  "note": "Drafted for Psalm 55 coverage.",
+  "cognates": [
+    {
+      "id": "arc-o01294",
+      "lang": "arc",
+      "form": "סְעַר",
+      "translit": "sʿr",
+      "gloss": "to visit, examine",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְעַר (O01294), Targum Jonathan on I Kings 9:12"
+        }
+      ]
+    },
+    {
+      "id": "arc-o01287",
+      "lang": "arc",
+      "form": "סְעוֹרָא",
+      "translit": "sʿwrʾ",
+      "gloss": "visitation",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְעוֹרָא (O01287), Onkelos Numbers 16:29"
+        }
+      ]
+    }
+  ]
 }

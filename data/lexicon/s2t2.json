@@ -3,7 +3,7 @@
   "root": "סאתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "measure",
   "summary": "A container or quantity for measuring dry goods.",
   "words": [
@@ -26,11 +26,29 @@
               "ref": "Mat.13.33",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-o00023"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-o00023",
+      "lang": "arc",
+      "form": "סָאתָא",
+      "translit": "sʾtʾ",
+      "gloss": "S’ah; measure",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סָאתָא I (O00023), Targum Jonathan on Isaiah 27:8"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "פשח",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "tear apart",
   "summary": "To tear someone to pieces. After likening his pursuer to a bear or a lion in hiding, the speaker describes being pulled apart and left desolate.",
   "words": [
@@ -33,6 +33,9 @@
                   "role": "example",
                   "note": "The preceding verse introduces the lurking bear and lion."
                 }
+              ],
+              "cognate_ids": [
+                "arc-q02062"
               ]
             }
           ]
@@ -58,6 +61,9 @@
                   "ref": "Act.23.10",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-q02062"
               ]
             }
           ]
@@ -65,6 +71,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-q02062",
+      "lang": "arc",
+      "form": "פְּשַׁח",
+      "translit": "pšḥ",
+      "gloss": "to split, tear off, strip",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּשַׁח (Q02062), Targum Jonathan on I Samuel 15:33"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

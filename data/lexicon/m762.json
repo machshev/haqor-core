@@ -3,7 +3,7 @@
   "root": "מחטא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "needle",
   "summary": "A sewing implement with a small eye through which thread passes.",
   "words": [
@@ -22,11 +22,29 @@
               "ref": "Mat.19.24",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-m00851"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-m00851",
+      "lang": "arc",
+      "form": "מַחֲטָא",
+      "translit": "mḥṭʾ",
+      "gloss": "needle, pin",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מַחֲטָא (M00851), Targum Jonathan on Exodus 21:6"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

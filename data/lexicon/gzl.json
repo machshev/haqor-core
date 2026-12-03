@@ -3,7 +3,7 @@
   "root": "גזל",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "rob, tear away",
   "summary": "The verb describes seizing property by force or fraud. Micah uses it of rulers who strip the skin from the very people they govern.",
   "words": [
@@ -31,6 +31,9 @@
                 {
                   "ref": "Psa.62.11"
                 }
+              ],
+              "cognate_ids": [
+                "arc-c00559"
               ]
             },
             {
@@ -42,6 +45,9 @@
                   "ref": "Mic.3.2",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-c00559"
               ]
             }
           ]
@@ -168,5 +174,21 @@
     }
   ],
   "doctrine": [],
-  "note": "Drafted for Psalm 62 coverage."
+  "note": "Drafted for Psalm 62 coverage.",
+  "cognates": [
+    {
+      "id": "arc-c00559",
+      "lang": "arc",
+      "form": "גְּזַל",
+      "translit": "gzl",
+      "gloss": "to tear away, rob",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גְּזַל I (C00559), Onkelos Leviticus 5:23"
+        }
+      ]
+    }
+  ]
 }

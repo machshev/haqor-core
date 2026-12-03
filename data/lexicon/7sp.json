@@ -3,7 +3,7 @@
   "root": "חספ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "form in flakes, earthenware",
   "summary": "Describes the fine substance left on the ground when the dew lifts, compared with frost. Aramaic חֲסַף names the brittle material mixed with iron in the statue’s feet.",
   "words": [
@@ -77,6 +77,9 @@
               "ref": "Dan.2.45",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-h01406"
           ]
         }
       ]
@@ -98,11 +101,29 @@
               "ref": "2Co.4.7",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-h01406"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-h01406",
+      "lang": "arc",
+      "form": "חֲסַף",
+      "translit": "ḥsp",
+      "gloss": "rough clay; clay vessel",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲסַף II (H01406), Onkelos Leviticus 11:33"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

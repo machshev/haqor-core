@@ -3,7 +3,7 @@
   "root": "טפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "flood, overflow",
   "summary": "The inundation in Noah’s day that overtook those outside the ark. The verb is to overflow or be flooded: through the waters the world of that time was flooded and perished.",
   "words": [
@@ -26,6 +26,9 @@
               "ref": "Mat.24.39",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-i00207"
           ]
         }
       ]
@@ -64,7 +67,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-i00207",
+      "lang": "arc",
+      "form": "טוֹפָנָא",
+      "translit": "ṭwpnʾ",
+      "gloss": "flood",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "טוֹפָנָא (I00207), Onkelos Genesis 6:17"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The verb (2Pe 3:6, SEDRA lexeme 1213, written טופ there) was added 2026-12-01 with the 2 Peter review’s lemma טָפֿ. Hebrew צוּף “flow over” (Deu 11:4; Lam 3:54) is a lead for the root; the letters do not correspond regularly and it is not checked."
 }

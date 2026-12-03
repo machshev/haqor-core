@@ -3,7 +3,7 @@
   "root": "שלפ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "gloss": "draw out",
   "summary": "To pull a weapon from its sheath. The angel stands in Balaam’s path holding a drawn sword.",
   "words": [
@@ -32,6 +32,9 @@
                   "ref": "Num.22.31",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-u01371"
               ]
             }
           ]
@@ -39,6 +42,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-u01371",
+      "lang": "arc",
+      "form": "שְׁלַף",
+      "translit": "šlp",
+      "gloss": "to loosen, take off, pull, draw a sword",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁלַף (U01371), Targum Jonathan on Hosea 4:11"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

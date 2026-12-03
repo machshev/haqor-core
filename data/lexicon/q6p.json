@@ -3,7 +3,7 @@
   "root": "קטפ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "pluck",
   "summary": "To take part of a crop by hand. A traveler may pluck ears of standing grain in a neighbor’s field.",
   "words": [
@@ -28,6 +28,9 @@
                   "ref": "Deu.23.26",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-s00811"
               ]
             }
           ]
@@ -53,6 +56,9 @@
                   "ref": "Luk.6.44",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-s00811"
               ]
             }
           ]
@@ -60,6 +66,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-s00811",
+      "lang": "arc",
+      "form": "קְטַף",
+      "translit": "qṭp",
+      "gloss": "to cut, break off, pluck",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קְטַף I (S00811), Onkelos Leviticus 25:11"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

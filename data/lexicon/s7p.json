@@ -3,7 +3,7 @@
   "root": "סחפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "sweep away",
   "summary": "To carry off by force. A driving rain that leaves nothing to eat illustrates oppression of the poor.",
   "words": [
@@ -28,6 +28,9 @@
                   "ref": "Pro.28.3",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-o00462"
               ]
             }
           ]
@@ -84,6 +87,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-o00462",
+      "lang": "arc",
+      "form": "סְחַף",
+      "translit": "sḥp",
+      "gloss": "to sweep away; to reject, despise",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְחַף I (O00462), Aramaic Targum to Proverbs 3:34"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

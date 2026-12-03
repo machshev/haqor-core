@@ -3,7 +3,7 @@
   "root": "עובא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "lap, bosom",
   "summary": "The space against the front of the body. A measure is poured into people's laps, and Lazarus is received at Abraham's bosom.",
   "words": [
@@ -22,6 +22,9 @@
               "ref": "Luk.6.38",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-p00174"
           ]
         },
         {
@@ -37,11 +40,29 @@
               "ref": "Luk.16.23",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-p00174"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-p00174",
+      "lang": "arc",
+      "form": "עוּבָּא",
+      "translit": "ʿwbʾ",
+      "gloss": "bosom; lap",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עוּבָּא (P00174), Targum Jonathan on Deuteronomy 13:7"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

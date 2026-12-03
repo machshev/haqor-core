@@ -3,7 +3,7 @@
   "root": "מלג",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "pluck",
   "summary": "To pick ears of standing grain by hand.",
   "words": [
@@ -26,6 +26,9 @@
                   "ref": "Mat.12.1",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-m01487"
               ]
             }
           ]
@@ -33,6 +36,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-m01487",
+      "lang": "arc",
+      "form": "מְלַג",
+      "translit": "mlg",
+      "gloss": "to pluck",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מְלַג (M01487)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

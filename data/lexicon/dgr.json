@@ -3,7 +3,7 @@
   "root": "דגר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "brood, gather young",
   "summary": "To shelter a brood. The nesting creature hatches its young and gathers them in its shade.",
   "words": [
@@ -28,6 +28,9 @@
                   "ref": "Isa.34.15",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-d00120"
               ]
             }
           ]
@@ -35,6 +38,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-d00120",
+      "lang": "arc",
+      "form": "דְּגַר",
+      "translit": "dgr",
+      "gloss": "to brood",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דְּגַר I (D00120), Aramaic Targum to Job 39:14"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

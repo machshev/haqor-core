@@ -3,7 +3,7 @@
   "root": "חלי",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "sweet",
   "summary": "Sweet to the taste. James sets sweet water against bitter and salt water, and John finds the little scroll sweet as honey in his mouth though it makes his belly bitter.",
   "words": [
@@ -30,12 +30,45 @@
               "ref": "Rev.10.10",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-h01029",
+            "arc-h01030"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-h01029",
+      "lang": "arc",
+      "form": "חֲלִי",
+      "translit": "ḥly",
+      "gloss": "to be soft, sweet",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲלִי (H01029), Aramaic Targum to Proverbs 27:7"
+        }
+      ]
+    },
+    {
+      "id": "arc-h01030",
+      "lang": "arc",
+      "form": "חָלֵי",
+      "translit": "ḥly",
+      "gloss": "sweet",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חָלֵי (H01030), Targum Jerusalem, Genesis 49:21"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Cognates not yet gathered."
 }

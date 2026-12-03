@@ -3,7 +3,7 @@
   "root": "רחש",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "well up, cooking pan",
   "summary": "The verb describes the heart welling up with a good word. The noun מַרְחֶשֶׁת names a pan for a grain offering. Its connection with the verb is uncertain.",
   "words": [
@@ -79,12 +79,30 @@
               "ref": "Act.11.6",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-t00543"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-t00543",
+      "lang": "arc",
+      "form": "רְחֵשׁ",
+      "translit": "rḥš",
+      "gloss": "a creeping thing, reptile",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רְחֵשׁ (T00543), Onkelos Genesis 1:20"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Drafted for coverage of Psa.45.2; cognate research remains open."
 }

@@ -3,7 +3,7 @@
   "root": "חל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "vinegar, dust",
   "summary": "One noun names the sour drink offered at the crucifixion. The other denotes the dust the disciples are to shake off their feet. Their relationship is unclear.",
   "words": [
@@ -27,6 +27,9 @@
               "ref": "Mat.27.48",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-h00962"
           ]
         }
       ]
@@ -72,6 +75,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-h00962",
+      "lang": "arc",
+      "form": "חָלָא",
+      "translit": "ḥlʾ",
+      "gloss": "vinegar",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חָלָא III (H00962), Onkelos Numbers 6:3"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

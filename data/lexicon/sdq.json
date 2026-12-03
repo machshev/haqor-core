@@ -3,7 +3,7 @@
   "root": "סדק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "tear, split",
   "summary": "The verb describes the heavens being torn open at Jesus’ baptism. The noun names the rip in a garment that a new patch can make worse.",
   "words": [
@@ -47,11 +47,29 @@
               "ref": "Mrk.2.21",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-o00194"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-o00194",
+      "lang": "arc",
+      "form": "סְדַק",
+      "translit": "sdq",
+      "gloss": "to cleave, tear apart",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְדַק (O00194), Targum Jonathan on I Kings 11:30"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

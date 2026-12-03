@@ -3,7 +3,7 @@
   "root": "אכמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "black",
   "summary": "The dark color set against white when Jesus speaks of changing a hair.",
   "words": [
@@ -22,11 +22,29 @@
               "ref": "Mat.5.36",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-a00649"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-a00649",
+      "lang": "arc",
+      "form": "אוּכְמָא",
+      "translit": "ʾwkmʾ",
+      "gloss": "black color, darkness; distress",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אוּכְמָא (A00649), Targum Jonathan on Leviticus 22:22"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

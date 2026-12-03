@@ -3,7 +3,7 @@
   "root": "אלא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "but, except, wail",
   "summary": "The conjunction introduces a contrast, condition, or exception. The verb and noun describe mourning aloud. The relationship between these uses is unclear.",
   "words": [
@@ -267,6 +267,9 @@
               "ref": "Mat.28.10",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-a01772"
           ]
         }
       ]
@@ -318,6 +321,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-a01772",
+      "lang": "arc",
+      "form": "אֶלָּא",
+      "translit": "ʾlʾ",
+      "gloss": "if not, except, but, only",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אֶלָּא (A01772), Onkelos Exodus 15:11"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "יער",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-20",
+  "updated": "2026-12-03",
   "tags": [
     "psalms"
   ],
@@ -30,6 +30,9 @@
             {
               "ref": "1Sa.14.25"
             }
+          ],
+          "cognate_ids": [
+            "arc-j00498"
           ]
         }
       ]
@@ -80,7 +83,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-j00498",
+      "lang": "arc",
+      "form": "יַעְרָא",
+      "translit": "yʿrʾ",
+      "gloss": "forest, thicket",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "יַעְרָא I (J00498), Onkelos Exodus 2:3"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The forest and honeycomb spellings are retained together because the brief files them under this root; their relation remains uncertain. The same genealogy has Jehoaddah at 1 Chronicles 8:36."
 }

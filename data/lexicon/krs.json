@@ -3,7 +3,7 @@
   "root": "כרס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "belly, womb",
   "summary": "The interior of the body, either as the stomach or as the place where a child develops.",
   "words": [
@@ -30,11 +30,29 @@
               "ref": "Mat.19.12",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-k01245"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-k01245",
+      "lang": "arc",
+      "form": "כַּרְסָא",
+      "translit": "krsʾ",
+      "gloss": "womb; stomach, belly",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כַּרְסָא (K01245), Targum Jonathan on Numbers 5:21"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

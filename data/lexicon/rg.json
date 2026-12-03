@@ -3,7 +3,7 @@
   "root": "רג",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "desire",
   "summary": "To set one’s longing on a person or thing.",
   "words": [
@@ -26,6 +26,10 @@
                   "ref": "Mat.5.28",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-t00228",
+                "arc-t00187"
               ]
             }
           ]
@@ -64,6 +68,10 @@
               "ref": "Mrk.4.19",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-t00228",
+            "arc-t00187"
           ]
         }
       ]
@@ -83,11 +91,44 @@
               "ref": "Luk.22.15",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-t00228",
+            "arc-t00187"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-t00228",
+      "lang": "arc",
+      "form": "רִגְּתָא",
+      "translit": "rgtʾ",
+      "gloss": "desire",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רִגְּתָא (T00228), Aramaic Targum to Psalms 10:17"
+        }
+      ]
+    },
+    {
+      "id": "arc-t00187",
+      "lang": "arc",
+      "form": "רְגִיגְתָּא",
+      "translit": "rgygtʾ",
+      "gloss": "desire, longing",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רְגִיגְתָּא (T00187), Aramaic Targum to Psalms 21:3"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

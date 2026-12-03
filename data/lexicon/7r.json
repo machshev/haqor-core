@@ -3,7 +3,7 @@
   "root": "חר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "be exempt, look",
   "summary": "The king’s sons are exempt from the levy. The verb directs a person to look or take care. How these uses relate is unclear.",
   "words": [
@@ -89,6 +89,9 @@
                   "ref": "Jhn.8.36",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-h01767"
               ]
             }
           ]
@@ -131,6 +134,9 @@
               "ref": "Rom.6.20",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-h00451"
           ]
         }
       ]
@@ -177,6 +183,35 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-h01767",
+      "lang": "arc",
+      "form": "חֲרַר",
+      "translit": "ḥrr",
+      "gloss": "to set free",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲרַר ² (H01767), Targum Jonathan on Genesis 16:2"
+        }
+      ]
+    },
+    {
+      "id": "arc-h00451",
+      "lang": "arc",
+      "form": "חוֹרָא",
+      "translit": "ḥwrʾ",
+      "gloss": "free man",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חוֹרָא II (H00451), Onkelos Exodus 21:2"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

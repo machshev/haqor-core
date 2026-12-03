@@ -3,7 +3,7 @@
   "root": "שטח",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "spread out, place for spreading nets",
   "summary": "To lay things out over a surface. The people spread the gathered quail around the camp.",
   "words": [
@@ -28,6 +28,9 @@
                   "ref": "Num.11.32",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-u00742"
               ]
             }
           ]
@@ -53,6 +56,9 @@
               "ref": "Ezk.26.14",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-m02863"
           ]
         }
       ],
@@ -75,6 +81,9 @@
               "ref": "Ezk.47.10",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-m02863"
           ]
         }
       ],
@@ -83,6 +92,35 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-m02863",
+      "lang": "arc",
+      "form": "מַשְׁטָחָא",
+      "translit": "mšṭḥʾ",
+      "gloss": "spreading, grapes spread on the ground; spreading place",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מַשְׁטָחָא (M02863), Targum Jonathan on II Kings 18:17"
+        }
+      ]
+    },
+    {
+      "id": "arc-u00742",
+      "lang": "arc",
+      "form": "שְׁטַח",
+      "translit": "šṭḥ",
+      "gloss": "to spread, stretch",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁטַח (U00742), Onkelos Numbers 11:32"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

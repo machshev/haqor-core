@@ -3,7 +3,7 @@
   "root": "יצע",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-03",
   "gloss": "couch",
   "summary": "יצע denotes a couch or bed.",
   "words": [
@@ -45,6 +45,9 @@
               "ref": "Amo.6.4",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-m02343"
           ]
         }
       ]
@@ -93,11 +96,30 @@
               "ref": "Lev.15.5",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-m02343"
           ]
         }
       ]
     }
   ],
   "doctrine": [],
-  "note": "Drafted for Psalm 63 coverage."
+  "note": "Drafted for Psalm 63 coverage.",
+  "cognates": [
+    {
+      "id": "arc-m02343",
+      "lang": "arc",
+      "form": "מַצָּעָא",
+      "translit": "mṣʿʾ",
+      "gloss": "mattress, bed",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מַצָּעָא (M02343), Targum Jonathan on Exodus 22:26"
+        }
+      ]
+    }
+  ]
 }

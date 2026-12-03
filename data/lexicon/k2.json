@@ -3,7 +3,7 @@
   "root": "כא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "here",
   "summary": "At this very place, as the speakers ask why Jesus has come to them.",
   "words": [
@@ -34,11 +34,29 @@
               "ref": "Mat.22.12",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-k00003"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-k00003",
+      "lang": "arc",
+      "form": "כָּא",
+      "translit": "kʾ",
+      "gloss": "here",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כָּא (K00003), Onkelos Genesis 22:5"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

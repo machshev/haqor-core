@@ -3,7 +3,7 @@
   "root": "קמצא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "locust",
   "summary": "A winged insect named among the foods John ate in the wilderness.",
   "words": [
@@ -22,11 +22,29 @@
               "ref": "Mat.3.4",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-s01487"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-s01487",
+      "lang": "arc",
+      "form": "קַמְצָא",
+      "translit": "qmṣʾ",
+      "gloss": "locust",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קַמְצָא I (S01487), Targum Jonathan on Nahum 3:15"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "גפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "wing",
   "summary": "The part of a bird used for flight and for covering its young.",
   "words": [
@@ -22,11 +22,29 @@
               "ref": "Mat.23.37",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-c01197"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-c01197",
+      "lang": "arc",
+      "form": "גַּפָּא",
+      "translit": "gpʾ",
+      "gloss": "wing, also winged animal",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גַּפָּא I (C01197), Aramaic Targum to Proverbs 1:17"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

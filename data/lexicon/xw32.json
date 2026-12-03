@@ -3,7 +3,7 @@
   "root": "שועא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "rock",
   "summary": "Solid stone that can serve as a firm foundation for a house.",
   "words": [
@@ -34,11 +34,29 @@
               "ref": "Mat.13.20",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-u00480"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-u00480",
+      "lang": "arc",
+      "form": "שׁוֹעָא",
+      "translit": "šwʿʾ",
+      "gloss": "rock",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שׁוֹעָא (U00480), Aramaic Targum to Job 34:19"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

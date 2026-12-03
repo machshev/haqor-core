@@ -3,7 +3,7 @@
   "root": "שותפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "share, be joined",
   "summary": "To come together in union, as of husband and wife. A partner shares in an undertaking and can share responsibility for it.",
   "words": [
@@ -47,6 +47,9 @@
               "ref": "Mat.23.30",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-u00586"
           ]
         }
       ]
@@ -82,6 +85,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-u00586",
+      "lang": "arc",
+      "form": "שׁוּתָּף",
+      "translit": "šwtp",
+      "gloss": "associate, partner",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שׁוּתָּף ² (U00586), Targum Jerusalem, Numbers 31:50"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

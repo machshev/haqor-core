@@ -3,7 +3,7 @@
   "root": "דרג",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "steep ledge",
   "summary": "A steep part of a rock face. The dove finds shelter there, parallel to its hiding place in the rock clefts.",
   "words": [
@@ -48,11 +48,29 @@
               "ref": "Act.21.40",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-d01036"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-d01036",
+      "lang": "arc",
+      "form": "דְּרַג",
+      "translit": "drg",
+      "gloss": "step, stairs, ladder",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דְּרַג (D01036), Targum Jonathan on II Kings 9:13"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

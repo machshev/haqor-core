@@ -1,5 +1,20 @@
 {
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-d01052",
+      "lang": "arc",
+      "form": "דַּרְדָּרָא",
+      "translit": "drdrʾ",
+      "gloss": "thistle, artichoke",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דַּרְדָּרָא (D01052), Targum Jerusalem, Genesis 3:18"
+        }
+      ]
+    }
+  ],
   "created": "2026-11-20",
   "doctrine": [],
   "gloss": "thistle, free flow, ornamental inlay, swallow",
@@ -11,7 +26,7 @@
   "tags": [
     "plants"
   ],
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "words": [
     {
       "gender": "m",
@@ -35,7 +50,10 @@
               "role": "defining"
             }
           ],
-          "gloss": "thistle"
+          "gloss": "thistle",
+          "cognate_ids": [
+            "arc-d01052"
+          ]
         }
       ],
       "usage": {
@@ -155,6 +173,9 @@
           ],
           "kin": [
             "thistle"
+          ],
+          "cognate_ids": [
+            "arc-d01052"
           ]
         }
       ]

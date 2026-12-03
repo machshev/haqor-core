@@ -1,5 +1,20 @@
 {
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-q01573",
+      "lang": "arc",
+      "form": "פְּרַד",
+      "translit": "prd",
+      "gloss": "to separate, scatter",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּרַד (Q01573), Aramaic Targum to Proverbs 11:24"
+        }
+      ]
+    }
+  ],
   "created": "2026-11-19",
   "doctrine": [],
   "gloss": "divide, separate",
@@ -12,7 +27,7 @@
     "separation",
     "scattering"
   ],
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "words": [
     {
       "bdb": [
@@ -55,7 +70,10 @@
                 }
               ],
               "gloss": "separate into distinct peoples",
-              "id": "separate-into-peoples"
+              "id": "separate-into-peoples",
+              "cognate_ids": [
+                "arc-q01573"
+              ]
             },
             {
               "definition": "Of a river, to divide into separate branches.",

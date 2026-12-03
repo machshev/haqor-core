@@ -3,7 +3,7 @@
   "root": "ארע",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "meet, encounter",
   "summary": "The verb describes people coming face to face. The noun names the encounter, as when a town goes out to meet Jesus.",
   "words": [
@@ -31,6 +31,9 @@
               "ref": "Mat.25.6",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-a00909"
           ]
         }
       ]
@@ -55,6 +58,9 @@
                   "ref": "Mat.8.28",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-a03216"
               ]
             }
           ]
@@ -62,6 +68,35 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-a03216",
+      "lang": "arc",
+      "form": "אֲרַע",
+      "translit": "ʾrʿ",
+      "gloss": "to join, meet, find; to attack, visit",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אֲרַע I (A03216), Targum Jonathan on Genesis 19:19"
+        }
+      ]
+    },
+    {
+      "id": "arc-a00909",
+      "lang": "arc",
+      "form": "אוֹרָעָא",
+      "translit": "ʾwrʿʾ",
+      "gloss": "meeting",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אוֹרָעָא (A00909), Aramaic Targum to Proverbs 7:10"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

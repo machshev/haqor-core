@@ -3,7 +3,7 @@
   "root": "רגמ",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "company",
   "summary": "רִגְמָה names a gathered company or troop.",
   "words": [
@@ -53,6 +53,9 @@
                 {
                   "ref": "Psa.68.28"
                 }
+              ],
+              "cognate_ids": [
+                "arc-t00212"
               ]
             }
           ]
@@ -104,6 +107,9 @@
                   "ref": "Mat.23.37",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-t00212"
               ]
             }
           ]
@@ -111,5 +117,21 @@
       ]
     }
   ],
-  "note": "Drafted for Psalm 68 coverage."
+  "note": "Drafted for Psalm 68 coverage.",
+  "cognates": [
+    {
+      "id": "arc-t00212",
+      "lang": "arc",
+      "form": "רְגַם",
+      "translit": "rgm",
+      "gloss": "to cast a stone, ball",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רְגַם (T00212), Onkelos Leviticus 24:16"
+        }
+      ]
+    }
+  ]
 }

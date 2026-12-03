@@ -3,7 +3,7 @@
   "root": "חמה",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "wall, mother-in-law",
   "summary": "A wall enclosing and protecting a city. The same spelling also groups a kinship term for a woman’s mother-in-law. Its connection to the word for wall is unclear.",
   "words": [
@@ -55,10 +55,29 @@
               "ref": "Rut.3.1",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-h01168"
           ]
         }
       ]
     }
   ],
-  "note": "Drafted for Psalm 51 coverage.\n\nRoot (2026-11-21): Kept under the third-weak root חמה, with the feminine ־ָה stripped and ו as vowel letter: Arabic حَمَى \"protect, guard\" and حِمًى \"protected place\" (Lane root حمى, p. 651) give the wall as \"protection\"."
+  "note": "Drafted for Psalm 51 coverage.\n\nRoot (2026-11-21): Kept under the third-weak root חמה, with the feminine ־ָה stripped and ו as vowel letter: Arabic حَمَى \"protect, guard\" and حِمًى \"protected place\" (Lane root حمى, p. 651) give the wall as \"protection\".",
+  "cognates": [
+    {
+      "id": "arc-h01168",
+      "lang": "arc",
+      "form": "חֲמוֹתָא",
+      "translit": "ḥmwtʾ",
+      "gloss": "mother-in-law",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲמוֹתָא (H01168), Onkelos Deuteronomy 27:23"
+        }
+      ]
+    }
+  ]
 }

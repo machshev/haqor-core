@@ -3,7 +3,7 @@
   "root": "רככ",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-03",
   "gloss": "soft; gentle",
   "summary": "רכך means to be soft or gentle. Psalm 55 contrasts soft words with a sword-like heart.",
   "words": [
@@ -28,6 +28,9 @@
                   "ref": "Psa.55.22",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-t00767"
               ]
             }
           ]
@@ -54,6 +57,9 @@
             {
               "ref": "Gen.29.17"
             }
+          ],
+          "cognate_ids": [
+            "arc-t00767"
           ]
         }
       ]
@@ -129,5 +135,21 @@
       ]
     }
   ],
-  "note": "Drafted for Psalm 55 coverage."
+  "note": "Drafted for Psalm 55 coverage.",
+  "cognates": [
+    {
+      "id": "arc-t00767",
+      "lang": "arc",
+      "form": "רְכַךְ",
+      "translit": "rkk",
+      "gloss": "to be soft, tender",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רְכַךְ (T00767)"
+        }
+      ]
+    }
+  ]
 }

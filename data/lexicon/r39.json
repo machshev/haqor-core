@@ -3,7 +3,7 @@
   "root": "רעצ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "gloss": "shatter",
   "summary": "To break an enemy's strength. The song credits Yahweh's right hand with shattering the foe.",
   "words": [
@@ -28,6 +28,9 @@
                   "ref": "Exo.15.6",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-t00918"
               ]
             }
           ]
@@ -35,6 +38,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-t00918",
+      "lang": "arc",
+      "form": "רְעַץ",
+      "translit": "rʿṣ",
+      "gloss": "to break, shatter",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רְעַץ (T00918), Targum Jonathan on Judges 9:53"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

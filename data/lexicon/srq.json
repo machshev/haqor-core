@@ -3,7 +3,7 @@
   "root": "סרק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "empty, in vain",
   "summary": "An empty house has no occupant. Worship performed in vain fails to achieve its purpose.",
   "words": [
@@ -45,6 +45,9 @@
                   "ref": "Mat.12.44",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-o01663"
               ]
             }
           ]
@@ -90,6 +93,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-o01663",
+      "lang": "arc",
+      "form": "סְרַק",
+      "translit": "srq",
+      "gloss": "to empty",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְרַק (O01663)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

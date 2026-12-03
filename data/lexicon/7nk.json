@@ -3,7 +3,7 @@
   "root": "חנכ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "tags": [
     "psalms"
   ],
@@ -59,6 +59,9 @@
                 {
                   "ref": "Pro.22.6"
                 }
+              ],
+              "cognate_ids": [
+                "arc-h01303"
               ]
             }
           ]
@@ -184,7 +187,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-h01303",
+      "lang": "arc",
+      "form": "חֲנַךְ",
+      "translit": "ḥnk",
+      "gloss": "to train; to dedicate",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲנַךְ (H01303), Onkelos Deuteronomy 20:5"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Ezra and Daniel also use the dedication noun in Aramaic. Hanoch and Enoch are linked in the name entry. The spellings of Hanamel and the word for frost in Psalm 78:47 lack the final kaph of this family."
 }

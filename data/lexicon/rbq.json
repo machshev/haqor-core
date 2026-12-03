@@ -3,7 +3,7 @@
   "root": "רבק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "stall",
   "summary": "An enclosure for fattening livestock. The woman at En-dor has a stall-fed calf at home and prepares it for Saul.",
   "words": [
@@ -29,11 +29,29 @@
               "ref": "Amo.6.4",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-t00142"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-t00142",
+      "lang": "arc",
+      "form": "רִבְקָא",
+      "translit": "rbqʾ",
+      "gloss": "stall",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רִבְקָא (T00142), Targum Jonathan on Jeremiah 46:21"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

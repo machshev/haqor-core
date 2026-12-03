@@ -3,7 +3,7 @@
   "root": "נזר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "one set apart, distinguished one, diadem",
   "summary": "A person singled out from others. Jacob’s blessing rests on the head of Joseph, distinguished among his brothers. The high priest wears a sacred diadem on his turban. In the laws of purity the verb describes keeping apart to avoid defilement.",
   "words": [
@@ -76,6 +76,9 @@
                   "ref": "Lev.15.31",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-n00465"
               ]
             }
           ]
@@ -93,6 +96,9 @@
                   "ref": "Lev.22.2",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-n00465"
               ]
             }
           ]
@@ -122,6 +128,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-n00465",
+      "lang": "arc",
+      "form": "נְזַר",
+      "translit": "nzr",
+      "gloss": "to surround; to keep off; to set apart",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְזַר (N00465), Onkelos Numbers 6:3"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

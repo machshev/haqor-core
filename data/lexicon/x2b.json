@@ -3,7 +3,7 @@
   "root": "שאב",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "draw water, watering place",
   "summary": "To lift water from its source for use. Rebekah repeatedly draws water at the well for the servant’s camels.",
   "words": [
@@ -49,6 +49,9 @@
                   "ref": "Gen.24.45",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-u00004"
               ]
             }
           ]
@@ -81,6 +84,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-u00004",
+      "lang": "arc",
+      "form": "שְׁאֵב",
+      "translit": "šʾb",
+      "gloss": "to draw water; to attract, absorb, imbibe",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁאֵב (U00004), Targum of I Chronicles 20:2"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

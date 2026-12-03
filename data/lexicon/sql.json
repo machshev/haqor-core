@@ -3,7 +3,7 @@
   "root": "סקל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "gloss": "stone",
   "summary": "To pelt with stones, including as a means of putting a person or animal to death.",
   "words": [
@@ -40,6 +40,9 @@
                   "ref": "Exo.21.28",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-o01486"
               ]
             }
           ]
@@ -76,6 +79,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-o01486",
+      "lang": "arc",
+      "form": "סְקַל",
+      "translit": "sql",
+      "gloss": "to stone, put to death by stoning",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְקַל I (O01486)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

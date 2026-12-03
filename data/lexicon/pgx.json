@@ -3,7 +3,7 @@
   "root": "פגש",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "gloss": "meet, encounter",
   "summary": "To come upon someone on the way. Jacob prepares his servants for meeting Esau, who later asks about the company he met.",
   "words": [
@@ -29,6 +29,9 @@
                   "ref": "Gen.33.8",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-q00098"
               ]
             }
           ]
@@ -39,6 +42,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-q00098",
+      "lang": "arc",
+      "form": "פְּגַשׁ",
+      "translit": "pgš",
+      "gloss": "to strike against, meet",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "*פְּגַשׁ (Q00098), Targum Jerusalem, Deuteronomy 32:15"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

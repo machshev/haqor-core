@@ -3,7 +3,7 @@
   "root": "קבל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "correspond, accept",
   "summary": "To stand in matching positions. Loops on one curtain edge face those on the other. In the Piel the verb means accepting a gift or undertaking an obligation. With מֵן, the Syriac קֻובֿלָא is from afar (Rev 18:10, 15).",
   "words": [
@@ -32,6 +32,9 @@
                   "ref": "Exo.36.12",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-s00058"
               ]
             }
           ]
@@ -396,7 +399,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-s00058",
+      "lang": "arc",
+      "form": "קְבַל",
+      "translit": "qbl",
+      "gloss": "to seize; to join, meet, correspond",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קְבַל (S00058), Aramaic Targum to Psalms 41:7"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Syriac added 2026-12-01 for Revelation: קֻובֿלָא “far away, opposite” (SEDRA lexeme 2729, root 1615 קבל; Rev 18:10, 18:15)."
 }

@@ -3,7 +3,7 @@
   "root": "תבע",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "demand back",
   "summary": "To require the return of what was entrusted, together with its increase.",
   "words": [
@@ -26,6 +26,9 @@
                   "ref": "Mat.25.27",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-v00068"
               ]
             }
           ]
@@ -86,6 +89,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-v00068",
+      "lang": "arc",
+      "form": "תְּבַע",
+      "translit": "tbʿ",
+      "gloss": "to ask, demand; to inquire, search",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תְּבַע (V00068), Targum Jonathan on Judges 6:29"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

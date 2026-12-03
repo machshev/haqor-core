@@ -3,7 +3,7 @@
   "root": "זער",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "a little while",
   "summary": "A short interval. Elihu asks his listener to wait while he continues his case.",
   "words": [
@@ -81,6 +81,9 @@
               "ref": "Dan.7.8",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-g00598"
           ]
         }
       ]
@@ -168,11 +171,29 @@
               "ref": "Mat.28.12",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-g00598"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-g00598",
+      "lang": "arc",
+      "form": "זְעֵיר",
+      "translit": "zʿyr",
+      "gloss": "small, young, tender; lesser; a little",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זְעֵיר II (G00598), Onkelos Genesis 1:16"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

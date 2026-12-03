@@ -3,7 +3,7 @@
   "root": "גיד",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "gloss": "sinew",
   "summary": "A band of tissue at a joint. Genesis identifies the sinew at the hip in its account of Jacob’s injury and the resulting dietary custom.",
   "words": [
@@ -22,6 +22,9 @@
               "ref": "Gen.32.33",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-c00627"
           ]
         }
       ],
@@ -30,6 +33,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-c00627",
+      "lang": "arc",
+      "form": "גִּידָא",
+      "translit": "gydʾ",
+      "gloss": "thread, chord, sinew, artery, tendon",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גִּידָא (C00627), Onkelos Genesis 32:33"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

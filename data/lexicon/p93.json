@@ -1,5 +1,20 @@
 {
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-q01440",
+      "lang": "arc",
+      "form": "פְּצַע",
+      "translit": "pṣʿ",
+      "gloss": "squeeze open; to wound",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּצַע (Q01440), Targum Jonathan on Genesis 22:3"
+        }
+      ]
+    }
+  ],
   "created": "2026-11-20",
   "doctrine": [],
   "gloss": "wound",
@@ -10,7 +25,7 @@
   "tags": [
     "body"
   ],
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "words": [
     {
       "gender": "m",
@@ -34,7 +49,10 @@
               "role": "defining"
             }
           ],
-          "gloss": "wound"
+          "gloss": "wound",
+          "cognate_ids": [
+            "arc-q01440"
+          ]
         }
       ],
       "usage": {
@@ -74,6 +92,9 @@
                   "ref": "Deu.23.2",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-q01440"
               ]
             }
           ]

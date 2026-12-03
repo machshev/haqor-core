@@ -3,7 +3,7 @@
   "root": "תקל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "strike, stumble",
   "summary": "A foot can strike a stone. Someone who hinders another’s course can figuratively be a stumbling block.",
   "words": [
@@ -45,6 +45,9 @@
                   "ref": "Mat.4.6",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-v00892"
               ]
             }
           ]
@@ -52,6 +55,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-v00892",
+      "lang": "arc",
+      "form": "תְּקַל",
+      "translit": "tql",
+      "gloss": "to stumble, fail",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תְּקַל II (V00892), Targum Jonathan on Isaiah 8:15"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

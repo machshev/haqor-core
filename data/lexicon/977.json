@@ -3,7 +3,7 @@
   "root": "צחח",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "bright white, bare, parched",
   "summary": "צְחִיחָה describes a dry, parched place. The verb describes the whiteness of the Nazirites, compared to milk.",
   "words": [
@@ -46,6 +46,9 @@
               "ref": "Isa.32.4",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-r00272"
           ]
         }
       ]
@@ -122,5 +125,21 @@
       ]
     }
   ],
-  "note": "Drafted for Psalm 68 coverage."
+  "note": "Drafted for Psalm 68 coverage.",
+  "cognates": [
+    {
+      "id": "arc-r00272",
+      "lang": "arc",
+      "form": "צְחַח",
+      "translit": "ṣḥḥ",
+      "gloss": "to be bright, glisten; to polish",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צְחַח (R00272), Aramaic Targum to Song of Songs 5:14"
+        }
+      ]
+    }
+  ]
 }

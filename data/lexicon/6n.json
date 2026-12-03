@@ -3,7 +3,7 @@
   "root": "טנ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "zealous, Zealot",
   "summary": "Characterized by zeal. Used as the designation that distinguishes Simon the Zealot in the list of apostles.",
   "words": [
@@ -41,6 +41,9 @@
               "ref": "Jhn.2.17",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-i00579"
           ]
         }
       ]
@@ -71,6 +74,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-i00579",
+      "lang": "arc",
+      "form": "טְנָנָא",
+      "translit": "ṭnnʾ",
+      "gloss": "jealousy, zeal, agitation",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "טְנָנָא (I00579), Aramaic Targum to Psalms 69:10"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

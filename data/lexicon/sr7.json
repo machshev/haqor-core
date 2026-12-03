@@ -3,7 +3,7 @@
   "root": "סרח",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "hang over",
   "summary": "Excess tent fabric hangs down past the dwelling. The noun names the overhanging part.",
   "words": [
@@ -54,6 +54,9 @@
                   "ref": "Exo.26.13",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-o01572"
               ]
             }
           ]
@@ -86,6 +89,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-o01572",
+      "lang": "arc",
+      "form": "סְרַח",
+      "translit": "srḥ",
+      "gloss": "to hang over",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְרַח ² (O01572), Onkelos Exodus 26:12"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

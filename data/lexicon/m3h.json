@@ -3,7 +3,7 @@
   "root": "מעה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "tags": [
     "psalms-21-30"
   ],
@@ -36,6 +36,9 @@
             {
               "ref": "Jer.31.20"
             }
+          ],
+          "cognate_ids": [
+            "arc-m02045"
           ]
         }
       ],
@@ -82,6 +85,9 @@
               "ref": "Dan.2.32",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-m02045"
           ]
         }
       ]
@@ -107,7 +113,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-m02045",
+      "lang": "arc",
+      "form": "מְעָא",
+      "translit": "mʿʾ",
+      "gloss": "belly, womb",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מְעָא II (M02045), Aramaic Targum to Psalms 127:4"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The relation of the rare sand term to the inward parts is uncertain. The ethnic name Meunim belongs to a different formation."
 }

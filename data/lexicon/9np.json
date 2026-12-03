@@ -3,7 +3,7 @@
   "root": "צנפ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "turban, wrap",
   "summary": "The high priest's head covering on which the gold plate is fastened. The verb describes winding the turban around the head.",
   "words": [
@@ -37,6 +37,9 @@
               "ref": "Exo.39.31",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-m02338"
           ]
         }
       ]
@@ -86,6 +89,9 @@
               "ref": "Job.29.14",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-m02338"
           ]
         }
       ]
@@ -113,6 +119,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-m02338",
+      "lang": "arc",
+      "form": "מִצְנֶפְתָּא",
+      "translit": "mṣnptʾ",
+      "gloss": "turban",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מִצְנֶפְתָּא (M02338), Targum Jonathan on Isaiah 22:18"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

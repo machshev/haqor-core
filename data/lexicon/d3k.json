@@ -3,7 +3,7 @@
   "root": "דעכ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "go out, vanish",
   "summary": "A lamp goes dark when its flame dies. The same verb describes seasonal streams disappearing in the heat.",
   "words": [
@@ -99,6 +99,9 @@
                   "ref": "Mat.12.20",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-d00946"
               ]
             }
           ]
@@ -106,6 +109,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-d00946",
+      "lang": "arc",
+      "form": "דְּעַךְ",
+      "translit": "dʿk",
+      "gloss": "to extinguish, quench",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דְּעַךְ (D00946), Aramaic Targum to Proverbs 16:14"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

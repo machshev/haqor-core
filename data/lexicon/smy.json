@@ -3,7 +3,7 @@
   "root": "סמי",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "blind",
   "summary": "Unable to see, physically or figuratively of a guide lacking understanding.",
   "words": [
@@ -66,6 +66,10 @@
               "ref": "Mat.23.24",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-o01079",
+            "arc-o01080"
           ]
         }
       ]
@@ -101,6 +105,9 @@
                   "ref": "Jhn.9.39",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-o01079"
               ]
             }
           ]
@@ -108,6 +115,35 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-o01079",
+      "lang": "arc",
+      "form": "סְמֵי",
+      "translit": "smy",
+      "gloss": "to tie up, close; to make blind",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְמֵי (O01079)"
+        }
+      ]
+    },
+    {
+      "id": "arc-o01080",
+      "lang": "arc",
+      "form": "סָמֵי",
+      "translit": "smy",
+      "gloss": "blind",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סָמֵי (O01080), Targum Jonathan on Leviticus 21:18"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "זוה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "corner, storehouse",
   "summary": "The psalm compares daughters to carved palace corners, then asks that the storehouses be full. The relationship between the two nouns is uncertain.",
   "words": [
@@ -29,6 +29,9 @@
               "ref": "Zec.9.15",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-g00172"
           ]
         }
       ]
@@ -56,6 +59,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-g00172",
+      "lang": "arc",
+      "form": "זָוִיתָא",
+      "translit": "zwytʾ",
+      "gloss": "joint, angle, corner",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זָוִיתָא (G00172), Targum Jonathan on Ezekiel 46:23"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

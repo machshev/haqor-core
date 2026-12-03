@@ -3,7 +3,7 @@
   "root": "קצפ",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "wrath",
   "summary": "Anger or wrath.",
   "words": [
@@ -44,6 +44,9 @@
                   "ref": "Zec.8.14",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-s01833"
               ]
             }
           ]
@@ -168,5 +171,21 @@
       "gender": "m"
     }
   ],
-  "note": "Drafted for Psalm 38 coverage."
+  "note": "Drafted for Psalm 38 coverage.",
+  "cognates": [
+    {
+      "id": "arc-s01833",
+      "lang": "arc",
+      "form": "קִצְפָּא",
+      "translit": "qṣpʾ",
+      "gloss": "anger",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קִצְפָּא (S01833)"
+        }
+      ]
+    }
+  ]
 }

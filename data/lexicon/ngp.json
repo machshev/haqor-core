@@ -3,7 +3,7 @@
   "root": "נגפ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "gloss": "strike a blow",
   "summary": "A blow can come from a person or an animal. The same verb and its nouns describe a plague from Yahweh.",
   "words": [
@@ -88,6 +88,9 @@
                   "ref": "Exo.32.35",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-n00182"
               ]
             }
           ]
@@ -95,6 +98,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-n00182",
+      "lang": "arc",
+      "form": "נְגַף",
+      "translit": "ngp",
+      "gloss": "to strike, push; to injure",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְגַף (N00182), Aramaic Targum to Psalms 89:24"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

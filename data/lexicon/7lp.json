@@ -3,7 +3,7 @@
   "root": "חלפ",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "change; exchange",
   "summary": "חֲלִיפָה denotes a change or exchange, here the hostile changes of an enemy.",
   "words": [
@@ -53,6 +53,9 @@
                 {
                   "ref": "Psa.102.27"
                 }
+              ],
+              "cognate_ids": [
+                "arc-h01099"
               ]
             }
           ]
@@ -195,6 +198,9 @@
                   "ref": "Dan.4.29",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-h01099"
               ]
             }
           ]
@@ -331,5 +337,21 @@
       ]
     }
   ],
-  "note": "Drafted for Psalm 55 coverage."
+  "note": "Drafted for Psalm 55 coverage.",
+  "cognates": [
+    {
+      "id": "arc-h01099",
+      "lang": "arc",
+      "form": "חֲלַף",
+      "translit": "ḥlp",
+      "gloss": "to pass by, be gone",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲלַף I (H01099), Aramaic Targum to Song of Songs 2:11"
+        }
+      ]
+    }
+  ]
 }

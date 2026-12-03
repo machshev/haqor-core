@@ -3,7 +3,7 @@
   "root": "צוא",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "excrement, filthy",
   "summary": "Human waste. A person relieving himself outside the camp must dig a hole and cover what he leaves.",
   "words": [
@@ -130,11 +130,29 @@
           "kin": [
             "filthy",
             "syriac-filthy"
+          ],
+          "cognate_ids": [
+            "arc-r00014"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-r00014",
+      "lang": "arc",
+      "form": "צָאתָא",
+      "translit": "ṣʾtʾ",
+      "gloss": "filth, turpitude",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צָאתָא (R00014), Aramaic Targum to Proverbs 30:12"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "ערקתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "strap",
   "summary": "A band used to fasten something. John wears a leather strap around his waist and speaks of the straps that secure another man’s sandals.",
   "words": [
@@ -26,11 +26,29 @@
               "ref": "Mrk.1.7",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-p01453"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-p01453",
+      "lang": "arc",
+      "form": "עַרְקְתָא",
+      "translit": "ʿrqtʾ",
+      "gloss": "strap",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עַרְקְתָא (P01453), Onkelos Genesis 14:23"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

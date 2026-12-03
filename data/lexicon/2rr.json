@@ -1,5 +1,20 @@
 {
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-a03248",
+      "lang": "arc",
+      "form": "אֲרַר",
+      "translit": "ʾrr",
+      "gloss": "to curse",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אֲרַר (A03248), Targum Jonathan on II Kings 9:34"
+        }
+      ]
+    }
+  ],
   "created": "2026-11-20",
   "doctrine": [],
   "gloss": "curse",
@@ -12,7 +27,7 @@
     "speech",
     "curse"
   ],
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "words": [
     {
       "gloss": "curse",
@@ -38,7 +53,10 @@
                   "role": "defining"
                 }
               ],
-              "gloss": "pronounce a curse"
+              "gloss": "pronounce a curse",
+              "cognate_ids": [
+                "arc-a03248"
+              ]
             }
           ],
           "stem": "qal"
@@ -57,6 +75,9 @@
                   "role": "defining",
                   "note": "The curse rests on the whole nation while the people continue to rob Yahweh."
                 }
+              ],
+              "cognate_ids": [
+                "arc-a03248"
               ]
             }
           ]
@@ -86,6 +107,9 @@
               "ref": "Deu.28.20",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-a03248"
           ]
         }
       ]

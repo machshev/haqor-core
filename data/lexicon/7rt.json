@@ -3,7 +3,7 @@
   "root": "חרת",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "gloss": "engrave",
   "summary": "To cut writing into a surface. The writing on the tablets is incised into the stone.",
   "words": [
@@ -28,6 +28,9 @@
                   "ref": "Exo.32.16",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-h01793"
               ]
             }
           ]
@@ -35,6 +38,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-h01793",
+      "lang": "arc",
+      "form": "חֲרַת",
+      "translit": "ḥrt",
+      "gloss": "to engrave",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲרַת (H01793), Onkelos Leviticus 19:28"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

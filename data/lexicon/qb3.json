@@ -3,7 +3,7 @@
   "root": "קבע",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "rob, despoil",
   "summary": "To take away what belongs to someone. Yahweh takes up the cause of the poor and despoils those who have despoiled them.",
   "words": [
@@ -28,6 +28,9 @@
                   "ref": "Pro.22.23",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-s00085"
               ]
             }
           ]
@@ -57,6 +60,9 @@
                   "ref": "Heb.8.2",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-s00087"
               ]
             }
           ]
@@ -64,6 +70,35 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-s00085",
+      "lang": "arc",
+      "form": "קְבַע",
+      "translit": "qbʿ",
+      "gloss": "to overpower, rob",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קְבַע (S00085)"
+        }
+      ]
+    },
+    {
+      "id": "arc-s00087",
+      "lang": "arc",
+      "form": "קְבַע",
+      "translit": "qbʿ",
+      "gloss": "to stick into, fix",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קְבַע ² (S00087), Targum Jonathan on I Samuel 2:14"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

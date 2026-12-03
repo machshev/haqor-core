@@ -3,7 +3,7 @@
   "root": "תקפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "powerful, authority, might",
   "summary": "Possessing enough strength to rule. Jerusalem's former kings held authority throughout Beyond the River. In Esther the noun denotes authority to write or the might displayed in royal deeds.",
   "words": [
@@ -80,6 +80,9 @@
                   "ref": "Job.15.24",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-v00909"
               ]
             }
           ]
@@ -129,6 +132,9 @@
               "ref": "Dan.2.37",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-v00267"
           ]
         }
       ]
@@ -228,6 +234,9 @@
               "ref": "Luk.1.52",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-v00889"
           ]
         }
       ]
@@ -300,11 +309,57 @@
               "ref": "Eph.6.10",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-v00267"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-v00909",
+      "lang": "arc",
+      "form": "תְּקַף",
+      "translit": "tqp",
+      "gloss": "to seize, overpower",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תְּקַף (V00909), Aramaic Targum to Job 27:6"
+        }
+      ]
+    },
+    {
+      "id": "arc-v00889",
+      "lang": "arc",
+      "form": "תַּקִּיף",
+      "translit": "tqyp",
+      "gloss": "strong, mighty; protector; hard, stern, severe",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תַּקִּיף ² (V00889), Onkelos Deuteronomy 1:28"
+        }
+      ]
+    },
+    {
+      "id": "arc-v00267",
+      "lang": "arc",
+      "form": "תּוּקְפָא",
+      "translit": "twqpʾ",
+      "gloss": "strength, power",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תּוּקְפָא (V00267), Targum Jonathan on Haggai 2:22"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "שחפ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "gloss": "wasting disease, gull",
   "summary": "Leviticus uses one noun for an illness that drains the sufferer and another for a bird excluded from food. The connection between these words is uncertain.",
   "words": [
@@ -25,6 +25,9 @@
               "ref": "Lev.26.16",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-u00686"
           ]
         }
       ]
@@ -52,6 +55,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-u00686",
+      "lang": "arc",
+      "form": "שַׁחַפְתָּא",
+      "translit": "šḥptʾ",
+      "gloss": "wasting away, consumption",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שַׁחַפְתָּא (U00686), Onkelos Leviticus 26:16"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

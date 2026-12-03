@@ -3,7 +3,7 @@
   "root": "שדר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "revolt, strive",
   "summary": "An uprising against rule. The opponents of Jerusalem appeal to records of past revolts in the city. Daniel uses the Aramaic verb for the king’s effort to rescue Daniel.",
   "words": [
@@ -165,6 +165,9 @@
                   "ref": "Mat.28.18",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-u00284"
               ]
             }
           ]
@@ -189,6 +192,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-u00284",
+      "lang": "arc",
+      "form": "שְׁדַר",
+      "translit": "šdr",
+      "gloss": "to send",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁדַר I (U00284), Onkelos Genesis 38:20"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

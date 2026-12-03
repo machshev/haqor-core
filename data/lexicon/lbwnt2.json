@@ -3,7 +3,7 @@
   "root": "לבונתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "frankincense",
   "summary": "An aromatic substance presented with gold and myrrh to the child Jesus.",
   "words": [
@@ -22,11 +22,29 @@
               "ref": "Mat.2.11",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-l00056"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-l00056",
+      "lang": "arc",
+      "form": "לְבוּנְתָּא",
+      "translit": "lbwntʾ",
+      "gloss": "frankincense",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "לְבוּנְתָּא (L00056), Targum Jonathan on Isaiah 60:6"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

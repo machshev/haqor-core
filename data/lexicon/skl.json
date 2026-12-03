@@ -3,7 +3,7 @@
   "root": "סכל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "act foolishly",
   "summary": "To do what someone judges to be foolish. Laban rebukes Jacob for slipping away without letting him bid his family farewell. Ecclesiastes sets folly opposite wisdom and calls the person who lacks judgment a fool.",
   "words": [
@@ -121,6 +121,9 @@
           ],
           "kin": [
             "act-foolishly"
+          ],
+          "cognate_ids": [
+            "arc-o00914"
           ]
         }
       ]
@@ -236,6 +239,10 @@
               "ref": "Mat.25.8",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-o00912",
+            "arc-o00914"
           ]
         }
       ]
@@ -290,6 +297,35 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-o00912",
+      "lang": "arc",
+      "form": "סְכַל",
+      "translit": "skl",
+      "gloss": "to be confused, to be foolish",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְכַל ² (O00912)"
+        }
+      ]
+    },
+    {
+      "id": "arc-o00914",
+      "lang": "arc",
+      "form": "סַכְלָא",
+      "translit": "sklʾ",
+      "gloss": "foolish, fool",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סַכְלָא (O00914), Aramaic Targum to Proverbs 10:1"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

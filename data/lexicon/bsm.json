@@ -3,7 +3,7 @@
   "root": "בסמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "pleasant, fragrant",
   "summary": "Jesus describes his yoke as pleasant to bear. The noun names an aromatic preparation poured out at Bethany.",
   "words": [
@@ -26,6 +26,9 @@
                   "ref": "Mat.11.30",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-b01004"
               ]
             }
           ]
@@ -116,6 +119,9 @@
               "ref": "Rom.16.18",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-b01004"
           ]
         }
       ]
@@ -144,6 +150,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-b01004",
+      "lang": "arc",
+      "form": "בְּסַם",
+      "translit": "bsm",
+      "gloss": "to be sweet, pleasant, pleasing",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בְּסַם (B01004), Onkelos Exodus 15:25"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

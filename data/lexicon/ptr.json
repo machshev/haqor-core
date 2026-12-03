@@ -3,7 +3,7 @@
   "root": "פתר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "gloss": "interpretation, interpret a dream",
   "summary": "A dream’s interpretation explains what its images signify. Joseph interprets the dreams of the two prisoners, and the outcomes confirm what he has said.",
   "words": [
@@ -38,6 +38,9 @@
               "ref": "Gen.41.11",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-q02206"
           ]
         }
       ],
@@ -87,6 +90,9 @@
                   "ref": "Gen.41.15",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-q02201"
               ]
             }
           ]
@@ -97,6 +103,35 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-q02201",
+      "lang": "arc",
+      "form": "פְּתַר",
+      "translit": "ptr",
+      "gloss": "to solve; to interpret",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּתַר I (Q02201), Targum Jerusalem, Genesis 40:12"
+        }
+      ]
+    },
+    {
+      "id": "arc-q02206",
+      "lang": "arc",
+      "form": "פִּתְרוֹנָא",
+      "translit": "ptrwnʾ",
+      "gloss": "interpretation",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פִּתְרוֹנָא (Q02206), Targum Jerusalem, Genesis 40:12"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

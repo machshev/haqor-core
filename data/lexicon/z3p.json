@@ -3,7 +3,7 @@
   "root": "זעפ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "look troubled, rage",
   "summary": "To show distress in one’s expression. Joseph sees the cupbearer and baker looking dejected after their dreams. The noun זַעַף can name fierce anger, as when Asa imprisoned the seer who reproved him.",
   "words": [
@@ -25,6 +25,9 @@
                   "ref": "Gen.40.6",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-g00608"
               ]
             }
           ]
@@ -81,6 +84,9 @@
               "ref": "2Ch.28.9",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-g00608"
           ]
         },
         {
@@ -122,6 +128,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-g00608",
+      "lang": "arc",
+      "form": "זְעַף",
+      "translit": "zʿp",
+      "gloss": "to rage, threaten, storm; to be excited, troubled, serious",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זְעַף (G00608), Aramaic Targum to Psalms 50:3"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

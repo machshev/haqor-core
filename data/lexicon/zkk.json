@@ -3,7 +3,7 @@
   "root": "זככ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "pure; glass",
   "summary": "Free of admixture or impurity, as required of the oil for the lamp and the sacred incense. The Syriac זגֻֿוגִֿיתָֿא is the glass of the sea before the throne and of the city’s gold (Rev 4:6; 21:18).",
   "words": [
@@ -98,6 +98,10 @@
               "ref": "Job.28.17",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-g00061",
+            "arc-g00446"
           ]
         }
       ]
@@ -140,12 +144,45 @@
           ],
           "kin": [
             "glass-crystal"
+          ],
+          "cognate_ids": [
+            "arc-g00061",
+            "arc-g00446"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-g00061",
+      "lang": "arc",
+      "form": "זְגוּגִיתָא",
+      "translit": "zgwgytʾ",
+      "gloss": "glass, crystal; glass-ware",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זְגוּגִיתָא (G00061), Aramaic Targum to Job 28:18"
+        }
+      ]
+    },
+    {
+      "id": "arc-g00446",
+      "lang": "arc",
+      "form": "זְכוּכִיתָא",
+      "translit": "zkwkytʾ",
+      "gloss": "glass, crystal",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זְכוּכִיתָא (G00446), Aramaic Targum to Job 28:17"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Syriac added 2026-12-01 for Revelation: זגֻֿוגִֿיתָֿא “glass” (SEDRA lexeme 841, root 539 זגוגא; Rev 15:2, 21:18, 21:21, 4:6)."
 }
