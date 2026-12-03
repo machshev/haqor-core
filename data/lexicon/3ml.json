@@ -3,7 +3,7 @@
   "root": "עמל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "work",
     "suffering"
@@ -37,7 +37,8 @@
             "labour"
           ],
           "cognate_ids": [
-            "ar-amila"
+            "ar-amila",
+            "arc-amla"
           ]
         },
         {
@@ -59,7 +60,10 @@
               "ref": "Psa.25.18"
             }
           ],
-          "id": "hardship"
+          "id": "hardship",
+          "cognate_ids": [
+            "arc-amla"
+          ]
         }
       ],
       "gender": "mf",
@@ -111,6 +115,9 @@
                 "toil"
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-amal"
           ]
         }
       ],
@@ -143,7 +150,8 @@
             "labour"
           ],
           "cognate_ids": [
-            "ar-amila"
+            "ar-amila",
+            "arc-amal"
           ]
         },
         {
@@ -191,6 +199,10 @@
                 "ar-amila"
               ]
             }
+          ],
+          "cognate_ids": [
+            "ar-amila",
+            "arc-amal"
           ]
         },
         {
@@ -244,7 +256,8 @@
             "toil"
           ],
           "cognate_ids": [
-            "ar-amila"
+            "ar-amila",
+            "arc-amla"
           ]
         }
       ],
@@ -268,8 +281,42 @@
       "sounds": {
         "ע": "ʿ"
       }
+    },
+    {
+      "id": "arc-amal",
+      "lang": "arc",
+      "form": "עֲמַל",
+      "translit": "ʿămal",
+      "gloss": "toil, labour",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. עֲמַל I ch., P00897",
+          "note": "“same” as Hebrew עָמַל; Targ. Jon. IV, 13 (as the Sefaria text gives it; Jonah 4:10 is the verse with עָמַלְתָּ)."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000602 ʿml [earn] V, ARM022625 ʿML [labor] V"
+        }
+      ]
+    },
+    {
+      "id": "arc-amla",
+      "lang": "arc",
+      "form": "עֲמַל, עַמְלָא",
+      "translit": "ʿămal, ʿamlā; pl. ʿamlīn",
+      "gloss": "toil, trouble; (esp.) acquisition, income, rent",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. עֲמַל II ch., P00900",
+          "note": "“same” as Hebrew עָמָל: Targ. Gen. III, 17 (for Hebrew עִצָּבוֹן); Targ. O. Deut. XXVI, 7 (Hebrew עֲמָלֵנוּ); “Esp. acquisition, income, rent”, B. Bath. 67ᵃ; pl. עַמְלִין, B. Mets. 15ᵃ."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The two keys for the worker or afflicted person share the same occurrences. The extra qoph of Amalek and Amalekite belongs to those names throughout their inflection. Genesis 36:12 supplies no derivation from toil."
+  "note": "The two keys for the worker or afflicted person share the same occurrences. The extra qoph of Amalek and Amalekite belongs to those names throughout their inflection. Genesis 36:12 supplies no derivation from toil.\n\nCognates (2026-12-03): Jewish Aramaic עֲמַל “toil” and its noun “toil, trouble” (Jastrow) support both the work and the trouble of עָמָל; the Targum renders Deuteronomy 26:7's עֲמָלֵנוּ by it, and its later sense “income, acquisition” matches the yield of toil in Ecclesiastes. Arabic عَمِلَ “work” is now named on the toil words as well as the verb. Anderson and Moser list a Ugaritic ʿml “earn” (UGC000930), not found in Segert's glossary, so it is not entered; check DULAT. No Phoenician ʿml was found: Krahmalkov's ʾ-M-L “wither” is another root. The aphel “trouble someone” and the sense “one in distress” rest on the Aramaic noun's “trouble” only by kin."
 }

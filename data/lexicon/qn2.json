@@ -3,7 +3,7 @@
   "root": "קנא",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "be jealous, zealous",
   "summary": "To burn with zeal or jealousy, whether for Yahweh or against another.",
   "words": [
@@ -29,6 +29,12 @@
               "ref": "Num.5.14",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-qinu",
+            "arc-qney",
+            "gez-qanea",
+            "phn-qna"
           ]
         }
       ]
@@ -56,6 +62,12 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "akk-qenu",
+            "arc-qney",
+            "gez-qanea",
+            "phn-qna"
           ]
         },
         {
@@ -73,6 +85,9 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "gez-qanea"
           ]
         }
       ]
@@ -93,6 +108,10 @@
             {
               "ref": "Exo.20.5"
             }
+          ],
+          "cognate_ids": [
+            "akk-qannau",
+            "phn-qna"
           ]
         }
       ]
@@ -113,6 +132,10 @@
             {
               "ref": "Jos.24.19"
             }
+          ],
+          "cognate_ids": [
+            "akk-qannau",
+            "phn-qna"
           ]
         }
       ]
@@ -144,5 +167,138 @@
       ]
     }
   ],
-  "note": "The Aramaic verb קְנָא for buying in Ezra 7:17 belongs to Hebrew קנה and is filed in qanah."
+  "note": "The Aramaic verb קְנָא for buying in Ezra 7:17 belongs to Hebrew קנה and is filed in qanah.\n\nCognates (2026-12-03): the jealousy and zeal of the root now stand in Akkadian (qenû, qannāʾu, qinû), Phoenician-Punic (qnʾ “be zealous”, qnʾ “zealous, pious”), Ge'ez (ቀንአ, with the same two sides, jealousy and zeal for a cause, as Numbers 25:11) and Jewish Aramaic. Arabic قَنَأَ “be intensely red” is recorded as possible and named on no word: it may show the root's first sense, the face reddening with passion, but scripture's use gives no colour. The Peshitta “nest” word filed here (קֵנ) belongs to the root קננ, not to קנא. Krahmalkov and Dillmann are read from the OCR.",
+  "cognates": [
+    {
+      "id": "akk-qenu",
+      "lang": "akk",
+      "form": "qenû",
+      "translit": "qenû",
+      "gloss": "be(come) jealous",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000096570, qenû [be(come) jealous] V",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000096570.html"
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000327 qnʾ [envy] V, AKK009559 qenû [jealous] V"
+        }
+      ]
+    },
+    {
+      "id": "akk-qannau",
+      "lang": "akk",
+      "form": "qannāʾu",
+      "translit": "qannāʾu",
+      "gloss": "jealous",
+      "relation": "cognate",
+      "note": "The same pattern as Hebrew קַנָּא.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000015170, qannāʾu [jealous] AJ",
+          "note": "Middle Babylonian, ×2."
+        }
+      ]
+    },
+    {
+      "id": "akk-qinu",
+      "lang": "akk",
+      "form": "qinû",
+      "translit": "qinû",
+      "gloss": "envy",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000036550, qinû [envy] N"
+        }
+      ]
+    },
+    {
+      "id": "phn-qna",
+      "lang": "phn",
+      "form": "𐤒𐤍𐤀",
+      "translit": "qnʾ",
+      "gloss": "be zealous; (adj.) zealous, pious",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 428, Q-N-ʾ I (verb) and QNʾ II (adjective) (read from the OCR)",
+          "note": "“Q-N-ʾ I [Heb. q-n-ʾ] v. qal/piʿel BE ZEALOUS”, CIS i 5510.7 (Pu) “If he who serves shall be zealous, wealth and prosperity shall be his”; “QNʾ II [Heb. qannāʾ, qannōʾ] n./adj. ZEALOUS, PIOUS”, KAI 161.3 (NPu), of king Micipsa, “the Zealous One”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000327 qnʾ [envy] V, PUN001799 qnʾ [zealous] V"
+        }
+      ]
+    },
+    {
+      "id": "gez-qanea",
+      "lang": "gez",
+      "form": "ቀንአ",
+      "translit": "qanʾa; n. qənʾat",
+      "gloss": "be jealous, envy; be zealous, burn with zeal or anger for or against; emulate; (qənʾat) jealousy, zeal",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "col. 445, ቀንአ; ቅንአት (read from the OCR)",
+          "note": "“1) zelotypum esse, invidere … Gen. 26, 14. 30, 1. 37, 11; Num. 5, 14 … 2) zelare, ardenti studio vel ira flagrare … a) c. ለ ejus, cujus causam quis defendit: Num. 11, 29. 25, 11. 13; 3 Reg. 19, 10 … 3) aemulari”. Dillmann compares the Amharic “valde rubuit”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000327 qnʾ [envy] V, GEZ004348 qanʾa [envious] V"
+        }
+      ]
+    },
+    {
+      "id": "arc-qney",
+      "lang": "arc",
+      "form": "קַנֵּי, קִנְאָה",
+      "translit": "qannē (Pa.), qinʾā",
+      "gloss": "be zealous for, be jealous; suspect of unfaithfulness; (noun) jealousy, zeal",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. קְנֵי ch., S01567",
+          "note": "“to be zealous for; to be jealous; to suspect of unfaithfulness. Targ. Num. XI, 29. Ib. XXV, 11”; Targ. O. Gen. XXX, 1."
+        },
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. קִנְאָה ² ch., S01512",
+          "note": "“same” as Hebrew קִנְאָה: Targ. Num. V, 14, sq."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000327 qnʾ [envy] V, ARM027182 QNY [jealous] V"
+        }
+      ]
+    },
+    {
+      "id": "ar-qanaa",
+      "lang": "ar",
+      "form": "قَنَأَ",
+      "translit": "qanaʾa",
+      "gloss": "be intensely red; (II) dye (the beard) intensely red",
+      "relation": "possible",
+      "note": "Anderson and Moser set it with the jealousy root, as Dillmann compares the Amharic “valde rubuit”: the face reddening with passion. It shares the colour, not the jealousy, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2565, root قنأ, قَنَأَ (n36248); قنّأ (n36249); قَانِئٌ (n36253)",
+          "note": "“It … was, or became, intensely red … قَنَأَتْ لِحْيَتُهُ”; “He rendered … his beard intensely red with dye”; “A thing intensely red”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000327 qnʾ [envy] V, ARB030718 qanaA^a [red]"
+        }
+      ]
+    }
+  ]
 }

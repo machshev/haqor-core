@@ -3,7 +3,7 @@
   "root": "אצר",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-03",
   "gloss": "store, treasury",
   "summary": "אוצר denotes a storehouse or treasury where things are kept.",
   "words": [
@@ -29,6 +29,7 @@
         }
       ],
       "cognate_ids": [
+        "akk-ussaru",
         "arc-a00826"
       ]
     },
@@ -59,6 +60,9 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-atsar"
           ]
         },
         {
@@ -76,6 +80,9 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-atsar"
           ]
         },
         {
@@ -99,7 +106,7 @@
     }
   ],
   "doctrine": [],
-  "note": "Drafted from Psalms 32–33 audit.",
+  "note": "Drafted from Psalms 32–33 audit.\n\nCognates (2026-12-03): Jewish Aramaic אֲצַר “store up” (Jastrow) now stands beside the noun אוֹצָרָא for the verb's qal and niphal; Akkadian uṣṣāru “storehouse” is recorded as possible on אוֹצָר. Nothing was found in Arabic (أصر is “bind”), Phoenician (Krahmalkov has no ʾṢR “store”), Ugaritic or Ge'ez. The hiphil “put in charge of (the stores)” rests on the Hebrew alone.",
   "cognates": [
     {
       "id": "arc-a00826",
@@ -112,6 +119,41 @@
         {
           "source": "jastrow-1903",
           "locator": "אוֹצָרָא, A00826, Targum Genesis 41:56"
+        }
+      ]
+    },
+    {
+      "id": "arc-atsar",
+      "lang": "arc",
+      "form": "אֲצַר",
+      "translit": "ʾăṣar; Ithpe. ʾitʾăṣar",
+      "gloss": "store up, lay up in store; (Ithpe.) be stored up",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. אֲצַר I ch., A02889",
+          "note": "“same” as Hebrew אָצַר: Targ. O. Gen. XLI, 35 (Var. ויוצרון); B. Bath. 90ᵇ פוק אצר לי “go out and buy up for me for storage”; Ithpe. “to be stored up. Targ. Is. XXIII, 18”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM001315 ʾṣr [store] V, ARM002481 ʾṢR [store] V"
+        }
+      ]
+    },
+    {
+      "id": "akk-ussaru",
+      "lang": "akk",
+      "form": "uṣṣāru",
+      "translit": "uṣṣāru",
+      "gloss": "storehouse",
+      "relation": "possible",
+      "note": "Neo-Assyrian only and rare (×10); its fit with ʾṣr is by form and sense, not yet argued from its derivation.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000063470, uṣṣāru [storehouse] N",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000063470.html"
         }
       ]
     }

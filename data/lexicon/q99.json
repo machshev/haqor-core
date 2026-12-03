@@ -3,7 +3,7 @@
   "root": "קצצ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "tags": [],
   "gloss": "cut off, end",
   "summary": "What is cut off has a definite limit. An interval ends when its allotted time has passed, and the end curtain is the one at the edge of a set.",
@@ -34,6 +34,9 @@
               "ref": "Dan.12.13",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-qets"
           ]
         }
       ]
@@ -65,6 +68,9 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "phn-qsy"
           ]
         },
         {
@@ -86,6 +92,9 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "phn-qsy"
           ]
         },
         {
@@ -132,6 +141,9 @@
               "ref": "Exo.26.10",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-qets"
           ]
         }
       ]
@@ -196,8 +208,39 @@
           "locator": "קְצַץ, S01837, Targum Deuteronomy 19:5"
         }
       ]
+    },
+    {
+      "id": "arc-qets",
+      "lang": "arc",
+      "form": "קֵץ, קִיצָּא",
+      "translit": "qēṣ, qiṣṣā; pl. qiṣṣayyā",
+      "gloss": "end; the end (of an age, of a house)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. קֵץ ² ch., S01780",
+          "note": "“same” as Hebrew קֵץ “end, term, designated time”: Targ. O. Gen. VI, 13; Targ. Ez. VII, 6; Lam. R. to IV, 18 קרב קצנו ק׳ דההיא ביתא “‘our end has come near’, the end of that house (the Temple)”."
+        }
+      ]
+    },
+    {
+      "id": "phn-qsy",
+      "lang": "phn",
+      "form": "𐤒𐤑𐤉",
+      "translit": "qṣy",
+      "gloss": "cut off, kill",
+      "relation": "possible",
+      "note": "A third-weak root, as Hebrew קצה; recorded for the shared biconsonantal qṣ “cut off”.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 430, Q-Ṣ-Y (read from the OCR)",
+          "note": "“[Heb. q-ṣ-y] v. qal/piʿel CUT OFF, KILL”, KAI 14.9/11 (Ph), Eshmunazor's curse: the holy gods “shall cut off that person of royal lineage”; CIS i 3784.1–3 (Pu) “Baalhammon shall cut him off!”."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "Emek Keziz in Joshua 18:21 is a place. The connection of that place-name to cutting remains uncertain."
+  "note": "Emek Keziz in Joshua 18:21 is a place. The connection of that place-name to cutting remains uncertain.\n\nCognates (2026-12-03): Jewish Aramaic קֵץ “end” (Jastrow) is now named on קֵץ and קִיצוֹן, which until now had no cognate. Phoenician q-ṣ-y “cut off, kill” is recorded as possible on the verb: it is the third-weak root, as Hebrew קצה, sharing the two consonants. Anderson and Moser give a Ugaritic qṣ “end” (UGC003539) and set Arabic قَصٌّ beside קֵץ, but Segert's glossary lacks the Ugaritic word, so it is not entered; check DULAT. Whether “end” comes from “cut off” is still argued only from the shared consonants."
 }

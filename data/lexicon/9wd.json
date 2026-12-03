@@ -3,7 +3,7 @@
   "root": "צוד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "hunting",
     "refuge",
@@ -64,7 +64,11 @@
         }
       ],
       "cognate_ids": [
-        "ar-sayd"
+        "akk-sadu",
+        "ar-sayd",
+        "arc-tsud",
+        "sab-syd",
+        "uga-swd"
       ]
     },
     {
@@ -96,7 +100,11 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "ar-sayd"
+        "ar-sayd",
+        "arc-tsud",
+        "phn-sd",
+        "sab-syd",
+        "uga-swd"
       ]
     },
     {
@@ -121,7 +129,10 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "ar-sayd"
+        "akk-sayyadu",
+        "ar-sayd",
+        "arc-tsud",
+        "sab-syd"
       ]
     },
     {
@@ -149,6 +160,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-siditu"
       ]
     },
     {
@@ -174,7 +188,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "akk-siditu"
+      ]
     },
     {
       "lemma": "צֵידָה",
@@ -199,7 +216,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "akk-siditu"
+      ]
     },
     {
       "lemma": "מְצוּדָה",
@@ -229,7 +249,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "arc-metsudta"
+      ]
     },
     {
       "lemma": "מְצָד",
@@ -288,7 +311,8 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "ar-sayd"
+        "ar-sayd",
+        "arc-metsudta"
       ]
     },
     {
@@ -309,6 +333,9 @@
               "ref": "Pro.12.12",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-metsudta"
           ]
         },
         {
@@ -343,8 +370,161 @@
       "sounds": {
         "צ": "ṣ"
       }
+    },
+    {
+      "id": "uga-swd",
+      "lang": "uga",
+      "form": "𐎕𐎄",
+      "translit": "ṣd (/ṣ-w-d/), tṣdn",
+      "gloss": "hunt; (ṣd) give a banquet(?)",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 198, §93 Glossary, /ṣ-w-d/ (read from the OCR)",
+          "note": "“/ṣ-w-d/: tṣdn 1.114:23 = 88.3, 1.17:VI:40 = 88.63 ‘to hunt’ (H. ṣād, yāṣûd, Akkad. ṣâdu, cf. Arab. ṣāda, yaṣīdu); ṣd 1.114:1 = 88.3(?) ‘to give a banquet’(?)”; the preceding entry glosses ṣd with Arab. ṣayd “game”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000456 ṣyd [hunt] V, UGC003850 ṣd; SEM000455 ṣyd [game] N, UGC003851 ṣd [hunt] N"
+        }
+      ]
+    },
+    {
+      "id": "sab-syd",
+      "lang": "sem",
+      "form": "𐩮𐩵, 𐩮𐩺𐩵",
+      "translit": "ṣd, var. ṣyd; pl. ṣydhmw",
+      "gloss": "hunt, perform the ritual hunt; hunt, game; (pl.) “hunters”, a branch of the army",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 421, ṢYD (verb; noun ṣd, ṣyd; plural ṣydhmw) (read from the OCR)",
+          "note": "“HUNT; specifically, PERFORM A RITUAL HUNT [Ar ṣāda (y) id.]”; noun “(1) (RITUAL) HUNT … (2) GAME, HUNTED ANIMALS”; pl. “‘HUNTERS’, name of a branch of the military (SCOUTS?) [Cf Ar ṣayyād ‘hunter’]”."
+        }
+      ]
+    },
+    {
+      "id": "phn-sd",
+      "lang": "phn",
+      "form": "𐤑𐤃",
+      "translit": "ṣd",
+      "gloss": "wild game",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "pp. 411–412, ṢD I (read from the OCR)",
+          "note": "“[Heb. ṣayid] n.m. WILD GAME”, KAI 69.12 (Pu) zbḥ ṣd “a sacrifice of game”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000455 ṣyd [game] N, PUN001716 ṣd [wild] N"
+        }
+      ]
+    },
+    {
+      "id": "arc-tsud",
+      "lang": "arc",
+      "form": "צוּד, צָיֵיד",
+      "translit": "ṣūd, part. ṣāyēd",
+      "gloss": "hunt, catch; (part.) hunter",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. צוּד ² ch., R00162",
+          "note": "“same” as Hebrew צוּד; Targ. Gen. XXVII, 3; 5; 33; Gen. R. s. 67 ציידא היך צָדוּךְ “how they caught thee, O hunter!”"
+        },
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. צֵידָא, R00309",
+          "note": "“hunting, ensnaring. Targ. Gen. XXVII, 30 … game. Targ. ib. XXVII, 3”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000456 ṣyd [hunt] V, ARM025357 ṢWD [take] V; SEM000455, ARM025480 ṣyd [game] N"
+        }
+      ]
+    },
+    {
+      "id": "arc-metsudta",
+      "lang": "arc",
+      "form": "מְצוּדְתָּא",
+      "translit": "məṣūdtā",
+      "gloss": "net, trap; stronghold",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. מְצוּדְתָּא, M02283",
+          "note": "“ch. = h. מְצוּדָה … net, trap … stronghold. — Pl. מְצוּדָתָא. Targ. Jud. VI, 2”."
+        }
+      ]
+    },
+    {
+      "id": "akk-siditu",
+      "lang": "akk",
+      "form": "ṣidītu",
+      "translit": "ṣidītu, eṣidītu",
+      "gloss": "(travel) provisions",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000021670, ṣidītu [(travel) provisions] N",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000021670.html"
+        },
+        {
+          "source": "oracc",
+          "locator": "atae x000010480, eṣidītu [provisions] N"
+        }
+      ]
+    },
+    {
+      "id": "akk-sadu",
+      "lang": "akk",
+      "form": "ṣâdu",
+      "translit": "ṣâdu",
+      "gloss": "prowl, roam about",
+      "relation": "possible",
+      "note": "Anderson and Moser set it with the hunting verb; its sense is roaming, not taking game.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000045140, ṣâdu [prowl] V",
+          "note": "“prowl; roam about; roaming; spin; whirl”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000456 ṣyd [hunt] V, AKK010906 ṣâdu [prowl] V"
+        }
+      ]
+    },
+    {
+      "id": "akk-sayyadu",
+      "lang": "akk",
+      "form": "ṣayyādu",
+      "translit": "ṣayyādu",
+      "gloss": "hunter; vagrant",
+      "relation": "possible",
+      "note": "Late (Neo-Assyrian, Seleucid) and rare: possibly borrowed from Aramaic.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000126980, ṣayyādu [vagrant] N",
+          "note": "meanings “hunter; vagrant” (×9)."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The Arabic comparison supports the hunting words. Whether the stronghold nouns and the siegeworks of Ecclesiastes share their origin with the hunting terms is less certain."
+  "note": "The Arabic comparison supports the hunting words. Whether the stronghold nouns and the siegeworks of Ecclesiastes share their origin with the hunting terms is less certain.\n\nCognates (2026-12-03): the hunting words now have Ugaritic, Sabaean, Phoenician and Aramaic support, all with ṣ. The provisions words (צִיד, צַיִד, צֵידָה) are tied to Akkadian ṣidītu “(travel) provisions”, which supports their place under this root. Aramaic מְצוּדְתָּא has both “net” and “stronghold”, so the two מְצוּדָה nouns share one word outside Hebrew too; the stronghold sense of מְצָד and the siegeworks of מָצוֹד still lack a cognate of their own. Ugaritic ṣd “give a banquet”(?) (Segert) may bear on the provisions sense. The Segert and Biella page numbers are read from the OCR."
 }

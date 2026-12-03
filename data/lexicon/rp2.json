@@ -3,7 +3,7 @@
   "root": "רפא",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "health",
     "restoration"
@@ -48,6 +48,9 @@
               "kin": [
                 "recovery",
                 "health"
+              ],
+              "cognate_ids": [
+                "phn-rpa"
               ]
             },
             {
@@ -101,6 +104,9 @@
               ],
               "kin": [
                 "recovery"
+              ],
+              "cognate_ids": [
+                "phn-rpa"
               ]
             }
           ]
@@ -128,6 +134,9 @@
               ],
               "kin": [
                 "medicine"
+              ],
+              "cognate_ids": [
+                "phn-rpa"
               ]
             },
             {
@@ -165,6 +174,9 @@
                 {
                   "ref": "2Ch.22.6"
                 }
+              ],
+              "cognate_ids": [
+                "phn-rpa"
               ]
             }
           ]
@@ -219,6 +231,9 @@
           "kin": [
             "heal",
             "medicine"
+          ],
+          "cognate_ids": [
+            "phn-rpa"
           ]
         },
         {
@@ -268,7 +283,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "phn-rpa"
+      ]
     },
     {
       "lemma": "רִפְאוּת",
@@ -295,7 +313,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "phn-rpa"
+      ]
     }
   ],
   "cognates": [
@@ -312,8 +333,27 @@
           "locator": "p. 1117, رَفَأَ n16083, the passage on mending or darning a garment"
         }
       ]
+    },
+    {
+      "id": "phn-rpa",
+      "lang": "phn",
+      "form": "𐤓𐤐𐤀",
+      "translit": "rpʾ",
+      "gloss": "heal; (rpʾ, noun) physician",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 446, R-P-ʾ I (verb) and RPʾ II (noun) (read from the OCR)",
+          "note": "“R-P-ʾ I [Heb. r-p-ʾ] v. qal HEAL”, KAI 66.2 (Pu) rpyʾ “He [the god Eshmun] healed him”; “RPʾ II [Heb. rōpē] n.m. PHYSICIAN”, CIS i 4884.4/6 (Pu) ʿbdʾšmn bn bʿlytn hrpʾ “Abdeshmun son of Baalyaton, the physician”; RPʾ III, the name-type rpʾ-DN “DN heal!”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000367 rpʾ [heal] V, PUN001886 rpʾ [heal] V"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The Peshitta root spelled רפא means slacken or let go, answering to Hebrew רפה. It is distinct from healing. The Arabic use for repairing cloth supports the repair sense in 1 Kings 18:30. The shorter names Rapha and Raphu permit a connection with healing, although their stories offer no explanation."
+  "note": "The Peshitta root spelled רפא means slacken or let go, answering to Hebrew רפה. It is distinct from healing. The Arabic use for repairing cloth supports the repair sense in 1 Kings 18:30. The shorter names Rapha and Raphu permit a connection with healing, although their stories offer no explanation.\n\nCognates (2026-12-03): Phoenician-Punic rpʾ “heal” and rpʾ “physician” (Krahmalkov) now support the healing senses; the Arabic رَفَأَ “repair a torn garment” is named on the piel “repair” sense, which it alone fits. Anderson and Moser list a Ugaritic rpʾ “heal” (UGC003656), but Segert's glossary has only rpu, the netherworld god and the rpum shades, so it is not entered; check DULAT. Aramaic heals with אסי, and no Akkadian, Ge'ez or Sabaean cognate was found. Whether healing grew from Arabic's “mend, repair”, or the reverse, is open. The sense “calm composure” of מַרְפֵּא and “restore a people” have no cognate."
 }
