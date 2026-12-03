@@ -40,7 +40,9 @@
         }
       ],
       "cognate_ids": [
-        "akk-ikkaru"
+        "akk-ikkaru",
+        "mand-kara",
+        "ar-akkar"
       ]
     },
     {
@@ -68,6 +70,11 @@
             "farmer"
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-ikkaru",
+        "mand-kara",
+        "ar-akkar"
       ]
     }
   ],
@@ -86,8 +93,41 @@
           "locator": "armep x000005320, ikkaru [farmer] N"
         }
       ]
+    },
+    {
+      "id": "mand-kara",
+      "lang": "arc",
+      "form": "ࡏࡊࡀࡓࡀ",
+      "translit": "ʿkara (pl. ʿkaria); ʿkaruta; AKR III",
+      "gloss": "peasant, husbandman, tiller of the soil; (ʿkaruta) tillage; (verb) plough, dig, cultivate",
+      "relation": "cognate",
+      "note": "Mandaic. Drower–Macuch derive it from Akkadian ikkaru and set it beside Hebrew אִכָּר.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 349, ʿkara, ʿkaruta; p. 18, AKR III (read from the OCR)",
+          "note": "ʿkara “(a) peasant, husbandman, tiller of soil, (b) cultivated soil?”; ʿkara msadra “a methodical husbandman” Gy 213:15; damia lʿkara d-zarh “resembleth a husbandman that soweth” Gy 214:20; ʿkaruta “tillage”; AKR III “to plough, dig, cultivate”."
+        }
+      ]
+    },
+    {
+      "id": "ar-akkar",
+      "lang": "ar",
+      "form": "أَكَّارٌ؛ أَكَرَ",
+      "translit": "ʾakkār; ʾakara",
+      "gloss": "tiller, cultivator of land; (verb) till the ground, plough it up for sowing, dig",
+      "relation": "possible",
+      "note": "The Arabic has the same doubled-k occupational form as the Hebrew and Aramaic. It may be a loan from Aramaic (Drower–Macuch refer to Fraenkel's study of Aramaic loanwords in Arabic), so it is not independent evidence for the root.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 71, أَكَّارٌ n987; p. 70, أَكَرَ n983",
+          "note": "أَكَّارٌ “A tiller, or cultivator, of land”, pl. أَكَرَةٌ; أَكَرَ “He tilled the ground; ploughed it up for sowing. He dug the ground.”"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-01"
+  "updated": "2026-12-03",
+  "note": "Cognates (2026-12-03): Mandaic ʿkara “husbandman, tiller of the soil” with the verb AKR III “plough, dig, cultivate” (Drower–Macuch) and Arabic أَكَّارٌ “tiller of land” with أَكَرَ “till, plough” (Lane) are added; the Arabic is entered as possible because it may be borrowed from Aramaic. Akkadian ikkāru is now named on the Syriac word as well. No Ugaritic, Phoenician-Punic or Ge'ez form was found (Wiktionary's link to Ge'ez ሀገር “land, country” does not match in sound)."
 }

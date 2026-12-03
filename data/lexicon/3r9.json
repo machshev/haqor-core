@@ -3,7 +3,7 @@
   "root": "ערצ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "tags": [
     "fear",
     "violence"
@@ -57,6 +57,9 @@
               ],
               "id": "terrify"
             }
+          ],
+          "cognate_ids": [
+            "ar-aris"
           ]
         },
         {
@@ -78,6 +81,9 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "ar-aris"
           ]
         },
         {
@@ -95,6 +101,9 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "ar-aris"
           ]
         }
       ]
@@ -235,6 +244,9 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "ar-arada"
           ]
         }
       ]
@@ -244,23 +256,53 @@
     {
       "id": "ar-aris",
       "lang": "ar",
-      "form": "عَرِصَ",
-      "translit": "ʿariṣa",
-      "gloss": "be brisk or leap",
+      "form": "عَرِصَ؛ اِعْتَرَصَ",
+      "translit": "ʿariṣa; iʿtaraṣa",
+      "gloss": "be brisk or leap; (of lightning, a sword) quiver, flicker; (form VIII, of the skin) quiver, quake",
       "relation": "possible",
       "evidence": [
         {
           "source": "lane",
-          "locator": "p. 2001, عَرِصَ, entry n28668"
+          "locator": "p. 2001, عَرِصَ, entry n28668",
+          "note": "“was, or became, brisk, lively”; “leaped, jumped”; عَرِصَ البَرْقُ “the lightning… quivered; flickered”; جِلْدُهُ اعترص “His skin quivered, or quaked”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM001267 ʿrṣ [tremble] V, ARB020963 EaraSa [restless]"
         }
       ],
       "sounds": {
         "ע": "ʿ",
         "צ": "ṣ"
       },
-      "note": "The consonants correspond. The Arabic movement is lively or bounding, while the Hebrew speaks of dread."
+      "note": "The consonants correspond. Besides lively or bounding movement, Lane gives quivering: lightning flickers, a sword vibrates, and with form VIII “his skin quivered, or quaked”. That trembling is the nearest point to the Hebrew dread."
+    },
+    {
+      "id": "ar-arada",
+      "lang": "ar",
+      "form": "عَرَضَ لَهُ",
+      "translit": "ʿaraḍa lahu",
+      "gloss": "(of an event, a disease) happen to him, befall him",
+      "relation": "possible",
+      "sounds": {
+        "ע": "ʿ",
+        "צ": "ṣ́"
+      },
+      "note": "The meaning matches the Syriac “befall” exactly, but Arabic ḍ (older ṣ́) normally appears as ע in Aramaic, not צ, so the sound is irregular.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "pp. 2002–2004, عَرُضَ n28681 (عَرَضَ لَهُ)",
+          "note": "said “of an event, or of a disease, and the like… [meaning It happened to him; it befell him; it occurred to him]”; also اعترض in the same sense."
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Arabic اعترض (iʕtaraḍa), verb",
+          "note": "“to happen to, to befall (someone)”, among other senses."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The slope in Job 30:6 is identifiable from its setting, but its derivation is uncertain. The Syriac words for happening and for a stranger offer no clear semantic evidence for dread. The stranger עָרצָא (1Pe 2:11, SEDRA 2421) and the verb ערַצ “befall” (1Pe 5:9, SEDRA 2420) were added for 1 Peter; how either joins the Hebrew “dread” is not understood."
+  "note": "The slope in Job 30:6 is identifiable from its setting, but its derivation is uncertain. The Syriac words for happening and for a stranger offer no clear semantic evidence for dread. The stranger עָרצָא (1Pe 2:11, SEDRA 2421) and the verb ערַצ “befall” (1Pe 5:9, SEDRA 2420) were added for 1 Peter; how either joins the Hebrew “dread” is not understood.\n\nCognates (2026-12-03): Arabic عَرِصَ is now named on the verb's stems, since Lane also gives it the sense “quiver, quake” (of lightning, a sword, the skin), the trembling of dread; Anderson and Moser set the two together as ʿrṣ “tremble”. Arabic عَرَضَ لَهُ “it befell him” (Lane) is entered as possible for the Syriac ערַצ “befall”: the meaning matches, but its ḍ would normally appear as ע in Aramaic. No cognate was found for the ravine slope or the Syriac stranger, and no Akkadian, Ugaritic, Mandaic, Sabaic or Ge'ez form was found. Arabic غَرِضَ “be vexed, distressed” has ġ and ḍ and is not entered."
 }

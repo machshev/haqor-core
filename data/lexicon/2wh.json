@@ -3,7 +3,7 @@
   "root": "אוה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "tags": [
     "desire",
     "appetite"
@@ -30,6 +30,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-aya",
+        "akk-ittu"
       ]
     },
     {
@@ -245,6 +249,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-ayyu"
       ]
     },
     {
@@ -272,6 +279,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-aya"
       ]
     },
     {
@@ -299,6 +309,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-ibn-awa"
       ]
     },
     {
@@ -330,6 +343,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-aya",
+        "akk-ittu"
       ]
     },
     {
@@ -383,6 +400,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-aya",
+        "akk-ittu"
       ]
     },
     {
@@ -402,6 +423,9 @@
               "ref": "Luk.16.17",
               "role": "defining"
             }
+          ],
+          "kin": [
+            "syriac-sign"
           ]
         }
       ]
@@ -422,8 +446,78 @@
         }
       ],
       "note": "Arabic specifically requests compassion. It gives only a limited comparison for the general Hebrew verb of longing."
+    },
+    {
+      "id": "ar-aya",
+      "lang": "ar",
+      "form": "آيَةٌ؛ أَيَّا",
+      "translit": "ʾāya; ʾayyā",
+      "gloss": "sign, token, mark by which a person or thing is known; (form II) put or set a sign, token or mark",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 135, آيَةٌ n1572; p. 131, أَيَّا آيَةً n1554",
+          "note": "آيَةٌ “A sign, token, or mark, by which a person or thing is known; syn. عَلَامَةٌ”; أَيَّا آيَةً “He put, or set, a sign, token, or mark, by which a person or thing might be known.”"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Arabic آية (ʔāya), noun",
+          "note": "“sign, token; verse (of a holy book); prodigy, marvel”."
+        }
+      ]
+    },
+    {
+      "id": "akk-ittu",
+      "lang": "akk",
+      "form": "ittu",
+      "translit": "ittu (pl. ittātu, idātu)",
+      "gloss": "sign, omen, portent; characteristic",
+      "relation": "possible",
+      "note": "The meaning matches the sign closely; the doubled t and the plural idātu leave the shape of the Akkadian stem uncertain against Hebrew אוֹת.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000005860, ittu [sign] N; armep x000061160, ittu [peculiarity] N",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000005860.html",
+          "note": "Senses “sign”, “omen”, “portent”, “agreed point” (1022 instances); the second entry “character, characteristic, ominous condition, portent, sign, written proof”."
+        }
+      ]
+    },
+    {
+      "id": "ar-ibn-awa",
+      "lang": "ar",
+      "form": "اِبْنُ آوَى",
+      "translit": "ibn ʾāwā",
+      "gloss": "jackal",
+      "relation": "possible",
+      "note": "Lane files it under أوى; the comparison rests on the shared ʾw- and on the howling animal of the desert ruins.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 131, اِبْنُ آوَى n1546",
+          "note": "“[The jackal;] a certain small beast… آوَى is inseparable from ابن”, pl. بَنَاتُ آوَى."
+        }
+      ]
+    },
+    {
+      "id": "akk-ayyu",
+      "lang": "akk",
+      "form": "ayyû",
+      "translit": "ayyû",
+      "gloss": "(a bird)",
+      "relation": "possible",
+      "note": "The Akkadian bird is not identified, so only the form matches.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000083550, ayyû [(a bird)] N",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000083550.html",
+          "note": "6 instances, Neo-Assyrian."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The place name Kibroth-hattaavah already belongs to qavar. The written form או in Proverbs 31:4 may represent desire, but the reading tradition points to the interrogative. The many ordinary occurrences of אוֹ “or” are a separate word. The relation of Evi’s name to desire is uncertain."
+  "note": "The place name Kibroth-hattaavah already belongs to qavar. The written form או in Proverbs 31:4 may represent desire, but the reading tradition points to the interrogative. The many ordinary occurrences of אוֹ “or” are a separate word. The relation of Evi’s name to desire is uncertain.\n\nCognates (2026-12-03): Arabic آيَةٌ “sign, token, mark” with أَيَّا آيَةً “set a sign or mark” (Lane) is added on the sign words and on the hithpael “mark out”; Akkadian ittu “sign, omen” (Oracc) is added as possible on the sign words. Arabic اِبْنُ آوَى “jackal” (Lane) is entered as possible for the howling animal אִי, and Akkadian ayyû, an unidentified bird (Oracc), as possible for אַיָּה. Arabic يُؤْيُؤٌ, which Lane names only in a list of falcons, does not match the consonants and is not entered. No cognate was found for the desire words: Arabic هَوِيَ “love”, هَوًى “desire, passion” (Wiktionary) has h, not ʾ, and ٱسْتَأْوَى asks for compassion only. The Syriac letter (a written sign) is made kin to the Syriac sign. So the sign words and the desire words have no cognate in common, which leaves open whether they are one root."
 }

@@ -3,7 +3,7 @@
   "root": "אלמנ",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-03",
   "gloss": "widow",
   "summary": "A widow is a woman whose husband has died, and Yahweh is judge of widows.",
   "words": [
@@ -27,6 +27,13 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-almattu",
+        "uga-almnt",
+        "phn-lmt",
+        "arc-armalta",
+        "mand-armalta"
       ]
     },
     {
@@ -47,8 +54,15 @@
               "ref": "Jer.51.5",
               "role": "defining"
             }
+          ],
+          "kin": [
+            "widow"
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-almattu",
+        "mand-armalta"
       ]
     },
     {
@@ -69,8 +83,15 @@
               "ref": "Isa.47.9",
               "role": "defining"
             }
+          ],
+          "kin": [
+            "widow"
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-almattu",
+        "mand-armalta"
       ]
     },
     {
@@ -91,12 +112,19 @@
               "ref": "Gen.38.14",
               "role": "defining"
             }
+          ],
+          "kin": [
+            "widow"
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-almattu",
+        "mand-armalta"
       ]
     }
   ],
-  "note": "Drafted for Psalm 68 coverage.",
+  "note": "Drafted for Psalm 68 coverage.\n\nCognates (2026-12-03): Akkadian almattu “widow” (plural almanātu, keeping the n) with almanūtu “widow(er)hood” (Oracc), Ugaritic almnt “widow” (Segert) and Phoenician ʾlmt “widow” (Krahmalkov) are added; all three keep the l and m of the Hebrew, and Akkadian and Phoenician have assimilated the n. Mandaic armalta “widow”, armla “widower” (Drower–Macuch) goes with the Aramaic r-form and shares its doubt. The widower and widowhood words are made kin to the widow sense. Arabic أَرْمَلَةٌ “widow” (Lane p. 1160) belongs with the Aramaic r-form under رمل “become poor” and is not entered; Ge'ez uses another word.",
   "cognates": [
     {
       "id": "arc-armalta",
@@ -109,6 +137,75 @@
         {
           "source": "sedra",
           "locator": "armalta, widow"
+        }
+      ]
+    },
+    {
+      "id": "akk-almattu",
+      "lang": "akk",
+      "form": "almattu; almanūtu",
+      "translit": "almattu (pl. almanātu), almanūtu",
+      "gloss": "widow; (almanūtu) widow(er)hood",
+      "relation": "cognate",
+      "note": "The plural almanātu keeps the n that the singular almattu (from *almant-) has assimilated, the same n as Hebrew אַלְמָנָה.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000021120, almattu [widow] N",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000021120.html",
+          "note": "153 instances, Old Babylonian to Seleucid; forms include almattu, almanāti, almanātu."
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000085870, almanūtu [widow(er)hood] N; armep x000153890, almanūta alāku [be(come) a widow(er)] V",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000085870.html"
+        }
+      ]
+    },
+    {
+      "id": "uga-almnt",
+      "lang": "uga",
+      "form": "𐎀𐎍𐎎𐎐𐎚",
+      "translit": "almnt",
+      "gloss": "widow",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 179, glossary, almnt (read from the OCR)",
+          "note": "almnt /ʾalmanat-/ “widow” (H. ʾalmānā vs. Phoen. ʾlmt, Akkad. almattu); KTU 1.16:VI:45–46, 49–50, “you do not judge the judgment of the widow”, beside the orphan."
+        }
+      ]
+    },
+    {
+      "id": "phn-lmt",
+      "lang": "phn",
+      "form": "𐤀𐤋𐤌𐤕",
+      "translit": "ʾlmt",
+      "gloss": "widow",
+      "relation": "cognate",
+      "note": "Phoenician has assimilated the n, as Akkadian almattu has.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 53, ʾLMT, n.f. WIDOW (KAI 14.2–3, 13)",
+          "note": "ytm bn ʾlmt ʾnk, “I am an orphan, the son of a widow” (Eshmunazor of Sidon)."
+        }
+      ]
+    },
+    {
+      "id": "mand-armalta",
+      "lang": "arc",
+      "form": "ࡀࡓࡌࡀࡋࡕࡀ; ࡀࡓࡌࡋࡀ",
+      "translit": "armalta; armla; ARML",
+      "gloss": "widow; widower; (verb, from the nouns) become a widow(er)",
+      "relation": "possible",
+      "note": "Mandaic, with r for l and l for n, as in the Aramaic אַרְמְלָא, so the same doubt attaches to it.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 38, armalta, ARML, armla (read from the OCR)",
+          "note": "armalta “widow”, pl. armalata, armlata, “a widow that becomes a bride” Jb 107:3; ARML “to become a widow(er)”, armlat “she became a widow”; armla “widower”, pl. armilia, armlia uarmlata “widowers and widows” Gs 11:18."
         }
       ]
     }
