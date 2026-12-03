@@ -3,7 +3,7 @@
   "root": "נוד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "movement",
     "mourning"
@@ -38,7 +38,12 @@
                   "ref": "Psa.11.1"
                 }
               ],
-              "id": "move"
+              "id": "move",
+              "cognate_ids": [
+                "syc-nad",
+                "mand-nud",
+                "tig-nadnada"
+              ]
             },
             {
               "gloss": "wander or flee",
@@ -95,6 +100,11 @@
                 {
                   "ref": "Psa.36.12"
                 }
+              ],
+              "cognate_ids": [
+                "syc-nad",
+                "mand-nud",
+                "tig-nadnada"
               ]
             }
           ]
@@ -118,6 +128,11 @@
                 {
                   "ref": "Jer.48.27"
                 }
+              ],
+              "cognate_ids": [
+                "syc-nad",
+                "mand-nud",
+                "tig-nadnada"
               ]
             }
           ]
@@ -214,7 +229,10 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "arc-nud"
+        "arc-nud",
+        "syc-nad",
+        "mand-nud",
+        "tig-nadnada"
       ]
     },
     {
@@ -242,7 +260,10 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "arc-nud"
+        "arc-nud",
+        "syc-nad",
+        "mand-nud",
+        "tig-nadnada"
       ]
     }
   ],
@@ -258,6 +279,58 @@
         {
           "source": "jastrow-1903",
           "locator": "נוּד II, Targum Isaiah 24:19"
+        }
+      ]
+    },
+    {
+      "id": "syc-nad",
+      "lang": "syc",
+      "form": "ܢܳܕ",
+      "translit": "nāḏ; nīḏā",
+      "gloss": "shake; (nīḏā, nawdā) shaking, trembling, a shake of the head, an earthquake",
+      "relation": "cognate",
+      "note": "The Syriac verb and its nouns keep the bodily side of the root, the shaking and trembling, and Payne Smith gives “a shake of the head” for the noun, as Hebrew מָנוֹד רֹאשׁ “shaking of the head” (Psa 44:15) and נִיד “moving” of the lips (Job 16:5). Syriac does not show the sense “wander”.",
+      "evidence": [
+        {
+          "source": "sedra",
+          "locator": "lexeme 1922, ND (root 1147 NWD), shake; with 1923 NODA, earthquake; shaking"
+        },
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 338, ܢܝܕܐ",
+          "note": "“m. shaking, trembling; … a shake of the head; … an earthquake.” The OCR garbles the Syriac headword; it stands between ܢܝܒܐ “tusk” and the following entries, so read as ܢܝܕܐ."
+        }
+      ]
+    },
+    {
+      "id": "mand-nud",
+      "lang": "arc",
+      "form": "ࡍࡅࡃ",
+      "translit": "nud (pf. nad)",
+      "gloss": "shake, quake, tremble; (aphel) shake something",
+      "relation": "cognate",
+      "note": "Mandaic, beside the Jewish Aramaic already listed: used of a body shaking, hills and earth quaking, and in the aphel of shaking someone from his place. Like Syriac it has the shaking and not the wandering.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 293, NUD",
+          "note": "“NUD (Jew.-Aram. & H. נוד, Syr., Ar.; rel. to NDA & NDD) to shake, quake, tremble.” nadiun turia PD 864 “the hills shook”; arqa naida mn sadanh DC 34.224 “the earth quakes from its foundation”; aphel anidh Gy 85:1 f. “he shook it”."
+        }
+      ]
+    },
+    {
+      "id": "tig-nadnada",
+      "lang": "sem",
+      "form": "nädnäda",
+      "translit": "nädnäda",
+      "gloss": "shake",
+      "relation": "possible",
+      "note": "Tigre, a reduplicated root; Leslau derives it from nd, nwd and sets it beside Hebrew נוד “waver”. A reduplicated nd could equally come from נדד, so it is possible only. It is named only on the shaking senses.",
+      "evidence": [
+        {
+          "source": "leslau-1958",
+          "locator": "p. 33, under Hebrew נוד “waver, become aimless” (KB 600)",
+          "note": "“The root is reduplicated in Te. nädnäda “shake” (from nd, nwd), also näznäza, Tna. näznäzä only; cf. also Neo-Hebrew נדנד “shake.”” (read from the OCR)"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "סגד",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "tags": [
     "worship",
     "idolatry",
@@ -19,7 +19,10 @@
       "gloss": "bow down, prostrate oneself (to an idol)",
       "cognate_ids": [
         "ar-sajada",
-        "arc-segad"
+        "arc-segad",
+        "gez-sagada",
+        "mand-sgd",
+        "sab-msgd"
       ],
       "summary": "Four times, all in Isa 44–46 and all of bowing to a made god, three of them with הִשְׁתַּחֲוָה “bow down” beside it. Its few uses are fixed by their context and by the Aramaic, which is far commoner.",
       "stems": [
@@ -130,7 +133,10 @@
       ],
       "cognate_ids": [
         "ar-sajada",
-        "arc-segad"
+        "arc-segad",
+        "gez-sagada",
+        "mand-sgd",
+        "sab-msgd"
       ],
       "summary": "Twelve times in Daniel, eleven of them in chapter 3, where it is joined with נְפַל “fall” and set beside פְּלַח “serve”.",
       "stems": [
@@ -285,7 +291,10 @@
       "summary": "The Peshitta's ܣܓܕ (sgeḏ), about sixty times, for προσκυνέω (and in Rom 11:4 beside κάμπτω, bow the knee). It is said of God, of Jesus, of men, of idols and of the beast and his image.",
       "cognate_ids": [
         "ar-sajada",
-        "arc-segad"
+        "arc-segad",
+        "gez-sagada",
+        "mand-sgd",
+        "sab-msgd"
       ],
       "stems": [
         {
@@ -545,7 +554,10 @@
       "gloss": "worshipper",
       "summary": "The Peshitta's ܣܓܘܕܐ (sāḡoḏā), once, for προσκυνητής.",
       "cognate_ids": [
-        "ar-sajada"
+        "ar-sajada",
+        "gez-sagada",
+        "mand-sgd",
+        "sab-msgd"
       ],
       "senses": [
         {
@@ -600,6 +612,54 @@
           "source": "jastrow-1903",
           "locator": "s.v. סְגַד",
           "note": "Targ. Gen. XXIV, 26; Targ. O. ib. XXVII, 7."
+        }
+      ]
+    },
+    {
+      "id": "gez-sagada",
+      "lang": "gez",
+      "form": "ሰገደ",
+      "translit": "sägädä",
+      "gloss": "prostrate oneself, bow down before someone with the forehead touching the ground, to honour or to worship; (causative) make someone bow down",
+      "relation": "cognate",
+      "note": "Dillmann sets Hebrew סָגַד, Syriac and Arabic سَجَدَ at the head of the entry. The Ethiopic Bible uses it for bowing before men (Gen 23:7; 1Sa 25:41) and for worshipping God (Exo 20:5; Mat 4:10), the same two sides as the Aramaic of Daniel and the Peshitta. Its use is largely in the language of the church, so a borrowing through Christian Aramaic cannot be ruled out.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "cols. 398–399, ሰገደ",
+          "note": "“se prosternere vel procumbere coram aliquo, fronte humum tangendo, honoris testificandi vel adorandi causa … homines, Deum (προσκυνεῖν)”; Ruth 2:10; Gen 18:2; 42:6; Isa 44:17 ያስተበርክ ወይሰግድ ወይጼሊ “he kneels and bows down and prays”; Matt 4:10; Phil 2:10."
+        }
+      ]
+    },
+    {
+      "id": "mand-sgd",
+      "lang": "arc",
+      "form": "ࡎࡂࡃ",
+      "translit": "sgd (pf. sgid)",
+      "gloss": "bow oneself, worship; sagada worshipper; masgda place of worship",
+      "relation": "cognate",
+      "note": "Mandaic, an eastern Aramaic apart from the Jewish Aramaic already listed, with a later by-form ZGD. Used of bowing low before another and of worshipping fire and the pagan temples, and with the agent noun sagada “worshipper”, the same formation as the Peshitta’s סָגוֹדָא.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 318, SGD; with sagada 1 and masgda s.vv.",
+          "note": "“to bow oneself, worship”; sgidlia g-rba sigudta Gy 307:5 “he bowed low before me”; lnura sagda Jb 47:14 “worshippeth fire”; “DER.: masgda (var. mazgda), sagada, s(i)gudta.”"
+        }
+      ]
+    },
+    {
+      "id": "sab-msgd",
+      "lang": "sem",
+      "form": "msgdn",
+      "translit": "msgdn",
+      "gloss": "place of prayer",
+      "relation": "possible",
+      "note": "Sabaic has the noun only, once, on a pillar that came from a synagogue: it may be the Jewish community’s word taken from Aramaic rather than an inherited Sabaic one. The OCR of Biella cannot settle which sibilant letter it is written with, so it is given in transliteration only.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 327, SGD, s. msgdn (MUAf024p153)",
+          "note": "“PLACE OF PRAYER [Ar masjid “place of prostration = mosque.”] … wdbytn msgdn “and this house is the place of prayer” (on a pillar originally from a synagogue)”."
         }
       ]
     }
