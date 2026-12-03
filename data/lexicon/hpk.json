@@ -3,7 +3,7 @@
   "root": "הפכ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "tags": [
     "psalms"
   ],
@@ -74,7 +74,11 @@
         }
       ],
       "cognate_ids": [
-        "arc-e00741"
+        "arc-e00741",
+        "phn-hpk",
+        "uga-hpk",
+        "ar-afaka",
+        "akk-abaku"
       ]
     },
     {
@@ -100,7 +104,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "ar-afaka"
+      ]
     },
     {
       "lemma": "מַהְפֵּכָה",
@@ -125,7 +132,13 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "phn-hpk",
+        "uga-hpk",
+        "ar-afaka",
+        "akk-abaku"
+      ]
     },
     {
       "lemma": "מַהְפֶּכֶת",
@@ -168,6 +181,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "phn-hpk",
+        "uga-hpk",
+        "ar-afaka"
       ]
     },
     {
@@ -190,7 +208,13 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "phn-hpk",
+        "uga-hpk",
+        "ar-afaka",
+        "akk-abaku"
+      ]
     },
     {
       "lemma": "הֲפַכְפַּךְ",
@@ -211,6 +235,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-afaka"
       ]
     },
     {
@@ -307,6 +334,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "phn-hpk",
+        "uga-hpk"
       ]
     },
     {
@@ -380,6 +411,12 @@
             "overthrow-2"
           ]
         }
+      ],
+      "cognate_ids": [
+        "phn-hpk",
+        "uga-hpk",
+        "ar-afaka",
+        "akk-abaku"
       ]
     }
   ],
@@ -395,6 +432,87 @@
         {
           "source": "jastrow-1903",
           "locator": "הֲפַךְ, E00741, Targum Psalms 105:29"
+        }
+      ]
+    },
+    {
+      "id": "phn-hpk",
+      "lang": "phn",
+      "form": "𐤄𐤐𐤊",
+      "translit": "hpk",
+      "gloss": "overturn",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 161, H-P-K",
+          "note": "“v. qal OVERTURN”; KAI 1.2 (Ph) … thtpk ksʾ mlkh, “his royal throne shall overturn”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000132 hpk [overturn] V, PUN000593 hpk [overturn]"
+        }
+      ]
+    },
+    {
+      "id": "uga-hpk",
+      "lang": "uga",
+      "form": "𐎅𐎔𐎋",
+      "translit": "hpk",
+      "gloss": "upset, overturn",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "fisher-1969",
+          "locator": "p. 77, hpk (read from the OCR)",
+          "note": "“hpk upset”, compared with Ethiopic words for turning and overthrowing."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000132 hpk [overturn] V, UGC001771 hpk [overturn]"
+        }
+      ]
+    },
+    {
+      "id": "ar-afaka",
+      "lang": "ar",
+      "form": "أَفَكَ",
+      "translit": "ʾafaka; VIII iʾtafaka; ʾifk",
+      "gloss": "turn away, turn back; (VIII, of a town) be overturned; lie, falsehood",
+      "relation": "possible",
+      "note": "Initial ʾ for h is not a regular correspondence, but the use matches closely: the overturned towns of Lot, and a lie as a turning from the truth (compare תַּהְפֻּכוֹת).",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 69, root افك, أَفَكَهُ (n952)",
+          "note": "“He changed his, or its, manner of being, or state; and he turned him, or it, away, or back … or he changed, or perverted, his judgment”."
+        },
+        {
+          "source": "lane",
+          "locator": "p. 69, root افك, ٱئْتَفَكَتِ البَلْدَةُ (n953)",
+          "note": "“The land, or district, or the town … was, or became, overturned, or subverted, with its inhabitants: as were the towns of the people of Lot.”"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 69, root افك, إِفْكٌ (n954)",
+          "note": "“A lie; a falsehood”."
+        }
+      ]
+    },
+    {
+      "id": "akk-abaku",
+      "lang": "akk",
+      "form": "abāku",
+      "translit": "abāku",
+      "gloss": "overturn",
+      "relation": "possible",
+      "note": "A verb distinct from abāku “lead away”; the loss of h in Akkadian would make it hpk’s, but no source here states the link.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000065330, abāku [overturn] V",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000065330.html",
+          "note": "Senses “overturn”, “overturning”."
         }
       ]
     }

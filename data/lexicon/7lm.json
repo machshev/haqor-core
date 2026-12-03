@@ -3,7 +3,7 @@
   "root": "חלמ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "gloss": "dream, recover strength",
   "summary": "Joseph dreams of sheaves and stars, and describes what he saw to his family. Asaph compares the apparent substance of the wicked to a dream after waking. The verb also describes animals growing strong.",
   "words": [
@@ -39,7 +39,9 @@
               ],
               "cognate_ids": [
                 "ar-dream",
-                "arc-dream"
+                "arc-dream",
+                "uga-hlm",
+                "gez-halama"
               ]
             },
             {
@@ -51,6 +53,10 @@
                   "ref": "Job.39.4",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-halama-puberty",
+                "arc-hallim"
               ]
             }
           ]
@@ -72,6 +78,11 @@
                   "ref": "Jer.29.8",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-hallim",
+                "uga-hlm",
+                "gez-halama"
               ]
             }
           ]
@@ -109,7 +120,9 @@
       "gender": "m",
       "cognate_ids": [
         "ar-dream",
-        "arc-dream"
+        "arc-dream",
+        "uga-hlm",
+        "gez-halama"
       ]
     },
     {
@@ -140,7 +153,9 @@
       "lang": "arc",
       "cognate_ids": [
         "ar-dream",
-        "arc-dream"
+        "arc-dream",
+        "uga-hlm",
+        "gez-halama"
       ]
     },
     {
@@ -191,7 +206,9 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "arc-dream"
+        "arc-dream",
+        "uga-hlm",
+        "gez-halama"
       ]
     },
     {
@@ -214,7 +231,9 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "arc-dream"
+        "arc-dream",
+        "uga-hlm",
+        "gez-halama"
       ]
     },
     {
@@ -235,7 +254,10 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "arc-hallim"
+      ]
     },
     {
       "lemma": "חֲלִימוּתָא",
@@ -255,7 +277,10 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "arc-hallim"
+      ]
     },
     {
       "lemma": "חֲלַם",
@@ -298,7 +323,10 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "arc-hallim"
+      ]
     }
   ],
   "cognates": [
@@ -330,6 +358,85 @@
         {
           "source": "jastrow-1903",
           "locator": "s.v. חֶלְמָא, Targum Genesis 37:6"
+        }
+      ]
+    },
+    {
+      "id": "uga-hlm",
+      "lang": "uga",
+      "form": "𐎈𐎍𐎎",
+      "translit": "ḥlm",
+      "gloss": "dream",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "§93 Glossary, ḥlm (p. 186)",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984",
+          "note": "“ḥlm ‘dream’ (H. ḥălôm, Aram. ḥēlem, Arab. ḥulm)”; Keret’s dream-vision, KTU 1.14."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000116 ḥlm [dream] N, UGC001844 ḥlm [dream]"
+        }
+      ]
+    },
+    {
+      "id": "gez-halama",
+      "lang": "gez",
+      "form": "ሐለመ",
+      "translit": "ḥalama; ḥəlm",
+      "gloss": "dream; (ḥəlm) a dream, vision in sleep",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "cols. 66–67, ሐለመ; ሕልም (read from the OCR)",
+          "note": "ሐለመ “somniare, absol. Dan. 2, 1 … c. Acc. ሕልመ somnium somniare Gen. 37, 5 seq.”; ሕልም “somnium, visum somnii Gen. 41 … Job 7, 14”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000116 ḥlm [dream] N, GEZ002332 ḥəlm [dream]"
+        }
+      ]
+    },
+    {
+      "id": "ar-halama-puberty",
+      "lang": "ar",
+      "form": "حَلَمَ",
+      "translit": "ḥalama; VIII iḥtalama",
+      "gloss": "(of a boy) attain puberty, virility",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "Lane derives this from the verb’s “dream”, the same Arabic root: if the Hebrew “grow strong” of young animals (Job 39:4) is the same growing to maturity, it ties that sense to the dreaming root, with the same ḥ.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 631, root حلم, حَلَمَ (n8927)",
+          "note": "“And hence, حَلَمَ … and ↓ احتلم; He (a boy) attained to puberty, [or] to virility.”"
+        }
+      ]
+    },
+    {
+      "id": "arc-hallim",
+      "lang": "arc",
+      "form": "חַלִּים",
+      "translit": "ḥallīm",
+      "gloss": "sound; able to regain its original strength or form",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חַלִּים, H01049, Ab. Zar. 69a; Ḥull. 123b",
+          "note": "“sound, capable of restoration to the original strength or form”; Ḥull. 123b “leather (if split or rent) can be so mended as to regain its original strength”; compare H01081 חָלַם I “to be well”, חָלוּם “sane … well, opp. to חולה”."
         }
       ]
     }

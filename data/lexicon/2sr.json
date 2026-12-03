@@ -3,7 +3,7 @@
   "root": "אסר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "tags": [
     "binding",
     "imprisonment",
@@ -58,7 +58,8 @@
                 }
               ],
               "cognate_ids": [
-                "arc-asar"
+                "arc-asar",
+                "akk-eseru"
               ]
             },
             {
@@ -96,7 +97,8 @@
                 }
               ],
               "cognate_ids": [
-                "arc-asar"
+                "arc-asar",
+                "akk-eseru"
               ]
             }
           ]
@@ -121,6 +123,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-asara",
+        "gez-asara",
+        "uga-asr"
       ]
     },
     {
@@ -151,7 +158,9 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "arc-asar"
+        "arc-asar",
+        "ar-asara",
+        "akk-eseru"
       ]
     },
     {
@@ -175,7 +184,10 @@
           "id": "obligation"
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "gez-asara"
+      ]
     },
     {
       "lemma": "מוֹסֵר",
@@ -207,7 +219,11 @@
           "id": "bond"
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "ar-asara",
+        "gez-asara"
+      ]
     },
     {
       "lemma": "אֵסוּר",
@@ -232,7 +248,11 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "ar-asara",
+        "akk-eseru"
+      ]
     },
     {
       "lemma": "אַסִּיר",
@@ -262,7 +282,9 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "arc-asar"
+        "arc-asar",
+        "ar-asara",
+        "akk-eseru"
       ]
     },
     {
@@ -286,7 +308,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "gez-asara"
+      ]
     },
     {
       "lemma": "אֱסָר",
@@ -310,7 +335,10 @@
         }
       ],
       "gender": "m",
-      "lang": "arc"
+      "lang": "arc",
+      "cognate_ids": [
+        "gez-asara"
+      ]
     },
     {
       "lemma": "אֱסוּר",
@@ -340,7 +368,11 @@
       ],
       "gender": "m",
       "lang": "arc",
-      "root": "אסור"
+      "root": "אסור",
+      "cognate_ids": [
+        "ar-asara",
+        "akk-eseru"
+      ]
     },
     {
       "lemma": "אֶסַר",
@@ -402,7 +434,12 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "ar-asara",
+        "gez-asara",
+        "uga-asr"
+      ]
     },
     {
       "lemma": "אַסוּרָא",
@@ -427,7 +464,11 @@
         }
       ],
       "gender": "m",
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "ar-asara",
+        "gez-asara"
+      ]
     },
     {
       "lemma": "אַסוּרְיָא",
@@ -449,7 +490,11 @@
         }
       ],
       "gender": "m",
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "ar-asara",
+        "akk-eseru"
+      ]
     },
     {
       "lemma": "אַסִירָא",
@@ -473,7 +518,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-asar"
+            "arc-asar",
+            "ar-asara",
+            "akk-eseru"
           ]
         },
         {
@@ -488,6 +535,9 @@
             {
               "ref": "Mat.25.36"
             }
+          ],
+          "cognate_ids": [
+            "akk-eseru"
           ]
         }
       ],
@@ -520,7 +570,10 @@
         }
       ],
       "gender": "m",
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "gez-asara"
+      ]
     },
     {
       "lemma": "מֵאסַרְתָא",
@@ -542,7 +595,10 @@
         }
       ],
       "gender": "f",
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "gez-asara"
+      ]
     },
     {
       "lemma": "אַסָרָא",
@@ -577,6 +633,93 @@
         {
           "source": "jastrow-1903",
           "locator": "s.v. אֲסַר, Targum 2 Kings 17:4"
+        }
+      ]
+    },
+    {
+      "id": "ar-asara",
+      "lang": "ar",
+      "form": "أَسَرَ",
+      "translit": "ʾasara; ʾisār; ʾasīr",
+      "gloss": "bind, tie fast; take captive; (ʾisār) thong, cord, shackles for binding; (ʾasīr) bound, imprisoned, captive",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 57, root اسر, أَسَرَهُ (n742)",
+          "note": "“He bound, braced, or tied, him, [namely, his captive,] or it … namely, his camel’s saddle, or his horse’s saddle, with an إِسَار, i. e. a thong of untanned hide”."
+        },
+        {
+          "source": "lane",
+          "locator": "p. 58, root اسر, إِسَارٌ (n751); أَسِيرٌ (n752)",
+          "note": "“A thing with which one binds … a rope, or cord, with which a captive is bound: and a pair of shackles”; “Bound with an إِسَار: shackled: imprisoned … a captive”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000580 ʾsr [bind] V, ARB000495 ʾasara [Bound]"
+        }
+      ]
+    },
+    {
+      "id": "gez-asara",
+      "lang": "gez",
+      "form": "አሰረ",
+      "translit": "ʾasara",
+      "gloss": "bind, tie, fasten; harness; gird; bind by obligation; put in bonds",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "cols. 147–148, አሰረ (read from the OCR)",
+          "note": "“1) ligare, al-, de-, col-, religare, nectere … b) currui jumenta: 1 Reg. 6, 10 … d) cingere … 2) vincire, devincire, vinculis adstringere: Gen. 42, 24”; reflexive “b) obligari, obstringi”, “vinciri … captivum fieri”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000580 ʾsr [bind] V, GEZ000557 ʾasara [tie]"
+        }
+      ]
+    },
+    {
+      "id": "akk-eseru",
+      "lang": "akk",
+      "form": "esēru",
+      "translit": "esēru",
+      "gloss": "enclose, shut in, confine; (noun) confinement, cage",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000041920, esēru [enclose] V",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000041920.html",
+          "note": "Senses include “confine”, “shut in”, “enclose”, “besiege”, “holding back”."
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000090250, esēru [confinement] N",
+          "note": "“cage; confinement”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000580 ʾsr [bind] V, AKK002563 esēru [enclose]"
+        }
+      ]
+    },
+    {
+      "id": "uga-asr",
+      "lang": "uga",
+      "form": "𐎀𐎒𐎗",
+      "translit": "asr",
+      "gloss": "bind",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "fisher-1969",
+          "locator": "pp. 45–46, asr “bind” (read from the OCR; the headword is garbled)",
+          "note": "Compared with Ge'ez ʾasara “bind”, Tigre “bind, fetter, bridle”, Amharic “bind, arrest”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000580 ʾsr [bind] V, UGC000635 ʾsr"
         }
       ]
     }

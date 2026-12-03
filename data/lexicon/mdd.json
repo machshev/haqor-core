@@ -3,7 +3,7 @@
   "root": "מדד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "tags": [],
   "gloss": "measure, measured extent",
   "summary": "An omer measures gathered manna and a line measures land. David asks what measure has been assigned to his days.",
@@ -45,7 +45,8 @@
         }
       ],
       "cognate_ids": [
-        "akk-measure"
+        "akk-measure",
+        "arc-midda"
       ]
     },
     {
@@ -126,6 +127,10 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "ar-madda",
+            "osa-mmd"
           ]
         }
       ],
@@ -151,6 +156,9 @@
               "ref": "1Sa.18.4",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-madda"
           ]
         },
         {
@@ -188,7 +196,8 @@
         }
       ],
       "cognate_ids": [
-        "akk-measure"
+        "akk-measure",
+        "arc-midda"
       ]
     },
     {
@@ -211,6 +220,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-maddattu"
       ]
     },
     {
@@ -230,6 +242,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-madda"
       ]
     },
     {
@@ -265,6 +280,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-maddattu"
       ]
     }
   ],
@@ -282,8 +300,92 @@
           "locator": "armep/x000012270"
         }
       ]
+    },
+    {
+      "id": "ar-madda",
+      "lang": "ar",
+      "form": "مَدَّ",
+      "translit": "madda; madīd",
+      "gloss": "draw, pull, stretch out; (madīd) stretched, lengthened, tall",
+      "relation": "cognate",
+      "note": "Shares the Hebrew stem’s “stretch oneself out” and the tall man’s stature, not the measuring itself.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2695, root مد, مَدَّهُ (n38303)",
+          "note": "“He drew it (namely a rope, &c.); pulled it: strained it: extended it by drawing or pulling; stretched it.”"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 2697, root مد, مَدِيدٌ (n38318)",
+          "note": "“Drawn, or pulled: strained: stretched: lengthened … (tropical:) Tall: long”."
+        }
+      ]
+    },
+    {
+      "id": "osa-mmd",
+      "lang": "sem",
+      "form": "𐩣𐩣𐩵",
+      "translit": "mmd",
+      "gloss": "prolonged, extended (?)",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 266, MDD (adj. mmd)",
+          "url": "https://archive.org/details/DOOSA",
+          "note": "“PROLONGED, EXTENDED (?) (only in obscure exp tfd mmd) [Ar madda and D, ‘lengthen, prolong.’]”."
+        }
+      ]
+    },
+    {
+      "id": "arc-midda",
+      "lang": "arc",
+      "form": "מִדָּה",
+      "translit": "middā",
+      "gloss": "measure, dimension",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מִדָּה ², M00253, Targum Psalms 56:5, 11",
+          "note": "“same” as the Hebrew מִדָּה “dimension, measure, proportion”; Snh. 38b “the two dimensions are alike”."
+        }
+      ]
+    },
+    {
+      "id": "arc-madda",
+      "lang": "arc",
+      "form": "מַדָּא",
+      "translit": "maddā",
+      "gloss": "(priest’s) cloak",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מַדָּא, M00231, Ber. 28a",
+          "note": "“h. מַד … the priest’s cloak”."
+        }
+      ]
+    },
+    {
+      "id": "akk-maddattu",
+      "lang": "akk",
+      "form": "maddattu",
+      "translit": "maddattu, mandattu",
+      "gloss": "tribute, payment, obligation",
+      "relation": "loan",
+      "note": "The tribute word is borrowed from this Akkadian noun, itself from nadānu “give”: Aramaic מִנְדָּה keeps its n. It is filed here by spelling only, not because it comes from “measure”.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000021440, maddattu [payment] N",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000021440.html",
+          "note": "Senses “obligation”, “payment”, “tribute”."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The assessment in Nehemiah and the ordinary measurement share spellings in the surface index. Middin is a town."
+  "note": "The assessment in Nehemiah and the ordinary measurement share spellings in the surface index. Middin is a town.\n\nCognates 2026-12-03: the tribute word (Hebrew מִדָּה, Aramaic מִנְדָּה) is the Akkadian loan maddattu/mandattu, from nadānu “give”, and so is not a word of מדד. It stays filed here until it gets its own entry or one under נדנ. Arabic madda “stretch” matches the hithpolel “stretch oneself out” and the tall man’s stature, which supports “measure” as stretching out a line."
 }

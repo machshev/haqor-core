@@ -3,7 +3,7 @@
   "root": "קיצ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "tags": [
     "sleep",
     "resurrection",
@@ -91,6 +91,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-yaqiza",
+        "uga-yqg"
       ]
     },
     {
@@ -141,7 +145,12 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "uga-qz",
+        "osa-qyz",
+        "arc-qayta"
+      ]
     },
     {
       "lemma": "קִיץ",
@@ -168,6 +177,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-qayz",
+        "uga-qz"
       ]
     },
     {
@@ -191,6 +204,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-qz",
+        "osa-qyz",
+        "arc-qayta",
+        "ar-qayz"
       ]
     }
   ],
@@ -211,8 +230,100 @@
       "sounds": {
         "צ": "ṯ̣"
       }
+    },
+    {
+      "id": "uga-qz",
+      "lang": "uga",
+      "form": "𐎖𐎑",
+      "translit": "qẓ",
+      "gloss": "(late) summer",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṯ̣"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "§93 Glossary, qẓ (p. 199)",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984",
+          "note": "“qẓ 1.24:17 = 88.1 ‘(late) summer’ (H. qáyiṣ, Aram. qáyiṭ, Arab. qayẓ)”."
+        }
+      ]
+    },
+    {
+      "id": "osa-qyz",
+      "lang": "sem",
+      "form": "𐩤𐩺𐩸",
+      "translit": "qyẓ",
+      "gloss": "summer; summer harvest",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṯ̣"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "pp. 453–454, QYẒ; p. 455, QYṢ (= qyẓ)",
+          "url": "https://archive.org/details/DOOSA",
+          "note": "“(1) SUMMER [Ar qayẓ ‘hottest part of the summer’]”; QYṢ: “SUMMER; SUMMER HARVEST (= qyẓ)”, J594/10 “abundance of summer and autumn harvests”."
+        }
+      ]
+    },
+    {
+      "id": "arc-qayta",
+      "lang": "arc",
+      "form": "קַיְטָא",
+      "translit": "qayṭā",
+      "gloss": "heat, summer, ripening",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṯ̣"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קַיְטָא, S00890, Targum Onkelos Genesis 8:22",
+          "note": "“= h. קַיִץ, heat, summer, ripening”."
+        }
+      ]
+    },
+    {
+      "id": "ar-yaqiza",
+      "lang": "ar",
+      "form": "يَقِظَ",
+      "translit": "yaqiẓa; IV ʾayqaẓa",
+      "gloss": "be awake; (IV) awaken",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṯ̣"
+      },
+      "note": "The cognate of the by-form יקץ “awake”, whose sense and letters the hiphil הֵקִיץ shares.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2979, root يقظ, يَقِظَ (n42489); ايقظهُ (n42490)",
+          "note": "Form IV “He awakened him from his sleep”; form V “He became awakened; or he awaked, or awoke”."
+        }
+      ]
+    },
+    {
+      "id": "uga-yqg",
+      "lang": "uga",
+      "form": "𐎊𐎖𐎙",
+      "translit": "yqġ",
+      "gloss": "awake, be alert",
+      "relation": "cognate",
+      "note": "Ugaritic ġ here answers to Arabic ẓ, an atypical correspondence (Segert §36.1), so no sound is recorded.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "§93 Glossary, /y-q-ġ/ (p. 200); §36.1",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984",
+          "note": "“‘to awake, be alert’ (cf. H. /y-q-ṣ/: yiqaṣ, cf. q-y-ṣ Hi.; cf. Arab. yaqiẓa)”; §36.1: “/y-q-ġ/ ‘to awake’ (Arab. yaqiẓa, H. y-q-ṣ)”."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The Arabic seasonal noun gives a sound correspondence for summer. A historical connection with awakening is uncertain. The brief groups wall, Kir, Kish, Kishon and the plant in Jonah by dictionary position. Their consonants differ."
+  "note": "The Arabic seasonal noun gives a sound correspondence for summer. A historical connection with awakening is uncertain. The brief groups wall, Kir, Kish, Kishon and the plant in Jonah by dictionary position. Their consonants differ.\n\nCognates 2026-12-03: summer has Ugaritic qẓ, Old South Arabian qyẓ and Aramaic qayṭā beside Arabic qayẓ, all ṯ̣. “Awake” takes the cognates of the by-form יקץ (Arabic yaqiẓa, also ṯ̣; Ugaritic yqġ). Both senses showing ṯ̣ fits one older root, but it does not show how waking and summer are linked."
 }

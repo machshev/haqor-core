@@ -3,7 +3,7 @@
   "root": "עופ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "tags": [
     "movement",
     "birds",
@@ -83,7 +83,9 @@
         }
       ],
       "cognate_ids": [
-        "phn-bird"
+        "phn-bird",
+        "uga-fly",
+        "ar-afat-tayr"
       ]
     },
     {
@@ -124,7 +126,8 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "phn-bird"
+        "phn-bird",
+        "uga-fly"
       ]
     },
     {
@@ -153,7 +156,8 @@
       "gender": "m",
       "lang": "arc",
       "cognate_ids": [
-        "phn-bird"
+        "phn-bird",
+        "uga-fly"
       ]
     },
     {
@@ -329,6 +333,47 @@
       "sounds": {
         "ע": "ʿ"
       }
+    },
+    {
+      "id": "uga-fly",
+      "lang": "uga",
+      "form": "𐎓𐎔",
+      "translit": "ʿp, tʿpn",
+      "gloss": "fly",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "§93 Glossary, /ʿ-w-p/ (p. 195)",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984",
+          "note": "“/ʿ-w-p/: tʿpn, inf. constr. ʿp ‘to fly’ (H. ʿ-w-p)”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000623 ʿwp [fly] V, UGC000977 ʿp [fly]"
+        }
+      ]
+    },
+    {
+      "id": "ar-afat-tayr",
+      "lang": "ar",
+      "form": "عَافَتِ الطَّيْرُ",
+      "translit": "ʿāfat aṭ-ṭayr",
+      "gloss": "(of birds) circle over a thing, hover to and fro",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2198, root عوف, عَافَتِ الطَّيْرُ (n31031)",
+          "note": "“The birds circled over a thing, or over the water, or over carcasses or corpses: or circled over a thing, going to and fro and not going away, desiring to alight”."
+        }
+      ]
     }
   ],
   "doctrine": [],

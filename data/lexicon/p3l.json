@@ -3,7 +3,7 @@
   "root": "פעל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "work",
     "conduct",
@@ -66,6 +66,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "phn-pal"
       ]
     },
     {
@@ -93,7 +96,8 @@
             }
           ],
           "cognate_ids": [
-            "ar-faala"
+            "ar-faala",
+            "phn-pal"
           ]
         },
         {
@@ -132,7 +136,8 @@
             }
           ],
           "cognate_ids": [
-            "ar-faala"
+            "ar-faala",
+            "phn-pal"
           ]
         },
         {
@@ -177,7 +182,8 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "ar-faala"
+        "ar-faala",
+        "phn-pal"
       ]
     },
     {
@@ -205,7 +211,8 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "ar-faala"
+        "ar-faala",
+        "phn-pal"
       ]
     },
     {
@@ -236,7 +243,8 @@
       "gender": "m",
       "lang": "syc",
       "cognate_ids": [
-        "ar-faala"
+        "ar-faala",
+        "phn-workman"
       ]
     }
   ],
@@ -257,6 +265,40 @@
       "sounds": {
         "ע": "ʿ"
       }
+    },
+    {
+      "id": "phn-pal",
+      "lang": "phn",
+      "form": "𐤐𐤏𐤋",
+      "translit": "pʿl",
+      "gloss": "do; make",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "pp. 401–402, P-ʿ-L I",
+          "note": "“[Heb. p-ʿ-l] v. qal 1. DO … 2. MAKE”; KAI 10.1/2 (Ph) “whom the Lady Baalt of Byblos made king over Byblos”; KAI 10.3/6 “I made for my Lady Baalt of Byblos this bronze altar”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000317 pʿl [do] V, PUN001672 pʿl [do]"
+        }
+      ]
+    },
+    {
+      "id": "phn-workman",
+      "lang": "phn",
+      "form": "𐤐𐤏𐤋",
+      "translit": "pʿl, pl. pʿlm",
+      "gloss": "workman, labourer",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 402, PʿL II",
+          "note": "“[Heb. poʿel] n.m. WORKMAN, LABORER”; CIS i 87.1/4 (Ph) “145 workmen … 22 workmen”."
+        }
+      ]
     }
   ],
   "doctrine": [],
