@@ -3,7 +3,7 @@
   "root": "כסא",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "authority",
     "government"
@@ -77,7 +77,10 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "akk-kussu"
+        "akk-kussu",
+        "uga-ksu",
+        "phn-ks",
+        "mand-kursia"
       ],
       "greek": [
         {
@@ -121,7 +124,10 @@
       ],
       "lang": "arc",
       "cognate_ids": [
-        "akk-kussu"
+        "akk-kussu",
+        "uga-ksu",
+        "phn-ks",
+        "mand-kursia"
       ]
     },
     {
@@ -150,7 +156,10 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "akk-kussu"
+        "akk-kussu",
+        "uga-ksu",
+        "phn-ks",
+        "mand-kursia"
       ]
     },
     {
@@ -177,7 +186,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "phn-ks-moon"
+      ]
     }
   ],
   "cognates": [
@@ -194,8 +206,70 @@
           "locator": "armep/x000005930, kussû [chair]"
         }
       ]
+    },
+    {
+      "id": "uga-ksu",
+      "lang": "uga",
+      "form": "𐎋𐎒𐎜",
+      "translit": "ksu, ksi, ksa (/kussiʾ-/)",
+      "gloss": "throne, seat",
+      "relation": "cognate",
+      "note": "Ugaritic, of a god’s throne in the Baal cycle: ksu (nominative) KTU 1.4:VIII:12, ksi (genitive) 1.5:VI:12 “from the throne”; t‘bd ksu wyṯb 1.4:V:46–47 “a chair was prepared and he sat”. A form krsu “chair” (4.225:16) also occurs, with the r of the Aramaic.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 189, §93 Glossary, ksu (read from the OCR)",
+          "note": "“ksu (nom. cf. 1.4:VIII:12), ksi gen., ksa acc. /kussiʾ-/ (?) “throne, seat” (cf. Old Akkad. kussium, Akkad. kussûm < Sumer. gu-za, H. kisseʾ, Aram. karseʾ)”"
+        }
+      ]
+    },
+    {
+      "id": "phn-ks",
+      "lang": "phn",
+      "form": "𐤊𐤎𐤀",
+      "translit": "ksʾ, pl. ksʾt",
+      "gloss": "throne",
+      "relation": "cognate",
+      "note": "Phoenician and Punic, of a king’s throne: ks’ mlkh “his royal throne” (KAI 1.2); ysbt ‘l ks’ ’by “I took my seat upon my father’s throne” (KAI 24.9).",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 236, KS’ I (read from the OCR), KAI 1.2; 24.9; 122.1"
+        }
+      ]
+    },
+    {
+      "id": "phn-ks-moon",
+      "lang": "phn",
+      "form": "𐤊𐤎𐤀",
+      "translit": "ksʾ, pl. ksʾm",
+      "gloss": "full moon",
+      "relation": "cognate",
+      "note": "Phoenician, set beside the new moons as days of sacrifice: bḥdšm wbks’m yrḥ md yrḥ “on the new moons and on the full moons, month by month” (KAI 43.10–12); also the god Kese’ of the full moon in the Punic name ‘bdks’. Spelled as the throne word, but kept apart from it by Krahmalkov, as the Hebrew keeps כֶּסֶא apart from כִּסֵּא.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 236, KS’ II and KS’ III (read from the OCR), KAI 43.10/12; Benz p. 154, 334"
+        }
+      ]
+    },
+    {
+      "id": "mand-kursia",
+      "lang": "arc",
+      "form": "ࡊࡅࡓࡎࡉࡀ",
+      "translit": "kursia, var. kursa; pl. karsauata",
+      "gloss": "chair, seat, throne",
+      "relation": "cognate",
+      "note": "Mandaic, with the r of the Aramaic forms כָּרְסֵא and כּוּרְסְיָא: kursiak “thy throne”, kursia ḏ-malka ḏ-arqa “the throne of the king of the earth” (Gy 360:24). Drower–Macuch take the Hebrew as probably from Akkadian kussû.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 209, kursia 1 (read from the OCR)",
+          "note": "“kursia 1 … chair, seat, throne MG 128:12. Var. kursa. Pl. karsauata … With suff. kursiak thy throne MG 177:4 … kursia g-malka g-arqa Gy 360:24”"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The throne and calendar nouns have similar spellings but distinct uses. The short form כֵּס in Exodus 17:16 is difficult. The lyre and Kinnereth in the same index section already belong to kinnor. The Aramaic and Syriac throne forms contain an additional r."
+  "note": "The throne and calendar nouns have similar spellings but distinct uses. The short form כֵּס in Exodus 17:16 is difficult. The lyre and Kinnereth in the same index section already belong to kinnor. The Aramaic and Syriac throne forms contain an additional r. Cognates (2026-12-03): Ugaritic ksu “throne, seat” (Segert p. 189), Phoenician ks’ “throne” (Krahmalkov p. 236) and Mandaic kursia “throne” (Drower–Macuch p. 209) added on the three throne words; Phoenician ks’ “full moon” (Krahmalkov p. 236, KAI 43) added on כֶּסֶא, which no longer stands without a cognate. Arabic كُرْسِيّ (Wiktionary) is a loan through Aramaic and not recorded."
 }

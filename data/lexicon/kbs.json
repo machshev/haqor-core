@@ -3,7 +3,7 @@
   "root": "כבס",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-03",
   "gloss": "wash",
   "summary": "To wash clothing or a person so that uncleanness is removed.",
   "words": [
@@ -83,6 +83,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-kbs"
       ]
     }
   ],
@@ -100,7 +103,26 @@
           "locator": "armep/x000011760, kabāsu"
         }
       ]
+    },
+    {
+      "id": "uga-kbs",
+      "lang": "uga",
+      "form": "𐎋𐎁𐎒",
+      "translit": "kbs, kbś; syllabic kābisu",
+      "gloss": "fuller, washer of cloth; (kbst) laundering?",
+      "relation": "cognate",
+      "note": "Ugaritic. The plural kbsm (also written kbśm) names fullers in the administrative texts, glossed in syllabic Akkadian at Ugarit as {lu₂}ka₄-bi-su₂; kbst (syllabic kubsāti) is perhaps laundering. The trade noun matches the Hebrew verb’s washing of garments.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000000590, kbs [fuller] N, forms kbsm, kbśm, {lu₂}ka₄-bi-su₂"
+        },
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000005630, kbst [laundering?] N, ku-ub-sa₃-ti"
+        }
+      ]
     }
   ],
-  "note": "The Psalm form is piel, washing or cleansing. Akkadian kabāsu means tread down or flatten and is recorded as possible only."
+  "note": "The Psalm form is piel, washing or cleansing. Akkadian kabāsu means tread down or flatten and is recorded as possible only. Cognates (2026-12-03): Ugaritic kbs “fuller” (Oracc Ugarit glossary) added on the verb. Akkadian kabāsu stays unnamed, as “tread down” is not washing. Leads not taken: Arabic كَبَسَ “fill up with earth; press” (Lane p. 2588) does not mean wash; Mandaic KBS (Drower–Macuch pp. 202–203) is the root of כבשׁ “tread down, subdue”; Jewish Aramaic כּוֹבֵס and כִּבֵּס in Jastrow are Mishnaic Hebrew, the Targums rendering the verb with חוור."
 }

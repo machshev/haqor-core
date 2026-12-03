@@ -3,7 +3,7 @@
   "root": "גאל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "tags": [
     "redemption",
     "kinship",
@@ -791,6 +791,9 @@
             "god-redeems"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-gaal"
       ]
     },
     {
@@ -1037,7 +1040,10 @@
             ]
           }
         ]
-      }
+      },
+      "cognate_ids": [
+        "arc-gal-defile"
+      ]
     },
     {
       "lemma": "גֹּאֶל",
@@ -1069,6 +1075,9 @@
             "excluded-from-priesthood"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-gal-defile"
       ]
     }
   ],
@@ -1111,6 +1120,22 @@
           "source": "wiktionary",
           "locator": "Hebrew גאל (verb), etymology",
           "note": "“Possibly connected to Arabic جَعَلَ (jaʕala, ‘to fix, to set’).”"
+        }
+      ]
+    },
+    {
+      "id": "arc-gal-defile",
+      "lang": "arc",
+      "form": "גְּעַל",
+      "translit": "gəʿal",
+      "gloss": "(ithpaal, ithpeel) be polluted, soiled; (aphel passive participle) polluted",
+      "relation": "possible",
+      "note": "Jewish Aramaic, in the Targum of Isaiah. It is spelled with ע, as Hebrew גָּעַל “loathe”, not with א; it answers the defile verb only if that verb is a by-form of געל (see note). The meaning, defiled or soiled, is the defile verb’s.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. גְּעַל (ch.), C01191, citing Targ. Is. I, 6; VI, 5; XXVIII, 8",
+          "note": "“Ithpa. אִתְגָּעַל, Ithpe. אִתְגְּעַל, אִיגְּעַל to be polluted, soiled. Targ. Is. I, 6.—Part. pass. Af. מַגְעַל. Ib. VI, 5; XXVIII, 8.”"
         }
       ]
     }
@@ -1244,5 +1269,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-19. Root key גאל; no existing entry used it. BDB keys: c.ac.aa the verb redeem; c.ac.ac גְּאֻלָּה; c.ac.ab גְּאוּלִים (Isa 63:4; the database files all the verb's tokens under this key too, so its count is the verb's); c.ad.aa the verb defile; c.ad.ab גֹּאֶל; c.ac.ad the name Igal (names/igal.json). j.aj.af (יִגְאָל, a zero-token verb cross-reference “see גאל”) is left unassigned. One entry for both verbs, as one spelling one entry; they share no cognate and the verses do not link them. Job 3:5 (יִגְאָלֻהוּ) is tagged with the redeem verb in the data but placed here under the defile verb's qal, since its parallels are cloud and blackness covering the day; the Targum of Job renders it with a verb “moisten” (variant “defile”, Jastrow s.v. טְנַן). The other reading, “let darkness claim it” as a kinsman claims, is possible; open question. The defile verb may be a by-form of גָּעַל “loathe” (Lev 26:11; Ezk 16:5), not a cognate; not followed. Cognates: none secure. Jewish Aramaic גְּאַל is a Hebraism (the Targums use פְּרַק), named on the verb and גְּאֻלָּה because it shares their meaning, though lexicon-support then counts it as support it is not; Arabic جُعْل is a weak lead (ʿ for א). Leads not followed: Ugaritic (DULAT not vendored), Amorite personal names, Old South Arabian. The Peshitta has no cognate root (redeem is ܦܪܩ). Greek ἀγχιστεύς/ἀγχιστεύω (Ruth; Ezr 2:62 for the defile verb, the translator reading it as the redeem verb) has no New Testament use and is not recorded. Open questions: (1) Job 3:5, which verb; (2) whether גְּאוּלַי is a noun or the passive participle. The doctrine statements are reasoned conclusions to review."
+  "note": "Drafted 2026-11-19. Root key גאל; no existing entry used it. BDB keys: c.ac.aa the verb redeem; c.ac.ac גְּאֻלָּה; c.ac.ab גְּאוּלִים (Isa 63:4; the database files all the verb's tokens under this key too, so its count is the verb's); c.ad.aa the verb defile; c.ad.ab גֹּאֶל; c.ac.ad the name Igal (names/igal.json). j.aj.af (יִגְאָל, a zero-token verb cross-reference “see גאל”) is left unassigned. One entry for both verbs, as one spelling one entry; they share no cognate and the verses do not link them. Job 3:5 (יִגְאָלֻהוּ) is tagged with the redeem verb in the data but placed here under the defile verb's qal, since its parallels are cloud and blackness covering the day; the Targum of Job renders it with a verb “moisten” (variant “defile”, Jastrow s.v. טְנַן). The other reading, “let darkness claim it” as a kinsman claims, is possible; open question. The defile verb may be a by-form of גָּעַל “loathe” (Lev 26:11; Ezk 16:5), not a cognate; not followed. Cognates: none secure. Jewish Aramaic גְּאַל is a Hebraism (the Targums use פְּרַק), named on the verb and גְּאֻלָּה because it shares their meaning, though lexicon-support then counts it as support it is not; Arabic جُعْل is a weak lead (ʿ for א). Leads not followed: Ugaritic (DULAT not vendored), Amorite personal names, Old South Arabian. The Peshitta has no cognate root (redeem is ܦܪܩ). Greek ἀγχιστεύς/ἀγχιστεύω (Ruth; Ezr 2:62 for the defile verb, the translator reading it as the redeem verb) has no New Testament use and is not recorded. Open questions: (1) Job 3:5, which verb; (2) whether גְּאוּלַי is a noun or the passive participle. The doctrine statements are reasoned conclusions to review. Cognates (2026-12-03): Jewish Aramaic גְּעַל “be polluted, soiled” (Jastrow, Targ. Is. 1:6; 6:5; 28:8) added as possible on the defile verb and גֹּאֶל, since it is spelled with ע; the Targumic גְּאַל (already listed) is now also named on גְּאוּלִים, whose meaning it shares. Checked without result: Ugaritic (Oracc Ugarit glossary), Phoenician (Krahmalkov; KAI 140 gʿl is the city Gales), Mandaic (Drower–Macuch), Syriac ܓܥܠ (SEDRA: “entrust”, not related)."
 }

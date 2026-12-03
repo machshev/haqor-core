@@ -3,7 +3,7 @@
   "root": "לתכ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-21",
+  "updated": "2026-12-03",
   "tags": [],
   "gloss": "lethek, a grain measure",
   "summary": "Hosea pays fifteen pieces of silver, a homer of barley and a lethek of barley. The repeated word for barley identifies what each measure contains.",
@@ -29,7 +29,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-grain"
+            "arc-grain",
+            "akk-litiktu",
+            "uga-lth"
           ]
         }
       ]
@@ -49,8 +51,42 @@
           "locator": "s.v. ltk n.m., lṯeḵ, leṯkā"
         }
       ]
+    },
+    {
+      "id": "akk-litiktu",
+      "lang": "akk",
+      "form": "litiktu",
+      "translit": "litiktu (litiktum)",
+      "gloss": "a measuring vessel",
+      "relation": "cognate",
+      "note": "Akkadian, a noun of latāku “test, check” (Oracc armep/x000040090), attested from Old Babylonian to the first millennium. A grain measure named from the vessel that measures it, with l-t-k answering לתך letter for letter.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000012240, litiktu [test] N: (a measuring vessel)"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep/x000040090, latāku [try out] V: test, testing, trying out"
+        }
+      ]
+    },
+    {
+      "id": "uga-lth",
+      "lang": "uga",
+      "form": "𐎍𐎚𐎈",
+      "translit": "ltḥ",
+      "gloss": "a dry measure",
+      "relation": "possible",
+      "note": "Ugaritic, once. A dry measure with the same first two letters, but its ḥ does not regularly answer Hebrew כ, so the link is possible only.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000001040, ltḥ [(a dry measure)] N"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The traditional reckoning makes the lethek half a kor. Hosea names the two grain quantities without giving their ratio. The Aramaic term may reflect borrowing.\n\nRoot (2026-11-21): Filed under its own consonants לתכ as a reconstructed root: the measure has no verb, and the Aramaic word may be borrowed from the Hebrew."
+  "note": "The traditional reckoning makes the lethek half a kor. Hosea names the two grain quantities without giving their ratio. The Aramaic term may reflect borrowing.\n\nRoot (2026-11-21): Filed under its own consonants לתכ as a reconstructed root: the measure has no verb, and the Aramaic word may be borrowed from the Hebrew. Cognates (2026-12-03): Akkadian litiktu “a measuring vessel”, from latāku “test, check” (Oracc), added as a cognate, and Ugaritic ltḥ “a dry measure” (Oracc Ugarit glossary) as possible (ḥ for כ); both named on the measure. Nothing found in Arabic (Lane has no لتك), Phoenician, Mandaic or Ge’ez."
 }
