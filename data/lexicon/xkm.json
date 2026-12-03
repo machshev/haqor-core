@@ -3,7 +3,7 @@
   "root": "שכמ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "body",
     "travel"
@@ -36,7 +36,9 @@
             }
           ],
           "cognate_ids": [
-            "uga-thkm"
+            "gez-sakama",
+            "uga-thkm",
+            "uga-thkm-carry"
           ]
         },
         {
@@ -101,8 +103,43 @@
       "sounds": {
         "ש": "ṯ"
       }
+    },
+    {
+      "id": "uga-thkm-carry",
+      "lang": "uga",
+      "form": "𐎘𐎋𐎎𐎚",
+      "translit": "ṯkmt",
+      "gloss": "(participle) carrying on the shoulder",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 204, §93 Glossary, /ṯ-k-m/: ṯkmt",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984",
+          "note": "“/ṯ-k-m/: ṯkmt part. fem. … ‘to (carry on the) shoulder’ (Eth. sakama; cf. H. šǝkæm ‘shoulder’)”."
+        }
+      ]
+    },
+    {
+      "id": "gez-sakama",
+      "lang": "gez",
+      "form": "ሰከመ",
+      "translit": "sakama",
+      "gloss": "carry on the shoulders; (causative) lay a load on someone's neck",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "col. 319, ሰከመ (read from the OCR)",
+          "url": "https://archive.org/details/lexiconlinguaeae00dilluoft",
+          "note": "“bajulare, gestare humeris … Ex. 25, 14”; አስከመ “onus imponere cervici alcjs … Matth. 23, 4; Act. 15, 10”; ተሰከመ “in humeros suscipere”; መስከም “pertica, qua quid portatur, Ex. 25, 14”. Dillmann compares Gesenius's Thesaurus p. 1406 (שׁכם)."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The link between bearing a burden and starting early is uncertain. The shared place and person key v.dd.ad includes the city Shechem (Genesis 12:6) and Hamor’s son (Genesis 34:2)."
+  "note": "The link between bearing a burden and starting early is uncertain. The shared place and person key v.dd.ad includes the city Shechem (Genesis 12:6) and Hamor’s son (Genesis 34:2).\n\nCognates (2026-12-03): Ugaritic ṯkmt “carrying on the shoulder” and Ge'ez sakama “carry on the shoulders” beside Ugaritic ṯkm “shoulder”. None found for the hiphil “rise early” or the sense “portion” (Genesis 48:22)."
 }

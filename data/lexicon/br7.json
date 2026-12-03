@@ -3,7 +3,7 @@
   "root": "ברח",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "flight",
     "travel",
@@ -44,7 +44,8 @@
                 }
               ],
               "cognate_ids": [
-                "ar-bariha"
+                "ar-bariha",
+                "phn-brh"
               ]
             },
             {
@@ -81,7 +82,9 @@
                 }
               ],
               "cognate_ids": [
-                "ar-bariha"
+                "ar-bariha",
+                "arc-berah",
+                "phn-brh"
               ]
             },
             {
@@ -166,7 +169,9 @@
         }
       ],
       "cognate_ids": [
-        "ar-bariha"
+        "ar-bariha",
+        "phn-brh",
+        "uga-brh"
       ]
     },
     {
@@ -191,7 +196,8 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "ar-bariha"
+        "ar-bariha",
+        "phn-brh"
       ]
     }
   ],
@@ -212,8 +218,66 @@
       "sounds": {
         "ח": "ḥ"
       }
+    },
+    {
+      "id": "phn-brh",
+      "lang": "phn",
+      "form": "𐤁𐤓𐤇",
+      "translit": "brḥ",
+      "gloss": "depart, flee",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 125, B-R-Ḥ",
+          "note": "“[Heb. b-r-ḥ] v. qal DEPART”; KAI 1.2 (Ph, Ahiram) … wnḥt tbrḥ ʿl gbl, “… and peace shall depart from Byblos”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM001326 brḥ [flee] V, PUN000436 brḥ [depart] V"
+        }
+      ]
+    },
+    {
+      "id": "uga-brh",
+      "lang": "uga",
+      "form": "𐎁𐎗𐎈",
+      "translit": "brḥ",
+      "gloss": "(of the serpent Lotan) fleeing, swift; or writhing",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "The Ugaritic epithet of the serpent matches נָחָשׁ בָּרִחַ in Isaiah 27:1 and Job 26:13; Segert leaves its sense open between “writhing” and “fleeing, swift”.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 182, §93 Glossary, brḥ",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984",
+          "note": "“brḥ 1.5:I:1 = 88.54 ‘writhing’ (parallel to ʿqltn) (cf. H. bāriaḥ Isa 27:1; Job 26:13); or ‘(fleeing >) swift’(?) (cf. H. b-r-ḥ)”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM001326 brḥ [flee] V, UGC001257 brḥ [fleeing]"
+        }
+      ]
+    },
+    {
+      "id": "arc-berah",
+      "lang": "arc",
+      "form": "בְּרַח",
+      "translit": "bəraḥ, aphel ʾabraḥ",
+      "gloss": "(aphel) drive off, withhold; be driven off",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. בְּרַח, B01231",
+          "note": "“Af. אַבְרַח as preced. Hif., to withhold. B. Kam. 88ᵇ … | to be driven off, withheld. Targ. Job VI, 13 (h. text נדחה)”."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "Ezekiel 17:21 preserves both a written and a read form of the noun for fugitives. Barhumite and Berites have different consonantal forms. The Arabic comparison bears on departure."
+  "note": "Ezekiel 17:21 preserves both a written and a read form of the noun for fugitives. Barhumite and Berites have different consonantal forms. The Arabic comparison bears on departure.\n\nCognates (2026-12-03): Phoenician brḥ “depart” (Ahiram) and Ugaritic brḥ, the serpent's epithet (possible). No cognate found for בְּרִיחַ “crossbar”, whose tie is the sense “pass through” (Exodus 36:33)."
 }

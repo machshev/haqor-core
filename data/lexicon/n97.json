@@ -3,7 +3,7 @@
   "root": "נצח",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "direction",
     "music",
@@ -120,6 +120,9 @@
             }
           ],
           "cognate_ids": [
+            "arc-netsah",
+            "gez-natsha",
+            "phn-nsh",
             "syc-natsiha"
           ]
         }
@@ -150,7 +153,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "ar-nadaha"
+      ]
     },
     {
       "lemma": "נְצַח",
@@ -181,7 +187,11 @@
           ]
         }
       ],
-      "lang": "arc"
+      "lang": "arc",
+      "cognate_ids": [
+        "arc-netsah",
+        "phn-nsh"
+      ]
     },
     {
       "lemma": "נצַח",
@@ -202,6 +212,10 @@
                   "ref": "Php.1.27",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-netsah",
+                "phn-nsh"
               ]
             }
           ]
@@ -257,8 +271,99 @@
         "צ": "ṣ",
         "ח": "ḥ"
       }
+    },
+    {
+      "id": "arc-netsah",
+      "lang": "arc",
+      "form": "נְצַח",
+      "translit": "nəṣaḥ",
+      "gloss": "be victorious, conquer, prevail; be bright, excel",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. נְצַח, N01109",
+          "note": "“to be victorious. Targ. O. Ex. XXXII, 18 … נַצְחוּ טליא the boys … have won the battle”; “to conquer, overpower. Targ. Y. Num. XVI, 14”; “to be bright, shine, excel. Targ. Ez. XIX, 11”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000850 nṣḥ [pure] V, ARM019885 NṢḤ [shine] V"
+        }
+      ]
+    },
+    {
+      "id": "phn-nsh",
+      "lang": "phn",
+      "form": "𐤍𐤑𐤇",
+      "translit": "nṣḥ",
+      "gloss": "(piel) defeat, conquer",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 334, N-Ṣ-Ḥ",
+          "note": "“[Aram., NHeb. n-ṣ-ḥ] v. piʿel DEFEAT, CONQUER”; CIS i 91.2 (Ph) nṣḥt ʾt ʾyby, “I defeated my enemies who came forth … and their allies”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000850 nṣḥ [pure] V, PUN001351 nṣḥ [defeat] V"
+        }
+      ]
+    },
+    {
+      "id": "gez-natsha",
+      "lang": "gez",
+      "form": "ነጽሐ",
+      "translit": "naṣḥa",
+      "gloss": "be pure, clean, sincere; (ethically) be innocent",
+      "relation": "possible",
+      "sounds": {
+        "צ": "ṣ",
+        "ח": "ḥ"
+      },
+      "note": "Ties to the Hebrew only through Aramaic “be bright, shine, excel” (Jastrow gives the root's basic sense as “to be bright, pure”); the Ge'ez itself never means excel or prevail.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "col. 699, ነጽሐ (read from the OCR)",
+          "url": "https://archive.org/details/lexiconlinguaeae00dilluoft",
+          "note": "“purus, sincerus fuit … mundum esse vel fieri, se purgare … b) sensu ethico: purum i. e. insontem esse vel fieri: Job 9, 30”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000850 nṣḥ [pure] V, GEZ004034 naṣḥa [pure] V"
+        }
+      ]
+    },
+    {
+      "id": "ar-nadaha",
+      "lang": "ar",
+      "form": "نَضَحَ",
+      "translit": "naḍaḥa",
+      "gloss": "sprinkle, spatter (water, urine) on a thing or garment",
+      "relation": "possible",
+      "sounds": {
+        "צ": "ṣ́",
+        "ח": "ḥ"
+      },
+      "note": "Goes with נֵצַח “lifeblood” only: in Isaiah 63:3 it is spattered (יֵז) on Yahweh's garments. Its ḍ (older ṣ́) is another older sound from the ṣ that Aramaic נְצַח and Ge'ez ነጽሐ show for “excel, prevail”, so the two may be two roots in one spelling.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2806, root نضح, نَضَحَ (n39961)",
+          "note": "“He sprinkled a house, or chamber, [with water]”."
+        },
+        {
+          "source": "lane",
+          "locator": "p. 2806, root نضح, انتضح (n39962)",
+          "note": "“انتضح البَوْلُ عَلَى الثَّوْبِ The urine became sprinkled upon the garment”."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "Isaiah’s word for lifeblood is confined to the winepress picture. Its relationship to duration or eminence is uncertain. Psalm headings identify the director without specifying the duties of the office."
+  "note": "Isaiah’s word for lifeblood is confined to the winepress picture. Its relationship to duration or eminence is uncertain. Psalm headings identify the director without specifying the duties of the office.\n\nCognates (2026-12-03): Jewish Aramaic and Phoenician nṣḥ “prevail, conquer” (with ṣ) go with eminence/victory and the Aramaic “excel”; Arabic نضح “sprinkle” (ḍ, older ṣ́) is a possible match for נֵצַח “lifeblood” alone, which would make it a second older root. No cognate yet found for the piel “direct, oversee” or the niphal “persist” and נֵצַח “perpetuity”."
 }

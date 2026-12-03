@@ -3,7 +3,7 @@
   "root": "כנפ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "animals",
     "clothing",
@@ -32,6 +32,12 @@
             {
               "ref": "Exo.25.20"
             }
+          ],
+          "cognate_ids": [
+            "akk-kappu",
+            "arc-kenaf",
+            "gez-kenf",
+            "uga-knp"
           ]
         },
         {
@@ -49,6 +55,11 @@
             {
               "ref": "Psa.91.4"
             }
+          ],
+          "cognate_ids": [
+            "ar-kanaf",
+            "arc-kenaf",
+            "gez-kenf"
           ]
         },
         {
@@ -66,6 +77,10 @@
             {
               "ref": "Rut.3.9"
             }
+          ],
+          "cognate_ids": [
+            "arc-kenaf",
+            "gez-kenf"
           ]
         },
         {
@@ -80,6 +95,10 @@
             {
               "ref": "Isa.11.12"
             }
+          ],
+          "cognate_ids": [
+            "ar-kanaf",
+            "gez-kenf"
           ]
         }
       ],
@@ -132,6 +151,10 @@
             {
               "ref": "Luk.4.9"
             }
+          ],
+          "cognate_ids": [
+            "ar-kanaf",
+            "gez-kenf"
           ]
         },
         {
@@ -149,6 +172,10 @@
             {
               "ref": "Luk.8.44"
             }
+          ],
+          "cognate_ids": [
+            "arc-kenaf",
+            "gez-kenf"
           ]
         },
         {
@@ -180,8 +207,104 @@
           "locator": "lexeme 1548, glosses under CNIA; Matthew 14:36 and Acts 27:39"
         }
       ]
+    },
+    {
+      "id": "uga-knp",
+      "lang": "uga",
+      "form": "𐎋𐎐𐎔",
+      "translit": "knp",
+      "gloss": "wing",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 189, §93 Glossary, knp",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984",
+          "note": "“knp /kunap-/ (?) ‘wing’ (H. kānāp, Arab. kanaf)”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000182 knp [wing] N, UGC002301 knp [wing] N"
+        }
+      ]
+    },
+    {
+      "id": "akk-kappu",
+      "lang": "akk",
+      "form": "kappu",
+      "translit": "kappu",
+      "gloss": "wing; feather; arrow flight",
+      "relation": "cognate",
+      "note": "kappu, with the n assimilated to the p.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000000920, kappu [wing] N",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000000920.html",
+          "note": "Senses “arrow flight; feather; wing”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000182 knp [wing] N, AKK004884 kappu [wing] N"
+        }
+      ]
+    },
+    {
+      "id": "gez-kenf",
+      "lang": "gez",
+      "form": "ክንፍ",
+      "translit": "kənf",
+      "gloss": "wing (of birds, angels, God's sheltering wings); fin; border of a garment; extremity of the earth",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "cols. 858–859, ክንፍ (read from the OCR)",
+          "url": "https://archive.org/details/lexiconlinguaeae00dilluoft",
+          "note": "“1) ala … Jes. 40, 31 … angelorum Jes. 6, 2 … alae Dei (quibus homines tegit et tuetur) Ruth 2, 12; Ps. 16, 9 … 2) pinna piscis Lev. 11, 9–12 … 3) ora a) vestis, lacinia … b) terrae, extremum … Jes. 11, 12”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000182 knp [wing] N, GEZ002833 kənf [wing] N"
+        }
+      ]
+    },
+    {
+      "id": "ar-kanaf",
+      "lang": "ar",
+      "form": "كَنَفٌ",
+      "translit": "kanaf",
+      "gloss": "side; region, quarter; shade, shelter, protection",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3004, root كنف, كَنَفٌ (n43137)",
+          "note": "“Vicinage or neighbourhood, or region or quarter or tract, and shadow or shelter or protection. (K.) ― كَنَفَا الإِنْسَانِ The man's two sides, right and left”."
+        },
+        {
+          "source": "lane",
+          "locator": "p. 3004, root كنف, اِكْتَنَفَهُ (n43136)",
+          "note": "“It bordered it on either side”."
+        }
+      ]
+    },
+    {
+      "id": "arc-kenaf",
+      "lang": "arc",
+      "form": "כְּנַף",
+      "translit": "kənaf",
+      "gloss": "wing; lap (of a garment); protection",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. כְּנַף II, K00874",
+          "note": "“wing, lap. Targ. I Kings VI, 24 … B. Mets. 85ᵃ בכַנְפֵיה דרבו in the lap of Rabbi's garment … Trnsf. protection. Targ. II Esth. IX, 14”."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "Isaiah 30:20 provides the only biblical example of the verb. The context supports concealment but leaves the precise image behind it uncertain."
+  "note": "Isaiah 30:20 provides the only biblical example of the verb. The context supports concealment but leaves the precise image behind it uncertain.\n\nCognates (2026-12-03): Ugaritic knp, Akkadian kappu, Ge'ez kənf (with all four of the Hebrew noun's senses), Arabic kanaf “side, shelter”, Jewish Aramaic kənaf. No cognate yet for the niphal “be hidden” (Isaiah 30:20)."
 }

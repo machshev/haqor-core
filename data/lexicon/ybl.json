@@ -3,7 +3,7 @@
   "root": "יבל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "tags": [
     "earth",
     "travel",
@@ -132,7 +132,8 @@
         }
       ],
       "cognate_ids": [
-        "akk-wabalu"
+        "akk-wabalu",
+        "uga-ybl"
       ]
     },
     {
@@ -158,7 +159,11 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "akk-biltu",
+        "uga-ybl-produce"
+      ]
     },
     {
       "lemma": "בּוּל",
@@ -184,7 +189,11 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "akk-biltu",
+        "uga-ybl-produce"
+      ]
     },
     {
       "lemma": "יָבָל",
@@ -209,7 +218,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "ar-wabl"
+      ]
     },
     {
       "lemma": "יוּבַל",
@@ -232,7 +244,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "ar-wabl"
+      ]
     },
     {
       "lemma": "אוּבַל",
@@ -282,6 +297,10 @@
               "ref": "Jos.6.4",
               "to": "Jos.6.5"
             }
+          ],
+          "cognate_ids": [
+            "akk-yabilu",
+            "phn-ybl"
           ]
         },
         {
@@ -355,7 +374,8 @@
       ],
       "lang": "arc",
       "cognate_ids": [
-        "akk-wabalu"
+        "akk-wabalu",
+        "uga-ybl"
       ]
     },
     {
@@ -403,7 +423,8 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "akk-wabalu"
+        "akk-wabalu",
+        "uga-ybl"
       ]
     },
     {
@@ -451,7 +472,9 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "akk-wabalu"
+        "akk-biltu",
+        "akk-wabalu",
+        "uga-ybl"
       ]
     },
     {
@@ -530,6 +553,9 @@
           "gloss": "flood",
           "id": "flood"
         }
+      ],
+      "cognate_ids": [
+        "ar-wabl"
       ]
     },
     {
@@ -581,8 +607,106 @@
           "locator": "armep/x000010270, wabālu [bring]"
         }
       ]
+    },
+    {
+      "id": "uga-ybl",
+      "lang": "uga",
+      "form": "𐎊𐎁𐎍",
+      "translit": "ybl",
+      "gloss": "carry, bring",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000003030, ybl [carry] V",
+          "url": "https://oracc.museum.upenn.edu/aemw/ugarit/cbd/uga/onebigfile.html",
+          "note": "Senses “carry” (10 instances) and “bring” (2)."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000512 wbl [carry] V, UGC004704 ybl [carry] V"
+        }
+      ]
+    },
+    {
+      "id": "uga-ybl-produce",
+      "lang": "uga",
+      "form": "𐎊𐎁𐎍",
+      "translit": "ybl",
+      "gloss": "produce",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000003040, ybl [produce] N",
+          "url": "https://oracc.museum.upenn.edu/aemw/ugarit/cbd/uga/onebigfile.html"
+        }
+      ]
+    },
+    {
+      "id": "akk-biltu",
+      "lang": "akk",
+      "form": "biltu",
+      "translit": "biltu",
+      "gloss": "load, burden; yield; rent, tribute; talent",
+      "relation": "cognate",
+      "note": "The noun of wabālu “carry”: what is carried in, the yield of a field.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000000190, biltu [load] N",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000000190.html",
+          "note": "“a unit of weight; burden; load; package; rent; talent; tax; tribute; unit; yield”."
+        }
+      ]
+    },
+    {
+      "id": "akk-yabilu",
+      "lang": "akk",
+      "form": "yābilu",
+      "translit": "yābilu",
+      "gloss": "ram",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "atae x000009850, yābilu [ram] N",
+          "url": "https://oracc.museum.upenn.edu/atae/cbd/akk/x000009850.html",
+          "note": "“ram”, 496 instances."
+        }
+      ]
+    },
+    {
+      "id": "phn-ybl",
+      "lang": "phn",
+      "form": "𐤉𐤁𐤋",
+      "translit": "ybl",
+      "gloss": "ram",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 204, YBL",
+          "note": "“[Heb. yobel] n.m. RAM”; KAI 69.7 (Pu, the Marseilles tariff), “For an entire ram or goat … the priests shall receive 1 silver weight and 2 zr for each”."
+        }
+      ]
+    },
+    {
+      "id": "ar-wabl",
+      "lang": "ar",
+      "form": "وَبْلٌ",
+      "translit": "wabl",
+      "gloss": "violent rain of large drops, heavy rain",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3048, root وبل, وَبْلٌ (n44426)",
+          "note": "“Violent rain, consisting of large drops; as also وَابِلٌ; a heavy rain”."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The imagery of a productive world suggests a link between world and yield, but the psalms establish the meaning without relying on that derivation. The horn, jubilee and animal blemish have their own scriptural settings.\n\nAdded 2026-11-21: מַבּוּל, from its former one-word entry. Filed under יבל 'flow, carry', with יָבָל and יוּבַל 'stream' (Isa 30:25, Jer 17:8): מַבּוּל is read as *mawbūl, the 'flowing'. Derivations from נבל or a loan from Akkadian have also been proposed.\n\nIts former note: Drafted for Psalms 21–30."
+  "note": "The imagery of a productive world suggests a link between world and yield, but the psalms establish the meaning without relying on that derivation. The horn, jubilee and animal blemish have their own scriptural settings.\n\nAdded 2026-11-21: מַבּוּל, from its former one-word entry. Filed under יבל 'flow, carry', with יָבָל and יוּבַל 'stream' (Isa 30:25, Jer 17:8): מַבּוּל is read as *mawbūl, the 'flowing'. Derivations from נבל or a loan from Akkadian have also been proposed.\n\nIts former note: Drafted for Psalms 21–30.\n\nCognates (2026-12-03): Ugaritic ybl “carry” and “produce”, Akkadian biltu “load, yield”; for יוֹבֵל the ram, Phoenician ybl and Akkadian yābilu “ram”, so “ram's horn” is the first sense and the jubilee is named from the horn. Arabic وبل “heavy rain” is a possible match for the water words and מַבּוּל."
 }

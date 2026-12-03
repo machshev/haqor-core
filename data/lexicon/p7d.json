@@ -3,7 +3,7 @@
   "root": "פחד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "tags": [
     "fear",
     "reverence"
@@ -195,6 +195,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-fakhidh",
+        "arc-pahdin"
       ]
     }
   ],
@@ -215,8 +219,47 @@
       "sounds": {
         "ח": "ḥ"
       }
+    },
+    {
+      "id": "arc-pahdin",
+      "lang": "arc",
+      "form": "פַּחְדִּין",
+      "translit": "paḥdīn",
+      "gloss": "testicles",
+      "relation": "cognate",
+      "note": "The Targums' word in Job 40:17, the one verse of פַּחַד “thigh”, and in Leviticus 21:20.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. פַּחְדִּין, Q00450",
+          "note": "“[blown up, balls] testicles. Targ. O. Lev. XXI, 20 … Targ. Job XL, 17 … פחדוהי”."
+        }
+      ]
+    },
+    {
+      "id": "ar-fakhidh",
+      "lang": "ar",
+      "form": "فَخِذٌ",
+      "translit": "faḫiḏ",
+      "gloss": "thigh",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "Arabic ḏ answers to Hebrew ז and Aramaic ד, so a link would make פַּחַד “thigh” an Aramaic form in Job.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2349, root فخذ, فَخِذٌ (n33191)"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 2348, root فخذ, فَخَذَهُ (n33188)",
+          "note": "“He hit, or hurt, his (another's) thigh”."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The office title פֶּחָה “governor” and the anatomical word for thigh are separate. Their occurrence in the neighbouring headings supplies no evidence for the senses of fearing."
+  "note": "The office title פֶּחָה “governor” and the anatomical word for thigh are separate. Their occurrence in the neighbouring headings supplies no evidence for the senses of fearing.\n\nCognates (2026-12-03): for פַּחַד “thigh”, the Targums' פַּחְדִּין and possibly Arabic فخذ. No cognate outside Aramaic yet found for “fear”."
 }

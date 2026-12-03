@@ -3,7 +3,7 @@
   "root": "רמה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "movement",
     "deception",
@@ -41,7 +41,10 @@
                 }
               ],
               "cognate_ids": [
-                "ar-rama"
+                "akk-ramu-throw",
+                "ar-rama",
+                "arc-reme",
+                "gez-ramaya"
               ]
             }
           ]
@@ -142,6 +145,9 @@
             {
               "ref": "Pro.10.4"
             }
+          ],
+          "cognate_ids": [
+            "akk-ramu-slacken"
           ]
         }
       ],
@@ -218,7 +224,9 @@
                 }
               ],
               "cognate_ids": [
-                "ar-rama"
+                "akk-ramu-throw",
+                "ar-rama",
+                "arc-reme"
               ]
             }
           ]
@@ -241,7 +249,9 @@
                 }
               ],
               "cognate_ids": [
-                "ar-rama"
+                "akk-ramu-throw",
+                "ar-rama",
+                "arc-reme"
               ]
             }
           ]
@@ -261,6 +271,7 @@
                 }
               ],
               "cognate_ids": [
+                "akk-ramu-throw",
                 "ar-rama"
               ]
             }
@@ -293,7 +304,9 @@
                 }
               ],
               "cognate_ids": [
-                "ar-rama"
+                "akk-ramu-throw",
+                "ar-rama",
+                "arc-reme"
               ]
             }
           ]
@@ -339,7 +352,9 @@
                 }
               ],
               "cognate_ids": [
-                "ar-rama"
+                "akk-ramu-throw",
+                "ar-rama",
+                "arc-reme"
               ]
             }
           ]
@@ -365,6 +380,9 @@
             {
               "ref": "Jhn.17.24"
             }
+          ],
+          "cognate_ids": [
+            "akk-ramu-throw"
           ]
         }
       ],
@@ -386,8 +404,91 @@
           "locator": "p. 1161, رمى, n16727"
         }
       ]
+    },
+    {
+      "id": "akk-ramu-throw",
+      "lang": "akk",
+      "form": "ramû",
+      "translit": "ramû",
+      "gloss": "throw, cast down; set in place, settle, establish (a residence)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000072320, ramû [throw] V",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000072320.html",
+          "note": "“cast over; casting down; set down; settle; throwing”."
+        },
+        {
+          "source": "oracc",
+          "locator": "oimea x000012580, ramû [set in place] V",
+          "url": "https://oracc.museum.upenn.edu/oimea/cbd/akk/x000012580.html",
+          "note": "“erect; establish (a residence); install in a place of residence; set in place; settle”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000364 rmy [throw] V, AKK009828 ramû [set in place] V"
+        }
+      ]
+    },
+    {
+      "id": "akk-ramu-slacken",
+      "lang": "akk",
+      "form": "ramû",
+      "translit": "ramû",
+      "gloss": "slacken, become loose; let loose, release; abandon",
+      "relation": "possible",
+      "note": "A match for רְמִיָּה “slackness” (the slack hand of Proverbs 10:4 and 12:24), if it is not a separate root.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000044930, ramû [slacken] V",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000044930.html",
+          "note": "“abandon; be(come) loose; be(come) undone; drop; forsake; let loose; loosen; release; slacken”."
+        },
+        {
+          "source": "oracc",
+          "locator": "cmawro x000015520, ramû [slack] AJ",
+          "note": "“loosened; slack; slackened”."
+        }
+      ]
+    },
+    {
+      "id": "arc-reme",
+      "lang": "arc",
+      "form": "רְמֵי",
+      "translit": "rəmē",
+      "gloss": "throw, swing; put on; impose",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. רְמֵי, T00809",
+          "note": "“to throw, swing; to put on; to impose. Targ. Ex. XV, 1 … Targ. Ps. LXXVIII, 57 (h. text רְמִיָּה!)”: the Targum renders the “deceitful bow” with this verb."
+        }
+      ]
+    },
+    {
+      "id": "gez-ramaya",
+      "lang": "gez",
+      "form": "ረመየ",
+      "translit": "ramaya",
+      "gloss": "strike, aim at with a missile",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ረመየ, between the OCR's column marks for cols. 276 and 279",
+          "url": "https://archive.org/details/lexiconlinguaeae00dilluoft",
+          "note": "“icere, ferire, jaculando petere”; passive “ici, ictu peti, ictu vulnerari”; ርምየት “ictus, vulnus ictu inflictum”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000364 rmy [throw] V, GEZ004713 ramaya [throw] V"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The two verb keys return the same Hebrew occurrences, as do the paired keys for deceit and slackness. Judges 9:31 has also been taken as a place name. Pomegranates, Rimmon and the word for a spear have other consonants. The name Jeremiah may instead be related to רום."
+  "note": "The two verb keys return the same Hebrew occurrences, as do the paired keys for deceit and slackness. Judges 9:31 has also been taken as a place name. Pomegranates, Rimmon and the word for a spear have other consonants. The name Jeremiah may instead be related to רום.\n\nCognates (2026-12-03): Akkadian ramû “throw” and “set in place, settle” (which fits Daniel 7:9's thrones and the Peshitta's תַּרְמִיתָא “foundation”), Jewish Aramaic רְמֵי and Ge'ez ramaya. Akkadian ramû “slacken” is a possible match for רְמִיָּה “slackness”. No cognate yet found for “deceive”; the Targum of Psalm 78:57, which renders the deceitful bow with רְמֵי “throw”, is the only lead to the bridge from “throw, shoot” to “betray”."
 }

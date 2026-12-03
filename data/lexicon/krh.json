@@ -3,7 +3,7 @@
   "root": "כרה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "tags": [
     "work",
     "earth",
@@ -51,6 +51,8 @@
         }
       ],
       "cognate_ids": [
+        "arc-kere",
+        "gez-karaya",
         "pun-kry"
       ]
     },
@@ -82,6 +84,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-kara-hire",
+        "phn-kry-buy"
       ]
     },
     {
@@ -154,7 +160,12 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "arc-kere",
+        "gez-karaya",
+        "pun-kry"
+      ]
     },
     {
       "lemma": "כָּרָה",
@@ -211,6 +222,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-kerah"
       ]
     },
     {
@@ -240,6 +254,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-kerah"
       ]
     },
     {
@@ -275,6 +292,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-kerah"
       ]
     },
     {
@@ -306,6 +326,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-kerah"
       ]
     }
   ],
@@ -321,10 +344,101 @@
         {
           "source": "anderson-moser-2024",
           "locator": "SEM000188 kry [dig], Punic PUN000944 kry and Hebrew HEB003466 karah"
+        },
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 241, K-R-Y II",
+          "note": "“[Heb. k-r-y] v. qal DIG”; Trip. 18 (NPu) … wkrʾ … “and he dug the basins” (on a cistern; Krahmalkov calls the translation highly problematic)."
+        }
+      ]
+    },
+    {
+      "id": "phn-kry-buy",
+      "lang": "phn",
+      "form": "𐤊𐤓𐤉",
+      "translit": "kry",
+      "gloss": "buy (land)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 241, K-R-Y I",
+          "note": "“[Heb. k-r-y] v. qal BUY land”; Trip. 51 (86) line 3 (NPu), “You buy, buy the field of the sons of Hanno that they own in the city”."
+        }
+      ]
+    },
+    {
+      "id": "gez-karaya",
+      "lang": "gez",
+      "form": "ከረየ",
+      "translit": "karaya",
+      "gloss": "dig; dig a pit, well or grave; dig through (a wall)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "col. 841, ከረየ (read from the OCR)",
+          "url": "https://archive.org/details/lexiconlinguaeae00dilluoft",
+          "note": "“fodere, 1) sensu proprio … β) foveam, puteum, sepulcrum al.: Matth. 25, 18; Prov. 26, 27; Ps. 7, 16; Koh. 10, 8 … Gen. 21, 30. 26, 15 seq. … b) perfodere parietes … Hez. 8, 8”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000188 kry [dig] V, GEZ002932 karaya [dig] V"
+        }
+      ]
+    },
+    {
+      "id": "arc-kere",
+      "lang": "arc",
+      "form": "כְּרֵי",
+      "translit": "kərē",
+      "gloss": "dig, bore",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. כְּרֵי, K01152",
+          "note": "“to dig, bore. Targ. O. Ex. XXI, 33 יִכְרֵי … Targ. Ps. XL, 7 … B. Kam. 51ᵃ … go and dig for us, and he went and dug”."
+        }
+      ]
+    },
+    {
+      "id": "ar-kara-hire",
+      "lang": "ar",
+      "form": "اِكْتَرَى",
+      "translit": "iktarā",
+      "gloss": "(VIII) hire, take on hire; (IV) let on hire",
+      "relation": "possible",
+      "note": "Arabic's root keeps “hire” but Lane's entry, from the later notes, lacks the form I verb; a match for כָּרָה “obtain by trade” (Deuteronomy 2:6, Hosea 3:2).",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3000, root كرى, اِكْتَرَى (n43021)",
+          "note": "“He hired, or took on hire a house, and a beast”."
+        },
+        {
+          "source": "lane",
+          "locator": "p. 3000, root كرى, أَكْرَانِى دَارَهُ (n43020)",
+          "note": "“He let me his house, and his beast of carriage, on hire”."
+        }
+      ]
+    },
+    {
+      "id": "arc-kerah",
+      "lang": "arc",
+      "form": "כְּרַהּ",
+      "translit": "kərah",
+      "gloss": "shrink, be narrow; be ill",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. כְּרַהּ, K01097",
+          "note": "“to shrink, be narrow, (with … רוחא) to be ill-tempered … Targ. Prov. XIV, 17 … | to be ill. Targ. Prov. XXIII, 35”."
         }
       ]
     }
   ],
   "doctrine": [],
-  "note": "Psalm 22:17 has a disputed reading and is unnecessary to establish the verb for digging. The words for a cherub and a Carite have additional or different consonants, and neither has an established connection to digging. The Syriac verb for being sick also has a separate sense."
+  "note": "Psalm 22:17 has a disputed reading and is unnecessary to establish the verb for digging. The words for a cherub and a Carite have additional or different consonants, and neither has an established connection to digging. The Syriac verb for being sick also has a separate sense.\n\nCognates (2026-12-03): Punic has both verbs, kry I “buy land” and kry II “dig”, beside each other, as Hebrew has them in one spelling; Ge'ez and Jewish Aramaic keep “dig”. Jewish Aramaic כְּרַהּ “be ill” goes with the Peshitta's sickness words. No cognate found for “put on a feast” or כֵּרָה “feast”."
 }
