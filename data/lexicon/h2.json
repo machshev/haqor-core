@@ -3,7 +3,7 @@
   "root": "הא",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "here, take this",
   "summary": "An exclamation drawing attention to what is being offered. Joseph presents seed to the Egyptians for sowing.",
   "words": [
@@ -21,6 +21,10 @@
               "ref": "Gen.47.23",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-ha",
+            "arc-ha-2"
           ]
         }
       ],
@@ -308,6 +312,43 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-ha",
+      "lang": "ar",
+      "form": "هَا",
+      "translit": "hā",
+      "gloss": "lo!, look! (calling attention); prefixed to the demonstrative in هٰذَا hāḏā \"this\"",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 3041, art. ه",
+          "note": "\"The هَا, termed تَنْبِيهٌ [calling attention] … When followed by a pronoun, as هو, &c., it is best rendered Lo.\""
+        },
+        {
+          "source": "lane",
+          "locator": "Book I, p. 947, art. ذا",
+          "note": "هَا, \"to give notice, to a person addressed, of something about to be said to him, is prefixed to ذَا … thus you say هٰذَا\"."
+        }
+      ],
+      "note": "Arabic hā calls attention to what follows."
+    },
+    {
+      "id": "arc-ha-2",
+      "lang": "arc",
+      "form": "הָא",
+      "translit": "hā",
+      "gloss": "this; lo!",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. הָא I",
+          "note": "\"(demonstr. pronoun) this\": Yoma 26a הא שכיחא והא וכ׳ \"the one is a frequent performance, but the other is rare\"."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

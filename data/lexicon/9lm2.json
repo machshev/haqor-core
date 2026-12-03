@@ -3,7 +3,7 @@
   "root": "צלמא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "image",
   "summary": "A likeness such as the ruler’s portrait stamped on a coin.",
   "words": [
@@ -22,11 +22,29 @@
               "ref": "Mat.22.20",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-image"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-image",
+      "lang": "akk",
+      "form": "ṣalmu",
+      "translit": "ṣalmu",
+      "gloss": "image, effigy",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro/x000022910"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

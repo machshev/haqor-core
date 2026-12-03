@@ -13,6 +13,35 @@
           "locator": "215-12-420-1 (left (side))"
         }
       ]
+    },
+    {
+      "id": "akk-x000000310",
+      "lang": "akk",
+      "form": "šumēlu",
+      "translit": "šumēlu",
+      "gloss": "left side",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "tsae, šumēlu, x000000310",
+          "url": "https://oracc.museum.upenn.edu/tsae/cbd/akk/x000000310.html"
+        }
+      ]
+    },
+    {
+      "id": "ar-n23052",
+      "lang": "ar",
+      "form": "شِمَالٌ",
+      "translit": "šimāl",
+      "gloss": "left hand",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 1601, شِمَالٌ (n23052)"
+        }
+      ]
     }
   ],
   "created": "2026-11-21",
@@ -45,7 +74,9 @@
           "gloss": "the left",
           "id": "left-side",
           "cognate_ids": [
-            "arc-smala"
+            "arc-smala",
+            "akk-x000000310",
+            "ar-n23052"
           ]
         },
         {
@@ -80,7 +111,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-smala"
+            "arc-smala",
+            "akk-x000000310",
+            "ar-n23052"
           ]
         }
       ]

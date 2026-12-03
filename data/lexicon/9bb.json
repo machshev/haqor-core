@@ -3,7 +3,7 @@
   "root": "צבב",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "large lizard, litter",
   "summary": "A ground creature counted with the mouse among the unclean animals. The phrase “according to its kind” includes related creatures.",
   "words": [
@@ -25,6 +25,9 @@
               "ref": "Lev.11.29",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-n25428"
           ]
         }
       ]
@@ -53,6 +56,24 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-n25428",
+      "lang": "ar",
+      "form": "ضَبٌّ",
+      "translit": "ḍabb",
+      "gloss": "spiny-tailed lizard",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 1761, ضَبٌّ (n25428)"
+        }
+      ],
+      "sounds": {
+        "צ": "ṣ́"
+      }
+    }
+  ],
   "doctrine": []
 }

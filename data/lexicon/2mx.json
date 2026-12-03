@@ -3,7 +3,7 @@
   "root": "אמש",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "gloss": "last night",
   "summary": "On the night just past. Laban tells Jacob that his father’s God spoke to him the previous night.",
   "words": [
@@ -29,6 +29,10 @@
               "ref": "Gen.31.42",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "akk-x000011330",
+            "akk-x000013410"
           ]
         }
       ],
@@ -37,6 +41,37 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-x000011330",
+      "lang": "akk",
+      "form": "mušītu",
+      "translit": "mušītu",
+      "gloss": "night",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro, mušītu, x000011330",
+          "url": "https://oracc.museum.upenn.edu/cmawro/cbd/akk/x000011330.html"
+        }
+      ]
+    },
+    {
+      "id": "akk-x000013410",
+      "lang": "akk",
+      "form": "mūšu",
+      "translit": "mūšu",
+      "gloss": "night",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, mūšu, x000013410",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000013410.html"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

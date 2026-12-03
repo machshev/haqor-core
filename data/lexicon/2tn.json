@@ -1,5 +1,20 @@
 {
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-n147",
+      "lang": "ar",
+      "form": "أَتَانٌ",
+      "translit": "ʾatān",
+      "gloss": "female donkey",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 14, أَتَانٌ (n147)"
+        }
+      ]
+    }
+  ],
   "created": "2026-11-21",
   "doctrine": [],
   "gloss": "female donkey",
@@ -11,7 +26,7 @@
     "animals",
     "livestock"
   ],
-  "updated": "2026-11-21",
+  "updated": "2026-12-03",
   "words": [
     {
       "gender": "f",
@@ -34,7 +49,10 @@
             }
           ],
           "gloss": "female donkey",
-          "id": "female-donkey"
+          "id": "female-donkey",
+          "cognate_ids": [
+            "ar-n147"
+          ]
         }
       ]
     }

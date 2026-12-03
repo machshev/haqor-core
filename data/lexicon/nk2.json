@@ -3,7 +3,7 @@
   "root": "נכא",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "aromatic gum, spice, crushed, stricken",
   "summary": "An aromatic commodity carried to Egypt. It appears among the caravan’s goods and the gifts Jacob sends with his sons. The adjective נָכֵא describes a spirit crushed by grief.",
   "words": [
@@ -85,11 +85,31 @@
               "ref": "Pro.18.14",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-neke"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-neke",
+      "lang": "arc",
+      "form": "נְכֵי",
+      "translit": "nəkē",
+      "gloss": "be injured, suffer",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. נְכֵי, נְכָא (ch.)",
+          "url": "https://www.sefaria.org/Jastrow,_%D7%A0%D6%B0%D7%9B%D6%B5%D7%99.1",
+          "note": "“Pa. to deduct … Ithpe. to be injured, suffer. Y. Ab. Zar. II, 41d top: the first drank and did not die, but were sick … let him cross, he shall not be injured … Af. to harm. Y. Sabb. III, 6a bot.: can he harm her in any manner?”"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

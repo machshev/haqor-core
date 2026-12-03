@@ -3,7 +3,7 @@
   "root": "אשכ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "gloss": "testicle",
   "summary": "The male reproductive organ. The law names an injury to it among conditions affecting a priest's service.",
   "words": [
@@ -25,11 +25,30 @@
               "ref": "Lev.21.20",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-x000025740"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-x000025740",
+      "lang": "akk",
+      "form": "išku",
+      "translit": "išku",
+      "gloss": "testicle",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, išku, x000025740",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000025740.html"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

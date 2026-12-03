@@ -3,7 +3,7 @@
   "root": "בלא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "old, worn",
   "summary": "Worn through use, as an old garment or wineskin.",
   "words": [
@@ -26,11 +26,49 @@
               "ref": "Mat.9.17",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "ar-balin",
+            "gez-balya"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-balin",
+      "lang": "ar",
+      "form": "بَالٍ",
+      "translit": "bālin",
+      "gloss": "worn out",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 257, بَالٍ n3297"
+        }
+      ]
+    },
+    {
+      "id": "gez-balya",
+      "lang": "gez",
+      "form": "በልየ",
+      "translit": "balya",
+      "gloss": "wear out with age, grow old; (of garments) be worn out; become obsolete",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "cols. 491–492, በልየ (read from the OCR)",
+          "note": "“vetustate atteri vel consumi, veterascere, senio confici … de vestibus Deut. 8, 4. 29, 4; Jos. 9, 11 … Jes. 50, 9. 51, 6; Ps. 101, 27 … 3) antiquari, obsolescere: Hebr. 8, 13.”"
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000672 bly [worn] V, GEZ001083 balya [old] V"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

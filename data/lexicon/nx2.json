@@ -3,7 +3,7 @@
   "root": "נשא",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "deceive; entice",
   "summary": "The serpent deceives the woman, and a king warns against letting a rival mislead his listeners. Psalm 55 gives the verb a striking subject in its read wording: death. In dealings between creditors and borrowers, the verb and related nouns describe lending and claims on a debtor.",
   "words": [
@@ -114,6 +114,9 @@
               "ref": "Deu.24.10",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-nasaa"
           ]
         }
       ],
@@ -140,6 +143,9 @@
                   "ref": "1Sa.22.2",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-nasaa"
               ]
             },
             {
@@ -184,6 +190,9 @@
               "role": "example",
               "note": "The community undertakes to release creditors’ claims in the seventh year."
             }
+          ],
+          "cognate_ids": [
+            "ar-nasaa"
           ]
         }
       ]
@@ -211,5 +220,32 @@
       ]
     }
   ],
-  "note": "Psalm 55:16 reads two words, יַשִּׁי מָוֶת, with death as the subject. The single written form ישימות is indexed under יְשִׁימָה in yashimon. The relationship of the devastation noun to the deception verb remains uncertain."
+  "note": "Psalm 55:16 reads two words, יַשִּׁי מָוֶת, with death as the subject. The single written form ישימות is indexed under יְשִׁימָה in yashimon. The relationship of the devastation noun to the deception verb remains uncertain.",
+  "cognates": [
+    {
+      "id": "ar-nasaa",
+      "lang": "ar",
+      "form": "نَسَأَ",
+      "translit": "nasaʾa",
+      "gloss": "postpone, defer; (IV) grant delay of payment, give credit; nasīʾa debt deferred, sale on credit",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2785, art. نسأ, نَسَأَ (n39678); أَنْسَأَ (4)",
+          "note": "“He postponed, or delayed, a thing”; form IV “He granted him a delay of payment, or granted him credit, in a sale, or in the case of a debt.”"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 2785, art. نسأ, استنسأهُ (n39680)",
+          "note": "“He asked him to postpone … the payment of his debt … He asked his creditor to grant him a delay in the payment of his debt.”"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 2786, art. نسأ, نَسِيْئَةٌ (n39686)",
+          "note": "“A debt of which the payment is deferred by the creditor to a future period. A sale upon credit.”"
+        }
+      ]
+    }
+  ]
 }

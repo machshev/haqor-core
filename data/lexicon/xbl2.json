@@ -3,7 +3,7 @@
   "root": "שבלא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "ear of grain",
   "summary": "The seed-bearing head the disciples pluck from the stalk.",
   "words": [
@@ -22,11 +22,29 @@
               "ref": "Mat.12.1",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-ear"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-ear",
+      "lang": "akk",
+      "form": "𒋗𒁍𒌌𒌈",
+      "translit": "šubultum",
+      "gloss": "ear of grain",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000058610, šubultu, ear of corn"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

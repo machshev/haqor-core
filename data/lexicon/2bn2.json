@@ -31,7 +31,10 @@
           ],
           "cognate_ids": [
             "uga-aabn",
-            "arc-aabna"
+            "arc-aabna",
+            "akk-abnu",
+            "phn-abn",
+            "gez-ebn"
           ]
         }
       ]
@@ -41,7 +44,7 @@
     {
       "id": "uga-aabn",
       "lang": "uga",
-      "form": "ʾabn",
+      "form": "𐎀𐎁𐎐",
       "translit": "ʾabn",
       "gloss": "stone",
       "relation": "cognate",
@@ -63,6 +66,53 @@
         {
           "source": "ids-aramaic",
           "locator": "215-1-440-1 (stone, rock)"
+        }
+      ]
+    },
+    {
+      "id": "akk-abnu",
+      "lang": "akk",
+      "form": "abnu",
+      "translit": "abnu",
+      "gloss": "stone",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000000000, abnu [stone] N"
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000002 abn [stone], AKK000054 abnu [stone]"
+        }
+      ]
+    },
+    {
+      "id": "phn-abn",
+      "lang": "phn",
+      "form": "𐤀𐤁𐤍",
+      "translit": "ʾbn",
+      "gloss": "stone; (Punic) stone, rock",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 29, ʾbn, KAI 77.1 (Punic stone altar)"
+        }
+      ]
+    },
+    {
+      "id": "gez-ebn",
+      "lang": "gez",
+      "form": "እብን",
+      "translit": "ʾəbn",
+      "gloss": "stone",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. እብን, lapis, Gen. 31:45",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L35ac34aecb574d29b9129dc1714fa1c6"
         }
       ]
     }

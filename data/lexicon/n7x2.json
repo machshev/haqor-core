@@ -24,7 +24,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-nhasa"
+            "arc-nhasa",
+            "ar-nuhas",
+            "phn-nhst"
           ]
         }
       ]
@@ -42,6 +44,34 @@
         {
           "source": "ids-aramaic",
           "locator": "215-9-660-1 (copper, bronze)"
+        }
+      ]
+    },
+    {
+      "id": "ar-nuhas",
+      "lang": "ar",
+      "form": "نُحَاسٌ",
+      "translit": "nuḥās",
+      "gloss": "copper; brass",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2775, root نحس, نُحَاسٌ (n39506); نَحَّاسٌ (n39510)"
+        }
+      ]
+    },
+    {
+      "id": "phn-nhst",
+      "lang": "phn",
+      "form": "𐤍𐤇𐤔𐤕",
+      "translit": "nḥšt",
+      "gloss": "bronze",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "pp. 326–327, NḤŠT n.m. BRONZE; KAI 10.3/4, 31.1, 43.12/13, 66.1; EA 69.28"
         }
       ]
     }
