@@ -30,7 +30,10 @@
       "lang": "syc",
       "origin": "spin",
       "cognate_ids": [
-        "ar-spin"
+        "ar-spin",
+        "uga-gzl",
+        "arc-azal",
+        "mand-azl"
       ],
       "pos": "verb",
       "gloss": "spin",
@@ -94,6 +97,59 @@
         {
           "source": "lane",
           "locator": "p. 2036, n28982, art. عزل, form VIII: he went apart, away, or aside; removed, or separated himself, from him or it"
+        }
+      ]
+    },
+    {
+      "id": "uga-gzl",
+      "origin": "spin",
+      "lang": "uga",
+      "sounds": {
+        "ע": "ġ"
+      },
+      "form": "𐎙𐎇𐎍",
+      "translit": "ġzl (pl. ġzlm)",
+      "gloss": "spinner",
+      "relation": "cognate",
+      "note": "Ugaritic, once, in the plural ġzlm “spinners”. Ugaritic keeps ġ apart from ʿ, and shows ġ behind the letter, as Arabic ġazala does.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000003710, ǵzl [spinner] N; form ǵzlm, text P521058"
+        }
+      ]
+    },
+    {
+      "id": "arc-azal",
+      "origin": "spin",
+      "lang": "arc",
+      "form": "עֲזַל",
+      "translit": "ʿăzal",
+      "gloss": "wind the yarn, spin; (pass. pt.) spun",
+      "relation": "cognate",
+      "note": "Jewish Aramaic, in the Targum of Exod 35:25, where the wise-hearted women spin with their hands (Hebrew טָווּ), and its passive participle in Targ. Yerushalmi Deut 22:11. The noun עִזְלָא is a web (Targ. Ps 57:3). Aramaic writes one ע, so it does not show which older sound stands behind it.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. עֲזַל and עִזְלָא",
+          "note": "“to wind the yarn; to spin. Targ. Ex. XXXV, 25 (O. ed. Vien. מְעַזְּלָא Pa.). Targ. II Chr. IX, 15; a. e.—Part. pass. עָזִיל, עֲזִיל. Targ. Ex. l. c. … Targ. Y. Deut. XXII, 11”; עִזְלָא “web. Targ. Ps. LVII, 3”."
+        }
+      ]
+    },
+    {
+      "id": "mand-azl",
+      "origin": "spin",
+      "lang": "arc",
+      "form": "ࡀࡆࡋ",
+      "translit": "azl, ʿzl (pe. ʿzlat “she span”)",
+      "gloss": "twist round, twine, spin, weave; stir around; (azla) net",
+      "relation": "cognate",
+      "note": "Mandaic. Drower and Macuch keep it apart from AZL I “go” and from AZL II “retire, abdicate”, which they set beside Arabic ʿazala. Its peal ʿzlat is “she span”; the derived noun azla is a net, with meshes. Mandaic does not show which older sound stands behind its ʿ.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 12, AZL III (ʿZL I) and azla (read from the OCR)",
+          "note": "“AZL III, (ʿZL I) … to twist round, twine, spin, weave; to stir (around). PE.: ʿzlat she span. Inf. with suff. mizlun DC 36 their weaving, twisting”; “azla (rt. AZL III = ʿZL) net. Pl. azlia … all the meshes”."
         }
       ]
     }

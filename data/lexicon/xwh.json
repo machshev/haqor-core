@@ -3,7 +3,7 @@
   "root": "שוה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "comparison",
     "position"
@@ -81,7 +81,10 @@
         }
       ],
       "cognate_ids": [
-        "syc-shwa"
+        "syc-shwa",
+        "ar-sawa",
+        "arc-shewa",
+        "mand-shwa"
       ]
     },
     {
@@ -131,7 +134,10 @@
         }
       ],
       "cognate_ids": [
-        "syc-shwa"
+        "syc-shwa",
+        "ar-sawa",
+        "arc-shewa",
+        "mand-shwa"
       ]
     },
     {
@@ -166,7 +172,10 @@
       ],
       "lang": "arc",
       "cognate_ids": [
-        "syc-shwa"
+        "syc-shwa",
+        "ar-sawa",
+        "arc-shewa",
+        "mand-shwa"
       ]
     },
     {
@@ -257,7 +266,10 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "syc-shwa"
+        "syc-shwa",
+        "ar-sawa",
+        "arc-shewa",
+        "mand-shwa"
       ]
     },
     {
@@ -282,7 +294,10 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "syc-shwa"
+        "syc-shwa",
+        "ar-sawa",
+        "arc-shewa",
+        "mand-shwa"
       ]
     },
     {
@@ -307,7 +322,10 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "syc-shwa"
+        "syc-shwa",
+        "ar-sawa",
+        "arc-shewa",
+        "mand-shwa"
       ]
     },
     {
@@ -332,7 +350,10 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "syc-shwa"
+        "syc-shwa",
+        "ar-sawa",
+        "arc-shewa",
+        "mand-shwa"
       ]
     }
   ],
@@ -348,6 +369,68 @@
         {
           "source": "sedra",
           "locator": "lexeme 3129, Matthew 10:13, Mark 14:15 and John 1:23. Related lexemes 3130–3132"
+        }
+      ],
+      "sounds": {
+        "ש": "š"
+      }
+    },
+    {
+      "id": "ar-sawa",
+      "lang": "ar",
+      "form": "سَاوَى، سَوَّى",
+      "translit": "sāwā, sawwā",
+      "gloss": "(III) be equal to, be worth; (II) make equal, even, level; fashion, make complete",
+      "relation": "cognate",
+      "note": "Arabic s stands for the older š, as Hebrew ש does here. Form III is a thing being equal to another in measure and in value, and “worth” a dirham; form II is making a thing equal, level or straight, and making or fashioning it rightly. It shares the qal’s being equal and worth, the piel’s levelling, and the making of the Aramaic verb.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1477, n21348, art. سوى, form III",
+          "note": "“It was, or became, equal to it, and like it, in measure, extent, size, bulk, quantity, or amount, and in value”; هٰذَا يُسَاوِى دِرْهَمًا “This is worth, or equal in its value to, a dirhem”."
+        },
+        {
+          "source": "lane",
+          "locator": "p. 1476, n21347, art. سوى, form II",
+          "note": "“He made it equal, equable, uniform, even, level, flat, plane or plain … [and straight, right, direct]”; also “he made it, formed it, or fashioned it, in a suitable manner … he made it complete”, of Kur xv. 29 “I made his creation symmetrical”."
+        }
+      ],
+      "sounds": {
+        "ש": "š"
+      }
+    },
+    {
+      "id": "arc-shewa",
+      "lang": "arc",
+      "form": "שְׁוָא, שַׁוֵּי",
+      "translit": "šəwā, šawwē",
+      "gloss": "be alike, be worthy; (pael) level, smooth; place, set; make, compare",
+      "relation": "cognate",
+      "note": "Jewish Aramaic of the Targums and Talmud. The peal is being alike and being worthy; the pael levels and spreads (Targ. Prov 7:16), and, standing for Hebrew שׂוּם and שִׁית, places, sets and makes (Targ. Ps 39:9), or with ל־ or כ־ makes alike; the aphel compares (Targ. Job 30:19). It holds both of the Hebrew verbs’ halves, equal and set, in one Aramaic verb.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. שְׁוִי, שְׁוָא (ch.)",
+          "note": "“to be alike … Targ. Y. Gen. I, 16 … —2) to be worthy, deserve. Targ. II Esth. II, 1”; “Pa. שַׁוֵּי 1) to level, smooth, spread. Targ. Prov. VII, 16 … —2) (corresp. to שׂוּם, שִׁית) to place, set; to appoint, make; (with ל־ or כ־) to make alike, compare. Targ. Ps. XXXIX, 9”; “Af. אַשְׁוֵי to compare, consider as. Targ. Job XXX, 19”."
+        }
+      ],
+      "sounds": {
+        "ש": "š"
+      }
+    },
+    {
+      "id": "mand-shwa",
+      "lang": "arc",
+      "form": "ࡔࡅࡀ",
+      "translit": "šwa (act. pt. šauia)",
+      "gloss": "be level, equal, worthy, fit; (pael) level, make alike, make, set, prepare",
+      "relation": "cognate",
+      "note": "Mandaic. The peal is to be smooth, level, equal, worthy; its participle šauia “worthy, equal” is common (“worthy of the Place of Light”). The pael levels, makes alike, makes, creates, appoints, sets and prepares. It runs through the same range as the Hebrew and Aramaic verbs, from equal and worthy to levelling and setting.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 451, ŠWA (read from the OCR)",
+          "note": "Compared there with Syriac, with Hebrew “I to be equal, alike, II to make” and with Arabic “I to be level, smooth, II to make, VIII to become” (the Syriac, Hebrew and Arabic letters are garbled in the OCR); “pe. to be smooth, level, equal, worthy, fit for, deserving; pa. to level, make alike, make, put together, create, appoint, set, prepare, make ready, agree, deem worthy of, suffice.” PE. act. pt. šauia “worthy, equal”, Gy 299:14 “worthy of and deserving the Place of Light”."
         }
       ],
       "sounds": {
