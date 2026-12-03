@@ -36,6 +36,17 @@
               "ref": "Ecc.1.5"
             }
           ]
+        },
+        {
+          "id": "pinnacle",
+          "gloss": "pinnacle",
+          "definition": "In the plural, the parts of Zion’s wall that catch the sun and shine. Yahweh promises to make them of precious stone, beside gates of jewels.",
+          "evidence": [
+            {
+              "ref": "Isa.54.12",
+              "role": "defining"
+            }
+          ]
         }
       ],
       "gender": "mf",
@@ -44,7 +55,9 @@
         "ar-shams",
         "arc-comparison",
         "phn-shmsh-sun",
-        "uga-shpsh"
+        "uga-shpsh",
+        "sab-shms",
+        "tig-shamsh"
       ]
     },
     {
@@ -74,7 +87,9 @@
         "ar-shams",
         "arc-comparison",
         "phn-shmsh-sun",
-        "uga-shpsh"
+        "uga-shpsh",
+        "sab-shms",
+        "tig-shamsh"
       ]
     },
     {
@@ -241,7 +256,9 @@
         "ar-shams",
         "arc-comparison",
         "phn-shmsh-sun",
-        "uga-shpsh"
+        "uga-shpsh",
+        "sab-shms",
+        "tig-shamsh"
       ]
     },
     {
@@ -351,6 +368,11 @@
         {
           "source": "anderson-moser-2024",
           "locator": "SEM000382 šamš [sun] N, AKK011632"
+        },
+        {
+          "source": "kogan-krebernik-akkadian-lexicon",
+          "locator": "manuscript p. 2, §1.1, šamšu",
+          "note": "“šamšu ‘sun’ (CAD Š1 335, AHw. 1158) < PS *ŝamš- (HALOT 1589)”."
         }
       ]
     },
@@ -413,8 +435,39 @@
           "note": "“[NHeb. š-m-š] v. qal SERVE, MINISTER”, CIS i 6000.5 (Pu) km khn … ʾlnm šmš ʿd lʾty, “He ministered to the gods until he became too weak”."
         }
       ]
+    },
+    {
+      "id": "sab-shms",
+      "lang": "sem",
+      "form": "𐩦𐩣𐩪",
+      "translit": "s²ms¹",
+      "gloss": "(Sabaic) sun; a patron goddess, the sun goddess",
+      "relation": "cognate",
+      "note": "Its first letter is s², the sound written שׂ in Hebrew and ش in Arabic; see the entry note.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 518, S²MS¹",
+          "note": "“(1) SUN [Ar šams id.] … (2) KIND OF PATRON DEITY = SUN GODDESS”; “from the appearance of the rising sun until the setting of the sun”."
+        }
+      ]
+    },
+    {
+      "id": "tig-shamsh",
+      "lang": "sem",
+      "form": "ሸምሽ",
+      "translit": "šämš",
+      "gloss": "(Tigre) the sun",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Tigre ሸምሽ (šämš)",
+          "note": "“the sun”; from Proto-Semitic *śamš-."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "Biblical Hebrew has no verb from this root; Daniel 7:10 is the only biblical use of the verb, in Aramaic. The sun also appears in compound place names such as Beth-shemesh (1 Samuel 6:12)."
+  "note": "Biblical Hebrew has no verb from this root; Daniel 7:10 is the only biblical use of the verb, in Aramaic. The sun word goes back to *ŝamš- (Kogan and Krebernik, after HALOT; see the Akkadian cognate): its first letter was ś, which Arabic شَمْس and Sabaic s²ms¹ keep, while Hebrew and Aramaic write it with shin like the last. The verb to serve is found only in Aramaic, Phoenician and later Hebrew, which do not show which sibilant it began with, so the sounds can neither join it to the sun word nor part them. Isaiah 54:12 uses the noun in the plural for the shining pinnacles of Zion’s wall. The sun also appears in compound place names such as Beth-shemesh (1 Samuel 6:12)."
 }
