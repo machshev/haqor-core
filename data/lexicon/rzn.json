@@ -3,7 +3,7 @@
   "root": "רזנ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "rule",
     "kings"
@@ -92,6 +92,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "phn-rzn"
       ]
     },
     {
@@ -117,7 +120,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "phn-rzn"
+      ]
     }
   ],
   "cognates": [
@@ -138,8 +144,24 @@
         }
       ],
       "note": "Gravity of bearing offers a possible connection with the title. The Arabic verb does not itself denote political office."
+    },
+    {
+      "id": "phn-rzn",
+      "lang": "phn",
+      "form": "𐤓𐤆𐤍",
+      "translit": "rzn",
+      "gloss": "rule, govern; ruler, governor",
+      "relation": "cognate",
+      "note": "Phoenician and Punic have both the verb and the noun: Karatepe’s curse on “any king among kings or ruler among rulers” (mlk bmlkm wrzn brznm), and a Neo-Punic hymn where Mescar “rules the seas”.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 441, R-Z-N I and RZN II (read from the OCR)",
+          "note": "“R-Z-N I [Heb. r-z-n] v. qal RULE, GOVERN”: KAI 145 I 4/6 (NPu) … myskr rzn ymm, “Mescar rules the seas”; “RZN II [Heb. rozen] n.m. RULER, GOVERNOR”: KAI 26 A III 12–IV 1 (Ph) wʾm mlk bmlkm wrzn brznm, “As for any king or any ruler”."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "Proverbs 14:28 has the ruler noun. The identically pointed word for wasting in Isaiah 10:16 and Psalm 106:15 belongs with leanness. The title’s original connection to weight remains uncertain."
+  "note": "Proverbs 14:28 has the ruler noun. The identically pointed word for wasting in Isaiah 10:16 and Psalm 106:15 belongs with leanness. The title’s original connection to weight remains uncertain.\n\nCognates (2026-12-03): added Phoenician-Punic rzn “rule, govern” and “ruler, governor” (Krahmalkov p. 441) on both words. Leads not entered: Tigre rəzna “be heavy”, Tigrinya rəzənə “exceed, excel” and Harari and Shauri “heavy” (Leslau 1958 p. 49), which share Arabic رَزُنَ’s weight rather than the rule. Not found in Biella’s Sabaic, Oracc, Segert or Drower–Macuch."
 }

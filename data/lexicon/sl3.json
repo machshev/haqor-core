@@ -3,7 +3,7 @@
   "root": "סלע",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-21",
+  "updated": "2026-12-03",
   "tags": [
     "landscape",
     "refuge"
@@ -55,7 +55,8 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "ar-sil"
+        "ar-sil",
+        "uga-sl"
       ]
     }
   ],
@@ -76,8 +77,26 @@
       "sounds": {
         "ע": "ʿ"
       }
+    },
+    {
+      "id": "uga-sl",
+      "lang": "uga",
+      "form": "si₂-il-a",
+      "translit": "silʿu",
+      "gloss": "cliff (glossed with a query)",
+      "relation": "possible",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "Written syllabically at Ugarit; Oracc queries the gloss.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000005870, slʿ [cliff?] N, form si₂-il-a"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "Arabic silʿ designates a fissure in a mountain and offers a possible comparison. The locust term already belongs to the solam entry. The compound Sela-hammahlekoth already belongs to the chalaq entry. The Edomite stronghold Sela (2Ki 14:7), formerly a second word here (o.bq.ac), is now names/saela3.\n\nRoot (2026-11-21): The noun’s own three consonants; Arabic سِلْع silʿ “fissure in a mountain” (Lane p. 1406) is a possible comparison, and scripture has no verb of the root."
+  "note": "Arabic silʿ designates a fissure in a mountain and offers a possible comparison. The locust term already belongs to the solam entry. The compound Sela-hammahlekoth already belongs to the chalaq entry. The Edomite stronghold Sela (2Ki 14:7), formerly a second word here (o.bq.ac), is now names/saela3.\n\nRoot (2026-11-21): The noun’s own three consonants; Arabic سِلْع silʿ “fissure in a mountain” (Lane p. 1406) is a possible comparison, and scripture has no verb of the root.\n\nCognates (2026-12-03): added Ugaritic slʿ “cliff?” (Oracc x000005870, syllabic si₂-il-a) as possible, since Oracc queries the gloss. Jastrow’s Aramaic סִלְעָא is only the coin; nothing of the root for rock in Mandaic (Drower–Macuch), Phoenician (Krahmalkov), Sabaic (Biella) or SEDRA."
 }

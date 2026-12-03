@@ -2,7 +2,7 @@
   "id": "qb9",
   "root": "קבצ",
   "status": "draft",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "gather",
   "summary": "קבצ means to gather people together.",
   "words": [
@@ -52,6 +52,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-qabad",
+        "ar-qibs"
       ]
     },
     {
@@ -73,6 +77,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-qibs"
       ]
     },
     {
@@ -95,11 +102,14 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-qibs"
       ]
     }
   ],
   "doctrine": [],
-  "note": "Drafted for Psalms 41–43 coverage.",
+  "note": "Drafted for Psalms 41–43 coverage.\n\nCognates (2026-12-03): added Arabic قبص (Lane p. 2481), whose nouns name a multitude of people and dust or sand collected together, on all three words; named the listed قَبَضَ (Wiktionary: “to collect, to gather”) on the verb and corrected its sound behind צ to ṣ́ (ض). The two Arabic roots show ṣ and ṣ́ behind צ, a known Arabic doublet. Not found: Mandaic (Drower–Macuch; QBA “collect” is not this root), Phoenician (Krahmalkov), Ugaritic (Oracc, Segert), Sabaic (Biella), Syriac (SEDRA); Jastrow’s Aramaic קְבַץ is “leap”.",
   "cognates": [
     {
       "id": "ar-qabad",
@@ -109,12 +119,41 @@
       "gloss": "seize, gather",
       "relation": "possible",
       "sounds": {
-        "צ": "ṣ"
+        "צ": "ṣ́"
       },
       "evidence": [
         {
           "source": "wiktionary",
           "locator": "Arabic قبض (qabaḍa), to seize; Hebrew קבץ entry links this as a possible cognate"
+        }
+      ]
+    },
+    {
+      "id": "ar-qibs",
+      "lang": "ar",
+      "form": "قِبْصٌ",
+      "translit": "qibṣ; qabīṣa; qawābiṣ",
+      "gloss": "a great number of people; dust and pebbles collected together; a number collected together",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "Arabic قبص with ṣ, beside the قبض (ḍ) already listed: its verb is to take with the fingertips, and its nouns name what is collected together, a multitude of people and a heap of dust or sand.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2481, art. قبص, قِبْصٌ (n35086)",
+          "note": "“A great number of men or people … A place where a number is collected together of ants … or where a great quantity of sand is collected together”."
+        },
+        {
+          "source": "lane",
+          "locator": "p. 2481, art. قبص, قَبِيصَةٌ (n35090)",
+          "note": "“Dust, or earth, and pebbles, collected together”."
+        },
+        {
+          "source": "lane",
+          "locator": "p. 2481, art. قبص, قَابِصَةٌ (n35091)",
+          "note": "pl. قَوَابِصُ “Bodies [of men] … and a number collected together”."
         }
       ]
     }

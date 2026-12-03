@@ -29,7 +29,9 @@
         }
       ],
       "cognate_ids": [
-        "ar-rimma"
+        "ar-rimma",
+        "mand-rima",
+        "syc-rimta"
       ]
     },
     {
@@ -56,7 +58,9 @@
         }
       ],
       "cognate_ids": [
-        "ar-rimma"
+        "ar-rimma",
+        "mand-rima",
+        "syc-rimta"
       ]
     },
     {
@@ -108,8 +112,44 @@
           "note": "“A bone old and decayed”."
         }
       ]
+    },
+    {
+      "id": "mand-rima",
+      "lang": "arc",
+      "form": "ࡓࡉࡌࡀ",
+      "translit": "rima",
+      "gloss": "vermin, worms, maggots",
+      "relation": "cognate",
+      "note": "Mandaic rima 2, under the root RMM: aqapra urima “dust and maggots”, and “vermin of Sheol”.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 433, rima 2 (read from the OCR)",
+          "note": "“rima 2 (H. [Hebrew], Ar. [Arabic]) vermin, worms, maggots MG 102:17. aqapra urima Gs 15:7, 15 f. dust and maggots; rima šiul Gs 99:12, 132:23 vermin of Sheol” (Hebrew and Arabic forms garbled in the OCR); p. 436: “RMM … the rt. of rima 2”."
+        }
+      ]
+    },
+    {
+      "id": "syc-rimta",
+      "lang": "syc",
+      "form": "ܪܡܬܐ",
+      "translit": "rmtʾ",
+      "gloss": "a worm, worms collectively; dust",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 544, ܪܡܬܐ (read from the OCR)",
+          "note": "“f. a) a worm, collect. worms. b) dust.”"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Classical Syriac ܪܡܬܐ, etymology 2: “decay, rot; maggot, worm; dust”, compared with Arabic رِمَّة and Hebrew רִמָּה",
+          "url": "https://en.wiktionary.org/wiki/ܪܡܬܐ"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": " רָמַם \"breed worms\" names no key: t.da.ac lists the same 279 tokens as רוּם (t.bm.aa in rwm), for a verb read once (Exo 16:20).\n\nCognates (2026-12-03): no Akkadian, Ugaritic, Phoenician or Aramaic word for the maggot found in Oracc, Segert, Krahmalkov or Jastrow (Jastrow's רִמָּה is Mishnaic Hebrew). The niphal “rise away” belongs with רום, not here."
+  "note": " רָמַם \"breed worms\" names no key: t.da.ac lists the same 279 tokens as רוּם (t.bm.aa in rwm), for a verb read once (Exo 16:20).\n\nCognates (2026-12-03): no Akkadian, Ugaritic, Phoenician or Aramaic word for the maggot found in Oracc, Segert, Krahmalkov or Jastrow (Jastrow's רִמָּה is Mishnaic Hebrew). The niphal “rise away” belongs with רום, not here.\n\nCognates (2026-12-03, second pass): added Mandaic rima “vermin, worms, maggots” (Drower–Macuch p. 433) and Syriac ܪܡܬܐ “worm, worms; dust” (Payne Smith p. 544), both on the maggot noun and the verb “breed worms”. The niphal “rise away” is still without a cognate of its own."
 }
