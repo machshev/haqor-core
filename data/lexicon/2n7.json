@@ -3,7 +3,7 @@
   "root": "אנח",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "grief",
     "speech"
@@ -30,7 +30,9 @@
               ],
               "cognate_ids": [
                 "ar-anaha",
-                "arc-anach"
+                "arc-anach",
+                "akk-anahu",
+                "mand-anh"
               ],
               "gloss": "give voice to distress",
               "definition": "The Israelites groan under the burden of slavery. Ezekiel must groan in public so that those who ask why will hear the news that has distressed him.",
@@ -93,7 +95,9 @@
           ],
           "cognate_ids": [
             "ar-anaha",
-            "arc-anach"
+            "arc-anach",
+            "akk-anahu",
+            "mand-anh"
           ],
           "gloss": "an audible expression of grief",
           "definition": "The sound a sufferer makes. In Psalm 6 the speaker is exhausted by groaning and wets the bed with tears. When the ransomed return singing, sighing and sorrow flee.",
@@ -155,7 +159,9 @@
               ],
               "cognate_ids": [
                 "ar-anaha",
-                "arc-anach"
+                "arc-anach",
+                "akk-anahu",
+                "mand-anh"
               ],
               "definition": "Jesus sighs as he looks up to heaven before healing a deaf man. Paul speaks of groaning while waiting for the redemption of the body.",
               "evidence": [
@@ -205,7 +211,9 @@
           ],
           "cognate_ids": [
             "ar-anaha",
-            "arc-anach"
+            "arc-anach",
+            "akk-anahu",
+            "mand-anh"
           ],
           "definition": "What God heard from his people in Egypt. Paul also speaks of groanings beyond words.",
           "evidence": [
@@ -256,8 +264,53 @@
           "locator": "s.v. אֲנַח, Ithpa., Targum Lamentations 1:4, 11 and Targum Isaiah 24:7"
         }
       ]
+    },
+    {
+      "id": "akk-anahu",
+      "lang": "akk",
+      "form": "anāḫu; tānēḫu",
+      "translit": "anāḫu, tānēḫu",
+      "gloss": "be(come) tired, toil, sigh; (tānēḫu) moaning, sighing, distress",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000006570, anāhu [be(come) tired] V",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000006570.html",
+          "note": "Senses listed include “be(come) tired”, “be(come) weary”, “toil”, “exhaust oneself”, “sigh”, “be(come) depressed”."
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000016260, tānēhu [moaning] N; cmawro x000027170, tānēḫu [moaning] N",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000016260.html",
+          "note": "“distress; exhaustion; lament; moaning; weariness”; the cmawro glossary has “distress; sigh; weariness”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000569 ʾnḫ [groan] V, AKK000540 anāhu [tired] V"
+        }
+      ]
+    },
+    {
+      "id": "mand-anh",
+      "lang": "arc",
+      "form": "ࡀࡍࡄ",
+      "translit": "anh (ettaf. mitanha)",
+      "gloss": "sigh, groan, lament",
+      "relation": "cognate",
+      "note": "Mandaic, where ḥ and ḫ have both become h, so it cannot show which sound stood behind ח.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 24, ANA II, ANH; p. 26, ANH I (read from the OCR)",
+          "note": "“to sigh, groan, lament”, ettaf. participle m(i)tana Gs 49:19 “he groans”; ANH I “to sigh, groan”, ettaf. umitanha nismatun Gy 253 “and their souls groan”; derivatives tinta, tinuhta, tinihta."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "Anaharath (Joshua 19:19) is a town of Issachar. The boundary list offers no evidence that its name means groaning. The pronoun נַחְנוּ belongs with אֲנַחְנוּ. The Arabic comparison points to ḥ. The alternative reconstruction with ḫ depends on a proposed connection with Akkadian weariness."
+  "note": "Anaharath (Joshua 19:19) is a town of Issachar. The boundary list offers no evidence that its name means groaning. The pronoun נַחְנוּ belongs with אֲנַחְנוּ. The Arabic comparison points to ḥ. The alternative reconstruction with ḫ depends on a proposed connection with Akkadian weariness.\n\nCognates (2026-12-03): Akkadian anāḫu “be tired, toil, sigh” with its noun tānēḫu “moaning, sighing, distress” (Oracc) is entered as possible: the meaning fits the groan, but Akkadian ḫ points to ḫ, against Arabic أَنَحَ with ḥ, so the two cognates disagree on the sound behind ח (or the word is a sound-imitating one that crossed them). Mandaic ANH “sigh, groan” (Drower–Macuch) agrees with the Aramaic. Ge'ez groans with another root (ንህከ, Dillmann col. 632), and no Ugaritic or Phoenician-Punic form was found. None of the cognates bears on the ethpaal “complain against another”."
 }

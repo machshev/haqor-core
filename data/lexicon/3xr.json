@@ -3,7 +3,7 @@
   "root": "עשר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [],
   "gloss": "be rich, have wealth",
   "summary": "Nathan’s rich man owns many flocks and herds while his neighbour owns one lamb. Psalm 49 asks what wealth can do for its owner when nobody can pay God the price of a life.",
@@ -46,7 +46,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-rich"
+        "arc-rich",
+        "mand-atr",
+        "ar-ghathra"
       ]
     },
     {
@@ -86,7 +88,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-rich"
+        "arc-rich",
+        "mand-atr",
+        "ar-ghathra"
       ]
     },
     {
@@ -177,7 +181,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-rich"
+        "arc-rich",
+        "mand-atr",
+        "ar-ghathra"
       ]
     },
     {
@@ -203,7 +209,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-rich"
+        "arc-rich",
+        "mand-atr",
+        "ar-ghathra"
       ],
       "root": "עתר"
     },
@@ -230,7 +238,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-rich"
+        "arc-rich",
+        "mand-atr",
+        "ar-ghathra"
       ],
       "root": "עתר"
     },
@@ -257,7 +267,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-rich"
+        "arc-rich",
+        "mand-atr",
+        "ar-ghathra"
       ],
       "root": "עתר"
     },
@@ -307,7 +319,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-rich"
+        "arc-rich",
+        "mand-atr",
+        "ar-ghathra"
       ],
       "root": "עתר"
     }
@@ -327,11 +341,48 @@
         }
       ],
       "sounds": {
-        "ע": "ʿ",
         "ש": "ṯ"
       }
+    },
+    {
+      "id": "mand-atr",
+      "lang": "arc",
+      "form": "ࡀࡕࡓ",
+      "translit": "ʿtr (atar); autrana",
+      "gloss": "become rich, enrich, be prosperous, abound; (autrana) prosperity, plenty, wealth",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "note": "Mandaic, with t for older ṯ as in the rest of Aramaic. Drower and Macuch head the verb together with YTR “abound, exceed”, with which Mandaic has run it together.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 43, ATR II, ʿTR, YTR; p. 11, autrana (read from the OCR)",
+          "note": "“to become rich, enrich, be prosperous, be plenteous, abounding”; pe. participle “surpassingly rich without lacking”; pa. anasia miskinia niatrun AM 212:5 “poor people will become rich”; ethpa. mitiatar AM 22:17 “he will become rich”; autrana “prosperity, plenty, wealth”. “Antonym of HSR.”"
+        }
+      ]
+    },
+    {
+      "id": "ar-ghathra",
+      "lang": "ar",
+      "form": "غَثْرَةٌ",
+      "translit": "ġaṯrah",
+      "gloss": "abundance, of herbage and of the goods and comforts of life; a portion of property; (verb) the land flourished with herbage",
+      "relation": "possible",
+      "sounds": {
+        "ע": "ġ",
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2230, غَثْرَةٌ n31460, غَثَرَتِ الأَرْضُ بِالنَّبَاتِ n31454",
+          "note": "غَثْرَةٌ “Abundance: (TA:) [and particularly] abundance of herbage, and of the goods, conveniences, or comforts, of life; ampleness [thereof] (K, TA.) ― And A portion of property. (TA.)”; the verb is glossed i. q. مَأَدَت, Lane: “app. meaning The land became flourishing and fresh with herbage”."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The Aramaic counterpart has ת where Hebrew has שׁ. SEDRA 2438–2441 attest its New Testament family. Hebrew עשר with sin, “ten”, has its own spelling and entry."
+  "note": "The Aramaic counterpart has ת where Hebrew has שׁ. SEDRA 2438–2441 attest its New Testament family. Hebrew עשר with sin, “ten”, has its own spelling and entry.\n\nCognates (2026-12-03): Mandaic ʿTR “become rich, prosper, abound”, with autrana “wealth”, joins the Jewish Aramaic, both with t for older ṯ. Arabic غَثْرَةٌ “abundance of herbage and of the comforts of life; a portion of property” (Lane) answers to עשר letter for letter if ע here stands for older ġ, and its verb “the land flourished with herbage” sits close to the hiphil of the earth in Psa 65:10; it is entered as possible, because Lane's root غثر is a scatter of senses (nap of cloth, a gum) and the herbage verb rests on a doubtful reading. The ʿ formerly recorded for the Aramaic is dropped: Aramaic writes older ʿ and ġ alike with ע, so it shows only the ṯ. Arabic عثر “stumble” does not share the meaning, and no Akkadian, Ugaritic, Phoenician-Punic, Sabaic or Ge'ez word for wealth from this root was found (Ge'ez “rich” is ብዑል)."
 }

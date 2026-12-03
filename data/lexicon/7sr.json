@@ -3,7 +3,7 @@
   "root": "חסר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "need",
     "quantity"
@@ -85,7 +85,11 @@
         }
       ],
       "cognate_ids": [
-        "ar-khasira"
+        "ar-khasira",
+        "uga-khsr",
+        "phn-hsr",
+        "mand-hasir",
+        "gez-khasra"
       ],
       "greek": [
         {
@@ -127,7 +131,11 @@
         }
       ],
       "cognate_ids": [
-        "ar-khasira"
+        "ar-khasira",
+        "uga-khsr",
+        "phn-hsr",
+        "mand-hasir",
+        "gez-khasra"
       ]
     },
     {
@@ -156,7 +164,11 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "ar-khasira"
+        "ar-khasira",
+        "uga-khsr",
+        "phn-hsr",
+        "mand-hasir",
+        "gez-khasra"
       ]
     },
     {
@@ -184,7 +196,11 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "ar-khasira"
+        "ar-khasira",
+        "uga-khsr",
+        "phn-hsr",
+        "mand-hasir",
+        "gez-khasra"
       ]
     },
     {
@@ -212,7 +228,11 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "ar-khasira"
+        "ar-khasira",
+        "uga-khsr",
+        "phn-hsr",
+        "mand-hasir",
+        "gez-khasra"
       ]
     },
     {
@@ -237,7 +257,11 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "ar-khasira"
+        "ar-khasira",
+        "uga-khsr",
+        "phn-hsr",
+        "mand-hasir",
+        "gez-khasra"
       ]
     },
     {
@@ -262,7 +286,11 @@
       ],
       "lang": "arc",
       "cognate_ids": [
-        "ar-khasira"
+        "ar-khasira",
+        "uga-khsr",
+        "phn-hsr",
+        "mand-hasir",
+        "gez-khasra"
       ]
     },
     {
@@ -299,7 +327,11 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "ar-khasira"
+        "ar-khasira",
+        "uga-khsr",
+        "phn-hsr",
+        "mand-hasir",
+        "gez-khasra"
       ]
     },
     {
@@ -325,7 +357,11 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "ar-khasira"
+        "ar-khasira",
+        "uga-khsr",
+        "phn-hsr",
+        "mand-hasir",
+        "gez-khasra"
       ]
     },
     {
@@ -350,7 +386,11 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "ar-khasira"
+        "ar-khasira",
+        "uga-khsr",
+        "phn-hsr",
+        "mand-hasir",
+        "gez-khasra"
       ]
     },
     {
@@ -375,7 +415,11 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "ar-khasira"
+        "ar-khasira",
+        "uga-khsr",
+        "phn-hsr",
+        "mand-hasir",
+        "gez-khasra"
       ]
     }
   ],
@@ -396,8 +440,84 @@
       "sounds": {
         "ח": "ḫ"
       }
+    },
+    {
+      "id": "uga-khsr",
+      "lang": "uga",
+      "form": "𐎃𐎒𐎗",
+      "translit": "ḫsr",
+      "gloss": "be(come) lacking, fail; (noun) deficit",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000003300, ḫsr [fail] V, sense “be(come) lacking”, forms ḫsrt, yḫsr; x000005050, ḫsr [deficit] N"
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000146 ḫsr [lack] V, UGC002122 ḫsr [fail] V"
+        }
+      ]
+    },
+    {
+      "id": "phn-hsr",
+      "lang": "phn",
+      "form": "𐤇𐤎𐤓، 𐤌𐤇𐤎𐤓",
+      "translit": "ḥsr; mḥsr",
+      "gloss": "be lacking; (noun) absence, lack",
+      "relation": "cognate",
+      "note": "Punic. Phoenician writes older ḥ and ḫ alike, so it cannot show which stood behind ח.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 192, Ḥ-S-R; p. 276, MḤSR (read from the OCR)",
+          "note": "“Ḥ-S-R [Heb. ḥ-s-r] v. qal BE LACKING: See MḤSR”; “MḤSR [Heb. maḥsor] n.m. ABSENCE, LACK”, KAI 69.5 (Pu) “A calf whose horns are not yet grown [lit., in absence] on <its> forehead.”"
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000146 ḫsr [lack] V, PUN000720 ḥsr [lacking] V"
+        }
+      ]
+    },
+    {
+      "id": "mand-hasir",
+      "lang": "arc",
+      "form": "ࡄࡀࡎࡉࡓ",
+      "translit": "hasir; hasiruta",
+      "gloss": "lacking, deficient, wanting, needy, poor, faulty; (hasiruta) fault, imperfection, deficiency",
+      "relation": "cognate",
+      "note": "Mandaic, where ḥ and ḫ have both become h. Drower and Macuch give HSR as the antonym of ʿTR “become rich”.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 125, hasir, hasiruta (read from the OCR)",
+          "note": "hasir “(Dan. 5:27 …) lacking, deficient, wanting, needy, poor, faulty, imperfect”; hasir ubṣir “imperfect and deficient”; hasiruta “fault, error, imperfection, deficiency”."
+        }
+      ]
+    },
+    {
+      "id": "gez-khasra",
+      "lang": "gez",
+      "form": "ኀስረ",
+      "translit": "ḫasra",
+      "gloss": "be brought low, be base; be diminished, reduced to fewness, suffer loss; be put to shame",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "cols. 590–591, ኀሰረ (read from the OCR; headword garbled)",
+          "url": "https://archive.org/details/lexiconlinguaeae00dilluoft",
+          "note": "Dillmann compares Arabic “… defecit, indiguit, caruit … jacturam fecit” and Hebrew; senses “1) deprimi, in conditionem viliorem, deteriorem conjici, vilem esse … 2) imminui, ad paucitatem redigi, jacturam facere … de agris et frumento Joel 1, 10; Zach. 11, 3 … 3) … dedecore, contumelia affici; pudore suffundi … 4) sensu ethico, depravatum, perditum esse”."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "Psalm 8 does not specify the dimension in which humanity is a little lower. Hebrews 2:7 quotes the Greek rendering with angels, and 2:9 applies the passage to Jesus."
+  "note": "Psalm 8 does not specify the dimension in which humanity is a little lower. Hebrews 2:7 quotes the Greek rendering with angels, and 2:9 applies the passage to Jesus.\n\nCognates (2026-12-03): Ugaritic ḫsr “be lacking, fail” and its noun “deficit” (Oracc) and Ge'ez ኀስረ “be diminished, reduced to fewness, suffer loss” (Dillmann's second sense; first “be brought low, base”, then “be put to shame”) both show ḫ, with the Arabic خَسِرَ. Punic ḥsr “be lacking” and maḥsor “absence, lack” (Krahmalkov, KAI 69.5) and Mandaic hasir “lacking, needy, deficient” (Drower–Macuch) carry the same meaning in letters that cannot show the sound. So the root is lack and loss across the family, from Ugarit to Ethiopia; the Ge'ez and Arabic lean further into loss, shame and going astray. Akkadian ḫasāru “chip off” (Oracc) does not share the meaning and is not entered."
 }
