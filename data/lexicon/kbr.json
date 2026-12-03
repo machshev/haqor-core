@@ -3,7 +3,7 @@
   "root": "כבר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "a stretch of ground, grating, already",
   "summary": "An unspecified distance remaining on a route. Rachel goes into labor while there is still some way to go to Ephrath. The bronze network of the altar is also filed here. The covering that Hazael dipped in water is called מַכְבֵּר. Its relationship to the grating is uncertain. In Ecclesiastes כְּבָר marks what has already happened. Amos pictures grain shaken in a כְּבָרָה, a sieve.",
   "words": [
@@ -154,6 +154,13 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-kabura",
+        "phn-kbr",
+        "sab-kbr",
+        "gez-kabra",
+        "akk-kabru"
       ]
     },
     {
@@ -181,6 +188,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-kabura",
+        "sab-kbr",
+        "akk-kabru"
       ]
     },
     {
@@ -205,6 +217,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-kabura",
+        "sab-kbr",
+        "akk-kabru"
       ]
     },
     {
@@ -255,6 +272,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-kebar"
       ]
     },
     {
@@ -277,6 +297,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-kbrt"
       ]
     },
     {
@@ -310,6 +333,139 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-kabura",
+      "lang": "ar",
+      "form": "كَبُرَ، كَبِيرٌ",
+      "translit": "kabura, kabīr",
+      "gloss": "be or become great (in body, age or rank); (II) make great, magnify; (kabīr) great",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2585, root كبر, كَبُرَ (n36563)",
+          "note": "“was, or became, great, [big, or large in body …: and in years …; and in estimation or rank or dignity]”."
+        },
+        {
+          "source": "lane",
+          "locator": "p. 2586, root كبر, كَبِيرٌ (n36581)",
+          "note": "“Great [in body, or corporeal substance, and in estimation or rank or dignity]”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000173 kbr [great] V, ARB031558 kabura; SEM000170 kbīr [great] A, ARB031577 kabīr"
+        }
+      ]
+    },
+    {
+      "id": "phn-kbr",
+      "lang": "phn",
+      "form": "𐤊𐤁𐤓",
+      "translit": "kbr, fem. kbrt",
+      "gloss": "large, great",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "pp. 222–223, KBR",
+          "note": "“[Heb. kabbîr] adj. LARGE, GREAT”, KAI 19.1–4 (Ph) ʾrpt kbrt “<this> large … portico”; the personal name kbrbʿl “Baal is great”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000173 kbr [great] V, PUN000875 kbr [large] A"
+        }
+      ]
+    },
+    {
+      "id": "sab-kbr",
+      "lang": "sem",
+      "form": "𐩫𐩨𐩧",
+      "translit": "kbr",
+      "gloss": "enlarge, increase; do greatly, generously; (noun) clan head, chief",
+      "relation": "cognate",
+      "note": "Sabaean.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "pp. 239–240, KBR",
+          "url": "https://archive.org/details/DOOSA",
+          "note": "“(1) ENLARGE [Ar kbr D ‘enlarge, increase’]”, C343/11 kbr ʾmwrtn “he enlarged the walls”; “(2) as aux, DO GREATLY, GENEROUSLY”; noun kbr “TRIBAL LEADER, HEAD OF A CLAN [Ar kabīr]”."
+        }
+      ]
+    },
+    {
+      "id": "gez-kabra",
+      "lang": "gez",
+      "form": "ከብረ",
+      "translit": "kabra",
+      "gloss": "be honoured, glorious, great in esteem; be precious",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "cols. 845–846, ከብረ (read from the OCR)",
+          "note": "“magni aestimari, 1) honorari, celebrari, gloriosum, illustrem, honoratum esse … Comparative: honoratiorem, gloriosiorem esse aliquo … 2) pretiosum, pretiosiorem esse”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000173 kbr [great] V, GEZ002692 kabra [honored] V"
+        }
+      ]
+    },
+    {
+      "id": "akk-kabru",
+      "lang": "akk",
+      "form": "kabru, kabāru",
+      "translit": "kabru; kabāru",
+      "gloss": "thick, fat, large; (kabāru) be or become thick",
+      "relation": "possible",
+      "note": "Thickness rather than greatness; Oracc also lists kabru as a “(thick) garment”, which may bear on כָּבִיר and מַכְבֵּר, the woven covering, but that is not shown.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000021030, kabru [thick] AJ",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000021030.html",
+          "note": "Senses “(thick) garment”, “fat”, “large”, “thick”."
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000043910, kabāru [be(come) thick] V",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000043910.html",
+          "note": "“be(come) thick”, “make thick”, “thicken”."
+        }
+      ]
+    },
+    {
+      "id": "uga-kbrt",
+      "lang": "uga",
+      "form": "𐎋𐎁𐎗𐎚",
+      "translit": "kbrt",
+      "gloss": "sieve",
+      "relation": "cognate",
+      "note": "Only from Anderson and Moser's root set so far; not yet checked in DULAT.",
+      "evidence": [
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000172 kbrt [sieve] N, UGC002196 kbrt [sieve] N"
+        }
+      ]
+    },
+    {
+      "id": "arc-kebar",
+      "lang": "arc",
+      "form": "כְּבַר",
+      "translit": "kəḇar",
+      "gloss": "already, by this time, long since",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. כְּבַר I",
+          "note": "Targ. Koh. 1:10; Targ. Jer. 38:9 כ׳ מית “he would have been dead by this time”; B. Bath. 167a כ׳ קדמוך רבנן “our rabbis have long preceded thee”."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

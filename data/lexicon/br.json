@@ -3,7 +3,7 @@
   "root": "בר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "son; outside",
   "summary": "The spelling בר stands for words that nothing shown joins. The commonest is Aramaic and Syriac בַּר, son (Ezr 5:1; Dan 7:13; Mat 3:17), with ܒܪܬܐ, daughter, and compounds such as ܒܪ ܚܐܪܐ, free man, and ܒܪ ܫܥܬܐ, immediately; Hebrew poetry uses בַּר for son too (Psa 2:12; Pro 31:2), while the plurals, spelled with בנ, are with בֵּן under בנה. Another is the Syriac ܒܪܐ, the open country or the outside of a thing set against its inside, with ܠܒܪ, outside, and ܒܪܝܐ, outer. A third is ܒܪܝܬܐ, a street.",
   "words": [
@@ -486,6 +486,57 @@
       "relation": "cognate",
       "translit": "bərat, bərattā",
       "origin": "son"
+    },
+    {
+      "id": "ar-barr",
+      "lang": "ar",
+      "form": "بَرٌّ، بَرِّيٌّ",
+      "translit": "barr, barriyy",
+      "gloss": "land as opposed to sea; (barriyy) of the open land or desert, wild",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 176, root بر, بِرٌّ (n2145)",
+          "note": "Notes that بَرٌّ is used “as opposed to بَحْرٌ”, the land as against the sea."
+        },
+        {
+          "source": "lane",
+          "locator": "p. 177, root بر, بَرِّىٌّ (n2149)",
+          "note": "“Of, or belonging to, … the land as opposed to the sea …; of … the desert or waste; … wild”; أَرْضٌ بَرِّيَّةٌ uncultivated land."
+        }
+      ]
+    },
+    {
+      "id": "arc-bar-outside",
+      "lang": "arc",
+      "form": "בַּר، בָּרָא",
+      "translit": "bar, bārā",
+      "gloss": "open country, field, forest; (adj.) wild; outside, outdoors, street; (בָּרָאָה) external",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. בַּר I ch.; בָּרָא I; בָּרָאָה",
+          "note": "“(= h. שָׂדֶה, יַעַר) forest, prairie”, Targ. Ps. 50:10, Targ. O. Gen. 3:1; “(= h. חוּץ) outside, outdoors, street”, Targ. Gen. 34:31; בָּרָאָה “external, foreign … opp. גַּוָּאָה”."
+        }
+      ]
+    },
+    {
+      "id": "mnd-bar",
+      "lang": "arc",
+      "form": "ࡁࡀࡓ",
+      "translit": "bar",
+      "gloss": "outside; country outside the towns, desert; (lbar) outside",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 51, bar 1 (rt. BRR) (read from the OCR)",
+          "note": "“outside, country outside towns, desert. With prep. lbar outside”."
+        }
+      ]
     }
   ],
   "doctrine": [],

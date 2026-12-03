@@ -3,7 +3,7 @@
   "root": "בלה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "tags": [
     "negation",
     "clothing"
@@ -76,7 +76,10 @@
         }
       ],
       "cognate_ids": [
-        "phn-bl"
+        "phn-bl",
+        "akk-balu",
+        "uga-bl",
+        "sab-bly"
       ]
     },
     {
@@ -118,7 +121,10 @@
         }
       ],
       "cognate_ids": [
-        "phn-bl"
+        "phn-bl",
+        "akk-balu",
+        "uga-bl",
+        "sab-bly"
       ]
     },
     {
@@ -140,7 +146,10 @@
         }
       ],
       "cognate_ids": [
-        "phn-bl"
+        "phn-bl",
+        "akk-balu",
+        "uga-bl",
+        "sab-bly"
       ]
     },
     {
@@ -179,7 +188,10 @@
         }
       ],
       "cognate_ids": [
-        "phn-bl"
+        "phn-bl",
+        "akk-balu",
+        "uga-bl",
+        "sab-bly"
       ]
     },
     {
@@ -214,7 +226,10 @@
         }
       ],
       "cognate_ids": [
-        "phn-bl"
+        "phn-bl",
+        "akk-balu",
+        "uga-bl",
+        "sab-bly"
       ]
     },
     {
@@ -314,7 +329,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-balin"
+        "ar-balin",
+        "gez-balya"
       ]
     },
     {
@@ -340,7 +356,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-balin"
+        "ar-balin",
+        "gez-balya"
       ]
     },
     {
@@ -367,7 +384,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-balin"
+        "ar-balin",
+        "gez-balya"
       ]
     },
     {
@@ -484,6 +502,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-balya"
       ]
     },
     {
@@ -511,6 +532,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-balya"
       ]
     }
   ],
@@ -540,6 +564,80 @@
         {
           "source": "lane",
           "locator": "p. 257, بَالٍ n3297"
+        }
+      ]
+    },
+    {
+      "id": "akk-balu",
+      "lang": "akk",
+      "form": "balu, balāt",
+      "translit": "balu(m); balāt",
+      "gloss": "without, apart from",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000007630, balu [without] PRP",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000007630.html",
+          "note": "Senses “apart from”, “without”; forms balum, balūt, bališu."
+        },
+        {
+          "source": "oracc",
+          "locator": "atae x000010690, balāt [without] PRP",
+          "url": "https://oracc.museum.upenn.edu/atae/cbd/akk/x000010690.html",
+          "note": "Neo-Assyrian “without”."
+        }
+      ]
+    },
+    {
+      "id": "uga-bl",
+      "lang": "uga",
+      "form": "𐎁𐎍",
+      "translit": "bl",
+      "gloss": "no, not; without",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 181, §93 Glossary, bl; see also blmt",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984",
+          "note": "“bl ‘no,’ ‘without’ (H. bəlî)”; bl ṭl, 1.19:I:44, “(there will be) no dew”; blmt “immortality” (no + death)."
+        }
+      ]
+    },
+    {
+      "id": "sab-bly",
+      "lang": "sem",
+      "form": "𐩨𐩡𐩺، 𐩨𐩡𐩩",
+      "translit": "bly, blt",
+      "gloss": "without",
+      "relation": "cognate",
+      "note": "Sabaean.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 44, BLY (pp bly, var. blt, blty, bltn)",
+          "url": "https://archive.org/details/DOOSA",
+          "note": "“WITHOUT [Heb bəlî id; (lə)biltî ‘in such a way that not’]”; J745/11 blt šʿrhmw “without their knowledge”."
+        }
+      ]
+    },
+    {
+      "id": "gez-balya",
+      "lang": "gez",
+      "form": "በልየ",
+      "translit": "balya",
+      "gloss": "wear out with age, grow old; (of garments) be worn out; become obsolete",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "cols. 491–492, በልየ (read from the OCR)",
+          "note": "“vetustate atteri vel consumi, veterascere, senio confici … de vestibus Deut. 8, 4. 29, 4; Jos. 9, 11 … Jes. 50, 9. 51, 6; Ps. 101, 27 … 3) antiquari, obsolescere: Hebr. 8, 13.”"
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000672 bly [worn] V, GEZ001083 balya [old] V"
         }
       ]
     }
