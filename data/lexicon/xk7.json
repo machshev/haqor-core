@@ -3,7 +3,7 @@
   "root": "שכח",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "memory",
     "discovery"
@@ -205,7 +205,8 @@
       ],
       "lang": "arc",
       "cognate_ids": [
-        "arc-shekah"
+        "arc-shekah",
+        "uga-shkh"
       ]
     },
     {
@@ -273,7 +274,8 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "arc-shekah"
+        "arc-shekah",
+        "uga-shkh"
       ]
     }
   ],
@@ -295,8 +297,36 @@
         "ש": "š",
         "ח": "ḥ"
       }
+    },
+    {
+      "id": "uga-shkh",
+      "lang": "uga",
+      "form": "𐎌𐎋𐎈",
+      "translit": "škḥ",
+      "gloss": "(N) be found, happen; meet",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š",
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 202, §93 Glossary, /š-k-ḥ/",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984",
+          "note": "“N part. nškḥ 2.38:15 (‘which was found’ >) ‘which happened’ (cf. Aram. š-k-ḥ Ha.(?) ‘to find,’ Hitpa. ‘to be found’ … Syr. ʾeškaḥ)”."
+        },
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000001950, škḥ [find] V, “meet”"
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000401 škḥ [find] V, UGC004008 škḥ [find] V"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The Aramaic cognate supports the finding sense in Daniel and Ezra. The Biblical Hebrew forgetting sense is established independently by Joseph’s story and the psalms. In Ecclesiastes 8:10 the ancient versions also preserve a reading about being praised."
+  "note": "The Aramaic cognate supports the finding sense in Daniel and Ezra. The Biblical Hebrew forgetting sense is established independently by Joseph’s story and the psalms. In Ecclesiastes 8:10 the ancient versions also preserve a reading about being praised.\n\nCognates (2026-12-03): Ugaritic škḥ (Segert p. 202) means “be found, happen”, as the Aramaic words do; no cognate outside Hebrew yet shares “forget”. Jastrow’s Aramaic שְׁכַח I “forget” is marked “(Hebraism)”, borrowed from Hebrew, so it is not independent evidence and is left out. The forget/find split may be two older roots in one spelling; nothing so far shows a different sound behind either letter."
 }

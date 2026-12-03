@@ -3,7 +3,7 @@
   "root": "נגש",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "draw near, bring near",
   "summary": "To move closer to a person or thing. Isaac repeatedly asks his son to come near enough for him to touch or kiss him.",
   "words": [
@@ -117,6 +117,9 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "uga-ngt"
           ]
         },
         {
@@ -140,9 +143,53 @@
       ],
       "bdb": [
         "n.ba.aa"
+      ],
+      "cognate_ids": [
+        "akk-nagashu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-nagashu",
+      "lang": "akk",
+      "form": "nagāšu",
+      "translit": "nagāšu",
+      "gloss": "go to(wards); roam, wander about",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000068190, nagāšu [go to(wards)] V",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000068190.html",
+          "note": "Senses “go to(wards)”, “roam”, “wander about”; Old Babylonian and Neo-Assyrian."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000261 ngš [approach], AKK007770 nagāšu [go to(wards)] V"
+        }
+      ]
+    },
+    {
+      "id": "uga-ngt",
+      "lang": "uga",
+      "form": "𐎐𐎂𐎘",
+      "translit": "ngṯ",
+      "gloss": "(N stem) approach",
+      "relation": "possible",
+      "note": "Segert compares the Hebrew verb and Akkadian nagāšu, but Ugaritic writes ṯ, not š; Ugaritic ngš itself means “press, drive”, as Hebrew נגשׂ “oppress”.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 193, §93 Glossary, /n-g-ṯ/",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984",
+          "note": "“/n-g-ṯ/: N tngṯh 1.6:II:27 ‘to approach’ (cf. H. n-g-š Q. and Ni., Akkad. nagāšu; cf. Arab. naǧaṯa ‘to seek out’?)”."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

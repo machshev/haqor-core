@@ -3,7 +3,7 @@
   "root": "עפר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "earth",
     "animals",
@@ -35,7 +35,12 @@
               "ref": "Lev.17.13"
             }
           ],
-          "id": "dust"
+          "id": "dust",
+          "cognate_ids": [
+            "ar-afar",
+            "phn-pr",
+            "uga-pr"
+          ]
         },
         {
           "id": "dust-of-death-or",
@@ -55,6 +60,9 @@
             {
               "ref": "Psa.22.16"
             }
+          ],
+          "cognate_ids": [
+            "phn-pr"
           ]
         },
         {
@@ -106,6 +114,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-affara"
       ]
     },
     {
@@ -134,7 +145,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "ar-yafur"
+      ]
     },
     {
       "lemma": "עֹפֶרֶת",
@@ -162,6 +176,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-abaru"
       ]
     },
     {
@@ -186,7 +203,10 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "arc-afra"
+        "ar-afar",
+        "arc-afra",
+        "phn-pr",
+        "uga-pr"
       ]
     },
     {
@@ -244,8 +264,132 @@
           "locator": "armep/x000008470, eperu [earth]"
         }
       ]
+    },
+    {
+      "id": "ar-afar",
+      "lang": "ar",
+      "form": "عَفَرٌ",
+      "translit": "ʿafar",
+      "gloss": "dust; the surface of the earth",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2090, root عفر, عَفَرٌ (n29718)",
+          "note": "“Dust … or the exterior of the dust or earth: and the surface of the earth”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000610 ʿpr [dust] N, ARB022000"
+        }
+      ]
+    },
+    {
+      "id": "ar-affara",
+      "lang": "ar",
+      "form": "عَفَّرَ",
+      "translit": "ʿaffara",
+      "gloss": "rub or soil with dust; roll in the dust",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2089, root عفر, عَفَرَهُ, عَفَّرَ (n29711)",
+          "note": "“He rubbed it … with dust: and عفّره he rubbed it much with dust: or … he defiled, or soiled, it with dust … he rolled … him, or it, in the dust”."
+        }
+      ]
+    },
+    {
+      "id": "ar-yafur",
+      "lang": "ar",
+      "form": "يَعْفُورٌ",
+      "translit": "yaʿfūr",
+      "gloss": "dust-coloured gazelle; young gazelle",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "Named from its dust colour (أَعْفَرُ “of a whitish dust-colour”, said of a buck-antelope), which ties the fawn עֹפֶר to the dust עָפָר.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2091, root عفر, يَعْفُورٌ (n29746)",
+          "note": "“The dust-coloured gazelle: or the gazelle, as a general term … and the [young gazelle such as is called] خِشْف”."
+        },
+        {
+          "source": "lane",
+          "locator": "p. 2090, root عفر, أَعْفَرُ (n29737)",
+          "note": "“Dust-coloured inclining to white … applied to a buck-antelope, white, but not of a very clear white, being like the colour of the surface of the earth”."
+        }
+      ]
+    },
+    {
+      "id": "uga-pr",
+      "lang": "uga",
+      "form": "𐎓𐎔𐎗",
+      "translit": "ʿpr",
+      "gloss": "dust, earth",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 196, §93 Glossary, ʿpr",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984",
+          "note": "“ʿpr /ʿapar-/ (?) ‘dust, earth’ (H. ʿāpār, Syr. ʿaprā, Arab. ʿafar)”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000610 ʿpr [dust] N, UGC000983"
+        }
+      ]
+    },
+    {
+      "id": "phn-pr",
+      "lang": "phn",
+      "form": "𐤏𐤐𐤓",
+      "translit": "ʿpr, ʿprt",
+      "gloss": "dirt, dust; (ʿprt) the dust, grave, netherworld",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 384, ʿPR; ʿPRT",
+          "note": "“[Heb. ʿapar] n.m. DIRT”, EA 141.4/5 (Beirut) ʿaparu ša šēpēka, “the dirt under your feet”; ʿPRT “[cf. Heb. ʿapar, grave, netherworld] n.f. ?pl. NETHERWORLD, lit., THE DUST, GRAVE”, KAI 89.1/6 (Pu)."
+        }
+      ]
+    },
+    {
+      "id": "akk-abaru",
+      "lang": "akk",
+      "form": "abāru",
+      "translit": "abāru",
+      "gloss": "(the metal) lead",
+      "relation": "possible",
+      "note": "Akkadian has b where Hebrew עֹפֶרֶת has p, and no sign of the ע; the likeness rests on the metal named.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000035830, abāru [(the metal) lead] N"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000006240, abāru [lead] N"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The Song consistently uses עֹפֶר for the young animal. Scripture supplies no derivation connecting it or the metal to loose soil."
+  "note": "The Song consistently uses עֹפֶר for the young animal. Scripture supplies no derivation connecting it or the metal to loose soil.\n\nCognates (2026-12-03): the metal עֹפֶרֶת “lead” has only Akkadian abāru as a possible match (b for p, no ע); nothing yet ties it to “dust”. The fawn עֹפֶר is tied to dust through Arabic يَعْفُور, the dust-coloured gazelle (Lane p. 2091)."
 }

@@ -3,7 +3,7 @@
   "root": "חפצ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "desire",
     "pleasure"
@@ -41,6 +41,9 @@
               "id": "delight-in",
               "kin": [
                 "pleasure"
+              ],
+              "cognate_ids": [
+                "phn-hps"
               ]
             },
             {
@@ -90,6 +93,9 @@
           "id": "pleasure",
           "kin": [
             "delight-in"
+          ],
+          "cognate_ids": [
+            "phn-hps"
           ]
         },
         {
@@ -143,6 +149,9 @@
             "pleasure"
           ]
         }
+      ],
+      "cognate_ids": [
+        "phn-hps"
       ]
     },
     {
@@ -194,6 +203,25 @@
           "source": "lane",
           "locator": "Book I, p. 773, art. خفض, n11111",
           "note": "The contrary is to raise something."
+        }
+      ]
+    },
+    {
+      "id": "phn-hps",
+      "lang": "phn",
+      "form": "𐤇𐤐𐤑",
+      "translit": "ḥpṣ",
+      "gloss": "joy, delight (in personal names)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 193, ḤPṢ; ḤPṢBʿL",
+          "note": "“[Heb. ḥepeṣ] n.m. JOY, DELIGHT (in personal names)”, Benz 125, the Phoenician name ḥpṣbʿl, “Baal is my joy”, which Krahmalkov sets beside Hephzibah (2 Kings 21:1, Isaiah 62:4)."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM001164 ḫpẓ [delight] V, PUN000723 ḥpṣ [joy] N"
         }
       ]
     }

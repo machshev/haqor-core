@@ -3,7 +3,7 @@
   "root": "שמש",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "tags": [
     "creation",
     "time"
@@ -40,7 +40,11 @@
       ],
       "gender": "mf",
       "cognate_ids": [
-        "arc-comparison"
+        "akk-shamshu",
+        "ar-shams",
+        "arc-comparison",
+        "phn-shmsh-sun",
+        "uga-shpsh"
       ]
     },
     {
@@ -64,7 +68,14 @@
         }
       ],
       "gender": "m",
-      "lang": "arc"
+      "lang": "arc",
+      "cognate_ids": [
+        "akk-shamshu",
+        "ar-shams",
+        "arc-comparison",
+        "phn-shmsh-sun",
+        "uga-shpsh"
+      ]
     },
     {
       "lemma": "שְׁמַשׁ",
@@ -92,6 +103,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "phn-shmsh-serve"
       ]
     },
     {
@@ -120,6 +134,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "phn-shmsh-serve"
       ]
     },
     {
@@ -179,6 +196,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "phn-shmsh-serve"
       ]
     },
     {
@@ -215,6 +235,13 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-shamshu",
+        "ar-shams",
+        "arc-comparison",
+        "phn-shmsh-sun",
+        "uga-shpsh"
       ]
     },
     {
@@ -258,6 +285,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "phn-shmsh-serve"
       ]
     }
   ],
@@ -278,6 +308,111 @@
       "sounds": {
         "ש": "š"
       }
+    },
+    {
+      "id": "ar-shams",
+      "lang": "ar",
+      "form": "شَمْسٌ",
+      "translit": "šams",
+      "gloss": "the sun",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1597, root شمس, الشَّمْسُ (n22998)",
+          "note": "“[The sun;] the body of the solar light, that runs its course in the firmament: it is fem.”"
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000382 šamš [sun] N, ARB016173"
+        }
+      ]
+    },
+    {
+      "id": "akk-shamshu",
+      "lang": "akk",
+      "form": "šamšu",
+      "translit": "šamšu",
+      "gloss": "sun; sun-disk; (poetic) gold",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000002110, šamšu [sun] N",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000002110.html",
+          "note": "Senses “sun”, “sun-disk”, “gold”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000382 šamš [sun] N, AKK011632"
+        }
+      ]
+    },
+    {
+      "id": "uga-shpsh",
+      "lang": "uga",
+      "form": "𐎌𐎔𐎌",
+      "translit": "špš",
+      "gloss": "sun; the Sun (title of the Hittite king); Shapash, the sun goddess",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "The m of *šamš- has become p in Ugaritic.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 203, §93 Glossary, špš",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984",
+          "note": "“špš /šapš-/ … ‘sun,’ špšm 1.14:III:14 ‘at sun(set)’; ‘Sun’ (title of the Hittite king) … ‘Sun’ DN fem. … (cf. H. šæmæš < *šamš-, Aram. šimš-, Arab. šams, Akkad. šamšu)”."
+        },
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000003570, špš [sun] N, “Sun (royal and divine title)”"
+        }
+      ]
+    },
+    {
+      "id": "phn-shmsh-sun",
+      "lang": "phn",
+      "form": "𐤔𐤌𐤔",
+      "translit": "šmš",
+      "gloss": "sun; (with ʿlm) Shemesh, the sun goddess",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 472, ŠMŠ II (SUN); ŠMŠ (ʿLM)",
+          "note": "“[Heb. šemeš] n.f. SUN”, KAI 13.7/8 (Ph) … bḥym tḥt šmš, “among those living under the sun”; KAI 14.11/12 the same phrase."
+        }
+      ]
+    },
+    {
+      "id": "phn-shmsh-serve",
+      "lang": "phn",
+      "form": "𐤔𐤌𐤔",
+      "translit": "šmš",
+      "gloss": "serve, minister (to gods)",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 472, Š-M-Š I",
+          "note": "“[NHeb. š-m-š] v. qal SERVE, MINISTER”, CIS i 6000.5 (Pu) km khn … ʾlnm šmš ʿd lʾty, “He ministered to the gods until he became too weak”."
+        }
+      ]
     }
   ],
   "doctrine": [],

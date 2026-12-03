@@ -3,7 +3,7 @@
   "root": "סגר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "confinement",
     "craftsmanship"
@@ -38,6 +38,9 @@
                 {
                   "ref": "1Sa.1.6"
                 }
+              ],
+              "cognate_ids": [
+                "uga-sgr"
               ]
             },
             {
@@ -81,6 +84,9 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "uga-sgr"
           ]
         },
         {
@@ -118,6 +124,9 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "uga-sgr"
           ]
         },
         {
@@ -208,6 +217,9 @@
               "ref": "Hos.13.8",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "uga-sgr"
           ]
         },
         {
@@ -244,7 +256,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "akk-shigaru"
+      ]
     },
     {
       "lemma": "מַסְגֵּר",
@@ -266,6 +281,9 @@
             {
               "ref": "Psa.142.8"
             }
+          ],
+          "cognate_ids": [
+            "uga-sgr"
           ]
         },
         {
@@ -323,6 +341,9 @@
             {
               "ref": "2Sa.22.46"
             }
+          ],
+          "cognate_ids": [
+            "uga-sgr"
           ]
         }
       ],
@@ -363,6 +384,50 @@
         {
           "source": "jastrow-1903",
           "locator": "סְגַר, Targum Job 38:8 manuscript reading; barred or fenced in at Targum Song 1:9"
+        }
+      ]
+    },
+    {
+      "id": "uga-sgr",
+      "lang": "uga",
+      "form": "𐎒𐎂𐎗",
+      "translit": "sgr, sgrt",
+      "gloss": "close, shut; (sgr) fastener; (sgrt) closed room",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 194, §93 Glossary, sgrt",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984",
+          "note": "“sgrt ‘(closed) room’ (cf. H. s-g-r ‘to close,’ sᵉgôr ‘enclosure’; cf. Akkad. sekēru ‘to close’)”."
+        },
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000002560, sgr [fastener?] N"
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000393 sgr [close] V, UGC003721 sgr [close] V"
+        }
+      ]
+    },
+    {
+      "id": "akk-shigaru",
+      "lang": "akk",
+      "form": "šigaru",
+      "translit": "šigaru",
+      "gloss": "door lock, bolt; neck-stock; (wooden) clamp",
+      "relation": "loan",
+      "note": "Akkadian š where Hebrew has ס: the cage סוּגַר (Ezekiel 19:9), in which the lion is brought to the king of Babylon, is this Babylonian word for a neck-stock or cage borrowed.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000016010, šigaru [(wooden) clamp] N",
+          "note": "Senses “(door) lock”, “(neck-)stock”, “bolt”, “(wooden) clamp”."
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000051670, šigāru [(wooden) clamp] N, “neck-stock”"
         }
       ]
     }

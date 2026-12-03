@@ -3,7 +3,7 @@
   "root": "לשנ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "speech",
     "body",
@@ -35,7 +35,10 @@
           ],
           "cognate_ids": [
             "akk-lishanu",
-            "ar-lisan"
+            "ar-lisan",
+            "phn-lshn",
+            "sem-lsn",
+            "uga-lshn"
           ]
         },
         {
@@ -56,7 +59,8 @@
           ],
           "cognate_ids": [
             "akk-lishanu",
-            "ar-lisan"
+            "ar-lisan",
+            "sem-lsn"
           ]
         },
         {
@@ -139,6 +143,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sem-lsn"
       ]
     },
     {
@@ -193,7 +200,10 @@
           ],
           "cognate_ids": [
             "akk-lishanu",
-            "ar-lisan"
+            "ar-lisan",
+            "phn-lshn",
+            "sem-lsn",
+            "uga-lshn"
           ]
         },
         {
@@ -221,6 +231,9 @@
               "ref": "Act.2.3",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-lishanu"
           ]
         }
       ],
@@ -262,6 +275,69 @@
       "sounds": {
         "ש": "š"
       }
+    },
+    {
+      "id": "uga-lshn",
+      "lang": "uga",
+      "form": "𐎍𐎌𐎐",
+      "translit": "lšn",
+      "gloss": "tongue",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000210 lšān [tongue] N, UGC002520 lšn [tongue] N"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Ugaritic 𐎍𐎌𐎐 (lšn), noun: tongue, language",
+          "note": "Syllabic la-ša-nu in the Syllabary A vocabulary."
+        }
+      ]
+    },
+    {
+      "id": "phn-lshn",
+      "lang": "phn",
+      "form": "𐤋𐤔𐤍",
+      "translit": "lšn",
+      "gloss": "tongue",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 264, LŠN",
+          "note": "“[Heb. lašon] n.m. TONGUE”: Dioscurides (Pu) λασουν in the herb name “ox-tongue”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000210 lšān [tongue] N, PUN001022 lšn [tongue] N"
+        }
+      ]
+    },
+    {
+      "id": "sem-lsn",
+      "lang": "sem",
+      "form": "𐩡𐩪𐩬",
+      "translit": "ls¹n",
+      "gloss": "tongue; calumny",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 261, LSN (noun)",
+          "url": "https://archive.org/details/DOOSA",
+          "note": "“(1) TONGUE [Ar lisān id.]”, J570/13 “protect his hand and tongue”; “(2) CALUMNY”, C86/9–10 “harm, calumny and despite”."
+        }
+      ]
     }
   ],
   "doctrine": [],

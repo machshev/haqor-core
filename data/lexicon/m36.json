@@ -3,7 +3,7 @@
   "root": "מעט",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "tags": [
     "quantity",
     "time"
@@ -34,6 +34,9 @@
             {
               "ref": "Hag.1.9"
             }
+          ],
+          "cognate_ids": [
+            "akk-matu"
           ]
         },
         {
@@ -98,6 +101,9 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "akk-matu"
           ]
         },
         {
@@ -125,6 +131,9 @@
                 "arc-maet"
               ]
             }
+          ],
+          "cognate_ids": [
+            "akk-matu"
           ]
         },
         {
@@ -142,6 +151,9 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "akk-matu"
           ]
         }
       ]
@@ -183,6 +195,27 @@
       "sounds": {
         "ע": "ʿ"
       }
+    },
+    {
+      "id": "akk-matu",
+      "lang": "akk",
+      "form": "maṭû",
+      "translit": "maṭû",
+      "gloss": "be(come) little, few, reduced; decrease; (adj.) small, less, lacking",
+      "relation": "possible",
+      "note": "The meaning matches closely, but Akkadian shows no trace of the ע (a final weak root, not a middle ע); Akkadian often loses ע, so the tie is possible, not shown.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000024960, maṭû [be(come) little] V",
+          "note": "Senses “be(come) little”, “be(come) less”, “be(come) reduced”, “be(come) scarce”, “decrease”, “diminish”."
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000004800, maṭû [small] AJ",
+          "note": "“less”, “lacking”, “insufficient”, “humble”."
+        }
+      ]
     }
   ],
   "doctrine": [],
