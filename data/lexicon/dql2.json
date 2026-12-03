@@ -14,7 +14,8 @@
       "sedra_root": 470,
       "cognate_ids": [
         "arc-diqla",
-        "ar-daqal"
+        "ar-daqal",
+        "mnd-diqla"
       ],
       "pos": "noun",
       "gloss": "date palm",
@@ -47,6 +48,12 @@
           "source": "jastrow-1903",
           "locator": "s.v. דִּקְלָא, דִּיקְ׳",
           "note": "“palm-tree”; Targ. Ps. XCII, 13; Targ. Y. Gen. XXII, 3."
+        },
+        {
+          "source": "cal",
+          "locator": "dql, dqlʾ n.m. date-palm",
+          "url": "https://cal.huc.edu/oneentry.php?lemma=dql%20N&cits=all",
+          "note": "Common Aramaic, from the Teima inscription (Teima 1.19, “16 palms from the field”) through Targum Onkelos Exod 15:27 (“twelve springs of water and seventy palms”) to the Babylonian Talmud."
         }
       ]
     },
@@ -70,8 +77,24 @@
           "note": "“The palm-trees produced dates such as are termed دَقَل.”"
         }
       ]
+    },
+    {
+      "id": "mnd-diqla",
+      "lang": "arc",
+      "form": "ࡃࡉࡒࡋࡀ",
+      "translit": "diqla",
+      "gloss": "palm-tree, female date-palm",
+      "relation": "cognate",
+      "note": "Mandaic, with a by-form ziqla; the form is rendered in Mandaic script from the dictionary’s transliteration.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 109, diqla; JRAS 1938 4:12; DC 46",
+          "note": "“palm-tree, female date-palm. Doublet ziqla”; “we will remove the willow-tree and set up the date-palm”; diqla d-lahamlat “a date-palm that has not borne (fruit)”."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "Root key דקלא follows SEDRA (root 470 DQLA), as the other Peshitta-only entries do; the word’s own root is דקל, recorded on it with its sedra_root so the Peshitta link is kept. The Hebrew name Diklah (דִּקְלָה, Gen 10:27; 1Ch 1:21) links here by that root: scripture has no Hebrew common noun of the root, and post-biblical Hebrew דֶּקֶל “palm” is not cited. Whether the entry should be re-keyed דקל (id dql) is open."
+  "note": "Root key דקלא follows SEDRA (root 470 DQLA), as the other Peshitta-only entries do; the word’s own root is דקל, recorded on it with its sedra_root so the Peshitta link is kept. The Hebrew name Diklah (דִּקְלָה, Gen 10:27; 1Ch 1:21) links here by that root: scripture has no Hebrew common noun of the root, and post-biblical Hebrew דֶּקֶל “palm” is not cited. Whether the entry should be re-keyed דקל (id dql) is open. Cognates (2026-12-03): Mandaic diqla added; Aramaic diqlā now also cited from CAL, back to the Imperial Aramaic Teima inscription. Not found: Akkadian (Oracc has no dql), Ugaritic, Phoenician, Sabaic."
 }

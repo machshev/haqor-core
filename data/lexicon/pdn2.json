@@ -13,7 +13,9 @@
       "root": "פדנ",
       "sedra_root": 1450,
       "cognate_ids": [
-        "ar-faddan"
+        "ar-faddan",
+        "arc-paddana",
+        "mnd-padana"
       ],
       "pos": "noun",
       "gloss": "plough",
@@ -66,8 +68,46 @@
           "locator": "armep/x000049590, padānu [way] N"
         }
       ]
+    },
+    {
+      "id": "arc-paddana",
+      "lang": "arc",
+      "form": "פַּדָּנָא",
+      "translit": "paddānā",
+      "gloss": "plough; yoke of ploughing oxen",
+      "relation": "cognate",
+      "note": "The Targums use it for the plough of 1Sa 13:20 and for the yoke of oxen Saul cuts up (1Sa 11:7); Targum Job 1:3 gives Job five hundred pairs of oxen. The Peshitta has it at Luk 9:62.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. פַּדָּן, פַּדְנָא, Q00129, Targum Jonathan on 1 Samuel 13:20",
+          "note": "“1) ploughshare, plough. Targ. I Sam. XIII, 20 … —2) (with תורי, or sub. תורי) yoke of (plough-) oxen, pair (corresp. to h. צמד). Targ. Hos. X, 10”."
+        },
+        {
+          "source": "cal",
+          "locator": "pdn, pdnʾ (paddān, paddānā) n.f./m.",
+          "url": "https://cal.huc.edu/oneentry.php?lemma=pdn%20N&cits=all",
+          "note": "Sense 1 “plow” (JLAtg, Gal, CPA, Syr, JBA, Man), TgJ 1Sam 13:20 סִכַת פַדָנֵיה; sense 2 “yoke (i.e., a pair) of oxen”, TgJ 1Sam 11:7 וֻנסֵיב פַדַן תוֹרַיָא, TgJob 1:3 וחמיש מאה פדנין דתורין."
+        }
+      ]
+    },
+    {
+      "id": "mnd-padana",
+      "lang": "arc",
+      "form": "ࡐࡀࡃࡀࡍࡀ",
+      "translit": "padana",
+      "gloss": "plough",
+      "relation": "cognate",
+      "note": "Mandaic, with a variant pudana; the plural ʿpdania is used of ploughed fields. The form is rendered in Mandaic script from the dictionary’s transliteration.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 359, padana",
+          "note": "“padana … plough. Var. pudana Jb”; pl. ʿpdania JRAS 1937 594:10 “ploughed fields”."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "Root keyed פדנא after SEDRA's root 1450 (IDNA), whose final aleph is the Syriac emphatic ending, not a radical: the word's root is פדנ, given on the word, so the name Paddan (names/ppaddaan) links here. The id stays pdn2 because reviewed Peshitta occurrences (Luk 9:62, 17:7) name it; were the entry ever re-keyed to פדנ it would become pdn. Aramaic פַּדָּנָא \"plough, yoke of oxen\" in the Targums is a further cognate not yet cited from its own dictionary (CAL)."
+  "note": "Root keyed פדנא after SEDRA's root 1450 (IDNA), whose final aleph is the Syriac emphatic ending, not a radical: the word's root is פדנ, given on the word, so the name Paddan (names/ppaddaan) links here. The id stays pdn2 because reviewed Peshitta occurrences (Luk 9:62, 17:7) name it; were the entry ever re-keyed to פדנ it would become pdn. Cognates (2026-12-03): Aramaic פַּדָּנָא “plough; yoke of oxen” (Targums; Jastrow, CAL) and Mandaic padana “plough” added. CAL notes the word may be a culture word, perhaps from Hittite, rather than from Akkadian padānu “road”."
 }

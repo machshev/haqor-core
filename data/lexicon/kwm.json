@@ -16,7 +16,9 @@
         "k.av.ab"
       ],
       "cognate_ids": [
-        "syc-kima"
+        "syc-kima",
+        "arc-kima",
+        "mnd-kima"
       ],
       "pos": "noun",
       "gender": "f",
@@ -79,8 +81,41 @@
           "note": "“pile, stack, heap”; with the verb كَوَّمَ “to pile up, to stack, to heap”."
         }
       ]
+    },
+    {
+      "id": "arc-kima",
+      "lang": "arc",
+      "form": "כִּימָא",
+      "translit": "kīmā",
+      "gloss": "the Pleiades",
+      "relation": "cognate",
+      "note": "The Targums keep the star name in the same verses as the Hebrew, and the Qumran Job Targum has it at Job 38:31. CAL’s editors note that Syriac Geoponica uses kīmā for a star group linked with Arcturus, and suggest Coma Berenices as the referent.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "kymʾ (kīmā) n.m., sense 1 “Pleiades”",
+          "url": "https://cal.huc.edu/oneentry.php?lemma=kym%29%20N&cits=all",
+          "note": "Qumran, JLAtg, Syr, Man, LJLA; 11QtgJob 31.8 (Job 38:31); Targum Jonathan Amos 5:8 šəbaqû ləmidḥal qəodām man dəˁābad kiymāh wəkislāˀ “they forsook reverence for the one who made the Pleiades and Orion”; Geoponica 4:27 “sown when the Pleiades set”."
+        }
+      ]
+    },
+    {
+      "id": "mnd-kima",
+      "lang": "arc",
+      "form": "ࡊࡉࡌࡀ",
+      "translit": "kima",
+      "gloss": "Pleiades (?)",
+      "relation": "cognate",
+      "note": "Mandaic; the dictionary queries the identification, not the word, which it sets beside the Syriac and Hebrew. The form is rendered in Mandaic script from the dictionary’s transliteration.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 213, kima 1; DC 44. 506",
+          "note": "“kima 1 … Pleiades(?)”, compared with Syriac and Hebrew כימה; sandlia d-kima DC 44. 506."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "Drafted 2026-12-03 so the name כִּימָה (names/kkiymaah, the Star record) can link to a root. The checker requires a word, and the only word of the root in scripture is the star name itself; it is kept as a noun word, as Orion כְּסִיל is in ksl, and the name entry names it in `word`. Its BDB key k.av.ab is on the word; the name entry's own bdb was moved here, since a key is in one entry or name only. Root key כומ is the hollow root under which the word is usually filed; the yod could also point to כים. The Arabic “heap” link is only possible, and Lane's كوم article (p. 3004) has nothing on heaps in the vendored text. Not checked: Ugaritic, Akkadian star lists (the Akkadian name of the Pleiades is zappu “tuft”, another word)."
+  "note": "Drafted 2026-12-03 so the name כִּימָה (names/kkiymaah, the Star record) can link to a root. The checker requires a word, and the only word of the root in scripture is the star name itself; it is kept as a noun word, as Orion כְּסִיל is in ksl, and the name entry names it in `word`. Its BDB key k.av.ab is on the word; the name entry's own bdb was moved here, since a key is in one entry or name only. Root key כומ is the hollow root under which the word is usually filed; the yod could also point to כים. The Arabic “heap” link is only possible, and Lane's كوم article (p. 3004) has nothing on heaps in the vendored text. Not checked: Ugaritic, Akkadian star lists (the Akkadian name of the Pleiades is zappu “tuft”, another word). Cognates (2026-12-03): Aramaic (Targums, Qumran Job Targum; CAL) and Mandaic (Drower–Macuch p. 213) kīmā added. Jastrow’s link to Akkadian kimtu “family” (a “gathering”) was not followed: Oracc gives kimtu only as family, kin."
 }

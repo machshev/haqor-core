@@ -16,7 +16,10 @@
         "o.bw.am"
       ],
       "cognate_ids": [
-        "akk-sissinnu"
+        "akk-sissinnu",
+        "uga-ssn",
+        "arc-sansanna",
+        "arc-sisana"
       ],
       "pos": "noun",
       "gender": "m",
@@ -64,8 +67,63 @@
           "note": "“spadix”; Middle Assyrian to Standard Babylonian."
         }
       ]
+    },
+    {
+      "id": "uga-ssn",
+      "lang": "uga",
+      "form": "𐎒𐎒𐎐𐎎",
+      "translit": "ssnm",
+      "gloss": "fruit stalks of a date palm",
+      "relation": "cognate",
+      "note": "Plural, in KTU 1.100:66. Written with ss for ns, as in Akkadian sissinnu.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 195, §93 Glossary, ssnm",
+          "note": "“ssnm pl. 1.100:66 = 86.73 “fruit stalks (of a date palm)” (cf. H. sansinn-, Akkad. sissinnu)”."
+        }
+      ]
+    },
+    {
+      "id": "arc-sansanna",
+      "lang": "arc",
+      "form": "סַנְסַנָּא",
+      "translit": "sansannā",
+      "gloss": "palm fruit stalk",
+      "relation": "cognate",
+      "note": "The Aramaic of the Galilean Midrash; Song of Songs Rabbah uses the plural on Sng 7:9 itself. Jastrow takes the Hebrew word as the pointed leaf of the palm; CAL glosses the Aramaic as the fruit stalk.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. סַנְסַנָּא (ch.), O01249",
+          "note": "“same” as Hebrew סַנְסַן; “Pl. סַנְסִנַּיָּיה. Cant. R. to VII, 9”."
+        },
+        {
+          "source": "cal",
+          "locator": "snsn n.m. fruit stalk (palm)",
+          "url": "https://cal.huc.edu/oneentry.php?lemma=snsn%20N&cits=all",
+          "note": "Galilean; SR 38:1 snsnyh."
+        }
+      ]
+    },
+    {
+      "id": "arc-sisana",
+      "lang": "arc",
+      "form": "סִיסָנָא",
+      "translit": "sīsānā",
+      "gloss": "date-palm spadix; branch",
+      "relation": "loan",
+      "note": "The form with ss, used in Syriac and the Babylonian Talmud; CAL derives it from Akkadian sissinnu, so it is recorded as a loan, beside the inherited sansannā.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "sysn, sysnʾ (sīsān, sīsānā) n.m. #2, date palm spadix",
+          "url": "https://cal.huc.edu/oneentry.php?lemma=sysn%232%20N&cits=all",
+          "note": "Syr, JBA; BT BM 67b ואי אגבהינהו בסיסני קנה “if he picked them up with the spadices, he acquired possession”; BT Pes 4a סיסני בראתא “branches of the juniper”; “Akk. sisinnu”."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "Renamed from snsnym (root סנסנימ) on 2026-12-03: a root key strips the plural ending, so סַנְסִנִּים is keyed סנסנ. The Haqor-Review file ot/30/7/9.json names it as `existing` and must now name snsn. The name סַנְסַנָּה Sansannah (Jos 15:31; names/sanesannaah) links here; it is a name, not a word of the entry. Hebrew verse numbers (Sng 7:9 is English 7:8). Thin: one verse. Not followed: an Aramaic סַנְסַנָּא that Wiktionary's Hebrew entry names without an entry of its own; Arabic has no snsn in Lane."
+  "note": "Renamed from snsnym (root סנסנימ) on 2026-12-03: a root key strips the plural ending, so סַנְסִנִּים is keyed סנסנ. The Haqor-Review file ot/30/7/9.json names it as `existing` and must now name snsn. The name סַנְסַנָּה Sansannah (Jos 15:31; names/sanesannaah) links here; it is a name, not a word of the entry. Hebrew verse numbers (Sng 7:9 is English 7:8). Thin: one verse. Cognates (2026-12-03): Ugaritic ssnm (Segert p. 195), Aramaic סַנְסַנָּא (Jastrow, CAL) and the Syriac/Babylonian sīsānā (CAL, from Akkadian) added. Arabic has no snsn in Lane or Wiktionary; Mandaic none in Drower–Macuch."
 }
