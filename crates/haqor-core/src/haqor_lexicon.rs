@@ -98,7 +98,11 @@ pub const COGNATE_LANGS: &[&str] = &[
 ];
 
 /// Languages outside the Semitic family, whose words can only be loans.
-pub const LOAN_ONLY_LANGS: &[&str] = &["grc", "egy"];
+pub const LOAN_ONLY_LANGS: &[&str] = &["grc"];
+
+/// Afroasiatic languages outside Semitic: their words are loans, or kin from
+/// the common Afroasiatic stock, which is never more than `possible`.
+pub const AFROASIATIC_LANGS: &[&str] = &["egy"];
 
 /// The languages a word of scripture may be in besides Hebrew, the default:
 /// Biblical Aramaic, and the Syriac of the Peshitta.
@@ -1575,6 +1579,18 @@ impl Checker<'_> {
                     &at,
                     format_args!(
                         "`{}` is not a Semitic language: its words can only be loans",
+                        cognate.lang
+                    ),
+                );
+            }
+            if AFROASIATIC_LANGS.contains(&cognate.lang.as_str())
+                && cognate.relation == Relation::Cognate
+            {
+                self.fault(
+                    &at,
+                    format_args!(
+                        "`{}` is not a Semitic language: its words are a `loan`, \
+                         or Afroasiatic kin marked `possible`",
                         cognate.lang
                     ),
                 );
@@ -3455,7 +3471,7 @@ mod tests {
     }
 
     #[test]
-    fn egyptian_cognates_are_loans_only() {
+    fn egyptian_words_are_loans_or_possible_kin() {
         let json = ENTRY.replace(
             r#""lang": "ar", "form": "نفس""#,
             r#""lang": "egy", "form": "pr-ꜥꜣ""#,
@@ -3464,6 +3480,8 @@ mod tests {
         assert!(error.contains("`egy` is not a Semitic language"), "{error}");
         let loan = json.replace(r#""relation": "cognate""#, r#""relation": "loan""#);
         check(&loan).unwrap();
+        let kin = json.replace(r#""relation": "cognate""#, r#""relation": "possible""#);
+        check(&kin).unwrap();
     }
 
     #[test]
