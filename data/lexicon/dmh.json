@@ -9,7 +9,7 @@
     "thought"
   ],
   "gloss": "resemble, likeness, compare",
-  "summary": "A speaker can use an animal to describe someone’s appearance or conduct. The lion in Psalm 17 supplies a likeness for the pursuer’s readiness to spring.",
+  "summary": "A speaker can use an animal to describe someone’s appearance or conduct. The lion in Psalm 17 supplies a likeness for the pursuer’s readiness to spring. The same spelling also means to cease or fall silent, and דֳּמִי is quiet or rest; how that sense joins likeness is not yet clear.",
   "words": [
     {
       "lemma": "דָּמָה",
@@ -146,7 +146,8 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "arc-demut"
+        "arc-demut",
+        "ar-dumya"
       ]
     },
     {
@@ -212,6 +213,7 @@
       "lemma": "דָּמָה",
       "pos": "verb",
       "gloss": "be silenced, perish",
+      "summary": "BDB files this verb as a second root; the lexicon keeps it with likeness because Aramaic דְּמֵי has both meanings in one spelling. The link is not clear. שָׁוָה moves between the same two meanings, “be equal, like” beside דמה (Isa 40:25; 46:5) and “still” beside דמם (Ps 131:2), which suggests “be level, even” behind both. Psalm 49:13, 21 may play on both: man “is compared (נִמְשַׁל) to the beasts; נִדְמוּ”.",
       "bdb": [
         "d.bt.aa"
       ],
@@ -512,8 +514,25 @@
           "note": "“to be dumb”; Targum Habakkuk 2:19 דַּמְיָא, of the dumb idol."
         }
       ]
+    },
+    {
+      "id": "ar-dumya",
+      "lang": "ar",
+      "form": "دُمْيَة",
+      "translit": "dumya",
+      "gloss": "statue, painted idol; image, effigy; doll",
+      "relation": "possible",
+      "note": "Its origin is disputed. Wiktionary derives it from دَم “blood” (red ochre on idols, or blood sacrifice), citing Safaitic dmy “draw”. Fraenkel took it as a loan from Syriac ܕܘܽܡܳܝܳܐ and Aramaic דְּמוּ “likeness, simulacrum”, a view Wiktionary rejects. If it is native to the root, an image is both a likeness and silent, as Habakkuk 2:19’s “silent stone” (אֶבֶן דּוּמָם) is.",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Arabic دمية",
+          "url": "https://en.wiktionary.org/wiki/%D8%AF%D9%85%D9%8A%D8%A9",
+          "note": "“statue, statuette, especially a painted idol made of ivory or marble; an image or effigy; a dummy, doll, or puppet”."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The identically spelled verb for ceasing or being destroyed has a distinct meaning. The animal comparison in Psalm 17 directly supports the sense of resemblance.\n\nCognates (2026-12-03): Jewish Aramaic דְּמֵי has both meanings, \"be dumb\" (Targum Habakkuk 2:19) and \"consider, resemble\" (Jastrow D00892), so the \"be silenced\" verb and דֳּמִי now have a cognate of their own. Still open: no cognate outside Aramaic turned up for either. Lane's articles for the weak roots دمي and دمو are missing from the vendored Lane, and Oracc, Segert, Krahmalkov and Biella have nothing for dmy."
+  "note": "BDB splits דמה into I \"be like\" and II \"cease, be silent\" (the verb and דֳּמִי). They stay one entry: the letters are the same, and Jewish Aramaic דְּמֵי has both meanings, \"be dumb\" (Targum Habakkuk 2:19) and \"consider, resemble\" (Jastrow D00892). The animal comparison in Psalm 17 directly supports the sense of resemblance.\n\nShared sense (2026-12-03, hypothesis, not shown): \"be level, even, settled\". Evidence: (1) שׁוה covers both halves. It means \"be equal, like\" beside דמה (Isa 40:25 תְדַמְּיוּנִי וְאֶשְׁוֶה; Isa 46:5 תְדַמְיוּנִי וְתַשְׁווּ … וְנִדְמֶה), \"level\" (Isa 28:25) and \"still\" beside דמם (Ps 131:2 שִׁוִּיתִי וְדוֹמַמְתִּי נַפְשִׁי). (2) Ps 49:13, 21 נִמְשַׁל כַּבְּהֵמוֹת נִדְמוּ: the parallel with נִמְשַׁל pulls toward \"are like\", the context toward \"are silenced\". (3) An image is a likeness that is silent: Hab 2:19 אֶבֶן דּוּמָם, Targum דַּמְיָא; Arabic دُمْيَة \"statue, idol, image\" (possible cognate, origin disputed, see ar-dumya). Nothing here shows two older consonants merging: Aramaic keeps both meanings on d-m-y. Worth a cross-root check against the d-m stillness group (דמם, דום) once more roots are in.\n\nStill open: no cognate outside Aramaic is certain for either meaning. The Quranic Arabic Corpus has d-m-w only as دَم \"blood\" (10×) and no d-m-y. Lane's articles for دمي and دمو (pp. 916–918) are missing from the vendored Lane, so دُمْيَة rests on Wiktionary alone. Oracc, Segert, Krahmalkov and Biella have nothing for dmy."
 }
