@@ -3,7 +3,7 @@
   "root": "פתת",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "break into morsels, piece",
   "summary": "A portion of bread. Abraham offers his visitors a morsel to sustain them before they continue their journey. The verb describes breaking the griddle offering into such pieces.",
   "words": [
@@ -50,6 +50,9 @@
                   "ref": "Lev.2.6",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "gez-fatata"
               ]
             }
           ]
@@ -79,6 +82,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "gez-fatata",
+      "lang": "gez",
+      "form": "ፈተተ",
+      "translit": "fatata",
+      "gloss": "break into pieces",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ፈተተ (TraCES L324cc1db61a243ecbe4f6b28fa6dcae6)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L324cc1db61a243ecbe4f6b28fa6dcae6"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

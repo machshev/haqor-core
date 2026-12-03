@@ -3,7 +3,7 @@
   "root": "לוח",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "slab or board",
   "summary": "A flat piece of material, used of stone tablets bearing writing and of the boards of the altar.",
   "words": [
@@ -37,6 +37,9 @@
               "ref": "Exo.38.7",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "gez-laweh"
           ]
         }
       ]
@@ -56,11 +59,30 @@
               "ref": "Jhn.19.19",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "gez-laweh"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "gez-laweh",
+      "lang": "gez",
+      "form": "ለውሕ",
+      "translit": "lawəḥ",
+      "gloss": "wooden tablet or board",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ለውሕ (TraCES L6703f3dfbbe94b75b1ecc64b39fd1d3b)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L6703f3dfbbe94b75b1ecc64b39fd1d3b"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

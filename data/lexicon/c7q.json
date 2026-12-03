@@ -3,7 +3,7 @@
   "root": "שׂחק",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "joy",
     "speech"
@@ -38,6 +38,9 @@
               ],
               "kin": [
                 "laughter"
+              ],
+              "cognate_ids": [
+                "gez-sahaqa"
               ]
             },
             {
@@ -58,6 +61,9 @@
               ],
               "kin": [
                 "derision"
+              ],
+              "cognate_ids": [
+                "gez-sahaqa"
               ]
             }
           ]
@@ -104,6 +110,9 @@
               ],
               "kin": [
                 "derision"
+              ],
+              "cognate_ids": [
+                "gez-sahaqa"
               ]
             }
           ]
@@ -177,7 +186,23 @@
       "gender": "m"
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "gez-sahaqa",
+      "lang": "gez",
+      "form": "ሠሐቀ",
+      "translit": "śaḥaqa",
+      "gloss": "laugh, laugh at",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሠሐቀ (TraCES La584a5c7547a41749001de57e21782b9)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/La584a5c7547a41749001de57e21782b9"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The name Isaac is explained by laughter using צחק in Genesis 21:6. Its occasional spelling יִשְׂחָק overlaps the verb here, but the name belongs with צחק. Akkadian ṣiāhu, Oracc armep/x000025400, likewise means laugh, though the sound correspondence with this spelling is uncertain. The Syriac root with shin means harass or wear down."
 }

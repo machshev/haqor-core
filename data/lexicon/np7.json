@@ -28,6 +28,21 @@
           "locator": "215-10-380-1 (blow)"
         }
       ]
+    },
+    {
+      "id": "gez-nafeha",
+      "lang": "gez",
+      "form": "ነፍኀ",
+      "translit": "nafəḫa",
+      "gloss": "blow or breathe",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ነፍኀ (TraCES L6231b0d8e84d4dd18807c26726c687de)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L6231b0d8e84d4dd18807c26726c687de"
+        }
+      ]
     }
   ],
   "created": "2026-11-20",
@@ -63,7 +78,10 @@
                   "role": "defining"
                 }
               ],
-              "gloss": "breathe into"
+              "gloss": "breathe into",
+              "cognate_ids": [
+                "gez-nafeha"
+              ]
             },
             {
               "id": "blow-away",
@@ -78,7 +96,8 @@
               ],
               "cognate_ids": [
                 "akk-napahu",
-                "arc-npah"
+                "arc-npah",
+                "gez-nafeha"
               ]
             }
           ],
@@ -213,6 +232,9 @@
                   "ref": "Jhn.20.22",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "gez-nafeha"
               ]
             }
           ]

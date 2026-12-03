@@ -3,7 +3,7 @@
   "root": "צרח",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "stronghold, inner refuge, shout",
   "summary": "A defensible enclosure used as a place of refuge. The people of the tower of Shechem take shelter in the stronghold of El-berith’s temple. The verb describes a warrior crying out in battle.",
   "words": [
@@ -26,6 +26,9 @@
               "ref": "Jdg.9.49",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "gez-sereh"
           ]
         }
       ],
@@ -54,6 +57,9 @@
                   "ref": "Isa.42.13",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "gez-sareha"
               ]
             }
           ]
@@ -71,6 +77,9 @@
                   "ref": "Zep.1.14",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "gez-sareha"
               ]
             }
           ]
@@ -78,6 +87,37 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "gez-sareha",
+      "lang": "gez",
+      "form": "ጸርኀ",
+      "translit": "ṣarəḫa",
+      "gloss": "cry out loudly",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ጸርኀ (TraCES L16c32c001c584814968b4add42fe816f)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L16c32c001c584814968b4add42fe816f"
+        }
+      ]
+    },
+    {
+      "id": "gez-sereh",
+      "lang": "gez",
+      "form": "ጽርሕ",
+      "translit": "ṣərəḥ",
+      "gloss": "upper chamber",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ጽርሕ (TraCES L37a93a011e284a63940f119f2e94de47)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L37a93a011e284a63940f119f2e94de47"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

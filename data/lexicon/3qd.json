@@ -3,7 +3,7 @@
   "root": "עקד",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "gloss": "bind, striped",
   "summary": "Abraham binds Isaac for the offering. In the description of Jacob’s goats the adjective designates animals marked with bands.",
   "words": [
@@ -25,6 +25,9 @@
                   "ref": "Gen.22.9",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "gez-aaqada"
               ]
             }
           ]
@@ -76,6 +79,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "gez-aaqada",
+      "lang": "gez",
+      "form": "ዐቀደ",
+      "translit": "ʿaqada",
+      "gloss": "bind or knot",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ዐቀደ (TraCES L39416595b08f47dcae2257ec3c514768)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L39416595b08f47dcae2257ec3c514768"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -1,5 +1,21 @@
 {
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "gez-habeaa",
+      "lang": "gez",
+      "form": "ኀብአ",
+      "translit": "ḫabəʾa",
+      "gloss": "hide or conceal",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ኀብአ (TraCES L1d263cc180f94d7c8fdac4a12073f0d5)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L1d263cc180f94d7c8fdac4a12073f0d5"
+        }
+      ]
+    }
+  ],
   "created": "2026-11-20",
   "doctrine": [],
   "gloss": "hide, conceal",
@@ -11,7 +27,7 @@
   "tags": [
     "concealment"
   ],
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "words": [
     {
       "gloss": "hide, conceal",
@@ -37,7 +53,10 @@
                   "role": "defining"
                 }
               ],
-              "gloss": "hide oneself"
+              "gloss": "hide oneself",
+              "cognate_ids": [
+                "gez-habeaa"
+              ]
             }
           ],
           "stem": "hithpael"
@@ -55,7 +74,10 @@
                   "role": "defining"
                 }
               ],
-              "gloss": "hide oneself"
+              "gloss": "hide oneself",
+              "cognate_ids": [
+                "gez-habeaa"
+              ]
             }
           ],
           "stem": "niphal"

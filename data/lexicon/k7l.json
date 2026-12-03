@@ -3,7 +3,7 @@
   "root": "כחל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "apply eye paint",
   "summary": "To color the eyes as part of dressing for an encounter. The woman washes, paints her eyes and puts on ornaments to receive her visitors. In Syriac Laodicea is told to apply eyesalve so that it may see (Rev 3:18).",
   "words": [
@@ -25,6 +25,9 @@
                   "ref": "Ezk.23.40",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "gez-kwahala"
               ]
             }
           ]
@@ -61,6 +64,9 @@
               ],
               "kin": [
                 "apply-eye-paint"
+              ],
+              "cognate_ids": [
+                "gez-kwahala"
               ]
             }
           ]
@@ -68,7 +74,23 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "gez-kwahala",
+      "lang": "gez",
+      "form": "ኰሐለ",
+      "translit": "kʷaḥala",
+      "gloss": "paint the eyes with antimony",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ኰሐለ (TraCES L5c21d5e57f5e4cd0be3c748a9e4ac64a)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L5c21d5e57f5e4cd0be3c748a9e4ac64a"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Syriac added 2026-12-01 for Revelation: כּחַל “paint (eyes)” (SEDRA lexeme 1507, root 891 כחל; Rev 3:18)."
 }
