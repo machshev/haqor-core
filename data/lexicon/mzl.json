@@ -1,0 +1,100 @@
+{
+  "id": "mzl",
+  "root": "מזל",
+  "status": "draft",
+  "created": "2026-11-30",
+  "updated": "2026-12-03",
+  "tags": [
+    "heavens",
+    "idolatry"
+  ],
+  "gloss": "constellations, stations of the stars",
+  "summary": "מַזָּלוֹת are heavenly bodies, named with the sun, the moon and all the host of heaven as objects of the incense Josiah put down in 2 Kings 23:5. The word is very likely the Akkadian mazzaztu, manzaltu “position, station”, used of a star's place, which Syriac also borrowed as “station, constellation”: the stations of the stars, or the constellations that mark them.",
+  "words": [
+    {
+      "lemma": "מַזָּלוֹת",
+      "bdb": [
+        "m.bh.ad"
+      ],
+      "cognate_ids": [
+        "akk-mazzaztu",
+        "syc-mazala"
+      ],
+      "pos": "noun",
+      "gender": "m",
+      "gloss": "constellations",
+      "senses": [
+        {
+          "id": "constellations",
+          "gloss": "constellations",
+          "definition": "Heavenly bodies, probably the constellations or star stations, listed between the moon and all the host of heaven among the things to which the idolatrous priests burned incense.",
+          "evidence": [
+            {
+              "ref": "2Ki.23.5",
+              "role": "defining",
+              "note": "Incense burned to Baal, to the sun, to the moon, to the מַזָּלוֹת and to all the host of heaven."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cognates": [
+    {
+      "id": "akk-mazzaztu",
+      "lang": "akk",
+      "form": "mazzaztu",
+      "translit": "mazzaztu, manzaltu",
+      "gloss": "position, station, stand, post",
+      "relation": "possible",
+      "note": "Probably the source of the Hebrew as a loan: the written forms include manzaltu and manzalti, with l, and Wiktionary's Akkadian entry gives “location (of a star)” among its senses. A noun of nazāzu “stand”, so the Hebrew מ would be a prefix and the root key מזל only the word's consonants.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000004830, mazzaztu [position] N",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000004830.html",
+          "note": "Meanings in the glossaries: place, podium, position, post, stand, station, turn of office; written forms include manzaltu, manzalti, manzaltišunu."
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Akkadian mazzaztum, noun",
+          "note": "“stand (for an object or image); position, rank (at court), array (of battle), location (of a star)”."
+        }
+      ]
+    },
+    {
+      "id": "syc-mazala",
+      "lang": "syc",
+      "form": "ܡܙܠܐ",
+      "translit": "mazzālā",
+      "gloss": "rank, position; station, constellation",
+      "relation": "cognate",
+      "note": "The same word in Syriac, also taken from Akkadian, with the sense “station, constellation”.",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Classical Syriac ܡܙܠܐ, noun",
+          "note": "“rank, position; station, constellation”; from Akkadian mazzaztum."
+        }
+      ]
+    },
+    {
+      "id": "ar-manzil",
+      "lang": "ar",
+      "form": "مَنْزِل",
+      "translit": "manzil",
+      "gloss": "a place of alighting, a station, an abode",
+      "relation": "possible",
+      "note": "Offered as a comparison for the shape of the word (a place-noun in m-): a station where one alights. Arabic nzl is not Akkadian nzz, so this would be a native Semitic derivation instead of the loan; neither is settled.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 3031, art. نزل, مَنْزِلٌ (n43932)",
+          "note": "“A place of alighting or descending and stopping or sojourning … a place where travellers alight in the desert.”"
+        }
+      ]
+    }
+  ],
+  "doctrine": [],
+  "note": "Renamed from mzlwt (root מזלות) on 2026-12-03: a root key strips endings, so מַזָּלוֹת is keyed מזל. The Haqor-Review file ot/11/23/5.json names it as a draft article_id and must now name mzl. Not under נזל “flow” (entry nzl): the Hebrew verb means flowing water, and nothing in its use ties it to stars; the Arabic manzil comparison is only possible. The name מַזָּרוֹת Mazzaroth (Job 38:32; names/mazzaarwot) is linked here with root מזל as very likely the same word with ר for ל; it is a name in the lexicon, so it is not a word of this entry. Thin: one verse fixes the sense only as a member of the heavenly bodies; which stars are meant rests on the cognates. Not checked: Phoenician and Jewish Aramaic מזל (the Aramaic only in Jastrow, a lead), CAD s.v. manzāzu/mazzaztu."
+}

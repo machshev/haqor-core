@@ -1,0 +1,86 @@
+{
+  "id": "kwm",
+  "root": "כומ",
+  "status": "draft",
+  "created": "2026-12-03",
+  "updated": "2026-12-03",
+  "tags": [
+    "heavens"
+  ],
+  "gloss": "the Pleiades; perhaps heap, cluster",
+  "summary": "כִּימָה is the Pleiades, the close cluster of stars named with Orion as Yahweh's making: he made them, and he alone can tie the cluster's bands or loose Orion's cords. Syriac names the Pleiades kīmā. Arabic kawma “heap” may show the root's sense, a heap or cluster of stars, but that link is possible only.",
+  "words": [
+    {
+      "lemma": "כִּימָה",
+      "bdb": [
+        "k.av.ab"
+      ],
+      "cognate_ids": [
+        "syc-kima"
+      ],
+      "pos": "noun",
+      "gender": "f",
+      "gloss": "the Pleiades",
+      "summary": "A star name, used without the article like Orion's כְּסִיל.",
+      "senses": [
+        {
+          "id": "pleiades",
+          "gloss": "the Pleiades",
+          "definition": "A cluster of stars named beside Orion and the Bear among the works of Yahweh, held together as if by bands that only he can tie.",
+          "evidence": [
+            {
+              "ref": "Job.38.31",
+              "role": "defining",
+              "note": "“Can you tie the bands of כִּימָה, or loose the cords of כְּסִיל?”: a cluster held together."
+            },
+            {
+              "ref": "Job.9.9",
+              "role": "defining",
+              "note": "Made by God with the Bear, Orion and the chambers of the south."
+            },
+            {
+              "ref": "Amo.5.8",
+              "role": "defining",
+              "note": "He who made כִּימָה and כְּסִיל; his name is Yahweh."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cognates": [
+    {
+      "id": "syc-kima",
+      "lang": "syc",
+      "form": "ܟܝܡܐ",
+      "translit": "kīmā",
+      "gloss": "the Pleiades",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Classical Syriac ܟܝܡܐ (kīmā), name, etymology 2",
+          "note": "“Pleiades”; compared with Hebrew כִּימָה."
+        }
+      ]
+    },
+    {
+      "id": "ar-kawma",
+      "lang": "ar",
+      "form": "كَوْمَة",
+      "translit": "kawma",
+      "gloss": "pile, stack, heap",
+      "relation": "possible",
+      "note": "If the root is כומ, the cluster would be a “heap” of stars. Not found in Lane's printed volumes for كوم; only Wiktionary gives it.",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Arabic كومة (kawma), noun",
+          "note": "“pile, stack, heap”; with the verb كَوَّمَ “to pile up, to stack, to heap”."
+        }
+      ]
+    }
+  ],
+  "doctrine": [],
+  "note": "Drafted 2026-12-03 so the name כִּימָה (names/kkiymaah, the Star record) can link to a root. The checker requires a word, and the only word of the root in scripture is the star name itself; it is kept as a noun word, as Orion כְּסִיל is in ksl, and the name entry names it in `word`. Its BDB key k.av.ab is on the word; the name entry's own bdb was moved here, since a key is in one entry or name only. Root key כומ is the hollow root under which the word is usually filed; the yod could also point to כים. The Arabic “heap” link is only possible, and Lane's كوم article (p. 3004) has nothing on heaps in the vendored text. Not checked: Ugaritic, Akkadian star lists (the Akkadian name of the Pleiades is zappu “tuft”, another word)."
+}

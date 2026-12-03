@@ -3,13 +3,19 @@
   "root": "דקלא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "date palm",
   "summary": "The palm tree whose branches the crowd carries out to meet Jesus.",
   "words": [
     {
       "lemma": "דֵּקלָא",
       "lang": "syc",
+      "root": "דקל",
+      "sedra_root": 470,
+      "cognate_ids": [
+        "arc-diqla",
+        "ar-daqal"
+      ],
       "pos": "noun",
       "gloss": "date palm",
       "senses": [
@@ -27,6 +33,45 @@
       ]
     }
   ],
-  "cognates": [],
-  "doctrine": []
+  "cognates": [
+    {
+      "id": "arc-diqla",
+      "lang": "arc",
+      "form": "דִּקְלָא",
+      "translit": "diqlā",
+      "gloss": "palm tree",
+      "relation": "cognate",
+      "note": "The same noun in the Aramaic of the Targums and the Talmud; the Targum of Psalms uses it for the palm of Psa 92:13 (Hebrew תָּמָר).",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. דִּקְלָא, דִּיקְ׳",
+          "note": "“palm-tree”; Targ. Ps. XCII, 13; Targ. Y. Gen. XXII, 3."
+        }
+      ]
+    },
+    {
+      "id": "ar-daqal",
+      "lang": "ar",
+      "form": "دَقَلٌ",
+      "translit": "daqal",
+      "gloss": "a kind of palm tree, with poor dates",
+      "relation": "possible",
+      "note": "A variety of date palm, its dates small and poor. The same consonants and meaning, but a word confined to one kind of palm may have been borrowed from Aramaic, so it is left possible.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 898, art. دقل, دَقَلٌ (n12837)",
+          "note": "“[A certain kind of palm-trees] … the dates thereof are bad.”"
+        },
+        {
+          "source": "lane",
+          "locator": "Book I, p. 898, art. دقل, ادقل النَّخْلُ (n12835)",
+          "note": "“The palm-trees produced dates such as are termed دَقَل.”"
+        }
+      ]
+    }
+  ],
+  "doctrine": [],
+  "note": "Root key דקלא follows SEDRA (root 470 DQLA), as the other Peshitta-only entries do; the word’s own root is דקל, recorded on it with its sedra_root so the Peshitta link is kept. The Hebrew name Diklah (דִּקְלָה, Gen 10:27; 1Ch 1:21) links here by that root: scripture has no Hebrew common noun of the root, and post-biblical Hebrew דֶּקֶל “palm” is not cited. Whether the entry should be re-keyed דקל (id dql) is open."
 }

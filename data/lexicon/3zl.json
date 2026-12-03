@@ -3,13 +3,35 @@
   "root": "עזל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
-  "gloss": "spin",
-  "summary": "To make thread for clothing, one of the tasks the lilies need never perform.",
+  "updated": "2026-12-03",
+  "gloss": "spin; remove, set apart",
+  "summary": "The spelling stands for two older roots. One is “spin”: in the Peshitta the lilies neither toil nor spin. The other is “remove, set apart, go away”, which scripture has only in the name עֲזָאזֵל (Azazel), the goat that is sent away into the wilderness bearing Israel’s iniquities: “for entire removal”.",
+  "origins": [
+    {
+      "id": "spin",
+      "gloss": "spin",
+      "sounds": {
+        "ע": "ġ"
+      },
+      "note": "Arabic ġazala “spin” shows ġ behind the letter."
+    },
+    {
+      "id": "remove",
+      "gloss": "remove, set apart",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "Arabic ʿazala “put aside, remove” and its forms “go apart, withdraw” show ʿ behind the letter. Scripture has no word of this root, only the name עֲזָאזֵל (Lev 16), so the origin has no words; the name lists under it."
+    }
+  ],
   "words": [
     {
       "lemma": "עזַל",
       "lang": "syc",
+      "origin": "spin",
+      "cognate_ids": [
+        "ar-spin"
+      ],
       "pos": "verb",
       "gloss": "spin",
       "stems": [
@@ -33,6 +55,49 @@
       ]
     }
   ],
-  "cognates": [],
-  "doctrine": []
+  "cognates": [
+    {
+      "id": "ar-spin",
+      "origin": "spin",
+      "lang": "ar",
+      "sounds": {
+        "ע": "ġ"
+      },
+      "form": "غَزَلَ",
+      "translit": "ġazala",
+      "gloss": "spin (cotton, flax, wool)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2255, n31798, art. غزل, form I: she spun the cotton, the flax, the wool"
+        }
+      ]
+    },
+    {
+      "id": "ar-remove",
+      "origin": "remove",
+      "lang": "ar",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "form": "عَزَلَ",
+      "translit": "ʿazala",
+      "gloss": "put apart, set aside, remove; depose",
+      "relation": "cognate",
+      "note": "Form VIII اِعْتَزَلَ ʾiʿtazala and form VI “they went apart, away, or aside; removed themselves”. The goat for עֲזָאזֵל is set apart by lot and sent away.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2036, n28981, art. عزل, form I: he put it, or set it, apart, away, or aside; removed it; separated it"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 2036, n28982, art. عزل, form VIII: he went apart, away, or aside; removed, or separated himself, from him or it"
+        }
+      ]
+    }
+  ],
+  "doctrine": [],
+  "note": "The two origins rest on Arabic alone: ġzl “spin” and ʿzl “remove”. Look for Ugaritic, Ge’ez or Old South Arabian ʿzl to confirm the second. The “remove” root has no word in scripture; the entry holds it only for the name עֲזָאזֵל, read as a reduplicated (intensive) form ʿazalzel > ʿazāzel, “entire removal”. The other analysis, עֵז “goat” + אָזַל “go away”, is recorded in the name’s note."
 }

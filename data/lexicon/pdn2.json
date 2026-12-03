@@ -3,13 +3,18 @@
   "root": "פדנא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "plough",
-  "summary": "A farm implement guided through the soil. Jesus speaks of putting one's hand to the plough and of a servant returning from ploughing.",
+  "summary": "A farm implement guided through the soil. Jesus speaks of putting one's hand to the plough and of a servant returning from ploughing. The root is פדנ, the plough and the yoke of oxen that draws it: Arabic فَدَّان has the same letters and sense, and is also a measure of ploughed land.",
   "words": [
     {
       "lemma": "פַּדָּנָא",
       "lang": "syc",
+      "root": "פדנ",
+      "sedra_root": 1450,
+      "cognate_ids": [
+        "ar-faddan"
+      ],
       "pos": "noun",
       "gloss": "plough",
       "senses": [
@@ -31,6 +36,38 @@
       ]
     }
   ],
-  "cognates": [],
-  "doctrine": []
+  "cognates": [
+    {
+      "id": "ar-faddan",
+      "lang": "ar",
+      "form": "فَدَّان",
+      "translit": "faddān",
+      "gloss": "the pair of oxen yoked to plough; the plough and its gear; a measure of land",
+      "relation": "cognate",
+      "note": "Lane gives the yoke of ploughing oxen, the plough gear (also فَدَان), and a measure of land, the ploughland a yoke of oxen works: the same sense as the Syriac plough, and the field sense the name Paddan-aram shows (שְׂדֵה אֲרָם, Hos 12:13).",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2353, n33279, فَدَّانٌ, the bull with which one ploughs; the two bulls coupled to plough; the plough gear; a quantity of land"
+        }
+      ]
+    },
+    {
+      "id": "akk-padanu",
+      "lang": "akk",
+      "form": "padānu",
+      "translit": "padānu",
+      "gloss": "path, road, way",
+      "relation": "possible",
+      "note": "The same letters, but a road, not ploughing. Offered for the first element of Paddan-aram (\"the road of Aram\"); scripture's own gloss of the place as \"the field of Aram\" (Hos 12:13) fits the plough sense better.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000049590, padānu [way] N"
+        }
+      ]
+    }
+  ],
+  "doctrine": [],
+  "note": "Root keyed פדנא after SEDRA's root 1450 (IDNA), whose final aleph is the Syriac emphatic ending, not a radical: the word's root is פדנ, given on the word, so the name Paddan (names/ppaddaan) links here. The id stays pdn2 because reviewed Peshitta occurrences (Luk 9:62, 17:7) name it; were the entry ever re-keyed to פדנ it would become pdn. Aramaic פַּדָּנָא \"plough, yoke of oxen\" in the Targums is a further cognate not yet cited from its own dictionary (CAL)."
 }

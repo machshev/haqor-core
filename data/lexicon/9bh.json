@@ -3,7 +3,7 @@
   "root": "צבה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "swollen, female gazelle",
   "summary": "Distended, describing the belly in the wording of the priest’s oath.",
   "words": [
@@ -79,6 +79,10 @@
       "bdb": [
         "r.ah.ab"
       ],
+      "cognate_ids": [
+        "ar-zaby",
+        "syc-tabya"
+      ],
       "gender": "mf",
       "senses": [
         {
@@ -135,6 +139,10 @@
       "bdb": [
         "r.ah.ac"
       ],
+      "cognate_ids": [
+        "ar-zaby",
+        "syc-tabya"
+      ],
       "gender": "f",
       "senses": [
         {
@@ -155,6 +163,54 @@
       ]
     }
   ],
-  "cognates": [],
-  "doctrine": []
+  "cognates": [
+    {
+      "id": "ar-zaby",
+      "lang": "ar",
+      "form": "ظَبْيٌ",
+      "translit": "ẓaby",
+      "gloss": "gazelle",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṯ̣"
+      },
+      "note": "The gazelle; its feminine ظَبْيَةٌ answers to צְבִיָּה. Arabic ẓ shows the older ṯ̣ behind the צ.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 1908, art. ظبى, ظَبْىٌ (n27509)",
+          "note": "“A certain animal, well known; the غَزَال [or gazelle]”"
+        },
+        {
+          "source": "lane",
+          "locator": "Book I, p. 1908, art. ظبى, ظَبْيَةٌ (n27510)",
+          "note": "fem. of ظَبْىٌ"
+        }
+      ]
+    },
+    {
+      "id": "syc-tabya",
+      "lang": "syc",
+      "form": "ܛܒܝܐ",
+      "translit": "ṭaḇyā",
+      "gloss": "gazelle, roe",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṯ̣"
+      },
+      "note": "Aramaic ṭ for the older ṯ̣, where Hebrew has צ and Arabic ẓ. Its feminine ܛܒܝܬܐ is the name Tabitha, which Luke renders Δορκάς, “gazelle” (Act 9:36).",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Classical Syriac ܛܒܝܐ (ṭaḇyā), noun: gazelle; roe, deer, buck"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Classical Syriac ܛܒܝܬܐ (ṭaḇyəṯā), noun: gazelle; roe, deer, hind"
+        }
+      ]
+    }
+  ],
+  "doctrine": [],
+  "note": "Gazelle cognates added 2026-12-03 for the Peshitta name Tabitha (ܛܒܝܬܐ, Act 9:36), whose Aramaic root טבי answers to this צבי; the name links here by root צבה. No cognate has yet been found for swelling (צָבָה, צָבֶה) or for צְבִי “splendor”, so these now count the gazelle cognates against them; whether gazelle (ṯ̣) and swell or splendor share an older root is unexamined."
 }

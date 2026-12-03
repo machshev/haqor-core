@@ -1,0 +1,71 @@
+{
+  "id": "snsn",
+  "root": "סנסנ",
+  "status": "draft",
+  "created": "2026-11-30",
+  "updated": "2026-12-03",
+  "tags": [
+    "plants"
+  ],
+  "gloss": "palm fruit stalk",
+  "summary": "סַנְסִנִּים are the stalks of a date palm that bear its fruit clusters: in the Song of Songs the beloved is a palm, and the lover will climb it and take hold of its stalks. Akkadian sissinnu, the date palm's spadix, is the same word. The town Sansannah in the Negev is named from it.",
+  "words": [
+    {
+      "lemma": "סַנְסִנִּים",
+      "bdb": [
+        "o.bw.am"
+      ],
+      "cognate_ids": [
+        "akk-sissinnu"
+      ],
+      "pos": "noun",
+      "gender": "m",
+      "gloss": "palm fruit stalk",
+      "senses": [
+        {
+          "id": "palm-fruit-stalk",
+          "gloss": "palm fruit stalk",
+          "definition": "The stalks of a date palm that bear its clusters of fruit, which one grasps after climbing the palm.",
+          "evidence": [
+            {
+              "ref": "Sng.7.9",
+              "role": "defining",
+              "note": "“I will go up the palm, I will take hold of its סַנְסִנִּים”, beside the clusters of verse 8."
+            },
+            {
+              "ref": "Sng.7.8",
+              "note": "Her stature is like a palm and her breasts like its clusters."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cognates": [
+    {
+      "id": "akk-sissinnu",
+      "lang": "akk",
+      "form": "sissinnu",
+      "translit": "sissinnu",
+      "gloss": "date-palm spadix (the fruit-bearing stalk)",
+      "relation": "cognate",
+      "note": "Akkadian has the n of *sinsinnu assimilated (ss for ns); the meaning is the same part of the date palm.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000114990, sissinnu [date-palm spadix] N",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000114990.html",
+          "note": "“date-palm spadix”; written forms sissinnu, sissinni."
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000115000, sissinnu [spadix] N",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000115000.html",
+          "note": "“spadix”; Middle Assyrian to Standard Babylonian."
+        }
+      ]
+    }
+  ],
+  "doctrine": [],
+  "note": "Renamed from snsnym (root סנסנימ) on 2026-12-03: a root key strips the plural ending, so סַנְסִנִּים is keyed סנסנ. The Haqor-Review file ot/30/7/9.json names it as `existing` and must now name snsn. The name סַנְסַנָּה Sansannah (Jos 15:31; names/sanesannaah) links here; it is a name, not a word of the entry. Hebrew verse numbers (Sng 7:9 is English 7:8). Thin: one verse. Not followed: an Aramaic סַנְסַנָּא that Wiktionary's Hebrew entry names without an entry of its own; Arabic has no snsn in Lane."
+}

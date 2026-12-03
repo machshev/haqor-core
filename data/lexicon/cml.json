@@ -1,37 +1,156 @@
 {
-  "cognates": [],
-  "created": "2026-11-20",
-  "doctrine": [],
-  "gloss": "garment",
   "id": "cml",
   "root": "שׂמל",
   "status": "draft",
-  "summary": "שִׂמְלָה denotes a garment. In Genesis 9:23 the brothers use it to cover their father.",
+  "created": "2026-11-20",
+  "updated": "2026-12-03",
   "tags": [
     "clothing"
   ],
-  "updated": "2026-11-21",
+  "gloss": "garment",
+  "summary": "שִׂמְלָה and its by-form שַׂלְמָה, the same consonants with ל and מ swapped, denote a garment, especially the outer cloak that is wrapped round the body and slept in. In Genesis 9:23 the brothers use one to cover their father; the law forbids keeping a poor man's cloak in pledge overnight, because it is his covering for sleep.",
   "words": [
     {
+      "lemma": "שִׂמְלָה",
+      "bdb": [
+        "u.bo.ab"
+      ],
+      "cognate_ids": [
+        "ar-shamla"
+      ],
+      "pos": "noun",
       "gender": "f",
       "gloss": "garment",
-      "lemma": "שִׂמְלָה",
-      "pos": "noun",
       "senses": [
         {
+          "id": "garment",
+          "gloss": "garment",
           "definition": "A garment that can be wrapped around someone as a covering.",
           "evidence": [
             {
-              "note": "Shem and Japheth lay the garment across their shoulders and use it to cover their father’s nakedness.",
               "ref": "Gen.9.23",
-              "role": "defining"
+              "role": "defining",
+              "note": "Shem and Japheth lay the garment across their shoulders and use it to cover their father’s nakedness."
             }
-          ],
-          "gloss": "garment",
-          "id": "garment"
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "שַׂלְמָה",
+      "root": "שׂלמ",
+      "bdb": [
+        "u.bo.ad"
+      ],
+      "cognate_ids": [
+        "ar-shamla"
+      ],
+      "pos": "noun",
+      "gender": "f",
+      "gloss": "garment, cloak",
+      "summary": "The same word as שִׂמְלָה with ל and מ in the other order. The two are used in the same laws: the cloak taken in pledge is שַׂלְמָה in Exodus 22:25 and Deuteronomy 24:13, שִׂמְלָה in Exodus 22:26 and Deuteronomy 24:17.",
+      "senses": [
+        {
+          "id": "salmah-cloak",
+          "gloss": "cloak",
+          "definition": "The outer garment a man wraps himself in and sleeps in, which may be taken in pledge but must be returned by sunset.",
+          "evidence": [
+            {
+              "ref": "Exo.22.25",
+              "role": "defining",
+              "note": "The neighbour's cloak taken in pledge is to be returned before the sun goes down."
+            },
+            {
+              "ref": "Deu.24.13",
+              "role": "defining",
+              "note": "Returned at sunset, so that he sleeps in his cloak."
+            },
+            {
+              "ref": "1Ki.11.29",
+              "role": "defining",
+              "note": "Jeroboam has covered himself with a new cloak."
+            },
+            {
+              "ref": "1Ki.11.30",
+              "note": "Ahijah tears that cloak into twelve pieces."
+            },
+            {
+              "ref": "Mic.2.8"
+            },
+            {
+              "ref": "Psa.104.2",
+              "note": "Yahweh wraps himself in light as in a garment."
+            }
+          ]
+        },
+        {
+          "id": "salmah-garments",
+          "gloss": "garments, clothes",
+          "definition": "Clothing in general, in the plural: what is worn, wears out, or is given and brought as goods.",
+          "evidence": [
+            {
+              "ref": "Jos.9.5",
+              "role": "defining",
+              "note": "The Gibeonites wear worn-out garments with patched sandals."
+            },
+            {
+              "ref": "Jos.9.13",
+              "note": "Their garments and sandals worn out from the length of the road."
+            },
+            {
+              "ref": "Deu.29.4",
+              "role": "defining",
+              "note": "In the wilderness their garments did not wear out."
+            },
+            {
+              "ref": "Neh.9.21",
+              "note": "Their clothes did not wear out for forty years."
+            },
+            {
+              "ref": "Job.9.31",
+              "note": "Job's own clothes would abhor him."
+            },
+            {
+              "ref": "Exo.22.8",
+              "note": "A garment among the goods whose loss is brought before God."
+            },
+            {
+              "ref": "Jos.22.8"
+            },
+            {
+              "ref": "1Ki.10.25",
+              "note": "Garments among the yearly gifts brought to Solomon."
+            },
+            {
+              "ref": "2Ch.9.24"
+            },
+            {
+              "ref": "Sng.4.11",
+              "note": "The fragrance of the bride's garments."
+            }
+          ]
         }
       ]
     }
   ],
-  "note": "Root (2026-11-21): Kept under שׂמל, with the feminine ־ָה stripped; the form שַׂלְמָה (Exo 22:8; Deu 24:13) has the same consonants swapped and belongs in the same entry."
+  "cognates": [
+    {
+      "id": "ar-shamla",
+      "lang": "ar",
+      "form": "شَمْلَة",
+      "translit": "šamla",
+      "gloss": "a wrap or mantle one wraps oneself in",
+      "relation": "cognate",
+      "note": "Arabic š answers to Hebrew שׂ. A garment one wraps round the body, as the Hebrew cloak is wrapped and slept in.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 1600, art. شمل, شَمْلَةٌ (n23046)",
+          "note": "“A [garment of the kind called] كِسَآء, with which one wraps, or inwraps, himself … with the Arabs it is a مِئْزَر [or waist-wrapper] of wool or of [goats'] hair, which one wraps round him.”"
+        }
+      ]
+    }
+  ],
+  "doctrine": [],
+  "note": "Root (2026-11-21): Kept under שׂמל, with the feminine ־ָה stripped; the form שַׂלְמָה (Exo 22:8; Deu 24:13) has the same consonants swapped and belongs in the same entry. שַׂלְמָה (2026-12-03): added as a word with its own root key שׂלמ, so the names Salma, Salmah and Salmon (names/calemaa2, calemaah, calemwon, salmaawn5) can link here. Rut 4:20 שַׂלְמָה is the name, not the garment, though the brief files the token under u.bo.ad too. Verse numbers follow the Hebrew (Exo 22:25 is English 22:26; Deu 29:4 is English 29:5). The Arabic شَمْلَة was not checked for whether Arabic also has the metathesised order."
 }
