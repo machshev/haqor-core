@@ -121,6 +121,9 @@
         {
           "stem": "piel",
           "gloss": "restrain or hold back",
+          "cognate_ids": [
+            "ar-itaqaba"
+          ],
           "senses": [
             {
               "id": "restrain-or-hold-back",
@@ -144,6 +147,9 @@
       ],
       "pos": "noun",
       "gloss": "consequence, reward, because of",
+      "cognate_ids": [
+        "ar-uqba"
+      ],
       "senses": [
         {
           "id": "consequence-or-reward",
@@ -301,6 +307,10 @@
       "lemma": "עַקֵּב",
       "pos": "verb",
       "gloss": "investigate or inquire",
+      "cognate_ids": [
+        "ar-taaqqaba",
+        "ar-aqaba"
+      ],
       "stems": [
         {
           "stem": "pael",
@@ -349,6 +359,9 @@
       "lemma": "עוּקָבָא",
       "pos": "noun",
       "gloss": "inquiry",
+      "cognate_ids": [
+        "ar-taaqqaba"
+      ],
       "senses": [
         {
           "id": "inquiry",
@@ -411,13 +424,63 @@
         },
         {
           "source": "lane",
-          "locator": "p. 2102, عُقْبَى; p. 2103, عَاقِبٌ",
-          "note": "عُقْبَى “the requital, or recompence, of an action”; عَاقِبٌ “any person or thing that comes after, or succeeds, or comes in the place of”."
-        },
+          "locator": "p. 2103, عَاقِبٌ",
+          "note": "عَاقِبٌ “any person or thing that comes after, or succeeds, or comes in the place of”."
+        }
+      ],
+      "sounds": {
+        "ע": "ʿ"
+      }
+    },
+    {
+      "id": "ar-taaqqaba",
+      "lang": "ar",
+      "form": "تَعَقَّبَ",
+      "translit": "taʿaqqaba",
+      "gloss": "follow up, search after",
+      "relation": "cognate",
+      "note": "Form V of ʿaqaba “come after, follow”: following a matter as one follows tracks.",
+      "evidence": [
         {
           "source": "lane",
-          "locator": "p. 2099, تعقّب; p. 2100, إِعْتَقَبَ",
-          "note": "تعقّب الخَبَرَ “he searched after the information repeatedly, or time after time”; اعتقب “he withheld, or detained, a thing in his possession”."
+          "locator": "p. 2099, تعقّب",
+          "note": "تعقّب الخَبَرَ “he searched after the information repeatedly, or time after time”; also of “inquiring into, or investigating” a saying, “returning to examine it”."
+        }
+      ],
+      "sounds": {
+        "ע": "ʿ"
+      }
+    },
+    {
+      "id": "ar-itaqaba",
+      "lang": "ar",
+      "form": "اِعْتَقَبَ",
+      "translit": "iʿtaqaba",
+      "gloss": "withhold, detain",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2100, إِعْتَقَبَ",
+          "note": "“He withheld, or detained, a thing in his possession”; of a seller, withholding the goods from the buyer until he receives the price."
+        }
+      ],
+      "sounds": {
+        "ע": "ʿ"
+      }
+    },
+    {
+      "id": "ar-uqba",
+      "lang": "ar",
+      "form": "عُقْبَى",
+      "translit": "ʿuqbā",
+      "gloss": "requital, recompense, end",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2102, عُقْبَى",
+          "note": "“The requital, or recompence, of an action”: what comes after it."
         }
       ],
       "sounds": {
