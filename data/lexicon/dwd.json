@@ -39,7 +39,8 @@
           ],
           "cognate_ids": [
             "akk-dadu",
-            "uga-dd-love"
+            "uga-dd-love",
+            "ar-dad"
           ]
         },
         {
@@ -57,7 +58,8 @@
           ],
           "id": "kinsman",
           "cognate_ids": [
-            "arc-doda"
+            "arc-doda",
+            "myz-dada"
           ]
         }
       ],
@@ -87,7 +89,9 @@
           "cognate_ids": [
             "uga-dd-cauldron",
             "akk-dudu",
-            "arc-duda"
+            "arc-duda",
+            "syc-dawda",
+            "myz-duda"
           ]
         },
         {
@@ -107,7 +111,7 @@
         }
       ],
       "gender": "m",
-      "summary": "The texts identify a receptacle. Its connection with love or kinship is unknown."
+      "summary": "The texts identify a receptacle. Its connection with love or kinship is unknown. Syriac and Mandaic tie the cooking pot to a verb of seething and turmoil."
     },
     {
       "lemma": "דּוּדַי",
@@ -250,7 +254,10 @@
         }
       ],
       "lang": "syc",
-      "summary": "The Syriac verb shares the spelling but its sense is distinct from the Hebrew family terms."
+      "summary": "Payne Smith calls the verb “akin to seethe” and derives from it ܕܘܕܐ, a kettle. A seething pot pictures a troubled heart. The verb therefore belongs with the Hebrew pot, not with the family terms.",
+      "cognate_ids": [
+        "myz-dud"
+      ]
     }
   ],
   "cognates": [
@@ -357,8 +364,88 @@
           "note": "“ddym pl. 1.3:III:15 … ‘mandrake’ (H. dûdāʾîm)”."
         }
       ]
+    },
+    {
+      "id": "syc-dawda",
+      "lang": "syc",
+      "form": "ܕܘܕܐ",
+      "translit": "dawdā",
+      "gloss": "kettle, great iron pot",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 84, ܕܘܕܐ rt. ܕܘܕ",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0093.jpg",
+          "note": "“a kettle, a great iron pot”, listed as a derivative of the verb ܕܘܕ."
+        }
+      ]
+    },
+    {
+      "id": "myz-duda",
+      "lang": "arc",
+      "form": "ࡃࡅࡃࡀ",
+      "translit": "duda",
+      "gloss": "cauldron",
+      "relation": "cognate",
+      "note": "Mandaic; the form is rendered in Unicode Mandaic script from the dictionary’s Latin transliteration.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 104, duda 1 (read from the OCR)",
+          "note": "“cauldron”, compared with Hebrew and Akkadian dūdu; “dudia tapin DC 43 cauldrons seethe”; “in pots and cauldrons of copper”."
+        }
+      ]
+    },
+    {
+      "id": "myz-dada",
+      "lang": "arc",
+      "form": "ࡃࡀࡃࡀ",
+      "translit": "dada",
+      "gloss": "paternal uncle",
+      "relation": "cognate",
+      "note": "Mandaic; the form is rendered in Unicode Mandaic script from the dictionary’s Latin transliteration.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "s.v. dada, dadia (read from the OCR)",
+          "note": "“dada … paternal uncle … his kinsman”; dadia “aunt, auntie, nursemaid(?)”."
+        }
+      ]
+    },
+    {
+      "id": "myz-dud",
+      "lang": "arc",
+      "form": "ࡃࡅࡃ",
+      "translit": "DUD; duda 2",
+      "gloss": "disturb; confusion, trouble, disturbance",
+      "relation": "cognate",
+      "note": "Mandaic. Drower and Macuch set the noun beside the verb root and Syriac ܕܘܕ.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "pp. 103–104, DUD and duda 2 (read from the OCR)",
+          "note": "DUD “to disturb(?), a doubtful rt. of daidia … disturbing, troublesome”; duda 2 “(cf. Syr. and DUD) confusion, trouble, disturbance. Pl. dudia”."
+        }
+      ]
+    },
+    {
+      "id": "ar-dad",
+      "lang": "ar",
+      "form": "دَدٌ",
+      "translit": "dad",
+      "gloss": "diversion, sport, play",
+      "relation": "possible",
+      "note": "Klein sets it beside דּוֹד. Arabic d matches Hebrew ד, but love and play are not the same idea.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 862, دَدٌ (arts. دد, ددو)",
+          "note": "“Diversion, sport, play, or such as is vain, or frivolous”."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The etymologies of the vessel and plant terms are uncertain. The unpointed Syriac verb of disturbance is SEDRA 663. The separate adjective 664 has no attested New Testament occurrence in the database.\n\nCognates (2026-12-03): each set of cognates goes with its own word. \"Love\": Ugaritic dd (Segert) and the Akkadian dādu \"darling\", now named on the sense. \"Pot\": Ugaritic dd \"cauldronful\" (Oracc-Ugarit), Akkadian dūdu \"metal vessel\" (Oracc) and Jewish Aramaic דּוּדָא (Jastrow). \"Uncle\": Jewish Aramaic דּוֹדָא (Jastrow). \"Mandrake\": Ugaritic ddym (Segert), in the same glossary as dd \"love\". Still open: the basket sense, and the Peshitta's \"disturb\"; Arabic دود \"worm\" (Lane p. 929) does not share any of them."
+  "note": "The etymologies of the vessel and plant terms are uncertain. The unpointed Syriac verb of disturbance is SEDRA 663. The separate adjective 664 has no attested New Testament occurrence in the database.\n\nCognates (2026-12-03): each set of cognates goes with its own word. \"Love\": Ugaritic dd (Segert) and the Akkadian dādu \"darling\", now named on the sense. \"Pot\": Ugaritic dd \"cauldronful\" (Oracc-Ugarit), Akkadian dūdu \"metal vessel\" (Oracc) and Jewish Aramaic דּוּדָא (Jastrow). \"Uncle\": Jewish Aramaic דּוֹדָא (Jastrow). \"Mandrake\": Ugaritic ddym (Segert), in the same glossary as dd \"love\". Still open: the basket sense, and the Peshitta's \"disturb\"; Arabic دود \"worm\" (Lane p. 929) does not share any of them.\n\nCognates (2026-12-03, second pass): Payne Smith (p. 84) calls the Syriac verb ܕܘܕ “akin to seethe” and lists ܕܘܕܐ “kettle” as its derivative; Mandaic has duda 1 “cauldron” (cauldrons “seethe”) beside duda 2 “trouble” and the verb DUD (Drower–Macuch). So the verb goes with the pot, and the stirred, boiling vessel is its picture. The kinship words are separate: Mandaic dada “paternal uncle”; Klein derives the love and uncle words from a nursery word dad. Arabic دَدٌ “play” (Lane) is only possible. Rejected: Klein’s Arabic miḏwad “manger”, whose ḏ would give Hebrew ז, not ד. Still open: the basket sense."
 }
