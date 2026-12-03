@@ -3,7 +3,7 @@
   "root": "נעמ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "delight",
     "favour"
@@ -44,7 +44,10 @@
         }
       ],
       "cognate_ids": [
-        "ar-naima"
+        "ar-naima",
+        "uga-nam",
+        "phn-nam",
+        "sab-nam"
       ]
     },
     {
@@ -98,7 +101,10 @@
         }
       ],
       "cognate_ids": [
-        "ar-naima"
+        "ar-naima",
+        "uga-nam",
+        "phn-nam",
+        "sab-nam"
       ]
     },
     {
@@ -132,7 +138,10 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "ar-naima"
+        "ar-naima",
+        "uga-nam",
+        "phn-nam",
+        "sab-nam"
       ]
     },
     {
@@ -158,7 +167,11 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "ar-naima",
+        "uga-nam"
+      ]
     },
     {
       "lemma": "מַנְעַמִּים",
@@ -185,7 +198,10 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "ar-naima"
+        "ar-naima",
+        "uga-nam",
+        "phn-nam",
+        "sab-nam"
       ]
     }
   ],
@@ -206,8 +222,65 @@
       "sounds": {
         "ע": "ʿ"
       }
+    },
+    {
+      "id": "uga-nam",
+      "lang": "uga",
+      "form": "𐎐𐎓𐎎",
+      "translit": "nʿm; nʿmy; nʿmn",
+      "gloss": "pleasant, handsome; loveliness; (nʿmn) a gracious one, epithet of heroes",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "Ugaritic keeps ʿ apart from ġ, so the Hebrew ע here is ʿ. Segert compares nʿmn with the נִטְעֵי נַעֲמָנִים of Isa 17:10.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 194, §93 Glossary, nʿm, nʿmy, nʿmn (read from the OCR)",
+          "note": "nʿm “pleasant” (KTU 1.10:II:16; 1.23:23; H. nāʿīm, Arab. naʿim); nʿm “loveliness” (1.3:III:31; cf. H. nōʿam); nʿmy “loveliness, lovely place” (1.6:II:19); nʿmn /naʿman-/ “(a) gracious (person)”, epithet of heroes (1.15:I:15; 1.17:VI:45; cf. H. niṭʿê naʿămānîm)."
+        },
+        {
+          "source": "oracc-ugarit",
+          "locator": "nʿm [handsome] AJ, x000002000"
+        }
+      ]
+    },
+    {
+      "id": "phn-nam",
+      "lang": "phn",
+      "form": "𐤍𐤏𐤌",
+      "translit": "nʿm",
+      "gloss": "be good, pleasing; (noun) the good, excellence, good things, prosperity; (adj.) good, excellent",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "pp. 329–330, N-ʿ-M I, NʿM II, NʿM III (read from the OCR)",
+          "note": "N-ʿ-M I “v. qal BE GOOD, PLEASING”, IRT 901 lybythi … nema “she was pleasing to me” (cf. 2 Sam 1:26); NʿM II “THE GOOD … EXCELLENCE … GOOD THINGS, BENEFACTION … PROSPERITY” (KAI 19, 26, 10); NʿM III “adj. GOOD, EXCELLENT”, sm nʿm “my good name” (KAI 18)."
+        }
+      ]
+    },
+    {
+      "id": "sab-nam",
+      "lang": "sem",
+      "form": "𐩬𐩲𐩣",
+      "translit": "nʿm; nʿmtm",
+      "gloss": "please, be pleasant, go well; (noun) sweet incense; prosperity, happiness",
+      "relation": "cognate",
+      "note": "Sabaic.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 308, NʿM (read from the OCR)",
+          "note": "“PLEASE, BE PLEASANT; Impersonally, GO WELL”; adj. nʿmtm “GOOD, VALID, STANDARD (of coins)”; s nʿm “SWEET INCENSE” (C683); s nʿmtm “PROSPERITY, HAPPINESS” (J563/7)."
+        }
+      ],
+      "sounds": {
+        "ע": "ʿ"
+      }
     }
   ],
   "doctrine": [],
-  "note": "The musical use of pleasant fits the ordinary adjective. Isaiah 17:10 leaves the precise identity of the pleasant plants unstated. The town called Naamah has not been identified here as the home of Zophar."
+  "note": "The musical use of pleasant fits the ordinary adjective. Isaiah 17:10 leaves the precise identity of the pleasant plants unstated. The town called Naamah has not been identified here as the home of Zophar. Cognates (2026-12-03): Ugaritic nʿm “pleasant”, nʿmy “loveliness”, nʿmn “gracious one” (Segert p. 194), Phoenician nʿm “be good, pleasing; good things, prosperity” (Krahmalkov pp. 329–330) and Sabaic nʿm “be pleasant, go well; sweet incense, prosperity” (Biella p. 308) added. Ugaritic nʿmn and Arabic نَعِمَ are named on נַעֲמָן. No Syriac (SEDRA has no root ܢܥܡ besides the name Naaman), Mandaic or Ge'ez form was found."
 }

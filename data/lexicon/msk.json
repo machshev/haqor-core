@@ -2,7 +2,7 @@
   "id": "msk",
   "root": "מסכ",
   "status": "draft",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "gloss": "mixture, mixed drink",
   "summary": "Wisdom mixes wine before inviting guests to drink. A mixture is also prepared in the cup of judgment.",
   "words": [
@@ -28,7 +28,9 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "arc-mix"
+        "arc-mix",
+        "uga-msk",
+        "mand-mzg"
       ]
     },
     {
@@ -58,7 +60,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-mix"
+        "arc-mix",
+        "uga-msk",
+        "mand-mzg"
       ]
     },
     {
@@ -82,11 +86,13 @@
         }
       ],
       "cognate_ids": [
-        "arc-mix"
+        "arc-mix",
+        "uga-msk",
+        "mand-mzg"
       ]
     }
   ],
-  "note": "Compare Aramaic מזג for mixing wine. The consonants differ. The words for poverty belong to misken, with Akkadian muškēnu.",
+  "note": "Compare Aramaic מזג for mixing wine. The consonants differ. The words for poverty belong to misken, with Akkadian muškēnu. Cognates (2026-12-03): Ugaritic msk “mixed wine” and mmskn “mixing bowl” (Segert; Oracc) added as a regular cognate on every word, and Mandaic MZG “mix, temper” (Drower–Macuch p. 264) as possible, with the same z as the Aramaic. Syriac ܡܙܓ (SEDRA root MZG) is the same z-form and was not added.",
   "created": "2026-11-19",
   "cognates": [
     {
@@ -100,6 +106,47 @@
         {
           "source": "jastrow-1903",
           "locator": "s.v. מְזַג, Targum Proverbs 9:2 and Eruvin 54a"
+        }
+      ]
+    },
+    {
+      "id": "uga-msk",
+      "lang": "uga",
+      "form": "𐎎𐎒𐎋",
+      "translit": "msk; mmskn",
+      "gloss": "mixed wine; (mmskn) mixing bowl, earthenware bowl",
+      "relation": "cognate",
+      "note": "The same consonants as the Hebrew, and the same use for wine. mmskn is the Hebrew מִמְסָךְ pattern with the -n ending.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "§61.1, KTU 1.19:IV:61 (read from the OCR)",
+          "note": "tsqy.msk.hwt “she imbues/gives him (with) mixed wine (to drink)”."
+        },
+        {
+          "source": "segert-1984",
+          "locator": "p. 44, §43 word-formation table, mmskn (read from the OCR)",
+          "note": "mmskn “mixing bowl” (cf. H. mimsak)."
+        },
+        {
+          "source": "oracc-ugarit",
+          "locator": "mmskn [earthenware bowl] N, x000001250"
+        }
+      ]
+    },
+    {
+      "id": "mand-mzg",
+      "lang": "arc",
+      "form": "ࡌࡆࡂ",
+      "translit": "mzg; mziga",
+      "gloss": "mix, mingle, blend, temper; (mziga) mixed",
+      "relation": "possible",
+      "note": "Mandaic. Like the Aramaic מְזַג it has z where Hebrew has s, so it is possible only; kuba mziga is “a mixed cup (of wine and water)”.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 264, MZG and mziga 1 (read from the OCR)",
+          "note": "“MZG … to mix, mingle, blend, combine, compound, temper”; mazga (read -ia) agania Gs 30:21 “they mix cups (: potions)”; kuba mziga DC 6 “a mixed cup (i.e. a cup of wine and water)”."
         }
       ]
     }

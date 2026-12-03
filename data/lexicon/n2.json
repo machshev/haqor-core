@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "נא",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "tags": [
     "grammar",
     "request",
@@ -611,7 +611,10 @@
             ]
           }
         ]
-      }
+      },
+      "cognate_ids": [
+        "syc-ne"
+      ]
     },
     {
       "lemma": "נָא",
@@ -633,6 +636,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-nia",
+        "gez-naat"
       ]
     }
   ],
@@ -672,6 +679,48 @@
           "locator": "Assyrian Neo-Aramaic ܢܐ",
           "url": "https://en.wiktionary.org/wiki/%DC%A2%DC%90",
           "note": "\"please; if you please\"; \"learned borrowing from Classical Syriac\"; compares Hebrew נָא."
+        }
+      ]
+    },
+    {
+      "id": "ar-nia",
+      "lang": "ar",
+      "form": "نِىْءٌ",
+      "translit": "nīʾ; nāʾa, yanīʾu",
+      "gloss": "flesh meat insufficiently cooked, raw; (verb) be undercooked, untouched by fire",
+      "relation": "cognate",
+      "note": "Root نيأ. Used of meat as the Hebrew is of the Passover lamb (Exo 12:9), against what is cooked.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2869, root نيأ, نِىْءٌ (n40772)",
+          "note": "“Flesh meat &c. insufficiently cooked: (S, K:) or untouched by fire; [i. e., raw]. (L.)”"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 2869, root نيأ, نَآءَ (n40770)",
+          "note": "“It (flesh meat, &c.) was not, or did not become, sufficiently cooked … or it was untouched by fire; [i. e., raw].”"
+        }
+      ]
+    },
+    {
+      "id": "gez-naat",
+      "lang": "gez",
+      "form": "ናእት",
+      "translit": "naʾǝt",
+      "gloss": "unleavened bread",
+      "relation": "possible",
+      "note": "Dillmann derives it from an unused root ኔአ “was not well cooked, raw, of meat”, which he gives from the Arabic. The Ge'ez word itself means bread made without leaven (it renders מַצּוֹת in Exo 12:8), so the tie to “raw” rests on that derivation.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "col. 679, ኔአ and ናእት (read from the OCR; DillmannData TEI entry ኔአ)",
+          "note": "“rad. inus., e. q. نَاءَ non bene coctus, crudus fuit, de carne. Hinc ናእት subst. … panis infermentatus … vel azymus”, Ex. 12, 8; 29, 2; Lev. 2, 4."
+        },
+        {
+          "source": "leslau-1958",
+          "locator": "p. 32, נא “raw flesh” (read from the OCR)",
+          "note": "Hebrew “raw flesh”; Ge'ez naʾat “unleavened bread”."
         }
       ]
     }
@@ -738,5 +787,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13 for Num 10:31 (אַל־נָא תַּעֲזֹב אֹתָנוּ). Root investigation, as asked: (1) Hebrew: no verb or noun of these letters gives a sense the particle could grow from, as עַל from עלה. נאה \"be fitting\" (נָאוֶה) has no use that bridges to a request; נוא, the hiphil \"hinder, frustrate\" (Num 30:6; 32:7; Psa 33:10), is the opposite of asking. (2) Cognates: Wiktionary's Hebrew entry sets נָא under נ־ו־א and calls Arabic نِيَّة \"intention\" probably related, but that word is from نوى, whose third radical is y, not ʾ, and Hebrew נוא does not mean \"intend\"; rejected. Ge'ez naʿā \"come!\" (a lead from another lexicon) has an ʿ the Hebrew lacks; not followed. Lane's ن article notes only a redundant final نّ in verse; Lane does not describe the Arabic energic -an(na) in a citable place found here. Akkadian enna, inanna \"now\" (Oracc atae x000015470) were considered for the English \"now\" but scripture's use is a request, not a time (עַתָּה is added where a time is meant), so not recorded. The one trace is the Ugaritic energic -n(a) on the same wishing forms (Segert §54.23, p. 62, table, whose Hebrew column has \"-na (-nna) (?)\"); kept as possible. (3) Aramaic/Syriac: Biblical Aramaic has no counterpart; Jastrow's Aramaic נָא is \"I\" (= אֲנָא), another word; Syriac ܢܹܐ is from Wiktionary only (Payne Smith and SEDRA not checked; SEDRA's lexeme table has no ܢܐ). So no root is viable and the entry is keyed by its own consonants. Segert's page is read from the OCR's running heads (the table falls between the heads for pp. 62 and 64). Left out: נָא \"raw\" (Exo 12:9, n.df.ab), filed under ניא and matching Arabic نِيء \"raw\" (Wiktionary), another root; its key is left unclaimed. The corpus files every נָא token under both n.ab.aa and n.df.ab by spelling, so n.ab.aa's 405 tokens include Exo 12:9's adjective; the particle has 404. נֹא \"No, Thebes\" (n.ab.ac) is a place and another word. BDB's redirect keys n.ab.ab (see ניא) and a.ee.ad (אָנָּה, see אָנָּא) have no tokens and are left unclaimed. BDB files אָנָּא (a.ea.as) beside אָן, with the database root אמר from its page section; it is kept here as אָהּ + נָא, read from its form. Senses are illustrated, not exhaustive. Open leads: Payne Smith and Brockelmann for Syriac ܢܐ; Leslau for Ge'ez; DULAT and Huehnergard on the Ugaritic energic; a grammar on the Hebrew energic nun (-ennu) as kin of the particle. The Syriac particle is known only from Wiktionary's Assyrian Neo-Aramaic entry; no Syriac dictionary has been checked."
+  "note": "Drafted 2026-11-13 for Num 10:31 (אַל־נָא תַּעֲזֹב אֹתָנוּ). Root investigation, as asked: (1) Hebrew: no verb or noun of these letters gives a sense the particle could grow from, as עַל from עלה. נאה \"be fitting\" (נָאוֶה) has no use that bridges to a request; נוא, the hiphil \"hinder, frustrate\" (Num 30:6; 32:7; Psa 33:10), is the opposite of asking. (2) Cognates: Wiktionary's Hebrew entry sets נָא under נ־ו־א and calls Arabic نِيَّة \"intention\" probably related, but that word is from نوى, whose third radical is y, not ʾ, and Hebrew נוא does not mean \"intend\"; rejected. Ge'ez naʿā \"come!\" (a lead from another lexicon) has an ʿ the Hebrew lacks; not followed. Lane's ن article notes only a redundant final نّ in verse; Lane does not describe the Arabic energic -an(na) in a citable place found here. Akkadian enna, inanna \"now\" (Oracc atae x000015470) were considered for the English \"now\" but scripture's use is a request, not a time (עַתָּה is added where a time is meant), so not recorded. The one trace is the Ugaritic energic -n(a) on the same wishing forms (Segert §54.23, p. 62, table, whose Hebrew column has \"-na (-nna) (?)\"); kept as possible. (3) Aramaic/Syriac: Biblical Aramaic has no counterpart; Jastrow's Aramaic נָא is \"I\" (= אֲנָא), another word; Syriac ܢܹܐ is from Wiktionary only (Payne Smith and SEDRA not checked; SEDRA's lexeme table has no ܢܐ). So no root is viable and the entry is keyed by its own consonants. Segert's page is read from the OCR's running heads (the table falls between the heads for pp. 62 and 64). Left out: נָא \"raw\" (Exo 12:9, n.df.ab), filed under ניא and matching Arabic نِيء \"raw\" (Wiktionary), another root; its key is left unclaimed. The corpus files every נָא token under both n.ab.aa and n.df.ab by spelling, so n.ab.aa's 405 tokens include Exo 12:9's adjective; the particle has 404. נֹא \"No, Thebes\" (n.ab.ac) is a place and another word. BDB's redirect keys n.ab.ab (see ניא) and a.ee.ad (אָנָּה, see אָנָּא) have no tokens and are left unclaimed. BDB files אָנָּא (a.ea.as) beside אָן, with the database root אמר from its page section; it is kept here as אָהּ + נָא, read from its form. Senses are illustrated, not exhaustive. Open leads: Payne Smith and Brockelmann for Syriac ܢܐ; Leslau for Ge'ez; DULAT and Huehnergard on the Ugaritic energic; a grammar on the Hebrew energic nun (-ennu) as kin of the particle. The Syriac particle is known only from Wiktionary's Assyrian Neo-Aramaic entry; no Syriac dictionary has been checked. Cognates (2026-12-03): Arabic نِىْءٌ “raw, undercooked meat” (Lane p. 2869) added as a cognate on נָא “raw”, and Ge'ez ናእት “unleavened bread” (Dillmann col. 679; Leslau 1958 p. 32) as possible, through Dillmann’s unused root “be raw”. Syriac ܢܹܐ “please” is now named on אָנָּא as well. No further cognate of the particle was found: Jastrow’s נָא and אָנָּא “I pray” are Mishnaic Hebrew. The Arabic now counts against the particle and אָנָּא in lexicon-support: rightly, since נָא “raw” is a homograph of another root (ניא, BDB n.df.ab), and moving it to an entry of its own would end that."
 }
