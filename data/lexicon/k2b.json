@@ -41,7 +41,8 @@
       ],
       "cognate_ids": [
         "arc-pain",
-        "ar-kaiba"
+        "ar-kaiba",
+        "mand-kib"
       ]
     },
     {
@@ -49,7 +50,8 @@
       "pos": "verb",
       "gloss": "ache, inflict pain",
       "cognate_ids": [
-        "arc-pain"
+        "arc-pain",
+        "mand-kib"
       ],
       "bdb": [
         "k.ac.aa"
@@ -112,7 +114,8 @@
       "gloss": "pain, grief",
       "cognate_ids": [
         "arc-pain",
-        "ar-kaiba"
+        "ar-kaiba",
+        "mand-kib"
       ],
       "bdb": [
         "k.ac.ab"
@@ -142,7 +145,8 @@
       "lang": "syc",
       "cognate_ids": [
         "arc-pain",
-        "ar-kaiba"
+        "ar-kaiba",
+        "mand-kib"
       ],
       "stems": [
         {
@@ -170,7 +174,8 @@
       "gloss": "pain, illness",
       "lang": "syc",
       "cognate_ids": [
-        "arc-pain"
+        "arc-pain",
+        "mand-kib"
       ],
       "senses": [
         {
@@ -196,7 +201,8 @@
       "gloss": "painful",
       "lang": "syc",
       "cognate_ids": [
-        "arc-pain"
+        "arc-pain",
+        "mand-kib"
       ],
       "senses": [
         {
@@ -218,7 +224,8 @@
       "gloss": "afflicted",
       "lang": "syc",
       "cognate_ids": [
-        "arc-pain"
+        "arc-pain",
+        "mand-kib"
       ],
       "senses": [
         {
@@ -236,7 +243,7 @@
     }
   ],
   "doctrine": [],
-  "note": "SEDRA lexemes 1453–1456 distinguish the Syriac verb, noun and two adjectives. Matthew applies the bearing of infirmities in Isaiah to Jesus’ healings.",
+  "note": "SEDRA lexemes 1453–1456 distinguish the Syriac verb, noun and two adjectives. Matthew applies the bearing of infirmities in Isaiah to Jesus’ healings. Cognates (2026-12-03): Mandaic KIB “pain, afflict” and kiba “pain, sickness, sore” (Drower–Macuch p. 211) added, on every word.",
   "cognates": [
     {
       "id": "arc-pain",
@@ -269,6 +276,22 @@
         {
           "source": "anderson-moser-2024",
           "locator": "SEM001190 kʾb [grieve] V, ARB031457 kay^iba [sad]"
+        }
+      ]
+    },
+    {
+      "id": "mand-kib",
+      "lang": "arc",
+      "form": "ࡊࡉࡁ",
+      "translit": "kib, kab, kub; kiba",
+      "gloss": "pain, hurt, afflict, ache; (kiba) pain, affliction, sickness, disease, sore",
+      "relation": "cognate",
+      "note": "Mandaic. The verb covers both suffering pain and causing it (pael “afflict”), and the noun both pain and the sickness or sore that brings it, the range of the Hebrew and Syriac words.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 211, KIB, KAB, KUB and kiba (read from the OCR)",
+          "note": "“KIB, KAB, KUB … to pain, hurt, afflict, ache, be bent with pain”; urišia nikublh AM 52:5 “and his head will pain him”; pael mkaibia umasklia lpagrai DC 40:855 “they afflict and injure my body”; kiba “pain, affliction, suffering, sickness, disease, sore”, kib riša “headache”."
         }
       ]
     }
