@@ -3,7 +3,7 @@
   "root": "ערה",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "strip bare",
   "summary": "To expose or strip bare.",
   "words": [
@@ -25,6 +25,9 @@
               "ref": "Psa.52.4",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "uga-yr"
           ]
         }
       ]
@@ -67,6 +70,11 @@
                   "ref": "Hab.3.13",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-ariya",
+                "akk-eru",
+                "uga-ryt"
               ]
             }
           ]
@@ -90,6 +98,9 @@
               "ref": "Isa.19.7",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-ariya"
           ]
         }
       ],
@@ -116,6 +127,12 @@
               "ref": "Gen.9.23",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-ariya",
+            "akk-eru",
+            "uga-ryt",
+            "arc-iriyta"
           ]
         }
       ],
@@ -142,6 +159,12 @@
               "ref": "Ezk.16.22",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-ariya",
+            "akk-eru",
+            "uga-ryt",
+            "arc-iriyta"
           ]
         }
       ],
@@ -164,6 +187,9 @@
               "ref": "1Ki.7.36",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-ariya"
           ]
         }
       ],
@@ -188,6 +214,9 @@
               "ref": "Ezr.4.14",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-iriyta"
           ]
         }
       ]
@@ -199,8 +228,8 @@
       "lang": "ar",
       "form": "عَرِيَ",
       "translit": "ʿariya",
-      "gloss": "be naked, bare",
-      "relation": "possible",
+      "gloss": "be naked, bare; (ʿarāʾ) an open tract with nothing to hide in it",
+      "relation": "cognate",
       "sounds": {
         "ע": "ʿ"
       },
@@ -209,9 +238,102 @@
           "source": "lane",
           "locator": "pp. 2029–2030",
           "note": "عَرِيَ, be or become naked or bare; the Arabic sense parallels stripping bare."
+        },
+        {
+          "source": "lane",
+          "locator": "p. 2030, عَرَآءٌ (n28901)",
+          "note": "“Nakedness, or bareness”; “A wide, or spacious, place or tract of land, in which is nothing that hides, or conceals”."
+        },
+        {
+          "source": "lane",
+          "locator": "p. 2030, المَعْرَى (n28904)",
+          "note": "The plural مَعَارٍ “signifies also Places that do not give growth to plants, or herbage”."
+        }
+      ]
+    },
+    {
+      "id": "akk-eru",
+      "lang": "akk",
+      "form": "erû",
+      "translit": "erû; ūru, erûtu",
+      "gloss": "be(come) naked, strip bare, be(come) empty; (ūru, erûtu) nakedness",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000094660, erû [be(come) naked] V",
+          "note": "Meanings: be(come) empty; strip bare."
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000074060, ūru [nakedness] N",
+          "note": "Meanings: nakedness; pudenda."
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000066900, erûtu [nakedness] N",
+          "note": "Meaning: nakedness (Old Babylonian)."
+        }
+      ]
+    },
+    {
+      "id": "uga-ryt",
+      "lang": "uga",
+      "form": "𐎓𐎗𐎊𐎚",
+      "translit": "ʿryt",
+      "gloss": "naked, laid bare (fem.)",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 197, §93 Glossary, ʿryt, KTU 2.38:25",
+          "note": "“ʿryt fem. 2.38:25 = 86.41 “naked, laid bare” (cf. H. ʿæryā “nakedness”)”."
+        },
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000004550, ʿry [be(come) naked] V; form ʿryt",
+          "note": "Sense in the text: “be(come) unrigged” (of a ship)."
+        }
+      ]
+    },
+    {
+      "id": "uga-yr",
+      "lang": "uga",
+      "form": "𐎊𐎓𐎗",
+      "translit": "yʿr",
+      "gloss": "razor",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "Formed with a y- prefix where the Hebrew noun has t-.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 188, §93 Glossary, yʿr, KTU 1.5:VI:18",
+          "note": "“yʿr 1.5:VI:18 = 87.3 “razor” (cf. H. táʿar)”."
+        }
+      ]
+    },
+    {
+      "id": "arc-iriyta",
+      "lang": "arc",
+      "form": "עִירִיתָא",
+      "translit": "ʿîrîtāʾ, ʿeryetāʾ",
+      "gloss": "nakedness, shame",
+      "relation": "cognate",
+      "note": "Jewish Aramaic; the Targums render Hebrew עֶרְוָה with it.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עִירִיתָא, Targum Onqelos Genesis 9:22 and Leviticus 18:7; Targum Exodus 28:42",
+          "note": "“= h. עֶרְוָה, עֶרְיָה, nakedness, shame. Targ. Ex. XXVIII, 42. Targ. O. Gen. IX, 22, sq. … (oth. ed. a. Y. עֶרְיְ׳). Targ. O. Lev. XVIII, 7”."
         }
       ]
     }
   ],
-  "note": "Drafted for Psalm 37 coverage."
+  "note": "Drafted for Psalm 37 coverage. Cognates (2026-12-03): added Akkadian erû “strip bare” with ūru, erûtu “nakedness” (Oracc), Ugaritic ʿryt “naked, laid bare” (Segert p. 197; Oracc), Ugaritic yʿr “razor” (Segert p. 188) for תַּעַר, and Jewish Aramaic עִירִיתָא “nakedness, shame” (Jastrow, Targums); Arabic ʿariya raised to cognate and named, its ʿarāʾ “open bare tract” on the bare-ground nouns. Mandaic artil and Syriac ʿarṭelāʾ “naked” are a different root (ʿrṭl) and were not added."
 }

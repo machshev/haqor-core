@@ -3,7 +3,7 @@
   "root": "חרג",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "movement",
     "fear"
@@ -33,6 +33,10 @@
                   "to": "Psa.18.46",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-kharaja",
+                "ar-hariya"
               ]
             }
           ]
@@ -57,8 +61,27 @@
       "sounds": {
         "ח": "ḫ"
       }
+    },
+    {
+      "id": "ar-hariya",
+      "lang": "ar",
+      "form": "حَرِجَ",
+      "translit": "ḥarija",
+      "gloss": "be strait, contracted; be unable to move for fear; betake oneself (to someone) for protection from a strait",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "Shares the fear and the refuge of the Hebrew, not its outward movement; the Hebrew ח could stand for either ḥ or ḫ, so this and ḫaraja are two candidates behind one spelling.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 542, حَرِجَ (n7562)",
+          "note": "“His bosom became strait, or contracted”; “He became disquieted, and contracted in bosom”; “He looked, and was unable to move from his place by reason of fear and rage”; حَرِجَ إِلَيْهِ “He betook himself, or had recourse, to him, or it, for protection from a strait, or difficulty”."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "Arabic ḫaraja supports the possibility of outward movement; fear comes from the Hebrew context. With only one biblical use, the relative force of movement and trembling remains uncertain (compare 2Sa.22.46)."
+  "note": "Arabic ḫaraja supports the possibility of outward movement; fear comes from the Hebrew context. With only one biblical use, the relative force of movement and trembling remains uncertain (compare 2Sa.22.46). Cognates (2026-12-03): Arabic ḫaraja “go out” is now named on the verb, and Arabic ḥarija “be straitened; be unable to move for fear” (Lane p. 542) added as possible. No Aramaic, Syriac, Mandaic or Ugaritic verb of this root with a matching sense was found (Mandaic HRG “rub, grate”, Drower–Macuch, does not match)."
 }

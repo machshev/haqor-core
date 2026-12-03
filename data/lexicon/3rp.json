@@ -3,7 +3,7 @@
   "root": "ערפ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "tags": [
     "weather",
     "darkness",
@@ -36,6 +36,11 @@
             {
               "ref": "Job.38.9"
             }
+          ],
+          "cognate_ids": [
+            "akk-urpu",
+            "uga-rpt",
+            "mand-arpila"
           ]
         }
       ],
@@ -58,6 +63,10 @@
               "ref": "Isa.5.30",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "uga-rpt",
+            "mand-arpila"
           ]
         }
       ],
@@ -108,6 +117,9 @@
                 {
                   "ref": "Hos.10.2"
                 }
+              ],
+              "cognate_ids": [
+                "arc-araf"
               ]
             }
           ]
@@ -159,7 +171,8 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "ar-urf"
+        "ar-urf",
+        "akk-aruppu"
       ]
     },
     {
@@ -220,6 +233,11 @@
           ],
           "kin": [
             "thick-cloud-deep-gloom"
+          ],
+          "cognate_ids": [
+            "akk-urpu",
+            "uga-rpt",
+            "mand-arpila"
           ]
         }
       ]
@@ -259,8 +277,74 @@
       "sounds": {
         "ע": "ʿ"
       }
+    },
+    {
+      "id": "uga-rpt",
+      "lang": "uga",
+      "form": "𐎓𐎗𐎔𐎚",
+      "translit": "ʿrpt",
+      "gloss": "cloud(s)",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 197, §93 Glossary, ʿrpt",
+          "note": "“ʿrpt “cloud(s)” (Akkad. urpu, pl. urpāti “cloud(s)”; cf. H. ʿărāpæl “darkness,” Syr. ʿarpelā “dark cloud”; cf. H. rōkēb bā-ʿărābōt Ps 68:5)”; Baal is rkb ʿrpt “Rider on the cloud(s)”, KTU 1.10:III:34–37."
+        }
+      ]
+    },
+    {
+      "id": "mand-arpila",
+      "lang": "arc",
+      "form": "ࡀࡓࡐࡉࡋࡀ",
+      "translit": "arpila",
+      "gloss": "cloud, darkness, mildew on plants",
+      "relation": "cognate",
+      "note": "Mandaic. The plural arpilia g-hšuka “clouds of darkness” matches the Hebrew pairing of עֲרָפֶל with darkness.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 38, arpila (read from the OCR)",
+          "note": "“arpila … with aphaeresis rpila (s.v.) cloud, darkness, mildew on plants”; arpilia g-hšuka Jb 99:4, 223:9, Gy 301:4 “clouds of darkness”; arpila sumaqtia AM 208:6 “a reddish cloud”."
+        }
+      ]
+    },
+    {
+      "id": "arc-araf",
+      "lang": "arc",
+      "form": "עֲרַף",
+      "translit": "ʿăraf",
+      "gloss": "break the neck (of the heifer)",
+      "relation": "cognate",
+      "note": "Jewish Babylonian Aramaic, of the rite of Deuteronomy 21.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עֲרַף, Talmud Sotah 46a",
+          "note": "“to break the neck of the heifer. Sot. 46ᵃ הכי נמי דלא עַרְפִינָן is it really so that we do not perform the ceremony”."
+        }
+      ]
+    },
+    {
+      "id": "akk-aruppu",
+      "lang": "akk",
+      "form": "aruppu",
+      "translit": "aruppu",
+      "gloss": "a part of the neck",
+      "relation": "possible",
+      "note": "Attested once (Seleucid); the exact part is not defined.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000085050, aruppu [(a part of the neck)] N",
+          "note": "Meaning: (a part of the neck); Seleucid."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The Akkadian cloud word offers a possible parallel for the shorter Hebrew noun. The formation of the longer עֲרָפֶל and its relationship to the verb for dripping remain uncertain.\n\nThe Arabic mane word names the hair along the neck and offers a possible comparison. The Hebrew noun itself designates the back of the neck.\n\nMerged from `arafel`, `oreph` on 2026-11-20: one root, one entry."
+  "note": "The Akkadian cloud word offers a possible parallel for the shorter Hebrew noun. The formation of the longer עֲרָפֶל and its relationship to the verb for dripping remain uncertain.\n\nThe Arabic mane word names the hair along the neck and offers a possible comparison. The Hebrew noun itself designates the back of the neck.\n\nMerged from `arafel`, `oreph` on 2026-11-20: one root, one entry. Cognates (2026-12-03): added Ugaritic ʿrpt “cloud(s)” (Segert p. 197), Mandaic arpila “cloud, darkness” (Drower–Macuch p. 38) and Jewish Aramaic עֲרַף “break the neck” (Jastrow, Sotah 46a), with Akkadian aruppu “a part of the neck” as possible; Akkadian urpu is now named on עֲרָפֶל too. No cognate was found for the sense “drip”; Arabic ʿarafa “know” and ġarafa “ladle out” (Lane pp. 2013, 2249) do not share the Hebrew senses."
 }
