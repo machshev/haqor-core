@@ -3,7 +3,7 @@
   "root": "גדה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "kid, young goat, riverbank, young she-goat",
   "summary": "A young goat. Rebekah asks Jacob to fetch two kids from the flock, and Judah promises Tamar a kid. The land along the edge of a river. The Jordan overflows its banks at harvest and again fills them after the priests leave its bed.",
   "words": [
@@ -38,6 +38,10 @@
               "ref": "Gen.38.23",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "uga-gdy",
+            "arc-gadya"
           ]
         }
       ],
@@ -94,6 +98,35 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-gdy",
+      "lang": "uga",
+      "form": "gdy",
+      "translit": "gdy",
+      "gloss": "kid",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "gdy[kid]N x000000310"
+        }
+      ]
+    },
+    {
+      "id": "arc-gadya",
+      "lang": "arc",
+      "form": "gadyā",
+      "translit": "gadyā",
+      "gloss": "kid",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-3-380-1 (kid)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

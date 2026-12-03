@@ -3,7 +3,7 @@
   "root": "כרכ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "mantle, wrap",
   "summary": "An outer garment worn as part of Mordecai’s royal attire. The account describes it as made of fine linen and purple.",
   "words": [
@@ -24,6 +24,9 @@
               "ref": "Est.8.15",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-krak"
           ]
         }
       ],
@@ -77,6 +80,9 @@
                   "ref": "Mat.27.59",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-krak"
               ]
             }
           ]
@@ -102,6 +108,9 @@
               "ref": "Luk.19.19",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-karka"
           ]
         }
       ]
@@ -127,6 +136,35 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-krak",
+      "lang": "arc",
+      "form": "krak",
+      "translit": "krak",
+      "gloss": "wind, wrap",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-10-140-1 (wind, wrap)"
+        }
+      ]
+    },
+    {
+      "id": "arc-karka",
+      "lang": "arc",
+      "form": "karkā",
+      "translit": "karkā",
+      "gloss": "city, town",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-19-150-2 (city, town)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

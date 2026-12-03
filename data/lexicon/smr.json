@@ -24,6 +24,9 @@
               "ref": "1Ch.22.3",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mt-musmar"
           ]
         }
       ]
@@ -80,7 +83,23 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mt-musmar",
+      "lang": "sem",
+      "form": "musmar",
+      "translit": "musmar",
+      "gloss": "a nail",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "musmar (5200a381e36f237988000396)"
+        }
+      ],
+      "note": "Maltese."
+    }
+  ],
   "doctrine": [],
-  "updated": "2026-11-30"
+  "updated": "2026-12-03"
 }

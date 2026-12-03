@@ -3,7 +3,7 @@
   "root": "שחר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "tags": [
     "time-light"
   ],
@@ -33,6 +33,9 @@
             {
               "ref": "Hos.6.3"
             }
+          ],
+          "cognate_ids": [
+            "uga-shr"
           ]
         }
       ],
@@ -89,6 +92,9 @@
                   "ref": "Job.30.30",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-shir"
               ]
             }
           ]
@@ -115,6 +121,9 @@
             {
               "ref": "Job.30.30"
             }
+          ],
+          "cognate_ids": [
+            "arc-shir"
           ]
         }
       ],
@@ -159,6 +168,9 @@
               "ref": "Job.3.9",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "uga-shr"
           ]
         }
       ],
@@ -203,6 +215,9 @@
               "ref": "Psa.110.3",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "uga-shr"
           ]
         }
       ],
@@ -226,6 +241,9 @@
                   "ref": "Isa.47.11",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "uga-shr"
               ]
             }
           ]
@@ -295,7 +313,40 @@
       "summary": "The connection between this Syriac use and the root's other senses is unclear."
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-shr",
+      "lang": "uga",
+      "form": "šḥr",
+      "translit": "šḥr",
+      "gloss": "dawn",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "šḥr[dawn]N x000003650"
+        }
+      ],
+      "sounds": {
+        "ח": "ḥ",
+        "ש": "š"
+      }
+    },
+    {
+      "id": "arc-shir",
+      "lang": "arc",
+      "form": "šχīr",
+      "translit": "šḥīr",
+      "gloss": "black",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-15-650-2 (black)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The personal names filed under this spelling receive separate name entries where needed. The black and dawn senses are retained together by the corpus spelling. Added all nonzero brief keys; the three proper names receive separate files below."
 }

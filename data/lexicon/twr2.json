@@ -3,7 +3,7 @@
   "root": "תורא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "ox",
   "summary": "A large animal slaughtered in preparation for the king’s feast.",
   "words": [
@@ -22,11 +22,29 @@
               "ref": "Mat.22.4",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-tawra"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-tawra",
+      "lang": "arc",
+      "form": "tawrā",
+      "translit": "tawrā",
+      "gloss": "ox",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-3-220-1 (ox)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

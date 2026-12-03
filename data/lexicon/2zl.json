@@ -3,7 +3,7 @@
   "root": "אזל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "be gone",
   "summary": "To be spent or exhausted. Yahweh sees that the strength of his people has failed.",
   "words": [
@@ -64,6 +64,10 @@
                   "ref": "Ezr.5.15",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-azal",
+                "arc-aezal"
               ]
             }
           ]
@@ -469,6 +473,9 @@
                   "ref": "Mat.28.19",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-aezal"
               ]
             }
           ]
@@ -476,6 +483,35 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-azal",
+      "lang": "arc",
+      "form": "ʔzal",
+      "translit": "ʾzal",
+      "gloss": "go",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-10-470-1 (go)"
+        }
+      ]
+    },
+    {
+      "id": "arc-aezal",
+      "lang": "arc",
+      "form": "ʔezal",
+      "translit": "ʾezal",
+      "gloss": "go away, depart",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-10-490-1 (go away, depart)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

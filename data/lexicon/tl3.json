@@ -3,7 +3,7 @@
   "root": "תלע",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "tags": [
     "worm",
     "scarlet"
@@ -31,6 +31,9 @@
             {
               "ref": "Isa.1.18"
             }
+          ],
+          "cognate_ids": [
+            "arc-tawlaata"
           ]
         }
       ],
@@ -56,6 +59,9 @@
             {
               "ref": "Isa.1.18"
             }
+          ],
+          "cognate_ids": [
+            "arc-tawlaata"
           ]
         }
       ],
@@ -159,12 +165,30 @@
               "ref": "Mrk.9.48",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-tawlaata"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-tawlaata",
+      "lang": "arc",
+      "form": "tawlaʁtā",
+      "translit": "tawlaʿtā",
+      "gloss": "worm",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-3-840-1 (worm)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": " Added all nonzero ordinary words from the brief. Tola and its gentilic are handled as name entries."
 }

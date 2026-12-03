@@ -3,7 +3,7 @@
   "root": "זקפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "raise up",
   "summary": "To lift a person onto a timber for execution under the penalty specified in the decree.",
   "words": [
@@ -60,6 +60,9 @@
                   "ref": "Psa.146.8",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "akk-zaqapu"
               ]
             }
           ]
@@ -180,6 +183,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-zaqapu",
+      "lang": "akk",
+      "form": "zaqāpu",
+      "translit": "zaqāpu",
+      "gloss": "fix upright",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, zaqāpu [fix upright], x000017580",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000017580.html"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

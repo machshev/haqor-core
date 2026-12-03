@@ -3,7 +3,7 @@
   "root": "תכל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "trust, be confident",
   "summary": "To place confidence in someone for deliverance.",
   "words": [
@@ -26,6 +26,9 @@
                   "ref": "Mat.27.43",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "akk-takalu"
               ]
             }
           ]
@@ -64,6 +67,9 @@
               "ref": "2Co.10.2",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "akk-takalu"
           ]
         }
       ]
@@ -88,6 +94,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-takalu",
+      "lang": "akk",
+      "form": "takālu",
+      "translit": "takālu",
+      "gloss": "trust",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, takālu [trust], x000045070",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000045070.html"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

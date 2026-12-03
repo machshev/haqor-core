@@ -3,7 +3,7 @@
   "root": "ערא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "cold",
   "summary": "Exposure to low temperatures. Paul includes cold alongside hunger, thirst and lack of clothing in his account of hardship.",
   "words": [
@@ -23,11 +23,29 @@
               "ref": "2Co.11.27",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-are"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-are",
+      "lang": "arc",
+      "form": "ʁrē",
+      "translit": "ʿrē",
+      "gloss": "cold",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-15-860-3 (cold)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

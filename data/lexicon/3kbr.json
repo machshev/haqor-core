@@ -3,7 +3,7 @@
   "root": "עכבר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "gloss": "mouse",
   "summary": "A small land animal. The mouse is named among the swarming creatures whose carcasses make those who touch them unclean.",
   "words": [
@@ -25,11 +25,29 @@
               "ref": "Lev.11.29",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-aakbra"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-aakbra",
+      "lang": "arc",
+      "form": "ʁakbrā",
+      "translit": "ʿakbrā",
+      "gloss": "mouse, rat",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-3-630-1 (mouse, rat)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

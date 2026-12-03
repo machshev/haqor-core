@@ -3,7 +3,7 @@
   "root": "פטר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "tags": [
     "open",
     "release"
@@ -120,6 +120,9 @@
                   "ref": "Php.1.23",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-ptar"
               ]
             }
           ]
@@ -127,7 +130,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-ptar",
+      "lang": "arc",
+      "form": "pṭar",
+      "translit": "pṭar",
+      "gloss": "go away, depart",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-10-490-2 (go away, depart)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The Pi-hahiroth and Pi-beseth place names in the brief are compounds beginning with פִּי, not derivatives of פטר, and are intentionally omitted. The פטר verb and first-opening nouns remain."
 }

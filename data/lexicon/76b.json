@@ -3,7 +3,7 @@
   "root": "חטב",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "chop wood, patterned fabric",
   "summary": "To cut timber. The law describes two men going into the forest and one swinging his axe to cut a tree.",
   "words": [
@@ -32,6 +32,9 @@
                   "ref": "Deu.29.10",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "uga-htb"
               ]
             }
           ]
@@ -62,6 +65,24 @@
       "summary": "How this textile term relates to cutting wood is uncertain."
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-htb",
+      "lang": "uga",
+      "form": "ḥṭb",
+      "translit": "ḥṭb",
+      "gloss": "wood-cutter",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "ḥṭb[wood-cutter]N x000004830"
+        }
+      ],
+      "sounds": {
+        "ח": "ḥ"
+      }
+    }
+  ],
   "doctrine": []
 }

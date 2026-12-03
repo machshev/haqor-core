@@ -3,7 +3,7 @@
   "root": "פחמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "charcoal",
   "summary": "Fuel that feeds glowing coals. Charcoal and wood illustrate how a quarrelsome person keeps strife burning.",
   "words": [
@@ -25,6 +25,9 @@
               "ref": "Pro.26.21",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-pahma"
           ]
         }
       ]
@@ -96,6 +99,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-pahma",
+      "lang": "arc",
+      "form": "paχmā",
+      "translit": "paḥmā",
+      "gloss": "charcoal",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-1-890-2 (charcoal)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

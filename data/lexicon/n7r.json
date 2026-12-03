@@ -3,7 +3,7 @@
   "root": "נחר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "snort, nostril, snorting",
   "summary": "The warhorse terrifies its hearers with its snort. The related noun names the nostrils from which Leviathan breathes smoke.",
   "words": [
@@ -47,6 +47,11 @@
               "ref": "Job.41.12",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-nahiru",
+            "arc-nhira",
+            "mt-manhar"
           ]
         }
       ]
@@ -77,6 +82,51 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-nahiru",
+      "lang": "akk",
+      "form": "naḫīru",
+      "translit": "naḫīru",
+      "gloss": "nostril",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro, naḫīru [nostril], x000026710",
+          "url": "https://oracc.museum.upenn.edu/cmawro/cbd/akk/x000026710.html"
+        }
+      ]
+    },
+    {
+      "id": "arc-nhira",
+      "lang": "arc",
+      "form": "nχīrā",
+      "translit": "nḥīrā",
+      "gloss": "nostril",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-4-231-1 (nostril)"
+        }
+      ]
+    },
+    {
+      "id": "mt-manhar",
+      "lang": "sem",
+      "form": "manħar",
+      "translit": "manħar",
+      "gloss": "nostril",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "manħar (55f1f3ddc9e1b44a0b58e19d)"
+        }
+      ],
+      "note": "Maltese."
+    }
+  ],
   "doctrine": []
 }

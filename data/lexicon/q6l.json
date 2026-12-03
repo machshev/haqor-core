@@ -3,7 +3,7 @@
   "root": "קטל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "kill, slaughter",
   "summary": "To take a life. Job speaks of his own possible death at God’s hand and of the murderer killing the poor. In Obadiah the noun names the slaughter of the people of Mount Esau. The Lamb is slain, קטִילָא, before the foundations of the world (Rev 13:8).",
   "words": [
@@ -32,6 +32,9 @@
                   "ref": "Job.24.14",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-qtal"
               ]
             }
           ]
@@ -81,6 +84,9 @@
                   "ref": "Dan.3.22",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-qtal"
               ]
             }
           ]
@@ -98,6 +104,9 @@
                   "ref": "Dan.5.19",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-qtal"
               ]
             }
           ]
@@ -266,6 +275,9 @@
                   "ref": "Mat.26.4",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-qtal"
               ]
             }
           ]
@@ -304,6 +316,9 @@
               "ref": "Mat.15.19",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-qetla"
           ]
         }
       ]
@@ -337,7 +352,36 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-qtal",
+      "lang": "arc",
+      "form": "ḳṭal",
+      "translit": "qṭal",
+      "gloss": "kill",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-4-760-1 (kill)"
+        }
+      ]
+    },
+    {
+      "id": "arc-qetla",
+      "lang": "arc",
+      "form": "ḳeṭlā",
+      "translit": "qeṭlā",
+      "gloss": "murder",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-21-420-1 (murder)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Syriac added 2026-12-01 for Revelation: קטִילָא “slain” (SEDRA lexeme 3524, root 1645 קטל; Rev 13:8)."
 }

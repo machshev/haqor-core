@@ -3,7 +3,7 @@
   "root": "קרמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "cover with skin",
   "summary": "To draw a covering over something. Skin spreads over the flesh of the reassembled bones.",
   "words": [
@@ -29,6 +29,9 @@
                   "ref": "Ezk.37.8",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "akk-qaramu"
               ]
             }
           ]
@@ -67,6 +70,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-qaramu",
+      "lang": "akk",
+      "form": "qarāmu",
+      "translit": "qarāmu",
+      "gloss": "cover",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, qarāmu [cover], x000029880",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000029880.html"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

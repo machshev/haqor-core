@@ -1,5 +1,20 @@
 {
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-yhab",
+      "lang": "arc",
+      "form": "yhab",
+      "translit": "yhab",
+      "gloss": "give",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-11-210-2 (give)"
+        }
+      ]
+    }
+  ],
   "created": "2026-11-19",
   "doctrine": [],
   "gloss": "give, provide; come now",
@@ -13,7 +28,7 @@
     "creation",
     "worship"
   ],
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "words": [
     {
       "bdb": [
@@ -38,7 +53,10 @@
                 }
               ],
               "gloss": "give",
-              "id": "give"
+              "id": "give",
+              "cognate_ids": [
+                "arc-yhab"
+              ]
             },
             {
               "definition": "The imperative הָבָה urges the hearer to join the speaker in the action that follows.",
@@ -81,7 +99,10 @@
                 }
               ],
               "gloss": "give",
-              "id": "give-2"
+              "id": "give-2",
+              "cognate_ids": [
+                "arc-yhab"
+              ]
             }
           ],
           "stem": "peal"
@@ -374,6 +395,9 @@
                   "ref": "Mat.28.12",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-yhab"
               ]
             }
           ]

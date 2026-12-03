@@ -3,7 +3,7 @@
   "root": "הונ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "wealth",
   "summary": "The root is associated with wealth.",
   "words": [
@@ -72,6 +72,9 @@
               "ref": "Mrk.3.21",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-hawna"
           ]
         }
       ]
@@ -102,7 +105,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-hawna",
+      "lang": "arc",
+      "form": "hawnā",
+      "translit": "hawnā",
+      "gloss": "mind",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-17-110-2 (mind)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Drafted for coverage of Psa.44.13; cognate research remains open.\n\nRoot (2026-11-21): Filed under the hollow root הון: the verb occurs once, וַתָּהִינוּ 'you made light of going up' (Deu 1:41), as Arabic هَانَ 'be light, easy' (Lane p. 3046). How 'wealth' comes from it is not clear; Jewish Aramaic הוֹנָא is 'capacity, wealth'."
 }

@@ -1,5 +1,21 @@
 {
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-pagru",
+      "lang": "akk",
+      "form": "pagru",
+      "translit": "pagru",
+      "gloss": "body",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, pagru [body], x000049610",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000049610.html"
+        }
+      ]
+    }
+  ],
   "created": "2026-11-21",
   "doctrine": [],
   "gloss": "dead body, carcass; be exhausted",
@@ -11,7 +27,7 @@
     "body",
     "death"
   ],
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "words": [
     {
       "gender": "m",
@@ -35,7 +51,10 @@
             }
           ],
           "gloss": "dead body, carcass",
-          "id": "dead-body"
+          "id": "dead-body",
+          "cognate_ids": [
+            "akk-pagru"
+          ]
         }
       ]
     },
@@ -123,6 +142,9 @@
               "ref": "Mat.27.59",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "akk-pagru"
           ]
         },
         {
@@ -153,6 +175,9 @@
               "ref": "Jhn.8.15",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-pagru"
           ]
         }
       ]

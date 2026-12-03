@@ -3,7 +3,7 @@
   "root": "רהט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "watering trough, rafter, tress",
   "summary": "A channel or basin from which animals drink. Jacob places the peeled rods at the troughs where the flock comes to drink.",
   "words": [
@@ -102,6 +102,9 @@
                   "ref": "Mat.28.8",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-rhat"
               ]
             }
           ]
@@ -132,6 +135,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-rhat",
+      "lang": "arc",
+      "form": "rhaṭ",
+      "translit": "rhaṭ",
+      "gloss": "run",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-10-460-1 (run)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

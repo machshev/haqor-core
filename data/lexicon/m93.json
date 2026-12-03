@@ -3,7 +3,7 @@
   "root": "מצע",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "middle, midst",
   "summary": "The central space or position among others. A boat lies in the middle of the lake, and Jesus sets a child in the midst of the disciples.",
   "words": [
@@ -34,6 +34,9 @@
               "ref": "Mrk.14.60",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-mesaa"
           ]
         }
       ]
@@ -67,6 +70,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-mesaa",
+      "lang": "arc",
+      "form": "meṣʁā",
+      "translit": "meṣʿā",
+      "gloss": "middle, center",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-12-370-1 (middle, center)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

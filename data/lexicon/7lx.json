@@ -3,7 +3,7 @@
   "root": "חלש",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "defeat, weak",
   "summary": "Joshua overcomes Amalek in battle. At Sinai Moses distinguishes the sound he hears from a cry of defeat. Joel sets the weak man opposite the warrior.",
   "words": [
@@ -73,6 +73,9 @@
               "ref": "Jol.4.10",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-halas"
           ]
         }
       ]
@@ -96,11 +99,29 @@
           ],
           "kin": [
             "weak"
+          ],
+          "cognate_ids": [
+            "arc-halas"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-halas",
+      "lang": "arc",
+      "form": "χalaš",
+      "translit": "ḥalaš",
+      "gloss": "weak",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-4-820-3 (weak)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

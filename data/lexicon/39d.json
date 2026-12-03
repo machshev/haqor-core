@@ -3,7 +3,7 @@
   "root": "עצד",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "metalworking tool",
   "summary": "A tool associated with the smith working over coals and shaping iron with hammers. The verse leaves its exact form open.",
   "words": [
@@ -25,11 +25,33 @@
               "ref": "Isa.44.12",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "uga-masd"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-masd",
+      "lang": "uga",
+      "form": "mʿṣd",
+      "translit": "mʿṣd",
+      "gloss": "(agricultural cutting tool)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "mʿṣd[(agricultural cutting tool)]N x000001670"
+        }
+      ],
+      "sounds": {
+        "ע": "ʿ",
+        "צ": "ṣ"
+      }
+    }
+  ],
   "doctrine": []
 }

@@ -1,5 +1,34 @@
 {
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-hat",
+      "lang": "arc",
+      "form": "χāṭ",
+      "translit": "ḥāṭ",
+      "gloss": "sew",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-6-350-1 (sew)"
+        }
+      ]
+    },
+    {
+      "id": "arc-huta",
+      "lang": "arc",
+      "form": "χūṭā",
+      "translit": "ḥūṭā",
+      "gloss": "thread",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-6-380-1 (thread)"
+        }
+      ]
+    }
+  ],
   "created": "2026-11-21",
   "doctrine": [],
   "gloss": "thread, cord",
@@ -10,7 +39,7 @@
   "tags": [
     "textiles"
   ],
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "words": [
     {
       "gloss": "thread, cord",
@@ -32,7 +61,10 @@
             }
           ],
           "gloss": "thread, cord",
-          "id": "thread"
+          "id": "thread",
+          "cognate_ids": [
+            "arc-huta"
+          ]
         }
       ],
       "summary": "A strand such as the thread Abram pairs with a sandal strap."
@@ -85,6 +117,9 @@
                   "ref": "Mrk.2.21",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-hat"
               ]
             }
           ]

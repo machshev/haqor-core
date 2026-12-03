@@ -3,7 +3,7 @@
   "root": "גרנ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "gloss": "threshing floor",
   "summary": "An open place where grain is threshed. Jacob’s funeral party stops at the threshing floor of Atad for mourning.",
   "words": [
@@ -26,6 +26,9 @@
               "ref": "Gen.50.11",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "uga-grn"
           ]
         }
       ],
@@ -34,6 +37,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-grn",
+      "lang": "uga",
+      "form": "grn",
+      "translit": "grn",
+      "gloss": "threshing-floor",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "grn[threshing-floor]N x000000320"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

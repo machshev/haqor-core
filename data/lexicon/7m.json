@@ -3,7 +3,7 @@
   "root": "חמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "heat, hot; sweep",
   "summary": "Matthew describes the heat borne by workers and the heat that withers a young plant. A verb of the same spelling describes a swept house. Its connection with heat is unclear. The adjective חַמִימָא is hot, as Laodicea is not (Rev 3:15–16).",
   "words": [
@@ -47,6 +47,9 @@
                   "ref": "Mat.13.6",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-ham"
               ]
             }
           ]
@@ -103,12 +106,30 @@
           "kin": [
             "syriac-heat",
             "syriac-grow-hot"
+          ],
+          "cognate_ids": [
+            "arc-ham"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-ham",
+      "lang": "arc",
+      "form": "χam",
+      "translit": "ḥam",
+      "gloss": "hot",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-15-850-1 (hot)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Syriac added 2026-12-01 for Revelation: חַמִימָא “hot” (SEDRA lexeme 1061, root 637 חמ; Rev 3:15, 3:16)."
 }

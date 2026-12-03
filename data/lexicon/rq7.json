@@ -3,7 +3,7 @@
   "root": "רקח",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "blend aromatics, perfume, spice mixture",
   "summary": "A perfumer combines fragrant ingredients to make incense and anointing oil. Related nouns name the preparations.",
   "words": [
@@ -178,6 +178,9 @@
               "ref": "Sng.5.13",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "uga-rqh"
           ]
         }
       ]
@@ -222,11 +225,32 @@
               "ref": "Isa.57.9",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "uga-rqh"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-rqh",
+      "lang": "uga",
+      "form": "rqḥ",
+      "translit": "rqḥ",
+      "gloss": "perfume",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "rqḥ[perfume]N x000002470"
+        }
+      ],
+      "sounds": {
+        "ח": "ḥ"
+      }
+    }
+  ],
   "doctrine": []
 }

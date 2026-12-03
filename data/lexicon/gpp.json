@@ -3,7 +3,7 @@
   "root": "גפפ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "one's own person, height, summit",
   "summary": "In the expression for entering or leaving service alone, without an accompanying wife. In Wisdom’s invitation, the plural denotes heights in the city. The Aramaic noun גַּף denotes the wings of the beasts in Daniel’s vision.",
   "words": [
@@ -67,11 +67,46 @@
               "ref": "Dan.7.6",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "akk-agappu",
+            "akk-gappu"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-agappu",
+      "lang": "akk",
+      "form": "agappu",
+      "translit": "agappu",
+      "gloss": "wing",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, agappu [wing], x000021750",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000021750.html"
+        }
+      ]
+    },
+    {
+      "id": "akk-gappu",
+      "lang": "akk",
+      "form": "gappu",
+      "translit": "gappu",
+      "gloss": "wing",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, gappu [wing], x000023780",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000023780.html"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

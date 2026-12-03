@@ -3,7 +3,7 @@
   "root": "גשמ",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "rain",
   "summary": "גֶּשֶׁם is rain given from heaven.",
   "words": [
@@ -25,6 +25,9 @@
               "ref": "Psa.68.10",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "uga-gsm"
           ]
         }
       ]
@@ -50,6 +53,9 @@
             {
               "ref": "Dan.3.28"
             }
+          ],
+          "cognate_ids": [
+            "arc-gusma"
           ]
         }
       ],
@@ -97,6 +103,9 @@
               "ref": "Mat.26.12",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-gusma"
           ]
         }
       ]
@@ -121,5 +130,38 @@
       ]
     }
   ],
-  "note": "Drafted for Psalm 68 coverage."
+  "note": "Drafted for Psalm 68 coverage.",
+  "cognates": [
+    {
+      "id": "uga-gsm",
+      "lang": "uga",
+      "form": "gšm",
+      "translit": "gšm",
+      "gloss": "rain",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "gšm[rain]N x000000350"
+        }
+      ],
+      "sounds": {
+        "ש": "š"
+      }
+    },
+    {
+      "id": "arc-gusma",
+      "lang": "arc",
+      "form": "gūšmā",
+      "translit": "gūšmā",
+      "gloss": "body",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-4-110-2 (body)"
+        }
+      ]
+    }
+  ]
 }

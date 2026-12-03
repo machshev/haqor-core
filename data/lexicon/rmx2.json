@@ -3,7 +3,7 @@
   "root": "רמשא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "evening",
   "summary": "The time of day as daylight gives way to night.",
   "words": [
@@ -46,11 +46,29 @@
               "ref": "Mat.28.1",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-ramsa"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-ramsa",
+      "lang": "arc",
+      "form": "ramšā",
+      "translit": "ramšā",
+      "gloss": "evening",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-14-460-1 (evening)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

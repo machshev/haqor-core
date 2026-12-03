@@ -3,7 +3,7 @@
   "root": "כשפ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "practice sorcery, sorcerer",
   "summary": "To work sorcery. Pharaoh calls practitioners to imitate the sign performed by Aaron.",
   "words": [
@@ -32,6 +32,9 @@
                   "ref": "Exo.22.17",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "akk-kispu"
               ]
             }
           ]
@@ -56,6 +59,9 @@
               "ref": "2Ki.9.22",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-kispu"
           ]
         }
       ]
@@ -139,6 +145,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-kispu",
+      "lang": "akk",
+      "form": "kišpu",
+      "translit": "kišpu",
+      "gloss": "sorcery",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, kišpu [sorcery], x000026470",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000026470.html"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

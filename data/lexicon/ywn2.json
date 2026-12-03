@@ -3,7 +3,7 @@
   "root": "יונא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "dove",
   "summary": "A bird used to describe the Spirit’s descent and also sold in the temple.",
   "words": [
@@ -30,11 +30,29 @@
               "ref": "Mat.21.12",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-yawna"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-yawna",
+      "lang": "arc",
+      "form": "yawnā",
+      "translit": "yawnā",
+      "gloss": "dove",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-3-594-1 (dove)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

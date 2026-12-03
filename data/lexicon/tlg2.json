@@ -3,7 +3,7 @@
   "root": "תלגא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "snow",
   "summary": "Frozen precipitation used as a comparison for dazzling whiteness.",
   "words": [
@@ -22,11 +22,29 @@
               "ref": "Mat.28.3",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-talga"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-talga",
+      "lang": "arc",
+      "form": "talgā",
+      "translit": "talgā",
+      "gloss": "snow (noun)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-1-760-1 (snow (noun))"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

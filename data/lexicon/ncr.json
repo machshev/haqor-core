@@ -3,7 +3,7 @@
   "root": "נשׂר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "saw",
   "summary": "A cutting tool moved by a workman. The saw boasting against the one who moves it illustrates Assyria's presumption.",
   "words": [
@@ -25,6 +25,10 @@
               "ref": "Isa.10.15",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-nasaru",
+            "mt-munxar"
           ]
         }
       ]
@@ -59,6 +63,37 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-nasaru",
+      "lang": "akk",
+      "form": "nasāru",
+      "translit": "nasāru",
+      "gloss": "saw",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, nasāru [saw], x000108010",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000108010.html"
+        }
+      ]
+    },
+    {
+      "id": "mt-munxar",
+      "lang": "sem",
+      "form": "munxar",
+      "translit": "munxar",
+      "gloss": "a saw",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "munxar (55f41552764aea634b03e16e)"
+        }
+      ],
+      "note": "Maltese."
+    }
+  ],
   "doctrine": []
 }

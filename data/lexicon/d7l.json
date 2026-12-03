@@ -3,7 +3,7 @@
   "root": "דחל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "fear, terrify",
   "summary": "To experience dread or cause it in others. The nations quake before a ruler, and the king is frightened by a dream.",
   "words": [
@@ -183,6 +183,9 @@
                   "ref": "Mat.28.10",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-dehlta"
               ]
             },
             {
@@ -223,6 +226,9 @@
               "ref": "Mat.28.8",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-dehlta"
           ]
         }
       ]
@@ -255,6 +261,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-dehlta",
+      "lang": "arc",
+      "form": "deχltā",
+      "translit": "deḥltā",
+      "gloss": "fear, fright",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-16-530-1 (fear, fright)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

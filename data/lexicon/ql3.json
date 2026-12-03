@@ -3,7 +3,7 @@
   "root": "קלע",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "hanging, sling",
   "summary": "A textile panel suspended between pillars to enclose the courtyard. To hurl a stone with a sling. The selected Benjaminites can aim at a hair and hit it.",
   "words": [
@@ -70,6 +70,9 @@
                   "ref": "Jdg.20.16",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-qelaa"
               ]
             }
           ]
@@ -105,6 +108,9 @@
               "ref": "1Sa.25.29",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-qelaa"
           ]
         }
       ]
@@ -201,6 +207,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-qelaa",
+      "lang": "arc",
+      "form": "ḳelʁā",
+      "translit": "qelʿā",
+      "gloss": "sling",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-20-230-1 (sling)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

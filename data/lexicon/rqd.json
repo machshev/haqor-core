@@ -3,7 +3,7 @@
   "root": "רקד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "psalms",
     "creation",
@@ -39,6 +39,11 @@
                 {
                   "ref": "Ecc.3.4"
                 }
+              ],
+              "cognate_ids": [
+                "akk-raqadu",
+                "akk-riqdu",
+                "arc-rqad"
               ]
             }
           ]
@@ -62,6 +67,11 @@
                 {
                   "ref": "Jol.2.5"
                 }
+              ],
+              "cognate_ids": [
+                "akk-raqadu",
+                "akk-riqdu",
+                "arc-rqad"
               ]
             }
           ]
@@ -106,6 +116,11 @@
                 {
                   "ref": "Mrk.6.22"
                 }
+              ],
+              "cognate_ids": [
+                "akk-raqadu",
+                "akk-riqdu",
+                "arc-rqad"
               ]
             }
           ]
@@ -134,7 +149,52 @@
       "lang": "syc"
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-raqadu",
+      "lang": "akk",
+      "form": "raqādu",
+      "translit": "raqādu",
+      "gloss": "dance",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, raqādu [dance], x000044190",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000044190.html"
+        }
+      ]
+    },
+    {
+      "id": "akk-riqdu",
+      "lang": "akk",
+      "form": "riqdu",
+      "translit": "riqdu",
+      "gloss": "dance",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, riqdu [dance], x000051150",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000051150.html"
+        }
+      ]
+    },
+    {
+      "id": "arc-rqad",
+      "lang": "arc",
+      "form": "rḳad",
+      "translit": "rqad",
+      "gloss": "dance",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-10-440-1 (dance)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Psalm 29:6 has the causative, “he makes them skip”. The verb in Judges 21:21 belongs to another Hebrew family."
 }

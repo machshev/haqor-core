@@ -3,7 +3,7 @@
   "root": "נסח",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-03",
   "gloss": "tear away",
   "summary": "To tear away or uproot.",
   "words": [
@@ -28,6 +28,9 @@
                   "ref": "Psa.52.7",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "akk-nashu"
               ]
             }
           ]
@@ -45,6 +48,9 @@
                   "ref": "Psa.52.7",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "akk-nasahu"
               ]
             }
           ]
@@ -81,5 +87,37 @@
       ]
     }
   ],
-  "note": "Drafted for Psalm 52 coverage."
+  "note": "Drafted for Psalm 52 coverage.",
+  "cognates": [
+    {
+      "id": "akk-nasahu",
+      "lang": "akk",
+      "form": "nasāḫu",
+      "translit": "nasāḫu",
+      "gloss": "tear out",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro, nasāḫu [tear out], x000024890",
+          "url": "https://oracc.museum.upenn.edu/cmawro/cbd/akk/x000024890.html"
+        }
+      ]
+    },
+    {
+      "id": "akk-nashu",
+      "lang": "akk",
+      "form": "nasḫu",
+      "translit": "nasḫu",
+      "gloss": "torn",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro, nasḫu [torn], x000024900",
+          "url": "https://oracc.museum.upenn.edu/cmawro/cbd/akk/x000024900.html"
+        }
+      ]
+    }
+  ]
 }

@@ -3,7 +3,7 @@
   "root": "להב",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "tags": [
     "psalms"
   ],
@@ -27,6 +27,10 @@
               "ref": "Psa.29.7",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-lahba",
+            "arc-salhebita"
           ]
         }
       ]
@@ -51,6 +55,10 @@
             {
               "ref": "Pro.5.4"
             }
+          ],
+          "cognate_ids": [
+            "arc-lahba",
+            "arc-salhebita"
           ]
         }
       ]
@@ -72,6 +80,10 @@
               "ref": "Sng.8.6",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-lahba",
+            "arc-salhebita"
           ]
         }
       ]
@@ -93,6 +105,10 @@
               "ref": "Isa.5.24",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-lahba",
+            "arc-salhebita"
           ]
         }
       ]
@@ -112,12 +128,45 @@
               "ref": "Luk.16.24",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-lahba",
+            "arc-salhebita"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-lahba",
+      "lang": "arc",
+      "form": "lahbā",
+      "translit": "lahbā",
+      "gloss": "flame (noun)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-1-820-2 (flame (noun))"
+        }
+      ]
+    },
+    {
+      "id": "arc-salhebita",
+      "lang": "arc",
+      "form": "šalhebïtā",
+      "translit": "šalhebïtā",
+      "gloss": "flame (noun)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-1-820-3 (flame (noun))"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The Lehabim gentilic is included as a name-form; its exact etymology is open."
 }

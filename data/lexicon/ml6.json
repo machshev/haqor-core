@@ -3,7 +3,7 @@
   "root": "מלט",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "tags": [
     "escape",
     "rescue"
@@ -111,12 +111,30 @@
               "ref": "Jer.43.9",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-mlata"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-mlata",
+      "lang": "arc",
+      "form": "mlāṭā",
+      "translit": "mlāṭā",
+      "gloss": "mortar",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-7-630-1 (mortar)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": " Melatiah is a proper name and is linked separately. The similarly spelled פְּלֵטָה belongs to פלט and is intentionally omitted."
 }

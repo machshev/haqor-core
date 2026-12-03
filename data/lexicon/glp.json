@@ -3,7 +3,7 @@
   "root": "גלפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "carve",
   "summary": "To fashion a figure by cutting or engraving. Paul speaks of images shaped by human skill.",
   "words": [
@@ -26,6 +26,9 @@
                   "ref": "Act.17.29",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-glap"
               ]
             }
           ]
@@ -33,6 +36,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-glap",
+      "lang": "arc",
+      "form": "glap",
+      "translit": "glap",
+      "gloss": "carve",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-9-810-1 (carve)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

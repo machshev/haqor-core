@@ -3,7 +3,7 @@
   "root": "דכא",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "tags": [
     "brokenness"
   ],
@@ -140,6 +140,9 @@
                   "ref": "Mat.23.26",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-dke"
               ]
             }
           ]
@@ -205,6 +208,9 @@
               "ref": "Jhn.13.11",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-dke"
           ]
         }
       ]
@@ -279,7 +285,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-dke",
+      "lang": "arc",
+      "form": "dkē",
+      "translit": "dkē",
+      "gloss": "clean",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-15-870-1 (clean)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Drafted for Psalm 34 coverage."
 }

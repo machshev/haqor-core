@@ -3,7 +3,7 @@
   "root": "אוריתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "law",
   "summary": "The law of Moses, cited alongside the prophets or consulted for a commandment.",
   "words": [
@@ -30,11 +30,29 @@
               "ref": "Mat.22.40",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-aawrayta"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-aawrayta",
+      "lang": "arc",
+      "form": "ʔawraytā",
+      "translit": "ʾawraytā",
+      "gloss": "law",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-21-110-3 (law)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

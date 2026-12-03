@@ -3,7 +3,7 @@
   "root": "רצע",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "gloss": "pierce",
   "summary": "The servant’s ear is pierced at the door. The instrument used for this is an awl.",
   "words": [
@@ -25,6 +25,9 @@
               "ref": "Exo.21.6",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-marsaa"
           ]
         }
       ]
@@ -57,6 +60,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-marsaa",
+      "lang": "arc",
+      "form": "marṣʁā",
+      "translit": "marṣʿā",
+      "gloss": "awl",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-6-370-1 (awl)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "באש",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "stink, become offensive",
   "summary": "To become foul or offensive.",
   "words": [
@@ -55,6 +55,9 @@
               "ref": "Amo.4.10",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-buasu"
           ]
         }
       ],
@@ -389,5 +392,22 @@
       ]
     }
   ],
-  "note": "Drafted for Psalm 38 coverage."
+  "note": "Drafted for Psalm 38 coverage.",
+  "cognates": [
+    {
+      "id": "akk-buasu",
+      "lang": "akk",
+      "form": "buʾšu",
+      "translit": "buʾšu",
+      "gloss": "stench",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, buʾšu [stench], x000088020",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000088020.html"
+        }
+      ]
+    }
+  ]
 }

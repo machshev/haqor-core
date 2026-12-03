@@ -3,7 +3,7 @@
   "root": "נסב",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "take, receive",
   "summary": "To take something to oneself or accept what is given. In the expression about taking a face, the verb and its related noun describe pretense.",
   "words": [
@@ -225,6 +225,9 @@
                   "ref": "Mat.28.15",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-nseb"
               ]
             },
             {
@@ -299,6 +302,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-nseb",
+      "lang": "arc",
+      "form": "nseb",
+      "translit": "nseb",
+      "gloss": "take",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-11-130-1 (take)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

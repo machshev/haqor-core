@@ -3,7 +3,7 @@
   "root": "ימא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "swear, oath",
   "summary": "An oath binds a person’s words. The verb can also place someone else under oath to answer.",
   "words": [
@@ -59,6 +59,9 @@
                   "ref": "Mat.26.74",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-yma"
               ]
             }
           ]
@@ -110,11 +113,43 @@
               "ref": "Mat.26.72",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-mawmita"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-mawmita",
+      "lang": "arc",
+      "form": "mawmītā",
+      "translit": "mawmītā",
+      "gloss": "oath",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-21-250-1 (oath)"
+        }
+      ]
+    },
+    {
+      "id": "arc-yma",
+      "lang": "arc",
+      "form": "ymā",
+      "translit": "ymā",
+      "gloss": "swear",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-21-240-1 (swear)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

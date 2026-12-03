@@ -3,7 +3,7 @@
   "root": "מרע",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "be weak or sick",
   "summary": "The verb describes a person vulnerable to harm. The adjective describes weakness of conscience as well as bodily infirmity.",
   "words": [
@@ -26,6 +26,9 @@
                   "ref": "1Co.8.11",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-mraa"
               ]
             }
           ]
@@ -63,6 +66,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-mraa",
+      "lang": "arc",
+      "form": "mraʁ",
+      "translit": "mraʿ",
+      "gloss": "sick, sickness",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-4-840-1 (sick, sickness)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

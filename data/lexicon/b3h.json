@@ -3,7 +3,7 @@
   "root": "בעה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "inquire, bulge, boil",
   "summary": "The watchman invites his hearers to inquire. Elsewhere the same spelling describes a wall bulging and water bubbling over a fire. The relationship between these uses is uncertain.",
   "words": [
@@ -88,6 +88,9 @@
                   "ref": "Dan.6.5",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-baa"
               ]
             },
             {
@@ -131,6 +134,9 @@
                   "ref": "Dan.7.16",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-baa"
               ]
             }
           ]
@@ -148,6 +154,9 @@
                   "ref": "Dan.4.33",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-baa"
               ]
             }
           ]
@@ -269,6 +278,9 @@
                   "ref": "Mat.28.5",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-baa"
               ]
             },
             {
@@ -312,6 +324,9 @@
                   "ref": "Mat.26.53",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-baa"
               ]
             }
           ]
@@ -392,6 +407,25 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-baa",
+      "lang": "arc",
+      "form": "bʁā",
+      "translit": "bʿā",
+      "gloss": "seek, look for, ask, request",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-11-310-1 (seek, look for)"
+        },
+        {
+          "source": "ids-aramaic",
+          "locator": "215-18-350-1 (ask, request)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

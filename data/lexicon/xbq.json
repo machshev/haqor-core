@@ -3,7 +3,7 @@
   "root": "שבק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "leave alone",
   "summary": "To allow an activity to continue without interference, as Darius commands concerning the temple work.",
   "words": [
@@ -78,6 +78,9 @@
                   "ref": "Mat.24.43",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-sbaq"
               ]
             },
             {
@@ -228,6 +231,9 @@
                   "ref": "Mat.18.35",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-sbaq"
               ]
             }
           ]
@@ -332,6 +338,25 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-sbaq",
+      "lang": "arc",
+      "form": "šbaḳ",
+      "translit": "šbaq",
+      "gloss": "forgive, let, permit",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-16-690-1 (forgive)"
+        },
+        {
+          "source": "ids-aramaic",
+          "locator": "215-19-470-1 (let, permit)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

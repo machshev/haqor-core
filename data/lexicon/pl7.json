@@ -3,7 +3,7 @@
   "root": "פלח",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "millstone, piece of millstone",
   "summary": "In the phrase for the upper millstone, the stone or piece of stone that a woman drops from the tower onto Abimelech’s head.",
   "words": [
@@ -149,6 +149,9 @@
                   "ref": "Mat.21.28",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-plah"
               ]
             }
           ]
@@ -252,6 +255,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-plah",
+      "lang": "arc",
+      "form": "plaχ",
+      "translit": "plaḥ",
+      "gloss": "work",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-9-120-1 (work)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

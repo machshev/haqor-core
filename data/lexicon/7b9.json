@@ -3,7 +3,7 @@
   "root": "חבצ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "press, crowd together",
   "summary": "A throng presses close to Jesus. The related noun names the crush of people through which the woman approaches him.",
   "words": [
@@ -34,6 +34,9 @@
                   "ref": "Mrk.5.31",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-hbas"
               ]
             }
           ]
@@ -55,11 +58,29 @@
               "ref": "Mrk.5.27",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-hbas"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-hbas",
+      "lang": "arc",
+      "form": "χbaṣ",
+      "translit": "ḥbaṣ",
+      "gloss": "press",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-9-342-3 (press)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

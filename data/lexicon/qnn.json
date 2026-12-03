@@ -1,5 +1,50 @@
 {
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-qananu",
+      "lang": "akk",
+      "form": "qanānu",
+      "translit": "qanānu",
+      "gloss": "make a nest",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, qanānu [make a nest], x000134610",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000134610.html"
+        }
+      ]
+    },
+    {
+      "id": "akk-qinnu",
+      "lang": "akk",
+      "form": "qinnu",
+      "translit": "qinnu",
+      "gloss": "nest",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, qinnu [nest], x000015240",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000015240.html"
+        }
+      ]
+    },
+    {
+      "id": "arc-qenna",
+      "lang": "arc",
+      "form": "ḳennā",
+      "translit": "qennā",
+      "gloss": "nest",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-3-580-1 (nest)"
+        }
+      ]
+    }
+  ],
   "created": "2026-11-20",
   "doctrine": [],
   "gloss": "nest, make a nest",
@@ -12,7 +57,7 @@
     "birds",
     "building"
   ],
-  "updated": "2026-11-20",
+  "updated": "2026-12-03",
   "words": [
     {
       "gender": "m",
@@ -31,7 +76,11 @@
               "role": "defining"
             }
           ],
-          "gloss": "bird’s nest"
+          "gloss": "bird’s nest",
+          "cognate_ids": [
+            "akk-qinnu",
+            "arc-qenna"
+          ]
         },
         {
           "id": "compartment",
@@ -71,7 +120,10 @@
                   "role": "defining"
                 }
               ],
-              "gloss": "make a nest"
+              "gloss": "make a nest",
+              "cognate_ids": [
+                "akk-qananu"
+              ]
             }
           ],
           "stem": "piel"

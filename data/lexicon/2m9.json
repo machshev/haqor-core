@@ -3,7 +3,7 @@
   "root": "אמצ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "strength",
     "courage"
@@ -39,6 +39,9 @@
                   "ref": "Jos.1.6",
                   "to": "Jos.1.7"
                 }
+              ],
+              "cognate_ids": [
+                "uga-aams"
               ]
             }
           ]
@@ -102,6 +105,9 @@
                 {
                   "ref": "Psa.31.25"
                 }
+              ],
+              "cognate_ids": [
+                "uga-aams"
               ]
             }
           ]
@@ -128,6 +134,9 @@
             {
               "ref": "Amo.2.16"
             }
+          ],
+          "cognate_ids": [
+            "uga-aams"
           ]
         }
       ]
@@ -152,6 +161,9 @@
             {
               "ref": "Zec.6.7"
             }
+          ],
+          "cognate_ids": [
+            "uga-aams"
           ]
         }
       ]
@@ -223,7 +235,25 @@
       "gender": "m"
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-aams",
+      "lang": "uga",
+      "form": "ʾamṣ",
+      "translit": "ʾamṣ",
+      "gloss": "strong",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "ʾamṣ[strong]AJ x000003890"
+        }
+      ],
+      "sounds": {
+        "צ": "ṣ"
+      }
+    }
+  ],
   "doctrine": [],
   "note": "The form describing horses in Zechariah has also been taken as a color term. Their eagerness to move supports the rendering “strong” in 6:7."
 }

@@ -3,7 +3,7 @@
   "root": "נשרא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "eagle",
   "summary": "A large bird that gathers where a carcass lies.",
   "words": [
@@ -22,11 +22,45 @@
               "ref": "Mat.24.28",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-nasru",
+            "arc-nesra"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-nasru",
+      "lang": "akk",
+      "form": "našru",
+      "translit": "našru",
+      "gloss": "eagle",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, našru [eagle], x000107260",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000107260.html"
+        }
+      ]
+    },
+    {
+      "id": "arc-nesra",
+      "lang": "arc",
+      "form": "nešrā",
+      "translit": "nešrā",
+      "gloss": "eagle",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-3-584-1 (eagle)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

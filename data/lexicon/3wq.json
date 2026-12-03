@@ -3,7 +3,7 @@
   "root": "עוק",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "press, oppress",
   "summary": "The root describes pressure that makes someone totter, and the distress produced by oppression.",
   "words": [
@@ -114,10 +114,29 @@
               "ref": "Luk.22.45",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-aaqta"
           ]
         }
       ]
     }
   ],
-  "note": "The brief identifies zero-token spelling variants as cross-references."
+  "note": "The brief identifies zero-token spelling variants as cross-references.",
+  "cognates": [
+    {
+      "id": "arc-aaqta",
+      "lang": "arc",
+      "form": "ʁāḳtā",
+      "translit": "ʿāqtā",
+      "gloss": "grief, sorrow, sadness",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-16-320-1 (grief, sorrow, sadness)"
+        }
+      ]
+    }
+  ]
 }

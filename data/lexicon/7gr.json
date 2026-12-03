@@ -3,7 +3,7 @@
   "root": "חגר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "gird, belt",
   "summary": "חגר is to gird or bind around the body. A girdle or belt is the thing used for that binding, and girding can picture readiness and rejoicing.",
   "words": [
@@ -153,6 +153,9 @@
               "ref": "Mat.15.31",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-hgir"
           ]
         }
       ]
@@ -172,6 +175,9 @@
               "ref": "Luk.14.21",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-hgir"
           ]
         }
       ]
@@ -198,6 +204,10 @@
               ],
               "kin": [
                 "syriac-lame"
+              ],
+              "cognate_ids": [
+                "arc-hgir",
+                "arc-hgar"
               ]
             }
           ]
@@ -205,5 +215,35 @@
       ]
     }
   ],
-  "note": "The second zero-token מַחֲגֹרֶת key is a cross-reference."
+  "note": "The second zero-token מַחֲגֹרֶת key is a cross-reference.",
+  "cognates": [
+    {
+      "id": "arc-hgir",
+      "lang": "arc",
+      "form": "χgīr",
+      "translit": "ḥgīr",
+      "gloss": "lame",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-4-940-1 (lame)"
+        }
+      ]
+    },
+    {
+      "id": "arc-hgar",
+      "lang": "arc",
+      "form": "χgar",
+      "translit": "ḥgar",
+      "gloss": "limp",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-10-451-1 (limp)"
+        }
+      ]
+    }
+  ]
 }

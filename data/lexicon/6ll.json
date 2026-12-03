@@ -3,7 +3,7 @@
   "root": "טלל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "dew, roof over",
   "summary": "Moisture that settles from the night air. Isaac speaks of the dew of heaven alongside the richness of the earth. The verb describes roofing a gate. Its relation to the noun for dew is uncertain.",
   "words": [
@@ -26,6 +26,9 @@
               "ref": "Gen.27.39",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-talla"
           ]
         }
       ],
@@ -82,6 +85,9 @@
                   "ref": "Dan.4.9",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-tlala"
               ]
             }
           ]
@@ -123,6 +129,9 @@
               "ref": "Dan.5.21",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-talla"
           ]
         }
       ]
@@ -174,6 +183,35 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-tlala",
+      "lang": "arc",
+      "form": "ṭlālǟ",
+      "translit": "ṭlālǟ",
+      "gloss": "shade, shadow",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-1-630-1 (shade, shadow)"
+        }
+      ]
+    },
+    {
+      "id": "arc-talla",
+      "lang": "arc",
+      "form": "ṭallǟ",
+      "translit": "ṭallǟ",
+      "gloss": "dew",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-1-640-1 (dew)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

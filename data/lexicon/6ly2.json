@@ -3,7 +3,7 @@
   "root": "טליא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "child, youth",
   "summary": "The concrete noun denotes a child or young servant. The related noun names childhood as a period of life.",
   "words": [
@@ -122,6 +122,9 @@
               "ref": "Mat.21.16",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-talya"
           ]
         }
       ]
@@ -146,6 +149,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-talya",
+      "lang": "arc",
+      "form": "ṭalyā",
+      "translit": "ṭalyā",
+      "gloss": "young man (adolescent)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-2-251-2 (young man (adolescent))"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

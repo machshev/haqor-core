@@ -3,7 +3,7 @@
   "root": "מכסא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "tax, tax collector",
   "summary": "A ruler collects tribute from his subjects. The related noun names the person who collects such payments.",
   "words": [
@@ -58,6 +58,9 @@
               "ref": "Mat.21.32",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "akk-makisu"
           ]
         }
       ]
@@ -77,11 +80,44 @@
               "ref": "Mat.17.25",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-maksa"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-makisu",
+      "lang": "akk",
+      "form": "mākisu",
+      "translit": "mākisu",
+      "gloss": "tax-collector",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, mākisu [tax-collector], x000011120",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000011120.html"
+        }
+      ]
+    },
+    {
+      "id": "arc-maksa",
+      "lang": "arc",
+      "form": "maksā",
+      "translit": "maksā",
+      "gloss": "tax, tribute",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-11-690-1 (tax, tribute)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

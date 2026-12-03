@@ -3,7 +3,7 @@
   "root": "כתפא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "shoulder",
   "summary": "The part of the body on which a load can be placed.",
   "words": [
@@ -22,11 +22,29 @@
               "ref": "Mat.23.4",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-katpa"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-katpa",
+      "lang": "arc",
+      "form": "katpā",
+      "translit": "katpā",
+      "gloss": "shoulder",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-4-300-1 (shoulder)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

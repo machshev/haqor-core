@@ -3,7 +3,7 @@
   "root": "כמר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "grow warm, be deeply moved, fishing net",
   "summary": "To be stirred inwardly with affection. On seeing Benjamin, Joseph is so moved that he seeks a place to weep. The noun כֹּמֶר names a priest serving at the high places. Its connection with the verb is uncertain.",
   "words": [
@@ -52,6 +52,9 @@
               "ref": "2Ki.23.5",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-kumra"
           ]
         }
       ]
@@ -228,6 +231,9 @@
               "ref": "Act.14.13",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-kumra"
           ]
         }
       ]
@@ -297,6 +303,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-kumra",
+      "lang": "arc",
+      "form": "kumrā",
+      "translit": "kumrā",
+      "gloss": "priest",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-22-180-1 (priest)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

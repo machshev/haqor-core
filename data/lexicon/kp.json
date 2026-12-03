@@ -3,7 +3,7 @@
   "root": "כפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "rock, crag",
   "summary": "Rocky ground with hollows where people driven from the community take shelter.",
   "words": [
@@ -25,6 +25,10 @@
               "ref": "Job.30.6",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-kapu",
+            "arc-kepa"
           ]
         }
       ]
@@ -89,12 +93,45 @@
               "ref": "Mat.28.2",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-kepa"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-kapu",
+      "lang": "akk",
+      "form": "kāpu",
+      "translit": "kāpu",
+      "gloss": "rock",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, kāpu [rock], x000068770",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000068770.html"
+        }
+      ]
+    },
+    {
+      "id": "arc-kepa",
+      "lang": "arc",
+      "form": "kēpā",
+      "translit": "kēpā",
+      "gloss": "stone, rock",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-1-440-2 (stone, rock)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The root spelling is a filing key. Its historical derivation is uncertain."
 }

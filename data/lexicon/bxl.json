@@ -3,7 +3,7 @@
   "root": "בשל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "ripen, cook, boiled, cooking places",
   "summary": "To reach maturity, of fruit. In the cupbearer’s dream the vine blossoms and its clusters ripen into grapes. The Passover instructions use the adjective of meat cooked in water. The Piel describes cooking food.",
   "words": [
@@ -46,6 +46,9 @@
                   "ref": "Exo.23.19",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-bsal"
               ]
             }
           ]
@@ -99,6 +102,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-bsal",
+      "lang": "arc",
+      "form": "bšal",
+      "translit": "bšal",
+      "gloss": "cook",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-5-210-1 (cook)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

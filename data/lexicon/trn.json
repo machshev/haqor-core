@@ -3,7 +3,7 @@
   "root": "תרנ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "pole, mast",
   "summary": "An upright shaft, whether a pole visible on a hilltop or a ship's mast held in place by rigging.",
   "words": [
@@ -29,12 +29,45 @@
               "ref": "Isa.33.23",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "uga-trn",
+            "arc-turna"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-trn",
+      "lang": "uga",
+      "form": "trn",
+      "translit": "trn",
+      "gloss": "mast of a ship",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "trn[mast of a ship]N x000002760"
+        }
+      ]
+    },
+    {
+      "id": "arc-turna",
+      "lang": "arc",
+      "form": "turnā",
+      "translit": "turnā",
+      "gloss": "mast",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-10-870-1 (mast)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The consonants of the attested word supply the filing key. Its historical root is uncertain."
 }

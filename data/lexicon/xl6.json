@@ -3,7 +3,7 @@
   "root": "שלט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "ruling, ruler",
   "summary": "Having authority over a territory. Joseph is identified as the ruler who sells grain to the people of the land.",
   "words": [
@@ -21,6 +21,9 @@
               "ref": "Gen.42.6",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-sultana"
           ]
         }
       ],
@@ -216,6 +219,10 @@
                   "ref": "Dan.5.16",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "akk-salatu",
+                "arc-slat"
               ]
             },
             {
@@ -260,6 +267,9 @@
               "ref": "Dan.3.3",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-sultana"
           ]
         }
       ]
@@ -462,6 +472,9 @@
               "ref": "Luk.12.11",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-sultana"
           ]
         }
       ]
@@ -492,6 +505,50 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-salatu",
+      "lang": "akk",
+      "form": "šalāṭu",
+      "translit": "šalāṭu",
+      "gloss": "rule",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, šalāṭu [rule], x000004480",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000004480.html"
+        }
+      ]
+    },
+    {
+      "id": "arc-slat",
+      "lang": "arc",
+      "form": "šlaṭ",
+      "translit": "šlaṭ",
+      "gloss": "rule, govern",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-19-310-1 (rule, govern)"
+        }
+      ]
+    },
+    {
+      "id": "arc-sultana",
+      "lang": "arc",
+      "form": "šulṭānā",
+      "translit": "šulṭānā",
+      "gloss": "king, ruler",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-19-320-2 (king, ruler)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

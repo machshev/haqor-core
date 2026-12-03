@@ -3,7 +3,7 @@
   "root": "תלמ",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-21",
+  "updated": "2026-12-03",
   "gloss": "furrow, ridge",
   "summary": "A תֶּלֶם is a furrow or ridge in cultivated ground. The name Talmai probably draws on this word, though the personal name is kept separately.",
   "words": [
@@ -31,10 +31,29 @@
             {
               "ref": "Job.39.10"
             }
+          ],
+          "cognate_ids": [
+            "arc-telma"
           ]
         }
       ]
     }
   ],
-  "note": "תַּלְמַי is a personal name and belongs in names/talmai.json.\n\nRoot (2026-11-21): Filed under its own consonants תלם: Arabic تَلَم 'furrow, streak' (Wiktionary, root t-l-m) is the same word, and no Hebrew verb of the root is attested."
+  "note": "תַּלְמַי is a personal name and belongs in names/talmai.json.\n\nRoot (2026-11-21): Filed under its own consonants תלם: Arabic تَلَم 'furrow, streak' (Wiktionary, root t-l-m) is the same word, and no Hebrew verb of the root is attested.",
+  "cognates": [
+    {
+      "id": "arc-telma",
+      "lang": "arc",
+      "form": "telmā",
+      "translit": "telmā",
+      "gloss": "furrow",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-8-212-2 (furrow)"
+        }
+      ]
+    }
+  ]
 }

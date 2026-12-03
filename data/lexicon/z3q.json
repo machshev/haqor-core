@@ -3,7 +3,7 @@
   "root": "זעק",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "tags": [
     "cry",
     "appeal"
@@ -35,6 +35,9 @@
                 {
                   "ref": "Exo.2.23"
                 }
+              ],
+              "cognate_ids": [
+                "arc-zaaq"
               ]
             }
           ]
@@ -75,6 +78,9 @@
               "ref": "Exo.3.7",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-zaaq"
           ]
         }
       ],
@@ -102,6 +108,9 @@
                   "ref": "Dan.6.21",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-zaaq"
               ]
             }
           ]
@@ -127,6 +136,9 @@
                   "ref": "Luk.4.33",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-zaaq"
               ]
             }
           ]
@@ -148,6 +160,9 @@
                   "ref": "Luk.23.5",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-zaaq"
               ]
             }
           ]
@@ -184,7 +199,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-zaaq",
+      "lang": "arc",
+      "form": "zʁaḳ",
+      "translit": "zʿaq",
+      "gloss": "shout, cry out",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-18-130-1 (shout, cry out)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Syriac added 2026-12-01 for Revelation: מַזעֻוקָא “trumpeter” (SEDRA lexeme 904, root 574 זעק; Rev 18:22)."
 }

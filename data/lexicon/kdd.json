@@ -3,7 +3,7 @@
   "root": "כדד",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "water jar, precious stone",
   "summary": "A portable vessel for drawing and carrying water. Rebekah lowers her jar to give the servant a drink and empties it into a trough for his camels.",
   "words": [
@@ -54,6 +54,9 @@
               "ref": "Gen.24.46",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "uga-kd"
           ]
         }
       ],
@@ -107,6 +110,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-kd",
+      "lang": "uga",
+      "form": "kd",
+      "translit": "kd",
+      "gloss": "jar",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "kd[jar]N x000000600"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

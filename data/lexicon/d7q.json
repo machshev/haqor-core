@@ -3,7 +3,7 @@
   "root": "דחק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "press hard, oppress",
   "summary": "To subject people to severe pressure. Israel groans under those who oppress them.",
   "words": [
@@ -25,6 +25,9 @@
                   "ref": "Jdg.2.18",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-dhaq"
               ]
             }
           ]
@@ -60,6 +63,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-dhaq",
+      "lang": "arc",
+      "form": "dχaḳ",
+      "translit": "dḥaq",
+      "gloss": "press",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-9-342-1 (press)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

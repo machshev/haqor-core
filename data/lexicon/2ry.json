@@ -3,7 +3,7 @@
   "root": "ארי",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "manger, feeding stall",
   "summary": "The place where livestock feed. Mary lays her newborn there, and Jesus speaks of untying an animal from its stall to water it.",
   "words": [
@@ -41,11 +41,29 @@
               "ref": "Luk.13.15",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-aorya"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-aorya",
+      "lang": "arc",
+      "form": "ʔōryā",
+      "translit": "ʾōryā",
+      "gloss": "stable, stall",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-3-190-1 (stable, stall)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

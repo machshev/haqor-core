@@ -3,7 +3,7 @@
   "root": "שבח",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "praise, still",
   "summary": "שבח praises Yahweh in Piel and stills the sea in Hiphil.",
   "words": [
@@ -29,6 +29,9 @@
                   "ref": "Psa.63.4",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-sbaha"
               ]
             }
           ]
@@ -90,6 +93,9 @@
                   "ref": "Dan.5.23",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-sbaha"
               ]
             }
           ]
@@ -131,6 +137,9 @@
                   "ref": "Mat.26.30",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-sbaha"
               ]
             }
           ]
@@ -212,6 +221,9 @@
               "ref": "Mat.21.16",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-sbaha"
           ]
         }
       ]
@@ -256,5 +268,21 @@
     }
   ],
   "doctrine": [],
-  "note": "Psalm 63 uses Piel praise and Psalm 65 uses Hiphil still."
+  "note": "Psalm 63 uses Piel praise and Psalm 65 uses Hiphil still.",
+  "cognates": [
+    {
+      "id": "arc-sbaha",
+      "lang": "arc",
+      "form": "šbāχā",
+      "translit": "šbāḥā",
+      "gloss": "praise",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-16-790-1 (praise)"
+        }
+      ]
+    }
+  ]
 }

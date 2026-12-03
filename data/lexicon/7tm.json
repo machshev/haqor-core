@@ -3,7 +3,7 @@
   "root": "חתמ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "signet, seal",
   "summary": "Both nouns designate Judah’s personal seal. Tamar requests it as a pledge and later presents it to establish its owner’s identity. The verb describes an opening sealed by a discharge. The sealed of Israel are חתִֿימֵא (Rev 7:4, 8).",
   "words": [
@@ -22,6 +22,9 @@
               "ref": "Gen.38.25",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mt-hatem"
           ]
         }
       ],
@@ -44,6 +47,9 @@
               "ref": "Gen.38.18",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mt-hatem"
           ]
         }
       ],
@@ -100,6 +106,10 @@
                   "ref": "Dan.6.18",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "mt-hatam",
+                "mt-hattam"
               ]
             }
           ]
@@ -125,6 +135,10 @@
                   "ref": "Mat.27.66",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "mt-hatam",
+                "mt-hattam"
               ]
             }
           ]
@@ -173,12 +187,76 @@
           ],
           "kin": [
             "syriac-seal"
+          ],
+          "cognate_ids": [
+            "mt-thattam"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mt-hatam",
+      "lang": "sem",
+      "form": "ħatam",
+      "translit": "ħatam",
+      "gloss": "to seal with a ring or coat of arms",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "ħatam (5200a366e36f237975000e49)"
+        }
+      ],
+      "note": "Maltese."
+    },
+    {
+      "id": "mt-hattam",
+      "lang": "sem",
+      "form": "ħattam",
+      "translit": "ħattam",
+      "gloss": "to seal",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "ħattam (5200a366e36f237975000e4a)"
+        }
+      ],
+      "note": "Maltese."
+    },
+    {
+      "id": "mt-thattam",
+      "lang": "sem",
+      "form": "tħattam",
+      "translit": "tħattam",
+      "gloss": "to be sealed",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "tħattam (5200a366e36f237975000e4b)"
+        }
+      ],
+      "note": "Maltese."
+    },
+    {
+      "id": "mt-hatem",
+      "lang": "sem",
+      "form": "ħatem",
+      "translit": "ħatem",
+      "gloss": "signet ring",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "ħatem (562b8525260dc22b2ad70052)"
+        }
+      ],
+      "note": "Maltese."
+    }
+  ],
   "doctrine": [],
   "note": "Syriac added 2026-12-01 for Revelation: חתִֿימָא “sealed” (SEDRA lexeme 3495, root 699 חתמ; Rev 7:4, 7:8)."
 }

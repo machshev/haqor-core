@@ -1,5 +1,21 @@
 {
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mt-tmarrad",
+      "lang": "sem",
+      "form": "tmarrad",
+      "translit": "tmarrad",
+      "gloss": "to rise up against sth.",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "tmarrad (5200a366e36f23797500100a)"
+        }
+      ],
+      "note": "Maltese."
+    }
+  ],
   "created": "2026-11-21",
   "doctrine": [],
   "gloss": "rebel",
@@ -11,7 +27,7 @@
   "tags": [
     "kingship"
   ],
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "words": [
     {
       "gloss": "rebel",
@@ -32,7 +48,10 @@
                 }
               ],
               "gloss": "rebel against a ruler",
-              "id": "rebel-against-a-ruler"
+              "id": "rebel-against-a-ruler",
+              "cognate_ids": [
+                "mt-tmarrad"
+              ]
             }
           ],
           "stem": "qal"

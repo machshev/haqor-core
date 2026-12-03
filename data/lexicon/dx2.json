@@ -1,5 +1,21 @@
 {
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-desu",
+      "lang": "akk",
+      "form": "dešû",
+      "translit": "dešû",
+      "gloss": "sprout",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, dešû [sprout], x000066580",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000066580.html"
+        }
+      ]
+    }
+  ],
   "created": "2026-11-19",
   "doctrine": [],
   "gloss": "vegetation, grass, sprout",
@@ -11,7 +27,7 @@
   "tags": [
     "psalms-21-30"
   ],
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "words": [
     {
       "bdb": [
@@ -67,7 +83,10 @@
                 }
               ],
               "gloss": "cause to sprout",
-              "id": "cause-to-sprout"
+              "id": "cause-to-sprout",
+              "cognate_ids": [
+                "akk-desu"
+              ]
             }
           ],
           "stem": "hiphil"
@@ -84,7 +103,10 @@
                 }
               ],
               "gloss": "turn green, sprout",
-              "id": "turn-green-sprout"
+              "id": "turn-green-sprout",
+              "cognate_ids": [
+                "akk-desu"
+              ]
             }
           ],
           "stem": "qal"

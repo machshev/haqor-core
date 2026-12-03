@@ -3,7 +3,7 @@
   "root": "נבח",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "bark",
   "summary": "To give a dog's warning cry. Mute dogs unable to bark picture watchmen who fail in their duty.",
   "words": [
@@ -28,6 +28,9 @@
                   "ref": "Isa.56.10",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "mt-nebah"
               ]
             }
           ]
@@ -35,6 +38,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mt-nebah",
+      "lang": "sem",
+      "form": "nebaħ",
+      "translit": "nebaħ",
+      "gloss": "to bark",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "nebaħ (5200a366e36f23797500104c)"
+        }
+      ],
+      "note": "Maltese."
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "עקמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "crooked, perverse",
   "summary": "Turned away from what is right. The term describes a generation and the speech of people who draw disciples away.",
   "words": [
@@ -26,6 +26,9 @@
               "ref": "Act.20.30",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-aqim"
           ]
         }
       ]
@@ -60,6 +63,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-aqim",
+      "lang": "arc",
+      "form": "ʁḳīm",
+      "translit": "ʿqīm",
+      "gloss": "crooked",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-12-740-1 (crooked)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

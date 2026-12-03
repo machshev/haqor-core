@@ -3,7 +3,7 @@
   "root": "זיתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "olive",
   "summary": "The tree named in the designation Mount of Olives.",
   "words": [
@@ -30,11 +30,29 @@
               "ref": "Mat.26.30",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-zayta"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-zayta",
+      "lang": "arc",
+      "form": "zaytā",
+      "translit": "zaytā",
+      "gloss": "olive",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-5-780-1 (olive)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

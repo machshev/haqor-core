@@ -3,7 +3,7 @@
   "root": "שט",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "despise",
   "summary": "To regard someone with contempt, as in the contrast between serving two masters.",
   "words": [
@@ -26,6 +26,9 @@
                   "ref": "Mat.6.24",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "akk-satu"
               ]
             }
           ]
@@ -52,6 +55,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-satu",
+      "lang": "akk",
+      "form": "šâṭu",
+      "translit": "šâṭu",
+      "gloss": "despise",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "tsae, šâṭu [despise], x000012090",
+          "url": "https://oracc.museum.upenn.edu/tsae/cbd/akk/x000012090.html"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

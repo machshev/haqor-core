@@ -3,7 +3,7 @@
   "root": "גרפ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "fist, sweep away, clod",
   "summary": "The closed hand used to strike another in a quarrel. To carry off in a rush of water. In Deborah’s song the Kishon sweeps away the enemy. In Joel a rare noun may denote clods of earth covering seeds.",
   "words": [
@@ -47,6 +47,9 @@
                   "ref": "Jdg.5.21",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-grap"
               ]
             }
           ]
@@ -80,6 +83,21 @@
       "summary": "Joel places the seeds beneath these objects. Both the identification as clods and the connection with sweeping remain uncertain."
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-grap",
+      "lang": "arc",
+      "form": "grap",
+      "translit": "grap",
+      "gloss": "sweep",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-9-370-1 (sweep)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

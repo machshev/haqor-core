@@ -3,7 +3,7 @@
   "root": "כפת",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "bind",
   "summary": "To fasten someone with bonds. The three men are bound before being thrown into the furnace.",
   "words": [
@@ -37,6 +37,9 @@
                   "ref": "Dan.3.24",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-kpat"
               ]
             }
           ]
@@ -61,6 +64,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-kpat",
+      "lang": "arc",
+      "form": "kpat",
+      "translit": "kpat",
+      "gloss": "tie, bind",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-9-160-1 (tie, bind)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

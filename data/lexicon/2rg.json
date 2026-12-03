@@ -3,7 +3,7 @@
   "root": "ארג",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "weave, weaving, web",
   "summary": "To make cloth by interlacing threads. A weaver makes the reinforced opening of the robe.",
   "words": [
@@ -40,6 +40,9 @@
                   "ref": "Exo.39.27",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-arag"
               ]
             }
           ]
@@ -69,6 +72,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-arag",
+      "lang": "arc",
+      "form": "ʔrag",
+      "translit": "ʾrag",
+      "gloss": "weave",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-6-330-1 (weave)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

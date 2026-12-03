@@ -3,7 +3,7 @@
   "root": "סלק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "go up",
   "summary": "To travel up from one place to another, here of the Jews coming to Jerusalem.",
   "words": [
@@ -29,6 +29,9 @@
                   "ref": "Ezr.4.12",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-sleq"
               ]
             }
           ]
@@ -180,6 +183,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-sleq",
+      "lang": "arc",
+      "form": "sleḳ",
+      "translit": "sleq",
+      "gloss": "go up",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-10-471-1 (go up)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

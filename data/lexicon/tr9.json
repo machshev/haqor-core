@@ -3,7 +3,7 @@
   "root": "תרצ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "rush",
   "summary": "To move quickly and headlong, as the herd does toward the lake.",
   "words": [
@@ -74,6 +74,10 @@
               "ref": "Act.9.11",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-tarsu",
+            "arc-tris"
           ]
         },
         {
@@ -114,6 +118,36 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-tarsu",
+      "lang": "akk",
+      "form": "tarṣu",
+      "translit": "tarṣu",
+      "gloss": "straight",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, tarṣu [straight], x000129850",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000129850.html"
+        }
+      ]
+    },
+    {
+      "id": "arc-tris",
+      "lang": "arc",
+      "form": "trīṣ",
+      "translit": "trīṣ",
+      "gloss": "straight",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-12-730-1 (straight)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

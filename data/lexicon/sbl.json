@@ -3,7 +3,7 @@
   "root": "סבל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "bear a load, Sibboleth",
   "summary": "To carry something heavy. Jacob pictures Issachar lowering his shoulder to bear a burden. The pronunciation of Shibboleth that betrays an Ephraimite at the Jordan crossing. The opening sound distinguishes the two forms.",
   "words": [
@@ -25,6 +25,9 @@
                   "ref": "Gen.49.15",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-sbal"
               ]
             }
           ]
@@ -218,6 +221,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-sbal",
+      "lang": "arc",
+      "form": "sbal",
+      "translit": "sbal",
+      "gloss": "carry (bear)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-10-610-2 (carry (bear))"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

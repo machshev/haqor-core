@@ -3,7 +3,7 @@
   "root": "רקק",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-03",
   "gloss": "only, surely",
   "summary": "רק is a restrictive particle marking limitation or emphasis.",
   "words": [
@@ -101,6 +101,9 @@
                   "ref": "Lev.15.8",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-raq"
               ]
             }
           ]
@@ -135,5 +138,21 @@
     }
   ],
   "doctrine": [],
-  "note": "Drafted from Psalms 32–33 audit."
+  "note": "Drafted from Psalms 32–33 audit.",
+  "cognates": [
+    {
+      "id": "arc-raq",
+      "lang": "arc",
+      "form": "raḳ",
+      "translit": "raq",
+      "gloss": "spit",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-4-560-1 (spit)"
+        }
+      ]
+    }
+  ]
 }

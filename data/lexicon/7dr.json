@@ -3,7 +3,7 @@
   "root": "חדר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "inner room, encircle",
   "summary": "A private chamber inside a house. Joseph withdraws into the room to weep away from his brothers. The Syriac adverb חֻודֿרָנָאיִתֿ is “all around” (Rev 4:8).",
   "words": [
@@ -22,6 +22,9 @@
               "ref": "Gen.43.30",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "uga-hdr"
           ]
         }
       ],
@@ -136,6 +139,9 @@
               "ref": "Act.3.10",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-hadora"
           ]
         }
       ]
@@ -169,7 +175,39 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-hdr",
+      "lang": "uga",
+      "form": "ḥdr",
+      "translit": "ḥdr",
+      "gloss": "room",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "ḥdr[room]N x000004690"
+        }
+      ],
+      "sounds": {
+        "ח": "ḥ"
+      }
+    },
+    {
+      "id": "arc-hadora",
+      "lang": "arc",
+      "form": "χādōrā",
+      "translit": "ḥādōrā",
+      "gloss": "beggar",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-11-530-2 (beggar)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Syriac added 2026-12-01 for Revelation: חֻודֿרָנָאיִתֿ “round about” (SEDRA lexeme 963, root 598 חדר; Rev 4:8)."
 }

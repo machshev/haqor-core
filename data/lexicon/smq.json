@@ -3,7 +3,7 @@
   "root": "סמק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "red",
   "summary": "Having the color of the sky from which the observers forecast the weather. The adjective סֻומָקָא is the red horse and the scarlet beast (Rev 6:4; 17:3).",
   "words": [
@@ -30,6 +30,9 @@
                   "ref": "Mat.16.3",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-smiq"
               ]
             }
           ]
@@ -63,12 +66,30 @@
           ],
           "kin": [
             "syriac-red"
+          ],
+          "cognate_ids": [
+            "arc-smiq"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-smiq",
+      "lang": "arc",
+      "form": "smïḳ",
+      "translit": "smïq",
+      "gloss": "red",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-15-660-2 (red)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Syriac added 2026-12-01 for Revelation: סֻומָקָא “red” (SEDRA lexeme 2158, root 1290 סמק; Rev 17:3, 6:4)."
 }

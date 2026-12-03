@@ -3,7 +3,7 @@
   "root": "סתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "winter, stormy weather",
   "summary": "The cold season that makes flight difficult, or the unsettled weather signaled by the sky.",
   "words": [
@@ -33,6 +33,9 @@
               "ref": "Mat.24.20",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-satwa"
           ]
         }
       ]
@@ -60,6 +63,9 @@
                   "ref": "Act.28.11",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-satwa"
               ]
             }
           ]
@@ -67,6 +73,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-satwa",
+      "lang": "arc",
+      "form": "satwā",
+      "translit": "satwā",
+      "gloss": "winter",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-14-740-1 (winter)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

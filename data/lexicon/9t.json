@@ -3,7 +3,7 @@
   "root": "צת",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "listen to",
   "summary": "To pay attention to someone’s voice, as the bridegroom’s friend does when he hears him.",
   "words": [
@@ -26,6 +26,9 @@
                   "ref": "Jhn.3.29",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-sat"
               ]
             }
           ]
@@ -33,6 +36,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-sat",
+      "lang": "arc",
+      "form": "ṣāt",
+      "translit": "ṣāt",
+      "gloss": "listen",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-15-420-1 (listen)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

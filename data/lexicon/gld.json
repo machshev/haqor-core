@@ -3,7 +3,7 @@
   "root": "גלד",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "skin; ice, crystal",
   "summary": "The surface of the body. Job pictures his sackcloth sewn directly onto his skin. The Syriac גּלִידָֿא is ice and so crystal, to which the sea before the throne and the river of life are likened (Rev 4:6; 22:1).",
   "words": [
@@ -25,6 +25,9 @@
               "ref": "Job.16.15",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mt-gild"
           ]
         }
       ]
@@ -60,7 +63,23 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mt-gild",
+      "lang": "sem",
+      "form": "ġild",
+      "translit": "ġild",
+      "gloss": "skin",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "ġild (522d86236f3bad5137000da4)"
+        }
+      ],
+      "note": "Maltese."
+    }
+  ],
   "doctrine": [],
   "note": "Syriac added 2026-12-01 for Revelation: גּלִידָֿא “ice, crystal” (SEDRA lexeme 577, root 374 גלד; Rev 22:1, 4:6). The Syriac גּלִידָֿא “ice, crystal” shares the spelling; how it joins the Hebrew skin is not shown."
 }

@@ -2,7 +2,7 @@
   "id": "3ms",
   "root": "עמס",
   "status": "draft",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "gloss": "load, carry a burden",
   "summary": "A person loads a donkey or takes up a burden. Isaiah uses the image of carrying to describe God’s care for his people, and the psalm blesses him for bearing day by day.",
   "words": [
@@ -39,6 +39,9 @@
                   "ref": "Psa.68.20",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "uga-ams"
               ]
             }
           ]
@@ -60,6 +63,9 @@
                   "ref": "2Ch.10.11",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "uga-ams"
               ]
             }
           ]
@@ -84,13 +90,34 @@
               "ref": "Zec.12.3",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "uga-ams"
           ]
         }
       ]
     }
   ],
   "note": "Psalm 68 leaves the object of “bear” unstated. The scriptural parallel in Isaiah 46 makes bearing the people a possible reading. The unrelated Asherite place Amad has a different final consonant.",
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-ams",
+      "lang": "uga",
+      "form": "ʿms",
+      "translit": "ʿms",
+      "gloss": "load",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "ʿms[load]V x000003290"
+        }
+      ],
+      "sounds": {
+        "ע": "ʿ"
+      }
+    }
+  ],
   "created": "2026-11-19",
   "doctrine": []
 }

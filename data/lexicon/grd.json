@@ -3,7 +3,7 @@
   "root": "גרד",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "scrape oneself",
   "summary": "Job uses a broken piece of pottery to scrape his own sores as he sits among the ashes.",
   "words": [
@@ -28,6 +28,9 @@
                   "ref": "Job.2.8",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-grad"
               ]
             }
           ]
@@ -35,6 +38,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-grad",
+      "lang": "arc",
+      "form": "grad",
+      "translit": "grad",
+      "gloss": "scrape",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-5-480-1 (scrape)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

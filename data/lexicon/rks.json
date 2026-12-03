@@ -3,7 +3,7 @@
   "root": "רכס",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-03",
   "gloss": "shackle, snare",
   "summary": "רכס denotes a restraint or snare that binds and entangles.",
   "words": [
@@ -53,6 +53,9 @@
                 {
                   "ref": "Exo.39.21"
                 }
+              ],
+              "cognate_ids": [
+                "akk-rakasu"
               ]
             }
           ]
@@ -83,5 +86,22 @@
     }
   ],
   "doctrine": [],
-  "note": "Drafted for Psalm 31 coverage."
+  "note": "Drafted for Psalm 31 coverage.",
+  "cognates": [
+    {
+      "id": "akk-rakasu",
+      "lang": "akk",
+      "form": "rakāsu",
+      "translit": "rakāsu",
+      "gloss": "bind",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, rakāsu [bind], x000015860",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000015860.html"
+        }
+      ]
+    }
+  ]
 }

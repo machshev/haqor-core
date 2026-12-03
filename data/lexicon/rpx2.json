@@ -3,7 +3,7 @@
   "root": "רפשא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "winnowing shovel",
   "summary": "An implement for separating grain from chaff on the threshing floor.",
   "words": [
@@ -22,11 +22,45 @@
               "ref": "Mat.3.12",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-rapsu",
+            "arc-rapsa"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-rapsu",
+      "lang": "akk",
+      "form": "rapšu",
+      "translit": "rapšu",
+      "gloss": "winnowing shovel",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, rapšu [winnowing shovel], x000015430",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000015430.html"
+        }
+      ]
+    },
+    {
+      "id": "arc-rapsa",
+      "lang": "arc",
+      "form": "rapšā",
+      "translit": "rapšā",
+      "gloss": "shovel",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-8-240-2 (shovel)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

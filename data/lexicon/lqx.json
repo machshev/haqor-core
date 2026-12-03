@@ -3,7 +3,7 @@
   "root": "לקש",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "late rain",
   "summary": "The spring rain that precedes harvest, paired with the early rain in the promise of grain, wine and oil. The noun לֶקֶשׁ denotes the crop that grows after mowing.",
   "words": [
@@ -101,11 +101,29 @@
           ],
           "kin": [
             "late-rain"
+          ],
+          "cognate_ids": [
+            "arc-lqis"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-lqis",
+      "lang": "arc",
+      "form": "lḳīš",
+      "translit": "lqīš",
+      "gloss": "late",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-14-170-2 (late)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

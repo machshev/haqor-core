@@ -3,7 +3,7 @@
   "root": "כנש",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "gather, assemble",
   "summary": "To bring a group together or meet as a group. The king summons provincial officials and they gather before the image.",
   "words": [
@@ -29,6 +29,9 @@
                   "ref": "Dan.3.2",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-knas"
               ]
             }
           ]
@@ -226,6 +229,9 @@
                   "ref": "Mat.27.27",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-knas"
               ]
             }
           ]
@@ -492,6 +498,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-knas",
+      "lang": "arc",
+      "form": "knaš",
+      "translit": "knaš",
+      "gloss": "collect, gather",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-12-210-1 (collect, gather)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

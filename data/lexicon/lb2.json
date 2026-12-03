@@ -3,7 +3,7 @@
   "root": "לבא",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-03",
   "gloss": "lions",
   "summary": "לְבָאִים are lions, the fierce enemies pictured in Psalm 57.",
   "words": [
@@ -24,6 +24,9 @@
               "ref": "Psa.57.5",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-labu"
           ]
         }
       ]
@@ -74,10 +77,30 @@
             {
               "ref": "Num.24.9"
             }
+          ],
+          "cognate_ids": [
+            "akk-labu"
           ]
         }
       ]
     }
   ],
-  "note": "Drafted for Psalm 57 coverage. Root relation to לבב remains uncertain."
+  "note": "Drafted for Psalm 57 coverage. Root relation to לבב remains uncertain.",
+  "cognates": [
+    {
+      "id": "akk-labu",
+      "lang": "akk",
+      "form": "lābu",
+      "translit": "lābu",
+      "gloss": "lion",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, lābu [lion], x000100320",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000100320.html"
+        }
+      ]
+    }
+  ]
 }

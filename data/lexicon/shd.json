@@ -3,7 +3,7 @@
   "root": "סהד",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "testify, witness",
   "summary": "A witness bears testimony about a matter. A statement or an act can serve as evidence for those who hear or see it.",
   "words": [
@@ -30,6 +30,9 @@
                   "ref": "Mat.19.18",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-sahda"
               ]
             }
           ]
@@ -84,6 +87,9 @@
               "ref": "Mat.26.65",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-sahda"
           ]
         }
       ]
@@ -124,6 +130,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-sahda",
+      "lang": "arc",
+      "form": "sāhdā",
+      "translit": "sāhdā",
+      "gloss": "witness",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-21-230-1 (witness)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

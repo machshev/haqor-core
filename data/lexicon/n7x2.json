@@ -3,7 +3,7 @@
   "root": "נחשא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "copper money",
   "summary": "Base-metal money mentioned alongside gold and silver in the instructions to the Twelve.",
   "words": [
@@ -22,11 +22,29 @@
               "ref": "Mat.10.9",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-nhasa"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-nhasa",
+      "lang": "arc",
+      "form": "nχāšā",
+      "translit": "nḥāšā",
+      "gloss": "copper, bronze",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-9-660-1 (copper, bronze)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

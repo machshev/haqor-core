@@ -3,7 +3,7 @@
   "root": "צמת",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "destruction",
     "land"
@@ -95,6 +95,9 @@
                 {
                   "ref": "Psa.94.23"
                 }
+              ],
+              "cognate_ids": [
+                "uga-smt"
               ]
             }
           ]
@@ -127,7 +130,25 @@
       "gender": "f"
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-smt",
+      "lang": "uga",
+      "form": "ṣmt",
+      "translit": "ṣmt",
+      "gloss": "destroy",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "ṣmt[destroy]V x000006110"
+        }
+      ],
+      "sounds": {
+        "צ": "ṣ"
+      }
+    }
+  ],
   "doctrine": [],
   "note": "The Arabic verb ṣamata concerns silence. It supplies insufficient evidence for a historical link to the Hebrew verb of destruction. The place name Zin and the word for flocks have different consonants."
 }

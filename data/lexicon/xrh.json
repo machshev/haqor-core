@@ -3,7 +3,7 @@
   "root": "שרה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "grape liquid, loose, release",
   "summary": "Liquid made from grapes, included among the products of the vine from which a Nazirite abstains.",
   "words": [
@@ -105,6 +105,9 @@
                   "ref": "Dan.2.22",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-sra"
               ]
             },
             {
@@ -548,6 +551,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-sra",
+      "lang": "arc",
+      "form": "šrā",
+      "translit": "šrā",
+      "gloss": "dwell, live",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-7-110-2 (dwell, live)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

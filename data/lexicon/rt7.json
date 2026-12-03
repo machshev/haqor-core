@@ -3,7 +3,7 @@
   "root": "רתח",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "seethe, bring to a boil",
   "summary": "Job feels his inward parts churning in distress. Leviathan makes the deep churn like a boiling pot.",
   "words": [
@@ -45,6 +45,9 @@
                   "ref": "Job.41.23",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-rtah"
               ]
             }
           ]
@@ -138,6 +141,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-rtah",
+      "lang": "arc",
+      "form": "rtaχ",
+      "translit": "rtaḥ",
+      "gloss": "boil (vb)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-5-220-1 (boil (vb))"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

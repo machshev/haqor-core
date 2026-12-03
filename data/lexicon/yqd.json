@@ -3,7 +3,7 @@
   "root": "יקד",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "burn, hearth",
   "summary": "The priest keeps the altar fire burning. The hearth is the place where the offering lies through the night.",
   "words": [
@@ -179,6 +179,9 @@
                   "ref": "Dan.3.26",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-yqad"
               ]
             }
           ]
@@ -252,6 +255,9 @@
                   "ref": "Mat.13.40",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-yqad"
               ]
             }
           ]
@@ -324,6 +330,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-yqad",
+      "lang": "arc",
+      "form": "yḳad",
+      "translit": "yqad",
+      "gloss": "burn (vb trans)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-1-851-1 (burn (vb trans))"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

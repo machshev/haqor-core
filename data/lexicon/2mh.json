@@ -3,7 +3,7 @@
   "root": "אמה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "female slave",
   "summary": "A woman in household service. Rachel calls Bilhah her maidservant, and Sarah uses the term of Hagar when speaking of her and her son.",
   "words": [
@@ -42,6 +42,9 @@
               "ref": "Gen.31.33",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "uga-aamt"
           ]
         }
       ],
@@ -71,6 +74,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-aamt",
+      "lang": "uga",
+      "form": "ʾamt",
+      "translit": "ʾamt",
+      "gloss": "(female) slave",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "ʾamt[(female) slave]N x000003870"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

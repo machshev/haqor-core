@@ -1,5 +1,78 @@
 {
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-neqba",
+      "lang": "arc",
+      "form": "neḳbā",
+      "translit": "neqbā",
+      "gloss": "female (adj)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-3-130-1 (female (adj))"
+        }
+      ]
+    },
+    {
+      "id": "arc-nqab",
+      "lang": "arc",
+      "form": "nḳab",
+      "translit": "nqab",
+      "gloss": "bore",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-9-460-1 (bore)"
+        }
+      ]
+    },
+    {
+      "id": "arc-neqbta",
+      "lang": "arc",
+      "form": "neḳbtā",
+      "translit": "neqbtā",
+      "gloss": "female",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-2-240-1 (female)"
+        }
+      ]
+    },
+    {
+      "id": "mt-naqab",
+      "lang": "sem",
+      "form": "naqab",
+      "translit": "naqab",
+      "gloss": "to pierce",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "naqab (5200a366e36f2379750010b3)"
+        }
+      ],
+      "note": "Maltese."
+    },
+    {
+      "id": "mt-naqqab",
+      "lang": "sem",
+      "form": "naqqab",
+      "translit": "naqqab",
+      "gloss": "to pierce",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "naqqab (5200a366e36f2379750010b4)"
+        }
+      ],
+      "note": "Maltese."
+    }
+  ],
   "created": "2026-11-20",
   "doctrine": [],
   "gloss": "female, specify, blaspheme, hammer, mallet, quarry hollow, socket, setting",
@@ -11,7 +84,7 @@
   "tags": [
     "body"
   ],
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "words": [
     {
       "gender": "f",
@@ -35,7 +108,11 @@
               "role": "defining"
             }
           ],
-          "gloss": "female"
+          "gloss": "female",
+          "cognate_ids": [
+            "arc-neqba",
+            "arc-neqbta"
+          ]
         }
       ],
       "usage": {
@@ -159,6 +236,11 @@
                   "ref": "2Ki.18.21",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-nqab",
+                "mt-naqab",
+                "mt-naqqab"
               ]
             }
           ]
@@ -224,6 +306,10 @@
               "ref": "Mat.19.4",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-neqba",
+            "arc-neqbta"
           ]
         }
       ]

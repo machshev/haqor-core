@@ -3,7 +3,7 @@
   "root": "סדר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "porch, vestibule",
   "summary": "An area through which Ehud leaves the upper room. Its position on his way out is clearer than its architectural form.",
   "words": [
@@ -69,11 +69,30 @@
               "ref": "Job.10.22",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-sadaru"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-sadaru",
+      "lang": "akk",
+      "form": "sadāru",
+      "translit": "sadāru",
+      "gloss": "place in order",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "adsd, sadāru [place in order], x000004380",
+          "url": "https://oracc.museum.upenn.edu/adsd/cbd/akk/x000004380.html"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

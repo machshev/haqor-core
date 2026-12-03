@@ -3,7 +3,7 @@
   "root": "טענ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "load, pierce",
   "summary": "To put a burden on a pack animal. Pharaoh instructs Joseph’s brothers to load their beasts for the trip to Canaan.",
   "words": [
@@ -81,6 +81,9 @@
                   "ref": "Mat.8.17",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-taan"
               ]
             }
           ]
@@ -118,6 +121,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-taan",
+      "lang": "arc",
+      "form": "ṭʁan",
+      "translit": "ṭʿan",
+      "gloss": "carry (bear)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-10-610-1 (carry (bear))"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

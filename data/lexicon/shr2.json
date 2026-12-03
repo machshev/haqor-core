@@ -3,7 +3,7 @@
   "root": "סהרא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "moon",
   "summary": "The light in the night sky that Jesus says will cease to give its light.",
   "words": [
@@ -22,11 +22,29 @@
               "ref": "Mat.24.29",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-sahra"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-sahra",
+      "lang": "arc",
+      "form": "sahrā",
+      "translit": "sahrā",
+      "gloss": "moon",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-1-530-1 (moon)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

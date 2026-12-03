@@ -3,7 +3,7 @@
   "root": "רטב",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "moist, be drenched",
   "summary": "The adjective describes a thriving plant full of moisture. The verb describes people drenched by rain in the mountains.",
   "words": [
@@ -24,6 +24,9 @@
               "ref": "Job.8.16",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-ratbu"
           ]
         }
       ]
@@ -95,11 +98,30 @@
               "ref": "Luk.23.31",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-ratbu"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-ratbu",
+      "lang": "akk",
+      "form": "raṭbu",
+      "translit": "raṭbu",
+      "gloss": "moist",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, raṭbu [moist], x000141910",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000141910.html"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

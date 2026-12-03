@@ -3,7 +3,7 @@
   "root": "אשד",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "slope",
   "summary": "The sloping ground of the ravines extending toward Ar on Moab’s border.",
   "words": [
@@ -82,6 +82,9 @@
                   "ref": "Mat.26.28",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-asad"
               ]
             }
           ]
@@ -89,6 +92,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-asad",
+      "lang": "arc",
+      "form": "ʔšad",
+      "translit": "ʾšad",
+      "gloss": "pour",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-9-350-2 (pour)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

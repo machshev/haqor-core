@@ -3,7 +3,7 @@
   "root": "מרא",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "crop of a bird, lord",
   "summary": "The part of a sacrificial bird removed before the rest is burned. The priest discards it with its contents or adhering material at the ash heap east of the altar. Aramaic מָרֵא is a title for a master or lord. Daniel uses it in addressing the king and in speaking of God.",
   "words": [
@@ -47,6 +47,10 @@
               "ref": "2Sa.6.13",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-maru",
+            "uga-mrau"
           ]
         }
       ]
@@ -109,6 +113,9 @@
               "ref": "Dan.5.23",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-marya"
           ]
         }
       ]
@@ -465,6 +472,9 @@
               "ref": "Mat.28.6",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-marya"
           ]
         }
       ]
@@ -549,6 +559,50 @@
       "summary": "The verb and the noun for an imitator share a sense distinct from the root's words for lordship. Their historical relationship is uncertain."
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-maru",
+      "lang": "akk",
+      "form": "marû",
+      "translit": "marû",
+      "gloss": "fattened",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, marû [fattened], x000012760",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000012760.html"
+        }
+      ]
+    },
+    {
+      "id": "uga-mrau",
+      "lang": "uga",
+      "form": "mrʾu",
+      "translit": "mrʾu",
+      "gloss": "fattened",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "mrʾu[fattened]AJ x000001430"
+        }
+      ]
+    },
+    {
+      "id": "arc-marya",
+      "lang": "arc",
+      "form": "māryā",
+      "translit": "māryā",
+      "gloss": "master",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-19-410-1 (master)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

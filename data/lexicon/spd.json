@@ -3,7 +3,7 @@
   "root": "ספד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-20",
+  "updated": "2026-12-03",
   "tags": [
     "psalms",
     "creation",
@@ -36,6 +36,9 @@
                 {
                   "ref": "Gen.23.2"
                 }
+              ],
+              "cognate_ids": [
+                "akk-sapadu"
               ]
             }
           ]
@@ -62,13 +65,63 @@
             {
               "ref": "Gen.50.10"
             }
+          ],
+          "cognate_ids": [
+            "akk-sapdu",
+            "akk-sipdu"
           ]
         }
       ],
       "gender": "m"
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-sapdu",
+      "lang": "akk",
+      "form": "sapdu",
+      "translit": "sapdu",
+      "gloss": "mourning",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, sapdu [mourning], x000142510",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000142510.html"
+        }
+      ]
+    },
+    {
+      "id": "akk-sapadu",
+      "lang": "akk",
+      "form": "sapādu",
+      "translit": "sapādu",
+      "gloss": "mourn",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, sapādu [mourn], x000096710",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000096710.html"
+        }
+      ]
+    },
+    {
+      "id": "akk-sipdu",
+      "lang": "akk",
+      "form": "sipdu",
+      "translit": "sipdu",
+      "gloss": "wailing",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro, sipdu [wailing], x000016810",
+          "url": "https://oracc.museum.upenn.edu/cmawro/cbd/akk/x000016810.html"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Added the noun מִסְפֵּד o.cc.ab required by the brief; the redirect m.cs.ah remains assigned to the same root elsewhere."
 }

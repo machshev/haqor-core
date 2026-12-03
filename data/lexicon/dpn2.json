@@ -3,7 +3,7 @@
   "root": "דפנא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "side, flank",
   "summary": "The side of the body. A soldier strikes Jesus there with a spear, and Thomas asks to touch the wound.",
   "words": [
@@ -26,11 +26,29 @@
               "ref": "Jhn.20.25",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-dapna"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-dapna",
+      "lang": "arc",
+      "form": "dapnā",
+      "translit": "dapnā",
+      "gloss": "side",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-12-360-3 (side)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

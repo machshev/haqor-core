@@ -3,7 +3,7 @@
   "root": "סכת",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "gloss": "be silent",
   "summary": "To become quiet and attentive. Moses and the Levitical priests call Israel to silence so the people can hear.",
   "words": [
@@ -28,6 +28,12 @@
                   "ref": "Deu.27.9",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "akk-saktu",
+                "akk-sakatu",
+                "mt-siket",
+                "mt-sieket"
               ]
             }
           ]
@@ -35,6 +41,67 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-saktu",
+      "lang": "akk",
+      "form": "saktu",
+      "translit": "saktu",
+      "gloss": "silent",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, saktu [silent], x000062960",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000062960.html"
+        }
+      ]
+    },
+    {
+      "id": "akk-sakatu",
+      "lang": "akk",
+      "form": "sakātu",
+      "translit": "sakātu",
+      "gloss": "be(come) silent",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, sakātu [be(come) silent], x000060500",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000060500.html"
+        }
+      ]
+    },
+    {
+      "id": "mt-siket",
+      "lang": "sem",
+      "form": "siket",
+      "translit": "siket",
+      "gloss": "to be silent",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "siket (5200a366e36f237975001324)"
+        }
+      ],
+      "note": "Maltese."
+    },
+    {
+      "id": "mt-sieket",
+      "lang": "sem",
+      "form": "sieket",
+      "translit": "sieket",
+      "gloss": "silent",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "sieket (522d86316f3bad5137000ef8)"
+        }
+      ],
+      "note": "Maltese."
+    }
+  ],
   "doctrine": []
 }

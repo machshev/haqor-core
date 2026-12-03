@@ -3,7 +3,7 @@
   "root": "קדלא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "neck",
   "summary": "The part of the body supporting the head. In Stephen’s rebuke a stiff neck expresses stubborn resistance.",
   "words": [
@@ -22,11 +22,29 @@
               "ref": "Act.7.51",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-qdala"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-qdala",
+      "lang": "arc",
+      "form": "ḳdālā",
+      "translit": "qdālā",
+      "gloss": "neck",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-4-280-1 (neck)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

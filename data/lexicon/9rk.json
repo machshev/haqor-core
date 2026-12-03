@@ -24,6 +24,9 @@
               "ref": "2Ch.2.15",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-surka"
           ]
         }
       ]
@@ -47,6 +50,9 @@
                   "ref": "Act.4.34",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-surka"
               ]
             }
           ]
@@ -54,7 +60,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-surka",
+      "lang": "arc",
+      "form": "ṣurkā",
+      "translit": "ṣurkā",
+      "gloss": "need, necessity",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-17-450-1 (need, necessity)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
-  "updated": "2026-11-30"
+  "updated": "2026-12-03"
 }

@@ -3,7 +3,7 @@
   "root": "טפח",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [],
   "gloss": "spread out, handbreadth",
   "summary": "A handbreadth measures the rim around the table and the thickness of the bronze sea. Counting a life in handbreadths makes its brevity felt.",
@@ -96,6 +96,9 @@
                   "ref": "Lam.2.22",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-tpah"
               ]
             }
           ]
@@ -150,7 +153,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-tpah",
+      "lang": "arc",
+      "form": "ṭpaχ",
+      "translit": "ṭpaḥ",
+      "gloss": "spread out",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-9-340-3 (spread out)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Lane’s طفح on p. 1859 describes overflowing. It provides little evidence for the Hebrew measure or for tending children. The two vocalizations of the measure occur in distinct passages."
 }

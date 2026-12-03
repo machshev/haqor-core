@@ -3,7 +3,7 @@
   "root": "ענב",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "gloss": "grape",
   "summary": "The fruit of the vine. Pharaoh’s cupbearer takes grapes and presses them into the cup.",
   "words": [
@@ -30,6 +30,9 @@
               "ref": "Gen.49.11",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-aenba"
           ]
         }
       ],
@@ -38,6 +41,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-aenba",
+      "lang": "arc",
+      "form": "ʁenbā",
+      "translit": "ʿenbā",
+      "gloss": "grape",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-5-760-1 (grape)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -1,5 +1,20 @@
 {
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-smala",
+      "lang": "arc",
+      "form": "smālā",
+      "translit": "smālā",
+      "gloss": "left (side)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-12-420-1 (left (side))"
+        }
+      ]
+    }
+  ],
   "created": "2026-11-21",
   "doctrine": [],
   "gloss": "left",
@@ -10,7 +25,7 @@
   "tags": [
     "direction"
   ],
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "words": [
     {
       "gender": "m",
@@ -28,7 +43,10 @@
             }
           ],
           "gloss": "the left",
-          "id": "left-side"
+          "id": "left-side",
+          "cognate_ids": [
+            "arc-smala"
+          ]
         },
         {
           "definition": "The north side of a place, corresponding to the left when facing east.",
@@ -60,6 +78,9 @@
               "ref": "Sng.8.3",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-smala"
           ]
         }
       ]
@@ -118,6 +139,9 @@
               "ref": "Lev.14.27",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-smala"
           ]
         }
       ]
@@ -158,6 +182,9 @@
               "ref": "Mat.27.38",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-smala"
           ]
         }
       ]

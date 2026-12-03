@@ -3,7 +3,7 @@
   "root": "לט",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "tags": [],
   "gloss": "aromatic resin",
   "summary": "The camel caravan heading for Egypt carries this aromatic along with spices and balm. Jacob later includes the same product in a gift of the best produce of the land.",
@@ -53,6 +53,9 @@
                   "ref": "Mat.5.44",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-lat"
               ]
             }
           ]
@@ -98,7 +101,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-lat",
+      "lang": "arc",
+      "form": "lāṭ",
+      "translit": "lāṭ",
+      "gloss": "curse",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-22-240-1 (curse)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The noun lacks the consonants of לחש, under which it is indexed by page order. Identification as the resin of a rockrose remains uncertain.\n\nRoot (2026-11-21): Filed under its own consonants לט: the resin is a loan (Akkadian ladinnu, Greek ladanon), and no Hebrew root is known. It is not the root לוט 'wrap'."
 }

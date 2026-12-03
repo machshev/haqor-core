@@ -3,7 +3,7 @@
   "root": "דוש",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "threshing",
   "summary": "The work of separating grain at harvest. In the promise of plenty, the threshing season lasts until the grape harvest begins.",
   "words": [
@@ -72,6 +72,9 @@
                   "ref": "Deu.25.4",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-das"
               ]
             }
           ]
@@ -172,6 +175,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-das",
+      "lang": "arc",
+      "form": "dāš",
+      "translit": "dāš",
+      "gloss": "thresh",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-8-340-1 (thresh)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "שחנ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "boil",
   "summary": "A skin eruption that breaks out on the people and animals of Egypt.",
   "words": [
@@ -60,6 +60,9 @@
                   "ref": "Mrk.14.67",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-shen"
               ]
             }
           ]
@@ -90,6 +93,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-shen",
+      "lang": "arc",
+      "form": "šχen",
+      "translit": "šḥen",
+      "gloss": "warm",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-15-851-2 (warm)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

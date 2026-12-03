@@ -3,7 +3,7 @@
   "root": "שבבא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "neighbor",
   "summary": "Someone living nearby. Elizabeth's neighbors hear of the birth, and the people in the parables call their neighbors to share their joy.",
   "words": [
@@ -38,11 +38,29 @@
               "ref": "Luk.15.9",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-sbaba"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-sbaba",
+      "lang": "arc",
+      "form": "šbābā",
+      "translit": "šbābā",
+      "gloss": "neighbor",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-19-540-3 (neighbor)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

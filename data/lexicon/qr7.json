@@ -3,7 +3,7 @@
   "root": "קרח",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-03",
   "gloss": "make bald; bald, ice",
   "summary": "קרח covers making the head bald, baldness and bald people, and the separate noun ice or frost. Personal names formed from the baldness sense are kept in dedicated name entries.",
   "words": [
@@ -78,6 +78,9 @@
                   "ref": "Mic.1.16",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-qrah"
               ]
             }
           ]
@@ -95,6 +98,9 @@
                   "ref": "Jer.16.6",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-qrah"
               ]
             }
           ]
@@ -112,6 +118,9 @@
                   "ref": "Ezk.27.31",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-qrah"
               ]
             }
           ]
@@ -129,6 +138,9 @@
                   "ref": "Ezk.29.18",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-qrah"
               ]
             }
           ]
@@ -153,6 +165,9 @@
               "ref": "Lev.13.42",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-qrah"
           ]
         }
       ]
@@ -177,11 +192,30 @@
             {
               "ref": "2Ki.2.23"
             }
+          ],
+          "cognate_ids": [
+            "arc-qrah"
           ]
         }
       ]
     }
   ],
   "doctrine": [],
-  "note": "Proper names קֹרַח and קָרֵחַ are represented by names/korah.json and names/kareah.json. Arabic qaraḥ and Akkadian qarḫu are leads in the brief and require source citations before adding as cognates."
+  "note": "Proper names קֹרַח and קָרֵחַ are represented by names/korah.json and names/kareah.json. Arabic qaraḥ and Akkadian qarḫu are leads in the brief and require source citations before adding as cognates.",
+  "cognates": [
+    {
+      "id": "arc-qrah",
+      "lang": "arc",
+      "form": "ḳrāχ",
+      "translit": "qrāḥ",
+      "gloss": "bald",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-4-930-1 (bald)"
+        }
+      ]
+    }
+  ]
 }

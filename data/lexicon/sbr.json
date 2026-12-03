@@ -3,7 +3,7 @@
   "root": "סבר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "intend, plan",
   "summary": "To conceive a purpose. The horn intends to change times and law.",
   "words": [
@@ -113,6 +113,9 @@
                   "ref": "Mat.12.21",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-sbar"
               ]
             }
           ]
@@ -254,6 +257,9 @@
               "ref": "Luk.6.35",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-sbar"
           ]
         }
       ]
@@ -328,6 +334,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-sbar",
+      "lang": "arc",
+      "form": "sbar",
+      "translit": "sbar",
+      "gloss": "hope",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-16-630-1 (hope)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

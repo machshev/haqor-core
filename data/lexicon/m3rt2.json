@@ -3,7 +3,7 @@
   "root": "מערתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "den, cave",
   "summary": "A sheltered hiding place, here the retreat of robbers.",
   "words": [
@@ -22,11 +22,29 @@
               "ref": "Mat.21.13",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-maarta"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-maarta",
+      "lang": "arc",
+      "form": "mʁartā",
+      "translit": "mʿartā",
+      "gloss": "cave",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-1-280-2 (cave)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

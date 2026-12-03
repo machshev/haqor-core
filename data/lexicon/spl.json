@@ -3,7 +3,7 @@
   "root": "ספל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "bowl, basin",
   "summary": "A vessel for holding liquid. Jael presents milk in a bowl, and Gideon wrings a bowlful of water from the fleece.",
   "words": [
@@ -26,6 +26,9 @@
               "ref": "Jdg.6.38",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "akk-saplu"
           ]
         }
       ],
@@ -34,6 +37,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-saplu",
+      "lang": "akk",
+      "form": "saplu",
+      "translit": "saplu",
+      "gloss": "bowl",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, saplu [bowl], x000030390",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000030390.html"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

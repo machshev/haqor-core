@@ -3,7 +3,7 @@
   "root": "בטל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "cease, stop",
   "summary": "In Ecclesiastes the women who grind grain stop their work. In the Aramaic of Ezra, work on the temple ceases and officials order the builders to stop.",
   "words": [
@@ -41,6 +41,9 @@
                   "ref": "Ezr.6.8",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-btel"
               ]
             }
           ]
@@ -58,6 +61,10 @@
                   "ref": "Ezr.4.24",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "akk-batalu",
+                "arc-btel"
               ]
             }
           ]
@@ -88,6 +95,9 @@
               ],
               "kin": [
                 "cease"
+              ],
+              "cognate_ids": [
+                "arc-btel"
               ]
             }
           ]
@@ -227,6 +237,36 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-batalu",
+      "lang": "akk",
+      "form": "baṭālu",
+      "translit": "baṭālu",
+      "gloss": "cease",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, baṭālu [cease], x000040740",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000040740.html"
+        }
+      ]
+    },
+    {
+      "id": "arc-btel",
+      "lang": "arc",
+      "form": "bṭel",
+      "translit": "bṭel",
+      "gloss": "cease, stop",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-14-280-2 (cease, stop)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

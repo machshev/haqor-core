@@ -3,7 +3,7 @@
   "root": "נד",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "shake; earthquake",
   "summary": "To move the head back and forth as a gesture of derision. Its noun נַודָּא is the earthquake of Revelation’s judgments (Rev 6:12; 16:18).",
   "words": [
@@ -97,12 +97,30 @@
           ],
           "kin": [
             "syriac-shake"
+          ],
+          "cognate_ids": [
+            "arc-nawda"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-nawda",
+      "lang": "arc",
+      "form": "nawdā",
+      "translit": "nawdā",
+      "gloss": "earthquake",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-1-450-1 (earthquake)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Syriac added 2026-12-01 for Revelation: נַודָּא “earthquake” (SEDRA lexeme 1923, root 1147 נד; Rev 11:19, 16:18, 6:12, 8:5)."
 }

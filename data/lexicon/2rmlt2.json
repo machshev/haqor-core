@@ -3,7 +3,7 @@
   "root": "ארמלתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "widow",
   "summary": "A woman whose husband has died.",
   "words": [
@@ -22,11 +22,29 @@
               "ref": "Mat.23.13",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-aarmalta"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-aarmalta",
+      "lang": "arc",
+      "form": "ʔarmaltā",
+      "translit": "ʾarmaltā",
+      "gloss": "widow",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-2-760-2 (widow)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

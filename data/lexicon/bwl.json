@@ -3,7 +3,7 @@
   "root": "בול",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "mind, attention",
   "summary": "The faculty one directs toward a purpose. The king sets his mind on rescuing Daniel.",
   "words": [
@@ -26,11 +26,29 @@
               "ref": "Dan.6.15",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-bala"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-bala",
+      "lang": "arc",
+      "form": "bālā",
+      "translit": "bālā",
+      "gloss": "mind",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-17-110-1 (mind)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

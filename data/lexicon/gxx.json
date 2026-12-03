@@ -3,7 +3,7 @@
   "root": "גשש",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "grope",
   "summary": "To feel one's way without sight. Those seeking their way run their hands along the wall and stumble even at noon.",
   "words": [
@@ -54,6 +54,9 @@
                   "ref": "Luk.24.39",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-gas"
               ]
             }
           ]
@@ -81,6 +84,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-gas",
+      "lang": "arc",
+      "form": "gaš",
+      "translit": "gaš",
+      "gloss": "touch",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-15-710-1 (touch)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

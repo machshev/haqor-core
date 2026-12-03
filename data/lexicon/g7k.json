@@ -3,7 +3,7 @@
   "root": "גחכ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "laugh",
   "summary": "To laugh in derision, as the mourners do when Jesus speaks about the girl.",
   "words": [
@@ -26,6 +26,9 @@
                   "ref": "Mat.9.24",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-ghak"
               ]
             }
           ]
@@ -56,6 +59,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-ghak",
+      "lang": "arc",
+      "form": "gχak",
+      "translit": "gḥak",
+      "gloss": "laugh",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-16-250-1 (laugh)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

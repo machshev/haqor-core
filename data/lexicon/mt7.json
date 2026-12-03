@@ -3,7 +3,7 @@
   "root": "מתח",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "travel sack, spread out",
   "summary": "A bag in which grain or other provisions are carried. Joseph’s brothers find their silver returned at the mouths of their sacks.",
   "words": [
@@ -119,6 +119,9 @@
                   "ref": "Act.22.25",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-mtah"
               ]
             }
           ]
@@ -126,6 +129,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-mtah",
+      "lang": "arc",
+      "form": "mtaχ",
+      "translit": "mtaḥ",
+      "gloss": "stretch",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-9-320-1 (stretch)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

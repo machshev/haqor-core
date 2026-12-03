@@ -1,5 +1,20 @@
 {
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-qtin",
+      "lang": "arc",
+      "form": "ḳṭīn",
+      "translit": "qṭīn",
+      "gloss": "narrow",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-12-620-1 (narrow)"
+        }
+      ]
+    }
+  ],
   "created": "2026-11-20",
   "doctrine": [],
   "gloss": "small, lesser, younger",
@@ -12,7 +27,7 @@
     "size",
     "age"
   ],
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "words": [
     {
       "gloss": "small, lesser, younger",
@@ -125,6 +140,9 @@
               "ref": "Mat.7.14",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-qtin"
           ]
         }
       ]

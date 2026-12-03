@@ -3,7 +3,7 @@
   "root": "עזק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "dig over, signet ring",
   "summary": "To work the ground in preparation for planting. The owner digs his vineyard and clears away its stones before setting the vines. Aramaic עִזְקָה names the signet ring used to seal the stone over Daniel’s den.",
   "words": [
@@ -28,6 +28,9 @@
                   "ref": "Isa.5.2",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "mt-ghazaq"
               ]
             }
           ]
@@ -58,6 +61,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mt-ghazaq",
+      "lang": "sem",
+      "form": "għażaq",
+      "translit": "għażaq",
+      "gloss": "to dig using an implement such as a hoe",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "għażaq (5200a366e36f23797500170c)"
+        }
+      ],
+      "note": "Maltese."
+    }
+  ],
   "doctrine": []
 }

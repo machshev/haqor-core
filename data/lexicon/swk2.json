@@ -3,7 +3,7 @@
   "root": "סוכא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "branch",
   "summary": "A limb of a tree that bears leaves or provides a perch for birds.",
   "words": [
@@ -30,11 +30,29 @@
               "ref": "Mat.24.32",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-sawka"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-sawka",
+      "lang": "arc",
+      "form": "sawkā",
+      "translit": "sawkā",
+      "gloss": "branch",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-8-550-2 (branch)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

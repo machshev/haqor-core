@@ -3,7 +3,7 @@
   "root": "תאמ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "twins",
   "summary": "Two children carried in the same pregnancy. Both Rebekah and Tamar are found to have twins when they give birth.",
   "words": [
@@ -109,11 +109,30 @@
               "ref": "Jhn.21.2",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "akk-tuaamu"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-tuaamu",
+      "lang": "akk",
+      "form": "tūʾamu",
+      "translit": "tūʾamu",
+      "gloss": "twin",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, tūʾamu [twin], x000016840",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000016840.html"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

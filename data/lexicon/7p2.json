@@ -52,6 +52,9 @@
                   "ref": "Mrk.14.65",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-hpa"
               ]
             }
           ]
@@ -91,7 +94,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-hpa",
+      "lang": "arc",
+      "form": "χpā",
+      "translit": "ḥpā",
+      "gloss": "cover",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-12-260-1 (cover)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
-  "updated": "2026-11-30"
+  "updated": "2026-12-03"
 }

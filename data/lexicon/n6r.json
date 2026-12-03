@@ -3,7 +3,7 @@
   "root": "נטר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "retain resentment",
   "summary": "To hold a wrong against someone over time. The command pairs bearing a grudge with taking revenge and calls for love of one's neighbor.",
   "words": [
@@ -28,6 +28,9 @@
                   "ref": "Lev.19.18",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-ntar"
               ]
             },
             {
@@ -97,6 +100,9 @@
                   "ref": "Dan.7.28",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-ntar"
               ]
             }
           ]
@@ -146,6 +152,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-ntar",
+      "lang": "arc",
+      "form": "nṭar",
+      "translit": "nṭar",
+      "gloss": "keep, retain",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-11-170-1 (keep, retain)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

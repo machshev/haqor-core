@@ -3,7 +3,7 @@
   "root": "קטמא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "ashes",
   "summary": "The residue of burning, used with sackcloth to express repentance.",
   "words": [
@@ -22,11 +22,29 @@
               "ref": "Mat.11.21",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-qetma"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-qetma",
+      "lang": "arc",
+      "form": "ḳeṭmā",
+      "translit": "qeṭmā",
+      "gloss": "ashes",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-1-840-1 (ashes)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

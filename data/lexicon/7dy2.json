@@ -3,7 +3,7 @@
   "root": "חדיא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "breast",
   "summary": "The front of the chest. Striking one's breast expresses the tax collector's contrition and the crowd's distress after the crucifixion.",
   "words": [
@@ -26,11 +26,29 @@
               "ref": "Luk.23.48",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-hadya"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-hadya",
+      "lang": "arc",
+      "form": "χadyā",
+      "translit": "ḥadyā",
+      "gloss": "breast (of woman)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-4-410-3 (breast (of woman))"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

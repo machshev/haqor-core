@@ -3,7 +3,7 @@
   "root": "דמכ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "sleep",
   "summary": "To rest asleep, as Jesus does in the boat and the disciples do while he prays.",
   "words": [
@@ -54,6 +54,9 @@
                   "ref": "Mat.28.13",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-dmok"
               ]
             }
           ]
@@ -75,6 +78,9 @@
               "ref": "Jhn.11.13",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-dmok"
           ]
         }
       ]
@@ -99,6 +105,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-dmok",
+      "lang": "arc",
+      "form": "dmok",
+      "translit": "dmok",
+      "gloss": "sleep",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-4-610-1 (sleep)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

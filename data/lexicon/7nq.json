@@ -44,6 +44,10 @@
                   "ref": "Nam.2.13",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "mt-hanaq",
+                "mt-hannaq"
               ]
             }
           ]
@@ -68,6 +72,9 @@
               "ref": "Job.7.15",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mt-hniq"
           ]
         }
       ]
@@ -152,7 +159,53 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mt-hanaq",
+      "lang": "sem",
+      "form": "ħanaq",
+      "translit": "ħanaq",
+      "gloss": "to strangle",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "ħanaq (5200a366e36f237975000dee)"
+        }
+      ],
+      "note": "Maltese."
+    },
+    {
+      "id": "mt-hannaq",
+      "lang": "sem",
+      "form": "ħannaq",
+      "translit": "ħannaq",
+      "gloss": "to strangle sb.",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "ħannaq (5200a366e36f237975000def)"
+        }
+      ],
+      "note": "Maltese."
+    },
+    {
+      "id": "mt-hniq",
+      "lang": "sem",
+      "form": "ħniq",
+      "translit": "ħniq",
+      "gloss": "strangling",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "ħniq (520b9b6fe36f2339000004fd)"
+        }
+      ],
+      "note": "Maltese."
+    }
+  ],
   "doctrine": [],
-  "updated": "2026-11-30"
+  "updated": "2026-12-03"
 }

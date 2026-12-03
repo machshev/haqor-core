@@ -3,7 +3,7 @@
   "root": "צוח",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "outcry",
   "summary": "A loud cry of distress heard in public. A peaceful city has no such cry in its squares, while a city in mourning cries out.",
   "words": [
@@ -54,6 +54,9 @@
                   "ref": "Isa.42.11",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-swah"
               ]
             }
           ]
@@ -61,6 +64,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-swah",
+      "lang": "arc",
+      "form": "ṣwaχ",
+      "translit": "ṣwaḥ",
+      "gloss": "shout, cry out",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-18-130-3 (shout, cry out)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

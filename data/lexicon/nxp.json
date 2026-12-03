@@ -3,7 +3,7 @@
   "root": "נשפ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "blow, owl",
   "summary": "To send forth breath or wind. At Yahweh's breath the sea covers the pursuers. יַנְשׁוּף is also the name of a bird, conventionally an owl. Its connection with the verb is uncertain.",
   "words": [
@@ -28,6 +28,10 @@
                   "ref": "Exo.15.10",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "akk-nasapu",
+                "arc-nsap"
               ]
             }
           ]
@@ -83,6 +87,36 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-nasapu",
+      "lang": "akk",
+      "form": "našāpu",
+      "translit": "našāpu",
+      "gloss": "blow (s.th.) away",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, našāpu [blow (s.th.) away], x000108160",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000108160.html"
+        }
+      ]
+    },
+    {
+      "id": "arc-nsap",
+      "lang": "arc",
+      "form": "nšap",
+      "translit": "nšap",
+      "gloss": "blow",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-10-380-4 (blow)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

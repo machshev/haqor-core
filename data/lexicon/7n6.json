@@ -3,7 +3,7 @@
   "root": "חנט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "embalming, wheat, embalm",
   "summary": "Joseph has his father’s body embalmed, and the narrative specifies the time the treatment takes. The wheat harvest in the story of Reuben supplies a separate agricultural use under this filing key.",
   "words": [
@@ -45,6 +45,9 @@
               "ref": "Gen.30.14",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "uga-htt"
           ]
         }
       ],
@@ -117,6 +120,9 @@
               "ref": "Ezr.7.22",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "uga-htt"
           ]
         }
       ]
@@ -149,6 +155,9 @@
               "ref": "Mat.13.30",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "uga-htt"
           ]
         }
       ]
@@ -173,6 +182,24 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-htt",
+      "lang": "uga",
+      "form": "ḥṭt",
+      "translit": "ḥṭt",
+      "gloss": "wheat",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "ḥṭt[wheat]N x000004840"
+        }
+      ],
+      "sounds": {
+        "ח": "ḥ"
+      }
+    }
+  ],
   "doctrine": []
 }

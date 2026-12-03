@@ -3,7 +3,7 @@
   "root": "חצד",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "reap, harvest",
   "summary": "The reaper cuts and gathers the standing crop. Matthew also uses the harvest as a picture of gathering people.",
   "words": [
@@ -34,6 +34,9 @@
                   "ref": "Mat.25.26",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-hsad"
               ]
             }
           ]
@@ -67,6 +70,9 @@
               "ref": "Mat.13.39",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-hsada"
           ]
         }
       ]
@@ -95,6 +101,35 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-hsad",
+      "lang": "arc",
+      "form": "χṣad",
+      "translit": "ḥṣad",
+      "gloss": "mow, reap",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-8-320-1 (mow, reap)"
+        }
+      ]
+    },
+    {
+      "id": "arc-hsada",
+      "lang": "arc",
+      "form": "χṣādā",
+      "translit": "ḥṣādā",
+      "gloss": "crop, harvest",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-8-410-2 (crop, harvest)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "נכת",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "gloss": "bite",
   "summary": "To seize with the teeth. A viper bites Paul’s hand when he puts wood on the fire.",
   "words": [
@@ -26,6 +26,9 @@
                   "ref": "Act.28.3",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-nkat"
               ]
             }
           ]
@@ -33,6 +36,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-nkat",
+      "lang": "arc",
+      "form": "nkat",
+      "translit": "nkat",
+      "gloss": "bite",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-4-580-1 (bite)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "גזר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "cut, section, form",
   "summary": "A section of an animal that has been divided. The smoking firepot and flaming torch pass between the pieces Abram has laid out. In the rite of יוֹם הַכִּפֻּרִים, the day of the coverings, גְּזֵרָה describes the isolated land into which the goat is sent. גִּזְרָה can describe a person’s figure or a separate area of the temple precinct.",
   "words": [
@@ -22,6 +22,9 @@
               "ref": "Gen.15.17",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-gzara"
           ]
         }
       ],
@@ -376,6 +379,9 @@
               "ref": "Act.28.11",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-gzirta"
           ]
         }
       ]
@@ -400,6 +406,35 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-gzara",
+      "lang": "arc",
+      "form": "gzārā",
+      "translit": "gzārā",
+      "gloss": "part, piece",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-13-230-1 (part, piece)"
+        }
+      ]
+    },
+    {
+      "id": "arc-gzirta",
+      "lang": "arc",
+      "form": "gzirtā",
+      "translit": "gzirtā",
+      "gloss": "island",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-1-250-2 (island)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

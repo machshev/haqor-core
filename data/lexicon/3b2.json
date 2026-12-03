@@ -3,7 +3,7 @@
   "root": "עבא",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "gloss": "forest, thicket",
   "summary": "A forest, a thick stand of trees. James sets the small fire beside the many forests it sets ablaze, and likens the world of sin to a forest that the tongue sets alight.",
   "words": [
@@ -27,12 +27,30 @@
               "ref": "Jas.3.6",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-aaba"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-aaba",
+      "lang": "arc",
+      "form": "ʁābā",
+      "translit": "ʿābā",
+      "gloss": "woods, forest",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-1-410-2 (woods, forest)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Check whether Hebrew עָב “thicket” (Jer 4:29, filed in 3wb) is this word; cognates not yet gathered."
 }

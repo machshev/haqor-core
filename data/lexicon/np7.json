@@ -1,5 +1,35 @@
 {
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-napahu",
+      "lang": "akk",
+      "form": "napāḫu",
+      "translit": "napāḫu",
+      "gloss": "blow",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro, napāḫu [blow], x000024410",
+          "url": "https://oracc.museum.upenn.edu/cmawro/cbd/akk/x000024410.html"
+        }
+      ]
+    },
+    {
+      "id": "arc-npah",
+      "lang": "arc",
+      "form": "npaχ",
+      "translit": "npaḥ",
+      "gloss": "blow",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-10-380-1 (blow)"
+        }
+      ]
+    }
+  ],
   "created": "2026-11-20",
   "doctrine": [],
   "gloss": "breathe, blow, apple, fruit, bellows",
@@ -12,7 +42,7 @@
     "breath",
     "life"
   ],
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "words": [
     {
       "gloss": "breathe, blow",
@@ -45,6 +75,10 @@
                   "role": "defining",
                   "note": "The people bring home what little their land yields, and Yahweh blows on it."
                 }
+              ],
+              "cognate_ids": [
+                "akk-napahu",
+                "arc-npah"
               ]
             }
           ],

@@ -3,7 +3,7 @@
   "root": "טבח",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-03",
   "gloss": "slaughter",
   "summary": "To slaughter or kill for sacrifice or judgment.",
   "words": [
@@ -25,6 +25,9 @@
               "ref": "Psa.44.23",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-tabahu"
           ]
         }
       ]
@@ -50,6 +53,9 @@
                   "ref": "Psa.37.14",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "akk-tabahu"
               ]
             }
           ]
@@ -77,6 +83,9 @@
               "ref": "Pro.9.2",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-tabahu"
           ]
         }
       ],
@@ -176,5 +185,22 @@
       "gender": "m"
     }
   ],
-  "note": "Drafted for Psalm 37 coverage."
+  "note": "Drafted for Psalm 37 coverage.",
+  "cognates": [
+    {
+      "id": "akk-tabahu",
+      "lang": "akk",
+      "form": "ṭabāḫu",
+      "translit": "ṭabāḫu",
+      "gloss": "slaughter",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro, ṭabāḫu [slaughter], x000025210",
+          "url": "https://oracc.museum.upenn.edu/cmawro/cbd/akk/x000025210.html"
+        }
+      ]
+    }
+  ]
 }
