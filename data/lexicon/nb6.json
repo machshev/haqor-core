@@ -3,7 +3,7 @@
   "root": "נבט",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "sight",
     "expectation"
@@ -72,7 +72,9 @@
         }
       ],
       "cognate_ids": [
-        "akk-nabatu"
+        "akk-nabatu",
+        "ar-nabata",
+        "sab-nbt"
       ]
     },
     {
@@ -143,8 +145,39 @@
           "locator": "SEM000255 nbṭ [look], AKK007691 and HEB004685"
         }
       ]
+    },
+    {
+      "id": "ar-nabata",
+      "lang": "ar",
+      "form": "نَبَطَ",
+      "translit": "nabaṭa",
+      "gloss": "(water) well up, issue forth; (IV, X) reach water and bring it out; (X) draw out, elicit",
+      "relation": "possible",
+      "note": "Shares a coming into view, not looking: the water “that first appears” of a new well. Ugaritic nbṭ “appear” (Anderson–Moser, not yet checked in a dictionary) would join this to Hebrew “look” and Akkadian “shine”.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2759, root نبط, نَبَطَ (n39253); استنبط (n39255); نَبَطٌ (n39256)"
+        }
+      ]
+    },
+    {
+      "id": "sab-nbt",
+      "lang": "sem",
+      "form": "𐩬𐩨𐩷",
+      "translit": "nbṭ (h-stem hnbṭ)",
+      "gloss": "dig down to water",
+      "relation": "possible",
+      "note": "Biella: “DIG DOWN TO WATER in making a well [Ar nabaṭa ‘bubble forth,’ D, h, st ‘reach water by digging and bringing it to the light of day’]”, C399/2–3 hnbṭ w-ḥfr bʾrhw “he dug down to water and dug out his well”.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 290, NBṬ (h-stem)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The proposed Akkadian comparison denotes brightness, while the Hebrew passages directly attest looking. Job’s sea-source noun has a different final consonant. Nebaioth also has a different ending and no established derivation from this verb."
+  "note": "The proposed Akkadian comparison denotes brightness, while the Hebrew passages directly attest looking. Job’s sea-source noun has a different final consonant. Nebaioth also has a different ending and no established derivation from this verb.\n\nCognates (2026-12-03): Arabic and Sabaean nbṭ mean water welling up or being reached in a new well, “brought to the light of day”; both are entered as possible, since they share appearing rather than looking. Ugaritic nbṭ “appear” is listed by Anderson–Moser but is not in Segert’s glossary or Oracc’s Ugaritic glossary, so it is not entered. No cognate yet for מַבָּט, and נֵבֶךְ has a different final letter."
 }

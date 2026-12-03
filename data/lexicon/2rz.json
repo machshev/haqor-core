@@ -3,7 +3,7 @@
   "root": "ארז",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "tags": [
     "psalms"
   ],
@@ -32,6 +32,13 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-erenu",
+        "ar-arz",
+        "uga-arz",
+        "gez-arz",
+        "arc-arza"
       ]
     },
     {
@@ -53,6 +60,13 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-erenu",
+        "ar-arz",
+        "uga-arz",
+        "gez-arz",
+        "arc-arza"
       ]
     },
     {
@@ -91,8 +105,80 @@
           "locator": "armep/x000011680, erēnu [cedar]"
         }
       ]
+    },
+    {
+      "id": "ar-arz",
+      "lang": "ar",
+      "form": "أَرْزٌ",
+      "translit": "ʾarz",
+      "gloss": "a conifer: the pine; a tree well known in Syria",
+      "relation": "cognate",
+      "note": "Lane: “The pine-tree … A ʿObeyd says, أَرْزَةٌ is the name of a tree well known in Syria”; pitch is drawn from its trunks and roots. The cedar and the pine are both resinous conifers of Syria and Lebanon.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 47, root ارز, أَرْزٌ (n560)"
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000643 ʾarz [cedar] N, ARB000367"
+        }
+      ]
+    },
+    {
+      "id": "uga-arz",
+      "lang": "uga",
+      "form": "𐎀𐎗𐎇",
+      "translit": "ʾarz",
+      "gloss": "cedar",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000005430, ʾarz [cedar] N"
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000643 ʾarz [cedar] N, UGC000626"
+        }
+      ]
+    },
+    {
+      "id": "gez-arz",
+      "lang": "gez",
+      "form": "አርዝ",
+      "translit": "ʾarz",
+      "gloss": "cedar",
+      "relation": "cognate",
+      "note": "Dillmann: “cedrus arbor”, Num. 24, 6; Jes. 2, 13; Hez. 17, 22–23; ዘአርዝ “cedrinus”, Cant. 1, 17.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "col. 144, አርዝ (column read from the OCR)",
+          "url": "https://archive.org/details/lexiconlinguaeae00dilluoft"
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000643 ʾarz [cedar] N, GEZ000514"
+        }
+      ]
+    },
+    {
+      "id": "arc-arza",
+      "lang": "arc",
+      "form": "אַרְזָא",
+      "translit": "ʾarzā",
+      "gloss": "cedar",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. אַרְזָא, A03049",
+          "note": "Targ. Lev. XIV, 4; pl. אַרְזִין, Targ. Num. XXIV, 6."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "Akkadian erēnu directly supports cedar. Meroz is a place-name and is not given a proposed etymology."
+  "note": "Akkadian erēnu directly supports cedar. Meroz is a place-name and is not given a proposed etymology.\n\nCognates (2026-12-03): the cedar is ʾarz in Arabic (Lane: pine, a tree of Syria), Ugaritic, Geʿez and Jewish Aramaic, beside Akkadian erēnu, which is now named on the cedar words. The adjective אָרוּז “firm” (Ezek 27:24) has no cognate yet: Oracc’s arāzu has no known meaning, and Lane’s root ارز has only the tree nouns. Geʿez column checked only against the OCR’s column marks."
 }

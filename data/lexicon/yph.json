@@ -3,7 +3,7 @@
   "root": "יפה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "beauty"
   ],
@@ -41,6 +41,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "phn-yp"
       ]
     },
     {
@@ -72,6 +75,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "phn-yp"
       ]
     },
     {
@@ -153,6 +159,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "phn-yp",
+        "akk-wapu"
       ]
     },
     {
@@ -175,10 +185,54 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "phn-yp"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "phn-yp",
+      "lang": "phn",
+      "form": "𐤉𐤐",
+      "translit": "yp",
+      "gloss": "proper, seemly; good, pleasant",
+      "relation": "cognate",
+      "note": "Krahmalkov: “[Heb. yape] adj. 1. PROPER, SEEMLY”, KAI 119.7/8 (NPu) km ypʾ, “as is proper” (translation problematic); “2. GOOD, PLEASANT”, EA 138.126 (from Beirut) u yapu u ḫamudu, “good and pleasant”.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 211, YP I",
+          "url": "https://digitalthought.info/Phoenician-Punic-Dictionary.pdf"
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM001004 wpy [fine] A, PUN000830 yp [proper] A"
+        }
+      ]
+    },
+    {
+      "id": "akk-wapu",
+      "lang": "akk",
+      "form": "wapû",
+      "translit": "wapû (Š šūpû)",
+      "gloss": "become visible, appear; make manifest, make glorious, make resplendent",
+      "relation": "possible",
+      "note": "Shares shining forth and making glorious rather than beauty itself; Anderson–Moser set it with יָפָה.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000019120, wapû [be(come) visible] V",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000019120.html"
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM001310 wpy [visible] V, AKK014499 wapû; HEB003059 yapah"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
-  "note": "The place-name יָפוֹ (Joppa, j.cn.af) is filed in names/joppa.json. The relationship of this root to the Arabic وفى candidates in the brief remains unconfirmed."
+  "note": "The place-name יָפוֹ (Joppa, j.cn.af) is filed in names/joppa.json. The relationship of this root to the Arabic وفى candidates in the brief remains unconfirmed.\n\nCognates (2026-12-03): Phoenician yp “proper, seemly; good, pleasant”, and the Canaanite gloss yapu “good” in an Amarna letter from Beirut, give the root outside Hebrew. Akkadian wapû “appear, make glorious” is entered as possible. Ugaritic yp “dignity” (Wiktionary) is not in Segert’s glossary or Oracc’s Ugaritic glossary, and Arabic وفى “fulfil” is still not tied to beauty, so neither is entered."
 }

@@ -3,7 +3,7 @@
   "root": "צפר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "tags": [
     "animals",
     "birds"
@@ -53,7 +53,9 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "phn-spr"
+        "phn-spr",
+        "ar-usfur",
+        "akk-issuru"
       ],
       "greek": [
         {
@@ -97,7 +99,9 @@
       "gender": "f",
       "lang": "arc",
       "cognate_ids": [
-        "phn-spr"
+        "phn-spr",
+        "ar-usfur",
+        "akk-issuru"
       ]
     },
     {
@@ -185,6 +189,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-zufr",
+        "akk-supru",
+        "gez-sefr",
+        "arc-tupra"
       ]
     },
     {
@@ -237,7 +247,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "ar-difdi"
+      ]
     },
     {
       "lemma": "צֶפְרָא",
@@ -263,7 +276,9 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "phn-spr"
+        "phn-spr",
+        "ar-usfur",
+        "akk-issuru"
       ]
     },
     {
@@ -286,7 +301,10 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "arc-tsafra"
+      ]
     },
     {
       "lemma": "צַפְרָיָא",
@@ -359,6 +377,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-zufr",
+        "akk-supru",
+        "gez-sefr",
+        "arc-tupra"
       ]
     },
     {
@@ -388,6 +412,12 @@
           "kin": [
             "nail-claw",
             "fingernail-engraving-point"
+          ],
+          "cognate_ids": [
+            "ar-zufr",
+            "akk-supru",
+            "gez-sefr",
+            "arc-tupra"
           ]
         },
         {
@@ -431,6 +461,9 @@
             "frog"
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-difdi"
       ]
     }
   ],
@@ -451,8 +484,150 @@
       "sounds": {
         "צ": "ṣ"
       }
+    },
+    {
+      "id": "ar-usfur",
+      "lang": "ar",
+      "form": "عُصْفُورٌ",
+      "translit": "ʿuṣfūr",
+      "gloss": "sparrow; a small bird",
+      "relation": "possible",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "Lane: “[The sparrow;] a certain bird, well known”. It has an extra initial ʿ, as Akkadian iṣṣūru has an initial vowel; the ṣ–p–r core matches.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2064, root عصفر, عُصْفُورٌ (n29352)"
+        }
+      ]
+    },
+    {
+      "id": "akk-issuru",
+      "lang": "akk",
+      "form": "iṣṣūru",
+      "translit": "iṣṣūru",
+      "gloss": "bird; duck",
+      "relation": "possible",
+      "note": "The doubled ṣṣ would answer to ṣp with the p assimilated, as in Arabic ʿuṣfūr; the form is not a plain match.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000000870, iṣṣūru [bird] N",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000000870.html"
+        }
+      ]
+    },
+    {
+      "id": "ar-zufr",
+      "lang": "ar",
+      "form": "ظُفْرٌ",
+      "translit": "ẓufr, ẓufur",
+      "gloss": "nail (of the finger), claw, talon",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṯ̣"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1912, root ظفر, ظُفْرٌ (n27567)"
+        }
+      ]
+    },
+    {
+      "id": "akk-supru",
+      "lang": "akk",
+      "form": "ṣupru",
+      "translit": "ṣupru",
+      "gloss": "fingernail, claw, hoof",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "atae x000009900, ṣupru [nail] N",
+          "url": "https://oracc.museum.upenn.edu/atae/cbd/akk/x000009900.html",
+          "note": "“claw; fingernail; foot; hoof; nail”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000920 ẓpr [fingernail] N, AKK011234 ṣupru"
+        }
+      ]
+    },
+    {
+      "id": "gez-sefr",
+      "lang": "gez",
+      "form": "ጽፍር",
+      "translit": "ṣəfr",
+      "gloss": "nail of the finger; claw, talon; hoof",
+      "relation": "cognate",
+      "note": "Dillmann sets צִפֹּרֶן, טְפַר, Syriac ṭeprā and Arabic ẓufr beside it: “unguis a) digitorum hominis”, b) of birds (Ezek. 17, 3), c) of beasts (Lev. 11, 3–7; Dan. 7, 7).",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "col. 1319, ጽፍር (column inferred from the OCR’s marks for cols. 1317 and 1320)",
+          "url": "https://archive.org/details/lexiconlinguaeae00dilluoft"
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000920 ẓpr [fingernail] N, GEZ005471"
+        }
+      ]
+    },
+    {
+      "id": "arc-tupra",
+      "lang": "arc",
+      "form": "טוּפְרָא",
+      "translit": "ṭuprā",
+      "gloss": "fingernail; claw; hoof; (transferred) stylus",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṯ̣"
+      },
+      "note": "Jastrow: “= h. צִפֹּרֶן, nail of the human finger; claw; hoof; trnsf. pencil. Targ. Jer. XVII, 1” — the verse of the diamond-pointed צִפֹּרֶן.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. טוּפְרָא, I00210"
+        }
+      ]
+    },
+    {
+      "id": "arc-tsafra",
+      "lang": "arc",
+      "form": "צַפְרָא",
+      "translit": "ṣaprā",
+      "gloss": "morning",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. צְפַר IV, R00715",
+          "note": "“morning. Targ. Gen. I, 5. Targ. Ps. XC, 6; a. v. fr.”"
+        }
+      ]
+    },
+    {
+      "id": "ar-difdi",
+      "lang": "ar",
+      "form": "ضِفْدِعٌ",
+      "translit": "ḍifdiʿ",
+      "gloss": "frog",
+      "relation": "possible",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "note": "Matches צְפַרְדֵּעַ in its ḍ/צ, f/פ and final ʿ, but has no r.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1795, root ضفدع, ضِفْدِعٌ (n25904)"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The indexed words for a goat, a frog, a fingernail and a diadem have distinct meanings with uncertain historical relationships to bird. Tyre, its people, Ziklag and the other neighbouring place-names have different consonants. The prayer in Psalm 11 need not refer to a particular bird species.\n\nSyriac added 2026-12-01 for Revelation: טֵפֿרָא “claw, nail” (SEDRA lexeme 1269, root 747 טפרא; Rev 21:20, 4:8). Payne Smith (s.v. ܛܦܪܐ) gives finger-nail; hoof, claw, talon; a sharp instrument shaped like a finger-nail; onycha; and the onyx-stone. In Rev 21:20 it renders the second half of Greek σαρδόνυξ.\n\nSyriac added 2026-12-01 for Revelation: אֻורדּעָא “frog” (SEDRA lexeme 55, root 45 אורדעא; Rev 16:13, its only New Testament use). It is filed beside צְפַרְדֵּעַ, the Hebrew word it answers, and keeps its own root key; like that word it has no known tie to bird. Wiktionary (s.v. ܐܘܪܕܥܐ) gives frog and the frog of a hoof, from an older *ʿəp̄ardəʿā, comparing Arabic ḍifdaʿ and צְפַרְדֵּעַ; Payne Smith (s.v. ܐܘܪܕܥܐ) gives a frog, the frog of a horse’s foot; Lane (p. 1795, ضِفْدِعٌ) gives the frog, a creature of the rivers."
+  "note": "The indexed words for a goat, a frog, a fingernail and a diadem have distinct meanings with uncertain historical relationships to bird. Tyre, its people, Ziklag and the other neighbouring place-names have different consonants. The prayer in Psalm 11 need not refer to a particular bird species.\n\nSyriac added 2026-12-01 for Revelation: טֵפֿרָא “claw, nail” (SEDRA lexeme 1269, root 747 טפרא; Rev 21:20, 4:8). Payne Smith (s.v. ܛܦܪܐ) gives finger-nail; hoof, claw, talon; a sharp instrument shaped like a finger-nail; onycha; and the onyx-stone. In Rev 21:20 it renders the second half of Greek σαρδόνυξ.\n\nSyriac added 2026-12-01 for Revelation: אֻורדּעָא “frog” (SEDRA lexeme 55, root 45 אורדעא; Rev 16:13, its only New Testament use). It is filed beside צְפַרְדֵּעַ, the Hebrew word it answers, and keeps its own root key; like that word it has no known tie to bird. Wiktionary (s.v. ܐܘܪܕܥܐ) gives frog and the frog of a hoof, from an older *ʿəp̄ardəʿā, comparing Arabic ḍifdaʿ and צְפַרְדֵּעַ; Payne Smith (s.v. ܐܘܪܕܥܐ) gives a frog, the frog of a horse’s foot; Lane (p. 1795, ضِفْدِعٌ) gives the frog, a creature of the rivers.\n\nCognates (2026-12-03): the nail is a second older root behind this spelling. Arabic ẓufr and Aramaic ṭuprā show ṯ̣ (Proto-Semitic ẓpr in Anderson–Moser), with Akkadian ṣupru and Geʿez ṣəfr; the bird words keep plain ṣ (Arabic ʿuṣfūr, possible, as is Akkadian iṣṣūru). Aramaic צַפְרָא “morning” goes with the Peshitta’s morning word. Arabic ḍifdiʿ “frog” is possible for צְפַרְדֵּעַ and would put ṣ́ behind its צ. Still open: צָפַר “depart”, צְפִירָה “diadem, doom” and צָפִיר “male goat” (Jastrow’s צְפִירָא “she-goat” is cited only from Mishnaic sources)."
 }

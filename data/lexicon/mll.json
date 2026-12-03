@@ -3,7 +3,7 @@
   "root": "מלל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "tags": [
     "speech"
   ],
@@ -38,7 +38,9 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "arc-comparison"
+        "arc-comparison",
+        "arc-malel",
+        "akk-millu"
       ]
     },
     {
@@ -69,6 +71,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-malel"
       ]
     },
     {
@@ -100,7 +105,10 @@
           ]
         }
       ],
-      "lang": "arc"
+      "lang": "arc",
+      "cognate_ids": [
+        "arc-malel"
+      ]
     },
     {
       "lemma": "מִלָּה",
@@ -126,7 +134,12 @@
         }
       ],
       "gender": "f",
-      "lang": "arc"
+      "lang": "arc",
+      "cognate_ids": [
+        "arc-malel",
+        "akk-millu",
+        "arc-comparison"
+      ]
     },
     {
       "lemma": "מָלַל",
@@ -193,6 +206,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-melila"
       ]
     },
     {
@@ -335,6 +351,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-malel"
       ]
     },
     {
@@ -465,6 +484,10 @@
               "ref": "Mat.28.15",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-malel",
+            "arc-comparison"
           ]
         },
         {
@@ -523,8 +546,54 @@
           "locator": "מִילְּתָא, Targum Proverbs 25:15"
         }
       ]
+    },
+    {
+      "id": "arc-malel",
+      "lang": "arc",
+      "form": "מְלַל",
+      "translit": "məlal, pael mallēl",
+      "gloss": "speak; (ithpa.) be spoken of; converse",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. מְלַל II, M01595",
+          "note": "“Pa. מַלֵּיל, מַלֵּל ch. same [as b. h. מִלֵּל], in gen. to speak (corresp. to b. h. דִּבֵּר, שִׂיחַ). Targ. Gen. XXXIV, 3 … Ib. XVII, 22”; Ithpa. “to be spoken, said, told. Targ. Ps. LXXXVII, 3”."
+        }
+      ]
+    },
+    {
+      "id": "arc-melila",
+      "lang": "arc",
+      "form": "מְלִילָא",
+      "translit": "məlîlā",
+      "gloss": "ear of grain",
+      "relation": "cognate",
+      "note": "The Targum renders the very verse of מְלִילֹת, Deut 23:26, with this word.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. מְלִילָא, M01559, Targ. O. Deut. XXIII, 26"
+        }
+      ]
+    },
+    {
+      "id": "akk-millu",
+      "lang": "akk",
+      "form": "millû",
+      "translit": "millû",
+      "gloss": "word",
+      "relation": "possible",
+      "note": "Ten occurrences, all Neo-Assyrian, the period of Aramaic’s spread in Assyria; it may be a loan from Aramaic rather than an inherited word.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000062140, millû [word] N",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000062140.html"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The similarly spelled verbs for rubbing, withering and circumcising have distinct uses. The brief lists the same withering forms under m.ci.aa and m.ch.aa. The hithpael form at Psalm 58:8 has arrows as its immediate context."
+  "note": "The similarly spelled verbs for rubbing, withering and circumcising have distinct uses. The brief lists the same withering forms under m.ci.aa and m.ch.aa. The hithpael form at Psalm 58:8 has arrows as its immediate context.\n\nCognates (2026-12-03): Jewish Aramaic מְלַל “speak” (Jastrow; Targum throughout) is named on the speaking words, and Targumic מְלִילָא renders מְלִילֹת “ears of grain” in Deut 23:26. Akkadian millû “word” is only Neo-Assyrian and may be borrowed from Aramaic, so it is possible. No cognate outside Hebrew yet for “wither, be cut off” or “signal with the feet”: Jastrow’s מָלַל “rub ears, crush” is Mishnaic Hebrew, and Lane’s root مل (bake in hot ashes; be weary of) shares neither."
 }

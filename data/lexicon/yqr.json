@@ -3,7 +3,7 @@
   "root": "יקר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "tags": [
     "value"
   ],
@@ -48,7 +48,8 @@
       ],
       "gloss": "precious, shining ones (uncertain)",
       "cognate_ids": [
-        "arc-dear"
+        "arc-dear",
+        "akk-waqaru"
       ]
     },
     {
@@ -81,6 +82,9 @@
               "ref": "Psa.49.21",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-waqar"
           ]
         },
         {
@@ -96,7 +100,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-dear"
+        "arc-dear",
+        "akk-waqaru"
       ]
     },
     {
@@ -147,7 +152,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-dear"
+        "arc-dear",
+        "akk-waqaru"
       ]
     },
     {
@@ -177,7 +183,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-dear"
+        "arc-dear",
+        "ar-waqar"
       ]
     },
     {
@@ -222,6 +229,11 @@
               "ref": "Ezr.4.10",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-waqaru",
+            "ar-waqar",
+            "arc-dear"
           ]
         },
         {
@@ -233,6 +245,9 @@
               "ref": "Dan.2.11",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-wiqr"
           ]
         }
       ]
@@ -254,6 +269,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-wiqr"
       ]
     },
     {
@@ -287,6 +305,10 @@
               "ref": "Mat.27.9",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "akk-waqaru",
+            "ar-wiqr"
           ]
         }
       ]
@@ -308,6 +330,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-wiqr"
       ]
     },
     {
@@ -349,6 +374,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-waqaru",
+        "ar-waqar",
+        "arc-dear"
       ]
     },
     {
@@ -368,6 +398,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-waqaru",
+        "ar-waqar",
+        "arc-dear"
       ]
     },
     {
@@ -387,6 +422,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-waqar",
+        "arc-dear"
       ]
     }
   ],
@@ -404,8 +443,73 @@
           "locator": "יְקַר J00581, Targum 1 Samuel 26:21 and Isaiah 58:13"
         }
       ]
+    },
+    {
+      "id": "akk-waqaru",
+      "lang": "akk",
+      "form": "waqāru, waqru",
+      "translit": "waqāru (later aqāru); waqru",
+      "gloss": "be(come) rare, precious, valuable; esteem, honour; (adj.) rare, precious",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000084770, waqāru [be(come) rare] V",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000084770.html",
+          "note": "“be(come) precious; be(come) rare; be(come) valuable; esteem; honour; make precious; make rare; respect; value”."
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000007170, waqru [rare] AJ",
+          "note": "“precious; rare; valuable”."
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000518 wqr [rare] V, AKK014500 waqāru; HEB003116 yaqar"
+        }
+      ]
+    },
+    {
+      "id": "ar-waqar",
+      "lang": "ar",
+      "form": "وَقَارٌ، وَقَّرَ",
+      "translit": "waqār; waqqara",
+      "gloss": "gravity, dignity; (II) hold grave and staid, treat with honour",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2960, root وقر, وقّرهُ (n42237)",
+          "note": "“He pronounced him, or held, or reckoned him, to be grave, staid … He treated him, with honour”."
+        },
+        {
+          "source": "lane",
+          "locator": "p. 2961, root وقر, وَقَارٌ (n42245)",
+          "note": "“Gravity, staidness, steadiness, calmness”."
+        }
+      ]
+    },
+    {
+      "id": "ar-wiqr",
+      "lang": "ar",
+      "form": "وِقْرٌ، أَوْقَرَ",
+      "translit": "wiqr; ʾawqara",
+      "gloss": "load, heavy load; (IV) load heavily; (I, of the ear) be heavy, dull",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2961, root وقر, وِقْرٌ (n42241)",
+          "note": "“A load … or a heavy load”."
+        },
+        {
+          "source": "lane",
+          "locator": "p. 2960, root وقر, اوقرهُ (n42238)",
+          "note": "“He loaded him … or loaded him heavily”."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "Drafted for Psalm 36 coverage."
+  "note": "Drafted for Psalm 36 coverage.\n\nCognates (2026-12-03): Akkadian waqāru “be rare, precious; esteem, honour” (with the hiphil’s “make rare”) and Arabic wqr give both strands of the root: honour and gravity (وَقَار), and weight or load (وِقْر), which matches the Peshitta’s “burden, heavy, with difficulty” and the Aramaic “difficult”. Egyptian jqr “excellent, worthy” (TLA tla32240) is like in form and meaning, but the lexicon takes Egyptian words only as loans, so it is not entered. The uncertain “shining ones” of יָקָר (Job 31:26) has no cognate. No Ugaritic, Phoenician or Sabaean wqr of this meaning was found (Biella’s WQR is “inscribe”)."
 }

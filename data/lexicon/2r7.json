@@ -3,7 +3,7 @@
   "root": "ארח",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "tags": [
     "travel",
     "conduct"
@@ -67,7 +67,8 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "akk-urhu"
+        "akk-urhu",
+        "arc-orah"
       ]
     },
     {
@@ -103,7 +104,9 @@
         }
       ],
       "cognate_ids": [
-        "akk-urhu"
+        "akk-urhu",
+        "arc-orah",
+        "arc-arah-guest"
       ]
     },
     {
@@ -187,7 +190,8 @@
       ],
       "lang": "arc",
       "cognate_ids": [
-        "akk-urhu"
+        "akk-urhu",
+        "arc-orah"
       ]
     },
     {
@@ -214,7 +218,8 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "akk-urhu"
+        "akk-urhu",
+        "arc-orah"
       ]
     }
   ],
@@ -235,8 +240,43 @@
       "sounds": {
         "ח": "ḫ"
       }
+    },
+    {
+      "id": "arc-orah",
+      "lang": "arc",
+      "form": "אוֹרַח",
+      "translit": "ʾôraḥ, ʾôrḥā",
+      "gloss": "road, path, way; custom, usual course",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. אוֹרַח, A00873",
+          "note": "“ch. = h. אֹרַח, road, path, way. Targ. Jud. V, 6”; א׳ ארעא “custom”; ארחא דעלמא “the way of the world (death)”, Targ. Y. II Gen. XXXV, 9."
+        }
+      ]
+    },
+    {
+      "id": "arc-arah-guest",
+      "lang": "arc",
+      "form": "אֲרַח, אָרְחָא",
+      "translit": "ʾăraḥ, ʾorḥā",
+      "gloss": "take lodging; (ithpe.) sojourn as a stranger; traveller, guest",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. אֲרַח, A03062",
+          "note": "“esp. to take lodging. Targ. Jud. XIX, 17”; Ithpe. “to dwell as a stranger, sojourn”, Targ. Y. Deut. I, 6."
+        },
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. אָרְחָא, A03063",
+          "note": "“traveler, guest. Targ. II Sam. XII, 4”."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "Meals and allowances occur in settings of hospitality and provision, although their derivation from travelling remains uncertain. Arioch and Arisai are foreign personal names without a demonstrated connection to the Hebrew verb."
+  "note": "Meals and allowances occur in settings of hospitality and provision, although their derivation from travelling remains uncertain. Arioch and Arisai are foreign personal names without a demonstrated connection to the Hebrew verb.\n\nCognates (2026-12-03): Jewish Aramaic אוֹרַח “road, way; custom” (Jastrow) joins Akkadian urḫu, and Aramaic אֲרַח “take lodging, sojourn” with אָרְחָא “traveller, guest” goes with the verb “travel”. The Targum uses אָרְחָא for the traveller of 2 Sam 12:4. That guest sense may bear on אֲרֻחָה “allowance, meal” (the king’s provision for Jehoiachin, Jer 52:34; Jeremiah’s on his way, Jer 40:5), but it is not named there until a cognate shows the food sense. Arabic أرخ “date a document” does not share the meaning, and nothing was found in Lane, Krahmalkov or Biella."
 }

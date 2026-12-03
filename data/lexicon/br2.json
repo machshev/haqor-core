@@ -3,7 +3,7 @@
   "root": "ברא",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-03",
   "gloss": "create, cut out, grow fat",
   "summary": "Yahweh creates the heavens and the earth. Joshua speaks of clearing forest, while the adjective describes well-fed cattle and people. Scripture leaves the relationship between these uses open.",
   "words": [
@@ -36,7 +36,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-create"
+            "arc-create",
+            "ar-baraa-create"
           ]
         },
         {
@@ -58,6 +59,10 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "ar-baraa-create",
+            "arc-create"
           ]
         },
         {
@@ -83,6 +88,9 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "ar-bara-pare"
           ]
         },
         {
@@ -102,7 +110,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-healthy"
+            "arc-healthy",
+            "phn-bra"
           ]
         }
       ]
@@ -140,7 +149,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-healthy"
+        "arc-healthy",
+        "phn-bra",
+        "ar-bariaa-recover"
       ]
     },
     {
@@ -163,7 +174,11 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "ar-baraa-create",
+        "arc-create"
+      ]
     },
     {
       "lemma": "בְּרָא",
@@ -205,7 +220,11 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "ar-baraa-create",
+        "arc-create"
+      ]
     },
     {
       "lemma": "בָּרוֹיָא",
@@ -224,7 +243,11 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "ar-baraa-create",
+        "arc-create"
+      ]
     },
     {
       "lemma": "בָּרְיָא",
@@ -243,7 +266,11 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "ar-baraa-create",
+        "arc-create"
+      ]
     },
     {
       "lemma": "בְּרִיתָא",
@@ -262,7 +289,11 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "ar-baraa-create",
+        "arc-create"
+      ]
     }
   ],
   "cognates": [
@@ -293,7 +324,84 @@
           "locator": "s.v. ברי, citing Targum Genesis 1:1"
         }
       ]
+    },
+    {
+      "id": "ar-baraa-create",
+      "lang": "ar",
+      "form": "بَرَأَ",
+      "translit": "baraʾa; al-bāriʾ",
+      "gloss": "(of God) create; the Creator",
+      "relation": "cognate",
+      "note": "Lane: بَرَأَ ٱللّٰهُ الخَلْقَ “God created mankind, or the beings, or things, that are created”; بَرَأَ ٱللّٰهُ آدَمَ مِنَ الطِّينِ “God … created Adam from, or out of, clay”; البَارِئُ “applied to God, The Creator”. Lane himself sets Hebrew בָּרָא beside it.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 178, root برأ, بَرِئَ (n2165), -A2- بَرَأَ ٱللّٰهُ الخَلْقَ"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 179, root برأ, بَارِئٌ (n2178), البَارِئُ"
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM001352 brʾ [create] V, ARB001482 baraʾa; HEB001167"
+        }
+      ]
+    },
+    {
+      "id": "ar-bariaa-recover",
+      "lang": "ar",
+      "form": "بَرِئَ مِنَ المَرَضِ",
+      "translit": "bariʾa mina l-maraḍ; bāriʾ",
+      "gloss": "recover from sickness; convalescent, becoming sound",
+      "relation": "possible",
+      "note": "The same Arabic root’s “become free, clear”, said of recovery from disease; it shares soundness of body with בָּרִיא, but not fatness.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 178, root برأ, بَرِئَ (n2165)"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 179, root برأ, بَارِئٌ (n2178)"
+        }
+      ]
+    },
+    {
+      "id": "ar-bara-pare",
+      "lang": "ar",
+      "form": "بَرَى",
+      "translit": "barā",
+      "gloss": "form or fashion by cutting; shape out, pare (a reed pen)",
+      "relation": "possible",
+      "note": "Lane: “He formed, or fashioned, by cutting; shaped out; or pared; a reed for writing”. It shares the piel’s cutting; Lane notes that בָּרָא may answer to بَرَأَ, to بَرَى, or to both.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 197, root برى, بَرَى (n2422)"
+        }
+      ]
+    },
+    {
+      "id": "phn-bra",
+      "lang": "phn",
+      "form": "𐤁𐤓𐤀",
+      "translit": "brʾ",
+      "gloss": "corpulent, healthy",
+      "relation": "cognate",
+      "note": "Krahmalkov, comparing the Hebrew adjective: “adj. 1. CORPULENT, HEALTHY”, CIS i 347.3/4 (Pu) mtn hbrʾ, “Myttun the Fat”; and the name brʾ, var. brʾy (?“Fatty, Healthy”), Benz 100–101.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 124, BRʾ I; BRʾ II",
+          "url": "https://digitalthought.info/Phoenician-Punic-Dictionary.pdf"
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000990 brʾ [thick] A, PUN000432 brʾ [corpulent] A"
+        }
+      ]
     }
   ],
-  "note": "The Psalm verb is qal. Arabic بَرَأَ shares the creation sense, while the same Hebrew root also has health and clearing senses elsewhere. The two verb keys return identical surfaces. The single verb records the stems under b.cw.aa. Ezk 34:20 has the contracted adjective בִרְיָה. SEDRA distinguishes two agent nouns."
+  "note": "The Psalm verb is qal. Arabic بَرَأَ shares the creation sense, while the same Hebrew root also has health and clearing senses elsewhere. The two verb keys return identical surfaces. The single verb records the stems under b.cw.aa. Ezk 34:20 has the contracted adjective בִרְיָה. SEDRA distinguishes two agent nouns.\n\nCognates (2026-12-03): Arabic بَرَأَ “(God) created”, with البَارِئ “the Creator”, now stands on the creation stems, nouns and the Peshitta’s creation words, beside Aramaic בְּרָא (also named there). Phoenician brʾ “corpulent, healthy” goes with בָּרִיא and the hiphil “fatten oneself”; Arabic بَرِئَ “recover from sickness” is possible there. Arabic بَرَى “fashion by cutting” is possible for the piel “cut down”; Lane leaves open whether בָּרָא answers to بَرَأَ, بَرَى or both. No Ugaritic or Geʿez cognate of “create” was found in Segert, Biella or Dillmann."
 }
